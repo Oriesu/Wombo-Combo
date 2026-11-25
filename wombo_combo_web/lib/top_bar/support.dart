@@ -57,18 +57,19 @@ class _SupportOverlay extends StatelessWidget {
       context: context,
       applicationName: 'Wombo Combo',
       children: [
-        const Text('Vector Playing Cards — Chris Aguilar'),
-        const Text('GNU LGPL 3.0'),
+        const Text('Vector Playing Cards 3.2'),
+        const Text('Copyright 2011,2021 – Chris Aguilar – conjurenation@gmail.com'),
         TextButton(
           onPressed: () => _openLink(context, 'https://totalnonsense.com/open-source-vector-playing-cards/'),
-          child: const Text('Total Nonsense')
+          child: const Text('https://totalnonsense.com/open-source-vector-playing-cards/')
         ),
         TextButton(
           onPressed: () => _openLink(context, 'https://www.gnu.org/licenses/lgpl-3.0.html'),
-          child: const Text('LGPL 3.0')
+          child: const Text('Licensed under: LGPL 3.0 - https://www.gnu.org/licenses/lgpl-3.0.html')
         ),
         const Divider(),
-        const Text('Baraja española completa — Basquetteur, Germarquezm, GnuBond & Wikimedia graphic labs'),
+        const Text('Baraja española completa — Basquetteur, Germarquezm, GnuBond & Wikimedia graphic labs (2014)'),
+        const Text('Cropped, resized and converted to WebP — CC BY-SA 3.0'),
         TextButton(
           onPressed: () => _openLink(context, 'https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola_completa.png'),
           child: const Text('Wikimedia Commons')

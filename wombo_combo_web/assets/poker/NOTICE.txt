@@ -1,33 +1,22 @@
 # Standard poker deck
 
-Vector Playing Cards / Vectorized Playing Cards — Chris Aguilar (Total Nonsense)
-Download source confirmed by the maintainer:
-https://totalnonsense.com/download/vector-play-card-download/
-Project: https://totalnonsense.com/open-source-vector-playing-cards/
-Original project and licensing FAQ:
-https://sourceforge.net/projects/vector-cards/
-https://sourceforge.net/p/vector-cards/wiki/Frequently_Asked_Questions/
+Standardized attribution supplied by the maintainer from the author's FAQ:
 
-Licensed under GNU LGPL 3.0:
-https://www.gnu.org/licenses/lgpl-3.0.html
-
-Upstream version 3.0 attribution, as published by the author:
-Vector Playing Cards 3.0
+Vector Playing Cards 3.2
 https://totalnonsense.com/open-source-vector-playing-cards/
-Copyright 2011, 2019 - Chris Aguilar - conjurenation@gmail.com
-Licensed under LGPL 3.0
+Copyright 2011,2021 – Chris Aguilar – conjurenation@gmail.com
+Licensed under: LGPL 3.0 - https://www.gnu.org/licenses/lgpl-3.0.html
 
-Wombo Combo includes 52 standard card faces converted to WebP (330 x 462)
-and renamed. These graphics remain under their original license and are
-excluded from the Wombo Combo Attribution and No-Sale License. This notice
-does not cover seasonal card artwork. The exact downloaded edition, its
-copyright notice and preferred editable source remain to be verified; the
-version 3.0 credit above records the published reference, not an assertion
-that the local files are that edition.
+Download: https://totalnonsense.com/download/vector-play-card-download/
 
-The GNU LGPL and GPL texts accompany the deck in COPYING.LESSER and COPYING.
-Before public distribution, preserve the exact original editable SVG source,
-record the conversion and any modifications, verify the applicable copyright
-notice and make the corresponding artwork source available under LGPL terms.
-Provide the author's standardized credit on a publicly accessible page and
-in the application information page, About screen or splash screen.
+The 52 standard card faces in Wombo Combo have been converted to WebP
+(330 × 462) and renamed. The artwork remains subject to LGPL 3.0, not
+the Wombo Combo Attribution and No-Sale License. The seasonal decks are
+not covered by this notice.
+
+The accompanying LGPL and GPL texts are in COPYING.LESSER and COPYING.
+Version 3.2 is the attribution identified by the maintainer. The exact
+original SVG archive and card variant have not yet been independently
+retrieved or compared. Preserve the unmodified upstream SVG source,
+record the conversion and make the corresponding artwork source available
+under LGPL terms before public distribution.

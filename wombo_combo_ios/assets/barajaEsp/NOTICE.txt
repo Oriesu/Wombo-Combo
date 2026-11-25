@@ -1,0 +1,13 @@
+# Spanish playing cards
+
+Baraja española completa.png (18 May 2014) — Basquetteur, based on work by
+Germarquezm, GnuBond (Aisleriot horse), and Wikipedia graphic labs
+(coats of arms of heraldic elements, heraldica española, and French blasons).
+Source: https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola_completa.png
+License: Creative Commons Attribution-ShareAlike 3.0 Unported
+https://creativecommons.org/licenses/by-sa/3.0/
+Changes: individual card faces and reverse cropped, resized and converted to
+WebP (70 × 108). The 48 card faces and reverse match the source visually.
+These 49 graphics are distributed under CC BY-SA 3.0, independently of
+the Wombo Combo Attribution and No-Sale License. This does not cover sounds
+or seasonal decks. No endorsement is implied.

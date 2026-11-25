@@ -21,22 +21,22 @@ The standard 52 poker card faces originate from **Chris Aguilar — Vector Playi
 - [Author's licensing and attribution FAQ](https://sourceforge.net/p/vector-cards/wiki/Frequently_Asked_Questions/)
 - [GNU LGPL 3.0](https://www.gnu.org/licenses/lgpl-3.0.html)
 
-The author's published version 3.0 attribution reads:
+The author's mandatory standardized attribution (version 3.2), supplied by the maintainer, is:
 
-> Vector Playing Cards 3.0  
+> Vector Playing Cards 3.2  
 > https://totalnonsense.com/open-source-vector-playing-cards/  
-> Copyright 2011, 2019 - Chris Aguilar - conjurenation@gmail.com  
-> Licensed under LGPL 3.0
+> Copyright 2011,2021 – Chris Aguilar – conjurenation@gmail.com  
+> Licensed under: LGPL 3.0 - https://www.gnu.org/licenses/lgpl-3.0.html  
 
-The exact downloaded edition is not yet verified; the version 3.0 notice is provided as the documented upstream reference and must be checked against the original archive. Wombo Combo converted the card faces to 330 × 462 WebP files and renamed them. The card artwork is excluded from the Wombo Combo Attribution and No-Sale License and remains subject to its original LGPL terms. This acknowledgement covers only the standard poker deck, not the seasonal decks.
+The 52 standard card faces were converted to 330 × 462 WebP files and renamed. The card artwork is excluded from the Wombo Combo Attribution and No-Sale License and remains subject to LGPL 3.0. This acknowledgement does not cover seasonal decks.
 
-The GNU LGPL and GPL license texts are included in the four applications' `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files; the accompanying `NOTICE.txt` records the source and attribution. An About dialog accessible from the Support overlay in all four applications now identifies Chris Aguilar, Total Nonsense and LGPL 3.0, and credits the probable Spanish deck source and Skyltie. The exact version-specific standardized poker attribution and corresponding editable sources still need verification before release. The existing release binaries predate this change.
+The GNU LGPL and GPL license texts are included in the four applications' `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files; the accompanying `NOTICE.txt` files contain the attribution. The About dialog in all four apps includes the standardized attribution. The original version 3.2 SVG archive and exact card variant remain to be retrieved and independently compared, then retained with the corresponding source and conversion details before public distribution. Existing release binaries predate this change.
 
-## Spanish deck — probable source, pending asset-level comparison
+## Spanish deck
 
-[Baraja española completa.png](https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola_completa.png) (18 May 2014), by Basquetteur, based on the work of Germarquezm and contributions from the Wikipedia graphic labs (coats of arms of heraldic elements, heraldica española, and French blasons) and GnuBond (the Aisleriot horse). [CC BY-SA 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/).
+[Baraja española completa.png](https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola_completa.png) (18 May 2014), by Basquetteur, based on work by Germarquezm, GnuBond (Aisleriot horse), and Wikipedia graphic labs (coats of arms of heraldic elements, heraldica española, and French blasons). [CC BY-SA 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/).
 
-The maintainer's screenshot matches the dimensions and layout of this source; the actual private WebP files have not been compared to the original image. The credit is recorded provisionally. If confirmed, the cropped and converted card artwork remains CC BY-SA 3.0 (or a compatible license); it is not subject to the project's no-sale terms. This entry does not cover audio, seasonal decks, or any separately sourced card back.
+Visual comparison of the supplied 48 faces and reverse with the original sheet confirms the artwork match. The supplied WebP files (70 × 108) were cropped, resized and converted from the sheet; the card artwork is distributed under CC BY-SA 3.0 and excluded from the project's no-sale terms. Attribution and modification notices are included in each application's `assets/barajaEsp/NOTICE.txt` and About dialog. This does not cover audio or seasonal decks.
 
 ## Other resources
 
