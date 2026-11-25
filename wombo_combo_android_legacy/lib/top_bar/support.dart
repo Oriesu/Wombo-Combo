@@ -83,6 +83,19 @@ class _SupportOverlay extends StatelessWidget {
         TextButton(
           onPressed: () => _openLink(context, 'https://www.youtube.com/@skyltie'),
           child: const Text('Skyltie')
+        ),
+        const Divider(),
+        TextButton(
+          onPressed: () => _openLink(context, 'https://www.flaticon.com/authors/magnific'),
+          child: const Text('Magnific')
+        ),
+        TextButton(
+          onPressed: () => _openLink(context, 'https://www.flaticon.com/authors/nikita-golubev'),
+          child: const Text('Nikita Golubev')
+        ),
+        TextButton(
+          onPressed: () => _openLink(context, 'https://www.flaticon.com/authors/aranagraphics'),
+          child: const Text('Aranagraphics')
         )
       ]
     );

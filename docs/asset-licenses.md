@@ -15,7 +15,7 @@ Updated 2026-11-25. Based on the maintainer's account of asset origins and curre
 | assets/fichas | Maintainer-created artwork | Original creation confirmed by maintainer. |
 | assets/icons | AI-generated or manually edited emoji-based artwork, original AI images and [Flaticon](https://www.flaticon.es/) derivatives | SVG Repo was ruled out by maintainer. Identify Flaticon-derived icons (including 123 and casino roulette) and resolve redistribution under [terms](https://www.flaticon.es/legal). Unicode symbols are not the same as licensed glyph artwork; confirm source artwork for manually edited emoji images. |
 | assets/memory | AI-generated | Reported original; confirm no protected source inputs. |
-| assets/players | Adaptations of [Flaticon](https://www.flaticon.es/) images | [Terms](https://www.flaticon.es/legal) restrict redistribution including derivatives; replace or obtain explicit permission. |
+| assets/players | Modified Flaticon artwork; ten original items and three authors confirmed by maintainer | See the [player avatar source register](#player-avatar-source-register). Credits added; seven origins and independent redistribution rights remain unresolved. |
 | assets/poker | [Total Nonsense](https://totalnonsense.com/download/vector-play-card-download/), Chris Aguilar — Vector Playing Cards 3.2 attribution supplied by maintainer | LGPL 3.0; 52 standard WebP faces excluded from project no-sale license. Standardized 3.2 attribution in CREDITS.md, four NOTICE.txt files and About dialogs. Exact original SVG archive and variant still to be obtained, compared and retained with conversion details. Seasonal decks excluded. |
 | assets/qrs | Maintainer-generated QR codes | Retain subject to destination and any embedded brand artwork; avoid private payment metadata. |
 | assets/ruletas | Animation by Juan González Naranjo (Skyltie), commissioned by maintainer | Written message authorizes publication in the repository with appropriate credit, in the non-commercial redistribution context presented to the author. See [CREDITS.md](../CREDITS.md). Keep evidence private; no broader commercial sublicensing inferred. |
@@ -28,3 +28,24 @@ Third-party bundled fonts and dependencies are subject to their own notices. Mat
 Current source edits do not remove earlier copies from Git history, draft release binaries or other distributed builds. After replacements, review history, release assets and native derivatives before changing visibility. Keep original purchase receipts and private correspondence outside the public repository. Record per-resource author, URL, license/version, modification and attribution requirements. Do not attach private receipts.
 
 The maintainer has not identified the exact source files for all derivative artwork. No third-party rights are claimed by this document.
+
+## Player avatar source register
+
+Author identities confirmed by the maintainer; original item links retained below. These are modified Flaticon resources, not material licensed under Wombo Combo's no-sale terms.
+
+| File (in each application's `assets/players/`) | Original item | Author |
+| --- | --- | --- |
+| `aguardiente.webp` | [aguardiente_1938830](https://www.flaticon.com/free-icon/aguardiente_1938830) | [Magnific](https://www.flaticon.com/authors/magnific) |
+| `limoncello.webp` | [limoncello_2858487](https://www.flaticon.com/free-icon/limoncello_2858487) | [Magnific](https://www.flaticon.com/authors/magnific) |
+| `orujo.webp` | [orujo_2816860](https://www.flaticon.com/free-icon/orujo_2816860) | [Magnific](https://www.flaticon.com/authors/magnific) |
+| `rum.webp` | [rum_920524](https://www.flaticon.com/free-icon/rum_920524) | [Magnific](https://www.flaticon.com/authors/magnific) |
+| `wine-bottle.webp` | [wine-bottle_763031](https://www.flaticon.com/free-icon/wine-bottle_763031) | [Magnific](https://www.flaticon.com/authors/magnific) |
+| `vodka.webp` | [vodka_920522](https://www.flaticon.com/free-icon/vodka_920522) | [Magnific](https://www.flaticon.com/authors/magnific) |
+| `gin-tonic.webp` | [gin-tonic_920536](https://www.flaticon.com/free-icon/gin-tonic_920536) | [Magnific](https://www.flaticon.com/authors/magnific) |
+| `sangria.webp` | [sangria_920558](https://www.flaticon.com/free-icon/sangria_920558) | [Magnific](https://www.flaticon.com/authors/magnific) |
+| `champagne.webp` | [champagne_1425518](https://www.flaticon.com/free-icon/champagne_1425518) | [Nikita Golubev](https://www.flaticon.com/authors/nikita-golubev) |
+| `amaretto-sour.webp` | [amaretto-sour_15350101](https://www.flaticon.com/free-icon/amaretto-sour_15350101) | [Aranagraphics](https://www.flaticon.com/authors/aranagraphics) |
+
+Seven remaining files: `anis.webp`, `cerveza-negra.webp`, `conac.webp`, `mojito.webp`, `sidra.webp`, `vermut.webp`, `whiskey.webp`. The maintainer suspects their original items were removed; removal and authorship are not independently established.
+
+The [free-license certificate](https://www.flaticon.com/license/license.pdf) and [terms](https://www.flaticon.com/legal/) require author and platform attribution for free downloads; the certificate specifies a combined credit. The maintainer requested author names only in visible credits, linked to their profiles on the platform. This is not a confirmation that the requested presentation satisfies the free license. Verify the original download licenses (including any Premium exemption) and complete the necessary attribution before release. The license also restricts offering downloadable resources or derivatives; public repository redistribution remains unresolved for all affected assets.

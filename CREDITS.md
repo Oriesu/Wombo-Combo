@@ -38,6 +38,14 @@ The GNU LGPL and GPL license texts are included in the four applications' `asset
 
 Visual comparison of the supplied 48 faces and reverse with the original sheet confirms the artwork match. The supplied WebP files (70 × 108) were cropped, resized and converted from the sheet; the card artwork is distributed under CC BY-SA 3.0 and excluded from the project's no-sale terms. Attribution and modification notices are included in each application's `assets/barajaEsp/NOTICE.txt` and About dialog. This does not cover audio or seasonal decks.
 
+## Player avatar illustrations
+
+- [Magnific](https://www.flaticon.com/authors/magnific): aguardiente, limoncello, orujo, rum, wine-bottle, vodka, gin-tonic, sangria.
+- [Nikita Golubev](https://www.flaticon.com/authors/nikita-golubev): champagne.
+- [Aranagraphics](https://www.flaticon.com/authors/aranagraphics): amaretto-sour.
+
+These are the ten source authors identified by the maintainer. The seven remaining avatar sources are unverified. See the [media provenance review](docs/asset-licenses.md#player-avatar-source-register) for item links, license requirements and unresolved redistribution rights. Attribution alone is not a redistribution grant.
+
 ## Other resources
 
 Original artwork and AI-assisted artwork are described in the [media provenance review](docs/asset-licenses.md). Third-party artwork and dependencies remain subject to their respective terms. Additional credits will be added as original sources are verified.
