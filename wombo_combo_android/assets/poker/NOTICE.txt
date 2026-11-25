@@ -1,20 +1,33 @@
 # Standard poker deck
 
-Original author: Copyright 2011 - Chris Aguilar
-Vectorized Playing Cards 1.3 - http://code.google.com/p/vectorized-playing-cards/
+Vector Playing Cards / Vectorized Playing Cards — Chris Aguilar (Total Nonsense)
+Download source confirmed by the maintainer:
+https://totalnonsense.com/download/vector-play-card-download/
+Project: https://totalnonsense.com/open-source-vector-playing-cards/
+Original project and licensing FAQ:
+https://sourceforge.net/projects/vector-cards/
+https://sourceforge.net/p/vector-cards/wiki/Frequently_Asked_Questions/
 
-Modified by: Copyright 2014 - Amit Portnoy
-CardForest Decks source - https://github.com/CardForest/seeds
-The CardForest project - http://www.cardforest.com
+Licensed under GNU LGPL 3.0:
+https://www.gnu.org/licenses/lgpl-3.0.html
 
-Licensed under GNU LGPL 3.0 - https://www.gnu.org/licenses/lgpl-3.0.html
+Upstream version 3.0 attribution, as published by the author:
+Vector Playing Cards 3.0
+https://totalnonsense.com/open-source-vector-playing-cards/
+Copyright 2011, 2019 - Chris Aguilar - conjurenation@gmail.com
+Licensed under LGPL 3.0
 
-Wombo Combo uses the 52 standard card faces from CardForest, converted to WebP and renamed for the application. They remain under LGPL 3.0, not the Wombo Combo Attribution and No-Sale License. This notice does not cover the seasonal decks.
+Wombo Combo includes 52 standard card faces converted to WebP (330 x 462)
+and renamed. These graphics remain under their original license and are
+excluded from the Wombo Combo Attribution and No-Sale License. This notice
+does not cover seasonal card artwork. The exact downloaded edition, its
+copyright notice and preferred editable source remain to be verified; the
+version 3.0 credit above records the published reference, not an assertion
+that the local files are that edition.
 
-Upstream CardForest images and attribution:
-https://github.com/CardForest/seeds/tree/2b1367a73de837dd9d39aee53cf18a6db0b92528/decks/standard/images
-https://github.com/CardForest/seeds/blob/2b1367a73de837dd9d39aee53cf18a6db0b92528/README.md
-Original editable SVG and PNG archives (version 1.3):
-https://code.google.com/archive/p/vector-playing-cards/downloads
-
-The accompanying GNU LGPL and GPL texts are provided in COPYING.LESSER and COPYING. Retain copyright notices and applicable source availability and redistribution conditions. The sources and precise conversion process must be verified and preserved for release compliance.
+The GNU LGPL and GPL texts accompany the deck in COPYING.LESSER and COPYING.
+Before public distribution, preserve the exact original editable SVG source,
+record the conversion and any modifications, verify the applicable copyright
+notice and make the corresponding artwork source available under LGPL terms.
+Provide the author's standardized credit on a publicly accessible page and
+in the application information page, About screen or splash screen.

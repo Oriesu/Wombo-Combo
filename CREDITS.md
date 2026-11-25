@@ -14,24 +14,23 @@ The maintainer reports that the original source of the modified sound effects wa
 
 ## Standard poker deck
 
-Original author: Copyright 2011 - Chris Aguilar
-Vectorized Playing Cards 1.3 - http://code.google.com/p/vectorized-playing-cards/
+The standard 52 poker card faces originate from **Chris Aguilar — Vector Playing Cards / Vectorized Playing Cards (Total Nonsense)**, confirmed by the maintainer.
 
-Modified by: Copyright 2014 - Amit Portnoy
-CardForest Decks source - https://github.com/CardForest/seeds
-The CardForest project - http://www.cardforest.com
+- [Original download](https://totalnonsense.com/download/vector-play-card-download/)
+- [Project page](https://totalnonsense.com/open-source-vector-playing-cards/)
+- [Author's licensing and attribution FAQ](https://sourceforge.net/p/vector-cards/wiki/Frequently_Asked_Questions/)
+- [GNU LGPL 3.0](https://www.gnu.org/licenses/lgpl-3.0.html)
 
-Licensed under GNU LGPL 3.0 - https://www.gnu.org/licenses/lgpl-3.0.html
+The author's published version 3.0 attribution reads:
 
-Wombo Combo uses the 52 standard card faces from CardForest, converted to WebP and renamed for the application. They remain under LGPL 3.0, not the Wombo Combo Attribution and No-Sale License. This notice does not cover the seasonal decks.
+> Vector Playing Cards 3.0  
+> https://totalnonsense.com/open-source-vector-playing-cards/  
+> Copyright 2011, 2019 - Chris Aguilar - conjurenation@gmail.com  
+> Licensed under LGPL 3.0
 
-Upstream CardForest images and attribution:
-https://github.com/CardForest/seeds/tree/2b1367a73de837dd9d39aee53cf18a6db0b92528/decks/standard/images
-https://github.com/CardForest/seeds/blob/2b1367a73de837dd9d39aee53cf18a6db0b92528/README.md
-Original editable SVG and PNG archives (version 1.3):
-https://code.google.com/archive/p/vector-playing-cards/downloads
+The exact downloaded edition is not yet verified; the version 3.0 notice is provided as the documented upstream reference and must be checked against the original archive. Wombo Combo converted the card faces to 330 × 462 WebP files and renamed them. The card artwork is excluded from the Wombo Combo Attribution and No-Sale License and remains subject to its original LGPL terms. This acknowledgement covers only the standard poker deck, not the seasonal decks.
 
-The accompanying GNU LGPL and GPL texts are provided in the four applications' `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files. Retain copyright notices and applicable source availability and redistribution conditions. The sources and precise conversion process must be verified and preserved for release compliance.
+The GNU LGPL and GPL license texts are included in the four applications' `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files; the accompanying `NOTICE.txt` records the source and attribution. Before public distribution, preserve the exact editable SVG sources, conversion details and any modifications, confirm the original copyright notice, and provide the corresponding source and the standardized attribution on a publicly accessible page and in the app information page, About screen or splash screen.
 
 ## Other resources
 
