@@ -52,6 +52,41 @@ class _SupportOverlay extends StatelessWidget {
     }
   }
 
+  void _showCredits(BuildContext context) {
+    showAboutDialog(
+      context: context,
+      applicationName: 'Wombo Combo',
+      children: [
+        const Text('Vector Playing Cards — Chris Aguilar'),
+        const Text('GNU LGPL 3.0'),
+        TextButton(
+          onPressed: () => _openLink(context, 'https://totalnonsense.com/open-source-vector-playing-cards/'),
+          child: const Text('Total Nonsense')
+        ),
+        TextButton(
+          onPressed: () => _openLink(context, 'https://www.gnu.org/licenses/lgpl-3.0.html'),
+          child: const Text('LGPL 3.0')
+        ),
+        const Divider(),
+        const Text('Baraja española completa — Basquetteur, Germarquezm, GnuBond & Wikimedia graphic labs'),
+        TextButton(
+          onPressed: () => _openLink(context, 'https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola_completa.png'),
+          child: const Text('Wikimedia Commons')
+        ),
+        TextButton(
+          onPressed: () => _openLink(context, 'https://creativecommons.org/licenses/by-sa/3.0/'),
+          child: const Text('CC BY-SA 3.0')
+        ),
+        const Divider(),
+        const Text('Roulette animation — Juan González Naranjo (Skyltie)'),
+        TextButton(
+          onPressed: () => _openLink(context, 'https://www.youtube.com/@skyltie'),
+          child: const Text('Skyltie')
+        )
+      ]
+    );
+  }
+
   Widget _qr(BuildContext context, String path, String description, String url, double dimension) {
     return Semantics(
       link: true,
@@ -137,6 +172,14 @@ class _SupportOverlay extends StatelessWidget {
                         }
                       ),
                       const SizedBox(height: 18),
+                      TextButton.icon(
+                        onPressed: () => _showCredits(context),
+                        icon: Icon(Icons.info_outline, size: LayoutMetrics.icon(context, 23)),
+                        label: Text(MaterialLocalizations.of(context).aboutListTileTitle('Wombo Combo')),
+                        style: TextButton.styleFrom(
+                          foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white
+                        )
+                      ),
                       TextButton.icon(
                         onPressed: () => _openLink(context, _linktreeUrl),
                         icon: Icon(Icons.link_rounded, size: LayoutMetrics.icon(context, 23)),

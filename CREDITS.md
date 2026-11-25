@@ -30,7 +30,13 @@ The author's published version 3.0 attribution reads:
 
 The exact downloaded edition is not yet verified; the version 3.0 notice is provided as the documented upstream reference and must be checked against the original archive. Wombo Combo converted the card faces to 330 × 462 WebP files and renamed them. The card artwork is excluded from the Wombo Combo Attribution and No-Sale License and remains subject to its original LGPL terms. This acknowledgement covers only the standard poker deck, not the seasonal decks.
 
-The GNU LGPL and GPL license texts are included in the four applications' `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files; the accompanying `NOTICE.txt` records the source and attribution. Before public distribution, preserve the exact editable SVG sources, conversion details and any modifications, confirm the original copyright notice, and provide the corresponding source and the standardized attribution on a publicly accessible page and in the app information page, About screen or splash screen.
+The GNU LGPL and GPL license texts are included in the four applications' `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files; the accompanying `NOTICE.txt` records the source and attribution. An About dialog accessible from the Support overlay in all four applications now identifies Chris Aguilar, Total Nonsense and LGPL 3.0, and credits the probable Spanish deck source and Skyltie. The exact version-specific standardized poker attribution and corresponding editable sources still need verification before release. The existing release binaries predate this change.
+
+## Spanish deck — probable source, pending asset-level comparison
+
+[Baraja española completa.png](https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola_completa.png) (18 May 2014), by Basquetteur, based on the work of Germarquezm and contributions from the Wikipedia graphic labs (coats of arms of heraldic elements, heraldica española, and French blasons) and GnuBond (the Aisleriot horse). [CC BY-SA 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/).
+
+The maintainer's screenshot matches the dimensions and layout of this source; the actual private WebP files have not been compared to the original image. The credit is recorded provisionally. If confirmed, the cropped and converted card artwork remains CC BY-SA 3.0 (or a compatible license); it is not subject to the project's no-sale terms. This entry does not cover audio, seasonal decks, or any separately sourced card back.
 
 ## Other resources
 
