@@ -130,8 +130,8 @@ android {
         applicationId = "com.javiersanchez.wombo_combo"
         minSdk = flutter.minSdkVersion
         targetSdk = 36
-        versionCode = 85
-        versionName = "3.0.0"
+        versionCode = 86
+        versionName = "3.0.1"
     }
 
     signingConfigs {
