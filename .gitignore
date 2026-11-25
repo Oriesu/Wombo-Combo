@@ -69,3 +69,5 @@ play_listing_review*.json
 
 # Local release artifacts
 /releases/
+.vercel
+.env*
