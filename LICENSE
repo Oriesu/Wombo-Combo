@@ -1,17 +1,48 @@
-Wombo Combo — All rights reserved
+Wombo Combo Attribution and No-Sale License
 
-Copyright is retained by the respective rights holders.
+Copyright (c) 2026 Oriesu and Wombo Combo contributors
 
-Except where expressly stated otherwise, no license is granted to copy, modify,
-distribute, sell, sublicense or otherwise exploit the Wombo Combo source code,
-translations, artwork, audio or other materials beyond rights provided by
-applicable law and the terms of the hosting platform. Public availability of
-this repository does not constitute an open-source license.
+1. Scope and permissions
 
-Permission is granted to submit proposed improvements, proofreading and bug
-reports through the project's GitHub contribution channels. This does not grant
-permission to redistribute the application or its assets outside those channels.
+Permission is granted, free of charge, to use, copy, study, modify and share
+the original Wombo Combo source code, documentation and localization material
+covered by this license, including modified versions, subject to the
+conditions below. These permissions apply only to materials for which the
+licensor has authority to grant them.
 
-Third-party materials, dependencies and trademarks remain subject to their own
-licenses and rights. Nothing in this notice overrides those terms or claims
-ownership of third-party materials.
+2. Attribution
+
+When distributing the covered materials or a substantial portion of them,
+in source or binary form, you must retain the original copyright notices,
+include this license, and give clear, reasonable credit to Oriesu and the
+Wombo Combo contributors, with a link to the original project where practical:
+
+https://github.com/Oriesu/Wombo-Combo
+
+If you distribute a modified version, identify it as modified. Do not imply
+that the original authors endorse your version or present it as an official
+release.
+
+3. No sale
+
+You may not sell, license for a fee, or require payment in exchange for access
+to or distribution of the covered materials, or copies or modified versions
+of them, without prior written permission from the relevant rights holders.
+This condition does not prevent the rights holders from distributing or
+commercializing their own work or separately authorizing others to do so.
+
+4. Third-party rights and branding
+
+Artwork, audio, fonts, branding and other separately licensed materials are
+not covered unless expressly identified as subject to this license. Third-party
+materials and dependencies remain subject to their own licenses. No trademark
+rights or permission to imply endorsement are granted.
+
+5. Disclaimer
+
+THE COVERED MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+TO THE EXTENT PERMITTED BY LAW, THE AUTHORS AND COPYRIGHT HOLDERS SHALL NOT
+BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE MATERIALS
+OR THEIR USE.

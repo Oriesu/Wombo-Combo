@@ -34,3 +34,11 @@ Use the [run and release scripts](docs/scripts.md) to build the applications, st
 All validation runs locally on the development machines. Run the relevant local checks before publishing.
 
 Signing credentials, machine-specific settings and compiled release artifacts belong in local storage, not in Git. Release artifacts are collected in the ignored `releases/` directory and may optionally be published to the rolling GitHub Release using `--release`.
+
+## License and contributions
+
+Original Wombo Combo source code, documentation and localization contributions are available under the [Wombo Combo Attribution and No-Sale License](LICENSE). You may use, copy, modify and share the licensed materials, including modified versions, provided that you preserve the original attribution and license notices, identify modifications and do not sell the materials or charge for access to them without written permission. This is a custom source-available license, not an open-source license.
+
+Artwork, audio, fonts, branding and other separately licensed materials are not covered by this grant unless explicitly identified as covered by this license. Third-party materials and dependencies remain subject to their respective licenses; media redistribution rights are still being reviewed. No trademark rights or endorsement are granted.
+
+Proofreading, translation corrections and cultural review are particularly appreciated. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
