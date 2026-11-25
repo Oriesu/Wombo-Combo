@@ -1,0 +1,562 @@
+{
+  "@@locale": "ti",
+  "enterName": "በጃኹም ስም ኣእትዉ",
+  "duplicateName": "እዚ ስም ድሮ ኣሎ",
+  "nameTooLong": "እቲ ስም ካብ 15 ፊደላት ክነውሕ ኣይክእልን",
+  "gameYoNunca": "ፈጺመ ኣይ...",
+  "gameMostLikely": "መን እዩ ዝያዳ ክ...?",
+  "gameTerribleDecisions": "ሕማቕ ውሳነታት",
+  "gameHorseRace": "ውድድር ፈረስ",
+  "gameTruthDare": "ሓቂ ወይ ብድሆ",
+  "game321Drink": "3, 2, 1... ስተ!",
+  "gameDrinkRoulette": "ሩሌት መስተ",
+  "adultWarning": "እዚ ኣፕ ንዓበይቲ ዝምልከቱ ጉዳያትን ናይ ኣልኮል መወከሲታትን ይሓዝ። ንዓበይቲ ጥራይ እዩ",
+  "addNamesHint": "ስማት ወስኽ",
+  "add": "ወስኽ",
+  "addNamesUnlockModes": "ተወሳኺ ሞዳት፣ ብድሆታትን ሕቶታትን ንምኽፋት ተጻወትቲ ወስኹ",
+  "discards": "ዝተደርበዩ ካርድታት",
+  "empty": "ባዶ",
+  "placeYourBets": "ውርርድኩም ኣንብሩ!",
+  "deck": "ጥርናፈ ካርድ",
+  "deckCards": "{count, plural, =0{0 ካርድ} =1{1 ካርድ} other{{count} ካርድ}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "እንደገና ተጻወት",
+  "drawCard": "ካርድ ውሰድ",
+  "raceAboutToStart": "እቲ ውድድር ክጅምር እዩ!",
+  "betOnWinningHorse": "ኣብቲ ክዕወት እዩ እትብሎ ፈረስ ተወራረድ",
+  "startRace": "ውድድር ጀምር",
+  "back": "ተመለስ",
+  "suitOros": "ሳንቲም",
+  "suitCopas": "ኩባያታት",
+  "suitEspadas": "ሰይፍታት",
+  "suitBastos": "ዱላታት",
+  "turnOf": "ተራ:",
+  "drinkForEachMissing": "ንነፍሲ ወከፍ ዘይበልካዮ ስተ",
+  "nextPlayer": "ዝቕጽል ተጻዋታይ",
+  "thoseWhoDidDrink": "እቶም ዝገበርዎ ወይ ኣብኦም ዝተገብረ ይስተዩ! 🍻",
+  "yoNuncaUpper": "ፈጺመ ኣይ...",
+  "mostLikelyUpper": "መን እዩ ዝያዳ ክ...?",
+  "whatDoYouPreferUpper": "ኣየናይ ትመርጽ?",
+  "choose": "ምረጽ:",
+  "truthUpper": "ሓቂ",
+  "dareUpper": "ብድሆ",
+  "playersLabel": "ተጻወትቲ:",
+  "nextChallenge": "ዝቕጽል ብድሆ",
+  "viewTeams": "ጋንታታት ርአ",
+  "teams": "ጋንታታት",
+  "blueTeam": "ሰማያዊ ጋንታ",
+  "redTeam": "ቀይሕ ጋንታ",
+  "managePlayers": "ተጻወትቲ ኣመሓድር",
+  "managePlayersButton": "ተጻወትቲ ኣመሓድር",
+  "playerNameHint": "ስም ተጻዋታይ",
+  "currentPlayers": "ሕጂ ዘለዉ ተጻወትቲ ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "ለውጥታት ብኣውቶማቲክ ይዕቀቡ",
+  "playersReady": "{count, plural, =1{1 ተጻዋታይ ድሉው} other{{count} ተጻወትቲ ድሉዋት}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "ሕጊ",
+  "cellChallengeTitle": "ብድሆ",
+  "cellGeekQuestionTitle": "ናይ geek ሕቶ",
+  "everyoneAnswers": "ኩሉ ይምልስ",
+  "selectedPlayerDrinks": "ዝተመርጸ ተጻዋታይ ይስተ",
+  "truthTitle": "ሓቂ",
+  "everyoneFinishesDrink": "ኩሉ መስተኡ ይውድእ!",
+  "drinkTitle": "ስተ!",
+  "cheers": "ጥዕና 🍻",
+  "drinkActionTitle": "ስተ ወድእ!",
+  "preferenceTitle": "ኣየናይ ትመርጽ?",
+  "preferenceExplanation": "ኩሉ ይምልስ፤ ውሑዳት ይስተዩ",
+  "communistRoundContent": "ኮሙኒስት ዙር ☭: ሓደ ተጻዋታይ ክሰቲ እንተለዎ፣ ኩሉ ይስተ",
+  "communistRoundTitle": "ኮሙኒስት ዙር!",
+  "everyoneDrinks": "ኩሉ ይስተ!",
+  "cellLabel": "ሳጹን:",
+  "wait": "ተጸበ...",
+  "tapDiceToRoll": "ዳይስ ጠውቕ\nንምድርባይ",
+  "tapAnywhereToContinue": "ንምቕጻል ኣብ ዝኾነ ቦታ ጠውቕ",
+  "cellNumber": "ሳጹን {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "ታይመር ጀምር",
+  "secondsRemaining": "ካልኢት ተሪፉ",
+  "skipTimer": "ታይመር ዝለል",
+  "timeUp": "ግዜ ወዲኡ!",
+  "continueButton": "ቀጽል",
+  "congratulations": "እንቋዕ ሓጎሰካ!",
+  "playerWon": "{player} እቲ ጸወታ ተዓዊቱ",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Combo ስለ ዝተጻወትኩም የቐንየልና!",
+  "noBetsYet": "ገና ውርርድ የለን",
+  "myBets": "ውርርደይ:",
+  "rouletteRed": "ቀይሕ",
+  "rouletteBlack": "ጸሊም",
+  "rouletteGreen": "ቀጠልያ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "ጽምዲ",
+  "rouletteOdd": "ትርፊ",
+  "rouletteFirstDozen": "1ይ ደርዘን",
+  "rouletteSecondDozen": "2ይ ደርዘን",
+  "rouletteThirdDozen": "3ይ ደርዘን",
+  "rouletteColumnOne": "ዓምዲ 1",
+  "rouletteColumnTwo": "ዓምዲ 2",
+  "rouletteColumnThree": "ዓምዲ 3",
+  "roulettePayoutTwoToOne": "2 ን 1",
+  "rouletteRedUpper": "ቀይሕ",
+  "rouletteBlackUpper": "ጸሊም",
+  "rouletteEvenUpper": "ጽምዲ",
+  "rouletteOddUpper": "ትርፊ",
+  "sipCount": "{count, plural, =1{1 ምጥጣይ} other{{count} ምጥጣይ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 ብርጭቆ} other{{count} ብርጭቆ}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{1 ምጥጣይ ንምዕዳል ይዕወት} other{{count} ምጥጣይ ንምዕዳል ይዕወት}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ምጥጣይ ስተ} other{{count} ምጥጣይ ስተ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{1 ብርጭቆ ንምዕዳል ይዕወት} other{{count} ብርጭቆ ንምዕዳል ይዕወት}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{1 ብርጭቆ ስተ} other{{count} ብርጭቆ ስተ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ለውጢ የለን",
+  "betCount": "{count, plural, =1{1 ውርርድ} other{{count} ውርርድ}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "ቀዳማይ ተጻዋታይ",
+  "previous": "ቀዳማይ",
+  "lastPlayer": "መወዳእታ ተጻዋታይ",
+  "next": "ዝቕጽል",
+  "spinRoulette": "ሩሌት ኣዙር",
+  "rouletteResult": "ውጽኢት ሩሌት",
+  "rouletteColorResult": "ሕብሪ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "ንምዝላል ጠውቕ",
+  "homeWidgetFirstLaunch": "widget ንምንቃሕ እቲ app ሓንሳብ ክፈቶ",
+  "bugReportTitle": "ጌጋ ሪፖርት ግበሩ",
+  "bugReportTypeLabel": "ዓይነት ጌጋ",
+  "bugReportCategoryTranslation": "ትርጉም",
+  "bugReportCategoryFunctionality": "ኣሰራርሓ",
+  "bugReportCategoryOther": "ካልእ",
+  "bugReportAdditionalInfoLabel": "ተወሳኺ ሓበሬታ",
+  "bugReportAdditionalInfoHint": "እንታይ ኮይኑ? እንታይ ክኸውን ትጽቢት ጌርኩም?",
+  "bugReportDiagnosticsNote": "ቴክኒካዊ ሓበሬታ ናይዚ ስክሪን ብኣውቶማቲክ ይካተት። ኣስማት ተጻወትቲ ኣይካተትን።",
+  "bugReportSend": "ሪፖርት ስደዱ",
+  "bugReportSending": "ይስደድ ኣሎ…",
+  "bugReportSent": "ሪፖርት ብዓወት ተላኢኹ",
+  "bugReportSendFailedCopied": "ክስደድ ኣይከኣለን። ሪፖርት ናብ clipboard ተቐዲሑ።",
+  "bugReportSendFailed": "ሪፖርት ክስደድ ኣይከኣለን",
+  "supportOnlineProjects": "ፕሮጀክታተይ ኣብ ኢንተርነት ንኽቕጽሉ ክትሕግዙኒ ትኽእሉ ኢኹም!",
+  "supportOtherProjects": "ካልኦት ፕሮጀክታት",
+  "enableDarkMode": "ጸሊም ሞድ ኣብርህ",
+  "disableDarkMode": "ጸሊም ሞድ ኣጥፍእ",
+  "fortuneWheel": "መንኰራኵር ዕድል",
+  "achievementsTitle": "ዓወታት",
+  "achievementsRefreshProgress": "ምዕባለ ምሕዳስ",
+  "achievementsLoadError": "ምዕባለ ክጽዕን ኣይከኣለን።",
+  "achievementsCount": "{completed} ካብ {total} ተኸፊቱ",
+  "achievementsUnlocked": "ተኸፊቱ ኣሎ።",
+  "achievementsLocked": "ተዓጽዩ ኣሎ።",
+  "achievementsPlayUnavailable": "Google Play Games ኣይተረኽበን። ዓወታትኩም ኣብዚ ክትዕዘቡ ትኽእሉ ኢኹም።",
+  "supportOpenLinkFailed": "ነቲ ሊንክ ክኸፍቶ ኣይከኣለን።",
+  "supportProjectTooltip": "ነቲ ፕሮጀክት ምድጋፍ",
+  "privacyOptionsTooltip": "ናይ ብሕትውና ኣማራጺታት",
+  "volumeTooltip": "ጥራዝ",
+  "gameBoardNotConfigured": "ጌጋ፡ ቦርድ ኣይተዋቕረን።",
+  "webLoadGamesFailed": "ጸወታታት ክጽዕን ኣይከኣለን። ምትእስሳርካ መርምር።",
+  "appStartupFailed": "Wombo Combo.\n{error} ክጅምር ኣይከኣለን",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo መጽሓፍ ሕጊ",
+  "achievementDescription_wombo_combo_rulebook": "ነፍሲ ወከፍ ሕጊ ርኸቦ።",
+  "achievementTitle_team_challenge_champion": "ሻምፕዮን ጋንታ ብድሆ",
+  "achievementDescription_team_challenge_champion": "ነፍሲ ወከፍ ናይ ጋንታ ብድሆ ርኸቦ።",
+  "achievementTitle_terrible_decisions_expert": "ዘስካሕክሕ ውሳነታት ክኢላ",
+  "achievementDescription_terrible_decisions_expert": "ነፍሲ ወከፍ ዘስካሕክሕ ውሳነ ርኸቦ።",
+  "achievementTitle_truth_seeker": "ሓቂ ወይ ድፍረት፡ ደላዪ ሓቂ",
+  "achievementDescription_truth_seeker": "ኩሉ ሓቂ ርኸቦ።",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo ጂክ",
+  "achievementDescription_wombo_combo_geek": "ነፍሲ ወከፍ ሕቶ ጂክ ርኸብዎ።",
+  "achievementTitle_most_likely_legend": "ዝያዳ ተኽእሎ ዘለዎ ኣፈ ታሪኽ",
+  "achievementDescription_most_likely_legend": "ነፍሲ ወከፍ Most Likely ዝብል ምልክት ርኸብ።",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ታሕተዋይ ንላዕሊ",
+  "achievementDescription_wombo_combo_bottoms_up": "ነፍሲ ወከፍ ናይ መስተ ምልክት ርኸብ።",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo ሻምፕዮን",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo ዝብል ጸወታ ውድኡ።",
+  "achievementTitle_roulette_place_your_bets": "ሩሌት፡ ውርርድካ ኣቐምጥ",
+  "achievementDescription_roulette_place_your_bets": "ሓንሳብ ሩሌት ተጻወት።",
+  "achievementTitle_roulette_master_of_gambling": "ሩሌት፡ መምህር ቁማር",
+  "achievementDescription_roulette_master_of_gambling": "ኣብ ዜሮ ሩሌት ውርርድ ተዓወቱ።",
+  "achievementTitle_daredevil_100": "ሓቂ ወይ ድፍረት፡ ዳርዴቪል",
+  "achievementDescription_daredevil_100": "100 ደፋራት ርኸቡ።",
+  "achievementTitle_daredevil_all": "ሓቂ ይኹን ድፍረት፡ ዳሬድቪል ዳግማዊ",
+  "achievementDescription_daredevil_all": "ኩሉ ድፍረት ርኸቦ።",
+  "achievementTitle_countdown_100": "3 2 1 መስተ: ሮኪ",
+  "achievementDescription_countdown_100": "100 ቁጽሪ ንድሕሪት ዝምለሱ ምልክታት ርኸቡ።",
+  "achievementTitle_countdown_300": "3 2 1 መስተ፡ ክኢላ",
+  "achievementDescription_countdown_300": "300 ቁጽሪ ንድሕሪት ዝምለሱ ምልክታት ርኸቡ።",
+  "achievementTitle_countdown_all": "3 2 1 መስተ፡ ኣፈ ታሪኽ",
+  "achievementDescription_countdown_all": "ነፍሲ ወከፍ ቁጽሪ ምምላስ ዝብል ምልክት ርኸብ።",
+  "achievementTitle_never_100": "ፈጺመ ኣይፈልጥን: ሮኪ",
+  "achievementDescription_never_100": "100 ፈጺመ ኣይፈልጥን ዝብል ምልክታት ርኸብ።",
+  "achievementTitle_never_300": "ፈጺመ ኣይፈልጥን እየ: ስሩዕ",
+  "achievementDescription_never_300": "300 ፈጺመ ኣይፈልጥን ዝብል ምልክታት ርኸብ።",
+  "achievementTitle_never_500": "ፈጺመ ኣይፈልጥን እየ: ክኢላ",
+  "achievementDescription_never_500": "500 ፈጺመ ኣይፈልጥን ዝብል ምልክታት ርኸብ።",
+  "achievementTitle_never_all": "ፈጺመ ኣይፈልጥን እየ: ኣፈ ታሪኽ",
+  "achievementDescription_never_all": "ነፍሲ ወከፍ ፈጺመ ኣይፈልጥን ዝብል ምልክት ርኸብ።",
+  "achievementTitle_horse_race_played": "ውድድር ፈረስ፡ መበገሲ መስመር",
+  "achievementDescription_horse_race_played": "ውድድር ፈረስ ጀምር።",
+  "achievementTitle_horse_race_four_suits": "ውድድር ፈረስ፡ ኣርባዕተ ስረ",
+  "achievementDescription_horse_race_four_suits": "ብነፍሲ ወከፍ ካብተን ኣርባዕተ ኮስትሞታት ተዓወተ።",
+  "achievementTitle_generic_never_played": "ፈጺመ ኣይፈልጥን: ቀዳማይ ዙርያ",
+  "achievementDescription_generic_never_played": "Play ፈጺመ ኣይፈልጥን እየ።",
+  "achievementTitle_generic_most_likely_played": "ዝያዳ ተኽእሎ ዘለዎ: ቀዳማይ ምርጫ",
+  "achievementDescription_generic_most_likely_played": "Play Most Likely.",
+  "achievementTitle_generic_terrible_played": "ዘስካሕክሕ ውሳነታት፡ ተሪር ምርጫ",
+  "achievementDescription_generic_terrible_played": "ዘስካሕክሕ ውሳነታት ተጻወት።",
+  "achievementTitle_generic_truth_dare_played": "ሓቂ ድዩ ድፍረት: ስጉምትኻ",
+  "achievementDescription_generic_truth_dare_played": "ሓቂ ወይ ድፍረት ተጻወት።",
+  "achievementTitle_generic_321_played": "3 2 1 መስተ: ቁጽሪ ንድሕሪት ተጀሚሩ",
+  "achievementDescription_generic_321_played": "ጸወታ 3 2 1.",
+  "achievementTitle_generic_teams_played": "ብድሆታት ጋንታ፡ ተጻዋታይ ጋንታ",
+  "achievementDescription_generic_teams_played": "ናይ ጋንታ ብድሆታት ተጻወት።",
+  "achievementTitle_generic_all_played": "ፓርቲ ሞድ ኤክስፕሎረር",
+  "achievementDescription_generic_all_played": "ሸሞንተኦም ናይ ፈስታ ኣገባባት ጸወታ ተጻወት።",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "ኣንጻር",
+  "versusTextStart": "ጀምር",
+  "versusTextBetPrompt": "መን ይዕወት ትብሉ? ውርርድካ ኣቐምጥ!",
+  "versusTextTicTacToeInfo": "በብተራ። ንኽትዕወት ናይ ሰለስተ መስመር ግበር።",
+  "versusTextCell": "ስኴር",
+  "versusTextEmptyCell": "ባዶ እዩ።",
+  "versusTextCard": "ካርድ",
+  "versusTextFaceDown": "ገጽ ንታሕቲ ገጹ",
+  "versusTextMatched": "ተሰማሚዑ",
+  "versusTextHeart": "ልቢ",
+  "versusTextCoin": "ሳንቲም",
+  "versusTextDiamond": "ኣልማዝ ዝበሃል ምዃኑ’ዩ።",
+  "versusTextClover": "ጽሕዲ",
+  "versusTextCrown": "ዘውዲ",
+  "versusTextSpade": "ስፓድ ዝበሃል ስፓድ",
+  "versusTextUp": "ንላዕሊ",
+  "versusTextDown": "ንታሕቲ",
+  "versusTextPongField": "ስእሊ ፖንግ። ነቲ ላዕለዋይ ወይ ታሕተዋይ መቐዝ ብኣግማድ ኣንሳሕቦ።",
+  "versusTextRockPaper": "ከውሒ፡ ወረቐት፡ መቑረጺ",
+  "versusTextOddsEvens": "ዕድላት ወይ ምዕሩይነት",
+  "versusTextTicTacToe": "ቲክ-ታክ-ቶ",
+  "versusTextPong": "ሬትሮ ፖንግ",
+  "versusTextMemory": "ዝኽሪ",
+  "versusTextThumbWar": "ውግእ ኣጻብዕቲ ኢድ",
+  "versusTextStaring": "ውድድር ምጥማት",
+  "versusTextHighFive": "ሪፍለክስ ድውል",
+  "versusTextRockPaperInfo": "ኣብ ሰለስተ ክልቲኦም ከውሒ፡ ወረቐት ወይ መቑረጺ የርእዩ። ካብ ሰለስተ ዓወታት ዝበለጸ።",
+  "versusTextOddsEvensInfo": "odd ወይ even ምረጽ፣ ድሕሪኡ ነፍሲ ወከፈን ኣብ ሓደ ግዜ ካብ 0 ክሳብ 5 ኣጻብዕቲ የርእዩ። ንዓኣቶም ደሚርካ ድማ ተዓዋቲ ክትረክብ።",
+  "versusTextThumbWarInfo": "ኣእዳውካ ዓጽኻ ንሰለስተ ካልኢት ኣጻብዕቲ ኢድ ናይቲ ካልእ ተጻዋታይ ክትስንጥቕ ፈትን።",
+  "versusTextStaringInfo": "ኣብ ኣዒንቲ ንሓድሕድኩም ተጠማመቱ። እቲ ቀዳማይ ዓይኑ ዝዓምብብ ወይ ዝስሕቕ ይኸስር።",
+  "versusTextHighFiveInfo": "ኣእዳውካ ዘርጊሕካ። ቅድሚ ምስሓቦም ኢድ ናይ’ቲ ካልእ ተጻዋታይ ክትጥውቖ ፈትን። ድሕሪ ነፍሲ ወከፍ ፈተነ ተራታት ምቕያር።",
+  "versusTextTurn": "ተጠውዩ፤",
+  "versusTextWins": "ይዕወት!",
+  "versusTextDraw": "ሰኣል!",
+  "versusTextMemoryInfo": "ዝሰማምዑ ጽምዲ ድለዩ። ሓደ ጸወታ ካልእ ተራ ይህበካ።",
+  "versusTextPongInfo": "ነፍሲ ወከፍ ተጻዋታይ ኣብ ጫፍ ስልኩ ንዝርከብ መቐዝ ይቆጻጸሮ። ቀዳማይ ክሳብ 3 ነጥቢ ዓወት።",
+  "versusTextAgain": "እንደገና ተጻወቱ",
+  "versusTextAtLeastTwo": "ቨርሱስ ንምጽዋት እንተወሓደ ክልተ ተጻወትቲ ወሲኽካ።",
+  "versusTextClose": "ዕጸዎ።",
+  "versusTextLeft": "ንጸጋም",
+  "versusTextRight": "ልክዕ እዩ።",
+  "versusTextPoker": "5-ካርድ ድራው ፖከር",
+  "versusTextPokerIntro": "ነፍሲ ወከፍ ተጻዋታይ ሓሙሽተ ካርድታት ይረክብ፡ ክሳብ ሰለስተ ድማ ክቕይር ይኽእል። እታ ዝበለጸት ኢድ እያ ትዕወት። ኣብ መንጎ መጠወሪታት ቴለፎን ኣሕልፋ።",
+  "versusTextPokerPass": "እታ ስልኪ ናብቲ ዝተሰምየ ተጻዋታይ ኣሕልፋ። ንሳቶም ጥራይ ኢዶም ክገልጹ ኣለዎም።",
+  "versusTextPokerReveal": "ካርድታተይ ኣቃልዑ",
+  "versusTextPokerSelection": "ክትትክኦ ክሳብ ሰለስተ ካርድታት ምረጽ፡ ወይ ድማ ንሓሙሽቲአን ኣቐምጠን።",
+  "versusTextPokerDraw": "ኢድ ኣረጋግጽ",
+  "versusTextCardRank": "መዓርግ",
+  "versusTextAssetError": "ናይ ካርድ ምስልታት ክጽዕን ኣይከኣለን።",
+  "versusTextWanted": "ተደልዩ",
+  "versusTextWantedInfo": "ካብ 35 ተንቀሳቐስቲ ምስልታት ኣብ ናይ ገዛእ ርእስኻ ዓውዲ እቶም 3 ዝሰማምዑ ምልክታት ርኸብ። መጀመርታ ንኹለን 3 ዓወታት ንምርካብ። ድሕሪ 20 ካልኢት እቲ ዝለዓለ ነጥቢ ይዕወት፤ ማዕረ ነጥቢ ማዕረ እዩ።",
+  "versusTextWantedFind": "ርኸብ",
+  "versusTextWantedItem": "ተንቀሳቓሲ ምስሊ",
+  "versusTextArmWrestle": "ቅልስ ቅልጽም",
+  "versusTextArmWrestleInfo": "ብርኪኻ ኣብ ርጉእ ጠረጴዛ ኣቐምጥ፡ ኣእዳውካ ጨቢጥካ ኢድ እቲ ካልእ ተጻዋታይ ከተውርድ ፈትን። እንተጎዲኡ ብቕልጡፍ ደው በል።",
+  "versusTextTapRace": "ቅጽበታዊ ውድድር ምጥዋቕ",
+  "versusTextTapRaceInfo": "ክልቲኦም ተጻወትቲ ብዝተኻእለ መጠን ን10 ካልኢት ናይ ገዛእ ርእሶም መጠወቒ ይጥውቑ። ዝለዓለ ነጥቢ ዝረኸበ እዩ ዝዕወት።",
+  "versusTextTap": "ንኽእ ኣብል!",
+  "versusTextTrafficLight": "መብራህቲ ትራፊክ",
+  "versusTextTrafficLightInfo": "ቀጠልያ ተጸበ፡ ድሕሪኡ ናይ ገዛእ ርእስኻ መጠወቒ ጠውቕ። ቀይሕ እናሃለወ ቧንቧ ናይ ሓሶት ምጅማርን ክሳራን እዩ። እቲ ዝቐልጠፈ ግብረ መልሲ እዩ ዝዕወት።",
+  "versusTextLightWait": "ተጸበዩ።",
+  "versusTextLightNow": "ኪድ!",
+  "versusTextLightPress": "ንኽእ ኣብል!",
+  "versusTextLightFalseStart": "ናይ ሓሶት ጅማሮ",
+  "versusTextLightNoReaction": "ግብረ መልሲ የለን",
+  "versusTextLightFinished": "ተወዲኡ",
+  "versusTextPerfectTimer": "ፍጹም ስቶፕ ሰዓት",
+  "versusTextPerfectTimerInfo": "ነፍሲ ወከፍ ተጻዋታይ ብሕቡእ ንሓደ ታይመር ልክዕ ኣብ 5.000 ካልኢት ደው ከብሎ ይፍትን። ኣብ መንጎ መጠወሪታት ቴለፎን ኣሕልፋ። እቲ ዝቐረበ ይዕወት።",
+  "versusTextClockPass": "ቴለፎን ናብ...",
+  "versusTextClockStart": "ታይመር ጀምር",
+  "versusTextClockStop": "ጠጠው በል!",
+  "versusTextClockTarget": "ዕላማ፡ 5.000 ስ",
+  "versusTextClockRunning": "እቲ ግዜ ተሓቢኡ ኣሎ። ብዝተኻእለ መጠን ናብ ሓሙሽተ ካልኢት ቀሪብካ ደው በል።",
+  "versusTextDanceDuel": "ሳዕስዒት ውግእ",
+  "versusTextDanceDuelInfo": "ክልቲኦም ን20 ካልኢት ብጉጅለ ዝመረጽዎ ደርፊ ወይ ህርመት ይስዕስዑ። ካልኦት ኩሎም ነቲ ዝሰዓረ ይመርጹ።",
+  "versusTextHigherLower": "ዝለዓለ ወይ ታሕተዋይ",
+  "versusTextHigherLowerInfo": "በብተራ ምስ ቴለፎን ምኻድ። ነፍሲ ወከፍ ተጻዋታይ እቲ ዝቕጽል ካርድ ዝለዓለ ድዩ ዝንእስ ይግምት፣ ሓሙሽተ ግዜ። ኤስ ዝለዓለ እዩ፤ እቲ ዝያዳ ቅኑዕ ትንበያታት ይዕወት።",
+  "versusTextHigher": "ዝለዓለ",
+  "versusTextLower": "ታሕተዋይ",
+  "versusTextHigherPass": "ቴለፎን ናብ...",
+  "versusTextHigherReady": "ካርደይ ኣርእየኒ።",
+  "versusTextHigherProgress": "ትንበያ",
+  "versusTextHigherCorrect": "ትኽክል!",
+  "versusTextHigherWrong": "ምሉእ ብምሉእ ኣይኮነን!",
+  "versusTextHigherContinue": "ዝቕጽል ካርድ",
+  "versusTextCardMatch": "ምትእስሳር ካርድታት",
+  "versusTextCardMatchInfo": "ነተን ክልተ ካርድታት ን20 ካልኢት ተዓዘብወን። ክልቲኦም ሓደ ዓይነት ዋጋ ምስ ዘርእዩ፡ ቅድሚ እቲ ካልእ ተጻዋታይ መጠወቒኻ ጠውቕ። ቅኑዕ ቀዳማይ ምጥዋይ 1 ነጥቢ ይረክብ፤ ክብርታት ክፈላለዩ ከለዉ ምጥዋቕ 1 ነጥቢ ይኸፍል። ዝለዓለ ነጥቢ ይዕወት።",
+  "versusTextCardMatchTap": "ግጥም!",
+  "versusTextCardMatchRound": "ጽምዲ",
+  "versusTextCardMatchCorrect": "ትኽክል! +1",
+  "versusTextCardMatchFalse": "ጌጋ! -1",
+  "versusTextPrecision": "ልክዕነት",
+  "versusTextPrecisionInfo": "ክልቲኦም ተጻወትቲ ብዝተኻእለ መጠን ናብ ማእከል ቀሪቦም ናይ ገዛእ ርእሶም ምንቅስቓስ ማርከር ደው የብሉ። ነፍሲ ወከፍ 3 ፈተነታት ኣለካ ብድምር ድማ 15 ካልኢት ኣለካ። ነፍሲ ወከፍ ፈተነ ክሳብ 100 ነጥቢ ይረክብ፤ ዝለዓለ ጠቕላላ ይዕወት።",
+  "versusTextPrecisionPoints": "ነጥቢ",
+  "versusTextPrecisionTarget": "ነቲ ዝንቀሳቐስ ምልክት ኣብ ማእከል ደው ኣብሎ",
+  "versusTextPrecisionStop": "ደው በል!",
+  "versusTextPrecisionLast": "ናይ መወዳእታ ፈተነ",
+  "versusTextPrecisionAttempt": "ፈተነ",
+  "versusTextFashionShow": "ካትዎክ ድውል",
+  "versusTextFashionShowInfo": "በብተራ እቲ ዝበለጸ መበቆላዊ መውረዲ ነፈርቲካ ምጉዓዝ። ነፍሲ ወከፍኩም ክሳብ 20 ካልኢት ኣለኩም። እቲ ጉጅለ ንዝበለጸ ካትዎክ ድምጺ ይህብ።",
+  "versusTextSquatDuel": "ስኳት ድውል",
+  "versusTextSquatDuelInfo": "ክልቲኦም ብዝተኻእለ መጠን ኣብ ውሽጢ 20 ካልኢት ብዙሕ ቁጽጽር ዝግበረሉ ስኳት ይገብሩ። ብግቡእ ዝተዛዘሙ ስኳት ጥራሕ ምቑፃር፤ እቲ ዝለዓለ ቁጽሪ ይዕወት። ቃንዛ እንተተሰሚዑካ ኣቋርጽ።",
+  "versusTextPushUpDuel": "ፑሽ-ኣፕ ድውል",
+  "versusTextPushUpDuelInfo": "ክልቲኦም ኣብ ውሽጢ 20 ካልኢት ብዝተኻእለ መጠን ብዙሓት ቁጽጽር ዝግበረሎም ፑሽ-ኣፕ ይገብሩ። ብግቡእ ዝተዛዘሙ ምድግጋማት ጥራሕ ምቑፃር፤ እቲ ዝለዓለ ቁጽሪ ይዕወት። ቃንዛ እንተተሰሚዑካ ኣቋርጽ።",
+  "versusTextJokeDuel": "ሕማቕ ዋዛ ድውል",
+  "versusTextJokeDuelInfo": "በብተራ ከይሰሓቕኩም ዕሽነት ዝመልኦ ዋዛታት ምዝራብ። ቀዳማይ ዝስሕቕ ተጻዋታይ ይስዓር። ክልቲኦም እንተዘይሰሓቑ፡ እታ ጉጅለ ነቲ ዝስሕቕ ትመርጽ።",
+  "versusTextFlexibilityDuel": "ተዓጻጻፍነት ድውል",
+  "versusTextFlexibilityDuelInfo": "ትኽ ኢልካ ብርክኻ ደው ኢልካ ኣጻብዕቲ እግርኻ ክትትንክፍ ፈትን። እቲ ብርኩ ከይጠወየ ናብ ርሑቕ ዝበጽሐ ተጻዋታይ እዩ ዝዕወት። ነቲ ምዝርጋሕ ብሓይሊ ኣይትግበሮ።",
+  "versusTextParanormalStoryDuel": "ፓራኖርማል ዛንታታት",
+  "versusTextParanormalStoryDuelInfo": "ነፍሲ ወከፍ ተጻዋታይ ዝገርም ፓራኖርማል ወይ ምስጢራዊ ታሪኹ የካፍል። እቲ ጉጅለ ነቲ ኣዝዩ ዝድነቕ ዛንታ ድምጺ ይህብ።",
+  "versusTextTwerkDuel": "ትወርክ ድውል",
+  "versusTextTwerkDuelInfo": "ክልቲኦም ተጻወትቲ ሓጺር ትውርክ ሳዕስዒት የካይዱ። እቲ ጉጅለ ንዝበለፀ ኦርጅናል ምርኢት ድምፂ ይህብ፤ ምጽንባር ኣማራጺ እዩ።",
+  "versusTextObjectFlirtDuel": "ናይ ነገር ስሕበት ድውል",
+  "versusTextObjectFlirtDuelInfo": "ነፍሲ ወከፍ ተጻዋታይ ንሓደ ህይወት ዘይብሉ ነገር ከም ላምባ ወይ ኩሽን ዝኣመሰለ ጸወታ ዝመልኦን ፈጠራዊን ናእዳ ይገብር። እታ ጉጅለ ንዝበለጸ መስሓቕ ምርኢት ትመርጽ።",
+  "versusTextFloorRaceDuel": "ውድድር ደርቢ",
+  "versusTextFloorRaceDuelInfo": "ኣብ ንጹርን ውሑስን መሬት ክልቲኦም እግሮም ብሓባር፡ ቅልጽሞም ድማ ኣብ ጎኒ ኣካላት ሒዞም ይድቅሱ። ደው ከይበልካ ናብቲ ኣብ ቀረባኻ ዝተሰማማዕካሉ መስመር መዛዘሚ ውድድር። ዘይምቹእ እንተኾይኑ ደው በል።",
+  "versusTextTeamsRepresentative": "ነፍሲ ወከፍ ጋንታ ኣብ **** 2019 ክትወዳደር ወኪል ትመርጽ።",
+  "versusTextTeamsSelectRepresentative": "ካብ ነፍሲ ወከፍ ጋንታ ወኪል ምረጹ",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "ስሩዕ",
+  "impostorTextUndercover": "ብሕቡእ መንገዲ",
+  "impostorTextImpostor": "መታለሊ",
+  "impostorTextSetUpGame": "ጸወታ ምድላው",
+  "impostorTextPlayerCount": "{count} ተጻወትቲ",
+  "impostorTextRoleLimits": "መታለልቲ: ብጥብቂ ትሕቲ ፍርቂ። መታለልቲን ሕቡኣትን ተደሚሮም: እንተበዝሐ ፍርቂ ተጻወትቲ።",
+  "impostorTextAtLeastThree": "ብውሑዱ 3 ተጻወትቲ የድልዩ።",
+  "impostorTextImpostorCounter": "መታለልቲ (ቃል የለን)",
+  "impostorTextUndercoverCounter": "ሕቡእ (ተመሳሳሊ ቃል)",
+  "impostorTextUndercoverInfo": "እቲ ሕቡእ ተጻዋታይ ካልእ ቃል ይርኢ እሞ ተራኦም ኣይፈልጥን።",
+  "impostorTextKeyWords": "ቁልፊ ቃላት",
+  "impostorTextKeyWordsInfo": "ንነፍሲ ወከፍ ክልተ ስሩዓት ሲቪላት (ክሳብ ሰለስተ) እንተበዝሐ ሓደ ቁልፊ ቃል። ቃላት ይዕደል: ነፍሲ ወከፍ ተጻዋታይ ሓንቲ ካርድ ጥራይ እዩ ዝረክብ።",
+  "impostorTextSecretVoting": "ምስጢራዊ ድምጺ ምሃብ",
+  "impostorTextSecretVotingInfo": "ነፍሲ ወከፍ ተጻዋታይ ብውልቂ ድምጺ ይህብ።",
+  "impostorTextMultipleRounds": "ብዙሕ ዙርያታት ድምጺ ምሃብ",
+  "impostorTextMultipleRoundsInfo": "ኩሎም መታለልቲ ክሳብ ዝረኽቡ ወይ ድማ ምስቶም ዝተረፉ ካልኦት ተጻወትቲ ክሳብ ዝመጣጠኑ ደግሞ።",
+  "impostorTextStartGame": "ጸወታ ጀምር",
+  "impostorTextBeginDiscussion": "ዘተ ጀምር",
+  "impostorTextNextPlayer": "ዝቕጽል ተጻዋታይ",
+  "impostorTextPassTo": "ናብ ምሕላፍ",
+  "impostorTextSecretCard": "ምስጢራዊ ካርድኻ",
+  "impostorTextHideCard": "ካርድ ምሕባእ",
+  "impostorTextRevealCard": "ካርድ ምግላጽ",
+  "impostorTextImpostorCard": "ንስኻ ኢኻ እቲ መታለሊ። ኣብ ውሽጢ ምሕዋስ!",
+  "impostorTextRoundNumber": "ዙርያ {round}",
+  "impostorTextTimeToGiveClues": "ፍንጪ ንምሃብ ግዜ!",
+  "impostorTextFirstToSpeak": "መጀመርታ ክዛረብ",
+  "impostorTextDescribeWords": "ነቶም ቃላት ብቐጥታ ከይተዛረብካ ግለጾም። መን ከም ዝመስል ፍለጥ።",
+  "impostorTextStartSecretVoting": "ምስጢራዊ ድምጺ ምሃብ ጀምር",
+  "impostorTextManualVotingInfo": "ከመይ ጌርካ ከም እትመርጽ ባዕልኹም ውሰዱ። እቲ ኣፕ ነቶም ድምጽታት ኣይእክቦምን እዩ።",
+  "impostorTextFinishRevealRoles": "ተራታት ምውዳእን ምግላፅን።",
+  "impostorTextPassVoter": "ነቲ መሳርሒ ናብቲ መራጺ ኣሕልፎ። ካልእ ሰብ ነቲ ምርጫ ክርእዮ የብሉን።",
+  "impostorTextShowCandidates": "ሕጹያት ኣርእዩ",
+  "impostorTextChooseElimination": "ንመን ከም እተወግድ ምረጽ። ንነብስኻ ክትመርጽ ኣይትኽእልን ኢኻ።",
+  "impostorTextConfirmVote": "ድምጺ ምርግጋጽ",
+  "impostorTextVotingResults": "ውጽኢት ድምጺ ምሃብ",
+  "impostorTextVotesCount": "{count} ድምጺ ረኺቡ።",
+  "impostorTextVotingTie": "ክራቫታ፡ ዝውገድ ሰብ የለን።",
+  "impostorTextEliminatedPlayer": "ካብ ጸወታ ዝተኣልየ ተጻዋታይ",
+  "impostorTextRoleValue": "ተራ፡ {role}",
+  "impostorTextVoteAgain": "ደጊምኩም ድምጽኹም ሃቡ።",
+  "impostorTextNextRound": "ዝቕጽል ዙርያ",
+  "impostorTextSeeFinalResult": "ናይ መወዳእታ ውጽኢት ርአ",
+  "impostorTextAllImpostorsFound": "ኩሎም መታለልቲ ተረኺቦም!",
+  "impostorTextImpostorsWin": "መታለልቲ ምስቶም ዝተረፉ ተጻወትቲ ማዕረ ወይ ይበዝሑ።",
+  "impostorTextVotingComplete": "ድምጺ ምሃብ ተዛዚሙ።",
+  "impostorTextGameOver": "ጸወታ ተወዲኡ",
+  "impostorTextEveryonesRoles": "ናይ ኩሉ ሰብ ተራ",
+  "impostorTextNewGame": "ሓድሽ ጸወታ",
+  "impostorTextStartError": "ጸወታ ክጅምር ኣይከኣለን። ነቲ ቅጥዕታት መርምሮ።",
+  "gameImpostor": "መታለሊ",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "equiposMode": "ጋንታታት",
+  "impostorTextHideBeforePass": "ቅድሚ ነቲ መሳርሒ ምሕላፍካ ነቲ ካርድ ሓብኦ።",
+  "impostorTextTapCardPrivately": "ነቲ ካርድ ብምጥዋቕ ብብሕቲ ክትገልጾ።",
+  "impostorTextTapToReveal": "ንምግላጽ ጠውቕ",
+  "achievementTitle_generic_impostor_played": "ኣምሳሊ፡ ኣብ ጥርጣረ",
+  "achievementDescription_generic_impostor_played": "ኣምሳሊ ሓንሳብ ተጻወት።",
+  "achievementTitle_generic_versus_played": "ውድድር፡ ቀዳማይ ገጽ ንገጽ",
+  "achievementDescription_generic_versus_played": "ውድድር ሓንሳብ ተጻወት።",
+  "achievementTitle_impostor_100": "ኣምሳሊ፡ ክኢላ ምትላል",
+  "achievementDescription_impostor_100": "ኣብ ኣምሳሊ 100 ዝተፈላለዩ ቃላት ተራ ተጻወትቲ ርኸብ።",
+  "achievementTitle_impostor_all": "ኣምሳሊ፡ ፍሉጥ ተጻዋታይ",
+  "achievementDescription_impostor_all": "ኣብ ኣምሳሊ ኩሎም ቃላት ተራ ተጻወትቲ ርኸብ።",
+  "achievementTitle_halloween_jokers": "ኣርባዕተ ጆከራት መወዳእታ ዓለም",
+  "achievementDescription_halloween_jokers": "ካብ ክልቲኦም ጥርናፈ ካርድ ኣርባዕቲኦም ጆከራት ሃሎዊን ርኸብ።",
+  "achievementTitle_christmas_list_switch": "ልደት፡ ካብ ሓደ ዝርዝር ናብ ካልእ",
+  "achievementDescription_christmas_list_switch": "ብግዜ ልደት ተጻዋታይ ኣብ መንጎ ዝርዝራት ሳንታ ናይ ጽቡቓትን ዕሉላትን ቆልዑ ቀይር።",
+  "achievementTitle_easter_eggs": "ፋሲካ፡ መሃድን እንቋቝሖ",
+  "achievementDescription_easter_eggs": "ሸውዓቲኦም ዝተሓብኡ እንቋቝሖ ፋሲካ ርኸብ።",
+  "achievementEasterEgg": "ዝተሓብአ እንቋቝሖ ፋሲካ"
+}

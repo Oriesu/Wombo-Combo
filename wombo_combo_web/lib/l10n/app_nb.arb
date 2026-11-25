@@ -1,0 +1,570 @@
+{
+  "@@locale": "nb",
+  "enterName": "Skriv inn et navn",
+  "duplicateName": "Dette navnet finnes allerede",
+  "nameTooLong": "Navnet kan ikke være lengre enn 15 tegn",
+  "gameYoNunca": "Jeg har aldri",
+  "gameMostLikely": "Hvem er mest sannsynlig til å...?",
+  "gameTerribleDecisions": "Forferdelige valg",
+  "gameHorseRace": "Hesteveddeløp",
+  "gameTruthDare": "Nødt eller sannhet",
+  "game321Drink": "3, 2, 1... Drikk!",
+  "gameDrinkRoulette": "Drikkerulett",
+  "adultWarning": "Denne appen inneholder voksentemaer og referanser til alkohol. Kun beregnet for myndige personer",
+  "addNamesHint": "Legg til navn",
+  "add": "Legg til",
+  "addNamesUnlockModes": "Legg til spillere for å låse opp flere moduser, utfordringer og spørsmål",
+  "discards": "Kastede kort",
+  "empty": "Tom",
+  "placeYourBets": "Plasser innsatsene deres!",
+  "deck": "Kortstokk",
+  "deckCards": "{count, plural, =0{0 kort} =1{1 kort} other{{count} kort}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Spill igjen",
+  "drawCard": "Trekk kort",
+  "raceAboutToStart": "Løpet skal straks begynne!",
+  "betOnWinningHorse": "Sats på hesten dere tror kommer til å vinne",
+  "startRace": "Start løpet",
+  "back": "Tilbake",
+  "suitOros": "Mynter",
+  "suitCopas": "Begre",
+  "suitEspadas": "Sverd",
+  "suitBastos": "Staver",
+  "turnOf": "Tur:",
+  "drinkForEachMissing": "Drikk for hvert manglende svar",
+  "nextPlayer": "Neste spiller",
+  "thoseWhoDidDrink": "De som har gjort det, eller som har fått det gjort mot seg, drikker! 🍻",
+  "yoNuncaUpper": "JEG HAR ALDRI",
+  "mostLikelyUpper": "HVEM ER MEST SANNSYNLIG TIL Å...?",
+  "whatDoYouPreferUpper": "HVA VILLE DU HELST VALGT?",
+  "choose": "Velg:",
+  "truthUpper": "SANNHET",
+  "dareUpper": "UTFORDRING",
+  "playersLabel": "Spillere:",
+  "nextChallenge": "Neste utfordring",
+  "viewTeams": "Vis lag",
+  "teams": "Lag",
+  "blueTeam": "Blått lag",
+  "redTeam": "Rødt lag",
+  "managePlayers": "Administrer spillere",
+  "managePlayersButton": "Administrer spillere",
+  "playerNameHint": "Spillernavn",
+  "currentPlayers": "Nåværende spillere ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Endringer lagres automatisk",
+  "playersReady": "{count, plural, =1{1 spiller klar} other{{count} spillere klare}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Regel",
+  "cellChallengeTitle": "Utfordring",
+  "cellGeekQuestionTitle": "Geek-spørsmål",
+  "everyoneAnswers": "Alle svarer",
+  "selectedPlayerDrinks": "Den valgte spilleren drikker",
+  "truthTitle": "Sannhet",
+  "everyoneFinishesDrink": "Alle drikker opp!",
+  "drinkTitle": "Drikke!",
+  "cheers": "Skål 🍻",
+  "drinkActionTitle": "Drikk!",
+  "preferenceTitle": "Hva ville du helst valgt?",
+  "preferenceExplanation": "Alle svarer, mindretallet drikker",
+  "communistRoundContent": "KOMMUNISTISK RUNDE ☭, hvis én spiller må drikke, drikker alle",
+  "communistRoundTitle": "KOMMUNISTISK RUNDE!",
+  "everyoneDrinks": "Alle drikker!",
+  "cellLabel": "Felt:",
+  "wait": "Vent...",
+  "tapDiceToRoll": "Trykk på terningen\nfor å kaste",
+  "tapAnywhereToContinue": "Trykk hvor som helst for å fortsette",
+  "cellNumber": "Felt {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Start timer",
+  "secondsRemaining": "sekunder igjen",
+  "skipTimer": "Hopp over timer",
+  "timeUp": "Tiden er ute!",
+  "continueButton": "Fortsett",
+  "congratulations": "Gratulerer!",
+  "playerWon": "{player} vant spillet",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Takk for at du spilte Wombo Combo!",
+  "noBetsYet": "Ingen innsatser ennå",
+  "myBets": "Mine innsatser:",
+  "rouletteRed": "Rød",
+  "rouletteBlack": "Svart",
+  "rouletteGreen": "Grønn",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Partall",
+  "rouletteOdd": "Oddetall",
+  "rouletteFirstDozen": "1. dusin",
+  "rouletteSecondDozen": "2. dusin",
+  "rouletteThirdDozen": "3. dusin",
+  "rouletteColumnOne": "Kolonne 1",
+  "rouletteColumnTwo": "Kolonne 2",
+  "rouletteColumnThree": "Kolonne 3",
+  "roulettePayoutTwoToOne": "2 mot 1",
+  "rouletteRedUpper": "RØD",
+  "rouletteBlackUpper": "SVART",
+  "rouletteEvenUpper": "PARTALL",
+  "rouletteOddUpper": "ODDETALL",
+  "sipCount": "{count, plural, =1{1 slurk} other{{count} slurker}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 glass} other{{count} glass}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{VINNER 1 SLURK Å DELE UT} other{VINNER {count} SLURKER Å DELE UT}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{DRIKKER 1 SLURK} other{DRIKKER {count} SLURKER}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{VINNER 1 GLASS Å DELE UT} other{VINNER {count} GLASS Å DELE UT}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{DRIKKER 1 GLASS} other{DRIKKER {count} GLASS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "INGEN ENDRINGER",
+  "betCount": "{count, plural, =1{1 innsats} other{{count} innsatser}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Første spiller",
+  "previous": "Forrige",
+  "lastPlayer": "Siste spiller",
+  "next": "Neste",
+  "spinRoulette": "Spinn ruletten",
+  "rouletteResult": "Rulettresultat",
+  "rouletteColorResult": "Farge: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Trykk for å hoppe over",
+  "homeWidgetFirstLaunch": "Åpne appen én gang for å aktivere widgeten",
+  "bugReportTitle": "Rapporter en feil",
+  "bugReportTypeLabel": "Feiltype",
+  "bugReportCategoryTranslation": "Oversettelse",
+  "bugReportCategoryFunctionality": "Funksjonalitet",
+  "bugReportCategoryOther": "Annet",
+  "bugReportAdditionalInfoLabel": "Tilleggsinformasjon",
+  "bugReportAdditionalInfoHint": "Hva skjedde? Hva forventet du skulle skje?",
+  "bugReportDiagnosticsNote": "Tekniske data fra gjeldende skjerm tas med automatisk. Spillernavn tas ikke med.",
+  "bugReportSend": "Send rapport",
+  "bugReportSending": "Sender…",
+  "bugReportSent": "Rapporten ble sendt",
+  "bugReportSendFailedCopied": "Kunne ikke sende. Rapporten ble kopiert til utklippstavlen.",
+  "bugReportSendFailed": "Kunne ikke sende rapporten",
+  "supportOnlineProjects": "Du kan hjelpe meg med å holde prosjektene mine på nett!",
+  "supportOtherProjects": "Andre prosjekter",
+  "enableDarkMode": "Slå på mørk modus",
+  "disableDarkMode": "Slå av mørk modus",
+  "fortuneWheel": "Lykkehjulet",
+  "achievementsTitle": "Prestasjoner",
+  "achievementsRefreshProgress": "Oppdater fremdriften",
+  "achievementsLoadError": "Kunne ikke laste fremdriften.",
+  "achievementsCount": "{completed} av {total} ulåst",
+  "achievementsUnlocked": "Ulåst",
+  "achievementsLocked": "Låst",
+  "achievementsPlayUnavailable": "Google Play Games er utilgjengelig. Du kan se prestasjonene dine her.",
+  "supportOpenLinkFailed": "Kunne ikke åpne linken.",
+  "supportProjectTooltip": "Støtt prosjektet",
+  "privacyOptionsTooltip": "Personvernalternativer",
+  "volumeTooltip": "Volum",
+  "gameBoardNotConfigured": "Feil: Brettet ikke konfigurert",
+  "webLoadGamesFailed": "Kunne ikke laste inn spill. Sjekk tilkoblingen din.",
+  "appStartupFailed": "Kunne ikke starte Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regelbok",
+  "achievementDescription_wombo_combo_rulebook": "Oppdag alle regler.",
+  "achievementTitle_team_challenge_champion": "Team Challenge Champion",
+  "achievementDescription_team_challenge_champion": "Oppdag alle lagutfordringer.",
+  "achievementTitle_terrible_decisions_expert": "Forferdelig beslutningsekspert",
+  "achievementDescription_terrible_decisions_expert": "Oppdag hver forferdelig avgjørelse.",
+  "achievementTitle_truth_seeker": "Truth or Dare: Truth Seeker",
+  "achievementDescription_truth_seeker": "Oppdag hver sannhet.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementDescription_wombo_combo_geek": "Oppdag alle nerdespørsmål.",
+  "achievementTitle_most_likely_legend": "Mest sannsynlig legende",
+  "achievementDescription_most_likely_legend": "Oppdag alle mest sannsynlige spørsmål.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bottoms Up",
+  "achievementDescription_wombo_combo_bottoms_up": "Oppdag hver drikking.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Champion",
+  "achievementDescription_wombo_combo_champion": "Fullfør et Wombo Combo-spill.",
+  "achievementTitle_roulette_place_your_bets": "Rulett: Plasser dine spill",
+  "achievementDescription_roulette_place_your_bets": "Spill rulett en gang.",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Master of Gambling",
+  "achievementDescription_roulette_master_of_gambling": "Vinn et rulettspill på null.",
+  "achievementTitle_daredevil_100": "Truth or Dare: Daredevil",
+  "achievementDescription_daredevil_100": "Oppdag 100 våger.",
+  "achievementTitle_daredevil_all": "Truth or Dare: Daredevil II",
+  "achievementDescription_daredevil_all": "Oppdag hver våge.",
+  "achievementTitle_countdown_100": "3 2 1 Drikke: Nybegynner",
+  "achievementDescription_countdown_100": "Oppdag 100 nedtellingsoppfordringer.",
+  "achievementTitle_countdown_300": "3 2 1 Drikke: Ekspert",
+  "achievementDescription_countdown_300": "Oppdag 300 nedtellingsoppfordringer.",
+  "achievementTitle_countdown_all": "3 2 1 Drikk: Legend",
+  "achievementDescription_countdown_all": "Oppdag hver nedtellingsmelding.",
+  "achievementTitle_never_100": "Never Have I Ever: Rookie",
+  "achievementDescription_never_100": "Oppdag 100 Never Have I Ever-forespørsel.",
+  "achievementTitle_never_300": "Aldri har jeg noen gang: Vanlig",
+  "achievementDescription_never_300": "Oppdag 300 Never Have I Ever-forespørsel.",
+  "achievementTitle_never_500": "Aldri har jeg noen gang: Ekspert",
+  "achievementDescription_never_500": "Oppdag 500 Never Have I Ever-forespørsel.",
+  "achievementTitle_never_all": "Never Have I Ever: Legend",
+  "achievementDescription_never_all": "Oppdag hver Never Have I Ever-forespørsel.",
+  "achievementTitle_horse_race_played": "Hesteveddeløp: Startlinje",
+  "achievementDescription_horse_race_played": "Start et hesteveddeløp.",
+  "achievementTitle_horse_race_four_suits": "Hesteveddeløp: Fire Drakter",
+  "achievementDescription_horse_race_four_suits": "Vinn med hver av de fire fargene.",
+  "achievementTitle_generic_never_played": "Never Have I Ever: Første runde",
+  "achievementDescription_generic_never_played": "Spill Never Have I Ever.",
+  "achievementTitle_generic_most_likely_played": "Mest sannsynlig: Førstevalg",
+  "achievementDescription_generic_most_likely_played": "Spill mest sannsynlig.",
+  "achievementTitle_generic_terrible_played": "Forferdelige avgjørelser: Vanskelig valg",
+  "achievementDescription_generic_terrible_played": "Spill Terrible Decisions.",
+  "achievementTitle_generic_truth_dare_played": "Truth or Dare: Your Move",
+  "achievementDescription_generic_truth_dare_played": "Spill Truth or Dare.",
+  "achievementTitle_generic_321_played": "3 2 1 Drikke: Nedtellingen startet",
+  "achievementDescription_generic_321_played": "Spill 3 2 1.",
+  "achievementTitle_generic_teams_played": "Lagutfordringer: Lagspiller",
+  "achievementDescription_generic_teams_played": "Spill Team Challenges.",
+  "achievementTitle_generic_all_played": "Party Mode Explorer",
+  "achievementDescription_generic_all_played": "Spill alle åtte festspillmodusene.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Duell",
+  "versusTextStart": "Start",
+  "versusTextBetPrompt": "Hvem tror dere vinner? Plasser innsatsene deres!",
+  "versusTextTicTacToeInfo": "Spill på tur. Få tre på rad for å vinne.",
+  "versusTextCell": "Rute",
+  "versusTextEmptyCell": "tom",
+  "versusTextCard": "Kort",
+  "versusTextFaceDown": "med baksiden opp",
+  "versusTextMatched": "par funnet",
+  "versusTextHeart": "hjerte",
+  "versusTextCoin": "mynt",
+  "versusTextDiamond": "diamant",
+  "versusTextClover": "kløver",
+  "versusTextCrown": "krone",
+  "versusTextSpade": "spar",
+  "versusTextUp": "Opp",
+  "versusTextDown": "Ned",
+  "versusTextPongField": "Pong i stående format. Skyv den øverste eller nederste racketen sidelengs.",
+  "versusTextRockPaper": "Stein, saks, papir",
+  "versusTextOddsEvens": "Oddetall eller partall",
+  "versusTextTicTacToe": "Tre på rad",
+  "versusTextPong": "Retro-Pong",
+  "versusTextMemory": "Hukommelse",
+  "versusTextThumbWar": "Tommelkrig",
+  "versusTextStaring": "Stirrekonkurranse",
+  "versusTextHighFive": "Reaksjonsduell",
+  "versusTextRockPaperInfo": "På tre viser begge stein, saks eller papir samtidig. Best av tre runder vinner.",
+  "versusTextOddsEvensInfo": "Velg oddetall eller partall, og vis deretter 0–5 fingre samtidig. Legg sammen fingrene for å finne vinneren.",
+  "versusTextThumbWarInfo": "Grip hverandres hender og prøv å holde motstanderens tommel nede i tre sekunder.",
+  "versusTextStaringInfo": "Se hverandre i øynene. Den første som blunker eller ler, taper.",
+  "versusTextHighFiveInfo": "Hold hendene frem. Prøv å berøre motstanderens hånd før den trekkes unna. Bytt roller etter hvert forsøk.",
+  "versusTextTurn": "Tur:",
+  "versusTextWins": "vinner!",
+  "versusTextDraw": "Uavgjort!",
+  "versusTextMemoryInfo": "Finn like par. Et riktig par gir deg en ny tur.",
+  "versusTextPongInfo": "Hver spiller styrer racketen i sin ende av telefonen. Den første til 3 poeng vinner.",
+  "versusTextAgain": "Spill igjen",
+  "versusTextAtLeastTwo": "Legg til minst to spillere for å spille duell.",
+  "versusTextClose": "Lukk",
+  "versusTextLeft": "Venstre",
+  "versusTextRight": "Høyre",
+  "versusTextPoker": "Femkorts drawpoker",
+  "versusTextPokerIntro": "Hver spiller får fem kort og kan bytte ut opptil tre. Den beste pokerhånden vinner. Send telefonen videre mellom turene.",
+  "versusTextPokerPass": "Gi telefonen til spilleren som er nevnt. Bare denne spilleren skal se kortene sine.",
+  "versusTextPokerReveal": "Vis kortene mine",
+  "versusTextPokerSelection": "Velg opptil tre kort du vil bytte ut, eller behold alle fem.",
+  "versusTextPokerDraw": "Bekreft hånden",
+  "versusTextCardRank": "kortverdi",
+  "versusTextAssetError": "Kunne ikke laste inn kortbildene.",
+  "versusTextWanted": "Finn symbolene",
+  "versusTextWantedInfo": "Finn de tre riktige symbolene blant 35 bilder som beveger seg på ditt eget felt. Den første som finner alle tre, vinner. Etter 20 sekunder vinner den med flest poeng; ved lik poengsum blir det uavgjort.",
+  "versusTextWantedFind": "Finn",
+  "versusTextWantedItem": "Bilde i bevegelse",
+  "versusTextArmWrestle": "Håndbak",
+  "versusTextArmWrestleInfo": "Sett albuene på et stødig bord, ta tak i hverandres hender og prøv å presse motstanderens hånd ned. Stopp straks hvis det gjør vondt.",
+  "versusTextTapRace": "Trykkekappløp",
+  "versusTextTapRaceInfo": "Begge spillerne trykker på hver sin knapp så raskt som mulig i 10 sekunder. Den med flest trykk vinner.",
+  "versusTextTap": "TRYKK!",
+  "versusTextTrafficLight": "Trafikklys",
+  "versusTextTrafficLightInfo": "Vent på grønt lys, og trykk deretter på din egen knapp. Trykker du på rødt lys, er det tyvstart og du taper. Den raskeste reaksjonen vinner.",
+  "versusTextLightWait": "VENT",
+  "versusTextLightNow": "KJØR!",
+  "versusTextLightPress": "TRYKK!",
+  "versusTextLightFalseStart": "Tyvstart",
+  "versusTextLightNoReaction": "Ingen reaksjon",
+  "versusTextLightFinished": "Ferdig",
+  "versusTextPerfectTimer": "Perfekt stoppeklokke",
+  "versusTextPerfectTimerInfo": "Hver spiller prøver å stoppe en skjult tidtaker på nøyaktig 5,000 sekunder. Send telefonen videre mellom turene. Den som kommer nærmest, vinner.",
+  "versusTextClockPass": "Neste spiller:",
+  "versusTextClockStart": "Start tidtakeren",
+  "versusTextClockStop": "STOPP!",
+  "versusTextClockTarget": "Mål: 5,000 s",
+  "versusTextClockRunning": "Tiden er skjult. Prøv å stoppe så nær fem sekunder som mulig.",
+  "versusTextDanceDuel": "Dansekonkurranse",
+  "versusTextDanceDuelInfo": "Begge danser i 20 sekunder til en sang eller rytme som gruppen velger. Resten velger vinneren.",
+  "versusTextHigherLower": "Høyere eller lavere",
+  "versusTextHigherLowerInfo": "Bytt på å bruke telefonen. Hver spiller gjetter fem ganger om neste kort er høyere eller lavere. Ess er høyest. Den med flest riktige svar vinner.",
+  "versusTextHigher": "Høyere",
+  "versusTextLower": "Lavere",
+  "versusTextHigherPass": "Neste spiller:",
+  "versusTextHigherReady": "Vis kortet mitt",
+  "versusTextHigherProgress": "Gjetning",
+  "versusTextHigherCorrect": "Riktig!",
+  "versusTextHigherWrong": "Ikke helt!",
+  "versusTextHigherContinue": "Neste kort",
+  "versusTextCardMatch": "Like kort",
+  "versusTextCardMatchInfo": "Se på de to kortene i 20 sekunder. Når begge viser samme verdi, trykker du på knappen din før motstanderen. Riktig første trykk gir 1 poeng; et trykk når verdiene er ulike, gir 1 minuspoeng. Flest poeng vinner.",
+  "versusTextCardMatchTap": "LIKT!",
+  "versusTextCardMatchRound": "Par",
+  "versusTextCardMatchCorrect": "Riktig! +1",
+  "versusTextCardMatchFalse": "Feil! -1",
+  "versusTextPrecision": "Presisjon",
+  "versusTextPrecisionInfo": "Begge spillerne prøver å stoppe sin bevegelige markør så nær midten som mulig. Dere får 3 forsøk hver og 15 sekunder totalt. Hvert forsøk gir opptil 100 poeng; høyest totalsum vinner.",
+  "versusTextPrecisionPoints": "poeng",
+  "versusTextPrecisionTarget": "Stopp den bevegelige markøren i midten",
+  "versusTextPrecisionStop": "STOPP!",
+  "versusTextPrecisionLast": "Siste forsøk",
+  "versusTextPrecisionAttempt": "Forsøk",
+  "versusTextFashionShow": "Catwalk-duell",
+  "versusTextFashionShowInfo": "Vis frem den mest originale catwalken deres etter tur. Dere har opptil 20 sekunder hver. Gruppen stemmer over den beste.",
+  "versusTextSquatDuel": "Knebøyduell",
+  "versusTextSquatDuelInfo": "Begge tar så mange kontrollerte knebøy som mulig på 20 sekunder. Tell bare knebøy som er riktig utført; den med flest vinner. Stopp hvis det gjør vondt.",
+  "versusTextPushUpDuel": "Armhevingsduell",
+  "versusTextPushUpDuelInfo": "Begge tar så mange kontrollerte armhevinger som mulig på 20 sekunder. Tell bare riktig utførte repetisjoner; den med flest vinner. Stopp hvis det gjør vondt.",
+  "versusTextJokeDuel": "Dårlig-vits-duell",
+  "versusTextJokeDuelInfo": "Fortell tullete vitser etter tur uten å le. Den første som ler, taper. Hvis ingen ler, velger gruppen den morsomste.",
+  "versusTextFlexibilityDuel": "Tøye-duell",
+  "versusTextFlexibilityDuelInfo": "Stå med strake knær og prøv å nå tærne dine. Den som når lengst uten å bøye knærne, vinner. Ikke tøy for hardt.",
+  "versusTextParanormalStoryDuel": "Paranormale historier",
+  "versusTextParanormalStoryDuelInfo": "Hver spiller forteller sin merkeligste paranormale eller mystiske historie. Gruppen stemmer frem den mest imponerende.",
+  "versusTextTwerkDuel": "Twerk-duell",
+  "versusTextTwerkDuelInfo": "Begge fremfører en kort twerk-dans. Gruppen stemmer over den mest originale opptredenen. Det er frivillig å være med.",
+  "versusTextObjectFlirtDuel": "Sjarmér en gjenstand",
+  "versusTextObjectFlirtDuelInfo": "Hver spiller gir en livløs gjenstand, som en lampe eller pute, et lekent og kreativt kompliment. Gruppen stemmer frem den morsomste opptredenen.",
+  "versusTextFloorRaceDuel": "Gulvkappløp",
+  "versusTextFloorRaceDuelInfo": "Legg dere på et ryddig og trygt gulv med beina samlet og armene langs siden. Konkurrer om å nå en avtalt målstrek i nærheten uten å reise dere. Stopp hvis det føles ubehagelig.",
+  "versusTextTeamsRepresentative": "Hvert lag velger en representant som skal konkurrere i ****",
+  "versusTextTeamsSelectRepresentative": "Velg én representant fra hvert lag",
+  "versusTextVs": "MOT",
+  "impostorTextRegular": "Vanlig spiller",
+  "impostorTextUndercover": "Infiltratør",
+  "impostorTextImpostor": "Bedrager",
+  "impostorTextSetUpGame": "Sett opp spillet",
+  "impostorTextPlayerCount": "{count} spillere",
+  "impostorTextRoleLimits": "Bedragere: strengt færre enn halvparten. Bedragere og infiltratører til sammen: høyst halvparten av spillerne.",
+  "impostorTextAtLeastThree": "Det kreves minst 3 spillere.",
+  "impostorTextImpostorCounter": "Bedragere (uten ord)",
+  "impostorTextUndercoverCounter": "Infiltratører (lignende ord)",
+  "impostorTextUndercoverInfo": "Infiltratøren ser et annet ord og vet ikke hvilken rolle vedkommende har.",
+  "impostorTextKeyWords": "Nøkkelord",
+  "impostorTextKeyWordsInfo": "Maksimalt ett nøkkelord for hver to vanlige spillere (opptil tre). Ordene fordeles slik at hver spiller bare får ett kort.",
+  "impostorTextSecretVoting": "Hemmelig avstemning",
+  "impostorTextSecretVotingInfo": "Hver spiller stemmer privat.",
+  "impostorTextMultipleRounds": "Flere avstemningsrunder",
+  "impostorTextMultipleRoundsInfo": "Gjenta avstemningen til alle bedragerne er funnet, eller de er like mange som de andre spillerne som er igjen.",
+  "impostorTextStartGame": "Start spillet",
+  "impostorTextBeginDiscussion": "Start diskusjonen",
+  "impostorTextNextPlayer": "Neste spiller",
+  "impostorTextPassTo": "Gi videre til",
+  "impostorTextSecretCard": "Det hemmelige kortet ditt",
+  "impostorTextHideCard": "Skjul kort",
+  "impostorTextRevealCard": "Vis kort",
+  "impostorTextImpostorCard": "Du er bedrageren. Prøv å gli inn i mengden!",
+  "impostorTextRoundNumber": "Runde {round}",
+  "impostorTextTimeToGiveClues": "På tide å gi hint!",
+  "impostorTextFirstToSpeak": "Først til å snakke",
+  "impostorTextDescribeWords": "Beskriv ordene uten å si dem direkte. Finn ut hvem som later som.",
+  "impostorTextStartSecretVoting": "Start hemmelig avstemning",
+  "impostorTextManualVotingInfo": "Bestem selv hvordan dere vil stemme. Appen registrerer ikke disse stemmene.",
+  "impostorTextFinishRevealRoles": "Avslutt og avslør rollene",
+  "impostorTextPassVoter": "Gi enheten til den som skal stemme. Ingen andre skal se valget.",
+  "impostorTextShowCandidates": "Vis kandidater",
+  "impostorTextChooseElimination": "Velg hvem som skal elimineres. Du kan ikke stemme på deg selv.",
+  "impostorTextConfirmVote": "Bekreft stemmen",
+  "impostorTextVotingResults": "Resultat av avstemningen",
+  "impostorTextVotesCount": "{count} stemmer",
+  "impostorTextVotingTie": "Uavgjort: ingen blir eliminert.",
+  "impostorTextEliminatedPlayer": "Eliminert spiller",
+  "impostorTextRoleValue": "Rolle: {role}",
+  "impostorTextVoteAgain": "Stem på nytt",
+  "impostorTextNextRound": "Neste runde",
+  "impostorTextSeeFinalResult": "Se sluttresultatet",
+  "impostorTextAllImpostorsFound": "Alle bedragerne er funnet!",
+  "impostorTextImpostorsWin": "Bedragerne er like mange som eller flere enn de andre spillerne som er igjen.",
+  "impostorTextVotingComplete": "Avstemningen er fullført.",
+  "impostorTextGameOver": "Spillet er over",
+  "impostorTextEveryonesRoles": "Alles roller",
+  "impostorTextNewGame": "Nytt spill",
+  "impostorTextStartError": "Kunne ikke starte spillet. Sjekk innstillingene.",
+  "gameImpostor": "Bedrager",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: etappe {position} av {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Hver spiller får to kort. Trekk flere kort eller stå. Den høyeste summen på maks 21 vinner.",
+  "versusTextBlackjackHit": "Trekk kort",
+  "versusTextBlackjackStand": "Stå",
+  "versusTextDiceDuel": "Terningduell",
+  "versusTextDiceDuelInfo": "Hver spiller kaster én terning. Høyeste tall vinner; like kast gir uavgjort.",
+  "versusTextDiceRoll": "Kast terningen",
+  "equiposMode": "Lag",
+  "impostorTextHideBeforePass": "Skjul kortet før du gir enheten videre.",
+  "impostorTextTapCardPrivately": "Trykk på kortet for å se det i skjul.",
+  "impostorTextTapToReveal": "Trykk for å avsløre",
+  "achievementTitle_generic_impostor_played": "Bedrageren: Under mistanke",
+  "achievementDescription_generic_impostor_played": "Spill Bedrageren én gang.",
+  "achievementTitle_generic_versus_played": "Duell: Første oppgjør",
+  "achievementDescription_generic_versus_played": "Spill Duell én gang.",
+  "achievementTitle_impostor_100": "Bedrageren: Mester i bedrag",
+  "achievementDescription_impostor_100": "Oppdag 100 forskjellige ord som tilhører de sivile i Bedrageren.",
+  "achievementTitle_impostor_all": "Bedrageren: Legende",
+  "achievementDescription_impostor_all": "Oppdag alle de siviles ord i Bedrageren.",
+  "achievementTitle_halloween_jokers": "Apokalypsens fire jokere",
+  "achievementDescription_halloween_jokers": "Oppdag alle fire halloweenjokere fra begge kortstokkene.",
+  "achievementTitle_christmas_list_switch": "Jul: Fra én liste til en annen",
+  "achievementDescription_christmas_list_switch": "Flytt en spiller mellom julenissens lister over snille og slemme barn i julen.",
+  "achievementTitle_easter_eggs": "Påske: Eggjeger",
+  "achievementDescription_easter_eggs": "Finn alle de sju gjemte påskeeggene.",
+  "achievementEasterEgg": "Gjemt påskeegg"
+}

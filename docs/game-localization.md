@@ -1,0 +1,80 @@
+# Game localization and linguistic quality
+
+Game content is localized independently of interface text. Each application stores `assets/i18n/game_data_*.json` catalogs. Locale identifiers distinguish languages, scripts and regional varieties. Review all four application copies; do not assume every section is identical between platforms. The interface catalog is documented in [UI localization](ui-localization.md).
+
+## Translation principles
+
+Use natural, attested vocabulary and idioms appropriate to the locale, its cultural references and the intended informal party-game register. For ordinary prompts, preserve the meaning, tone, negation, question or challenge structure and relevant context. Adapt references when necessary rather than copying literal foreign idioms. Compare the Spanish and English reference texts where meaning is ambiguous, while preserving intentional local adaptation.
+
+Translate entire phrases when foreign-language fragments affect meaning or naturalness. Do not delete entries or substitute only a leading phrase while leaving the rest untranslated. Retain proper nouns, established local borrowings, technical terms and intentional code-switching when they are natural in context.
+
+Preserve JSON keys, section lengths, semantic indices, ordering, placeholder tokens and unrelated entries. Platform-specific content differences must remain intact. Validate syntax and compare normalized duplicates before and after editing; do not introduce new collisions.
+
+## Review workflow
+
+1. Enumerate the relevant locales and read the complete target sections, not only search hits. If a file cannot be read, mark it unverified.
+2. Identify untranslated English or Spanish, unnatural borrowings, calques, hybrid grammar, incorrect meaning and inappropriate regional references.
+3. Record locale, platform, file, section, index, exact source phrase, proposed wording, reason, evidence and confidence.
+4. Use local dictionaries, corpora, established usage and native-speaker evidence. Mark uncertain alternatives for native review rather than inventing words.
+5. Apply supported contextual corrections consistently to the relevant platform copies, preserving the structure and each platform's intended differences.
+6. Recheck syntax, section counts, indices, placeholders, duplicate counts and the applicable structural validators.
+7. Track outstanding issues per locale. Do not mark a locale complete without linguistic review of its contents. Reopen review when its catalog changes. Reconcile concurrent edits before writing a review register.
+
+The machine-readable review register in [linguistic-review-status.json](../auditorias/linguistic-review-status.json) retains locale coverage and review states. These are review records, not fresh verification of the current catalogs. Detailed findings should be maintained as data, not chronological Markdown updates.
+
+## Anglicisms and code-switching
+
+Search for expressions such as `make up`, `makeup`, `hookup`, `hook up` and `high` to identify candidate non-English catalogs, but examine every phrase in context. A match alone is not an error: English-origin words can be natural loans, names, or part of established local speech.
+
+Use the following review states: pending, unverified, issues outstanding, native review required, corrected with no outstanding issues, and reviewed with no issues. Confidence applies to the individual finding, not the language as a whole.
+
+Consider regional variation explicitly, especially for mixed-language registers such as Taglish and for dialect-specific vocabulary. Avoid one-to-one word replacements for ambiguous terms; preserve grammatical agreement and semantic distinctions. A native review is needed whenever reliable evidence is insufficient.
+
+## Never Have I Ever
+
+The `yoNuncaFrases` pool contains 721 entries per catalog. The localized title is `gameYoNunca` in the interface ARBs. Maintain the intended first-person negative construction and the meaning of every statement.
+
+Run the read-only audit across all four applications:
+
+```sh
+python3 -m scripts.localization.audit_yo_nunca_locales --out /tmp/never-have-i-ever.md --json-out /tmp/never-have-i-ever.json
+```
+
+Use `--fail-on-issues` when findings should cause a failing exit status. The report detects English prefixes and embedded game titles, Spanish fragments, exact English/Spanish fallbacks, suspicious placeholders and untranslated ARB labels. Literal detection is a starting point, not proof of natural grammar, faithful meaning or absence of internal anglicisms.
+
+Review the entire sentence against its intended meaning. For ambiguous placeholders such as censored words, reconstruct the context with evidence rather than replacing asterisks mechanically. Preserve all 721 entries and their positions. Re-run the audit after editing. Generated JSON and Markdown reports are diagnostic outputs, not documentation of the current translation quality.
+
+## Impostor vocabulary
+
+Each locale uses 300 common/similar word pairs. A pair must meet all three linguistic and structural requirements:
+
+- Both terms exist in the target language and are natural in its region, with culturally appropriate references.
+- The terms have a clear, playable semantic association while remaining distinguishable.
+- The combined 600 terms contain no normalized collisions, with 300 distinct pairs.
+
+Unlike ordinary translated prompts, independent Impostor vocabularies need not be literal translations of the Spanish pair at each index. Preserve the semantic slot and regional substitution contracts where the validator requires them. Keep corresponding pairs aligned across the four platform copies and do not reorder a locale independently.
+
+Do not treat an automatically generated combination, affix or grammatical construction as a valid pair solely because it passes uniqueness checks. Verify spelling, morphology, agreement, regional usage, meanings and association for every pair. For languages with noun classes or complex inflection, verify the complete construction in context. Keep uncertain pairs pending until supported by reliable evidence.
+
+### Validation
+
+```sh
+python3 -m scripts.impostor.verify_impostor_game_data
+python3 -m scripts.impostor.audit_impostor_coverage
+python3 -m scripts.impostor.report_impostor_coverage
+python3 -m unittest discover -s scripts/impostor -t .
+```
+
+The structural validator checks required catalogs, 300-pair cardinality, normalized uniqueness, Spanish ordering, reviewed regional positions and platform parity. Missing vocabularies can use the English fallback at runtime. Coverage and structural correctness do not certify linguistic quality.
+
+For manual review, retain the exact common and similar terms, index, lexical source, meaning, grammatical evidence, regional usage, association and review status. Approve a pair only when all requirements are supported. Use NFKC normalization, trimming and case-folding when checking collisions. Review the entire locale before declaring it approved.
+
+## Linguistic references
+
+Use primary or native-authored evidence where available, and treat secondary word lists as supporting evidence rather than complete validation. Useful references include:
+
+- Shingazidja: [ORELC Comorian dictionary](https://orelc.ac/academy/ShikomoriWords/viewWord/zuzi), [Shingazidja–English Dictionary](https://eastafricaschoolserver.org/content/_public/Local%20Topics/Comoros/Language%20Resources/ShiNgazidja/ShiNgazidja-English%20Dictionary.pdf), [LangMap](https://langmaps.com/en/wordmap/zdj) and [grammar course](https://www.jeyries.fr/shingazidja/).
+- Bodo: [Xobdo dictionary](https://www.xobdo.org/).
+- Zarma: [Bisharat language resources](https://www.bisharat.net/).
+
+Source attestations of individual words do not automatically establish grammatical constructions, idiomatic usage or the suitability of a pair.

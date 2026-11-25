@@ -1,0 +1,681 @@
+import 'dart:math' as math;
+import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart' show kDebugMode;
+import '../../common/layout_metrics.dart';
+import '../../common/horizontal_scroll_region.dart';
+import '../../common/app_accessibility.dart';
+import '../../common/screen_components.dart';
+import '../../common/event_theme.dart';
+import '../../top_bar/app_top_bar.dart';
+import 'package:flutter/services.dart';
+import 'package:provider/provider.dart';
+import '../wombo_combo/wombo_combo_screen.dart';
+import '../generic/generic_screen.dart';
+import '../../top_bar/audio/app_audio_controller.dart';
+import '../../common/player/player_provider.dart';
+import '../../top_bar/consent.dart';
+import '../../common/player/player_tag.dart';
+import '../../common/ad_banner.dart';
+import '../../l10n/l10n.dart';
+import '../caballos/caballos_screen.dart';
+import '../ruleta/ruleta_screen.dart';
+import '../versus/versus_screen.dart';
+import '../impostor/impostor_screen.dart';
+
+class AddPlayersScreen extends StatefulWidget {
+  const AddPlayersScreen({super.key});
+
+  @override
+  State<AddPlayersScreen> createState() => _AddPlayersScreenState();
+}
+
+class _AddPlayersScreenState extends State<AddPlayersScreen> {
+  final TextEditingController playerNameController = TextEditingController();
+  final ScrollController _scrollController = ScrollController();
+  final ScrollController _playersScrollController = ScrollController();
+  final AdMobConsentManager _consentManager = AdMobConsentManager.instance;
+
+  int? _adPreloadWidth;
+
+  @override
+  void initState() {
+    super.initState();
+
+    SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
+      statusBarIconBrightness: Brightness.light,
+      systemNavigationBarIconBrightness: Brightness.light
+    ));
+
+    _consentManager.addListener(_handleConsentChanged);
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+
+    _adPreloadWidth = MediaQuery.sizeOf(context).width.truncate();
+    _preloadAdIfAllowed();
+  }
+
+  void _handleConsentChanged() {
+    if (!mounted) return;
+    _preloadAdIfAllowed();
+    setState(() {});
+  }
+
+  void _preloadAdIfAllowed() {
+    if (!_consentManager.canRequestAds) return;
+
+    final width = _adPreloadWidth;
+    if (width != null) {
+      AdBannerPreloader.instance.preload(width);
+    }
+  }
+
+  @override
+  void dispose() {
+    _consentManager.removeListener(_handleConsentChanged);
+    playerNameController.dispose();
+    _scrollController.dispose();
+    _playersScrollController.dispose();
+    super.dispose();
+  }
+
+  void addPlayer(PlayersProvider playersProvider, BuildContext context) {
+    final name = playerNameController.text.trim();
+
+    if (name.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.l10n.enterName)));
+      return;
+    }
+
+    if (playersProvider.players.contains(name)) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.l10n.duplicateName)));
+      return;
+    }
+
+    if (name.length > 15) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.l10n.nameTooLong)));
+      return;
+    }
+
+    playersProvider.addPlayer(name);
+    playerNameController.clear();
+  }
+
+  void _removePlayer(String player) {
+    final playersProvider = Provider.of<PlayersProvider>(context, listen: false);
+    playersProvider.removePlayer(player);
+  }
+
+  void _startGameWithTransition(Widget screen) {
+    SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
+      statusBarIconBrightness: Brightness.light,
+      systemNavigationBarIconBrightness: Brightness.light
+    ));
+
+    Navigator.push(
+      context,
+      PageRouteBuilder(
+        pageBuilder: (context, animation, secondaryAnimation) => screen,
+        transitionsBuilder: (context, animation, secondaryAnimation, child) {
+          return FadeTransition(opacity: animation, child: child);
+        },
+        transitionDuration: const Duration(milliseconds: 200),
+        reverseTransitionDuration: const Duration(milliseconds: 200)
+      )
+    );
+  }
+
+  void startGame(String gameType, PlayersProvider playersProvider) {
+    if (!_consentManager.gameInteractionAllowed) return;
+
+    final players = playersProvider.players;
+
+    switch (gameType) {
+      case 'yo-nunca':
+        _startGameWithTransition(const SimplePromptScreen(game: SimplePromptGame.yoNunca));
+      break;
+      case 'wombo-combo':
+        _startGameWithTransition(WomboComboScreen(players: players));
+      break;
+      case 'impostor':
+        _startGameWithTransition(ImpostorScreen(players: List<String>.of(players)));
+      break;
+      case 'quien-mas-probable':
+        _startGameWithTransition(const SimplePromptScreen(game: SimplePromptGame.quienMasProbable));
+      break;
+      case 'verdad-reto':
+        _startGameWithTransition(SimplePromptScreen(game: SimplePromptGame.verdadReto, players: players));
+      break;
+      case 'ruleta':
+        _startGameWithTransition(RuletaScreen(players: players));
+      break;
+      case 'terribles-decisiones':
+        _startGameWithTransition(const SimplePromptScreen(game: SimplePromptGame.terriblesDecisiones));
+      break;
+      case '123':
+        _startGameWithTransition(SimplePromptScreen(game: SimplePromptGame.oneTwoThree, players: players));
+      break;
+      case 'versus':
+        _startGameWithTransition(VersusScreen(players: List<String>.of(players)));
+      break;
+      case 'equipos':
+        _startGameWithTransition(SimplePromptScreen(game: SimplePromptGame.equipos, players: players));
+      break;
+      case 'caballos':
+        _startGameWithTransition(CaballosScreen(players: players));
+      break;
+    }
+  }
+
+  Widget _buildAdaptiveGameTitle(String name, {bool enabled = true}) {
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final maxFontSize = math.min(
+          constraints.maxWidth * LayoutMetrics.gameTitleFontFraction,
+          constraints.maxHeight * 0.42
+        ) * LayoutMetrics.safety;
+        final minFontSize = maxFontSize * 0.60;
+        const step = 0.5;
+        var fontSize = maxFontSize;
+        final textDirection = Directionality.of(context);
+        final textScaler = MediaQuery.textScalerOf(context);
+
+        while (fontSize > minFontSize) {
+          final painter = TextPainter(
+            text: TextSpan(
+              text: name,
+              style: TextStyle(fontWeight: FontWeight.w500, fontSize: fontSize, height: 1.15)
+            ),
+            maxLines: MediaQuery.textScalerOf(context).scale(12) >= 18 ? 3 : 2,
+            textDirection: textDirection,
+            textScaler: textScaler
+          )..layout(maxWidth: constraints.maxWidth);
+
+          if (!painter.didExceedMaxLines && painter.height <= constraints.maxHeight) {
+            break;
+          }
+          fontSize -= step;
+        }
+
+        return Center(
+          child: Text(
+            name,
+            style: TextStyle(color: AppEventPalette.isHalloween && !enabled ? AppEventPalette.halloweenDisabledText
+              : AppEventPalette.christmasDarkStyled ? const Color(0xFF94E9B4)
+              : (AppEventPalette.isChristmas && !enabled && !AppEventPalette.darkAppearance ? Colors.white70 : AppEventPalette.headingColor),
+                    fontWeight: FontWeight.w500, fontSize: fontSize, height: 1.15),
+            textAlign: TextAlign.center,
+            maxLines: MediaQuery.textScalerOf(context).scale(12) >= 18 ? 3 : 2,
+            overflow: TextOverflow.ellipsis
+          )
+        );
+      }
+    );
+  }
+
+  Widget _buildGameModeCard({
+    required String iconPath,
+    required String name,
+    required bool enabled,
+    required String gameType,
+    required PlayersProvider playersProvider
+  }) {
+    final panelWidth = LayoutMetrics.screenWidth(context) * (1 - 2 * LayoutMetrics.outerGutter);
+    final cardWidth = (panelWidth - 2 * panelWidth * LayoutMetrics.gridInset - panelWidth * LayoutMetrics.cardGap) / 2;
+    final cardIconSize = cardWidth * LayoutMetrics.gameCardIconFraction * LayoutMetrics.safety;
+    final iconWidget = Image.asset(
+      iconPath,
+      width: cardIconSize,
+      height: cardIconSize,
+      fit: BoxFit.contain
+    );
+
+    final VoidCallback? activate = enabled ? () {
+      AppAudioController.instance.playTick();
+      startGame(gameType, playersProvider);
+    } : null;
+
+    return Semantics(
+      label: name,
+      button: true,
+      enabled: enabled,
+      onTap: activate,
+      child: ExcludeSemantics(
+        child: GestureDetector(
+          onTap: activate,
+          child: Opacity(
+            opacity: AppEventPalette.isHalloween
+              || (AppEventPalette.isChristmas && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled))
+                ? 1.0 : (enabled ? 1.0 : 0.4),
+            child: Container(
+              height: double.infinity,
+              padding: EdgeInsets.symmetric(horizontal: cardWidth * (8 / 167), vertical: LayoutMetrics.screenH(context, 8)),
+              decoration: BoxDecoration(
+                color: AppEventPalette.isHalloween && !enabled
+                    ? AppEventPalette.halloweenDisabledFill
+                    : AppEventPalette.christmasDarkStyled && !enabled
+                    ? AppEventPalette.christmasDisabledRed
+                    : (AppEventPalette.isChristmas && !AppEventPalette.darkAppearance && !enabled
+                        ? const Color(0xFF134D30)
+                        : (AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor : Colors.white.withValues(alpha: 0.05))),
+                borderRadius: BorderRadius.circular(cardWidth * (12 / 167)),
+                border: Border.all(
+                  color: AppEventPalette.isSeasonal
+                    ? (AppEventPalette.isHalloween && !enabled
+                            ? AppEventPalette.halloweenDisabledBorder
+                            : AppEventPalette.christmasDarkStyled && !enabled
+                            ? AppEventPalette.christmasDisabledRedBorder
+                            : AppEventPalette.gridBorder(context).withValues(alpha: enabled ? 1 : 0.45))
+                    : Colors.white.withValues(alpha: enabled ? 0.2 : 0.1)),
+                boxShadow: [
+                  BoxShadow(color: Colors.black.withValues(alpha: 0.2), blurRadius: 4, offset: const Offset(0, 2))
+                ]
+              ),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Flexible(flex: 3, child: FittedBox(fit: BoxFit.scaleDown,
+                    child: Opacity(opacity: AppEventPalette.isHalloween && !enabled ? 0.85
+                      : (AppEventPalette.isChristmas && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
+                        && !enabled ? 0.55 : 1.0),
+                      child: iconWidget))),
+                  SizedBox(height: LayoutMetrics.screenH(context, 4)),
+                  Expanded(flex: 2, child: _buildAdaptiveGameTitle(name, enabled: enabled))
+                ]
+              )
+            )
+          )
+        )
+      )
+    );
+  }
+
+  Widget _buildGameModesGrid(
+    PlayersProvider playersProvider,
+    double viewportWidth) {
+      final textScale = MediaQuery.textScalerOf(context).scale(12) / 12;
+      final screenHeight = MediaQuery.sizeOf(context).height;
+      // Keep the original per-card proportions across six rows.
+      // Scroll the page instead of squeezing cards into the visible viewport.
+      final originalHeight = LayoutMetrics.gridHeight(viewportWidth, screenHeight, textScale);
+      final gamesHeight = originalHeight * 1.2;
+      final gap = viewportWidth * LayoutMetrics.cardGap;
+      final inset = viewportWidth * LayoutMetrics.gridInset;
+
+      Widget twoGameRow(Widget left, Widget right) {
+        return Expanded(
+          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [Expanded(child: left), SizedBox(width: gap), Expanded(child: right)])
+        );
+      }
+
+      return SizedBox(
+        key: const ValueKey('add_players_game_modes_grid'),
+        height: gamesHeight,
+        child: GamePanel(
+          christmasRed: true,
+          padding: EdgeInsets.all(inset),
+          radius: viewportWidth * (18 / 372),
+          child: Column(
+            children: [
+              twoGameRow(
+                _buildGameModeCard(
+                  iconPath: 'assets/icons/no_way.webp', name: context.l10n.gameYoNunca,
+                  enabled: true, gameType: 'yo-nunca', playersProvider: playersProvider
+                ),
+                _buildGameModeCard(
+                  iconPath: 'assets/icons/thinking.webp',
+                  name: context.l10n.gameMostLikely,
+                  enabled: true,
+                  gameType: 'quien-mas-probable',
+                  playersProvider: playersProvider
+                )
+              ),
+              SizedBox(height: LayoutMetrics.screenH(context, 10)),
+              twoGameRow(
+                _buildGameModeCard(
+                  iconPath: 'assets/icons/ballot_box.webp',
+                  name: context.l10n.gameTerribleDecisions,
+                  enabled: true,
+                  gameType: 'terribles-decisiones',
+                  playersProvider: playersProvider
+                ),
+                _buildGameModeCard(
+                  iconPath: 'assets/icons/truth_or_dare_icon.webp',
+                  name: context.l10n.gameTruthDare,
+                  enabled: true,
+                  gameType: 'verdad-reto',
+                  playersProvider: playersProvider
+                )
+              ),
+              SizedBox(height: LayoutMetrics.screenH(context, 10)),
+              twoGameRow(
+                _buildGameModeCard(iconPath: 'assets/icons/123_icon.webp', name: context.l10n.game321Drink, enabled: true, gameType: '123',
+                  playersProvider: playersProvider),
+                _buildGameModeCard(
+                  iconPath: 'assets/icons/casino-roulette.webp',
+                  name: context.l10n.gameDrinkRoulette,
+                  enabled: true,
+                  gameType: 'ruleta',
+                  playersProvider: playersProvider
+                )
+              ),
+              SizedBox(height: LayoutMetrics.screenH(context, 10)),
+              twoGameRow(
+                _buildGameModeCard(iconPath: 'assets/icons/horse_race_icon.webp', name: context.l10n.gameHorseRace, enabled: true,
+                  gameType: 'caballos', playersProvider: playersProvider),
+                _buildGameModeCard(iconPath: 'assets/icons/teams_vs_icon.webp', name: context.l10n.teams, enabled: true, gameType: 'equipos',
+                  playersProvider: playersProvider)
+              ),
+              SizedBox(height: LayoutMetrics.screenH(context, 10)),
+              twoGameRow(
+                _buildGameModeCard(
+                  iconPath: 'assets/icons/versus.webp',
+                  name: context.l10n.versusText('versus'),
+                  enabled: true,
+                  gameType: 'versus',
+                  playersProvider: playersProvider
+                ),
+                _buildGameModeCard(
+                  iconPath: 'assets/icons/impostor.webp',
+                  name: context.l10n.gameImpostor,
+                  enabled: true,
+                  gameType: 'impostor',
+                  playersProvider: playersProvider
+                )
+              ),
+              SizedBox(height: LayoutMetrics.screenH(context, 10)),
+              Expanded(
+                child: SizedBox(
+                  // Wombo Combo spans the entire responsive game grid.
+                  width: double.infinity,
+                  child: _buildGameModeCard(
+                    iconPath: 'assets/icons/spiral.webp',
+                    name: context.l10n.gameWomboCombo,
+                    enabled: playersProvider.players.length >= 2,
+                    gameType: 'wombo-combo',
+                    playersProvider: playersProvider
+                  )
+                )
+              ),
+              SizedBox(height: LayoutMetrics.screenH(context, 12)),
+              Text(
+                context.l10n.adultWarning,
+                textAlign: TextAlign.center,
+                maxLines: 3,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                  color: AppEventPalette.christmasDarkStyled ? const Color(0xFF94E9B4)
+                    : (AppEventPalette.isChristmas ? Colors.white : Colors.white54),
+                  fontSize: LayoutMetrics.font(context, 11),
+                  height: 1.15,
+                  fontStyle: FontStyle.italic
+                )
+              )
+            ]
+          )
+        )
+      );
+    }
+
+  Widget _buildPlayersContent() {
+    return Center(
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: 500),
+        child: Padding(
+          padding: LayoutMetrics.outerInsets(context, bottom: LayoutMetrics.screenH(context, 20)),
+          child: LayoutBuilder(
+            builder: (context, viewportConstraints) {
+              final playersProvider = Provider.of<PlayersProvider>(context, listen: true);
+              final players = playersProvider.players;
+              final layoutViewportWidth = viewportConstraints.maxWidth;
+              // The garland fits inside one mode card's width and height.
+              const garlandAspect = 1085 / 300;
+              final panelWidth = LayoutMetrics.screenWidth(context) *
+                  (1 - 2 * LayoutMetrics.outerGutter);
+              final cardWidth = (panelWidth -
+                  2 * panelWidth * LayoutMetrics.gridInset -
+                  panelWidth * LayoutMetrics.cardGap) / 2;
+              final textScale = MediaQuery.textScalerOf(context).scale(12) / 12;
+              final gridHeight = LayoutMetrics.gridHeight(
+                  layoutViewportWidth, MediaQuery.sizeOf(context).height, textScale) * 1.2;
+              final gridInset = layoutViewportWidth * LayoutMetrics.gridInset;
+              final gridGap = LayoutMetrics.screenH(context, 10);
+              final warningHeight = LayoutMetrics.screenH(context, 12) +
+                  LayoutMetrics.font(context, 11) * 3 * 1.15;
+              final cardHeight = math.max(0.0,
+                  (gridHeight - 2 * gridInset - 5 * gridGap - warningHeight) / 6);
+              final garlandWidth = math.max(0.0,
+                  math.min(layoutViewportWidth, math.min(cardWidth, cardHeight * garlandAspect)));
+              final garlandHeight = garlandWidth / garlandAspect;
+              Widget gameGrid() => IgnorePointer(
+                ignoring: !_consentManager.gameInteractionAllowed,
+                child: _buildGameModesGrid(playersProvider, layoutViewportWidth)
+              );
+              return Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  // Marcador de jugadores independiente del desplazamiento
+                  // horizontal de las etiquetas, solo visible en debug.
+                  Semantics(
+                    container: kDebugMode,
+                    explicitChildNodes: kDebugMode,
+                    label: kDebugMode ? 'wombo.debug.players:${players.join("|")}' : null,
+                    child: GamePanel(
+                    christmasRed: true,
+                    padding: EdgeInsets.all(layoutViewportWidth * LayoutMetrics.playersPanelInset),
+                    radius: layoutViewportWidth * (18 / 372),
+                    child: Column(
+                      children: [
+                        Row(
+                          children: [
+                            Expanded(
+                              child: TextField(
+                                controller: playerNameController,
+                                style: TextStyle(
+                                  color: AppEventPalette.headingColor,
+                                  fontSize: LayoutMetrics.font(context, 16)
+                                ),
+                                decoration: InputDecoration(
+                                  hintText:context.l10n.addNamesHint,
+                                  hintStyle: TextStyle(color: AppEventPalette.isSeasonal
+                                      ? AppEventPalette.headingColor.withValues(alpha: 0.72) : Colors.white54),
+                                  filled: true,
+                                  fillColor: AppEventPalette.isChristmas && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
+                                      ? AppEventPalette.gridCardColor : Colors.white.withValues(alpha: 0.1),
+                                  border: OutlineInputBorder(
+                                    borderRadius: BorderRadius.circular(layoutViewportWidth * (10 / 372)),
+                                    borderSide: BorderSide.none
+                                  ),
+                                  enabledBorder: AppEventPalette.isChristmas
+                                    && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
+                                      ? OutlineInputBorder(borderRadius: BorderRadius.circular(layoutViewportWidth * (10 / 372)),
+                                          borderSide: BorderSide(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasCard
+                                            : Colors.white, width: 1.5)) : null,
+                                  focusedBorder: AppEventPalette.isChristmas
+                                    && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
+                                      ? OutlineInputBorder(borderRadius: BorderRadius.circular(layoutViewportWidth * (10 / 372)),
+                                          borderSide: BorderSide(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasCard
+                                            : Colors.white, width: 2)) : null,
+                                  contentPadding: EdgeInsets.symmetric(
+                                    horizontal: layoutViewportWidth * (15 / 372),
+                                    vertical: LayoutMetrics.screenH(context, 12)
+                                  )
+                                ),
+                                onSubmitted: (_) => addPlayer(playersProvider, context)
+                              )
+                            ),
+                            SizedBox(width: layoutViewportWidth * (10 / 372)),
+                            ElevatedButton(
+                              onPressed: () {
+                                AppAudioController.instance.playTick();
+                                addPlayer(playersProvider, context);
+                              },
+                              style: ElevatedButton.styleFrom(
+                                backgroundColor: AppEventPalette.isSeasonal
+                                    ? (AppEventPalette.isChristmas && !AppEventPalette.darkAppearance
+                                        ? AppEventPalette.gridCardColor : AppEventPalette.action(context))
+                                    : const Color(0xFF29B6F6),
+                                foregroundColor: AppEventPalette.isSeasonal
+                                  ? (AppEventPalette.isHalloween || AppEventPalette.christmasDarkStyled
+                                    ? Theme.of(context).colorScheme.onPrimary
+                                    : Theme.of(context).colorScheme.onSecondary)
+                                  : Colors.white,
+                                padding: EdgeInsets.symmetric(
+                                  horizontal: layoutViewportWidth * (20 / 372),
+                                  vertical: LayoutMetrics.screenH(context, 15)
+                                ),
+                                shape: RoundedRectangleBorder(
+                                  borderRadius: BorderRadius.circular(layoutViewportWidth * (10 / 372)),
+                                  side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context) : Colors.transparent)
+                                ),
+                                elevation: 4
+                              ),
+                              child: FittedBox(
+                                fit: BoxFit.scaleDown,
+                                child: Text(
+                                  context.l10n.add,
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                    fontSize: layoutViewportWidth * (14 / 372) * LayoutMetrics.safety,
+                                    fontWeight: FontWeight.w600
+                                  )
+                                )
+                              )
+                            )
+                          ]
+                        ),
+                        if (players.isNotEmpty) ...[
+                          SizedBox(height: LayoutMetrics.screenH(context, 15))
+                        ],
+                        if (players.isNotEmpty)
+                            SizedBox(
+                              height: LayoutMetrics.screenH(context, 40) * (MediaQuery.textScalerOf(context).scale(12) / 12)
+                                  .clamp(1.0, 1.5) + 8,
+                              child: HorizontalScrollRegion(
+                                controller: _playersScrollController,
+                                child: Row(
+                                    mainAxisSize: MainAxisSize.min,
+                                    children: [
+                                      for (final player in players) ...[
+                                        PlayerTag(onRemove: () => _removePlayer(player), playerName: player),
+                                        SizedBox(width: LayoutMetrics.screenW(context, 8))
+                                      ]
+                                    ]
+                                  )
+                              )
+                            ),
+                        if (players.isEmpty) ...[
+                          SizedBox(height: LayoutMetrics.screenH(context, 15)),
+                          // Marcador de estado accesible solo en debug para
+                          // comprobar que no queda ningún jugador entre fichas.
+                          if (kDebugMode)
+                            Semantics(
+                              label: 'wombo.debug.players.empty',
+                              child: ExcludeSemantics(
+                                child: Text(
+                                  context.l10n.addNamesUnlockModes,
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                    color: AppEventPalette.christmasDarkStyled ? const Color(0xFFFFA4B0)
+                                      : (AppEventPalette.isChristmas ? const Color(0xFFFFFFFF) : Colors.white54),
+                                    fontSize: LayoutMetrics.font(context, 12),
+                                    fontStyle: FontStyle.italic
+                                  )
+                                )
+                              )
+                            )
+                          else
+                            Text(
+                              context.l10n.addNamesUnlockModes,
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                color: AppEventPalette.christmasDarkStyled ? const Color(0xFFFFA4B0)
+                                  : (AppEventPalette.isChristmas ? const Color(0xFFFFFFFF) : Colors.white54),
+                                fontSize: LayoutMetrics.font(context, 12),
+                                fontStyle: FontStyle.italic
+                              )
+                            )
+                        ]
+                      ]
+                    )
+                    )
+                  ),
+                  if (AppEventPalette.isChristmas) ...[
+                    SizedBox(height: math.max(LayoutMetrics.screenH(context, 10),
+                        garlandHeight / 2 + LayoutMetrics.screenH(context, 4))),
+                    Stack(
+                      clipBehavior: Clip.none,
+                      alignment: Alignment.topCenter,
+                      children: [
+                        gameGrid(),
+                        Positioned(
+                          top: -garlandHeight / 2,
+                          width: garlandWidth,
+                          height: garlandHeight,
+                          child: IgnorePointer(
+                            ignoring: true,
+                            child: ExcludeSemantics(
+                              child: Image.asset(
+                                'assets/eventos/navidad/guirnalda.webp',
+                                width: garlandWidth,
+                                height: garlandHeight,
+                                fit: BoxFit.contain
+                              )
+                            )
+                          )
+                        )
+                      ]
+                    )
+                  ] else ...[
+                    SizedBox(height: LayoutMetrics.screenH(context, 10)),
+                    Container(
+                      height: 1,
+                      color: Colors.white.withValues(alpha: 0.2),
+                      margin: EdgeInsets.symmetric(vertical: LayoutMetrics.screenH(context, 10))
+                    ),
+                    gameGrid()
+                  ]
+                ]
+              );
+            }
+          )
+        )
+      )
+    );
+  }
+
+  Widget _buildViewportBody() {
+    return LayoutBuilder(
+      builder: (context, viewport) {
+        final empty = context.watch<PlayersProvider>().players.isEmpty;
+        final topBar = AppTopBar(
+          showTitle: false,
+          bugDiagnosticsBuilder: () => <String, Object?>{
+            'screenName': 'add_players',
+            'playersCount': context.read<PlayersProvider>().players.length
+          }
+        );
+        if (empty) {
+          return Column(children: [topBar, Expanded(child: SingleChildScrollView(controller: _scrollController, child: _buildPlayersContent()))]);
+        }
+
+        return SingleChildScrollView(controller: _scrollController, child: Column(children: [topBar, _buildPlayersContent()]));
+      }
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: AppAccessibility.highContrast(context) ? Colors.black : AppEventPalette.scaffoldColor(context),
+      extendBodyBehindAppBar: true,
+      resizeToAvoidBottomInset: false,
+      body: Container(
+        decoration: GameScaffold.decorationFor(context),
+        child: SafeArea(top: false, child: _buildViewportBody())
+      )
+    );
+  }
+}

@@ -1,0 +1,570 @@
+{
+  "@@locale": "ru",
+  "enterName": "Введите имя",
+  "duplicateName": "Это имя уже существует",
+  "nameTooLong": "Имя не может быть длиннее 15 символов",
+  "gameYoNunca": "Я никогда не",
+  "gameMostLikely": "Кто скорее всего...?",
+  "gameTerribleDecisions": "Ужасные решения",
+  "gameHorseRace": "Скачки",
+  "gameTruthDare": "Правда или действие",
+  "game321Drink": "3, 2, 1... Пей!",
+  "gameDrinkRoulette": "Алко-рулетка",
+  "adultWarning": "Это приложение содержит темы для взрослых и упоминания алкоголя. Только для совершеннолетних",
+  "addNamesHint": "Добавить имена",
+  "add": "Добавить",
+  "addNamesUnlockModes": "Добавьте игроков, чтобы открыть больше режимов, заданий и вопросов",
+  "discards": "Сброс",
+  "empty": "Пусто",
+  "placeYourBets": "Делайте ставки!",
+  "deck": "Колода",
+  "deckCards": "{count, plural, =0{0 карт} one{{count} карта} few{{count} карты} many{{count} карт} other{{count} карты}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Играть снова",
+  "drawCard": "Взять карту",
+  "raceAboutToStart": "Скачка вот-вот начнётся!",
+  "betOnWinningHorse": "Поставьте на лошадь, которая, по-вашему, победит",
+  "startRace": "Начать скачку",
+  "back": "Назад",
+  "suitOros": "Монеты",
+  "suitCopas": "Кубки",
+  "suitEspadas": "Мечи",
+  "suitBastos": "Жезлы",
+  "turnOf": "Ход игрока:",
+  "drinkForEachMissing": "Пей за каждый пропущенный ответ",
+  "nextPlayer": "Следующий игрок",
+  "thoseWhoDidDrink": "Кто это делал или с кем это делали — пьёт! 🍻",
+  "yoNuncaUpper": "Я НИКОГДА НЕ",
+  "mostLikelyUpper": "КТО СКОРЕЕ ВСЕГО...?",
+  "whatDoYouPreferUpper": "ЧТО ТЫ ВЫБЕРЕШЬ?",
+  "choose": "Выбери:",
+  "truthUpper": "ПРАВДА",
+  "dareUpper": "ДЕЙСТВИЕ",
+  "playersLabel": "Игроки:",
+  "nextChallenge": "Следующее задание",
+  "viewTeams": "Показать команды",
+  "teams": "Команды",
+  "blueTeam": "Синяя команда",
+  "redTeam": "Красная команда",
+  "managePlayers": "Управление игроками",
+  "managePlayersButton": "Управлять игроками",
+  "playerNameHint": "Имя игрока",
+  "currentPlayers": "Текущие игроки ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Изменения сохраняются автоматически",
+  "playersReady": "{count, plural, one{{count} игрок готов} few{{count} игрока готовы} many{{count} игроков готовы} other{{count} игрока готовы}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Правило",
+  "cellChallengeTitle": "Задание",
+  "cellGeekQuestionTitle": "Гик-вопрос",
+  "everyoneAnswers": "Отвечают все",
+  "selectedPlayerDrinks": "Выбранный игрок пьёт",
+  "truthTitle": "Правда",
+  "everyoneFinishesDrink": "Все допивают свой напиток!",
+  "drinkTitle": "Выпивка!",
+  "cheers": "За здоровье 🍻",
+  "drinkActionTitle": "Пьём!",
+  "preferenceTitle": "Что ты выберешь?",
+  "preferenceExplanation": "Отвечают все, меньшинство пьёт",
+  "communistRoundContent": "КОММУНИСТИЧЕСКИЙ РАУНД ☭, если одному игроку нужно выпить, пьют все",
+  "communistRoundTitle": "КОММУНИСТИЧЕСКИЙ РАУНД!",
+  "everyoneDrinks": "Пьют все!",
+  "cellLabel": "Клетка:",
+  "wait": "Подожди...",
+  "tapDiceToRoll": "Нажми на кубик,\nчтобы бросить",
+  "tapAnywhereToContinue": "Нажми в любом месте, чтобы продолжить",
+  "cellNumber": "Клетка {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Запустить таймер",
+  "secondsRemaining": "секунд осталось",
+  "skipTimer": "Пропустить таймер",
+  "timeUp": "Время вышло!",
+  "continueButton": "Продолжить",
+  "congratulations": "Поздравляем!",
+  "playerWon": "{player} выиграл игру",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Спасибо за игру в Wombo Combo!",
+  "noBetsYet": "Ставок пока нет",
+  "myBets": "Мои ставки:",
+  "rouletteRed": "Красное",
+  "rouletteBlack": "Чёрное",
+  "rouletteGreen": "Зелёное",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Чётное",
+  "rouletteOdd": "Нечётное",
+  "rouletteFirstDozen": "1-я дюжина",
+  "rouletteSecondDozen": "2-я дюжина",
+  "rouletteThirdDozen": "3-я дюжина",
+  "rouletteColumnOne": "Колонка 1",
+  "rouletteColumnTwo": "Колонка 2",
+  "rouletteColumnThree": "Колонка 3",
+  "roulettePayoutTwoToOne": "2 к 1",
+  "rouletteRedUpper": "КРАСНОЕ",
+  "rouletteBlackUpper": "ЧЁРНОЕ",
+  "rouletteEvenUpper": "ЧЁТНОЕ",
+  "rouletteOddUpper": "НЕЧЁТНОЕ",
+  "sipCount": "{count, plural, one{{count} глоток} few{{count} глотка} many{{count} глотков} other{{count} глотка}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, one{{count} бокал} few{{count} бокала} many{{count} бокалов} other{{count} бокала}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, one{ПОЛУЧАЕТ {count} ГЛОТОК ДЛЯ РАСПРЕДЕЛЕНИЯ} few{ПОЛУЧАЕТ {count} ГЛОТКА ДЛЯ РАСПРЕДЕЛЕНИЯ} many{ПОЛУЧАЕТ {count} ГЛОТКОВ ДЛЯ РАСПРЕДЕЛЕНИЯ} other{ПОЛУЧАЕТ {count} ГЛОТКА ДЛЯ РАСПРЕДЕЛЕНИЯ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, one{ПЬЁТ {count} ГЛОТОК} few{ПЬЁТ {count} ГЛОТКА} many{ПЬЁТ {count} ГЛОТКОВ} other{ПЬЁТ {count} ГЛОТКА}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, one{ПОЛУЧАЕТ {count} БОКАЛ ДЛЯ РАСПРЕДЕЛЕНИЯ} few{ПОЛУЧАЕТ {count} БОКАЛА ДЛЯ РАСПРЕДЕЛЕНИЯ} many{ПОЛУЧАЕТ {count} БОКАЛОВ ДЛЯ РАСПРЕДЕЛЕНИЯ} other{ПОЛУЧАЕТ {count} БОКАЛА ДЛЯ РАСПРЕДЕЛЕНИЯ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, one{ПЬЁТ {count} БОКАЛ} few{ПЬЁТ {count} БОКАЛА} many{ПЬЁТ {count} БОКАЛОВ} other{ПЬЁТ {count} БОКАЛА}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "БЕЗ ИЗМЕНЕНИЙ",
+  "betCount": "{count, plural, one{{count} ставка} few{{count} ставки} many{{count} ставок} other{{count} ставки}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Первый игрок",
+  "previous": "Предыдущий",
+  "lastPlayer": "Последний игрок",
+  "next": "Следующий",
+  "spinRoulette": "Крутить рулетку",
+  "rouletteResult": "Результат рулетки",
+  "rouletteColorResult": "Цвет: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Нажми, чтобы пропустить",
+  "homeWidgetFirstLaunch": "Открой приложение один раз, чтобы активировать виджет",
+  "bugReportTitle": "Сообщить об ошибке",
+  "bugReportTypeLabel": "Тип ошибки",
+  "bugReportCategoryTranslation": "Перевод",
+  "bugReportCategoryFunctionality": "Работа приложения",
+  "bugReportCategoryOther": "Другое",
+  "bugReportAdditionalInfoLabel": "Дополнительная информация",
+  "bugReportAdditionalInfoHint": "Что произошло? Что вы ожидали?",
+  "bugReportDiagnosticsNote": "Технические данные текущего экрана добавляются автоматически. Имена игроков не добавляются.",
+  "bugReportSend": "Отправить отчёт",
+  "bugReportSending": "Отправка…",
+  "bugReportSent": "Отчёт успешно отправлен",
+  "bugReportSendFailedCopied": "Не удалось отправить. Отчёт скопирован в буфер обмена.",
+  "bugReportSendFailed": "Не удалось отправить отчёт",
+  "supportOnlineProjects": "Ты можешь помочь мне поддерживать мои проекты онлайн!",
+  "supportOtherProjects": "Другие проекты",
+  "enableDarkMode": "Включить тёмную тему",
+  "disableDarkMode": "Выключить тёмную тему",
+  "fortuneWheel": "Колесо фортуны",
+  "achievementsTitle": "Достижения",
+  "achievementsRefreshProgress": "Обновить прогресс",
+  "achievementsLoadError": "Не удалось загрузить прогресс.",
+  "achievementsCount": "Разблокировано {completed} из {total}",
+  "achievementsUnlocked": "Разблокировано",
+  "achievementsLocked": "Заблокировано",
+  "achievementsPlayUnavailable": "Google Play Games недоступен. Здесь вы можете просмотреть свои достижения.",
+  "supportOpenLinkFailed": "Не удалось открыть ссылку.",
+  "supportProjectTooltip": "Поддержать проект",
+  "privacyOptionsTooltip": "Параметры конфиденциальности",
+  "volumeTooltip": "Объем",
+  "gameBoardNotConfigured": "Ошибка: плата не настроена",
+  "webLoadGamesFailed": "Не удалось загрузить игры. Проверьте свое соединение.",
+  "appStartupFailed": "Не удалось запустить Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Книга правил",
+  "achievementDescription_wombo_combo_rulebook": "Откройте для себя каждое правило.",
+  "achievementTitle_team_challenge_champion": "Чемпион командного испытания",
+  "achievementDescription_team_challenge_champion": "Откройте для себя все командные испытания.",
+  "achievementTitle_terrible_decisions_expert": "Эксперт по ужасным решениям",
+  "achievementDescription_terrible_decisions_expert": "Откройте для себя каждое ужасное решение.",
+  "achievementTitle_truth_seeker": "Правда или действие: Искатель истины",
+  "achievementDescription_truth_seeker": "Откройте для себя каждую истину.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Компьютерщик",
+  "achievementDescription_wombo_combo_geek": "Откройте для себя каждый вопрос компьютерщика.",
+  "achievementTitle_most_likely_legend": "Самая вероятная легенда",
+  "achievementDescription_most_likely_legend": "Откройте для себя все наиболее вероятные подсказки.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Снизу вверх",
+  "achievementDescription_wombo_combo_bottoms_up": "Откройте для себя все подсказки о питье.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Чемпион",
+  "achievementDescription_wombo_combo_champion": "Завершите игру Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Рулетка: делайте ставки",
+  "achievementDescription_roulette_place_your_bets": "Сыграйте в рулетку один раз.",
+  "achievementTitle_roulette_master_of_gambling": "Рулетка: мастер азартных игр",
+  "achievementDescription_roulette_master_of_gambling": "Выиграйте ставку в рулетке на ноль.",
+  "achievementTitle_daredevil_100": "Правда или действие: Сорвиголова",
+  "achievementDescription_daredevil_100": "Откройте для себя 100 вызовов.",
+  "achievementTitle_daredevil_all": "Правда или действие: Сорвиголова II",
+  "achievementDescription_daredevil_all": "Откройте для себя каждый вызов.",
+  "achievementTitle_countdown_100": "3 2 1 Напиток: Новичок",
+  "achievementDescription_countdown_100": "Откройте для себя 100 подсказок обратного отсчета.",
+  "achievementTitle_countdown_300": "3 2 1 Напиток: Эксперт",
+  "achievementDescription_countdown_300": "Откройте для себя 300 подсказок обратного отсчета.",
+  "achievementTitle_countdown_all": "3 2 1 Напиток: Легенда",
+  "achievementDescription_countdown_all": "Откройте для себя каждую подсказку обратного отсчета.",
+  "achievementTitle_never_100": "Я никогда этого не делал: Новичок",
+  "achievementDescription_never_100": "Откройте для себя 100 подсказок «Я никогда не был».",
+  "achievementTitle_never_300": "Никогда Я Никогда: Обычный",
+  "achievementDescription_never_300": "Откройте для себя 300 подсказок «Я никогда не был».",
+  "achievementTitle_never_500": "Я никогда этого не делал: эксперт",
+  "achievementDescription_never_500": "Откройте для себя 500 подсказок «Я никогда не был».",
+  "achievementTitle_never_all": "Я никогда не был: Легенда",
+  "achievementDescription_never_all": "Откройте для себя все подсказки «Я никогда не был».",
+  "achievementTitle_horse_race_played": "Скачки: Стартовая линия",
+  "achievementDescription_horse_race_played": "Начните скачки.",
+  "achievementTitle_horse_race_four_suits": "Скачки: четыре масти",
+  "achievementDescription_horse_race_four_suits": "Выиграйте в каждой из четырех мастей.",
+  "achievementTitle_generic_never_played": "Я никогда не был: первый раунд",
+  "achievementDescription_generic_never_played": "Игра Никогда Я Никогда.",
+  "achievementTitle_generic_most_likely_played": "Наиболее вероятно: первый выбор",
+  "achievementDescription_generic_most_likely_played": "Игра «Скорее всего».",
+  "achievementTitle_generic_terrible_played": "Ужасные решения: трудный выбор",
+  "achievementDescription_generic_terrible_played": "Играйте в «Ужасные решения».",
+  "achievementTitle_generic_truth_dare_played": "Правда или действие: твой ход",
+  "achievementDescription_generic_truth_dare_played": "Играйте в «Правду или действие».",
+  "achievementTitle_generic_321_played": "3 2 1 Напиток: обратный отсчет начался",
+  "achievementDescription_generic_321_played": "Играем 3 2 1.",
+  "achievementTitle_generic_teams_played": "Командные испытания: командный игрок",
+  "achievementDescription_generic_teams_played": "Играйте в командные испытания.",
+  "achievementTitle_generic_all_played": "Обозреватель режима вечеринки",
+  "achievementDescription_generic_all_played": "Сыграйте во все восемь режимов для компании.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Противостояние",
+  "versusTextStart": "Начать",
+  "versusTextBetPrompt": "Как думаете, кто победит? Делайте ставки!",
+  "versusTextTicTacToeInfo": "Ходите по очереди. Чтобы победить, выстройте три символа в ряд.",
+  "versusTextCell": "Клетка",
+  "versusTextEmptyCell": "пусто",
+  "versusTextCard": "Карта",
+  "versusTextFaceDown": "рубашкой вверх",
+  "versusTextMatched": "пара найдена",
+  "versusTextHeart": "сердце",
+  "versusTextCoin": "монета",
+  "versusTextDiamond": "ромб",
+  "versusTextClover": "клевер",
+  "versusTextCrown": "корона",
+  "versusTextSpade": "пика",
+  "versusTextUp": "Вверх",
+  "versusTextDown": "Вниз",
+  "versusTextPongField": "Вертикальный понг. Двигайте верхнюю или нижнюю ракетку влево и вправо.",
+  "versusTextRockPaper": "Камень, ножницы, бумага",
+  "versusTextOddsEvens": "Чёт или нечёт",
+  "versusTextTicTacToe": "Крестики-нолики",
+  "versusTextPong": "Ретро-понг",
+  "versusTextMemory": "Игра на память",
+  "versusTextThumbWar": "Борьба на больших пальцах",
+  "versusTextStaring": "Гляделки",
+  "versusTextHighFive": "Дуэль на реакцию",
+  "versusTextRockPaperInfo": "На счёт три оба игрока показывают камень, ножницы или бумагу. Побеждает выигравший два раунда из трёх.",
+  "versusTextOddsEvensInfo": "Выберите чёт или нечёт, затем одновременно покажите от 0 до 5 пальцев. Сложите числа, чтобы определить победителя.",
+  "versusTextThumbWarInfo": "Сцепите руки и попробуйте прижать большой палец соперника на три секунды.",
+  "versusTextStaringInfo": "Смотрите друг другу в глаза. Кто первым моргнёт или засмеётся, тот проиграл.",
+  "versusTextHighFiveInfo": "Вытяните руки. Попробуйте коснуться руки соперника, пока он её не убрал. После каждой попытки меняйтесь ролями.",
+  "versusTextTurn": "Ход:",
+  "versusTextWins": "побеждает!",
+  "versusTextDraw": "Ничья!",
+  "versusTextMemoryInfo": "Находите одинаковые пары. За каждую найденную пару получаете дополнительный ход.",
+  "versusTextPongInfo": "Каждый управляет своей ракеткой на одном конце телефона. Первый, кто наберёт 3 очка, побеждает.",
+  "versusTextAgain": "Играть ещё раз",
+  "versusTextAtLeastTwo": "Чтобы играть в противостояние, добавьте хотя бы двух игроков.",
+  "versusTextClose": "Закрыть",
+  "versusTextLeft": "Влево",
+  "versusTextRight": "Вправо",
+  "versusTextPoker": "Покер с обменом пяти карт",
+  "versusTextPokerIntro": "Каждый игрок получает пять карт и может заменить до трёх. Побеждает лучшая комбинация. Передавайте телефон после каждого хода.",
+  "versusTextPokerPass": "Передайте телефон указанному игроку. Только он должен видеть свои карты.",
+  "versusTextPokerReveal": "Показать мои карты",
+  "versusTextPokerSelection": "Выберите до трёх карт для замены или оставьте все пять.",
+  "versusTextPokerDraw": "Подтвердить карты",
+  "versusTextCardRank": "достоинство",
+  "versusTextAssetError": "Не удалось загрузить изображения карт.",
+  "versusTextWanted": "Охота за значками",
+  "versusTextWantedInfo": "Найдите 3 заданных значка среди 35 движущихся изображений на своём поле. Первый, кто найдёт все три, побеждает. Через 20 секунд выигрывает тот, у кого больше очков; при равенстве — ничья.",
+  "versusTextWantedFind": "Найдите",
+  "versusTextWantedItem": "Движущееся изображение",
+  "versusTextArmWrestle": "Армрестлинг",
+  "versusTextArmWrestleInfo": "Поставьте локти на устойчивый стол, сцепите руки и попытайтесь опустить руку соперника. При боли немедленно остановитесь.",
+  "versusTextTapRace": "Гонка нажатий",
+  "versusTextTapRaceInfo": "Оба игрока как можно быстрее нажимают свою кнопку в течение 10 секунд. Побеждает набравший больше очков.",
+  "versusTextTap": "ЖМИ!",
+  "versusTextTrafficLight": "Светофор",
+  "versusTextTrafficLightInfo": "Дождитесь зелёного сигнала и нажмите свою кнопку. Нажатие на красный — фальстарт и поражение. Побеждает самый быстрый.",
+  "versusTextLightWait": "ЖДИТЕ",
+  "versusTextLightNow": "СТАРТ!",
+  "versusTextLightPress": "ЖМИ!",
+  "versusTextLightFalseStart": "Фальстарт",
+  "versusTextLightNoReaction": "Нет реакции",
+  "versusTextLightFinished": "Готово",
+  "versusTextPerfectTimer": "Идеальный секундомер",
+  "versusTextPerfectTimerInfo": "По очереди попытайтесь остановить скрытый таймер ровно на 5,000 секунды. Передавайте телефон. Кто ближе к цели, тот и победил.",
+  "versusTextClockPass": "Следующий игрок:",
+  "versusTextClockStart": "Запустить таймер",
+  "versusTextClockStop": "СТОП!",
+  "versusTextClockTarget": "Цель: 5,000 с",
+  "versusTextClockRunning": "Время скрыто. Постарайтесь остановить таймер как можно ближе к пяти секундам.",
+  "versusTextDanceDuel": "Танцевальная дуэль",
+  "versusTextDanceDuelInfo": "Оба танцуют 20 секунд под музыку или ритм, выбранный компанией. Остальные выбирают победителя.",
+  "versusTextHigherLower": "Больше или меньше",
+  "versusTextHigherLowerInfo": "Передавайте телефон по очереди. Каждый пять раз угадывает, будет следующая карта старше или младше. Туз — самая старшая карта. У кого больше правильных ответов, тот победил.",
+  "versusTextHigher": "Больше",
+  "versusTextLower": "Меньше",
+  "versusTextHigherPass": "Следующий игрок:",
+  "versusTextHigherReady": "Показать мою карту",
+  "versusTextHigherProgress": "Прогноз",
+  "versusTextHigherCorrect": "Верно!",
+  "versusTextHigherWrong": "Неверно!",
+  "versusTextHigherContinue": "Следующая карта",
+  "versusTextCardMatch": "Совпадение карт",
+  "versusTextCardMatchInfo": "В течение 20 секунд следите за двумя картами. Когда их значения совпадут, нажмите свою кнопку раньше соперника. За правильное первое нажатие даётся 1 очко, за ошибочное — снимается 1. Побеждает набравший больше очков.",
+  "versusTextCardMatchTap": "СОВПАЛО!",
+  "versusTextCardMatchRound": "Пара",
+  "versusTextCardMatchCorrect": "Верно! +1",
+  "versusTextCardMatchFalse": "Ошибка! -1",
+  "versusTextPrecision": "На точность",
+  "versusTextPrecisionInfo": "Каждый игрок останавливает движущийся маркер как можно ближе к центру. У каждого по 3 попытки, всего 15 секунд. За попытку можно получить до 100 очков. Побеждает тот, у кого больше очков.",
+  "versusTextPrecisionPoints": "очков",
+  "versusTextPrecisionTarget": "Остановите движущийся маркер в центре",
+  "versusTextPrecisionStop": "СТОП!",
+  "versusTextPrecisionLast": "Последняя попытка",
+  "versusTextPrecisionAttempt": "Попытка",
+  "versusTextFashionShow": "Дуэль на подиуме",
+  "versusTextFashionShowInfo": "По очереди продемонстрируйте самую оригинальную походку по подиуму. У каждого до 20 секунд. Компания выбирает лучшую.",
+  "versusTextSquatDuel": "Дуэль приседаний",
+  "versusTextSquatDuelInfo": "Оба игрока делают как можно больше правильных приседаний за 20 секунд. Считайте только полностью выполненные повторения. У кого больше, тот победил. При боли остановитесь.",
+  "versusTextPushUpDuel": "Дуэль отжиманий",
+  "versusTextPushUpDuelInfo": "Оба игрока делают как можно больше правильных отжиманий за 20 секунд. Считайте только полностью выполненные повторения. У кого больше, тот победил. При боли остановитесь.",
+  "versusTextJokeDuel": "Дуэль плохих шуток",
+  "versusTextJokeDuelInfo": "По очереди рассказывайте глупые шутки, стараясь не засмеяться. Кто первым засмеётся, тот проиграл. Если никто не засмеётся, компания выберет самую смешную шутку.",
+  "versusTextFlexibilityDuel": "Дуэль на гибкость",
+  "versusTextFlexibilityDuelInfo": "Встаньте с прямыми коленями и попробуйте дотянуться до пальцев ног. Побеждает тот, кто дотянется дальше, не сгибая колени. Не растягивайтесь через силу.",
+  "versusTextParanormalStoryDuel": "Паранормальные истории",
+  "versusTextParanormalStoryDuelInfo": "Каждый рассказывает свою самую необычную паранормальную или загадочную историю. Компания голосует за наиболее впечатляющую.",
+  "versusTextTwerkDuel": "Тверк-дуэль",
+  "versusTextTwerkDuelInfo": "Оба игрока исполняют короткий танец в стиле тверк. Компания выбирает самое оригинальное выступление. Участие добровольное.",
+  "versusTextObjectFlirtDuel": "Дуэль комплиментов предметам",
+  "versusTextObjectFlirtDuelInfo": "Каждый придумывает забавный и оригинальный комплимент неодушевлённому предмету, например лампе или подушке. Компания выбирает самое смешное выступление.",
+  "versusTextFloorRaceDuel": "Гонка по полу",
+  "versusTextFloorRaceDuelInfo": "На чистом и безопасном полу лягте, соедините ноги и вытяните руки вдоль тела. Наперегонки доберитесь до близкой согласованной финишной черты, не вставая. При дискомфорте остановитесь.",
+  "versusTextTeamsRepresentative": "Каждая команда выбирает представителя для состязания в ****",
+  "versusTextTeamsSelectRepresentative": "Выберите по одному представителю от каждой команды",
+  "versusTextVs": "ПРОТИВ",
+  "impostorTextRegular": "Мирный житель",
+  "impostorTextUndercover": "Агент под прикрытием",
+  "impostorTextImpostor": "Самозванец",
+  "impostorTextSetUpGame": "Настройка игры",
+  "impostorTextPlayerCount": "{count} игроков",
+  "impostorTextRoleLimits": "Самозванцев должно быть строго меньше половины игроков. Самозванцев и агентов под прикрытием вместе — не больше половины.",
+  "impostorTextAtLeastThree": "Для игры нужно не менее 3 игроков.",
+  "impostorTextImpostorCounter": "Самозванцы (без слова)",
+  "impostorTextUndercoverCounter": "Агенты под прикрытием (похожее слово)",
+  "impostorTextUndercoverInfo": "Агент под прикрытием видит другое слово и не знает о своей роли.",
+  "impostorTextKeyWords": "Ключевые слова",
+  "impostorTextKeyWordsInfo": "Не более одного ключевого слова на каждых двух мирных жителей (до трёх). Слова распределяются так, чтобы каждый получил только одну карточку.",
+  "impostorTextSecretVoting": "Тайное голосование",
+  "impostorTextSecretVotingInfo": "Каждый голосует так, чтобы другие не видели выбор.",
+  "impostorTextMultipleRounds": "Несколько раундов голосования",
+  "impostorTextMultipleRoundsInfo": "Повторяйте голосование, пока не найдёте всех самозванцев или их число не сравняется с числом остальных игроков.",
+  "impostorTextStartGame": "Начать игру",
+  "impostorTextBeginDiscussion": "Начать обсуждение",
+  "impostorTextNextPlayer": "Следующий игрок",
+  "impostorTextPassTo": "Передайте телефон",
+  "impostorTextSecretCard": "Ваша секретная карточка",
+  "impostorTextHideCard": "Скрыть карточку",
+  "impostorTextRevealCard": "Показать карточку",
+  "impostorTextImpostorCard": "Вы самозванец. Не выдавайте себя!",
+  "impostorTextRoundNumber": "Раунд {round}",
+  "impostorTextTimeToGiveClues": "Время давать подсказки!",
+  "impostorTextFirstToSpeak": "Первым говорит",
+  "impostorTextDescribeWords": "Описывайте слова, не произнося их напрямую. Вычислите того, кто притворяется.",
+  "impostorTextStartSecretVoting": "Начать тайное голосование",
+  "impostorTextManualVotingInfo": "Договоритесь сами, как голосовать. Приложение не будет записывать голоса.",
+  "impostorTextFinishRevealRoles": "Завершить и раскрыть роли",
+  "impostorTextPassVoter": "Передайте устройство голосующему. Никто другой не должен видеть его выбор.",
+  "impostorTextShowCandidates": "Показать кандидатов",
+  "impostorTextChooseElimination": "Выберите, кого исключить. Голосовать за себя нельзя.",
+  "impostorTextConfirmVote": "Подтвердить голос",
+  "impostorTextVotingResults": "Результаты голосования",
+  "impostorTextVotesCount": "{count} голосов",
+  "impostorTextVotingTie": "Ничья: никто не выбывает.",
+  "impostorTextEliminatedPlayer": "Исключённый игрок",
+  "impostorTextRoleValue": "Роль: {role}",
+  "impostorTextVoteAgain": "Переголосовать",
+  "impostorTextNextRound": "Следующий раунд",
+  "impostorTextSeeFinalResult": "Посмотреть итог",
+  "impostorTextAllImpostorsFound": "Все самозванцы найдены!",
+  "impostorTextImpostorsWin": "Число самозванцев сравнялось с числом остальных игроков или превысило его.",
+  "impostorTextVotingComplete": "Голосование завершено.",
+  "impostorTextGameOver": "Игра окончена",
+  "impostorTextEveryonesRoles": "Роли всех игроков",
+  "impostorTextNewGame": "Новая игра",
+  "impostorTextStartError": "Не удалось начать игру. Проверьте настройки.",
+  "gameImpostor": "Самозванец",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: этап {position} из {total}",
+  "versusTextBlackjack": "Блэкджек",
+  "versusTextBlackjackInfo": "Каждый игрок получает две карты. Можно взять ещё карту или остановиться. Побеждает наибольшая сумма, не превышающая 21.",
+  "versusTextBlackjackHit": "Взять карту",
+  "versusTextBlackjackStand": "Остановиться",
+  "versusTextDiceDuel": "Дуэль на кубиках",
+  "versusTextDiceDuelInfo": "Каждый игрок бросает один кубик. Побеждает большее число; одинаковые результаты означают ничью.",
+  "versusTextDiceRoll": "Бросить кубик",
+  "equiposMode": "Команды",
+  "impostorTextHideBeforePass": "Скройте карточку, прежде чем передавать телефон.",
+  "impostorTextTapCardPrivately": "Коснитесь карточки, чтобы увидеть её содержимое без посторонних.",
+  "impostorTextTapToReveal": "Нажмите, чтобы открыть",
+  "achievementTitle_generic_impostor_played": "Самозванец: Под подозрением",
+  "achievementDescription_generic_impostor_played": "Сыграйте один раз в Самозванца.",
+  "achievementTitle_generic_versus_played": "Дуэль: Первый поединок",
+  "achievementDescription_generic_versus_played": "Сыграйте один раз в Дуэль.",
+  "achievementTitle_impostor_100": "Самозванец: Мастер обмана",
+  "achievementDescription_impostor_100": "Откройте 100 разных слов мирных игроков в Самозванце.",
+  "achievementTitle_impostor_all": "Самозванец: Легенда",
+  "achievementDescription_impostor_all": "Откройте все слова мирных игроков в Самозванце.",
+  "achievementTitle_halloween_jokers": "Четыре джокера Апокалипсиса",
+  "achievementDescription_halloween_jokers": "Откройте все четыре хэллоуинских джокера из обеих колод.",
+  "achievementTitle_christmas_list_switch": "Рождество: Из одного списка в другой",
+  "achievementDescription_christmas_list_switch": "На Рождество переведите игрока из списка послушных детей Санты в список непослушных или наоборот.",
+  "achievementTitle_easter_eggs": "Пасха: Охотник за яйцами",
+  "achievementDescription_easter_eggs": "Найдите все семь спрятанных пасхальных яиц.",
+  "achievementEasterEgg": "Спрятанное пасхальное яйцо"
+}

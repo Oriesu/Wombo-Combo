@@ -1,0 +1,326 @@
+import 'package:flutter/material.dart';
+import '../../common/horizontal_scroll_region.dart';
+import '../../common/app_accessibility.dart';
+import '../../common/event_theme.dart';
+import '../../common/layout_metrics.dart';
+import '../audio/app_audio_controller.dart';
+import '../dark_mode/app_dark_mode_controller.dart';
+import '../../l10n/l10n.dart';
+
+void showAppearanceOverlay(BuildContext context) {
+  AppAudioController.instance.playTick();
+  showGeneralDialog<void>(
+    context: context,
+    barrierDismissible: true,
+    barrierLabel: MaterialLocalizations.of(context).modalBarrierDismissLabel,
+    barrierColor: Colors.black.withValues(alpha: 0.72),
+    transitionDuration: AppAccessibility.duration(context, const Duration(milliseconds: 180)),
+    pageBuilder: (_, animation, secondaryAnimation) => const _AppearanceOverlay(),
+    transitionBuilder: (_, animation, secondaryAnimation, child) =>
+        FadeTransition(opacity: animation, child: child)
+  ).whenComplete(() {
+    AppEventThemeController.instance.cancelAppearancePreview();
+    AppDarkModeController.instance.cancelDarkModePreview();
+  });
+}
+
+class _AppearanceOverlay extends StatefulWidget {
+  const _AppearanceOverlay();
+  @override
+  State<_AppearanceOverlay> createState() => _AppearanceOverlayState();
+}
+
+class _AppearanceOverlayState extends State<_AppearanceOverlay> {
+  final _events = AppEventThemeController.instance;
+  final _dark = AppDarkModeController.instance;
+  late Color _draft;
+  late bool _draftEvents;
+  bool _saving = false;
+
+  String _format(Color color) =>
+      (color.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0').toUpperCase();
+
+  @override
+  void initState() {
+    super.initState();
+    _draft = _events.lightColor;
+    _draftEvents = _events.eventsEnabled;
+  }
+
+  bool get _valid => AppEventThemeController.validColor(_draft);
+
+  void _choose(Color color) {
+    if (_saving) return;
+    setState(() => _draft = color);
+    _updateColorPreview();
+  }
+
+  void _updateColorPreview() {
+    // The palette itself suppresses RGB in seasonal, dark and high-contrast modes.
+    // Keep the last valid provisional color when switching back to normal light.
+    if (_valid) _events.previewLightColor(_draft);
+  }
+
+  Future<void> _applyPreferences() async {
+    if (_saving) return;
+    AppAudioController.instance.playTick();
+    setState(() => _saving = true);
+    try {
+      await Future.wait([
+        _events.applyPreferences(eventsEnabled: _draftEvents,
+          lightColor: _valid ? _draft : null),
+        if (_dark.darkPreview.value != null) _dark.setEnabled(_dark.effectiveEnabled)
+      ]);
+      if (mounted) setState(() => _draft = _events.lightColor);
+    } finally {
+      if (mounted) setState(() => _saving = false);
+    }
+  }
+
+  Widget _slider(String label, int shift, Color accent) {
+    final value = (_draft.toARGB32() >> shift) & 255;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text('$label: $value', style: const TextStyle(color: Colors.white)),
+        Semantics(
+          label: label,
+          child: Slider(
+            value: value.toDouble(), min: 0, max: 255, divisions: 255,
+            semanticFormatterCallback: (v) => '$label: ${v.round()}',
+            activeColor: accent, inactiveColor: Colors.white30,
+            onChanged: _saving ? null : (v) => _choose(Color((_draft.toARGB32() & ~(255 << shift)) | (v.round() << shift)))
+          )
+        )
+      ]
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) => AnimatedBuilder(
+    animation: Listenable.merge([_events, _dark, _events.colorPreview, _events.eventsPreview, _dark.darkPreview]),
+    builder: (context, _) {
+      final accent = AppEventPalette.overlayAccent(context);
+      final background = !AppEventPalette.isSeasonal && _dark.effectiveEnabled
+          ? Colors.black : AppEventPalette.overlayBackground(context);
+      final colorEnabled = !_dark.effectiveEnabled;
+      final highContrast = _dark.effectiveHighContrast;
+      final useGradient = !AppEventPalette.isSeasonal && !highContrast && !_dark.effectiveEnabled;
+      final border = AppEventPalette.isSeasonal
+          ? AppEventPalette.border(context)
+          : (highContrast ? Colors.white : Colors.white.withValues(alpha: 0.16));
+      final size = MediaQuery.sizeOf(context);
+      final titleColor = AppEventPalette.isSeasonal ? accent : Colors.white;
+      final actionFill = !AppEventPalette.isSeasonal && _dark.effectiveEnabled
+          ? Colors.black : AppEventPalette.isSeasonal
+              ? (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetFill
+                  : AppEventPalette.action(context))
+              : AppEventPalette.normalAction(const Color(0xFF673AB7));
+      final actionText = !AppEventPalette.isSeasonal && _dark.effectiveEnabled
+          ? Colors.white : AppEventPalette.isSeasonal
+              ? (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetForeground
+                  : AppEventPalette.actionText(context))
+              : Colors.white;
+      return Material(
+        color: Colors.transparent,
+        child: SafeArea(
+          minimum: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
+          child: Center(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(
+                maxWidth: (LayoutMetrics.screenWidth(context) * 0.92 * LayoutMetrics.safety).clamp(0.0, 480.0).toDouble(),
+                maxHeight: size.height * 0.86 * LayoutMetrics.safety
+              ),
+              child: Container(
+                width: double.infinity,
+                clipBehavior: Clip.antiAlias,
+                decoration: BoxDecoration(
+                  color: useGradient ? null : background,
+                  gradient: useGradient ? AppEventPalette.normalOverlayGradient : null,
+                  borderRadius: BorderRadius.circular(22),
+                  border: Border.all(color: border),
+                  boxShadow: [
+                    BoxShadow(color: Colors.black.withValues(alpha: 0.45), blurRadius: 24, offset: const Offset(0, 12))
+                  ]
+                ),
+                child: Theme(
+              data: Theme.of(context).copyWith(
+                textTheme: Theme.of(context).textTheme.apply(bodyColor: Colors.white, displayColor: Colors.white),
+                colorScheme: ColorScheme.dark(primary: accent, onPrimary: accent.computeLuminance() > 0.179 ? Colors.black : Colors.white,
+                  surface: background, onSurface: Colors.white),
+                unselectedWidgetColor: Colors.white70
+              ),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Container(
+                    padding: const EdgeInsets.fromLTRB(18, 14, 18, 10),
+                    decoration: BoxDecoration(
+                      color: AppEventPalette.christmasInvertedStyle
+                          ? AppEventPalette.christmasInsetFill : Colors.transparent,
+                      border: AppEventPalette.christmasInvertedStyle
+                          ? Border(bottom: BorderSide(color: AppEventPalette.christmasInsetBorder, width: 1.5)) : null
+                    ),
+                    child: Row(
+                      children: [
+                        Icon(Icons.palette_outlined, size: LayoutMetrics.icon(context, 21), color: titleColor),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          child: Semantics(header: true, child: Text(context.l10n.appearanceTitle,
+                            style: TextStyle(fontSize: LayoutMetrics.font(context, 20),
+                              fontWeight: FontWeight.w600, color: titleColor)))
+                        )
+                      ]
+                    )
+                  ),
+                  Flexible(
+                    child: SingleChildScrollView(
+                      padding: const EdgeInsets.fromLTRB(18, 0, 18, 8),
+                      child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    SwitchListTile(
+                      contentPadding: EdgeInsets.zero,
+                      title: Text(context.l10n.appearanceEventInterface, style: TextStyle(color: titleColor)),
+                      value: _draftEvents,
+                      activeThumbColor: accent,
+                      onChanged: _saving ? null : (value) {
+                        AppAudioController.instance.playTick();
+                        setState(() => _draftEvents = value);
+                        _events.previewEventsEnabled(value);
+                      }
+                    ),
+                    SwitchListTile(
+                      contentPadding: EdgeInsets.zero,
+                      title: Text(context.l10n.appearanceDarkMode, style: TextStyle(color: titleColor)),
+                      value: _dark.effectiveEnabled,
+                      activeThumbColor: accent,
+                      onChanged: _saving ? null : (value) {
+                        AppAudioController.instance.playTick();
+                        _dark.previewDarkMode(value);
+                        _updateColorPreview();
+                      }
+                    ),
+                    const Divider(color: Colors.white38),
+                    Semantics(header: true, child: Text(context.l10n.appearanceLightColor,
+                        style: const TextStyle(fontWeight: FontWeight.bold, color: Colors.white))),
+                    const SizedBox(height: 8),
+                    if (!colorEnabled)
+                      Text(context.l10n.appearanceColorAvailability, style: const TextStyle(color: Colors.white)),
+                    if (colorEnabled) ...[
+                      Text(context.l10n.appearanceNormalOnly, style: const TextStyle(color: Colors.white)),
+                      const SizedBox(height: 12),
+                      Semantics(
+                        label: '${context.l10n.appearanceSelectedColor}: #${_format(_draft)}',
+                        child: Container(
+                          height: 48,
+                          decoration: BoxDecoration(color: _draft, border: Border.all(color: Colors.white),
+                              borderRadius: BorderRadius.circular(10))
+                        )
+                      ),
+                      const SizedBox(height: 8),
+                      HorizontalScrollRegion(
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                          for (final color in [AppEventThemeController.defaultColor, Colors.red, Colors.orange, Colors.yellow,
+                            Colors.green, Colors.cyan, Colors.blue, Colors.pink])
+                            Padding(
+                              padding: const EdgeInsetsDirectional.only(end: 8),
+                              child: AccessibleTapTarget(
+                              label: '#${_format(color)}',
+                              selected: color.toARGB32() == _draft.toARGB32(),
+                              onTap: () => _choose(color),
+                              child: InkWell(
+                                onTap: () => _choose(color),
+                                borderRadius: BorderRadius.circular(12),
+                                child: Container(width: 48, height: 48,
+                                  decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(12),
+                                    border: Border.all(color: Colors.white, width: color.toARGB32() == _draft.toARGB32() ? 3 : 1)),
+                                  child: color.toARGB32() == _draft.toARGB32()
+                                      ? Icon(Icons.check, color: color.computeLuminance() > 0.179 ? Colors.black : Colors.white) : null)
+                              )
+                            )
+                            )
+                          ]
+                        )
+                      ),
+                      const SizedBox(height: 12),
+                      _slider(context.l10n.appearanceRed, 16, accent),
+                      _slider(context.l10n.appearanceGreen, 8, accent),
+                      _slider(context.l10n.appearanceBlue, 0, accent),
+                      if (!_valid)
+                        Semantics(
+                          liveRegion: true,
+                          child: Text(context.l10n.appearanceInvalidColor, style: const TextStyle(color: Colors.white))
+                        )
+                    ]
+                  ]
+                )
+                    )
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(18, 8, 18, 16),
+                    child: IntrinsicHeight(
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Expanded(
+                            child: OutlinedButton(
+                              onPressed: _saving ? null : () {
+                                AppAudioController.instance.playTick();
+                                _events.cancelAppearancePreview();
+                                _dark.cancelDarkModePreview();
+                                Navigator.of(context).pop();
+                              },
+                              style: OutlinedButton.styleFrom(
+                                foregroundColor: titleColor,
+                                side: BorderSide(color: highContrast ? Colors.white : border),
+                                minimumSize: const Size(48, 48),
+                                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 12),
+                                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))
+                              ),
+                              child: Text(context.l10n.versusText('close'), textAlign: TextAlign.center)
+                            )
+                          ),
+                          const SizedBox(width: 10),
+                          Expanded(
+                            child: ElevatedButton(
+                              onPressed: !_saving && (!colorEnabled || _valid) ? _applyPreferences : null,
+                              style: ElevatedButton.styleFrom(
+                                backgroundColor: actionFill,
+                                foregroundColor: actionText,
+                                disabledBackgroundColor: !AppEventPalette.isSeasonal && highContrast ? Colors.black
+                                    : AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
+                                    : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledGreen
+                                    : Colors.white12,
+                                disabledForegroundColor: !AppEventPalette.isSeasonal && highContrast ? Colors.white70
+                                    : AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
+                                    : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledOnGreen
+                                    : Colors.white,
+                                minimumSize: const Size(48, 48),
+                                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 12),
+                                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+                                  side: highContrast || AppEventPalette.isSeasonal
+                                      ? BorderSide(color: border) : BorderSide.none)
+                              ),
+                              child: Text(context.l10n.appearanceApply, textAlign: TextAlign.center)
+                            )
+                          )
+                        ]
+                      )
+                    )
+                  )
+                ]
+              )
+                )
+              )
+            )
+          )
+        )
+      );
+    }
+  );
+}

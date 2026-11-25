@@ -1,0 +1,570 @@
+{
+  "@@locale": "hu",
+  "enterName": "Adj meg egy nevet",
+  "duplicateName": "Ez a név már létezik",
+  "nameTooLong": "A név legfeljebb 15 karakter lehet",
+  "gameYoNunca": "Én még soha",
+  "gameMostLikely": "Ki a legvalószínűbb, hogy...?",
+  "gameTerribleDecisions": "Szörnyű döntések",
+  "gameHorseRace": "Lóverseny",
+  "gameTruthDare": "Felelsz vagy mersz",
+  "game321Drink": "3, 2, 1... Igyál!",
+  "gameDrinkRoulette": "Ivós rulett",
+  "adultWarning": "Ez az alkalmazás felnőtteknek szóló témákat és alkoholra való utalásokat tartalmaz. Csak nagykorúaknak",
+  "addNamesHint": "Nevek hozzáadása",
+  "add": "Hozzáadás",
+  "addNamesUnlockModes": "Adj hozzá játékosokat további játékmódok, kihívások és kérdések feloldásához",
+  "discards": "Dobott lapok",
+  "empty": "Üres",
+  "placeYourBets": "Tegyétek meg a téteket!",
+  "deck": "Pakli",
+  "deckCards": "{count, plural, =0{0 lap} =1{1 lap} other{{count} lap}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Újrajátszás",
+  "drawCard": "Lap húzása",
+  "raceAboutToStart": "Mindjárt kezdődik a verseny!",
+  "betOnWinningHorse": "Fogadjatok arra a lóra, amelyik szerintetek nyerni fog",
+  "startRace": "Verseny indítása",
+  "back": "Vissza",
+  "suitOros": "Érmék",
+  "suitCopas": "Kelyhek",
+  "suitEspadas": "Kardok",
+  "suitBastos": "Botok",
+  "turnOf": "Következik:",
+  "drinkForEachMissing": "Igyál minden kimaradt válaszért",
+  "nextPlayer": "Következő játékos",
+  "thoseWhoDidDrink": "Aki megtette, vagy akivel megtették, iszik! 🍻",
+  "yoNuncaUpper": "ÉN MÉG SOHA",
+  "mostLikelyUpper": "KI A LEGVALÓSZÍNŰBB, HOGY...?",
+  "whatDoYouPreferUpper": "MELYIKET VÁLASZTANÁD?",
+  "choose": "Válassz:",
+  "truthUpper": "FELELSZ",
+  "dareUpper": "MERSZ",
+  "playersLabel": "Játékosok:",
+  "nextChallenge": "Következő feladat",
+  "viewTeams": "Csapatok megtekintése",
+  "teams": "Csapatok",
+  "blueTeam": "Kék csapat",
+  "redTeam": "Piros csapat",
+  "managePlayers": "Játékosok kezelése",
+  "managePlayersButton": "Játékosok kezelése",
+  "playerNameHint": "Játékos neve",
+  "currentPlayers": "Jelenlegi játékosok ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "A módosítások automatikusan mentésre kerülnek",
+  "playersReady": "{count, plural, =1{1 játékos kész} other{{count} játékos kész}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Szabály",
+  "cellChallengeTitle": "Feladat",
+  "cellGeekQuestionTitle": "Geek kérdés",
+  "everyoneAnswers": "Mindenki válaszol",
+  "selectedPlayerDrinks": "A kiválasztott játékos iszik",
+  "truthTitle": "Felelsz",
+  "everyoneFinishesDrink": "Mindenki kiissza az italát!",
+  "drinkTitle": "Ital!",
+  "cheers": "Egészségedre 🍻",
+  "drinkActionTitle": "Ivás!",
+  "preferenceTitle": "Melyiket választanád?",
+  "preferenceExplanation": "Mindenki válaszol, a kisebbség iszik",
+  "communistRoundContent": "KOMMUNISTA KÖR ☭, ha egy játékosnak innia kell, mindenki iszik",
+  "communistRoundTitle": "KOMMUNISTA KÖR!",
+  "everyoneDrinks": "Mindenki iszik!",
+  "cellLabel": "Mező:",
+  "wait": "Várj...",
+  "tapDiceToRoll": "Koppints a kockára\na dobáshoz",
+  "tapAnywhereToContinue": "Koppints bárhová a folytatáshoz",
+  "cellNumber": "{number}. mező",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Időzítő indítása",
+  "secondsRemaining": "másodperc van hátra",
+  "skipTimer": "Időzítő kihagyása",
+  "timeUp": "Lejárt az idő!",
+  "continueButton": "Folytatás",
+  "congratulations": "Gratulálunk!",
+  "playerWon": "{player} megnyerte a játékot",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Köszönjük, hogy a Wombo Combo-val játszottál!",
+  "noBetsYet": "Még nincs tét",
+  "myBets": "Tétjeim:",
+  "rouletteRed": "Piros",
+  "rouletteBlack": "Fekete",
+  "rouletteGreen": "Zöld",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Páros",
+  "rouletteOdd": "Páratlan",
+  "rouletteFirstDozen": "1. tucat",
+  "rouletteSecondDozen": "2. tucat",
+  "rouletteThirdDozen": "3. tucat",
+  "rouletteColumnOne": "1. oszlop",
+  "rouletteColumnTwo": "2. oszlop",
+  "rouletteColumnThree": "3. oszlop",
+  "roulettePayoutTwoToOne": "2 az 1-hez",
+  "rouletteRedUpper": "PIROS",
+  "rouletteBlackUpper": "FEKETE",
+  "rouletteEvenUpper": "PÁROS",
+  "rouletteOddUpper": "PÁRATLAN",
+  "sipCount": "{count, plural, =1{1 korty} other{{count} korty}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 pohár} other{{count} pohár}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{1 KORTYOT NYER KIOSZTÁSRA} other{{count} KORTYOT NYER KIOSZTÁSRA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 KORTYOT ISZIK} other{{count} KORTYOT ISZIK}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{1 POHARAT NYER KIOSZTÁSRA} other{{count} POHARAT NYER KIOSZTÁSRA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{1 POHARAT ISZIK} other{{count} POHARAT ISZIK}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "NINCS VÁLTOZÁS",
+  "betCount": "{count, plural, =1{1 tét} other{{count} tét}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Első játékos",
+  "previous": "Előző",
+  "lastPlayer": "Utolsó játékos",
+  "next": "Következő",
+  "spinRoulette": "Rulett megpörgetése",
+  "rouletteResult": "Rulett eredménye",
+  "rouletteColorResult": "Szín: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Koppints a kihagyáshoz",
+  "homeWidgetFirstLaunch": "Nyisd meg egyszer az appot a widget aktiválásához",
+  "bugReportTitle": "Hiba jelentése",
+  "bugReportTypeLabel": "Hiba típusa",
+  "bugReportCategoryTranslation": "Fordítás",
+  "bugReportCategoryFunctionality": "Működés",
+  "bugReportCategoryOther": "Egyéb",
+  "bugReportAdditionalInfoLabel": "További információ",
+  "bugReportAdditionalInfoHint": "Mi történt? Minek kellett volna történnie?",
+  "bugReportDiagnosticsNote": "Az aktuális képernyő technikai adatai automatikusan bekerülnek. A játékosok nevei nem kerülnek bele.",
+  "bugReportSend": "Jelentés küldése",
+  "bugReportSending": "Küldés…",
+  "bugReportSent": "A jelentés sikeresen elküldve",
+  "bugReportSendFailedCopied": "Nem sikerült elküldeni. A jelentés a vágólapra lett másolva.",
+  "bugReportSendFailed": "A jelentést nem sikerült elküldeni",
+  "supportOnlineProjects": "Segíthetsz abban, hogy a projektjeim továbbra is elérhetők legyenek online!",
+  "supportOtherProjects": "További projektek",
+  "enableDarkMode": "Sötét mód bekapcsolása",
+  "disableDarkMode": "Sötét mód kikapcsolása",
+  "fortuneWheel": "Szerencsekerék",
+  "achievementsTitle": "Eredmények",
+  "achievementsRefreshProgress": "Haladás frissítése",
+  "achievementsLoadError": "Nem sikerült betölteni a folyamatot.",
+  "achievementsCount": "{completed}/{total} feloldva",
+  "achievementsUnlocked": "Feloldva",
+  "achievementsLocked": "Lezárva",
+  "achievementsPlayUnavailable": "Google Play Games nem érhető el. Itt tekintheti meg az elért eredményeit.",
+  "supportOpenLinkFailed": "Nem sikerült megnyitni a linket.",
+  "supportProjectTooltip": "Támogassa a projektet",
+  "privacyOptionsTooltip": "Adatvédelmi lehetőségek",
+  "volumeTooltip": "kötet",
+  "gameBoardNotConfigured": "Hiba: A tábla nincs konfigurálva",
+  "webLoadGamesFailed": "Nem sikerült betölteni a játékokat. Ellenőrizze a kapcsolatot.",
+  "appStartupFailed": "Nem sikerült elindítani Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Szabálykönyv",
+  "achievementDescription_wombo_combo_rulebook": "Fedezzen fel minden szabályt.",
+  "achievementTitle_team_challenge_champion": "Team Challenge bajnok",
+  "achievementDescription_team_challenge_champion": "Fedezze fel az összes csapat kihívását.",
+  "achievementTitle_terrible_decisions_expert": "Szörnyű döntések szakértője",
+  "achievementDescription_terrible_decisions_expert": "Fedezzen fel minden szörnyű döntést.",
+  "achievementTitle_truth_seeker": "Truth or Dare: Igazságkereső",
+  "achievementDescription_truth_seeker": "Fedezzen fel minden igazságot.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementDescription_wombo_combo_geek": "Fedezze fel minden geek kérdést.",
+  "achievementTitle_most_likely_legend": "Legvalószínűbb legenda",
+  "achievementDescription_most_likely_legend": "Fedezze fel az összes legvalószínűbb felszólítást.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Alulról felfelé",
+  "achievementDescription_wombo_combo_bottoms_up": "Fedezzen fel minden ivásra vonatkozó javaslatot.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Bajnok",
+  "achievementDescription_wombo_combo_champion": "Fejezz be egy Wombo Combo-es játékot.",
+  "achievementTitle_roulette_place_your_bets": "Rulett: Tegye meg tétjeit",
+  "achievementDescription_roulette_place_your_bets": "Játssz rulettet egyszer.",
+  "achievementTitle_roulette_master_of_gambling": "Rulett: Szerencsejáték mestere",
+  "achievementDescription_roulette_master_of_gambling": "Nyerj egy rulett nullára.",
+  "achievementTitle_daredevil_100": "Truth or Dare: Daredevil",
+  "achievementDescription_daredevil_100": "Fedezze fel a 100 merést.",
+  "achievementTitle_daredevil_all": "Truth or Dare: Daredevil II",
+  "achievementDescription_daredevil_all": "Fedezzen fel minden merészséget.",
+  "achievementTitle_countdown_100": "3 2 1 Ital: Újonc",
+  "achievementDescription_countdown_100": "Fedezzen fel 100 visszaszámláló üzenetet.",
+  "achievementTitle_countdown_300": "3 2 1 Ital: Szakértő",
+  "achievementDescription_countdown_300": "Fedezzen fel 300 visszaszámláló üzenetet.",
+  "achievementTitle_countdown_all": "3 2 1 Ital: Legenda",
+  "achievementDescription_countdown_all": "Fedezzen fel minden visszaszámláló üzenetet.",
+  "achievementTitle_never_100": "Soha nem voltam soha: Újonc",
+  "achievementDescription_never_100": "Fedezze fel a 100 Soha soha nem kérést.",
+  "achievementTitle_never_300": "Soha soha: Rendszeres",
+  "achievementDescription_never_300": "Fedezze fel a 300 Soha soha nem kérést.",
+  "achievementTitle_never_500": "Még soha: Szakértő",
+  "achievementDescription_never_500": "Fedezze fel az 500 Never Have I Ever üzenetet.",
+  "achievementTitle_never_all": "Soha nem voltam soha: Legenda",
+  "achievementDescription_never_all": "Fedezzen fel minden Soha soha nem kérést.",
+  "achievementTitle_horse_race_played": "Lóverseny: rajtvonal",
+  "achievementDescription_horse_race_played": "Indíts el egy lóversenyt.",
+  "achievementTitle_horse_race_four_suits": "Lóverseny: Négy öltöny",
+  "achievementDescription_horse_race_four_suits": "Nyerj mind a négy színnel.",
+  "achievementTitle_generic_never_played": "Soha nem voltam még soha: Első kör",
+  "achievementDescription_generic_never_played": "Játssz a Never Have I Ever játékkal.",
+  "achievementTitle_generic_most_likely_played": "Legvalószínűbb: Első választás",
+  "achievementDescription_generic_most_likely_played": "Play Legvalószínűbb.",
+  "achievementTitle_generic_terrible_played": "Szörnyű döntések: nehéz választás",
+  "achievementDescription_generic_terrible_played": "Játssz szörnyű döntéseket.",
+  "achievementTitle_generic_truth_dare_played": "Truth or Dare: Az Ön lépése",
+  "achievementDescription_generic_truth_dare_played": "Play Truth or Dare.",
+  "achievementTitle_generic_321_played": "3 2 1 Ital: A visszaszámlálás megkezdődött",
+  "achievementDescription_generic_321_played": "Play 3 2 1.",
+  "achievementTitle_generic_teams_played": "Csapat kihívásai: Csapatjátékos",
+  "achievementDescription_generic_teams_played": "Play Team Challenges.",
+  "achievementTitle_generic_all_played": "Party Mode Explorer",
+  "achievementDescription_generic_all_played": "Játssz mind a nyolc partijátékmódban.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Versus",
+  "versusTextStart": "Indítsa el",
+  "versusTextBetPrompt": "Szerinted ki fog nyerni? Tedd meg a fogadásokat!",
+  "versusTextTicTacToeInfo": "Felváltva. Készíts egy hármas sort a győzelemhez.",
+  "versusTextCell": "Négyzet",
+  "versusTextEmptyCell": "üres",
+  "versusTextCard": "kártya",
+  "versusTextFaceDown": "arccal lefelé",
+  "versusTextMatched": "egyezett",
+  "versusTextHeart": "szív",
+  "versusTextCoin": "érme",
+  "versusTextDiamond": "gyémánt",
+  "versusTextClover": "lóhere",
+  "versusTextCrown": "koronát",
+  "versusTextSpade": "ásót",
+  "versusTextUp": "Fel",
+  "versusTextDown": "Le",
+  "versusTextPongField": "Portré Pong. Csúsztassa vízszintesen a felső vagy az alsó lapátot.",
+  "versusTextRockPaper": "Kő, papír, olló",
+  "versusTextOddsEvens": "Esélyek vagy párosok",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "Retro Pong",
+  "versusTextMemory": "Memória",
+  "versusTextThumbWar": "Hüvelykujj háború",
+  "versusTextStaring": "Sztárverseny",
+  "versusTextHighFive": "Reflex párbaj",
+  "versusTextRockPaperInfo": "A háromon mindkettőn szikla, papír vagy olló látható. A három közül a legjobb nyer.",
+  "versusTextOddsEvensInfo": "Válasszon páratlan vagy páros lehetőséget, majd mindegyik mutasson 0–5 ujjat egyszerre. Add össze őket, hogy megtaláld a nyertest.",
+  "versusTextThumbWarInfo": "Zárd be a kezeket, és próbáld három másodpercig megszorítani a másik játékos hüvelykujját.",
+  "versusTextStaringInfo": "Nézzenek egymás szemébe. Aki először pislog vagy nevet, az veszít.",
+  "versusTextHighFiveInfo": "Nyújtsa ki a kezét. Próbáld megütögetni a másik játékos kezét, mielőtt elhúzná. Minden próbálkozás után váltson szerepet.",
+  "versusTextTurn": "Fordulás:",
+  "versusTextWins": "nyer!",
+  "versusTextDraw": "Rajzolj!",
+  "versusTextMemoryInfo": "Találja meg a megfelelő párokat. Egy meccs újabb fordulatot ad.",
+  "versusTextPongInfo": "Minden játékos vezérli a telefon végén lévő lapátot. Az első a 3 pontig nyer.",
+  "versusTextAgain": "Játssz újra",
+  "versusTextAtLeastTwo": "Adj hozzá legalább két játékost a Versus játékhoz.",
+  "versusTextClose": "Bezárás",
+  "versusTextLeft": "Balra",
+  "versusTextRight": "Igaz",
+  "versusTextPoker": "5-Card Draw Poker",
+  "versusTextPokerIntro": "Minden játékos kap öt lapot, és legfeljebb hármat cserélhet le. A legjobb kéz nyer. Adja át a telefont a fordulatok között.",
+  "versusTextPokerPass": "Add át a telefont a megnevezett játékosnak. Csak nekik szabad felfedniük a kezüket.",
+  "versusTextPokerReveal": "Mutasd fel a kártyáimat",
+  "versusTextPokerSelection": "Válasszon ki legfeljebb három kártyát a cseréhez, vagy tartsa meg mind az ötöt.",
+  "versusTextPokerDraw": "Erősítse meg a kezét",
+  "versusTextCardRank": "rangot",
+  "versusTextAssetError": "Nem lehet betölteni a kártyaképeket.",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedInfo": "Keresse meg a 3 egyező ikont a 35 mozgókép között a saját mezőjében. Először találja meg mind a 3 győzelmet. 20 másodperc elteltével a magasabb pontszám nyer; egyenlő pontszám döntetlen.",
+  "versusTextWantedFind": "Keresse meg",
+  "versusTextWantedItem": "Mozgókép",
+  "versusTextArmWrestle": "Karbirkózás",
+  "versusTextArmWrestleInfo": "Helyezze a könyökét egy stabil asztalra, kulcsolja össze a kezét, és próbálja leengedni a másik játékos kezét. Azonnal hagyja abba, ha fáj.",
+  "versusTextTapRace": "Tap sprint",
+  "versusTextTapRaceInfo": "Mindkét játékos 10 másodpercig a lehető leggyorsabban érintse meg a saját gombját. A legmagasabb pontszámot elérő nyer.",
+  "versusTextTap": "CSAP!",
+  "versusTextTrafficLight": "Közlekedési lámpa",
+  "versusTextTrafficLightInfo": "Várjon zöldre, majd koppintson a saját gombjára. Egy koppintás, miközben piros, téves kezdés, és veszít. A leggyorsabb reakció nyer.",
+  "versusTextLightWait": "VÁRJ",
+  "versusTextLightNow": "GO!",
+  "versusTextLightPress": "CSAP!",
+  "versusTextLightFalseStart": "Hamis indítás",
+  "versusTextLightNoReaction": "Semmi reakció",
+  "versusTextLightFinished": "kész",
+  "versusTextPerfectTimer": "Tökéletes stopper",
+  "versusTextPerfectTimerInfo": "Minden játékos titokban megpróbálja leállítani az időzítőt pontosan 5000 másodpercnél. Adja át a telefont a fordulatok között. A legközelebbi nyer.",
+  "versusTextClockPass": "Add át a telefont",
+  "versusTextClockStart": "Indítsa el az időzítőt",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Cél: 5.000 s",
+  "versusTextClockRunning": "Az idő el van rejtve. Álljon meg a lehető legközelebb öt másodperchez.",
+  "versusTextDanceDuel": "Tánccsata",
+  "versusTextDanceDuelInfo": "Mindketten 20 másodpercig táncolnak a csoport által választott dalra vagy ritmusra. Mindenki más választja ki a győztest.",
+  "versusTextHigherLower": "Magasabb vagy alacsonyabb",
+  "versusTextHigherLowerInfo": "Felváltva a telefonnal. Minden játékos ötször megjósolja, hogy a következő kártya magasabb vagy alacsonyabb lesz. Az ász a legmagasabb; a leghelyesebb jóslat nyer.",
+  "versusTextHigher": "Magasabb",
+  "versusTextLower": "Lejjebb",
+  "versusTextHigherPass": "Add át a telefont",
+  "versusTextHigherReady": "Mutasd a kártyámat",
+  "versusTextHigherProgress": "Előrejelzés",
+  "versusTextHigherCorrect": "Helyes!",
+  "versusTextHigherWrong": "Nem egészen!",
+  "versusTextHigherContinue": "Következő kártya",
+  "versusTextCardMatch": "Egyező kártyák",
+  "versusTextCardMatchInfo": "Figyeld a két kártyát 20 másodpercig. Ha mindkettő ugyanazt az értéket mutatja, koppintson a gombjára a másik játékos előtt. A helyes első érintés 1 pontot ér; koppintás, ha az értékek különböznek, 1 pontba kerül. A legmagasabb pontszám nyer.",
+  "versusTextCardMatchTap": "MÉRKŐZÉS!",
+  "versusTextCardMatchRound": "Pár",
+  "versusTextCardMatchCorrect": "Helyes! +1",
+  "versusTextCardMatchFalse": "Rosszul! -1",
+  "versusTextPrecision": "Precizitás",
+  "versusTextPrecisionInfo": "Mindkét játékos állítsa le a saját mozgó jelzőjét a lehető legközelebb a középponthoz. 3 kísérleted van, összesen 15 másodperced. Minden kísérlet legfeljebb 100 pontot ér; a legtöbb nyer.",
+  "versusTextPrecisionPoints": "pontokat",
+  "versusTextPrecisionTarget": "Állítsa le a mozgó jelölőt a közepén",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionLast": "Utolsó próbálkozás",
+  "versusTextPrecisionAttempt": "Kísérlet",
+  "versusTextFashionShow": "Catwalk párbaj",
+  "versusTextFashionShowInfo": "Felváltva sétáljon a legeredetibb kifutón. Mindegyiknek legfeljebb 20 másodperce van. A csoport szavaz a legjobb kifutóra.",
+  "versusTextSquatDuel": "Guggoló párbaj",
+  "versusTextSquatDuelInfo": "Mindketten a lehető legtöbb irányított guggolást végeznek 20 másodperc alatt. Csak a megfelelően elvégzett guggolásokat számolja; a nagyobb szám nyer. Ha fájdalmat érez, hagyja abba.",
+  "versusTextPushUpDuel": "Push-up párbaj",
+  "versusTextPushUpDuelInfo": "Mindketten a lehető legtöbb irányított fekvőtámaszt végeznek 20 másodperc alatt. Csak a megfelelően befejezett ismétléseket számolja; a nagyobb szám nyer. Ha fájdalmat érez, hagyja abba.",
+  "versusTextJokeDuel": "Rossz vicc párbaj",
+  "versusTextJokeDuelInfo": "Mondjon ostoba vicceket felváltva nevetés nélkül. Az első játékos, aki nevet, veszít. Ha egyikük sem nevet, a csoport a legviccesebbet választja.",
+  "versusTextFlexibilityDuel": "Rugalmassági párbaj",
+  "versusTextFlexibilityDuelInfo": "Álljon egyenes térddel, és próbálja megérinteni a lábujjait. Az a játékos nyer, aki távolabb ér anélkül, hogy behajlítaná a térdét. Ne erőltesse a nyújtást.",
+  "versusTextParanormalStoryDuel": "Paranormális történetek",
+  "versusTextParanormalStoryDuelInfo": "Minden játékos megosztja a legfurcsább paranormális vagy titokzatos történetét. A csoport a leglenyűgözőbb történetre szavaz.",
+  "versusTextTwerkDuel": "Twerk párbaj",
+  "versusTextTwerkDuelInfo": "Mindkét játékos egy rövid twerk táncot ad elő. A csoport a legeredetibb előadásra szavaz; a csatlakozás nem kötelező.",
+  "versusTextObjectFlirtDuel": "Tárgybájpárbaj",
+  "versusTextObjectFlirtDuelInfo": "Minden játékos játékos, kreatív bókot tesz egy élettelen tárgyhoz, például egy lámpához vagy párnához. A csoport a legviccesebb előadásra szavaz.",
+  "versusTextFloorRaceDuel": "Padlóverseny",
+  "versusTextFloorRaceDuelInfo": "Tiszta, biztonságos padlón feküdjön le, lábait összetartva, karjait a test mellett. Versenyezzen a közeli megbeszélt célvonalig állás nélkül. Ha kényelmetlenül érzi magát, álljon meg.",
+  "versusTextTeamsRepresentative": "Minden csapat választ egy képviselőt, aki részt vesz a ****",
+  "versusTextTeamsSelectRepresentative": "Minden csapatból válassz egy képviselőt",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Rendszeres",
+  "impostorTextUndercover": "Titkos",
+  "impostorTextImpostor": "Imposztor",
+  "impostorTextSetUpGame": "Állítsa be a játékot",
+  "impostorTextPlayerCount": "{count} játékos",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Imposztorok: szigorúan kevesebb, mint a fele. A csalók és a titkosszolgálatok együtt: legfeljebb a játékosok fele.",
+  "impostorTextAtLeastThree": "Legalább 3 játékos szükséges.",
+  "impostorTextImpostorCounter": "Imposztorok (nincs szó)",
+  "impostorTextUndercoverCounter": "Beépített játékos (hasonló szó)",
+  "impostorTextUndercoverInfo": "A titkos játékos más szót lát, és nem ismeri a szerepét.",
+  "impostorTextKeyWords": "Kulcsszavak",
+  "impostorTextKeyWordsInfo": "Maximum egy kulcsszó minden két rendes civilhez (legfeljebb három). A szavak eloszlanak: minden játékos csak egy kártyát kap.",
+  "impostorTextSecretVoting": "Titkos szavazás",
+  "impostorTextSecretVotingInfo": "Minden játékos titokban szavaz.",
+  "impostorTextMultipleRounds": "Több szavazási kör",
+  "impostorTextMultipleRoundsInfo": "Addig ismételd, amíg az összes csalót meg nem találtad, vagy a többi játékos számával megegyeznek.",
+  "impostorTextStartGame": "Indítsa el a játékot",
+  "impostorTextBeginDiscussion": "Kezdje meg a vitát",
+  "impostorTextNextPlayer": "Következő játékos",
+  "impostorTextPassTo": "Add tovább",
+  "impostorTextSecretCard": "A titkos kártyád",
+  "impostorTextHideCard": "Kártya elrejtése",
+  "impostorTextRevealCard": "Feltárja a kártyát",
+  "impostorTextImpostorCard": "Te vagy a csaló. Ne leplezd le magad!",
+  "impostorTextRoundNumber": "{round} kör",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Ideje nyomokat adni!",
+  "impostorTextFirstToSpeak": "Először beszélni",
+  "impostorTextDescribeWords": "Írd le a szavakat anélkül, hogy közvetlenül kimondanád! Találd ki, ki színlel.",
+  "impostorTextStartSecretVoting": "Kezdje el a titkos szavazást",
+  "impostorTextManualVotingInfo": "Döntse el, hogyan szavaz. Az alkalmazás nem gyűjti össze ezeket a szavazatokat.",
+  "impostorTextFinishRevealRoles": "Fejezze be és fedje fel a szerepeket",
+  "impostorTextPassVoter": "Adja át a készüléket a szavazónak. Senki más ne lássa a választást.",
+  "impostorTextShowCandidates": "Mutasd a jelölteket",
+  "impostorTextChooseElimination": "Válassza ki, hogy kit távolít el. Nem szavazhatsz magadra.",
+  "impostorTextConfirmVote": "Szavazás megerősítése",
+  "impostorTextVotingResults": "Szavazási eredmények",
+  "impostorTextVotesCount": "{count} szavazat",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Döntetlen: senki sem esik ki.",
+  "impostorTextEliminatedPlayer": "Kiesett játékos",
+  "impostorTextRoleValue": "Szerep: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Szavazz újra",
+  "impostorTextNextRound": "Következő kör",
+  "impostorTextSeeFinalResult": "Lásd a végeredményt",
+  "impostorTextAllImpostorsFound": "Minden csalót megtaláltak!",
+  "impostorTextImpostorsWin": "A szélhámosok száma egyenlő vagy meghaladja a többi játékost.",
+  "impostorTextVotingComplete": "A szavazás befejeződött.",
+  "impostorTextGameOver": "A játéknak vége",
+  "impostorTextEveryonesRoles": "Mindenki szerepe",
+  "impostorTextNewGame": "Új játék",
+  "impostorTextStartError": "Nem sikerült elindítani a játékot. Ellenőrizze a beállításokat.",
+  "gameImpostor": "Szélhámos",
+  "horseRaceProgressA11y": "{suit}: {position}. szakasz, összesen {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Minden játékos két lapot kap. Kérhetsz újabb lapot, vagy megállhatsz. A legmagasabb, 21-et meg nem haladó érték nyer.",
+  "versusTextBlackjackHit": "Lap kérése",
+  "versusTextBlackjackStand": "Megállok",
+  "versusTextDiceDuel": "Kockapárbaj",
+  "versusTextDiceDuelInfo": "Mindkét játékos dob egy kockával. A nagyobb szám nyer; azonos dobásnál döntetlen.",
+  "versusTextDiceRoll": "Dobj a kockával",
+  "equiposMode": "Csapatok",
+  "impostorTextHideBeforePass": "A készülék elhaladása előtt rejtse el a kártyát.",
+  "impostorTextTapCardPrivately": "Koppintson a kártyára, hogy privát módon felfedje.",
+  "impostorTextTapToReveal": "Koppintson a felfedéshez",
+  "achievementTitle_generic_impostor_played": "Imposztor: Gyanú alatt",
+  "achievementDescription_generic_impostor_played": "Játssz egyszer az Imposztorral.",
+  "achievementTitle_generic_versus_played": "Párbaj: Első összecsapás",
+  "achievementDescription_generic_versus_played": "Játssz egyszer Párbajt.",
+  "achievementTitle_impostor_100": "Imposztor: A megtévesztés mestere",
+  "achievementDescription_impostor_100": "Fedezz fel 100 különböző civil szót az Imposztorban.",
+  "achievementTitle_impostor_all": "Imposztor: Legenda",
+  "achievementDescription_impostor_all": "Fedezd fel az összes civil szót az Imposztorban.",
+  "achievementTitle_halloween_jokers": "Az apokalipszis négy jokere",
+  "achievementDescription_halloween_jokers": "Fedezd fel mind a négy halloweeni jokert a két pakliból.",
+  "achievementTitle_christmas_list_switch": "Karácsony: Egyik listáról a másikra",
+  "achievementDescription_christmas_list_switch": "Karácsonykor helyezz át egy játékost a Mikulás jó és rossz gyerekeket tartalmazó listái között.",
+  "achievementTitle_easter_eggs": "Húsvét: Tojásvadász",
+  "achievementDescription_easter_eggs": "Találd meg mind a hét elrejtett húsvéti tojást.",
+  "achievementEasterEgg": "Elrejtett húsvéti tojás"
+}

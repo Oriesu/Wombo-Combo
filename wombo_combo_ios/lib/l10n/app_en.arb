@@ -1,0 +1,586 @@
+{
+  "@@locale": "en",
+  "enterName": "Please enter a name",
+  "duplicateName": "This name already exists",
+  "nameTooLong": "The name cannot be longer than 15 characters",
+  "gameYoNunca": "Never Have I Ever",
+  "gameMostLikely": "Who's most likely to?",
+  "gameTerribleDecisions": "Terrible Decisions",
+  "gameHorseRace": "Horse Race",
+  "gameTruthDare": "Truth or Dare",
+  "game321Drink": "3, 2, 1... Drink!",
+  "gameDrinkRoulette": "Drinking Roulette",
+  "adultWarning": "This app contains adult themes and references to alcohol. It is intended for adults only",
+  "addNamesHint": "Add names",
+  "add": "Add",
+  "addNamesUnlockModes": "Add players to unlock more modes, challenges, and questions",
+  "discards": "Discards",
+  "empty": "Empty",
+  "placeYourBets": "Place your bets!",
+  "deck": "Deck",
+  "deckCards": "{count, plural, =0{0 cards} =1{1 card} other{{count} cards}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Play Again",
+  "drawCard": "Draw Card",
+  "raceAboutToStart": "The race is about to start!",
+  "betOnWinningHorse": "Bet on the horse you think will win",
+  "startRace": "Start race",
+  "back": "Back",
+  "suitOros": "Coins",
+  "suitCopas": "Cups",
+  "suitEspadas": "Swords",
+  "suitBastos": "Clubs",
+  "turnOf": "Turn of:",
+  "drinkForEachMissing": "Drink for each one you miss",
+  "nextPlayer": "Next Player",
+  "thoseWhoDidDrink": "Those who have done it or had it done to them drink! 🍻",
+  "yoNuncaUpper": "NEVER HAVE I EVER",
+  "mostLikelyUpper": "WHO'S MOST LIKELY TO?",
+  "whatDoYouPreferUpper": "WOULD YOU RATHER?",
+  "choose": "Choose:",
+  "truthUpper": "TRUTH",
+  "dareUpper": "DARE",
+  "playersLabel": "Players:",
+  "nextChallenge": "Next Challenge",
+  "viewTeams": "View Teams",
+  "teams": "Teams",
+  "blueTeam": "Blue Team",
+  "redTeam": "Red Team",
+  "managePlayers": "Manage Players",
+  "managePlayersButton": "Manage Players",
+  "playerNameHint": "Player name",
+  "currentPlayers": "Current Players ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Changes are saved automatically",
+  "playersReady": "{count, plural, =1{1 player ready} other{{count} players ready}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Rule",
+  "cellChallengeTitle": "Challenge",
+  "cellGeekQuestionTitle": "Geek Question",
+  "everyoneAnswers": "Everyone answers",
+  "selectedPlayerDrinks": "The selected player drinks",
+  "truthTitle": "Truth",
+  "everyoneFinishesDrink": "Everyone finishes their drink!",
+  "drinkTitle": "Drink!",
+  "cheers": "Cheers 🍻",
+  "drinkActionTitle": "Drink up!",
+  "preferenceTitle": "Would you rather?",
+  "preferenceExplanation": "Everyone answers, the minority drinks",
+  "communistRoundContent": "COMMUNIST ROUND ☭, if one player has to drink, everyone drinks",
+  "communistRoundTitle": "COMMUNIST ROUND!",
+  "everyoneDrinks": "Everyone drinks!",
+  "cellLabel": "Square:",
+  "wait": "Wait...",
+  "tapDiceToRoll": "Tap the die\nto roll",
+  "tapAnywhereToContinue": "Tap anywhere to continue",
+  "cellNumber": "Square {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Start Timer",
+  "secondsRemaining": "seconds remaining",
+  "skipTimer": "Skip Timer",
+  "timeUp": "Time's up!",
+  "continueButton": "Continue",
+  "congratulations": "Congratulations!",
+  "playerWon": "{player} has won the game",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Thanks for playing Wombo Combo!",
+  "noBetsYet": "No bets yet",
+  "myBets": "My Bets:",
+  "rouletteRed": "Red",
+  "rouletteBlack": "Black",
+  "rouletteGreen": "Green",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Even",
+  "rouletteOdd": "Odd",
+  "rouletteFirstDozen": "1st Dozen",
+  "rouletteSecondDozen": "2nd Dozen",
+  "rouletteThirdDozen": "3rd Dozen",
+  "rouletteColumnOne": "Column 1",
+  "rouletteColumnTwo": "Column 2",
+  "rouletteColumnThree": "Column 3",
+  "roulettePayoutTwoToOne": "2 to 1",
+  "rouletteRedUpper": "RED",
+  "rouletteBlackUpper": "BLACK",
+  "rouletteEvenUpper": "EVEN",
+  "rouletteOddUpper": "ODD",
+  "sipCount": "{count, plural, =1{1 sip} other{{count} sips}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 glass} other{{count} glasses}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WINS 1 SIP TO GIVE OUT} other{WINS {count} SIPS TO GIVE OUT}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{DRINK 1 SIP} other{DRINK {count} SIPS}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{WINS 1 GLASS TO GIVE OUT} other{WINS {count} GLASSES TO GIVE OUT}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{DRINK 1 GLASS} other{DRINK {count} GLASSES}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "NO CHANGES",
+  "betCount": "{count, plural, =1{1 bet} other{{count} bets}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "First Player",
+  "previous": "Previous",
+  "lastPlayer": "Last Player",
+  "next": "Next",
+  "spinRoulette": "Spin Roulette",
+  "rouletteResult": "Roulette Result",
+  "rouletteColorResult": "Colour: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Tap to skip",
+  "homeWidgetFirstLaunch": "Open the app once to activate the widget",
+  "bugReportTitle": "Report an error",
+  "bugReportTypeLabel": "Error type",
+  "bugReportCategoryTranslation": "Translation",
+  "bugReportCategoryFunctionality": "Functionality",
+  "bugReportCategoryOther": "Other",
+  "bugReportAdditionalInfoLabel": "Additional information",
+  "bugReportAdditionalInfoHint": "What happened? What did you expect to happen?",
+  "bugReportDiagnosticsNote": "Technical data from the current screen is included automatically. Player names are not included.",
+  "bugReportSend": "Send report",
+  "bugReportSending": "Sending…",
+  "bugReportSent": "Report sent successfully",
+  "bugReportSendFailedCopied": "Could not send. The report was copied to the clipboard.",
+  "bugReportSendFailed": "Could not send the report",
+  "supportOnlineProjects": "You can help me keep my projects online!",
+  "enableDarkMode": "Enable dark mode",
+  "disableDarkMode": "Disable dark mode",
+  "supportOtherProjects": "Other projects",
+  "fortuneWheel": "Fortune Wheel",
+  "versusTextVersus": "Versus",
+  "versusTextStart": "Start",
+  "versusTextBetPrompt": "Who do you think will win? Place your bets!",
+  "versusTextTicTacToeInfo": "Take turns. Make a line of three to win.",
+  "versusTextCell": "Square",
+  "versusTextEmptyCell": "empty",
+  "versusTextCard": "Card",
+  "versusTextFaceDown": "face down",
+  "versusTextMatched": "matched",
+  "versusTextHeart": "heart",
+  "versusTextCoin": "coin",
+  "versusTextDiamond": "diamond",
+  "versusTextClover": "clover",
+  "versusTextCrown": "crown",
+  "versusTextSpade": "spade",
+  "versusTextUp": "Up",
+  "versusTextDown": "Down",
+  "versusTextPongField": "Portrait Pong. Slide the top or bottom paddle horizontally.",
+  "versusTextRockPaper": "Rock, paper, scissors",
+  "versusTextOddsEvens": "Odds or evens",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "Retro Pong",
+  "versusTextMemory": "Memory",
+  "versusTextThumbWar": "Thumb war",
+  "versusTextStaring": "Staring contest",
+  "versusTextHighFive": "Reflex duel",
+  "versusTextRockPaperInfo": "On three, both show rock, paper or scissors. Best of three wins.",
+  "versusTextOddsEvensInfo": "Choose odd or even, then each show 0 to 5 fingers at the same time. Add them up to find the winner.",
+  "versusTextThumbWarInfo": "Lock hands and try to pin the other player’s thumb for three seconds.",
+  "versusTextStaringInfo": "Look each other in the eyes. The first to blink or laugh loses.",
+  "versusTextHighFiveInfo": "Hold out your hands. Try to tap the other player’s hand before they pull it away. Switch roles after each attempt.",
+  "versusTextTurn": "Turn:",
+  "versusTextWins": "wins!",
+  "versusTextDraw": "Draw!",
+  "versusTextMemoryInfo": "Find matching pairs. A match gives you another turn.",
+  "versusTextPongInfo": "Each player controls the paddle at their end of the phone. First to 3 points wins.",
+  "versusTextAgain": "Play again",
+  "versusTextAtLeastTwo": "Add at least two players to play Versus.",
+  "versusTextClose": "Close",
+  "versusTextLeft": "Left",
+  "versusTextRight": "Right",
+  "versusTextPoker": "5-Card Draw Poker",
+  "versusTextPokerIntro": "Each player gets five cards and can replace up to three. The best hand wins. Pass the phone between turns.",
+  "versusTextPokerPass": "Pass the phone to the named player. Only they should reveal their hand.",
+  "versusTextPokerReveal": "Reveal my cards",
+  "versusTextPokerSelection": "Select up to three cards to replace, or keep all five.",
+  "versusTextPokerDraw": "Confirm hand",
+  "versusTextCardRank": "rank",
+  "versusTextAssetError": "Unable to load the card images.",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedInfo": "Find the 3 matching icons among 35 moving images in your own field. First to find all 3 wins. After 20 seconds, the higher score wins; equal scores are a draw.",
+  "versusTextWantedFind": "Find",
+  "versusTextWantedItem": "Moving image",
+  "versusTextArmWrestle": "Arm wrestling",
+  "versusTextArmWrestleInfo": "Place your elbows on a stable table, clasp hands and try to lower the other player's hand. Stop immediately if it hurts.",
+  "versusTextTapRace": "Tap sprint",
+  "versusTextTapRaceInfo": "Both players tap their own button as fast as possible for 10 seconds. The highest score wins.",
+  "versusTextTap": "TAP!",
+  "versusTextTrafficLight": "Traffic light",
+  "versusTextTrafficLightInfo": "Wait for green, then tap your own button. A tap while red is a false start and loses. The fastest reaction wins.",
+  "versusTextLightWait": "WAIT",
+  "versusTextLightNow": "GO!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightFalseStart": "False start",
+  "versusTextLightNoReaction": "No reaction",
+  "versusTextLightFinished": "Finished",
+  "versusTextPerfectTimer": "Perfect stopwatch",
+  "versusTextPerfectTimerInfo": "Each player secretly tries to stop a timer at exactly 5.000 seconds. Pass the phone between turns. The closest wins.",
+  "versusTextClockPass": "Pass the phone to",
+  "versusTextClockStart": "Start timer",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Target: 5.000 s",
+  "versusTextClockRunning": "The time is hidden. Stop as close as possible to five seconds.",
+  "versusTextDanceDuel": "Dance battle",
+  "versusTextDanceDuelInfo": "Both dance for 20 seconds to a song or rhythm chosen by the group. Everyone else picks the winner.",
+  "versusTextHigherLower": "Higher or lower",
+  "versusTextHigherLowerInfo": "Take turns with the phone. Each player predicts whether the next card will be higher or lower, five times. Ace is highest; the most correct predictions wins.",
+  "versusTextHigher": "Higher",
+  "versusTextLower": "Lower",
+  "versusTextHigherPass": "Pass the phone to",
+  "versusTextHigherReady": "Show my card",
+  "versusTextHigherProgress": "Prediction",
+  "versusTextHigherCorrect": "Correct!",
+  "versusTextHigherWrong": "Not quite!",
+  "versusTextHigherContinue": "Next card",
+  "versusTextCardMatch": "Matching cards",
+  "versusTextCardMatchInfo": "Watch the two cards for 20 seconds. When both show the same value, tap your button before the other player. A correct first tap earns 1 point; tapping when values differ costs 1 point. Highest score wins.",
+  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchRound": "Pair",
+  "versusTextCardMatchCorrect": "Correct! +1",
+  "versusTextCardMatchFalse": "Wrong! -1",
+  "versusTextPrecision": "Precision",
+  "versusTextPrecisionInfo": "Both players stop their own moving marker as close to the center as possible. You have 3 attempts each and 15 seconds in total. Each attempt earns up to 100 points; the highest total wins.",
+  "versusTextPrecisionPoints": "points",
+  "versusTextPrecisionTarget": "Stop the moving marker at the center",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionLast": "Last attempt",
+  "versusTextPrecisionAttempt": "Attempt",
+  "versusTextFashionShow": "Catwalk duel",
+  "versusTextFashionShowInfo": "Take turns walking your most original runway. You each have up to 20 seconds. The group votes for the best catwalk.",
+  "versusTextSquatDuel": "Squat duel",
+  "versusTextSquatDuelInfo": "Both do as many controlled squats as possible in 20 seconds. Count only properly completed squats; the higher number wins. Stop if you feel pain.",
+  "versusTextPushUpDuel": "Push-up duel",
+  "versusTextPushUpDuelInfo": "Both do as many controlled push-ups as possible in 20 seconds. Count only properly completed repetitions; the higher number wins. Stop if you feel pain.",
+  "versusTextJokeDuel": "Bad joke duel",
+  "versusTextJokeDuelInfo": "Take turns telling silly jokes without laughing. The first player to laugh loses. If neither laughs, the group chooses the funniest.",
+  "versusTextFlexibilityDuel": "Flexibility duel",
+  "versusTextFlexibilityDuelInfo": "Stand with straight knees and try to touch your toes. The player who reaches farther without bending their knees wins. Do not force the stretch.",
+  "versusTextParanormalStoryDuel": "Paranormal stories",
+  "versusTextParanormalStoryDuelInfo": "Each player shares their strangest paranormal or mysterious story. The group votes for the most impressive story.",
+  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuelInfo": "Both players perform a short twerk dance. The group votes for the most original performance; joining in is optional.",
+  "versusTextObjectFlirtDuel": "Object charm duel",
+  "versusTextObjectFlirtDuelInfo": "Each player makes a playful, creative compliment to an inanimate object, such as a lamp or cushion. The group votes for the funniest performance.",
+  "versusTextFloorRaceDuel": "Floor race",
+  "versusTextFloorRaceDuelInfo": "On a clear, safe floor, both lie down with legs together and arms alongside the body. Race to a nearby agreed finish line without standing. Stop if uncomfortable.",
+  "versusTextTeamsRepresentative": "Each team chooses a representative to compete in ****",
+  "versusTextTeamsSelectRepresentative": "Choose a representative from each team",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Regular",
+  "impostorTextUndercover": "Undercover",
+  "impostorTextImpostor": "Impostor",
+  "impostorTextSetUpGame": "Set up game",
+  "impostorTextPlayerCount": "{count} players",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Impostors: strictly fewer than half. Impostors and undercover combined: at most half the players.",
+  "impostorTextAtLeastThree": "At least 3 players are required.",
+  "impostorTextImpostorCounter": "Impostors (no word)",
+  "impostorTextUndercoverCounter": "Undercover (similar word)",
+  "impostorTextUndercoverInfo": "The undercover player sees a different word and does not know their role.",
+  "impostorTextKeyWords": "Key words",
+  "impostorTextKeyWordsInfo": "Maximum one keyword for every two regular civilians (up to three). Words are distributed: each player receives just one card.",
+  "impostorTextSecretVoting": "Secret voting",
+  "impostorTextSecretVotingInfo": "Each player votes privately.",
+  "impostorTextMultipleRounds": "Multiple voting rounds",
+  "impostorTextMultipleRoundsInfo": "Repeat until all impostors are found or they equal the number of remaining other players.",
+  "impostorTextStartGame": "Start game",
+  "impostorTextBeginDiscussion": "Begin discussion",
+  "impostorTextNextPlayer": "Next player",
+  "impostorTextPassTo": "Pass to",
+  "impostorTextSecretCard": "Your secret card",
+  "impostorTextHideCard": "Hide card",
+  "impostorTextRevealCard": "Reveal card",
+  "impostorTextImpostorCard": "You are the impostor. Don't let anyone find out!",
+  "impostorTextRoundNumber": "Round {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Time to give clues!",
+  "impostorTextFirstToSpeak": "First to speak",
+  "impostorTextDescribeWords": "Describe the words without saying them directly. Find out who is pretending.",
+  "impostorTextStartSecretVoting": "Start secret voting",
+  "impostorTextManualVotingInfo": "Decide how to vote yourselves. The app will not collect those votes.",
+  "impostorTextFinishRevealRoles": "Finish and reveal roles",
+  "impostorTextPassVoter": "Pass the device to the voter. Nobody else should see the choice.",
+  "impostorTextShowCandidates": "Show candidates",
+  "impostorTextChooseElimination": "Choose whom to eliminate. You cannot vote for yourself.",
+  "impostorTextConfirmVote": "Confirm vote",
+  "impostorTextVotingResults": "Voting results",
+  "impostorTextVotesCount": "{count} votes",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Tie: nobody is eliminated.",
+  "impostorTextEliminatedPlayer": "Eliminated player",
+  "impostorTextRoleValue": "Role: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Vote again",
+  "impostorTextNextRound": "Next round",
+  "impostorTextSeeFinalResult": "See final result",
+  "impostorTextAllImpostorsFound": "All impostors were found!",
+  "impostorTextImpostorsWin": "Impostors equal or outnumber the remaining players.",
+  "impostorTextVotingComplete": "Voting is complete.",
+  "impostorTextGameOver": "Game over",
+  "impostorTextEveryonesRoles": "Everyone's roles",
+  "impostorTextNewGame": "New game",
+  "impostorTextStartError": "Could not start the game. Check the settings.",
+  "gameImpostor": "Impostor",
+  "gameWomboCombo": "Wombo Combo",
+  "achievementsTitle": "Achievements",
+  "achievementsRefreshProgress": "Refresh progress",
+  "achievementsLoadError": "Could not load progress.",
+  "achievementsCount": "{completed} of {total} unlocked",
+  "achievementsUnlocked": "Unlocked",
+  "achievementsLocked": "Locked",
+  "achievementsPlayUnavailable": "Google Play Games is unavailable. You can view your achievements here.",
+  "supportOpenLinkFailed": "Could not open the link.",
+  "supportProjectTooltip": "Support the project",
+  "privacyOptionsTooltip": "Privacy options",
+  "volumeTooltip": "Volume",
+  "gameBoardNotConfigured": "Error: Board not configured",
+  "webLoadGamesFailed": "Could not load games. Check your connection.",
+  "appStartupFailed": "Could not start Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rulebook",
+  "achievementDescription_wombo_combo_rulebook": "Discover every rule.",
+  "achievementTitle_team_challenge_champion": "Team Challenge Champion",
+  "achievementDescription_team_challenge_champion": "Discover every team challenge.",
+  "achievementTitle_terrible_decisions_expert": "Terrible Decisions Expert",
+  "achievementDescription_terrible_decisions_expert": "Discover every terrible decision.",
+  "achievementTitle_truth_seeker": "Truth or Dare: Truth Seeker",
+  "achievementDescription_truth_seeker": "Discover every truth.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementDescription_wombo_combo_geek": "Discover every geek question.",
+  "achievementTitle_most_likely_legend": "Most Likely Legend",
+  "achievementDescription_most_likely_legend": "Discover every Most Likely prompt.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bottoms Up",
+  "achievementDescription_wombo_combo_bottoms_up": "Discover every drinking prompt.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Champion",
+  "achievementDescription_wombo_combo_champion": "Finish a Wombo Combo game.",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Place Your Bets",
+  "achievementDescription_roulette_place_your_bets": "Play roulette once.",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Master of Gambling",
+  "achievementDescription_roulette_master_of_gambling": "Win a roulette bet on zero.",
+  "achievementTitle_daredevil_100": "Truth or Dare: Daredevil",
+  "achievementDescription_daredevil_100": "Discover 100 dares.",
+  "achievementTitle_daredevil_all": "Truth or Dare: Daredevil II",
+  "achievementDescription_daredevil_all": "Discover every dare.",
+  "achievementTitle_countdown_100": "3 2 1 Drink: Rookie",
+  "achievementDescription_countdown_100": "Discover 100 countdown prompts.",
+  "achievementTitle_countdown_300": "3 2 1 Drink: Expert",
+  "achievementDescription_countdown_300": "Discover 300 countdown prompts.",
+  "achievementTitle_countdown_all": "3 2 1 Drink: Legend",
+  "achievementDescription_countdown_all": "Discover every countdown prompt.",
+  "achievementTitle_never_100": "Never Have I Ever: Rookie",
+  "achievementDescription_never_100": "Discover 100 Never Have I Ever prompts.",
+  "achievementTitle_never_300": "Never Have I Ever: Regular",
+  "achievementDescription_never_300": "Discover 300 Never Have I Ever prompts.",
+  "achievementTitle_never_500": "Never Have I Ever: Expert",
+  "achievementDescription_never_500": "Discover 500 Never Have I Ever prompts.",
+  "achievementTitle_never_all": "Never Have I Ever: Legend",
+  "achievementDescription_never_all": "Discover every Never Have I Ever prompt.",
+  "achievementTitle_horse_race_played": "Horse Race: Starting Line",
+  "achievementDescription_horse_race_played": "Start a horse race.",
+  "achievementTitle_horse_race_four_suits": "Horse Race: Four Suits",
+  "achievementDescription_horse_race_four_suits": "Win with each of the four suits.",
+  "achievementTitle_generic_never_played": "Never Have I Ever: First Round",
+  "achievementDescription_generic_never_played": "Play Never Have I Ever.",
+  "achievementTitle_generic_most_likely_played": "Most Likely: First Pick",
+  "achievementDescription_generic_most_likely_played": "Play Most Likely.",
+  "achievementTitle_generic_terrible_played": "Terrible Decisions: Tough Choice",
+  "achievementDescription_generic_terrible_played": "Play Terrible Decisions.",
+  "achievementTitle_generic_truth_dare_played": "Truth or Dare: Your Move",
+  "achievementDescription_generic_truth_dare_played": "Play Truth or Dare.",
+  "achievementTitle_generic_321_played": "3 2 1 Drink: Countdown Started",
+  "achievementDescription_generic_321_played": "Play 3 2 1.",
+  "achievementTitle_generic_teams_played": "Team Challenges: Team Player",
+  "achievementDescription_generic_teams_played": "Play Team Challenges.",
+  "achievementTitle_generic_all_played": "Party Mode Explorer",
+  "achievementDescription_generic_all_played": "Play all eight party modes.",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: stage {position} of {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Each player gets two cards. Draw more or stand. The highest total at or below 21 wins.",
+  "versusTextBlackjackHit": "Hit",
+  "versusTextBlackjackStand": "Stand",
+  "versusTextDiceDuel": "Dice duel",
+  "versusTextDiceDuelInfo": "Each player rolls one die. The highest roll wins; equal rolls are a draw.",
+  "versusTextDiceRoll": "Roll the die",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextHideBeforePass": "Hide the card before passing the device.",
+  "impostorTextTapCardPrivately": "Tap the card to reveal it privately.",
+  "impostorTextTapToReveal": "Tap to reveal",
+  "equiposMode": "Teams",
+  "achievementTitle_generic_impostor_played": "Impostor: Under Suspicion",
+  "achievementDescription_generic_impostor_played": "Play Impostor once.",
+  "achievementTitle_generic_versus_played": "Versus: First Duel",
+  "achievementDescription_generic_versus_played": "Play Versus once.",
+  "achievementTitle_impostor_100": "Impostor: Master of Deception",
+  "achievementDescription_impostor_100": "Discover 100 different civilian words in Impostor.",
+  "achievementTitle_impostor_all": "Impostor: Legend",
+  "achievementDescription_impostor_all": "Discover all civilian words in Impostor.",
+  "achievementTitle_halloween_jokers": "The Four Jokers of the Apocalypse",
+  "achievementDescription_halloween_jokers": "Reveal all four Halloween jokers from both decks.",
+  "achievementTitle_christmas_list_switch": "Christmas: Naughty or Nice?",
+  "achievementDescription_christmas_list_switch": "Move a player between Santa's nice and naughty lists during Christmas.",
+  "achievementTitle_easter_eggs": "Easter: Egg Hunter",
+  "achievementDescription_easter_eggs": "Find all seven hidden eggs during Easter.",
+  "achievementEasterEgg": "Hidden Easter egg"
+}

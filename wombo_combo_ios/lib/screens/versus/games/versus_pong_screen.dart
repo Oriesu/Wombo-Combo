@@ -1,0 +1,277 @@
+import 'dart:async';
+import 'dart:math' as math;
+import 'package:flutter/material.dart';
+import '../../../common/app_accessibility.dart';
+import '../versus_game_frame.dart';
+import '../versus_text.dart';
+
+/// Portrait Pong: each player controls a wide paddle from one end of the phone.
+/// Keeping the paddle ownership per pointer permits simultaneous two-finger play.
+class VersusPongScreen extends StatefulWidget {
+  const VersusPongScreen({
+    super.key, required this.players, required this.onNext, required this.onBack
+  });
+  final List<String> players;
+  final VoidCallback onNext;
+  final VoidCallback onBack;
+
+  @override
+  State<VersusPongScreen> createState() => _VersusPongScreenState();
+}
+
+class _VersusPongScreenState extends State<VersusPongScreen> {
+  final math.Random _random = math.Random();
+  final List<int> _scores = <int>[0, 0];
+  final Map<int, int> _pointerOwner = <int, int>{};
+  Timer? _timer;
+  bool _started = false;
+  bool _reducedMotion = false;
+  int? _winner;
+  int _ticks = 0;
+  double _ballX = 0.5;
+  double _ballY = 0.5;
+  double _vx = 0.003;
+  double _vy = 0.010;
+  double _top = 0.5;
+  double _bottom = 0.5;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _reducedMotion = AppAccessibility.reduceMotion(context);
+  }
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    _pointerOwner.clear();
+    super.dispose();
+  }
+
+  void _start() {
+    if (_started) return;
+    setState(() => _started = true);
+    _timer = Timer.periodic(const Duration(milliseconds: 16), (_) => _tick());
+  }
+
+  void _serve(int verticalDirection) {
+    _ticks = 0; // Each scored point restarts the speed progression.
+    _ballX = 0.5;
+    _ballY = 0.5;
+    _vx = (_random.nextDouble() - 0.5) * 0.009;
+    _vy = 0.010 * verticalDirection;
+  }
+
+  void _tick() {
+    if (!mounted || !_started || _winner != null) return;
+    setState(() {
+      _ticks++;
+      // Speed rises gradually within each rally and restarts after a point.
+      final factor = _reducedMotion
+          ? math.min(1.25, 1.0 + _ticks / 3500.0)
+          : math.min(1.8, 1.0 + _ticks / 2200.0);
+      _ballX += _vx * factor;
+      _ballY += _vy * factor;
+      if (_ballX < 0.025) {
+        _ballX = 0.025;
+        _vx = _vx.abs();
+      } else if (_ballX > 0.975) {
+        _ballX = 0.975;
+        _vx = -_vx.abs();
+      }
+
+      if (_ballY <= 0.06 && _vy < 0 &&
+          (_ballX - _top).abs() <= 0.18 * 0.66) {
+        _ballY = 0.06;
+        _vy = math.min(_vy.abs() * 1.018, 0.014);
+        _vx = (_vx + (_ballX - _top) * 0.013)
+            .clamp(-0.009, 0.009).toDouble();
+      }
+      if (_ballY >= 0.94 && _vy > 0 &&
+          (_ballX - _bottom).abs() <= 0.18 * 0.66) {
+        _ballY = 0.94;
+        _vy = -math.min(_vy.abs() * 1.018, 0.014);
+        _vx = (_vx + (_ballX - _bottom) * 0.013)
+            .clamp(-0.009, 0.009).toDouble();
+      }
+
+      if (_ballY < 0) {
+        // Top player misses; bottom player scores.
+        _scores[1]++;
+        if (_scores[1] < 3) _serve(-1);
+      } else if (_ballY > 1) {
+        // Bottom player misses; top player scores.
+        _scores[0]++;
+        if (_scores[0] < 3) _serve(1);
+      }
+      if (_scores[0] >= 3 || _scores[1] >= 3) {
+        _winner = _scores[0] > _scores[1] ? 0 : 1;
+        _timer?.cancel();
+      }
+    });
+  }
+
+  void _movePointer(PointerEvent event, Size field, {required bool isStart}) {
+    if (!_started || _winner != null || field.width <= 0 || field.height <= 0) {
+      return;
+    }
+    if (isStart) {
+      _pointerOwner[event.pointer] = event.localPosition.dy < field.height / 2 ? 0 : 1;
+    }
+    final owner = _pointerOwner[event.pointer];
+    if (owner == null) return;
+    final position = (event.localPosition.dx / field.width)
+        .clamp(0.12, 0.88).toDouble();
+    setState(() {
+      if (owner == 0) {
+        _top = position;
+      } else {
+        _bottom = position;
+      }
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final text = VersusText.of(context);
+    final done = _winner != null;
+    final highContrast = AppAccessibility.highContrast(context);
+    return VersusGameFrame(
+      title: text.value('pong'),
+      showTitle: !_started,
+      players: widget.players,
+      showPlayers: !_started,
+      onBack: widget.onBack,
+      start: !_started ? _start : null,
+      next: done ? widget.onNext : null,
+      showBetPrompt: !_started,
+      instructions: !_started ? text.value('pongInfo') : null,
+      showContent: _started,
+      expandGameContent: _started,
+      result: done ? text.winner(widget.players[_winner!]) : null,
+      content: const SizedBox.shrink(),
+      contentBuilder: (ctx, available) {
+        // Only the scores retain their intrinsic height; the board expands.
+        return SizedBox(
+          width: available.width,
+          height: available.height,
+          child: Column(
+            children: [
+              Semantics(
+                liveRegion: true,
+                label: '${widget.players[0]} ${_scores[0]}, ${widget.players[1]} ${_scores[1]}',
+                child: Align(
+                  alignment: Alignment.center,
+                  child: Text(
+                    '${widget.players[0]}  ·  ${_scores[0]}',
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(
+                      color: Colors.white, fontSize: 18,
+                      fontWeight: FontWeight.w800)
+                  )
+                )
+              ),
+              const SizedBox(height: 8),
+              Expanded(
+                child: LayoutBuilder(
+                  builder: (context, fieldBounds) {
+                    final boardWidth = math.min(
+                      fieldBounds.maxWidth, fieldBounds.maxHeight * 0.70);
+                    return Center(
+                      child: SizedBox(
+                        width: boardWidth,
+                        height: fieldBounds.maxHeight,
+                        child: LayoutBuilder(
+                          builder: (context, constraints) => Semantics(
+                            label: text.value('pongField'),
+                            child: Listener(
+                              behavior: HitTestBehavior.opaque,
+                              onPointerDown: (event) => _movePointer(
+                                event, constraints.biggest, isStart: true),
+                              onPointerMove: (event) => _movePointer(
+                                event, constraints.biggest, isStart: false),
+                              onPointerUp: (event) => _pointerOwner.remove(event.pointer),
+                              onPointerCancel: (event) => _pointerOwner.remove(event.pointer),
+                              child: CustomPaint(
+                                painter: _PongPortraitPainter(
+                                  ballX: _ballX, ballY: _ballY,
+                                  top: _top, bottom: _bottom,
+                                  highContrast: highContrast),
+                                child: const SizedBox.expand()
+                              )
+                            )
+                          )
+                        )
+                      )
+                    );
+                  }
+                )
+              ),
+              const SizedBox(height: 8),
+              Text(
+                '${widget.players[1]}  ·  ${_scores[1]}',
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  color: Colors.white, fontSize: 18,
+                  fontWeight: FontWeight.w800)
+              )
+            ]
+          )
+        );
+      }
+    );
+  }
+}
+
+class _PongPortraitPainter extends CustomPainter {
+  const _PongPortraitPainter({
+    required this.ballX, required this.ballY,
+    required this.top, required this.bottom, required this.highContrast
+  });
+  final double ballX, ballY, top, bottom;
+  final bool highContrast;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final w = size.width;
+    final h = size.height;
+    canvas.drawRRect(
+      RRect.fromRectAndRadius(Offset.zero & size, const Radius.circular(12)),
+      Paint()..color = highContrast ? Colors.black : const Color(0xFF0B1222)
+    );
+    final paint = Paint()..color = Colors.white;
+    for (var i = 0; i < 9; i++) {
+      canvas.drawRect(Rect.fromLTWH(w * (i + 0.1) / 9, h * 0.5 - 1,
+        w * 0.05, 2), paint);
+    }
+    canvas.drawRRect(
+      RRect.fromRectAndRadius(
+        Rect.fromCenter(
+          center: Offset(w * top, h * 0.055),
+          width: w * 0.34 * 0.66, height: 10),
+        const Radius.circular(4)),
+      paint
+    );
+    canvas.drawRRect(
+      RRect.fromRectAndRadius(
+        Rect.fromCenter(
+          center: Offset(w * bottom, h * 0.945),
+          width: w * 0.34 * 0.66, height: 10),
+        const Radius.circular(4)),
+      paint
+    );
+    canvas.drawCircle(Offset(w * ballX, h * ballY), 6, paint);
+    if (highContrast) {
+      final outline = Paint()
+        ..color = Colors.white
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 1.5;
+      canvas.drawRect(Offset.zero & size, outline);
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant _PongPortraitPainter old) => ballX != old.ballX || ballY != old.ballY ||
+      top != old.top || bottom != old.bottom ||
+      highContrast != old.highContrast;
+}

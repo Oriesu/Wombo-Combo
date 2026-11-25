@@ -1,0 +1,569 @@
+{
+  "@@locale": "yo",
+  "enterName": "Jọ̀wọ́ tẹ orúkọ kan",
+  "duplicateName": "Orúkọ yìí ti wà tẹ́lẹ̀",
+  "nameTooLong": "Orúkọ kò gbọ́dọ̀ ju àmì 15 lọ",
+  "gameYoNunca": "Mi ò tíì ṣe rí",
+  "gameMostLikely": "Ta ni ó ṣeé ṣe jù láti...?",
+  "gameTerribleDecisions": "Àwọn ìpinnu burúkú",
+  "gameHorseRace": "Ere-ije ẹṣin",
+  "gameTruthDare": "Òtítọ́ tàbí ìpenija",
+  "game321Drink": "3, 2, 1... Mu!",
+  "gameDrinkRoulette": "Roulette mímu",
+  "adultWarning": "App yìí ní àwọn kókó fún àgbàlagbà àti ìtọ́kasí sí ọtí. Fún àgbàlagbà nìkan ni",
+  "addNamesHint": "Fi orúkọ kún",
+  "add": "Fi kún",
+  "addNamesUnlockModes": "Fi àwọn oṣere kún láti ṣí àwọn ipo eré, ìpèníjà àti ìbéèrè míì",
+  "discards": "Káàdì tí a sọ nù",
+  "empty": "Òfo",
+  "placeYourBets": "Ẹ fi tẹtẹ yín sílẹ̀!",
+  "deck": "Ìdì káàdì",
+  "deckCards": "{count, plural, =0{káàdì 0} =1{káàdì 1} other{káàdì {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Ṣeré lẹ́ẹ̀kansi",
+  "drawCard": "Fa káàdì",
+  "raceAboutToStart": "Ere-ije fẹ́ bẹ̀rẹ̀!",
+  "betOnWinningHorse": "Tẹtẹ lórí ẹṣin tí o rò pé yóò ṣẹ́gun",
+  "startRace": "Bẹ̀rẹ̀ ere-ije",
+  "back": "Padà",
+  "suitOros": "Owó ẹyọ",
+  "suitCopas": "Ago",
+  "suitEspadas": "Idà",
+  "suitBastos": "Ọ̀pá",
+  "turnOf": "Àkókò:",
+  "drinkForEachMissing": "Mu fún ọkọọkan tí o kò sọ",
+  "nextPlayer": "Oṣere tó kàn",
+  "thoseWhoDidDrink": "Àwọn tí wọ́n ti ṣe é tàbí àwọn tí wọ́n ti ṣe é sí, kí wọ́n mu! 🍻",
+  "yoNuncaUpper": "MI Ò TÍÌ ṢE RÍ",
+  "mostLikelyUpper": "TA NI Ó ṢEÉ ṢE JÙ LÁTI...?",
+  "whatDoYouPreferUpper": "ÈWO NI O YÓÒ YÀN?",
+  "choose": "Yàn:",
+  "truthUpper": "ÒTÍTỌ́",
+  "dareUpper": "ÌPENIJA",
+  "playersLabel": "Àwọn oṣere:",
+  "nextChallenge": "Ìpenija tó kàn",
+  "viewTeams": "Wo àwọn ẹgbẹ́",
+  "teams": "Àwọn ẹgbẹ́",
+  "blueTeam": "Ẹgbẹ́ búlúù",
+  "redTeam": "Ẹgbẹ́ pupa",
+  "managePlayers": "Ṣàkóso àwọn oṣere",
+  "managePlayersButton": "Ṣàkóso àwọn oṣere",
+  "playerNameHint": "Orúkọ oṣere",
+  "currentPlayers": "Àwọn oṣere lọwọlọwọ ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Àwọn àyípadà máa ń pamọ́ laifọwọyi",
+  "playersReady": "{count, plural, =1{oṣere 1 ti ṣetán} other{àwọn oṣere {count} ti ṣetán}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Òfin",
+  "cellChallengeTitle": "Ìpenija",
+  "cellGeekQuestionTitle": "Ìbéèrè geek",
+  "everyoneAnswers": "Gbogbo ènìyàn dáhùn",
+  "selectedPlayerDrinks": "Oṣere tí a yàn mu",
+  "truthTitle": "Òtítọ́",
+  "everyoneFinishesDrink": "Gbogbo ènìyàn parí ohun mímu rẹ̀!",
+  "drinkTitle": "Mu!",
+  "cheers": "Ẹ kú ìlera 🍻",
+  "drinkActionTitle": "Mu tán!",
+  "preferenceTitle": "Èwo ni o yóò yàn?",
+  "preferenceExplanation": "Gbogbo ènìyàn dáhùn; ẹgbẹ́ kékeré mu",
+  "communistRoundContent": "ÌYÍ KOMUNISTI ☭: bí oṣere kan bá ní láti mu, gbogbo ènìyàn mu",
+  "communistRoundTitle": "ÌYÍ KOMUNISTI!",
+  "everyoneDrinks": "Gbogbo ènìyàn mu!",
+  "cellLabel": "Àpótí:",
+  "wait": "Dúró...",
+  "tapDiceToRoll": "Fọwọ́ kan dice\nláti ju u",
+  "tapAnywhereToContinue": "Fọwọ́ kan ibikíbi láti tẹ̀síwájú",
+  "cellNumber": "Àpótí {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Bẹ̀rẹ̀ aago",
+  "secondsRemaining": "ìṣẹ́jú-aaya tó kù",
+  "skipTimer": "Fo aago kọjá",
+  "timeUp": "Àkókò ti tán!",
+  "continueButton": "Tẹ̀síwájú",
+  "congratulations": "Ẹ kú oríire!",
+  "playerWon": "{player} ti ṣẹ́gun ere náà",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "O ṣeun fún ṣíṣe Wombo Combo!",
+  "noBetsYet": "Kò sí tẹtẹ síbẹ̀",
+  "myBets": "Tẹtẹ mi:",
+  "rouletteRed": "Pupa",
+  "rouletteBlack": "Dúdú",
+  "rouletteGreen": "Àwọ̀ ewé",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Pípín méjì",
+  "rouletteOdd": "Àìpín méjì",
+  "rouletteFirstDozen": "Dọ́ṣìn 1",
+  "rouletteSecondDozen": "Dọ́ṣìn 2",
+  "rouletteThirdDozen": "Dọ́ṣìn 3",
+  "rouletteColumnOne": "Ọ̀wọ̀n 1",
+  "rouletteColumnTwo": "Ọ̀wọ̀n 2",
+  "rouletteColumnThree": "Ọ̀wọ̀n 3",
+  "roulettePayoutTwoToOne": "2 sí 1",
+  "rouletteRedUpper": "PUPA",
+  "rouletteBlackUpper": "DÚDÚ",
+  "rouletteEvenUpper": "PÍPÍN MÉJÌ",
+  "rouletteOddUpper": "ÀÌPÍN MÉJÌ",
+  "sipCount": "{count, plural, =1{ìmú kékeré 1} other{ìmú kékeré {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{ago 1} other{ago {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ṢẸ́GUN ÌMÚ KÉKERÉ 1 LÁTI PÍN} other{ṢẸ́GUN ÌMÚ KÉKERÉ {count} LÁTI PÍN}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{MU ÌMÚ KÉKERÉ 1} other{MU ÌMÚ KÉKERÉ {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{ṢẸ́GUN AGO 1 LÁTI PÍN} other{ṢẸ́GUN AGO {count} LÁTI PÍN}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{MU AGO 1} other{MU AGO {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "KÒ SÍ ÀYÍPADÀ",
+  "betCount": "{count, plural, =1{tẹtẹ 1} other{tẹtẹ {count}}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Oṣere àkọ́kọ́",
+  "previous": "Tẹ́lẹ̀",
+  "lastPlayer": "Oṣere ìkẹyìn",
+  "next": "Tó kàn",
+  "spinRoulette": "Yí roulette",
+  "rouletteResult": "Àbájáde roulette",
+  "rouletteColorResult": "Àwọ̀: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Fọwọ́ kan láti fo kọjá",
+  "homeWidgetFirstLaunch": "Ṣí app lẹ́ẹ̀kan láti mú widget ṣiṣẹ́",
+  "bugReportTitle": "Jabọ aṣiṣe",
+  "bugReportTypeLabel": "Iru aṣiṣe",
+  "bugReportCategoryTranslation": "Ìtumọ̀",
+  "bugReportCategoryFunctionality": "Ìṣiṣẹ́",
+  "bugReportCategoryOther": "Míràn",
+  "bugReportAdditionalInfoLabel": "Àlàyé àfikún",
+  "bugReportAdditionalInfoHint": "Kí ló ṣẹlẹ̀? Kí ni o retí pé yóò ṣẹlẹ̀?",
+  "bugReportDiagnosticsNote": "Àwọn ìtàn imọ̀-ẹrọ láti ojú-iboju lọwọlọwọ ni a fi kun laifọwọyi. A ko fi orukọ awọn oṣere kun.",
+  "bugReportSend": "Fi ìròyìn ránṣẹ́",
+  "bugReportSending": "Ń ránṣẹ́…",
+  "bugReportSent": "A fi ìròyìn ránṣẹ́ dáadáa",
+  "bugReportSendFailedCopied": "A kò lè ránṣẹ́. A da ìròyìn kọ sí clipboard.",
+  "bugReportSendFailed": "A kò lè fi ìròyìn ránṣẹ́",
+  "supportOnlineProjects": "O lè ràn mí lọ́wọ́ láti jẹ́ kí àwọn iṣẹ́ akanṣe mi wà lórí ayélujára!",
+  "supportOtherProjects": "Àwọn iṣẹ́ akanṣe míì",
+  "enableDarkMode": "Tan ipo òkùnkùn sílẹ̀",
+  "disableDarkMode": "Pa ipo òkùnkùn",
+  "fortuneWheel": "Kẹ̀kẹ́ oríire",
+  "achievementsTitle": "Awọn aṣeyọri",
+  "achievementsRefreshProgress": "Ilọsiwaju sọtun",
+  "achievementsLoadError": "Ko le gbe ilọsiwaju soke.",
+  "achievementsCount": "{completed} ti {total} ṣiṣi silẹ",
+  "achievementsUnlocked": "Ṣii silẹ",
+  "achievementsLocked": "Titiipa",
+  "achievementsPlayUnavailable": "Google Play Games ko si. O le wo awọn aṣeyọri rẹ nibi.",
+  "supportOpenLinkFailed": "Ko le ṣi ọna asopọ naa.",
+  "supportProjectTooltip": "Ṣe atilẹyin iṣẹ akanṣe",
+  "privacyOptionsTooltip": "Awọn aṣayan ipamọ",
+  "volumeTooltip": "Iwọn didun",
+  "gameBoardNotConfigured": "Aṣiṣe: Igbimọ ko tunto",
+  "webLoadGamesFailed": "Ko le gbe awọn ere. Ṣayẹwo asopọ rẹ.",
+  "appStartupFailed": "Ko le bẹrẹ Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rulebook",
+  "achievementDescription_wombo_combo_rulebook": "Iwari gbogbo ofin.",
+  "achievementTitle_team_challenge_champion": "Asiwaju Ipenija Team",
+  "achievementDescription_team_challenge_champion": "Ṣawari gbogbo ipenija ẹgbẹ.",
+  "achievementTitle_terrible_decisions_expert": "Ẹru Awọn ipinnu Amoye",
+  "achievementDescription_terrible_decisions_expert": "Iwari gbogbo ẹru ipinnu.",
+  "achievementTitle_truth_seeker": "Otitọ tabi Agbodo: Oluwadi otitọ",
+  "achievementDescription_truth_seeker": "Ṣawari gbogbo otitọ.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementDescription_wombo_combo_geek": "Iwari gbogbo giigi ibeere.",
+  "achievementTitle_most_likely_legend": "Julọ Seese Àlàyé",
+  "achievementDescription_most_likely_legend": "Ṣawari gbogbo kiakia ti o ṣeeṣe julọ.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bottoms Up",
+  "achievementDescription_wombo_combo_bottoms_up": "Iwari gbogbo mimu tọ.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo asiwaju",
+  "achievementDescription_wombo_combo_champion": "Pari a Wombo Combo game.",
+  "achievementTitle_roulette_place_your_bets": "roulette: Gbe rẹ bets",
+  "achievementDescription_roulette_place_your_bets": "Play roulette ni kete ti.",
+  "achievementTitle_roulette_master_of_gambling": "roulette: Titunto si ayo",
+  "achievementDescription_roulette_master_of_gambling": "Win a roulette tẹtẹ lori odo.",
+  "achievementTitle_daredevil_100": "Otitọ tabi Agbodo: Daredevil",
+  "achievementDescription_daredevil_100": "Iwari 100 agbodo.",
+  "achievementTitle_daredevil_all": "Otitọ tabi Agbodo: Daredevil II",
+  "achievementDescription_daredevil_all": "Iwari gbogbo agbodo.",
+  "achievementTitle_countdown_100": "3 2 1 Mu: Rookie",
+  "achievementDescription_countdown_100": "Ṣe afẹri awọn idawọle kika kika 100.",
+  "achievementTitle_countdown_300": "3 2 1 Mu: Amoye",
+  "achievementDescription_countdown_300": "Ṣe afẹri awọn ilana kika kika 300.",
+  "achievementTitle_countdown_all": "3 2 1 Mimu: Àlàyé",
+  "achievementDescription_countdown_all": "Ṣe afẹri gbogbo itọsẹ kika.",
+  "achievementTitle_never_100": "Ko Ni Mo lailai: Rookie",
+  "achievementDescription_never_100": "Iwari 100 Ko Ni Mo Tii Tii Tii.",
+  "achievementTitle_never_300": "Ko Ni Mo lailai: Deede",
+  "achievementDescription_never_300": "Iwari 300 Ko Ni Mo Tii Tii lailai.",
+  "achievementTitle_never_500": "Ko Ni Mo lailai: Amoye",
+  "achievementDescription_never_500": "Iwari 500 Ko Ni Mo Tii lailai Ta.",
+  "achievementTitle_never_all": "Kò ni mo lailai: Àlàyé",
+  "achievementDescription_never_all": "Iwari gbogbo Ma ni mo lailai tọ.",
+  "achievementTitle_horse_race_played": "Ẹṣin Eya: Ibẹrẹ Line",
+  "achievementDescription_horse_race_played": "Bẹrẹ a ẹṣin ije.",
+  "achievementTitle_horse_race_four_suits": "Ere-ije ẹṣin: Awọn aṣọ mẹrin",
+  "achievementDescription_horse_race_four_suits": "Gba pẹlu ọkọọkan awọn ipele mẹrin.",
+  "achievementTitle_generic_never_played": "Ko Ni Mo lailai: Yika akọkọ",
+  "achievementDescription_generic_never_played": "Play Ma Ni Mo lailai.",
+  "achievementTitle_generic_most_likely_played": "O ṣeeṣe julọ: Yiyan akọkọ",
+  "achievementDescription_generic_most_likely_played": "Ṣere pupọ julọ.",
+  "achievementTitle_generic_terrible_played": "Awọn ipinnu ẹru: Aṣayan lile",
+  "achievementDescription_generic_terrible_played": "Play Ẹru ipinnu.",
+  "achievementTitle_generic_truth_dare_played": "Otitọ tabi Agbodo: Gbe rẹ",
+  "achievementDescription_generic_truth_dare_played": "Play Truth tabi Agbodo.",
+  "achievementTitle_generic_321_played": "3 2 1 Mimu: Ti bẹrẹ Iṣiro",
+  "achievementDescription_generic_321_played": "Ṣiṣẹ 3 21.",
+  "achievementTitle_generic_teams_played": "Egbe italaya: Team Player",
+  "achievementDescription_generic_teams_played": "Play Team italaya.",
+  "achievementTitle_generic_all_played": "Party Ipo Explorer",
+  "achievementDescription_generic_all_played": "Ṣeré gbogbo ọ̀nà eré àsè mẹ́jọ.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Ni idakeji",
+  "versusTextStart": "Bẹrẹ",
+  "versusTextBetPrompt": "Tani o ro pe yoo ṣẹgun? Gbe rẹ bets!",
+  "versusTextTicTacToeInfo": "Ya awọn iyipada. Ṣe ila ti mẹta lati win.",
+  "versusTextCell": "Onigun mẹrin",
+  "versusTextEmptyCell": "ofo",
+  "versusTextCard": "Kaadi",
+  "versusTextFaceDown": "koju si isalẹ",
+  "versusTextMatched": "ti baamu",
+  "versusTextHeart": "okan",
+  "versusTextCoin": "owo",
+  "versusTextDiamond": "okuta iyebiye",
+  "versusTextClover": "clover",
+  "versusTextCrown": "ade",
+  "versusTextSpade": "spade",
+  "versusTextUp": "Soke",
+  "versusTextDown": "Isalẹ",
+  "versusTextPongField": "Aworan Pong. Gbe oke tabi isalẹ paddle petele.",
+  "versusTextRockPaper": "Rock, iwe, scissors",
+  "versusTextOddsEvens": "Awọn aidọgba tabi evens",
+  "versusTextTicTacToe": "Tic-tac-ika ẹsẹ",
+  "versusTextPong": "Retiro Pong",
+  "versusTextMemory": "Iranti",
+  "versusTextThumbWar": "Ogun atanpako",
+  "versusTextStaring": "Star idije",
+  "versusTextHighFive": "Mubahila Reflex",
+  "versusTextRockPaperInfo": "Lori mẹta, mejeeji fihan apata, iwe tabi scissors. Ti o dara ju ti mẹta AamiEye .",
+  "versusTextOddsEvensInfo": "Yan odd tabi paapaa, lẹhinna ṣafihan 0 si 5 ika ika kọọkan ni akoko kanna. Fi wọn kun lati wa olubori.",
+  "versusTextThumbWarInfo": "Tii ọwọ ati gbiyanju lati pin atanpako ẹrọ orin miiran fun iṣẹju-aaya mẹta.",
+  "versusTextStaringInfo": "Wo ara wa ni oju. Ni igba akọkọ ti lati seju tabi rẹrin npadanu.",
+  "versusTextHighFiveInfo": "Gbe ọwọ rẹ jade. Gbiyanju lati tẹ ọwọ ẹrọ orin miiran ki wọn to fa kuro. Yipada awọn ipa lẹhin igbiyanju kọọkan.",
+  "versusTextTurn": "Yipada:",
+  "versusTextWins": "bori!",
+  "versusTextDraw": "Fa!",
+  "versusTextMemoryInfo": "Wa awọn orisii ibaamu. A baramu yoo fun ọ miiran Tan.",
+  "versusTextPongInfo": "Ẹrọ orin kọọkan n ṣakoso paddle ni opin foonu wọn. First to 3 ojuami AamiEye .",
+  "versusTextAgain": "Mu ṣiṣẹ lẹẹkansi",
+  "versusTextAtLeastTwo": "Fi o kere ju meji awọn ẹrọ orin lati mu Versus.",
+  "versusTextClose": "Sunmọ",
+  "versusTextLeft": "Osi",
+  "versusTextRight": "Ọtun",
+  "versusTextPoker": "5-Kaadi Fa poka",
+  "versusTextPokerIntro": "Kọọkan player gba marun awọn kaadi ati ki o le ropo soke si meta. Ti o dara ju ọwọ AamiEye . Ṣe foonu naa laarin awọn iyipada.",
+  "versusTextPokerPass": "Fi foonu ranṣẹ si ẹrọ orin ti a npè ni. Nikan wọn yẹ ki o fi ọwọ wọn han.",
+  "versusTextPokerReveal": "Ṣe afihan awọn kaadi mi",
+  "versusTextPokerSelection": "Yan soke si meta awọn kaadi lati ropo, tabi pa gbogbo marun.",
+  "versusTextPokerDraw": "Jẹrisi ọwọ",
+  "versusTextCardRank": "ipo",
+  "versusTextAssetError": "Ko le kojọpọ awọn aworan kaadi.",
+  "versusTextWanted": "Ti o fẹ",
+  "versusTextWantedInfo": "Wa awọn aami ibaramu 3 laarin awọn aworan gbigbe 35 ni aaye tirẹ. Akọkọ lati wa gbogbo 3 bori. Lẹhin awọn aaya 20, Dimegilio ti o ga julọ bori; dogba ikun ni o wa kan iyaworan.",
+  "versusTextWantedFind": "Wa",
+  "versusTextWantedItem": "Aworan gbigbe",
+  "versusTextArmWrestle": "Ijakadi apa",
+  "versusTextArmWrestleInfo": "Gbe awọn igbonwo rẹ sori tabili iduro, di ọwọ ki o gbiyanju lati sokale ọwọ ẹrọ orin miiran. Duro lẹsẹkẹsẹ ti o ba dun.",
+  "versusTextTapRace": "Fọwọ ba ṣẹṣẹ",
+  "versusTextTapRaceInfo": "Awọn oṣere mejeeji tẹ bọtini tiwọn ni iyara bi o ti ṣee fun iṣẹju-aaya 10. Awọn ga Dimegilio AamiEye .",
+  "versusTextTap": "Fọwọ ba!",
+  "versusTextTrafficLight": "Imọlẹ ijabọ",
+  "versusTextTrafficLightInfo": "Duro fun alawọ ewe, lẹhinna tẹ bọtini tirẹ ni kia kia. A tẹ ni kia kia nigba ti pupa ni a eke ibere ati ki o padanu. Awọn sare lenu AamiEye .",
+  "versusTextLightWait": "DURO",
+  "versusTextLightNow": "Lọ!",
+  "versusTextLightPress": "Fọwọ ba!",
+  "versusTextLightFalseStart": "Ibẹrẹ eke",
+  "versusTextLightNoReaction": "Ko si lenu",
+  "versusTextLightFinished": "Ti pari",
+  "versusTextPerfectTimer": "Aago iṣẹju-aaya pipe",
+  "versusTextPerfectTimerInfo": "Ẹrọ orin kọọkan n gbiyanju ni ikoko lati da aago duro ni deede 5.000 awọn aaya. Ṣe foonu naa laarin awọn iyipada. Awọn sunmọ bori.",
+  "versusTextClockPass": "Fi foonu ranṣẹ si",
+  "versusTextClockStart": "Bẹrẹ aago",
+  "versusTextClockStop": "DURO!",
+  "versusTextClockTarget": "Àfojúsùn: 5.000 s",
+  "versusTextClockRunning": "Akoko ti wa ni pamọ. Duro bi o ti ṣee ṣe si iṣẹju-aaya marun.",
+  "versusTextDanceDuel": "ogun ijó",
+  "versusTextDanceDuelInfo": "Mejeeji jo fun iṣẹju-aaya 20 si orin kan tabi orin ti ẹgbẹ yan. Gbogbo eniyan miiran yan olubori.",
+  "versusTextHigherLower": "Ti o ga tabi isalẹ",
+  "versusTextHigherLowerInfo": "Ya awọn iyipada pẹlu foonu. Kọọkan player asọtẹlẹ boya nigbamii ti kaadi yoo jẹ ti o ga tabi kekere, ni igba marun. Ace ga julọ; awọn asọtẹlẹ ti o pe julọ bori.",
+  "versusTextHigher": "Ti o ga julọ",
+  "versusTextLower": "Isalẹ",
+  "versusTextHigherPass": "Fi foonu ranṣẹ si",
+  "versusTextHigherReady": "Ṣe afihan kaadi mi",
+  "versusTextHigherProgress": "Asọtẹlẹ",
+  "versusTextHigherCorrect": "Atunse!",
+  "versusTextHigherWrong": "Ko oyimbo!",
+  "versusTextHigherContinue": "Next kaadi",
+  "versusTextCardMatch": "Awọn kaadi ibamu",
+  "versusTextCardMatchInfo": "Wo awọn kaadi meji fun 20 aaya. Nigbati awọn mejeeji ba fihan iye kanna, tẹ bọtini rẹ ṣaaju ẹrọ orin miiran. Tẹ ni kia kia akọkọ ti o tọ n gba aaye 1; kia kia nigbati awọn iye yato owo 1 ojuami. Dimegilio ti o ga julọ.",
+  "versusTextCardMatchTap": "BARAMU!",
+  "versusTextCardMatchRound": "Tọkọtaya",
+  "versusTextCardMatchCorrect": "Atunse! +1",
+  "versusTextCardMatchFalse": "Ti ko tọ! -1",
+  "versusTextPrecision": "Itọkasi",
+  "versusTextPrecisionInfo": "Awọn oṣere mejeeji da ami gbigbe tiwọn duro bi isunmọ aarin bi o ti ṣee ṣe. O ni awọn igbiyanju 3 kọọkan ati iṣẹju-aaya 15 ni apapọ. Igbiyanju kọọkan n gba awọn aaye 100; ti o ga lapapọ AamiEye .",
+  "versusTextPrecisionPoints": "ojuami",
+  "versusTextPrecisionTarget": "Duro ami gbigbe ni aarin",
+  "versusTextPrecisionStop": "Duro!",
+  "versusTextPrecisionLast": "Igbiyanju ikẹhin",
+  "versusTextPrecisionAttempt": "Igbiyanju",
+  "versusTextFashionShow": "Catwalk duel",
+  "versusTextFashionShowInfo": "Ya awọn ọna nrin oju-ọna oju-ofurufu atilẹba rẹ julọ. O kọọkan ni to 20 aaya. Awọn ẹgbẹ dibo fun awọn ti o dara ju catwalk.",
+  "versusTextSquatDuel": "Mubahila Squat",
+  "versusTextSquatDuelInfo": "Mejeeji ṣe bi ọpọlọpọ awọn squats iṣakoso bi o ti ṣee ni awọn aaya 20. Ka nikan daradara pari squats; awọn ti o ga nọmba AamiEye . Duro ti o ba ni irora.",
+  "versusTextPushUpDuel": "Titari-soke duel",
+  "versusTextPushUpDuelInfo": "Mejeeji ṣe bi ọpọlọpọ awọn titari-pipade iṣakoso bi o ti ṣee ni awọn aaya 20. Ka awọn atunwi ti o pari daradara nikan; awọn ti o ga nọmba AamiEye . Duro ti o ba ni irora.",
+  "versusTextJokeDuel": "Duel awada buburu",
+  "versusTextJokeDuelInfo": "Ya awọn akoko sisọ awọn awada aṣiwere laisi rẹrin. Ni igba akọkọ ti player lati rerin npadanu. Ti o ba ti bẹni rẹrin, awọn ẹgbẹ yan awọn funniest.",
+  "versusTextFlexibilityDuel": "Mubahila ni irọrun",
+  "versusTextFlexibilityDuelInfo": "Duro pẹlu awọn ẽkun taara ki o gbiyanju lati fi ọwọ kan awọn ika ẹsẹ rẹ. Ẹrọ orin ti o de ọdọ lai tẹ awọn ẽkun wọn ba bori. Maṣe fi agbara mu isan naa.",
+  "versusTextParanormalStoryDuel": "Paranormal itan",
+  "versusTextParanormalStoryDuelInfo": "Ẹrọ orin kọọkan pin woran wọn ajeji tabi itan aramada. Ẹgbẹ naa dibo fun itan iyalẹnu julọ.",
+  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuelInfo": "Mejeeji awọn ẹrọ orin ṣe kan kukuru twerk dance. Ẹgbẹ naa dibo fun iṣẹ atilẹba julọ julọ; didapọ mọ ni iyan.",
+  "versusTextObjectFlirtDuel": "Mubahila ifaya Nkan",
+  "versusTextObjectFlirtDuelInfo": "Oṣere kọọkan n ṣe ere kan, iyìn iṣẹda si nkan ti ko lẹmi, gẹgẹbi atupa tabi aga timutimu. Awọn ẹgbẹ dibo fun awọn funniest išẹ.",
+  "versusTextFloorRaceDuel": "Idije pakà",
+  "versusTextFloorRaceDuelInfo": "Lori ilẹ ti o han gbangba, ailewu, mejeeji dubulẹ pẹlu awọn ẹsẹ papọ ati awọn apa lẹgbẹẹ ara. Ije si laini ipari ti a gba ti o wa nitosi laisi iduro. Duro ti o ba jẹ korọrun.",
+  "versusTextTeamsRepresentative": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+  "versusTextTeamsSelectRepresentative": "Yan aṣoju lati ẹgbẹ kọọkan",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "deede",
+  "impostorTextUndercover": "Ibori",
+  "impostorTextImpostor": "Apanilaya",
+  "impostorTextSetUpGame": "Ṣeto ere",
+  "impostorTextPlayerCount": "{count} awọn ẹrọ orin",
+  "impostorTextRoleLimits": "Awọn aṣiwere: o kere ju idaji lọ. Impostors ati undercover ni idapo: ni julọ idaji awọn ẹrọ orin.",
+  "impostorTextAtLeastThree": "O kere ju awọn oṣere 3 nilo.",
+  "impostorTextImpostorCounter": "Awọn aṣiwere (ko si ọrọ)",
+  "impostorTextUndercoverCounter": "Ibori (ọrọ ti o jọra)",
+  "impostorTextUndercoverInfo": "Awọn undercover player ri kan yatọ si ọrọ ati ki o ko mọ wọn ipa.",
+  "impostorTextKeyWords": "Awọn ọrọ pataki",
+  "impostorTextKeyWordsInfo": "Koko-ọrọ ti o pọju fun gbogbo awọn alagbada deede meji (to mẹta). Awọn ọrọ ti pin: ẹrọ orin kọọkan gba kaadi kan nikan.",
+  "impostorTextSecretVoting": "Idibo asiri",
+  "impostorTextSecretVotingInfo": "Kọọkan player ibo ni ikọkọ.",
+  "impostorTextMultipleRounds": "Awọn iyipo idibo pupọ",
+  "impostorTextMultipleRoundsInfo": "Tun titi gbogbo awọn apanirun yoo rii tabi wọn dogba nọmba awọn oṣere miiran ti o ku.",
+  "impostorTextStartGame": "Bẹrẹ ere",
+  "impostorTextBeginDiscussion": "Bẹrẹ ijiroro",
+  "impostorTextNextPlayer": "Next player",
+  "impostorTextPassTo": "Kọja si",
+  "impostorTextSecretCard": "Rẹ ìkọkọ kaadi",
+  "impostorTextHideCard": "Tọju kaadi",
+  "impostorTextRevealCard": "Kaadi ifihan",
+  "impostorTextImpostorCard": "Iwọ ni apanirun. Darapọ mọ!",
+  "impostorTextRoundNumber": "Yika {round}",
+  "impostorTextTimeToGiveClues": "Akoko lati fun awọn amọran!",
+  "impostorTextFirstToSpeak": "Ni akọkọ lati sọrọ",
+  "impostorTextDescribeWords": "Ṣe apejuwe awọn ọrọ lai sọ wọn taara. Wa ẹni ti o n dibọn.",
+  "impostorTextStartSecretVoting": "Bẹrẹ idibo ikoko",
+  "impostorTextManualVotingInfo": "Pinnu bi o ṣe le dibo funrararẹ. Ìfilọlẹ naa kii yoo gba awọn ibo wọnyẹn.",
+  "impostorTextFinishRevealRoles": "Pari ati ṣafihan awọn ipa",
+  "impostorTextPassVoter": "Ṣe ẹrọ naa si oludibo. Ko si elomiran yẹ ki o wo yiyan.",
+  "impostorTextShowCandidates": "Ṣe afihan awọn oludije",
+  "impostorTextChooseElimination": "Yan ẹni lati parẹ. O ko le dibo fun ara rẹ.",
+  "impostorTextConfirmVote": "Jẹrisi Idibo",
+  "impostorTextVotingResults": "Awọn abajade idibo",
+  "impostorTextVotesCount": "{count} idibo",
+  "impostorTextVotingTie": "Tai: ko si ẹnikan ti a parẹ.",
+  "impostorTextEliminatedPlayer": "Imukuro ẹrọ orin",
+  "impostorTextRoleValue": "Ipa: {role}",
+  "impostorTextVoteAgain": "Idibo lẹẹkansi",
+  "impostorTextNextRound": "Nigbamii ti yika",
+  "impostorTextSeeFinalResult": "Wo abajade ikẹhin",
+  "impostorTextAllImpostorsFound": "Gbogbo àwọn afàwọ̀rajà ni wọ́n rí!",
+  "impostorTextImpostorsWin": "Awọn aṣiwere dogba tabi ju awọn oṣere to ku lọ.",
+  "impostorTextVotingComplete": "Idibo ti pari.",
+  "impostorTextGameOver": "Ere pari",
+  "impostorTextEveryonesRoles": "Gbogbo eniyan ká ipa",
+  "impostorTextNewGame": "Ere tuntun",
+  "impostorTextStartError": "Ko le bẹrẹ ere naa. Ṣayẹwo awọn eto.",
+  "gameImpostor": "Apanilaya",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Olùṣeré kọ̀ọ̀kan gba káàdì méjì. O lè gba káàdì míì tàbí dúró. Ẹni tó bá ní àpapọ̀ tó ga jù tí kò kọjá 21 ló ṣẹ́gun.",
+  "versusTextBlackjackHit": "Gba káàdì",
+  "versusTextBlackjackStand": "Dúró",
+  "versusTextDiceDuel": "Ìdíje dísì",
+  "versusTextDiceDuelInfo": "Olùṣeré kọ̀ọ̀kan yí dísì kan. Nọ́ńbà tó ga jù ló ṣẹ́gun; tí wọ́n bá dọ́gba, ìdọ́gba ni.",
+  "versusTextDiceRoll": "Yí dísì",
+  "equiposMode": "Àwọn ẹgbẹ́",
+  "impostorTextHideBeforePass": "Tọju kaadi ṣaaju ki o to kọja ẹrọ naa.",
+  "impostorTextTapCardPrivately": "Fọwọ ba kaadi lati fi han ni ikọkọ.",
+  "impostorTextTapToReveal": "Fọwọ ba lati ṣafihan",
+  "achievementTitle_generic_impostor_played": "Ẹlẹ́tàn: A ń fura sí i",
+  "achievementDescription_generic_impostor_played": "Ṣeré Ẹlẹ́tàn lẹ́ẹ̀kan.",
+  "achievementTitle_generic_versus_played": "Ìdíje: Ìdíje àkọ́kọ́",
+  "achievementDescription_generic_versus_played": "Ṣeré Ìdíje lẹ́ẹ̀kan.",
+  "achievementTitle_impostor_100": "Ẹlẹ́tàn: Ọ̀gá ẹ̀tàn",
+  "achievementDescription_impostor_100": "Ṣàwárí ọ̀rọ̀ 100 ọ̀tọ̀ọ̀tọ̀ ti àwọn olùṣeré lasán nínú Ẹlẹ́tàn.",
+  "achievementTitle_impostor_all": "Ẹlẹ́tàn: Akíkanjú",
+  "achievementDescription_impostor_all": "Ṣàwárí gbogbo ọ̀rọ̀ àwọn olùṣeré lasán nínú Ẹlẹ́tàn.",
+  "achievementTitle_halloween_jokers": "Jókà mẹ́rin òpin ayé",
+  "achievementDescription_halloween_jokers": "Ṣàwárí gbogbo jókà Halloween mẹ́rin nínú àkójọpọ̀ káàdì méjèèjì.",
+  "achievementTitle_christmas_list_switch": "Kérésìmesì: Láti àtòjọ kan sí òmíràn",
+  "achievementDescription_christmas_list_switch": "Ní Kérésìmesì, gbé olùṣeré kan láàárín àtòjọ àwọn ọmọ rere àti ọmọ alágídí ti Santa.",
+  "achievementTitle_easter_eggs": "Àjíǹde: Ọdẹ ẹyin",
+  "achievementDescription_easter_eggs": "Wá gbogbo ẹyin Àjíǹde méje tí a fi pamọ́.",
+  "achievementEasterEgg": "Ẹyin Àjíǹde tí a fi pamọ́"
+}

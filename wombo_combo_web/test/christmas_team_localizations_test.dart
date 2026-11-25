@@ -1,0 +1,32 @@
+import 'package:flutter/widgets.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:wombo_combo_web/l10n/app_localizations.dart';
+import 'package:wombo_combo_web/l10n/christmas_team_localizations.dart';
+import 'package:wombo_combo_web/l10n/appearance_translations.dart';
+
+void main() {
+  test('Christmas team labels cover every translated UI locale', () {
+    final keys = appearanceTranslations.keys.toSet();
+    expect(christmasTeamLocalizations.keys.toSet(), keys);
+    for (final locale in AppLocalizations.supportedLocales) {
+      final l10n = AppLocalizations(locale);
+      final good = l10n.teamName(blue: true, christmas: true);
+      final naughty = l10n.teamName(blue: false, christmas: true);
+      expect(good.trim(), isNotEmpty);
+      expect(naughty.trim(), isNotEmpty);
+      expect(good, isNot(naughty));
+      expect(l10n.teamName(blue: true, christmas: false), l10n.blueTeam);
+      expect(l10n.teamName(blue: false, christmas: false), l10n.redTeam);
+    }
+  });
+
+  test('Christmas names use regional inheritance', () {
+    final es = AppLocalizations(const Locale('es', 'MX'));
+    expect(es.teamName(blue: true, christmas: true), 'Niños buenos');
+    expect(es.teamName(blue: false, christmas: true), 'Niños malos');
+    final pt = AppLocalizations(const Locale('pt', 'BR'));
+    expect(pt.teamName(blue: true, christmas: true), 'Crianças boazinhas');
+    final en = AppLocalizations(const Locale('en', 'AU'));
+    expect(en.teamName(blue: false, christmas: true), 'Naughty children');
+  });
+}

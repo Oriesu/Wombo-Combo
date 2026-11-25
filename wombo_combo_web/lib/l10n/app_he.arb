@@ -1,0 +1,570 @@
+{
+  "@@locale": "he",
+  "enterName": "יש להזין שם",
+  "duplicateName": "השם הזה כבר קיים",
+  "nameTooLong": "השם לא יכול להיות ארוך מ-15 תווים",
+  "gameYoNunca": "אף פעם לא",
+  "gameMostLikely": "מי הכי סביר ש...?",
+  "gameTerribleDecisions": "החלטות נוראיות",
+  "gameHorseRace": "מרוץ סוסים",
+  "gameTruthDare": "אמת או חובה",
+  "game321Drink": "3, 2, 1... שתה!",
+  "gameDrinkRoulette": "רולטת שתייה",
+  "adultWarning": "האפליקציה כוללת נושאים למבוגרים ואזכורים של אלכוהול. מיועדת למבוגרים בלבד",
+  "addNamesHint": "הוספת שמות",
+  "add": "הוסף",
+  "addNamesUnlockModes": "הוסף שחקנים כדי לפתוח עוד מצבי משחק, אתגרים ושאלות",
+  "discards": "קלפים שהושלכו",
+  "empty": "ריק",
+  "placeYourBets": "הניחו את ההימורים!",
+  "deck": "חפיסה",
+  "deckCards": "{count, plural, =0{0 קלפים} =1{קלף אחד} =2{שני קלפים} other{{count} קלפים}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "שחק שוב",
+  "drawCard": "שלוף קלף",
+  "raceAboutToStart": "המרוץ עומד להתחיל!",
+  "betOnWinningHorse": "המרו על הסוס שלדעתכם ינצח",
+  "startRace": "התחל מרוץ",
+  "back": "חזרה",
+  "suitOros": "מטבעות",
+  "suitCopas": "גביעים",
+  "suitEspadas": "חרבות",
+  "suitBastos": "מטות",
+  "turnOf": "תורו של:",
+  "drinkForEachMissing": "שתה על כל תשובה חסרה",
+  "nextPlayer": "השחקן הבא",
+  "thoseWhoDidDrink": "מי שעשה את זה או שעשו לו את זה שותה! 🍻",
+  "yoNuncaUpper": "אף פעם לא",
+  "mostLikelyUpper": "מי הכי סביר ש...?",
+  "whatDoYouPreferUpper": "מה היית מעדיף?",
+  "choose": "בחר:",
+  "truthUpper": "אמת",
+  "dareUpper": "חובה",
+  "playersLabel": "שחקנים:",
+  "nextChallenge": "האתגר הבא",
+  "viewTeams": "הצג קבוצות",
+  "teams": "קבוצות",
+  "blueTeam": "הקבוצה הכחולה",
+  "redTeam": "הקבוצה האדומה",
+  "managePlayers": "ניהול שחקנים",
+  "managePlayersButton": "נהל שחקנים",
+  "playerNameHint": "שם השחקן",
+  "currentPlayers": "שחקנים נוכחיים ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "השינויים נשמרים אוטומטית",
+  "playersReady": "{count, plural, =1{שחקן אחד מוכן} =2{שני שחקנים מוכנים} other{{count} שחקנים מוכנים}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "כלל",
+  "cellChallengeTitle": "אתגר",
+  "cellGeekQuestionTitle": "שאלת גיקים",
+  "everyoneAnswers": "כולם עונים",
+  "selectedPlayerDrinks": "השחקן שנבחר שותה",
+  "truthTitle": "אמת",
+  "everyoneFinishesDrink": "כולם מסיימים את המשקה!",
+  "drinkTitle": "משקה!",
+  "cheers": "לחיים 🍻",
+  "drinkActionTitle": "שותים!",
+  "preferenceTitle": "מה היית מעדיף?",
+  "preferenceExplanation": "כולם עונים, המיעוט שותה",
+  "communistRoundContent": "סיבוב קומוניסטי ☭, אם שחקן אחד צריך לשתות, כולם שותים",
+  "communistRoundTitle": "סיבוב קומוניסטי!",
+  "everyoneDrinks": "כולם שותים!",
+  "cellLabel": "משבצת:",
+  "wait": "חכה...",
+  "tapDiceToRoll": "הקש על הקובייה\nכדי להטיל",
+  "tapAnywhereToContinue": "הקש בכל מקום כדי להמשיך",
+  "cellNumber": "משבצת {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "הפעל טיימר",
+  "secondsRemaining": "שניות נותרו",
+  "skipTimer": "דלג על הטיימר",
+  "timeUp": "הזמן נגמר!",
+  "continueButton": "המשך",
+  "congratulations": "מזל טוב!",
+  "playerWon": "{player} ניצח במשחק",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "תודה ששיחקת Wombo Combo!",
+  "noBetsYet": "עדיין אין הימורים",
+  "myBets": "ההימורים שלי:",
+  "rouletteRed": "אדום",
+  "rouletteBlack": "שחור",
+  "rouletteGreen": "ירוק",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "זוגי",
+  "rouletteOdd": "אי-זוגי",
+  "rouletteFirstDozen": "תריסר ראשון",
+  "rouletteSecondDozen": "תריסר שני",
+  "rouletteThirdDozen": "תריסר שלישי",
+  "rouletteColumnOne": "עמודה 1",
+  "rouletteColumnTwo": "עמודה 2",
+  "rouletteColumnThree": "עמודה 3",
+  "roulettePayoutTwoToOne": "2 ל-1",
+  "rouletteRedUpper": "אדום",
+  "rouletteBlackUpper": "שחור",
+  "rouletteEvenUpper": "זוגי",
+  "rouletteOddUpper": "אי-זוגי",
+  "sipCount": "{count, plural, =1{לגימה אחת} =2{שתי לגימות} other{{count} לגימות}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{כוס אחת} =2{שתי כוסות} other{{count} כוסות}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{זוכה בלגימה אחת לחלוקה} =2{זוכה בשתי לגימות לחלוקה} other{זוכה ב-{count} לגימות לחלוקה}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{שותה לגימה אחת} =2{שותה שתי לגימות} other{שותה {count} לגימות}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{זוכה בכוס אחת לחלוקה} =2{זוכה בשתי כוסות לחלוקה} other{זוכה ב-{count} כוסות לחלוקה}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{שותה כוס אחת} =2{שותה שתי כוסות} other{שותה {count} כוסות}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ללא שינויים",
+  "betCount": "{count, plural, =1{הימור אחד} =2{שני הימורים} other{{count} הימורים}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "השחקן הראשון",
+  "previous": "הקודם",
+  "lastPlayer": "השחקן האחרון",
+  "next": "הבא",
+  "spinRoulette": "סובב את הרולטה",
+  "rouletteResult": "תוצאת הרולטה",
+  "rouletteColorResult": "צבע: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "הקש כדי לדלג",
+  "homeWidgetFirstLaunch": "פתחו את האפליקציה פעם אחת כדי להפעיל את הווידג׳ט",
+  "bugReportTitle": "דיווח על שגיאה",
+  "bugReportTypeLabel": "סוג השגיאה",
+  "bugReportCategoryTranslation": "תרגום",
+  "bugReportCategoryFunctionality": "תפקוד",
+  "bugReportCategoryOther": "אחר",
+  "bugReportAdditionalInfoLabel": "מידע נוסף",
+  "bugReportAdditionalInfoHint": "מה קרה? מה ציפית שיקרה?",
+  "bugReportDiagnosticsNote": "נתונים טכניים מהמסך הנוכחי מצורפים אוטומטית. שמות השחקנים אינם מצורפים.",
+  "bugReportSend": "שליחת דוח",
+  "bugReportSending": "שולח…",
+  "bugReportSent": "הדוח נשלח בהצלחה",
+  "bugReportSendFailedCopied": "לא ניתן לשלוח. הדוח הועתק ללוח.",
+  "bugReportSendFailed": "לא ניתן לשלוח את הדוח",
+  "supportOnlineProjects": "אפשר לעזור לי להשאיר את הפרויקטים שלי באינטרנט!",
+  "supportOtherProjects": "פרויקטים נוספים",
+  "enableDarkMode": "הפעלת מצב כהה",
+  "disableDarkMode": "כיבוי מצב כהה",
+  "fortuneWheel": "גלגל המזל",
+  "achievementsTitle": "הישגים",
+  "achievementsRefreshProgress": "רענן את ההתקדמות",
+  "achievementsLoadError": "לא ניתן היה לטעון את ההתקדמות.",
+  "achievementsCount": "{completed} מתוך {total} לא נעול",
+  "achievementsUnlocked": "לא נעול",
+  "achievementsLocked": "נעול",
+  "achievementsPlayUnavailable": "Google Play Games אינו זמין. אתה יכול לראות את ההישגים שלך כאן.",
+  "supportOpenLinkFailed": "לא ניתן היה לפתוח את הקישור.",
+  "supportProjectTooltip": "תמכו בפרויקט",
+  "privacyOptionsTooltip": "אפשרויות פרטיות",
+  "volumeTooltip": "נפח",
+  "gameBoardNotConfigured": "שגיאה: הלוח לא מוגדר",
+  "webLoadGamesFailed": "לא ניתן לטעון משחקים. בדוק את החיבור שלך.",
+  "appStartupFailed": "לא ניתן היה להפעיל את Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ספר חוקים",
+  "achievementDescription_wombo_combo_rulebook": "גלה כל כלל.",
+  "achievementTitle_team_challenge_champion": "אלוף אתגר קבוצתי",
+  "achievementDescription_team_challenge_champion": "גלה כל אתגר צוות.",
+  "achievementTitle_terrible_decisions_expert": "מומחה להחלטות איומות",
+  "achievementDescription_terrible_decisions_expert": "גלה כל החלטה איומה.",
+  "achievementTitle_truth_seeker": "אמת או חובה: מחפש אמת",
+  "achievementDescription_truth_seeker": "גלה כל אמת.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo חנון",
+  "achievementDescription_wombo_combo_geek": "גלה כל שאלה של חנון.",
+  "achievementTitle_most_likely_legend": "ככל הנראה אגדה",
+  "achievementDescription_most_likely_legend": "גלה כל הנחיה סבירה ביותר.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: מלמטה למעלה",
+  "achievementDescription_wombo_combo_bottoms_up": "גלה כל הנחיה לשתייה.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo אלוף",
+  "achievementDescription_wombo_combo_champion": "סיים משחק Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "רולטה: הצב את ההימורים שלך",
+  "achievementDescription_roulette_place_your_bets": "לשחק רולטה פעם אחת.",
+  "achievementTitle_roulette_master_of_gambling": "רולטה: אמן ההימורים",
+  "achievementDescription_roulette_master_of_gambling": "זכה בהימור ברולטה על אפס.",
+  "achievementTitle_daredevil_100": "אמת או חובה: דרדוויל",
+  "achievementDescription_daredevil_100": "גלה 100 העזות.",
+  "achievementTitle_daredevil_all": "אמת או חובה: דרדוויל השני",
+  "achievementDescription_daredevil_all": "גלה כל העז.",
+  "achievementTitle_countdown_100": "3 2 1 משקה: טירון",
+  "achievementDescription_countdown_100": "גלה 100 הנחיות לספירה לאחור.",
+  "achievementTitle_countdown_300": "3 2 1 משקה: מומחה",
+  "achievementDescription_countdown_300": "גלה 300 הנחיות לספירה לאחור.",
+  "achievementTitle_countdown_all": "3 2 1 משקה: אגדה",
+  "achievementDescription_countdown_all": "גלה כל הנחיה לספירה לאחור.",
+  "achievementTitle_never_100": "אף פעם לא: טירון",
+  "achievementDescription_never_100": "גלה את 100 ההנחיות של Never Have I Ever.",
+  "achievementTitle_never_300": "אף פעם לא: רגיל",
+  "achievementDescription_never_300": "גלה את 300 ההנחיות של Never Have I Ever.",
+  "achievementTitle_never_500": "אף פעם לא: מומחה",
+  "achievementDescription_never_500": "גלה את 500 ההנחיות של Never Have I Ever.",
+  "achievementTitle_never_all": "Never Have I Ever: אגדה",
+  "achievementDescription_never_all": "גלה כל הנחיה של Never Have I Ever.",
+  "achievementTitle_horse_race_played": "מרוץ סוסים: קו הזינוק",
+  "achievementDescription_horse_race_played": "התחל מרוץ סוסים.",
+  "achievementTitle_horse_race_four_suits": "מרוץ סוסים: ארבע חליפות",
+  "achievementDescription_horse_race_four_suits": "זכה בכל אחת מארבע החליפות.",
+  "achievementTitle_generic_never_played": "Never Have I Ever: סיבוב ראשון",
+  "achievementDescription_generic_never_played": "שחקו Never Have I Ever.",
+  "achievementTitle_generic_most_likely_played": "הכי סביר: בחירה ראשונה",
+  "achievementDescription_generic_most_likely_played": "שחק ככל הנראה.",
+  "achievementTitle_generic_terrible_played": "החלטות איומות: בחירה קשה",
+  "achievementDescription_generic_terrible_played": "שחק החלטות איומות.",
+  "achievementTitle_generic_truth_dare_played": "אמת או חובה: המהלך שלך",
+  "achievementDescription_generic_truth_dare_played": "שחק Truth or Dare.",
+  "achievementTitle_generic_321_played": "3 2 1 משקה: הספירה לאחור החלה",
+  "achievementDescription_generic_321_played": "שחק 3 2 1.",
+  "achievementTitle_generic_teams_played": "אתגרי הקבוצה: שחקן צוות",
+  "achievementDescription_generic_teams_played": "שחק באתגרי צוות.",
+  "achievementTitle_generic_all_played": "סייר מצב מסיבה",
+  "achievementDescription_generic_all_played": "שחקו בכל שמונת מצבי המסיבה.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "נגד",
+  "versusTextStart": "התחל",
+  "versusTextBetPrompt": "מי לדעתכם ינצח? שים את ההימורים שלך!",
+  "versusTextTicTacToeInfo": "מתחלפים. עשה שורה של שלושה כדי לנצח.",
+  "versusTextCell": "ריבוע",
+  "versusTextEmptyCell": "ריק",
+  "versusTextCard": "כרטיס",
+  "versusTextFaceDown": "עם הפנים כלפי מטה",
+  "versusTextMatched": "תואם",
+  "versusTextHeart": "לב",
+  "versusTextCoin": "מטבע",
+  "versusTextDiamond": "יהלום",
+  "versusTextClover": "תלתן",
+  "versusTextCrown": "כתר",
+  "versusTextSpade": "כף",
+  "versusTextUp": "למעלה",
+  "versusTextDown": "למטה",
+  "versusTextPongField": "פורטרט פונג. החלק את ההנעה העליונה או התחתונה אופקית.",
+  "versusTextRockPaper": "סלע, נייר, מספריים",
+  "versusTextOddsEvens": "סיכויים או זוגיות",
+  "versusTextTicTacToe": "טיק-טק-בוהן",
+  "versusTextPong": "רטרו פונג",
+  "versusTextMemory": "זיכרון",
+  "versusTextThumbWar": "מלחמת אגודל",
+  "versusTextStaring": "תחרות בהייה",
+  "versusTextHighFive": "דו קרב רפלקס",
+  "versusTextRockPaperInfo": "בשלושה, שניהם מראים אבן, נייר או מספריים. הטוב מבין שלושה ניצחונות.",
+  "versusTextOddsEvensInfo": "בחר אי זוגי או זוגי, ואז כל אחד מציג 0 עד 5 אצבעות בו-זמנית. הוסף אותם כדי למצוא את המנצח.",
+  "versusTextThumbWarInfo": "נעל ידיים ונסה להצמיד את האגודל של השחקן השני למשך שלוש שניות.",
+  "versusTextStaringInfo": "הסתכלו אחד לשני בעיניים. הראשון למצמץ או לצחוק מפסיד.",
+  "versusTextHighFiveInfo": "הושט את ידיך. נסה להקיש על היד של השחקן השני לפני שהם מושכים אותה. החלף תפקידים לאחר כל ניסיון.",
+  "versusTextTurn": "סיבוב:",
+  "versusTextWins": "מנצח!",
+  "versusTextDraw": "לִמְשׁוֹך!",
+  "versusTextMemoryInfo": "מצא זוגות תואמים. שידוך נותן לך תור נוסף.",
+  "versusTextPongInfo": "כל שחקן שולט במשוט בקצה הטלפון שלו. ראשון ל-3 נקודות מנצח.",
+  "versusTextAgain": "שחק שוב",
+  "versusTextAtLeastTwo": "הוסף לפחות שני שחקנים כדי לשחק נגד.",
+  "versusTextClose": "סגור",
+  "versusTextLeft": "שמאל",
+  "versusTextRight": "נכון",
+  "versusTextPoker": "פוקר משיכת 5 קלפים",
+  "versusTextPokerIntro": "כל שחקן מקבל חמישה קלפים ויכול להחליף עד שלושה. היד הטובה ביותר מנצחת. העבר את הטלפון בין פניות.",
+  "versusTextPokerPass": "העבירו את הטלפון לנגן בעל השם. רק הם צריכים לחשוף את ידם.",
+  "versusTextPokerReveal": "חשוף את הקלפים שלי",
+  "versusTextPokerSelection": "בחר עד שלושה קלפים להחלפה, או שמור את כל החמישה.",
+  "versusTextPokerDraw": "אשר את היד",
+  "versusTextCardRank": "דרגה",
+  "versusTextAssetError": "לא ניתן לטעון את תמונות הכרטיס.",
+  "versusTextWanted": "מבוקש",
+  "versusTextWantedInfo": "מצא את 3 הסמלים התואמים בין 35 תמונות נעות בשדה שלך. ראשון למצוא את כל 3 הזכיות. לאחר 20 שניות, הציון הגבוה מנצח; ציונים שווים הם תיקו.",
+  "versusTextWantedFind": "מצא",
+  "versusTextWantedItem": "תמונה נעה",
+  "versusTextArmWrestle": "מאבק בזרועות",
+  "versusTextArmWrestleInfo": "הניחו את המרפקים על שולחן יציב, חבקו ידיים ונסו להוריד את היד של השחקן השני. עצור מיד אם זה כואב.",
+  "versusTextTapRace": "הקש על ספרינט",
+  "versusTextTapRaceInfo": "שני השחקנים מקישים על הכפתור שלהם מהר ככל האפשר למשך 10 שניות. הציון הגבוה ביותר זוכה.",
+  "versusTextTap": "בֶּרֶז!",
+  "versusTextTrafficLight": "רמזור",
+  "versusTextTrafficLightInfo": "המתן לירוק ואז הקש על הכפתור שלך. הקשה בזמן אדום היא התחלה כוזבת ומפסידה. התגובה המהירה ביותר מנצחת.",
+  "versusTextLightWait": "המתן",
+  "versusTextLightNow": "לך!",
+  "versusTextLightPress": "בֶּרֶז!",
+  "versusTextLightFalseStart": "התחלה כוזבת",
+  "versusTextLightNoReaction": "אין תגובה",
+  "versusTextLightFinished": "הסתיים",
+  "versusTextPerfectTimer": "שעון עצר מושלם",
+  "versusTextPerfectTimerInfo": "כל שחקן מנסה בחשאי לעצור טיימר ב-5,000 שניות בדיוק. העבר את הטלפון בין פניות. הקרוב ביותר מנצח.",
+  "versusTextClockPass": "תעביר את הטלפון ל",
+  "versusTextClockStart": "הפעל טיימר",
+  "versusTextClockStop": "לְהַפְסִיק!",
+  "versusTextClockTarget": "יעד: 5,000 שניות",
+  "versusTextClockRunning": "הזמן נסתר. עצור קרוב ככל האפשר לחמש שניות.",
+  "versusTextDanceDuel": "קרב ריקוד",
+  "versusTextDanceDuelInfo": "שניהם רוקדים במשך 20 שניות לשיר או לקצב שנבחר על ידי הקבוצה. כל השאר בוחרים את המנצח.",
+  "versusTextHigherLower": "גבוה יותר או נמוך יותר",
+  "versusTextHigherLowerInfo": "מתחלפים עם הטלפון. כל שחקן חוזה אם הקלף הבא יהיה גבוה יותר או נמוך יותר, חמש פעמים. אס הוא הגבוה ביותר; התחזיות הנכונות ביותר מנצחות.",
+  "versusTextHigher": "גבוה יותר",
+  "versusTextLower": "תחתון",
+  "versusTextHigherPass": "תעביר את הטלפון ל",
+  "versusTextHigherReady": "תראה את הכרטיס שלי",
+  "versusTextHigherProgress": "חיזוי",
+  "versusTextHigherCorrect": "נכון!",
+  "versusTextHigherWrong": "לֹא בְּדִיוּק!",
+  "versusTextHigherContinue": "הכרטיס הבא",
+  "versusTextCardMatch": "קלפים תואמים",
+  "versusTextCardMatchInfo": "צפו בשני הקלפים למשך 20 שניות. כאשר שניהם מציגים את אותו ערך, הקש על הכפתור שלך לפני הנגן השני. הקשה ראשונה נכונה מזכה בנקודה אחת; הקשה כאשר הערכים שונים עולה נקודה אחת. הציון הגבוה ביותר מנצח.",
+  "versusTextCardMatchTap": "לְהַתְאִים!",
+  "versusTextCardMatchRound": "זוג",
+  "versusTextCardMatchCorrect": "נכון! +1",
+  "versusTextCardMatchFalse": "לא נכון! -1",
+  "versusTextPrecision": "דיוק",
+  "versusTextPrecisionInfo": "שני השחקנים עוצרים את הסמן הנע שלהם קרוב ככל האפשר למרכז. יש לך 3 ניסיונות כל אחד ו-15 שניות בסך הכל. כל ניסיון מזכה עד 100 נקודות; הסכום הגבוה ביותר מנצח.",
+  "versusTextPrecisionPoints": "נקודות",
+  "versusTextPrecisionTarget": "עצור את הסמן הנע במרכז",
+  "versusTextPrecisionStop": "עצור!",
+  "versusTextPrecisionLast": "ניסיון אחרון",
+  "versusTextPrecisionAttempt": "ניסיון",
+  "versusTextFashionShow": "דו-קרב על המסלול",
+  "versusTextFashionShowInfo": "צעד בתורות על המסלול המקורי ביותר שלך. לכל אחד יש עד 20 שניות. הקבוצה מצביעה למסלול הטוב ביותר.",
+  "versusTextSquatDuel": "דו קרב סקוואט",
+  "versusTextSquatDuelInfo": "שניהם עושים כמה שיותר סקוואט מבוקרים ב-20 שניות. ספור רק סקוואט שהושלמו כראוי; המספר הגבוה יותר מנצח. עצור אם אתה מרגיש כאב.",
+  "versusTextPushUpDuel": "דו-קרב שכיבות סמיכה",
+  "versusTextPushUpDuelInfo": "שניהם עושים כמה שיותר שכיבות סמיכה מבוקרות תוך 20 שניות. ספור רק חזרות שהושלמו כהלכה; המספר הגבוה יותר מנצח. עצור אם אתה מרגיש כאב.",
+  "versusTextJokeDuel": "דו קרב בדיחה גרועה",
+  "versusTextJokeDuelInfo": "תחליפו לספר בדיחות מטופשות בלי לצחוק. השחקן הראשון שצוחק מפסיד. אם אף אחד לא צוחק, הקבוצה בוחרת את המצחיק ביותר.",
+  "versusTextFlexibilityDuel": "דו קרב גמישות",
+  "versusTextFlexibilityDuelInfo": "עמוד בברכיים ישרות ונסו לגעת בהונות. השחקן שמגיע רחוק יותר מבלי לכופף את הברכיים מנצח. אל תכריח את המתיחה.",
+  "versusTextParanormalStoryDuel": "סיפורים על נורמליים",
+  "versusTextParanormalStoryDuelInfo": "כל שחקן חולק את הסיפור העל-נורמלי או המסתורי המוזר ביותר שלו. בקבוצה מצביעים לסיפור המרשים ביותר.",
+  "versusTextTwerkDuel": "דו-קרב טוורק",
+  "versusTextTwerkDuelInfo": "שני השחקנים מבצעים ריקוד טוורק קצר. הקבוצה מצביעה לביצוע המקורי ביותר; ההצטרפות היא אופציונלית.",
+  "versusTextObjectFlirtDuel": "דו-קרב קסם חפץ",
+  "versusTextObjectFlirtDuelInfo": "כל שחקן נותן מחמאה שובבה ויצירתית לחפץ דומם, כמו מנורה או כרית. הקבוצה מצביעה להופעה המצחיקה ביותר.",
+  "versusTextFloorRaceDuel": "מרוץ רצפה",
+  "versusTextFloorRaceDuelInfo": "על רצפה ברורה ובטוחה, שניהם שוכבים עם רגליים צמודות וידיים לצד הגוף. מירוץ לקו הסיום המוסכם סמוך מבלי לעמוד. עצור אם לא נוח.",
+  "versusTextTeamsRepresentative": "כל קבוצה בוחרת נציג להתחרות ב****",
+  "versusTextTeamsSelectRepresentative": "בחרו נציג מכל צוות",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "רגיל",
+  "impostorTextUndercover": "סמוי",
+  "impostorTextImpostor": "מתחזה",
+  "impostorTextSetUpGame": "הגדר משחק",
+  "impostorTextPlayerCount": "{count} שחקנים",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "מתחזים: פחות ממחצית. מתחזים ומסתערבים משולבים: לכל היותר חצי מהשחקנים.",
+  "impostorTextAtLeastThree": "נדרשים לפחות 3 שחקנים.",
+  "impostorTextImpostorCounter": "מתחזים (ללא מילה)",
+  "impostorTextUndercoverCounter": "סמוי (מילה דומה)",
+  "impostorTextUndercoverInfo": "השחקן הסמוי רואה מילה אחרת ואינו יודע את תפקידו.",
+  "impostorTextKeyWords": "מילות מפתח",
+  "impostorTextKeyWordsInfo": "מקסימום מילת מפתח אחת לכל שני אזרחים רגילים (עד שלושה). המילים מחולקות: כל שחקן מקבל קלף אחד בלבד.",
+  "impostorTextSecretVoting": "הצבעה חשאית",
+  "impostorTextSecretVotingInfo": "כל שחקן מצביע באופן פרטי.",
+  "impostorTextMultipleRounds": "סבבי הצבעה מרובים",
+  "impostorTextMultipleRoundsInfo": "חזור על זה עד שנמצאו כל המתחזים או שהם יהיו שווים למספר השחקנים הנותרים.",
+  "impostorTextStartGame": "התחל משחק",
+  "impostorTextBeginDiscussion": "התחל דיון",
+  "impostorTextNextPlayer": "השחקן הבא",
+  "impostorTextPassTo": "עברו ל",
+  "impostorTextSecretCard": "הכרטיס הסודי שלך",
+  "impostorTextHideCard": "הסתר כרטיס",
+  "impostorTextRevealCard": "חשוף כרטיס",
+  "impostorTextImpostorCard": "אתה המתחזה. אל תחשוף את עצמך!",
+  "impostorTextRoundNumber": "סיבוב {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "הגיע הזמן לתת רמזים!",
+  "impostorTextFirstToSpeak": "ראשון לדבר",
+  "impostorTextDescribeWords": "תאר את המילים מבלי לומר אותן ישירות. גלה מי מעמיד פנים.",
+  "impostorTextStartSecretVoting": "התחל בהצבעה חשאית",
+  "impostorTextManualVotingInfo": "תחליטו איך להצביע בעצמכם. האפליקציה לא תאסוף את הקולות האלה.",
+  "impostorTextFinishRevealRoles": "לסיים ולחשוף תפקידים",
+  "impostorTextPassVoter": "להעביר את המכשיר לבוחר. אף אחד אחר לא צריך לראות את הבחירה.",
+  "impostorTextShowCandidates": "הצג מועמדים",
+  "impostorTextChooseElimination": "בחר את מי לחסל. אתה לא יכול להצביע לעצמך.",
+  "impostorTextConfirmVote": "אשר הצבעה",
+  "impostorTextVotingResults": "תוצאות ההצבעה",
+  "impostorTextVotesCount": "{count} הצבעות",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "עניבה: אף אחד לא מחוסל.",
+  "impostorTextEliminatedPlayer": "שחקן מודח",
+  "impostorTextRoleValue": "תפקיד: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "תצביע שוב",
+  "impostorTextNextRound": "הסיבוב הבא",
+  "impostorTextSeeFinalResult": "ראה תוצאה סופית",
+  "impostorTextAllImpostorsFound": "כל המתחזים נמצאו!",
+  "impostorTextImpostorsWin": "מתחזים שווים או עולים על מספר השחקנים הנותרים.",
+  "impostorTextVotingComplete": "ההצבעה הסתיימה.",
+  "impostorTextGameOver": "המשחק נגמר",
+  "impostorTextEveryonesRoles": "התפקידים של כולם",
+  "impostorTextNewGame": "משחק חדש",
+  "impostorTextStartError": "לא ניתן היה להתחיל את המשחק. בדוק את ההגדרות.",
+  "gameImpostor": "מִתחַזֶה",
+  "horseRaceProgressA11y": "{suit}: שלב {position} מתוך {total}",
+  "versusTextBlackjack": "בלאק ג'ק",
+  "versusTextBlackjackInfo": "כל שחקן מקבל שני קלפים. אפשר לקחת קלפים נוספים או לעצור. הסכום הגבוה ביותר שאינו עולה על 21 מנצח.",
+  "versusTextBlackjackHit": "קח קלף",
+  "versusTextBlackjackStand": "עצור",
+  "versusTextDiceDuel": "דו־קרב קוביות",
+  "versusTextDiceDuelInfo": "כל שחקן מטיל קובייה אחת. המספר הגבוה מנצח; אם המספרים שווים, זה תיקו.",
+  "versusTextDiceRoll": "הטל קובייה",
+  "equiposMode": "קבוצות",
+  "impostorTextHideBeforePass": "הסתר את הכרטיס לפני העברת המכשיר.",
+  "impostorTextTapCardPrivately": "הקש על הכרטיס כדי לחשוף אותו באופן פרטי.",
+  "impostorTextTapToReveal": "הקש כדי לחשוף",
+  "achievementTitle_generic_impostor_played": "מתחזה: תחת חשד",
+  "achievementDescription_generic_impostor_played": "שחקו פעם אחת במתחזה.",
+  "achievementTitle_generic_versus_played": "דו־קרב: העימות הראשון",
+  "achievementDescription_generic_versus_played": "שחקו פעם אחת בדו־קרב.",
+  "achievementTitle_impostor_100": "מתחזה: אמן ההטעיה",
+  "achievementDescription_impostor_100": "גלו 100 מילים שונות של האזרחים במתחזה.",
+  "achievementTitle_impostor_all": "מתחזה: אגדה",
+  "achievementDescription_impostor_all": "גלו את כל מילות האזרחים במתחזה.",
+  "achievementTitle_halloween_jokers": "ארבעת הג'וקרים של האפוקליפסה",
+  "achievementDescription_halloween_jokers": "גלו את ארבעת הג'וקרים של ליל כל הקדושים משתי החפיסות.",
+  "achievementTitle_christmas_list_switch": "חג המולד: מרשימה לרשימה",
+  "achievementDescription_christmas_list_switch": "העבירו שחקן בין רשימות הילדים הטובים והשובבים של סנטה במהלך חג המולד.",
+  "achievementTitle_easter_eggs": "פסחא: צייד הביצים",
+  "achievementDescription_easter_eggs": "מצאו את כל שבע הביצים המוסתרות בפסחא.",
+  "achievementEasterEgg": "ביצת פסחא מוסתרת"
+}

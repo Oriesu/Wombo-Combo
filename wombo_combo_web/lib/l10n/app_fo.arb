@@ -1,0 +1,570 @@
+{
+  "@@locale": "fo",
+  "enterName": "Skriva eitt navn",
+  "duplicateName": "Hetta navnið er longu til",
+  "nameTooLong": "Navnið kann ikki vera longri enn 15 tekn",
+  "gameYoNunca": "Eg havi ongantíð...",
+  "gameMostLikely": "Hvør er mest sannlíkur til...?",
+  "gameTerribleDecisions": "Ræðulig Val",
+  "gameHorseRace": "Rossakapp",
+  "gameTruthDare": "Sannleiki ella Avbjóðing",
+  "game321Drink": "3, 2, 1... Drekk!",
+  "gameDrinkRoulette": "Drykkjuruletta",
+  "adultWarning": "Henda appin hevur evni fyri vaksin og sipar til alkohol. Hon er bara ætlað vaksnum",
+  "addNamesHint": "Legg nøvn afturat",
+  "add": "Legg afturat",
+  "addNamesUnlockModes": "Legg spælarar afturat fyri at lata fleiri spælihættir, avbjóðingar og spurningar upp",
+  "discards": "Frákast",
+  "empty": "Tómt",
+  "placeYourBets": "Setið veðmálini!",
+  "deck": "Kortbunki",
+  "deckCards": "{count, plural, =0{0 kort} =1{1 kort} other{{count} kort}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Spæl Aftur",
+  "drawCard": "Tak Eitt Kort",
+  "raceAboutToStart": "Kappið er um at byrja!",
+  "betOnWinningHorse": "Set veð á rossið, sum tú heldur fer at vinna",
+  "startRace": "Byrja kappið",
+  "back": "Aftur",
+  "suitOros": "Myntir",
+  "suitCopas": "Bikar",
+  "suitEspadas": "Svørð",
+  "suitBastos": "Stavir",
+  "turnOf": "Túrurin hjá:",
+  "drinkForEachMissing": "Drekk fyri hvørt, tú ikki fært sagt",
+  "nextPlayer": "Næsti Spælari",
+  "thoseWhoDidDrink": "Tey, sum hava gjørt tað, ella sum hava upplivað, at tað varð gjørt við tey, drekka! 🍻",
+  "yoNuncaUpper": "EG HAVI ONGANTÍÐ...",
+  "mostLikelyUpper": "HVØR ER MEST SANNLÍKUR TIL...?",
+  "whatDoYouPreferUpper": "HVAT VILDI TÚ HELDUR?",
+  "choose": "Vel:",
+  "truthUpper": "SANNLEIKI",
+  "dareUpper": "AVBJÓÐING",
+  "playersLabel": "Spælarar:",
+  "nextChallenge": "Næsta Avbjóðing",
+  "viewTeams": "Vís Lið",
+  "teams": "Lið",
+  "blueTeam": "Bláa Liðið",
+  "redTeam": "Reyða Liðið",
+  "managePlayers": "Umsit Spælarar",
+  "managePlayersButton": "Umsit Spælarar",
+  "playerNameHint": "Navn á spælara",
+  "currentPlayers": "Núverandi Spælarar ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Broytingar verða goymdar sjálvvirkandi",
+  "playersReady": "{count, plural, =1{1 spælari klárur} other{{count} spælarar klárir}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Regla",
+  "cellChallengeTitle": "Avbjóðing",
+  "cellGeekQuestionTitle": "Nørdaspurningur",
+  "everyoneAnswers": "Øll svara",
+  "selectedPlayerDrinks": "Valdi spælarin drekkur",
+  "truthTitle": "Sannleiki",
+  "everyoneFinishesDrink": "Øll tøma glasið!",
+  "drinkTitle": "Drekk!",
+  "cheers": "Skál 🍻",
+  "drinkActionTitle": "Drekk!",
+  "preferenceTitle": "Hvat vildi tú heldur?",
+  "preferenceExplanation": "Øll svara, minnihlutin drekkur",
+  "communistRoundContent": "KOMMUNISTISKT UMFAR ☭, skal ein spælari drekka, drekka øll",
+  "communistRoundTitle": "KOMMUNISTISKT UMFAR!",
+  "everyoneDrinks": "Øll drekka!",
+  "cellLabel": "Teigur:",
+  "wait": "Bíða...",
+  "tapDiceToRoll": "Trýst á terningin\nfyri at kasta",
+  "tapAnywhereToContinue": "Trýst hvar sum helst fyri at halda fram",
+  "cellNumber": "Teigur {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Byrja Tíðtakaran",
+  "secondsRemaining": "sekund eftir",
+  "skipTimer": "Lop Tíðtakaran Um",
+  "timeUp": "Tíðin er farin!",
+  "continueButton": "Halt Fram",
+  "congratulations": "Tillukku!",
+  "playerWon": "{player} hevur vunnið spælið",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Takk fyri at tit spældu Wombo Combo!",
+  "noBetsYet": "Eingi veðmál enn",
+  "myBets": "Míni Veðmál:",
+  "rouletteRed": "Reytt",
+  "rouletteBlack": "Svart",
+  "rouletteGreen": "Grønt",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Líka",
+  "rouletteOdd": "Ólíka",
+  "rouletteFirstDozen": "1. tólv",
+  "rouletteSecondDozen": "2. tólv",
+  "rouletteThirdDozen": "3. tólv",
+  "rouletteColumnOne": "Teigur 1",
+  "rouletteColumnTwo": "Teigur 2",
+  "rouletteColumnThree": "Teigur 3",
+  "roulettePayoutTwoToOne": "2 fyri 1",
+  "rouletteRedUpper": "REYTT",
+  "rouletteBlackUpper": "SVART",
+  "rouletteEvenUpper": "LÍKA",
+  "rouletteOddUpper": "ÓLÍKA",
+  "sipCount": "{count, plural, =1{1 sopur} other{{count} sopar}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} gløs}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{VINNUR 1 SOP AT BÝTA ÚT} other{VINNUR {count} SOPAR AT BÝTA ÚT}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{DREKK 1 SOP} other{DREKK {count} SOPAR}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{VINNUR 1 GLAS AT BÝTA ÚT} other{VINNUR {count} GLØS AT BÝTA ÚT}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{DREKK 1 GLAS} other{DREKK {count} GLØS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ONGAR BROYTINGAR",
+  "betCount": "{count, plural, =1{1 veðmál} other{{count} veðmál}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Fyrsti Spælari",
+  "previous": "Fyrri",
+  "lastPlayer": "Síðsti Spælari",
+  "next": "Næsti",
+  "spinRoulette": "Snara Rulettuna",
+  "rouletteResult": "Úrslit úr Rulettu",
+  "rouletteColorResult": "Litur: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Trýst fyri at leypa um",
+  "homeWidgetFirstLaunch": "Lat appina upp eina ferð fyri at virkja widgetið",
+  "bugReportTitle": "Boða frá villu",
+  "bugReportTypeLabel": "Villuslag",
+  "bugReportCategoryTranslation": "Týðing",
+  "bugReportCategoryFunctionality": "Virkni",
+  "bugReportCategoryOther": "Annað",
+  "bugReportAdditionalInfoLabel": "Eyka upplýsingar",
+  "bugReportAdditionalInfoHint": "Hvat hendi? Hvat væntaði tú fór at henda?",
+  "bugReportDiagnosticsNote": "Tekniskar upplýsingar frá verandi skíggja verða sjálvvirkandi tiknar við. Spælaranøvn verða ikki tikin við.",
+  "bugReportSend": "Send frágreiðing",
+  "bugReportSending": "Sendir…",
+  "bugReportSent": "Frágreiðingin varð send",
+  "bugReportSendFailedCopied": "Kundi ikki senda. Frágreiðingin varð avritað á klemmiborðið.",
+  "bugReportSendFailed": "Kundi ikki senda frágreiðingina",
+  "supportOnlineProjects": "Tú kanst hjálpa mær at halda verkætlanunum hjá mær á netinum!",
+  "supportOtherProjects": "Aðrar verkætlanir",
+  "enableDarkMode": "Kveik myrka støðu",
+  "disableDarkMode": "Sløkk myrka støðu",
+  "fortuneWheel": "Eydnuhjólið",
+  "achievementsTitle": "Avrik",
+  "achievementsRefreshProgress": "Fríska framgongdina",
+  "achievementsLoadError": "Kundi ikki lasta framgongd.",
+  "achievementsCount": "{completed} av {total} ólæst",
+  "achievementsUnlocked": "Læst upp",
+  "achievementsLocked": "Læst",
+  "achievementsPlayUnavailable": "Google Play Games er ikki tøkt. Tú kanst síggja tíni avrik her.",
+  "supportOpenLinkFailed": "Fekk ikki opna leinkjuna.",
+  "supportProjectTooltip": "Stuðla verkætlanini",
+  "privacyOptionsTooltip": "Persónligur møguleikar",
+  "volumeTooltip": "Bind",
+  "gameBoardNotConfigured": "Feilur: Borðið er ikki uppsett",
+  "webLoadGamesFailed": "Kundi ikki heinta spøl. Kanna títt samband.",
+  "appStartupFailed": "Fekk ikki byrja Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Reglubók",
+  "achievementDescription_wombo_combo_rulebook": "Uppliv hvørja reglu.",
+  "achievementTitle_team_challenge_champion": "Meistari í liðnum",
+  "achievementDescription_team_challenge_champion": "Uppliv hvørja liðavbjóðing.",
+  "achievementTitle_terrible_decisions_expert": "Serfrøðingur í ógvusligum avgerðum",
+  "achievementDescription_terrible_decisions_expert": "Uppdaga hvørja ógvusliga avgerð.",
+  "achievementTitle_truth_seeker": "Sannleiki ella tora: Sannleikssøkjari",
+  "achievementDescription_truth_seeker": "Uppdaga hvønn sannleika.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Nørdur",
+  "achievementDescription_wombo_combo_geek": "Uppliv hvønn geek spurning.",
+  "achievementTitle_most_likely_legend": "Mest sannlíka sagn",
+  "achievementDescription_most_likely_legend": "Uppliv hvørja mest sannlíka boð.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Botnar Upp",
+  "achievementDescription_wombo_combo_bottoms_up": "Uppliv hvørja drekkiboð.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Meistari",
+  "achievementDescription_wombo_combo_champion": "Klára eitt Wombo Combo spæl.",
+  "achievementTitle_roulette_place_your_bets": "Rulett: Set tíni veddingar",
+  "achievementDescription_roulette_place_your_bets": "Spæl rulett einaferð.",
+  "achievementTitle_roulette_master_of_gambling": "Rulett: Meistari í happing",
+  "achievementDescription_roulette_master_of_gambling": "Vinn eitt rulettveddingar á null.",
+  "achievementTitle_daredevil_100": "Sannleiki ella dirvi: Torvi",
+  "achievementDescription_daredevil_100": "Uppdaga 100 tora.",
+  "achievementTitle_daredevil_all": "Sannleiki ella dirvi: Tori II",
+  "achievementDescription_daredevil_all": "Uppliv hvørt tora.",
+  "achievementTitle_countdown_100": "3 2 1 Drekka: Nýbyrjari",
+  "achievementDescription_countdown_100": "Uppliv 100 niðurteljingarboð.",
+  "achievementTitle_countdown_300": "3 2 1 Drekka: Serfrøðingur",
+  "achievementDescription_countdown_300": "Uppliv 300 niðurteljingarboð.",
+  "achievementTitle_countdown_all": "3 2 1 Drekkamuður: Legenda",
+  "achievementDescription_countdown_all": "Uppliv hvørja niðurteljingarboð.",
+  "achievementTitle_never_100": "Ongantíð havi eg nakrantíð: Nýbyrjari",
+  "achievementDescription_never_100": "Uppliv 100 Ongantíð havi eg nakrantíð boð.",
+  "achievementTitle_never_300": "Ongantíð havi eg nakrantíð: Vanligur",
+  "achievementDescription_never_300": "Uppliv 300 Ongantíð havi eg nakrantíð boð.",
+  "achievementTitle_never_500": "Ongantíð havi eg nakrantíð: Serfrøðingur",
+  "achievementDescription_never_500": "Uppdaga 500 Ongantíð havi eg nakrantíð áheitanir.",
+  "achievementTitle_never_all": "Ongantíð havi eg nakrantíð: Legend",
+  "achievementDescription_never_all": "Uppliv hvørja Ongantíð Havi Eg Nakrantíð áheitan.",
+  "achievementTitle_horse_race_played": "Hestarenning: Startlinjan",
+  "achievementDescription_horse_race_played": "Byrja kappríðing.",
+  "achievementTitle_horse_race_four_suits": "Hestarenning: Fýra draktir",
+  "achievementDescription_horse_race_four_suits": "Vinn við hvørjari av teimum fýra draktunum.",
+  "achievementTitle_generic_never_played": "Ongantíð havi eg nakrantíð: Fyrsta umfar",
+  "achievementDescription_generic_never_played": "Play Ongantíð havi eg nakrantíð.",
+  "achievementTitle_generic_most_likely_played": "Mest sannlíkt: Fyrsta val",
+  "achievementDescription_generic_most_likely_played": "Spæl mest sannlíkt.",
+  "achievementTitle_generic_terrible_played": "Ógvusligar avgerðir: Hart val",
+  "achievementDescription_generic_terrible_played": "Spæl Ógvusligar avgerðir.",
+  "achievementTitle_generic_truth_dare_played": "Sannleiki ella dirvi: Títt stig",
+  "achievementDescription_generic_truth_dare_played": "Spæl Sannleiki ella Tor.",
+  "achievementTitle_generic_321_played": "3 2 1 Drekkamuður: Niðurteljingin byrjað",
+  "achievementDescription_generic_321_played": "Spæl 3 2 1.",
+  "achievementTitle_generic_teams_played": "Liðavbjóðingar: Liðspælari",
+  "achievementDescription_generic_teams_played": "Spæl lið avbjóðingar.",
+  "achievementTitle_generic_all_played": "Veitslustillingarkannari",
+  "achievementDescription_generic_all_played": "Spæl allar átta veitsluspælshættirnar.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Móti",
+  "versusTextStart": "Byrja",
+  "versusTextBetPrompt": "Hvør heldur tú fer at vinna? Set tíni veddingar!",
+  "versusTextTicTacToeInfo": "Skiftast um. Ger eina linju við trimum fyri at vinna.",
+  "versusTextCell": "Torgið",
+  "versusTextEmptyCell": "tómt",
+  "versusTextCard": "Kort",
+  "versusTextFaceDown": "andlitið niðureftir",
+  "versusTextMatched": "samsvarandi",
+  "versusTextHeart": "hjarta",
+  "versusTextCoin": "mynt",
+  "versusTextDiamond": "diamantur",
+  "versusTextClover": "kløver",
+  "versusTextCrown": "krúna",
+  "versusTextSpade": "spaða",
+  "versusTextUp": "Upp",
+  "versusTextDown": "Niður",
+  "versusTextPongField": "Andlitsmynd Pong. Renn ovastu ella niðaru róðrið vatnrætt.",
+  "versusTextRockPaper": "Grót, pappír, saksur",
+  "versusTextOddsEvens": "Odds ella javnleikur",
+  "versusTextTicTacToe": "Tik-tak-tá",
+  "versusTextPong": "Afturrenna Pong",
+  "versusTextMemory": "Minni",
+  "versusTextThumbWar": "Tummilstríð",
+  "versusTextStaring": "Starakapping",
+  "versusTextHighFive": "Refleks tvídystur",
+  "versusTextRockPaperInfo": "Á trimum vísa bæði grót, pappír ella saks. Besti av trimum sigrum.",
+  "versusTextOddsEvensInfo": "Vel stakt ella javnt, so vísa hvør 0 til 5 fingrar samstundis. Legg tey saman fyri at finna vinnaran.",
+  "versusTextThumbWarInfo": "Læs hendurnar og royn at pinna tumman á hinum spælaranum í trý sekund.",
+  "versusTextStaringInfo": "Hyggið hvørjum øðrum í eyguni. Tann, sum fyrst blinkar ella flennir, tapir.",
+  "versusTextHighFiveInfo": "Rætt hendurnar út. Royn at banka á hondina á hinum spælaranum, áðrenn hann dregur hana burtur. Skift leiklutir eftir hvørja roynd.",
+  "versusTextTurn": "Vend:",
+  "versusTextWins": "sigur!",
+  "versusTextDraw": "Tekna!",
+  "versusTextMemoryInfo": "Finn samsvarandi pør. Ein dystur gevur tær eitt annað vend.",
+  "versusTextPongInfo": "Hvør leikari stýrir róðrinum í sínum enda av telefonini. Fyrst til 3 stig sigur.",
+  "versusTextAgain": "Spæl aftur",
+  "versusTextAtLeastTwo": "Legg minst tveir spælarar afturat at spæla Versus.",
+  "versusTextClose": "Lat aftur",
+  "versusTextLeft": "Til vinstru",
+  "versusTextRight": "Hægri",
+  "versusTextPoker": "5-kort lutakast talv",
+  "versusTextPokerIntro": "Hvør leikari fær fimm kort og kann skifta upp til trý út. Besta hondin vinnur. Set telefonina fram millum vendingar.",
+  "versusTextPokerPass": "Send telefonina víðari til navngivna spælaran. Bara tey skulu avdúka sína hond.",
+  "versusTextPokerReveal": "Avdúka míni kort",
+  "versusTextPokerSelection": "Vel upp til trý kort at skifta út, ella goym øll fimm.",
+  "versusTextPokerDraw": "Vátta hondina",
+  "versusTextCardRank": "tign",
+  "versusTextAssetError": "Ikki ber til at heinta kortmyndirnar.",
+  "versusTextWanted": "Eftir eftir",
+  "versusTextWantedInfo": "Finn tær 3 samsvarandi ikonirnar millum 35 rørandi myndir á tínum egna øki. Fyrst at finna allar 3 sigurin. Eftir 20 sekund vinnur tann hægri stigatalið; jøvn stig eru javnleikur.",
+  "versusTextWantedFind": "Finn",
+  "versusTextWantedItem": "Rørandi mynd",
+  "versusTextArmWrestle": "Armglíming",
+  "versusTextArmWrestleInfo": "Set albogarnar á eitt støðugt borð, fest hendurnar saman og royn at lækka hondina á hinum spælaranum. Steðga beinanvegin, um tað ger ilt.",
+  "versusTextTapRace": "Trýst á sprint",
+  "versusTextTapRaceInfo": "Báðir spælararnir trýsta á sín egna knøtt so skjótt sum gjørligt í 10 sekund. Hægsta stigatal vinnur.",
+  "versusTextTap": "KLIKK!",
+  "versusTextTrafficLight": "Ferðsluljós",
+  "versusTextTrafficLightInfo": "Bíða eftir grønum, og trýst so á tín egna knøtt. Ein tap meðan reyður er ein løgin byrjan og tapir. Tann skjótasta reaktiónin vinnur.",
+  "versusTextLightWait": "BÍÐA",
+  "versusTextLightNow": "FAR!",
+  "versusTextLightPress": "KLIKK!",
+  "versusTextLightFalseStart": "Falsk byrjan",
+  "versusTextLightNoReaction": "Eingin reaktión",
+  "versusTextLightFinished": "Liðugt",
+  "versusTextPerfectTimer": "Fullkomið stoppur",
+  "versusTextPerfectTimerInfo": "Hvør leikari roynir í loyndum at steðga einum tíðarætlan við júst 5.000 sekundum. Set telefonina fram millum vendingar. Tann nærmasti vinnur.",
+  "versusTextClockPass": "Send telefonina til",
+  "versusTextClockStart": "Byrja tíðarætlan",
+  "versusTextClockStop": "STEÐGA!",
+  "versusTextClockTarget": "Mark: 5.000 s",
+  "versusTextClockRunning": "Tíðin er duld. Steðga so tætt sum gjørligt til fimm sekund.",
+  "versusTextDanceDuel": "Dansibardagi",
+  "versusTextDanceDuelInfo": "Báðir dansa í 20 sekund til ein sang ella rútmu, sum bólkurin velur. Øll hini velja vinnaran.",
+  "versusTextHigherLower": "Hægri ella lægri",
+  "versusTextHigherLowerInfo": "Skiftist um telefonina. Hvør leikari sigur frammanundan, um næsta kortið verður hægri ella lægri, fimm ferðir. Ess er hægst; tann mest rætta spádómurin vinnur.",
+  "versusTextHigher": "Hægri",
+  "versusTextLower": "Lægri",
+  "versusTextHigherPass": "Send telefonina til",
+  "versusTextHigherReady": "Vís mítt kort",
+  "versusTextHigherProgress": "Spá",
+  "versusTextHigherCorrect": "Rætt!",
+  "versusTextHigherWrong": "Ikki heilt!",
+  "versusTextHigherContinue": "Næsta kort",
+  "versusTextCardMatch": "Samsvarandi kort",
+  "versusTextCardMatchInfo": "Hygg eftir teimum báðum kortunum í 20 sekund. Tá bæði vísa sama virði, trýst á tín knøtt áðrenn hin spælaran. Rættur fyrsti tap vinnur 1 stig; at týna, tá virðini eru ymisk, kostar 1 stig. Hægsta stigatal vinnur.",
+  "versusTextCardMatchTap": "SVÁVULPINNUR!",
+  "versusTextCardMatchRound": "Par",
+  "versusTextCardMatchCorrect": "Rætt! +1.",
+  "versusTextCardMatchFalse": "Skeivt! -12.",
+  "versusTextPrecision": "Nágreinileiki",
+  "versusTextPrecisionInfo": "Báðir leikararnir steðga sínum egna rørandi markøri so tætt við miðjuna sum gjørligt. Tú hevur 3 royndir hvør og 15 sekund tilsamans. Hvør roynd fær upp til 100 stig; hægsta samlaða sigurin.",
+  "versusTextPrecisionPoints": "stig",
+  "versusTextPrecisionTarget": "Steðga rørandi markørinum í miðjuni",
+  "versusTextPrecisionStop": "STEÐGA!",
+  "versusTextPrecisionLast": "Seinasta roynd",
+  "versusTextPrecisionAttempt": "Roynd",
+  "versusTextFashionShow": "Catwalk tvídystur",
+  "versusTextFashionShowInfo": "Skiftist um at ganga tína mest upprunaligu flogbreyt. Tit hava hvør upp til 20 sekund. Bólkurin atkvøður fyri bestu catwalk.",
+  "versusTextSquatDuel": "Squat tvídystur",
+  "versusTextSquatDuelInfo": "Báðir gera so nógvar stýrdar squats sum gjørligt uppá 20 sekund. Tel bert rætt lidnar squats; tað størri talið vinnur. Steðga á, um tú følir pínu.",
+  "versusTextPushUpDuel": "Push-up tvídystur",
+  "versusTextPushUpDuelInfo": "Báðir gera so nógvar stýrdar push-ups sum gjørligt uppá 20 sekund. Tel bert rætt útfyltar endurtøkur; tað størri talið vinnur. Steðga á, um tú følir pínu.",
+  "versusTextJokeDuel": "Ringur brandur tvídystur",
+  "versusTextJokeDuelInfo": "Skiftist um at siga ørkymlandi skemt uttan at flenna. Fyrsti leikarin, sum flennir, tapir. Um hvørgin flennir, velur bólkurin tað stuttligasta.",
+  "versusTextFlexibilityDuel": "Smidleikatvídystur",
+  "versusTextFlexibilityDuelInfo": "Statt við beinum knøum og royn at nerta við tær. Tann spælarin, sum røkkur longri uttan at boyggja knøini, vinnur. Tvinga ikki strekkið.",
+  "versusTextParanormalStoryDuel": "Yvirvanligar søgur",
+  "versusTextParanormalStoryDuelInfo": "Hvør leikari deilir sína undarligastu paranormalu ella gátuføru søgu. Bólkurin atkvøður fyri tí mest hugtakandi søguni.",
+  "versusTextTwerkDuel": "Twerk tvídystur",
+  "versusTextTwerkDuelInfo": "Báðir leikararnir framføra ein stuttan twerk dans. Bólkurin atkvøður fyri mest upprunaligu framførsluni; at melda seg til er valfrítt.",
+  "versusTextObjectFlirtDuel": "Lut sjarma tvídystur",
+  "versusTextObjectFlirtDuelInfo": "Hvør leikari ger eitt spælandi, kreativt kompliment til ein lívleysan luti, so sum eina lampu ella pútu. Bólkurin atkvøður fyri stuttligastu framførsluni.",
+  "versusTextFloorRaceDuel": "Gólvrenning",
+  "versusTextFloorRaceDuelInfo": "Á einum klárum, tryggum gólvi leggjast bæði við fótum saman og ørmum við síðuna av kroppinum. Kappast til eina nærliggjandi avtalaða málstriku uttan at standa. Steðga á, um tú ert óbehagiligur.",
+  "versusTextTeamsRepresentative": "Hvørt lið velur sær eitt umboð at kappast í ****",
+  "versusTextTeamsSelectRepresentative": "Vel eitt umboð frá hvørjum liði",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Vanligur",
+  "impostorTextUndercover": "Undir loyni",
+  "impostorTextImpostor": "Svikari",
+  "impostorTextSetUpGame": "Set upp spæl",
+  "impostorTextPlayerCount": "{count} spælarar",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Svikarar: strangt færri enn helvtin. Svikarar og undercover samanlagt: í mesta lagi helvtin av spælarunum.",
+  "impostorTextAtLeastThree": "Minst 3 leikarar skulu til.",
+  "impostorTextImpostorCounter": "Svikarar (einki orð)",
+  "impostorTextUndercoverCounter": "Undir loyni (líknandi orð)",
+  "impostorTextUndercoverInfo": "Undercover-spælarin sær eitt annað orð og kennir ikki sín leiklut.",
+  "impostorTextKeyWords": "Lyklaorð",
+  "impostorTextKeyWordsInfo": "Í mesta lagi eitt lyklaorð fyri hvønn annan vanligan sivilfólk (upp til trý). Orð eru býtt út: hvør leikari fær bara eitt kort.",
+  "impostorTextSecretVoting": "Loynilig atkvøðugreiðsla",
+  "impostorTextSecretVotingInfo": "Hvør leikari atkvøður privat.",
+  "impostorTextMultipleRounds": "Fleiri atkvøðuumfør",
+  "impostorTextMultipleRoundsInfo": "Endurtak til allir svikarar eru funnir ella teir javna talið av øðrum spælarum, sum eru eftir.",
+  "impostorTextStartGame": "Byrja dystin",
+  "impostorTextBeginDiscussion": "Byrja kjak",
+  "impostorTextNextPlayer": "Næsti leikari",
+  "impostorTextPassTo": "Far til",
+  "impostorTextSecretCard": "Títt loynikort",
+  "impostorTextHideCard": "Goym kort",
+  "impostorTextRevealCard": "Avdúka kort",
+  "impostorTextImpostorCard": "Tú ert svikarin. Lat ikki hini avdúka!",
+  "impostorTextRoundNumber": "Umfar {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Tíð at geva ábendingar!",
+  "impostorTextFirstToSpeak": "Fyrstur at tala",
+  "impostorTextDescribeWords": "Lýs orðini uttan at siga tey beinleiðis. Finn útav, hvør látur.",
+  "impostorTextStartSecretVoting": "Byrja loyniliga atkvøðugreiðslu",
+  "impostorTextManualVotingInfo": "Gerið sjálvi av, hvussu tit atkvøða. Appin savnar ikki tær atkvøðurnar inn.",
+  "impostorTextFinishRevealRoles": "Klára og avdúka leiklutir",
+  "impostorTextPassVoter": "Send tólið víðari til veljaran. Eingin annar skal síggja valið.",
+  "impostorTextShowCandidates": "Vís valevni",
+  "impostorTextChooseElimination": "Vel hvønn tú skalt burturbeina. Tú kanst ikki atkvøða fyri teg sjálvan.",
+  "impostorTextConfirmVote": "Staðfest atkvøðugreiðslu",
+  "impostorTextVotingResults": "Atkvøðuúrslit",
+  "impostorTextVotesCount": "{count} atkvøður",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Javnleikur: eingin er úttikin.",
+  "impostorTextEliminatedPlayer": "Úttikin leikari",
+  "impostorTextRoleValue": "Leiklutur: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Atkvøð aftur",
+  "impostorTextNextRound": "Næsta umfar",
+  "impostorTextSeeFinalResult": "Sí endaliga úrslitið",
+  "impostorTextAllImpostorsFound": "Allir svikarar vórðu funnir!",
+  "impostorTextImpostorsWin": "Svikarar eru javnir ella eru fleiri enn hinir aktørarnir.",
+  "impostorTextVotingComplete": "Atkvøðugreiðslan er liðug.",
+  "impostorTextGameOver": "Dystur liðugur",
+  "impostorTextEveryonesRoles": "Leiklutirnir hjá øllum",
+  "impostorTextNewGame": "Nýtt spæl",
+  "impostorTextStartError": "Kundi ikki byrja dystin. Kanna innstillingarnar.",
+  "gameImpostor": "Svikari",
+  "horseRaceProgressA11y": "{suit}: stig {position} av {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Hvør spælari fær tvey kort. Tak fleiri kort ella steðga. Hægsta talið, sum ikki fer upp um 21, vinnur.",
+  "versusTextBlackjackHit": "Tak kort",
+  "versusTextBlackjackStand": "Steðga",
+  "versusTextDiceDuel": "Terningaeinvígi",
+  "versusTextDiceDuelInfo": "Hvør spælari kastar ein terning. Hægsta talið vinnur; eins tøl geva javnleik.",
+  "versusTextDiceRoll": "Kasta terning",
+  "equiposMode": "Lið",
+  "impostorTextHideBeforePass": "Goym kortið, áðrenn tú fert framvið tólinum.",
+  "impostorTextTapToReveal": "Trýst fyri at avdúka",
+  "impostorTextTapCardPrivately": "Trýst á kortið fyri at síggja tað, uttan at onnur síggja tað.",
+  "achievementTitle_generic_impostor_played": "Svikarin: Undir illgruna",
+  "achievementDescription_generic_impostor_played": "Spæl Svikaran eina ferð.",
+  "achievementTitle_generic_versus_played": "Einvíggi: Fyrsta uppgerð",
+  "achievementDescription_generic_versus_played": "Spæl Einvíggi eina ferð.",
+  "achievementTitle_impostor_100": "Svikarin: Meistari í sviki",
+  "achievementDescription_impostor_100": "Finn 100 ymisk orð hjá vanligu spælarunum í Svikaranum.",
+  "achievementTitle_impostor_all": "Svikarin: Legendan",
+  "achievementDescription_impostor_all": "Finn øll orðini hjá vanligu spælarunum í Svikaranum.",
+  "achievementTitle_halloween_jokers": "Fýra jokarar apokalypsunnar",
+  "achievementDescription_halloween_jokers": "Finn allar fýra hallowe'ensjokararnar úr báðum kortspølunum.",
+  "achievementTitle_christmas_list_switch": "Jól: Av einum lista á ein annan",
+  "achievementDescription_christmas_list_switch": "Flyt ein spælara millum listarnar hjá jólamanninum yvir fitt og óskikkilig børn á jólum.",
+  "achievementTitle_easter_eggs": "Páskir: Eggjaveiðari",
+  "achievementDescription_easter_eggs": "Finn øll sjey fjaldu páskaeggini.",
+  "achievementEasterEgg": "Fjalt páskaegg"
+}

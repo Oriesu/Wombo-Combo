@@ -1,0 +1,65 @@
+# UI localization
+
+## Catalog architecture
+
+Interface translations use ARB catalogs and generated Dart maps. The canonical text source is `wombo_combo_android/lib/l10n/app_*.arb`. Android Legacy, iOS and Web maintain their own synchronized copies and platform-specific metadata, and each application builds independently.
+
+`AppLocalizations` resolves the effective value from the generated base and override maps, taking regional inheritance and fallback priority into account. Locale order, base omissions, override keys and compatibility exceptions are defined in `scripts/localization/ui_localization_layout.json`. Existing metadata specific to each platform is preserved; missing metadata is populated from the canonical source.
+
+Specialized appearance and Christmas team-name catalogs have their own contracts. They follow the application localization fallback chain, with direct translation or regional inheritance; additional locale tags can inherit a base-language translation or English. Cherokee and Kalenjin appearance wording requires native-speaker validation. The specialized catalogs are covered by Flutter tests rather than the main ARB auditor.
+
+Game prompts and Impostor vocabulary use separate JSON catalogs; see [Game localization](game-localization.md).
+
+## Editing interface translations
+
+Edit canonical Android ARB text and metadata, not generated Dart maps. From the repository root:
+
+```sh
+dart scripts/localization/generate_ui_localizations.dart --apply
+dart scripts/localization/generate_ui_localizations.dart --check
+dart scripts/localization/audit_ui_localizations.dart --strict
+```
+
+The generator reconstructs its output from the ARB source and layout, without requiring the existing generated maps. It rejects missing or unexpected locales, stale layout entries, fallback conflicts and unsupported plural changes instead of silently changing lookup priority.
+
+Review locale additions, direct override priorities and inherited values explicitly in the layout. Preserve placeholders, ICU plural forms, metadata, locale order and application-specific differences. Compatibility fields `legacyBaseValues` and `literalPlurals` represent exceptional base-map values and literal plural-like strings when required by the layout; do not add or change them without verifying the resulting effective values.
+
+Version the affected ARBs, generated Dart maps and any intentionally changed layout metadata together.
+
+## Auditing
+
+```sh
+dart scripts/localization/audit_ui_localizations.dart > /tmp/wombo-ui-localizations.json
+dart scripts/localization/audit_ui_localizations.dart --strict
+```
+
+The read-only auditor compares ARBs from all four applications with the Dart values actually used by `AppLocalizations`, including overrides, inheritance and `count` plurals. It reports missing values, mismatched text, direct-map-only keys and locales without an ARB. Strict mode fails for unresolved ARB keys or differing effective values.
+
+Specialized appearance and team-name translations must also be checked with the corresponding Flutter tests. Structural parity cannot certify idiomatic translations, grammar or cultural suitability.
+
+## Maintenance utilities
+
+The normal generation command is the only routine editing workflow. The following utilities serve specialized maintenance purposes:
+
+| Utility | Purpose |
+| --- | --- |
+| `bootstrap_ui_localizations.dart` | Reconstructs and validates a layout against existing catalogs, comparing text parity, map ordering and compilable output before an explicit apply |
+| `sync_ui_localizations.dart` | Plans limited synchronization of approved direct map values into existing ARBs; preserves metadata and excludes placeholder changes, fallback materialization and new locales |
+| `test_generate_ui_localizations.dart` | Exercises generator contracts |
+| `test_sync_ui_localizations.dart` | Exercises conservative synchronization contracts |
+
+Do not run migration or repair utilities as ordinary translation editors. Review dry-run output, check generated catalogs and use `--apply` only when the maintenance operation is intentionally required.
+
+## Verification
+
+```sh
+dart scripts/localization/test_generate_ui_localizations.dart
+dart scripts/localization/test_sync_ui_localizations.dart
+dart scripts/localization/generate_ui_localizations.dart --check
+dart scripts/localization/audit_ui_localizations.dart --strict
+python3 -m scripts.localization.verify_l10n_impostor_card
+python3 -m scripts.audits.check_dart_style --summary
+git diff --check
+```
+
+Run relevant Flutter tests in all four applications. Check locale selection, fallback behavior, missing keys, plurals, placeholders, localized achievement and game labels, long strings, right-to-left layouts and assistive-technology announcements.

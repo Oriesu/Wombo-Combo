@@ -1,0 +1,570 @@
+{
+  "@@locale": "sw",
+  "enterName": "Tafadhali weka jina",
+  "duplicateName": "Jina hili tayari lipo",
+  "nameTooLong": "Jina haliwezi kuwa na zaidi ya herufi 15",
+  "gameYoNunca": "Sijawahi...",
+  "gameMostLikely": "Nani ana uwezekano mkubwa wa...?",
+  "gameTerribleDecisions": "Maamuzi mabaya sana",
+  "gameHorseRace": "Mbio za farasi",
+  "gameTruthDare": "Ukweli au changamoto",
+  "game321Drink": "3, 2, 1... Kunywa!",
+  "gameDrinkRoulette": "Roulette ya kunywa",
+  "adultWarning": "Programu hii ina mada za watu wazima na marejeleo ya pombe. Imekusudiwa watu wazima pekee",
+  "addNamesHint": "Ongeza majina",
+  "add": "Ongeza",
+  "addNamesUnlockModes": "Ongeza wachezaji ili kufungua hali zaidi, changamoto na maswali",
+  "discards": "Kadi zilizotupwa",
+  "empty": "Tupu",
+  "placeYourBets": "Wekeni dau zenu!",
+  "deck": "Deki",
+  "deckCards": "{count, plural, =0{kadi 0} =1{kadi 1} other{kadi {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Cheza tena",
+  "drawCard": "Chukua kadi",
+  "raceAboutToStart": "Mbio zinakaribia kuanza!",
+  "betOnWinningHorse": "Weka dau kwa farasi unayefikiri atashinda",
+  "startRace": "Anza mbio",
+  "back": "Rudi",
+  "suitOros": "Sarafu",
+  "suitCopas": "Vikombe",
+  "suitEspadas": "Panga",
+  "suitBastos": "Vilabu",
+  "turnOf": "Zamu ya:",
+  "drinkForEachMissing": "Kunywa kwa kila kimoja ulichokosa",
+  "nextPlayer": "Mchezaji anayefuata",
+  "thoseWhoDidDrink": "Wale waliofanya hivyo au waliofanyiwa hivyo wanakunywa! 🍻",
+  "yoNuncaUpper": "SIJAWAHI...",
+  "mostLikelyUpper": "NANI ANA UWEZEKANO MKUBWA WA...?",
+  "whatDoYouPreferUpper": "UNGECHAGUA KIPI?",
+  "choose": "Chagua:",
+  "truthUpper": "UKWELI",
+  "dareUpper": "CHANGAMOTO",
+  "playersLabel": "Wachezaji:",
+  "nextChallenge": "Changamoto inayofuata",
+  "viewTeams": "Tazama timu",
+  "teams": "Timu",
+  "blueTeam": "Timu ya bluu",
+  "redTeam": "Timu nyekundu",
+  "managePlayers": "Dhibiti wachezaji",
+  "managePlayersButton": "Dhibiti wachezaji",
+  "playerNameHint": "Jina la mchezaji",
+  "currentPlayers": "Wachezaji wa sasa ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Mabadiliko yanahifadhiwa kiotomatiki",
+  "playersReady": "{count, plural, =1{mchezaji 1 yuko tayari} other{wachezaji {count} wako tayari}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Sheria",
+  "cellChallengeTitle": "Changamoto",
+  "cellGeekQuestionTitle": "Swali la geek",
+  "everyoneAnswers": "Kila mtu anajibu",
+  "selectedPlayerDrinks": "Mchezaji aliyechaguliwa anakunywa",
+  "truthTitle": "Ukweli",
+  "everyoneFinishesDrink": "Kila mtu anamaliza kinywaji chake!",
+  "drinkTitle": "Kunywa!",
+  "cheers": "Afya 🍻",
+  "drinkActionTitle": "Kunywa yote!",
+  "preferenceTitle": "Ungechagua kipi?",
+  "preferenceExplanation": "Kila mtu anajibu, walio wachache wanakunywa",
+  "communistRoundContent": "RAUNDI YA KIKOMUNISTI ☭: mchezaji mmoja akitakiwa kunywa, wote wanakunywa",
+  "communistRoundTitle": "RAUNDI YA KIKOMUNISTI!",
+  "everyoneDrinks": "Kila mtu anakunywa!",
+  "cellLabel": "Kisanduku:",
+  "wait": "Subiri...",
+  "tapDiceToRoll": "Gusa kete\nili kuitupa",
+  "tapAnywhereToContinue": "Gusa popote ili kuendelea",
+  "cellNumber": "Kisanduku {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Anza kipima muda",
+  "secondsRemaining": "sekunde zimebaki",
+  "skipTimer": "Ruka kipima muda",
+  "timeUp": "Muda umeisha!",
+  "continueButton": "Endelea",
+  "congratulations": "Hongera!",
+  "playerWon": "{player} ameshinda mchezo",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Asante kwa kucheza Wombo Combo!",
+  "noBetsYet": "Bado hakuna dau",
+  "myBets": "Dau zangu:",
+  "rouletteRed": "Nyekundu",
+  "rouletteBlack": "Nyeusi",
+  "rouletteGreen": "Kijani",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Shufwa",
+  "rouletteOdd": "Witiri",
+  "rouletteFirstDozen": "Dazeni ya 1",
+  "rouletteSecondDozen": "Dazeni ya 2",
+  "rouletteThirdDozen": "Dazeni ya 3",
+  "rouletteColumnOne": "Safu 1",
+  "rouletteColumnTwo": "Safu 2",
+  "rouletteColumnThree": "Safu 3",
+  "roulettePayoutTwoToOne": "2 kwa 1",
+  "rouletteRedUpper": "NYEKUNDU",
+  "rouletteBlackUpper": "NYEUSI",
+  "rouletteEvenUpper": "SHUFWA",
+  "rouletteOddUpper": "WITIRI",
+  "sipCount": "{count, plural, =1{mafunda 1} other{mafunda {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{glasi 1} other{glasi {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ANASHINDA FUNDA 1 LA KUTOA} other{ANASHINDA MAFUNDA {count} YA KUTOA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{KUNYWA FUNDA 1} other{KUNYWA MAFUNDA {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{ANASHINDA GLASI 1 YA KUTOA} other{ANASHINDA GLASI {count} ZA KUTOA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{KUNYWA GLASI 1} other{KUNYWA GLASI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "HAKUNA MABADILIKO",
+  "betCount": "{count, plural, =1{dau 1} other{dau {count}}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Mchezaji wa kwanza",
+  "previous": "Iliyotangulia",
+  "lastPlayer": "Mchezaji wa mwisho",
+  "next": "Ifuatayo",
+  "spinRoulette": "Zungusha roulette",
+  "rouletteResult": "Matokeo ya roulette",
+  "rouletteColorResult": "Rangi: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Gusa ili kuruka",
+  "homeWidgetFirstLaunch": "Fungua programu mara moja ili kuwezesha wijeti",
+  "bugReportTitle": "Ripoti hitilafu",
+  "bugReportTypeLabel": "Aina ya hitilafu",
+  "bugReportCategoryTranslation": "Tafsiri",
+  "bugReportCategoryFunctionality": "Utendaji",
+  "bugReportCategoryOther": "Nyingine",
+  "bugReportAdditionalInfoLabel": "Taarifa za ziada",
+  "bugReportAdditionalInfoHint": "Nini kilitokea? Ulitarajia nini kitokee?",
+  "bugReportDiagnosticsNote": "Data ya kiufundi ya skrini ya sasa hujumuishwa kiotomatiki. Majina ya wachezaji hayajumuishwi.",
+  "bugReportSend": "Tuma ripoti",
+  "bugReportSending": "Inatuma…",
+  "bugReportSent": "Ripoti imetumwa kwa mafanikio",
+  "bugReportSendFailedCopied": "Haikuweza kutumwa. Ripoti imenakiliwa kwenye ubao wa kunakili.",
+  "bugReportSendFailed": "Haikuweza kutuma ripoti",
+  "supportOnlineProjects": "Unaweza kunisaidia kuweka miradi yangu mtandaoni!",
+  "supportOtherProjects": "Miradi mingine",
+  "enableDarkMode": "Washa hali ya giza",
+  "disableDarkMode": "Zima hali ya giza",
+  "fortuneWheel": "Gurudumu la Bahati",
+  "achievementsTitle": "Mafanikio",
+  "achievementsRefreshProgress": "Onyesha upya maendeleo",
+  "achievementsLoadError": "Haikuweza kupakia maendeleo.",
+  "achievementsCount": "{completed} kati ya {total} zimefunguliwa",
+  "achievementsUnlocked": "Imefunguliwa",
+  "achievementsLocked": "Imefungwa",
+  "achievementsPlayUnavailable": "Google Play Games haipatikani. Unaweza kutazama mafanikio yako hapa.",
+  "supportOpenLinkFailed": "Haikuweza kufungua kiungo.",
+  "supportProjectTooltip": "Saidia mradi",
+  "privacyOptionsTooltip": "Chaguzi za faragha",
+  "volumeTooltip": "Kiasi",
+  "gameBoardNotConfigured": "Hitilafu: Ubao haujasanidiwa",
+  "webLoadGamesFailed": "Haikuweza kupakia michezo. Angalia muunganisho wako.",
+  "appStartupFailed": "Haikuweza kuanza Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Kitabu cha Kanuni",
+  "achievementDescription_wombo_combo_rulebook": "Gundua kila sheria.",
+  "achievementTitle_team_challenge_champion": "Timu Changamoto Bingwa",
+  "achievementDescription_team_challenge_champion": "Gundua kila changamoto ya timu.",
+  "achievementTitle_terrible_decisions_expert": "Mtaalam wa Maamuzi ya kutisha",
+  "achievementDescription_terrible_decisions_expert": "Gundua kila uamuzi mbaya.",
+  "achievementTitle_truth_seeker": "Ukweli au Uthubutu: Mtafuta Ukweli",
+  "achievementDescription_truth_seeker": "Gundua kila ukweli.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementDescription_wombo_combo_geek": "Gundua kila swali la geek.",
+  "achievementTitle_most_likely_legend": "Uwezekano mkubwa zaidi Legend",
+  "achievementDescription_most_likely_legend": "Gundua kila swali linalowezekana zaidi.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bottoms Juu",
+  "achievementDescription_wombo_combo_bottoms_up": "Gundua kila ombi la kunywa.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Bingwa",
+  "achievementDescription_wombo_combo_champion": "Maliza mchezo wa Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Weka Dau Zako",
+  "achievementDescription_roulette_place_your_bets": "Cheza roulette mara moja.",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Mwalimu wa Kamari",
+  "achievementDescription_roulette_master_of_gambling": "Shinda dau la mazungumzo bila sifuri.",
+  "achievementTitle_daredevil_100": "Ukweli au Kuthubutu: Daredevil",
+  "achievementDescription_daredevil_100": "Gundua mashujaa 100.",
+  "achievementTitle_daredevil_all": "Ukweli au Kuthubutu: Daredevil II",
+  "achievementDescription_daredevil_all": "Gundua kila uthubutu.",
+  "achievementTitle_countdown_100": "3 2 1 Kinywaji: Rookie",
+  "achievementDescription_countdown_100": "Gundua vidokezo 100 vya kuhesabu kurudi nyuma.",
+  "achievementTitle_countdown_300": "3 2 1 Kinywaji: Mtaalamu",
+  "achievementDescription_countdown_300": "Gundua vidokezo 300 vya kuhesabu kurudi nyuma.",
+  "achievementTitle_countdown_all": "3 2 1 Kinywaji: Hadithi",
+  "achievementDescription_countdown_all": "Gundua kila kidokezo cha kurudi nyuma.",
+  "achievementTitle_never_100": "Sijawahi Kuwahi: Rookie",
+  "achievementDescription_never_100": "Gundua Vidokezo 100 Sijawahi Kuwahi.",
+  "achievementTitle_never_300": "Sijawahi Kuwahi: Mara kwa mara",
+  "achievementDescription_never_300": "Gundua 300 Sijawahi Kuwahi Vishawishi.",
+  "achievementTitle_never_500": "Sijawahi Kuwahi: Mtaalam",
+  "achievementDescription_never_500": "Gundua 500 Sijawahi Kuwahi Vishawishi.",
+  "achievementTitle_never_all": "Sijawahi Kuwahi: Legend",
+  "achievementDescription_never_all": "Gundua kila Sijawahi kuuliza.",
+  "achievementTitle_horse_race_played": "Mbio za Farasi: Mstari wa Kuanzia",
+  "achievementDescription_horse_race_played": "Anza mbio za farasi.",
+  "achievementTitle_horse_race_four_suits": "Mbio za Farasi: Suti nne",
+  "achievementDescription_horse_race_four_suits": "Shinda kwa kila moja ya suti nne.",
+  "achievementTitle_generic_never_played": "Sijawahi Kuwahi: Mzunguko wa Kwanza",
+  "achievementDescription_generic_never_played": "Cheza Sijawahi.",
+  "achievementTitle_generic_most_likely_played": "Uwezekano mkubwa zaidi: Chaguo la Kwanza",
+  "achievementDescription_generic_most_likely_played": "Cheza Uwezekano mkubwa zaidi.",
+  "achievementTitle_generic_terrible_played": "Maamuzi ya kutisha: Chaguo Mgumu",
+  "achievementDescription_generic_terrible_played": "Cheza Maamuzi Mabaya.",
+  "achievementTitle_generic_truth_dare_played": "Ukweli au Uthubutu: Hoja Yako",
+  "achievementDescription_generic_truth_dare_played": "Cheza Ukweli au Uthubutu.",
+  "achievementTitle_generic_321_played": "3 2 1 Kinywaji: Siku Zilizosalia Imeanza",
+  "achievementDescription_generic_321_played": "Cheza 3 2 1.",
+  "achievementTitle_generic_teams_played": "Changamoto za Timu: Mchezaji wa Timu",
+  "achievementDescription_generic_teams_played": "Cheza Changamoto za Timu.",
+  "achievementTitle_generic_all_played": "Kichunguzi cha Njia ya Sherehe",
+  "achievementDescription_generic_all_played": "Cheza aina zote nane za michezo ya sherehe.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Dhidi ya",
+  "versusTextStart": "Anza",
+  "versusTextBetPrompt": "Unadhani nani atashinda? Weka dau zako!",
+  "versusTextTicTacToeInfo": "Chukua zamu. Fanya safu ya tatu kushinda.",
+  "versusTextCell": "Mraba",
+  "versusTextEmptyCell": "tupu",
+  "versusTextCard": "Kadi",
+  "versusTextFaceDown": "uso chini",
+  "versusTextMatched": "kuendana",
+  "versusTextHeart": "moyo",
+  "versusTextCoin": "sarafu",
+  "versusTextDiamond": "almasi",
+  "versusTextClover": "karafuu",
+  "versusTextCrown": "taji",
+  "versusTextSpade": "jembe",
+  "versusTextUp": "Juu",
+  "versusTextDown": "Chini",
+  "versusTextPongField": "Picha ya Pong. Telezesha pedi ya juu au ya chini kwa mlalo.",
+  "versusTextRockPaper": "Mwamba, karatasi, mkasi",
+  "versusTextOddsEvens": "Odds au evens",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "Retro Pong",
+  "versusTextMemory": "Kumbukumbu",
+  "versusTextThumbWar": "Vita vya kidole gumba",
+  "versusTextStaring": "Mashindano ya nyota",
+  "versusTextHighFive": "Duwa ya Reflex",
+  "versusTextRockPaperInfo": "Kwenye tatu, zote zinaonyesha mwamba, karatasi au mkasi. Ushindi bora kati ya tatu.",
+  "versusTextOddsEvensInfo": "Chagua isiyo ya kawaida au hata, kisha kila moja ionyeshe vidole 0 hadi 5 kwa wakati mmoja. Waongeze ili kupata mshindi.",
+  "versusTextThumbWarInfo": "Funga mikono na ujaribu kubandika kidole gumba cha mchezaji mwingine kwa sekunde tatu.",
+  "versusTextStaringInfo": "Tazama kila mmoja kwa macho. Wa kwanza kupepesa macho au kucheka hushindwa.",
+  "versusTextHighFiveInfo": "Nyoosha mikono yako. Jaribu kugonga mkono wa mchezaji mwingine kabla ya kuuondoa. Badilisha majukumu baada ya kila jaribio.",
+  "versusTextTurn": "Geuka:",
+  "versusTextWins": "mafanikio!",
+  "versusTextDraw": "Chora!",
+  "versusTextMemoryInfo": "Tafuta jozi zinazolingana. Mechi inakupa zamu nyingine.",
+  "versusTextPongInfo": "Kila mchezaji anadhibiti kasia mwishoni mwa simu. Alama ya kwanza hadi 3 inashinda.",
+  "versusTextAgain": "Cheza tena",
+  "versusTextAtLeastTwo": "Ongeza angalau wachezaji wawili wa kucheza dhidi ya.",
+  "versusTextClose": "Funga",
+  "versusTextLeft": "Kushoto",
+  "versusTextRight": "Sawa",
+  "versusTextPoker": "5-Kadi Chora Poker",
+  "versusTextPokerIntro": "Kila mchezaji anapata kadi tano na anaweza kuchukua nafasi ya hadi tatu. Mkono bora hushinda. Pitisha simu kati ya zamu.",
+  "versusTextPokerPass": "Pitisha simu kwa mchezaji aliyetajwa. Ni wao tu wanapaswa kufunua mikono yao.",
+  "versusTextPokerReveal": "Fichua kadi zangu",
+  "versusTextPokerSelection": "Chagua hadi kadi tatu za kubadilisha, au uhifadhi zote tano.",
+  "versusTextPokerDraw": "Thibitisha mkono",
+  "versusTextCardRank": "cheo",
+  "versusTextAssetError": "Imeshindwa kupakia picha za kadi.",
+  "versusTextWanted": "Alitaka",
+  "versusTextWantedInfo": "Tafuta ikoni 3 zinazolingana kati ya picha 35 zinazosonga kwenye uwanja wako mwenyewe. Kwanza kupata ushindi wote 3. Baada ya sekunde 20, alama ya juu inashinda; alama sawa ni sare.",
+  "versusTextWantedFind": "Tafuta",
+  "versusTextWantedItem": "Picha inayosonga",
+  "versusTextArmWrestle": "Mieleka ya mkono",
+  "versusTextArmWrestleInfo": "Weka viwiko vyako kwenye meza thabiti, funga mikono na ujaribu kupunguza mkono wa mchezaji mwingine. Acha mara moja ikiwa huumiza.",
+  "versusTextTapRace": "Gusa sprint",
+  "versusTextTapRaceInfo": "Wachezaji wote wawili wanagonga kitufe chao wenyewe haraka iwezekanavyo kwa sekunde 10. Alama ya juu zaidi inashinda.",
+  "versusTextTap": "BOMBA!",
+  "versusTextTrafficLight": "Taa ya trafiki",
+  "versusTextTrafficLightInfo": "Subiri kijani kibichi, kisha uguse kitufe chako mwenyewe. Gonga wakati nyekundu ni mwanzo wa uwongo na hupotea. Mwitikio wa haraka hushinda.",
+  "versusTextLightWait": "SUBIRI",
+  "versusTextLightNow": "NENDA!",
+  "versusTextLightPress": "BOMBA!",
+  "versusTextLightFalseStart": "Mwanzo wa uwongo",
+  "versusTextLightNoReaction": "Hakuna majibu",
+  "versusTextLightFinished": "Imekamilika",
+  "versusTextPerfectTimer": "Stopwatch kamili",
+  "versusTextPerfectTimerInfo": "Kila mchezaji anajaribu kwa siri kusimamisha kipima muda kwa sekunde 5,000 haswa. Pitisha simu kati ya zamu. Mafanikio ya karibu zaidi.",
+  "versusTextClockPass": "Pitisha simu kwa",
+  "versusTextClockStart": "Anza kipima muda",
+  "versusTextClockStop": "SIMAMA!",
+  "versusTextClockTarget": "Lengo: 5.000 s",
+  "versusTextClockRunning": "Muda umefichwa. Acha kwa karibu iwezekanavyo hadi sekunde tano.",
+  "versusTextDanceDuel": "Vita vya ngoma",
+  "versusTextDanceDuelInfo": "Wote wanacheza kwa sekunde 20 kwa wimbo au mdundo uliochaguliwa na kikundi. Kila mtu mwingine anachagua mshindi.",
+  "versusTextHigherLower": "Juu au chini",
+  "versusTextHigherLowerInfo": "Chukua zamu na simu. Kila mchezaji anatabiri kama kadi inayofuata itakuwa ya juu au chini, mara tano. Ace ni ya juu zaidi; utabiri sahihi zaidi mafanikio.",
+  "versusTextHigher": "Juu zaidi",
+  "versusTextLower": "Chini",
+  "versusTextHigherPass": "Pitisha simu kwa",
+  "versusTextHigherReady": "Onyesha kadi yangu",
+  "versusTextHigherProgress": "Utabiri",
+  "versusTextHigherCorrect": "Sahihi!",
+  "versusTextHigherWrong": "Sio kabisa!",
+  "versusTextHigherContinue": "Kadi inayofuata",
+  "versusTextCardMatch": "Kadi zinazolingana",
+  "versusTextCardMatchInfo": "Tazama kadi mbili kwa sekunde 20. Wakati zote zinaonyesha thamani sawa, gusa kitufe chako kabla ya mchezaji mwingine. Mguso sahihi wa kwanza hupata pointi 1; kugonga wakati maadili yanatofautiana gharama ya pointi 1. Ushindi wa alama za juu zaidi.",
+  "versusTextCardMatchTap": "MECHI!",
+  "versusTextCardMatchRound": "Jozi",
+  "versusTextCardMatchCorrect": "Sahihi! +1",
+  "versusTextCardMatchFalse": "Si sahihi! -1",
+  "versusTextPrecision": "Usahihi",
+  "versusTextPrecisionInfo": "Wachezaji wote wawili husimamisha alama zao za kusonga karibu na kituo iwezekanavyo. Una majaribio 3 kila moja na sekunde 15 kwa jumla. Kila jaribio hupata hadi pointi 100; ushindi wa juu kabisa.",
+  "versusTextPrecisionPoints": "pointi",
+  "versusTextPrecisionTarget": "Acha alama inayosonga katikati",
+  "versusTextPrecisionStop": "SIMAMA!",
+  "versusTextPrecisionLast": "Jaribio la mwisho",
+  "versusTextPrecisionAttempt": "Jaribio",
+  "versusTextFashionShow": "Pambano la Catwalk",
+  "versusTextFashionShowInfo": "Chukua zamu ya kutembea kwa njia yako halisi ya kurukia ndege. Kila mmoja wenu ana hadi sekunde 20. Kikundi kinapiga kura kwa ajili ya pambano bora zaidi.",
+  "versusTextSquatDuel": "Pigano la squat",
+  "versusTextSquatDuelInfo": "Zote mbili hufanya squats nyingi zinazodhibitiwa iwezekanavyo katika sekunde 20. Hesabu tu squats zilizokamilishwa vizuri; idadi ya juu inashinda. Acha ikiwa unahisi maumivu.",
+  "versusTextPushUpDuel": "Pigano la kusukuma-up",
+  "versusTextPushUpDuelInfo": "Zote mbili hufanya misukumo mingi inayodhibitiwa iwezekanavyo katika sekunde 20. Hesabu tu marudio yaliyokamilishwa vizuri; idadi ya juu inashinda. Acha ikiwa unahisi maumivu.",
+  "versusTextJokeDuel": "Duwa mbaya ya utani",
+  "versusTextJokeDuelInfo": "Chukua zamu ya kusema utani wa kipumbavu bila kucheka. Mchezaji wa kwanza kucheka hupoteza. Ikiwa hakuna mtu anayecheka, kikundi huchagua cha kuchekesha zaidi.",
+  "versusTextFlexibilityDuel": "Duwa ya kubadilika",
+  "versusTextFlexibilityDuelInfo": "Simama kwa magoti ya moja kwa moja na jaribu kugusa vidole vyako. Mchezaji anayefika mbali zaidi bila kupiga magoti atashinda. Usilazimishe kunyoosha.",
+  "versusTextParanormalStoryDuel": "Hadithi zisizo za kawaida",
+  "versusTextParanormalStoryDuelInfo": "Kila mchezaji anashiriki hadithi yake ya ajabu ya ajabu au ya ajabu. Kikundi kinapigia kura hadithi ya kuvutia zaidi.",
+  "versusTextTwerkDuel": "Twerk duwa",
+  "versusTextTwerkDuelInfo": "Wachezaji wote wawili wanacheza ngoma fupi ya twerk. Kikundi kinapigia kura utendakazi asilia zaidi; kujiunga ni hiari.",
+  "versusTextObjectFlirtDuel": "Duwa ya hirizi ya kitu",
+  "versusTextObjectFlirtDuelInfo": "Kila mchezaji hutoa pongezi za kucheza na za ubunifu kwa kitu kisicho hai, kama vile taa au mto. Kikundi kinapigia kura utendaji wa kuchekesha zaidi.",
+  "versusTextFloorRaceDuel": "Mbio za sakafu",
+  "versusTextFloorRaceDuelInfo": "Kwenye sakafu iliyo wazi na salama, wote wawili hulala chini na miguu pamoja na mikono kando ya mwili. Mbio hadi kwenye mstari wa kumaliza uliokubaliwa ulio karibu bila kusimama. Acha ikiwa haufurahii.",
+  "versusTextTeamsRepresentative": "Kila timu inachagua mwakilishi wa kushindana katika ****",
+  "versusTextTeamsSelectRepresentative": "Chagua mwakilishi kutoka kwa kila timu",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Kawaida",
+  "impostorTextUndercover": "Kisiri",
+  "impostorTextImpostor": "Laghai",
+  "impostorTextSetUpGame": "Panga mchezo",
+  "impostorTextPlayerCount": "Wachezaji {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Walaghai: madhubuti chini ya nusu. Walaghai na wafichaji kwa pamoja: angalau nusu ya wachezaji.",
+  "impostorTextAtLeastThree": "Angalau wachezaji 3 wanahitajika.",
+  "impostorTextImpostorCounter": "Wadanganyifu (hakuna neno)",
+  "impostorTextUndercoverCounter": "Kifuniko (neno sawa)",
+  "impostorTextUndercoverInfo": "Mchezaji wa siri anaona neno tofauti na hajui jukumu lao.",
+  "impostorTextKeyWords": "Maneno muhimu",
+  "impostorTextKeyWordsInfo": "Upeo wa neno moja muhimu kwa kila raia wawili wa kawaida (hadi watatu). Maneno yanasambazwa: kila mchezaji anapokea kadi moja tu.",
+  "impostorTextSecretVoting": "Upigaji kura wa siri",
+  "impostorTextSecretVotingInfo": "Kila mchezaji hupiga kura kwa faragha.",
+  "impostorTextMultipleRounds": "Raundi nyingi za kupiga kura",
+  "impostorTextMultipleRoundsInfo": "Rudia hadi walaghai wote wapatikane au wawe sawa na idadi ya wachezaji wengine waliobaki.",
+  "impostorTextStartGame": "Anza mchezo",
+  "impostorTextBeginDiscussion": "Anza mjadala",
+  "impostorTextNextPlayer": "Mchezaji anayefuata",
+  "impostorTextPassTo": "Pitia kwa",
+  "impostorTextSecretCard": "Kadi yako ya siri",
+  "impostorTextHideCard": "Ficha kadi",
+  "impostorTextRevealCard": "Onyesha kadi",
+  "impostorTextImpostorCard": "Wewe ndiye mdanganyifu. Usijifichue!",
+  "impostorTextRoundNumber": "Mzunguko {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Wakati wa kutoa vidokezo!",
+  "impostorTextFirstToSpeak": "Wa kwanza kuongea",
+  "impostorTextDescribeWords": "Eleza maneno bila kusema moja kwa moja. Tafuta ni nani anayejifanya.",
+  "impostorTextStartSecretVoting": "Anza kupiga kura kwa siri",
+  "impostorTextManualVotingInfo": "Amueni jinsi ya kujipigia kura wenyewe. Programu haitakusanya kura hizo.",
+  "impostorTextFinishRevealRoles": "Maliza na onyesha majukumu",
+  "impostorTextPassVoter": "Peana kifaa kwa mpiga kura. Hakuna mtu mwingine anayepaswa kuona chaguo.",
+  "impostorTextShowCandidates": "Onyesha wagombea",
+  "impostorTextChooseElimination": "Chagua nani wa kuondoa. Huwezi kujipigia kura.",
+  "impostorTextConfirmVote": "Thibitisha kura",
+  "impostorTextVotingResults": "Matokeo ya kupiga kura",
+  "impostorTextVotesCount": "kura {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Tie: hakuna mtu anayeondolewa.",
+  "impostorTextEliminatedPlayer": "Mchezaji aliyeondolewa",
+  "impostorTextRoleValue": "Jukumu: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Piga kura tena",
+  "impostorTextNextRound": "Raundi inayofuata",
+  "impostorTextSeeFinalResult": "Tazama matokeo ya mwisho",
+  "impostorTextAllImpostorsFound": "Walaghai wote walipatikana!",
+  "impostorTextImpostorsWin": "Walaghai ni sawa au wanazidi wachezaji waliobaki.",
+  "impostorTextVotingComplete": "Upigaji kura umekamilika.",
+  "impostorTextGameOver": "Mchezo umekwisha",
+  "impostorTextEveryonesRoles": "Majukumu ya kila mtu",
+  "impostorTextNewGame": "Mchezo mpya",
+  "impostorTextStartError": "Haikuweza kuanza mchezo. Angalia mipangilio.",
+  "gameImpostor": "Laghai",
+  "horseRaceProgressA11y": "{suit}: hatua ya {position} kati ya {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Kila mchezaji anapata karata mbili. Vuta karata zaidi au simama. Jumla kubwa zaidi isiyozidi 21 inashinda.",
+  "versusTextBlackjackHit": "Vuta karata",
+  "versusTextBlackjackStand": "Simama",
+  "versusTextDiceDuel": "Dueli ya kete",
+  "versusTextDiceDuelInfo": "Kila mchezaji anarusha kete moja. Nambari kubwa zaidi inashinda; zikilingana ni sare.",
+  "versusTextDiceRoll": "Rusha kete",
+  "equiposMode": "Timu",
+  "impostorTextHideBeforePass": "Ficha kadi kabla ya kupitisha kifaa.",
+  "impostorTextTapCardPrivately": "Gonga kadi ili kuifichua kwa faragha.",
+  "impostorTextTapToReveal": "Gusa ili kufichua",
+  "achievementTitle_generic_impostor_played": "Mlaghai: Anashukiwa",
+  "achievementDescription_generic_impostor_played": "Cheza Mlaghai mara moja.",
+  "achievementTitle_generic_versus_played": "Pambano: Pambano la kwanza",
+  "achievementDescription_generic_versus_played": "Cheza Pambano mara moja.",
+  "achievementTitle_impostor_100": "Mlaghai: Bingwa wa udanganyifu",
+  "achievementDescription_impostor_100": "Gundua maneno 100 tofauti ya wachezaji wa kawaida katika Mlaghai.",
+  "achievementTitle_impostor_all": "Mlaghai: Gwiji",
+  "achievementDescription_impostor_all": "Gundua maneno yote ya wachezaji wa kawaida katika Mlaghai.",
+  "achievementTitle_halloween_jokers": "Joka nne za mwisho wa dunia",
+  "achievementDescription_halloween_jokers": "Gundua kadi zote nne za joka za Halloween kutoka mafungu yote mawili.",
+  "achievementTitle_christmas_list_switch": "Krismasi: Kutoka orodha moja hadi nyingine",
+  "achievementDescription_christmas_list_switch": "Hamisha mchezaji kati ya orodha za watoto watiifu na watukutu za Baba Krismasi wakati wa Krismasi.",
+  "achievementTitle_easter_eggs": "Pasaka: Mwindaji wa mayai",
+  "achievementDescription_easter_eggs": "Tafuta mayai yote saba ya Pasaka yaliyofichwa.",
+  "achievementEasterEgg": "Yai la Pasaka lililofichwa"
+}

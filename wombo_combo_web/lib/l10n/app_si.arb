@@ -1,0 +1,569 @@
+{
+  "@@locale": "si",
+  "enterName": "කරුණාකර නමක් ඇතුළත් කරන්න",
+  "duplicateName": "මෙම නම දැනටමත් තිබේ",
+  "nameTooLong": "නම අක්ෂර 15කට වඩා දිගු විය නොහැක",
+  "gameYoNunca": "මම කවදාවත්...",
+  "gameMostLikely": "වැඩිම ඉඩක් තියෙන්නේ කාටද?",
+  "gameTerribleDecisions": "භයානක තේරීම්",
+  "gameHorseRace": "අශ්ව තරඟය",
+  "gameTruthDare": "සත්‍යය හෝ අභියෝගය",
+  "game321Drink": "3, 2, 1... බොන්න!",
+  "gameDrinkRoulette": "බීම රූලට්",
+  "adultWarning": "මෙම යෙදුමේ වැඩිහිටි තේමා සහ මත්පැන් පිළිබඳ සඳහන් කිරීම් ඇත. වැඩිහිටියන් සඳහා පමණි",
+  "addNamesHint": "නම් එක් කරන්න",
+  "add": "එක් කරන්න",
+  "addNamesUnlockModes": "තවත් ක්‍රීඩා මාදිලි, අභියෝග සහ ප්‍රශ්න විවෘත කිරීමට ක්‍රීඩකයන් එක් කරන්න",
+  "discards": "ඉවතලූ කාඩ්",
+  "empty": "හිස්",
+  "placeYourBets": "ඔබේ ඔට්ටු දාන්න!",
+  "deck": "කාඩ් ගොඩ",
+  "deckCards": "{count, plural, =0{කාඩ් 0} =1{කාඩ් 1} other{කාඩ් {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "නැවත ක්‍රීඩා කරන්න",
+  "drawCard": "කාඩ් එකක් අදින්න",
+  "raceAboutToStart": "තරඟය දැන් පටන් ගන්නවා!",
+  "betOnWinningHorse": "දිනයි කියලා හිතන අශ්වයාට ඔට්ටුවක් දාන්න",
+  "startRace": "තරඟය අරඹන්න",
+  "back": "ආපසු",
+  "suitOros": "කාසි",
+  "suitCopas": "කුසලාන",
+  "suitEspadas": "කඩු",
+  "suitBastos": "දණ්ඩ",
+  "turnOf": "වාරය:",
+  "drinkForEachMissing": "මඟහැරුණු එකකට එක බොන්න",
+  "nextPlayer": "ඊළඟ ක්‍රීඩකයා",
+  "thoseWhoDidDrink": "ඒක කරපු අය හෝ තමන්ට ඒක කරලා තියෙන අය බොන්න! 🍻",
+  "yoNuncaUpper": "මම කවදාවත්...",
+  "mostLikelyUpper": "වැඩිම ඉඩක් තියෙන්නේ කාටද?",
+  "whatDoYouPreferUpper": "ඔයා කැමති මොකටද?",
+  "choose": "තෝරන්න:",
+  "truthUpper": "සත්‍යය",
+  "dareUpper": "අභියෝගය",
+  "playersLabel": "ක්‍රීඩකයන්:",
+  "nextChallenge": "ඊළඟ අභියෝගය",
+  "viewTeams": "කණ්ඩායම් බලන්න",
+  "teams": "කණ්ඩායම්",
+  "blueTeam": "නිල් කණ්ඩායම",
+  "redTeam": "රතු කණ්ඩායම",
+  "managePlayers": "ක්‍රීඩකයන් කළමනාකරණය",
+  "managePlayersButton": "ක්‍රීඩකයන් කළමනාකරණය",
+  "playerNameHint": "ක්‍රීඩක නම",
+  "currentPlayers": "වත්මන් ක්‍රීඩකයන් ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "වෙනස්කම් ස්වයංක්‍රීයව සුරැකේ",
+  "playersReady": "{count, plural, =1{ක්‍රීඩකයෙක් සූදානම්} other{ක්‍රීඩකයන් {count} සූදානම්}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "නීතිය",
+  "cellChallengeTitle": "අභියෝගය",
+  "cellGeekQuestionTitle": "ගීක් ප්‍රශ්නය",
+  "everyoneAnswers": "හැමෝම පිළිතුරු දෙයි",
+  "selectedPlayerDrinks": "තෝරාගත් ක්‍රීඩකයා බොන්න",
+  "truthTitle": "සත්‍යය",
+  "everyoneFinishesDrink": "හැමෝම තමන්ගේ බීම ඉවර කරන්න!",
+  "drinkTitle": "බොන්න!",
+  "cheers": "චියර්ස් 🍻",
+  "drinkActionTitle": "බොන්න!",
+  "preferenceTitle": "ඔයා කැමති මොකටද?",
+  "preferenceExplanation": "හැමෝම පිළිතුරු දෙයි, අඩු පිරිස බොන්න",
+  "communistRoundContent": "කොමියුනිස්ට් වටය ☭: එක් ක්‍රීඩකයෙක් බොන්න ඕන නම් හැමෝම බොන්න",
+  "communistRoundTitle": "කොමියුනිස්ට් වටය!",
+  "everyoneDrinks": "හැමෝම බොන්න!",
+  "cellLabel": "කොටුව:",
+  "wait": "ඉන්න...",
+  "tapDiceToRoll": "ඩයිස් එක තට්ටු කරන්න\nවිසි කිරීමට",
+  "tapAnywhereToContinue": "දිගටම යන්න ඕන තැනක තට්ටු කරන්න",
+  "cellNumber": "කොටුව {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "ටයිමරය අරඹන්න",
+  "secondsRemaining": "තත්පර ඉතිරි",
+  "skipTimer": "ටයිමරය මඟහරින්න",
+  "timeUp": "වෙලාව ඉවරයි!",
+  "continueButton": "දිගටම",
+  "congratulations": "සුබ පැතුම්!",
+  "playerWon": "{player} ක්‍රීඩාව දිනුවා",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Combo ක්‍රීඩා කළාට ස්තූතියි!",
+  "noBetsYet": "තවම ඔට්ටු නැහැ",
+  "myBets": "මගේ ඔට්ටු:",
+  "rouletteRed": "රතු",
+  "rouletteBlack": "කළු",
+  "rouletteGreen": "කොළ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "ඉරට්ටේ",
+  "rouletteOdd": "ඔත්තේ",
+  "rouletteFirstDozen": "පළමු දුසිම",
+  "rouletteSecondDozen": "දෙවන දුසිම",
+  "rouletteThirdDozen": "තුන්වන දුසිම",
+  "rouletteColumnOne": "තීරුව 1",
+  "rouletteColumnTwo": "තීරුව 2",
+  "rouletteColumnThree": "තීරුව 3",
+  "roulettePayoutTwoToOne": "2 ට 1",
+  "rouletteRedUpper": "රතු",
+  "rouletteBlackUpper": "කළු",
+  "rouletteEvenUpper": "ඉරට්ටේ",
+  "rouletteOddUpper": "ඔත්තේ",
+  "sipCount": "{count, plural, =1{උගුරක් 1} other{උගුරු {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{වීදුරුවක් 1} other{වීදුරු {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{බෙදන්න උගුරක් 1 දිනයි} other{බෙදන්න උගුරු {count} දිනයි}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{උගුරක් 1 බොන්න} other{උගුරු {count} බොන්න}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{බෙදන්න වීදුරුවක් 1 දිනයි} other{බෙදන්න වීදුරු {count} දිනයි}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{වීදුරුවක් 1 බොන්න} other{වීදුරු {count} බොන්න}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "වෙනසක් නැහැ",
+  "betCount": "{count, plural, =1{ඔට්ටුවක් 1} other{ඔට්ටු {count}}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "පළමු ක්‍රීඩකයා",
+  "previous": "පෙර",
+  "lastPlayer": "අවසාන ක්‍රීඩකයා",
+  "next": "ඊළඟ",
+  "spinRoulette": "රූලට් කරකවන්න",
+  "rouletteResult": "රූලට් ප්‍රතිඵලය",
+  "rouletteColorResult": "වර්ණය: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "මඟහැරීමට තට්ටු කරන්න",
+  "homeWidgetFirstLaunch": "විජට් එක සක්‍රීය කිරීමට යෙදුම එක් වරක් විවෘත කරන්න",
+  "bugReportTitle": "දෝෂයක් වාර්තා කරන්න",
+  "bugReportTypeLabel": "දෝෂ වර්ගය",
+  "bugReportCategoryTranslation": "පරිවර්තනය",
+  "bugReportCategoryFunctionality": "ක්‍රියාකාරීත්වය",
+  "bugReportCategoryOther": "වෙනත්",
+  "bugReportAdditionalInfoLabel": "අමතර තොරතුරු",
+  "bugReportAdditionalInfoHint": "මොකක්ද සිදු වුණේ? ඔබ බලාපොරොත්තු වූයේ කුමක්ද?",
+  "bugReportDiagnosticsNote": "වත්මන් තිරයේ තාක්ෂණික දත්ත ස්වයංක්‍රීයව ඇතුළත් වේ. ක්‍රීඩකයන්ගේ නම් ඇතුළත් නොවේ.",
+  "bugReportSend": "වාර්තාව යවන්න",
+  "bugReportSending": "යවමින්…",
+  "bugReportSent": "වාර්තාව සාර්ථකව යවන ලදී",
+  "bugReportSendFailedCopied": "යැවිය නොහැකි විය. වාර්තාව ක්ලිප්බෝඩ් එකට පිටපත් කරන ලදී.",
+  "bugReportSendFailed": "වාර්තාව යැවිය නොහැකි විය",
+  "supportOnlineProjects": "මගේ ව්‍යාපෘති මාර්ගගතව පවත්වා ගැනීමට ඔබට මට උදව් කළ හැකිය!",
+  "supportOtherProjects": "වෙනත් ව්‍යාපෘති",
+  "enableDarkMode": "අඳුරු ප්‍රකාරය සක්‍රිය කරන්න",
+  "disableDarkMode": "අඳුරු ප්‍රකාරය අක්‍රිය කරන්න",
+  "fortuneWheel": "වාසනා චක්‍රය",
+  "achievementsTitle": "ජයග්රහණ",
+  "achievementsRefreshProgress": "ප්‍රගතිය නැවුම් කරන්න",
+  "achievementsLoadError": "ප්‍රගතිය පූරණය කළ නොහැකි විය.",
+  "achievementsCount": "{completed} හි {total} අගුලු හරින ලදී",
+  "achievementsUnlocked": "අගුලු හරින ලදී",
+  "achievementsLocked": "අගුලු දමා ඇත",
+  "achievementsPlayUnavailable": "Google Play Games නොමැත. ඔබට ඔබගේ ජයග්‍රහණ මෙහි නැරඹිය හැක.",
+  "supportOpenLinkFailed": "සබැඳිය විවෘත කිරීමට නොහැකි විය.",
+  "supportProjectTooltip": "ව්‍යාපෘතියට සහයෝගය දෙන්න",
+  "privacyOptionsTooltip": "රහස්‍යතා විකල්ප",
+  "volumeTooltip": "පරිමාව",
+  "gameBoardNotConfigured": "දෝෂය: පුවරුව වින්‍යාස කර නැත",
+  "webLoadGamesFailed": "ක්‍රීඩා පූරණය කළ නොහැකි විය. ඔබගේ සම්බන්ධතාවය පරීක්ෂා කරන්න.",
+  "appStartupFailed": "ආරම්භ කිරීමට නොහැකි විය Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo නීති පොත",
+  "achievementDescription_wombo_combo_rulebook": "සෑම රීතියක්ම සොයා ගන්න.",
+  "achievementTitle_team_challenge_champion": "කණ්ඩායම් අභියෝග ශූරයා",
+  "achievementDescription_team_challenge_champion": "සෑම කණ්ඩායම් අභියෝගයක්ම සොයා ගන්න.",
+  "achievementTitle_terrible_decisions_expert": "භයානක තීරණ විශේෂඥ",
+  "achievementDescription_terrible_decisions_expert": "සෑම භයානක තීරණයක්ම සොයා ගන්න.",
+  "achievementTitle_truth_seeker": "සත්‍ය හෝ නිර්භීත: සත්‍ය සොයන්නා",
+  "achievementDescription_truth_seeker": "සෑම සත්‍යයක්ම සොයා ගන්න.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo ගීක්",
+  "achievementDescription_wombo_combo_geek": "සෑම ගීක් ප්‍රශ්නයක්ම සොයා ගන්න.",
+  "achievementTitle_most_likely_legend": "බොහෝ දුරට ඉඩ ඇති පුරාවෘත්තය",
+  "achievementDescription_most_likely_legend": "බොහෝ දුරට ඉඩ ඇති සෑම විමසුමක්ම සොයා ගන්න.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bottoms Up",
+  "achievementDescription_wombo_combo_bottoms_up": "සෑම බීම ප්‍රමාදයක්ම සොයා ගන්න.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo ශූරයා",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo ක්‍රීඩාවක් අවසන් කරන්න.",
+  "achievementTitle_roulette_place_your_bets": "Roulette: ඔබේ ඔට්ටු තබන්න",
+  "achievementDescription_roulette_place_your_bets": "රූලට් එක වරක් සෙල්ලම් කරන්න.",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: සූදුවේ මාස්ටර්",
+  "achievementDescription_roulette_master_of_gambling": "බිංදුව මත රුවල්ට් ඔට්ටුවක් දිනා ගන්න.",
+  "achievementTitle_daredevil_100": "සත්යය හෝ නිර්භීතකම: Daredevil",
+  "achievementDescription_daredevil_100": "නිර්භීත 100 ක් සොයා ගන්න.",
+  "achievementTitle_daredevil_all": "සත්‍ය හෝ නිර්භීත: Daredevil II",
+  "achievementDescription_daredevil_all": "සෑම නිර්භීතකම සොයා ගන්න.",
+  "achievementTitle_countdown_100": "3 2 1 බීම: රුකී",
+  "achievementDescription_countdown_100": "ගණන් කිරීමේ විමසුම් 100 ක් සොයා ගන්න.",
+  "achievementTitle_countdown_300": "3 2 1 බීම: විශේෂඥ",
+  "achievementDescription_countdown_300": "ගණන් කිරීමේ විමසුම් 300 ක් සොයා ගන්න.",
+  "achievementTitle_countdown_all": "3 2 1 බීම: පුරාවෘත්තය",
+  "achievementDescription_countdown_all": "සෑම ගණන් කිරීමේ විමසුමක්ම සොයා ගන්න.",
+  "achievementTitle_never_100": "මම කවදාවත් නැහැ: රුකී",
+  "achievementDescription_never_100": "ඩිස්කවර් 100 Never Have I Ever prompts.",
+  "achievementTitle_never_300": "මම කවදාවත් නැහැ: නිතිපතා",
+  "achievementDescription_never_300": "Discover 300 Never Have I Ever prompts.",
+  "achievementTitle_never_500": "මම කවදාවත් නැහැ: විශේෂඥ",
+  "achievementDescription_never_500": "සොයා ගන්න 500 Never Have I Ever prompts.",
+  "achievementTitle_never_all": "මම කවදාවත් නැහැ: පුරාවෘත්තය",
+  "achievementDescription_never_all": "සෑම Never Have I Ever prompt එකක්ම සොයා ගන්න.",
+  "achievementTitle_horse_race_played": "අශ්ව රේස්: ආරම්භක රේඛාව",
+  "achievementDescription_horse_race_played": "අශ්ව තරඟයක් ආරම්භ කරන්න.",
+  "achievementTitle_horse_race_four_suits": "අශ්ව රේස්: ඇඳුම් හතරක්",
+  "achievementDescription_horse_race_four_suits": "එක් එක් සූට් හතරෙන් ජය ගන්න.",
+  "achievementTitle_generic_never_played": "මම කවදාවත් නැහැ: පළමු වටය",
+  "achievementDescription_generic_never_played": "Play Never Have I Ever.",
+  "achievementTitle_generic_most_likely_played": "බොහෝ දුරට ඉඩ ඇත: පළමු තේරීම",
+  "achievementDescription_generic_most_likely_played": "බොහෝ දුරට සෙල්ලම් කරන්න.",
+  "achievementTitle_generic_terrible_played": "භයානක තීරණ: දැඩි තේරීම",
+  "achievementDescription_generic_terrible_played": "භයානක තීරණ සෙල්ලම් කරන්න.",
+  "achievementTitle_generic_truth_dare_played": "සත්‍යය හෝ නිර්භීතකම: ඔබේ චලනය",
+  "achievementDescription_generic_truth_dare_played": "Truth or Dare සෙල්ලම් කරන්න.",
+  "achievementTitle_generic_321_played": "3 2 1 බීම: ගණන් කිරීම ආරම්භ විය",
+  "achievementDescription_generic_321_played": "සෙල්ලම් කරන්න 3 2 1.",
+  "achievementTitle_generic_teams_played": "කණ්ඩායම් අභියෝග: කණ්ඩායම් ක්‍රීඩකයා",
+  "achievementDescription_generic_teams_played": "කණ්ඩායම් අභියෝග ක්‍රීඩා කරන්න.",
+  "achievementTitle_generic_all_played": "පක්ෂ මාදිලි ගවේෂකය",
+  "achievementDescription_generic_all_played": "සාද ක්‍රීඩා ආකාර අටම ක්‍රීඩා කරන්න.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "එදිරිව",
+  "versusTextStart": "ආරම්භ කරන්න",
+  "versusTextBetPrompt": "ඔබ හිතන්නේ කවුරු දිනයිද? ඔබේ ඔට්ටු අල්ලන්න!",
+  "versusTextTicTacToeInfo": "මාරුවෙන් මාරුවට. ජයග්‍රහණය සඳහා තුනේ රේඛාවක් සාදන්න.",
+  "versusTextCell": "චතුරස්රය",
+  "versusTextEmptyCell": "හිස්",
+  "versusTextCard": "කාඩ්පත",
+  "versusTextFaceDown": "මුහුණ පහතට",
+  "versusTextMatched": "ගැලපුනා",
+  "versusTextHeart": "හදවත",
+  "versusTextCoin": "කාසිය",
+  "versusTextDiamond": "දියමන්ති",
+  "versusTextClover": "Clover",
+  "versusTextCrown": "ඔටුන්න",
+  "versusTextSpade": "ස්පේඩ්",
+  "versusTextUp": "ඉහළට",
+  "versusTextDown": "පහළට",
+  "versusTextPongField": "පෝට්රේට් පොං. ඉහළ හෝ පහළ පැඩලය තිරස් අතට තල්ලු කරන්න.",
+  "versusTextRockPaper": "පාෂාණ, කඩදාසි, කතුර",
+  "versusTextOddsEvens": "ඔත්තේ හෝ ඉරට්ටේ",
+  "versusTextTicTacToe": "ටික්-ටැක්-ටෝ",
+  "versusTextPong": "රෙට්රෝ පොං",
+  "versusTextMemory": "මතකය",
+  "versusTextThumbWar": "මාපටැඟිල්ල යුද්ධය",
+  "versusTextStaring": "බලා සිටීමේ තරඟය",
+  "versusTextHighFive": "Reflex ද්වන්ධ සටන",
+  "versusTextRockPaperInfo": "තුනේ, දෙකම පාෂාණ, කඩදාසි හෝ කතුර පෙන්වයි. ජයග්‍රහණ තුනෙන් හොඳම.",
+  "versusTextOddsEvensInfo": "ඔත්තේ හෝ ඉරට්ටේ තෝරන්න, ඉන්පසු එක් එක් ඇඟිලි 0 සිට 5 දක්වා එකවර පෙන්වන්න. ජයග්රාහකයා සොයා ගැනීමට ඒවා එකතු කරන්න.",
+  "versusTextThumbWarInfo": "අත් අගුළු දමා තත්පර තුනක් අනෙක් ක්‍රීඩකයාගේ මාපටැඟිල්ල ඇලවීමට උත්සාහ කරන්න.",
+  "versusTextStaringInfo": "එකිනෙකාගේ ඇස් දෙස බලන්න. මුලින්ම ඇසිපිය හෙළන හෝ සිනාසෙන තැනැත්තා අහිමි වේ.",
+  "versusTextHighFiveInfo": "ඔබේ දෑත් දිගු කරන්න. අනෙක් ක්‍රීඩකයාගේ අත ඉවතට ඇද දැමීමට පෙර තට්ටු කිරීමට උත්සාහ කරන්න. එක් එක් උත්සාහයෙන් පසු භූමිකාවන් මාරු කරන්න.",
+  "versusTextTurn": "හැරවීම:",
+  "versusTextWins": "ජය!",
+  "versusTextDraw": "අඳින්න!",
+  "versusTextMemoryInfo": "ගැලපෙන යුගල සොයන්න. තරඟයක් ඔබට තවත් හැරීමක් ලබා දෙයි.",
+  "versusTextPongInfo": "සෑම ක්‍රීඩකයෙක්ම තම දුරකථනයේ කෙළවරේ ඇති පැඩලය පාලනය කරයි. පළමු සිට ලකුණු 3 දක්වා ජය.",
+  "versusTextAgain": "නැවත සෙල්ලම් කරන්න",
+  "versusTextAtLeastTwo": "එදිරිව ක්‍රීඩා කිරීමට අවම වශයෙන් ක්‍රීඩකයින් දෙදෙනෙකු වත් එක් කරන්න.",
+  "versusTextClose": "වසන්න",
+  "versusTextLeft": "වම",
+  "versusTextRight": "හරි",
+  "versusTextPoker": "5-කාඩ් ඩ්‍රෝ පෝකර්",
+  "versusTextPokerIntro": "සෑම ක්‍රීඩකයෙකුටම කාඩ්පත් පහක් ලැබෙන අතර තුනක් දක්වා ප්‍රතිස්ථාපනය කළ හැක. හොඳම අත දිනයි. හැරීම් අතර දුරකථනය යවන්න.",
+  "versusTextPokerPass": "නම් කරන ලද ක්‍රීඩකයාට දුරකථනය ලබා දෙන්න. ඔවුන්ගේ අත හෙළි කළ යුත්තේ ඔවුන් පමණි.",
+  "versusTextPokerReveal": "මගේ කාඩ්පත් හෙළි කරන්න",
+  "versusTextPokerSelection": "ප්‍රතිස්ථාපනය කිරීමට කාඩ්පත් තුනක් දක්වා තෝරන්න, නැතහොත් පහම තබා ගන්න.",
+  "versusTextPokerDraw": "අත තහවුරු කරන්න",
+  "versusTextCardRank": "නිලය",
+  "versusTextAssetError": "කාඩ්පත් පින්තූර පූරණය කළ නොහැක.",
+  "versusTextWanted": "අවශ්යයි",
+  "versusTextWantedInfo": "ඔබේම ක්ෂේත්‍රයේ චලනය වන රූප 35ක් අතර ගැලපෙන අයිකන 3ක් සොයා ගන්න. මුලින්ම ජයග්‍රහණ 3ම හොයාගන්න. තත්පර 20 කට පසු, වැඩි ලකුණු දිනා ගනී; සමාන ලකුණු දිනුම් ඇදීමක් වේ.",
+  "versusTextWantedFind": "සොයන්න",
+  "versusTextWantedItem": "චලනය වන රූපය",
+  "versusTextArmWrestle": "අත් පොර",
+  "versusTextArmWrestleInfo": "ඔබේ වැලමිට ස්ථාවර මේසයක් මත තබා, අත් අල්ලාගෙන අනෙක් ක්‍රීඩකයාගේ අත පහත් කිරීමට උත්සාහ කරන්න. එය රිදෙනවා නම් වහාම නවත්වන්න.",
+  "versusTextTapRace": "ස්ප්‍රින්ට් තට්ටු කරන්න",
+  "versusTextTapRaceInfo": "ක්‍රීඩකයන් දෙදෙනාම තත්පර 10ක් සඳහා හැකිතාක් වේගයෙන් තමන්ගේ බොත්තම තට්ටු කරයි. වැඩිම ලකුණු දිනා ගනී.",
+  "versusTextTap": "තට්ටු කරන්න!",
+  "versusTextTrafficLight": "රථවාහන ආලෝකය",
+  "versusTextTrafficLightInfo": "කොළ පාටට රැඳී සිටින්න, ඉන්පසු ඔබේම බොත්තම තට්ටු කරන්න. රතු විට තට්ටු කිරීම ව්‍යාජ ආරම්භයක් වන අතර එය අහිමි වේ. වේගවත්ම ප්රතික්රියාව ජය ගනී.",
+  "versusTextLightWait": "ඉන්න",
+  "versusTextLightNow": "යන්න!",
+  "versusTextLightPress": "තට්ටු කරන්න!",
+  "versusTextLightFalseStart": "වැරදි ආරම්භය",
+  "versusTextLightNoReaction": "ප්රතික්රියාවක් නැත",
+  "versusTextLightFinished": "අවසන්",
+  "versusTextPerfectTimer": "පරිපූර්ණ නැවතුම් ඔරලෝසුව",
+  "versusTextPerfectTimerInfo": "සෑම ක්‍රීඩකයෙක්ම රහසිගතව තත්පර 5.000 ට ටයිමරයක් නැවැත්වීමට උත්සාහ කරයි. හැරීම් අතර දුරකථනය යවන්න. සමීපතමයා ජය ගනී.",
+  "versusTextClockPass": "දුරකථනය යවන්න",
+  "versusTextClockStart": "ටයිමරය ආරම්භ කරන්න",
+  "versusTextClockStop": "නවත්වන්න!",
+  "versusTextClockTarget": "ඉලක්කය: තත්පර 5,000",
+  "versusTextClockRunning": "කාලය සැඟවී ඇත. තත්පර පහකට හැකි තරම් සමීපව නතර කරන්න.",
+  "versusTextDanceDuel": "නර්තන සටන",
+  "versusTextDanceDuelInfo": "කණ්ඩායම විසින් තෝරාගත් ගීතයකට හෝ රිද්මයකට දෙදෙනාම තත්පර 20ක් නටති. අනිත් හැමෝම ජයග්‍රාහකයා තෝරනවා.",
+  "versusTextHigherLower": "ඉහළ හෝ පහළ",
+  "versusTextHigherLowerInfo": "දුරකථනයෙන් මාරුවෙන් මාරුවට. සෑම ක්‍රීඩකයෙක්ම ඊළඟ කාඩ්පත ඉහළ හෝ අඩු වේද යන්න පස් වතාවක් පුරෝකථනය කරයි. Ace ඉහළම වේ; වඩාත්ම නිවැරදි අනාවැකි ජය ගනී.",
+  "versusTextHigher": "උසස්",
+  "versusTextLower": "පහත්",
+  "versusTextHigherPass": "දුරකථනය යවන්න",
+  "versusTextHigherReady": "මගේ කාඩ්පත පෙන්වන්න",
+  "versusTextHigherProgress": "අනාවැකිය",
+  "versusTextHigherCorrect": "නිවැරදියි!",
+  "versusTextHigherWrong": "සම්පූර්ණයෙන්ම නොවේ!",
+  "versusTextHigherContinue": "ඊළඟ කාඩ්පත",
+  "versusTextCardMatch": "ගැලපෙන කාඩ්පත්",
+  "versusTextCardMatchInfo": "තත්පර 20 ක් සඳහා කාඩ්පත් දෙක නරඹන්න. දෙකම එකම අගය පෙන්වන විට, අනෙක් ක්‍රීඩකයාට පෙර ඔබේ බොත්තම තට්ටු කරන්න. නිවැරදි පළමු ටැප් එකකින් ලකුණු 1ක් ලැබේ; අගයන් වෙනස් වන විට තට්ටු කිරීම සඳහා ලක්ෂ්‍ය 1ක් වැය වේ. වැඩිම ලකුණු ජයග්‍රහණ.",
+  "versusTextCardMatchTap": "තරගය!",
+  "versusTextCardMatchRound": "යුගල",
+  "versusTextCardMatchCorrect": "නිවැරදියි! +1",
+  "versusTextCardMatchFalse": "වැරදියි! -1",
+  "versusTextPrecision": "නිරවද්යතාව",
+  "versusTextPrecisionInfo": "ක්‍රීඩකයන් දෙදෙනාම තමන්ගේම චලනය වන සලකුණ හැකිතාක් මධ්‍යයට ආසන්නව නතර කරති. ඔබට උත්සාහයන් 3 බැගින් සහ මුළු තත්පර 15ක් ඇත. සෑම උත්සාහයක්ම ලකුණු 100ක් දක්වා උපයයි; ඉහළම මුළු ජයග්රහණ.",
+  "versusTextPrecisionPoints": "ලකුණු",
+  "versusTextPrecisionTarget": "චලනය වන සලකුණ මධ්‍යයේ නවත්වන්න",
+  "versusTextPrecisionStop": "නවත්වන්න!",
+  "versusTextPrecisionLast": "අවසාන උත්සාහය",
+  "versusTextPrecisionAttempt": "උත්සාහය",
+  "versusTextFashionShow": "කැට්වෝක් ද්වන්ධ සටන",
+  "versusTextFashionShowInfo": "ඔබේ මුල්ම ධාවන පථය මාරුවෙන් මාරුවට ගමන් කරන්න. ඔබ එක් එක් තත්පර 20 දක්වා ඇත. කණ්ඩායම හොඳම කැට්වෝක් සඳහා ඡන්දය දෙයි.",
+  "versusTextSquatDuel": "Squat ද්වන්ධ සටන",
+  "versusTextSquatDuelInfo": "දෙකම තත්පර 20 කින් හැකි තරම් පාලිත squats සිදු කරයි. නිවැරදිව සම්පූර්ණ කරන ලද squats පමණක් ගණන් කරන්න; වැඩි සංඛ්යාව ජය ගනී. ඔබට වේදනාවක් දැනෙනවා නම් නවත්වන්න.",
+  "versusTextPushUpDuel": "Push-up ද්වන්ධ සටන",
+  "versusTextPushUpDuelInfo": "දෙකම තත්පර 20 කින් හැකි තරම් පාලිත තල්ලු කිරීම් සිදු කරයි. නිවැරදිව සම්පූර්ණ කරන ලද පුනරාවර්තන පමණක් ගණන් කරන්න; වැඩි සංඛ්යාව ජය ගනී. ඔබට වේදනාවක් දැනෙනවා නම් නවත්වන්න.",
+  "versusTextJokeDuel": "නරක විහිළු ද්වන්ධ සටන",
+  "versusTextJokeDuelInfo": "හිනා නොවී මාරුවෙන් මාරුවට මෝඩ විහිළු කියනවා. සිනාසෙන පළමු ක්‍රීඩකයා පරාජය වේ. දෙදෙනාම සිනාසෙන්නේ නැත්නම්, කණ්ඩායම වඩාත් විනෝදජනක දේ තෝරා ගනී.",
+  "versusTextFlexibilityDuel": "නම්‍යශීලී ද්වන්ධ සටන",
+  "versusTextFlexibilityDuelInfo": "කෙළින් දණින් සිටගෙන ඔබේ ඇඟිලි ස්පර්ශ කිරීමට උත්සාහ කරන්න. දණහිස් නැමීමකින් තොරව වැඩි දුරක් ළඟා වන ක්රීඩකයා ජය ගනී. දිගු කිරීමට බල නොකරන්න.",
+  "versusTextParanormalStoryDuel": "අද්භූත කථා",
+  "versusTextParanormalStoryDuelInfo": "සෑම ක්‍රීඩකයෙක්ම ඔවුන්ගේ අමුතුම අද්භූත හෝ අද්භූත කතාව බෙදා ගනී. කණ්ඩායම වඩාත් ආකර්ෂණීය කතාව සඳහා ඡන්දය දෙයි.",
+  "versusTextTwerkDuel": "ට්වර්ක් ද්වන්ධ සටන",
+  "versusTextTwerkDuelInfo": "ක්‍රීඩකයන් දෙදෙනාම කෙටි නැටුමක් ඉදිරිපත් කරති. කණ්ඩායම වඩාත්ම මුල් කාර්ය සාධනය සඳහා ඡන්දය දෙයි; සම්බන්ධ වීම විකල්ප වේ.",
+  "versusTextObjectFlirtDuel": "වස්තුව ආකර්ශනීය ද්වන්ධ සටන",
+  "versusTextObjectFlirtDuelInfo": "සෑම ක්‍රීඩකයෙක්ම පහනක් හෝ කුෂන් වැනි අජීවී වස්තුවකට සෙල්ලක්කාර, නිර්මාණාත්මක වර්ණනාවක් කරයි. කණ්ඩායම වඩාත් විනෝදජනක කාර්ය සාධනය සඳහා ඡන්දය දෙයි.",
+  "versusTextFloorRaceDuel": "බිම් තරඟය",
+  "versusTextFloorRaceDuelInfo": "පැහැදිලි, ආරක්ෂිත තට්ටුවක් මත, දෙදෙනාම කකුල් එකට සහ දෑත් ශරීරය දිගේ වැතිර සිටිති. සිටගෙන නොසිට ආසන්නයේ එකඟ වූ අවසන් රේඛාවකට තරඟ කරන්න. අපහසුතාවයක් ඇත්නම් නවත්වන්න.",
+  "versusTextTeamsRepresentative": "සෑම කණ්ඩායමක්ම තරඟ කිරීමට නියෝජිතයෙකු තෝරා ගනී ****",
+  "versusTextTeamsSelectRepresentative": "එක් එක් කණ්ඩායමෙන් නියෝජිතයෙකු තෝරන්න",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "නිතිපතා",
+  "impostorTextUndercover": "රහසිගතව",
+  "impostorTextImpostor": "වංචාකාරයා",
+  "impostorTextSetUpGame": "ක්රීඩාව සකසන්න",
+  "impostorTextPlayerCount": "ක්‍රීඩකයින් {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "වංචාකරුවන්: අඩකට වඩා අඩුය. වංචාකරුවන් සහ රහසිගත ඒකාබද්ධ: වැඩිම වශයෙන් ක්‍රීඩකයන්ගෙන් අඩක්.",
+  "impostorTextAtLeastThree": "අවම වශයෙන් ක්රීඩකයන් 3 ක් අවශ්ය වේ.",
+  "impostorTextImpostorCounter": "වංචනිකයින් (වචනයක් නැත)",
+  "impostorTextUndercoverCounter": "රහසිගත (සමාන වචනය)",
+  "impostorTextUndercoverInfo": "රහසිගත ක්‍රීඩකයා වෙනත් වචනයක් දකින අතර ඔවුන්ගේ භූමිකාව නොදනී.",
+  "impostorTextKeyWords": "ප්රධාන වචන",
+  "impostorTextKeyWordsInfo": "සෑම සාමාන්‍ය සිවිල් වැසියන් දෙදෙනෙකු සඳහාම උපරිම එක් මූල පදයක් (තුන් දෙනෙකු දක්වා). වචන බෙදා හරිනු ලැබේ: සෑම ක්‍රීඩකයෙකුටම ලැබෙන්නේ එක් කාඩ්පතක් පමණි.",
+  "impostorTextSecretVoting": "රහස් ඡන්දය",
+  "impostorTextSecretVotingInfo": "සෑම ක්‍රීඩකයෙක්ම පුද්ගලිකව ඡන්දය දෙයි.",
+  "impostorTextMultipleRounds": "බහු ඡන්ද වට",
+  "impostorTextMultipleRoundsInfo": "සියලුම වංචාකරුවන් සොයා ගන්නා තෙක් හෝ ඔවුන් ඉතිරිව සිටින අනෙකුත් ක්‍රීඩකයින් ගණනට සමාන වන තෙක් නැවත නැවත කරන්න.",
+  "impostorTextStartGame": "ක්රීඩාව ආරම්භ කරන්න",
+  "impostorTextBeginDiscussion": "සාකච්ඡාව ආරම්භ කරන්න",
+  "impostorTextNextPlayer": "ඊළඟ ක්රීඩකයා",
+  "impostorTextPassTo": "වෙත ගමන් කරන්න",
+  "impostorTextSecretCard": "ඔබේ රහස් කාඩ්පත",
+  "impostorTextHideCard": "කාඩ්පත සඟවන්න",
+  "impostorTextRevealCard": "කාඩ්පත හෙළි කරන්න",
+  "impostorTextImpostorCard": "ඔබ වංචාකරුයි. ඔබේ අනන්‍යතාව හෙළි නොකරන්න!",
+  "impostorTextRoundNumber": "වටය {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "ඉඟි ලබා දීමට කාලයයි!",
+  "impostorTextFirstToSpeak": "මුලින්ම කතා කරන්න",
+  "impostorTextDescribeWords": "වචන කෙලින්ම නොකියා විස්තර කරන්න. මවාපාන්නේ කවුදැයි සොයා බලන්න.",
+  "impostorTextStartSecretVoting": "රහස් ඡන්දය ආරම්භ කරන්න",
+  "impostorTextManualVotingInfo": "ඔබම ඡන්දය දෙන ආකාරය තීරණය කරන්න. යෙදුම එම ඡන්ද එකතු නොකරයි.",
+  "impostorTextFinishRevealRoles": "භූමිකාවන් අවසන් කර හෙළි කරන්න",
+  "impostorTextPassVoter": "උපාංගය ඡන්දදායකයා වෙත ලබා දෙන්න. වෙනත් කිසිවෙකු තේරීම දැකිය යුතු නැත.",
+  "impostorTextShowCandidates": "අපේක්ෂකයින් පෙන්වන්න",
+  "impostorTextChooseElimination": "ඉවත් කළ යුත්තේ කවුරුන්ද යන්න තෝරන්න. ඔබට ඔබටම ඡන්දය දිය නොහැක.",
+  "impostorTextConfirmVote": "ඡන්දය තහවුරු කරන්න",
+  "impostorTextVotingResults": "ඡන්ද ප්රතිඵල",
+  "impostorTextVotesCount": "ඡන්ද {count} කි",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "ටයි: කිසිවෙකු ඉවත් නොකෙරේ.",
+  "impostorTextEliminatedPlayer": "ඉවත් කළ ක්‍රීඩකයා",
+  "impostorTextRoleValue": "භූමිකාව: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "නැවත ඡන්දය දෙන්න",
+  "impostorTextNextRound": "ඊළඟ වටය",
+  "impostorTextSeeFinalResult": "අවසාන ප්‍රතිඵලය බලන්න",
+  "impostorTextAllImpostorsFound": "සියලුම වංචාකරුවන් සොයාගත්තා!",
+  "impostorTextImpostorsWin": "වංචනිකයින් ඉතිරි ක්‍රීඩකයන්ට සමාන හෝ සංඛ්‍යාව ඉක්මවා යයි.",
+  "impostorTextVotingComplete": "ඡන්දය සම්පූර්ණයි.",
+  "impostorTextGameOver": "ක්‍රීඩාව අවසන්",
+  "impostorTextEveryonesRoles": "සෑම කෙනෙකුගේම භූමිකාවන්",
+  "impostorTextNewGame": "නව ක්රීඩාව",
+  "impostorTextStartError": "ක්රීඩාව ආරම්භ කිරීමට නොහැකි විය. සැකසුම් පරීක්ෂා කරන්න.",
+  "gameImpostor": "වංචාකාරයා",
+  "versusTextBlackjack": "බ්ලැක්ජැක්",
+  "versusTextBlackjackInfo": "සෑම ක්‍රීඩකයෙකුටම කාඩ්පත් දෙකක් ලැබේ. තවත් කාඩ්පත් ගන්න හෝ නවතින්න. 21 ඉක්මවා නොයන ඉහළම එකතුව ජය ගනී.",
+  "versusTextBlackjackHit": "කාඩ්පතක් ගන්න",
+  "versusTextBlackjackStand": "නවතින්න",
+  "versusTextDiceDuel": "දාදු තරගය",
+  "versusTextDiceDuelInfo": "සෑම ක්‍රීඩකයෙකුම එක් දාදුවක් විසි කරයි. වැඩි අංකය ජය ගනී; සමාන නම් සම තත්ත්වයකි.",
+  "versusTextDiceRoll": "දාදුව විසි කරන්න",
+  "equiposMode": "කණ්ඩායම්",
+  "impostorTextHideBeforePass": "උපාංගය පසුකර යාමට පෙර කාඩ්පත සඟවන්න.",
+  "impostorTextTapCardPrivately": "එය පුද්ගලිකව හෙළි කිරීමට කාඩ්පත තට්ටු කරන්න.",
+  "impostorTextTapToReveal": "හෙළි කිරීමට තට්ටු කරන්න",
+  "achievementTitle_generic_impostor_played": "වංචාකරු: සැකයට ලක්ව",
+  "achievementDescription_generic_impostor_played": "වංචාකරු එක් වරක් ක්‍රීඩා කරන්න.",
+  "achievementTitle_generic_versus_played": "ද්වන්ද්වය: පළමු තරගය",
+  "achievementDescription_generic_versus_played": "ද්වන්ද්වය එක් වරක් ක්‍රීඩා කරන්න.",
+  "achievementTitle_impostor_100": "වංචාකරු: රැවටීමේ දක්ෂයා",
+  "achievementDescription_impostor_100": "වංචාකරු ක්‍රීඩාවේ සාමාන්‍ය ක්‍රීඩකයන්ගේ වෙනස් වචන 100ක් සොයාගන්න.",
+  "achievementTitle_impostor_all": "වංචාකරු: පුරාවෘත්තය",
+  "achievementDescription_impostor_all": "වංචාකරු ක්‍රීඩාවේ සාමාන්‍ය ක්‍රීඩකයන්ගේ සියලු වචන සොයාගන්න.",
+  "achievementTitle_halloween_jokers": "ලෝක විනාශයේ ජෝකර් කාඩ්පත් හතර",
+  "achievementDescription_halloween_jokers": "කාඩ් කුට්ටම් දෙකේම හැලොවීන් ජෝකර් කාඩ්පත් හතරම සොයාගන්න.",
+  "achievementTitle_christmas_list_switch": "නත්තල: එක් ලැයිස්තුවකින් අනෙකට",
+  "achievementDescription_christmas_list_switch": "නත්තලේදී ක්‍රීඩකයෙකු සැන්ටාගේ හොඳ සහ දඟ ළමයින්ගේ ලැයිස්තු අතර මාරු කරන්න.",
+  "achievementTitle_easter_eggs": "පාස්කු: බිත්තර දඩයක්කාරයා",
+  "achievementDescription_easter_eggs": "සඟවා ඇති පාස්කු බිත්තර හතම සොයාගන්න.",
+  "achievementEasterEgg": "සැඟවුණු පාස්කු බිත්තරය"
+}

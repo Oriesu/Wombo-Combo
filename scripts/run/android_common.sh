@@ -1,0 +1,69 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)"
+export JAVA_HOME="${JAVA_HOME:-/usr/lib/jvm/java-17-openjdk-amd64}"
+export ANDROID_HOME="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}}"
+export ANDROID_SDK_ROOT="$ANDROID_HOME"
+export PATH="$JAVA_HOME/bin:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+PACKAGE="com.javiersanchez.wombo_combo"
+
+fail() {
+  printf 'Error: %s\n' "$*" >&2
+  exit 1
+}
+
+run_android() {
+  local platform="$1" device="$2" avd="$3" port="$4" api="$5"
+  shift 5
+  local clean=false sdk="$HOME/flutter/bin/flutter" actual deadline
+  if [[ "${1:-}" == --clean ]]; then
+    clean=true
+    shift
+  fi
+  [[ $# -eq 0 ]] || fail 'Uso: script [--clean]'
+  if [[ "$platform" == android_legacy ]]; then
+    sdk="$HOME/flutter_legacy/bin/flutter"
+  fi
+  sdk="${FLUTTER_BIN:-$sdk}"
+  [[ -x "$sdk" ]] || fail "Flutter no encontrado: $sdk"
+  [[ -x "$JAVA_HOME/bin/java" ]] || fail "Java no encontrado: $JAVA_HOME"
+  [[ -x "$ANDROID_HOME/platform-tools/adb" ]] || fail "ADB no encontrado: $ANDROID_HOME"
+  if [[ -n "$avd" ]]; then
+    [[ -x "$ANDROID_HOME/emulator/emulator" ]] || fail 'Emulador no encontrado'
+    if ! adb devices | awk -v device="$device" '$1 == device { found=1 } END { exit !found }'; then
+      if ! emulator -list-avds | grep -Fx "$avd" >/dev/null; then
+        fail "AVD no encontrado: $avd"
+      fi
+      emulator -avd "$avd" -port "$port" -no-snapshot -gpu swiftshader &
+    fi
+    timeout 180 adb -s "$device" wait-for-device || fail "No responde $device"
+    deadline=$((SECONDS + 180))
+    until [[ "$(adb -s "$device" shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" == 1 ]]; do
+      (( SECONDS < deadline )) || fail "No termina de arrancar $device"
+      sleep 2
+    done
+    actual="$(adb -s "$device" emu avd name | tr -d '\r')"
+    [[ "${actual%%$'\n'*}" == "$avd" ]] || fail "AVD incorrecto en $device: $actual"
+    actual="$(adb -s "$device" shell getprop ro.build.version.sdk | tr -d '\r')"
+    [[ "$actual" == "$api" ]] || fail "API incorrecta: $actual (esperada: $api)"
+  else
+    [[ "$(adb -s "$device" get-state 2>/dev/null || true)" == device ]] || fail "Dispositivo no autorizado o desconectado: $device"
+  fi
+
+  cd "$ROOT/wombo_combo_$platform"
+  "$sdk" pub get
+  "$sdk" build apk --debug --no-pub
+  [[ "$(adb -s "$device" get-state 2>/dev/null || true)" == device ]] || fail "Dispositivo desconectado: $device"
+  if "$clean"; then
+    printf 'Instalación limpia: se eliminarán los datos locales de %s en %s.\n' "$PACKAGE" "$device"
+    if adb -s "$device" shell pm path "$PACKAGE" | grep '^package:' >/dev/null; then
+      adb -s "$device" uninstall "$PACKAGE"
+    fi
+    if [[ -n "$avd" ]]; then
+      adb -s "$device" shell pm trim-caches 1G
+    fi
+  fi
+  adb -s "$device" install -r build/app/outputs/flutter-apk/app-debug.apk
+  adb -s "$device" shell monkey -p "$PACKAGE" 1
+}

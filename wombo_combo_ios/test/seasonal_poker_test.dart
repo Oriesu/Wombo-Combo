@@ -1,0 +1,46 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:wombo_combo_ios/common/seasonal_cards.dart';
+
+void main() {
+  const j1 = PokerCard(4, 1);
+  const j2 = PokerCard(4, 2);
+
+  test('repoker outranks royal flush and uses highest rank for ties', () {
+    final five = evaluateSeasonalPokerHand([
+      const PokerCard(0, 1), const PokerCard(1, 1),
+      const PokerCard(2, 1), j1, j2
+    ]);
+    final royal = evaluateSeasonalPokerHand([
+      for (final rank in [1, 10, 11, 12, 13]) PokerCard(0, rank)
+    ]);
+    expect(five, [9, 14, 0, 0, 0, 0]);
+    expect(royal, [8, 14, 0, 0, 0, 0]);
+  });
+
+  test('joker completes a four-card royal flush', () {
+    expect(evaluateSeasonalPokerHand([
+      const PokerCard(1, 1), const PokerCard(1, 10),
+      const PokerCard(1, 11), const PokerCard(1, 12), j1
+    ]), [8, 14, 0, 0, 0, 0]);
+  });
+
+  test('two jokers choose the highest straight flush', () {
+    expect(evaluateSeasonalPokerHand([
+      const PokerCard(2, 9), const PokerCard(2, 10),
+      const PokerCard(2, 11), j1, j2
+    ]), [8, 13, 0, 0, 0, 0]);
+  });
+
+  test('repoker with one joker', () {
+    expect(evaluateSeasonalPokerHand([
+      for (var suit = 0; suit < 4; suit++) PokerCard(suit, 7), j1
+    ]), [9, 7, 0, 0, 0, 0]);
+  });
+
+  test('natural ace-low straight remains valid', () {
+    expect(evaluateSeasonalPokerHand([
+      const PokerCard(0, 1), const PokerCard(1, 2),
+      const PokerCard(2, 3), const PokerCard(3, 4), const PokerCard(0, 5)
+    ]), [4, 5, 0, 0, 0, 0]);
+  });
+}

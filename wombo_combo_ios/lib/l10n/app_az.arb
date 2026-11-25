@@ -1,0 +1,570 @@
+{
+  "@@locale": "az",
+  "enterName": "Zəhmət olmasa, ad daxil et",
+  "duplicateName": "Bu ad artıq mövcuddur",
+  "nameTooLong": "Ad 15 simvoldan uzun ola bilməz",
+  "gameYoNunca": "Mən heç vaxt...",
+  "gameMostLikely": "Kim daha çox ehtimalla...?",
+  "gameTerribleDecisions": "Dəhşətli seçimlər",
+  "gameHorseRace": "At yarışı",
+  "gameTruthDare": "Doğruluq, yoxsa cəsarət",
+  "game321Drink": "3, 2, 1... İç!",
+  "gameDrinkRoulette": "İçki ruleti",
+  "adultWarning": "Bu tətbiq böyüklər üçün mövzular və alkoqolla bağlı istinadlar ehtiva edir. Yalnız böyüklər üçün nəzərdə tutulub",
+  "addNamesHint": "Adları əlavə et",
+  "add": "Əlavə et",
+  "addNamesUnlockModes": "Daha çox oyun rejimi, tapşırıq və sual açmaq üçün oyunçu əlavə et",
+  "discards": "Atılan kartlar",
+  "empty": "Boş",
+  "placeYourBets": "Mərclərinizi edin!",
+  "deck": "Koloda",
+  "deckCards": "{count, plural, =0{0 kart} =1{1 kart} other{{count} kart}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Yenidən oyna",
+  "drawCard": "Kart çək",
+  "raceAboutToStart": "Yarış başlamaq üzrədir!",
+  "betOnWinningHorse": "Qalib gələcəyini düşündüyün ata mərc et",
+  "startRace": "Yarışı başlat",
+  "back": "Geri",
+  "suitOros": "Qızıllar",
+  "suitCopas": "Qədəhlər",
+  "suitEspadas": "Qılınclar",
+  "suitBastos": "Dəyənəklər",
+  "turnOf": "Növbə:",
+  "drinkForEachMissing": "Çatışmayan hər biri üçün iç",
+  "nextPlayer": "Növbəti oyunçu",
+  "thoseWhoDidDrink": "Bunu etmiş və ya başına bu gəlmiş olanlar içir! 🍻",
+  "yoNuncaUpper": "MƏN HEÇ VAXT...",
+  "mostLikelyUpper": "KİM DAHA ÇOX EHTİMALLA...?",
+  "whatDoYouPreferUpper": "HANSINI SEÇƏRDİN?",
+  "choose": "Seç:",
+  "truthUpper": "DOĞRULUQ",
+  "dareUpper": "CƏSARƏT",
+  "playersLabel": "Oyunçular:",
+  "nextChallenge": "Növbəti tapşırıq",
+  "viewTeams": "Komandalara bax",
+  "teams": "Komandalar",
+  "blueTeam": "Mavi komanda",
+  "redTeam": "Qırmızı komanda",
+  "managePlayers": "Oyunçuları idarə et",
+  "managePlayersButton": "Oyunçuları idarə et",
+  "playerNameHint": "Oyunçunun adı",
+  "currentPlayers": "Hazırkı oyunçular ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Dəyişikliklər avtomatik yadda saxlanılır",
+  "playersReady": "{count, plural, =1{1 oyunçu hazırdır} other{{count} oyunçu hazırdır}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Qayda",
+  "cellChallengeTitle": "Tapşırıq",
+  "cellGeekQuestionTitle": "Geek sualı",
+  "everyoneAnswers": "Hamı cavab verir",
+  "selectedPlayerDrinks": "Seçilmiş oyunçu içir",
+  "truthTitle": "Doğruluq",
+  "everyoneFinishesDrink": "Hamı içkisini bitirir!",
+  "drinkTitle": "İç!",
+  "cheers": "Sağlığa 🍻",
+  "drinkActionTitle": "İç getsin!",
+  "preferenceTitle": "Hansını seçərdin?",
+  "preferenceExplanation": "Hamı cavab verir, azlıq içir",
+  "communistRoundContent": "KOMMUNİST RAUND ☭: bir oyunçu içməlidirsə, hamı içir",
+  "communistRoundTitle": "KOMMUNİST RAUND!",
+  "everyoneDrinks": "Hamı içir!",
+  "cellLabel": "Xana:",
+  "wait": "Gözlə...",
+  "tapDiceToRoll": "Atmaq üçün\nzərə toxun",
+  "tapAnywhereToContinue": "Davam etmək üçün istənilən yerə toxun",
+  "cellNumber": "Xana {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Taymeri başlat",
+  "secondsRemaining": "saniyə qalıb",
+  "skipTimer": "Taymeri keç",
+  "timeUp": "Vaxt bitdi!",
+  "continueButton": "Davam et",
+  "congratulations": "Təbriklər!",
+  "playerWon": "{player} oyunu qazandı",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Combo oynadığınız üçün sağ olun!",
+  "noBetsYet": "Hələ mərc yoxdur",
+  "myBets": "Mərclərim:",
+  "rouletteRed": "Qırmızı",
+  "rouletteBlack": "Qara",
+  "rouletteGreen": "Yaşıl",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Cüt",
+  "rouletteOdd": "Tək",
+  "rouletteFirstDozen": "1-ci onluq",
+  "rouletteSecondDozen": "2-ci onluq",
+  "rouletteThirdDozen": "3-cü onluq",
+  "rouletteColumnOne": "Sütun 1",
+  "rouletteColumnTwo": "Sütun 2",
+  "rouletteColumnThree": "Sütun 3",
+  "roulettePayoutTwoToOne": "2-yə 1",
+  "rouletteRedUpper": "QIRMIZI",
+  "rouletteBlackUpper": "QARA",
+  "rouletteEvenUpper": "CÜT",
+  "rouletteOddUpper": "TƏK",
+  "sipCount": "{count, plural, =1{1 qurtum} other{{count} qurtum}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 stəkan} other{{count} stəkan}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{PAYLAMAQ ÜÇÜN 1 QURTUM QAZANIR} other{PAYLAMAQ ÜÇÜN {count} QURTUM QAZANIR}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 QURTUM İÇ} other{{count} QURTUM İÇ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{PAYLAMAQ ÜÇÜN 1 STƏKAN QAZANIR} other{PAYLAMAQ ÜÇÜN {count} STƏKAN QAZANIR}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{1 STƏKAN İÇ} other{{count} STƏKAN İÇ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "DƏYİŞİKLİK YOXDUR",
+  "betCount": "{count, plural, =1{1 mərc} other{{count} mərc}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Birinci oyunçu",
+  "previous": "Əvvəlki",
+  "lastPlayer": "Son oyunçu",
+  "next": "Növbəti",
+  "spinRoulette": "Ruleti fırlat",
+  "rouletteResult": "Rulet nəticəsi",
+  "rouletteColorResult": "Rəng: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Keçmək üçün toxun",
+  "homeWidgetFirstLaunch": "Vidceti aktivləşdirmək üçün tətbiqi bir dəfə aç",
+  "bugReportTitle": "Xəta bildir",
+  "bugReportTypeLabel": "Xəta növü",
+  "bugReportCategoryTranslation": "Tərcümə",
+  "bugReportCategoryFunctionality": "Funksionallıq",
+  "bugReportCategoryOther": "Digər",
+  "bugReportAdditionalInfoLabel": "Əlavə məlumat",
+  "bugReportAdditionalInfoHint": "Nə baş verdi? Nə baş verməsini gözləyirdiniz?",
+  "bugReportDiagnosticsNote": "Cari ekranın texniki məlumatları avtomatik daxil edilir. Oyunçu adları daxil edilmir.",
+  "bugReportSend": "Hesabat göndər",
+  "bugReportSending": "Göndərilir…",
+  "bugReportSent": "Hesabat uğurla göndərildi",
+  "bugReportSendFailedCopied": "Göndərmək mümkün olmadı. Hesabat mübadilə buferinə kopyalandı.",
+  "bugReportSendFailed": "Hesabatı göndərmək mümkün olmadı",
+  "supportOnlineProjects": "Layihələrimi onlayn saxlamağıma kömək edə bilərsiniz!",
+  "supportOtherProjects": "Digər layihələr",
+  "enableDarkMode": "Qaranlıq rejimi aktivləşdir",
+  "disableDarkMode": "Qaranlıq rejimi söndür",
+  "fortuneWheel": "Şans çarxı",
+  "achievementsTitle": "Nailiyyətlər",
+  "achievementsRefreshProgress": "Tərəqqi təzələyin",
+  "achievementsLoadError": "Tərəqqi yükləmək mümkün olmadı.",
+  "achievementsCount": "{total}-dən {completed} kilidi açıldı",
+  "achievementsUnlocked": "Kilidi açıldı",
+  "achievementsLocked": "Bağlanıb",
+  "achievementsPlayUnavailable": "Google Play Games mövcud deyil. Nailiyyətlərinizə buradan baxa bilərsiniz.",
+  "supportOpenLinkFailed": "Linki açmaq mümkün olmadı.",
+  "supportProjectTooltip": "Layihəni dəstəkləyin",
+  "privacyOptionsTooltip": "Məxfilik seçimləri",
+  "volumeTooltip": "Həcmi",
+  "gameBoardNotConfigured": "Xəta: lövhə konfiqurasiya olunmayıb",
+  "webLoadGamesFailed": "Oyunları yükləmək mümkün olmadı. Bağlantınızı yoxlayın.",
+  "appStartupFailed": "Başlamaq mümkün olmadı Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Qayda kitabçası",
+  "achievementDescription_wombo_combo_rulebook": "Hər qaydanı kəşf edin.",
+  "achievementTitle_team_challenge_champion": "Team Challenge Çempionu",
+  "achievementDescription_team_challenge_champion": "Hər komanda problemini kəşf edin.",
+  "achievementTitle_terrible_decisions_expert": "Dəhşətli Qərarlar Mütəxəssisi",
+  "achievementDescription_terrible_decisions_expert": "Hər dəhşətli qərarı kəşf edin.",
+  "achievementTitle_truth_seeker": "Həqiqət və ya cəsarət: Həqiqət axtaran",
+  "achievementDescription_truth_seeker": "Hər həqiqəti kəşf edin.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementDescription_wombo_combo_geek": "Hər geek sualını kəşf edin.",
+  "achievementTitle_most_likely_legend": "Çox güman ki, əfsanə",
+  "achievementDescription_most_likely_legend": "Ən Çox Ehtimal edilən hər sorğunu kəşf edin.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Aşağıdan yuxarı",
+  "achievementDescription_wombo_combo_bottoms_up": "Hər içki təklifini kəşf edin.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Çempion",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo oyunu bitirin.",
+  "achievementTitle_roulette_place_your_bets": "Rulet: Bahislərinizi yerləşdirin",
+  "achievementDescription_roulette_place_your_bets": "Bir dəfə rulet oynayın.",
+  "achievementTitle_roulette_master_of_gambling": "Rulet: Qumar ustası",
+  "achievementDescription_roulette_master_of_gambling": "Sıfırla rulet mərcini qazanın.",
+  "achievementTitle_daredevil_100": "Həqiqət və ya cəsarət: Daredevil",
+  "achievementDescription_daredevil_100": "100 cəsarət kəşf edin.",
+  "achievementTitle_daredevil_all": "Həqiqət və ya cəsarət: Daredevil II",
+  "achievementDescription_daredevil_all": "Hər cür cəsarəti kəşf edin.",
+  "achievementTitle_countdown_100": "3 2 1 İçki: Rookie",
+  "achievementDescription_countdown_100": "100 geri sayma əmrini kəşf edin.",
+  "achievementTitle_countdown_300": "3 2 1 İçki: Ekspert",
+  "achievementDescription_countdown_300": "300 geri sayma əmrini kəşf edin.",
+  "achievementTitle_countdown_all": "3 2 1 İçki: Əfsanə",
+  "achievementDescription_countdown_all": "Hər geri sayım əmrini kəşf edin.",
+  "achievementTitle_never_100": "Heç vaxt olmamışam: Rookie",
+  "achievementDescription_never_100": "100 Heç vaxt heç vaxt istəmədiyimi kəşf edin.",
+  "achievementTitle_never_300": "Mən heç vaxt: müntəzəm",
+  "achievementDescription_never_300": "300-ü kəşf edin.",
+  "achievementTitle_never_500": "Heç vaxt olmamışam: Ekspert",
+  "achievementDescription_never_500": "500-ü kəşf edin.",
+  "achievementTitle_never_all": "Mən heç vaxt: Əfsanə",
+  "achievementDescription_never_all": "Mən heç vaxt təklif etdiyim hər şeyi kəşf edin.",
+  "achievementTitle_horse_race_played": "At Yarışı: Başlanğıc Xətti",
+  "achievementDescription_horse_race_played": "At yarışına başlayın.",
+  "achievementTitle_horse_race_four_suits": "At yarışı: Dörd kostyum",
+  "achievementDescription_horse_race_four_suits": "Dörd kostyumun hər biri ilə qazanın.",
+  "achievementTitle_generic_never_played": "Mən heç vaxt: Birinci tur",
+  "achievementDescription_generic_never_played": "Heç vaxt mən heç vaxt oynayın.",
+  "achievementTitle_generic_most_likely_played": "Çox güman: İlk Seçim",
+  "achievementDescription_generic_most_likely_played": "Böyük ehtimalla oynayın.",
+  "achievementTitle_generic_terrible_played": "Dəhşətli qərarlar: Çətin seçim",
+  "achievementDescription_generic_terrible_played": "Dəhşətli qərarlar oynayın.",
+  "achievementTitle_generic_truth_dare_played": "Həqiqət və ya cəsarət: Hərəkətiniz",
+  "achievementDescription_generic_truth_dare_played": "Həqiqət və ya cəsarət oynayın.",
+  "achievementTitle_generic_321_played": "3 2 1 İçki: Geri sayım başladı",
+  "achievementDescription_generic_321_played": "3 2 1 oynayın.",
+  "achievementTitle_generic_teams_played": "Komanda çağırışları: Komanda oyunçusu",
+  "achievementDescription_generic_teams_played": "Komanda Çağırışlarını oynayın.",
+  "achievementTitle_generic_all_played": "Partiya rejimi Explorer",
+  "achievementDescription_generic_all_played": "Səkkiz əyləncə oyun rejiminin hamısını oyna.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Qarşı",
+  "versusTextStart": "Başlayın",
+  "versusTextBetPrompt": "Sizcə kim qalib gələcək? Bahislərinizi qoyun!",
+  "versusTextTicTacToeInfo": "Növbə edin. Qazanmaq üçün üçlü bir xətt çəkin.",
+  "versusTextCell": "Kvadrat",
+  "versusTextEmptyCell": "boş",
+  "versusTextCard": "Kart",
+  "versusTextFaceDown": "üzü aşağı",
+  "versusTextMatched": "uyğunlaşdı",
+  "versusTextHeart": "ürək",
+  "versusTextCoin": "sikkə",
+  "versusTextDiamond": "almaz",
+  "versusTextClover": "yonca",
+  "versusTextCrown": "tac",
+  "versusTextSpade": "kürək",
+  "versusTextUp": "Yuxarı",
+  "versusTextDown": "Aşağı",
+  "versusTextPongField": "Portret Pong. Üst və ya alt avarını üfüqi şəkildə sürüşdürün.",
+  "versusTextRockPaper": "Qayçı, kağız, qayçı",
+  "versusTextOddsEvens": "Bahislər və ya cütlər",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "Retro tennis",
+  "versusTextMemory": "Yaddaş",
+  "versusTextThumbWar": "Baş barmaq müharibəsi",
+  "versusTextStaring": "Baxış yarışması",
+  "versusTextHighFive": "Refleks dueli",
+  "versusTextRockPaperInfo": "Üçdə hər ikisi qaya, kağız və ya qayçı göstərir. Üç qalibin ən yaxşısı.",
+  "versusTextOddsEvensInfo": "Tək və ya cüt seçin, sonra hər biri eyni anda 0-dan 5-ə qədər barmağı göstərin. Qalibi tapmaq üçün onları əlavə edin.",
+  "versusTextThumbWarInfo": "Əlləri bağlayın və digər oyunçunun baş barmağını üç saniyə sancmağa çalışın.",
+  "versusTextStaringInfo": "Bir-birinizin gözlərinə baxın. İlk gözünü qırpan və ya gülən itirir.",
+  "versusTextHighFiveInfo": "Əllərinizi uzadın. Digər oyunçunun əlini çəkməzdən əvvəl ona toxunmağa çalışın. Hər cəhddən sonra rolları dəyişin.",
+  "versusTextTurn": "Dönüş:",
+  "versusTextWins": "qalib!",
+  "versusTextDraw": "Çək!",
+  "versusTextMemoryInfo": "Uyğun cütləri tapın. Bir matç sizə başqa bir dönüş verir.",
+  "versusTextPongInfo": "Hər bir oyunçu telefonun sonundakı avarlara nəzarət edir. İlk 3 xala qədər qalib gəlir.",
+  "versusTextAgain": "Yenidən oynayın",
+  "versusTextAtLeastTwo": "Versus oynamaq üçün ən azı iki oyunçu əlavə edin.",
+  "versusTextClose": "Bağlayın",
+  "versusTextLeft": "Sol",
+  "versusTextRight": "Doğru",
+  "versusTextPoker": "5-Kart Draw Poker",
+  "versusTextPokerIntro": "Hər bir oyunçu beş kart alır və üçə qədər kartı əvəz edə bilər. Ən yaxşı əl qalib gəlir. Döngələr arasında telefonu keçin.",
+  "versusTextPokerPass": "Telefonu adı çəkilən oyunçuya ötürün. Yalnız onlar əllərini açmalıdırlar.",
+  "versusTextPokerReveal": "Kartlarımı göstərin",
+  "versusTextPokerSelection": "Əvəz etmək üçün üçə qədər kartı seçin və ya beş kartın hamısını saxlayın.",
+  "versusTextPokerDraw": "Əlini təsdiqləyin",
+  "versusTextCardRank": "dərəcə",
+  "versusTextAssetError": "Kart şəkillərini yükləmək mümkün deyil.",
+  "versusTextWanted": "İstənilən",
+  "versusTextWantedInfo": "Öz sahənizdə 35 hərəkətli şəkil arasından 3 uyğun nişanı tapın. Hər 3 qalibiyyəti ilk tapan. 20 saniyədən sonra daha yüksək xal qazanır; bərabər hesablar heç-heçədir.",
+  "versusTextWantedFind": "Tapın",
+  "versusTextWantedItem": "Hərəkətli şəkil",
+  "versusTextArmWrestle": "Qol güləşi",
+  "versusTextArmWrestleInfo": "Dirsəklərinizi sabit bir masaya qoyun, əllərinizi bağlayın və digər oyunçunun əlini aşağı salmağa çalışın. Əgər ağrıyırsa dərhal dayandırın.",
+  "versusTextTapRace": "Sprint vurun",
+  "versusTextTapRaceInfo": "Hər iki oyunçu 10 saniyə ərzində mümkün qədər tez öz düyməsinə toxunur. Ən yüksək xal qazanır.",
+  "versusTextTap": "TAP!",
+  "versusTextTrafficLight": "Svetofor",
+  "versusTextTrafficLightInfo": "Yaşıl rəngi gözləyin, sonra öz düymənizə toxunun. Qırmızı olan bir kran yanlış başlanğıcdır və itirir. Ən sürətli reaksiya qalib gəlir.",
+  "versusTextLightWait": "GÖZLƏYİN",
+  "versusTextLightNow": "GET!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightFalseStart": "Yanlış başlanğıc",
+  "versusTextLightNoReaction": "Reaksiya yoxdur",
+  "versusTextLightFinished": "Bitdi",
+  "versusTextPerfectTimer": "Mükəmməl saniyəölçən",
+  "versusTextPerfectTimerInfo": "Hər bir oyunçu gizli olaraq taymeri tam 5.000 saniyədə dayandırmağa çalışır. Döngələr arasında telefonu keçin. Ən yaxın olan qalib gəlir.",
+  "versusTextClockPass": "telefonu ötür",
+  "versusTextClockStart": "Taymeri işə salın",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Hədəf: 5.000 s",
+  "versusTextClockRunning": "Vaxt gizlidir. Beş saniyəyə mümkün qədər yaxın dayanın.",
+  "versusTextDanceDuel": "Rəqs döyüşü",
+  "versusTextDanceDuelInfo": "Hər ikisi qrup tərəfindən seçilən mahnı və ya ritmlə 20 saniyə rəqs edir. Qalibi hər kəs seçir.",
+  "versusTextHigherLower": "Daha yüksək və ya aşağı",
+  "versusTextHigherLowerInfo": "Telefonla növbə edin. Hər bir oyunçu növbəti kartın daha yüksək və ya aşağı olacağını beş dəfə proqnozlaşdırır. Ace ən yüksəkdir; ən düzgün proqnozlar qalib gəlir.",
+  "versusTextHigher": "Daha yüksək",
+  "versusTextLower": "Aşağı",
+  "versusTextHigherPass": "telefonu ötür",
+  "versusTextHigherReady": "Kartımı göstər",
+  "versusTextHigherProgress": "Proqnoz",
+  "versusTextHigherCorrect": "Düzdü!",
+  "versusTextHigherWrong": "Tam yox!",
+  "versusTextHigherContinue": "Növbəti kart",
+  "versusTextCardMatch": "Uyğun kartlar",
+  "versusTextCardMatchInfo": "İki karta 20 saniyə baxın. Hər ikisi eyni dəyəri göstərdikdə, digər oyunçudan əvvəl düymənizə toxunun. Düzgün ilk toxunma 1 xal qazanır; dəyərlər fərqli olduqda tıqqıltı 1 xal alır. Ən yüksək xal qazanır.",
+  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchRound": "Cütləşdirmək",
+  "versusTextCardMatchCorrect": "Düzdü! +1",
+  "versusTextCardMatchFalse": "Səhv! -1",
+  "versusTextPrecision": "Dəqiqlik",
+  "versusTextPrecisionInfo": "Hər iki oyunçu öz hərəkət markerini mərkəzə mümkün qədər yaxın dayandırır. Hər birində 3 cəhd və cəmi 15 saniyəniz var. Hər cəhd 100-ə qədər xal qazanır; ən yüksək ümumi qalibiyyət.",
+  "versusTextPrecisionPoints": "xal",
+  "versusTextPrecisionTarget": "Hərəkət edən markeri mərkəzdə dayandırın",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionLast": "Son cəhd",
+  "versusTextPrecisionAttempt": "cəhd",
+  "versusTextFashionShow": "Catwalk dueli",
+  "versusTextFashionShowInfo": "Ən orijinal uçuş zolağınızı növbə ilə gəzin. Hər birinizin 20 saniyəyə qədər vaxtı var. Qrup ən yaxşı podium üçün səs verir.",
+  "versusTextSquatDuel": "Squat dueli",
+  "versusTextSquatDuelInfo": "Hər ikisi 20 saniyə ərzində mümkün qədər çox idarə olunan çömbəlmə edir. Yalnız düzgün şəkildə tamamlanan çömbəlmələri sayın; daha çox sayı qazanır. Ağrı hiss edirsinizsə, dayandırın.",
+  "versusTextPushUpDuel": "Push-up dueli",
+  "versusTextPushUpDuelInfo": "Hər ikisi 20 saniyə ərzində mümkün qədər çox idarə olunan təkan qaldırır. Yalnız düzgün şəkildə tamamlanan təkrarları sayın; daha çox sayı qazanır. Ağrı hiss edirsinizsə, dayandırın.",
+  "versusTextJokeDuel": "Pis zarafat dueli",
+  "versusTextJokeDuelInfo": "Gülmədən növbə ilə axmaq zarafatlar söyləyin. İlk gülən oyunçu itirir. Heç biri gülmürsə, qrup ən gülməlisini seçir.",
+  "versusTextFlexibilityDuel": "Çeviklik dueli",
+  "versusTextFlexibilityDuelInfo": "Düz dizlərlə durun və ayaq barmaqlarınıza toxunmağa çalışın. Dizlərini əymədən daha uzağa çatan oyunçu qalib gəlir. Gərginliyi məcbur etməyin.",
+  "versusTextParanormalStoryDuel": "Paranormal hekayələr",
+  "versusTextParanormalStoryDuelInfo": "Hər bir oyunçu ən qəribə paranormal və ya sirli hekayəsini paylaşır. Qrup ən təsirli hekayəyə səs verir.",
+  "versusTextTwerkDuel": "Twerk dueli",
+  "versusTextTwerkDuelInfo": "Hər iki oyunçu qısa twerk rəqsi ifa edirlər. Qrup ən orijinal ifaya səs verir; qoşulmaq isteğe bağlıdır.",
+  "versusTextObjectFlirtDuel": "Obyekt cazibəsi dueli",
+  "versusTextObjectFlirtDuelInfo": "Hər bir oyunçu lampa və ya yastıq kimi cansız bir obyektə əyləncəli, yaradıcı bir iltifat edir. Qrup ən gülməli performansa səs verir.",
+  "versusTextFloorRaceDuel": "Döşəmə yarışı",
+  "versusTextFloorRaceDuelInfo": "Aydın, təhlükəsiz bir mərtəbədə, hər ikisi ayaqları bir yerdə və qollar bədənlə yanaşı uzanın. Dayanmadan yaxınlıqdakı razılaşdırılmış finiş xəttinə qədər yarışın. Narahat olduqda dayandırın.",
+  "versusTextTeamsRepresentative": "Hər komanda **** yarışması üçün bir nümayəndə seçir",
+  "versusTextTeamsSelectRepresentative": "Hər komandadan bir nümayəndə seçin",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Daimi",
+  "impostorTextUndercover": "Gizli",
+  "impostorTextImpostor": "Fırıldaqçı",
+  "impostorTextSetUpGame": "Oyun qurmaq",
+  "impostorTextPlayerCount": "{count} oyunçu",
+  "impostorTextRoleLimits": "Fırıldaqçılar: ciddi şəkildə yarısından azdır. Fırıldaqçılar və gizli birləşdi: oyunçuların ən çox yarısı.",
+  "impostorTextAtLeastThree": "Ən azı 3 oyunçu tələb olunur.",
+  "impostorTextImpostorCounter": "Fırıldaqçılar (söz yoxdur)",
+  "impostorTextUndercoverCounter": "Gizli (oxşar söz)",
+  "impostorTextUndercoverInfo": "Gizli oyunçu fərqli bir söz görür və onların rolunu bilmir.",
+  "impostorTextKeyWords": "Açar sözlər",
+  "impostorTextKeyWordsInfo": "Hər iki müntəzəm mülki şəxs üçün maksimum bir açar söz (üçə qədər). Sözlər paylanır: hər oyunçu yalnız bir kart alır.",
+  "impostorTextSecretVoting": "Gizli səsvermə",
+  "impostorTextSecretVotingInfo": "Hər bir oyunçu fərdi olaraq səs verir.",
+  "impostorTextMultipleRounds": "Çoxsaylı səsvermə",
+  "impostorTextMultipleRoundsInfo": "Bütün fırıldaqçılar tapılana və ya qalan oyunçuların sayına bərabər olana qədər təkrarlayın.",
+  "impostorTextStartGame": "Oyuna başlayın",
+  "impostorTextBeginDiscussion": "Müzakirə başlayın",
+  "impostorTextNextPlayer": "Növbəti oyunçu",
+  "impostorTextPassTo": "keçin",
+  "impostorTextSecretCard": "Gizli kartınız",
+  "impostorTextHideCard": "Kartı gizlədin",
+  "impostorTextRevealCard": "Açıqlama kartı",
+  "impostorTextImpostorCard": "Sən saxtakarsan. Özünü ələ vermə!",
+  "impostorTextRoundNumber": "Tur {round}",
+  "impostorTextTimeToGiveClues": "İpuçları vermək vaxtıdır!",
+  "impostorTextFirstToSpeak": "İlk söz",
+  "impostorTextDescribeWords": "Sözləri birbaşa demədən təsvir edin. Kimin iddia etdiyini tapın.",
+  "impostorTextStartSecretVoting": "Gizli səsverməyə başlayın",
+  "impostorTextManualVotingInfo": "Necə səs verəcəyinizə özünüz qərar verin. Tətbiq bu səsləri toplamayacaq.",
+  "impostorTextFinishRevealRoles": "Rolları tamamlayın və açın",
+  "impostorTextPassVoter": "Cihazı seçiciyə verin. Seçimi başqa heç kim görməməlidir.",
+  "impostorTextShowCandidates": "Namizədləri göstərin",
+  "impostorTextChooseElimination": "Kimi aradan qaldıracağını seçin. Özünüzə səs verə bilməzsiniz.",
+  "impostorTextConfirmVote": "Səs verməyi təsdiqləyin",
+  "impostorTextVotingResults": "Səsvermənin nəticələri",
+  "impostorTextVotesCount": "{count} səs",
+  "impostorTextVotingTie": "Qalstuk: heç kim kənarlaşdırılmayıb.",
+  "impostorTextEliminatedPlayer": "İşdən çıxarılan oyunçu",
+  "impostorTextRoleValue": "Rol: {role}",
+  "impostorTextVoteAgain": "Yenidən səs verin",
+  "impostorTextNextRound": "Növbəti tur",
+  "impostorTextSeeFinalResult": "Yekun nəticəyə baxın",
+  "impostorTextAllImpostorsFound": "Bütün fırıldaqçılar tapıldı!",
+  "impostorTextImpostorsWin": "Fırıldaqçılar qalan oyunçulara bərabərdir və ya onlardan çoxdur.",
+  "impostorTextVotingComplete": "Səsvermə başa çatıb.",
+  "impostorTextGameOver": "Oyun bitdi",
+  "impostorTextEveryonesRoles": "Hər kəsin rolları",
+  "impostorTextNewGame": "Yeni oyun",
+  "impostorTextStartError": "Oyuna başlamaq mümkün olmadı. Parametrləri yoxlayın.",
+  "gameImpostor": "Fırıldaqçı",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: mərhələ {position}, cəmi {total}",
+  "versusTextBlackjack": "Blekcek",
+  "versusTextBlackjackInfo": "Hər oyunçu iki kart alır. Daha çox kart götürə və ya dayana bilərsiniz. 21-i keçmədən ən yüksək xal qalib gəlir.",
+  "versusTextBlackjackHit": "Kart götür",
+  "versusTextBlackjackStand": "Dayan",
+  "versusTextDiceDuel": "Zər dueli",
+  "versusTextDiceDuelInfo": "Hər oyunçu bir zər atır. Böyük rəqəm qalib gəlir; bərabər olduqda heç-heçədir.",
+  "versusTextDiceRoll": "Zər at",
+  "equiposMode": "Komandalar",
+  "impostorTextHideBeforePass": "Cihazı keçməzdən əvvəl kartı gizlədin.",
+  "impostorTextTapCardPrivately": "Şəxsi aşkar etmək üçün karta toxunun.",
+  "impostorTextTapToReveal": "Aşkar etmək üçün toxunun",
+  "achievementTitle_generic_impostor_played": "Saxtakar: Şübhə altında",
+  "achievementDescription_generic_impostor_played": "Bir dəfə Saxtakar oyna.",
+  "achievementTitle_generic_versus_played": "Duel: İlk qarşılaşma",
+  "achievementDescription_generic_versus_played": "Bir dəfə Duel oyna.",
+  "achievementTitle_impostor_100": "Saxtakar: Aldatma ustası",
+  "achievementDescription_impostor_100": "Saxtakarda mülki oyunçuların 100 fərqli sözünü kəşf et.",
+  "achievementTitle_impostor_all": "Saxtakar: Əfsanə",
+  "achievementDescription_impostor_all": "Saxtakarda mülki oyunçuların bütün sözlərini kəşf et.",
+  "achievementTitle_halloween_jokers": "Apokalipsisin dörd cokeri",
+  "achievementDescription_halloween_jokers": "Hər iki kart dəstindəki dörd Hellouin cokerini kəşf et.",
+  "achievementTitle_christmas_list_switch": "Milad: Bir siyahıdan digərinə",
+  "achievementDescription_christmas_list_switch": "Miladda bir oyunçunu Şaxta babanın yaxşı və dəcəl uşaqlar siyahıları arasında dəyiş.",
+  "achievementTitle_easter_eggs": "Pasxa: Yumurta ovçusu",
+  "achievementDescription_easter_eggs": "Pasxada gizlədilmiş yeddi yumurtanı tap.",
+  "achievementEasterEgg": "Gizli Pasxa yumurtası"
+}

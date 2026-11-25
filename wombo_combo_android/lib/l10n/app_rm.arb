@@ -1,0 +1,554 @@
+{
+  "@@locale": "rm",
+  "enterName": "Endatescha per plaschair in num",
+  "duplicateName": "Quest num exista gia",
+  "nameTooLong": "Il num na po betg avair dapli che 15 caracters",
+  "gameYoNunca": "Jau n’hai mai...",
+  "gameMostLikely": "Tgi è il pli probabel da...?",
+  "gameTerribleDecisions": "Decisiuns terriblas",
+  "gameHorseRace": "Cursa da chavals",
+  "gameTruthDare": "Vardad u sfida",
+  "game321Drink": "3, 2, 1... Baiva!",
+  "gameDrinkRoulette": "Ruletta da baiver",
+  "adultWarning": "Questa app cuntegna temas per creschids e referenzas ad alcohol. Ella è destinada mo a creschids",
+  "addNamesHint": "Agiuntar nums",
+  "add": "Agiuntar",
+  "addNamesUnlockModes": "Agiunta giugaders per debloccar dapli modus, sfidas e dumondas",
+  "discards": "Cartas bittadas",
+  "empty": "Vid",
+  "placeYourBets": "Faschai vossas apuestas!",
+  "deck": "Gieu da cartas",
+  "deckCards": "{count, plural, =0{0 cartas} =1{1 carta} other{{count} cartas}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Giugar anc ina giada",
+  "drawCard": "Trair ina carta",
+  "raceAboutToStart": "La cursa è per cumenzar!",
+  "betOnWinningHorse": "Punta sin il chaval che ti pensas che gudognia",
+  "startRace": "Cumenzar la cursa",
+  "back": "Enavos",
+  "suitOros": "Munaidas",
+  "suitCopas": "Cuvels",
+  "suitEspadas": "Spadas",
+  "suitBastos": "Bastuns",
+  "turnOf": "Turn da:",
+  "drinkForEachMissing": "Baiva per mintgina che manca",
+  "nextPlayer": "Proxim giugader",
+  "thoseWhoDidDrink": "Tgi che HA fatg quai, baiva! 🍻",
+  "yoNuncaUpper": "JAU N’HAI MAI...",
+  "mostLikelyUpper": "TGI È IL PLI PROBABEL DA...?",
+  "whatDoYouPreferUpper": "TGE PREFIERAS?",
+  "choose": "Tscherna:",
+  "truthUpper": "VARDAD",
+  "dareUpper": "SFIDA",
+  "playersLabel": "Giugaders:",
+  "nextChallenge": "Proxima sfida",
+  "viewTeams": "Mussar las equipas",
+  "teams": "Equipas",
+  "blueTeam": "Equipa blaua",
+  "redTeam": "Equipa cotschna",
+  "managePlayers": "Administrar giugaders",
+  "managePlayersButton": "Administrar giugaders",
+  "playerNameHint": "Num dal giugader",
+  "currentPlayers": "Giugaders actuals ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Las midadas vegnan memorisadas automaticamain",
+  "playersReady": "{count, plural, =1{1 giugader pront} other{{count} giugaders pronts}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Regla",
+  "cellChallengeTitle": "Sfida",
+  "cellGeekQuestionTitle": "Dumonda geek",
+  "everyoneAnswers": "Tuts respundan",
+  "selectedPlayerDrinks": "Il giugader tschernì baiva",
+  "truthTitle": "Vardad",
+  "everyoneFinishesDrink": "Tuts fineschan lur bavronda!",
+  "drinkTitle": "Baiva!",
+  "cheers": "Viva 🍻",
+  "drinkActionTitle": "Baiva!",
+  "preferenceTitle": "Tge prefieras?",
+  "preferenceExplanation": "Tuts respundan; la minoritad baiva",
+  "communistRoundContent": "RUNDA COMMUNISTA ☭: sch’in giugader sto baiver, baivan tuts",
+  "communistRoundTitle": "RUNDA COMMUNISTA!",
+  "everyoneDrinks": "Tuts baivan!",
+  "cellLabel": "Chasa:",
+  "wait": "Spetga...",
+  "tapDiceToRoll": "Tutga il dat\nper bittar",
+  "tapAnywhereToContinue": "Tutga insanua per cuntinuar",
+  "cellNumber": "Chasa {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Cumenzar il timer",
+  "secondsRemaining": "secundas restantas",
+  "skipTimer": "Sursiglir il timer",
+  "timeUp": "Il temp è scadì!",
+  "continueButton": "Cuntinuar",
+  "congratulations": "Gratulaziuns!",
+  "playerWon": "{player} ha gudagnà il gieu",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Grazia per avair giugà Wombo Combo!",
+  "noBetsYet": "Anc naginas apuestas",
+  "myBets": "Mias apuestas:",
+  "rouletteRed": "Cotschen",
+  "rouletteBlack": "Nair",
+  "rouletteGreen": "Verd",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Pèr",
+  "rouletteOdd": "Spèr",
+  "rouletteFirstDozen": "1. dunsaina",
+  "rouletteSecondDozen": "2. dunsaina",
+  "rouletteThirdDozen": "3. dunsaina",
+  "rouletteColumnOne": "Colonna 1",
+  "rouletteColumnTwo": "Colonna 2",
+  "rouletteColumnThree": "Colonna 3",
+  "roulettePayoutTwoToOne": "2 a 1",
+  "rouletteRedUpper": "COTSCHEN",
+  "rouletteBlackUpper": "NAIR",
+  "rouletteEvenUpper": "PÈR",
+  "rouletteOddUpper": "SPÈR",
+  "sipCount": "{count, plural, =1{1 schluc} other{{count} schlucs}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 magiel} other{{count} magiels}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{GUDOGNA 1 SCHLUC DA REPARTIR} other{GUDOGNA {count} SCHLUCS DA REPARTIR}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{BAIVA 1 SCHLUC} other{BAIVA {count} SCHLUCS}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{GUDOGNA 1 MAGIEL DA REPARTIR} other{GUDOGNA {count} MAGIELS DA REPARTIR}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{BAIVA 1 MAGIEL} other{BAIVA {count} MAGIELS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "NAGINAS MIDAdAS",
+  "betCount": "{count, plural, =1{1 apuesta} other{{count} apuestas}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Emprim giugader",
+  "previous": "Precedent",
+  "lastPlayer": "Ultim giugader",
+  "next": "Proxim",
+  "spinRoulette": "Girar la ruletta",
+  "rouletteResult": "Resultat da la ruletta",
+  "rouletteColorResult": "Colur: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Tutga per sursiglir",
+  "homeWidgetFirstLaunch": "Avra l’app ina giada per activar il widget",
+  "enableDarkMode": "Activar il modus stgir",
+  "disableDarkMode": "Deactivar il modus stgir",
+  "achievementsTitle": "Prestaziuns",
+  "achievementsRefreshProgress": "Actualisar il progress",
+  "achievementsLoadError": "Il progress n'ha betg pudì vegnir chargià.",
+  "achievementsCount": "{completed} da {total} sbloccadas",
+  "achievementsUnlocked": "Sbloccà",
+  "achievementsLocked": "Bloccà",
+  "achievementsPlayUnavailable": "Google Play Games n'è betg disponibel. Ti pos vesair tias prestaziuns qua.",
+  "supportOpenLinkFailed": "Il link n'ha betg pudì vegnir avert.",
+  "supportProjectTooltip": "Sustegna il project",
+  "privacyOptionsTooltip": "Opziuns da protecziun da datas",
+  "volumeTooltip": "Volumen",
+  "gameBoardNotConfigured": "Errur: la tavla n'è betg configurada",
+  "webLoadGamesFailed": "Ils gieus n'han betg pudì vegnir chargiads. Controlla tia connexiun.",
+  "appStartupFailed": "Wombo Combo n'ha betg pudì vegnir lantschà.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Reglas da Wombo Combo",
+  "achievementDescription_wombo_combo_rulebook": "Scuvra tut las reglas.",
+  "achievementTitle_team_challenge_champion": "Campiun da las sfidas d'equipa",
+  "achievementDescription_team_challenge_champion": "Scuvra tut las sfidas d'equipa.",
+  "achievementTitle_terrible_decisions_expert": "Expert da decisiuns terriblas",
+  "achievementDescription_terrible_decisions_expert": "Scuvra tut las decisiuns terriblas.",
+  "achievementTitle_truth_seeker": "Vardad u sfida: tschertgader da la vardad",
+  "achievementDescription_truth_seeker": "Scuvra tut las dumondas da vardad.",
+  "achievementTitle_wombo_combo_geek": "Geek da Wombo Combo",
+  "achievementDescription_wombo_combo_geek": "Scuvra tut las dumondas geek.",
+  "achievementTitle_most_likely_legend": "Legenda da «Tgi è il pli probabel?»",
+  "achievementDescription_most_likely_legend": "Scuvra tut las dumondas da «Tgi è il pli probabel?».",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Sin il fund!",
+  "achievementDescription_wombo_combo_bottoms_up": "Scuvra tut las sfidas da baiver.",
+  "achievementTitle_wombo_combo_champion": "Campiun da Wombo Combo",
+  "achievementDescription_wombo_combo_champion": "Terminescha ina partida da Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Ruletta: Faschai vossas apostas",
+  "achievementDescription_roulette_place_your_bets": "Gioga ina giada a la ruletta.",
+  "achievementTitle_roulette_master_of_gambling": "Ruletta: maister da las apostas",
+  "achievementDescription_roulette_master_of_gambling": "Gudogna ina aposta sin nulla a la ruletta.",
+  "achievementTitle_daredevil_100": "Vardad u sfida: senza tema",
+  "achievementDescription_daredevil_100": "Scuvra 100 sfidas.",
+  "achievementTitle_daredevil_all": "Vardad u sfida: senza tema II",
+  "achievementDescription_daredevil_all": "Scuvra tut las sfidas.",
+  "achievementTitle_countdown_100": "3 2 1 Baiva: noviz",
+  "achievementDescription_countdown_100": "Scuvra 100 dumondas dal quint davos.",
+  "achievementTitle_countdown_300": "3 2 1 Baiva: expert",
+  "achievementDescription_countdown_300": "Scuvra 300 dumondas dal quint davos.",
+  "achievementTitle_countdown_all": "3 2 1 Baiva: legenda",
+  "achievementDescription_countdown_all": "Scuvra tut las dumondas dal quint davos.",
+  "achievementTitle_never_100": "Jau n'hai mai: noviz",
+  "achievementDescription_never_100": "Scuvra 100 dumondas da «Jau n'hai mai».",
+  "achievementTitle_never_300": "Jau n'hai mai: regular",
+  "achievementDescription_never_300": "Scuvra 300 dumondas da «Jau n'hai mai».",
+  "achievementTitle_never_500": "Jau n'hai mai: expert",
+  "achievementDescription_never_500": "Scuvra 500 dumondas da «Jau n'hai mai».",
+  "achievementTitle_never_all": "Jau n'hai mai: legenda",
+  "achievementDescription_never_all": "Scuvra tut las dumondas da «Jau n'hai mai».",
+  "achievementTitle_horse_race_played": "Cursa da chavals: partenza",
+  "achievementDescription_horse_race_played": "Cumenza ina cursa da chavals.",
+  "achievementTitle_horse_race_four_suits": "Cursa da chavals: quatter colurs",
+  "achievementDescription_horse_race_four_suits": "Gudogna cun mintgina da las quatter colurs da cartas.",
+  "achievementTitle_generic_never_played": "Jau n'hai mai: emprima runda",
+  "achievementDescription_generic_never_played": "Gioga a «Jau n'hai mai».",
+  "achievementTitle_generic_most_likely_played": "Tgi è il pli probabel?: emprima tscherna",
+  "achievementDescription_generic_most_likely_played": "Gioga a «Tgi è il pli probabel?».",
+  "achievementTitle_generic_terrible_played": "Decisiuns terriblas: tscherna difficila",
+  "achievementDescription_generic_terrible_played": "Gioga a «Decisiuns terriblas».",
+  "achievementTitle_generic_truth_dare_played": "Vardad u sfida: tes turn",
+  "achievementDescription_generic_truth_dare_played": "Gioga a «Vardad u sfida».",
+  "achievementTitle_generic_321_played": "3 2 1 Baiva: quint davos cumenzà",
+  "achievementDescription_generic_321_played": "Gioga a «3 2 1».",
+  "achievementTitle_generic_teams_played": "Sfidas d'equipa: giugader d'equipa",
+  "achievementDescription_generic_teams_played": "Gioga a las sfidas d'equipa.",
+  "achievementTitle_generic_all_played": "Exploratur dals gieus da festa",
+  "achievementDescription_generic_all_played": "Gioga tut ils otg modus generals.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "bugReportTitle": "Annunziar sbagls",
+  "bugReportTypeLabel": "Tip da sbagl",
+  "bugReportCategoryTranslation": "Translaziun",
+  "bugReportCategoryFunctionality": "Funcziunalitad",
+  "bugReportCategoryOther": "Auter",
+  "bugReportAdditionalInfoLabel": "Infurmaziuns supplementaras",
+  "bugReportAdditionalInfoHint": "Tge è capità? Tge avessas ti spetgà?",
+  "bugReportDiagnosticsNote": "Datas tecnicas dal monitur actual vegnan agiuntadas automaticamain. Nums da giugaders na vegnan betg transmess.",
+  "bugReportSend": "Tarmetter rapport",
+  "bugReportSending": "Vegn tramess…",
+  "bugReportSent": "Rapport tramess cun success",
+  "bugReportSendFailedCopied": "Send failed. The report was copied into the cache.",
+  "bugReportSendFailed": "Rapport n'ha betg pudì vegnir tramess",
+  "supportOnlineProjects": "Ti ma pos gidar a tegnair mes projects online!",
+  "supportOtherProjects": "Auters projects",
+  "fortuneWheel": "roda da fortuna",
+  "versusTextVersus": "Versus",
+  "versusTextStart": "Start",
+  "versusTextBetPrompt": "Tgi vegn a gudagnar Dai giu voss tips!",
+  "versusTextTicTacToeInfo": "Giughai en roda. Tgi che ha trais en roda, gudogna.",
+  "versusTextCell": "Champ",
+  "versusTextEmptyCell": "vid",
+  "versusTextCard": "carta",
+  "versusTextFaceDown": "zuppentà",
+  "versusTextMatched": "chattà pèr",
+  "versusTextHeart": "cor",
+  "versusTextCoin": "munaida",
+  "versusTextDiamond": "diamant",
+  "versusTextClover": "Kleeblatt",
+  "versusTextCrown": "Krone",
+  "versusTextSpade": "Pik",
+  "versusTextUp": "Hoch",
+  "versusTextDown": "Runter",
+  "versusTextPongField": "Vertical Pong. Muventa la palutta sura u sut da la vart.",
+  "versusTextRockPaper": "forsch, crap, palpiri",
+  "versusTextOddsEvens": "Gist u betg gist",
+  "versusTextTicTacToe": "Tic-Tac-Toe",
+  "versusTextPong": "Retro-Pong",
+  "versusTextMemory": "Memory",
+  "versusTextThumbWar": "Rings da polesch",
+  "versusTextStaring": "Blickduell",
+  "versusTextHighFive": "Reaktionsduell",
+  "versusTextRockPaperInfo": "Mussai sin trais forschs, crap u palpiri. Tgi che gudogna duas giadas, gudogna.",
+  "versusTextOddsEvensInfo": "Tscherna pèr u spèr e mussa il medem mument 0 fin 5 dets. Dumbrai la summa.",
+  "versusTextThumbWarInfo": "Mettai ils mauns en crusch e tegnai ferm il polesch adversari trais secundas.",
+  "versusTextStaringInfo": "Guardai in l'auter en ils egls. Tgi che tschegna u ri sco emprim, perda.",
+  "versusTextHighFiveInfo": "Emprova da tutgar il maun da l'auter avant ch'el vegn tratg davent. Baratta las rollas.",
+  "versusTextTurn": "Am Zug:",
+  "versusTextWins": "gewinnt!",
+  "versusTextDraw": "Pari!",
+  "versusTextMemoryInfo": "Chattai ils pèrs. Tgi che chatta in pèr, è danovamain al tren.",
+  "versusTextPongInfo": "Mintgin dirigia la palutta a la fin da ses telefonin. Tgi che ha sco emprim 3 puncts, gudogna.",
+  "versusTextAgain": "Puspè sunar",
+  "versusTextAtLeastTwo": "Agiunscha almain dus giugaders per Versus.",
+  "versusTextClose": "Serrar",
+  "versusTextLeft": "Links",
+  "versusTextRight": "A dretga",
+  "versusTextPoker": "Poker da tschintg cartas",
+  "versusTextPokerIntro": "Mintgin survegn tschintg cartas ed astga barattar fin a trais. Il meglier maun gudogna.",
+  "versusTextPokerPass": "Dai il telefonin al giugader numnà.",
+  "versusTextPokerReveal": "Mussar mias chartas",
+  "versusTextPokerSelection": "Tscherna fin a trais cartas.",
+  "versusTextPokerDraw": "confermar il maun",
+  "versusTextCardRank": "valur",
+  "versusTextAssetError": "Ils maletgs da las chartas n'han betg pudì vegnir chargiads.",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedInfo": "Chatta ils 3 maletgs da finamira tranter 35 maletgs en moviment en tes champ. Tgi che chatta l'emprim tut ils 3, gudogna. Suenter 20 secundas gudogna il pli aut dumber da puncts; en cas d'in pari èsi pari.",
+  "versusTextWantedFind": "Find",
+  "versusTextWantedItem": "Maletg en moviment",
+  "versusTextArmWrestle": "strenschida dal bratsch",
+  "versusTextArmWrestleInfo": "Pusai ils cumbels sin ina maisa stabila e smatgai il maun da l'auter engiu. Chalai immediat en cas da dolurs.",
+  "versusTextTapRace": "Duel da tippar",
+  "versusTextTapRaceInfo": "Omadus tippan durant 10 secundas uschè savens sco pussaivel sin lur agen buttun. Il pli aut dumber da puncts gudogna.",
+  "versusTextTap": "TIP!",
+  "versusTextTrafficLight": "ampla",
+  "versusTextTrafficLightInfo": "Spetgai sin verd e smatgai lura sin voss buttun. Tgi che tippescha tar cotschen ha ina partenza fallada e perda. La pli sperta reacziun gudogna.",
+  "versusTextLightWait": "SPETGAR",
+  "versusTextLightNow": "LOS!",
+  "versusTextLightPress": "TIP!",
+  "versusTextLightFalseStart": "Entschatta fallada",
+  "versusTextLightNoReaction": "Nagina reacziun",
+  "versusTextLightFinished": "Finì",
+  "versusTextPerfectTimer": "Ura da stop perfetga",
+  "versusTextPerfectTimerInfo": "Mintgin emprova da tegnair l'ura da stop invisibla uschè exact sco pussaivel tar 5000 secundas. Dai vinavant il telefonin.",
+  "versusTextClockPass": "Inditgescha il telefonin",
+  "versusTextClockStart": "far ir l'ura da stop",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Finamira: 5,000 s",
+  "versusTextClockRunning": "Il temp è zuppà. Sa tegna uschè datiers da tschintg secundas sco pussaivel.",
+  "versusTextDanceDuel": "stgadanada",
+  "versusTextDanceDuelInfo": "Sautai omadus 20 secundas al ritmus da la gruppa. Ils auters decidan tgi che gudogna.",
+  "versusTextHigherLower": "Pli aut u pli bass",
+  "versusTextHigherLowerInfo": "Giughai in suenter l'auter. Mintgin tippescha tschintg giadas, sche la proxima carta è pli auta u pli bassa. L'ass quinta sco carta la pli auta.",
+  "versusTextHigher": "Pli aut",
+  "versusTextLower": "Pli bass",
+  "versusTextHigherPass": "Inditgescha il telefonin",
+  "versusTextHigherReady": "Mussar mia charta",
+  "versusTextHigherProgress": "previsiun",
+  "versusTextHigherCorrect": "Endretg!",
+  "versusTextHigherWrong": "Deplorablamain fallà!",
+  "versusTextHigherContinue": "Next Card",
+  "versusTextCardMatch": "Medemas chartas",
+  "versusTextCardMatchInfo": "Guardai duas cartas durant 20 secundas. Han els la medema valur, tippai avant voss adversari. L'emprim tip correct porta 1 punct; in tip tar differentas valurs custa 1 punct. Il pli aut dumber da puncts gudogna.",
+  "versusTextCardMatchTap": "PAREGL!",
+  "versusTextCardMatchRound": "pèr",
+  "versusTextCardMatchCorrect": "Correct! +1",
+  "versusTextCardMatchFalse": "Fallo! -1",
+  "versusTextPrecision": "precisiun",
+  "versusTextPrecisionInfo": "Omadus ferman lur marker muventà uschè datiers da la mesadad sco pussaivel. Vus avais mintgamai 3 emprovas ed en tut 15 secundas. Per emprova datti fin 100 puncts. Il pli aut dumber da puncts gudogna.",
+  "versusTextPrecisionPoints": "puncts",
+  "versusTextPrecisionTarget": "Stoppa il marker entamez",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionLast": "Ultima emprova",
+  "versusTextPrecisionAttempt": "emprova",
+  "versusTextFashionShow": "duel da passaporta",
+  "versusTextFashionShowInfo": "Mussai in suenter l'auter vossa cumparsa da runal la pli originala. Vus avais mintgamai fin 20 secundas. La gruppa tscherna il victur.",
+  "versusTextSquatDuel": "duel en schanuglias",
+  "versusTextSquatDuelInfo": "Faschai en 20 secundas uschè bleras storschas controlladas sco pussaivel. Mo repetiziuns cumplettas quintan. Tgi che dumogna dapli, gudogna. Chala tar dolurs.",
+  "versusTextPushUpDuel": "duel da giaschair",
+  "versusTextPushUpDuelInfo": "Faschai en 20 secundas uschè bleras pusadas da giaschair controlladas sco pussaivel. Mo repetiziuns cumplettas quintan. Tgi che dumogna dapli, gudogna. Chala tar dolurs.",
+  "versusTextJokeDuel": "duel da nauschas sgnoccas",
+  "versusTextJokeDuelInfo": "Raquintai alternantamain nauschas sgnoccas senza rir. Tgi che ri sco emprim, perda. Nagin na ri, tscherna la gruppa la sgnocca la pli legra.",
+  "versusTextFlexibilityDuel": "duel da movibladad",
+  "versusTextFlexibilityDuelInfo": "Emprova da tutgar cun schanuglias stendidas la detta dals pes. Tgi che vegn vinavant senza exagerar, gudogna.",
+  "versusTextParanormalStoryDuel": "Istorgias paranormalas",
+  "versusTextParanormalStoryDuelInfo": "Omadus raquintan lur istorgia la pli nunusitada paranormala u misteriusa. La gruppa tscherna la plü impreschiunanta.",
+  "versusTextTwerkDuel": "duel da twerk",
+  "versusTextTwerkDuelInfo": "Mussai omadus in curt saut da Twerk. La gruppa tscherna la represchentaziun la pli originala; la participaziun è facultativa.",
+  "versusTextObjectFlirtDuel": "Duel da scharm d'object",
+  "versusTextObjectFlirtDuelInfo": "Faschai in cumpliment creativ, legher ad in object sco ina lampa u in plimatsch. La gruppa tscherna la cumparsa la pli spiertusa.",
+  "versusTextFloorRaceDuel": "cursa per terra",
+  "versusTextFloorRaceDuelInfo": "Mettai vus sin in palantschieu liber e segir, cun las chommas serradas e la bratscha vi dal corp. As muventai senza star si fin a la destinaziun vischina.",
+  "versusTextTeamsRepresentative": "Mintga team elegia in represchentant per ina concurrenza en ****",
+  "versusTextTeamsSelectRepresentative": "Tscherni in represchentant da mintga team",
+  "versusTextVs": "VS",
+  "impostorTextSetUpGame": "Endrizzar il gieu",
+  "impostorTextPlayerCount": "{count} giugaders",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAtLeastThree": "I dovra almain 3 giugaders.",
+  "impostorTextKeyWords": "Chavazzins",
+  "impostorTextKeyWordsInfo": "Sin il pli in pled clav mintgamai dus giugaders normals (fin trais). Ils pleds vegnan distribuids: Mintga giugader survegn mo ina carta.",
+  "impostorTextSecretVoting": "Votaziun secreta",
+  "impostorTextSecretVotingInfo": "Mintga giugader votescha a moda secreta.",
+  "impostorTextMultipleRounds": "Pliras rundas da votaziun",
+  "impostorTextStartGame": "Start Game",
+  "impostorTextBeginDiscussion": "Diskussion beginnen",
+  "impostorTextNextPlayer": "Proxim giugader",
+  "impostorTextPassTo": "dar vinavant",
+  "impostorTextSecretCard": "Tia carta secreta",
+  "impostorTextHideCard": "Verbergen Karte",
+  "impostorTextRevealCard": "Discover map",
+  "impostorTextRoundNumber": "Runda {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Temp per avis!",
+  "impostorTextFirstToSpeak": "Discurra l'emprim",
+  "impostorTextDescribeWords": "Descrivai ils pleds sainza tils dir directamaing. Chattai ora tgi che fa mo sco.",
+  "impostorTextStartSecretVoting": "Lantschar votaziun secreta",
+  "impostorTextManualVotingInfo": "Decidai sezs co vus vuschais. L'app na registrescha betg questas vuschs.",
+  "impostorTextFinishRevealRoles": "Finir e scuvrir rollas",
+  "impostorTextPassVoter": "Dai vinavant l'apparat a la persuna che votescha. Nagin auter na dastga vesair lur elecziun.",
+  "impostorTextShowCandidates": "Candidats anzeigen",
+  "impostorTextChooseElimination": "Tscherna tgi che croda ora. Ti na dastgas betg vuschar per tai.",
+  "impostorTextConfirmVote": "Confermar la vusch",
+  "impostorTextVotingResults": "Resultat da la votaziun",
+  "impostorTextVotesCount": "{count} Vuschs",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Pari: Nagin croda ora.",
+  "impostorTextEliminatedPlayer": "Giugader crudà ora",
+  "impostorTextRoleValue": "Rolla: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Votar danovamain",
+  "impostorTextNextRound": "Proxima runda",
+  "impostorTextSeeFinalResult": "Mussar il resultat final",
+  "impostorTextVotingComplete": "La votaziun è serrada giu.",
+  "impostorTextGameOver": "Gieu terminà",
+  "impostorTextEveryonesRoles": "Rollas da tut ils giugaders",
+  "impostorTextNewGame": "Nov gieu",
+  "impostorTextStartError": "Il gieu n'ha betg pudì vegnir cumenzà. Controlla las configuraziuns.",
+  "impostorTextRegular": "Giugader normal",
+  "impostorTextUndercover": "Giugader secret",
+  "impostorTextImpostor": "cugliunader",
+  "impostorTextRoleLimits": "Cugliunaders: main che la mesadad. Cugliunaders e giugaders zuppads ensemen: sin il pli la mesadad da tut ils giugaders.",
+  "impostorTextImpostorCounter": "cugliunader (senza pled)",
+  "impostorTextUndercoverCounter": "giugaders zuppads (pled sumegliant)",
+  "impostorTextUndercoverInfo": "Il giugader zuppà survegn in auter pled e n'enconuscha betg sia rolla.",
+  "impostorTextMultipleRoundsInfo": "Repeti la votaziun fin che tut ils cugliunaders èn vegnids chattads u ch'els èn tuttina numerus sco ils ulteriurs giugaders.",
+  "impostorTextImpostorCard": "Ti es l'engionader. Na lascha remartgar nagut!",
+  "impostorTextAllImpostorsFound": "Tut ils cugliunaders èn vegnids chattads!",
+  "impostorTextImpostorsWin": "Ils cugliunaders èn gist uschè numerus sco ils ulteriurs giugaders u en surpli.",
+  "gameImpostor": "cugliunader",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Mintga giugader survegn duas chartas. Tira dapli chartas u ferma. La pli auta summa senza surpassar 21 gudogna.",
+  "versusTextBlackjackHit": "Tirar ina charta",
+  "versusTextBlackjackStand": "Fermar",
+  "versusTextDiceDuel": "Duel da dats",
+  "versusTextDiceDuelInfo": "Mintga giugader bitta in dat. Il dumber pli aut gudogna; sch'ils dumbers èn eguals, èsi pari.",
+  "versusTextDiceRoll": "Bittar il dat",
+  "equiposMode": "Equipas",
+  "impostorTextHideBeforePass": "Zuppa la carta avant che dar vinavant l'apparat.",
+  "impostorTextTapCardPrivately": "Tippa sin la charta per scuvrir ella mo per tai.",
+  "impostorTextTapToReveal": "Tippar per scuvrir"
+}

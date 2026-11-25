@@ -1,0 +1,55 @@
+name: wombo_combo_web
+description: Wombo Combo - Flutter Web
+publish_to: 'none'
+
+version: 2.5.2+68
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  intl: ^0.20.3
+  google_fonts: ^9.0.0
+  audioplayers: ^6.8.1
+  font_awesome_flutter: ^11.0.0
+  url_launcher: ^6.3.2
+  shared_preferences: 2.5.5
+  provider: ^6.1.1
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  image: ^4.12.0
+
+flutter:
+  generate: false
+  uses-material-design: true
+
+  assets:
+    - assets/barajaEsp/
+    - assets/fichas/
+    - assets/ruletas/
+    - assets/dados/
+    - assets/players/
+    - assets/icons/
+    - assets/memory/
+    - assets/poker/
+    - assets/eventos/
+    - assets/eventos/navidad/
+    - assets/eventos/navidad/barajaEsp/
+    - assets/eventos/navidad/poker/
+    - assets/eventos/navidad/icons/
+    - assets/eventos/halloween/
+    - assets/eventos/halloween/barajaEsp/
+    - assets/eventos/halloween/poker/
+    - assets/eventos/halloween/icons/
+    - assets/qrs/
+    - assets/tick.wav
+    - assets/i18n/

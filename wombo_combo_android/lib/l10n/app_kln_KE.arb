@@ -1,0 +1,463 @@
+{
+  "@@locale": "kln_KE",
+  "versusTextSpade": "Rotok",
+  "versusTextClover": "Rungusiek",
+  "versusTextDiamond": "Chepkondok",
+  "skipTimer": "Tar sait",
+  "supportOnlineProjects": "Imuch itoret boisiosiek che miten en lieng'it.",
+  "supportOtherProjects": "Boisiosiek alak",
+  "enableDarkMode": "Tesen komosiet ne motet",
+  "disableDarkMode": "Kong'et komosiet ne motet",
+  "fortuneWheel": "Roulette nebo kanyor",
+  "addNamesUnlockModes": "Tesen pich che uren si kobit ureriosiek, tetutik ak tebutik alak.",
+  "achievementsTitle": "Tuguk che kikonyoru",
+  "achievementsRefreshProgress": "Kigoi tai kora",
+  "achievementsLoadError": "Ma kimuch kigeer tai.",
+  "achievementsCount": "{completed} en {total} che kikonyoru",
+  "achievementsUnlocked": "Che kikonyoru",
+  "achievementsLocked": "Che matinye",
+  "achievementsPlayUnavailable": "Ma mi Google Play Games. Imuch igeer tuguk che kikonyoru en yu.",
+  "supportOpenLinkFailed": "Ma kimuch kinyal ng'alechab lieng'it.",
+  "supportProjectTooltip": "Toret boisiet",
+  "privacyOptionsTooltip": "Tugukab kalyetab inye",
+  "volumeTooltip": "Ng'alekab ogo",
+  "gameBoardNotConfigured": "Kaimutiet: Ma ki chob ng'alekab ureriet",
+  "webLoadGamesFailed": "Ma kimuch kinyoru ureriosiek. Geer lieng'it.",
+  "appStartupFailed": "Ma kimuch ki nam Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Ng'alekab ureriet Wombo Combo",
+  "achievementDescription_wombo_combo_rulebook": "Ogeere ng'alekab ureriet tugul.",
+  "achievementTitle_team_challenge_champion": "Champion nebo tugukab tibik",
+  "achievementDescription_team_challenge_champion": "Ogeere tugukab tibik tugul.",
+  "achievementTitle_terrible_decisions_expert": "Chito ne ngen ng'alek che ma mie",
+  "achievementDescription_terrible_decisions_expert": "Ogeere ng'alek che ma mie tugul.",
+  "achievementTitle_truth_seeker": "Imanet ak Tetut: Chito ne cheng' imanet",
+  "achievementDescription_truth_seeker": "Ogeere ng'alekab imanet tugul.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo: Geek",
+  "achievementDescription_wombo_combo_geek": "Ogeere tebutikab geek tugul.",
+  "achievementTitle_most_likely_legend": "Most Likely: Chito nebo ng'alek",
+  "achievementDescription_most_likely_legend": "Ogeere tebutikab Most Likely tugul.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ketar che kagui",
+  "achievementDescription_wombo_combo_bottoms_up": "Ogeere ng'alekab ketugul tugul.",
+  "achievementTitle_wombo_combo_champion": "Champion nebo Wombo Combo",
+  "achievementDescription_wombo_combo_champion": "Tar urerietab Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Chebetich tuguk",
+  "achievementDescription_roulette_place_your_bets": "Ur roulette agenge.",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Chito ne ngen chebetich",
+  "achievementDescription_roulette_master_of_gambling": "Nyor chebetich ne bo zero en roulette.",
+  "achievementTitle_daredevil_100": "Imanet ak Tetut: Chito ne ma chome cheme",
+  "achievementDescription_daredevil_100": "Ogeere tetutik 100.",
+  "achievementTitle_daredevil_all": "Imanet ak Tetut: Chito ne ma chome cheme II",
+  "achievementDescription_daredevil_all": "Ogeere tetutik tugul.",
+  "achievementTitle_countdown_100": "3 2 1 Drink: Ne kaibwot",
+  "achievementDescription_countdown_100": "Ogeere tebutik 100 che bo 3 2 1.",
+  "achievementTitle_countdown_300": "3 2 1 Drink: Chito ne ngen",
+  "achievementDescription_countdown_300": "Ogeere tebutik 300 che bo 3 2 1.",
+  "achievementTitle_countdown_all": "3 2 1 Drink: Ne bo ng'alek tugul",
+  "achievementDescription_countdown_all": "Ogeere tebutikab 3 2 1 tugul.",
+  "achievementTitle_never_100": "Matinye...: Ne kaibwot",
+  "achievementDescription_never_100": "Ogeere tebutik 100 che bo Matinye.",
+  "achievementTitle_never_300": "Matinye...: Ne kataiy",
+  "achievementDescription_never_300": "Ogeere tebutik 300 che bo Matinye.",
+  "achievementTitle_never_500": "Matinye...: Chito ne ngen",
+  "achievementDescription_never_500": "Ogeere tebutik 500 che bo Matinye.",
+  "achievementTitle_never_all": "Matinye...: Ne bo ng'alek tugul",
+  "achievementDescription_never_all": "Ogeere tebutikab Matinye tugul.",
+  "achievementTitle_horse_race_played": "Urerietab farasi: Kainetab tai",
+  "achievementDescription_horse_race_played": "Nam urerietab farasi.",
+  "achievementTitle_horse_race_four_suits": "Urerietab farasi: Tuguk angwan",
+  "achievementDescription_horse_race_four_suits": "Nyor en tuguk angwan che bo karatak.",
+  "achievementTitle_generic_never_played": "Matinye...: Uroret ne bo tai",
+  "achievementDescription_generic_never_played": "Ur urerietab Matinye.",
+  "achievementTitle_generic_most_likely_played": "Most Likely: Senet ne bo tai",
+  "achievementDescription_generic_most_likely_played": "Ur urerietab Most Likely.",
+  "achievementTitle_generic_terrible_played": "Ng'alek che ma mie: Senet ne nyan",
+  "achievementDescription_generic_terrible_played": "Ur urerietab Ng'alek che ma mie.",
+  "achievementTitle_generic_truth_dare_played": "Imanet ak Tetut: Tai neng'ung'",
+  "achievementDescription_generic_truth_dare_played": "Ur urerietab Imanet ak Tetut.",
+  "achievementTitle_generic_321_played": "3 2 1 Drink: Kainetab kounti",
+  "achievementDescription_generic_321_played": "Ur urerietab 3 2 1.",
+  "achievementTitle_generic_teams_played": "Team Challenges: Chito nebo tibik",
+  "achievementDescription_generic_teams_played": "Ur urerietab Team Challenges.",
+  "achievementTitle_generic_all_played": "Chito ne geer ureriosiek",
+  "achievementDescription_generic_all_played": "Ur ureriosiek lo sisit tugul.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "rouletteRed": "Pirir",
+  "rouletteRedUpper": "PIRIR",
+  "rouletteBlack": "Tui",
+  "rouletteBlackUpper": "TUI",
+  "versusTextStart": "Nam",
+  "wait": "Kany...",
+  "versusTextLightWait": "KANY",
+  "versusTextRight": "Tai",
+  "gameYoNunca": "Matinye...",
+  "gameTerribleDecisions": "Ng'alek che ma mie",
+  "gameHorseRace": "Urerietab farasi",
+  "gameTruthDare": "Imanet ak Tetut",
+  "game321Drink": "3, 2, 1... Yee!",
+  "gameDrinkRoulette": "Roulette nebo yee",
+  "yoNuncaUpper": "MATINYE...",
+  "truthUpper": "IMANET",
+  "dareUpper": "TETUT",
+  "truthTitle": "Imanet",
+  "versusTextAgain": "Kora",
+  "versusTextClockStart": "Nam",
+  "versusTextClockStop": "Tar",
+  "versusTextLightNow": "IWE!",
+  "impostorTextStartGame": "Nam ureriet",
+  "impostorTextGameOver": "Katar ureriet",
+  "add": "Tesen",
+  "addNamesHint": "Tesen kainaik",
+  "enterName": "Tesen kainet",
+  "playerNameHint": "Kainetab chito",
+  "playersLabel": "Pich:",
+  "currentPlayers": "Pich nguni ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextPlayerCount": "{count} pich",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nextPlayer": "Chito ne isibu",
+  "impostorTextNextPlayer": "Chito ne isibu",
+  "impostorTextNewGame": "Ureriet ne lel",
+  "impostorTextSetUpGame": "Chob ureriet",
+  "impostorTextAtLeastThree": "Nyolu pich somok",
+  "versusTextPrecisionStop": "TELEL!",
+  "versusTextEmptyCell": "Momi",
+  "firstPlayer": "Chito ne bo tai",
+  "bugReportCategoryOther": "Alak",
+  "versusTextHeart": "Muguleldo",
+  "versusTextUp": "Baraak",
+  "versusTextDown": "Ng'wony",
+  "versusTextHigher": "Baraak",
+  "versusTextLower": "Ng'wony",
+  "versusTextHigherLower": "Baraak anan ng'wony",
+  "empty": "Momi",
+  "playAgain": "Kora",
+  "startTimer": "Nam",
+  "versusTextVs": "VS",
+  "placeYourBets": "Chebetich tuguk!",
+  "startRace": "Nam urerietab farasi",
+  "cellRuleTitle": "Ng'alekab ureriet",
+  "cellChallengeTitle": "Tetut",
+  "drinkTitle": "Yee!",
+  "next": "Ne isibu",
+  "impostorTextRoundNumber": "Uroret {round}",
+  "impostorTextNextRound": "Uroret ne isibu",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "nextChallenge": "Tetut ne isibu",
+  "teams": "Tibik",
+  "viewTeams": "Geer tibik",
+  "versusTextVersus": "VS",
+  "versusTextLightFinished": "Katar",
+  "roulettePayoutTwoToOne": "2:1",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "betLossDetail": "{bet}: -{amount}",
+  "versusTextAtLeastTwo": "Nyolu pich aeng",
+  "versusTextHigherCorrect": "Mie!",
+  "versusTextCardMatchCorrect": "Mie! +1",
+  "versusTextHigherWrong": "Ma mie!",
+  "versusTextCardMatchFalse": "Ma mie! -1",
+  "versusTextPrecisionAttempt": "Uroret",
+  "impostorTextBeginDiscussion": "Nam ng'alek",
+  "drinkActionTitle": "Yee!",
+  "continueButton": "Tesetai",
+  "redTeam": "Tibik che pirir",
+  "noBetsYet": "Ma mi chebetich",
+  "versusTextCard": "Karat",
+  "versusTextWins": "Nyor!",
+  "impostorTextRevealCard": "Geer karat",
+  "blueTeam": "Tibik che buluu",
+  "choose": "Lewen:",
+  "lastPlayer": "Chito ne bo let",
+  "versusTextCardMatch": "Karatak che u agenge",
+  "versusTextCardMatchRound": "Karatak aeng'",
+  "versusTextPokerReveal": "Geer karatak nyun",
+  "versusTextPoker": "Poker nebo karatak mut",
+  "impostorTextVotesCount": "Kura: {count}",
+  "impostorTextVoteAgain": "Kura kora",
+  "impostorTextVotingComplete": "Katar kura",
+  "versusTextClockTarget": "Sait ne nyolu: 5.000 s",
+  "versusTextLightFalseStart": "Nam ne ma mie",
+  "versusTextWantedFind": "Cheng'",
+  "rouletteColorResult": "Kalait: {color}",
+  "versusTextTurn": "Uroret:",
+  "rouletteGreen": "Nyalil",
+  "impostorTextFirstToSpeak": "Chito ne bo tai ne kong'alal",
+  "versusTextTeamsSelectRepresentative": "Lewen chito en tibik tugul",
+  "versusTextMatched": "U agenge",
+  "versusTextPrecisionLast": "Uroret ne bo let",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "turnOf": "Uroret:",
+  "suitCopas": "Kikombok",
+  "versusTextClose": "Ker",
+  "versusTextHigherContinue": "Karat ne isibu",
+  "versusTextHigherReady": "Geer karat nyun",
+  "versusTextCardMatchTap": "U AGEN'!",
+  "versusTextDraw": "U agenge!",
+  "impostorTextHideCard": "Ker karat",
+  "versusTextPong": "Pong ne bo keny",
+  "myBets": "Chebetich nyun:",
+  "impostorTextConfirmVote": "Yan kura",
+  "rouletteFirstDozen": "1–12",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "congratulations": "Kalasunet!",
+  "timeUp": "Katar sait!",
+  "versusTextPokerDraw": "Yan karatak",
+  "versusTextWanted": "Cheng'!",
+  "back": "Wegen",
+  "versusTextLeft": "Katam",
+  "thanksForPlaying": "Kongoi en urerietab Wombo Combo!",
+  "versusTextClockPass": "Gon simoit",
+  "versusTextHigherPass": "Gon simoit",
+  "impostorTextPassTo": "Gon",
+  "impostorTextKeyWords": "Ng'alek che nyolu",
+  "versusTextWantedItem": "Pichait ne ui",
+  "bugReportTitle": "Logoiyotab kaimutiet",
+  "bugReportSend": "Yog logoiyotab kaimutiet",
+  "deck": "Karatak",
+  "deckCards": "{count, plural, =0{0 karatak} =1{1 karat} other{{count} karatak}}",
+  "drawCard": "Nyor karat",
+  "versusTextHigherProgress": "Senet",
+  "impostorTextRoleValue": "Boisiet: {role}",
+  "versusTextBetPrompt": "Ong'o ne nyoru? Chebetich tuguk!",
+  "impostorTextShowCandidates": "Geer pich che kilewen",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "betCount": "{count, plural, =1{1 chebet} other{{count} chebetich}}",
+  "impostorTextEveryonesRoles": "Boisiosiekab pich tugul",
+  "impostorTextFinishRevealRoles": "Katar ak geer boisiosiek",
+  "versusTextTeamsRepresentative": "Lewen chito en tibik tugul ne ur ****",
+  "versusTextAssetError": "Ma kimuch kigeer pichainikab karatak.",
+  "impostorTextStartError": "Ma kimuch ki nam ureriet. Geer ng'alek che kichob.",
+  "versusTextLightNoReaction": "Ma ki iwe",
+  "versusTextTicTacToe": "Urerietab X/O",
+  "playerWon": "{player} nyoru ureriet!",
+  "impostorTextMultipleRounds": "Urorosiekab kura",
+  "versusTextMemory": "Bwat",
+  "versusTextDanceDuel": "Urerietab marar",
+  "versusTextPerfectTimer": "Sait ne mie",
+  "versusTextTwerkDuel": "Urerietab Twerk",
+  "bugReportSendFailed": "Ma kimuch ki yog logoiyotab kaimutiet.",
+  "bugReportSending": "Ki yog logoiyotab kaimutiet…",
+  "versusTextMemoryInfo": "Cheng' karatak che u agenge. Ye inyor karatak che u agenge, ur kora.",
+  "selectedPlayerDrinks": "Chito ne kilewen yee",
+  "everyoneDrinks": "Bik tugul oye!",
+  "rouletteResult": "Ng'alekab Roulette",
+  "spinRoulette": "Nam Roulette",
+  "impostorTextVotingResults": "Ng'alekab kura",
+  "raceAboutToStart": "Urerietab farasi nam nguni!",
+  "impostorTextSeeFinalResult": "Geer ng'alekab kura ne bo let",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "bugReportAdditionalInfoLabel": "Ng'alek alak",
+  "bugReportCategoryTranslation": "Waletab ng'alek",
+  "bugReportSent": "Kigiyog logoiyotab kaimutiet.",
+  "impostorTextSecretCard": "Karat ne bo ng'ung' kityo",
+  "impostorTextSecretVoting": "Kura ne ma ki geer",
+  "impostorTextStartSecretVoting": "Nam kura ne ma ki geer",
+  "impostorTextSecretVotingInfo": "Chito tugul kura ne ma ki geer.",
+  "impostorTextTimeToGiveClues": "Saitab ng'alek che nyolu!",
+  "impostorTextVotingTie": "Kura che u agenge: ma mi chito ne kilewen.",
+  "versusTextPokerPass": "Gon simoit en chito ne kilewen. Chito inoto kityo geer karatak.",
+  "versusTextFaceDown": "Ker karatak",
+  "versusTextPrecisionTarget": "TELEL en kwen",
+  "betOnWinningHorse": "Chebetich tuguk en farasi ne nyoru",
+  "gameImpostor": "Chito ne ma mi ng'alek",
+  "impostorTextImpostor": "Chito ne ma mi ng'alek",
+  "impostorTextImpostorCounter": "Bik che ma mi ng'alek",
+  "impostorTextRegular": "Chito ne tinye ng'alet",
+  "impostorTextUndercover": "Chito ne tinye ng'alet ne ma u agenge",
+  "impostorTextUndercoverCounter": "Bik che tinye ng'alek che ma u agenge",
+  "versusTextTrafficLight": "Lait ne pirir ak nyalil",
+  "cellGeekQuestionTitle": "Tebetab geek",
+  "noChanges": "Momi walutik",
+  "impostorTextAllImpostorsFound": "Kiginyor bik tugul che ma mi ng'alek!",
+  "versusTextPokerIntro": "Chito tugul kotinye karatak mut ak imuch kowal somok. Karatak che mie nyoru. Gon simoit en chito ne isibu.",
+  "previous": "Ne bo tai",
+  "managePlayers": "Chob pich",
+  "managePlayersButton": "Chob pich",
+  "versusTextCoin": "Chepkondok",
+  "suitOros": "Chepkondok",
+  "versusTextPokerSelection": "Lewen karatak che ma sir somok si iwol, anan irib karatak mut tugul.",
+  "versusTextClockRunning": "Sait ma ki geer. Telel ak konyo sekonde mut.",
+  "bugReportCategoryFunctionality": "Boisietab app",
+  "impostorTextUndercoverInfo": "Chito ne tinye ng'alet ne ma u agenge ko geer ng'alet age, ago ma ingen boisietnyin.",
+  "gameMostLikely": "Ng'o ne imuch...?",
+  "mostLikelyUpper": "NG'O NE IMUCH...?",
+  "preferenceTitle": "Ne ne imoche?",
+  "whatDoYouPreferUpper": "NE NE IMOCHE?",
+  "preferenceExplanation": "Bik tugul kong'alal; bik che ma u chang' oye.",
+  "versusTextArmWrestle": "Urerietab eut",
+  "versusTextPrecision": "Telel en kwen",
+  "versusTextStaring": "Urerietab geer",
+  "impostorTextPassVoter": "Gon simoit en chito ne ikura. Bik alak ma nyolu kogeer ne kilewen.",
+  "impostorTextManualVotingInfo": "Lewen ongae ne okura en inye. App ma kobit kurasiek.",
+  "duplicateName": "Kainet ni ko mi.",
+  "everyoneFinishesDrink": "Bik tugul oye kotar!",
+  "communistRoundTitle": "URORETAB KOMMUNIST!",
+  "communistRoundContent": "URORETAB KOMMUNIST ☭: Ye chito agenge nyolu koyee, bik tugul oye.",
+  "drinkForEachMissing": "Yee en tuguk tugul che ma ki nyor.",
+  "secondsRemaining": "Sekondisiek che mi",
+  "versusTextTicTacToeInfo": "Bik aeng' kogit urorosiek. Ye irwoch lainit ne bo somok, inyor.",
+  "versusTextPerfectTimerInfo": "Chito tugul kochob tar sait en 5.000 s ne ma ki geer. Gon simoit en chito ne isibu. Chito ne konyo 5.000 s ne mie nyoru.",
+  "versusTextFloorRaceDuel": "Urerietab labat en ng'wony",
+  "impostorTextImpostorsWin": "Bik che ma mi ng'alek ko u agenge anan ko chang' kosir bik alak che miten.",
+  "impostorTextImpostorCard": "Inye chito ne ma mi ng'alek. Ur ak bik alak!",
+  "impostorTextChooseElimination": "Lewen chito ne kiwete. Ma imuch iikura inyegei.",
+  "versusTextObjectFlirtDuel": "Urerietab ng'alek che mie en tuguk che ma sob",
+  "versusTextParanormalStoryDuel": "Urerietab ng'alekab tuguk che ma kigen",
+  "versusTextFashionShow": "Urerietab konyoru itondo",
+  "bugReportTypeLabel": "Kaimutiet ne nee?",
+  "impostorTextEliminatedPlayer": "Chito ne kiwete",
+  "versusTextJokeDuel": "Urerietab ng'alek che ya che mile bik",
+  "versusTextParanormalStoryDuelInfo": "Chito tugul kong'alal ng'alekab tuguk che ma kigen. Bik alak kolewen ng'alek che mie.",
+  "versusTextCrown": "Naaryeet",
+  "versusTextRockPaper": "Koita, kartaasiit ak magasit",
+  "versusTextThumbWar": "Urerietab kipteesot",
+  "suitEspadas": "Rotok",
+  "suitBastos": "Rungusiek",
+  "everyoneAnswers": "Bik tugul kong'alal",
+  "versusTextTap": "Sapsap!",
+  "versusTextLightPress": "Sapsap!",
+  "versusTextTapRace": "Labatetab sapsap",
+  "versusTextPrecisionPoints": "Pointisiek",
+  "discards": "Karatak che kiwete",
+  "hidalgoCount": "{count, plural, =1{kikombet agenge} other{kikombok {count}}}",
+  "drinksHidalgos": "{count, plural, =1{Yee kikombet agenge} other{Yee kikombok {count}}}",
+  "playersReady": "{count, plural, =1{Chito agenge ne kichob} other{{count} pich che kichob}}",
+  "versusTextHighFive": "Urerietab sapsap",
+  "versusTextSquatDuel": "Urerietab squat",
+  "versusTextPushUpDuel": "Urerietab push-up",
+  "nameTooLong": "Kainet ma nyolu kosir karaktasiek 15.",
+  "versusTextFlexibilityDuel": "Urerietab nyelnyel",
+  "versusTextTapRaceInfo": "Bik aeng' kosapsap butonit ne bo chito tugul en sekonde taman. Chito ne tinye pointisiek che chang' ko nyoru.",
+  "versusTextDanceDuelInfo": "Bik aeng' komarar en sekonde tiptem en sautit ne kilewen bik. Bik alak kolewen chito ne nyoru.",
+  "versusTextFashionShowInfo": "Bik aeng' kogit konyoru itondo en sekonde tiptem. Bik alak kolewen chito ne nyoru.",
+  "cheers": "Kalasunet! 🍻",
+  "rouletteColumnOne": "Kolom agenge",
+  "rouletteColumnTwo": "Kolom aeng'",
+  "rouletteColumnThree": "Kolom somok",
+  "versusTextThumbWarInfo": "Bik aeng' korib eutik ak kitem korib kipteesotab chito age en sekondisiek somok.",
+  "tapToSkip": "Sapsap si itar",
+  "tapAnywhereToContinue": "Sapsap wuitugul. Tesetai.",
+  "winsHidalgosToDistribute": "{count, plural, =1{Nyor kikombet agenge si igon} other{Nyor kikombok {count} si igon}}",
+  "cellLabel": "Mraba:",
+  "cellNumber": "Mraba {number}",
+  "versusTextCell": "Mraba",
+  "rouletteEven": "Shufwa",
+  "rouletteEvenUpper": "SHUFWA",
+  "rouletteOdd": "Witiri",
+  "rouletteOddUpper": "WITIRI",
+  "versusTextOddsEvens": "Witiri anan shufwa",
+  "sipCount": "{count, plural, =1{1 funda} other{{count} mafunda}}",
+  "drinksSips": "{count, plural, =1{Yee funda agenge} other{Yee mafunda {count}}}",
+  "winsSipsToDistribute": "{count, plural, =1{Nyor funda agenge si igon} other{Nyor mafunda {count} si igon}}",
+  "versusTextCardRank": "Rank",
+  "versusTextRockPaperInfo": "En somok, bik aeng' konyoru koita, kartaasiit anan magasit. Chito ne nyoru urorosiek aeng' ko nyoru.",
+  "versusTextPongInfo": "Chito tugul kotinye paddle en letab simoit. Chito ne nyoru pointisiek somok ko nyoru.",
+  "impostorTextMultipleRoundsInfo": "Ur kora agoi kiginyor bik tugul che ma mi ng'alek, anan bik che ma mi ng'alek ko u agenge anan ko chang' kosir bik alak che miten.",
+  "equiposMode": "Tibik",
+  "impostorTextTapToReveal": "Geer karat",
+  "impostorTextTapCardPrivately": "Geer karat nyun kityo",
+  "impostorTextHideBeforePass": "Ker karat, gon simoit."
+}

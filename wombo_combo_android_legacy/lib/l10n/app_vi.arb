@@ -1,0 +1,570 @@
+{
+  "@@locale": "vi",
+  "enterName": "Vui lòng nhập tên",
+  "duplicateName": "Tên này đã tồn tại",
+  "nameTooLong": "Tên không được dài quá 15 ký tự",
+  "gameYoNunca": "Tôi chưa bao giờ",
+  "gameMostLikely": "Ai có khả năng nhất?",
+  "gameTerribleDecisions": "Những quyết định tồi tệ",
+  "gameHorseRace": "Đua ngựa",
+  "gameTruthDare": "Thật hay Thách",
+  "game321Drink": "3, 2, 1... Uống!",
+  "gameDrinkRoulette": "Vòng quay uống rượu",
+  "adultWarning": "Ứng dụng này có chủ đề người lớn và đề cập đến đồ uống có cồn. Chỉ dành cho người trưởng thành",
+  "addNamesHint": "Thêm tên",
+  "add": "Thêm",
+  "addNamesUnlockModes": "Thêm người chơi để mở khóa thêm chế độ, thử thách và câu hỏi",
+  "discards": "Bài bỏ",
+  "empty": "Trống",
+  "placeYourBets": "Hãy đặt cược!",
+  "deck": "Bộ bài",
+  "deckCards": "{count, plural, =0{0 lá bài} =1{1 lá bài} other{{count} lá bài}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Chơi lại",
+  "drawCard": "Rút bài",
+  "raceAboutToStart": "Cuộc đua sắp bắt đầu!",
+  "betOnWinningHorse": "Hãy cược vào con ngựa mà bạn nghĩ sẽ thắng",
+  "startRace": "Bắt đầu cuộc đua",
+  "back": "Quay lại",
+  "suitOros": "Tiền xu",
+  "suitCopas": "Cốc",
+  "suitEspadas": "Kiếm",
+  "suitBastos": "Gậy",
+  "turnOf": "Lượt của:",
+  "drinkForEachMissing": "Uống cho mỗi câu còn thiếu",
+  "nextPlayer": "Người chơi tiếp theo",
+  "thoseWhoDidDrink": "Ai đã làm hoặc từng bị người khác làm điều đó với mình thì uống! 🍻",
+  "yoNuncaUpper": "TÔI CHƯA BAO GIỜ",
+  "mostLikelyUpper": "AI CÓ KHẢ NĂNG NHẤT?",
+  "whatDoYouPreferUpper": "BẠN THÍCH CÁI NÀO HƠN?",
+  "choose": "Chọn:",
+  "truthUpper": "THẬT",
+  "dareUpper": "THÁCH",
+  "playersLabel": "Người chơi:",
+  "nextChallenge": "Thử thách tiếp theo",
+  "viewTeams": "Xem đội",
+  "teams": "Đội",
+  "blueTeam": "Đội Xanh",
+  "redTeam": "Đội Đỏ",
+  "managePlayers": "Quản lý người chơi",
+  "managePlayersButton": "Quản lý người chơi",
+  "playerNameHint": "Tên người chơi",
+  "currentPlayers": "Người chơi hiện tại ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Thay đổi được lưu tự động",
+  "playersReady": "{count, plural, =1{1 người chơi sẵn sàng} other{{count} người chơi sẵn sàng}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Luật",
+  "cellChallengeTitle": "Thử thách",
+  "cellGeekQuestionTitle": "Câu hỏi Geek",
+  "everyoneAnswers": "Mọi người trả lời",
+  "selectedPlayerDrinks": "Người chơi được chọn uống",
+  "truthTitle": "Thật",
+  "everyoneFinishesDrink": "Mọi người uống hết đồ uống!",
+  "drinkTitle": "Đồ uống!",
+  "cheers": "Cạn ly 🍻",
+  "drinkActionTitle": "Uống!",
+  "preferenceTitle": "Bạn thích cái nào hơn?",
+  "preferenceExplanation": "Mọi người trả lời, phe thiểu số uống",
+  "communistRoundContent": "VÒNG CỘNG SẢN ☭, nếu một người chơi phải uống thì tất cả cùng uống",
+  "communistRoundTitle": "VÒNG CỘNG SẢN!",
+  "everyoneDrinks": "Mọi người uống!",
+  "cellLabel": "Ô:",
+  "wait": "Chờ...",
+  "tapDiceToRoll": "Chạm xúc xắc\nđể tung",
+  "tapAnywhereToContinue": "Chạm vào bất kỳ đâu để tiếp tục",
+  "cellNumber": "Ô {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Bắt đầu hẹn giờ",
+  "secondsRemaining": "giây còn lại",
+  "skipTimer": "Bỏ qua hẹn giờ",
+  "timeUp": "Hết giờ!",
+  "continueButton": "Tiếp tục",
+  "congratulations": "Chúc mừng!",
+  "playerWon": "{player} đã thắng trò chơi",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Cảm ơn bạn đã chơi Wombo Combo!",
+  "noBetsYet": "Chưa có cược",
+  "myBets": "Cược của tôi:",
+  "rouletteRed": "Đỏ",
+  "rouletteBlack": "Đen",
+  "rouletteGreen": "Xanh lá",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Chẵn",
+  "rouletteOdd": "Lẻ",
+  "rouletteFirstDozen": "Tá 1",
+  "rouletteSecondDozen": "Tá 2",
+  "rouletteThirdDozen": "Tá 3",
+  "rouletteColumnOne": "Cột 1",
+  "rouletteColumnTwo": "Cột 2",
+  "rouletteColumnThree": "Cột 3",
+  "roulettePayoutTwoToOne": "2 ăn 1",
+  "rouletteRedUpper": "ĐỎ",
+  "rouletteBlackUpper": "ĐEN",
+  "rouletteEvenUpper": "CHẴN",
+  "rouletteOddUpper": "LẺ",
+  "sipCount": "{count, plural, =1{1 ngụm} other{{count} ngụm}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 ly} other{{count} ly}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{THẮNG 1 NGỤM ĐỂ CHIA} other{THẮNG {count} NGỤM ĐỂ CHIA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{UỐNG 1 NGỤM} other{UỐNG {count} NGỤM}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{THẮNG 1 LY ĐỂ CHIA} other{THẮNG {count} LY ĐỂ CHIA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{UỐNG 1 LY} other{UỐNG {count} LY}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "KHÔNG THAY ĐỔI",
+  "betCount": "{count, plural, =1{1 cược} other{{count} cược}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Người chơi đầu tiên",
+  "previous": "Trước",
+  "lastPlayer": "Người chơi cuối cùng",
+  "next": "Tiếp",
+  "spinRoulette": "Quay Roulette",
+  "rouletteResult": "Kết quả Roulette",
+  "rouletteColorResult": "Màu: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Chạm để bỏ qua",
+  "homeWidgetFirstLaunch": "Mở ứng dụng một lần để kích hoạt tiện ích",
+  "bugReportTitle": "Báo lỗi",
+  "bugReportTypeLabel": "Loại lỗi",
+  "bugReportCategoryTranslation": "Bản dịch",
+  "bugReportCategoryFunctionality": "Chức năng",
+  "bugReportCategoryOther": "Khác",
+  "bugReportAdditionalInfoLabel": "Thông tin bổ sung",
+  "bugReportAdditionalInfoHint": "Điều gì đã xảy ra? Bạn mong đợi điều gì xảy ra?",
+  "bugReportDiagnosticsNote": "Dữ liệu kỹ thuật từ màn hình hiện tại được tự động đính kèm. Tên người chơi không được đính kèm.",
+  "bugReportSend": "Gửi báo cáo",
+  "bugReportSending": "Đang gửi…",
+  "bugReportSent": "Đã gửi báo cáo thành công",
+  "bugReportSendFailedCopied": "Không thể gửi. Báo cáo đã được sao chép vào bộ nhớ tạm.",
+  "bugReportSendFailed": "Không thể gửi báo cáo",
+  "supportOnlineProjects": "Bạn có thể giúp tôi duy trì các dự án của mình trực tuyến!",
+  "supportOtherProjects": "Các dự án khác",
+  "enableDarkMode": "Bật chế độ tối",
+  "disableDarkMode": "Tắt chế độ tối",
+  "fortuneWheel": "Vòng quay may mắn",
+  "achievementsTitle": "Thành tựu",
+  "achievementsRefreshProgress": "Làm mới tiến trình",
+  "achievementsLoadError": "Không thể tải tiến trình.",
+  "achievementsCount": "{completed} trên {total} đã được mở khóa",
+  "achievementsUnlocked": "Đã mở khóa",
+  "achievementsLocked": "Đã khóa",
+  "achievementsPlayUnavailable": "Google Play Games không có sẵn. Bạn có thể xem thành tích của mình tại đây.",
+  "supportOpenLinkFailed": "Không thể mở liên kết.",
+  "supportProjectTooltip": "Hỗ trợ dự án",
+  "privacyOptionsTooltip": "Tùy chọn quyền riêng tư",
+  "volumeTooltip": "khối lượng",
+  "gameBoardNotConfigured": "Lỗi: Board chưa được cấu hình",
+  "webLoadGamesFailed": "Không thể tải trò chơi. Kiểm tra kết nối của bạn.",
+  "appStartupFailed": "Không thể khởi động Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Sách nội quy",
+  "achievementDescription_wombo_combo_rulebook": "Khám phá mọi quy tắc.",
+  "achievementTitle_team_challenge_champion": "Nhà vô địch thử thách đồng đội",
+  "achievementDescription_team_challenge_champion": "Khám phá mọi thử thách của đội.",
+  "achievementTitle_terrible_decisions_expert": "Chuyên gia quyết định khủng khiếp",
+  "achievementDescription_terrible_decisions_expert": "Khám phá mọi quyết định khủng khiếp.",
+  "achievementTitle_truth_seeker": "Sự thật hay Dám: Người tìm kiếm sự thật",
+  "achievementDescription_truth_seeker": "Khám phá mọi sự thật.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Người đam mê",
+  "achievementDescription_wombo_combo_geek": "Khám phá mọi câu hỏi đam mê.",
+  "achievementTitle_most_likely_legend": "Truyền thuyết có khả năng nhất",
+  "achievementDescription_most_likely_legend": "Khám phá mọi lời nhắc Có khả năng xảy ra nhất.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Đáy lên",
+  "achievementDescription_wombo_combo_bottoms_up": "Khám phá mọi lời nhắc uống rượu.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Vô địch",
+  "achievementDescription_wombo_combo_champion": "Kết thúc trò chơi Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Đặt cược của bạn",
+  "achievementDescription_roulette_place_your_bets": "Chơi roulette một lần.",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Bậc thầy cờ bạc",
+  "achievementDescription_roulette_master_of_gambling": "Thắng cược roulette bằng 0.",
+  "achievementTitle_daredevil_100": "Sự thật hay thử thách: Kẻ liều mạng",
+  "achievementDescription_daredevil_100": "Khám phá 100 thử thách",
+  "achievementTitle_daredevil_all": "Sự thật hay thử thách: Daredevil II",
+  "achievementDescription_daredevil_all": "Khám phá mọi dám.",
+  "achievementTitle_countdown_100": "3 2 1 Đồ uống: Tân binh",
+  "achievementDescription_countdown_100": "Khám phá 100 lời nhắc đếm ngược.",
+  "achievementTitle_countdown_300": "3 2 1 Đồ uống: Chuyên gia",
+  "achievementDescription_countdown_300": "Khám phá 300 lời nhắc đếm ngược.",
+  "achievementTitle_countdown_all": "3 2 1 Đồ uống: Huyền thoại",
+  "achievementDescription_countdown_all": "Khám phá mọi lời nhắc đếm ngược.",
+  "achievementTitle_never_100": "Tôi chưa bao giờ: Tân binh",
+  "achievementDescription_never_100": "Khám phá 100 lời nhắc Tôi Chưa Bao Giờ.",
+  "achievementTitle_never_300": "Tôi chưa bao giờ: Thường xuyên",
+  "achievementDescription_never_300": "Khám phá 300 lời nhắc Tôi Chưa Bao Giờ.",
+  "achievementTitle_never_500": "Tôi chưa bao giờ: Chuyên gia",
+  "achievementDescription_never_500": "Khám phá 500 lời nhắc Tôi Chưa Bao Giờ.",
+  "achievementTitle_never_all": "Tôi chưa bao giờ: Huyền thoại",
+  "achievementDescription_never_all": "Khám phá mọi lời nhắc Chưa bao giờ tôi từng nhắc.",
+  "achievementTitle_horse_race_played": "Đua ngựa: vạch xuất phát",
+  "achievementDescription_horse_race_played": "Bắt đầu một cuộc đua ngựa.",
+  "achievementTitle_horse_race_four_suits": "Đua ngựa: Tứ trang",
+  "achievementDescription_horse_race_four_suits": "Giành chiến thắng với mỗi bộ trong số bốn bộ đồ.",
+  "achievementTitle_generic_never_played": "Tôi chưa bao giờ: Vòng đầu tiên",
+  "achievementDescription_generic_never_played": "Chơi Tôi Chưa Bao Giờ.",
+  "achievementTitle_generic_most_likely_played": "Có khả năng nhất: Lựa chọn đầu tiên",
+  "achievementDescription_generic_most_likely_played": "Chơi nhiều khả năng nhất.",
+  "achievementTitle_generic_terrible_played": "Những quyết định khủng khiếp: Sự lựa chọn khó khăn",
+  "achievementDescription_generic_terrible_played": "Chơi những quyết định khủng khiếp.",
+  "achievementTitle_generic_truth_dare_played": "Sự thật hay dám: Bước đi của bạn",
+  "achievementDescription_generic_truth_dare_played": "Chơi Sự thật hay Thử thách.",
+  "achievementTitle_generic_321_played": "3 2 1 Uống: Bắt đầu đếm ngược",
+  "achievementDescription_generic_321_played": "Chơi 3 2 1.",
+  "achievementTitle_generic_teams_played": "Thử thách đồng đội: Người chơi đồng đội",
+  "achievementDescription_generic_teams_played": "Chơi thử thách đồng đội.",
+  "achievementTitle_generic_all_played": "Khám phá chế độ nhóm",
+  "achievementDescription_generic_all_played": "Chơi cả tám chế độ trò chơi tiệc tùng.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "so với",
+  "versusTextStart": "Bắt đầu",
+  "versusTextBetPrompt": "Bạn nghĩ ai sẽ thắng? Đặt cược của bạn!",
+  "versusTextTicTacToeInfo": "Thay phiên nhau. Thực hiện một dòng ba để giành chiến thắng.",
+  "versusTextCell": "hình vuông",
+  "versusTextEmptyCell": "trống rỗng",
+  "versusTextCard": "Thẻ",
+  "versusTextFaceDown": "úp mặt xuống",
+  "versusTextMatched": "phù hợp",
+  "versusTextHeart": "trái tim",
+  "versusTextCoin": "đồng xu",
+  "versusTextDiamond": "kim cương",
+  "versusTextClover": "cỏ ba lá",
+  "versusTextCrown": "vương miện",
+  "versusTextSpade": "thuổng",
+  "versusTextUp": "Lên",
+  "versusTextDown": "xuống",
+  "versusTextPongField": "Chân dung Pông. Trượt mái chèo trên hoặc dưới theo chiều ngang.",
+  "versusTextRockPaper": "Đá, giấy, kéo",
+  "versusTextOddsEvens": "Tỷ lệ hoặc chẵn",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "Bàn cổ điển",
+  "versusTextMemory": "Bộ nhớ",
+  "versusTextThumbWar": "cuộc chiến ngón tay cái",
+  "versusTextStaring": "Cuộc thi nhìn chằm chằm",
+  "versusTextHighFive": "Trận đấu phản xạ",
+  "versusTextRockPaperInfo": "Trên ba, cả hai đều thể hiện oẳn tù tì hoặc kéo. Tốt nhất trong ba chiến thắng.",
+  "versusTextOddsEvensInfo": "Chọn số lẻ hoặc số chẵn, sau đó mỗi ngón hiển thị từ 0 đến 5 ngón tay cùng lúc. Thêm chúng lên để tìm ra người chiến thắng.",
+  "versusTextThumbWarInfo": "Khóa tay và cố gắng ghim ngón tay cái của người chơi khác trong ba giây.",
+  "versusTextStaringInfo": "Nhìn vào mắt nhau. Người đầu tiên chớp mắt hoặc cười sẽ thua cuộc.",
+  "versusTextHighFiveInfo": "Đưa tay ra. Cố gắng chạm vào tay người chơi khác trước khi họ rút tay ra. Chuyển đổi vai trò sau mỗi lần thử.",
+  "versusTextTurn": "Xoay:",
+  "versusTextWins": "thắng!",
+  "versusTextDraw": "Vẽ tranh!",
+  "versusTextMemoryInfo": "Tìm các cặp phù hợp. Một trận đấu mang lại cho bạn một lượt khác.",
+  "versusTextPongInfo": "Mỗi người chơi điều khiển mái chèo ở đầu điện thoại của mình. Đầu tiên đến 3 điểm thắng.",
+  "versusTextAgain": "Chơi lại",
+  "versusTextAtLeastTwo": "Thêm ít nhất hai người chơi để chơi Versus.",
+  "versusTextClose": "Đóng",
+  "versusTextLeft": "trái",
+  "versusTextRight": "Đúng",
+  "versusTextPoker": "Xì phé rút 5 lá",
+  "versusTextPokerIntro": "Mỗi người chơi nhận được năm thẻ và có thể thay thế tối đa ba thẻ. Bàn tay tốt nhất sẽ thắng. Chuyển điện thoại giữa các lượt.",
+  "versusTextPokerPass": "Chuyển điện thoại cho người chơi được đặt tên. Chỉ có họ mới nên lộ tay.",
+  "versusTextPokerReveal": "Tiết lộ thẻ của tôi",
+  "versusTextPokerSelection": "Chọn tối đa ba thẻ để thay thế hoặc giữ lại cả năm thẻ.",
+  "versusTextPokerDraw": "Xác nhận tay",
+  "versusTextCardRank": "cấp bậc",
+  "versusTextAssetError": "Không thể tải hình ảnh thẻ.",
+  "versusTextWanted": "truy nã",
+  "versusTextWantedInfo": "Tìm 3 biểu tượng phù hợp trong số 35 hình ảnh chuyển động trong lĩnh vực của riêng bạn. Đầu tiên tìm được cả 3 chiến thắng. Sau 20 giây, số điểm cao hơn sẽ thắng; điểm bằng nhau là một trận hòa.",
+  "versusTextWantedFind": "Tìm",
+  "versusTextWantedItem": "Hình ảnh chuyển động",
+  "versusTextArmWrestle": "Vật tay",
+  "versusTextArmWrestleInfo": "Đặt khuỷu tay của bạn lên bàn ổn định, chắp tay và cố gắng hạ tay người chơi khác xuống. Dừng lại ngay lập tức nếu nó đau.",
+  "versusTextTapRace": "Nhấn vào nước rút",
+  "versusTextTapRaceInfo": "Cả hai người chơi chạm vào nút của mình càng nhanh càng tốt trong 10 giây. Điểm cao nhất sẽ thắng.",
+  "versusTextTap": "VỖ NHẸ!",
+  "versusTextTrafficLight": "đèn giao thông",
+  "versusTextTrafficLightInfo": "Đợi màu xanh lá cây, sau đó nhấn vào nút của riêng bạn. Một cú chạm khi màu đỏ là khởi đầu sai và thua cuộc. Phản ứng nhanh nhất sẽ thắng.",
+  "versusTextLightWait": "CHỜ",
+  "versusTextLightNow": "ĐI!",
+  "versusTextLightPress": "VỖ NHẸ!",
+  "versusTextLightFalseStart": "Bắt đầu sai",
+  "versusTextLightNoReaction": "Không có phản ứng",
+  "versusTextLightFinished": "Đã hoàn thành",
+  "versusTextPerfectTimer": "Đồng hồ bấm giờ hoàn hảo",
+  "versusTextPerfectTimerInfo": "Mỗi người chơi bí mật cố gắng dừng đồng hồ ở đúng 5.000 giây. Chuyển điện thoại giữa các lượt. Chiến thắng gần nhất.",
+  "versusTextClockPass": "Đưa điện thoại cho",
+  "versusTextClockStart": "Bắt đầu hẹn giờ",
+  "versusTextClockStop": "DỪNG LẠI!",
+  "versusTextClockTarget": "Target: 5.000 s",
+  "versusTextClockRunning": "The time is hidden. Dừng lại càng gần năm giây càng tốt.",
+  "versusTextDanceDuel": "Dance battle",
+  "versusTextDanceDuelInfo": "Cả hai nhảy trong 20 giây theo một bài hát hoặc nhịp điệu do nhóm chọn. Mọi người khác chọn người chiến thắng.",
+  "versusTextHigherLower": "Higher or lower",
+  "versusTextHigherLowerInfo": "Thay phiên nhau sử dụng điện thoại. Mỗi người chơi dự đoán lá bài tiếp theo sẽ cao hơn hay thấp hơn năm lần. Ace is highest; dự đoán đúng nhất sẽ thắng.",
+  "versusTextHigher": "Cao hơn",
+  "versusTextLower": "Hạ xuống",
+  "versusTextHigherPass": "Đưa điện thoại cho",
+  "versusTextHigherReady": "Cho tôi xem thẻ của tôi",
+  "versusTextHigherProgress": "Dự đoán",
+  "versusTextHigherCorrect": "Đúng!",
+  "versusTextHigherWrong": "Không hẳn!",
+  "versusTextHigherContinue": "Thẻ tiếp theo",
+  "versusTextCardMatch": "Thẻ phù hợp",
+  "versusTextCardMatchInfo": "Xem hai thẻ trong 20 giây. Khi cả hai đều hiển thị cùng một giá trị, hãy nhấn vào nút của bạn trước người chơi khác. Lần nhấn đầu tiên đúng sẽ được 1 điểm; khai thác khi các giá trị khác nhau sẽ tốn 1 điểm. Điểm cao nhất sẽ thắng.",
+  "versusTextCardMatchTap": "CUỘC THI ĐẤU!",
+  "versusTextCardMatchRound": "Cặp",
+  "versusTextCardMatchCorrect": "Đúng! +1",
+  "versusTextCardMatchFalse": "Sai rồi! -1",
+  "versusTextPrecision": "Độ chính xác",
+  "versusTextPrecisionInfo": "Cả hai người chơi đều dừng điểm đánh dấu di chuyển của mình càng gần tâm càng tốt. Bạn có 3 lần thử mỗi lần và tổng cộng 15 giây. Mỗi lần thử kiếm được tới 100 điểm; tổng số tiền thắng cao nhất.",
+  "versusTextPrecisionPoints": "điểm",
+  "versusTextPrecisionTarget": "Dừng điểm đánh dấu di chuyển ở giữa",
+  "versusTextPrecisionStop": "DỪNG LẠI!",
+  "versusTextPrecisionLast": "Lần thử cuối cùng",
+  "versusTextPrecisionAttempt": "Cố gắng",
+  "versusTextFashionShow": "Cuộc đọ sức trên sàn catwalk",
+  "versusTextFashionShowInfo": "Thay phiên nhau đi trên đường băng độc đáo nhất của bạn. Mỗi bạn có tối đa 20 giây. Nhóm bình chọn sàn catwalk đẹp nhất.",
+  "versusTextSquatDuel": "Trận đấu ngồi xổm",
+  "versusTextSquatDuelInfo": "Cả hai đều thực hiện nhiều động tác squat có kiểm soát nhất có thể trong 20 giây. Chỉ tính số lần squat đã hoàn thành đúng cách; số cao hơn sẽ thắng. Dừng lại nếu bạn cảm thấy đau.",
+  "versusTextPushUpDuel": "Trận đấu chống đẩy",
+  "versusTextPushUpDuelInfo": "Cả hai đều thực hiện nhiều lần chống đẩy có kiểm soát nhất có thể trong 20 giây. Chỉ đếm những lần lặp lại được hoàn thành đúng cách; số cao hơn sẽ thắng. Dừng lại nếu bạn cảm thấy đau.",
+  "versusTextJokeDuel": "Trận đấu dở tệ",
+  "versusTextJokeDuelInfo": "Lần lượt kể những câu chuyện cười ngớ ngẩn mà không cười. Người chơi đầu tiên cười sẽ thua. Nếu cả hai đều không cười thì nhóm sẽ chọn người hài hước nhất.",
+  "versusTextFlexibilityDuel": "Đấu tay đôi linh hoạt",
+  "versusTextFlexibilityDuelInfo": "Đứng thẳng với đầu gối và cố gắng chạm vào ngón chân. Người chơi nào vươn xa hơn mà không khuỵu đầu gối sẽ thắng. Đừng ép căng.",
+  "versusTextParanormalStoryDuel": "Những câu chuyện huyền bí",
+  "versusTextParanormalStoryDuelInfo": "Mỗi người chơi chia sẻ câu chuyện huyền bí hoặc bí ẩn kỳ lạ nhất của họ. Nhóm bình chọn câu chuyện ấn tượng nhất.",
+  "versusTextTwerkDuel": "cuộc đấu tay đôi",
+  "versusTextTwerkDuelInfo": "Cả hai người chơi thực hiện một điệu nhảy twerk ngắn. Nhóm bình chọn tiết mục độc đáo nhất; tham gia là tùy chọn.",
+  "versusTextObjectFlirtDuel": "Đấu tay đôi quyến rũ đối tượng",
+  "versusTextObjectFlirtDuelInfo": "Mỗi người chơi đưa ra lời khen vui tươi, sáng tạo đối với một đồ vật vô tri, chẳng hạn như đèn hoặc đệm. Nhóm bình chọn màn trình diễn hài hước nhất.",
+  "versusTextFloorRaceDuel": "Cuộc đua sàn",
+  "versusTextFloorRaceDuelInfo": "Trên sàn thông thoáng, an toàn, cả hai nằm khép chân và đặt tay dọc theo cơ thể. Đua tới vạch đích đã được thống nhất gần đó mà không cần đứng lại. Dừng lại nếu không thoải mái.",
+  "versusTextTeamsRepresentative": "Mỗi đội chọn một đại diện để thi đấu ****",
+  "versusTextTeamsSelectRepresentative": "Chọn một đại diện từ mỗi đội",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "thường xuyên",
+  "impostorTextUndercover": "bí mật",
+  "impostorTextImpostor": "kẻ mạo danh",
+  "impostorTextSetUpGame": "Thiết lập trò chơi",
+  "impostorTextPlayerCount": "{count} người chơi",
+  "impostorTextRoleLimits": "Kẻ mạo danh: đúng ít hơn một nửa. Những kẻ mạo danh và bí mật kết hợp: nhiều nhất là một nửa số người chơi.",
+  "impostorTextAtLeastThree": "Cần ít nhất 3 người chơi.",
+  "impostorTextImpostorCounter": "Kẻ mạo danh (không nói lời nào)",
+  "impostorTextUndercoverCounter": "Bí mật (từ tương tự)",
+  "impostorTextUndercoverInfo": "Người chơi bí mật nhìn thấy một từ khác và không biết vai trò của họ.",
+  "impostorTextKeyWords": "Từ khóa",
+  "impostorTextKeyWordsInfo": "Tối đa một từ khóa cho mỗi hai thường dân (tối đa ba). Các từ được phân phối: mỗi người chơi chỉ nhận được một thẻ.",
+  "impostorTextSecretVoting": "Bỏ phiếu kín",
+  "impostorTextSecretVotingInfo": "Mỗi người chơi bỏ phiếu riêng tư.",
+  "impostorTextMultipleRounds": "Nhiều vòng biểu quyết",
+  "impostorTextMultipleRoundsInfo": "Lặp lại cho đến khi tìm thấy tất cả những kẻ mạo danh hoặc chúng bằng số lượng người chơi khác còn lại.",
+  "impostorTextStartGame": "Bắt đầu trò chơi",
+  "impostorTextBeginDiscussion": "Bắt đầu thảo luận",
+  "impostorTextNextPlayer": "Người chơi tiếp theo",
+  "impostorTextPassTo": "Vượt qua",
+  "impostorTextSecretCard": "Thẻ bí mật của bạn",
+  "impostorTextHideCard": "Ẩn thẻ",
+  "impostorTextRevealCard": "Tiết lộ thẻ",
+  "impostorTextImpostorCard": "Bạn là kẻ mạo danh. Đừng để lộ thân phận!",
+  "impostorTextRoundNumber": "Vòng {round}",
+  "impostorTextTimeToGiveClues": "Đã đến lúc đưa ra manh mối!",
+  "impostorTextFirstToSpeak": "Đầu tiên lên tiếng",
+  "impostorTextDescribeWords": "Mô tả các từ mà không nói trực tiếp. Tìm ra ai đang giả vờ.",
+  "impostorTextStartSecretVoting": "Bắt đầu bỏ phiếu kín",
+  "impostorTextManualVotingInfo": "Hãy tự mình quyết định cách bỏ phiếu. Ứng dụng sẽ không thu thập những phiếu bầu đó.",
+  "impostorTextFinishRevealRoles": "Kết thúc và tiết lộ vai trò",
+  "impostorTextPassVoter": "Chuyển thiết bị cho cử tri. Không ai khác nên nhìn thấy sự lựa chọn.",
+  "impostorTextShowCandidates": "Hiển thị ứng viên",
+  "impostorTextChooseElimination": "Chọn ai để loại bỏ. Bạn không thể bỏ phiếu cho chính mình.",
+  "impostorTextConfirmVote": "Xác nhận bình chọn",
+  "impostorTextVotingResults": "Kết quả bình chọn",
+  "impostorTextVotesCount": "{count} phiếu bầu",
+  "impostorTextVotingTie": "Hòa: không ai bị loại.",
+  "impostorTextEliminatedPlayer": "Người chơi bị loại",
+  "impostorTextRoleValue": "Vai trò: {role}",
+  "impostorTextVoteAgain": "Bỏ phiếu lại",
+  "impostorTextNextRound": "Vòng tiếp theo",
+  "impostorTextSeeFinalResult": "Xem kết quả cuối cùng",
+  "impostorTextAllImpostorsFound": "Tất cả những kẻ mạo danh đã được tìm thấy!",
+  "impostorTextImpostorsWin": "Những kẻ mạo danh bằng hoặc đông hơn những người chơi còn lại.",
+  "impostorTextVotingComplete": "Việc bỏ phiếu đã hoàn tất.",
+  "impostorTextGameOver": "Trò chơi kết thúc",
+  "impostorTextEveryonesRoles": "Vai trò của mọi người",
+  "impostorTextNewGame": "Trò chơi mới",
+  "impostorTextStartError": "Không thể bắt đầu trò chơi. Kiểm tra cài đặt.",
+  "gameImpostor": "kẻ mạo danh",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: chặng {position} trên tổng số {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Mỗi người chơi nhận hai lá bài. Rút thêm hoặc dừng lại. Ai có tổng điểm cao nhất không quá 21 sẽ thắng.",
+  "versusTextBlackjackHit": "Rút bài",
+  "versusTextBlackjackStand": "Dừng",
+  "versusTextDiceDuel": "Đấu xúc xắc",
+  "versusTextDiceDuelInfo": "Mỗi người chơi gieo một con xúc xắc. Số lớn hơn thắng; nếu bằng nhau thì hòa.",
+  "versusTextDiceRoll": "Gieo xúc xắc",
+  "equiposMode": "Đội",
+  "impostorTextHideBeforePass": "Giấu thẻ trước khi đưa thiết bị.",
+  "impostorTextTapCardPrivately": "Nhấn vào thẻ để tiết lộ nó một cách riêng tư.",
+  "impostorTextTapToReveal": "Nhấn để tiết lộ",
+  "achievementTitle_generic_impostor_played": "Kẻ giả mạo: Bị nghi ngờ",
+  "achievementDescription_generic_impostor_played": "Chơi Kẻ giả mạo một lần.",
+  "achievementTitle_generic_versus_played": "Đối đầu: Trận đấu đầu tiên",
+  "achievementDescription_generic_versus_played": "Chơi Đối đầu một lần.",
+  "achievementTitle_impostor_100": "Kẻ giả mạo: Bậc thầy lừa gạt",
+  "achievementDescription_impostor_100": "Khám phá 100 từ khác nhau của thường dân trong Kẻ giả mạo.",
+  "achievementTitle_impostor_all": "Kẻ giả mạo: Huyền thoại",
+  "achievementDescription_impostor_all": "Khám phá tất cả các từ của thường dân trong Kẻ giả mạo.",
+  "achievementTitle_halloween_jokers": "Bốn lá joker của Ngày Tận Thế",
+  "achievementDescription_halloween_jokers": "Khám phá cả bốn lá joker Halloween trong hai bộ bài.",
+  "achievementTitle_christmas_list_switch": "Giáng sinh: Đổi danh sách",
+  "achievementDescription_christmas_list_switch": "Chuyển một người chơi giữa danh sách trẻ ngoan và trẻ hư của ông già Noel trong dịp Giáng sinh.",
+  "achievementTitle_easter_eggs": "Phục sinh: Thợ săn trứng",
+  "achievementDescription_easter_eggs": "Tìm đủ bảy quả trứng được giấu trong dịp Phục sinh.",
+  "achievementEasterEgg": "Trứng Phục sinh được giấu"
+}

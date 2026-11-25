@@ -1,0 +1,570 @@
+{
+  "@@locale": "eu",
+  "enterName": "Idatzi izen bat, mesedez",
+  "duplicateName": "Izen hori dagoeneko badago",
+  "nameTooLong": "Izenak ezin ditu 15 karaktere baino gehiago izan",
+  "gameYoNunca": "Nik inoiz ez",
+  "gameMostLikely": "Nor da aukera gehien duena...?",
+  "gameTerribleDecisions": "Erabaki ikaragarriak",
+  "gameHorseRace": "Zaldi-lasterketa",
+  "gameTruthDare": "Egia ala erronka",
+  "game321Drink": "3, 2, 1... Edan!",
+  "gameDrinkRoulette": "Edari-erruleta",
+  "adultWarning": "Aplikazio honek helduentzako gaiak eta alkoholari buruzko aipamenak ditu. Helduentzat soilik da",
+  "addNamesHint": "Gehitu izenak",
+  "add": "Gehitu",
+  "addNamesUnlockModes": "Gehitu jokalariak modu, erronka eta galdera gehiago desblokeatzeko",
+  "discards": "Baztertutakoak",
+  "empty": "Hutsik",
+  "placeYourBets": "Egin apustuak!",
+  "deck": "Karta-sorta",
+  "deckCards": "{count, plural, =0{0 karta} =1{1 karta} other{{count} karta}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Berriro jokatu",
+  "drawCard": "Atera karta",
+  "raceAboutToStart": "Lasterketa hastear dago!",
+  "betOnWinningHorse": "Egin apustu irabaziko duela uste duzun zaldiaren alde",
+  "startRace": "Hasi lasterketa",
+  "back": "Atzera",
+  "suitOros": "Urreak",
+  "suitCopas": "Kopak",
+  "suitEspadas": "Ezpatak",
+  "suitBastos": "Makilak",
+  "turnOf": "Txanda:",
+  "drinkForEachMissing": "Edan falta zaizun bakoitzeko",
+  "nextPlayer": "Hurrengo jokalaria",
+  "thoseWhoDidDrink": "Egin DUTENEK edaten dute! 🍻",
+  "yoNuncaUpper": "NIK INOIZ EZ",
+  "mostLikelyUpper": "NOR DA AUKERA GEHIEN DUENA...?",
+  "whatDoYouPreferUpper": "ZER NAHIAGO DUZU?",
+  "choose": "Aukeratu:",
+  "truthUpper": "EGIA",
+  "dareUpper": "ERRONKA",
+  "playersLabel": "Jokalariak:",
+  "nextChallenge": "Hurrengo erronka",
+  "viewTeams": "Ikusi taldeak",
+  "teams": "Taldeak",
+  "blueTeam": "Talde urdina",
+  "redTeam": "Talde gorria",
+  "managePlayers": "Kudeatu jokalariak",
+  "managePlayersButton": "Kudeatu jokalariak",
+  "playerNameHint": "Jokalariaren izena",
+  "currentPlayers": "Uneko jokalariak ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Aldaketak automatikoki gordetzen dira",
+  "playersReady": "{count, plural, =1{Jokalari 1 prest} other{{count} jokalari prest}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Araua",
+  "cellChallengeTitle": "Erronka",
+  "cellGeekQuestionTitle": "Galdera frikia",
+  "everyoneAnswers": "Denek erantzuten dute",
+  "selectedPlayerDrinks": "Hautatutako jokalariak edaten du",
+  "truthTitle": "Egia",
+  "everyoneFinishesDrink": "Denek bukatzen dute edaria!",
+  "drinkTitle": "Edan!",
+  "cheers": "Topa 🍻",
+  "drinkActionTitle": "Edatera!",
+  "preferenceTitle": "Zer nahiago duzu?",
+  "preferenceExplanation": "Denek erantzuten dute; gutxiengoak edaten du",
+  "communistRoundContent": "TXANDA KOMUNISTA ☭: jokalari batek edan behar badu, denek edaten dute",
+  "communistRoundTitle": "TXANDA KOMUNISTA!",
+  "everyoneDrinks": "Denek edaten dute!",
+  "cellLabel": "Laukia:",
+  "wait": "Itxaron...",
+  "tapDiceToRoll": "Ukitu dadoa\nbotatzeko",
+  "tapAnywhereToContinue": "Ukitu edozein tokitan jarraitzeko",
+  "cellNumber": "{number}. laukia",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Hasi tenporizadorea",
+  "secondsRemaining": "segundo falta dira",
+  "skipTimer": "Saltatu tenporizadorea",
+  "timeUp": "Denbora amaitu da!",
+  "continueButton": "Jarraitu",
+  "congratulations": "Zorionak!",
+  "playerWon": "{player}(e)k partida irabazi du",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Eskerrik asko Wombo Combo-ra jokatzeagatik!",
+  "noBetsYet": "Oraindik ez dago apusturik",
+  "myBets": "Nire apustuak:",
+  "rouletteRed": "Gorria",
+  "rouletteBlack": "Beltza",
+  "rouletteGreen": "Berdea",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Bikoitia",
+  "rouletteOdd": "Bakoitia",
+  "rouletteFirstDozen": "1. dozena",
+  "rouletteSecondDozen": "2. dozena",
+  "rouletteThirdDozen": "3. dozena",
+  "rouletteColumnOne": "1. zutabea",
+  "rouletteColumnTwo": "2. zutabea",
+  "rouletteColumnThree": "3. zutabea",
+  "roulettePayoutTwoToOne": "2 eta 1",
+  "rouletteRedUpper": "GORRIA",
+  "rouletteBlackUpper": "BELTZA",
+  "rouletteEvenUpper": "BIKOITIA",
+  "rouletteOddUpper": "BAKOITIA",
+  "sipCount": "{count, plural, =1{trago 1} other{{count} trago}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{edalontzi 1} other{{count} edalontzi}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{TRAGO 1 IRABAZTEN DU BANATZEKO} other{{count} TRAGO IRABAZTEN DITU BANATZEKO}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{EDAN TRAGO 1} other{EDAN {count} TRAGO}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{EDALONTZI 1 IRABAZTEN DU BANATZEKO} other{{count} EDALONTZI IRABAZTEN DITU BANATZEKO}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{EDAN EDALONTZI 1} other{EDAN {count} EDALONTZI}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ALDAKETARIK EZ",
+  "betCount": "{count, plural, =1{apustu 1} other{{count} apustu}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Lehen jokalaria",
+  "previous": "Aurrekoa",
+  "lastPlayer": "Azken jokalaria",
+  "next": "Hurrengoa",
+  "spinRoulette": "Biratu erruleta",
+  "rouletteResult": "Erruletaren emaitza",
+  "rouletteColorResult": "Kolorea: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Ukitu saltatzeko",
+  "homeWidgetFirstLaunch": "Ireki aplikazioa behin widgeta aktibatzeko",
+  "enableDarkMode": "Aktibatu modu iluna",
+  "disableDarkMode": "Desaktibatu modu iluna",
+  "achievementsTitle": "Lorpenak",
+  "achievementsRefreshProgress": "Freskatu aurrerapena",
+  "achievementsLoadError": "Ezin izan da kargatu aurrerapena.",
+  "achievementsCount": "{completed} edo {total} desblokeatua",
+  "achievementsUnlocked": "Desblokeatua",
+  "achievementsLocked": "Blokeatua",
+  "achievementsPlayUnavailable": "Google Play Games ez dago erabilgarri. Zure lorpenak hemen ikus ditzakezu.",
+  "supportOpenLinkFailed": "Ezin izan da esteka ireki.",
+  "supportProjectTooltip": "Proiektuari laguntza ematea",
+  "privacyOptionsTooltip": "Pribatutasun aukerak",
+  "volumeTooltip": "Bolumena",
+  "gameBoardNotConfigured": "Errorea: taula ez dago konfiguratuta",
+  "webLoadGamesFailed": "Ezin izan dira jokoak kargatu. Egiaztatu zure konexioa.",
+  "appStartupFailed": "Ezin izan da hasi Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Arau-liburua",
+  "achievementDescription_wombo_combo_rulebook": "Ezagutu arau guztiak.",
+  "achievementTitle_team_challenge_champion": "Talde Erronkako Txapelduna",
+  "achievementDescription_team_challenge_champion": "Ezagutu talde-erronka guztiak.",
+  "achievementTitle_terrible_decisions_expert": "Erabaki ikaragarriak aditua",
+  "achievementDescription_terrible_decisions_expert": "Ezagutu erabaki ikaragarri guztiak.",
+  "achievementTitle_truth_seeker": "Egia ala Ausardia: Egiaren bilatzailea",
+  "achievementDescription_truth_seeker": "Ezagutu egia guztiak.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementDescription_wombo_combo_geek": "Ezagutu geek galdera guztiak.",
+  "achievementTitle_most_likely_legend": "Kondaira seguruena",
+  "achievementDescription_most_likely_legend": "Ezagutu itzazu ziurrenik gonbidapen guztiak.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Behetik gora",
+  "achievementDescription_wombo_combo_bottoms_up": "Ezagutu edateko gomendio guztiak.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Txapelduna",
+  "achievementDescription_wombo_combo_champion": "Amaitu Wombo Combo joko bat.",
+  "achievementTitle_roulette_place_your_bets": "Erruleta: Egin zure apustuak",
+  "achievementDescription_roulette_place_your_bets": "Jokatu behin erruletera.",
+  "achievementTitle_roulette_master_of_gambling": "Erruleta: Jokoen Maisua",
+  "achievementDescription_roulette_master_of_gambling": "Irabazi erruleta apustu bat zeroren alde.",
+  "achievementTitle_daredevil_100": "Egia ala Ausardia: Daredevil",
+  "achievementDescription_daredevil_100": "Ezagutu 100 ausarta.",
+  "achievementTitle_daredevil_all": "Egia ala Ausardia: Daredevil II",
+  "achievementDescription_daredevil_all": "Ezagutu ausarta bakoitza.",
+  "achievementTitle_countdown_100": "3 2 1 Edaria: Rookie",
+  "achievementDescription_countdown_100": "Ezagutu atzerako 100 abisu.",
+  "achievementTitle_countdown_300": "3 2 1 Edaria: aditua",
+  "achievementDescription_countdown_300": "Ezagutu 300 atzerako kontaketa abisu.",
+  "achievementTitle_countdown_all": "3 2 1 Edaria: Kondaira",
+  "achievementDescription_countdown_all": "Ezagutu atzerako kontaketa guztiak.",
+  "achievementTitle_never_100": "Inoiz ez dut inoiz: Rookie",
+  "achievementDescription_never_100": "Ezagutu 100 Inoiz Inoiz Inoiz Galdeketa.",
+  "achievementTitle_never_300": "Inoiz ez dut inoiz: ohikoa",
+  "achievementDescription_never_300": "Ezagutu 300 Never Have I Ever abisu.",
+  "achievementTitle_never_500": "Inoiz ez dut inoiz: aditua",
+  "achievementDescription_never_500": "Ezagutu 500 Never Have I Ever abisu.",
+  "achievementTitle_never_all": "Inoiz ez dut inoiz: kondaira",
+  "achievementDescription_never_all": "Ezagutu Inoiz Inoiz Inoiz Galdeketa guztiak.",
+  "achievementTitle_horse_race_played": "Zaldi Lasterketa: Irteera lerroa",
+  "achievementDescription_horse_race_played": "Hasi zaldi lasterketa bat.",
+  "achievementTitle_horse_race_four_suits": "Zaldi Lasterketa: Lau Traje",
+  "achievementDescription_horse_race_four_suits": "Irabazi lau paloetako bakoitzarekin.",
+  "achievementTitle_generic_never_played": "Inoiz ez dut inoiz: Lehen txanda",
+  "achievementDescription_generic_never_played": "Jolastu Never Have I Ever.",
+  "achievementTitle_generic_most_likely_played": "Litekeena da: Lehen Aukera",
+  "achievementDescription_generic_most_likely_played": "Jokatu Gehien Litekeena.",
+  "achievementTitle_generic_terrible_played": "Erabaki ikaragarriak: Aukera gogorra",
+  "achievementDescription_generic_terrible_played": "Jokatu Terrible Decisions.",
+  "achievementTitle_generic_truth_dare_played": "Egia ala Ausardia: Zure mugimendua",
+  "achievementDescription_generic_truth_dare_played": "Jokatu Truth or Dare.",
+  "achievementTitle_generic_321_played": "3 2 1 Edaria: Atzerako kontaketa hasi da",
+  "achievementDescription_generic_321_played": "Jolastu 3 2 1.",
+  "achievementTitle_generic_teams_played": "Taldeko erronkak: Taldeko jokalaria",
+  "achievementDescription_generic_teams_played": "Jokatu Taldeko Erronkak.",
+  "achievementTitle_generic_all_played": "Party Mode Explorer",
+  "achievementDescription_generic_all_played": "Jokatu festako zortzi joko moduetan.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "bugReportTitle": "Eman errore bat",
+  "bugReportTypeLabel": "Errore mota",
+  "bugReportCategoryTranslation": "Itzulpena",
+  "bugReportCategoryFunctionality": "Funtzionalitatea",
+  "bugReportCategoryOther": "Bestela",
+  "bugReportAdditionalInfoLabel": "Informazio gehigarria",
+  "bugReportAdditionalInfoHint": "Zer gertatu da? Zer espero zenuen gertatzea?",
+  "bugReportDiagnosticsNote": "Uneko pantailako datu teknikoak automatikoki sartzen dira. Jokalarien izenak ez dira sartzen.",
+  "bugReportSend": "Bidali txostena",
+  "bugReportSending": "Bidaltzen…",
+  "bugReportSent": "Txostena behar bezala bidali da",
+  "bugReportSendFailedCopied": "Ezin izan da bidali. Txostena arbelean kopiatu da.",
+  "bugReportSendFailed": "Ezin izan da txostena bidali",
+  "supportOnlineProjects": "Nire proiektuak sarean mantentzen lagunduko didazu!",
+  "supportOtherProjects": "Beste proiektu batzuk",
+  "fortuneWheel": "Zoriaren Gurpila",
+  "versusTextVersus": "Versus",
+  "versusTextStart": "Hasi",
+  "versusTextBetPrompt": "Nork irabaziko duela uste duzu? Egin zure apustuak!",
+  "versusTextTicTacToeInfo": "Txandaka hartu. Egin hiruko lerro bat irabazteko.",
+  "versusTextCell": "Plaza",
+  "versusTextEmptyCell": "hutsik",
+  "versusTextCard": "Txartela",
+  "versusTextFaceDown": "ahoz behera",
+  "versusTextMatched": "parekatua",
+  "versusTextHeart": "bihotza",
+  "versusTextCoin": "txanpon",
+  "versusTextDiamond": "diamantea",
+  "versusTextClover": "hirusta",
+  "versusTextCrown": "koroa",
+  "versusTextSpade": "laia",
+  "versusTextUp": "Gora",
+  "versusTextDown": "Behera",
+  "versusTextPongField": "Erretratua Pong. Irristatu goiko edo beheko paleta horizontalean.",
+  "versusTextRockPaper": "Harria, papera, guraizeak",
+  "versusTextOddsEvens": "Odds edo berdinak",
+  "versusTextTicTacToe": "Tic-tac-behatza",
+  "versusTextPong": "Retro Pong",
+  "versusTextMemory": "Memoria",
+  "versusTextThumbWar": "Erpuruzko gerra",
+  "versusTextStaring": "Begirada lehiaketa",
+  "versusTextHighFive": "Duelu erreflexua",
+  "versusTextRockPaperInfo": "Hirutan, biek arroka, papera edo guraizeak erakusten dituzte. Hiru garaipenetatik onena.",
+  "versusTextOddsEvensInfo": "Aukeratu bakoitiak edo bikoitiak, gero bakoitzak 0 eta 5 hatz aldi berean erakutsi. Gehitu itzazu irabazlea aurkitzeko.",
+  "versusTextThumbWarInfo": "Blokeatu eskuak eta saiatu beste jokalariaren hatza lotzen hiru segundoz.",
+  "versusTextStaringInfo": "Begiratu elkarri begietara. Keinuka edo barre egiten lehenak galtzen du.",
+  "versusTextHighFiveInfo": "Eutsi eskuak. Saiatu beste jokalariaren eskua kolpatzen hark kendu aurretik. Aldatu rolak saiakera bakoitzaren ondoren.",
+  "versusTextTurn": "Txanda:",
+  "versusTextWins": "irabazten du!",
+  "versusTextDraw": "Marraztu!",
+  "versusTextMemoryInfo": "Aurkitu bat datozen bikoteak. Partidu batek beste buelta bat ematen dizu.",
+  "versusTextPongInfo": "Jokalari bakoitzak telefonoaren muturrean dagoen pala kontrolatzen du. Lehenak 3 puntura irabazten du.",
+  "versusTextAgain": "Jokatu berriro",
+  "versusTextAtLeastTwo": "Gehitu gutxienez bi jokalari Versus jolasteko.",
+  "versusTextClose": "Itxi",
+  "versusTextLeft": "Ezkerra",
+  "versusTextRight": "Eskuin",
+  "versusTextPoker": "5-Kard Draw Poker",
+  "versusTextPokerIntro": "Jokalari bakoitzak bost karta lortzen ditu eta hiru ordezkatu ditzake gehienez. Esku onenak irabazten du. Pasatu telefonoa txanda artean.",
+  "versusTextPokerPass": "Pasa ezazu telefonoa izendatutako jokalariari. Haiek bakarrik erakutsi behar dute eskua.",
+  "versusTextPokerReveal": "Erakutsi nire txartelak",
+  "versusTextPokerSelection": "Hautatu gehienez hiru karta ordezkatzeko edo gorde bost guztiak.",
+  "versusTextPokerDraw": "Berretsi eskua",
+  "versusTextCardRank": "maila",
+  "versusTextAssetError": "Ezin dira txartelaren irudiak kargatu.",
+  "versusTextWanted": "Nahia",
+  "versusTextWantedInfo": "Bilatu zure eremuko 35 irudi mugikorren artean bat datozen 3 ikonoak. Lehenengoa 3 garaipenak aurkitzen. 20 segundo igaro ondoren, puntuazio altuena irabazten du; puntu berdinak berdinketa dira.",
+  "versusTextWantedFind": "Aurkitu",
+  "versusTextWantedItem": "Mugitzen den irudia",
+  "versusTextArmWrestle": "Beso-borroka",
+  "versusTextArmWrestleInfo": "Jarri ukondoak mahai egonkor batean, lotu eskuak eta saiatu beste jokalariaren eskua jaisten. Gelditu berehala min egiten badu.",
+  "versusTextTapRace": "Sakatu esprinta",
+  "versusTextTapRaceInfo": "Bi jokalariek sakatu beren botoia ahalik eta azkarren 10 segundoz. Puntuazio handienak irabaziko du.",
+  "versusTextTap": "TAPETA!",
+  "versusTextTrafficLight": "Semaforoa",
+  "versusTextTrafficLightInfo": "Itxaron berdeari, eta sakatu zure botoia. Sakatu gorria hasiera faltsua den bitartean eta galtzen du. Erreakzio azkarrenak irabazten du.",
+  "versusTextLightWait": "Itxaron",
+  "versusTextLightNow": "JOAN!",
+  "versusTextLightPress": "TAPETA!",
+  "versusTextLightFalseStart": "Hasiera faltsua",
+  "versusTextLightNoReaction": "Erreakziorik ez",
+  "versusTextLightFinished": "Amaitu",
+  "versusTextPerfectTimer": "Kronometro perfektua",
+  "versusTextPerfectTimerInfo": "Jokalari bakoitza ezkutuan saiatzen da tenporizadorea gelditzen 5.000 segundotan. Pasatu telefonoa txanda artean. Gertuenak irabazten du.",
+  "versusTextClockPass": "Pasatu telefonoa",
+  "versusTextClockStart": "Hasi tenporizadorea",
+  "versusTextClockStop": "GELDITU!",
+  "versusTextClockTarget": "Helburua: 5.000 s",
+  "versusTextClockRunning": "Denbora ezkutatuta dago. Gelditu bost segundora ahalik eta gertuen.",
+  "versusTextDanceDuel": "Dantza borroka",
+  "versusTextDanceDuelInfo": "Biek 20 segundoz dantzatzen dute taldeak aukeratutako abesti edo erritmoarekin. Beste guztiek aukeratzen dute irabazlea.",
+  "versusTextHigherLower": "Gorago edo baxuago",
+  "versusTextHigherLowerInfo": "Txandakatu telefonoarekin. Jokalari bakoitzak hurrengo karta handiagoa ala baxuagoa izango den aurreikusten du bost aldiz. Batekoa da altuena; iragarpen zuzenenak irabazten du.",
+  "versusTextHigher": "Gorago",
+  "versusTextLower": "Behea",
+  "versusTextHigherPass": "Pasatu telefonoa",
+  "versusTextHigherReady": "Erakutsi nire txartela",
+  "versusTextHigherProgress": "Iragarpena",
+  "versusTextHigherCorrect": "Zuzena!",
+  "versusTextHigherWrong": "Ez guztiz!",
+  "versusTextHigherContinue": "Hurrengo txartela",
+  "versusTextCardMatch": "Bat datozen txartelak",
+  "versusTextCardMatchInfo": "Ikusi bi kartak 20 segundoz. Biek balio bera erakusten dutenean, sakatu botoia beste jokalariaren aurretik. Lehen kolpe zuzen batek puntu 1 irabazten du; balioak desberdinak direnean sakatzeak puntu 1 balio du. Puntuazio handiena irabazi du.",
+  "versusTextCardMatchTap": "PARTIDUA!",
+  "versusTextCardMatchRound": "Bikoteka",
+  "versusTextCardMatchCorrect": "Zuzena! +1",
+  "versusTextCardMatchFalse": "Gaizki! -1",
+  "versusTextPrecision": "Zehaztasuna",
+  "versusTextPrecisionInfo": "Bi jokalariek euren marka mugikorra gelditzen dute erdigunetik ahalik eta gertuen. 3 saiakera dituzu eta 15 segundo guztira. Saiakera bakoitzak 100 puntura arte irabazten ditu; irabazi guztirako handienak.",
+  "versusTextPrecisionPoints": "puntuak",
+  "versusTextPrecisionTarget": "Gelditu mugitzen den markatzailea erdian",
+  "versusTextPrecisionStop": "GELDITU!",
+  "versusTextPrecisionLast": "Azken saiakera",
+  "versusTextPrecisionAttempt": "Saiakera",
+  "versusTextFashionShow": "Pasarelako duelua",
+  "versusTextFashionShowInfo": "Txandaka ibili zure pistarik originalena. Bakoitzak 20 segundo dituzu gehienez. Taldeak pasarela onenaren alde bozkatzen du.",
+  "versusTextSquatDuel": "Squat duelua",
+  "versusTextSquatDuelInfo": "Biek ahalik eta squat kontrolatu gehien egiten dituzte 20 segundotan. Behar bezala osatutako squats bakarrik zenbatu; kopuru handiagoak irabazten du. Gelditu mina sentitzen baduzu.",
+  "versusTextPushUpDuel": "Push-up duelua",
+  "versusTextPushUpDuelInfo": "Biek ahalik eta flexio kontrolatu gehien egiten dituzte 20 segundotan. Behar bezala burututako errepikapenak bakarrik zenbatu; kopuru handiagoak irabazten du. Gelditu mina sentitzen baduzu.",
+  "versusTextJokeDuel": "Txantxako duelua",
+  "versusTextJokeDuelInfo": "Txandaka txandaka txantxak kontatzeko barre egin gabe. Barre egiten duen lehen jokalariak galtzen du. Biak barre egiten ez badu, taldeak dibertigarriena aukeratzen du.",
+  "versusTextFlexibilityDuel": "Malgutasun duelua",
+  "versusTextFlexibilityDuelInfo": "Zutik belaunak zuzen eta saiatu behatzak ukitzen. Belaunak tolestu gabe urrunago heltzen den jokalariak irabaziko du. Ez behartu tartea.",
+  "versusTextParanormalStoryDuel": "Istorio paranormalak",
+  "versusTextParanormalStoryDuelInfo": "Jokalari bakoitzak bere istorio paranormal edo misteriotsuena partekatzen du. Taldeak istoriorik ikusgarrienaren alde bozkatzen du.",
+  "versusTextTwerkDuel": "Twerk duelua",
+  "versusTextTwerkDuelInfo": "Bi jokalariek twerk dantza labur bat egiten dute. Taldeak emanaldirik originalena bozkatzen du; sartzea aukerakoa da.",
+  "versusTextObjectFlirtDuel": "Objektuaren xarma duelua",
+  "versusTextObjectFlirtDuelInfo": "Jokalari bakoitzak piropo ludiko eta sortzailea egiten dio objektu bizigabe bati, adibidez, lanpara edo kuxin bati. Taldeak emanaldi dibertigarriena bozkatzen du.",
+  "versusTextFloorRaceDuel": "Zoruko lasterketa",
+  "versusTextFloorRaceDuelInfo": "Zoru garbi eta seguru batean, biak etzanda hankak batera eta besoak gorputzarekin batera. Lasterketa gertuko hitzartutako helmugara zutik egon gabe. Gelditu deserosoa bada.",
+  "versusTextTeamsRepresentative": "Talde bakoitzak ordezkari bat aukeratzen du **** lehiatzeko",
+  "versusTextTeamsSelectRepresentative": "Aukeratu talde bakoitzeko ordezkari bat",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Erregularra",
+  "impostorTextUndercover": "Ezkutuan",
+  "impostorTextImpostor": "Inposatzailea",
+  "impostorTextSetUpGame": "Konfiguratu jokoa",
+  "impostorTextPlayerCount": "{count} jokalari",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Inposatzaileak: zorrozki erdia baino gutxiago. Inposatzaileak eta ezkutuak batuta: jokalarien erdiak gehienez.",
+  "impostorTextAtLeastThree": "Gutxienez 3 jokalari behar dira.",
+  "impostorTextImpostorCounter": "Inposatzaileak (ez dago hitzik)",
+  "impostorTextUndercoverCounter": "Undercover (antzeko hitza)",
+  "impostorTextUndercoverInfo": "Ezkutuko jokalariak beste hitz bat ikusten du eta ez daki haien rola.",
+  "impostorTextKeyWords": "Gako hitzak",
+  "impostorTextKeyWordsInfo": "Gehienez gako-hitz bat ohiko bi zibil bakoitzeko (gehienez hiru). Hitzak banatzen dira: jokalari bakoitzak karta bakarra jasotzen du.",
+  "impostorTextSecretVoting": "Boto sekretua",
+  "impostorTextSecretVotingInfo": "Jokalari bakoitzak modu pribatuan bozkatzen du.",
+  "impostorTextMultipleRounds": "Bozketa txanda anitz",
+  "impostorTextMultipleRoundsInfo": "Errepikatu inposatzaile guztiak aurkitu arte edo gainerako jokalarien kopurua berdindu arte.",
+  "impostorTextStartGame": "Hasi jokoa",
+  "impostorTextBeginDiscussion": "Hasi eztabaida",
+  "impostorTextNextPlayer": "Hurrengo jokalaria",
+  "impostorTextPassTo": "Pasatu",
+  "impostorTextSecretCard": "Zure txartel sekretua",
+  "impostorTextHideCard": "Ezkutatu txartela",
+  "impostorTextRevealCard": "Erakutsi txartela",
+  "impostorTextImpostorCard": "Zu zara inposatzailea. Nahastu!",
+  "impostorTextRoundNumber": "{round} txanda",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Arrastoak emateko garaia!",
+  "impostorTextFirstToSpeak": "Lehenik hitz egiten",
+  "impostorTextDescribeWords": "Deskribatu hitzak zuzenean esan gabe. Jakin nor ari den itxurak egiten.",
+  "impostorTextStartSecretVoting": "Hasi isilpeko botoa ematen",
+  "impostorTextManualVotingInfo": "Erabaki zeuek nola eman botoa. Aplikazioak ez ditu boto horiek bilduko.",
+  "impostorTextFinishRevealRoles": "Amaitu eta erakutsi rolak",
+  "impostorTextPassVoter": "Pasa ezazu gailua hautesleari. Beste inork ez luke aukeraketa ikusi behar.",
+  "impostorTextShowCandidates": "Erakutsi hautagaiak",
+  "impostorTextChooseElimination": "Aukeratu nor kendu. Ezin duzu zeure buruari botoa eman.",
+  "impostorTextConfirmVote": "Berretsi botoa",
+  "impostorTextVotingResults": "Botoen emaitzak",
+  "impostorTextVotesCount": "{count} boto",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Berdinketa: inor ez da kanporatzen.",
+  "impostorTextEliminatedPlayer": "Kanporatutako jokalaria",
+  "impostorTextRoleValue": "Funtzioa: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Bozkatu berriro",
+  "impostorTextNextRound": "Hurrengo txanda",
+  "impostorTextSeeFinalResult": "Ikusi azken emaitza",
+  "impostorTextAllImpostorsFound": "Inposatzaile guztiak aurkitu ziren!",
+  "impostorTextImpostorsWin": "Inposatzaileak gainerako jokalariak berdindu edo gainditzen ditu.",
+  "impostorTextVotingComplete": "Botoa amaitu da.",
+  "impostorTextGameOver": "Bukatu da jokoa",
+  "impostorTextEveryonesRoles": "Guztion rolak",
+  "impostorTextNewGame": "Joko berria",
+  "impostorTextStartError": "Ezin izan da partida hasi. Egiaztatu ezarpenak.",
+  "gameImpostor": "Inposatzailea",
+  "horseRaceProgressA11y": "{suit}: {position}. etapa, guztira {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Jokalari bakoitzak bi karta jasotzen ditu. Karta gehiago eskatu edo gelditu. 21 gainditu gabe puntu gehien lortzen duenak irabaziko du.",
+  "versusTextBlackjackHit": "Eskatu karta",
+  "versusTextBlackjackStand": "Gelditu",
+  "versusTextDiceDuel": "Dadoen lehia",
+  "versusTextDiceDuelInfo": "Jokalari bakoitzak dado bat botatzen du. Zenbaki altuenak irabazten du; berdinketan, ez dago irabazlerik.",
+  "versusTextDiceRoll": "Bota dadoa",
+  "equiposMode": "Taldeak",
+  "impostorTextHideBeforePass": "Ezkutatu txartela gailua pasa aurretik.",
+  "impostorTextTapCardPrivately": "Sakatu txartela modu pribatuan erakusteko.",
+  "impostorTextTapToReveal": "Sakatu erakusteko",
+  "achievementTitle_generic_impostor_played": "Inpostorea: Susmopean",
+  "achievementDescription_generic_impostor_played": "Jokatu behin Inpostorean.",
+  "achievementTitle_generic_versus_played": "Versus: Lehen duelua",
+  "achievementDescription_generic_versus_played": "Jokatu behin Versusen.",
+  "achievementTitle_impostor_100": "Inpostorea: Engainuaren maisua",
+  "achievementDescription_impostor_100": "Aurkitu zibilen 100 hitz desberdin Inpostorean.",
+  "achievementTitle_impostor_all": "Inpostorea: Kondaira",
+  "achievementDescription_impostor_all": "Aurkitu zibilen hitz guztiak Inpostorean.",
+  "achievementTitle_halloween_jokers": "Apokalipsiko lau komodinak",
+  "achievementDescription_halloween_jokers": "Aurkitu Halloweeneko lau komodinak bi karta sortetan.",
+  "achievementTitle_christmas_list_switch": "Gabonak: Zerrenda batetik bestera",
+  "achievementDescription_christmas_list_switch": "Aldatu jokalari bat Olentzeroren haur onen eta bihurrien zerrenden artean Gabonetan.",
+  "achievementTitle_easter_eggs": "Pazkoa: Arrautza bila",
+  "achievementDescription_easter_eggs": "Aurkitu Pazkoan ezkutatutako zazpi arrautzak.",
+  "achievementEasterEgg": "Ezkutatutako Pazko arrautza"
+}

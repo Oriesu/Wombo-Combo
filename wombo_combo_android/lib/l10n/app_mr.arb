@@ -1,0 +1,570 @@
+{
+  "@@locale": "mr",
+  "enterName": "कृपया नाव टाका",
+  "duplicateName": "हे नाव आधीच अस्तित्वात आहे",
+  "nameTooLong": "नाव 15 अक्षरांपेक्षा मोठे असू शकत नाही",
+  "gameYoNunca": "मी कधीच... केले नाही",
+  "gameMostLikely": "सर्वात जास्त शक्यता कोणाची आहे की...?",
+  "gameTerribleDecisions": "भयंकर निर्णय",
+  "gameHorseRace": "घोड्यांची शर्यत",
+  "gameTruthDare": "सत्य की धाडस",
+  "game321Drink": "3, 2, 1... प्या!",
+  "gameDrinkRoulette": "ड्रिंकिंग रूलेट",
+  "adultWarning": "या अॅपमध्ये प्रौढ विषय आणि मद्याचे उल्लेख आहेत. हे फक्त प्रौढांसाठी आहे",
+  "addNamesHint": "नावे जोडा",
+  "add": "जोडा",
+  "addNamesUnlockModes": "अधिक गेम मोड, आव्हाने आणि प्रश्न अनलॉक करण्यासाठी खेळाडू जोडा",
+  "discards": "टाकलेली पत्ते",
+  "empty": "रिकामे",
+  "placeYourBets": "तुमच्या पैजा लावा!",
+  "deck": "पत्त्यांचा गठ्ठा",
+  "deckCards": "{count, plural, =0{0 पत्ते} =1{1 पत्ता} other{{count} पत्ते}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "पुन्हा खेळा",
+  "drawCard": "पत्ता काढा",
+  "raceAboutToStart": "शर्यत सुरू होणार आहे!",
+  "betOnWinningHorse": "तुमच्या मते जिंकणाऱ्या घोड्यावर पैज लावा",
+  "startRace": "शर्यत सुरू करा",
+  "back": "मागे",
+  "suitOros": "नाणी",
+  "suitCopas": "कप",
+  "suitEspadas": "तलवारी",
+  "suitBastos": "दांडे",
+  "turnOf": "पाळी:",
+  "drinkForEachMissing": "प्रत्येक चुकलेल्या गोष्टीसाठी प्या",
+  "nextPlayer": "पुढचा खेळाडू",
+  "thoseWhoDidDrink": "ज्यांनी हे केले आहे किंवा ज्यांच्याबाबतीत हे झाले आहे त्यांनी प्यावे! 🍻",
+  "yoNuncaUpper": "मी कधीच... केले नाही",
+  "mostLikelyUpper": "सर्वात जास्त शक्यता कोणाची आहे की...?",
+  "whatDoYouPreferUpper": "तुम्ही काय निवडाल?",
+  "choose": "निवडा:",
+  "truthUpper": "सत्य",
+  "dareUpper": "धाडस",
+  "playersLabel": "खेळाडू:",
+  "nextChallenge": "पुढचे आव्हान",
+  "viewTeams": "संघ पहा",
+  "teams": "संघ",
+  "blueTeam": "निळा संघ",
+  "redTeam": "लाल संघ",
+  "managePlayers": "खेळाडू व्यवस्थापित करा",
+  "managePlayersButton": "खेळाडू व्यवस्थापित करा",
+  "playerNameHint": "खेळाडूचे नाव",
+  "currentPlayers": "सध्याचे खेळाडू ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "बदल आपोआप जतन होतात",
+  "playersReady": "{count, plural, =1{1 खेळाडू तयार} other{{count} खेळाडू तयार}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "नियम",
+  "cellChallengeTitle": "आव्हान",
+  "cellGeekQuestionTitle": "गीक प्रश्न",
+  "everyoneAnswers": "सर्वजण उत्तर देतात",
+  "selectedPlayerDrinks": "निवडलेला खेळाडू पितो",
+  "truthTitle": "सत्य",
+  "everyoneFinishesDrink": "सर्वजण आपले पेय संपवतात!",
+  "drinkTitle": "प्या!",
+  "cheers": "चिअर्स 🍻",
+  "drinkActionTitle": "पूर्ण प्या!",
+  "preferenceTitle": "तुम्ही काय निवडाल?",
+  "preferenceExplanation": "सर्वजण उत्तर देतात; अल्पसंख्याक पितात",
+  "communistRoundContent": "कम्युनिस्ट फेरी ☭: एका खेळाडूला प्यावे लागले तर सर्वजण पितात",
+  "communistRoundTitle": "कम्युनिस्ट फेरी!",
+  "everyoneDrinks": "सर्वजण प्या!",
+  "cellLabel": "चौकट:",
+  "wait": "थांबा...",
+  "tapDiceToRoll": "फासा टॅप करा\nफेकण्यासाठी",
+  "tapAnywhereToContinue": "पुढे जाण्यासाठी कुठेही टॅप करा",
+  "cellNumber": "चौकट {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "टायमर सुरू करा",
+  "secondsRemaining": "सेकंद बाकी",
+  "skipTimer": "टायमर वगळा",
+  "timeUp": "वेळ संपली!",
+  "continueButton": "पुढे",
+  "congratulations": "अभिनंदन!",
+  "playerWon": "{player} ने गेम जिंकला",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Combo खेळल्याबद्दल धन्यवाद!",
+  "noBetsYet": "अजून पैजा नाहीत",
+  "myBets": "माझ्या पैजा:",
+  "rouletteRed": "लाल",
+  "rouletteBlack": "काळा",
+  "rouletteGreen": "हिरवा",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "सम",
+  "rouletteOdd": "विषम",
+  "rouletteFirstDozen": "पहिला डझन",
+  "rouletteSecondDozen": "दुसरा डझन",
+  "rouletteThirdDozen": "तिसरा डझन",
+  "rouletteColumnOne": "स्तंभ 1",
+  "rouletteColumnTwo": "स्तंभ 2",
+  "rouletteColumnThree": "स्तंभ 3",
+  "roulettePayoutTwoToOne": "2 ते 1",
+  "rouletteRedUpper": "लाल",
+  "rouletteBlackUpper": "काळा",
+  "rouletteEvenUpper": "सम",
+  "rouletteOddUpper": "विषम",
+  "sipCount": "{count, plural, =1{1 घोट} other{{count} घोट}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 ग्लास} other{{count} ग्लास}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{वाटण्यासाठी 1 घोट जिंका} other{वाटण्यासाठी {count} घोट जिंका}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 घोट प्या} other{{count} घोट प्या}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{वाटण्यासाठी 1 ग्लास जिंका} other{वाटण्यासाठी {count} ग्लास जिंका}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{1 ग्लास प्या} other{{count} ग्लास प्या}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "बदल नाहीत",
+  "betCount": "{count, plural, =1{1 पैज} other{{count} पैजा}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "पहिला खेळाडू",
+  "previous": "मागील",
+  "lastPlayer": "शेवटचा खेळाडू",
+  "next": "पुढे",
+  "spinRoulette": "रूलेट फिरवा",
+  "rouletteResult": "रूलेट निकाल",
+  "rouletteColorResult": "रंग: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "वगळण्यासाठी टॅप करा",
+  "homeWidgetFirstLaunch": "विजेट सक्रिय करण्यासाठी अॅप एकदा उघडा",
+  "bugReportTitle": "त्रुटी नोंदवा",
+  "bugReportTypeLabel": "त्रुटीचा प्रकार",
+  "bugReportCategoryTranslation": "भाषांतर",
+  "bugReportCategoryFunctionality": "कार्यप्रणाली",
+  "bugReportCategoryOther": "इतर",
+  "bugReportAdditionalInfoLabel": "अतिरिक्त माहिती",
+  "bugReportAdditionalInfoHint": "काय झाले? तुम्हाला काय होईल अशी अपेक्षा होती?",
+  "bugReportDiagnosticsNote": "सध्याच्या स्क्रीनची तांत्रिक माहिती आपोआप समाविष्ट केली जाते. खेळाडूंची नावे समाविष्ट केली जात नाहीत.",
+  "bugReportSend": "अहवाल पाठवा",
+  "bugReportSending": "पाठवत आहे…",
+  "bugReportSent": "अहवाल यशस्वीरित्या पाठवला",
+  "bugReportSendFailedCopied": "पाठवता आले नाही. अहवाल क्लिपबोर्डवर कॉपी केला.",
+  "bugReportSendFailed": "अहवाल पाठवता आला नाही",
+  "supportOnlineProjects": "माझे प्रकल्प ऑनलाइन सुरू ठेवण्यासाठी तुम्ही मला मदत करू शकता!",
+  "supportOtherProjects": "इतर प्रकल्प",
+  "enableDarkMode": "डार्क मोड चालू करा",
+  "disableDarkMode": "डार्क मोड बंद करा",
+  "fortuneWheel": "नशिबाचे चक्र",
+  "achievementsTitle": "उपलब्धी",
+  "achievementsRefreshProgress": "प्रगती रीफ्रेश करा",
+  "achievementsLoadError": "प्रगती लोड करू शकलो नाही.",
+  "achievementsCount": "{total} पैकी {completed} अनलॉक केले",
+  "achievementsUnlocked": "अनलॉक केले",
+  "achievementsLocked": "कुलूपबंद",
+  "achievementsPlayUnavailable": "Google Play Games अनुपलब्ध आहे. तुम्ही तुमचे यश येथे पाहू शकता.",
+  "supportOpenLinkFailed": "लिंक उघडू शकलो नाही.",
+  "supportProjectTooltip": "प्रकल्पाला पाठिंबा द्या",
+  "privacyOptionsTooltip": "गोपनीयता पर्याय",
+  "volumeTooltip": "खंड",
+  "gameBoardNotConfigured": "त्रुटी: बोर्ड कॉन्फिगर केलेले नाही",
+  "webLoadGamesFailed": "गेम लोड करू शकलो नाही. तुमचे कनेक्शन तपासा.",
+  "appStartupFailed": "Wombo Combo.\n{error} सुरू करू शकलो नाही",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo नियम पुस्तिका",
+  "achievementDescription_wombo_combo_rulebook": "प्रत्येक नियम शोधा.",
+  "achievementTitle_team_challenge_champion": "टीम चॅलेंज चॅम्पियन",
+  "achievementDescription_team_challenge_champion": "प्रत्येक संघ आव्हान शोधा.",
+  "achievementTitle_terrible_decisions_expert": "भयानक निर्णय तज्ञ",
+  "achievementDescription_terrible_decisions_expert": "प्रत्येक भयानक निर्णय शोधा.",
+  "achievementTitle_truth_seeker": "सत्य किंवा धाडस: सत्य साधक",
+  "achievementDescription_truth_seeker": "प्रत्येक सत्याचा शोध घ्या.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo गीक",
+  "achievementDescription_wombo_combo_geek": "प्रत्येक गीक प्रश्न शोधा.",
+  "achievementTitle_most_likely_legend": "बहुधा दंतकथा",
+  "achievementDescription_most_likely_legend": "प्रत्येक बहुधा प्रॉम्प्ट शोधा.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: तळाशी वर",
+  "achievementDescription_wombo_combo_bottoms_up": "पिण्याचे प्रत्येक प्रॉम्प्ट शोधा.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo चॅम्पियन",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo गेम पूर्ण करा.",
+  "achievementTitle_roulette_place_your_bets": "एक प्रकारचा जुगाराचा खेळ: आपले बेट ठेवा",
+  "achievementDescription_roulette_place_your_bets": "एकदा एक प्रकारचा जुगाराचा खेळ खेळा.",
+  "achievementTitle_roulette_master_of_gambling": "एक प्रकारचा जुगाराचा खेळ: जुगार मास्टर",
+  "achievementDescription_roulette_master_of_gambling": "शून्यावर एक प्रकारचा जुगाराचा खेळ पैज जिंका.",
+  "achievementTitle_daredevil_100": "सत्य किंवा धाडस: डेअरडेव्हिल",
+  "achievementDescription_daredevil_100": "100 धाडस शोधा.",
+  "achievementTitle_daredevil_all": "सत्य किंवा धाडस: डेअरडेव्हिल II",
+  "achievementDescription_daredevil_all": "प्रत्येक धाडस शोधा.",
+  "achievementTitle_countdown_100": "3 2 1 पेय: रुकी",
+  "achievementDescription_countdown_100": "100 काउंटडाउन प्रॉम्प्ट शोधा.",
+  "achievementTitle_countdown_300": "3 2 1 पेय: तज्ञ",
+  "achievementDescription_countdown_300": "300 काउंटडाउन प्रॉम्प्ट शोधा.",
+  "achievementTitle_countdown_all": "3 2 1 पेय: दंतकथा",
+  "achievementDescription_countdown_all": "प्रत्येक काउंटडाउन प्रॉम्प्ट शोधा.",
+  "achievementTitle_never_100": "मी कधीही नाही: रुकी",
+  "achievementDescription_never_100": "100 नेव्हर हॅव आय एव्हर प्रॉम्प्ट शोधा.",
+  "achievementTitle_never_300": "मी कधीही नाही: नियमित",
+  "achievementDescription_never_300": "300 नेव्हर हॅव आय एव्हर प्रॉम्प्ट शोधा.",
+  "achievementTitle_never_500": "मी कधीही नाही: तज्ञ",
+  "achievementDescription_never_500": "500 नेव्हर हॅव आय एव्हर प्रॉम्प्ट शोधा.",
+  "achievementTitle_never_all": "मी कधीही नाही: आख्यायिका",
+  "achievementDescription_never_all": "प्रत्येक नेव्हर हॅव आय एव्हर प्रॉम्प्ट शोधा.",
+  "achievementTitle_horse_race_played": "घोड्यांची शर्यत: सुरुवातीची ओळ",
+  "achievementDescription_horse_race_played": "घोड्यांची शर्यत सुरू करा.",
+  "achievementTitle_horse_race_four_suits": "घोड्यांची शर्यत: चार सूट",
+  "achievementDescription_horse_race_four_suits": "प्रत्येक चार सूटसह जिंका.",
+  "achievementTitle_generic_never_played": "मी कधीही नाही: पहिली फेरी",
+  "achievementDescription_generic_never_played": "प्ले नेव्हर हॅव आय एव्हर.",
+  "achievementTitle_generic_most_likely_played": "बहुधा: प्रथम निवड",
+  "achievementDescription_generic_most_likely_played": "बहुधा खेळा.",
+  "achievementTitle_generic_terrible_played": "भयानक निर्णय: कठीण निवड",
+  "achievementDescription_generic_terrible_played": "भयानक निर्णय खेळा.",
+  "achievementTitle_generic_truth_dare_played": "सत्य किंवा धाडस: तुमची चाल",
+  "achievementDescription_generic_truth_dare_played": "सत्य किंवा धाडस खेळा.",
+  "achievementTitle_generic_321_played": "3 2 1 पेय: काउंटडाउन सुरू झाले",
+  "achievementDescription_generic_321_played": "प्ले 3 2 1.",
+  "achievementTitle_generic_teams_played": "संघ आव्हाने: संघ खेळाडू",
+  "achievementDescription_generic_teams_played": "टीम आव्हाने खेळा.",
+  "achievementTitle_generic_all_played": "पार्टी मोड एक्सप्लोरर",
+  "achievementDescription_generic_all_played": "पार्टीचे आठही खेळप्रकार खेळा.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "विरुद्ध",
+  "versusTextStart": "सुरू करा",
+  "versusTextBetPrompt": "कोण जिंकेल असे तुम्हाला वाटते? तुमची पैज लावा!",
+  "versusTextTicTacToeInfo": "वळणे घ्या. जिंकण्यासाठी तीनची एक ओळ करा.",
+  "versusTextCell": "चौरस",
+  "versusTextEmptyCell": "रिक्त",
+  "versusTextCard": "कार्ड",
+  "versusTextFaceDown": "खाली चेहरा",
+  "versusTextMatched": "जुळले",
+  "versusTextHeart": "हृदय",
+  "versusTextCoin": "नाणे",
+  "versusTextDiamond": "हिरा",
+  "versusTextClover": "क्लोव्हर",
+  "versusTextCrown": "मुकुट",
+  "versusTextSpade": "कुदळ",
+  "versusTextUp": "वर",
+  "versusTextDown": "खाली",
+  "versusTextPongField": "पोर्ट्रेट पाँग. वरचे किंवा खालचे पॅडल क्षैतिजरित्या सरकवा.",
+  "versusTextRockPaper": "खडक, कागद, कात्री",
+  "versusTextOddsEvens": "विषमता किंवा समसमान",
+  "versusTextTicTacToe": "टिक-टॅक-टो",
+  "versusTextPong": "रेट्रो पोंग",
+  "versusTextMemory": "स्मृती",
+  "versusTextThumbWar": "थंब वॉर",
+  "versusTextStaring": "तार्किक स्पर्धा",
+  "versusTextHighFive": "रिफ्लेक्स द्वंद्वयुद्ध",
+  "versusTextRockPaperInfo": "तीन वर, दोन्ही खडक, कागद किंवा कात्री दाखवतात. तीनपैकी सर्वोत्तम विजय.",
+  "versusTextOddsEvensInfo": "विषम किंवा सम निवडा, नंतर प्रत्येकाने एकाच वेळी 0 ते 5 बोटे दाखवा. विजेता शोधण्यासाठी त्यांना जोडा.",
+  "versusTextThumbWarInfo": "हात लॉक करा आणि इतर खेळाडूचा अंगठा तीन सेकंदांसाठी पिन करण्याचा प्रयत्न करा.",
+  "versusTextStaringInfo": "एकमेकांच्या डोळ्यात पहा. डोळे मिचकावणारा किंवा हसणारा पहिला हरतो.",
+  "versusTextHighFiveInfo": "हात बाहेर धरा. दुसऱ्या खेळाडूने हात काढण्यापूर्वी त्याच्या हातावर टॅप करण्याचा प्रयत्न करा. प्रत्येक प्रयत्नानंतर भूमिका बदला.",
+  "versusTextTurn": "वळणे:",
+  "versusTextWins": "जिंकतो",
+  "versusTextDraw": "काढा!",
+  "versusTextMemoryInfo": "जुळणाऱ्या जोड्या शोधा. एक सामना तुम्हाला आणखी एक वळण देतो.",
+  "versusTextPongInfo": "प्रत्येक खेळाडू फोनच्या शेवटी पॅडल नियंत्रित करतो. प्रथम ते 3 गुण जिंकतात.",
+  "versusTextAgain": "पुन्हा खेळा",
+  "versusTextAtLeastTwo": "वर्सेस खेळण्यासाठी किमान दोन खेळाडू जोडा.",
+  "versusTextClose": "बंद करा",
+  "versusTextLeft": "बाकी",
+  "versusTextRight": "बरोबर",
+  "versusTextPoker": "5-कार्ड ड्रॉ पोकर",
+  "versusTextPokerIntro": "प्रत्येक खेळाडूला पाच कार्ड मिळतात आणि ते तीन पर्यंत बदलू शकतात. सर्वोत्तम हात जिंकतो. वळण दरम्यान फोन पास.",
+  "versusTextPokerPass": "नामित प्लेअरला फोन पास करा. फक्त त्यांनी आपला हात उघड करावा.",
+  "versusTextPokerReveal": "माझी कार्डे उघड करा",
+  "versusTextPokerSelection": "बदलण्यासाठी तीन कार्डे निवडा किंवा पाचही ठेवा.",
+  "versusTextPokerDraw": "हाताची पुष्टी करा",
+  "versusTextCardRank": "रँक",
+  "versusTextAssetError": "कार्ड प्रतिमा लोड करण्यात अक्षम.",
+  "versusTextWanted": "हवे होते",
+  "versusTextWantedInfo": "तुमच्या स्वतःच्या फील्डमधील 35 हलत्या प्रतिमांमधील 3 जुळणारे चिन्ह शोधा. सर्व 3 विजय शोधण्यासाठी प्रथम. 20 सेकंदांनंतर, उच्च स्कोअर जिंकतो; समान गुण अनिर्णित आहेत.",
+  "versusTextWantedFind": "शोधा",
+  "versusTextWantedItem": "हलणारी प्रतिमा",
+  "versusTextArmWrestle": "हातांची कुस्ती",
+  "versusTextArmWrestleInfo": "आपल्या कोपर एका स्थिर टेबलवर ठेवा, हात पकडा आणि इतर खेळाडूचा हात खाली करण्याचा प्रयत्न करा. दुखत असल्यास ताबडतोब थांबवा.",
+  "versusTextTapRace": "स्प्रिंट टॅप करा",
+  "versusTextTapRaceInfo": "दोन्ही खेळाडू 10 सेकंदांसाठी शक्य तितक्या वेगाने त्यांचे स्वतःचे बटण टॅप करतात. सर्वोच्च स्कोअर जिंकतो.",
+  "versusTextTap": "टॅप करा!",
+  "versusTextTrafficLight": "ट्रॅफिक लाइट",
+  "versusTextTrafficLightInfo": "हिरव्या रंगाची प्रतीक्षा करा, नंतर तुमचे स्वतःचे बटण टॅप करा. लाल असताना एक टॅप चुकीची सुरुवात आहे आणि हरतो. सर्वात वेगवान प्रतिक्रिया जिंकते.",
+  "versusTextLightWait": "थांबा",
+  "versusTextLightNow": "जा!",
+  "versusTextLightPress": "टॅप करा!",
+  "versusTextLightFalseStart": "खोटी सुरुवात",
+  "versusTextLightNoReaction": "प्रतिक्रिया नाही",
+  "versusTextLightFinished": "संपले",
+  "versusTextPerfectTimer": "परिपूर्ण स्टॉपवॉच",
+  "versusTextPerfectTimerInfo": "प्रत्येक खेळाडू गुप्तपणे 5.000 सेकंदात टायमर थांबवण्याचा प्रयत्न करतो. वळण दरम्यान फोन पास. सर्वात जवळचा विजय.",
+  "versusTextClockPass": "कडे फोन पास करा",
+  "versusTextClockStart": "टाइमर सुरू करा",
+  "versusTextClockStop": "थांबा!",
+  "versusTextClockTarget": "लक्ष्य: 5.000 से",
+  "versusTextClockRunning": "वेळ दडलेली आहे. पाच सेकंद शक्य तितक्या जवळ थांबा.",
+  "versusTextDanceDuel": "नृत्य युद्ध",
+  "versusTextDanceDuelInfo": "दोघेही गटाने निवडलेल्या गाण्यावर किंवा तालावर 20 सेकंद नृत्य करतात. बाकी प्रत्येकजण विजेता निवडतो.",
+  "versusTextHigherLower": "उच्च किंवा कमी",
+  "versusTextHigherLowerInfo": "फोनसह वळण घ्या. प्रत्येक खेळाडू पुढील कार्ड उच्च किंवा कमी असेल की नाही हे अंदाज, पाच वेळा. निपुण सर्वाधिक आहे; सर्वात अचूक अंदाज जिंकतो.",
+  "versusTextHigher": "उच्च",
+  "versusTextLower": "खालचा",
+  "versusTextHigherPass": "कडे फोन पास करा",
+  "versusTextHigherReady": "माझे कार्ड दाखवा",
+  "versusTextHigherProgress": "अंदाज",
+  "versusTextHigherCorrect": "बरोबर!",
+  "versusTextHigherWrong": "अगदीच नाही!",
+  "versusTextHigherContinue": "पुढील कार्ड",
+  "versusTextCardMatch": "जुळणारी कार्डे",
+  "versusTextCardMatchInfo": "20 सेकंद दोन कार्डे पहा. जेव्हा दोन्ही समान मूल्य दर्शवतात, तेव्हा इतर प्लेअरच्या आधी तुमचे बटण टॅप करा. योग्य प्रथम टॅप 1 पॉइंट मिळवतो; मूल्ये भिन्न असताना टॅप करणे 1 पॉइंट खर्च करते. सर्वोच्च स्कोअर जिंकतो.",
+  "versusTextCardMatchTap": "सामना!",
+  "versusTextCardMatchRound": "जोडी",
+  "versusTextCardMatchCorrect": "बरोबर! +1",
+  "versusTextCardMatchFalse": "चुकीचे! -1",
+  "versusTextPrecision": "सुस्पष्टता",
+  "versusTextPrecisionInfo": "दोन्ही खेळाडू त्यांचे स्वतःचे हलणारे मार्कर शक्य तितक्या केंद्राच्या जवळ थांबवतात. तुमच्याकडे प्रत्येकी 3 प्रयत्न आणि एकूण 15 सेकंद आहेत. प्रत्येक प्रयत्न 100 गुणांपर्यंत कमावतो; सर्वाधिक एकूण विजय.",
+  "versusTextPrecisionPoints": "गुण",
+  "versusTextPrecisionTarget": "केंद्रस्थानी हलणारे मार्कर थांबवा",
+  "versusTextPrecisionStop": "थांबा!",
+  "versusTextPrecisionLast": "शेवटचा प्रयत्न",
+  "versusTextPrecisionAttempt": "प्रयत्न",
+  "versusTextFashionShow": "Catwalk द्वंद्वयुद्ध",
+  "versusTextFashionShowInfo": "तुमच्या सर्वात मूळ धावपट्टीवर चालत जा. तुमच्या प्रत्येकाकडे 20 सेकंद आहेत. गट सर्वोत्तम कॅटवॉकसाठी मत देतो.",
+  "versusTextSquatDuel": "स्क्वॅट द्वंद्वयुद्ध",
+  "versusTextSquatDuelInfo": "दोघेही 20 सेकंदात शक्य तितक्या नियंत्रित स्क्वॅट्स करतात. फक्त योग्यरित्या पूर्ण केलेले स्क्वॅट्स मोजा; जास्त संख्या जिंकते. तुम्हाला वेदना होत असल्यास थांबा.",
+  "versusTextPushUpDuel": "पुश-अप द्वंद्वयुद्ध",
+  "versusTextPushUpDuelInfo": "दोघेही 20 सेकंदात शक्य तितके नियंत्रित पुश-अप करतात. केवळ योग्यरित्या पूर्ण केलेल्या पुनरावृत्ती मोजा; जास्त संख्या जिंकते. तुम्हाला वेदना होत असल्यास थांबा.",
+  "versusTextJokeDuel": "वाईट विनोद द्वंद्वयुद्ध",
+  "versusTextJokeDuelInfo": "न हसता मूर्ख विनोद सांगा. हसणारा पहिला खेळाडू हरतो. जर दोघेही हसले नाहीत, तर गट सर्वात मजेदार निवडतो.",
+  "versusTextFlexibilityDuel": "लवचिकता द्वंद्वयुद्ध",
+  "versusTextFlexibilityDuelInfo": "सरळ गुडघ्यांसह उभे रहा आणि आपल्या बोटांना स्पर्श करण्याचा प्रयत्न करा. जो खेळाडू गुडघे न वाकवता दूर पोहोचतो तो जिंकतो. ताणून जबरदस्ती करू नका.",
+  "versusTextParanormalStoryDuel": "अलौकिक कथा",
+  "versusTextParanormalStoryDuelInfo": "प्रत्येक खेळाडू त्यांची सर्वात विचित्र अलौकिक किंवा रहस्यमय कथा सामायिक करतो. गट सर्वात प्रभावी कथेसाठी मत देतो.",
+  "versusTextTwerkDuel": "Twerk द्वंद्वयुद्ध",
+  "versusTextTwerkDuelInfo": "दोन्ही खेळाडू लहान ट्वर्क डान्स करतात. गट सर्वात मूळ कामगिरीसाठी मत देतो; सामील होणे ऐच्छिक आहे.",
+  "versusTextObjectFlirtDuel": "ऑब्जेक्ट मोहिनी द्वंद्वयुद्ध",
+  "versusTextObjectFlirtDuelInfo": "प्रत्येक खेळाडू दिवा किंवा कुशन सारख्या निर्जीव वस्तूची खेळकर, सर्जनशील प्रशंसा करतो. गट सर्वात मजेदार कामगिरीसाठी मत देतो.",
+  "versusTextFloorRaceDuel": "मजला शर्यत",
+  "versusTextFloorRaceDuelInfo": "स्पष्ट, सुरक्षित मजल्यावर, दोन्ही पाय एकत्र आणि शरीराच्या बाजूला हात ठेवून झोपतात. उभे न राहता जवळच्या मान्य अंतिम रेषेपर्यंत शर्यत. अस्वस्थ असल्यास थांबा.",
+  "versusTextTeamsRepresentative": "प्रत्येक संघ **** मध्ये स्पर्धा करण्यासाठी प्रतिनिधी निवडतो",
+  "versusTextTeamsSelectRepresentative": "प्रत्येक संघातून एक प्रतिनिधी निवडा",
+  "versusTextVs": "वि.स",
+  "impostorTextRegular": "नियमित",
+  "impostorTextUndercover": "गुप्त",
+  "impostorTextImpostor": "ढोंगी",
+  "impostorTextSetUpGame": "गेम सेट करा",
+  "impostorTextPlayerCount": "{count} खेळाडू",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "ढोंगी: काटेकोरपणे अर्ध्याहून कमी. इंपोस्टर्स आणि अंडरकव्हर एकत्रित: जास्तीत जास्त अर्धे खेळाडू.",
+  "impostorTextAtLeastThree": "किमान 3 खेळाडू आवश्यक आहेत.",
+  "impostorTextImpostorCounter": "ढोंगी (शब्द नाही)",
+  "impostorTextUndercoverCounter": "गुप्त (समान शब्द)",
+  "impostorTextUndercoverInfo": "अंडरकव्हर खेळाडूला एक वेगळा शब्द दिसतो आणि त्यांची भूमिका माहीत नसते.",
+  "impostorTextKeyWords": "मुख्य शब्द",
+  "impostorTextKeyWordsInfo": "प्रत्येक दोन नियमित नागरिकांसाठी कमाल एक कीवर्ड (तीन पर्यंत). शब्द वितरीत केले जातात: प्रत्येक खेळाडूला फक्त एक कार्ड मिळते.",
+  "impostorTextSecretVoting": "गुप्त मतदान",
+  "impostorTextSecretVotingInfo": "प्रत्येक खेळाडू खाजगीरित्या मत देतो.",
+  "impostorTextMultipleRounds": "अनेक मतदान फेऱ्या",
+  "impostorTextMultipleRoundsInfo": "जोपर्यंत सर्व कपटी सापडत नाहीत किंवा ते उर्वरित इतर खेळाडूंच्या संख्येइतके होत नाहीत तोपर्यंत पुनरावृत्ती करा.",
+  "impostorTextStartGame": "खेळ सुरू करा",
+  "impostorTextBeginDiscussion": "चर्चा सुरू करा",
+  "impostorTextNextPlayer": "पुढील खेळाडू",
+  "impostorTextPassTo": "कडे पास",
+  "impostorTextSecretCard": "तुमचे गुप्त कार्ड",
+  "impostorTextHideCard": "कार्ड लपवा",
+  "impostorTextRevealCard": "कार्ड उघड करा",
+  "impostorTextImpostorCard": "तूच तो ढोंगी आहेस. स्वतःची ओळख उघड करू नकोस!",
+  "impostorTextRoundNumber": "राउंड {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "संकेत देण्याची वेळ!",
+  "impostorTextFirstToSpeak": "प्रथम बोलणे",
+  "impostorTextDescribeWords": "थेट न बोलता शब्दांचे वर्णन करा. कोण नाटक करत आहे ते शोधा.",
+  "impostorTextStartSecretVoting": "गुप्त मतदान सुरू करा",
+  "impostorTextManualVotingInfo": "मतदान कसे करायचे ते तुम्हीच ठरवा. ॲप ती मते गोळा करणार नाही.",
+  "impostorTextFinishRevealRoles": "भूमिका समाप्त करा आणि प्रकट करा",
+  "impostorTextPassVoter": "यंत्र मतदाराला द्या. इतर कोणीही निवड पाहू नये.",
+  "impostorTextShowCandidates": "उमेदवार दाखवा",
+  "impostorTextChooseElimination": "कोणाला दूर करायचे ते निवडा. तुम्ही स्वतःला मत देऊ शकत नाही.",
+  "impostorTextConfirmVote": "मताची पुष्टी करा",
+  "impostorTextVotingResults": "मतदानाचे निकाल",
+  "impostorTextVotesCount": "{count} मते",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "टाय: कोणालाही काढून टाकले जात नाही.",
+  "impostorTextEliminatedPlayer": "काढून टाकलेला खेळाडू",
+  "impostorTextRoleValue": "भूमिका: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "पुन्हा मतदान करा",
+  "impostorTextNextRound": "पुढची फेरी",
+  "impostorTextSeeFinalResult": "अंतिम निकाल पहा",
+  "impostorTextAllImpostorsFound": "सर्व ढोंगी सापडले!",
+  "impostorTextImpostorsWin": "ढोंगी हे उर्वरित खेळाडूंच्या बरोबरीचे किंवा त्याहून अधिक आहेत.",
+  "impostorTextVotingComplete": "मतदान पूर्ण झाले आहे.",
+  "impostorTextGameOver": "खेळ संपला",
+  "impostorTextEveryonesRoles": "प्रत्येकाच्या भूमिका",
+  "impostorTextNewGame": "नवीन खेळ",
+  "impostorTextStartError": "खेळ सुरू करू शकलो नाही. सेटिंग्ज तपासा.",
+  "gameImpostor": "ढोंगी",
+  "horseRaceProgressA11y": "{suit}: टप्पा {position}, एकूण {total}",
+  "versusTextBlackjack": "ब्लॅकजॅक",
+  "versusTextBlackjackInfo": "प्रत्येक खेळाडूला दोन पत्ते मिळतात. आणखी पत्ते घ्या किंवा थांबा. 21 पेक्षा जास्त न होता सर्वाधिक गुण मिळवणारा जिंकतो.",
+  "versusTextBlackjackHit": "पत्ता घ्या",
+  "versusTextBlackjackStand": "थांबा",
+  "versusTextDiceDuel": "फासे द्वंद्व",
+  "versusTextDiceDuelInfo": "प्रत्येक खेळाडू एक फासा टाकतो. मोठा अंक जिंकतो; समान अंक आल्यास बरोबरी होते.",
+  "versusTextDiceRoll": "फासा टाका",
+  "equiposMode": "संघ",
+  "impostorTextHideBeforePass": "डिव्हाइस पास करण्यापूर्वी कार्ड लपवा.",
+  "impostorTextTapCardPrivately": "ते खाजगीरित्या प्रकट करण्यासाठी कार्ड टॅप करा.",
+  "impostorTextTapToReveal": "प्रकट करण्यासाठी टॅप करा",
+  "achievementTitle_generic_impostor_played": "तोतया: संशयाच्या भोवऱ्यात",
+  "achievementDescription_generic_impostor_played": "तोतया एकदा खेळा.",
+  "achievementTitle_generic_versus_played": "सामना: पहिली लढत",
+  "achievementDescription_generic_versus_played": "सामना एकदा खेळा.",
+  "achievementTitle_impostor_100": "तोतया: फसवणुकीचा उस्ताद",
+  "achievementDescription_impostor_100": "तोतयामध्ये सामान्य खेळाडूंचे 100 वेगवेगळे शब्द शोधा.",
+  "achievementTitle_impostor_all": "तोतया: दिग्गज",
+  "achievementDescription_impostor_all": "तोतयामध्ये सामान्य खेळाडूंचे सर्व शब्द शोधा.",
+  "achievementTitle_halloween_jokers": "प्रलयाचे चार जोकर",
+  "achievementDescription_halloween_jokers": "पत्त्यांच्या दोन्ही गठ्ठ्यांमधील हॅलोवीनचे चारही जोकर शोधा.",
+  "achievementTitle_christmas_list_switch": "नाताळ: एका यादीतून दुसरीत",
+  "achievementDescription_christmas_list_switch": "नाताळात एका खेळाडूला सांताच्या चांगल्या आणि खोडकर मुलांच्या याद्यांमध्ये बदला.",
+  "achievementTitle_easter_eggs": "ईस्टर: अंडी शोधणारा",
+  "achievementDescription_easter_eggs": "ईस्टरची लपवलेली सातही अंडी शोधा.",
+  "achievementEasterEgg": "लपवलेले ईस्टरचे अंडे"
+}

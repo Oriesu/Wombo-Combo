@@ -1,0 +1,569 @@
+{
+  "@@locale": "ht",
+  "enterName": "Tanpri antre yon non",
+  "duplicateName": "Non sa a deja egziste",
+  "nameTooLong": "Non an pa ka gen plis pase 15 karaktè",
+  "gameYoNunca": "Mwen poko janm...",
+  "gameMostLikely": "Kiyès ki gen plis chans pou...?",
+  "gameTerribleDecisions": "Chwa Terib",
+  "gameHorseRace": "Kous chwal",
+  "gameTruthDare": "Verite oswa Defi",
+  "game321Drink": "3, 2, 1... Bwè!",
+  "gameDrinkRoulette": "Woulèt Bwason",
+  "adultWarning": "App sa a gen tèm pou granmoun ak referans ak alkòl. Li fèt sèlman pou granmoun",
+  "addNamesHint": "Ajoute non",
+  "add": "Ajoute",
+  "addNamesUnlockModes": "Ajoute jwè pou debloke plis mòd, defi ak kesyon",
+  "discards": "Kat jete",
+  "empty": "Vid",
+  "placeYourBets": "Mete parye nou yo!",
+  "deck": "Pil kat",
+  "deckCards": "{count, plural, =0{0 kat} =1{1 kat} other{{count} kat}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Jwe Ankò",
+  "drawCard": "Pran yon Kat",
+  "raceAboutToStart": "Kous la pral kòmanse!",
+  "betOnWinningHorse": "Parye sou cheval ou panse k ap genyen an",
+  "startRace": "Kòmanse kous la",
+  "back": "Retounen",
+  "suitOros": "Pyès",
+  "suitCopas": "Koup",
+  "suitEspadas": "Epe",
+  "suitBastos": "Baton",
+  "turnOf": "Se tou pa:",
+  "drinkForEachMissing": "Bwè pou chak sa ou pa jwenn",
+  "nextPlayer": "Pwochen Jwè",
+  "thoseWhoDidDrink": "Moun ki fè sa oswa ki te sibi sa yo bwè! 🍻",
+  "yoNuncaUpper": "MWEN POKO JANM...",
+  "mostLikelyUpper": "KIYÈS KI GEN PLIS CHANS POU...?",
+  "whatDoYouPreferUpper": "KISA OU TA PREFERE?",
+  "choose": "Chwazi:",
+  "truthUpper": "VERITE",
+  "dareUpper": "DEFI",
+  "playersLabel": "Jwè:",
+  "nextChallenge": "Pwochen Defi",
+  "viewTeams": "Gade Ekip yo",
+  "teams": "Ekip",
+  "blueTeam": "Ekip Ble",
+  "redTeam": "Ekip Wouj",
+  "managePlayers": "Jere Jwè yo",
+  "managePlayersButton": "Jere Jwè yo",
+  "playerNameHint": "Non jwè a",
+  "currentPlayers": "Jwè Kounye a ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Chanjman yo sove otomatikman",
+  "playersReady": "{count, plural, =1{1 jwè pare} other{{count} jwè pare}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Règ",
+  "cellChallengeTitle": "Defi",
+  "cellGeekQuestionTitle": "Kesyon Geek",
+  "everyoneAnswers": "Tout moun reponn",
+  "selectedPlayerDrinks": "Jwè yo chwazi a bwè",
+  "truthTitle": "Verite",
+  "everyoneFinishesDrink": "Tout moun fini bwason yo!",
+  "drinkTitle": "Bwè!",
+  "cheers": "Sante 🍻",
+  "drinkActionTitle": "Bwè!",
+  "preferenceTitle": "Kisa ou ta prefere?",
+  "preferenceExplanation": "Tout moun reponn, minorite a bwè",
+  "communistRoundContent": "WONN KOMINIS ☭, si yon jwè dwe bwè, tout moun bwè",
+  "communistRoundTitle": "WONN KOMINIS!",
+  "everyoneDrinks": "Tout moun bwè!",
+  "cellLabel": "Kare:",
+  "wait": "Tann...",
+  "tapDiceToRoll": "Peze zo a\npou woule l",
+  "tapAnywhereToContinue": "Peze nenpòt kote pou kontinye",
+  "cellNumber": "Kare {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Kòmanse Kwonomèt la",
+  "secondsRemaining": "segonn ki rete",
+  "skipTimer": "Sote Kwonomèt la",
+  "timeUp": "Tan fini!",
+  "continueButton": "Kontinye",
+  "congratulations": "Felisitasyon!",
+  "playerWon": "{player} genyen jwèt la",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Mèsi paske nou jwe Wombo Combo!",
+  "noBetsYet": "Pa gen parye ankò",
+  "myBets": "Parye Mwen:",
+  "rouletteRed": "Wouj",
+  "rouletteBlack": "Nwa",
+  "rouletteGreen": "Vèt",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Pè",
+  "rouletteOdd": "Enpè",
+  "rouletteFirstDozen": "1ye douzèn",
+  "rouletteSecondDozen": "2yèm douzèn",
+  "rouletteThirdDozen": "3yèm douzèn",
+  "rouletteColumnOne": "Kolòn 1",
+  "rouletteColumnTwo": "Kolòn 2",
+  "rouletteColumnThree": "Kolòn 3",
+  "roulettePayoutTwoToOne": "2 pou 1",
+  "rouletteRedUpper": "WOUJ",
+  "rouletteBlackUpper": "NWA",
+  "rouletteEvenUpper": "PÈ",
+  "rouletteOddUpper": "ENPÈ",
+  "sipCount": "{count, plural, =1{1 gòje} other{{count} gòje}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 vè} other{{count} vè}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{GENYEN 1 GÒJE POU BAY} other{GENYEN {count} GÒJE POU BAY}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{BWÈ 1 GÒJE} other{BWÈ {count} GÒJE}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{GENYEN 1 VÈ POU BAY} other{GENYEN {count} VÈ POU BAY}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{BWÈ 1 VÈ} other{BWÈ {count} VÈ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "PA GEN CHANJMAN",
+  "betCount": "{count, plural, =1{1 parye} other{{count} parye}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Premye Jwè",
+  "previous": "Anvan",
+  "lastPlayer": "Dènye Jwè",
+  "next": "Pwochen",
+  "spinRoulette": "Vire Woulèt la",
+  "rouletteResult": "Rezilta Woulèt la",
+  "rouletteColorResult": "Koulè: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Peze pou sote",
+  "homeWidgetFirstLaunch": "Louvri app la yon fwa pou aktive widget la",
+  "bugReportTitle": "Rapòte yon erè",
+  "bugReportTypeLabel": "Kalite erè",
+  "bugReportCategoryTranslation": "Tradiksyon",
+  "bugReportCategoryFunctionality": "Fonksyònman",
+  "bugReportCategoryOther": "Lòt",
+  "bugReportAdditionalInfoLabel": "Enfòmasyon anplis",
+  "bugReportAdditionalInfoHint": "Kisa ki te pase? Kisa ou te espere ki t ap pase?",
+  "bugReportDiagnosticsNote": "Done teknik ekran aktyèl la mete otomatikman. Non jwè yo pa mete ladan.",
+  "bugReportSend": "Voye rapò",
+  "bugReportSending": "Ap voye…",
+  "bugReportSent": "Rapò a voye avèk siksè",
+  "bugReportSendFailedCopied": "Pa t kapab voye. Rapò a kopye nan clipboard la.",
+  "bugReportSendFailed": "Pa t kapab voye rapò a",
+  "supportOnlineProjects": "Ou ka ede m kenbe pwojè mwen yo sou entènèt!",
+  "supportOtherProjects": "Lòt pwojè",
+  "enableDarkMode": "Aktive mòd nwa",
+  "disableDarkMode": "Dezaktive mòd nwa",
+  "fortuneWheel": "Wou chans",
+  "achievementsTitle": "Reyalizasyon",
+  "achievementsRefreshProgress": "Rafrechi pwogrè",
+  "achievementsLoadError": "Pa t 'kapab chaje pwogrè.",
+  "achievementsCount": "{completed} nan {total} debloke",
+  "achievementsUnlocked": "Debloke",
+  "achievementsLocked": "Fèmen",
+  "achievementsPlayUnavailable": "Google Play Games pa disponib. Ou ka wè reyalizasyon ou yo isit la.",
+  "supportOpenLinkFailed": "Pa t 'kapab louvri lyen an.",
+  "supportProjectTooltip": "Sipòte pwojè a",
+  "privacyOptionsTooltip": "Opsyon konfidansyalite",
+  "volumeTooltip": "Volim",
+  "gameBoardNotConfigured": "Erè: Komisyon Konsèy pa configuré",
+  "webLoadGamesFailed": "Pa t 'kapab chaje jwèt yo. Tcheke koneksyon ou.",
+  "appStartupFailed": "Pa t 'kapab kòmanse Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Règleman",
+  "achievementDescription_wombo_combo_rulebook": "Dekouvri chak règ.",
+  "achievementTitle_team_challenge_champion": "Ekip defi chanpyon",
+  "achievementDescription_team_challenge_champion": "Dekouvri chak defi ekip.",
+  "achievementTitle_terrible_decisions_expert": "Ekspè Desizyon Terib",
+  "achievementDescription_terrible_decisions_expert": "Dekouvri tout desizyon terib.",
+  "achievementTitle_truth_seeker": "Verite oswa Oze: Chèche verite",
+  "achievementDescription_truth_seeker": "Dekouvri tout verite.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Jik",
+  "achievementDescription_wombo_combo_geek": "Dekouvri chak kesyon geek.",
+  "achievementTitle_most_likely_legend": "Lejand ki gen plis chans",
+  "achievementDescription_most_likely_legend": "Dekouvri chak èd ki gen plis chans.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bottoms Up",
+  "achievementDescription_wombo_combo_bottoms_up": "Dekouvri chak èd memwa pou bwè.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo chanpyon",
+  "achievementDescription_wombo_combo_champion": "Fini yon jwèt Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Kazino: Mete parye ou yo",
+  "achievementDescription_roulette_place_your_bets": "Jwe roulèt yon fwa.",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Mèt jwèt aza",
+  "achievementDescription_roulette_master_of_gambling": "Genyen yon parye roulèt sou zewo.",
+  "achievementTitle_daredevil_100": "Verite oswa Dare: Daredevil",
+  "achievementDescription_daredevil_100": "Dekouvri 100 oze.",
+  "achievementTitle_daredevil_all": "Verite oswa Dare: Daredevil II",
+  "achievementDescription_daredevil_all": "Dekouvri chak gabèl.",
+  "achievementTitle_countdown_100": "3 2 1 Bwè: Rookie",
+  "achievementDescription_countdown_100": "Dekouvri 100 envit dekont.",
+  "achievementTitle_countdown_300": "3 2 1 Bwè: Ekspè",
+  "achievementDescription_countdown_300": "Dekouvri 300 envit dekont.",
+  "achievementTitle_countdown_all": "3 2 1 Bwè: Lejand",
+  "achievementDescription_countdown_all": "Dekouvri chak èd dekont.",
+  "achievementTitle_never_100": "Mwen Pa janm Janm: Rookie",
+  "achievementDescription_never_100": "Dekouvri 100 envit mwen pa janm.",
+  "achievementTitle_never_300": "Pa janm mwen janm: regilye",
+  "achievementDescription_never_300": "Dekouvri 300 envit mwen pa janm janm.",
+  "achievementTitle_never_500": "Mwen pa janm janm: Ekspè",
+  "achievementDescription_never_500": "Dekouvri 500 envit mwen pa janm janm.",
+  "achievementTitle_never_all": "Pa janm mwen janm: lejand",
+  "achievementDescription_never_all": "Dekouvri chak èd mwen pa janm janm.",
+  "achievementTitle_horse_race_played": "Sou entènèt jwèt Ras chwal: Liy kòmanse",
+  "achievementDescription_horse_race_played": "Kòmanse yon ras chwal.",
+  "achievementTitle_horse_race_four_suits": "Cheval Ras: Kat kostim",
+  "achievementDescription_horse_race_four_suits": "Genyen ak chak nan kat kostim yo.",
+  "achievementTitle_generic_never_played": "Mwen pa janm janm: Premye tou",
+  "achievementDescription_generic_never_played": "Jwe pa janm mwen janm.",
+  "achievementTitle_generic_most_likely_played": "Gen plis chans: Premye Chwazi",
+  "achievementDescription_generic_most_likely_played": "Jwe pi fasil.",
+  "achievementTitle_generic_terrible_played": "Desizyon terib: Chwa difisil",
+  "achievementDescription_generic_terrible_played": "Jwe Desizyon Terib.",
+  "achievementTitle_generic_truth_dare_played": "Verite oswa Dare: Mouvman ou",
+  "achievementDescription_generic_truth_dare_played": "Jwe Truth or Dare.",
+  "achievementTitle_generic_321_played": "3 2 1 Bwè: Countdown Kòmanse",
+  "achievementDescription_generic_321_played": "Jwe 3 2 1.",
+  "achievementTitle_generic_teams_played": "Ekip defi: Ekip jwè",
+  "achievementDescription_generic_teams_played": "Jwe Team Challenges.",
+  "achievementTitle_generic_all_played": "Pati Mode Explorer",
+  "achievementDescription_generic_all_played": "Jwe tout uit mòd jwèt fèt yo.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Parapò ak",
+  "versusTextStart": "Kòmanse",
+  "versusTextBetPrompt": "Kiyès ou panse ki pral genyen? Mete parye ou!",
+  "versusTextTicTacToeInfo": "Pran tou. Fè yon liy twa pou genyen.",
+  "versusTextCell": "Kare",
+  "versusTextEmptyCell": "vid",
+  "versusTextCard": "Kat",
+  "versusTextFaceDown": "fas anba",
+  "versusTextMatched": "matche",
+  "versusTextHeart": "kè",
+  "versusTextCoin": "pyès monnen",
+  "versusTextDiamond": "dyaman",
+  "versusTextClover": "trèfl",
+  "versusTextCrown": "kouwòn",
+  "versusTextSpade": "pèl",
+  "versusTextUp": "Leve",
+  "versusTextDown": "Desann",
+  "versusTextPongField": "Portre Pong. Glise pedal anwo oswa anba a orizontal.",
+  "versusTextRockPaper": "Wòch, papye, sizo",
+  "versusTextOddsEvens": "Chans oswa even",
+  "versusTextTicTacToe": "Tic-tac-zòtèy",
+  "versusTextPong": "Jwèt Retro Pong",
+  "versusTextMemory": "memwa",
+  "versusTextThumbWar": "Lagè pous",
+  "versusTextStaring": "Konkou fikse",
+  "versusTextHighFive": "Reflex lut",
+  "versusTextRockPaperInfo": "Sou twa, tou de montre wòch, papye oswa sizo. Pi bon nan twa viktwa.",
+  "versusTextOddsEvensInfo": "Chwazi enpè oswa par, epi chak montre 0 a 5 dwèt an menm tan. Ajoute yo pou jwenn gayan an.",
+  "versusTextThumbWarInfo": "Fèmen men epi eseye pin pous lòt jwè a pou twa segonn.",
+  "versusTextStaringInfo": "Gade youn ak lòt nan je yo. Premye moun ki bat je oswa ri pèdi.",
+  "versusTextHighFiveInfo": "Lonje men ou. Eseye tape men lòt jwè a anvan yo retire l. Chanje wòl apre chak tantativ.",
+  "versusTextTurn": "Vire:",
+  "versusTextWins": "genyen!",
+  "versusTextDraw": "Trase!",
+  "versusTextMemoryInfo": "Jwenn pè matche. Yon match ba ou yon lòt vire.",
+  "versusTextPongInfo": "Chak jwè kontwole pedal la nan fen telefòn lan. Premye a 3 pwen ranport.",
+  "versusTextAgain": "Jwe ankò",
+  "versusTextAtLeastTwo": "Ajoute omwen de jwè yo jwe Versus.",
+  "versusTextClose": "Fèmen",
+  "versusTextLeft": "Agòch",
+  "versusTextRight": "Dwa",
+  "versusTextPoker": "5-Kat Trase pokè",
+  "versusTextPokerIntro": "Chak jwè jwenn senk kat epi yo ka ranplase jiska twa. Pi bon men an genyen. Pase telefòn nan ant vire.",
+  "versusTextPokerPass": "Pase telefòn nan bay jwè yo nonmen an. Sèlman yo ta dwe revele men yo.",
+  "versusTextPokerReveal": "Revele kat mwen yo",
+  "versusTextPokerSelection": "Chwazi jiska twa kat pou ranplase, oswa kenbe tout senk.",
+  "versusTextPokerDraw": "Konfime men",
+  "versusTextCardRank": "ran",
+  "versusTextAssetError": "Pa kapab chaje imaj kat yo.",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedInfo": "Jwenn 3 ikon matche yo nan mitan 35 imaj k ap deplase nan pwòp jaden ou. Premye jwenn tout 3 viktwa. Apre 20 segonn, nòt ki pi wo a genyen; nòt egal se yon tiraj.",
+  "versusTextWantedFind": "Jwenn",
+  "versusTextWantedItem": "Imaj k ap deplase",
+  "versusTextArmWrestle": "Lit bra",
+  "versusTextArmWrestleInfo": "Mete koud ou yo sou yon tab ki estab, agraf men epi eseye bese men lòt jwè a. Sispann imedyatman si li fè mal.",
+  "versusTextTapRace": "Tape Sprint",
+  "versusTextTapRaceInfo": "Tou de jwè yo tape pwòp bouton yo osi vit ke posib pou 10 segonn. Nòt ki pi wo a genyen.",
+  "versusTextTap": "TAP!",
+  "versusTextTrafficLight": "Limyè trafik",
+  "versusTextTrafficLightInfo": "Rete tann pou vèt, Lè sa a, tape bouton pwòp ou a. Yon tiyo pandan y ap wouj se yon fo kòmanse ak pèdi. Reyaksyon ki pi rapid la genyen.",
+  "versusTextLightWait": "Tann",
+  "versusTextLightNow": "ALE!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightFalseStart": "Fo kòmanse",
+  "versusTextLightNoReaction": "Pa gen reyaksyon",
+  "versusTextLightFinished": "Fini",
+  "versusTextPerfectTimer": "Chronomèt pafè",
+  "versusTextPerfectTimerInfo": "Chak jwè an kachèt eseye sispann yon revèy nan egzakteman 5.000 segonn. Pase telefòn nan ant vire. Ki pi pre a genyen.",
+  "versusTextClockPass": "Pase telefòn nan",
+  "versusTextClockStart": "Kòmanse revèy",
+  "versusTextClockStop": "SISPANN!",
+  "versusTextClockTarget": "Sib: 5.000 s",
+  "versusTextClockRunning": "Tan an kache. Sispann pi pre ke posib nan senk segonn.",
+  "versusTextDanceDuel": "Batay dans",
+  "versusTextDanceDuelInfo": "Tou de danse pou 20 segonn sou yon chante oswa yon ritm gwoup la chwazi. Tout lòt moun chwazi gayan an.",
+  "versusTextHigherLower": "Pi wo oswa pi ba",
+  "versusTextHigherLowerInfo": "Tounen ak telefòn nan. Chak jwè predi si pwochen kat la pral pi wo oswa pi ba, senk fwa. Ace se pi wo; prediksyon ki pi kòrèk genyen.",
+  "versusTextHigher": "Pi wo",
+  "versusTextLower": "Pi ba",
+  "versusTextHigherPass": "Pase telefòn nan",
+  "versusTextHigherReady": "Montre kat mwen an",
+  "versusTextHigherProgress": "Prediksyon",
+  "versusTextHigherCorrect": "Kòrèk!",
+  "versusTextHigherWrong": "Pa byen!",
+  "versusTextHigherContinue": "Pwochen kat",
+  "versusTextCardMatch": "Matche kat",
+  "versusTextCardMatchInfo": "Gade de kat yo pou 20 segonn. Lè tou de montre menm valè a, tape bouton ou a anvan lòt jwè a. Yon premye tiyo kòrèk touche 1 pwen; tape lè valè diferan koute 1 pwen. Pi gwo nòt ranport.",
+  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchRound": "Pè",
+  "versusTextCardMatchCorrect": "Kòrèk! +1",
+  "versusTextCardMatchFalse": "Mal! -1",
+  "versusTextPrecision": "Presizyon",
+  "versusTextPrecisionInfo": "Tou de jwè yo sispann pwòp makè k ap deplase pi pre sant la ke posib. Ou gen 3 tantativ chak ak 15 segonn nan total. Chak tantativ touche jiska 100 pwen; viktwa total ki pi wo yo.",
+  "versusTextPrecisionPoints": "pwen",
+  "versusTextPrecisionTarget": "Sispann makè a k ap deplase nan sant la",
+  "versusTextPrecisionStop": "SISPANN!",
+  "versusTextPrecisionLast": "Dènye tantativ",
+  "versusTextPrecisionAttempt": "Eseye",
+  "versusTextFashionShow": "Catwalk lut",
+  "versusTextFashionShowInfo": "Tounen pa mache sou pist orijinal ou. Ou chak gen jiska 20 segonn. Gwoup la vote pou pi bon pase'l la.",
+  "versusTextSquatDuel": "Duel koupi byen",
+  "versusTextSquatDuelInfo": "Tou de fè kòm anpil skwa kontwole ke posib nan 20 segonn. Konte sèlman skwa byen konplete; nimewo ki pi wo a genyen. Sispann si w santi doulè.",
+  "versusTextPushUpDuel": "Pouse-up lut",
+  "versusTextPushUpDuelInfo": "Tou de fè kòm anpil pouse kontwole ke posib nan 20 segonn. Konte sèlman repetisyon byen ranpli; nimewo ki pi wo a genyen. Sispann si w santi doulè.",
+  "versusTextJokeDuel": "Move duel blag",
+  "versusTextJokeDuelInfo": "Tounen vin di blag enbesil san ri. Premye jwè ki ri pèdi. Si ni ri, gwoup la chwazi pi komik.",
+  "versusTextFlexibilityDuel": "Duel fleksibilite",
+  "versusTextFlexibilityDuelInfo": "Kanpe ak jenou dwat epi eseye manyen zòtèy ou yo. Jwè a ki rive pi lwen san bese jenou yo genyen. Pa fòse detire la.",
+  "versusTextParanormalStoryDuel": "Istwa paranormal",
+  "versusTextParanormalStoryDuelInfo": "Chak jwè pataje istwa paranormal oswa misterye ki pi etranj yo. Gwoup la vote pou istwa ki pi enpresyonan.",
+  "versusTextTwerkDuel": "Twerk lut",
+  "versusTextTwerkDuelInfo": "Tou de jwè yo fè yon kout dans twerk. Gwoup la vote pou pèfòmans ki pi orijinal la; rantre nan se opsyonèl.",
+  "versusTextObjectFlirtDuel": "Objè cham lut",
+  "versusTextObjectFlirtDuelInfo": "Chak jwè fè yon konpliman ludik, kreyatif nan yon objè inanime, tankou yon lanp oswa kousen. Gwoup la vote pou pèfòmans ki pi komik la.",
+  "versusTextFloorRaceDuel": "Ras etaj",
+  "versusTextFloorRaceDuelInfo": "Sou yon etaj klè, ki an sekirite, tou de kouche ak janm yo ansanm ak bra ansanm ak kò a. Fè kous nan yon liy fini ki tou pre dakò san yo pa kanpe. Sispann si w pa alèz.",
+  "versusTextTeamsRepresentative": "Chak ekip chwazi yon reprezantan pou fè konpetisyon nan ****",
+  "versusTextTeamsSelectRepresentative": "Chwazi yon reprezantan nan chak ekip",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Regilye",
+  "impostorTextUndercover": "Infiltre",
+  "impostorTextImpostor": "Enpositè",
+  "impostorTextSetUpGame": "Fikse jwèt la",
+  "impostorTextPlayerCount": "{count} jwè yo",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Impostors: estrikteman mwens pase mwatye. Enpositeur ak kache konbine: omwen mwatye jwè yo.",
+  "impostorTextAtLeastThree": "Omwen 3 jwè yo obligatwa.",
+  "impostorTextImpostorCounter": "Enpositè (pa gen mo)",
+  "impostorTextUndercoverCounter": "Infiltre (mo ki sanble)",
+  "impostorTextUndercoverInfo": "Jwè a kache wè yon mo diferan epi li pa konnen wòl yo.",
+  "impostorTextKeyWords": "Mo kle yo",
+  "impostorTextKeyWordsInfo": "Maksimòm yon mo kle pou chak de sivil regilye (jiska twa). Mo yo distribye: chak jwè resevwa yon sèl kat.",
+  "impostorTextSecretVoting": "Vòt sekrè",
+  "impostorTextSecretVotingInfo": "Chak jwè vote an prive.",
+  "impostorTextMultipleRounds": "Plizyè jij vòt",
+  "impostorTextMultipleRoundsInfo": "Repete jiskaske yo jwenn tout enpostè oswa yo egal kantite lòt jwè ki rete yo.",
+  "impostorTextStartGame": "Kòmanse jwèt",
+  "impostorTextBeginDiscussion": "Kòmanse diskisyon",
+  "impostorTextNextPlayer": "Next jwè",
+  "impostorTextPassTo": "Pase nan",
+  "impostorTextSecretCard": "Kat sekrè ou",
+  "impostorTextHideCard": "Kache kat la",
+  "impostorTextRevealCard": "Revele kat",
+  "impostorTextImpostorCard": "Ou se enpostè a. Pa kite lòt yo dekouvri w!",
+  "impostorTextRoundNumber": "Wonn {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Tan pou bay endikasyon!",
+  "impostorTextFirstToSpeak": "Premye pou pale",
+  "impostorTextDescribeWords": "Dekri mo yo san yo pa di yo dirèkteman. Chache konnen ki moun ki pretann.",
+  "impostorTextStartSecretVoting": "Kòmanse vòt sekrè",
+  "impostorTextManualVotingInfo": "Deside kijan pou vote tèt ou. Aplikasyon an pa pral kolekte vòt sa yo.",
+  "impostorTextFinishRevealRoles": "Fini ak revele wòl yo",
+  "impostorTextPassVoter": "Pase aparèy la bay elektè a. Okenn lòt moun pa ta dwe wè chwa a.",
+  "impostorTextShowCandidates": "Montre kandida yo",
+  "impostorTextChooseElimination": "Chwazi ki moun yo elimine. Ou pa ka vote pou tèt ou.",
+  "impostorTextConfirmVote": "Konfime vòt",
+  "impostorTextVotingResults": "Rezilta vòt yo",
+  "impostorTextVotesCount": "{count} vòt",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Tie: pèsonn pa elimine.",
+  "impostorTextEliminatedPlayer": "Elimine jwè",
+  "impostorTextRoleValue": "Wòl: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Vote ankò",
+  "impostorTextNextRound": "Pwochen wonn",
+  "impostorTextSeeFinalResult": "Gade rezilta final la",
+  "impostorTextAllImpostorsFound": "Tout enpostè yo te jwenn!",
+  "impostorTextImpostorsWin": "Enpositè yo egal oswa plis pase jwè ki rete yo.",
+  "impostorTextVotingComplete": "Vòt la fini.",
+  "impostorTextGameOver": "Jwèt fini",
+  "impostorTextEveryonesRoles": "Wòl tout moun",
+  "impostorTextNewGame": "Nouvo jwèt",
+  "impostorTextStartError": "Pa t 'kapab kòmanse jwèt la. Tcheke anviwònman yo.",
+  "gameImpostor": "Enpositè",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Chak jwè resevwa de kat. Ou ka pran lòt kat oswa rete. Pi gwo total ki pa depase 21 genyen.",
+  "versusTextBlackjackHit": "Pran yon kat",
+  "versusTextBlackjackStand": "Rete",
+  "versusTextDiceDuel": "Dèl zo",
+  "versusTextDiceDuelInfo": "Chak jwè voye yon zo. Pi gwo chif la genyen; si yo menm, se egalite.",
+  "versusTextDiceRoll": "Voye zo a",
+  "equiposMode": "Ekip",
+  "impostorTextHideBeforePass": "Kache kat la anvan ou pase aparèy la.",
+  "impostorTextTapCardPrivately": "Tape kat la pou revele li an prive.",
+  "impostorTextTapToReveal": "Tape pou revele",
+  "achievementTitle_generic_impostor_played": "Enpostè: Anba sispisyon",
+  "achievementDescription_generic_impostor_played": "Jwe Enpostè yon fwa.",
+  "achievementTitle_generic_versus_played": "Diyèl: Premye konfwontasyon",
+  "achievementDescription_generic_versus_played": "Jwe Diyèl yon fwa.",
+  "achievementTitle_impostor_100": "Enpostè: Mèt twonpri",
+  "achievementDescription_impostor_100": "Dekouvri 100 mo diferan sivil yo nan Enpostè.",
+  "achievementTitle_impostor_all": "Enpostè: Lejann",
+  "achievementDescription_impostor_all": "Dekouvri tout mo sivil yo nan Enpostè.",
+  "achievementTitle_halloween_jokers": "Kat djokè Apokalips yo",
+  "achievementDescription_halloween_jokers": "Dekouvri tout kat djokè Halloween ki nan de jwèt kat yo.",
+  "achievementTitle_christmas_list_switch": "Nwèl: Soti nan yon lis pou ale nan lòt la",
+  "achievementDescription_christmas_list_switch": "Pandan Nwèl, deplase yon jwè ant lis timoun saj ak lis timoun dezobeyisan Pè Nwèl.",
+  "achievementTitle_easter_eggs": "Pak: Chasè ze",
+  "achievementDescription_easter_eggs": "Jwenn tout sèt ze Pak ki kache yo.",
+  "achievementEasterEgg": "Ze Pak kache"
+}

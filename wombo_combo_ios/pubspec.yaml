@@ -1,0 +1,67 @@
+name: wombo_combo_ios
+description: Wombo Combo - iOS version
+publish_to: 'none'
+
+version: 2.6.12+82
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  intl: ^0.20.3
+  audioplayers: ^6.8.1
+  font_awesome_flutter: ^11.0.0
+  url_launcher: ^6.3.2
+  shared_preferences: 2.5.5
+  provider: ^6.1.1
+  device_info_plus: ^13.2.0
+  home_widget: ^0.9.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  config:
+    enable-swift-package-manager: false
+  generate: false
+  uses-material-design: true
+
+  assets:
+    - assets/barajaEsp/
+    - assets/fichas/
+    - assets/ruletas/
+    - assets/dados/
+    - assets/players/
+    - assets/icons/
+    - assets/memory/
+    - assets/poker/
+    - assets/eventos/
+    - assets/eventos/navidad/
+    - assets/eventos/navidad/barajaEsp/
+    - assets/eventos/navidad/poker/
+    - assets/eventos/navidad/icons/
+    - assets/eventos/halloween/
+    - assets/eventos/halloween/barajaEsp/
+    - assets/eventos/halloween/poker/
+    - assets/eventos/halloween/icons/
+    - assets/qrs/
+    - assets/tick.wav
+    - assets/i18n/
+
+flutter_launcher_icons:
+  android: false
+  ios: true
+  remove_alpha_ios: true
+  background_color_ios: "#1a0033"
+  image_path: "assets/icons/app_icon.webp"
+  adaptive_icon_background: "#1a0033"
+  adaptive_icon_foreground: "assets/icons/app_icon.webp"
+  min_sdk_android: 21

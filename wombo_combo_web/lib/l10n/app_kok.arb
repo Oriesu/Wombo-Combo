@@ -1,0 +1,547 @@
+{
+  "@@locale": "kok",
+  "enterName": "उपकार करून नांव घालात",
+  "duplicateName": "हें नांव पयलींच आसा",
+  "nameTooLong": "नांव 15 अक्षरां परस चड आसूंक जायना",
+  "gameYoNunca": "हांव केन्नाच... केलें ना",
+  "gameMostLikely": "कोणाक सगळ्यांत चड शक्यता आसा की...?",
+  "gameTerribleDecisions": "भयंकर निर्णय",
+  "gameHorseRace": "घोड्यांची शर्यत",
+  "gameTruthDare": "सत्य वा आव्हान",
+  "game321Drink": "3, 2, 1... पिये!",
+  "gameDrinkRoulette": "पिण्याची रूलेट",
+  "adultWarning": "ह्या अॅपांत प्रौढ विषय आनी मद्याचे उल्लेख आसात. हें फकत प्रौढां खातीर आसा",
+  "addNamesHint": "नांवां जोडात",
+  "add": "जोडात",
+  "addNamesUnlockModes": "आनीक खेळ मोड, आव्हानां आनी प्रस्न उगडपाक खेळगडे जोडात",
+  "discards": "टाकिल्ले पत्ते",
+  "empty": "रिकामें",
+  "placeYourBets": "तुमची पैज लायात!",
+  "deck": "पत्त्यांचो गठ्ठो",
+  "deckCards": "{count, plural, =0{0 पत्ते} =1{1 पत्तो} other{{count} पत्ते}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "परत खेळात",
+  "drawCard": "पत्तो काडात",
+  "raceAboutToStart": "शर्यत सुरू जावपाची आसा!",
+  "betOnWinningHorse": "जिंकतलो अशें तुमकां दिसता त्या घोड्यार पैज लायात",
+  "startRace": "शर्यत सुरू करात",
+  "back": "फाटीं",
+  "suitOros": "नाणीं",
+  "suitCopas": "कप",
+  "suitEspadas": "तलवारी",
+  "suitBastos": "दांडे",
+  "turnOf": "पाळी:",
+  "drinkForEachMissing": "दर एक चुकिल्ल्या गजाली खातीर पिये",
+  "nextPlayer": "फुडील खेळगडो",
+  "thoseWhoDidDrink": "ज्यांनी तें केलां वा ज्यांचेर तें केलां गेलां ते पियेत! 🍻",
+  "yoNuncaUpper": "हांव केन्नाच... केलें ना",
+  "mostLikelyUpper": "कोणाक सगळ्यांत चड शक्यता आसा की...?",
+  "whatDoYouPreferUpper": "तुमी कितें निवडटले?",
+  "choose": "निवडात:",
+  "truthUpper": "सत्य",
+  "dareUpper": "आव्हान",
+  "playersLabel": "खेळगडे:",
+  "nextChallenge": "फुडील आव्हान",
+  "viewTeams": "पंगड पळयात",
+  "teams": "पंगड",
+  "blueTeam": "निळो पंगड",
+  "redTeam": "तांबडो पंगड",
+  "managePlayers": "खेळगडे सांबाळात",
+  "managePlayersButton": "खेळगडे सांबाळात",
+  "playerNameHint": "खेळगड्याचें नांव",
+  "currentPlayers": "सध्याचे खेळगडे ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "बदल आपोआप जतन जातात",
+  "playersReady": "{count, plural, =1{1 खेळगडो तयार} other{{count} खेळगडे तयार}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "नेम",
+  "cellChallengeTitle": "आव्हान",
+  "cellGeekQuestionTitle": "गीक प्रस्न",
+  "everyoneAnswers": "सगळे जाप दितात",
+  "selectedPlayerDrinks": "निवडिल्लो खेळगडो पिये",
+  "truthTitle": "सत्य",
+  "everyoneFinishesDrink": "सगळे आपलें पेय सोंपयतात!",
+  "drinkTitle": "पिये!",
+  "cheers": "चिअर्स 🍻",
+  "drinkActionTitle": "सगळें पिये!",
+  "preferenceTitle": "तुमी कितें निवडटले?",
+  "preferenceExplanation": "सगळे जाप दितात; उणें लोक पितात",
+  "communistRoundContent": "कम्युनिस्ट फेरी ☭: एका खेळगड्याक पिवचें पडले जाल्यार सगळे पितात",
+  "communistRoundTitle": "कम्युनिस्ट फेरी!",
+  "everyoneDrinks": "सगळे पियेत!",
+  "cellLabel": "चौकट:",
+  "wait": "रावात...",
+  "tapDiceToRoll": "फासो टॅप करात\nफेकपाक",
+  "tapAnywhereToContinue": "फुडें वचपाक खंयच्याय सुवातेर टॅप करात",
+  "cellNumber": "चौकट {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "टायमर सुरू करात",
+  "secondsRemaining": "सेकंद उरल्यात",
+  "skipTimer": "टायमर सोडात",
+  "timeUp": "वेळ सोंपली!",
+  "continueButton": "फुडें",
+  "congratulations": "अभिनंदन!",
+  "playerWon": "{player} खेळ जिखला",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Combo खेळल्या खातीर देव बरें करूं!",
+  "noBetsYet": "अजून पैज ना",
+  "myBets": "म्हज्यो पैजो:",
+  "rouletteRed": "तांबडो",
+  "rouletteBlack": "काळो",
+  "rouletteGreen": "पाचवो",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "सम",
+  "rouletteOdd": "विषम",
+  "rouletteFirstDozen": "1लो डझन",
+  "rouletteSecondDozen": "2रो डझन",
+  "rouletteThirdDozen": "3रो डझन",
+  "rouletteColumnOne": "स्तंभ 1",
+  "rouletteColumnTwo": "स्तंभ 2",
+  "rouletteColumnThree": "स्तंभ 3",
+  "roulettePayoutTwoToOne": "2 ते 1",
+  "rouletteRedUpper": "तांबडो",
+  "rouletteBlackUpper": "काळो",
+  "rouletteEvenUpper": "सम",
+  "rouletteOddUpper": "विषम",
+  "sipCount": "{count, plural, =1{1 घोट} other{{count} घोट}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 ग्लास} other{{count} ग्लास}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{वाटपाक 1 घोट जिखात} other{वाटपाक {count} घोट जिखात}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 घोट पिये} other{{count} घोट पिये}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{वाटपाक 1 ग्लास जिखात} other{वाटपाक {count} ग्लास जिखात}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{1 ग्लास पिये} other{{count} ग्लास पिये}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "बदल ना",
+  "betCount": "{count, plural, =1{1 पैज} other{{count} पैजो}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "पयलो खेळगडो",
+  "previous": "फाटलो",
+  "lastPlayer": "निमाणो खेळगडो",
+  "next": "फुडील",
+  "spinRoulette": "रूलेट घुंवडयात",
+  "rouletteResult": "रूलेट निकाल",
+  "rouletteColorResult": "रंग: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "सोडपाक टॅप करात",
+  "homeWidgetFirstLaunch": "विजेट चालू करपाक अॅप एक फावट उगडात",
+  "bugReportTitle": "चूक कळयात",
+  "bugReportTypeLabel": "चुकीचो प्रकार",
+  "bugReportCategoryTranslation": "भाशांतर",
+  "bugReportCategoryFunctionality": "कार्यपद्धती",
+  "bugReportCategoryOther": "हेर",
+  "bugReportAdditionalInfoLabel": "अधिक म्हायती",
+  "bugReportAdditionalInfoHint": "कितें जालें? तुमी कितें जावपाची अपेक्षा केल्ली?",
+  "bugReportDiagnosticsNote": "सद्याच्या पडद्याची तांत्रिक म्हायती आपोआप जोडली जाता. खेळगड्यांची नांवां जोडली वचची ना.",
+  "bugReportSend": "अहवाल धाडा",
+  "bugReportSending": "धाडटा…",
+  "bugReportSent": "अहवाल यशस्वीपणान धाडलो",
+  "bugReportSendFailedCopied": "धाडूंक जमलें ना. अहवाल क्लिपबोर्डार कॉपी केला.",
+  "bugReportSendFailed": "अहवाल धाडूंक जमलें ना",
+  "supportOnlineProjects": "तुमी म्हाका म्हजे प्रकल्प ऑनलायन दवरपाक मदत करूंक शकतात!",
+  "supportOtherProjects": "हेर प्रकल्प",
+  "enableDarkMode": "डार्क मोड चालू करात",
+  "disableDarkMode": "डार्क मोड बंद करात",
+  "fortuneWheel": "नशिबाचें चाक",
+  "achievementsTitle": "साध्यताय",
+  "achievementsRefreshProgress": "प्रगती ताजी करप",
+  "achievementsLoadError": "प्रगती लोड करूंक शकली ना.",
+  "achievementsCount": "{completed}/{total} · साध्यताय उक्ती जाली",
+  "achievementsUnlocked": "अनलॉक केला",
+  "achievementsLocked": "लॉक केल्लें",
+  "achievementsPlayUnavailable": "Google Play Games उपलब्ध ना. तुमचीं कामां हांगा पळोवंक मेळटात.",
+  "supportOpenLinkFailed": "दुवो उगडूंक शकलो ना.",
+  "supportProjectTooltip": "प्रकल्पाक आदार दिवप",
+  "privacyOptionsTooltip": "गुप्तताय पर्याय",
+  "volumeTooltip": "खंड",
+  "gameBoardNotConfigured": "त्रुटी: बोर्ड संरचीत करूंक ना",
+  "webLoadGamesFailed": "खेळ लोड करूंक शकले नात. तुमचें जोडणी तपासात.",
+  "appStartupFailed": "Wombo Combo.\n{error} सुरू करपाक मेळ्ळें ना",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo नियमपुस्तिका",
+  "achievementDescription_wombo_combo_rulebook": "दरेक नेम सोदून काडात.",
+  "achievementTitle_team_challenge_champion": "टीम चॅलेंज चॅम्पियन",
+  "achievementDescription_team_challenge_champion": "दरेक पंगड आव्हान सोदून काडात.",
+  "achievementTitle_terrible_decisions_expert": "भयानक निर्णय तज्ञ",
+  "achievementDescription_terrible_decisions_expert": "दर एक भयानक निर्णय सोदून काडात.",
+  "achievementTitle_truth_seeker": "सत्य वा धाडस: सत्य सोदपी",
+  "achievementDescription_truth_seeker": "दरेक सत्य सोदून काडात.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo गीक",
+  "achievementDescription_wombo_combo_geek": "दरेक गीक प्रस्न सोदून काडात.",
+  "achievementTitle_most_likely_legend": "मोस्ट संभाव्य आख्यायिका",
+  "achievementDescription_most_likely_legend": "दरेक Most Likely प्रॉम्प्ट सोदून काडात.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: तळ वयर",
+  "achievementDescription_wombo_combo_bottoms_up": "दरेक पिवपाचो संकेत सोदून काडात.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo चॅम्पियन",
+  "achievementDescription_wombo_combo_champion": "एक Wombo Combo खेळ सोंपोवचो.",
+  "achievementTitle_roulette_place_your_bets": "रूलेट: तुमचे बाजी मारात",
+  "achievementDescription_roulette_place_your_bets": "एकदां रूलेट खेळचें.",
+  "achievementTitle_roulette_master_of_gambling": "रूलेट: जुगार खेळपाचो मास्टर",
+  "achievementDescription_roulette_master_of_gambling": "शून्याचेर रूलेट बाजी जिखप.",
+  "achievementTitle_daredevil_100": "सत्य वा धाडस: डेअरडेव्हिल",
+  "achievementDescription_daredevil_100": "100 धैर्य सोदून काडात.",
+  "achievementTitle_daredevil_all": "सत्य वा धाडस: डेअरडेव्हिल दुसरो",
+  "achievementDescription_daredevil_all": "दरेक धैर्य सोदून काडात.",
+  "achievementTitle_countdown_100": "3 2 1 पेय: रूकी",
+  "achievementDescription_countdown_100": "100 उलटी उलटी सुचोवण्यो सोदून काडात.",
+  "achievementTitle_countdown_300": "3 2 1 पेय: तज्ञ",
+  "achievementDescription_countdown_300": "300 उलटी उलटी सुचोवण्यो सोदून काडात.",
+  "achievementTitle_countdown_all": "3 2 1 पेय: आख्यायिका",
+  "achievementDescription_countdown_all": "दरेक उलटी काउंट प्रॉम्प्ट सोदून काडात.",
+  "achievementTitle_never_100": "नेव्हर हॅव आय एव्हर: रूकी",
+  "achievementDescription_never_100": "100 नेव्हर हॅव आय एव्हर प्रॉम्प्ट सोदून काडात.",
+  "achievementTitle_never_300": "केन्नाच हांवें केन्नाच ना: नेमान",
+  "achievementDescription_never_300": "300 नेव्हर हॅव आय एव्हर प्रॉम्प्ट सोदून काडात.",
+  "achievementTitle_never_500": "केन्नाच हांवें केन्नाच ना: तज्ञ",
+  "achievementDescription_never_500": "500 नेव्हर हॅव आय एव्हर प्रॉम्प्ट सोदून काडात.",
+  "achievementTitle_never_all": "केन्नाच हांवें केन्नाच ना: आख्यायिका",
+  "achievementDescription_never_all": "दरेक नेव्हर हॅव आय एव्हर प्रॉम्प्ट सोदून काडात.",
+  "achievementTitle_horse_race_played": "घोड्याची सर्त: सुरवातीची रेखा",
+  "achievementDescription_horse_race_played": "घोड्याची सर्त सुरू करची.",
+  "achievementTitle_horse_race_four_suits": "घोड्याची सर्त: चार सूट",
+  "achievementDescription_horse_race_four_suits": "चार सूटांतल्या दरेका सूटान जिखचें.",
+  "achievementTitle_generic_never_played": "केन्नाच ना: पयली फेरी",
+  "achievementDescription_generic_never_played": "प्ले नेव्हर हॅव आय एव्हर.",
+  "achievementTitle_generic_most_likely_played": "चड करून: पयली पिक",
+  "achievementDescription_generic_most_likely_played": "प्ले मोस्ट लायकली.",
+  "achievementTitle_generic_terrible_played": "भयानक निर्णय: कठीण निवड",
+  "achievementDescription_generic_terrible_played": "भयानक निर्णय खेळचें.",
+  "achievementTitle_generic_truth_dare_played": "सत्य वा धाडस: तुमची चाल",
+  "achievementDescription_generic_truth_dare_played": "सत्य वा धाडस खेळचें.",
+  "achievementTitle_generic_321_played": "3 2 1 पियेवप: उलटी गिनती सुरू जाली",
+  "achievementDescription_generic_321_played": "खेळचें 3 2 1.",
+  "achievementTitle_generic_teams_played": "पंगड आव्हानां: पंगड खेळगडो",
+  "achievementDescription_generic_teams_played": "पंगड आव्हानां खेळचें.",
+  "achievementTitle_generic_all_played": "पार्टी मोड एक्सप्लोरर",
+  "achievementDescription_generic_all_played": "सगले आठ जेनेरिक मोड खेळात.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "विरुद्ध",
+  "versusTextStart": "सुरू करात",
+  "versusTextBetPrompt": "कोण जिखतलो अशें तुमकां दिसता? तुमचे बाजी मारात!",
+  "versusTextTicTacToeInfo": "वळेरेन वळवळून घेवप. जिखपाक तीनांची ओळ करात.",
+  "versusTextCell": "चौकोनी",
+  "versusTextEmptyCell": "रितें",
+  "versusTextCard": "कार्ड",
+  "versusTextFaceDown": "तोंड सकयल",
+  "versusTextMatched": "जुळ्ळें",
+  "versusTextHeart": "काळजाक",
+  "versusTextCoin": "नाणें",
+  "versusTextDiamond": "हिरो",
+  "versusTextClover": "क्लोव्हर हें झाड",
+  "versusTextCrown": "मुकुट घालतात",
+  "versusTextSpade": "कुदाळ",
+  "versusTextUp": "अप",
+  "versusTextDown": "सकयल",
+  "versusTextPongField": "पोर्ट्रेट पोंग हें नांव. वयलें वा सकयलें पांयतण आडवें सरकचें.",
+  "versusTextRockPaper": "खडप, कागद, कातर",
+  "versusTextOddsEvens": "विसंगती वा सम",
+  "versusTextTicTacToe": "टिक-टॅक-टो",
+  "versusTextPong": "रेट्रो पोंग",
+  "versusTextMemory": "याद उरता",
+  "versusTextThumbWar": "आंगठो झूज",
+  "versusTextStaring": "स्टारिंग सर्त",
+  "versusTextHighFive": "रिफ्लेक्स द्वंद्वयुध्द",
+  "versusTextRockPaperInfo": "तीनांचेर दोनूय खडप, कागद वा कातर दाखयतात. तीन जैतांचो बेस्ट.",
+  "versusTextOddsEvensInfo": "विषम वा सम निवडात, मागीर दरेक एकाच वेळार 0 ते 5 बोटां दाखोवचीं. तांकां जोडून विजेतो सोदून काडात.",
+  "versusTextThumbWarInfo": "हात लॉक करात आनी दुसऱ्या खेळगड्याचो आंगठो तीन सेकंद पिन करपाचो यत्न करात.",
+  "versusTextStaringInfo": "एकामेकांक दोळ्यांत पळोवचें. पयलो पळोवपी वा हांसपी हारता.",
+  "versusTextHighFiveInfo": "हात फुडें करात. दुसऱ्या खेळगड्याच्या हाताक तांणी ओडून घेवचे पयलीं ताका टॅप करपाचो यत्न करचो. दर एका यत्न उपरांत भुमिका बदलप.",
+  "versusTextTurn": "वळोवप: 1.",
+  "versusTextWins": "जिखता!",
+  "versusTextDraw": "पितारप!",
+  "versusTextMemoryInfo": "जुळपी जोडयो सोदून काडात. एक मॅच तुमकां आनीक एक वळण दिता.",
+  "versusTextPongInfo": "दरेक खेळगडो आपल्या फोनाच्या शेवटाक आशिल्ल्या पॅडलाचेर नियंत्रण दवरता. पयले ते 3 गूण जिखतात.",
+  "versusTextAgain": "परत खेळचें",
+  "versusTextAtLeastTwo": "वर्सस खेळपाक उण्यांत उणे दोन खेळगडे जोडचे.",
+  "versusTextClose": "बंद करचें",
+  "versusTextLeft": "उजवे वटेन",
+  "versusTextRight": "बरोबर",
+  "versusTextPoker": "5-कार्ड ड्रॉ पोकर",
+  "versusTextPokerIntro": "दरेका खेळगड्याक पांच पत्ते मेळटात आनी तीं तीन कार्डां मेरेन बदलूंक शकतात. सगळ्यांत बरो हात जिखता. वळीं मदीं फोन पास करचो.",
+  "versusTextPokerPass": "फोन नांवाच्या प्लेयराक पास करात. फकत तांणी आपलो हात उक्तो करचो.",
+  "versusTextPokerReveal": "म्हजीं कार्डां उक्तीं करात",
+  "versusTextPokerSelection": "बदलपाक तीन कार्डां मेरेन निवडात, वा पांचूय कार्डां दवरात.",
+  "versusTextPokerDraw": "हाताची खात्री करात",
+  "versusTextCardRank": "पदवी मेळयली",
+  "versusTextAssetError": "कार्ड प्रतिमा लोड करूंक शकना.",
+  "versusTextWanted": "जाय आशिल्लें",
+  "versusTextWantedInfo": "तुमच्या स्वताच्या क्षेत्रांतल्या 35 हालपी प्रतिमां मदीं 3 जुळपी चिन्नां सोदून काडात. पयली सगळे 3 जैत सोदून काडपाक. 20 सेकंदां उपरांत चड गूण जिखता; समान गूण म्हळ्यार बरोबरी.",
+  "versusTextWantedFind": "सोदून काडात",
+  "versusTextWantedItem": "चलपी प्रतिमा",
+  "versusTextArmWrestle": "भुजांचो कुस्ती",
+  "versusTextArmWrestleInfo": "स्थिर मेजाचेर कोंबयो दवरून हात जोडून दुसऱ्या खेळगड्याचो हात सकयल देंवोवपाचो यत्न करचो. दुखल्यार रोखडेंच थांबयात.",
+  "versusTextTapRace": "स्प्रिंट टॅप करात",
+  "versusTextTapRaceInfo": "दोनूय खेळगडे 10 सेकंदां खातीर शक्य तितले बेगीन स्वताचें बटण टॅप करतात. सगळ्यांत चड गूण मेळोवपी जैतिवंत जाता.",
+  "versusTextTap": "नळ!",
+  "versusTextTrafficLight": "ट्रॅफिक लायट",
+  "versusTextTrafficLightInfo": "पाचव्याची वाट पळयात, मागीर तुमचें स्वताचें बटण टॅप करात. तांबडो आसतना टॅप म्हणल्यार खोटी सुरवात आनी हारता. सगळ्यांत बेगीन प्रतिक्रिया जिखता.",
+  "versusTextLightWait": "WAIT",
+  "versusTextLightNow": "गो!",
+  "versusTextLightPress": "नळ!",
+  "versusTextLightFalseStart": "खोटी सुरवात",
+  "versusTextLightNoReaction": "प्रतिक्रिया ना",
+  "versusTextLightFinished": "समाप्त जालें",
+  "versusTextPerfectTimer": "परिपूर्ण स्टॉपवॉच",
+  "versusTextPerfectTimerInfo": "दरेक खेळगडो गुप्तपणान एक टाइमर सारको 5.000 सेकंदांचेर थांबवपाचो यत्न करता. वळीं मदीं फोन पास करचो. सगळ्यांत लागींचो जैतिवंत जाता.",
+  "versusTextClockPass": "फोन पास करपाक",
+  "versusTextClockStart": "टाइमर सुरू करचो",
+  "versusTextClockStop": "राव!",
+  "versusTextClockTarget": "लक्ष्य: 5.000 एस",
+  "versusTextClockRunning": "काळ लिपला. पांच सेकंदां लागीं शक्य तितले लागीं थांबचें.",
+  "versusTextDanceDuel": "नाचाचें झूज",
+  "versusTextDanceDuelInfo": "दोगांय पंगडान वेंचून काडिल्ल्या गीताचेर वा तालाचेर 20 सेकंद नाचतात. हेर सगळेच जिखपी वेंचून काडटात.",
+  "versusTextHigherLower": "उंच वा सकयल",
+  "versusTextHigherLowerInfo": "फोन घेवन वळोवपाक. दरेक खेळगडो फुडलें कार्ड चड आसतलें काय उणें आसतलें हाचो अदमास पांच पटींनी करता. एस सगळ्यांत चड आसता; सगळ्यांत बरोबर अदमास जिखता.",
+  "versusTextHigher": "उंचेल्या पांवड्यार",
+  "versusTextLower": "सकयलें",
+  "versusTextHigherPass": "फोन पास करपाक",
+  "versusTextHigherReady": "म्हजें कार्ड दाखोवचें",
+  "versusTextHigherProgress": "अदमास करप",
+  "versusTextHigherCorrect": "बरोबर!",
+  "versusTextHigherWrong": "एकदम न्हय!",
+  "versusTextHigherContinue": "फुडलें कार्ड",
+  "versusTextCardMatch": "जुळपी कार्डां",
+  "versusTextCardMatchInfo": "20 सेकंद दोन कार्डां पळयात. जेन्ना दोनूय समान मोल दाखयतात, तेन्ना दुसऱ्या खेळगड्या पयलीं तुमचें बटण टॅप करात. योग्य पयलो टॅप केल्यार 1 गूण मेळटात; मोलां वेगळीं आसतना टॅप करपाक 1 गुण लागता. सगळ्यांत चड गूण जिखता.",
+  "versusTextCardMatchTap": "जोडी लावप!",
+  "versusTextCardMatchRound": "जोडी",
+  "versusTextCardMatchCorrect": "बरोबर! +1",
+  "versusTextCardMatchFalse": "चुकीचें! -1",
+  "versusTextPrecision": "सुक्ष्मताय",
+  "versusTextPrecisionInfo": "दोनूय खेळगडे आपलो स्वताचो हालचालीचो मार्कर केंद्राक शक्य तितले लागीं थांबयतात. तुमचे कडेन दरेकीं 3 यत्न आनी वट्ट 15 सेकंद आसात. दर एका यत्नाक 100 गुणां मेरेन मेळटात; सगळ्यांत चड वट्ट जैतिवंत जाता.",
+  "versusTextPrecisionPoints": "गुणांचो आस्पाव जाता",
+  "versusTextPrecisionTarget": "हालपी मार्कर केंद्रांत थांबवचो",
+  "versusTextPrecisionStop": "थांबयात!",
+  "versusTextPrecisionLast": "निमाणो यत्न",
+  "versusTextPrecisionAttempt": "यत्न करप",
+  "versusTextFashionShow": "कॅटवॉक द्वंद्वयुध्द",
+  "versusTextFashionShowInfo": "वळेरेन तुमच्या सगळ्यांत मूळ धांवपट्टेचेर चलचें. तुमकां दरेकल्याक 20 सेकंदां मेरेन वेळ आसा. हो पंगड सगळ्यांत बऱ्या कॅटवॉकाक मतदान करता.",
+  "versusTextSquatDuel": "स्क्वाट द्वंद्वयुध्द",
+  "versusTextSquatDuelInfo": "दोगांय 20 सेकंदां भितर शक्य तितले नियंत्रीत स्क्वाट करतात. फकत योग्य रितीन पुराय जाल्ले स्क्वाट मेजप; जितलो चड आंकडो जिखता. वेदना जाणवल्यार थांबयात.",
+  "versusTextPushUpDuel": "पुश-अप द्वंद्वयुध्द",
+  "versusTextPushUpDuelInfo": "दोगांय 20 सेकंदां भितर शक्य तितले नियंत्रीत पुश-अप करतात. फकत योग्य रितीन पुराय जाल्लीं पुनरावृत्ती मेजप; जितलो चड आंकडो जिखता. वेदना जाणवल्यार थांबयात.",
+  "versusTextJokeDuel": "वायट विनोद द्वंद्वयुध्द",
+  "versusTextJokeDuelInfo": "हांसनासतना वळेरेन मूर्खपणाचीं विनोदां सांगप. हांसपी पयलो खेळगडो हारता. दोगांय मदीं हांसप ना जाल्यार पंगड सगळ्यांत मजेशीर निवडटा.",
+  "versusTextFlexibilityDuel": "लवचीकता द्वंद्वयुध्द",
+  "versusTextFlexibilityDuelInfo": "सरळ मांडयो दवरून उबे रावून पांयाच्या बोटांक हात लावपाचो यत्न करचो. जो खेळगडो मांडयो वांकयनासतना पयस पावता तो जैतिवंत जाता. ताणपाक जबरदस्ती करची न्हय.",
+  "versusTextParanormalStoryDuel": "परासामान्य कथा",
+  "versusTextParanormalStoryDuelInfo": "दरेक खेळगडो आपली सगळ्यांत विचित्र परासामान्य वा गूढ कथा सांगता. सगळ्यांत प्रभावी काणयेक हो पंगड मतदान करता.",
+  "versusTextTwerkDuel": "ट्वेर्क द्वंद्वयुध्द",
+  "versusTextTwerkDuelInfo": "दोनूय खेळगडे ल्हानसो ट्वर्क नाच करतात. सगळ्यांत मूळ सादरीकरणाक हो पंगड मतदान करता; हातूंत सामील जावप पर्यायी आसा.",
+  "versusTextObjectFlirtDuel": "वस्तू आकर्षण द्वंद्वयुध्द",
+  "versusTextObjectFlirtDuelInfo": "दरेक खेळगडो दिवो वा कुशन अशा निर्जीव वस्तूक खेळणीं, सृजनशील तोखणाय करता. सगळ्यांत मजेशीर सादरीकरणाक हो पंगड मतदान करता.",
+  "versusTextFloorRaceDuel": "मजल्याची सर्त",
+  "versusTextFloorRaceDuelInfo": "स्पश्ट, सुरक्षीत माळयेर दोगांय पांय एकठांय आनी हात कुडीच्या कुशीक दवरून पडटात. उबे रावनासतना लागसारच्या कबूल केल्ल्या निमाणे वळीक धांवप. अस्वस्थ जाल्यार थांबचें.",
+  "versusTextTeamsRepresentative": "दरेक पंगड **** 2019 वर्सा सर्त करपाक एक प्रतिनिधी वेंचता.",
+  "versusTextTeamsSelectRepresentative": "दर एका पंगडा कडल्यान एक प्रतिनिधी वेंचून काडात",
+  "versusTextVs": "विरुद्ध एस",
+  "impostorTextRegular": "नेमान चलपी",
+  "impostorTextUndercover": "गुप्तचर",
+  "impostorTextImpostor": "फटींगपण करपी",
+  "impostorTextSetUpGame": "खेळ सेट करप",
+  "impostorTextPlayerCount": "{count} खेळगडे आसात",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "फटींग: खरपणान अर्दापरस उणे. फटींग आनी गुप्तचर एकठांय: चडांत चड अर्दे खेळगडे.",
+  "impostorTextAtLeastThree": "उण्यांत उणे 3 खेळगडे आसचे पडटात.",
+  "impostorTextImpostorCounter": "फटींग (शब्द ना) 2.",
+  "impostorTextUndercoverCounter": "अंडरकवर (समान शब्द) 2.",
+  "impostorTextUndercoverInfo": "गुप्त खेळगड्याक वेगळें उतर दिसता आनी ताका तांची भुमिका कळना.",
+  "impostorTextKeyWords": "मुखेल उतरां",
+  "impostorTextKeyWordsInfo": "दर दोन नेमान नागरीकांक (तीन मेरेन) चडांत चड एक कीवर्ड. उतरां वांटून दितात: दरेका खेळगड्याक फकत एक कार्ड मेळटा.",
+  "impostorTextSecretVoting": "गुप्त मतदान",
+  "impostorTextSecretVotingInfo": "दरेक खेळगडो खाजगी मतदान करता.",
+  "impostorTextMultipleRounds": "एका परस चड मतदान फेरे",
+  "impostorTextMultipleRoundsInfo": "सगळे फटींग मेळचे मेरेन वा ते उरिल्ल्या हेर खेळगड्यांची संख्या इतले मेरेन परत करात.",
+  "impostorTextStartGame": "खेळ सुरू करात",
+  "impostorTextBeginDiscussion": "चर्चा सुरू करात",
+  "impostorTextNextPlayer": "फुडलो खेळगडो",
+  "impostorTextPassTo": "पास करपाक",
+  "impostorTextSecretCard": "तुमचें गुपीत कार्ड",
+  "impostorTextHideCard": "कार्ड लिपोवप",
+  "impostorTextRevealCard": "कार्ड उक्तें करप",
+  "impostorTextImpostorCard": "तुमीच फटींगपण करपी. आपली वळख उघड करू नाका!",
+  "impostorTextRoundNumber": "गोल {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "सुचोवण्यो दिवपाचो वेळ!",
+  "impostorTextFirstToSpeak": "पयलीं उलोवप",
+  "impostorTextDescribeWords": "उतरां सरळ सांगिनासतना वर्णन करात. कोण नाटक करता तें सोदून काडात.",
+  "impostorTextStartSecretVoting": "गुप्त मतदान सुरू करचें",
+  "impostorTextManualVotingInfo": "मतदान कशें करचें तें स्वता थारावचें. अॅप ते मतां एकठांय करचो ना.",
+  "impostorTextFinishRevealRoles": "भुमिका सोंपोवप आनी उक्ते करप",
+  "impostorTextPassVoter": "मतदाराक साधन पास करचें. हेर कोणाकूच निवड पळोवंक फावना.",
+  "impostorTextShowCandidates": "उमेदवार दाखोवप",
+  "impostorTextChooseElimination": "कोणाक काडून उडोवचो तें वेंचून काडात. तुमी स्वताक मत दिवंक शकना.",
+  "impostorTextConfirmVote": "मतदानाची खात्री करात",
+  "impostorTextVotingResults": "मतदानाचे निकाल",
+  "impostorTextVotesCount": "{count} मतां मेळ्ळीं",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "टाय: कोणूच काडून उडयना.",
+  "impostorTextEliminatedPlayer": "काडून उडयल्लो खेळगडो",
+  "impostorTextRoleValue": "भुमिका: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "परतून मतदान करचें",
+  "impostorTextNextRound": "फुडले फेरयेंत",
+  "impostorTextSeeFinalResult": "निमाणो निकाल पळयात",
+  "impostorTextAllImpostorsFound": "सगळे फटींग मेळ्ळे!",
+  "impostorTextImpostorsWin": "फटींग लोक उरिल्ल्या खेळगड्यांतले वा ताचेपरस चड आसतात.",
+  "impostorTextVotingComplete": "मतदान पुराय जालां.",
+  "impostorTextGameOver": "गेम ओव्हर",
+  "impostorTextEveryonesRoles": "सगळ्यांच्यो भुमिका",
+  "impostorTextNewGame": "नवो खेळ",
+  "impostorTextStartError": "खेळ सुरू करपाक शकलो ना. सेटिंग्ज तपासात.",
+  "gameImpostor": "फटींगपण करपी",
+  "equiposMode": "पंगड",
+  "impostorTextHideBeforePass": "डिव्हायस पास करचे पयलीं कार्ड लिपोवचें.",
+  "impostorTextTapCardPrivately": "कार्ड खाजगी रितीन उक्तें करपाक टॅप करात.",
+  "impostorTextTapToReveal": "उक्ते करपाक टॅप करात"
+}

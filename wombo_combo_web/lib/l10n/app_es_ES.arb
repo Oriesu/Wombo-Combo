@@ -1,0 +1,6 @@
+{
+  "@@locale": "es_ES",
+  "addNamesHint": "Añadir nombres",
+  "betOnWinningHorse": "Apostad por el caballo que creáis que va a ganar",
+  "webLoadGamesFailed": "No se han podido cargar los juegos. Comprueba tu conexión."
+}

@@ -1,0 +1,569 @@
+{
+  "@@locale": "hy",
+  "enterName": "Մուտքագրիր անուն",
+  "duplicateName": "Այս անունն արդեն կա",
+  "nameTooLong": "Անունը չի կարող 15 նիշից երկար լինել",
+  "gameYoNunca": "Ես երբեք չեմ...",
+  "gameMostLikely": "Ո՞վ է ամենահավանականը",
+  "gameTerribleDecisions": "Սարսափելի ընտրություններ",
+  "gameHorseRace": "Ձիարշավ",
+  "gameTruthDare": "Ճշմարտություն թե համարձակություն",
+  "game321Drink": "3, 2, 1... Խմի՛ր",
+  "gameDrinkRoulette": "Խմելու ռուլետկա",
+  "adultWarning": "Այս հավելվածը պարունակում է մեծահասակների թեմաներ և ալկոհոլի հիշատակումներ։ Նախատեսված է միայն չափահասների համար",
+  "addNamesHint": "Ավելացրու անուններ",
+  "add": "Ավելացնել",
+  "addNamesUnlockModes": "Ավելացրու խաղացողներ՝ ավելի շատ խաղային ռեժիմներ, մարտահրավերներ ու հարցեր բացելու համար",
+  "discards": "Դուրս նետվածներ",
+  "empty": "Դատարկ",
+  "placeYourBets": "Դրե՛ք ձեր խաղադրույքները",
+  "deck": "Կապուկ",
+  "deckCards": "{count, plural, =0{0 քարտ} =1{1 քարտ} other{{count} քարտ}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Կրկին խաղալ",
+  "drawCard": "Քարտ քաշել",
+  "raceAboutToStart": "Մրցավազքը շուտով սկսվում է",
+  "betOnWinningHorse": "Խաղադրույք արա այն ձիու վրա, որը կարծում ես՝ կհաղթի",
+  "startRace": "Սկսել մրցավազքը",
+  "back": "Հետ",
+  "suitOros": "Դրամներ",
+  "suitCopas": "Գավաթներ",
+  "suitEspadas": "Սրեր",
+  "suitBastos": "Փայտեր",
+  "turnOf": "Հերթը՝",
+  "drinkForEachMissing": "Ամեն չասածի համար խմիր",
+  "nextPlayer": "Հաջորդ խաղացող",
+  "thoseWhoDidDrink": "Ովքեր դա արել են կամ ում նկատմամբ դա արել են՝ խմում են! 🍻",
+  "yoNuncaUpper": "ԵՍ ԵՐԲԵՔ ՉԵՄ...",
+  "mostLikelyUpper": "Ո՞Վ Է ԱՄԵՆԱՀԱՎԱՆԱԿԱՆԸ",
+  "whatDoYouPreferUpper": "Ո՞ՐԸ ԿԸՆՏՐԵԻՐ",
+  "choose": "Ընտրիր՝",
+  "truthUpper": "ՃՇՄԱՐՏՈՒԹՅՈՒՆ",
+  "dareUpper": "ՀԱՄԱՐՁԱԿՈՒԹՅՈՒՆ",
+  "playersLabel": "Խաղացողներ՝",
+  "nextChallenge": "Հաջորդ փորձությունը",
+  "viewTeams": "Դիտել թիմերը",
+  "teams": "Թիմեր",
+  "blueTeam": "Կապույտ թիմ",
+  "redTeam": "Կարմիր թիմ",
+  "managePlayers": "Կառավարել խաղացողներին",
+  "managePlayersButton": "Կառավարել խաղացողներին",
+  "playerNameHint": "Խաղացողի անունը",
+  "currentPlayers": "Ընթացիկ խաղացողներ ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Փոփոխությունները պահվում են ավտոմատ",
+  "playersReady": "{count, plural, =1{1 խաղացող պատրաստ է} other{{count} խաղացող պատրաստ են}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Կանոն",
+  "cellChallengeTitle": "Փորձություն",
+  "cellGeekQuestionTitle": "Գիք հարց",
+  "everyoneAnswers": "Բոլորը պատասխանում են",
+  "selectedPlayerDrinks": "Ընտրված խաղացողը խմում է",
+  "truthTitle": "Ճշմարտություն",
+  "everyoneFinishesDrink": "Բոլորը վերջացնում են իրենց խմիչքը",
+  "drinkTitle": "Խմի՛ր",
+  "cheers": "Կենաց 🍻",
+  "drinkActionTitle": "Խմի՛ր",
+  "preferenceTitle": "Ո՞րը կընտրեիր",
+  "preferenceExplanation": "Բոլորը պատասխանում են, փոքրամասնությունը խմում է",
+  "communistRoundContent": "ԿՈՄՈՒՆԻՍՏԱԿԱՆ ՌԱՈՒՆԴ ☭․ եթե մեկ խաղացող պետք է խմի, բոլորը խմում են",
+  "communistRoundTitle": "ԿՈՄՈՒՆԻՍՏԱԿԱՆ ՌԱՈՒՆԴ",
+  "everyoneDrinks": "Բոլորը խմում են",
+  "cellLabel": "Վանդակ՝",
+  "wait": "Սպասիր...",
+  "tapDiceToRoll": "Հպիր զառին\nգցելու համար",
+  "tapAnywhereToContinue": "Հպիր ցանկացած տեղ՝ շարունակելու համար",
+  "cellNumber": "Վանդակ {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Սկսել ժամանակաչափը",
+  "secondsRemaining": "վայրկյան մնաց",
+  "skipTimer": "Բաց թողնել ժամանակաչափը",
+  "timeUp": "Ժամանակը վերջացավ",
+  "continueButton": "Շարունակել",
+  "congratulations": "Շնորհավոր",
+  "playerWon": "{player}-ը հաղթել է խաղը",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Շնորհակալություն Wombo Combo խաղալու համար",
+  "noBetsYet": "Դեռ խաղադրույքներ չկան",
+  "myBets": "Իմ խաղադրույքները՝",
+  "rouletteRed": "Կարմիր",
+  "rouletteBlack": "Սև",
+  "rouletteGreen": "Կանաչ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Զույգ",
+  "rouletteOdd": "Կենտ",
+  "rouletteFirstDozen": "1-ին տասներկյակ",
+  "rouletteSecondDozen": "2-րդ տասներկյակ",
+  "rouletteThirdDozen": "3-րդ տասներկյակ",
+  "rouletteColumnOne": "Սյունակ 1",
+  "rouletteColumnTwo": "Սյունակ 2",
+  "rouletteColumnThree": "Սյունակ 3",
+  "roulettePayoutTwoToOne": "2-ը 1-ի",
+  "rouletteRedUpper": "ԿԱՐՄԻՐ",
+  "rouletteBlackUpper": "ՍԵՎ",
+  "rouletteEvenUpper": "ԶՈՒՅԳ",
+  "rouletteOddUpper": "ԿԵՆՏ",
+  "sipCount": "{count, plural, =1{1 կում} other{{count} կում}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 բաժակ} other{{count} բաժակ}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ՇԱՀՈՒՄ ԵՍ 1 ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ} other{ՇԱՀՈՒՄ ԵՍ {count} ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ԽՄԻՐ 1 ԿՈՒՄ} other{ԽՄԻՐ {count} ԿՈՒՄ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{ՇԱՀՈՒՄ ԵՍ 1 ԲԱԺԱԿ՝ ՏԱԼՈՒ ՀԱՄԱՐ} other{ՇԱՀՈՒՄ ԵՍ {count} ԲԱԺԱԿ՝ ՏԱԼՈՒ ՀԱՄԱՐ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{ԽՄԻՐ 1 ԲԱԺԱԿ} other{ԽՄԻՐ {count} ԲԱԺԱԿ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ՓՈՓՈԽՈՒԹՅՈՒՆ ՉԿԱ",
+  "betCount": "{count, plural, =1{1 խաղադրույք} other{{count} խաղադրույք}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Առաջին խաղացող",
+  "previous": "Նախորդ",
+  "lastPlayer": "Վերջին խաղացող",
+  "next": "Հաջորդ",
+  "spinRoulette": "Պտտել ռուլետկան",
+  "rouletteResult": "Ռուլետկայի արդյունքը",
+  "rouletteColorResult": "Գույն՝ {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Հպիր՝ բաց թողնելու համար",
+  "homeWidgetFirstLaunch": "Բացիր հավելվածը մեկ անգամ՝ վիջեթը ակտիվացնելու համար",
+  "bugReportTitle": "Սխալի հաղորդում",
+  "bugReportTypeLabel": "Սխալի տեսակ",
+  "bugReportCategoryTranslation": "Թարգմանություն",
+  "bugReportCategoryFunctionality": "Գործառույթ",
+  "bugReportCategoryOther": "Այլ",
+  "bugReportAdditionalInfoLabel": "Լրացուցիչ տեղեկություն",
+  "bugReportAdditionalInfoHint": "Ի՞նչ տեղի ունեցավ։ Ի՞նչ էիք սպասում, որ տեղի ունենա։",
+  "bugReportDiagnosticsNote": "Ընթացիկ էկրանի տեխնիկական տվյալները ավտոմատ ներառվում են։ Խաղացողների անունները չեն ներառվում։",
+  "bugReportSend": "Ուղարկել հաղորդումը",
+  "bugReportSending": "Ուղարկվում է…",
+  "bugReportSent": "Հաղորդումը հաջողությամբ ուղարկվեց",
+  "bugReportSendFailedCopied": "Չհաջողվեց ուղարկել։ Հաղորդումը պատճենվեց սեղմատախտակին։",
+  "bugReportSendFailed": "Չհաջողվեց ուղարկել հաղորդումը",
+  "supportOnlineProjects": "Դուք կարող եք օգնել ինձ պահպանել իմ նախագծերը առցանց։",
+  "supportOtherProjects": "Այլ նախագծեր",
+  "enableDarkMode": "Միացնել մութ ռեժիմը",
+  "disableDarkMode": "Անջատել մութ ռեժիմը",
+  "fortuneWheel": "Բախտի անիվ",
+  "achievementsTitle": "Ձեռքբերումներ",
+  "achievementsRefreshProgress": "Թարմացրեք առաջընթացը",
+  "achievementsLoadError": "Չհաջողվեց բեռնել առաջընթացը:",
+  "achievementsCount": "{completed}-ը {total}-ից ապակողպված է",
+  "achievementsUnlocked": "Ապակողպված է",
+  "achievementsLocked": "Կողպված է",
+  "achievementsPlayUnavailable": "Google Play Games անհասանելի է: Ձեր ձեռքբերումները կարող եք դիտել այստեղ:",
+  "supportOpenLinkFailed": "Չհաջողվեց բացել հղումը:",
+  "supportProjectTooltip": "Աջակցեք նախագծին",
+  "privacyOptionsTooltip": "Գաղտնիության ընտրանքներ",
+  "volumeTooltip": "Ծավալը",
+  "gameBoardNotConfigured": "Սխալ. տախտակը կազմաձևված չէ",
+  "webLoadGamesFailed": "Չհաջողվեց բեռնել խաղերը: Ստուգեք ձեր կապը:",
+  "appStartupFailed": "Չհաջողվեց սկսել Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Կանոնագիրք",
+  "achievementDescription_wombo_combo_rulebook": "Բացահայտեք յուրաքանչյուր կանոն:",
+  "achievementTitle_team_challenge_champion": "Թիմային մարտահրավերների չեմպիոն",
+  "achievementDescription_team_challenge_champion": "Բացահայտեք յուրաքանչյուր թիմային մարտահրավեր:",
+  "achievementTitle_terrible_decisions_expert": "Սարսափելի որոշումների փորձագետ",
+  "achievementDescription_terrible_decisions_expert": "Բացահայտեք յուրաքանչյուր սարսափելի որոշումը:",
+  "achievementTitle_truth_seeker": "Ճշմարտություն կամ համարձակություն: Ճշմարտության որոնող",
+  "achievementDescription_truth_seeker": "Բացահայտեք յուրաքանչյուր ճշմարտություն:",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementDescription_wombo_combo_geek": "Բացահայտեք գեյքի յուրաքանչյուր հարց:",
+  "achievementTitle_most_likely_legend": "Ամենահավանական Լեգենդ",
+  "achievementDescription_most_likely_legend": "Բացահայտեք ամեն ամենայն հավանականությամբ հուշում:",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo. Ներքևից վեր",
+  "achievementDescription_wombo_combo_bottoms_up": "Բացահայտեք խմելու յուրաքանչյուր հուշում:",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Չեմպիոն",
+  "achievementDescription_wombo_combo_champion": "Ավարտեք Wombo Combo խաղը:",
+  "achievementTitle_roulette_place_your_bets": "Ռուլետկա. Տեղադրեք ձեր խաղադրույքները",
+  "achievementDescription_roulette_place_your_bets": "Խաղացեք ռուլետկա մեկ անգամ:",
+  "achievementTitle_roulette_master_of_gambling": "Ռուլետկա՝ մոլախաղերի վարպետ",
+  "achievementDescription_roulette_master_of_gambling": "Հաղթեք ռուլետկա խաղադրույքը զրոյի վրա:",
+  "achievementTitle_daredevil_100": "Ճշմարտություն կամ համարձակություն: Կտրիճ",
+  "achievementDescription_daredevil_100": "Բացահայտեք 100 համարձակություն:",
+  "achievementTitle_daredevil_all": "Ճշմարտություն կամ համարձակություն. Կտրիճ II",
+  "achievementDescription_daredevil_all": "Բացահայտեք յուրաքանչյուր համարձակություն:",
+  "achievementTitle_countdown_100": "3 2 1 Խմիչք՝ նորեկ",
+  "achievementDescription_countdown_100": "Բացահայտեք 100 հետհաշվարկի հուշումներ:",
+  "achievementTitle_countdown_300": "3 2 1 Խմիչք՝ փորձագետ",
+  "achievementDescription_countdown_300": "Բացահայտեք 300 հետհաշվարկի հուշումներ:",
+  "achievementTitle_countdown_all": "3 2 1 Խմիչք. Լեգենդ",
+  "achievementDescription_countdown_all": "Բացահայտեք հետհաշվարկի յուրաքանչյուր հուշում:",
+  "achievementTitle_never_100": "Երբեք չեմ ունեցել: Նորեկ",
+  "achievementDescription_never_100": "Բացահայտեք 100 Never Have I Ever հուշումները:",
+  "achievementTitle_never_300": "Never Have I Ever: Սովորական",
+  "achievementDescription_never_300": "Բացահայտեք 300 Never Have I Ever հուշումները:",
+  "achievementTitle_never_500": "Երբեք չեմ ունեցել: Փորձագետ",
+  "achievementDescription_never_500": "Բացահայտեք 500 Never Have I Ever հուշումները:",
+  "achievementTitle_never_all": "Never Have I Ever: Legend",
+  "achievementDescription_never_all": "Բացահայտեք «Never Have I Ever» ցանկացած հուշում:",
+  "achievementTitle_horse_race_played": "Ձիարշավ. մեկնարկային գիծ",
+  "achievementDescription_horse_race_played": "Սկսեք ձիարշավ:",
+  "achievementTitle_horse_race_four_suits": "Ձիարշավ. Չորս կոստյումներ",
+  "achievementDescription_horse_race_four_suits": "Հաղթեք չորս կոստյումներից յուրաքանչյուրով:",
+  "achievementTitle_generic_never_played": "Never Have I Ever. Առաջին փուլ",
+  "achievementDescription_generic_never_played": "Խաղալ Never Have I Ever:",
+  "achievementTitle_generic_most_likely_played": "Ամենայն հավանականությամբ. Առաջին ընտրություն",
+  "achievementDescription_generic_most_likely_played": "Ամենայն հավանականությամբ խաղալ:",
+  "achievementTitle_generic_terrible_played": "Սարսափելի որոշումներ. կոշտ ընտրություն",
+  "achievementDescription_generic_terrible_played": "Խաղացեք սարսափելի որոշումներ:",
+  "achievementTitle_generic_truth_dare_played": "Ճշմարտություն կամ համարձակություն. քո քայլը",
+  "achievementDescription_generic_truth_dare_played": "Խաղացեք «Ճշմարտություն կամ համարձակություն»:",
+  "achievementTitle_generic_321_played": "3 2 1 Խմիչք. Հետհաշվարկը սկսված է",
+  "achievementDescription_generic_321_played": "Խաղալ 3 2 1.",
+  "achievementTitle_generic_teams_played": "Թիմային մարտահրավերներ. Թիմային խաղացող",
+  "achievementDescription_generic_teams_played": "Խաղացեք թիմային մարտահրավերներ:",
+  "achievementTitle_generic_all_played": "Party Mode Explorer",
+  "achievementDescription_generic_all_played": "Խաղա երեկույթի բոլոր ութ խաղային ռեժիմներով։",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "ընդդեմ",
+  "versusTextStart": "Սկսել",
+  "versusTextBetPrompt": "Ձեր կարծիքով ո՞վ կհաղթի: Տեղադրեք ձեր խաղադրույքները:",
+  "versusTextTicTacToeInfo": "Հերթով վերցրեք: Հաղթելու համար երեք գիծ կազմեք:",
+  "versusTextCell": "Քառակուսի",
+  "versusTextEmptyCell": "դատարկ",
+  "versusTextCard": "Քարտ",
+  "versusTextFaceDown": "դեմքը ներքեւ",
+  "versusTextMatched": "համապատասխանեցված",
+  "versusTextHeart": "սիրտ",
+  "versusTextCoin": "մետաղադրամ",
+  "versusTextDiamond": "ադամանդ",
+  "versusTextClover": "երեքնուկ",
+  "versusTextCrown": "թագ",
+  "versusTextSpade": "բահը",
+  "versusTextUp": "Վերև",
+  "versusTextDown": "Ներքև",
+  "versusTextPongField": "Դիմանկար Պոնգ. Վերևի կամ ներքևի թիակը սահեցրեք հորիզոնական:",
+  "versusTextRockPaper": "Քար, թուղթ, մկրատ",
+  "versusTextOddsEvens": "Գործակիցներ կամ զույգեր",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "Ռետրո պոնգ",
+  "versusTextMemory": "Հիշողություն",
+  "versusTextThumbWar": "Բութ մատի պատերազմ",
+  "versusTextStaring": "Աչքերի մրցույթ",
+  "versusTextHighFive": "Ռեֆլեքսային մենամարտ",
+  "versusTextRockPaperInfo": "Երեքի վրա երկուսն էլ ցույց են տալիս քար, թուղթ կամ մկրատ: Երեք հաղթանակներից լավագույնը.",
+  "versusTextOddsEvensInfo": "Ընտրեք կենտ կամ զույգ, ապա յուրաքանչյուրը ցույց տվեք 0-ից 5 մատ միաժամանակ: Հաղթողին գտնելու համար գումարեք դրանք:",
+  "versusTextThumbWarInfo": "Կողպեք ձեռքերը և փորձեք ամրացնել մյուս խաղացողի բութ մատը երեք վայրկյան:",
+  "versusTextStaringInfo": "Նայեք միմյանց աչքերի մեջ. Առաջինը, ով թարթում է կամ ծիծաղում, պարտվում է:",
+  "versusTextHighFiveInfo": "Ձեռքերդ մեկնիր։ Փորձեք դիպչել մյուս խաղացողի ձեռքին, նախքան նրանք քաշեն այն: Փոխեք դերերը յուրաքանչյուր փորձից հետո:",
+  "versusTextTurn": "Շրջադարձ.",
+  "versusTextWins": "հաղթում է",
+  "versusTextDraw": "Ոչ ոքի",
+  "versusTextMemoryInfo": "Գտեք համապատասխան զույգեր: Լուցկին տալիս է մեկ այլ շրջադարձ:",
+  "versusTextPongInfo": "Յուրաքանչյուր խաղացող վերահսկում է թիակը հեռախոսի վերջում: Առաջինից մինչև 3 միավոր հաղթում է.",
+  "versusTextAgain": "Նորից խաղալ",
+  "versusTextAtLeastTwo": "Ավելացրեք առնվազն երկու խաղացող՝ Versus խաղալու համար:",
+  "versusTextClose": "Փակել",
+  "versusTextLeft": "Ձախ",
+  "versusTextRight": "Ճիշտ է",
+  "versusTextPoker": "5-Քարտի խաղարկություն պոկեր",
+  "versusTextPokerIntro": "Յուրաքանչյուր խաղացող ստանում է հինգ քարտ և կարող է փոխարինել մինչև երեքը: Լավագույն ձեռքը հաղթում է: Անցեք հեռախոսը շրջադարձերի միջև:",
+  "versusTextPokerPass": "Հեռախոսը փոխանցեք նշված նվագարկիչին: Միայն նրանք պետք է բացահայտեն իրենց ձեռքը։",
+  "versusTextPokerReveal": "Բացահայտեք իմ քարտերը",
+  "versusTextPokerSelection": "Փոխարինելու համար ընտրեք մինչև երեք քարտ կամ պահեք բոլոր հինգը:",
+  "versusTextPokerDraw": "Հաստատեք ձեռքը",
+  "versusTextCardRank": "կոչում",
+  "versusTextAssetError": "Չհաջողվեց բեռնել քարտի պատկերները:",
+  "versusTextWanted": "Հետախուզվող",
+  "versusTextWantedInfo": "Գտեք 3 համապատասխան պատկերակները ձեր սեփական դաշտում գտնվող 35 շարժվող պատկերների մեջ: Առաջինը գտնել բոլոր 3 հաղթանակները: 20 վայրկյանից հետո հաղթում է ավելի բարձր միավորը. հավասար միավորները ոչ-ոքի են:",
+  "versusTextWantedFind": "Գտեք",
+  "versusTextWantedItem": "Շարժվող պատկեր",
+  "versusTextArmWrestle": "Բազկամարտ",
+  "versusTextArmWrestleInfo": "Ձեր արմունկները դրեք կայուն սեղանի վրա, սեղմեք ձեռքերը և փորձեք իջեցնել մյուս խաղացողի ձեռքը: Անմիջապես դադարեցրեք, եթե դա ցավում է:",
+  "versusTextTapRace": "Հպեք սպրինտ",
+  "versusTextTapRaceInfo": "Երկու խաղացողներն էլ հնարավորինս արագ սեղմում են իրենց սեփական կոճակը 10 վայրկյան: Հաղթում է ամենաբարձր միավորը:",
+  "versusTextTap": "ԹԱՓ!",
+  "versusTextTrafficLight": "Լուսացույց",
+  "versusTextTrafficLightInfo": "Սպասեք կանաչի, ապա սեղմեք ձեր սեփական կոճակը: Կարմիրի ժամանակ թակելը կեղծ սկիզբ է և պարտվում է: Ամենաարագ արձագանքը հաղթում է:",
+  "versusTextLightWait": "ՍՊԱՍԵՔ",
+  "versusTextLightNow": "ԳՆԱՑԵՔ",
+  "versusTextLightPress": "ԹԱՓ!",
+  "versusTextLightFalseStart": "Կեղծ մեկնարկ",
+  "versusTextLightNoReaction": "Ոչ մի արձագանք",
+  "versusTextLightFinished": "Ավարտված",
+  "versusTextPerfectTimer": "Կատարյալ վայրկյանաչափ",
+  "versusTextPerfectTimerInfo": "Յուրաքանչյուր խաղացող գաղտնի փորձում է կանգնեցնել ժամանակաչափը ուղիղ 5000 վայրկյանում: Անցեք հեռախոսը շրջադարձերի միջև: Ամենամոտը հաղթում է.",
+  "versusTextClockPass": "Հեռախոսը փոխանցեք",
+  "versusTextClockStart": "Սկսել ժամանակաչափը",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Նպատակը՝ 5000 վ",
+  "versusTextClockRunning": "Ժամանակը թաքնված է. Կանգնեք հնարավորինս մոտ հինգ վայրկյան:",
+  "versusTextDanceDuel": "Պարային մարտ",
+  "versusTextDanceDuelInfo": "Երկուսն էլ 20 վայրկյան պարում են խմբի ընտրած երգի կամ ռիթմի ներքո: Մնացած բոլորն ընտրում են հաղթողին:",
+  "versusTextHigherLower": "Ավելի բարձր կամ ավելի ցածր",
+  "versusTextHigherLowerInfo": "Հեռախոսով հերթով վերցրեք։ Յուրաքանչյուր խաղացող կանխատեսում է, թե հաջորդ քարտը կլինի ավելի բարձր, թե ցածր, հինգ անգամ: Ace-ը ամենաբարձրն է; հաղթում է ամենաճիշտ կանխատեսումները:",
+  "versusTextHigher": "Ավելի բարձր",
+  "versusTextLower": "Ստորին",
+  "versusTextHigherPass": "Հեռախոսը փոխանցեք",
+  "versusTextHigherReady": "Ցույց տուր իմ քարտը",
+  "versusTextHigherProgress": "Կանխատեսում",
+  "versusTextHigherCorrect": "Ճիշտ!",
+  "versusTextHigherWrong": "Ոչ այնքան!",
+  "versusTextHigherContinue": "Հաջորդ քարտը",
+  "versusTextCardMatch": "Համապատասխան քարտեր",
+  "versusTextCardMatchInfo": "Դիտեք երկու քարտերը 20 վայրկյան: Երբ երկուսն էլ նույն արժեքն են ցույց տալիս, մյուս նվագարկիչից առաջ հպեք ձեր կոճակին: Ճիշտ առաջին հպումը վաստակում է 1 միավոր; կտկտոցը, երբ արժեքները տարբերվում են, արժե 1 միավոր: Հաղթում է ամենաբարձր միավորը:",
+  "versusTextCardMatchTap": "ՄԱՏՉ!",
+  "versusTextCardMatchRound": "Զույգ",
+  "versusTextCardMatchCorrect": "Ճիշտ! +1",
+  "versusTextCardMatchFalse": "Սխալ. -1",
+  "versusTextPrecision": "Ճշգրտություն",
+  "versusTextPrecisionInfo": "Երկու խաղացողներն էլ կենտրոնին հնարավորինս մոտ կանգնեցնում են իրենց շարժվող նշիչը: Դուք ունեք 3-ական փորձ և ընդհանուր առմամբ 15 վայրկյան: Յուրաքանչյուր փորձ վաստակում է մինչև 100 միավոր; ամենաբարձր ընդհանուր հաղթում է:",
+  "versusTextPrecisionPoints": "միավորներ",
+  "versusTextPrecisionTarget": "Դադարեցրեք շարժվող նշիչը կենտրոնում",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionLast": "Վերջին փորձը",
+  "versusTextPrecisionAttempt": "Փորձ",
+  "versusTextFashionShow": "Catwalk մենամարտ",
+  "versusTextFashionShowInfo": "Հերթով քայլեք ձեր ամենաօրիգինալ թռիչքուղով: Յուրաքանչյուրդ ունի մինչև 20 վայրկյան: Խումբը քվեարկում է լավագույն պոդիումի համար։",
+  "versusTextSquatDuel": "Squat մենամարտ",
+  "versusTextSquatDuelInfo": "Երկուսն էլ 20 վայրկյանում հնարավորինս շատ վերահսկվող squats են անում: Հաշվեք միայն պատշաճ կերպով ավարտված squats; այնքան մեծ թիվ է հաղթում: Դադարեցրեք, եթե ցավ եք զգում:",
+  "versusTextPushUpDuel": "Հրում մենամարտ",
+  "versusTextPushUpDuelInfo": "Երկուսն էլ հնարավորինս շատ կառավարվող հրումներ են անում 20 վայրկյանում: Հաշվեք միայն ճիշտ ավարտված կրկնությունները. այնքան բարձր թիվը հաղթում է: Դադարեցրեք, եթե ցավ եք զգում:",
+  "versusTextJokeDuel": "Վատ կատակի մենամարտ",
+  "versusTextJokeDuelInfo": "Հերթով պատմեք հիմար կատակներ՝ առանց ծիծաղելու: Առաջինը ծիծաղող խաղացողը պարտվում է: Եթե ​​ոչ մեկը չի ծիծաղում, ապա խումբն ընտրում է ամենազվարճալիին:",
+  "versusTextFlexibilityDuel": "Ճկունության մենամարտ",
+  "versusTextFlexibilityDuelInfo": "Կանգնեք ուղիղ ծնկներով և փորձեք դիպչել ձեր ոտքերի մատներին: Հաղթում է այն խաղացողը, ով ավելի հեռու է հասնում առանց ծնկները ծալելու: Մի ստիպեք ձգվել:",
+  "versusTextParanormalStoryDuel": "Պարանորմալ պատմություններ",
+  "versusTextParanormalStoryDuelInfo": "Յուրաքանչյուր խաղացող կիսվում է իր ամենատարօրինակ պարանորմալ կամ առեղծվածային պատմությունով: Խումբը քվեարկում է ամենատպավորիչ պատմության օգտին։",
+  "versusTextTwerkDuel": "Twerk մենամարտ",
+  "versusTextTwerkDuelInfo": "Երկու խաղացողներն էլ կատարում են կարճ twerk պար: Խումբը քվեարկում է ամենաօրիգինալ կատարման համար; միանալը պարտադիր չէ:",
+  "versusTextObjectFlirtDuel": "Օբյեկտի հմայքի մենամարտ",
+  "versusTextObjectFlirtDuelInfo": "Յուրաքանչյուր խաղացող զվարճալի, ստեղծագործական հաճոյախոսություն է անում անշունչ առարկային, օրինակ՝ լամպին կամ բարձին: Խումբը քվեարկում է ամենազվարճալի կատարման համար։",
+  "versusTextFloorRaceDuel": "Հատակի մրցավազք",
+  "versusTextFloorRaceDuelInfo": "Մաքուր, անվտանգ հատակի վրա երկուսն էլ պառկեք՝ ոտքերը միասին, իսկ ձեռքերը՝ մարմնի կողքին: Վազեք մոտակա համաձայնեցված ավարտի գիծ՝ առանց կանգնելու: Դադարեցրեք, եթե անհարմար է:",
+  "versusTextTeamsRepresentative": "Յուրաքանչյուր թիմ ընտրում է իր ներկայացուցչին ****-ում մրցելու համար",
+  "versusTextTeamsSelectRepresentative": "Յուրաքանչյուր թիմից ընտրեք ներկայացուցիչ",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Կանոնավոր",
+  "impostorTextUndercover": "Ծածկոց",
+  "impostorTextImpostor": "Խաբեբա",
+  "impostorTextSetUpGame": "Կարգավորել խաղը",
+  "impostorTextPlayerCount": "{count} խաղացողներ",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Խաբեբաներ. կեսից խիստ քիչ: Խաբեբաներն ու թաքնվածները միասին՝ խաղացողների առավելագույն կեսը:",
+  "impostorTextAtLeastThree": "Պահանջվում է առնվազն 3 խաղացող։",
+  "impostorTextImpostorCounter": "Խաբեբաներ (առանց խոսքի)",
+  "impostorTextUndercoverCounter": "Ծածկոց (նման բառ)",
+  "impostorTextUndercoverInfo": "Ծածկված խաղացողը այլ բառ է տեսնում և չգիտի նրանց դերը:",
+  "impostorTextKeyWords": "Բանալի բառեր",
+  "impostorTextKeyWordsInfo": "Առավելագույնը մեկ հիմնաբառ յուրաքանչյուր երկու սովորական քաղաքացիական անձի համար (մինչև երեք): Բառերը բաժանվում են. յուրաքանչյուր խաղացող ստանում է ընդամենը մեկ քարտ:",
+  "impostorTextSecretVoting": "Գաղտնի քվեարկություն",
+  "impostorTextSecretVotingInfo": "Յուրաքանչյուր խաղացող քվեարկում է առանձին:",
+  "impostorTextMultipleRounds": "Բազմաթիվ քվեարկության փուլեր",
+  "impostorTextMultipleRoundsInfo": "Կրկնեք մինչև բոլոր խաբեբաները գտնվեն կամ նրանք հավասարվեն մնացած խաղացողների թվին:",
+  "impostorTextStartGame": "Սկսել խաղը",
+  "impostorTextBeginDiscussion": "Սկսեք քննարկում",
+  "impostorTextNextPlayer": "Հաջորդ խաղացողը",
+  "impostorTextPassTo": "Անցնել դեպի",
+  "impostorTextSecretCard": "Ձեր գաղտնի քարտը",
+  "impostorTextHideCard": "Թաքցնել քարտը",
+  "impostorTextRevealCard": "Բացահայտեք քարտը",
+  "impostorTextImpostorCard": "Դու խաբեբան ես։ Մի բացահայտիր քեզ։",
+  "impostorTextRoundNumber": "Կլոր {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Ժամանակն է հուշումներ տալու:",
+  "impostorTextFirstToSpeak": "Առաջինը խոսել",
+  "impostorTextDescribeWords": "Նկարագրեք բառերը առանց ուղղակիորեն ասելու: Պարզեք, թե ով է ձևացնում.",
+  "impostorTextStartSecretVoting": "Սկսեք գաղտնի քվեարկությունը",
+  "impostorTextManualVotingInfo": "Ինքներդ որոշեք, թե ինչպես քվեարկեք: Հավելվածը չի հավաքի այդ ձայները։",
+  "impostorTextFinishRevealRoles": "Ավարտեք և բացահայտեք դերերը",
+  "impostorTextPassVoter": "Սարքը փոխանցեք ընտրողին. Ուրիշ ոչ ոք չպետք է տեսնի ընտրությունը։",
+  "impostorTextShowCandidates": "Ցույց տալ թեկնածուներին",
+  "impostorTextChooseElimination": "Ընտրեք, թե ում վերացնել: Դուք չեք կարող քվեարկել ինքներդ ձեզ համար.",
+  "impostorTextConfirmVote": "Հաստատեք քվեարկությունը",
+  "impostorTextVotingResults": "Քվեարկության արդյունքները",
+  "impostorTextVotesCount": "{count} ձայն",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Ոչ ոք չի վերացվում.",
+  "impostorTextEliminatedPlayer": "Հեռացված խաղացող",
+  "impostorTextRoleValue": "Դերը՝ {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Կրկին քվեարկեք",
+  "impostorTextNextRound": "Հաջորդ փուլ",
+  "impostorTextSeeFinalResult": "Տես վերջնական արդյունքը",
+  "impostorTextAllImpostorsFound": "Բոլոր խաբեբաները գտնվեցին.",
+  "impostorTextImpostorsWin": "Խաբեբաները հավասար են կամ գերազանցում են մնացած խաղացողներին:",
+  "impostorTextVotingComplete": "Քվեարկությունն ավարտված է։",
+  "impostorTextGameOver": "Խաղն ավարտվեց",
+  "impostorTextEveryonesRoles": "Բոլորի դերերը",
+  "impostorTextNewGame": "Նոր խաղ",
+  "impostorTextStartError": "Չհաջողվեց սկսել խաղը: Ստուգեք կարգավորումները:",
+  "gameImpostor": "Խաբեբա",
+  "versusTextBlackjack": "Բլեքջեք",
+  "versusTextBlackjackInfo": "Յուրաքանչյուր խաղացող ստանում է երկու խաղաթուղթ։ Կարելի է վերցնել ևս մեկը կամ կանգ առնել։ Հաղթում է 21-ը չգերազանցող ամենաբարձր միավորը։",
+  "versusTextBlackjackHit": "Վերցնել քարտ",
+  "versusTextBlackjackStand": "Կանգ առնել",
+  "versusTextDiceDuel": "Զառերի մենամարտ",
+  "versusTextDiceDuelInfo": "Յուրաքանչյուր խաղացող գցում է մեկ զառ։ Ավելի մեծ թիվը հաղթում է, հավասար թվերի դեպքում՝ ոչ-ոքի։",
+  "versusTextDiceRoll": "Գցել զառը",
+  "equiposMode": "Թիմեր",
+  "impostorTextHideBeforePass": "Սարքը փոխանցելուց առաջ թաքցրեք քարտը:",
+  "impostorTextTapCardPrivately": "Հպեք քարտին՝ այն մասնավոր կերպով բացահայտելու համար:",
+  "impostorTextTapToReveal": "Հպեք՝ բացահայտելու համար",
+  "achievementTitle_generic_impostor_played": "Խաբեբա. կասկածի տակ",
+  "achievementDescription_generic_impostor_played": "Մեկ անգամ խաղա «Խաբեբա»։",
+  "achievementTitle_generic_versus_played": "Մենամարտ. առաջին բախումը",
+  "achievementDescription_generic_versus_played": "Մեկ անգամ խաղա «Մենամարտ»։",
+  "achievementTitle_impostor_100": "Խաբեբա. խաբեության վարպետ",
+  "achievementDescription_impostor_100": "Բացահայտիր խաղաղ խաղացողների 100 տարբեր բառ «Խաբեբայում»։",
+  "achievementTitle_impostor_all": "Խաբեբա. լեգենդ",
+  "achievementDescription_impostor_all": "Բացահայտիր խաղաղ խաղացողների բոլոր բառերը «Խաբեբայում»։",
+  "achievementTitle_halloween_jokers": "Ապոկալիպսիսի չորս ջոկերները",
+  "achievementDescription_halloween_jokers": "Բացահայտիր Հելոուինի բոլոր չորս ջոկերները երկու կապուկներից։",
+  "achievementTitle_christmas_list_switch": "Սուրբ Ծնունդ. մի ցուցակից մյուսը",
+  "achievementDescription_christmas_list_switch": "Սուրբ Ծննդին տեղափոխիր խաղացողին Ձմեռ պապի լավ և չարաճճի երեխաների ցուցակների միջև։",
+  "achievementTitle_easter_eggs": "Զատիկ. ձվերի որսորդ",
+  "achievementDescription_easter_eggs": "Գտիր բոլոր յոթ թաքնված զատկական ձվերը։",
+  "achievementEasterEgg": "Թաքնված զատկական ձու"
+}

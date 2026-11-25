@@ -1,0 +1,569 @@
+{
+  "@@locale": "sd",
+  "enterName": "مهرباني ڪري نالو داخل ڪريو",
+  "duplicateName": "هي نالو اڳ ۾ موجود آهي",
+  "nameTooLong": "نالو 15 اکرن کان ڊگهو نٿو ٿي سگهي",
+  "gameYoNunca": "مون ڪڏهن به... ناهي ڪيو",
+  "gameMostLikely": "ڪنهن جي سڀ کان وڌيڪ امڪان آهي ته...?",
+  "gameTerribleDecisions": "خوفناڪ فيصلا",
+  "gameHorseRace": "گهوڙن جي ڊوڙ",
+  "gameTruthDare": "سچ يا همت",
+  "game321Drink": "3، 2، 1... پيئو!",
+  "gameDrinkRoulette": "پيئڻ واري روليٽ",
+  "adultWarning": "هن ايپ ۾ بالغن جا موضوع ۽ شراب جا حوالا آهن. هي صرف بالغن لاءِ آهي",
+  "addNamesHint": "نالا شامل ڪريو",
+  "add": "شامل ڪريو",
+  "addNamesUnlockModes": "وڌيڪ راند جا موڊ، چئلينج ۽ سوال کولڻ لاءِ رانديگر شامل ڪريو",
+  "discards": "اڇلايل ڪارڊ",
+  "empty": "خالي",
+  "placeYourBets": "پنهنجا شرط لڳايو!",
+  "deck": "ڪارڊن جو ڍير",
+  "deckCards": "{count, plural, =0{0 ڪارڊ} =1{1 ڪارڊ} other{{count} ڪارڊ}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "ٻيهر کيڏو",
+  "drawCard": "ڪارڊ ڪڍو",
+  "raceAboutToStart": "ڊوڙ شروع ٿيڻ واري آهي!",
+  "betOnWinningHorse": "جنهن گهوڙي کي توهان کٽڻ وارو سمجهو ان تي شرط لڳايو",
+  "startRace": "ڊوڙ شروع ڪريو",
+  "back": "واپس",
+  "suitOros": "سڪا",
+  "suitCopas": "پيالا",
+  "suitEspadas": "تلوارون",
+  "suitBastos": "لٺيون",
+  "turnOf": "واري:",
+  "drinkForEachMissing": "هر رهجي ويل شيءِ لاءِ پيئو",
+  "nextPlayer": "اڳيون رانديگر",
+  "thoseWhoDidDrink": "جن اهو ڪيو آهي يا جن سان اهو ڪيو ويو آهي، اهي پيئن! 🍻",
+  "yoNuncaUpper": "مون ڪڏهن به... ناهي ڪيو",
+  "mostLikelyUpper": "ڪنهن جي سڀ کان وڌيڪ امڪان آهي ته...?",
+  "whatDoYouPreferUpper": "توهان ڪهڙو چونڊيندا؟",
+  "choose": "چونڊيو:",
+  "truthUpper": "سچ",
+  "dareUpper": "همت",
+  "playersLabel": "رانديگر:",
+  "nextChallenge": "اڳيون چئلينج",
+  "viewTeams": "ٽيمون ڏسو",
+  "teams": "ٽيمون",
+  "blueTeam": "نيري ٽيم",
+  "redTeam": "ڳاڙهي ٽيم",
+  "managePlayers": "رانديگر سنڀاليو",
+  "managePlayersButton": "رانديگر سنڀاليو",
+  "playerNameHint": "رانديگر جو نالو",
+  "currentPlayers": "موجوده رانديگر ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "تبديليون پاڻمرادو محفوظ ٿين ٿيون",
+  "playersReady": "{count, plural, =1{1 رانديگر تيار} other{{count} رانديگر تيار}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "قاعدو",
+  "cellChallengeTitle": "چئلينج",
+  "cellGeekQuestionTitle": "گيڪ سوال",
+  "everyoneAnswers": "سڀ جواب ڏين",
+  "selectedPlayerDrinks": "چونڊيل رانديگر پيئي",
+  "truthTitle": "سچ",
+  "everyoneFinishesDrink": "سڀ پنهنجو مشروب ختم ڪن!",
+  "drinkTitle": "پيئو!",
+  "cheers": "چيئرز 🍻",
+  "drinkActionTitle": "سڄو پيئو!",
+  "preferenceTitle": "توهان ڪهڙو چونڊيندا؟",
+  "preferenceExplanation": "سڀ جواب ڏين؛ گهٽ تعداد وارا پيئن",
+  "communistRoundContent": "ڪميونسٽ رائونڊ ☭: جيڪڏهن هڪ رانديگر کي پيئڻو پوي ته سڀ پيئن",
+  "communistRoundTitle": "ڪميونسٽ رائونڊ!",
+  "everyoneDrinks": "سڀ پيئن!",
+  "cellLabel": "خانو:",
+  "wait": "انتظار ڪريو...",
+  "tapDiceToRoll": "ڊائس تي ٽيپ ڪريو\nاڇلائڻ لاءِ",
+  "tapAnywhereToContinue": "جاري رکڻ لاءِ ڪٿي به ٽيپ ڪريو",
+  "cellNumber": "خانو {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "ٽائمر شروع ڪريو",
+  "secondsRemaining": "سيڪنڊ باقي",
+  "skipTimer": "ٽائمر ڇڏايو",
+  "timeUp": "وقت ختم!",
+  "continueButton": "جاري رکو",
+  "congratulations": "مبارڪون!",
+  "playerWon": "{player} راند کٽي ورتي",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Combo کيڏڻ لاءِ مهرباني!",
+  "noBetsYet": "اڃا ڪو شرط ناهي",
+  "myBets": "منهنجا شرط:",
+  "rouletteRed": "ڳاڙهو",
+  "rouletteBlack": "ڪارو",
+  "rouletteGreen": "سائو",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "ٻٽو",
+  "rouletteOdd": "اکرو",
+  "rouletteFirstDozen": "پهريون درجن",
+  "rouletteSecondDozen": "ٻيو درجن",
+  "rouletteThirdDozen": "ٽيون درجن",
+  "rouletteColumnOne": "ڪالم 1",
+  "rouletteColumnTwo": "ڪالم 2",
+  "rouletteColumnThree": "ڪالم 3",
+  "roulettePayoutTwoToOne": "2 جي مقابلي 1",
+  "rouletteRedUpper": "ڳاڙهو",
+  "rouletteBlackUpper": "ڪارو",
+  "rouletteEvenUpper": "ٻٽو",
+  "rouletteOddUpper": "اکرو",
+  "sipCount": "{count, plural, =1{1 ڍڪ} other{{count} ڍڪ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 گلاس} other{{count} گلاس}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ورهاڻ لاءِ 1 ڍڪ کٽو} other{ورهاڻ لاءِ {count} ڍڪ کٽو}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ڍڪ پيئو} other{{count} ڍڪ پيئو}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{ورهاڻ لاءِ 1 گلاس کٽو} other{ورهاڻ لاءِ {count} گلاس کٽو}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{1 گلاس پيئو} other{{count} گلاس پيئو}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ڪابه تبديلي ناهي",
+  "betCount": "{count, plural, =1{1 شرط} other{{count} شرط}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "پهريون رانديگر",
+  "previous": "اڳيون",
+  "lastPlayer": "آخري رانديگر",
+  "next": "اڳيون",
+  "spinRoulette": "روليٽ ڦيرايو",
+  "rouletteResult": "روليٽ نتيجو",
+  "rouletteColorResult": "رنگ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "ڇڏڻ لاءِ ٽيپ ڪريو",
+  "homeWidgetFirstLaunch": "وِجيٽ چالو ڪرڻ لاءِ ايپ هڪ ڀيرو کوليو",
+  "bugReportTitle": "غلطي جي رپورٽ ڪريو",
+  "bugReportTypeLabel": "غلطي جو قسم",
+  "bugReportCategoryTranslation": "ترجمو",
+  "bugReportCategoryFunctionality": "ڪارڪردگي",
+  "bugReportCategoryOther": "ٻيو",
+  "bugReportAdditionalInfoLabel": "وڌيڪ ڄاڻ",
+  "bugReportAdditionalInfoHint": "ڇا ٿيو؟ توهان ڇا ٿيڻ جي اميد ڪئي هئي؟",
+  "bugReportDiagnosticsNote": "موجوده اسڪرين جي ٽيڪنيڪل ڄاڻ پاڻمرادو شامل ڪئي ويندي. رانديگرن جا نالا شامل نه ڪيا ويندا.",
+  "bugReportSend": "رپورٽ موڪليو",
+  "bugReportSending": "موڪلي پئي وڃي…",
+  "bugReportSent": "رپورٽ ڪاميابي سان موڪلي وئي",
+  "bugReportSendFailedCopied": "موڪلي نه سگهيو. رپورٽ ڪلپ بورڊ تي ڪاپي ڪئي وئي.",
+  "bugReportSendFailed": "رپورٽ موڪلي نه سگهيو",
+  "supportOnlineProjects": "توهان منهنجي منصوبن کي آن لائن رکڻ ۾ مدد ڪري سگهو ٿا!",
+  "supportOtherProjects": "ٻيا منصوبا",
+  "enableDarkMode": "ڊارڪ موڊ چالو ڪريو",
+  "disableDarkMode": "ڊارڪ موڊ بند ڪريو",
+  "fortuneWheel": "قسمت جو ڦيٿو",
+  "achievementsTitle": "حاصلات",
+  "achievementsRefreshProgress": "ترقي کي تازو ڪريو",
+  "achievementsLoadError": "پيش رفت لوڊ نه ٿي سگھي.",
+  "achievementsCount": "{total} مان {completed} ان لاڪ ڪيو ويو",
+  "achievementsUnlocked": "لاڪ ٿيل",
+  "achievementsLocked": "بند ٿيل",
+  "achievementsPlayUnavailable": "Google Play Games دستياب ناهي. توهان پنهنجي ڪاميابين کي هتي ڏسي سگهو ٿا.",
+  "supportOpenLinkFailed": "لنڪ کولي نه سگهيو.",
+  "supportProjectTooltip": "پروجيڪٽ جي حمايت ڪريو",
+  "privacyOptionsTooltip": "رازداري جا اختيار",
+  "volumeTooltip": "حجم",
+  "gameBoardNotConfigured": "غلطي: بورڊ ترتيب نه ڏنو ويو",
+  "webLoadGamesFailed": "رانديون لوڊ نه ٿي سگھيون. پنھنجي ڪنيڪشن چيڪ ڪريو.",
+  "appStartupFailed": "شروع نه ٿي سگهيو Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ضابطو ڪتاب",
+  "achievementDescription_wombo_combo_rulebook": "هر قاعدي کي دريافت ڪريو.",
+  "achievementTitle_team_challenge_champion": "ٽيم چيلنج چيمپيئن",
+  "achievementDescription_team_challenge_champion": "دريافت ڪريو هر ٽيم چئلينج.",
+  "achievementTitle_terrible_decisions_expert": "خوفناڪ فيصلا ماهر",
+  "achievementDescription_terrible_decisions_expert": "هر خوفناڪ فيصلي کي دريافت ڪريو.",
+  "achievementTitle_truth_seeker": "سچائي يا جرئت: سچائي ڳوليندڙ",
+  "achievementDescription_truth_seeker": "هر حقيقت کي دريافت ڪريو.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo جيڪ",
+  "achievementDescription_wombo_combo_geek": "دريافت ڪريو هر geek سوال.",
+  "achievementTitle_most_likely_legend": "سڀ کان وڌيڪ امڪاني ڏند ڪٿا",
+  "achievementDescription_most_likely_legend": "دريافت ڪريو هر ممڪن طور تي تڪڙو.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: هيٺيون مٿي",
+  "achievementDescription_wombo_combo_bottoms_up": "هر پيئڻ جي تڪليف کي دريافت ڪريو.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo چيمپيئن",
+  "achievementDescription_wombo_combo_champion": "هڪ Wombo Combo راند ختم ڪريو.",
+  "achievementTitle_roulette_place_your_bets": "روليٽي: پنهنجو شرط رکو",
+  "achievementDescription_roulette_place_your_bets": "هڪ ڀيرو رولي راند ڪريو.",
+  "achievementTitle_roulette_master_of_gambling": "روليٽي: جوا جو ماسٽر",
+  "achievementDescription_roulette_master_of_gambling": "صفر تي رولي شرط کٽيو.",
+  "achievementTitle_daredevil_100": "سچ يا همت: دلير",
+  "achievementDescription_daredevil_100": "دريافت ڪريو 100 ڊارز.",
+  "achievementTitle_daredevil_all": "سچ يا ڊئر: ڊيئر ڊيول II",
+  "achievementDescription_daredevil_all": "هر جرئت کي دريافت ڪريو.",
+  "achievementTitle_countdown_100": "3 2 1 پيئڻ: روڪي",
+  "achievementDescription_countdown_100": "ڳولھيو 100 ڳڻپيوڪر اشارو.",
+  "achievementTitle_countdown_300": "3 2 1 پيئڻ: ماهر",
+  "achievementDescription_countdown_300": "دريافت ڪريو 300 ڳڻپيوڪر اشارا.",
+  "achievementTitle_countdown_all": "3 2 1 پيئڻ: ڏند ڪٿا",
+  "achievementDescription_countdown_all": "ڳولھيو هر ڳڻپ جي تڪڙي.",
+  "achievementTitle_never_100": "مون ڪڏهن به نه ڪيو آهي: روڪي",
+  "achievementDescription_never_100": "دريافت ڪريو 100 ڪڏهن به مون کي ڪڏهن به اشارو نه ڪيو.",
+  "achievementTitle_never_300": "مون ڪڏهن به نه ڪيو آهي: باقاعده",
+  "achievementDescription_never_300": "دريافت ڪريو 300 ڪڏهن به مون کي ڪڏهن به اشارو نه ڪيو.",
+  "achievementTitle_never_500": "مون ڪڏهن به نه ڪيو آهي: ماهر",
+  "achievementDescription_never_500": "دريافت ڪريو 500 ڪڏهن به مون کي ڪڏهن به اشارو نه ڪيو.",
+  "achievementTitle_never_all": "مون ڪڏهن به نه ڪيو آهي: ڏند ڪٿا",
+  "achievementDescription_never_all": "Discover Every Never Have Iever Prompt.",
+  "achievementTitle_horse_race_played": "گهوڙي ريس: شروعاتي لائين",
+  "achievementDescription_horse_race_played": "گھوڙي جي ڊوڙ شروع ڪريو.",
+  "achievementTitle_horse_race_four_suits": "گهوڙي ريس: چار سوٽ",
+  "achievementDescription_horse_race_four_suits": "هر هڪ چار سوٽ سان کٽيو.",
+  "achievementTitle_generic_never_played": "مون ڪڏهن به نه ڪيو آهي: پهريون دور",
+  "achievementDescription_generic_never_played": "ادا مون ڪڏهن به نه ڪيو.",
+  "achievementTitle_generic_most_likely_played": "گهڻو ڪري: پهريون چونڊيو",
+  "achievementDescription_generic_most_likely_played": "گهڻو ڪري راند ڪريو.",
+  "achievementTitle_generic_terrible_played": "خوفناڪ فيصلا: سخت چونڊ",
+  "achievementDescription_generic_terrible_played": "ادا خوفناڪ فيصلا.",
+  "achievementTitle_generic_truth_dare_played": "سچ يا جرئت: توهان جي حرڪت",
+  "achievementDescription_generic_truth_dare_played": "سچ يا جرئت کيڏيو.",
+  "achievementTitle_generic_321_played": "3 2 1 پيئڻ: ڳڻپ شروع ٿي وئي",
+  "achievementDescription_generic_321_played": "راند 3 2 1.",
+  "achievementTitle_generic_teams_played": "ٽيم چيلنجز: ٽيم پليئر",
+  "achievementDescription_generic_teams_played": "ٽيم چئلينج کيڏيو.",
+  "achievementTitle_generic_all_played": "پارٽي موڊ ايڪسپلورر",
+  "achievementDescription_generic_all_played": "محفل جون اٺ ئي راند جون صورتون کيڏو.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "بمقابله",
+  "versusTextStart": "شروع",
+  "versusTextBetPrompt": "توهان سوچيو ڪير کٽندو؟ پنهنجو شرط رکو!",
+  "versusTextTicTacToeInfo": "وڪڙ ڪر. کٽڻ لاءِ ٽن جو هڪ قطار ٺاهيو.",
+  "versusTextCell": "چورس",
+  "versusTextEmptyCell": "خالي",
+  "versusTextCard": "ڪارڊ",
+  "versusTextFaceDown": "منهن هيٺ ڪرڻ",
+  "versusTextMatched": "ملندڙ",
+  "versusTextHeart": "دل",
+  "versusTextCoin": "سڪو",
+  "versusTextDiamond": "هيرو",
+  "versusTextClover": "ڪلور",
+  "versusTextCrown": "تاج",
+  "versusTextSpade": "اسپيڊ",
+  "versusTextUp": "مٿي",
+  "versusTextDown": "هيٺ",
+  "versusTextPongField": "پورٽريٽ پونگ. مٿئين يا هيٺان پيڊل کي افقي طور تي سلائيڊ ڪريو.",
+  "versusTextRockPaper": "پٿر ، ڪاغذ ، قينچي",
+  "versusTextOddsEvens": "اتفاق يا اتفاق",
+  "versusTextTicTacToe": "ٽڪ ٽڪ ٽو",
+  "versusTextPong": "ريٽرو پونگ",
+  "versusTextMemory": "ياداشت",
+  "versusTextThumbWar": "انگن اکرن جي جنگ",
+  "versusTextStaring": "ڏسندڙ مقابلو",
+  "versusTextHighFive": "Reflex duel",
+  "versusTextRockPaperInfo": "ٽن تي، ٻئي ڏيکاريو پٿر، ڪاغذ يا اسڪيسر. بهترين ٽي فتحون.",
+  "versusTextOddsEvensInfo": "بي جوڙ يا ايوان چونڊيو، پوءِ هر هڪ ڏيکاريو 0 کان 5 آڱريون ساڳئي وقت. انھن کي شامل ڪريو فاتح ڳولڻ لاء.",
+  "versusTextThumbWarInfo": "هٿن کي بند ڪريو ۽ ٻئي رانديگر جي آڱر کي ٽن سيڪنڊن لاء پن ڪرڻ جي ڪوشش ڪريو.",
+  "versusTextStaringInfo": "هڪ ٻئي جي اکين ۾ ڏسو. سڀ کان پهريان ٽهڪ ڏيڻ يا کلڻ وارو وڃائي ٿو.",
+  "versusTextHighFiveInfo": "پنهنجا هٿ ٻاهر ڪڍو. ڪوشش ڪريو ٻئي پليئر جي ھٿ کي ٽيپ ڪرڻ کان اڳ اھي ان کي ڇڪيندا آھن. هر ڪوشش کان پوء ڪردار تبديل ڪريو.",
+  "versusTextTurn": "موڙ:",
+  "versusTextWins": "کٽي!",
+  "versusTextDraw": "ٺاھيو!",
+  "versusTextMemoryInfo": "ملندڙ جوڙو ڳولھيو. هڪ ميچ توهان کي ٻيو موڙ ڏئي ٿو.",
+  "versusTextPongInfo": "هر پليئر فون جي آخر ۾ پيڊل کي سنڀاليندو آهي. پهرين کان 3 پوائنٽون کٽي.",
+  "versusTextAgain": "ٻيهر راند ڪريو",
+  "versusTextAtLeastTwo": "Versus کيڏڻ لاءِ گهٽ ۾ گهٽ ٻه رانديگر شامل ڪريو.",
+  "versusTextClose": "بند",
+  "versusTextLeft": "کاٻي",
+  "versusTextRight": "ساڄي",
+  "versusTextPoker": "5-ڪارڊ ڊرا پوکر",
+  "versusTextPokerIntro": "هر پليئر کي پنج ڪارڊ ملندا آهن ۽ ٽي کي تبديل ڪري سگهن ٿا. بهترين هٿ کٽي ٿو. موڙ جي وچ ۾ فون پاس ڪريو.",
+  "versusTextPokerPass": "نالي پليئر ڏانهن فون پاس ڪريو. صرف انهن کي پنهنجو هٿ ظاهر ڪرڻ گهرجي.",
+  "versusTextPokerReveal": "منهنجا ڪارڊ ظاهر ڪريو",
+  "versusTextPokerSelection": "تبديل ڪرڻ لاءِ ٽي ڪارڊ تائين چونڊيو، يا سڀ پنج رکو.",
+  "versusTextPokerDraw": "هٿ جي تصديق ڪريو",
+  "versusTextCardRank": "درجو",
+  "versusTextAssetError": "ڪارڊ تصويرون لوڊ ڪرڻ جي قابل نه.",
+  "versusTextWanted": "گھري",
+  "versusTextWantedInfo": "پنھنجي فيلڊ ۾ 35 ھلندڙ تصويرن مان 3 ملندڙ آئڪن کي ڳولھيو. سڀ کان پهريان سڀ 3 فتحون ڳولڻ لاء. 20 سيڪنڊن کان پوء، اعلي سکور جيت؛ برابر اسڪور ڊرا آهن.",
+  "versusTextWantedFind": "ڳولهيو",
+  "versusTextWantedItem": "حرڪت واري تصوير",
+  "versusTextArmWrestle": "بازو ڪشتي",
+  "versusTextArmWrestleInfo": "پنهنجي ڪلهن کي هڪ مستحڪم ميز تي رکو، هٿن کي پڪڙيو ۽ ٻئي رانديگر جي هٿ کي هيٺ ڪرڻ جي ڪوشش ڪريو. فوري طور تي روڪيو جيڪڏهن اهو درد ٿئي ٿو.",
+  "versusTextTapRace": "ٽيپ اسپرنٽ",
+  "versusTextTapRaceInfo": "ٻئي رانديگر 10 سيڪنڊن لاءِ جيترو جلدي ٿي سگهي پنهنجو ئي بٽڻ ٽيپ ڪن. سڀ کان وڌيڪ سکور کٽي ٿو.",
+  "versusTextTap": "ٽيپ!",
+  "versusTextTrafficLight": "ٽرئفڪ جي روشني",
+  "versusTextTrafficLightInfo": "سائي جو انتظار ڪريو، پوءِ ٽيپ ڪريو پنھنجو بٽڻ. هڪ ٽيپ جڏهن لال هڪ غلط شروعات آهي ۽ وڃائي ٿو. تيز ترين ردعمل کٽي ٿو.",
+  "versusTextLightWait": "انتظار ڪريو",
+  "versusTextLightNow": "وڃ!",
+  "versusTextLightPress": "ٽيپ ڪريو!",
+  "versusTextLightFalseStart": "غلط شروعات",
+  "versusTextLightNoReaction": "ڪوبه ردعمل",
+  "versusTextLightFinished": "ختم",
+  "versusTextPerfectTimer": "ڀرپور اسٽاپ واچ",
+  "versusTextPerfectTimerInfo": "هر پليئر ڳجهي طور تي 5.000 سيڪنڊن تي ٽائمر کي روڪڻ جي ڪوشش ڪندو آهي. موڙ جي وچ ۾ فون پاس ڪريو. ويجھو فتح.",
+  "versusTextClockPass": "فون کي پاس ڪريو",
+  "versusTextClockStart": "ٽائمر شروع ڪريو",
+  "versusTextClockStop": "روڪيو!",
+  "versusTextClockTarget": "ھدف: 5.000 ايس",
+  "versusTextClockRunning": "وقت لڪيل آهي. جيترو ٿي سگهي بند ڪريو پنجن سيڪنڊن تائين.",
+  "versusTextDanceDuel": "ناچ جنگ",
+  "versusTextDanceDuelInfo": "ٻئي 20 سيڪنڊن لاءِ ناچ ڪن ٿا هڪ گيت يا تال تي جيڪو گروپ طرفان چونڊيو ويو آهي. باقي هرڪو فاتح چونڊيندو آهي.",
+  "versusTextHigherLower": "مٿاهون يا هيٺيون",
+  "versusTextHigherLowerInfo": "فون سان موڙ وٺو. هر پليئر اڳڪٿي ڪري ٿو ته ڇا ايندڙ ڪارڊ وڌيڪ يا گهٽ ٿيندو، پنج ڀيرا. Ace اعلي آهي؛ سڀ کان وڌيڪ صحيح اڳڪٿيون جيت.",
+  "versusTextHigher": "مٿاهون",
+  "versusTextLower": "هيٺيون",
+  "versusTextHigherPass": "فون کي پاس ڪريو",
+  "versusTextHigherReady": "منهنجو ڪارڊ ڏيکاريو",
+  "versusTextHigherProgress": "اڳڪٿي",
+  "versusTextHigherCorrect": "صحيح!",
+  "versusTextHigherWrong": "بلڪل نه!",
+  "versusTextHigherContinue": "ايندڙ ڪارڊ",
+  "versusTextCardMatch": "ملندڙ ڪارڊ",
+  "versusTextCardMatchInfo": "20 سيڪنڊن لاءِ ٻه ڪارڊ ڏسو. جڏهن ٻئي هڪجهڙي قيمت ڏيکاري، ٻئي پليئر کان اڳ پنهنجي بٽڻ تي ٽيپ ڪريو. هڪ صحيح پهريون ٽيپ حاصل ڪري ٿو 1 پوائنٽ؛ ٽيپ ڪرڻ جڏهن قيمتون مختلف هونديون قيمتون 1 پوائنٽ. سڀ کان وڌيڪ سکور کٽي.",
+  "versusTextCardMatchTap": "ميچ!",
+  "versusTextCardMatchRound": "جوڙو",
+  "versusTextCardMatchCorrect": "صحيح! +1",
+  "versusTextCardMatchFalse": "غلط! -1",
+  "versusTextPrecision": "سڌائي",
+  "versusTextPrecisionInfo": "ٻنهي رانديگرن کي ممڪن حد تائين مرڪز جي ويجهو پنهنجي پنهنجي حرڪت واري مارڪر کي روڪيو. توھان وٽ آھي 3 ڪوششون ھر ھڪ ۽ ڪل 15 سيڪنڊ. هر ڪوشش 100 پوائنٽس تائين ڪمائي ٿي؛ سڀ کان وڌيڪ مجموعي فتح.",
+  "versusTextPrecisionPoints": "پوائنٽون",
+  "versusTextPrecisionTarget": "مرڪز تي هلندڙ مارڪر کي روڪيو",
+  "versusTextPrecisionStop": "روڪيو!",
+  "versusTextPrecisionLast": "آخري ڪوشش",
+  "versusTextPrecisionAttempt": "ڪوشش",
+  "versusTextFashionShow": "ڪَٽَ وَڪ ڊِل",
+  "versusTextFashionShowInfo": "موڙ وٺو پنھنجي اصلي رن وي تي ھلڻ. توهان وٽ هر هڪ 20 سيڪنڊن تائين آهي. گروپ بهترين ڪيٽ واڪ لاءِ ووٽ ڏئي ٿو.",
+  "versusTextSquatDuel": "اسڪواٽ ڊول",
+  "versusTextSquatDuelInfo": "ٻئي 20 سيڪنڊن ۾ ممڪن طور تي ڪيترائي ڪنٽرول اسڪواٽس ڪندا آهن. ڳڻپ ڪريو صرف صحيح طور تي مڪمل ٿيل اسڪواٽس؛ وڌيڪ نمبر کٽي ٿو. بند ڪريو جيڪڏهن توهان درد محسوس ڪيو.",
+  "versusTextPushUpDuel": "پش اپ ڊيول",
+  "versusTextPushUpDuelInfo": "ٻئي 20 سيڪنڊن ۾ ممڪن طور تي ڪيترائي ڪنٽرول پش اپ ڪندا آهن. ڳڻپ ڪريو صرف صحيح طور تي مڪمل ٿيل ورجائي؛ وڌيڪ نمبر کٽي ٿو. بند ڪريو جيڪڏهن توهان درد محسوس ڪيو.",
+  "versusTextJokeDuel": "خراب مذاق جو مقابلو",
+  "versusTextJokeDuelInfo": "کلڻ کان سواءِ بيوقوف مذاق ٻڌائيندي موڙ وٺو. ھلڻ لاءِ پھريون رانديگر گم ٿي ويو. جيڪڏهن نه کلندي، گروپ سڀ کان وڌيڪ مذاق چونڊيندو آهي.",
+  "versusTextFlexibilityDuel": "لچڪدار تڪرار",
+  "versusTextFlexibilityDuelInfo": "سڌو گوڏن ڀر اٿو ۽ پنهنجي آڱرين کي ڇڪڻ جي ڪوشش ڪريو. پليئر جيڪو پنهنجي گوڏن کي موڙڻ کان سواء پري تائين پهچي ٿو کٽي ٿو. زور زبردستي نه ڪريو.",
+  "versusTextParanormalStoryDuel": "غير معمولي ڪهاڻيون",
+  "versusTextParanormalStoryDuelInfo": "هر رانديگر پنهنجي عجيب غير معمولي يا پراسرار ڪهاڻي شيئر ڪري ٿو. گروپ سڀ کان وڌيڪ متاثر ڪندڙ ڪهاڻي لاء ووٽ ڏئي ٿو.",
+  "versusTextTwerkDuel": "ٽوڪ ڊول",
+  "versusTextTwerkDuelInfo": "ٻئي رانديگر مختصر ٽورڪ ڊانس ڪندا آهن. گروپ سڀ کان وڌيڪ اصل ڪارڪردگي لاء ووٽ ڏئي ٿو؛ شامل ٿيڻ اختياري آهي.",
+  "versusTextObjectFlirtDuel": "اعتراض چارم ڊيول",
+  "versusTextObjectFlirtDuelInfo": "هر رانديگر هڪ چنچل، تخليقي تعريف ڪري ٿو هڪ غيرجانبدار شئي، جهڙوڪ چراغ يا کشن. گروپ مزيدار ڪارڪردگي لاء ووٽ ڏئي ٿو.",
+  "versusTextFloorRaceDuel": "فرش جي ڊوڙ",
+  "versusTextFloorRaceDuelInfo": "هڪ صاف، محفوظ فرش تي، ٻئي پيرن سان گڏ ۽ هٿن سان گڏ جسم سان گڏ. بيهڻ کان سواءِ ويجھي اتفاق ٿيل ختم لائن ڏانهن ڊوڙ. روڪيو جيڪڏھن بي آرامي آھي.",
+  "versusTextTeamsRepresentative": "هر ٽيم هڪ نمائندو چونڊيندو آهي مقابلي لاءِ ****",
+  "versusTextTeamsSelectRepresentative": "هر ٽيم مان هڪ نمائندو چونڊيو",
+  "versusTextVs": "وي ايس",
+  "impostorTextRegular": "باقاعدي",
+  "impostorTextUndercover": "اوندهه",
+  "impostorTextImpostor": "ٺڳي ڪندڙ",
+  "impostorTextSetUpGame": "راند کي ترتيب ڏيو",
+  "impostorTextPlayerCount": "{count} رانديگر",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "ٺڳي ڪندڙ: سختي سان اڌ کان گهٽ. جعلساز ۽ ڳجهو گڏيل: وڌ ۾ وڌ اڌ رانديگر.",
+  "impostorTextAtLeastThree": "گهٽ ۾ گهٽ 3 رانديگرن جي ضرورت آهي.",
+  "impostorTextImpostorCounter": "ٺڳي ڪندڙ (ڪو لفظ نه)",
+  "impostorTextUndercoverCounter": "ڳجهو (ساڳئي لفظ)",
+  "impostorTextUndercoverInfo": "انڊرڪور پليئر هڪ مختلف لفظ ڏسي ٿو ۽ انهن جي ڪردار کي خبر ناهي.",
+  "impostorTextKeyWords": "اهم لفظ",
+  "impostorTextKeyWordsInfo": "وڌ ۾ وڌ هڪ لفظ هر ٻن عام شهرين لاءِ (ٽي تائين). لفظ ورهايل آهن: هر رانديگر صرف هڪ ڪارڊ وصول ڪري ٿو.",
+  "impostorTextSecretVoting": "ڳجهي ووٽنگ",
+  "impostorTextSecretVotingInfo": "هر رانديگر ذاتي طور تي ووٽ ڏئي ٿو.",
+  "impostorTextMultipleRounds": "ووٽنگ جا ڪيترائي راؤنڊ",
+  "impostorTextMultipleRoundsInfo": "ورجائي ورجايو جيستائين سڀئي ٺڳيون نه مليون يا اهي باقي ٻين رانديگرن جو تعداد برابر ڪن.",
+  "impostorTextStartGame": "راند شروع ڪريو",
+  "impostorTextBeginDiscussion": "بحث شروع ڪريو",
+  "impostorTextNextPlayer": "ايندڙ رانديگر",
+  "impostorTextPassTo": "ڏانهن وڃڻ",
+  "impostorTextSecretCard": "توهان جو ڳجهو ڪارڊ",
+  "impostorTextHideCard": "ڪارڊ لڪايو",
+  "impostorTextRevealCard": "ڪارڊ ظاهر ڪريو",
+  "impostorTextImpostorCard": "تون ٺڳ آهين. پنهنجي سڃاڻپ ظاهر نه ڪر!",
+  "impostorTextRoundNumber": "گول {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "اشارو ڏيڻ جو وقت!",
+  "impostorTextFirstToSpeak": "پهرين ڳالهائڻ",
+  "impostorTextDescribeWords": "لفظن کي سڌو سنئون بيان ڪرڻ کان سواءِ بيان ڪريو. معلوم ڪريو ته ڪير ڪري رهيو آهي.",
+  "impostorTextStartSecretVoting": "ڳجهي ووٽنگ شروع ڪريو",
+  "impostorTextManualVotingInfo": "پاڻ فيصلو ڪريو ته ووٽ ڪيئن ڏيو. ايپ انهن ووٽن کي گڏ نه ڪندي.",
+  "impostorTextFinishRevealRoles": "ختم ڪريو ۽ ڪردار ظاهر ڪريو",
+  "impostorTextPassVoter": "ڊوائيس کي ووٽر تائين پهچايو. ٻيو ڪو به اختيار نه ڏسڻ گهرجي.",
+  "impostorTextShowCandidates": "اميدوار ڏيکاريو",
+  "impostorTextChooseElimination": "چونڊيو جنهن کي ختم ڪرڻ لاء. توهان پنهنجي لاء ووٽ نه ٿا ڪري سگهو.",
+  "impostorTextConfirmVote": "ووٽ جي تصديق ڪريو",
+  "impostorTextVotingResults": "ووٽنگ جا نتيجا",
+  "impostorTextVotesCount": "{count} ووٽ",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "ٽائي: ڪو به ختم نه ڪيو ويو آهي.",
+  "impostorTextEliminatedPlayer": "ختم ٿيل رانديگر",
+  "impostorTextRoleValue": "ڪردار: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "ٻيهر ووٽ ڏيو",
+  "impostorTextNextRound": "ايندڙ دور",
+  "impostorTextSeeFinalResult": "حتمي نتيجو ڏسو",
+  "impostorTextAllImpostorsFound": "سڀ ڪوڙا مليا!",
+  "impostorTextImpostorsWin": "Impostor باقي رانديگرن جي برابر يا ان کان وڌيڪ.",
+  "impostorTextVotingComplete": "ووٽنگ مڪمل ٿي چڪي آهي.",
+  "impostorTextGameOver": "راند ختم",
+  "impostorTextEveryonesRoles": "هر ڪنهن جا ڪردار",
+  "impostorTextNewGame": "نئين راند",
+  "impostorTextStartError": "راند شروع نه ٿي سگهيو. سيٽنگون چيڪ ڪريو.",
+  "gameImpostor": "ٺڳي ڪندڙ",
+  "versusTextBlackjack": "بليڪ جيڪ",
+  "versusTextBlackjackInfo": "هر رانديگر کي ٻه تاش جا پتا ملن ٿا. وڌيڪ پتا وٺو يا بيهو. 21 کان وڌيڪ نه ٿيندڙ سڀ کان وڏو مجموعو کٽي ٿو.",
+  "versusTextBlackjackHit": "پتو وٺو",
+  "versusTextBlackjackStand": "بيهو",
+  "versusTextDiceDuel": "پاسي جي مقابلي",
+  "versusTextDiceDuelInfo": "هر رانديگر هڪ پاسو اڇلائي ٿو. وڏو انگ کٽي ٿو؛ برابر هجن ته ميچ ڊرا آهي.",
+  "versusTextDiceRoll": "پاسو اڇلايو",
+  "equiposMode": "ٽيمون",
+  "impostorTextHideBeforePass": "ڊوائيس کي پاس ڪرڻ کان اڳ ڪارڊ لڪايو.",
+  "impostorTextTapCardPrivately": "ان کي ذاتي طور تي ظاهر ڪرڻ لاءِ ڪارڊ تي ٽيپ ڪريو.",
+  "impostorTextTapToReveal": "ظاهر ڪرڻ لاءِ ٽيپ ڪريو",
+  "achievementTitle_generic_impostor_played": "ويس بدلائيندڙ: شڪ هيٺ",
+  "achievementDescription_generic_impostor_played": "ويس بدلائيندڙ هڪ ڀيرو کيڏو.",
+  "achievementTitle_generic_versus_played": "مقابلو: پهرين ٽڪر",
+  "achievementDescription_generic_versus_played": "مقابلو هڪ ڀيرو کيڏو.",
+  "achievementTitle_impostor_100": "ويس بدلائيندڙ: دوکي جو ماهر",
+  "achievementDescription_impostor_100": "ويس بدلائيندڙ ۾ عام رانديگرن جا 100 مختلف لفظ ڳوليو.",
+  "achievementTitle_impostor_all": "ويس بدلائيندڙ: ڏند ڪٿا",
+  "achievementDescription_impostor_all": "ويس بدلائيندڙ ۾ عام رانديگرن جا سڀ لفظ ڳوليو.",
+  "achievementTitle_halloween_jokers": "قيامت جا چار جوڪر",
+  "achievementDescription_halloween_jokers": "تاش جي ٻنهي دستن مان هالووين جا چارئي جوڪر ڳوليو.",
+  "achievementTitle_christmas_list_switch": "ڪرسمس: هڪ فهرست مان ٻي ۾",
+  "achievementDescription_christmas_list_switch": "ڪرسمس دوران هڪ رانديگر کي سانتا جي سٺن ۽ شرارتي ٻارن جي فهرستن وچ ۾ بدلايو.",
+  "achievementTitle_easter_eggs": "ايسٽر: آنن جو شڪاري",
+  "achievementDescription_easter_eggs": "ايسٽر جا لڪايل ستئي آنا ڳوليو.",
+  "achievementEasterEgg": "لڪايل ايسٽر جو آنو"
+}

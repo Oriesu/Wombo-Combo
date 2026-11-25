@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="6dp"
+    android:background="@drawable/widget_outer_background">
+
+
+    <TextView
+        android:id="@+id/widget_action_button"
+            android:soundEffectsEnabled="false"
+            android:hapticFeedbackEnabled="false"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:gravity="center"
+        android:text="🤔"
+        android:textSize="25sp"
+        android:textColor="#FFFFFFFF"
+        android:includeFontPadding="false"
+        android:background="@drawable/widget_button_quien_mas_probable" />
+
+
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginStart="6dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:background="@drawable/widget_content_background">
+
+
+
+
+
+
+        <ListView
+            android:id="@+id/widget_text_stack"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@null"
+            android:dividerHeight="0dp"
+            android:scrollbars="vertical"
+            android:fadeScrollbars="true"
+            android:clipToPadding="false" />
+    </FrameLayout>
+</LinearLayout>
