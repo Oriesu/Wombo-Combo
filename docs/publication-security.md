@@ -1,0 +1,18 @@
+# Public repository readiness
+
+## Checks on 2026-11-25
+
+The seven commits through c3cf08d were inspected using complete Git tree listings. No filenames matching common private-key, credential, environment, signing, database or distribution archive patterns were found. The repository had one branch, main, no recorded Actions runs, and one draft release with five binaries. These checks are not a full content-based secret scan and do not inspect release binaries or unreachable objects.
+
+Supabase: the public bug_reports table has RLS enabled and an explicit policy denying anon and authenticated access. Security Advisor returned no warnings. The report function uses a server-side service-role environment variable. Its public submission route requires abuse protection independently of RLS.
+
+## Required before changing visibility
+
+- Run a local full-history secret scan (e.g. Gitleaks, with redacted output) on a fresh mirror including all advertised refs. Investigate every finding; never publish scanner output containing credentials.
+- Verify release artifacts contain no private credentials or non-redistributable resources. Review issues, discussions, releases and any remaining private metadata. Enable secret scanning and push protection where available.
+- Treat any previously committed signing key as potentially exposed. Establish whether it is a Play upload key, an app-signing key or a direct-distribution signing key before rotation; preserve update compatibility. Rotate other exposed credentials, if any. Deleting an old repository is not credential revocation.
+- Verify the origin and redistribution permission of each media group: base and seasonal card artwork, icons, achievements, backgrounds, audio (card flip, dice roll, tick), fonts if any, and localized game data. Record creator/source, license, attribution and proof of permission. Do not assume a file's presence or prior distribution proves the right to publish its source. Exclude or replace any asset that cannot be cleared.
+- Review LICENSE and CONTRIBUTING.md with the rights holder. Public visibility is not an open-source license.
+- Verify the deployed bug-report abuse controls and normal submissions before publication.
+
+Do not switch repository visibility until the outstanding checks are complete.

@@ -71,3 +71,21 @@ play_listing_review*.json
 /releases/
 .vercel
 .env*
+
+# Private signing material and local credentials
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+*.kdbx
+credentials.json
+client_secret*.json
+*service_account*.json
+secrets.json
+secrets.yaml
+secrets.yml
+.netlify/
+**/supabase/.temp/
