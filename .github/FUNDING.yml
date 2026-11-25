@@ -12,4 +12,4 @@ lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cl
 polar: # Replace with a single Polar username
 buy_me_a_coffee: Oriesu
 thanks_dev: # Replace with a single thanks.dev username
-custom: ['https://www.paypal.com/qrcodes/p2pqrc/KLRAD9FJ2Y5YY', 'https://buymeacoffee.com/oriesu']
+custom: ['https://www.paypal.com/qrcodes/p2pqrc/KLRAD9FJ2Y5YY']
