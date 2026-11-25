@@ -95,3 +95,7 @@ python3 -m scripts.achievements.verify_achievement_registry
 The verifier checks that the four local catalogs match the Android registry and that the shared top-bar overlay is wired consistently. It does not validate external Play Console IDs or XP.
 
 Run Flutter analysis and tests on every application. Test unique and repeated discoveries, threshold boundaries, previously earned Explorer progress, local persistence, seasonal dates, revealed jokers, team transfers, Easter egg collection, language changes, accessibility and progress after reopening. Test remote sign-in and synchronization on a configured Android build before claiming Google Play Games compatibility.
+
+## Release verification
+
+Seven distinct Easter collectible targets already exist; the selected replacement images have not been imported. Test final placement and accessibility. Test the direct minigames gallery separately from random Versus, including its progress behavior. Local registry parity does not establish published Play Console IDs, XP, icon configuration or remote synchronization. See [Release readiness](release-readiness.md).

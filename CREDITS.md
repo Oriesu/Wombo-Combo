@@ -30,7 +30,7 @@ The author's mandatory standardized attribution (version 3.2), supplied by the m
 
 The 52 standard card faces were converted to 330 × 462 WebP files and renamed. The card artwork is excluded from the Wombo Combo Attribution and No-Sale License and remains subject to LGPL 3.0. This acknowledgement does not cover seasonal decks.
 
-The GNU LGPL and GPL license texts are included in the four applications' `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files; the accompanying `NOTICE.txt` files contain the attribution. The About dialog in all four apps includes the standardized attribution. The original version 3.2 SVG archive and exact card variant remain to be retrieved and independently compared, then retained with the corresponding source and conversion details before public distribution. Existing release binaries predate this change.
+The GNU LGPL and GPL license texts are included in the four applications' `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files; the accompanying `NOTICE.txt` files contain the attribution. The About dialog in all four apps includes the standardized attribution. The maintainer selected the original download link above as the corresponding SVG source-access route instead of bundling four copies of the archive. Verify that the exact 3.2 variant is available free of charge, record the conversion details and maintain equivalent access if the link changes. The link alone does not establish license compliance. Existing release binaries predate this change.
 
 ## Spanish deck
 
@@ -51,3 +51,7 @@ These are the ten source authors identified by the maintainer. The seven remaini
 Original artwork and AI-assisted artwork are described in the [media provenance review](docs/asset-licenses.md). Third-party artwork and dependencies remain subject to their respective terms. Additional credits will be added as original sources are verified.
 
 The credits in this file do not imply endorsement by the named authors or providers.
+
+## Selected Easter artwork
+
+Six images are reported to originate from [Openclipart](https://openclipart.org/share), and one is AI-generated. The specific source URLs and mapping of the AI-generated file remain unverified; the selected images are not yet included in the reviewed tree. See [the media register](docs/asset-licenses.md). The maintainer elected to retain only the known avatar author credits; removed listings and attribution alone do not establish redistribution rights.

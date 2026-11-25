@@ -45,3 +45,13 @@ Git tree inventory of images, audio and fonts across platforms (identical Git bl
 | Root assets | 4 | 1 | Pending |
 
 For each distinct asset or documented collection, record its origin, rights holder, source link or private proof of permission, applicable license, and required attribution. A project license cannot grant rights in third-party content.
+
+## Subsequent inspection (2026-11-26)
+
+Private main was reviewed at c36a1742c1e524863fc27a63e5dfa65bbded90d8. The rolling current release remains a draft with five mobile binaries; its Android build codes and source commits differ from current source metadata. The inventory above is historical. Previous clean source scan, Android signature and integrity checks were reported, not rerun.
+
+The modern Android APK had two generic-api-key matches in classes.dex for one 44-character value (redacted fingerprint ce46793b870da020). It is not a confirmed credential. Use the exact audited APK, original redacted Gitleaks report and JADX to identify the owning class and dependency. Classify as internal constant (document evidence), public identifier (verify restrictions), or private credential (revoke/rotate). Do not publish the raw value. Verify final iOS signature and scan final binaries/history.
+
+The checked-in bug-report function validates POST, maximum body 20,000 bytes, JSON objects, category, UTC timestamp and text length up to 1,000 characters; quota errors map to HTTP 429. Test normal submissions, invalid/oversized bodies, auth, CORS, direct client table access denial and quota responses in a controlled authorized environment. Do not exhaust the production shared quota.
+
+The maintainer prefers migrating to a clean replacement repository, preserving release/About and deployment bindings, then deleting the original. Migration has not occurred in this review. Deletion does not revoke credentials or undo earlier valid license grants. See [Release readiness](release-readiness.md).

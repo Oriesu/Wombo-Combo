@@ -145,3 +145,7 @@ Include small and large displays, long names, a right-to-left locale, a locale w
 ## Reporting accessibility barriers
 
 Use the in-app bug-report form when accessible, or another available support channel. Include the application version, platform, screen or game, assistive technology, reproduction steps, expected behavior and observed result. Attach evidence only when it does not expose personal information or secret game content.
+
+## Direct minigames gallery
+
+The minigames gallery opens the interactive Versus games without drawing from its random challenge pool and uses localized generic player labels. Verify both entry paths, return navigation, focus, text scaling, timing, secret information and reduced motion on each platform. Shared screens do not establish independent gallery accessibility. See [Game modes](game-modes.md).

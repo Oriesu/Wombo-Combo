@@ -23,3 +23,7 @@ These rules apply to all code created or modified in this repository, including 
 - Prioritize correctness and existing behavior: do not change logic, translations, public names, data structures or accessibility solely to adjust formatting.
 - Avoid indiscriminate use of formatters that introduce trailing commas, unnecessary line breaks or large changes inconsistent with this style.
 - Review the diff, syntax and relevant checks after modifying code. For formatting-only changes, also verify that significant lexical tokens remain identical, excluding comments and optional trailing commas.
+
+## Documentation maintenance
+
+Update the relevant guide when changing gameplay, progress, native integration, localization, assets, builds or backend behavior. Maintain platform parity and document intentional differences. Distinguish source implementation, external configuration, historical verification and current executed tests. Keep release status in docs/release-readiness.md and provenance in docs/asset-licenses.md; never publish private evidence or credentials.

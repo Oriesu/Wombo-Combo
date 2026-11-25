@@ -192,3 +192,11 @@ for script in scripts/run/*.sh scripts/release/*.sh; do
   bash -n "$script" || exit 1
 done
 ```
+
+## Native bootstrap and Web deployment
+
+On macOS, from wombo_combo_ios, run `bash tool/bootstrap_ios.sh` before building a fresh native project. It prepares shortcuts/widgets and the locale hook. Its deployment target is iOS 15.0, distinct from the installed Xcode SDK and store submission requirements. Verify the archive's orientation settings, supported locales and signing.
+
+The checked-in netlify.toml defines base wombo_combo_web, Flutter 3.47.7, command `bash tool/netlify_build.sh`, publish directory build/web, SPA redirects and cache revalidation. The helper generates Web icons and builds using `flutter build web --release --no-wasm-dry-run`. This is repository configuration, not confirmation of the live hosting provider. For other providers, verify equivalent settings and deployment bindings.
+
+See [Release readiness](release-readiness.md) for source/release versions and unused build-code requirements. Store upload, GitHub Release upload and a successful local build are distinct.

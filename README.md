@@ -13,10 +13,19 @@ Wombo Combo is a multiplatform party-game application built with Flutter. The re
 
 The current Android, iOS and Web projects use the modern Flutter toolchain; the Legacy project uses its own pinned Flutter SDK. Native iOS builds require macOS and Xcode. Release builds require the appropriate signing configuration.
 
+## Game modes
+
+Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3 2 1, Team Challenges, Horse Race, Roulette, Impostor and Versus. A separate gallery opens interactive Versus minigames directly. See [Game modes and rules](docs/game-modes.md).
+
 ## Documentation
 
 | Topic | Reference |
 | --- | --- |
+| Architecture and platform integration | [Architecture](docs/architecture.md) |
+| Mode catalog and game rules | [Game modes](docs/game-modes.md) |
+| Source versions, release artifacts and pending work | [Release readiness](docs/release-readiness.md) |
+| Backend and repository security | [Publication security](docs/publication-security.md) |
+| Media provenance and redistribution | [Asset licenses](docs/asset-licenses.md) |
 | Accessibility and assistive technology | [Accessibility](docs/accessibility.md) |
 | Appearance, calendar events, seasonal resources and rules | [Appearance and event themes](docs/event-themes.md) |
 | Achievement catalog, progress and Google Play Games | [Achievements](docs/achievements.md) |

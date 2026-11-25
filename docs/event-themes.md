@@ -73,7 +73,7 @@ at paths such as:
 - `assets/eventos/halloween/poker/spade-1.webp`
 
 The legacy `assets/eventos/easter_egg.webp` artwork has been removed pending
-replacement with seven documented public-domain egg images. The existing
+replacement with seven selected images (six reported Openclipart CC0 and one AI-generated). Individual origin verification and import remain pending. The existing
 collectible logic continues to use the Material `Icons.egg` fallback.
 
 `EventAssetBundle` resolves image lookups against the selected event folder
@@ -102,3 +102,7 @@ subject to Android scheduling.
 4. Check reduced motion, enlarged text, contrast, screen readers and keyboard navigation using the [accessibility test matrix](accessibility.md).
 5. On Android, verify all five home-screen widgets after confirmed appearance changes and calendar changes.
 6. Verify jokers, simultaneous race results, poker evaluation, Higher or Lower, Card Match timing and localized Christmas teams.
+
+## Asset maintenance
+
+The four seasonal decks and Christmas garland still require provenance or replacement review. Seasonal mechanics can be implemented while their artwork is not cleared for redistribution. Keep the base fallbacks intact and verify asset paths on each platform after import. See [Media provenance](asset-licenses.md) and [Release readiness](release-readiness.md).

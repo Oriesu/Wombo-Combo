@@ -1,0 +1,55 @@
+# Release readiness
+
+Snapshot 2026-11-26; reviewed private main commit c36a1742c1e524863fc27a63e5dfa65bbded90d8. This is a source and release-metadata inspection, not a new build, executed tests, security scan or store verification.
+
+## Source versus rolling draft release
+
+| Platform | Source pubspec | Draft current release |
+| --- | --- | --- |
+| Android | 3.0.1+86 | 3.0.0+85 |
+| Android Legacy | 3.0.2+87 | 3.0.1+86 |
+| iOS | 3.0.0+85 | 3.0.0+85 |
+| Web | 2.5.2+68 | Not included in mobile release |
+
+Five binaries: android.aab, android.apk, android_legacy.aab, android_legacy.apk, ios.ipa. Release description records Android/Legacy source 778ec5447dfc2bb36342444e52cb2a7c81c74474 and iOS source a5774c38afc2ec3d8f6733ea9225531c0a43e8a8. Version equality does not establish source equality. The fixed current tag is not the build source for every binary.
+
+## Product and localization
+
+| Work | Status |
+| --- | --- |
+| Four applications, Impostor, Versus and gallery | Source present; verify runtime |
+| Expanded achievement catalog and Explorer | Local source present; run registry and progress checks |
+| Google Play achievements | Verify remote IDs, XP allocation, 512 × 512 icons and synchronization |
+| Easter collection | Seven existing fallback targets; selected art not imported; verify final placement |
+| Translation quality | Structural and linguistic reviews separate; continue locale review |
+| Play automatic translations | Reported rejection for bn, cs, da, fi, hu, ja, lt, ml, fa, pt, sv and tr |
+| Android build codes | Reported code 85 already used; choose unused codes |
+| iOS | Bootstrap/locale hook exists; verify actual IPA plist, orientation, SDK, signatures and submission |
+
+## Media and publication
+
+See [Media provenance](asset-licenses.md) and [Credits](../CREDITS.md). Standard Spanish and poker deck notices are documented. Poker SVG external access selected; exact variant and continued availability require verification. Dice hashes unchanged despite reported replacement; garland remains present; selected Easter images absent; four seasonal decks unresolved. Known avatar authors credited; residual risk accepted for unknown sources, not clearance. Check dependency/font notices and runtime credits.
+
+## Security and migration
+
+| Work | Status |
+| --- | --- |
+| Source secret scan, Android signatures and integrity | Previously reported passed; repeat for final source/artifacts |
+| Supabase RLS and storage quota | Previously verified; HTTP end-to-end tests pending |
+| Android generic-api-key finding | Unclassified; identify owning code in exact audited APK |
+| iOS signature | Verify final IPA independently |
+| Keystore | Establish purpose/exposure and rotation need; preserve update compatibility |
+| Repository migration | Clean replacement preferred, not performed |
+| Web deployment | Netlify configuration exists; verify live provider and bindings |
+
+## Final release sequence
+
+1. Resolve asset rights/replacements and verify notices and platform parity.
+2. Resolve store translations, remote achievements and build-code conflicts.
+3. Run local audits, analysis, Flutter tests, platform runtime/accessibility checks and authorized backend HTTP tests.
+4. Prepare clean repository replacement if migrating, preserving About, release assets/metadata, integration and permissions. Verify before deleting the original.
+5. Rebuild Android and Legacy AAB/APK pairs, iOS IPA and Web separately. Verify signatures, integrity and final artifact secret scans.
+6. Update rolling release with actual versions/source commits; verify uploaded binaries and store acceptance separately.
+7. Change visibility only after the outstanding rights and security decisions are addressed.
+
+See [Development tools](scripts.md) and [Publication security](publication-security.md). Update this snapshot after new evidence; do not mark work done solely because it is documented.

@@ -20,7 +20,7 @@ Preserve JSON keys, section lengths, semantic indices, ordering, placeholder tok
 6. Recheck syntax, section counts, indices, placeholders, duplicate counts and the applicable structural validators.
 7. Track outstanding issues per locale. Do not mark a locale complete without linguistic review of its contents. Reopen review when its catalog changes. Reconcile concurrent edits before writing a review register.
 
-The machine-readable review register in [linguistic-review-status.json](../auditorias/linguistic-review-status.json) retains locale coverage and review states. These are review records, not fresh verification of the current catalogs. Detailed findings should be maintained as data, not chronological Markdown updates.
+The previously referenced machine-readable review register (auditorias/linguistic-review-status.json) is absent from the reviewed tree. Restore or regenerate a review register before relying on historical locale approval states. These are review records, not fresh verification of the current catalogs. Detailed findings should be maintained as data, not chronological Markdown updates.
 
 ## Anglicisms and code-switching
 
@@ -78,3 +78,7 @@ Use primary or native-authored evidence where available, and treat secondary wor
 - Zarma: [Bisharat language resources](https://www.bisharat.net/).
 
 Source attestations of individual words do not automatically establish grammatical constructions, idiomatic usage or the suitability of a pair.
+
+## Store and contextual review
+
+Google Play automatic translations are separate from in-app JSON and ARB catalogs. Resolve console errors without deleting game prompts. Review Never Have I Ever in its full Spanish reference context, not isolated machine-translated fragments. Impostor review requires existing natural regional terms, meaningful association and zero normalized collisions; passing structural checks alone is insufficient. Record uncertain languages as pending.

@@ -63,3 +63,7 @@ git diff --check
 ```
 
 Run relevant Flutter tests in all four applications. Check locale selection, fallback behavior, missing keys, plurals, placeholders, localized achievement and game labels, long strings, right-to-left layouts and assistive-technology announcements.
+
+## Native locale metadata
+
+Preserve native language and regional names in the selector. Native route generation uses each application's tool/generate_native_locale_routes.dart. On iOS, tool/bootstrap_ios.sh installs the Xcode scheme localization hook. From wombo_combo_ios, run `python3 tool/sync_ios_localizations.py --list-locales` to list computed locales without Info.plist; after bootstrap use `python3 tool/sync_ios_localizations.py --check`. The sync derives declarations from JSON catalogs and locale_routes.dart, preserves valid existing locales and adds missing ones. Verify the final IPA's plist on macOS. Store translations and native locale advertising are separate from Flutter's effective translations.
