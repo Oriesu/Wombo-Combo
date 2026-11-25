@@ -16,3 +16,9 @@ Supabase: the public bug_reports table has RLS enabled and an explicit policy de
 - Verify the deployed bug-report abuse controls and normal submissions before publication.
 
 Do not switch repository visibility until the outstanding checks are complete.
+
+## Bug report abuse controls
+
+On 2026-11-25 the storage quota migration was applied to the existing Supabase project and submit-bug-report v4 was deployed, preserving JWT verification. A single private counter enforces 60 accepted inserts per minute and 1,000 per UTC day; the update is atomic and in the same transaction as the report. The Edge Function maps PT429 to HTTP 429 and rejects non-object JSON. The counter does not store client IPs or other new personal data. An SQL transaction running as service_role verified normal insertion and both rejection limits, then rolled back. The original report count remained 1 and the counter remained empty. Client roles have no access to the private schema.
+
+These are global limits, not per-device limits, and a determined attacker can exhaust the shared quota. This bounds stored reports but does not prevent requests reaching the Edge Function. Monitor abuse and legitimate traffic before changing thresholds. End-to-end HTTP testing from the actual app remains required. The checked-in migration is incremental for the existing database; it is not a full fresh-project bootstrap.
