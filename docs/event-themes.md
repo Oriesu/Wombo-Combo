@@ -72,8 +72,9 @@ at paths such as:
 - `assets/eventos/halloween/barajaEsp/1copas.webp`
 - `assets/eventos/halloween/poker/spade-1.webp`
 
-`assets/eventos/easter_egg.webp` is included but is not used by either
-holiday's automatic mapping.
+The legacy `assets/eventos/easter_egg.webp` artwork has been removed pending
+replacement with seven documented public-domain egg images. The existing
+collectible logic continues to use the Material `Icons.egg` fallback.
 
 `EventAssetBundle` resolves image lookups against the selected event folder
 and falls back to the original asset key if an override does not exist.

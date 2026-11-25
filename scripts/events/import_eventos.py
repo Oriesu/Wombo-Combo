@@ -34,8 +34,6 @@ def main():
                     and parts[1] in EVENTS and parts[2] in GROUPS
                     and parts[3].endswith('.webp')):
                 rel = Path(*parts[1:])
-            elif parts == ('eventos', 'easter_egg.webp'):
-                rel = Path('easter_egg.webp')
             else:
                 print(f'Skipping unexpected entry: {info.filename}', file=sys.stderr)
                 continue
@@ -46,7 +44,7 @@ def main():
                     shutil.copyfileobj(src, out)
                 counts[version] += 1
 
-    if any(count != 220 for count in counts.values()):
+    if any(count != 219 for count in counts.values()):
         raise RuntimeError(f'Unexpected resource count: {counts}')
     for name, count in counts.items():
         print(f'{name}: {count} seasonal assets copied')
