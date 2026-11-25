@@ -37,7 +37,7 @@ Signing credentials, machine-specific settings and compiled release artifacts be
 
 ## License and contributions
 
-See [Media provenance and redistribution review](docs/asset-licenses.md) for the current status of project artwork and audio.
+See [Credits and third-party acknowledgements](CREDITS.md) and the [media provenance and redistribution review](docs/asset-licenses.md) for the current status of project artwork and audio.
 
 Original Wombo Combo source code, documentation and localization contributions are available under the [Wombo Combo Attribution and No-Sale License](LICENSE). You may use, copy, modify and share the licensed materials, including modified versions, provided that you preserve the original attribution and license notices, identify modifications and do not sell the materials or charge for access to them without written permission. This is a custom source-available license, not an open-source license.
 
