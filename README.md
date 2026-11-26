@@ -25,6 +25,7 @@ Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible De
 | Mode catalog and game rules | [Game modes](docs/game-modes.md) |
 | Source versions, release artifacts and pending work | [Release readiness](docs/release-readiness.md) |
 | Backend and repository security | [Publication security](docs/publication-security.md) |
+| Licenses, credits and third-party acknowledgements | [Credits and license directory](CREDITS.md) |
 | Media provenance and redistribution | [Asset licenses](docs/asset-licenses.md) |
 | Accessibility and assistive technology | [Accessibility](docs/accessibility.md) |
 | Appearance, calendar events, seasonal resources and rules | [Appearance and event themes](docs/event-themes.md) |
@@ -50,7 +51,7 @@ Each application has 125 UI ARB catalogs and 227 game-content JSON cultural bloc
 
 ## License and contributions
 
-See [Licenses, credits and third-party acknowledgements](CREDITS.md) and the [media provenance and redistribution review](docs/asset-licenses.md) for the current status of project artwork and audio.
+The localized View licenses button links to [Licenses, credits and third-party acknowledgements](CREDITS.md), the central directory for project and third-party licenses, attribution, packaged notices and detailed media provenance.
 
 Original Wombo Combo source code, documentation and localization contributions are available under the [Wombo Combo Attribution and No-Sale License](LICENSE). You may use, copy, modify and share the licensed materials, including modified versions, provided that you preserve the original attribution and license notices, identify modifications and do not sell the materials or charge for access to them without written permission. This is a custom source-available license, not an open-source license.
 
