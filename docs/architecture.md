@@ -39,7 +39,7 @@ Advertising, consent and store configuration are managed independently of the ap
 
 ## Bug report submission
 
-The four applications serialize the selected report category, optional text, UTC timestamp and diagnostics for submission or local copying. Reports are sent to the Supabase Edge Function `submit-bug-report` with the public client API key. The function uses server-side service-role credentials for inserts. The deployed endpoint uses JWT verification, and browser submissions depend on compatible CORS handling.
+The four applications serialize the selected report category, optional text, UTC timestamp and diagnostics for submission or local copying. Reports are sent to the Supabase Edge Function `submit-bug-report` with the public client API key. The function uses server-side service-role credentials for inserts. The deployed endpoint uses JWT verification. For browser submissions the function answers CORS preflight requests with HTTP 204 and includes CORS headers on its JSON responses. It permits cross-origin POST requests with the Authorization, apikey and Content-Type headers.
 
 The function accepts POST requests with a JSON object, a supported category and a valid UTC timestamp. The body limit is 20,000 bytes and the optional text limit is 1,000 characters. A successful insert returns HTTP 201. An invalid payload returns HTTP 400 and an oversized body returns HTTP 413.
 
