@@ -566,5 +566,6 @@
   "achievementDescription_christmas_list_switch": "クリスマス期間中、サンタの良い子と悪い子のリストの間でプレイヤーを移動する。",
   "achievementTitle_easter_eggs": "イースター：エッグハンター",
   "achievementDescription_easter_eggs": "イースター期間中に隠された7個の卵をすべて見つける。",
-  "achievementEasterEgg": "隠されたイースターエッグ"
+  "achievementEasterEgg": "隠されたイースターエッグ",
+  "supportLicenses": "ライセンスを表示"
 }

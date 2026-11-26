@@ -566,5 +566,6 @@
   "achievementDescription_christmas_list_switch": "На Різдво переведіть гравця зі списку чемних дітей Санти до списку нечемних або навпаки.",
   "achievementTitle_easter_eggs": "Великдень: Полювання на яйця",
   "achievementDescription_easter_eggs": "Знайдіть усі сім захованих великодніх яєць.",
-  "achievementEasterEgg": "Заховане великоднє яйце"
+  "achievementEasterEgg": "Заховане великоднє яйце",
+  "supportLicenses": "Переглянути ліцензії"
 }

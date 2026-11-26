@@ -566,5 +566,6 @@
   "achievementDescription_christmas_list_switch": "Siirrä pelaaja joulupukin kilttien ja tuhmien lasten listojen välillä joulun aikana.",
   "achievementTitle_easter_eggs": "Pääsiäinen: Munajahti",
   "achievementDescription_easter_eggs": "Löydä kaikki seitsemän piilotettua pääsiäismunaa.",
-  "achievementEasterEgg": "Piilotettu pääsiäismuna"
+  "achievementEasterEgg": "Piilotettu pääsiäismuna",
+  "supportLicenses": "Näytä lisenssit"
 }

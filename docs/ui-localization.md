@@ -1,5 +1,7 @@
 # UI localization
 
+Each application has 125 UI ARB catalogs (including regional and script variants), not 125 distinct languages. The 227 game-data JSON catalogs per application are separate cultural content blocks for adapting references in game prompts. Neither catalog count is a count of independent languages.
+
 ## Catalog architecture
 
 Interface translations use ARB catalogs and generated Dart maps. The canonical text source is `wombo_combo_android/lib/l10n/app_*.arb`. Android Legacy, iOS and Web maintain their own synchronized copies and platform-specific metadata, and each application builds independently.
@@ -70,4 +72,4 @@ Preserve native language and regional names in the selector. Native route genera
 
 ## Licenses and credits link
 
-The support overlay uses `MaterialLocalizations.of(context).viewLicensesButtonLabel` for the direct link to the repository's CREDITS.md. No new ARB keys or generated translations are required. The Flutter-provided locale/fallback determines the displayed label; local About attribution and the dependency license viewer remain available. The repository link must be accessible without authentication before public release.
+The support overlay uses `context.l10n.supportLicenses` for the direct link to the repository's CREDITS.md. The key is defined in all 125 ARB catalogs per application and included in the generated application localization maps. Regional variants may share wording; additional supported locale routes inherit from the existing application fallback chain. Low-resource translations (especially Cherokee, Kalenjin and Zhuang) need native-speaker review; local About attribution and the dependency license viewer remain available. The repository link must be accessible without authentication before public release.

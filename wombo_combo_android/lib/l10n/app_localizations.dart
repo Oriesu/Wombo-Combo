@@ -450,6 +450,7 @@ class AppLocalizations {
   String get supportOnlineProjects => _text('supportOnlineProjects');
 
   String get supportOtherProjects => _text('supportOtherProjects');
+  String get supportLicenses => _text('supportLicenses');
 
   String get bugReportTitle => _text('bugReportTitle');
   String get bugReportTypeLabel => _text('bugReportTypeLabel');

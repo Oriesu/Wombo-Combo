@@ -566,5 +566,6 @@
   "achievementDescription_christmas_list_switch": "На Рождество переведите игрока из списка послушных детей Санты в список непослушных или наоборот.",
   "achievementTitle_easter_eggs": "Пасха: Охотник за яйцами",
   "achievementDescription_easter_eggs": "Найдите все семь спрятанных пасхальных яиц.",
-  "achievementEasterEgg": "Спрятанное пасхальное яйцо"
+  "achievementEasterEgg": "Спрятанное пасхальное яйцо",
+  "supportLicenses": "Просмотреть лицензии"
 }

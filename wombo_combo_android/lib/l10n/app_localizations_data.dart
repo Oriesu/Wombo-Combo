@@ -534,7 +534,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Spanne",
     "impostorTextHideBeforePass": "Versteek die kaart voordat jy die toestel verbysteek.",
     "impostorTextTapCardPrivately": "Tik die kaart om dit privaat te openbaar.",
-    "impostorTextTapToReveal": "Tik om te openbaar"
+    "impostorTextTapToReveal": "Tik om te openbaar",
+    "supportLicenses": "Bekyk lisensies"
   },
   "ak": <String, Object>{
     "enterName": "Yɛsrɛ wo, kyerɛw din bi",
@@ -946,7 +947,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Akuw",
     "impostorTextHideBeforePass": "Fa kaad no sie ansa na wode afiri no atwam.",
     "impostorTextTapCardPrivately": "Pia kaad no so na da no adi wɔ kokoam.",
-    "impostorTextTapToReveal": "Klik so na da no adi"
+    "impostorTextTapToReveal": "Klik so na da no adi",
+    "supportLicenses": "Hwɛ tumi krataa"
   },
   "am": <String, Object>{
     "enterName": "እባክዎ ስም ያስገቡ",
@@ -1335,7 +1337,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ቡድኖች",
     "impostorTextHideBeforePass": "መሳሪያውን ከማለፍዎ በፊት ካርዱን ይደብቁ.",
     "impostorTextTapCardPrivately": "በግል ለመግለጥ ካርዱን ይንኩ።",
-    "impostorTextTapToReveal": "ለማሳየት መታ ያድርጉ"
+    "impostorTextTapToReveal": "ለማሳየት መታ ያድርጉ",
+    "supportLicenses": "ፈቃዶችን ይመልከቱ"
   },
   "ar": <String, Object>{
     "enterName": "يرجى إدخال اسم",
@@ -1769,7 +1772,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "الفرق",
     "impostorTextHideBeforePass": "قم بإخفاء البطاقة قبل تمرير الجهاز.",
     "impostorTextTapCardPrivately": "اضغط على البطاقة للكشف عنها بشكل خاص.",
-    "impostorTextTapToReveal": "انقر للكشف"
+    "impostorTextTapToReveal": "انقر للكشف",
+    "supportLicenses": "عرض التراخيص"
   },
   "as": <String, Object>{
     "enterName": "অনুগ্ৰহ কৰি এটা নাম লিখক",
@@ -2177,7 +2181,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "দলসমূহ",
     "impostorTextHideBeforePass": "ডিভাইচটো পাছ কৰাৰ আগতে কাৰ্ডখন লুকুৱাই ৰাখক।",
     "impostorTextTapCardPrivately": "ব্যক্তিগতভাৱে প্ৰকাশ কৰিবলৈ কাৰ্ডখন টেপ কৰক।",
-    "impostorTextTapToReveal": "প্ৰকাশ কৰিবলৈ টেপ কৰক"
+    "impostorTextTapToReveal": "প্ৰকাশ কৰিবলৈ টেপ কৰক",
+    "supportLicenses": "অনুজ্ঞাপত্ৰসমূহ চাওক"
   },
   "az": <String, Object>{
     "enterName": "Zəhmət olmasa, ad daxil et",
@@ -2583,7 +2588,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Komandalar",
     "impostorTextHideBeforePass": "Cihazı keçməzdən əvvəl kartı gizlədin.",
     "impostorTextTapCardPrivately": "Şəxsi aşkar etmək üçün karta toxunun.",
-    "impostorTextTapToReveal": "Aşkar etmək üçün toxunun"
+    "impostorTextTapToReveal": "Aşkar etmək üçün toxunun",
+    "supportLicenses": "Lisenziyalara bax"
   },
   "ba": <String, Object>{
     "enterName": "Зинһар, исем индерегеҙ",
@@ -2989,7 +2995,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Командалар",
     "impostorTextHideBeforePass": "Ҡоролма аша үткәнсе картаны йәшерергә.",
     "impostorTextTapCardPrivately": "Картаға ҡағыла, уны шәхси асыу өсөн.",
-    "impostorTextTapToReveal": "Асыу өсөн баҫығыҙ"
+    "impostorTextTapToReveal": "Асыу өсөн баҫығыҙ",
+    "supportLicenses": "Лицензияларҙы ҡарау"
   },
   "be": <String, Object>{
     "enterName": "Калі ласка, увядзі імя",
@@ -3424,7 +3431,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Каманды",
     "impostorTextHideBeforePass": "Схавайце картку перад перадачай прылады.",
     "impostorTextTapCardPrivately": "Дакраніцеся да карты, каб раскрыць яе прыватна.",
-    "impostorTextTapToReveal": "Націсніце, каб паказаць"
+    "impostorTextTapToReveal": "Націсніце, каб паказаць",
+    "supportLicenses": "Праглядзець ліцэнзіі"
   },
   "bg": <String, Object>{
     "enterName": "Въведете име",
@@ -3841,7 +3849,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Отбори",
     "impostorTextHideBeforePass": "Скрийте картата, преди да предадете устройството.",
     "impostorTextTapCardPrivately": "Докоснете картата, за да я видите насаме.",
-    "impostorTextTapToReveal": "Докоснете, за да разкриете"
+    "impostorTextTapToReveal": "Докоснете, за да разкриете",
+    "supportLicenses": "Преглед на лицензите"
   },
   "bn": <String, Object>{
     "enterName": "একটি নাম লিখুন",
@@ -4249,7 +4258,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "দল",
     "impostorTextHideBeforePass": "ডিভাইস পাস করার আগে কার্ড লুকান.",
     "impostorTextTapCardPrivately": "এটি ব্যক্তিগতভাবে প্রকাশ করতে কার্ডটিতে আলতো চাপুন৷",
-    "impostorTextTapToReveal": "প্রকাশ করতে আলতো চাপুন"
+    "impostorTextTapToReveal": "প্রকাশ করতে আলতো চাপুন",
+    "supportLicenses": "লাইসেন্স দেখুন"
   },
   "bs": <String, Object>{
     "enterName": "Unesite ime",
@@ -4665,7 +4675,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Timovi",
     "impostorTextHideBeforePass": "Sakrijte karticu prije prolaska uređaja.",
     "impostorTextTapCardPrivately": "Dodirnite karticu da je otkrijete privatno.",
-    "impostorTextTapToReveal": "Dodirnite da otkrijete"
+    "impostorTextTapToReveal": "Dodirnite da otkrijete",
+    "supportLicenses": "Prikaži licence"
   },
   "ca": <String, Object>{
     "enterName": "Si us plau, introdueix un nom",
@@ -5062,7 +5073,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Equips",
     "impostorTextHideBeforePass": "Amaga la carta abans de passar el dispositiu.",
     "impostorTextTapCardPrivately": "Toca la carta per descobrir-la en privat.",
-    "impostorTextTapToReveal": "Toca per descobrir"
+    "impostorTextTapToReveal": "Toca per descobrir",
+    "supportLicenses": "Mostra les llicències"
   },
   "chr": <String, Object>{
     "impostorTextEliminatedPlayer": "ᏗᎦᏓᎴᏒ ᏗᏁᏟᏴᏍᏗ",
@@ -5401,7 +5413,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ᏗᎦᏚᏩᏗ",
     "impostorTextTapToReveal": "ᎯᏂᎩ ᏗᎪᏩᏘ",
     "impostorTextTapCardPrivately": "ᎯᏂᎩ ᏣᏤᎵ ᎤᏕᎵᏓ ᏆᎴᎷ ᎯᎪᏩᏘ",
-    "impostorTextHideBeforePass": "ᏆᎴᎷ ᎯᏍᏚᎲᎦ, ᏗᏝᏃᎮᏗ ᎯᏁᎭ."
+    "impostorTextHideBeforePass": "ᏆᎴᎷ ᎯᏍᏚᎲᎦ, ᏗᏝᏃᎮᏗ ᎯᏁᎭ.",
+    "supportLicenses": "ᎪᏪᎵ ᎠᎵᏍᎪᎸᏗᏍᎩ"
   },
   "cs": <String, Object>{
     "enterName": "Zadejte jméno",
@@ -5818,7 +5831,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Týmy",
     "impostorTextHideBeforePass": "Před předáním zařízení kartu skryjte.",
     "impostorTextTapCardPrivately": "Klepnutím na kartu ji odkryjete soukromě.",
-    "impostorTextTapToReveal": "Klepnutím zobrazíte"
+    "impostorTextTapToReveal": "Klepnutím zobrazíte",
+    "supportLicenses": "Zobrazit licence"
   },
   "cv": <String, Object>{
     "enterName": "Тархасшӑн, ят кӗртӗр",
@@ -6224,7 +6238,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Командӑсем",
     "impostorTextHideBeforePass": "Устройствӑна париччен карттӑна пытарӑр.",
     "impostorTextTapCardPrivately": "Карточкӑна пусса ӑна вӑрттӑн уҫса парӑр.",
-    "impostorTextTapToReveal": "Уҫса пама пусӑр"
+    "impostorTextTapToReveal": "Уҫса пама пусӑр",
+    "supportLicenses": "Лицензисене пӑх"
   },
   "cy": <String, Object>{
     "enterName": "Rhowch enw",
@@ -6638,7 +6653,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Timau",
     "impostorTextHideBeforePass": "Cuddiwch y cerdyn cyn pasio'r ddyfais.",
     "impostorTextTapCardPrivately": "Tapiwch y cerdyn i'w ddatgelu'n breifat.",
-    "impostorTextTapToReveal": "Tapiwch i ddatgelu"
+    "impostorTextTapToReveal": "Tapiwch i ddatgelu",
+    "supportLicenses": "Gweld trwyddedau"
   },
   "da": <String, Object>{
     "enterName": "Indtast et navn",
@@ -7045,7 +7061,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Hold",
     "impostorTextHideBeforePass": "Skjul kortet, før du passerer enheden.",
     "impostorTextTapCardPrivately": "Tryk på kortet for at afsløre det privat.",
-    "impostorTextTapToReveal": "Tryk for at afsløre"
+    "impostorTextTapToReveal": "Tryk for at afsløre",
+    "supportLicenses": "Se licenser"
   },
   "de": <String, Object>{
     "enterName": "Bitte gib einen Namen ein",
@@ -7447,14 +7464,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Teams",
     "impostorTextHideBeforePass": "Verbirg die Karte, bevor du das Gerät weitergibst.",
     "impostorTextTapCardPrivately": "Tippe auf die Karte, um sie nur für dich aufzudecken.",
-    "impostorTextTapToReveal": "Zum Aufdecken tippen"
+    "impostorTextTapToReveal": "Zum Aufdecken tippen",
+    "supportLicenses": "Lizenzen ansehen"
   },
   "de_CH": <String, Object>{
     "addNamesUnlockModes": "Füge Spieler hinzu, um weitere Modi, Herausforderungen und Fragen freizuschalten",
     "supportOnlineProjects": "Du kannst mir helfen, meine Projekte online zu halten!",
     "supportOtherProjects": "Andere Projekte",
     "enableDarkMode": "Dunkelmodus aktivieren",
-    "disableDarkMode": "Dunkelmodus deaktivieren"
+    "disableDarkMode": "Dunkelmodus deaktivieren",
+    "supportLicenses": "Lizenzen ansehen"
   },
   "dsb": <String, Object>{
     "enterName": "Pšosym zapódajśo mě",
@@ -7853,7 +7872,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Mustwa",
     "impostorTextHideBeforePass": "Schowaj kórtu, nježli až rěd dalej dajoš.",
     "impostorTextTapCardPrivately": "Tipni na kórtu, aby ju jano za tebje wótekšył.",
-    "impostorTextTapToReveal": "Wótkšyśe tipnuś"
+    "impostorTextTapToReveal": "Wótkšyśe tipnuś",
+    "supportLicenses": "Licency pokazaś"
   },
   "dz": <String, Object>{
     "enterName": "མིང་བཙུགས་གནང་།",
@@ -8275,7 +8295,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "སྡེ་ཚན",
     "impostorTextHideBeforePass": "ཐབས་འཕྲུལ་འདི་མ་སྤྲོད་པའི་ཧེ་མ་ ཤོག་བྱང་འདི་སྦ་བཞག།",
     "impostorTextTapCardPrivately": "སྒེར་གྱི་ཐོག་ལས་གསལ་སྟོན་འབད་ནི་ལུ་ ཤོག་བྱང་འདི་ཨེབ་གཏང་།",
-    "impostorTextTapToReveal": "གསལ་སྟོན་འབད་ནི་ལུ་ཨེབ་གཏང་།"
+    "impostorTextTapToReveal": "གསལ་སྟོན་འབད་ནི་ལུ་ཨེབ་གཏང་།",
+    "supportLicenses": "ཆོག་ཐམ་ཚུ་བལྟ།"
   },
   "el": <String, Object>{
     "enterName": "Εισαγάγετε ένα όνομα",
@@ -8694,7 +8715,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Ομάδες",
     "impostorTextHideBeforePass": "Κρύψτε την κάρτα πριν περάσετε τη συσκευή.",
     "impostorTextTapCardPrivately": "Πατήστε την κάρτα για να την αποκαλύψετε ιδιωτικά.",
-    "impostorTextTapToReveal": "Πατήστε για αποκάλυψη"
+    "impostorTextTapToReveal": "Πατήστε για αποκάλυψη",
+    "supportLicenses": "Προβολή αδειών"
   },
   "en": <String, Object>{
     "enterName": "Please enter a name",
@@ -9100,15 +9122,19 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextHideBeforePass": "Hide the card before passing the device.",
     "impostorTextTapCardPrivately": "Tap the card to reveal it privately.",
     "impostorTextTapToReveal": "Tap to reveal",
-    "equiposMode": "Teams"
+    "equiposMode": "Teams",
+    "supportLicenses": "View licenses"
   },
   "en_AU": <String, Object>{
-    "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions"
+    "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
+    "supportLicenses": "View licences"
   },
   "en_CA": <String, Object>{
+    "supportLicenses": "View licences"
   },
   "en_GB": <String, Object>{
-    "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions"
+    "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
+    "supportLicenses": "View licences"
   },
   "es": <String, Object>{
     "enterName": "Por favor, ingresa un nombre",
@@ -9513,7 +9539,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextHideBeforePass": "Oculta la carta antes de pasar el móvil.",
     "impostorTextTapCardPrivately": "Toca la carta para verla en privado.",
     "impostorTextTapToReveal": "Toca para descubrir",
-    "equiposMode": "Equipos"
+    "equiposMode": "Equipos",
+    "supportLicenses": "Ver licencias"
   },
   "es_AR": <String, Object>{
     "enterName": "Por favor, ingresá un nombre",
@@ -9527,22 +9554,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "winsHidalgosToDistribute": <String, String>{"=1": "GANÁ 1 COPA PARA REPARTIR", "other": "GANÁ {count} COPAS PARA REPARTIR"},
     "drinksHidalgos": <String, String>{"=1": "TOMÁ 1 COPA", "other": "TOMÁ {count} COPAS"},
     "tapToSkip": "Tocá para omitir",
-    "homeWidgetFirstLaunch": "Abrí la app una vez para activar el widget"
+    "homeWidgetFirstLaunch": "Abrí la app una vez para activar el widget",
+    "supportLicenses": "Ver licencias"
   },
   "es_CL": <String, Object>{
+    "supportLicenses": "Ver licencias"
   },
   "es_CO": <String, Object>{
+    "supportLicenses": "Ver licencias"
   },
   "es_ES": <String, Object>{
     "addNamesHint": "Añadir nombres",
     "betOnWinningHorse": "Apostad por el caballo que creáis que va a ganar",
-    "webLoadGamesFailed": "No se han podido cargar los juegos. Comprueba tu conexión."
+    "webLoadGamesFailed": "No se han podido cargar los juegos. Comprueba tu conexión.",
+    "supportLicenses": "Ver licencias"
   },
   "es_MX": <String, Object>{
     "deck": "Baraja",
-    "webLoadGamesFailed": "No se pudieron cargar los juegos. Revisa tu conexión."
+    "webLoadGamesFailed": "No se pudieron cargar los juegos. Revisa tu conexión.",
+    "supportLicenses": "Ver licencias"
   },
   "es_US": <String, Object>{
+    "supportLicenses": "Ver licencias"
   },
   "et": <String, Object>{
     "enterName": "Palun sisesta nimi",
@@ -9950,7 +9983,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Tiimid",
     "impostorTextHideBeforePass": "Peida kaart enne seadme edasiandmist.",
     "impostorTextTapCardPrivately": "Puuduta kaarti, et seda teiste eest varjatult vaadata.",
-    "impostorTextTapToReveal": "Puuduta, et näha"
+    "impostorTextTapToReveal": "Puuduta, et näha",
+    "supportLicenses": "Vaata litsentse"
   },
   "eu": <String, Object>{
     "enterName": "Idatzi izen bat, mesedez",
@@ -10362,7 +10396,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Taldeak",
     "impostorTextHideBeforePass": "Ezkutatu txartela gailua pasa aurretik.",
     "impostorTextTapCardPrivately": "Sakatu txartela modu pribatuan erakusteko.",
-    "impostorTextTapToReveal": "Sakatu erakusteko"
+    "impostorTextTapToReveal": "Sakatu erakusteko",
+    "supportLicenses": "Ikusi lizentziak"
   },
   "fa": <String, Object>{
     "enterName": "لطفاً یک اسم وارد کن",
@@ -10771,7 +10806,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "تیم‌ها",
     "impostorTextHideBeforePass": "قبل از عبور از دستگاه، کارت را مخفی کنید.",
     "impostorTextTapCardPrivately": "برای نمایش خصوصی روی کارت ضربه بزنید.",
-    "impostorTextTapToReveal": "برای نمایش ضربه بزنید"
+    "impostorTextTapToReveal": "برای نمایش ضربه بزنید",
+    "supportLicenses": "مشاهده مجوزها"
   },
   "fi": <String, Object>{
     "enterName": "Syötä nimi",
@@ -11180,7 +11216,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Joukkueet",
     "impostorTextHideBeforePass": "Piilota kortti ennen kuin annat laitteen seuraavalle pelaajalle.",
     "impostorTextTapCardPrivately": "Napauta korttia paljastaaksesi sen yksityisesti.",
-    "impostorTextTapToReveal": "Napauta paljastaaksesi"
+    "impostorTextTapToReveal": "Napauta paljastaaksesi",
+    "supportLicenses": "Näytä lisenssit"
   },
   "fil": <String, Object>{
     "enterName": "Maglagay ng pangalan",
@@ -11605,7 +11642,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Mga koponan",
     "impostorTextHideBeforePass": "Itago ang baraha bago ipasa ang telepono.",
     "impostorTextTapCardPrivately": "I-tap ang baraha para lihim na ipakita ito.",
-    "impostorTextTapToReveal": "I-tap para ipakita"
+    "impostorTextTapToReveal": "I-tap para ipakita",
+    "supportLicenses": "Tingnan ang mga lisensya"
   },
   "fo": <String, Object>{
     "enterName": "Skriva eitt navn",
@@ -12014,7 +12052,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Lið",
     "impostorTextHideBeforePass": "Goym kortið, áðrenn tú fert framvið tólinum.",
     "impostorTextTapToReveal": "Trýst fyri at avdúka",
-    "impostorTextTapCardPrivately": "Trýst á kortið fyri at síggja tað, uttan at onnur síggja tað."
+    "impostorTextTapCardPrivately": "Trýst á kortið fyri at síggja tað, uttan at onnur síggja tað.",
+    "supportLicenses": "Vís loyvi"
   },
   "fr": <String, Object>{
     "enterName": "Veuillez saisir un nom",
@@ -12416,7 +12455,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Équipes",
     "impostorTextHideBeforePass": "Cachez la carte avant de passer l'appareil.",
     "impostorTextTapCardPrivately": "Touchez la carte pour la découvrir en privé.",
-    "impostorTextTapToReveal": "Touchez pour révéler"
+    "impostorTextTapToReveal": "Touchez pour révéler",
+    "supportLicenses": "Voir les licences"
   },
   "fr_CA": <String, Object>{
     "gameTruthDare": "Vérité ou Conséquence",
@@ -12434,7 +12474,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "noBetsYet": "Aucun pari pour le moment",
     "tapToSkip": "Tape pour passer",
     "addNamesUnlockModes": "Ajoutez des joueurs pour débloquer plus de modes, de défis et de questions",
-    "achievementsRefreshProgress": "Mettre à jour la progression"
+    "achievementsRefreshProgress": "Mettre à jour la progression",
+    "supportLicenses": "Voir les licences"
   },
   "ga": <String, Object>{
     "enterName": "Cuir ainm isteach, le do thoil",
@@ -12847,7 +12888,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Foirne",
     "impostorTextHideBeforePass": "Folaigh an cárta sula dtéann tú thar an ngléas.",
     "impostorTextTapCardPrivately": "Tapáil an cárta chun é a nochtadh go príobháideach.",
-    "impostorTextTapToReveal": "Tapáil chun a nochtadh"
+    "impostorTextTapToReveal": "Tapáil chun a nochtadh",
+    "supportLicenses": "Féach ar na ceadúnais"
   },
   "gd": <String, Object>{
     "enterName": "Cuir a-steach ainm",
@@ -13276,7 +13318,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Sgiobaidhean",
     "impostorTextHideBeforePass": "Falaich a’ chairt mus tèid thu seachad air an inneal.",
     "impostorTextTapCardPrivately": "Tap air a’ chairt gus a nochdadh gu prìobhaideach.",
-    "impostorTextTapToReveal": "Tap air gus nochdadh"
+    "impostorTextTapToReveal": "Tap air gus nochdadh",
+    "supportLicenses": "Faic na ceadan"
   },
   "gl": <String, Object>{
     "enterName": "Introduce un nome, por favor",
@@ -13684,7 +13727,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Equipos",
     "impostorTextHideBeforePass": "Agocha a carta antes de pasar o dispositivo.",
     "impostorTextTapCardPrivately": "Toca a carta para vela en privado.",
-    "impostorTextTapToReveal": "Toca para ver"
+    "impostorTextTapToReveal": "Toca para ver",
+    "supportLicenses": "Ver licenzas"
   },
   "gn": <String, Object>{
     "enterName": "Emoinge ehai peteĩ téra",
@@ -14095,7 +14139,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Atykuéra",
     "impostorTextHideBeforePass": "Eñomi pe tarhéta rembohasa mboyve pe aparáto.",
     "impostorTextTapCardPrivately": "Epoko pe tarhéta rehe reikuaa hag̃ua privádo.",
-    "impostorTextTapToReveal": "Epoko reikuaauka hag̃ua"
+    "impostorTextTapToReveal": "Epoko reikuaauka hag̃ua",
+    "supportLicenses": "Ehecha tembieja"
   },
   "gu": <String, Object>{
     "enterName": "કૃપા કરીને નામ દાખલ કરો",
@@ -14499,7 +14544,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ટીમો",
     "impostorTextHideBeforePass": "ઉપકરણ પસાર કરતા પહેલા કાર્ડ છુપાવો.",
     "impostorTextTapCardPrivately": "કાર્ડને ખાનગી રીતે જાહેર કરવા માટે તેને ટેપ કરો.",
-    "impostorTextTapToReveal": "જાહેર કરવા માટે ટૅપ કરો"
+    "impostorTextTapToReveal": "જાહેર કરવા માટે ટૅપ કરો",
+    "supportLicenses": "લાઇસન્સ જુઓ"
   },
   "ha": <String, Object>{
     "enterName": "Da fatan shigar da suna",
@@ -14909,7 +14955,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Ƙungiyoyi",
     "impostorTextHideBeforePass": "Ɓoye katin kafin wuce na'urar.",
     "impostorTextTapCardPrivately": "Matsa katin don bayyana shi a keɓe.",
-    "impostorTextTapToReveal": "Matsa don bayyanawa"
+    "impostorTextTapToReveal": "Matsa don bayyanawa",
+    "supportLicenses": "Duba lasisi"
   },
   "he": <String, Object>{
     "enterName": "יש להזין שם",
@@ -15308,7 +15355,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "קבוצות",
     "impostorTextHideBeforePass": "הסתר את הכרטיס לפני העברת המכשיר.",
     "impostorTextTapCardPrivately": "הקש על הכרטיס כדי לחשוף אותו באופן פרטי.",
-    "impostorTextTapToReveal": "הקש כדי לחשוף"
+    "impostorTextTapToReveal": "הקש כדי לחשוף",
+    "supportLicenses": "הצגת רישיונות"
   },
   "hi": <String, Object>{
     "enterName": "कृपया एक नाम दर्ज करें",
@@ -15718,7 +15766,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "टीमें",
     "impostorTextHideBeforePass": "डिवाइस पास करने से पहले कार्ड छिपा दें।",
     "impostorTextTapCardPrivately": "कार्ड को निजी तौर पर प्रकट करने के लिए उसे टैप करें।",
-    "impostorTextTapToReveal": "प्रकट करने के लिए टैप करें"
+    "impostorTextTapToReveal": "प्रकट करने के लिए टैप करें",
+    "supportLicenses": "लाइसेंस देखें"
   },
   "hr": <String, Object>{
     "enterName": "Unesite ime",
@@ -16134,7 +16183,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Timovi",
     "impostorTextHideBeforePass": "Sakrijte karticu prije nego što prođete pored uređaja.",
     "impostorTextTapCardPrivately": "Dodirnite karticu da biste je otkrili privatno.",
-    "impostorTextTapToReveal": "Dodirnite za otkrivanje"
+    "impostorTextTapToReveal": "Dodirnite za otkrivanje",
+    "supportLicenses": "Prikaži licence"
   },
   "hsb": <String, Object>{
     "enterName": "Prošu zapodajće mjeno",
@@ -16534,7 +16584,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Mustwa",
     "impostorTextHideBeforePass": "Schowaj kartu, prjedy hač nastroj dale daš.",
     "impostorTextTapCardPrivately": "Stłóč na kartu, zo by ju jenož za tebje wotkrył.",
-    "impostorTextTapToReveal": "K wotkryću tipować"
+    "impostorTextTapToReveal": "K wotkryću tipować",
+    "supportLicenses": "Licency pokazać"
   },
   "ht": <String, Object>{
     "enterName": "Tanpri antre yon non",
@@ -16932,7 +16983,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Ekip",
     "impostorTextHideBeforePass": "Kache kat la anvan ou pase aparèy la.",
     "impostorTextTapCardPrivately": "Tape kat la pou revele li an prive.",
-    "impostorTextTapToReveal": "Tape pou revele"
+    "impostorTextTapToReveal": "Tape pou revele",
+    "supportLicenses": "Gade lisans yo"
   },
   "hu": <String, Object>{
     "enterName": "Adj meg egy nevet",
@@ -17347,7 +17399,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Csapatok",
     "impostorTextHideBeforePass": "A készülék elhaladása előtt rejtse el a kártyát.",
     "impostorTextTapCardPrivately": "Koppintson a kártyára, hogy privát módon felfedje.",
-    "impostorTextTapToReveal": "Koppintson a felfedéshez"
+    "impostorTextTapToReveal": "Koppintson a felfedéshez",
+    "supportLicenses": "Licencek megtekintése"
   },
   "hy": <String, Object>{
     "enterName": "Մուտքագրիր անուն",
@@ -17758,7 +17811,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Թիմեր",
     "impostorTextHideBeforePass": "Սարքը փոխանցելուց առաջ թաքցրեք քարտը:",
     "impostorTextTapCardPrivately": "Հպեք քարտին՝ այն մասնավոր կերպով բացահայտելու համար:",
-    "impostorTextTapToReveal": "Հպեք՝ բացահայտելու համար"
+    "impostorTextTapToReveal": "Հպեք՝ բացահայտելու համար",
+    "supportLicenses": "Դիտել լիցենզիաները"
   },
   "id": <String, Object>{
     "enterName": "Silakan masukkan nama",
@@ -18172,7 +18226,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Tim",
     "impostorTextHideBeforePass": "Sembunyikan kartu sebelum meneruskan perangkat.",
     "impostorTextTapCardPrivately": "Ketuk kartu untuk mengungkapkannya secara pribadi.",
-    "impostorTextTapToReveal": "Ketuk untuk mengungkapkan"
+    "impostorTextTapToReveal": "Ketuk untuk mengungkapkan",
+    "supportLicenses": "Lihat lisensi"
   },
   "ig": <String, Object>{
     "enterName": "Biko tinye aha",
@@ -18582,7 +18637,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Otu",
     "impostorTextHideBeforePass": "Zoo kaadị tupu ịgafe ngwaọrụ.",
     "impostorTextTapCardPrivately": "Kpatụ kaadị ahụ ka ikpughe ya na nzuzo.",
-    "impostorTextTapToReveal": "Pịa iji kpughee"
+    "impostorTextTapToReveal": "Pịa iji kpughee",
+    "supportLicenses": "Lee ikikere"
   },
   "is": <String, Object>{
     "enterName": "Sláðu inn nafn",
@@ -18989,7 +19045,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Lið",
     "impostorTextHideBeforePass": "Fela kortið áður en þú ferð framhjá tækinu.",
     "impostorTextTapCardPrivately": "Ýttu á kortið til að sýna það einslega.",
-    "impostorTextTapToReveal": "Ýttu til að sýna"
+    "impostorTextTapToReveal": "Ýttu til að sýna",
+    "supportLicenses": "Skoða leyfi"
   },
   "it": <String, Object>{
     "enterName": "Inserisci un nome",
@@ -19391,7 +19448,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Squadre",
     "impostorTextHideBeforePass": "Nascondi la carta prima di passare il dispositivo.",
     "impostorTextTapCardPrivately": "Tocca la carta per scoprirla in privato.",
-    "impostorTextTapToReveal": "Tocca per scoprire"
+    "impostorTextTapToReveal": "Tocca per scoprire",
+    "supportLicenses": "Visualizza licenze"
   },
   "ja": <String, Object>{
     "enterName": "名前を入力してください",
@@ -19773,7 +19831,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "チーム",
     "impostorTextHideBeforePass": "端末を次の人に渡す前に、カードを隠してください。",
     "impostorTextTapCardPrivately": "カードをタップすると、自分だけに内容が表示されます。",
-    "impostorTextTapToReveal": "タップして表示"
+    "impostorTextTapToReveal": "タップして表示",
+    "supportLicenses": "ライセンスを表示"
   },
   "jv": <String, Object>{
     "enterName": "Mangga lebokna jeneng",
@@ -20182,7 +20241,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Tim",
     "impostorTextHideBeforePass": "Singidaken kertu sadurunge ngliwati piranti.",
     "impostorTextTapCardPrivately": "Tutul kertu kanggo mbukak kanthi pribadi.",
-    "impostorTextTapToReveal": "Tutul kanggo mbukak"
+    "impostorTextTapToReveal": "Tutul kanggo mbukak",
+    "supportLicenses": "Deleng lisensi"
   },
   "ka": <String, Object>{
     "enterName": "შეიყვანე სახელი",
@@ -20592,7 +20652,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "გუნდები",
     "impostorTextHideBeforePass": "დამალეთ ბარათი მოწყობილობის გადაცემამდე.",
     "impostorTextTapCardPrivately": "შეეხეთ ბარათს პირადად გამოსავლენად.",
-    "impostorTextTapToReveal": "შეეხეთ გამოსავლენად"
+    "impostorTextTapToReveal": "შეეხეთ გამოსავლენად",
+    "supportLicenses": "ლიცენზიების ნახვა"
   },
   "kk": <String, Object>{
     "enterName": "Атты енгіз",
@@ -20999,7 +21060,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Командалар",
     "impostorTextTapToReveal": "Ашу үшін түртіңіз",
     "impostorTextHideBeforePass": "Құрылғыны келесі ойыншыға бермес бұрын картаны жасырыңыз.",
-    "impostorTextTapCardPrivately": "Картаны басқаларға көрсетпей ашу үшін оны түртіңіз."
+    "impostorTextTapCardPrivately": "Картаны басқаларға көрсетпей ашу үшін оны түртіңіз.",
+    "supportLicenses": "Лицензияларды көру"
   },
   "kl": <String, Object>{
     "enterName": "Ateq allaguk",
@@ -21435,7 +21497,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Holdit",
     "impostorTextHideBeforePass": "Atortoq qaangiutinnginnerani korti toqqoruk.",
     "impostorTextTapCardPrivately": "Korti tooruk nammineq saqqummiunniarlugu.",
-    "impostorTextTapToReveal": "Saqqummissallugu tooruk"
+    "impostorTextTapToReveal": "Saqqummissallugu tooruk",
+    "supportLicenses": "Akuersissutit takukkit"
   },
   "kln_KE": <String, Object>{
     "versusTextSpade": "Rotok",
@@ -21790,7 +21853,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Tibik",
     "impostorTextTapToReveal": "Geer karat",
     "impostorTextTapCardPrivately": "Geer karat nyun kityo",
-    "impostorTextHideBeforePass": "Ker karat, gon simoit."
+    "impostorTextHideBeforePass": "Ker karat, gon simoit.",
+    "supportLicenses": "Kero laisensiet"
   },
   "km": <String, Object>{
     "enterName": "សូមបញ្ចូលឈ្មោះ",
@@ -22190,7 +22254,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ក្រុម",
     "impostorTextHideBeforePass": "លាក់កាតមុនពេលឆ្លងកាត់ឧបករណ៍។",
     "impostorTextTapCardPrivately": "ប៉ះកាតដើម្បីបង្ហាញវាជាឯកជន។",
-    "impostorTextTapToReveal": "ប៉ះដើម្បីបង្ហាញ"
+    "impostorTextTapToReveal": "ប៉ះដើម្បីបង្ហាញ",
+    "supportLicenses": "មើលអាជ្ញាបណ្ណ"
   },
   "kn": <String, Object>{
     "enterName": "ದಯವಿಟ್ಟು ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
@@ -22605,7 +22670,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ತಂಡಗಳು",
     "impostorTextHideBeforePass": "ಸಾಧನವನ್ನು ಹಾದುಹೋಗುವ ಮೊದಲು ಕಾರ್ಡ್ ಅನ್ನು ಮರೆಮಾಡಿ.",
     "impostorTextTapCardPrivately": "ಕಾರ್ಡ್ ಅನ್ನು ಖಾಸಗಿಯಾಗಿ ಬಹಿರಂಗಪಡಿಸಲು ಅದನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.",
-    "impostorTextTapToReveal": "ಬಹಿರಂಗಪಡಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ"
+    "impostorTextTapToReveal": "ಬಹಿರಂಗಪಡಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ",
+    "supportLicenses": "ಪರವಾನಗಿಗಳನ್ನು ವೀಕ್ಷಿಸಿ"
   },
   "ko": <String, Object>{
     "enterName": "이름을 입력하세요",
@@ -22987,7 +23053,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "팀",
     "impostorTextHideBeforePass": "기기를 넘기기 전에 카드를 숨기세요.",
     "impostorTextTapCardPrivately": "카드를 눌러 혼자만 확인하세요.",
-    "impostorTextTapToReveal": "눌러서 공개"
+    "impostorTextTapToReveal": "눌러서 공개",
+    "supportLicenses": "라이선스 보기"
   },
   "kok": <String, Object>{
     "enterName": "उपकार करून नांव घालात",
@@ -23392,7 +23459,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "पंगड",
     "impostorTextHideBeforePass": "डिव्हायस पास करचे पयलीं कार्ड लिपोवचें.",
     "impostorTextTapCardPrivately": "कार्ड खाजगी रितीन उक्तें करपाक टॅप करात.",
-    "impostorTextTapToReveal": "उक्ते करपाक टॅप करात"
+    "impostorTextTapToReveal": "उक्ते करपाक टॅप करात",
+    "supportLicenses": "परवाने पळयात"
   },
   "ky": <String, Object>{
     "enterName": "Сураныч, ат киргизиңиз",
@@ -23800,7 +23868,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Командалар",
     "impostorTextHideBeforePass": "Аппаратты өткөрүүдөн мурун картаны жашырыңыз.",
     "impostorTextTapCardPrivately": "Аны купуя ачуу үчүн картаны таптап коюңуз.",
-    "impostorTextTapToReveal": "Ачыктоо үчүн таптаңыз"
+    "impostorTextTapToReveal": "Ачыктоо үчүн таптаңыз",
+    "supportLicenses": "Лицензияларды көрүү"
   },
   "lo": <String, Object>{
     "enterName": "ກະລຸນາໃສ່ຊື່",
@@ -24200,7 +24269,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ທີມ",
     "impostorTextHideBeforePass": "ເຊື່ອງບັດກ່ອນທີ່ຈະຜ່ານອຸປະກອນ.",
     "impostorTextTapCardPrivately": "ແຕະໃສ່ບັດເພື່ອເປີດເຜີຍເປັນສ່ວນຕົວ.",
-    "impostorTextTapToReveal": "ແຕະເພື່ອເປີດເຜີຍ"
+    "impostorTextTapToReveal": "ແຕະເພື່ອເປີດເຜີຍ",
+    "supportLicenses": "ເບິ່ງໃບອະນຸຍາດ"
   },
   "lt": <String, Object>{
     "enterName": "Įvesk vardą",
@@ -24620,7 +24690,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Komandos",
     "impostorTextHideBeforePass": "Paslėpkite kortelę prieš eidami pro įrenginį.",
     "impostorTextTapCardPrivately": "Bakstelėkite kortelę, kad ją atskleistumėte privačiai.",
-    "impostorTextTapToReveal": "Palieskite, kad atskleistumėte"
+    "impostorTextTapToReveal": "Palieskite, kad atskleistumėte",
+    "supportLicenses": "Peržiūrėti licencijas"
   },
   "lv": <String, Object>{
     "enterName": "Lūdzu, ievadi vārdu",
@@ -25030,7 +25101,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Komandas",
     "impostorTextHideBeforePass": "Paslēpiet karti pirms došanās garām ierīcei.",
     "impostorTextTapCardPrivately": "Pieskarieties kartītei, lai to atklātu privāti.",
-    "impostorTextTapToReveal": "Pieskarieties, lai atklātu"
+    "impostorTextTapToReveal": "Pieskarieties, lai atklātu",
+    "supportLicenses": "Skatīt licences"
   },
   "mk": <String, Object>{
     "enterName": "Внеси име",
@@ -25438,7 +25510,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Тимови",
     "impostorTextHideBeforePass": "Сокријте ја картичката пред да го поминете уредот.",
     "impostorTextTapCardPrivately": "Допрете ја картичката за да ја откриете приватно.",
-    "impostorTextTapToReveal": "Допрете за да откриете"
+    "impostorTextTapToReveal": "Допрете за да откриете",
+    "supportLicenses": "Преглед на лиценците"
   },
   "ml": <String, Object>{
     "enterName": "ദയവായി ഒരു പേര് നൽകുക",
@@ -25856,7 +25929,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ടീമുകൾ",
     "impostorTextHideBeforePass": "ഉപകരണം കടന്നുപോകുന്നതിന് മുമ്പ് കാർഡ് മറയ്ക്കുക.",
     "impostorTextTapCardPrivately": "കാർഡ് സ്വകാര്യമായി വെളിപ്പെടുത്താൻ അതിൽ ടാപ്പ് ചെയ്യുക.",
-    "impostorTextTapToReveal": "വെളിപ്പെടുത്താൻ ടാപ്പ് ചെയ്യുക"
+    "impostorTextTapToReveal": "വെളിപ്പെടുത്താൻ ടാപ്പ് ചെയ്യുക",
+    "supportLicenses": "ലൈസൻസുകൾ കാണുക"
   },
   "mn": <String, Object>{
     "enterName": "Нэр оруулна уу",
@@ -26263,7 +26337,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Багууд",
     "impostorTextHideBeforePass": "Төхөөрөмжийг дамжуулахын өмнө картыг нуу.",
     "impostorTextTapCardPrivately": "Картыг хувийн байдлаар харуулахын тулд товшино уу.",
-    "impostorTextTapToReveal": "Илчлэхийн тулд товшино уу"
+    "impostorTextTapToReveal": "Илчлэхийн тулд товшино уу",
+    "supportLicenses": "Лицензүүдийг харах"
   },
   "mr": <String, Object>{
     "enterName": "कृपया नाव टाका",
@@ -26668,7 +26743,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "संघ",
     "impostorTextHideBeforePass": "डिव्हाइस पास करण्यापूर्वी कार्ड लपवा.",
     "impostorTextTapCardPrivately": "ते खाजगीरित्या प्रकट करण्यासाठी कार्ड टॅप करा.",
-    "impostorTextTapToReveal": "प्रकट करण्यासाठी टॅप करा"
+    "impostorTextTapToReveal": "प्रकट करण्यासाठी टॅप करा",
+    "supportLicenses": "परवाने पहा"
   },
   "ms": <String, Object>{
     "enterName": "Sila masukkan nama",
@@ -27081,7 +27157,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Pasukan",
     "impostorTextHideBeforePass": "Sembunyikan kad sebelum menyerahkan peranti.",
     "impostorTextTapCardPrivately": "Ketik kad untuk mendedahkannya secara peribadi.",
-    "impostorTextTapToReveal": "Ketik untuk mendedahkan"
+    "impostorTextTapToReveal": "Ketik untuk mendedahkan",
+    "supportLicenses": "Lihat lesen"
   },
   "mt": <String, Object>{
     "enterName": "Jekk jogħġbok daħħal isem",
@@ -27490,7 +27567,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Timijiet",
     "impostorTextHideBeforePass": "Aħbi l-karta qabel ma tgħaddi l-apparat.",
     "impostorTextTapCardPrivately": "Tektek il-karta biex tikxefha privatament.",
-    "impostorTextTapToReveal": "Tektek biex tikxef"
+    "impostorTextTapToReveal": "Tektek biex tikxef",
+    "supportLicenses": "Ara l-liċenzji"
   },
   "my": <String, Object>{
     "enterName": "အမည်တစ်ခု ထည့်ပါ",
@@ -27906,7 +27984,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "အသင်းများ",
     "impostorTextHideBeforePass": "စက်ပစ္စည်းကို မဖြတ်မီ ကတ်ကို ဝှက်ထားပါ။",
     "impostorTextTapCardPrivately": "၎င်းကို သီးသန့်ဖော်ပြရန် ကတ်ကို တို့ပါ။",
-    "impostorTextTapToReveal": "ဖော်ထုတ်ရန် တို့ပါ။"
+    "impostorTextTapToReveal": "ဖော်ထုတ်ရန် တို့ပါ။",
+    "supportLicenses": "လိုင်စင်များ ကြည့်ရန်"
   },
   "nb": <String, Object>{
     "enterName": "Skriv inn et navn",
@@ -28315,7 +28394,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Lag",
     "impostorTextHideBeforePass": "Skjul kortet før du gir enheten videre.",
     "impostorTextTapCardPrivately": "Trykk på kortet for å se det i skjul.",
-    "impostorTextTapToReveal": "Trykk for å avsløre"
+    "impostorTextTapToReveal": "Trykk for å avsløre",
+    "supportLicenses": "Vis lisenser"
   },
   "ne": <String, Object>{
     "enterName": "कृपया नाम लेख्नुहोस्",
@@ -28723,7 +28803,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "टोलीहरू",
     "impostorTextHideBeforePass": "यन्त्र पास गर्नु अघि कार्ड लुकाउनुहोस्।",
     "impostorTextTapCardPrivately": "यसलाई निजी रूपमा प्रकट गर्न कार्डमा ट्याप गर्नुहोस्।",
-    "impostorTextTapToReveal": "प्रकट गर्न ट्याप गर्नुहोस्"
+    "impostorTextTapToReveal": "प्रकट गर्न ट्याप गर्नुहोस्",
+    "supportLicenses": "इजाजतपत्रहरू हेर्नुहोस्"
   },
   "nl": <String, Object>{
     "enterName": "Voer een naam in",
@@ -29133,10 +29214,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Teams",
     "impostorTextHideBeforePass": "Verberg de kaart voordat je het toestel doorgeeft.",
     "impostorTextTapCardPrivately": "Tik op de kaart om deze alleen voor jezelf te bekijken.",
-    "impostorTextTapToReveal": "Tik om te onthullen"
+    "impostorTextTapToReveal": "Tik om te onthullen",
+    "supportLicenses": "Licenties bekijken"
   },
   "nl_BE": <String, Object>{
-    "adultWarning": "Deze app bevat volwassen thema's en verwijzingen naar alcohol. Alleen bedoeld voor meerderjarigen"
+    "adultWarning": "Deze app bevat volwassen thema's en verwijzingen naar alcohol. Alleen bedoeld voor meerderjarigen",
+    "supportLicenses": "Licenties bekijken"
   },
   "nn": <String, Object>{
     "enterName": "Skriv inn eit namn",
@@ -29541,7 +29624,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Lag",
     "impostorTextHideBeforePass": "Skjul kortet før du gir eininga vidare.",
     "impostorTextTapCardPrivately": "Trykk på kortet for å sjå det i skjul.",
-    "impostorTextTapToReveal": "Trykk for å avsløra"
+    "impostorTextTapToReveal": "Trykk for å avsløra",
+    "supportLicenses": "Vis lisensar"
   },
   "or": <String, Object>{
     "enterName": "ଦୟାକରି ଗୋଟିଏ ନାମ ଲେଖନ୍ତୁ",
@@ -29947,7 +30031,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ଦଳଗୁଡ଼ିକ",
     "impostorTextHideBeforePass": "ଡିଭାଇସ୍ ପାସ୍ କରିବା ପୂର୍ବରୁ କାର୍ଡ ଲୁଚାନ୍ତୁ |",
     "impostorTextTapCardPrivately": "ଏହାକୁ ବ୍ୟକ୍ତିଗତ ଭାବରେ ପ୍ରକାଶ କରିବାକୁ କାର୍ଡ ଟ୍ୟାପ୍ କରନ୍ତୁ |",
-    "impostorTextTapToReveal": "ପ୍ରକାଶ କରିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ |"
+    "impostorTextTapToReveal": "ପ୍ରକାଶ କରିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ |",
+    "supportLicenses": "ଲାଇସେନ୍ସଗୁଡ଼ିକ ଦେଖନ୍ତୁ"
   },
   "pa_Arab_PK": <String, Object>{
     "enterName": "مہربانی کرکے ناں درج کرو",
@@ -30353,7 +30438,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ٹیماں",
     "impostorTextHideBeforePass": "ڈواایس نوں پاس کرن توں پہلاں کارڈ نوں لکااو۔",
     "impostorTextTapCardPrivately": "کارڈ نوں نجی تور 'تے پرگٹ کرن لئی ٹےپ کرو۔",
-    "impostorTextTapToReveal": "پرگٹ کرن لئی ٹےپ کرو"
+    "impostorTextTapToReveal": "پرگٹ کرن لئی ٹےپ کرو",
+    "supportLicenses": "لائسنس ویکھو"
   },
   "pa": <String, Object>{
     "enterName": "ਕਿਰਪਾ ਕਰਕੇ ਨਾਮ ਦਰਜ ਕਰੋ",
@@ -30758,7 +30844,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ਟੀਮਾਂ",
     "impostorTextHideBeforePass": "ਡਿਵਾਈਸ ਨੂੰ ਪਾਸ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਕਾਰਡ ਨੂੰ ਲੁਕਾਓ।",
     "impostorTextTapCardPrivately": "ਕਾਰਡ ਨੂੰ ਨਿੱਜੀ ਤੌਰ 'ਤੇ ਪ੍ਰਗਟ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ।",
-    "impostorTextTapToReveal": "ਪ੍ਰਗਟ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ"
+    "impostorTextTapToReveal": "ਪ੍ਰਗਟ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ",
+    "supportLicenses": "ਲਾਇਸੈਂਸ ਵੇਖੋ"
   },
   "pcm": <String, Object>{
     "enterName": "Abeg put name",
@@ -31163,7 +31250,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Teams",
     "impostorTextHideBeforePass": "Hide the card before you pass the phone.",
     "impostorTextTapCardPrivately": "Tap the card to see am where others no fit look.",
-    "impostorTextTapToReveal": "Tap to see am"
+    "impostorTextTapToReveal": "Tap to see am",
+    "supportLicenses": "See di laisens dem"
   },
   "pl": <String, Object>{
     "enterName": "Wpisz imię",
@@ -31595,7 +31683,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Drużyny",
     "impostorTextHideBeforePass": "Ukryj kartę przed podaniem urządzenia.",
     "impostorTextTapCardPrivately": "Stuknij kartę, aby odsłonić ją prywatnie.",
-    "impostorTextTapToReveal": "Kliknij, aby odsłonić"
+    "impostorTextTapToReveal": "Kliknij, aby odsłonić",
+    "supportLicenses": "Wyświetl licencje"
   },
   "ps": <String, Object>{
     "enterName": "مهرباني وکړه یو نوم ولیکه",
@@ -31996,7 +32085,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ډلې",
     "impostorTextHideBeforePass": "د وسیلې تیریدو دمخه کارت پټ کړئ.",
     "impostorTextTapCardPrivately": "په شخصي توګه د ښکاره کولو لپاره کارت ټایپ کړئ.",
-    "impostorTextTapToReveal": "د ښکاره کولو لپاره ټایپ کړئ"
+    "impostorTextTapToReveal": "د ښکاره کولو لپاره ټایپ کړئ",
+    "supportLicenses": "جوازونه وګورئ"
   },
   "pt": <String, Object>{
     "enterName": "Por favor, introduza um nome",
@@ -32394,7 +32484,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Equipas",
     "impostorTextHideBeforePass": "Esconde a carta antes de passares o dispositivo.",
     "impostorTextTapCardPrivately": "Toca na carta para a veres em privado.",
-    "impostorTextTapToReveal": "Toca para revelar"
+    "impostorTextTapToReveal": "Toca para revelar",
+    "supportLicenses": "Ver licenças"
   },
   "pt_BR": <String, Object>{
     "enterName": "Por favor, insira um nome",
@@ -32451,7 +32542,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Times",
     "impostorTextHideBeforePass": "Esconda a carta antes de passar o celular.",
     "impostorTextTapCardPrivately": "Toque na carta para vê-la em particular.",
-    "impostorTextTapToReveal": "Toque para revelar"
+    "impostorTextTapToReveal": "Toque para revelar",
+    "supportLicenses": "Ver licenças"
   },
   "qu": <String, Object>{
     "enterName": "Ama hina kaspa huk sutita qillqay",
@@ -32865,7 +32957,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Equipokuna",
     "impostorTextHideBeforePass": "Tarjetata pakay manaraq aparatota pasashaspa.",
     "impostorTextTapCardPrivately": "Tarjetata ñit’iy sapallaykipi rikuchinaykipaq.",
-    "impostorTextTapToReveal": "Rikuchinaykipaq ñitiy"
+    "impostorTextTapToReveal": "Rikuchinaykipaq ñitiy",
+    "supportLicenses": "Saqillaykunata qhaway"
   },
   "rm": <String, Object>{
     "enterName": "Endatescha per plaschair in num",
@@ -33271,7 +33364,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Equipas",
     "impostorTextHideBeforePass": "Zuppa la carta avant che dar vinavant l'apparat.",
     "impostorTextTapCardPrivately": "Tippa sin la charta per scuvrir ella mo per tai.",
-    "impostorTextTapToReveal": "Tippar per scuvrir"
+    "impostorTextTapToReveal": "Tippar per scuvrir",
+    "supportLicenses": "Mussar las licenzas"
   },
   "ro": <String, Object>{
     "enterName": "Introdu un nume",
@@ -33690,7 +33784,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Echipe",
     "impostorTextHideBeforePass": "Ascundeți cardul înainte de a trece pe lângă dispozitiv.",
     "impostorTextTapCardPrivately": "Atinge cardul pentru a-l dezvălui în mod privat.",
-    "impostorTextTapToReveal": "Atingeți pentru a dezvălui"
+    "impostorTextTapToReveal": "Atingeți pentru a dezvălui",
+    "supportLicenses": "Vezi licențele"
   },
   "ru": <String, Object>{
     "enterName": "Введите имя",
@@ -34127,7 +34222,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Команды",
     "impostorTextHideBeforePass": "Скройте карточку, прежде чем передавать телефон.",
     "impostorTextTapCardPrivately": "Коснитесь карточки, чтобы увидеть её содержимое без посторонних.",
-    "impostorTextTapToReveal": "Нажмите, чтобы открыть"
+    "impostorTextTapToReveal": "Нажмите, чтобы открыть",
+    "supportLicenses": "Просмотреть лицензии"
   },
   "rw": <String, Object>{
     "enterName": "Andika izina",
@@ -34532,7 +34628,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Amakipe",
     "impostorTextHideBeforePass": "Hisha ikarita mbere yo kunyuza igikoresho.",
     "impostorTextTapCardPrivately": "Kanda ikarita kugirango uyigaragaze wenyine.",
-    "impostorTextTapToReveal": "Kanda kugirango uhishure"
+    "impostorTextTapToReveal": "Kanda kugirango uhishure",
+    "supportLicenses": "Reba impushya"
   },
   "sd": <String, Object>{
     "enterName": "مهرباني ڪري نالو داخل ڪريو",
@@ -34932,7 +35029,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ٽيمون",
     "impostorTextHideBeforePass": "ڊوائيس کي پاس ڪرڻ کان اڳ ڪارڊ لڪايو.",
     "impostorTextTapCardPrivately": "ان کي ذاتي طور تي ظاهر ڪرڻ لاءِ ڪارڊ تي ٽيپ ڪريو.",
-    "impostorTextTapToReveal": "ظاهر ڪرڻ لاءِ ٽيپ ڪريو"
+    "impostorTextTapToReveal": "ظاهر ڪرڻ لاءِ ٽيپ ڪريو",
+    "supportLicenses": "لائسنس ڏسو"
   },
   "shn": <String, Object>{
     "enterName": "ၶႅၼ်းတေႃႈသႂ်ႇၸိုဝ်ႈ",
@@ -35344,7 +35442,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ၸုမ်း",
     "impostorTextHideBeforePass": "ၵွၼ်ႇပႆႇပူၼ်ႉၶိူင်ႈၼၼ်ႉ ႁႂ်ႈလပ်ႉၶႅပ်း။",
     "impostorTextTapCardPrivately": "ၼဵၵ်းတီႈၶႅပ်းၼၼ်ႉ ႁႂ်ႈပိုတ်ႇၼႄ သုၼ်ႇတူဝ်။",
-    "impostorTextTapToReveal": "ၼဵၵ်းတႃႇပိုတ်ႇၼႄ"
+    "impostorTextTapToReveal": "ၼဵၵ်းတႃႇပိုတ်ႇၼႄ",
+    "supportLicenses": "တူၺ်းဝႂ်"
   },
   "si": <String, Object>{
     "enterName": "කරුණාකර නමක් ඇතුළත් කරන්න",
@@ -35753,7 +35852,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "කණ්ඩායම්",
     "impostorTextHideBeforePass": "උපාංගය පසුකර යාමට පෙර කාඩ්පත සඟවන්න.",
     "impostorTextTapCardPrivately": "එය පුද්ගලිකව හෙළි කිරීමට කාඩ්පත තට්ටු කරන්න.",
-    "impostorTextTapToReveal": "හෙළි කිරීමට තට්ටු කරන්න"
+    "impostorTextTapToReveal": "හෙළි කිරීමට තට්ටු කරන්න",
+    "supportLicenses": "බලපත්‍ර බලන්න"
   },
   "sk": <String, Object>{
     "enterName": "Zadajte meno",
@@ -36168,7 +36268,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Tímy",
     "impostorTextHideBeforePass": "Pred prechodom cez zariadenie kartu skryte.",
     "impostorTextTapCardPrivately": "Klepnutím na kartu ju odkryjete súkromne.",
-    "impostorTextTapToReveal": "Klepnutím zobrazíte"
+    "impostorTextTapToReveal": "Klepnutím zobrazíte",
+    "supportLicenses": "Zobraziť licencie"
   },
   "sl": <String, Object>{
     "enterName": "Vnesite ime",
@@ -36600,7 +36701,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Ekipe",
     "impostorTextHideBeforePass": "Skrijte kartico, preden greste mimo naprave.",
     "impostorTextTapCardPrivately": "Tapnite kartico, da jo razkrijete zasebno.",
-    "impostorTextTapToReveal": "Tapnite za razkritje"
+    "impostorTextTapToReveal": "Tapnite za razkritje",
+    "supportLicenses": "Prikaži licence"
   },
   "so": <String, Object>{
     "enterName": "Fadlan geli magac",
@@ -37023,7 +37125,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Kooxo",
     "impostorTextHideBeforePass": "Qari kaarka ka hor intaadan gudbin qalabka.",
     "impostorTextTapCardPrivately": "Taabo kaadhka si aad si gaar ah ugu muujiso.",
-    "impostorTextTapToReveal": "Taabo si aad u muujiso"
+    "impostorTextTapToReveal": "Taabo si aad u muujiso",
+    "supportLicenses": "Eeg shatiyada"
   },
   "sq": <String, Object>{
     "enterName": "Të lutem, shkruaj një emër",
@@ -37433,7 +37536,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Ekipet",
     "impostorTextHideBeforePass": "Fshehni kartën përpara se të kaloni pajisjen.",
     "impostorTextTapCardPrivately": "Prekni kartën për ta zbuluar privatisht.",
-    "impostorTextTapToReveal": "Trokit për të zbuluar"
+    "impostorTextTapToReveal": "Trokit për të zbuluar",
+    "supportLicenses": "Shiko licencat"
   },
   "sr": <String, Object>{
     "enterName": "Унесите име",
@@ -37847,7 +37951,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Тимови",
     "impostorTextHideBeforePass": "Сакријте картицу пре него што прођете кроз уређај.",
     "impostorTextTapCardPrivately": "Додирните картицу да бисте је приватно открили.",
-    "impostorTextTapToReveal": "Додирните да бисте открили"
+    "impostorTextTapToReveal": "Додирните да бисте открили",
+    "supportLicenses": "Прикажи лиценце"
   },
   "sr_Latn": <String, Object>{
     "enterName": "Unesite ime",
@@ -38258,7 +38363,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Timovi",
     "impostorTextHideBeforePass": "Sakrijte karticu pre nego što prođete kroz uređaj.",
     "impostorTextTapCardPrivately": "Dodirnite karticu da biste je privatno otkrili.",
-    "impostorTextTapToReveal": "Dodirnite da biste otkrili"
+    "impostorTextTapToReveal": "Dodirnite da biste otkrili",
+    "supportLicenses": "Prikaži licence"
   },
   "sv": <String, Object>{
     "enterName": "Ange ett namn",
@@ -38661,7 +38767,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Lag",
     "impostorTextHideBeforePass": "Dölj kortet innan du lämnar över mobilen.",
     "impostorTextTapCardPrivately": "Tryck på kortet för att visa det privat.",
-    "impostorTextTapToReveal": "Tryck för att visa"
+    "impostorTextTapToReveal": "Tryck för att visa",
+    "supportLicenses": "Visa licenser"
   },
   "sw": <String, Object>{
     "enterName": "Tafadhali weka jina",
@@ -39074,7 +39181,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Timu",
     "impostorTextHideBeforePass": "Ficha kadi kabla ya kupitisha kifaa.",
     "impostorTextTapCardPrivately": "Gonga kadi ili kuifichua kwa faragha.",
-    "impostorTextTapToReveal": "Gusa ili kufichua"
+    "impostorTextTapToReveal": "Gusa ili kufichua",
+    "supportLicenses": "Tazama leseni"
   },
   "ta": <String, Object>{
     "enterName": "தயவுசெய்து ஒரு பெயரை உள்ளிடுங்கள்",
@@ -39496,7 +39604,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "அணிகள்",
     "impostorTextHideBeforePass": "சாதனத்தைக் கடந்து செல்லும் முன் அட்டையை மறைக்கவும்.",
     "impostorTextTapCardPrivately": "தனிப்பட்ட முறையில் வெளிப்படுத்த கார்டைத் தட்டவும்.",
-    "impostorTextTapToReveal": "வெளிப்படுத்த தட்டவும்"
+    "impostorTextTapToReveal": "வெளிப்படுத்த தட்டவும்",
+    "supportLicenses": "உரிமங்களைப் பார்க்கவும்"
   },
   "te": <String, Object>{
     "enterName": "దయచేసి పేరు నమోదు చేయండి",
@@ -39907,7 +40016,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "జట్లు",
     "impostorTextHideBeforePass": "పరికరాన్ని దాటే ముందు కార్డ్‌ను దాచండి.",
     "impostorTextTapCardPrivately": "కార్డ్‌ని ప్రైవేట్‌గా బహిర్గతం చేయడానికి దాన్ని నొక్కండి.",
-    "impostorTextTapToReveal": "బహిర్గతం చేయడానికి నొక్కండి"
+    "impostorTextTapToReveal": "బహిర్గతం చేయడానికి నొక్కండి",
+    "supportLicenses": "లైసెన్స్‌లను చూడండి"
   },
   "tg": <String, Object>{
     "enterName": "Номро ворид кунед",
@@ -40322,7 +40432,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Дастаҳо",
     "impostorTextHideBeforePass": "Пеш аз гузаштан аз дастгоҳ кортро пинҳон кунед.",
     "impostorTextTapCardPrivately": "Кортро клик кунед, то онро ба таври хусусӣ ошкор созед.",
-    "impostorTextTapToReveal": "Барои ошкор кардан клик кунед"
+    "impostorTextTapToReveal": "Барои ошкор кардан клик кунед",
+    "supportLicenses": "Дидани иҷозатномаҳо"
   },
   "th": <String, Object>{
     "enterName": "กรุณาใส่ชื่อ",
@@ -40719,7 +40830,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ทีม",
     "impostorTextHideBeforePass": "ซ่อนการ์ดก่อนผ่านเครื่อง",
     "impostorTextTapCardPrivately": "แตะการ์ดเพื่อเปิดเผยเป็นการส่วนตัว",
-    "impostorTextTapToReveal": "แตะเพื่อเปิดเผย"
+    "impostorTextTapToReveal": "แตะเพื่อเปิดเผย",
+    "supportLicenses": "ดูสัญญาอนุญาต"
   },
   "ti": <String, Object>{
     "enterName": "በጃኹም ስም ኣእትዉ",
@@ -41108,7 +41220,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ጋንታታት",
     "impostorTextHideBeforePass": "ቅድሚ ነቲ መሳርሒ ምሕላፍካ ነቲ ካርድ ሓብኦ።",
     "impostorTextTapCardPrivately": "ነቲ ካርድ ብምጥዋቕ ብብሕቲ ክትገልጾ።",
-    "impostorTextTapToReveal": "ንምግላጽ ጠውቕ"
+    "impostorTextTapToReveal": "ንምግላጽ ጠውቕ",
+    "supportLicenses": "ፍቓዳት ርአ"
   },
   "tk": <String, Object>{
     "enterName": "Ady giriz",
@@ -41510,7 +41623,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Toparlar",
     "impostorTextHideBeforePass": "Enjamdan geçmezden ozal kartany gizläň.",
     "impostorTextTapCardPrivately": "Şahsy maglumatlary açmak üçin karta basyň.",
-    "impostorTextTapToReveal": "Açmak üçin basyň"
+    "impostorTextTapToReveal": "Açmak üçin basyň",
+    "supportLicenses": "Ygtyýarnamalary gör"
   },
   "tr": <String, Object>{
     "enterName": "Lütfen bir ad girin",
@@ -41918,7 +42032,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Takımlar",
     "impostorTextHideBeforePass": "Cihazı geçmeden önce kartı saklayın.",
     "impostorTextTapCardPrivately": "Özel olarak ortaya çıkarmak için karta dokunun.",
-    "impostorTextTapToReveal": "Ortaya çıkarmak için dokunun"
+    "impostorTextTapToReveal": "Ortaya çıkarmak için dokunun",
+    "supportLicenses": "Lisansları görüntüle"
   },
   "uk": <String, Object>{
     "enterName": "Введіть ім'я",
@@ -42352,7 +42467,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Команди",
     "impostorTextHideBeforePass": "Сховайте картку, перш ніж передати пристрій.",
     "impostorTextTapCardPrivately": "Торкніться картки, щоб відкрити її приватно.",
-    "impostorTextTapToReveal": "Торкніться, щоб відкрити"
+    "impostorTextTapToReveal": "Торкніться, щоб відкрити",
+    "supportLicenses": "Переглянути ліцензії"
   },
   "ur": <String, Object>{
     "enterName": "براہِ کرم ایک نام درج کریں",
@@ -42760,7 +42876,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "ٹیمیں",
     "impostorTextHideBeforePass": "ڈیوائس کو پاس کرنے سے پہلے کارڈ چھپائیں۔",
     "impostorTextTapCardPrivately": "کارڈ کو نجی طور پر ظاہر کرنے کے لیے اسے تھپتھپائیں۔",
-    "impostorTextTapToReveal": "ظاہر کرنے کے لیے تھپتھپائیں۔"
+    "impostorTextTapToReveal": "ظاہر کرنے کے لیے تھپتھپائیں۔",
+    "supportLicenses": "لائسنس دیکھیں"
   },
   "uz": <String, Object>{
     "enterName": "Iltimos, ism kiriting",
@@ -43176,7 +43293,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Jamoalar",
     "impostorTextHideBeforePass": "Hide the card before passing the device.",
     "impostorTextTapCardPrivately": "Tap the card to reveal it privately.",
-    "impostorTextTapToReveal": "Ochish uchun bosing"
+    "impostorTextTapToReveal": "Ochish uchun bosing",
+    "supportLicenses": "Litsenziyalarni ko‘rish"
   },
   "vi": <String, Object>{
     "enterName": "Vui lòng nhập tên",
@@ -43584,7 +43702,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Đội",
     "impostorTextHideBeforePass": "Giấu thẻ trước khi đưa thiết bị.",
     "impostorTextTapCardPrivately": "Nhấn vào thẻ để tiết lộ nó một cách riêng tư.",
-    "impostorTextTapToReveal": "Nhấn để tiết lộ"
+    "impostorTextTapToReveal": "Nhấn để tiết lộ",
+    "supportLicenses": "Xem giấy phép"
   },
   "yo": <String, Object>{
     "enterName": "Jọ̀wọ́ tẹ orúkọ kan",
@@ -43990,7 +44109,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Àwọn ẹgbẹ́",
     "impostorTextHideBeforePass": "Tọju kaadi ṣaaju ki o to kọja ẹrọ naa.",
     "impostorTextTapCardPrivately": "Fọwọ ba kaadi lati fi han ni ikọkọ.",
-    "impostorTextTapToReveal": "Fọwọ ba lati ṣafihan"
+    "impostorTextTapToReveal": "Fọwọ ba lati ṣafihan",
+    "supportLicenses": "Wo àwọn ìwé-àṣẹ"
   },
   "yue": <String, Object>{
     "enterName": "請輸入名",
@@ -44372,7 +44492,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "隊伍",
     "impostorTextHideBeforePass": "喺傳送裝置之前隱藏張卡。",
     "impostorTextTapCardPrivately": "㩒一下張卡就可以私下顯示佢。",
-    "impostorTextTapToReveal": "㩒一下就可以顯示"
+    "impostorTextTapToReveal": "㩒一下就可以顯示",
+    "supportLicenses": "查看授權條款"
   },
   "za_CN": <String, Object>{
     "supportOnlineProjects": "Mwngz ndaej bang gou hawj gij gungcanj gou youq vangjluj.",
@@ -44782,7 +44903,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Duivuj",
     "impostorTextTapToReveal": "Diemj daeuj yawj",
     "impostorTextHideBeforePass": "Cangz baiz gonq hawj denva bae.",
-    "impostorTextTapCardPrivately": "Diemj baiz daeuj yawj gag."
+    "impostorTextTapCardPrivately": "Diemj baiz daeuj yawj gag.",
+    "supportLicenses": "Yawj cingjcanq"
   },
   "zh": <String, Object>{
     "enterName": "请输入姓名",
@@ -45164,7 +45286,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "队伍",
     "impostorTextHideBeforePass": "交出设备前，请先隐藏卡牌。",
     "impostorTextTapCardPrivately": "点击卡牌，仅供自己查看。",
-    "impostorTextTapToReveal": "点击查看"
+    "impostorTextTapToReveal": "点击查看",
+    "supportLicenses": "查看许可证"
   },
   "zh_Hant": <String, Object>{
     "enterName": "請輸入姓名",
@@ -45521,7 +45644,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "隊伍",
     "impostorTextHideBeforePass": "交出裝置前，請先隱藏卡牌。",
     "impostorTextTapCardPrivately": "點選卡牌，僅供自己檢視。",
-    "impostorTextTapToReveal": "點選檢視"
+    "impostorTextTapToReveal": "點選檢視",
+    "supportLicenses": "查看授權條款"
   },
   "zu": <String, Object>{
     "enterName": "Sicela ufake igama",
@@ -45940,6 +46064,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "equiposMode": "Amaqembu",
     "impostorTextHideBeforePass": "Fihla ikhadi ngaphambi kokudlulisa idivayisi.",
     "impostorTextTapCardPrivately": "Thepha ikhadi ukuze ukuveze ngasese.",
-    "impostorTextTapToReveal": "Thepha ukuze uveze"
+    "impostorTextTapToReveal": "Thepha ukuze uveze",
+    "supportLicenses": "Buka amalayisensi"
   }
 };

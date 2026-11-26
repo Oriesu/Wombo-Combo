@@ -543,5 +543,6 @@
   "equiposMode": "སྡེ་ཚན",
   "impostorTextHideBeforePass": "ཐབས་འཕྲུལ་འདི་མ་སྤྲོད་པའི་ཧེ་མ་ ཤོག་བྱང་འདི་སྦ་བཞག།",
   "impostorTextTapCardPrivately": "སྒེར་གྱི་ཐོག་ལས་གསལ་སྟོན་འབད་ནི་ལུ་ ཤོག་བྱང་འདི་ཨེབ་གཏང་།",
-  "impostorTextTapToReveal": "གསལ་སྟོན་འབད་ནི་ལུ་ཨེབ་གཏང་།"
+  "impostorTextTapToReveal": "གསལ་སྟོན་འབད་ནི་ལུ་ཨེབ་གཏང་།",
+  "supportLicenses": "ཆོག་ཐམ་ཚུ་བལྟ།"
 }

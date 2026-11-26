@@ -198,7 +198,7 @@ class _SupportOverlay extends StatelessWidget {
                       TextButton.icon(
                         onPressed: () => _openLink(context, _licensesUrl),
                         icon: Icon(Icons.description_outlined, size: LayoutMetrics.icon(context, 23)),
-                        label: Text(MaterialLocalizations.of(context).viewLicensesButtonLabel),
+                        label: Text(context.l10n.supportLicenses),
                         style: TextButton.styleFrom(
                           foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white
                         )

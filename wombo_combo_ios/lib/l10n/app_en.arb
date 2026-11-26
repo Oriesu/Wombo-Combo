@@ -582,5 +582,6 @@
   "achievementDescription_christmas_list_switch": "Move a player between Santa's nice and naughty lists during Christmas.",
   "achievementTitle_easter_eggs": "Easter: Egg Hunter",
   "achievementDescription_easter_eggs": "Find all seven hidden eggs during Easter.",
-  "achievementEasterEgg": "Hidden Easter egg"
+  "achievementEasterEgg": "Hidden Easter egg",
+  "supportLicenses": "View licenses"
 }

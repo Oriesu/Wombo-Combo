@@ -1,6 +1,6 @@
 # Architecture and platform integration
 
-Wombo Combo has four independently buildable Flutter applications, not one shared Dart package. Keep equivalent features, assets, locale catalogs and stable progress keys aligned while preserving native differences.
+Wombo Combo has four independently buildable Flutter applications, not one shared Dart package. Each application has 125 UI ARB catalogs and 227 game-data JSON cultural blocks; these are different layers and neither count equals a number of distinct languages. Keep equivalent features, assets, locale catalogs and stable progress keys aligned while preserving native differences.
 
 | Application | Role |
 | --- | --- |

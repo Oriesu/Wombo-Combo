@@ -566,5 +566,6 @@
   "achievementDescription_christmas_list_switch": "Canvia un jugador entre les llistes dels nens bons i dolents del Pare Noel durant Nadal.",
   "achievementTitle_easter_eggs": "Pasqua: Caçador d'ous",
   "achievementDescription_easter_eggs": "Troba els set ous amagats durant Pasqua.",
-  "achievementEasterEgg": "Ou de Pasqua amagat"
+  "achievementEasterEgg": "Ou de Pasqua amagat",
+  "supportLicenses": "Mostra les llicències"
 }

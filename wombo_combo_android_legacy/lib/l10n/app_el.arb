@@ -566,5 +566,6 @@
   "achievementDescription_christmas_list_switch": "Μετέφερε έναν παίκτη μεταξύ των λιστών καλών και άτακτων παιδιών του Άγιου Βασίλη τα Χριστούγεννα.",
   "achievementTitle_easter_eggs": "Πάσχα: Κυνήγι αυγών",
   "achievementDescription_easter_eggs": "Βρες και τα επτά κρυμμένα πασχαλινά αυγά.",
-  "achievementEasterEgg": "Κρυμμένο πασχαλινό αυγό"
+  "achievementEasterEgg": "Κρυμμένο πασχαλινό αυγό",
+  "supportLicenses": "Προβολή αδειών"
 }

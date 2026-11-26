@@ -579,5 +579,6 @@
   "achievementDescription_christmas_list_switch": "Cambia a un jugador entre las listas de niños buenos y malos de Santa durante Navidad.",
   "achievementTitle_easter_eggs": "Pascua: Cazador de huevos",
   "achievementDescription_easter_eggs": "Encuentra los siete huevos escondidos durante Pascua.",
-  "achievementEasterEgg": "Huevo de Pascua escondido"
+  "achievementEasterEgg": "Huevo de Pascua escondido",
+  "supportLicenses": "Ver licencias"
 }

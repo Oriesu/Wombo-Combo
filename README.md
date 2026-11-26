@@ -44,6 +44,10 @@ All validation runs locally on the development machines. Run the relevant local 
 
 Signing credentials, machine-specific settings and compiled release artifacts belong in local storage, not in Git. Release artifacts are collected in the ignored `releases/` directory and may optionally be published to the rolling GitHub Release using `--release`.
 
+## Localization
+
+Each application has 125 UI ARB catalogs and 227 game-content JSON cultural blocks. Cultural blocks adapt regional references in game phrases; neither number is a count of distinct languages. See [UI localization](docs/ui-localization.md) and [game localization](docs/game-localization.md).
+
 ## License and contributions
 
 See [Licenses, credits and third-party acknowledgements](CREDITS.md) and the [media provenance and redistribution review](docs/asset-licenses.md) for the current status of project artwork and audio.

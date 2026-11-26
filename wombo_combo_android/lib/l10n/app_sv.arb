@@ -566,5 +566,6 @@
   "achievementDescription_christmas_list_switch": "Flytta en spelare mellan tomtens listor över snälla och stygga barn under julen.",
   "achievementTitle_easter_eggs": "Påsk: Äggjägaren",
   "achievementDescription_easter_eggs": "Hitta alla sju gömda påskägg.",
-  "achievementEasterEgg": "Gömt påskägg"
+  "achievementEasterEgg": "Gömt påskägg",
+  "supportLicenses": "Visa licenser"
 }

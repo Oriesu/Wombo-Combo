@@ -1,6 +1,6 @@
 # Game localization and linguistic quality
 
-Game content is localized independently of interface text. Each application stores `assets/i18n/game_data_*.json` catalogs. Locale identifiers distinguish languages, scripts and regional varieties. Review all four application copies; do not assume every section is identical between platforms. The interface catalog is documented in [UI localization](ui-localization.md).
+Game content is localized independently of interface text. Each application stores `assets/i18n/game_data_*.json` catalogs. There are 227 game-data JSON catalogs per application: cultural content blocks for adapting references in prompts, not 227 distinct languages. Locale identifiers distinguish languages, scripts and regional varieties. UI text is handled separately by 125 ARB catalogs per application, including regional and script variants. Review all four application copies; do not assume every section is identical between platforms. The interface catalog is documented in [UI localization](ui-localization.md).
 
 ## Translation principles
 

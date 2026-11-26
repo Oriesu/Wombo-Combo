@@ -21,7 +21,7 @@ Five binaries: android.aab, android.apk, android_legacy.aab, android_legacy.apk,
 | Expanded achievement catalog and Explorer | Local source present; run registry and progress checks |
 | Google Play achievements | Verify remote IDs, XP allocation, 512 × 512 icons and synchronization |
 | Easter collection | All seven images imported and renamed in all four applications; seven existing fallback targets. Register assets, assign images and verify final visual placement and collection behavior. |
-| Translation quality | Structural and linguistic reviews separate; continue locale review |
+| Translation quality | 125 UI ARB catalogs and 227 game-data cultural JSON blocks per platform, not counts of distinct languages; continue linguistic review separately |
 | Play automatic translations | Complete: maintainer confirms acceptance on 2026-11-26 of the previously rejected bn, cs, da, fi, hu, ja, lt, ml, fa, pt, sv and tr. No outstanding correction or acceptance check for that rejection. |
 | Android build codes | Reported code 85 already used; choose unused codes |
 | iOS | Bootstrap/locale hook exists; verify actual IPA plist, orientation, SDK, signatures and submission |

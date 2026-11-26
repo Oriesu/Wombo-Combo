@@ -32,5 +32,6 @@
         "type": "int"
       }
     }
-  }
+  },
+  "supportLicenses": "Ver licencias"
 }

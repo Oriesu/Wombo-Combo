@@ -566,5 +566,6 @@
   "achievementDescription_christmas_list_switch": "Sposta un giocatore tra le liste dei bambini buoni e cattivi di Babbo Natale durante Natale.",
   "achievementTitle_easter_eggs": "Pasqua: Caccia alle uova",
   "achievementDescription_easter_eggs": "Trova tutte e sette le uova nascoste durante Pasqua.",
-  "achievementEasterEgg": "Uovo di Pasqua nascosto"
+  "achievementEasterEgg": "Uovo di Pasqua nascosto",
+  "supportLicenses": "Visualizza licenze"
 }
