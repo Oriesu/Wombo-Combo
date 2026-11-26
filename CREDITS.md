@@ -1,4 +1,6 @@
-# Credits and third-party acknowledgements
+# Licenses, credits and third-party acknowledgements
+
+This is the central reference linked from the application's localized licenses button. See the [project source-available license](LICENSE) for the original project materials, the [media provenance register](docs/asset-licenses.md) for separate asset terms and the license notices distributed with the application. The in-app About dialog retains local author credits and Flutter's dependency license viewer.
 
 ## Roulette animation
 
@@ -54,4 +56,4 @@ The credits in this file do not imply endorsement by the named authors or provid
 
 ## Selected Easter artwork
 
-Six images are reported to originate from [Openclipart](https://openclipart.org/share), and one is AI-generated. The seven selected images are present in each application's `assets/eventos/pascua/` directory as `huevo1.webp` through `huevo7.webp`. The specific source URLs and mapping of the AI-generated file remain unverified; the original filenames are preserved in the media register. See [the media register](docs/asset-licenses.md). The maintainer elected to retain only the known avatar author credits; removed listings and attribution alone do not establish redistribution rights.
+Six images (`huevo2.webp` through `huevo7.webp`) originate from [Openclipart](https://openclipart.org/share), confirmed by the maintainer. Openclipart's [licensing FAQ](https://openclipart.org/faq) states that uploaded clipart is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); attribution is not required. `huevo1.webp` is an AI-generated Wikipedia-inspired puzzle egg, confirmed by the maintainer and identified in the supplied images. It is not sourced from Wikimedia Commons or represented as official Wikipedia artwork. The seven images are present in each application's `assets/eventos/pascua/` directory. Original filenames and available individual source references are preserved in the media register. See [the media register](docs/asset-licenses.md). The maintainer elected to retain only the known avatar author credits; removed listings and attribution alone do not establish redistribution rights.

@@ -67,3 +67,7 @@ Run relevant Flutter tests in all four applications. Check locale selection, fal
 ## Native locale metadata
 
 Preserve native language and regional names in the selector. Native route generation uses each application's tool/generate_native_locale_routes.dart. On iOS, tool/bootstrap_ios.sh installs the Xcode scheme localization hook. From wombo_combo_ios, run `python3 tool/sync_ios_localizations.py --list-locales` to list computed locales without Info.plist; after bootstrap use `python3 tool/sync_ios_localizations.py --check`. The sync derives declarations from JSON catalogs and locale_routes.dart, preserves valid existing locales and adds missing ones. Verify the final IPA's plist on macOS. Store translations and native locale advertising are separate from Flutter's effective translations. The maintainer confirms acceptance of the previously rejected Google Play automatic translations on 2026-11-26; no outstanding correction for that rejection remains.
+
+## Licenses and credits link
+
+The support overlay uses `MaterialLocalizations.of(context).viewLicensesButtonLabel` for the direct link to the repository's CREDITS.md. No new ARB keys or generated translations are required. The Flutter-provided locale/fallback determines the displayed label; local About attribution and the dependency license viewer remain available. The repository link must be accessible without authentication before public release.

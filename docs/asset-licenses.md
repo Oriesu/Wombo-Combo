@@ -11,7 +11,7 @@ Updated 2026-11-25. Based on the maintainer's account of asset origins and curre
 | Halloween spider animations | One AI-generated, second manually edited from first | Reported original; document tool terms and confirm no protected source inputs. |
 | Halloween background | Maintainer's edits of public-domain resources | Reported public-domain inputs; record source links where available. |
 | Christmas garland | [PNGWing](https://www.pngwing.com/es/free-png-cbtfv) | Maintainer reports the specific page states non-commercial use. Replacement planned; not cleared for public redistribution. |
-| assets/eventos/pascua | Six selected Openclipart images (reported CC0), one AI-generated | All seven images tracked in each application; original bytes retained. Individual item URLs and AI-file mapping remain unverified. Gameplay integration pending. |
+| assets/eventos/pascua | Six Openclipart images, CC0 1.0; one AI-generated Wikipedia-inspired image | Origin and AI-file mapping confirmed by maintainer and supplied artwork. [Openclipart licensing FAQ](https://openclipart.org/faq) confirms CC0. All seven images tracked in each application; original bytes retained. Individual item links are optional provenance records; gameplay integration pending. |
 | assets/fichas | Maintainer-created artwork | Original creation confirmed by maintainer. |
 | assets/icons | AI-generated or manually edited emoji-based artwork, original AI images and [Flaticon](https://www.flaticon.es/) derivatives | SVG Repo was ruled out by maintainer. Identify Flaticon-derived icons (including 123 and casino roulette) and resolve redistribution under [terms](https://www.flaticon.es/legal). Unicode symbols are not the same as licensed glyph artwork; confirm source artwork for manually edited emoji images. |
 | assets/memory | AI-generated | Reported original; confirm no protected source inputs. |
@@ -53,7 +53,7 @@ The [free-license certificate](https://www.flaticon.com/license/license.pdf) and
 ## Maintainer decisions (2026-11-26)
 
 - Retain known avatar author credits only. The maintainer reports the remaining seven avatars and other Flaticon derivatives are no longer listed and accepts the residual practical risk for the unknown avatars. This is not confirmation of redistribution permission.
-- Easter selection: all seven original WebP images are now in the four application trees. Six reported Openclipart, one generated with AI; exact item links and AI mapping are not verified. The original bytes and dimensions are retained; the proposed transparent 256 × 256 canvas has not been applied.
+- Easter selection: all seven original WebP images are now in the four application trees. Maintainer confirms six Openclipart images (CC0) and an AI-generated Wikipedia-inspired egg, visually identified as huevo1.webp. The original bytes and dimensions are retained; the proposed transparent 256 × 256 canvas has not been applied.
 - Dice: maintainer confirms the current faces are newly made; replacement closed. Garland remains present and its replacement is pending.
 - No standalone font files were identified in application asset paths in the reviewed tree; dependency or native bundled/runtime fonts still need license inventory. Check actual package versions and generated license notices.
 
@@ -61,16 +61,18 @@ See [Release readiness](release-readiness.md).
 
 ## Easter asset filename register
 
-The seven imported images were renamed in numeric order, without altering their Git blobs. Numbering is a filename convention, not the assignment of collectibles to screens or an identification of the AI-generated file.
+The seven imported images were renamed in numeric order, without altering their Git blobs. Numbering is a filename convention, not the assignment of collectibles to screens. The maintainer's clarification and the supplied artwork identify huevo1.webp as the AI-generated Wikipedia-inspired egg.
 
-| Current filename | Original ZIP filename |
-| --- | --- |
-| `huevo1.webp` | `127999.webp` |
-| `huevo2.webp` | `209562.webp` |
-| `huevo3.webp` | `223333.webp` |
-| `huevo4.webp` | `225445.webp` |
-| `huevo5.webp` | `240208.webp` |
-| `huevo6.webp` | `240920.webp` |
-| `huevo7.webp` | `299042.webp` |
+| Current filename | Original ZIP filename | Origin |
+| --- | --- | --- |
+| `huevo1.webp` | `127999.webp` | AI-generated Wikipedia-inspired design; not a Wikimedia download |
+| `huevo2.webp` | `209562.webp` | Openclipart, CC0 1.0 |
+| `huevo3.webp` | `223333.webp` | Openclipart, CC0 1.0 |
+| `huevo4.webp` | `225445.webp` | Openclipart, CC0 1.0 |
+| `huevo5.webp` | `240208.webp` | [Easter Egg by GDJ](https://openclipart.org/detail/240208/easter-egg), Openclipart, CC0 1.0 |
+| `huevo6.webp` | `240920.webp` | Openclipart, CC0 1.0 |
+| `huevo7.webp` | `299042.webp` | Openclipart, CC0 1.0 |
 
 All four platform directories contain identical copies. The one-time import script has been removed after the successful import.
+
+Openclipart's general CC0 policy and the maintainer's origin confirmation close the Easter source-identification task. Five individual item URLs were not independently retrieved; their original filenames are retained for optional traceability. The Wikipedia-inspired AI image is not claimed to be official, endorsed or subject to Openclipart's CC0 policy; separate third-party trademark or logo rights are not granted by AI generation.

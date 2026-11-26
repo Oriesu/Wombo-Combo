@@ -72,7 +72,7 @@ at paths such as:
 - `assets/eventos/halloween/barajaEsp/1copas.webp`
 - `assets/eventos/halloween/poker/spade-1.webp`
 
-The legacy `assets/eventos/easter_egg.webp` artwork has been removed. Its seven selected replacements (six reported Openclipart CC0 and one AI-generated) are now tracked as `huevo1.webp` through `huevo7.webp` in `assets/eventos/pascua/` in all four applications. The existing collectible logic continues to use the Material `Icons.egg` fallback until the images are registered and integrated. Individual source provenance and AI-file mapping remain unverified.
+The legacy `assets/eventos/easter_egg.webp` artwork has been removed. Its seven selected replacements (six Openclipart CC0 and one AI-generated Wikipedia-inspired image) are now tracked as `huevo1.webp` through `huevo7.webp` in `assets/eventos/pascua/` in all four applications. The existing collectible logic continues to use the Material `Icons.egg` fallback until the images are registered and integrated. The maintainer confirms the six Openclipart origins; huevo1.webp is the AI-generated image. See the [filename and provenance register](asset-licenses.md#easter-asset-filename-register).
 
 `EventAssetBundle` resolves image lookups against the selected event folder
 and falls back to the original asset key if an override does not exist.

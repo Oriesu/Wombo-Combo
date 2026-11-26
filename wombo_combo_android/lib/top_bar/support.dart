@@ -8,6 +8,7 @@ import '../l10n/l10n.dart';
 import 'audio/app_audio_controller.dart';
 
 const _linktreeUrl = 'https://linktr.ee/Oriesu';
+const _licensesUrl = 'https://github.com/Oriesu/Wombo-Combo/blob/main/CREDITS.md';
 const _paypalUrl = 'https://www.paypal.com/qrcodes/p2pqrc/KLRAD9FJ2Y5YY';
 const _buyMeACoffeeUrl = 'https://buymeacoffee.com/oriesu';
 
@@ -190,6 +191,14 @@ class _SupportOverlay extends StatelessWidget {
                         onPressed: () => _showCredits(context),
                         icon: Icon(Icons.info_outline, size: LayoutMetrics.icon(context, 23)),
                         label: Text(MaterialLocalizations.of(context).aboutListTileTitle('Wombo Combo')),
+                        style: TextButton.styleFrom(
+                          foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white
+                        )
+                      ),
+                      TextButton.icon(
+                        onPressed: () => _openLink(context, _licensesUrl),
+                        icon: Icon(Icons.description_outlined, size: LayoutMetrics.icon(context, 23)),
+                        label: Text(MaterialLocalizations.of(context).viewLicensesButtonLabel),
                         style: TextButton.styleFrom(
                           foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white
                         )
