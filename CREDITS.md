@@ -58,6 +58,13 @@ The GNU LGPL and GPL license texts are included in each application's `assets/po
 
 Visual comparison of the supplied 48 faces and reverse with the original sheet confirms the artwork match. The supplied WebP files (70 × 108) were cropped, resized and converted from the sheet; the card artwork is distributed under CC BY-SA 3.0 and excluded from the project's no-sale terms. Attribution and modification notices are included here and in each application's `assets/barajaEsp/NOTICE.txt`. This does not cover audio or seasonal decks.
 
+## Seasonal decks
+
+- Spanish decks by Lascuarenta.es. [Halloween](https://lascuarenta.es/barajas/halloween) and [Baraja Navideña](https://lascuarenta.es/barajas/navidena).
+- Poker decks by Bitwise Gaming. [Halloween Playing Cards](https://bitwisegaming.itch.io/halloween-playing-cards) and [Christmas Playing Cards](https://bitwisegaming.itch.io/christmas-playing-cards).
+
+See [Media provenance](docs/asset-licenses.md) for terms and permission status.
+
 ## Player avatar illustrations
 
 - [Magnific](https://www.flaticon.com/authors/magnific): aguardiente, limoncello, orujo, rum, wine-bottle, vodka, gin-tonic, sangria.

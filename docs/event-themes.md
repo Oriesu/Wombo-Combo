@@ -103,6 +103,6 @@ subject to Android scheduling.
 
 ## Asset maintenance
 
-The four seasonal decks still require provenance or replacement review. Seasonal mechanics can be implemented while their artwork is not cleared for redistribution. Keep the base fallbacks intact and verify asset paths on each platform after import. See [Media provenance](asset-licenses.md).
+The Halloween and Christmas Spanish decks use Lascuarenta.es artwork. The corresponding poker decks use Bitwise Gaming artwork. See [Media provenance](asset-licenses.md) for the applicable terms and outstanding redistribution permissions. Keep the base fallbacks intact and verify asset paths on each platform after import.
 
 Preserve the seven Easter image filenames and collectible IDs across platforms. Register the images, define placement and verify collection and accessibility when integrating the artwork.
