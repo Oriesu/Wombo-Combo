@@ -20,7 +20,7 @@ Preserve JSON keys, section lengths, semantic indices, ordering, placeholder tok
 6. Recheck syntax, section counts, indices, placeholders, duplicate counts and the applicable structural validators.
 7. Track outstanding issues per locale. Do not mark a locale complete without linguistic review of its contents. Reopen review when its catalog changes. Reconcile concurrent edits before writing a review register.
 
-The previously referenced machine-readable review register (auditorias/linguistic-review-status.json) is absent from the reviewed tree. Restore or regenerate a review register before relying on historical locale approval states. These are review records, not fresh verification of the current catalogs. Detailed findings should be maintained as data, not chronological Markdown updates.
+Maintain linguistic review evidence as structured data separate from product documentation. Structural validation and review status do not establish the current linguistic quality of an entire catalog.
 
 ## Anglicisms and code-switching
 
@@ -81,4 +81,4 @@ Source attestations of individual words do not automatically establish grammatic
 
 ## Store and contextual review
 
-Google Play automatic translations are separate from in-app JSON and ARB catalogs. The maintainer confirms that the previously rejected automatic translations have now been accepted (2026-11-26); no repeat correction is planned unless a new store rejection occurs. Resolve any future console errors without deleting game prompts. Review Never Have I Ever in its full Spanish reference context, not isolated machine-translated fragments. Impostor review requires existing natural regional terms, meaningful association and zero normalized collisions; passing structural checks alone is insufficient. Record uncertain languages as pending.
+Google Play automatic translations are separate from in-app JSON and ARB catalogs. Resolve any future console errors without deleting game prompts. Review Never Have I Ever in its full Spanish reference context, not isolated machine-translated fragments. Impostor review requires existing natural regional terms, meaningful association and zero normalized collisions; passing structural checks alone is insufficient. Record uncertain languages as pending.

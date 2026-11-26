@@ -26,7 +26,7 @@ Civilians each receive one common word, infiltrators a related word linked to an
 
 ## Versus
 
-The reviewed challenge enum contains 29 challenges, 13 interactive and 16 external. Keep existing enum ordering and persisted indices stable.
+The challenge enum contains 29 challenges, 13 interactive and 16 external. Keep existing enum ordering and persisted indices stable.
 
 | Interactive | External |
 | --- | --- |
@@ -51,4 +51,4 @@ The direct minigames gallery (games/games_screen.dart) opens interactive games u
 
 ## Events, progression and testing
 
-Seasonal interfaces change artwork and selected rules such as jokers and Christmas team names. Seven Easter collectibles are implemented with fallback icons; the seven replacement WebP images are tracked in all four applications, but visual integration remains pending. See [Event themes](event-themes.md) and [Achievements](achievements.md). Validate player limits, repeated draws, round transitions, saved progress, locale changes, seasonal variations and accessible secret-information handoff on each platform.
+Seasonal interfaces change artwork and selected rules such as jokers and Christmas team names. Seven Easter collectibles use Material egg icons. Seven WebP illustrations are present in all four applications but are not integrated into collectible rendering. See [Event themes](event-themes.md) and [Achievements](achievements.md). Validate player limits, repeated draws, round transitions, saved progress, locale changes, seasonal variations and accessible secret-information handoff on each platform.

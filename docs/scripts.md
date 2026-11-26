@@ -203,4 +203,4 @@ See [Release readiness](release-readiness.md) for source/release versions and un
 
 ## Easter artwork maintenance
 
-The seven Easter images are already tracked in each application's `assets/eventos/pascua/` directory as `huevo1.webp` through `huevo7.webp`. The one-time ZIP importer has been removed. Preserve identical filenames and artwork across the four applications; see the [filename register](asset-licenses.md#easter-asset-filename-register). Visual placement, pubspec declarations and runtime integration are separate tasks.
+The seven Easter images are stored in each application's `assets/eventos/pascua/` directory as `huevo1.webp` through `huevo7.webp`. Preserve identical filenames and artwork across the four applications; see the [filename register](asset-licenses.md#easter-asset-filename-register). Visual placement, pubspec declarations and runtime integration are separate tasks.

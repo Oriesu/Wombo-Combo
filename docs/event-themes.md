@@ -72,7 +72,7 @@ at paths such as:
 - `assets/eventos/halloween/barajaEsp/1copas.webp`
 - `assets/eventos/halloween/poker/spade-1.webp`
 
-The legacy `assets/eventos/easter_egg.webp` artwork has been removed. Its seven selected replacements (six Openclipart CC0 and one AI-generated Wikipedia-inspired image) are now tracked as `huevo1.webp` through `huevo7.webp` in `assets/eventos/pascua/` in all four applications. The existing collectible logic continues to use the Material `Icons.egg` fallback until the images are registered and integrated. The maintainer confirms the six Openclipart origins; huevo1.webp is the AI-generated image. See the [filename and provenance register](asset-licenses.md#easter-asset-filename-register).
+The seven Easter images (six Openclipart CC0 and one AI-generated Wikipedia-inspired image) are stored as `huevo1.webp` through `huevo7.webp` in `assets/eventos/pascua/` in all four applications. Collectible targets currently display Material `Icons.egg`; the images are not yet integrated into their rendering. See the [filename and provenance register](asset-licenses.md#easter-asset-filename-register).
 
 `EventAssetBundle` resolves image lookups against the selected event folder
 and falls back to the original asset key if an override does not exist.
@@ -105,4 +105,4 @@ subject to Android scheduling.
 
 The four seasonal decks and Christmas garland still require provenance or replacement review. Seasonal mechanics can be implemented while their artwork is not cleared for redistribution. Keep the base fallbacks intact and verify asset paths on each platform after import. See [Media provenance](asset-licenses.md) and [Release readiness](release-readiness.md).
 
-The Easter artwork import is complete; its one-time script has been removed. Preserve the seven images and their stable filenames across all platforms. Final placement, asset declarations and the fallback-to-image transition remain separate implementation steps.
+Preserve the seven Easter image filenames and collectible IDs across platforms. Register the images, define placement and verify collection and accessibility when integrating the artwork.

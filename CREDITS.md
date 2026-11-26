@@ -1,6 +1,6 @@
 # Licenses, credits and third-party acknowledgements
 
-This is the single public-facing reference linked by the localized **View licenses** button in Android, Android Legacy, iOS and Web. It collects attribution information and directs readers to the applicable license texts and notices. The support menu links directly here instead of showing an About dialog.
+This is the single public-facing reference linked by the localized **View licenses** button in Android, Android Legacy, iOS and Web. It collects attribution information and directs readers to the applicable license texts and notices. The support menu links directly to this page.
 
 ## License directory
 
@@ -18,7 +18,7 @@ The following copies are retained in the application asset directories, independ
 | iOS | [NOTICE](wombo_combo_ios/assets/poker/NOTICE.txt) | [LGPL](wombo_combo_ios/assets/poker/COPYING.LESSER), [GPL](wombo_combo_ios/assets/poker/COPYING) | [NOTICE](wombo_combo_ios/assets/barajaEsp/NOTICE.txt) |
 | Web | [NOTICE](wombo_combo_web/assets/poker/NOTICE.txt) | [LGPL](wombo_combo_web/assets/poker/COPYING.LESSER), [GPL](wombo_combo_web/assets/poker/COPYING) | [NOTICE](wombo_combo_web/assets/barajaEsp/NOTICE.txt) |
 
-The GitHub page must be accessible without authentication before the replacement menu ships. This directory does not replace license notices that must accompany distributed copies.
+The GitHub page must be accessible without authentication for end-user access. This directory does not replace license notices that must accompany distributed copies.
 
 ## Roulette animation
 
@@ -50,7 +50,7 @@ The author's mandatory standardized attribution (version 3.2), supplied by the m
 
 The 52 standard card faces were converted to 330 × 462 WebP files and renamed. The card artwork is excluded from the Wombo Combo Attribution and No-Sale License and remains subject to LGPL 3.0. This acknowledgement does not cover seasonal decks.
 
-The GNU LGPL and GPL license texts are included in the four applications' `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files; the accompanying `NOTICE.txt` files contain the attribution. The former About dialog has been removed from the four support menus. The author's FAQ permits standardized attribution on the mobile app store information page; retain the full attribution in the applicable Google Play and App Store listings before releasing the replacement menu. For Web, keep the attribution publicly visible and accessible. Store listing updates have not been verified. The original download link above is the selected SVG source-access route and is already included in all four application notices; the documentation task is complete. Maintain free access to the corresponding version 3.2 SVG artwork and provide equivalent access if the link changes. The link and notices are not an independent certification of license compliance. Existing release binaries predate this change.
+The GNU LGPL and GPL license texts are included in each application's `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files; `NOTICE.txt` contains the standardized attribution and SVG download link. The full attribution is included in the mobile store listings according to the maintainer. Web attribution is available on this page when publicly accessible. Maintain free access to the corresponding version 3.2 SVG artwork and provide equivalent access if the link changes. The notices do not independently certify license compliance.
 
 ## Spanish deck
 
@@ -68,7 +68,7 @@ These are the ten source authors identified by the maintainer. The seven remaini
 
 ## Dependencies and fonts
 
-Third-party libraries and fonts retain their own copyright notices and license terms. See the [dependency and font inventory notes](docs/asset-licenses.md). The former About dialog provided Flutter's built-in license viewer; removing that dialog does not remove the obligation to distribute required notices. Verify the actual generated Flutter license asset, bundled font notices and any additional required notices in each final artifact, and provide a user-accessible local notice mechanism where required. The complete dependency/font inventory is not yet verified.
+Third-party libraries and fonts retain their own copyright notices and license terms. See the [dependency and font inventory notes](docs/asset-licenses.md). Required notices must accompany distributed copies, with local user access where required. The complete dependency/font inventory and final artifacts require verification.
 
 ## Other resources
 
@@ -78,4 +78,4 @@ The credits in this file do not imply endorsement by the named authors or provid
 
 ## Selected Easter artwork
 
-Six images (`huevo2.webp` through `huevo7.webp`) originate from [Openclipart](https://openclipart.org/share), confirmed by the maintainer. Openclipart's [licensing FAQ](https://openclipart.org/faq) states that uploaded clipart is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); attribution is not required. `huevo1.webp` is an AI-generated Wikipedia-inspired puzzle egg, confirmed by the maintainer and identified in the supplied images. It is not sourced from Wikimedia Commons or represented as official Wikipedia artwork. The seven images are present in each application's `assets/eventos/pascua/` directory. Original filenames and available individual source references are preserved in the media register. See [the media register](docs/asset-licenses.md). The maintainer elected to retain only the known avatar author credits; removed listings and attribution alone do not establish redistribution rights.
+Six images (`huevo2.webp` through `huevo7.webp`) originate from [Openclipart](https://openclipart.org/share), confirmed by the maintainer. Openclipart's [licensing FAQ](https://openclipart.org/faq) states that uploaded clipart is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); attribution is not required. `huevo1.webp` is an AI-generated Wikipedia-inspired puzzle egg, confirmed by the maintainer and identified in the supplied images. It is not sourced from Wikimedia Commons or represented as official Wikipedia artwork. The seven images are present in each application's `assets/eventos/pascua/` directory. Original filenames and available individual source references are preserved in the media register. See [the media register](docs/asset-licenses.md).

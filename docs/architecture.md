@@ -29,13 +29,13 @@ Paths relative to each application:
 
 ## State and service boundaries
 
-Gameplay uses local player state. Supported prompt pools persist remaining semantic indices to avoid repetition until a cycle is exhausted; preserve pool keys, migrations and ordering. Achievements track progress locally; Android can synchronize configured entries with Play Games. iOS and Web use local tracking. This is not a cross-platform cloud-save guarantee.
+Gameplay uses local player state. Supported prompt pools persist remaining semantic indices to avoid repetition until a cycle is exhausted; preserve pool keys, saved-data compatibility and ordering. Achievements track progress locally; Android can synchronize configured entries with Play Games. iOS and Web use local tracking. This is not a cross-platform cloud-save guarantee.
 
 Interface ARBs and game JSON have separate lookup and review contracts; see [UI localization](ui-localization.md) and [Game localization](game-localization.md). Seasonal overrides fall back to base assets and can change specific game rules; see [Event themes](event-themes.md). Validate [Accessibility](accessibility.md) separately on every platform.
 
 Android home widgets and native actions use generated resources. iOS bootstrap prepares native shortcuts, widget templates and locale synchronization. Web uses browser-compatible services and manifest/icons. Verify actual runtime behavior per platform.
 
-The user-selected bug-report category, optional text, UTC timestamp and diagnostics are serialized for submission or local copying. Supabase Edge Function validates and stores reports using server-side credentials and quota controls. See [Publication security](publication-security.md). Advertising/consent and store configuration must be verified independently; the existence of integration code does not certify deployment, privacy or store compliance.
+The user-selected bug-report category, optional text, UTC timestamp and diagnostics are serialized for submission or local copying. Supabase Edge Function validates and stores reports using server-side credentials and quota controls. See [Backend and distribution safeguards](publication-security.md). Advertising/consent and store configuration must be verified independently; the existence of integration code does not certify deployment, privacy or store compliance.
 
 ## Maintenance
 
