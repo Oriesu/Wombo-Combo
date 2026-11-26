@@ -23,8 +23,7 @@ Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible De
 | --- | --- |
 | Architecture and platform integration | [Architecture](docs/architecture.md) |
 | Mode catalog and game rules | [Game modes](docs/game-modes.md) |
-| Source versions, release artifacts and pending work | [Release readiness](docs/release-readiness.md) |
-| Backend and repository security | [Backend and distribution safeguards](docs/publication-security.md) |
+| Private vulnerability reporting | [Security policy](SECURITY.md) |
 | Licenses, credits and third-party acknowledgements | [Credits and license directory](CREDITS.md) |
 | Media provenance and redistribution | [Asset licenses](docs/asset-licenses.md) |
 | Accessibility and assistive technology | [Accessibility](docs/accessibility.md) |

@@ -8,4 +8,4 @@ Signing keys, local environment files and privileged backend credentials must ne
 
 ## Scope
 
-This policy covers all four applications, native integrations, Web deployment, release binaries and the Supabase bug-report function. The bug-report feature is not a private security-reporting channel. Global storage quotas are not per-user authentication or denial-of-service protection. See [Backend and distribution safeguards](docs/publication-security.md) for the implemented controls and [Release readiness](docs/release-readiness.md) for publication requirements.
+This policy covers all four applications, native integrations, Web deployment, release binaries and the Supabase bug-report function. The bug-report feature is not a private security-reporting channel. Global storage quotas are not per-user authentication or denial-of-service protection. See [Architecture](docs/architecture.md#bug-report-submission) for the submission flow.

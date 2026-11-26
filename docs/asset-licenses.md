@@ -52,7 +52,7 @@ The [free-license certificate](https://www.flaticon.com/license/license.pdf) and
 
 ## Fonts and dependency notices
 
-No standalone font files have been identified in application asset paths. Bundled, native and runtime fonts and dependencies require an inventory of actual versions, license texts and notices. See [Release readiness](release-readiness.md).
+No standalone font files have been identified in application asset paths. Bundled, native and runtime fonts and dependencies require an inventory of actual versions, license texts and notices.
 
 ## Easter asset filename register
 

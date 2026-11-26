@@ -103,6 +103,6 @@ subject to Android scheduling.
 
 ## Asset maintenance
 
-The four seasonal decks and Christmas garland still require provenance or replacement review. Seasonal mechanics can be implemented while their artwork is not cleared for redistribution. Keep the base fallbacks intact and verify asset paths on each platform after import. See [Media provenance](asset-licenses.md) and [Release readiness](release-readiness.md).
+The four seasonal decks and Christmas garland still require provenance or replacement review. Seasonal mechanics can be implemented while their artwork is not cleared for redistribution. Keep the base fallbacks intact and verify asset paths on each platform after import. See [Media provenance](asset-licenses.md).
 
 Preserve the seven Easter image filenames and collectible IDs across platforms. Register the images, define placement and verify collection and accessibility when integrating the artwork.

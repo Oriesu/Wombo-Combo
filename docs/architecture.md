@@ -35,8 +35,16 @@ Interface ARBs and game JSON have separate lookup and review contracts; see [UI 
 
 Android home widgets and native actions use generated resources. iOS bootstrap prepares native shortcuts, widget templates and locale synchronization. Web uses browser-compatible services and manifest/icons. Verify actual runtime behavior per platform.
 
-The user-selected bug-report category, optional text, UTC timestamp and diagnostics are serialized for submission or local copying. Supabase Edge Function validates and stores reports using server-side credentials and quota controls. See [Backend and distribution safeguards](publication-security.md). Advertising/consent and store configuration must be verified independently; the existence of integration code does not certify deployment, privacy or store compliance.
+Advertising, consent and store configuration are managed independently of the application integrations.
+
+## Bug report submission
+
+The four applications serialize the selected report category, optional text, UTC timestamp and diagnostics for submission or local copying. Reports are sent to the Supabase Edge Function `submit-bug-report` with the public client API key. The function uses server-side service-role credentials for inserts. The deployed endpoint uses JWT verification, and browser submissions depend on compatible CORS handling.
+
+The function accepts POST requests with a JSON object, a supported category and a valid UTC timestamp. The body limit is 20,000 bytes and the optional text limit is 1,000 characters. A successful insert returns HTTP 201. An invalid payload returns HTTP 400 and an oversized body returns HTTP 413.
+
+Row-level security blocks direct client access to stored reports. The quota counter is in a private schema. A database trigger enforces shared storage quotas of 60 accepted reports per minute and 1,000 per UTC day in the same transaction as each insert. Exceeding either quota returns HTTP 429. The migrations extend an existing database. See the [Security policy](../SECURITY.md) for private vulnerability reporting.
 
 ## Maintenance
 
-Root scripts centralize audits, generation, screenshots and release builds. Make intentional changes across affected application copies and avoid manual changes to generated files. Validate actual SDKs, OS behavior, tests and artifacts. Keep implementation separate from external configuration and [Release readiness](release-readiness.md).
+Root scripts centralize audits, generation, screenshots and release builds. Make intentional changes across affected application copies and avoid manual changes to generated files. Validate actual SDKs, OS behavior, tests and artifacts.
