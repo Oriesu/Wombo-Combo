@@ -72,9 +72,7 @@ at paths such as:
 - `assets/eventos/halloween/barajaEsp/1copas.webp`
 - `assets/eventos/halloween/poker/spade-1.webp`
 
-The legacy `assets/eventos/easter_egg.webp` artwork has been removed pending
-replacement with seven selected images (six reported Openclipart CC0 and one AI-generated). Individual origin verification and import remain pending. The existing
-collectible logic continues to use the Material `Icons.egg` fallback.
+The legacy `assets/eventos/easter_egg.webp` artwork has been removed. Its seven selected replacements (six reported Openclipart CC0 and one AI-generated) are now tracked as `huevo1.webp` through `huevo7.webp` in `assets/eventos/pascua/` in all four applications. The existing collectible logic continues to use the Material `Icons.egg` fallback until the images are registered and integrated. Individual source provenance and AI-file mapping remain unverified.
 
 `EventAssetBundle` resolves image lookups against the selected event folder
 and falls back to the original asset key if an override does not exist.
@@ -107,4 +105,4 @@ subject to Android scheduling.
 
 The four seasonal decks and Christmas garland still require provenance or replacement review. Seasonal mechanics can be implemented while their artwork is not cleared for redistribution. Keep the base fallbacks intact and verify asset paths on each platform after import. See [Media provenance](asset-licenses.md) and [Release readiness](release-readiness.md).
 
-Import the selected Easter artwork using `python3 -m scripts.events.import_easter_eggs /path/to/Easter_eggs.zip`. The seven source images are preserved byte-for-byte in each application's `assets/eventos/pascua/` directory. Final placement, asset declarations and the fallback-to-image transition remain separate implementation steps.
+The Easter artwork import is complete; its one-time script has been removed. Preserve the seven images and their stable filenames across all platforms. Final placement, asset declarations and the fallback-to-image transition remain separate implementation steps.

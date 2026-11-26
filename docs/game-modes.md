@@ -51,4 +51,4 @@ The direct minigames gallery (games/games_screen.dart) opens interactive games u
 
 ## Events, progression and testing
 
-Seasonal interfaces change artwork and selected rules such as jokers and Christmas team names. Seven Easter collectibles are implemented with fallback icons pending replacement artwork. See [Event themes](event-themes.md) and [Achievements](achievements.md). Validate player limits, repeated draws, round transitions, saved progress, locale changes, seasonal variations and accessible secret-information handoff on each platform.
+Seasonal interfaces change artwork and selected rules such as jokers and Christmas team names. Seven Easter collectibles are implemented with fallback icons; the seven replacement WebP images are tracked in all four applications, but visual integration remains pending. See [Event themes](event-themes.md) and [Achievements](achievements.md). Validate player limits, repeated draws, round transitions, saved progress, locale changes, seasonal variations and accessible secret-information handoff on each platform.

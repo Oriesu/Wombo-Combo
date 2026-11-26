@@ -54,4 +54,4 @@ The credits in this file do not imply endorsement by the named authors or provid
 
 ## Selected Easter artwork
 
-Six images are reported to originate from [Openclipart](https://openclipart.org/share), and one is AI-generated. The specific source URLs and mapping of the AI-generated file remain unverified; the selected images are not yet included in the reviewed tree. See [the media register](docs/asset-licenses.md). The maintainer elected to retain only the known avatar author credits; removed listings and attribution alone do not establish redistribution rights.
+Six images are reported to originate from [Openclipart](https://openclipart.org/share), and one is AI-generated. The seven selected images are present in each application's `assets/eventos/pascua/` directory as `huevo1.webp` through `huevo7.webp`. The specific source URLs and mapping of the AI-generated file remain unverified; the original filenames are preserved in the media register. See [the media register](docs/asset-licenses.md). The maintainer elected to retain only the known avatar author credits; removed listings and attribution alone do not establish redistribution rights.

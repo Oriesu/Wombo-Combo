@@ -201,6 +201,6 @@ The checked-in netlify.toml defines base wombo_combo_web, Flutter 3.47.7, comman
 
 See [Release readiness](release-readiness.md) for source/release versions and unused build-code requirements. Store upload, GitHub Release upload and a successful local build are distinct.
 
-## Easter artwork import
+## Easter artwork maintenance
 
-From the repository root, run `python3 -m scripts.events.import_easter_eggs /path/to/Easter_eggs.zip`. The importer validates the seven selected WebP files and copies the original bytes into each application's `assets/eventos/pascua/` directory. It does not assign images to game screens, register them in pubspec or alter collection logic. Review the 28 files and commit them; visual placement and runtime integration are separate tasks.
+The seven Easter images are already tracked in each application's `assets/eventos/pascua/` directory as `huevo1.webp` through `huevo7.webp`. The one-time ZIP importer has been removed. Preserve identical filenames and artwork across the four applications; see the [filename register](asset-licenses.md#easter-asset-filename-register). Visual placement, pubspec declarations and runtime integration are separate tasks.

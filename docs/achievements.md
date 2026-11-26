@@ -98,4 +98,4 @@ Run Flutter analysis and tests on every application. Test unique and repeated di
 
 ## Release verification
 
-Seven distinct Easter collectible targets already exist; the selected replacement images have not been imported. Test final placement and accessibility. Test the direct minigames gallery separately from random Versus, including its progress behavior. Local registry parity does not establish published Play Console IDs, XP, icon configuration or remote synchronization. See [Release readiness](release-readiness.md).
+Seven distinct Easter collectible targets already exist; all seven selected replacement images are now tracked in each application's `assets/eventos/pascua/` directory. The collectible widget still uses its Material icon; asset registration, image assignment and final placement remain pending. Test collection and accessibility without changing existing collectible IDs. Test the direct minigames gallery separately from random Versus, including its progress behavior. Local registry parity does not establish published Play Console IDs, XP, icon configuration or remote synchronization. See [Release readiness](release-readiness.md).

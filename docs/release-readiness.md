@@ -1,6 +1,6 @@
 # Release readiness
 
-Snapshot 2026-11-26; reviewed private main commit c36a1742c1e524863fc27a63e5dfa65bbded90d8. This is a source and release-metadata inspection, not a new build, executed tests, security scan or store verification.
+Snapshot 2026-11-26; reviewed private main commit dc3f3f55db02649b5b19779d2e2cc3b20f32b3d2 and subsequent documentation/asset renames. This is a source and release-metadata inspection, not a new build, executed tests or security scan. Store translation acceptance is confirmed by the maintainer.
 
 ## Source versus rolling draft release
 
@@ -20,15 +20,15 @@ Five binaries: android.aab, android.apk, android_legacy.aab, android_legacy.apk,
 | Four applications, Impostor, Versus and gallery | Source present; verify runtime |
 | Expanded achievement catalog and Explorer | Local source present; run registry and progress checks |
 | Google Play achievements | Verify remote IDs, XP allocation, 512 × 512 icons and synchronization |
-| Easter collection | Seven existing fallback targets; selected art not imported; verify final placement |
+| Easter collection | All seven images imported and renamed in all four applications; seven existing fallback targets. Register assets, assign images and verify final visual placement and collection behavior. |
 | Translation quality | Structural and linguistic reviews separate; continue locale review |
-| Play automatic translations | Previously rejected bn, cs, da, fi, hu, ja, lt, ml, fa, pt, sv and tr; correction status to be confirmed against Play Console. Do not repeat completed translation work without evidence. Store acceptance is not yet verified. |
+| Play automatic translations | Complete: maintainer confirms acceptance on 2026-11-26 of the previously rejected bn, cs, da, fi, hu, ja, lt, ml, fa, pt, sv and tr. No outstanding correction or acceptance check for that rejection. |
 | Android build codes | Reported code 85 already used; choose unused codes |
 | iOS | Bootstrap/locale hook exists; verify actual IPA plist, orientation, SDK, signatures and submission |
 
 ## Media and publication
 
-See [Media provenance](asset-licenses.md) and [Credits](../CREDITS.md). Standard Spanish and poker deck notices are documented. Poker SVG download link is already included in CREDITS.md and all four NOTICE.txt files; source-access documentation is complete, with continued availability and correspondence to version 3.2 to be maintained. The maintainer confirms the current six dice faces are newly made; replacement closed. Garland and four seasonal decks remain unresolved. Easter artwork selected; import using the documented importer, then verify final placement. Known avatar authors credited; residual risk accepted for unknown sources, not clearance. Check dependency/font notices and runtime credits.
+See [Media provenance](asset-licenses.md) and [Credits](../CREDITS.md). Standard Spanish and poker deck notices are documented. Poker SVG download link is already included in CREDITS.md and all four NOTICE.txt files; source-access documentation is complete, with continued availability and correspondence to version 3.2 to be maintained. The maintainer confirms the current six dice faces are newly made; replacement closed. Garland and four seasonal decks remain unresolved. Easter artwork imported and renamed; verify provenance details and integrate the images into the existing collectible logic. Known avatar authors credited; residual risk accepted for unknown sources, not clearance. Check dependency/font notices and runtime credits.
 
 ## Security and migration
 
@@ -45,7 +45,7 @@ See [Media provenance](asset-licenses.md) and [Credits](../CREDITS.md). Standard
 ## Final release sequence
 
 1. Resolve asset rights/replacements and verify notices and platform parity.
-2. Confirm store translation acceptance, remote achievements and unused build codes; correct only remaining failures.
+2. Verify remote achievements and unused build codes; store automatic translation acceptance is already confirmed for the prior rejection.
 3. Run local audits, analysis, Flutter tests, platform runtime/accessibility checks and authorized backend HTTP tests.
 4. Retain the existing repository if the security and publication-history checks pass. Address specific confirmed exposures or restricted historical content if discovered; migration is not a routine release requirement.
 5. Rebuild Android and Legacy AAB/APK pairs, iOS IPA and Web separately. Verify signatures, integrity and final artifact secret scans.

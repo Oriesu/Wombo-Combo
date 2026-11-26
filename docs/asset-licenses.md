@@ -11,7 +11,7 @@ Updated 2026-11-25. Based on the maintainer's account of asset origins and curre
 | Halloween spider animations | One AI-generated, second manually edited from first | Reported original; document tool terms and confirm no protected source inputs. |
 | Halloween background | Maintainer's edits of public-domain resources | Reported public-domain inputs; record source links where available. |
 | Christmas garland | [PNGWing](https://www.pngwing.com/es/free-png-cbtfv) | Maintainer reports the specific page states non-commercial use. Replacement planned; not cleared for public redistribution. |
-| Easter egg | Legacy image removed; six selected Openclipart images (reported CC0), one AI-generated | Selected images not yet in reviewed source; individual item URLs, AI-file mapping and import remain pending. |
+| assets/eventos/pascua | Six selected Openclipart images (reported CC0), one AI-generated | All seven images tracked in each application; original bytes retained. Individual item URLs and AI-file mapping remain unverified. Gameplay integration pending. |
 | assets/fichas | Maintainer-created artwork | Original creation confirmed by maintainer. |
 | assets/icons | AI-generated or manually edited emoji-based artwork, original AI images and [Flaticon](https://www.flaticon.es/) derivatives | SVG Repo was ruled out by maintainer. Identify Flaticon-derived icons (including 123 and casino roulette) and resolve redistribution under [terms](https://www.flaticon.es/legal). Unicode symbols are not the same as licensed glyph artwork; confirm source artwork for manually edited emoji images. |
 | assets/memory | AI-generated | Reported original; confirm no protected source inputs. |
@@ -53,8 +53,24 @@ The [free-license certificate](https://www.flaticon.com/license/license.pdf) and
 ## Maintainer decisions (2026-11-26)
 
 - Retain known avatar author credits only. The maintainer reports the remaining seven avatars and other Flaticon derivatives are no longer listed and accepts the residual practical risk for the unknown avatars. This is not confirmation of redistribution permission.
-- Selected Easter files: `223333.webp`, `127999.webp`, `225445.webp`, `240920.webp`, `209562.webp`, `240208.webp`, `299042.webp`. Six reported Openclipart, one generated with AI; exact item links and AI mapping are not verified. A transparent 256 × 256 canvas preserving proportions is proposed, not implemented.
+- Easter selection: all seven original WebP images are now in the four application trees. Six reported Openclipart, one generated with AI; exact item links and AI mapping are not verified. The original bytes and dimensions are retained; the proposed transparent 256 × 256 canvas has not been applied.
 - Dice: maintainer confirms the current faces are newly made; replacement closed. Garland remains present and its replacement is pending.
 - No standalone font files were identified in application asset paths in the reviewed tree; dependency or native bundled/runtime fonts still need license inventory. Check actual package versions and generated license notices.
 
 See [Release readiness](release-readiness.md).
+
+## Easter asset filename register
+
+The seven imported images were renamed in numeric order, without altering their Git blobs. Numbering is a filename convention, not the assignment of collectibles to screens or an identification of the AI-generated file.
+
+| Current filename | Original ZIP filename |
+| --- | --- |
+| `huevo1.webp` | `127999.webp` |
+| `huevo2.webp` | `209562.webp` |
+| `huevo3.webp` | `223333.webp` |
+| `huevo4.webp` | `225445.webp` |
+| `huevo5.webp` | `240208.webp` |
+| `huevo6.webp` | `240920.webp` |
+| `huevo7.webp` | `299042.webp` |
+
+All four platform directories contain identical copies. The one-time import script has been removed after the successful import.
