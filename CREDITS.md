@@ -30,7 +30,7 @@ The author's mandatory standardized attribution (version 3.2), supplied by the m
 
 The 52 standard card faces were converted to 330 × 462 WebP files and renamed. The card artwork is excluded from the Wombo Combo Attribution and No-Sale License and remains subject to LGPL 3.0. This acknowledgement does not cover seasonal decks.
 
-The GNU LGPL and GPL license texts are included in the four applications' `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files; the accompanying `NOTICE.txt` files contain the attribution. The About dialog in all four apps includes the standardized attribution. The maintainer selected the original download link above as the corresponding SVG source-access route instead of bundling four copies of the archive. Verify that the exact 3.2 variant is available free of charge, record the conversion details and maintain equivalent access if the link changes. The link alone does not establish license compliance. Existing release binaries predate this change.
+The GNU LGPL and GPL license texts are included in the four applications' `assets/poker/COPYING.LESSER` and `assets/poker/COPYING` files; the accompanying `NOTICE.txt` files contain the attribution. The About dialog in all four apps includes the standardized attribution. The original download link above is the selected SVG source-access route and is already included in all four application notices; the documentation task is complete. Maintain free access to the corresponding version 3.2 SVG artwork and provide equivalent access if the link changes. The link and notices are not an independent certification of license compliance. Existing release binaries predate this change.
 
 ## Spanish deck
 

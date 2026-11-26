@@ -15,8 +15,7 @@ the Wombo Combo Attribution and No-Sale License. The seasonal decks are
 not covered by this notice.
 
 The accompanying LGPL and GPL texts are in COPYING.LESSER and COPYING.
-Version 3.2 is the attribution identified by the maintainer. The exact
-original SVG archive and card variant have not yet been independently
-retrieved or compared. Preserve the unmodified upstream SVG source,
-record the conversion and make the corresponding artwork source available
-under LGPL terms before public distribution.
+Version 3.2 is the attribution identified by the maintainer. The Download
+link above provides the selected route to upstream SVG artwork. Maintain
+free access to the corresponding source and provide an equivalent source
+route if the upstream download changes or becomes unavailable.

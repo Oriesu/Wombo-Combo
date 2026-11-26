@@ -106,3 +106,5 @@ subject to Android scheduling.
 ## Asset maintenance
 
 The four seasonal decks and Christmas garland still require provenance or replacement review. Seasonal mechanics can be implemented while their artwork is not cleared for redistribution. Keep the base fallbacks intact and verify asset paths on each platform after import. See [Media provenance](asset-licenses.md) and [Release readiness](release-readiness.md).
+
+Import the selected Easter artwork using `python3 -m scripts.events.import_easter_eggs /path/to/Easter_eggs.zip`. The seven source images are preserved byte-for-byte in each application's `assets/eventos/pascua/` directory. Final placement, asset declarations and the fallback-to-image transition remain separate implementation steps.
