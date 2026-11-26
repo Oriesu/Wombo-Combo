@@ -11,6 +11,16 @@
 
 
 [[redirects]]
+  from = "/privacidad/"
+  to = "/privacidad/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/creditos/"
+  to = "/creditos/index.html"
+  status = 200
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
@@ -52,4 +62,10 @@
 [[headers]]
   for = "/icons/*"
   [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/app-ads.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
     Cache-Control = "public, max-age=0, must-revalidate"

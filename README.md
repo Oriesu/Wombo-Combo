@@ -50,7 +50,7 @@ Each application has 125 UI ARB catalogs and 227 game-content JSON cultural bloc
 
 ## License and contributions
 
-The localized View licenses button links to [Licenses, credits and third-party acknowledgements](CREDITS.md), the central directory for project and third-party licenses, attribution, packaged notices and detailed media provenance.
+The localized View licenses button opens the [public credits page](https://wombocombo.netlify.app/creditos/). [CREDITS.md](CREDITS.md) contains the repository credits, packaged notices and media provenance links. The web also publishes the [privacy policy](https://wombocombo.netlify.app/privacidad/).
 
 Original Wombo Combo source code, documentation and localization contributions are available under the [Wombo Combo Attribution and No-Sale License](LICENSE). You may use, copy, modify and share the licensed materials, including modified versions, provided that you preserve the original attribution and license notices, identify modifications and do not sell the materials or charge for access to them without written permission. This is a custom source-available license, not an open-source license.
 

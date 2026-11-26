@@ -8,7 +8,7 @@ import '../l10n/l10n.dart';
 import 'audio/app_audio_controller.dart';
 
 const _linktreeUrl = 'https://linktr.ee/Oriesu';
-const _licensesUrl = 'https://github.com/Oriesu/Wombo-Combo/blob/main/CREDITS.md';
+const _licensesUrl = 'https://wombocombo.netlify.app/creditos/';
 const _paypalUrl = 'https://www.paypal.com/qrcodes/p2pqrc/KLRAD9FJ2Y5YY';
 const _buyMeACoffeeUrl = 'https://buymeacoffee.com/oriesu';
 
