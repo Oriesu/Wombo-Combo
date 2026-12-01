@@ -15,18 +15,19 @@
     "The taxman has invented a new charge: every player takes off one item of clothing and stays without it for the rest of the game",
     "Until the game ends, nobody can go to the toilet without finishing their drink first",
     "Players with glasses are immune to 'Drink' squares. They can give their assigned sips to other players 😎",
-    "Any players who make eye contact during the next 2 rounds must drink 1 sip for being so brave",
+    "Any players who make eye contact with you during the next 2 rounds must drink 1 sip for being so brave",
     "Nobody can touch their phone, except to play Wombo Combo or complete a challenge. The first person who does drinks 3 sips",
     "No saying 'Yes' or 'No' for the rest of the game. Anyone who says either forbidden word drinks 2 sips",
     "No rest for the wicked: everyone drinks 3 sips",
     "In turn order, each player gives 1 sip to any player they choose",
     "If you were born in an even-numbered month, you cannot use one arm for the whole game. Otherwise, you cannot use either arm",
     "Pour a drink and put whatever you want in the glass. Until it is empty, everyone drinks from that glass",
-    "You can only look down for the rest of the game",
+    "You can only look down for one round",
     "You are not allowed to turn around when someone calls you. If you do, drink 1 sip",
     "You must drink every time someone says 'Whose turn is it?' or 'Is it my turn?'",
     "Everyone must repeat the last word of every sentence. Sentence. 1 sip for every mistake. Mistake. Stop when someone finishes a full drink in one go. Go",
-    "You and the player opposite you must do each other's challenges"
+    "You and the player opposite you must do each other's challenges",
+    "Twice during the game, you can have another player do a dare for you. Once during the game, you must do a dare for another player. If the game ends without you doing so, the others can get their revenge"
   ],
   "frikiQuestions": [
     "Take turns naming anime. Anyone who cannot think of one or repeats one finishes their drink",
@@ -971,7 +972,7 @@
     "Kiss a player of your own gender or drink 3 sips",
     "Kiss ----'s back while drawing any shape you want. If you refuse or they cannot guess it, drink 3 sips",
     "Each player chooses an ingredient that your next drink should contain.",
-    "Each player chooses one word. Send someone a message containing all the words or drink 4 sips",
+    "Each player chooses one word. Send someone a message containing all those words or drink 4 sips",
     "Every other player must bite you on a body part of their choice. Anyone who refuses drinks 3 sips. Don't go too far",
     "Every other player gives you one slap on any body part they choose, or you drink 1 sip for each player",
     "Every other player must lick a body part of yours that they choose. Anyone who refuses drinks 3 sips. Don't go too far",
@@ -1202,7 +1203,8 @@
     "Lie on the floor. ---- must pour a drink into your mouth from a height of ####0 cm",
     "Lie on the floor and let the other players step over you",
     "Spend 5 minutes alone with whoever you choose, or however long you think you need",
-    "Spend 5 minutes alone with whoever the group chooses or drink 3 sips"
+    "Spend 5 minutes alone with whoever the group chooses or drink 3 sips",
+    "Suck it: do #### burpees"
   ],
   "equipos": [
     "----, drink 1 sip for every single person on your team",
