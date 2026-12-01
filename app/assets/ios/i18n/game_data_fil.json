@@ -15,18 +15,19 @@
     "May bagong singil ang BIR: bawat manlalaro magtanggal ng isang pirasong suot at huwag nang isuot ulit hanggang matapos ang laro.",
     "Hanggang matapos ang laro, walang puwedeng mag-CR nang hindi muna inuubos ang inumin nila.",
     "Ang naka-salamin ay immune sa mga “Inom” na kahon. Puwede nilang ipasa sa ibang manlalaro ang mga lagok na dapat sa kanila 😎",
-    "Sa susunod na 2 ikot, sinumang magkatitigan ay iinom ng 1 lagok dahil ang tapang-tapang nila.",
+    "Ang mga manlalarong titingin sa mga mata mo sa susunod na 2 round ay kailangang uminom ng isang lagok dahil sa kanilang lakas ng loob",
     "Bawal hawakan ang phone, maliban kung para sa Wombo Combo o hamon. Unang lumabag, 3 lagok.",
     "Bawal magsabi ng “Oo” o “Hindi” hanggang matapos ang laro. Kapag nasabi ang alinman, 2 lagok.",
     "Walang pahinga ang mga pasaway: lahat 3 lagok.",
     "Ayon sa pagkakasunod-sunod ng mga turno, bawat manlalaro ay mamimigay ng 1 lagok sa kahit sinong gusto niya.",
     "Kung ipinanganak ka sa buwang pares ang bilang, bawal gamitin ang isang braso sa buong laro. Kung hindi, bawal gamitin ang dalawang braso.",
     "Maghalo ng inumin at lagyan ng kahit anong gusto mo. Hanggang maubos, lahat iinom mula sa basong ’yon.",
-    "Bawal tumingin sa taas hanggang matapos ang laro.",
+    "Isang round kang maaari lang tumingin sa ibaba",
     "Bawal kang lumingon kapag may tumawag sa’yo. Kapag lumingon ka, 1 lagok.",
     "Tuwing may magsabi ng “Kanino na?” o “Ako na ba?”, kailangan mong uminom.",
     "Kailangang ulitin ng lahat ang huling salita ng bawat pangungusap. Pangungusap. 1 lagok sa bawat mali. Mali. Titigil kapag may nakaubos ng buong inumin nang isang lagukan. Lagukan.",
-    "Ikaw at ang manlalaro na kaharap mo ang gagawa ng mga hamon ng isa’t isa."
+    "Ikaw at ang manlalaro na kaharap mo ang gagawa ng mga hamon ng isa’t isa.",
+    "Dalawang beses sa laro, puwede mong ipagawa sa ibang manlalaro ang isang hamon na para sa iyo. Isang beses sa laro, kailangan mong gawin ang hamon para sa ibang manlalaro. Kung matapos ang laro na hindi mo ito nagawa, puwedeng gumanti ang iba"
   ],
   "frikiQuestions": [
     "Magpalitan sa pagbibigay ng anime. Kapag walang maisip o may naulit, ubusin ang inumin.",
@@ -971,7 +972,7 @@
     "Halikan ang manlalarong kapareho mo ng kasarian o 3 lagok.",
     "Halikan ang likod ni ---- at gumuhit gamit ang bibig ng kahit anong hugis. Kapag tumanggi o hindi mahulaan, 3 lagok.",
     "Ang bawat manlalaro ay pipili ng isang sangkap na dapat maglaman ng iyong susunod na inumin.",
-    "Bawat manlalaro ay pipili ng isang salita. Magpadala ng mensahe sa isang tao gamit ang lahat ng salitang iyon o uminom ng 4 lagok.",
+    "Pumili ng tig-iisang salita ang bawat manlalaro. Magpadala sa isang tao ng mensaheng naglalaman ng lahat ng salitang iyon o uminom ng 4 na lagok",
     "Kakagatin ng bawat ibang manlalaro ang bahagi ng katawan mo na gusto niya. Kung tumanggi siya, 3 lagok. Huwag sobra.",
     "Bawat ibang manlalaro pumalo sa’yo nang isang beses sa kahit anong body part, o uminom ka ng 1 lagok per manlalaro.",
     "Bawat ibang manlalaro dilaan ang isang body part mo na gusto nila. Tumanggi sila, 3 lagok. Huwag OA.",
@@ -1202,7 +1203,8 @@
     "Humiga sa sahig. Si ---- ang magbubuhos ng inumin sa bibig mo mula ####0 cm ang taas.",
     "Humiga sa sahig at hayaang lampasan ka ng ibang mga manlalaro.",
     "Maglaan ng 5 minutong pribadong oras kasama ang taong pipiliin mo, o mas matagal kung kailangan.",
-    "Maglaan ng 5 minutong pribadong oras kasama ang taong pipiliin ng grupo o uminom ng 3 lagok."
+    "Maglaan ng 5 minutong pribadong oras kasama ang taong pipiliin ng grupo o uminom ng 3 lagok.",
+    "Lagot ka: gumawa ng #### burpee"
   ],
   "equipos": [
     "Si ---- uminom ng 1 lagok para sa bawat tao sa team mo.",

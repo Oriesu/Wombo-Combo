@@ -18,7 +18,7 @@
     "Cơ quan thuế vừa nghĩ ra khoản phí mới: mỗi người cởi 1 món đồ và không được mặc lại cho đến hết trò chơi.",
     "Cho đến hết trò chơi, không ai được đi vệ sinh nếu chưa uống cạn ly của mình trước.",
     "Ai đeo kính được miễn các ô “Uống”. Có thể chuyển số ngụm của mình cho người khác 😎",
-    "Trong 2 vòng tới, ai nhìn vào mắt nhau thì mỗi người uống 1 ngụm vì quá gan.",
+    "Những người chơi nhìn vào mắt bạn trong 2 vòng tiếp theo phải uống một ngụm vì sự táo bạo đó",
     "Không ai được chạm vào điện thoại, trừ khi chơi Wombo Combo hoặc làm thử thách. Người đầu tiên vi phạm uống 3 ngụm.",
     "Cho đến hết trò chơi, cấm nói “Có” hoặc “Không”. Ai nói một trong hai từ cấm thì uống 2 ngụm.",
     "Đã quậy thì không nghỉ: mọi người uống 3 ngụm.",
@@ -27,11 +27,12 @@
     "Nếu tối nay có cần sa ở bữa tiệc, trong 2 vòng tới mỗi ngụm biến thành 1 hơi. Nếu không có hoặc ai không hút thì số ngụm của người đó nhân đôi ☺️",
     "Nếu bạn sinh vào tháng chẵn, không được dùng một tay trong suốt trò chơi. Nếu không, không được dùng cả hai tay.",
     "Pha một ly và bỏ bất cứ thứ gì bạn muốn vào đó. Cho đến khi ly hết, tất cả mọi người đều phải uống từ ly này.",
-    "Cho đến hết trò chơi, bạn chỉ được nhìn xuống.",
+    "Trong một vòng, bạn chỉ được nhìn xuống",
     "Ai gọi cũng không được quay lại. Quay lại thì uống 1 ngụm.",
     "Mỗi khi có người nói “Đến lượt ai?” hoặc “Đến lượt tôi chưa?”, bạn phải uống.",
     "Mọi người phải lặp lại từ cuối cùng của mỗi câu. Câu. Sai một lần uống 1 ngụm. Ngụm. Dừng khi có người uống cạn cả ly một hơi. Hơi.",
-    "Bạn và người ngồi đối diện phải làm thử thách thay cho nhau."
+    "Bạn và người ngồi đối diện phải làm thử thách thay cho nhau.",
+    "Hai lần trong ván chơi, bạn có thể nhờ người chơi khác thực hiện thử thách thay mình. Một lần trong ván, bạn phải thực hiện thử thách thay người chơi khác. Nếu ván chơi kết thúc mà bạn chưa làm việc đó, những người còn lại có thể trả đũa"
   ],
   "frikiQuestions": [
     "Lần lượt kể tên anime. Ai không nghĩ ra hoặc nói trùng thì phải uống cạn ly.",
@@ -988,7 +989,7 @@
     "Hôn một người chơi cùng giới hoặc uống 3 ngụm.",
     "Hôn lưng của ---- và dùng miệng vẽ bất kỳ hình gì. Nếu từ chối hoặc họ đoán không ra, uống 3 ngụm.",
     "Mỗi người chơi chọn một thành phần mà đồ uống tiếp theo của bạn phải có.",
-    "Mỗi người chọn 1 từ. Nhắn cho ai đó một tin có đủ tất cả các từ, hoặc uống 4 ngụm.",
+    "Mỗi người chơi chọn một từ. Gửi cho ai đó một tin nhắn có chứa tất cả những từ ấy hoặc uống 4 ngụm",
     "Mỗi người chơi khác cắn một bộ phận trên người bạn tùy thích. Ai từ chối uống 3 ngụm. Đừng quá tay.",
     "Mỗi người chơi khác vỗ bạn 1 cái vào bất kỳ bộ phận nào, hoặc bạn uống 1 ngụm cho mỗi người.",
     "Mỗi người chơi khác liếm một bộ phận trên người bạn tùy thích. Ai từ chối uống 3 ngụm. Đừng đi quá xa.",
@@ -1236,7 +1237,8 @@
     "Nằm xuống sàn và để những người khác bước qua người bạn.",
     "Vào nhà vệ sinh, chụp một tấm ảnh gợi cảm rồi gửi cho ----.",
     "Ở riêng 5 phút với người bạn chọn, hoặc lâu hơn nếu bạn nghĩ mình cần.",
-    "Ở riêng 5 phút với người cả nhóm chọn hoặc uống 3 ngụm."
+    "Ở riêng 5 phút với người cả nhóm chọn hoặc uống 3 ngụm.",
+    "Xui rồi: tập #### lần burpee"
   ],
   "equipos": [
     "---- uống 1 ngụm cho mỗi người độc thân trong đội của bạn.",
