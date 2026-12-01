@@ -15,18 +15,19 @@
     "TAKS hevur funnið upp á eitt nýtt avgjald: hvør spælari tekur eitt plagg av og er uttan tað restina av spælinum",
     "So leingi spælið varir, sleppur eingin á vesið, fyrr enn glasið er tømt",
     "Spælarar við brillum sleppa undan 'Drekk'-teigum. Soparnar, teir skuldu drukkið, kunnu teir geva øðrum 😎",
-    "Øll, sum fáa eygnasamband næstu 2 umførini, drekka 1 sop fyri dirvið",
+    "Spælarar, sum hyggja tær í eyguni næstu 2 umførini, skulu drekka 1 sop fyri dirvið",
     "Eingin má røra fartelefonina, uttan fyri at spæla Wombo Combo ella gera eina avbjóðing. Tann fyrsti, sum ger tað, drekkur 3 sopar",
     "Hvørki 'Ja' ella 'Nei' má sigast restina av spælinum. Tann, sum sigur annað av forbodnu orðunum, drekkur 2 sopar",
     "Eingin friður: øll drekka 3 sopar",
     "Eftir hvønn tørn velur hvør spælari ein annan, sum skal drekka 1 sop",
     "Ert tú fødd/ur í einum jøvnum mánaði, mást tú ikki brúka annan armin alt spælið. Annars mást tú ikki brúka nakran arm",
     "Stoyt eitt glas upp og koyr tað, tú vilt, í. Til glasið er tómt, drekka allir spælararnir úr tí",
-    "Tú mást bara hyggja niður, til spælið er liðugt",
+    "Tú mást bara hyggja niður í eitt umfar",
     "Tú mást ikki venda tær, tá onkur rópar á teg. Gert tú tað, drekkur tú 1 sop",
     "Tú skalt drekka hvørja ferð onkur sigur 'Hvørs túrur er tað?' ella 'Er tað mín túrur?'",
     "Øll skulu endurtaka síðsta orðið í hvørjum setningi. Setningi. 1 sopur fyri hvønn feil. Feil. Reglan steðgar, tá onkur tømir eitt heilt glas. Glas",
-    "Tú og spælarin beint yvir av tær gera báðar avbjóðingarnar."
+    "Tú og spælarin beint yvir av tær gera báðar avbjóðingarnar.",
+    "Tvær ferðir í spælinum kanst tú fáa ein annan spælara at gera eina avbjóðing fyri teg. Eina ferð í spælinum skalt tú gera eina avbjóðing fyri ein annan spælara. Um spælið endar, uttan at tú hevur gjørt tað, kunnu tey hevna seg"
   ],
   "frikiQuestions": [
     "Skiftist um at nevna anime-røðir. Tann, sum ikki kemur í tankar um fleiri ella endurtekur seg, tømir glasið",
@@ -971,7 +972,7 @@
     "Kyss ein spælara av sama kyni ella drekk 3 sopar",
     "Kyss ---- á ryggin og tekna okkurt við munninum. Noktar tú, ella gitur viðkomandi ikki, hvat tú teknaði, drekkur tú 3 sopar",
     "Hvør spælari velur eitt tilfar, sum skal vera í næsta drinkinum hjá tær.",
-    "Hvør spælari velur eitt orð. Send boð til onkran, har øll orðini eru við, ella drekk 4 sopar",
+    "Hvør spælari velur eitt orð. Send onkrum eini boð, ið innihalda øll orðini, ella drekk 4 sopar",
     "Øll hini kunnu bíta teg eitt stað á kroppinum, tey sjálvi velja. Tann, sum noktar, drekkur 3 sopar. Halt tykkum innan rímilig mørk",
     "Øll hini kunnu geva tær ein lúsing eitt stað á kroppinum, tey sjálvi velja. Noktar tú, drekkur tú 1 sop fyri hvønn spælara",
     "Øll hini kunnu sleikja teg eitt stað á kroppinum, tey sjálvi velja. Tann, sum noktar, drekkur 3 sopar. Halt tykkum innan rímilig mørk",
@@ -1202,7 +1203,8 @@
     "Legg teg á gólvið. ---- skal hella drink í munnin hjá tær frá ####0 sentimetrum",
     "Legg teg á gólvið og lat hini stíga yvir teg",
     "Ver einsamøll/einsamallur í 5 minuttir við hvørjum tú vilt, ella so leingi tú heldur er neyðugt",
-    "Ver einsamøll/einsamallur í 5 minuttir við tí, bólkurin velur, ella drekk 3 sopar"
+    "Ver einsamøll/einsamallur í 5 minuttir við tí, bólkurin velur, ella drekk 3 sopar",
+    "So ert tú illa fyri: ger #### burpees"
   ],
   "equipos": [
     "----, drekk 1 sop fyri hvønn singul á liðnum hjá tær",
