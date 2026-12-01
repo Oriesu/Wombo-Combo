@@ -18,7 +18,7 @@
     "Dövlət Vergi Xidməti əlavə rüsum istəyir: hər oyunçu oyun boyu üstündən bir geyim çıxarsın.",
     "Oyun bitənədək heç kim stəkanını boşaltmadan tualetə gedə bilməz.",
     "Eynək taxan oyunçular “İç” xanalarından azaddır. Onlara düşən qurtumları başqalarına paylaya bilərlər 😎",
-    "Növbəti 2 raundda bir-birinin gözünə baxan oyunçular cəsarətlərinə görə 1 qurtum içir.",
+    "Növbəti 2 raundda gözlərinin içinə baxan oyunçular cəsarətlərinə görə bir qurtum içməlidirlər",
     "Heç kim telefonuna toxuna bilməz — yalnız Wombo Combo oynamaq və ya tapşırığı yerinə yetirmək üçün olar. İlk toxunan 3 qurtum içir.",
     "Bu oyunda nə “hə”, nə də “yox” demək olar. Qadağan olunmuş sözlərdən birini deyən 2 qurtum içir.",
     "Pislərə rahatlıq yoxdur: hamı 3 qurtum içir.",
@@ -27,11 +27,12 @@
     "Bu gecə kimsədə ot varsa, növbəti 2 turda hər qurtum bir qullabla əvəz olunur. Yoxdursa və ya çəkmirsənsə, qurtumlar ikiqat olur ☺️​",
     "Cüt nömrəli ayda doğulmusan, oyun boyu bir qolundan istifadə edə bilməzsən. Tək nömrəli ayda doğulmusan, heç bir qolundan istifadə edə bilməzsən.",
     "Bir stəkan hazırla və içinə istədiyini tök. Stəkan boşalanadək bütün oyunçular yalnız ondan içir.",
-    "Oyunun qalan hissəsində yalnız aşağı baxa bilərsən.",
+    "Bir raund ərzində yalnız aşağı baxa bilərsən",
     "Səni çağıranda arxaya çevrilmək qadağandır. Çevrilsən, 1 qurtum iç.",
     "Kimsə “Növbə kimindir?” və ya “Növbə məndədir?” deyə soruşanda içməlisən.",
     "Bütün oyunçular hər cümlənin son sözünü təkrarlamalıdır. Təkrarlamalıdır. Hər səhvə görə 1 qurtum içilir. İçilir. Kimsə dolu stəkanı birnəfəsə bitirəndə qayda dayanır. Dayanır.",
-    "Sən və qarşındakı oyunçu bir-birinizə düşən bütün tapşırıqları birlikdə yerinə yetirəcəksiniz."
+    "Sən və qarşındakı oyunçu bir-birinizə düşən bütün tapşırıqları birlikdə yerinə yetirəcəksiniz.",
+    "Oyun ərzində iki dəfə başqa bir oyunçuya öz yerinə tapşırıq yerinə yetirtdirə bilərsən. Oyun ərzində bir dəfə başqa oyunçunun yerinə tapşırıq yerinə yetirməlisən. Oyun bitəndə bunu etməmiş olsan, digərləri qisas ala bilərlər"
   ],
   "frikiQuestions": [
     "Növbə ilə anime adları deyin. Heç nə tapa bilməyən və ya deyiləni təkrarlayan içkisini bitirir.",
@@ -988,7 +989,7 @@
     "Öz cinsiyyətindən olan bir oyunçunu öp və ya 3 qurtum iç.",
     "---- adlı oyunçunun arxasına öpüşlərlə istədiyin bir şəkli çək. Etməsən ya da nə çəkdiyini təxmin edə bilməsə 3 qurtum iç.",
     "Hər oyunçu növbəti içkində olmalı olan bir tərkib hissəsi seçsin.",
-    "Hər oyunçu bir söz seçsin. Hamısının keçdiyi mesajı kiməsə göndər, yoxsa 4 qurtum iç.",
+    "Hər oyunçu bir söz seçir. Kiməsə bütün bu sözləri ehtiva edən mesaj göndər və ya 4 qurtum iç",
     "Digər oyunçuların hər biri səni seçdiyi bədən yerindən dişləsin. İmtina edən 3 qurtum içir; həddi aşmaq olmaz.",
     "Digər oyunçuların hər biri seçdiyi bədən hissənə şillə atsın. Hər imtina edən oyunçu üçün 1 qurtum iç.",
     "Digər oyunçuların hər biri seçdiyi bir yerini yalasın. Rədd edən hər kəs 3 qurtum içir; sərhədi aşmaq yoxdur.",
@@ -1236,7 +1237,8 @@
     "Yerə uzan; digər oyunçular üstündən keçsin.",
     "Tualetə get, provokativ bir şəkil çək və ---- adlı oyunçuya göndər.",
     "İstədiyin biri ilə 5 dəqiqə tək qal — ya da lazım bildiyin qədər.",
-    "Qrupun seçdiyi şəxslə 5 dəqiqə tək qal ya da 3 qurtum iç."
+    "Qrupun seçdiyi şəxslə 5 dəqiqə tək qal ya da 3 qurtum iç.",
+    "Bəxtin gətirmədi: #### burpi et"
   ],
   "equipos": [
     "----, komandanızdakı hər subay oyunçu üçün 1 qurtum iç.",
