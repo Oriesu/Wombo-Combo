@@ -18,7 +18,7 @@
     "Skattevæsenet har fundet på en ny skat: hver spiller tager et stykke tøj af og må ikke tage det på igen før spillet er slut",
     "Ingen må gå på toilettet, før de har drukket deres glas ud, indtil spillet er slut",
     "Spillere med briller er immune over for 'Drik'-felter. De må give de slurke, de skulle have drukket, videre til andre 😎",
-    "Alle, der får øjenkontakt i løbet af de næste 2 runder, drikker 1 slurk for deres mod",
+    "De spillere, der ser dig i øjnene i løbet af de næste 2 runder, skal drikke en tår for deres mod",
     "Ingen må røre sin mobil, bortset fra for at spille Wombo Combo eller udføre en udfordring. Den første, der gør det, drikker 3 slurke",
     "Hverken 'Ja' eller 'Nej' må siges resten af spillet. Den, der siger et af de forbudte ord, drikker 2 slurke",
     "Ingen fred og ro: alle drikker 3 slurke",
@@ -27,11 +27,12 @@
     "Hvis der er weed i aften, bliver hver slurk til et hiv i 2 runder. Hvis der ikke er noget, eller nogen ikke ryger, drikker den person dobbelt ☺️",
     "Er du født i en lige måned, må du ikke bruge den ene arm under hele spillet. Ellers må du ikke bruge nogen af armene",
     "Hæld et glas op, og put hvad du vil i det. Indtil glasset er tomt, drikker alle spillerne af det",
-    "Du må kun kigge ned, indtil spillet er slut",
+    "Du må kun kigge nedad i én runde",
     "Du må ikke vende dig om, når nogen kalder på dig. Gør du det, drikker du 1 slurk",
     "Du skal drikke, hver gang nogen siger 'Hvis tur er det?' eller 'Er det min tur?'",
     "Alle skal gentage det sidste ord i hver sætning. Sætning. 1 slurk per fejl. Fejl. Reglen stopper, når nogen bunder et helt glas. Glas",
-    "Du og spilleren over for dig udfører begge jeres udfordringer"
+    "Du og spilleren over for dig udfører begge jeres udfordringer",
+    "To gange i løbet af spillet må du få en anden spiller til at udføre en udfordring for dig. Én gang i løbet af spillet skal du udføre en udfordring for en anden spiller. Hvis spillet slutter, uden at du har gjort det, må de andre hævne sig"
   ],
   "frikiQuestions": [
     "Skiftes til at nævne anime-serier. Den, der ikke kan komme på en ny eller gentager en, bunder glasset",
@@ -988,7 +989,7 @@
     "Kys en spiller af samme køn eller drik 3 slurke",
     "Kys ---- på ryggen og tegn noget med munden. Hvis du nægter, eller personen ikke gætter, hvad du tegnede, drikker du 3 slurke",
     "Hver spiller vælger en ingrediens, som din næste drink skal indeholde.",
-    "Hver spiller vælger et ord. Send en besked til nogen, hvor alle ordene indgår, eller drik 4 slurke",
+    "Hver spiller vælger et ord. Send en besked til nogen, der indeholder alle ordene, eller drik 4 slurke",
     "Alle de andre spillere må bide dig et sted på kroppen, de selv vælger. Den, der nægter, drikker 3 slurke. Hold jer inden for rimelige grænser",
     "Alle de andre spillere må give dig en lussing et sted på kroppen, de selv vælger. Nægter du, drikker du 1 slurk per spiller",
     "Alle de andre spillere må slikke dig et sted på kroppen, de selv vælger. Den, der nægter, drikker 3 slurke. Hold jer inden for rimelige grænser",
@@ -1236,7 +1237,8 @@
     "Læg dig på gulvet og lad de andre træde over dig",
     "Gå på toilettet, tag et udfordrende billede og send det til ----",
     "Vær alene i 5 minutter med hvem du vil, eller så længe du synes er nødvendigt",
-    "Vær alene i 5 minutter med den, gruppen vælger, eller drik 3 slurke"
+    "Vær alene i 5 minutter med den, gruppen vælger, eller drik 3 slurke",
+    "Så er det bare ærgerligt: lav #### burpees"
   ],
   "equipos": [
     "----, drik 1 slurk for hver single på dit hold",

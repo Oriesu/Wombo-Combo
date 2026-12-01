@@ -18,7 +18,7 @@
     "Skatteetaten har funnet på en ny avgift: alle spillere tar av ett plagg og går uten det resten av spillet",
     "Ingen får gå på do før de har tømt glasset sitt, så lenge spillet varer",
     "Spillere med briller er immune mot «Drikk»-felt. Slurkene de skulle ha tatt, kan de dele ut til andre 😎",
-    "Alle som får øyekontakt de neste 2 rundene, tar 1 slurk for motet",
+    "Spillere som ser deg i øynene i løpet av de neste 2 rundene, må drikke en slurk for sitt mot",
     "Ingen får røre mobilen, bortsett fra for å spille Wombo Combo eller gjennomføre en utfordring. Den første som gjør det, tar 3 slurker",
     "Ingen får si «Ja» eller «Nei» resten av spillet. Den som sier et av de forbudte ordene, tar 2 slurker",
     "Ingen fred: alle tar 3 slurker",
@@ -27,11 +27,12 @@
     "Hvis det røykes weed i kveld, blir hver slurk til ett trekk de neste 2 rundene. Hvis det ikke er noe weed, eller noen ikke røyker, drikker den personen dobbelt ☺️",
     "Er du født i en partallsmåned, får du ikke bruke den ene armen resten av spillet. Ellers får du ikke bruke noen av armene",
     "Fyll et glass og ha oppi hva du vil. Fram til glasset er tomt, drikker alle spillerne av det",
-    "Du får bare se ned resten av spillet",
+    "Du kan bare se ned i én runde",
     "Du må ikke snu deg når noen roper på deg. Gjør du det, tar du 1 slurk",
     "Du må drikke hver gang noen sier «Hvem sin tur er det?» eller «Er det min tur?»",
     "Alle må gjenta det siste ordet i hver setning. Setning. 1 slurk for hver feil. Feil. Regelen slutter når noen tømmer et helt glass. Glass",
-    "Du og spilleren rett overfor skal begge gjøre begge utfordringene deres."
+    "Du og spilleren rett overfor skal begge gjøre begge utfordringene deres.",
+    "To ganger i løpet av spillet kan du få en annen spiller til å utføre en utfordring for deg. Én gang i løpet av spillet må du utføre en utfordring for en annen spiller. Hvis spillet er over uten at du har gjort det, kan de andre hevne seg"
   ],
   "frikiQuestions": [
     "Bytt på å nevne anime-serier. Den som ikke kommer på noe nytt eller gjentar noe som allerede er sagt, tømmer glasset",
@@ -988,7 +989,7 @@
     "Kyss en spiller av samme kjønn eller ta 3 slurker",
     "Kyss ---- på ryggen og tegn noe med munnen. Nekter du, eller gjetter personen ikke hva du tegnet, tar du 3 slurker",
     "Hver spiller velger en ingrediens som din neste drink skal inneholde.",
-    "Hver spiller velger ett ord. Send en melding til noen der alle ordene er med, eller ta 4 slurker",
+    "Hver spiller velger et ord. Send en melding til noen som inneholder alle ordene, eller drikk 4 slurker",
     "Alle de andre kan bite deg et sted på kroppen de selv velger. Den som nekter, tar 3 slurker. Hold dere innen rimelige grenser",
     "Alle de andre kan gi deg én ørefik et sted på kroppen de selv velger. Nekter du, tar du 1 slurk per spiller",
     "Alle de andre kan slikke deg et sted på kroppen de selv velger. Den som nekter, tar 3 slurker. Hold dere innen rimelige grenser",
@@ -1236,7 +1237,8 @@
     "Legg deg på gulvet og la de andre gå over deg",
     "Gå på do, ta et frekt bilde og send det til ----",
     "Vær alene i 5 minutter med hvem du vil, eller så lenge du synes er nødvendig",
-    "Vær alene i 5 minutter med personen gruppa velger, eller drikk 3 slurker"
+    "Vær alene i 5 minutter med personen gruppa velger, eller drikk 3 slurker",
+    "Så kjipt: ta #### burpees"
   ],
   "equipos": [
     "----, ta 1 slurk for hver single på laget ditt",
