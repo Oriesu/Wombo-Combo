@@ -71,7 +71,7 @@ See [Media provenance](docs/asset-licenses.md) for the full recorded conditions.
 
 ## Interface icons
 
-The top bar and minigame interface use WebP versions of [Font Awesome Free](https://fontawesome.com/license/free) icons by Fonticons, Inc., under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and [Material Icons](https://github.com/google/material-design-icons) by Google, under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). The glyphs were rasterized and are tinted by the application's theme.
+The top bar and minigame interface use WebP versions of [Font Awesome Free](https://fontawesome.com/license/free) icons by Fonticons, Inc., under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and [Material Icons](https://github.com/google/material-design-icons) by Google, under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). The glyphs were rasterized and are tinted by the application's theme. The Web top bar uses the GitHub, Google Play and App Store brand glyphs from Font Awesome Free 7.2.0; the marks belong to their respective owners and do not imply endorsement.
 
 ## Dependencies and fonts
 

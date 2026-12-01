@@ -5,6 +5,7 @@ import '../common/screen_components.dart';
 import '../common/layout_metrics.dart';
 import '../common/horizontal_scroll_region.dart';
 import 'package:provider/provider.dart';
+import 'package:url_launcher/url_launcher.dart';
 import 'appearance/appearance_overlay.dart';
 import '../common/event_theme.dart';
 import '../common/player/player_provider.dart';
@@ -57,6 +58,32 @@ class AppTopBar extends StatelessWidget {
   void _openBugReport(BuildContext context) {
     AppAudioController.instance.playTick();
     showBugReportDialog(context, diagnosticsBuilder: bugDiagnosticsBuilder);
+  }
+
+  Future<void> _openWebLink(BuildContext context, String url) async {
+    AppAudioController.instance.playTick();
+
+    try {
+      if (await launchUrl(Uri.parse(url), webOnlyWindowName: '_blank')) return;
+    } catch (_) {
+    }
+
+    if (context.mounted) {
+      ScaffoldMessenger.maybeOf(context)?.showSnackBar(SnackBar(content: Text(context.l10n.supportOpenLinkFailed)));
+    }
+  }
+
+  Widget _webLinkButton(BuildContext context, String label, String asset, Color accent, double size, double iconSize, String? url) {
+    return IconButton(
+      tooltip: label,
+      onPressed: url == null ? null : () => _openWebLink(context, url),
+      color: accent,
+      disabledColor: accent.withValues(alpha: 0.4),
+      iconSize: iconSize,
+      padding: EdgeInsets.zero,
+      constraints: BoxConstraints.tightFor(width: size, height: size),
+      icon: WebpIcon(asset, color: url == null ? accent.withValues(alpha: 0.4) : accent)
+    );
   }
 
   String _volumeIcon(double volume) {
@@ -169,13 +196,16 @@ class AppTopBar extends StatelessWidget {
                     final languageTextWidth = languagePainter.width;
                     languagePainter.dispose();
                     final regularButtons = 4 + (connectionController.hasConnection ? 1 : 0) + (consentManager.privacyOptionsRequired ? 1 : 0);
-                    final actionWidth = regularButtons * (controlSize + buttonGap) + 2 * languageInset + scaledIconSize + languageGap +
+                    final baseActionWidth = regularButtons * (controlSize + buttonGap) + 2 * languageInset + scaledIconSize + languageGap +
                       languageTextWidth + buttonGap;
+                    final availableWidth = math.max(0.0,
+                      barConstraints.maxWidth - (controlSize + buttonGap + (players.length >= 2 ? controlSize + buttonGap * 3 + 1.5 : 0)));
+                    final actionWidth = baseActionWidth + (usesWebGameLayout ? 3 * (controlSize + buttonGap) : 0);
+
+                    final titleReserve = usesWebGameLayout && showTitle ? math.max(0.0, availableWidth - baseActionWidth) : 0.0;
 
                     return SizedBox(
-                      width: math.min(math.max(0.0,
-                        barConstraints.maxWidth - (controlSize + buttonGap + (players.length >= 2 ? controlSize + buttonGap * 3 + 1.5 : 0))),
-                          actionWidth),
+                      width: math.min(availableWidth - titleReserve, actionWidth),
                       child: HorizontalScrollRegion(
                         reverse: true,
                         child: Row(
@@ -269,7 +299,17 @@ class AppTopBar extends StatelessWidget {
                                   )
                                 )
                               )
-                            )
+                            ),
+                            if (usesWebGameLayout) ...[
+                              SizedBox(width: buttonGap),
+                              _webLinkButton(context, 'GitHub', 'ui_github.webp', iconAccent, controlSize, scaledIconSize,
+                                'https://github.com/Oriesu/Wombo-Combo'),
+                              SizedBox(width: buttonGap),
+                              _webLinkButton(context, 'Google Play', 'ui_google_play.webp', iconAccent, controlSize, scaledIconSize,
+                                'https://play.google.com/store/apps/details?id=com.javiersanchez.wombo_combo&hl=es&pli=1'),
+                              SizedBox(width: buttonGap),
+                              _webLinkButton(context, 'App Store', 'ui_app_store.webp', iconAccent, controlSize, scaledIconSize, null)
+                            ]
                           ]
                         )
                       )

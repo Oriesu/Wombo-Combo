@@ -206,7 +206,7 @@ class PublicInfoScreen extends StatelessWidget {
     _section(theme, 'Other third-party artwork and sound',
       'The roulette animation is by Juan González Naranjo (Skyltie). The counter and card-flip sounds are based on CC0 recordings; the dice-roll effect is adapted under the Pixabay Content License. '
       'Six Easter egg motifs originate from Openclipart under CC0 1.0; the fourth egg also incorporates Spanish card artwork subject to CC BY-SA 3.0 where applicable. '
-      'Interface icons adapted from Font Awesome Free and Google Material Icons retain their respective licenses. PayPal and Buy Me a Coffee marks belong to their respective owners.', [
+      'Interface icons adapted from Font Awesome Free and Google Material Icons retain their respective licenses. GitHub, Google Play, App Store, PayPal and Buy Me a Coffee marks belong to their respective owners.', [
         _link('Skyltie', 'https://www.youtube.com/@skyltie'),
         _link('Pixabay Content License', 'https://pixabay.com/service/terms/'),
         _link('Openclipart', 'https://openclipart.org/share'),
