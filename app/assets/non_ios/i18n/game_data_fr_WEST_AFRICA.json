@@ -18,7 +18,7 @@
     "Le fisc réclame une taxe supplémentaire : chaque joueur enlève un vêtement et reste comme ça jusqu'à la fin de la partie",
     "Jusqu'à la fin du jeu, personne ne peut aller aux toilettes sans avoir fini son verre",
     "Les joueurs qui portent des lunettes sont immunisés contre les cases où il faut boire. Ils peuvent redistribuer les gorgées qui leur reviennent 😎",
-    "Pendant les 2 prochains tours, quiconque regarde quelqu'un dans les yeux boit 1 gorgée pour son audace",
+    "Les joueurs qui te regardent dans les yeux pendant les 2 prochains tours doivent boire une gorgée pour leur audace",
     "Personne ne touche à son téléphone, sauf pour jouer à Wombo Combo ou relever un défi. Le premier qui le fait boit 3 gorgées",
     "Ni « oui » ni « non » pendant cette partie. Quiconque prononce l'un des mots interdits boit 2 gorgées",
     "Pas de répit ce soir : tout le monde boit 3 gorgées",
@@ -27,11 +27,12 @@
     "Si un joint tourne ce soir, pendant 2 tours chaque gorgée devient une bouffée. S'il n'y a pas de joint ou si quelqu'un ne fume pas, ses gorgées sont simplement doublées ☺️",
     "Si tu es né pendant un mois pair, tu ne peux plus utiliser un bras jusqu'à la fin de la partie. Sinon, tu ne peux utiliser aucun des deux",
     "Prépare un verre avec ce que tu veux dedans. Tant qu'il n'est pas vide, tout le monde boit dans ce verre",
-    "Tu ne peux regarder que vers le bas jusqu'à la fin de la partie",
+    "Tu ne peux regarder que vers le bas pendant un tour",
     "Interdiction de te retourner quand on t'appelle. Si tu le fais, bois 1 gorgée",
     "Tu dois boire chaque fois que quelqu'un dit « C'est à qui ? » ou « C'est à moi ? »",
     "Tout le monde doit répéter le dernier mot de chaque phrase. Phrase. 1 gorgée par erreur. Erreur. Ça s'arrête quand quelqu'un finit son verre d'un trait. Trait",
-    "Toi et la personne en face de toi devez relever les deux défis"
+    "Toi et la personne en face de toi devez relever les deux défis",
+    "Deux fois pendant la partie, tu peux demander à un autre joueur de relever un défi à ta place. Une fois pendant la partie, tu dois relever un défi à la place d’un autre joueur. Si la partie se termine sans que tu l’aies fait, les autres pourront se venger"
   ],
   "frikiQuestions": [
     "À tour de rôle, citez des anime. La personne qui sèche ou répète une réponse finit son verre",
@@ -988,7 +989,7 @@
     "Embrasse un joueur du même genre que toi ou bois 3 gorgées",
     "Dessine ce que tu veux avec tes lèvres dans le dos de ----. Si tu refuses ou si la personne ne devine pas, bois 3 gorgées",
     "Chaque joueur choisit un ingrédient que devra contenir ton prochain verre",
-    "Chaque joueur choisit un mot. Envoie à quelqu'un un message contenant tous ces mots ou bois 4 gorgées",
+    "Chaque joueur choisit un mot. Envoie à quelqu’un un message contenant tous ces mots ou bois 4 gorgées",
     "Tous les autres joueurs doivent te mordre sur la partie du corps de leur choix. Quiconque refuse boit 3 gorgées. Pas d'abus",
     "Tous les autres joueurs doivent te donner une claque sur la partie du corps de leur choix, ou bois 1 gorgée par joueur",
     "Tous les autres joueurs doivent te lécher sur la partie du corps de leur choix. Quiconque refuse boit 3 gorgées. Pas d'abus",
@@ -1236,7 +1237,8 @@
     "Allonge-toi au sol. Les autres doivent passer au-dessus de toi",
     "Va aux toilettes, prends une photo sexy et envoie-la à ----",
     "Isole-toi 5 minutes avec la personne de ton choix, ou plus si nécessaire",
-    "Isole-toi 5 minutes avec la personne choisie par le groupe ou bois 3 gorgées"
+    "Isole-toi 5 minutes avec la personne choisie par le groupe ou bois 3 gorgées",
+    "Pas de chance : fais #### burpees"
   ],
   "equipos": [
     "----, bois 1 gorgée pour chaque membre célibataire de ton équipe",

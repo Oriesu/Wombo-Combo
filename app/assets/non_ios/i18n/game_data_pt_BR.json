@@ -18,7 +18,7 @@
     "A Receita Federal inventou mais uma taxa: cada jogador tira uma peça de roupa e fica sem ela durante toda a partida",
     "Até o fim do jogo, para todos os jogadores, é proibido ir ao banheiro sem terminar o copo",
     "Jogadores de óculos têm imunidade às casas de 'Beber'. Podem redistribuir os goles que receberem 😎",
-    "Os jogadores que fizerem contato visual nas próximas 2 rodadas devem beber um gole por tamanha ousadia",
+    "Quem olhar nos seus olhos durante as próximas 2 rodadas deve beber um gole pela ousadia",
     "Ninguém pode mexer no celular (exceto para jogar Wombo Combo ou cumprir desafios). O primeiro que mexer bebe 3 goles",
     "Nem 'Sim' nem 'Não' nesta partida. Quem disser uma das palavras proibidas bebe 2 goles",
     "Não haverá paz para os canalhas: todo mundo bebe 3 goles",
@@ -27,11 +27,12 @@
     "Se o baseado estiver presente nesta noite, durante 2 rodadas os goles viram tragos. Se ela não estiver ou o jogador não fumar, os goles apenas dobram ☺️",
     "Se você nasceu em um mês par, não pode usar um braço durante toda a partida. Caso contrário, não pode usar nenhum",
     "Sirva um copo e coloque o que quiser nele. Enquanto não estiver vazio, todos os jogadores bebem desse copo",
-    "Você só pode olhar para baixo até o fim da partida",
+    "Você só pode olhar para baixo durante uma rodada",
     "É proibido virar quando chamarem você, sob pena de 1 gole",
     "Você tem que beber sempre que alguém disser 'De quem é a vez?' ou 'É minha vez?'",
     "Todos os jogadores devem repetir a última palavra de cada frase. Frase. 1 gole por erro. Erro. Para quando alguém virar o copo cheio de uma vez. Vez",
-    "Você e o jogador à sua frente farão os desafios um do outro"
+    "Você e o jogador à sua frente farão os desafios um do outro",
+    "Duas vezes durante a partida, você pode fazer outro jogador cumprir um desafio no seu lugar. Uma vez durante a partida, você deve cumprir um desafio no lugar de outro jogador. Se a partida terminar sem que você tenha feito isso, os outros podem se vingar"
   ],
   "frikiQuestions": [
     "Em turnos, falem nomes de animes; quem não souber ou repetir termina o drink",
@@ -988,7 +989,7 @@
     "Beije um jogador do mesmo gênero ou beba 3 goles",
     "Beije as costas de ---- desenhando o que quiser. Se não fizer ou a pessoa não adivinhar o desenho, beba 3 goles",
     "Cada jogador escolhe um ingrediente que sua próxima bebida deverá conter.",
-    "Cada jogador escolhe uma palavra. Mande uma mensagem para alguém usando todas elas ou beba 4 goles",
+    "Cada jogador escolhe uma palavra. Mande para alguém uma mensagem que contenha todas elas ou beba 4 goles",
     "Cada um dos outros jogadores deve dar uma mordida na parte do corpo que escolher. Quem se recusar bebe 3 goles (sem passar dos limites)",
     "Cada um dos outros jogadores deve dar um tapa em você na parte do corpo que escolher, ou você bebe 1 gole por jogador",
     "Cada um dos outros jogadores deve lamber uma parte do seu corpo à escolha. Quem se recusar bebe 3 goles (sem passar dos limites)",
@@ -1236,7 +1237,8 @@
     "Deite no chão e deixe os outros jogadores passarem por cima de você",
     "Vá ao banheiro, tire uma foto provocante e mande para ----",
     "Fique 5 minutos a sós com quem você quiser (ou pelo tempo que achar necessário)",
-    "Fique 5 minutos a sós com quem o grupo escolher ou beba 3 goles"
+    "Fique 5 minutos a sós com quem o grupo escolher ou beba 3 goles",
+    "Se ferrou: faça #### burpees"
   ],
   "equipos": [
     "----, beba 1 gole por cada integrante solteiro do seu time",
