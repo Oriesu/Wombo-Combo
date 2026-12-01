@@ -18,7 +18,7 @@
     "El fisco viene por lo suyo: cada jugador se quita una prenda y se queda sin ella durante toda la partida",
     "Hasta el final del juego, nadie puede ir al baño sin acabarse primero el vaso",
     "Quienes usen anteojos tienen inmunidad en las casillas de beber. Pueden repartir entre otros los tragos que les toquen 😎",
-    "Durante las próximas 2 rondas, quienes se miren directo a los ojos toman un trago",
+    "Durante las próximas 2 rondas, quienes te miren directamente a los ojos toman un trago por su osadía",
     "Nadie puede tocar su celular, salvo para jugar Wombo Combo o cumplir un reto. La primera persona que lo haga toma 3 tragos",
     "Ni 'sí' ni 'no' durante esta partida. Quien diga una de las palabras prohibidas toma 2 tragos",
     "No hay paz para los malvados: todos se toman 3 tragos",
@@ -27,11 +27,12 @@
     "Si hoy hay marihuana, durante 2 rondas cada trago se convierte en una pitada. Si no hay o alguien no fuma, a esa persona simplemente se le duplican los tragos ☺️​",
     "Si naciste en un mes par, no podés usar un brazo durante toda la partida. Si naciste en un mes impar, no podés usar ninguno",
     "Prepará un trago y echale lo que quieras. Mientras quede algo en el vaso, todos toman de ahí",
-    "Solo podés mirar hacia abajo en lo que queda de partida",
+    "Solo podés mirar hacia abajo durante una ronda",
     "No te podés dar vuelta cuando te llamen. Si lo hacés, tomá un trago",
     "Tenés que tomar cada vez que alguien diga '¿A quién le toca?' o '¿Me toca a mí?'",
     "Todos deben repetir la última palabra de cada frase. Frase. Un trago por cada error. Error. Esto termina cuando alguien se acaba un vaso lleno de una. Una",
-    "Vos y el jugador de enfrente harán los retos del otro"
+    "Vos y el jugador de enfrente harán los retos del otro",
+    "Dos veces durante la partida, podés hacer que otro jugador haga un reto por vos. Una vez durante la partida, debés hacer un reto por otro jugador. Si termina la partida sin que lo hayas hecho, los demás se pueden vengar"
   ],
   "frikiQuestions": [
     "Por turnos, digan animes. Quien no sepa o repita, se acaba el trago",
@@ -988,7 +989,7 @@
     "Besá a un jugador de tu mismo sexo o tomá 3 tragos",
     "Besá la espalda de ---- dibujando lo que quieras. Si no lo hacés o no adivina qué es, tomá 3 tragos",
     "Cada jugador elige un ingrediente que deberá contener tu próxima copa",
-    "Cada jugador elige una palabra. Mandale un mensaje a alguien que contenga todas o tomá 4 tragos",
+    "Cada jugador elige una palabra. Mandale a alguien un mensaje que contenga todas o tomá 4 tragos",
     "Cada jugador debe darte un mordisco donde quiera. Quien se niegue toma 3 tragos (sin pasarse de la raya)",
     "Cada uno de los demás jugadores debe darte un cachetazo en la parte del cuerpo que elija o tomá un trago por jugador",
     "Cada jugador debe lamerte donde quiera. Quien se niegue toma 3 tragos (sin pasarse de la raya)",
@@ -1236,7 +1237,8 @@
     "Acostate en el suelo; los demás jugadores deben pasarte por encima",
     "Andá al baño, sacate una foto provocativa y mandásela a ----",
     "Andate 5 minutos a solas con quien vos quieras (o lo que consideres necesario)",
-    "Andate 5 minutos a solas con quien el grupo elija o tomá 3 tragos"
+    "Andate 5 minutos a solas con quien el grupo elija o tomá 3 tragos",
+    "Te jodiste: hacé #### burpees"
   ],
   "equipos": [
     "----, tomá un trago por cada jugador de tu equipo que esté soltero",
