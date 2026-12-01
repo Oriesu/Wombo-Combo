@@ -50,7 +50,7 @@ From a synchronized Ubuntu checkout, compile, sign and upload an iOS build to Ap
 ./scripts/release/ios.sh VERSION CODE --testflight
 ```
 
-Add `--release` to update the rolling GitHub Release too. On macOS, the default remains local Xcode compilation; `--remote` forces Actions and `--testflight` selects the remote path. See [remote iOS builds and TestFlight](docs/scripts.md#remote-ios-builds-github-actions) for setup, credential renewal, validation and retry instructions. Uploading does not itself submit the app for App Review or release it in the App Store.
+Add `--release` to update the rolling GitHub Release too. Android can also upload both signed bundles to an explicitly chosen Google Play track using `./scripts/release/android.sh VERSION CODE --play TRACK`; see [Google Play publication](docs/scripts.md#google-play-publication-optional). On macOS, the default remains local Xcode compilation; `--remote` forces Actions and `--testflight` selects the remote path. See [remote iOS builds and TestFlight](docs/scripts.md#remote-ios-builds-github-actions) for setup, credential renewal, validation and retry instructions. Uploading does not itself submit the app for App Review or release it in the App Store.
 
 ## Localization
 

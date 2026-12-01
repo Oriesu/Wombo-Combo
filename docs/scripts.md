@@ -152,7 +152,7 @@ Web serves `build/web` at `http://localhost:8080` using Python 3. The script pre
 Start with a clean `main` branch synchronized with GitHub. The release scripts accept a version in `x.y.z` format and a positive build code:
 
 ```sh
-./scripts/release/android.sh VERSION CODE [--release]
+./scripts/release/android.sh VERSION CODE [--release] [--play TRACK]
 ./scripts/release/ios.sh VERSION CODE [--release] [--remote] [--testflight]
 ```
 
@@ -163,6 +163,43 @@ Android and iOS use the supplied version and code. Android Legacy increments the
 Run on the Android development machine. The script updates each application's pubspec, Gradle version values and local properties. It requires Java 17, both Flutter SDKs and each application's local `android/key.properties` signing configuration. Set `FLUTTER_BIN` and `FLUTTER_LEGACY_BIN` to override the SDK paths.
 
 The script builds a signed release AAB and a universal release APK for each Android variant. Both variants are attempted; a variant replaces its local artifacts after both builds succeed. Any build failure prevents the version commit, push and GitHub Release upload.
+
+### Google Play publication (optional)
+
+Android and Android Legacy share one application ID (`com.javiersanchez.wombo_combo`). Use the existing Google Play Developer API service account, with application-specific permissions for the intended track (testing or production). The release script uploads only the two signed AAB files, not APKs. Install the local Python dependency outside the checkout:
+
+```sh
+python3 -m venv "$HOME/.venvs/wombo-play"
+"$HOME/.venvs/wombo-play/bin/python" -m pip install 'google-auth[requests]'
+export PLAY_PYTHON="$HOME/.venvs/wombo-play/bin/python"
+export GOOGLE_APPLICATION_CREDENTIALS="/absolute/private/path/service-account.json"
+```
+
+Use the actual existing private JSON file; do not generate or commit a new key unnecessarily. The tool uses the androidpublisher scope. Authentication and track visibility can be checked without committing any change:
+
+```sh
+"$PLAY_PYTHON" -m scripts.release.google_play --check-auth
+"$PLAY_PYTHON" -m scripts.release.google_play --check
+```
+
+The second command opens and discards a temporary Play edit; it does not upload bundles or publish, but opening an edit can invalidate another edit created by the same account. Do not run during another release or when editing Play Console.
+
+```sh
+./scripts/release/android.sh VERSION CODE --play internal
+./scripts/release/android.sh VERSION CODE --release --play production
+```
+
+Choose only one command for an intended publication. The track is explicit: `internal` resolves to the actual API track (including `qa` when appropriate), `production` requests a completed production release, or use an exact existing custom track name. No default Play publication occurs. `--release` independently updates GitHub. Both bundles are built, structurally audited and recorded before the Play upload; the legacy version and code are incremented as usual. The uploader checks receipt hashes and Google's returned SHA-256/version codes, prepares one edition containing both codes, validates it and commits once. It refuses to overwrite a draft, multiple releases, active/halted staged rollout, or an ambiguous/downgrade replacement. It requests ERROR_IF_IN_REVIEW rather than cancelling an existing review, and does not add release notes or edit listings. Google may still require review or managed publication; commit success is not a guarantee of immediate availability.
+
+If Google Play fails after a successful local build, check Play Console before retrying. To retry using the recorded binaries without building or updating GitHub:
+
+```sh
+./scripts/release/android.sh VERSION CODE --play-only TRACK
+```
+
+This verifies the existing receipt. If both AABs already exist with matching codes and SHA-256, they are reused; if the same completed release is already present and both bundles match, the request is a no-op. A code with different bytes is rejected. An ambiguous commit response is not automatically retried. Use `--publish-only --play TRACK` only if you explicitly want to retry both GitHub and Google Play; `--play-only` cannot be combined with either `--release` or `--publish-only`. Do not reuse build numbers for different bytes. Do not run concurrent releases or edit Play Console during the API operation. The API account needs the appropriate Play Console permissions in addition to valid credentials; a key used for store listings may not have release permission.
+
+References: [Google Play edits](https://developers.google.com/android-publisher/edits), [bundles](https://developers.google.com/android-publisher/api-ref/rest/v3/edits.bundles), [tracks](https://developers.google.com/android-publisher/tracks), [commit](https://developers.google.com/android-publisher/api-ref/rest/v3/edits/commit). Fixture tests: `python3 -m unittest scripts.release.test_google_play`.
 
 ### iOS
 

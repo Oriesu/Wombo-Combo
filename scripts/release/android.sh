@@ -3,9 +3,53 @@ set -euo pipefail
 
 source "$(dirname -- "${BASH_SOURCE[0]}")/release_common.sh"
 
-prepare_release "$@"
+PLAY_TRACK=""
+PLAY_ONLY=false
+args=()
+while (( $# )); do
+  case "$1" in
+    --play|--play-only)
+      [[ -z "$PLAY_TRACK" && $# -ge 2 && -n "$2" && "$2" != --* ]] || fail 'Indica un único canal: --play production, --play internal, etc.'
+      [[ "$1" != --play-only ]] || PLAY_ONLY=true
+      PLAY_TRACK="$2"
+      shift 2 ;;
+    *) args+=("$1"); shift ;;
+  esac
+done
+if "$PLAY_ONLY"; then
+  for arg in "${args[@]}"; do
+    case "$arg" in
+      --release|--publish-only) fail '--play-only no se combina con --release ni --publish-only' ;;
+    esac
+  done
+  args+=(--publish-only)
+fi
+prepare_release "${args[@]}"
+
+play_python="${PLAY_PYTHON:-python3}"
+if [[ -n "$PLAY_TRACK" ]]; then
+  command -v "$play_python" >/dev/null || fail 'Python de Google Play no encontrado (PLAY_PYTHON)'
+  "$play_python" -m scripts.release.google_play --check-auth
+fi
+
+publish_play() {
+  local source
+  if [[ -n "$REQUESTED_SOURCE_COMMIT" ]]; then
+    source="$(release_receipt verify android --source-commit "$REQUESTED_SOURCE_COMMIT")" || fail 'No se pudo validar la procedencia'
+  else
+    source="$(release_receipt verify android)" || fail 'No se pudo validar la procedencia'
+  fi
+  "$play_python" -m scripts.release.google_play --track "$PLAY_TRACK" \
+    --version "$NEW_VERSION" --code "$NEW_CODE" --source-commit "$source"
+}
+
 if "$PUBLISH_ONLY"; then
-  publish_existing_release android
+  if ! "$PLAY_ONLY"; then
+    publish_existing_release android
+  fi
+  if [[ -n "$PLAY_TRACK" ]]; then
+    publish_play
+  fi
   exit 0
 fi
 
@@ -56,6 +100,15 @@ if (( failed )); then
   fail 'No se publica en Git. Los cambios de versión quedan locales para revisar y los artefactos correctos se conservan.'
 fi
 
+if [[ -n "$PLAY_TRACK" ]]; then
+  python3 -m scripts.audits.verify_release_notices \
+    --target android.aab --target android_legacy.aab --require-sdk-notices
+fi
+
 finalize_release android \
   platforms/android/pubspec.yaml platforms/android/android/app/build.gradle.kts \
   platforms/android_legacy/pubspec.yaml platforms/android_legacy/android/app/build.gradle.kts
+
+if [[ -n "$PLAY_TRACK" ]]; then
+  publish_play
+fi
