@@ -18,7 +18,7 @@
     "Daňováci vymysleli novú daň: každý hráč si dá dole jeden kus oblečenia a do konca hry si ho nesmie obliecť späť",
     "Kým hra trvá, nikto nesmie ísť na záchod, kým nevyprázdni svoj pohár",
     "Hráči s okuliarmi majú imunitu voči políčkam 'Pi'. Glgy, ktoré by mali vypiť, môžu rozdať ostatným 😎",
-    "Všetci, ktorí si počas nasledujúcich 2 kôl pozrú niekomu do očí, vypijú 1 glg za odvahu",
+    "Hráči, ktorí sa ti počas nasledujúcich 2 kôl pozrú do očí, si musia za svoju trúfalosť odpiť",
     "Nikto sa nesmie dotknúť telefónu okrem hrania Wombo Combo alebo plnenia výzvy. Prvý, kto to poruší, vypije 3 glgy",
     "Do konca hry nikto nesmie povedať 'Áno' ani 'Nie'. Kto vysloví jedno zo zakázaných slov, vypije 2 glgy",
     "Žiadny pokoj: všetci vypijú 3 glgy",
@@ -27,11 +27,12 @@
     "Ak sa dnes večer fajčí tráva, každý glg sa na 2 kolá mení na jeden šluk. Kto nefajčí alebo ak tráva nie je, pije dvojnásobok ☺️",
     "Ak si sa narodil/a v párnom mesiaci, do konca hry nesmieš používať jednu ruku. Inak nesmieš používať žiadnu",
     "Naplň pohár a daj doň, čo chceš. Kým nebude prázdny, všetci hráči pijú z neho",
-    "Do konca hry sa smieš pozerať len dole",
+    "Počas jedného kola sa môžeš pozerať iba nadol",
     "Nesmieš sa otočiť, keď na teba niekto zavolá. Ak sa otočíš, vypiješ 1 glg",
     "Musíš piť vždy, keď niekto povie 'Kto je na rade?' alebo 'Som na rade ja?'",
     "Všetci musia zopakovať posledné slovo každej vety. Vety. Za každú chybu 1 glg. Chybu. Pravidlo končí, keď niekto vypije celý pohár na ex. Ex",
-    "Ty a hráč oproti sebe si navzájom plníte výzvy"
+    "Ty a hráč oproti sebe si navzájom plníte výzvy",
+    "Dvakrát počas hry môžeš nechať iného hráča splniť úlohu za teba. Raz počas hry musíš splniť úlohu za iného hráča. Ak sa hra skončí a ty to neurobíš, ostatní sa ti môžu pomstiť"
   ],
   "frikiQuestions": [
     "Striedajte sa a menujte anime seriály. Kto si nespomenie na nič nové alebo niečo zopakuje, vypije pohár do dna",
@@ -988,7 +989,7 @@
     "Pobozkaj hráča rovnakého pohlavia, alebo vypi 3 glgy",
     "Pobozkaj ---- na chrbát a ústami niečo nakresli. Keď odmietneš alebo neuhádne, čo si nakreslil/a, vypi 3 glgy",
     "Každý hráč vyberie jednu ingredienciu, ktorú musí obsahovať tvoj ďalší drink",
-    "Každý hráč vyberie jedno slovo. Pošli niekomu správu, v ktorej použiješ všetky tie slová, alebo vypi 4 glgy",
+    "Každý hráč vyberie jedno slovo. Pošli niekomu správu obsahujúcu všetky tieto slová alebo vypi 4 dúšky",
     "Každý z ostatných hráčov ťa musí uhryznúť do časti tela, ktorú si vyberie. Kto odmietne, vypije 3 glgy (žiadne prekračovanie hraníc)",
     "Každý z ostatných hráčov ťa musí raz plesknúť po časti tela, ktorú si vyberie, alebo vypi 1 glg za každého hráča",
     "Každý z ostatných hráčov ťa musí olízať na časti tela, ktorú si vyberie. Kto odmietne, vypije 3 glgy (žiadne prekračovanie hraníc)",
@@ -1236,7 +1237,8 @@
     "Ľahni si na zem a nech ostatní, aby cez teba prekračovali",
     "Choď na záchod, urob odvážnu fotku a pošli ju ----",
     "Buď 5 minút o samote s kýmkoľvek chceš, alebo tak dlho, ako uznáš za nutné",
-    "Buď 5 minút o samote s človekom, ktorého vyberie skupina, alebo vypi 3 glgy"
+    "Buď 5 minút o samote s človekom, ktorého vyberie skupina, alebo vypi 3 glgy",
+    "Máš smolu: urob #### angličákov"
   ],
   "equipos": [
     "----, vypi 1 glg za každého nezadaného vo svojom tíme",

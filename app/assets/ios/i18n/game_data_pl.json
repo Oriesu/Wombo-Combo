@@ -15,18 +15,19 @@
     "Urząd Skarbowy przyszedł po swoje: każdy gracz zdejmuje jedną część garderoby i nie zakłada jej do końca gry",
     "Do końca gry nikt nie może iść do toalety, dopóki najpierw nie opróżni swojego kubka",
     "Gracze w okularach mają immunitet na pola „Pij”. Mogą przekazać swoje łyki innym graczom 😎",
-    "Każdy, kto przez następne 2 rundy nawiąże z kimś kontakt wzrokowy, pije 1 łyk za taką bezczelność",
+    "Gracze, którzy spojrzą ci w oczy w ciągu następnych 2 rund, muszą wypić łyk za swoją śmiałość",
     "Nikt nie może dotykać telefonu, chyba że po to, by grać w Wombo Combo albo wykonać wyzwanie. Pierwsza osoba, która go dotknie, pije 3 łyki",
     "Do końca gry nie wolno mówić „tak” ani „nie”. Kto wypowie jedno z zakazanych słów, pije 2 łyki",
     "Nie ma litości dla łajdaków: wszyscy piją po 3 łyki",
     "Po kolei każdy gracz daje 1 łyk dowolnie wybranej osobie",
     "Jeśli urodziłeś/urodziłaś się w parzystym miesiącu, przez całą grę nie możesz używać jednej ręki. W przeciwnym razie nie możesz używać żadnej",
     "Nalej do kubka, co tylko chcesz. Dopóki nie będzie pusty, wszyscy piją właśnie z niego",
-    "Do końca gry możesz patrzeć tylko w dół",
+    "Przez jedną rundę możesz patrzeć tylko w dół",
     "Nie wolno ci się odwracać, gdy ktoś cię woła. Jeśli to zrobisz, pijesz 1 łyk",
     "Pijesz za każdym razem, gdy ktoś powie „Czyja kolej?” albo „Teraz ja?”",
     "Każdy musi powtarzać ostatnie słowo każdego zdania. Zdania. 1 łyk za każdy błąd. Błąd. Koniec, gdy ktoś wypije cały kubek na raz. Raz",
-    "Ty i osoba naprzeciwko wykonujecie swoje wyzwania nawzajem"
+    "Ty i osoba naprzeciwko wykonujecie swoje wyzwania nawzajem",
+    "Dwa razy w trakcie gry możesz poprosić innego gracza, żeby wykonał za ciebie wyzwanie. Raz w trakcie gry musisz wykonać wyzwanie za innego gracza. Jeśli gra się skończy, a ty tego nie zrobisz, pozostali mogą się zemścić"
   ],
   "frikiQuestions": [
     "Po kolei wymieniajcie anime. Kto nie potrafi podać kolejnego albo powtórzy już wymienione, dopija swój napój",
@@ -1202,7 +1203,8 @@
     "Połóż się na podłodze. ---- wlewa ci napój do ust z wysokości ####0 cm",
     "Połóż się na podłodze i pozwól pozostałym przechodzić nad tobą",
     "Spędź 5 minut sam na sam z dowolnie wybraną osobą — albo tyle, ile uznasz za potrzebne",
-    "Spędź 5 minut sam na sam z osobą wybraną przez grupę albo wypij 3 łyki"
+    "Spędź 5 minut sam na sam z osobą wybraną przez grupę albo wypij 3 łyki",
+    "No to masz: zrób #### burpees"
   ],
   "equipos": [
     "----, wypij 1 łyk za każdego singla/singielkę w swojej drużynie",

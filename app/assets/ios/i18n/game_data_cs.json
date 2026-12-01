@@ -15,18 +15,19 @@
     "Finanční správa vymyslela novou daň: každý hráč si sundá jeden kus oblečení a do konce hry si ho nesmí vzít zpátky",
     "Dokud hra trvá, nikdo nesmí na záchod, dokud nevyprázdní svou sklenici",
     "Hráči s brýlemi mají imunitu proti políčkům 'Pij'. Loky, které by měli vypít, můžou rozdat ostatním 😎",
-    "Všichni, kdo se během následujících 2 kol podívají někomu do očí, vypijí 1 lok za odvahu",
+    "Hráči, kteří se ti během příštích 2 kol podívají do očí, se musí za svou troufalost napít",
     "Nikdo se nesmí dotknout telefonu, kromě hraní Wombo Combo nebo plnění výzvy. První, kdo to poruší, vypije 3 loky",
     "Do konce hry nikdo nesmí říct 'Ano' ani 'Ne'. Kdo vysloví jedno ze zakázaných slov, vypije 2 loky",
     "Pro hříšníky není klid: všichni vypijí 3 loky",
     "Postupně každý hráč vybere někoho jiného, kdo musí vypít 1 lok",
     "Jestli ses narodil/a v sudém měsíci, do konce hry nesmíš používat jednu ruku. Jinak nesmíš používat žádnou",
     "Naplň sklenici a dej do ní, co chceš. Dokud nebude prázdná, všichni hráči pijí z ní",
-    "Do konce hry se smíš dívat jen dolů",
+    "Jedno kolo se smíš dívat jen dolů",
     "Nesmíš se otočit, když na tebe někdo zavolá. Když se otočíš, vypiješ 1 lok",
     "Musíš pít pokaždé, když někdo řekne 'Kdo je na řadě?' nebo 'Jsem na řadě já?'",
     "Všichni musí zopakovat poslední slovo každé věty. Věty. Za každou chybu 1 lok. Chybu. Pravidlo končí, až někdo vypije celou sklenici na ex. Ex",
-    "Ty a hráč naproti sobě plníte navzájem své výzvy"
+    "Ty a hráč naproti sobě plníte navzájem své výzvy",
+    "Dvakrát během hry můžeš nechat jiného hráče splnit úkol za tebe. Jednou během hry musíš splnit úkol za jiného hráče. Pokud hra skončí a ty to neuděláš, ostatní se ti mohou pomstít"
   ],
   "frikiQuestions": [
     "Střídejte se a jmenujte anime seriály. Kdo si nevzpomene na nic nového nebo něco zopakuje, vypije sklenici do dna",
@@ -971,7 +972,7 @@
     "Polib hráče stejného pohlaví, nebo vypij 3 loky",
     "Polib ---- na záda a pusou něco nakresli. Když odmítneš nebo neuhodne, co jsi nakreslil/a, vypij 3 loky",
     "Každý hráč vybere jednu přísadu, kterou musí obsahovat tvůj příští drink",
-    "Každý hráč vybere jedno slovo. Pošli někomu zprávu, ve které použiješ všechna ta slova, nebo vypij 4 loky",
+    "Každý hráč vybere jedno slovo. Pošli někomu zprávu obsahující všechna tato slova, nebo vypij 4 doušky",
     "Každý z ostatních hráčů tě musí kousnout do části těla, kterou si vybere. Kdo odmítne, vypije 3 loky (žádné překračování hranic)",
     "Každý z ostatních hráčů tě musí jednou plácnout na část těla, kterou si vybere, nebo vypiješ 1 lok za každého hráče",
     "Každý z ostatních hráčů tě musí olíznout na části těla, kterou si vybere. Kdo odmítne, vypije 3 loky (žádné překračování hranic)",
@@ -1202,7 +1203,8 @@
     "Lehni si na zem. ---- ti musí z výšky ####0 centimetrů lít drink do pusy",
     "Lehni si na zem a nech ostatní, aby přes tebe překračovali",
     "Buď 5 minut o samotě s kýmkoli chceš, nebo tak dlouho, jak uznáš za nutné",
-    "Buď 5 minut o samotě s člověkem, kterého vybere skupina, nebo vypij 3 loky"
+    "Buď 5 minut o samotě s člověkem, kterého vybere skupina, nebo vypij 3 loky",
+    "Máš smůlu: udělej #### angličáků"
   ],
   "equipos": [
     "----, vypij 1 lok za každého nezadaného ve svém týmu",
