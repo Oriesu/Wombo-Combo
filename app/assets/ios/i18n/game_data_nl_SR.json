@@ -15,18 +15,19 @@
     "De belastingdienst komt innen: iedere speler trekt één kledingstuk uit en blijft de rest van de game zonder dat kledingstuk",
     "Tot het einde van de game mag niemand naar het toilet zonder eerst zijn of haar glas leeg te drinken",
     "Spelers met een bril zijn immuun voor drinkvakjes. Ze mogen hun slokken aan andere spelers uitdelen 😎",
-    "Iedereen die in de volgende 2 rondes oogcontact maakt, drinkt 1 slok voor zoveel lef",
+    "Spelers die je de komende 2 rondes in de ogen kijken, moeten voor hun lef een slok drinken",
     "Niemand mag zijn telefoon aanraken, behalve om Wombo Combo te spelen of een opdracht uit te voeren. De eerste die het toch doet, drinkt 3 slokken",
     "De rest van de game zijn 'ja' en 'nee' verboden. Wie een van die woorden zegt, drinkt 2 slokken",
     "Vanavond is er geen genade: iedereen drinkt 3 slokken",
     "Om de beurt deelt elke speler 1 slok uit aan een speler naar keuze",
     "Ben je geboren in een maand met een even nummer, dan mag je de hele game één arm niet gebruiken. Anders mag je geen van beide armen gebruiken",
     "Maak een drankje en gooi erin wat je wilt. Zolang er nog iets in het glas zit, drinkt iedereen daaruit",
-    "Je mag de rest van de game alleen naar beneden kijken",
+    "Je mag één ronde lang alleen naar beneden kijken",
     "Je mag je niet omdraaien als iemand je roept. Doe je het toch, drink 1 slok",
     "Je moet drinken telkens wanneer iemand zegt: 'Wie is er aan de beurt?' of 'Ben ik aan de beurt?'",
     "Iedereen moet het laatste woord van elke zin herhalen. Herhalen. 1 slok per fout. Fout. Dit stopt zodra iemand een vol glas in één keer leegdrinkt. Leegdrinkt",
-    "Jij en de speler tegenover je doen allebei de twee opdrachten"
+    "Jij en de speler tegenover je doen allebei de twee opdrachten",
+    "Twee keer tijdens het spel mag je een andere speler een opdracht voor jou laten doen. Eén keer tijdens het spel moet je een opdracht voor een andere speler doen. Als het spel eindigt zonder dat je dat hebt gedaan, mogen de anderen wraak nemen"
   ],
   "frikiQuestions": [
     "Noem om de beurt anime. Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg",
@@ -971,7 +972,7 @@
     "Zoen een speler van je eigen geslacht of drink 3 slokken",
     "Zoen de rug van ---- terwijl je een vorm tekent. Weiger je of raadt die het niet, drink dan 3 slokken",
     "Elke speler kiest een ingrediënt dat je volgende drankje moet bevatten.",
-    "Elke speler kiest één woord. Stuur iemand een bericht waarin alle woorden voorkomen of drink 4 slokken",
+    "Elke speler kiest een woord. Stuur iemand een bericht waarin al die woorden voorkomen of drink 4 slokken",
     "Elke andere speler bijt je waar die wil. Wie weigert drinkt 3 slokken. Niet overdrijven",
     "Elke andere speler geeft je één klap op een lichaamsdeel naar keuze, of jij drinkt 1 slok per speler",
     "Elke andere speler likt je waar die wil. Wie weigert drinkt 3 slokken. Niet overdrijven",
@@ -1202,7 +1203,8 @@
     "Ga op de grond liggen. ---- moet vanaf ####0 cm hoogte drank in je mond gieten",
     "Ga op de grond liggen en laat de anderen over je heen stappen",
     "Breng 5 minuten alleen door met degene die jij kiest, of zolang als jij denkt nodig te hebben",
-    "Breng 5 minuten alleen door met degene die de groep kiest of drink 3 slokken"
+    "Breng 5 minuten alleen door met degene die de groep kiest of drink 3 slokken",
+    "Dikke pech: doe #### burpees"
   ],
   "equipos": [
     "----, drink 1 slok voor elke single in je team",
