@@ -15,18 +15,19 @@
     "Tax yafika: player aliyense achotse chovala chimodzi ndipo asachivalenso mpaka game itatha.",
     "Mpaka game itatha, palibe amene apite ku toilet asanamalize drink yake.",
     "Ma-player ovala magalasi salandira ma sip pa makhadi a ‘Kumwa’. Angapereke ma sip awo kwa ena 😎.",
-    "Kwa ma-round 2 otsatira, aliyense amene ayang'ana munthu m'maso amwe sip 1.",
+    "Kwa ma-round 2 otsatira, player aliyense amene akuyang'ana m'maso amwe sip 1 chifukwa cha kulimba mtima kwake.",
     "Palibe kukhudza phone, kupatula kusewera Wombo Combo kapena kuchita challenge. Woyamba kuchita zimenezi amwe ma sip 3.",
     "Musamanene ‘eya’ kapena ‘ayi’ mu game iyi. Amene wanena limodzi mwa mawuwo amwe ma sip 2.",
     "Palibe kupuma usiku uno: aliyense amwe ma sip 3.",
     "Motsatira ma-turn, player aliyense apatse sip 1 kwa player amene wasankha.",
     "Ngati unabadwa mwezi wa even number, usagwiritse ntchito mkono umodzi mpaka game itatha. Ngati ayi, usagwiritse ntchito mikono yonse iwiri.",
     "Konzani drink yokhala ndi chilichonse chimene mukufuna. Mpaka itatha, aliyense azimwa mu drink imeneyo.",
-    "Mpaka game itatha, ungoyang'ana pansi.",
+    "Pa round imodzi, ungoyang'ana pansi.",
     "Usatembenuke munthu akakuitana. Ukatembenuka, mwa sip 1.",
     "Mwa nthawi iliyonse munthu akati ‘Turn ya ndani?’ kapena ‘Ndi ine?’",
     "Aliyense abwereze mawu omaliza a sentence iliyonse. Sentence. Mistake = sip 1. Sip. Zimatha munthu akamaliza drink yake yonse. Yonse.",
-    "Iwe ndi player wokhala kutsogolo kwako muzichita challenges za wina ndi mnzake."
+    "Iwe ndi player wokhala kutsogolo kwako muzichita challenges za wina ndi mnzake.",
+    "Kawiri pa game, ukhoza kuuza player wina kuti achite challenge m'malo mwako. Kamodzi uyenera kuchita challenge m'malo mwa player wina. Ngati game itatha usanachite zimenezi, akhoza kubwezera."
   ],
   "frikiQuestions": [
     "Mosinthana, tchulani anime. Wosowa yankho kapena wobwereza zomwe zanenedwa amalize drink yake.",
@@ -971,7 +972,7 @@
     "Kiss player we same gender nawe kapena mwa 3 sips.",
     "Ndi lips zako, draw shape pa back ya ----. ngati waramba kapena wopanda ku guess, mwa 3 sips.",
     "Wosewera aliyense amasankha chosakaniza chomwe chakumwa chanu chotsatira chiyenera kukhala nacho.",
-    "Player aliyense amasankha word. Tumiza message ili ndi words zonse kwa munthu kapena mwa 4 sips.",
+    "Player aliyense amasankha word. Tumiza kwa munthu message yokhala ndi words zonse kapena mwa 4 sips.",
     "Ena onse akulumeni pa body part yomwe akufuna. Amene akana amwa 3 sips. Respect limits.",
     "Ena onse akupatseni slap pa body part yomwe akufuna, kapena iwe mwa 1 sip pa player aliyense.",
     "Ena onse akunyambiteni pa body part yomwe akufuna. Amene akana amwa 3 sips. Respect limits.",
@@ -1202,7 +1203,8 @@
     "Rara pasi. ---- anodira drink mkamwa mako kuchokera pa height ya ####0 cm.",
     "Rara pasi. Ena ayenera kupfuura pa iwe.",
     "Pita uli wega 5 minutes ndi munthu amene wasankha, kapena kulowa kapena zvichidikana.",
-    "Pita uli wega 5 minutes ndi munthu amasankhidwa ndi group kapena mwa 3 sips."
+    "Pita uli wega 5 minutes ndi munthu amasankhidwa ndi group kapena mwa 3 sips.",
+    "Walowa m'mavuto: chita burpees ####."
   ],
   "equipos": [
     "----, mwa 1 sip pa single member aliyense ali mu team yako.",
