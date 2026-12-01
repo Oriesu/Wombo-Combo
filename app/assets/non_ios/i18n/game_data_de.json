@@ -18,7 +18,7 @@
     "Die Steuerbehörde hat sich eine neue Abgabe ausgedacht: Jeder Spieler zieht ein Kleidungsstück aus und bleibt bis zum Ende des Spiels ohne dieses Teil",
     "Bis zum Ende des Spiels darf niemand aufs Klo, ohne vorher sein Glas auszutrinken",
     "Spieler mit Brille sind gegen 'Trinken'-Felder immun. Sie dürfen ihre Schlucke an andere Spieler weitergeben 😎",
-    "Wer sich in den nächsten 2 Runden in die Augen schaut, trinkt 1 Schluck für so viel Mut",
+    "Wer dir in den nächsten 2 Runden in die Augen schaut, muss für seinen Mut einen Schluck trinken",
     "Niemand darf sein Handy anfassen, außer um Wombo Combo zu spielen oder eine Aufgabe zu erfüllen. Wer es zuerst tut, trinkt 3 Schlucke",
     "Kein 'Ja' und kein 'Nein' für den Rest des Spiels. Wer eines der verbotenen Wörter sagt, trinkt 2 Schlucke",
     "Keine Ruhe für die Bösen: Alle trinken 3 Schlucke",
@@ -27,11 +27,12 @@
     "Wenn heute ein Joint die Runde macht, wird für 2 Runden aus jedem Schluck ein Zug. Gibt es keinen Joint oder raucht jemand nicht, werden die Schlucke dieser Person einfach verdoppelt ☺️",
     "Wenn du in einem geraden Monat geboren bist, darfst du für den Rest des Spiels einen Arm nicht benutzen. Sonst darfst du keinen von beiden benutzen",
     "Misch einen Drink und gib ins Glas, was du willst. Solange es nicht leer ist, trinken alle Spieler daraus",
-    "Du darfst für den Rest des Spiels nur nach unten schauen",
+    "Du darfst eine Runde lang nur nach unten schauen",
     "Du darfst dich nicht umdrehen, wenn dich jemand ruft. Tust du es doch, trink 1 Schluck",
     "Du musst jedes Mal trinken, wenn jemand fragt: 'Wer ist dran?' oder 'Bin ich dran?'",
     "Alle Spieler müssen das letzte Wort jedes Satzes wiederholen. Wiederholen. 1 Schluck pro Fehler. Fehler. Schluss ist, wenn jemand ein volles Glas auf Ex leert. Leert",
-    "Du und der Spieler dir gegenüber müsst jeweils die Aufgaben des anderen machen"
+    "Du und der Spieler dir gegenüber müsst jeweils die Aufgaben des anderen machen",
+    "Zweimal im Spiel darfst du einen anderen Spieler eine Aufgabe für dich machen lassen. Einmal im Spiel musst du eine Aufgabe für einen anderen Spieler machen. Wenn das Spiel endet, ohne dass du das getan hast, dürfen sich die anderen rächen"
   ],
   "frikiQuestions": [
     "Nennt der Reihe nach Animes. Wer keinen mehr weiß oder etwas wiederholt, trinkt sein Glas leer",
@@ -988,7 +989,7 @@
     "Küss einen Spieler deines eigenen Geschlechts oder trink 3 Schlucke",
     "Küss den Rücken von ---- und zeichne dabei mit deinen Lippen eine Form. Wenn du dich weigerst oder die Person sie nicht errät, trink 3 Schlucke",
     "Jeder Spieler wählt eine Zutat aus, die dein nächster Drink enthalten muss.",
-    "Jeder Spieler wählt ein Wort. Schick jemandem eine Nachricht, in der alle Wörter vorkommen, oder trink 4 Schlucke",
+    "Jeder Spieler wählt ein Wort. Schick jemandem eine Nachricht, die alle diese Wörter enthält, oder trink 4 Schlucke",
     "Jeder andere Spieler beißt dich an einer Körperstelle seiner Wahl. Wer sich weigert, trinkt 3 Schlucke. Nicht übertreiben",
     "Jeder andere Spieler gibt dir einen Klaps auf eine Körperstelle seiner Wahl, oder du trinkst 1 Schluck pro Spieler",
     "Jeder andere Spieler leckt dich an einer Körperstelle seiner Wahl. Wer sich weigert, trinkt 3 Schlucke. Nicht übertreiben",
@@ -1236,7 +1237,8 @@
     "Leg dich auf den Boden und lass die anderen über dich steigen",
     "Geh aufs Klo, mach ein provokantes Foto und schick es an ----",
     "Verbring 5 Minuten allein mit einer Person deiner Wahl – oder so lange, wie du für nötig hältst",
-    "Verbring 5 Minuten allein mit der Person, die die Gruppe auswählt, oder trink 3 Schlucke"
+    "Verbring 5 Minuten allein mit der Person, die die Gruppe auswählt, oder trink 3 Schlucke",
+    "Pech gehabt: Mach #### Burpees"
   ],
   "equipos": [
     "----, trink 1 Schluck für jede Single-Person in deinem Team",

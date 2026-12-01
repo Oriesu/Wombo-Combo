@@ -18,7 +18,7 @@
     "Il fisco ha inventato una nuova tassa: ogni giocatore si toglie un capo d'abbigliamento e non può rimetterlo fino alla fine della partita",
     "Fino alla fine della partita, nessuno può andare in bagno senza prima finire il proprio bicchiere",
     "Chi porta gli occhiali è immune alle caselle 'Bevi'. Può distribuire agli altri i sorsi che gli toccano 😎",
-    "Per i prossimi 2 turni, chi si guarda dritto negli occhi beve 1 sorso",
+    "I giocatori che ti guardano negli occhi durante i prossimi 2 turni devono bere un sorso per la loro audacia",
     "Nessuno può toccare il telefono, tranne per giocare a Wombo Combo o completare una sfida. Il primo che lo fa beve 3 sorsi",
     "Niente 'sì' e niente 'no' per il resto della partita. Chi dice una delle due parole proibite beve 2 sorsi",
     "Niente pace per i cattivi: tutti bevono 3 sorsi",
@@ -27,11 +27,12 @@
     "Se stasera c'è erba, per 2 turni ogni sorso diventa un tiro di canna. Se non c'è, o qualcuno non fuma, i suoi sorsi raddoppiano semplicemente ☺️",
     "Se sei nato in un mese pari, non puoi usare un braccio per tutta la partita. Se sei nato in un mese dispari, non puoi usarne nessuno",
     "Prepara un drink e mettici dentro quello che vuoi. Finché nel bicchiere resta qualcosa, bevono tutti da lì",
-    "Per il resto della partita puoi guardare solo verso il basso",
+    "Puoi guardare solo verso il basso per un turno",
     "Non puoi girarti quando qualcuno ti chiama. Se lo fai, bevi 1 sorso",
     "Devi bere ogni volta che qualcuno dice 'A chi tocca?' oppure 'Tocca a me?'",
     "Tutti devono ripetere l'ultima parola di ogni frase. Frase. 1 sorso per ogni errore. Errore. Si smette quando qualcuno finisce un bicchiere pieno tutto d'un fiato. Fiato",
-    "Tu e il giocatore di fronte dovete fare le sfide l'uno dell'altro"
+    "Tu e il giocatore di fronte dovete fare le sfide l'uno dell'altro",
+    "Due volte durante la partita puoi far svolgere una sfida a un altro giocatore al posto tuo. Una volta durante la partita devi svolgere una sfida al posto di un altro giocatore. Se la partita finisce senza che tu l'abbia fatto, gli altri potranno vendicarsi"
   ],
   "frikiQuestions": [
     "A turno, dite titoli di anime. Chi non ne sa più o ne ripete uno finisce il bicchiere",
@@ -1236,7 +1237,8 @@
     "Sdraiati a terra e lascia che gli altri ti scavalchino",
     "Vai in bagno, fatti una foto provocante e mandala a ----",
     "Passa 5 minuti da solo/a con chi vuoi, o quanto ritieni necessario",
-    "Passa 5 minuti da solo/a con la persona scelta dal gruppo o bevi 3 sorsi"
+    "Passa 5 minuti da solo/a con la persona scelta dal gruppo o bevi 3 sorsi",
+    "Ti è andata male: fai #### burpees"
   ],
   "equipos": [
     "----, bevi 1 sorso per ogni single della tua squadra",

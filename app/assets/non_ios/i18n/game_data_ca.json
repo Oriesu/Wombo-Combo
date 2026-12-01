@@ -18,7 +18,7 @@
     "Hisenda exigeix una taxa extra: cada jugador es treu una peça de roba i no se la torna a posar durant tota la partida",
     "Fins al final del joc, ningú no pot anar al lavabo sense acabar-se la copa",
     "Els jugadors amb ulleres són immunes a les caselles de 'Beure'. Poden repartir a altres jugadors els glops que els toquin 😎",
-    "Els jugadors que es mirin als ulls durant les pròximes 2 rondes han de beure 1 glop per la seva gosadia",
+    "Els jugadors que et mirin als ulls durant les pròximes 2 rondes han de beure un glop per la seva gosadia",
     "Ningú no pot tocar el mòbil, tret de per jugar a Wombo Combo o complir els reptes. El primer que ho faci beu 3 glops",
     "Ni 'Sí' ni 'No' durant aquesta partida. Qui pronunciï alguna de les paraules prohibides beu 2 glops",
     "No hi haurà pau per als malvats: tothom beu 3 glops",
@@ -27,11 +27,12 @@
     "Si hi ha marihuana en aquesta festa, durant 2 rondes els glops es converteixen en calades. Si no n'hi ha o algun jugador no fuma, els glops corresponents es dupliquen ☺️​",
     "Si vas néixer en un mes parell, no pots fer servir un braç durant tota la partida. Si no, no en pots fer servir cap",
     "Serveix una copa i posa-hi el que vulguis. Mentre no estigui buida, tots els jugadors beuen d'aquella copa",
-    "Durant la resta de la partida només pots mirar cap avall",
+    "Només pots mirar cap avall durant una ronda",
     "Tens prohibit girar-te quan et cridin, sota pena d'1 glop",
     "Has de beure cada vegada que algú digui 'A qui li toca?' o 'Em toca a mi?'",
     "Tots els jugadors han de repetir l'última paraula de cada frase. Frase. 1 glop per error. Error. S'atura quan algú s'acaba una copa plena d'un glop. Glop",
-    "Tu i el jugador del davant fareu els reptes de tots dos"
+    "Tu i el jugador del davant fareu els reptes de tots dos",
+    "Dues vegades durant la partida pots fer que un altre jugador faci un repte per tu. Una vegada durant la partida has de fer un repte per un altre jugador. Si la partida s'acaba i no ho has fet, els altres es poden venjar"
   ],
   "frikiQuestions": [
     "Per torns, anomeneu animes. Qui no en sàpiga cap més o repeteixi s'acaba la copa",
@@ -988,7 +989,7 @@
     "Fes un petó a un jugador del teu mateix sexe o beu 3 glops",
     "Besa l'esquena de ---- dibuixant-hi el que vulguis amb els llavis. Si no ho fas o no ho endevina, beu 3 glops",
     "Cada jugador tria un ingredient que haurà de contenir la teva propera copa",
-    "Cada jugador tria una paraula. Envia un missatge a algú que contingui totes les paraules o beu 4 glops",
+    "Cada jugador tria una paraula. Envia a algú un missatge que les contingui totes o beu 4 glops",
     "Tots els altres jugadors t'han de mossegar a la part del cos que triïn. Qui s'hi negui beu 3 glops. Sense passar-se",
     "Tots els altres jugadors t'han de donar una bufetada a la part del cos que triïn o beu 1 glop per jugador",
     "Tots els altres jugadors t'han de llepar a la part del cos que triïn. Qui s'hi negui beu 3 glops. Sense passar-se",
@@ -1236,7 +1237,8 @@
     "Estira't a terra i deixa que els altres jugadors et passin per sobre",
     "Ves al lavabo, fes-te una foto provocativa i envia-la a ----",
     "Ves-te'n 5 minuts a soles amb qui vulguis, o el temps que consideris necessari",
-    "Ves-te'n 5 minuts a soles amb qui triï el grup o beu 3 glops"
+    "Ves-te'n 5 minuts a soles amb qui triï el grup o beu 3 glops",
+    "A fotre's: fes #### burpees"
   ],
   "equipos": [
     "----, beu 1 glop per cada membre solter del teu equip",
