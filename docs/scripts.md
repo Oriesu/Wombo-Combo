@@ -153,7 +153,7 @@ Start with a clean `main` branch synchronized with GitHub. The release scripts a
 
 ```sh
 ./scripts/release/android.sh VERSION CODE [--release]
-./scripts/release/ios.sh VERSION CODE [--release]
+./scripts/release/ios.sh VERSION CODE [--release] [--remote] [--testflight]
 ```
 
 Android and iOS use the supplied version and code. Android Legacy increments the patch component and build code by one. Choose versions and codes that satisfy store requirements and exceed the versions already distributed where required.
@@ -170,7 +170,7 @@ Run on macOS with Xcode, Flutter and distribution signing configured. The script
 
 ### Remote iOS builds (GitHub Actions)
 
-The manual `Build iOS IPA` workflow uses the standard Apple Silicon `xcode-27` runner and the pinned Flutter 3.47.7 revision. The job runs only on the canonical public repository's `main` branch; it skips private repositories and forks before allocating a runner. It regenerates Dart localizations from the ARBs, bootstraps iOS and signs an App Store distribution IPA. It checks the SDK (27 or later), bundle ID, requested version/build, orientations, declared locales and code signature. It never pushes version changes, updates a GitHub Release or submits to Apple.
+The manual `Build iOS IPA` workflow uses the standard Apple Silicon `xcode-27` runner and the pinned Flutter 3.47.7 revision. The job runs only on the canonical public repository's `main` branch; it skips private repositories and forks before allocating a runner. It regenerates Dart localizations from the ARBs, bootstraps iOS and signs an App Store distribution IPA. It checks the SDK (27 or later), bundle ID, requested version/build, orientations, declared locales and code signature. The build job never pushes version changes, updates a GitHub Release or submits to Apple. The optional `upload_testflight` input enables a separate upload job on the `ios-upload` environment after the verified IPA artifact is available.
 
 After the repository is public, create the `ios-signing` environment in Settings > Environments. Restrict its deployment branches to `main` (selected branches, not tags). Configure these three environment secrets:
 
@@ -190,7 +190,7 @@ base64 -i "$HOME/Documents/app-store.mobileprovision" | tr -d '\n' | gh secret s
 
 Use the actual local paths and enter the password interactively. Do not commit credentials or send them in messages. Keep write access to the repository restricted and review workflow/dependency changes before authorizing a signed build. The temporary keychain and provisioning profile are removed by the build script. The artifact contains only the IPA, not signing keys, and expires after one day. Artifacts of public repositories are accessible to signed-in GitHub users with repository access; do not use this workflow for confidential binaries.
 
-In Actions > Build iOS IPA > Run workflow, choose main and enter the release version and build number. Download the artifact from the completed run and upload the IPA to Apple manually. The local release scripts remain available. Standard public runners are free under GitHub's published billing policy; do not switch to a larger paid runner. For additional protection against charges, keep paid Actions usage disabled or configure an applicable zero spending budget.
+In Actions > Build iOS IPA > Run workflow, choose main and enter the release version and build number. Download the artifact from the completed run and upload the IPA to Apple manually, or explicitly enable `upload_testflight`. The local release scripts remain available. Standard public runners are free under GitHub's published billing policy; do not switch to a larger paid runner. For additional protection against charges, keep paid Actions usage disabled or configure an applicable zero spending budget.
 
 ### Artifacts and Git
 
@@ -307,3 +307,14 @@ Unit tests: `python3 -m unittest scripts.audits.test_prepublication_audits`.
 For evidence reconciliation, add `--export-notices releases/audit/published-notices` to the release audit. It writes the decompressed Flutter notice text, parsed native Android or iOS notice entries, verified Android supplemental texts, and binary hash/size metadata to per-target directories. Use `--github` to require matching published binary digests; mismatched binaries are not exported. Use a fresh destination to avoid stale evidence. Web export contains the Flutter notice text, not remote deployment evidence. No application or signing data is extracted.
 
 Android builds generate `wombo_sdk_notices.json` from resolved external SDK archives to preserve distinct embedded license variants with the same name. The release auditor accepts `--require-sdk-notices` to require this resource in newly compiled Android packages and exports it when `--export-notices` is used. It checks structure, not completeness against the source archives.
+
+### Remote iOS release script and TestFlight
+
+On Linux the iOS release script builds via GitHub Actions automatically. On macOS, local Xcode is still the default; `--remote` forces Actions, and `--testflight` selects Actions and requests upload to App Store Connect. Configure the `ios-upload` environment with only the `main` branch permitted (no tags), and environment secrets `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_PRIVATE_KEY` (raw .p8 contents). Keep the Apple API key restricted to the Developer role. The signing environment is separate. No credentials are needed on the invoking Ubuntu machine other than authenticated GitHub CLI and Git push access.
+
+```bash
+./scripts/release/ios.sh 3.0.5 92 --testflight
+# Add --release to also update the rolling GitHub Release.
+```
+
+The remote path commits and pushes the iOS version before dispatch, verifies the exact run source SHA using a unique request ID, waits for completion, checks the IPA digest and metadata, downloads to releases/ios.ipa and records the existing provenance receipt. The upload job uses only the signed artifact and its expected SHA-256, with a temporary API key file removed on exit. The upload does not submit for App Review or automatically distribute to testers. Apple processing remains separate. GitHub artifacts expire after one day. If the upload job fails, the script attempts to retain the built IPA and receipt; inspect the run and retry only the failed job, checking Apple for an existing build before attempting another upload. A build-only workflow remains the default. `--publish-only` remains GitHub-only, and cannot be combined with `--testflight` or `--remote`. On the remote path, source version changes are pushed before building, even without `--release`.

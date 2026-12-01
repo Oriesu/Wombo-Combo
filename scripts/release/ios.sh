@@ -3,9 +3,31 @@ set -euo pipefail
 
 source "$(dirname -- "${BASH_SOURCE[0]}")/release_common.sh"
 
-prepare_release "$@"
+REMOTE_IOS=false
+TESTFLIGHT=false
+args=()
+for arg in "$@"; do
+  case "$arg" in
+    --remote) REMOTE_IOS=true ;;
+    --testflight) TESTFLIGHT=true; REMOTE_IOS=true ;;
+    *) args+=("$arg") ;;
+  esac
+done
+prepare_release "${args[@]}"
+if "$PUBLISH_ONLY" && "$REMOTE_IOS"; then
+  fail '--remote y --testflight no se combinan con --publish-only'
+fi
+if [[ "$(uname -s)" != Darwin ]]; then
+  REMOTE_IOS=true
+fi
 if "$PUBLISH_ONLY"; then
   publish_existing_release ios
+  exit 0
+fi
+
+if "$REMOTE_IOS"; then
+  source "$ROOT/scripts/release/ios_remote.sh"
+  build_remote_ios
   exit 0
 fi
 
