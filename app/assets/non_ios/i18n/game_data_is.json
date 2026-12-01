@@ -18,7 +18,7 @@
     "Skatturinn kallar: hver leikmaður tekur af sér eina flík og er án hennar út leikinn.",
     "Fram að leikslokum má enginn fara á klósettið nema klára fyrst úr glasinu.",
     "Leikmenn með gleraugu eru ónæmir fyrir „Drekka“-reitum. Þeir mega færa sopana sína yfir á aðra 😎",
-    "Sá sem horfir í augun á einhverjum næstu 2 umferðir drekkur 1 sopa fyrir dónaskap.",
+    "Leikmenn sem horfa í augun á þér á næstu 2 umferðum verða að drekka einn sopa fyrir dirfskuna",
     "Enginn má snerta símann sinn nema til að spila Wombo Combo eða leysa verkefni. Sá fyrsti sem gerir það drekkur 3 sopa.",
     "Orðin „já“ og „nei“ eru bönnuð í þessum leik. Sá sem segir annað þeirra drekkur 2 sopa.",
     "Engin miskunn í kvöld: allir drekka 3 sopa.",
@@ -27,11 +27,12 @@
     "Ef gras er í gangi í kvöld breytast soparnir næstu 2 umferðir í smóka. Ef ekkert gras er eða einhver reykir ekki, tvöfaldast soparnir bara ☺️",
     "Ef þú fæddist í sléttri mánaðartölu máttu ekki nota annan handlegginn út leikinn. Ef talan er oddatala máttu ekki nota hvorugan.",
     "Fylltu eitt glas af hverju sem þú vilt. Þar til það er tómt drekka allir úr því.",
-    "Það sem eftir er leiks máttu bara horfa niður.",
+    "Þú mátt aðeins horfa niður í eina umferð",
     "Þú mátt ekki snúa þér við þegar kallað er á þig. Gerirðu það, drekkurðu 1 sopa.",
     "Drekktu í hvert skipti sem einhver spyr „Hver á að gera núna?“ eða „Á ég að gera núna?“",
     "Allir verða að endurtaka síðasta orðið í hverri setningu. Setningu. 1 sopi fyrir hver mistök. Mistök. Reglan hættir þegar einhver klárar fullt glas í einum rykk. Rykk.",
-    "Þú og leikmaðurinn á móti þér gerið bæði verkefnin."
+    "Þú og leikmaðurinn á móti þér gerið bæði verkefnin.",
+    "Tvisvar í leiknum máttu láta annan leikmann taka áskorun fyrir þig. Einu sinni í leiknum verður þú að taka áskorun fyrir annan leikmann. Ef leiknum lýkur án þess að þú hafir gert það mega hinir hefna sín"
   ],
   "frikiQuestions": [
     "Skiptist á að nefna anime. Sá sem getur ekki nefnt nýtt eða endurtekur eitthvað klárar áfengisdrykkinn sinn.",
@@ -988,7 +989,7 @@
     "Kysstu leikmann af sama kyni eða drekktu 3 sopa.",
     "---- er striginn þinn. Teiknaðu eitthvað á bakið á þessari manneskju með munninum. Ef það er ekki giskað rétt eða þú neitar, drekktu 3 sopa.",
     "Hver leikmaður velur sér hráefni sem næsti drykkur þinn ætti að innihalda.",
-    "Allir hinir segja eitt orð. Sendu einhverjum skilaboð sem innihalda öll orðin eða drekktu 4 sopa.",
+    "Hver leikmaður velur eitt orð. Sendu einhverjum skilaboð sem innihalda öll orðin eða drekktu 4 sopa",
     "Hver annar leikmaður bítur þig á stað sem viðkomandi velur. Sá sem neitar drekkur 3 sopa. Ekki missa ykkur.",
     "Hver annar leikmaður slær þig á þann líkamshluta sem viðkomandi velur. Annars drekkurðu 1 sopa fyrir hvern leikmann.",
     "Hver annar leikmaður sleikir þig á stað sem viðkomandi velur. Sá sem neitar drekkur 3 sopa. Ekki missa ykkur.",
@@ -1236,7 +1237,8 @@
     "Leggstu á gólfið og láttu hina stíga yfir þig.",
     "---- fær ögrandi mynd. Farðu á klósettið, taktu hana og sendu.",
     "Farðu afsíðis í 5 mínútur með manneskju að eigin vali — eða eins lengi og þarf.",
-    "Farðu afsíðis í 5 mínútur með manneskju sem hópurinn velur eða drekktu 3 sopa."
+    "Farðu afsíðis í 5 mínútur með manneskju sem hópurinn velur eða drekktu 3 sopa.",
+    "Þú ert óheppin/n: gerðu #### burpees"
   ],
   "equipos": [
     "---- drekkur 1 sopa fyrir hverja einhleypa manneskju í sínu liði.",
