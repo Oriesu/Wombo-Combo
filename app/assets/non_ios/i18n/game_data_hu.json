@@ -18,7 +18,7 @@
     "Az adóhatóság különadót vetett ki: minden játékos vegyen le egy ruhadarabot, és maradjon úgy a játék végéig.",
     "A játék végéig senki nem mehet vécére anélkül, hogy előtte ki ne ürítené a poharát.",
     "A szemüvegesek immunisak az „Igyál” mezőkre. A nekik járó kortyokat szétoszthatják 😎",
-    "Aki a következő 2 körben valakinek a szemébe néz, igyon 1 kortyot vakmerőségéért.",
+    "Azoknak a játékosoknak, akik a következő 2 körben a szemedbe néznek, a merészségükért inniuk kell egy kortyot",
     "Senki nem nyúlhat a telefonjához, kivéve a Wombo Combo használatát vagy egy feladat teljesítését. Az első szabályszegő 3 kortyot iszik.",
     "Ebben a játékban tilos az „igen” és a „nem”. Aki kimondja valamelyiket, 2 kortyot iszik.",
     "Nincs kegyelem: mindenki iszik 3 kortyot.",
@@ -27,11 +27,12 @@
     "Ha ma este jelen van Mary Jane, a következő 2 körben a kortyok helyett slukkok jönnek. Ha nincs jelen, vagy valaki nem dohányzik, a kortyok egyszerűen duplázódnak ☺️",
     "Ha páros hónapban születtél, a játék végéig nem használhatod az egyik karodat. Ha páratlanban, egyiket sem.",
     "Tölts ki egy poharat, és tegyél bele, amit akarsz. Amíg ki nem ürül, mindenki abból iszik.",
-    "A játék végéig csak lefelé nézhetsz.",
+    "Egy körön keresztül csak lefelé nézhetsz",
     "Tilos hátrafordulnod, amikor szólítanak. Ha megteszed, igyál 1 kortyot.",
     "Igyál minden alkalommal, amikor valaki azt mondja: „Ki jön?” vagy „Én jövök?”",
     "Mindenkinek meg kell ismételnie minden mondat utolsó szavát. Szavát. Hibánként 1 korty. Korty. A szabály akkor ér véget, ha valaki teli pohárral húzza le egyben. Egyben.",
-    "Te és a veled szemben ülő játékos egymás feladatait is megcsináljátok."
+    "Te és a veled szemben ülő játékos egymás feladatait is megcsináljátok.",
+    "A játék során kétszer megkérhetsz egy másik játékost, hogy teljesítsen helyetted egy kihívást. Egyszer neked kell teljesítened egy kihívást egy másik játékos helyett. Ha úgy ér véget a játék, hogy ezt nem tetted meg, a többiek bosszút állhatnak"
   ],
   "frikiQuestions": [
     "Felváltva mondjatok animéket. Aki nem tud újat vagy ismétel, kiissza az italát.",
@@ -988,7 +989,7 @@
     "Csókolj meg egy veled azonos nemű játékost, vagy igyál 3 kortyot.",
     "A száddal rajzolj valamit ---- hátára. Ha nem csinálod meg, vagy nem találja ki, mi az, igyál 3 kortyot.",
     "Minden játékos válasszon egy hozzávalót, amelynek benne kell lennie a következő italodban.",
-    "Minden játékos mondjon egy szót. Küldj valakinek olyan üzenetet, amely mindegyiket tartalmazza, vagy igyál 4 kortyot.",
+    "Minden játékos választ egy szót. Küldj valakinek egy üzenetet, amelyben az összes szó szerepel, vagy igyál 4 kortyot",
     "Minden más játékos harapjon meg az általa választott testrészen. Aki nem hajlandó, igyon 3 kortyot. Ne essetek túlzásba.",
     "Minden más játékos csapjon rád egyszer az általa választott testrészedre, vagy igyál játékosonként 1 kortyot.",
     "Minden más játékos nyaljon meg az általa választott testrészen. Aki nem hajlandó, igyon 3 kortyot. Ne essetek túlzásba.",
@@ -1236,7 +1237,8 @@
     "Feküdj a földre, a többiek pedig lépjenek át fölötted.",
     "Menj a vécére, készíts egy kihívó fotót, és küldd el ---- játékosnak.",
     "Menj félre 5 percre azzal, akit te választasz — vagy ameddig szükséges.",
-    "Menj félre 5 percre azzal, akit a társaság választ, vagy igyál 3 kortyot."
+    "Menj félre 5 percre azzal, akit a társaság választ, vagy igyál 3 kortyot.",
+    "Megszívtad: csinálj #### négyütemű fekvőtámaszt"
   ],
   "equipos": [
     "----, igyál 1 kortyot csapatod minden szingli tagja után.",
