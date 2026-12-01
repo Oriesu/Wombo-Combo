@@ -18,7 +18,7 @@
     "Porezna je došla po svoje: svaki igrač skida jedan komad odjeće i ostaje bez njega do kraja igre",
     "Do kraja igre nitko ne smije u WC prije nego što ispije čašu",
     "Igrači s naočalama imaju imunitet na polja „Pij“. Gutljaje koje dobiju mogu rasporediti drugima 😎",
-    "Tko se pogleda u oči tijekom sljedeće 2 runde pije 1 gutljaj zbog tolikog bezobrazluka",
+    "Igrači koji te pogledaju u oči tijekom sljedeće 2 runde moraju popiti gutljaj zbog svoje drskosti",
     "Mobitel je zabranjen, osim za Wombo Combo ili izvršavanje izazova. Prvi koji ga pipne pije 3 gutljaja",
     "Nema „Da“ ni „Ne“ do kraja igre. Tko izgovori jedan od zabranjenih odgovora pije 2 gutljaja",
     "Nema mira za grešnike: svi piju 3 gutljaja",
@@ -27,11 +27,12 @@
     "Ako večeras ima trave, tijekom 2 runde svaki gutljaj zamijeni jednim dimom. Ako nema trave ili netko ne puši, toj se osobi gutljaji udvostručuju ☺️",
     "Ako ti rođendan pada u veljači, travnju, lipnju, kolovozu, listopadu ili prosincu, nemoj koristiti jednu ruku do kraja igre. Inače nemoj koristiti nijednu",
     "Natoči jednu čašu i stavi u nju što god hoćeš. Dok se ne isprazni, svi igrači piju iz nje",
-    "Do kraja igre smiješ gledati samo u pod",
+    "Jednu rundu smiješ gledati samo prema dolje",
     "Nemoj se okretati kad te netko pozove. Ako se okreneš, pij 1 gutljaj",
     "Moraš piti svaki put kad netko kaže „Tko je na redu?“ ili „Jesam ja na redu?“",
     "Svi moraju ponoviti zadnju riječ svake rečenice. Rečenice. 1 gutljaj za svaku pogrešku. Pogrešku. Prestaje kad netko popije punu čašu na eks. Eks",
-    "Ti i igrač preko puta izvršavate oba svoja izazova"
+    "Ti i igrač preko puta izvršavate oba svoja izazova",
+    "Dvaput tijekom igre možeš tražiti od drugog igrača da izvrši izazov umjesto tebe. Jednom tijekom igre moraš izvršiti izazov umjesto drugog igrača. Ako igra završi, a ti to nisi učinio, ostali se mogu osvetiti"
   ],
   "frikiQuestions": [
     "Redom nabrajajte anime. Tko ne zna dalje ili ponovi nešto, ispija čašu",
@@ -988,7 +989,7 @@
     "Poljubi igrača istog spola ili pij 3 gutljaja",
     "Ljubeći leđa od ---- nacrtaj što hoćeš. Ako odbiješ ili osoba ne pogodi crtež, pij 3 gutljaja",
     "Svaki igrač bira sastojak koji treba sadržavati tvoje sljedeće piće",
-    "Svaki igrač bira jedan pojam. Pošalji nekome poruku koristeći sve pojmove ili pij 4 gutljaja",
+    "Svaki igrač odabire jednu riječ. Pošalji nekome poruku koja sadrži sve te riječi ili popij 4 gutljaja",
     "Svaki drugi igrač mora te ugristi za dio tijela koji izabere. Tko odbije, pije 3 gutljaja; bez prelaska granica",
     "Svaki drugi igrač mora te udariti po dijelu tijela koji sam izabere ili piješ po 1 gutljaj za svakog igrača",
     "Svaki drugi igrač mora polizati dio tvog tijela po izboru. Tko odbije, pije 3 gutljaja; bez prelaska granica",
@@ -1236,7 +1237,8 @@
     "Lezi na pod; ostali igrači moraju prijeći preko tebe",
     "Idi u WC, napravi provokativnu fotografiju i pošalji je ----",
     "Provedi 5 minuta nasamo s kim hoćeš, ili koliko god smatraš da je potrebno",
-    "Provedi 5 minuta nasamo s osobom koju grupa izabere ili pij 3 gutljaja"
+    "Provedi 5 minuta nasamo s osobom koju grupa izabere ili pij 3 gutljaja",
+    "E, baš nemaš sreće: napravi #### burpeeja"
   ],
   "equipos": [
     "----, popij 1 gutljaj za svakog singl člana svog tima",

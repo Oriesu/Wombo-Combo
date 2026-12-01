@@ -18,7 +18,7 @@
     "Davkarija je uvedla nov davek: vsak igralec sleče en kos oblačila in ga do konca igre ne sme obleči nazaj",
     "Dokler traja igra, nihče ne sme na WC, dokler ne izprazni svojega kozarca",
     "Igralci z očali so imuni na polja 'Pij'. Požirke, ki bi jih morali spiti, lahko razdelijo drugim 😎",
-    "Vsi, ki se v naslednjih 2 krogih pogledajo v oči, spijejo 1 požirek za pogum",
+    "Igralci, ki te bodo v naslednjih 2 krogih pogledali v oči, morajo za svoj pogum spiti en požirek",
     "Nihče se ne sme dotakniti telefona, razen za Wombo Combo ali izvedbo izziva. Prvi, ki to stori, spije 3 požirke",
     "Do konca igre nihče ne sme reči 'Ja' ali 'Ne'. Kdor izgovori eno od prepovedanih besed, spije 2 požirka",
     "Brez miru: vsi spijete 3 požirke",
@@ -27,11 +27,12 @@
     "Če se nocoj kadi trava, se vsak požirek naslednja 2 kroga spremeni v en dim. Če trave ni ali kdo ne kadi, ta oseba pije dvojno ☺️",
     "Če si rojen v sodem mesecu, do konca igre ne smeš uporabljati ene roke. Sicer ne smeš uporabljati nobene",
     "Natoči kozarec in vanj daj, kar želiš. Dokler ni prazen, vsi igralci pijejo iz njega",
-    "Do konca igre smeš gledati samo navzdol",
+    "En krog smeš gledati samo navzdol",
     "Ne smeš se obrniti, ko te kdo pokliče. Če se obrneš, spiješ 1 požirek",
     "Piti moraš vsakič, ko kdo reče 'Kdo je na vrsti?' ali 'Sem jaz na vrsti?'",
     "Vsi morajo ponoviti zadnjo besedo vsakega stavka. Stavka. 1 požirek za vsako napako. Napako. Pravilo se konča, ko nekdo na eks izprazni cel kozarec. Kozarec",
-    "Ti in igralec nasproti tebe opravljata izzive drug drugega"
+    "Ti in igralec nasproti tebe opravljata izzive drug drugega",
+    "Dvakrat med igro lahko prosiš drugega igralca, da opravi izziv namesto tebe. Enkrat med igro moraš opraviti izziv namesto drugega igralca. Če se igra konča, ne da bi to storil, se ti lahko drugi maščujejo"
   ],
   "frikiQuestions": [
     "Po vrsti naštevajte anime serije. Kdor se ne spomni novega odgovora ali ponovi že povedano, izprazni kozarec",
@@ -988,7 +989,7 @@
     "Poljubi igralca istega spola ali spij 3 požirke",
     "Poljubi ---- po hrbtu in z usti nekaj nariši. Če nočeš ali ne ugane, kaj si narisal, spij 3 požirke",
     "Vsak igralec izbere sestavino, ki jo mora vsebovati tvoja naslednja pijača",
-    "Vsak igralec izbere eno besedo. Nekomu pošlji sporočilo, v katerem uporabiš vse te besede, ali spij 4 požirke",
+    "Vsak igralec izbere eno besedo. Pošlji nekomu sporočilo, ki vsebuje vse te besede, ali spij 4 požirke",
     "Vsi drugi te lahko ugriznejo na delu telesa, ki ga sami izberejo. Kdor noče, spije 3 požirke. Ostanite v razumnih mejah",
     "Vsi drugi te lahko enkrat klofnejo po delu telesa, ki ga sami izberejo. Če nočeš, spij 1 požirek za vsakega igralca",
     "Vsi drugi te lahko poližejo na delu telesa, ki ga sami izberejo. Kdor noče, spije 3 požirke. Ostanite v razumnih mejah",
@@ -1236,7 +1237,8 @@
     "Ulezi se na tla in pusti drugim, da stopajo čez tebe",
     "Pojdi na stranišče, posnemi poredno fotografijo in jo pošlji ----",
     "5 minut bodi na samem s komerkoli želiš oziroma tako dolgo, kot se ti zdi potrebno",
-    "5 minut bodi na samem z osebo, ki jo izbere skupina, ali spij 3 požirke"
+    "5 minut bodi na samem z osebo, ki jo izbere skupina, ali spij 3 požirke",
+    "Smola: naredi #### burpeejev"
   ],
   "equipos": [
     "----, spij 1 požirek za vsakega samskega v svoji ekipi",
