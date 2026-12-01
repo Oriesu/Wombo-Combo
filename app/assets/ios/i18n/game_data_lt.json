@@ -15,18 +15,19 @@
     "Mokesčių inspekcija įvedė naują mokestį: kiekvienas žaidėjas nusivelka po vieną drabužį ir jo neapsivelka iki žaidimo pabaigos.",
     "Iki žaidimo pabaigos niekam negalima eiti į tualetą prieš tai nepabaigus savo gėrimo.",
     "Žaidėjai su akiniais turi imunitetą „Gerk“ langeliams. Jiems skirtus gurkšnius gali perduoti kitiems 😎",
-    "Per artimiausius 2 raundus susitikus žvilgsniams abu žaidėjai išgeria po 1 gurkšnį už drąsą.",
+    "Žaidėjai, kurie per artimiausius 2 raundus pažvelgs tau į akis, už savo įžūlumą turi išgerti po gurkšnį",
     "Niekas negali liesti telefono, išskyrus atvejus, kai žaidžia „Wombo Combo“ arba vykdo užduotį. Pirmas pažeidęs taisyklę geria 3 gurkšnius.",
     "Iki žaidimo pabaigos negalima sakyti „taip“ ir „ne“. Kas ištaria vieną iš draudžiamų žodžių, geria 2 gurkšnius.",
     "Nedorėliams ramybės nebus: visi geria po 3 gurkšnius.",
     "Eilės tvarka kiekvienas žaidėjas paskiria po 1 gurkšnį bet kuriam pasirinktam žaidėjui.",
     "Jei gimei lyginį mėnesį, iki žaidimo pabaigos negali naudoti vienos rankos. Jei nelyginį – negali naudoti nė vienos.",
     "Įpilk gėrimo ir įmesk į taurę ką tik nori. Kol taurė neištuštės, visi geria tik iš jos.",
-    "Iki žaidimo pabaigos gali žiūrėti tik žemyn.",
+    "Vieną raundą gali žiūrėti tik žemyn",
     "Kai kas nors tave pašaukia, negalima atsisukti. Atsisuksi – gerk 1 gurkšnį.",
     "Kaskart, kai kas nors pasako „Kieno eilė?“ arba „Ar mano eilė?“, turi išgerti.",
     "Visi turi pakartoti paskutinį kiekvieno sakinio žodį. Žodį. Už kiekvieną klaidą – 1 gurkšnis. Gurkšnis. Taisyklė baigiasi, kai kas nors išgeria pilną taurę vienu mauku. Mauku.",
-    "Tu ir priešais sėdintis žaidėjas atliekate abu iššūkius."
+    "Tu ir priešais sėdintis žaidėjas atliekate abu iššūkius.",
+    "Du kartus per žaidimą gali paprašyti kito žaidėjo atlikti užduotį už tave. Vieną kartą per žaidimą turi atlikti užduotį už kitą žaidėją. Jei žaidimas baigsis, o tu to nebūsi padaręs, kiti galės atkeršyti"
   ],
   "frikiQuestions": [
     "Iš eilės vardykite anime. Kas nebesugalvoja arba pakartoja jau paminėtą, išgeria visą savo gėrimą.",
@@ -971,7 +972,7 @@
     "Pabučiuok tos pačios lyties žaidėją arba gerk 3 gurkšnius.",
     "Bučiuok nugarą žaidėjui, kurio vardas ----, ir lūpomis nupiešk bet kokią figūrą. Jei atsisakai arba neatspėja – gerk 3 gurkšnius.",
     "Kiekvienas žaidėjas pasirenka ingredientą, kuris turėtų būti jūsų kitame gėrime.",
-    "Kiekvienas žaidėjas pasirenka po vieną žodį. Nusiųsk kam nors žinutę su visais tais žodžiais arba gerk 4 gurkšnius.",
+    "Kiekvienas žaidėjas pasirenka po žodį. Nusiųsk kam nors žinutę, kurioje būtų visi šie žodžiai, arba išgerk 4 gurkšnius",
     "Visi kiti žaidėjai įkanda į pasirinktą tavo kūno vietą. Atsisakęs geria 3 gurkšnius. Nepersistenkit.",
     "Visi kiti žaidėjai po kartą tau pliaukšteli į pasirinktą kūno vietą arba už kiekvieną žaidėją išgeri po 1 gurkšnį.",
     "Visi kiti žaidėjai palaižo pasirinktą tavo kūno vietą. Atsisakęs geria 3 gurkšnius. Nepersistenkit.",
@@ -1202,7 +1203,8 @@
     "Atsigulk ant grindų. ---- iš ####0 cm aukščio pila gėrimą tau į burną.",
     "Atsigulk ant grindų ir leisk kitiems žaidėjams per tave peržengti.",
     "5 minutes pabūk dviese su savo pasirinktu žmogumi... arba tiek, kiek jums prireiks.",
-    "5 minutes pabūk dviese su grupės pasirinktu žmogumi arba gerk 3 gurkšnius."
+    "5 minutes pabūk dviese su grupės pasirinktu žmogumi arba gerk 3 gurkšnius.",
+    "Nepasisekė: atlik #### burpių"
   ],
   "equipos": [
     "----, išgerk po 1 gurkšnį už kiekvieną vienišą žmogų savo komandoje.",
