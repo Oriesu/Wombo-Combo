@@ -18,7 +18,7 @@
     "Mamlaka ya kodi imeleta tozo mpya: kila mchezaji avue kipande 1 cha nguo na akae bila hicho hadi mchezo uishe.",
     "Hadi mchezo uishe, hakuna kwenda chooni bila kumaliza kinywaji chako kwanza.",
     "Wachezaji wenye miwani wana kinga dhidi ya visanduku vya “Kunywa”. Wanaweza kuwapa wengine mafunda yao 😎",
-    "Wachezaji wowote watakaotazamana machoni katika raundi 2 zijazo wanywe funda 1 kwa ujasiri wao.",
+    "Wachezaji watakaokutazama machoni katika raundi 2 zijazo wanywe funda 1 kwa ujasiri wao.",
     "Hakuna kugusa simu isipokuwa kucheza Wombo Combo au kutekeleza changamoto. Wa kwanza kuigusa anywe mafunda 3.",
     "Maneno “ndiyo” na “hapana” yamepigwa marufuku hadi mchezo uishe. Atakayesema mojawapo anywe mafunda 2.",
     "Leo hakuna huruma: kila mtu anywe mafunda 3.",
@@ -27,11 +27,12 @@
     "Kama kuna bangi kwenye sherehe leo, kwa raundi 2 kila funda linakuwa mvuto mmoja. Kama hakuna bangi au mtu havuti, mafunda yake yanaongezeka mara mbili ☺️",
     "Kama ulizaliwa katika mwezi wenye namba shufwa, huwezi kutumia mkono mmoja hadi mchezo uishe. Kama ni mwezi witiri, huwezi kutumia mikono yote miwili.",
     "Tengeneza kinywaji na uweke chochote unachotaka ndani. Mpaka glasi iishe, kila mtu anakunywa humo.",
-    "Kwa muda wote uliobaki wa mchezo, unaweza kuangalia chini tu.",
+    "Kwa raundi moja, unaweza kuangalia chini tu.",
     "Huruhusiwi kugeuka mtu akikuita. Ukigeuka, kunywa funda 1.",
     "Kunywa kila mtu anaposema “Zamu ya nani?” au “Ni zamu yangu?”",
     "Kila mtu arudie neno la mwisho la kila sentensi. Sentensi. Funda 1 kwa kila kosa. Kosa. Sheria inaisha mtu akimaliza glasi iliyojaa kwa mkupuo. Mkupuo.",
-    "Wewe na mchezaji aliye mkabala wako mtafanya changamoto zote mbili."
+    "Wewe na mchezaji aliye mkabala wako mtafanya changamoto zote mbili.",
+    "Mara mbili katika mchezo, unaweza kumtaka mchezaji mwingine afanye changamoto kwa niaba yako. Mara moja katika mchezo, lazima ufanye changamoto kwa niaba ya mchezaji mwingine. Mchezo ukiisha bila wewe kufanya hivyo, wanaweza kulipiza kisasi."
   ],
   "frikiQuestions": [
     "Kwa zamu, tajeni anime. Anayeshindwa kutaja mpya au akarudia, amalize kinywaji chake.",
@@ -988,7 +989,7 @@
     "Mbusu mchezaji wa jinsia yako au kunywa mafunda 3.",
     "Mbusu ---- mgongoni huku ukichora umbo lolote. Ukikataa au asibashiri umbo hilo, kunywa mafunda 3.",
     "Kila mchezaji anachagua kiungo ambacho kinywaji chako kijacho kinafaa kuwa nacho.",
-    "Kila mchezaji achague neno moja. Mtumie mtu ujumbe yenye maneno yote au kunywa mafunda 4.",
+    "Kila mchezaji achague neno moja. Mtumie mtu ujumbe unaojumuisha maneno yote, au kunywa mafunda 4.",
     "Kila mchezaji mwingine akuume sehemu yoyote atakayochagua. Anayekataa anywe mafunda 3. Msizidishe.",
     "Kila mchezaji mwingine akupige kofi moja sehemu yoyote ya mwili atakayochagua, au kunywa funda 1 kwa kila mchezaji.",
     "Kila mchezaji mwingine akulambe sehemu yoyote atakayochagua. Anayekataa anywe mafunda 3. Msizidishe.",
@@ -1236,7 +1237,8 @@
     "Lala sakafuni na wengine wakupite juu.",
     "Nenda chooni, piga picha ya kuchochea na umtumie ----.",
     "Kaa dakika 5 peke yako na mtu utakayechagua, au muda wowote unaodhani unahitaji.",
-    "Kaa dakika 5 peke yako na mtu atakayechaguliwa na kundi au kunywa mafunda 3."
+    "Kaa dakika 5 peke yako na mtu atakayechaguliwa na kundi au kunywa mafunda 3.",
+    "Umejipata pabaya: fanya burpees ####"
   ],
   "equipos": [
     "----, kunywa funda 1 kwa kila mtu mseja kwenye timu yako.",
