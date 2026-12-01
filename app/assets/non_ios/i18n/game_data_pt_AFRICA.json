@@ -18,7 +18,7 @@
     "Chegou um novo imposto: cada jogador tira uma peça de roupa e fica sem ela durante toda a partida",
     "Até ao fim do jogo, ninguém pode ir à casa de banho sem acabar primeiro o copo",
     "Jogadores de óculos têm imunidade às casas de 'Beber'. Podem redistribuir os tragos que receberem 😎",
-    "Os jogadores que fizerem contacto visual nas próximas 2 rondas bebem um trago por tamanha ousadia",
+    "Os jogadores que te olharem nos olhos durante as próximas 2 rondas têm de beber um gole pela ousadia",
     "Ninguém pode mexer no telemóvel (exceto para jogar Wombo Combo ou cumprir desafios). O primeiro que mexer bebe 3 tragos",
     "Nem 'Sim' nem 'Não' nesta partida. Quem disser uma das palavras proibidas bebe 2 tragos",
     "Não haverá paz para os canalhas: toda a gente bebe 3 tragos",
@@ -27,11 +27,12 @@
     "Se houver erva esta noite, durante 2 rondas cada trago passa a valer uma baforada. Se não houver ou alguém não fumar, essa pessoa bebe o dobro ☺️",
     "Se nasceste num mês par, não podes usar um braço durante toda a partida. Caso contrário, não podes usar nenhum",
     "Serve um copo e põe lá dentro o que quiseres. Enquanto não estiver vazio, todos os jogadores bebem desse copo",
-    "Só podes olhar para baixo até ao fim da partida",
+    "Só podes olhar para baixo durante uma ronda",
     "Não te podes virar quando te chamarem. Se o fizeres, bebe 1 trago",
     "Tens de beber sempre que alguém disser 'De quem é a vez?' ou 'É a minha vez?'",
     "Todos os jogadores devem repetir a última palavra de cada frase. Frase. 1 trago por erro. Erro. A regra acaba quando alguém acabar um copo cheio de uma vez. Vez",
-    "Tu e o jogador à tua frente fazem os dois desafios"
+    "Tu e o jogador à tua frente fazem os dois desafios",
+    "Duas vezes durante o jogo, podes fazer com que outro jogador cumpra um desafio por ti. Uma vez durante o jogo, tens de cumprir um desafio por outro jogador. Se o jogo acabar sem que o tenhas feito, os outros podem vingar-se"
   ],
   "frikiQuestions": [
     "À vez, digam nomes de animes; quem não souber ou repetir acaba o copo",
@@ -988,7 +989,7 @@
     "Beija um jogador do mesmo género ou bebe 3 tragos",
     "Beija as costas de ---- enquanto desenhas o que quiseres. Se não o fizeres ou a pessoa não adivinhar o desenho, bebe 3 tragos",
     "Cada jogador escolhe um ingrediente que a tua próxima bebida deverá conter",
-    "Cada jogador escolhe uma palavra. Manda uma mensagem a alguém com todas elas ou bebe 4 tragos",
+    "Cada jogador escolhe uma palavra. Envia a alguém uma mensagem que contenha todas elas ou bebe 4 goles",
     "Cada um dos outros jogadores deve dar uma mordida na parte do corpo que escolher. Quem se recusar bebe 3 tragos (sem passar dos limites)",
     "Cada um dos outros jogadores deve dar uma chapada em ti na parte do corpo que escolher, ou bebes 1 trago por jogador",
     "Cada um dos outros jogadores deve lamber uma parte do teu corpo à escolha. Quem se recusar bebe 3 tragos (sem passar dos limites)",
@@ -1236,7 +1237,8 @@
     "Deita-te no chão e deixa os outros jogadores passarem por cima de ti",
     "Vai à casa de banho, tira uma foto provocante e manda-a para ----",
     "Fica 5 minutos a sós com quem quiseres (ou pelo tempo que achares necessário)",
-    "Fica 5 minutos a sós com quem o grupo escolher ou bebe 3 tragos"
+    "Fica 5 minutos a sós com quem o grupo escolher ou bebe 3 tragos",
+    "Estás lixado: faz #### burpees"
   ],
   "equipos": [
     "----, bebe 1 trago por cada membro solteiro da tua equipa",
