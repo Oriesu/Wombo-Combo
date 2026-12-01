@@ -1,0 +1,570 @@
+{
+  "@@locale": "tk",
+  "enterName": "Ady giriz",
+  "duplicateName": "Bu at eýýäm bar",
+  "nameTooLong": "At 15 belgiden uzyn bolup bilmez",
+  "gameYoNunca": "Men hiç haçan...",
+  "gameMostLikely": "Kim has ähtimal...?",
+  "gameTerribleDecisions": "Elhenç saýlawlar",
+  "gameHorseRace": "At çapyşygy",
+  "gameTruthDare": "Hakykat ýa-da batyrgaýlyk",
+  "game321Drink": "3, 2, 1... Iç!",
+  "gameDrinkRoulette": "Içgi ruletkasy",
+  "adultWarning": "Bu programma ulular üçin mowzuklary we alkogol barada salgylanmalary öz içine alýar. Diňe ulular üçin niýetlenendir",
+  "addNamesHint": "Atlary goş",
+  "add": "Goş",
+  "addNamesUnlockModes": "Has köp režimi, tabşyrygy we soragy açmak üçin oýunçy goş",
+  "discards": "Taşlanan kartlar",
+  "empty": "Boş",
+  "placeYourBets": "Jedelleriňizi goýuň!",
+  "deck": "Kart toplumy",
+  "deckCards": "{count, plural, =0{0 kart} =1{1 kart} other{{count} kart}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Ýene oýna",
+  "drawCard": "Kart çek",
+  "raceAboutToStart": "Çapyşyk başlamakçy!",
+  "betOnWinningHorse": "Ýeňer diýip pikir edýän atyňa jedel goý",
+  "startRace": "Çapyşygy başlat",
+  "back": "Yza",
+  "suitOros": "Teňňeler",
+  "suitCopas": "Käseler",
+  "suitEspadas": "Gylyçlar",
+  "suitBastos": "Taýaklar",
+  "turnOf": "Gezek:",
+  "drinkForEachMissing": "Aýdyp bilmändiginiň her biri üçin iç",
+  "nextPlayer": "Indiki oýunçy",
+  "thoseWhoDidDrink": "Muny edenler ýa-da özlerine şeýle edilenler içýär! 🍻",
+  "yoNuncaUpper": "MEN HIÇ HAÇAN...",
+  "mostLikelyUpper": "KIM HAS ÄHTIMAL...?",
+  "whatDoYouPreferUpper": "HAÝSYSYNY SAÝLARDYŇ?",
+  "choose": "Saýla:",
+  "truthUpper": "HAKYKAT",
+  "dareUpper": "BATYRGAÝLYK",
+  "playersLabel": "Oýunçylar:",
+  "nextChallenge": "Indiki synag",
+  "viewTeams": "Toparlary gör",
+  "teams": "Toparlar",
+  "blueTeam": "Gök topar",
+  "redTeam": "Gyzyl topar",
+  "managePlayers": "Oýunçylary dolandyr",
+  "managePlayersButton": "Oýunçylary dolandyr",
+  "playerNameHint": "Oýunçynyň ady",
+  "currentPlayers": "Häzirki oýunçylar ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Üýtgeşmeler awtomatiki saklanýar",
+  "playersReady": "{count, plural, =1{1 oýunçy taýýar} other{{count} oýunçy taýýar}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Düzgün",
+  "cellChallengeTitle": "Synag",
+  "cellGeekQuestionTitle": "Geek soragy",
+  "everyoneAnswers": "Hemmesi jogap berýär",
+  "selectedPlayerDrinks": "Saýlanan oýunçy içýär",
+  "truthTitle": "Hakykat",
+  "everyoneFinishesDrink": "Hemmesi içgisini gutarýar!",
+  "drinkTitle": "Iç!",
+  "cheers": "Saglygyňyza 🍻",
+  "drinkActionTitle": "Içiber!",
+  "preferenceTitle": "Haýsysyny saýlardyň?",
+  "preferenceExplanation": "Hemmesi jogap berýär, azlyk içýär",
+  "communistRoundContent": "KOMMUNISTIK TAPGYR ☭: bir oýunçy içmeli bolsa, hemmesi içýär",
+  "communistRoundTitle": "KOMMUNISTIK TAPGYR!",
+  "everyoneDrinks": "Hemmesi içýär!",
+  "cellLabel": "Öýjük:",
+  "wait": "Garaş...",
+  "tapDiceToRoll": "Zary zyňmak üçin\noňa deg",
+  "tapAnywhereToContinue": "Dowam etmek üçin islendik ýere deg",
+  "cellNumber": "Öýjük {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Taýmeri başlat",
+  "secondsRemaining": "sekunt galdy",
+  "skipTimer": "Taýmeri geç",
+  "timeUp": "Wagt gutardy!",
+  "continueButton": "Dowam et",
+  "congratulations": "Gutlaýarys!",
+  "playerWon": "{player} oýny utdy",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Combo oýnanyňyz üçin sag boluň!",
+  "noBetsYet": "Entäk jedel ýok",
+  "myBets": "Meniň jedellerim:",
+  "rouletteRed": "Gyzyl",
+  "rouletteBlack": "Gara",
+  "rouletteGreen": "Ýaşyl",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Jübüt",
+  "rouletteOdd": "Täkm",
+  "rouletteFirstDozen": "1-nji onlarça",
+  "rouletteSecondDozen": "2-nji onlarça",
+  "rouletteThirdDozen": "3-nji onlarça",
+  "rouletteColumnOne": "Sütün 1",
+  "rouletteColumnTwo": "Sütün 2",
+  "rouletteColumnThree": "Sütün 3",
+  "roulettePayoutTwoToOne": "2-ä 1",
+  "rouletteRedUpper": "GYZYL",
+  "rouletteBlackUpper": "GARA",
+  "rouletteEvenUpper": "JÜBÜT",
+  "rouletteOddUpper": "TÄK",
+  "sipCount": "{count, plural, =1{1 owurt} other{{count} owurt}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 stakan} other{{count} stakan}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{PAÝLAMAK ÜÇIN 1 OWURT UTÝAR} other{PAÝLAMAK ÜÇIN {count} OWURT UTÝAR}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 OWURT IÇ} other{{count} OWURT IÇ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{PAÝLAMAK ÜÇIN 1 STAKAN UTÝAR} other{PAÝLAMAK ÜÇIN {count} STAKAN UTÝAR}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{1 STAKAN IÇ} other{{count} STAKAN IÇ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ÜÝTGEŞME ÝOK",
+  "betCount": "{count, plural, =1{1 jedel} other{{count} jedel}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Birinji oýunçy",
+  "previous": "Öňki",
+  "lastPlayer": "Soňky oýunçy",
+  "next": "Indiki",
+  "spinRoulette": "Ruletkany aýla",
+  "rouletteResult": "Ruletka netijesi",
+  "rouletteColorResult": "Reňk: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Geçmek üçin deg",
+  "homeWidgetFirstLaunch": "Widjeti işjeňleşdirmek üçin programmany bir gezek aç",
+  "bugReportTitle": "Ýalňyşlyk barada habar ber",
+  "bugReportTypeLabel": "Ýalňyşlygyň görnüşi",
+  "bugReportCategoryTranslation": "Terjime",
+  "bugReportCategoryFunctionality": "Işleýiş",
+  "bugReportCategoryOther": "Başga",
+  "bugReportAdditionalInfoLabel": "Goşmaça maglumat",
+  "bugReportAdditionalInfoHint": "Näme boldy? Näme bolmagyna garaşdyňyz?",
+  "bugReportDiagnosticsNote": "Häzirki ekranyň tehniki maglumatlary awtomatiki goşulýar. Oýunçylaryň atlary goşulmaýar.",
+  "bugReportSend": "Hasabaty iber",
+  "bugReportSending": "Iberilýär…",
+  "bugReportSent": "Hasabat üstünlikli iberildi",
+  "bugReportSendFailedCopied": "Iberip bolmady. Hasabat clipboard-a göçürildi.",
+  "bugReportSendFailed": "Hasabaty iberip bolmady",
+  "supportOnlineProjects": "Taslamalarymy onlaýn saklamaga kömek edip bilersiňiz!",
+  "supportOtherProjects": "Beýleki taslamalar",
+  "enableDarkMode": "Garaňky düzgüni aç",
+  "disableDarkMode": "Garaňky düzgüni öçür",
+  "fortuneWheel": "Şowlulyk çarhy",
+  "achievementsTitle": "Üstünlikler",
+  "achievementsRefreshProgress": "Ösüşi täzele",
+  "achievementsLoadError": "Ösüşi ýükläp bolmady",
+  "achievementsCount": "{total} belgili {completed} açyldy",
+  "achievementsUnlocked": "Gulpy ýok",
+  "achievementsLocked": "Gulply",
+  "achievementsPlayUnavailable": "Google Play Games elýeterli däl Üstünlikleriňizi şu ýerden görüp bilersiňiz.",
+  "supportOpenLinkFailed": "Baglanyşygy açyp bolmady",
+  "supportProjectTooltip": "Taslamany goldaň",
+  "privacyOptionsTooltip": "Gizlinlik opsiýalary",
+  "volumeTooltip": "Ses",
+  "gameBoardNotConfigured": "Roralňyşlyk: Tagt düzülmedi",
+  "webLoadGamesFailed": "Oýun ýükläp bolmady Baglanyşygyňyzy barlaň.",
+  "appStartupFailed": "Wombo Combo.\n{error} başlap bilmedim",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Düzgünnama",
+  "achievementDescription_wombo_combo_rulebook": "Her düzgüni öwreniň.",
+  "achievementTitle_team_challenge_champion": "Topar bäsleşiginiň çempiony",
+  "achievementDescription_team_challenge_champion": "Her toparyň kynçylyklaryny öwreniň.",
+  "achievementTitle_terrible_decisions_expert": "Aýylganç kararlar hünärmeni",
+  "achievementDescription_terrible_decisions_expert": "Her aýylganç karary öwreniň.",
+  "achievementTitle_truth_seeker": "Hakykat ýa-da batyrgaýlyk: Hakykaty gözleýän",
+  "achievementDescription_truth_seeker": "Her hakykaty öwreniň.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementDescription_wombo_combo_geek": "Her soragy öwreniň.",
+  "achievementTitle_most_likely_legend": "Iň ähtimal rowaýat",
+  "achievementDescription_most_likely_legend": "Iň ähtimal haýyşlary tapyň.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Aşakda",
+  "achievementDescription_wombo_combo_bottoms_up": "Her içgi islegini öwreniň.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo çempion",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo oýuny tamamlaň.",
+  "achievementTitle_roulette_place_your_bets": "Ruletka: Jedelleriňizi ýerleşdiriň",
+  "achievementDescription_roulette_place_your_bets": "Ruletka bir gezek çalyň.",
+  "achievementTitle_roulette_master_of_gambling": "Ruletka: humar oýunlarynyň ussady",
+  "achievementDescription_roulette_master_of_gambling": "Rulet jedelini nola alyň.",
+  "achievementTitle_daredevil_100": "Hakykat ýa-da batyrgaýlyk: Batyr",
+  "achievementDescription_daredevil_100": "100 batyrgaýlyk tapyň.",
+  "achievementTitle_daredevil_all": "Hakykat ýa-da batyrgaýlyk: Batyr II",
+  "achievementDescription_daredevil_all": "Her batyrgaýlygy öwreniň.",
+  "achievementTitle_countdown_100": "3 2 1 Içgi: Täze oýunçy",
+  "achievementDescription_countdown_100": "100 sany sanama görkezmesini tapyň.",
+  "achievementTitle_countdown_300": "3 2 1 Içgi: Hünärmen",
+  "achievementDescription_countdown_300": "300 sanama görkezmesini tapyň.",
+  "achievementTitle_countdown_all": "3 2 1 Içgi: Rowaýat",
+  "achievementDescription_countdown_all": "Her sanama haýyşyny tapyň.",
+  "achievementTitle_never_100": "Hiç haçan görmedim: Täze oýunçy",
+  "achievementDescription_never_100": "Hiç haçan soramadyk 100-i tapyň.",
+  "achievementTitle_never_300": "Hiç haçan görmedim: yzygiderli",
+  "achievementDescription_never_300": "Hiç haçan teklip etmedik 300-i tapyň.",
+  "achievementTitle_never_500": "Hiç haçan görmedim: Bilermen",
+  "achievementDescription_never_500": "500-i tapyň, hiç haçan soramadym.",
+  "achievementTitle_never_all": "Hiç haçan görmedim: Rowaýat",
+  "achievementDescription_never_all": "Hiç haçan soramadyk zatlarymy tapyň.",
+  "achievementTitle_horse_race_played": "At ýaryşy: Başlangyç setir",
+  "achievementDescription_horse_race_played": "At ýaryşyna başlaň.",
+  "achievementTitle_horse_race_four_suits": "At ýaryşy: Dört kostýum",
+  "achievementDescription_horse_race_four_suits": "Dört kostýumyň her biri bilen ýeňiň.",
+  "achievementTitle_generic_never_played": "Hiç haçan görmedim: Birinji tapgyr",
+  "achievementDescription_generic_never_played": "Hiç haçan görmedim",
+  "achievementTitle_generic_most_likely_played": "Iň ähtimal: Ilki saýlaň",
+  "achievementDescription_generic_most_likely_played": "Iň ähtimal oýna.",
+  "achievementTitle_generic_terrible_played": "Aýylganç kararlar: kyn saýlaw",
+  "achievementDescription_generic_terrible_played": "Aýylganç kararlary oýnaň.",
+  "achievementTitle_generic_truth_dare_played": "Hakykat ýa-da batyrgaýlyk: Göçürmek",
+  "achievementDescription_generic_truth_dare_played": "Hakykaty oýna ýa-da batyrgaý.",
+  "achievementTitle_generic_321_played": "3 2 1 Içgi: Hasap başlandy",
+  "achievementDescription_generic_321_played": "3 2 1 oýna.",
+  "achievementTitle_generic_teams_played": "Topar kynçylyklary: Topar oýunçysy",
+  "achievementDescription_generic_teams_played": "Topar kynçylyklaryny oýnaň.",
+  "achievementTitle_generic_all_played": "Oturylyşyk oýunlaryny öwreniji",
+  "achievementDescription_generic_all_played": "Ähli oýun görnüşlerini synap gör.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Garşy",
+  "versusTextStart": "Başla",
+  "versusTextBetPrompt": "Siziň pikiriňizçe kim ýeňer? Jedelleriňizi ýerleşdiriň!",
+  "versusTextTicTacToeInfo": "Öz gezegiňizde Wineňmek üçin üç setir düzüň.",
+  "versusTextCell": "Kwadrat",
+  "versusTextEmptyCell": "boş",
+  "versusTextCard": "Kart",
+  "versusTextFaceDown": "aşak",
+  "versusTextMatched": "gabat geldi",
+  "versusTextHeart": "ýürek",
+  "versusTextCoin": "teňňe",
+  "versusTextDiamond": "göwher",
+  "versusTextClover": "ýorunja",
+  "versusTextCrown": "täç",
+  "versusTextSpade": "pyçak",
+  "versusTextUp": "Upokarda",
+  "versusTextDown": "Aşakda",
+  "versusTextPongField": "Portret Pong. Topokarky ýa-da aşaky aýlawy keseligine süýşüriň.",
+  "versusTextRockPaper": "Daş, kagyz, gaýçy",
+  "versusTextOddsEvens": "Garşylyklar ýa-da agşamlar",
+  "versusTextTicTacToe": "Tic-tak-barmak",
+  "versusTextPong": "Retro Pong",
+  "versusTextMemory": "Oryat",
+  "versusTextThumbWar": "Barmak söweşi",
+  "versusTextStaring": "Bäsleşik",
+  "versusTextHighFive": "Refleks duel",
+  "versusTextRockPaperInfo": "Üçüsinde-de gaýa, kagyz ýa-da gaýçy görkezilýär. Üç ýeňişden iň gowusy.",
+  "versusTextOddsEvensInfo": "Täsin ýa-da hatda saýlaň, soň hersi bir wagtyň özünde 0-5 barmak görkeziň. Theeňijini tapmak üçin olary goşuň.",
+  "versusTextThumbWarInfo": "Elleri gulplaň we beýleki oýunçynyň başam barmagyny üç sekuntlap ​​gysmaga synanyşyň.",
+  "versusTextStaringInfo": "Biri-biriňize göz aýlaň. Birinjisi ýalpyldaýar ýa-da gülýär.",
+  "versusTextHighFiveInfo": "Elleriňizi uzadyň. Beýleki oýunçynyň elini çekmezden ozal degmäge synanyşyň. Her synanyşykdan soň rollary çalşyň.",
+  "versusTextTurn": "Turn:",
+  "versusTextWins": "ýeňýär!",
+  "versusTextDraw": "Çyzyň!",
+  "versusTextMemoryInfo": "Gabat gelýän jübütleri tapyň. Duşuşyk size başga bir öwrüm berýär.",
+  "versusTextPongInfo": "Her bir oýunçy telefonyň ujundaky pälwany dolandyrýar. Ilki bilen 3 oçko ýeňýär.",
+  "versusTextAgain": "Againene oýna",
+  "versusTextAtLeastTwo": "Versus oýnamak üçin azyndan iki oýunçy goşuň.",
+  "versusTextClose": ".Akyn",
+  "versusTextLeft": "Çep",
+  "versusTextRight": "Dogry",
+  "versusTextPoker": "5 kartoçka çyzmak pokeri",
+  "versusTextPokerIntro": "Her bir oýunçy bäş kartoçka alýar we üçe çenli çalşyp biler. Iň gowy eli ýeňýär. Telefony öwrümleriň arasynda geçiriň.",
+  "versusTextPokerPass": "Telefony atlandyrylan pleýere geçiriň. Diňe ellerini açmaly.",
+  "versusTextPokerReveal": "Kartalarymy aç",
+  "versusTextPokerSelection": "Bäşini çalyşmak ýa-da saklamak üçin üç kartoçka saýlaň.",
+  "versusTextPokerDraw": "Eliňizi tassyklaň",
+  "versusTextCardRank": "derejesi",
+  "versusTextAssetError": "Kart suratlaryny ýükläp bolmaýar",
+  "versusTextWanted": "Gözlenýär",
+  "versusTextWantedInfo": "Öz meýdanyňyzdaky 35 hereketli şekiliň arasynda 3 gabat gelýän nyşany tapyň. Ilki bilen 3 ýeňşiň hemmesini tapmaly. 20 sekuntdan soň has ýokary bal ýeňýär; deň ballar deňme-deňdir.",
+  "versusTextWantedFind": "Tap",
+  "versusTextWantedItem": "Göçürilýän şekil",
+  "versusTextArmWrestle": "Armarag göreşi",
+  "versusTextArmWrestleInfo": "Tirsekleriňizi durnukly stoluň üstünde goýuň, elleriňizi gysyň we beýleki oýunçynyň elini aşak düşürmäge synanyşyň. Agyrýan bolsa derrew saklaň.",
+  "versusTextTapRace": "Sprint-e basyň",
+  "versusTextTapRaceInfo": "Iki oýunçy hem öz düwmesine mümkin boldugyça 10 sekunt çalt basýarlar. Iň ýokary bal ýeňýär.",
+  "versusTextTap": "TAP!",
+  "versusTextTrafficLight": "Svetofor",
+  "versusTextTrafficLightInfo": "Greenaşyl garaşyň, soňra öz düwmä basyň. Gyzyl reňkli kran ýalňyş başlangyç we ýitirilýär. Iň çalt reaksiýa ýeňýär.",
+  "versusTextLightWait": "Garaş",
+  "versusTextLightNow": "Git!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightFalseStart": "Nädogry başlangyç",
+  "versusTextLightNoReaction": "Reaksiýa ýok",
+  "versusTextLightFinished": "Tamamlandy",
+  "versusTextPerfectTimer": "Ajaýyp sekundomer",
+  "versusTextPerfectTimerInfo": "Her bir oýunçy taýmerini takmynan 5.000 sekuntda saklamaga synanyşýar. Telefony öwrümleriň arasynda geçiriň. Iň ýakyn ýeňiş gazandy.",
+  "versusTextClockPass": "Telefony geçiriň",
+  "versusTextClockStart": "Hasaplaýjy",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Maksat: 5.000 s",
+  "versusTextClockRunning": "Wagt gizlenýär. Mümkin boldugyça bäş sekunt saklaň.",
+  "versusTextDanceDuel": "Tans söweşi",
+  "versusTextDanceDuelInfo": "Ikisi-de topar tarapyndan saýlanan aýdym ýa-da ritm üçin 20 sekunt tans edýärler. Galanlar ýeňijini saýlaýarlar.",
+  "versusTextHigherLower": "Has ýokary ýa-da pes",
+  "versusTextHigherLowerInfo": "Telefon bilen gezekleşiň. Her bir oýunçy indiki kartyň has ýokary ýa-da pes boljakdygyny bäş gezek çaklaýar. Ace iň ýokary; iň dogry çaklamalar ýeňýär.",
+  "versusTextHigher": "Has ýokary",
+  "versusTextLower": "Aşaky",
+  "versusTextHigherPass": "Telefony geçiriň",
+  "versusTextHigherReady": "Kartamy görkez",
+  "versusTextHigherProgress": "Çaklama",
+  "versusTextHigherCorrect": "Dogry!",
+  "versusTextHigherWrong": "Düşnükli däl!",
+  "versusTextHigherContinue": "Indiki kart",
+  "versusTextCardMatch": "Gabat gelýän kartoçkalar",
+  "versusTextCardMatchInfo": "Iki kartany 20 sekunt tomaşa ediň. Ikisi-de birmeňzeş baha görkezilende, beýleki pleýeriň öňünde düwmä basyň. Dogry ilkinji kran 1 bal gazanýar; bahalar tapawutlananda degmek 1 bal. Iň ýokary bal ýeňýär.",
+  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchRound": "Jübüt",
+  "versusTextCardMatchCorrect": "Dogry! +1",
+  "versusTextCardMatchFalse": "Nädogry! -1",
+  "versusTextPrecision": "Takyklyk",
+  "versusTextPrecisionInfo": "Iki oýunçy hem hereket edýän markerini mümkin boldugyça merkeze ýakynlaşdyrýarlar. Her gezek 3 synanyşyk we jemi 15 sekunt bar. Her synanyşyk 100 bal gazanýar; Iň köp ýeňiş gazandy.",
+  "versusTextPrecisionPoints": "ballar",
+  "versusTextPrecisionTarget": "Hereket edýän markeri merkezde saklaň",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionLast": "Soňky synanyşyk",
+  "versusTextPrecisionAttempt": "Synag",
+  "versusTextFashionShow": "Catwalk duel",
+  "versusTextFashionShowInfo": "Iň asyl uçuş-gonuş zolagyňyzy gezelenç ediň. Siziň her biriňizde 20 sekunt bar. Topar iň gowy catwalk üçin ses berýär.",
+  "versusTextSquatDuel": "Skat duel",
+  "versusTextSquatDuelInfo": "Bularyň ikisi-de 20 sekuntda mümkin boldugyça köp gözegçilik edilýär. Diňe dogry gutaranlary hasaplaň; has köp san ýeňýär. Agyry duýsaňyz saklaň.",
+  "versusTextPushUpDuel": "Push-up duel",
+  "versusTextPushUpDuelInfo": "Bularyň ikisi-de mümkin boldugyça 20 sekuntda gözegçilikde saklanýar. Diňe dogry gutaran gaýtalanmalary hasaplaň; has köp san ýeňýär. Agyry duýsaňyz saklaň.",
+  "versusTextJokeDuel": "Erbet degişme duel",
+  "versusTextJokeDuelInfo": "Gülmän, manysyz degişmeler aýdyp beriň. Ilkinji gülen oýunçy ýeňilýär. Ikisem gülmese, topar iň gülkünçini saýlaýar.",
+  "versusTextFlexibilityDuel": "Çeýeligi duel",
+  "versusTextFlexibilityDuelInfo": "Göni dyzlaryňyz bilen duruň we aýaklaryňyza degmäge synanyşyň. Dyzlaryny epmän has uzaklara barýan oýunçy ýeňýär. Uzatmaga mejbur etme.",
+  "versusTextParanormalStoryDuel": "Adaty bolmadyk hekaýalar",
+  "versusTextParanormalStoryDuelInfo": "Her bir oýunçy iň geň paranormal ýa-da syrly hekaýany paýlaşýar. Topar iň täsirli hekaýa üçin ses berýär.",
+  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuelInfo": "Iki oýunçy hem gysga tans ýerine ýetirýärler. Topar iň asyl çykyş üçin ses berýär; goşulmak islege bagly däl.",
+  "versusTextObjectFlirtDuel": "Obýekt jadysy duel",
+  "versusTextObjectFlirtDuelInfo": "Her bir oýunçy çyra ýa-da ýassyk ýaly jansyz bir zada oýnawaç, döredijilik öwgi berýär. Topar iň gülkünç çykyş üçin ses berýär.",
+  "versusTextFloorRaceDuel": "Gat ýaryşy",
+  "versusTextFloorRaceDuelInfo": "Arassa, ygtybarly polda, ikisi-de aýaklary we bedenleri bilen bile ýatýarlar. Durman, ýakyn wagtda ylalaşylan pellehana ýaryş. Oňaýsyz bolsa saklaň.",
+  "versusTextTeamsRepresentative": "Her topar **** ýaryşyna gatnaşmak üçin wekil saýlaýar",
+  "versusTextTeamsSelectRepresentative": "Her topardan wekil saýlaň",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Yzygiderli",
+  "impostorTextUndercover": "Gizlin",
+  "impostorTextImpostor": "Galplaşdyryjy",
+  "impostorTextSetUpGame": "Oýun düzüň",
+  "impostorTextPlayerCount": "{count} oýunçy",
+  "impostorTextRoleLimits": "Galplaşdyryjylar: ýarysyndan az. Galplaşdyryjylar we gizlin birleşýär: oýunçylaryň köpüsi.",
+  "impostorTextAtLeastThree": "Iň azyndan 3 oýunçy gerek.",
+  "impostorTextImpostorCounter": "Galplaşdyryjylar (söz ýok)",
+  "impostorTextUndercoverCounter": "Gizlin (şuňa meňzeş söz)",
+  "impostorTextUndercoverInfo": "Gizlin oýunçy başga bir söz görýär we roluny bilmeýär.",
+  "impostorTextKeyWords": "Esasy sözler",
+  "impostorTextKeyWordsInfo": "Her iki adaty raýat üçin iň köp bir söz (üçe çenli). Sözler paýlanýar: her bir oýunçy diňe bir kartoçka alýar.",
+  "impostorTextSecretVoting": "Gizlin ses bermek",
+  "impostorTextSecretVotingInfo": "Her bir oýunçy şahsy ses berýär.",
+  "impostorTextMultipleRounds": "Birnäçe ses berişlik",
+  "impostorTextMultipleRoundsInfo": "Osthli ýalançylar tapylýança ýa-da galan beýleki oýunçylaryň sanyna deň bolýança gaýtalaň.",
+  "impostorTextStartGame": "Oýun başla",
+  "impostorTextBeginDiscussion": "Ara alyp maslahatlaşmaga başlaň",
+  "impostorTextNextPlayer": "Indiki oýunçy",
+  "impostorTextPassTo": "Geçmek",
+  "impostorTextSecretCard": "Gizlin kartyňyz",
+  "impostorTextHideCard": "Kartany gizläň",
+  "impostorTextRevealCard": "Kart açyň",
+  "impostorTextImpostorCard": "Sen aldawçy. Özüňi paş etme!",
+  "impostorTextRoundNumber": "{round}-nji tapgyr",
+  "impostorTextTimeToGiveClues": "Maslahat bermegiň wagty!",
+  "impostorTextFirstToSpeak": "Ilki bilen gürlemek",
+  "impostorTextDescribeWords": "Sözleri göni aýtman suratlandyryň. Kimiň özüni görkezýändigini biliň.",
+  "impostorTextStartSecretVoting": "Gizlin ses bermäge başlaň",
+  "impostorTextManualVotingInfo": "Özüňize nädip ses bermelidigini çözüň. Programma şol sesleri ýygnamaz.",
+  "impostorTextFinishRevealRoles": "Rollary tamamlaň we açyň",
+  "impostorTextPassVoter": "Enjamy saýlawçylara geçiriň. Başga hiç kim saýlawy görmeli däldir.",
+  "impostorTextShowCandidates": "Dalaşgärleri görkez",
+  "impostorTextChooseElimination": "Kimi ýok etmelidigini saýlaň. Özüňize ses berip bilmersiňiz.",
+  "impostorTextConfirmVote": "Ses bermegi tassyklaň",
+  "impostorTextVotingResults": "Ses berişligiň netijeleri",
+  "impostorTextVotesCount": "{count} ses",
+  "impostorTextVotingTie": "Galstuk: hiç kim ýok edilmeýär.",
+  "impostorTextEliminatedPlayer": "Aýyrylan oýunçy",
+  "impostorTextRoleValue": "Rol: {role}",
+  "impostorTextVoteAgain": "Againene ses beriň",
+  "impostorTextNextRound": "Indiki tapgyra",
+  "impostorTextSeeFinalResult": "Jemleýji netijä serediň",
+  "impostorTextAllImpostorsFound": "Aldawçylaryň hemmesi tapyldy!",
+  "impostorTextImpostorsWin": "Galplaşdyryjylar galan oýunçylara deňdir ýa-da köp.",
+  "impostorTextVotingComplete": "Ses bermek tamamlandy.",
+  "impostorTextGameOver": "Oýun gutardy",
+  "impostorTextEveryonesRoles": "Her kimiň roly",
+  "impostorTextNewGame": "Täze oýun",
+  "impostorTextStartError": "Oýun başlap bilmedim. Sazlamalary barlaň.",
+  "gameImpostor": "Galplaşdyryjy",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "versusTextBlackjack": "Blekjek",
+  "versusTextBlackjackInfo": "Her oýunçy iki kartoçka alýar. Ýene kartoçka alyp ýa-da durup bolýar. 21-den geçmeýän iň ýokary jem ýeňýär.",
+  "versusTextBlackjackHit": "Kartoçka al",
+  "versusTextBlackjackStand": "Dur",
+  "versusTextDiceDuel": "Zar bäsleşigi",
+  "versusTextDiceDuelInfo": "Her oýunçy bir zar zyňýar. Uly san ýeňýär; deň bolsa, oýun deňme-deň tamamlanýar.",
+  "versusTextDiceRoll": "Zar zyň",
+  "equiposMode": "Toparlar",
+  "impostorTextHideBeforePass": "Enjamdan geçmezden ozal kartany gizläň.",
+  "impostorTextTapCardPrivately": "Şahsy maglumatlary açmak üçin karta basyň.",
+  "impostorTextTapToReveal": "Açmak üçin basyň",
+  "achievementTitle_generic_impostor_played": "Aldawçy: Şübhe astynda",
+  "achievementDescription_generic_impostor_played": "Aldawçyny bir gezek oýna.",
+  "achievementTitle_generic_versus_played": "Bäsleşik: Ilkinji çaknyşyk",
+  "achievementDescription_generic_versus_played": "Bäsleşigi bir gezek oýna.",
+  "achievementTitle_impostor_100": "Aldawçy: Aldawyň ussady",
+  "achievementDescription_impostor_100": "Aldawçyda adaty oýunçylaryň 100 dürli sözüni tap.",
+  "achievementTitle_impostor_all": "Aldawçy: Rowaýat",
+  "achievementDescription_impostor_all": "Aldawçyda adaty oýunçylaryň ähli sözlerini tap.",
+  "achievementTitle_halloween_jokers": "Kyýamatyň dört jokeri",
+  "achievementDescription_halloween_jokers": "Iki karta toplumynyň dört Hallowin jokerini hem tap.",
+  "achievementTitle_christmas_list_switch": "Roždestwo: Bir sanawdan beýlekisine",
+  "achievementDescription_christmas_list_switch": "Roždestwo wagtynda oýunçyny Santanyň gowy we şadyýan çagalar sanawlarynyň arasynda geçir.",
+  "achievementTitle_easter_eggs": "Pasha: Ýumurtga awçysy",
+  "achievementDescription_easter_eggs": "Gizlenen ýedi Pasha ýumurtgasynyň ählisini tap.",
+  "achievementEasterEgg": "Gizlenen Pasha ýumurtgasy",
+  "supportLicenses": "Ygtyýarnamalary gör"
+}

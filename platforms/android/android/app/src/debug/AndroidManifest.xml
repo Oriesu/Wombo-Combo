@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Receptor de automatización disponible únicamente en builds debug. -->
+    <application>
+        <receiver
+            android:name="com.javiersanchez.wombo_combo.DebugLocaleReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.javiersanchez.wombo_combo.DEBUG_SET_LOCALE" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

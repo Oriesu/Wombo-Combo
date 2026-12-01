@@ -1,0 +1,570 @@
+{
+  "@@locale": "ig",
+  "enterName": "Biko tinye aha",
+  "duplicateName": "Aha a adịlarị",
+  "nameTooLong": "Aha agaghị agafe mkpụrụedemede 15",
+  "gameYoNunca": "Ọ dịghị mgbe m...",
+  "gameMostLikely": "Onye kacha yie ka ọ...?",
+  "gameTerribleDecisions": "Mkpebi jọgburu onwe ha",
+  "gameHorseRace": "Ọsọ ịnyịnya",
+  "gameTruthDare": "Eziokwu ma ọ bụ ịma aka",
+  "game321Drink": "3, 2, 1... Ṅụọ!",
+  "gameDrinkRoulette": "Roulette ịṅụ",
+  "adultWarning": "Ngwa a nwere isiokwu ndị okenye na ntụaka gbasara mmanya. Ọ bụ naanị maka ndị okenye",
+  "addNamesHint": "Tinye aha",
+  "add": "Tinye",
+  "addNamesUnlockModes": "Tinye ndị egwuregwu ka ị mepee ụdị egwuregwu, ihe ịma aka na ajụjụ ndị ọzọ",
+  "discards": "Kaadị atụfuru",
+  "empty": "Efughị ihe",
+  "placeYourBets": "Tinye nzọ unu!",
+  "deck": "Ogbe kaadị",
+  "deckCards": "{count, plural, =0{kaadị 0} =1{kaadị 1} other{kaadị {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Gwuo ọzọ",
+  "drawCard": "Were kaadị",
+  "raceAboutToStart": "Ọsọ ahụ na-achọ ịmalite!",
+  "betOnWinningHorse": "Nzọ na ịnyịnya i chere ga-emeri",
+  "startRace": "Malite ọsọ",
+  "back": "Laghachi",
+  "suitOros": "Ego mkpụrụ",
+  "suitCopas": "Iko",
+  "suitEspadas": "Mma agha",
+  "suitBastos": "Osisi",
+  "turnOf": "Oge nke:",
+  "drinkForEachMissing": "Ṅụọ maka nke ọ bụla ị hapụrụ",
+  "nextPlayer": "Onye egwuregwu ọzọ",
+  "thoseWhoDidDrink": "Ndị mere ya ma ọ bụ ndị e mere ya ṅụọ! 🍻",
+  "yoNuncaUpper": "Ọ DỊGHỊ MGBE M...",
+  "mostLikelyUpper": "ONYE KACHA YIE KA Ọ...?",
+  "whatDoYouPreferUpper": "KEDU NKE Ị GA-AHỌRỌ?",
+  "choose": "Họrọ:",
+  "truthUpper": "EZIOKWU",
+  "dareUpper": "ỊMA AKA",
+  "playersLabel": "Ndị egwuregwu:",
+  "nextChallenge": "Ịma aka ọzọ",
+  "viewTeams": "Lee otu",
+  "teams": "Otu",
+  "blueTeam": "Otu anụnụ anụnụ",
+  "redTeam": "Otu ọbara ọbara",
+  "managePlayers": "Jikwaa ndị egwuregwu",
+  "managePlayersButton": "Jikwaa ndị egwuregwu",
+  "playerNameHint": "Aha onye egwuregwu",
+  "currentPlayers": "Ndị egwuregwu ugbu a ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "A na-echekwa mgbanwe na-akpaghị aka",
+  "playersReady": "{count, plural, =1{onye egwuregwu 1 dị njikere} other{ndị egwuregwu {count} dị njikere}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Iwu",
+  "cellChallengeTitle": "Ịma aka",
+  "cellGeekQuestionTitle": "Ajụjụ geek",
+  "everyoneAnswers": "Onye ọ bụla zaa",
+  "selectedPlayerDrinks": "Onye egwuregwu ahọpụtara ṅụọ",
+  "truthTitle": "Eziokwu",
+  "everyoneFinishesDrink": "Onye ọ bụla mechaa ihe ọṅụṅụ ya!",
+  "drinkTitle": "Ṅụọ!",
+  "cheers": "Daalụ 🍻",
+  "drinkActionTitle": "Ṅụọ ya!",
+  "preferenceTitle": "Kedu nke ị ga-ahọrọ?",
+  "preferenceExplanation": "Onye ọ bụla zaa; ndị pere mpe ṅụọ",
+  "communistRoundContent": "AGBA KOMUNIST ☭: ọ bụrụ na otu onye ga-aṅụ, onye ọ bụla ṅụọ",
+  "communistRoundTitle": "AGBA KOMUNIST!",
+  "everyoneDrinks": "Onye ọ bụla ṅụọ!",
+  "cellLabel": "Ogige:",
+  "wait": "Chere...",
+  "tapDiceToRoll": "Pịa dice\niji tụgharịa",
+  "tapAnywhereToContinue": "Pịa ebe ọ bụla iji gaa n’ihu",
+  "cellNumber": "Ogige {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Malite ngụ oge",
+  "secondsRemaining": "sekọnd fọdụrụ",
+  "skipTimer": "Gafee ngụ oge",
+  "timeUp": "Oge agwụla!",
+  "continueButton": "Gaa n’ihu",
+  "congratulations": "Ekele!",
+  "playerWon": "{player} emeriela egwuregwu ahụ",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Daalụ maka igwu Wombo Combo!",
+  "noBetsYet": "Enweghị nzọ ugbu a",
+  "myBets": "Nzọ m:",
+  "rouletteRed": "Ọbara ọbara",
+  "rouletteBlack": "Ojii",
+  "rouletteGreen": "Akwụkwọ ndụ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Ọnụọgụ abụọ",
+  "rouletteOdd": "Ọnụọgụ lichaa",
+  "rouletteFirstDozen": "Dozen nke 1",
+  "rouletteSecondDozen": "Dozen nke 2",
+  "rouletteThirdDozen": "Dozen nke 3",
+  "rouletteColumnOne": "Kọlụm 1",
+  "rouletteColumnTwo": "Kọlụm 2",
+  "rouletteColumnThree": "Kọlụm 3",
+  "roulettePayoutTwoToOne": "2 ruo 1",
+  "rouletteRedUpper": "ỌBARA ỌBARA",
+  "rouletteBlackUpper": "OJII",
+  "rouletteEvenUpper": "ABỤỌ",
+  "rouletteOddUpper": "LICHAA",
+  "sipCount": "{count, plural, =1{otu ọṅụṅụ nta} other{ọṅụṅụ nta {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{iko 1} other{iko {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{MERIE ỌṄỤṄỤ NTA 1 IJI KESA} other{MERIE ỌṄỤṄỤ NTA {count} IJI KESA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ṄỤỌ ỌṄỤṄỤ NTA 1} other{ṄỤỌ ỌṄỤṄỤ NTA {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{MERIE IKO 1 IJI KESA} other{MERIE IKO {count} IJI KESA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{ṄỤỌ IKO 1} other{ṄỤỌ IKO {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ENWEGHỊ MGbanwe",
+  "betCount": "{count, plural, =1{nzọ 1} other{nzọ {count}}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Onye egwuregwu mbụ",
+  "previous": "Nke gara aga",
+  "lastPlayer": "Onye egwuregwu ikpeazụ",
+  "next": "Ọzọ",
+  "spinRoulette": "Tụgharịa roulette",
+  "rouletteResult": "Nsonaazụ roulette",
+  "rouletteColorResult": "Agba: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Pịa iji gafee",
+  "homeWidgetFirstLaunch": "Mepee ngwa ahụ otu ugboro iji rụọ ọrụ widget",
+  "bugReportTitle": "Kọwaa njehie",
+  "bugReportTypeLabel": "Ụdị njehie",
+  "bugReportCategoryTranslation": "Ntụgharị asụsụ",
+  "bugReportCategoryFunctionality": "Ọrụ",
+  "bugReportCategoryOther": "Ndị ọzọ",
+  "bugReportAdditionalInfoLabel": "Ozi mgbakwunye",
+  "bugReportAdditionalInfoHint": "Gịnị mere? Gịnị ka ị tụrụ anya na ọ ga-eme?",
+  "bugReportDiagnosticsNote": "A na-etinye data teknụzụ nke ihuenyo ugbu a na-akpaghị aka. A naghị etinye aha ndị egwuregwu.",
+  "bugReportSend": "Zipu akụkọ",
+  "bugReportSending": "Na-ezipụ…",
+  "bugReportSent": "Ezipụrụ akụkọ nke ọma",
+  "bugReportSendFailedCopied": "Enweghị ike izipu. E depụtaghachiri akụkọ ahụ na klipbọọdụ.",
+  "bugReportSendFailed": "Enweghị ike izipu akụkọ ahụ",
+  "supportOnlineProjects": "Ị nwere ike inyere m aka idobe ọrụ m na ịntanetị!",
+  "supportOtherProjects": "Ọrụ ndị ọzọ",
+  "enableDarkMode": "Gbanye ọnọdụ gbara ọchịchịrị",
+  "disableDarkMode": "Gbanyụọ ọnọdụ gbara ọchịchịrị",
+  "fortuneWheel": "Roulette nke chioma",
+  "achievementsTitle": "Mmezu",
+  "achievementsRefreshProgress": "Weghachite ọganihu",
+  "achievementsLoadError": "Enweghị ike ibu ọganihu.",
+  "achievementsCount": "{completed} nke {total} akpọchiri",
+  "achievementsUnlocked": "Emechiri",
+  "achievementsLocked": "Akpọchiri",
+  "achievementsPlayUnavailable": "Google Play Games adịghị. Ị nwere ike ịlele mmezu gị ebe a.",
+  "supportOpenLinkFailed": "Enweghị ike imepe njikọ ahụ.",
+  "supportProjectTooltip": "Kwado oru ngo a",
+  "privacyOptionsTooltip": "Nhọrọ nzuzo",
+  "volumeTooltip": "Olu",
+  "gameBoardNotConfigured": "Njehie: Ahazighị bọọdụ",
+  "webLoadGamesFailed": "Enweghị ike ibunye egwuregwu. Lelee njikọ gị.",
+  "appStartupFailed": "Enweghị ike ịmalite Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Akwụkwọ iwu",
+  "achievementDescription_wombo_combo_rulebook": "Chọpụta iwu ọ bụla.",
+  "achievementTitle_team_challenge_champion": "Onye mmeri otu egwuregwu",
+  "achievementDescription_team_challenge_champion": "Chọpụta ihe ịma aka otu ọ bụla.",
+  "achievementTitle_terrible_decisions_expert": "Ọkachamara mkpebi dị egwu",
+  "achievementDescription_terrible_decisions_expert": "Chọpụta mkpebi dị egwu ọ bụla.",
+  "achievementTitle_truth_seeker": "Eziokwu ma ọ bụ obi ike: Onye na-achọ eziokwu",
+  "achievementDescription_truth_seeker": "Chọpụta eziokwu ọ bụla.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementDescription_wombo_combo_geek": "Chọpụta ajụjụ geek ọ bụla.",
+  "achievementTitle_most_likely_legend": "O yikarịrị ka akụkọ ifo",
+  "achievementDescription_most_likely_legend": "Chọpụta ngwa ngwa ọ bụla enwere ike.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: N'okpuru elu",
+  "achievementDescription_wombo_combo_bottoms_up": "Chọpụta ngwa ngwa mmanya ọ bụla.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo onye mmeri",
+  "achievementDescription_wombo_combo_champion": "Mechaa egwuregwu Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Tinye nzọ gị",
+  "achievementDescription_roulette_place_your_bets": "Gwuo roulette otu ugboro.",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Nna-ukwu nke Ịgba chaa chaa",
+  "achievementDescription_roulette_master_of_gambling": "Nweta nzọ roulette na efu.",
+  "achievementTitle_daredevil_100": "Eziokwu ma ọ bụ ihe ịma aka: Onye obi ike",
+  "achievementDescription_daredevil_100": "Chọpụta 100 dares.",
+  "achievementTitle_daredevil_all": "Eziokwu ma ọ bụ ihe ịma aka: Onye obi ike II",
+  "achievementDescription_daredevil_all": "Chọpụta obi ike ọ bụla.",
+  "achievementTitle_countdown_100": "3 2 1 Ihe ọṅụṅụ: Onye mbido",
+  "achievementDescription_countdown_100": "Chọpụta ihe ngụkọ 100.",
+  "achievementTitle_countdown_300": "3 2 1 Ihe ọṅụṅụ: Ọkachamara",
+  "achievementDescription_countdown_300": "Chọpụta ihe ngụkọ 300.",
+  "achievementTitle_countdown_all": "3 2 1 Ihe ọṅụṅụ: Akụkọ mgbe ochie",
+  "achievementDescription_countdown_all": "Chọpụta ngwa ngwa ngụkọ ọ bụla.",
+  "achievementTitle_never_100": "Enwetụbeghị m mgbe ọ bụla: Onye mbido",
+  "achievementDescription_never_100": "Chọpụta 100 Ọ dịtụbeghị mgbe m kpaliri.",
+  "achievementTitle_never_300": "Ọ dịghị mgbe m nwere: mgbe niile",
+  "achievementDescription_never_300": "Chọpụta 300 Ọ dịtụbeghị mgbe m kpaliri.",
+  "achievementTitle_never_500": "Ọ dịghị mgbe m nwere: Ọkachamara",
+  "achievementDescription_never_500": "Chọpụta 500 Ọ dịtụbeghị mgbe m kpaliri.",
+  "achievementTitle_never_all": "Ọ dịghị mgbe m nwere: Legend",
+  "achievementDescription_never_all": "Chọpụta ihe ọ bụla mgbe m nwetụrụla ozugbo.",
+  "achievementTitle_horse_race_played": "Ọsọ Ịnyịnya: Ahịrị Mmalite",
+  "achievementDescription_horse_race_played": "Malite ịgba ọsọ ịnyịnya.",
+  "achievementTitle_horse_race_four_suits": "Ọsọ Ịnyịnya: Suits anọ",
+  "achievementDescription_horse_race_four_suits": "Jiri nke ọ bụla n'ime uwe anọ ahụ merie.",
+  "achievementTitle_generic_never_played": "Ọ dịghị mgbe m nwere: Agba nke mbụ",
+  "achievementDescription_generic_never_played": "Play Ọ dịghị mgbe m nwere.",
+  "achievementTitle_generic_most_likely_played": "O yikarịrị: Nhọrọ nke mbụ",
+  "achievementDescription_generic_most_likely_played": "Kpọọ egwu.",
+  "achievementTitle_generic_terrible_played": "Mkpebi dị egwu: Nhọrọ siri ike",
+  "achievementDescription_generic_terrible_played": "Kpọọ mkpebi dị egwu.",
+  "achievementTitle_generic_truth_dare_played": "Eziokwu ma ọ bụ obi ike: Nkwagharị gị",
+  "achievementDescription_generic_truth_dare_played": "Kpọọ Eziokwu ma ọ bụ Dare.",
+  "achievementTitle_generic_321_played": "3 2 1 Ihe ọṅụṅụ: Amalitere agụta",
+  "achievementDescription_generic_321_played": "Gwuo 3 2 1.",
+  "achievementTitle_generic_teams_played": "Ihe ịma aka otu: Onye ọkpụkpọ otu",
+  "achievementDescription_generic_teams_played": "Kpọọ ihe ịma aka otu.",
+  "achievementTitle_generic_all_played": "Ihe nchọgharị mode Party",
+  "achievementDescription_generic_all_played": "Nwalee ụdị egwuregwu niile.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Versus",
+  "versusTextStart": "Malite",
+  "versusTextBetPrompt": "Kedu onye i chere ga-emeri? Tinye nzọ gị!",
+  "versusTextTicTacToeInfo": "Tụgharịa. Mee ahịrị atọ iji merie.",
+  "versusTextCell": "Square",
+  "versusTextEmptyCell": "efu",
+  "versusTextCard": "Kaadị",
+  "versusTextFaceDown": "chere ihu ala",
+  "versusTextMatched": "dakọtara",
+  "versusTextHeart": "obi",
+  "versusTextCoin": "mkpụrụ ego",
+  "versusTextDiamond": "diamond",
+  "versusTextClover": "klova",
+  "versusTextCrown": "okpueze",
+  "versusTextSpade": "spade",
+  "versusTextUp": "Elu",
+  "versusTextDown": "Ala",
+  "versusTextPongField": "Foto Pong. Malite paddle n'elu ma ọ bụ ala n'okirikiri.",
+  "versusTextRockPaper": "Nkume, akwụkwọ, mkpa",
+  "versusTextOddsEvens": "Ọdịiche ma ọ bụ ọgbaghara",
+  "versusTextTicTacToe": "Tic-tac-ụkwụ",
+  "versusTextPong": "Retro Pong",
+  "versusTextMemory": "Ebe nchekwa",
+  "versusTextThumbWar": "Agha mkpịsị aka",
+  "versusTextStaring": "Asọmpi ikiri",
+  "versusTextHighFive": "Duel reflex",
+  "versusTextRockPaperInfo": "Na atọ, ha abụọ na-egosi nkume, akwụkwọ ma ọ bụ mkpa. Nke kacha mma nke mmeri atọ.",
+  "versusTextOddsEvensInfo": "Họrọ ihe na-adịghị mma ma ọ bụ ọbụna, mgbe ahụ nke ọ bụla gosi mkpịsị aka 0 ruo 5 n'otu oge. Tinye ha ka ịchọta onye meriri.",
+  "versusTextThumbWarInfo": "Kpọchie aka ma gbalịa ịtụnye mkpịsị aka onye ọkpụkpọ nke ọzọ maka sekọnd atọ.",
+  "versusTextStaringInfo": "Leenụ ibe unu n'anya. Onye mbụ gbupụrụ isi ma ọ bụ chịa ọchị na-efunahụ ya.",
+  "versusTextHighFiveInfo": "Setịpụ aka gị. Gbalịa ịpị aka onye ọkpụkpọ nke ọzọ tupu ha ebupụ ya. Gbanwee ọrụ mgbe mbọ ọ bụla gasịrị.",
+  "versusTextTurn": "Tụgharịa:",
+  "versusTextWins": "merie!",
+  "versusTextDraw": "See!",
+  "versusTextMemoryInfo": "Chọta ụzọ abụọ dakọtara. Egwuregwu na-enye gị ntụgharị ọzọ.",
+  "versusTextPongInfo": "Onye ọkpụkpọ ọ bụla na-ejikwa paddle na njedebe ekwentị ha. Ebe mbụ ruo 3 na-emeri.",
+  "versusTextAgain": "Gwuo ọzọ",
+  "versusTextAtLeastTwo": "Tinye opekata mpe egwuregwu abụọ ka ọ kpọọ Versus.",
+  "versusTextClose": "Mechie",
+  "versusTextLeft": "Aka ekpe",
+  "versusTextRight": "Right",
+  "versusTextPoker": "5-Kaadị eserese Poker",
+  "versusTextPokerIntro": "Onye ọkpụkpọ ọ bụla na-enweta kaadị ise ma nwee ike dochie ihe ruru atọ. Aka kacha mma na-emeri. Nyefee ekwentị n'etiti ntụgharị.",
+  "versusTextPokerPass": "Nyefee ekwentị na onye ọkpụkpọ aha ya. Naanị ha kwesịrị ikpughe aka ha.",
+  "versusTextPokerReveal": "Gosipụta kaadị m",
+  "versusTextPokerSelection": "Họrọ kaadị atọ iji dochie, ma ọ bụ dobe ise niile.",
+  "versusTextPokerDraw": "Kwenye aka",
+  "versusTextCardRank": "ọkwa",
+  "versusTextAssetError": "Enweghị ike ibunye onyonyo kaadị.",
+  "versusTextWanted": "Achọrọ",
+  "versusTextWantedInfo": "Chọta akara ngosi 3 dakọtara n'etiti onyonyo 35 na-akpụ akpụ n'ubi nke gị. Mbụ ịchọta mmeri atọ niile. Mgbe 20 sekọnd, akara dị elu na-enweta mmeri; nha nhata bụ eserese.",
+  "versusTextWantedFind": "Chọta",
+  "versusTextWantedItem": "Onyonyo na-ebugharị",
+  "versusTextArmWrestle": "Mgba mgba aka",
+  "versusTextArmWrestleInfo": "Tinye ikpere gị n'elu tebụl kwụsiri ike, jide aka ma gbalịa iwetu aka onye ọkpụkpọ nke ọzọ. Kwụsị ozugbo ma ọ na-ewute ya.",
+  "versusTextTapRace": "Pịa sprint",
+  "versusTextTapRaceInfo": "Ndị egwuregwu abụọ a kpatụ bọtịnụ nke ha ngwa ngwa o kwere mee maka sekọnd iri. Akara kacha elu na-emeri.",
+  "versusTextTap": "TAP!",
+  "versusTextTrafficLight": "Ọkụ okporo ụzọ",
+  "versusTextTrafficLightInfo": "Chere akwụkwọ ndụ akwụkwọ ndụ, wee pịa bọtịnụ nke gị. Mgbata mgbe ọbara ọbara bụ mmalite ụgha ma tụfuo. Mmeghachi omume kacha ọsọ na-emeri.",
+  "versusTextLightWait": "Chere",
+  "versusTextLightNow": "Gaba!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightFalseStart": "Mmalite ụgha",
+  "versusTextLightNoReaction": "Enweghị mmeghachi omume",
+  "versusTextLightFinished": "Emechaala",
+  "versusTextPerfectTimer": "Oge elekere zuru oke",
+  "versusTextPerfectTimerInfo": "Onye ọkpụkpọ ọ bụla na-anwa na nzuzo ịkwụsị oge n'otu nkeji nkeji 5.000. Nyefee ekwentị n'etiti ntụgharị. Ndị kacha nso na-enweta mmeri.",
+  "versusTextClockPass": "Nyefee ekwentị na",
+  "versusTextClockStart": "Malite ngụ oge",
+  "versusTextClockStop": "KWỤSỊ!",
+  "versusTextClockTarget": "Ebumnuche: 5,000 s",
+  "versusTextClockRunning": "Oge ezoro ezo. Kwụsị nso dị ka o kwere mee ruo sekọnd ise.",
+  "versusTextDanceDuel": "Ịgba egwu",
+  "versusTextDanceDuelInfo": "Ha abụọ na-agba egwu maka sekọnd 20 maka egwu ma ọ bụ rhythm nke otu ahụ họọrọ. Onye ọ bụla ọzọ na-ahọpụta onye mmeri.",
+  "versusTextHigherLower": "Nke dị elu ma ọ bụ dị ala",
+  "versusTextHigherLowerInfo": "Were ekwentị tụgharịa. Onye ọkpụkpọ ọ bụla na-ebu amụma ma kaadị na-esote ga-adị elu ma ọ bụ dị ala, ugboro ise. Ace kachasị elu; amụma kacha mma na-emeri.",
+  "versusTextHigher": "Nke ka elu",
+  "versusTextLower": "Ala",
+  "versusTextHigherPass": "Nyefee ekwentị na",
+  "versusTextHigherReady": "Gosi kaadị m",
+  "versusTextHigherProgress": "Amụma",
+  "versusTextHigherCorrect": "ziri ezi!",
+  "versusTextHigherWrong": "Ọ bụghị nke ukwuu!",
+  "versusTextHigherContinue": "Kaadị na-esote",
+  "versusTextCardMatch": "Kaadị dakọtara",
+  "versusTextCardMatchInfo": "Lelee kaadị abụọ ahụ maka sekọnd 20. Mgbe ha abụọ gosipụtara otu uru, kpatụ bọtịnụ gị n'ihu onye ọkpụkpọ ọzọ. Mgbatị mbụ ziri ezi na-enweta 1 isi; ịme ọpịpị mgbe ụkpụrụ dị iche na-efu 1 isi. Akara kacha elu na-enweta mmeri.",
+  "versusTextCardMatchTap": "MKỌTA!",
+  "versusTextCardMatchRound": "Jikọọ",
+  "versusTextCardMatchCorrect": "ziri ezi! +1",
+  "versusTextCardMatchFalse": "Ihe ọjọọ! -1",
+  "versusTextPrecision": "Nkenkenke",
+  "versusTextPrecisionInfo": "Ndị egwuregwu abụọ ahụ na-akwụsị akara mmegharị nke ha ka ọ dị nso na etiti dị ka o kwere mee. Ị nwere mgbalị 3 nke ọ bụla na 15 sekọnd n'ozuzu. Mgbalị ọ bụla na-enweta ihe ruru 100 isi; ọnụ ọgụgụ kasị elu na-enweta mmeri.",
+  "versusTextPrecisionPoints": "isi",
+  "versusTextPrecisionTarget": "Kwụsị akara na-akpụ akpụ na etiti",
+  "versusTextPrecisionStop": "Kwụsị!",
+  "versusTextPrecisionLast": "Mgbalị ikpeazụ",
+  "versusTextPrecisionAttempt": "Mgbalị",
+  "versusTextFashionShow": "Duel catwalk",
+  "versusTextFashionShowInfo": "Jigharịa n'otu n'otu na-aga n'okporo ụzọ ụgbọ elu mbụ gị. Onye ọ bụla nwere ihe ruru 20 sekọnd. Otu a na-atụ vootu maka catwalk kacha mma.",
+  "versusTextSquatDuel": "Squat duel",
+  "versusTextSquatDuelInfo": "Ha abụọ na-eme ọtụtụ squats a na-achịkwa dị ka o kwere mee na 20 sekọnd. Gụọ naanị squats emechara nke ọma; ọnụ ọgụgụ dị elu na-emeri. Kwụsị ma ọ bụrụ na ị na-enwe mmetụta mgbu.",
+  "versusTextPushUpDuel": "Duel elu",
+  "versusTextPushUpDuelInfo": "Ha abụọ na-eme ọtụtụ ntugharị a na-achịkwa dị ka o kwere mee na 20 sekọnd. Gụọ naanị ugboro ole emechara nke ọma; ọnụ ọgụgụ dị elu na-emeri. Kwụsị ma ọ bụrụ na ị na-enwe mmetụta mgbu.",
+  "versusTextJokeDuel": "Duel njakịrị ọjọọ",
+  "versusTextJokeDuelInfo": "Tụgharịa n'otu n'otu na-akọ njakịrị nzuzu na-achịghị ọchị. Onye ọkpụkpọ mbụ na-achị ọchị efunahụ ya. Ọ bụrụ na ọ bụghị na-achị ọchị, otu ahụ na-ahọrọ nke kacha atọ ọchị.",
+  "versusTextFlexibilityDuel": "Duel mgbanwe mgbanwe",
+  "versusTextFlexibilityDuelInfo": "Guzo na ikpere kwụ ọtọ ma gbalịa imetụ mkpịsị ụkwụ gị aka. Onye egwu na-erute n'ebe dị anya n'ekpughị ikpere na-emeri. Amanyela mgbatị ahụ.",
+  "versusTextParanormalStoryDuel": "Paranormal akụkọ",
+  "versusTextParanormalStoryDuelInfo": "Onye ọ bụla na-egwu egwu na-ekerịta akụkọ dị omimi ma ọ bụ ihe omimi ha kachasị njọ. Otu a na-atụ vootu maka akụkọ kacha adọrọ mmasị.",
+  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuelInfo": "Ndị egwuregwu abụọ a na-agba egwu twerk dị mkpirikpi. Otu a na-atụ vootu maka arụmọrụ izizi mbụ; isonye na ya bu nhọrọ.",
+  "versusTextObjectFlirtDuel": "Ihe mara mma duel",
+  "versusTextObjectFlirtDuelInfo": "Onye ọ bụla na-egwu egwu na-eto ihe na-adịghị ndụ dị ka oriọna ma ọ bụ ihe nkuku nke egwu egwu. Otu a na-atụ vootu maka arụmọrụ kacha atọ ọchị.",
+  "versusTextFloorRaceDuel": "Ọsọ ala",
+  "versusTextFloorRaceDuelInfo": "N'ala doro anya ma dị nchebe, ha abụọ dinara ala na ụkwụ ọnụ na ogwe aka n'akụkụ ahụ. Ọsọ ruo n'ahịrị ngwụcha ekwekọrịtara dị nso na-akwụghị ọtọ. Kwụsị ma ọ bụrụ na ahụ erughị ala.",
+  "versusTextTeamsRepresentative": "Otu ọ bụla na-ahọrọ onye nnọchi anya ha ga-asọmpi na ****",
+  "versusTextTeamsSelectRepresentative": "Họrọ onye nnọchi anya otu ọ bụla",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Mgbe niile",
+  "impostorTextUndercover": "N'okpuru mkpuchi",
+  "impostorTextImpostor": "Onye nduhie",
+  "impostorTextSetUpGame": "Hazie egwuregwu",
+  "impostorTextPlayerCount": "{count} ndị egwuregwu",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Ndị aghụghọ: erughị ọkara. Ndị aghụghọ na nzuzo jikọtara: na ọkara ndị egwuregwu.",
+  "impostorTextAtLeastThree": "Opekempe, ndị egwuregwu 3 chọrọ.",
+  "impostorTextImpostorCounter": "Ndị aghụghọ (enweghị okwu)",
+  "impostorTextUndercoverCounter": "N'okpuru mkpuchi (okwu yiri ya)",
+  "impostorTextUndercoverInfo": "Onye egwu zoro ezo na-ahụ okwu dị iche ma ọ maghị ọrụ ha.",
+  "impostorTextKeyWords": "Isi okwu",
+  "impostorTextKeyWordsInfo": "Kachasị otu isiokwu maka mmadụ abụọ ọ bụla nkịtị (ruo atọ). A na-ekesa okwu: onye ọkpụkpọ ọ bụla na-enweta naanị otu kaadị.",
+  "impostorTextSecretVoting": "Ntuli aka nzuzo",
+  "impostorTextSecretVotingInfo": "Onye ọkpụkpọ ọ bụla na-atụ vootu na nzuzo.",
+  "impostorTextMultipleRounds": "Ọtụtụ agba ntuli aka",
+  "impostorTextMultipleRoundsInfo": "Tinyegharịa ruo mgbe achọtara ndị aghụghọ niile ma ọ bụ ha hà nhata nke ndị egwuregwu ndị ọzọ fọdụrụnụ.",
+  "impostorTextStartGame": "Bido egwuregwu",
+  "impostorTextBeginDiscussion": "Malite mkparịta ụka",
+  "impostorTextNextPlayer": "Onye ọkpụkpọ na-esote",
+  "impostorTextPassTo": "Gafe na",
+  "impostorTextSecretCard": "Kaadị nzuzo gị",
+  "impostorTextHideCard": "Zoo kaadị",
+  "impostorTextRevealCard": "Kaadị mkpughe",
+  "impostorTextImpostorCard": "Ị bụ onye aghụghọ. Ekwela ka ha mata onye ị bụ!",
+  "impostorTextRoundNumber": "Gburugburu {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Oge inye akara!",
+  "impostorTextFirstToSpeak": "Mbụ ikwu okwu",
+  "impostorTextDescribeWords": "Kọwaa okwu ndị ahụ n'ekwughị ha ozugbo. Chọpụta onye na-eme ka à ga-asị.",
+  "impostorTextStartSecretVoting": "Bido ịtụ vootu nzuzo",
+  "impostorTextManualVotingInfo": "Kpebie ka ị ga-esi votu onwe gị. Ngwa agaghị anakọta votu ndị ahụ.",
+  "impostorTextFinishRevealRoles": "Mechaa ma kpughee ọrụ",
+  "impostorTextPassVoter": "Nyefee ngwaọrụ ahụ na onye ntuli aka. Ọ dịghị onye ọzọ kwesịrị ịhụ nhọrọ ahụ.",
+  "impostorTextShowCandidates": "Gosi ndị chọrọ ime",
+  "impostorTextChooseElimination": "Họrọ onye ị ga-ewepụ. Ị nweghị ike ịtụ vootu maka onwe gị.",
+  "impostorTextConfirmVote": "Kwenye votu",
+  "impostorTextVotingResults": "Nsonaazụ ịtụ vootu",
+  "impostorTextVotesCount": "{count} votes",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Tie: Ọ dịghị onye a na-ewepụ.",
+  "impostorTextEliminatedPlayer": "Onye ọkpụkpọ ewepụrụ",
+  "impostorTextRoleValue": "Ọrụ: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "votu ọzọ",
+  "impostorTextNextRound": "Agba na-esote",
+  "impostorTextSeeFinalResult": "Lee nsonaazụ ikpeazụ",
+  "impostorTextAllImpostorsFound": "Ahụrụ ndị aghụghọ niile!",
+  "impostorTextImpostorsWin": "Ndị aghụghọ hà nhata ma ọ bụ karịa karịa ndị egwuregwu fọdụrụnụ.",
+  "impostorTextVotingComplete": "Ntuli aka ezuola.",
+  "impostorTextGameOver": "Egwuregwu agwụla",
+  "impostorTextEveryonesRoles": "Ọrụ onye ọ bụla",
+  "impostorTextNewGame": "Egwuregwu ọhụrụ",
+  "impostorTextStartError": "Enweghị ike ịmalite egwuregwu ahụ. Lelee ntọala.",
+  "gameImpostor": "Onye nduhie",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Onye egwuregwu ọ bụla na-enweta kaadị abụọ. Were kaadị ọzọ ma ọ bụ kwụsị. Onye nwere akara kacha elu nke na-agafeghị 21 na-emeri.",
+  "versusTextBlackjackHit": "Were kaadị",
+  "versusTextBlackjackStand": "Kwụsị",
+  "versusTextDiceDuel": "Asọmpi daịs",
+  "versusTextDiceDuelInfo": "Onye egwuregwu ọ bụla na-atụ otu daịs. Nọmba kacha elu na-emeri; ọ bụrụ na ha hà, ọ bụ draw.",
+  "versusTextDiceRoll": "Tụ daịs",
+  "equiposMode": "Otu",
+  "impostorTextHideBeforePass": "Zoo kaadị tupu ịgafe ngwaọrụ.",
+  "impostorTextTapCardPrivately": "Kpatụ kaadị ahụ ka ikpughe ya na nzuzo.",
+  "impostorTextTapToReveal": "Pịa iji kpughee",
+  "achievementTitle_generic_impostor_played": "Onye aghụghọ: A na-enyo ya enyo",
+  "achievementDescription_generic_impostor_played": "Gwuo Onye aghụghọ otu ugboro.",
+  "achievementTitle_generic_versus_played": "Asọmpi: Asọmpi mbụ",
+  "achievementDescription_generic_versus_played": "Gwuo Asọmpi otu ugboro.",
+  "achievementTitle_impostor_100": "Onye aghụghọ: Ọkaibe n'aghụghọ",
+  "achievementDescription_impostor_100": "Chọpụta mkpụrụokwu 100 dị iche iche nke ndị egwuregwu nkịtị na Onye aghụghọ.",
+  "achievementTitle_impostor_all": "Onye aghụghọ: Akụkọ ifo",
+  "achievementDescription_impostor_all": "Chọpụta mkpụrụokwu niile nke ndị egwuregwu nkịtị na Onye aghụghọ.",
+  "achievementTitle_halloween_jokers": "Joka anọ nke njedebe ụwa",
+  "achievementDescription_halloween_jokers": "Chọpụta joka Halloween anọ ahụ dị na ngwugwu kaadị abụọ ahụ.",
+  "achievementTitle_christmas_list_switch": "Keresimesi: Site n'otu ndepụta gaa na nke ọzọ",
+  "achievementDescription_christmas_list_switch": "N'oge Keresimesi, bugharịa onye egwuregwu n'etiti ndepụta ụmụaka ọma na ndị isi ike nke Santa.",
+  "achievementTitle_easter_eggs": "Ista: Onye na-achụ nta akwa",
+  "achievementDescription_easter_eggs": "Chọta akwa Ista asaa ahụ ezoro ezo.",
+  "achievementEasterEgg": "Akwa Ista ezoro ezo",
+  "supportLicenses": "Lee ikikere"
+}

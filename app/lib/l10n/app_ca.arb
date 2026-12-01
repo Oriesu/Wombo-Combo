@@ -1,0 +1,571 @@
+{
+  "@@locale": "ca",
+  "enterName": "Si us plau, introdueix un nom",
+  "duplicateName": "Aquest nom ja existeix",
+  "nameTooLong": "El nom no pot tenir més de 15 caràcters",
+  "gameYoNunca": "Jo mai mai",
+  "gameMostLikely": "Qui és més probable que...?",
+  "gameTerribleDecisions": "Decisions terribles",
+  "gameHorseRace": "Cursa de cavalls",
+  "gameTruthDare": "Veritat o repte",
+  "game321Drink": "3, 2, 1... Beu!",
+  "gameDrinkRoulette": "Ruleta de glops",
+  "adultWarning": "Aquesta app conté temes per a adults i referències a l’alcohol. Està pensada només per a adults",
+  "addNamesHint": "Afegeix noms",
+  "add": "Afegeix",
+  "addNamesUnlockModes": "Afegeix jugadors per desbloquejar més modes, reptes i preguntes",
+  "discards": "Descarts",
+  "empty": "Buit",
+  "placeYourBets": "Feu les vostres apostes!",
+  "deck": "Baralla",
+  "deckCards": "{count, plural, =0{0 cartes} =1{1 carta} other{{count} cartes}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Torna a jugar",
+  "drawCard": "Roba una carta",
+  "raceAboutToStart": "La cursa està a punt de començar!",
+  "betOnWinningHorse": "Aposta pel cavall que creus que guanyarà",
+  "startRace": "Comença la cursa",
+  "back": "Enrere",
+  "suitOros": "Oros",
+  "suitCopas": "Copes",
+  "suitEspadas": "Espases",
+  "suitBastos": "Bastos",
+  "turnOf": "Torn de:",
+  "drinkForEachMissing": "Beu per cada una que et falti",
+  "nextPlayer": "Jugador següent",
+  "thoseWhoDidDrink": "Els que ho hagin fet o a qui els ho hagin fet beuen! 🍻",
+  "yoNuncaUpper": "JO MAI MAI",
+  "mostLikelyUpper": "QUI ÉS MÉS PROBABLE QUE...?",
+  "whatDoYouPreferUpper": "QUÈ PREFEREIXES?",
+  "choose": "Tria:",
+  "truthUpper": "VERITAT",
+  "dareUpper": "REPTE",
+  "playersLabel": "Jugadors:",
+  "nextChallenge": "Repte següent",
+  "viewTeams": "Veure equips",
+  "teams": "Equips",
+  "blueTeam": "Equip blau",
+  "redTeam": "Equip vermell",
+  "managePlayers": "Gestiona els jugadors",
+  "managePlayersButton": "Gestiona els jugadors",
+  "playerNameHint": "Nom del jugador",
+  "currentPlayers": "Jugadors actuals ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Els canvis es desen automàticament",
+  "playersReady": "{count, plural, =1{1 jugador preparat} other{{count} jugadors preparats}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Regla",
+  "cellChallengeTitle": "Repte",
+  "cellGeekQuestionTitle": "Pregunta friqui",
+  "everyoneAnswers": "Respon tothom",
+  "selectedPlayerDrinks": "El jugador seleccionat beu",
+  "truthTitle": "Veritat",
+  "everyoneFinishesDrink": "Tothom s’acaba la beguda!",
+  "drinkTitle": "Beu!",
+  "cheers": "Salut 🍻",
+  "drinkActionTitle": "A beure!",
+  "preferenceTitle": "Què prefereixes?",
+  "preferenceExplanation": "Respon tothom; la minoria beu",
+  "communistRoundContent": "RONDA COMUNISTA ☭: si un jugador ha de beure, beu tothom",
+  "communistRoundTitle": "RONDA COMUNISTA!",
+  "everyoneDrinks": "Beu tothom!",
+  "cellLabel": "Casella:",
+  "wait": "Espera...",
+  "tapDiceToRoll": "Toca el dau\nper tirar-lo",
+  "tapAnywhereToContinue": "Toca qualsevol lloc per continuar",
+  "cellNumber": "Casella {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Inicia el temporitzador",
+  "secondsRemaining": "segons restants",
+  "skipTimer": "Salta el temporitzador",
+  "timeUp": "S’ha acabat el temps!",
+  "continueButton": "Continua",
+  "congratulations": "Enhorabona!",
+  "playerWon": "{player} ha guanyat la partida",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Gràcies per jugar a Wombo Combo!",
+  "noBetsYet": "Encara no hi ha apostes",
+  "myBets": "Les meves apostes:",
+  "rouletteRed": "Vermell",
+  "rouletteBlack": "Negre",
+  "rouletteGreen": "Verd",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Parell",
+  "rouletteOdd": "Senar",
+  "rouletteFirstDozen": "1a dotzena",
+  "rouletteSecondDozen": "2a dotzena",
+  "rouletteThirdDozen": "3a dotzena",
+  "rouletteColumnOne": "Columna 1",
+  "rouletteColumnTwo": "Columna 2",
+  "rouletteColumnThree": "Columna 3",
+  "roulettePayoutTwoToOne": "2 a 1",
+  "rouletteRedUpper": "VERMELL",
+  "rouletteBlackUpper": "NEGRE",
+  "rouletteEvenUpper": "PARELL",
+  "rouletteOddUpper": "SENAR",
+  "sipCount": "{count, plural, =1{1 glop} other{{count} glops}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 got} other{{count} gots}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{GUANYA 1 GLOP PER REPARTIR} other{GUANYA {count} GLOPS PER REPARTIR}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{BEU 1 GLOP} other{BEU {count} GLOPS}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{GUANYA 1 GOT PER REPARTIR} other{GUANYA {count} GOTS PER REPARTIR}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{BEU 1 GOT} other{BEU {count} GOTS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "SENSE CANVIS",
+  "betCount": "{count, plural, =1{1 aposta} other{{count} apostes}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Primer jugador",
+  "previous": "Anterior",
+  "lastPlayer": "Últim jugador",
+  "next": "Següent",
+  "spinRoulette": "Gira la ruleta",
+  "rouletteResult": "Resultat de la ruleta",
+  "rouletteColorResult": "Color: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Toca per saltar",
+  "homeWidgetFirstLaunch": "Obre l’app una vegada per activar el giny",
+  "bugReportTitle": "Informa d'un error",
+  "bugReportTypeLabel": "Tipus d'error",
+  "bugReportCategoryTranslation": "Traducció",
+  "bugReportCategoryFunctionality": "Funcionament",
+  "bugReportCategoryOther": "Altres",
+  "bugReportAdditionalInfoLabel": "Informació addicional",
+  "bugReportAdditionalInfoHint": "Què ha passat? Què esperaves que passés?",
+  "bugReportDiagnosticsNote": "Les dades tècniques de la pantalla actual s'inclouen automàticament. No s'inclouen els noms dels jugadors.",
+  "bugReportSend": "Envia l'informe",
+  "bugReportSending": "S'està enviant…",
+  "bugReportSent": "Informe enviat correctament",
+  "bugReportSendFailedCopied": "No s'ha pogut enviar. L'informe s'ha copiat al porta-retalls.",
+  "bugReportSendFailed": "No s'ha pogut enviar l'informe",
+  "supportOnlineProjects": "Pots ajudar-me a mantenir els meus projectes en línia!",
+  "supportOtherProjects": "Altres projectes",
+  "enableDarkMode": "Activa el mode fosc",
+  "disableDarkMode": "Desactiva el mode fosc",
+  "fortuneWheel": "Ruleta de la sort",
+  "versusTextVersus": "Versus",
+  "versusTextStart": "Començar",
+  "versusTextBetPrompt": "Qui creieu que guanyarà? Feu les vostres apostes!",
+  "versusTextTicTacToeInfo": "Jugueu per torns. Guanya qui faci una línia de tres.",
+  "versusTextCell": "Casella",
+  "versusTextEmptyCell": "buida",
+  "versusTextCard": "Carta",
+  "versusTextFaceDown": "girada",
+  "versusTextMatched": "parella trobada",
+  "versusTextHeart": "cor",
+  "versusTextCoin": "moneda",
+  "versusTextDiamond": "diamant",
+  "versusTextClover": "trèvol",
+  "versusTextCrown": "corona",
+  "versusTextSpade": "pica",
+  "versusTextUp": "Pujar",
+  "versusTextDown": "Baixar",
+  "versusTextPongField": "Pong vertical. Arrossega la pala de dalt o baix horitzontalment.",
+  "versusTextRockPaper": "Pedra, paper o tisores",
+  "versusTextOddsEvens": "Parells o senars",
+  "versusTextTicTacToe": "Tres en ratlla",
+  "versusTextPong": "Pong retro",
+  "versusTextMemory": "Memòria",
+  "versusTextThumbWar": "Guerra de polzes",
+  "versusTextStaring": "Duel de mirades",
+  "versusTextHighFive": "Duel de reflexos",
+  "versusTextRockPaperInfo": "A la de tres, mostreu pedra, paper o tisores. Guanya qui venci dues vegades.",
+  "versusTextOddsEvensInfo": "Trieu parells o senars i mostreu de 0 a 5 dits alhora. Sumeu-los per saber qui guanya.",
+  "versusTextThumbWarInfo": "Agafeu-vos les mans i immobilitzeu el polze rival durant tres segons.",
+  "versusTextStaringInfo": "Mireu-vos als ulls. Perd qui parpellegi o rigui primer.",
+  "versusTextHighFiveInfo": "Intenteu tocar la mà rival abans que la retiri. Intercanvieu els papers.",
+  "versusTextTurn": "Torn:",
+  "versusTextWins": "guanya!",
+  "versusTextDraw": "Empat!",
+  "versusTextMemoryInfo": "Trobeu les parelles. Si encerteu, repetiu torn.",
+  "versusTextPongInfo": "Cada jugador controla la pala al seu extrem del mòbil. Guanya qui arribi a 3 punts.",
+  "versusTextAgain": "Torna a jugar",
+  "versusTextAtLeastTwo": "Afegiu almenys dos jugadors per jugar a Versus.",
+  "versusTextClose": "Tancar",
+  "versusTextLeft": "Esquerra",
+  "versusTextRight": "Dreta",
+  "versusTextPoker": "Pòquer de cinc cartes",
+  "versusTextPokerIntro": "Cadascú rep cinc cartes. Canvieu-ne fins a tres en secret. Guanya la millor mà.",
+  "versusTextPokerPass": "Passa el mòbil al jugador indicat.",
+  "versusTextPokerReveal": "Veure les cartes",
+  "versusTextPokerSelection": "Tria fins a tres cartes per canviar.",
+  "versusTextPokerDraw": "Confirmar mà",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedInfo": "Troba les 3 còpies de la icona objectiu entre les 35 imatges del teu camp. Guanya qui trobi les 3 primer. Als 20 segons guanya qui en tingui més; si empaten, hi ha empat.",
+  "versusTextWantedFind": "Busca",
+  "versusTextArmWrestle": "Pols",
+  "versusTextArmWrestleInfo": "Recolzeu els colzes en una taula estable, agafeu-vos de la mà i intenteu abaixar la mà rival. Pareu si fa mal.",
+  "versusTextTapRace": "Duel de pulsacions",
+  "versusTextTapRaceInfo": "Cada jugador prem el seu botó tantes vegades com pugui durant 10 segons. Guanya qui en fa més.",
+  "versusTextTap": "PREM!",
+  "versusTextTrafficLight": "Semàfor",
+  "versusTextTrafficLightInfo": "Espereu el verd i premeu el vostre botó. Prémer en vermell és una sortida falsa i fa perdre. Guanya qui reaccioni abans.",
+  "versusTextLightWait": "ESPERA",
+  "versusTextLightNow": "JA!",
+  "versusTextLightPress": "PREM!",
+  "versusTextLightFalseStart": "Sortida falsa",
+  "versusTextLightNoReaction": "Sense reacció",
+  "versusTextLightFinished": "Acabat",
+  "versusTextPerfectTimer": "Cronòmetre perfecte",
+  "versusTextPerfectTimerInfo": "Cada jugador ha d'aturar el cronòmetre tan a prop com pugui de 5,000 segons. Passeu el mòbil entre torns.",
+  "versusTextClockPass": "Passa el mòbil a",
+  "versusTextClockStart": "Inicia el cronòmetre",
+  "versusTextClockStop": "ATURA!",
+  "versusTextClockTarget": "Objectiu: 5,000 s",
+  "versusTextClockRunning": "El temps està ocult. Atura'l tan a prop com puguis de cinc segons.",
+  "versusTextDanceDuel": "Duel de ball",
+  "versusTextDanceDuelInfo": "Balleu tots dos durant 20 segons al ritme que triï el grup. La resta decideix qui guanya.",
+  "versusTextHigherLower": "Més alta o més baixa",
+  "versusTextHigherLowerInfo": "Jugueu per torns. Cadascú prediu cinc vegades si la carta següent serà més alta o més baixa. L'as és la més alta.",
+  "versusTextHigher": "Més alta",
+  "versusTextLower": "Més baixa",
+  "versusTextHigherPass": "Passa el mòbil a",
+  "versusTextHigherReady": "Veure la meva carta",
+  "versusTextHigherProgress": "Predicció",
+  "versusTextHigherCorrect": "Correcte!",
+  "versusTextHigherWrong": "No és correcte!",
+  "versusTextHigherContinue": "Carta següent",
+  "versusTextCardMatch": "Cartes coincidents",
+  "versusTextCardMatchInfo": "Observeu dues cartes durant 20 segons. Si tenen el mateix valor, premeu el vostre botó abans que el rival. El primer encert suma 1 punt; prémer quan són diferents en resta 1. Guanya qui tingui més punts.",
+  "versusTextCardMatchTap": "COINCIDEIXEN!",
+  "versusTextCardMatchRound": "Parella",
+  "versusTextCardMatchCorrect": "Encert! +1",
+  "versusTextCardMatchFalse": "Error! -1",
+  "versusTextPrecision": "Precisió",
+  "versusTextPrecisionInfo": "Cadascú ha d'aturar l'indicador mòbil tan a prop del centre com pugui. Teniu 3 intents per persona i 15 segons en total. Cada intent val fins a 100 punts. Guanya qui en tingui més.",
+  "versusTextPrecisionPoints": "punts",
+  "versusTextPrecisionTarget": "Atura l'indicador al centre",
+  "versusTextPrecisionStop": "ATURA!",
+  "versusTextPrecisionLast": "Últim intent",
+  "versusTextPrecisionAttempt": "Intent",
+  "versusTextFashionShow": "Duel de passarel·la",
+  "versusTextFashionShowInfo": "Desfileu per torns amb el vostre estil més original. Teniu fins a 20 segons cadascú. El grup tria el millor.",
+  "versusTextSquatDuel": "Duel d'esquat",
+  "versusTextSquatDuelInfo": "Feu tants esquats controlats com pugueu durant 20 segons. Compteu només les repeticions completes. Guanya qui en faci més. Pareu si fa mal.",
+  "versusTextPushUpDuel": "Duel de flexions",
+  "versusTextPushUpDuelInfo": "Feu tantes flexions controlades com pugueu durant 20 segons. Compteu només les repeticions completes. Guanya qui en faci més. Pareu si fa mal.",
+  "versusTextJokeDuel": "Duel d'acudits dolents",
+  "versusTextJokeDuelInfo": "Expliqueu acudits dolents per torns sense riure. Perd qui rigui primer. Si ningú riu, el grup tria el més divertit.",
+  "versusTextFlexibilityDuel": "Duel de flexibilitat",
+  "versusTextFlexibilityDuelInfo": "Intenteu tocar-vos les puntes dels peus sense doblegar els genolls. Guanya qui arribi més lluny sense forçar.",
+  "versusTextParanormalStoryDuel": "Duel d'històries paranormals",
+  "versusTextParanormalStoryDuelInfo": "Cadascú explica la seva experiència paranormal o història misteriosa més sorprenent. El grup tria la millor.",
+  "versusTextTwerkDuel": "Duel de twerk",
+  "versusTextTwerkDuelInfo": "Balleu un twerk breu. El grup tria l'actuació més original; participar és voluntari.",
+  "versusTextObjectFlirtDuel": "Duel d'encants amb objectes",
+  "versusTextObjectFlirtDuelInfo": "Dediqueu un compliment divertit i enginyós a un objecte, com un llum o un coixí. El grup tria el millor.",
+  "versusTextFloorRaceDuel": "Cursa per terra",
+  "versusTextFloorRaceDuelInfo": "En un terra lliure d'obstacles, estireu-vos amb les cames juntes i els braços al cos. Feu una cursa fins a una meta propera sense aixecar-vos.",
+  "versusTextTeamsRepresentative": "Cada equip tria un representant per competir en ****",
+  "versusTextTeamsSelectRepresentative": "Trieu un representant de cada equip",
+  "versusTextCardRank": "valor",
+  "versusTextAssetError": "No s'han pogut carregar les imatges de les cartes.",
+  "versusTextWantedItem": "Imatge en moviment",
+  "versusTextVs": "VS",
+  "achievementsTitle": "Assoliments",
+  "achievementsRefreshProgress": "Actualitzar el progrés",
+  "achievementsLoadError": "No s'ha pogut carregar el progrés.",
+  "achievementsCount": "{completed} de {total} desbloquejat",
+  "achievementsUnlocked": "Desbloquejat",
+  "achievementsLocked": "Tancat",
+  "achievementsPlayUnavailable": "Google Play Games no està disponible. Podeu veure els vostres assoliments aquí.",
+  "supportOpenLinkFailed": "No s'ha pogut obrir l'enllaç.",
+  "supportProjectTooltip": "Donar suport al projecte",
+  "privacyOptionsTooltip": "Opcions de privadesa",
+  "volumeTooltip": "Volum",
+  "gameBoardNotConfigured": "Error: la placa no està configurada",
+  "webLoadGamesFailed": "No s'han pogut carregar els jocs. Comproveu la vostra connexió.",
+  "appStartupFailed": "No s'ha pogut iniciar Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Llibre de normes",
+  "achievementDescription_wombo_combo_rulebook": "Descobriu totes les regles.",
+  "achievementTitle_team_challenge_champion": "Campió del repte per equips",
+  "achievementDescription_team_challenge_champion": "Descobreix tots els reptes d'equip.",
+  "achievementTitle_terrible_decisions_expert": "Expert en decisions terribles",
+  "achievementDescription_terrible_decisions_expert": "Descobriu cada decisió terrible.",
+  "achievementTitle_truth_seeker": "Veritat o repte: cercador de veritats",
+  "achievementDescription_truth_seeker": "Descobriu totes les veritats.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Friki",
+  "achievementDescription_wombo_combo_geek": "Descobreix totes les preguntes friki.",
+  "achievementTitle_most_likely_legend": "Llegenda més probable",
+  "achievementDescription_most_likely_legend": "Descobriu tots els missatges més probables.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Baix amunt",
+  "achievementDescription_wombo_combo_bottoms_up": "Descobriu cada indicació per beure.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Campió",
+  "achievementDescription_wombo_combo_champion": "Acaba un joc Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Ruleta: feu les vostres apostes",
+  "achievementDescription_roulette_place_your_bets": "Juga a la ruleta una vegada.",
+  "achievementTitle_roulette_master_of_gambling": "Ruleta: Mestre del joc",
+  "achievementDescription_roulette_master_of_gambling": "Guanya una aposta a la ruleta a zero.",
+  "achievementTitle_daredevil_100": "Veritat o repte: intrèpid",
+  "achievementDescription_daredevil_100": "Descobreix 100 atreviments.",
+  "achievementTitle_daredevil_all": "Veritat o repte: intrèpid II",
+  "achievementDescription_daredevil_all": "Descobreix cada atreviment.",
+  "achievementTitle_countdown_100": "3 2 1 Beguda: principiant",
+  "achievementDescription_countdown_100": "Descobriu 100 indicacions de compte enrere.",
+  "achievementTitle_countdown_300": "3 2 1 Beguda: Expert",
+  "achievementDescription_countdown_300": "Descobriu 300 indicacions de compte enrere.",
+  "achievementTitle_countdown_all": "3 2 1 Beguda: Llegenda",
+  "achievementDescription_countdown_all": "Descobriu cada indicació de compte enrere.",
+  "achievementTitle_never_100": "Jo mai mai: principiant",
+  "achievementDescription_never_100": "Descobreix 100 frases de Jo mai mai.",
+  "achievementTitle_never_300": "Jo mai mai: habitual",
+  "achievementDescription_never_300": "Descobreix 300 frases de Jo mai mai.",
+  "achievementTitle_never_500": "Jo mai mai: expert",
+  "achievementDescription_never_500": "Descobreix 500 frases de Jo mai mai.",
+  "achievementTitle_never_all": "Jo mai mai: llegenda",
+  "achievementDescription_never_all": "Descobreix totes les frases de Jo mai mai.",
+  "achievementTitle_horse_race_played": "Cursa de cavalls: línia de sortida",
+  "achievementDescription_horse_race_played": "Comença una cursa de cavalls.",
+  "achievementTitle_horse_race_four_suits": "Cursa de cavalls: quatre pals",
+  "achievementDescription_horse_race_four_suits": "Guanya amb cadascun dels quatre patges.",
+  "achievementTitle_generic_never_played": "Jo mai mai: primera ronda",
+  "achievementDescription_generic_never_played": "Juga a Jo mai mai.",
+  "achievementTitle_generic_most_likely_played": "Més probable: primera elecció",
+  "achievementDescription_generic_most_likely_played": "Juga al més probable.",
+  "achievementTitle_generic_terrible_played": "Decisions terribles: elecció difícil",
+  "achievementDescription_generic_terrible_played": "Juga a Terribles Decisions.",
+  "achievementTitle_generic_truth_dare_played": "Veritat o repte: el teu torn",
+  "achievementDescription_generic_truth_dare_played": "Juga a Veritat o repte.",
+  "achievementTitle_generic_321_played": "3 2 1 Beguda: ha començat el compte enrere",
+  "achievementDescription_generic_321_played": "Juga 3 2 1.",
+  "achievementTitle_generic_teams_played": "Reptes d'equip: jugador d'equip",
+  "achievementDescription_generic_teams_played": "Juga a Reptes d'equip.",
+  "achievementTitle_generic_all_played": "Explorador del mode festa",
+  "achievementDescription_generic_all_played": "Explora tots els modes de joc.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRegular": "Normal",
+  "impostorTextUndercover": "Infiltrat",
+  "impostorTextImpostor": "Impostor",
+  "impostorTextSetUpGame": "Configura la partida",
+  "impostorTextPlayerCount": "{count} jugadors",
+  "impostorTextRoleLimits": "Impostors: menys de la meitat dels jugadors. Impostors i infiltrats junts: com a màxim la meitat dels jugadors.",
+  "impostorTextAtLeastThree": "Calen almenys 3 jugadors.",
+  "impostorTextImpostorCounter": "Impostors (sense paraula)",
+  "impostorTextUndercoverCounter": "Infiltrats (paraula semblant)",
+  "impostorTextUndercoverInfo": "L'infiltrat rep una paraula diferent i no sap que és un infiltrat.",
+  "impostorTextKeyWords": "Paraules clau",
+  "impostorTextKeyWordsInfo": "Com a màxim una paraula clau per cada dos civils (fins a tres). Les paraules es reparteixen: cada jugador rep una sola carta.",
+  "impostorTextSecretVoting": "Votació secreta",
+  "impostorTextSecretVotingInfo": "Cada jugador vota en privat.",
+  "impostorTextMultipleRounds": "Diverses rondes de votació",
+  "impostorTextMultipleRoundsInfo": "Repetiu la votació fins que es descobreixin tots els impostors o fins que n'hi hagi tants com la resta de jugadors.",
+  "impostorTextStartGame": "Comença la partida",
+  "impostorTextBeginDiscussion": "Comença la discussió",
+  "impostorTextNextPlayer": "Jugador següent",
+  "impostorTextPassTo": "Passa-ho a",
+  "impostorTextSecretCard": "La teva carta secreta",
+  "impostorTextHideCard": "Amaga la carta",
+  "impostorTextRevealCard": "Descobreix la carta",
+  "impostorTextImpostorCard": "Ets l'impostor. Dissimula!",
+  "impostorTextRoundNumber": "Ronda {round}",
+  "impostorTextTimeToGiveClues": "És hora de donar pistes!",
+  "impostorTextFirstToSpeak": "Parla primer",
+  "impostorTextDescribeWords": "Descriviu les paraules sense dir-les directament. Descobriu qui està fingint.",
+  "impostorTextStartSecretVoting": "Comença la votació secreta",
+  "impostorTextManualVotingInfo": "Decidiu entre vosaltres com votar. L'aplicació no registrarà aquests vots.",
+  "impostorTextFinishRevealRoles": "Acaba i revela els rols",
+  "impostorTextPassVoter": "Passa el dispositiu a qui vota. Ningú més no ha de veure l'elecció.",
+  "impostorTextShowCandidates": "Mostra els candidats",
+  "impostorTextChooseElimination": "Tria qui eliminar. No et pots votar a tu mateix.",
+  "impostorTextConfirmVote": "Confirma el vot",
+  "impostorTextVotingResults": "Resultats de la votació",
+  "impostorTextVotesCount": "{count} vots",
+  "impostorTextVotingTie": "Empat: no s'elimina ningú.",
+  "impostorTextEliminatedPlayer": "Jugador eliminat",
+  "impostorTextRoleValue": "Rol: {role}",
+  "impostorTextVoteAgain": "Torna a votar",
+  "impostorTextNextRound": "Ronda següent",
+  "impostorTextSeeFinalResult": "Mostra el resultat final",
+  "impostorTextAllImpostorsFound": "S'han descobert tots els impostors!",
+  "impostorTextImpostorsWin": "Hi ha tants impostors com altres jugadors restants, o més.",
+  "impostorTextVotingComplete": "La votació ha acabat.",
+  "impostorTextGameOver": "Partida acabada",
+  "impostorTextEveryonesRoles": "Rols de tots els jugadors",
+  "impostorTextNewGame": "Partida nova",
+  "impostorTextStartError": "No s'ha pogut començar la partida. Revisa la configuració.",
+  "gameImpostor": "Impostor",
+  "gameWomboCombo": "Wombo Combo",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: etapa {position} de {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Cada jugador rep dues cartes. Pot demanar-ne més o plantar-se. Guanya la puntuació més alta sense superar 21.",
+  "versusTextBlackjackHit": "Demanar carta",
+  "versusTextBlackjackStand": "Plantar-se",
+  "versusTextDiceDuel": "Duel de daus",
+  "versusTextDiceDuelInfo": "Cada jugador tira un dau. Guanya el nombre més alt; si són iguals, hi ha empat.",
+  "versusTextDiceRoll": "Tirar el dau",
+  "equiposMode": "Equips",
+  "impostorTextHideBeforePass": "Amaga la carta abans de passar el dispositiu.",
+  "impostorTextTapCardPrivately": "Toca la carta per descobrir-la en privat.",
+  "impostorTextTapToReveal": "Toca per descobrir",
+  "achievementTitle_generic_impostor_played": "Impostor: Sota sospita",
+  "achievementDescription_generic_impostor_played": "Juga una vegada a l'Impostor.",
+  "achievementTitle_generic_versus_played": "Versus: El primer duel",
+  "achievementDescription_generic_versus_played": "Juga una vegada a Versus.",
+  "achievementTitle_impostor_100": "Impostor: Mestre de l'engany",
+  "achievementDescription_impostor_100": "Descobreix 100 paraules diferents dels civils a l'Impostor.",
+  "achievementTitle_impostor_all": "Impostor: Llegenda",
+  "achievementDescription_impostor_all": "Descobreix totes les paraules dels civils a l'Impostor.",
+  "achievementTitle_halloween_jokers": "Els quatre comodins de l'Apocalipsi",
+  "achievementDescription_halloween_jokers": "Descobreix els quatre comodins de Halloween de les dues baralles.",
+  "achievementTitle_christmas_list_switch": "Nadal: D'una llista a l'altra",
+  "achievementDescription_christmas_list_switch": "Canvia un jugador entre les llistes dels nens bons i dolents del Pare Noel durant Nadal.",
+  "achievementTitle_easter_eggs": "Pasqua: Caçador d'ous",
+  "achievementDescription_easter_eggs": "Troba els set ous amagats durant Pasqua.",
+  "achievementEasterEgg": "Ou de Pasqua amagat",
+  "supportLicenses": "Mostra les llicències"
+}

@@ -1,0 +1,570 @@
+{
+  "@@locale": "lo",
+  "enterName": "ກະລຸນາໃສ່ຊື່",
+  "duplicateName": "ຊື່ນີ້ມີແລ້ວ",
+  "nameTooLong": "ຊື່ຕ້ອງບໍ່ຍາວເກີນ 15 ຕົວອັກສອນ",
+  "gameYoNunca": "ຂ້ອຍບໍ່ເຄີຍ...",
+  "gameMostLikely": "ໃຜມີແນວໂນ້ມທີ່ສຸດ?",
+  "gameTerribleDecisions": "ການຕັດສິນໃຈສຸດໂຫດ",
+  "gameHorseRace": "ແຂ່ງມ້າ",
+  "gameTruthDare": "ຄວາມຈິງ ຫຼື ທ້າທາຍ",
+  "game321Drink": "3, 2, 1... ດື່ມ!",
+  "gameDrinkRoulette": "ຣູເລັດດື່ມ",
+  "adultWarning": "ແອັບນີ້ມີເນື້ອຫາສຳລັບຜູ້ໃຫຍ່ ແລະ ການກ່າວເຖິງເຫຼົ້າ. ສຳລັບຜູ້ໃຫຍ່ເທົ່ານັ້ນ",
+  "addNamesHint": "ເພີ່ມຊື່",
+  "add": "ເພີ່ມ",
+  "addNamesUnlockModes": "ເພີ່ມຜູ້ຫຼິ້ນເພື່ອປົດລັອກໂໝດ ຄຳທ້າທາຍ ແລະ ຄຳຖາມເພີ່ມເຕີມ",
+  "discards": "ກອງຖິ້ມ",
+  "empty": "ຫວ່າງ",
+  "placeYourBets": "ວາງເດີມພັນ!",
+  "deck": "ສຳຮັບໄພ້",
+  "deckCards": "{count, plural, =0{0 ໃບ} =1{1 ໃບ} other{{count} ໃບ}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "ຫຼິ້ນອີກ",
+  "drawCard": "ຈົກໄພ້",
+  "raceAboutToStart": "ການແຂ່ງກຳລັງຈະເລີ່ມ!",
+  "betOnWinningHorse": "ພະນັນມ້າທີ່ເຈົ້າຄິດວ່າຈະຊະນະ",
+  "startRace": "ເລີ່ມແຂ່ງ",
+  "back": "ກັບ",
+  "suitOros": "ຫຼຽນ",
+  "suitCopas": "ຈອກ",
+  "suitEspadas": "ດາບ",
+  "suitBastos": "ກະບອງ",
+  "turnOf": "ຮອບຂອງ:",
+  "drinkForEachMissing": "ດື່ມສຳລັບທຸກຢ່າງທີ່ຂາດ",
+  "nextPlayer": "ຜູ້ຫຼິ້ນຖັດໄປ",
+  "thoseWhoDidDrink": "ຄົນທີ່ເຄີຍເຮັດ ຫຼື ເຄີຍຖືກຄົນອື່ນເຮັດໃສ່ ຕ້ອງດື່ມ! 🍻",
+  "yoNuncaUpper": "ຂ້ອຍບໍ່ເຄີຍ...",
+  "mostLikelyUpper": "ໃຜມີແນວໂນ້ມທີ່ສຸດ?",
+  "whatDoYouPreferUpper": "ເຈົ້າຈະເລືອກອັນໃດ?",
+  "choose": "ເລືອກ:",
+  "truthUpper": "ຄວາມຈິງ",
+  "dareUpper": "ທ້າທາຍ",
+  "playersLabel": "ຜູ້ຫຼິ້ນ:",
+  "nextChallenge": "ຄວາມທ້າທາຍຖັດໄປ",
+  "viewTeams": "ເບິ່ງທີມ",
+  "teams": "ທີມ",
+  "blueTeam": "ທີມສີຟ້າ",
+  "redTeam": "ທີມສີແດງ",
+  "managePlayers": "ຈັດການຜູ້ຫຼິ້ນ",
+  "managePlayersButton": "ຈັດການຜູ້ຫຼິ້ນ",
+  "playerNameHint": "ຊື່ຜູ້ຫຼິ້ນ",
+  "currentPlayers": "ຜູ້ຫຼິ້ນປັດຈຸບັນ ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "ການປ່ຽນແປງຖືກບັນທຶກອັດຕະໂນມັດ",
+  "playersReady": "{count, plural, =1{ຜູ້ຫຼິ້ນ 1 ຄົນພ້ອມ} other{ຜູ້ຫຼິ້ນ {count} ຄົນພ້ອມ}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "ກົດ",
+  "cellChallengeTitle": "ຄວາມທ້າທາຍ",
+  "cellGeekQuestionTitle": "ຄຳຖາມ Geek",
+  "everyoneAnswers": "ທຸກຄົນຕອບ",
+  "selectedPlayerDrinks": "ຜູ້ຫຼິ້ນທີ່ເລືອກດື່ມ",
+  "truthTitle": "ຄວາມຈິງ",
+  "everyoneFinishesDrink": "ທຸກຄົນດື່ມໃຫ້ໝົດ!",
+  "drinkTitle": "ດື່ມ!",
+  "cheers": "ຊົນແກ້ວ 🍻",
+  "drinkActionTitle": "ດື່ມໃຫ້ໝົດ!",
+  "preferenceTitle": "ເຈົ້າຈະເລືອກອັນໃດ?",
+  "preferenceExplanation": "ທຸກຄົນຕອບ, ຝ່າຍສ່ວນນ້ອຍດື່ມ",
+  "communistRoundContent": "ຮອບຄອມມູນິດ ☭: ຖ້າຜູ້ຫຼິ້ນຄົນໜຶ່ງຕ້ອງດື່ມ, ທຸກຄົນດື່ມ",
+  "communistRoundTitle": "ຮອບຄອມມູນິດ!",
+  "everyoneDrinks": "ທຸກຄົນດື່ມ!",
+  "cellLabel": "ຊ່ອງ:",
+  "wait": "ລໍຖ້າ...",
+  "tapDiceToRoll": "ແຕະລູກເຕົ໋າ\nເພື່ອຖິ້ມ",
+  "tapAnywhereToContinue": "ແຕະບ່ອນໃດກໍໄດ້ເພື່ອສືບຕໍ່",
+  "cellNumber": "ຊ່ອງ {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "ເລີ່ມໂມງຈັບເວລາ",
+  "secondsRemaining": "ວິນາທີທີ່ເຫຼືອ",
+  "skipTimer": "ຂ້າມໂມງ",
+  "timeUp": "ໝົດເວລາ!",
+  "continueButton": "ສືບຕໍ່",
+  "congratulations": "ຍິນດີນຳ!",
+  "playerWon": "{player} ຊະນະເກມແລ້ວ",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "ຂອບໃຈທີ່ຫຼິ້ນ Wombo Combo!",
+  "noBetsYet": "ຍັງບໍ່ມີເດີມພັນ",
+  "myBets": "ເດີມພັນຂອງຂ້ອຍ:",
+  "rouletteRed": "ແດງ",
+  "rouletteBlack": "ດຳ",
+  "rouletteGreen": "ຂຽວ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "ຄູ່",
+  "rouletteOdd": "ຄີກ",
+  "rouletteFirstDozen": "ໂຫຼທີ 1",
+  "rouletteSecondDozen": "ໂຫຼທີ 2",
+  "rouletteThirdDozen": "ໂຫຼທີ 3",
+  "rouletteColumnOne": "ຖັນ 1",
+  "rouletteColumnTwo": "ຖັນ 2",
+  "rouletteColumnThree": "ຖັນ 3",
+  "roulettePayoutTwoToOne": "2 ຕໍ່ 1",
+  "rouletteRedUpper": "ແດງ",
+  "rouletteBlackUpper": "ດຳ",
+  "rouletteEvenUpper": "ຄູ່",
+  "rouletteOddUpper": "ຄີກ",
+  "sipCount": "{count, plural, =1{1 ຈິບ} other{{count} ຈິບ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 ແກ້ວ} other{{count} ແກ້ວ}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ຊະນະ 1 ຈິບເພື່ອແຈກ} other{ຊະນະ {count} ຈິບເພື່ອແຈກ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ດື່ມ 1 ຈິບ} other{ດື່ມ {count} ຈິບ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{ຊະນະ 1 ແກ້ວເພື່ອແຈກ} other{ຊະນະ {count} ແກ້ວເພື່ອແຈກ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{ດື່ມ 1 ແກ້ວ} other{ດື່ມ {count} ແກ້ວ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ບໍ່ມີການປ່ຽນແປງ",
+  "betCount": "{count, plural, =1{1 ເດີມພັນ} other{{count} ເດີມພັນ}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "ຜູ້ຫຼິ້ນຄົນທຳອິດ",
+  "previous": "ກ່ອນໜ້າ",
+  "lastPlayer": "ຜູ້ຫຼິ້ນຄົນສຸດທ້າຍ",
+  "next": "ຖັດໄປ",
+  "spinRoulette": "ໝຸນຣູເລັດ",
+  "rouletteResult": "ຜົນຣູເລັດ",
+  "rouletteColorResult": "ສີ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "ແຕະເພື່ອຂ້າມ",
+  "homeWidgetFirstLaunch": "ເປີດແອັບໜຶ່ງຄັ້ງເພື່ອເປີດໃຊ້ວິດເຈັດ",
+  "bugReportTitle": "ລາຍງານຂໍ້ຜິດພາດ",
+  "bugReportTypeLabel": "ປະເພດຂໍ້ຜິດພາດ",
+  "bugReportCategoryTranslation": "ການແປ",
+  "bugReportCategoryFunctionality": "ການເຮັດວຽກ",
+  "bugReportCategoryOther": "ອື່ນໆ",
+  "bugReportAdditionalInfoLabel": "ຂໍ້ມູນເພີ່ມເຕີມ",
+  "bugReportAdditionalInfoHint": "ເກີດຫຍັງຂຶ້ນ? ທ່ານຄາດວ່າຈະເກີດຫຍັງ?",
+  "bugReportDiagnosticsNote": "ຂໍ້ມູນທາງເຕັກນິກຈາກໜ້າຈໍປັດຈຸບັນຈະຖືກລວມໃຫ້ອັດຕະໂນມັດ. ບໍ່ລວມຊື່ຜູ້ຫຼິ້ນ.",
+  "bugReportSend": "ສົ່ງລາຍງານ",
+  "bugReportSending": "ກຳລັງສົ່ງ…",
+  "bugReportSent": "ສົ່ງລາຍງານສຳເລັດ",
+  "bugReportSendFailedCopied": "ສົ່ງບໍ່ໄດ້. ລາຍງານຖືກຄັດລອກໄປ clipboard.",
+  "bugReportSendFailed": "ສົ່ງລາຍງານບໍ່ໄດ້",
+  "supportOnlineProjects": "ທ່ານສາມາດຊ່ວຍຂ້ອຍຮັກສາໂຄງການຂອງຂ້ອຍໃຫ້ຢູ່ອອນລາຍໄດ້!",
+  "supportOtherProjects": "ໂຄງການອື່ນໆ",
+  "enableDarkMode": "ເປີດໂໝດມືດ",
+  "disableDarkMode": "ປິດໂໝດມືດ",
+  "fortuneWheel": "ວົງລໍ້ໂຊກດີ",
+  "achievementsTitle": "ຜົນສຳເລັດ",
+  "achievementsRefreshProgress": "ໂຫຼດຂໍ້ມູນຄວາມຄືບໜ້າຄືນໃໝ່",
+  "achievementsLoadError": "ບໍ່ສາມາດໂຫຼດຄວາມຄືບໜ້າໄດ້.",
+  "achievementsCount": "{completed} ຂອງ {total} ປົດລັອກ",
+  "achievementsUnlocked": "ປົດລັອກແລ້ວ",
+  "achievementsLocked": "ລັອກ",
+  "achievementsPlayUnavailable": "Google Play Games ບໍ່ສາມາດໃຊ້ໄດ້. ທ່ານສາມາດເບິ່ງຜົນສໍາເລັດຂອງທ່ານໄດ້ທີ່ນີ້.",
+  "supportOpenLinkFailed": "ບໍ່ສາມາດເປີດລິ້ງໄດ້.",
+  "supportProjectTooltip": "ສະຫນັບສະຫນູນໂຄງການ",
+  "privacyOptionsTooltip": "ຕົວເລືອກຄວາມເປັນສ່ວນຕົວ",
+  "volumeTooltip": "ປະລິມານ",
+  "gameBoardNotConfigured": "ຜິດພາດ: ກະດານບໍ່ໄດ້ຕັ້ງຄ່າ",
+  "webLoadGamesFailed": "ບໍ່ສາມາດໂຫຼດເກມໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ຂອງທ່ານ.",
+  "appStartupFailed": "ບໍ່ສາມາດເລີ່ມໄດ້ Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ປື້ມກົດລະບຽບ",
+  "achievementDescription_wombo_combo_rulebook": "ຄົ້ນພົບທຸກໆກົດລະບຽບ.",
+  "achievementTitle_team_challenge_champion": "ແຊ້ມທີມ",
+  "achievementDescription_team_challenge_champion": "ຄົ້ນພົບທຸກສິ່ງທ້າທາຍຂອງທີມ.",
+  "achievementTitle_terrible_decisions_expert": "ຜູ້ຊ່ຽວຊານດ້ານການຕັດສິນໃຈທີ່ຂີ້ຮ້າຍ",
+  "achievementDescription_terrible_decisions_expert": "ຄົ້ນພົບທຸກໆການຕັດສິນໃຈທີ່ຂີ້ຮ້າຍ.",
+  "achievementTitle_truth_seeker": "ຄວາມຈິງ ຫຼື ທ້າທາຍ: ຜູ້ຊອກຫາຄວາມຈິງ",
+  "achievementDescription_truth_seeker": "ຄົ້ນພົບຄວາມຈິງທຸກອັນ.",
+  "achievementTitle_wombo_combo_geek": "ແຟນພັນແທ້ Wombo Combo",
+  "achievementDescription_wombo_combo_geek": "ຄົ້ນພົບທຸກຄໍາຖາມ geek.",
+  "achievementTitle_most_likely_legend": "ນິທານທີ່ເປັນໄປໄດ້ທີ່ສຸດ",
+  "achievementDescription_most_likely_legend": "ຄົ້ນພົບທຸກໆການກະຕຸ້ນເຕືອນທີ່ເປັນໄປໄດ້ທີ່ສຸດ.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ລຸ່ມສຸດ",
+  "achievementDescription_wombo_combo_bottoms_up": "ຄົ້ນພົບທຸກໆການກະຕຸ້ນການດື່ມ.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo ແຊ້ມ",
+  "achievementDescription_wombo_combo_champion": "ຈົບເກມ Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Roulette: ວາງເດີມພັນຂອງທ່ານ",
+  "achievementDescription_roulette_place_your_bets": "ຫຼິ້ນ Roulette ຄັ້ງດຽວ.",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: ຕົ້ນສະບັບຂອງການພະນັນ",
+  "achievementDescription_roulette_master_of_gambling": "ຊະນະການເດີມພັນ roulette ໃນສູນ.",
+  "achievementTitle_daredevil_100": "ຄວາມຈິງ ຫຼື ກ້າ: ຜູ້ກ້າຫານ",
+  "achievementDescription_daredevil_100": "ຄົ້ນພົບ 100 dares.",
+  "achievementTitle_daredevil_all": "ຄວາມຈິງຫຼືຄວາມກ້າຫານ: ຜູ້ກ້າຫານ II",
+  "achievementDescription_daredevil_all": "ຄົ້ນພົບທຸກ dare.",
+  "achievementTitle_countdown_100": "3 2 1 ເຄື່ອງດື່ມ: ມືໃໝ່",
+  "achievementDescription_countdown_100": "ຄົ້ນພົບ 100 ການເຕືອນການນັບຖອຍຫຼັງ.",
+  "achievementTitle_countdown_300": "3 2 1 ເຄື່ອງດື່ມ: ຜູ້ຊ່ຽວຊານ",
+  "achievementDescription_countdown_300": "ຄົ້ນພົບ 300 ການເຕືອນການນັບຖອຍຫຼັງ.",
+  "achievementTitle_countdown_all": "3 2 1 ເຄື່ອງດື່ມ: ຄວາມຫມາຍ",
+  "achievementDescription_countdown_all": "ຄົ້ນພົບທຸກໆການກະຕຸ້ນເຕືອນການນັບຖອຍຫຼັງ.",
+  "achievementTitle_never_100": "ບໍ່ເຄີຍມີຂ້ອຍເຄີຍ: ມືໃໝ່",
+  "achievementDescription_never_100": "ຄົ້ນພົບ 100 ບໍ່ເຄີຍມີຂ້ອຍເຄີຍກະຕຸ້ນເຕືອນ.",
+  "achievementTitle_never_300": "ຂ້ອຍບໍ່ເຄີຍມີ: ປົກກະຕິ",
+  "achievementDescription_never_300": "ຄົ້ນພົບ 300 ບໍ່ເຄີຍມີຂ້ອຍເຄີຍກະຕຸ້ນເຕືອນ.",
+  "achievementTitle_never_500": "ບໍ່ເຄີຍມີຂ້ອຍເຄີຍ: ຜູ້ຊ່ຽວຊານ",
+  "achievementDescription_never_500": "ຄົ້ນພົບ 500 ບໍ່ເຄີຍມີຂ້ອຍເຄີຍກະຕຸ້ນເຕືອນ.",
+  "achievementTitle_never_all": "ບໍ່ເຄີຍມີຂ້ອຍເຄີຍ: ຄວາມຫມາຍ",
+  "achievementDescription_never_all": "ຄົ້ນ​ພົບ​ທຸກ​ບໍ່​ເຄີຍ​ມີ​ຂ້າ​ພະ​ເຈົ້າ​ເຄີຍ​ການ​ກະ​ຕຸ້ນ​.",
+  "achievementTitle_horse_race_played": "ເຊື້ອຊາດມ້າ: ເສັ້ນເລີ່ມຕົ້ນ",
+  "achievementDescription_horse_race_played": "ເລີ່ມການແຂ່ງຂັນມ້າ.",
+  "achievementTitle_horse_race_four_suits": "ເຊື້ອຊາດມ້າ: ສີ່ຊຸດ",
+  "achievementDescription_horse_race_four_suits": "ຊະນະກັບແຕ່ລະສີ່ຊຸດ.",
+  "achievementTitle_generic_never_played": "ຂ້ອຍບໍ່ເຄີຍມີ: ຮອບທໍາອິດ",
+  "achievementDescription_generic_never_played": "ຫຼິ້ນບໍ່ເຄີຍມີຂ້ອຍເຄີຍ.",
+  "achievementTitle_generic_most_likely_played": "ສ່ວນຫຼາຍອາດຈະ: ເລືອກທໍາອິດ",
+  "achievementDescription_generic_most_likely_played": "ຫຼິ້ນໄດ້ຫຼາຍທີ່ສຸດ.",
+  "achievementTitle_generic_terrible_played": "ການຕັດສິນໃຈຂີ້ຮ້າຍ: ທາງເລືອກທີ່ຍາກ",
+  "achievementDescription_generic_terrible_played": "ຫຼິ້ນການຕັດສິນໃຈຂີ້ຮ້າຍ.",
+  "achievementTitle_generic_truth_dare_played": "ຄວາມ​ຈິງ​ຫຼື Dare​: ການ​ເຄື່ອນ​ໄຫວ​ຂອງ​ທ່ານ​",
+  "achievementDescription_generic_truth_dare_played": "ຫຼິ້ນຄວາມຈິງຫຼື Dare.",
+  "achievementTitle_generic_321_played": "3 2 1 ເຄື່ອງດື່ມ: ເລີ່ມນັບຖອຍຫຼັງ",
+  "achievementDescription_generic_321_played": "ຫຼິ້ນ 3 2 1.",
+  "achievementTitle_generic_teams_played": "ສິ່ງທ້າທາຍຂອງທີມ: ຜູ້ນທີມ",
+  "achievementDescription_generic_teams_played": "ຫຼິ້ນສິ່ງທ້າທາຍຂອງທີມ.",
+  "achievementTitle_generic_all_played": "ນັກສຳຫຼວດເກມປາຕີ້",
+  "achievementDescription_generic_all_played": "ລອງຫຼິ້ນເກມທຸກຮູບແບບ.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "ທຽບກັບ",
+  "versusTextStart": "ເລີ່ມ",
+  "versusTextBetPrompt": "ເຈົ້າຄິດວ່າໃຜຈະຊະນະ? ວາງເດີມພັນຂອງທ່ານ!",
+  "versusTextTicTacToeInfo": "ຫັນ. ເຮັດເສັ້ນຂອງສາມເພື່ອຊະນະ.",
+  "versusTextCell": "ຮຽບຮ້ອຍ",
+  "versusTextEmptyCell": "ຫວ່າງເປົ່າ",
+  "versusTextCard": "ບັດ",
+  "versusTextFaceDown": "ກົ້ມໜ້າລົງ",
+  "versusTextMatched": "ກົງກັນ",
+  "versusTextHeart": "ຫົວໃຈ",
+  "versusTextCoin": "ຫຼຽນ",
+  "versusTextDiamond": "ເພັດ",
+  "versusTextClover": "clover",
+  "versusTextCrown": "ມົງກຸດ",
+  "versusTextSpade": "ສະປາ",
+  "versusTextUp": "ຂຶ້ນ",
+  "versusTextDown": "ລົງ",
+  "versusTextPongField": "ຮູບພົງ. ເລື່ອນ paddle ເທິງຫຼືລຸ່ມຕາມລວງນອນ.",
+  "versusTextRockPaper": "ຫີນ, ເຈ້ຍ, ມີດຕັດ",
+  "versusTextOddsEvens": "ຄີກົ້ ຫຼື ຄູ່",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "ປອງ Retro",
+  "versusTextMemory": "ຄວາມຊົງຈໍາ",
+  "versusTextThumbWar": "ສົງຄາມໂປ້",
+  "versusTextStaring": "ການແຂ່ງຂັນ staring",
+  "versusTextHighFive": "ດວຍສະທ້ອນ",
+  "versusTextRockPaperInfo": "ໃນສາມ, ທັງສອງສະແດງໃຫ້ເຫັນຫີນ, ເຈ້ຍຫຼືມີດຕັດ. ດີທີ່ສຸດຂອງສາມຊະນະ.",
+  "versusTextOddsEvensInfo": "ເລືອກຄີກ ຫຼືຄູ່, ຈາກນັ້ນໃຫ້ແຕ່ລະນິ້ວສະແດງ 0 ຫາ 5 ນິ້ວໃນເວລາດຽວກັນ. ເພີ່ມພວກມັນເພື່ອຊອກຫາຜູ້ຊະນະ.",
+  "versusTextThumbWarInfo": "ລັອກມື ແລະພະຍາຍາມປັກນິ້ວໂປ້ມືຂອງຜູ້ນອື່ນເປັນເວລາສາມວິນາທີ.",
+  "versusTextStaringInfo": "ເບິ່ງກັນແລະກັນໃນສາຍຕາ. ຄົນທໍາອິດທີ່ກະພິບຕາ ຫຼືຫົວຫົວຈະສູນເສຍ.",
+  "versusTextHighFiveInfo": "ຖືມືຂອງເຈົ້າອອກ. ພະຍາຍາມແຕະມືຂອງຜູ້ນອື່ນກ່ອນທີ່ພວກເຂົາຈະດຶງມັນອອກໄປ. ປ່ຽນບົດບາດຫຼັງຈາກຄວາມພະຍາຍາມແຕ່ລະຄັ້ງ.",
+  "versusTextTurn": "ລ້ຽວ:",
+  "versusTextWins": "ຊະນະ!",
+  "versusTextDraw": "ແຕ້ມ!",
+  "versusTextMemoryInfo": "ຊອກຫາຄູ່ທີ່ກົງກັນ. ການແຂ່ງຂັນເຮັດໃຫ້ເຈົ້າຫັນອີກ.",
+  "versusTextPongInfo": "ຜູ້ນແຕ່ລະຄົນຄວບຄຸມ paddle ໃນຕອນທ້າຍຂອງໂທລະສັບຂອງເຂົາເຈົ້າ. ທໍາອິດຊະນະ 3 ຄະແນນ.",
+  "versusTextAgain": "ຫຼິ້ນອີກ",
+  "versusTextAtLeastTwo": "ເພີ່ມຜູ້ຫຼິ້ນຢ່າງໜ້ອຍສອງຄົນເພື່ອຫຼິ້ນ Versus.",
+  "versusTextClose": "ປິດ",
+  "versusTextLeft": "ຊ້າຍ",
+  "versusTextRight": "ສິດ",
+  "versusTextPoker": "5-ບັດແຕ້ມ Poker",
+  "versusTextPokerIntro": "ຜູ້ນແຕ່ລະຄົນໄດ້ຮັບຫ້າບັດແລະສາມາດທົດແທນໄດ້ເຖິງສາມ. ມືທີ່ດີທີ່ສຸດຊະນະ. ຜ່ານໂທລະສັບລະຫວ່າງລ້ຽວ.",
+  "versusTextPokerPass": "ຜ່ານໂທລະສັບໄປຫາຜູ້ນທີ່ມີຊື່. ພຽງແຕ່ພວກເຂົາຄວນຈະເປີດເຜີຍມືຂອງພວກເຂົາ.",
+  "versusTextPokerReveal": "ເປີດເຜີຍບັດຂອງຂ້ອຍ",
+  "versusTextPokerSelection": "ເລືອກໄດ້ສູງສຸດສາມບັດເພື່ອປ່ຽນແທນ, ຫຼືເກັບທັງຫ້າ.",
+  "versusTextPokerDraw": "ຢືນຢັນມື",
+  "versusTextCardRank": "ອັນດັບ",
+  "versusTextAssetError": "ບໍ່ສາມາດໂຫຼດຮູບບັດໄດ້.",
+  "versusTextWanted": "ຕ້ອງການ",
+  "versusTextWantedInfo": "ຊອກຫາ 3 ໄອຄອນທີ່ກົງກັນລະຫວ່າງ 35 ຮູບເຄື່ອນທີ່ໃນພາກສະຫນາມຂອງທ່ານເອງ. ທໍາອິດເພື່ອຊອກຫາທັງຫມົດ 3 ຊະນະ. ຫຼັງຈາກ 20 ວິນາທີ, ຄະແນນສູງກວ່າຊະນະ; ຄະແນນເທົ່າກັນແມ່ນການສະເໝີກັນ.",
+  "versusTextWantedFind": "ຊອກຫາ",
+  "versusTextWantedItem": "ຮູບພາບເຄື່ອນທີ່",
+  "versusTextArmWrestle": "wrestling ແຂນ",
+  "versusTextArmWrestleInfo": "ເອົາສອກຂອງທ່ານວາງໄວ້ເທິງໂຕະທີ່ໝັ້ນຄົງ, ຈັບມືກັນໄວ້ ແລະພະຍາຍາມຫຼຸດມືຂອງຜູ້ນອື່ນ. ຢຸດທັນທີຖ້າມັນເຈັບປວດ.",
+  "versusTextTapRace": "ແຕະ sprint",
+  "versusTextTapRaceInfo": "ຜູ້ນທັງສອງແຕະປຸ່ມຂອງຕົນເອງໄວເທົ່າທີ່ເປັນໄປໄດ້ສໍາລັບ 10 ວິນາທີ. ຄະແນນສູງສຸດຊະນະ.",
+  "versusTextTap": "ແຕະ!",
+  "versusTextTrafficLight": "ໄຟຈະລາຈອນ",
+  "versusTextTrafficLightInfo": "ລໍຖ້າສີຂຽວ, ຈາກນັ້ນແຕະປຸ່ມຂອງທ່ານເອງ. ການແຕະໃນຂະນະທີ່ສີແດງແມ່ນການເລີ່ມຕົ້ນທີ່ບໍ່ຖືກຕ້ອງແລະສູນເສຍ. ປະຕິກິລິຍາໄວທີ່ສຸດຊະນະ.",
+  "versusTextLightWait": "ລໍຖ້າ",
+  "versusTextLightNow": "ໄປ!",
+  "versusTextLightPress": "ແຕະ!",
+  "versusTextLightFalseStart": "ການເລີ່ມຕົ້ນທີ່ບໍ່ຖືກຕ້ອງ",
+  "versusTextLightNoReaction": "ບໍ່ມີປະຕິກິລິຍາ",
+  "versusTextLightFinished": "ສຳເລັດແລ້ວ",
+  "versusTextPerfectTimer": "ໂມງຈັບເວລາທີ່ສົມບູນແບບ",
+  "versusTextPerfectTimerInfo": "ຜູ້ຫຼິ້ນແຕ່ລະຄົນພະຍາຍາມຢຸດເຄື່ອງຈັບເວລາຢ່າງລັບໆຢູ່ທີ່ 5,000 ວິນາທີ. ຜ່ານໂທລະສັບລະຫວ່າງລ້ຽວ. ຊະນະທີ່ໃກ້ທີ່ສຸດ.",
+  "versusTextClockPass": "ຜ່ານໂທລະສັບໄປຫາ",
+  "versusTextClockStart": "ເລີ່ມໂມງຈັບເວລາ",
+  "versusTextClockStop": "ຢຸດ!",
+  "versusTextClockTarget": "ເປົ້າໝາຍ: 5.000 ວິນາທີ",
+  "versusTextClockRunning": "ເວລາຖືກເຊື່ອງໄວ້. ຢຸດໃຫ້ໃກ້ຊິດເທົ່າທີ່ເປັນໄປໄດ້ຫ້າວິນາທີ.",
+  "versusTextDanceDuel": "ເຕັ້ນຮົບ",
+  "versusTextDanceDuelInfo": "ທັງສອງເຕັ້ນເປັນເວລາ 20 ວິນາທີເພື່ອເພງ ຫຼືຈັງຫວະທີ່ເລືອກໂດຍກຸ່ມ. ບຸກຄົນອື່ນເລືອກເອົາຜູ້ຊະນະ.",
+  "versusTextHigherLower": "ສູງຫຼືຕ່ໍາ",
+  "versusTextHigherLowerInfo": "ຫັນກັບໂທລະສັບ. ຜູ້ນແຕ່ລະຄົນຄາດຄະເນວ່າບັດຕໍ່ໄປຈະສູງຫຼືຕ່ໍາ, ຫ້າເທື່ອ. Ace ແມ່ນສູງທີ່ສຸດ; ການຄາດຄະເນທີ່ຖືກຕ້ອງທີ່ສຸດຊະນະ.",
+  "versusTextHigher": "ສູງກວ່າ",
+  "versusTextLower": "ຕ່ໍາກວ່າ",
+  "versusTextHigherPass": "ຜ່ານໂທລະສັບໄປຫາ",
+  "versusTextHigherReady": "ສະແດງບັດຂອງຂ້ອຍ",
+  "versusTextHigherProgress": "ການຄາດເດົາ",
+  "versusTextHigherCorrect": "ຖືກຕ້ອງ!",
+  "versusTextHigherWrong": "ບໍ່ຂ້ອນຂ້າງ!",
+  "versusTextHigherContinue": "ບັດຕໍ່ໄປ",
+  "versusTextCardMatch": "ບັດທີ່ກົງກັນ",
+  "versusTextCardMatchInfo": "ເບິ່ງສອງບັດເປັນເວລາ 20 ວິນາທີ. ເມື່ອທັງສອງສະແດງຄ່າດຽວກັນ, ແຕະປຸ່ມຂອງເຈົ້າກ່ອນເຄື່ອງຫຼິ້ນອື່ນ. ແຕະທຳອິດທີ່ຖືກຕ້ອງຈະໄດ້ຮັບ 1 ຄະແນນ; ແຕະເມື່ອຄ່າແຕກຕ່າງກັນຄ່າໃຊ້ຈ່າຍ 1 ຈຸດ. ຄະແນນສູງສຸດຊະນະ.",
+  "versusTextCardMatchTap": "ແຂ່ງຂັນ!",
+  "versusTextCardMatchRound": "ຄູ່",
+  "versusTextCardMatchCorrect": "ຖືກຕ້ອງ! +1",
+  "versusTextCardMatchFalse": "ຜິດ! -1",
+  "versusTextPrecision": "ຄວາມຊັດເຈນ",
+  "versusTextPrecisionInfo": "ຜູ້ນທັງສອງຢຸດເຄື່ອງຫມາຍການເຄື່ອນຍ້າຍຂອງຕົນເອງຢູ່ໃກ້ກັບສູນກາງທີ່ເປັນໄປໄດ້. ທ່ານມີຄວາມພະຍາຍາມ 3 ຄັ້ງໃນແຕ່ລະຄັ້ງ ແລະທັງໝົດ 15 ວິນາທີ. ຄວາມພະຍາຍາມແຕ່ລະຄົນໄດ້ຮັບສູງເຖິງ 100 ຄະແນນ; ຊະນະທັງໝົດສູງສຸດ.",
+  "versusTextPrecisionPoints": "ຈຸດ",
+  "versusTextPrecisionTarget": "ຢຸດເຄື່ອງໝາຍເຄື່ອນທີ່ຢູ່ໃຈກາງ",
+  "versusTextPrecisionStop": "ຢຸດ!",
+  "versusTextPrecisionLast": "ຄວາມພະຍາຍາມຄັ້ງສຸດທ້າຍ",
+  "versusTextPrecisionAttempt": "ຄວາມພະຍາຍາມ",
+  "versusTextFashionShow": "ການແຂ່ງຂັນ Catwalk",
+  "versusTextFashionShowInfo": "ສະຫຼັບກັນຍ່າງທາງແລ່ນເດີມທີ່ສຸດຂອງເຈົ້າ. ທ່ານແຕ່ລະຄົນມີເວລາເຖິງ 20 ວິນາທີ. ກຸ່ມລົງຄະແນນສຽງສໍາລັບ catwalk ທີ່ດີທີ່ສຸດ.",
+  "versusTextSquatDuel": "Squat duel",
+  "versusTextSquatDuelInfo": "ທັງສອງເຮັດ squats ຄວບຄຸມຫຼາຍເທົ່າທີ່ເປັນໄປໄດ້ໃນ 20 ວິນາທີ. ນັບພຽງແຕ່ squats ສໍາເລັດຢ່າງຖືກຕ້ອງ; ຈໍານວນທີ່ສູງກວ່າຊະນະ. ຢຸດຖ້າທ່ານຮູ້ສຶກເຈັບປວດ.",
+  "versusTextPushUpDuel": "Duel ຍູ້",
+  "versusTextPushUpDuelInfo": "ທັງສອງເຮັດ push-ups ຄວບຄຸມຫຼາຍເທົ່າທີ່ເປັນໄປໄດ້ໃນ 20 ວິນາທີ. ນັບພຽງແຕ່ການຄ້າງຫ້ອງທີ່ສໍາເລັດຢ່າງຖືກຕ້ອງ; ຈໍານວນທີ່ສູງກວ່າຊະນະ. ຢຸດຖ້າທ່ານຮູ້ສຶກເຈັບປວດ.",
+  "versusTextJokeDuel": "duel ຕະຫລົກບໍ່ດີ",
+  "versusTextJokeDuelInfo": "ຫັນປ່ຽນເລື່ອງຕະຫລົກໂງ່ໆໂດຍບໍ່ຕ້ອງຫົວ. ຜູ້ນທໍາອິດທີ່ຫົວເລາະສູນເສຍ. ຖ້າບໍ່ຫົວເລາະ, ກຸ່ມເລືອກທີ່ມ່ວນທີ່ສຸດ.",
+  "versusTextFlexibilityDuel": "Duel ຄວາມຍືດຫຍຸ່ນ",
+  "versusTextFlexibilityDuelInfo": "ຢືນດ້ວຍຫົວເຂົ່າຊື່ແລະພະຍາຍາມແຕະຕີນຂອງທ່ານ. ຜູ້ນ​ທີ່​ໄປ​ເຖິງ​ໄກ​ໂດຍ​ບໍ່​ມີ​ການ​ງໍ​ຫົວ​ເຂົ່າ​ຊະ​ນະ​. ບໍ່ບັງຄັບ stretch ໄດ້.",
+  "versusTextParanormalStoryDuel": "ເລື່ອງ Paranormal",
+  "versusTextParanormalStoryDuelInfo": "ຜູ້ນແຕ່ລະຄົນແບ່ງປັນເລື່ອງແປກປະຫລາດຫຼືຄວາມລຶກລັບຂອງເຂົາເຈົ້າ. ກຸ່ມລົງຄະແນນສຽງສໍາລັບເລື່ອງທີ່ຫນ້າປະທັບໃຈທີ່ສຸດ.",
+  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuelInfo": "ຜູ້ນທັງສອງປະຕິບັດການເຕັ້ນ twerk ສັ້ນ. ກຸ່ມລົງຄະແນນສຽງສໍາລັບການປະຕິບັດຕົ້ນສະບັບຫຼາຍທີ່ສຸດ; ການເຂົ້າຮ່ວມເປັນທາງເລືອກ.",
+  "versusTextObjectFlirtDuel": "Duel ວັດຖຸປະສົງ",
+  "versusTextObjectFlirtDuelInfo": "ຜູ້ຫຼິ້ນແຕ່ລະຄົນເຮັດການຍ້ອງຍໍທີ່ສ້າງສັນ ແລະມ່ວນຊື່ນກັບວັດຖຸທີ່ບໍ່ມີຊີວິດ, ເຊັ່ນ: ໂຄມໄຟ ຫຼືເບາະ. ກຸ່ມລົງຄະແນນສຽງສໍາລັບການປະຕິບັດທີ່ມ່ວນທີ່ສຸດ.",
+  "versusTextFloorRaceDuel": "ເຊື້ອຊາດຊັ້ນ",
+  "versusTextFloorRaceDuelInfo": "ຢູ່ເທິງພື້ນທີ່ຊັດເຈນ, ປອດໄພ, ທັງສອງນອນລົງດ້ວຍຂາຮ່ວມກັນ ແລະ ກົ້ມແຂນຄຽງຂ້າງຮ່າງກາຍ. ແຂ່ງກັບເສັ້ນສໍາເລັດຮູບທີ່ຕົກລົງກັນຢູ່ໃກ້ໆໂດຍບໍ່ມີການຢືນ. ຢຸດຖ້າບໍ່ສະບາຍ.",
+  "versusTextTeamsRepresentative": "ແຕ່ລະທີມເລືອກຕົວແທນເຂົ້າແຂ່ງຂັນ ****",
+  "versusTextTeamsSelectRepresentative": "ເລືອກຕົວແທນຈາກແຕ່ລະທີມ",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "ປົກກະຕິ",
+  "impostorTextUndercover": "ຜູ້ແຝງຕົວ",
+  "impostorTextImpostor": "ຜູ້ປອມຕົວ",
+  "impostorTextSetUpGame": "ຕັ້ງເກມ",
+  "impostorTextPlayerCount": "{count} ຜູ້ນ",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "ຜູ້ປອມຕົວ: ຕ້ອງມີໜ້ອຍກວ່າເຄິ່ງໜຶ່ງຂອງຜູ້ຫຼິ້ນ. ຜູ້ປອມຕົວ ແລະ ຜູ້ແຝງຕົວລວມກັນ: ບໍ່ເກີນເຄິ່ງໜຶ່ງຂອງຜູ້ຫຼິ້ນ.",
+  "impostorTextAtLeastThree": "ຕ້ອງມີຜູ້ຫຼິ້ນຢ່າງໜ້ອຍ 3 ຄົນ.",
+  "impostorTextImpostorCounter": "ຄົນຂີ້ຕົວະ (ບໍ່ມີຄຳເວົ້າ)",
+  "impostorTextUndercoverCounter": "ຜູ້ແຝງຕົວ (ຄຳທີ່ຄ້າຍຄືກັນ)",
+  "impostorTextUndercoverInfo": "ຜູ້ຫຼິ້ນທີ່ແຝງຕົວເຫັນຄຳທີ່ແຕກຕ່າງ ແລະ ບໍ່ຮູ້ບົດບາດຂອງຕົນ.",
+  "impostorTextKeyWords": "ຄໍາສໍາຄັນ",
+  "impostorTextKeyWordsInfo": "ສູງສຸດຫນຶ່ງຄໍາສໍາຄັນສໍາລັບທຸກໆສອງພົນລະເຮືອນປົກກະຕິ (ເຖິງສາມ). ຄໍາສັບຕ່າງໆໄດ້ຖືກແຈກຢາຍ: ຜູ້ນແຕ່ລະຄົນໄດ້ຮັບພຽງແຕ່ຫນຶ່ງບັດ.",
+  "impostorTextSecretVoting": "ການລົງຄະແນນສຽງລັບ",
+  "impostorTextSecretVotingInfo": "ຜູ້ນແຕ່ລະຄົນລົງຄະແນນສຽງສ່ວນຕົວ.",
+  "impostorTextMultipleRounds": "ການລົງຄະແນນສຽງຫຼາຍຮອບ",
+  "impostorTextMultipleRoundsInfo": "ຫຼິ້ນຕໍ່ຈົນກວ່າຈະພົບຜູ້ປອມຕົວທັງໝົດ ຫຼື ຈຳນວນຜູ້ປອມຕົວເທົ່າກັບຜູ້ຫຼິ້ນຄົນອື່ນທີ່ເຫຼືອ.",
+  "impostorTextStartGame": "ເລີ່ມເກມ",
+  "impostorTextBeginDiscussion": "ເລີ່ມຕົ້ນການສົນທະນາ",
+  "impostorTextNextPlayer": "ຜູ້ນຕໍ່ໄປ",
+  "impostorTextPassTo": "ຜ່ານໄປ",
+  "impostorTextSecretCard": "ບັດ​ລັບ​ຂອງ​ທ່ານ​",
+  "impostorTextHideCard": "ເຊື່ອງບັດ",
+  "impostorTextRevealCard": "ເປີດເຜີຍບັດ",
+  "impostorTextImpostorCard": "ເຈົ້າຄືຜູ້ປອມຕົວ. ຢ່າໃຫ້ໃຜຈັບໄດ້!",
+  "impostorTextRoundNumber": "ຮອບ{round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "ເວລາທີ່ຈະໃຫ້ຂໍ້ຄຶດ!",
+  "impostorTextFirstToSpeak": "ທໍາອິດທີ່ຈະເວົ້າ",
+  "impostorTextDescribeWords": "ອະທິບາຍຄໍາສັບຕ່າງໆໂດຍບໍ່ມີການເວົ້າໂດຍກົງ. ຊອກຫາຜູ້ທີ່ກໍາລັງທໍາທ່າ.",
+  "impostorTextStartSecretVoting": "ເລີ່ມການລົງຄະແນນສຽງລັບ",
+  "impostorTextManualVotingInfo": "ຕັດ​ສິນ​ໃຈ​ວິ​ທີ​ການ​ລົງ​ຄະ​ແນນ​ສຽງ​ຕົວ​ທ່ານ​ເອງ​. ແອັບຈະບໍ່ເກັບຄະແນນສຽງເຫຼົ່ານັ້ນ.",
+  "impostorTextFinishRevealRoles": "ສໍາເລັດແລະເປີດເຜີຍພາລະບົດບາດ",
+  "impostorTextPassVoter": "ສົ່ງອຸປະກອນໃຫ້ຜູ້ລົງຄະແນນສຽງ. ບໍ່ມີໃຜຄວນເຫັນທາງເລືອກ.",
+  "impostorTextShowCandidates": "ສະແດງຜູ້ສະໝັກ",
+  "impostorTextChooseElimination": "ເລືອກໃຜທີ່ຈະກໍາຈັດ. ທ່ານບໍ່ສາມາດລົງຄະແນນສຽງສໍາລັບຕົວທ່ານເອງ.",
+  "impostorTextConfirmVote": "ຢືນຢັນການລົງຄະແນນສຽງ",
+  "impostorTextVotingResults": "ຜົນການລົງຄະແນນສຽງ",
+  "impostorTextVotesCount": "{count} ຄະແນນສຽງ",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "ຄະແນນສະເໝີ: ບໍ່ມີໃຜຖືກຄັດອອກ.",
+  "impostorTextEliminatedPlayer": "ຜູ້ນ​ຖືກ​ຄັດ​ເລືອກ​",
+  "impostorTextRoleValue": "ຕໍາແໜ່ງ: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "ລົງຄະແນນສຽງອີກຄັ້ງ",
+  "impostorTextNextRound": "ຮອບຕໍ່ໄປ",
+  "impostorTextSeeFinalResult": "ເບິ່ງຜົນສຸດທ້າຍ",
+  "impostorTextAllImpostorsFound": "ພົບເຫັນຜູ້ປອມຕົວທັງໝົດ!",
+  "impostorTextImpostorsWin": "ຈຳນວນຜູ້ປອມຕົວເທົ່າກັບ ຫຼື ຫຼາຍກວ່າຜູ້ຫຼິ້ນຄົນອື່ນທີ່ເຫຼືອ.",
+  "impostorTextVotingComplete": "ການລົງຄະແນນສຽງສຳເລັດແລ້ວ.",
+  "impostorTextGameOver": "ເກມຈົບແລ້ວ",
+  "impostorTextEveryonesRoles": "ບົດບາດຂອງແຕ່ລະຄົນ",
+  "impostorTextNewGame": "ເກມໃໝ່",
+  "impostorTextStartError": "ບໍ່ສາມາດເລີ່ມເກມໄດ້. ກວດເບິ່ງການຕັ້ງຄ່າ.",
+  "gameImpostor": "impostor",
+  "versusTextBlackjack": "ແບລັກແຈັກ",
+  "versusTextBlackjackInfo": "ຜູ້ຫຼິ້ນແຕ່ລະຄົນໄດ້ຮັບໄພ່ສອງໃບ. ສາມາດຈົກໄພ່ເພີ່ມ ຫຼື ຢຸດ. ຄະແນນສູງສຸດທີ່ບໍ່ເກີນ 21 ຊະນະ.",
+  "versusTextBlackjackHit": "ຈົກໄພ່",
+  "versusTextBlackjackStand": "ຢຸດ",
+  "versusTextDiceDuel": "ດວນໝາກເຕົ໋າ",
+  "versusTextDiceDuelInfo": "ຜູ້ຫຼິ້ນແຕ່ລະຄົນຖິ້ມໝາກເຕົ໋າໜຶ່ງຄັ້ງ. ເລກທີ່ສູງກວ່າຊະນະ; ຖ້າເທົ່າກັນແມ່ນສະເໝີ.",
+  "versusTextDiceRoll": "ຖິ້ມໝາກເຕົ໋າ",
+  "equiposMode": "ທີມ",
+  "impostorTextHideBeforePass": "ເຊື່ອງບັດກ່ອນທີ່ຈະຜ່ານອຸປະກອນ.",
+  "impostorTextTapCardPrivately": "ແຕະໃສ່ບັດເພື່ອເປີດເຜີຍເປັນສ່ວນຕົວ.",
+  "impostorTextTapToReveal": "ແຕະເພື່ອເປີດເຜີຍ",
+  "achievementTitle_generic_impostor_played": "ຜູ້ປອມຕົວ: ຕົກເປັນຜູ້ຕ້ອງສົງໄສ",
+  "achievementDescription_generic_impostor_played": "ຫຼິ້ນຜູ້ປອມຕົວໜຶ່ງຄັ້ງ.",
+  "achievementTitle_generic_versus_played": "ປະລອງ: ການປະລອງຄັ້ງທຳອິດ",
+  "achievementDescription_generic_versus_played": "ຫຼິ້ນປະລອງໜຶ່ງຄັ້ງ.",
+  "achievementTitle_impostor_100": "ຜູ້ປອມຕົວ: ຍອດນັກຫຼອກລວງ",
+  "achievementDescription_impostor_100": "ຄົ້ນພົບຄຳສັບຂອງຜູ້ຫຼິ້ນທຳມະດາ 100 ຄຳທີ່ແຕກຕ່າງກັນ.",
+  "achievementTitle_impostor_all": "ຜູ້ປອມຕົວ: ຕຳນານ",
+  "achievementDescription_impostor_all": "ຄົ້ນພົບຄຳສັບທັງໝົດຂອງຜູ້ຫຼິ້ນທຳມະດາ.",
+  "achievementTitle_halloween_jokers": "ໂຈກເກີທັງສີ່ແຫ່ງວັນສິ້ນໂລກ",
+  "achievementDescription_halloween_jokers": "ຄົ້ນພົບໄພ້ໂຈກເກີຮາໂລວີນທັງສີ່ໃບຈາກໄພ້ສອງສຳຮັບ.",
+  "achievementTitle_christmas_list_switch": "ຄຣິສມາສ: ຈາກບັນຊີໜຶ່ງໄປອີກບັນຊີ",
+  "achievementDescription_christmas_list_switch": "ປ່ຽນຜູ້ຫຼິ້ນລະຫວ່າງບັນຊີເດັກດີແລະເດັກດື້ຂອງຊານຕາໃນຊ່ວງຄຣິສມາສ.",
+  "achievementTitle_easter_eggs": "ອີສເຕີ: ນັກລ່າໄຂ່",
+  "achievementDescription_easter_eggs": "ຊອກຫາໄຂ່ອີສເຕີທີ່ເຊື່ອງໄວ້ທັງເຈັດໜ່ວຍ.",
+  "achievementEasterEgg": "ໄຂ່ອີສເຕີທີ່ເຊື່ອງໄວ້",
+  "supportLicenses": "ເບິ່ງໃບອະນຸຍາດ"
+}

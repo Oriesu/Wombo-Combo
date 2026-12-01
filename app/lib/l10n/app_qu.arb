@@ -1,0 +1,548 @@
+{
+  "@@locale": "qu",
+  "enterName": "Ama hina kaspa huk sutita qillqay",
+  "duplicateName": "Kay sutiqa ñam kachkanña",
+  "nameTooLong": "Sutiqa 15 sanampamanta aswan hatun kayta mana atinchu",
+  "gameYoNunca": "Manam hayk’aqpas... rurarqanichu",
+  "gameMostLikely": "Pita aswan atinman...?",
+  "gameTerribleDecisions": "Millay akllaykuna",
+  "gameHorseRace": "Kawallu kallpay",
+  "gameTruthDare": "Chiqap utaq sasachakuy",
+  "game321Drink": "3, 2, 1... Ukyay!",
+  "gameDrinkRoulette": "Ukyana ruleta",
+  "adultWarning": "Kay appqa kuraq runakunapaq temakunata, alcoholmanta rimaykunatapas hap’in. Kuraq runakunapaqllam",
+  "addNamesHint": "Sutikunata yapay",
+  "add": "Yapay",
+  "addNamesUnlockModes": "Aswan pukllaykunata, sasachakuykunata, tapuykunata kicharinapaq pukllaqkunata yapay",
+  "discards": "Wischusqa kartakuna",
+  "empty": "Ch’usaq",
+  "placeYourBets": "Apuestaykichikta churaychik!",
+  "deck": "Kartakuna",
+  "deckCards": "{count, plural, =0{0 karta} =1{1 karta} other{{count} karta}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Wakmanta pukllay",
+  "drawCard": "Kartata hurquy",
+  "raceAboutToStart": "Kallpayqa qallariytañam munan!",
+  "betOnWinningHorse": "Atipanqa nispa yuyasqayki kawalluman apuesta churay",
+  "startRace": "Kallpayta qallariy",
+  "back": "Kutiy",
+  "suitOros": "Qullqikuna",
+  "suitCopas": "Qirukuna",
+  "suitEspadas": "Espadakuna",
+  "suitBastos": "K’aspi",
+  "turnOf": "Mit’a:",
+  "drinkForEachMissing": "Mana nisqayki sapa hukrayku ukyay",
+  "nextPlayer": "Qatiq pukllaq",
+  "thoseWhoDidDrink": "Chayta RURASQAKUNA ukyachunku! 🍻",
+  "yoNuncaUpper": "MANAM HAYK’AQPAS... RURARQANICHU",
+  "mostLikelyUpper": "PITA ASWAN ATINMAN...?",
+  "whatDoYouPreferUpper": "MAYQINTA AKLLANKI?",
+  "choose": "Akllay:",
+  "truthUpper": "CHIQAP",
+  "dareUpper": "SASACHAKUY",
+  "playersLabel": "Pukllaqkuna:",
+  "nextChallenge": "Qatiq sasachakuy",
+  "viewTeams": "Equipokunata qhaway",
+  "teams": "Equipokuna",
+  "blueTeam": "Anqas equipo",
+  "redTeam": "Puka equipo",
+  "managePlayers": "Pukllaqkunata kamachiy",
+  "managePlayersButton": "Pukllaqkunata kamachiy",
+  "playerNameHint": "Pukllaqpa sutin",
+  "currentPlayers": "Kunan pukllaqkuna ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Tikraykuna kikillanmanta waqaychakun",
+  "playersReady": "{count, plural, =1{1 pukllaq listo} other{{count} pukllaqkuna listo}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Kamachiy",
+  "cellChallengeTitle": "Sasachakuy",
+  "cellGeekQuestionTitle": "Geek tapuy",
+  "everyoneAnswers": "Llapan kutichin",
+  "selectedPlayerDrinks": "Akllasqa pukllaq ukyan",
+  "truthTitle": "Chiqap",
+  "everyoneFinishesDrink": "Llapan ukyayninta tukuchin!",
+  "drinkTitle": "Ukyay!",
+  "cheers": "Kawsaypaq 🍻",
+  "drinkActionTitle": "Tukuyta ukyay!",
+  "preferenceTitle": "Mayqinta akllanki?",
+  "preferenceExplanation": "Llapan kutichin; aslla kaqkuna ukyan",
+  "communistRoundContent": "KOMUNISTA MUYUY ☭: huk pukllaq ukyanan kaptinqa, llapan ukyan",
+  "communistRoundTitle": "KOMUNISTA MUYUY!",
+  "everyoneDrinks": "Llapan ukyachunku!",
+  "cellLabel": "Tawa:",
+  "wait": "Suyay...",
+  "tapDiceToRoll": "Dadota ñit’iy\nwisqanapaq",
+  "tapAnywhereToContinue": "Qatinapaq maypipas ñit’iy",
+  "cellNumber": "Tawa {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Timer-ta qallariy",
+  "secondsRemaining": "segundo puchun",
+  "skipTimer": "Timer-ta pasay",
+  "timeUp": "Pacha tukukun!",
+  "continueButton": "Qatiy",
+  "congratulations": "Kusikuy!",
+  "playerWon": "{player} pukllayta atiparqan",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Combo pukllasqaykichikmanta sulpayki!",
+  "noBetsYet": "Manaraq apuestakuna kanchu",
+  "myBets": "Apuestaykuna:",
+  "rouletteRed": "Puka",
+  "rouletteBlack": "Yana",
+  "rouletteGreen": "Q’umir",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Par",
+  "rouletteOdd": "Impar",
+  "rouletteFirstDozen": "1 kaq chunka iskay",
+  "rouletteSecondDozen": "2 kaq chunka iskay",
+  "rouletteThirdDozen": "3 kaq chunka iskay",
+  "rouletteColumnOne": "Saywa 1",
+  "rouletteColumnTwo": "Saywa 2",
+  "rouletteColumnThree": "Saywa 3",
+  "roulettePayoutTwoToOne": "2 a 1",
+  "rouletteRedUpper": "PUKA",
+  "rouletteBlackUpper": "YANA",
+  "rouletteEvenUpper": "PAR",
+  "rouletteOddUpper": "IMPAR",
+  "sipCount": "{count, plural, =1{1 upyaycha} other{{count} upyaycha}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 qiru} other{{count} qiru}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{RAQINAPAQ 1 UPYAYCHATA ATIPAY} other{RAQINAPAQ {count} UPYAYCHATA ATIPAY}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 UPYAYCHATA UKYAY} other{{count} UPYAYCHATA UKYAY}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{RAQINAPAQ 1 QIRUTA ATIPAY} other{RAQINAPAQ {count} QIRUTA ATIPAY}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{1 QIRUTA UKYAY} other{{count} QIRUTA UKYAY}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "MANA TIKRAYCHU",
+  "betCount": "{count, plural, =1{1 apuesta} other{{count} apuesta}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Ñawpaq pukllaq",
+  "previous": "Ñawpaq",
+  "lastPlayer": "Qhipa pukllaq",
+  "next": "Qatiq",
+  "spinRoulette": "Ruletata muyuchiy",
+  "rouletteResult": "Ruletapa lluqsinan",
+  "rouletteColorResult": "Llimp’i: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Pasaypaq ñit’iy",
+  "homeWidgetFirstLaunch": "Widgetta llamk’achinapaq app-ta huk kuti kichariy",
+  "enableDarkMode": "Yana rikch'ayta qallarichiy",
+  "disableDarkMode": "Yana rikch'ayta wañuchiy",
+  "achievementsTitle": "Aypaykuna",
+  "achievementsRefreshProgress": "Ñawpaqman puriyta musuqyachiy",
+  "achievementsLoadError": "Mana ñawpaqman puriyta cargayta atirqanchu.",
+  "achievementsCount": "{completed} de {total} mana wichqasqa",
+  "achievementsUnlocked": "Mana wichqasqa",
+  "achievementsLocked": "Wichqasqa",
+  "achievementsPlayUnavailable": "Google Play Games mana kanchu. Kaypim qawawaq imapas ruwasqaykikunata.",
+  "supportOpenLinkFailed": "Mana t'inkita kichayta atirqanchu.",
+  "supportProjectTooltip": "Proyectota yanapay",
+  "privacyOptionsTooltip": "Sapanchasqa kananpaq akllanakuna",
+  "volumeTooltip": "Volumen",
+  "gameBoardNotConfigured": "Pantasqa: Tablero mana ruwasqachu",
+  "webLoadGamesFailed": "Pukllaykunata mana kargayta atirqanchu. T’inkisqaykita qhaway.",
+  "appStartupFailed": "Mana qallariyta atirqanchu Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Kamachiy qillqa",
+  "achievementDescription_wombo_combo_rulebook": "Sapa kamachikuykunata tariy.",
+  "achievementTitle_team_challenge_champion": "Equipo Desafío Campeón",
+  "achievementDescription_team_challenge_champion": "Sapa equipo sasachakuymanta tariy.",
+  "achievementTitle_terrible_decisions_expert": "Manchay Decisiones Yachaysapa",
+  "achievementDescription_terrible_decisions_expert": "Sapa manchay tanteayta tariy.",
+  "achievementTitle_truth_seeker": "Chiqap utaq Atrevimiento: Chiqap maskaq",
+  "achievementDescription_truth_seeker": "Tukuy cheqaq kaqta tariy.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek nisqa",
+  "achievementDescription_wombo_combo_geek": "Sapa geek tapukuyta tariy.",
+  "achievementTitle_most_likely_legend": "Aswan Yaqa Leyenda",
+  "achievementDescription_most_likely_legend": "Sapa Pita aswan atinman...? nisqa tapukuyta tariy.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Uramanta Wichayman",
+  "achievementDescription_wombo_combo_bottoms_up": "Sapa upyanapaq tapukuyta tariy.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Kampeon",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo pukllayta tukuchiy.",
+  "achievementTitle_roulette_place_your_bets": "Ruleta: Apuestaykikunata churay",
+  "achievementDescription_roulette_place_your_bets": "Huk kuti ruleta pukllay.",
+  "achievementTitle_roulette_master_of_gambling": "Ruleta: Apuestas nisqapi yachachiq",
+  "achievementDescription_roulette_master_of_gambling": "Cero nisqapi ruleta apuestata ganay.",
+  "achievementTitle_daredevil_100": "Chiqap utaq Atrevimiento: Mana manchakuq",
+  "achievementDescription_daredevil_100": "Descubre 100 atrevidos.",
+  "achievementTitle_daredevil_all": "Chiqap icha Atrevimiento: Mana manchakuq II",
+  "achievementDescription_daredevil_all": "Descubrir sapa atrevimiento.",
+  "achievementTitle_countdown_100": "3 2 1 Upyana: Musuq pukllaq",
+  "achievementDescription_countdown_100": "100 yupay kutichiykunata tariy.",
+  "achievementTitle_countdown_300": "3 2 1 Upyana: Yachaysapa",
+  "achievementDescription_countdown_300": "300 yupay kutichiykunata tariy.",
+  "achievementTitle_countdown_all": "3 2 1 Upyana: Leyenda",
+  "achievementDescription_countdown_all": "Sapa yupay kutichiy tapukuyta tariy.",
+  "achievementTitle_never_100": "Mana hayk'aqpas hayk'aqpas: Musuq pukllaq",
+  "achievementDescription_never_100": "Descubre 100 Mana hayk'aqpas hayk'aqpas tapuykunata.",
+  "achievementTitle_never_300": "Mana hayk'aqpas hayk'aqpas: Regular",
+  "achievementDescription_never_300": "Descubre 300 Mana hayk'aqpas hayk'aqpas tapuykunata.",
+  "achievementTitle_never_500": "Mana hayk'aqpas hayk'aqpas: Yachaysapa",
+  "achievementDescription_never_500": "Descubre 500 Mana hayk'aqpas hayk'aqpas tapuykunata.",
+  "achievementTitle_never_all": "Mana hayk'aqpas hayk'aqpas: Leyenda",
+  "achievementDescription_never_all": "Descubre sapa Mana hayk'aqpas hayk'aqpas tapuyta.",
+  "achievementTitle_horse_race_played": "Kawallu Karrera: Qallariy Chiru",
+  "achievementDescription_horse_race_played": "Caballo carrerata qallariy.",
+  "achievementTitle_horse_race_four_suits": "Kawallu atipanakuy: Tawa Traje",
+  "achievementDescription_horse_race_four_suits": "Tawa trajekunamanta sapakamawan atipay.",
+  "achievementTitle_generic_never_played": "Mana hayk'aqpas hayk'aqpas: Ñawpaq kaq Ronda",
+  "achievementDescription_generic_never_played": "Pukllay Mana hayk'aqpas hayk'aqpas.",
+  "achievementTitle_generic_most_likely_played": "Aswan Yaqa: Ñawpaq Akllay",
+  "achievementDescription_generic_most_likely_played": "Pukllay Aswanta.",
+  "achievementTitle_generic_terrible_played": "Manchay Decisiones: Sinchi Akllay",
+  "achievementDescription_generic_terrible_played": "Manchakuypaq Decisiones nisqapi pukllay.",
+  "achievementTitle_generic_truth_dare_played": "Chiqap otaq Atrevimiento: Kuyusqayki",
+  "achievementDescription_generic_truth_dare_played": "Pukllay Chiqap utaq Atrevimiento.",
+  "achievementTitle_generic_321_played": "3 2 1 Upyay: Yupay kutichiy qallarisqa",
+  "achievementDescription_generic_321_played": "Pukllay 3 2 1.",
+  "achievementTitle_generic_teams_played": "Equipopi sasachakuykuna: Equipopi pukllaq",
+  "achievementDescription_generic_teams_played": "Pukllay Equipo Desafíos.",
+  "achievementTitle_generic_all_played": "Modo Fiesta nisqamanta maskaq",
+  "achievementDescription_generic_all_played": "Lliw pukllay modokunata malliy.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "bugReportTitle": "Huk pantasqamanta willay",
+  "bugReportTypeLabel": "Pantasqa laya",
+  "bugReportCategoryTranslation": "Traducción",
+  "bugReportCategoryFunctionality": "Funcionalidad nisqa",
+  "bugReportCategoryOther": "Huk",
+  "bugReportAdditionalInfoLabel": "Yapamanta willakuy",
+  "bugReportAdditionalInfoHint": "¿Imataq pasarqa? ¿Ima pasananta suyarqanki?",
+  "bugReportDiagnosticsNote": "Kunan pantallamanta técnico datokuna kikillanmanta churasqa. Pukllaqkunapa sutinqa manam churasqachu.",
+  "bugReportSend": "Willakuyta apachiy",
+  "bugReportSending": "Kachaspa...",
+  "bugReportSent": "Willakuy allinta apachisqa",
+  "bugReportSendFailedCopied": "Mana apachiyta atirqanchu. Chay willakuyqa portapapeles nisqamanmi copiasqa karqan.",
+  "bugReportSendFailed": "Mana willayta apachiyta atirqanchu",
+  "supportOnlineProjects": "¡Qankuna yanapawankiman proyectoykuna internetpi kananpaq!",
+  "supportOtherProjects": "Huk proyectokuna",
+  "fortuneWheel": "Rueda de la Fortuna",
+  "versusTextVersus": "Versus nisqamanta",
+  "versusTextStart": "Qallariy",
+  "versusTextBetPrompt": "¿Pitaq atipanqa nispa yuyanki? ¡Apuestas tus apuestas!",
+  "versusTextTicTacToeInfo": "Turnopi t’aqanakuychis. Kimsa chiruta ruray atipanaykipaq.",
+  "versusTextCell": "Tawa kuchu",
+  "versusTextEmptyCell": "ch’usaq",
+  "versusTextCard": "Tarjeta",
+  "versusTextFaceDown": "uya urayman",
+  "versusTextMatched": "tupachisqa",
+  "versusTextHeart": "sunqu",
+  "versusTextCoin": "qullqi",
+  "versusTextDiamond": "diamante",
+  "versusTextClover": "trébol",
+  "versusTextCrown": "corona",
+  "versusTextSpade": "pala",
+  "versusTextUp": "Wichayman",
+  "versusTextDown": "Urayman",
+  "versusTextPongField": "Retrato Pong. Pata utaq uray palata horizontalta kuyurichiy.",
+  "versusTextRockPaper": "Rumi, raphi, tijera",
+  "versusTextOddsEvens": "Probabilidades o pares",
+  "versusTextTicTacToe": "Tic-tac-toe nisqa",
+  "versusTextPong": "Pong retro nisqa",
+  "versusTextMemory": "Yuyariy",
+  "versusTextThumbWar": "Thumb war",
+  "versusTextStaring": "Qhaway atipanakuy",
+  "versusTextHighFive": "Duelo reflejo nisqa",
+  "versusTextRockPaperInfo": "Kimsapiqa iskayninkum qaqata, papelta utaq tijerakunata qawachinku. Kimsa atipaykunamanta aswan allin.",
+  "versusTextOddsEvensInfo": "Impar utaq parta akllay, chaymanta sapakama 0manta 5 dedokunata huk kutillapi qawachinku. Chaykunata yapaspa atipaq tarinapaq.",
+  "versusTextThumbWarInfo": "Makikunata wichqay hinaspa huknin pukllaqpa hatun dedonta kimsa segundota clavayta kallpanchakuy.",
+  "versusTextStaringInfo": "Ñawipi qhawarinakuna. Ñawpaq kaq ñawi ch’ipiq otaq asikuqmi chinkapun.",
+  "versusTextHighFiveInfo": "Makiykikunata haywariy. Huk pukllaqpa makinta manaraq aysachkaptinku takayta kallpanchakuy. Sapa kallpachakuy qhipaman ruwaykunata tikray.",
+  "versusTextTurn": "Muyuy:",
+  "versusTextWins": "ganan!",
+  "versusTextDraw": "Siqiy!",
+  "versusTextMemoryInfo": "Tupasqa pariskunata maskay. Huk tupanakuyqa huk turnota qusunki.",
+  "versusTextPongInfo": "Sapa pukllaqmi telefono tukukuyninpi palata kamachin. Ñawpaqmanta 3 puntos atipaykuna.",
+  "versusTextAgain": "Hukmanta pukllay",
+  "versusTextAtLeastTwo": "Iskay pukllaqkunatapas yapay Versus nisqapi pukllanaykipaq.",
+  "versusTextClose": "Wichqay",
+  "versusTextLeft": "Lloq’e",
+  "versusTextRight": "Chiqan",
+  "versusTextPoker": "5-Tarjeta Dibujo Poker",
+  "versusTextPokerIntro": "Sapa pukllaqmi pichqa tarjetakunata chaskikun, kimsa tarjetakamam tikrayta atin. Aswan allin makim atipan. Telefonota turnokuna chawpipi pasay.",
+  "versusTextPokerPass": "Chay telefonota sutichasqa pukllaqman pasay. Paykunallam makinkuta qawachinanku.",
+  "versusTextPokerReveal": "Tarjetaykunata riqsichiy",
+  "versusTextPokerSelection": "Kimsa tarjetakama akllay tikranaykipaq, utaq pichqantin tarjetakunata waqaychay.",
+  "versusTextPokerDraw": "Maki takyachiy",
+  "versusTextCardRank": "ranki",
+  "versusTextAssetError": "Tarjetapa rikchayninkunata mana cargayta atispa.",
+  "versusTextWanted": "Munasqa",
+  "versusTextWantedInfo": "Kikin chakraykipi 35 kuyukuq siq'ikuna ukhupi 3 tupaq iconokunata tariy. Ñawpaqta llapa 3 atipaykunata tarinapaq. 20 segundos qhipaman, aswan hatun puntuación atipan; kaqlla puntuacionkunaqa empate nisqa.",
+  "versusTextWantedFind": "Tariy",
+  "versusTextWantedItem": "Kuyukuq siq’i",
+  "versusTextArmWrestle": "Maki maqanakuy",
+  "versusTextArmWrestleInfo": "Codoykikunata huk takyasqa mesapi churay, makikunata hap’ispa huknin pukllaqpa makinta uraykachiyta kallpachakuy. Nanaptinqa chaylla sayay.",
+  "versusTextTapRace": "Sprint nisqapi ñit’iy",
+  "versusTextTapRaceInfo": "Iskaynin pukllaqkuna kikinkupaq botonkuta usqhaylla ñit’inku 10 segundos. Aswan hatun yupayniyuqmi atipan.",
+  "versusTextTap": "TAKAY!",
+  "versusTextTrafficLight": "Semáforo",
+  "versusTextTrafficLightInfo": "Verdeta suyay, chaymantataq kikiykiq botonta ñit’iy. Puka kachkaptin grifoqa llulla qallariymi hinaspa chinkachiy. Aswan utqaylla reaccionmi atipan.",
+  "versusTextLightWait": "SUYAY",
+  "versusTextLightNow": "RIY!",
+  "versusTextLightPress": "TAKAY!",
+  "versusTextLightFalseStart": "Yanqa qallariy",
+  "versusTextLightNoReaction": "Mana ima reacción nisqapas",
+  "versusTextLightFinished": "Tukusqa",
+  "versusTextPerfectTimer": "Cronómetro perfecto nisqa",
+  "versusTextPerfectTimerInfo": "Sapa pukllaqmi pakallapi huk pacha yupayta 5.000 segundos nisqapi sayachiyta munan. Telefonota turnokuna chawpipi pasay. Aswan qaylla kaqmi atipan.",
+  "versusTextClockPass": "Chay telefonota pasay",
+  "versusTextClockStart": "Qallariy pacha yupayta",
+  "versusTextClockStop": "¡SAY!",
+  "versusTextClockTarget": "Meta: 5.000 s",
+  "versusTextClockRunning": "Tiempoqa pakasqam kachkan. Pichqa segundos nisqaman atisqaykiman hina sayay.",
+  "versusTextDanceDuel": "Tusuy maqanakuy",
+  "versusTextDanceDuelInfo": "Iskayninkum 20 segundos tusunku qutupa akllasqan takiman utaq ritmoman hina. Lliw wakinkunam atipaqta akllanku.",
+  "versusTextHigherLower": "Aswan hatun utaq aswan pisi",
+  "versusTextHigherLowerInfo": "Turnopi telefonowan. Sapa pukllaqmi willakun qatiqnin tarjeta aswan hatun icha aswan pisi kananta, pichqa kutita. Asqa aswan hatunmi; aswan allin willakuykunam atipan.",
+  "versusTextHigher": "Aswan hatun",
+  "versusTextLower": "Uray",
+  "versusTextHigherPass": "Chay telefonota pasay",
+  "versusTextHigherReady": "Tarjetayta qawachiy",
+  "versusTextHigherProgress": "Willakuy",
+  "versusTextHigherCorrect": "Allin!",
+  "versusTextHigherWrong": "¡Manan allintachu!",
+  "versusTextHigherContinue": "Qatiqnin tarjeta",
+  "versusTextCardMatch": "Tarjetakuna tupachiq",
+  "versusTextCardMatchInfo": "Iskay tarjetakunata 20 segundota qhaway. Iskayninku huk chaninllata rikuchiptinku, huknin pukllaqmanta ñawpaqta botonniykita ñit'iy. Allin ñawpaq grifoqa 1 puntota ganan; valores hukniray kaptin tapping 1 punto qullqita qun. Aswan hatun puntuación atipan.",
+  "versusTextCardMatchTap": "TUPAQ!",
+  "versusTextCardMatchRound": "Masa",
+  "versusTextCardMatchCorrect": "Allin! +1",
+  "versusTextCardMatchFalse": "¡Pantasqa! -1",
+  "versusTextPrecision": "Precisión nisqa",
+  "versusTextPrecisionInfo": "Iskaynintin pukllaqkunam kikinpa kuyukuq markaqninta chawpiman asuykuspa sayachinku. Sapa juk 3 intentoyuq kanki, tukuyninpitaq 15 segundos nisqayuq kanki. Sapa kallpachakuypiqa 100 puntokamam ganan; aswan hatun llapanmi atipan.",
+  "versusTextPrecisionPoints": "puntos nisqakunata",
+  "versusTextPrecisionTarget": "Chawpipi kuyukuq marcadorta sayachiy",
+  "versusTextPrecisionStop": "¡SAY!",
+  "versusTextPrecisionLast": "Qhipa kaq kallpachakuy",
+  "versusTextPrecisionAttempt": "Intento",
+  "versusTextFashionShow": "Duelo de pasarela",
+  "versusTextSquatDuel": "Duelo de squat nisqa",
+  "versusTextSquatDuelInfo": "Iskayninkum 20 segundosllapi achka controlasqa squats nisqakunata ruwanku. Count only properly completed squats; aswan hatun yupaymi atipan. Nanayta sientespaykiqa saqey.",
+  "versusTextPushUpDuel": "Duelo de empuje-up nisqa",
+  "versusTextPushUpDuelInfo": "Iskayninkum 20 segundosllapi achka controlasqa tanqaykunata ruwanku. Allin hunt’asqa kutichiykunallata yupay; aswan hatun yupaymi atipan. Nanayta sientespaykiqa saqey.",
+  "versusTextJokeDuel": "Mana allin chiste duelo",
+  "versusTextJokeDuelInfo": "Turnopi mana asikuspalla sonso asichikuykunata willanakuychik. Ñawpaq kaq asikuq pukllaqmi chinkachin. Mana mayqinpas asikuptinqa, qutuqa aswan asichikuqta akllan.",
+  "versusTextFlexibilityDuel": "Duelo de flexibilidad nisqa",
+  "versusTextFlexibilityDuelInfo": "Chiqan qunqurchakiwan sayay hinaspa chaki dedoykikunata llamiyta kallpanchakuy. Mana qunqur k’umuykuspa aswan karuman chayaq pukllaqmi atipan. Ama kallpawanqa llañuyachiychu.",
+  "versusTextParanormalStoryDuel": "Paranormal nisqa willakuykuna",
+  "versusTextParanormalStoryDuelInfo": "Sapa pukllaqmi aswan mana riqsisqa paranormal utaq misterioso willakuyninkuta willakun. Chay qutuqa aswan admirakuypaq willakuypaqmi votanku.",
+  "versusTextTwerkDuel": "Duelo de twerk nisqa",
+  "versusTextTwerkDuelInfo": "Iskaynintin pukllaqkunam pisi twerk tusuyta ruwanku. Huñuqa aswan original ruwaypaqmi votan; chayman hukllawakuyqa munasqallam.",
+  "versusTextObjectFlirtDuel": "Duelo de encanto objeto",
+  "versusTextObjectFlirtDuelInfo": "Sapa pukllaqmi mana kawsaq imamanpas pukllaq hina, kamaq hina alabakun, ahinataq lamparata icha cojín nisqaman. Huñuqa aswan asichikuq ruwaypaqmi votan.",
+  "versusTextFloorRaceDuel": "Pata carrera",
+  "versusTextFloorRaceDuelInfo": "Ch’uya, mana imamanta manchachikuq pampapi, iskayninku chakikunata kuska, makinkutataq cuerpoq ladonpi puñunku. Mana sayaspalla hichpallapi rimanakusqa metaman kallpay. Mana allin kaspaqa sayay.",
+  "versusTextTeamsRepresentative": "Sapa equipo huk representanteta akllan **** 2019 nisqapi atipanakunanpaq.",
+  "versusTextTeamsSelectRepresentative": "Sapa equipomanta huk representanteta akllay",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Sapa kuti",
+  "impostorTextUndercover": "Ukhupi",
+  "impostorTextImpostor": "Engañaq",
+  "impostorTextSetUpGame": "Pukllayta churay",
+  "impostorTextPlayerCount": "{count} pukllaqkuna",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Impostors: strictly fewer than half. Impostores y undercover huñusqa: aswan achka kuskan pukllaqkuna.",
+  "impostorTextAtLeastThree": "At least 3 players are required.",
+  "impostorTextImpostorCounter": "Engañaqkuna (mana simiyuq) .",
+  "impostorTextUndercoverCounter": "Undercover (similar word)",
+  "impostorTextUndercoverInfo": "Pakallapi pukllaqqa hukniray simita rikun, manataqmi yachanchu ima ruwanankutapas.",
+  "impostorTextKeyWords": "Sapaq simikuna",
+  "impostorTextKeyWordsInfo": "Máximo huk palabra clave sapa iskay regular civilkunapaq (kimsakama). Simikuna rakikun: sapa pukllaqmi huk tarjetallata chaskikun.",
+  "impostorTextSecretVoting": "Pakallapi votacion",
+  "impostorTextSecretVotingInfo": "Sapa pukllaqmi sapallanpi votan.",
+  "impostorTextMultipleRounds": "Achka votacion muyukuna",
+  "impostorTextMultipleRoundsInfo": "Yapamanta ruway llapa llullaqkuna tarinankukama utaq huk pukllaqkuna puchuq yupaywan kaqlla kanankukama.",
+  "impostorTextStartGame": "Pukllayta qallariy",
+  "impostorTextBeginDiscussion": "Rimanakuyta qallariy",
+  "impostorTextNextPlayer": "Qatiqnin pukllaq",
+  "impostorTextPassTo": "Pasay a",
+  "impostorTextSecretCard": "Pakasqa tarjetayki",
+  "impostorTextHideCard": "Tarjetata pakay",
+  "impostorTextRevealCard": "Tarjeta de revelar",
+  "impostorTextImpostorCard": "Qamqa engañaqmi kanki. ¡Huñunakuy!",
+  "impostorTextRoundNumber": "Muyu {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "¡Tiempo pistakunata qunapaq!",
+  "impostorTextFirstToSpeak": "Ñawpaqta rimanapaq",
+  "impostorTextDescribeWords": "Simikunata mana chiqanllata rimaspa willay. Pikunachus ruwakuchkanku chayta yachay.",
+  "impostorTextStartSecretVoting": "Pakallapi votacionta qallariy",
+  "impostorTextManualVotingInfo": "Kikiykichik imayna votanaykichikpaq tanteaychik. Chay appqa manan chay votokunata huñunqachu.",
+  "impostorTextFinishRevealRoles": "Tukuchiy hinaspa ruwaykunata riqsichiy",
+  "impostorTextPassVoter": "Chay aparatota akllaqman pasachiy. Manam pipas hukqa qawananchu chay akllakuytaqa.",
+  "impostorTextShowCandidates": "Candidatokunata qawachiy",
+  "impostorTextChooseElimination": "Pikunata chinkachinaykipaq akllay. Manan qan kikiykipaqqa votayta atiwaqchu.",
+  "impostorTextConfirmVote": "Voto nisqa takyachiy",
+  "impostorTextVotingResults": "Votacionmanta ruwasqakuna",
+  "impostorTextVotesCount": "{count} votokuna",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Corbata: mana pipas chinkachisqachu.",
+  "impostorTextEliminatedPlayer": "Ch’usaqyachisqa pukllaq",
+  "impostorTextRoleValue": "Ruway: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Hukmanta votay",
+  "impostorTextNextRound": "Qatiqnin muyu",
+  "impostorTextSeeFinalResult": "Qhipa kaq ruwayta qhaway",
+  "impostorTextAllImpostorsFound": "¡Llapa llullakuq runakunam tarirurqaku!",
+  "impostorTextImpostorsWin": "Engañaq runakunaqa puchuq pukllaqkunawanmi kaqlla utaq aswan achka kanku.",
+  "impostorTextVotingComplete": "Votacionqa tukusqañam.",
+  "impostorTextGameOver": "Pukllay tukusqa",
+  "impostorTextEveryonesRoles": "Llapa runaq ruwayninkuna",
+  "impostorTextNewGame": "Musuq pukllay",
+  "impostorTextStartError": "Mana pukllayta qallariyta atirqanchu. Ajustes nisqakunata qhaway.",
+  "gameImpostor": "Engañaq",
+  "versusTextFashionShowInfo": "Turnopi purispa aswan original pistaykichikta. Sapakamam 20 segundokama kanki. Huñuqa aswan allin pasarelapaqmi votanku.",
+  "equiposMode": "Equipokuna",
+  "impostorTextHideBeforePass": "Tarjetata pakay manaraq aparatota pasashaspa.",
+  "impostorTextTapCardPrivately": "Tarjetata ñit’iy sapallaykipi rikuchinaykipaq.",
+  "impostorTextTapToReveal": "Rikuchinaykipaq ñitiy",
+  "supportLicenses": "Saqillaykunata qhaway"
+}

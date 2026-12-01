@@ -1,0 +1,571 @@
+{
+  "@@locale": "mk",
+  "enterName": "Внеси име",
+  "duplicateName": "Ова име веќе постои",
+  "nameTooLong": "Името не смее да биде подолго од 15 знаци",
+  "gameYoNunca": "Никогаш не сум...",
+  "gameMostLikely": "Кој најверојатно ќе...?",
+  "gameTerribleDecisions": "Ужасни одлуки",
+  "gameHorseRace": "Трка со коњи",
+  "gameTruthDare": "Вистина или предизвик",
+  "game321Drink": "3, 2, 1... Пиј!",
+  "gameDrinkRoulette": "Рулет за пиење",
+  "adultWarning": "Апликацијата содржи теми за возрасни и спомнување алкохол. Наменета е само за возрасни",
+  "addNamesHint": "Додај имиња",
+  "add": "Додај",
+  "addNamesUnlockModes": "Додај играчи за да отклучиш повеќе режими, предизвици и прашања",
+  "discards": "Отфрлени карти",
+  "empty": "Празно",
+  "placeYourBets": "Ставете ги облозите!",
+  "deck": "Шпил",
+  "deckCards": "{count, plural, =0{0 карти} one{{count} карта} other{{count} карти}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Играј повторно",
+  "drawCard": "Извлечи карта",
+  "raceAboutToStart": "Трката ќе започне!",
+  "betOnWinningHorse": "Обложи се на коњот што мислиш дека ќе победи",
+  "startRace": "Започни ја трката",
+  "back": "Назад",
+  "suitOros": "Монети",
+  "suitCopas": "Чаши",
+  "suitEspadas": "Мечеви",
+  "suitBastos": "Стапови",
+  "turnOf": "Ред на:",
+  "drinkForEachMissing": "Пиј за секоја што ти недостига",
+  "nextPlayer": "Следен играч",
+  "thoseWhoDidDrink": "Тие што го направиле тоа или на кои им го направиле, пијат! 🍻",
+  "yoNuncaUpper": "НИКОГАШ НЕ СУМ...",
+  "mostLikelyUpper": "КОЈ НАЈВЕРОЈАТНО ЌЕ...?",
+  "whatDoYouPreferUpper": "ШТО БИ ИЗБРАЛ?",
+  "choose": "Избери:",
+  "truthUpper": "ВИСТИНА",
+  "dareUpper": "ПРЕДИЗВИК",
+  "playersLabel": "Играчи:",
+  "nextChallenge": "Следен предизвик",
+  "viewTeams": "Види ги тимовите",
+  "teams": "Тимови",
+  "blueTeam": "Син тим",
+  "redTeam": "Црвен тим",
+  "managePlayers": "Управувај со играчите",
+  "managePlayersButton": "Управувај со играчите",
+  "playerNameHint": "Име на играч",
+  "currentPlayers": "Тековни играчи ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Промените се зачувуваат автоматски",
+  "playersReady": "{count, plural, one{{count} играч е подготвен} other{{count} играчи се подготвени}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Правило",
+  "cellChallengeTitle": "Предизвик",
+  "cellGeekQuestionTitle": "Гик прашање",
+  "everyoneAnswers": "Сите одговараат",
+  "selectedPlayerDrinks": "Избраниот играч пие",
+  "truthTitle": "Вистина",
+  "everyoneFinishesDrink": "Сите го допиваат пијалакот!",
+  "drinkTitle": "Пиј!",
+  "cheers": "На здравје 🍻",
+  "drinkActionTitle": "Испиј!",
+  "preferenceTitle": "Што би избрал?",
+  "preferenceExplanation": "Сите одговараат, малцинството пие",
+  "communistRoundContent": "КОМУНИСТИЧКА РУНДА ☭: ако еден играч треба да пие, пијат сите",
+  "communistRoundTitle": "КОМУНИСТИЧКА РУНДА!",
+  "everyoneDrinks": "Сите пијат!",
+  "cellLabel": "Поле:",
+  "wait": "Почекај...",
+  "tapDiceToRoll": "Допрете ја коцката\nза да фрлите",
+  "tapAnywhereToContinue": "Допрете каде било за да продолжите",
+  "cellNumber": "Поле {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Стартувај тајмер",
+  "secondsRemaining": "секунди преостануваат",
+  "skipTimer": "Прескокни го тајмерот",
+  "timeUp": "Времето истече!",
+  "continueButton": "Продолжи",
+  "congratulations": "Честитки!",
+  "playerWon": "{player} ја победи играта",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Фала што игравте Wombo Combo!",
+  "noBetsYet": "Сè уште нема облози",
+  "myBets": "Мои облози:",
+  "rouletteRed": "Црвено",
+  "rouletteBlack": "Црно",
+  "rouletteGreen": "Зелено",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Парно",
+  "rouletteOdd": "Непарно",
+  "rouletteFirstDozen": "1-ва дузина",
+  "rouletteSecondDozen": "2-ра дузина",
+  "rouletteThirdDozen": "3-та дузина",
+  "rouletteColumnOne": "Колона 1",
+  "rouletteColumnTwo": "Колона 2",
+  "rouletteColumnThree": "Колона 3",
+  "roulettePayoutTwoToOne": "2 спрема 1",
+  "rouletteRedUpper": "ЦРВЕНО",
+  "rouletteBlackUpper": "ЦРНО",
+  "rouletteEvenUpper": "ПАРНО",
+  "rouletteOddUpper": "НЕПАРНО",
+  "sipCount": "{count, plural, one{{count} голтка} other{{count} голтки}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, one{{count} чаша} other{{count} чаши}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, one{ДОБИВА {count} ГОЛТКА ЗА ДА ЈА ДАДЕ} other{ДОБИВА {count} ГОЛТКИ ЗА ДА ГИ ДАДЕ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, one{ПИЈ {count} ГОЛТКА} other{ПИЈ {count} ГОЛТКИ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, one{ДОБИВА {count} ЧАША ЗА ДА ЈА ДАДЕ} other{ДОБИВА {count} ЧАШИ ЗА ДА ГИ ДАДЕ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, one{ПИЈ {count} ЧАША} other{ПИЈ {count} ЧАШИ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "БЕЗ ПРОМЕНИ",
+  "betCount": "{count, plural, one{{count} облог} other{{count} облози}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Прв играч",
+  "previous": "Претходно",
+  "lastPlayer": "Последен играч",
+  "next": "Следно",
+  "spinRoulette": "Заврти го рулетот",
+  "rouletteResult": "Резултат од рулетот",
+  "rouletteColorResult": "Боја: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Допрете за да прескокнете",
+  "homeWidgetFirstLaunch": "Отвори ја апликацијата еднаш за да го активираш виџетот",
+  "bugReportTitle": "Пријави грешка",
+  "bugReportTypeLabel": "Тип на грешка",
+  "bugReportCategoryTranslation": "Превод",
+  "bugReportCategoryFunctionality": "Функционирање",
+  "bugReportCategoryOther": "Друго",
+  "bugReportAdditionalInfoLabel": "Дополнителни информации",
+  "bugReportAdditionalInfoHint": "Што се случи? Што очекувавте да се случи?",
+  "bugReportDiagnosticsNote": "Техничките податоци од тековниот екран се вклучуваат автоматски. Имињата на играчите не се вклучуваат.",
+  "bugReportSend": "Испрати извештај",
+  "bugReportSending": "Се испраќа…",
+  "bugReportSent": "Извештајот е успешно испратен",
+  "bugReportSendFailedCopied": "Не може да се испрати. Извештајот е копиран во таблата со исечоци.",
+  "bugReportSendFailed": "Не може да се испрати извештајот",
+  "supportOnlineProjects": "Можеш да ми помогнеш да ги одржувам моите проекти онлајн!",
+  "supportOtherProjects": "Други проекти",
+  "enableDarkMode": "Вклучи темен режим",
+  "disableDarkMode": "Исклучи темен режим",
+  "fortuneWheel": "Тркало на среќата",
+  "achievementsTitle": "Достигнувања",
+  "achievementsRefreshProgress": "Освежете го напредокот",
+  "achievementsLoadError": "Не може да се вчита напредокот.",
+  "achievementsCount": "{completed} од {total} отклучени",
+  "achievementsUnlocked": "Отклучен",
+  "achievementsLocked": "Заклучен",
+  "achievementsPlayUnavailable": "Google Play Games е недостапен. Можете да ги видите вашите достигнувања овде.",
+  "supportOpenLinkFailed": "Не може да се отвори врската.",
+  "supportProjectTooltip": "Поддржете го проектот",
+  "privacyOptionsTooltip": "Опции за приватност",
+  "volumeTooltip": "Волумен",
+  "gameBoardNotConfigured": "Грешка: Плочката не е конфигурирана",
+  "webLoadGamesFailed": "Не може да се вчитаат игрите. Проверете ја вашата врска.",
+  "appStartupFailed": "Не можев да стартувам Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Правилник",
+  "achievementDescription_wombo_combo_rulebook": "Откријте го секое правило.",
+  "achievementTitle_team_challenge_champion": "Шампион во тимски предизвик",
+  "achievementDescription_team_challenge_champion": "Откријте го секој тимски предизвик.",
+  "achievementTitle_terrible_decisions_expert": "Експерт за страшни одлуки",
+  "achievementDescription_terrible_decisions_expert": "Откријте ја секоја ужасна одлука.",
+  "achievementTitle_truth_seeker": "Вистина или смелост: Трагач на вистината",
+  "achievementDescription_truth_seeker": "Откријте ја секоја вистина.",
+  "achievementTitle_wombo_combo_geek": "Познавач на Wombo Combo",
+  "achievementDescription_wombo_combo_geek": "Откријте го секое прашање за гик.",
+  "achievementTitle_most_likely_legend": "Најверојатна легенда",
+  "achievementDescription_most_likely_legend": "Откријте го секое најверојатно известување.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: долу нагоре",
+  "achievementDescription_wombo_combo_bottoms_up": "Откријте го секое барање за пиење.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Шампион",
+  "achievementDescription_wombo_combo_champion": "Завршете ја играта Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Рулет: Ставете ги вашите облози",
+  "achievementDescription_roulette_place_your_bets": "Играј рулет еднаш.",
+  "achievementTitle_roulette_master_of_gambling": "Рулет: мајстор на коцкање",
+  "achievementDescription_roulette_master_of_gambling": "Освојте облог во рулет на нула.",
+  "achievementTitle_daredevil_100": "Вистина или смелост: смелиот",
+  "achievementDescription_daredevil_100": "Откријте 100 дресови.",
+  "achievementTitle_daredevil_all": "Вистина или смелост: храбар играч II",
+  "achievementDescription_daredevil_all": "Откријте ја секоја смела.",
+  "achievementTitle_countdown_100": "3 2 1 Пијалок: дебитант",
+  "achievementDescription_countdown_100": "Откријте 100 предупредувања за одбројување.",
+  "achievementTitle_countdown_300": "3 2 1 Пијалок: експерт",
+  "achievementDescription_countdown_300": "Откријте 300 предупредувања за одбројување.",
+  "achievementTitle_countdown_all": "3 2 1 Пијалок: Легенда",
+  "achievementDescription_countdown_all": "Откријте го секое известување за одбројување.",
+  "achievementTitle_never_100": "Никогаш не сум некогаш: Дебитант",
+  "achievementDescription_never_100": "Откријте 100 предупредувања за никогаш.",
+  "achievementTitle_never_300": "Никогаш не сум: Редовно",
+  "achievementDescription_never_300": "Откријте 300 потсетници за никогаш.",
+  "achievementTitle_never_500": "Никогаш не сум: Експерт",
+  "achievementDescription_never_500": "Откријте 500 предупредувања „Никогаш немам јас“.",
+  "achievementTitle_never_all": "Никогаш не сум некогаш: Легенда",
+  "achievementDescription_never_all": "Откријте го секое известување „Никогаш не сум...“.",
+  "achievementTitle_horse_race_played": "Коњска трка: Почетна линија",
+  "achievementDescription_horse_race_played": "Започнете со коњска трка.",
+  "achievementTitle_horse_race_four_suits": "Коњска трка: четири одела",
+  "achievementDescription_horse_race_four_suits": "Победи со секој од четирите одела.",
+  "achievementTitle_generic_never_played": "Никогаш не сум...: Прво коло",
+  "achievementDescription_generic_never_played": "Играј „Никогаш немам јас“.",
+  "achievementTitle_generic_most_likely_played": "Најверојатно: Прв избор",
+  "achievementDescription_generic_most_likely_played": "Играјте најверојатно.",
+  "achievementTitle_generic_terrible_played": "Ужасни одлуки: Тежок избор",
+  "achievementDescription_generic_terrible_played": "Играјте страшни одлуки.",
+  "achievementTitle_generic_truth_dare_played": "Вистина или смелост: Вашиот потег",
+  "achievementDescription_generic_truth_dare_played": "Играјте Вистина или Осмелување.",
+  "achievementTitle_generic_321_played": "3 2 1 Пијте: Одбројувањето започна",
+  "achievementDescription_generic_321_played": "Играј 3 2 1.",
+  "achievementTitle_generic_teams_played": "Тимски предизвици: Тимски играч",
+  "achievementDescription_generic_teams_played": "Играјте Тимски предизвици.",
+  "achievementTitle_generic_all_played": "Истражувач на режим на забава",
+  "achievementDescription_generic_all_played": "Истражи ги сите режими на игра.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Наспроти",
+  "versusTextStart": "Започнете",
+  "versusTextBetPrompt": "Кој мислите дека ќе победи? Ставете ги вашите облози!",
+  "versusTextTicTacToeInfo": "Се менуваат. Направете линија од три за да победите.",
+  "versusTextCell": "Плоштад",
+  "versusTextEmptyCell": "празен",
+  "versusTextCard": "Картичка",
+  "versusTextFaceDown": "со лицето надолу",
+  "versusTextMatched": "совпаднат",
+  "versusTextHeart": "срцето",
+  "versusTextCoin": "монета",
+  "versusTextDiamond": "дијамант",
+  "versusTextClover": "детелина",
+  "versusTextCrown": "круна",
+  "versusTextSpade": "лопата",
+  "versusTextUp": "Горе",
+  "versusTextDown": "Долу",
+  "versusTextPongField": "Портрет понг. Лизгајте ја горната или долната лопатка хоризонтално.",
+  "versusTextRockPaper": "Карпа, хартија, ножици",
+  "versusTextOddsEvens": "Коефициенти или парови",
+  "versusTextTicTacToe": "Тик-так-пети",
+  "versusTextPong": "Ретро понг",
+  "versusTextMemory": "Меморија",
+  "versusTextThumbWar": "Војна со палецот",
+  "versusTextStaring": "Загледан натпревар",
+  "versusTextHighFive": "Рефлексен дуел",
+  "versusTextRockPaperInfo": "На три, и двете покажуваат карпа, хартија или ножици. Најдоброто од три победи.",
+  "versusTextOddsEvensInfo": "Изберете непарни или парни, а потоа секој покажува 0 до 5 прсти во исто време. Соберете ги за да го најдете победникот.",
+  "versusTextThumbWarInfo": "Заклучете ги рацете и обидете се да го закачите палецот на другиот играч три секунди.",
+  "versusTextStaringInfo": "Гледајте се во очи. Првиот што ќе трепне или ќе се смее губи.",
+  "versusTextHighFiveInfo": "Подигнете ги рацете. Обидете се да ја допрете раката на другиот играч пред да ја повлече. Променете ги улогите по секој обид.",
+  "versusTextTurn": "Свртете:",
+  "versusTextWins": "победи!",
+  "versusTextDraw": "Нацртај!",
+  "versusTextMemoryInfo": "Најдете соодветни парови. Еден натпревар ви дава друг пресврт.",
+  "versusTextPongInfo": "Секој играч го контролира лопатката на својот крај од телефонот. Први до 3 поени победи.",
+  "versusTextAgain": "Играј повторно",
+  "versusTextAtLeastTwo": "Додадете најмалку двајца играчи за да играат Versus.",
+  "versusTextClose": "Затвори",
+  "versusTextLeft": "Лево",
+  "versusTextRight": "Во право",
+  "versusTextPoker": "Покер со 5 карти",
+  "versusTextPokerIntro": "Секој играч добива пет карти и може да замени до три. Најдобрата рака победува. Поминете го телефонот помеѓу свиоците.",
+  "versusTextPokerPass": "Пренесете го телефонот на именуваниот плеер. Само тие треба да си ја откријат раката.",
+  "versusTextPokerReveal": "Откриј ги моите картички",
+  "versusTextPokerSelection": "Изберете до три картички за замена или чувајте ги сите пет.",
+  "versusTextPokerDraw": "Потврдете ја раката",
+  "versusTextCardRank": "ранг",
+  "versusTextAssetError": "Не може да се вчитаат сликите на картичката.",
+  "versusTextWanted": "Се бара",
+  "versusTextWantedInfo": "Најдете ги 3-те соодветни икони меѓу 35 подвижни слики во вашето поле. Прв да ги пронајде сите 3 победи. По 20 секунди, повисокиот резултат победува; еднакви резултати се нерешени.",
+  "versusTextWantedFind": "Најдете",
+  "versusTextWantedItem": "Подвижна слика",
+  "versusTextArmWrestle": "Борење со рака",
+  "versusTextArmWrestleInfo": "Ставете ги лактите на стабилна маса, спојте ги рацете и обидете се да ја спуштите раката на другиот играч. Веднаш прекинете ако ве боли.",
+  "versusTextTapRace": "Допрете спринт",
+  "versusTextTapRaceInfo": "И двајцата играчи го допираат своето копче што е можно побрзо 10 секунди. Највисокиот резултат победува.",
+  "versusTextTap": "ТАП!",
+  "versusTextTrafficLight": "Семафор",
+  "versusTextTrafficLightInfo": "Почекајте зелено, а потоа допрете го сопственото копче. Допир додека црвено е лажен почеток и губи. Победува најбрзата реакција.",
+  "versusTextLightWait": "ЧЕКАЈ",
+  "versusTextLightNow": "ОДИ!",
+  "versusTextLightPress": "ТАП!",
+  "versusTextLightFalseStart": "Лажен почеток",
+  "versusTextLightNoReaction": "Нема реакција",
+  "versusTextLightFinished": "Завршено",
+  "versusTextPerfectTimer": "Совршена стоперка",
+  "versusTextPerfectTimerInfo": "Секој играч тајно се обидува да го запре тајмерот на точно 5.000 секунди. Поминете го телефонот помеѓу свиоците. Победува најблискиот.",
+  "versusTextClockPass": "Префрлете го телефонот на",
+  "versusTextClockStart": "Стартувајте го тајмерот",
+  "versusTextClockStop": "СТОП!",
+  "versusTextClockTarget": "Цел: 5.000 с",
+  "versusTextClockRunning": "Времето е скриено. Застанете што е можно поблиску до пет секунди.",
+  "versusTextDanceDuel": "Танцова битка",
+  "versusTextDanceDuelInfo": "И двајцата танцуваат по 20 секунди на песна или ритам избран од групата. Сите останати го избираат победникот.",
+  "versusTextHigherLower": "Повисоко или пониско",
+  "versusTextHigherLowerInfo": "Одете на ред со телефонот. Секој играч предвидува дали следната картичка ќе биде повисока или пониска, пет пати. Ацето е највисоко; најточните предвидувања победуваат.",
+  "versusTextHigher": "Повисоко",
+  "versusTextLower": "Пониски",
+  "versusTextHigherPass": "Префрлете го телефонот на",
+  "versusTextHigherReady": "Покажи ја мојата картичка",
+  "versusTextHigherProgress": "Предвидување",
+  "versusTextHigherCorrect": "Точно!",
+  "versusTextHigherWrong": "Не баш!",
+  "versusTextHigherContinue": "Следна картичка",
+  "versusTextCardMatch": "Карти за совпаѓање",
+  "versusTextCardMatchInfo": "Гледајте ги двете карти 20 секунди. Кога и двете ја покажуваат истата вредност, допрете го вашето копче пред другиот плеер. Правилниот прв допир заработува 1 поен; допирање кога вредностите се разликуваат чини 1 поен. Највисок резултат победи.",
+  "versusTextCardMatchTap": "НАТПРЕВАР!",
+  "versusTextCardMatchRound": "Пар",
+  "versusTextCardMatchCorrect": "Точно! +1",
+  "versusTextCardMatchFalse": "Погрешно! -1",
+  "versusTextPrecision": "Прецизност",
+  "versusTextPrecisionInfo": "Двајцата играчи го запираат својот маркер што се движи што е можно поблиску до центарот. Имате по 3 обиди и вкупно 15 секунди. Секој обид заработува до 100 поени; највисоките вкупни победи.",
+  "versusTextPrecisionPoints": "поени",
+  "versusTextPrecisionTarget": "Запрете го подвижниот маркер во центарот",
+  "versusTextPrecisionStop": "СТОП!",
+  "versusTextPrecisionLast": "Последен обид",
+  "versusTextPrecisionAttempt": "Обид",
+  "versusTextFashionShow": "Дуел на модна писта",
+  "versusTextFashionShowInfo": "Одете наизменично на вашата најоригинална писта. Секој од вас има до 20 секунди. Групата гласа за најдобра модна писта.",
+  "versusTextSquatDuel": "Сквот дуел",
+  "versusTextSquatDuelInfo": "И двајцата прават што е можно повеќе контролирани сквотови за 20 секунди. Наброј само правилно завршени сквотови; победува поголем број. Престанете ако чувствувате болка.",
+  "versusTextPushUpDuel": "Пуш-ап дуел",
+  "versusTextPushUpDuelInfo": "И двајцата прават што е можно повеќе контролирани склекови за 20 секунди. Брои само правилно завршени повторувања; победува поголем број. Престанете ако чувствувате болка.",
+  "versusTextJokeDuel": "Лоша шега дуел",
+  "versusTextJokeDuelInfo": "Наизменично кажувајте глупави шеги без да се смеете. Првиот играч што се смее губи. Ако ниту еден не се смее, групата го избира најсмешното.",
+  "versusTextFlexibilityDuel": "Дуел за флексибилност",
+  "versusTextFlexibilityDuelInfo": "Застанете со исправени колена и обидете се да ги допрете прстите на нозете. Играчот кој ќе стигне подалеку без да ги свитка колената победува. Не присилувајте го истегнувањето.",
+  "versusTextParanormalStoryDuel": "Паранормални приказни",
+  "versusTextParanormalStoryDuelInfo": "Секој играч ја споделува својата најчудна паранормална или мистериозна приказна. Групата гласа за најимпресивната приказна.",
+  "versusTextTwerkDuel": "Тверк дуел",
+  "versusTextTwerkDuelInfo": "Двајцата играчи изведуваат краток тверк танц. Групата гласа за најоригинална изведба; приклучувањето е опционално.",
+  "versusTextObjectFlirtDuel": "Објект шарм дуел",
+  "versusTextObjectFlirtDuelInfo": "Секој играч прави разигран, креативен комплимент за нежив предмет, како што е светилка или перница. Групата гласа за најсмешната изведба.",
+  "versusTextFloorRaceDuel": "Трка на подот",
+  "versusTextFloorRaceDuelInfo": "На чист, безбеден под, двајцата легнете со споени нозе и рацете покрај телото. Тркајте до блиската договорена целна линија без стоење. Престанете ако ви е непријатно.",
+  "versusTextTeamsRepresentative": "Секој тим избира претставник кој ќе се натпреварува во ****",
+  "versusTextTeamsSelectRepresentative": "Изберете претставник од секој тим",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Редовни",
+  "impostorTextUndercover": "Тајно",
+  "impostorTextImpostor": "Измамник",
+  "impostorTextSetUpGame": "Поставете игра",
+  "impostorTextPlayerCount": "{count} играчи",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Измамници: строго помалку од половина. Измамници и прикриени комбинирани: најмногу половина од играчите.",
+  "impostorTextAtLeastThree": "Потребни се најмалку 3 играчи.",
+  "impostorTextImpostorCounter": "Измамници (без збор)",
+  "impostorTextUndercoverCounter": "Тајно (сличен збор)",
+  "impostorTextUndercoverInfo": "Тајниот играч гледа поинаков збор и не ја знае нивната улога.",
+  "impostorTextKeyWords": "Клучни зборови",
+  "impostorTextKeyWordsInfo": "Максимум еден клучен збор за секои двајца редовни цивили (до три). Зборовите се дистрибуираат: секој играч добива само една картичка.",
+  "impostorTextSecretVoting": "Тајно гласање",
+  "impostorTextSecretVotingInfo": "Секој играч гласа приватно.",
+  "impostorTextMultipleRounds": "Повеќе кругови на гласање",
+  "impostorTextMultipleRoundsInfo": "Повторете додека не се најдат сите измамници или додека не се изедначат со бројот на останатите играчи.",
+  "impostorTextStartGame": "Започнете ја играта",
+  "impostorTextBeginDiscussion": "Започнете дискусија",
+  "impostorTextNextPlayer": "Следен играч",
+  "impostorTextPassTo": "Префрли на",
+  "impostorTextSecretCard": "Вашата тајна картичка",
+  "impostorTextHideCard": "Скриј картичка",
+  "impostorTextRevealCard": "Откријте картичка",
+  "impostorTextImpostorCard": "Ти си измамникот. Не се откривај!",
+  "impostorTextRoundNumber": "Круг {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Време е да се дадат индиции!",
+  "impostorTextFirstToSpeak": "Прво да зборува",
+  "impostorTextDescribeWords": "Опишете ги зборовите без директно да ги кажете. Откријте кој се преправа.",
+  "impostorTextStartSecretVoting": "Започнете со тајно гласање",
+  "impostorTextManualVotingInfo": "Одлучете сами како да гласате. Апликацијата нема да ги собере тие гласови.",
+  "impostorTextFinishRevealRoles": "Завршете и откријте улоги",
+  "impostorTextPassVoter": "Дајте му го уредот на гласачот. Никој друг не треба да го види изборот.",
+  "impostorTextShowCandidates": "Прикажи ги кандидатите",
+  "impostorTextChooseElimination": "Изберете кого да елиминирате. Не можете да гласате за себе.",
+  "impostorTextConfirmVote": "Потврди гласање",
+  "impostorTextVotingResults": "Резултати од гласањето",
+  "impostorTextVotesCount": "{count} гласови",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Врска: никој не е елиминиран.",
+  "impostorTextEliminatedPlayer": "Елиминиран играч",
+  "impostorTextRoleValue": "Улога: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Гласајте повторно",
+  "impostorTextNextRound": "Следниот круг",
+  "impostorTextSeeFinalResult": "Погледнете го конечниот резултат",
+  "impostorTextAllImpostorsFound": "Пронајдени се сите измамници!",
+  "impostorTextImpostorsWin": "Измамниците се еднакви или побројни од останатите играчи.",
+  "impostorTextVotingComplete": "Гласањето е завршено.",
+  "impostorTextGameOver": "Играта е завршена",
+  "impostorTextEveryonesRoles": "Сечии улоги",
+  "impostorTextNewGame": "Нова игра",
+  "impostorTextStartError": "Не можеше да ја започне играта. Проверете ги поставките.",
+  "gameImpostor": "Измамник",
+  "horseRaceProgressA11y": "{suit}: етапа {position} од {total}",
+  "versusTextBlackjack": "Блекџек",
+  "versusTextBlackjackInfo": "Секој играч добива две карти. Може да земе уште или да запре. Победува највисокиот збир што не надминува 21.",
+  "versusTextBlackjackHit": "Земи карта",
+  "versusTextBlackjackStand": "Застани",
+  "versusTextDiceDuel": "Дуел со коцки",
+  "versusTextDiceDuelInfo": "Секој играч фрла една коцка. Поголемиот број победува; еднаквите резултати се нерешени.",
+  "versusTextDiceRoll": "Фрли коцка",
+  "equiposMode": "Тимови",
+  "impostorTextHideBeforePass": "Сокријте ја картичката пред да го поминете уредот.",
+  "impostorTextTapCardPrivately": "Допрете ја картичката за да ја откриете приватно.",
+  "impostorTextTapToReveal": "Допрете за да откриете",
+  "achievementTitle_generic_impostor_played": "Измамник: Под сомнение",
+  "achievementDescription_generic_impostor_played": "Играј еднаш Измамник.",
+  "achievementTitle_generic_versus_played": "Дуел: Прва пресметка",
+  "achievementDescription_generic_versus_played": "Играј еднаш Дуел.",
+  "achievementTitle_impostor_100": "Измамник: Мајстор на измамата",
+  "achievementDescription_impostor_100": "Откриј 100 различни зборови на цивилите во Измамник.",
+  "achievementTitle_impostor_all": "Измамник: Легенда",
+  "achievementDescription_impostor_all": "Откриј ги сите зборови на цивилите во Измамник.",
+  "achievementTitle_halloween_jokers": "Четирите џокери на Апокалипсата",
+  "achievementDescription_halloween_jokers": "Откриј ги сите четири џокери за Ноќта на вештерките од двата шпила.",
+  "achievementTitle_christmas_list_switch": "Божиќ: Од една листа на друга",
+  "achievementDescription_christmas_list_switch": "За Божиќ префрли играч меѓу списоците на добри и непослушни деца на Дедо Мраз.",
+  "achievementTitle_easter_eggs": "Велигден: Ловец на јајца",
+  "achievementDescription_easter_eggs": "Најди ги сите седум скриени велигденски јајца.",
+  "achievementEasterEgg": "Скриено велигденско јајце",
+  "supportLicenses": "Преглед на лиценците"
+}

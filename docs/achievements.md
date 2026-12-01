@@ -1,0 +1,122 @@
+# Achievements
+
+Wombo Combo provides a shared catalog of 35 achievements across Android, Android Legacy, iOS and Web. The trophy button in the top bar opens the localized progress overlay. Local achievement progress is available independently of Google Play Games.
+
+## Catalog
+
+Standard achievements unlock when their condition is met. Incremental achievements track distinct progress up to their target. Internal keys are stable identifiers; titles and descriptions are localized.
+
+| Key | English title | Requirement | Type |
+| --- | --- | --- | --- |
+| `wombo_combo_rulebook` | Wombo Combo Rulebook | Discover every rule. | Standard | 25 | `CgkIrrqRrvASEAIQCg` |
+| `team_challenge_champion` | Team Challenge Champion | Discover every team challenge. | Standard | 75 | `CgkIrrqRrvASEAIQAw` |
+| `terrible_decisions_expert` | Terrible Decisions Expert | Discover every terrible decision. | Standard | 100 | `CgkIrrqRrvASEAIQGA` |
+| `truth_seeker` | Truth or Dare: Truth Seeker | Discover every truth. | Standard | 120 | `CgkIrrqRrvASEAIQFA` |
+| `wombo_combo_geek` | Wombo Combo Geek | Discover every geek question. | Standard | 25 | `CgkIrrqRrvASEAIQDQ` |
+| `most_likely_legend` | Most Likely Legend | Discover every Most Likely prompt. | Standard | 90 | `CgkIrrqRrvASEAIQBw` |
+| `wombo_combo_bottoms_up` | Wombo Combo: Bottoms Up | Discover every drinking prompt. | Standard | 60 | `CgkIrrqRrvASEAIQAA` |
+| `wombo_combo_champion` | Wombo Combo Champion | Finish a Wombo Combo game. | Standard | 20 | `CgkIrrqRrvASEAIQCQ` |
+| `roulette_place_your_bets` | Roulette: Place Your Bets | Play roulette once. | Standard | 5 | `CgkIrrqRrvASEAIQBA` |
+| `roulette_master_of_gambling` | Roulette: Master of Gambling | Win a roulette bet on zero. | Standard | 165 | `CgkIrrqRrvASEAIQBQ` |
+| `daredevil_100` | Truth or Dare: Daredevil | Discover 100 dares. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQBg` |
+| `daredevil_all` | Truth or Dare: Daredevil II | Discover every dare. | Standard | 125 | `CgkIrrqRrvASEAIQGg` |
+| `countdown_100` | 3 2 1 Drink: Rookie | Discover 100 countdown prompts. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQCw` |
+| `countdown_300` | 3 2 1 Drink: Expert | Discover 300 countdown prompts. | Incremental (300) | 135 | `CgkIrrqRrvASEAIQDg` |
+| `countdown_all` | 3 2 1 Drink: Legend | Discover every countdown prompt. | Standard | 75 | `CgkIrrqRrvASEAIQFg` |
+| `never_100` | Never Have I Ever: Rookie | Discover 100 Never Have I Ever prompts. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQGw` |
+| `never_300` | Never Have I Ever: Regular | Discover 300 Never Have I Ever prompts. | Incremental (300) | 135 | `CgkIrrqRrvASEAIQEw` |
+| `never_500` | Never Have I Ever: Expert | Discover 500 Never Have I Ever prompts. | Incremental (500) | 135 | `CgkIrrqRrvASEAIQEg` |
+| `never_all` | Never Have I Ever: Legend | Discover every Never Have I Ever prompt. | Standard | 155 | `CgkIrrqRrvASEAIQGQ` |
+| `horse_race_played` | Horse Race: Starting Line | Start a horse race. | Standard | 5 | `CgkIrrqRrvASEAIQDw` |
+| `horse_race_four_suits` | Horse Race: Four Suits | Win with each of the four suits. | Standard | 15 | `CgkIrrqRrvASEAIQEA` |
+| `generic_never_played` | Never Have I Ever: First Round | Play Never Have I Ever. | Standard | 5 | `CgkIrrqRrvASEAIQCA` |
+| `generic_most_likely_played` | Most Likely: First Pick | Play Most Likely. | Standard | 5 | `CgkIrrqRrvASEAIQDA` |
+| `generic_terrible_played` | Terrible Decisions: Tough Choice | Play Terrible Decisions. | Standard | 5 | `CgkIrrqRrvASEAIQAQ` |
+| `generic_truth_dare_played` | Truth or Dare: Your Move | Play Truth or Dare. | Standard | 5 | `CgkIrrqRrvASEAIQFQ` |
+| `generic_321_played` | 3 2 1 Drink: Countdown Started | Play 3 2 1. | Standard | 5 | `CgkIrrqRrvASEAIQFw` |
+| `generic_teams_played` | Team Challenges: Team Player | Play Team Challenges. | Standard | 5 | `CgkIrrqRrvASEAIQAg` |
+| `generic_all_played` | Party Mode Explorer | Explore all game modes. | Standard | 20 | `CgkIrrqRrvASEAIQEQ` |
+| `generic_impostor_played` | Impostor: Under Suspicion | Play Impostor once. | Standard | 5 | `CgkIrrqRrvASEAIQHg` |
+| `generic_versus_played` | Versus: First Duel | Play Versus once. | Standard | 5 | `CgkIrrqRrvASEAIQHw` |
+| `impostor_100` | Impostor: Master of Deception | Discover 100 different civilian words in Impostor. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQIA` |
+| `impostor_all` | Impostor: Legend | Discover all civilian words in Impostor. | Standard | 105 | `CgkIrrqRrvASEAIQIQ` |
+| `halloween_jokers` | The Four Jokers of the Apocalypse | Reveal all four Halloween jokers from both decks. | Incremental (4) | 35 | `CgkIrrqRrvASEAIQIg` |
+| `christmas_list_switch` | Christmas: Naughty or Nice? | Move a player between Santa's nice and naughty lists during Christmas. | Standard | 10 | `CgkIrrqRrvASEAIQIw` |
+| `easter_eggs` | Easter: Egg Hunter | Find all seven hidden eggs during Easter. | Incremental (7) | 45 | `CgkIrrqRrvASEAIQJA` |
+
+## Progress rules
+
+The local overlay sorts visible achievements by completion first, then descending fractional progress for incomplete incremental achievements, then locked achievements with no recorded incremental progress. Ties retain catalog order, including ascending levels in each achievement family. Standard achievements without an incremental counter remain locked until their condition is met. Sorting is presentation-only and does not change saved progress or Google Play Games configuration. Incomplete incremental achievements display their progress bar and cumulative step count only after any preceding incremental tier has been completed. The 300-prompt countdown and Never Have I Ever tiers require the corresponding 100-prompt tier; the 500-prompt Never Have I Ever tier requires the 300-prompt tier. Until then, they display the localized locked status without a bar or step count. Independent incremental achievements display progress from zero. Completed achievements display the localized unlocked status without a progress bar. This presentation rule does not change saved progress, ordering or synchronization.
+
+- Prompt achievements count distinct semantic indices within their corresponding prompt pools. Repeated prompts do not increase discovery progress.
+- Impostor counts the civilian word from each of the 300 distinct pairs, not the infiltrator word. The first successful setup records participation.
+- Party Mode Explorer requires participation in all eleven main modes: Wombo Combo, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3 2 1, Team Challenges, Horse Race, Roulette, Impostor and Versus. Wombo Combo counts from the first dice roll (or a previous finish); Horse Race counts from starting a race and Roulette from play. The direct minigame gallery is not a separate main mode. Previously earned six- and eight-mode Explorer unlocks remain valid.
+- Versus participation is recorded when a round is generated, including rounds launched from Teams.
+- Wombo Combo Champion requires completing a game. Roulette tracks participation and winning a bet on zero. Horse Race tracks starting a race and winning with each Spanish-deck suit.
+
+### Seasonal achievements
+
+Incomplete seasonal achievements appear in the local list only within their respective calendar windows (Halloween: October 21–November 4; Christmas: December 19–31; Easter: ten days before Easter Sunday through three days after). Completed seasonal achievements remain visible all year. The displayed count and progress bar use the visible entries only; hidden partial progress is retained. Visibility follows calendar dates regardless of the event interface preference, while earning the achievements still requires the corresponding event conditions.
+
+Halloween records the four distinct jokers at reveal time: two in the Spanish deck and two in the poker deck. Merely including a joker in a shuffled deck does not count. The effective Halloween theme must be active.
+
+Christmas: Naughty or Nice? records a successful manual transfer between Santa's two teams while the Christmas theme is active.
+
+Easter Egg Hunter counts seven distinct collectibles. With event interfaces enabled during Easter, tap the language search icon (egg 1), a decoy in Wanted (egg 2), the word for “egg” in the egg-on-the-head dare (egg 3), the revealed ace of coins in the Horse Race discard pile or track (egg 4), or the yellow appearance preset (egg 5). The dare shares one collection across the board, Truth or Dare and the Android Truth or Dare widget. Collecting restores the original element and preserves its normal action. The egg-on-the-head dare restores the complete original text widget, not a separately laid-out replacement word; the Android widget reloads the same phrase and resets its scroll position. Egg 7 occupies a 10% sector next to Everyone Drinks on the fortune wheel. Landing on it collects it, shows its illustration as the result and restores the normal wheel. Egg 6 replaces the zero of the 1-2-3 countdown wherever that number is displayed, sharing collection between the standalone game, board and Android 1-2-3 widget. It does not extend the countdown or appear in the timeout dialog; the board keeps its immediate transition to that dialog. No corner eggs remain in game screens. Collection persists across restarts and Easter events on that installation.
+
+See [Appearance and event themes](event-themes.md) for seasonal dates and game rules.
+
+## Implementation and platform integration
+
+Paths are canonical and relative to `app/`. The build-time source selector materializes the appropriate implementation for each application.
+
+| Component | Responsibility |
+| --- | --- |
+| `lib/achievements/achievement_catalog.dart` | Stable keys, catalog, incremental targets and rule evaluation |
+| `lib/achievements/achievement_service.dart` | Shared local progress, deduplication and synchronization orchestration |
+| `lib/achievements/achievement_backend.dart` | Native storage and Google Play integration; `achievement_backend_web.dart` provides the Web backend |
+| `lib/achievements/achievement_progress.dart` | Shared persisted progress and migration helpers |
+| `lib/achievements/achievement_routing.dart` | Shared routing of achievement events |
+| `lib/achievements/achievement_visibility.dart` | Seasonal visibility and progress-based ordering |
+| `lib/top_bar/achievements/achievement_overlay.dart` | Localized trophy control and progress display |
+| `lib/common/easter_egg.dart` | Easter collectible placement and interaction |
+| `lib/l10n/app_*.arb` | Localized achievement titles and descriptions |
+
+Android and Android Legacy integrate Google Play Games through native configuration and a platform bridge. The trophy opens the local, seasonally filtered overlay on all platforms. Android and Android Legacy retain a separate Google Play Games button in that overlay; the external Google Play Games list is controlled by Google and is not subject to the local calendar filter. Local progress remains the basis of the app overlay. Unconfigured or invalid remote IDs are skipped; local registry consistency does not prove that remote achievements are published or synchronized. iOS and Web use local achievement tracking.
+
+Keep native achievement identifiers stable. Both Android variants now use the 35 definitive IDs from Play Console (project `648636816686`), including the seven new achievements. Maintain matching keys and types across platforms, localization files and remote configuration. Supply distinct 512 × 512 achievement icons for store configuration.
+
+## Google Play Games rewards
+
+For the reward budget, consult [Google Play Games achievements](https://developer.android.com/games/pgs/achievements) and [achievement integration](https://developer.android.com/games/pgs/integrate-achievements). The table records the configured Play Console rewards supplied on November 29, 2026: 2,000 points (200,000 XP), including 1,725 points for the 28 existing achievements and 275 for the seven new achievements. Each point equals 100 XP. No reward budget remains. The seven new achievements were still drafts and changes to existing achievements were pending publication in that snapshot; these values must not be interpreted as already live. Preserve existing remote IDs and achievement types. Future additions require reallocating points.
+
+## Synchronize Play Games translations
+
+Use the existing native ID registry and canonical UI ARBs to update localized achievement names and descriptions through the [Play Games Services Publishing API](https://developer.android.com/games/pgs/publishing/publishing-start). Enable the API and grant the service account permission to edit the game in Play Console. Keep its credentials outside the repository. From the repository root, in a Python virtual environment with google-auth[requests] installed:
+
+```sh
+python3 -m scripts.achievements.sync_translations --credentials "$GOOGLE_APPLICATION_CREDENTIALS"
+python3 -m scripts.achievements.sync_translations --credentials "$GOOGLE_APPLICATION_CREDENTIALS" --apply
+```
+
+The default operation is a read-only preview covering every locale in the [Google Play store listing language list](https://support.google.com/googleplay/android-developer/answer/9844778) plus existing remote locales. Store codes are mapped to the same device locale tags and canonical UI routing table used by screenshot capture. Native and regional ARB strings take precedence; the configured route supplies missing strings, with same-language script routes (such as pa-PK) preferred. Hong Kong uses the Cantonese catalog and Taiwan uses Traditional Chinese. The preview prints all mappings and the locales not yet present in achievements. Play Games Services may require adding languages in Game details before accepting them; store listing support does not guarantee Play Games support. Explicit `--locales` restricts the selection without deleting other translations. Missing catalogs, invalid text, duplicate localized names, exact English strings in non-English locales and mismatched achievement IDs stop the update. Run `python3 -m scripts.achievements.sync_translations --check-local` to validate all store locale translations plus Zulu without credentials or network access. Exact-string checks do not replace linguistic review.
+
+The script updates only draft text bundles, preserves other achievement configuration, skips unchanged entries and saves a local backup of the original configurations before applying changes. Both preview and apply read individual achievement configurations. Apply backs up that snapshot before writing. Before each write, it checks the editable configuration and localized values against the snapshot, ignoring response tokens, icon URLs and translation ordering, and builds the update from the freshest response. After each write the script reads the achievement again and verifies the stored text bundles, reporting missing or altered locales before continuing. Use `--show-values --locales es-419 es-US` to compare expected, draft and published strings. Updates are sequential, not atomic; rerun a preview after an interruption. No credentials or backup are committed. Review and publish the drafts in Play Console separately. No app build is needed for these server-side translations.
+
+To undo a translation synchronization, pass `--restore-backup /path/to/achievement-translations.json` to preview a named local backup, and add `--apply` to restore only the original name and description bundles (including removing locales added since the backup). The same ID checks, fresh configuration reads and pre-write backup apply. Other draft fields and achievement IDs are preserved. Do not use the global Play Console revert action to undo translations alone.
+
+## Verification
+
+Run from the repository root:
+
+```sh
+python3 -m scripts.achievements.verify_achievement_registry
+```
+
+The verifier checks that the four local catalogs match the Android registry and that the shared top-bar overlay is wired consistently. It cannot verify the live Play Console configuration, publication or XP.
+
+Run Flutter analysis and tests on every application. Test visible locked labels for standard achievements and incremental tiers whose prerequisites are incomplete, progress bars at the preceding-tier thresholds, independent incremental achievements at zero progress, unlocked labels at completion, unique and repeated discoveries, threshold boundaries, previously earned Explorer progress, local persistence, seasonal dates, revealed jokers, team transfers, Easter egg collection, language changes, accessibility and progress after reopening. Test remote sign-in and synchronization on a configured Android build before claiming Google Play Games compatibility.
+
+## Release verification
+
+Test the direct minigames gallery separately from random Versus, including its progress behavior. Local registry parity does not establish published Play Console IDs, XP, icon configuration or remote synchronization.

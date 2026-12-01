@@ -1,0 +1,571 @@
+{
+  "@@locale": "de",
+  "enterName": "Bitte gib einen Namen ein",
+  "duplicateName": "Dieser Name existiert bereits",
+  "nameTooLong": "Der Name darf nicht länger als 15 Zeichen sein",
+  "gameYoNunca": "Ich hab noch nie",
+  "gameMostLikely": "Wer würde am ehesten?",
+  "gameTerribleDecisions": "Schreckliche Entscheidungen",
+  "gameHorseRace": "Pferderennen",
+  "gameTruthDare": "Wahrheit oder Pflicht",
+  "game321Drink": "3, 2, 1... Trink!",
+  "gameDrinkRoulette": "Trink-Roulette",
+  "adultWarning": "Diese App enthält Themen für Erwachsene und Hinweise auf Alkohol. Sie ist nur für Volljährige bestimmt",
+  "addNamesHint": "Namen hinzufügen",
+  "add": "Hinzufügen",
+  "addNamesUnlockModes": "Füge Spieler hinzu, um weitere Modi, Herausforderungen und Fragen freizuschalten",
+  "discards": "Ablage",
+  "empty": "Leer",
+  "placeYourBets": "Setzt eure Einsätze!",
+  "deck": "Kartenstapel",
+  "deckCards": "{count, plural, =0{0 Karten} =1{1 Karte} other{{count} Karten}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Nochmal spielen",
+  "drawCard": "Karte ziehen",
+  "raceAboutToStart": "Das Rennen beginnt gleich!",
+  "betOnWinningHorse": "Setzt auf das Pferd, von dem ihr glaubt, dass es gewinnt",
+  "startRace": "Rennen starten",
+  "back": "Zurück",
+  "suitOros": "Münzen",
+  "suitCopas": "Kelche",
+  "suitEspadas": "Schwerter",
+  "suitBastos": "Stäbe",
+  "turnOf": "Am Zug:",
+  "drinkForEachMissing": "Trink für jede fehlende Antwort",
+  "nextPlayer": "Nächster Spieler",
+  "thoseWhoDidDrink": "Wer es getan hat oder wem es angetan wurde, trinkt! 🍻",
+  "yoNuncaUpper": "ICH HAB NOCH NIE",
+  "mostLikelyUpper": "WER WÜRDE AM EHESTEN?",
+  "whatDoYouPreferUpper": "WAS WÜRDEST DU EHER WÄHLEN?",
+  "choose": "Wähle:",
+  "truthUpper": "WAHRHEIT",
+  "dareUpper": "PFLICHT",
+  "playersLabel": "Spieler:",
+  "nextChallenge": "Nächste Aufgabe",
+  "viewTeams": "Teams anzeigen",
+  "teams": "Teams",
+  "blueTeam": "Blaues Team",
+  "redTeam": "Rotes Team",
+  "managePlayers": "Spieler verwalten",
+  "managePlayersButton": "Spieler verwalten",
+  "playerNameHint": "Spielername",
+  "currentPlayers": "Aktuelle Spieler ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Änderungen werden automatisch gespeichert",
+  "playersReady": "{count, plural, =1{1 Spieler bereit} other{{count} Spieler bereit}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Regel",
+  "cellChallengeTitle": "Aufgabe",
+  "cellGeekQuestionTitle": "Geek-Frage",
+  "everyoneAnswers": "Alle antworten",
+  "selectedPlayerDrinks": "Der ausgewählte Spieler trinkt",
+  "truthTitle": "Wahrheit",
+  "everyoneFinishesDrink": "Alle trinken ihr Glas aus!",
+  "drinkTitle": "Getränk!",
+  "cheers": "Prost 🍻",
+  "drinkActionTitle": "Trinken!",
+  "preferenceTitle": "Was würdest du eher wählen?",
+  "preferenceExplanation": "Alle antworten, die Minderheit trinkt",
+  "communistRoundContent": "KOMMUNISTISCHE RUNDE ☭, wenn ein Spieler trinken muss, trinken alle",
+  "communistRoundTitle": "KOMMUNISTISCHE RUNDE!",
+  "everyoneDrinks": "Alle trinken!",
+  "cellLabel": "Feld:",
+  "wait": "Warte...",
+  "tapDiceToRoll": "Tippe auf den Würfel,\num zu würfeln",
+  "tapAnywhereToContinue": "Tippe irgendwo, um fortzufahren",
+  "cellNumber": "Feld {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Timer starten",
+  "secondsRemaining": "Sekunden verbleibend",
+  "skipTimer": "Timer überspringen",
+  "timeUp": "Zeit abgelaufen!",
+  "continueButton": "Weiter",
+  "congratulations": "Glückwunsch!",
+  "playerWon": "{player} hat das Spiel gewonnen",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Danke fürs Spielen von Wombo Combo!",
+  "noBetsYet": "Noch keine Einsätze",
+  "myBets": "Meine Einsätze:",
+  "rouletteRed": "Rot",
+  "rouletteBlack": "Schwarz",
+  "rouletteGreen": "Grün",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Gerade",
+  "rouletteOdd": "Ungerade",
+  "rouletteFirstDozen": "1. Dutzend",
+  "rouletteSecondDozen": "2. Dutzend",
+  "rouletteThirdDozen": "3. Dutzend",
+  "rouletteColumnOne": "Spalte 1",
+  "rouletteColumnTwo": "Spalte 2",
+  "rouletteColumnThree": "Spalte 3",
+  "roulettePayoutTwoToOne": "2 zu 1",
+  "rouletteRedUpper": "ROT",
+  "rouletteBlackUpper": "SCHWARZ",
+  "rouletteEvenUpper": "GERADE",
+  "rouletteOddUpper": "UNGERADE",
+  "sipCount": "{count, plural, =1{1 Schluck} other{{count} Schlücke}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 Glas} other{{count} Gläser}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{GEWINNT 1 SCHLUCK ZUM VERTEILEN} other{GEWINNT {count} SCHLÜCKE ZUM VERTEILEN}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{TRINKT 1 SCHLUCK} other{TRINKT {count} SCHLÜCKE}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{GEWINNT 1 GLAS ZUM VERTEILEN} other{GEWINNT {count} GLÄSER ZUM VERTEILEN}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{TRINKT 1 GLAS} other{TRINKT {count} GLÄSER}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "KEINE ÄNDERUNGEN",
+  "betCount": "{count, plural, =1{1 Einsatz} other{{count} Einsätze}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Erster Spieler",
+  "previous": "Zurück",
+  "lastPlayer": "Letzter Spieler",
+  "next": "Weiter",
+  "spinRoulette": "Roulette drehen",
+  "rouletteResult": "Roulette-Ergebnis",
+  "rouletteColorResult": "Farbe: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Tippen zum Überspringen",
+  "homeWidgetFirstLaunch": "Öffne die App einmal, um das Widget zu aktivieren",
+  "bugReportTitle": "Fehler melden",
+  "bugReportTypeLabel": "Fehlertyp",
+  "bugReportCategoryTranslation": "Übersetzung",
+  "bugReportCategoryFunctionality": "Funktionalität",
+  "bugReportCategoryOther": "Sonstiges",
+  "bugReportAdditionalInfoLabel": "Zusätzliche Informationen",
+  "bugReportAdditionalInfoHint": "Was ist passiert? Was hättest du erwartet?",
+  "bugReportDiagnosticsNote": "Technische Daten des aktuellen Bildschirms werden automatisch beigefügt. Spielernamen werden nicht übermittelt.",
+  "bugReportSend": "Bericht senden",
+  "bugReportSending": "Wird gesendet…",
+  "bugReportSent": "Bericht erfolgreich gesendet",
+  "bugReportSendFailedCopied": "Senden fehlgeschlagen. Der Bericht wurde in die Zwischenablage kopiert.",
+  "bugReportSendFailed": "Bericht konnte nicht gesendet werden",
+  "supportOnlineProjects": "Du kannst mir helfen, meine Projekte online zu halten!",
+  "supportOtherProjects": "Andere Projekte",
+  "enableDarkMode": "Dunkelmodus aktivieren",
+  "disableDarkMode": "Dunkelmodus deaktivieren",
+  "fortuneWheel": "Glücksrad",
+  "versusTextVersus": "Versus",
+  "versusTextStart": "Starten",
+  "versusTextBetPrompt": "Wer wird gewinnen? Gebt eure Tipps ab!",
+  "versusTextTicTacToeInfo": "Spielt abwechselnd. Wer drei in einer Reihe hat, gewinnt.",
+  "versusTextCell": "Feld",
+  "versusTextEmptyCell": "leer",
+  "versusTextCard": "Karte",
+  "versusTextFaceDown": "verdeckt",
+  "versusTextMatched": "Paar gefunden",
+  "versusTextHeart": "Herz",
+  "versusTextCoin": "Münze",
+  "versusTextDiamond": "Diamant",
+  "versusTextClover": "Kleeblatt",
+  "versusTextCrown": "Krone",
+  "versusTextSpade": "Pik",
+  "versusTextUp": "Hoch",
+  "versusTextDown": "Runter",
+  "versusTextPongField": "Vertikales Pong. Bewege den oberen oder unteren Schläger seitlich.",
+  "versusTextRockPaper": "Schere, Stein, Papier",
+  "versusTextOddsEvens": "Gerade oder ungerade",
+  "versusTextTicTacToe": "Tic-Tac-Toe",
+  "versusTextPong": "Retro-Pong",
+  "versusTextMemory": "Memory",
+  "versusTextThumbWar": "Daumenringen",
+  "versusTextStaring": "Blickduell",
+  "versusTextHighFive": "Reaktionsduell",
+  "versusTextRockPaperInfo": "Zeigt auf drei Schere, Stein oder Papier. Wer zweimal gewinnt, siegt.",
+  "versusTextOddsEvensInfo": "Wählt gerade oder ungerade und zeigt gleichzeitig 0 bis 5 Finger. Zählt die Summe.",
+  "versusTextThumbWarInfo": "Verschränkt die Hände und haltet den gegnerischen Daumen drei Sekunden fest.",
+  "versusTextStaringInfo": "Seht euch in die Augen. Wer zuerst blinzelt oder lacht, verliert.",
+  "versusTextHighFiveInfo": "Versucht, die Hand des anderen zu berühren, bevor sie weggezogen wird. Tauscht die Rollen.",
+  "versusTextTurn": "Am Zug:",
+  "versusTextWins": "gewinnt!",
+  "versusTextDraw": "Unentschieden!",
+  "versusTextMemoryInfo": "Findet die Paare. Wer ein Paar findet, ist erneut am Zug.",
+  "versusTextPongInfo": "Jeder steuert den Schläger an seinem Handyende. Wer zuerst 3 Punkte hat, gewinnt.",
+  "versusTextAgain": "Erneut spielen",
+  "versusTextAtLeastTwo": "Fügt mindestens zwei Spieler für Versus hinzu.",
+  "versusTextClose": "Schließen",
+  "versusTextLeft": "Links",
+  "versusTextRight": "Rechts",
+  "versusTextPoker": "Fünf-Karten-Poker",
+  "versusTextPokerIntro": "Jeder erhält fünf Karten und darf bis zu drei tauschen. Die beste Hand gewinnt.",
+  "versusTextPokerPass": "Gib das Handy an den genannten Spieler.",
+  "versusTextPokerReveal": "Meine Karten zeigen",
+  "versusTextPokerSelection": "Wähle bis zu drei Karten.",
+  "versusTextPokerDraw": "Hand bestätigen",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedInfo": "Finde die 3 Zielbilder unter 35 bewegten Bildern in deinem Feld. Wer zuerst alle 3 findet, gewinnt. Nach 20 Sekunden gewinnt die höhere Punktzahl; bei Gleichstand ist es unentschieden.",
+  "versusTextWantedFind": "Finde",
+  "versusTextArmWrestle": "Armdrücken",
+  "versusTextArmWrestleInfo": "Stützt die Ellbogen auf einen stabilen Tisch und drückt die Hand des anderen nach unten. Hört bei Schmerzen sofort auf.",
+  "versusTextTapRace": "Tipp-Duell",
+  "versusTextTapRaceInfo": "Beide tippen 10 Sekunden lang so oft wie möglich auf ihre eigene Schaltfläche. Die höhere Punktzahl gewinnt.",
+  "versusTextTap": "TIPP!",
+  "versusTextTrafficLight": "Ampel",
+  "versusTextTrafficLightInfo": "Wartet auf Grün und tippt dann auf euren Knopf. Wer bei Rot tippt, hat einen Fehlstart und verliert. Die schnellste Reaktion gewinnt.",
+  "versusTextLightWait": "WARTEN",
+  "versusTextLightNow": "LOS!",
+  "versusTextLightPress": "TIPP!",
+  "versusTextLightFalseStart": "Fehlstart",
+  "versusTextLightNoReaction": "Keine Reaktion",
+  "versusTextLightFinished": "Beendet",
+  "versusTextPerfectTimer": "Perfekte Stoppuhr",
+  "versusTextPerfectTimerInfo": "Jeder versucht, die unsichtbare Stoppuhr möglichst genau bei 5,000 Sekunden anzuhalten. Reicht das Handy weiter.",
+  "versusTextClockPass": "Gib das Handy an",
+  "versusTextClockStart": "Stoppuhr starten",
+  "versusTextClockStop": "STOPP!",
+  "versusTextClockTarget": "Ziel: 5,000 s",
+  "versusTextClockRunning": "Die Zeit ist verborgen. Halte so nah wie möglich bei fünf Sekunden an.",
+  "versusTextDanceDuel": "Tanzduell",
+  "versusTextDanceDuelInfo": "Tanzt beide 20 Sekunden lang zum Rhythmus der Gruppe. Die anderen bestimmen, wer gewinnt.",
+  "versusTextHigherLower": "Höher oder tiefer",
+  "versusTextHigherLowerInfo": "Spielt nacheinander. Jeder tippt fünfmal, ob die nächste Karte höher oder tiefer ist. Das Ass zählt als höchste Karte.",
+  "versusTextHigher": "Höher",
+  "versusTextLower": "Tiefer",
+  "versusTextHigherPass": "Gib das Handy an",
+  "versusTextHigherReady": "Meine Karte zeigen",
+  "versusTextHigherProgress": "Vorhersage",
+  "versusTextHigherCorrect": "Richtig!",
+  "versusTextHigherWrong": "Leider falsch!",
+  "versusTextHigherContinue": "Nächste Karte",
+  "versusTextCardMatch": "Gleiche Karten",
+  "versusTextCardMatchInfo": "Seht euch 20 Sekunden lang zwei Karten an. Haben sie denselben Wert, tippt vor eurem Gegner. Der erste richtige Tipp bringt 1 Punkt; ein Tipp bei verschiedenen Werten kostet 1 Punkt. Die höchste Punktzahl gewinnt.",
+  "versusTextCardMatchTap": "GLEICH!",
+  "versusTextCardMatchRound": "Paar",
+  "versusTextCardMatchCorrect": "Richtig! +1",
+  "versusTextCardMatchFalse": "Falsch! -1",
+  "versusTextPrecision": "Präzision",
+  "versusTextPrecisionInfo": "Beide stoppen ihren bewegten Marker möglichst nah an der Mitte. Ihr habt jeweils 3 Versuche und insgesamt 15 Sekunden. Pro Versuch gibt es bis zu 100 Punkte. Die höchste Punktzahl gewinnt.",
+  "versusTextPrecisionPoints": "Punkte",
+  "versusTextPrecisionTarget": "Stoppe den Marker in der Mitte",
+  "versusTextPrecisionStop": "STOPP!",
+  "versusTextPrecisionLast": "Letzter Versuch",
+  "versusTextPrecisionAttempt": "Versuch",
+  "versusTextFashionShow": "Laufsteg-Duell",
+  "versusTextFashionShowInfo": "Zeigt nacheinander euren originellsten Laufsteg-Auftritt. Ihr habt je bis zu 20 Sekunden. Die Gruppe wählt den Gewinner.",
+  "versusTextSquatDuel": "Kniebeugen-Duell",
+  "versusTextSquatDuelInfo": "Macht in 20 Sekunden möglichst viele kontrollierte Kniebeugen. Nur vollständige Wiederholungen zählen. Wer mehr schafft, gewinnt. Hört bei Schmerzen auf.",
+  "versusTextPushUpDuel": "Liegestütz-Duell",
+  "versusTextPushUpDuelInfo": "Macht in 20 Sekunden möglichst viele kontrollierte Liegestütze. Nur vollständige Wiederholungen zählen. Wer mehr schafft, gewinnt. Hört bei Schmerzen auf.",
+  "versusTextJokeDuel": "Schlechte-Witze-Duell",
+  "versusTextJokeDuelInfo": "Erzählt abwechselnd schlechte Witze, ohne zu lachen. Wer zuerst lacht, verliert. Lacht niemand, wählt die Gruppe den lustigsten Witz.",
+  "versusTextFlexibilityDuel": "Beweglichkeitsduell",
+  "versusTextFlexibilityDuelInfo": "Versucht, mit gestreckten Knien die Zehen zu berühren. Wer ohne Überdehnung weiter kommt, gewinnt.",
+  "versusTextParanormalStoryDuel": "Paranormale Geschichten",
+  "versusTextParanormalStoryDuelInfo": "Beide erzählen ihre ungewöhnlichste paranormale oder geheimnisvolle Geschichte. Die Gruppe wählt die beeindruckendste.",
+  "versusTextTwerkDuel": "Twerk-Duell",
+  "versusTextTwerkDuelInfo": "Zeigt beide einen kurzen Twerk-Tanz. Die Gruppe wählt den originellsten Auftritt; die Teilnahme ist freiwillig.",
+  "versusTextObjectFlirtDuel": "Objekt-Charme-Duell",
+  "versusTextObjectFlirtDuelInfo": "Macht einem Gegenstand wie einer Lampe oder einem Kissen ein kreatives, lustiges Kompliment. Die Gruppe wählt den witzigsten Auftritt.",
+  "versusTextFloorRaceDuel": "Bodenrennen",
+  "versusTextFloorRaceDuelInfo": "Legt euch auf einen freien, sicheren Boden, mit geschlossenen Beinen und den Armen am Körper. Bewegt euch ohne Aufstehen bis zum nahen Ziel.",
+  "versusTextTeamsRepresentative": "Jedes Team wählt einen Vertreter für einen Wettkampf in ****",
+  "versusTextTeamsSelectRepresentative": "Wählt einen Vertreter aus jedem Team",
+  "versusTextCardRank": "Wert",
+  "versusTextAssetError": "Die Kartenbilder konnten nicht geladen werden.",
+  "versusTextWantedItem": "Bewegtes Bild",
+  "versusTextVs": "VS",
+  "achievementsTitle": "Erfolge",
+  "achievementsRefreshProgress": "Fortschritt aktualisieren",
+  "achievementsLoadError": "Der Fortschritt konnte nicht geladen werden.",
+  "achievementsCount": "{completed} von {total} Erfolgen freigeschaltet",
+  "achievementsUnlocked": "Entsperrt",
+  "achievementsLocked": "Gesperrt",
+  "achievementsPlayUnavailable": "Google Play Games ist nicht verfügbar. Ihre Erfolge können Sie hier einsehen.",
+  "supportOpenLinkFailed": "Der Link konnte nicht geöffnet werden.",
+  "supportProjectTooltip": "Unterstützen Sie das Projekt",
+  "privacyOptionsTooltip": "Datenschutzoptionen",
+  "volumeTooltip": "Lautstärke",
+  "gameBoardNotConfigured": "Fehler: Karte nicht konfiguriert",
+  "webLoadGamesFailed": "Spiele konnten nicht geladen werden. Überprüfen Sie Ihre Verbindung.",
+  "appStartupFailed": "Wombo Combo konnte nicht gestartet werden.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regelwerk",
+  "achievementDescription_wombo_combo_rulebook": "Entdecken Sie jede Regel.",
+  "achievementTitle_team_challenge_champion": "Meister der Teamherausforderungen",
+  "achievementDescription_team_challenge_champion": "Entdecken Sie jede Teamherausforderung.",
+  "achievementTitle_terrible_decisions_expert": "Experte für schreckliche Entscheidungen",
+  "achievementDescription_terrible_decisions_expert": "Entdecken Sie jede schreckliche Entscheidung.",
+  "achievementTitle_truth_seeker": "Wahrheit oder Pflicht: Wahrheitssucher",
+  "achievementDescription_truth_seeker": "Entdecken Sie jede Wahrheit.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo-Kenner",
+  "achievementDescription_wombo_combo_geek": "Entdecken Sie jede Geek-Frage.",
+  "achievementTitle_most_likely_legend": "Höchstwahrscheinlich Legende",
+  "achievementDescription_most_likely_legend": "Entdecken Sie jede höchstwahrscheinliche Eingabeaufforderung.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Von unten nach oben",
+  "achievementDescription_wombo_combo_bottoms_up": "Entdecken Sie jede Trinkaufforderung.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo-Meister",
+  "achievementDescription_wombo_combo_champion": "Beende ein Wombo Combo-Spiel.",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Platzieren Sie Ihre Einsätze",
+  "achievementDescription_roulette_place_your_bets": "Spielen Sie einmal Roulette.",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Meister des Glücksspiels",
+  "achievementDescription_roulette_master_of_gambling": "Gewinnen Sie eine Roulette-Wette auf Null.",
+  "achievementTitle_daredevil_100": "Wahrheit oder Pflicht: Draufgänger",
+  "achievementDescription_daredevil_100": "Entdecken Sie 100 Wagnisse.",
+  "achievementTitle_daredevil_all": "Wahrheit oder Pflicht: Draufgänger II",
+  "achievementDescription_daredevil_all": "Entdecken Sie jede Herausforderung.",
+  "achievementTitle_countdown_100": "3 2 1 Getränk: Anfänger",
+  "achievementDescription_countdown_100": "Entdecke 100 Aussagen aus 3 2 1.",
+  "achievementTitle_countdown_300": "3 2 1 Getränk: Experte",
+  "achievementDescription_countdown_300": "Entdecke 300 Aussagen aus 3 2 1.",
+  "achievementTitle_countdown_all": "3 2 1 Getränk: Legende",
+  "achievementDescription_countdown_all": "Entdecke alle Aussagen aus 3 2 1.",
+  "achievementTitle_never_100": "Ich habe es noch nie getan: Anfänger",
+  "achievementDescription_never_100": "Entdecken Sie 100 Aufforderungen, die ich noch nie gemacht habe.",
+  "achievementTitle_never_300": "Habe ich noch nie: Normal",
+  "achievementDescription_never_300": "Entdecken Sie 300 „Ich habe noch nie“-Eingabeaufforderungen.",
+  "achievementTitle_never_500": "Habe ich noch nie: Experte",
+  "achievementDescription_never_500": "Entdecken Sie 500 „Ich habe noch nie“-Eingabeaufforderungen.",
+  "achievementTitle_never_all": "Habe ich noch nie: Legende",
+  "achievementDescription_never_all": "Entdecken Sie alle „Ich habe noch nie“-Eingabeaufforderungen.",
+  "achievementTitle_horse_race_played": "Pferderennen: Startlinie",
+  "achievementDescription_horse_race_played": "Starten Sie ein Pferderennen.",
+  "achievementTitle_horse_race_four_suits": "Pferderennen: Vier Anzüge",
+  "achievementDescription_horse_race_four_suits": "Gewinnen Sie mit jeder der vier Farben.",
+  "achievementTitle_generic_never_played": "Das habe ich noch nie: Erste Runde",
+  "achievementDescription_generic_never_played": "Spielen Sie „Ich hab noch nie“.",
+  "achievementTitle_generic_most_likely_played": "Höchstwahrscheinlich: Erste Wahl",
+  "achievementDescription_generic_most_likely_played": "Spielen Sie höchstwahrscheinlich.",
+  "achievementTitle_generic_terrible_played": "Schreckliche Entscheidungen: Schwierige Wahl",
+  "achievementDescription_generic_terrible_played": "Spielen Sie schreckliche Entscheidungen.",
+  "achievementTitle_generic_truth_dare_played": "Wahrheit oder Pflicht: Ihr Zug",
+  "achievementDescription_generic_truth_dare_played": "Spielen Sie Wahrheit oder Pflicht.",
+  "achievementTitle_generic_321_played": "3 2 1 Getränk: Countdown gestartet",
+  "achievementDescription_generic_321_played": "Spielen Sie 3 2 1.",
+  "achievementTitle_generic_teams_played": "Teamherausforderungen: Teamplayer",
+  "achievementDescription_generic_teams_played": "Spielen Sie Team-Herausforderungen.",
+  "achievementTitle_generic_all_played": "Partymodus-Explorer",
+  "achievementDescription_generic_all_played": "Entdecke alle Spielmodi.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRegular": "Normal",
+  "impostorTextUndercover": "Undercover",
+  "impostorTextImpostor": "Impostor",
+  "impostorTextSetUpGame": "Spiel einrichten",
+  "impostorTextPlayerCount": "{count} Spieler",
+  "impostorTextRoleLimits": "Impostoren: weniger als die Hälfte. Impostoren und Undercover-Spieler zusammen: höchstens die Hälfte aller Spieler.",
+  "impostorTextAtLeastThree": "Es werden mindestens 3 Spieler benötigt.",
+  "impostorTextImpostorCounter": "Impostoren (ohne Wort)",
+  "impostorTextUndercoverCounter": "Undercover-Spieler (ähnliches Wort)",
+  "impostorTextUndercoverInfo": "Der Undercover-Spieler erhält ein anderes Wort und weiß nicht, dass er undercover ist.",
+  "impostorTextKeyWords": "Schlüsselwörter",
+  "impostorTextKeyWordsInfo": "Höchstens ein Schlüsselwort je zwei normale Spieler (bis zu drei). Die Wörter werden verteilt: Jeder Spieler erhält nur eine Karte.",
+  "impostorTextSecretVoting": "Geheime Abstimmung",
+  "impostorTextSecretVotingInfo": "Jeder Spieler stimmt geheim ab.",
+  "impostorTextMultipleRounds": "Mehrere Abstimmungsrunden",
+  "impostorTextMultipleRoundsInfo": "Wiederholt die Abstimmung, bis alle Impostoren gefunden wurden oder sie genauso zahlreich sind wie die übrigen Spieler.",
+  "impostorTextStartGame": "Spiel starten",
+  "impostorTextBeginDiscussion": "Diskussion beginnen",
+  "impostorTextNextPlayer": "Nächster Spieler",
+  "impostorTextPassTo": "Weitergeben an",
+  "impostorTextSecretCard": "Deine geheime Karte",
+  "impostorTextHideCard": "Karte verbergen",
+  "impostorTextRevealCard": "Karte aufdecken",
+  "impostorTextImpostorCard": "Du bist der Impostor. Lass dir nichts anmerken!",
+  "impostorTextRoundNumber": "Runde {round}",
+  "impostorTextTimeToGiveClues": "Zeit für Hinweise!",
+  "impostorTextFirstToSpeak": "Spricht zuerst",
+  "impostorTextDescribeWords": "Beschreibt die Wörter, ohne sie direkt zu nennen. Findet heraus, wer nur so tut.",
+  "impostorTextStartSecretVoting": "Geheime Abstimmung starten",
+  "impostorTextManualVotingInfo": "Entscheidet selbst, wie ihr abstimmt. Die App erfasst diese Stimmen nicht.",
+  "impostorTextFinishRevealRoles": "Beenden und Rollen aufdecken",
+  "impostorTextPassVoter": "Gib das Gerät an die abstimmende Person weiter. Niemand sonst darf ihre Wahl sehen.",
+  "impostorTextShowCandidates": "Kandidaten anzeigen",
+  "impostorTextChooseElimination": "Wähle, wer ausscheidet. Du darfst nicht für dich selbst stimmen.",
+  "impostorTextConfirmVote": "Stimme bestätigen",
+  "impostorTextVotingResults": "Abstimmungsergebnis",
+  "impostorTextVotesCount": "{count} Stimmen",
+  "impostorTextVotingTie": "Unentschieden: Niemand scheidet aus.",
+  "impostorTextEliminatedPlayer": "Ausgeschiedener Spieler",
+  "impostorTextRoleValue": "Rolle: {role}",
+  "impostorTextVoteAgain": "Erneut abstimmen",
+  "impostorTextNextRound": "Nächste Runde",
+  "impostorTextSeeFinalResult": "Endergebnis anzeigen",
+  "impostorTextAllImpostorsFound": "Alle Impostoren wurden gefunden!",
+  "impostorTextImpostorsWin": "Die Impostoren sind genauso zahlreich wie die übrigen Spieler oder in der Überzahl.",
+  "impostorTextVotingComplete": "Die Abstimmung ist abgeschlossen.",
+  "impostorTextGameOver": "Spiel beendet",
+  "impostorTextEveryonesRoles": "Rollen aller Spieler",
+  "impostorTextNewGame": "Neues Spiel",
+  "impostorTextStartError": "Das Spiel konnte nicht gestartet werden. Überprüfe die Einstellungen.",
+  "gameImpostor": "Impostor",
+  "gameWomboCombo": "Wombo Combo",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: Etappe {position} von {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Jeder Spieler erhält zwei Karten. Ziehe weitere Karten oder bleibe stehen. Die höchste Summe bis 21 gewinnt.",
+  "versusTextBlackjackHit": "Karte ziehen",
+  "versusTextBlackjackStand": "Stehen bleiben",
+  "versusTextDiceDuel": "Würfelduell",
+  "versusTextDiceDuelInfo": "Jeder Spieler würfelt einmal. Die höhere Zahl gewinnt; bei Gleichstand ist es unentschieden.",
+  "versusTextDiceRoll": "Würfeln",
+  "equiposMode": "Teams",
+  "impostorTextHideBeforePass": "Verbirg die Karte, bevor du das Gerät weitergibst.",
+  "impostorTextTapCardPrivately": "Tippe auf die Karte, um sie nur für dich aufzudecken.",
+  "impostorTextTapToReveal": "Zum Aufdecken tippen",
+  "achievementTitle_generic_impostor_played": "Impostor: Unter Verdacht",
+  "achievementDescription_generic_impostor_played": "Spiele einmal Impostor.",
+  "achievementTitle_generic_versus_played": "Versus: Erstes Duell",
+  "achievementDescription_generic_versus_played": "Spiele einmal Versus.",
+  "achievementTitle_impostor_100": "Impostor: Meister der Täuschung",
+  "achievementDescription_impostor_100": "Entdecke 100 verschiedene Wörter der Zivilisten in Impostor.",
+  "achievementTitle_impostor_all": "Impostor: Legende",
+  "achievementDescription_impostor_all": "Entdecke alle Wörter der Zivilisten in Impostor.",
+  "achievementTitle_halloween_jokers": "Die vier Joker der Apokalypse",
+  "achievementDescription_halloween_jokers": "Entdecke alle vier Halloween-Joker aus beiden Kartenspielen.",
+  "achievementTitle_christmas_list_switch": "Weihnachten: Von einer Liste zur anderen",
+  "achievementDescription_christmas_list_switch": "Wechsle mit einem Spieler während Weihnachten zwischen den Listen der braven und unartigen Kinder des Weihnachtsmanns.",
+  "achievementTitle_easter_eggs": "Ostern: Eiersuche",
+  "achievementDescription_easter_eggs": "Finde alle sieben versteckten Ostereier.",
+  "achievementEasterEgg": "Verstecktes Osterei",
+  "supportLicenses": "Lizenzen ansehen"
+}

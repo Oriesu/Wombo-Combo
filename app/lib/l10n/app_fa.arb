@@ -1,0 +1,571 @@
+{
+  "@@locale": "fa",
+  "enterName": "لطفاً یک اسم وارد کن",
+  "duplicateName": "این اسم از قبل وجود دارد",
+  "nameTooLong": "اسم نمی‌تواند بیشتر از ۱۵ نویسه باشد",
+  "gameYoNunca": "من هیچ‌وقت...",
+  "gameMostLikely": "کی بیشتر احتمال داره...؟",
+  "gameTerribleDecisions": "انتخاب‌های وحشتناک",
+  "gameHorseRace": "مسابقه اسب‌دوانی",
+  "gameTruthDare": "حقیقت یا جرئت",
+  "game321Drink": "۳، ۲، ۱... بنوش!",
+  "gameDrinkRoulette": "رولت نوشیدنی",
+  "adultWarning": "این برنامه شامل موضوعات بزرگسالانه و اشاره به الکل است و فقط برای بزرگسالان در نظر گرفته شده",
+  "addNamesHint": "اسم‌ها را اضافه کن",
+  "add": "اضافه کن",
+  "addNamesUnlockModes": "برای باز کردن حالت‌ها، چالش‌ها و پرسش‌های بیشتر، بازیکن اضافه کن",
+  "discards": "کارت‌های دورریخته",
+  "empty": "خالی",
+  "placeYourBets": "شرط‌هایتان را ببندید!",
+  "deck": "دسته کارت",
+  "deckCards": "{count, plural, =0{۰ کارت} =1{۱ کارت} other{{count} کارت}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "دوباره بازی کن",
+  "drawCard": "کارت بکش",
+  "raceAboutToStart": "مسابقه داره شروع می‌شه!",
+  "betOnWinningHorse": "روی اسبی شرط ببند که فکر می‌کنی برنده می‌شه",
+  "startRace": "شروع مسابقه",
+  "back": "برگشت",
+  "suitOros": "سکه‌ها",
+  "suitCopas": "جام‌ها",
+  "suitEspadas": "شمشیرها",
+  "suitBastos": "چماق‌ها",
+  "turnOf": "نوبت:",
+  "drinkForEachMissing": "برای هر موردی که کم آوردی بنوش",
+  "nextPlayer": "بازیکن بعدی",
+  "thoseWhoDidDrink": "کسانی که این کار را کرده‌اند یا این کار با آن‌ها شده است، می‌نوشند! 🍻",
+  "yoNuncaUpper": "من هیچ‌وقت...",
+  "mostLikelyUpper": "کی بیشتر احتمال داره...؟",
+  "whatDoYouPreferUpper": "کدوم رو ترجیح می‌دی؟",
+  "choose": "انتخاب کن:",
+  "truthUpper": "حقیقت",
+  "dareUpper": "جرئت",
+  "playersLabel": "بازیکن‌ها:",
+  "nextChallenge": "چالش بعدی",
+  "viewTeams": "دیدن تیم‌ها",
+  "teams": "تیم‌ها",
+  "blueTeam": "تیم آبی",
+  "redTeam": "تیم قرمز",
+  "managePlayers": "مدیریت بازیکن‌ها",
+  "managePlayersButton": "مدیریت بازیکن‌ها",
+  "playerNameHint": "اسم بازیکن",
+  "currentPlayers": "بازیکن‌های فعلی ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "تغییرات خودکار ذخیره می‌شوند",
+  "playersReady": "{count, plural, =1{۱ بازیکن آماده} other{{count} بازیکن آماده}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "قانون",
+  "cellChallengeTitle": "چالش",
+  "cellGeekQuestionTitle": "سؤال گیکی",
+  "everyoneAnswers": "همه جواب می‌دهند",
+  "selectedPlayerDrinks": "بازیکن انتخاب‌شده می‌نوشد",
+  "truthTitle": "حقیقت",
+  "everyoneFinishesDrink": "همه نوشیدنی‌شان را تمام می‌کنند!",
+  "drinkTitle": "بنوش!",
+  "cheers": "به سلامتی 🍻",
+  "drinkActionTitle": "بزن بالا!",
+  "preferenceTitle": "کدوم رو ترجیح می‌دی؟",
+  "preferenceExplanation": "همه جواب می‌دهند؛ اقلیت می‌نوشد",
+  "communistRoundContent": "دور کمونیستی ☭: اگر یک بازیکن باید بنوشد، همه می‌نوشند",
+  "communistRoundTitle": "دور کمونیستی!",
+  "everyoneDrinks": "همه می‌نوشند!",
+  "cellLabel": "خانه:",
+  "wait": "صبر کن...",
+  "tapDiceToRoll": "برای انداختن،\nروی تاس بزن",
+  "tapAnywhereToContinue": "برای ادامه هرجا خواستی بزن",
+  "cellNumber": "خانه {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "شروع تایمر",
+  "secondsRemaining": "ثانیه باقی مانده",
+  "skipTimer": "رد کردن تایمر",
+  "timeUp": "وقت تموم شد!",
+  "continueButton": "ادامه",
+  "congratulations": "تبریک!",
+  "playerWon": "{player} بازی را برد",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "ممنون که Wombo Combo بازی کردید!",
+  "noBetsYet": "هنوز شرطی نیست",
+  "myBets": "شرط‌های من:",
+  "rouletteRed": "قرمز",
+  "rouletteBlack": "سیاه",
+  "rouletteGreen": "سبز",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "زوج",
+  "rouletteOdd": "فرد",
+  "rouletteFirstDozen": "دوجین اول",
+  "rouletteSecondDozen": "دوجین دوم",
+  "rouletteThirdDozen": "دوجین سوم",
+  "rouletteColumnOne": "ستون ۱",
+  "rouletteColumnTwo": "ستون ۲",
+  "rouletteColumnThree": "ستون ۳",
+  "roulettePayoutTwoToOne": "۲ به ۱",
+  "rouletteRedUpper": "قرمز",
+  "rouletteBlackUpper": "سیاه",
+  "rouletteEvenUpper": "زوج",
+  "rouletteOddUpper": "فرد",
+  "sipCount": "{count, plural, =1{۱ جرعه} other{{count} جرعه}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{۱ لیوان} other{{count} لیوان}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{۱ جرعه برای پخش کردن می‌بری} other{{count} جرعه برای پخش کردن می‌بری}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{۱ جرعه بنوش} other{{count} جرعه بنوش}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{۱ لیوان برای پخش کردن می‌بری} other{{count} لیوان برای پخش کردن می‌بری}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{۱ لیوان بنوش} other{{count} لیوان بنوش}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "بدون تغییر",
+  "betCount": "{count, plural, =1{۱ شرط} other{{count} شرط}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "بازیکن اول",
+  "previous": "قبلی",
+  "lastPlayer": "بازیکن آخر",
+  "next": "بعدی",
+  "spinRoulette": "چرخاندن رولت",
+  "rouletteResult": "نتیجه رولت",
+  "rouletteColorResult": "رنگ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "برای رد کردن بزن",
+  "homeWidgetFirstLaunch": "برای فعال کردن ویجت، برنامه را یک بار باز کن",
+  "bugReportTitle": "گزارش خطا",
+  "bugReportTypeLabel": "نوع خطا",
+  "bugReportCategoryTranslation": "ترجمه",
+  "bugReportCategoryFunctionality": "عملکرد",
+  "bugReportCategoryOther": "سایر",
+  "bugReportAdditionalInfoLabel": "اطلاعات تکمیلی",
+  "bugReportAdditionalInfoHint": "چه اتفاقی افتاد؟ انتظار داشتید چه اتفاقی بیفتد؟",
+  "bugReportDiagnosticsNote": "اطلاعات فنی صفحه فعلی به‌طور خودکار اضافه می‌شود. نام بازیکنان اضافه نمی‌شود.",
+  "bugReportSend": "ارسال گزارش",
+  "bugReportSending": "در حال ارسال…",
+  "bugReportSent": "گزارش با موفقیت ارسال شد",
+  "bugReportSendFailedCopied": "ارسال نشد. گزارش در کلیپ‌بورد کپی شد.",
+  "bugReportSendFailed": "گزارش ارسال نشد",
+  "supportOnlineProjects": "می‌توانید به من کمک کنید پروژه‌هایم را آنلاین نگه دارم!",
+  "supportOtherProjects": "پروژه‌های دیگر",
+  "enableDarkMode": "فعال کردن حالت تاریک",
+  "disableDarkMode": "غیرفعال کردن حالت تاریک",
+  "fortuneWheel": "چرخ شانس",
+  "achievementsTitle": "دستاوردها",
+  "achievementsRefreshProgress": "پیشرفت را تازه کنید",
+  "achievementsLoadError": "پیشرفت بارگیری نشد.",
+  "achievementsCount": "{completed} از {total} قفل شده است",
+  "achievementsUnlocked": "قفل باز شد",
+  "achievementsLocked": "قفل شده است",
+  "achievementsPlayUnavailable": "Google Play Games در دسترس نیست. شما می توانید دستاوردهای خود را در اینجا مشاهده کنید.",
+  "supportOpenLinkFailed": "لینک باز نشد",
+  "supportProjectTooltip": "از پروژه حمایت کنید",
+  "privacyOptionsTooltip": "گزینه های حفظ حریم خصوصی",
+  "volumeTooltip": "حجم",
+  "gameBoardNotConfigured": "خطا: برد پیکربندی نشده است",
+  "webLoadGamesFailed": "بازی ها بارگیری نشد. اتصال خود را بررسی کنید.",
+  "appStartupFailed": "شروع نشد Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo آیین نامه",
+  "achievementDescription_wombo_combo_rulebook": "هر قانون را کشف کنید.",
+  "achievementTitle_team_challenge_champion": "قهرمان چالش تیمی",
+  "achievementDescription_team_challenge_champion": "هر چالش تیمی را کشف کنید.",
+  "achievementTitle_terrible_decisions_expert": "کارشناس تصمیمات وحشتناک",
+  "achievementDescription_terrible_decisions_expert": "هر تصمیم وحشتناکی را کشف کنید.",
+  "achievementTitle_truth_seeker": "حقیقت یا جرات: حقیقت جو",
+  "achievementDescription_truth_seeker": "هر حقیقتی را کشف کنید.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo گیک",
+  "achievementDescription_wombo_combo_geek": "هر سوال گیک را کشف کنید.",
+  "achievementTitle_most_likely_legend": "به احتمال زیاد افسانه",
+  "achievementDescription_most_likely_legend": "هر درخواست محتمل را کشف کنید.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: پایین به بالا",
+  "achievementDescription_wombo_combo_bottoms_up": "هر دستور نوشیدن را کشف کنید.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo قهرمان",
+  "achievementDescription_wombo_combo_champion": "یک بازی Wombo Combo را تمام کنید.",
+  "achievementTitle_roulette_place_your_bets": "رولت: شرط بندی کنید",
+  "achievementDescription_roulette_place_your_bets": "یکبار رولت بازی کنید",
+  "achievementTitle_roulette_master_of_gambling": "رولت: استاد قمار",
+  "achievementDescription_roulette_master_of_gambling": "برنده شرط رولت روی صفر.",
+  "achievementTitle_daredevil_100": "حقیقت یا جرات: جسور",
+  "achievementDescription_daredevil_100": "100 جرات را کشف کنید.",
+  "achievementTitle_daredevil_all": "حقیقت یا جرات: جسور II",
+  "achievementDescription_daredevil_all": "هر جرأتی را کشف کنید.",
+  "achievementTitle_countdown_100": "3 2 1 نوشیدنی: تازه کار",
+  "achievementDescription_countdown_100": "100 فرمان شمارش معکوس را کشف کنید.",
+  "achievementTitle_countdown_300": "3 2 1 نوشیدنی: متخصص",
+  "achievementDescription_countdown_300": "300 فرمان شمارش معکوس را کشف کنید.",
+  "achievementTitle_countdown_all": "3 2 1 نوشیدنی: افسانه",
+  "achievementDescription_countdown_all": "هر اعلان شمارش معکوس را کشف کنید.",
+  "achievementTitle_never_100": "هرگز من هرگز: تازه کار",
+  "achievementDescription_never_100": "کشف 100 درخواست هرگز هرگز.",
+  "achievementTitle_never_300": "هرگز من هرگز: منظم",
+  "achievementDescription_never_300": "کشف 300 هرگز هرگز من هرگز.",
+  "achievementTitle_never_500": "هرگز من هرگز: متخصص",
+  "achievementDescription_never_500": "کشف 500 درخواست هرگز من هرگز.",
+  "achievementTitle_never_all": "هرگز من هرگز: افسانه",
+  "achievementDescription_never_all": "هر درخواست هرگز هرگز را کشف کنید.",
+  "achievementTitle_horse_race_played": "مسابقه اسب: خط شروع",
+  "achievementDescription_horse_race_played": "یک مسابقه اسب دوانی را شروع کنید.",
+  "achievementTitle_horse_race_four_suits": "مسابقه اسب: چهار لباس",
+  "achievementDescription_horse_race_four_suits": "با هر چهار کت و شلوار برنده شوید.",
+  "achievementTitle_generic_never_played": "هرگز من هرگز: دور اول",
+  "achievementDescription_generic_never_played": "بازی «من هیچ‌وقت...» را انجام دهید.",
+  "achievementTitle_generic_most_likely_played": "به احتمال زیاد: اولین انتخاب",
+  "achievementDescription_generic_most_likely_played": "به احتمال زیاد بازی کنید.",
+  "achievementTitle_generic_terrible_played": "تصمیمات وحشتناک: انتخاب سخت",
+  "achievementDescription_generic_terrible_played": "بازی Terible Decisions",
+  "achievementTitle_generic_truth_dare_played": "حقیقت یا جرات: حرکت شما",
+  "achievementDescription_generic_truth_dare_played": "بازی حقیقت یا جرات.",
+  "achievementTitle_generic_321_played": "3 2 1 نوشیدنی: شمارش معکوس شروع شد",
+  "achievementDescription_generic_321_played": "بازی 3 2 1.",
+  "achievementTitle_generic_teams_played": "چالش های تیم: بازیکن تیم",
+  "achievementDescription_generic_teams_played": "چالش های تیمی را بازی کنید.",
+  "achievementTitle_generic_all_played": "کاوشگر حالت مهمانی",
+  "achievementDescription_generic_all_played": "همه حالت‌های بازی را کشف کنید.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "در مقابل",
+  "versusTextStart": "شروع کنید",
+  "versusTextBetPrompt": "به نظر شما چه کسی برنده خواهد شد؟ شرط های خود را قرار دهید!",
+  "versusTextTicTacToeInfo": "نوبت بگیرید. یک خط سه تایی بزنید تا برنده شوید.",
+  "versusTextCell": "مربع",
+  "versusTextEmptyCell": "خالی",
+  "versusTextCard": "کارت",
+  "versusTextFaceDown": "رو به پایین",
+  "versusTextMatched": "مطابقت دارد",
+  "versusTextHeart": "قلب",
+  "versusTextCoin": "سکه",
+  "versusTextDiamond": "الماس",
+  "versusTextClover": "شبدر",
+  "versusTextCrown": "تاج",
+  "versusTextSpade": "بیل",
+  "versusTextUp": "بالا",
+  "versusTextDown": "پایین",
+  "versusTextPongField": "پرتره پنگ. پارو بالا یا پایین را به صورت افقی بلغزانید.",
+  "versusTextRockPaper": "سنگ، کاغذ، قیچی",
+  "versusTextOddsEvens": "شانس یا زوج",
+  "versusTextTicTacToe": "تیک تاک پا",
+  "versusTextPong": "یکپارچهسازی با سیستمعامل پنگ",
+  "versusTextMemory": "حافظه",
+  "versusTextThumbWar": "جنگ شست",
+  "versusTextStaring": "مسابقه خیره شدن",
+  "versusTextHighFive": "دوئل رفلکس",
+  "versusTextRockPaperInfo": "در سه، هر دو سنگ، کاغذ یا قیچی را نشان می دهند. بهترین از سه برد.",
+  "versusTextOddsEvensInfo": "فرد یا زوج را انتخاب کنید، سپس هر کدام 0 تا 5 انگشت را به طور همزمان نشان دهند. آنها را جمع کنید تا برنده را پیدا کنید.",
+  "versusTextThumbWarInfo": "دست ها را قفل کنید و سعی کنید انگشت شست بازیکن دیگر را برای سه ثانیه سنجاق کنید.",
+  "versusTextStaringInfo": "به چشمان یکدیگر نگاه کنید. اولین کسی که پلک می زند یا می خندد می بازد.",
+  "versusTextHighFiveInfo": "دست هایت را دراز کن سعی کنید قبل از اینکه بازیکن دیگر آن را دور کند، به دست او ضربه بزنید. بعد از هر تلاش نقش ها را عوض کنید.",
+  "versusTextTurn": "نوبت:",
+  "versusTextWins": "برنده می شود",
+  "versusTextDraw": "قرعه کشی!",
+  "versusTextMemoryInfo": "جفت های منطبق را پیدا کنید. یک مسابقه چرخشی دیگر به شما می دهد.",
+  "versusTextPongInfo": "هر بازیکن دست و پا زدن در انتهای تلفن خود را کنترل می کند. اول تا 3 امتیاز برد.",
+  "versusTextAgain": "دوباره بازی کن",
+  "versusTextAtLeastTwo": "حداقل دو بازیکن برای بازی Versus اضافه کنید.",
+  "versusTextClose": "بستن",
+  "versusTextLeft": "سمت چپ",
+  "versusTextRight": "درسته",
+  "versusTextPoker": "پوکر 5 کارتی",
+  "versusTextPokerIntro": "هر بازیکن پنج کارت دریافت می کند و می تواند تا سه کارت را جایگزین کند. بهترین دست برنده می شود. تلفن را بین نوبت ها رد کنید.",
+  "versusTextPokerPass": "تلفن را به پخش کننده نام برده منتقل کنید. فقط آنها باید دست خود را آشکار کنند.",
+  "versusTextPokerReveal": "کارت های من را فاش کن",
+  "versusTextPokerSelection": "حداکثر سه کارت را برای جایگزینی انتخاب کنید یا هر پنج کارت را نگه دارید.",
+  "versusTextPokerDraw": "تایید دست",
+  "versusTextCardRank": "رتبه",
+  "versusTextAssetError": "بارگیری تصاویر کارت ممکن نیست.",
+  "versusTextWanted": "تحت تعقیب",
+  "versusTextWantedInfo": "3 نماد منطبق را از بین 35 تصویر متحرک در زمینه خود پیدا کنید. اول برای پیدا کردن هر 3 برد. پس از 20 ثانیه، امتیاز بالاتر برنده می شود. نمرات مساوی مساوی است.",
+  "versusTextWantedFind": "پیدا کنید",
+  "versusTextWantedItem": "تصویر متحرک",
+  "versusTextArmWrestle": "کشتی بازو",
+  "versusTextArmWrestleInfo": "آرنج های خود را روی یک میز ثابت قرار دهید، دست ها را ببندید و سعی کنید دست بازیکن دیگر را پایین بیاورید. در صورت درد فورا متوقف شوید.",
+  "versusTextTapRace": "دویدن ضربه بزنید",
+  "versusTextTapRaceInfo": "هر دو بازیکن با حداکثر سرعت ممکن به مدت 10 ثانیه روی دکمه خود ضربه می زنند. بالاترین امتیاز برنده است.",
+  "versusTextTap": "ضربه بزنید!",
+  "versusTextTrafficLight": "چراغ راهنمایی",
+  "versusTextTrafficLightInfo": "صبر کنید تا سبز شود، سپس روی دکمه خود ضربه بزنید. ضربه زدن در حالی که قرمز شروع نادرست است و بازنده است. سریع ترین واکنش برنده است.",
+  "versusTextLightWait": "صبر کن",
+  "versusTextLightNow": "برو!",
+  "versusTextLightPress": "ضربه بزنید!",
+  "versusTextLightFalseStart": "شروع کاذب",
+  "versusTextLightNoReaction": "بدون واکنش",
+  "versusTextLightFinished": "تمام شد",
+  "versusTextPerfectTimer": "کرونومتر عالی",
+  "versusTextPerfectTimerInfo": "هر بازیکن مخفیانه سعی می کند تایمر را دقیقاً در 5000 ثانیه متوقف کند. تلفن را بین نوبت ها رد کنید. نزدیکترین برنده است.",
+  "versusTextClockPass": "تلفن را به",
+  "versusTextClockStart": "شروع تایمر",
+  "versusTextClockStop": "توقف!",
+  "versusTextClockTarget": "هدف: 5000 ثانیه",
+  "versusTextClockRunning": "زمان پنهان است. تا حد امکان نزدیک به پنج ثانیه توقف کنید.",
+  "versusTextDanceDuel": "نبرد رقص",
+  "versusTextDanceDuelInfo": "هر دو به مدت 20 ثانیه با آهنگ یا ریتم انتخاب شده توسط گروه می رقصند. هر کس دیگری برنده را انتخاب می کند.",
+  "versusTextHigherLower": "بالاتر یا پایین تر",
+  "versusTextHigherLowerInfo": "نوبت با تلفن همراه باشید. هر بازیکن پنج بار پیش‌بینی می‌کند که کارت بعدی بالاتر یا پایین‌تر خواهد بود. آس بالاترین است. صحیح ترین پیش بینی ها برنده می شوند",
+  "versusTextHigher": "بالاتر",
+  "versusTextLower": "پایین تر",
+  "versusTextHigherPass": "تلفن را به",
+  "versusTextHigherReady": "کارتم را نشان بده",
+  "versusTextHigherProgress": "پیش بینی",
+  "versusTextHigherCorrect": "درسته!",
+  "versusTextHigherWrong": "نه کاملا!",
+  "versusTextHigherContinue": "کارت بعدی",
+  "versusTextCardMatch": "کارت های تطبیق",
+  "versusTextCardMatchInfo": "دو کارت را به مدت 20 ثانیه تماشا کنید. وقتی هر دو مقدار یکسانی را نشان دادند، روی دکمه خود قبل از پخش کننده دیگر ضربه بزنید. اولین ضربه صحیح 1 امتیاز کسب می کند. ضربه زدن در زمانی که مقادیر متفاوت است 1 امتیاز هزینه دارد. بالاترین امتیاز برنده است.",
+  "versusTextCardMatchTap": "مسابقه!",
+  "versusTextCardMatchRound": "جفت کردن",
+  "versusTextCardMatchCorrect": "درسته! +1",
+  "versusTextCardMatchFalse": "اشتباه! -1",
+  "versusTextPrecision": "دقت",
+  "versusTextPrecisionInfo": "هر دو بازیکن نشانگر متحرک خود را تا حد امکان نزدیک به مرکز متوقف می کنند. شما 3 بار و در مجموع 15 ثانیه دارید. هر تلاش تا 100 امتیاز کسب می کند. بالاترین کل برد",
+  "versusTextPrecisionPoints": "امتیاز",
+  "versusTextPrecisionTarget": "نشانگر متحرک را در مرکز متوقف کنید",
+  "versusTextPrecisionStop": "توقف!",
+  "versusTextPrecisionLast": "آخرین تلاش",
+  "versusTextPrecisionAttempt": "تلاش",
+  "versusTextFashionShow": "دوئل کت واک",
+  "versusTextFashionShowInfo": "اصیل ترین باند فرودگاه خود را به نوبت پیاده روی کنید. هر کدام تا 20 ثانیه فرصت دارید. این گروه به بهترین کت واک رای می دهد.",
+  "versusTextSquatDuel": "دوئل اسکات",
+  "versusTextSquatDuelInfo": "هر دو تا حد امکان اسکوات کنترل شده را در 20 ثانیه انجام می دهند. فقط اسکوات هایی را که به درستی تکمیل شده اند بشمارید. عدد بالاتر برنده می شود در صورت احساس درد متوقف شوید.",
+  "versusTextPushUpDuel": "دوئل پوش آپ",
+  "versusTextPushUpDuelInfo": "هر دو تا جایی که ممکن است فشارهای کنترل شده را در 20 ثانیه انجام می دهند. فقط تکرارهای کامل شده را بشمارید. عدد بالاتر برنده می شود در صورت احساس درد متوقف شوید.",
+  "versusTextJokeDuel": "دوئل شوخی بد",
+  "versusTextJokeDuelInfo": "بدون خنده به نوبت جوک های احمقانه بگویید. اولین بازیکنی که می خندد می بازد. اگر هیچ کدام نخندند، گروه خنده دارترین را انتخاب می کند.",
+  "versusTextFlexibilityDuel": "دوئل انعطاف پذیری",
+  "versusTextFlexibilityDuelInfo": "با زانوهای صاف بایستید و سعی کنید انگشتان پا را لمس کنید. بازیکنی که بدون خم کردن زانوهای خود به دورتر برسد برنده است. کشش را به زور انجام ندهید.",
+  "versusTextParanormalStoryDuel": "داستان های ماوراء الطبیعه",
+  "versusTextParanormalStoryDuelInfo": "هر بازیکن عجیب ترین داستان ماوراء الطبیعه یا مرموز خود را به اشتراک می گذارد. این گروه به تاثیرگذارترین داستان رای می دهد.",
+  "versusTextTwerkDuel": "دوئل تورک",
+  "versusTextTwerkDuelInfo": "هر دو بازیکن یک رقص کوتاه تورک اجرا می کنند. گروه به اصلی ترین اجرا رای می دهد. عضویت اختیاری است",
+  "versusTextObjectFlirtDuel": "دوئل جذابیت شی",
+  "versusTextObjectFlirtDuelInfo": "هر بازیکن یک تعریف بازیگوش و خلاقانه برای یک جسم بی جان مانند یک لامپ یا کوسن انجام می دهد. این گروه به خنده دارترین اجرا رای می دهد.",
+  "versusTextFloorRaceDuel": "مسابقه کف",
+  "versusTextFloorRaceDuelInfo": "روی یک زمین شفاف و ایمن، هر دو دراز بکشید و پاها را کنار هم بگذارید و دست‌ها را کنار بدن قرار دهید. بدون ایستادن تا یک خط پایان توافق شده نزدیک شوید. در صورت ناراحتی متوقف شوید.",
+  "versusTextTeamsRepresentative": "هر تیم یک نماینده را برای رقابت در **** انتخاب می کند",
+  "versusTextTeamsSelectRepresentative": "از هر تیم یک نماینده انتخاب کنید",
+  "versusTextVs": "در مقابل",
+  "impostorTextRegular": "منظم",
+  "impostorTextUndercover": "مخفیانه",
+  "impostorTextImpostor": "فریبکار",
+  "impostorTextSetUpGame": "بازی را تنظیم کنید",
+  "impostorTextPlayerCount": "{count} بازیکن",
+  "impostorTextRoleLimits": "تقلب کنندگان: به شدت کمتر از نصف. کلاهبرداران و مخفیان ترکیبی: حداکثر نیمی از بازیکنان.",
+  "impostorTextAtLeastThree": "حداقل 3 بازیکن مورد نیاز است.",
+  "impostorTextImpostorCounter": "فریبکاران (بدون حرف)",
+  "impostorTextUndercoverCounter": "مخفی (کلمه مشابه)",
+  "impostorTextUndercoverInfo": "بازیکن مخفی کلمه دیگری را می بیند و نقش آنها را نمی داند.",
+  "impostorTextKeyWords": "کلمات کلیدی",
+  "impostorTextKeyWordsInfo": "حداکثر یک کلمه کلیدی برای هر دو غیرنظامی عادی (حداکثر سه نفر). کلمات توزیع می شوند: هر بازیکن فقط یک کارت دریافت می کند.",
+  "impostorTextSecretVoting": "رای گیری مخفی",
+  "impostorTextSecretVotingInfo": "هر بازیکن به صورت خصوصی رای می دهد.",
+  "impostorTextMultipleRounds": "چند دور رای گیری",
+  "impostorTextMultipleRoundsInfo": "این کار را تا زمانی تکرار کنید که همه فریبکاران پیدا شوند یا با تعداد بازیکنان باقیمانده برابر شوند.",
+  "impostorTextStartGame": "بازی را شروع کنید",
+  "impostorTextBeginDiscussion": "بحث را شروع کنید",
+  "impostorTextNextPlayer": "بازیکن بعدی",
+  "impostorTextPassTo": "عبور به",
+  "impostorTextSecretCard": "کارت مخفی شما",
+  "impostorTextHideCard": "پنهان کردن کارت",
+  "impostorTextRevealCard": "کارت را فاش کن",
+  "impostorTextImpostorCard": "تو فریبکار هستی. خودت را لو نده!",
+  "impostorTextRoundNumber": "دور {round}",
+  "impostorTextTimeToGiveClues": "زمان ارائه سرنخ هاست!",
+  "impostorTextFirstToSpeak": "اول حرف بزن",
+  "impostorTextDescribeWords": "کلمات را بدون بیان مستقیم آنها توصیف کنید. ببینید چه کسی تظاهر می کند.",
+  "impostorTextStartSecretVoting": "رای گیری مخفی را شروع کنید",
+  "impostorTextManualVotingInfo": "خودتان تصمیم بگیرید که چگونه رای دهید. برنامه آن رای ها را جمع نمی کند.",
+  "impostorTextFinishRevealRoles": "نقش ها را تمام کنید و آشکار کنید",
+  "impostorTextPassVoter": "دستگاه را به رای دهنده بدهید. هیچ کس دیگری نباید انتخاب را ببیند.",
+  "impostorTextShowCandidates": "نشان دادن نامزدها",
+  "impostorTextChooseElimination": "انتخاب کنید چه کسی را حذف کنید. شما نمی توانید به خودتان رای دهید.",
+  "impostorTextConfirmVote": "تایید رای",
+  "impostorTextVotingResults": "نتایج رای گیری",
+  "impostorTextVotesCount": "{count} رای",
+  "impostorTextVotingTie": "تساوی: هیچ کس حذف نمی شود.",
+  "impostorTextEliminatedPlayer": "بازیکن حذف شده",
+  "impostorTextRoleValue": "نقش: {role}",
+  "impostorTextVoteAgain": "دوباره رای دهید",
+  "impostorTextNextRound": "دور بعدی",
+  "impostorTextSeeFinalResult": "نتیجه نهایی را ببینید",
+  "impostorTextAllImpostorsFound": "همه شیادها پیدا شدند!",
+  "impostorTextImpostorsWin": "کلاهبرداران برابر یا بیشتر از بازیکنان باقی مانده هستند.",
+  "impostorTextVotingComplete": "رای گیری کامل شد",
+  "impostorTextGameOver": "بازی تمام شد",
+  "impostorTextEveryonesRoles": "نقش های همه",
+  "impostorTextNewGame": "بازی جدید",
+  "impostorTextStartError": "نتوانست بازی را شروع کند. تنظیمات را بررسی کنید.",
+  "gameImpostor": "فریبکار",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: مرحلهٔ {position} از {total}",
+  "versusTextBlackjack": "بلک‌جک",
+  "versusTextBlackjackInfo": "هر بازیکن دو کارت می‌گیرد. می‌تواند کارت بیشتری بکشد یا توقف کند. بیشترین مجموع بدون عبور از ۲۱ برنده است.",
+  "versusTextBlackjackHit": "کارت بکش",
+  "versusTextBlackjackStand": "توقف",
+  "versusTextDiceDuel": "نبرد تاس",
+  "versusTextDiceDuelInfo": "هر بازیکن یک تاس می‌اندازد. عدد بالاتر برنده است؛ اعداد برابر مساوی می‌شوند.",
+  "versusTextDiceRoll": "تاس بینداز",
+  "equiposMode": "تیم‌ها",
+  "impostorTextHideBeforePass": "قبل از عبور از دستگاه، کارت را مخفی کنید.",
+  "impostorTextTapCardPrivately": "برای نمایش خصوصی روی کارت ضربه بزنید.",
+  "impostorTextTapToReveal": "برای نمایش ضربه بزنید",
+  "achievementTitle_generic_impostor_played": "شیاد: زیر نظر",
+  "achievementDescription_generic_impostor_played": "یک بار شیاد را بازی کنید.",
+  "achievementTitle_generic_versus_played": "رقابت: نخستین دوئل",
+  "achievementDescription_generic_versus_played": "یک بار رقابت را بازی کنید.",
+  "achievementTitle_impostor_100": "شیاد: استاد فریب",
+  "achievementDescription_impostor_100": "۱۰۰ واژه متفاوت شهروندان را در شیاد کشف کنید.",
+  "achievementTitle_impostor_all": "شیاد: افسانه",
+  "achievementDescription_impostor_all": "همه واژه‌های شهروندان را در شیاد کشف کنید.",
+  "achievementTitle_halloween_jokers": "چهار جوکر آخرالزمان",
+  "achievementDescription_halloween_jokers": "هر چهار جوکر هالووین را از دو دسته ورق کشف کنید.",
+  "achievementTitle_christmas_list_switch": "کریسمس: از فهرستی به فهرست دیگر",
+  "achievementDescription_christmas_list_switch": "در کریسمس بازیکنی را میان فهرست کودکان خوب و بازیگوش بابانوئل جابه‌جا کنید.",
+  "achievementTitle_easter_eggs": "عید پاک: شکارچی تخم‌مرغ",
+  "achievementDescription_easter_eggs": "هر هفت تخم‌مرغ پنهان عید پاک را پیدا کنید.",
+  "achievementEasterEgg": "تخم‌مرغ پنهان عید پاک",
+  "supportLicenses": "مشاهده مجوزها"
+}

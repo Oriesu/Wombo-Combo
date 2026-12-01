@@ -1,0 +1,571 @@
+{
+  "@@locale": "ta",
+  "enterName": "தயவுசெய்து ஒரு பெயரை உள்ளிடுங்கள்",
+  "duplicateName": "இந்தப் பெயர் ஏற்கனவே உள்ளது",
+  "nameTooLong": "பெயர் 15 எழுத்துகளுக்கு மேல் இருக்கக் கூடாது",
+  "gameYoNunca": "நான் ஒருபோதும்... செய்ததில்லை",
+  "gameMostLikely": "யார் அதிக வாய்ப்புள்ளது...?",
+  "gameTerribleDecisions": "மோசமான முடிவுகள்",
+  "gameHorseRace": "குதிரைப் பந்தயம்",
+  "gameTruthDare": "உண்மையா சவாலா",
+  "game321Drink": "3, 2, 1... குடி!",
+  "gameDrinkRoulette": "குடிப்பு ருலெட்",
+  "adultWarning": "இந்த செயலியில் பெரியவர்களுக்கான தலைப்புகள் மற்றும் மதுபான குறிப்புகள் உள்ளன. இது பெரியவர்களுக்கு மட்டும்",
+  "addNamesHint": "பெயர்களைச் சேர்",
+  "add": "சேர்",
+  "addNamesUnlockModes": "மேலும் பல விளையாட்டு முறைகள், சவால்கள் மற்றும் கேள்விகளைத் திறக்க வீரர்களைச் சேர்க்கவும்",
+  "discards": "தள்ளிய சீட்டுகள்",
+  "empty": "காலி",
+  "placeYourBets": "உங்கள் பந்தயங்களை வையுங்கள்!",
+  "deck": "சீட்டுக்கட்டு",
+  "deckCards": "{count, plural, =0{0 சீட்டுகள்} =1{1 சீட்டு} other{{count} சீட்டுகள்}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "மீண்டும் விளையாடு",
+  "drawCard": "சீட்டை எடு",
+  "raceAboutToStart": "பந்தயம் தொடங்கப் போகிறது!",
+  "betOnWinningHorse": "வெல்லும் என்று நினைக்கும் குதிரையின் மீது பந்தயம் வை",
+  "startRace": "பந்தயத்தைத் தொடங்கு",
+  "back": "பின்செல்",
+  "suitOros": "நாணயங்கள்",
+  "suitCopas": "கோப்பைகள்",
+  "suitEspadas": "வாள்கள்",
+  "suitBastos": "கோல்கள்",
+  "turnOf": "முறை:",
+  "drinkForEachMissing": "தவறிய ஒவ்வொன்றுக்கும் குடி",
+  "nextPlayer": "அடுத்த வீரர்",
+  "thoseWhoDidDrink": "அதைச் செய்தவர்களும் அது தங்களுக்குச் செய்யப்பட்டவர்களும் குடிக்கட்டும்! 🍻",
+  "yoNuncaUpper": "நான் ஒருபோதும்... செய்ததில்லை",
+  "mostLikelyUpper": "யார் அதிக வாய்ப்புள்ளது...?",
+  "whatDoYouPreferUpper": "நீ எதைத் தேர்ந்தெடுப்பாய்?",
+  "choose": "தேர்ந்தெடு:",
+  "truthUpper": "உண்மை",
+  "dareUpper": "சவால்",
+  "playersLabel": "வீரர்கள்:",
+  "nextChallenge": "அடுத்த சவால்",
+  "viewTeams": "அணிகளைப் பார்",
+  "teams": "அணிகள்",
+  "blueTeam": "நீல அணி",
+  "redTeam": "சிவப்பு அணி",
+  "managePlayers": "வீரர்களை நிர்வகி",
+  "managePlayersButton": "வீரர்களை நிர்வகி",
+  "playerNameHint": "வீரரின் பெயர்",
+  "currentPlayers": "தற்போதைய வீரர்கள் ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "மாற்றங்கள் தானாகச் சேமிக்கப்படும்",
+  "playersReady": "{count, plural, =1{1 வீரர் தயாராக உள்ளார்} other{{count} வீரர்கள் தயாராக உள்ளனர்}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "விதி",
+  "cellChallengeTitle": "சவால்",
+  "cellGeekQuestionTitle": "கீக் கேள்வி",
+  "everyoneAnswers": "அனைவரும் பதில் சொல்லட்டும்",
+  "selectedPlayerDrinks": "தேர்ந்தெடுக்கப்பட்ட வீரர் குடிக்கட்டும்",
+  "truthTitle": "உண்மை",
+  "everyoneFinishesDrink": "அனைவரும் தங்கள் பானத்தை முடிக்கட்டும்!",
+  "drinkTitle": "குடி!",
+  "cheers": "சியர்ஸ் 🍻",
+  "drinkActionTitle": "முழுவதும் குடி!",
+  "preferenceTitle": "நீ எதைத் தேர்ந்தெடுப்பாய்?",
+  "preferenceExplanation": "அனைவரும் பதில் சொல்வார்கள்; குறைந்த எண்ணிக்கையினர் குடிப்பார்கள்",
+  "communistRoundContent": "கம்யூனிஸ்ட் சுற்று ☭: ஒரு வீரர் குடிக்க வேண்டுமென்றால் அனைவரும் குடிக்க வேண்டும்",
+  "communistRoundTitle": "கம்யூனிஸ்ட் சுற்று!",
+  "everyoneDrinks": "அனைவரும் குடிக்கட்டும்!",
+  "cellLabel": "கட்டம்:",
+  "wait": "காத்திரு...",
+  "tapDiceToRoll": "பகடையைத் தட்டு\nஉருட்ட",
+  "tapAnywhereToContinue": "தொடர எங்கேயாவது தட்டு",
+  "cellNumber": "கட்டம் {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "டைமரைத் தொடங்கு",
+  "secondsRemaining": "விநாடிகள் மீதம்",
+  "skipTimer": "டைமரைத் தவிர்",
+  "timeUp": "நேரம் முடிந்தது!",
+  "continueButton": "தொடர்",
+  "congratulations": "வாழ்த்துகள்!",
+  "playerWon": "{player} விளையாட்டில் வென்றார்",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Combo விளையாடியதற்கு நன்றி!",
+  "noBetsYet": "இன்னும் பந்தயங்கள் இல்லை",
+  "myBets": "என் பந்தயங்கள்:",
+  "rouletteRed": "சிவப்பு",
+  "rouletteBlack": "கருப்பு",
+  "rouletteGreen": "பச்சை",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "இரட்டை",
+  "rouletteOdd": "ஒற்றை",
+  "rouletteFirstDozen": "1வது டஜன்",
+  "rouletteSecondDozen": "2வது டஜன்",
+  "rouletteThirdDozen": "3வது டஜன்",
+  "rouletteColumnOne": "நெடுவரிசை 1",
+  "rouletteColumnTwo": "நெடுவரிசை 2",
+  "rouletteColumnThree": "நெடுவரிசை 3",
+  "roulettePayoutTwoToOne": "2க்கு 1",
+  "rouletteRedUpper": "சிவப்பு",
+  "rouletteBlackUpper": "கருப்பு",
+  "rouletteEvenUpper": "இரட்டை",
+  "rouletteOddUpper": "ஒற்றை",
+  "sipCount": "{count, plural, =1{1 மிடறு} other{{count} மிடறுகள்}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 கண்ணாடி} other{{count} கண்ணாடிகள்}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{பகிர 1 மிடறு வெல்} other{பகிர {count} மிடறுகள் வெல்}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 மிடறு குடி} other{{count} மிடறுகள் குடி}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{பகிர 1 கண்ணாடி வெல்} other{பகிர {count} கண்ணாடிகள் வெல்}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{1 கண்ணாடி குடி} other{{count} கண்ணாடிகள் குடி}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "மாற்றங்கள் இல்லை",
+  "betCount": "{count, plural, =1{1 பந்தயம்} other{{count} பந்தயங்கள்}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "முதல் வீரர்",
+  "previous": "முந்தைய",
+  "lastPlayer": "கடைசி வீரர்",
+  "next": "அடுத்து",
+  "spinRoulette": "ருலெட்டைச் சுழற்று",
+  "rouletteResult": "ருலெட் முடிவு",
+  "rouletteColorResult": "நிறம்: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "தவிர்க்கத் தட்டு",
+  "homeWidgetFirstLaunch": "விட்ஜெட்டைச் செயல்படுத்த செயலியை ஒருமுறைத் திறக்கவும்",
+  "bugReportTitle": "பிழையைப் புகாரளிக்கவும்",
+  "bugReportTypeLabel": "பிழை வகை",
+  "bugReportCategoryTranslation": "மொழிபெயர்ப்பு",
+  "bugReportCategoryFunctionality": "செயல்பாடு",
+  "bugReportCategoryOther": "மற்றவை",
+  "bugReportAdditionalInfoLabel": "கூடுதல் தகவல்",
+  "bugReportAdditionalInfoHint": "என்ன நடந்தது? என்ன நடக்கும் என்று எதிர்பார்த்தீர்கள்?",
+  "bugReportDiagnosticsNote": "தற்போதைய திரையின் தொழில்நுட்பத் தகவல் தானாகச் சேர்க்கப்படும். வீரர்களின் பெயர்கள் சேர்க்கப்படாது.",
+  "bugReportSend": "அறிக்கையை அனுப்பவும்",
+  "bugReportSending": "அனுப்பப்படுகிறது…",
+  "bugReportSent": "அறிக்கை வெற்றிகரமாக அனுப்பப்பட்டது",
+  "bugReportSendFailedCopied": "அனுப்ப முடியவில்லை. அறிக்கை கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது.",
+  "bugReportSendFailed": "அறிக்கையை அனுப்ப முடியவில்லை",
+  "supportOnlineProjects": "என் திட்டங்களை இணையத்தில் தொடர்ந்து செயல்பட வைக்க நீங்கள் உதவலாம்!",
+  "supportOtherProjects": "பிற திட்டங்கள்",
+  "enableDarkMode": "இருண்ட பயன்முறையை இயக்கு",
+  "disableDarkMode": "இருண்ட பயன்முறையை முடக்கு",
+  "fortuneWheel": "அதிர்ஷ்டச் சக்கரம்",
+  "achievementsTitle": "சாதனைகள்",
+  "achievementsRefreshProgress": "முன்னேற்றத்தைப் புதுப்பிக்கவும்",
+  "achievementsLoadError": "முன்னேற்றத்தை ஏற்ற முடியவில்லை.",
+  "achievementsCount": "{completed} of {total} திறக்கப்பட்டது",
+  "achievementsUnlocked": "திறக்கப்பட்டது",
+  "achievementsLocked": "பூட்டப்பட்டது",
+  "achievementsPlayUnavailable": "Google Play Games கிடைக்கவில்லை. உங்கள் சாதனைகளை இங்கே பார்க்கலாம்.",
+  "supportOpenLinkFailed": "இணைப்பைத் திறக்க முடியவில்லை.",
+  "supportProjectTooltip": "திட்டத்தை ஆதரிக்கவும்",
+  "privacyOptionsTooltip": "தனியுரிமை விருப்பங்கள்",
+  "volumeTooltip": "தொகுதி",
+  "gameBoardNotConfigured": "பிழை: பலகை உள்ளமைக்கப்படவில்லை",
+  "webLoadGamesFailed": "கேம்களை ஏற்ற முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்க்கவும்.",
+  "appStartupFailed": "தொடங்க முடியவில்லை Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo விதிப்புத்தகம்",
+  "achievementDescription_wombo_combo_rulebook": "ஒவ்வொரு விதியையும் கண்டறியவும்.",
+  "achievementTitle_team_challenge_champion": "டீம் சேலஞ்ச் சாம்பியன்",
+  "achievementDescription_team_challenge_champion": "ஒவ்வொரு குழு சவாலையும் கண்டறியவும்.",
+  "achievementTitle_terrible_decisions_expert": "பயங்கரமான முடிவுகள் நிபுணர்",
+  "achievementDescription_terrible_decisions_expert": "ஒவ்வொரு பயங்கரமான முடிவையும் கண்டறியவும்.",
+  "achievementTitle_truth_seeker": "உண்மை அல்லது தைரியம்: உண்மை தேடுபவர்",
+  "achievementDescription_truth_seeker": "ஒவ்வொரு உண்மையையும் கண்டறியவும்.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo கீக்",
+  "achievementDescription_wombo_combo_geek": "ஒவ்வொரு அழகற்ற கேள்வியையும் கண்டறியவும்.",
+  "achievementTitle_most_likely_legend": "பெரும்பாலும் புராணக்கதை",
+  "achievementDescription_most_likely_legend": "மிகவும் சாத்தியமான ஒவ்வொரு அறிவுறுத்தலையும் கண்டறியவும்.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: பாட்டம்ஸ் அப்",
+  "achievementDescription_wombo_combo_bottoms_up": "ஒவ்வொரு குடிப்பழக்கத்தையும் கண்டறியவும்.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo சாம்பியன்",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo விளையாட்டை முடிக்கவும்.",
+  "achievementTitle_roulette_place_your_bets": "சில்லி: உங்கள் சவால்களை வைக்கவும்",
+  "achievementDescription_roulette_place_your_bets": "ஒரு முறை சில்லி விளையாடு.",
+  "achievementTitle_roulette_master_of_gambling": "சில்லி: சூதாட்டத்தின் மாஸ்டர்",
+  "achievementDescription_roulette_master_of_gambling": "பூஜ்ஜியத்தில் ரவுலட் பந்தயத்தை வெல்லுங்கள்.",
+  "achievementTitle_daredevil_100": "உண்மை அல்லது தைரியம்: டேர்டெவில்",
+  "achievementDescription_daredevil_100": "100 தைரியங்களைக் கண்டறியவும்.",
+  "achievementTitle_daredevil_all": "உண்மை அல்லது தைரியம்: டேர்டெவில் II",
+  "achievementDescription_daredevil_all": "ஒவ்வொரு தைரியத்தையும் கண்டறியவும்.",
+  "achievementTitle_countdown_100": "3 2 1 பானம்: ரூக்கி",
+  "achievementDescription_countdown_100": "100 கவுண்டவுன் ப்ராம்ப்ட்களைக் கண்டறியவும்.",
+  "achievementTitle_countdown_300": "3 2 1 பானம்: நிபுணர்",
+  "achievementDescription_countdown_300": "300 கவுண்டவுன் ப்ராம்ப்ட்களைக் கண்டறியவும்.",
+  "achievementTitle_countdown_all": "3 2 1 பானம்: புராணக்கதை",
+  "achievementDescription_countdown_all": "ஒவ்வொரு கவுண்டவுன் ப்ராம்ப்டையும் கண்டறியவும்.",
+  "achievementTitle_never_100": "நான் எப்போதும் இல்லை: ரூக்கி",
+  "achievementDescription_never_100": "டிஸ்கவர் 100 நெவர் ஹேவ் ஐ எவர் ப்ராம்ட்ட்ஸ்.",
+  "achievementTitle_never_300": "நான் எப்போதும் இல்லை: வழக்கமான",
+  "achievementDescription_never_300": "டிஸ்கவர் 300 நெவர் ஹேவ் ஐ எவர் ப்ராம்ட்ட்ஸ்.",
+  "achievementTitle_never_500": "நான் எப்போதும் இல்லை: நிபுணர்",
+  "achievementDescription_never_500": "«நான் ஒருபோதும்... செய்ததில்லை» விளையாட்டின் 500 கூற்றுகளைக் கண்டறியுங்கள்.",
+  "achievementTitle_never_all": "நெவர் ஹேவ் ஐ எவர்: லெஜண்ட்",
+  "achievementDescription_never_all": "நான் எப்போதும் இல்லாததைக் கண்டறியவும்.",
+  "achievementTitle_horse_race_played": "குதிரைப் பந்தயம்: தொடக்கக் கோடு",
+  "achievementDescription_horse_race_played": "குதிரை பந்தயத்தைத் தொடங்குங்கள்.",
+  "achievementTitle_horse_race_four_suits": "குதிரைப் பந்தயம்: நான்கு உடைகள்",
+  "achievementDescription_horse_race_four_suits": "நான்கு வழக்குகள் ஒவ்வொன்றிலும் வெற்றி.",
+  "achievementTitle_generic_never_played": "நெவர் ஹேவ் ஐ எவர்: முதல் சுற்று",
+  "achievementDescription_generic_never_played": "நெவர் ஹேவ் ஐ எவர் விளையாடு.",
+  "achievementTitle_generic_most_likely_played": "பெரும்பாலும்: முதல் தேர்வு",
+  "achievementDescription_generic_most_likely_played": "பெரும்பாலும் விளையாடலாம்.",
+  "achievementTitle_generic_terrible_played": "பயங்கரமான முடிவுகள்: கடினமான தேர்வு",
+  "achievementDescription_generic_terrible_played": "பயங்கரமான முடிவுகளை விளையாடு.",
+  "achievementTitle_generic_truth_dare_played": "உண்மை அல்லது தைரியம்: உங்கள் நகர்வு",
+  "achievementDescription_generic_truth_dare_played": "உண்மை அல்லது தைரியத்தை விளையாடுங்கள்.",
+  "achievementTitle_generic_321_played": "3 2 1 பானம்: கவுண்டவுன் தொடங்கியது",
+  "achievementDescription_generic_321_played": "விளையாடு 3 2 1.",
+  "achievementTitle_generic_teams_played": "குழு சவால்கள்: அணி வீரர்",
+  "achievementDescription_generic_teams_played": "குழு சவால்களை விளையாடுங்கள்.",
+  "achievementTitle_generic_all_played": "பார்ட்டி மோட் எக்ஸ்ப்ளோரர்",
+  "achievementDescription_generic_all_played": "அனைத்து விளையாட்டு முறைகளையும் முயன்று பாருங்கள்.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "எதிராக",
+  "versusTextStart": "தொடங்கு",
+  "versusTextBetPrompt": "யார் வெற்றி பெறுவார்கள் என்று நினைக்கிறீர்கள்? உங்கள் சவால்களை வைக்கவும்!",
+  "versusTextTicTacToeInfo": "திருப்பங்களை எடுங்கள். வெற்றி பெற மூன்று வரியை உருவாக்கவும்.",
+  "versusTextCell": "சதுரம்",
+  "versusTextEmptyCell": "காலி",
+  "versusTextCard": "அட்டை",
+  "versusTextFaceDown": "முகம் கீழே",
+  "versusTextMatched": "பொருந்தியது",
+  "versusTextHeart": "இதயம்",
+  "versusTextCoin": "நாணயம்",
+  "versusTextDiamond": "வைரம்",
+  "versusTextClover": "க்ளோவர்",
+  "versusTextCrown": "கிரீடம்",
+  "versusTextSpade": "மண்வெட்டி",
+  "versusTextUp": "மேலே",
+  "versusTextDown": "கீழே",
+  "versusTextPongField": "உருவப்படம் பாங். மேல் அல்லது கீழ் துடுப்பை கிடைமட்டமாக ஸ்லைடு செய்யவும்.",
+  "versusTextRockPaper": "பாறை, காகிதம், கத்தரிக்கோல்",
+  "versusTextOddsEvens": "முரண்பாடுகள் அல்லது சமங்கள்",
+  "versusTextTicTacToe": "டிக்-டாக்-டோ",
+  "versusTextPong": "ரெட்ரோ பாங்",
+  "versusTextMemory": "நினைவகம்",
+  "versusTextThumbWar": "கட்டைவிரல் போர்",
+  "versusTextStaring": "உற்று நோக்கும் போட்டி",
+  "versusTextHighFive": "அனிச்சை சண்டை",
+  "versusTextRockPaperInfo": "மூன்றில், இரண்டும் பாறை, காகிதம் அல்லது கத்தரிக்கோலைக் காட்டுகின்றன. மூன்று வெற்றிகளில் சிறந்தது.",
+  "versusTextOddsEvensInfo": "ஒற்றைப்படை அல்லது இரட்டை என்பதைத் தேர்வுசெய்து, ஒவ்வொன்றும் ஒரே நேரத்தில் 0 முதல் 5 விரல்களைக் காட்டவும். வெற்றியாளரைக் கண்டறிய அவற்றைச் சேர்க்கவும்.",
+  "versusTextThumbWarInfo": "கைகளைப் பூட்டி, மற்ற வீரரின் கட்டை விரலை மூன்று வினாடிகளுக்குப் பின் செய்ய முயற்சிக்கவும்.",
+  "versusTextStaringInfo": "ஒருவருக்கொருவர் கண்களில் பாருங்கள். முதலில் கண் சிமிட்டுபவர் அல்லது சிரிப்பவர் தோற்றுவிடுவார்.",
+  "versusTextHighFiveInfo": "உங்கள் கைகளை நீட்டவும். மற்ற வீரரின் கையை அவர்கள் இழுக்கும் முன் தட்ட முயற்சிக்கவும். ஒவ்வொரு முயற்சிக்கும் பிறகு பாத்திரங்களை மாற்றவும்.",
+  "versusTextTurn": "திருப்பம்:",
+  "versusTextWins": "வெற்றி!",
+  "versusTextDraw": "வரையவும்!",
+  "versusTextMemoryInfo": "பொருந்தக்கூடிய ஜோடிகளைக் கண்டறியவும். ஒரு போட்டி உங்களுக்கு மற்றொரு திருப்பத்தை அளிக்கிறது.",
+  "versusTextPongInfo": "ஒவ்வொரு வீரரும் தொலைபேசியின் முடிவில் துடுப்பைக் கட்டுப்படுத்துகிறார்கள். முதல் 3 புள்ளிகள் வெற்றி.",
+  "versusTextAgain": "மீண்டும் விளையாடு",
+  "versusTextAtLeastTwo": "வெர்சஸ் விளையாட குறைந்தது இரண்டு வீரர்களைச் சேர்க்கவும்.",
+  "versusTextClose": "மூடு",
+  "versusTextLeft": "விட்டு",
+  "versusTextRight": "சரி",
+  "versusTextPoker": "5-அட்டை டிரா போக்கர்",
+  "versusTextPokerIntro": "ஒவ்வொரு வீரரும் ஐந்து அட்டைகளைப் பெறுகிறார்கள், மேலும் மூன்று அட்டைகளை மாற்றலாம். சிறந்த கை வெற்றி. திருப்பங்களுக்கு இடையில் தொலைபேசியை அனுப்பவும்.",
+  "versusTextPokerPass": "பெயரிடப்பட்ட பிளேயருக்கு தொலைபேசியை அனுப்பவும். அவர்கள் மட்டுமே தங்கள் கையை வெளிப்படுத்த வேண்டும்.",
+  "versusTextPokerReveal": "எனது அட்டைகளை வெளிப்படுத்து",
+  "versusTextPokerSelection": "மாற்றுவதற்கு மூன்று கார்டுகள் வரை தேர்ந்தெடுக்கவும் அல்லது ஐந்தையும் வைத்திருக்கவும்.",
+  "versusTextPokerDraw": "கையை உறுதிப்படுத்தவும்",
+  "versusTextCardRank": "தரவரிசை",
+  "versusTextAssetError": "அட்டைப் படங்களை ஏற்ற முடியவில்லை.",
+  "versusTextWanted": "தேவைப்பட்டது",
+  "versusTextWantedInfo": "உங்கள் சொந்த புலத்தில் 35 நகரும் படங்களில் பொருந்தக்கூடிய 3 ஐகான்களைக் கண்டறியவும். முதலில் அனைத்து 3 வெற்றிகளையும் கண்டுபிடிக்க வேண்டும். 20 வினாடிகளுக்குப் பிறகு, அதிக மதிப்பெண் வெற்றி பெறுகிறது; சம மதிப்பெண்கள் ஒரு டிரா ஆகும்.",
+  "versusTextWantedFind": "கண்டுபிடி",
+  "versusTextWantedItem": "நகரும் படம்",
+  "versusTextArmWrestle": "கை மல்யுத்தம்",
+  "versusTextArmWrestleInfo": "உங்கள் முழங்கைகளை ஒரு நிலையான மேசையில் வைத்து, கைகளைப் பிடித்து மற்ற வீரரின் கையைக் குறைக்க முயற்சிக்கவும். வலித்தால் உடனே நிறுத்துங்கள்.",
+  "versusTextTapRace": "ஸ்பிரிண்டைத் தட்டவும்",
+  "versusTextTapRaceInfo": "இரண்டு வீரர்களும் 10 விநாடிகளுக்கு தங்கள் சொந்த பொத்தானைத் தட்டவும். அதிக மதிப்பெண் பெற்றவர் வெற்றி பெறுகிறார்.",
+  "versusTextTap": "தட்டவும்!",
+  "versusTextTrafficLight": "போக்குவரத்து விளக்கு",
+  "versusTextTrafficLightInfo": "பச்சை நிறத்தில் காத்திருக்கவும், பின்னர் உங்கள் சொந்த பொத்தானைத் தட்டவும். சிவப்பு நிறத்தில் தட்டினால் அது தவறான தொடக்கமாகும், அது இழக்கப்படும். வேகமான எதிர்வினை வெற்றி பெறுகிறது.",
+  "versusTextLightWait": "காத்திருங்கள்",
+  "versusTextLightNow": "போ!",
+  "versusTextLightPress": "தட்டவும்!",
+  "versusTextLightFalseStart": "தவறான தொடக்கம்",
+  "versusTextLightNoReaction": "எதிர்வினை இல்லை",
+  "versusTextLightFinished": "முடிந்தது",
+  "versusTextPerfectTimer": "சரியான ஸ்டாப்வாட்ச்",
+  "versusTextPerfectTimerInfo": "ஒவ்வொரு வீரரும் ஒரு டைமரை சரியாக 5.000 வினாடிகளில் ரகசியமாக நிறுத்த முயற்சிக்கிறார்கள். திருப்பங்களுக்கு இடையில் தொலைபேசியை அனுப்பவும். நெருங்கிய வெற்றி.",
+  "versusTextClockPass": "தொலைபேசியை அனுப்பவும்",
+  "versusTextClockStart": "டைமரைத் தொடங்கு",
+  "versusTextClockStop": "நிறுத்து!",
+  "versusTextClockTarget": "இலக்கு: 5,000 வி",
+  "versusTextClockRunning": "காலம் மறைக்கப்பட்டுள்ளது. முடிந்தவரை ஐந்து வினாடிகளுக்கு அருகில் நிறுத்தவும்.",
+  "versusTextDanceDuel": "நடனப் போர்",
+  "versusTextDanceDuelInfo": "குழுவால் தேர்ந்தெடுக்கப்பட்ட பாடல் அல்லது தாளத்திற்கு இருவரும் 20 வினாடிகள் நடனமாடுகிறார்கள். மற்ற அனைவரும் வெற்றியாளரைத் தேர்ந்தெடுக்கிறார்கள்.",
+  "versusTextHigherLower": "அதிகமாகவோ அல்லது குறைவாகவோ",
+  "versusTextHigherLowerInfo": "அலைபேசியில் மாறி மாறி எடுத்துக் கொள்ளுங்கள். ஒவ்வொரு வீரரும் அடுத்த அட்டை அதிகமாகவோ அல்லது குறைவாகவோ ஐந்து முறை கணிக்கிறார்கள். சீட்டு உயர்ந்தது; மிகவும் சரியான கணிப்புகள் வெற்றி பெறும்.",
+  "versusTextHigher": "உயர்ந்தது",
+  "versusTextLower": "கீழ்",
+  "versusTextHigherPass": "தொலைபேசியை அனுப்பவும்",
+  "versusTextHigherReady": "எனது அட்டையைக் காட்டு",
+  "versusTextHigherProgress": "கணிப்பு",
+  "versusTextHigherCorrect": "சரி!",
+  "versusTextHigherWrong": "முற்றிலும் இல்லை!",
+  "versusTextHigherContinue": "அடுத்த அட்டை",
+  "versusTextCardMatch": "பொருந்தும் அட்டைகள்",
+  "versusTextCardMatchInfo": "இரண்டு அட்டைகளையும் 20 வினாடிகள் பார்க்கவும். இரண்டும் ஒரே மதிப்பைக் காட்டும்போது, ​​மற்ற பிளேயருக்கு முன் உங்கள் பொத்தானைத் தட்டவும். சரியான முதல் தட்டினால் 1 புள்ளி கிடைக்கும்; மதிப்புகள் மாறுபடும் போது தட்டினால் 1 புள்ளி செலவாகும். அதிக மதிப்பெண் வெற்றி.",
+  "versusTextCardMatchTap": "போட்டி!",
+  "versusTextCardMatchRound": "ஜோடி",
+  "versusTextCardMatchCorrect": "சரி! +1",
+  "versusTextCardMatchFalse": "தவறு! -1",
+  "versusTextPrecision": "துல்லியம்",
+  "versusTextPrecisionInfo": "இரண்டு வீரர்களும் தங்கள் சொந்த நகரும் மார்க்கரை முடிந்தவரை மையத்திற்கு அருகில் நிறுத்துகிறார்கள். உங்களுக்கு தலா 3 முயற்சிகள் மற்றும் மொத்தம் 15 வினாடிகள் உள்ளன. ஒவ்வொரு முயற்சியும் 100 புள்ளிகள் வரை பெறுகிறது; அதிகபட்ச மொத்த வெற்றிகள்.",
+  "versusTextPrecisionPoints": "புள்ளிகள்",
+  "versusTextPrecisionTarget": "நகரும் மார்க்கரை மையத்தில் நிறுத்தவும்",
+  "versusTextPrecisionStop": "நிறுத்து!",
+  "versusTextPrecisionLast": "கடைசி முயற்சி",
+  "versusTextPrecisionAttempt": "முயற்சி",
+  "versusTextFashionShow": "கேட்வாக் சண்டை",
+  "versusTextFashionShowInfo": "உங்கள் மிகவும் அசல் ஓடுபாதையில் மாறி மாறி நடக்கவும். நீங்கள் ஒவ்வொருவருக்கும் 20 வினாடிகள் வரை இருக்கும். குழு சிறந்த கேட்வாக்கிற்கு வாக்களிக்கிறது.",
+  "versusTextSquatDuel": "குந்து சண்டை",
+  "versusTextSquatDuelInfo": "இருவரும் 20 வினாடிகளில் முடிந்தவரை பல கட்டுப்பாட்டு குந்துகைகளை செய்கிறார்கள். சரியாக முடிக்கப்பட்ட குந்துகைகளை மட்டுமே எண்ணுங்கள்; அதிக எண்ணிக்கை வெற்றி. நீங்கள் வலியை உணர்ந்தால் நிறுத்துங்கள்.",
+  "versusTextPushUpDuel": "புஷ்-அப் சண்டை",
+  "versusTextPushUpDuelInfo": "இரண்டும் 20 வினாடிகளில் முடிந்தவரை கட்டுப்படுத்தப்பட்ட புஷ்-அப்களைச் செய்கின்றன. சரியாக முடிக்கப்பட்ட மறுநிகழ்வுகளை மட்டுமே எண்ணுங்கள்; அதிக எண்ணிக்கை வெற்றி. நீங்கள் வலியை உணர்ந்தால் நிறுத்துங்கள்.",
+  "versusTextJokeDuel": "மோசமான ஜோக் சண்டை",
+  "versusTextJokeDuelInfo": "சிரிக்காமல் வேடிக்கையான நகைச்சுவைகளை மாறி மாறிச் சொல்லுங்கள். முதலில் சிரிக்கும் வீரர் தோற்றார். இருவரும் சிரிக்கவில்லை என்றால், குழு வேடிக்கையானதைத் தேர்ந்தெடுக்கும்.",
+  "versusTextFlexibilityDuel": "வளைந்து கொடுக்கும் சண்டை",
+  "versusTextFlexibilityDuelInfo": "நேராக முழங்கால்களுடன் நின்று உங்கள் கால்விரல்களைத் தொட முயற்சிக்கவும். முழங்கால்களை வளைக்காமல் அதிக தூரம் சென்ற வீரர் வெற்றி பெறுகிறார். நீட்டிக்க கட்டாயப்படுத்த வேண்டாம்.",
+  "versusTextParanormalStoryDuel": "அமானுஷ்ய கதைகள்",
+  "versusTextParanormalStoryDuelInfo": "ஒவ்வொரு வீரரும் தங்கள் விசித்திரமான அமானுஷ்ய அல்லது மர்மமான கதையைப் பகிர்ந்து கொள்கிறார்கள். மிகவும் ஈர்க்கக்கூடிய கதைக்கு குழு வாக்களிக்கிறது.",
+  "versusTextTwerkDuel": "ட்வெர்க் சண்டை",
+  "versusTextTwerkDuelInfo": "இரண்டு வீரர்களும் ஒரு குறுகிய ட்வெர்க் நடனம் செய்கிறார்கள். குழு மிகவும் அசல் செயல்திறனுக்காக வாக்களிக்கும்; சேர்வது விருப்பமானது.",
+  "versusTextObjectFlirtDuel": "பொருள் வசீகரம் சண்டை",
+  "versusTextObjectFlirtDuelInfo": "ஒவ்வொரு வீரரும் ஒரு விளக்கு அல்லது குஷன் போன்ற ஒரு உயிரற்ற பொருளுக்கு விளையாட்டுத்தனமான, ஆக்கப்பூர்வமான பாராட்டுகளைச் செய்கிறார்கள். வேடிக்கையான செயல்திறனுக்காக குழு வாக்களிக்கிறது.",
+  "versusTextFloorRaceDuel": "மாடி பந்தயம்",
+  "versusTextFloorRaceDuelInfo": "ஒரு தெளிவான, பாதுகாப்பான தரையில், இருவரும் கால்களை ஒன்றாகவும், கைகளை உடலுடன் சேர்த்தும் படுக்க வேண்டும். நிற்காமல் அருகில் உள்ள ஒப்புக்கொள்ளப்பட்ட பூச்சுக் கோட்டைக்கு பந்தயம். சங்கடமாக இருந்தால் நிறுத்துங்கள்.",
+  "versusTextTeamsRepresentative": "ஒவ்வொரு அணியும் போட்டியிட ஒரு பிரதிநிதியைத் தேர்ந்தெடுக்கிறது ****",
+  "versusTextTeamsSelectRepresentative": "ஒவ்வொரு அணியிலிருந்தும் ஒரு பிரதிநிதியைத் தேர்ந்தெடுக்கவும்",
+  "versusTextVs": "வி.எஸ்",
+  "impostorTextRegular": "வழக்கமான",
+  "impostorTextUndercover": "இரகசியம்",
+  "impostorTextImpostor": "வஞ்சகர்",
+  "impostorTextSetUpGame": "விளையாட்டை அமைக்கவும்",
+  "impostorTextPlayerCount": "{count} வீரர்கள்",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "வஞ்சகர்கள்: கண்டிப்பாக பாதிக்கும் குறைவானவர்கள். வஞ்சகர்கள் மற்றும் மறைமுகமாக இணைந்து: அதிகபட்சம் பாதி வீரர்கள்.",
+  "impostorTextAtLeastThree": "குறைந்தது 3 வீரர்கள் தேவை.",
+  "impostorTextImpostorCounter": "வஞ்சகர்கள் (வார்த்தை இல்லை)",
+  "impostorTextUndercoverCounter": "அண்டர்கவர் (ஒத்த வார்த்தை)",
+  "impostorTextUndercoverInfo": "மறைந்திருந்து விளையாடுபவர் வித்தியாசமான வார்த்தையைப் பார்க்கிறார் மற்றும் அவர்களின் பங்கு தெரியாது.",
+  "impostorTextKeyWords": "முக்கிய வார்த்தைகள்",
+  "impostorTextKeyWordsInfo": "ஒவ்வொரு இரண்டு வழக்கமான குடிமக்களுக்கும் (மூன்று வரை) அதிகபட்சம் ஒரு முக்கிய சொல். வார்த்தைகள் விநியோகிக்கப்படுகின்றன: ஒவ்வொரு வீரரும் ஒரு அட்டையைப் பெறுகிறார்கள்.",
+  "impostorTextSecretVoting": "ரகசிய வாக்கெடுப்பு",
+  "impostorTextSecretVotingInfo": "ஒவ்வொரு வீரரும் தனிப்பட்ட முறையில் வாக்களிக்கின்றனர்.",
+  "impostorTextMultipleRounds": "பல வாக்குப்பதிவு சுற்றுகள்",
+  "impostorTextMultipleRoundsInfo": "அனைத்து ஏமாற்றுக்காரர்களும் கண்டுபிடிக்கப்படும் வரை அல்லது மீதமுள்ள மற்ற வீரர்களின் எண்ணிக்கைக்கு சமமாக இருக்கும் வரை மீண்டும் செய்யவும்.",
+  "impostorTextStartGame": "விளையாட்டைத் தொடங்கு",
+  "impostorTextBeginDiscussion": "விவாதத்தைத் தொடங்குங்கள்",
+  "impostorTextNextPlayer": "அடுத்த வீரர்",
+  "impostorTextPassTo": "அனுப்பவும்",
+  "impostorTextSecretCard": "உங்கள் ரகசிய அட்டை",
+  "impostorTextHideCard": "அட்டையை மறை",
+  "impostorTextRevealCard": "அட்டையை வெளிப்படுத்து",
+  "impostorTextImpostorCard": "நீதான் போலி நபர். உன்னை வெளிப்படுத்திக் கொள்ளாதே!",
+  "impostorTextRoundNumber": "சுற்று {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "துப்பு கொடுக்க நேரம்!",
+  "impostorTextFirstToSpeak": "முதலில் பேச வேண்டும்",
+  "impostorTextDescribeWords": "வார்த்தைகளை நேரடியாகச் சொல்லாமல் விவரிக்கவும். யார் நடிக்கிறார்கள் என்பதைக் கண்டறியவும்.",
+  "impostorTextStartSecretVoting": "ரகசிய வாக்கெடுப்பை தொடங்குங்கள்",
+  "impostorTextManualVotingInfo": "எப்படி வாக்களிப்பது என்பதை நீங்களே முடிவு செய்யுங்கள். அந்த வாக்குகளை ஆப் சேகரிக்காது.",
+  "impostorTextFinishRevealRoles": "பாத்திரங்களை முடித்து வெளிப்படுத்தவும்",
+  "impostorTextPassVoter": "கருவியை வாக்காளருக்கு அனுப்பவும். வேறு யாரும் தேர்வைப் பார்க்கக்கூடாது.",
+  "impostorTextShowCandidates": "வேட்பாளர்களைக் காட்டு",
+  "impostorTextChooseElimination": "யாரை அகற்றுவது என்பதைத் தேர்ந்தெடுக்கவும். உங்களுக்காக நீங்கள் வாக்களிக்க முடியாது.",
+  "impostorTextConfirmVote": "வாக்கை உறுதிப்படுத்தவும்",
+  "impostorTextVotingResults": "வாக்களிப்பு முடிவுகள்",
+  "impostorTextVotesCount": "{count} வாக்குகள்",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "டை: யாரும் வெளியேற்றப்படவில்லை.",
+  "impostorTextEliminatedPlayer": "நீக்கப்பட்ட வீரர்",
+  "impostorTextRoleValue": "பங்கு: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "மீண்டும் வாக்களியுங்கள்",
+  "impostorTextNextRound": "அடுத்த சுற்று",
+  "impostorTextSeeFinalResult": "இறுதி முடிவைப் பார்க்கவும்",
+  "impostorTextAllImpostorsFound": "அனைத்து வஞ்சகர்களும் கண்டுபிடிக்கப்பட்டனர்!",
+  "impostorTextImpostorsWin": "வஞ்சகர்கள் மீதமுள்ள வீரர்களுக்கு சமமானவர்கள் அல்லது எண்ணிக்கையை விட அதிகமாக உள்ளனர்.",
+  "impostorTextVotingComplete": "வாக்குப்பதிவு முடிந்தது.",
+  "impostorTextGameOver": "ஆட்டம் முடிந்தது",
+  "impostorTextEveryonesRoles": "ஒவ்வொருவரின் பாத்திரங்கள்",
+  "impostorTextNewGame": "புதிய விளையாட்டு",
+  "impostorTextStartError": "ஆட்டத்தைத் தொடங்க முடியவில்லை. அமைப்புகளைச் சரிபார்க்கவும்.",
+  "gameImpostor": "வஞ்சகர்",
+  "horseRaceProgressA11y": "{suit}: கட்டம் {position}, மொத்தம் {total}",
+  "versusTextBlackjack": "பிளாக்ஜாக்",
+  "versusTextBlackjackInfo": "ஒவ்வொரு வீரருக்கும் இரண்டு சீட்டுகள் வழங்கப்படும். மேலும் சீட்டு எடுக்கலாம் அல்லது நிறுத்தலாம். 21-ஐத் தாண்டாமல் அதிக மதிப்பெண் பெற்றவர் வெல்வார்.",
+  "versusTextBlackjackHit": "சீட்டு எடு",
+  "versusTextBlackjackStand": "நிறுத்து",
+  "versusTextDiceDuel": "பகடைப் போட்டி",
+  "versusTextDiceDuelInfo": "ஒவ்வொரு வீரரும் ஒரு பகடையை உருட்டுவார். அதிக எண் வெல்லும்; இரண்டும் சமமாக இருந்தால் சமநிலை.",
+  "versusTextDiceRoll": "பகடையை உருட்டு",
+  "equiposMode": "அணிகள்",
+  "impostorTextHideBeforePass": "சாதனத்தைக் கடந்து செல்லும் முன் அட்டையை மறைக்கவும்.",
+  "impostorTextTapCardPrivately": "தனிப்பட்ட முறையில் வெளிப்படுத்த கார்டைத் தட்டவும்.",
+  "impostorTextTapToReveal": "வெளிப்படுத்த தட்டவும்",
+  "achievementTitle_generic_impostor_played": "போலி: சந்தேகத்தின் கீழ்",
+  "achievementDescription_generic_impostor_played": "போலி விளையாட்டை ஒருமுறை விளையாடுங்கள்.",
+  "achievementTitle_generic_versus_played": "போட்டி: முதல் மோதல்",
+  "achievementDescription_generic_versus_played": "போட்டியை ஒருமுறை விளையாடுங்கள்.",
+  "achievementTitle_impostor_100": "போலி: ஏமாற்றுவதில் வல்லவர்",
+  "achievementDescription_impostor_100": "போலி விளையாட்டில் சாதாரண வீரர்களின் 100 வெவ்வேறு சொற்களைக் கண்டறியுங்கள்.",
+  "achievementTitle_impostor_all": "போலி: சாதனையாளர்",
+  "achievementDescription_impostor_all": "போலி விளையாட்டில் சாதாரண வீரர்களின் எல்லாச் சொற்களையும் கண்டறியுங்கள்.",
+  "achievementTitle_halloween_jokers": "பேரழிவின் நான்கு ஜோக்கர்கள்",
+  "achievementDescription_halloween_jokers": "இரு சீட்டுக் கட்டுகளிலும் உள்ள நான்கு ஹாலோவீன் ஜோக்கர்களையும் கண்டறியுங்கள்.",
+  "achievementTitle_christmas_list_switch": "கிறிஸ்துமஸ்: ஒரு பட்டியலிலிருந்து மற்றொன்றுக்கு",
+  "achievementDescription_christmas_list_switch": "கிறிஸ்துமஸின் போது ஒரு வீரரை சாண்டாவின் நல்ல மற்றும் குறும்புக்காரக் குழந்தைகளின் பட்டியல்களுக்கு இடையே மாற்றுங்கள்.",
+  "achievementTitle_easter_eggs": "ஈஸ்டர்: முட்டை வேட்டைக்காரர்",
+  "achievementDescription_easter_eggs": "மறைத்து வைக்கப்பட்ட ஏழு ஈஸ்டர் முட்டைகளையும் கண்டுபிடியுங்கள்.",
+  "achievementEasterEgg": "மறைக்கப்பட்ட ஈஸ்டர் முட்டை",
+  "supportLicenses": "உரிமங்களைப் பார்க்கவும்"
+}

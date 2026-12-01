@@ -1,0 +1,274 @@
+import '../data/prompt_pool_keys.dart';
+
+abstract final class AchievementKeys {
+  static const String womboComboRulebook = 'wombo_combo_rulebook';
+  static const String teamChallengeChampion = 'team_challenge_champion';
+  static const String terribleDecisionsExpert = 'terrible_decisions_expert';
+  static const String truthSeeker = 'truth_seeker';
+  static const String womboComboGeek = 'wombo_combo_geek';
+  static const String mostLikelyLegend = 'most_likely_legend';
+  static const String womboComboBottomsUp = 'wombo_combo_bottoms_up';
+  static const String womboComboChampion = 'wombo_combo_champion';
+  static const String roulettePlaceYourBets = 'roulette_place_your_bets';
+  static const String rouletteMasterOfGambling = 'roulette_master_of_gambling';
+  static const String daredevil100 = 'daredevil_100';
+  static const String daredevilAll = 'daredevil_all';
+  static const String countdown100 = 'countdown_100';
+  static const String countdown300 = 'countdown_300';
+  static const String countdownAll = 'countdown_all';
+  static const String never100 = 'never_100';
+  static const String never300 = 'never_300';
+  static const String never500 = 'never_500';
+  static const String neverAll = 'never_all';
+  static const String horseRacePlayed = 'horse_race_played';
+  static const String horseRaceFourSuits = 'horse_race_four_suits';
+  static const String genericNeverPlayed = 'generic_never_played';
+  static const String genericMostLikelyPlayed = 'generic_most_likely_played';
+  static const String genericTerriblePlayed = 'generic_terrible_played';
+  static const String genericTruthDarePlayed = 'generic_truth_dare_played';
+  static const String generic321Played = 'generic_321_played';
+  static const String genericTeamsPlayed = 'generic_teams_played';
+  static const String genericAllPlayed = 'generic_all_played';
+  static const String genericImpostorPlayed = 'generic_impostor_played';
+  static const String genericVersusPlayed = 'generic_versus_played';
+  static const String impostor100 = 'impostor_100';
+  static const String impostorAll = 'impostor_all';
+  static const String halloweenJokers = 'halloween_jokers';
+  static const String christmasListSwitch = 'christmas_list_switch';
+  static const String easterEggs = 'easter_eggs';
+}
+
+abstract final class AchievementPoolKeys {
+  static const String rules = PromptPoolKeys.rules;
+  static const String frikiQuestions = PromptPoolKeys.frikiQuestions;
+  static const String challenges123 = PromptPoolKeys.challenges123;
+  static const String mostLikely = PromptPoolKeys.quienMasProbableFrases;
+  static const String terribleDecisions = PromptPoolKeys.preferencias;
+  static const String truths = PromptPoolKeys.verdades;
+  static const String dares = PromptPoolKeys.retos;
+  static const String teams = PromptPoolKeys.equipos;
+  static const String drinkingPhrases = PromptPoolKeys.beber;
+  static const String neverHaveIEver = PromptPoolKeys.yoNuncaFrases;
+  static const String impostorPairs = PromptPoolKeys.impostorPairs;
+  static const int impostorWordCount = PromptPoolKeys.impostorWordCount;
+
+  static const List<String> all = <String>[
+    rules,
+    frikiQuestions,
+    challenges123,
+    mostLikely,
+    terribleDecisions,
+    truths,
+    dares,
+    teams,
+    drinkingPhrases,
+    neverHaveIEver,
+    impostorPairs
+  ];
+}
+
+enum GenericAchievementMode {
+  neverHaveIEver,
+  mostLikely,
+  terribleDecisions,
+  truthOrDare,
+  oneTwoThree,
+  teamChallenges,
+  impostor,
+  versus
+}
+
+extension GenericAchievementModeKey on GenericAchievementMode {
+  String get storageKey => switch (this) {
+    GenericAchievementMode.neverHaveIEver => 'never_have_i_ever',
+    GenericAchievementMode.mostLikely => 'most_likely',
+    GenericAchievementMode.terribleDecisions => 'terrible_decisions',
+    GenericAchievementMode.truthOrDare => 'truth_or_dare',
+    GenericAchievementMode.oneTwoThree => 'one_two_three',
+    GenericAchievementMode.teamChallenges => 'team_challenges',
+    GenericAchievementMode.impostor => 'impostor',
+    GenericAchievementMode.versus => 'versus'
+  };
+
+  String get achievementKey => switch (this) {
+    GenericAchievementMode.neverHaveIEver => AchievementKeys.genericNeverPlayed,
+    GenericAchievementMode.mostLikely => AchievementKeys.genericMostLikelyPlayed,
+    GenericAchievementMode.terribleDecisions => AchievementKeys.genericTerriblePlayed,
+    GenericAchievementMode.truthOrDare => AchievementKeys.genericTruthDarePlayed,
+    GenericAchievementMode.oneTwoThree => AchievementKeys.generic321Played,
+    GenericAchievementMode.teamChallenges => AchievementKeys.genericTeamsPlayed,
+    GenericAchievementMode.impostor => AchievementKeys.genericImpostorPlayed,
+    GenericAchievementMode.versus => AchievementKeys.genericVersusPlayed
+  };
+}
+
+class AchievementSyncUpdate {
+  AchievementSyncUpdate({
+    Set<String>? unlock,
+    Map<String, int>? steps
+  })  : unlock = unlock ?? <String>{},
+  steps = steps ?? <String, int>{};
+
+  final Set<String> unlock;
+  final Map<String, int> steps;
+
+  bool get isEmpty => unlock.isEmpty && steps.isEmpty;
+
+  void merge(AchievementSyncUpdate other) {
+    unlock.addAll(other.unlock);
+    for (final entry in other.steps.entries) {
+      final previous = steps[entry.key] ?? 0;
+      if (entry.value > previous) {
+        steps[entry.key] = entry.value;
+      }
+    }
+  }
+}
+
+class AchievementRules {
+  AchievementRules._();
+
+  static AchievementSyncUpdate forPromptPool({
+    required String poolKey,
+    required int discovered,
+    required int total
+  }) {
+    final update = AchievementSyncUpdate();
+    if (total <= 0 || discovered <= 0) return update;
+
+    void unlockWhenComplete(String key) {
+      if (discovered >= total) update.unlock.add(key);
+    }
+
+    void setIncremental(String key) {
+      final target = achievementTargets[key]!;
+      update.steps[key] = discovered > target ? target : discovered;
+    }
+
+    switch (poolKey) {
+      case AchievementPoolKeys.rules:
+        unlockWhenComplete(AchievementKeys.womboComboRulebook);
+        break;
+      case AchievementPoolKeys.teams:
+        unlockWhenComplete(AchievementKeys.teamChallengeChampion);
+        break;
+      case AchievementPoolKeys.terribleDecisions:
+        unlockWhenComplete(AchievementKeys.terribleDecisionsExpert);
+        break;
+      case AchievementPoolKeys.truths:
+        unlockWhenComplete(AchievementKeys.truthSeeker);
+        break;
+      case AchievementPoolKeys.frikiQuestions:
+        unlockWhenComplete(AchievementKeys.womboComboGeek);
+        break;
+      case AchievementPoolKeys.mostLikely:
+        unlockWhenComplete(AchievementKeys.mostLikelyLegend);
+        break;
+      case AchievementPoolKeys.drinkingPhrases:
+        unlockWhenComplete(AchievementKeys.womboComboBottomsUp);
+        break;
+      case AchievementPoolKeys.dares:
+        setIncremental(AchievementKeys.daredevil100);
+        unlockWhenComplete(AchievementKeys.daredevilAll);
+        break;
+      case AchievementPoolKeys.challenges123:
+        setIncremental(AchievementKeys.countdown100);
+        setIncremental(AchievementKeys.countdown300);
+        unlockWhenComplete(AchievementKeys.countdownAll);
+        break;
+      case AchievementPoolKeys.impostorPairs:
+        setIncremental(AchievementKeys.impostor100);
+        unlockWhenComplete(AchievementKeys.impostorAll);
+        break;
+      case AchievementPoolKeys.neverHaveIEver:
+        setIncremental(AchievementKeys.never100);
+        setIncremental(AchievementKeys.never300);
+        setIncremental(AchievementKeys.never500);
+        unlockWhenComplete(AchievementKeys.neverAll);
+        break;
+    }
+
+    return update;
+  }
+
+  static AchievementSyncUpdate forGenericModes(Set<String> playedModes, {
+    bool legacyExplorerUnlocked = false,
+    bool womboPlayed = false,
+    bool roulettePlayed = false,
+    bool horseRacePlayed = false
+  }) {
+    final update = AchievementSyncUpdate();
+
+    for (final mode in GenericAchievementMode.values) {
+      if (playedModes.contains(mode.storageKey)) {
+        update.unlock.add(mode.achievementKey);
+      }
+    }
+
+    if (legacyExplorerUnlocked || (womboPlayed && roulettePlayed && horseRacePlayed &&
+        GenericAchievementMode.values.every((mode) => playedModes.contains(mode.storageKey)))) {
+      update.unlock.add(AchievementKeys.genericAllPlayed);
+    }
+
+    return update;
+  }
+}
+
+const achievementTargets = <String, int>{
+  AchievementKeys.daredevil100: 100,
+  AchievementKeys.countdown100: 100,
+  AchievementKeys.countdown300: 300,
+  AchievementKeys.never100: 100,
+  AchievementKeys.never300: 300,
+  AchievementKeys.never500: 500,
+  AchievementKeys.impostor100: 100,
+  AchievementKeys.halloweenJokers: 4,
+  AchievementKeys.easterEggs: 7
+};
+
+class AchievementEntry {
+  const AchievementEntry(this.key);
+
+  final String key;
+  int? get target => achievementTargets[key];
+
+  bool isComplete(AchievementSyncUpdate progress) => progress.unlock.contains(key) || (target != null && (progress.steps[key] ?? 0) >= target!);
+}
+
+const List<AchievementEntry> achievementEntries = [
+  AchievementEntry(AchievementKeys.womboComboRulebook),
+  AchievementEntry(AchievementKeys.teamChallengeChampion),
+  AchievementEntry(AchievementKeys.terribleDecisionsExpert),
+  AchievementEntry(AchievementKeys.truthSeeker),
+  AchievementEntry(AchievementKeys.womboComboGeek),
+  AchievementEntry(AchievementKeys.mostLikelyLegend),
+  AchievementEntry(AchievementKeys.womboComboBottomsUp),
+  AchievementEntry(AchievementKeys.womboComboChampion),
+  AchievementEntry(AchievementKeys.roulettePlaceYourBets),
+  AchievementEntry(AchievementKeys.rouletteMasterOfGambling),
+  AchievementEntry(AchievementKeys.daredevil100),
+  AchievementEntry(AchievementKeys.daredevilAll),
+  AchievementEntry(AchievementKeys.countdown100),
+  AchievementEntry(AchievementKeys.countdown300),
+  AchievementEntry(AchievementKeys.countdownAll),
+  AchievementEntry(AchievementKeys.never100),
+  AchievementEntry(AchievementKeys.never300),
+  AchievementEntry(AchievementKeys.never500),
+  AchievementEntry(AchievementKeys.neverAll),
+  AchievementEntry(AchievementKeys.horseRacePlayed),
+  AchievementEntry(AchievementKeys.horseRaceFourSuits),
+  AchievementEntry(AchievementKeys.genericNeverPlayed),
+  AchievementEntry(AchievementKeys.genericMostLikelyPlayed),
+  AchievementEntry(AchievementKeys.genericTerriblePlayed),
+  AchievementEntry(AchievementKeys.genericTruthDarePlayed),
+  AchievementEntry(AchievementKeys.generic321Played),
+  AchievementEntry(AchievementKeys.genericTeamsPlayed),
+  AchievementEntry(AchievementKeys.genericImpostorPlayed),
+  AchievementEntry(AchievementKeys.genericVersusPlayed),
+  AchievementEntry(AchievementKeys.impostor100),
+  AchievementEntry(AchievementKeys.impostorAll),
+  AchievementEntry(AchievementKeys.halloweenJokers),
+  AchievementEntry(AchievementKeys.christmasListSwitch),
+  AchievementEntry(AchievementKeys.easterEggs),
+  AchievementEntry(AchievementKeys.genericAllPlayed)
+];

@@ -1,0 +1,571 @@
+{
+  "@@locale": "el",
+  "enterName": "Εισαγάγετε ένα όνομα",
+  "duplicateName": "Αυτό το όνομα υπάρχει ήδη",
+  "nameTooLong": "Το όνομα δεν μπορεί να ξεπερνά τους 15 χαρακτήρες",
+  "gameYoNunca": "Ποτέ δεν έχω",
+  "gameMostLikely": "Ποιος είναι πιο πιθανό να...;",
+  "gameTerribleDecisions": "Τρομερές Αποφάσεις",
+  "gameHorseRace": "Ιπποδρομία",
+  "gameTruthDare": "Αλήθεια ή Θάρρος",
+  "game321Drink": "3, 2, 1... Πιες!",
+  "gameDrinkRoulette": "Ρουλέτα Ποτού",
+  "adultWarning": "Αυτή η εφαρμογή περιέχει θέματα για ενήλικες και αναφορές στο αλκοόλ. Προορίζεται μόνο για ενήλικες",
+  "addNamesHint": "Προσθήκη ονομάτων",
+  "add": "Προσθήκη",
+  "addNamesUnlockModes": "Προσθέστε παίκτες για να ξεκλειδώσετε περισσότερες λειτουργίες, προκλήσεις και ερωτήσεις",
+  "discards": "Απορριφθέντα",
+  "empty": "Κενό",
+  "placeYourBets": "Τοποθετήστε τα στοιχήματά σας!",
+  "deck": "Τράπουλα",
+  "deckCards": "{count, plural, =0{0 κάρτες} =1{1 κάρτα} other{{count} κάρτες}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Παίξε ξανά",
+  "drawCard": "Τράβηξε κάρτα",
+  "raceAboutToStart": "Η κούρσα ξεκινάει!",
+  "betOnWinningHorse": "Στοιχηματίστε στο άλογο που πιστεύετε ότι θα κερδίσει",
+  "startRace": "Έναρξη κούρσας",
+  "back": "Πίσω",
+  "suitOros": "Νομίσματα",
+  "suitCopas": "Κύπελλα",
+  "suitEspadas": "Σπαθιά",
+  "suitBastos": "Ράβδοι",
+  "turnOf": "Σειρά του:",
+  "drinkForEachMissing": "Πιες για κάθε απάντηση που λείπει",
+  "nextPlayer": "Επόμενος Παίκτης",
+  "thoseWhoDidDrink": "Όσοι το έχουν κάνει ή τους το έχουν κάνει, πίνουν! 🍻",
+  "yoNuncaUpper": "ΠΟΤΕ ΔΕΝ ΕΧΩ",
+  "mostLikelyUpper": "ΠΟΙΟΣ ΕΙΝΑΙ ΠΙΟ ΠΙΘΑΝΟ ΝΑ...;",
+  "whatDoYouPreferUpper": "ΤΙ ΘΑ ΠΡΟΤΙΜΟΥΣΕΣ;",
+  "choose": "Επίλεξε:",
+  "truthUpper": "ΑΛΗΘΕΙΑ",
+  "dareUpper": "ΘΑΡΡΟΣ",
+  "playersLabel": "Παίκτες:",
+  "nextChallenge": "Επόμενη Πρόκληση",
+  "viewTeams": "Προβολή Ομάδων",
+  "teams": "Ομάδες",
+  "blueTeam": "Μπλε Ομάδα",
+  "redTeam": "Κόκκινη Ομάδα",
+  "managePlayers": "Διαχείριση Παικτών",
+  "managePlayersButton": "Διαχείριση Παικτών",
+  "playerNameHint": "Όνομα παίκτη",
+  "currentPlayers": "Τρέχοντες Παίκτες ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Οι αλλαγές αποθηκεύονται αυτόματα",
+  "playersReady": "{count, plural, =1{1 παίκτης έτοιμος} other{{count} παίκτες έτοιμοι}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Κανόνας",
+  "cellChallengeTitle": "Πρόκληση",
+  "cellGeekQuestionTitle": "Geek Ερώτηση",
+  "everyoneAnswers": "Απαντούν όλοι",
+  "selectedPlayerDrinks": "Ο επιλεγμένος παίκτης πίνει",
+  "truthTitle": "Αλήθεια",
+  "everyoneFinishesDrink": "Όλοι τελειώνουν το ποτό τους!",
+  "drinkTitle": "Ποτό!",
+  "cheers": "Στην υγειά μας 🍻",
+  "drinkActionTitle": "Πιες!",
+  "preferenceTitle": "Τι θα προτιμούσες;",
+  "preferenceExplanation": "Όλοι απαντούν, η μειοψηφία πίνει",
+  "communistRoundContent": "ΚΟΜΜΟΥΝΙΣΤΙΚΟΣ ΓΥΡΟΣ ☭, αν ένας παίκτης πρέπει να πιει, πίνουν όλοι",
+  "communistRoundTitle": "ΚΟΜΜΟΥΝΙΣΤΙΚΟΣ ΓΥΡΟΣ!",
+  "everyoneDrinks": "Όλοι πίνουν!",
+  "cellLabel": "Τετράγωνο:",
+  "wait": "Περίμενε...",
+  "tapDiceToRoll": "Πάτησε το ζάρι\nγια να ρίξεις",
+  "tapAnywhereToContinue": "Πάτησε οπουδήποτε για να συνεχίσεις",
+  "cellNumber": "Τετράγωνο {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Έναρξη Χρονομέτρου",
+  "secondsRemaining": "δευτερόλεπτα απομένουν",
+  "skipTimer": "Παράλειψη Χρονομέτρου",
+  "timeUp": "Τέλος χρόνου!",
+  "continueButton": "Συνέχεια",
+  "congratulations": "Συγχαρητήρια!",
+  "playerWon": "Ο/Η {player} κέρδισε το παιχνίδι",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Ευχαριστούμε που έπαιξες Wombo Combo!",
+  "noBetsYet": "Δεν υπάρχουν ακόμη στοιχήματα",
+  "myBets": "Τα Στοιχήματά μου:",
+  "rouletteRed": "Κόκκινο",
+  "rouletteBlack": "Μαύρο",
+  "rouletteGreen": "Πράσινο",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Ζυγό",
+  "rouletteOdd": "Μονό",
+  "rouletteFirstDozen": "1η δωδεκάδα",
+  "rouletteSecondDozen": "2η δωδεκάδα",
+  "rouletteThirdDozen": "3η δωδεκάδα",
+  "rouletteColumnOne": "Στήλη 1",
+  "rouletteColumnTwo": "Στήλη 2",
+  "rouletteColumnThree": "Στήλη 3",
+  "roulettePayoutTwoToOne": "2 προς 1",
+  "rouletteRedUpper": "ΚΟΚΚΙΝΟ",
+  "rouletteBlackUpper": "ΜΑΥΡΟ",
+  "rouletteEvenUpper": "ΖΥΓΟ",
+  "rouletteOddUpper": "ΜΟΝΟ",
+  "sipCount": "{count, plural, =1{1 γουλιά} other{{count} γουλιές}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 ποτήρι} other{{count} ποτήρια}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ΚΕΡΔΙΖΕΙ 1 ΓΟΥΛΙΑ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ} other{ΚΕΡΔΙΖΕΙ {count} ΓΟΥΛΙΕΣ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ΠΙΝΕΙ 1 ΓΟΥΛΙΑ} other{ΠΙΝΕΙ {count} ΓΟΥΛΙΕΣ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{ΚΕΡΔΙΖΕΙ 1 ΠΟΤΗΡΙ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ} other{ΚΕΡΔΙΖΕΙ {count} ΠΟΤΗΡΙΑ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{ΠΙΝΕΙ 1 ΠΟΤΗΡΙ} other{ΠΙΝΕΙ {count} ΠΟΤΗΡΙΑ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ΧΩΡΙΣ ΑΛΛΑΓΕΣ",
+  "betCount": "{count, plural, =1{1 στοίχημα} other{{count} στοιχήματα}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Πρώτος Παίκτης",
+  "previous": "Προηγούμενος",
+  "lastPlayer": "Τελευταίος Παίκτης",
+  "next": "Επόμενος",
+  "spinRoulette": "Γύρισε τη Ρουλέτα",
+  "rouletteResult": "Αποτέλεσμα Ρουλέτας",
+  "rouletteColorResult": "Χρώμα: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Πάτησε για παράλειψη",
+  "homeWidgetFirstLaunch": "Άνοιξε την εφαρμογή μία φορά για να ενεργοποιήσεις το widget",
+  "bugReportTitle": "Αναφορά σφάλματος",
+  "bugReportTypeLabel": "Τύπος σφάλματος",
+  "bugReportCategoryTranslation": "Μετάφραση",
+  "bugReportCategoryFunctionality": "Λειτουργία",
+  "bugReportCategoryOther": "Άλλο",
+  "bugReportAdditionalInfoLabel": "Πρόσθετες πληροφορίες",
+  "bugReportAdditionalInfoHint": "Τι συνέβη; Τι περιμένατε να συμβεί;",
+  "bugReportDiagnosticsNote": "Τα τεχνικά δεδομένα της τρέχουσας οθόνης συμπεριλαμβάνονται αυτόματα. Τα ονόματα των παικτών δεν συμπεριλαμβάνονται.",
+  "bugReportSend": "Αποστολή αναφοράς",
+  "bugReportSending": "Αποστολή…",
+  "bugReportSent": "Η αναφορά στάλθηκε επιτυχώς",
+  "bugReportSendFailedCopied": "Δεν ήταν δυνατή η αποστολή. Η αναφορά αντιγράφηκε στο πρόχειρο.",
+  "bugReportSendFailed": "Δεν ήταν δυνατή η αποστολή της αναφοράς",
+  "supportOnlineProjects": "Μπορείς να με βοηθήσεις να διατηρώ τα έργα μου online!",
+  "supportOtherProjects": "Άλλα έργα",
+  "enableDarkMode": "Ενεργοποίηση σκοτεινής λειτουργίας",
+  "disableDarkMode": "Απενεργοποίηση σκοτεινής λειτουργίας",
+  "fortuneWheel": "Τροχός της τύχης",
+  "achievementsTitle": "Επιτεύγματα",
+  "achievementsRefreshProgress": "Ανανέωση προόδου",
+  "achievementsLoadError": "Δεν ήταν δυνατή η φόρτωση της προόδου.",
+  "achievementsCount": "{completed} από {total} ξεκλείδωτα",
+  "achievementsUnlocked": "Ξεκλείδωτο",
+  "achievementsLocked": "Κλειδωμένο",
+  "achievementsPlayUnavailable": "Το Google Play Games δεν είναι διαθέσιμο. Μπορείτε να δείτε τα επιτεύγματά σας εδώ.",
+  "supportOpenLinkFailed": "Δεν ήταν δυνατό το άνοιγμα του συνδέσμου.",
+  "supportProjectTooltip": "Υποστηρίξτε το έργο",
+  "privacyOptionsTooltip": "Επιλογές απορρήτου",
+  "volumeTooltip": "Όγκος",
+  "gameBoardNotConfigured": "Σφάλμα: Η πλακέτα δεν έχει διαμορφωθεί",
+  "webLoadGamesFailed": "Δεν ήταν δυνατή η φόρτωση των παιχνιδιών. Ελέγξτε τη σύνδεσή σας.",
+  "appStartupFailed": "Δεν ήταν δυνατή η εκκίνηση Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Κανονισμός",
+  "achievementDescription_wombo_combo_rulebook": "Ανακαλύψτε κάθε κανόνα.",
+  "achievementTitle_team_challenge_champion": "Πρωταθλητής Ομάδας Πρόκλησης",
+  "achievementDescription_team_challenge_champion": "Ανακαλύψτε κάθε πρόκληση της ομάδας.",
+  "achievementTitle_terrible_decisions_expert": "Εμπειρογνώμονας τρομερών αποφάσεων",
+  "achievementDescription_terrible_decisions_expert": "Ανακαλύψτε κάθε τρομερή απόφαση.",
+  "achievementTitle_truth_seeker": "Αλήθεια ή Θάρρος: αναζητητής της αλήθειας",
+  "achievementDescription_truth_seeker": "Ανακαλύψτε κάθε αλήθεια.",
+  "achievementTitle_wombo_combo_geek": "Φανατικός του Wombo Combo",
+  "achievementDescription_wombo_combo_geek": "Ανακαλύψτε κάθε ερώτηση geek.",
+  "achievementTitle_most_likely_legend": "Πιθανότερος Θρύλος",
+  "achievementDescription_most_likely_legend": "Ανακαλύψτε κάθε Πιθανότατο μήνυμα.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Κάτω επάνω",
+  "achievementDescription_wombo_combo_bottoms_up": "Ανακαλύψτε κάθε προτροπή για κατανάλωση.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Πρωταθλητής",
+  "achievementDescription_wombo_combo_champion": "Ολοκληρώστε ένα παιχνίδι Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Ρουλέτα: Τοποθετήστε τα στοιχήματά σας",
+  "achievementDescription_roulette_place_your_bets": "Παίξτε ρουλέτα μια φορά.",
+  "achievementTitle_roulette_master_of_gambling": "Ρουλέτα: Master of Gambling",
+  "achievementDescription_roulette_master_of_gambling": "Κερδίστε ένα στοίχημα ρουλέτας στο μηδέν.",
+  "achievementTitle_daredevil_100": "Αλήθεια ή Θάρρος: ατρόμητος",
+  "achievementDescription_daredevil_100": "Ανακαλύψτε 100 τόλμη.",
+  "achievementTitle_daredevil_all": "Αλήθεια ή Θάρρος: ατρόμητος II",
+  "achievementDescription_daredevil_all": "Ανακαλύψτε κάθε τόλμη.",
+  "achievementTitle_countdown_100": "3 2 1 Ποτό: Πρωτάρης",
+  "achievementDescription_countdown_100": "Ανακαλύψτε 100 προτροπές αντίστροφης μέτρησης.",
+  "achievementTitle_countdown_300": "3 2 1 Ποτό: Ειδικός",
+  "achievementDescription_countdown_300": "Ανακαλύψτε 300 προτροπές αντίστροφης μέτρησης.",
+  "achievementTitle_countdown_all": "3 2 1 Ποτό: Θρύλος",
+  "achievementDescription_countdown_all": "Ανακαλύψτε κάθε προτροπή αντίστροφης μέτρησης.",
+  "achievementTitle_never_100": "Ποτέ δεν έχω: αρχάριος",
+  "achievementDescription_never_100": "Ανακαλύψτε 100 υποδείξεις Ποτέ δεν έχω.",
+  "achievementTitle_never_300": "Ποτέ δεν έχω: τακτικός παίκτης",
+  "achievementDescription_never_300": "Ανακαλύψτε 300 υποδείξεις Ποτέ δεν έχω.",
+  "achievementTitle_never_500": "Ποτέ δεν έχω: ειδικός",
+  "achievementDescription_never_500": "Ανακαλύψτε 500 υποδείξεις Ποτέ δεν έχω.",
+  "achievementTitle_never_all": "Ποτέ δεν έχω: θρύλος",
+  "achievementDescription_never_all": "Ανακαλύψτε κάθε προτροπή Ποτέ δεν έχω.",
+  "achievementTitle_horse_race_played": "Ιπποδρομία: Γραμμή εκκίνησης",
+  "achievementDescription_horse_race_played": "Ξεκινήστε μια ιπποδρομία.",
+  "achievementTitle_horse_race_four_suits": "Ιπποδρομία: Τέσσερα κοστούμια",
+  "achievementDescription_horse_race_four_suits": "Κερδίστε με καθένα από τα τέσσερα κοστούμια.",
+  "achievementTitle_generic_never_played": "Ποτέ δεν έχω: πρώτος γύρος",
+  "achievementDescription_generic_never_played": "Παίξτε Ποτέ δεν έχω.",
+  "achievementTitle_generic_most_likely_played": "Πιθανότατα: Πρώτη επιλογή",
+  "achievementDescription_generic_most_likely_played": "Παίξτε το πιο πιθανό.",
+  "achievementTitle_generic_terrible_played": "Τρομερές αποφάσεις: Δύσκολη επιλογή",
+  "achievementDescription_generic_terrible_played": "Παίξτε τρομερές αποφάσεις.",
+  "achievementTitle_generic_truth_dare_played": "Αλήθεια ή τόλμη: Η κίνησή σας",
+  "achievementDescription_generic_truth_dare_played": "Παίξτε Αλήθεια ή Θάρρος.",
+  "achievementTitle_generic_321_played": "3 2 1 Ποτό: Η αντίστροφη μέτρηση ξεκίνησε",
+  "achievementDescription_generic_321_played": "Παίξτε 3 2 1.",
+  "achievementTitle_generic_teams_played": "Προκλήσεις ομάδας: Παίκτης ομάδας",
+  "achievementDescription_generic_teams_played": "Παίξτε Προκλήσεις ομάδας.",
+  "achievementTitle_generic_all_played": "Εξερεύνηση λειτουργίας πάρτι",
+  "achievementDescription_generic_all_played": "Εξερεύνησε όλους τους τρόπους παιχνιδιού.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Versus",
+  "versusTextStart": "Έναρξη",
+  "versusTextBetPrompt": "Ποιος πιστεύετε ότι θα κερδίσει; Τοποθετήστε τα στοιχήματά σας!",
+  "versusTextTicTacToeInfo": "Κάνω με τη σειρά. Κάντε μια γραμμή των τριών για να κερδίσετε.",
+  "versusTextCell": "Πλατεία",
+  "versusTextEmptyCell": "άδειο",
+  "versusTextCard": "Κάρτα",
+  "versusTextFaceDown": "μπρούμυτα",
+  "versusTextMatched": "ταίριαξε",
+  "versusTextHeart": "καρδιά",
+  "versusTextCoin": "νόμισμα",
+  "versusTextDiamond": "διαμάντι",
+  "versusTextClover": "τριφύλλι",
+  "versusTextCrown": "στέμμα",
+  "versusTextSpade": "φτυάρι",
+  "versusTextUp": "Πάνω",
+  "versusTextDown": "Κάτω",
+  "versusTextPongField": "Πορτρέτο Πονγκ. Σύρετε το επάνω ή το κάτω κουπί οριζόντια.",
+  "versusTextRockPaper": "Βράχος, χαρτί, ψαλίδι",
+  "versusTextOddsEvens": "Πιθανότητες ή ζυγά",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "Ρετρό Πονγκ",
+  "versusTextMemory": "Μνήμη",
+  "versusTextThumbWar": "Πόλεμος αντίχειρα",
+  "versusTextStaring": "Διαγωνισμός βλέμματος",
+  "versusTextHighFive": "Αντανακλαστική μονομαχία",
+  "versusTextRockPaperInfo": "Στα τρία, και τα δύο δείχνουν βράχο, χαρτί ή ψαλίδι. Η καλύτερη από τις τρεις νίκες.",
+  "versusTextOddsEvensInfo": "Επιλέξτε μονό ή ζυγό και, στη συνέχεια, το καθένα δείχνει 0 έως 5 δάχτυλα ταυτόχρονα. Προσθέστε τα για να βρείτε τον νικητή.",
+  "versusTextThumbWarInfo": "Κλειδώστε τα χέρια και προσπαθήστε να καρφιτσώσετε τον αντίχειρα του άλλου παίκτη για τρία δευτερόλεπτα.",
+  "versusTextStaringInfo": "Κοιτάξτε ο ένας τον άλλον στα μάτια. Ο πρώτος που αναβοσβήνει ή γελάει χάνει.",
+  "versusTextHighFiveInfo": "Τεντώστε τα χέρια σας. Προσπαθήστε να χτυπήσετε το χέρι του άλλου παίκτη πριν το τραβήξει μακριά. Αλλάξτε ρόλους μετά από κάθε προσπάθεια.",
+  "versusTextTurn": "Στροφή:",
+  "versusTextWins": "κερδίζει!",
+  "versusTextDraw": "Ισοπαλία!",
+  "versusTextMemoryInfo": "Βρείτε ταιριαστά ζευγάρια. Ένας αγώνας σου δίνει άλλη τροπή.",
+  "versusTextPongInfo": "Κάθε παίκτης ελέγχει το κουπί στο τέλος του τηλεφώνου του. Πρώτη έως 3 πόντους νίκες.",
+  "versusTextAgain": "Παίξτε ξανά",
+  "versusTextAtLeastTwo": "Προσθέστε τουλάχιστον δύο παίκτες για να παίξουν το Versus.",
+  "versusTextClose": "Κλείσιμο",
+  "versusTextLeft": "Αριστερά",
+  "versusTextRight": "Σωστά",
+  "versusTextPoker": "Πόκερ 5-Card Draw",
+  "versusTextPokerIntro": "Κάθε παίκτης παίρνει πέντε φύλλα και μπορεί να αντικαταστήσει έως και τρία. Το καλύτερο χέρι κερδίζει. Περάστε το τηλέφωνο ανάμεσα στις στροφές.",
+  "versusTextPokerPass": "Περάστε το τηλέφωνο στην ονομαζόμενη συσκευή αναπαραγωγής. Μόνο αυτοί πρέπει να αποκαλύψουν το χέρι τους.",
+  "versusTextPokerReveal": "Αποκαλύψτε τις κάρτες μου",
+  "versusTextPokerSelection": "Επιλέξτε έως και τρία φύλλα για αντικατάσταση ή κρατήστε και τα πέντε.",
+  "versusTextPokerDraw": "Επιβεβαιώστε το χέρι",
+  "versusTextCardRank": "κατάταξη",
+  "versusTextAssetError": "Δεν είναι δυνατή η φόρτωση των εικόνων της κάρτας.",
+  "versusTextWanted": "Καταζητούμενος",
+  "versusTextWantedInfo": "Βρείτε τα 3 εικονίδια που ταιριάζουν ανάμεσα σε 35 κινούμενες εικόνες στο δικό σας πεδίο. Πρώτος να βρει και τις 3 νίκες. Μετά από 20 δευτερόλεπτα, το υψηλότερο σκορ κερδίζει. ισοπαλία.",
+  "versusTextWantedFind": "Βρείτε",
+  "versusTextWantedItem": "Κινούμενη εικόνα",
+  "versusTextArmWrestle": "μπράτσα",
+  "versusTextArmWrestleInfo": "Τοποθετήστε τους αγκώνες σας σε ένα σταθερό τραπέζι, σφίξτε τα χέρια και προσπαθήστε να χαμηλώσετε το χέρι του άλλου παίκτη. Σταματήστε αμέσως αν πονάει.",
+  "versusTextTapRace": "Πατήστε σπριντ",
+  "versusTextTapRaceInfo": "Και οι δύο παίκτες πατούν το δικό τους κουμπί όσο πιο γρήγορα γίνεται για 10 δευτερόλεπτα. Η υψηλότερη βαθμολογία κερδίζει.",
+  "versusTextTap": "ΠΑΡΑΚΕΝΤΗΣΗ!",
+  "versusTextTrafficLight": "Φανάρι",
+  "versusTextTrafficLightInfo": "Περιμένετε να γίνει πράσινο και μετά πατήστε το δικό σας κουμπί. Ένα πάτημα ενώ το κόκκινο είναι λάθος εκκίνηση και χάνει. Η πιο γρήγορη αντίδραση κερδίζει.",
+  "versusTextLightWait": "ΠΕΡΙΜΕΝΕΤΕ",
+  "versusTextLightNow": "ΠΑΤΕ!",
+  "versusTextLightPress": "ΠΑΡΑΚΕΝΤΗΣΗ!",
+  "versusTextLightFalseStart": "Λάθος εκκίνηση",
+  "versusTextLightNoReaction": "Καμία αντίδραση",
+  "versusTextLightFinished": "Τελειωμένο",
+  "versusTextPerfectTimer": "Τέλειο χρονόμετρο",
+  "versusTextPerfectTimerInfo": "Κάθε παίκτης προσπαθεί κρυφά να σταματήσει ένα χρονόμετρο ακριβώς στα 5.000 δευτερόλεπτα. Περάστε το τηλέφωνο ανάμεσα στις στροφές. Ο πιο κοντινός κερδίζει.",
+  "versusTextClockPass": "Περάστε το τηλέφωνο στο",
+  "versusTextClockStart": "Έναρξη χρονοδιακόπτη",
+  "versusTextClockStop": "ΣΤΑΣΗ!",
+  "versusTextClockTarget": "Στόχος: 5.000 δευτ",
+  "versusTextClockRunning": "Η ώρα είναι κρυμμένη. Σταματήστε όσο το δυνατόν πιο κοντά στα πέντε δευτερόλεπτα.",
+  "versusTextDanceDuel": "Χορευτική μάχη",
+  "versusTextDanceDuelInfo": "Και οι δύο χορεύουν για 20 δευτερόλεπτα σε ένα τραγούδι ή ρυθμό που έχει επιλέξει η ομάδα. Όλοι οι άλλοι επιλέγουν τον νικητή.",
+  "versusTextHigherLower": "Ανώτερο ή χαμηλότερο",
+  "versusTextHigherLowerInfo": "Εναλλάξτε με το τηλέφωνο. Κάθε παίκτης προβλέπει αν το επόμενο φύλλο θα είναι υψηλότερο ή χαμηλότερο, πέντε φορές. Ο άσος είναι υψηλότερος. οι πιο σωστές προβλέψεις κερδίζουν.",
+  "versusTextHigher": "Πιο ψηλά",
+  "versusTextLower": "Χαμηλότερα",
+  "versusTextHigherPass": "Περάστε το τηλέφωνο στο",
+  "versusTextHigherReady": "Δείξτε την κάρτα μου",
+  "versusTextHigherProgress": "Πρόβλεψη",
+  "versusTextHigherCorrect": "Σωστό!",
+  "versusTextHigherWrong": "Όχι ακριβώς!",
+  "versusTextHigherContinue": "Επόμενη κάρτα",
+  "versusTextCardMatch": "Κάρτες που ταιριάζουν",
+  "versusTextCardMatchInfo": "Παρακολουθήστε τις δύο κάρτες για 20 δευτερόλεπτα. Όταν και οι δύο εμφανίζουν την ίδια τιμή, πατήστε το κουμπί σας πριν από την άλλη συσκευή αναπαραγωγής. Ένα σωστό πρώτο άγγιγμα κερδίζει 1 πόντο. Το πάτημα όταν οι τιμές διαφέρουν κοστίζει 1 βαθμό. Το υψηλότερο σκορ κερδίζει.",
+  "versusTextCardMatchTap": "ΑΓΩΝΑΣ!",
+  "versusTextCardMatchRound": "Ζεύγος",
+  "versusTextCardMatchCorrect": "Σωστό! +1",
+  "versusTextCardMatchFalse": "Λάθος! -1",
+  "versusTextPrecision": "Ακρίβεια",
+  "versusTextPrecisionInfo": "Και οι δύο παίκτες σταματούν τον δικό τους κινούμενο μαρκαδόρο όσο το δυνατόν πιο κοντά στο κέντρο. Έχετε 3 προσπάθειες η καθεμία και 15 δευτερόλεπτα συνολικά. Κάθε προσπάθεια κερδίζει έως και 100 πόντους. το υψηλότερο σύνολο κερδίζει.",
+  "versusTextPrecisionPoints": "σημεία",
+  "versusTextPrecisionTarget": "Σταματήστε τον κινούμενο μαρκαδόρο στο κέντρο",
+  "versusTextPrecisionStop": "ΣΤΑΜΑΤΗΣΤΕ!",
+  "versusTextPrecisionLast": "Τελευταία προσπάθεια",
+  "versusTextPrecisionAttempt": "Προσπάθεια",
+  "versusTextFashionShow": "Μονομαχία πασαρέλας",
+  "versusTextFashionShowInfo": "Περπατήστε εκ περιτροπής τον πιο πρωτότυπο διάδρομό σας. Ο καθένας σας έχει έως και 20 δευτερόλεπτα. Η ομάδα ψηφίζει την καλύτερη πασαρέλα.",
+  "versusTextSquatDuel": "Μονομαχία κατάληψης",
+  "versusTextSquatDuelInfo": "Και οι δύο κάνουν όσο το δυνατόν περισσότερα ελεγχόμενα squats σε 20 δευτερόλεπτα. Μετρήστε μόνο σωστά ολοκληρωμένα squats. ο μεγαλύτερος αριθμός κερδίζει. Σταματήστε εάν αισθάνεστε πόνο.",
+  "versusTextPushUpDuel": "Push-up μονομαχία",
+  "versusTextPushUpDuelInfo": "Και οι δύο κάνουν όσο το δυνατόν περισσότερα ελεγχόμενα push-ups σε 20 δευτερόλεπτα. Μετρήστε μόνο τις σωστά ολοκληρωμένες επαναλήψεις. ο μεγαλύτερος αριθμός κερδίζει. Σταματήστε εάν αισθάνεστε πόνο.",
+  "versusTextJokeDuel": "Κακό αστείο μονομαχία",
+  "versusTextJokeDuelInfo": "Πείτε με τη σειρά σας ανόητα αστεία χωρίς να γελάτε. Ο πρώτος παίκτης που γελάει χάνει. Αν κανένας δεν γελάει, η ομάδα επιλέγει το πιο αστείο.",
+  "versusTextFlexibilityDuel": "Μονομαχία ευελιξίας",
+  "versusTextFlexibilityDuelInfo": "Σταθείτε με ίσια γόνατα και προσπαθήστε να αγγίξετε τα δάχτυλα των ποδιών σας. Ο παίκτης που φτάνει πιο μακριά χωρίς να λυγίσει τα γόνατά του κερδίζει. Μην πιέζετε το τέντωμα.",
+  "versusTextParanormalStoryDuel": "Παραφυσικές ιστορίες",
+  "versusTextParanormalStoryDuelInfo": "Κάθε παίκτης μοιράζεται την πιο παράξενη παραφυσική ή μυστηριώδη ιστορία του. Η ομάδα ψηφίζει την πιο εντυπωσιακή ιστορία.",
+  "versusTextTwerkDuel": "Twerk μονομαχία",
+  "versusTextTwerkDuelInfo": "Και οι δύο παίκτες εκτελούν ένα σύντομο χορό twerk. Η ομάδα ψηφίζει για την πιο πρωτότυπη παράσταση. η συμμετοχή είναι προαιρετική.",
+  "versusTextObjectFlirtDuel": "Μονομαχία γοητείας αντικειμένου",
+  "versusTextObjectFlirtDuelInfo": "Κάθε παίκτης κάνει ένα παιχνιδιάρικο, δημιουργικό κομπλιμέντο σε ένα άψυχο αντικείμενο, όπως ένα φωτιστικό ή μαξιλάρι. Η ομάδα ψηφίζει για την πιο αστεία παράσταση.",
+  "versusTextFloorRaceDuel": "Αγώνας δαπέδου",
+  "versusTextFloorRaceDuelInfo": "Σε ένα καθαρό, ασφαλές πάτωμα, ξαπλώστε και οι δύο με τα πόδια ενωμένα και τα χέρια δίπλα στο σώμα. Αγωνιστείτε σε μια κοντινή συμφωνημένη γραμμή τερματισμού χωρίς όρθια στάση. Σταματήστε εάν νιώθετε άβολα.",
+  "versusTextTeamsRepresentative": "Κάθε ομάδα επιλέγει έναν εκπρόσωπο για να διαγωνιστεί σε ****",
+  "versusTextTeamsSelectRepresentative": "Επιλέξτε έναν εκπρόσωπο από κάθε ομάδα",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Τακτικό",
+  "impostorTextUndercover": "Μυστικό",
+  "impostorTextImpostor": "Απατεώνας",
+  "impostorTextSetUpGame": "Ρύθμιση παιχνιδιού",
+  "impostorTextPlayerCount": "{count} παίκτες",
+  "impostorTextRoleLimits": "Απατεώνες: αυστηρά λιγότεροι από τους μισούς. Απατεώνες και μυστικοί μαζί: το πολύ οι μισοί παίκτες.",
+  "impostorTextAtLeastThree": "Απαιτούνται τουλάχιστον 3 παίκτες.",
+  "impostorTextImpostorCounter": "Απατεώνες (χωρίς λέξη)",
+  "impostorTextUndercoverCounter": "Μυστικό (παρόμοια λέξη)",
+  "impostorTextUndercoverInfo": "Ο μυστικός παίκτης βλέπει μια διαφορετική λέξη και δεν γνωρίζει τον ρόλο του.",
+  "impostorTextKeyWords": "Λέξεις κλειδιά",
+  "impostorTextKeyWordsInfo": "Το πολύ μία λέξη-κλειδί για κάθε δύο κανονικούς πολίτες (έως τρεις). Οι λέξεις μοιράζονται: κάθε παίκτης λαμβάνει μόνο ένα φύλλο.",
+  "impostorTextSecretVoting": "Μυστική ψηφοφορία",
+  "impostorTextSecretVotingInfo": "Κάθε παίκτης ψηφίζει ιδιωτικά.",
+  "impostorTextMultipleRounds": "Πολλαπλοί γύροι ψηφοφορίας",
+  "impostorTextMultipleRoundsInfo": "Επαναλάβετε μέχρι να βρεθούν όλοι οι απατεώνες ή να εξισωθούν με τον αριθμό των υπολοίπων παικτών.",
+  "impostorTextStartGame": "Ξεκινήστε το παιχνίδι",
+  "impostorTextBeginDiscussion": "Ξεκινήστε τη συζήτηση",
+  "impostorTextNextPlayer": "Επόμενος παίκτης",
+  "impostorTextPassTo": "Περάστε σε",
+  "impostorTextSecretCard": "Η μυστική σας κάρτα",
+  "impostorTextHideCard": "Απόκρυψη κάρτας",
+  "impostorTextRevealCard": "Κάρτα αποκάλυψης",
+  "impostorTextImpostorCard": "Είσαι ο απατεώνας. Μην αποκαλυφθείς!",
+  "impostorTextRoundNumber": "Γύρος {round}",
+  "impostorTextTimeToGiveClues": "Ώρα να δώσουμε στοιχεία!",
+  "impostorTextFirstToSpeak": "Πρώτα να μιλήσει",
+  "impostorTextDescribeWords": "Περιγράψτε τις λέξεις χωρίς να τις πείτε απευθείας. Μάθετε ποιος προσποιείται.",
+  "impostorTextStartSecretVoting": "Έναρξη μυστικής ψηφοφορίας",
+  "impostorTextManualVotingInfo": "Αποφασίστε πώς θα ψηφίσετε μόνοι σας. Η εφαρμογή δεν θα συγκεντρώσει αυτές τις ψήφους.",
+  "impostorTextFinishRevealRoles": "Τελειώστε και αποκαλύψτε ρόλους",
+  "impostorTextPassVoter": "Δώστε τη συσκευή στον ψηφοφόρο. Κανείς άλλος δεν πρέπει να δει την επιλογή.",
+  "impostorTextShowCandidates": "Εμφάνιση υποψηφίων",
+  "impostorTextChooseElimination": "Επιλέξτε ποιον θα εξαλείψετε. Δεν μπορείτε να ψηφίσετε τον εαυτό σας.",
+  "impostorTextConfirmVote": "Επιβεβαίωση ψηφοφορίας",
+  "impostorTextVotingResults": "Αποτελέσματα ψηφοφορίας",
+  "impostorTextVotesCount": "{count} ψήφοι",
+  "impostorTextVotingTie": "Ισοπαλία: κανείς δεν αποβάλλεται.",
+  "impostorTextEliminatedPlayer": "Αποκλεισμένος παίκτης",
+  "impostorTextRoleValue": "Ρόλος: {role}",
+  "impostorTextVoteAgain": "Ψηφίστε ξανά",
+  "impostorTextNextRound": "Επόμενος γύρος",
+  "impostorTextSeeFinalResult": "Δείτε το τελικό αποτέλεσμα",
+  "impostorTextAllImpostorsFound": "Βρέθηκαν όλοι οι απατεώνες!",
+  "impostorTextImpostorsWin": "Οι απατεώνες ισούνται ή υπερβαίνουν αριθμητικά τους υπόλοιπους παίκτες.",
+  "impostorTextVotingComplete": "Η ψηφοφορία ολοκληρώθηκε.",
+  "impostorTextGameOver": "Το παιχνίδι τελείωσε",
+  "impostorTextEveryonesRoles": "Οι ρόλοι του καθενός",
+  "impostorTextNewGame": "Νέο παιχνίδι",
+  "impostorTextStartError": "Δεν ήταν δυνατή η έναρξη του παιχνιδιού. Ελέγξτε τις ρυθμίσεις.",
+  "gameImpostor": "Αγύρτης",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: στάδιο {position} από {total}",
+  "versusTextBlackjack": "Μπλάκτζακ",
+  "versusTextBlackjackInfo": "Κάθε παίκτης παίρνει δύο φύλλα. Μπορεί να τραβήξει κι άλλα ή να σταματήσει. Κερδίζει το μεγαλύτερο σύνολο έως το 21.",
+  "versusTextBlackjackHit": "Τράβηξε φύλλο",
+  "versusTextBlackjackStand": "Σταμάτα",
+  "versusTextDiceDuel": "Μονομαχία με ζάρια",
+  "versusTextDiceDuelInfo": "Κάθε παίκτης ρίχνει ένα ζάρι. Κερδίζει ο μεγαλύτερος αριθμός· στην ισοπαλία δεν υπάρχει νικητής.",
+  "versusTextDiceRoll": "Ρίξε το ζάρι",
+  "equiposMode": "Ομάδες",
+  "impostorTextHideBeforePass": "Κρύψτε την κάρτα πριν περάσετε τη συσκευή.",
+  "impostorTextTapCardPrivately": "Πατήστε την κάρτα για να την αποκαλύψετε ιδιωτικά.",
+  "impostorTextTapToReveal": "Πατήστε για αποκάλυψη",
+  "achievementTitle_generic_impostor_played": "Απατεώνας: Στο στόχαστρο",
+  "achievementDescription_generic_impostor_played": "Παίξε μία φορά τον Απατεώνα.",
+  "achievementTitle_generic_versus_played": "Μονομαχία: Πρώτη αναμέτρηση",
+  "achievementDescription_generic_versus_played": "Παίξε μία φορά τη Μονομαχία.",
+  "achievementTitle_impostor_100": "Απατεώνας: Δάσκαλος της εξαπάτησης",
+  "achievementDescription_impostor_100": "Ανακάλυψε 100 διαφορετικές λέξεις των αθώων στον Απατεώνα.",
+  "achievementTitle_impostor_all": "Απατεώνας: Θρύλος",
+  "achievementDescription_impostor_all": "Ανακάλυψε όλες τις λέξεις των αθώων στον Απατεώνα.",
+  "achievementTitle_halloween_jokers": "Οι τέσσερις τζόκερ της Αποκάλυψης",
+  "achievementDescription_halloween_jokers": "Ανακάλυψε τους τέσσερις τζόκερ του Χάλοουιν από τις δύο τράπουλες.",
+  "achievementTitle_christmas_list_switch": "Χριστούγεννα: Από τη μία λίστα στην άλλη",
+  "achievementDescription_christmas_list_switch": "Μετέφερε έναν παίκτη μεταξύ των λιστών καλών και άτακτων παιδιών του Άγιου Βασίλη τα Χριστούγεννα.",
+  "achievementTitle_easter_eggs": "Πάσχα: Κυνήγι αυγών",
+  "achievementDescription_easter_eggs": "Βρες και τα επτά κρυμμένα πασχαλινά αυγά.",
+  "achievementEasterEgg": "Κρυμμένο πασχαλινό αυγό",
+  "supportLicenses": "Προβολή αδειών"
+}

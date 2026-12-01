@@ -1,0 +1,33 @@
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:wombo_combo_test_target/common/app_assets.dart';
+import 'package:wombo_combo_test_target/common/event_theme.dart';
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  test('package includes only the selected resources', () async {
+    final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
+    final keys = manifest.listAssets().where((key) => key.startsWith('packages/wombo_combo_assets')).toSet();
+    expect(keys.length, __ASSET_COUNT__);
+    expect(keys.where((key) => key.startsWith('packages/__CATALOG_PACKAGE__/i18n/game_data_')).length, 227);
+    expect(keys.where((key) => key.startsWith('packages/__OTHER_CATALOG_PACKAGE__/i18n/')), isEmpty);
+    expect(keys.where((key) => key.startsWith('packages/__OTHER_ICON_PACKAGE__/')), isEmpty);
+    expect(keys.where((key) => key.startsWith('packages/wombo_combo_assets_native/')).length, __NATIVE_COUNT__);
+    for (final path in ['assets/icons/beer.webp', 'assets/icons/ui_bug.webp', 'assets/eventos/pascua/huevo1.webp',
+      'assets/i18n/game_data_es_ES.json', 'assets/dados/dice_roll.__AUDIO_EXT__', 'assets/barajaEsp/card_flip.__AUDIO_EXT__', 'assets/tick.wav']) {
+      final key = appAssetKey(path);
+      expect(keys, contains(key));
+      expect((await rootBundle.load(key)).lengthInBytes, greaterThan(0));
+    }
+  });
+
+  test('seasonal and normal bundles resolve the packaged images', () async {
+    for (final theme in AppEventTheme.values) {
+      final bundle = EventAssetBundle(theme);
+      expect((await bundle.load('assets/icons/beer.webp')).lengthInBytes, greaterThan(0));
+      expect((await bundle.load('assets/barajaEsp/1oros.webp')).lengthInBytes, greaterThan(0));
+    }
+  });
+}

@@ -1,0 +1,571 @@
+{
+  "@@locale": "fi",
+  "enterName": "Syötä nimi",
+  "duplicateName": "Tämä nimi on jo käytössä",
+  "nameTooLong": "Nimi saa olla enintään 15 merkkiä",
+  "gameYoNunca": "En ole koskaan",
+  "gameMostLikely": "Kuka todennäköisimmin...?",
+  "gameTerribleDecisions": "Kauheat päätökset",
+  "gameHorseRace": "Hevoskilpailu",
+  "gameTruthDare": "Totuus vai tehtävä",
+  "game321Drink": "3, 2, 1... Juo!",
+  "gameDrinkRoulette": "Juomaruletti",
+  "adultWarning": "Tämä sovellus sisältää aikuisille tarkoitettuja teemoja ja viittauksia alkoholiin. Vain täysi-ikäisille",
+  "addNamesHint": "Lisää nimiä",
+  "add": "Lisää",
+  "addNamesUnlockModes": "Lisää pelaajia avataksesi lisää pelitiloja, haasteita ja kysymyksiä",
+  "discards": "Poistopakka",
+  "empty": "Tyhjä",
+  "placeYourBets": "Asettakaa panoksenne!",
+  "deck": "Pakka",
+  "deckCards": "{count, plural, =0{0 korttia} =1{1 kortti} other{{count} korttia}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Pelaa uudelleen",
+  "drawCard": "Nosta kortti",
+  "raceAboutToStart": "Kilpailu alkaa pian!",
+  "betOnWinningHorse": "Panostakaa hevoseen, jonka uskotte voittavan",
+  "startRace": "Aloita kilpailu",
+  "back": "Takaisin",
+  "suitOros": "Kolikot",
+  "suitCopas": "Maljat",
+  "suitEspadas": "Miekat",
+  "suitBastos": "Sauvat",
+  "turnOf": "Vuoro:",
+  "drinkForEachMissing": "Juo jokaisesta puuttuvasta vastauksesta",
+  "nextPlayer": "Seuraava pelaaja",
+  "thoseWhoDidDrink": "Ne, jotka ovat tehneet sen tai joille se on tehty, juovat! 🍻",
+  "yoNuncaUpper": "EN OLE KOSKAAN",
+  "mostLikelyUpper": "KUKA TODENNÄKÖISIMMIN...?",
+  "whatDoYouPreferUpper": "KUMMAN VALITSISIT?",
+  "choose": "Valitse:",
+  "truthUpper": "TOTUUS",
+  "dareUpper": "TEHTÄVÄ",
+  "playersLabel": "Pelaajat:",
+  "nextChallenge": "Seuraava haaste",
+  "viewTeams": "Näytä joukkueet",
+  "teams": "Joukkueet",
+  "blueTeam": "Sininen joukkue",
+  "redTeam": "Punainen joukkue",
+  "managePlayers": "Hallitse pelaajia",
+  "managePlayersButton": "Hallitse pelaajia",
+  "playerNameHint": "Pelaajan nimi",
+  "currentPlayers": "Nykyiset pelaajat ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Muutokset tallennetaan automaattisesti",
+  "playersReady": "{count, plural, =1{1 pelaaja valmis} other{{count} pelaajaa valmiina}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Sääntö",
+  "cellChallengeTitle": "Haaste",
+  "cellGeekQuestionTitle": "Geek-kysymys",
+  "everyoneAnswers": "Kaikki vastaavat",
+  "selectedPlayerDrinks": "Valittu pelaaja juo",
+  "truthTitle": "Totuus",
+  "everyoneFinishesDrink": "Kaikki juovat juomansa loppuun!",
+  "drinkTitle": "Juoma!",
+  "cheers": "Kippis 🍻",
+  "drinkActionTitle": "Juo!",
+  "preferenceTitle": "Kumman valitsisit?",
+  "preferenceExplanation": "Kaikki vastaavat, vähemmistö juo",
+  "communistRoundContent": "KOMMUNISTIKIERROS ☭, jos yhden pelaajan pitää juoda, kaikki juovat",
+  "communistRoundTitle": "KOMMUNISTIKIERROS!",
+  "everyoneDrinks": "Kaikki juovat!",
+  "cellLabel": "Ruutu:",
+  "wait": "Odota...",
+  "tapDiceToRoll": "Napauta noppaa\nheittääksesi",
+  "tapAnywhereToContinue": "Napauta missä tahansa jatkaaksesi",
+  "cellNumber": "Ruutu {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Käynnistä ajastin",
+  "secondsRemaining": "sekuntia jäljellä",
+  "skipTimer": "Ohita ajastin",
+  "timeUp": "Aika loppui!",
+  "continueButton": "Jatka",
+  "congratulations": "Onnittelut!",
+  "playerWon": "{player} voitti pelin",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Kiitos, että pelasit Wombo Comboa!",
+  "noBetsYet": "Ei vielä panoksia",
+  "myBets": "Omat panokset:",
+  "rouletteRed": "Punainen",
+  "rouletteBlack": "Musta",
+  "rouletteGreen": "Vihreä",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Parillinen",
+  "rouletteOdd": "Pariton",
+  "rouletteFirstDozen": "1. tusina",
+  "rouletteSecondDozen": "2. tusina",
+  "rouletteThirdDozen": "3. tusina",
+  "rouletteColumnOne": "Sarake 1",
+  "rouletteColumnTwo": "Sarake 2",
+  "rouletteColumnThree": "Sarake 3",
+  "roulettePayoutTwoToOne": "2 vastaan 1",
+  "rouletteRedUpper": "PUNAINEN",
+  "rouletteBlackUpper": "MUSTA",
+  "rouletteEvenUpper": "PARILLINEN",
+  "rouletteOddUpper": "PARITON",
+  "sipCount": "{count, plural, =1{1 kulaus} other{{count} kulausta}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 lasi} other{{count} lasia}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{VOITTAA 1 KULAUKSEN JAETTAVAKSI} other{VOITTAA {count} KULAUSTA JAETTAVAKSI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{JUO 1 KULAUKSEN} other{JUO {count} KULAUSTA}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{VOITTAA 1 LASIN JAETTAVAKSI} other{VOITTAA {count} LASIA JAETTAVAKSI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{JUO 1 LASIN} other{JUO {count} LASIA}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "EI MUUTOKSIA",
+  "betCount": "{count, plural, =1{1 panos} other{{count} panosta}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Ensimmäinen pelaaja",
+  "previous": "Edellinen",
+  "lastPlayer": "Viimeinen pelaaja",
+  "next": "Seuraava",
+  "spinRoulette": "Pyöräytä rulettia",
+  "rouletteResult": "Ruletin tulos",
+  "rouletteColorResult": "Väri: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Napauta ohittaaksesi",
+  "homeWidgetFirstLaunch": "Avaa sovellus kerran aktivoidaksesi widgetin",
+  "bugReportTitle": "Ilmoita virheestä",
+  "bugReportTypeLabel": "Virheen tyyppi",
+  "bugReportCategoryTranslation": "Käännös",
+  "bugReportCategoryFunctionality": "Toiminta",
+  "bugReportCategoryOther": "Muu",
+  "bugReportAdditionalInfoLabel": "Lisätiedot",
+  "bugReportAdditionalInfoHint": "Mitä tapahtui? Mitä odotit tapahtuvan?",
+  "bugReportDiagnosticsNote": "Nykyisen näytön tekniset tiedot liitetään automaattisesti. Pelaajien nimiä ei liitetä.",
+  "bugReportSend": "Lähetä raportti",
+  "bugReportSending": "Lähetetään…",
+  "bugReportSent": "Raportti lähetettiin onnistuneesti",
+  "bugReportSendFailedCopied": "Lähetys epäonnistui. Raportti kopioitiin leikepöydälle.",
+  "bugReportSendFailed": "Raporttia ei voitu lähettää",
+  "supportOnlineProjects": "Voit auttaa minua pitämään projektini verkossa!",
+  "supportOtherProjects": "Muut projektit",
+  "enableDarkMode": "Ota tumma tila käyttöön",
+  "disableDarkMode": "Poista tumma tila käytöstä",
+  "fortuneWheel": "Onnenpyörä",
+  "achievementsTitle": "Saavutukset",
+  "achievementsRefreshProgress": "Päivitä edistyminen",
+  "achievementsLoadError": "Edistystä ei voitu ladata.",
+  "achievementsCount": "{completed}/{total} lukitsematon",
+  "achievementsUnlocked": "Avattu",
+  "achievementsLocked": "Lukittu",
+  "achievementsPlayUnavailable": "Google Play Games ei ole saatavilla. Voit tarkastella saavutuksiasi täällä.",
+  "supportOpenLinkFailed": "Linkkiä ei voitu avata.",
+  "supportProjectTooltip": "Tue projektia",
+  "privacyOptionsTooltip": "Tietosuojavaihtoehdot",
+  "volumeTooltip": "Äänenvoimakkuus",
+  "gameBoardNotConfigured": "Virhe: Levyä ei ole määritetty",
+  "webLoadGamesFailed": "Pelejä ei voitu ladata. Tarkista yhteys.",
+  "appStartupFailed": "Ei voinut käynnistyä Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Sääntökirja",
+  "achievementDescription_wombo_combo_rulebook": "Tutustu jokaiseen sääntöön.",
+  "achievementTitle_team_challenge_champion": "Joukkuehaasteiden mestari",
+  "achievementDescription_team_challenge_champion": "Tutustu kaikkiin joukkueen haasteisiin.",
+  "achievementTitle_terrible_decisions_expert": "Kauheiden päätösten asiantuntija",
+  "achievementDescription_terrible_decisions_expert": "Löydä jokainen kauhea päätös.",
+  "achievementTitle_truth_seeker": "Totuus vai tehtävä: totuuden etsijä",
+  "achievementDescription_truth_seeker": "Löydä jokainen totuus.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Nörtti",
+  "achievementDescription_wombo_combo_geek": "Tutustu kaikkiin nörttikysymyksiin.",
+  "achievementTitle_most_likely_legend": "Todennäköisin legenda",
+  "achievementDescription_most_likely_legend": "Tutustu kaikkiin todennäköisimpiin kehotteisiin.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Alhaalta ylöspäin",
+  "achievementDescription_wombo_combo_bottoms_up": "Tutustu kaikkiin juomiskehotuksiin.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Mestari",
+  "achievementDescription_wombo_combo_champion": "Viimeistele Wombo Combo-peli.",
+  "achievementTitle_roulette_place_your_bets": "Ruletti: Aseta panoksesi",
+  "achievementDescription_roulette_place_your_bets": "Pelaa rulettia kerran.",
+  "achievementTitle_roulette_master_of_gambling": "Ruletti: Master of Gambling",
+  "achievementDescription_roulette_master_of_gambling": "Voita rulettipanos nollasta.",
+  "achievementTitle_daredevil_100": "Totuus vai tehtävä: hurjapää",
+  "achievementDescription_daredevil_100": "Löydä 100 rohkeutta.",
+  "achievementTitle_daredevil_all": "Totuus vai tehtävä: hurjapää II",
+  "achievementDescription_daredevil_all": "Löydä jokainen rohkeus.",
+  "achievementTitle_countdown_100": "3 2 1 Juoma: aloittelija",
+  "achievementDescription_countdown_100": "Löydä 100 lähtölaskentakehotetta.",
+  "achievementTitle_countdown_300": "3 2 1 Juoma: Asiantuntija",
+  "achievementDescription_countdown_300": "Löydä 300 lähtölaskentakehotetta.",
+  "achievementTitle_countdown_all": "3 2 1 Juoma: Legenda",
+  "achievementDescription_countdown_all": "Tutustu jokaiseen lähtölaskentakehotteeseen.",
+  "achievementTitle_never_100": "En ole koskaan koskaan: aloittelija",
+  "achievementDescription_never_100": "Löydä 100 En ole koskaan -kehotetta.",
+  "achievementTitle_never_300": "En ole koskaan koskaan: Säännöllinen",
+  "achievementDescription_never_300": "Löydä 300 En ole koskaan -kehotetta.",
+  "achievementTitle_never_500": "En ole koskaan koskaan: Asiantuntija",
+  "achievementDescription_never_500": "Löydä 500 En ole koskaan -kehotetta.",
+  "achievementTitle_never_all": "En ole koskaan koskaan: Legenda",
+  "achievementDescription_never_all": "Löydä kaikki En ole koskaan -kehotteet.",
+  "achievementTitle_horse_race_played": "Hevoskilpailut: Lähtölinja",
+  "achievementDescription_horse_race_played": "Aloita hevoskilpailu.",
+  "achievementTitle_horse_race_four_suits": "Horse Race: Neljä pukua",
+  "achievementDescription_horse_race_four_suits": "Voita jokaisella neljästä maasta.",
+  "achievementTitle_generic_never_played": "En koskaan ole koskaan: Ensimmäinen kierros",
+  "achievementDescription_generic_never_played": "Pelaa En ole koskaan.",
+  "achievementTitle_generic_most_likely_played": "Todennäköisin: Ensimmäinen valinta",
+  "achievementDescription_generic_most_likely_played": "Pelaa Todennäköisimmin.",
+  "achievementTitle_generic_terrible_played": "Kauheat päätökset: Vaikea valinta",
+  "achievementDescription_generic_terrible_played": "Pelaa Kauheat päätökset.",
+  "achievementTitle_generic_truth_dare_played": "Totuus vai tehtävä: sinun vuorosi",
+  "achievementDescription_generic_truth_dare_played": "Pelaa Totuutta vai tehtävää.",
+  "achievementTitle_generic_321_played": "3 2 1 Juoma: Lähtölaskenta aloitettu",
+  "achievementDescription_generic_321_played": "Pelaa 3 2 1.",
+  "achievementTitle_generic_teams_played": "Joukkueen haasteet: Joukkuepelaaja",
+  "achievementDescription_generic_teams_played": "Pelaa Joukkueen haasteet.",
+  "achievementTitle_generic_all_played": "Seurapelien tutkimusmatkailija",
+  "achievementDescription_generic_all_played": "Tutustu kaikkiin pelitiloihin.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Vers",
+  "versusTextStart": "Aloita",
+  "versusTextBetPrompt": "Kenen luulet voittavan? Aseta panoksesi!",
+  "versusTextTicTacToeInfo": "Ota vuorotellen. Tee kolmen rivi voittaaksesi.",
+  "versusTextCell": "Neliö",
+  "versusTextEmptyCell": "tyhjä",
+  "versusTextCard": "kortti",
+  "versusTextFaceDown": "kasvot alaspäin",
+  "versusTextMatched": "sovitettu",
+  "versusTextHeart": "sydän",
+  "versusTextCoin": "kolikko",
+  "versusTextDiamond": "timantti",
+  "versusTextClover": "apila",
+  "versusTextCrown": "kruunu",
+  "versusTextSpade": "lapio",
+  "versusTextUp": "Ylös",
+  "versusTextDown": "Alas",
+  "versusTextPongField": "Portrait Pong. Liu'uta ylempi tai alempi siipi vaakasuoraan.",
+  "versusTextRockPaper": "Kivi, paperi, sakset",
+  "versusTextOddsEvens": "Kertoimet tai parilliset",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "Retro Pong",
+  "versusTextMemory": "Muisti",
+  "versusTextThumbWar": "Peukalo sota",
+  "versusTextStaring": "Tuijotuskilpailu",
+  "versusTextHighFive": "Refleksi kaksintaistelu",
+  "versusTextRockPaperInfo": "Kolmella molemmilla on kivi, paperi tai sakset. Paras kolmesta voittaa.",
+  "versusTextOddsEvensInfo": "Valitse pariton tai parillinen ja jokainen näyttää 0–5 sormea ​​samanaikaisesti. Lisää ne löytääksesi voittajan.",
+  "versusTextThumbWarInfo": "Lukitse kädet ja yritä kiinnittää toisen pelaajan peukalo kolmen sekunnin ajan.",
+  "versusTextStaringInfo": "Katsokaa toisianne silmiin. Ensimmäinen, joka räpäyttää tai nauraa, häviää.",
+  "versusTextHighFiveInfo": "Ojenna kätesi. Yritä napauttaa toisen pelaajan kättä ennen kuin hän vetää sen pois. Vaihda rooleja jokaisen yrityksen jälkeen.",
+  "versusTextTurn": "Käännös:",
+  "versusTextWins": "voittaa!",
+  "versusTextDraw": "Piirrä!",
+  "versusTextMemoryInfo": "Etsi sopivat parit. Ottelu antaa sinulle uuden käänteen.",
+  "versusTextPongInfo": "Jokainen pelaaja ohjaa melaa puhelimen päässä. Ensimmäinen 3 pisteeseen voittaa.",
+  "versusTextAgain": "Pelaa uudelleen",
+  "versusTextAtLeastTwo": "Lisää vähintään kaksi pelaajaa pelataksesi Versusta.",
+  "versusTextClose": "Sulje",
+  "versusTextLeft": "Vasen",
+  "versusTextRight": "Oikein",
+  "versusTextPoker": "5 Card Draw -pokeri",
+  "versusTextPokerIntro": "Jokainen pelaaja saa viisi korttia ja voi vaihtaa enintään kolme. Paras käsi voittaa. Ohita puhelin kierrosten välillä.",
+  "versusTextPokerPass": "Anna puhelin nimetylle pelaajalle. Vain heidän pitäisi paljastaa kätensä.",
+  "versusTextPokerReveal": "Paljasta korttini",
+  "versusTextPokerSelection": "Valitse enintään kolme korvattavaa korttia tai säilytä kaikki viisi.",
+  "versusTextPokerDraw": "Vahvista käsi",
+  "versusTextCardRank": "sijoitus",
+  "versusTextAssetError": "Kortin kuvia ei voi ladata.",
+  "versusTextWanted": "Halusi",
+  "versusTextWantedInfo": "Löydä 3 vastaavaa kuvaketta 35 liikkuvan kuvan joukosta omalta kentältäsi. Ensimmäisenä löytää kaikki 3 voittoa. 20 sekunnin kuluttua korkeampi pistemäärä voittaa; yhtäläiset pisteet ovat tasapeli.",
+  "versusTextWantedFind": "Etsi",
+  "versusTextWantedItem": "Liikkuva kuva",
+  "versusTextArmWrestle": "Käsipaini",
+  "versusTextArmWrestleInfo": "Aseta kyynärpääsi vakaalle pöydälle, kiinnitä kädet ja yritä laskea toisen pelaajan kättä. Lopeta heti, jos sattuu.",
+  "versusTextTapRace": "Napauta sprinttiä",
+  "versusTextTapRaceInfo": "Molemmat pelaajat napauttavat omaa painikettaan mahdollisimman nopeasti 10 sekunnin ajan. Korkein pistemäärä voittaa.",
+  "versusTextTap": "NAPAUTA!",
+  "versusTextTrafficLight": "Liikennevalo",
+  "versusTextTrafficLightInfo": "Odota vihreää ja napauta sitten omaa painikettasi. Napautus punaisena on väärä aloitus ja häviää. Nopein reaktio voittaa.",
+  "versusTextLightWait": "ODOTA",
+  "versusTextLightNow": "MENE!",
+  "versusTextLightPress": "NAPAUTA!",
+  "versusTextLightFalseStart": "Väärä aloitus",
+  "versusTextLightNoReaction": "Ei reaktiota",
+  "versusTextLightFinished": "Valmis",
+  "versusTextPerfectTimer": "Täydellinen sekuntikello",
+  "versusTextPerfectTimerInfo": "Jokainen pelaaja yrittää salaa pysäyttää ajastimen täsmälleen 5 000 sekuntiin. Ohita puhelin kierrosten välillä. Lähin voittaa.",
+  "versusTextClockPass": "Anna puhelin osoitteeseen",
+  "versusTextClockStart": "Käynnistä ajastin",
+  "versusTextClockStop": "PYSÄYTÄ!",
+  "versusTextClockTarget": "Tavoite: 5.000 s",
+  "versusTextClockRunning": "Aika on piilossa. Pysähdy mahdollisimman lähelle viittä sekuntia.",
+  "versusTextDanceDuel": "Tanssi taistelu",
+  "versusTextDanceDuelInfo": "Molemmat tanssivat 20 sekuntia ryhmän valitseman kappaleen tai rytmin mukaan. Kaikki muut valitsevat voittajan.",
+  "versusTextHigherLower": "Korkeampi tai matalampi",
+  "versusTextHigherLowerInfo": "Vuorotellen puhelimen kanssa. Jokainen pelaaja ennustaa, onko seuraava kortti korkeampi vai pienempi, viisi kertaa. Ässä on korkein; oikeat ennusteet voittaa.",
+  "versusTextHigher": "Korkeampi",
+  "versusTextLower": "Alempi",
+  "versusTextHigherPass": "Anna puhelin osoitteeseen",
+  "versusTextHigherReady": "Näytä korttini",
+  "versusTextHigherProgress": "Ennustus",
+  "versusTextHigherCorrect": "oikein!",
+  "versusTextHigherWrong": "Ei aivan!",
+  "versusTextHigherContinue": "Seuraava kortti",
+  "versusTextCardMatch": "Vastaavat kortit",
+  "versusTextCardMatchInfo": "Katso kahta korttia 20 sekuntia. Kun molemmissa on sama arvo, napauta painikettasi ennen toista pelaajaa. Oikea ensimmäinen napautus ansaitsee 1 pisteen; napauttaminen, kun arvot eroavat, maksaa 1 pisteen. Korkein pistemäärä voittaa.",
+  "versusTextCardMatchTap": "OTTELU!",
+  "versusTextCardMatchRound": "Pari",
+  "versusTextCardMatchCorrect": "oikein! +1",
+  "versusTextCardMatchFalse": "Väärin! -1",
+  "versusTextPrecision": "Tarkkuus",
+  "versusTextPrecisionInfo": "Molemmat pelaajat pysäyttävät oman liikkuvan merkkinsä mahdollisimman lähelle keskustaa. Sinulla on 3 yritystä kutakin ja yhteensä 15 sekuntia. Jokainen yritys ansaitsee jopa 100 pistettä; korkein kokonaisvoitto.",
+  "versusTextPrecisionPoints": "pisteitä",
+  "versusTextPrecisionTarget": "Pysäytä liikkuva merkki keskelle",
+  "versusTextPrecisionStop": "LOPETA!",
+  "versusTextPrecisionLast": "Viimeinen yritys",
+  "versusTextPrecisionAttempt": "Yritä",
+  "versusTextFashionShow": "Catwalk-kaksintaistelu",
+  "versusTextFashionShowInfo": "Kävele vuorotellen omaperäisintä kiitotielläsi. Jokaisella on enintään 20 sekuntia. Ryhmä äänestää parasta catwalkia.",
+  "versusTextSquatDuel": "Kyykky kaksintaistelu",
+  "versusTextSquatDuelInfo": "Molemmat tekevät niin monta hallittua kyykkyä kuin mahdollista 20 sekunnissa. Laske vain oikein suoritetut kyykkyt; suurempi numero voittaa. Lopeta, jos tunnet kipua.",
+  "versusTextPushUpDuel": "Push-up kaksintaistelu",
+  "versusTextPushUpDuelInfo": "Molemmat tekevät niin monta hallittua punnerrusta kuin mahdollista 20 sekunnissa. Laske vain oikein suoritetut toistot; suurempi numero voittaa. Lopeta, jos tunnet kipua.",
+  "versusTextJokeDuel": "Huono vitsi kaksintaistelu",
+  "versusTextJokeDuelInfo": "Kerro vuorotellen typeriä vitsejä nauramatta. Ensimmäinen pelaaja, joka nauraa, häviää. Jos kumpikaan ei naura, ryhmä valitsee hauskimman.",
+  "versusTextFlexibilityDuel": "Joustavuus kaksintaistelu",
+  "versusTextFlexibilityDuelInfo": "Seiso suorat polvet ja yritä koskettaa varpaitasi. Pelaaja, joka pääsee kauemmaksi polvia taivuttamatta, voittaa. Älä pakota venytystä.",
+  "versusTextParanormalStoryDuel": "Paranormaalit tarinat",
+  "versusTextParanormalStoryDuelInfo": "Jokainen pelaaja kertoo oudoimman paranormaalin tai salaperäisen tarinansa. Ryhmä äänestää vaikuttavimman tarinan.",
+  "versusTextTwerkDuel": "Twerkin kaksintaistelu",
+  "versusTextTwerkDuelInfo": "Molemmat pelaajat esittävät lyhyen twerk-tanssin. Ryhmä äänestää omaperäisintä esitystä; liittyminen on vapaaehtoista.",
+  "versusTextObjectFlirtDuel": "Objektien viehätyskaksintaistelu",
+  "versusTextObjectFlirtDuelInfo": "Jokainen pelaaja tekee leikkisän, luovan kohteliaisuuden elottomalle esineelle, kuten lampulle tai tyynylle. Ryhmä äänestää hauskimman esityksen.",
+  "versusTextFloorRaceDuel": "Lattiakilpailu",
+  "versusTextFloorRaceDuelInfo": "Selkeällä ja turvallisella lattialla makaa molemmat jalat yhdessä ja kädet vartalon vieressä. Kilpaile lähellä olevaan sovittuun maaliin seisomatta. Pysäytä, jos se tuntuu epämukavalta.",
+  "versusTextTeamsRepresentative": "Jokainen joukkue valitsee edustajansa kilpailemaan ****",
+  "versusTextTeamsSelectRepresentative": "Valitse edustaja jokaisesta joukkueesta",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Siviili",
+  "impostorTextUndercover": "Soluttautuja",
+  "impostorTextImpostor": "Huijari",
+  "impostorTextSetUpGame": "Pelin asetukset",
+  "impostorTextPlayerCount": "{count} pelaajaa",
+  "impostorTextRoleLimits": "Huijareita on oltava alle puolet pelaajista. Huijareita ja soluttautujia saa olla yhteensä enintään puolet pelaajista.",
+  "impostorTextAtLeastThree": "Vähintään 3 pelaajaa vaaditaan.",
+  "impostorTextImpostorCounter": "Huijarit (ei sanaa)",
+  "impostorTextUndercoverCounter": "Soluttautujat (samankaltainen sana)",
+  "impostorTextUndercoverInfo": "Soluttautuja näkee eri sanan eikä tiedä omaa rooliaan.",
+  "impostorTextKeyWords": "Avainsanat",
+  "impostorTextKeyWordsInfo": "Enintään yksi avainsana jokaista kahta tavallista siviiliä kohden (enintään kolme). Sanat jaetaan: jokainen pelaaja saa vain yhden kortin.",
+  "impostorTextSecretVoting": "Salainen äänestys",
+  "impostorTextSecretVotingInfo": "Jokainen pelaaja äänestää yksityisesti.",
+  "impostorTextMultipleRounds": "Useita äänestyskierroksia",
+  "impostorTextMultipleRoundsInfo": "Jatkakaa, kunnes kaikki huijarit on löydetty tai huijareita on yhtä monta kuin muita jäljellä olevia pelaajia.",
+  "impostorTextStartGame": "Aloita peli",
+  "impostorTextBeginDiscussion": "Aloita keskustelu",
+  "impostorTextNextPlayer": "Seuraava pelaaja",
+  "impostorTextPassTo": "Anna laite pelaajalle",
+  "impostorTextSecretCard": "Salainen korttisi",
+  "impostorTextHideCard": "Piilota kortti",
+  "impostorTextRevealCard": "Paljasta kortti",
+  "impostorTextImpostorCard": "Olet huijari. Yritä sulautua joukkoon!",
+  "impostorTextRoundNumber": "Kierros {round}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Aika antaa vihjeitä!",
+  "impostorTextFirstToSpeak": "Ensimmäinen puhuja",
+  "impostorTextDescribeWords": "Kuvailkaa sanoja sanomatta niitä suoraan. Selvittäkää, kuka teeskentelee.",
+  "impostorTextStartSecretVoting": "Aloita salainen äänestys",
+  "impostorTextManualVotingInfo": "Päättäkää itse, miten äänestätte. Sovellus ei kerää näitä ääniä.",
+  "impostorTextFinishRevealRoles": "Lopeta ja paljasta roolit",
+  "impostorTextPassVoter": "Anna laite äänestäjälle. Kukaan muu ei saa nähdä valintaa.",
+  "impostorTextShowCandidates": "Näytä ehdokkaat",
+  "impostorTextChooseElimination": "Valitse, kenet pudotetaan. Et voi äänestää itseäsi.",
+  "impostorTextConfirmVote": "Vahvista ääni",
+  "impostorTextVotingResults": "Äänestystulokset",
+  "impostorTextVotesCount": "{count} ääntä",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Tasapeli: ketään ei pudoteta.",
+  "impostorTextEliminatedPlayer": "Pudotettu pelaaja",
+  "impostorTextRoleValue": "Rooli: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Äänestä uudelleen",
+  "impostorTextNextRound": "Seuraava kierros",
+  "impostorTextSeeFinalResult": "Näytä lopputulos",
+  "impostorTextAllImpostorsFound": "Kaikki huijarit löydettiin!",
+  "impostorTextImpostorsWin": "Huijareita on yhtä paljon tai enemmän kuin muita jäljellä olevia pelaajia.",
+  "impostorTextVotingComplete": "Äänestys on päättynyt.",
+  "impostorTextGameOver": "Peli päättyi",
+  "impostorTextEveryonesRoles": "Kaikkien roolit",
+  "impostorTextNewGame": "Uusi peli",
+  "impostorTextStartError": "Peliä ei voitu aloittaa. Tarkista asetukset.",
+  "gameImpostor": "Huijari",
+  "horseRaceProgressA11y": "{suit}: vaihe {position}, yhteensä {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Jokainen pelaaja saa kaksi korttia. Ota lisää kortteja tai jää. Suurin pistemäärä, joka ei ylitä 21:tä, voittaa.",
+  "versusTextBlackjackHit": "Ota kortti",
+  "versusTextBlackjackStand": "Jää",
+  "versusTextDiceDuel": "Noppakaksintaistelu",
+  "versusTextDiceDuelInfo": "Kumpikin pelaaja heittää noppaa kerran. Suurempi silmäluku voittaa; tasatulos on tasapeli.",
+  "versusTextDiceRoll": "Heitä noppaa",
+  "equiposMode": "Joukkueet",
+  "impostorTextHideBeforePass": "Piilota kortti ennen kuin annat laitteen seuraavalle pelaajalle.",
+  "impostorTextTapCardPrivately": "Napauta korttia paljastaaksesi sen yksityisesti.",
+  "impostorTextTapToReveal": "Napauta paljastaaksesi",
+  "achievementTitle_generic_impostor_played": "Huijari: Epäiltynä",
+  "achievementDescription_generic_impostor_played": "Pelaa Huijaria kerran.",
+  "achievementTitle_generic_versus_played": "Kaksintaistelu: Ensimmäinen ottelu",
+  "achievementDescription_generic_versus_played": "Pelaa Kaksintaistelua kerran.",
+  "achievementTitle_impostor_100": "Huijari: Petoksen mestari",
+  "achievementDescription_impostor_100": "Löydä 100 eri siviilien sanaa Huijarissa.",
+  "achievementTitle_impostor_all": "Huijari: Legenda",
+  "achievementDescription_impostor_all": "Löydä kaikki siviilien sanat Huijarissa.",
+  "achievementTitle_halloween_jokers": "Ilmestyskirjan neljä jokeria",
+  "achievementDescription_halloween_jokers": "Löydä molempien korttipakkojen kaikki neljä halloweenjokeria.",
+  "achievementTitle_christmas_list_switch": "Joulu: Listalta toiselle",
+  "achievementDescription_christmas_list_switch": "Siirrä pelaaja joulupukin kilttien ja tuhmien lasten listojen välillä joulun aikana.",
+  "achievementTitle_easter_eggs": "Pääsiäinen: Munajahti",
+  "achievementDescription_easter_eggs": "Löydä kaikki seitsemän piilotettua pääsiäismunaa.",
+  "achievementEasterEgg": "Piilotettu pääsiäismuna",
+  "supportLicenses": "Näytä lisenssit"
+}

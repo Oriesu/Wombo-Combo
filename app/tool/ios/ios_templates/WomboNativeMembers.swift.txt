@@ -1,0 +1,165 @@
+    private static let actionKey = "wombo_pending_feature_v1"
+    private static let validFeatures: Set<String> = [
+        "yo_nunca", "most_likely", "terrible_decisions", "truth_or_dare",
+        "one_two_three", "drink_roulette", "horse_race", "teams"
+    ]
+
+    private var actionChannel: FlutterMethodChannel?
+    private var localeChannel: FlutterMethodChannel?
+
+    private var womboNativeInitialized = false
+
+    private func startNativeObserversIfNeeded() {
+        if womboNativeInitialized { return }
+        womboNativeInitialized = true
+        NotificationCenter.default.addObserver(
+            self,
+            selector: #selector(deliverQueuedAction),
+            name: Notification.Name("WomboIntentQueued"),
+            object: nil
+        )
+        if #available(iOS 16.0, *) {
+            WomboShortcuts.updateAppShortcutParameters()
+        }
+    }
+
+    override func applicationDidBecomeActive(_ application: UIApplication) {
+        super.applicationDidBecomeActive(application)
+        startNativeObserversIfNeeded()
+        installChannelsIfPossible()
+        deliverQueuedAction()
+        DispatchQueue.main.async { [weak self] in
+            self?.installChannelsIfPossible()
+            self?.deliverQueuedAction()
+        }
+    }
+
+    override func application(
+        _ app: UIApplication,
+        open url: URL,
+        options: [UIApplication.OpenURLOptionsKey: Any] = [:]
+    ) -> Bool {
+        if handleWomboURL(url) { return true }
+        return super.application(app, open: url, options: options)
+    }
+
+    func handleWomboURL(_ url: URL) -> Bool {
+        guard url.scheme?.lowercased() == "wombocombo",
+              url.host == "open",
+              let feature = URLComponents(url: url, resolvingAgainstBaseURL: false)?
+                .queryItems?.first(where: { $0.name == "feature" })?.value,
+              Self.validFeatures.contains(feature) else {
+            return false
+        }
+        UserDefaults.standard.set(feature, forKey: Self.actionKey)
+        installChannelsIfPossible()
+        deliverQueuedAction()
+        return true
+    }
+
+    private func installChannelsIfPossible() {
+        let sceneWindows = UIApplication.shared.connectedScenes
+            .compactMap { $0 as? UIWindowScene }
+            .flatMap { $0.windows }
+        guard let controller = (window?.rootViewController as? FlutterViewController)
+            ?? sceneWindows.compactMap({ $0.rootViewController as? FlutterViewController }).first
+        else {
+            return
+        }
+
+        installChannels(binaryMessenger: controller.binaryMessenger)
+    }
+
+    func installChannels(binaryMessenger: FlutterBinaryMessenger) {
+        startNativeObserversIfNeeded()
+        if actionChannel == nil {
+            let channel = FlutterMethodChannel(
+                name: "com.javiersanchez.wombo_combo/app_actions",
+                binaryMessenger: binaryMessenger
+            )
+            channel.setMethodCallHandler { [weak self] call, result in
+                guard call.method == "takeInitialFeature" else {
+                    result(FlutterMethodNotImplemented)
+                    return
+                }
+                let feature = UserDefaults.standard.string(forKey: Self.actionKey)
+                if feature != nil {
+                    UserDefaults.standard.removeObject(forKey: Self.actionKey)
+                }
+                result(feature)
+            }
+            actionChannel = channel
+        }
+
+        if localeChannel == nil {
+            let channel = FlutterMethodChannel(
+                name: "com.javiersanchez.wombo_combo/system_locale",
+                binaryMessenger: binaryMessenger
+            )
+            channel.setMethodCallHandler { call, result in
+                switch call.method {
+                case "getSystemLocales":
+                    let systemPreferences = Locale.preferredLanguages
+                    let bundlePreference = Bundle.main.preferredLocalizations.first
+                    let firstPreference: String? = bundlePreference.flatMap { selected in
+                        let language = Locale(identifier: selected).languageCode
+                        return systemPreferences.first(where: {
+                            Locale(identifier: $0).languageCode == language
+                        }) ?? selected
+                    }
+                    let preferred = (firstPreference.map { [$0] } ?? [])
+                        + systemPreferences
+                    var used = Set<String>()
+                    result(preferred.filter { used.insert($0).inserted })
+                case "getLocaleDisplayNames":
+                    guard let arguments = call.arguments as? [String: Any],
+                          let tags = arguments["locales"] as? [String] else {
+                        result(FlutterError(
+                            code: "invalid_arguments",
+                            message: "Expected locales array",
+                            details: nil
+                        ))
+                        return
+                    }
+                    var names: [String: [String: Any]] = [:]
+                    for tag in tags {
+                        let locale = Locale(identifier: tag.replacingOccurrences(of: "_", with: "-"))
+                        let language = locale.languageCode ?? "en"
+                        let region = locale.regionCode ?? ""
+                        let script = locale.scriptCode ?? ""
+                        names[tag] = [
+                            "language": locale.localizedString(forLanguageCode: language)
+                                ?? language.uppercased(),
+                            "country": region.isEmpty ? "" :
+                                (locale.localizedString(forRegionCode: region) ?? region),
+                            "script": script.isEmpty ? "" :
+                                (locale.localizedString(forScriptCode: script) ?? script),
+                            "rtl": ["ar", "fa", "he", "ur", "ps", "dv", "ckb", "ug", "sd", "yi"].contains(language)
+                        ]
+                    }
+                    result(names)
+                default:
+                    result(FlutterMethodNotImplemented)
+                }
+            }
+            localeChannel = channel
+        }
+    }
+
+    @objc private func deliverQueuedAction() {
+        installChannelsIfPossible()
+        guard let feature = UserDefaults.standard.string(forKey: Self.actionKey),
+              Self.validFeatures.contains(feature),
+              let actionChannel else {
+            return
+        }
+        actionChannel.invokeMethod("openFeature", arguments: feature) { response in
+            if response is FlutterError { return }
+            if let object = response as AnyObject?,
+               object === FlutterMethodNotImplemented { return }
+            if UserDefaults.standard.string(forKey: Self.actionKey) == feature {
+                UserDefaults.standard.removeObject(forKey: Self.actionKey)
+            }
+
+        }
+    }

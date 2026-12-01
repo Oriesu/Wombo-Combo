@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+
+
+    <string name="game_services_project_id" translatable="false">648636816686</string>
+
+
+
+
+
+    <string name="achievement_wombo_combo_rulebook" translatable="false">CgkIrrqRrvASEAIQCg</string>
+    <string name="achievement_team_challenge_champion" translatable="false">CgkIrrqRrvASEAIQAw</string>
+    <string name="achievement_terrible_decisions_expert" translatable="false">CgkIrrqRrvASEAIQGA</string>
+    <string name="achievement_truth_seeker" translatable="false">CgkIrrqRrvASEAIQFA</string>
+    <string name="achievement_wombo_combo_geek" translatable="false">CgkIrrqRrvASEAIQDQ</string>
+    <string name="achievement_most_likely_legend" translatable="false">CgkIrrqRrvASEAIQBw</string>
+    <string name="achievement_wombo_combo_bottoms_up" translatable="false">CgkIrrqRrvASEAIQAA</string>
+    <string name="achievement_wombo_combo_champion" translatable="false">CgkIrrqRrvASEAIQCQ</string>
+    <string name="achievement_roulette_place_your_bets" translatable="false">CgkIrrqRrvASEAIQBA</string>
+    <string name="achievement_roulette_master_of_gambling" translatable="false">CgkIrrqRrvASEAIQBQ</string>
+    <string name="achievement_daredevil_100" translatable="false">CgkIrrqRrvASEAIQBg</string>
+    <string name="achievement_daredevil_all" translatable="false">CgkIrrqRrvASEAIQGg</string>
+    <string name="achievement_countdown_100" translatable="false">CgkIrrqRrvASEAIQCw</string>
+    <string name="achievement_countdown_300" translatable="false">CgkIrrqRrvASEAIQDg</string>
+    <string name="achievement_countdown_all" translatable="false">CgkIrrqRrvASEAIQFg</string>
+    <string name="achievement_never_100" translatable="false">CgkIrrqRrvASEAIQGw</string>
+    <string name="achievement_never_300" translatable="false">CgkIrrqRrvASEAIQEw</string>
+    <string name="achievement_never_500" translatable="false">CgkIrrqRrvASEAIQEg</string>
+    <string name="achievement_never_all" translatable="false">CgkIrrqRrvASEAIQGQ</string>
+    <string name="achievement_horse_race_played" translatable="false">CgkIrrqRrvASEAIQDw</string>
+    <string name="achievement_horse_race_four_suits" translatable="false">CgkIrrqRrvASEAIQEA</string>
+    <string name="achievement_generic_never_played" translatable="false">CgkIrrqRrvASEAIQCA</string>
+    <string name="achievement_generic_most_likely_played" translatable="false">CgkIrrqRrvASEAIQDA</string>
+    <string name="achievement_generic_terrible_played" translatable="false">CgkIrrqRrvASEAIQAQ</string>
+    <string name="achievement_generic_truth_dare_played" translatable="false">CgkIrrqRrvASEAIQFQ</string>
+    <string name="achievement_generic_321_played" translatable="false">CgkIrrqRrvASEAIQFw</string>
+    <string name="achievement_generic_teams_played" translatable="false">CgkIrrqRrvASEAIQAg</string>
+    <string name="achievement_generic_all_played" translatable="false">CgkIrrqRrvASEAIQEQ</string>
+    <string name="achievement_generic_impostor_played" translatable="false">CgkIrrqRrvASEAIQHg</string>
+    <string name="achievement_generic_versus_played" translatable="false">CgkIrrqRrvASEAIQHw</string>
+    <string name="achievement_impostor_100" translatable="false">CgkIrrqRrvASEAIQIA</string>
+    <string name="achievement_impostor_all" translatable="false">CgkIrrqRrvASEAIQIQ</string>
+    <string name="achievement_halloween_jokers" translatable="false">CgkIrrqRrvASEAIQIg</string>
+    <string name="achievement_christmas_list_switch" translatable="false">CgkIrrqRrvASEAIQIw</string>
+    <string name="achievement_easter_eggs" translatable="false">CgkIrrqRrvASEAIQJA</string>
+</resources>

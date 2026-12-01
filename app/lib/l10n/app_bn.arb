@@ -1,0 +1,571 @@
+{
+  "@@locale": "bn",
+  "enterName": "একটি নাম লিখুন",
+  "duplicateName": "এই নামটি ইতিমধ্যেই আছে",
+  "nameTooLong": "নাম ১৫ অক্ষরের বেশি হতে পারবে না",
+  "gameYoNunca": "আমি কখনও করিনি",
+  "gameMostLikely": "কার করার সম্ভাবনা সবচেয়ে বেশি?",
+  "gameTerribleDecisions": "ভয়ংকর সিদ্ধান্ত",
+  "gameHorseRace": "ঘোড়দৌড়",
+  "gameTruthDare": "সত্যি না সাহস",
+  "game321Drink": "৩, ২, ১... পান করো!",
+  "gameDrinkRoulette": "ড্রিংক রুলেট",
+  "adultWarning": "এই অ্যাপে প্রাপ্তবয়স্ক বিষয় এবং অ্যালকোহলের উল্লেখ রয়েছে। এটি শুধুমাত্র প্রাপ্তবয়স্কদের জন্য",
+  "addNamesHint": "নাম যোগ করুন",
+  "add": "যোগ করুন",
+  "addNamesUnlockModes": "আরও গেম মোড, চ্যালেঞ্জ ও প্রশ্ন আনলক করতে খেলোয়াড় যোগ করুন",
+  "discards": "ফেলে দেওয়া কার্ড",
+  "empty": "খালি",
+  "placeYourBets": "বাজি ধরুন!",
+  "deck": "তাসের প্যাকেট",
+  "deckCards": "{count, plural, =0{০টি কার্ড} =1{১টি কার্ড} other{{count}টি কার্ড}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "আবার খেলুন",
+  "drawCard": "কার্ড তুলুন",
+  "raceAboutToStart": "দৌড় শুরু হতে যাচ্ছে!",
+  "betOnWinningHorse": "যে ঘোড়াটি জিতবে বলে মনে হয় সেটিতে বাজি ধরুন",
+  "startRace": "দৌড় শুরু করুন",
+  "back": "পিছনে",
+  "suitOros": "মুদ্রা",
+  "suitCopas": "পেয়ালা",
+  "suitEspadas": "তলোয়ার",
+  "suitBastos": "লাঠি",
+  "turnOf": "পালা:",
+  "drinkForEachMissing": "প্রতি না-বলা উত্তরের জন্য পান করো",
+  "nextPlayer": "পরের খেলোয়াড়",
+  "thoseWhoDidDrink": "যারা এটি করেছে বা যাদের সঙ্গে এটি করা হয়েছে তারা পান করবে! 🍻",
+  "yoNuncaUpper": "আমি কখনও করিনি",
+  "mostLikelyUpper": "কার করার সম্ভাবনা সবচেয়ে বেশি?",
+  "whatDoYouPreferUpper": "তুমি কোনটা পছন্দ করবে?",
+  "choose": "বেছে নাও:",
+  "truthUpper": "সত্য",
+  "dareUpper": "চ্যালেঞ্জ",
+  "playersLabel": "খেলোয়াড়:",
+  "nextChallenge": "পরের চ্যালেঞ্জ",
+  "viewTeams": "দল দেখুন",
+  "teams": "দল",
+  "blueTeam": "নীল দল",
+  "redTeam": "লাল দল",
+  "managePlayers": "খেলোয়াড় পরিচালনা",
+  "managePlayersButton": "খেলোয়াড় পরিচালনা করুন",
+  "playerNameHint": "খেলোয়াড়ের নাম",
+  "currentPlayers": "বর্তমান খেলোয়াড় ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "পরিবর্তন স্বয়ংক্রিয়ভাবে সংরক্ষিত হয়",
+  "playersReady": "{count, plural, =1{১ জন খেলোয়াড় প্রস্তুত} other{{count} জন খেলোয়াড় প্রস্তুত}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "নিয়ম",
+  "cellChallengeTitle": "চ্যালেঞ্জ",
+  "cellGeekQuestionTitle": "গিক প্রশ্ন",
+  "everyoneAnswers": "সবাই উত্তর দেয়",
+  "selectedPlayerDrinks": "নির্বাচিত খেলোয়াড় পান করবে",
+  "truthTitle": "সত্য",
+  "everyoneFinishesDrink": "সবাই নিজের পানীয় শেষ করবে!",
+  "drinkTitle": "পানীয়!",
+  "cheers": "চিয়ার্স 🍻",
+  "drinkActionTitle": "পান করো!",
+  "preferenceTitle": "তুমি কোনটা পছন্দ করবে?",
+  "preferenceExplanation": "সবাই উত্তর দেয়, সংখ্যালঘুরা পান করে",
+  "communistRoundContent": "কমিউনিস্ট রাউন্ড ☭, একজন খেলোয়াড়কে পান করতে হলে সবাই পান করবে",
+  "communistRoundTitle": "কমিউনিস্ট রাউন্ড!",
+  "everyoneDrinks": "সবাই পান করবে!",
+  "cellLabel": "ঘর:",
+  "wait": "অপেক্ষা করো...",
+  "tapDiceToRoll": "ছক্কা ফেলতে\nডাইসে ট্যাপ করো",
+  "tapAnywhereToContinue": "চালিয়ে যেতে যেকোনো জায়গায় ট্যাপ করো",
+  "cellNumber": "ঘর {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "টাইমার শুরু করুন",
+  "secondsRemaining": "সেকেন্ড বাকি",
+  "skipTimer": "টাইমার এড়িয়ে যান",
+  "timeUp": "সময় শেষ!",
+  "continueButton": "চালিয়ে যান",
+  "congratulations": "অভিনন্দন!",
+  "playerWon": "{player} খেলাটি জিতেছে",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Combo খেলার জন্য ধন্যবাদ!",
+  "noBetsYet": "এখনও কোনো বাজি নেই",
+  "myBets": "আমার বাজি:",
+  "rouletteRed": "লাল",
+  "rouletteBlack": "কালো",
+  "rouletteGreen": "সবুজ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "জোড়",
+  "rouletteOdd": "বিজোড়",
+  "rouletteFirstDozen": "১ম ডজন",
+  "rouletteSecondDozen": "২য় ডজন",
+  "rouletteThirdDozen": "৩য় ডজন",
+  "rouletteColumnOne": "কলাম ১",
+  "rouletteColumnTwo": "কলাম ২",
+  "rouletteColumnThree": "কলাম ৩",
+  "roulettePayoutTwoToOne": "২ থেকে ১",
+  "rouletteRedUpper": "লাল",
+  "rouletteBlackUpper": "কালো",
+  "rouletteEvenUpper": "জোড়",
+  "rouletteOddUpper": "বিজোড়",
+  "sipCount": "{count, plural, =1{১ চুমুক} other{{count} চুমুক}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{১ গ্লাস} other{{count} গ্লাস}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{বণ্টনের জন্য ১ চুমুক জেতে} other{বণ্টনের জন্য {count} চুমুক জেতে}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{১ চুমুক পান করে} other{{count} চুমুক পান করে}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{বণ্টনের জন্য ১ গ্লাস জেতে} other{বণ্টনের জন্য {count} গ্লাস জেতে}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{১ গ্লাস পান করে} other{{count} গ্লাস পান করে}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "কোনো পরিবর্তন নেই",
+  "betCount": "{count, plural, =1{১টি বাজি} other{{count}টি বাজি}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "প্রথম খেলোয়াড়",
+  "previous": "আগের",
+  "lastPlayer": "শেষ খেলোয়াড়",
+  "next": "পরের",
+  "spinRoulette": "রুলেট ঘোরান",
+  "rouletteResult": "রুলেট ফলাফল",
+  "rouletteColorResult": "রং: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "এড়িয়ে যেতে ট্যাপ করুন",
+  "homeWidgetFirstLaunch": "উইজেটটি সক্রিয় করতে অ্যাপটি একবার খুলুন",
+  "bugReportTitle": "একটি ত্রুটি রিপোর্ট করুন",
+  "bugReportTypeLabel": "ত্রুটির ধরন",
+  "bugReportCategoryTranslation": "অনুবাদ",
+  "bugReportCategoryFunctionality": "কার্যকারিতা",
+  "bugReportCategoryOther": "অন্যান্য",
+  "bugReportAdditionalInfoLabel": "অতিরিক্ত তথ্য",
+  "bugReportAdditionalInfoHint": "কি ঘটেছে? আপনি কী ঘটবে বলে আশা করেছিলেন?",
+  "bugReportDiagnosticsNote": "বর্তমান স্ক্রিনের প্রযুক্তিগত তথ্য স্বয়ংক্রিয়ভাবে অন্তর্ভুক্ত করা হয়। খেলোয়াড়দের নাম অন্তর্ভুক্ত করা হয় না।",
+  "bugReportSend": "রিপোর্ট পাঠান",
+  "bugReportSending": "পাঠানো হচ্ছে…",
+  "bugReportSent": "রিপোর্ট সফলভাবে পাঠানো হয়েছে",
+  "bugReportSendFailedCopied": "পাঠানো যায়নি। রিপোর্টটি ক্লিপবোর্ডে কপি করা হয়েছে।",
+  "bugReportSendFailed": "রিপোর্ট পাঠানো যায়নি",
+  "supportOnlineProjects": "আমার প্রকল্পগুলো অনলাইনে রাখতে আপনি আমাকে সাহায্য করতে পারেন!",
+  "supportOtherProjects": "অন্যান্য প্রকল্প",
+  "enableDarkMode": "ডার্ক মোড চালু করুন",
+  "disableDarkMode": "ডার্ক মোড বন্ধ করুন",
+  "fortuneWheel": "ভাগ্যের চাকা",
+  "achievementsTitle": "অর্জন",
+  "achievementsRefreshProgress": "অগ্রগতি রিফ্রেশ করুন",
+  "achievementsLoadError": "অগ্রগতি লোড করা যায়নি।",
+  "achievementsCount": "{total} এর {completed} আনলক করা হয়েছে",
+  "achievementsUnlocked": "আনলক করা হয়েছে",
+  "achievementsLocked": "তালাবদ্ধ",
+  "achievementsPlayUnavailable": "Google Play Games অনুপলব্ধ। আপনি এখানে আপনার অর্জন দেখতে পারেন.",
+  "supportOpenLinkFailed": "লিঙ্ক খুলতে পারেনি।",
+  "supportProjectTooltip": "প্রকল্প সমর্থন",
+  "privacyOptionsTooltip": "গোপনীয়তার বিকল্প",
+  "volumeTooltip": "আয়তন",
+  "gameBoardNotConfigured": "ত্রুটি: বোর্ড কনফিগার করা হয়নি",
+  "webLoadGamesFailed": "গেম লোড করা যায়নি। আপনার সংযোগ পরীক্ষা করুন.",
+  "appStartupFailed": "শুরু করা যায়নি Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo রুলবুক",
+  "achievementDescription_wombo_combo_rulebook": "প্রতিটি নিয়ম আবিষ্কার করুন।",
+  "achievementTitle_team_challenge_champion": "টিম চ্যালেঞ্জ চ্যাম্পিয়ন",
+  "achievementDescription_team_challenge_champion": "প্রতিটি দলের চ্যালেঞ্জ আবিষ্কার করুন.",
+  "achievementTitle_terrible_decisions_expert": "ভয়ানক সিদ্ধান্ত বিশেষজ্ঞ",
+  "achievementDescription_terrible_decisions_expert": "প্রতিটি ভয়ানক সিদ্ধান্ত আবিষ্কার করুন.",
+  "achievementTitle_truth_seeker": "সত্য বা সাহস: সত্য সন্ধানকারী",
+  "achievementDescription_truth_seeker": "প্রতিটি সত্য আবিষ্কার করুন।",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo গিক",
+  "achievementDescription_wombo_combo_geek": "প্রতিটি গীক প্রশ্ন আবিষ্কার করুন.",
+  "achievementTitle_most_likely_legend": "সবচেয়ে সম্ভাবনাময় কিংবদন্তি",
+  "achievementDescription_most_likely_legend": "প্রতিটি সবচেয়ে সম্ভাবনাময় প্রম্পট আবিষ্কার করুন.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: বটমস আপ",
+  "achievementDescription_wombo_combo_bottoms_up": "প্রতিটি পানীয় প্রম্পট আবিষ্কার করুন.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo চ্যাম্পিয়ন",
+  "achievementDescription_wombo_combo_champion": "একটি Wombo Combo গেমটি শেষ করুন।",
+  "achievementTitle_roulette_place_your_bets": "রুলেট: আপনার বাজি রাখুন",
+  "achievementDescription_roulette_place_your_bets": "একবার রুলেট খেলুন।",
+  "achievementTitle_roulette_master_of_gambling": "রুলেট: জুয়া খেলার মাস্টার",
+  "achievementDescription_roulette_master_of_gambling": "শূন্যে একটি রুলেট বাজি জিতুন।",
+  "achievementTitle_daredevil_100": "সত্য বা সাহস: সাহসী",
+  "achievementDescription_daredevil_100": "100 সাহস আবিষ্কার করুন।",
+  "achievementTitle_daredevil_all": "সত্য বা সাহস: ডেয়ারডেভিল II",
+  "achievementDescription_daredevil_all": "প্রতিটি সাহস আবিষ্কার করুন.",
+  "achievementTitle_countdown_100": "3 2 1 পানীয়: রুকি",
+  "achievementDescription_countdown_100": "100টি কাউন্টডাউন প্রম্পট আবিষ্কার করুন।",
+  "achievementTitle_countdown_300": "3 2 1 পানীয়: বিশেষজ্ঞ",
+  "achievementDescription_countdown_300": "300টি কাউন্টডাউন প্রম্পট আবিষ্কার করুন।",
+  "achievementTitle_countdown_all": "3 2 1 পানীয়: কিংবদন্তি",
+  "achievementDescription_countdown_all": "প্রতিটি কাউন্টডাউন প্রম্পট আবিষ্কার করুন।",
+  "achievementTitle_never_100": "আমি কখনও নেই: রুকি",
+  "achievementDescription_never_100": "আবিষ্কার করুন 100 নেভার হ্যাভ আই এভার প্রম্পট।",
+  "achievementTitle_never_300": "নেভার হ্যাভ আই এভার: নিয়মিত",
+  "achievementDescription_never_300": "আবিষ্কার করুন 300 নেভার হ্যাভ আই এভার প্রম্পট।",
+  "achievementTitle_never_500": "আমি কখনও নেই: বিশেষজ্ঞ",
+  "achievementDescription_never_500": "আবিষ্কার করুন 500 নেভার হ্যাভ আই এভার প্রম্পট।",
+  "achievementTitle_never_all": "নেভার হ্যাভ আই এভার: কিংবদন্তি",
+  "achievementDescription_never_all": "প্রতিটি নেভার হ্যাভ আই এভার প্রম্পট আবিষ্কার করুন।",
+  "achievementTitle_horse_race_played": "ঘোড়া দৌড়: শুরুর লাইন",
+  "achievementDescription_horse_race_played": "একটি ঘোড়া দৌড় শুরু করুন।",
+  "achievementTitle_horse_race_four_suits": "ঘোড়ার দৌড়: চারটি স্যুট",
+  "achievementDescription_horse_race_four_suits": "চারটি স্যুটের প্রতিটির সাথে জিতে নিন।",
+  "achievementTitle_generic_never_played": "আমি কখনও নেই: প্রথম রাউন্ড",
+  "achievementDescription_generic_never_played": "প্লে নেভার হ্যাভ আই এভার।",
+  "achievementTitle_generic_most_likely_played": "খুব সম্ভবত: প্রথম বাছাই",
+  "achievementDescription_generic_most_likely_played": "সবচেয়ে সম্ভাবনাময় খেলা.",
+  "achievementTitle_generic_terrible_played": "ভয়ানক সিদ্ধান্ত: কঠিন পছন্দ",
+  "achievementDescription_generic_terrible_played": "ভয়ানক সিদ্ধান্ত খেলা.",
+  "achievementTitle_generic_truth_dare_played": "সত্য বা সাহস: আপনার পদক্ষেপ",
+  "achievementDescription_generic_truth_dare_played": "সত্য বা সাহস খেলুন।",
+  "achievementTitle_generic_321_played": "3 2 1 পানীয়: কাউন্টডাউন শুরু হয়েছে৷",
+  "achievementDescription_generic_321_played": "খেলা 3 2 1।",
+  "achievementTitle_generic_teams_played": "টিম চ্যালেঞ্জ: টিম প্লেয়ার",
+  "achievementDescription_generic_teams_played": "টিম চ্যালেঞ্জ খেলুন।",
+  "achievementTitle_generic_all_played": "পার্টি মোড এক্সপ্লোরার",
+  "achievementDescription_generic_all_played": "সব ধরনের গেম মোড অন্বেষণ করুন।",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "বনাম",
+  "versusTextStart": "শুরু করুন",
+  "versusTextBetPrompt": "কে জিতবে বলে মনে করেন? আপনার বাজি রাখুন!",
+  "versusTextTicTacToeInfo": "পালা নিন। জয়ের জন্য তিনটি লাইন তৈরি করুন।",
+  "versusTextCell": "বর্গক্ষেত্র",
+  "versusTextEmptyCell": "খালি",
+  "versusTextCard": "কার্ড",
+  "versusTextFaceDown": "মুখ নিচে",
+  "versusTextMatched": "মিলে গেছে",
+  "versusTextHeart": "হৃদয়",
+  "versusTextCoin": "মুদ্রা",
+  "versusTextDiamond": "হীরা",
+  "versusTextClover": "ক্লোভার",
+  "versusTextCrown": "মুকুট",
+  "versusTextSpade": "কোদাল",
+  "versusTextUp": "উপরে",
+  "versusTextDown": "নিচে",
+  "versusTextPongField": "পোর্ট্রেট পং। উপরের বা নীচের প্যাডেলটি অনুভূমিকভাবে স্লাইড করুন।",
+  "versusTextRockPaper": "শিলা, কাগজ, কাঁচি",
+  "versusTextOddsEvens": "মতভেদ বা জোড়",
+  "versusTextTicTacToe": "টিক-ট্যাক-টো",
+  "versusTextPong": "রেট্রো পং",
+  "versusTextMemory": "স্মৃতি",
+  "versusTextThumbWar": "থাম্ব ওয়ার",
+  "versusTextStaring": "অপলক প্রতিযোগিতা",
+  "versusTextHighFive": "রিফ্লেক্স ডুয়েল",
+  "versusTextRockPaperInfo": "তিনটিতে, উভয়ই রক, কাগজ বা কাঁচি দেখায়। সেরা তিনটি জয়।",
+  "versusTextOddsEvensInfo": "বিজোড় বা জোড় বেছে নিন, তারপর প্রতিটি একই সময়ে 0 থেকে 5টি আঙ্গুল দেখান। বিজয়ী খুঁজে পেতে তাদের যোগ করুন.",
+  "versusTextThumbWarInfo": "হাত লক করুন এবং তিন সেকেন্ডের জন্য অন্য খেলোয়াড়ের থাম্ব পিন করার চেষ্টা করুন।",
+  "versusTextStaringInfo": "একে অপরের চোখের দিকে তাকান। প্রথম পলক ফেলতে বা হাসতে হারায়।",
+  "versusTextHighFiveInfo": "হাত বাড়িয়ে দাও। অন্য খেলোয়াড়ের হাতটি টেনে নেওয়ার আগে তার হাতে ট্যাপ করার চেষ্টা করুন। প্রতিটি প্রচেষ্টার পরে ভূমিকা পরিবর্তন করুন।",
+  "versusTextTurn": "বাঁক:",
+  "versusTextWins": "জয়ী!",
+  "versusTextDraw": "আঁকার !",
+  "versusTextMemoryInfo": "মিলে যাওয়া জোড়া খুঁজুন। একটি ম্যাচ আপনাকে অন্য মোড় দেয়।",
+  "versusTextPongInfo": "প্রতিটি প্লেয়ার তাদের ফোনের শেষে প্যাডেল নিয়ন্ত্রণ করে। প্রথম থেকে 3 পয়েন্ট জয়।",
+  "versusTextAgain": "আবার খেলুন",
+  "versusTextAtLeastTwo": "Versus খেলার জন্য কমপক্ষে দুইজন খেলোয়াড় যোগ করুন।",
+  "versusTextClose": "বন্ধ",
+  "versusTextLeft": "বাম",
+  "versusTextRight": "ঠিক",
+  "versusTextPoker": "5-কার্ড ড্র পোকার",
+  "versusTextPokerIntro": "প্রতিটি খেলোয়াড় পাঁচটি কার্ড পায় এবং তিনটি পর্যন্ত প্রতিস্থাপন করতে পারে। সেরা হাত জিতেছে। বাঁক মধ্যে ফোন পাস.",
+  "versusTextPokerPass": "নামযুক্ত প্লেয়ারের কাছে ফোনটি পাস করুন। শুধুমাত্র তারা তাদের হাত প্রকাশ করা উচিত.",
+  "versusTextPokerReveal": "আমার কার্ড প্রকাশ করুন",
+  "versusTextPokerSelection": "প্রতিস্থাপন করতে তিনটি পর্যন্ত কার্ড নির্বাচন করুন বা পাঁচটি রাখুন।",
+  "versusTextPokerDraw": "হাত নিশ্চিত করুন",
+  "versusTextCardRank": "পদমর্যাদা",
+  "versusTextAssetError": "কার্ড ইমেজ লোড করতে অক্ষম.",
+  "versusTextWanted": "চেয়েছিলেন",
+  "versusTextWantedInfo": "আপনার নিজের ক্ষেত্রে 35টি চলমান চিত্রের মধ্যে 3টি মিলে যাওয়া আইকন খুঁজুন। প্রথম সব 3 জয় খুঁজে. 20 সেকেন্ড পরে, উচ্চ স্কোর জয়ী হয়; সমান স্কোর একটি ড্র হয়.",
+  "versusTextWantedFind": "খুঁজুন",
+  "versusTextWantedItem": "চলমান চিত্র",
+  "versusTextArmWrestle": "আর্ম রেসলিং",
+  "versusTextArmWrestleInfo": "আপনার কনুই একটি স্থিতিশীল টেবিলের উপর রাখুন, হাত আঁকড়ে ধরুন এবং অন্য খেলোয়াড়ের হাত নিচু করার চেষ্টা করুন। ব্যথা হলে অবিলম্বে থামুন।",
+  "versusTextTapRace": "স্প্রিন্টে ট্যাপ করুন",
+  "versusTextTapRaceInfo": "উভয় খেলোয়াড় 10 সেকেন্ডের জন্য যত দ্রুত সম্ভব তাদের নিজস্ব বোতামটি আলতো চাপুন। সর্বোচ্চ স্কোর জয়।",
+  "versusTextTap": "ট্যাপ!",
+  "versusTextTrafficLight": "ট্রাফিক লাইট",
+  "versusTextTrafficLightInfo": "সবুজের জন্য অপেক্ষা করুন, তারপর আপনার নিজের বোতামটি আলতো চাপুন। একটি টোকা যখন লাল একটি মিথ্যা শুরু এবং হারায়. দ্রুততম প্রতিক্রিয়া জয় করে।",
+  "versusTextLightWait": "অপেক্ষা করুন",
+  "versusTextLightNow": "যান!",
+  "versusTextLightPress": "ট্যাপ!",
+  "versusTextLightFalseStart": "মিথ্যা শুরু",
+  "versusTextLightNoReaction": "কোন প্রতিক্রিয়া নেই",
+  "versusTextLightFinished": "সমাপ্ত",
+  "versusTextPerfectTimer": "নিখুঁত স্টপওয়াচ",
+  "versusTextPerfectTimerInfo": "প্রতিটি খেলোয়াড় গোপনে ঠিক 5.000 সেকেন্ডে একটি টাইমার থামানোর চেষ্টা করে। বাঁক মধ্যে ফোন পাস. সবচেয়ে কাছের জিতেছে।",
+  "versusTextClockPass": "ফোন পাস",
+  "versusTextClockStart": "টাইমার শুরু করুন",
+  "versusTextClockStop": "থামো!",
+  "versusTextClockTarget": "লক্ষ্য: 5.000 সে",
+  "versusTextClockRunning": "সময় লুকিয়ে আছে। পাঁচ সেকেন্ড যতটা সম্ভব বন্ধ করুন।",
+  "versusTextDanceDuel": "নাচের যুদ্ধ",
+  "versusTextDanceDuelInfo": "উভয়ই দল দ্বারা নির্বাচিত একটি গান বা তালে 20 সেকেন্ডের জন্য নাচ করে। বাকি সবাই বিজয়ী বাছাই করে।",
+  "versusTextHigherLower": "উচ্চ বা নিম্ন",
+  "versusTextHigherLowerInfo": "ফোন দিয়ে পালা করে নিন। প্রতিটি প্লেয়ার ভবিষ্যদ্বাণী করে যে পরবর্তী কার্ডটি উচ্চ বা কম হবে, পাঁচবার। টেক্কা সর্বোচ্চ; সবচেয়ে সঠিক ভবিষ্যদ্বাণী জয়ী হয়।",
+  "versusTextHigher": "উচ্চতর",
+  "versusTextLower": "নিম্ন",
+  "versusTextHigherPass": "ফোন পাস",
+  "versusTextHigherReady": "আমার কার্ড দেখাও",
+  "versusTextHigherProgress": "ভবিষ্যদ্বাণী",
+  "versusTextHigherCorrect": "সঠিক!",
+  "versusTextHigherWrong": "পুরোপুরি না!",
+  "versusTextHigherContinue": "পরবর্তী কার্ড",
+  "versusTextCardMatch": "ম্যাচিং কার্ড",
+  "versusTextCardMatchInfo": "20 সেকেন্ডের জন্য দুটি কার্ড দেখুন। যখন উভয়ই একই মান দেখায়, অন্য প্লেয়ারের আগে আপনার বোতামটি আলতো চাপুন। একটি সঠিক প্রথম ট্যাপ 1 পয়েন্ট অর্জন করে; মান ভিন্ন হলে ট্যাপ করার জন্য 1 পয়েন্ট খরচ হয়। সর্বোচ্চ স্কোর জয়।",
+  "versusTextCardMatchTap": "ম্যাচ !",
+  "versusTextCardMatchRound": "জোড়া",
+  "versusTextCardMatchCorrect": "সঠিক! +1",
+  "versusTextCardMatchFalse": "ভুল! -1",
+  "versusTextPrecision": "যথার্থতা",
+  "versusTextPrecisionInfo": "উভয় খেলোয়াড়ই তাদের নিজস্ব চলমান মার্কার যতটা সম্ভব কেন্দ্রের কাছাকাছি বন্ধ করে দেয়। আপনার প্রতিটি 3টি প্রচেষ্টা এবং মোট 15 সেকেন্ড আছে। প্রতিটি প্রচেষ্টা 100 পয়েন্ট পর্যন্ত উপার্জন করে; সর্বোচ্চ মোট জয়।",
+  "versusTextPrecisionPoints": "পয়েন্ট",
+  "versusTextPrecisionTarget": "কেন্দ্রে চলমান মার্কার বন্ধ করুন",
+  "versusTextPrecisionStop": "থামো!",
+  "versusTextPrecisionLast": "শেষ চেষ্টা",
+  "versusTextPrecisionAttempt": "প্রয়াস",
+  "versusTextFashionShow": "ক্যাটওয়াক ডুয়েল",
+  "versusTextFashionShowInfo": "আপনার সবচেয়ে আসল রানওয়েতে বাঁক নিয়ে হাঁটুন। আপনার প্রত্যেকের কাছে 20 সেকেন্ড পর্যন্ত সময় আছে। গ্রুপ সেরা catwalk জন্য ভোট.",
+  "versusTextSquatDuel": "স্কোয়াট ডুয়েল",
+  "versusTextSquatDuelInfo": "উভয়ই 20 সেকেন্ডে যতটা সম্ভব নিয়ন্ত্রিত স্কোয়াট করে। শুধুমাত্র সঠিকভাবে সম্পন্ন squats গণনা; উচ্চ সংখ্যার জয়। ব্যথা অনুভব করলে থামুন।",
+  "versusTextPushUpDuel": "পুশ আপ ডুয়েল",
+  "versusTextPushUpDuelInfo": "উভয়ই 20 সেকেন্ডে যতটা সম্ভব নিয়ন্ত্রিত পুশ-আপ করে। শুধুমাত্র সঠিকভাবে সম্পন্ন পুনরাবৃত্তি গণনা; উচ্চ সংখ্যার জয়। ব্যথা অনুভব করলে থামুন।",
+  "versusTextJokeDuel": "বাজে জোক ডুয়েল",
+  "versusTextJokeDuelInfo": "না হেসে নির্বোধ কৌতুক বলার পালা নিন. হাসতে হাসতে প্রথম খেলোয়াড় হেরে যায়। যদি কেউই না হাসে, গ্রুপটি সবচেয়ে মজার বেছে নেয়।",
+  "versusTextFlexibilityDuel": "নমনীয়তা দ্বৈত",
+  "versusTextFlexibilityDuelInfo": "সোজা হাঁটু দিয়ে দাঁড়ান এবং আপনার পায়ের আঙ্গুল স্পর্শ করার চেষ্টা করুন। যে খেলোয়াড় তাদের হাঁটু বাঁকানো ছাড়াই আরও দূরে পৌঁছায় সে জয়ী হয়। জোর করে প্রসারিত করবেন না।",
+  "versusTextParanormalStoryDuel": "প্যারানরমাল গল্প",
+  "versusTextParanormalStoryDuelInfo": "প্রতিটি খেলোয়াড় তাদের অদ্ভুত প্যারানরমাল বা রহস্যময় গল্প শেয়ার করে। গ্রুপ সবচেয়ে চিত্তাকর্ষক গল্প জন্য ভোট.",
+  "versusTextTwerkDuel": "Twerk দ্বৈত",
+  "versusTextTwerkDuelInfo": "উভয় খেলোয়াড়ই একটি সংক্ষিপ্ত টোয়ার্ক নৃত্য করেন। গোষ্ঠীটি সবচেয়ে আসল পারফরম্যান্সের জন্য ভোট দেয়; যোগদান ঐচ্ছিক।",
+  "versusTextObjectFlirtDuel": "বস্তু কবজ দ্বৈত",
+  "versusTextObjectFlirtDuelInfo": "প্রতিটি খেলোয়াড় একটি জড় বস্তু যেমন একটি বাতি বা কুশনের জন্য একটি কৌতুকপূর্ণ, সৃজনশীল প্রশংসা করে। গ্রুপ মজাদার পারফরম্যান্সের জন্য ভোট দেয়।",
+  "versusTextFloorRaceDuel": "ফ্লোর রেস",
+  "versusTextFloorRaceDuelInfo": "একটি পরিষ্কার, নিরাপদ মেঝেতে, উভয় পা একসাথে এবং শরীরের পাশাপাশি বাহু দিয়ে শুয়ে থাকে। দাঁড়ানো ছাড়া কাছাকাছি একটি সম্মত ফিনিস লাইন রেস. অস্বস্তিকর হলে থামুন।",
+  "versusTextTeamsRepresentative": "**** প্রতিযোগিতার জন্য প্রতিটি দল একজন প্রতিনিধি বেছে নেয়",
+  "versusTextTeamsSelectRepresentative": "প্রতিটি দল থেকে একজন প্রতিনিধি নির্বাচন করুন",
+  "versusTextVs": "ভিএস",
+  "impostorTextRegular": "নিয়মিত",
+  "impostorTextUndercover": "আন্ডারকভার",
+  "impostorTextImpostor": "প্রতারক",
+  "impostorTextSetUpGame": "গেম সেট আপ করুন",
+  "impostorTextPlayerCount": "{count} খেলোয়াড়",
+  "impostorTextRoleLimits": "প্রতারক: কঠোরভাবে অর্ধেকেরও কম। প্রতারক এবং আন্ডারকভার মিলিত: সর্বাধিক অর্ধেক খেলোয়াড়।",
+  "impostorTextAtLeastThree": "কমপক্ষে 3 জন খেলোয়াড় প্রয়োজন।",
+  "impostorTextImpostorCounter": "প্রতারক (কোন শব্দ নেই)",
+  "impostorTextUndercoverCounter": "আন্ডারকভার (অনুরূপ শব্দ)",
+  "impostorTextUndercoverInfo": "আন্ডারকভার প্লেয়ার একটি ভিন্ন শব্দ দেখেন এবং তাদের ভূমিকা জানেন না।",
+  "impostorTextKeyWords": "মূল শব্দ",
+  "impostorTextKeyWordsInfo": "প্রতি দুই নিয়মিত নাগরিকের জন্য সর্বাধিক একটি কীওয়ার্ড (তিনটি পর্যন্ত)। শব্দগুলি বিতরণ করা হয়: প্রতিটি খেলোয়াড় মাত্র একটি কার্ড পায়।",
+  "impostorTextSecretVoting": "গোপন ভোটিং",
+  "impostorTextSecretVotingInfo": "প্রতিটি খেলোয়াড় ব্যক্তিগতভাবে ভোট দেয়।",
+  "impostorTextMultipleRounds": "একাধিক ভোটিং রাউন্ড",
+  "impostorTextMultipleRoundsInfo": "পুনরাবৃত্তি করুন যতক্ষণ না সমস্ত প্রতারক খুঁজে পাওয়া যায় বা তারা বাকি অন্যান্য খেলোয়াড়দের সংখ্যার সমান হয়।",
+  "impostorTextStartGame": "খেলা শুরু করুন",
+  "impostorTextBeginDiscussion": "আলোচনা শুরু করুন",
+  "impostorTextNextPlayer": "পরবর্তী খেলোয়াড়",
+  "impostorTextPassTo": "পাস",
+  "impostorTextSecretCard": "আপনার গোপন কার্ড",
+  "impostorTextHideCard": "কার্ড লুকান",
+  "impostorTextRevealCard": "কার্ড প্রকাশ করুন",
+  "impostorTextImpostorCard": "তুমিই প্রতারক। নিজের পরিচয় ফাঁস কোরো না!",
+  "impostorTextRoundNumber": "রাউন্ড {round}",
+  "impostorTextTimeToGiveClues": "ক্লু দিতে সময়!",
+  "impostorTextFirstToSpeak": "প্রথম কথা বলতে",
+  "impostorTextDescribeWords": "শব্দগুলি সরাসরি না বলে বর্ণনা করুন। কে ভান করছে তা খুঁজে বের করুন।",
+  "impostorTextStartSecretVoting": "গোপন ভোটিং শুরু করুন",
+  "impostorTextManualVotingInfo": "কীভাবে ভোট দেবেন তা নিজেরাই সিদ্ধান্ত নিন। অ্যাপটি সেই ভোট সংগ্রহ করবে না।",
+  "impostorTextFinishRevealRoles": "ভূমিকা শেষ করুন এবং প্রকাশ করুন",
+  "impostorTextPassVoter": "ভোটারের কাছে ডিভাইসটি পাঠান। অন্য কেউ পছন্দ দেখতে হবে না.",
+  "impostorTextShowCandidates": "প্রার্থী দেখান",
+  "impostorTextChooseElimination": "নির্মূল করতে কাকে বেছে নিন। আপনি নিজের জন্য ভোট দিতে পারবেন না।",
+  "impostorTextConfirmVote": "ভোট নিশ্চিত করুন",
+  "impostorTextVotingResults": "ভোটের ফলাফল",
+  "impostorTextVotesCount": "{count} ভোট",
+  "impostorTextVotingTie": "টাই: কাউকে বাদ দেওয়া হয় না।",
+  "impostorTextEliminatedPlayer": "বাদ দেওয়া খেলোয়াড়",
+  "impostorTextRoleValue": "ভূমিকা: {role}",
+  "impostorTextVoteAgain": "আবার ভোট দিন",
+  "impostorTextNextRound": "পরের রাউন্ড",
+  "impostorTextSeeFinalResult": "চূড়ান্ত ফলাফল দেখুন",
+  "impostorTextAllImpostorsFound": "সব প্রতারক পাওয়া গেল!",
+  "impostorTextImpostorsWin": "প্রতারকরা বাকি খেলোয়াড়দের সমান বা বেশি।",
+  "impostorTextVotingComplete": "ভোট সম্পন্ন হয়েছে।",
+  "impostorTextGameOver": "খেলা শেষ",
+  "impostorTextEveryonesRoles": "প্রত্যেকের ভূমিকা",
+  "impostorTextNewGame": "নতুন খেলা",
+  "impostorTextStartError": "খেলা শুরু করা যায়নি। সেটিংস চেক করুন।",
+  "gameImpostor": "প্রতারক",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: ধাপ {position}, মোট {total}",
+  "versusTextBlackjack": "ব্ল্যাকজ্যাক",
+  "versusTextBlackjackInfo": "প্রত্যেক খেলোয়াড় দুটি তাস পায়। আরও তাস নিন অথবা থামুন। ২১ অতিক্রম না করে সর্বোচ্চ মোট পয়েন্ট যার, সে জেতে।",
+  "versusTextBlackjackHit": "তাস নিন",
+  "versusTextBlackjackStand": "থামুন",
+  "versusTextDiceDuel": "পাশার দ্বৈরথ",
+  "versusTextDiceDuelInfo": "প্রত্যেক খেলোয়াড় একটি পাশা ছোড়ে। বেশি সংখ্যা জেতে; সমান হলে ড্র।",
+  "versusTextDiceRoll": "পাশা ছুড়ুন",
+  "equiposMode": "দল",
+  "impostorTextHideBeforePass": "ডিভাইস পাস করার আগে কার্ড লুকান.",
+  "impostorTextTapCardPrivately": "এটি ব্যক্তিগতভাবে প্রকাশ করতে কার্ডটিতে আলতো চাপুন৷",
+  "impostorTextTapToReveal": "প্রকাশ করতে আলতো চাপুন",
+  "achievementTitle_generic_impostor_played": "ছদ্মবেশী: সন্দেহের মুখে",
+  "achievementDescription_generic_impostor_played": "একবার ছদ্মবেশী খেলুন।",
+  "achievementTitle_generic_versus_played": "দ্বন্দ্ব: প্রথম লড়াই",
+  "achievementDescription_generic_versus_played": "একবার দ্বন্দ্ব খেলুন।",
+  "achievementTitle_impostor_100": "ছদ্মবেশী: প্রতারণার ওস্তাদ",
+  "achievementDescription_impostor_100": "ছদ্মবেশীতে সাধারণ খেলোয়াড়দের ১০০টি ভিন্ন শব্দ আবিষ্কার করুন।",
+  "achievementTitle_impostor_all": "ছদ্মবেশী: কিংবদন্তি",
+  "achievementDescription_impostor_all": "ছদ্মবেশীতে সাধারণ খেলোয়াড়দের সব শব্দ আবিষ্কার করুন।",
+  "achievementTitle_halloween_jokers": "মহাপ্রলয়ের চার জোকার",
+  "achievementDescription_halloween_jokers": "দুই তাসের প্যাকেটের হ্যালোইনের চারটি জোকার আবিষ্কার করুন।",
+  "achievementTitle_christmas_list_switch": "বড়দিন: এক তালিকা থেকে অন্য তালিকায়",
+  "achievementDescription_christmas_list_switch": "বড়দিনে সান্তার ভালো ও দুষ্টু শিশুদের তালিকার মধ্যে একজন খেলোয়াড়কে স্থানান্তর করুন।",
+  "achievementTitle_easter_eggs": "ইস্টার: ডিম শিকারি",
+  "achievementDescription_easter_eggs": "ইস্টারের লুকানো সাতটি ডিম খুঁজে বের করুন।",
+  "achievementEasterEgg": "লুকানো ইস্টার ডিম",
+  "supportLicenses": "লাইসেন্স দেখুন"
+}

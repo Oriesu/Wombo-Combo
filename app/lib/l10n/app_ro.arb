@@ -1,0 +1,571 @@
+{
+  "@@locale": "ro",
+  "enterName": "Introdu un nume",
+  "duplicateName": "Acest nume există deja",
+  "nameTooLong": "Numele nu poate avea mai mult de 15 caractere",
+  "gameYoNunca": "Eu niciodată",
+  "gameMostLikely": "Cine e cel mai probabil să...?",
+  "gameTerribleDecisions": "Decizii teribile",
+  "gameHorseRace": "Cursă de cai",
+  "gameTruthDare": "Adevăr sau provocare",
+  "game321Drink": "3, 2, 1... Bea!",
+  "gameDrinkRoulette": "Ruleta băuturilor",
+  "adultWarning": "Această aplicație conține teme pentru adulți și referiri la alcool. Este destinată doar persoanelor majore",
+  "addNamesHint": "Adaugă nume",
+  "add": "Adaugă",
+  "addNamesUnlockModes": "Adaugă jucători pentru a debloca mai multe moduri, provocări și întrebări",
+  "discards": "Cărți aruncate",
+  "empty": "Gol",
+  "placeYourBets": "Faceți pariurile!",
+  "deck": "Pachet",
+  "deckCards": "{count, plural, =0{0 cărți} =1{1 carte} few{{count} cărți} other{{count} de cărți}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Joacă din nou",
+  "drawCard": "Trage o carte",
+  "raceAboutToStart": "Cursa este pe cale să înceapă!",
+  "betOnWinningHorse": "Pariați pe calul despre care credeți că va câștiga",
+  "startRace": "Începe cursa",
+  "back": "Înapoi",
+  "suitOros": "Monede",
+  "suitCopas": "Cupe",
+  "suitEspadas": "Săbii",
+  "suitBastos": "Bâte",
+  "turnOf": "Rândul lui:",
+  "drinkForEachMissing": "Bea pentru fiecare răspuns lipsă",
+  "nextPlayer": "Jucătorul următor",
+  "thoseWhoDidDrink": "Cei care au făcut-o sau cărora li s-a făcut beau! 🍻",
+  "yoNuncaUpper": "EU NICIODATĂ",
+  "mostLikelyUpper": "CINE E CEL MAI PROBABIL SĂ...?",
+  "whatDoYouPreferUpper": "CE AI PREFERA?",
+  "choose": "Alege:",
+  "truthUpper": "ADEVĂR",
+  "dareUpper": "PROVOCARE",
+  "playersLabel": "Jucători:",
+  "nextChallenge": "Provocarea următoare",
+  "viewTeams": "Vezi echipele",
+  "teams": "Echipe",
+  "blueTeam": "Echipa albastră",
+  "redTeam": "Echipa roșie",
+  "managePlayers": "Gestionare jucători",
+  "managePlayersButton": "Gestionează jucătorii",
+  "playerNameHint": "Numele jucătorului",
+  "currentPlayers": "Jucători actuali ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Modificările se salvează automat",
+  "playersReady": "{count, plural, =1{1 jucător pregătit} few{{count} jucători pregătiți} other{{count} de jucători pregătiți}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Regulă",
+  "cellChallengeTitle": "Provocare",
+  "cellGeekQuestionTitle": "Întrebare geek",
+  "everyoneAnswers": "Răspunde toată lumea",
+  "selectedPlayerDrinks": "Jucătorul ales bea",
+  "truthTitle": "Adevăr",
+  "everyoneFinishesDrink": "Toată lumea își termină băutura!",
+  "drinkTitle": "Băutură!",
+  "cheers": "Noroc 🍻",
+  "drinkActionTitle": "La băut!",
+  "preferenceTitle": "Ce ai prefera?",
+  "preferenceExplanation": "Toată lumea răspunde, minoritatea bea",
+  "communistRoundContent": "RUNDA COMUNISTĂ ☭, dacă un jucător trebuie să bea, beau toți",
+  "communistRoundTitle": "RUNDA COMUNISTĂ!",
+  "everyoneDrinks": "Toată lumea bea!",
+  "cellLabel": "Căsuță:",
+  "wait": "Așteaptă...",
+  "tapDiceToRoll": "Atinge zarul\npentru a-l arunca",
+  "tapAnywhereToContinue": "Atinge oriunde pentru a continua",
+  "cellNumber": "Căsuța {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Pornește cronometrul",
+  "secondsRemaining": "secunde rămase",
+  "skipTimer": "Sari peste cronometru",
+  "timeUp": "Timpul a expirat!",
+  "continueButton": "Continuă",
+  "congratulations": "Felicitări!",
+  "playerWon": "{player} a câștigat jocul",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Mulțumim că ai jucat Wombo Combo!",
+  "noBetsYet": "Încă nu sunt pariuri",
+  "myBets": "Pariurile mele:",
+  "rouletteRed": "Roșu",
+  "rouletteBlack": "Negru",
+  "rouletteGreen": "Verde",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Par",
+  "rouletteOdd": "Impar",
+  "rouletteFirstDozen": "Prima duzină",
+  "rouletteSecondDozen": "A doua duzină",
+  "rouletteThirdDozen": "A treia duzină",
+  "rouletteColumnOne": "Coloana 1",
+  "rouletteColumnTwo": "Coloana 2",
+  "rouletteColumnThree": "Coloana 3",
+  "roulettePayoutTwoToOne": "2 la 1",
+  "rouletteRedUpper": "ROȘU",
+  "rouletteBlackUpper": "NEGRU",
+  "rouletteEvenUpper": "PAR",
+  "rouletteOddUpper": "IMPAR",
+  "sipCount": "{count, plural, =1{1 înghițitură} few{{count} înghițituri} other{{count} de înghițituri}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 pahar} few{{count} pahare} other{{count} de pahare}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{CÂȘTIGĂ 1 ÎNGHIȚITURĂ DE ÎMPĂRȚIT} few{CÂȘTIGĂ {count} ÎNGHIȚITURI DE ÎMPĂRȚIT} other{CÂȘTIGĂ {count} DE ÎNGHIȚITURI DE ÎMPĂRȚIT}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{BEA 1 ÎNGHIȚITURĂ} few{BEA {count} ÎNGHIȚITURI} other{BEA {count} DE ÎNGHIȚITURI}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{CÂȘTIGĂ 1 PAHAR DE ÎMPĂRȚIT} few{CÂȘTIGĂ {count} PAHARE DE ÎMPĂRȚIT} other{CÂȘTIGĂ {count} DE PAHARE DE ÎMPĂRȚIT}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{BEA 1 PAHAR} few{BEA {count} PAHARE} other{BEA {count} DE PAHARE}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "FĂRĂ MODIFICĂRI",
+  "betCount": "{count, plural, =1{1 pariu} few{{count} pariuri} other{{count} de pariuri}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Primul jucător",
+  "previous": "Anterior",
+  "lastPlayer": "Ultimul jucător",
+  "next": "Următor",
+  "spinRoulette": "Învârte ruleta",
+  "rouletteResult": "Rezultatul ruletei",
+  "rouletteColorResult": "Culoare: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Atinge pentru a sări",
+  "homeWidgetFirstLaunch": "Deschide aplicația o dată pentru a activa widgetul",
+  "bugReportTitle": "Raportează o eroare",
+  "bugReportTypeLabel": "Tipul erorii",
+  "bugReportCategoryTranslation": "Traducere",
+  "bugReportCategoryFunctionality": "Funcționare",
+  "bugReportCategoryOther": "Altul",
+  "bugReportAdditionalInfoLabel": "Informații suplimentare",
+  "bugReportAdditionalInfoHint": "Ce s-a întâmplat? Ce te așteptai să se întâmple?",
+  "bugReportDiagnosticsNote": "Datele tehnice ale ecranului curent sunt incluse automat. Numele jucătorilor nu sunt incluse.",
+  "bugReportSend": "Trimite raportul",
+  "bugReportSending": "Se trimite…",
+  "bugReportSent": "Raport trimis cu succes",
+  "bugReportSendFailedCopied": "Nu s-a putut trimite. Raportul a fost copiat în clipboard.",
+  "bugReportSendFailed": "Raportul nu a putut fi trimis",
+  "supportOnlineProjects": "Mă poți ajuta să-mi păstrez proiectele online!",
+  "supportOtherProjects": "Alte proiecte",
+  "enableDarkMode": "Activează modul întunecat",
+  "disableDarkMode": "Dezactivează modul întunecat",
+  "fortuneWheel": "Roata norocului",
+  "achievementsTitle": "Realizări",
+  "achievementsRefreshProgress": "Reîmprospătați progresul",
+  "achievementsLoadError": "Progresul nu a putut fi încărcat.",
+  "achievementsCount": "{completed} din {total} deblocat",
+  "achievementsUnlocked": "Deblocat",
+  "achievementsLocked": "Blocat",
+  "achievementsPlayUnavailable": "Google Play Games este indisponibil. Puteți vedea realizările dvs. aici.",
+  "supportOpenLinkFailed": "Nu s-a putut deschide linkul.",
+  "supportProjectTooltip": "Susține proiectul",
+  "privacyOptionsTooltip": "Opțiuni de confidențialitate",
+  "volumeTooltip": "Volumul",
+  "gameBoardNotConfigured": "Eroare: placa nu este configurată",
+  "webLoadGamesFailed": "Jocurile nu au putut fi încărcate. Verificați-vă conexiunea.",
+  "appStartupFailed": "Nu s-a putut porni Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regulament",
+  "achievementDescription_wombo_combo_rulebook": "Descoperă fiecare regulă.",
+  "achievementTitle_team_challenge_champion": "Campion la Provocarea echipei",
+  "achievementDescription_team_challenge_champion": "Descoperiți fiecare provocare de echipă.",
+  "achievementTitle_terrible_decisions_expert": "Expert în decizii groaznice",
+  "achievementDescription_terrible_decisions_expert": "Descoperă fiecare decizie teribilă.",
+  "achievementTitle_truth_seeker": "Adevăr sau îndrăzneală: Căutător de adevăr",
+  "achievementDescription_truth_seeker": "Descoperă fiecare adevăr.",
+  "achievementTitle_wombo_combo_geek": "Pasionat de Wombo Combo",
+  "achievementDescription_wombo_combo_geek": "Descoperă fiecare întrebare pentru tocilar.",
+  "achievementTitle_most_likely_legend": "Legenda cea mai probabilă",
+  "achievementDescription_most_likely_legend": "Descoperă toate afirmațiile din jocul «Cine este cel mai probabil?».",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: De jos în sus",
+  "achievementDescription_wombo_combo_bottoms_up": "Descoperiți fiecare sugestie de băut.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Campion",
+  "achievementDescription_wombo_combo_champion": "Terminați un joc Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Ruletă: plasați pariurile",
+  "achievementDescription_roulette_place_your_bets": "Joacă o dată la ruleta.",
+  "achievementTitle_roulette_master_of_gambling": "Ruleta: Maestru al jocurilor de noroc",
+  "achievementDescription_roulette_master_of_gambling": "Câștigă un pariu la ruletă pe zero.",
+  "achievementTitle_daredevil_100": "Adevăr sau Îndrăzneală: Curajosul",
+  "achievementDescription_daredevil_100": "Descoperă 100 de îndrăzneli.",
+  "achievementTitle_daredevil_all": "Adevăr sau îndrăzneală: Curajosul II",
+  "achievementDescription_daredevil_all": "Descoperă fiecare îndrăzneală.",
+  "achievementTitle_countdown_100": "3 2 1 Băutură: începător",
+  "achievementDescription_countdown_100": "Descoperiți 100 de solicitări de numărătoare inversă.",
+  "achievementTitle_countdown_300": "3 2 1 Băutură: Expert",
+  "achievementDescription_countdown_300": "Descoperiți 300 de solicitări de numărătoare inversă.",
+  "achievementTitle_countdown_all": "3 2 1 Băutură: Legendă",
+  "achievementDescription_countdown_all": "Descoperă toate afirmațiile din jocul 3 2 1.",
+  "achievementTitle_never_100": "Niciodată: Începător",
+  "achievementDescription_never_100": "Descoperă 100 de afirmații din «Eu niciodată».",
+  "achievementTitle_never_300": "Niciodată: obișnuit",
+  "achievementDescription_never_300": "Descoperă 300 de afirmații din «Eu niciodată».",
+  "achievementTitle_never_500": "Nu am avut niciodată: expert",
+  "achievementDescription_never_500": "Descoperă 500 de afirmații din «Eu niciodată».",
+  "achievementTitle_never_all": "Niciodată: Legendă",
+  "achievementDescription_never_all": "Descoperă toate afirmațiile din «Eu niciodată».",
+  "achievementTitle_horse_race_played": "Cursa de cai: linia de start",
+  "achievementDescription_horse_race_played": "Începe o cursă de cai.",
+  "achievementTitle_horse_race_four_suits": "Cursa de cai: patru costume",
+  "achievementDescription_horse_race_four_suits": "Câștigă cu fiecare dintre cele patru costume.",
+  "achievementTitle_generic_never_played": "Niciodată: Prima rundă",
+  "achievementDescription_generic_never_played": "Joacă Eu niciodată.",
+  "achievementTitle_generic_most_likely_played": "Cel mai probabil: Prima alegere",
+  "achievementDescription_generic_most_likely_played": "Joacă Cel mai probabil.",
+  "achievementTitle_generic_terrible_played": "Decizii teribile: alegere grea",
+  "achievementDescription_generic_terrible_played": "Joacă Decizii teribile.",
+  "achievementTitle_generic_truth_dare_played": "Adevăr sau îndrăzneală: mișcarea ta",
+  "achievementDescription_generic_truth_dare_played": "Joacă Adevăr sau Îndrăzneală.",
+  "achievementTitle_generic_321_played": "3 2 1 Băutură: a început numărătoarea inversă",
+  "achievementDescription_generic_321_played": "Joacă 3 2 1.",
+  "achievementTitle_generic_teams_played": "Provocări în echipă: jucător de echipă",
+  "achievementDescription_generic_teams_played": "Joacă Provocări în echipă.",
+  "achievementTitle_generic_all_played": "Explorator mod petrecere",
+  "achievementDescription_generic_all_played": "Explorează toate modurile de joc.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Versus",
+  "versusTextStart": "Începeți",
+  "versusTextBetPrompt": "Cine crezi că va câștiga? Puneți pariurile!",
+  "versusTextTicTacToeInfo": "Luați pe rând. Faceți o linie de trei pentru a câștiga.",
+  "versusTextCell": "pătrat",
+  "versusTextEmptyCell": "gol",
+  "versusTextCard": "Card",
+  "versusTextFaceDown": "cu fața în jos",
+  "versusTextMatched": "potrivite",
+  "versusTextHeart": "inima",
+  "versusTextCoin": "monedă",
+  "versusTextDiamond": "diamant",
+  "versusTextClover": "trifoi",
+  "versusTextCrown": "coroana",
+  "versusTextSpade": "cazma",
+  "versusTextUp": "Sus",
+  "versusTextDown": "Jos",
+  "versusTextPongField": "Portret Pong. Glisați paleta de sus sau de jos pe orizontală.",
+  "versusTextRockPaper": "Piatră, hârtie, foarfece",
+  "versusTextOddsEvens": "Cote sau pare",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "Retro Pong",
+  "versusTextMemory": "Memorie",
+  "versusTextThumbWar": "Războiul cu degetul mare",
+  "versusTextStaring": "Concurs de priviri",
+  "versusTextHighFive": "Duel reflex",
+  "versusTextRockPaperInfo": "Pe trei, ambele arată piatră, hârtie sau foarfece. Cel mai bun din trei victorii.",
+  "versusTextOddsEvensInfo": "Alegeți impar sau par, apoi fiecare arată de la 0 la 5 degete în același timp. Adaugă-le pentru a găsi câștigătorul.",
+  "versusTextThumbWarInfo": "Blocați mâinile și încercați să fixați degetul mare al celuilalt jucător timp de trei secunde.",
+  "versusTextStaringInfo": "Priviți-vă în ochi. Primul care clipește sau râde pierde.",
+  "versusTextHighFiveInfo": "Întinde-ți mâinile. Încercați să atingeți mâna celuilalt jucător înainte ca acesta să o retragă. Schimbați rolurile după fiecare încercare.",
+  "versusTextTurn": "Turn:",
+  "versusTextWins": "învinge!",
+  "versusTextDraw": "Remiză!",
+  "versusTextMemoryInfo": "Găsiți perechi potrivite. Un meci îți dă o altă întorsătură.",
+  "versusTextPongInfo": "Fiecare jucător controlează paleta de la capătul său al telefonului. Primul la 3 puncte câștigă.",
+  "versusTextAgain": "Joacă din nou",
+  "versusTextAtLeastTwo": "Adăugați cel puțin doi jucători pentru a juca Versus.",
+  "versusTextClose": "Închide",
+  "versusTextLeft": "Stânga",
+  "versusTextRight": "Corect",
+  "versusTextPoker": "5-Card Draw Poker",
+  "versusTextPokerIntro": "Fiecare jucător primește cinci cărți și poate înlocui până la trei. Cea mai bună mână câștigă. Treceți telefonul între ture.",
+  "versusTextPokerPass": "Transmiteți telefonul jucătorului numit. Doar ei ar trebui să-și dezvăluie mâna.",
+  "versusTextPokerReveal": "Dezvăluie cărțile mele",
+  "versusTextPokerSelection": "Selectați până la trei cărți de înlocuit sau păstrați toate cele cinci.",
+  "versusTextPokerDraw": "Confirmați mâna",
+  "versusTextCardRank": "rang",
+  "versusTextAssetError": "Nu se pot încărca imaginile cardului.",
+  "versusTextWanted": "Dorit",
+  "versusTextWantedInfo": "Găsiți cele 3 pictograme care se potrivesc dintre cele 35 de imagini în mișcare în propriul câmp. Primul care a găsit toate cele 3 victorii. După 20 de secunde, scorul mai mare câștigă; scoruri egale sunt egale.",
+  "versusTextWantedFind": "Găsiți",
+  "versusTextWantedItem": "Imagine în mișcare",
+  "versusTextArmWrestle": "Lupte de brațe",
+  "versusTextArmWrestleInfo": "Puneți coatele pe o masă stabilă, strângeți mâinile și încercați să coborâți mâna celuilalt jucător. Opriți imediat dacă vă doare.",
+  "versusTextTapRace": "Atingeți sprint",
+  "versusTextTapRaceInfo": "Ambii jucători își ating propriul buton cât mai repede posibil timp de 10 secunde. Cel mai mare scor câștigă.",
+  "versusTextTap": "ROBINET!",
+  "versusTextTrafficLight": "Semafor",
+  "versusTextTrafficLightInfo": "Așteptați verde, apoi atingeți propriul buton. O atingere în timp ce roșu este un început fals și pierde. Cea mai rapidă reacție câștigă.",
+  "versusTextLightWait": "Așteaptă",
+  "versusTextLightNow": "GO!",
+  "versusTextLightPress": "ROBINET!",
+  "versusTextLightFalseStart": "Început fals",
+  "versusTextLightNoReaction": "Nicio reacție",
+  "versusTextLightFinished": "Terminat",
+  "versusTextPerfectTimer": "Cronometru perfect",
+  "versusTextPerfectTimerInfo": "Fiecare jucător încearcă în secret să oprească un cronometru la exact 5.000 de secunde. Treceți telefonul între ture. Cel mai apropiat câștigă.",
+  "versusTextClockPass": "Dați telefonul către",
+  "versusTextClockStart": "Porniți cronometrul",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "țintă: 5.000 s",
+  "versusTextClockRunning": "Timpul este ascuns. Opriți-vă cât mai aproape de cinci secunde.",
+  "versusTextDanceDuel": "Luptă de dans",
+  "versusTextDanceDuelInfo": "Ambii dansează timp de 20 de secunde pe un cântec sau ritm ales de grup. Toți ceilalți aleg câștigătorul.",
+  "versusTextHigherLower": "Mai sus sau mai jos",
+  "versusTextHigherLowerInfo": "Luați pe rând cu telefonul. Fiecare jucător prezice de cinci ori dacă următoarea carte va fi mai mare sau mai mică. Asul este cel mai mare; cele mai corecte predicții câștigă.",
+  "versusTextHigher": "Mai sus",
+  "versusTextLower": "Mai jos",
+  "versusTextHigherPass": "Dați telefonul către",
+  "versusTextHigherReady": "Arată-mi cardul",
+  "versusTextHigherProgress": "Previziune",
+  "versusTextHigherCorrect": "Corect!",
+  "versusTextHigherWrong": "Nu chiar!",
+  "versusTextHigherContinue": "Următorul card",
+  "versusTextCardMatch": "Cărți de potrivire",
+  "versusTextCardMatchInfo": "Urmăriți cele două cărți timp de 20 de secunde. Când ambele arată aceeași valoare, atingeți butonul înaintea celuilalt jucător. O primă atingere corectă câștigă 1 punct; atingerea când valorile diferă costă 1 punct. Cel mai mare scor câștigă.",
+  "versusTextCardMatchTap": "MECI!",
+  "versusTextCardMatchRound": "Pereche",
+  "versusTextCardMatchCorrect": "Corect! +1",
+  "versusTextCardMatchFalse": "Greșit! -1",
+  "versusTextPrecision": "Precizie",
+  "versusTextPrecisionInfo": "Ambii jucători își opresc marcatorul în mișcare cât mai aproape de centru. Aveți 3 încercări fiecare și 15 secunde în total. Fiecare încercare câștigă până la 100 de puncte; cel mai mare total de victorii.",
+  "versusTextPrecisionPoints": "puncte",
+  "versusTextPrecisionTarget": "Opriți marcatorul în mișcare în centru",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionLast": "Ultima încercare",
+  "versusTextPrecisionAttempt": "încercare",
+  "versusTextFashionShow": "Duel pe podium",
+  "versusTextFashionShowInfo": "Mergeți pe rând pe pista cea mai originală. Fiecare aveți până la 20 de secunde. Grupul votează pentru cel mai bun podium.",
+  "versusTextSquatDuel": "Duel ghemuit",
+  "versusTextSquatDuelInfo": "Ambii fac cât mai multe genuflexiuni controlate în 20 de secunde. Numărați doar genuflexiunile completate corespunzător; numărul mai mare câștigă. Oprește-te dacă simți durere.",
+  "versusTextPushUpDuel": "Duel de push-up",
+  "versusTextPushUpDuelInfo": "Ambele fac cât mai multe flotări controlate în 20 de secunde. Numărați numai repetările completate corespunzător; numărul mai mare câștigă. Oprește-te dacă simți durere.",
+  "versusTextJokeDuel": "Duel de glumă proastă",
+  "versusTextJokeDuelInfo": "Spuneți pe rând glume prostești fără să râzi. Primul jucător care râde pierde. Dacă niciunul nu râde, grupul îl alege pe cel mai amuzant.",
+  "versusTextFlexibilityDuel": "Duel de flexibilitate",
+  "versusTextFlexibilityDuelInfo": "Stați cu genunchii drepti și încercați să vă atingeți degetele de la picioare. Câștigă jucătorul care ajunge mai departe fără a-și îndoi genunchii. Nu forțați întinderea.",
+  "versusTextParanormalStoryDuel": "Povești paranormale",
+  "versusTextParanormalStoryDuelInfo": "Fiecare jucător împărtășește cea mai ciudată poveste paranormală sau misterioasă a sa. Grupul votează pentru cea mai impresionantă poveste.",
+  "versusTextTwerkDuel": "duel twerk",
+  "versusTextTwerkDuelInfo": "Ambii jucători execută un scurt dans twerk. Grupul votează cea mai originală interpretare; aderarea este opțională.",
+  "versusTextObjectFlirtDuel": "Duel cu farmec obiect",
+  "versusTextObjectFlirtDuelInfo": "Fiecare jucător face un compliment jucăuș și creativ unui obiect neînsuflețit, cum ar fi o lampă sau o pernă. Grupul votează cea mai amuzantă performanță.",
+  "versusTextFloorRaceDuel": "Cursa de podea",
+  "versusTextFloorRaceDuelInfo": "Pe o podea clară și sigură, ambii se întind cu picioarele împreună și cu brațele lângă corp. Concură până la o linie de sosire convenită din apropiere fără a sta în picioare. Opriți dacă vă simțiți inconfortabil.",
+  "versusTextTeamsRepresentative": "Fiecare echipă alege un reprezentant pentru a concura în ****",
+  "versusTextTeamsSelectRepresentative": "Alegeți un reprezentant din fiecare echipă",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Obisnuit",
+  "impostorTextUndercover": "Sub acoperire",
+  "impostorTextImpostor": "Impostor",
+  "impostorTextSetUpGame": "Configurați jocul",
+  "impostorTextPlayerCount": "{count} de jucători",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Impostori: strict mai puțin de jumătate. Impostori și sub acoperire combinate: cel mult jumătate dintre jucători.",
+  "impostorTextAtLeastThree": "Sunt necesari cel putin 3 jucatori.",
+  "impostorTextImpostorCounter": "Impostori (fără cuvânt)",
+  "impostorTextUndercoverCounter": "Undercover (cuvânt similar)",
+  "impostorTextUndercoverInfo": "Jucătorul sub acoperire vede un alt cuvânt și nu își cunoaște rolul.",
+  "impostorTextKeyWords": "Cuvinte cheie",
+  "impostorTextKeyWordsInfo": "Maximum un cuvânt cheie pentru fiecare doi civili obișnuiți (până la trei). Cuvintele sunt distribuite: fiecare jucător primește o singură carte.",
+  "impostorTextSecretVoting": "Votul secret",
+  "impostorTextSecretVotingInfo": "Fiecare jucător votează în privat.",
+  "impostorTextMultipleRounds": "Mai multe runde de vot",
+  "impostorTextMultipleRoundsInfo": "Repetați până când toți impostorii sunt găsiți sau ei egalează numărul celorlalți jucători rămași.",
+  "impostorTextStartGame": "Începe jocul",
+  "impostorTextBeginDiscussion": "Începeți discuția",
+  "impostorTextNextPlayer": "Următorul jucător",
+  "impostorTextPassTo": "Treci la",
+  "impostorTextSecretCard": "Cartea ta secretă",
+  "impostorTextHideCard": "Ascunde cardul",
+  "impostorTextRevealCard": "Dezvăluie cardul",
+  "impostorTextImpostorCard": "Tu ești impostorul. Amestecă-te!",
+  "impostorTextRoundNumber": "Runda {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "E timpul să dai indicii!",
+  "impostorTextFirstToSpeak": "Primul care vorbește",
+  "impostorTextDescribeWords": "Descrie cuvintele fără a le spune direct. Află cine se preface.",
+  "impostorTextStartSecretVoting": "Începeți votul secret",
+  "impostorTextManualVotingInfo": "Decideți singuri cum să votați. Aplicația nu va colecta acele voturi.",
+  "impostorTextFinishRevealRoles": "Termină și dezvăluie roluri",
+  "impostorTextPassVoter": "Transmite dispozitivul alegătorului. Nimeni altcineva nu ar trebui să vadă alegerea.",
+  "impostorTextShowCandidates": "Arată candidații",
+  "impostorTextChooseElimination": "Alege pe cine să elimini. Nu te poți vota pentru tine.",
+  "impostorTextConfirmVote": "Confirmați votul",
+  "impostorTextVotingResults": "Rezultatele votului",
+  "impostorTextVotesCount": "{count} voturi",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Cravată: nimeni nu este eliminat.",
+  "impostorTextEliminatedPlayer": "Jucător eliminat",
+  "impostorTextRoleValue": "Rol: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Votați din nou",
+  "impostorTextNextRound": "Următoarea rundă",
+  "impostorTextSeeFinalResult": "Vezi rezultatul final",
+  "impostorTextAllImpostorsFound": "Toți impostorii au fost găsiți!",
+  "impostorTextImpostorsWin": "Impostorii egalează sau depășesc în număr jucătorii rămași.",
+  "impostorTextVotingComplete": "Votarea este completă.",
+  "impostorTextGameOver": "S-a terminat jocul",
+  "impostorTextEveryonesRoles": "Rolurile tuturor",
+  "impostorTextNewGame": "Joc nou",
+  "impostorTextStartError": "Nu s-a putut începe jocul. Verificați setările.",
+  "gameImpostor": "Impostor",
+  "horseRaceProgressA11y": "{suit}: etapa {position} din {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Fiecare jucător primește două cărți. Mai cere cărți sau oprește-te. Câștigă cel mai mare total care nu depășește 21.",
+  "versusTextBlackjackHit": "Cere carte",
+  "versusTextBlackjackStand": "Stai",
+  "versusTextDiceDuel": "Duel cu zaruri",
+  "versusTextDiceDuelInfo": "Fiecare jucător aruncă un zar. Câștigă numărul mai mare; valorile egale înseamnă egalitate.",
+  "versusTextDiceRoll": "Aruncă zarul",
+  "equiposMode": "Echipe",
+  "impostorTextHideBeforePass": "Ascundeți cardul înainte de a trece pe lângă dispozitiv.",
+  "impostorTextTapCardPrivately": "Atinge cardul pentru a-l dezvălui în mod privat.",
+  "impostorTextTapToReveal": "Atingeți pentru a dezvălui",
+  "achievementTitle_generic_impostor_played": "Impostor: Sub suspiciune",
+  "achievementDescription_generic_impostor_played": "Joacă o dată Impostor.",
+  "achievementTitle_generic_versus_played": "Duel: Prima confruntare",
+  "achievementDescription_generic_versus_played": "Joacă o dată Duel.",
+  "achievementTitle_impostor_100": "Impostor: Maestrul înșelăciunii",
+  "achievementDescription_impostor_100": "Descoperă 100 de cuvinte diferite ale civililor în Impostor.",
+  "achievementTitle_impostor_all": "Impostor: Legendă",
+  "achievementDescription_impostor_all": "Descoperă toate cuvintele civililor în Impostor.",
+  "achievementTitle_halloween_jokers": "Cei patru jokeri ai Apocalipsei",
+  "achievementDescription_halloween_jokers": "Descoperă toți cei patru jokeri de Halloween din ambele pachete.",
+  "achievementTitle_christmas_list_switch": "Crăciun: De pe o listă pe alta",
+  "achievementDescription_christmas_list_switch": "Mută un jucător între listele copiilor cuminți și obraznici ale lui Moș Crăciun în timpul Crăciunului.",
+  "achievementTitle_easter_eggs": "Paște: Vânător de ouă",
+  "achievementDescription_easter_eggs": "Găsește toate cele șapte ouă de Paște ascunse.",
+  "achievementEasterEgg": "Ou de Paște ascuns",
+  "supportLicenses": "Vezi licențele"
+}

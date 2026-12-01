@@ -1,0 +1,570 @@
+{
+  "@@locale": "kk",
+  "enterName": "Атты енгіз",
+  "duplicateName": "Бұл ат бұрыннан бар",
+  "nameTooLong": "Ат 15 таңбадан ұзын болмауы керек",
+  "gameYoNunca": "Мен ешқашан...",
+  "gameMostLikely": "Кімнің ... істеуі ықтимал?",
+  "gameTerribleDecisions": "Сұмдық таңдаулар",
+  "gameHorseRace": "Ат жарысы",
+  "gameTruthDare": "Шындық па, батылдық па",
+  "game321Drink": "3, 2, 1... Іш!",
+  "gameDrinkRoulette": "Ішімдік рулеткасы",
+  "adultWarning": "Бұл қолданбада ересектерге арналған тақырыптар мен алкогольге қатысты сілтемелер бар. Тек ересектерге арналған",
+  "addNamesHint": "Аттарды қос",
+  "add": "Қосу",
+  "addNamesUnlockModes": "Қосымша режимдер, тапсырмалар мен сұрақтарды ашу үшін ойыншыларды қос",
+  "discards": "Тасталған карталар",
+  "empty": "Бос",
+  "placeYourBets": "Бәс тігулеріңізді жасаңыз!",
+  "deck": "Колодa",
+  "deckCards": "{count, plural, =0{0 карта} one{{count} карта} other{{count} карта}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Қайта ойнау",
+  "drawCard": "Карта алу",
+  "raceAboutToStart": "Жарыс басталғалы тұр!",
+  "betOnWinningHorse": "Жеңеді деп ойлаған атқа бәс тік",
+  "startRace": "Жарысты бастау",
+  "back": "Артқа",
+  "suitOros": "Теңгелер",
+  "suitCopas": "Кубоктар",
+  "suitEspadas": "Қылыштар",
+  "suitBastos": "Таяқтар",
+  "turnOf": "Кезек:",
+  "drinkForEachMissing": "Айта алмаған әрқайсысы үшін іш",
+  "nextPlayer": "Келесі ойыншы",
+  "thoseWhoDidDrink": "Мұны істегендер немесе басынан өткергендер ішеді! 🍻",
+  "yoNuncaUpper": "МЕН ЕШҚАШАН...",
+  "mostLikelyUpper": "КІМНІҢ ... ІСТЕУІ ЫҚТИМАЛ?",
+  "whatDoYouPreferUpper": "ҚАЙСЫСЫН ТАҢДАЙСЫҢ?",
+  "choose": "Таңда:",
+  "truthUpper": "ШЫНДЫҚ",
+  "dareUpper": "БАТЫЛДЫҚ",
+  "playersLabel": "Ойыншылар:",
+  "nextChallenge": "Келесі тапсырма",
+  "viewTeams": "Командаларды көру",
+  "teams": "Командалар",
+  "blueTeam": "Көк команда",
+  "redTeam": "Қызыл команда",
+  "managePlayers": "Ойыншыларды басқару",
+  "managePlayersButton": "Ойыншыларды басқару",
+  "playerNameHint": "Ойыншының аты",
+  "currentPlayers": "Қазіргі ойыншылар ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Өзгерістер автоматты түрде сақталады",
+  "playersReady": "{count, plural, =1{1 ойыншы дайын} other{{count} ойыншы дайын}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Ереже",
+  "cellChallengeTitle": "Тапсырма",
+  "cellGeekQuestionTitle": "Гик сұрағы",
+  "everyoneAnswers": "Барлығы жауап береді",
+  "selectedPlayerDrinks": "Таңдалған ойыншы ішеді",
+  "truthTitle": "Шындық",
+  "everyoneFinishesDrink": "Барлығы сусынын тауысады!",
+  "drinkTitle": "Іш!",
+  "cheers": "Денсаулыққа 🍻",
+  "drinkActionTitle": "Ішіп жібер!",
+  "preferenceTitle": "Қайсысын таңдайсың?",
+  "preferenceExplanation": "Барлығы жауап береді, азшылық ішеді",
+  "communistRoundContent": "КОММУНИСТІК РАУНД ☭: бір ойыншы ішуі керек болса, барлығы ішеді",
+  "communistRoundTitle": "КОММУНИСТІК РАУНД!",
+  "everyoneDrinks": "Барлығы ішеді!",
+  "cellLabel": "Ұяшық:",
+  "wait": "Күт...",
+  "tapDiceToRoll": "Лақтыру үшін\nкубикті түрт",
+  "tapAnywhereToContinue": "Жалғастыру үшін кез келген жерді түрт",
+  "cellNumber": "Ұяшық {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Таймерді бастау",
+  "secondsRemaining": "секунд қалды",
+  "skipTimer": "Таймерді өткізіп жіберу",
+  "timeUp": "Уақыт бітті!",
+  "continueButton": "Жалғастыру",
+  "congratulations": "Құттықтаймыз!",
+  "playerWon": "{player} ойында жеңді",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Combo ойнағандарыңызға рақмет!",
+  "noBetsYet": "Әзірге бәс жоқ",
+  "myBets": "Менің бәстерім:",
+  "rouletteRed": "Қызыл",
+  "rouletteBlack": "Қара",
+  "rouletteGreen": "Жасыл",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Жұп",
+  "rouletteOdd": "Тақ",
+  "rouletteFirstDozen": "1-ондық",
+  "rouletteSecondDozen": "2-ондық",
+  "rouletteThirdDozen": "3-ондық",
+  "rouletteColumnOne": "1-баған",
+  "rouletteColumnTwo": "2-баған",
+  "rouletteColumnThree": "3-баған",
+  "roulettePayoutTwoToOne": "2-ге 1",
+  "rouletteRedUpper": "ҚЫЗЫЛ",
+  "rouletteBlackUpper": "ҚАРА",
+  "rouletteEvenUpper": "ЖҰП",
+  "rouletteOddUpper": "ТАҚ",
+  "sipCount": "{count, plural, =1{1 жұтым} other{{count} жұтым}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 стақан} other{{count} стақан}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ТАРАТУҒА 1 ЖҰТЫМ ҰТАДЫ} other{ТАРАТУҒА {count} ЖҰТЫМ ҰТАДЫ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ЖҰТЫМ ІШ} other{{count} ЖҰТЫМ ІШ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{ТАРАТУҒА 1 СТАҚАН ҰТАДЫ} other{ТАРАТУҒА {count} СТАҚАН ҰТАДЫ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{1 СТАҚАН ІШ} other{{count} СТАҚАН ІШ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ӨЗГЕРІС ЖОҚ",
+  "betCount": "{count, plural, =1{1 бәс} other{{count} бәс}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Бірінші ойыншы",
+  "previous": "Алдыңғы",
+  "lastPlayer": "Соңғы ойыншы",
+  "next": "Келесі",
+  "spinRoulette": "Рулетканы айналдыру",
+  "rouletteResult": "Рулетка нәтижесі",
+  "rouletteColorResult": "Түс: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Өткізу үшін түрт",
+  "homeWidgetFirstLaunch": "Виджетті іске қосу үшін қолданбаны бір рет аш",
+  "bugReportTitle": "Қате туралы хабарлау",
+  "bugReportTypeLabel": "Қате түрі",
+  "bugReportCategoryTranslation": "Аударма",
+  "bugReportCategoryFunctionality": "Жұмыс істеуі",
+  "bugReportCategoryOther": "Басқа",
+  "bugReportAdditionalInfoLabel": "Қосымша ақпарат",
+  "bugReportAdditionalInfoHint": "Не болды? Не болады деп күттіңіз?",
+  "bugReportDiagnosticsNote": "Ағымдағы экранның техникалық деректері автоматты түрде қосылады. Ойыншылардың аттары қосылмайды.",
+  "bugReportSend": "Есепті жіберу",
+  "bugReportSending": "Жіберілуде…",
+  "bugReportSent": "Есеп сәтті жіберілді",
+  "bugReportSendFailedCopied": "Жіберу мүмкін болмады. Есеп алмасу буферіне көшірілді.",
+  "bugReportSendFailed": "Есепті жіберу мүмкін болмады",
+  "supportOnlineProjects": "Жобаларымды онлайн күйде сақтауға көмектесе аласыз!",
+  "supportOtherProjects": "Басқа жобалар",
+  "enableDarkMode": "Қараңғы режимді қосу",
+  "disableDarkMode": "Қараңғы режимді өшіру",
+  "fortuneWheel": "Сәттілік дөңгелегі",
+  "achievementsTitle": "Жетістіктер",
+  "achievementsRefreshProgress": "Прогрессті жаңарту",
+  "achievementsLoadError": "Орындау процесі жүктелмеді.",
+  "achievementsCount": "{total} ішінен {completed} құлпы ашылған",
+  "achievementsUnlocked": "Құлып ашылды",
+  "achievementsLocked": "Құлыпталған",
+  "achievementsPlayUnavailable": "Google Play Games қолжетімсіз. Сіз өзіңіздің жетістіктеріңізді осы жерден көре аласыз.",
+  "supportOpenLinkFailed": "Сілтемені ашу мүмкін болмады.",
+  "supportProjectTooltip": "Жобаны қолдау",
+  "privacyOptionsTooltip": "Құпиялық опциялары",
+  "volumeTooltip": "Көлемі",
+  "gameBoardNotConfigured": "Қате: тақта конфигурацияланбады",
+  "webLoadGamesFailed": "Ойындар жүктелмеді. Байланысты тексеріңіз.",
+  "appStartupFailed": "Бастау мүмкін болмады Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Ереже кітапшасы",
+  "achievementDescription_wombo_combo_rulebook": "Әрбір ережені табыңыз.",
+  "achievementTitle_team_challenge_champion": "Командалық сынақтар чемпионы",
+  "achievementDescription_team_challenge_champion": "Әрбір командалық тапсырманы табыңыз.",
+  "achievementTitle_terrible_decisions_expert": "Қорқынышты шешімдер бойынша сарапшы",
+  "achievementDescription_terrible_decisions_expert": "Әрбір қорқынышты шешімді табыңыз.",
+  "achievementTitle_truth_seeker": "Шындық па, батылдық па: шындықты іздеуші",
+  "achievementDescription_truth_seeker": "Әрбір шындықты ашыңыз.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo білгірі",
+  "achievementDescription_wombo_combo_geek": "Әрбір гек сұрағын табыңыз.",
+  "achievementTitle_most_likely_legend": "Ең ықтимал аңыз",
+  "achievementDescription_most_likely_legend": "Ең ықтимал нұсқауды табыңыз.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Төменгі жағы жоғары",
+  "achievementDescription_wombo_combo_bottoms_up": "Әрбір ішімдікті табыңыз.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Чемпион",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo ойынын аяқтаңыз.",
+  "achievementTitle_roulette_place_your_bets": "Рулетка: ставкаларыңызды қойыңыз",
+  "achievementDescription_roulette_place_your_bets": "Бір рет рулетка ойнаңыз.",
+  "achievementTitle_roulette_master_of_gambling": "Рулетка: құмар ойын шебері",
+  "achievementDescription_roulette_master_of_gambling": "Рулетка ставкасын нөлге ұтып алыңыз.",
+  "achievementTitle_daredevil_100": "Шындық па, әрекет пе: батыл ойыншы",
+  "achievementDescription_daredevil_100": "100 батылдықты ашыңыз.",
+  "achievementTitle_daredevil_all": "Шындық па, әрекет пе: батыл ойыншы II",
+  "achievementDescription_daredevil_all": "Әр батылдықты ашыңыз.",
+  "achievementTitle_countdown_100": "3 2 1 Сусын: Руки",
+  "achievementDescription_countdown_100": "100 кері санақ нұсқауларын табыңыз.",
+  "achievementTitle_countdown_300": "3 2 1 Сусын: Сарапшы",
+  "achievementDescription_countdown_300": "300 кері санақ нұсқауын табыңыз.",
+  "achievementTitle_countdown_all": "3 2 1 Сусын: Аңыз",
+  "achievementDescription_countdown_all": "Әрбір кері санақ нұсқауын табыңыз.",
+  "achievementTitle_never_100": "Мен ешқашан болған емеспін: Руки",
+  "achievementDescription_never_100": "Мен ешқашан болмаған 100 нұсқауды ашыңыз.",
+  "achievementTitle_never_300": "Мен ешқашан болған емеспін: тұрақты",
+  "achievementDescription_never_300": "Мен ешқашан болмаған 300 нұсқауды ашыңыз.",
+  "achievementTitle_never_500": "Мен ешқашан болған емеспін: Сарапшы",
+  "achievementDescription_never_500": "Мен ешқашан болмаған 500 нұсқауды ашыңыз.",
+  "achievementTitle_never_all": "Менде ешқашан болған емес: аңыз",
+  "achievementDescription_never_all": "Кез келген Мен ешқашан... нұсқаулығын ашыңыз.",
+  "achievementTitle_horse_race_played": "Ат жарысы: Бастау сызығы",
+  "achievementDescription_horse_race_played": "Ат жарысын бастаңыз.",
+  "achievementTitle_horse_race_four_suits": "Ат жарысы: Төрт киім",
+  "achievementDescription_horse_race_four_suits": "Төрт костюмнің әрқайсысымен жеңіңіз.",
+  "achievementTitle_generic_never_played": "Мен ешқашан болған емеспін: Бірінші раунд",
+  "achievementDescription_generic_never_played": "Мен ешқашан... ойынын ойнаңыз.",
+  "achievementTitle_generic_most_likely_played": "Ең ықтимал: бірінші таңдау",
+  "achievementDescription_generic_most_likely_played": "Ең ықтимал ойнату.",
+  "achievementTitle_generic_terrible_played": "Қорқынышты шешімдер: қиын таңдау",
+  "achievementDescription_generic_terrible_played": "Қорқынышты шешімдерді ойнаңыз.",
+  "achievementTitle_generic_truth_dare_played": "Ақиқат немесе батылдық: сіздің қозғалысыңыз",
+  "achievementDescription_generic_truth_dare_played": "«Шындық па, батылдық па» ойынын ойнаңыз.",
+  "achievementTitle_generic_321_played": "3 2 1 Сусын: Кері санақ басталды",
+  "achievementDescription_generic_321_played": "3 2 1 ойнау.",
+  "achievementTitle_generic_teams_played": "Командалық тапсырмалар: Топтық ойыншы",
+  "achievementDescription_generic_teams_played": "Командалық сынақтар ойнаңыз.",
+  "achievementTitle_generic_all_played": "Сауық ойындарын зерттеуші",
+  "achievementDescription_generic_all_played": "Барлық ойын режимін зертте.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Қарсы",
+  "versusTextStart": "Бастау",
+  "versusTextBetPrompt": "Кім жеңеді деп ойлайсыз? Ұтыс тігулеріңізді қойыңыз!",
+  "versusTextTicTacToeInfo": "Кезекпен жүріңіз. Жеңіске жету үшін үш қатарды жасаңыз.",
+  "versusTextCell": "Шаршы",
+  "versusTextEmptyCell": "бос",
+  "versusTextCard": "Карта",
+  "versusTextFaceDown": "төмен қаратыңыз",
+  "versusTextMatched": "сәйкес келді",
+  "versusTextHeart": "жүрек",
+  "versusTextCoin": "тиын",
+  "versusTextDiamond": "алмаз",
+  "versusTextClover": "беде",
+  "versusTextCrown": "тәж",
+  "versusTextSpade": "күрек",
+  "versusTextUp": "Жоғары",
+  "versusTextDown": "Төмен",
+  "versusTextPongField": "Портреттік теннис. Жоғарғы немесе төменгі қалақшаны көлденең сырғытыңыз.",
+  "versusTextRockPaper": "Тас, қағаз, қайшы",
+  "versusTextOddsEvens": "Коэффициенттер немесе жұптар",
+  "versusTextTicTacToe": "Тик-так-аяқ",
+  "versusTextPong": "Ретро теннис",
+  "versusTextMemory": "Жад",
+  "versusTextThumbWar": "Бас бармақ соғысы",
+  "versusTextStaring": "Жұлдызша сайысы",
+  "versusTextHighFive": "Рефлекстік дуэль",
+  "versusTextRockPaperInfo": "Үшеуі де тасты, қағазды немесе қайшыны көрсетеді. Үштің ең жақсысы жеңіске жетті.",
+  "versusTextOddsEvensInfo": "Тақ немесе жұпты таңдаңыз, содан кейін әрқайсысы бір уақытта 0-ден 5-ке дейін саусақты көрсетеді. Жеңімпазды табу үшін оларды қосыңыз.",
+  "versusTextThumbWarInfo": "Қолды бекітіп, басқа ойыншының бас бармағын үш секундқа қысып көріңіз.",
+  "versusTextStaringInfo": "Бір-бірінің көздеріне қараңдар. Бірінші жыпылықтаған немесе күлген жеңіледі.",
+  "versusTextHighFiveInfo": "Қолдарыңызды созыңыз. Басқа ойыншының қолын тартып алмас бұрын оны түртіп көріңіз. Әр әрекеттен кейін рөлдерді ауыстырыңыз.",
+  "versusTextTurn": "Бұрылыс:",
+  "versusTextWins": "жеңеді!",
+  "versusTextDraw": "Салыңыз!",
+  "versusTextMemoryInfo": "Сәйкес жұптарды табыңыз. Матч сізге тағы бір бұрылыс береді.",
+  "versusTextPongInfo": "Әрбір ойыншы телефонның соңында қалақшаны басқарады. Біріншіден 3 ұпайға дейін жеңеді.",
+  "versusTextAgain": "Қайта ойнаңыз",
+  "versusTextAtLeastTwo": "Versus ойнау үшін кемінде екі ойыншы қосыңыз.",
+  "versusTextClose": "Жабу",
+  "versusTextLeft": "Солға",
+  "versusTextRight": "Дұрыс",
+  "versusTextPoker": "5 картаны тарту покері",
+  "versusTextPokerIntro": "Әрбір ойыншы бес карта алады және үш картаны ауыстыра алады. Ең жақсы қол жеңеді. Телефонды бұрылыстар арасында өткізіңіз.",
+  "versusTextPokerPass": "Телефонды аталған ойнатқышқа беріңіз. Тек олар қолдарын ашуы керек.",
+  "versusTextPokerReveal": "Менің карталарымды көрсетіңіз",
+  "versusTextPokerSelection": "Ауыстыру үшін үш картаға дейін таңдаңыз немесе бесеуін де қалдырыңыз.",
+  "versusTextPokerDraw": "Қолды растау",
+  "versusTextCardRank": "дәреже",
+  "versusTextAssetError": "Карта кескіндерін жүктеу мүмкін емес.",
+  "versusTextWanted": "Қалаған",
+  "versusTextWantedInfo": "Өз өрісіңіздегі 35 қозғалмалы кескіннің ішінен сәйкес келетін 3 белгішені табыңыз. Алдымен барлық 3 жеңісті табыңыз. 20 секундтан кейін жоғары ұпай жеңеді; тең ұпай - тең ойын.",
+  "versusTextWantedFind": "Табу",
+  "versusTextWantedItem": "Жылжымалы сурет",
+  "versusTextArmWrestle": "Қол күресі",
+  "versusTextArmWrestleInfo": "Шынтақтарыңызды тұрақты үстелге қойыңыз, қолдарыңызды қысыңыз және басқа ойыншының қолын түсіруге тырысыңыз. Ауырса дереу тоқтатыңыз.",
+  "versusTextTapRace": "Спринтті түртіңіз",
+  "versusTextTapRaceInfo": "Екі ойыншы да өз түймелерін 10 секунд бойы мүмкіндігінше жылдам түртеді. Ең жоғары ұпай жеңеді.",
+  "versusTextTap": "TAP!",
+  "versusTextTrafficLight": "Бағдаршам",
+  "versusTextTrafficLightInfo": "Жасыл түсті күтіңіз, содан кейін өз түймеңізді түртіңіз. Қызыл болған кезде түрту жалған бастау және жоғалтады. Ең жылдам реакция жеңеді.",
+  "versusTextLightWait": "КҮТІҢІЗ",
+  "versusTextLightNow": "ЖЕТ!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightFalseStart": "Жалған бастау",
+  "versusTextLightNoReaction": "Реакция жоқ",
+  "versusTextLightFinished": "Аяқталды",
+  "versusTextPerfectTimer": "Керемет секундомер",
+  "versusTextPerfectTimerInfo": "Әрбір ойыншы жасырын түрде таймерді дәл 5000 секундта тоқтатуға тырысады. Телефонды бұрылыстар арасында өткізіңіз. Ең жақыны жеңеді.",
+  "versusTextClockPass": "Телефонды жіберіңіз",
+  "versusTextClockStart": "Таймерді бастау",
+  "versusTextClockStop": "ТОҚТАҢЫЗ!",
+  "versusTextClockTarget": "Мақсат: 5000 с",
+  "versusTextClockRunning": "Уақыт жасырылған. Мүмкіндігінше бес секундқа жақын тоқтаңыз.",
+  "versusTextDanceDuel": "Би шайқасы",
+  "versusTextDanceDuelInfo": "Екеуі де топ таңдаған әнге немесе ырғаққа 20 секунд билейді. Қалғандары жеңімпазды таңдайды.",
+  "versusTextHigherLower": "Жоғары немесе төмен",
+  "versusTextHigherLowerInfo": "Телефонмен кезекпен жүріңіз. Әрбір ойыншы келесі картаның жоғары немесе төмен болатынын бес рет болжайды. Эйс ең жоғары; ең дұрыс болжам жеңеді.",
+  "versusTextHigher": "Жоғарырақ",
+  "versusTextLower": "Төмен",
+  "versusTextHigherPass": "Телефонды жіберіңіз",
+  "versusTextHigherReady": "Менің картамды көрсет",
+  "versusTextHigherProgress": "Болжам",
+  "versusTextHigherCorrect": "Дұрыс!",
+  "versusTextHigherWrong": "Мүлдем емес!",
+  "versusTextHigherContinue": "Келесі карта",
+  "versusTextCardMatch": "Сәйкестік карталар",
+  "versusTextCardMatchInfo": "20 секунд ішінде екі картаны қараңыз. Екеуі де бірдей мәнді көрсеткенде, басқа ойнатқыштың алдында түймені түртіңіз. Дұрыс бірінші түрту 1 ұпай алады; мәндер әртүрлі болған кезде түрту 1 ұпайды құрайды. Ең жоғары ұпай жеңеді.",
+  "versusTextCardMatchTap": "МАТЧ!",
+  "versusTextCardMatchRound": "Жұп",
+  "versusTextCardMatchCorrect": "Дұрыс! +1",
+  "versusTextCardMatchFalse": "Дұрыс емес! -1",
+  "versusTextPrecision": "Дәлдік",
+  "versusTextPrecisionInfo": "Екі ойыншы да өздерінің қозғалатын маркерін мүмкіндігінше орталыққа жақын тоқтатады. Сізде әрқайсысында 3 әрекет және барлығы 15 секунд бар. Әрбір әрекет 100 ұпайға дейін жинайды; ең жоғары жалпы жеңіс.",
+  "versusTextPrecisionPoints": "ұпай",
+  "versusTextPrecisionTarget": "Орталықта қозғалатын маркерді тоқтатыңыз",
+  "versusTextPrecisionStop": "ТОҚТАҢЫЗ!",
+  "versusTextPrecisionLast": "Соңғы әрекет",
+  "versusTextPrecisionAttempt": "Әрекет",
+  "versusTextFashionShow": "Подиумдағы дуэль",
+  "versusTextFashionShowInfo": "Ең түпнұсқа ұшу-қону жолағыңызды кезекпен жүріңіз. Сіздің әрқайсысыңызда 20 секундқа дейін уақыт бар. Топ үздік подиумға дауыс береді.",
+  "versusTextSquatDuel": "Скват дуэлі",
+  "versusTextSquatDuelInfo": "Екеуі де 20 секунд ішінде мүмкіндігінше көп бақыланатын скваттарды жасайды. Тек дұрыс аяқталған скваттарды санаңыз; көп сан жеңеді. Ауырсыну сезінсеңіз тоқтаңыз.",
+  "versusTextPushUpDuel": "Шығу жекпе-жегі",
+  "versusTextPushUpDuelInfo": "Екеуі де 20 секунд ішінде мүмкіндігінше басқарылатын отжимандарды жасайды. Тек дұрыс аяқталған қайталауларды санаңыз; көп сан жеңеді. Ауырсыну сезінсеңіз тоқтаңыз.",
+  "versusTextJokeDuel": "Жаман әзіл дуэлі",
+  "versusTextJokeDuelInfo": "Take turns telling silly jokes without laughing. The first player to laugh loses. Екеуі де күлмесе, топ ең көңілдісін таңдайды.",
+  "versusTextFlexibilityDuel": "Икемділік дуэлі",
+  "versusTextFlexibilityDuelInfo": "Тікелей тізелермен тұрып, саусақтарыңызды ұстауға тырысыңыз. Тізесін бүкпей алысқа жеткен ойыншы жеңеді. Do not force the stretch.",
+  "versusTextParanormalStoryDuel": "Паранормальды әңгімелер",
+  "versusTextParanormalStoryDuelInfo": "Әрбір ойыншы өзінің ең оғаш паранормальды немесе жұмбақ оқиғасымен бөліседі. The group votes for the most impressive story.",
+  "versusTextTwerkDuel": "Тверк дуэлі",
+  "versusTextTwerkDuelInfo": "Both players perform a short twerk dance. Топ ең ерекше орындауға дауыс береді; қосылу міндетті емес.",
+  "versusTextObjectFlirtDuel": "Объектілік тартымдылық дуэлі",
+  "versusTextObjectFlirtDuelInfo": "Әрбір ойыншы шам немесе жастық сияқты жансыз затқа ойнақы, шығармашылық комплимент жасайды. Топ ең көңілді қойылымға дауыс береді.",
+  "versusTextFloorRaceDuel": "Еден жарысы",
+  "versusTextFloorRaceDuelInfo": "Таза, қауіпсіз еденде, екеуі де аяқтарын біріктіріп, қолдарын денемен қатарластырып жатады. Тұрмай-ақ жақын маңдағы келісілген мәреге дейін жарысыңыз. Ыңғайсыз болса тоқтатыңыз.",
+  "versusTextTeamsRepresentative": "Әр команда **** жарысына қатысатын өкілді таңдайды.",
+  "versusTextTeamsSelectRepresentative": "Әр командадан бір өкілді таңдаңыз",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Тұрақты",
+  "impostorTextUndercover": "Жасырын",
+  "impostorTextImpostor": "Алаяқ",
+  "impostorTextSetUpGame": "Ойынды орнату",
+  "impostorTextPlayerCount": "{count} ойыншы",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Алаяқтар: қатаң түрде жартысынан аз. Алаяқтар мен жасырын адамдар біріктірілді: ойыншылардың көп бөлігі.",
+  "impostorTextAtLeastThree": "Кем дегенде 3 ойыншы қажет.",
+  "impostorTextImpostorCounter": "Алаяқтар (сөз жоқ)",
+  "impostorTextUndercoverCounter": "Жасырын (ұқсас сөз)",
+  "impostorTextUndercoverInfo": "Жасырын ойыншы басқа сөзді көреді және олардың рөлін білмейді.",
+  "impostorTextKeyWords": "Негізгі сөздер",
+  "impostorTextKeyWordsInfo": "Әрбір екі қарапайым азамат үшін ең көбі бір кілт сөз (үшке дейін). Сөздер таратылады: әр ойыншы бір ғана карта алады.",
+  "impostorTextSecretVoting": "Жасырын дауыс беру",
+  "impostorTextSecretVotingInfo": "Әр ойыншы жеке дауыс береді.",
+  "impostorTextMultipleRounds": "Бірнеше дауыс беру раундтары",
+  "impostorTextMultipleRoundsInfo": "Барлық алаяқтар табылғанша немесе олар қалған басқа ойыншылардың санына тең болғанша қайталаңыз.",
+  "impostorTextStartGame": "Ойынды бастау",
+  "impostorTextBeginDiscussion": "Талқылауды бастау",
+  "impostorTextNextPlayer": "Келесі ойыншы",
+  "impostorTextPassTo": "өту",
+  "impostorTextSecretCard": "Сіздің құпия картаңыз",
+  "impostorTextHideCard": "Картаны жасыру",
+  "impostorTextRevealCard": "Көрсеткіш картасы",
+  "impostorTextImpostorCard": "Сен алаяқсың. Өзіңді білдірме!",
+  "impostorTextRoundNumber": "Раунд {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Анықтамалар беретін уақыт!",
+  "impostorTextFirstToSpeak": "Бірінші сөз",
+  "impostorTextDescribeWords": "Сөздерді тікелей айтпай сипаттаңыз. Кім сөйлеп тұрғанын табыңыз.",
+  "impostorTextStartSecretVoting": "Жасырын дауыс беруді бастаңыз",
+  "impostorTextManualVotingInfo": "Қалай дауыс беру керектігін өзіңіз шешіңіз. Қолданба бұл дауыстарды жинамайды.",
+  "impostorTextFinishRevealRoles": "Рөлдерді аяқтаңыз және ашыңыз",
+  "impostorTextPassVoter": "Құрылғыны сайлаушыға беріңіз. Таңдауды басқа ешкім көрмеуі керек.",
+  "impostorTextShowCandidates": "Үміткерлерді көрсету",
+  "impostorTextChooseElimination": "Кімді жою керектігін таңдаңыз. Сіз өзіңізге дауыс бере алмайсыз.",
+  "impostorTextConfirmVote": "Дауыс беруді растау",
+  "impostorTextVotingResults": "Дауыс беру нәтижелері",
+  "impostorTextVotesCount": "{count} дауыс",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Галстук: ешкім жойылған жоқ.",
+  "impostorTextEliminatedPlayer": "Шығарылған ойыншы",
+  "impostorTextRoleValue": "Рөлі: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Қайтадан дауыс беріңіз",
+  "impostorTextNextRound": "Келесі айналым",
+  "impostorTextSeeFinalResult": "Соңғы нәтижені қараңыз",
+  "impostorTextAllImpostorsFound": "Барлық алаяқтар табылды!",
+  "impostorTextImpostorsWin": "Алаяқтар қалған ойыншыларға тең немесе олардан көп.",
+  "impostorTextVotingComplete": "Дауыс беру аяқталды.",
+  "impostorTextGameOver": "Ойын аяқталды",
+  "impostorTextEveryonesRoles": "Әркімнің рөлдері",
+  "impostorTextNewGame": "Жаңа ойын",
+  "impostorTextStartError": "Ойынды бастау мүмкін болмады. Параметрлерді тексеріңіз.",
+  "gameImpostor": "Алаяқ",
+  "versusTextBlackjack": "Блэкджек",
+  "versusTextBlackjackInfo": "Әр ойыншы екі карта алады. Тағы карта алуға немесе тоқтауға болады. 21-ден аспайтын ең жоғары ұпай жеңеді.",
+  "versusTextBlackjackHit": "Карта алу",
+  "versusTextBlackjackStand": "Тоқтау",
+  "versusTextDiceDuel": "Зар дуэлі",
+  "versusTextDiceDuelInfo": "Әр ойыншы бір зар лақтырады. Үлкен сан жеңеді; сандар тең болса, тең ойын.",
+  "versusTextDiceRoll": "Зар лақтыру",
+  "equiposMode": "Командалар",
+  "impostorTextTapToReveal": "Ашу үшін түртіңіз",
+  "impostorTextHideBeforePass": "Құрылғыны келесі ойыншыға бермес бұрын картаны жасырыңыз.",
+  "impostorTextTapCardPrivately": "Картаны басқаларға көрсетпей ашу үшін оны түртіңіз.",
+  "achievementTitle_generic_impostor_played": "Алаяқ: Күдік астында",
+  "achievementDescription_generic_impostor_played": "Алаяқты бір рет ойна.",
+  "achievementTitle_generic_versus_played": "Жекпе-жек: Алғашқы кездесу",
+  "achievementDescription_generic_versus_played": "Жекпе-жекті бір рет ойна.",
+  "achievementTitle_impostor_100": "Алаяқ: Алдау шебері",
+  "achievementDescription_impostor_100": "Алаяқта бейбіт ойыншылардың 100 түрлі сөзін тап.",
+  "achievementTitle_impostor_all": "Алаяқ: Аңыз",
+  "achievementDescription_impostor_all": "Алаяқта бейбіт ойыншылардың барлық сөзін тап.",
+  "achievementTitle_halloween_jokers": "Ақырзаманның төрт джокері",
+  "achievementDescription_halloween_jokers": "Екі карта бумасындағы төрт Хэллоуин джокерін тап.",
+  "achievementTitle_christmas_list_switch": "Рождество: Бір тізімнен екіншісіне",
+  "achievementDescription_christmas_list_switch": "Рождествода ойыншыны Сантаның жақсы және тентек балалар тізімдері арасында ауыстыр.",
+  "achievementTitle_easter_eggs": "Пасха: Жұмыртқа іздеуші",
+  "achievementDescription_easter_eggs": "Жасырылған жеті Пасха жұмыртқасын тап.",
+  "achievementEasterEgg": "Жасырылған Пасха жұмыртқасы",
+  "supportLicenses": "Лицензияларды көру"
+}

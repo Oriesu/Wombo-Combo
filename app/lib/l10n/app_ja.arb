@@ -1,0 +1,571 @@
+{
+  "@@locale": "ja",
+  "enterName": "名前を入力してください",
+  "duplicateName": "この名前はすでに存在します",
+  "nameTooLong": "名前は15文字以内にしてください",
+  "gameYoNunca": "一度もしたことない",
+  "gameMostLikely": "一番やりそうなのは誰？",
+  "gameTerribleDecisions": "究極の選択",
+  "gameHorseRace": "競馬",
+  "gameTruthDare": "真実か挑戦か",
+  "game321Drink": "3、2、1…飲め！",
+  "gameDrinkRoulette": "ドリンクルーレット",
+  "adultWarning": "このアプリには成人向けのテーマや飲酒に関する表現が含まれます。成人のみを対象としています",
+  "addNamesHint": "名前を追加",
+  "add": "追加",
+  "addNamesUnlockModes": "プレイヤーを追加して、さらに多くのモード、チャレンジ、質問をアンロックしよう",
+  "discards": "捨て札",
+  "empty": "空",
+  "placeYourBets": "賭けてください！",
+  "deck": "山札",
+  "deckCards": "{count, plural, =0{0枚} =1{1枚} other{{count}枚}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "もう一度遊ぶ",
+  "drawCard": "カードを引く",
+  "raceAboutToStart": "レースが始まります！",
+  "betOnWinningHorse": "勝つと思う馬に賭けてください",
+  "startRace": "レース開始",
+  "back": "戻る",
+  "suitOros": "コイン",
+  "suitCopas": "カップ",
+  "suitEspadas": "ソード",
+  "suitBastos": "クラブ",
+  "turnOf": "次の番：",
+  "drinkForEachMissing": "言えなかった数だけ飲む",
+  "nextPlayer": "次のプレイヤー",
+  "thoseWhoDidDrink": "やったことがある人も、されたことがある人も飲む！🍻",
+  "yoNuncaUpper": "一度もしたことない",
+  "mostLikelyUpper": "一番やりそうなのは誰？",
+  "whatDoYouPreferUpper": "どっちを選ぶ？",
+  "choose": "選択：",
+  "truthUpper": "真実",
+  "dareUpper": "挑戦",
+  "playersLabel": "プレイヤー：",
+  "nextChallenge": "次のチャレンジ",
+  "viewTeams": "チームを見る",
+  "teams": "チーム",
+  "blueTeam": "青チーム",
+  "redTeam": "赤チーム",
+  "managePlayers": "プレイヤー管理",
+  "managePlayersButton": "プレイヤーを管理",
+  "playerNameHint": "プレイヤー名",
+  "currentPlayers": "現在のプレイヤー（{count}）",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "変更は自動保存されます",
+  "playersReady": "{count, plural, =1{1人準備完了} other{{count}人準備完了}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "ルール",
+  "cellChallengeTitle": "チャレンジ",
+  "cellGeekQuestionTitle": "オタク質問",
+  "everyoneAnswers": "全員が回答",
+  "selectedPlayerDrinks": "選ばれたプレイヤーが飲む",
+  "truthTitle": "真実",
+  "everyoneFinishesDrink": "全員グラスを飲み干す！",
+  "drinkTitle": "ドリンク！",
+  "cheers": "乾杯 🍻",
+  "drinkActionTitle": "飲もう！",
+  "preferenceTitle": "どっちを選ぶ？",
+  "preferenceExplanation": "全員回答し、少数派が飲む",
+  "communistRoundContent": "共産主義ラウンド ☭、1人が飲むことになったら、全員が飲む",
+  "communistRoundTitle": "共産主義ラウンド！",
+  "everyoneDrinks": "全員飲む！",
+  "cellLabel": "マス：",
+  "wait": "待って…",
+  "tapDiceToRoll": "サイコロをタップして\n振る",
+  "tapAnywhereToContinue": "どこかをタップして続ける",
+  "cellNumber": "第{number}マス",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "タイマー開始",
+  "secondsRemaining": "秒残り",
+  "skipTimer": "タイマーをスキップ",
+  "timeUp": "時間切れ！",
+  "continueButton": "続ける",
+  "congratulations": "おめでとう！",
+  "playerWon": "{player}がゲームに勝ちました",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Wombo Comboを遊んでくれてありがとう！",
+  "noBetsYet": "まだ賭けなし",
+  "myBets": "自分の賭け：",
+  "rouletteRed": "赤",
+  "rouletteBlack": "黒",
+  "rouletteGreen": "緑",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "偶数",
+  "rouletteOdd": "奇数",
+  "rouletteFirstDozen": "第1ダース",
+  "rouletteSecondDozen": "第2ダース",
+  "rouletteThirdDozen": "第3ダース",
+  "rouletteColumnOne": "第1列",
+  "rouletteColumnTwo": "第2列",
+  "rouletteColumnThree": "第3列",
+  "roulettePayoutTwoToOne": "2対1",
+  "rouletteRedUpper": "赤",
+  "rouletteBlackUpper": "黒",
+  "rouletteEvenUpper": "偶数",
+  "rouletteOddUpper": "奇数",
+  "sipCount": "{count, plural, =1{1口} other{{count}口}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1杯} other{{count}杯}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}：+{amount}（{stake} × {multiplier}）",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}：-{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{配る1口を獲得} other{配る{count}口を獲得}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1口飲む} other{{count}口飲む}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{配る1杯を獲得} other{配る{count}杯を獲得}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{1杯飲む} other{{count}杯飲む}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "変更なし",
+  "betCount": "{count, plural, =1{1件の賭け} other{{count}件の賭け}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "最初のプレイヤー",
+  "previous": "前へ",
+  "lastPlayer": "最後のプレイヤー",
+  "next": "次へ",
+  "spinRoulette": "ルーレットを回す",
+  "rouletteResult": "ルーレット結果",
+  "rouletteColorResult": "色：{color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "タップしてスキップ",
+  "homeWidgetFirstLaunch": "ウィジェットを有効にするには、アプリを一度開いてください",
+  "bugReportTitle": "エラーを報告",
+  "bugReportTypeLabel": "エラーの種類",
+  "bugReportCategoryTranslation": "翻訳",
+  "bugReportCategoryFunctionality": "動作",
+  "bugReportCategoryOther": "その他",
+  "bugReportAdditionalInfoLabel": "追加情報",
+  "bugReportAdditionalInfoHint": "何が起きましたか？どうなることを期待していましたか？",
+  "bugReportDiagnosticsNote": "現在の画面の技術情報は自動的に含まれます。プレイヤー名は含まれません。",
+  "bugReportSend": "レポートを送信",
+  "bugReportSending": "送信中…",
+  "bugReportSent": "レポートを送信しました",
+  "bugReportSendFailedCopied": "送信できませんでした。レポートをクリップボードにコピーしました。",
+  "bugReportSendFailed": "レポートを送信できませんでした",
+  "supportOnlineProjects": "私のプロジェクトをオンラインで維持するために協力していただけます！",
+  "supportOtherProjects": "ほかのプロジェクト",
+  "enableDarkMode": "ダークモードを有効にする",
+  "disableDarkMode": "ダークモードを無効にする",
+  "fortuneWheel": "幸運のルーレット",
+  "achievementsTitle": "実績",
+  "achievementsRefreshProgress": "進行状況の更新",
+  "achievementsLoadError": "進行状況を読み込めませんでした。",
+  "achievementsCount": "実績 {completed}/{total} 件を解除",
+  "achievementsUnlocked": "ロック解除済み",
+  "achievementsLocked": "ロックされています",
+  "achievementsPlayUnavailable": "Google Play Games は利用できません。ここであなたの実績を確認できます。",
+  "supportOpenLinkFailed": "リンクを開けませんでした。",
+  "supportProjectTooltip": "プロジェクトをサポートする",
+  "privacyOptionsTooltip": "プライバシーオプション",
+  "volumeTooltip": "ボリューム",
+  "gameBoardNotConfigured": "エラー: ボードが設定されていません",
+  "webLoadGamesFailed": "ゲームをロードできませんでした。接続を確認してください。",
+  "appStartupFailed": "Wombo Combo.\n{error} を開始できませんでした",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ルールブック",
+  "achievementDescription_wombo_combo_rulebook": "あらゆるルールを発見してください。",
+  "achievementTitle_team_challenge_champion": "チームチャレンジチャンピオン",
+  "achievementDescription_team_challenge_champion": "チームのあらゆる課題を発見してください。",
+  "achievementTitle_terrible_decisions_expert": "ひどい決断の専門家",
+  "achievementDescription_terrible_decisions_expert": "あらゆる恐ろしい決断を発見してください。",
+  "achievementTitle_truth_seeker": "真実か挑戦か: 真実の探求者",
+  "achievementDescription_truth_seeker": "あらゆる真実を発見してください。",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo オタク",
+  "achievementDescription_wombo_combo_geek": "オタク的な質問をすべて見つけてください。",
+  "achievementTitle_most_likely_legend": "最も可能性の高い伝説",
+  "achievementDescription_most_likely_legend": "最も可能性の高いプロンプトをすべて見つけます。",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ボトムアップ",
+  "achievementDescription_wombo_combo_bottoms_up": "あらゆる飲酒のプロンプトを発見してください。",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo チャンピオン",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo ゲームを終了します。",
+  "achievementTitle_roulette_place_your_bets": "ルーレット: 賭けをする",
+  "achievementDescription_roulette_place_your_bets": "ルーレットを 1 回プレイします。",
+  "achievementTitle_roulette_master_of_gambling": "ルーレット: ギャンブルの達人",
+  "achievementDescription_roulette_master_of_gambling": "ルーレットの賭けでゼロに勝ちます。",
+  "achievementTitle_daredevil_100": "真実か挑戦か: デアデビル",
+  "achievementDescription_daredevil_100": "100 の挑戦を発見してください。",
+  "achievementTitle_daredevil_all": "真実か挑戦か: デアデビル II",
+  "achievementDescription_daredevil_all": "あらゆる挑戦を発見してください。",
+  "achievementTitle_countdown_100": "3 2 1 ドリンク: ルーキー",
+  "achievementDescription_countdown_100": "100 個のカウントダウン プロンプトを見つけてください。",
+  "achievementTitle_countdown_300": "3 2 1 ドリンク: エキスパート",
+  "achievementDescription_countdown_300": "300 個のカウントダウン プロンプトを見つけてください。",
+  "achievementTitle_countdown_all": "3 2 1 ドリンク: レジェンド",
+  "achievementDescription_countdown_all": "すべてのカウントダウン プロンプトを確認します。",
+  "achievementTitle_never_100": "今までにない: ルーキー",
+  "achievementDescription_never_100": "これまでに一度もなかった 100 のプロンプトを確認してください。",
+  "achievementTitle_never_300": "今までにない: レギュラー",
+  "achievementDescription_never_300": "300 件の「これまでにない」プロンプトを確認してください。",
+  "achievementTitle_never_500": "今までにない: 専門家",
+  "achievementDescription_never_500": "500 件の「これまでにない」プロンプトを確認してください。",
+  "achievementTitle_never_all": "今までにない: レジェンド",
+  "achievementDescription_never_all": "これまでにないプロンプトをすべて見つけてください。",
+  "achievementTitle_horse_race_played": "競馬：スタートライン",
+  "achievementDescription_horse_race_played": "競馬を開始します。",
+  "achievementTitle_horse_race_four_suits": "競馬: フォー スート",
+  "achievementDescription_horse_race_four_suits": "4 つのスートのそれぞれで勝ちます。",
+  "achievementTitle_generic_never_played": "今までにない: 第 1 ラウンド",
+  "achievementDescription_generic_never_played": "「ネバー・ハヴ・アイ・エバー」をプレイしてください。",
+  "achievementTitle_generic_most_likely_played": "最も可能性が高い: 最初の選択",
+  "achievementDescription_generic_most_likely_played": "最も可能性の高いプレイをします。",
+  "achievementTitle_generic_terrible_played": "ひどい決断: 難しい選択",
+  "achievementDescription_generic_terrible_played": "ひどい決断をしてください。",
+  "achievementTitle_generic_truth_dare_played": "真実か挑戦か: あなたの行動",
+  "achievementDescription_generic_truth_dare_played": "「真実か挑戦か」をプレイしてください。",
+  "achievementTitle_generic_321_played": "3 2 1 ドリンク: カウントダウン開始",
+  "achievementDescription_generic_321_played": "3 2 1 をプレイします。",
+  "achievementTitle_generic_teams_played": "チームチャレンジ: チームプレーヤー",
+  "achievementDescription_generic_teams_played": "チームチャレンジをプレイしてください。",
+  "achievementTitle_generic_all_played": "パーティーモードエクスプローラー",
+  "achievementDescription_generic_all_played": "すべてのゲームモードを体験する。",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "対決",
+  "versusTextStart": "スタート",
+  "versusTextBetPrompt": "どちらが勝つと思う？勝者を予想しよう！",
+  "versusTextTicTacToeInfo": "交互にプレイして、縦・横・斜めのいずれかに3つ並べた人の勝ち。",
+  "versusTextCell": "マス",
+  "versusTextEmptyCell": "空き",
+  "versusTextCard": "カード",
+  "versusTextFaceDown": "裏向き",
+  "versusTextMatched": "ペア成立",
+  "versusTextHeart": "ハート",
+  "versusTextCoin": "コイン",
+  "versusTextDiamond": "ダイヤ",
+  "versusTextClover": "クローバー",
+  "versusTextCrown": "王冠",
+  "versusTextSpade": "スペード",
+  "versusTextUp": "上",
+  "versusTextDown": "下",
+  "versusTextPongField": "縦画面のポンです。画面上部または下部のパドルを左右に動かしてください。",
+  "versusTextRockPaper": "じゃんけん",
+  "versusTextOddsEvens": "奇数か偶数か",
+  "versusTextTicTacToe": "○×ゲーム",
+  "versusTextPong": "レトロ・ポン",
+  "versusTextMemory": "神経衰弱",
+  "versusTextThumbWar": "親指相撲",
+  "versusTextStaring": "にらめっこ",
+  "versusTextHighFive": "反射神経対決",
+  "versusTextRockPaperInfo": "3の合図で2人同時にグー・チョキ・パーを出そう。3本勝負で勝ち越した人の勝ち。",
+  "versusTextOddsEvensInfo": "奇数か偶数かを選び、2人同時に0～5本の指を出そう。指の合計で勝敗が決まります。",
+  "versusTextThumbWarInfo": "手を組み、相手の親指を3秒間押さえ込もう。",
+  "versusTextStaringInfo": "お互いの目を見つめ合おう。先にまばたきするか笑った人の負け。",
+  "versusTextHighFiveInfo": "両手を前に出そう。相手が手を引く前にタッチできるか挑戦！1回ごとに攻守を交代します。",
+  "versusTextTurn": "手番：",
+  "versusTextWins": "の勝ち！",
+  "versusTextDraw": "引き分け！",
+  "versusTextMemoryInfo": "同じ絵柄のペアを見つけよう。ペアがそろうともう1回プレイできます。",
+  "versusTextPongInfo": "2人がスマホの上下それぞれのパドルを操作します。先に3点取った人の勝ち。",
+  "versusTextAgain": "もう一度遊ぶ",
+  "versusTextAtLeastTwo": "対決モードで遊ぶには、プレイヤーを2人以上追加してください。",
+  "versusTextClose": "閉じる",
+  "versusTextLeft": "左",
+  "versusTextRight": "右",
+  "versusTextPoker": "5枚ドローポーカー",
+  "versusTextPokerIntro": "各プレイヤーに5枚のカードが配られ、最大3枚まで交換できます。最も強い役の人が勝ち。手番ごとにスマホを渡してください。",
+  "versusTextPokerPass": "表示されたプレイヤーにスマホを渡してください。自分の手札は本人だけが確認してください。",
+  "versusTextPokerReveal": "自分のカードを見る",
+  "versusTextPokerSelection": "交換するカードを最大3枚選ぶか、5枚すべて残してください。",
+  "versusTextPokerDraw": "手札を確定",
+  "versusTextCardRank": "数字・ランク",
+  "versusTextAssetError": "カードの画像を読み込めませんでした。",
+  "versusTextWanted": "アイコン探し",
+  "versusTextWantedInfo": "自分のエリアで動く35枚の画像から、指定された3種類のアイコンを探そう。先にすべて見つけた人の勝ち。20秒経過時点では得点の高い人が勝ち、同点なら引き分け。",
+  "versusTextWantedFind": "探すもの",
+  "versusTextWantedItem": "動く画像",
+  "versusTextArmWrestle": "腕相撲",
+  "versusTextArmWrestleInfo": "安定した机に肘を置き、手を組んで相手の手を倒そう。痛みを感じたらすぐにやめてください。",
+  "versusTextTapRace": "連打対決",
+  "versusTextTapRaceInfo": "10秒間、それぞれ自分のボタンをできるだけ速くタップしよう。タップ回数が多い人の勝ち。",
+  "versusTextTap": "タップ！",
+  "versusTextTrafficLight": "信号機",
+  "versusTextTrafficLightInfo": "青信号になったら自分のボタンをタップしよう。赤信号中のタップはフライングで負け。反応が速い人の勝ち。",
+  "versusTextLightWait": "待って",
+  "versusTextLightNow": "スタート！",
+  "versusTextLightPress": "タップ！",
+  "versusTextLightFalseStart": "フライング",
+  "versusTextLightNoReaction": "反応なし",
+  "versusTextLightFinished": "終了",
+  "versusTextPerfectTimer": "ぴったりストップウォッチ",
+  "versusTextPerfectTimerInfo": "順番にスマホを渡し、画面に表示されないタイマーをちょうど5.000秒で止めよう。5秒に最も近い人の勝ち。",
+  "versusTextClockPass": "スマホを渡す相手：",
+  "versusTextClockStart": "計測開始",
+  "versusTextClockStop": "ストップ！",
+  "versusTextClockTarget": "目標：5.000秒",
+  "versusTextClockRunning": "時間は表示されません。できるだけ5秒ぴったりで止めてください。",
+  "versusTextDanceDuel": "ダンス対決",
+  "versusTextDanceDuelInfo": "グループが選んだ曲やリズムに合わせて、2人で20秒間踊ろう。ほかのみんなが勝者を決めます。",
+  "versusTextHigherLower": "ハイ＆ロー",
+  "versusTextHigherLowerInfo": "順番にスマホを使い、次のカードの数字が大きいか小さいかを5回予想しよう。エースが最強。正解数が多い人の勝ち。",
+  "versusTextHigher": "上がる",
+  "versusTextLower": "下がる",
+  "versusTextHigherPass": "スマホを渡す相手：",
+  "versusTextHigherReady": "自分のカードを見る",
+  "versusTextHigherProgress": "予想",
+  "versusTextHigherCorrect": "正解！",
+  "versusTextHigherWrong": "残念！",
+  "versusTextHigherContinue": "次のカード",
+  "versusTextCardMatch": "カード一致対決",
+  "versusTextCardMatchInfo": "20秒間、2枚のカードを見よう。数字が同じになったら相手より先に自分のボタンをタップ！正しい先制タップで1点、異なる数字でタップすると1点減点。得点の高い人の勝ち。",
+  "versusTextCardMatchTap": "一致！",
+  "versusTextCardMatchRound": "ペア",
+  "versusTextCardMatchCorrect": "正解！ +1",
+  "versusTextCardMatchFalse": "不正解！ -1",
+  "versusTextPrecision": "精密ストップ",
+  "versusTextPrecisionInfo": "2人がそれぞれ動くマーカーをできるだけ中央に止めよう。1人3回ずつ、合計15秒で挑戦。1回につき最大100点。合計得点が高い人の勝ち。",
+  "versusTextPrecisionPoints": "点",
+  "versusTextPrecisionTarget": "動くマーカーを中央で止めよう",
+  "versusTextPrecisionStop": "ストップ！",
+  "versusTextPrecisionLast": "最後の挑戦",
+  "versusTextPrecisionAttempt": "挑戦回数",
+  "versusTextFashionShow": "ランウェイ対決",
+  "versusTextFashionShowInfo": "交互に自分らしいランウェイウォークを披露しよう。制限時間は1人20秒。グループが最高のウォークを投票で決めます。",
+  "versusTextSquatDuel": "スクワット対決",
+  "versusTextSquatDuelInfo": "2人で20秒間、正しい姿勢のスクワットをできるだけ多く行おう。きちんとできた回数だけ数え、多い人の勝ち。痛みを感じたらやめてください。",
+  "versusTextPushUpDuel": "腕立て伏せ対決",
+  "versusTextPushUpDuelInfo": "2人で20秒間、正しい姿勢の腕立て伏せをできるだけ多く行おう。きちんとできた回数だけ数え、多い人の勝ち。痛みを感じたらやめてください。",
+  "versusTextJokeDuel": "ダジャレ対決",
+  "versusTextJokeDuelInfo": "交互にくだらないジョークを言い、笑わずに耐えよう。先に笑った人の負け。2人とも笑わなければ、グループが一番面白かった人を選びます。",
+  "versusTextFlexibilityDuel": "柔軟性対決",
+  "versusTextFlexibilityDuelInfo": "膝を伸ばして立ち、つま先に手を伸ばそう。膝を曲げずにより遠くまで届いた人の勝ち。無理に伸ばさないでください。",
+  "versusTextParanormalStoryDuel": "心霊体験対決",
+  "versusTextParanormalStoryDuelInfo": "それぞれ、とびきり不思議な体験や心霊体験を語ろう。グループがより印象的だった話に投票します。",
+  "versusTextTwerkDuel": "トゥワーク対決",
+  "versusTextTwerkDuelInfo": "2人で短いトゥワークダンスを披露しよう。グループがより独創的なパフォーマンスに投票します。参加は自由です。",
+  "versusTextObjectFlirtDuel": "物への口説き対決",
+  "versusTextObjectFlirtDuelInfo": "ランプやクッションなど、物に向かってユーモラスで独創的な褒め言葉を伝えよう。グループが一番面白かった人を選びます。",
+  "versusTextFloorRaceDuel": "床上レース",
+  "versusTextFloorRaceDuelInfo": "安全で障害物のない床に、脚をそろえ両腕を体の横に置いて横になろう。立ち上がらず、合意した近くのゴールまで競争！不快感があれば中止してください。",
+  "versusTextTeamsRepresentative": "各チームは****で対決する代表者を1人選んでください。",
+  "versusTextTeamsSelectRepresentative": "各チームから代表者を1人選んでください",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "市民",
+  "impostorTextUndercover": "潜入者",
+  "impostorTextImpostor": "インポスター",
+  "impostorTextSetUpGame": "ゲーム設定",
+  "impostorTextPlayerCount": "{count}人のプレイヤー",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "インポスターの人数は全体の半数未満にしてください。インポスターと潜入者の合計は全体の半数以下にしてください。",
+  "impostorTextAtLeastThree": "プレイヤーは3人以上必要です。",
+  "impostorTextImpostorCounter": "インポスター（単語なし）",
+  "impostorTextUndercoverCounter": "潜入者（似た単語）",
+  "impostorTextUndercoverInfo": "潜入者には別の単語が表示されますが、自分が潜入者だとは知らされません。",
+  "impostorTextKeyWords": "キーワード",
+  "impostorTextKeyWordsInfo": "一般市民2人につきキーワードは最大1つ（上限3つ）。単語は配られ、各プレイヤーにはカードが1枚だけ渡されます。",
+  "impostorTextSecretVoting": "秘密投票",
+  "impostorTextSecretVotingInfo": "各プレイヤーがほかの人に見られず投票します。",
+  "impostorTextMultipleRounds": "投票を複数ラウンド行う",
+  "impostorTextMultipleRoundsInfo": "すべてのインポスターを見つけるか、インポスターが残りのほかのプレイヤーと同数になるまで繰り返します。",
+  "impostorTextStartGame": "ゲーム開始",
+  "impostorTextBeginDiscussion": "話し合いを始める",
+  "impostorTextNextPlayer": "次のプレイヤー",
+  "impostorTextPassTo": "次の人に渡す：",
+  "impostorTextSecretCard": "あなたの秘密のカード",
+  "impostorTextHideCard": "カードを隠す",
+  "impostorTextRevealCard": "カードを表示",
+  "impostorTextImpostorCard": "あなたはインポスターです。正体を隠そう！",
+  "impostorTextRoundNumber": "第{round}ラウンド",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "ヒントを出す時間です！",
+  "impostorTextFirstToSpeak": "最初に話す人",
+  "impostorTextDescribeWords": "単語そのものを言わずに説明しよう。誰が知ったかぶりをしているか見抜いてください。",
+  "impostorTextStartSecretVoting": "秘密投票を始める",
+  "impostorTextManualVotingInfo": "投票方法は自分たちで決めてください。アプリでは投票を記録しません。",
+  "impostorTextFinishRevealRoles": "終了して役職を公開",
+  "impostorTextPassVoter": "投票する人に端末を渡してください。ほかの人に選択内容を見られないようにしてください。",
+  "impostorTextShowCandidates": "候補者を表示",
+  "impostorTextChooseElimination": "追放する相手を選んでください。自分には投票できません。",
+  "impostorTextConfirmVote": "投票を確定",
+  "impostorTextVotingResults": "投票結果",
+  "impostorTextVotesCount": "{count}票",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "同票：誰も追放されません。",
+  "impostorTextEliminatedPlayer": "追放されたプレイヤー",
+  "impostorTextRoleValue": "役職：{role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "もう一度投票",
+  "impostorTextNextRound": "次のラウンド",
+  "impostorTextSeeFinalResult": "最終結果を見る",
+  "impostorTextAllImpostorsFound": "すべてのインポスターを見つけました！",
+  "impostorTextImpostorsWin": "インポスターが残りのほかのプレイヤーと同数以上になりました。",
+  "impostorTextVotingComplete": "投票が終了しました。",
+  "impostorTextGameOver": "ゲーム終了",
+  "impostorTextEveryonesRoles": "全員の役職",
+  "impostorTextNewGame": "新しいゲーム",
+  "impostorTextStartError": "ゲームを開始できませんでした。設定を確認してください。",
+  "gameImpostor": "インポスター",
+  "horseRaceProgressA11y": "{suit}：全{total}段階中、{position}段階目",
+  "versusTextBlackjack": "ブラックジャック",
+  "versusTextBlackjackInfo": "各プレイヤーに2枚のカードを配ります。カードを引くか、そこで止めます。21を超えずに合計が最も高い人が勝ちです。",
+  "versusTextBlackjackHit": "カードを引く",
+  "versusTextBlackjackStand": "スタンド",
+  "versusTextDiceDuel": "サイコロ対決",
+  "versusTextDiceDuelInfo": "各プレイヤーがサイコロを1回振ります。大きい目が勝ち、同じ目なら引き分けです。",
+  "versusTextDiceRoll": "サイコロを振る",
+  "equiposMode": "チーム",
+  "impostorTextHideBeforePass": "端末を次の人に渡す前に、カードを隠してください。",
+  "impostorTextTapCardPrivately": "カードをタップすると、自分だけに内容が表示されます。",
+  "impostorTextTapToReveal": "タップして表示",
+  "achievementTitle_generic_impostor_played": "インポスター：疑惑の目",
+  "achievementDescription_generic_impostor_played": "インポスターを1回プレイする。",
+  "achievementTitle_generic_versus_played": "対戦：初めての勝負",
+  "achievementDescription_generic_versus_played": "対戦を1回プレイする。",
+  "achievementTitle_impostor_100": "インポスター：欺きの達人",
+  "achievementDescription_impostor_100": "インポスターで市民の単語を100種類発見する。",
+  "achievementTitle_impostor_all": "インポスター：伝説",
+  "achievementDescription_impostor_all": "インポスターで市民の単語をすべて発見する。",
+  "achievementTitle_halloween_jokers": "黙示録の4枚のジョーカー",
+  "achievementDescription_halloween_jokers": "2種類のデッキのハロウィンジョーカーを4枚すべて発見する。",
+  "achievementTitle_christmas_list_switch": "クリスマス：リストをお引っ越し",
+  "achievementDescription_christmas_list_switch": "クリスマス期間中、サンタの良い子と悪い子のリストの間でプレイヤーを移動する。",
+  "achievementTitle_easter_eggs": "イースター：エッグハンター",
+  "achievementDescription_easter_eggs": "イースター期間中に隠された7個の卵をすべて見つける。",
+  "achievementEasterEgg": "隠されたイースターエッグ",
+  "supportLicenses": "ライセンスを表示"
+}

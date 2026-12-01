@@ -1,0 +1,571 @@
+{
+  "@@locale": "th",
+  "enterName": "กรุณาใส่ชื่อ",
+  "duplicateName": "ชื่อนี้มีอยู่แล้ว",
+  "nameTooLong": "ชื่อต้องไม่เกิน 15 ตัวอักษร",
+  "gameYoNunca": "ฉันไม่เคย",
+  "gameMostLikely": "ใครมีแนวโน้มมากที่สุด?",
+  "gameTerribleDecisions": "การตัดสินใจสุดโหด",
+  "gameHorseRace": "แข่งม้า",
+  "gameTruthDare": "จริงหรือท้า",
+  "game321Drink": "3, 2, 1... ดื่ม!",
+  "gameDrinkRoulette": "รูเล็ตดื่ม",
+  "adultWarning": "แอปนี้มีเนื้อหาสำหรับผู้ใหญ่และการอ้างอิงถึงแอลกอฮอล์ สำหรับผู้ใหญ่เท่านั้น",
+  "addNamesHint": "เพิ่มชื่อ",
+  "add": "เพิ่ม",
+  "addNamesUnlockModes": "เพิ่มผู้เล่นเพื่อปลดล็อกโหมด ความท้าทาย และคำถามเพิ่มเติม",
+  "discards": "ไพ่ทิ้ง",
+  "empty": "ว่าง",
+  "placeYourBets": "วางเดิมพันของคุณ!",
+  "deck": "กองไพ่",
+  "deckCards": "{count, plural, =0{ไพ่ 0 ใบ} =1{ไพ่ 1 ใบ} other{ไพ่ {count} ใบ}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "เล่นอีกครั้ง",
+  "drawCard": "จั่วไพ่",
+  "raceAboutToStart": "การแข่งขันกำลังจะเริ่ม!",
+  "betOnWinningHorse": "เดิมพันม้าที่คุณคิดว่าจะชนะ",
+  "startRace": "เริ่มการแข่งขัน",
+  "back": "กลับ",
+  "suitOros": "เหรียญ",
+  "suitCopas": "ถ้วย",
+  "suitEspadas": "ดาบ",
+  "suitBastos": "ไม้เท้า",
+  "turnOf": "ตาของ:",
+  "drinkForEachMissing": "ดื่มสำหรับทุกข้อที่ขาด",
+  "nextPlayer": "ผู้เล่นถัดไป",
+  "thoseWhoDidDrink": "คนที่เคยทำหรือเคยถูกทำแบบนั้นต้องดื่ม! 🍻",
+  "yoNuncaUpper": "ฉันไม่เคย",
+  "mostLikelyUpper": "ใครมีแนวโน้มมากที่สุด?",
+  "whatDoYouPreferUpper": "คุณจะเลือกอะไร?",
+  "choose": "เลือก:",
+  "truthUpper": "จริง",
+  "dareUpper": "ท้า",
+  "playersLabel": "ผู้เล่น:",
+  "nextChallenge": "คำท้าถัดไป",
+  "viewTeams": "ดูทีม",
+  "teams": "ทีม",
+  "blueTeam": "ทีมสีน้ำเงิน",
+  "redTeam": "ทีมสีแดง",
+  "managePlayers": "จัดการผู้เล่น",
+  "managePlayersButton": "จัดการผู้เล่น",
+  "playerNameHint": "ชื่อผู้เล่น",
+  "currentPlayers": "ผู้เล่นปัจจุบัน ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "บันทึกการเปลี่ยนแปลงอัตโนมัติ",
+  "playersReady": "{count, plural, =1{ผู้เล่น 1 คนพร้อม} other{ผู้เล่น {count} คนพร้อม}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "กฎ",
+  "cellChallengeTitle": "คำท้า",
+  "cellGeekQuestionTitle": "คำถามสายกี๊ก",
+  "everyoneAnswers": "ทุกคนตอบ",
+  "selectedPlayerDrinks": "ผู้เล่นที่ถูกเลือกต้องดื่ม",
+  "truthTitle": "จริง",
+  "everyoneFinishesDrink": "ทุกคนดื่มให้หมด!",
+  "drinkTitle": "เครื่องดื่ม!",
+  "cheers": "ชนแก้ว 🍻",
+  "drinkActionTitle": "ดื่ม!",
+  "preferenceTitle": "คุณจะเลือกอะไร?",
+  "preferenceExplanation": "ทุกคนตอบ ฝ่ายที่เป็นส่วนน้อยดื่ม",
+  "communistRoundContent": "รอบคอมมิวนิสต์ ☭ ถ้าผู้เล่นคนหนึ่งต้องดื่ม ทุกคนต้องดื่ม",
+  "communistRoundTitle": "รอบคอมมิวนิสต์!",
+  "everyoneDrinks": "ทุกคนดื่ม!",
+  "cellLabel": "ช่อง:",
+  "wait": "รอ...",
+  "tapDiceToRoll": "แตะลูกเต๋า\nเพื่อทอย",
+  "tapAnywhereToContinue": "แตะที่ใดก็ได้เพื่อดำเนินการต่อ",
+  "cellNumber": "ช่อง {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "เริ่มตัวจับเวลา",
+  "secondsRemaining": "วินาทีที่เหลือ",
+  "skipTimer": "ข้ามตัวจับเวลา",
+  "timeUp": "หมดเวลา!",
+  "continueButton": "ดำเนินการต่อ",
+  "congratulations": "ยินดีด้วย!",
+  "playerWon": "{player} ชนะเกม",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "ขอบคุณที่เล่น Wombo Combo!",
+  "noBetsYet": "ยังไม่มีการเดิมพัน",
+  "myBets": "การเดิมพันของฉัน:",
+  "rouletteRed": "แดง",
+  "rouletteBlack": "ดำ",
+  "rouletteGreen": "เขียว",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "คู่",
+  "rouletteOdd": "คี่",
+  "rouletteFirstDozen": "โหลที่ 1",
+  "rouletteSecondDozen": "โหลที่ 2",
+  "rouletteThirdDozen": "โหลที่ 3",
+  "rouletteColumnOne": "คอลัมน์ 1",
+  "rouletteColumnTwo": "คอลัมน์ 2",
+  "rouletteColumnThree": "คอลัมน์ 3",
+  "roulettePayoutTwoToOne": "2 ต่อ 1",
+  "rouletteRedUpper": "แดง",
+  "rouletteBlackUpper": "ดำ",
+  "rouletteEvenUpper": "คู่",
+  "rouletteOddUpper": "คี่",
+  "sipCount": "{count, plural, =1{1 อึก} other{{count} อึก}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 แก้ว} other{{count} แก้ว}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ชนะ 1 อึกเพื่อแจก} other{ชนะ {count} อึกเพื่อแจก}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ดื่ม 1 อึก} other{ดื่ม {count} อึก}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{ชนะ 1 แก้วเพื่อแจก} other{ชนะ {count} แก้วเพื่อแจก}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{ดื่ม 1 แก้ว} other{ดื่ม {count} แก้ว}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "ไม่มีการเปลี่ยนแปลง",
+  "betCount": "{count, plural, =1{1 การเดิมพัน} other{{count} การเดิมพัน}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "ผู้เล่นคนแรก",
+  "previous": "ก่อนหน้า",
+  "lastPlayer": "ผู้เล่นคนสุดท้าย",
+  "next": "ถัดไป",
+  "spinRoulette": "หมุนรูเล็ต",
+  "rouletteResult": "ผลรูเล็ต",
+  "rouletteColorResult": "สี: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "แตะเพื่อข้าม",
+  "homeWidgetFirstLaunch": "เปิดแอปหนึ่งครั้งเพื่อเปิดใช้งานวิดเจ็ต",
+  "bugReportTitle": "รายงานข้อผิดพลาด",
+  "bugReportTypeLabel": "ประเภทข้อผิดพลาด",
+  "bugReportCategoryTranslation": "การแปล",
+  "bugReportCategoryFunctionality": "การทำงาน",
+  "bugReportCategoryOther": "อื่นๆ",
+  "bugReportAdditionalInfoLabel": "ข้อมูลเพิ่มเติม",
+  "bugReportAdditionalInfoHint": "เกิดอะไรขึ้น? คุณคาดว่าจะเกิดอะไรขึ้น?",
+  "bugReportDiagnosticsNote": "ข้อมูลทางเทคนิคจากหน้าจอปัจจุบันจะถูกรวมโดยอัตโนมัติ ไม่รวมชื่อผู้เล่น",
+  "bugReportSend": "ส่งรายงาน",
+  "bugReportSending": "กำลังส่ง…",
+  "bugReportSent": "ส่งรายงานสำเร็จ",
+  "bugReportSendFailedCopied": "ส่งไม่ได้ รายงานถูกคัดลอกไปยังคลิปบอร์ดแล้ว",
+  "bugReportSendFailed": "ไม่สามารถส่งรายงานได้",
+  "supportOnlineProjects": "คุณสามารถช่วยให้โปรเจกต์ของฉันออนไลน์ต่อไปได้!",
+  "supportOtherProjects": "โปรเจกต์อื่น ๆ",
+  "enableDarkMode": "เปิดโหมดมืด",
+  "disableDarkMode": "ปิดโหมดมืด",
+  "fortuneWheel": "วงล้อแห่งโชค",
+  "achievementsTitle": "ความสำเร็จ",
+  "achievementsRefreshProgress": "รีเฟรชความคืบหน้า",
+  "achievementsLoadError": "ไม่สามารถโหลดความคืบหน้าได้",
+  "achievementsCount": "ปลดล็อค {completed} จาก {total} แล้ว",
+  "achievementsUnlocked": "ปลดล็อคแล้ว",
+  "achievementsLocked": "ล็อคแล้ว",
+  "achievementsPlayUnavailable": "Google Play Games ไม่พร้อมใช้งาน คุณสามารถดูความสำเร็จของคุณได้ที่นี่",
+  "supportOpenLinkFailed": "ไม่สามารถเปิดลิงก์ได้",
+  "supportProjectTooltip": "สนับสนุนโครงการ",
+  "privacyOptionsTooltip": "ตัวเลือกความเป็นส่วนตัว",
+  "volumeTooltip": "ปริมาณ",
+  "gameBoardNotConfigured": "ข้อผิดพลาด: ไม่ได้กำหนดค่าบอร์ด",
+  "webLoadGamesFailed": "ไม่สามารถโหลดเกมได้ ตรวจสอบการเชื่อมต่อของคุณ",
+  "appStartupFailed": "ไม่สามารถสตาร์ทได้ Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo หนังสือกฎ",
+  "achievementDescription_wombo_combo_rulebook": "ค้นพบทุกกฎเกณฑ์",
+  "achievementTitle_team_challenge_champion": "แชมป์การท้าทายทีม",
+  "achievementDescription_team_challenge_champion": "ค้นพบทุกความท้าทายของทีม",
+  "achievementTitle_terrible_decisions_expert": "ผู้เชี่ยวชาญด้านการตัดสินใจที่แย่มาก",
+  "achievementDescription_terrible_decisions_expert": "ค้นพบทุกการตัดสินใจที่เลวร้าย",
+  "achievementTitle_truth_seeker": "ความจริงหรือกล้า: ผู้แสวงหาความจริง",
+  "achievementDescription_truth_seeker": "ค้นพบทุกความจริง",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo กี๊ก",
+  "achievementDescription_wombo_combo_geek": "ค้นพบทุกคำถามเกินบรรยาย",
+  "achievementTitle_most_likely_legend": "ตำนานที่น่าจะเป็นไปได้มากที่สุด",
+  "achievementDescription_most_likely_legend": "ค้นพบทุกข้อความแจ้งที่มีแนวโน้มมากที่สุด",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: จากล่างขึ้นบน",
+  "achievementDescription_wombo_combo_bottoms_up": "ค้นพบทุกเครื่องดื่ม",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo แชมป์",
+  "achievementDescription_wombo_combo_champion": "จบเกม Wombo Combo",
+  "achievementTitle_roulette_place_your_bets": "รูเล็ต: วางเดิมพันของคุณ",
+  "achievementDescription_roulette_place_your_bets": "เล่นรูเล็ตหนึ่งครั้ง",
+  "achievementTitle_roulette_master_of_gambling": "รูเล็ต: ปรมาจารย์ด้านการพนัน",
+  "achievementDescription_roulette_master_of_gambling": "ชนะเดิมพันรูเล็ตเป็นศูนย์",
+  "achievementTitle_daredevil_100": "ความจริงหรือกล้า: บ้าระห่ำ",
+  "achievementDescription_daredevil_100": "ค้นพบ 100 กล้า",
+  "achievementTitle_daredevil_all": "ความจริงหรือกล้า: บ้าระห่ำ II",
+  "achievementDescription_daredevil_all": "ค้นพบทุกความกล้า",
+  "achievementTitle_countdown_100": "3 2 1 เครื่องดื่ม: มือใหม่",
+  "achievementDescription_countdown_100": "ค้นพบพร้อมท์การนับถอยหลัง 100 รายการ",
+  "achievementTitle_countdown_300": "3 2 1 เครื่องดื่ม: ผู้เชี่ยวชาญ",
+  "achievementDescription_countdown_300": "ค้นพบพร้อมท์การนับถอยหลัง 300 รายการ",
+  "achievementTitle_countdown_all": "3 2 1 เครื่องดื่ม: ตำนาน",
+  "achievementDescription_countdown_all": "ค้นพบทุกการแจ้งเตือนการนับถอยหลัง",
+  "achievementTitle_never_100": "ฉันไม่เคยมีมาก่อน: มือใหม่",
+  "achievementDescription_never_100": "ค้นพบ 100 ฉันไม่เคยมีมาก่อน",
+  "achievementTitle_never_300": "ฉันไม่เคยมี: ปกติ",
+  "achievementDescription_never_300": "ค้นพบ 300 ฉันไม่เคยมีมาก่อน",
+  "achievementTitle_never_500": "ฉันไม่เคยมีมาก่อน: ผู้เชี่ยวชาญ",
+  "achievementDescription_never_500": "ค้นพบ 500 ฉันไม่เคยได้รับแจ้งเลย",
+  "achievementTitle_never_all": "ฉันไม่เคยมีมาก่อน: ตำนาน",
+  "achievementDescription_never_all": "ค้นพบทุกครั้งที่ฉันไม่เคยมีมาก่อน",
+  "achievementTitle_horse_race_played": "การแข่งม้า: เส้นสตาร์ท",
+  "achievementDescription_horse_race_played": "เริ่มการแข่งขันม้าหนึ่งครั้ง",
+  "achievementTitle_horse_race_four_suits": "แข่งม้า: ไพ่ทั้งสี่ดอก",
+  "achievementDescription_horse_race_four_suits": "ชนะแต่ละชุดจากสี่ชุด",
+  "achievementTitle_generic_never_played": "ฉันไม่เคยมี: รอบแรก",
+  "achievementDescription_generic_never_played": "เล่นไม่เคยมีฉันเคย",
+  "achievementTitle_generic_most_likely_played": "มีแนวโน้มมากที่สุด: เลือกครั้งแรก",
+  "achievementDescription_generic_most_likely_played": "เล่นมีแนวโน้มมากที่สุด",
+  "achievementTitle_generic_terrible_played": "การตัดสินใจที่แย่มาก: ทางเลือกที่ยากลำบาก",
+  "achievementDescription_generic_terrible_played": "เล่นการตัดสินใจที่แย่มาก",
+  "achievementTitle_generic_truth_dare_played": "ความจริงหรือกล้า: การเคลื่อนไหวของคุณ",
+  "achievementDescription_generic_truth_dare_played": "เล่นจริงหรือกล้า",
+  "achievementTitle_generic_321_played": "3 2 1 ดื่ม: เริ่มนับถอยหลังแล้ว",
+  "achievementDescription_generic_321_played": "เล่น 3 2 1.",
+  "achievementTitle_generic_teams_played": "ความท้าทายของทีม: ผู้เล่นในทีม",
+  "achievementDescription_generic_teams_played": "เล่นความท้าทายของทีม",
+  "achievementTitle_generic_all_played": "นักสำรวจโหมดปาร์ตี้",
+  "achievementDescription_generic_all_played": "สำรวจโหมดเกมทั้งหมด",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "เมื่อเทียบกับ",
+  "versusTextStart": "เริ่ม",
+  "versusTextBetPrompt": "คุณคิดว่าใครจะชนะ? วางเดิมพันของคุณ!",
+  "versusTextTicTacToeInfo": "ผลัดกัน สร้างแถวสามเพื่อชนะ",
+  "versusTextCell": "สี่เหลี่ยมจัตุรัส",
+  "versusTextEmptyCell": "ว่างเปล่า",
+  "versusTextCard": "การ์ด",
+  "versusTextFaceDown": "คว่ำหน้าลง",
+  "versusTextMatched": "จับคู่",
+  "versusTextHeart": "หัวใจ",
+  "versusTextCoin": "เหรียญ",
+  "versusTextDiamond": "เพชร",
+  "versusTextClover": "โคลเวอร์",
+  "versusTextCrown": "มงกุฎ",
+  "versusTextSpade": "จอบ",
+  "versusTextUp": "ขึ้น",
+  "versusTextDown": "ลง",
+  "versusTextPongField": "รูปโป่ง. เลื่อนไม้พายด้านบนหรือด้านล่างในแนวนอน",
+  "versusTextRockPaper": "ร็อค กระดาษ กรรไกร",
+  "versusTextOddsEvens": "อัตราต่อรองหรือคู่",
+  "versusTextTicTacToe": "ทิกแทคโท",
+  "versusTextPong": "เรโทรปอง",
+  "versusTextMemory": "หน่วยความจำ",
+  "versusTextThumbWar": "สงครามนิ้วหัวแม่มือ",
+  "versusTextStaring": "ประกวดจ้องตา",
+  "versusTextHighFive": "การต่อสู้แบบสะท้อนกลับ",
+  "versusTextRockPaperInfo": "ที่สาม แสดงทั้งหิน กระดาษ หรือกรรไกร ชนะดีที่สุดในสาม",
+  "versusTextOddsEvensInfo": "เลือกคี่หรือคู่ จากนั้นแต่ละนิ้วจะแสดง 0 ถึง 5 นิ้วพร้อมกัน เพิ่มพวกเขาเพื่อค้นหาผู้ชนะ",
+  "versusTextThumbWarInfo": "ล็อกมือและพยายามตรึงนิ้วหัวแม่มือของผู้เล่นคนอื่นไว้เป็นเวลาสามวินาที",
+  "versusTextStaringInfo": "มองตากัน. คนแรกที่กระพริบตาหรือหัวเราะจะแพ้",
+  "versusTextHighFiveInfo": "ยื่นมือออกมา พยายามแตะมือของผู้เล่นอีกฝ่ายก่อนที่พวกเขาจะดึงมือออกไป สลับบทบาทหลังจากพยายามแต่ละครั้ง",
+  "versusTextTurn": "เลี้ยว:",
+  "versusTextWins": "ชนะ!",
+  "versusTextDraw": "วาด!",
+  "versusTextMemoryInfo": "ค้นหาคู่ที่ตรงกัน การแข่งขันจะทำให้คุณเปิดอีกครั้ง",
+  "versusTextPongInfo": "ผู้เล่นแต่ละคนจะควบคุมไม้พายที่ปลายสายโทรศัพท์ ชนะ 3 แต้มแรก",
+  "versusTextAgain": "เล่นอีกครั้ง",
+  "versusTextAtLeastTwo": "เพิ่มผู้เล่นอย่างน้อยสองคนเพื่อเล่น Versus",
+  "versusTextClose": "ปิด",
+  "versusTextLeft": "ซ้าย",
+  "versusTextRight": "ถูกต้อง",
+  "versusTextPoker": "โป๊กเกอร์จั่วไพ่ 5 ใบ",
+  "versusTextPokerIntro": "ผู้เล่นแต่ละคนจะได้รับไพ่ห้าใบและสามารถแทนที่ได้สูงสุดสามใบ มือที่ดีที่สุดจะชนะ ส่งโทรศัพท์ระหว่างเทิร์น",
+  "versusTextPokerPass": "ส่งโทรศัพท์ไปยังผู้เล่นที่ระบุชื่อ มีเพียงพวกเขาเท่านั้นที่ควรเปิดเผยมือ",
+  "versusTextPokerReveal": "เปิดเผยการ์ดของฉัน",
+  "versusTextPokerSelection": "เลือกไพ่สูงสุดสามใบเพื่อแทนที่หรือเก็บทั้งห้าใบไว้",
+  "versusTextPokerDraw": "ยืนยันยกมือ.",
+  "versusTextCardRank": "อันดับ",
+  "versusTextAssetError": "ไม่สามารถโหลดภาพการ์ดได้",
+  "versusTextWanted": "ต้องการ",
+  "versusTextWantedInfo": "ค้นหาไอคอนที่ตรงกัน 3 อันจากภาพเคลื่อนไหว 35 ภาพในฟิลด์ของคุณเอง อันดับแรกเพื่อค้นหาชัยชนะทั้งหมด 3 รายการ หลังจากผ่านไป 20 วินาที คะแนนที่สูงกว่าจะเป็นผู้ชนะ คะแนนเท่ากันคือเสมอกัน",
+  "versusTextWantedFind": "ค้นหา",
+  "versusTextWantedItem": "ภาพเคลื่อนไหว",
+  "versusTextArmWrestle": "มวยปล้ำแขน",
+  "versusTextArmWrestleInfo": "วางข้อศอกของคุณบนโต๊ะที่มั่นคง ประสานมือแล้วพยายามลดมือของผู้เล่นอีกฝ่ายลง หยุดทันทีหากรู้สึกเจ็บ",
+  "versusTextTapRace": "แตะวิ่ง",
+  "versusTextTapRaceInfo": "ผู้เล่นทั้งสองแตะปุ่มของตนเองโดยเร็วที่สุดเป็นเวลา 10 วินาที คะแนนสูงสุดชนะ",
+  "versusTextTap": "แตะ!",
+  "versusTextTrafficLight": "สัญญาณไฟจราจร",
+  "versusTextTrafficLightInfo": "รอจนเป็นสีเขียว จากนั้นแตะปุ่มของคุณเอง การแตะในขณะที่สีแดงถือเป็นการเริ่มต้นที่ผิดพลาดและแพ้ ปฏิกิริยาที่เร็วที่สุดจะชนะ",
+  "versusTextLightWait": "รอก่อน",
+  "versusTextLightNow": "ไป!",
+  "versusTextLightPress": "แตะ!",
+  "versusTextLightFalseStart": "เริ่มผิด",
+  "versusTextLightNoReaction": "ไม่มีปฏิกิริยา",
+  "versusTextLightFinished": "เสร็จแล้ว",
+  "versusTextPerfectTimer": "นาฬิกาจับเวลาที่สมบูรณ์แบบ",
+  "versusTextPerfectTimerInfo": "ผู้เล่นแต่ละคนพยายามหยุดจับเวลาอย่างลับๆ ที่ 5,000 วินาทีพอดี ส่งโทรศัพท์ระหว่างเทิร์น ชัยชนะที่ใกล้เคียงที่สุด",
+  "versusTextClockPass": "ส่งต่อโทรศัพท์ไปที่",
+  "versusTextClockStart": "เริ่มจับเวลา",
+  "versusTextClockStop": "หยุด!",
+  "versusTextClockTarget": "เป้าหมาย: 5.000 วิ",
+  "versusTextClockRunning": "เวลาถูกซ่อนอยู่ หยุดให้ใกล้ที่สุดเท่าที่จะทำได้ห้าวินาที",
+  "versusTextDanceDuel": "ศึกเต้นรำ",
+  "versusTextDanceDuelInfo": "ทั้งคู่เต้นเป็นเวลา 20 วินาทีตามเพลงหรือจังหวะที่กลุ่มเลือก คนอื่นๆ เลือกผู้ชนะ",
+  "versusTextHigherLower": "สูงกว่าหรือต่ำกว่า",
+  "versusTextHigherLowerInfo": "ผลัดกันใช้โทรศัพท์ ผู้เล่นแต่ละคนทายว่าไพ่ใบต่อไปจะสูงหรือต่ำ 5 ครั้ง เอซสูงที่สุด การคาดการณ์ที่ถูกต้องที่สุดจะชนะ",
+  "versusTextHigher": "สูงกว่า",
+  "versusTextLower": "ล่าง",
+  "versusTextHigherPass": "ส่งต่อโทรศัพท์ไปที่",
+  "versusTextHigherReady": "แสดงบัตรของฉัน",
+  "versusTextHigherProgress": "การทำนาย",
+  "versusTextHigherCorrect": "ถูกต้อง!",
+  "versusTextHigherWrong": "ยังไม่เท่าไหร่!",
+  "versusTextHigherContinue": "การ์ดใบถัดไป",
+  "versusTextCardMatch": "การ์ดที่ตรงกัน",
+  "versusTextCardMatchInfo": "ดูไพ่ทั้งสองใบเป็นเวลา 20 วินาที เมื่อทั้งคู่แสดงค่าเท่ากัน ให้แตะปุ่มของคุณต่อหน้าผู้เล่นคนอื่น การแตะครั้งแรกที่ถูกต้องจะได้รับ 1 คะแนน การแตะเมื่อค่าต่างกันจะเสีย 1 คะแนน คะแนนสูงสุดชนะ",
+  "versusTextCardMatchTap": "จับคู่!",
+  "versusTextCardMatchRound": "จับคู่",
+  "versusTextCardMatchCorrect": "ถูกต้อง! +1",
+  "versusTextCardMatchFalse": "ผิด! -1",
+  "versusTextPrecision": "ความแม่นยำ",
+  "versusTextPrecisionInfo": "ผู้เล่นทั้งสองคนหยุดเครื่องหมายเคลื่อนที่ของตนเองให้ใกล้กับศูนย์กลางมากที่สุด คุณมีความพยายาม 3 ครั้งในแต่ละครั้ง รวมเวลา 15 วินาที ความพยายามแต่ละครั้งจะได้รับคะแนนสูงสุด 100 คะแนน ชัยชนะรวมสูงสุด",
+  "versusTextPrecisionPoints": "คะแนน",
+  "versusTextPrecisionTarget": "หยุดเครื่องหมายเคลื่อนที่ที่อยู่ตรงกลาง",
+  "versusTextPrecisionStop": "หยุด!",
+  "versusTextPrecisionLast": "ความพยายามครั้งสุดท้าย",
+  "versusTextPrecisionAttempt": "พยายาม",
+  "versusTextFashionShow": "ดวลแคทวอล์ก",
+  "versusTextFashionShowInfo": "ผลัดกันเดินบนรันเวย์ดั้งเดิมที่สุดของคุณ คุณแต่ละคนมีเวลาสูงสุด 20 วินาที กลุ่มโหวตให้กับแคทวอล์กที่ดีที่สุด",
+  "versusTextSquatDuel": "ดวลหมอบ",
+  "versusTextSquatDuelInfo": "ทั้งสองทำท่าควบคุมสควอชให้ได้มากที่สุดใน 20 วินาที นับเฉพาะ squats ที่เสร็จสมบูรณ์อย่างถูกต้องเท่านั้น จำนวนที่สูงกว่าจะชนะ หยุดถ้าคุณรู้สึกเจ็บปวด",
+  "versusTextPushUpDuel": "ดวลดันขึ้น",
+  "versusTextPushUpDuelInfo": "ทั้งสองทำวิดพื้นแบบควบคุมให้ได้มากที่สุดเท่าที่จะเป็นไปได้ใน 20 วินาที นับเฉพาะการทำซ้ำที่เสร็จสมบูรณ์อย่างถูกต้อง จำนวนที่สูงกว่าจะชนะ หยุดถ้าคุณรู้สึกเจ็บปวด",
+  "versusTextJokeDuel": "การต่อสู้ตลกที่ไม่ดี",
+  "versusTextJokeDuelInfo": "ผลัดกันเล่าเรื่องตลกไร้สาระโดยไม่หัวเราะ ผู้เล่นคนแรกที่หัวเราะจะแพ้ ถ้าไม่หัวเราะ กลุ่มจะเลือกคนที่สนุกที่สุด",
+  "versusTextFlexibilityDuel": "ดวลความยืดหยุ่น",
+  "versusTextFlexibilityDuelInfo": "ยืนเข่าตรงแล้วพยายามสัมผัสนิ้วเท้า ผู้เล่นที่เข้าถึงได้ไกลโดยไม่งอเข่าจะเป็นผู้ชนะ อย่าออกแรงยืดเหยียด",
+  "versusTextParanormalStoryDuel": "เรื่องราวอาถรรพณ์",
+  "versusTextParanormalStoryDuelInfo": "ผู้เล่นแต่ละคนจะแบ่งปันเรื่องราวอาถรรพณ์หรือเรื่องราวลึกลับที่แปลกประหลาดที่สุดของตน กลุ่มโหวตเรื่องที่ประทับใจที่สุด",
+  "versusTextTwerkDuel": "ดวลกันแบบทเวิร์ก",
+  "versusTextTwerkDuelInfo": "ผู้เล่นทั้งสองจะเต้นทเวิร์กสั้นๆ กลุ่มโหวตให้กับผลงานดั้งเดิมที่สุด การเข้าร่วมเป็นทางเลือก",
+  "versusTextObjectFlirtDuel": "ดวลเสน่ห์วัตถุ",
+  "versusTextObjectFlirtDuelInfo": "ผู้เล่นแต่ละคนชมวัตถุที่ไม่มีชีวิตอย่างสร้างสรรค์และสนุกสนาน เช่น โคมไฟหรือเบาะ ทางกลุ่มจะโหวตการแสดงที่สนุกที่สุด",
+  "versusTextFloorRaceDuel": "การแข่งขันชั้น",
+  "versusTextFloorRaceDuelInfo": "บนพื้นที่ชัดเจนและปลอดภัย ทั้งคู่นอนราบโดยให้ขาชิดกันและมีแขนแนบลำตัว แข่งขันไปยังเส้นชัยใกล้เคียงโดยไม่ต้องยืน หยุดถ้าไม่สบายใจ",
+  "versusTextTeamsRepresentative": "แต่ละทีมเลือกตัวแทนเข้าแข่งขัน****",
+  "versusTextTeamsSelectRepresentative": "เลือกตัวแทนจากแต่ละทีม",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "ปกติ",
+  "impostorTextUndercover": "สายลับ",
+  "impostorTextImpostor": "ผู้แอบอ้าง",
+  "impostorTextSetUpGame": "ตั้งค่าเกม",
+  "impostorTextPlayerCount": "ผู้เล่น {count} คน",
+  "impostorTextRoleLimits": "ผู้แอบอ้าง: น้อยกว่าครึ่งอย่างเคร่งครัด ผู้แอบอ้างและสายลับรวมกัน: มีผู้เล่นมากที่สุดครึ่งหนึ่ง",
+  "impostorTextAtLeastThree": "ต้องมีผู้เล่นอย่างน้อย 3 คน",
+  "impostorTextImpostorCounter": "ผู้แอบอ้าง (ไม่มีคำพูด)",
+  "impostorTextUndercoverCounter": "สายลับ (คำที่คล้ายกัน)",
+  "impostorTextUndercoverInfo": "ผู้เล่นนอกเครื่องแบบมองเห็นคำอื่นและไม่รู้บทบาทของตน",
+  "impostorTextKeyWords": "คำสำคัญ",
+  "impostorTextKeyWordsInfo": "สูงสุดหนึ่งคำสำคัญสำหรับทุกๆ พลเรือนปกติสองคน (สูงสุดสามคำ) กระจายคำ: ผู้เล่นแต่ละคนจะได้รับไพ่เพียงใบเดียว",
+  "impostorTextSecretVoting": "การลงคะแนนลับ",
+  "impostorTextSecretVotingInfo": "ผู้เล่นแต่ละคนลงคะแนนเป็นการส่วนตัว",
+  "impostorTextMultipleRounds": "โหวตหลายรอบ",
+  "impostorTextMultipleRoundsInfo": "ทำซ้ำจนกว่าจะพบผู้แอบอ้างทั้งหมดหรือเท่ากับจำนวนผู้เล่นอื่นที่เหลืออยู่",
+  "impostorTextStartGame": "เริ่มเกม",
+  "impostorTextBeginDiscussion": "เริ่มการอภิปราย",
+  "impostorTextNextPlayer": "ผู้เล่นคนต่อไป",
+  "impostorTextPassTo": "ผ่านไป.",
+  "impostorTextSecretCard": "บัตรลับของคุณ",
+  "impostorTextHideCard": "ซ่อนการ์ด",
+  "impostorTextRevealCard": "เผยการ์ด",
+  "impostorTextImpostorCard": "คุณคือผู้แอบอ้าง อย่าให้ใครจับได้!",
+  "impostorTextRoundNumber": "รอบ {round}",
+  "impostorTextTimeToGiveClues": "ถึงเวลาให้เบาะแส!",
+  "impostorTextFirstToSpeak": "อันดับแรกที่จะพูด",
+  "impostorTextDescribeWords": "อธิบายคำศัพท์โดยไม่ต้องพูดโดยตรง ค้นหาว่าใครแกล้งทำเป็น",
+  "impostorTextStartSecretVoting": "เริ่มการลงคะแนนลับ",
+  "impostorTextManualVotingInfo": "ตัดสินใจว่าจะลงคะแนนเสียงด้วยตนเองอย่างไร แอปจะไม่รวบรวมคะแนนเหล่านั้น",
+  "impostorTextFinishRevealRoles": "เสร็จสิ้นและเปิดเผยบทบาท",
+  "impostorTextPassVoter": "ส่งต่ออุปกรณ์ให้กับผู้มีสิทธิเลือกตั้ง ไม่มีใครควรเห็นตัวเลือก",
+  "impostorTextShowCandidates": "แสดงผู้สมัคร",
+  "impostorTextChooseElimination": "เลือกคนที่จะกำจัด คุณไม่สามารถลงคะแนนให้ตัวเองได้",
+  "impostorTextConfirmVote": "ยืนยันการลงคะแนน",
+  "impostorTextVotingResults": "ผลการลงคะแนนเสียง",
+  "impostorTextVotesCount": "{count} โหวต",
+  "impostorTextVotingTie": "เสมอ : ไม่มีใครตกรอบ",
+  "impostorTextEliminatedPlayer": "ผู้เล่นที่ถูกคัดออก",
+  "impostorTextRoleValue": "บทบาท: {role}",
+  "impostorTextVoteAgain": "โหวตอีกครั้ง",
+  "impostorTextNextRound": "รอบต่อไป",
+  "impostorTextSeeFinalResult": "เห็นผลสุดท้าย",
+  "impostorTextAllImpostorsFound": "พบผู้แอบอ้างทั้งหมดแล้ว!",
+  "impostorTextImpostorsWin": "ผู้แอบอ้างเท่ากับหรือมากกว่าจำนวนผู้เล่นที่เหลือ",
+  "impostorTextVotingComplete": "การลงคะแนนเสียงเสร็จสมบูรณ์",
+  "impostorTextGameOver": "จบเกม",
+  "impostorTextEveryonesRoles": "บทบาทของทุกคน",
+  "impostorTextNewGame": "เกมใหม่",
+  "impostorTextStartError": "ไม่สามารถเริ่มเกมได้ ตรวจสอบการตั้งค่า",
+  "gameImpostor": "ผู้แอบอ้าง",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: ขั้นที่ {position} จากทั้งหมด {total}",
+  "versusTextBlackjack": "แบล็กแจ็ก",
+  "versusTextBlackjackInfo": "ผู้เล่นแต่ละคนได้รับไพ่สองใบ จะจั่วเพิ่มหรือหยุดก็ได้ ผู้ที่มีแต้มสูงสุดแต่ไม่เกิน 21 เป็นผู้ชนะ",
+  "versusTextBlackjackHit": "จั่วไพ่",
+  "versusTextBlackjackStand": "หยุด",
+  "versusTextDiceDuel": "ดวลลูกเต๋า",
+  "versusTextDiceDuelInfo": "ผู้เล่นแต่ละคนทอยลูกเต๋าหนึ่งครั้ง ใครได้แต้มสูงกว่าชนะ ถ้าเท่ากันเสมอ",
+  "versusTextDiceRoll": "ทอยลูกเต๋า",
+  "equiposMode": "ทีม",
+  "impostorTextHideBeforePass": "ซ่อนการ์ดก่อนผ่านเครื่อง",
+  "impostorTextTapCardPrivately": "แตะการ์ดเพื่อเปิดเผยเป็นการส่วนตัว",
+  "impostorTextTapToReveal": "แตะเพื่อเปิดเผย",
+  "achievementTitle_generic_impostor_played": "ผู้แอบอ้าง: ตกเป็นผู้ต้องสงสัย",
+  "achievementDescription_generic_impostor_played": "เล่นผู้แอบอ้างหนึ่งครั้ง",
+  "achievementTitle_generic_versus_played": "ดวล: การประลองครั้งแรก",
+  "achievementDescription_generic_versus_played": "เล่นโหมดดวลหนึ่งครั้ง",
+  "achievementTitle_impostor_100": "ผู้แอบอ้าง: เจ้าแห่งการหลอกลวง",
+  "achievementDescription_impostor_100": "ค้นพบคำของพลเมืองที่แตกต่างกัน 100 คำในเกมผู้แอบอ้าง",
+  "achievementTitle_impostor_all": "ผู้แอบอ้าง: ตำนาน",
+  "achievementDescription_impostor_all": "ค้นพบคำของพลเมืองทั้งหมดในเกมผู้แอบอ้าง",
+  "achievementTitle_halloween_jokers": "โจ๊กเกอร์ทั้งสี่แห่งวันสิ้นโลก",
+  "achievementDescription_halloween_jokers": "ค้นพบไพ่โจ๊กเกอร์ฮาโลวีนทั้งสี่ใบจากไพ่สองสำรับ",
+  "achievementTitle_christmas_list_switch": "คริสต์มาส: ย้ายรายชื่อ",
+  "achievementDescription_christmas_list_switch": "ย้ายผู้เล่นระหว่างรายชื่อเด็กดีและเด็กดื้อของซานต้าในช่วงคริสต์มาส",
+  "achievementTitle_easter_eggs": "อีสเตอร์: นักล่าไข่",
+  "achievementDescription_easter_eggs": "หาไข่อีสเตอร์ที่ซ่อนอยู่ให้ครบเจ็ดฟอง",
+  "achievementEasterEgg": "ไข่อีสเตอร์ที่ซ่อนอยู่",
+  "supportLicenses": "ดูสัญญาอนุญาต"
+}

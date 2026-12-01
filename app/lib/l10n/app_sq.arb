@@ -1,0 +1,571 @@
+{
+  "@@locale": "sq",
+  "enterName": "Të lutem, shkruaj një emër",
+  "duplicateName": "Ky emër ekziston tashmë",
+  "nameTooLong": "Emri nuk mund të ketë më shumë se 15 karaktere",
+  "gameYoNunca": "Unë kurrë nuk...",
+  "gameMostLikely": "Kush ka më shumë gjasa të...?",
+  "gameTerribleDecisions": "Vendime të tmerrshme",
+  "gameHorseRace": "Gara me kuaj",
+  "gameTruthDare": "E vërtetë apo sfidë",
+  "game321Drink": "3, 2, 1... Pi!",
+  "gameDrinkRoulette": "Ruleta e pijes",
+  "adultWarning": "Ky aplikacion përmban tema për të rritur dhe referenca ndaj alkoolit. Është vetëm për të rritur",
+  "addNamesHint": "Shto emra",
+  "add": "Shto",
+  "addNamesUnlockModes": "Shto lojtarë për të zhbllokuar më shumë mënyra loje, sfida dhe pyetje",
+  "discards": "Kartat e hedhura",
+  "empty": "Bosh",
+  "placeYourBets": "Vendosni bastet!",
+  "deck": "Kuverta",
+  "deckCards": "{count, plural, =0{0 letra} =1{1 letër} other{{count} letra}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Luaj përsëri",
+  "drawCard": "Tërhiq një letër",
+  "raceAboutToStart": "Gara po fillon!",
+  "betOnWinningHorse": "Vër bast te kali që mendon se do të fitojë",
+  "startRace": "Fillo garën",
+  "back": "Mbrapa",
+  "suitOros": "Monedha",
+  "suitCopas": "Kupa",
+  "suitEspadas": "Shpata",
+  "suitBastos": "Shkopinj",
+  "turnOf": "Radha e:",
+  "drinkForEachMissing": "Pi për secilën që të mungon",
+  "nextPlayer": "Lojtari tjetër",
+  "thoseWhoDidDrink": "Ata që e kanë bërë ose ua kanë bërë të tjerët, pinë! 🍻",
+  "yoNuncaUpper": "UNË KURRË NUK...",
+  "mostLikelyUpper": "KUSH KA MË SHUMË GJASA TË...?",
+  "whatDoYouPreferUpper": "CILËN DO TË ZGJIDHJE?",
+  "choose": "Zgjidh:",
+  "truthUpper": "E VËRTETË",
+  "dareUpper": "SFIDË",
+  "playersLabel": "Lojtarët:",
+  "nextChallenge": "Sfida tjetër",
+  "viewTeams": "Shiko ekipet",
+  "teams": "Ekipet",
+  "blueTeam": "Ekipi blu",
+  "redTeam": "Ekipi i kuq",
+  "managePlayers": "Menaxho lojtarët",
+  "managePlayersButton": "Menaxho lojtarët",
+  "playerNameHint": "Emri i lojtarit",
+  "currentPlayers": "Lojtarët aktualë ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Ndryshimet ruhen automatikisht",
+  "playersReady": "{count, plural, =1{1 lojtar gati} other{{count} lojtarë gati}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Rregull",
+  "cellChallengeTitle": "Sfidë",
+  "cellGeekQuestionTitle": "Pyetje geek",
+  "everyoneAnswers": "Përgjigjen të gjithë",
+  "selectedPlayerDrinks": "Lojtari i zgjedhur pi",
+  "truthTitle": "E vërtetë",
+  "everyoneFinishesDrink": "Të gjithë e mbarojnë pijen!",
+  "drinkTitle": "Pi!",
+  "cheers": "Gëzuar 🍻",
+  "drinkActionTitle": "Pije!",
+  "preferenceTitle": "Cilën do të zgjidhje?",
+  "preferenceExplanation": "Përgjigjen të gjithë, pakica pi",
+  "communistRoundContent": "RAUNDI KOMUNIST ☭: nëse një lojtar duhet të pijë, pinë të gjithë",
+  "communistRoundTitle": "RAUNDI KOMUNIST!",
+  "everyoneDrinks": "Të gjithë pinë!",
+  "cellLabel": "Katrori:",
+  "wait": "Prit...",
+  "tapDiceToRoll": "Prek zarin\npër ta hedhur",
+  "tapAnywhereToContinue": "Prek kudo për të vazhduar",
+  "cellNumber": "Katrori {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Nis kohëmatësin",
+  "secondsRemaining": "sekonda të mbetura",
+  "skipTimer": "Kalo kohëmatësin",
+  "timeUp": "Koha mbaroi!",
+  "continueButton": "Vazhdo",
+  "congratulations": "Urime!",
+  "playerWon": "{player} fitoi lojën",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Faleminderit që luajtët Wombo Combo!",
+  "noBetsYet": "Ende nuk ka baste",
+  "myBets": "Bastet e mia:",
+  "rouletteRed": "E kuqe",
+  "rouletteBlack": "E zezë",
+  "rouletteGreen": "E gjelbër",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Çift",
+  "rouletteOdd": "Tek",
+  "rouletteFirstDozen": "Dhjetëshja e parë",
+  "rouletteSecondDozen": "Dhjetëshja e dytë",
+  "rouletteThirdDozen": "Dhjetëshja e tretë",
+  "rouletteColumnOne": "Kolona 1",
+  "rouletteColumnTwo": "Kolona 2",
+  "rouletteColumnThree": "Kolona 3",
+  "roulettePayoutTwoToOne": "2 me 1",
+  "rouletteRedUpper": "E KUQE",
+  "rouletteBlackUpper": "E ZEZË",
+  "rouletteEvenUpper": "ÇIFT",
+  "rouletteOddUpper": "TEK",
+  "sipCount": "{count, plural, =1{1 gllënjkë} other{{count} gllënjka}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 gotë} other{{count} gota}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{FITON 1 GLLËNJKË PËR TA SHPËRNDARË} other{FITON {count} GLLËNJKA PËR T’I SHPËRNDARË}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{PI 1 GLLËNJKË} other{PI {count} GLLËNJKA}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{FITON 1 GOTË PËR TA SHPËRNDARË} other{FITON {count} GOTA PËR T’I SHPËRNDARË}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{PI 1 GOTË} other{PI {count} GOTA}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "PA NDRYSHIME",
+  "betCount": "{count, plural, =1{1 bast} other{{count} baste}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Lojtari i parë",
+  "previous": "I mëparshmi",
+  "lastPlayer": "Lojtari i fundit",
+  "next": "Tjetri",
+  "spinRoulette": "Rrotullo ruletën",
+  "rouletteResult": "Rezultati i ruletës",
+  "rouletteColorResult": "Ngjyra: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Prek për ta kaluar",
+  "homeWidgetFirstLaunch": "Hape aplikacionin një herë për të aktivizuar widget-in",
+  "bugReportTitle": "Raporto një gabim",
+  "bugReportTypeLabel": "Lloji i gabimit",
+  "bugReportCategoryTranslation": "Përkthim",
+  "bugReportCategoryFunctionality": "Funksionim",
+  "bugReportCategoryOther": "Tjetër",
+  "bugReportAdditionalInfoLabel": "Informacion shtesë",
+  "bugReportAdditionalInfoHint": "Çfarë ndodhi? Çfarë prisje të ndodhte?",
+  "bugReportDiagnosticsNote": "Të dhënat teknike të ekranit aktual përfshihen automatikisht. Emrat e lojtarëve nuk përfshihen.",
+  "bugReportSend": "Dërgo raportin",
+  "bugReportSending": "Duke dërguar…",
+  "bugReportSent": "Raporti u dërgua me sukses",
+  "bugReportSendFailedCopied": "Nuk u dërgua dot. Raporti u kopjua në kujtesën e fragmenteve.",
+  "bugReportSendFailed": "Raporti nuk u dërgua dot",
+  "supportOnlineProjects": "Mund të më ndihmosh t'i mbaj projektet e mia online!",
+  "supportOtherProjects": "Projekte të tjera",
+  "enableDarkMode": "Aktivizo modalitetin e errët",
+  "disableDarkMode": "Çaktivizo modalitetin e errët",
+  "fortuneWheel": "Rrota e fatit",
+  "achievementsTitle": "Arritjet",
+  "achievementsRefreshProgress": "Rifresko progresin",
+  "achievementsLoadError": "Përparimi nuk mund të ngarkohej.",
+  "achievementsCount": "{completed} nga {total} të shkyçura",
+  "achievementsUnlocked": "E shkyçur",
+  "achievementsLocked": "E mbyllur",
+  "achievementsPlayUnavailable": "Google Play Games është i padisponueshëm. Këtu mund t'i shikoni arritjet tuaja.",
+  "supportOpenLinkFailed": "Lidhja nuk mund të hapej.",
+  "supportProjectTooltip": "Mbështet projektin",
+  "privacyOptionsTooltip": "Opsionet e privatësisë",
+  "volumeTooltip": "Vëllimi",
+  "gameBoardNotConfigured": "Gabim: Bordi nuk është konfiguruar",
+  "webLoadGamesFailed": "Lojërat nuk mund të ngarkoheshin. Kontrolloni lidhjen tuaj.",
+  "appStartupFailed": "Nuk mund të fillonte Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rregullore",
+  "achievementDescription_wombo_combo_rulebook": "Zbuloni çdo rregull.",
+  "achievementTitle_team_challenge_champion": "Kampioni i sfidës së ekipit",
+  "achievementDescription_team_challenge_champion": "Zbuloni çdo sfidë ekipore.",
+  "achievementTitle_terrible_decisions_expert": "Ekspert i vendimeve të tmerrshme",
+  "achievementDescription_terrible_decisions_expert": "Zbuloni çdo vendim të tmerrshëm.",
+  "achievementTitle_truth_seeker": "E vërteta ose guximi: Kërkuesi i së vërtetës",
+  "achievementDescription_truth_seeker": "Zbuloni çdo të vërtetë.",
+  "achievementTitle_wombo_combo_geek": "Eksperti i Wombo Combo",
+  "achievementDescription_wombo_combo_geek": "Zbuloni çdo pyetje geek.",
+  "achievementTitle_most_likely_legend": "Legjenda me shumë gjasa",
+  "achievementDescription_most_likely_legend": "Zbuloni çdo kërkesë më të mundshme.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Nga poshtë lart",
+  "achievementDescription_wombo_combo_bottoms_up": "Zbuloni çdo kërkesë për pije.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Kampion",
+  "achievementDescription_wombo_combo_champion": "Përfundoni një lojë Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Ruletë: Vendosni bastet tuaja",
+  "achievementDescription_roulette_place_your_bets": "Luaj një herë ruletë.",
+  "achievementTitle_roulette_master_of_gambling": "Ruletë: Mjeshtër i lojërave të fatit",
+  "achievementDescription_roulette_master_of_gambling": "Fitoni një bast ruletë në zero.",
+  "achievementTitle_daredevil_100": "E vërtetë apo sfidë: Guximtari",
+  "achievementDescription_daredevil_100": "Zbuloni 100 guxim.",
+  "achievementTitle_daredevil_all": "E vërtetë apo sfidë: Guximtari II",
+  "achievementDescription_daredevil_all": "Zbuloni çdo guxim.",
+  "achievementTitle_countdown_100": "3 2 1 Pije: Fillestar",
+  "achievementDescription_countdown_100": "Zbuloni 100 kërkesa për numërimin mbrapsht.",
+  "achievementTitle_countdown_300": "3 2 1 Pije: Ekspert",
+  "achievementDescription_countdown_300": "Zbuloni 300 kërkesa për numërimin mbrapsht.",
+  "achievementTitle_countdown_all": "3 2 1 Pije: Legjenda",
+  "achievementDescription_countdown_all": "Zbuloni çdo kërkesë numërimi mbrapsht.",
+  "achievementTitle_never_100": "Unë kurrë nuk kam: Fillestar",
+  "achievementDescription_never_100": "Zbuloni 100 kërkesat e \"Unë kurrë nuk kam\".",
+  "achievementTitle_never_300": "Unë kurrë nuk kam: Lojtar i rregullt",
+  "achievementDescription_never_300": "Zbuloni 300 kërkesat \"Unë kurrë nuk kam\".",
+  "achievementTitle_never_500": "Unë kurrë nuk kam: Ekspert",
+  "achievementDescription_never_500": "Zbuloni 500 kërkesat e \"Unë kurrë nuk kam\".",
+  "achievementTitle_never_all": "Unë kurrë nuk kam: Legjenda",
+  "achievementDescription_never_all": "Zbuloni çdo kërkesë \"Unë kurrë nuk kam\".",
+  "achievementTitle_horse_race_played": "Gara me kuaj: Linja e nisjes",
+  "achievementDescription_horse_race_played": "Filloni një garë kuajsh.",
+  "achievementTitle_horse_race_four_suits": "Gara me kuaj: Katër kostume",
+  "achievementDescription_horse_race_four_suits": "Fito me secilën nga katër kostumet.",
+  "achievementTitle_generic_never_played": "Unë kurrë nuk kam: Raundi i parë",
+  "achievementDescription_generic_never_played": "Luaj Unë kurrë nuk kam.",
+  "achievementTitle_generic_most_likely_played": "Më shumë gjasa: Zgjedhja e parë",
+  "achievementDescription_generic_most_likely_played": "Luaj me shumë gjasa.",
+  "achievementTitle_generic_terrible_played": "Vendime të tmerrshme: Zgjedhje e vështirë",
+  "achievementDescription_generic_terrible_played": "Luaj Vendimet e tmerrshme.",
+  "achievementTitle_generic_truth_dare_played": "E vërteta ose guximi: Lëvizja juaj",
+  "achievementDescription_generic_truth_dare_played": "Luaj të vërtetën ose guximin.",
+  "achievementTitle_generic_321_played": "3 2 1 Pije: Nisi numërimi mbrapsht",
+  "achievementDescription_generic_321_played": "Luaj 3 2 1.",
+  "achievementTitle_generic_teams_played": "Sfidat e ekipit: Lojtar i ekipit",
+  "achievementDescription_generic_teams_played": "Luaj Sfidat e ekipit.",
+  "achievementTitle_generic_all_played": "Explorer Mode Party",
+  "achievementDescription_generic_all_played": "Eksploro të gjitha mënyrat e lojës.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "kundrejt",
+  "versusTextStart": "Filloni",
+  "versusTextBetPrompt": "Kush mendoni se do të fitojë? Vendosni bastet tuaja!",
+  "versusTextTicTacToeInfo": "Merr me radhë. Bëni një rresht me tre për të fituar.",
+  "versusTextCell": "Sheshi",
+  "versusTextEmptyCell": "bosh",
+  "versusTextCard": "Kartelë",
+  "versusTextFaceDown": "fytyrën poshtë",
+  "versusTextMatched": "përputhen",
+  "versusTextHeart": "zemra",
+  "versusTextCoin": "monedhë",
+  "versusTextDiamond": "diamanti",
+  "versusTextClover": "tërfili",
+  "versusTextCrown": "kurorë",
+  "versusTextSpade": "lopatë",
+  "versusTextUp": "Lart",
+  "versusTextDown": "Poshtë",
+  "versusTextPongField": "Portret Pong. Rrëshqitni lopën e sipërme ose të poshtme horizontalisht.",
+  "versusTextRockPaper": "Shkëmb, letër, gërshërë",
+  "versusTextOddsEvens": "Shanset apo çiftet",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "Retro Pong",
+  "versusTextMemory": "Kujtesa",
+  "versusTextThumbWar": "Lufta e gishtit të madh",
+  "versusTextStaring": "Konkursi i ndezur",
+  "versusTextHighFive": "Duel refleks",
+  "versusTextRockPaperInfo": "Në tre, të dyja tregojnë shkëmb, letër ose gërshërë. Më e mira nga tre fitoret.",
+  "versusTextOddsEvensInfo": "Zgjidhni tek ose çift, pastaj secili tregon 0 deri në 5 gishta në të njëjtën kohë. Shtojini ato për të gjetur fituesin.",
+  "versusTextThumbWarInfo": "Mbyllni duart dhe përpiquni të kapni gishtin e madh të lojtarit tjetër për tre sekonda.",
+  "versusTextStaringInfo": "Shikoni njëri-tjetrin në sy. I pari që mbyll sytë ose qesh humbet.",
+  "versusTextHighFiveInfo": "Ngrini duart tuaja. Përpiquni të prekni dorën e lojtarit tjetër përpara se ta tërheqin atë. Ndërroni rolet pas çdo përpjekjeje.",
+  "versusTextTurn": "Kthesë:",
+  "versusTextWins": "fiton!",
+  "versusTextDraw": "Vizatoni!",
+  "versusTextMemoryInfo": "Gjeni çifte që përputhen. Një ndeshje të jep një kthesë tjetër.",
+  "versusTextPongInfo": "Çdo lojtar kontrollon vozitën në fund të telefonit. I pari deri në 3 pikë fiton.",
+  "versusTextAgain": "Luaj përsëri",
+  "versusTextAtLeastTwo": "Shtoni të paktën dy lojtarë për të luajtur Versus.",
+  "versusTextClose": "Mbylle",
+  "versusTextLeft": "Majtas",
+  "versusTextRight": "E drejta",
+  "versusTextPoker": "Poker 5-Draw Card",
+  "versusTextPokerIntro": "Çdo lojtar merr pesë letra dhe mund të zëvendësojë deri në tre. Dora më e mirë fiton. Kaloni telefonin midis kthesave.",
+  "versusTextPokerPass": "Kalojeni telefonin te luajtësi i emërtuar. Vetëm ata duhet të zbulojnë dorën e tyre.",
+  "versusTextPokerReveal": "Zbuloni kartat e mia",
+  "versusTextPokerSelection": "Zgjidhni deri në tre letra për t'i zëvendësuar, ose mbani të pesë.",
+  "versusTextPokerDraw": "Konfirmo dorën",
+  "versusTextCardRank": "gradë",
+  "versusTextAssetError": "Imazhet e kartës nuk mund të ngarkohen.",
+  "versusTextWanted": "Në kërkim",
+  "versusTextWantedInfo": "Gjeni 3 ikonat që përputhen midis 35 imazheve në lëvizje në fushën tuaj. I pari për të gjetur të 3 fitoret. Pas 20 sekondash, fiton rezultati më i lartë; pikët e barabarta janë barazim.",
+  "versusTextWantedFind": "Gjeni",
+  "versusTextWantedItem": "Imazhi në lëvizje",
+  "versusTextArmWrestle": "Mundje krahu",
+  "versusTextArmWrestleInfo": "Vendosni bërrylat në një tavolinë të qëndrueshme, shtrëngoni duart dhe përpiquni të ulni dorën e lojtarit tjetër. Ndalo menjëherë nëse dhemb.",
+  "versusTextTapRace": "Prekni sprint",
+  "versusTextTapRaceInfo": "Të dy lojtarët prekin butonin e tyre sa më shpejt që të jetë e mundur për 10 sekonda. Rezultati më i lartë fiton.",
+  "versusTextTap": "TAP!",
+  "versusTextTrafficLight": "Semafori",
+  "versusTextTrafficLightInfo": "Prisni për të gjelbër, më pas prekni butonin tuaj. Një trokitje ndërsa e kuqe është një fillim i gabuar dhe humbet. Reagimi më i shpejtë fiton.",
+  "versusTextLightWait": "PRIT",
+  "versusTextLightNow": "SHKO!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightFalseStart": "Fillimi i rremë",
+  "versusTextLightNoReaction": "Asnjë reagim",
+  "versusTextLightFinished": "Përfunduar",
+  "versusTextPerfectTimer": "Kronometër perfekt",
+  "versusTextPerfectTimerInfo": "Çdo lojtar përpiqet fshehurazi të ndalojë një kohëmatës në saktësisht 5.000 sekonda. Kaloni telefonin midis kthesave. Më i afërti fiton.",
+  "versusTextClockPass": "Kaloni telefonin te",
+  "versusTextClockStart": "Nis kohëmatësin",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Synimi: 5000 s",
+  "versusTextClockRunning": "Koha është e fshehur. Ndaloni sa më afër që të jetë e mundur deri në pesë sekonda.",
+  "versusTextDanceDuel": "Beteja e vallëzimit",
+  "versusTextDanceDuelInfo": "Të dy kërcejnë për 20 sekonda me një këngë ose ritëm të zgjedhur nga grupi. Të gjithë të tjerët zgjedhin fituesin.",
+  "versusTextHigherLower": "Më e lartë apo më e ulët",
+  "versusTextHigherLowerInfo": "Merr radhën me telefonin. Çdo lojtar parashikon nëse letra tjetër do të jetë më e lartë apo më e ulët, pesë herë. Asi është më i larti; parashikimet më të sakta fitojnë.",
+  "versusTextHigher": "Më e lartë",
+  "versusTextLower": "Më e ulët",
+  "versusTextHigherPass": "Kaloni telefonin te",
+  "versusTextHigherReady": "Trego kartën time",
+  "versusTextHigherProgress": "Parashikimi",
+  "versusTextHigherCorrect": "E sakte!",
+  "versusTextHigherWrong": "Jo mjaft!",
+  "versusTextHigherContinue": "Karta tjetër",
+  "versusTextCardMatch": "Kartat që përputhen",
+  "versusTextCardMatchInfo": "Shikoni dy letrat për 20 sekonda. Kur të dyja tregojnë të njëjtën vlerë, trokitni lehtë mbi butonin tuaj përpara luajtësit tjetër. Një goditje e parë e saktë fiton 1 pikë; Prekja kur vlerat ndryshojnë kushton 1 pikë. Fiton rezultati më i lartë.",
+  "versusTextCardMatchTap": "NDESHJE!",
+  "versusTextCardMatchRound": "Çift",
+  "versusTextCardMatchCorrect": "E sakte! +1",
+  "versusTextCardMatchFalse": "Gabim! -1",
+  "versusTextPrecision": "Preciziteti",
+  "versusTextPrecisionInfo": "Të dy lojtarët ndalojnë shenjën e tyre lëvizëse sa më afër qendrës që të jetë e mundur. Ju keni 3 përpjekje secila dhe 15 sekonda në total. Çdo përpjekje fiton deri në 100 pikë; fiton totali më i lartë.",
+  "versusTextPrecisionPoints": "pikë",
+  "versusTextPrecisionTarget": "Ndaloni shënuesin lëvizës në qendër",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionLast": "Përpjekja e fundit",
+  "versusTextPrecisionAttempt": "Përpjekje",
+  "versusTextFashionShow": "Duel në pasarelë",
+  "versusTextFashionShowInfo": "Ecni me radhë në pistën tuaj më origjinale. Secili prej jush ka deri në 20 sekonda. Grupi voton për pasarelen më të mirë.",
+  "versusTextSquatDuel": "Duel Squat",
+  "versusTextSquatDuelInfo": "Të dy bëjnë sa më shumë mbledhje të kontrolluara në 20 sekonda. Numëroni vetëm mbledhjet e përfunduara siç duhet; numri më i madh fiton. Ndalo nëse ndjen dhimbje.",
+  "versusTextPushUpDuel": "Duel push-up",
+  "versusTextPushUpDuelInfo": "Të dy bëjnë sa më shumë shtytje të kontrolluara në 20 sekonda. Numëroni vetëm përsëritjet e përfunduara siç duhet; numri më i madh fiton. Ndalo nëse ndjen dhimbje.",
+  "versusTextJokeDuel": "Duel shaka e keqe",
+  "versusTextJokeDuelInfo": "Thoni me radhë shaka pa qeshur. Lojtari i parë që qesh humbet. Nëse asnjëri nuk qesh, grupi zgjedh më qesharakën.",
+  "versusTextFlexibilityDuel": "Duel fleksibiliteti",
+  "versusTextFlexibilityDuelInfo": "Qëndroni me gjunjë të drejtë dhe përpiquni të prekni gishtat e këmbëve. Lojtari që arrin më larg pa i përkulur gjunjët fiton. Mos e detyroni shtrirjen.",
+  "versusTextParanormalStoryDuel": "Histori paranormale",
+  "versusTextParanormalStoryDuelInfo": "Secili lojtar ndan historinë e tij më të çuditshme paranormale ose misterioze. Grupi voton për historinë më mbresëlënëse.",
+  "versusTextTwerkDuel": "Duel Twerk",
+  "versusTextTwerkDuelInfo": "Të dy lojtarët kryejnë një kërcim të shkurtër twerk. Grupi voton për performancën më origjinale; bashkimi është fakultativ.",
+  "versusTextObjectFlirtDuel": "Duel sharmi objekti",
+  "versusTextObjectFlirtDuelInfo": "Çdo lojtar i bën një kompliment lozonjare dhe krijuese një objekti të pajetë, të tillë si një llambë ose jastëk. Grupi voton për performancën më qesharake.",
+  "versusTextFloorRaceDuel": "Garë në dysheme",
+  "versusTextFloorRaceDuelInfo": "Në një dysheme të pastër dhe të sigurt, të dy shtrihuni me këmbët së bashku dhe krahët pranë trupit. Garoni në një vijë fundi të rënë dakord aty pranë pa qëndruar në këmbë. Ndalo nëse është e pakëndshme.",
+  "versusTextTeamsRepresentative": "Çdo ekip zgjedh një përfaqësues për të konkurruar në ****",
+  "versusTextTeamsSelectRepresentative": "Zgjidhni një përfaqësues nga çdo ekip",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "E rregullt",
+  "impostorTextUndercover": "I fshehtë",
+  "impostorTextImpostor": "Mashtrues",
+  "impostorTextSetUpGame": "Vendosni lojën",
+  "impostorTextPlayerCount": "{count} lojtarë",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRoleLimits": "Mashtruesit: rreptësisht më pak se gjysma. Mashtruesit dhe të fshehtë të kombinuar: më së shumti gjysma e lojtarëve.",
+  "impostorTextAtLeastThree": "Kërkohen të paktën 3 lojtarë.",
+  "impostorTextImpostorCounter": "Mashtruesit (pa fjalë)",
+  "impostorTextUndercoverCounter": "E fshehtë (fjalë e ngjashme)",
+  "impostorTextUndercoverInfo": "Lojtari i fshehtë sheh një fjalë tjetër dhe nuk e di rolin e tyre.",
+  "impostorTextKeyWords": "Fjalë kyçe",
+  "impostorTextKeyWordsInfo": "Maksimumi një fjalë kyçe për çdo dy civilë të rregullt (deri në tre). Fjalët shpërndahen: çdo lojtar merr vetëm një kartë.",
+  "impostorTextSecretVoting": "Votimi i fshehtë",
+  "impostorTextSecretVotingInfo": "Secili lojtar voton privatisht.",
+  "impostorTextMultipleRounds": "Raunde të shumta votimi",
+  "impostorTextMultipleRoundsInfo": "Përsëriteni derisa të gjenden të gjithë mashtruesit ose të barazojnë numrin e lojtarëve të tjerë të mbetur.",
+  "impostorTextStartGame": "Filloni lojën",
+  "impostorTextBeginDiscussion": "Filloni diskutimin",
+  "impostorTextNextPlayer": "Lojtari i radhës",
+  "impostorTextPassTo": "Kaloni në",
+  "impostorTextSecretCard": "Karta juaj sekrete",
+  "impostorTextHideCard": "Fshih kartën",
+  "impostorTextRevealCard": "Zbulo kartën",
+  "impostorTextImpostorCard": "Ti je mashtruesi. Sillu sikur të ishe njëri prej tyre!",
+  "impostorTextRoundNumber": "Rrumbullak {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextTimeToGiveClues": "Koha për të dhënë të dhëna!",
+  "impostorTextFirstToSpeak": "I pari për të folur",
+  "impostorTextDescribeWords": "Përshkruani fjalët pa i thënë drejtpërdrejt. Zbuloni se kush pretendon.",
+  "impostorTextStartSecretVoting": "Filloni votimin e fshehtë",
+  "impostorTextManualVotingInfo": "Vendosni vetë se si të votoni. Aplikacioni nuk do t'i mbledhë ato vota.",
+  "impostorTextFinishRevealRoles": "Përfundoni dhe zbuloni rolet",
+  "impostorTextPassVoter": "Kalojeni pajisjen tek votuesi. Askush tjetër nuk duhet ta shohë zgjedhjen.",
+  "impostorTextShowCandidates": "Trego kandidatët",
+  "impostorTextChooseElimination": "Zgjidhni kë të eliminoni. Ju nuk mund të votoni për veten tuaj.",
+  "impostorTextConfirmVote": "Konfirmo votën",
+  "impostorTextVotingResults": "Rezultatet e votimit",
+  "impostorTextVotesCount": "{count} vota",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingTie": "Kravatë: askush nuk eliminohet.",
+  "impostorTextEliminatedPlayer": "Lojtar i eliminuar",
+  "impostorTextRoleValue": "Roli: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextVoteAgain": "Votoni sërish",
+  "impostorTextNextRound": "Raundi tjetër",
+  "impostorTextSeeFinalResult": "Shihni rezultatin përfundimtar",
+  "impostorTextAllImpostorsFound": "Të gjithë mashtruesit u gjetën!",
+  "impostorTextImpostorsWin": "Mashtruesit janë të barabartë ose më të mëdhenj se lojtarët e mbetur.",
+  "impostorTextVotingComplete": "Votimi ka përfunduar.",
+  "impostorTextGameOver": "Loja ka mbaruar",
+  "impostorTextEveryonesRoles": "Rolet e të gjithëve",
+  "impostorTextNewGame": "Lojë e re",
+  "impostorTextStartError": "Nuk mund të fillonte lojën. Kontrolloni cilësimet.",
+  "gameImpostor": "Mashtrues",
+  "horseRaceProgressA11y": "{suit}: etapa {position} nga {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Çdo lojtar merr dy letra. Mund të marrë letra të tjera ose të ndalet. Fiton shuma më e lartë pa kaluar 21.",
+  "versusTextBlackjackHit": "Merr letër",
+  "versusTextBlackjackStand": "Ndalo",
+  "versusTextDiceDuel": "Duel me zare",
+  "versusTextDiceDuelInfo": "Çdo lojtar hedh një zar. Numri më i madh fiton; numrat e barabartë japin barazim.",
+  "versusTextDiceRoll": "Hidh zarin",
+  "equiposMode": "Ekipet",
+  "impostorTextHideBeforePass": "Fshehni kartën përpara se të kaloni pajisjen.",
+  "impostorTextTapCardPrivately": "Prekni kartën për ta zbuluar privatisht.",
+  "impostorTextTapToReveal": "Trokit për të zbuluar",
+  "achievementTitle_generic_impostor_played": "Mashtruesi: Nën dyshim",
+  "achievementDescription_generic_impostor_played": "Luaj Mashtruesin një herë.",
+  "achievementTitle_generic_versus_played": "Duel: Përballja e parë",
+  "achievementDescription_generic_versus_played": "Luaj Duelin një herë.",
+  "achievementTitle_impostor_100": "Mashtruesi: Mjeshtër i mashtrimit",
+  "achievementDescription_impostor_100": "Zbulo 100 fjalë të ndryshme të civilëve në Mashtruesi.",
+  "achievementTitle_impostor_all": "Mashtruesi: Legjendë",
+  "achievementDescription_impostor_all": "Zbulo të gjitha fjalët e civilëve në Mashtruesi.",
+  "achievementTitle_halloween_jokers": "Katër xholat e Apokalipsit",
+  "achievementDescription_halloween_jokers": "Zbulo të katër xholat e Halloween-it nga të dyja kuvertat.",
+  "achievementTitle_christmas_list_switch": "Krishtlindje: Nga një listë në tjetrën",
+  "achievementDescription_christmas_list_switch": "Gjatë Krishtlindjeve, kalo një lojtar mes listave të fëmijëve të mirë dhe të prapë të Babagjyshit.",
+  "achievementTitle_easter_eggs": "Pashkë: Gjuetari i vezëve",
+  "achievementDescription_easter_eggs": "Gjej të shtatë vezët e fshehura të Pashkëve.",
+  "achievementEasterEgg": "Vezë e fshehur e Pashkëve",
+  "supportLicenses": "Shiko licencat"
+}

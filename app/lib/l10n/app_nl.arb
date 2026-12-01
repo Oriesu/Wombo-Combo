@@ -1,0 +1,571 @@
+{
+  "@@locale": "nl",
+  "enterName": "Voer een naam in",
+  "duplicateName": "Deze naam bestaat al",
+  "nameTooLong": "De naam mag niet langer zijn dan 15 tekens",
+  "gameYoNunca": "Ik heb nog nooit",
+  "gameMostLikely": "Wie zou het meest waarschijnlijk...?",
+  "gameTerribleDecisions": "Vreselijke Beslissingen",
+  "gameHorseRace": "Paardenrace",
+  "gameTruthDare": "Waarheid of uitdaging",
+  "game321Drink": "3, 2, 1... Drink!",
+  "gameDrinkRoulette": "Drinkroulette",
+  "adultWarning": "Deze app bevat volwassen thema's en verwijzingen naar alcohol. Alleen bedoeld voor volwassenen",
+  "addNamesHint": "Namen toevoegen",
+  "add": "Toevoegen",
+  "addNamesUnlockModes": "Voeg spelers toe om meer spelmodi, uitdagingen en vragen te ontgrendelen",
+  "discards": "Aflegstapel",
+  "empty": "Leeg",
+  "placeYourBets": "Plaats jullie inzetten!",
+  "deck": "Stapel",
+  "deckCards": "{count, plural, =0{0 kaarten} =1{1 kaart} other{{count} kaarten}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Opnieuw Spelen",
+  "drawCard": "Kaart Trekken",
+  "raceAboutToStart": "De race gaat beginnen!",
+  "betOnWinningHorse": "Zet in op het paard waarvan je denkt dat het wint",
+  "startRace": "Race starten",
+  "back": "Terug",
+  "suitOros": "Munten",
+  "suitCopas": "Bekers",
+  "suitEspadas": "Zwaarden",
+  "suitBastos": "Staven",
+  "turnOf": "Beurt van:",
+  "drinkForEachMissing": "Drink voor elk ontbrekend antwoord",
+  "nextPlayer": "Volgende Speler",
+  "thoseWhoDidDrink": "Wie het heeft gedaan of bij wie het is gedaan, drinkt! 🍻",
+  "yoNuncaUpper": "IK HEB NOG NOOIT",
+  "mostLikelyUpper": "WIE ZOU HET MEEST WAARSCHIJNLIJK...?",
+  "whatDoYouPreferUpper": "WAT HEB JE LIEVER?",
+  "choose": "Kies:",
+  "truthUpper": "WAARHEID",
+  "dareUpper": "UITDAGING",
+  "playersLabel": "Spelers:",
+  "nextChallenge": "Volgende Opdracht",
+  "viewTeams": "Teams Bekijken",
+  "teams": "Teams",
+  "blueTeam": "Blauw Team",
+  "redTeam": "Rood Team",
+  "managePlayers": "Spelers Beheren",
+  "managePlayersButton": "Spelers Beheren",
+  "playerNameHint": "Naam van de speler",
+  "currentPlayers": "Huidige Spelers ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Wijzigingen worden automatisch opgeslagen",
+  "playersReady": "{count, plural, =1{1 speler klaar} other{{count} spelers klaar}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Regel",
+  "cellChallengeTitle": "Opdracht",
+  "cellGeekQuestionTitle": "Geekvraag",
+  "everyoneAnswers": "Iedereen antwoordt",
+  "selectedPlayerDrinks": "De gekozen speler drinkt",
+  "truthTitle": "Waarheid",
+  "everyoneFinishesDrink": "Iedereen drinkt zijn glas leeg!",
+  "drinkTitle": "Drankje!",
+  "cheers": "Proost 🍻",
+  "drinkActionTitle": "Drinken!",
+  "preferenceTitle": "Wat heb je liever?",
+  "preferenceExplanation": "Iedereen antwoordt, de minderheid drinkt",
+  "communistRoundContent": "COMMUNISTISCHE RONDE ☭, als één speler moet drinken, drinkt iedereen",
+  "communistRoundTitle": "COMMUNISTISCHE RONDE!",
+  "everyoneDrinks": "Iedereen drinkt!",
+  "cellLabel": "Vak:",
+  "wait": "Wacht...",
+  "tapDiceToRoll": "Tik op de dobbelsteen\nom te gooien",
+  "tapAnywhereToContinue": "Tik ergens om door te gaan",
+  "cellNumber": "Vak {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Timer Starten",
+  "secondsRemaining": "seconden resterend",
+  "skipTimer": "Timer Overslaan",
+  "timeUp": "Tijd is om!",
+  "continueButton": "Doorgaan",
+  "congratulations": "Gefeliciteerd!",
+  "playerWon": "{player} heeft het spel gewonnen",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Bedankt voor het spelen van Wombo Combo!",
+  "noBetsYet": "Nog geen inzetten",
+  "myBets": "Mijn Inzetten:",
+  "rouletteRed": "Rood",
+  "rouletteBlack": "Zwart",
+  "rouletteGreen": "Groen",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Even",
+  "rouletteOdd": "Oneven",
+  "rouletteFirstDozen": "1e dozijn",
+  "rouletteSecondDozen": "2e dozijn",
+  "rouletteThirdDozen": "3e dozijn",
+  "rouletteColumnOne": "Kolom 1",
+  "rouletteColumnTwo": "Kolom 2",
+  "rouletteColumnThree": "Kolom 3",
+  "roulettePayoutTwoToOne": "2 tegen 1",
+  "rouletteRedUpper": "ROOD",
+  "rouletteBlackUpper": "ZWART",
+  "rouletteEvenUpper": "EVEN",
+  "rouletteOddUpper": "ONEVEN",
+  "sipCount": "{count, plural, =1{1 slok} other{{count} slokken}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} glazen}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WINT 1 SLOK OM UIT TE DELEN} other{WINT {count} SLOKKEN OM UIT TE DELEN}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{DRINK 1 SLOK} other{DRINK {count} SLOKKEN}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, =1{WINT 1 GLAS OM UIT TE DELEN} other{WINT {count} GLAZEN OM UIT TE DELEN}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, =1{DRINK 1 GLAS} other{DRINK {count} GLAZEN}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "GEEN WIJZIGINGEN",
+  "betCount": "{count, plural, =1{1 inzet} other{{count} inzetten}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Eerste Speler",
+  "previous": "Vorige",
+  "lastPlayer": "Laatste Speler",
+  "next": "Volgende",
+  "spinRoulette": "Roulette Draaien",
+  "rouletteResult": "Rouletteresultaat",
+  "rouletteColorResult": "Kleur: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Tik om over te slaan",
+  "homeWidgetFirstLaunch": "Open de app één keer om de widget te activeren",
+  "bugReportTitle": "Een fout melden",
+  "bugReportTypeLabel": "Fouttype",
+  "bugReportCategoryTranslation": "Vertaling",
+  "bugReportCategoryFunctionality": "Werking",
+  "bugReportCategoryOther": "Overig",
+  "bugReportAdditionalInfoLabel": "Aanvullende informatie",
+  "bugReportAdditionalInfoHint": "Wat is er gebeurd? Wat had je verwacht dat er zou gebeuren?",
+  "bugReportDiagnosticsNote": "Technische gegevens van het huidige scherm worden automatisch toegevoegd. Namen van spelers worden niet toegevoegd.",
+  "bugReportSend": "Rapport verzenden",
+  "bugReportSending": "Verzenden…",
+  "bugReportSent": "Rapport succesvol verzonden",
+  "bugReportSendFailedCopied": "Verzenden mislukt. Het rapport is naar het klembord gekopieerd.",
+  "bugReportSendFailed": "Rapport kon niet worden verzonden",
+  "supportOnlineProjects": "Je kunt me helpen mijn projecten online te houden!",
+  "supportOtherProjects": "Andere projecten",
+  "enableDarkMode": "Donkere modus inschakelen",
+  "disableDarkMode": "Donkere modus uitschakelen",
+  "fortuneWheel": "Rad van Fortuin",
+  "achievementsTitle": "Prestaties",
+  "achievementsRefreshProgress": "Vernieuw de voortgang",
+  "achievementsLoadError": "Kan de voortgang niet laden.",
+  "achievementsCount": "{completed} van {total} prestaties ontgrendeld",
+  "achievementsUnlocked": "Ontgrendeld",
+  "achievementsLocked": "Vergrendeld",
+  "achievementsPlayUnavailable": "Google Play Games is niet beschikbaar. Hier kunt u uw prestaties bekijken.",
+  "supportOpenLinkFailed": "Kon de link niet openen.",
+  "supportProjectTooltip": "Steun het project",
+  "privacyOptionsTooltip": "Privacy-opties",
+  "volumeTooltip": "Volume",
+  "gameBoardNotConfigured": "Fout: Kaart niet geconfigureerd",
+  "webLoadGamesFailed": "Kan games niet laden. Controleer uw verbinding.",
+  "appStartupFailed": "Kan Wombo Combo.\n{error} niet starten",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regelboek",
+  "achievementDescription_wombo_combo_rulebook": "Ontdek elke regel.",
+  "achievementTitle_team_challenge_champion": "Kampioen teamuitdaging",
+  "achievementDescription_team_challenge_champion": "Ontdek elke teamuitdaging.",
+  "achievementTitle_terrible_decisions_expert": "Vreselijke beslissingen-expert",
+  "achievementDescription_terrible_decisions_expert": "Ontdek elke vreselijke beslissing.",
+  "achievementTitle_truth_seeker": "Waarheid of durf: waarheidszoeker",
+  "achievementDescription_truth_seeker": "Ontdek elke waarheid.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo-kenner",
+  "achievementDescription_wombo_combo_geek": "Ontdek elke nerdvraag.",
+  "achievementTitle_most_likely_legend": "Meest waarschijnlijke legende",
+  "achievementDescription_most_likely_legend": "Ontdek alle stellingen van Wie zou het meest waarschijnlijk...?",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Van onderop",
+  "achievementDescription_wombo_combo_bottoms_up": "Ontdek elke drinkprompt.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Kampioen",
+  "achievementDescription_wombo_combo_champion": "Voltooi een spel Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Roulette: plaats uw weddenschappen",
+  "achievementDescription_roulette_place_your_bets": "Speel een keer roulette.",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Meester van het gokken",
+  "achievementDescription_roulette_master_of_gambling": "Win een roulette-inzet op nul.",
+  "achievementTitle_daredevil_100": "Waarheid of uitdaging: waaghals",
+  "achievementDescription_daredevil_100": "Ontdek 100 uitdagingen.",
+  "achievementTitle_daredevil_all": "Waarheid of uitdaging: waaghals II",
+  "achievementDescription_daredevil_all": "Ontdek elke uitdaging.",
+  "achievementTitle_countdown_100": "3 2 1 Drankje: beginner",
+  "achievementDescription_countdown_100": "Ontdek 100 aftelprompts.",
+  "achievementTitle_countdown_300": "3 2 1 Drank: Expert",
+  "achievementDescription_countdown_300": "Ontdek 300 aftelprompts.",
+  "achievementTitle_countdown_all": "3 2 1 Drank: Legende",
+  "achievementDescription_countdown_all": "Ontdek elke aftelprompt.",
+  "achievementTitle_never_100": "Nooit heb ik ooit: beginner",
+  "achievementDescription_never_100": "Ontdek 100 stellingen van Ik heb nog nooit.",
+  "achievementTitle_never_300": "Nooit heb ik ooit: Regelmatig",
+  "achievementDescription_never_300": "Ontdek 300 stellingen van Ik heb nog nooit.",
+  "achievementTitle_never_500": "Nooit heb ik ooit: expert",
+  "achievementDescription_never_500": "Ontdek 500 stellingen van Ik heb nog nooit.",
+  "achievementTitle_never_all": "Nooit heb ik ooit: Legende",
+  "achievementDescription_never_all": "Ontdek alle stellingen van Ik heb nog nooit.",
+  "achievementTitle_horse_race_played": "Paardenrace: startlijn",
+  "achievementDescription_horse_race_played": "Begin een paardenrace.",
+  "achievementTitle_horse_race_four_suits": "Paardenrace: vier kleuren",
+  "achievementDescription_horse_race_four_suits": "Win met elk van de vier kleuren.",
+  "achievementTitle_generic_never_played": "Nooit heb ik ooit: eerste ronde",
+  "achievementDescription_generic_never_played": "Speel Nooit heb ik ooit.",
+  "achievementTitle_generic_most_likely_played": "Hoogstwaarschijnlijk: eerste keuze",
+  "achievementDescription_generic_most_likely_played": "Speel waarschijnlijk.",
+  "achievementTitle_generic_terrible_played": "Vreselijke beslissingen: moeilijke keuze",
+  "achievementDescription_generic_terrible_played": "Speel verschrikkelijke beslissingen.",
+  "achievementTitle_generic_truth_dare_played": "Waarheid of durf: jouw zet",
+  "achievementDescription_generic_truth_dare_played": "Speel Waarheid of uitdaging.",
+  "achievementTitle_generic_321_played": "3 2 1 Drinken: aftellen begonnen",
+  "achievementDescription_generic_321_played": "Speel 3 2 1.",
+  "achievementTitle_generic_teams_played": "Teamuitdagingen: teamspeler",
+  "achievementDescription_generic_teams_played": "Speel teamuitdagingen.",
+  "achievementTitle_generic_all_played": "Partymodusverkenner",
+  "achievementDescription_generic_all_played": "Ontdek alle spelmodi.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "versusTextVersus": "Duels",
+  "versusTextStart": "Starten",
+  "versusTextBetPrompt": "Wie denken jullie dat er wint? Plaats je inzetten!",
+  "versusTextTicTacToeInfo": "Speel om de beurt. Maak een rij van drie om te winnen.",
+  "versusTextCell": "Vakje",
+  "versusTextEmptyCell": "leeg",
+  "versusTextCard": "Kaart",
+  "versusTextFaceDown": "omgedraaid",
+  "versusTextMatched": "gevonden paar",
+  "versusTextHeart": "hart",
+  "versusTextCoin": "munt",
+  "versusTextDiamond": "diamant",
+  "versusTextClover": "klaver",
+  "versusTextCrown": "kroon",
+  "versusTextSpade": "schoppen",
+  "versusTextUp": "Omhoog",
+  "versusTextDown": "Omlaag",
+  "versusTextPongField": "Staande Pong. Schuif het bovenste of onderste batje horizontaal.",
+  "versusTextRockPaper": "Steen, papier, schaar",
+  "versusTextOddsEvens": "Oneven of even",
+  "versusTextTicTacToe": "Boter-kaas-en-eieren",
+  "versusTextPong": "Retro Pong",
+  "versusTextMemory": "Geheugenspel",
+  "versusTextThumbWar": "Duimworstelen",
+  "versusTextStaring": "Staarwedstrijd",
+  "versusTextHighFive": "Reactieduel",
+  "versusTextRockPaperInfo": "Tel tot drie en laat allebei tegelijk steen, papier of schaar zien. Wie twee van de drie rondes wint, wint.",
+  "versusTextOddsEvensInfo": "Kies oneven of even en steek allebei tegelijk 0 tot 5 vingers op. Tel ze op om de winnaar te bepalen.",
+  "versusTextThumbWarInfo": "Pak elkaars hand vast en probeer de duim van de ander drie seconden vast te houden.",
+  "versusTextStaringInfo": "Kijk elkaar in de ogen. Wie het eerst knippert of lacht, verliest.",
+  "versusTextHighFiveInfo": "Houd je handen uitgestrekt. Probeer de hand van de ander aan te tikken voordat die wordt teruggetrokken. Wissel na elke poging van rol.",
+  "versusTextTurn": "Beurt:",
+  "versusTextWins": "wint!",
+  "versusTextDraw": "Gelijkspel!",
+  "versusTextMemoryInfo": "Zoek de bij elkaar horende kaarten. Bij een goed paar mag je nog een keer.",
+  "versusTextPongInfo": "Iedere speler bestuurt het batje aan zijn of haar kant van de telefoon. Wie als eerste 3 punten haalt, wint.",
+  "versusTextAgain": "Opnieuw spelen",
+  "versusTextAtLeastTwo": "Voeg minstens twee spelers toe om Duels te spelen.",
+  "versusTextClose": "Sluiten",
+  "versusTextLeft": "Links",
+  "versusTextRight": "Rechts",
+  "versusTextPoker": "5-card draw poker",
+  "versusTextPokerIntro": "Iedere speler krijgt vijf kaarten en mag er maximaal drie wisselen. De beste pokerhand wint. Geef de telefoon door tussen de beurten.",
+  "versusTextPokerPass": "Geef de telefoon aan de genoemde speler. Alleen die speler mag de eigen kaarten bekijken.",
+  "versusTextPokerReveal": "Mijn kaarten bekijken",
+  "versusTextPokerSelection": "Kies maximaal drie kaarten om te wisselen of houd ze alle vijf.",
+  "versusTextPokerDraw": "Hand bevestigen",
+  "versusTextCardRank": "kaartwaarde",
+  "versusTextAssetError": "Kan de kaartafbeeldingen niet laden.",
+  "versusTextWanted": "Gezocht",
+  "versusTextWantedInfo": "Zoek de 3 bijpassende pictogrammen tussen 35 bewegende afbeeldingen in je eigen speelveld. Wie als eerste alle 3 vindt, wint. Na 20 seconden wint de hoogste score; bij gelijke stand is het gelijkspel.",
+  "versusTextWantedFind": "Zoek",
+  "versusTextWantedItem": "Bewegende afbeelding",
+  "versusTextArmWrestle": "Armpje drukken",
+  "versusTextArmWrestleInfo": "Zet je ellebogen op een stevige tafel, pak elkaars hand vast en probeer de hand van de ander omlaag te drukken. Stop meteen als het pijn doet.",
+  "versusTextTapRace": "Tikwedstrijd",
+  "versusTextTapRaceInfo": "Beide spelers tikken 10 seconden zo snel mogelijk op hun eigen knop. De hoogste score wint.",
+  "versusTextTap": "TIK!",
+  "versusTextTrafficLight": "Verkeerslicht",
+  "versusTextTrafficLightInfo": "Wacht op groen en tik dan op je eigen knop. Tikken tijdens rood is een valse start en betekent verlies. De snelste reactie wint.",
+  "versusTextLightWait": "WACHT",
+  "versusTextLightNow": "GA!",
+  "versusTextLightPress": "TIK!",
+  "versusTextLightFalseStart": "Valse start",
+  "versusTextLightNoReaction": "Geen reactie",
+  "versusTextLightFinished": "Afgelopen",
+  "versusTextPerfectTimer": "Perfecte stopwatch",
+  "versusTextPerfectTimerInfo": "Iedere speler probeert in het geheim de timer op precies 5,000 seconden te stoppen. Geef de telefoon door tussen de beurten. Wie het dichtst bij de tijd zit, wint.",
+  "versusTextClockPass": "Geef de telefoon aan",
+  "versusTextClockStart": "Timer starten",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Doel: 5,000 s",
+  "versusTextClockRunning": "De tijd is verborgen. Probeer zo dicht mogelijk bij vijf seconden te stoppen.",
+  "versusTextDanceDuel": "Dansduel",
+  "versusTextDanceDuelInfo": "Beide spelers dansen 20 seconden op een liedje of ritme dat de groep kiest. De rest kiest de winnaar.",
+  "versusTextHigherLower": "Hoger of lager",
+  "versusTextHigherLowerInfo": "Speel om de beurt met de telefoon. Iedere speler voorspelt vijf keer of de volgende kaart hoger of lager is. Aas is het hoogst; wie de meeste voorspellingen goed heeft, wint.",
+  "versusTextHigher": "Hoger",
+  "versusTextLower": "Lager",
+  "versusTextHigherPass": "Geef de telefoon aan",
+  "versusTextHigherReady": "Mijn kaart bekijken",
+  "versusTextHigherProgress": "Voorspelling",
+  "versusTextHigherCorrect": "Goed!",
+  "versusTextHigherWrong": "Helaas!",
+  "versusTextHigherContinue": "Volgende kaart",
+  "versusTextCardMatch": "Kaartenmatch",
+  "versusTextCardMatchInfo": "Bekijk de twee kaarten gedurende 20 seconden. Zodra ze dezelfde waarde tonen, tik je sneller dan de ander op je knop. De eerste juiste tik levert 1 punt op; tikken als de waarden verschillen kost 1 punt. De hoogste score wint.",
+  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchRound": "Paar",
+  "versusTextCardMatchCorrect": "Goed! +1",
+  "versusTextCardMatchFalse": "Fout! -1",
+  "versusTextPrecision": "Precisie",
+  "versusTextPrecisionInfo": "Beide spelers stoppen hun eigen bewegende markering zo dicht mogelijk bij het midden. Je krijgt elk 3 pogingen en in totaal 15 seconden. Elke poging kan 100 punten opleveren; de hoogste totaalscore wint.",
+  "versusTextPrecisionPoints": "punten",
+  "versusTextPrecisionTarget": "Stop de bewegende markering in het midden",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionLast": "Laatste poging",
+  "versusTextPrecisionAttempt": "Poging",
+  "versusTextFashionShow": "Catwalkduel",
+  "versusTextFashionShowInfo": "Loop om de beurt je origineelste catwalk. Je hebt allebei maximaal 20 seconden. De groep stemt op de beste catwalk.",
+  "versusTextSquatDuel": "Squatduel",
+  "versusTextSquatDuelInfo": "Doe allebei in 20 seconden zo veel mogelijk gecontroleerde squats. Tel alleen correct uitgevoerde squats; wie de meeste doet, wint. Stop als je pijn voelt.",
+  "versusTextPushUpDuel": "Push-upduel",
+  "versusTextPushUpDuelInfo": "Doe allebei in 20 seconden zo veel mogelijk gecontroleerde push-ups. Tel alleen correct uitgevoerde herhalingen; wie de meeste doet, wint. Stop als je pijn voelt.",
+  "versusTextJokeDuel": "Flauwe-moppenduel",
+  "versusTextJokeDuelInfo": "Vertel om de beurt flauwe moppen zonder te lachen. Wie als eerste lacht, verliest. Als niemand lacht, kiest de groep de grappigste mop.",
+  "versusTextFlexibilityDuel": "Lenigheidsduel",
+  "versusTextFlexibilityDuelInfo": "Sta met gestrekte knieën en probeer je tenen aan te raken. Wie het verst komt zonder de knieën te buigen, wint. Forceer het rekken niet.",
+  "versusTextParanormalStoryDuel": "Paranormale verhalen",
+  "versusTextParanormalStoryDuelInfo": "Iedere speler vertelt zijn of haar vreemdste paranormale of mysterieuze verhaal. De groep kiest het indrukwekkendste verhaal.",
+  "versusTextTwerkDuel": "Twerkduel",
+  "versusTextTwerkDuelInfo": "Beide spelers doen een kort twerkdansje. De groep kiest de origineelste uitvoering. Meedoen is vrijwillig.",
+  "versusTextObjectFlirtDuel": "Voorwerpen versieren",
+  "versusTextObjectFlirtDuelInfo": "Iedere speler geeft een speels, creatief compliment aan een voorwerp, zoals een lamp of kussen. De groep kiest de grappigste uitvoering.",
+  "versusTextFloorRaceDuel": "Vloerrace",
+  "versusTextFloorRaceDuelInfo": "Ga op een veilige, vrije vloer liggen met je benen tegen elkaar en je armen langs je lichaam. Race zonder op te staan naar een dichtbij afgesproken finish. Stop als het niet prettig voelt.",
+  "versusTextTeamsRepresentative": "Elk team kiest een vertegenwoordiger om mee te doen aan ****",
+  "versusTextTeamsSelectRepresentative": "Kies uit elk team een vertegenwoordiger",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Gewone speler",
+  "impostorTextUndercover": "Undercover",
+  "impostorTextImpostor": "Bedrieger",
+  "impostorTextSetUpGame": "Spel instellen",
+  "impostorTextPlayerCount": "{count} spelers",
+  "impostorTextRoleLimits": "Bedriegers: strikt minder dan de helft. Bedriegers en undercover-spelers samen: maximaal de helft van alle spelers.",
+  "impostorTextAtLeastThree": "Er zijn minstens 3 spelers nodig.",
+  "impostorTextImpostorCounter": "Bedriegers (zonder woord)",
+  "impostorTextUndercoverCounter": "Undercover-spelers (vergelijkbaar woord)",
+  "impostorTextUndercoverInfo": "De undercover-speler krijgt een ander woord te zien, maar weet niet wat zijn of haar rol is.",
+  "impostorTextKeyWords": "Sleutelwoorden",
+  "impostorTextKeyWordsInfo": "Maximaal één sleutelwoord per twee gewone spelers (tot drie). De woorden worden verdeeld: iedere speler krijgt slechts één kaart.",
+  "impostorTextSecretVoting": "Geheime stemming",
+  "impostorTextSecretVotingInfo": "Iedere speler stemt privé.",
+  "impostorTextMultipleRounds": "Meerdere stemrondes",
+  "impostorTextMultipleRoundsInfo": "Herhaal de stemming totdat alle bedriegers zijn gevonden of hun aantal gelijk is aan dat van de overige spelers.",
+  "impostorTextStartGame": "Spel starten",
+  "impostorTextBeginDiscussion": "Discussie beginnen",
+  "impostorTextNextPlayer": "Volgende speler",
+  "impostorTextPassTo": "Geef door aan",
+  "impostorTextSecretCard": "Je geheime kaart",
+  "impostorTextHideCard": "Kaart verbergen",
+  "impostorTextRevealCard": "Kaart tonen",
+  "impostorTextImpostorCard": "Je bent de bedrieger. Val niet op!",
+  "impostorTextRoundNumber": "Ronde {round}",
+  "impostorTextTimeToGiveClues": "Tijd om aanwijzingen te geven!",
+  "impostorTextFirstToSpeak": "Als eerste aan het woord",
+  "impostorTextDescribeWords": "Beschrijf de woorden zonder ze letterlijk te zeggen. Ontdek wie doet alsof.",
+  "impostorTextStartSecretVoting": "Geheime stemming starten",
+  "impostorTextManualVotingInfo": "Bepaal zelf hoe jullie stemmen. De app registreert deze stemmen niet.",
+  "impostorTextFinishRevealRoles": "Afsluiten en rollen tonen",
+  "impostorTextPassVoter": "Geef het toestel aan degene die stemt. Niemand anders mag de keuze zien.",
+  "impostorTextShowCandidates": "Kandidaten tonen",
+  "impostorTextChooseElimination": "Kies wie wordt uitgeschakeld. Je mag niet op jezelf stemmen.",
+  "impostorTextConfirmVote": "Stem bevestigen",
+  "impostorTextVotingResults": "Stemuitslag",
+  "impostorTextVotesCount": "{count} stemmen",
+  "impostorTextVotingTie": "Gelijkspel: niemand wordt uitgeschakeld.",
+  "impostorTextEliminatedPlayer": "Uitgeschakelde speler",
+  "impostorTextRoleValue": "Rol: {role}",
+  "impostorTextVoteAgain": "Opnieuw stemmen",
+  "impostorTextNextRound": "Volgende ronde",
+  "impostorTextSeeFinalResult": "Eindresultaat bekijken",
+  "impostorTextAllImpostorsFound": "Alle bedriegers zijn gevonden!",
+  "impostorTextImpostorsWin": "De bedriegers zijn met evenveel of meer dan de overgebleven andere spelers.",
+  "impostorTextVotingComplete": "De stemming is afgelopen.",
+  "impostorTextGameOver": "Spel afgelopen",
+  "impostorTextEveryonesRoles": "Rollen van alle spelers",
+  "impostorTextNewGame": "Nieuw spel",
+  "impostorTextStartError": "Het spel kon niet worden gestart. Controleer de instellingen.",
+  "gameImpostor": "Bedrieger",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: etappe {position} van {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Elke speler krijgt twee kaarten. Neem extra kaarten of pas. De hoogste score van maximaal 21 wint.",
+  "versusTextBlackjackHit": "Kaart trekken",
+  "versusTextBlackjackStand": "Passen",
+  "versusTextDiceDuel": "Dobbelsteenduel",
+  "versusTextDiceDuelInfo": "Elke speler gooit één dobbelsteen. De hoogste worp wint; bij gelijke worpen is het gelijkspel.",
+  "versusTextDiceRoll": "Gooi de dobbelsteen",
+  "equiposMode": "Teams",
+  "impostorTextHideBeforePass": "Verberg de kaart voordat je het toestel doorgeeft.",
+  "impostorTextTapCardPrivately": "Tik op de kaart om deze alleen voor jezelf te bekijken.",
+  "impostorTextTapToReveal": "Tik om te onthullen",
+  "achievementTitle_generic_impostor_played": "Bedrieger: Onder verdenking",
+  "achievementDescription_generic_impostor_played": "Speel één keer Bedrieger.",
+  "achievementTitle_generic_versus_played": "Versus: Eerste duel",
+  "achievementDescription_generic_versus_played": "Speel één keer Versus.",
+  "achievementTitle_impostor_100": "Bedrieger: Meester van misleiding",
+  "achievementDescription_impostor_100": "Ontdek 100 verschillende woorden van burgers in Bedrieger.",
+  "achievementTitle_impostor_all": "Bedrieger: Legende",
+  "achievementDescription_impostor_all": "Ontdek alle woorden van burgers in Bedrieger.",
+  "achievementTitle_halloween_jokers": "De vier jokers van de Apocalyps",
+  "achievementDescription_halloween_jokers": "Ontdek alle vier Halloweenjokers uit beide kaartspellen.",
+  "achievementTitle_christmas_list_switch": "Kerstmis: Van de ene lijst naar de andere",
+  "achievementDescription_christmas_list_switch": "Verplaats tijdens Kerstmis een speler tussen de lijst met brave en stoute kinderen van de kerstman.",
+  "achievementTitle_easter_eggs": "Pasen: Eierenjacht",
+  "achievementDescription_easter_eggs": "Vind alle zeven verborgen paaseieren.",
+  "achievementEasterEgg": "Verborgen paasei",
+  "supportLicenses": "Licenties bekijken"
+}

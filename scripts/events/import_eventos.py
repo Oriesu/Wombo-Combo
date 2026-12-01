@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""Import eventos.zip into the canonical Wombo Combo seasonal assets.
+
+Usage: python3 -m scripts.events.import_eventos /path/to/eventos.zip
+"""
+from pathlib import Path, PurePosixPath
+import argparse
+import shutil
+import sys
+import zipfile
+
+from scripts.repository_layout import ROOT, COMMON_ASSETS
+
+EVENTS = ('navidad', 'halloween')
+GROUPS = ('barajaEsp', 'poker', 'icons')
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('zip_file', type=Path)
+    args = parser.parse_args()
+    archive = args.zip_file.resolve(strict=True)
+    root = ROOT
+    if not (root / 'platforms' / 'android' / 'pubspec.yaml').is_file():
+        parser.error(f'Invalid Wombo Combo repository: {root}')
+
+    count = 0
+    with zipfile.ZipFile(archive) as z:
+        for info in z.infolist():
+            if info.is_dir():
+                continue
+            parts = PurePosixPath(info.filename).parts
+            if (len(parts) == 4 and parts[0] == 'eventos'
+                    and parts[1] in EVENTS and parts[2] in GROUPS
+                    and parts[3].endswith('.webp')):
+                rel = Path(*parts[1:])
+            else:
+                print(f'Skipping unexpected entry: {info.filename}', file=sys.stderr)
+                continue
+            dest = COMMON_ASSETS / 'eventos' / rel
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            with z.open(info) as src, dest.open('wb') as out:
+                shutil.copyfileobj(src, out)
+            count += 1
+
+    if count != 219:
+        raise RuntimeError(f'Unexpected resource count: {count}')
+    print(f'{count} shared seasonal assets copied')
+    print('Review and push the assets with git add / commit / push.')
+
+if __name__ == '__main__':
+    main()

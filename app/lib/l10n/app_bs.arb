@@ -1,0 +1,571 @@
+{
+  "@@locale": "bs",
+  "enterName": "Unesite ime",
+  "duplicateName": "Ovo ime već postoji",
+  "nameTooLong": "Ime ne može imati više od 15 znakova",
+  "gameYoNunca": "Nikad nisam",
+  "gameMostLikely": "Tko će najvjerojatnije...?",
+  "gameTerribleDecisions": "Užasne odluke",
+  "gameHorseRace": "Konjska utrka",
+  "gameTruthDare": "Istina ili izazov",
+  "game321Drink": "3, 2, 1... Pij!",
+  "gameDrinkRoulette": "Rulet pića",
+  "adultWarning": "Ova aplikacija sadrži teme za odrasle i reference na alkohol. Namijenjena je samo punoljetnim osobama",
+  "addNamesHint": "Dodaj imena",
+  "add": "Dodaj",
+  "addNamesUnlockModes": "Dodajte igrače kako biste otključali više načina igre, izazova i pitanja",
+  "discards": "Odbačene karte",
+  "empty": "Prazno",
+  "placeYourBets": "Položite oklade!",
+  "deck": "Špil",
+  "deckCards": "{count, plural, =0{0 karata} one{{count} karta} few{{count} karte} other{{count} karata}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Igraj ponovno",
+  "drawCard": "Izvuci kartu",
+  "raceAboutToStart": "Utrka samo što nije počela!",
+  "betOnWinningHorse": "Kladite se na konja za kojeg mislite da će pobijediti",
+  "startRace": "Pokreni utrku",
+  "back": "Natrag",
+  "suitOros": "Novčići",
+  "suitCopas": "Pehari",
+  "suitEspadas": "Mačevi",
+  "suitBastos": "Štapovi",
+  "turnOf": "Na potezu:",
+  "drinkForEachMissing": "Pij za svaki propušteni odgovor",
+  "nextPlayer": "Sljedeći igrač",
+  "thoseWhoDidDrink": "Tko je TO već napravio, pije! 🍻",
+  "yoNuncaUpper": "NIKAD NISAM",
+  "mostLikelyUpper": "TKO ĆE NAJVJEROJATNIJE...?",
+  "whatDoYouPreferUpper": "ŠTO BI RADIJE?",
+  "choose": "Izaberi:",
+  "truthUpper": "ISTINA",
+  "dareUpper": "IZAZOV",
+  "playersLabel": "Igrači:",
+  "nextChallenge": "Sljedeći izazov",
+  "viewTeams": "Prikaži timove",
+  "teams": "Timovi",
+  "blueTeam": "Plavi tim",
+  "redTeam": "Crveni tim",
+  "managePlayers": "Upravljanje igračima",
+  "managePlayersButton": "Upravljaj igračima",
+  "playerNameHint": "Ime igrača",
+  "currentPlayers": "Trenutni igrači ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Promjene se automatski spremaju",
+  "playersReady": "{count, plural, one{{count} igrač spreman} few{{count} igrača spremna} other{{count} igrača spremno}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Pravilo",
+  "cellChallengeTitle": "Izazov",
+  "cellGeekQuestionTitle": "Geek pitanje",
+  "everyoneAnswers": "Svi odgovaraju",
+  "selectedPlayerDrinks": "Izabrani igrač pije",
+  "truthTitle": "Istina",
+  "everyoneFinishesDrink": "Svi dovršavaju svoje piće!",
+  "drinkTitle": "Piće!",
+  "cheers": "Živjeli 🍻",
+  "drinkActionTitle": "Pij!",
+  "preferenceTitle": "Što bi radije?",
+  "preferenceExplanation": "Svi odgovaraju, manjina pije",
+  "communistRoundContent": "KOMUNISTIČKA RUNDA ☭, ako jedan igrač mora piti, piju svi",
+  "communistRoundTitle": "KOMUNISTIČKA RUNDA!",
+  "everyoneDrinks": "Svi piju!",
+  "cellLabel": "Polje:",
+  "wait": "Čekaj...",
+  "tapDiceToRoll": "Dodirni kocku\nza bacanje",
+  "tapAnywhereToContinue": "Dodirni bilo gdje za nastavak",
+  "cellNumber": "Polje {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "startTimer": "Pokreni mjerač",
+  "secondsRemaining": "sekundi preostalo",
+  "skipTimer": "Preskoči mjerač",
+  "timeUp": "Vrijeme je isteklo!",
+  "continueButton": "Nastavi",
+  "congratulations": "Čestitamo!",
+  "playerWon": "{player} je pobijedio u igri",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksForPlaying": "Hvala što igraš Wombo Combo!",
+  "noBetsYet": "Još nema oklada",
+  "myBets": "Moje oklade:",
+  "rouletteRed": "Crveno",
+  "rouletteBlack": "Crno",
+  "rouletteGreen": "Zeleno",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteEven": "Parno",
+  "rouletteOdd": "Neparno",
+  "rouletteFirstDozen": "1. tucet",
+  "rouletteSecondDozen": "2. tucet",
+  "rouletteThirdDozen": "3. tucet",
+  "rouletteColumnOne": "Stupac 1",
+  "rouletteColumnTwo": "Stupac 2",
+  "rouletteColumnThree": "Stupac 3",
+  "roulettePayoutTwoToOne": "2 prema 1",
+  "rouletteRedUpper": "CRVENO",
+  "rouletteBlackUpper": "CRNO",
+  "rouletteEvenUpper": "PARNO",
+  "rouletteOddUpper": "NEPARNO",
+  "sipCount": "{count, plural, one{{count} gutljaj} few{{count} gutljaja} other{{count} gutljaja}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hidalgoCount": "{count, plural, one{{count} čaša} few{{count} čaše} other{{count} čaša}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, one{OSVAJA {count} GUTLJAJ ZA PODJELU} few{OSVAJA {count} GUTLJAJA ZA PODJELU} other{OSVAJA {count} GUTLJAJA ZA PODJELU}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, one{PIJE {count} GUTLJAJ} few{PIJE {count} GUTLJAJA} other{PIJE {count} GUTLJAJA}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsHidalgosToDistribute": "{count, plural, one{OSVAJA {count} ČAŠU ZA PODJELU} few{OSVAJA {count} ČAŠE ZA PODJELU} other{OSVAJA {count} ČAŠA ZA PODJELU}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksHidalgos": "{count, plural, one{PIJE {count} ČAŠU} few{PIJE {count} ČAŠE} other{PIJE {count} ČAŠA}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noChanges": "BEZ PROMJENA",
+  "betCount": "{count, plural, one{{count} oklada} few{{count} oklade} other{{count} oklada}}",
+  "@betCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "firstPlayer": "Prvi igrač",
+  "previous": "Prethodni",
+  "lastPlayer": "Posljednji igrač",
+  "next": "Sljedeći",
+  "spinRoulette": "Zavrti rulet",
+  "rouletteResult": "Rezultat ruleta",
+  "rouletteColorResult": "Boja: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToSkip": "Dodirni za preskakanje",
+  "homeWidgetFirstLaunch": "Otvori aplikaciju jednom da aktiviraš widget",
+  "enableDarkMode": "Uključi tamni režim",
+  "disableDarkMode": "Isključi tamni režim",
+  "achievementsTitle": "Dostignuća",
+  "achievementsRefreshProgress": "Napredak osvježavanja",
+  "achievementsLoadError": "Nije moguće učitati napredak.",
+  "achievementsCount": "{completed} od {total} otključano",
+  "achievementsUnlocked": "Otključano",
+  "achievementsLocked": "Zaključano",
+  "achievementsPlayUnavailable": "Google Play Games je nedostupan. Svoja postignuća možete pogledati ovdje.",
+  "supportOpenLinkFailed": "Nije moguće otvoriti vezu.",
+  "supportProjectTooltip": "Podržite projekat",
+  "privacyOptionsTooltip": "Opcije privatnosti",
+  "volumeTooltip": "Volume",
+  "gameBoardNotConfigured": "Greška: ploča nije konfigurirana",
+  "webLoadGamesFailed": "Nije moguće učitati igre. Provjerite svoju vezu.",
+  "appStartupFailed": "Nije moguće započeti Wombo Combo.\n{error}",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Pravilnik",
+  "achievementDescription_wombo_combo_rulebook": "Otkrijte svako pravilo.",
+  "achievementTitle_team_challenge_champion": "Prvak timskih izazova",
+  "achievementDescription_team_challenge_champion": "Otkrijte svaki timski izazov.",
+  "achievementTitle_terrible_decisions_expert": "Ekspert za strašne odluke",
+  "achievementDescription_terrible_decisions_expert": "Otkrijte svaku strašnu odluku.",
+  "achievementTitle_truth_seeker": "Istina ili izazov: Tragač za istinom",
+  "achievementDescription_truth_seeker": "Otkrijte svaku istinu.",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementDescription_wombo_combo_geek": "Otkrijte svako geek pitanje.",
+  "achievementTitle_most_likely_legend": "Najvjerovatnija legenda",
+  "achievementDescription_most_likely_legend": "Otkrijte sve tvrdnje u igri Tko će najvjerojatnije...?",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: do dna!",
+  "achievementDescription_wombo_combo_bottoms_up": "Otkrijte svaki upit za piće.",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Champion",
+  "achievementDescription_wombo_combo_champion": "Završite igru Wombo Combo.",
+  "achievementTitle_roulette_place_your_bets": "Rulet: Kladite se",
+  "achievementDescription_roulette_place_your_bets": "Igraj rulet jednom.",
+  "achievementTitle_roulette_master_of_gambling": "Rulet: majstor kockanja",
+  "achievementDescription_roulette_master_of_gambling": "Osvojite opkladu na rulet na nulu.",
+  "achievementTitle_daredevil_100": "Istina ili izazov: odvažni",
+  "achievementDescription_daredevil_100": "Otkrijte 100 izazova.",
+  "achievementTitle_daredevil_all": "Istina ili izazov: odvažni II",
+  "achievementDescription_daredevil_all": "Otkrijte svaki izazov.",
+  "achievementTitle_countdown_100": "3 2 1 Piće: početnik",
+  "achievementDescription_countdown_100": "Otkrijte 100 upita za odbrojavanje.",
+  "achievementTitle_countdown_300": "3 2 1 Piće: Ekspert",
+  "achievementDescription_countdown_300": "Otkrijte 300 upita za odbrojavanje.",
+  "achievementTitle_countdown_all": "3 2 1 Piće: Legenda",
+  "achievementDescription_countdown_all": "Otkrijte svaki upit za odbrojavanje.",
+  "achievementTitle_never_100": "Nikada nisam: početnik",
+  "achievementDescription_never_100": "Discover 100 Nikada nisam ikada zatražio.",
+  "achievementTitle_never_300": "Nikada nisam: Redovno",
+  "achievementDescription_never_300": "Discover 300 Nikada nisam ikada zatražio.",
+  "achievementTitle_never_500": "Nikada nisam: Stručnjak",
+  "achievementDescription_never_500": "Discover 500 Nikada nisam ikada zatražio.",
+  "achievementTitle_never_all": "Nikada nisam: Legenda",
+  "achievementDescription_never_all": "Otkrijte svaki upit Nikad nisam.",
+  "achievementTitle_horse_race_played": "Trka konja: Startna linija",
+  "achievementDescription_horse_race_played": "Započni konjsku trku.",
+  "achievementTitle_horse_race_four_suits": "Trka konja: Četiri odijela",
+  "achievementDescription_horse_race_four_suits": "Pobijedite sa svakom od četiri boje.",
+  "achievementTitle_generic_never_played": "Nikada nisam: prva runda",
+  "achievementDescription_generic_never_played": "Igrajte Nikad nisam.",
+  "achievementTitle_generic_most_likely_played": "Najvjerovatnije: prvi izbor",
+  "achievementDescription_generic_most_likely_played": "Igrajte najvjerovatnije.",
+  "achievementTitle_generic_terrible_played": "Užasne odluke: težak izbor",
+  "achievementDescription_generic_terrible_played": "Igrajte Užasne odluke.",
+  "achievementTitle_generic_truth_dare_played": "Istina ili izazov: Vaš potez",
+  "achievementDescription_generic_truth_dare_played": "Igrajte Istina ili izazov.",
+  "achievementTitle_generic_321_played": "3 2 1 Piće: Odbrojavanje je počelo",
+  "achievementDescription_generic_321_played": "Igraj 3 2 1.",
+  "achievementTitle_generic_teams_played": "Timski izazovi: Timski igrač",
+  "achievementDescription_generic_teams_played": "Igrajte timske izazove.",
+  "achievementTitle_generic_all_played": "Istraživač društvenih igara",
+  "achievementDescription_generic_all_played": "Istraži sve načine igre.",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWomboCombo": "Wombo Combo",
+  "bugReportTitle": "Prijavite grešku",
+  "bugReportTypeLabel": "Vrsta greške",
+  "bugReportCategoryTranslation": "Prevod",
+  "bugReportCategoryFunctionality": "Funkcionalnost",
+  "bugReportCategoryOther": "Ostalo",
+  "bugReportAdditionalInfoLabel": "Dodatne informacije",
+  "bugReportAdditionalInfoHint": "sta se desilo? Šta ste očekivali da će se dogoditi?",
+  "bugReportDiagnosticsNote": "Tehnički podaci sa trenutnog ekrana se automatski uključuju. Imena igrača nisu uključena.",
+  "bugReportSend": "Pošalji izvještaj",
+  "bugReportSending": "Slanje…",
+  "bugReportSent": "Izvještaj je uspješno poslan",
+  "bugReportSendFailedCopied": "Nije moguće poslati. Izvještaj je kopiran u međuspremnik.",
+  "bugReportSendFailed": "Nije moguće poslati izvještaj",
+  "supportOnlineProjects": "Možete mi pomoći da svoje projekte zadržim na mreži!",
+  "supportOtherProjects": "Ostali projekti",
+  "fortuneWheel": "Fortune Wheel",
+  "versusTextVersus": "Versus",
+  "versusTextStart": "Počni",
+  "versusTextBetPrompt": "Šta mislite ko će pobijediti? Stavite svoje opklade!",
+  "versusTextTicTacToeInfo": "Smjenjujte se. Napravite red od tri za pobjedu.",
+  "versusTextCell": "Square",
+  "versusTextEmptyCell": "prazan",
+  "versusTextCard": "Card",
+  "versusTextFaceDown": "licem nadole",
+  "versusTextMatched": "podudaraju",
+  "versusTextHeart": "srce",
+  "versusTextCoin": "novčić",
+  "versusTextDiamond": "dijamant",
+  "versusTextClover": "djetelina",
+  "versusTextCrown": "kruna",
+  "versusTextSpade": "pik",
+  "versusTextUp": "Gore",
+  "versusTextDown": "Dole",
+  "versusTextPongField": "Portrait Pong. Povucite gornju ili donju lopaticu vodoravno.",
+  "versusTextRockPaper": "Kamen, papir, makaze",
+  "versusTextOddsEvens": "Kvota ili par",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextPong": "Retro Pong",
+  "versusTextMemory": "Memorija",
+  "versusTextThumbWar": "Thumb war",
+  "versusTextStaring": "Takmičenje u buljenju",
+  "versusTextHighFive": "Refleksni duel",
+  "versusTextRockPaperInfo": "Na tri, oba pokazuju kamen, papir ili makaze. Najbolja od tri pobjede.",
+  "versusTextOddsEvensInfo": "Odaberite parno ili neparno, a zatim svaki pokažite 0 do 5 prstiju u isto vrijeme. Dodajte ih da pronađete pobjednika.",
+  "versusTextThumbWarInfo": "Zaključajte ruke i pokušajte da zakačite palac drugog igrača na tri sekunde.",
+  "versusTextStaringInfo": "Pogledajte se u oči. Prvi koji trepne ili se nasmije gubi.",
+  "versusTextHighFiveInfo": "Ispruži ruke. Pokušajte dodirnuti ruku drugog igrača prije nego što je povuče. Zamijenite uloge nakon svakog pokušaja.",
+  "versusTextTurn": "okret:",
+  "versusTextWins": "wins!",
+  "versusTextDraw": "Draw!",
+  "versusTextMemoryInfo": "Pronađite odgovarajuće parove. Utakmica vam daje još jedan okret.",
+  "versusTextPongInfo": "Svaki igrač kontroliše lopaticu na svom kraju telefona. Prvi do 3 boda pobjeđuje.",
+  "versusTextAgain": "Pusti ponovo",
+  "versusTextAtLeastTwo": "Dodajte najmanje dva igrača da igraju protiv.",
+  "versusTextClose": "Zatvori",
+  "versusTextLeft": "lijevo",
+  "versusTextRight": "U redu",
+  "versusTextPoker": "5-Card Draw Poker",
+  "versusTextPokerIntro": "Svaki igrač dobiva pet karata i može zamijeniti do tri. Najbolja ruka pobjeđuje. Prebacite telefon između okreta.",
+  "versusTextPokerPass": "Proslijedite telefon imenovanom igraču. Samo oni treba da otkriju svoju ruku.",
+  "versusTextPokerReveal": "Otkrij moje karte",
+  "versusTextPokerSelection": "Odaberite do tri kartice za zamjenu ili zadržite svih pet.",
+  "versusTextPokerDraw": "Potvrdite ruku",
+  "versusTextCardRank": "rang",
+  "versusTextAssetError": "Nije moguće učitati slike kartice.",
+  "versusTextWanted": "Traže se",
+  "versusTextWantedInfo": "Pronađite 3 odgovarajuće ikone među 35 pokretnih slika u svom polju. Prvi je pronašao sve 3 pobjede. Nakon 20 sekundi pobjeđuje veći rezultat; jednaki rezultati su neriješeni.",
+  "versusTextWantedFind": "Nađi",
+  "versusTextWantedItem": "Pokretna slika",
+  "versusTextArmWrestle": "Rvanje ruku",
+  "versusTextArmWrestleInfo": "Postavite laktove na stabilan sto, spojite ruke i pokušajte spustiti ruku drugog igrača. Prestanite odmah ako vas boli.",
+  "versusTextTapRace": "Dodirnite sprint",
+  "versusTextTapRaceInfo": "Oba igrača dodiruju svoje dugme što je brže moguće u trajanju od 10 sekundi. Najveći rezultat pobjeđuje.",
+  "versusTextTap": "TAP!",
+  "versusTextTrafficLight": "Semafor",
+  "versusTextTrafficLightInfo": "Sačekajte zeleno, a zatim dodirnite svoje dugme. Tapkanje dok je crveno je pogrešan početak i gubi. Najbrža reakcija pobjeđuje.",
+  "versusTextLightWait": "ČEKAJ",
+  "versusTextLightNow": "GO!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightFalseStart": "Lažan start",
+  "versusTextLightNoReaction": "Nema reakcije",
+  "versusTextLightFinished": "Završeno",
+  "versusTextPerfectTimer": "Savršena štoperica",
+  "versusTextPerfectTimerInfo": "Svaki igrač potajno pokušava zaustaviti tajmer na tačno 5.000 sekundi. Prebacite telefon između okreta. Najbliži pobjeđuje.",
+  "versusTextClockPass": "Dodaj telefon",
+  "versusTextClockStart": "Start timer",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Cilj: 5.000 s",
+  "versusTextClockRunning": "Vrijeme je skriveno. Zaustavite se što je moguće bliže pet sekundi.",
+  "versusTextDanceDuel": "Plesna bitka",
+  "versusTextDanceDuelInfo": "Obojica plešu 20 sekundi uz pjesmu ili ritam koji odabere grupa. Svi ostali biraju pobjednika.",
+  "versusTextHigherLower": "Više ili niže",
+  "versusTextHigherLowerInfo": "Smjenjujte se s telefonom. Svaki igrač predviđa da li će sljedeća karta biti veća ili niža, pet puta. As je najviši; pobjeđuje najtačnija predviđanja.",
+  "versusTextHigher": "Više",
+  "versusTextLower": "Niže",
+  "versusTextHigherPass": "Dodaj telefon",
+  "versusTextHigherReady": "Pokaži moju karticu",
+  "versusTextHigherProgress": "Predviđanje",
+  "versusTextHigherCorrect": "Tačno!",
+  "versusTextHigherWrong": "Ne baš!",
+  "versusTextHigherContinue": "Sledeća karta",
+  "versusTextCardMatch": "Odgovarajuće karte",
+  "versusTextCardMatchInfo": "Gledajte dvije karte 20 sekundi. Kada oba pokažu istu vrijednost, dodirnite svoje dugme prije drugog igrača. Ispravan prvi dodir donosi 1 bod; tapkanje kada se vrijednosti razlikuju košta 1 bod. Najveći rezultat pobjeđuje.",
+  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchRound": "Par",
+  "versusTextCardMatchCorrect": "Tačno! +1",
+  "versusTextCardMatchFalse": "Pogrešno! -1",
+  "versusTextPrecision": "Preciznost",
+  "versusTextPrecisionInfo": "Oba igrača zaustavljaju svoj pokretni marker što bliže centru. Imate 3 pokušaja svaki i ukupno 15 sekundi. Svaki pokušaj donosi do 100 poena; najveći ukupni pobjedi.",
+  "versusTextPrecisionPoints": "bodova",
+  "versusTextPrecisionTarget": "Zaustavite pokretni marker u sredini",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionLast": "Poslednji pokušaj",
+  "versusTextPrecisionAttempt": "Pokušaj",
+  "versusTextFashionShow": "Duel na pisti",
+  "versusTextFashionShowInfo": "Naizmjenično hodajte svojom najoriginalnijom pistom. Svaki od vas ima do 20 sekundi. Grupa glasa za najbolju modnu pistu.",
+  "versusTextSquatDuel": "Squat duel",
+  "versusTextSquatDuelInfo": "Obojica rade što više kontrolisanih čučnjeva za 20 sekundi. Računajte samo pravilno izvedene čučnjeve; veći broj pobjeđuje. Prestanite ako osetite bol.",
+  "versusTextPushUpDuel": "Dvoboj sklekova",
+  "versusTextPushUpDuelInfo": "Obojica rade što više kontroliranih sklekova za 20 sekundi. Računajte samo pravilno završena ponavljanja; veći broj pobjeđuje. Prestanite ako osetite bol.",
+  "versusTextJokeDuel": "Loša šala duel",
+  "versusTextJokeDuelInfo": "Naizmjence pričajte glupe viceve bez smijeha. Prvi igrač koji se nasmije gubi. Ako se nijedan ne smije, grupa bira najsmješnijeg.",
+  "versusTextFlexibilityDuel": "Duel fleksibilnosti",
+  "versusTextFlexibilityDuelInfo": "Stanite sa ravnim koljenima i pokušajte da dodirnete nožne prste. Pobjeđuje igrač koji stigne dalje bez savijanja koljena. Ne forsirajte istezanje.",
+  "versusTextParanormalStoryDuel": "Paranormalne priče",
+  "versusTextParanormalStoryDuelInfo": "Svaki igrač dijeli svoju najčudniju paranormalnu ili misterioznu priču. Grupa glasa za najimpresivniju priču.",
+  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuelInfo": "Oba igrača izvode kratki twerk ples. Grupa glasa za najoriginalniji nastup; pridruživanje je opciono.",
+  "versusTextObjectFlirtDuel": "Objekat šarm duel",
+  "versusTextObjectFlirtDuelInfo": "Svaki igrač daje razigrani, kreativni kompliment neživom predmetu, kao što je lampa ili jastuk. Grupa glasa za najsmješniji nastup.",
+  "versusTextFloorRaceDuel": "Floor race",
+  "versusTextFloorRaceDuelInfo": "Na čistom, sigurnom podu obojica legnite skupljenih nogu i ruku uz tijelo. Trčite do obližnjeg dogovorenog cilja bez stajanja. Prestanite ako vam je neprijatno.",
+  "versusTextTeamsRepresentative": "Svaki tim bira predstavnika koji će se takmičiti u ****",
+  "versusTextTeamsSelectRepresentative": "Odaberite predstavnika iz svakog tima",
+  "versusTextVs": "VS",
+  "impostorTextRegular": "Regular",
+  "impostorTextUndercover": "Tajno",
+  "impostorTextImpostor": "Prevarant",
+  "impostorTextSetUpGame": "Postavite igru",
+  "impostorTextPlayerCount": "{count} igrača",
+  "impostorTextRoleLimits": "Varalice: strogo manje od polovine. Varalice i prikriveni zajedno: najviše polovina igrača.",
+  "impostorTextAtLeastThree": "Potrebna su najmanje 3 igrača.",
+  "impostorTextImpostorCounter": "Varalice (bez riječi)",
+  "impostorTextUndercoverCounter": "Tajno (slična riječ)",
+  "impostorTextUndercoverInfo": "Tajni igrač vidi drugu riječ i ne zna njihovu ulogu.",
+  "impostorTextKeyWords": "Ključne riječi",
+  "impostorTextKeyWordsInfo": "Maksimalno jedna ključna riječ za svaka dva obična civila (do tri). Riječi su podijeljene: svaki igrač dobija samo jednu kartu.",
+  "impostorTextSecretVoting": "Tajno glasanje",
+  "impostorTextSecretVotingInfo": "Svaki igrač glasa privatno.",
+  "impostorTextMultipleRounds": "Više krugova glasanja",
+  "impostorTextMultipleRoundsInfo": "Ponavljajte sve dok se ne pronađu svi prevaranti ili dok ne budu jednaki broju preostalih igrača.",
+  "impostorTextStartGame": "Započni igru",
+  "impostorTextBeginDiscussion": "Počnite diskusiju",
+  "impostorTextNextPlayer": "Sljedeći igrač",
+  "impostorTextPassTo": "Pass to",
+  "impostorTextSecretCard": "Tvoja tajna karta",
+  "impostorTextHideCard": "Sakrij karticu",
+  "impostorTextRevealCard": "Otkrij karticu",
+  "impostorTextImpostorCard": "Ti si varalica. Ne odaj se!",
+  "impostorTextRoundNumber": "Okrugli {round}",
+  "impostorTextTimeToGiveClues": "Vrijeme je da damo naznake!",
+  "impostorTextFirstToSpeak": "Prvi da progovori",
+  "impostorTextDescribeWords": "Opišite riječi bez direktnog izgovaranja. Saznajte ko se pretvara.",
+  "impostorTextStartSecretVoting": "Započnite tajno glasanje",
+  "impostorTextManualVotingInfo": "Odlučite sami kako ćete glasati. Aplikacija neće prikupiti te glasove.",
+  "impostorTextFinishRevealRoles": "Završite i otkrijte uloge",
+  "impostorTextPassVoter": "Predajte uređaj biraču. Niko drugi ne bi trebao vidjeti izbor.",
+  "impostorTextShowCandidates": "Pokažite kandidate",
+  "impostorTextChooseElimination": "Odaberite koga ćete eliminirati. Ne možete glasati za sebe.",
+  "impostorTextConfirmVote": "Potvrdite glasanje",
+  "impostorTextVotingResults": "Rezultati glasanja",
+  "impostorTextVotesCount": "{count} glasova",
+  "impostorTextVotingTie": "Nerešeno: niko nije eliminisan.",
+  "impostorTextEliminatedPlayer": "Eliminisani igrač",
+  "impostorTextRoleValue": "Uloga: {role}",
+  "impostorTextVoteAgain": "Glasajte ponovo",
+  "impostorTextNextRound": "Sljedeća runda",
+  "impostorTextSeeFinalResult": "Pogledajte konačni rezultat",
+  "impostorTextAllImpostorsFound": "Svi prevaranti su pronađeni!",
+  "impostorTextImpostorsWin": "Prevaranti su jednaki ili brojniji od preostalih igrača.",
+  "impostorTextVotingComplete": "Glasanje je završeno.",
+  "impostorTextGameOver": "Igra je gotova",
+  "impostorTextEveryonesRoles": "Svačije uloge",
+  "impostorTextNewGame": "Nova igra",
+  "impostorTextStartError": "Nije moguće pokrenuti igru. Provjerite postavke.",
+  "gameImpostor": "Prevarant",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "horseRaceProgressA11y": "{suit}: etapa {position} od {total}",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackInfo": "Svaki igrač dobija dvije karte. Može uzeti još jednu ili stati. Pobjeđuje najveći zbir koji ne prelazi 21.",
+  "versusTextBlackjackHit": "Uzmi kartu",
+  "versusTextBlackjackStand": "Stani",
+  "versusTextDiceDuel": "Dvoboj kockicama",
+  "versusTextDiceDuelInfo": "Svaki igrač baca jednu kockicu. Veći broj pobjeđuje; jednaki brojevi znače neriješeno.",
+  "versusTextDiceRoll": "Baci kockicu",
+  "equiposMode": "Timovi",
+  "impostorTextHideBeforePass": "Sakrijte karticu prije prolaska uređaja.",
+  "impostorTextTapCardPrivately": "Dodirnite karticu da je otkrijete privatno.",
+  "impostorTextTapToReveal": "Dodirnite da otkrijete",
+  "achievementTitle_generic_impostor_played": "Uljez: Pod sumnjom",
+  "achievementDescription_generic_impostor_played": "Odigraj Uljeza jednom.",
+  "achievementTitle_generic_versus_played": "Dvoboj: Prvi okršaj",
+  "achievementDescription_generic_versus_played": "Odigraj Dvoboj jednom.",
+  "achievementTitle_impostor_100": "Uljez: Majstor obmane",
+  "achievementDescription_impostor_100": "Otkrij 100 različitih riječi civila u Uljezu.",
+  "achievementTitle_impostor_all": "Uljez: Legenda",
+  "achievementDescription_impostor_all": "Otkrij sve riječi civila u Uljezu.",
+  "achievementTitle_halloween_jokers": "Četiri džokera Apokalipse",
+  "achievementDescription_halloween_jokers": "Otkrij sva četiri džokera za Noć vještica iz oba špila.",
+  "achievementTitle_christmas_list_switch": "Božić: S jedne liste na drugu",
+  "achievementDescription_christmas_list_switch": "Tokom Božića premjesti igrača između spiskova dobre i nestašne djece Djeda Mraza.",
+  "achievementTitle_easter_eggs": "Uskrs: Lovac na jaja",
+  "achievementDescription_easter_eggs": "Pronađi svih sedam skrivenih uskršnjih jaja.",
+  "achievementEasterEgg": "Skriveno uskršnje jaje",
+  "supportLicenses": "Prikaži licence"
+}

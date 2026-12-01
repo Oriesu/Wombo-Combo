@@ -1,0 +1,878 @@
+{
+  "_note": "Seven additional ARB keys for Versus blackjack and dice duel. Regional variants fall back to language locale.",
+  "keys": [
+    "versusTextBlackjack",
+    "versusTextBlackjackInfo",
+    "versusTextBlackjackHit",
+    "versusTextBlackjackStand",
+    "versusTextDiceDuel",
+    "versusTextDiceDuelInfo",
+    "versusTextDiceRoll"
+  ],
+  "translations": {
+    "en": [
+      "Blackjack",
+      "Each player gets two cards. Draw more or stand. The highest total at or below 21 wins.",
+      "Hit",
+      "Stand",
+      "Dice duel",
+      "Each player rolls one die. The highest roll wins; equal rolls are a draw.",
+      "Roll the die"
+    ],
+    "es": [
+      "Blackjack",
+      "Cada jugador recibe dos cartas. Puede pedir más o plantarse. Gana el total más alto sin superar 21.",
+      "Pedir carta",
+      "Plantarse",
+      "Duelo de dados",
+      "Cada jugador lanza un dado. Gana el número más alto; si son iguales, hay empate.",
+      "Lanzar dado"
+    ],
+    "ca": [
+      "Blackjack",
+      "Cada jugador rep dues cartes. Pot demanar-ne més o plantar-se. Guanya la puntuació més alta sense superar 21.",
+      "Demanar carta",
+      "Plantar-se",
+      "Duel de daus",
+      "Cada jugador tira un dau. Guanya el nombre més alt; si són iguals, hi ha empat.",
+      "Tirar el dau"
+    ],
+    "gl": [
+      "Blackjack",
+      "Cada xogador recibe dúas cartas. Pode pedir máis ou plantarse. Gaña a puntuación máis alta sen superar 21.",
+      "Pedir carta",
+      "Plantarse",
+      "Duelo de dados",
+      "Cada xogador lanza un dado. Gaña o número máis alto; se son iguais, hai empate.",
+      "Lanzar o dado"
+    ],
+    "fr": [
+      "Blackjack",
+      "Chaque joueur reçoit deux cartes. Vous pouvez tirer ou rester. Le total le plus élevé sans dépasser 21 gagne.",
+      "Tirer une carte",
+      "Rester",
+      "Duel de dés",
+      "Chaque joueur lance un dé. Le plus grand nombre gagne ; en cas d'égalité, c'est un match nul.",
+      "Lancer le dé"
+    ],
+    "de": [
+      "Blackjack",
+      "Jeder Spieler erhält zwei Karten. Ziehe weitere Karten oder bleibe stehen. Die höchste Summe bis 21 gewinnt.",
+      "Karte ziehen",
+      "Stehen bleiben",
+      "Würfelduell",
+      "Jeder Spieler würfelt einmal. Die höhere Zahl gewinnt; bei Gleichstand ist es unentschieden.",
+      "Würfeln"
+    ],
+    "pt": [
+      "Blackjack",
+      "Cada jogador recebe duas cartas. Pode pedir mais ou parar. Ganha a maior pontuação sem ultrapassar 21.",
+      "Pedir carta",
+      "Parar",
+      "Duelo de dados",
+      "Cada jogador lança um dado. Ganha o número mais alto; valores iguais dão empate.",
+      "Lançar o dado"
+    ],
+    "it": [
+      "Blackjack",
+      "Ogni giocatore riceve due carte. Può chiedere altre carte o fermarsi. Vince il punteggio più alto senza superare 21.",
+      "Chiedi carta",
+      "Stai",
+      "Duello di dadi",
+      "Ogni giocatore lancia un dado. Vince il numero più alto; se sono uguali, è pareggio.",
+      "Lancia il dado"
+    ],
+    "nl": [
+      "Blackjack",
+      "Elke speler krijgt twee kaarten. Neem extra kaarten of pas. De hoogste score van maximaal 21 wint.",
+      "Kaart trekken",
+      "Passen",
+      "Dobbelsteenduel",
+      "Elke speler gooit één dobbelsteen. De hoogste worp wint; bij gelijke worpen is het gelijkspel.",
+      "Gooi de dobbelsteen"
+    ],
+    "af": [
+      "Blackjack",
+      "Elke speler kry twee kaarte. Trek nog kaarte of hou op. Die hoogste telling van hoogstens 21 wen.",
+      "Trek 'n kaart",
+      "Hou op",
+      "Dobbelsteentweestryd",
+      "Elke speler gooi een dobbelsteen. Die hoogste getal wen; gelyke gooie is 'n gelykopuitslag.",
+      "Gooi die dobbelsteen"
+    ],
+    "da": [
+      "Blackjack",
+      "Hver spiller får to kort. Træk flere kort, eller stå. Den højeste sum på højst 21 vinder.",
+      "Træk kort",
+      "Stå",
+      "Terningeduel",
+      "Hver spiller kaster én terning. Det højeste tal vinder; ens kast giver uafgjort.",
+      "Kast terningen"
+    ],
+    "sv": [
+      "Blackjack",
+      "Varje spelare får två kort. Ta fler kort eller stanna. Den högsta summan som inte överstiger 21 vinner.",
+      "Ta kort",
+      "Stanna",
+      "Tärningsduell",
+      "Varje spelare kastar en tärning. Högsta talet vinner; lika kast blir oavgjort.",
+      "Kasta tärningen"
+    ],
+    "nb": [
+      "Blackjack",
+      "Hver spiller får to kort. Trekk flere kort eller stå. Den høyeste summen på maks 21 vinner.",
+      "Trekk kort",
+      "Stå",
+      "Terningduell",
+      "Hver spiller kaster én terning. Høyeste tall vinner; like kast gir uavgjort.",
+      "Kast terningen"
+    ],
+    "nn": [
+      "Blackjack",
+      "Kvar spelar får to kort. Trekk fleire kort eller stå. Den høgaste summen på maks 21 vinn.",
+      "Trekk kort",
+      "Stå",
+      "Terningduell",
+      "Kvar spelar kastar éin terning. Høgaste tal vinn; like kast gir uavgjort.",
+      "Kast terningen"
+    ],
+    "fi": [
+      "Blackjack",
+      "Jokainen pelaaja saa kaksi korttia. Ota lisää kortteja tai jää. Suurin pistemäärä, joka ei ylitä 21:tä, voittaa.",
+      "Ota kortti",
+      "Jää",
+      "Noppakaksintaistelu",
+      "Kumpikin pelaaja heittää noppaa kerran. Suurempi silmäluku voittaa; tasatulos on tasapeli.",
+      "Heitä noppaa"
+    ],
+    "ro": [
+      "Blackjack",
+      "Fiecare jucător primește două cărți. Mai cere cărți sau oprește-te. Câștigă cel mai mare total care nu depășește 21.",
+      "Cere carte",
+      "Stai",
+      "Duel cu zaruri",
+      "Fiecare jucător aruncă un zar. Câștigă numărul mai mare; valorile egale înseamnă egalitate.",
+      "Aruncă zarul"
+    ],
+    "hu": [
+      "Blackjack",
+      "Minden játékos két lapot kap. Kérhetsz újabb lapot, vagy megállhatsz. A legmagasabb, 21-et meg nem haladó érték nyer.",
+      "Lap kérése",
+      "Megállok",
+      "Kockapárbaj",
+      "Mindkét játékos dob egy kockával. A nagyobb szám nyer; azonos dobásnál döntetlen.",
+      "Dobj a kockával"
+    ],
+    "pl": [
+      "Blackjack",
+      "Każdy gracz dostaje dwie karty. Dobieraj karty lub spasuj. Wygrywa najwyższy wynik nieprzekraczający 21.",
+      "Dobierz kartę",
+      "Pas",
+      "Pojedynek na kości",
+      "Każdy gracz rzuca jedną kością. Wygrywa wyższy wynik; równe rzuty oznaczają remis.",
+      "Rzuć kością"
+    ],
+    "cs": [
+      "Blackjack",
+      "Každý hráč dostane dvě karty. Může si vzít další kartu nebo zůstat. Vyhrává nejvyšší součet do 21.",
+      "Vzít kartu",
+      "Zůstat",
+      "Kostkový souboj",
+      "Každý hráč hodí jednou kostkou. Vyšší číslo vyhrává; při shodě je remíza.",
+      "Hodit kostkou"
+    ],
+    "sk": [
+      "Blackjack",
+      "Každý hráč dostane dve karty. Môže si vziať ďalšiu alebo zostať. Vyhráva najvyšší súčet do 21.",
+      "Vziať kartu",
+      "Zostať",
+      "Kockový súboj",
+      "Každý hráč hodí jednou kockou. Vyššie číslo vyhráva; pri zhode je remíza.",
+      "Hodiť kockou"
+    ],
+    "sl": [
+      "Blackjack",
+      "Vsak igralec dobi dve karti. Lahko vzame novo karto ali ostane. Zmaga najvišji seštevek do 21.",
+      "Vzemi karto",
+      "Ostani",
+      "Dvoboj s kockami",
+      "Vsak igralec vrže eno kocko. Višje število zmaga; enaka meta pomenita neodločeno.",
+      "Vrzi kocko"
+    ],
+    "hr": [
+      "Blackjack",
+      "Svaki igrač dobiva dvije karte. Može uzeti još jednu ili stati. Pobjeđuje najveći zbroj koji ne prelazi 21.",
+      "Uzmi kartu",
+      "Stani",
+      "Dvoboj kockicama",
+      "Svaki igrač baca jednu kockicu. Veći broj pobjeđuje; jednaki brojevi znače neriješeno.",
+      "Baci kockicu"
+    ],
+    "bs": [
+      "Blackjack",
+      "Svaki igrač dobija dvije karte. Može uzeti još jednu ili stati. Pobjeđuje najveći zbir koji ne prelazi 21.",
+      "Uzmi kartu",
+      "Stani",
+      "Dvoboj kockicama",
+      "Svaki igrač baca jednu kockicu. Veći broj pobjeđuje; jednaki brojevi znače neriješeno.",
+      "Baci kockicu"
+    ],
+    "sr": [
+      "Блекџек",
+      "Сваки играч добија две карте. Може да узме још једну или да стане. Побеђује највећи збир који не прелази 21.",
+      "Узми карту",
+      "Стани",
+      "Дуел коцкицама",
+      "Сваки играч баца једну коцкицу. Већи број побеђује; исти бројеви значе нерешено.",
+      "Баци коцкицу"
+    ],
+    "sr_Latn": [
+      "Blekdžek",
+      "Svaki igrač dobija dve karte. Može da uzme još jednu ili da stane. Pobeđuje najveći zbir koji ne prelazi 21.",
+      "Uzmi kartu",
+      "Stani",
+      "Duel kockicama",
+      "Svaki igrač baca jednu kockicu. Veći broj pobeđuje; isti brojevi znače nerešeno.",
+      "Baci kockicu"
+    ],
+    "ru": [
+      "Блэкджек",
+      "Каждый игрок получает две карты. Можно взять ещё карту или остановиться. Побеждает наибольшая сумма, не превышающая 21.",
+      "Взять карту",
+      "Остановиться",
+      "Дуэль на кубиках",
+      "Каждый игрок бросает один кубик. Побеждает большее число; одинаковые результаты означают ничью.",
+      "Бросить кубик"
+    ],
+    "uk": [
+      "Блекджек",
+      "Кожен гравець отримує дві карти. Можна взяти ще карту або зупинитися. Перемагає найбільша сума, що не перевищує 21.",
+      "Взяти карту",
+      "Зупинитися",
+      "Дуель на кубиках",
+      "Кожен гравець кидає один кубик. Перемагає більше число; однакові результати означають нічию.",
+      "Кинути кубик"
+    ],
+    "bg": [
+      "Блекджек",
+      "Всеки играч получава две карти. Може да тегли още или да спре. Печели най-високият сбор, който не надвишава 21.",
+      "Изтегли карта",
+      "Спри",
+      "Дуел със зарове",
+      "Всеки играч хвърля един зар. Печели по-голямото число; равните резултати са реми.",
+      "Хвърли зар"
+    ],
+    "el": [
+      "Μπλάκτζακ",
+      "Κάθε παίκτης παίρνει δύο φύλλα. Μπορεί να τραβήξει κι άλλα ή να σταματήσει. Κερδίζει το μεγαλύτερο σύνολο έως το 21.",
+      "Τράβηξε φύλλο",
+      "Σταμάτα",
+      "Μονομαχία με ζάρια",
+      "Κάθε παίκτης ρίχνει ένα ζάρι. Κερδίζει ο μεγαλύτερος αριθμός· στην ισοπαλία δεν υπάρχει νικητής.",
+      "Ρίξε το ζάρι"
+    ],
+    "tr": [
+      "Blackjack",
+      "Her oyuncu iki kart alır. Daha fazla kart çekebilir veya durabilir. 21'i aşmadan en yüksek toplamı yapan kazanır.",
+      "Kart çek",
+      "Dur",
+      "Zar düellosu",
+      "Her oyuncu bir zar atar. En yüksek sayı kazanır; eşit atışlar beraberedir.",
+      "Zar at"
+    ],
+    "ar": [
+      "بلاك جاك",
+      "يحصل كل لاعب على ورقتين. يمكنه سحب المزيد أو التوقف. يفوز صاحب أعلى مجموع لا يتجاوز 21.",
+      "اسحب ورقة",
+      "توقّف",
+      "مبارزة النرد",
+      "يرمي كل لاعب نردًا واحدًا. يفوز الرقم الأعلى، وعند التساوي تكون النتيجة تعادلًا.",
+      "ارمِ النرد"
+    ],
+    "he": [
+      "בלאק ג'ק",
+      "כל שחקן מקבל שני קלפים. אפשר לקחת קלפים נוספים או לעצור. הסכום הגבוה ביותר שאינו עולה על 21 מנצח.",
+      "קח קלף",
+      "עצור",
+      "דו־קרב קוביות",
+      "כל שחקן מטיל קובייה אחת. המספר הגבוה מנצח; אם המספרים שווים, זה תיקו.",
+      "הטל קובייה"
+    ],
+    "fa": [
+      "بلک‌جک",
+      "هر بازیکن دو کارت می‌گیرد. می‌تواند کارت بیشتری بکشد یا توقف کند. بیشترین مجموع بدون عبور از ۲۱ برنده است.",
+      "کارت بکش",
+      "توقف",
+      "نبرد تاس",
+      "هر بازیکن یک تاس می‌اندازد. عدد بالاتر برنده است؛ اعداد برابر مساوی می‌شوند.",
+      "تاس بینداز"
+    ],
+    "hi": [
+      "ब्लैकजैक",
+      "हर खिलाड़ी को दो पत्ते मिलते हैं। और पत्ते लें या रुकें। 21 से ऊपर गए बिना सबसे अधिक अंक वाला जीतता है।",
+      "पत्ता लें",
+      "रुकें",
+      "पासों का मुकाबला",
+      "हर खिलाड़ी एक पासा फेंकता है। बड़ा अंक जीतता है; बराबर अंक होने पर टाई होता है।",
+      "पासा फेंकें"
+    ],
+    "id": [
+      "Blackjack",
+      "Setiap pemain mendapat dua kartu. Ambil kartu lagi atau berhenti. Nilai tertinggi tanpa melebihi 21 menang.",
+      "Ambil kartu",
+      "Berhenti",
+      "Duel dadu",
+      "Setiap pemain melempar satu dadu. Angka tertinggi menang; jika sama, hasilnya seri.",
+      "Lempar dadu"
+    ],
+    "ms": [
+      "Blackjack",
+      "Setiap pemain mendapat dua kad. Ambil lagi atau berhenti. Jumlah tertinggi tanpa melebihi 21 menang.",
+      "Ambil kad",
+      "Berhenti",
+      "Duel dadu",
+      "Setiap pemain membaling satu dadu. Nombor tertinggi menang; jika sama, keputusan seri.",
+      "Baling dadu"
+    ],
+    "vi": [
+      "Blackjack",
+      "Mỗi người chơi nhận hai lá bài. Rút thêm hoặc dừng lại. Ai có tổng điểm cao nhất không quá 21 sẽ thắng.",
+      "Rút bài",
+      "Dừng",
+      "Đấu xúc xắc",
+      "Mỗi người chơi gieo một con xúc xắc. Số lớn hơn thắng; nếu bằng nhau thì hòa.",
+      "Gieo xúc xắc"
+    ],
+    "ja": [
+      "ブラックジャック",
+      "各プレイヤーに2枚のカードを配ります。カードを引くか、そこで止めます。21を超えずに合計が最も高い人が勝ちです。",
+      "カードを引く",
+      "スタンド",
+      "サイコロ対決",
+      "各プレイヤーがサイコロを1回振ります。大きい目が勝ち、同じ目なら引き分けです。",
+      "サイコロを振る"
+    ],
+    "ko": [
+      "블랙잭",
+      "각 플레이어는 카드 두 장을 받습니다. 카드를 더 뽑거나 멈추세요. 21을 넘지 않고 합계가 가장 높은 사람이 이깁니다.",
+      "카드 뽑기",
+      "멈추기",
+      "주사위 대결",
+      "각 플레이어가 주사위를 한 번씩 굴립니다. 더 큰 숫자가 이기며 같으면 무승부입니다.",
+      "주사위 굴리기"
+    ],
+    "zh": [
+      "二十一点",
+      "每位玩家获得两张牌，可以继续要牌或停牌。点数不超过21且最高者获胜。",
+      "要牌",
+      "停牌",
+      "骰子对决",
+      "每位玩家掷一次骰子。点数较大者获胜，相同则平局。",
+      "掷骰子"
+    ],
+    "zh_Hant": [
+      "二十一點",
+      "每位玩家獲得兩張牌，可以繼續要牌或停牌。點數不超過21且最高者獲勝。",
+      "要牌",
+      "停牌",
+      "骰子對決",
+      "每位玩家擲一次骰子。點數較大者獲勝，相同則平手。",
+      "擲骰子"
+    ],
+    "fil": [
+      "Blackjack",
+      "Bawat manlalaro ay makakakuha ng dalawang baraha. Humugot pa o huminto. Panalo ang pinakamataas na puntos na hindi lalampas sa 21.",
+      "Bunot ng baraha",
+      "Huminto",
+      "Labanan ng dice",
+      "Bawat manlalaro ay maghahagis ng isang dice. Panalo ang mas mataas na numero; kapag pareho, tabla.",
+      "Ihagis ang dice"
+    ],
+    "sw": [
+      "Blackjack",
+      "Kila mchezaji anapata karata mbili. Vuta karata zaidi au simama. Jumla kubwa zaidi isiyozidi 21 inashinda.",
+      "Vuta karata",
+      "Simama",
+      "Dueli ya kete",
+      "Kila mchezaji anarusha kete moja. Nambari kubwa zaidi inashinda; zikilingana ni sare.",
+      "Rusha kete"
+    ],
+    "eu": [
+      "Blackjack",
+      "Jokalari bakoitzak bi karta jasotzen ditu. Karta gehiago eskatu edo gelditu. 21 gainditu gabe puntu gehien lortzen duenak irabaziko du.",
+      "Eskatu karta",
+      "Gelditu",
+      "Dadoen lehia",
+      "Jokalari bakoitzak dado bat botatzen du. Zenbaki altuenak irabazten du; berdinketan, ez dago irabazlerik.",
+      "Bota dadoa"
+    ],
+    "th": [
+      "แบล็กแจ็ก",
+      "ผู้เล่นแต่ละคนได้รับไพ่สองใบ จะจั่วเพิ่มหรือหยุดก็ได้ ผู้ที่มีแต้มสูงสุดแต่ไม่เกิน 21 เป็นผู้ชนะ",
+      "จั่วไพ่",
+      "หยุด",
+      "ดวลลูกเต๋า",
+      "ผู้เล่นแต่ละคนทอยลูกเต๋าหนึ่งครั้ง ใครได้แต้มสูงกว่าชนะ ถ้าเท่ากันเสมอ",
+      "ทอยลูกเต๋า"
+    ],
+    "et": [
+      "Blackjack",
+      "Iga mängija saab kaks kaarti. Võta lisakaarte või peatu. Võidab suurim summa, mis ei ületa 21.",
+      "Võta kaart",
+      "Peatu",
+      "Täringuduell",
+      "Iga mängija veeretab ühe täringu. Suurem arv võidab; võrdsed tulemused annavad viigi.",
+      "Veereta täringut"
+    ],
+    "lt": [
+      "Blackjack",
+      "Kiekvienas žaidėjas gauna dvi kortas. Imk daugiau kortų arba sustok. Laimi didžiausia suma, neviršijanti 21.",
+      "Imti kortą",
+      "Sustoti",
+      "Kauliukų dvikova",
+      "Kiekvienas žaidėjas meta po vieną kauliuką. Laimi didesnis skaičius; vienodi skaičiai reiškia lygiąsias.",
+      "Mesti kauliuką"
+    ],
+    "lv": [
+      "Bleksdžeks",
+      "Katrs spēlētājs saņem divas kārtis. Ņem vēl kārtis vai apstājies. Uzvar lielākā summa, kas nepārsniedz 21.",
+      "Ņemt kārti",
+      "Apstāties",
+      "Kauliņu duelis",
+      "Katrs spēlētājs met vienu kauliņu. Lielākais skaitlis uzvar; vienāds rezultāts ir neizšķirts.",
+      "Mest kauliņu"
+    ],
+    "is": [
+      "Blackjack",
+      "Hvor leikmaður fær tvö spil. Dragðu fleiri spil eða stoppaðu. Hæsta summan sem fer ekki yfir 21 vinnur.",
+      "Draga spil",
+      "Standa",
+      "Teningaeinvígi",
+      "Hvor leikmaður kastar einum teningi. Hærri talan vinnur; ef þær eru jafnar er jafntefli.",
+      "Kasta teningi"
+    ],
+    "be": [
+      "Блэкджэк",
+      "Кожны гулец атрымлівае дзве карты. Можна ўзяць яшчэ або спыніцца. Перамагае найбольшая сума, якая не перавышае 21.",
+      "Узяць карту",
+      "Спыніцца",
+      "Дуэль на кубіках",
+      "Кожны гулец кідае адзін кубік. Большы лік перамагае; аднолькавыя вынікі азначаюць нічыю.",
+      "Кінуць кубік"
+    ],
+    "sq": [
+      "Blackjack",
+      "Çdo lojtar merr dy letra. Mund të marrë letra të tjera ose të ndalet. Fiton shuma më e lartë pa kaluar 21.",
+      "Merr letër",
+      "Ndalo",
+      "Duel me zare",
+      "Çdo lojtar hedh një zar. Numri më i madh fiton; numrat e barabartë japin barazim.",
+      "Hidh zarin"
+    ],
+    "mk": [
+      "Блекџек",
+      "Секој играч добива две карти. Може да земе уште или да запре. Победува највисокиот збир што не надминува 21.",
+      "Земи карта",
+      "Застани",
+      "Дуел со коцки",
+      "Секој играч фрла една коцка. Поголемиот број победува; еднаквите резултати се нерешени.",
+      "Фрли коцка"
+    ],
+    "hy": [
+      "Բլեքջեք",
+      "Յուրաքանչյուր խաղացող ստանում է երկու խաղաթուղթ։ Կարելի է վերցնել ևս մեկը կամ կանգ առնել։ Հաղթում է 21-ը չգերազանցող ամենաբարձր միավորը։",
+      "Վերցնել քարտ",
+      "Կանգ առնել",
+      "Զառերի մենամարտ",
+      "Յուրաքանչյուր խաղացող գցում է մեկ զառ։ Ավելի մեծ թիվը հաղթում է, հավասար թվերի դեպքում՝ ոչ-ոքի։",
+      "Գցել զառը"
+    ],
+    "ka": [
+      "ბლექჯექი",
+      "თითოეული მოთამაშე იღებს ორ კარტს. შეგიძლიათ აიღოთ კიდევ კარტი ან გაჩერდეთ. იმარჯვებს ყველაზე მაღალი ჯამი, რომელიც 21-ს არ აჭარბებს.",
+      "კარტის აღება",
+      "გაჩერება",
+      "კამათლის დუელი",
+      "თითოეული მოთამაშე აგორებს ერთ კამათელს. უფრო მაღალი რიცხვი იმარჯვებს; თანაბარი შედეგი ფრეა.",
+      "კამათლის გაგორება"
+    ],
+    "kk": [
+      "Блэкджек",
+      "Әр ойыншы екі карта алады. Тағы карта алуға немесе тоқтауға болады. 21-ден аспайтын ең жоғары ұпай жеңеді.",
+      "Карта алу",
+      "Тоқтау",
+      "Зар дуэлі",
+      "Әр ойыншы бір зар лақтырады. Үлкен сан жеңеді; сандар тең болса, тең ойын.",
+      "Зар лақтыру"
+    ],
+    "uz": [
+      "Blekjek",
+      "Har bir o‘yinchi ikkita karta oladi. Yana karta olish yoki to‘xtash mumkin. 21 dan oshmagan eng yuqori jami yutadi.",
+      "Karta olish",
+      "To‘xtash",
+      "Zar dueli",
+      "Har bir o‘yinchi bitta zar tashlaydi. Katta son yutadi; teng bo‘lsa, durang.",
+      "Zar tashlash"
+    ],
+    "mn": [
+      "Блэкжек",
+      "Тоглогч бүр хоёр хөзөр авна. Нэмж хөзөр авах эсвэл зогсож болно. 21-ээс хэтрээгүй хамгийн өндөр оноо ялна.",
+      "Хөзөр авах",
+      "Зогсох",
+      "Шооны тулаан",
+      "Тоглогч бүр нэг шоо хаяна. Илүү их тоо ялна; ижил бол тэнцэнэ.",
+      "Шоо хаях"
+    ],
+    "ne": [
+      "ब्ल्याकज्याक",
+      "प्रत्येक खेलाडीले दुईवटा तास पाउँछ। थप तास लिन वा रोकिन सकिन्छ। २१ ननाघी सबैभन्दा धेरै अंक ल्याउनेले जित्छ।",
+      "तास लिनुहोस्",
+      "रोकिनुहोस्",
+      "पासाको प्रतिस्पर्धा",
+      "प्रत्येक खेलाडीले एक पटक पासा फ्याँक्छ। ठूलो अंकले जित्छ; बराबर भए खेल बराबरी हुन्छ।",
+      "पासा फ्याँक्नुहोस्"
+    ],
+    "bn": [
+      "ব্ল্যাকজ্যাক",
+      "প্রত্যেক খেলোয়াড় দুটি তাস পায়। আরও তাস নিন অথবা থামুন। ২১ অতিক্রম না করে সর্বোচ্চ মোট পয়েন্ট যার, সে জেতে।",
+      "তাস নিন",
+      "থামুন",
+      "পাশার দ্বৈরথ",
+      "প্রত্যেক খেলোয়াড় একটি পাশা ছোড়ে। বেশি সংখ্যা জেতে; সমান হলে ড্র।",
+      "পাশা ছুড়ুন"
+    ],
+    "ta": [
+      "பிளாக்ஜாக்",
+      "ஒவ்வொரு வீரருக்கும் இரண்டு சீட்டுகள் வழங்கப்படும். மேலும் சீட்டு எடுக்கலாம் அல்லது நிறுத்தலாம். 21-ஐத் தாண்டாமல் அதிக மதிப்பெண் பெற்றவர் வெல்வார்.",
+      "சீட்டு எடு",
+      "நிறுத்து",
+      "பகடைப் போட்டி",
+      "ஒவ்வொரு வீரரும் ஒரு பகடையை உருட்டுவார். அதிக எண் வெல்லும்; இரண்டும் சமமாக இருந்தால் சமநிலை.",
+      "பகடையை உருட்டு"
+    ],
+    "te": [
+      "బ్లాక్‌జాక్",
+      "ప్రతి ఆటగాడికి రెండు కార్డులు వస్తాయి. మరిన్ని కార్డులు తీసుకోవచ్చు లేదా ఆగవచ్చు. 21 దాటకుండా అత్యధిక మొత్తం సాధించినవారు గెలుస్తారు.",
+      "కార్డు తీసుకోండి",
+      "ఆగండి",
+      "పాచికల పోటీ",
+      "ప్రతి ఆటగాడు ఒక పాచిక వేస్తాడు. పెద్ద సంఖ్య గెలుస్తుంది; సమానమైతే డ్రా.",
+      "పాచిక వేయండి"
+    ],
+    "gu": [
+      "બ્લેકજેક",
+      "દરેક ખેલાડીને બે પત્તાં મળે છે. વધુ પત્તાં લો અથવા અટકો. 21થી વધુ ન થાય એવો સૌથી મોટો કુલ સ્કોર જીતે છે.",
+      "પત્તું લો",
+      "અટકો",
+      "પાસાની હરીફાઈ",
+      "દરેક ખેલાડી એક પાસો ફેંકે છે. મોટો નંબર જીતે છે; સરખા નંબર હોય તો ટાઈ થાય છે.",
+      "પાસો ફેંકો"
+    ],
+    "mr": [
+      "ब्लॅकजॅक",
+      "प्रत्येक खेळाडूला दोन पत्ते मिळतात. आणखी पत्ते घ्या किंवा थांबा. 21 पेक्षा जास्त न होता सर्वाधिक गुण मिळवणारा जिंकतो.",
+      "पत्ता घ्या",
+      "थांबा",
+      "फासे द्वंद्व",
+      "प्रत्येक खेळाडू एक फासा टाकतो. मोठा अंक जिंकतो; समान अंक आल्यास बरोबरी होते.",
+      "फासा टाका"
+    ],
+    "pa": [
+      "ਬਲੈਕਜੈਕ",
+      "ਹਰ ਖਿਡਾਰੀ ਨੂੰ ਦੋ ਪੱਤੇ ਮਿਲਦੇ ਹਨ। ਹੋਰ ਪੱਤੇ ਲਵੋ ਜਾਂ ਰੁਕੋ। 21 ਤੋਂ ਵੱਧ ਨਾ ਹੋਣ ਵਾਲਾ ਸਭ ਤੋਂ ਵੱਡਾ ਜੋੜ ਜਿੱਤਦਾ ਹੈ।",
+      "ਪੱਤਾ ਲਵੋ",
+      "ਰੁਕੋ",
+      "ਪਾਸਿਆਂ ਦਾ ਮੁਕਾਬਲਾ",
+      "ਹਰ ਖਿਡਾਰੀ ਇੱਕ ਪਾਸਾ ਸੁੱਟਦਾ ਹੈ। ਵੱਡਾ ਅੰਕ ਜਿੱਤਦਾ ਹੈ; ਬਰਾਬਰ ਹੋਣ 'ਤੇ ਮੈਚ ਟਾਈ ਹੁੰਦਾ ਹੈ।",
+      "ਪਾਸਾ ਸੁੱਟੋ"
+    ],
+    "ur": [
+      "بلیک جیک",
+      "ہر کھلاڑی کو دو پتے ملتے ہیں۔ مزید پتے لیں یا رک جائیں۔ 21 سے تجاوز کیے بغیر سب سے زیادہ مجموعہ جیتتا ہے۔",
+      "پتہ لیں",
+      "رک جائیں",
+      "پانسوں کا مقابلہ",
+      "ہر کھلاڑی ایک پانسہ پھینکتا ہے۔ بڑا عدد جیتتا ہے؛ برابر ہونے پر میچ برابر ہوتا ہے۔",
+      "پانسہ پھینکیں"
+    ],
+    "si": [
+      "බ්ලැක්ජැක්",
+      "සෑම ක්‍රීඩකයෙකුටම කාඩ්පත් දෙකක් ලැබේ. තවත් කාඩ්පත් ගන්න හෝ නවතින්න. 21 ඉක්මවා නොයන ඉහළම එකතුව ජය ගනී.",
+      "කාඩ්පතක් ගන්න",
+      "නවතින්න",
+      "දාදු තරගය",
+      "සෑම ක්‍රීඩකයෙකුම එක් දාදුවක් විසි කරයි. වැඩි අංකය ජය ගනී; සමාන නම් සම තත්ත්වයකි.",
+      "දාදුව විසි කරන්න"
+    ],
+    "my": [
+      "ဘလက်ဂျက်",
+      "ကစားသမားတစ်ဦးစီက ဖဲနှစ်ချပ် ရရှိသည်။ နောက်ထပ်ဖဲယူနိုင်သလို ရပ်လည်းရသည်။ ၂၁ မကျော်ဘဲ အမှတ်အများဆုံးရသူ အနိုင်ရသည်။",
+      "ဖဲတစ်ချပ်ယူရန်",
+      "ရပ်ရန်",
+      "အန်စာတုံးပြိုင်ပွဲ",
+      "ကစားသမားတစ်ဦးစီ အန်စာတုံးတစ်လုံး လှိမ့်သည်။ ပိုကြီးသောနံပါတ် အနိုင်ရပြီး တူပါက သရေဖြစ်သည်။",
+      "အန်စာတုံးလှိမ့်ရန်"
+    ],
+    "km": [
+      "ប្លែកជែក",
+      "អ្នកលេងម្នាក់ៗទទួលបានបៀពីរសន្លឹក។ អាចយកបៀបន្ថែម ឬឈប់។ អ្នកដែលមានពិន្ទុខ្ពស់បំផុតមិនលើស 21 ឈ្នះ។",
+      "យកបៀ",
+      "ឈប់",
+      "ប្រកួតគ្រាប់ឡុកឡាក់",
+      "អ្នកលេងម្នាក់ៗបោះគ្រាប់ឡុកឡាក់មួយ។ លេខធំជាងឈ្នះ ហើយបើស្មើគ្នាគឺស្មើ។",
+      "បោះគ្រាប់ឡុកឡាក់"
+    ],
+    "am": [
+      "ብላክጃክ",
+      "እያንዳንዱ ተጫዋች ሁለት ካርዶችን ይቀበላል። ተጨማሪ ካርድ መውሰድ ወይም ማቆም ይችላል። 21 ሳይበልጥ ከፍተኛው ድምር ያሸንፋል።",
+      "ካርድ ውሰድ",
+      "ቁም",
+      "የዳይስ ውድድር",
+      "እያንዳንዱ ተጫዋች አንድ ዳይስ ይጥላል። ትልቁ ቁጥር ያሸንፋል፤ እኩል ከሆነ አቻ ነው።",
+      "ዳይስ ጣል"
+    ],
+    "so": [
+      "Blackjack",
+      "Ciyaaryahan kastaa wuxuu helaa laba kaar. Kaarar kale qaado ama joogso. Wadarta ugu badan ee aan dhaafin 21 ayaa guulaysata.",
+      "Qaado kaar",
+      "Joogso",
+      "Tartan laadhuu",
+      "Ciyaaryahan kastaa wuxuu tuuraa hal laadhuu. Tirada ugu weyn ayaa guulaysata; haddii ay siman yihiin waa barbaro.",
+      "Tuur laadhuu"
+    ],
+    "ha": [
+      "Blackjack",
+      "Kowane ɗan wasa yana karɓar kati biyu. Ɗauki ƙarin kati ko tsaya. Mafi yawan maki da bai wuce 21 ba shi ne mai nasara.",
+      "Ɗauki kati",
+      "Tsaya",
+      "Gasar ɗan lido",
+      "Kowane ɗan wasa yana jefa lido ɗaya. Lamba mafi girma ce ke cin nasara; idan sun yi daidai, kunnen doki ne.",
+      "Jefa lido"
+    ],
+    "rw": [
+      "Blackjack",
+      "Buri mukinnyi ahabwa amakarita abiri. Ashobora gufata andi cyangwa guhagarara. Ufite amanota menshi atarenze 21 ni we utsinda.",
+      "Fata ikarita",
+      "Hagarara",
+      "Irushanwa ry'uduce tw'amahirwe",
+      "Buri mukinnyi atera agakweto k'umukino kamwe. Umubare munini uratsinda; iyo banganyije ni uburinganire.",
+      "Tera agakweto"
+    ],
+    "ht": [
+      "Blackjack",
+      "Chak jwè resevwa de kat. Ou ka pran lòt kat oswa rete. Pi gwo total ki pa depase 21 genyen.",
+      "Pran yon kat",
+      "Rete",
+      "Dèl zo",
+      "Chak jwè voye yon zo. Pi gwo chif la genyen; si yo menm, se egalite.",
+      "Voye zo a"
+    ],
+    "cy": [
+      "Blackjack",
+      "Mae pob chwaraewr yn cael dau gerdyn. Cymerwch ragor neu stopiwch. Y cyfanswm uchaf heb fynd dros 21 sy'n ennill.",
+      "Cymryd cerdyn",
+      "Stopio",
+      "Gornest dis",
+      "Mae pob chwaraewr yn taflu un dis. Y rhif uchaf sy'n ennill; os ydynt yn gyfartal, mae'n gyfartal.",
+      "Taflu'r dis"
+    ],
+    "ga": [
+      "Blackjack",
+      "Faigheann gach imreoir dhá chárta. Tóg cárta eile nó fan mar atá tú. Buann an t-iomlán is airde nach sáraíonn 21.",
+      "Tóg cárta",
+      "Fan",
+      "Comhrac dísle",
+      "Caitheann gach imreoir dísle amháin. Buann an uimhir is airde; is comhscór é má bhíonn siad cothrom.",
+      "Caith an dísle"
+    ],
+    "fo": [
+      "Blackjack",
+      "Hvør spælari fær tvey kort. Tak fleiri kort ella steðga. Hægsta talið, sum ikki fer upp um 21, vinnur.",
+      "Tak kort",
+      "Steðga",
+      "Terningaeinvígi",
+      "Hvør spælari kastar ein terning. Hægsta talið vinnur; eins tøl geva javnleik.",
+      "Kasta terning"
+    ],
+    "mt": [
+      "Blackjack",
+      "Kull plejer jirċievi żewġ karti. Tista' tieħu aktar karti jew tieqaf. Jirbaħ l-ogħla total li ma jaqbiżx 21.",
+      "Ħu karta",
+      "Ieqaf",
+      "Dwell tad-dadi",
+      "Kull plejer jitfa' dadi wieħed. L-ogħla numru jirbaħ; jekk ikunu ndaqs, ikun hemm parità.",
+      "Itfa' d-dadi"
+    ],
+    "jv": [
+      "Blackjack",
+      "Saben pemain entuk rong kertu. Bisa njupuk kertu maneh utawa mandheg. Jumlah paling dhuwur sing ora ngluwihi 21 menang.",
+      "Njupuk kertu",
+      "Mandheg",
+      "Duel dadu",
+      "Saben pemain nguncalake dadu siji. Angka luwih dhuwur menang; yen padha, seri.",
+      "Uncalake dadu"
+    ],
+    "yue": [
+      "廿一點",
+      "每位玩家先攞兩張牌，可以繼續攞牌或者停牌。唔超過21點而分數最高嗰位就贏。",
+      "攞牌",
+      "停牌",
+      "擲骰對決",
+      "每位玩家擲一次骰。點數大嗰位贏，一樣就打和。",
+      "擲骰"
+    ],
+    "zu": [
+      "Blackjack",
+      "Umdlali ngamunye uthola amakhadi amabili. Angacela amanye noma ame. Othola amaphuzu amaningi angadluli ku-21 uyawina.",
+      "Cela ikhadi",
+      "Yima",
+      "Umncintiswano wamadayi",
+      "Umdlali ngamunye uphonsa idayisi elilodwa. Inombolo enkulu iyawina; uma zilingana, kuyadonsana.",
+      "Phonsa idayisi"
+    ],
+    "as": [
+      "ব্লেকজেক",
+      "প্ৰতিজন খেলুৱৈয়ে দুখন তাচ পায়। আৰু তাচ লওক বা ৰৈ যাওক। ২১ অতিক্ৰম নকৰাকৈ সৰ্বাধিক নম্বৰ পোৱাজনে জিকে।",
+      "তাচ লওক",
+      "ৰৈ যাওক",
+      "পাশাৰ প্ৰতিযোগিতা",
+      "প্ৰতিজন খেলুৱৈয়ে এটা পাশা মাৰে। ডাঙৰ সংখ্যা জিকে; সমান হ’লে ড্ৰ।",
+      "পাশা মাৰক"
+    ],
+    "az": [
+      "Blekcek",
+      "Hər oyunçu iki kart alır. Daha çox kart götürə və ya dayana bilərsiniz. 21-i keçmədən ən yüksək xal qalib gəlir.",
+      "Kart götür",
+      "Dayan",
+      "Zər dueli",
+      "Hər oyunçu bir zər atır. Böyük rəqəm qalib gəlir; bərabər olduqda heç-heçədir.",
+      "Zər at"
+    ],
+    "gd": [
+      "Blackjack",
+      "Gheibh gach cluicheadair dà chairt. Gabh barrachd chairtean no stad. Buannaichidh an t-suim as àirde nach tèid thairis air 21.",
+      "Gabh cairt",
+      "Stad",
+      "Còmhrag dìsnean",
+      "Tilgidh gach cluicheadair aon dìsnean. Buannaichidh an àireamh as àirde; ma bhios iad co-ionann, ’s e geama co-ionann a th’ ann.",
+      "Tilg an dìsnean"
+    ],
+    "ig": [
+      "Blackjack",
+      "Onye egwuregwu ọ bụla na-enweta kaadị abụọ. Were kaadị ọzọ ma ọ bụ kwụsị. Onye nwere akara kacha elu nke na-agafeghị 21 na-emeri.",
+      "Were kaadị",
+      "Kwụsị",
+      "Asọmpi daịs",
+      "Onye egwuregwu ọ bụla na-atụ otu daịs. Nọmba kacha elu na-emeri; ọ bụrụ na ha hà, ọ bụ draw.",
+      "Tụ daịs"
+    ],
+    "kn": [
+      "ಬ್ಲ್ಯಾಕ್‌ಜ್ಯಾಕ್",
+      "ಪ್ರತಿ ಆಟಗಾರನಿಗೆ ಎರಡು ಎಲೆಗಳು ಸಿಗುತ್ತವೆ. ಇನ್ನಷ್ಟು ಎಲೆಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ ಅಥವಾ ನಿಲ್ಲಿ. 21 ಮೀರದ ಅತಿ ಹೆಚ್ಚಿನ ಮೊತ್ತ ಗೆಲ್ಲುತ್ತದೆ.",
+      "ಎಲೆ ತೆಗೆದುಕೊಳ್ಳಿ",
+      "ನಿಲ್ಲಿ",
+      "ಪಗಡೆ ಸ್ಪರ್ಧೆ",
+      "ಪ್ರತಿ ಆಟಗಾರನು ಒಂದು ಪಗಡೆಯನ್ನು ಎಸೆಯುತ್ತಾನೆ. ದೊಡ್ಡ ಸಂಖ್ಯೆ ಗೆಲ್ಲುತ್ತದೆ; ಸಮವಾದರೆ ಡ್ರಾ.",
+      "ಪಗಡೆ ಎಸೆಯಿರಿ"
+    ],
+    "ky": [
+      "Блэкджек",
+      "Ар бир оюнчу эки карта алат. Дагы карта алса болот же токтойт. 21ден ашпаган эң жогорку упай жеңет.",
+      "Карта алуу",
+      "Токтоо",
+      "Чүкө дуэли",
+      "Ар бир оюнчу бир кубик ыргытат. Чоң сан жеңет; бирдей болсо тең чыгат.",
+      "Кубик ыргытуу"
+    ],
+    "lo": [
+      "ແບລັກແຈັກ",
+      "ຜູ້ຫຼິ້ນແຕ່ລະຄົນໄດ້ຮັບໄພ່ສອງໃບ. ສາມາດຈົກໄພ່ເພີ່ມ ຫຼື ຢຸດ. ຄະແນນສູງສຸດທີ່ບໍ່ເກີນ 21 ຊະນະ.",
+      "ຈົກໄພ່",
+      "ຢຸດ",
+      "ດວນໝາກເຕົ໋າ",
+      "ຜູ້ຫຼິ້ນແຕ່ລະຄົນຖິ້ມໝາກເຕົ໋າໜຶ່ງຄັ້ງ. ເລກທີ່ສູງກວ່າຊະນະ; ຖ້າເທົ່າກັນແມ່ນສະເໝີ.",
+      "ຖິ້ມໝາກເຕົ໋າ"
+    ],
+    "ml": [
+      "ബ്ലാക്ക്ജാക്ക്",
+      "ഓരോ കളിക്കാരനും രണ്ട് കാർഡുകൾ ലഭിക്കും. കൂടുതൽ കാർഡുകൾ എടുക്കുകയോ നിർത്തുകയോ ചെയ്യാം. 21 കവിയാതെ ഏറ്റവും കൂടുതൽ പോയിന്റ് നേടുന്നയാൾ ജയിക്കും.",
+      "കാർഡ് എടുക്കുക",
+      "നിർത്തുക",
+      "പകിട മത്സരം",
+      "ഓരോ കളിക്കാരനും ഒരു പകിട ഉരുട്ടുന്നു. വലിയ സംഖ്യ വിജയിക്കും; തുല്യമായാൽ സമനില.",
+      "പകിട ഉരുട്ടുക"
+    ],
+    "or": [
+      "ବ୍ଲାକଜ୍ୟାକ୍",
+      "ପ୍ରତ୍ୟେକ ଖେଳାଳି ଦୁଇଟି କାର୍ଡ ପାଏ। ଆଉ କାର୍ଡ ନିଅନ୍ତୁ କିମ୍ବା ରୁହନ୍ତୁ। ୨୧ ଅତିକ୍ରମ ନକରି ସର୍ବାଧିକ ମୋଟ ସଂଖ୍ୟା ଜିତିବ।",
+      "କାର୍ଡ ନିଅନ୍ତୁ",
+      "ରୁହନ୍ତୁ",
+      "ପାଶା ପ୍ରତିଯୋଗିତା",
+      "ପ୍ରତ୍ୟେକ ଖେଳାଳି ଗୋଟିଏ ପାଶା ଫିଙ୍ଗେ। ବଡ଼ ସଂଖ୍ୟା ଜିତେ; ସମାନ ହେଲେ ଡ୍ର।",
+      "ପାଶା ଫିଙ୍ଗନ୍ତୁ"
+    ],
+    "pcm": [
+      "Blackjack",
+      "Each player go collect two cards. You fit collect more or stop. Person wey get highest total wey no pass 21 go win.",
+      "Collect card",
+      "Stop",
+      "Dice challenge",
+      "Each player go throw one dice. Na bigger number go win; if numbers equal, na draw.",
+      "Throw dice"
+    ],
+    "ps": [
+      "بلېک جېک",
+      "هر لوبغاړی دوه کارتونه اخلي. نور کارتونه واخلئ یا ودرېږئ. تر ۲۱ پورې تر ټولو لوړې نمرې ګټونکی دی.",
+      "کارت واخلئ",
+      "ودرېږئ",
+      "د نرد سیالي",
+      "هر لوبغاړی یوه دانه نرد غورځوي. لوړه شمېره ګټي؛ که برابر وي، لوبه مساوي ده.",
+      "نرد وغورځوئ"
+    ],
+    "rm": [
+      "Blackjack",
+      "Mintga giugader survegn duas chartas. Tira dapli chartas u ferma. La pli auta summa senza surpassar 21 gudogna.",
+      "Tirar ina charta",
+      "Fermar",
+      "Duel da dats",
+      "Mintga giugader bitta in dat. Il dumber pli aut gudogna; sch'ils dumbers èn eguals, èsi pari.",
+      "Bittar il dat"
+    ],
+    "sd": [
+      "بليڪ جيڪ",
+      "هر رانديگر کي ٻه تاش جا پتا ملن ٿا. وڌيڪ پتا وٺو يا بيهو. 21 کان وڌيڪ نه ٿيندڙ سڀ کان وڏو مجموعو کٽي ٿو.",
+      "پتو وٺو",
+      "بيهو",
+      "پاسي جي مقابلي",
+      "هر رانديگر هڪ پاسو اڇلائي ٿو. وڏو انگ کٽي ٿو؛ برابر هجن ته ميچ ڊرا آهي.",
+      "پاسو اڇلايو"
+    ],
+    "tg": [
+      "Блэкҷек",
+      "Ҳар бозигар ду корт мегирад. Метавонад корти дигар гирад ё бозистад. Маблағи баландтарин, ки аз 21 зиёд нест, ғолиб мешавад.",
+      "Корт гиред",
+      "Биистед",
+      "Мусобиқаи зар",
+      "Ҳар бозигар як зар мепартояд. Рақами калонтар ғолиб аст; агар баробар бошанд, мусовӣ мешавад.",
+      "Зар партоед"
+    ],
+    "tk": [
+      "Blekjek",
+      "Her oýunçy iki kartoçka alýar. Ýene kartoçka alyp ýa-da durup bolýar. 21-den geçmeýän iň ýokary jem ýeňýär.",
+      "Kartoçka al",
+      "Dur",
+      "Zar bäsleşigi",
+      "Her oýunçy bir zar zyňýar. Uly san ýeňýär; deň bolsa, oýun deňme-deň tamamlanýar.",
+      "Zar zyň"
+    ],
+    "yo": [
+      "Blackjack",
+      "Olùṣeré kọ̀ọ̀kan gba káàdì méjì. O lè gba káàdì míì tàbí dúró. Ẹni tó bá ní àpapọ̀ tó ga jù tí kò kọjá 21 ló ṣẹ́gun.",
+      "Gba káàdì",
+      "Dúró",
+      "Ìdíje dísì",
+      "Olùṣeré kọ̀ọ̀kan yí dísì kan. Nọ́ńbà tó ga jù ló ṣẹ́gun; tí wọ́n bá dọ́gba, ìdọ́gba ni.",
+      "Yí dísì"
+    ]
+  }
+}

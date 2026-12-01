@@ -1,0 +1,86 @@
+import 'dart:convert';
+
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../data/game_data.dart';
+import 'achievement_catalog.dart';
+
+const String discoveredPrefix = 'achievement_discovered_v1_';
+const String remainingPrefix = 'shared_prompt_pool_remaining_v3_';
+const String playedModesKey = 'achievement_played_generic_modes_v1';
+const String legacyExplorerKey = 'achievement_party_explorer_legacy_v2';
+const String explorerMigrationKey = 'achievement_party_explorer_legacy_v3';
+const String womboStartedKey = 'achievement_wombo_started_v1';
+const String jokersKey = 'achievement_halloween_jokers_v1';
+const String eggsKey = 'achievement_easter_eggs_v1';
+const String christmasSwitchKey = 'achievement_christmas_switch_v1';
+const String horseSuitsKey = 'achievement_horse_won_suits_v1';
+const String womboFinishedKey = 'achievement_wombo_finished_v1';
+const String roulettePlayedKey = 'achievement_roulette_played_v1';
+const String rouletteZeroWinKey = 'achievement_roulette_zero_win_v1';
+const String horseRacePlayedKey = 'achievement_horse_race_played_v1';
+
+const achievementEasterEggIds = <String>{
+  'never_have_i_ever', 'most_likely', 'terrible_decisions', 'truth_or_dare', 'one_two_three', 'team_challenges', 'impostor'
+};
+const achievementJokerIds = <String>{'spanish:1', 'spanish:2', 'poker:1', 'poker:2'};
+
+Future<bool> legacyExplorerUnlocked(SharedPreferences prefs) async {
+  final saved = prefs.getBool(explorerMigrationKey);
+  if (saved != null) return saved;
+  final modes = prefs.getStringList(playedModesKey)?.toSet() ?? <String>{};
+  final oldLegacy = prefs.getBool(legacyExplorerKey);
+  final earned = (oldLegacy ?? const <String>{
+    'never_have_i_ever', 'most_likely', 'terrible_decisions', 'truth_or_dare', 'one_two_three', 'team_challenges'
+  }.every(modes.contains)) || GenericAchievementMode.values.every((mode) => modes.contains(mode.storageKey));
+  await prefs.setBool(explorerMigrationKey, earned);
+  return earned;
+}
+
+Future<AchievementSyncUpdate> explorerProgress(SharedPreferences prefs) async {
+  return AchievementRules.forGenericModes(
+    prefs.getStringList(playedModesKey)?.toSet() ?? <String>{},
+    legacyExplorerUnlocked: await legacyExplorerUnlocked(prefs),
+    womboPlayed: prefs.getBool(womboStartedKey) == true || prefs.getBool(womboFinishedKey) == true,
+    roulettePlayed: prefs.getBool(roulettePlayedKey) == true,
+    horseRacePlayed: prefs.getBool(horseRacePlayedKey) == true
+  );
+}
+
+AchievementSyncUpdate seasonalProgress(SharedPreferences prefs) {
+  final update = AchievementSyncUpdate();
+  final jokers = (prefs.getStringList(jokersKey)?.toSet() ?? <String>{}).intersection(achievementJokerIds).length;
+  final eggs = (prefs.getStringList(eggsKey)?.toSet() ?? <String>{}).intersection(achievementEasterEggIds).length;
+  if (jokers > 0) update.steps[AchievementKeys.halloweenJokers] = jokers;
+  if (eggs > 0) update.steps[AchievementKeys.easterEggs] = eggs;
+  if (prefs.getBool(christmasSwitchKey) == true) update.unlock.add(AchievementKeys.christmasListSwitch);
+  return update;
+}
+
+Set<int> decodeAchievementIndexSet(String raw, int length) {
+  try {
+    final decoded = jsonDecode(raw);
+    if (decoded is! List) return <int>{};
+    return <int>{
+      for (final value in decoded)
+        if (value is int && value >= 0 && value < length) value
+    };
+  } catch (_) {
+    return <int>{};
+  }
+}
+
+Map<String, int> achievementPoolLengths() => <String, int>{
+  AchievementPoolKeys.rules: GameData.rules.length,
+  AchievementPoolKeys.frikiQuestions: GameData.frikiQuestions.length,
+  AchievementPoolKeys.challenges123: GameData.challenges123.length,
+  AchievementPoolKeys.mostLikely:
+      GameData.quienMasProbableFrases.length,
+  AchievementPoolKeys.terribleDecisions: GameData.preferencias.length,
+  AchievementPoolKeys.truths: GameData.verdades.length,
+  AchievementPoolKeys.dares: GameData.retos.length,
+  AchievementPoolKeys.teams: GameData.equipos.length,
+  AchievementPoolKeys.drinkingPhrases: GameData.beber.length,
+  AchievementPoolKeys.impostorPairs: AchievementPoolKeys.impostorWordCount,
+  AchievementPoolKeys.neverHaveIEver: GameData.yoNuncaFrases.length
+};

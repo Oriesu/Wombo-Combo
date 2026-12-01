@@ -1,0 +1,6 @@
+{
+  "@@locale": "es_MX",
+  "deck": "Baraja",
+  "webLoadGamesFailed": "No se pudieron cargar los juegos. Revisa tu conexión.",
+  "supportLicenses": "Ver licencias"
+}
