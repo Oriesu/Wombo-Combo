@@ -15,18 +15,19 @@
     "Ofishin haraji ya ƙirƙiro sabon kuɗi: kowane ɗan wasa ya cire kaya guda 1 kuma ya zauna ba tare da shi ba har wasan ya ƙare",
     "Har wasan ya ƙare, babu wanda zai je bayan gida sai ya ƙarasa abin shansa da farko",
     "'Yan wasa masu tabarau ba sa shan hukuncin filin 'Sha'. Za su iya ba wasu kurɓan da aka ba su 😎",
-    "Duk 'yan wasan da idanunsu suka haɗu a zagaye 2 masu zuwa su sha kurɓa 1 saboda jarumtaka",
+    "Duk ɗan wasan da ya kalle ka cikin ido a zagaye 2 masu zuwa ya sha kurɓa 1 saboda jarumtarsa",
     "Babu wanda zai taɓa wayarsa sai don Wombo Combo ko yin wani ƙalubale. Wanda ya fara karya dokar ya sha kurɓa 3",
     "Ba a yarda a ce 'Eh' ko 'A'a' har wasan ya ƙare. Duk wanda ya faɗi ɗaya daga ciki ya sha kurɓa 2",
     "Babu hutu: kowa ya sha kurɓa 3",
     "A jere, kowane ɗan wasa ya ba duk wanda ya ga dama kurɓa 1",
     "Idan an haife ka a watan da lambarsa ma'aurata ce, ba za ka yi amfani da hannu ɗaya ba har wasan ya ƙare. In ba haka ba, ba za ka yi amfani da hannuwanka biyu ba",
     "Zuba abin sha, sannan ka saka duk abin da kake so a gilashin. Har sai ya ƙare, kowa zai sha daga wannan gilashin",
-    "Har wasan ya ƙare, ƙasa kawai za ka dinga kallo",
+    "A zagaye ɗaya, ƙasa kawai za ka dinga kallo",
     "Ba ka yarda ka juya idan an kira ka ba. Idan ka juya, sha kurɓa 1",
     "Duk lokacin da wani ya ce 'Zagayen wa ne?' ko 'Nawa ne?', dole ka sha",
     "Kowa ya maimaita kalmar ƙarshe ta kowace jimla. Jimla. Kuskure ɗaya = kurɓa 1. Kuskure. A daina idan wani ya ƙarasa abin shansa gaba ɗaya. Gaba ɗaya",
-    "Kai da ɗan wasan da ke gabanka ku riƙa yin ƙalubalen juna"
+    "Kai da ɗan wasan da ke gabanka ku riƙa yin ƙalubalen juna",
+    "Sau biyu a wasan, za ka iya sa wani ɗan wasa ya yi ƙalubale a madadinka. Sau ɗaya kuma dole ka yi ƙalubale a madadin wani ɗan wasa. Idan wasan ya ƙare ba ka yi haka ba, za su iya ɗaukar fansa"
   ],
   "frikiQuestions": [
     "Ku bi juna kuna faɗin sunayen anime. Wanda ya kasa tuno wani ko ya maimaita wanda aka faɗa ya ƙarasa abin shansa",
@@ -971,7 +972,7 @@
     "Sumbaci ɗan wasa mai jinsinka ko ka sha kurɓa 3",
     "Sumbaci bayan ---- kana zana kowace siffa da kake so. Idan ka ƙi ko bai gane ba, sha kurɓa 3",
     "Kowane ɗan wasa ya zaɓi wani sashi wanda abin sha na gaba yakamata ya ƙunshi.",
-    "Kowane ɗan wasa ya zaɓi kalma ɗaya. Aika wa wani saƙo da duk kalmomin ko ka sha kurɓa 4",
+    "Kowane ɗan wasa ya zaɓi kalma ɗaya. Aika wa wani saƙon da ya ƙunshi duk kalmomin ko ka sha kurɓa 4",
     "Duk sauran 'yan wasa su ciji duk wani sashe na jikinka da suka zaɓa. Wanda ya ƙi ya sha kurɓa 3. Kada ku wuce gona da iri",
     "Duk sauran 'yan wasa su mari duk wani sashe na jikinka da suka zaɓa, ko kai ka sha kurɓa 1 ga kowane ɗan wasa",
     "Duk sauran 'yan wasa su lasa duk wani sashe na jikinka da suka zaɓa. Wanda ya ƙi ya sha kurɓa 3. Kada ku wuce gona da iri",
@@ -1202,7 +1203,8 @@
     "Kwanta a ƙasa. ---- ya zuba abin sha a bakinka daga tsayin cm ####0",
     "Kwanta a ƙasa ka bari sauran su taka su tsallake ka",
     "Yi minti 5 kai kaɗai da duk wanda ka zaɓa, ko tsawon lokacin da kake ganin kana buƙata",
-    "Yi minti 5 kai kaɗai da wanda Ƙungiyar ta zaɓa ko ka sha kurɓa 3"
+    "Yi minti 5 kai kaɗai da wanda Ƙungiyar ta zaɓa ko ka sha kurɓa 3",
+    "Ka shiga uku: yi burpees ####"
   ],
   "equipos": [
     "----, sha kurɓa 1 ga kowane mutum marar masoyi a ƙungiyarka",
