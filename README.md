@@ -11,7 +11,7 @@ Wombo Combo is a multiplatform party-game application built with Flutter. The re
 | `platforms/ios/` | iOS application |
 | `platforms/web/` | Browser application |
 
-The current Android, iOS and Web projects use the modern Flutter toolchain; the Legacy project uses its own pinned Flutter SDK. Native iOS builds require macOS and Xcode. Release builds require the appropriate signing configuration.
+The current Android, iOS and Web projects use the modern Flutter toolchain; the Legacy project uses its own pinned Flutter SDK. Native iOS builds require macOS and Xcode, either locally or on the GitHub-hosted Apple Silicon runner. The iOS release script selects GitHub Actions on Linux and supports optional TestFlight upload. Release builds require the appropriate signing configuration.
 
 ## Game modes
 
@@ -40,9 +40,17 @@ Run maintenance commands from the repository root. Each Flutter application has 
 
 Use the [run and release scripts](docs/scripts.md) to build the applications, start Android emulators, install on a connected device, serve Web locally and prepare signed release artifacts.
 
-All validation runs locally on the development machines. Run the relevant local checks before publishing.
+Run the relevant local checks before publishing. The remote iOS workflow additionally verifies the SDK, signing, IPA metadata, bundled notices and artifact integrity before any optional upload to App Store Connect.
 
-Signing credentials, machine-specific settings and compiled release artifacts belong in local storage, not in Git. Release artifacts are collected in the ignored `releases/` directory and may optionally be published to the rolling GitHub Release using `--release`.
+Signing credentials and machine-specific settings must remain outside Git. Remote iOS credentials are stored in separate protected GitHub environments. Release artifacts are collected in the ignored `releases/` directory and may optionally be published to the rolling GitHub Release using `--release`.
+
+From a synchronized Ubuntu checkout, compile, sign and upload an iOS build to App Store Connect using:
+
+```sh
+./scripts/release/ios.sh VERSION CODE --testflight
+```
+
+Add `--release` to update the rolling GitHub Release too. On macOS, the default remains local Xcode compilation; `--remote` forces Actions and `--testflight` selects the remote path. See [remote iOS builds and TestFlight](docs/scripts.md#remote-ios-builds-github-actions) for setup, credential renewal, validation and retry instructions. Uploading does not itself submit the app for App Review or release it in the App Store.
 
 ## Localization
 

@@ -63,4 +63,4 @@ Row-level security blocks direct client access to stored reports. The quota coun
 
 ## Maintenance
 
-Root scripts centralize audits, generation, screenshots and release builds. Make intentional changes to canonical sources and the variant manifest rather than generated application views. Validate actual SDKs, OS behavior, tests and artifacts.
+Root scripts centralize audits, generation, screenshots and release builds. The iOS release entry point delegates remote builds to GitHub Actions on Linux (or when explicitly requested on macOS). Its signing and optional App Store Connect upload jobs run in separate protected environments, transferring only the verified IPA artifact and its digest. The invoking script records the exact source commit and optionally updates the rolling GitHub Release. See [remote iOS release tools](scripts.md#remote-ios-builds-github-actions). Make intentional changes to canonical sources and the variant manifest rather than generated application views. Validate actual SDKs, OS behavior, tests and artifacts.

@@ -48,7 +48,7 @@ For the default Ubuntu SDK locations:
 )
 ```
 
-All validation runs locally, using the appropriate SDK and operating system. For runtime accessibility checks, see [Accessibility](accessibility.md).
+General development checks run locally using the appropriate SDK and operating system. Remote iOS release builds also run signing and IPA validation in GitHub Actions. For runtime accessibility checks, see [Accessibility](accessibility.md).
 
 ### Local build verification
 
@@ -166,21 +166,53 @@ The script builds a signed release AAB and a universal release APK for each Andr
 
 ### iOS
 
-Run on macOS with Xcode, Flutter and distribution signing configured. The script uses Flutter from PATH or `FLUTTER_BIN`, prepares the native project if necessary and updates the pubspec and local Info.plist. Configure signing in Xcode if the native project is newly generated. The release command produces a signed IPA.
+On macOS, the default is a local Xcode build with Flutter and distribution signing configured. The script uses Flutter from PATH or `FLUTTER_BIN`, prepares the native project if necessary and updates the pubspec and local Info.plist. Configure signing in Xcode if the native project is newly generated. On Linux, the script automatically selects GitHub Actions. Use `--remote` on macOS to select the same remote path. `--testflight` always selects the remote path, regardless of operating system.
 
 ### Remote iOS builds (GitHub Actions)
 
-The manual `Build iOS IPA` workflow uses the standard Apple Silicon `xcode-27` runner and the pinned Flutter 3.47.7 revision. The job runs only on the canonical public repository's `main` branch; it skips private repositories and forks before allocating a runner. It regenerates Dart localizations from the ARBs, bootstraps iOS and signs an App Store distribution IPA. It checks the SDK (27 or later), bundle ID, requested version/build, orientations, declared locales and code signature. The build job never pushes version changes, updates a GitHub Release or submits to Apple. The optional `upload_testflight` input enables a separate upload job on the `ios-upload` environment after the verified IPA artifact is available.
+The manual [Build iOS IPA workflow](../.github/workflows/ios.yml) uses the standard Apple Silicon `xcode-27` runner and pinned Flutter 3.47.7 revision. The source checkout must be the canonical public repository's `main` branch; the jobs skip private repositories and forks before allocating runners. The workflow token has read-only contents permission, external actions are pinned by commit SHA, and the jobs use separate protected environments. Standard public runners are intended for this flow; do not switch to a paid larger runner. Review applicable Actions usage and billing settings before changing runner types or repository visibility.
 
-After the repository is public, create the `ios-signing` environment in Settings > Environments. Restrict its deployment branches to `main` (selected branches, not tags). Configure these three environment secrets:
+#### Commands from Ubuntu or macOS
 
-| Secret | Value |
+Start with a clean, synchronized main and an authenticated GitHub CLI with workflow dispatch and repository write access. Linux requires Bash, Git, Python 3 and `gh`, not local Xcode or Flutter for the remote path.
+
+| Command arguments after `ios.sh VERSION CODE` | Result |
 | --- | --- |
-| `IOS_CERTIFICATE_BASE64` | Base64-encoded Apple Distribution PKCS#12 (.p12) containing the certificate and private key |
-| `IOS_CERTIFICATE_PASSWORD` | Password protecting the PKCS#12 export |
-| `IOS_PROFILE_BASE64` | Base64-encoded App Store Connect distribution provisioning profile for `com.javiersanchez.womboCombo` |
+| None | Local Xcode build on macOS; remote signed IPA on Linux |
+| `--remote` | Remote signed IPA on either OS |
+| `--release` | Build and update the rolling GitHub Release |
+| `--testflight` | Remote build and upload to App Store Connect |
+| `--release --testflight` | Remote build, Apple upload and GitHub Release publication |
+| `--publish-only` | Publish an existing locally recorded IPA to GitHub; no build or Apple upload |
 
-Export the distribution identity from Keychain Access and obtain the corresponding App Store Connect provisioning profile from Apple's developer portal. A development certificate/profile cannot sign an App Store submission. On the Mac, use GitHub CLI to set environment secrets directly from private files outside the checkout:
+```sh
+git pull --ff-only origin main
+./scripts/release/ios.sh VERSION CODE --testflight
+# Alternatively, add --release to also publish to GitHub.
+```
+
+Replace VERSION and CODE with the intended new version and an unused store build number. Do not send the same build twice. `--publish-only` cannot be combined with `--remote` or `--testflight`.
+
+The remote script updates, commits and pushes the iOS pubspec version **before** dispatching the workflow, even without `--release`. It selects the execution using a unique request ID and verifies its exact source SHA. The workflow confirms the expected checkout and SDK, regenerates localizations, bootstraps the native project, runs signing tests and produces a distribution IPA. It checks the bundle ID, version/build, SDK (27 or later), orientations, declared locales, notices and code signature. The verified IPA and its SHA-256 manifest are uploaded as an artifact retained for one day.
+
+When requested, a separate upload job downloads that exact artifact, compares its SHA-256 with the build-job output and submits it using `xcrun altool`. The invoking script waits for the execution, downloads the artifact, checks its digest, metadata and notices again, copies the IPA to `releases/ios.ipa` and records its source commit and hashes in the existing local receipt. With `--release`, it additionally publishes the IPA to `current` while preserving Android assets. Without `--release`, the GitHub Release and tag remain unchanged. The workflow itself does not push source or edit GitHub Releases.
+
+#### One-time credential configuration
+
+Create the environments [ios-signing and ios-upload in repository settings](https://github.com/Oriesu/Wombo-Combo/settings/environments). Restrict both to selected deployment branches, with only the exact `main` branch permitted and no tags. Restrict repository write access and review changes to main, workflows and dependencies before signing or uploading. The branch restriction does not prevent trusted maintainers with write access from changing the workflow itself.
+
+| Environment | Secret | Value |
+| --- | --- | --- |
+| ios-signing | `IOS_CERTIFICATE_BASE64` | Base64-encoded Apple Distribution PKCS#12 (.p12), including the private key |
+| ios-signing | `IOS_CERTIFICATE_PASSWORD` | Password for the .p12 export |
+| ios-signing | `IOS_PROFILE_BASE64` | Base64-encoded App Store Connect distribution provisioning profile |
+| ios-upload | `ASC_KEY_ID` | App Store Connect team API Key ID |
+| ios-upload | `ASC_ISSUER_ID` | App Store Connect Issuer ID |
+| ios-upload | `ASC_PRIVATE_KEY` | Raw contents of the .p8 file (not Base64) |
+
+**Distribution signing:** Export an Apple Distribution identity with its private key from macOS Keychain Access. In [Apple Developer — Profiles](https://developer.apple.com/account/resources/profiles/list), generate an explicit App Store Connect distribution profile for `com.javiersanchez.womboCombo` selecting that same certificate. A development or Ad Hoc profile is not suitable. Do not revoke a working certificate just to configure CI. Store the files outside the checkout.
+
+On macOS, use the actual private file paths:
 
 ```sh
 base64 -i "$HOME/Documents/distribution.p12" | tr -d '\n' | gh secret set IOS_CERTIFICATE_BASE64 --env ios-signing
@@ -188,9 +220,71 @@ gh secret set IOS_CERTIFICATE_PASSWORD --env ios-signing
 base64 -i "$HOME/Documents/app-store.mobileprovision" | tr -d '\n' | gh secret set IOS_PROFILE_BASE64 --env ios-signing
 ```
 
-Use the actual local paths and enter the password interactively. Do not commit credentials or send them in messages. Keep write access to the repository restricted and review workflow/dependency changes before authorizing a signed build. The temporary keychain and provisioning profile are removed by the build script. The artifact contains only the IPA, not signing keys, and expires after one day. Artifacts of public repositories are accessible to signed-in GitHub users with repository access; do not use this workflow for confidential binaries.
+Enter the .p12 password interactively. On Ubuntu, the equivalent Base64 command is `base64 -w 0 FILE`. Never echo private material, place it in source control or share it in messages.
 
-In Actions > Build iOS IPA > Run workflow, choose main and enter the release version and build number. Download the artifact from the completed run and upload the IPA to Apple manually, or explicitly enable `upload_testflight`. The local release scripts remain available. Standard public runners are free under GitHub's published billing policy; do not switch to a larger paid runner. For additional protection against charges, keep paid Actions usage disabled or configure an applicable zero spending budget.
+**Apple upload:** In [App Store Connect — Users and Access — Integrations](https://appstoreconnect.apple.com/access/integrations/api), create a team API key with Developer access, note the Key ID and Issuer ID and download its private .p8 file (downloadable once). Team keys are not limited to this one app; use the least privilege needed and revoke unused keys. On either development machine:
+
+```sh
+gh secret set ASC_KEY_ID --repo Oriesu/Wombo-Combo --env ios-upload
+gh secret set ASC_ISSUER_ID --repo Oriesu/Wombo-Combo --env ios-upload
+gh secret set ASC_PRIVATE_KEY --repo Oriesu/Wombo-Combo --env ios-upload < /private/path/AuthKey_KEYID.p8
+```
+
+Replace the example path with the actual file; enter the two identifiers interactively. Verify the secret names and environment policies without exposing values:
+
+```sh
+for env in ios-signing ios-upload; do
+  gh secret list --repo Oriesu/Wombo-Combo --env "$env"
+  gh api "repos/Oriesu/Wombo-Combo/environments/$env" --jq .deployment_branch_policy
+  gh api "repos/Oriesu/Wombo-Combo/environments/$env/deployment-branch-policies" --jq '.branch_policies[] | {name,type}'
+done
+```
+
+The expected policy is custom selected branches/tags with a single branch named main. Configure the settings before running the first signed upload. The build job receives only signing secrets, imports them into a temporary keychain/profile and removes them on exit. The upload job receives only API secrets, writes a temporary private key with restrictive permissions and removes it on exit. Neither job packages private keys in the artifact. Public repository artifacts are accessible to signed-in users with repository access; do not use this workflow for confidential binaries.
+
+#### Credential renewal and troubleshooting
+
+Check certificate and provisioning-profile expiration before a planned release. Renew the profile when it expires or the selected certificate changes; replace both certificate secrets only when replacing the exported identity/password. Rotate the App Store Connect key separately if necessary. A new profile must authorize the actual exported signing identity. To diagnose a certificate/profile mismatch on the Mac:
+
+```sh
+openssl pkcs12 -legacy -in "$HOME/Documents/distribution.p12" -clcerts -nokeys | openssl x509 -noout -subject -dates -fingerprint -sha1
+security cms -D -i "$HOME/Documents/app-store.mobileprovision" | python3 -c '
+import sys, plistlib, hashlib
+p = plistlib.loads(sys.stdin.buffer.read())
+print("Profile:", p["Name"])
+print("Expires:", p["ExpirationDate"])
+for cert in p["DeveloperCertificates"]:
+    print("SHA-1:", hashlib.sha1(cert).hexdigest().upper())
+'
+```
+
+The first command assumes OpenSSL 3; omit `-legacy` with older implementations that do not support it. The certificate fingerprint (ignoring colons and case) must be present in the profile. A profile mismatch can be fixed by generating the correct profile and replacing `IOS_PROFILE_BASE64` without revoking the certificate or changing the other secrets. The signing script rejects expired, mismatched and non-distribution profiles.
+
+#### Monitoring, recovery and TestFlight
+
+The release script prints the run URL. For manual dispatch or recovery, use:
+
+```sh
+gh workflow run ios.yml --ref main -f version=VERSION -f build_number=CODE -f upload_testflight=true
+gh run list --workflow=ios.yml --limit 5
+gh run watch RUN_ID --exit-status
+gh run view RUN_ID --log-failed
+gh run download RUN_ID --name wombo-combo-ios-VERSION-CODE --dir releases/audit/ci-test
+```
+
+Replace placeholders with real values. Manual dispatch does not change the tracked pubspec or create a release receipt; use the release script for normal versioned publications. If the build succeeds but the Apple upload fails, the script attempts to download and preserve the signed IPA and receipt before returning a failure. Check App Store Connect for the build before retrying an ambiguous upload. If Apple has not received it and the artifact is still available, retry only failed jobs with `gh run rerun RUN_ID --failed`. If Apple received the binary, do not resend it. If the local download was interrupted, recover the artifact before its one-day expiry and verify its manifest and metadata. To publish an already recorded IPA to GitHub, use `--publish-only`; it never retries the Apple upload. If the receipt is absent, use the verified actual build SHA with `--publish-only --source-commit SHA` only after independently checking the binary's provenance.
+
+An `altool` success means Apple accepted the upload, not that processing, beta review, export-compliance questions or tester distribution are complete. Check the build in [TestFlight](https://appstoreconnect.apple.com/) before distributing it or submitting it for App Review. Neither the workflow nor the release script submits an app for App Review or explicitly assigns tester groups; existing App Store Connect distribution settings can still apply.
+
+#### Verified remote release evidence (2026-12-01)
+
+| Run | Result |
+| --- | --- |
+| [46712549113](https://github.com/Oriesu/Wombo-Combo/actions/runs/46712549113) | Initial signing failure: certificate did not match the provisioning profile. |
+| [46716052250](https://github.com/Oriesu/Wombo-Combo/actions/runs/46716052250) | Signed 3.0.4+90 successfully using Xcode/SDK 27.1 after replacing the mismatched profile. |
+| [46723827976](https://github.com/Oriesu/Wombo-Combo/actions/runs/46723827976) | Signed 3.0.5+92 and uploaded successfully to App Store Connect from the separate upload job. |
+
+For the third run, the checked-out source was `4133c10686c2da36361f96042f1694ddc3ff339f`. The logs confirm Xcode/SDK 27.1, 522 declared locales, correct orientations, zero failed structural notice checks, a verified signed IPA and a successful digest comparison in the upload job. IPA SHA-256: `bdd0eda5808bbb00db72703431d9df5f1404e8b36d3b014f9870cfaa257f9a50`. Apple reported `UPLOAD SUCCEEDED with no errors`; the maintainer observed the build processing in TestFlight. Final processing and tester availability were not independently verified. At the time of this documentation update, the rolling GitHub Release still contains iOS 3.0.4+90; it was not replaced by this TestFlight-only run.
 
 ### Artifacts and Git
 
@@ -202,11 +296,11 @@ Artifacts are copied to `releases/` in the repository root:
 | Android Legacy | `android_legacy.aab`, `android_legacy.apk` |
 | iOS | `ios.ipa` |
 
-The directory is ignored by Git. Filenames are fixed: successful builds replace the corresponding files and remove older version-suffixed copies of the same artifact type from the local release directory. Other platforms are unaffected. The scripts commit only tracked version files and push to `origin/main` after all builds for that script succeed. Keep signing credentials, generated native files and machine-specific properties out of Git.
+The directory is ignored by Git. Filenames are fixed: successful builds replace the corresponding files and remove older version-suffixed copies of the same artifact type from the local release directory. Other platforms are unaffected. Local release scripts commit only tracked version files and push to `origin/main` after all builds for that script succeed. Remote iOS commits and pushes the tracked version first so Actions can build the exact versioned source; a failed remote build does not roll back that commit. Keep signing credentials, generated native files and machine-specific properties out of Git.
 
 ### Optional GitHub Release publication
 
-Add `--release` to either release script to publish its artifacts after a successful local build and Git push. Install GitHub CLI (`gh`) and authenticate with `gh auth login` on each development machine; the account must have write access to the repository.
+Add `--release` to either release script to publish its artifacts after a successful build (local or remote) and Git push. Install GitHub CLI (`gh`) and authenticate with `gh auth login` on each development machine; the account must have write access to the repository.
 
 ```sh
 ./scripts/release/android.sh VERSION CODE --release
@@ -224,9 +318,9 @@ To retry publishing existing local artifacts without recompiling, use the same r
 ./scripts/release/ios.sh VERSION CODE --publish-only
 ```
 
-Successful builds save an ignored JSON receipt in `releases/` before pushing the version commit, recording the exact source SHA, versions, sizes and hashes. The retry verifies the receipt and skips all SDK and compilation steps. If the artifact predates this receipt mechanism, supply its actual build commit using `--publish-only --source-commit SHA`; the script checks the version in that commit and records the local hashes. An explicit commit for a pre-existing artifact is the maintainer's provenance assertion, not a reconstruction from binary contents. Never substitute HEAD merely because it is newer. If the recorded source is already an ancestor of remote main, the script skips the redundant main push. If the source and main diverged, it stops without force-pushing main; reconcile the source safely before retrying. Do not publish from two machines concurrently.
+Successful builds save an ignored JSON receipt in `releases/`, recording the exact source SHA, versions, sizes and hashes. Local builds record it before pushing their version commit; remote iOS records it after downloading and validating the IPA built from the already pushed version commit. The retry verifies the receipt and skips all SDK and compilation steps. If the artifact predates this receipt mechanism, supply its actual build commit using `--publish-only --source-commit SHA`; the script checks the version in that commit and records the local hashes. An explicit commit for a pre-existing artifact is the maintainer's provenance assertion, not a reconstruction from binary contents. Never substitute HEAD merely because it is newer. If the recorded source is already an ancestor of remote main, the script skips the redundant main push. If the source and main diverged, it stops without force-pushing main; reconcile the source safely before retrying. Do not publish from two machines concurrently.
 
-If a build fails, local version edits and successful artifacts remain for diagnosis. Review `git diff` and confirm or restore version files before retrying. If a push fails, reconcile the branch without force-pushing. Synchronize the other development machine before running its release script.
+If a local build fails, local version edits and successful artifacts remain for diagnosis. Review `git diff` and confirm or restore version files before retrying. For remote iOS, the version commit may already be on main; inspect the run and whether Apple received the build before retrying. If a push fails, reconcile the branch without force-pushing. Synchronize the other development machine before running its release script.
 
 Check Bash syntax without building or installing:
 
@@ -307,14 +401,3 @@ Unit tests: `python3 -m unittest scripts.audits.test_prepublication_audits`.
 For evidence reconciliation, add `--export-notices releases/audit/published-notices` to the release audit. It writes the decompressed Flutter notice text, parsed native Android or iOS notice entries, verified Android supplemental texts, and binary hash/size metadata to per-target directories. Use `--github` to require matching published binary digests; mismatched binaries are not exported. Use a fresh destination to avoid stale evidence. Web export contains the Flutter notice text, not remote deployment evidence. No application or signing data is extracted.
 
 Android builds generate `wombo_sdk_notices.json` from resolved external SDK archives to preserve distinct embedded license variants with the same name. The release auditor accepts `--require-sdk-notices` to require this resource in newly compiled Android packages and exports it when `--export-notices` is used. It checks structure, not completeness against the source archives.
-
-### Remote iOS release script and TestFlight
-
-On Linux the iOS release script builds via GitHub Actions automatically. On macOS, local Xcode is still the default; `--remote` forces Actions, and `--testflight` selects Actions and requests upload to App Store Connect. Configure the `ios-upload` environment with only the `main` branch permitted (no tags), and environment secrets `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_PRIVATE_KEY` (raw .p8 contents). Keep the Apple API key restricted to the Developer role. The signing environment is separate. No credentials are needed on the invoking Ubuntu machine other than authenticated GitHub CLI and Git push access.
-
-```bash
-./scripts/release/ios.sh 3.0.5 92 --testflight
-# Add --release to also update the rolling GitHub Release.
-```
-
-The remote path commits and pushes the iOS version before dispatch, verifies the exact run source SHA using a unique request ID, waits for completion, checks the IPA digest and metadata, downloads to releases/ios.ipa and records the existing provenance receipt. The upload job uses only the signed artifact and its expected SHA-256, with a temporary API key file removed on exit. The upload does not submit for App Review or automatically distribute to testers. Apple processing remains separate. GitHub artifacts expire after one day. If the upload job fails, the script attempts to retain the built IPA and receipt; inspect the run and retry only the failed job, checking Apple for an existing build before attempting another upload. A build-only workflow remains the default. `--publish-only` remains GitHub-only, and cannot be combined with `--testflight` or `--remote`. On the remote path, source version changes are pushed before building, even without `--release`.
