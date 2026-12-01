@@ -18,7 +18,7 @@
     "Tatimet kërkojnë tarifë shtesë: secili heq një rrobë dhe rri pa të deri në fund të lojës.",
     "Deri në fund të lojës askush nuk shkon në tualet pa mbaruar më parë gotën.",
     "Lojtarët me syze kanë imunitet ndaj kutive “Pi”. Mund t’ua kalojnë gllënjkat e tyre të tjerëve 😎",
-    "Çdo dyshe lojtarësh që kryqëzon shikimet gjatë 2 raundeve të ardhshme pi nga 1 gllënjkë për guximin.",
+    "Lojtarët që të shikojnë në sy gjatë 2 raundeve të ardhshme duhet të pinë nga një gllënjkë për guximin e tyre",
     "Askush nuk prek telefonin, përveçse për Wombo Combo ose për të bërë sfidat. I pari që e prek pi 3 gllënjka.",
     "Fjalët “po” dhe “jo” janë të ndaluara për këtë lojë. Kush i thotë pi 2 gllënjka.",
     "S’ka mëshirë sonte: të gjithë pinë 3 gllënjka.",
@@ -27,11 +27,12 @@
     "Nëse sonte qarkullon bar, për 2 raunde çdo gllënjkë zëvendësohet me një thithje. Nëse s’ka bar ose dikush nuk tymos, numri i gllënjkave për të thjesht dyfishohet ☺️",
     "Nëse ke lindur në muaj me numër çift, nuk përdor dot njërin krah deri në fund. Nëse është tek, nuk përdor dot asnjërin.",
     "Mbush një gotë me çfarë të duash. Derisa të boshatiset, të gjithë pinë prej saj.",
-    "Për pjesën tjetër të lojës mund të shikosh vetëm poshtë.",
+    "Për një raund mund të shikosh vetëm poshtë",
     "Nuk mund të kthehesh kur të thërrasin. Nëse e bën, pi 1 gllënjkë.",
     "Pi sa herë dikush pyet “Kujt i bie?” ose “Mua më bie?”",
     "Të gjithë përsërisin fjalën e fundit të çdo fjalie. Fjalie. 1 gllënjkë për çdo gabim. Gabim. Rregulli mbaron kur dikush pi një gotë të plotë me një frymë. Frymë.",
-    "Ti dhe lojtari përballë bëni të dyja sfidat."
+    "Ti dhe lojtari përballë bëni të dyja sfidat.",
+    "Dy herë gjatë lojës mund t’i kërkosh një lojtari tjetër të bëjë një sfidë në vendin tënd. Një herë gjatë lojës duhet të bësh një sfidë në vend të një lojtari tjetër. Nëse loja mbaron dhe nuk e ke bërë këtë, të tjerët mund të hakmerren"
   ],
   "frikiQuestions": [
     "Me radhë, thoni anime. Kush ngec ose përsërit një, mbaron gotën.",
@@ -988,7 +989,7 @@
     "Puth një lojtar të të njëjtit seks ose pi 3 gllënjka.",
     "---- është kanavaca jote. Vizato diçka në shpinën e këtij lojtari me gojë. Nëse s’e gjen ose refuzon, pi 3 gllënjka.",
     "Secili lojtar zgjedh një përbërës që duhet të përmbajë pija jote e ardhshme.",
-    "Të tjerët thonë nga një fjalë. Dërgoji dikujt mesazh që përmban të gjitha fjalët ose pi 4 gllënjka.",
+    "Çdo lojtar zgjedh një fjalë. Dërgoji dikujt një mesazh që përmban të gjitha ato fjalë ose pi 4 gllënjka",
     "Çdo lojtar tjetër të kafshon aty ku zgjedh. Kush refuzon pi 3 gllënjka. Mos e teproni.",
     "Çdo lojtar tjetër të jep një shuplakë në pjesën e trupit që zgjedh. Përndryshe, pi 1 gllënjkë për çdo lojtar.",
     "Çdo lojtar tjetër të lëpin aty ku zgjedh. Kush refuzon pi 3 gllënjka. Mos e teproni.",
@@ -1236,7 +1237,8 @@
     "Shtrihu në dysheme dhe lëri të tjerët të kalojnë sipër teje.",
     "---- merr një foto provokuese. Shko në tualet, bëje dhe dërgoje.",
     "Shko 5 minuta vetëm me personin që zgjedh vetë — ose sa të duhet.",
-    "Shko 5 minuta vetëm me personin që zgjedh grupi ose pi 3 gllënjka."
+    "Shko 5 minuta vetëm me personin që zgjedh grupi ose pi 3 gllënjka.",
+    "Sa ters: bëj #### burpees"
   ],
   "equipos": [
     "---- pi 1 gllënjkë për çdo single në ekipin e vet.",
