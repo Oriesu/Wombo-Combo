@@ -18,7 +18,7 @@
     "Yeni bir 'vergi' geldi: herkes bir parça kıyafetini çıkarır ve oyun bitene kadar geri giymez.",
     "Oyun bitene kadar kimse içkisini bitirmeden tuvalete gidemez.",
     "Gözlüklü oyuncular 'İç' karelerinden muaf. Kendilerine çıkan yudumları başkalarına dağıtabilirler 😎",
-    "Önümüzdeki 2 tur boyunca göz göze gelen herkes cesaretinin bedeli olarak 1 yudum içer.",
+    "Önümüzdeki 2 tur boyunca seninle göz göze gelen oyuncular cesaretlerinin bedeli olarak bir yudum içmek zorunda",
     "Wombo Combo oynamak ya da bir görevi yapmak dışında telefona dokunmak yasak. İlk dokunan 3 yudum içer.",
     "Bu oyun boyunca 'Evet' ve 'Hayır' demek yasak. Bu kelimelerden birini söyleyen 2 yudum içer.",
     "Kötülere huzur yok: herkes 3 yudum içer.",
@@ -27,11 +27,12 @@
     "Bu gece ortamda ot varsa, 2 tur boyunca her yudum bir nefese dönüşür. Ot yoksa ya da ot kullanmıyorsan yudumların iki katına çıkar ☺️",
     "Çift numaralı bir ayda doğduysan oyun boyunca bir kolunu kullanamazsın; tek numaralı bir ayda doğduysan iki kolunu da kullanamazsın.",
     "Bir içki hazırla ve bardağa istediğini koy. Bardak boşalana kadar herkes o bardaktan içer.",
-    "Oyunun geri kalanında sadece aşağı bakabilirsin.",
+    "Bir tur boyunca sadece aşağı bakabilirsin",
     "Biri sana seslendiğinde arkana dönmek yasak. Dönersen 1 yudum iç.",
     "Biri 'Sıra kimde?' ya da 'Sıra bende mi?' dediğinde içmek zorundasın.",
     "Herkes her cümlenin son kelimesini tekrar etsin. Etsin. Her hata 1 yudum. Yudum. Birisi dolu bardağını tek dikişte bitirince kural biter. Biter.",
-    "Sen ve karşındaki oyuncu birbirinizin görevlerini de yapmak zorundasınız."
+    "Sen ve karşındaki oyuncu birbirinizin görevlerini de yapmak zorundasınız.",
+    "Oyun boyunca iki kez başka bir oyuncuya kendi yerine bir görev yaptırabilirsin. Oyun boyunca bir kez başka bir oyuncunun yerine bir görev yapmalısın. Oyun biter de bunu yapmamış olursan diğerleri intikam alabilir"
   ],
   "frikiQuestions": [
     "Sırayla anime isimleri söyleyin. Bulamayan ya da tekrar eden içkisini bitirir.",
@@ -988,7 +989,7 @@
     "Kendi cinsiyetinden bir oyuncuyu öp ya da 3 yudum iç.",
     "---- adlı oyuncunun sırtına öpücüklerle istediğin bir şekli çiz. Yapmazsan ya da ne çizdiğini tahmin edemezse 3 yudum iç.",
     "Her oyuncu bir sonraki içeceğinin içermesi gereken bir malzemeyi seçer.",
-    "Herkes bir kelime seçsin. Birine tüm bu kelimeleri içeren bir mesaj gönder ya da 4 yudum iç.",
+    "Her oyuncu bir kelime seçer. Birine bu kelimelerin hepsini içeren bir mesaj gönder ya da 4 yudum iç",
     "Diğer oyuncuların her biri seçtiği bir yerinden seni ısırsın. Reddeden her kişi 3 yudum içer; sınırı aşmak yok.",
     "Diğer oyuncuların her biri seçtiği bir yerine tokat atsın. Bunu istemezsen oyuncu başına 1 yudum iç.",
     "Diğer oyuncuların her biri seçtiği bir yerini yalasın. Reddeden her kişi 3 yudum içer; sınırı aşmak yok.",
@@ -1236,7 +1237,8 @@
     "Yere uzan; diğer oyuncular üstünden geçsin.",
     "Tuvalete git, kışkırtıcı bir fotoğraf çek ve ---- adlı oyuncuya gönder.",
     "İstediğin biriyle 5 dakika yalnız kal — ya da gerekli gördüğün kadar.",
-    "Grubun seçtiği kişiyle 5 dakika yalnız kal ya da 3 yudum iç."
+    "Grubun seçtiği kişiyle 5 dakika yalnız kal ya da 3 yudum iç.",
+    "Yandın: #### burpee yap"
   ],
   "equipos": [
     "----, takımındaki her bekâr oyuncu için 1 yudum iç.",
