@@ -15,18 +15,19 @@
     "Pejabat cukai cipta caj baru: setiap pemain tanggalkan satu helai pakaian dan jangan pakai semula sampai permainan tamat",
     "Sampai permainan tamat, tiada siapa boleh pergi tandas sebelum habiskan minuman masing-masing",
     "Pemain yang pakai cermin mata kebal dari petak 'Minum'. Dorang boleh beri teguk yang dikenakan kepada pemain lain 😎",
-    "Mana-mana pemain yang bertentang mata dalam 2 pusingan seterusnya mesti minum 1 teguk sebab berani sangat",
+    "Pemain yang memandang tepat ke mata kau sepanjang 2 pusingan seterusnya mesti minum seteguk kerana keberanian mereka",
     "Tiada siapa boleh sentuh telefon kecuali untuk main Wombo Combo atau buat cabaran. Orang pertama yang melanggar peraturan minum 3 teguk",
     "Tak boleh sebut 'Ya' atau 'Tidak' sampai permainan tamat. Sesiapa yang sebut salah satu perkataan terlarang itu minum 2 teguk",
     "Tak ada rehat untuk orang nakal: semua orang minum 3 teguk",
     "Ikut turutan giliran, setiap pemain pilih sesiapa sahaja untuk minum 1 teguk",
     "Kalau lu lahir pada bulan bernombor genap, lu tak boleh guna sebelah lengan sepanjang permainan. Kalau tidak, lu tak boleh guna kedua-dua lengan",
     "Tuang satu minuman dan masukkan apa sahaja yang lu nak ke dalam gelas. Sampai gelas itu kosong, semua orang minum dari gelas yang sama",
-    "Sepanjang baki permainan, lu hanya boleh pandang ke bawah",
+    "Kau hanya boleh pandang ke bawah selama satu pusingan",
     "Lu tak boleh menoleh bila seseorang panggil lu. Kalau menoleh, minum 1 teguk",
     "Lu mesti minum setiap kali seseorang berkata 'Giliran siapa?' atau 'Giliran gua ke?'",
     "Semua orang mesti ulang perkataan terakhir setiap ayat. Ayat. Minum 1 teguk untuk setiap kesilapan. Kesilapan. Berhenti bila seseorang habiskan satu minuman sekali gus. Sekali gus",
-    "Lu dan pemain yang duduk bertentangan mesti buat cabaran satu sama lain"
+    "Lu dan pemain yang duduk bertentangan mesti buat cabaran satu sama lain",
+    "Dua kali sepanjang permainan, kau boleh minta pemain lain buat cabaran bagi pihak kau. Sekali sepanjang permainan, kau mesti buat cabaran bagi pihak pemain lain. Kalau permainan tamat dan kau belum buat begitu, pemain lain boleh membalas dendam"
   ],
   "frikiQuestions": [
     "Bergilir-gilir sebut anime. Siapa yang tak dapat fikir jawapan lain atau ulang jawapan mesti habiskan minuman",
@@ -971,7 +972,7 @@
     "Cium pemain yang sama jantina atau minum 3 teguk",
     "Cium belakang ---- sambil lukis apa-apa bentuk dengan bibir. Kalau lu menolak atau dia tak dapat teka, minum 3 teguk",
     "Setiap pemain memilih ramuan yang harus mengandungi minuman anda yang seterusnya.",
-    "Setiap pemain pilih satu perkataan. Hantar mesej kepada seseorang yang mengandungi semua perkataan itu atau minum 4 teguk",
+    "Setiap pemain pilih satu perkataan. Hantar mesej yang mengandungi semua perkataan itu kepada seseorang atau minum 4 teguk",
     "Semua pemain lain gigit mana-mana bahagian lu punya badan pilihan dorang. Sesiapa yang menolak minum 3 teguk. Jangan keterlaluan",
     "Semua pemain lain beri lu satu tamparan pada mana-mana bahagian badan pilihan dorang, atau lu minum 1 teguk bagi setiap pemain",
     "Semua pemain lain jilat mana-mana bahagian lu punya badan pilihan dorang. Sesiapa yang menolak minum 3 teguk. Jangan keterlaluan",
@@ -1202,7 +1203,8 @@
     "Berbaring di lantai. ---- mesti tuang minuman ke dalam mulut lu dari ketinggian ####0 cm",
     "Berbaring di lantai dan biar pemain lain melangkah melepasi lu",
     "Luangkan 5 minit bersendirian dengan sesiapa pilihan lu, atau selama mana yang lu rasa perlu",
-    "Luangkan 5 minit bersendirian dengan orang pilihan kumpulan atau minum 3 teguk"
+    "Luangkan 5 minit bersendirian dengan orang pilihan kumpulan atau minum 3 teguk",
+    "Padan muka: buat #### burpee"
   ],
   "equipos": [
     "----, minum 1 teguk untuk setiap orang dalam pasukan lu",
