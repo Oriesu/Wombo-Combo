@@ -1,3 +1,4 @@
+import 'top_bar/first_visit_notices.dart';
 import 'dart:async' show unawaited;
 import 'dart:io' show Platform;
 
@@ -88,6 +89,7 @@ Future<void> _initializeAndRunApp({required bool iosBuild, Future<void> Function
   final initialUiLocale = SystemLocaleResolver.resolve(<Locale>[initialActiveLocale], AppLocalizations.supportedLocales);
   await GameData.loadForLocale(initialActiveLocale);
 
+  await FirstVisitNotices.instance.initialize();
   await AppDarkModeController.instance.initialize();
   await AppDrinkingRulesController.instance.initialize();
   await AppEventThemeController.instance.initialize();

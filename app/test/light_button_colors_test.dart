@@ -1,0 +1,72 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'package:wombo_combo_test_target/common/event_theme.dart';
+import 'package:wombo_combo_test_target/common/screen_components.dart';
+import 'package:wombo_combo_test_target/top_bar/appearance/appearance_overlay.dart';
+import 'package:wombo_combo_test_target/top_bar/dark_mode/app_dark_mode_controller.dart';
+
+void main() {
+  testWidgets('light button RGB edits stay independent until Apply and persist across reopening', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final controller = AppEventThemeController.instance;
+    await controller.applyPreferences(eventsEnabled: false);
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(body: Builder(builder: (context) => TextButton(
+        onPressed: () => showAppearanceOverlay(context), child: const Text('Open')
+      )))
+    ));
+    Future<void> open() async {
+      await tester.tap(find.text('Open'));
+      await tester.pumpAndSettle();
+    }
+    Future<void> choose(LightButtonTone tone) async {
+      final button = find.byKey(ValueKey(tone));
+      await tester.ensureVisible(button);
+      await tester.tap(button);
+      await tester.pumpAndSettle();
+    }
+    List<int> rgb() => tester.widgetList<Slider>(find.byType(Slider)).map((s) => s.value.toInt()).toList();
+    Future<void> setRed(int red) async {
+      tester.widgetList<Slider>(find.byType(Slider)).first.onChanged!(red.toDouble());
+      await tester.pump();
+    }
+
+    await open();
+    await choose(LightButtonTone.first);
+    expect(rgb(), [0, 204, 255]);
+    await setRed(42);
+    await choose(LightButtonTone.second);
+    expect(rgb(), [255, 0, 204]);
+    await setRed(100);
+    await choose(LightButtonTone.first);
+    expect(rgb(), [42, 204, 255]);
+    expect(controller.buttonColor(LightButtonTone.first), LightButtonTone.first.initial);
+    await tester.tap(find.text('Apply'));
+    await tester.pumpAndSettle();
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getInt(LightButtonTone.first.preferenceKey), 0xFF2ACCFF);
+    expect(prefs.getInt(LightButtonTone.second.preferenceKey), 0xFF6400CC);
+    expect(controller.lightColor, AppEventThemeController.defaultColor);
+    final context = tester.element(find.byKey(const ValueKey(LightButtonTone.first)));
+    expect(GamePlayerPalette.background(context, 0), const Color(0xFF2ACCFF));
+    expect(GamePlayerPalette.background(context, 1), const Color(0xFF6400CC));
+    expect(GamePlayerPalette.foreground(context, 0), Colors.black);
+    expect(GamePlayerPalette.foreground(context, 1), Colors.white);
+    await setRed(10);
+    await tester.tap(find.byIcon(Icons.arrow_back));
+    await tester.pumpAndSettle();
+    await open();
+    await choose(LightButtonTone.first);
+    expect(rgb(), [42, 204, 255]);
+    await choose(LightButtonTone.first);
+    expect(rgb(), [156, 39, 176]);
+    AppDarkModeController.instance.previewDarkMode(true);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey(LightButtonTone.first)), findsNothing);
+    expect(GamePlayerPalette.background(tester.element(find.byType(Scaffold).last), 0), const Color(0xFF0066FF));
+    AppDarkModeController.instance.cancelDarkModePreview();
+    await tester.pumpAndSettle();
+  });
+}

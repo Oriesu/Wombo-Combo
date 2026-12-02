@@ -18,6 +18,8 @@ Wombo Combo is a shared-device party game. Manage players and select a mode on t
 
 The appearance settings screen has a persistent Drinking rules switch (off by default on iOS and on elsewhere). It controls the shared drinking-penalty labels in Never Have I Ever, Most Likely, Terrible Decisions and 3, 2, 1...! The same setting controls the corresponding board overlay labels, including geek-question penalties and the 3, 2, 1...! timeout penalty, while leaving dedicated drinking cells unchanged. Android home widgets share the saved preference; the 3, 2, 1...! widget shows the localized time-up message instead of its drinking penalty when disabled. The other phrase widgets already show only the prompt, and iOS widgets are game shortcuts. The setting does not rewrite individual prompts containing embedded drinking instructions or change game titles.
 
+In the iOS Spanish (Spain) catalog, Team Challenges settles rounds without drinking penalties. The final prompt is a timed animal-charades relay, with another round of charades to break a tie.
+
 For geek-question cells, the localized penalty is displayed separately from the question using the same themed explanation area as other board cells. The penalty for each of the 227 game catalogs lives alongside the interface labels in the existing ARBs. Exact locale matches use `frikiQuestionPenalty`, including `en_world` in `app_en.arb`. Other catalogs use `frikiQuestionPenalty_<catalog>` in the closest matching language or script ARB, with `app_za_CN.arb` for Zhuang and `app_en.arb` for languages without an interface ARB. The game selects the phrase by the loaded game catalog. Older game JSON files with a penalty key remain supported.
 
 Party Mode Explorer counts all eleven main game modes in the table; the board counts from the first dice roll, Horse Race from starting a race and Roulette from play. The direct minigame gallery is not a separate main mode. See [Achievements](achievements.md).
@@ -50,6 +52,8 @@ The challenge enum contains 29 challenges, 13 interactive and 16 external. Keep 
 | | Twerk duel |
 | | Object flirt duel |
 | | Floor race duel |
+
+Wanted draws the target and decoys for both players from the five starting avatars and any avatars already acquired when the round starts.
 
 The direct minigames gallery (games/games_screen.dart) opens interactive games using generic localized player names without drawing from the random Versus pool. Verify navigation and progress separately. External challenges depend on participants; respect consent and physical limitations.
 

@@ -553,12 +553,12 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                                 backgroundColor: AppEventPalette.isSeasonal
                                     ? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
                                         ? AppEventPalette.gridCardColor : AppEventPalette.action(context))
-                                    : const Color(0xFF29B6F6),
+                                    : LightButtonTone.first.fill(context, const Color(0xFF29B6F6)),
                                 foregroundColor: AppEventPalette.isSeasonal
                                   ? (AppEventPalette.isHalloween || AppEventPalette.christmasDarkStyled
                                     ? Theme.of(context).colorScheme.onPrimary
                                     : Theme.of(context).colorScheme.onSecondary)
-                                  : Colors.white,
+                                  : LightButtonTone.first.foreground(context, Colors.white),
                                 padding: EdgeInsets.symmetric(
                                   horizontal: layoutViewportWidth * (20 / 372),
                                   vertical: LayoutMetrics.screenH(context, 15)

@@ -41,6 +41,27 @@ void main() {
     expect(RewardShop.mechanics.values, [100, 150, 200]);
   });
 
+  test('shop rotation keeps offers until the next 24 hour boundary including seasonal changes', () {
+    final owned = {RewardShop.permanent.last};
+    final initial = ShopSelection.draw(DateTime(2026, 12, 18, 12), owned);
+    expect(initial.images.toSet(), hasLength(5));
+    expect(initial.images, everyElement(predicate<String>((id) =>
+      RewardShop.permanent.contains(id) && !RewardShop.starters.contains(id) && !owned.contains(id))));
+    expect(initial.event, isNull);
+    final persisted = ShopSelection.fromJson(initial.toJson());
+    expect(persisted.at(DateTime(2026, 12, 19, 11, 59), owned).images, initial.images);
+    expect(persisted.at(DateTime(2026, 12, 19, 11, 59), owned).event, isNull);
+    final holiday = persisted.at(DateTime(2026, 12, 19, 12), owned);
+    expect(holiday.event, 'gift');
+    final lastDay = holiday.at(DateTime(2027, 1, 1, 11), owned);
+    expect(lastDay.event, 'gift');
+    expect(lastDay.expiresAt, DateTime(2027, 1, 1, 12));
+    expect(lastDay.at(lastDay.expiresAt, owned).event, isNull);
+    final lastImage = RewardShop.permanent.last;
+    final almostSoldOut = ShopSelection.draw(initial.startsAt, RewardShop.permanent.where((id) => id != lastImage).toSet());
+    expect(almostSoldOut.images, [lastImage]);
+  });
+
   testWidgets('a previously unlocked reward can be claimed only once at narrow width', (tester) async {
     SharedPreferences.setMockInitialValues({horseSuitsKey: ['oros', 'copas', 'espadas', 'bastos'], horseRacePlayedKey: true});
     await tester.runAsync(() => GameData.ensureLoaded(const Locale('es')));
@@ -81,7 +102,8 @@ void main() {
     expect((await service.rewards).points, 70);
     await service.recordPlayTime(const Duration(hours: 92, minutes: 1));
     expect((await service.rewards).points, 1000);
-    await Future.wait([service.purchase('conac'), service.purchase('conac')]);
+    final offer = (await service.shopSelection()).images.first;
+    await Future.wait([service.purchase(offer), service.purchase(offer)]);
     expect((await service.rewards).points, 985);
     await service.claim(achievementEntries.last);
     await service.claim(achievementEntries.last);
@@ -90,10 +112,17 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('achievements-shop-button')));
     await tester.pumpAndSettle();
     expect(find.text('1485'), findsOneWidget);
+    final manualCard = find.byKey(ValueKey('shop-${RewardShop.manual}'));
+    final wheelCard = find.byKey(ValueKey('shop-${RewardShop.wheel}'));
+    final manualWidth = tester.getSize(manualCard).width;
+    expect(tester.getTopLeft(manualCard).dy, tester.getTopLeft(wheelCard).dy);
+    expect(find.byKey(ValueKey('shop-$offer')), findsNothing);
     await tester.tap(find.text('150'));
     await tester.pumpAndSettle();
     expect(service.owns(RewardShop.wheel), isTrue);
     expect(find.text('1335'), findsOneWidget);
+    expect(wheelCard, findsNothing);
+    expect(tester.getSize(manualCard).width, greaterThan(manualWidth));
     await tester.pageBack();
     await tester.pumpAndSettle();
     await tester.tap(find.byIcon(Icons.arrow_back));

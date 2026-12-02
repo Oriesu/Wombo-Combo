@@ -203,11 +203,11 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                               backgroundColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetFill
                                 : (AppEventPalette.isSeasonal ? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
                                   ? AppEventPalette.primary(context) : AppEventPalette.action(context))
-                                  : const Color(0xFF00CCFF)),
+                                  : LightButtonTone.first.fill(context, const Color(0xFF00CCFF))),
                               foregroundColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetForeground
                                 : (AppEventPalette.isSeasonal
                                   ? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.lightPrimaryText
-                                    : AppEventPalette.actionText(context)) : Colors.white),
+                                    : AppEventPalette.actionText(context)) : LightButtonTone.first.foreground(context, Colors.white)),
                               padding: EdgeInsets.symmetric(horizontal: metrics.padding(20)),
                               shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
                                 side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.isChristmas

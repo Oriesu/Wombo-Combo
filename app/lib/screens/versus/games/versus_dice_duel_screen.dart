@@ -176,7 +176,7 @@ class _DiceDuelState extends State<VersusDiceDuelScreen> {
               width: double.infinity,
               child: ElevatedButton(
                 onPressed: _rolling ? null : _roll,
-                style: GameActionButton.versusStyle(context, minimumHeight: 52),
+                style: GameActionButton.versusStyle(context, player: _turn, minimumHeight: 52),
                 child: Text(
                   _rolling ? context.l10n.wait
                       : text.value('diceRoll'),

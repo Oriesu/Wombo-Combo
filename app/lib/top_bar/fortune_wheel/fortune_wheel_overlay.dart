@@ -269,13 +269,13 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                                   ? AppEventPalette.christmasInsetForeground
                                   : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
                                       ? AppEventPalette.lightPrimaryText
-                                      : (AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white)),
+                                      : (AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.second.foreground(context, Colors.white))),
                           backgroundColor: AppEventPalette.christmasDarkStyled
                                   ? AppEventPalette.christmasInsetFill
                                   : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
                                       ? AppEventPalette.primary(context)
                                       : (AppEventPalette.isSeasonal ? AppEventPalette.action(context)
-                                        : AppEventPalette.normalAction(const Color(0xFF673AB7)))),
+                                        : LightButtonTone.second.fill(context, AppEventPalette.normalAction(const Color(0xFF673AB7))))),
                           disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
                             : AppEventPalette.christmasDarkStyled
                               ? AppEventPalette.christmasDisabledGreen

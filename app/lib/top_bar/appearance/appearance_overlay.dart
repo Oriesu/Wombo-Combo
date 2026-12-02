@@ -29,7 +29,10 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
   final _events = AppEventThemeController.instance;
   final _dark = AppDarkModeController.instance;
   final _drinkingRules = AppDrinkingRulesController.instance;
-  late Color _draft;
+  late Color _interfaceDraft;
+  late final Map<LightButtonTone, Color> _buttonDrafts;
+  LightButtonTone? _editing;
+  Color get _draft => _editing == null ? _interfaceDraft : _buttonDrafts[_editing]!;
   late bool _draftEvents;
   late bool _draftDrinkingRules;
   bool _saving = false;
@@ -40,7 +43,8 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
   @override
   void initState() {
     super.initState();
-    _draft = _events.lightColor;
+    _interfaceDraft = _events.lightColor;
+    _buttonDrafts = {for (final tone in LightButtonTone.values) tone: _events.buttonColor(tone)};
     _draftEvents = _events.eventsEnabled;
     _draftDrinkingRules = _drinkingRules.enabled;
   }
@@ -49,14 +53,20 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
 
   void _choose(Color color) {
     if (_saving) return;
-    setState(() => _draft = color);
+    setState(() {
+      if (_editing == null) {
+        _interfaceDraft = color;
+      } else {
+        _buttonDrafts[_editing!] = color;
+      }
+    });
     _updateColorPreview();
   }
 
   void _updateColorPreview() {
     // The palette itself suppresses RGB in seasonal, dark and high-contrast modes.
     // Keep the last valid provisional color when switching back to normal light.
-    if (_valid) _events.previewLightColor(_draft);
+    if (_editing == null && _valid) _events.previewLightColor(_interfaceDraft);
   }
 
   Future<void> _applyPreferences() async {
@@ -66,11 +76,10 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
     try {
       await Future.wait([
         _events.applyPreferences(eventsEnabled: _draftEvents,
-          lightColor: _valid ? _draft : null),
+          lightColor: _interfaceDraft, buttonColors: _buttonDrafts),
         if (_dark.darkPreview.value != null) _dark.setEnabled(_dark.effectiveEnabled),
         if (_drinkingRules.enabled != _draftDrinkingRules) _drinkingRules.setEnabled(_draftDrinkingRules)
       ]);
-      if (mounted) setState(() => _draft = _events.lightColor);
     } finally {
       if (mounted) setState(() => _saving = false);
     }
@@ -119,17 +128,17 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
           ? Colors.black : AppEventPalette.isSeasonal
               ? (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetFill
                   : AppEventPalette.action(context))
-              : AppEventPalette.normalAction(const Color(0xFF673AB7));
+              : _buttonDrafts[LightButtonTone.second]!;
       final actionText = !AppEventPalette.isSeasonal && _dark.effectiveEnabled
           ? Colors.white : AppEventPalette.isSeasonal
               ? (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetForeground
                   : AppEventPalette.actionText(context))
-              : Colors.white;
+              : LightButtonTone.contrastText(actionFill);
       return Scaffold(
         backgroundColor: background,
         body: DecoratedBox(
           decoration: BoxDecoration(color: useGradient ? null : background, gradient: useGradient ? AppEventPalette.normalOverlayGradient : null),
-          child: SafeArea(
+          child: Material(type: MaterialType.transparency, child: SafeArea(
             child: Center(
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 600),
@@ -260,6 +269,23 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                       _slider(context.l10n.appearanceRed, 16, accent),
                       _slider(context.l10n.appearanceGreen, 8, accent),
                       _slider(context.l10n.appearanceBlue, 0, accent),
+                      const SizedBox(height: 12),
+                      IntrinsicHeight(child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                        for (final tone in LightButtonTone.values) ...[
+                          if (tone == LightButtonTone.second) const SizedBox(width: 8),
+                          Expanded(child: Semantics(selected: _editing == tone, child: ElevatedButton(
+                            key: ValueKey(tone),
+                            onPressed: _saving ? null : () => setState(() => _editing = _editing == tone ? null : tone),
+                            style: ElevatedButton.styleFrom(
+                              minimumSize: const Size(48, 48),
+                              backgroundColor: _buttonDrafts[tone],
+                              foregroundColor: LightButtonTone.contrastText(_buttonDrafts[tone]!),
+                              side: _editing == tone ? BorderSide(color: LightButtonTone.contrastText(_buttonDrafts[tone]!), width: 3) : null
+                            ),
+                            child: Text(context.l10n.appearanceButton(tone.index + 1), textAlign: TextAlign.center)
+                          )))
+                        ]
+                      ])),
                       if (!_valid)
                         Semantics(
                           liveRegion: true,
@@ -327,7 +353,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                 )
               )
             )
-          )
+          ))
         )
       );
     }

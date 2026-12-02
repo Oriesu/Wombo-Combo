@@ -7,7 +7,7 @@ void main() {
   test('appearance tables contain complete, unique translation rows', () {
     expect(appearanceTranslations, hasLength(114));
     for (final entry in appearanceTranslations.entries) {
-      expect(entry.value, hasLength(14), reason: entry.key);
+      expect(entry.value, hasLength(15), reason: entry.key);
       expect(entry.value.every((value) => value.trim().isNotEmpty), isTrue, reason: entry.key);
     }
   });
@@ -16,6 +16,8 @@ void main() {
     final es = AppLocalizations(const Locale('es', 'MX'));
     expect(es.viewTeams, 'Gestionar equipo');
     expect(es.appearanceApply, 'Aplicar');
+    expect(es.appearanceButton(1), 'Botón 1');
+    expect(es.appearanceButton(2), 'Botón 2');
     final en = AppLocalizations(const Locale('en', 'AU'));
     expect(en.viewTeams, 'Manage team');
     expect(en.appearanceSelectedColor, 'Selected colour');
@@ -34,7 +36,7 @@ void main() {
         l.appearanceLightColor, l.appearanceColorAvailability,
         l.appearanceNormalOnly, l.appearanceSelectedColor, l.appearanceRed,
         l.appearanceGreen, l.appearanceBlue, l.appearanceInvalidColor,
-        l.appearanceApply
+        l.appearanceApply, l.appearanceButton(1), l.appearanceButton(2)
       ].every((value) => value.trim().isNotEmpty), isTrue, reason: locale.toString());
     }
   });

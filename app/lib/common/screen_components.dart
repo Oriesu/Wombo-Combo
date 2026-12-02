@@ -411,19 +411,19 @@ class GamePlayerPalette {
   static Color background(BuildContext context, int player) => AppEventPalette.isSeasonal
       ? (player == 0 ? AppEventPalette.action(context)
           : (AppEventPalette.usesFestiveSurfaces ? AppEventPalette.primary(context) : AppEventPalette.secondary(context)))
-      : (player == 0 ? const Color(0xFF0066FF) : const Color(0xFFBC177D));
+      : LightButtonTone.forPlayer(player).fill(context, player == 0 ? const Color(0xFF0066FF) : const Color(0xFFBC177D));
 
   static Color foreground(BuildContext context, int player) => AppEventPalette.isSeasonal
       ? (player == 0 ? AppEventPalette.actionText(context)
           : (AppEventPalette.usesFestiveSurfaces ? Theme.of(context).colorScheme.onPrimary : Theme.of(context).colorScheme.onSecondary))
-      : Colors.white;
+      : LightButtonTone.forPlayer(player).foreground(context, Colors.white);
 }
 
 class GameActionButton extends ElevatedButton {
-  static ButtonStyle versusStyle(BuildContext context, {double minimumHeight = 50}) => ElevatedButton.styleFrom(
+  static ButtonStyle versusStyle(BuildContext context, {required int player, double minimumHeight = 50}) => ElevatedButton.styleFrom(
     minimumSize: Size(0, minimumHeight),
-    backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFF0066FF),
-    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+    backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.forPlayer(player).fill(context, const Color(0xFF0066FF)),
+    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(player).foreground(context, Colors.white),
     shape: RoundedRectangleBorder(
       borderRadius: BorderRadius.circular(12),
       side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)

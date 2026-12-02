@@ -136,11 +136,11 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
     final buttonColor = AppEventPalette.isSeasonal
         ? (player == 0 ? AppEventPalette.action(context)
             : (AppEventPalette.usesFestiveSurfaces ? AppEventPalette.primary(context) : AppEventPalette.secondary(context)))
-        : markerColor;
+        : LightButtonTone.forPlayer(player).fill(context, markerColor);
     final buttonForeground = AppEventPalette.isSeasonal
         ? (player == 0 ? AppEventPalette.actionText(context)
             : (AppEventPalette.usesFestiveSurfaces ? Theme.of(context).colorScheme.onPrimary : Theme.of(context).colorScheme.onSecondary))
-        : Colors.white;
+        : LightButtonTone.forPlayer(player).foreground(context, Colors.white);
     final playable = !_finished &&
         _attempts[player] < _attemptsPerPlayer;
     final progress = _position(player, reduceMotion);

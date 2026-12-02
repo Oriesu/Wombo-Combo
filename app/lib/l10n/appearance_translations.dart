@@ -13,7 +13,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Green",
     "Blue",
     "White and black are not allowed.",
-    "Apply"
+    "Apply",
+    "Button {n}"
   ],
   'en_GB': <String>[
     "Manage team",
@@ -29,7 +30,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Green",
     "Blue",
     "White and black are not allowed.",
-    "Apply"
+    "Apply",
+    "Button {n}"
   ],
   'es': <String>[
     "Gestionar equipo",
@@ -45,7 +47,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Verde",
     "Azul",
     "El blanco y el negro no están permitidos.",
-    "Aplicar"
+    "Aplicar",
+    "Botón {n}"
   ],
   'af': <String>[
     "Bestuur span",
@@ -61,7 +64,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Groen",
     "Blou",
     "Wit en swart word nie toegelaat nie.",
-    "Pas toe"
+    "Pas toe",
+    "Knoppie {n}"
   ],
   'ar': <String>[
     "إدارة الفريق",
@@ -77,7 +81,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "أخضر",
     "أزرق",
     "لا يُسمح بالأبيض والأسود.",
-    "تطبيق"
+    "تطبيق",
+    "الزر {n}"
   ],
   'az': <String>[
     "Komandanı idarə et",
@@ -93,7 +98,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Yaşıl",
     "Mavi",
     "Ağ və qara rənglərə icazə verilmir.",
-    "Tətbiq et"
+    "Tətbiq et",
+    "Düymə {n}"
   ],
   'be': <String>[
     "Кіраваць камандай",
@@ -109,7 +115,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Зялёны",
     "Сіні",
     "Белы і чорны не дазваляюцца.",
-    "Ужыць"
+    "Ужыць",
+    "Кнопка {n}"
   ],
   'bg': <String>[
     "Управление на отбора",
@@ -125,7 +132,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Зелено",
     "Синьо",
     "Бялото и черното не са позволени.",
-    "Приложи"
+    "Приложи",
+    "Бутон {n}"
   ],
   'bs': <String>[
     "Upravljaj ekipom",
@@ -141,7 +149,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Zelena",
     "Plava",
     "Bijela i crna nisu dozvoljene.",
-    "Primijeni"
+    "Primijeni",
+    "Dugme {n}"
   ],
   'ca': <String>[
     "Gestiona l’equip",
@@ -157,7 +166,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Verd",
     "Blau",
     "El blanc i el negre no estan permesos.",
-    "Aplica"
+    "Aplica",
+    "Botó {n}"
   ],
   'cs': <String>[
     "Spravovat tým",
@@ -173,7 +183,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Zelená",
     "Modrá",
     "Bílá a černá nejsou povoleny.",
-    "Použít"
+    "Použít",
+    "Tlačítko {n}"
   ],
   'cy': <String>[
     "Rheoli tîm",
@@ -189,7 +200,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Gwyrdd",
     "Glas",
     "Ni chaniateir gwyn na du.",
-    "Cymhwyso"
+    "Cymhwyso",
+    "Botwm {n}"
   ],
   'da': <String>[
     "Administrer hold",
@@ -205,7 +217,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Grøn",
     "Blå",
     "Hvid og sort er ikke tilladt.",
-    "Anvend"
+    "Anvend",
+    "Knap {n}"
   ],
   'de': <String>[
     "Team verwalten",
@@ -221,7 +234,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Grün",
     "Blau",
     "Weiß und Schwarz sind nicht zulässig.",
-    "Anwenden"
+    "Anwenden",
+    "Schaltfläche {n}"
   ],
   'el': <String>[
     "Διαχείριση ομάδας",
@@ -237,7 +251,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Πράσινο",
     "Μπλε",
     "Δεν επιτρέπονται το λευκό και το μαύρο.",
-    "Εφαρμογή"
+    "Εφαρμογή",
+    "Κουμπί {n}"
   ],
   'et': <String>[
     "Halda meeskonda",
@@ -253,7 +268,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Roheline",
     "Sinine",
     "Valge ja must pole lubatud.",
-    "Rakenda"
+    "Rakenda",
+    "Nupp {n}"
   ],
   'eu': <String>[
     "Taldea kudeatu",
@@ -269,7 +285,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Berdea",
     "Urdina",
     "Zuria eta beltza ez daude baimenduta.",
-    "Aplikatu"
+    "Aplikatu",
+    "{n}. botoia"
   ],
   'fa': <String>[
     "مدیریت تیم",
@@ -285,7 +302,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "سبز",
     "آبی",
     "رنگ سفید و سیاه مجاز نیست.",
-    "اعمال"
+    "اعمال",
+    "دکمهٔ {n}"
   ],
   'fi': <String>[
     "Hallitse joukkuetta",
@@ -301,7 +319,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Vihreä",
     "Sininen",
     "Valkoinen ja musta eivät ole sallittuja.",
-    "Käytä"
+    "Käytä",
+    "Painike {n}"
   ],
   'fil': <String>[
     "Pamahalaan ang koponan",
@@ -317,7 +336,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Berde",
     "Asul",
     "Hindi pinapayagan ang puti at itim.",
-    "Ilapat"
+    "Ilapat",
+    "Pindutan {n}"
   ],
   'fr': <String>[
     "Gérer l’équipe",
@@ -333,7 +353,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Vert",
     "Bleu",
     "Le blanc et le noir ne sont pas autorisés.",
-    "Appliquer"
+    "Appliquer",
+    "Bouton {n}"
   ],
   'ga': <String>[
     "Bainistigh foireann",
@@ -349,7 +370,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Glas",
     "Gorm",
     "Ní cheadaítear bán ná dubh.",
-    "Cuir i bhfeidhm"
+    "Cuir i bhfeidhm",
+    "Cnaipe {n}"
   ],
   'gd': <String>[
     "Stiùir an sgioba",
@@ -365,7 +387,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Uaine",
     "Gorm",
     "Chan eil geal no dubh ceadaichte.",
-    "Cuir an sàs"
+    "Cuir an sàs",
+    "Putan {n}"
   ],
   'gl': <String>[
     "Xestionar equipo",
@@ -381,7 +404,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Verde",
     "Azul",
     "O branco e o negro non están permitidos.",
-    "Aplicar"
+    "Aplicar",
+    "Botón {n}"
   ],
   'he': <String>[
     "ניהול קבוצה",
@@ -397,7 +421,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "ירוק",
     "כחול",
     "לבן ושחור אינם מותרים.",
-    "החל"
+    "החל",
+    "כפתור {n}"
   ],
   'hi': <String>[
     "टीम प्रबंधित करें",
@@ -413,7 +438,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "हरा",
     "नीला",
     "सफ़ेद और काले रंग की अनुमति नहीं है।",
-    "लागू करें"
+    "लागू करें",
+    "बटन {n}"
   ],
   'hr': <String>[
     "Upravljaj ekipom",
@@ -429,7 +455,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Zelena",
     "Plava",
     "Bijela i crna nisu dopuštene.",
-    "Primijeni"
+    "Primijeni",
+    "Gumb {n}"
   ],
   'ht': <String>[
     "Jere ekip la",
@@ -445,7 +472,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Vèt",
     "Ble",
     "Blan ak nwa pa otorize.",
-    "Aplike"
+    "Aplike",
+    "Bouton {n}"
   ],
   'hu': <String>[
     "Csapat kezelése",
@@ -461,7 +489,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Zöld",
     "Kék",
     "A fehér és a fekete nem engedélyezett.",
-    "Alkalmaz"
+    "Alkalmaz",
+    "{n}. gomb"
   ],
   'hy': <String>[
     "Կառավարել թիմը",
@@ -477,7 +506,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Կանաչ",
     "Կապույտ",
     "Սպիտակն ու սևը թույլատրված չեն։",
-    "Կիրառել"
+    "Կիրառել",
+    "Կոճակ {n}"
   ],
   'id': <String>[
     "Kelola tim",
@@ -493,7 +523,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Hijau",
     "Biru",
     "Putih dan hitam tidak diizinkan.",
-    "Terapkan"
+    "Terapkan",
+    "Tombol {n}"
   ],
   'is': <String>[
     "Stjórna liði",
@@ -509,7 +540,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Grænn",
     "Blár",
     "Hvítur og svartur eru ekki leyfðir.",
-    "Nota"
+    "Nota",
+    "Hnappur {n}"
   ],
   'it': <String>[
     "Gestisci squadra",
@@ -525,7 +557,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Verde",
     "Blu",
     "Il bianco e il nero non sono consentiti.",
-    "Applica"
+    "Applica",
+    "Pulsante {n}"
   ],
   'ja': <String>[
     "チームを管理",
@@ -541,7 +574,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "緑",
     "青",
     "白と黒は使用できません。",
-    "適用"
+    "適用",
+    "ボタン{n}"
   ],
   'ka': <String>[
     "გუნდის მართვა",
@@ -557,7 +591,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "მწვანე",
     "ლურჯი",
     "თეთრი და შავი დაუშვებელია.",
-    "გამოყენება"
+    "გამოყენება",
+    "ღილაკი {n}"
   ],
   'kk': <String>[
     "Топты басқару",
@@ -573,7 +608,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Жасыл",
     "Көк",
     "Ақ және қара түстерге рұқсат жоқ.",
-    "Қолдану"
+    "Қолдану",
+    "{n}-түйме"
   ],
   'ko': <String>[
     "팀 관리",
@@ -589,7 +625,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "초록",
     "파랑",
     "흰색과 검은색은 허용되지 않습니다.",
-    "적용"
+    "적용",
+    "버튼 {n}"
   ],
   'lt': <String>[
     "Tvarkyti komandą",
@@ -605,7 +642,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Žalia",
     "Mėlyna",
     "Balta ir juoda spalvos neleidžiamos.",
-    "Taikyti"
+    "Taikyti",
+    "{n} mygtukas"
   ],
   'lv': <String>[
     "Pārvaldīt komandu",
@@ -621,7 +659,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Zaļa",
     "Zila",
     "Baltā un melnā krāsa nav atļauta.",
-    "Lietot"
+    "Lietot",
+    "{n}. poga"
   ],
   'mk': <String>[
     "Управувај со тимот",
@@ -637,7 +676,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Зелена",
     "Сина",
     "Белата и црната боја не се дозволени.",
-    "Примени"
+    "Примени",
+    "Копче {n}"
   ],
   'mn': <String>[
     "Баг удирдах",
@@ -653,7 +693,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Ногоон",
     "Цэнхэр",
     "Цагаан ба хар өнгө зөвшөөрөхгүй.",
-    "Хэрэглэх"
+    "Хэрэглэх",
+    "Товч {n}"
   ],
   'ms': <String>[
     "Urus pasukan",
@@ -669,7 +710,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Hijau",
     "Biru",
     "Putih dan hitam tidak dibenarkan.",
-    "Guna"
+    "Guna",
+    "Butang {n}"
   ],
   'nb': <String>[
     "Administrer lag",
@@ -685,7 +727,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Grønn",
     "Blå",
     "Hvitt og svart er ikke tillatt.",
-    "Bruk"
+    "Bruk",
+    "Knapp {n}"
   ],
   'nl': <String>[
     "Team beheren",
@@ -701,7 +744,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Groen",
     "Blauw",
     "Wit en zwart zijn niet toegestaan.",
-    "Toepassen"
+    "Toepassen",
+    "Knop {n}"
   ],
   'nn': <String>[
     "Administrer lag",
@@ -717,7 +761,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Grøn",
     "Blå",
     "Kvitt og svart er ikkje tillate.",
-    "Bruk"
+    "Bruk",
+    "Knapp {n}"
   ],
   'pl': <String>[
     "Zarządzaj drużyną",
@@ -733,7 +778,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Zielony",
     "Niebieski",
     "Biały i czarny są niedozwolone.",
-    "Zastosuj"
+    "Zastosuj",
+    "Przycisk {n}"
   ],
   'pt': <String>[
     "Gerir equipa",
@@ -749,7 +795,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Verde",
     "Azul",
     "O branco e o preto não são permitidos.",
-    "Aplicar"
+    "Aplicar",
+    "Botão {n}"
   ],
   'pt_BR': <String>[
     "Gerenciar equipe",
@@ -765,7 +812,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Verde",
     "Azul",
     "Branco e preto não são permitidos.",
-    "Aplicar"
+    "Aplicar",
+    "Botão {n}"
   ],
   'ro': <String>[
     "Gestionează echipa",
@@ -781,7 +829,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Verde",
     "Albastru",
     "Albul și negrul nu sunt permise.",
-    "Aplică"
+    "Aplică",
+    "Butonul {n}"
   ],
   'ru': <String>[
     "Управление командой",
@@ -797,7 +846,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Зелёный",
     "Синий",
     "Белый и чёрный цвета недопустимы.",
-    "Применить"
+    "Применить",
+    "Кнопка {n}"
   ],
   'sk': <String>[
     "Spravovať tím",
@@ -813,7 +863,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Zelená",
     "Modrá",
     "Biela a čierna nie sú povolené.",
-    "Použiť"
+    "Použiť",
+    "Tlačidlo {n}"
   ],
   'sl': <String>[
     "Upravljaj ekipo",
@@ -829,7 +880,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Zelena",
     "Modra",
     "Bela in črna nista dovoljeni.",
-    "Uporabi"
+    "Uporabi",
+    "Gumb {n}"
   ],
   'sq': <String>[
     "Menaxho ekipin",
@@ -845,7 +897,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "E gjelbër",
     "Blu",
     "E bardha dhe e zeza nuk lejohen.",
-    "Zbato"
+    "Zbato",
+    "Butoni {n}"
   ],
   'sr': <String>[
     "Управљај тимом",
@@ -861,7 +914,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Зелена",
     "Плава",
     "Бела и црна нису дозвољене.",
-    "Примени"
+    "Примени",
+    "Дугме {n}"
   ],
   'sr_Latn': <String>[
     "Upravljaj timom",
@@ -877,7 +931,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Zelena",
     "Plava",
     "Bela i crna nisu dozvoljene.",
-    "Primeni"
+    "Primeni",
+    "Dugme {n}"
   ],
   'sv': <String>[
     "Hantera lag",
@@ -893,7 +948,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Grön",
     "Blå",
     "Vitt och svart är inte tillåtna.",
-    "Verkställ"
+    "Verkställ",
+    "Knapp {n}"
   ],
   'sw': <String>[
     "Simamia timu",
@@ -909,7 +965,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Kijani",
     "Bluu",
     "Nyeupe na nyeusi haziruhusiwi.",
-    "Tekeleza"
+    "Tekeleza",
+    "Kitufe {n}"
   ],
   'tr': <String>[
     "Takımı yönet",
@@ -925,7 +982,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Yeşil",
     "Mavi",
     "Beyaz ve siyaha izin verilmez.",
-    "Uygula"
+    "Uygula",
+    "Düğme {n}"
   ],
   'uk': <String>[
     "Керування командою",
@@ -941,7 +999,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Зелений",
     "Синій",
     "Білий і чорний кольори не дозволені.",
-    "Застосувати"
+    "Застосувати",
+    "Кнопка {n}"
   ],
   'uz': <String>[
     "Jamoani boshqarish",
@@ -957,7 +1016,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Yashil",
     "Ko‘k",
     "Oq va qora ranglarga ruxsat yo‘q.",
-    "Qo‘llash"
+    "Qo‘llash",
+    "{n}-tugma"
   ],
   'vi': <String>[
     "Quản lý đội",
@@ -973,7 +1033,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Xanh lá",
     "Xanh dương",
     "Không được chọn màu trắng hoặc đen.",
-    "Áp dụng"
+    "Áp dụng",
+    "Nút {n}"
   ],
   'zh': <String>[
     "管理队伍",
@@ -989,7 +1050,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "绿色",
     "蓝色",
     "不允许使用白色和黑色。",
-    "应用"
+    "应用",
+    "按钮{n}"
   ],
   'zh_Hant': <String>[
     "管理隊伍",
@@ -1005,7 +1067,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "綠色",
     "藍色",
     "不允許使用白色和黑色。",
-    "套用"
+    "套用",
+    "按鈕{n}"
   ],
   'yue': <String>[
     "管理隊伍",
@@ -1021,7 +1084,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "綠色",
     "藍色",
     "唔可以用白色同黑色。",
-    "套用"
+    "套用",
+    "按鈕{n}"
   ],
   'am': <String>[
     "ቡድን አስተዳድር",
@@ -1037,7 +1101,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "አረንጓዴ",
     "ሰማያዊ",
     "ነጭና ጥቁር አይፈቀዱም።",
-    "ተግብር"
+    "ተግብር",
+    "አዝራር {n}"
   ],
   'as': <String>[
     "দল পৰিচালনা কৰক",
@@ -1053,7 +1118,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "সেউজীয়া",
     "নীলা",
     "বগা আৰু ক'লা ৰং অনুমোদিত নহয়।",
-    "প্ৰয়োগ কৰক"
+    "প্ৰয়োগ কৰক",
+    "বুটাম {n}"
   ],
   'bn': <String>[
     "দল পরিচালনা করুন",
@@ -1069,7 +1135,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "সবুজ",
     "নীল",
     "সাদা ও কালো রং অনুমোদিত নয়।",
-    "প্রয়োগ করুন"
+    "প্রয়োগ করুন",
+    "বোতাম {n}"
   ],
   'ba': <String>[
     "Команда менән идара итеү",
@@ -1085,7 +1152,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Йәшел",
     "Зәңгәр",
     "Аҡ һәм ҡара төҫтәр рөхсәт ителмәй.",
-    "Ҡулланыу"
+    "Ҡулланыу",
+    "Төймә {n}"
   ],
   'fo': <String>[
     "Umsit lið",
@@ -1101,7 +1169,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Grønt",
     "Blátt",
     "Hvítt og svart eru ikki loyvd.",
-    "Nýt"
+    "Nýt",
+    "Knøttur {n}"
   ],
   'gu': <String>[
     "ટીમનું સંચાલન કરો",
@@ -1117,7 +1186,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "લીલો",
     "વાદળી",
     "સફેદ અને કાળા રંગની મંજૂરી નથી.",
-    "લાગુ કરો"
+    "લાગુ કરો",
+    "બટન {n}"
   ],
   'ha': <String>[
     "Gudanar da ƙungiya",
@@ -1133,7 +1203,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Kore",
     "Shuɗi",
     "Ba a yarda da fari da baƙi ba.",
-    "Aiwatar"
+    "Aiwatar",
+    "Maɓalli {n}"
   ],
   'ig': <String>[
     "Jikwaa otu",
@@ -1149,7 +1220,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Akwụkwọ ndụ",
     "Anụnụ anụnụ",
     "A naghị anabata ọcha na oji.",
-    "Tinye"
+    "Tinye",
+    "Bọtịnụ {n}"
   ],
   'jv': <String>[
     "Atur tim",
@@ -1165,7 +1237,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Ijo",
     "Biru",
     "Putih lan ireng ora diidini.",
-    "Terapake"
+    "Terapake",
+    "Tombol {n}"
   ],
   'km': <String>[
     "គ្រប់គ្រងក្រុម",
@@ -1181,7 +1254,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "បៃតង",
     "ខៀវ",
     "មិនអនុញ្ញាតពណ៌ស និងខ្មៅទេ។",
-    "អនុវត្ត"
+    "អនុវត្ត",
+    "ប៊ូតុង {n}"
   ],
   'kn': <String>[
     "ತಂಡವನ್ನು ನಿರ್ವಹಿಸಿ",
@@ -1197,7 +1271,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "ಹಸಿರು",
     "ನೀಲಿ",
     "ಬಿಳಿ ಮತ್ತು ಕಪ್ಪು ಬಣ್ಣಗಳಿಗೆ ಅನುಮತಿ ಇಲ್ಲ.",
-    "ಅನ್ವಯಿಸಿ"
+    "ಅನ್ವಯಿಸಿ",
+    "ಬಟನ್ {n}"
   ],
   'ky': <String>[
     "Команданы башкаруу",
@@ -1213,7 +1288,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Жашыл",
     "Көк",
     "Ак жана кара түскө уруксат жок.",
-    "Колдонуу"
+    "Колдонуу",
+    "{n}-баскыч"
   ],
   'lo': <String>[
     "ຈັດການທີມ",
@@ -1229,7 +1305,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "ສີຂຽວ",
     "ສີຟ້າ",
     "ບໍ່ອະນຸຍາດສີຂາວ ແລະສີດຳ.",
-    "ນຳໃຊ້"
+    "ນຳໃຊ້",
+    "ປຸ່ມ {n}"
   ],
   'ml': <String>[
     "ടീം നിയന്ത്രിക്കുക",
@@ -1245,7 +1322,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "പച്ച",
     "നീല",
     "വെള്ളയും കറുപ്പും അനുവദനീയമല്ല.",
-    "പ്രയോഗിക്കുക"
+    "പ്രയോഗിക്കുക",
+    "ബട്ടൺ {n}"
   ],
   'mr': <String>[
     "संघ व्यवस्थापित करा",
@@ -1261,7 +1339,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "हिरवा",
     "निळा",
     "पांढरा आणि काळा रंग अनुमत नाहीत.",
-    "लागू करा"
+    "लागू करा",
+    "बटण {n}"
   ],
   'mt': <String>[
     "Immaniġġja t-tim",
@@ -1277,7 +1356,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Aħdar",
     "Blu",
     "L-abjad u l-iswed mhumiex permessi.",
-    "Applika"
+    "Applika",
+    "Buttuna {n}"
   ],
   'my': <String>[
     "အသင်းကို စီမံရန်",
@@ -1293,7 +1373,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "အစိမ်း",
     "အပြာ",
     "အဖြူနှင့် အနက်ကို ခွင့်မပြုပါ။",
-    "အသုံးပြုရန်"
+    "အသုံးပြုရန်",
+    "ခလုတ် {n}"
   ],
   'ne': <String>[
     "टोली व्यवस्थापन गर्नुहोस्",
@@ -1309,7 +1390,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "हरियो",
     "नीलो",
     "सेतो र कालो रङ अनुमति छैन।",
-    "लागू गर्नुहोस्"
+    "लागू गर्नुहोस्",
+    "बटन {n}"
   ],
   'or': <String>[
     "ଦଳ ପରିଚାଳନା କରନ୍ତୁ",
@@ -1325,7 +1407,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "ସବୁଜ",
     "ନୀଳ",
     "ଧଳା ଓ କଳା ରଙ୍ଗ ଅନୁମୋଦିତ ନୁହେଁ।",
-    "ଲାଗୁ କରନ୍ତୁ"
+    "ଲାଗୁ କରନ୍ତୁ",
+    "ବଟନ୍ {n}"
   ],
   'pa': <String>[
     "ਟੀਮ ਦਾ ਪ੍ਰਬੰਧ ਕਰੋ",
@@ -1341,7 +1424,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "ਹਰਾ",
     "ਨੀਲਾ",
     "ਚਿੱਟੇ ਅਤੇ ਕਾਲੇ ਰੰਗ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ।",
-    "ਲਾਗੂ ਕਰੋ"
+    "ਲਾਗੂ ਕਰੋ",
+    "ਬਟਨ {n}"
   ],
   'pa_Arab_PK': <String>[
     "ٹیم دا انتظام کرو",
@@ -1357,7 +1441,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "ہرا",
     "نیلا",
     "چٹے تے کالے رنگ دی اجازت نئیں۔",
-    "لاگو کرو"
+    "لاگو کرو",
+    "بٹن {n}"
   ],
   'pcm': <String>[
     "Manage team",
@@ -1373,7 +1458,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Green",
     "Blue",
     "White and black no dey allowed.",
-    "Apply"
+    "Apply",
+    "Bọtin {n}"
   ],
   'ps': <String>[
     "ډله اداره کړئ",
@@ -1389,7 +1475,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "شین",
     "آبي",
     "سپین او تور رنګونه اجازه نه لري.",
-    "پلي کول"
+    "پلي کول",
+    "تڼۍ {n}"
   ],
   'rw': <String>[
     "Gucunga ikipe",
@@ -1405,7 +1492,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Icyatsi",
     "Ubururu",
     "Umweru n'umukara ntibyemewe.",
-    "Koresha"
+    "Koresha",
+    "Buto {n}"
   ],
   'sd': <String>[
     "ٽيم سنڀاليو",
@@ -1421,7 +1509,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "سائو",
     "نيرو",
     "اڇو ۽ ڪارو رنگ جي اجازت ناهي.",
-    "لاڳو ڪريو"
+    "لاڳو ڪريو",
+    "بٽڻ {n}"
   ],
   'si': <String>[
     "කණ්ඩායම කළමනාකරණය කරන්න",
@@ -1437,7 +1526,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "කොළ",
     "නිල්",
     "සුදු සහ කළු වර්ණවලට අවසර නැත.",
-    "යොදන්න"
+    "යොදන්න",
+    "බොත්තම {n}"
   ],
   'so': <String>[
     "Maamul kooxda",
@@ -1453,7 +1543,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Cagaar",
     "Buluug",
     "Caddaan iyo madow lama oggola.",
-    "Ku dabaq"
+    "Ku dabaq",
+    "Badhanka {n}"
   ],
   'ta': <String>[
     "அணியை நிர்வகி",
@@ -1469,7 +1560,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "பச்சை",
     "நீலம்",
     "வெள்ளை மற்றும் கருப்பு அனுமதிக்கப்படாது.",
-    "பயன்படுத்து"
+    "பயன்படுத்து",
+    "பொத்தான் {n}"
   ],
   'te': <String>[
     "జట్టును నిర్వహించండి",
@@ -1485,7 +1577,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "ఆకుపచ్చ",
     "నీలం",
     "తెలుపు మరియు నలుపు రంగులకు అనుమతి లేదు.",
-    "వర్తింపజేయండి"
+    "వర్తింపజేయండి",
+    "బటన్ {n}"
   ],
   'tg': <String>[
     "Идоракунии даста",
@@ -1501,7 +1594,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Сабз",
     "Кабуд",
     "Рангҳои сафед ва сиёҳ иҷозат дода намешаванд.",
-    "Татбиқ кардан"
+    "Татбиқ кардан",
+    "Тугмаи {n}"
   ],
   'th': <String>[
     "จัดการทีม",
@@ -1517,7 +1611,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "เขียว",
     "น้ำเงิน",
     "ไม่อนุญาตให้ใช้สีขาวและสีดำ",
-    "นำไปใช้"
+    "นำไปใช้",
+    "ปุ่มที่ {n}"
   ],
   'ti': <String>[
     "ጋንታ ኣመሓድር",
@@ -1533,7 +1628,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "ቀጠልያ",
     "ሰማያዊ",
     "ጻዕዳን ጸሊምን ኣይፍቀዱን።",
-    "ተግብር"
+    "ተግብር",
+    "መልጎም {n}"
   ],
   'tk': <String>[
     "Topary dolandyrmak",
@@ -1549,7 +1645,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Ýaşyl",
     "Gök",
     "Ak we gara reňklere rugsat berilmeýär.",
-    "Ulan"
+    "Ulan",
+    "Düwme {n}"
   ],
   'ur': <String>[
     "ٹیم کا انتظام کریں",
@@ -1565,7 +1662,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "سبز",
     "نیلا",
     "سفید اور سیاہ رنگ کی اجازت نہیں ہے۔",
-    "لاگو کریں"
+    "لاگو کریں",
+    "بٹن {n}"
   ],
   'yo': <String>[
     "Ṣàkóso ẹgbẹ́",
@@ -1581,7 +1679,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Àwọ̀ ewé",
     "Búlúù",
     "A kò gba funfun àti dúdú láàyè.",
-    "Mú ṣiṣẹ́"
+    "Mú ṣiṣẹ́",
+    "Bọ́tìnì {n}"
   ],
   'zu': <String>[
     "Phatha iqembu",
@@ -1597,7 +1696,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Oluhlaza okotshani",
     "Oluhlaza okwesibhakabhaka",
     "Okumhlophe nokumnyama akuvunyelwe.",
-    "Sebenzisa"
+    "Sebenzisa",
+    "Inkinobho {n}"
   ],
   'ak': <String>[
     "Hwɛ kuw no so",
@@ -1613,7 +1713,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Ahabanmono",
     "Bruu",
     "Wɔmma ho kwan sɛ wode fitaa ne tuntum bedi dwuma.",
-    "Fa di dwuma"
+    "Fa di dwuma",
+    "Bɔtn {n}"
   ],
   'cv': <String>[
     "Командӑна ерт",
@@ -1629,7 +1730,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Симӗс",
     "Кӑвак",
     "Шурӑпа хура тӗссене юрамасть.",
-    "Усӑ кур"
+    "Усӑ кур",
+    "Тӳме {n}"
   ],
   'dsb': <String>[
     "Mustwo zastojaś",
@@ -1645,7 +1747,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Zeleny",
     "Módry",
     "Běły a carny njejstej dowólonej.",
-    "Nałožyś"
+    "Nałožyś",
+    "Tłocašk {n}"
   ],
   'dz': <String>[
     "སྡེ་ཚན་འཛིན་སྐྱོང་འཐབ།",
@@ -1661,7 +1764,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "ལྗང་ཁུ",
     "སྔོན་པོ",
     "དཀརཔོ་དང་གནགཔོ་ལག་ལེན་འཐབ་མི་ཆོག།",
-    "ལག་ལེན་འཐབ།"
+    "ལག་ལེན་འཐབ།",
+    "ཨེབ་རྟ་ {n}"
   ],
   'gn': <String>[
     "Emoakã aty",
@@ -1677,7 +1781,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Hovyũ",
     "Hovy",
     "Morotĩ ha hũ ndaikatúi ojepuru.",
-    "Eipuru"
+    "Eipuru",
+    "Votõ {n}"
   ],
   'hsb': <String>[
     "Mustwo zrjadować",
@@ -1693,7 +1798,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Zeleny",
     "Módry",
     "Běły a čorny njejstej dowolenej.",
-    "Nałožić"
+    "Nałožić",
+    "Tłóčatko {n}"
   ],
   'kl': <String>[
     "Holdi aqullugu",
@@ -1709,7 +1815,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Qorsuk",
     "Tungujortoq",
     "Qaqortoq qernertorlu atorneqarsinnaanngillat.",
-    "Atoruk"
+    "Atoruk",
+    "Toortagaq {n}"
   ],
   'kok': <String>[
     "पंगड वेवस्थापन करात",
@@ -1725,7 +1832,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "पाचवो",
     "निळो",
     "धवो आनी काळो रंग वापरूंक मेळना.",
-    "लागू करात"
+    "लागू करात",
+    "बटण {n}"
   ],
   'qu': <String>[
     "Equipota kamachiy",
@@ -1741,7 +1849,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Q’umir",
     "Anqas",
     "Yuraqta yanata ima manam churayta atinkichu.",
-    "Churay"
+    "Churay",
+    "Ñitina {n}"
   ],
   'rm': <String>[
     "Administrar l’equipa",
@@ -1757,7 +1866,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Verd",
     "Blau",
     "Alv e nair n’èn betg permess.",
-    "Applitgar"
+    "Applitgar",
+    "Buttun {n}"
   ],
   'shn': <String>[
     "ၸတ်းၵၢၼ်ၸုမ်း",
@@ -1773,7 +1883,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "ၶဵဝ်",
     "ၼမ်ႉငိုၼ်း",
     "ဢမ်ႇပၼ်ၸႂ်ႉသီၶၢဝ်လႄႈလမ်။",
-    "ၸႂ်ႉ"
+    "ၸႂ်ႉ",
+    "ၼဵၼ် {n}"
   ],
   'za_CN': <String>[
     "Gvanjlij duivuj",
@@ -1789,7 +1900,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Loeg",
     "Lamz",
     "Saek hau caeuq ndaem mbouj yungh ndaej.",
-    "Yungh"
+    "Yungh",
+    "Niu {n}"
   ],
   'chr': <String>[
     "ᎦᏚᏩᏗ ᏗᏁᏟᏴᏍᏗ",
@@ -1805,7 +1917,8 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "ᎢᏤᏍᏛ",
     "ᏌᎪᏂᎨ",
     "ᎤᏁᎦ ᎠᎴ ᎬᎿᎨ Ꮭ ᏰᎵ ᏱᎬᏙᏗ.",
-    "ᎯᏁᏟᏴ"
+    "ᎯᏁᏟᏴ",
+    "ᎦᏗ {n}"
   ],
   'kln_KE': <String>[
     "Chob tibit",
@@ -1821,6 +1934,7 @@ const Map<String, List<String>> appearanceTranslations = <String, List<String>>{
     "Nyalil",
     "Buluu",
     "Ma kimuch keitokisien kalait ne lel ak ne tui.",
-    "Itokisien"
+    "Itokisien",
+    "Kitutiet {n}"
   ]
 };
