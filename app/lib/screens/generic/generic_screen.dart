@@ -254,7 +254,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> {
       case SimplePromptGame.verdadReto:
         return context.l10n.gameTruthDare;
       case SimplePromptGame.oneTwoThree:
-        return context.l10n.game321Drink;
+        return context.l10n.game321Title(drinkingRules: _showDrinkingRules);
       case SimplePromptGame.equipos:
         return context.l10n.teams;
     }

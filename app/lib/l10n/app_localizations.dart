@@ -176,6 +176,7 @@ class AppLocalizations {
   String get gameTruthDare => _text('gameTruthDare');
 
   String get game321Drink => _text('game321Drink');
+  String game321Title({required bool drinkingRules}) => drinkingRules ? game321Drink : '3, 2, 1';
 
   String get gameDrinkRoulette => _text('gameDrinkRoulette');
 
