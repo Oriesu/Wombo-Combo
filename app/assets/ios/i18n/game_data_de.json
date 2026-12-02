@@ -557,7 +557,7 @@
     "Wer würde sich am ehesten ein Intimpiercing stechen lassen?",
     "Wer würde am ehesten Kondome haben, die ablaufen?",
     "Wer würde am ehesten ein Geheimnis ausplaudern?",
-    "Wer würde am ehesten jeden Scheiß glauben? Diese Person trinkt 3 Schlucke. Glaubt sie das hier auch, lass sie alle 3 trinken. Wenn nicht, nur 1",
+    "Wer würde am ehesten jeden Scheiß glauben?",
     "Wer würde am ehesten in der Öffentlichkeit masturbieren?",
     "Wer würde am ehesten extrem oft masturbieren?",
     "Wer würde am ehesten in eine Schlägerei geraten?",
@@ -584,7 +584,7 @@
     "Wer würde am ehesten ein Foto posten, ohne darauf zu achten, ob alle anderen scheiße aussehen?",
     "Wer würde am ehesten Ärger mit den Eltern bekommen, weil er oder sie heute hier ist?",
     "Wer würde am ehesten zwei Wochen brauchen, um auf eine Nachricht zu antworten?",
-    "Wer würde am ehesten helfen, während du die Kloschüssel umarmst? Dieser Engel darf seinen Schluck verschenken, wenn er will",
+    "Wer würde am ehesten helfen, während du die Kloschüssel umarmst?",
     "Wer würde am ehesten den größten Dildo besitzen?",
     "Wer würde am ehesten Hausverbot in einem Club haben?",
     "Wer würde am ehesten den Rekord für den meisten Sex an einem Tag halten?",
@@ -1409,7 +1409,7 @@
     "Alle trinken genauso viel wie in der vorherigen Runde"
   ],
   "yoNuncaFrases": [
-    "Sagt der Reihe nach etwas, das ihr noch nie gemacht habt. Wer es schon gemacht hat, trinkt",
+    "Sagt der Reihe nach etwas, das ihr noch nie gemacht habt",
     "Ich habe noch nie von jemandem gehört, dass meiner klein ist",
     "Ich habe noch nie von jemandem gehört, dass ich schnarche",
     "Ich habe noch nie von jemandem gehört, dass ich langsamer machen soll, weil ich zu schnell war",
@@ -1597,7 +1597,7 @@
     "Ich habe noch nie nach einer Trennung mit meinem Ex geschlafen",
     "Ich habe noch nie Sex gehabt, während mein Haustier im Raum war",
     "Ich habe noch nie mit einem Kollegen geschlafen",
-    "Ich habe noch nie mit einem Verwandten geschlafen. +2 Schlucke, wenn du vom Dorf kommst",
+    "Ich habe noch nie mit einem Verwandten geschlafen.",
     "Ich habe noch nie mit einem Touristen geschlafen",
     "Ich habe noch nie bei einem Freund zu Hause Sex gehabt",
     "Ich habe noch nie im Wald Sex gehabt",
@@ -1670,7 +1670,7 @@
     "Ich habe noch nie jemanden dazu gebracht, mit seinem Partner Schluss zu machen",
     "Ich habe noch nie meine Eltern richtig bösartig beleidigt",
     "Ich habe nie versucht, etwas zu Hause zu reparieren, ich habe es noch schlimmer gemacht und dann so getan, als ob es schon so wäre.",
-    "Ich habe noch nie versucht, einen Geist zu beschwören (+3 Schlucke, wenn es funktioniert hat)",
+    "Ich habe noch nie versucht, einen Geist zu beschwören",
     "Ich habe noch nie versucht, einen Promi klarzumachen",
     "Ich habe noch nie versucht, einen Freund oder eine Freundin geil zu machen",
     "Ich habe noch nie Analsex versucht und dabei ist etwas schiefgegangen",
@@ -2734,65 +2734,5 @@
     "Schakal",
     "Sandale",
     "Milchshake"
-  ],
-  "nonDrinkingPrompts": {
-    "yoNuncaFrases": {
-      "0": "Sagt der Reihe nach etwas, das ihr noch nie gemacht habt. Wer es schon gemacht hat, hebt die Hand",
-      "29": "Ich habe noch nie heimlich etwas vom Teller einer anderen Person probiert",
-      "30": "Ich habe noch nie mehr als fünf Stücke Pizza an einem Abend gegessen",
-      "31": "Ich habe noch nie ein Gericht probiert, von dem ich wusste, dass es extrem scharf ist",
-      "65": "Ich habe noch nie als minderjährige Person einen Club ab 18 betreten",
-      "69": "Ich bin noch nie so müde Auto gefahren, dass ich mich kaum konzentrieren konnte",
-      "108": "Ich habe noch nie nach einer anstrengenden Nacht gesagt, dass ich nie wieder feiern gehe",
-      "136": "Ich habe noch nie einen Vorwand erfunden, um mit meinem Schwarm ins Gespräch zu kommen",
-      "149": "Ich habe noch nie mitten in der Nacht meinem Ex geschrieben und es am nächsten Morgen bereut",
-      "165": "Ich habe noch nie Arbeit oder Unterricht verpasst, weil ich zu lange wach geblieben bin",
-      "173": "Ich habe noch nie vor meinen Eltern so getan, als wäre ich hellwach",
-      "188": "Ich habe noch nie mit einem Verwandten geschlafen",
-      "211": "Ich habe noch nie in einem Monat mehr Geld für Freizeit als für Essen ausgegeben",
-      "242": "Ich habe noch nie so getan, als ginge es mir gut, um auf einer Party bleiben zu können",
-      "244": "Ich bin noch nie nach einer komplett schlaflosen Nacht zum Unterricht gegangen",
-      "261": "Ich habe noch nie versucht, einen Geist zu beschwören",
-      "271": "Ich habe noch nie Tischtennisbälle in Becher geworfen, um Punkte zu sammeln",
-      "286": "Ich bin noch nie verkleidet zu einer Party erschienen, die keine Kostümparty war",
-      "287": "Ich bin noch nie in den Klamotten vom Vorabend zur Arbeit gekommen",
-      "398": "Ich habe noch nie bei einem Streit Wasser ins Gesicht geschüttet bekommen",
-      "418": "Ich habe noch nie ungefragt eine Dekoration aus einem Club mitgenommen",
-      "447": "Ich bin noch nie von meinen Eltern erwischt worden, weil ich viel später als vereinbart nach Hause kam",
-      "460": "Ich habe noch nie ein Foto von meinem Abendessen auf einer Party auf Instagram gepostet",
-      "463": "Ich musste noch nie wegen einer unüberlegten Aktion in die Notaufnahme",
-      "480": "Ich hatte noch nie nach einer schlaflosen Nacht Kopfschmerzen",
-      "623": "Ich habe mich noch nie auf einer Party vor meinen Eltern blamiert",
-      "624": "Ich bin noch nie mehr als drei Tage hintereinander feiern gegangen",
-      "625": "Ich habe noch nie früh am Morgen eine Party organisiert",
-      "626": "Ich habe noch nie allein zu Hause getanzt, als wäre ich in einem Club"
-    },
-    "quienMasProbableFrases": {
-      "6": "Wer schläft heute Abend am ehesten als Erstes ein?",
-      "12": "Wer würde am ehesten schon zum Frühstück kalte Pizza essen?",
-      "19": "Wer würde am ehesten sagen: 'Heute gehe ich früh nach Hause', und als Letztes gehen?",
-      "41": "Wer hat am ehesten seit Spielbeginn nur so getan, als würde er die Regeln kennen?",
-      "57": "Wer braucht am ehesten noch ein Stück Pizza?",
-      "63": "Wer vergisst am ehesten nach einer Partynacht, wo die eigenen Sachen geblieben sind?",
-      "87": "Wer würde am ehesten jeden Scheiß glauben?",
-      "114": "Wer würde dir am ehesten helfen, wenn es dir richtig schlecht geht?"
-    },
-    "challenges123": {
-      "27": "Nenne 3 Dinge, die du morgens nach einer fast schlaflosen Nacht sagst",
-      "48": "Nenne 3 Dinge, die passieren können, wenn du im Flugzeug einschläfst",
-      "73": "Nenne 3 Wege, kostenlos Eintritt zu einer Party zu bekommen",
-      "88": "Nenne 3 Dinge, die du immer mit in einen Club nimmst",
-      "97": "Nenne 3 typische Sätze, die jemand im Café zu einem Gast sagen könnte",
-      "123": "Nenne 3 Dinge, die du niemals in den Mund nehmen solltest",
-      "178": "Nenne die 3 schlimmsten Orte, um einzuschlafen",
-      "189": "Nenne 3 gute Ausreden, um 'nur noch ein Lied, dann gehen wir' abzulehnen",
-      "288": "Nenne 3 Wege, eine langweilige Party in Schwung zu bringen",
-      "359": "Nenne 3 Wege, ein fest verschlossenes Schraubglas zu öffnen (+1, wenn du einen davon vorführst)",
-      "367": "Nenne 3 Nachteile eines Dates nach einer schlaflosen Nacht"
-    },
-    "preferencias": {
-      "2": "Einen Löffel Honig aus einem haarigen Bauchnabel essen oder jemanden ohne Zähne mit Zunge küssen?",
-      "48": "Nie wieder feiern gehen oder für den Rest deines Lebens im Schlafanzug zu jedem Bewerbungsgespräch erscheinen?"
-    }
-  }
+  ]
 }

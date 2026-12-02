@@ -380,7 +380,12 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_easter_eggs": "Ostern: Eiersuche",
     "achievementDescription_easter_eggs": "Finde alle sieben versteckten Ostereier.",
     "achievementEasterEgg": "Verstecktes Osterei",
-    "drinkingRules": "Trinkregeln"
+    "drinkingRules": "Trinkregeln",
+    "neverHaveIEverCustomPenalty": "Wer es schon gemacht hat, trinkt",
+    "neverHaveIEverRelativePenalty": "+2 Schlucke, wenn du vom Dorf kommst",
+    "neverHaveIEverSpiritPenalty": "(+3 Schlucke, wenn es funktioniert hat)",
+    "mostLikelyGulliblePenalty": "Diese Person trinkt 3 Schlucke. Glaubt sie das hier auch, lass sie alle 3 trinken. Wenn nicht, nur 1",
+    "mostLikelyHelpfulPenalty": "Dieser Engel darf seinen Schluck verschenken, wenn er will"
   },
   "dsb": <String, String>{
     "achievementDescription_generic_all_played": "Grajśo wšykne wósym powšykne grajowe modusy."
@@ -437,7 +442,12 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Move a player between Santa's nice and naughty lists during Christmas.",
     "achievementTitle_easter_eggs": "Easter: Egg Hunter",
     "achievementDescription_easter_eggs": "Find all seven hidden eggs during Easter.",
-    "achievementEasterEgg": "Hidden Easter egg"
+    "achievementEasterEgg": "Hidden Easter egg",
+    "neverHaveIEverCustomPenalty": "Anyone who has done it drinks",
+    "neverHaveIEverRelativePenalty": "+2 sips if you are from a small town",
+    "neverHaveIEverSpiritPenalty": "(+3 sips if it worked)",
+    "mostLikelyGulliblePenalty": "That player drinks 3 sips. If they believe this too, let them drink all 3. If not, make it 1",
+    "mostLikelyHelpfulPenalty": "This angel may give their sip to someone else if they want"
   },
   "es": <String, String>{
     "achievementDescription_generic_all_played": "Juega a los ocho modos de fiesta.",
@@ -1040,7 +1050,12 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_easter_eggs": "Pasqua: Caccia alle uova",
     "achievementDescription_easter_eggs": "Trova tutte e sette le uova nascoste durante Pasqua.",
     "achievementEasterEgg": "Uovo di Pasqua nascosto",
-    "drinkingRules": "Regole per bere"
+    "drinkingRules": "Regole per bere",
+    "neverHaveIEverCustomPenalty": "Chi invece l'ha fatta beve",
+    "neverHaveIEverRelativePenalty": "+2 sorsi se vieni da un paesino",
+    "neverHaveIEverSpiritPenalty": "(+3 sorsi se ha funzionato)",
+    "mostLikelyGulliblePenalty": "Quel giocatore beve 3 sorsi. Se crede anche a questa, lasciateglieli bere tutti e 3; altrimenti solo 1",
+    "mostLikelyHelpfulPenalty": "Quell'angelo può regalare il proprio sorso a qualcun altro, se vuole"
   },
   "ja": <String, String>{
     "achievementDescription_generic_all_played": "パーティーの8つのモードをすべてプレイする。",
@@ -2571,5 +2586,12 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_easter_eggs": "Iphasika: Umzingeli wamaqanda",
     "achievementDescription_easter_eggs": "Thola wonke amaqanda ayisikhombisa ePhasika afihliwe.",
     "achievementEasterEgg": "Iqanda lePhasika elifihliwe"
+  },
+  "es_ES": <String, String>{
+    "neverHaveIEverCustomPenalty": "Los jugadores que sí lo hayan hecho beben",
+    "neverHaveIEverRelativePenalty": "+2 tragos si eres de pueblo",
+    "neverHaveIEverSpiritPenalty": "(+3 tragos si funcionó)",
+    "mostLikelyGulliblePenalty": "Ese jugador bebe 3 tragos. Si se lo cree, déjale que se los beba. Si no cuela, que sea 1",
+    "mostLikelyHelpfulPenalty": "El ser de luz puede regalar su trago si quiere"
   }
 };

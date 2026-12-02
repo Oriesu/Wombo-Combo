@@ -111,13 +111,13 @@ class SimplePromptScreenState extends State<SimplePromptScreen> {
   List<String> _promptSource() {
     switch (widget.game) {
       case SimplePromptGame.yoNunca:
-        return GameData.simplePromptPool('yoNuncaFrases', drinkingRules: _showDrinkingRules);
+        return GameData.yoNuncaFrases;
       case SimplePromptGame.quienMasProbable:
-        return GameData.simplePromptPool('quienMasProbableFrases', drinkingRules: _showDrinkingRules);
+        return GameData.quienMasProbableFrases;
       case SimplePromptGame.terriblesDecisiones:
-        return GameData.simplePromptPool('preferencias', drinkingRules: _showDrinkingRules);
+        return GameData.preferencias;
       case SimplePromptGame.oneTwoThree:
-        return GameData.simplePromptPool('challenges123', drinkingRules: _showDrinkingRules);
+        return GameData.challenges123;
       case SimplePromptGame.equipos:
         return GameData.equipos;
       case SimplePromptGame.verdadReto:
@@ -279,6 +279,14 @@ class SimplePromptScreenState extends State<SimplePromptScreen> {
   }
 
   String _instruction() {
+    final general = _generalInstruction();
+    final selection = logic.currentSelection;
+    if (selection == null) return general;
+    return context.l10n.promptDrinkingInstruction(general,
+      catalogLocale: GameData.loadedLocale, poolKey: selection.poolKey, index: selection.index);
+  }
+
+  String _generalInstruction() {
     switch (widget.game) {
       case SimplePromptGame.yoNunca:
         return context.l10n.thoseWhoDidDrink;

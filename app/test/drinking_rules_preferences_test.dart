@@ -33,23 +33,20 @@ void main() {
     expect(l10n.game321Title(drinkingRules: false), '3, 2, 1');
   });
 
-  test('Spanish alternate prompts preserve lengths and original indices', () async {
+  test('Spanish prompts retain their wording and move penalties to localization', () async {
     await GameData.loadForLocale(const Locale('es', 'ES'));
     expect(GameData.loadedLocale, 'es_ES');
-    const pools = <String>[
-      'yoNuncaFrases', 'quienMasProbableFrases', 'preferencias', 'challenges123'
-    ];
-    for (final pool in pools) {
-      final original = GameData.simplePromptPool(pool, drinkingRules: true);
-      final neutral = GameData.simplePromptPool(pool, drinkingRules: false);
-      expect(neutral.length, original.length);
-      expect(neutral, isNot(orderedEquals(original)));
-      expect(GameData.simplePromptPool(pool, drinkingRules: true), same(original));
-    }
-    final original = GameData.yoNuncaFrases;
-    final neutral = GameData.simplePromptPool('yoNuncaFrases', drinkingRules: false);
-    expect(original.first, contains('beben'));
-    expect(neutral.first, contains('levantan la mano'));
-    expect(neutral[1], original[1]);
+    expect(GameData.yoNuncaFrases.length, 721);
+    expect(GameData.quienMasProbableFrases.length, 134);
+    expect(GameData.yoNuncaFrases.first, 'De uno en uno, decid una cosa que no hayáis hecho nunca');
+    expect(GameData.yoNuncaFrases[261], 'Yo nunca he intentado invocar algún espíritu');
+    expect(GameData.quienMasProbableFrases[87], '¿Quién es más probable que se lo crea todo?');
+    final l10n = AppLocalizations(const Locale('es'));
+    expect(l10n.promptDrinkingInstruction(l10n.thoseWhoDidDrink,
+      catalogLocale: 'es_ES', poolKey: 'yoNuncaFrases', index: 261), contains('+3 tragos si funcionó'));
+    expect(l10n.promptDrinkingInstruction(l10n.selectedPlayerDrinks,
+      catalogLocale: 'es_ES', poolKey: 'quienMasProbableFrases', index: 87), startsWith('Ese jugador bebe 3 tragos'));
+    expect(l10n.promptDrinkingInstruction('default',
+      catalogLocale: 'unmigrated', poolKey: 'yoNuncaFrases', index: 261), 'default');
   });
 }

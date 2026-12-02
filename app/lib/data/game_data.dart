@@ -9,10 +9,6 @@ import '../l10n/locale_routes.dart';
 
 class GameData {
   static Map<String, List<String>>? _data;
-  static Map<String, List<String>> _nonDrinkingData = const {};
-  static const _optionalDrinkingPools = <String>{
-    'yoNuncaFrases', 'quienMasProbableFrases', 'preferencias', 'challenges123'
-  };
   static String? _loadedLocale;
 
   static bool get isLoaded => _data != null;
@@ -33,15 +29,6 @@ class GameData {
   static List<String> get retos => _list('retos');
   static List<String> get equipos => _list('equipos');
   static List<String> get beber => _list('beber');
-
-  /// Alternate text uses the same semantic indices and pool lengths.
-  /// Board and other drinking games continue to use their original getters.
-  static List<String> simplePromptPool(String key, {required bool drinkingRules}) {
-    if (!_optionalDrinkingPools.contains(key)) {
-      throw ArgumentError.value(key, 'key', 'Not an optional drinking-rules pool');
-    }
-    return drinkingRules ? _list(key) : _nonDrinkingData[key] ?? _list(key);
-  }
 
   static List<String> get yoNuncaFrases => _list('yoNuncaFrases');
   static List<String>? get impostorComunes => _data?['impostorComunes'];
@@ -75,10 +62,7 @@ class GameData {
           throw const FormatException('game_data.json debe contener un objeto JSON en la raíz.');
         }
 
-        final validated = _validateAndFreeze(decoded);
-        final alternatives = _validateNonDrinkingPrompts(decoded, validated);
-        _data = validated;
-        _nonDrinkingData = alternatives;
+        _data = _validateAndFreeze(decoded);
         _loadedLocale = code;
         return;
       } on FlutterError catch (error) {
@@ -105,42 +89,6 @@ class GameData {
       throw StateError('Falta la lista "$key" en game_data.json.');
     }
     return value;
-  }
-
-  static Map<String, List<String>> _validateNonDrinkingPrompts(
-    Map<String, dynamic> decoded,
-    Map<String, List<String>> original
-  ) {
-    if (!decoded.containsKey('nonDrinkingPrompts')) return const {};
-    final variants = decoded['nonDrinkingPrompts'];
-    if (variants is! Map<String, dynamic>) {
-      throw const FormatException('nonDrinkingPrompts must be an object.');
-    }
-    final result = <String, List<String>>{};
-    for (final entry in variants.entries) {
-      final key = entry.key;
-      final replacements = entry.value;
-      if (!_optionalDrinkingPools.contains(key) || replacements is! Map<String, dynamic>) {
-        throw FormatException('Invalid non-drinking prompt pool: $key.');
-      }
-      final prompts = List<String>.of(original[key]!);
-      for (final replacement in replacements.entries) {
-        final index = int.tryParse(replacement.key);
-        final text = replacement.value;
-        if (index == null || index.toString() != replacement.key || index < 0 ||
-            index >= prompts.length || text is! String || text.trim().isEmpty) {
-          throw FormatException('Invalid non-drinking replacement: $key/${replacement.key}.');
-        }
-        for (final token in const ['----', '####', '****']) {
-          if (token.allMatches(prompts[index]).length != token.allMatches(text).length) {
-            throw FormatException('Changed placeholders in non-drinking prompt: $key/$index.');
-          }
-        }
-        prompts[index] = text;
-      }
-      result[key] = List<String>.unmodifiable(prompts);
-    }
-    return Map<String, List<String>>.unmodifiable(result);
   }
 
   static Map<String, List<String>> _validateAndFreeze(Map<String, dynamic> decoded) {

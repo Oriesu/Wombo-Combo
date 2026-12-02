@@ -290,6 +290,28 @@ class AppLocalizations {
   String get appearanceInvalidColor => _appearanceText(12);
   String get appearanceApply => _appearanceText(13);
   String get drinkingRules => _text('drinkingRules');
+
+  /// Only read an exact migrated catalog, never a fallback for an unmigrated one.
+  String promptDrinkingInstruction(String general, {
+    required String? catalogLocale,
+    required String poolKey,
+    required int index
+  }) {
+    final localeKey = catalogLocale == 'en_world' ? 'en' : catalogLocale;
+    final key = switch ((poolKey, index)) {
+      ('yoNuncaFrases', 0) => 'neverHaveIEverCustomPenalty',
+      ('yoNuncaFrases', 188) => 'neverHaveIEverRelativePenalty',
+      ('yoNuncaFrases', 261) => 'neverHaveIEverSpiritPenalty',
+      ('quienMasProbableFrases', 87) => 'mostLikelyGulliblePenalty',
+      ('quienMasProbableFrases', 114) => 'mostLikelyHelpfulPenalty',
+      _ => null
+    };
+    if (localeKey == null || key == null) return general;
+    final value = gameLocalizationOverrides[localeKey]?[key] ?? appLocalizationData[localeKey]?[key];
+    if (value is! String || value.isEmpty) return general;
+    if (key == 'neverHaveIEverCustomPenalty' || key == 'mostLikelyGulliblePenalty') return value;
+    return '$general\n$value';
+  }
   String get viewTeams => manageTeam;
 
   String get teams => _text('teams');

@@ -242,6 +242,13 @@ class WomboComboLogic extends ChangeNotifier {
     return PromptUtils.renderSelection(source[selection.index], selection);
   }
 
+  String _promptDrinkingInstruction(String general) {
+    final selection = _activeSelection;
+    if (selection == null) return general;
+    return _l10n.promptDrinkingInstruction(general,
+      catalogLocale: GameData.loadedLocale, poolKey: selection.poolKey, index: selection.index);
+  }
+
   void _refreshVisibleLocalizedContent() {
     final localizedSelection = _renderActiveSelection();
 
@@ -271,7 +278,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.yoNunca:
         title = _l10n.gameYoNunca;
-      explanation = _l10n.thoseWhoDidDrink;
+      explanation = _promptDrinkingInstruction(_l10n.thoseWhoDidDrink);
       break;
       case BoardCellType.geek:
         title = _l10n.cellGeekQuestionTitle;
@@ -279,7 +286,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.mostLikely:
         title = _l10n.gameMostLikely;
-      explanation = _l10n.selectedPlayerDrinks;
+      explanation = _promptDrinkingInstruction(_l10n.selectedPlayerDrinks);
       break;
       case BoardCellType.truth:
         title = _l10n.truthTitle;
@@ -503,7 +510,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.yoNunca:
         content = await _getPrompt(PromptPoolKeys.yoNuncaFrases, GameData.yoNuncaFrases);
-      showDiceOverlayContent(title: _l10n.gameYoNunca, content: content, explanation: _l10n.thoseWhoDidDrink, playerName: currentPlayer);
+      showDiceOverlayContent(title: _l10n.gameYoNunca, content: content, explanation: _promptDrinkingInstruction(_l10n.thoseWhoDidDrink), playerName: currentPlayer);
       break;
       case BoardCellType.geek:
         content = await _getPrompt(PromptPoolKeys.frikiQuestions, GameData.frikiQuestions);
@@ -511,7 +518,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.mostLikely:
         content = await _getPrompt(PromptPoolKeys.quienMasProbableFrases, GameData.quienMasProbableFrases);
-      showDiceOverlayContent(title: _l10n.gameMostLikely, content: content, explanation: _l10n.selectedPlayerDrinks, playerName: currentPlayer);
+      showDiceOverlayContent(title: _l10n.gameMostLikely, content: content, explanation: _promptDrinkingInstruction(_l10n.selectedPlayerDrinks), playerName: currentPlayer);
       break;
       case BoardCellType.oneTwoThree:
         content = await _getPrompt(PromptPoolKeys.challenges123, GameData.challenges123);
