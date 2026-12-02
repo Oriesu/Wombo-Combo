@@ -1,3 +1,4 @@
+import '../../common/player/avatar_image.dart';
 import 'package:flutter/material.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/app_accessibility.dart';
@@ -347,7 +348,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
             width: metrics.icon(24),
             height: metrics.icon(24),
             margin: EdgeInsets.only(right: metrics.padding(10)),
-            child: Image.asset(
+            child: avatarImage(
               widget.getPlayerIconPath(index),
               width: metrics.icon(24),
               height: metrics.icon(24),

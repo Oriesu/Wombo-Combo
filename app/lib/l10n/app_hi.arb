@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "मिनीगेम खोजी",
   "achievementDescription_minigame_explorer": "गैलरी से सभी 13 मिनीगेम खेलें।",
   "achievementTitle_impostor_role_master": "हर भूमिका के माहिर",
-  "achievementDescription_impostor_role_master": "इम्पोस्टर में एक ही खिलाड़ी के रूप में नागरिक, ढोंगी और घुसपैठिए की भूमिकाओं में जीतें।"
+  "achievementDescription_impostor_role_master": "इम्पोस्टर में एक ही खिलाड़ी के रूप में नागरिक, ढोंगी और घुसपैठिए की भूमिकाओं में जीतें।",
+  "achievementTitle_filthy_rich": "बेशुमार दौलत",
+  "achievementDescription_filthy_rich": "एक साथ 1,000 अंक जमा करो।"
 }

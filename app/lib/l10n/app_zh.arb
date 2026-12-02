@@ -574,5 +574,7 @@
   "achievementTitle_minigame_explorer": "小游戏探险家",
   "achievementDescription_minigame_explorer": "从游戏库中游玩全部13款小游戏。",
   "achievementTitle_impostor_role_master": "全角色大师",
-  "achievementDescription_impostor_role_master": "在冒牌者游戏中，用同一位玩家分别以平民、冒牌者和潜伏者的身份获胜。"
+  "achievementDescription_impostor_role_master": "在冒牌者游戏中，用同一位玩家分别以平民、冒牌者和潜伏者的身份获胜。",
+  "achievementTitle_filthy_rich": "富得流油",
+  "achievementDescription_filthy_rich": "将可用积分攒到1,000分。"
 }

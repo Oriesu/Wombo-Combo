@@ -572,5 +572,7 @@
   "achievementTitle_minigame_explorer": "મિનિગેમ સંશોધક",
   "achievementDescription_minigame_explorer": "ગૅલેરીમાંથી બધી ૧૩ મિનિગેમ રમો.",
   "achievementTitle_impostor_role_master": "દરેક ભૂમિકાના માસ્ટર",
-  "achievementDescription_impostor_role_master": "ઇમ્પોસ્ટરમાં એક જ ખેલાડી તરીકે નાગરિક, ઢોંગી અને ઘૂસણખોરની ભૂમિકામાં જીતો."
+  "achievementDescription_impostor_role_master": "ઇમ્પોસ્ટરમાં એક જ ખેલાડી તરીકે નાગરિક, ઢોંગી અને ઘૂસણખોરની ભૂમિકામાં જીતો.",
+  "achievementTitle_filthy_rich": "બેહદ ધનિક",
+  "achievementDescription_filthy_rich": "એકસાથે 1,000 પૉઇન્ટ ભેગા કરો."
 }

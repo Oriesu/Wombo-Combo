@@ -575,5 +575,7 @@
   "achievementTitle_minigame_explorer": "Minigameverkenner",
   "achievementDescription_minigame_explorer": "Speel alle 13 minigames vanuit de galerij.",
   "achievementTitle_impostor_role_master": "Meester van alle rollen",
-  "achievementDescription_impostor_role_master": "Win in Impostor met dezelfde speler als burger, bedrieger en infiltrant."
+  "achievementDescription_impostor_role_master": "Win in Impostor met dezelfde speler als burger, bedrieger en infiltrant.",
+  "achievementTitle_filthy_rich": "Stinkend rijk",
+  "achievementDescription_filthy_rich": "Spaar een saldo van 1.000 punten bij elkaar."
 }

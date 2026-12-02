@@ -110,6 +110,6 @@ void main() {
     expect(keys.first, AchievementKeys.christmasListSwitch);
     expect(keys, isNot(contains(AchievementKeys.halloweenJokers)));
     expect(keys, isNot(contains(AchievementKeys.easterEggs)));
-    expect(keys.length, 33);
+    expect(keys.length, achievementEntries.length - 2);
   });
 }

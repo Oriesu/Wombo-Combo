@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "นักสำรวจมินิเกม",
   "achievementDescription_minigame_explorer": "เล่นมินิเกมทั้ง 13 เกมจากแกลเลอรี",
   "achievementTitle_impostor_role_master": "เซียนทุกบทบาท",
-  "achievementDescription_impostor_role_master": "ชนะเกมอิมโพสเตอร์ด้วยผู้เล่นคนเดิมในบทบาทพลเมือง ตัวปลอม และสายลับ"
+  "achievementDescription_impostor_role_master": "ชนะเกมอิมโพสเตอร์ด้วยผู้เล่นคนเดิมในบทบาทพลเมือง ตัวปลอม และสายลับ",
+  "achievementTitle_filthy_rich": "รวยล้นฟ้า",
+  "achievementDescription_filthy_rich": "สะสมแต้มให้มียอดคงเหลือ 1,000 แต้ม"
 }

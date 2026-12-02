@@ -32,7 +32,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
           width: metrics.icon(24),
           height: metrics.icon(24),
           margin: const EdgeInsets.only(right: 8),
-          child: Image.asset(_getPlayerIconPath(playerIndex), width: metrics.icon(24), height: metrics.icon(24), fit: BoxFit.contain)
+          child: avatarImage(_getPlayerIconPath(playerIndex), width: metrics.icon(24), height: metrics.icon(24), fit: BoxFit.contain)
         ),
         Text(name, style: TextStyle(color: _overlayInsetText, fontSize: metrics.font(18, minimum: 10), fontWeight: FontWeight.w600)),
         Container(

@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Mini oyunlar kəşfiyyatçısı",
   "achievementDescription_minigame_explorer": "Qalereyadan bütün 13 mini oyunu oyna.",
   "achievementTitle_impostor_role_master": "Bütün rolların ustası",
-  "achievementDescription_impostor_role_master": "İmpostor oyununda eyni oyunçu ilə mülki şəxs, saxtakar və sızmış agent kimi qalib gəl."
+  "achievementDescription_impostor_role_master": "İmpostor oyununda eyni oyunçu ilə mülki şəxs, saxtakar və sızmış agent kimi qalib gəl.",
+  "achievementTitle_filthy_rich": "Hədsiz varlı",
+  "achievementDescription_filthy_rich": "Balansında eyni vaxtda 1 000 xal topla."
 }

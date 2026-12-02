@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Дослідник мініігор",
   "achievementDescription_minigame_explorer": "Зіграй у всі 13 мініігор із галереї.",
   "achievementTitle_impostor_role_master": "Майстер усіх ролей",
-  "achievementDescription_impostor_role_master": "У «Самозванці» переможи тим самим гравцем у ролях цивільного, самозванця й таємного агента."
+  "achievementDescription_impostor_role_master": "У «Самозванці» переможи тим самим гравцем у ролях цивільного, самозванця й таємного агента.",
+  "achievementTitle_filthy_rich": "Казково багатий",
+  "achievementDescription_filthy_rich": "Накопич на рахунку 1 000 очок."
 }

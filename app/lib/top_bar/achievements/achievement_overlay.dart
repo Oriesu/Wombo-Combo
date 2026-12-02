@@ -12,6 +12,7 @@ import '../../achievements/achievement_visibility.dart';
 import '../../achievements/achievement_service.dart';
 import '../../common/webp_icon.dart';
 import 'achievement_native_ui.dart';
+import 'shop_screen.dart';
 
 /// A local presentation of the same achievement keys reported to Google Play.
 /// No separate counters or unlock criteria are introduced here.
@@ -219,9 +220,10 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                     ),
-                    // Reserved for the future in-app shop; no purchase action yet.
+
                     IconButton(
-                      onPressed: null,
+                      onPressed: () => openRewardShop(context),
+                      tooltip: context.l10n.shopText('title'),
                       key: const ValueKey('achievements-shop-button'),
                       icon: Icon(Icons.storefront_outlined, size: iconSize),
                       disabledColor: headerColor.withValues(alpha: 0.45),

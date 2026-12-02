@@ -5,8 +5,8 @@ import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
 void main() {
   test('Achievement catalog has unique keys and valid incremental targets', () {
     final keys = achievementEntries.map((entry) => entry.key).toSet();
-    expect(achievementEntries.length, 37);
-    expect(keys.length, 37);
+    expect(achievementEntries.length, 38);
+    expect(keys.length, 38);
     expect(achievementTargets.length, 11);
     expect(keys.containsAll(achievementTargets.keys), isTrue);
     for (final entry in achievementEntries) {

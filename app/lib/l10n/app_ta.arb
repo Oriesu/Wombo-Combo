@@ -576,5 +576,7 @@
   "achievementTitle_minigame_explorer": "சிறு விளையாட்டு ஆய்வாளர்",
   "achievementDescription_minigame_explorer": "கேலரியிலிருந்து 13 சிறு விளையாட்டுகளையும் விளையாடுங்கள்.",
   "achievementTitle_impostor_role_master": "எல்லாப் பாத்திரங்களிலும் வல்லவர்",
-  "achievementDescription_impostor_role_master": "இம்போஸ்டரில் ஒரே வீரராகக் குடிமகன், போலி நபர், ஊடுருவலாளர் ஆகிய மூன்று பாத்திரங்களிலும் வெல்லுங்கள்."
+  "achievementDescription_impostor_role_master": "இம்போஸ்டரில் ஒரே வீரராகக் குடிமகன், போலி நபர், ஊடுருவலாளர் ஆகிய மூன்று பாத்திரங்களிலும் வெல்லுங்கள்.",
+  "achievementTitle_filthy_rich": "பெரும் பணக்காரர்",
+  "achievementDescription_filthy_rich": "ஒரே நேரத்தில் 1,000 புள்ளிகளைச் சேமிக்கவும்."
 }

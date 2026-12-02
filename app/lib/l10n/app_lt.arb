@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Minižaidimų tyrinėtojas",
   "achievementDescription_minigame_explorer": "Galerijoje sužaisk visus 13 minižaidimų.",
   "achievementTitle_impostor_role_master": "Visų vaidmenų meistras",
-  "achievementDescription_impostor_role_master": "Žaidime „Apsišaukėlis“ su tuo pačiu žaidėju laimėk kaip civilis, apsišaukėlis ir infiltruotas agentas."
+  "achievementDescription_impostor_role_master": "Žaidime „Apsišaukėlis“ su tuo pačiu žaidėju laimėk kaip civilis, apsišaukėlis ir infiltruotas agentas.",
+  "achievementTitle_filthy_rich": "Pasakiškai turtingas",
+  "achievementDescription_filthy_rich": "Sukaupk 1 000 taškų savo sąskaitoje."
 }

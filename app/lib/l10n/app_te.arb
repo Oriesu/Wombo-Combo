@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "మినీగేమ్ అన్వేషకుడు",
   "achievementDescription_minigame_explorer": "గ్యాలరీ నుంచి మొత్తం 13 మినీగేమ్‌లు ఆడండి.",
   "achievementTitle_impostor_role_master": "అన్ని పాత్రల్లో నిపుణుడు",
-  "achievementDescription_impostor_role_master": "ఇంపోస్టర్‌లో ఒకే ఆటగాడితో పౌరుడు, మోసగాడు, చొరబాటుదారు పాత్రల్లో గెలవండి."
+  "achievementDescription_impostor_role_master": "ఇంపోస్టర్‌లో ఒకే ఆటగాడితో పౌరుడు, మోసగాడు, చొరబాటుదారు పాత్రల్లో గెలవండి.",
+  "achievementTitle_filthy_rich": "అపర కుబేరుడు",
+  "achievementDescription_filthy_rich": "ఒకేసారి 1,000 పాయింట్లను నిల్వ చేసుకోండి."
 }

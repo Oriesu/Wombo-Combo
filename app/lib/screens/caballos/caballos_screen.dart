@@ -1,3 +1,4 @@
+import '../../achievements/game_play_clock.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -46,7 +47,7 @@ class CaballosScreen extends StatefulWidget {
   CaballosScreenState createState() => CaballosScreenState();
 }
 
-class CaballosScreenState extends State<CaballosScreen> {
+class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<CaballosScreen> {
   late CaballosLogic logic;
   Timer? _restartEnableTimer;
   bool _restartButtonEnabled = true;

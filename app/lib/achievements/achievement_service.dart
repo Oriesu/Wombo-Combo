@@ -8,6 +8,7 @@ import '../common/event_theme.dart';
 import '../common/platform_configuration.dart';
 import '../data/game_data.dart';
 import 'achievement_backend.dart';
+import 'reward_shop.dart';
 import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
 import 'achievement_routing.dart';
@@ -28,10 +29,82 @@ class AchievementService extends ChangeNotifier {
 
   Future<AchievementRewards> _readRewards() async {
     final progress = await readLocalProgress();
-    final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
-    progress.unlock.addAll(claimed);
-    return AchievementRewards(progress, claimed);
+    return _wallet(progress);
   }
+
+  static const _shopKey = 'achievement_purchases_v1';
+  static const _playKey = 'achievement_play_ms_v1';
+  Map<String, dynamic> get _shop => jsonDecode(_prefs?.getString(_shopKey) ?? '{}') as Map<String, dynamic>;
+  bool owns(String id) => RewardShop.starters.contains(id) || _shop.containsKey(id);
+  List<String> get ownedImages {
+    final purchased = _shop;
+    return RewardShop.images.where((id) => RewardShop.starters.contains(id) || purchased.containsKey(id)).toList();
+  }
+  String imageFor(String name, int index) {
+    final icons = ownedImages;
+    final chosen = _prefs?.getString('avatar:$name');
+    return RewardShop.image(chosen != null && icons.contains(chosen) ? chosen : icons[index % icons.length]);
+  }
+  Future<void> selectIcon(String player, String id) => _enqueue(() async {
+    await _ensureInitialized();
+    if (owns(RewardShop.manual) && ownedImages.contains(id)) await _prefs!.setString('avatar:$player', id);
+  });
+  List<String> get linkedPlayers => _prefs?.getStringList('reward_linked_players') ?? [];
+  Future<void> linkPlayers(List<String> pair) => _enqueue(() async {
+    await _ensureInitialized();
+    if (owns(RewardShop.links) && (pair.isEmpty || pair.toSet().length == 2 && pair.length == 2)) {
+      await _prefs!.setStringList('reward_linked_players', pair);
+    }
+  });
+
+  AchievementRewards _wallet(AchievementSyncUpdate progress) {
+    final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
+    final shop = _shop;
+    final spent = shop.values.whereType<int>().fold(0, (a,b) => a+b);
+    final hours = (_prefs!.getInt(_playKey) ?? 0) ~/ Duration.millisecondsPerHour;
+    progress.unlock.addAll(claimed);
+    final result = AchievementRewards(progress, claimed, adjustment: hours * 10 - spent);
+    if (result.points >= 1000 || shop['richUnlocked'] == true) progress.unlock.add(AchievementKeys.filthyRich);
+    return result;
+  }
+
+  Future<void> recordPlayTime(Duration elapsed) => _enqueue(() async {
+    await _ensureInitialized();
+    if (elapsed.inMilliseconds <= 0) return;
+    final previous = _prefs!.getInt(_playKey) ?? 0;
+    final updated = previous + elapsed.inMilliseconds;
+    try {
+      if (!await _prefs!.setInt(_playKey, updated)) throw StateError('Could not save play time');
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
+    }
+    final hoursEarned = updated ~/ Duration.millisecondsPerHour - previous ~/ Duration.millisecondsPerHour;
+    if (hoursEarned > 0) {
+      refreshRewards();
+      final wallet = _wallet(AchievementSyncUpdate());
+      if (wallet.points >= 1000 && wallet.points - hoursEarned * 10 < 1000) {
+        await _syncRemote(AchievementSyncUpdate(unlock: {AchievementKeys.filthyRich}));
+      }
+    }
+  }, refresh: false);
+
+  Future<void> purchase(String id) => _enqueue(() async {
+    await _ensureInitialized();
+    if (owns(id) || !RewardShop.available(id, DateTime.now())) return;
+    final wallet = _wallet(AchievementSyncUpdate());
+    final price = RewardShop.price(id);
+    if (wallet.points < price) return;
+    final next = _shop;
+    next[id] = price;
+    if (wallet.points >= 1000) next['richUnlocked'] = true;
+    try {
+      if (!await _prefs!.setString(_shopKey, jsonEncode(next))) throw StateError('Could not save purchase');
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
+    }
+  });
 
   void refreshRewards() {
     _rewards = null;
@@ -42,13 +115,17 @@ class AchievementService extends ChangeNotifier {
     await _ensureInitialized();
     final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
     if (claimed.contains(item.key) || !achievementEntries.contains(item)) return;
-    if (!item.isComplete(await _collectLocalProgress())) return;
+    final before = _wallet(await _collectLocalProgress());
+    if (!before.canClaim(item)) return;
     claimed.add(item.key);
     try {
       if (!await _prefs!.setStringList(_claimedKey, claimed.toList())) throw StateError('Could not save achievement reward');
     } catch (_) {
       await _prefs!.reload();
       rethrow;
+    }
+    if (item.key == AchievementKeys.filthyRich || (before.points < 1000 && before.points + item.reward >= 1000)) {
+      await _syncRemote(AchievementSyncUpdate(unlock: {AchievementKeys.filthyRich}));
     }
   });
 
@@ -243,7 +320,7 @@ class AchievementService extends ChangeNotifier {
   Future<void> syncAll() {
     if (usesWebGameLayout) return Future<void>.value();
     return _enqueue(() async {
-      await _syncRemote(await _collectLocalProgress());
+      await _syncRemote(_wallet(await _collectLocalProgress()).progress);
     });
   }
 
@@ -364,8 +441,9 @@ class AchievementService extends ChangeNotifier {
     _initialized = true;
   }
 
-  Future<void> _enqueue(Future<void> Function() operation) {
-    final next = _mutationQueue.then((_) => operation()).whenComplete(refreshRewards);
+  Future<void> _enqueue(Future<void> Function() operation, {bool refresh = true}) {
+    final pending = _mutationQueue.then((_) => operation());
+    final next = refresh ? pending.whenComplete(refreshRewards) : pending;
     _mutationQueue = next.catchError((Object _) {});
     return next;
   }

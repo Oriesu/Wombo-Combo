@@ -572,5 +572,7 @@
   "achievementTitle_minigame_explorer": "የትናንሽ ጨዋታዎች አሳሽ",
   "achievementDescription_minigame_explorer": "ሁሉንም 13 ትናንሽ ጨዋታዎች ከጨዋታ ማዕከሉ ተጫወት።",
   "achievementTitle_impostor_role_master": "የሁሉም ሚናዎች ባለሙያ",
-  "achievementDescription_impostor_role_master": "በኢምፖስተር በአንድ ተጫዋች እንደ ዜጋ፣ አስመሳይ እና ሰርጎ ገብ አሸንፍ።"
+  "achievementDescription_impostor_role_master": "በኢምፖስተር በአንድ ተጫዋች እንደ ዜጋ፣ አስመሳይ እና ሰርጎ ገብ አሸንፍ።",
+  "achievementTitle_filthy_rich": "እጅግ ሀብታም",
+  "achievementDescription_filthy_rich": "በአንድ ጊዜ 1,000 ነጥቦች ይኑሩዎት።"
 }

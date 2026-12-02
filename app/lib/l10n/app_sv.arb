@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Minispelsutforskare",
   "achievementDescription_minigame_explorer": "Spela alla 13 minispelen från galleriet.",
   "achievementTitle_impostor_role_master": "Mästare på alla roller",
-  "achievementDescription_impostor_role_master": "Vinn i Impostor med samma spelare som civil, bedragare och infiltratör."
+  "achievementDescription_impostor_role_master": "Vinn i Impostor med samma spelare som civil, bedragare och infiltratör.",
+  "achievementTitle_filthy_rich": "Snuskigt rik",
+  "achievementDescription_filthy_rich": "Samla ihop ett saldo på 1 000 poäng."
 }

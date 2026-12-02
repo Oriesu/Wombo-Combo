@@ -579,5 +579,7 @@
   "achievementTitle_minigame_explorer": "مستكشف الألعاب المصغرة",
   "achievementDescription_minigame_explorer": "العب الألعاب المصغرة الـ13 كلها من معرض الألعاب.",
   "achievementTitle_impostor_role_master": "محترف جميع الأدوار",
-  "achievementDescription_impostor_role_master": "فُز في لعبة المحتال باللاعب نفسه في أدوار المدني والمحتال والمتسلل."
+  "achievementDescription_impostor_role_master": "فُز في لعبة المحتال باللاعب نفسه في أدوار المدني والمحتال والمتسلل.",
+  "achievementTitle_filthy_rich": "فاحش الثراء",
+  "achievementDescription_filthy_rich": "اجمع ١٬٠٠٠ نقطة في رصيدك في وقت واحد."
 }

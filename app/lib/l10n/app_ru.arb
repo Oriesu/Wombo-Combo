@@ -575,5 +575,7 @@
   "achievementTitle_minigame_explorer": "Исследователь мини-игр",
   "achievementDescription_minigame_explorer": "Сыграй во все 13 мини-игр из галереи.",
   "achievementTitle_impostor_role_master": "Мастер всех ролей",
-  "achievementDescription_impostor_role_master": "В «Самозванце» победи одним и тем же игроком в ролях мирного жителя, самозванца и тайного агента."
+  "achievementDescription_impostor_role_master": "В «Самозванце» победи одним и тем же игроком в ролях мирного жителя, самозванца и тайного агента.",
+  "achievementTitle_filthy_rich": "Сказочно богат",
+  "achievementDescription_filthy_rich": "Накопи на счету 1 000 очков."
 }

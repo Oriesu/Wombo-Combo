@@ -1,3 +1,4 @@
+import '../../achievements/achievement_service.dart';
 import 'dart:async';
 import 'dart:math';
 
@@ -71,6 +72,12 @@ class PromptUtils {
       excludeCurrentPlayer: excludeCurrentPlayer
     )..shuffle(random);
 
+    final pair = AchievementService.instance.linkedPlayers;
+    if (playerCount >= 2 && pair.length == 2 && availablePlayers.contains(pair[0]) &&
+        availablePlayers.contains(pair[1]) && random.nextBool()) {
+      availablePlayers.removeWhere(pair.contains);
+      availablePlayers.insertAll(0, random.nextBool() ? pair : pair.reversed);
+    }
     final playerBindings = availablePlayers.take(playerCount).toList(growable: false);
 
     return PromptSelection(poolKey: poolKey, index: index, playerBindings: playerBindings, numberBindings: numberBindings,

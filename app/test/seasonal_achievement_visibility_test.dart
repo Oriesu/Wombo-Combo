@@ -53,7 +53,7 @@ void main() {
       ..steps[AchievementKeys.easterEggs] = 7
       ..unlock.add(AchievementKeys.christmasListSwitch);
     final date = DateTime(2026, 7, 1);
-    expect(achievementEntries.where((item) => isAchievementVisible(item, progress, date)).length, 37);
-    expect(achievementEntries.where((item) => isAchievementVisible(item, AchievementSyncUpdate(), date)).length, 34);
+    expect(achievementEntries.where((item) => isAchievementVisible(item, progress, date)).length, 38);
+    expect(achievementEntries.where((item) => isAchievementVisible(item, AchievementSyncUpdate(), date)).length, 35);
   });
 }

@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Explorator de minijocuri",
   "achievementDescription_minigame_explorer": "Joacă toate cele 13 minijocuri din galerie.",
   "achievementTitle_impostor_role_master": "Maestrul tuturor rolurilor",
-  "achievementDescription_impostor_role_master": "În Impostor, câștigă cu același jucător ca civil, impostor și infiltrat."
+  "achievementDescription_impostor_role_master": "În Impostor, câștigă cu același jucător ca civil, impostor și infiltrat.",
+  "achievementTitle_filthy_rich": "Putred de bogat",
+  "achievementDescription_filthy_rich": "Strânge un sold de 1.000 de puncte."
 }

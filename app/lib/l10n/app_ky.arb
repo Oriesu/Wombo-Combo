@@ -572,5 +572,7 @@
   "achievementTitle_minigame_explorer": "Чакан оюндардын изилдөөчүсү",
   "achievementDescription_minigame_explorer": "Галереядан 13 чакан оюндун баарын ойно.",
   "achievementTitle_impostor_role_master": "Бардык ролдордун устаты",
-  "achievementDescription_impostor_role_master": "Импостордо бир эле оюнчу менен жаран, алдамчы жана жашыруун агент болуп жең."
+  "achievementDescription_impostor_role_master": "Импостордо бир эле оюнчу менен жаран, алдамчы жана жашыруун агент болуп жең.",
+  "achievementTitle_filthy_rich": "Чириген бай",
+  "achievementDescription_filthy_rich": "Эсебиңе бир учурда 1 000 упай топто."
 }

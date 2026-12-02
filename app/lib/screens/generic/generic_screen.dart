@@ -1,3 +1,4 @@
+import '../../achievements/game_play_clock.dart';
 import '../../common/easter_egg.dart';
 import 'dart:async' show unawaited;
 
@@ -44,7 +45,7 @@ class SimplePromptScreen extends StatefulWidget {
   SimplePromptScreenState createState() => SimplePromptScreenState();
 }
 
-class SimplePromptScreenState extends State<SimplePromptScreen> {
+class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClock<SimplePromptScreen> {
   static const String _mainPool = 'main';
   static const String _truthPool = 'truth';
   static const String _darePool = 'dare';

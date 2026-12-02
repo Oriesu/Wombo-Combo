@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Εξερευνητής μίνι παιχνιδιών",
   "achievementDescription_minigame_explorer": "Παίξε και τα 13 μίνι παιχνίδια από τη συλλογή.",
   "achievementTitle_impostor_role_master": "Δάσκαλος όλων των ρόλων",
-  "achievementDescription_impostor_role_master": "Στον Απατεώνα, κέρδισε με τον ίδιο παίκτη ως πολίτης, απατεώνας και μυστικός πράκτορας."
+  "achievementDescription_impostor_role_master": "Στον Απατεώνα, κέρδισε με τον ίδιο παίκτη ως πολίτης, απατεώνας και μυστικός πράκτορας.",
+  "achievementTitle_filthy_rich": "Ζάπλουτος",
+  "achievementDescription_filthy_rich": "Συγκέντρωσε 1.000 πόντους στο υπόλοιπό σου."
 }

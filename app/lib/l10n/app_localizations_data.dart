@@ -540,7 +540,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Minispeletjie-ontdekker",
     "achievementDescription_minigame_explorer": "Speel al 13 minispeletjies uit die galery.",
     "achievementTitle_impostor_role_master": "Meester van elke rol",
-    "achievementDescription_impostor_role_master": "Wen in Impostor met dieselfde speler as burger, bedrieër en infiltreerder."
+    "achievementDescription_impostor_role_master": "Wen in Impostor met dieselfde speler as burger, bedrieër en infiltreerder.",
+    "achievementTitle_filthy_rich": "Stinkryk",
+    "achievementDescription_filthy_rich": "Spaar 1 000 punte op sonder om dit te bestee."
   },
   "ak": <String, Object>{
     "enterName": "Yɛsrɛ wo, kyerɛw din bi",
@@ -1349,7 +1351,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "የትናንሽ ጨዋታዎች አሳሽ",
     "achievementDescription_minigame_explorer": "ሁሉንም 13 ትናንሽ ጨዋታዎች ከጨዋታ ማዕከሉ ተጫወት።",
     "achievementTitle_impostor_role_master": "የሁሉም ሚናዎች ባለሙያ",
-    "achievementDescription_impostor_role_master": "በኢምፖስተር በአንድ ተጫዋች እንደ ዜጋ፣ አስመሳይ እና ሰርጎ ገብ አሸንፍ።"
+    "achievementDescription_impostor_role_master": "በኢምፖስተር በአንድ ተጫዋች እንደ ዜጋ፣ አስመሳይ እና ሰርጎ ገብ አሸንፍ።",
+    "achievementTitle_filthy_rich": "እጅግ ሀብታም",
+    "achievementDescription_filthy_rich": "በአንድ ጊዜ 1,000 ነጥቦች ይኑሩዎት።"
   },
   "ar": <String, Object>{
     "enterName": "يرجى إدخال اسم",
@@ -1788,7 +1792,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "مستكشف الألعاب المصغرة",
     "achievementDescription_minigame_explorer": "العب الألعاب المصغرة الـ13 كلها من معرض الألعاب.",
     "achievementTitle_impostor_role_master": "محترف جميع الأدوار",
-    "achievementDescription_impostor_role_master": "فُز في لعبة المحتال باللاعب نفسه في أدوار المدني والمحتال والمتسلل."
+    "achievementDescription_impostor_role_master": "فُز في لعبة المحتال باللاعب نفسه في أدوار المدني والمحتال والمتسلل.",
+    "achievementTitle_filthy_rich": "فاحش الثراء",
+    "achievementDescription_filthy_rich": "اجمع ١٬٠٠٠ نقطة في رصيدك في وقت واحد."
   },
   "as": <String, Object>{
     "enterName": "অনুগ্ৰহ কৰি এটা নাম লিখক",
@@ -2610,7 +2616,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Mini oyunlar kəşfiyyatçısı",
     "achievementDescription_minigame_explorer": "Qalereyadan bütün 13 mini oyunu oyna.",
     "achievementTitle_impostor_role_master": "Bütün rolların ustası",
-    "achievementDescription_impostor_role_master": "İmpostor oyununda eyni oyunçu ilə mülki şəxs, saxtakar və sızmış agent kimi qalib gəl."
+    "achievementDescription_impostor_role_master": "İmpostor oyununda eyni oyunçu ilə mülki şəxs, saxtakar və sızmış agent kimi qalib gəl.",
+    "achievementTitle_filthy_rich": "Hədsiz varlı",
+    "achievementDescription_filthy_rich": "Balansında eyni vaxtda 1 000 xal topla."
   },
   "ba": <String, Object>{
     "enterName": "Зинһар, исем индерегеҙ",
@@ -3459,7 +3467,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Даследчык міні-гульняў",
     "achievementDescription_minigame_explorer": "Згуляй ва ўсе 13 міні-гульняў з галерэі.",
     "achievementTitle_impostor_role_master": "Майстар усіх роляў",
-    "achievementDescription_impostor_role_master": "У «Самазванцы» перамажы адным гульцом у ролях мірнага жыхара, самазванца і шпіёна."
+    "achievementDescription_impostor_role_master": "У «Самазванцы» перамажы адным гульцом у ролях мірнага жыхара, самазванца і шпіёна.",
+    "achievementTitle_filthy_rich": "Казачна багаты",
+    "achievementDescription_filthy_rich": "Назапась на балансе 1 000 ачкоў."
   },
   "bg": <String, Object>{
     "enterName": "Въведете име",
@@ -3882,7 +3892,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Изследовател на миниигрите",
     "achievementDescription_minigame_explorer": "Играй всичките 13 миниигри от галерията.",
     "achievementTitle_impostor_role_master": "Майстор на всички роли",
-    "achievementDescription_impostor_role_master": "В „Самозванец“ спечели с един и същ играч като цивилен, самозванец и внедрен агент."
+    "achievementDescription_impostor_role_master": "В „Самозванец“ спечели с един и същ играч като цивилен, самозванец и внедрен агент.",
+    "achievementTitle_filthy_rich": "Баснословно богат",
+    "achievementDescription_filthy_rich": "Натрупай 1000 точки в баланса си."
   },
   "bn": <String, Object>{
     "enterName": "একটি নাম লিখুন",
@@ -4295,7 +4307,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "মিনিগেম অভিযাত্রী",
     "achievementDescription_minigame_explorer": "গ্যালারি থেকে ১৩টি মিনিগেমই খেলো।",
     "achievementTitle_impostor_role_master": "সব ভূমিকায় ওস্তাদ",
-    "achievementDescription_impostor_role_master": "ইমপোস্টরে একই খেলোয়াড় হিসেবে সাধারণ নাগরিক, ছদ্মবেশী ও অনুপ্রবেশকারী ভূমিকায় জেতো।"
+    "achievementDescription_impostor_role_master": "ইমপোস্টরে একই খেলোয়াড় হিসেবে সাধারণ নাগরিক, ছদ্মবেশী ও অনুপ্রবেশকারী ভূমিকায় জেতো।",
+    "achievementTitle_filthy_rich": "অঢেল সম্পদ",
+    "achievementDescription_filthy_rich": "একসঙ্গে ১,০০০ পয়েন্ট জমাও।"
   },
   "bs": <String, Object>{
     "enterName": "Unesite ime",
@@ -5115,7 +5129,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Explorador de minijocs",
     "achievementDescription_minigame_explorer": "Juga als 13 minijocs des de la galeria de minijocs.",
     "achievementTitle_impostor_role_master": "Mestre de tots els rols",
-    "achievementDescription_impostor_role_master": "Guanya a Impostor amb el mateix jugador com a civil, impostor i infiltrat."
+    "achievementDescription_impostor_role_master": "Guanya a Impostor amb el mateix jugador com a civil, impostor i infiltrat.",
+    "achievementTitle_filthy_rich": "Fastigosament ric",
+    "achievementDescription_filthy_rich": "Acumula 1.000 punts de saldo."
   },
   "chr": <String, Object>{
     "impostorTextEliminatedPlayer": "ᏗᎦᏓᎴᏒ ᏗᏁᏟᏴᏍᏗ",
@@ -5879,7 +5895,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Průzkumník miniher",
     "achievementDescription_minigame_explorer": "Zahraj si všech 13 miniher z galerie.",
     "achievementTitle_impostor_role_master": "Mistr všech rolí",
-    "achievementDescription_impostor_role_master": "Ve hře Podvodník vyhraj se stejným hráčem jako civilista, podvodník i infiltrátor."
+    "achievementDescription_impostor_role_master": "Ve hře Podvodník vyhraj se stejným hráčem jako civilista, podvodník i infiltrátor.",
+    "achievementTitle_filthy_rich": "Nechutně bohatý",
+    "achievementDescription_filthy_rich": "Měj na účtu najednou 1 000 bodů."
   },
   "cv": <String, Object>{
     "enterName": "Тархасшӑн, ят кӗртӗр",
@@ -7116,7 +7134,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Minispilsudforsker",
     "achievementDescription_minigame_explorer": "Spil alle 13 minispil fra galleriet.",
     "achievementTitle_impostor_role_master": "Mester i alle roller",
-    "achievementDescription_impostor_role_master": "Vind i Impostor med samme spiller som civil, bedrager og infiltrator."
+    "achievementDescription_impostor_role_master": "Vind i Impostor med samme spiller som civil, bedrager og infiltrator.",
+    "achievementTitle_filthy_rich": "Stinkende rig",
+    "achievementDescription_filthy_rich": "Hav 1.000 point på kontoen på én gang."
   },
   "de": <String, Object>{
     "enterName": "Bitte gib einen Namen ein",
@@ -7523,7 +7543,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Minispiel-Entdecker",
     "achievementDescription_minigame_explorer": "Spiele alle 13 Minispiele aus der Minispielgalerie.",
     "achievementTitle_impostor_role_master": "Meister aller Rollen",
-    "achievementDescription_impostor_role_master": "Gewinne in Impostor mit demselben Spieler als Zivilist, Hochstapler und Undercover-Agent."
+    "achievementDescription_impostor_role_master": "Gewinne in Impostor mit demselben Spieler als Zivilist, Hochstapler und Undercover-Agent.",
+    "achievementTitle_filthy_rich": "Stinkreich",
+    "achievementDescription_filthy_rich": "Sammle ein Guthaben von 1.000 Punkten an."
   },
   "de_CH": <String, Object>{
     "addNamesUnlockModes": "Füge Spieler hinzu, um weitere Modi, Herausforderungen und Fragen freizuschalten",
@@ -8782,7 +8804,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Εξερευνητής μίνι παιχνιδιών",
     "achievementDescription_minigame_explorer": "Παίξε και τα 13 μίνι παιχνίδια από τη συλλογή.",
     "achievementTitle_impostor_role_master": "Δάσκαλος όλων των ρόλων",
-    "achievementDescription_impostor_role_master": "Στον Απατεώνα, κέρδισε με τον ίδιο παίκτη ως πολίτης, απατεώνας και μυστικός πράκτορας."
+    "achievementDescription_impostor_role_master": "Στον Απατεώνα, κέρδισε με τον ίδιο παίκτη ως πολίτης, απατεώνας και μυστικός πράκτορας.",
+    "achievementTitle_filthy_rich": "Ζάπλουτος",
+    "achievementDescription_filthy_rich": "Συγκέντρωσε 1.000 πόντους στο υπόλοιπό σου."
   },
   "en": <String, Object>{
     "enterName": "Please enter a name",
@@ -9194,7 +9218,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Minigame Explorer",
     "achievementDescription_minigame_explorer": "Play all 13 minigames from the minigame gallery.",
     "achievementTitle_impostor_role_master": "Master of All Roles",
-    "achievementDescription_impostor_role_master": "In Impostor, win as a civilian, an impostor and an infiltrator with the same player."
+    "achievementDescription_impostor_role_master": "In Impostor, win as a civilian, an impostor and an infiltrator with the same player.",
+    "achievementTitle_filthy_rich": "Filthy Rich",
+    "achievementDescription_filthy_rich": "Hold 1,000 points at once.",
+    "rewardShop_title": "Reward shop",
+    "rewardShop_manualIcons": "Choose player icons",
+    "rewardShop_fortuneWheel": "Fortune wheel",
+    "rewardShop_linkedPlayers": "Link players",
+    "rewardShop_balance": "Balance",
+    "rewardShop_images": "Player icons",
+    "rewardShop_disco": "Disco ball",
+    "rewardShop_heel": "High heel",
+    "rewardShop_controller": "Game controller",
+    "rewardShop_impostor": "Impostor",
+    "rewardShop_ice": "Ice cube",
+    "rewardShop_glass": "Empty glass",
+    "rewardShop_soda": "Soda bottle",
+    "rewardShop_can": "Soda can",
+    "rewardShop_joker": "Joker",
+    "rewardShop_horse": "Horse",
+    "rewardShop_phone": "Phone",
+    "rewardShop_pumpkin": "Pumpkin",
+    "rewardShop_gift": "Gift",
+    "rewardShop_egg": "Easter egg"
   },
   "en_AU": <String, Object>{
     "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
@@ -9619,7 +9665,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Explorador de minijuegos",
     "achievementDescription_minigame_explorer": "Juega a los 13 minijuegos desde la galería de minijuegos.",
     "achievementTitle_impostor_role_master": "Maestro de todos los roles",
-    "achievementDescription_impostor_role_master": "Gana en Impostor como civil, impostor e infiltrado con el mismo jugador."
+    "achievementDescription_impostor_role_master": "Gana en Impostor como civil, impostor e infiltrado con el mismo jugador.",
+    "achievementTitle_filthy_rich": "Asquerosamente rico",
+    "achievementDescription_filthy_rich": "Acumula 1.000 puntos de saldo.",
+    "rewardShop_title": "Tienda de recompensas",
+    "rewardShop_manualIcons": "Elegir iconos de jugadores",
+    "rewardShop_fortuneWheel": "Ruleta de la Fortuna",
+    "rewardShop_linkedPlayers": "Vincular jugadores",
+    "rewardShop_balance": "Saldo",
+    "rewardShop_images": "Iconos de jugadores",
+    "rewardShop_disco": "Bola de discoteca",
+    "rewardShop_heel": "Tacón",
+    "rewardShop_controller": "Mando de consola",
+    "rewardShop_impostor": "Impostor",
+    "rewardShop_ice": "Cubito de hielo",
+    "rewardShop_glass": "Vaso vacío",
+    "rewardShop_soda": "Botella de refresco",
+    "rewardShop_can": "Lata de refresco",
+    "rewardShop_joker": "Joker",
+    "rewardShop_horse": "Caballo",
+    "rewardShop_phone": "Teléfono",
+    "rewardShop_pumpkin": "Calabaza",
+    "rewardShop_gift": "Regalo",
+    "rewardShop_egg": "Huevo de Pascua"
   },
   "es_AR": <String, Object>{
     "enterName": "Por favor, ingresá un nombre",
@@ -10074,7 +10142,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Minimängude avastaja",
     "achievementDescription_minigame_explorer": "Mängi galeriist kõiki 13 minimängu.",
     "achievementTitle_impostor_role_master": "Kõigi rollide meister",
-    "achievementDescription_impostor_role_master": "Võida mängus Impostor sama mängijaga tsiviilisiku, petise ja salaagendina."
+    "achievementDescription_impostor_role_master": "Võida mängus Impostor sama mängijaga tsiviilisiku, petise ja salaagendina.",
+    "achievementTitle_filthy_rich": "Ropult rikas",
+    "achievementDescription_filthy_rich": "Kogu oma kontole korraga 1000 punkti."
   },
   "eu": <String, Object>{
     "enterName": "Idatzi izen bat, mesedez",
@@ -10491,7 +10561,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Minijokoen esploratzailea",
     "achievementDescription_minigame_explorer": "Jokatu 13 minijokoetan minijokoen galeriatik.",
     "achievementTitle_impostor_role_master": "Rol guztien maisua",
-    "achievementDescription_impostor_role_master": "Irabazi Inpostorean jokalari berarekin zibil, inpostore eta infiltratu gisa."
+    "achievementDescription_impostor_role_master": "Irabazi Inpostorean jokalari berarekin zibil, inpostore eta infiltratu gisa.",
+    "achievementTitle_filthy_rich": "Izugarri aberats",
+    "achievementDescription_filthy_rich": "Pilatu 1.000 puntu saldoan."
   },
   "fa": <String, Object>{
     "enterName": "لطفاً یک اسم وارد کن",
@@ -10906,7 +10978,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "کاوشگر بازی‌های کوچک",
     "achievementDescription_minigame_explorer": "هر ۱۳ بازی کوچک را از گالری بازی‌ها انجام بده.",
     "achievementTitle_impostor_role_master": "استاد همهٔ نقش‌ها",
-    "achievementDescription_impostor_role_master": "در بازی شیاد با یک بازیکن در هر سه نقش شهروند، شیاد و نفوذی برنده شو."
+    "achievementDescription_impostor_role_master": "در بازی شیاد با یک بازیکن در هر سه نقش شهروند، شیاد و نفوذی برنده شو.",
+    "achievementTitle_filthy_rich": "ثروتمند افسانه‌ای",
+    "achievementDescription_filthy_rich": "موجودی امتیازهایت را به ۱٬۰۰۰ برسان."
   },
   "fi": <String, Object>{
     "enterName": "Syötä nimi",
@@ -11321,7 +11395,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Minipelien löytöretkeilijä",
     "achievementDescription_minigame_explorer": "Pelaa kaikkia 13 minipeliä minipeligalleriasta.",
     "achievementTitle_impostor_role_master": "Kaikkien roolien mestari",
-    "achievementDescription_impostor_role_master": "Voita Impostorissa samalla pelaajalla siviilinä, huijarina ja soluttautujana."
+    "achievementDescription_impostor_role_master": "Voita Impostorissa samalla pelaajalla siviilinä, huijarina ja soluttautujana.",
+    "achievementTitle_filthy_rich": "Ökyrikas",
+    "achievementDescription_filthy_rich": "Kerää saldoosi 1 000 pistettä."
   },
   "fil": <String, Object>{
     "enterName": "Maglagay ng pangalan",
@@ -11752,7 +11828,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Manlalakbay ng mga minigame",
     "achievementDescription_minigame_explorer": "Laruin ang lahat ng 13 minigame mula sa galeriya.",
     "achievementTitle_impostor_role_master": "Dalubhasa sa lahat ng papel",
-    "achievementDescription_impostor_role_master": "Manalo sa Impostor bilang sibilyan, impostor at infiltrator gamit ang iisang manlalaro."
+    "achievementDescription_impostor_role_master": "Manalo sa Impostor bilang sibilyan, impostor at infiltrator gamit ang iisang manlalaro.",
+    "achievementTitle_filthy_rich": "Sobrang yaman",
+    "achievementDescription_filthy_rich": "Mag-ipon ng 1,000 puntos sa iyong balanse."
   },
   "fo": <String, Object>{
     "enterName": "Skriva eitt navn",
@@ -12570,7 +12648,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Explorateur de mini-jeux",
     "achievementDescription_minigame_explorer": "Joue aux 13 mini-jeux depuis la galerie.",
     "achievementTitle_impostor_role_master": "Maître de tous les rôles",
-    "achievementDescription_impostor_role_master": "Dans Imposteur, gagne avec le même joueur dans les rôles de civil, d’imposteur et d’infiltré."
+    "achievementDescription_impostor_role_master": "Dans Imposteur, gagne avec le même joueur dans les rôles de civil, d’imposteur et d’infiltré.",
+    "achievementTitle_filthy_rich": "Riche à crever",
+    "achievementDescription_filthy_rich": "Atteins un solde de 1 000 points."
   },
   "fr_CA": <String, Object>{
     "gameTruthDare": "Vérité ou Conséquence",
@@ -13849,7 +13929,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Explorador de minixogos",
     "achievementDescription_minigame_explorer": "Xoga aos 13 minixogos desde a galería.",
     "achievementTitle_impostor_role_master": "Mestre de todos os roles",
-    "achievementDescription_impostor_role_master": "Gaña en Impostor co mesmo xogador como civil, impostor e infiltrado."
+    "achievementDescription_impostor_role_master": "Gaña en Impostor co mesmo xogador como civil, impostor e infiltrado.",
+    "achievementTitle_filthy_rich": "Asquerosamente rico",
+    "achievementDescription_filthy_rich": "Acumula 1.000 puntos de saldo."
   },
   "gn": <String, Object>{
     "enterName": "Emoinge ehai peteĩ téra",
@@ -14672,7 +14754,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "મિનિગેમ સંશોધક",
     "achievementDescription_minigame_explorer": "ગૅલેરીમાંથી બધી ૧૩ મિનિગેમ રમો.",
     "achievementTitle_impostor_role_master": "દરેક ભૂમિકાના માસ્ટર",
-    "achievementDescription_impostor_role_master": "ઇમ્પોસ્ટરમાં એક જ ખેલાડી તરીકે નાગરિક, ઢોંગી અને ઘૂસણખોરની ભૂમિકામાં જીતો."
+    "achievementDescription_impostor_role_master": "ઇમ્પોસ્ટરમાં એક જ ખેલાડી તરીકે નાગરિક, ઢોંગી અને ઘૂસણખોરની ભૂમિકામાં જીતો.",
+    "achievementTitle_filthy_rich": "બેહદ ધનિક",
+    "achievementDescription_filthy_rich": "એકસાથે 1,000 પૉઇન્ટ ભેગા કરો."
   },
   "ha": <String, Object>{
     "enterName": "Da fatan shigar da suna",
@@ -15489,7 +15573,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "חוקר המיני־משחקים",
     "achievementDescription_minigame_explorer": "שחקו בכל 13 המיני־משחקים מתוך הגלריה.",
     "achievementTitle_impostor_role_master": "אלוף בכל התפקידים",
-    "achievementDescription_impostor_role_master": "נצחו במשחק המתחזה עם אותו שחקן בתפקידי האזרח, המתחזה והסוכן הסמוי."
+    "achievementDescription_impostor_role_master": "נצחו במשחק המתחזה עם אותו שחקן בתפקידי האזרח, המתחזה והסוכן הסמוי.",
+    "achievementTitle_filthy_rich": "עשיר כקורח",
+    "achievementDescription_filthy_rich": "צברו יתרה של 1,000 נקודות."
   },
   "hi": <String, Object>{
     "enterName": "कृपया एक नाम दर्ज करें",
@@ -15904,7 +15990,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "मिनीगेम खोजी",
     "achievementDescription_minigame_explorer": "गैलरी से सभी 13 मिनीगेम खेलें।",
     "achievementTitle_impostor_role_master": "हर भूमिका के माहिर",
-    "achievementDescription_impostor_role_master": "इम्पोस्टर में एक ही खिलाड़ी के रूप में नागरिक, ढोंगी और घुसपैठिए की भूमिकाओं में जीतें।"
+    "achievementDescription_impostor_role_master": "इम्पोस्टर में एक ही खिलाड़ी के रूप में नागरिक, ढोंगी और घुसपैठिए की भूमिकाओं में जीतें।",
+    "achievementTitle_filthy_rich": "बेशुमार दौलत",
+    "achievementDescription_filthy_rich": "एक साथ 1,000 अंक जमा करो।"
   },
   "hr": <String, Object>{
     "enterName": "Unesite ime",
@@ -16326,7 +16414,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Istraživač miniigara",
     "achievementDescription_minigame_explorer": "Odigraj svih 13 miniigara iz galerije.",
     "achievementTitle_impostor_role_master": "Majstor svih uloga",
-    "achievementDescription_impostor_role_master": "U igri Varalica pobijedi s istim igračem kao civil, varalica i infiltrator."
+    "achievementDescription_impostor_role_master": "U igri Varalica pobijedi s istim igračem kao civil, varalica i infiltrator.",
+    "achievementTitle_filthy_rich": "Bezbrazno bogat",
+    "achievementDescription_filthy_rich": "Skupi 1000 bodova na računu."
   },
   "hsb": <String, Object>{
     "enterName": "Prošu zapodajće mjeno",
@@ -17549,7 +17639,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Minijáték-felfedező",
     "achievementDescription_minigame_explorer": "Játssz mind a 13 minijátékkal a galériából.",
     "achievementTitle_impostor_role_master": "Minden szerep mestere",
-    "achievementDescription_impostor_role_master": "Nyerj az Imposztorban ugyanazzal a játékossal civilként, imposztorként és beépített ügynökként."
+    "achievementDescription_impostor_role_master": "Nyerj az Imposztorban ugyanazzal a játékossal civilként, imposztorként és beépített ügynökként.",
+    "achievementTitle_filthy_rich": "Pofátlanul gazdag",
+    "achievementDescription_filthy_rich": "Gyűjts össze 1000 pontot az egyenlegeden."
   },
   "hy": <String, Object>{
     "enterName": "Մուտքագրիր անուն",
@@ -17966,7 +18058,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Մինի խաղերի բացահայտող",
     "achievementDescription_minigame_explorer": "Պատկերասրահից խաղա բոլոր 13 մինի խաղերը։",
     "achievementTitle_impostor_role_master": "Բոլոր դերերի վարպետ",
-    "achievementDescription_impostor_role_master": "«Ինքնակոչ» խաղում նույն խաղացողով հաղթիր քաղաքացու, ինքնակոչի և ներթափանցողի դերերում։"
+    "achievementDescription_impostor_role_master": "«Ինքնակոչ» խաղում նույն խաղացողով հաղթիր քաղաքացու, ինքնակոչի և ներթափանցողի դերերում։",
+    "achievementTitle_filthy_rich": "Անհավատալիորեն հարուստ",
+    "achievementDescription_filthy_rich": "Միաժամանակ կուտակիր 1 000 միավոր։"
   },
   "id": <String, Object>{
     "enterName": "Silakan masukkan nama",
@@ -18385,7 +18479,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Penjelajah Gim Mini",
     "achievementDescription_minigame_explorer": "Mainkan semua 13 gim mini dari galeri.",
     "achievementTitle_impostor_role_master": "Ahli Semua Peran",
-    "achievementDescription_impostor_role_master": "Menangkan Impostor dengan pemain yang sama sebagai warga sipil, penipu, dan penyusup."
+    "achievementDescription_impostor_role_master": "Menangkan Impostor dengan pemain yang sama sebagai warga sipil, penipu, dan penyusup.",
+    "achievementTitle_filthy_rich": "Tajir melintir",
+    "achievementDescription_filthy_rich": "Kumpulkan saldo 1.000 poin sekaligus."
   },
   "ig": <String, Object>{
     "enterName": "Biko tinye aha",
@@ -19210,7 +19306,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Könnuður smáleikja",
     "achievementDescription_minigame_explorer": "Spilaðu alla 13 smáleikina úr leikjasafninu.",
     "achievementTitle_impostor_role_master": "Meistari allra hlutverka",
-    "achievementDescription_impostor_role_master": "Sigraðu í Impostor með sama leikmanni sem borgari, svikari og flugumaður."
+    "achievementDescription_impostor_role_master": "Sigraðu í Impostor með sama leikmanni sem borgari, svikari og flugumaður.",
+    "achievementTitle_filthy_rich": "Forríkur",
+    "achievementDescription_filthy_rich": "Safnaðu 1.000 stigum á reikninginn þinn."
   },
   "it": <String, Object>{
     "enterName": "Inserisci un nome",
@@ -19617,7 +19715,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Esploratore di minigiochi",
     "achievementDescription_minigame_explorer": "Gioca a tutti e 13 i minigiochi dalla galleria.",
     "achievementTitle_impostor_role_master": "Maestro di tutti i ruoli",
-    "achievementDescription_impostor_role_master": "In Impostore, vinci con lo stesso giocatore nei ruoli di civile, impostore e infiltrato."
+    "achievementDescription_impostor_role_master": "In Impostore, vinci con lo stesso giocatore nei ruoli di civile, impostore e infiltrato.",
+    "achievementTitle_filthy_rich": "Schifosamente ricco",
+    "achievementDescription_filthy_rich": "Raggiungi un saldo di 1.000 punti."
   },
   "ja": <String, Object>{
     "enterName": "名前を入力してください",
@@ -20004,7 +20104,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "ミニゲーム探検家",
     "achievementDescription_minigame_explorer": "ギャラリーから13種類すべてのミニゲームをプレイしよう。",
     "achievementTitle_impostor_role_master": "全役職の達人",
-    "achievementDescription_impostor_role_master": "インポスターで、同じプレイヤーが市民、インポスター、潜入者の各役職で勝利しよう。"
+    "achievementDescription_impostor_role_master": "インポスターで、同じプレイヤーが市民、インポスター、潜入者の各役職で勝利しよう。",
+    "achievementTitle_filthy_rich": "桁違いの大金持ち",
+    "achievementDescription_filthy_rich": "所持ポイントを1,000まで貯めよう。"
   },
   "jv": <String, Object>{
     "enterName": "Mangga lebokna jeneng",
@@ -20832,7 +20934,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_minigame_explorer": "გალერეიდან ითამაშე ცამეტივე მინი თამაში.",
     "achievementTitle_impostor_role_master": "ყველა როლის ოსტატი",
     "achievementDescription_impostor_role_master":
-      "თამაშში „თვითმარქვია“ ერთი და იმავე მოთამაშით მოიგე მოქალაქის, თვითმარქვიასა და შეგზავნილი აგენტის როლებში."
+      "თამაშში „თვითმარქვია“ ერთი და იმავე მოთამაშით მოიგე მოქალაქის, თვითმარქვიასა და შეგზავნილი აგენტის როლებში.",
+    "achievementTitle_filthy_rich": "ზღაპრულად მდიდარი",
+    "achievementDescription_filthy_rich": "დააგროვე 1 000 ქულა ბალანსზე."
   },
   "kk": <String, Object>{
     "enterName": "Атты енгіз",
@@ -21245,7 +21349,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Шағын ойындар зерттеушісі",
     "achievementDescription_minigame_explorer": "Галереядағы 13 шағын ойынның бәрін ойна.",
     "achievementTitle_impostor_role_master": "Барлық рөлдің шебері",
-    "achievementDescription_impostor_role_master": "Импосторда бір ойыншымен бейбіт тұрғын, алдамшы және жасырын агент болып жең."
+    "achievementDescription_impostor_role_master": "Импосторда бір ойыншымен бейбіт тұрғын, алдамшы және жасырын агент болып жең.",
+    "achievementTitle_filthy_rich": "Шіріген бай",
+    "achievementDescription_filthy_rich": "Бір мезетте шотыңа 1 000 ұпай жина."
   },
   "kl": <String, Object>{
     "enterName": "Ateq allaguk",
@@ -22446,7 +22552,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "អ្នករុករកហ្គេមខ្នាតតូច",
     "achievementDescription_minigame_explorer": "លេងហ្គេមខ្នាតតូចទាំង ១៣ ពីវិចិត្រសាល។",
     "achievementTitle_impostor_role_master": "ម្ចាស់គ្រប់តួនាទី",
-    "achievementDescription_impostor_role_master": "ក្នុងហ្គេមជនក្លែងបន្លំ ឈ្នះជាមួយអ្នកលេងដដែលក្នុងតួនាទីជាពលរដ្ឋ ជនក្លែងបន្លំ និងជនបង្កប់។"
+    "achievementDescription_impostor_role_master": "ក្នុងហ្គេមជនក្លែងបន្លំ ឈ្នះជាមួយអ្នកលេងដដែលក្នុងតួនាទីជាពលរដ្ឋ ជនក្លែងបន្លំ និងជនបង្កប់។",
+    "achievementTitle_filthy_rich": "មានស្តុកស្តម្ភ",
+    "achievementDescription_filthy_rich": "សន្សំពិន្ទុឱ្យបាន 1,000 ក្នុងសមតុល្យរបស់អ្នក។"
   },
   "kn": <String, Object>{
     "enterName": "ದಯವಿಟ್ಟು ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
@@ -22867,7 +22975,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "ಮಿನಿಗೇಮ್ ಅನ್ವೇಷಕ",
     "achievementDescription_minigame_explorer": "ಗ್ಯಾಲರಿಯಿಂದ ಎಲ್ಲಾ 13 ಮಿನಿಗೇಮ್‌ಗಳನ್ನು ಆಡಿ.",
     "achievementTitle_impostor_role_master": "ಎಲ್ಲ ಪಾತ್ರಗಳ ಪಾರಂಗತ",
-    "achievementDescription_impostor_role_master": "ಇಂಪೋಸ್ಟರ್‌ನಲ್ಲಿ ಒಂದೇ ಆಟಗಾರನಾಗಿ ನಾಗರಿಕ, ವಂಚಕ ಮತ್ತು ಒಳನುಸುಳುಗಾರ ಪಾತ್ರಗಳಲ್ಲಿ ಗೆಲ್ಲಿ."
+    "achievementDescription_impostor_role_master": "ಇಂಪೋಸ್ಟರ್‌ನಲ್ಲಿ ಒಂದೇ ಆಟಗಾರನಾಗಿ ನಾಗರಿಕ, ವಂಚಕ ಮತ್ತು ಒಳನುಸುಳುಗಾರ ಪಾತ್ರಗಳಲ್ಲಿ ಗೆಲ್ಲಿ.",
+    "achievementTitle_filthy_rich": "ಅಪಾರ ಶ್ರೀಮಂತ",
+    "achievementDescription_filthy_rich": "ಒಂದೇ ಬಾರಿಗೆ 1,000 ಅಂಕಗಳನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ."
   },
   "ko": <String, Object>{
     "enterName": "이름을 입력하세요",
@@ -23254,7 +23364,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "미니게임 탐험가",
     "achievementDescription_minigame_explorer": "갤러리에서 미니게임 13종을 모두 플레이하세요.",
     "achievementTitle_impostor_role_master": "모든 역할의 달인",
-    "achievementDescription_impostor_role_master": "임포스터에서 같은 플레이어로 시민, 임포스터, 잠입자 역할을 맡아 각각 승리하세요."
+    "achievementDescription_impostor_role_master": "임포스터에서 같은 플레이어로 시민, 임포스터, 잠입자 역할을 맡아 각각 승리하세요.",
+    "achievementTitle_filthy_rich": "억만장자",
+    "achievementDescription_filthy_rich": "보유 포인트를 1,000점까지 모으세요."
   },
   "kok": <String, Object>{
     "enterName": "उपकार करून नांव घालात",
@@ -24075,7 +24187,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Чакан оюндардын изилдөөчүсү",
     "achievementDescription_minigame_explorer": "Галереядан 13 чакан оюндун баарын ойно.",
     "achievementTitle_impostor_role_master": "Бардык ролдордун устаты",
-    "achievementDescription_impostor_role_master": "Импостордо бир эле оюнчу менен жаран, алдамчы жана жашыруун агент болуп жең."
+    "achievementDescription_impostor_role_master": "Импостордо бир эле оюнчу менен жаран, алдамчы жана жашыруун агент болуп жең.",
+    "achievementTitle_filthy_rich": "Чириген бай",
+    "achievementDescription_filthy_rich": "Эсебиңе бир учурда 1 000 упай топто."
   },
   "lo": <String, Object>{
     "enterName": "ກະລຸນາໃສ່ຊື່",
@@ -24481,7 +24595,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "ນັກສຳຫຼວດມິນິເກມ",
     "achievementDescription_minigame_explorer": "ຫຼິ້ນມິນິເກມທັງ 13 ເກມຈາກຄັງເກມ.",
     "achievementTitle_impostor_role_master": "ຜູ້ຊຳນານທຸກບົດບາດ",
-    "achievementDescription_impostor_role_master": "ໃນເກມ Impostor ໃຫ້ຜູ້ຫຼິ້ນຄົນດຽວຊະນະໃນບົດບາດພົນລະເຮືອນ, ຜູ້ປອມຕົວ ແລະ ສາຍລັບ."
+    "achievementDescription_impostor_role_master": "ໃນເກມ Impostor ໃຫ້ຜູ້ຫຼິ້ນຄົນດຽວຊະນະໃນບົດບາດພົນລະເຮືອນ, ຜູ້ປອມຕົວ ແລະ ສາຍລັບ.",
+    "achievementTitle_filthy_rich": "ຮັ່ງມີມະຫາສານ",
+    "achievementDescription_filthy_rich": "ສະສົມໃຫ້ມີ 1,000 ຄະແນນໃນຍອດຄົງເຫຼືອ."
   },
   "lt": <String, Object>{
     "enterName": "Įvesk vardą",
@@ -24908,7 +25024,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_minigame_explorer": "Galerijoje sužaisk visus 13 minižaidimų.",
     "achievementTitle_impostor_role_master": "Visų vaidmenų meistras",
     "achievementDescription_impostor_role_master":
-      "Žaidime „Apsišaukėlis“ su tuo pačiu žaidėju laimėk kaip civilis, apsišaukėlis ir infiltruotas agentas."
+      "Žaidime „Apsišaukėlis“ su tuo pačiu žaidėju laimėk kaip civilis, apsišaukėlis ir infiltruotas agentas.",
+    "achievementTitle_filthy_rich": "Pasakiškai turtingas",
+    "achievementDescription_filthy_rich": "Sukaupk 1 000 taškų savo sąskaitoje."
   },
   "lv": <String, Object>{
     "enterName": "Lūdzu, ievadi vārdu",
@@ -25325,7 +25443,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_minigame_explorer": "Izspēlē visas 13 minispēles no galerijas.",
     "achievementTitle_impostor_role_master": "Visu lomu meistars",
     "achievementDescription_impostor_role_master":
-      "Spēlē „Viltvārdis“ ar vienu un to pašu spēlētāju uzvari civiliedzīvotāja, viltvārža un slepenā aģenta lomā."
+      "Spēlē „Viltvārdis“ ar vienu un to pašu spēlētāju uzvari civiliedzīvotāja, viltvārža un slepenā aģenta lomā.",
+    "achievementTitle_filthy_rich": "Pasakaini bagāts",
+    "achievementDescription_filthy_rich": "Sakrāj savā kontā 1000 punktu."
   },
   "mk": <String, Object>{
     "enterName": "Внеси име",
@@ -25739,7 +25859,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Истражувач на миниигри",
     "achievementDescription_minigame_explorer": "Одиграј ги сите 13 миниигри од галеријата.",
     "achievementTitle_impostor_role_master": "Мајстор на сите улоги",
-    "achievementDescription_impostor_role_master": "Во „Измамник“ победи со истиот играч како цивил, измамник и таен агент."
+    "achievementDescription_impostor_role_master": "Во „Измамник“ победи со истиот играч како цивил, измамник и таен агент.",
+    "achievementTitle_filthy_rich": "Баснословно богат",
+    "achievementDescription_filthy_rich": "Собери 1.000 поени на сметката."
   },
   "ml": <String, Object>{
     "enterName": "ദയവായി ഒരു പേര് നൽകുക",
@@ -26164,7 +26286,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_minigame_explorer": "ഗാലറിയിൽ നിന്ന് 13 മിനിഗെയിമുകളും കളിക്കുക.",
     "achievementTitle_impostor_role_master": "എല്ലാ വേഷങ്ങളിലും മിടുക്കൻ",
     "achievementDescription_impostor_role_master":
-      "ഇംപോസ്റ്ററിൽ ഒരേ കളിക്കാരനായി സാധാരണക്കാരൻ, ആൾമാറാട്ടക്കാരൻ, നുഴഞ്ഞുകയറ്റക്കാരൻ എന്നീ വേഷങ്ങളിൽ ജയിക്കുക."
+      "ഇംപോസ്റ്ററിൽ ഒരേ കളിക്കാരനായി സാധാരണക്കാരൻ, ആൾമാറാട്ടക്കാരൻ, നുഴഞ്ഞുകയറ്റക്കാരൻ എന്നീ വേഷങ്ങളിൽ ജയിക്കുക.",
+    "achievementTitle_filthy_rich": "അതിസമ്പന്നൻ",
+    "achievementDescription_filthy_rich": "ഒരേസമയം 1,000 പോയിന്റ് സമ്പാദിച്ച് കൈവശം വയ്ക്കൂ."
   },
   "mn": <String, Object>{
     "enterName": "Нэр оруулна уу",
@@ -26577,7 +26701,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Бичил тоглоом судлаач",
     "achievementDescription_minigame_explorer": "Тоглоомын сангаас 13 бичил тоглоомыг бүгдийг нь тогло.",
     "achievementTitle_impostor_role_master": "Бүх дүрийн мастер",
-    "achievementDescription_impostor_role_master": "Импосторт нэг тоглогчоор энгийн иргэн, хуурамч этгээд, нууц ажилтны дүр бүрээр ял."
+    "achievementDescription_impostor_role_master": "Импосторт нэг тоглогчоор энгийн иргэн, хуурамч этгээд, нууц ажилтны дүр бүрээр ял.",
+    "achievementTitle_filthy_rich": "Хагартлаа баян",
+    "achievementDescription_filthy_rich": "Дансандаа нэг дор 1,000 оноо хуримтлуул."
   },
   "mr": <String, Object>{
     "enterName": "कृपया नाव टाका",
@@ -26988,7 +27114,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "मिनीगेमचा शोधक",
     "achievementDescription_minigame_explorer": "गॅलरीतून सर्व १३ मिनीगेम खेळा.",
     "achievementTitle_impostor_role_master": "सर्व भूमिकांचा मास्टर",
-    "achievementDescription_impostor_role_master": "इम्पोस्टरमध्ये एकाच खेळाडूने नागरिक, तोतया आणि घुसखोर या तिन्ही भूमिकांत विजय मिळवा."
+    "achievementDescription_impostor_role_master": "इम्पोस्टरमध्ये एकाच खेळाडूने नागरिक, तोतया आणि घुसखोर या तिन्ही भूमिकांत विजय मिळवा.",
+    "achievementTitle_filthy_rich": "गडगंज श्रीमंत",
+    "achievementDescription_filthy_rich": "एकाच वेळी १,००० गुण शिल्लक साठवा."
   },
   "ms": <String, Object>{
     "enterName": "Sila masukkan nama",
@@ -27407,7 +27535,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Penjelajah Permainan Mini",
     "achievementDescription_minigame_explorer": "Main kesemua 13 permainan mini dari galeri.",
     "achievementTitle_impostor_role_master": "Pakar Semua Peranan",
-    "achievementDescription_impostor_role_master": "Menang dalam Impostor dengan pemain yang sama sebagai orang awam, penyamar dan penyusup."
+    "achievementDescription_impostor_role_master": "Menang dalam Impostor dengan pemain yang sama sebagai orang awam, penyamar dan penyusup.",
+    "achievementTitle_filthy_rich": "Kaya raya",
+    "achievementDescription_filthy_rich": "Kumpulkan baki 1,000 mata pada satu masa."
   },
   "mt": <String, Object>{
     "enterName": "Jekk jogħġbok daħħal isem",
@@ -28241,7 +28371,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_minigame_explorer": "ဂိမ်းပြခန်းမှ မီနီဂိမ်း ၁၃ မျိုးလုံးကို ကစားပါ။",
     "achievementTitle_impostor_role_master": "အခန်းကဏ္ဍအားလုံး၏ ဆရာ",
     "achievementDescription_impostor_role_master":
-      "Impostor တွင် ကစားသမားတစ်ဦးတည်းဖြင့် အရပ်သား၊ အယောင်ဆောင်နှင့် သူလျှို အခန်းကဏ္ဍတိုင်းတွင် အနိုင်ရပါ။"
+      "Impostor တွင် ကစားသမားတစ်ဦးတည်းဖြင့် အရပ်သား၊ အယောင်ဆောင်နှင့် သူလျှို အခန်းကဏ္ဍတိုင်းတွင် အနိုင်ရပါ။",
+    "achievementTitle_filthy_rich": "ကျိကျိတက်ချမ်းသာသူ",
+    "achievementDescription_filthy_rich": "လက်ကျန်အမှတ် ၁,၀၀၀ ပြည့်အောင် စုပါ။"
   },
   "nb": <String, Object>{
     "enterName": "Skriv inn et navn",
@@ -28656,7 +28788,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Minispillutforsker",
     "achievementDescription_minigame_explorer": "Spill alle de 13 minispillene fra galleriet.",
     "achievementTitle_impostor_role_master": "Mester i alle roller",
-    "achievementDescription_impostor_role_master": "Vinn i Impostor med samme spiller som sivil, bedrager og infiltratør."
+    "achievementDescription_impostor_role_master": "Vinn i Impostor med samme spiller som sivil, bedrager og infiltratør.",
+    "achievementTitle_filthy_rich": "Søkkrik",
+    "achievementDescription_filthy_rich": "Samle opp en saldo på 1 000 poeng."
   },
   "ne": <String, Object>{
     "enterName": "कृपया नाम लेख्नुहोस्",
@@ -29070,7 +29204,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "मिनिगेम अन्वेषक",
     "achievementDescription_minigame_explorer": "ग्यालरीबाट सबै १३ मिनिगेम खेल्नुहोस्।",
     "achievementTitle_impostor_role_master": "सबै भूमिकाका निपुण खेलाडी",
-    "achievementDescription_impostor_role_master": "इम्पोस्टरमा एउटै खेलाडीले नागरिक, ढोंगी र घुसपैठियाको भूमिकामा जित्नुहोस्।"
+    "achievementDescription_impostor_role_master": "इम्पोस्टरमा एउटै खेलाडीले नागरिक, ढोंगी र घुसपैठियाको भूमिकामा जित्नुहोस्।",
+    "achievementTitle_filthy_rich": "अथाह धनी",
+    "achievementDescription_filthy_rich": "एकै समयमा १,००० अङ्क जम्मा गर्नुहोस्।"
   },
   "nl": <String, Object>{
     "enterName": "Voer een naam in",
@@ -29485,7 +29621,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Minigameverkenner",
     "achievementDescription_minigame_explorer": "Speel alle 13 minigames vanuit de galerij.",
     "achievementTitle_impostor_role_master": "Meester van alle rollen",
-    "achievementDescription_impostor_role_master": "Win in Impostor met dezelfde speler als burger, bedrieger en infiltrant."
+    "achievementDescription_impostor_role_master": "Win in Impostor met dezelfde speler als burger, bedrieger en infiltrant.",
+    "achievementTitle_filthy_rich": "Stinkend rijk",
+    "achievementDescription_filthy_rich": "Spaar een saldo van 1.000 punten bij elkaar."
   },
   "nl_BE": <String, Object>{
     "adultWarning": "Deze app bevat volwassen thema's en verwijzingen naar alcohol. Alleen bedoeld voor meerderjarigen",
@@ -30717,7 +30855,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "منی گیماں دا کھوجی",
     "achievementDescription_minigame_explorer": "گیلری توں ساریاں ۱۳ منی گیماں کھیڈو۔",
     "achievementTitle_impostor_role_master": "سارے کرداراں دا ماہر",
-    "achievementDescription_impostor_role_master": "امپوسٹر وچ اکّو کھڈاری نال شہری، بہروپیے تے درانداز دے کرداراں وچ جتّو۔"
+    "achievementDescription_impostor_role_master": "امپوسٹر وچ اکّو کھڈاری نال شہری، بہروپیے تے درانداز دے کرداراں وچ جتّو۔",
+    "achievementTitle_filthy_rich": "انت دا امیر",
+    "achievementDescription_filthy_rich": "اکّو ویلے ۱۰۰۰ پوائنٹ جمع کرو۔"
   },
   "pa": <String, Object>{
     "enterName": "ਕਿਰਪਾ ਕਰਕੇ ਨਾਮ ਦਰਜ ਕਰੋ",
@@ -31124,7 +31264,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "ਕਾਰਡ ਨੂੰ ਨਿੱਜੀ ਤੌਰ 'ਤੇ ਪ੍ਰਗਟ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ।",
     "impostorTextTapToReveal": "ਪ੍ਰਗਟ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ",
     "supportLicenses": "ਲਾਇਸੈਂਸ ਵੇਖੋ",
-    "drinkingRules": "ਸ਼ਰਾਬ ਪੀਣ ਦੇ ਨਿਯਮ"
+    "drinkingRules": "ਸ਼ਰਾਬ ਪੀਣ ਦੇ ਨਿਯਮ",
+    "achievementTitle_filthy_rich": "ਬੇਹੱਦ ਅਮੀਰ",
+    "achievementDescription_filthy_rich": "ਇੱਕੋ ਵੇਲੇ 1,000 ਅੰਕ ਜਮ੍ਹਾਂ ਕਰੋ।"
   },
   "pcm": <String, Object>{
     "enterName": "Abeg put name",
@@ -31968,7 +32110,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Odkrywca minigier",
     "achievementDescription_minigame_explorer": "Zagraj we wszystkie 13 minigier z galerii.",
     "achievementTitle_impostor_role_master": "Mistrz wszystkich ról",
-    "achievementDescription_impostor_role_master": "W grze Oszust wygraj tym samym graczem jako cywil, oszust i tajny agent."
+    "achievementDescription_impostor_role_master": "W grze Oszust wygraj tym samym graczem jako cywil, oszust i tajny agent.",
+    "achievementTitle_filthy_rich": "Obrzydliwie bogaty",
+    "achievementDescription_filthy_rich": "Zgromadź na koncie 1000 punktów."
   },
   "ps": <String, Object>{
     "enterName": "مهرباني وکړه یو نوم ولیکه",
@@ -32774,7 +32918,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Explorador de minijogos",
     "achievementDescription_minigame_explorer": "Joga aos 13 minijogos a partir da galeria.",
     "achievementTitle_impostor_role_master": "Mestre de todos os papéis",
-    "achievementDescription_impostor_role_master": "Em Impostor, vence com o mesmo jogador como civil, impostor e infiltrado."
+    "achievementDescription_impostor_role_master": "Em Impostor, vence com o mesmo jogador como civil, impostor e infiltrado.",
+    "achievementTitle_filthy_rich": "Podre de rico",
+    "achievementDescription_filthy_rich": "Acumule um saldo de 1.000 pontos."
   },
   "pt_BR": <String, Object>{
     "achievementDescription_generic_all_played": "Explore todos os modos de jogo.",
@@ -33666,7 +33812,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Exploratur da minigieus",
     "achievementDescription_minigame_explorer": "Gioga tut ils 13 minigieus da la galaria.",
     "achievementTitle_impostor_role_master": "Maister da tut las rollas",
-    "achievementDescription_impostor_role_master": "Gudogna en Impostur cun il medem giugader sco civil, impostur ed agent infiltrà."
+    "achievementDescription_impostor_role_master": "Gudogna en Impostur cun il medem giugader sco civil, impostur ed agent infiltrà.",
+    "achievementTitle_filthy_rich": "Ritgamain bainstant",
+    "achievementDescription_filthy_rich": "Rimna 1 000 puncts sin tes conto."
   },
   "ro": <String, Object>{
     "enterName": "Introdu un nume",
@@ -34091,7 +34239,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Explorator de minijocuri",
     "achievementDescription_minigame_explorer": "Joacă toate cele 13 minijocuri din galerie.",
     "achievementTitle_impostor_role_master": "Maestrul tuturor rolurilor",
-    "achievementDescription_impostor_role_master": "În Impostor, câștigă cu același jucător ca civil, impostor și infiltrat."
+    "achievementDescription_impostor_role_master": "În Impostor, câștigă cu același jucător ca civil, impostor și infiltrat.",
+    "achievementTitle_filthy_rich": "Putred de bogat",
+    "achievementDescription_filthy_rich": "Strânge un sold de 1.000 de puncte."
   },
   "ru": <String, Object>{
     "enterName": "Введите имя",
@@ -34534,7 +34684,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_minigame_explorer": "Сыграй во все 13 мини-игр из галереи.",
     "achievementTitle_impostor_role_master": "Мастер всех ролей",
     "achievementDescription_impostor_role_master":
-      "В «Самозванце» победи одним и тем же игроком в ролях мирного жителя, самозванца и тайного агента."
+      "В «Самозванце» победи одним и тем же игроком в ролях мирного жителя, самозванца и тайного агента.",
+    "achievementTitle_filthy_rich": "Сказочно богат",
+    "achievementDescription_filthy_rich": "Накопи на счету 1 000 очков."
   },
   "rw": <String, Object>{
     "enterName": "Andika izina",
@@ -36173,7 +36325,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_minigame_explorer": "ගැලරියෙන් කුඩා ක්‍රීඩා 13ම ක්‍රීඩා කරන්න.",
     "achievementTitle_impostor_role_master": "සියලු භූමිකාවන්හි ප්‍රවීණයා",
     "achievementDescription_impostor_role_master":
-      "ඉම්පෝස්ටර්හි එකම ක්‍රීඩකයා ලෙස සිවිල් වැසියා, වංචාකරු සහ රහස් නියෝජිතයා යන භූමිකා තුනෙන්ම ජයගන්න."
+      "ඉම්පෝස්ටර්හි එකම ක්‍රීඩකයා ලෙස සිවිල් වැසියා, වංචාකරු සහ රහස් නියෝජිතයා යන භූමිකා තුනෙන්ම ජයගන්න.",
+    "achievementTitle_filthy_rich": "අතිශයින් ධනවත්",
+    "achievementDescription_filthy_rich": "එකවර ඔබේ ශේෂයේ ලකුණු 1,000ක් රැස් කරන්න."
   },
   "sk": <String, Object>{
     "enterName": "Zadajte meno",
@@ -36594,7 +36748,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Prieskumník minihier",
     "achievementDescription_minigame_explorer": "Zahraj si všetkých 13 minihier z galérie.",
     "achievementTitle_impostor_role_master": "Majster všetkých rolí",
-    "achievementDescription_impostor_role_master": "V hre Podvodník vyhraj s tým istým hráčom ako civilista, podvodník aj infiltrátor."
+    "achievementDescription_impostor_role_master": "V hre Podvodník vyhraj s tým istým hráčom ako civilista, podvodník aj infiltrátor.",
+    "achievementTitle_filthy_rich": "Nechutne bohatý",
+    "achievementDescription_filthy_rich": "Maj na účte naraz 1 000 bodov."
   },
   "sl": <String, Object>{
     "enterName": "Vnesite ime",
@@ -37032,7 +37188,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Raziskovalec miniiger",
     "achievementDescription_minigame_explorer": "Odigraj vseh 13 miniiger iz galerije.",
     "achievementTitle_impostor_role_master": "Mojster vseh vlog",
-    "achievementDescription_impostor_role_master": "V igri Slepar z istim igralcem zmagaj kot civilist, slepar in tajni agent."
+    "achievementDescription_impostor_role_master": "V igri Slepar z istim igralcem zmagaj kot civilist, slepar in tajni agent.",
+    "achievementTitle_filthy_rich": "Nesramno bogat",
+    "achievementDescription_filthy_rich": "Na računu zberi 1.000 točk."
   },
   "so": <String, Object>{
     "enterName": "Fadlan geli magac",
@@ -37873,7 +38031,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Eksplorues i minilojërave",
     "achievementDescription_minigame_explorer": "Luaj të 13 minilojërat nga galeria.",
     "achievementTitle_impostor_role_master": "Mjeshtër i të gjitha roleve",
-    "achievementDescription_impostor_role_master": "Në Impostor fito me të njëjtin lojtar si civil, mashtrues dhe i infiltruar."
+    "achievementDescription_impostor_role_master": "Në Impostor fito me të njëjtin lojtar si civil, mashtrues dhe i infiltruar.",
+    "achievementTitle_filthy_rich": "Pasanik përrallor",
+    "achievementDescription_filthy_rich": "Grumbullo 1 000 pikë në llogari."
   },
   "sr": <String, Object>{
     "enterName": "Унесите име",
@@ -38293,7 +38453,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Истраживач мини-игара",
     "achievementDescription_minigame_explorer": "Одиграј свих 13 мини-игара из галерије.",
     "achievementTitle_impostor_role_master": "Мајстор свих улога",
-    "achievementDescription_impostor_role_master": "У игри Уљез победи истим играчем као цивил, уљез и тајни агент."
+    "achievementDescription_impostor_role_master": "У игри Уљез победи истим играчем као цивил, уљез и тајни агент.",
+    "achievementTitle_filthy_rich": "Безобразно богат",
+    "achievementDescription_filthy_rich": "Сакупи 1.000 поена на рачуну."
   },
   "sr_Latn": <String, Object>{
     "enterName": "Unesite ime",
@@ -38706,7 +38868,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Dodirnite karticu da biste je privatno otkrili.",
     "impostorTextTapToReveal": "Dodirnite da biste otkrili",
     "supportLicenses": "Prikaži licence",
-    "drinkingRules": "Pravila pijenja"
+    "drinkingRules": "Pravila pijenja",
+    "achievementTitle_filthy_rich": "Bezobrazno bogat",
+    "achievementDescription_filthy_rich": "Sakupi 1.000 poena na računu."
   },
   "sv": <String, Object>{
     "enterName": "Ange ett namn",
@@ -39115,7 +39279,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Minispelsutforskare",
     "achievementDescription_minigame_explorer": "Spela alla 13 minispelen från galleriet.",
     "achievementTitle_impostor_role_master": "Mästare på alla roller",
-    "achievementDescription_impostor_role_master": "Vinn i Impostor med samma spelare som civil, bedragare och infiltratör."
+    "achievementDescription_impostor_role_master": "Vinn i Impostor med samma spelare som civil, bedragare och infiltratör.",
+    "achievementTitle_filthy_rich": "Snuskigt rik",
+    "achievementDescription_filthy_rich": "Samla ihop ett saldo på 1 000 poäng."
   },
   "sw": <String, Object>{
     "enterName": "Tafadhali weka jina",
@@ -39534,7 +39700,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Mvumbuzi wa michezo midogo",
     "achievementDescription_minigame_explorer": "Cheza michezo yote 13 midogo kutoka kwenye matunzio.",
     "achievementTitle_impostor_role_master": "Bingwa wa majukumu yote",
-    "achievementDescription_impostor_role_master": "Katika Impostor, shinda kwa kutumia mchezaji yuleyule kama raia, tapeli na jasusi."
+    "achievementDescription_impostor_role_master": "Katika Impostor, shinda kwa kutumia mchezaji yuleyule kama raia, tapeli na jasusi.",
+    "achievementTitle_filthy_rich": "Tajiri kupindukia",
+    "achievementDescription_filthy_rich": "Kusanya salio la pointi 1,000 kwa wakati mmoja."
   },
   "ta": <String, Object>{
     "enterName": "தயவுசெய்து ஒரு பெயரை உள்ளிடுங்கள்",
@@ -39963,7 +40131,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_minigame_explorer": "கேலரியிலிருந்து 13 சிறு விளையாட்டுகளையும் விளையாடுங்கள்.",
     "achievementTitle_impostor_role_master": "எல்லாப் பாத்திரங்களிலும் வல்லவர்",
     "achievementDescription_impostor_role_master":
-      "இம்போஸ்டரில் ஒரே வீரராகக் குடிமகன், போலி நபர், ஊடுருவலாளர் ஆகிய மூன்று பாத்திரங்களிலும் வெல்லுங்கள்."
+      "இம்போஸ்டரில் ஒரே வீரராகக் குடிமகன், போலி நபர், ஊடுருவலாளர் ஆகிய மூன்று பாத்திரங்களிலும் வெல்லுங்கள்.",
+    "achievementTitle_filthy_rich": "பெரும் பணக்காரர்",
+    "achievementDescription_filthy_rich": "ஒரே நேரத்தில் 1,000 புள்ளிகளைச் சேமிக்கவும்."
   },
   "te": <String, Object>{
     "enterName": "దయచేసి పేరు నమోదు చేయండి",
@@ -40380,7 +40550,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "మినీగేమ్ అన్వేషకుడు",
     "achievementDescription_minigame_explorer": "గ్యాలరీ నుంచి మొత్తం 13 మినీగేమ్‌లు ఆడండి.",
     "achievementTitle_impostor_role_master": "అన్ని పాత్రల్లో నిపుణుడు",
-    "achievementDescription_impostor_role_master": "ఇంపోస్టర్‌లో ఒకే ఆటగాడితో పౌరుడు, మోసగాడు, చొరబాటుదారు పాత్రల్లో గెలవండి."
+    "achievementDescription_impostor_role_master": "ఇంపోస్టర్‌లో ఒకే ఆటగాడితో పౌరుడు, మోసగాడు, చొరబాటుదారు పాత్రల్లో గెలవండి.",
+    "achievementTitle_filthy_rich": "అపర కుబేరుడు",
+    "achievementDescription_filthy_rich": "ఒకేసారి 1,000 పాయింట్లను నిల్వ చేసుకోండి."
   },
   "tg": <String, Object>{
     "enterName": "Номро ворид кунед",
@@ -41200,7 +41372,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "นักสำรวจมินิเกม",
     "achievementDescription_minigame_explorer": "เล่นมินิเกมทั้ง 13 เกมจากแกลเลอรี",
     "achievementTitle_impostor_role_master": "เซียนทุกบทบาท",
-    "achievementDescription_impostor_role_master": "ชนะเกมอิมโพสเตอร์ด้วยผู้เล่นคนเดิมในบทบาทพลเมือง ตัวปลอม และสายลับ"
+    "achievementDescription_impostor_role_master": "ชนะเกมอิมโพสเตอร์ด้วยผู้เล่นคนเดิมในบทบาทพลเมือง ตัวปลอม และสายลับ",
+    "achievementTitle_filthy_rich": "รวยล้นฟ้า",
+    "achievementDescription_filthy_rich": "สะสมแต้มให้มียอดคงเหลือ 1,000 แต้ม"
   },
   "ti": <String, Object>{
     "enterName": "በጃኹም ስም ኣእትዉ",
@@ -42408,7 +42582,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Mini Oyun Kâşifi",
     "achievementDescription_minigame_explorer": "Galerideki 13 mini oyunun hepsini oyna.",
     "achievementTitle_impostor_role_master": "Tüm Rollerin Ustası",
-    "achievementDescription_impostor_role_master": "Sahtekâr oyununda aynı oyuncuyla sivil, sahtekâr ve sızmacı olarak kazan."
+    "achievementDescription_impostor_role_master": "Sahtekâr oyununda aynı oyuncuyla sivil, sahtekâr ve sızmacı olarak kazan.",
+    "achievementTitle_filthy_rich": "Akıl almaz zenginlik",
+    "achievementDescription_filthy_rich": "Bakiyende aynı anda 1.000 puan biriktir."
   },
   "uk": <String, Object>{
     "enterName": "Введіть ім'я",
@@ -42847,7 +43023,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Дослідник мініігор",
     "achievementDescription_minigame_explorer": "Зіграй у всі 13 мініігор із галереї.",
     "achievementTitle_impostor_role_master": "Майстер усіх ролей",
-    "achievementDescription_impostor_role_master": "У «Самозванці» переможи тим самим гравцем у ролях цивільного, самозванця й таємного агента."
+    "achievementDescription_impostor_role_master": "У «Самозванці» переможи тим самим гравцем у ролях цивільного, самозванця й таємного агента.",
+    "achievementTitle_filthy_rich": "Казково багатий",
+    "achievementDescription_filthy_rich": "Накопич на рахунку 1 000 очок."
   },
   "ur": <String, Object>{
     "enterName": "براہِ کرم ایک نام درج کریں",
@@ -43261,7 +43439,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "منی گیمز کا کھوجی",
     "achievementDescription_minigame_explorer": "گیلری سے تمام ۱۳ منی گیمز کھیلیں۔",
     "achievementTitle_impostor_role_master": "تمام کرداروں کا ماہر",
-    "achievementDescription_impostor_role_master": "امپوسٹر میں ایک ہی کھلاڑی کے ساتھ شہری، بہروپیے اور درانداز کے کرداروں میں جیتیں۔"
+    "achievementDescription_impostor_role_master": "امپوسٹر میں ایک ہی کھلاڑی کے ساتھ شہری، بہروپیے اور درانداز کے کرداروں میں جیتیں۔",
+    "achievementTitle_filthy_rich": "بے حد دولت مند",
+    "achievementDescription_filthy_rich": "ایک ساتھ 1,000 پوائنٹس جمع کریں۔"
   },
   "uz": <String, Object>{
     "enterName": "Iltimos, ism kiriting",
@@ -44094,7 +44274,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_minigame_explorer": "Chơi đủ 13 trò chơi nhỏ từ thư viện.",
     "achievementTitle_impostor_role_master": "Bậc thầy mọi vai trò",
     "achievementDescription_impostor_role_master":
-      "Trong Kẻ giả mạo, thắng bằng cùng một người chơi ở cả ba vai dân thường, kẻ giả mạo và người trà trộn."
+      "Trong Kẻ giả mạo, thắng bằng cùng một người chơi ở cả ba vai dân thường, kẻ giả mạo và người trà trộn.",
+    "achievementTitle_filthy_rich": "Giàu nứt đố đổ vách",
+    "achievementDescription_filthy_rich": "Tích đủ 1.000 điểm trong số dư."
   },
   "yo": <String, Object>{
     "enterName": "Jọ̀wọ́ tẹ orúkọ kan",
@@ -44890,7 +45072,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "小遊戲探險家",
     "achievementDescription_minigame_explorer": "喺遊戲庫玩齊13款小遊戲。",
     "achievementTitle_impostor_role_master": "全角色高手",
-    "achievementDescription_impostor_role_master": "玩冒牌者嗰陣，用同一個玩家分別扮平民、冒牌者同臥底贏一場。"
+    "achievementDescription_impostor_role_master": "玩冒牌者嗰陣，用同一個玩家分別扮平民、冒牌者同臥底贏一場。",
+    "achievementTitle_filthy_rich": "富到流油",
+    "achievementDescription_filthy_rich": "儲夠 1,000 分結餘。"
   },
   "za_CN": <String, Object>{
     "supportOnlineProjects": "Mwngz ndaej bang gou hawj gij gungcanj gou youq vangjluj.",
@@ -45689,7 +45873,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "小游戏探险家",
     "achievementDescription_minigame_explorer": "从游戏库中游玩全部13款小游戏。",
     "achievementTitle_impostor_role_master": "全角色大师",
-    "achievementDescription_impostor_role_master": "在冒牌者游戏中，用同一位玩家分别以平民、冒牌者和潜伏者的身份获胜。"
+    "achievementDescription_impostor_role_master": "在冒牌者游戏中，用同一位玩家分别以平民、冒牌者和潜伏者的身份获胜。",
+    "achievementTitle_filthy_rich": "富得流油",
+    "achievementDescription_filthy_rich": "将可用积分攒到1,000分。"
   },
   "zh_Hant": <String, Object>{
     "enterName": "請輸入姓名",
@@ -46051,7 +46237,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "小遊戲探險家",
     "achievementDescription_minigame_explorer": "從遊戲庫遊玩全部13款小遊戲。",
     "achievementTitle_impostor_role_master": "全角色大師",
-    "achievementDescription_impostor_role_master": "在冒牌者遊戲中，用同一位玩家分別以平民、冒牌者和潛伏者的身分獲勝。"
+    "achievementDescription_impostor_role_master": "在冒牌者遊戲中，用同一位玩家分別以平民、冒牌者和潛伏者的身分獲勝。",
+    "achievementTitle_filthy_rich": "富得流油",
+    "achievementDescription_filthy_rich": "將可用點數存到 1,000 點。"
   },
   "zu": <String, Object>{
     "enterName": "Sicela ufake igama",
@@ -46476,6 +46664,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_minigame_explorer": "Umhloli wemidlalo emincane",
     "achievementDescription_minigame_explorer": "Dlala yonke imidlalo emincane engu-13 egalari.",
     "achievementTitle_impostor_role_master": "Ingcweti yazo zonke izindima",
-    "achievementDescription_impostor_role_master": "Ku-Impostor, nqoba ngomdlali oyedwa njengesakhamuzi, umkhohlisi nenhloli."
+    "achievementDescription_impostor_role_master": "Ku-Impostor, nqoba ngomdlali oyedwa njengesakhamuzi, umkhohlisi nenhloli.",
+    "achievementTitle_filthy_rich": "Ucebe ngokweqile",
+    "achievementDescription_filthy_rich": "Qongelela amaphuzu angu-1 000 ngesikhathi esisodwa."
   }
 };

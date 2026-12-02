@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "小遊戲探險家",
   "achievementDescription_minigame_explorer": "喺遊戲庫玩齊13款小遊戲。",
   "achievementTitle_impostor_role_master": "全角色高手",
-  "achievementDescription_impostor_role_master": "玩冒牌者嗰陣，用同一個玩家分別扮平民、冒牌者同臥底贏一場。"
+  "achievementDescription_impostor_role_master": "玩冒牌者嗰陣，用同一個玩家分別扮平民、冒牌者同臥底贏一場。",
+  "achievementTitle_filthy_rich": "富到流油",
+  "achievementDescription_filthy_rich": "儲夠 1,000 分結餘。"
 }

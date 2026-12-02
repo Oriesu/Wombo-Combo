@@ -4,6 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_progress.dart';
+import 'package:wombo_combo_test_target/achievements/reward_shop.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_service.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_visibility.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
@@ -11,12 +12,29 @@ import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/top_bar/achievements/achievement_overlay.dart';
 
 void main() {
-  test('the reward schedule totals 53 and places pending rewards first', () {
-    final points = achievementEntries.map((item) => item.reward);
-    expect([for (final value in [1, 2, 3]) points.where((p) => p == value).length], [24, 10, 3]);
+  test('the reward schedule respects difficulty and places pending rewards first', () {
+    final points = achievementEntries.where((item) => item.key != AchievementKeys.filthyRich).map((item) => item.reward);
+    expect(points, everyElement(inInclusiveRange(10, 100)));
+    expect(achievementEntries.last.reward, 500);
     final a = achievementEntries[0], b = achievementEntries[1];
     final progress = AchievementSyncUpdate(unlock: {a.key, b.key});
     expect(orderedAchievementEntries([a, b], progress, claimed: {a.key}), [b, a]);
+  });
+
+  test('shop prices and seasons apply to every image and mechanic', () {
+    expect(RewardShop.permanent.length, 28);
+    expect(RewardShop.seasonal.length, 9);
+    for (final id in RewardShop.permanent) {
+      expect(RewardShop.price(id), RewardShop.starters.contains(id) ? 0 : 15);
+    }
+    for (final id in RewardShop.seasonal) {
+      expect(RewardShop.price(id), id == 'gift' ? 0 : 30);
+      expect(RewardShop.available(id, DateTime(2026, 8, 1)), isFalse);
+    }
+    expect(RewardShop.available('gift', DateTime(2026, 12, 25)), isTrue);
+    expect(RewardShop.available('pumpkin', DateTime(2026, 10, 31)), isTrue);
+    expect(RewardShop.available('egg7', DateTime(2026, 4, 5)), isTrue);
+    expect(RewardShop.mechanics.values, [100, 150, 200]);
   });
 
   testWidgets('a previously unlocked reward can be claimed only once at narrow width', (tester) async {
@@ -44,15 +62,36 @@ void main() {
     await tester.tap(button);
     await tester.pumpAndSettle();
     expect(button, findsNothing);
-    expect(find.text('2'), findsOneWidget);
+    expect(find.text('60'), findsOneWidget);
     expect((await service.rewards).hasPending, isTrue);
     await Future.wait([service.claim(played), service.claim(played), service.claim(horse), service.claim(achievementEntries.first)]);
     final rewards = await service.rewards;
-    expect(rewards.points, 3);
+    expect(rewards.points, 70);
     expect(rewards.hasPending, isFalse);
     final prefs = await SharedPreferences.getInstance();
     await prefs.reload();
     expect(prefs.getStringList('achievement_claimed_rewards_v1'), [horse.key, played.key]);
+    await service.purchase(RewardShop.wheel);
+    expect(service.owns(RewardShop.wheel), isFalse);
+    await service.recordPlayTime(const Duration(minutes: 59));
+    expect((await service.rewards).points, 70);
+    await service.recordPlayTime(const Duration(hours: 92, minutes: 1));
+    expect((await service.rewards).points, 1000);
+    await Future.wait([service.purchase('conac'), service.purchase('conac')]);
+    expect((await service.rewards).points, 985);
+    await service.claim(achievementEntries.last);
+    await service.claim(achievementEntries.last);
+    expect((await service.rewards).points, 1485);
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('achievements-shop-button')));
+    await tester.pumpAndSettle();
+    expect(find.text('1485'), findsOneWidget);
+    await tester.tap(find.text('150'));
+    await tester.pumpAndSettle();
+    expect(service.owns(RewardShop.wheel), isTrue);
+    expect(find.text('1335'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
     await tester.tap(find.byIcon(Icons.arrow_back));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('trophy-pending-dot')), findsNothing);

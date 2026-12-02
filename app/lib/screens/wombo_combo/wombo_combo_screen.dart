@@ -1,3 +1,6 @@
+import '../../achievements/achievement_service.dart';
+import '../../common/player/avatar_image.dart';
+import '../../achievements/game_play_clock.dart';
 import 'dart:async';
 import 'dart:math' as math;
 
@@ -26,21 +29,13 @@ class WomboComboScreen extends StatefulWidget {
   State<WomboComboScreen> createState() => _WomboComboScreenState();
 }
 
-class _WomboComboScreenState extends State<WomboComboScreen> {
+class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<WomboComboScreen> {
   final TextEditingController _newPlayerNameController = TextEditingController();
   late final WomboComboLogic _logic;
   PlayersProvider? _playersProvider;
   ImageConfiguration? _diceImageConfiguration;
   final List<(ImageStream, ImageStreamListener)> _diceImageStreams = [];
-  static const List<String> _playerIcons = [
-    'aguardiente.webp', 'amaretto-sour.webp', 'anis.webp', 'cerveza-negra.webp', 'champagne.webp', 'conac.webp', 'gin-tonic.webp', 'mojito.webp',
-    'limoncello.webp', 'orujo.webp', 'rum.webp', 'sangria.webp', 'sidra.webp', 'vermut.webp', 'vodka.webp', 'whiskey.webp', 'wine-bottle.webp'
-  ];
-
-  String _getPlayerIconPath(int playerIndex) {
-    final iconIndex = playerIndex % _playerIcons.length;
-    return 'assets/players/${_playerIcons[iconIndex]}';
-  }
+  String _getPlayerIconPath(int index) => AchievementService.instance.imageFor(_logic.players[index], index);
 
   @override
   void initState() {
@@ -341,7 +336,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> {
                     width: panelWidth * (24 / 379),
                     height: LayoutMetrics.screenH(context, 24),
                     margin: EdgeInsets.only(right: panelWidth * (10 / 379)),
-                    child: Image.asset(
+                    child: avatarImage(
                       _getPlayerIconPath(gameLogic.currentPlayerIndex),
                       width: panelWidth * (24 / 379),
                       height: LayoutMetrics.screenH(context, 24),

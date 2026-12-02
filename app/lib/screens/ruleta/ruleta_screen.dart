@@ -1,3 +1,4 @@
+import '../../achievements/game_play_clock.dart';
 import 'dart:async';
 import 'dart:math' as math;
 import 'dart:ui' as ui;
@@ -25,7 +26,7 @@ class RuletaScreen extends StatefulWidget {
   RuletaScreenState createState() => RuletaScreenState();
 }
 
-class RuletaScreenState extends State<RuletaScreen> {
+class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScreen> {
   static const String _rouletteCommonAsset = 'assets/ruletas/roulette_common.webp';
   static const List<String> _rouletteAssetsToPreload = <String>[
     _rouletteCommonAsset,
