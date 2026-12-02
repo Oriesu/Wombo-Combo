@@ -1,5 +1,6 @@
 {
   "@@locale": "en_AU",
   "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
-  "supportLicenses": "View licences"
+  "supportLicenses": "View licences",
+  "frikiQuestionPenalty_en_AU_NZ": "Anyone who cannot think of one or repeats one finishes their drink"
 }

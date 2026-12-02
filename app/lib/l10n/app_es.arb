@@ -581,5 +581,11 @@
   "achievementDescription_easter_eggs": "Encuentra los siete huevos escondidos durante Pascua.",
   "achievementEasterEgg": "Huevo de Pascua escondido",
   "supportLicenses": "Ver licencias",
-  "drinkingRules": "Reglas de beber"
+  "drinkingRules": "Reglas de beber",
+  "frikiQuestionPenalty_es_ANDINO": "Quien no sepa o repita, se acaba el vaso",
+  "frikiQuestionPenalty_es_CARIBE": "Quien no sepa o repita, se acaba el vaso",
+  "frikiQuestionPenalty_es_CENTROAMERICA": "Quien no sepa o repita, se acaba el trago",
+  "frikiQuestionPenalty_es_GQ": "Quien no sepa o repita termina su bebida",
+  "frikiQuestionPenalty_es_NORANDINO": "Quien no sepa o repita, se acaba el vaso",
+  "frikiQuestionPenalty_es_RIOPLATENSE": "Quien no sepa o repita, se acaba el trago"
 }

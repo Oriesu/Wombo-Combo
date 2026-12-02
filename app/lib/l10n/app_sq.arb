@@ -567,5 +567,7 @@
   "achievementTitle_easter_eggs": "Pashkë: Gjuetari i vezëve",
   "achievementDescription_easter_eggs": "Gjej të shtatë vezët e fshehura të Pashkëve.",
   "achievementEasterEgg": "Vezë e fshehur e Pashkëve",
-  "supportLicenses": "Shiko licencat"
+  "supportLicenses": "Shiko licencat",
+  "frikiQuestionPenalty": "Kush ngec ose përsërit, mbaron gotën."
+
 }

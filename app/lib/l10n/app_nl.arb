@@ -568,5 +568,8 @@
   "achievementDescription_easter_eggs": "Vind alle zeven verborgen paaseieren.",
   "achievementEasterEgg": "Verborgen paasei",
   "supportLicenses": "Licenties bekijken",
-  "drinkingRules": "Drinkregels"
+  "drinkingRules": "Drinkregels",
+  "frikiQuestionPenalty_nl_CARIBE": "Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg",
+  "frikiQuestionPenalty_nl_NL_BE": "Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg",
+  "frikiQuestionPenalty_nl_SR": "Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg"
 }

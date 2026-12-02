@@ -567,5 +567,7 @@
   "achievementTitle_easter_eggs": "इस्टर: अण्डा खोज्ने",
   "achievementDescription_easter_eggs": "लुकाइएका सातै इस्टर अण्डा खोज्नुहोस्।",
   "achievementEasterEgg": "लुकाइएको इस्टर अण्डा",
-  "supportLicenses": "इजाजतपत्रहरू हेर्नुहोस्"
+  "supportLicenses": "इजाजतपत्रहरू हेर्नुहोस्",
+  "frikiQuestionPenalty": "केही भन्न नसके वा दोहोर्‍याए आफ्नो गिलास सकाऊ"
+
 }
