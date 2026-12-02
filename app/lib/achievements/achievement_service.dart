@@ -33,6 +33,8 @@ class AchievementService extends ChangeNotifier {
   }
 
   static const _shopKey = 'achievement_purchases_v1';
+  static const _reviewCreditKey = 'achievement_review_credit_v1';
+  static const _reviewCredit = 1000;
   static const _playKey = 'achievement_play_ms_v1';
   Map<String, dynamic> get _shop => jsonDecode(_prefs?.getString(_shopKey) ?? '{}') as Map<String, dynamic>;
   bool owns(String id) => RewardShop.starters.contains(id) || _shop.containsKey(id);
@@ -63,10 +65,23 @@ class AchievementService extends ChangeNotifier {
     final spent = shop.values.whereType<int>().fold(0, (a,b) => a+b);
     final hours = (_prefs!.getInt(_playKey) ?? 0) ~/ Duration.millisecondsPerHour;
     progress.unlock.addAll(claimed);
-    final result = AchievementRewards(progress, claimed, adjustment: hours * 10 - spent);
+    final reviewPoints = _prefs!.getBool(_reviewCreditKey) == true ? _reviewCredit : 0;
+    final result = AchievementRewards(progress, claimed, adjustment: hours * 10 + reviewPoints - spent);
     if (result.points >= 1000 || shop['richUnlocked'] == true) progress.unlock.add(AchievementKeys.filthyRich);
     return result;
   }
+
+  Future<void> creditReviewPoints() => _enqueue(() async {
+    await _ensureInitialized();
+    if (_prefs!.getBool(_reviewCreditKey) == true) return;
+    try {
+      if (!await _prefs!.setBool(_reviewCreditKey, true)) throw StateError('Could not save review credit');
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
+    }
+    await _syncRemote(AchievementSyncUpdate(unlock: {AchievementKeys.filthyRich}));
+  });
 
   Future<void> recordPlayTime(Duration elapsed) => _enqueue(() async {
     await _ensureInitialized();

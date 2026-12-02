@@ -4,6 +4,8 @@ Wombo Combo provides a shared catalog of 38 achievements across Android, Android
 
 Each completed achievement can be claimed once on the current installation, including completions earned before rewards were added. Tap the Memory diamond beside a pending achievement to collect its points. The trophy shows a red dot while rewards are available. The header displays the available balance. Ordinary achievements award 10–100 points according to difficulty. Previously claimed achievements automatically receive their new value. Each cumulative hour of foreground gameplay adds 10 points. Holding 1,000 available points unlocks Filthy Rich, worth 500 in-game points and 100 Play points, even if the player spends the balance before claiming it.
 
+Adding a player named exactly `TestingAndReview` credits 1,000 in-game points once per installation. This credit counts toward Filthy Rich.
+
 The shop charges 15 points per permanent image and 30 per event image during its season. Five starting images and the seasonal Christmas gift are free. Manual icon selection, the fortune wheel and player linking cost 100, 150 and 200 points respectively. Purchases are permanent on the installation.
 
 ## Catalog
