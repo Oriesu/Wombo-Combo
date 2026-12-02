@@ -27,5 +27,11 @@ const Map<String, String> frikiQuestionPenalties = <String, String>{
   "es_MX": "Quien no sepa o repita, se acaba el trago",
   "es_NORANDINO": "Quien no sepa o repita, se acaba el vaso",
   "es_RIOPLATENSE": "Quien no sepa o repita, se acaba el trago",
-  "es_US": "Quien no sepa o repita, se acaba el trago"
+  "es_US": "Quien no sepa o repita, se acaba el trago",
+  "fr_ANTILLES": "La personne qui sèche ou répète une réponse finit son verre",
+  "fr_CA": "La personne qui ne trouve plus rien ou répète une réponse cale son verre",
+  "fr_CENTRAL_AFRICA": "La personne qui sèche ou répète une réponse finit son verre",
+  "fr_DJ": "La personne qui sèche ou répète une réponse finit son verre",
+  "fr_EUROPE": "La personne qui sèche ou répète une réponse finit son verre",
+  "fr_GF": "La personne qui sèche ou répète une réponse finit son verre"
 };
