@@ -2,7 +2,6 @@ import '../../common/easter_egg.dart';
 import 'package:flutter/material.dart';
 import '../../common/flutter_compat.dart';
 import '../../common/app_accessibility.dart';
-import '../../common/screen_components.dart';
 import '../../common/horizontal_scroll_region.dart';
 import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
@@ -12,22 +11,19 @@ import '../../l10n/l10n.dart';
 
 void showAppearanceOverlay(BuildContext context) {
   AppAudioController.instance.playTick();
-  showGameOverlay(context,
-    fadeOnly: true,
-    pageBuilder: (_, animation, secondaryAnimation) => const _AppearanceOverlay()
-  ).whenComplete(() {
+  Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const _AppearanceScreen())).whenComplete(() {
     AppEventThemeController.instance.cancelAppearancePreview();
     AppDarkModeController.instance.cancelDarkModePreview();
   });
 }
 
-class _AppearanceOverlay extends StatefulWidget {
-  const _AppearanceOverlay();
+class _AppearanceScreen extends StatefulWidget {
+  const _AppearanceScreen();
   @override
-  State<_AppearanceOverlay> createState() => _AppearanceOverlayState();
+  State<_AppearanceScreen> createState() => _AppearanceScreenState();
 }
 
-class _AppearanceOverlayState extends State<_AppearanceOverlay> {
+class _AppearanceScreenState extends State<_AppearanceScreen> {
   final _events = AppEventThemeController.instance;
   final _dark = AppDarkModeController.instance;
   late Color _draft;
@@ -112,7 +108,6 @@ class _AppearanceOverlayState extends State<_AppearanceOverlay> {
       final border = AppEventPalette.isSeasonal
           ? AppEventPalette.border(context)
           : (highContrast ? Colors.white : Colors.white.withValues(alpha: 0.16));
-      final size = MediaQuery.sizeOf(context);
       final titleColor = AppEventPalette.isSeasonal ? accent : Colors.white;
       final actionFill = !AppEventPalette.isSeasonal && _dark.effectiveEnabled
           ? Colors.black : AppEventPalette.isSeasonal
@@ -124,28 +119,14 @@ class _AppearanceOverlayState extends State<_AppearanceOverlay> {
               ? (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetForeground
                   : AppEventPalette.actionText(context))
               : Colors.white;
-      return Material(
-        color: Colors.transparent,
-        child: SafeArea(
-          minimum: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
-          child: Center(
-            child: ConstrainedBox(
-              constraints: BoxConstraints(
-                maxWidth: (LayoutMetrics.screenWidth(context) * 0.92 * LayoutMetrics.safety).clamp(0.0, 480.0).toDouble(),
-                maxHeight: size.height * 0.86 * LayoutMetrics.safety
-              ),
-              child: Container(
-                width: double.infinity,
-                clipBehavior: Clip.antiAlias,
-                decoration: BoxDecoration(
-                  color: useGradient ? null : background,
-                  gradient: useGradient ? AppEventPalette.normalOverlayGradient : null,
-                  borderRadius: BorderRadius.circular(22),
-                  border: Border.all(color: border),
-                  boxShadow: [
-                    BoxShadow(color: Colors.black.withValues(alpha: 0.45), blurRadius: 24, offset: const Offset(0, 12))
-                  ]
-                ),
+      return Scaffold(
+        backgroundColor: background,
+        body: DecoratedBox(
+          decoration: BoxDecoration(color: useGradient ? null : background, gradient: useGradient ? AppEventPalette.normalOverlayGradient : null),
+          child: SafeArea(
+            child: Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 600),
                 child: Theme(
               data: Theme.of(context).copyWith(
                 textTheme: Theme.of(context).textTheme.apply(bodyColor: Colors.white, displayColor: Colors.white),
@@ -154,7 +135,7 @@ class _AppearanceOverlayState extends State<_AppearanceOverlay> {
                 unselectedWidgetColor: Colors.white70
               ),
               child: Column(
-                mainAxisSize: MainAxisSize.min,
+                mainAxisSize: MainAxisSize.max,
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Container(
@@ -167,6 +148,14 @@ class _AppearanceOverlayState extends State<_AppearanceOverlay> {
                     ),
                     child: Row(
                       children: [
+                        IconButton(
+                          tooltip: context.l10n.back,
+                          icon: Icon(Icons.arrow_back, color: titleColor),
+                          onPressed: _saving ? null : () {
+                            AppAudioController.instance.playTick();
+                            Navigator.of(context).pop();
+                          }
+                        ),
                         Icon(Icons.palette_outlined, size: LayoutMetrics.icon(context, 21), color: titleColor),
                         const SizedBox(width: 10),
                         Expanded(
@@ -177,7 +166,7 @@ class _AppearanceOverlayState extends State<_AppearanceOverlay> {
                       ]
                     )
                   ),
-                  Flexible(
+                  Expanded(
                     child: SingleChildScrollView(
                       padding: const EdgeInsets.fromLTRB(18, 0, 18, 8),
                       child: Column(
