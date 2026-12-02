@@ -269,7 +269,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Canvia un jugador entre les llistes dels nens bons i dolents del Pare Noel durant Nadal.",
     "achievementTitle_easter_eggs": "Pasqua: Caçador d'ous",
     "achievementDescription_easter_eggs": "Troba els set ous amagats durant Pasqua.",
-    "achievementEasterEgg": "Ou de Pasqua amagat"
+    "achievementEasterEgg": "Ou de Pasqua amagat",
+    "drinkingRules": "Regles de beure"
   },
   "chr": <String, String>{
     "achievementDescription_generic_all_played": "ᎾᏂᎥ ᏧᏁᎳ ᏗᏁᏟᏴᏍᏗ ᎯᏁᏟᏴ."
@@ -510,7 +511,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Aldatu jokalari bat Olentzeroren haur onen eta bihurrien zerrenden artean Gabonetan.",
     "achievementTitle_easter_eggs": "Pazkoa: Arrautza bila",
     "achievementDescription_easter_eggs": "Aurkitu Pazkoan ezkutatutako zazpi arrautzak.",
-    "achievementEasterEgg": "Ezkutatutako Pazko arrautza"
+    "achievementEasterEgg": "Ezkutatutako Pazko arrautza",
+    "drinkingRules": "Edateko arauak"
   },
   "fa": <String, String>{
     "achievementDescription_generic_all_played": "هر هشت حالت بازی دورهمی را بازی کنید.",
@@ -717,7 +719,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Cambia un xogador entre as listas dos nenos bos e malos de Papá Noel durante o Nadal.",
     "achievementTitle_easter_eggs": "Pascua: Caza de ovos",
     "achievementDescription_easter_eggs": "Atopa os sete ovos agochados durante a Pascua.",
-    "achievementEasterEgg": "Ovo de Pascua agochado"
+    "achievementEasterEgg": "Ovo de Pascua agochado",
+    "drinkingRules": "Regras de beber"
   },
   "gn": <String, String>{
     "achievementDescription_generic_all_played": "Embopu opa umi poapy modo genérico."
@@ -1583,7 +1586,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
       "Verplaats tijdens Kerstmis een speler tussen de lijst met brave en stoute kinderen van de kerstman.",
     "achievementTitle_easter_eggs": "Pasen: Eierenjacht",
     "achievementDescription_easter_eggs": "Vind alle zeven verborgen paaseieren.",
-    "achievementEasterEgg": "Verborgen paasei"
+    "achievementEasterEgg": "Verborgen paasei",
+    "drinkingRules": "Drinkregels"
   },
   "nn": <String, String>{
     "achievementDescription_generic_all_played": "Spel alle åtte festspelmodusane.",
@@ -1783,7 +1787,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Muda um jogador entre as listas dos meninos bem e mal comportados do Pai Natal durante o Natal.",
     "achievementTitle_easter_eggs": "Páscoa: Caça aos ovos",
     "achievementDescription_easter_eggs": "Encontra os sete ovos escondidos durante a Páscoa.",
-    "achievementEasterEgg": "Ovo de Páscoa escondido"
+    "achievementEasterEgg": "Ovo de Páscoa escondido",
+    "drinkingRules": "Regras de consumo de álcool"
   },
   "pt_BR": <String, String>{
     "achievementTitle_generic_impostor_played": "Impostor: Sob suspeita",
