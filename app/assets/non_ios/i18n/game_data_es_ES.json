@@ -2783,5 +2783,58 @@
     "Chacal",
     "Sandalia",
     "Batido"
-  ]
+  ],
+  "nonDrinkingPrompts": {
+    "yoNuncaFrases": {
+      "0": "De uno en uno, decid una cosa que no hayáis hecho nunca. Los jugadores que sí lo hayan hecho levantan la mano",
+      "29": "Yo nunca he probado la comida del plato de otro sin que se diera cuenta",
+      "30": "Yo nunca he comido más de cinco porciones de pizza en una noche",
+      "31": "Yo nunca he probado un plato que sabía que picaba muchísimo",
+      "65": "Yo nunca he entrado en un sitio para mayores de edad siendo menor",
+      "69": "Yo nunca he conducido estando tan cansado que no podía concentrarme",
+      "108": "Yo nunca he dicho que no vuelvo a salir de fiesta después de una noche agotadora",
+      "136": "Yo nunca he inventado una excusa para acercarme a alguien que me gustaba",
+      "149": "Yo nunca he escrito a mi ex en mitad de la noche y me he arrepentido al día siguiente",
+      "165": "Yo nunca he faltado al trabajo o a clase por haberme quedado despierto hasta muy tarde",
+      "188": "Yo nunca he follado con un familiar",
+      "211": "Yo nunca he gastado más en ocio que en comida en un mes",
+      "242": "Yo nunca he fingido encontrarme bien para no tener que irme de una fiesta",
+      "244": "Yo nunca he ido a clase sin haber dormido en toda la noche",
+      "261": "Yo nunca he intentado invocar algún espíritu",
+      "271": "Yo nunca he jugado a encestar pelotas de ping-pong en vasos",
+      "286": "Yo nunca he llegado a una fiesta disfrazado sin que fuera una fiesta de disfraces",
+      "287": "Yo nunca he llegado al trabajo con la ropa de la noche anterior",
+      "418": "Yo nunca he cogido sin permiso un accesorio de decoración en una discoteca",
+      "447": "Yo nunca he sido pillado por mis padres llegando mucho más tarde de lo acordado",
+      "460": "Yo nunca he subido a Instagram una foto de lo que estaba cenando en una fiesta",
+      "463": "Yo nunca he tenido que ir a urgencias por una imprudencia",
+      "480": "Yo nunca he tenido dolor de cabeza después de una noche sin dormir",
+      "623": "Yo nunca he hecho el ridículo en una fiesta estando con mis padres",
+      "624": "Yo nunca he salido de fiesta más de tres días seguidos",
+      "625": "Yo nunca he organizado una fiesta a primera hora de la mañana",
+      "626": "Yo nunca he bailado a solas en casa como si estuviera en una discoteca"
+    },
+    "quienMasProbableFrases": {
+      "12": "¿Quién es más probable que empiece el día comiendo pizza fría?",
+      "19": "¿Quién es más probable que diga 'hoy me voy pronto' y termine saliendo el último?",
+      "41": "¿Quién es más probable que haya fingido saber las reglas desde el principio del juego?",
+      "57": "¿Quién es más probable que necesite otra porción de pizza?",
+      "87": "¿Quién es más probable que se lo crea todo?",
+      "114": "¿Quién es más probable que te ayude cuando te encuentras fatal?"
+    },
+    "challenges123": {
+      "27": "Cita 3 cosas que dices cuando te levantas después de haber dormido muy poco",
+      "48": "Cita 3 cosas que pueden pasar si te quedas dormido en un avión",
+      "73": "Cita 3 formas de conseguir entradas gratis para una fiesta",
+      "88": "Cita 3 cosas que siempre llevas cuando vas a una discoteca",
+      "178": "Cita los 3 peores lugares donde quedarse dormido",
+      "288": "Di 3 ideas para animar una fiesta aburrida",
+      "359": "Nombra 3 formas de abrir un bote muy cerrado (+1 si haces una demostración)",
+      "367": "Nombra 3 inconvenientes de ir a una cita sin haber dormido"
+    },
+    "preferencias": {
+      "3": "¿Comer una cucharada de miel de un ombligo peludo o darle un beso con lengua a alguien sin dientes?",
+      "52": "¿No poder volver a salir de fiesta o llegar en pijama a todas las entrevistas de trabajo de tu vida?"
+    }
+  }
 }

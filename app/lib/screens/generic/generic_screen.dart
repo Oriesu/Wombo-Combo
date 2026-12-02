@@ -111,13 +111,13 @@ class SimplePromptScreenState extends State<SimplePromptScreen> {
   List<String> _promptSource() {
     switch (widget.game) {
       case SimplePromptGame.yoNunca:
-        return GameData.yoNuncaFrases;
+        return GameData.simplePromptPool('yoNuncaFrases', drinkingRules: _showDrinkingRules);
       case SimplePromptGame.quienMasProbable:
-        return GameData.quienMasProbableFrases;
+        return GameData.simplePromptPool('quienMasProbableFrases', drinkingRules: _showDrinkingRules);
       case SimplePromptGame.terriblesDecisiones:
-        return GameData.preferencias;
+        return GameData.simplePromptPool('preferencias', drinkingRules: _showDrinkingRules);
       case SimplePromptGame.oneTwoThree:
-        return GameData.challenges123;
+        return GameData.simplePromptPool('challenges123', drinkingRules: _showDrinkingRules);
       case SimplePromptGame.equipos:
         return GameData.equipos;
       case SimplePromptGame.verdadReto:
