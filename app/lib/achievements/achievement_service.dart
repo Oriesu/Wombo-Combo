@@ -112,9 +112,33 @@ class AchievementService extends ChangeNotifier {
     }
   }, refresh: false);
 
+  static const _selectionKey = 'reward_shop_selection_v1';
+
+  Future<ShopSelection> _selectionAt(DateTime now) async {
+    await _ensureInitialized();
+    final saved = _prefs!.getString(_selectionKey);
+    final previous = saved == null ? null : ShopSelection.fromJson(jsonDecode(saved) as Map<String, dynamic>);
+    final owned = _shop.keys.toSet();
+    final selection = previous?.at(now, owned) ?? ShopSelection.draw(now, owned);
+    if (!identical(selection, previous)) {
+      if (!await _prefs!.setString(_selectionKey, jsonEncode(selection.toJson()))) throw StateError('Could not save shop selection');
+    }
+    return selection;
+  }
+
+  Future<ShopSelection> shopSelection() {
+    final next = _mutationQueue.then((_) => _selectionAt(DateTime.now()));
+    _mutationQueue = next.then<void>((_) {}, onError: (Object _) {});
+    return next;
+  }
+
   Future<void> purchase(String id) => _enqueue(() async {
     await _ensureInitialized();
-    if (owns(id) || !RewardShop.available(id, DateTime.now())) return;
+    if (owns(id)) return;
+    if (!RewardShop.mechanics.containsKey(id)) {
+      final selection = await _selectionAt(DateTime.now());
+      if (!selection.images.contains(id) && selection.event != id) return;
+    }
     final wallet = _wallet(AchievementSyncUpdate());
     final price = RewardShop.price(id);
     if (wallet.points < price) return;

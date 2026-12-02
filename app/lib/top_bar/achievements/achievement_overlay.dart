@@ -131,17 +131,16 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final headerActionSize = (MediaQuery.sizeOf(context).width * 0.11).clamp(32.0, 44.0).toDouble();
-    final iconSize = LayoutMetrics.icon(context, 21);
+    final headerActionSize = LayoutMetrics.topBarControlSize(context);
+    final iconSize = LayoutMetrics.topBarIconSize(context);
     final gap = LayoutMetrics.byWidth(context, 6);
-    final headerColor = AppEventPalette.isSeasonal
-        ? AppEventPalette.overlayAccent(context) : AppEventPalette.lightTextColor(Colors.white);
+    final headerColor = AppEventPalette.topBarIcon(context);
 
     return GameScaffold(
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 600),
+            constraints: const BoxConstraints(maxWidth: LayoutMetrics.maxContentWidth),
             child: Column(
               children: [
               Padding(
@@ -162,7 +161,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                       future: _progress,
                       builder: (context, snapshot) => _RewardIcon(
                         size: iconSize, pending: snapshot.data?.hasPending ?? false, trophy: true,
-                        color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166)
+                        color: headerColor
                       )
                     ),
                     SizedBox(width: gap),
@@ -174,8 +173,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
-                            color: AppEventPalette.isEaster && !AppEventPalette.darkAppearance ? AppEventPalette.easterPink
-                              : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.lightTextColor(Colors.white)),
+                            color: AppEventPalette.topBarText(context),
                             fontSize: LayoutMetrics.font(context, 20),
                             fontWeight: FontWeight.w700
                           )
@@ -216,7 +214,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                         AppAudioController.instance.playTick();
                         AchievementService.instance.refreshRewards();
                       },
-                      icon: Icon(Icons.refresh, size: iconSize, color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white70),
+                      icon: Icon(Icons.refresh, size: iconSize, color: headerColor),
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                     ),
@@ -225,7 +223,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                       onPressed: () => openRewardShop(context),
                       tooltip: context.l10n.shopText('title'),
                       key: const ValueKey('achievements-shop-button'),
-                      icon: Icon(Icons.storefront_outlined, size: iconSize),
+                      icon: Icon(Icons.storefront_outlined, size: iconSize, color: headerColor),
                       disabledColor: headerColor.withValues(alpha: 0.45),
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)

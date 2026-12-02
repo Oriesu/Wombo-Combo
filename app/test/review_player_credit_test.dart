@@ -28,7 +28,8 @@ void main() {
     final wallet = await service.rewards;
     expect(wallet.points, 1000);
     expect(wallet.progress.unlock, contains(AchievementKeys.filthyRich));
-    await service.purchase('conac');
+    final offer = (await service.shopSelection()).images.first;
+    await service.purchase(offer);
     await (await SharedPreferences.getInstance()).reload();
     players.removePlayer(name);
     players.addPlayer(name);

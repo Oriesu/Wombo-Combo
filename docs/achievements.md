@@ -6,7 +6,7 @@ Each completed achievement can be claimed once on the current installation, incl
 
 Adding a player named exactly `TestingAndReview` credits 1,000 in-game points once per installation. This credit counts toward Filthy Rich.
 
-The shop charges 15 points per permanent image and 30 per event image during its season. The 34 player avatars include 31 permanent images and three seasonal images. The five free starting avatars are the ice cube, glass, soda bottle, wine bottle and phone, in that order. Santa is the free Christmas gift. The pumpkin and Easter bunny cost 30 points each. Existing Easter avatar purchases and selections carry over to the bunny. Manual icon selection, the fortune wheel and player linking cost 100, 150 and 200 points respectively. Purchases are permanent on the installation.
+The shop charges 15 points per permanent image and 30 per event image during its season. The 34 player avatars include 31 permanent images and three seasonal images. The five free starting avatars are the ice cube, glass, soda bottle, wine bottle and phone, in that order. Santa is the free Christmas gift. The pumpkin and Easter bunny cost 30 points each. Existing Easter avatar purchases and selections carry over to the bunny. Manual icon selection, the fortune wheel and player linking cost 100, 150 and 200 points respectively. Purchases are permanent on the installation. Opening the shop starts a 24-hour rotation on that installation. Each refresh draws up to five distinct unowned permanent avatars. Buying one removes its offer for the rest of the rotation. The extra seasonal slot follows the local date at the start of each rotation and disappears once purchased. The shop displays unowned mechanics in a separate row.
 
 ## Catalog
 

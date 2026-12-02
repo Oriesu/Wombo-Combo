@@ -34,6 +34,10 @@ abstract final class LayoutMetrics {
 
   static double icon(BuildContext context, double reference) => byWidth(context, reference);
 
+  static double topBarIconSize(BuildContext context) => MediaQuery.textScalerOf(context).scale(icon(context, 22));
+
+  static double topBarControlSize(BuildContext context) => math.max(36.0, topBarIconSize(context) + 9.0);
+
   static double image(BuildContext context, double reference) => byWidth(context, reference);
 
   static double containerWidth(double available, double fraction) => available * fraction * safety;

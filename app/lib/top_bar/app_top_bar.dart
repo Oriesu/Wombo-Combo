@@ -108,9 +108,9 @@ class AppTopBar extends StatelessWidget {
 
     final iconAccent = AppEventPalette.topBarIcon(context);
     final titleAccent = AppEventPalette.topBarText(context);
-    final scaledIconSize = textScaler.scale(LayoutMetrics.icon(context, 22));
+    final scaledIconSize = LayoutMetrics.topBarIconSize(context);
 
-    final controlSize = math.max(36.0, scaledIconSize + 9.0);
+    final controlSize = LayoutMetrics.topBarControlSize(context);
 
     final topBarTextStyle = TextStyle(
       color: titleAccent,

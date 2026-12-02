@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import '../common/event_theme.dart';
 
 abstract final class RewardShop {
@@ -47,4 +49,31 @@ abstract final class RewardShop {
   }
 
   static String image(String id) => 'assets/players/${_addedPermanent[id] ?? _eventImages[id] ?? id}.webp';
+}
+
+class ShopSelection {
+  const ShopSelection(this.startsAt, this.images, this.event);
+  final DateTime startsAt;
+  final List<String> images;
+  final String? event;
+
+  DateTime get expiresAt => startsAt.add(const Duration(days: 1));
+
+  factory ShopSelection.draw(DateTime startsAt, Set<String> owned) {
+    final pool = RewardShop.permanent.where((id) => !RewardShop.starters.contains(id) && !owned.contains(id)).toList()..shuffle(Random());
+    final events = RewardShop.seasonal.where((id) => RewardShop.available(id, startsAt.toLocal()));
+    return ShopSelection(startsAt, pool.take(5).toList(), events.firstOrNull);
+  }
+
+  ShopSelection at(DateTime now, Set<String> owned) {
+    if (now.isBefore(expiresAt)) return this;
+    final start = startsAt.add(Duration(days: now.difference(startsAt).inDays));
+    return ShopSelection.draw(start, owned);
+  }
+
+  Map<String, Object?> toJson() => {'start': startsAt.millisecondsSinceEpoch, 'images': images, 'event': event};
+
+  factory ShopSelection.fromJson(Map<String, dynamic> json) => ShopSelection(
+    DateTime.fromMillisecondsSinceEpoch(json['start'] as int), List<String>.from(json['images'] as List), json['event'] as String?
+  );
 }
