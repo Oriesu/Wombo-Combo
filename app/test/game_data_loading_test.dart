@@ -11,6 +11,14 @@ import 'package:wombo_combo_test_target/data/game_data.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
+  test('geek questions expose a separate localized penalty', () async {
+    await GameData.loadForLocale(const Locale('es', 'ES'));
+    expect(GameData.frikiQuestionPenalty, 'El que no sepa o repita se acaba el cubata');
+    expect(GameData.frikiQuestions.first, 'Por turnos, nombrad animes');
+    expect(GameData.frikiQuestions.every((question) => !question.contains('se acaba el cubata')), isTrue);
+    expect(GameData.frikiQuestions.any((question) => question.contains('(valen expresiones)')), isTrue);
+  });
+
   test('seasonal filtering preserves the selected catalog order', () async {
     final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_ES.json'));
     final catalog = jsonDecode(raw) as Map<String, dynamic>;

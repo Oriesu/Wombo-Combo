@@ -21,6 +21,7 @@ class GameData {
 
   static List<String> get rules => _list('rules');
   static List<String> get frikiQuestions => _list('frikiQuestions');
+  static String? get frikiQuestionPenalty => _data?['frikiQuestionPenalty']?.first;
   static List<String> get challenges123 => _list('challenges123');
   static List<String> get quienMasProbableFrases => _list('quienMasProbableFrases');
   static List<String> get preferencias => _list('preferencias');
@@ -139,6 +140,14 @@ class GameData {
         }
       }
       result[key] = List<String>.unmodifiable(entries);
+    }
+
+    if (normalized.containsKey('frikiQuestionPenalty')) {
+      final penalty = normalized['frikiQuestionPenalty'];
+      if (penalty is! List || penalty.length != 1 || penalty.first is! String || (penalty.first as String).trim().isEmpty) {
+        throw const FormatException('Invalid frikiQuestionPenalty label.');
+      }
+      result['frikiQuestionPenalty'] = List<String>.unmodifiable(penalty.cast<String>());
     }
 
     // Locales without reviewed Impostor translations use the English catalog.
