@@ -8,7 +8,6 @@ const layoutPath = 'scripts/localization/ui_localization_layout.json';
 const baseName = 'app_localizations_data.dart';
 const overrideName = 'game_localization_overrides.dart';
 const catalogLabelsName = 'friki_question_penalties.dart';
-const catalogLabelsFolder = 'catalog_labels';
 const frikiPenaltyKey = 'frikiQuestionPenalty';
 const encoder = JsonEncoder.withIndent('  ');
 
@@ -41,7 +40,10 @@ Arbs loadArbs(Directory root, String project) {
   return result;
 }
 
-Map<String, Object?> texts(Map<String, Object?> arb) => Map.fromEntries(arb.entries.where((entry) => !entry.key.startsWith('@') && entry.key != frikiPenaltyKey));
+bool isPenaltyKey(String key) => key == frikiPenaltyKey || key.startsWith('${frikiPenaltyKey}_');
+
+Map<String, Object?> texts(Map<String, Object?> arb) =>
+    Map.fromEntries(arb.entries.where((entry) => !entry.key.startsWith('@') && !isPenaltyKey(entry.key)));
 
 bool isCountPlural(String value) => RegExp(r'^\{\s*count\s*,\s*plural\s*,').hasMatch(value);
 
@@ -258,73 +260,16 @@ Map<String, Object?> mirrorArb(Map<String, Object?> source, Map<String, Object?>
 
 // Game-content locales are cultural catalog identifiers, not necessarily
 // supported interface locale tags. Keep them out of the UI locale layout.
-Map<String, String> loadFrikiQuestionPenalties(Directory root, Arbs arbs) {
+Map<String, String> loadFrikiQuestionPenalties(Arbs arbs) {
   final values = <String, String>{};
-  void add(String locale, Map<String, Object?> arb) {
-    final value = arb[frikiPenaltyKey];
-    if (value == null) return;
-    if (value is! String || value.trim().isEmpty) {
-      throw StateError('Invalid Friki Questions label: $locale');
-    }
-    if (values.containsKey(locale)) throw StateError('Duplicate Friki Questions label: $locale');
-    values[locale] = value;
-  }
-
-  for (final entry in arbs.entries) {
-    add(entry.key == 'en' ? 'en_world' : entry.key, entry.value);
-  }
-  final folder = Directory.fromUri(root.uri.resolve('app/lib/l10n/$catalogLabelsFolder/'));
-  if (folder.existsSync()) {
-    for (final file in folder.listSync().whereType<File>()) {
-      final name = file.uri.pathSegments.last;
-      if (!RegExp(r'^app_.+\.arb
-  final (base, overrides) = buildCatalogs(arbs, layout);
-  final tags = stringList(layout['localeTags']);
-  final baseSource = renderCatalog(base, 'appLocalizationData', 'Object', tags: tags);
-  final overrideSource = renderCatalog(overrides, 'gameLocalizationOverrides', 'String');
-  if (validate) verifyRendered(baseSource, overrideSource, base, overrides, tags);
-  final pending = <String, String>{
-    'app/lib/l10n/$baseName': baseSource,
-    'app/lib/l10n/$overrideName': overrideSource,
-    'app/lib/l10n/$catalogLabelsName': renderFrikiQuestionPenalties(loadFrikiQuestionPenalties(root, arbs))
-  };
-  return pending;
-}
-
-int applyFiles(Directory root, Map<String, String> pending, bool apply) {
-  var changed = 0;
-  for (final entry in pending.entries) {
-    final file = File.fromUri(root.uri.resolve(entry.key));
-    if (file.existsSync() && file.readAsStringSync() == entry.value) continue;
-    changed++;
-    if (apply) file.writeAsStringSync(entry.value);
-  }
-  return changed;
-}
-
-void main(List<String> args) => run(args, Directory.fromUri(Platform.script.resolve('../../')));
-
-void run(List<String> args, Directory root) {
-  if (args.length != 1 || !['--check', '--apply'].contains(args.single)) {
-    stderr.writeln('Usage: dart scripts/localization/generate_ui_localizations.dart [--check | --apply]');
-    exitCode = 2;
-    return;
-  }
-  final layout = objectMap(jsonDecode(File.fromUri(root.uri.resolve(layoutPath)).readAsStringSync()));
-  final arbs = loadArbs(root, projects.first);
-  final apply = args.single == '--apply';
-  final pending = planFiles(root, arbs, layout, validate: apply);
-  final changed = applyFiles(root, pending, apply);
-  print('${arbs.length} canonical ARBs; $changed files ${apply ? 'updated' : 'requiring generation'}');
-  if (!apply && changed != 0) exitCode = 1;
-}
-).hasMatch(name)) continue;
-      final locale = name.substring(4, name.length - 4);
-      final arb = (jsonDecode(file.readAsStringSync()) as Map).cast<String, Object?>();
-      if (arb['@@locale'] != locale || !arb.containsKey(frikiPenaltyKey)) {
-        throw StateError('Invalid catalog label ARB: $name');
-      }
-      add(locale, arb);
+  for (final arb in arbs.entries) {
+    for (final entry in arb.value.entries.where((entry) => isPenaltyKey(entry.key))) {
+      final defaultLocale = arb.key == 'en' ? 'en_world' : arb.key;
+      final locale = entry.key == frikiPenaltyKey ? defaultLocale : entry.key.substring(frikiPenaltyKey.length + 1);
+      final value = entry.value;
+      if (value is! String || value.trim().isEmpty || locale.isEmpty) throw StateError('Invalid Friki Questions label: $locale');
+      if (values.containsKey(locale)) throw StateError('Duplicate Friki Questions label: $locale');
+      values[locale] = value;
     }
   }
   return values;
@@ -351,7 +296,8 @@ Map<String, String> planFiles(Directory root, Arbs arbs, Map<String, Object?> la
   if (validate) verifyRendered(baseSource, overrideSource, base, overrides, tags);
   final pending = <String, String>{
     'app/lib/l10n/$baseName': baseSource,
-    'app/lib/l10n/$overrideName': overrideSource
+    'app/lib/l10n/$overrideName': overrideSource,
+    'app/lib/l10n/$catalogLabelsName': renderFrikiQuestionPenalties(loadFrikiQuestionPenalties(arbs))
   };
   return pending;
 }

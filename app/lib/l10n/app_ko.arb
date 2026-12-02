@@ -568,5 +568,8 @@
   "achievementDescription_easter_eggs": "부활절에 숨겨진 달걀 일곱 개를 모두 찾으세요.",
   "achievementEasterEgg": "숨겨진 부활절 달걀",
   "supportLicenses": "라이선스 보기",
-  "drinkingRules": "음주 규칙"
+  "drinkingRules": "음주 규칙",
+  "frikiQuestionPenalty_ko_CN": "생각이 안 나거나 이미 나온 걸 말하면 잔을 비워",
+  "frikiQuestionPenalty_ko_KP": "생각이 안 나거나 이미 나온 걸 말하면 잔을 비워",
+  "frikiQuestionPenalty_ko_KR": "생각이 안 나거나 이미 나온 걸 말하면 자기 잔을 비워"
 }

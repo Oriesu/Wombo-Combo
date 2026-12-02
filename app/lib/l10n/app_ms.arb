@@ -567,5 +567,8 @@
   "achievementTitle_easter_eggs": "Paskah: Pemburu telur",
   "achievementDescription_easter_eggs": "Cari kesemua tujuh telur Paskah yang tersembunyi.",
   "achievementEasterEgg": "Telur Paskah tersembunyi",
-  "supportLicenses": "Lihat lesen"
+  "supportLicenses": "Lihat lesen",
+  "frikiQuestionPenalty_ms_CC": "Siapa yang tak dapat fikir jawapan lain atau ulang jawapan mesti habiskan minuman",
+  "frikiQuestionPenalty_ms_MY_SG_BN": "Siapa yang tak dapat fikir jawapan lain atau ulang jawapan mesti habiskan minuman"
+
 }

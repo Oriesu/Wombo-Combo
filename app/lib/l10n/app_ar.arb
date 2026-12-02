@@ -568,5 +568,12 @@
   "achievementDescription_easter_eggs": "اعثر على البيضات السبع المخفية خلال عيد الفصح.",
   "achievementEasterEgg": "بيضة فصح مخفية",
   "supportLicenses": "عرض التراخيص",
-  "drinkingRules": "قواعد شرب الكحول"
+  "drinkingRules": "قواعد شرب الكحول",
+  "frikiQuestionPenalty_ar_HORN": "اللي ما يقدر يجاوب أو يكرر جواب يخلّص كاس الكحول اللي معه",
+  "frikiQuestionPenalty_ar_KM": "اللي ما يقدر يجاوب أو يكرر جواب يخلّص مشروبه",
+  "frikiQuestionPenalty_ar_MAGHREB": "اللي ما يعرفش أو يعاود نفس الجواب يكمّل مشروبه",
+  "frikiQuestionPenalty_ar_MASHREQ": "اللي ما بيقدر يجاوب أو بيكرر جواب يخلّص كاسة الكحول تبعته",
+  "frikiQuestionPenalty_ar_NILE": "اللي ما يقدر يجاوب أو يكرر جواب يخلّص كوباية الخمرة بتاعته",
+  "frikiQuestionPenalty_ar_PENINSULA": "اللي ما يقدر يجاوب أو يكرر إجابة يخلّص كاس الكحول اللي معه",
+  "frikiQuestionPenalty_ar_SAHEL": "اللي ما يقدر يجاوب أو يكرر جواب يخلّص مشروبه"
 }

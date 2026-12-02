@@ -568,5 +568,7 @@
   "achievementDescription_easter_eggs": "Paskalya'da saklanan yedi yumurtayı bul.",
   "achievementEasterEgg": "Saklı Paskalya yumurtası",
   "supportLicenses": "Lisansları görüntüle",
-  "drinkingRules": "İçki kuralları"
+  "drinkingRules": "İçki kuralları",
+  "frikiQuestionPenalty": "Bulamayan ya da tekrar eden içkisini bitirir."
+
 }

@@ -566,5 +566,7 @@
   "achievementTitle_easter_eggs": "Улаан өндөгний баяр: Өндөг ангууч",
   "achievementDescription_easter_eggs": "Нуугдсан баярын долоон өндгийг бүгдийг ол.",
   "achievementEasterEgg": "Нуугдсан баярын өндөг",
-  "supportLicenses": "Лицензүүдийг харах"
+  "supportLicenses": "Лицензүүдийг харах",
+  "frikiQuestionPenalty_mn_CN": "ᠮᠡᠳᠡᠬᠭᠦᠢ ᠡᠰᠸᠡᠯ ᠳᠠᠸᠼᠠᠨ ᠬᠦᠨ ᠤᠨᠳᠠᠠᠭᠠᠠ ᠳᠤᠤᠰᠭᠠᠨᠠ",
+  "frikiQuestionPenalty_mn_MN": "Мэдэхгүй эсвэл давтсан хүн ундаагаа дуусгана"
 }

@@ -568,5 +568,8 @@
   "achievementDescription_easter_eggs": "Encontra os sete ovos escondidos durante a Páscoa.",
   "achievementEasterEgg": "Ovo de Páscoa escondido",
   "supportLicenses": "Ver licenças",
-  "drinkingRules": "Regras de consumo de álcool"
+  "drinkingRules": "Regras de consumo de álcool",
+  "frikiQuestionPenalty_pt_AFRICA": "Quem não souber ou repetir acaba o copo",
+  "frikiQuestionPenalty_pt_PT": "Quem não souber ou repetir acaba o copo",
+  "frikiQuestionPenalty_pt_TL": "Quem não souber ou repetir acaba o copo"
 }

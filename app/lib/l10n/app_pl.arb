@@ -568,5 +568,7 @@
   "achievementDescription_easter_eggs": "Znajdź wszystkie siedem ukrytych jajek wielkanocnych.",
   "achievementEasterEgg": "Ukryte jajko wielkanocne",
   "supportLicenses": "Wyświetl licencje",
-  "drinkingRules": "Zasady picia alkoholu"
+  "drinkingRules": "Zasady picia alkoholu",
+  "frikiQuestionPenalty": "Kto nie potrafi podać kolejnego albo się powtórzy, dopija swój napój"
+
 }

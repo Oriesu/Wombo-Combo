@@ -9,7 +9,6 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 KEY = 'frikiQuestionPenalty'
-LABEL_DIR = 'catalog_labels'
 GENERATED = 'friki_question_penalties.dart'
 PLATFORMS = {'ios': 22, 'non_ios': 23}
 PENALTY_LINE = re.compile(
@@ -54,25 +53,24 @@ def read_json(path):
     return raw, json.loads(raw)
 
 
-def arb_path(folder, locale):
-    name = f'app_{"en" if locale == "en_world" else locale}.arb'
-    existing = folder / name
-    return existing if existing.exists() else folder / LABEL_DIR / f'app_{locale}.arb'
-
-
-def add_arb_value(raw, value):
-    updated, count = re.subn(r'\n}\s*\Z', lambda _: f',\n  "{KEY}": {json.dumps(value, ensure_ascii=False)}\n}}\n', raw)
-    if count != 1 or json.loads(updated)[KEY] != value:
-        raise ValueError('Could not insert ARB label safely')
-    expected = json.loads(raw)
-    expected[KEY] = value
-    if json.loads(updated) != expected:
-        raise ValueError('Unexpected ARB changes')
-    return updated
+def destination(locale, arbs):
+    if locale == 'en_world':
+        return 'en', KEY
+    if locale in arbs:
+        return locale, KEY
+    parts = locale.split('_')
+    for count in range(len(parts) - 1, 0, -1):
+        parent = '_'.join(parts[:count])
+        if parent in arbs:
+            return parent, f'{KEY}_{locale}'
+    # Zhuang has a regional interface ARB but no language-only ARB.
+    return ('za_CN' if locale == 'za' else 'en'), f'{KEY}_{locale}'
 
 
 def plan(root):
     folder = root / 'app/lib/l10n'
+    arbs = {p.stem[4:]: p for p in folder.glob('app_*.arb')}
+    additions = {}
     catalogs = {
         platform: {p.stem.removeprefix('game_data_'): p for p in
                    (root / f'app/assets/{platform}/i18n').glob('game_data_*.json')}
@@ -85,19 +83,11 @@ def plan(root):
     changes = {}
     migrated = 0
     for locale in sorted(locales):
-        arb = arb_path(folder, locale)
-        arb_locale = 'en' if locale == 'en_world' and arb.parent == folder else locale
-        if arb.exists():
-            arb_raw, arb_data = read_json(arb)
-        else:
-            arb_data = {'@@locale': arb_locale}
-            arb_raw = json.dumps(arb_data, ensure_ascii=False, indent=2) + '\n'
-        if arb_data.get('@@locale') != arb_locale:
-            raise ValueError(f'{arb}: incorrect locale')
-        if arb.parent == folder and (folder / LABEL_DIR / f'app_{locale}.arb').exists():
-            raise ValueError(f'{locale}: duplicate ARB paths')
+        tag, key = destination(locale, arbs)
+        arb = arbs[tag]
+        _, arb_data = read_json(arb)
         candidates = []
-        existing = arb_data.get(KEY)
+        existing = arb_data.get(key)
         if existing is not None:
             candidates.append(existing)
         rows = []
@@ -129,17 +119,20 @@ def plan(root):
             changes[path] = updated
             migrated += 1
         if existing is None:
-            changes[arb] = add_arb_value(arb_raw, value)
+            additions.setdefault(arb, {})[key] = value
         values[locale] = value
-    # The generated map contains only game-catalog locales, not UI-only locales.
-    for arb in [*folder.glob('app_*.arb'), *(folder / LABEL_DIR).glob('app_*.arb')]:
-        _, data = read_json(arb)
-        if KEY in data:
-            tag = arb.stem.removeprefix('app_')
-            if tag == 'en' and arb.parent == folder:
-                tag = 'en_world'
-            if tag not in values or arb != arb_path(folder, tag):
-                raise ValueError(f'{arb}: unexpected or duplicate label source')
+    expected = {destination(locale, arbs) for locale in locales}
+    for tag, arb in arbs.items():
+        raw, data = read_json(arb)
+        for key in data:
+            if (key == KEY or key.startswith(KEY + '_')) and (tag, key) not in expected:
+                raise ValueError(f'{arb}: unexpected penalty key {key}')
+        if arb in additions:
+            extra = json.dumps(additions[arb], ensure_ascii=False, indent=2)[1:-1]
+            updated = raw.rstrip().removesuffix('}').rstrip() + ',' + extra + '\n}\n'
+            if json.loads(updated) != {**data, **additions[arb]}:
+                raise ValueError(f'{arb}: unsafe ARB insertion')
+            changes[arb] = updated
     generated = folder / GENERATED
     expected_generated = render_labels(values)
     if not generated.exists() or generated.read_text(encoding='utf-8') != expected_generated:

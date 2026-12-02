@@ -567,5 +567,7 @@
   "achievementTitle_easter_eggs": "عید پاک: شکارچی تخم‌مرغ",
   "achievementDescription_easter_eggs": "هر هفت تخم‌مرغ پنهان عید پاک را پیدا کنید.",
   "achievementEasterEgg": "تخم‌مرغ پنهان عید پاک",
-  "supportLicenses": "مشاهده مجوزها"
+  "supportLicenses": "مشاهده مجوزها",
+  "frikiQuestionPenalty_fa_AF": "هر کسی چیزی یادش نیاد یا تکراری بگه، نوشیدنی‌اش را تموم می‌کند",
+  "frikiQuestionPenalty_fa_IR": "هرکی چیزی یادش نیاد یا تکراری بگه، لیوان مشروبش رو تموم می‌کنه"
 }

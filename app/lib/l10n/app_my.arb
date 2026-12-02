@@ -566,5 +566,7 @@
   "achievementTitle_easter_eggs": "အီစတာ: ဥရှာဖွေသူ",
   "achievementDescription_easter_eggs": "ဝှက်ထားသော အီစတာဥ ခုနစ်လုံးလုံးကို ရှာပါ။",
   "achievementEasterEgg": "ဝှက်ထားသော အီစတာဥ",
-  "supportLicenses": "လိုင်စင်များ ကြည့်ရန်"
+  "supportLicenses": "လိုင်စင်များ ကြည့်ရန်",
+  "frikiQuestionPenalty": "စဉ်းစားမရသူ ဒါမှမဟုတ် ထပ်ပြောမိသူ ကိုယ့်ခွက်ကိုကုန်အောင်သောက်။"
+
 }
