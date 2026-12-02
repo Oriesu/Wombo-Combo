@@ -278,9 +278,9 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                             gameLogic.start123Timer();
                           },
                           style: ElevatedButton.styleFrom(
-                            backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : const Color(0xFF00CCFF),
+                            backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : LightButtonTone.first.fill(context, const Color(0xFF00CCFF)),
                             foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground
-                              : AppEventPalette.onBlueText(Colors.white),
+                              : LightButtonTone.first.foreground(context, AppEventPalette.onBlueText(Colors.white)),
                             padding: EdgeInsets.symmetric(horizontal: metrics.padding(32), vertical: metrics.gap(16)),
                             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
                               side: AppEventPalette.isChristmas ? BorderSide(color: AppEventPalette.christmasInsetBorder) : BorderSide.none),

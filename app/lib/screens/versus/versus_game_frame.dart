@@ -129,8 +129,8 @@ class VersusGameFrame extends StatelessWidget {
                             },
                             style: ElevatedButton.styleFrom(
                               minimumSize: const Size(0, 50),
-                              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFF0066FF),
-                              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+                              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : (start != null ? LightButtonTone.first.fill(context, const Color(0xFF0066FF)) : const Color(0xFF0066FF)),
+                              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : (start != null ? LightButtonTone.first.foreground(context, Colors.white) : Colors.white),
                               shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(12),
                                 side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)

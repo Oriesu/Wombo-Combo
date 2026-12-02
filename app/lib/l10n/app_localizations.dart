@@ -288,6 +288,7 @@ class AppLocalizations {
   String get appearanceGreen => _appearanceText(10);
   String get appearanceBlue => _appearanceText(11);
   String get appearanceInvalidColor => _appearanceText(12);
+  String appearanceButton(int number) => _appearanceText(14).replaceAll('{n}', number.toString());
   String get appearanceApply => _appearanceText(13);
   String get drinkingRules => _text('drinkingRules');
   String get viewTeams => manageTeam;

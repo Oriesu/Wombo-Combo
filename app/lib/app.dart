@@ -213,10 +213,10 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
                     highContrast: appearance.effectiveHighContrast,
                     textScaler: LocaleTypography.textScalerFor(stableContext, _uiLocale)
                   ),
-                  child: HalloweenAnimationOverlay(
+                  child: LightButtonColors(child: HalloweenAnimationOverlay(
                     enabled: AppEventPalette.isHalloween,
                     child: child
-                  )
+                  ))
                 )
               )
             )

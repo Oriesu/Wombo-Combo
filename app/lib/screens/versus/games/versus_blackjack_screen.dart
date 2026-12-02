@@ -223,7 +223,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
     width: double.infinity,
     child: ElevatedButton(
       onPressed: action,
-      style: GameActionButton.versusStyle(context),
+      style: GameActionButton.versusStyle(context, player: _player),
       child: Text(label, textAlign: TextAlign.center, style: TextStyle(fontSize: LayoutMetrics.font(context, 16)))
     )
   );

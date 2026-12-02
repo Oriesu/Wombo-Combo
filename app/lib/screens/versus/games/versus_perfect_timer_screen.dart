@@ -140,8 +140,8 @@ class _PerfectTimerState extends State<VersusPerfectTimerScreen> {
                     onPressed: _press,
                     style: ElevatedButton.styleFrom(
                       backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context)
-                          : (running ? const Color(0xFFCC2748) : const Color(0xFF0066FF)),
-                      foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+                          : LightButtonTone.forPlayer(_player).fill(context, running ? const Color(0xFFCC2748) : const Color(0xFF0066FF)),
+                      foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(_player).foreground(context, Colors.white),
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(18),
                         side: BorderSide(

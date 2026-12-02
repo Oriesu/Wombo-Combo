@@ -645,8 +645,8 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                     _launchTeamVersus(teamChallenge);
                   },
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFF0066FF),
-                    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+                    backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
+                    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
                     minimumSize: const Size(120, 48),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(12),

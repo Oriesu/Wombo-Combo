@@ -234,8 +234,8 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
         onPressed: _flippingCard ? null : callback,
         style: ElevatedButton.styleFrom(
           minimumSize: const Size(0, 50),
-          backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFF18AADD),
-          foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+          backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.forPlayer(_turn).fill(context, const Color(0xFF18AADD)),
+          foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(_turn).foreground(context, Colors.white),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
             side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none)),
         child: Text(label, textAlign: TextAlign.center)

@@ -793,8 +793,8 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                             child: ElevatedButton(
                               onPressed: footerAction.onPressed,
                               style: ElevatedButton.styleFrom(
-                                backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : blue,
-                                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+                                backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, blue),
+                                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
                                 disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
                                   : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledRed
                                     : (christmasLight

@@ -921,12 +921,12 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
             child: ElevatedButton(
               onPressed: canSpin ? _girarRuleta : null,
               style: ElevatedButton.styleFrom(
-                backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFFFF00CC),
-                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+                backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF00CC)),
+                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.second.foreground(context, Colors.white),
                 disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
                   : christmasDark ? AppEventPalette.christmasDisabledRed
                   : (christmasLight ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0))
-                    : (AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFFFF00CC)).withValues(alpha: 0.3)),
+                    : (AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF00CC))).withValues(alpha: 0.3)),
                 disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
                   : christmasDark ? AppEventPalette.christmasDisabledOnRed
                   : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
@@ -956,13 +956,13 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
               });
             } : null,
             style: ElevatedButton.styleFrom(
-              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFFFF6600),
-              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF6600)),
+              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.second.foreground(context, Colors.white),
               disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
                 : christmasDark ? AppEventPalette.christmasDisabledRed
                   : (christmasLight ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0))
                     : (AppEventPalette.isSeasonal ? AppEventPalette.action(context).withValues(alpha: 0.28)
-                    : const Color(0xFFFF6600).withValues(alpha: 0.3))),
+                    : LightButtonTone.second.fill(context, const Color(0xFFFF6600)).withValues(alpha: 0.3))),
               disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
                 : christmasDark ? AppEventPalette.christmasDisabledOnRed
                   : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
@@ -984,13 +984,13 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
               });
             } : null,
             style: ElevatedButton.styleFrom(
-              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFF0066FF),
-              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
+              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
               disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
                 : christmasDark ? AppEventPalette.christmasDisabledRed
                   : (christmasLight ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0))
                     : (AppEventPalette.isSeasonal ? AppEventPalette.action(context).withValues(alpha: 0.28)
-                    : const Color(0xFF0066FF).withValues(alpha: 0.3))),
+                    : LightButtonTone.first.fill(context, const Color(0xFF0066FF)).withValues(alpha: 0.3))),
               disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
                 : christmasDark ? AppEventPalette.christmasDisabledOnRed
                   : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
@@ -1007,12 +1007,12 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
           child: ElevatedButton(
             onPressed: canSpin ? _girarRuleta : null,
             style: ElevatedButton.styleFrom(
-              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFFFF00CC),
-              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF00CC)),
+              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.second.foreground(context, Colors.white),
               disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
                 : christmasDark ? AppEventPalette.christmasDisabledRed
                   : (christmasLight ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0))
-                    : (AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFFFF00CC)).withValues(alpha: 0.3)),
+                    : (AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF00CC))).withValues(alpha: 0.3)),
               disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
                 : christmasDark ? AppEventPalette.christmasDisabledOnRed
                   : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
