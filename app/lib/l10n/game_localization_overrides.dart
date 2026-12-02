@@ -76,7 +76,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "انقل لاعبًا بين قائمتي سانتا للأطفال المطيعين والمشاغبين خلال عيد الميلاد.",
     "achievementTitle_easter_eggs": "عيد الفصح: صائد البيض",
     "achievementDescription_easter_eggs": "اعثر على البيضات السبع المخفية خلال عيد الفصح.",
-    "achievementEasterEgg": "بيضة فصح مخفية"
+    "achievementEasterEgg": "بيضة فصح مخفية",
+    "drinkingRules": "قواعد شرب الكحول"
   },
   "as": <String, String>{
     "achievementDescription_generic_all_played": "আঠোটা পাৰ্টি খেলৰ ধৰণেই খেলক।",
@@ -219,7 +220,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "বড়দিনে সান্তার ভালো ও দুষ্টু শিশুদের তালিকার মধ্যে একজন খেলোয়াড়কে স্থানান্তর করুন।",
     "achievementTitle_easter_eggs": "ইস্টার: ডিম শিকারি",
     "achievementDescription_easter_eggs": "ইস্টারের লুকানো সাতটি ডিম খুঁজে বের করুন।",
-    "achievementEasterEgg": "লুকানো ইস্টার ডিম"
+    "achievementEasterEgg": "লুকানো ইস্টার ডিম",
+    "drinkingRules": "মদ্যপানের নিয়ম"
   },
   "bs": <String, String>{
     "achievementDescription_generic_all_played": "Igraj svih osam načina igre za zabavu.",
@@ -824,7 +826,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "क्रिसमस में किसी खिलाड़ी को सांता की अच्छे और शरारती बच्चों की सूचियों के बीच बदलें।",
     "achievementTitle_easter_eggs": "ईस्टर: अंडों की तलाश",
     "achievementDescription_easter_eggs": "ईस्टर में छिपे सातों अंडे खोजें।",
-    "achievementEasterEgg": "छिपा हुआ ईस्टर अंडा"
+    "achievementEasterEgg": "छिपा हुआ ईस्टर अंडा",
+    "drinkingRules": "शराब पीने के नियम"
   },
   "hr": <String, String>{
     "achievementDescription_generic_all_played": "Odigraj svih osam načina igre za zabavu.",
@@ -959,7 +962,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Pindahkan seorang pemain antara daftar anak baik dan nakal milik Sinterklas selama Natal.",
     "achievementTitle_easter_eggs": "Paskah: Pemburu telur",
     "achievementDescription_easter_eggs": "Temukan tujuh telur tersembunyi selama Paskah.",
-    "achievementEasterEgg": "Telur Paskah tersembunyi"
+    "achievementEasterEgg": "Telur Paskah tersembunyi",
+    "drinkingRules": "Aturan minum alkohol"
   },
   "ig": <String, String>{
     "achievementDescription_generic_all_played": "Gwuo ụdị egwuregwu oriri asatọ ahụ niile.",
