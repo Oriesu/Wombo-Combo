@@ -20,6 +20,7 @@ import 'top_bar/audio/app_audio_controller.dart';
 import 'top_bar/audio/app_volume_controller.dart';
 import 'top_bar/consent.dart';
 import 'top_bar/dark_mode/app_dark_mode_controller.dart';
+import 'top_bar/appearance/app_drinking_rules_controller.dart';
 
 Future<void> startNativeApp({bool iosBuild = false, Future<void> Function()? checkUpdates}) async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -88,6 +89,7 @@ Future<void> _initializeAndRunApp({required bool iosBuild, Future<void> Function
   await GameData.loadForLocale(initialActiveLocale);
 
   await AppDarkModeController.instance.initialize();
+  await AppDrinkingRulesController.instance.initialize();
   await AppEventThemeController.instance.initialize();
   await GameHomeWidgets.initialize();
   await AchievementService.instance.initialize();
@@ -156,6 +158,7 @@ class NativeAppRuntime extends AppRuntime {
   void attach(bool Function() isMounted, Future<void> Function() refreshLocale) {
     _isMounted = isMounted;
     AdMobConsentManager.instance.addListener(_handleConsentChanged);
+    AppDrinkingRulesController.instance.addListener(appearanceChanged);
     AppActionBridge.setFeatureHandler(_handleAppActionFeature);
     unawaited(refreshLocale());
     WidgetsBinding.instance.addPostFrameCallback((_) async {
@@ -168,6 +171,7 @@ class NativeAppRuntime extends AppRuntime {
   void dispose() {
     AppActionBridge.setFeatureHandler(null);
     AdMobConsentManager.instance.removeListener(_handleConsentChanged);
+    AppDrinkingRulesController.instance.removeListener(appearanceChanged);
   }
 
   @override

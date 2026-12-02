@@ -290,12 +290,16 @@ class OneTwoThreeWidgetProvider : HomeWidgetProvider() {
         }
     }
 
+    private fun failureText(context: Context, widgetData: SharedPreferences): String =
+        LocaleSyncManager.localizedString(
+            context,
+            if (widgetData.getBoolean("app_drinking_rules_enabled_v1", true))
+                R.string.drink_for_each_missing else R.string.time_up,
+        )
+
     private fun showFailureMessage(context: Context, widgetId: Int) {
         val widgetData = HomeWidgetPlugin.getData(context)
-        val text = LocaleSyncManager.localizedString(
-            context,
-            R.string.drink_for_each_missing,
-        )
+        val text = failureText(context, widgetData)
         statePrefs(context).edit()
             .putBoolean(stateKey(widgetId, KEY_SHOWING_FAILURE), true)
             .apply()
@@ -329,10 +333,7 @@ class OneTwoThreeWidgetProvider : HomeWidgetProvider() {
         val state = statePrefs(context)
 
         if (state.getBoolean(stateKey(widgetId, KEY_SHOWING_FAILURE), false)) {
-            return LocaleSyncManager.localizedString(
-                context,
-                R.string.drink_for_each_missing,
-            )
+            return failureText(context, widgetData)
         }
 
         val challengeIndex = state.getInt(

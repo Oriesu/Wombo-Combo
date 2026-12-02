@@ -198,7 +198,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> {
                   visible: logic.showDiceOverlay,
                   title: logic.diceOverlayTitle,
                   content: logic.diceOverlayContent,
-                  explanation: logic.diceOverlayExplanation,
+                  explanation: logic.visibleDiceOverlayExplanation,
                   playerName: logic.diceOverlayPlayerName,
                   playerPosition: logic.diceOverlayPlayerPosition,
                   playerIndex: logic.currentPlayerIndex
@@ -234,9 +234,9 @@ class _WomboComboScreenState extends State<WomboComboScreen> {
                 ),
                 builder: (context, state, _) => state.visible ? _build123TimerOverlay(context.read<WomboComboLogic>()) : const SizedBox.shrink()
               ),
-            Selector<WomboComboLogic, bool>(
-              selector: (_, logic) => logic.showTimeoutMessage,
-              builder: (context, visible, _) => visible ? _buildTimeoutMessage(
+            Selector<WomboComboLogic, ({bool visible, bool drinkingRules})>(
+              selector: (_, logic) => (visible: logic.showTimeoutMessage, drinkingRules: logic.showDrinkingRules),
+              builder: (context, state, _) => state.visible ? _buildTimeoutMessage(
                 context,
                 context.read<WomboComboLogic>()
               ) : const SizedBox.shrink()

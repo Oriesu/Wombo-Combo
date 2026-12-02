@@ -13,6 +13,7 @@ const List<String> _widgetArbKeys = <String>[
   'game321Drink',
   'gameDrinkRoulette',
   'drinkForEachMissing',
+  'timeUp',
   'homeWidgetFirstLaunch'
 ];
 

@@ -567,5 +567,6 @@
   "achievementTitle_easter_eggs": "Pasxa: Yumurta ovçusu",
   "achievementDescription_easter_eggs": "Pasxada gizlədilmiş yeddi yumurtanı tap.",
   "achievementEasterEgg": "Gizli Pasxa yumurtası",
-  "supportLicenses": "Lisenziyalara bax"
+  "supportLicenses": "Lisenziyalara bax",
+  "frikiQuestionPenalty": "Heç nə tapa bilməyən və ya deyiləni təkrarlayan içkisini bitirir"
 }

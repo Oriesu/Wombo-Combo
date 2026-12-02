@@ -76,7 +76,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "انقل لاعبًا بين قائمتي سانتا للأطفال المطيعين والمشاغبين خلال عيد الميلاد.",
     "achievementTitle_easter_eggs": "عيد الفصح: صائد البيض",
     "achievementDescription_easter_eggs": "اعثر على البيضات السبع المخفية خلال عيد الفصح.",
-    "achievementEasterEgg": "بيضة فصح مخفية"
+    "achievementEasterEgg": "بيضة فصح مخفية",
+    "drinkingRules": "قواعد شرب الكحول"
   },
   "as": <String, String>{
     "achievementDescription_generic_all_played": "আঠোটা পাৰ্টি খেলৰ ধৰণেই খেলক।",
@@ -219,7 +220,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "বড়দিনে সান্তার ভালো ও দুষ্টু শিশুদের তালিকার মধ্যে একজন খেলোয়াড়কে স্থানান্তর করুন।",
     "achievementTitle_easter_eggs": "ইস্টার: ডিম শিকারি",
     "achievementDescription_easter_eggs": "ইস্টারের লুকানো সাতটি ডিম খুঁজে বের করুন।",
-    "achievementEasterEgg": "লুকানো ইস্টার ডিম"
+    "achievementEasterEgg": "লুকানো ইস্টার ডিম",
+    "drinkingRules": "মদ্যপানের নিয়ম"
   },
   "bs": <String, String>{
     "achievementDescription_generic_all_played": "Igraj svih osam načina igre za zabavu.",
@@ -269,7 +271,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Canvia un jugador entre les llistes dels nens bons i dolents del Pare Noel durant Nadal.",
     "achievementTitle_easter_eggs": "Pasqua: Caçador d'ous",
     "achievementDescription_easter_eggs": "Troba els set ous amagats durant Pasqua.",
-    "achievementEasterEgg": "Ou de Pasqua amagat"
+    "achievementEasterEgg": "Ou de Pasqua amagat",
+    "drinkingRules": "Regles de beure"
   },
   "chr": <String, String>{
     "achievementDescription_generic_all_played": "ᎾᏂᎥ ᏧᏁᎳ ᏗᏁᏟᏴᏍᏗ ᎯᏁᏟᏴ."
@@ -376,7 +379,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
       "Wechsle mit einem Spieler während Weihnachten zwischen den Listen der braven und unartigen Kinder des Weihnachtsmanns.",
     "achievementTitle_easter_eggs": "Ostern: Eiersuche",
     "achievementDescription_easter_eggs": "Finde alle sieben versteckten Ostereier.",
-    "achievementEasterEgg": "Verstecktes Osterei"
+    "achievementEasterEgg": "Verstecktes Osterei",
+    "drinkingRules": "Trinkregeln"
   },
   "dsb": <String, String>{
     "achievementDescription_generic_all_played": "Grajśo wšykne wósym powšykne grajowe modusy."
@@ -509,7 +513,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Aldatu jokalari bat Olentzeroren haur onen eta bihurrien zerrenden artean Gabonetan.",
     "achievementTitle_easter_eggs": "Pazkoa: Arrautza bila",
     "achievementDescription_easter_eggs": "Aurkitu Pazkoan ezkutatutako zazpi arrautzak.",
-    "achievementEasterEgg": "Ezkutatutako Pazko arrautza"
+    "achievementEasterEgg": "Ezkutatutako Pazko arrautza",
+    "drinkingRules": "Edateko arauak"
   },
   "fa": <String, String>{
     "achievementDescription_generic_all_played": "هر هشت حالت بازی دورهمی را بازی کنید.",
@@ -637,7 +642,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
       "Faites passer un joueur de la liste des enfants sages à celle des enfants désobéissants du père Noël, ou inversement.",
     "achievementTitle_easter_eggs": "Pâques : Chasse aux œufs",
     "achievementDescription_easter_eggs": "Trouvez les sept œufs cachés pendant Pâques.",
-    "achievementEasterEgg": "Œuf de Pâques caché"
+    "achievementEasterEgg": "Œuf de Pâques caché",
+    "drinkingRules": "Règles de consommation d’alcool"
   },
   "ga": <String, String>{
     "achievementDescription_generic_all_played": "Imir na hocht mód cóisire ar fad.",
@@ -715,7 +721,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Cambia un xogador entre as listas dos nenos bos e malos de Papá Noel durante o Nadal.",
     "achievementTitle_easter_eggs": "Pascua: Caza de ovos",
     "achievementDescription_easter_eggs": "Atopa os sete ovos agochados durante a Pascua.",
-    "achievementEasterEgg": "Ovo de Pascua agochado"
+    "achievementEasterEgg": "Ovo de Pascua agochado",
+    "drinkingRules": "Regras de beber"
   },
   "gn": <String, String>{
     "achievementDescription_generic_all_played": "Embopu opa umi poapy modo genérico."
@@ -819,7 +826,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "क्रिसमस में किसी खिलाड़ी को सांता की अच्छे और शरारती बच्चों की सूचियों के बीच बदलें।",
     "achievementTitle_easter_eggs": "ईस्टर: अंडों की तलाश",
     "achievementDescription_easter_eggs": "ईस्टर में छिपे सातों अंडे खोजें।",
-    "achievementEasterEgg": "छिपा हुआ ईस्टर अंडा"
+    "achievementEasterEgg": "छिपा हुआ ईस्टर अंडा",
+    "drinkingRules": "शराब पीने के नियम"
   },
   "hr": <String, String>{
     "achievementDescription_generic_all_played": "Odigraj svih osam načina igre za zabavu.",
@@ -954,7 +962,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Pindahkan seorang pemain antara daftar anak baik dan nakal milik Sinterklas selama Natal.",
     "achievementTitle_easter_eggs": "Paskah: Pemburu telur",
     "achievementDescription_easter_eggs": "Temukan tujuh telur tersembunyi selama Paskah.",
-    "achievementEasterEgg": "Telur Paskah tersembunyi"
+    "achievementEasterEgg": "Telur Paskah tersembunyi",
+    "drinkingRules": "Aturan minum alkohol"
   },
   "ig": <String, String>{
     "achievementDescription_generic_all_played": "Gwuo ụdị egwuregwu oriri asatọ ahụ niile.",
@@ -1030,7 +1039,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Sposta un giocatore tra le liste dei bambini buoni e cattivi di Babbo Natale durante Natale.",
     "achievementTitle_easter_eggs": "Pasqua: Caccia alle uova",
     "achievementDescription_easter_eggs": "Trova tutte e sette le uova nascoste durante Pasqua.",
-    "achievementEasterEgg": "Uovo di Pasqua nascosto"
+    "achievementEasterEgg": "Uovo di Pasqua nascosto",
+    "drinkingRules": "Regole per bere"
   },
   "ja": <String, String>{
     "achievementDescription_generic_all_played": "パーティーの8つのモードをすべてプレイする。",
@@ -1055,7 +1065,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "クリスマス期間中、サンタの良い子と悪い子のリストの間でプレイヤーを移動する。",
     "achievementTitle_easter_eggs": "イースター：エッグハンター",
     "achievementDescription_easter_eggs": "イースター期間中に隠された7個の卵をすべて見つける。",
-    "achievementEasterEgg": "隠されたイースターエッグ"
+    "achievementEasterEgg": "隠されたイースターエッグ",
+    "drinkingRules": "飲酒ルール"
   },
   "jv": <String, String>{
     "achievementDescription_generic_all_played": "Dolanan kabeh wolung mode pesta.",
@@ -1214,7 +1225,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "크리스마스 기간에 산타의 착한 아이와 말썽꾸러기 명단 사이에서 플레이어를 옮기세요.",
     "achievementTitle_easter_eggs": "부활절: 달걀 사냥꾼",
     "achievementDescription_easter_eggs": "부활절에 숨겨진 달걀 일곱 개를 모두 찾으세요.",
-    "achievementEasterEgg": "숨겨진 부활절 달걀"
+    "achievementEasterEgg": "숨겨진 부활절 달걀",
+    "drinkingRules": "음주 규칙"
   },
   "kok": <String, String>{
     "achievementDescription_generic_all_played": "सगले आठ जेनेरिक मोड खेळात."
@@ -1580,7 +1592,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
       "Verplaats tijdens Kerstmis een speler tussen de lijst met brave en stoute kinderen van de kerstman.",
     "achievementTitle_easter_eggs": "Pasen: Eierenjacht",
     "achievementDescription_easter_eggs": "Vind alle zeven verborgen paaseieren.",
-    "achievementEasterEgg": "Verborgen paasei"
+    "achievementEasterEgg": "Verborgen paasei",
+    "drinkingRules": "Drinkregels"
   },
   "nn": <String, String>{
     "achievementDescription_generic_all_played": "Spel alle åtte festspelmodusane.",
@@ -1730,7 +1743,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "W święta przenieś gracza między listami grzecznych i niegrzecznych dzieci Świętego Mikołaja.",
     "achievementTitle_easter_eggs": "Wielkanoc: Łowca jajek",
     "achievementDescription_easter_eggs": "Znajdź wszystkie siedem ukrytych jajek wielkanocnych.",
-    "achievementEasterEgg": "Ukryte jajko wielkanocne"
+    "achievementEasterEgg": "Ukryte jajko wielkanocne",
+    "drinkingRules": "Zasady picia alkoholu"
   },
   "ps": <String, String>{
     "achievementDescription_generic_all_played": "د مېلې ټولې اته لوبیزې بڼې ولوبوئ.",
@@ -1780,7 +1794,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Muda um jogador entre as listas dos meninos bem e mal comportados do Pai Natal durante o Natal.",
     "achievementTitle_easter_eggs": "Páscoa: Caça aos ovos",
     "achievementDescription_easter_eggs": "Encontra os sete ovos escondidos durante a Páscoa.",
-    "achievementEasterEgg": "Ovo de Páscoa escondido"
+    "achievementEasterEgg": "Ovo de Páscoa escondido",
+    "drinkingRules": "Regras de consumo de álcool"
   },
   "pt_BR": <String, String>{
     "achievementTitle_generic_impostor_played": "Impostor: Sob suspeita",
@@ -1865,7 +1880,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
       "На Рождество переведите игрока из списка послушных детей Санты в список непослушных или наоборот.",
     "achievementTitle_easter_eggs": "Пасха: Охотник за яйцами",
     "achievementDescription_easter_eggs": "Найдите все семь спрятанных пасхальных яиц.",
-    "achievementEasterEgg": "Спрятанное пасхальное яйцо"
+    "achievementEasterEgg": "Спрятанное пасхальное яйцо",
+    "drinkingRules": "Правила употребления алкоголя"
   },
   "rw": <String, String>{
     "achievementDescription_generic_all_played": "Kina uburyo umunani bwose bw'imikino y'ibirori.",
@@ -2321,7 +2337,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Noel'de bir oyuncuyu Noel Baba'nın uslu ve yaramaz çocuk listeleri arasında değiştir.",
     "achievementTitle_easter_eggs": "Paskalya: Yumurta avcısı",
     "achievementDescription_easter_eggs": "Paskalya'da saklanan yedi yumurtayı bul.",
-    "achievementEasterEgg": "Saklı Paskalya yumurtası"
+    "achievementEasterEgg": "Saklı Paskalya yumurtası",
+    "drinkingRules": "İçki kuralları"
   },
   "uk": <String, String>{
     "achievementDescription_generic_all_played": "Зіграйте в усі вісім режимів для компанії.",
@@ -2346,7 +2363,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "На Різдво переведіть гравця зі списку чемних дітей Санти до списку нечемних або навпаки.",
     "achievementTitle_easter_eggs": "Великдень: Полювання на яйця",
     "achievementDescription_easter_eggs": "Знайдіть усі сім захованих великодніх яєць.",
-    "achievementEasterEgg": "Заховане великоднє яйце"
+    "achievementEasterEgg": "Заховане великоднє яйце",
+    "drinkingRules": "Правила вживання алкоголю"
   },
   "ur": <String, String>{
     "achievementDescription_generic_all_played": "پارٹی کے تمام آٹھ کھیلوں کے طریقے کھیلیں۔",
@@ -2499,7 +2517,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "圣诞节期间，将一名玩家在圣诞老人的乖孩子与淘气孩子名单之间调换。",
     "achievementTitle_easter_eggs": "复活节：彩蛋猎人",
     "achievementDescription_easter_eggs": "找到复活节期间藏起来的七枚彩蛋。",
-    "achievementEasterEgg": "隐藏的复活节彩蛋"
+    "achievementEasterEgg": "隐藏的复活节彩蛋",
+    "drinkingRules": "饮酒规则"
   },
   "zh_Hant": <String, String>{
     "achievementDescription_generic_all_played": "體驗全部八種派對遊戲模式。",
@@ -2524,7 +2543,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "聖誕節期間，將一名玩家在聖誕老人的乖孩子與調皮孩子名單之間調換。",
     "achievementTitle_easter_eggs": "復活節：彩蛋獵人",
     "achievementDescription_easter_eggs": "找到復活節期間藏起來的七枚彩蛋。",
-    "achievementEasterEgg": "隱藏的復活節彩蛋"
+    "achievementEasterEgg": "隱藏的復活節彩蛋",
+    "drinkingRules": "飲酒規則"
   },
   "zu": <String, String>{
     "achievementDescription_generic_all_played": "Dlala zonke izinhlobo eziyisishiyagalombili zemidlalo yephathi.",

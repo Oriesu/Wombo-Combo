@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart';
 import '../../common/screen_components.dart';
 
 import '../../top_bar/audio/app_audio_controller.dart';
+import '../../top_bar/appearance/app_drinking_rules_controller.dart';
 import '../../data/game_data.dart';
 import '../../data/prompt_pool_repository.dart';
 import '../../achievements/achievement_service.dart';
@@ -140,7 +141,20 @@ class WomboComboLogic extends ChangeNotifier {
     _players = List<String>.unmodifiable(players);
     _contentLocale = GameData.loadedLocale;
     _playerPositions = List<int>.unmodifiable(List<int>.filled(_players.length, 1));
+    AppDrinkingRulesController.instance.addListener(_onDrinkingRulesChanged);
   }
+
+  bool get showDrinkingRules => AppDrinkingRulesController.instance.enabled;
+
+  static bool hasOptionalDrinkingLabel(BoardCellType? type) => const <BoardCellType>{
+    BoardCellType.yoNunca, BoardCellType.geek, BoardCellType.mostLikely,
+    BoardCellType.preference, BoardCellType.oneTwoThree
+  }.contains(type);
+
+  String get visibleDiceOverlayExplanation =>
+      !showDrinkingRules && hasOptionalDrinkingLabel(_activeCellType) ? '' : diceOverlayExplanation;
+
+  void _onDrinkingRulesChanged() => notifyListeners();
 
   List<String> get players => _players;
   List<BoardCell> get boardConfig => _boardConfig;
@@ -157,6 +171,7 @@ class WomboComboLogic extends ChangeNotifier {
   @override
   void dispose() {
     _disposed = true;
+    AppDrinkingRulesController.instance.removeListener(_onDrinkingRulesChanged);
     timer123Interval?.cancel();
     _diceRollTimer?.cancel();
     _diceButtonTimer?.cancel();
@@ -275,7 +290,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.geek:
         title = _l10n.cellGeekQuestionTitle;
-      explanation = _l10n.everyoneAnswers;
+      explanation = _l10n.frikiQuestionPenaltyFor(GameData.loadedLocale) ?? GameData.frikiQuestionPenalty ?? _l10n.everyoneAnswers;
       break;
       case BoardCellType.mostLikely:
         title = _l10n.gameMostLikely;
@@ -507,7 +522,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.geek:
         content = await _getPrompt(PromptPoolKeys.frikiQuestions, GameData.frikiQuestions);
-      showDiceOverlayContent(title: _l10n.cellGeekQuestionTitle, content: content, explanation: _l10n.everyoneAnswers, playerName: currentPlayer);
+      showDiceOverlayContent(title: _l10n.cellGeekQuestionTitle, content: content, explanation: _l10n.frikiQuestionPenaltyFor(GameData.loadedLocale) ?? GameData.frikiQuestionPenalty ?? _l10n.everyoneAnswers, playerName: currentPlayer);
       break;
       case BoardCellType.mostLikely:
         content = await _getPrompt(PromptPoolKeys.quienMasProbableFrases, GameData.quienMasProbableFrases);

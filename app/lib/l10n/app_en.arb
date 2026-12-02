@@ -583,5 +583,7 @@
   "achievementTitle_easter_eggs": "Easter: Egg Hunter",
   "achievementDescription_easter_eggs": "Find all seven hidden eggs during Easter.",
   "achievementEasterEgg": "Hidden Easter egg",
-  "supportLicenses": "View licenses"
+  "supportLicenses": "View licenses",
+  "frikiQuestionPenalty": "Anyone who cannot think of one or repeats one finishes their drink",
+  "drinkingRules": "Drinking rules"
 }

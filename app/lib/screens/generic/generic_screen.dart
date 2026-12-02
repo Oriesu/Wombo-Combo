@@ -8,6 +8,7 @@ import 'generic_logic.dart';
 import 'generic_layout_metrics.dart';
 import '../../common/layout_metrics.dart';
 import '../../top_bar/audio/app_audio_controller.dart';
+import '../../top_bar/appearance/app_drinking_rules_controller.dart';
 import '../../data/game_data.dart';
 import '../../data/prompt_pool_repository.dart';
 import '../../achievements/achievement_catalog.dart';
@@ -54,6 +55,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> {
   bool get _isTruthDare => widget.game == SimplePromptGame.verdadReto;
   bool get _isOneTwoThree => widget.game == SimplePromptGame.oneTwoThree;
   bool get _isTeams => widget.game == SimplePromptGame.equipos;
+  bool get _showDrinkingRules => AppDrinkingRulesController.instance.enabled;
   bool get _hasPlayers => widget.players.length >= 2;
   bool get _canViewTeams => _isTeams && widget.players.length >= 3;
   bool get _isTruth => logic.currentSourceKey == _truthPool;
@@ -74,6 +76,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> {
   @override
   void initState() {
     super.initState();
+    AppDrinkingRulesController.instance.addListener(_onDrinkingRulesChanged);
     logic = PromptGameLogic(
       sources: _isTruthDare ? {
         _truthPool: () => GameData.verdades,
@@ -94,6 +97,10 @@ class SimplePromptScreenState extends State<SimplePromptScreen> {
         logic.prepareTimer();
       }
     }
+  }
+
+  void _onDrinkingRulesChanged() {
+    if (mounted) setState(() {});
   }
 
   void _onTimerChanged(int timeLeft) {
@@ -655,7 +662,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> {
                   )
                 )
               ],
-              if (!_isTruthDare && !_isTeams) ...[
+              if (!_isTruthDare && !_isTeams && _showDrinkingRules) ...[
                 SizedBox(height: maxPromptHeight * 0.05),
                 Container(
                   padding: EdgeInsets.symmetric(horizontal: contentWidth * 0.047, vertical: maxPromptHeight * 0.023),
@@ -1074,6 +1081,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> {
 
   @override
   void dispose() {
+    AppDrinkingRulesController.instance.removeListener(_onDrinkingRulesChanged);
     logic.dispose();
     super.dispose();
   }
