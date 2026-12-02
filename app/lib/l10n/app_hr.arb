@@ -567,5 +567,6 @@
   "achievementTitle_easter_eggs": "Uskrs: Lovac na jaja",
   "achievementDescription_easter_eggs": "Pronađi svih sedam skrivenih uskrsnih jaja.",
   "achievementEasterEgg": "Skriveno uskrsno jaje",
-  "supportLicenses": "Prikaži licence"
+  "supportLicenses": "Prikaži licence",
+  "frikiQuestionPenalty": "Tko ne zna dalje ili ponovi nešto, ispija čašu"
 }
