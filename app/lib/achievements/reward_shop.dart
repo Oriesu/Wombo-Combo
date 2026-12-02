@@ -2,9 +2,9 @@ import '../common/event_theme.dart';
 
 abstract final class RewardShop {
   static const manual = 'manualIcons', wheel = 'fortuneWheel', links = 'linkedPlayers';
-  static const starters = ['aguardiente', 'amaretto-sour', 'anis', 'cerveza-negra', 'champagne'];
+  static const starters = ['ice', 'glass', 'soda', 'wine-bottle', 'phone'];
   static const drinks = [
-    ...starters,
+    'aguardiente', 'amaretto-sour', 'anis', 'cerveza-negra', 'champagne',
     'conac',
     'gin-tonic',
     'mojito',
@@ -24,7 +24,7 @@ abstract final class RewardShop {
     'dart': 'dardo', 'billiards': 'villar'
   };
   static const _eventImages = {'pumpkin': 'calabaza', 'gift': 'santa', 'bunny': 'pascua'};
-  static final permanent = List<String>.unmodifiable([...drinks, ..._addedPermanent.keys]);
+  static final permanent = List<String>.unmodifiable({...starters, ...drinks, ..._addedPermanent.keys});
   static final seasonal = List<String>.unmodifiable(_eventImages.keys);
   static const legacyEggs = {'egg1', 'egg2', 'egg3', 'egg4', 'egg5', 'egg6', 'egg7'};
   static final images = List<String>.unmodifiable([...permanent, ...seasonal]);

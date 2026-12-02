@@ -22,6 +22,10 @@ void main() {
   });
 
   test('shop prices and seasons apply to every image and mechanic', () {
+    expect(RewardShop.starters.map(RewardShop.image), [
+      for (final name in ['hielo', 'vaso', 'botella', 'wine-bottle', 'movil']) 'assets/players/$name.webp'
+    ]);
+    expect(RewardShop.permanent.take(5), orderedEquals(RewardShop.starters));
     expect(RewardShop.permanent.length, 31);
     expect(RewardShop.seasonal.length, 3);
     for (final id in RewardShop.permanent) {
