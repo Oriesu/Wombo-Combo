@@ -8,6 +8,7 @@ import '../l10n/system_locale.dart';
 import 'event_theme.dart';
 import 'platform_configuration.dart';
 import '../top_bar/dark_mode/app_dark_mode_controller.dart';
+import '../top_bar/appearance/app_drinking_rules_controller.dart';
 
 class GameHomeWidgets {
   GameHomeWidgets._();
@@ -34,6 +35,7 @@ class GameHomeWidgets {
       await _safe(() => HomeWidget.saveWidgetData<bool>(AppEventThemeController.eventsKey, events.eventsEnabled));
       await _safe(() => HomeWidget.saveWidgetData<String>(AppEventThemeController.colorKey, events.lightColor.toARGB32().toRadixString(16)));
       await _safe(() => HomeWidget.saveWidgetData<bool>(AppDarkModeController.storageKey, mode.enabled));
+      await _safe(() => HomeWidget.saveWidgetData<bool>(AppDrinkingRulesController.storageKey, AppDrinkingRulesController.instance.enabled));
       await refreshAll();
     }).catchError((Object _) {});
     return _appearanceQueue;

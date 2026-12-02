@@ -144,7 +144,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                           )
                         ),
 
-                        if (gameLogic.diceOverlayExplanation.isNotEmpty) ...[
+                        if (gameLogic.visibleDiceOverlayExplanation.isNotEmpty) ...[
                           SizedBox(height: metrics.gap(20)),
                           Container(
                             width: double.infinity,
@@ -154,7 +154,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                               regularOutline: const Color(0xFF00CC55).withValues(alpha: 0.3)
                             ),
                             child: Text(
-                              gameLogic.diceOverlayExplanation,
+                              gameLogic.visibleDiceOverlayExplanation,
                               style: TextStyle(
                                 fontSize: metrics.font(19.2, minimum: 10),
                                 color: AppEventPalette.christmasInvertedStyle
@@ -384,8 +384,9 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                   ),
                   textAlign: TextAlign.center
                 ),
-                SizedBox(height: metrics.gap(10)),
-                Text(
+                if (gameLogic.showDrinkingRules) ...[
+                  SizedBox(height: metrics.gap(10)),
+                  Text(
                   context.l10n.drinkForEachMissing,
                   style: TextStyle(
                     fontSize: metrics.font(16, minimum: 10),
@@ -394,7 +395,8 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                     height: 1.35
                   ),
                   textAlign: TextAlign.center
-                ),
+                  )
+                ],
                 SizedBox(height: metrics.gap(22)),
                 ElevatedButton(
                   onPressed: () {

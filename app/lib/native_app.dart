@@ -158,6 +158,7 @@ class NativeAppRuntime extends AppRuntime {
   void attach(bool Function() isMounted, Future<void> Function() refreshLocale) {
     _isMounted = isMounted;
     AdMobConsentManager.instance.addListener(_handleConsentChanged);
+    AppDrinkingRulesController.instance.addListener(appearanceChanged);
     AppActionBridge.setFeatureHandler(_handleAppActionFeature);
     unawaited(refreshLocale());
     WidgetsBinding.instance.addPostFrameCallback((_) async {
@@ -170,6 +171,7 @@ class NativeAppRuntime extends AppRuntime {
   void dispose() {
     AppActionBridge.setFeatureHandler(null);
     AdMobConsentManager.instance.removeListener(_handleConsentChanged);
+    AppDrinkingRulesController.instance.removeListener(appearanceChanged);
   }
 
   @override
