@@ -101,7 +101,9 @@ def application_assets(platform):
     if (folder / "assets").exists() or (folder / "assets").is_symlink():
         raise ValueError(f"Unexpected individual asset directory: {folder}")
     spec = (folder / "pubspec.yaml").read_text(encoding="utf-8")
-    if re.search(r"(?m)^  assets:", spec):
+    local_entries = asset_entries(folder / "pubspec.yaml") if re.search(r"(?m)^  assets:", spec) else []
+    allowed = {"licenses/noto/"} if platform == "web" else set()
+    if set(local_entries) - allowed:
         raise ValueError(f"Application assets must come from local packages: {folder}")
     declared = dict(re.findall(r"(?m)^  (wombo_combo_assets\w*):\s*\n    path: (\S+)", spec))
     if set(declared) != SELECTIONS[platform]:

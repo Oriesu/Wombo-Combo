@@ -117,7 +117,6 @@ class _ShopScreen extends StatelessWidget {
 
   String imageName(BuildContext context, String id) {
     if (RewardShop.drinks.contains(id)) return id.replaceAll('-', ' ');
-    if (id.startsWith('egg')) return '${context.l10n.shopText("egg")} ${id.substring(3)}';
     return context.l10n.shopText(id);
   }
 }

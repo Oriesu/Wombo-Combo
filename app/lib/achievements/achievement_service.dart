@@ -36,7 +36,14 @@ class AchievementService extends ChangeNotifier {
   static const _reviewCreditKey = 'achievement_review_credit_v1';
   static const _reviewCredit = 1000;
   static const _playKey = 'achievement_play_ms_v1';
-  Map<String, dynamic> get _shop => jsonDecode(_prefs?.getString(_shopKey) ?? '{}') as Map<String, dynamic>;
+  Map<String, dynamic> get _shop {
+    final purchases = jsonDecode(_prefs?.getString(_shopKey) ?? '{}') as Map<String, dynamic>;
+    for (final id in RewardShop.legacyEggs) {
+      final paid = purchases.remove(id);
+      if (paid is int) purchases['bunny'] = (purchases['bunny'] as int? ?? 0) + paid;
+    }
+    return purchases;
+  }
   bool owns(String id) => RewardShop.starters.contains(id) || _shop.containsKey(id);
   List<String> get ownedImages {
     final purchased = _shop;
@@ -44,7 +51,8 @@ class AchievementService extends ChangeNotifier {
   }
   String imageFor(String name, int index) {
     final icons = ownedImages;
-    final chosen = _prefs?.getString('avatar:$name');
+    final saved = _prefs?.getString('avatar:$name');
+    final chosen = RewardShop.legacyEggs.contains(saved) ? 'bunny' : saved;
     return RewardShop.image(chosen != null && icons.contains(chosen) ? chosen : icons[index % icons.length]);
   }
   Future<void> selectIcon(String player, String id) => _enqueue(() async {

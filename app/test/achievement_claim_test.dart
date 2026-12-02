@@ -22,8 +22,8 @@ void main() {
   });
 
   test('shop prices and seasons apply to every image and mechanic', () {
-    expect(RewardShop.permanent.length, 28);
-    expect(RewardShop.seasonal.length, 9);
+    expect(RewardShop.permanent.length, 31);
+    expect(RewardShop.seasonal.length, 3);
     for (final id in RewardShop.permanent) {
       expect(RewardShop.price(id), RewardShop.starters.contains(id) ? 0 : 15);
     }
@@ -33,7 +33,7 @@ void main() {
     }
     expect(RewardShop.available('gift', DateTime(2026, 12, 25)), isTrue);
     expect(RewardShop.available('pumpkin', DateTime(2026, 10, 31)), isTrue);
-    expect(RewardShop.available('egg7', DateTime(2026, 4, 5)), isTrue);
+    expect(RewardShop.available('bunny', DateTime(2026, 4, 5)), isTrue);
     expect(RewardShop.mechanics.values, [100, 150, 200]);
   });
 
@@ -95,5 +95,13 @@ void main() {
     await tester.tap(find.byIcon(Icons.arrow_back));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('trophy-pending-dot')), findsNothing);
+    await prefs.setString('achievement_purchases_v1', '{"egg1":30,"egg7":30}');
+    await prefs.setString('avatar:Ana', 'egg7');
+    service.refreshRewards();
+    expect(service.ownedImages.where((id) => id == 'bunny'), hasLength(1));
+    expect(service.imageFor('Ana', 0), 'assets/players/pascua.webp');
+    final migratedBalance = (await service.rewards).points;
+    await service.purchase('bunny');
+    expect((await service.rewards).points, migratedBalance);
   });
 }

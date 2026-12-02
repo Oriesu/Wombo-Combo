@@ -6,7 +6,7 @@ Each completed achievement can be claimed once on the current installation, incl
 
 Adding a player named exactly `TestingAndReview` credits 1,000 in-game points once per installation. This credit counts toward Filthy Rich.
 
-The shop charges 15 points per permanent image and 30 per event image during its season. Five starting images and the seasonal Christmas gift are free. Manual icon selection, the fortune wheel and player linking cost 100, 150 and 200 points respectively. Purchases are permanent on the installation.
+The shop charges 15 points per permanent image and 30 per event image during its season. The 34 player avatars include 31 permanent images and three seasonal images. Five starting images and Santa, the Christmas gift, are free. The pumpkin and Easter bunny cost 30 points each. Existing Easter avatar purchases and selections carry over to the bunny. Manual icon selection, the fortune wheel and player linking cost 100, 150 and 200 points respectively. Purchases are permanent on the installation.
 
 ## Catalog
 

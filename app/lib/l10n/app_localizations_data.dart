@@ -9239,8 +9239,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_horse": "Horse",
     "rewardShop_phone": "Phone",
     "rewardShop_pumpkin": "Pumpkin",
-    "rewardShop_gift": "Gift",
-    "rewardShop_egg": "Easter egg"
+    "rewardShop_gift": "Santa Claus",
+    "rewardShop_bunny": "Easter bunny",
+    "rewardShop_bowling": "Bowling pin",
+    "rewardShop_dart": "Dart",
+    "rewardShop_billiards": "Billiard ball"
   },
   "en_AU": <String, Object>{
     "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
@@ -9686,8 +9689,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_horse": "Caballo",
     "rewardShop_phone": "Teléfono",
     "rewardShop_pumpkin": "Calabaza",
-    "rewardShop_gift": "Regalo",
-    "rewardShop_egg": "Huevo de Pascua"
+    "rewardShop_gift": "Papá Noel",
+    "rewardShop_bunny": "Conejo de Pascua",
+    "rewardShop_bowling": "Bolo",
+    "rewardShop_dart": "Dardo",
+    "rewardShop_billiards": "Bola de billar"
   },
   "es_AR": <String, Object>{
     "enterName": "Por favor, ingresá un nombre",

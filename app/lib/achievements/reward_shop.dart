@@ -18,22 +18,16 @@ abstract final class RewardShop {
     'whiskey',
     'wine-bottle'
   ];
-  static const symbols = {
-    'disco': '🪩',
-    'heel': '👠',
-    'controller': '🎮',
-    'ice': '🧊',
-    'glass': '🥛',
-    'soda': '🍾',
-    'can': '🥤',
-    'joker': '🃏',
-    'phone': '📱',
-    'pumpkin': '🎃',
-    'gift': '🎁'
+  static const _addedPermanent = {
+    'disco': 'disco', 'heel': 'tacon', 'controller': 'mando', 'impostor': 'impostor', 'ice': 'hielo', 'glass': 'vaso',
+    'soda': 'botella', 'can': 'lata', 'joker': 'joker', 'horse': 'caballo', 'phone': 'movil', 'bowling': 'bolo',
+    'dart': 'dardo', 'billiards': 'villar'
   };
-  static const permanent = [...drinks, 'disco', 'heel', 'controller', 'impostor', 'ice', 'glass', 'soda', 'can', 'joker', 'horse', 'phone'];
-  static const seasonal = ['pumpkin', 'gift', 'egg1', 'egg2', 'egg3', 'egg4', 'egg5', 'egg6', 'egg7'];
-  static const images = [...permanent, ...seasonal];
+  static const _eventImages = {'pumpkin': 'calabaza', 'gift': 'santa', 'bunny': 'pascua'};
+  static final permanent = List<String>.unmodifiable([...drinks, ..._addedPermanent.keys]);
+  static final seasonal = List<String>.unmodifiable(_eventImages.keys);
+  static const legacyEggs = {'egg1', 'egg2', 'egg3', 'egg4', 'egg5', 'egg6', 'egg7'};
+  static final images = List<String>.unmodifiable([...permanent, ...seasonal]);
   static const mechanics = {manual: 100, wheel: 150, links: 200};
   static int price(String id) {
     if (mechanics.containsKey(id)) return mechanics[id]!;
@@ -46,19 +40,11 @@ abstract final class RewardShop {
   static bool available(String id, DateTime date) {
     if (id == 'gift') return AppEventThemeController.isChristmasDate(date);
     if (id == 'pumpkin') return AppEventThemeController.isHalloweenDate(date);
-    if (seasonal.contains(id) && id.startsWith('egg')) {
+    if (id == 'bunny') {
       return AppEventThemeController.isEasterDate(date);
     }
     return permanent.contains(id) || mechanics.containsKey(id);
   }
 
-  static String image(String id) {
-    if (symbols.containsKey(id)) return symbols[id]!;
-    if (id.startsWith('egg')) {
-      return 'assets/eventos/pascua/huevo${id.substring(3)}.webp';
-    }
-    if (id == 'horse') return 'assets/icons/horse_race_icon.webp';
-    if (id == 'impostor') return 'assets/icons/impostor.webp';
-    return 'assets/players/$id.webp';
-  }
+  static String image(String id) => 'assets/players/${_addedPermanent[id] ?? _eventImages[id] ?? id}.webp';
 }

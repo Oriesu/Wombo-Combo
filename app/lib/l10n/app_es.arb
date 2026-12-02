@@ -612,6 +612,9 @@
   "rewardShop_horse": "Caballo",
   "rewardShop_phone": "Teléfono",
   "rewardShop_pumpkin": "Calabaza",
-  "rewardShop_gift": "Regalo",
-  "rewardShop_egg": "Huevo de Pascua"
+  "rewardShop_gift": "Papá Noel",
+  "rewardShop_bunny": "Conejo de Pascua",
+  "rewardShop_bowling": "Bolo",
+  "rewardShop_dart": "Dardo",
+  "rewardShop_billiards": "Bola de billar"
 }
