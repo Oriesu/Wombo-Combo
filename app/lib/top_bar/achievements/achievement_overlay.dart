@@ -124,144 +124,145 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
             constraints: const BoxConstraints(maxWidth: 600),
             child: Column(
               children: [
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(18, 12, 8, 10),
-                      child: Row(
-                        children: [
-                          IconButton(
-                            tooltip: context.l10n.back,
-                            onPressed: () {
-                              AppAudioController.instance.playTick();
-                              Navigator.of(context).pop();
-                            },
-                            icon: Icon(Icons.arrow_back, color: headerColor),
-                            padding: EdgeInsets.zero,
-                            constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
-                          ),
-                          WebpIcon('ui_trophy.webp', color: AppEventPalette.isSeasonal
-                              ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166), size: 21),
-                          const SizedBox(width: 12),
-                          Expanded(
-                            child: Semantics(
-                              header: true,
-                              child: Text(
-                                context.l10n.achievementsTitle,
-                                maxLines: 2,
-                                overflow: TextOverflow.ellipsis,
-                                style: TextStyle(
-                                  color: AppEventPalette.isEaster && !AppEventPalette.darkAppearance ? AppEventPalette.easterPink
-                                    : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.lightTextColor(Colors.white)),
-                                  fontSize: 20,
-                                  fontWeight: FontWeight.w700
-                                )
-                              )
-                            )
-                          ),
-                          if (showNativeAchievementButton)
-                            IconButton(
-                              tooltip: 'Google Play Games',
-                              onPressed: _openingNative ? null : _openGooglePlayAchievements,
-                              icon: WebpIcon('ui_google_play.webp', color: headerColor, size: 21),
-                              padding: EdgeInsets.zero,
-                              constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
-                            ),
-                          IconButton(
-                            tooltip: context.l10n.achievementsRefreshProgress,
-                            onPressed: () {
-                              AppAudioController.instance.playTick();
-                              setState(_refresh);
-                            },
-                            icon: Icon(Icons.refresh, color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white70),
-                            padding: EdgeInsets.zero,
-                            constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
-                          ),
-                          // Reserved for the future in-app shop; no purchase action yet.
-                          IconButton(
-                            onPressed: null,
-                            icon: const Icon(Icons.storefront_outlined),
-                            disabledColor: headerColor.withValues(alpha: 0.45),
-                            padding: EdgeInsets.zero,
-                            constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(18, 12, 8, 10),
+                child: Row(
+                  children: [
+                    IconButton(
+                      tooltip: context.l10n.back,
+                      onPressed: () {
+                        AppAudioController.instance.playTick();
+                        Navigator.of(context).pop();
+                      },
+                      icon: Icon(Icons.arrow_back, color: headerColor),
+                      padding: EdgeInsets.zero,
+                      constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
+                    ),
+                    WebpIcon('ui_trophy.webp', color: AppEventPalette.isSeasonal
+                        ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166), size: 21),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Semantics(
+                        header: true,
+                        child: Text(
+                          context.l10n.achievementsTitle,
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(
+                            color: AppEventPalette.isEaster && !AppEventPalette.darkAppearance ? AppEventPalette.easterPink
+                              : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.lightTextColor(Colors.white)),
+                            fontSize: 20,
+                            fontWeight: FontWeight.w700
                           )
-                        ]
+                        )
                       )
                     ),
-                    if (_nativeUnavailable)
-                      Padding(
-                        padding: const EdgeInsets.fromLTRB(18, 0, 18, 10),
-                        child: Text(
-                          context.l10n.achievementsPlayUnavailable,
-                          style: TextStyle(color: AppEventPalette.onBlueText(const Color(0xFFFFD166)), fontSize: 13),
-                          textAlign: TextAlign.center
-                        )
+                    if (showNativeAchievementButton)
+                      IconButton(
+                        tooltip: 'Google Play Games',
+                        onPressed: _openingNative ? null : _openGooglePlayAchievements,
+                        icon: WebpIcon('ui_google_play.webp', color: headerColor, size: 21),
+                        padding: EdgeInsets.zero,
+                        constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                       ),
-                    Expanded(
-                      child: FutureBuilder<AchievementSyncUpdate>(
-                        future: _progress,
-                        builder: (context, snapshot) {
-                          if (snapshot.hasError) {
-                            return Center(
-                              child: Padding(
-                                padding: const EdgeInsets.all(24),
-                                child: Text(
-                                  context.l10n.achievementsLoadError,
-                                  style: TextStyle(color: AppEventPalette.christmasDarkStyled
-                                    ? AppEventPalette.christmasAccentGreen : AppEventPalette.lightPrimaryText),
-                                  textAlign: TextAlign.center
-                                )
-                              )
-                            );
-                          }
-                          if (!snapshot.hasData) {
-                            return Center(child: CircularProgressIndicator(color: AppEventPalette.isSeasonal
-                                ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166)));
-                          }
-                          final progress = snapshot.requireData;
-                          final date = DateTime.now();
-                          final visibleEntries = orderedAchievementEntries(
-                            achievementEntries.where((item) => isAchievementVisible(item, progress, date)), progress
-                          );
-                          final completed = visibleEntries.where((item) => item.isComplete(progress)).length;
-                          final total = visibleEntries.length;
-                          return Column(
+                    IconButton(
+                      tooltip: context.l10n.achievementsRefreshProgress,
+                      onPressed: () {
+                        AppAudioController.instance.playTick();
+                        setState(_refresh);
+                      },
+                      icon: Icon(Icons.refresh, color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white70),
+                      padding: EdgeInsets.zero,
+                      constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
+                    ),
+                    // Reserved for the future in-app shop; no purchase action yet.
+                    IconButton(
+                      onPressed: null,
+                      key: const ValueKey('achievements-shop-button'),
+                      icon: const Icon(Icons.storefront_outlined),
+                      disabledColor: headerColor.withValues(alpha: 0.45),
+                      padding: EdgeInsets.zero,
+                      constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
+                    )
+                  ]
+                )
+              ),
+              if (_nativeUnavailable)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(18, 0, 18, 10),
+                  child: Text(
+                    context.l10n.achievementsPlayUnavailable,
+                    style: TextStyle(color: AppEventPalette.onBlueText(const Color(0xFFFFD166)), fontSize: 13),
+                    textAlign: TextAlign.center
+                  )
+                ),
+              Expanded(
+                child: FutureBuilder<AchievementSyncUpdate>(
+                  future: _progress,
+                  builder: (context, snapshot) {
+                    if (snapshot.hasError) {
+                      return Center(
+                        child: Padding(
+                          padding: const EdgeInsets.all(24),
+                          child: Text(
+                            context.l10n.achievementsLoadError,
+                            style: TextStyle(color: AppEventPalette.christmasDarkStyled
+                              ? AppEventPalette.christmasAccentGreen : AppEventPalette.lightPrimaryText),
+                            textAlign: TextAlign.center
+                          )
+                        )
+                      );
+                    }
+                    if (!snapshot.hasData) {
+                      return Center(child: CircularProgressIndicator(color: AppEventPalette.isSeasonal
+                          ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166)));
+                    }
+                    final progress = snapshot.requireData;
+                    final date = DateTime.now();
+                    final visibleEntries = orderedAchievementEntries(
+                      achievementEntries.where((item) => isAchievementVisible(item, progress, date)), progress
+                    );
+                    final completed = visibleEntries.where((item) => item.isComplete(progress)).length;
+                    final total = visibleEntries.length;
+                    return Column(
+                      children: [
+                        Padding(
+                          padding: const EdgeInsets.fromLTRB(18, 0, 18, 14),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Padding(
-                                padding: const EdgeInsets.fromLTRB(18, 0, 18, 14),
-                                child: Column(
-                                  crossAxisAlignment: CrossAxisAlignment.start,
-                                  children: [
-                                    Text(
-                                      context.l10n.achievementsCount(completed, total),
-                                      style: TextStyle(color: AppEventPalette.christmasDarkStyled
-                                        ? AppEventPalette.christmasAccentGreen : AppEventPalette.lightPrimaryText, fontWeight: FontWeight.w600)
-                                    ),
-                                    const SizedBox(height: 9),
-                                    LinearProgressIndicator(
-                                      value: completed / total,
-                                      minHeight: 7,
-                                      borderRadius: BorderRadius.circular(8),
-                                      backgroundColor: Colors.white24,
-                                      color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166)
-                                    )
-                                  ]
-                                )
+                              Text(
+                                context.l10n.achievementsCount(completed, total),
+                                style: TextStyle(color: AppEventPalette.christmasDarkStyled
+                                  ? AppEventPalette.christmasAccentGreen : AppEventPalette.lightPrimaryText, fontWeight: FontWeight.w600)
                               ),
-                              Expanded(
-                                child: ListView.separated(
-                                  padding: const EdgeInsets.fromLTRB(12, 0, 12, 16),
-                                  itemCount: total,
-                                  separatorBuilder: (_, __) => const SizedBox(height: 8),
-                                  itemBuilder: (context, index) => _AchievementTile(
-                                    item: visibleEntries[index],
-                                    progress: progress
-                                  )
-                                )
+                              const SizedBox(height: 9),
+                              LinearProgressIndicator(
+                                value: completed / total,
+                                minHeight: 7,
+                                borderRadius: BorderRadius.circular(8),
+                                backgroundColor: Colors.white24,
+                                color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166)
                               )
                             ]
-                          );
-                        }
-                      )
-                    )
+                          )
+                        ),
+                        Expanded(
+                          child: ListView.separated(
+                            padding: const EdgeInsets.fromLTRB(12, 0, 12, 16),
+                            itemCount: total,
+                            separatorBuilder: (_, __) => const SizedBox(height: 8),
+                            itemBuilder: (context, index) => _AchievementTile(
+                              item: visibleEntries[index],
+                              progress: progress
+                            )
+                          )
+                        )
+                      ]
+                    );
+                  }
+                )
+              )
               ]
             )
           )
