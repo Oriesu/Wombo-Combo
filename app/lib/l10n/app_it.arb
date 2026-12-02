@@ -567,5 +567,6 @@
   "achievementTitle_easter_eggs": "Pasqua: Caccia alle uova",
   "achievementDescription_easter_eggs": "Trova tutte e sette le uova nascoste durante Pasqua.",
   "achievementEasterEgg": "Uovo di Pasqua nascosto",
-  "supportLicenses": "Visualizza licenze"
+  "supportLicenses": "Visualizza licenze",
+  "frikiQuestionPenalty": "Chi non ne sa più o ripete una risposta finisce il bicchiere"
 }
