@@ -585,10 +585,5 @@
   "achievementEasterEgg": "Hidden Easter egg",
   "supportLicenses": "View licenses",
   "frikiQuestionPenalty": "Anyone who cannot think of one or repeats one finishes their drink",
-  "drinkingRules": "Drinking rules",
-  "neverHaveIEverCustomPenalty": "Anyone who has done it drinks",
-  "neverHaveIEverRelativePenalty": "+2 sips if you are from a small town",
-  "neverHaveIEverSpiritPenalty": "(+3 sips if it worked)",
-  "mostLikelyGulliblePenalty": "That player drinks 3 sips. If they believe this too, let them drink all 3. If not, make it 1",
-  "mostLikelyHelpfulPenalty": "This angel may give their sip to someone else if they want"
+  "drinkingRules": "Drinking rules"
 }

@@ -4,10 +4,5 @@
   "betOnWinningHorse": "Apostad por el caballo que creáis que va a ganar",
   "webLoadGamesFailed": "No se han podido cargar los juegos. Comprueba tu conexión.",
   "supportLicenses": "Ver licencias",
-  "frikiQuestionPenalty": "El que no sepa o repita se acaba el cubata",
-  "neverHaveIEverCustomPenalty": "Los jugadores que sí lo hayan hecho beben",
-  "neverHaveIEverRelativePenalty": "+2 tragos si eres de pueblo",
-  "neverHaveIEverSpiritPenalty": "(+3 tragos si funcionó)",
-  "mostLikelyGulliblePenalty": "Ese jugador bebe 3 tragos. Si se lo cree, déjale que se los beba. Si no cuela, que sea 1",
-  "mostLikelyHelpfulPenalty": "El ser de luz puede regalar su trago si quiere"
+  "frikiQuestionPenalty": "El que no sepa o repita se acaba el cubata"
 }

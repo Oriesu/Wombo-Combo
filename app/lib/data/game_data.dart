@@ -29,7 +29,6 @@ class GameData {
   static List<String> get retos => _list('retos');
   static List<String> get equipos => _list('equipos');
   static List<String> get beber => _list('beber');
-
   static List<String> get yoNuncaFrases => _list('yoNuncaFrases');
   static List<String>? get impostorComunes => _data?['impostorComunes'];
   static List<String>? get impostorSimilares => _data?['impostorSimilares'];

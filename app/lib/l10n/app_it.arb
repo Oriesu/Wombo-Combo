@@ -569,10 +569,5 @@
   "achievementEasterEgg": "Uovo di Pasqua nascosto",
   "supportLicenses": "Visualizza licenze",
   "frikiQuestionPenalty": "Chi non ne sa più o ripete una risposta finisce il bicchiere",
-  "drinkingRules": "Regole per bere",
-  "neverHaveIEverCustomPenalty": "Chi invece l'ha fatta beve",
-  "neverHaveIEverRelativePenalty": "+2 sorsi se vieni da un paesino",
-  "neverHaveIEverSpiritPenalty": "(+3 sorsi se ha funzionato)",
-  "mostLikelyGulliblePenalty": "Quel giocatore beve 3 sorsi. Se crede anche a questa, lasciateglieli bere tutti e 3; altrimenti solo 1",
-  "mostLikelyHelpfulPenalty": "Quell'angelo può regalare il proprio sorso a qualcun altro, se vuole"
+  "drinkingRules": "Regole per bere"
 }

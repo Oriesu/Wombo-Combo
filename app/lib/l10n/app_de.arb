@@ -569,10 +569,5 @@
   "achievementEasterEgg": "Verstecktes Osterei",
   "supportLicenses": "Lizenzen ansehen",
   "frikiQuestionPenalty": "Wer nichts mehr weiß oder etwas wiederholt, trinkt sein Glas leer",
-  "drinkingRules": "Trinkregeln",
-  "neverHaveIEverCustomPenalty": "Wer es schon gemacht hat, trinkt",
-  "neverHaveIEverRelativePenalty": "+2 Schlucke, wenn du vom Dorf kommst",
-  "neverHaveIEverSpiritPenalty": "(+3 Schlucke, wenn es funktioniert hat)",
-  "mostLikelyGulliblePenalty": "Diese Person trinkt 3 Schlucke. Glaubt sie das hier auch, lass sie alle 3 trinken. Wenn nicht, nur 1",
-  "mostLikelyHelpfulPenalty": "Dieser Engel darf seinen Schluck verschenken, wenn er will"
+  "drinkingRules": "Trinkregeln"
 }

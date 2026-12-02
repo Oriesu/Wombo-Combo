@@ -16,7 +16,7 @@ Wombo Combo is a shared-device party game. Manage players and select a mode on t
 | Impostor | Hidden roles, words and voting (impostor/) |
 | Versus | Random two-player challenges (versus/) |
 
-The appearance settings screen has a persistent Drinking rules switch (off by default on iOS and on elsewhere). It controls the shared drinking-penalty labels in Never Have I Ever, Most Likely, Terrible Decisions and 3 2 1. It does not change board rules or other modes. Embedded drinking instructions are extracted from the original prompts into ARB labels, preserving the question text, semantic indices, and pool lengths. The optional switch hides these labels in the four standalone modes; the board always displays them. Migration currently covers the five embedded penalties identified in `es_ES`, `en_world`, `de` and `it` in both asset families. Unmigrated catalogs may still contain embedded instructions.
+The appearance settings screen has a persistent Drinking rules switch (off by default on iOS and on elsewhere). It controls the shared drinking-penalty labels in Never Have I Ever, Most Likely, Terrible Decisions and 3 2 1. It does not change board rules or other modes, or rewrite individual prompts containing embedded drinking instructions.
 
 For geek-question cells, the localized penalty is displayed separately from the question using the same themed explanation area as other board cells. The `frikiQuestionPenalty` text is sourced from interface ARBs when the game catalog has a matching locale, and from `app/lib/l10n/catalog_labels/` for cultural catalog identifiers without a matching interface ARB. The English world catalog uses `app_en.arb`. During migration, older game catalogs with the penalty key still work.
 

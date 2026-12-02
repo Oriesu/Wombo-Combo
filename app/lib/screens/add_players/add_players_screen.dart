@@ -11,7 +11,6 @@ import '../../common/app_accessibility.dart';
 import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
 import '../../top_bar/app_top_bar.dart';
-import '../../top_bar/appearance/app_drinking_rules_controller.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../wombo_combo/wombo_combo_screen.dart';
@@ -46,7 +45,6 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
   @override
   void initState() {
     super.initState();
-    AppDrinkingRulesController.instance.addListener(_onDrinkingRulesChanged);
     if (usesWebGameLayout) return;
 
     SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
@@ -66,10 +64,6 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
     _preloadAdIfAllowed();
   }
 
-  void _onDrinkingRulesChanged() {
-    if (mounted) setState(() {});
-  }
-
   void _handleConsentChanged() {
     if (!mounted) return;
     _preloadAdIfAllowed();
@@ -87,7 +81,6 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
 
   @override
   void dispose() {
-    AppDrinkingRulesController.instance.removeListener(_onDrinkingRulesChanged);
     if (!usesWebGameLayout) _consentManager.removeListener(_handleConsentChanged);
     playerNameController.dispose();
     _scrollController.dispose();
@@ -404,9 +397,8 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
               ),
               SizedBox(height: LayoutMetrics.screenH(context, 10)),
               twoGameRow(
-                _buildGameModeCard(iconPath: 'assets/icons/123_icon.webp',
-                  name: context.l10n.game321Title(drinkingRules: AppDrinkingRulesController.instance.enabled),
-                  enabled: true, gameType: '123', playersProvider: playersProvider),
+                _buildGameModeCard(iconPath: 'assets/icons/123_icon.webp', name: context.l10n.game321Drink, enabled: true, gameType: '123',
+                  playersProvider: playersProvider),
                 _buildGameModeCard(
                   iconPath: 'assets/icons/casino-roulette.webp',
                   name: context.l10n.gameDrinkRoulette,

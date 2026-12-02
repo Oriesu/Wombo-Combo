@@ -254,7 +254,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> {
       case SimplePromptGame.verdadReto:
         return context.l10n.gameTruthDare;
       case SimplePromptGame.oneTwoThree:
-        return context.l10n.game321Title(drinkingRules: _showDrinkingRules);
+        return context.l10n.game321Drink;
       case SimplePromptGame.equipos:
         return context.l10n.teams;
     }
@@ -279,14 +279,6 @@ class SimplePromptScreenState extends State<SimplePromptScreen> {
   }
 
   String _instruction() {
-    final general = _generalInstruction();
-    final selection = logic.currentSelection;
-    if (selection == null) return general;
-    return context.l10n.promptDrinkingInstruction(general,
-      catalogLocale: GameData.loadedLocale, poolKey: selection.poolKey, index: selection.index);
-  }
-
-  String _generalInstruction() {
     switch (widget.game) {
       case SimplePromptGame.yoNunca:
         return context.l10n.thoseWhoDidDrink;
