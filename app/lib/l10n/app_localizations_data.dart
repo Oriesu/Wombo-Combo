@@ -9123,7 +9123,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Tap the card to reveal it privately.",
     "impostorTextTapToReveal": "Tap to reveal",
     "equiposMode": "Teams",
-    "supportLicenses": "View licenses"
+    "supportLicenses": "View licenses",
+    "drinkingRules": "Drinking rules"
   },
   "en_AU": <String, Object>{
     "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
@@ -9540,7 +9541,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Toca la carta para verla en privado.",
     "impostorTextTapToReveal": "Toca para descubrir",
     "equiposMode": "Equipos",
-    "supportLicenses": "Ver licencias"
+    "supportLicenses": "Ver licencias",
+    "drinkingRules": "Reglas de beber"
   },
   "es_AR": <String, Object>{
     "enterName": "Por favor, ingresá un nombre",

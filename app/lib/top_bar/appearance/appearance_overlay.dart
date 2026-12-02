@@ -7,6 +7,7 @@ import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
 import '../audio/app_audio_controller.dart';
 import '../dark_mode/app_dark_mode_controller.dart';
+import 'app_drinking_rules_controller.dart';
 import '../../l10n/l10n.dart';
 
 void showAppearanceOverlay(BuildContext context) {
@@ -26,8 +27,10 @@ class _AppearanceScreen extends StatefulWidget {
 class _AppearanceScreenState extends State<_AppearanceScreen> {
   final _events = AppEventThemeController.instance;
   final _dark = AppDarkModeController.instance;
+  final _drinkingRules = AppDrinkingRulesController.instance;
   late Color _draft;
   late bool _draftEvents;
+  late bool _draftDrinkingRules;
   bool _saving = false;
 
   String _format(Color color) =>
@@ -38,6 +41,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
     super.initState();
     _draft = _events.lightColor;
     _draftEvents = _events.eventsEnabled;
+    _draftDrinkingRules = _drinkingRules.enabled;
   }
 
   bool get _valid => AppEventThemeController.validColor(_draft);
@@ -62,7 +66,8 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
       await Future.wait([
         _events.applyPreferences(eventsEnabled: _draftEvents,
           lightColor: _valid ? _draft : null),
-        if (_dark.darkPreview.value != null) _dark.setEnabled(_dark.effectiveEnabled)
+        if (_dark.darkPreview.value != null) _dark.setEnabled(_dark.effectiveEnabled),
+        if (_drinkingRules.enabled != _draftDrinkingRules) _drinkingRules.setEnabled(_draftDrinkingRules)
       ]);
       if (mounted) setState(() => _draft = _events.lightColor);
     } finally {
@@ -193,6 +198,16 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                         AppAudioController.instance.playTick();
                         _dark.previewDarkMode(value);
                         _updateColorPreview();
+                      }
+                    ),
+                    compatibleSwitchTile(context: context,
+                      contentPadding: EdgeInsets.zero,
+                      title: Text(context.l10n.drinkingRules, style: TextStyle(color: titleColor)),
+                      value: _draftDrinkingRules,
+                      activeColor: accent,
+                      onChanged: _saving ? null : (value) {
+                        AppAudioController.instance.playTick();
+                        setState(() => _draftDrinkingRules = value);
                       }
                     ),
                     const Divider(color: Colors.white38),

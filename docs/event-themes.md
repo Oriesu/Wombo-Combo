@@ -2,19 +2,20 @@
 
 ## Preferences
 
-The palette button in the top bar opens the appearance overlay in all applications.
+The palette button in the top bar opens a dedicated appearance settings screen in all applications.
 
 | Preference | Behavior |
 | --- | --- |
 | Event interface | Enabled by default; selects the applicable calendar event |
 | Dark interface | Unified dark/high-contrast appearance, controlled manually or by system high-contrast changes |
+| Drinking rules | Disabled by default on iOS; enabled by default on other targets; controls the shared drinking-penalty labels in four prompt modes |
 | Light interface color | Opaque six-digit RGB color, including pure black and pure white; applies to the normal light palette |
 
 Dark/high-contrast appearance follows the latest confirmed manual change or actual system high-contrast change. The system dark theme does not activate it. The last observed contrast value and the confirmed dark state are stored separately to preserve manual overrides across restarts. See [Accessibility](accessibility.md) for initialization and assistive-technology behavior.
 
-The switches and RGB controls preview the effective appearance, including seasonal assets, without saving settings or updating home-screen widgets. Apply saves preferences; Close, back navigation and tapping outside discard unconfirmed edits. A real system contrast change cancels an earlier dark preview. Invalid RGB values cannot enter the preview.
+The appearance switches and RGB controls preview the effective appearance, including seasonal assets, without saving settings or updating home-screen widgets. Apply saves preferences, including the drinking-rules preference; Close and back navigation discard unconfirmed edits. A real system contrast change cancels an earlier dark preview. Invalid RGB values cannot enter the preview.
 
-The overlay uses native switches, labeled RGB sliders and swatches, a horizontally scrollable color row, a scrollable dialog and reduced-motion transitions. Appearance and team labels follow the localization fallback chain; see [UI localization](ui-localization.md).
+The screen uses native switches, labeled RGB sliders and swatches, a horizontally scrollable color row, a scrollable body and standard page navigation. Appearance and team labels follow the localization fallback chain; see [UI localization](ui-localization.md).
 
 ## Calendar
 

@@ -16,6 +16,8 @@ Wombo Combo is a shared-device party game. Manage players and select a mode on t
 | Impostor | Hidden roles, words and voting (impostor/) |
 | Versus | Random two-player challenges (versus/) |
 
+The appearance settings screen has a persistent Drinking rules switch (off by default on iOS and on elsewhere). It controls the shared drinking-penalty labels in Never Have I Ever, Most Likely, Terrible Decisions and 3 2 1. It does not change board rules or other modes, or rewrite individual prompts containing embedded drinking instructions.
+
 For geek-question cells, the localized penalty is displayed separately from the question using the same themed explanation area as other board cells. The `frikiQuestionPenalty` text is sourced from interface ARBs when the game catalog has a matching locale, and from `app/lib/l10n/catalog_labels/` for cultural catalog identifiers without a matching interface ARB. The English world catalog uses `app_en.arb`. During migration, older game catalogs with the penalty key still work.
 
 Party Mode Explorer counts all eleven main game modes in the table; the board counts from the first dice roll, Horse Race from starting a race and Roulette from play. The direct minigame gallery is not a separate main mode. See [Achievements](achievements.md).

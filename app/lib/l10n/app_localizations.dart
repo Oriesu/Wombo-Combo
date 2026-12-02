@@ -288,6 +288,7 @@ class AppLocalizations {
   String get appearanceBlue => _appearanceText(11);
   String get appearanceInvalidColor => _appearanceText(12);
   String get appearanceApply => _appearanceText(13);
+  String get drinkingRules => _text('drinkingRules');
   String get viewTeams => manageTeam;
 
   String get teams => _text('teams');

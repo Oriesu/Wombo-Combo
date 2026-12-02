@@ -13,6 +13,7 @@ import 'screens/public_info/public_info_page.dart';
 import 'top_bar/audio/app_audio_controller.dart';
 import 'top_bar/audio/app_volume_controller.dart';
 import 'top_bar/dark_mode/app_dark_mode_controller.dart';
+import 'top_bar/appearance/app_drinking_rules_controller.dart';
 
 Future<void> startApp() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -29,6 +30,7 @@ Future<void> startApp() async {
   final initialPlayers = await playersFuture;
   await volumeFuture;
   await darkModeFuture;
+  await AppDrinkingRulesController.instance.initialize();
   await AppEventThemeController.instance.initialize();
 
   runApp(MyApp(initialLocale: initialUiLocale, initialActiveLocale: initialActiveLocale, initialPlayers: initialPlayers, runtime: const WebAppRuntime()));
