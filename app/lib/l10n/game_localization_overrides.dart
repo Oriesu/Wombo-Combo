@@ -1061,7 +1061,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "クリスマス期間中、サンタの良い子と悪い子のリストの間でプレイヤーを移動する。",
     "achievementTitle_easter_eggs": "イースター：エッグハンター",
     "achievementDescription_easter_eggs": "イースター期間中に隠された7個の卵をすべて見つける。",
-    "achievementEasterEgg": "隠されたイースターエッグ"
+    "achievementEasterEgg": "隠されたイースターエッグ",
+    "drinkingRules": "飲酒ルール"
   },
   "jv": <String, String>{
     "achievementDescription_generic_all_played": "Dolanan kabeh wolung mode pesta.",
@@ -1737,7 +1738,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "W święta przenieś gracza między listami grzecznych i niegrzecznych dzieci Świętego Mikołaja.",
     "achievementTitle_easter_eggs": "Wielkanoc: Łowca jajek",
     "achievementDescription_easter_eggs": "Znajdź wszystkie siedem ukrytych jajek wielkanocnych.",
-    "achievementEasterEgg": "Ukryte jajko wielkanocne"
+    "achievementEasterEgg": "Ukryte jajko wielkanocne",
+    "drinkingRules": "Zasady picia alkoholu"
   },
   "ps": <String, String>{
     "achievementDescription_generic_all_played": "د مېلې ټولې اته لوبیزې بڼې ولوبوئ.",
@@ -1873,7 +1875,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
       "На Рождество переведите игрока из списка послушных детей Санты в список непослушных или наоборот.",
     "achievementTitle_easter_eggs": "Пасха: Охотник за яйцами",
     "achievementDescription_easter_eggs": "Найдите все семь спрятанных пасхальных яиц.",
-    "achievementEasterEgg": "Спрятанное пасхальное яйцо"
+    "achievementEasterEgg": "Спрятанное пасхальное яйцо",
+    "drinkingRules": "Правила употребления алкоголя"
   },
   "rw": <String, String>{
     "achievementDescription_generic_all_played": "Kina uburyo umunani bwose bw'imikino y'ibirori.",
@@ -2354,7 +2357,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "На Різдво переведіть гравця зі списку чемних дітей Санти до списку нечемних або навпаки.",
     "achievementTitle_easter_eggs": "Великдень: Полювання на яйця",
     "achievementDescription_easter_eggs": "Знайдіть усі сім захованих великодніх яєць.",
-    "achievementEasterEgg": "Заховане великоднє яйце"
+    "achievementEasterEgg": "Заховане великоднє яйце",
+    "drinkingRules": "Правила вживання алкоголю"
   },
   "ur": <String, String>{
     "achievementDescription_generic_all_played": "پارٹی کے تمام آٹھ کھیلوں کے طریقے کھیلیں۔",
