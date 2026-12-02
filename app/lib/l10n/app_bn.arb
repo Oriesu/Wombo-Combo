@@ -567,5 +567,6 @@
   "achievementTitle_easter_eggs": "ইস্টার: ডিম শিকারি",
   "achievementDescription_easter_eggs": "ইস্টারের লুকানো সাতটি ডিম খুঁজে বের করুন।",
   "achievementEasterEgg": "লুকানো ইস্টার ডিম",
-  "supportLicenses": "লাইসেন্স দেখুন"
+  "supportLicenses": "লাইসেন্স দেখুন",
+  "frikiQuestionPenalty": "যে আটকে যাবে বা রিপিট করবে, সে নিজের পানীয়টা শেষ করবে"
 }
