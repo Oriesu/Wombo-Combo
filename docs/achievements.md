@@ -92,7 +92,7 @@ Keep native achievement identifiers stable. Both Android variants now use the 37
 
 For the reward budget, consult [Google Play Games achievements](https://developer.android.com/games/pgs/achievements) and [achievement integration](https://developer.android.com/games/pgs/integrate-achievements). The table lists draft rewards totaling 2,000 points (200,000 XP). Launching a distinct game from the gallery advances Minigame Explorer. Master of All Roles uses the highest number of distinct winning roles for one local player name. A resolved vote credits surviving members of the winning side. Ties and games finished without a determined winner do not award a role.
 
-Run `python3 -m scripts.achievements.configure_expansion --credentials /path/to/service-account.json` from the repository root to preview the expansion. Add `--apply` to save and verify the drafts. It uses existing ARB translations for the languages already configured in Play Games. The 512 × 512 PNGs for the new achievements are in `scripts/achievements/icons/`. Assign the matching PNG to each draft in Play Console before publishing.
+Achievement icons are assigned manually in Play Console before publishing the drafts.
 
 ## Synchronize Play Games translations
 
