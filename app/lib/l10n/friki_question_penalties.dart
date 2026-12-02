@@ -46,10 +46,16 @@ const Map<String, String> frikiQuestionPenalties = <String, String>{
   "fr_WEST_AFRICA": "La personne qui sèche ou répète une réponse finit son verre",
   "it": "Chi non ne sa più o ripete una risposta finisce il bicchiere",
   "ja": "思いつかないか、既出を言った人は飲み干す",
+  "ko_CN": "생각이 안 나거나 이미 나온 걸 말하면 잔을 비워",
+  "ko_KP": "생각이 안 나거나 이미 나온 걸 말하면 잔을 비워",
+  "ko_KR": "생각이 안 나거나 이미 나온 걸 말하면 자기 잔을 비워",
   "pt_AFRICA": "Quem não souber ou repetir acaba o copo",
   "pt_BR": "Quem não souber ou repetir termina o drink",
   "pt_PT": "Quem não souber ou repetir acaba o copo",
   "pt_TL": "Quem não souber ou repetir acaba o copo",
+  "ru_BG": "Кто не сможет продолжить или повторится, допивает до дна",
+  "yue": "諗唔到或者講重複嘅人飲晒自己杯酒",
   "zh_Hans_CN": "想不到或重复的人把自己的酒喝完",
-  "zh_Hans_MY_SG": "想不到或重复的人把自己的酒喝完"
+  "zh_Hans_MY_SG": "想不到或重复的人把自己的酒喝完",
+  "zh_Hant_TW": "想不到或講重複的人把自己的酒喝完"
 };
