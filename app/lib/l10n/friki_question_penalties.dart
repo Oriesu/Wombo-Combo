@@ -33,5 +33,12 @@ const Map<String, String> frikiQuestionPenalties = <String, String>{
   "fr_CENTRAL_AFRICA": "La personne qui sèche ou répète une réponse finit son verre",
   "fr_DJ": "La personne qui sèche ou répète une réponse finit son verre",
   "fr_EUROPE": "La personne qui sèche ou répète une réponse finit son verre",
-  "fr_GF": "La personne qui sèche ou répète une réponse finit son verre"
+  "fr_GF": "La personne qui sèche ou répète une réponse finit son verre",
+  "fr_GREAT_LAKES": "La personne qui sèche ou répète une réponse finit son verre",
+  "fr_KM_YT": "La personne qui sèche ou répète une réponse finit son verre",
+  "fr_MAGHREB": "La personne qui sèche ou répète une réponse finit son verre",
+  "fr_MELANESIA": "La personne qui sèche ou répète une réponse finit son verre",
+  "fr_MG": "La personne qui sèche ou répète une réponse finit son verre",
+  "fr_MU_RE_SC": "La personne qui sèche ou répète une réponse finit son verre",
+  "fr_POLYNESIA": "La personne qui sèche ou répète une réponse finit son verre"
 };
