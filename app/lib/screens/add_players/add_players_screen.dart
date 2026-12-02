@@ -141,14 +141,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
 
     Navigator.push(
       context,
-      PageRouteBuilder(
-        pageBuilder: (context, animation, secondaryAnimation) => screen,
-        transitionsBuilder: (context, animation, secondaryAnimation, child) {
-          return FadeTransition(opacity: animation, child: child);
-        },
-        transitionDuration: const Duration(milliseconds: 200),
-        reverseTransitionDuration: const Duration(milliseconds: 200)
-      )
+      gameScreenRoute((_) => screen)
     );
   }
 

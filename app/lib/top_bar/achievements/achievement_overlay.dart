@@ -16,9 +16,7 @@ import 'achievement_native_ui.dart';
 /// No separate counters or unlock criteria are introduced here.
 Future<void> showAchievementsOverlay(BuildContext context, {bool playClick = true}) {
   if (playClick) AppAudioController.instance.playTick();
-  return showGameOverlay(context,
-    pageBuilder: (context, animation, secondaryAnimation) => const _AchievementsOverlay()
-  );
+  return Navigator.of(context).push(gameScreenRoute((_) => const _AchievementsScreen()));
 }
 
 Future<void> openAchievements(BuildContext context) => showAchievementsOverlay(context);
@@ -55,7 +53,7 @@ class _AchievementsTrophyButtonState extends State<AchievementsTrophyButton> {
   Widget build(BuildContext context) {
     return IconButton(
       tooltip: context.l10n.achievementsTitle,
-      onPressed: guardNativeAchievementOpening ? (_opening ? null : _open) : () => openAchievements(context),
+      onPressed: _opening ? null : _open,
       icon: WebpIcon('ui_trophy.webp', color: AppEventPalette.topBarIcon(context)),
       iconSize: widget.iconSize,
       color: AppEventPalette.topBarIcon(context),
@@ -65,14 +63,14 @@ class _AchievementsTrophyButtonState extends State<AchievementsTrophyButton> {
   }
 }
 
-class _AchievementsOverlay extends StatefulWidget {
-  const _AchievementsOverlay();
+class _AchievementsScreen extends StatefulWidget {
+  const _AchievementsScreen();
 
   @override
-  State<_AchievementsOverlay> createState() => _AchievementsOverlayState();
+  State<_AchievementsScreen> createState() => _AchievementsScreenState();
 }
 
-class _AchievementsOverlayState extends State<_AchievementsOverlay> {
+class _AchievementsScreenState extends State<_AchievementsScreen> {
   late Future<AchievementSyncUpdate> _progress;
   bool _nativeUnavailable = false;
   bool _openingNative = false;
@@ -99,63 +97,47 @@ class _AchievementsOverlayState extends State<_AchievementsOverlay> {
   Future<void> _openGooglePlayAchievements() async {
     if (_openingNative) return;
     AppAudioController.instance.playTick();
-    if (!guardNativeAchievementOpening) {
-      await openNativeAchievements();
-      return;
-    }
     setState(() {
       _openingNative = true;
       _nativeUnavailable = false;
     });
-
-    final opened = await openNativeAchievements();
-    if (!mounted) return;
-    setState(() {
-      _openingNative = false;
-      _nativeUnavailable = !opened;
-    });
+    try {
+      final opened = await openNativeAchievements();
+      if (mounted) setState(() => _nativeUnavailable = !opened);
+    } catch (_) {
+      if (mounted) setState(() => _nativeUnavailable = true);
+    } finally {
+      if (mounted) setState(() => _openingNative = false);
+    }
   }
 
   @override
   Widget build(BuildContext context) {
-    final height = MediaQuery.sizeOf(context).height * 0.86;
-    final highContrast = AppAccessibility.highContrast(context);
     final headerActionSize = (MediaQuery.sizeOf(context).width * 0.11).clamp(32.0, 44.0).toDouble();
+    final headerColor = AppEventPalette.isSeasonal
+        ? AppEventPalette.overlayAccent(context) : AppEventPalette.lightTextColor(Colors.white);
 
-    return Material(
-      color: Colors.transparent,
-      child: SafeArea(
-        minimum: const EdgeInsets.all(16),
+    return GameScaffold(
+      body: SafeArea(
         child: Center(
           child: ConstrainedBox(
-            constraints: BoxConstraints(maxWidth: 520, maxHeight: height),
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetFill
-                  : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                    ? AppEventPalette.primary(context)
-                    : (AppEventPalette.isSeasonal ? AppEventPalette.overlayBackground(context) : (highContrast ? Colors.black : null))),
-                gradient: AppEventPalette.isSeasonal || highContrast ? null : AppEventPalette.normalOverlayGradient,
-                borderRadius: BorderRadius.circular(22),
-                border: Border.all(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetBorder
-                  : (AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-                    : (highContrast ? Colors.white : Colors.white24))),
-                boxShadow: [
-                  BoxShadow(
-                    color: Colors.black.withValues(alpha: 0.45),
-                    blurRadius: 24,
-                    offset: const Offset(0, 12)
-                  )
-                ]
-              ),
-              child: ClipRRect(
-                borderRadius: BorderRadius.circular(22),
-                child: Column(
-                  children: [
+            constraints: const BoxConstraints(maxWidth: 600),
+            child: Column(
+              children: [
                     Padding(
                       padding: const EdgeInsets.fromLTRB(18, 12, 8, 10),
                       child: Row(
                         children: [
+                          IconButton(
+                            tooltip: context.l10n.back,
+                            onPressed: () {
+                              AppAudioController.instance.playTick();
+                              Navigator.of(context).pop();
+                            },
+                            icon: Icon(Icons.arrow_back, color: headerColor),
+                            padding: EdgeInsets.zero,
+                            constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
+                          ),
                           WebpIcon('ui_trophy.webp', color: AppEventPalette.isSeasonal
                               ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166), size: 21),
                           const SizedBox(width: 12),
@@ -178,9 +160,8 @@ class _AchievementsOverlayState extends State<_AchievementsOverlay> {
                           if (showNativeAchievementButton)
                             IconButton(
                               tooltip: 'Google Play Games',
-                              onPressed: guardNativeAchievementOpening && _openingNative ? null : _openGooglePlayAchievements,
-                              icon: Icon(Icons.open_in_new,
-                                color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white70),
+                              onPressed: _openingNative ? null : _openGooglePlayAchievements,
+                              icon: WebpIcon('ui_google_play.webp', color: headerColor, size: 21),
                               padding: EdgeInsets.zero,
                               constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                             ),
@@ -194,13 +175,11 @@ class _AchievementsOverlayState extends State<_AchievementsOverlay> {
                             padding: EdgeInsets.zero,
                             constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                           ),
+                          // Reserved for the future in-app shop; no purchase action yet.
                           IconButton(
-                            tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
-                            onPressed: () {
-                              AppAudioController.instance.playTick();
-                              Navigator.of(context).pop();
-                            },
-                            icon: Icon(Icons.close, color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white70),
+                            onPressed: null,
+                            icon: const Icon(Icons.storefront_outlined),
+                            disabledColor: headerColor.withValues(alpha: 0.45),
                             padding: EdgeInsets.zero,
                             constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                           )
@@ -283,9 +262,7 @@ class _AchievementsOverlayState extends State<_AchievementsOverlay> {
                         }
                       )
                     )
-                  ]
-                )
-              )
+              ]
             )
           )
         )

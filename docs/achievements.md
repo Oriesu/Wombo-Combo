@@ -1,6 +1,6 @@
 # Achievements
 
-Wombo Combo provides a shared catalog of 35 achievements across Android, Android Legacy, iOS and Web. The trophy button in the top bar opens the localized progress overlay. Local achievement progress is available independently of Google Play Games.
+Wombo Combo provides a shared catalog of 35 achievements across Android, Android Legacy, iOS and Web. The trophy button in the top bar opens the localized full-screen progress page. Local achievement progress is available independently of Google Play Games.
 
 ## Catalog
 
@@ -46,7 +46,7 @@ Standard achievements unlock when their condition is met. Incremental achievemen
 
 ## Progress rules
 
-The local overlay sorts visible achievements by completion first, then descending fractional progress for incomplete incremental achievements, then locked achievements with no recorded incremental progress. Ties retain catalog order, including ascending levels in each achievement family. Standard achievements without an incremental counter remain locked until their condition is met. Sorting is presentation-only and does not change saved progress or Google Play Games configuration. Incomplete incremental achievements display their progress bar and cumulative step count only after any preceding incremental tier has been completed. The 300-prompt countdown and Never Have I Ever tiers require the corresponding 100-prompt tier; the 500-prompt Never Have I Ever tier requires the 300-prompt tier. Until then, they display the localized locked status without a bar or step count. Independent incremental achievements display progress from zero. Completed achievements display the localized unlocked status without a progress bar. This presentation rule does not change saved progress, ordering or synchronization.
+The local screen sorts visible achievements by completion first, then descending fractional progress for incomplete incremental achievements, then locked achievements with no recorded incremental progress. Ties retain catalog order, including ascending levels in each achievement family. Standard achievements without an incremental counter remain locked until their condition is met. Sorting is presentation-only and does not change saved progress or Google Play Games configuration. Incomplete incremental achievements display their progress bar and cumulative step count only after any preceding incremental tier has been completed. The 300-prompt countdown and Never Have I Ever tiers require the corresponding 100-prompt tier; the 500-prompt Never Have I Ever tier requires the 300-prompt tier. Until then, they display the localized locked status without a bar or step count. Independent incremental achievements display progress from zero. Completed achievements display the localized unlocked status without a progress bar. This presentation rule does not change saved progress, ordering or synchronization.
 
 - Prompt achievements count distinct semantic indices within their corresponding prompt pools. Repeated prompts do not increase discovery progress.
 - Impostor counts the civilian word from each of the 300 distinct pairs, not the infiltrator word. The first successful setup records participation.
@@ -82,7 +82,7 @@ Paths are canonical and relative to `app/`. The build-time source selector mater
 | `lib/common/easter_egg.dart` | Easter collectible placement and interaction |
 | `lib/l10n/app_*.arb` | Localized achievement titles and descriptions |
 
-Android and Android Legacy integrate Google Play Games through native configuration and a platform bridge. The trophy opens the local, seasonally filtered overlay on all platforms. Android and Android Legacy retain a separate Google Play Games button in that overlay; the external Google Play Games list is controlled by Google and is not subject to the local calendar filter. Local progress remains the basis of the app overlay. Unconfigured or invalid remote IDs are skipped; local registry consistency does not prove that remote achievements are published or synchronized. iOS and Web use local achievement tracking.
+Android and Android Legacy integrate Google Play Games through native configuration and a platform bridge. The trophy opens the local, seasonally filtered screen on all platforms with the shared 200 ms game fade in both directions. Android and Android Legacy retain a separate Google Play Games button in that screen; only this explicit action may open the native achievement list. The header reserves a disabled shop icon for the future store; the external Google Play Games list is controlled by Google and is not subject to the local calendar filter. Local progress remains the basis of the app screen. Unconfigured or invalid remote IDs are skipped; local registry consistency does not prove that remote achievements are published or synchronized. iOS and Web use local achievement tracking.
 
 Keep native achievement identifiers stable. Both Android variants now use the 35 definitive IDs from Play Console (project `648636816686`), including the seven new achievements. Maintain matching keys and types across platforms, localization files and remote configuration. Supply distinct 512 × 512 achievement icons for store configuration.
 
@@ -113,7 +113,7 @@ Run from the repository root:
 python3 -m scripts.achievements.verify_achievement_registry
 ```
 
-The verifier checks that the four local catalogs match the Android registry and that the shared top-bar overlay is wired consistently. It cannot verify the live Play Console configuration, publication or XP.
+The verifier checks that the four local catalogs match the Android registry and that the shared top-bar screen is wired consistently. It cannot verify the live Play Console configuration, publication or XP.
 
 Run Flutter analysis and tests on every application. Test visible locked labels for standard achievements and incremental tiers whose prerequisites are incomplete, progress bars at the preceding-tier thresholds, independent incremental achievements at zero progress, unlocked labels at completion, unique and repeated discoveries, threshold boundaries, previously earned Explorer progress, local persistence, seasonal dates, revealed jokers, team transfers, Easter egg collection, language changes, accessibility and progress after reopening. Test remote sign-in and synchronization on a configured Android build before claiming Google Play Games compatibility.
 
