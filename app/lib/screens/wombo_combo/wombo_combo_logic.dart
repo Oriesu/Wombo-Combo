@@ -275,7 +275,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.geek:
         title = _l10n.cellGeekQuestionTitle;
-      explanation = GameData.frikiQuestionPenalty ?? _l10n.everyoneAnswers;
+      explanation = _l10n.frikiQuestionPenaltyFor(GameData.loadedLocale) ?? GameData.frikiQuestionPenalty ?? _l10n.everyoneAnswers;
       break;
       case BoardCellType.mostLikely:
         title = _l10n.gameMostLikely;
@@ -507,7 +507,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.geek:
         content = await _getPrompt(PromptPoolKeys.frikiQuestions, GameData.frikiQuestions);
-      showDiceOverlayContent(title: _l10n.cellGeekQuestionTitle, content: content, explanation: GameData.frikiQuestionPenalty ?? _l10n.everyoneAnswers, playerName: currentPlayer);
+      showDiceOverlayContent(title: _l10n.cellGeekQuestionTitle, content: content, explanation: _l10n.frikiQuestionPenaltyFor(GameData.loadedLocale) ?? GameData.frikiQuestionPenalty ?? _l10n.everyoneAnswers, playerName: currentPlayer);
       break;
       case BoardCellType.mostLikely:
         content = await _getPrompt(PromptPoolKeys.quienMasProbableFrases, GameData.quienMasProbableFrases);

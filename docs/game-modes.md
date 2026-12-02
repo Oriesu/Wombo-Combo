@@ -16,7 +16,7 @@ Wombo Combo is a shared-device party game. Manage players and select a mode on t
 | Impostor | Hidden roles, words and voting (impostor/) |
 | Versus | Random two-player challenges (versus/) |
 
-For geek-question cells, game catalogs with a `frikiQuestionPenalty` label display the localized penalty separately from the question in the explanation area. Catalogs without that key retain the original question and the existing everyone-answers explanation.
+For geek-question cells, the localized penalty is displayed separately from the question using the same themed explanation area as other board cells. The `frikiQuestionPenalty` text is sourced from interface ARBs when the game catalog has a matching locale, and from `app/lib/l10n/catalog_labels/` for cultural catalog identifiers without a matching interface ARB. The English world catalog uses `app_en.arb`. During migration, older game catalogs with the penalty key still work.
 
 Party Mode Explorer counts all eleven main game modes in the table; the board counts from the first dice roll, Horse Race from starting a race and Roulette from play. The direct minigame gallery is not a separate main mode. See [Achievements](achievements.md).
 

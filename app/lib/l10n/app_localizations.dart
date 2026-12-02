@@ -7,6 +7,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 import 'app_localizations_data.dart';
 import 'game_localization_overrides.dart';
+import 'friki_question_penalties.dart';
 import 'app_localizations_extra_locales.dart';
 import 'appearance_translations.dart';
 import 'christmas_team_localizations.dart';
@@ -319,6 +320,7 @@ class AppLocalizations {
   String get cellGeekQuestionTitle => _text('cellGeekQuestionTitle');
 
   String get everyoneAnswers => _text('everyoneAnswers');
+  String? frikiQuestionPenaltyFor(String? catalogLocale) => frikiQuestionPenalties[catalogLocale];
 
   String get selectedPlayerDrinks => _text('selectedPlayerDrinks');
 
