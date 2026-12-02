@@ -51,6 +51,8 @@ The challenge enum contains 29 challenges, 13 interactive and 16 external. Keep 
 | | Object flirt duel |
 | | Floor race duel |
 
+Wanted draws the target and decoys for both players from the five starting avatars and any avatars already acquired when the round starts.
+
 The direct minigames gallery (games/games_screen.dart) opens interactive games using generic localized player names without drawing from the random Versus pool. Verify navigation and progress separately. External challenges depend on participants; respect consent and physical limitations.
 
 ## Events, progression and testing

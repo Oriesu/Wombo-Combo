@@ -1,3 +1,5 @@
+import '../../../achievements/achievement_service.dart';
+import '../../../achievements/reward_shop.dart';
 import '../../../common/easter_egg.dart';
 import '../../../common/event_theme.dart';
 import 'dart:async';
@@ -33,20 +35,7 @@ class _MovingTarget {
 }
 
 class _VersusWantedScreenState extends State<VersusWantedScreen> {
-  static const _assets = <String>[
-    'assets/players/aguardiente.webp',
-    'assets/players/amaretto-sour.webp',
-    'assets/players/anis.webp',
-    'assets/players/champagne.webp',
-    'assets/players/gin-tonic.webp',
-    'assets/players/limoncello.webp',
-    'assets/players/mojito.webp',
-    'assets/players/sangria.webp',
-    'assets/players/vermut.webp',
-    'assets/players/vodka.webp',
-    'assets/players/whiskey.webp',
-    'assets/players/wine-bottle.webp'
-  ];
+  late final List<String> _assets;
   static const _duration = 20;
   static const _targetsPerPlayer = 35;
   static const _matchingTargets = 3;
@@ -61,13 +50,6 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
   int? _winner; // -1 for a draw when the clock expires.
   int _remaining = _duration;
   int _targetIndex = 0;
-
-  @override
-  void initState() {
-    super.initState();
-    _targetIndex = _random.nextInt(_assets.length);
-    _populate();
-  }
 
   @override
   void dispose() {
@@ -115,8 +97,14 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
     _clockTimer?.cancel();
   }
 
-  void _start() {
+  Future<void> _start() async {
     if (_started) return;
+    final service = AchievementService.instance;
+    await service.initialize();
+    if (!mounted || _started) return;
+    _assets = service.ownedImages.map(RewardShop.image).toList(growable: false);
+    _targetIndex = _random.nextInt(_assets.length);
+    _populate();
     setState(() => _started = true);
     _motionTimer = Timer.periodic(const Duration(milliseconds: 45), (_) {
       if (!mounted || _finished || AppAccessibility.reduceMotion(context)) {
