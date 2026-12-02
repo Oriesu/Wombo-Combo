@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Odkrywca minigier",
   "achievementDescription_minigame_explorer": "Zagraj we wszystkie 13 minigier z galerii.",
   "achievementTitle_impostor_role_master": "Mistrz wszystkich ról",
-  "achievementDescription_impostor_role_master": "W grze Oszust wygraj tym samym graczem jako cywil, oszust i tajny agent."
+  "achievementDescription_impostor_role_master": "W grze Oszust wygraj tym samym graczem jako cywil, oszust i tajny agent.",
+  "achievementTitle_filthy_rich": "Obrzydliwie bogaty",
+  "achievementDescription_filthy_rich": "Zgromadź na koncie 1000 punktów."
 }

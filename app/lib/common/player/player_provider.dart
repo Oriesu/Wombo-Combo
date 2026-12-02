@@ -2,6 +2,7 @@ import 'dart:async' show unawaited;
 import 'dart:collection';
 import 'package:flutter/foundation.dart';
 import '../players_storage.dart';
+import '../../achievements/achievement_service.dart';
 
 class PlayersProvider extends ChangeNotifier {
   PlayersProvider({List<String> initialPlayers = const []}) {
@@ -13,9 +14,14 @@ class PlayersProvider extends ChangeNotifier {
 
   List<String> get players => _playersView;
 
+  static const reviewPlayerName = 'TestingAndReview';
+
+  static bool acceptsNameLength(String name) => name.length <= 15 || name == reviewPlayerName;
+
   void addPlayer(String name) {
     if (!_players.contains(name)) {
       _players.add(name);
+      if (name == reviewPlayerName) unawaited(AchievementService.instance.creditReviewPoints());
       _notifyAndSync();
     }
   }

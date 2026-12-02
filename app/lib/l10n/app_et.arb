@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Minimängude avastaja",
   "achievementDescription_minigame_explorer": "Mängi galeriist kõiki 13 minimängu.",
   "achievementTitle_impostor_role_master": "Kõigi rollide meister",
-  "achievementDescription_impostor_role_master": "Võida mängus Impostor sama mängijaga tsiviilisiku, petise ja salaagendina."
+  "achievementDescription_impostor_role_master": "Võida mängus Impostor sama mängijaga tsiviilisiku, petise ja salaagendina.",
+  "achievementTitle_filthy_rich": "Ropult rikas",
+  "achievementDescription_filthy_rich": "Kogu oma kontole korraga 1000 punkti."
 }

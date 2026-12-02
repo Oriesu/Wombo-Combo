@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Minispilsudforsker",
   "achievementDescription_minigame_explorer": "Spil alle 13 minispil fra galleriet.",
   "achievementTitle_impostor_role_master": "Mester i alle roller",
-  "achievementDescription_impostor_role_master": "Vind i Impostor med samme spiller som civil, bedrager og infiltrator."
+  "achievementDescription_impostor_role_master": "Vind i Impostor med samme spiller som civil, bedrager og infiltrator.",
+  "achievementTitle_filthy_rich": "Stinkende rig",
+  "achievementDescription_filthy_rich": "Hav 1.000 point på kontoen på én gang."
 }

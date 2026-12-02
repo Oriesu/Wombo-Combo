@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Manlalakbay ng mga minigame",
   "achievementDescription_minigame_explorer": "Laruin ang lahat ng 13 minigame mula sa galeriya.",
   "achievementTitle_impostor_role_master": "Dalubhasa sa lahat ng papel",
-  "achievementDescription_impostor_role_master": "Manalo sa Impostor bilang sibilyan, impostor at infiltrator gamit ang iisang manlalaro."
+  "achievementDescription_impostor_role_master": "Manalo sa Impostor bilang sibilyan, impostor at infiltrator gamit ang iisang manlalaro.",
+  "achievementTitle_filthy_rich": "Sobrang yaman",
+  "achievementDescription_filthy_rich": "Mag-ipon ng 1,000 puntos sa iyong balanse."
 }

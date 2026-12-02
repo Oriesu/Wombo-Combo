@@ -37,6 +37,7 @@ abstract final class AchievementKeys {
   static const String impostorRoleMaster = 'impostor_role_master';
   static const String halloweenJokers = 'halloween_jokers';
   static const String christmasListSwitch = 'christmas_list_switch';
+  static const String filthyRich = 'filthy_rich';
   static const String easterEggs = 'easter_eggs';
 }
 
@@ -236,7 +237,33 @@ class AchievementEntry {
   final String key;
   int? get target => achievementTargets[key];
 
+  int get reward => switch (key) {
+    AchievementKeys.easterEggs || AchievementKeys.womboComboGeek || AchievementKeys.womboComboBottomsUp => 100,
+    AchievementKeys.never300 || AchievementKeys.never500 || AchievementKeys.neverAll ||
+    AchievementKeys.daredevil100 || AchievementKeys.daredevilAll || AchievementKeys.impostor100 || AchievementKeys.impostorAll ||
+    AchievementKeys.horseRaceFourSuits || AchievementKeys.minigameExplorer || AchievementKeys.countdownAll => 60,
+    AchievementKeys.filthyRich => 500,
+    AchievementKeys.countdown300 || AchievementKeys.teamChallengeChampion || AchievementKeys.terribleDecisionsExpert ||
+    AchievementKeys.mostLikelyLegend || AchievementKeys.truthSeeker || AchievementKeys.rouletteMasterOfGambling => 50,
+    AchievementKeys.never100 || AchievementKeys.countdown100 || AchievementKeys.genericAllPlayed ||
+    AchievementKeys.impostorRoleMaster || AchievementKeys.halloweenJokers || AchievementKeys.womboComboRulebook => 40,
+    AchievementKeys.womboComboChampion || AchievementKeys.christmasListSwitch => 25,
+    _ => 10
+  };
+
   bool isComplete(AchievementSyncUpdate progress) => progress.unlock.contains(key) || (target != null && (progress.steps[key] ?? 0) >= target!);
+}
+
+class AchievementRewards {
+  const AchievementRewards(this.progress, this.claimed, {this.adjustment = 0});
+  final int adjustment;
+
+  final AchievementSyncUpdate progress;
+  final Set<String> claimed;
+
+  bool canClaim(AchievementEntry item) => !claimed.contains(item.key) && item.isComplete(progress);
+  bool get hasPending => achievementEntries.any(canClaim);
+  int get points => adjustment + achievementEntries.where((item) => claimed.contains(item.key)).fold(0, (total, item) => total + item.reward);
 }
 
 const List<AchievementEntry> achievementEntries = [
@@ -276,5 +303,6 @@ const List<AchievementEntry> achievementEntries = [
   AchievementEntry(AchievementKeys.halloweenJokers),
   AchievementEntry(AchievementKeys.christmasListSwitch),
   AchievementEntry(AchievementKeys.easterEggs),
-  AchievementEntry(AchievementKeys.genericAllPlayed)
+  AchievementEntry(AchievementKeys.genericAllPlayed),
+  AchievementEntry(AchievementKeys.filthyRich)
 ];

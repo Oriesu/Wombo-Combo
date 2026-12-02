@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Könnuður smáleikja",
   "achievementDescription_minigame_explorer": "Spilaðu alla 13 smáleikina úr leikjasafninu.",
   "achievementTitle_impostor_role_master": "Meistari allra hlutverka",
-  "achievementDescription_impostor_role_master": "Sigraðu í Impostor með sama leikmanni sem borgari, svikari og flugumaður."
+  "achievementDescription_impostor_role_master": "Sigraðu í Impostor með sama leikmanni sem borgari, svikari og flugumaður.",
+  "achievementTitle_filthy_rich": "Forríkur",
+  "achievementDescription_filthy_rich": "Safnaðu 1.000 stigum á reikninginn þinn."
 }

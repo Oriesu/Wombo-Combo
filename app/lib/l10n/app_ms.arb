@@ -574,5 +574,7 @@
   "achievementTitle_minigame_explorer": "Penjelajah Permainan Mini",
   "achievementDescription_minigame_explorer": "Main kesemua 13 permainan mini dari galeri.",
   "achievementTitle_impostor_role_master": "Pakar Semua Peranan",
-  "achievementDescription_impostor_role_master": "Menang dalam Impostor dengan pemain yang sama sebagai orang awam, penyamar dan penyusup."
+  "achievementDescription_impostor_role_master": "Menang dalam Impostor dengan pemain yang sama sebagai orang awam, penyamar dan penyusup.",
+  "achievementTitle_filthy_rich": "Kaya raya",
+  "achievementDescription_filthy_rich": "Kumpulkan baki 1,000 mata pada satu masa."
 }

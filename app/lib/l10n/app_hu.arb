@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Minijáték-felfedező",
   "achievementDescription_minigame_explorer": "Játssz mind a 13 minijátékkal a galériából.",
   "achievementTitle_impostor_role_master": "Minden szerep mestere",
-  "achievementDescription_impostor_role_master": "Nyerj az Imposztorban ugyanazzal a játékossal civilként, imposztorként és beépített ügynökként."
+  "achievementDescription_impostor_role_master": "Nyerj az Imposztorban ugyanazzal a játékossal civilként, imposztorként és beépített ügynökként.",
+  "achievementTitle_filthy_rich": "Pofátlanul gazdag",
+  "achievementDescription_filthy_rich": "Gyűjts össze 1000 pontot az egyenlegeden."
 }

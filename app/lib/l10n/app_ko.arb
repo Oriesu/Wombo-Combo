@@ -575,5 +575,7 @@
   "achievementTitle_minigame_explorer": "미니게임 탐험가",
   "achievementDescription_minigame_explorer": "갤러리에서 미니게임 13종을 모두 플레이하세요.",
   "achievementTitle_impostor_role_master": "모든 역할의 달인",
-  "achievementDescription_impostor_role_master": "임포스터에서 같은 플레이어로 시민, 임포스터, 잠입자 역할을 맡아 각각 승리하세요."
+  "achievementDescription_impostor_role_master": "임포스터에서 같은 플레이어로 시민, 임포스터, 잠입자 역할을 맡아 각각 승리하세요.",
+  "achievementTitle_filthy_rich": "억만장자",
+  "achievementDescription_filthy_rich": "보유 포인트를 1,000점까지 모으세요."
 }

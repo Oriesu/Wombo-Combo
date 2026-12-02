@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Minispiel-Entdecker",
   "achievementDescription_minigame_explorer": "Spiele alle 13 Minispiele aus der Minispielgalerie.",
   "achievementTitle_impostor_role_master": "Meister aller Rollen",
-  "achievementDescription_impostor_role_master": "Gewinne in Impostor mit demselben Spieler als Zivilist, Hochstapler und Undercover-Agent."
+  "achievementDescription_impostor_role_master": "Gewinne in Impostor mit demselben Spieler als Zivilist, Hochstapler und Undercover-Agent.",
+  "achievementTitle_filthy_rich": "Stinkreich",
+  "achievementDescription_filthy_rich": "Sammle ein Guthaben von 1.000 Punkten an."
 }

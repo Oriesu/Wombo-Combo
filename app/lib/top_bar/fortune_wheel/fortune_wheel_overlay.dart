@@ -1,3 +1,6 @@
+import '../../achievements/game_play_clock.dart';
+import '../../achievements/reward_shop.dart';
+import '../achievements/shop_screen.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -18,6 +21,7 @@ Future<void> showFortuneWheelOverlay(
     required List<String> players
   }) {
     if (players.length < 2) return Future<void>.value();
+    if (!AchievementService.instance.owns(RewardShop.wheel)) return openRewardShop(context);
     AppAudioController.instance.playTick();
 
     final participants = List<String>.unmodifiable(players);
@@ -37,7 +41,7 @@ class _FortuneWheelOverlay extends StatefulWidget {
   State<_FortuneWheelOverlay> createState() => _FortuneWheelOverlayState();
 }
 
-class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleTickerProviderStateMixin {
+class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleTickerProviderStateMixin, GamePlayClock<_FortuneWheelOverlay> {
   late FortuneWheelLayout _layout;
   bool _loadingEgg = false;
   bool _eggResult = false;

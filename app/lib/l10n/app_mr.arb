@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "मिनीगेमचा शोधक",
   "achievementDescription_minigame_explorer": "गॅलरीतून सर्व १३ मिनीगेम खेळा.",
   "achievementTitle_impostor_role_master": "सर्व भूमिकांचा मास्टर",
-  "achievementDescription_impostor_role_master": "इम्पोस्टरमध्ये एकाच खेळाडूने नागरिक, तोतया आणि घुसखोर या तिन्ही भूमिकांत विजय मिळवा."
+  "achievementDescription_impostor_role_master": "इम्पोस्टरमध्ये एकाच खेळाडूने नागरिक, तोतया आणि घुसखोर या तिन्ही भूमिकांत विजय मिळवा.",
+  "achievementTitle_filthy_rich": "गडगंज श्रीमंत",
+  "achievementDescription_filthy_rich": "एकाच वेळी १,००० गुण शिल्लक साठवा."
 }

@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Esploratore di minigiochi",
   "achievementDescription_minigame_explorer": "Gioca a tutti e 13 i minigiochi dalla galleria.",
   "achievementTitle_impostor_role_master": "Maestro di tutti i ruoli",
-  "achievementDescription_impostor_role_master": "In Impostore, vinci con lo stesso giocatore nei ruoli di civile, impostore e infiltrato."
+  "achievementDescription_impostor_role_master": "In Impostore, vinci con lo stesso giocatore nei ruoli di civile, impostore e infiltrato.",
+  "achievementTitle_filthy_rich": "Schifosamente ricco",
+  "achievementDescription_filthy_rich": "Raggiungi un saldo di 1.000 punti."
 }

@@ -22,11 +22,11 @@ bool showsAchievementProgress(AchievementEntry item, AchievementSyncUpdate progr
   return prerequisite == null || AchievementEntry(prerequisite).isComplete(progress);
 }
 
-List<AchievementEntry> orderedAchievementEntries(Iterable<AchievementEntry> entries, AchievementSyncUpdate progress) {
+List<AchievementEntry> orderedAchievementEntries(Iterable<AchievementEntry> entries, AchievementSyncUpdate progress, {Set<String> claimed = const {}}) {
   final sorted = entries.toList();
   final order = {for (final (index, item) in sorted.indexed) item.key: index};
   int steps(AchievementEntry item) => (progress.steps[item.key] ?? 0).clamp(0, item.target ?? 0).toInt();
-  int rank(AchievementEntry item) => item.isComplete(progress) ? 2 : (steps(item) > 0 ? 1 : 0);
+  int rank(AchievementEntry item) => item.isComplete(progress) ? (claimed.contains(item.key) ? 2 : 3) : (steps(item) > 0 ? 1 : 0);
 
   sorted.sort((a, b) {
     final aRank = rank(a);

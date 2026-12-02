@@ -15,14 +15,18 @@ abstract final class AchievementBackend {
   static const Duration _playGamesTimeout = Duration(seconds: 6);
   static const _widgetEggKeys = {'truth_or_dare': 'easter_dare_found', 'team_challenges': 'easter_123_found'};
 
-  static bool get writesProgress => usesAndroidTarget || Platform.isAndroid;
-  static bool get startsRemoteSync => writesProgress;
+  static bool get startsRemoteSync => usesAndroidTarget || Platform.isAndroid;
   static bool get _hasWidgetEggs => usesAndroidTarget && Platform.isAndroid;
 
-  static Future<String?> readPool(SharedPreferences prefs, String key) => HomeWidget.getWidgetData<String>(key);
+  static Future<String?> readPool(SharedPreferences prefs, String key) async =>
+      Platform.isAndroid ? await HomeWidget.getWidgetData<String>(key) : prefs.getString(key);
 
   static Future<void> writePool(SharedPreferences prefs, String key, String value) async {
-    await HomeWidget.saveWidgetData<String>(key, value);
+    if (Platform.isAndroid) {
+      await HomeWidget.saveWidgetData<String>(key, value);
+    } else {
+      await prefs.setString(key, value);
+    }
   }
 
   static Future<bool> hasWidgetEgg(String id) async {

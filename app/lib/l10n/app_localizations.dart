@@ -137,6 +137,7 @@ class AppLocalizations {
   String get achievementsLocked => _text('achievementsLocked');
   String get achievementsPlayUnavailable => _text('achievementsPlayUnavailable');
   String get achievementEasterEgg => _text('achievementEasterEgg');
+  String shopText(String key) => _text('rewardShop_$key');
   String achievementTitle(String key) => _text('achievementTitle_$key');
   String achievementDescription(String key) => _text('achievementDescription_$key');
 

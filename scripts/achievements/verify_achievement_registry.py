@@ -12,17 +12,17 @@ def main():
         config = app / "kotlin/com/javiersanchez/wombo_combo/playgames/PlayGamesConfiguration.kt"
         source = config.read_text(encoding="utf-8")
         bindings = re.findall(r'"([a-z0-9_]+)" to R\.string\.(achievement_[a-z0-9_]+)', source)
-        assert len(bindings) == len(dict(bindings)) == 37, platform
-        assert len({resource for _, resource in bindings}) == 37, platform
+        assert len(bindings) == len(dict(bindings)) == 38, platform
+        assert len({resource for _, resource in bindings}) == 38, platform
         resources = ET.parse(app / "res/values/play_games.xml").getroot()
         entries = [element for element in resources.findall("string")
                    if element.attrib["name"].startswith("achievement_")]
-        assert len(entries) == 37, platform
+        assert len(entries) == 38, platform
         ids = {element.attrib["name"]: element.text for element in entries}
-        assert len(ids) == 37 and set(ids) == {resource for _, resource in bindings}, platform
+        assert len(ids) == 38 and set(ids) == {resource for _, resource in bindings}, platform
         assert all(re.fullmatch(r"CgkIrrqRrvASEAIQ[A-Za-z0-9_-]{2}", value or "")
                    for value in ids.values()), platform
-        assert len(set(ids.values())) == 37, platform
+        assert len(set(ids.values())) == 38, platform
         assert resources.findtext("string[@name='game_services_project_id']") == "648636816686", platform
         registry = {key: ids[resource] for key, resource in bindings}
         registries.append(registry)

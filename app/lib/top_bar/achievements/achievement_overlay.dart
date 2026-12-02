@@ -3,6 +3,7 @@ import '../../common/screen_components.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
 import '../../common/app_accessibility.dart';
+import '../../common/layout_metrics.dart';
 import '../../common/event_theme.dart';
 import '../../l10n/l10n.dart';
 import '../audio/app_audio_controller.dart';
@@ -11,6 +12,7 @@ import '../../achievements/achievement_visibility.dart';
 import '../../achievements/achievement_service.dart';
 import '../../common/webp_icon.dart';
 import 'achievement_native_ui.dart';
+import 'shop_screen.dart';
 
 /// A local presentation of the same achievement keys reported to Google Play.
 /// No separate counters or unlock criteria are introduced here.
@@ -54,7 +56,17 @@ class _AchievementsTrophyButtonState extends State<AchievementsTrophyButton> {
     return IconButton(
       tooltip: context.l10n.achievementsTitle,
       onPressed: _opening ? null : _open,
-      icon: WebpIcon('ui_trophy.webp', color: AppEventPalette.topBarIcon(context)),
+      icon: ListenableBuilder(
+        listenable: AchievementService.instance,
+        builder: (context, _) => FutureBuilder<AchievementRewards>(
+          future: AchievementService.instance.rewards,
+          builder: (context, snapshot) => _RewardIcon(
+            size: widget.iconSize,
+            pending: snapshot.data?.hasPending ?? false,
+            trophy: true
+          )
+        )
+      ),
       iconSize: widget.iconSize,
       color: AppEventPalette.topBarIcon(context),
       padding: EdgeInsets.zero,
@@ -71,27 +83,33 @@ class _AchievementsScreen extends StatefulWidget {
 }
 
 class _AchievementsScreenState extends State<_AchievementsScreen> {
-  late Future<AchievementSyncUpdate> _progress;
+  Future<AchievementRewards> get _progress => AchievementService.instance.rewards;
   bool _nativeUnavailable = false;
   bool _openingNative = false;
 
   @override
   void initState() {
     super.initState();
-    _refresh();
+    AchievementService.instance.addListener(_onCalendarChanged);
     AppEventThemeController.instance.addListener(_onCalendarChanged);
   }
 
   @override
   void dispose() {
+    AchievementService.instance.removeListener(_onCalendarChanged);
     AppEventThemeController.instance.removeListener(_onCalendarChanged);
     super.dispose();
   }
 
   void _onCalendarChanged() => setState(() {});
 
-  void _refresh() {
-    _progress = AchievementService.instance.readLocalProgress();
+  Future<void> _claim(AchievementEntry item) async {
+    AppAudioController.instance.playTick();
+    try {
+      await AchievementService.instance.claim(item);
+    } catch (_) {
+      if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.l10n.achievementsLoadError)));
+    }
   }
 
   Future<void> _openGooglePlayAchievements() async {
@@ -114,6 +132,8 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
   @override
   Widget build(BuildContext context) {
     final headerActionSize = (MediaQuery.sizeOf(context).width * 0.11).clamp(32.0, 44.0).toDouble();
+    final iconSize = LayoutMetrics.icon(context, 21);
+    final gap = LayoutMetrics.byWidth(context, 6);
     final headerColor = AppEventPalette.isSeasonal
         ? AppEventPalette.overlayAccent(context) : AppEventPalette.lightTextColor(Colors.white);
 
@@ -125,7 +145,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
             child: Column(
               children: [
               Padding(
-                padding: const EdgeInsets.fromLTRB(18, 12, 8, 10),
+                padding: EdgeInsets.fromLTRB(gap * 2, gap * 2, gap, gap * 1.5),
                 child: Row(
                   children: [
                     IconButton(
@@ -134,13 +154,18 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                         AppAudioController.instance.playTick();
                         Navigator.of(context).pop();
                       },
-                      icon: Icon(Icons.arrow_back, color: headerColor),
+                      icon: Icon(Icons.arrow_back, size: iconSize, color: headerColor),
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                     ),
-                    WebpIcon('ui_trophy.webp', color: AppEventPalette.isSeasonal
-                        ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166), size: 21),
-                    const SizedBox(width: 12),
+                    FutureBuilder<AchievementRewards>(
+                      future: _progress,
+                      builder: (context, snapshot) => _RewardIcon(
+                        size: iconSize, pending: snapshot.data?.hasPending ?? false, trophy: true,
+                        color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166)
+                      )
+                    ),
+                    SizedBox(width: gap),
                     Expanded(
                       child: Semantics(
                         header: true,
@@ -151,17 +176,37 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                           style: TextStyle(
                             color: AppEventPalette.isEaster && !AppEventPalette.darkAppearance ? AppEventPalette.easterPink
                               : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.lightTextColor(Colors.white)),
-                            fontSize: 20,
+                            fontSize: LayoutMetrics.font(context, 20),
                             fontWeight: FontWeight.w700
                           )
                         )
                       )
                     ),
+                    FutureBuilder<AchievementRewards>(
+                      future: _progress,
+                      builder: (context, snapshot) {
+                        final points = snapshot.data?.points;
+                        return ConstrainedBox(
+                          constraints: BoxConstraints(maxWidth: headerActionSize * 2),
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Row(mainAxisSize: MainAxisSize.min, children: [
+                              _RewardIcon(size: iconSize),
+                              SizedBox(width: gap / 2),
+                              Semantics(
+                                label: context.l10n.versusText('precisionPoints'),
+                                child: Text(points?.toString() ?? '…', style: TextStyle(color: headerColor, fontSize: LayoutMetrics.font(context, 17)))
+                              )
+                            ])
+                          )
+                        );
+                      }
+                    ),
                     if (showNativeAchievementButton)
                       IconButton(
                         tooltip: 'Google Play Games',
                         onPressed: _openingNative ? null : _openGooglePlayAchievements,
-                        icon: WebpIcon('ui_google_play.webp', color: headerColor, size: 21),
+                        icon: WebpIcon('ui_google_play.webp', color: headerColor, size: iconSize),
                         padding: EdgeInsets.zero,
                         constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                       ),
@@ -169,17 +214,18 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                       tooltip: context.l10n.achievementsRefreshProgress,
                       onPressed: () {
                         AppAudioController.instance.playTick();
-                        setState(_refresh);
+                        AchievementService.instance.refreshRewards();
                       },
-                      icon: Icon(Icons.refresh, color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white70),
+                      icon: Icon(Icons.refresh, size: iconSize, color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white70),
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                     ),
-                    // Reserved for the future in-app shop; no purchase action yet.
+
                     IconButton(
-                      onPressed: null,
+                      onPressed: () => openRewardShop(context),
+                      tooltip: context.l10n.shopText('title'),
                       key: const ValueKey('achievements-shop-button'),
-                      icon: const Icon(Icons.storefront_outlined),
+                      icon: Icon(Icons.storefront_outlined, size: iconSize),
                       disabledColor: headerColor.withValues(alpha: 0.45),
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
@@ -197,7 +243,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                   )
                 ),
               Expanded(
-                child: FutureBuilder<AchievementSyncUpdate>(
+                child: FutureBuilder<AchievementRewards>(
                   future: _progress,
                   builder: (context, snapshot) {
                     if (snapshot.hasError) {
@@ -217,10 +263,11 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                       return Center(child: CircularProgressIndicator(color: AppEventPalette.isSeasonal
                           ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166)));
                     }
-                    final progress = snapshot.requireData;
+                    final rewards = snapshot.requireData;
+                    final progress = rewards.progress;
                     final date = DateTime.now();
                     final visibleEntries = orderedAchievementEntries(
-                      achievementEntries.where((item) => isAchievementVisible(item, progress, date)), progress
+                      achievementEntries.where((item) => isAchievementVisible(item, progress, date)), progress, claimed: rewards.claimed
                     );
                     final completed = visibleEntries.where((item) => item.isComplete(progress)).length;
                     final total = visibleEntries.length;
@@ -254,7 +301,8 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                             separatorBuilder: (_, __) => const SizedBox(height: 8),
                             itemBuilder: (context, index) => _AchievementTile(
                               item: visibleEntries[index],
-                              progress: progress
+                              progress: progress,
+                              onClaim: rewards.canClaim(visibleEntries[index]) ? () => _claim(visibleEntries[index]) : null
                             )
                           )
                         )
@@ -275,11 +323,13 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
 class _AchievementTile extends StatelessWidget {
   const _AchievementTile({
     required this.item,
-    required this.progress
+    required this.progress,
+    required this.onClaim
   });
 
   final AchievementEntry item;
   final AchievementSyncUpdate progress;
+  final VoidCallback? onClaim;
 
   @override
   Widget build(BuildContext context) {
@@ -378,10 +428,46 @@ class _AchievementTile extends StatelessWidget {
                   ]
                 ]
               )
-            )
+            ),
+            if (onClaim != null)
+              IconButton(
+                key: ValueKey('claim-${item.key}'),
+                tooltip: '${context.l10n.achievementTitle(item.key)} · +${item.reward} ${context.l10n.versusText('precisionPoints')}',
+                onPressed: onClaim,
+                icon: _RewardIcon(size: tileIconSize * 0.8, pending: true)
+              )
           ]
         )
       )
     );
   }
+}
+
+class _RewardIcon extends StatelessWidget {
+  const _RewardIcon({required this.size, this.pending = false, this.trophy = false, this.color});
+
+  final double size;
+  final bool pending;
+  final bool trophy;
+  final Color? color;
+
+  @override
+  Widget build(BuildContext context) => SizedBox.square(
+    dimension: size,
+    child: Stack(children: [
+      if (trophy)
+        WebpIcon('ui_trophy.webp', size: size, color: color ?? AppEventPalette.topBarIcon(context))
+      else
+        Image.asset('assets/memory/diamond.webp', width: size, height: size, excludeFromSemantics: true),
+      if (pending)
+        Positioned(
+          top: 0, right: 0,
+          child: Container(
+            key: ValueKey(trophy ? 'trophy-pending-dot' : 'reward-pending-dot'),
+            width: size * 0.32, height: size * 0.32,
+            decoration: BoxDecoration(color: Colors.red, shape: BoxShape.circle, border: Border.all(color: Colors.white, width: 1))
+          )
+        )
+    ])
+  );
 }

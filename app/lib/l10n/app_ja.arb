@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "ミニゲーム探検家",
   "achievementDescription_minigame_explorer": "ギャラリーから13種類すべてのミニゲームをプレイしよう。",
   "achievementTitle_impostor_role_master": "全役職の達人",
-  "achievementDescription_impostor_role_master": "インポスターで、同じプレイヤーが市民、インポスター、潜入者の各役職で勝利しよう。"
+  "achievementDescription_impostor_role_master": "インポスターで、同じプレイヤーが市民、インポスター、潜入者の各役職で勝利しよう。",
+  "achievementTitle_filthy_rich": "桁違いの大金持ち",
+  "achievementDescription_filthy_rich": "所持ポイントを1,000まで貯めよう。"
 }

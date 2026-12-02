@@ -46,6 +46,7 @@ object PlayGamesConfiguration {
         "christmas_list_switch" to R.string.achievement_christmas_list_switch,
         "easter_eggs" to R.string.achievement_easter_eggs,
         "impostor_role_master" to R.string.achievement_impostor_role_master,
+        "filthy_rich" to R.string.achievement_filthy_rich,
         "minigame_explorer" to R.string.achievement_minigame_explorer,
     )
 

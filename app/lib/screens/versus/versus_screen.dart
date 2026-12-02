@@ -1,3 +1,4 @@
+import '../../achievements/game_play_clock.dart';
 import 'dart:async' show unawaited;
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
@@ -41,7 +42,7 @@ class VersusScreen extends StatefulWidget {
   State<VersusScreen> createState() => _VersusScreenState();
 }
 
-class _VersusScreenState extends State<VersusScreen> {
+class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusScreen> {
   static const String _poolKey = 'versusChallenges';
   final math.Random _random = math.Random();
   // Used only when persistent storage is temporarily unavailable.

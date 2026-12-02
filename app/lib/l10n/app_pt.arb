@@ -575,5 +575,7 @@
   "achievementTitle_minigame_explorer": "Explorador de minijogos",
   "achievementDescription_minigame_explorer": "Joga aos 13 minijogos a partir da galeria.",
   "achievementTitle_impostor_role_master": "Mestre de todos os papéis",
-  "achievementDescription_impostor_role_master": "Em Impostor, vence com o mesmo jogador como civil, impostor e infiltrado."
+  "achievementDescription_impostor_role_master": "Em Impostor, vence com o mesmo jogador como civil, impostor e infiltrado.",
+  "achievementTitle_filthy_rich": "Podre de rico",
+  "achievementDescription_filthy_rich": "Acumule um saldo de 1.000 pontos."
 }

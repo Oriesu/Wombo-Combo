@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Raziskovalec miniiger",
   "achievementDescription_minigame_explorer": "Odigraj vseh 13 miniiger iz galerije.",
   "achievementTitle_impostor_role_master": "Mojster vseh vlog",
-  "achievementDescription_impostor_role_master": "V igri Slepar z istim igralcem zmagaj kot civilist, slepar in tajni agent."
+  "achievementDescription_impostor_role_master": "V igri Slepar z istim igralcem zmagaj kot civilist, slepar in tajni agent.",
+  "achievementTitle_filthy_rich": "Nesramno bogat",
+  "achievementDescription_filthy_rich": "Na računu zberi 1.000 točk."
 }

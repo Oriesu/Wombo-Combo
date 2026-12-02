@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "חוקר המיני־משחקים",
   "achievementDescription_minigame_explorer": "שחקו בכל 13 המיני־משחקים מתוך הגלריה.",
   "achievementTitle_impostor_role_master": "אלוף בכל התפקידים",
-  "achievementDescription_impostor_role_master": "נצחו במשחק המתחזה עם אותו שחקן בתפקידי האזרח, המתחזה והסוכן הסמוי."
+  "achievementDescription_impostor_role_master": "נצחו במשחק המתחזה עם אותו שחקן בתפקידי האזרח, המתחזה והסוכן הסמוי.",
+  "achievementTitle_filthy_rich": "עשיר כקורח",
+  "achievementDescription_filthy_rich": "צברו יתרה של 1,000 נקודות."
 }

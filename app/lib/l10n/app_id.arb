@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Penjelajah Gim Mini",
   "achievementDescription_minigame_explorer": "Mainkan semua 13 gim mini dari galeri.",
   "achievementTitle_impostor_role_master": "Ahli Semua Peran",
-  "achievementDescription_impostor_role_master": "Menangkan Impostor dengan pemain yang sama sebagai warga sipil, penipu, dan penyusup."
+  "achievementDescription_impostor_role_master": "Menangkan Impostor dengan pemain yang sama sebagai warga sipil, penipu, dan penyusup.",
+  "achievementTitle_filthy_rich": "Tajir melintir",
+  "achievementDescription_filthy_rich": "Kumpulkan saldo 1.000 poin sekaligus."
 }

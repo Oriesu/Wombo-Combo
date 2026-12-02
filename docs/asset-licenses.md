@@ -25,7 +25,7 @@ Redistribution clearance applies to source trees, Git history, release artifacts
 
 ## Player avatar source register
 
-This historical record applies only to removed third-party artwork and not to the current player avatars.
+The maintainer supplied 17 additional WebP player avatars, including the pumpkin, Santa and the Easter bunny. They are packaged in the shared players directory.
 
 ### Historical source register (replaced artwork)
 

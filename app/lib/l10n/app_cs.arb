@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Průzkumník miniher",
   "achievementDescription_minigame_explorer": "Zahraj si všech 13 miniher z galerie.",
   "achievementTitle_impostor_role_master": "Mistr všech rolí",
-  "achievementDescription_impostor_role_master": "Ve hře Podvodník vyhraj se stejným hráčem jako civilista, podvodník i infiltrátor."
+  "achievementDescription_impostor_role_master": "Ve hře Podvodník vyhraj se stejným hráčem jako civilista, podvodník i infiltrátor.",
+  "achievementTitle_filthy_rich": "Nechutně bohatý",
+  "achievementDescription_filthy_rich": "Měj na účtu najednou 1 000 bodů."
 }

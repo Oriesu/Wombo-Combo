@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Истраживач мини-игара",
   "achievementDescription_minigame_explorer": "Одиграј свих 13 мини-игара из галерије.",
   "achievementTitle_impostor_role_master": "Мајстор свих улога",
-  "achievementDescription_impostor_role_master": "У игри Уљез победи истим играчем као цивил, уљез и тајни агент."
+  "achievementDescription_impostor_role_master": "У игри Уљез победи истим играчем као цивил, уљез и тајни агент.",
+  "achievementTitle_filthy_rich": "Безобразно богат",
+  "achievementDescription_filthy_rich": "Сакупи 1.000 поена на рачуну."
 }

@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Истражувач на миниигри",
   "achievementDescription_minigame_explorer": "Одиграј ги сите 13 миниигри од галеријата.",
   "achievementTitle_impostor_role_master": "Мајстор на сите улоги",
-  "achievementDescription_impostor_role_master": "Во „Измамник“ победи со истиот играч како цивил, измамник и таен агент."
+  "achievementDescription_impostor_role_master": "Во „Измамник“ победи со истиот играч како цивил, измамник и таен агент.",
+  "achievementTitle_filthy_rich": "Баснословно богат",
+  "achievementDescription_filthy_rich": "Собери 1.000 поени на сметката."
 }

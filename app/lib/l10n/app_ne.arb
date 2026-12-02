@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "मिनिगेम अन्वेषक",
   "achievementDescription_minigame_explorer": "ग्यालरीबाट सबै १३ मिनिगेम खेल्नुहोस्।",
   "achievementTitle_impostor_role_master": "सबै भूमिकाका निपुण खेलाडी",
-  "achievementDescription_impostor_role_master": "इम्पोस्टरमा एउटै खेलाडीले नागरिक, ढोंगी र घुसपैठियाको भूमिकामा जित्नुहोस्।"
+  "achievementDescription_impostor_role_master": "इम्पोस्टरमा एउटै खेलाडीले नागरिक, ढोंगी र घुसपैठियाको भूमिकामा जित्नुहोस्।",
+  "achievementTitle_filthy_rich": "अथाह धनी",
+  "achievementDescription_filthy_rich": "एकै समयमा १,००० अङ्क जम्मा गर्नुहोस्।"
 }

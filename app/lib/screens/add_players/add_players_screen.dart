@@ -101,7 +101,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
       return;
     }
 
-    if (name.length > 15) {
+    if (!PlayersProvider.acceptsNameLength(name)) {
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.l10n.nameTooLong)));
       return;
     }

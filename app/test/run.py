@@ -18,7 +18,7 @@ def replacements(platform):
     return {
         "wombo_combo_test_target": "wombo_combo_android" if platform == "android_legacy" else f"wombo_combo_{platform}",
         "__AUDIO_EXT__": "m4a" if platform == "ios" else "ogg",
-        "__ASSET_COUNT__": "659" if platform == "web" else "660",
+        "__ASSET_COUNT__": "676" if platform == "web" else "677",
         "__CATALOG_PACKAGE__": "wombo_combo_assets_ios" if platform == "ios" else "wombo_combo_assets_non_ios",
         "__OTHER_CATALOG_PACKAGE__": "wombo_combo_assets_non_ios" if platform == "ios" else "wombo_combo_assets_ios",
         "__OTHER_ICON_PACKAGE__": "wombo_combo_assets_standard" if platform == "android_legacy" else "wombo_combo_assets_legacy",

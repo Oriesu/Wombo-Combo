@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Mini Oyun Kâşifi",
   "achievementDescription_minigame_explorer": "Galerideki 13 mini oyunun hepsini oyna.",
   "achievementTitle_impostor_role_master": "Tüm Rollerin Ustası",
-  "achievementDescription_impostor_role_master": "Sahtekâr oyununda aynı oyuncuyla sivil, sahtekâr ve sızmacı olarak kazan."
+  "achievementDescription_impostor_role_master": "Sahtekâr oyununda aynı oyuncuyla sivil, sahtekâr ve sızmacı olarak kazan.",
+  "achievementTitle_filthy_rich": "Akıl almaz zenginlik",
+  "achievementDescription_filthy_rich": "Bakiyende aynı anda 1.000 puan biriktir."
 }

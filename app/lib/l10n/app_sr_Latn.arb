@@ -538,5 +538,7 @@
   "achievementDescription_easter_eggs": "Pronađi svih sedam skrivenih uskršnjih jaja.",
   "achievementEasterEgg": "Skriveno uskršnje jaje",
   "supportLicenses": "Prikaži licence",
-  "drinkingRules": "Pravila pijenja"
+  "drinkingRules": "Pravila pijenja",
+  "achievementTitle_filthy_rich": "Bezobrazno bogat",
+  "achievementDescription_filthy_rich": "Sakupi 1.000 poena na računu."
 }

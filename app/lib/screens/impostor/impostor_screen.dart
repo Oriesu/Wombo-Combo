@@ -1,3 +1,4 @@
+import '../../achievements/game_play_clock.dart';
 import 'dart:async' show unawaited;
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
@@ -26,7 +27,7 @@ class ImpostorScreen extends StatefulWidget {
   State<ImpostorScreen> createState() => _ImpostorScreenState();
 }
 
-class _ImpostorScreenState extends State<ImpostorScreen> {
+class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<ImpostorScreen> {
   static const Color gold = Color(0xFFFFD166);
   static const Color blue = Color(0xFF0066FF);
 

@@ -1,3 +1,5 @@
+import '../../common/player/player_provider.dart';
+import '../../common/player/avatar_image.dart';
 import 'package:flutter/material.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/app_accessibility.dart';
@@ -182,7 +184,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                                     isDense: true
                                   ),
                                   textAlignVertical: TextAlignVertical.center,
-                                  maxLength: 15,
+                                  maxLength: PlayersProvider.reviewPlayerName.length,
                                   onChanged: (value) {
                                     widget.newPlayerNameController.text = value;
                                   },
@@ -347,7 +349,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
             width: metrics.icon(24),
             height: metrics.icon(24),
             margin: EdgeInsets.only(right: metrics.padding(10)),
-            child: Image.asset(
+            child: avatarImage(
               widget.getPlayerIconPath(index),
               width: metrics.icon(24),
               height: metrics.icon(24),
@@ -409,7 +411,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
       return;
     }
 
-    if (name.length > 15) {
+    if (!PlayersProvider.acceptsNameLength(name)) {
       _showSnackBar(context.l10n.nameTooLong);
       return;
     }

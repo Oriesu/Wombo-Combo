@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "Mvumbuzi wa michezo midogo",
   "achievementDescription_minigame_explorer": "Cheza michezo yote 13 midogo kutoka kwenye matunzio.",
   "achievementTitle_impostor_role_master": "Bingwa wa majukumu yote",
-  "achievementDescription_impostor_role_master": "Katika Impostor, shinda kwa kutumia mchezaji yuleyule kama raia, tapeli na jasusi."
+  "achievementDescription_impostor_role_master": "Katika Impostor, shinda kwa kutumia mchezaji yuleyule kama raia, tapeli na jasusi.",
+  "achievementTitle_filthy_rich": "Tajiri kupindukia",
+  "achievementDescription_filthy_rich": "Kusanya salio la pointi 1,000 kwa wakati mmoja."
 }

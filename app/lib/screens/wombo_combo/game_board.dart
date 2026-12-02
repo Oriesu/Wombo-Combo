@@ -1,3 +1,4 @@
+import '../../common/player/avatar_image.dart';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../../common/layout_metrics.dart';
@@ -311,7 +312,7 @@ class GameBoard extends StatelessWidget {
             child: SizedBox(
               width: markerSize,
               height: markerSize,
-              child: Image.asset(getPlayerIconPath(playerIndex), fit: BoxFit.contain, excludeFromSemantics: true)
+              child: avatarImage(getPlayerIconPath(playerIndex), fit: BoxFit.contain, excludeFromSemantics: true)
             )
           ),
           builder: (context, progress, child) {
@@ -343,7 +344,7 @@ class GameBoard extends StatelessWidget {
         Positioned(
           bottom: cellSize * (1 / 38),
           right: rightMargin,
-          child: Image.asset(
+          child: avatarImage(
             getPlayerIconPath(playerIndex),
             width: markerSize,
             height: markerSize,

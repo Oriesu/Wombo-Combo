@@ -573,5 +573,7 @@
   "achievementTitle_minigame_explorer": "മിനിഗെയിം പര്യവേക്ഷകൻ",
   "achievementDescription_minigame_explorer": "ഗാലറിയിൽ നിന്ന് 13 മിനിഗെയിമുകളും കളിക്കുക.",
   "achievementTitle_impostor_role_master": "എല്ലാ വേഷങ്ങളിലും മിടുക്കൻ",
-  "achievementDescription_impostor_role_master": "ഇംപോസ്റ്ററിൽ ഒരേ കളിക്കാരനായി സാധാരണക്കാരൻ, ആൾമാറാട്ടക്കാരൻ, നുഴഞ്ഞുകയറ്റക്കാരൻ എന്നീ വേഷങ്ങളിൽ ജയിക്കുക."
+  "achievementDescription_impostor_role_master": "ഇംപോസ്റ്ററിൽ ഒരേ കളിക്കാരനായി സാധാരണക്കാരൻ, ആൾമാറാട്ടക്കാരൻ, നുഴഞ്ഞുകയറ്റക്കാരൻ എന്നീ വേഷങ്ങളിൽ ജയിക്കുക.",
+  "achievementTitle_filthy_rich": "അതിസമ്പന്നൻ",
+  "achievementDescription_filthy_rich": "ഒരേസമയം 1,000 പോയിന്റ് സമ്പാദിച്ച് കൈവശം വയ്ക്കൂ."
 }
