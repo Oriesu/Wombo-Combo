@@ -376,7 +376,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
       "Wechsle mit einem Spieler während Weihnachten zwischen den Listen der braven und unartigen Kinder des Weihnachtsmanns.",
     "achievementTitle_easter_eggs": "Ostern: Eiersuche",
     "achievementDescription_easter_eggs": "Finde alle sieben versteckten Ostereier.",
-    "achievementEasterEgg": "Verstecktes Osterei"
+    "achievementEasterEgg": "Verstecktes Osterei",
+    "drinkingRules": "Trinkregeln"
   },
   "dsb": <String, String>{
     "achievementDescription_generic_all_played": "Grajśo wšykne wósym powšykne grajowe modusy."
@@ -637,7 +638,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
       "Faites passer un joueur de la liste des enfants sages à celle des enfants désobéissants du père Noël, ou inversement.",
     "achievementTitle_easter_eggs": "Pâques : Chasse aux œufs",
     "achievementDescription_easter_eggs": "Trouvez les sept œufs cachés pendant Pâques.",
-    "achievementEasterEgg": "Œuf de Pâques caché"
+    "achievementEasterEgg": "Œuf de Pâques caché",
+    "drinkingRules": "Règles de consommation d’alcool"
   },
   "ga": <String, String>{
     "achievementDescription_generic_all_played": "Imir na hocht mód cóisire ar fad.",
@@ -1030,7 +1032,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Sposta un giocatore tra le liste dei bambini buoni e cattivi di Babbo Natale durante Natale.",
     "achievementTitle_easter_eggs": "Pasqua: Caccia alle uova",
     "achievementDescription_easter_eggs": "Trova tutte e sette le uova nascoste durante Pasqua.",
-    "achievementEasterEgg": "Uovo di Pasqua nascosto"
+    "achievementEasterEgg": "Uovo di Pasqua nascosto",
+    "drinkingRules": "Regole per bere"
   },
   "ja": <String, String>{
     "achievementDescription_generic_all_played": "パーティーの8つのモードをすべてプレイする。",
