@@ -15,7 +15,7 @@ The current Android, iOS and Web projects use the modern Flutter toolchain; the 
 
 ## Game modes
 
-Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3 2 1, Team Challenges, Horse Race, Roulette, Impostor and Versus. A separate gallery opens interactive Versus minigames directly. See [Game modes and rules](docs/game-modes.md).
+Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. A separate gallery opens interactive Versus minigames directly. See [Game modes and rules](docs/game-modes.md).
 
 ## Documentation
 

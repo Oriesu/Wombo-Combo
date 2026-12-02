@@ -20,9 +20,9 @@ Standard achievements unlock when their condition is met. Incremental achievemen
 | `roulette_master_of_gambling` | Roulette: Master of Gambling | Win a roulette bet on zero. | Standard | 165 | `CgkIrrqRrvASEAIQBQ` |
 | `daredevil_100` | Truth or Dare: Daredevil | Discover 100 dares. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQBg` |
 | `daredevil_all` | Truth or Dare: Daredevil II | Discover every dare. | Standard | 125 | `CgkIrrqRrvASEAIQGg` |
-| `countdown_100` | 3 2 1 Drink: Rookie | Discover 100 countdown prompts. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQCw` |
-| `countdown_300` | 3 2 1 Drink: Expert | Discover 300 countdown prompts. | Incremental (300) | 135 | `CgkIrrqRrvASEAIQDg` |
-| `countdown_all` | 3 2 1 Drink: Legend | Discover every countdown prompt. | Standard | 75 | `CgkIrrqRrvASEAIQFg` |
+| `countdown_100` | 3, 2, 1...!: Rookie | Discover 100 countdown prompts. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQCw` |
+| `countdown_300` | 3, 2, 1...!: Expert | Discover 300 countdown prompts. | Incremental (300) | 135 | `CgkIrrqRrvASEAIQDg` |
+| `countdown_all` | 3, 2, 1...!: Legend | Discover every countdown prompt. | Standard | 75 | `CgkIrrqRrvASEAIQFg` |
 | `never_100` | Never Have I Ever: Rookie | Discover 100 Never Have I Ever prompts. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQGw` |
 | `never_300` | Never Have I Ever: Regular | Discover 300 Never Have I Ever prompts. | Incremental (300) | 135 | `CgkIrrqRrvASEAIQEw` |
 | `never_500` | Never Have I Ever: Expert | Discover 500 Never Have I Ever prompts. | Incremental (500) | 135 | `CgkIrrqRrvASEAIQEg` |
@@ -33,7 +33,7 @@ Standard achievements unlock when their condition is met. Incremental achievemen
 | `generic_most_likely_played` | Most Likely: First Pick | Play Most Likely. | Standard | 5 | `CgkIrrqRrvASEAIQDA` |
 | `generic_terrible_played` | Terrible Decisions: Tough Choice | Play Terrible Decisions. | Standard | 5 | `CgkIrrqRrvASEAIQAQ` |
 | `generic_truth_dare_played` | Truth or Dare: Your Move | Play Truth or Dare. | Standard | 5 | `CgkIrrqRrvASEAIQFQ` |
-| `generic_321_played` | 3 2 1 Drink: Countdown Started | Play 3 2 1. | Standard | 5 | `CgkIrrqRrvASEAIQFw` |
+| `generic_321_played` | 3, 2, 1...!: Countdown Started | Play 3, 2, 1...! | Standard | 5 | `CgkIrrqRrvASEAIQFw` |
 | `generic_teams_played` | Team Challenges: Team Player | Play Team Challenges. | Standard | 5 | `CgkIrrqRrvASEAIQAg` |
 | `generic_all_played` | Party Mode Explorer | Explore all game modes. | Standard | 20 | `CgkIrrqRrvASEAIQEQ` |
 | `generic_impostor_played` | Impostor: Under Suspicion | Play Impostor once. | Standard | 5 | `CgkIrrqRrvASEAIQHg` |
@@ -50,7 +50,7 @@ The local screen sorts visible achievements by completion first, then descending
 
 - Prompt achievements count distinct semantic indices within their corresponding prompt pools. Repeated prompts do not increase discovery progress.
 - Impostor counts the civilian word from each of the 300 distinct pairs, not the infiltrator word. The first successful setup records participation.
-- Party Mode Explorer requires participation in all eleven main modes: Wombo Combo, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3 2 1, Team Challenges, Horse Race, Roulette, Impostor and Versus. Wombo Combo counts from the first dice roll (or a previous finish); Horse Race counts from starting a race and Roulette from play. The direct minigame gallery is not a separate main mode. Previously earned six- and eight-mode Explorer unlocks remain valid.
+- Party Mode Explorer requires participation in all eleven main modes: Wombo Combo, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. Wombo Combo counts from the first dice roll (or a previous finish); Horse Race counts from starting a race and Roulette from play. The direct minigame gallery is not a separate main mode. Previously earned six- and eight-mode Explorer unlocks remain valid.
 - Versus participation is recorded when a round is generated, including rounds launched from Teams.
 - Wombo Combo Champion requires completing a game. Roulette tracks participation and winning a bet on zero. Horse Race tracks starting a race and winning with each Spanish-deck suit.
 
