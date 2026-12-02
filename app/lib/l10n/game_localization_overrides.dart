@@ -1221,7 +1221,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "크리스마스 기간에 산타의 착한 아이와 말썽꾸러기 명단 사이에서 플레이어를 옮기세요.",
     "achievementTitle_easter_eggs": "부활절: 달걀 사냥꾼",
     "achievementDescription_easter_eggs": "부활절에 숨겨진 달걀 일곱 개를 모두 찾으세요.",
-    "achievementEasterEgg": "숨겨진 부활절 달걀"
+    "achievementEasterEgg": "숨겨진 부활절 달걀",
+    "drinkingRules": "음주 규칙"
   },
   "kok": <String, String>{
     "achievementDescription_generic_all_played": "सगले आठ जेनेरिक मोड खेळात."
@@ -2332,7 +2333,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "Noel'de bir oyuncuyu Noel Baba'nın uslu ve yaramaz çocuk listeleri arasında değiştir.",
     "achievementTitle_easter_eggs": "Paskalya: Yumurta avcısı",
     "achievementDescription_easter_eggs": "Paskalya'da saklanan yedi yumurtayı bul.",
-    "achievementEasterEgg": "Saklı Paskalya yumurtası"
+    "achievementEasterEgg": "Saklı Paskalya yumurtası",
+    "drinkingRules": "İçki kuralları"
   },
   "uk": <String, String>{
     "achievementDescription_generic_all_played": "Зіграйте в усі вісім режимів для компанії.",
@@ -2511,7 +2513,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "圣诞节期间，将一名玩家在圣诞老人的乖孩子与淘气孩子名单之间调换。",
     "achievementTitle_easter_eggs": "复活节：彩蛋猎人",
     "achievementDescription_easter_eggs": "找到复活节期间藏起来的七枚彩蛋。",
-    "achievementEasterEgg": "隐藏的复活节彩蛋"
+    "achievementEasterEgg": "隐藏的复活节彩蛋",
+    "drinkingRules": "饮酒规则"
   },
   "zh_Hant": <String, String>{
     "achievementDescription_generic_all_played": "體驗全部八種派對遊戲模式。",
@@ -2536,7 +2539,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_christmas_list_switch": "聖誕節期間，將一名玩家在聖誕老人的乖孩子與調皮孩子名單之間調換。",
     "achievementTitle_easter_eggs": "復活節：彩蛋獵人",
     "achievementDescription_easter_eggs": "找到復活節期間藏起來的七枚彩蛋。",
-    "achievementEasterEgg": "隱藏的復活節彩蛋"
+    "achievementEasterEgg": "隱藏的復活節彩蛋",
+    "drinkingRules": "飲酒規則"
   },
   "zu": <String, String>{
     "achievementDescription_generic_all_played": "Dlala zonke izinhlobo eziyisishiyagalombili zemidlalo yephathi.",
