@@ -387,14 +387,14 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                 if (gameLogic.showDrinkingRules) ...[
                   SizedBox(height: metrics.gap(10)),
                   Text(
-                  context.l10n.drinkForEachMissing,
-                  style: TextStyle(
-                    fontSize: metrics.font(16, minimum: 10),
-                    color: AppEventPalette.isChristmas ? AppEventPalette.christmasIndicatorText
-                      : AppEventPalette.lightTextColor(Colors.white).withValues(alpha: 0.82),
-                    height: 1.35
-                  ),
-                  textAlign: TextAlign.center
+                    context.l10n.drinkForEachMissing,
+                    style: TextStyle(
+                      fontSize: metrics.font(16, minimum: 10),
+                      color: AppEventPalette.isChristmas ? AppEventPalette.christmasIndicatorText
+                        : AppEventPalette.lightTextColor(Colors.white).withValues(alpha: 0.82),
+                      height: 1.35
+                    ),
+                    textAlign: TextAlign.center
                   )
                 ],
                 SizedBox(height: metrics.gap(22)),
