@@ -2747,6 +2747,7 @@
       "136": "Yo nunca he inventado una excusa para acercarme a alguien que me gustaba",
       "149": "Yo nunca he escrito a mi ex en mitad de la noche y me he arrepentido al día siguiente",
       "165": "Yo nunca he faltado al trabajo o a clase por haberme quedado despierto hasta muy tarde",
+      "173": "Yo nunca he fingido estar completamente despierto delante de mis padres",
       "188": "Yo nunca he follado con un familiar",
       "211": "Yo nunca he gastado más en ocio que en comida en un mes",
       "242": "Yo nunca he fingido encontrarme bien para no tener que irme de una fiesta",
@@ -2755,6 +2756,7 @@
       "271": "Yo nunca he jugado a encestar pelotas de ping-pong en vasos",
       "286": "Yo nunca he llegado a una fiesta disfrazado sin que fuera una fiesta de disfraces",
       "287": "Yo nunca he llegado al trabajo con la ropa de la noche anterior",
+      "398": "Yo nunca he recibido un vaso de agua en la cara durante una discusión",
       "418": "Yo nunca he cogido sin permiso un accesorio de decoración en una discoteca",
       "447": "Yo nunca he sido pillado por mis padres llegando mucho más tarde de lo acordado",
       "460": "Yo nunca he subido a Instagram una foto de lo que estaba cenando en una fiesta",
@@ -2766,10 +2768,12 @@
       "626": "Yo nunca he bailado a solas en casa como si estuviera en una discoteca"
     },
     "quienMasProbableFrases": {
+      "6": "¿Quién es más probable que se quede dormido antes que nadie esta noche?",
       "12": "¿Quién es más probable que empiece el día comiendo pizza fría?",
       "19": "¿Quién es más probable que diga 'hoy me voy pronto' y termine saliendo el último?",
       "41": "¿Quién es más probable que haya fingido saber las reglas desde el principio del juego?",
       "57": "¿Quién es más probable que necesite otra porción de pizza?",
+      "63": "¿Quién es más probable que no recuerde dónde ha dejado sus cosas después de una noche de fiesta?",
       "87": "¿Quién es más probable que se lo crea todo?",
       "114": "¿Quién es más probable que te ayude cuando te encuentras fatal?"
     },
@@ -2778,7 +2782,9 @@
       "48": "Cita 3 cosas que pueden pasar si te quedas dormido en un avión",
       "73": "Cita 3 formas de conseguir entradas gratis para una fiesta",
       "88": "Cita 3 cosas que siempre llevas cuando vas a una discoteca",
+      "123": "Cita 3 cosas que nunca deberías meterte en la boca",
       "178": "Cita los 3 peores lugares donde quedarse dormido",
+      "189": "Da 3 excusas válidas para rechazar un 'una última canción y nos vamos'",
       "288": "Di 3 ideas para animar una fiesta aburrida",
       "359": "Nombra 3 formas de abrir un bote muy cerrado (+1 si haces una demostración)",
       "367": "Nombra 3 inconvenientes de ir a una cita sin haber dormido"

@@ -2734,5 +2734,65 @@
     "Jackal",
     "Sandal",
     "Milkshake"
-  ]
+  ],
+  "nonDrinkingPrompts": {
+    "yoNuncaFrases": {
+      "0": "Take turns saying something you've never done. Anyone who has done it raises their hand",
+      "29": "I have never tried food from someone else's plate without them noticing",
+      "30": "I have never eaten more than five slices of pizza in one night",
+      "31": "I have never tried a dish that I knew was extremely spicy",
+      "65": "I have never entered an adults-only venue while underage",
+      "69": "I have never driven when I was too tired to concentrate properly",
+      "108": "I have never sworn off partying after an exhausting night out",
+      "136": "I have never made up an excuse to talk to someone I had a crush on",
+      "149": "I have never texted my ex in the middle of the night and regretted it the next day",
+      "165": "I have never missed work or class because I stayed up too late",
+      "173": "I have never pretended to be wide awake in front of my parents",
+      "188": "I have never had sex with a relative",
+      "211": "I have never spent more on entertainment than on food in one month",
+      "242": "I have never pretended to feel fine so I could stay at a party",
+      "244": "I have never gone to class without sleeping at all the night before",
+      "261": "I have never tried to summon a spirit",
+      "271": "I have never played a game of tossing ping-pong balls into cups",
+      "286": "I have never arrived at a party in costume when it wasn't a costume party",
+      "287": "I have never arrived at work wearing the previous night's clothes",
+      "398": "I have never had someone splash water in my face during an argument",
+      "418": "I have never taken a decoration from a nightclub without permission",
+      "447": "I have never been caught by my parents arriving much later than agreed",
+      "460": "I have never posted a photo of my dinner at a party on Instagram",
+      "463": "I have never had to go to the emergency room because of a reckless decision",
+      "480": "I have never had a headache after a sleepless night",
+      "623": "I have never made a fool of myself at a party with my parents",
+      "624": "I have never gone out partying more than three days in a row",
+      "625": "I have never organised a party first thing in the morning",
+      "626": "I have never danced alone at home as if I were in a nightclub"
+    },
+    "quienMasProbableFrases": {
+      "6": "Who is most likely to be the first to fall asleep tonight?",
+      "12": "Who is most likely to start the day with cold pizza?",
+      "19": "Who is most likely to say 'I'm leaving early' and end up being the last to leave?",
+      "41": "Who is most likely to have been pretending to know the rules since the game started?",
+      "57": "Who is most likely to need another slice of pizza?",
+      "63": "Who is most likely to forget where they left their belongings after a night out?",
+      "87": "Who is most likely to believe anything?",
+      "114": "Who is most likely to help you when you're feeling awful?"
+    },
+    "challenges123": {
+      "27": "Name 3 things you say when you wake up after barely sleeping",
+      "48": "Name 3 things that can happen if you fall asleep on a plane",
+      "73": "Name 3 ways to get free tickets to a party",
+      "88": "Name 3 things you always take to a nightclub",
+      "97": "Name 3 things a café employee might say to a customer",
+      "123": "Name 3 things you should never put in your mouth",
+      "178": "Name the 3 worst places to fall asleep",
+      "189": "Give 3 excuses to turn down 'one last song and then we leave'",
+      "288": "Name 3 ways to liven up a boring party",
+      "359": "Name 3 ways to open a tightly sealed jar (+1 if you demonstrate one)",
+      "367": "Name 3 disadvantages of going on a date after a sleepless night"
+    },
+    "preferencias": {
+      "2": "Eat a spoonful of honey from a hairy belly button or French-kiss someone with no teeth?",
+      "48": "Never go out partying again or arrive in pyjamas at every job interview for the rest of your life?"
+    }
+  }
 }
