@@ -1,3 +1,5 @@
+import '../common/notification_dot.dart';
+import 'first_visit_notices.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -35,7 +37,16 @@ class AppTopBar extends StatelessWidget {
   final bool showTitle;
   final BugDiagnosticsBuilder? bugDiagnosticsBuilder;
 
+  Widget _sectionIcon(TopBarSection section, String asset, Color color, double size) => ListenableBuilder(
+    listenable: FirstVisitNotices.instance,
+    builder: (context, child) => NotificationDot(
+      size: size, visible: FirstVisitNotices.instance.pending(section), dotKey: ValueKey('${section.name}-notice-dot'), child: child!
+    ),
+    child: WebpIcon(asset, color: color, size: size)
+  );
+
   void _showLanguageOverlay(BuildContext context) {
+    FirstVisitNotices.instance.opened(TopBarSection.language);
     final localeScope = AppLocaleScope.of(context);
     AppAudioController.instance.playTick();
 
@@ -244,22 +255,28 @@ class AppTopBar extends StatelessWidget {
                             ],
                             IconButton(
                               tooltip: context.l10n.supportProjectTooltip,
-                              onPressed: () => showSupportOverlay(context),
+                              onPressed: () {
+                                FirstVisitNotices.instance.opened(TopBarSection.support);
+                                showSupportOverlay(context);
+                              },
                               color: iconAccent,
                               iconSize: scaledIconSize,
                               padding: EdgeInsets.zero,
                               constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
-                              icon: WebpIcon('ui_mug_hot.webp', color: iconAccent)
+                              icon: _sectionIcon(TopBarSection.support, 'ui_mug_hot.webp', iconAccent, scaledIconSize)
                             ),
                             SizedBox(width: buttonGap),
                             IconButton(
                               tooltip: context.l10n.appearanceTitle,
-                              onPressed: () => showAppearanceOverlay(context),
+                              onPressed: () {
+                                FirstVisitNotices.instance.opened(TopBarSection.appearance);
+                                showAppearanceOverlay(context);
+                              },
                               color: iconAccent,
                               iconSize: scaledIconSize,
                               padding: EdgeInsets.zero,
                               constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
-                              icon: WebpIcon('ui_palette_outlined.webp', color: iconAccent)
+                              icon: _sectionIcon(TopBarSection.appearance, 'ui_palette_outlined.webp', iconAccent, scaledIconSize)
                             ),
                             SizedBox(width: buttonGap),
                             IconButton(
@@ -290,7 +307,7 @@ class AppTopBar extends StatelessWidget {
                                       child: Row(
                                         mainAxisSize: MainAxisSize.min,
                                         children: [
-                                          WebpIcon('ui_public.webp', color: iconAccent, size: scaledIconSize),
+                                          _sectionIcon(TopBarSection.language, 'ui_public.webp', iconAccent, scaledIconSize),
                                           SizedBox(width: languageGap),
                                           Text(languageCode, style: topBarTextStyle)
                                         ]

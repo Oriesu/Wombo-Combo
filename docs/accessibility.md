@@ -155,3 +155,5 @@ Use the in-app bug-report form when accessible, or another available support cha
 The minigames gallery opens the interactive Versus games without drawing from its random challenge pool and uses localized generic player labels. Verify both entry paths, return navigation, focus, text scaling, timing, secret information and reduced motion on each platform. Shared screens do not establish independent gallery accessibility. See [Game modes](game-modes.md).
 
 In the normal light appearance, Button 1 and Button 2 have independent RGB settings. Their defaults are cyan (`#00CCFF`) and pink (`#FF00CC`). Select either button below the RGB sliders to edit it, then use Apply to save. Select the active button again to edit the interface color. Button text switches between black and white for contrast.
+
+On a fresh installation, Support, Appearance and Language each display a red dot until that section is first opened. Each visit is remembered across launches.

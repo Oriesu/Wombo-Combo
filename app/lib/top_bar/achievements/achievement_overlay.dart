@@ -1,3 +1,4 @@
+import '../../common/notification_dot.dart';
 import 'package:flutter/material.dart';
 import '../../common/screen_components.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
@@ -450,22 +451,9 @@ class _RewardIcon extends StatelessWidget {
   final Color? color;
 
   @override
-  Widget build(BuildContext context) => SizedBox.square(
-    dimension: size,
-    child: Stack(children: [
-      if (trophy)
-        WebpIcon('ui_trophy.webp', size: size, color: color ?? AppEventPalette.topBarIcon(context))
-      else
-        Image.asset('assets/memory/diamond.webp', width: size, height: size, excludeFromSemantics: true),
-      if (pending)
-        Positioned(
-          top: 0, right: 0,
-          child: Container(
-            key: ValueKey(trophy ? 'trophy-pending-dot' : 'reward-pending-dot'),
-            width: size * 0.32, height: size * 0.32,
-            decoration: BoxDecoration(color: Colors.red, shape: BoxShape.circle, border: Border.all(color: Colors.white, width: 1))
-          )
-        )
-    ])
+  Widget build(BuildContext context) => NotificationDot(
+    size: size, visible: pending, dotKey: ValueKey(trophy ? 'trophy-pending-dot' : 'reward-pending-dot'),
+    child: trophy ? WebpIcon('ui_trophy.webp', size: size, color: color ?? AppEventPalette.topBarIcon(context))
+        : Image.asset('assets/memory/diamond.webp', width: size, height: size, excludeFromSemantics: true)
   );
 }

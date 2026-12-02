@@ -1,3 +1,4 @@
+import 'top_bar/first_visit_notices.dart';
 import 'dart:async' show unawaited;
 
 import 'package:flutter/material.dart';
@@ -23,6 +24,7 @@ Future<void> startApp() async {
   final localeFuture = SystemLocaleResolver.getActiveLocale();
   final playersFuture = PlayersStorage.loadPlayers();
   final volumeFuture = AppVolumeController.instance.initialize();
+  await FirstVisitNotices.instance.initialize();
   final darkModeFuture = AppDarkModeController.instance.initialize();
 
   final initialActiveLocale = await localeFuture;
