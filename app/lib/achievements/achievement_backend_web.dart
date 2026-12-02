@@ -3,7 +3,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'achievement_catalog.dart';
 
 abstract final class AchievementBackend {
-  static const bool writesProgress = true;
   static const bool startsRemoteSync = false;
 
   static Future<String?> readPool(SharedPreferences prefs, String key) async => prefs.getString(key);

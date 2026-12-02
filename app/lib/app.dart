@@ -6,6 +6,7 @@ import 'common/event_theme.dart';
 import 'common/halloween_animation_overlay.dart';
 import 'common/player/player_provider.dart';
 import 'data/game_data.dart';
+import 'achievements/achievement_service.dart';
 import 'data/prompt_pool_repository.dart';
 import 'l10n/app_localizations.dart';
 import 'l10n/app_locale_scope.dart';
@@ -161,6 +162,7 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
       final activeChanged = activeLocale != _activeLocale;
       final uiChanged = resolvedUiLocale != _uiLocale;
       final gameDataChanged = GameData.loadedLocale != previousGameDataLocale;
+      if (gameDataChanged) AchievementService.instance.refreshRewards();
 
       if (activeChanged || uiChanged || gameDataChanged) {
         final pending = widget.runtime.localeChanged();

@@ -1,6 +1,7 @@
 import 'dart:async' show unawaited;
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../common/event_theme.dart';
@@ -11,7 +12,7 @@ import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
 import 'achievement_routing.dart';
 
-class AchievementService {
+class AchievementService extends ChangeNotifier {
   AchievementService._();
 
   static final AchievementService instance = AchievementService._();
@@ -20,8 +21,39 @@ class AchievementService {
   bool _initialized = false;
   Future<void> _mutationQueue = Future<void>.value();
 
+  static const _claimedKey = 'achievement_claimed_rewards_v1';
+  Future<AchievementRewards>? _rewards;
+
+  Future<AchievementRewards> get rewards => _rewards ??= _readRewards();
+
+  Future<AchievementRewards> _readRewards() async {
+    final progress = await readLocalProgress();
+    final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
+    progress.unlock.addAll(claimed);
+    return AchievementRewards(progress, claimed);
+  }
+
+  void refreshRewards() {
+    _rewards = null;
+    notifyListeners();
+  }
+
+  Future<void> claim(AchievementEntry item) => _enqueue(() async {
+    await _ensureInitialized();
+    final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
+    if (claimed.contains(item.key) || !achievementEntries.contains(item)) return;
+    if (!item.isComplete(await _collectLocalProgress())) return;
+    claimed.add(item.key);
+    try {
+      if (!await _prefs!.setStringList(_claimedKey, claimed.toList())) throw StateError('Could not save achievement reward');
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
+    }
+  });
+
   Future<void> initialize() async {
-    if (!AchievementBackend.writesProgress || _initialized) return;
+    if (_initialized) return;
     await _ensureInitialized();
     if (AchievementBackend.startsRemoteSync) {
       unawaited(syncAll());
@@ -99,7 +131,7 @@ class AchievementService {
       await _prefs!.setStringList(key, games.toList());
       await _syncRemote(_crossModeProgress());
     }
-  }, localOnAllPlatforms: true);
+  });
 
   Future<void> recordImpostorWins(Map<String, String> winners) => _enqueue(() async {
     await _ensureInitialized();
@@ -110,7 +142,7 @@ class AchievementService {
     }
     await _prefs!.setStringList(key, wins.toList());
     await _syncRemote(_crossModeProgress());
-  }, localOnAllPlatforms: true);
+  });
 
   AchievementSyncUpdate _crossModeProgress() {
     final roles = <String, Set<String>>{};
@@ -217,21 +249,19 @@ class AchievementService {
 
   // Read from the same local state used to synchronize Google Play Games.
   // A snapshot is also available on iOS and while offline.
-  Future<AchievementSyncUpdate> readLocalProgress() async {
-    await _mutationQueue;
-    return _collectLocalProgress();
+  Future<AchievementSyncUpdate> readLocalProgress() {
+    final next = _mutationQueue.then((_) => _collectLocalProgress());
+    _mutationQueue = next.then<void>((_) {}, onError: (Object _) {});
+    return next;
   }
 
   Future<AchievementSyncUpdate> _collectLocalProgress() async {
     await _ensureInitialized();
     final update = _crossModeProgress();
-    if (!GameData.isLoaded) {
-      if (!usesWebGameLayout) return update;
-      await GameData.ensureLoaded();
-    }
+    if (!GameData.isLoaded && usesWebGameLayout) await GameData.ensureLoaded();
 
     await AchievementBackend.mergeWidgetEggs(_prefs!);
-    final lengths = _poolLengths();
+    final lengths = GameData.isLoaded ? _poolLengths() : const <String, int>{};
     for (final entry in lengths.entries) {
       final discovered = await _readDiscovered(entry.key, entry.value);
       update.merge(AchievementRules.forPromptPool(
@@ -334,9 +364,8 @@ class AchievementService {
     _initialized = true;
   }
 
-  Future<void> _enqueue(Future<void> Function() operation, {bool localOnAllPlatforms = false}) {
-    if (!localOnAllPlatforms && !AchievementBackend.writesProgress) return Future<void>.value();
-    final next = _mutationQueue.then((_) => operation());
+  Future<void> _enqueue(Future<void> Function() operation) {
+    final next = _mutationQueue.then((_) => operation()).whenComplete(refreshRewards);
     _mutationQueue = next.catchError((Object _) {});
     return next;
   }

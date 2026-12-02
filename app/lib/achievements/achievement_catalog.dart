@@ -236,7 +236,26 @@ class AchievementEntry {
   final String key;
   int? get target => achievementTargets[key];
 
+  int get reward => switch (key) {
+    AchievementKeys.easterEggs || AchievementKeys.womboComboGeek || AchievementKeys.womboComboBottomsUp => 3,
+    AchievementKeys.never300 || AchievementKeys.never500 || AchievementKeys.neverAll ||
+    AchievementKeys.daredevil100 || AchievementKeys.daredevilAll || AchievementKeys.impostor100 || AchievementKeys.impostorAll ||
+    AchievementKeys.horseRaceFourSuits || AchievementKeys.minigameExplorer || AchievementKeys.countdownAll => 2,
+    _ => 1
+  };
+
   bool isComplete(AchievementSyncUpdate progress) => progress.unlock.contains(key) || (target != null && (progress.steps[key] ?? 0) >= target!);
+}
+
+class AchievementRewards {
+  const AchievementRewards(this.progress, this.claimed);
+
+  final AchievementSyncUpdate progress;
+  final Set<String> claimed;
+
+  bool canClaim(AchievementEntry item) => !claimed.contains(item.key) && item.isComplete(progress);
+  bool get hasPending => achievementEntries.any(canClaim);
+  int get points => achievementEntries.where((item) => claimed.contains(item.key)).fold(0, (total, item) => total + item.reward);
 }
 
 const List<AchievementEntry> achievementEntries = [

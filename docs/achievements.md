@@ -2,6 +2,8 @@
 
 Wombo Combo provides a shared catalog of 37 achievements across Android, Android Legacy, iOS and Web. The trophy button in the top bar opens the localized full-screen progress page. Local achievement progress is available independently of Google Play Games.
 
+Each completed achievement can be claimed once on the current installation, including completions earned before rewards were added. Tap the Memory diamond beside a pending achievement to collect its points. The trophy shows a red dot while rewards are available. The header displays the collected total. The 37 achievements award 53 in-game points in total, independently of Google Play XP.
+
 ## Catalog
 
 Standard achievements unlock when their condition is met. Incremental achievements track distinct progress up to their target. Internal keys are stable identifiers; titles and descriptions are localized.
