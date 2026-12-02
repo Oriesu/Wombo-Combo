@@ -296,7 +296,7 @@
   "achievementDescription_countdown_100": "Opdag 100 nedtællingsprompter.",
   "achievementTitle_countdown_300": "3, 2, 1...!: Ekspert",
   "achievementDescription_countdown_300": "Opdag 300 nedtællingsprompter.",
-  "achievementTitle_countdown_all": "3, 2, 1...!: Legend",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Legende",
   "achievementDescription_countdown_all": "Opdag hver nedtællingsprompt.",
   "achievementTitle_never_100": "Jeg har aldrig: nybegynder",
   "achievementDescription_never_100": "Opdag 100 udsagn i Jeg har aldrig.",
@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Gemt påskeæg",
   "supportLicenses": "Se licenser",
   "frikiQuestionPenalty": "Den, der ikke kan komme på noget nyt eller gentager noget, bunder glasset",
-  "drinkingRules": "Drikkeregler"
+  "drinkingRules": "Drikkeregler",
+  "achievementTitle_minigame_explorer": "Minispilsudforsker",
+  "achievementDescription_minigame_explorer": "Spil alle 13 minispil fra galleriet.",
+  "achievementTitle_impostor_role_master": "Mester i alle roller",
+  "achievementDescription_impostor_role_master": "Vind i Impostor med samme spiller som civil, bedrager og infiltrator."
 }

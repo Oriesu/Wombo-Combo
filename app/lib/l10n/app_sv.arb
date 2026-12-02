@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Gömt påskägg",
   "supportLicenses": "Visa licenser",
   "frikiQuestionPenalty": "Den som inte kommer på något eller upprepar ett sveper glaset",
-  "drinkingRules": "Dryckesregler"
+  "drinkingRules": "Dryckesregler",
+  "achievementTitle_minigame_explorer": "Minispelsutforskare",
+  "achievementDescription_minigame_explorer": "Spela alla 13 minispelen från galleriet.",
+  "achievementTitle_impostor_role_master": "Mästare på alla roller",
+  "achievementDescription_impostor_role_master": "Vinn i Impostor med samma spelare som civil, bedragare och infiltratör."
 }

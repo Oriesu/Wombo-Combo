@@ -569,5 +569,9 @@
   "achievementEasterEgg": "ไข่อีสเตอร์ที่ซ่อนอยู่",
   "supportLicenses": "ดูสัญญาอนุญาต",
   "frikiQuestionPenalty": "ใครคิดไม่ออกหรือพูดซ้ำ ต้องดื่มให้หมดแก้ว",
-  "drinkingRules": "กติกาการดื่ม"
+  "drinkingRules": "กติกาการดื่ม",
+  "achievementTitle_minigame_explorer": "นักสำรวจมินิเกม",
+  "achievementDescription_minigame_explorer": "เล่นมินิเกมทั้ง 13 เกมจากแกลเลอรี",
+  "achievementTitle_impostor_role_master": "เซียนทุกบทบาท",
+  "achievementDescription_impostor_role_master": "ชนะเกมอิมโพสเตอร์ด้วยผู้เล่นคนเดิมในบทบาทพลเมือง ตัวปลอม และสายลับ"
 }

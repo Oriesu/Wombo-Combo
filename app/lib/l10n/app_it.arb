@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Uovo di Pasqua nascosto",
   "supportLicenses": "Visualizza licenze",
   "frikiQuestionPenalty": "Chi non ne sa più o ripete una risposta finisce il bicchiere",
-  "drinkingRules": "Regole per bere"
+  "drinkingRules": "Regole per bere",
+  "achievementTitle_minigame_explorer": "Esploratore di minigiochi",
+  "achievementDescription_minigame_explorer": "Gioca a tutti e 13 i minigiochi dalla galleria.",
+  "achievementTitle_impostor_role_master": "Maestro di tutti i ruoli",
+  "achievementDescription_impostor_role_master": "In Impostore, vinci con lo stesso giocatore nei ruoli di civile, impostore e infiltrato."
 }

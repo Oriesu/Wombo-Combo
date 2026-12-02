@@ -566,5 +566,9 @@
   "achievementDescription_christmas_list_switch": "Durant Nadal, mida in giugader tranter las glistas dals uffants bravs e nauschs da Bab Nadal.",
   "achievementTitle_easter_eggs": "Pasca: chatschader d'ovs",
   "achievementDescription_easter_eggs": "Chatta tut ils set ovs zuppads durant Pasca.",
-  "drinkingRules": "Reglas per baiver"
+  "drinkingRules": "Reglas per baiver",
+  "achievementTitle_minigame_explorer": "Exploratur da minigieus",
+  "achievementDescription_minigame_explorer": "Gioga tut ils 13 minigieus da la galaria.",
+  "achievementTitle_impostor_role_master": "Maister da tut las rollas",
+  "achievementDescription_impostor_role_master": "Gudogna en Impostur cun il medem giugader sco civil, impostur ed agent infiltrà."
 }

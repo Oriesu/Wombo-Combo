@@ -569,5 +569,9 @@
   "achievementEasterEgg": "దాచిన ఈస్టర్ గుడ్డు",
   "supportLicenses": "లైసెన్స్‌లను చూడండి",
   "frikiQuestionPenalty": "కొత్తది చెప్పలేకపోయినా లేదా మళ్లీ చెప్పినా, తమ గ్లాస్ మొత్తం తాగాలి",
-  "drinkingRules": "మద్యం తాగే నియమాలు"
+  "drinkingRules": "మద్యం తాగే నియమాలు",
+  "achievementTitle_minigame_explorer": "మినీగేమ్ అన్వేషకుడు",
+  "achievementDescription_minigame_explorer": "గ్యాలరీ నుంచి మొత్తం 13 మినీగేమ్‌లు ఆడండి.",
+  "achievementTitle_impostor_role_master": "అన్ని పాత్రల్లో నిపుణుడు",
+  "achievementDescription_impostor_role_master": "ఇంపోస్టర్‌లో ఒకే ఆటగాడితో పౌరుడు, మోసగాడు, చొరబాటుదారు పాత్రల్లో గెలవండి."
 }

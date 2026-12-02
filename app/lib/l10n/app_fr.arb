@@ -581,5 +581,9 @@
   "frikiQuestionPenalty_fr_MG": "La personne qui sèche ou répète une réponse finit son verre",
   "frikiQuestionPenalty_fr_MU_RE_SC": "La personne qui sèche ou répète une réponse finit son verre",
   "frikiQuestionPenalty_fr_POLYNESIA": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_WEST_AFRICA": "La personne qui sèche ou répète une réponse finit son verre"
+  "frikiQuestionPenalty_fr_WEST_AFRICA": "La personne qui sèche ou répète une réponse finit son verre",
+  "achievementTitle_minigame_explorer": "Explorateur de mini-jeux",
+  "achievementDescription_minigame_explorer": "Joue aux 13 mini-jeux depuis la galerie.",
+  "achievementTitle_impostor_role_master": "Maître de tous les rôles",
+  "achievementDescription_impostor_role_master": "Dans Imposteur, gagne avec le même joueur dans les rôles de civil, d’imposteur et d’infiltré."
 }

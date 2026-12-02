@@ -33,6 +33,8 @@ abstract final class AchievementKeys {
   static const String genericVersusPlayed = 'generic_versus_played';
   static const String impostor100 = 'impostor_100';
   static const String impostorAll = 'impostor_all';
+  static const String minigameExplorer = 'minigame_explorer';
+  static const String impostorRoleMaster = 'impostor_role_master';
   static const String halloweenJokers = 'halloween_jokers';
   static const String christmasListSwitch = 'christmas_list_switch';
   static const String easterEggs = 'easter_eggs';
@@ -223,6 +225,8 @@ const achievementTargets = <String, int>{
   AchievementKeys.never500: 500,
   AchievementKeys.impostor100: 100,
   AchievementKeys.halloweenJokers: 4,
+  AchievementKeys.minigameExplorer: 13,
+  AchievementKeys.impostorRoleMaster: 3,
   AchievementKeys.easterEggs: 7
 };
 
@@ -267,6 +271,8 @@ const List<AchievementEntry> achievementEntries = [
   AchievementEntry(AchievementKeys.genericVersusPlayed),
   AchievementEntry(AchievementKeys.impostor100),
   AchievementEntry(AchievementKeys.impostorAll),
+  AchievementEntry(AchievementKeys.minigameExplorer),
+  AchievementEntry(AchievementKeys.impostorRoleMaster),
   AchievementEntry(AchievementKeys.halloweenJokers),
   AchievementEntry(AchievementKeys.christmasListSwitch),
   AchievementEntry(AchievementKeys.easterEggs),

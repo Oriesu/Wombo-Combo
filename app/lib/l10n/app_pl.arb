@@ -569,6 +569,9 @@
   "achievementEasterEgg": "Ukryte jajko wielkanocne",
   "supportLicenses": "Wyświetl licencje",
   "drinkingRules": "Zasady picia alkoholu",
-  "frikiQuestionPenalty": "Kto nie potrafi podać kolejnego albo się powtórzy, dopija swój napój"
-
+  "frikiQuestionPenalty": "Kto nie potrafi podać kolejnego albo się powtórzy, dopija swój napój",
+  "achievementTitle_minigame_explorer": "Odkrywca minigier",
+  "achievementDescription_minigame_explorer": "Zagraj we wszystkie 13 minigier z galerii.",
+  "achievementTitle_impostor_role_master": "Mistrz wszystkich ról",
+  "achievementDescription_impostor_role_master": "W grze Oszust wygraj tym samym graczem jako cywil, oszust i tajny agent."
 }

@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Скриено велигденско јајце",
   "supportLicenses": "Преглед на лиценците",
   "frikiQuestionPenalty": "Кој ќе заглави или повтори, ја пие чашата до крај.",
-  "drinkingRules": "Правила за пиење"
+  "drinkingRules": "Правила за пиење",
+  "achievementTitle_minigame_explorer": "Истражувач на миниигри",
+  "achievementDescription_minigame_explorer": "Одиграј ги сите 13 миниигри од галеријата.",
+  "achievementTitle_impostor_role_master": "Мајстор на сите улоги",
+  "achievementDescription_impostor_role_master": "Во „Измамник“ победи со истиот играч како цивил, измамник и таен агент."
 }

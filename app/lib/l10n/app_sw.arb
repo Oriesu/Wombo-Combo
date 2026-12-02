@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Yai la Pasaka lililofichwa",
   "supportLicenses": "Tazama leseni",
   "frikiQuestionPenalty": "Anayeshindwa kutaja mpya au akarudia, amalize kinywaji chake.",
-  "drinkingRules": "Kanuni za kunywa pombe"
+  "drinkingRules": "Kanuni za kunywa pombe",
+  "achievementTitle_minigame_explorer": "Mvumbuzi wa michezo midogo",
+  "achievementDescription_minigame_explorer": "Cheza michezo yote 13 midogo kutoka kwenye matunzio.",
+  "achievementTitle_impostor_role_master": "Bingwa wa majukumu yote",
+  "achievementDescription_impostor_role_master": "Katika Impostor, shinda kwa kutumia mchezaji yuleyule kama raia, tapeli na jasusi."
 }

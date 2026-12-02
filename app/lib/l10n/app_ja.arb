@@ -569,5 +569,9 @@
   "achievementEasterEgg": "隠されたイースターエッグ",
   "supportLicenses": "ライセンスを表示",
   "frikiQuestionPenalty": "思いつかないか、既出を言った人は飲み干す",
-  "drinkingRules": "飲酒ルール"
+  "drinkingRules": "飲酒ルール",
+  "achievementTitle_minigame_explorer": "ミニゲーム探検家",
+  "achievementDescription_minigame_explorer": "ギャラリーから13種類すべてのミニゲームをプレイしよう。",
+  "achievementTitle_impostor_role_master": "全役職の達人",
+  "achievementDescription_impostor_role_master": "インポスターで、同じプレイヤーが市民、インポスター、潜入者の各役職で勝利しよう。"
 }

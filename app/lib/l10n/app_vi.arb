@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Trứng Phục sinh được giấu",
   "supportLicenses": "Xem giấy phép",
   "frikiQuestionPenalty": "Ai không nghĩ ra hoặc nói trùng thì phải uống cạn ly",
-  "drinkingRules": "Luật uống rượu"
+  "drinkingRules": "Luật uống rượu",
+  "achievementTitle_minigame_explorer": "Nhà thám hiểm trò chơi nhỏ",
+  "achievementDescription_minigame_explorer": "Chơi đủ 13 trò chơi nhỏ từ thư viện.",
+  "achievementTitle_impostor_role_master": "Bậc thầy mọi vai trò",
+  "achievementDescription_impostor_role_master": "Trong Kẻ giả mạo, thắng bằng cùng một người chơi ở cả ba vai dân thường, kẻ giả mạo và người trà trộn."
 }

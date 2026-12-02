@@ -569,5 +569,9 @@
   "achievementEasterEgg": "چھپا ہوا ایسٹر انڈا",
   "supportLicenses": "لائسنس دیکھیں",
   "frikiQuestionPenalty": "جسے کچھ نہ سوجھے یا بات دہرائے، اپنا ڈرنک ختم کرے",
-  "drinkingRules": "شراب پینے کے اصول"
+  "drinkingRules": "شراب پینے کے اصول",
+  "achievementTitle_minigame_explorer": "منی گیمز کا کھوجی",
+  "achievementDescription_minigame_explorer": "گیلری سے تمام ۱۳ منی گیمز کھیلیں۔",
+  "achievementTitle_impostor_role_master": "تمام کرداروں کا ماہر",
+  "achievementDescription_impostor_role_master": "امپوسٹر میں ایک ہی کھلاڑی کے ساتھ شہری، بہروپیے اور درانداز کے کرداروں میں جیتیں۔"
 }

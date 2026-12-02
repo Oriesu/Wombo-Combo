@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Versteekte paaseier",
   "supportLicenses": "Bekyk lisensies",
   "frikiQuestionPenalty": "Wie niks meer kan uitdink of iets herhaal nie, maak hul glas leeg",
-  "drinkingRules": "Drinkreëls"
+  "drinkingRules": "Drinkreëls",
+  "achievementTitle_minigame_explorer": "Minispeletjie-ontdekker",
+  "achievementDescription_minigame_explorer": "Speel al 13 minispeletjies uit die galery.",
+  "achievementTitle_impostor_role_master": "Meester van elke rol",
+  "achievementDescription_impostor_role_master": "Wen in Impostor met dieselfde speler as burger, bedrieër en infiltreerder."
 }

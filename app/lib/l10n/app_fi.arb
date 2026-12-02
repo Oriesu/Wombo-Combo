@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Piilotettu pääsiäismuna",
   "supportLicenses": "Näytä lisenssit",
   "frikiQuestionPenalty": "Se, joka ei keksi uutta tai toistaa jo sanotun, tyhjentää lasinsa",
-  "drinkingRules": "Juomissäännöt"
+  "drinkingRules": "Juomissäännöt",
+  "achievementTitle_minigame_explorer": "Minipelien löytöretkeilijä",
+  "achievementDescription_minigame_explorer": "Pelaa kaikkia 13 minipeliä minipeligalleriasta.",
+  "achievementTitle_impostor_role_master": "Kaikkien roolien mestari",
+  "achievementDescription_impostor_role_master": "Voita Impostorissa samalla pelaajalla siviilinä, huijarina ja soluttautujana."
 }

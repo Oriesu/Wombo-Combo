@@ -186,6 +186,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> {
       _showBallot = false;
       if (game.allVoted) {
         _result = game.countVotes();
+        if (game.gameOver && !_result!.isTie) unawaited(AchievementService.instance.recordImpostorWins(game.winningRoles));
         _phase = _Phase.result;
       } else {
         _voter++;

@@ -568,5 +568,9 @@
   "achievementDescription_easter_eggs": "Aurkitu Pazkoan ezkutatutako zazpi arrautzak.",
   "achievementEasterEgg": "Ezkutatutako Pazko arrautza",
   "supportLicenses": "Ikusi lizentziak",
-  "drinkingRules": "Edateko arauak"
+  "drinkingRules": "Edateko arauak",
+  "achievementTitle_minigame_explorer": "Minijokoen esploratzailea",
+  "achievementDescription_minigame_explorer": "Jokatu 13 minijokoetan minijokoen galeriatik.",
+  "achievementTitle_impostor_role_master": "Rol guztien maisua",
+  "achievementDescription_impostor_role_master": "Irabazi Inpostorean jokalari berarekin zibil, inpostore eta infiltratu gisa."
 }

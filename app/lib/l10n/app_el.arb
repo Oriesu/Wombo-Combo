@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Κρυμμένο πασχαλινό αυγό",
   "supportLicenses": "Προβολή αδειών",
   "frikiQuestionPenalty": "Όποιος δεν βρίσκει απάντηση ή επαναλαμβάνει, τελειώνει το ποτό του",
-  "drinkingRules": "Κανόνες ποτού"
+  "drinkingRules": "Κανόνες ποτού",
+  "achievementTitle_minigame_explorer": "Εξερευνητής μίνι παιχνιδιών",
+  "achievementDescription_minigame_explorer": "Παίξε και τα 13 μίνι παιχνίδια από τη συλλογή.",
+  "achievementTitle_impostor_role_master": "Δάσκαλος όλων των ρόλων",
+  "achievementDescription_impostor_role_master": "Στον Απατεώνα, κέρδισε με τον ίδιο παίκτη ως πολίτης, απατεώνας και μυστικός πράκτορας."
 }

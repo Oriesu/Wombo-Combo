@@ -569,5 +569,9 @@
   "achievementEasterEgg": "ביצת פסחא מוסתרת",
   "supportLicenses": "הצגת רישיונות",
   "frikiQuestionPenalty": "מי שנתקע או חוזר על תשובה שכבר נאמרה — מסיים את הכוס",
-  "drinkingRules": "כללי השתייה"
+  "drinkingRules": "כללי השתייה",
+  "achievementTitle_minigame_explorer": "חוקר המיני־משחקים",
+  "achievementDescription_minigame_explorer": "שחקו בכל 13 המיני־משחקים מתוך הגלריה.",
+  "achievementTitle_impostor_role_master": "אלוף בכל התפקידים",
+  "achievementDescription_impostor_role_master": "נצחו במשחק המתחזה עם אותו שחקן בתפקידי האזרח, המתחזה והסוכן הסמוי."
 }

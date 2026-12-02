@@ -570,5 +570,9 @@
   "supportLicenses": "Lihat lesen",
   "frikiQuestionPenalty_ms_CC": "Siapa yang tak dapat fikir jawapan lain atau ulang jawapan mesti habiskan minuman",
   "frikiQuestionPenalty_ms_MY_SG_BN": "Siapa yang tak dapat fikir jawapan lain atau ulang jawapan mesti habiskan minuman",
-  "drinkingRules": "Peraturan minum alkohol"
+  "drinkingRules": "Peraturan minum alkohol",
+  "achievementTitle_minigame_explorer": "Penjelajah Permainan Mini",
+  "achievementDescription_minigame_explorer": "Main kesemua 13 permainan mini dari galeri.",
+  "achievementTitle_impostor_role_master": "Pakar Semua Peranan",
+  "achievementDescription_impostor_role_master": "Menang dalam Impostor dengan pemain yang sama sebagai orang awam, penyamar dan penyusup."
 }

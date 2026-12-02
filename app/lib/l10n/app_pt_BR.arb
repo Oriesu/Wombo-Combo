@@ -71,5 +71,9 @@
   "achievementEasterEgg": "Ovo de Páscoa escondido",
   "supportLicenses": "Ver licenças",
   "frikiQuestionPenalty": "Quem não souber ou repetir termina o drink",
-  "drinkingRules": "Regras de consumo de álcool"
+  "drinkingRules": "Regras de consumo de álcool",
+  "achievementTitle_minigame_explorer": "Explorador de minijogos",
+  "achievementDescription_minigame_explorer": "Jogue os 13 minijogos pela galeria.",
+  "achievementTitle_impostor_role_master": "Mestre de todos os papéis",
+  "achievementDescription_impostor_role_master": "Em Impostor, vença com o mesmo jogador como civil, impostor e infiltrado."
 }

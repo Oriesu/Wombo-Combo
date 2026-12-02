@@ -540,5 +540,9 @@
   "achievementEasterEgg": "隱藏的復活節彩蛋",
   "supportLicenses": "查看授權條款",
   "drinkingRules": "飲酒規則",
-  "frikiQuestionPenalty_zh_Hant_TW": "想不到或講重複的人把自己的酒喝完"
+  "frikiQuestionPenalty_zh_Hant_TW": "想不到或講重複的人把自己的酒喝完",
+  "achievementTitle_minigame_explorer": "小遊戲探險家",
+  "achievementDescription_minigame_explorer": "從遊戲庫遊玩全部13款小遊戲。",
+  "achievementTitle_impostor_role_master": "全角色大師",
+  "achievementDescription_impostor_role_master": "在冒牌者遊戲中，用同一位玩家分別以平民、冒牌者和潛伏者的身分獲勝。"
 }

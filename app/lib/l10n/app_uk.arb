@@ -569,6 +569,9 @@
   "achievementEasterEgg": "Заховане великоднє яйце",
   "supportLicenses": "Переглянути ліцензії",
   "drinkingRules": "Правила вживання алкоголю",
-  "frikiQuestionPenalty": "Хто не зможе відповісти або повториться, допиває до дна"
-
+  "frikiQuestionPenalty": "Хто не зможе відповісти або повториться, допиває до дна",
+  "achievementTitle_minigame_explorer": "Дослідник мініігор",
+  "achievementDescription_minigame_explorer": "Зіграй у всі 13 мініігор із галереї.",
+  "achievementTitle_impostor_role_master": "Майстер усіх ролей",
+  "achievementDescription_impostor_role_master": "У «Самозванці» переможи тим самим гравцем у ролях цивільного, самозванця й таємного агента."
 }

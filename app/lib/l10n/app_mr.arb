@@ -569,5 +569,9 @@
   "achievementEasterEgg": "लपवलेले ईस्टरचे अंडे",
   "supportLicenses": "परवाने पहा",
   "frikiQuestionPenalty": "जो नवं सांगू शकणार नाही किंवा रिपीट करेल, त्याने आपला ग्लास संपवायचा",
-  "drinkingRules": "मद्यपानाचे नियम"
+  "drinkingRules": "मद्यपानाचे नियम",
+  "achievementTitle_minigame_explorer": "मिनीगेमचा शोधक",
+  "achievementDescription_minigame_explorer": "गॅलरीतून सर्व १३ मिनीगेम खेळा.",
+  "achievementTitle_impostor_role_master": "सर्व भूमिकांचा मास्टर",
+  "achievementDescription_impostor_role_master": "इम्पोस्टरमध्ये एकाच खेळाडूने नागरिक, तोतया आणि घुसखोर या तिन्ही भूमिकांत विजय मिळवा."
 }

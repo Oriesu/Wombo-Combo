@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Ou de Pasqua amagat",
   "supportLicenses": "Mostra les llicències",
   "frikiQuestionPenalty": "Qui no en sàpiga cap més o repeteixi s'acaba la copa",
-  "drinkingRules": "Regles de beure"
+  "drinkingRules": "Regles de beure",
+  "achievementTitle_minigame_explorer": "Explorador de minijocs",
+  "achievementDescription_minigame_explorer": "Juga als 13 minijocs des de la galeria de minijocs.",
+  "achievementTitle_impostor_role_master": "Mestre de tots els rols",
+  "achievementDescription_impostor_role_master": "Guanya a Impostor amb el mateix jugador com a civil, impostor i infiltrat."
 }

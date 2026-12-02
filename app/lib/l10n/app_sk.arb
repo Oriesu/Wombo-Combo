@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Ukryté veľkonočné vajíčko",
   "supportLicenses": "Zobraziť licencie",
   "frikiQuestionPenalty": "Kto si nespomenie na nič nové alebo niečo zopakuje, vypije pohár do dna",
-  "drinkingRules": "Pravidlá pitia"
+  "drinkingRules": "Pravidlá pitia",
+  "achievementTitle_minigame_explorer": "Prieskumník minihier",
+  "achievementDescription_minigame_explorer": "Zahraj si všetkých 13 minihier z galérie.",
+  "achievementTitle_impostor_role_master": "Majster všetkých rolí",
+  "achievementDescription_impostor_role_master": "V hre Podvodník vyhraj s tým istým hráčom ako civilista, podvodník aj infiltrátor."
 }

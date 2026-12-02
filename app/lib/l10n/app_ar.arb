@@ -575,5 +575,9 @@
   "frikiQuestionPenalty_ar_MASHREQ": "اللي ما بيقدر يجاوب أو بيكرر جواب يخلّص كاسة الكحول تبعته",
   "frikiQuestionPenalty_ar_NILE": "اللي ما يقدر يجاوب أو يكرر جواب يخلّص كوباية الخمرة بتاعته",
   "frikiQuestionPenalty_ar_PENINSULA": "اللي ما يقدر يجاوب أو يكرر إجابة يخلّص كاس الكحول اللي معه",
-  "frikiQuestionPenalty_ar_SAHEL": "اللي ما يقدر يجاوب أو يكرر جواب يخلّص مشروبه"
+  "frikiQuestionPenalty_ar_SAHEL": "اللي ما يقدر يجاوب أو يكرر جواب يخلّص مشروبه",
+  "achievementTitle_minigame_explorer": "مستكشف الألعاب المصغرة",
+  "achievementDescription_minigame_explorer": "العب الألعاب المصغرة الـ13 كلها من معرض الألعاب.",
+  "achievementTitle_impostor_role_master": "محترف جميع الأدوار",
+  "achievementDescription_impostor_role_master": "فُز في لعبة المحتال باللاعب نفسه في أدوار المدني والمحتال والمتسلل."
 }

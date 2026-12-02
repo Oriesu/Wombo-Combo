@@ -2,10 +2,29 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
+import 'package:wombo_combo_test_target/achievements/achievement_service.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_progress.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+
+  test('gallery games and role victories count distinct progress per player', () async {
+    SharedPreferences.setMockInitialValues({});
+    final service = AchievementService.instance;
+    await Future.wait([
+      service.recordGalleryMinigame('pong'),
+      service.recordGalleryMinigame('pong'),
+      service.recordGalleryMinigame('memory')
+    ]);
+    await service.recordImpostorWins({'Ada': 'civilian', 'Luis': 'infiltrator'});
+    await service.recordImpostorWins({'ADA': 'civilian', 'Luis': 'impostor'});
+    var snapshot = await service.readLocalProgress();
+    expect(snapshot.steps[AchievementKeys.minigameExplorer], 2);
+    expect(snapshot.steps[AchievementKeys.impostorRoleMaster], 2);
+    await service.recordImpostorWins({'Luis': 'civilian'});
+    snapshot = await service.readLocalProgress();
+    expect(snapshot.steps[AchievementKeys.impostorRoleMaster], 3);
+  });
 
   test('discovery indices reject invalid and duplicate entries', () {
     expect(decodeAchievementIndexSet('[0,1,1,-1,5,"2"]', 5), {0, 1});

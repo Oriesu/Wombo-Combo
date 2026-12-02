@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Telur Paskah tersembunyi",
   "supportLicenses": "Lihat lisensi",
   "drinkingRules": "Aturan minum alkohol",
-  "frikiQuestionPenalty": "Yang nggak kepikiran atau mengulang jawaban harus menghabiskan minumannya"
+  "frikiQuestionPenalty": "Yang nggak kepikiran atau mengulang jawaban harus menghabiskan minumannya",
+  "achievementTitle_minigame_explorer": "Penjelajah Gim Mini",
+  "achievementDescription_minigame_explorer": "Mainkan semua 13 gim mini dari galeri.",
+  "achievementTitle_impostor_role_master": "Ahli Semua Peran",
+  "achievementDescription_impostor_role_master": "Menangkan Impostor dengan pemain yang sama sebagai warga sipil, penipu, dan penyusup."
 }

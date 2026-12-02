@@ -170,6 +170,14 @@ class ImpostorGame {
   bool get impostorsWin => remainingImpostors > 0 && remainingImpostors >= remainingNonImpostors;
   bool get gameOver => allImpostorsFound || impostorsWin;
 
+  Map<String, String> get winningRoles {
+    if (!gameOver) return const {};
+    return {
+      for (final player in activePlayers)
+        if ((player.role == ImpostorRole.impostor) == impostorsWin) player.name: player.role.name
+    };
+  }
+
   /// The designated starter is always a living non-impostor.
   ImpostorParticipant? chooseStarter() {
     final choices = activePlayers

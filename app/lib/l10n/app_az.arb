@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Gizli Pasxa yumurtası",
   "supportLicenses": "Lisenziyalara bax",
   "frikiQuestionPenalty": "Heç nə tapa bilməyən və ya deyiləni təkrarlayan içkisini bitirir",
-  "drinkingRules": "İçki qaydaları"
+  "drinkingRules": "İçki qaydaları",
+  "achievementTitle_minigame_explorer": "Mini oyunlar kəşfiyyatçısı",
+  "achievementDescription_minigame_explorer": "Qalereyadan bütün 13 mini oyunu oyna.",
+  "achievementTitle_impostor_role_master": "Bütün rolların ustası",
+  "achievementDescription_impostor_role_master": "İmpostor oyununda eyni oyunçu ilə mülki şəxs, saxtakar və sızmış agent kimi qalib gəl."
 }

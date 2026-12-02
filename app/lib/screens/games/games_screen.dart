@@ -1,4 +1,8 @@
+import 'dart:async' show unawaited;
+
 import 'package:flutter/material.dart';
+
+import '../../achievements/achievement_service.dart';
 
 import '../../common/app_accessibility.dart';
 import '../../common/layout_metrics.dart';
@@ -65,6 +69,7 @@ class GamesScreen extends StatelessWidget {
       context.l10n.lastPlayer
     ];
 
+    unawaited(AchievementService.instance.recordGalleryMinigame(challenge.name));
     AppAudioController.instance.playTick();
     Navigator.of(context).push(
       MaterialPageRoute<void>(

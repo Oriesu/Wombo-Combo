@@ -45,4 +45,6 @@
     <string name="achievement_halloween_jokers" translatable="false">CgkIrrqRrvASEAIQIg</string>
     <string name="achievement_christmas_list_switch" translatable="false">CgkIrrqRrvASEAIQIw</string>
     <string name="achievement_easter_eggs" translatable="false">CgkIrrqRrvASEAIQJA</string>
+    <string name="achievement_impostor_role_master" translatable="false">CgkIrrqRrvASEAIQJQ</string>
+    <string name="achievement_minigame_explorer" translatable="false">CgkIrrqRrvASEAIQJg</string>
 </resources>

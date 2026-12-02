@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Skrito velikonočno jajce",
   "supportLicenses": "Prikaži licence",
   "frikiQuestionPenalty": "Kdor se ne spomni novega odgovora ali ponovi že povedano, izprazni kozarec",
-  "drinkingRules": "Pravila pitja"
+  "drinkingRules": "Pravila pitja",
+  "achievementTitle_minigame_explorer": "Raziskovalec miniiger",
+  "achievementDescription_minigame_explorer": "Odigraj vseh 13 miniiger iz galerije.",
+  "achievementTitle_impostor_role_master": "Mojster vseh vlog",
+  "achievementDescription_impostor_role_master": "V igri Slepar z istim igralcem zmagaj kot civilist, slepar in tajni agent."
 }

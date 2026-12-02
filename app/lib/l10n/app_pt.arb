@@ -571,5 +571,9 @@
   "drinkingRules": "Regras de consumo de álcool",
   "frikiQuestionPenalty_pt_AFRICA": "Quem não souber ou repetir acaba o copo",
   "frikiQuestionPenalty_pt_PT": "Quem não souber ou repetir acaba o copo",
-  "frikiQuestionPenalty_pt_TL": "Quem não souber ou repetir acaba o copo"
+  "frikiQuestionPenalty_pt_TL": "Quem não souber ou repetir acaba o copo",
+  "achievementTitle_minigame_explorer": "Explorador de minijogos",
+  "achievementDescription_minigame_explorer": "Joga aos 13 minijogos a partir da galeria.",
+  "achievementTitle_impostor_role_master": "Mestre de todos os papéis",
+  "achievementDescription_impostor_role_master": "Em Impostor, vence com o mesmo jogador como civil, impostor e infiltrado."
 }

@@ -669,6 +669,9 @@
   "frikiQuestionPenalty_ug": "تاپالمىغان ياكى تەكرارلىغان كىشى ئىستاكانىدىكىنى تۈگىتىدۇ",
   "frikiQuestionPenalty_wo": "Ku xamul wala baamtu, na jeexal sa verre",
   "frikiQuestionPenalty_zdj": "Mndru kadjua au akaredjeza, na amalize mdumu wahe",
-  "frikiQuestionPenalty_zgh": "ⵡⴰⵏⵏⴰ ⵓⵔ ⵉⵙⵉⵏ ⵏⵖ ⵉⵍⵙ, ⵉⵙⵎⴷ ⴰⴽⵓⵙ ⵏⵏⵙ"
-
+  "frikiQuestionPenalty_zgh": "ⵡⴰⵏⵏⴰ ⵓⵔ ⵉⵙⵉⵏ ⵏⵖ ⵉⵍⵙ, ⵉⵙⵎⴷ ⴰⴽⵓⵙ ⵏⵏⵙ",
+  "achievementTitle_minigame_explorer": "Minigame Explorer",
+  "achievementDescription_minigame_explorer": "Play all 13 minigames from the minigame gallery.",
+  "achievementTitle_impostor_role_master": "Master of All Roles",
+  "achievementDescription_impostor_role_master": "In Impostor, win as a civilian, an impostor and an infiltrator with the same player."
 }

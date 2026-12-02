@@ -568,5 +568,9 @@
   "achievementEasterEgg": "ဝှက်ထားသော အီစတာဥ",
   "supportLicenses": "လိုင်စင်များ ကြည့်ရန်",
   "frikiQuestionPenalty": "စဉ်းစားမရသူ ဒါမှမဟုတ် ထပ်ပြောမိသူ ကိုယ့်ခွက်ကိုကုန်အောင်သောက်။",
-  "drinkingRules": "အရက်သောက်ခြင်း စည်းမျဉ်းများ"
+  "drinkingRules": "အရက်သောက်ခြင်း စည်းမျဉ်းများ",
+  "achievementTitle_minigame_explorer": "မီနီဂိမ်း စူးစမ်းသူ",
+  "achievementDescription_minigame_explorer": "ဂိမ်းပြခန်းမှ မီနီဂိမ်း ၁၃ မျိုးလုံးကို ကစားပါ။",
+  "achievementTitle_impostor_role_master": "အခန်းကဏ္ဍအားလုံး၏ ဆရာ",
+  "achievementDescription_impostor_role_master": "Impostor တွင် ကစားသမားတစ်ဦးတည်းဖြင့် အရပ်သား၊ အယောင်ဆောင်နှင့် သူလျှို အခန်းကဏ္ဍတိုင်းတွင် အနိုင်ရပါ။"
 }

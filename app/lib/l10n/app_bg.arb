@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Скрито великденско яйце",
   "supportLicenses": "Преглед на лицензите",
   "frikiQuestionPenalty": "Който не се сети или повтори, си допива питието",
-  "drinkingRules": "Правила за пиене"
+  "drinkingRules": "Правила за пиене",
+  "achievementTitle_minigame_explorer": "Изследовател на миниигрите",
+  "achievementDescription_minigame_explorer": "Играй всичките 13 миниигри от галерията.",
+  "achievementTitle_impostor_role_master": "Майстор на всички роли",
+  "achievementDescription_impostor_role_master": "В „Самозванец“ спечели с един и същ играч като цивилен, самозванец и внедрен агент."
 }
