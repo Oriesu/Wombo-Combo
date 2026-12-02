@@ -569,5 +569,9 @@
   "achievementEasterEgg": "收埋嘅復活節彩蛋",
   "supportLicenses": "查看授權條款",
   "frikiQuestionPenalty": "諗唔到或者講重複嘅人飲晒自己杯酒",
-  "drinkingRules": "飲酒規則"
+  "drinkingRules": "飲酒規則",
+  "achievementTitle_minigame_explorer": "小遊戲探險家",
+  "achievementDescription_minigame_explorer": "喺遊戲庫玩齊13款小遊戲。",
+  "achievementTitle_impostor_role_master": "全角色高手",
+  "achievementDescription_impostor_role_master": "玩冒牌者嗰陣，用同一個玩家分別扮平民、冒牌者同臥底贏一場。"
 }

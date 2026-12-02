@@ -569,6 +569,9 @@
   "achievementEasterEgg": "Saklı Paskalya yumurtası",
   "supportLicenses": "Lisansları görüntüle",
   "drinkingRules": "İçki kuralları",
-  "frikiQuestionPenalty": "Bulamayan ya da tekrar eden içkisini bitirir."
-
+  "frikiQuestionPenalty": "Bulamayan ya da tekrar eden içkisini bitirir.",
+  "achievementTitle_minigame_explorer": "Mini Oyun Kâşifi",
+  "achievementDescription_minigame_explorer": "Galerideki 13 mini oyunun hepsini oyna.",
+  "achievementTitle_impostor_role_master": "Tüm Rollerin Ustası",
+  "achievementDescription_impostor_role_master": "Sahtekâr oyununda aynı oyuncuyla sivil, sahtekâr ve sızmacı olarak kazan."
 }

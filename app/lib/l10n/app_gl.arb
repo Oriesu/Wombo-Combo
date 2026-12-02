@@ -568,5 +568,9 @@
   "achievementDescription_easter_eggs": "Atopa os sete ovos agochados durante a Pascua.",
   "achievementEasterEgg": "Ovo de Pascua agochado",
   "supportLicenses": "Ver licenzas",
-  "drinkingRules": "Regras de beber"
+  "drinkingRules": "Regras de beber",
+  "achievementTitle_minigame_explorer": "Explorador de minixogos",
+  "achievementDescription_minigame_explorer": "Xoga aos 13 minixogos desde a galería.",
+  "achievementTitle_impostor_role_master": "Mestre de todos os roles",
+  "achievementDescription_impostor_role_master": "Gaña en Impostor co mesmo xogador como civil, impostor e infiltrado."
 }

@@ -1,32 +1,32 @@
 # Achievements
 
-Wombo Combo provides a shared catalog of 35 achievements across Android, Android Legacy, iOS and Web. The trophy button in the top bar opens the localized full-screen progress page. Local achievement progress is available independently of Google Play Games.
+Wombo Combo provides a shared catalog of 37 achievements across Android, Android Legacy, iOS and Web. The trophy button in the top bar opens the localized full-screen progress page. Local achievement progress is available independently of Google Play Games.
 
 ## Catalog
 
 Standard achievements unlock when their condition is met. Incremental achievements track distinct progress up to their target. Internal keys are stable identifiers; titles and descriptions are localized.
 
-| Key | English title | Requirement | Type |
-| --- | --- | --- | --- |
+| Key | English title | Requirement | Type | Play points | Play Games ID |
+| --- | --- | --- | --- | --- | --- |
 | `wombo_combo_rulebook` | Wombo Combo Rulebook | Discover every rule. | Standard | 25 | `CgkIrrqRrvASEAIQCg` |
-| `team_challenge_champion` | Team Challenge Champion | Discover every team challenge. | Standard | 75 | `CgkIrrqRrvASEAIQAw` |
-| `terrible_decisions_expert` | Terrible Decisions Expert | Discover every terrible decision. | Standard | 100 | `CgkIrrqRrvASEAIQGA` |
-| `truth_seeker` | Truth or Dare: Truth Seeker | Discover every truth. | Standard | 120 | `CgkIrrqRrvASEAIQFA` |
+| `team_challenge_champion` | Team Challenge Champion | Discover every team challenge. | Standard | 70 | `CgkIrrqRrvASEAIQAw` |
+| `terrible_decisions_expert` | Terrible Decisions Expert | Discover every terrible decision. | Standard | 95 | `CgkIrrqRrvASEAIQGA` |
+| `truth_seeker` | Truth or Dare: Truth Seeker | Discover every truth. | Standard | 115 | `CgkIrrqRrvASEAIQFA` |
 | `wombo_combo_geek` | Wombo Combo Geek | Discover every geek question. | Standard | 25 | `CgkIrrqRrvASEAIQDQ` |
-| `most_likely_legend` | Most Likely Legend | Discover every Most Likely prompt. | Standard | 90 | `CgkIrrqRrvASEAIQBw` |
+| `most_likely_legend` | Most Likely Legend | Discover every Most Likely prompt. | Standard | 85 | `CgkIrrqRrvASEAIQBw` |
 | `wombo_combo_bottoms_up` | Wombo Combo: Bottoms Up | Discover every drinking prompt. | Standard | 60 | `CgkIrrqRrvASEAIQAA` |
 | `wombo_combo_champion` | Wombo Combo Champion | Finish a Wombo Combo game. | Standard | 20 | `CgkIrrqRrvASEAIQCQ` |
 | `roulette_place_your_bets` | Roulette: Place Your Bets | Play roulette once. | Standard | 5 | `CgkIrrqRrvASEAIQBA` |
-| `roulette_master_of_gambling` | Roulette: Master of Gambling | Win a roulette bet on zero. | Standard | 165 | `CgkIrrqRrvASEAIQBQ` |
+| `roulette_master_of_gambling` | Roulette: Master of Gambling | Win a roulette bet on zero. | Standard | 160 | `CgkIrrqRrvASEAIQBQ` |
 | `daredevil_100` | Truth or Dare: Daredevil | Discover 100 dares. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQBg` |
-| `daredevil_all` | Truth or Dare: Daredevil II | Discover every dare. | Standard | 125 | `CgkIrrqRrvASEAIQGg` |
+| `daredevil_all` | Truth or Dare: Daredevil II | Discover every dare. | Standard | 120 | `CgkIrrqRrvASEAIQGg` |
 | `countdown_100` | 3, 2, 1...!: Rookie | Discover 100 countdown prompts. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQCw` |
-| `countdown_300` | 3, 2, 1...!: Expert | Discover 300 countdown prompts. | Incremental (300) | 135 | `CgkIrrqRrvASEAIQDg` |
+| `countdown_300` | 3, 2, 1...!: Expert | Discover 300 countdown prompts. | Incremental (300) | 130 | `CgkIrrqRrvASEAIQDg` |
 | `countdown_all` | 3, 2, 1...!: Legend | Discover every countdown prompt. | Standard | 75 | `CgkIrrqRrvASEAIQFg` |
 | `never_100` | Never Have I Ever: Rookie | Discover 100 Never Have I Ever prompts. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQGw` |
-| `never_300` | Never Have I Ever: Regular | Discover 300 Never Have I Ever prompts. | Incremental (300) | 135 | `CgkIrrqRrvASEAIQEw` |
-| `never_500` | Never Have I Ever: Expert | Discover 500 Never Have I Ever prompts. | Incremental (500) | 135 | `CgkIrrqRrvASEAIQEg` |
-| `never_all` | Never Have I Ever: Legend | Discover every Never Have I Ever prompt. | Standard | 155 | `CgkIrrqRrvASEAIQGQ` |
+| `never_300` | Never Have I Ever: Regular | Discover 300 Never Have I Ever prompts. | Incremental (300) | 130 | `CgkIrrqRrvASEAIQEw` |
+| `never_500` | Never Have I Ever: Expert | Discover 500 Never Have I Ever prompts. | Incremental (500) | 130 | `CgkIrrqRrvASEAIQEg` |
+| `never_all` | Never Have I Ever: Legend | Discover every Never Have I Ever prompt. | Standard | 150 | `CgkIrrqRrvASEAIQGQ` |
 | `horse_race_played` | Horse Race: Starting Line | Start a horse race. | Standard | 5 | `CgkIrrqRrvASEAIQDw` |
 | `horse_race_four_suits` | Horse Race: Four Suits | Win with each of the four suits. | Standard | 15 | `CgkIrrqRrvASEAIQEA` |
 | `generic_never_played` | Never Have I Ever: First Round | Play Never Have I Ever. | Standard | 5 | `CgkIrrqRrvASEAIQCA` |
@@ -39,10 +39,12 @@ Standard achievements unlock when their condition is met. Incremental achievemen
 | `generic_impostor_played` | Impostor: Under Suspicion | Play Impostor once. | Standard | 5 | `CgkIrrqRrvASEAIQHg` |
 | `generic_versus_played` | Versus: First Duel | Play Versus once. | Standard | 5 | `CgkIrrqRrvASEAIQHw` |
 | `impostor_100` | Impostor: Master of Deception | Discover 100 different civilian words in Impostor. | Incremental (100) | 70 | `CgkIrrqRrvASEAIQIA` |
-| `impostor_all` | Impostor: Legend | Discover all civilian words in Impostor. | Standard | 105 | `CgkIrrqRrvASEAIQIQ` |
+| `impostor_all` | Impostor: Legend | Discover all civilian words in Impostor. | Standard | 100 | `CgkIrrqRrvASEAIQIQ` |
 | `halloween_jokers` | The Four Jokers of the Apocalypse | Reveal all four Halloween jokers from both decks. | Incremental (4) | 35 | `CgkIrrqRrvASEAIQIg` |
 | `christmas_list_switch` | Christmas: Naughty or Nice? | Move a player between Santa's nice and naughty lists during Christmas. | Standard | 10 | `CgkIrrqRrvASEAIQIw` |
 | `easter_eggs` | Easter: Egg Hunter | Find all seven hidden eggs during Easter. | Incremental (7) | 45 | `CgkIrrqRrvASEAIQJA` |
+| `minigame_explorer` | Minigame Explorer | Play all 13 gallery minigames. | Incremental (13) | 35 | `CgkIrrqRrvASEAIQJg` |
+| `impostor_role_master` | Master of All Roles | Win as a civilian, impostor and infiltrator with the same player. | Incremental (3) | 20 | `CgkIrrqRrvASEAIQJQ` |
 
 ## Progress rules
 
@@ -84,11 +86,13 @@ Paths are canonical and relative to `app/`. The build-time source selector mater
 
 Android and Android Legacy integrate Google Play Games through native configuration and a platform bridge. The trophy opens the local, seasonally filtered screen on all platforms with the shared 200 ms game fade in both directions. Android and Android Legacy retain a separate Google Play Games button in that screen; only this explicit action may open the native achievement list. The header reserves a disabled shop icon for the future store; the external Google Play Games list is controlled by Google and is not subject to the local calendar filter. Local progress remains the basis of the app screen. Unconfigured or invalid remote IDs are skipped; local registry consistency does not prove that remote achievements are published or synchronized. iOS and Web use local achievement tracking.
 
-Keep native achievement identifiers stable. Both Android variants now use the 35 definitive IDs from Play Console (project `648636816686`), including the seven new achievements. Maintain matching keys and types across platforms, localization files and remote configuration. Supply distinct 512 × 512 achievement icons for store configuration.
+Keep native achievement identifiers stable. Both Android variants now use the 37 IDs from Play Games project `648636816686`. Maintain matching keys and types across platforms, localization files and remote configuration. Supply distinct 512 × 512 achievement icons for store configuration.
 
 ## Google Play Games rewards
 
-For the reward budget, consult [Google Play Games achievements](https://developer.android.com/games/pgs/achievements) and [achievement integration](https://developer.android.com/games/pgs/integrate-achievements). The table records the configured Play Console rewards supplied on November 29, 2026: 2,000 points (200,000 XP), including 1,725 points for the 28 existing achievements and 275 for the seven new achievements. Each point equals 100 XP. No reward budget remains. The seven new achievements were still drafts and changes to existing achievements were pending publication in that snapshot; these values must not be interpreted as already live. Preserve existing remote IDs and achievement types. Future additions require reallocating points.
+For the reward budget, consult [Google Play Games achievements](https://developer.android.com/games/pgs/achievements) and [achievement integration](https://developer.android.com/games/pgs/integrate-achievements). The table lists draft rewards totaling 2,000 points (200,000 XP). Launching a distinct game from the gallery advances Minigame Explorer. Master of All Roles uses the highest number of distinct winning roles for one local player name. A resolved vote credits surviving members of the winning side. Ties and games finished without a determined winner do not award a role.
+
+Achievement icons are assigned manually in Play Console before publishing the drafts.
 
 ## Synchronize Play Games translations
 

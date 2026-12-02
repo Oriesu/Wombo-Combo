@@ -296,7 +296,7 @@
   "achievementDescription_countdown_100": "Uppgötvaðu 100 niðurtalningarleiðbeiningar.",
   "achievementTitle_countdown_300": "3, 2, 1...!: Sérfræðingur",
   "achievementDescription_countdown_300": "Uppgötvaðu 300 niðurtalningarleiðbeiningar.",
-  "achievementTitle_countdown_all": "3, 2, 1...!: Legend",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Goðsögn",
   "achievementDescription_countdown_all": "Uppgötvaðu hverja niðurtalningarkvaðningu.",
   "achievementTitle_never_100": "Aldrei hef ég alltaf: Nýliði",
   "achievementDescription_never_100": "Uppgötvaðu 100 fullyrðingar í Aldrei hef ég.",
@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Falið páskaegg",
   "supportLicenses": "Skoða leyfi",
   "frikiQuestionPenalty": "Sá sem festist eða endurtekur sig klárar áfengisdrykkinn sinn",
-  "drinkingRules": "Drykkjureglur"
+  "drinkingRules": "Drykkjureglur",
+  "achievementTitle_minigame_explorer": "Könnuður smáleikja",
+  "achievementDescription_minigame_explorer": "Spilaðu alla 13 smáleikina úr leikjasafninu.",
+  "achievementTitle_impostor_role_master": "Meistari allra hlutverka",
+  "achievementDescription_impostor_role_master": "Sigraðu í Impostor með sama leikmanni sem borgari, svikari og flugumaður."
 }

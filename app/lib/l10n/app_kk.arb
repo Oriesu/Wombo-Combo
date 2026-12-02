@@ -569,5 +569,9 @@
   "supportLicenses": "Лицензияларды көру",
   "frikiQuestionPenalty_kk_KZ": "Білмей қалған немесе қайталаған адам өз сусынын тауысады",
   "frikiQuestionPenalty_kk_MN": "بئلمەي قالغان نەمەسە قايتالاغان ادام ٶز سۋسىنىن تاۋىسادى",
-  "drinkingRules": "Ішімдік ішу ережелері"
+  "drinkingRules": "Ішімдік ішу ережелері",
+  "achievementTitle_minigame_explorer": "Шағын ойындар зерттеушісі",
+  "achievementDescription_minigame_explorer": "Галереядағы 13 шағын ойынның бәрін ойна.",
+  "achievementTitle_impostor_role_master": "Барлық рөлдің шебері",
+  "achievementDescription_impostor_role_master": "Импосторда бір ойыншымен бейбіт тұрғын, алдамшы және жасырын агент болып жең."
 }

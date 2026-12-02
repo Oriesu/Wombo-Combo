@@ -568,5 +568,9 @@
   "achievementEasterEgg": "Թաքնված զատկական ձու",
   "supportLicenses": "Դիտել լիցենզիաները",
   "frikiQuestionPenalty": "Չիմացողը կամ կրկնողը վերջացնում է իր խմիչքը",
-  "drinkingRules": "Խմելու կանոններ"
+  "drinkingRules": "Խմելու կանոններ",
+  "achievementTitle_minigame_explorer": "Մինի խաղերի բացահայտող",
+  "achievementDescription_minigame_explorer": "Պատկերասրահից խաղա բոլոր 13 մինի խաղերը։",
+  "achievementTitle_impostor_role_master": "Բոլոր դերերի վարպետ",
+  "achievementDescription_impostor_role_master": "«Ինքնակոչ» խաղում նույն խաղացողով հաղթիր քաղաքացու, ինքնակոչի և ներթափանցողի դերերում։"
 }

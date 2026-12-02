@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Vezë e fshehur e Pashkëve",
   "supportLicenses": "Shiko licencat",
   "frikiQuestionPenalty": "Kush ngec ose përsërit, mbaron gotën.",
-  "drinkingRules": "Rregullat e pirjes"
+  "drinkingRules": "Rregullat e pirjes",
+  "achievementTitle_minigame_explorer": "Eksplorues i minilojërave",
+  "achievementDescription_minigame_explorer": "Luaj të 13 minilojërat nga galeria.",
+  "achievementTitle_impostor_role_master": "Mjeshtër i të gjitha roleve",
+  "achievementDescription_impostor_role_master": "Në Impostor fito me të njëjtin lojtar si civil, mashtrues dhe i infiltruar."
 }

@@ -568,5 +568,9 @@
   "achievementEasterEgg": "Жашырылган Пасха жумурткасы",
   "supportLicenses": "Лицензияларды көрүү",
   "frikiQuestionPenalty": "Билбей калган же кайталаган адам стаканын түгөтөт",
-  "drinkingRules": "Ичимдик ичүү эрежелери"
+  "drinkingRules": "Ичимдик ичүү эрежелери",
+  "achievementTitle_minigame_explorer": "Чакан оюндардын изилдөөчүсү",
+  "achievementDescription_minigame_explorer": "Галереядан 13 чакан оюндун баарын ойно.",
+  "achievementTitle_impostor_role_master": "Бардык ролдордун устаты",
+  "achievementDescription_impostor_role_master": "Импостордо бир эле оюнчу менен жаран, алдамчы жана жашыруун агент болуп жең."
 }

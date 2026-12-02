@@ -45,6 +45,8 @@ object PlayGamesConfiguration {
         "halloween_jokers" to R.string.achievement_halloween_jokers,
         "christmas_list_switch" to R.string.achievement_christmas_list_switch,
         "easter_eggs" to R.string.achievement_easter_eggs,
+        "impostor_role_master" to R.string.achievement_impostor_role_master,
+        "minigame_explorer" to R.string.achievement_minigame_explorer,
     )
 
     fun isProjectConfigured(context: Context): Boolean =

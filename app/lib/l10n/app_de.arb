@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Verstecktes Osterei",
   "supportLicenses": "Lizenzen ansehen",
   "frikiQuestionPenalty": "Wer nichts mehr weiß oder etwas wiederholt, trinkt sein Glas leer",
-  "drinkingRules": "Trinkregeln"
+  "drinkingRules": "Trinkregeln",
+  "achievementTitle_minigame_explorer": "Minispiel-Entdecker",
+  "achievementDescription_minigame_explorer": "Spiele alle 13 Minispiele aus der Minispielgalerie.",
+  "achievementTitle_impostor_role_master": "Meister aller Rollen",
+  "achievementDescription_impostor_role_master": "Gewinne in Impostor mit demselben Spieler als Zivilist, Hochstapler und Undercover-Agent."
 }

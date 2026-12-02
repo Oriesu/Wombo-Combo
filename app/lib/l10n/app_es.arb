@@ -587,5 +587,9 @@
   "frikiQuestionPenalty_es_CENTROAMERICA": "Quien no sepa o repita, se acaba el trago",
   "frikiQuestionPenalty_es_GQ": "Quien no sepa o repita termina su bebida",
   "frikiQuestionPenalty_es_NORANDINO": "Quien no sepa o repita, se acaba el vaso",
-  "frikiQuestionPenalty_es_RIOPLATENSE": "Quien no sepa o repita, se acaba el trago"
+  "frikiQuestionPenalty_es_RIOPLATENSE": "Quien no sepa o repita, se acaba el trago",
+  "achievementTitle_minigame_explorer": "Explorador de minijuegos",
+  "achievementDescription_minigame_explorer": "Juega a los 13 minijuegos desde la galería de minijuegos.",
+  "achievementTitle_impostor_role_master": "Maestro de todos los roles",
+  "achievementDescription_impostor_role_master": "Gana en Impostor como civil, impostor e infiltrado con el mismo jugador."
 }

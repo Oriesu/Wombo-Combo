@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Paslėptas velykinis kiaušinis",
   "supportLicenses": "Peržiūrėti licencijas",
   "frikiQuestionPenalty": "Kas nebesugalvoja arba pakartoja, išgeria visą savo gėrimą.",
-  "drinkingRules": "Gėrimo taisyklės"
+  "drinkingRules": "Gėrimo taisyklės",
+  "achievementTitle_minigame_explorer": "Minižaidimų tyrinėtojas",
+  "achievementDescription_minigame_explorer": "Galerijoje sužaisk visus 13 minižaidimų.",
+  "achievementTitle_impostor_role_master": "Visų vaidmenų meistras",
+  "achievementDescription_impostor_role_master": "Žaidime „Apsišaukėlis“ su tuo pačiu žaidėju laimėk kaip civilis, apsišaukėlis ir infiltruotas agentas."
 }

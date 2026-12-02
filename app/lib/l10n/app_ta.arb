@@ -572,5 +572,9 @@
   "frikiQuestionPenalty_ta_LK": "புதிதாக ஒன்றை சொல்ல முடியாவிட்டாலும் அல்லது மீண்டும் சொன்னாலும், தங்கள் கோப்பையை முழுவதும் குடிக்க வேண்டும்",
   "frikiQuestionPenalty_ta_MU_RE": "சொல்ல முடியாதவங்க அல்லது மீண்டும் பண்ணுறவங்க தங்களோட டிரிங்கை முடிக்கணும்",
   "frikiQuestionPenalty_ta_MY_SG": "சொல்ல முடியாதவங்க அல்லது மீண்டும் பண்ணுறவங்க தங்களோட டிரிங்கை முடிக்கணும்",
-  "drinkingRules": "மது அருந்துவதற்கான விதிகள்"
+  "drinkingRules": "மது அருந்துவதற்கான விதிகள்",
+  "achievementTitle_minigame_explorer": "சிறு விளையாட்டு ஆய்வாளர்",
+  "achievementDescription_minigame_explorer": "கேலரியிலிருந்து 13 சிறு விளையாட்டுகளையும் விளையாடுங்கள்.",
+  "achievementTitle_impostor_role_master": "எல்லாப் பாத்திரங்களிலும் வல்லவர்",
+  "achievementDescription_impostor_role_master": "இம்போஸ்டரில் ஒரே வீரராகக் குடிமகன், போலி நபர், ஊடுருவலாளர் ஆகிய மூன்று பாத்திரங்களிலும் வெல்லுங்கள்."
 }

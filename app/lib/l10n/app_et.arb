@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Peidetud lihavõttemuna",
   "supportLicenses": "Vaata litsentse",
   "frikiQuestionPenalty": "Kes ei oska jätkata või kordab, joob oma joogi lõpuni",
-  "drinkingRules": "Joomisreeglid"
+  "drinkingRules": "Joomisreeglid",
+  "achievementTitle_minigame_explorer": "Minimängude avastaja",
+  "achievementDescription_minigame_explorer": "Mängi galeriist kõiki 13 minimängu.",
+  "achievementTitle_impostor_role_master": "Kõigi rollide meister",
+  "achievementDescription_impostor_role_master": "Võida mängus Impostor sama mängijaga tsiviilisiku, petise ja salaagendina."
 }

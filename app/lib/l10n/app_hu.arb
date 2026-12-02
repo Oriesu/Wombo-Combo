@@ -569,5 +569,9 @@
   "achievementEasterEgg": "Elrejtett húsvéti tojás",
   "supportLicenses": "Licencek megtekintése",
   "frikiQuestionPenalty": "Aki nem tud újat vagy ismétel, kiissza az italát",
-  "drinkingRules": "Ivási szabályok"
+  "drinkingRules": "Ivási szabályok",
+  "achievementTitle_minigame_explorer": "Minijáték-felfedező",
+  "achievementDescription_minigame_explorer": "Játssz mind a 13 minijátékkal a galériából.",
+  "achievementTitle_impostor_role_master": "Minden szerep mestere",
+  "achievementDescription_impostor_role_master": "Nyerj az Imposztorban ugyanazzal a játékossal civilként, imposztorként és beépített ügynökként."
 }

@@ -91,6 +91,40 @@ class AchievementService {
 
   AchievementSyncUpdate _seasonalProgress() => seasonalProgress(_prefs!);
 
+  Future<void> recordGalleryMinigame(String game) => _enqueue(() async {
+    await _ensureInitialized();
+    const key = 'achievement_gallery_games_v1';
+    final games = _prefs!.getStringList(key)?.toSet() ?? <String>{};
+    if (games.add(game)) {
+      await _prefs!.setStringList(key, games.toList());
+      await _syncRemote(_crossModeProgress());
+    }
+  }, localOnAllPlatforms: true);
+
+  Future<void> recordImpostorWins(Map<String, String> winners) => _enqueue(() async {
+    await _ensureInitialized();
+    const key = 'achievement_impostor_role_wins_v1';
+    final wins = _prefs!.getStringList(key)?.toSet() ?? <String>{};
+    for (final entry in winners.entries) {
+      wins.add(jsonEncode([entry.key.trim().toLowerCase(), entry.value]));
+    }
+    await _prefs!.setStringList(key, wins.toList());
+    await _syncRemote(_crossModeProgress());
+  }, localOnAllPlatforms: true);
+
+  AchievementSyncUpdate _crossModeProgress() {
+    final roles = <String, Set<String>>{};
+    for (final record in _prefs!.getStringList('achievement_impostor_role_wins_v1') ?? const <String>[]) {
+      final pair = (jsonDecode(record) as List).cast<String>();
+      (roles[pair.first] ??= <String>{}).add(pair.last);
+    }
+    final games = _prefs!.getStringList('achievement_gallery_games_v1') ?? const <String>[];
+    return AchievementSyncUpdate(steps: {
+      if (games.isNotEmpty) AchievementKeys.minigameExplorer: games.toSet().length,
+      if (roles.isNotEmpty) AchievementKeys.impostorRoleMaster: roles.values.map((won) => won.length).reduce((a, b) => a > b ? a : b)
+    });
+  }
+
   Future<void> recordGenericModePlayed(GenericAchievementMode mode) {
     return _enqueue(() async {
       await _ensureInitialized();
@@ -190,7 +224,7 @@ class AchievementService {
 
   Future<AchievementSyncUpdate> _collectLocalProgress() async {
     await _ensureInitialized();
-    final update = AchievementSyncUpdate();
+    final update = _crossModeProgress();
     if (!GameData.isLoaded) {
       if (!usesWebGameLayout) return update;
       await GameData.ensureLoaded();
@@ -300,8 +334,8 @@ class AchievementService {
     _initialized = true;
   }
 
-  Future<void> _enqueue(Future<void> Function() operation) {
-    if (!AchievementBackend.writesProgress) return Future<void>.value();
+  Future<void> _enqueue(Future<void> Function() operation, {bool localOnAllPlatforms = false}) {
+    if (!localOnAllPlatforms && !AchievementBackend.writesProgress) return Future<void>.value();
     final next = _mutationQueue.then((_) => operation());
     _mutationQueue = next.catchError((Object _) {});
     return next;
