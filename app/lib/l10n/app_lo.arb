@@ -566,5 +566,6 @@
   "achievementTitle_easter_eggs": "ອີສເຕີ: ນັກລ່າໄຂ່",
   "achievementDescription_easter_eggs": "ຊອກຫາໄຂ່ອີສເຕີທີ່ເຊື່ອງໄວ້ທັງເຈັດໜ່ວຍ.",
   "achievementEasterEgg": "ໄຂ່ອີສເຕີທີ່ເຊື່ອງໄວ້",
-  "supportLicenses": "ເບິ່ງໃບອະນຸຍາດ"
+  "supportLicenses": "ເບິ່ງໃບອະນຸຍາດ",
+  "frikiQuestionPenalty": "ໃຜຄິດບໍ່ອອກ ຫຼືເວົ້າຊ້ຳ ຕ້ອງດື່ມເຫຼົ້າໃນແກ້ວໃຫ້ໝົດ."
 }
