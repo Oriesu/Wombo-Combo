@@ -84,7 +84,7 @@ struct WomboWidgets: WidgetBundle {
         GameShortcutWidget(game: GameKind(
             feature: "truth_or_dare", title: "Truth or Dare", symbol: "questionmark.circle"))
         GameShortcutWidget(game: GameKind(
-            feature: "one_two_three", title: "3, 2, 1... Drink!", symbol: "timer"))
+            feature: "one_two_three", title: Locale.current.languageCode == "es" ? "¡3, 2, 1...!" : "3, 2, 1...!", symbol: "timer"))
         GameShortcutWidget(game: GameKind(
             feature: "drink_roulette", title: "Drink Roulette", symbol: "circle.dotted"))
         GameShortcutWidget(game: GameKind(

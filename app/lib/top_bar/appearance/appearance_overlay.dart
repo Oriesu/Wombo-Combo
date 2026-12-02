@@ -1,4 +1,5 @@
 import '../../common/easter_egg.dart';
+import '../../common/screen_components.dart';
 import 'package:flutter/material.dart';
 import '../../common/flutter_compat.dart';
 import '../../common/app_accessibility.dart';
@@ -12,7 +13,7 @@ import '../../l10n/l10n.dart';
 
 void showAppearanceOverlay(BuildContext context) {
   AppAudioController.instance.playTick();
-  Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const _AppearanceScreen())).whenComplete(() {
+  Navigator.of(context).push(gameScreenRoute((_) => const _AppearanceScreen())).whenComplete(() {
     AppEventThemeController.instance.cancelAppearancePreview();
     AppDarkModeController.instance.cancelDarkModePreview();
   });
