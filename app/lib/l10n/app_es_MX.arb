@@ -3,5 +3,6 @@
   "deck": "Baraja",
   "webLoadGamesFailed": "No se pudieron cargar los juegos. Revisa tu conexión.",
   "supportLicenses": "Ver licencias",
-  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
+  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago",
+  "drinkingRules": "Reglas de beber"
 }
