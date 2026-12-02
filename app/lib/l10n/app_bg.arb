@@ -567,5 +567,6 @@
   "achievementTitle_easter_eggs": "Великден: Ловец на яйца",
   "achievementDescription_easter_eggs": "Намери всичките седем скрити великденски яйца.",
   "achievementEasterEgg": "Скрито великденско яйце",
-  "supportLicenses": "Преглед на лицензите"
+  "supportLicenses": "Преглед на лицензите",
+  "frikiQuestionPenalty": "Който не се сети или повтори, си допива питието"
 }
