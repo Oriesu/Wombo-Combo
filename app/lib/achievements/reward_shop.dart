@@ -30,7 +30,7 @@ abstract final class RewardShop {
   static final seasonal = List<String>.unmodifiable(_eventImages.keys);
   static const legacyEggs = {'egg1', 'egg2', 'egg3', 'egg4', 'egg5', 'egg6', 'egg7'};
   static final images = List<String>.unmodifiable([...permanent, ...seasonal]);
-  static const mechanics = {manual: 100, wheel: 150, links: 200};
+  static const mechanics = {wheel: 150};
   static int price(String id) {
     if (mechanics.containsKey(id)) return mechanics[id]!;
     if (starters.contains(id) || id == 'gift') return 0;
@@ -59,10 +59,17 @@ class ShopSelection {
 
   DateTime get expiresAt => startsAt.add(const Duration(days: 1));
 
+  static const imageSlotCount = 6;
+
+  static List<String> _drawImages(Set<String> excluded, int count) {
+    final pool = RewardShop.permanent.where((id) => !RewardShop.starters.contains(id) && !excluded.contains(id)).toList()
+      ..shuffle(Random());
+    return pool.take(count).toList();
+  }
+
   factory ShopSelection.draw(DateTime startsAt, Set<String> owned) {
-    final pool = RewardShop.permanent.where((id) => !RewardShop.starters.contains(id) && !owned.contains(id)).toList()..shuffle(Random());
     final event = RewardShop.seasonal.where((id) => !owned.contains(id) && RewardShop.available(id, startsAt.toLocal())).firstOrNull;
-    return ShopSelection(startsAt, pool.take(5).toList(), event);
+    return ShopSelection(startsAt, _drawImages(owned, imageSlotCount), event);
   }
 
   ShopSelection at(DateTime now, Set<String> owned) {
@@ -72,11 +79,15 @@ class ShopSelection {
     final event = RewardShop.seasonal.where((id) =>
       RewardShop.available(id, now.toLocal()) && (selection.event == id || !owned.contains(id))
     ).firstOrNull;
-    return selection.event == event ? selection : ShopSelection(selection.startsAt, selection.images, event);
+    final additionalImages = selection.images.length < imageSlotCount
+        ? _drawImages({...owned, ...selection.images}, imageSlotCount - selection.images.length)
+        : const <String>[];
+    if (selection.event == event && additionalImages.isEmpty) return selection;
+    return ShopSelection(selection.startsAt, [...selection.images, ...additionalImages], event);
   }
 
-  List<String?> imageSlots(bool Function(String) owns) => List.generate(5, (index) {
-    final id = index == 4 && event != null ? event : (index < images.length ? images[index] : null);
+  List<String?> imageSlots(bool Function(String) owns) => List.generate(imageSlotCount, (index) {
+    final id = index == 0 && event != null ? event : (index < images.length ? images[index] : null);
     return id == null || owns(id) ? null : id;
   });
 
