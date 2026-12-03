@@ -85,7 +85,7 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
               minimumSize: const Size(0, 48),
               elevation: 0,
               shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(16),
+                borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(16),
                 side: BorderSide(
                   width: AppEventPalette.isSeasonal ? 2 : (highContrast ? 2 : 1),
                   color: AppEventPalette.christmasDarkStyled && (_finished)
