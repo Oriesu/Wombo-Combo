@@ -23,6 +23,7 @@ class _ShopScreen extends StatefulWidget {
 }
 
 class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
+  static const _columns = 3;
   final service = AchievementService.instance;
   Timer? _timer;
   Timer? _countdownTimer;
@@ -159,7 +160,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
           final icon = LayoutMetrics.topBarIconSize(context);
           final gap = LayoutMetrics.byWidth(context, 10);
           final offers = _selection?.imageSlots(service.owns);
-          final mechanics = RewardShop.mechanics.keys.where((id) => !service.owns(id)).toList();
+          final mechanics = RewardShop.mechanics.keys.map((id) => service.owns(id) ? null : id).toList();
           return GameScaffold(body: SafeArea(child: Center(child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: LayoutMetrics.maxContentWidth),
             child: Column(children: [
@@ -173,13 +174,13 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
               ])),
               if (_selection != null) _countdown(context, _selection!.expiresAt, ink, gap),
               Expanded(child: ListView(padding: LayoutMetrics.outerInsets(context, bottom: gap * 2), children: [
-                if (mechanics.isNotEmpty) _row(mechanics, balance, gap, columns: 3),
+                if (mechanics.isNotEmpty) _row(mechanics, balance, gap),
                 if (_loadError || snapshot.hasError)
                   TextButton(onPressed: () { service.refreshRewards(); _refresh(); }, child: Text(context.l10n.achievementsRefreshProgress))
                 else if (offers == null) const Center(child: CircularProgressIndicator())
                 else ...[
-                  for (var i = 0; i < offers.length; i += 3)
-                    _row(offers.skip(i).take(3).toList(), balance, gap, columns: 3)
+                  for (var i = 0; i < offers.length; i += _columns)
+                    _row(offers.skip(i).take(_columns).toList(), balance, gap)
                 ]
               ]))
             ])
@@ -202,38 +203,48 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     }
   );
 
-  Widget _row(List<String?> ids, int? balance, double gap, {required int columns}) {
+  Widget _row(List<String?> ids, int? balance, double gap) {
     return Padding(padding: EdgeInsets.only(top: gap), child: LayoutBuilder(builder: (context, constraints) {
-      final height = (constraints.maxWidth - gap * 2) / 3;
+      final height = (constraints.maxWidth - gap * (_columns - 1)) / _columns;
       return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        for (var index = 0; index < columns; index++) ...[
+        for (var index = 0; index < _columns; index++) ...[
           if (index > 0) SizedBox(width: gap),
-          Expanded(child: index < ids.length && ids[index] != null
-              ? _tile(ids[index]!, height, balance) : SizedBox(height: height))
+          Expanded(child: index < ids.length ? _tile(ids[index], height, balance) : const SizedBox.shrink())
         ]
       ]);
     }));
   }
 
-  Widget _tile(String id, double height, int? balance) {
+  Widget _card(double height, BorderRadius radius, double padding, {Widget? child}) => Container(
+    key: child == null ? const ValueKey('shop-empty-card') : null,
+    height: height, width: double.infinity, padding: EdgeInsets.all(padding),
+    decoration: BoxDecoration(borderRadius: radius,
+      color: AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor : Colors.white.withValues(alpha: 0.05),
+      border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.gridBorder(context) : Colors.white.withValues(alpha: 0.2))),
+    child: child
+  );
+
+  Widget _tile(String? id, double height, int? balance) {
+    final ink = AppEventPalette.headingColor;
+    final radius = BorderRadius.circular(LayoutMetrics.byWidth(context, 12));
+    final padding = LayoutMetrics.byWidth(context, 8);
+    if (id == null) {
+      return Column(children: [
+        _card(height, radius, padding),
+        Padding(padding: EdgeInsets.only(top: padding / 2), child: Opacity(opacity: 0, child: _price(context, 0, ink)))
+      ]);
+    }
     final mechanic = RewardShop.mechanics.containsKey(id);
     final price = RewardShop.price(id);
     final enabled = balance != null && balance >= price;
-    final ink = AppEventPalette.headingColor;
-    final radius = BorderRadius.circular(LayoutMetrics.byWidth(context, 12));
     final label = _label(id);
     void onTap() => _showOffer(id, balance);
-    final padding = LayoutMetrics.byWidth(context, 8);
     final symbol = _symbol(context, id, height * (mechanic ? 0.35 : 0.66));
     return Semantics(label: '$label · $price ${context.l10n.versusText("precisionPoints")}', button: true, onTap: onTap,
       child: ExcludeSemantics(child: Material(color: Colors.transparent, child: InkWell(
         key: ValueKey('shop-$id'), onTap: onTap, borderRadius: radius,
         child: Column(children: [
-          Container(height: height, width: double.infinity, padding: EdgeInsets.all(padding),
-            decoration: BoxDecoration(borderRadius: radius,
-              color: AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor : Colors.white.withValues(alpha: 0.05),
-              border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.gridBorder(context) : Colors.white.withValues(alpha: 0.2))),
-            child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+          _card(height, radius, padding, child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
               Flexible(flex: 3, child: FittedBox(fit: BoxFit.scaleDown, child: symbol)),
               if (mechanic) ...[
                 SizedBox(height: padding / 2),

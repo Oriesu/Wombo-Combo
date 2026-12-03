@@ -44,18 +44,24 @@ void main() {
   test('shop rotation keeps offers until the next 24 hour boundary including seasonal changes', () {
     final owned = {RewardShop.permanent.last};
     final initial = ShopSelection.draw(DateTime(2026, 12, 18, 12), owned);
-    expect(initial.images.toSet(), hasLength(5));
+    expect(initial.images.toSet(), hasLength(6));
     expect(initial.images, everyElement(predicate<String>((id) =>
       RewardShop.permanent.contains(id) && !RewardShop.starters.contains(id) && !owned.contains(id))));
     expect(initial.event, isNull);
     final persisted = ShopSelection.fromJson(initial.toJson());
     expect(persisted.at(DateTime(2026, 12, 19, 11, 59), owned).images, initial.images);
+    final legacy = ShopSelection.fromJson(ShopSelection(initial.startsAt, initial.images.take(5).toList(), null).toJson());
+    final migrated = legacy.at(DateTime(2026, 12, 18, 13), owned);
+    expect(migrated.startsAt, legacy.startsAt);
+    expect(migrated.images.take(5), legacy.images);
+    expect(migrated.images.toSet(), hasLength(6));
     final firstEventOffer = persisted.at(DateTime(2026, 12, 19, 11, 59), owned);
-    expect(firstEventOffer.imageSlots(owned.contains), [...initial.images.take(4), 'gift']);
+    expect(firstEventOffer.imageSlots(owned.contains), ['gift', ...initial.images.skip(1)]);
     final purchased = {...owned, initial.images[1], 'gift'};
     expect(firstEventOffer.at(DateTime(2026, 12, 19, 11, 59), purchased).imageSlots(purchased.contains),
-      [initial.images[0], null, initial.images[2], initial.images[3], null]);
+      [null, null, ...initial.images.skip(2)]);
     final nextRotation = firstEventOffer.at(firstEventOffer.expiresAt, purchased);
+    expect(nextRotation.startsAt, firstEventOffer.expiresAt);
     expect(nextRotation.event, isNull);
     expect(nextRotation.imageSlots(purchased.contains), everyElement(isNotNull));
     final holiday = persisted.at(DateTime(2026, 12, 19, 12), owned);
@@ -67,7 +73,7 @@ void main() {
     final lastImage = RewardShop.permanent.last;
     final almostSoldOut = ShopSelection.draw(initial.startsAt, RewardShop.permanent.where((id) => id != lastImage).toSet());
     expect(almostSoldOut.images, [lastImage]);
-    expect(almostSoldOut.imageSlots((_) => false), [lastImage, null, null, null, null]);
+    expect(almostSoldOut.imageSlots((_) => false), [lastImage, null, null, null, null, null]);
   });
 
   testWidgets('a previously unlocked reward can be claimed only once at narrow width', (tester) async {
@@ -125,13 +131,16 @@ void main() {
     final wheelCard = find.byKey(const ValueKey('shop-${RewardShop.wheel}'));
     expect(wheelCard, findsOneWidget);
     expect(find.byKey(ValueKey('shop-$offer')), findsNothing);
+    final emptyCard = find.byKey(const ValueKey('shop-empty-card'));
+    expect(emptyCard, findsOneWidget);
+    final emptyCardPosition = tester.getTopLeft(emptyCard);
     final countdown = tester.widget<Text>(find.byKey(const ValueKey('shop-countdown')));
     expect(countdown.data, matches(RegExp(r'\d{2}:\d{2}:\d{2}')));
 
     final selection = await service.shopSelection();
     final image = selection.imageSlots(service.owns).whereType<String>().first;
     final imageCard = find.byKey(ValueKey('shop-$image'));
-    final imageLeft = tester.getTopLeft(imageCard).dx;
+    final imagePosition = tester.getTopLeft(imageCard);
     expect(tester.getSize(imageCard).width, closeTo(tester.getSize(wheelCard).width, 0.1));
     final overlay = find.byKey(const ValueKey('shop-offer'));
     final buy = find.byKey(const ValueKey('shop-buy'));
@@ -161,7 +170,9 @@ void main() {
     expect(service.owns(RewardShop.wheel), isTrue);
     expect(find.text('1335'), findsOneWidget);
     expect(wheelCard, findsNothing);
-    expect(tester.getTopLeft(imageCard).dx, imageLeft);
+    expect(emptyCard, findsNWidgets(2));
+    expect(tester.getTopLeft(emptyCard.last), emptyCardPosition);
+    expect(tester.getTopLeft(imageCard), imagePosition);
     await service.purchase(RewardShop.manual);
     await service.purchase(RewardShop.links);
     expect(service.owns(RewardShop.manual), isFalse);
