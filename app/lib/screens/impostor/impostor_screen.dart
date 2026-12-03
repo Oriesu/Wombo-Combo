@@ -542,7 +542,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
         const SizedBox(height: 18),
         Text(t('firstToSpeak'), style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white70))),
         const SizedBox(height: 6),
-        Text(_starter?.name ?? '', textAlign: TextAlign.center, style: const TextStyle(
+        PlayerName(_starter?.name ?? '', players: widget.players, textAlign: TextAlign.center, style: const TextStyle(
             color: gold,
             fontSize: 30, fontWeight: FontWeight.bold)),
         const SizedBox(height: 16),
@@ -566,7 +566,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
     return _panel(Column(children: [
       Text(f('roundNumber', <String, Object>{'round': game.round}), style: const TextStyle(color: gold)),
       const SizedBox(height: 10),
-      Text(player.name, textAlign: TextAlign.center, style: TextStyle(
+      PlayerName(player.name, players: widget.players, textAlign: TextAlign.center, style: TextStyle(
           color: AppEventPalette.lightTextColor(Colors.white),
           fontSize: 28,
           fontWeight: FontWeight.bold)
@@ -586,7 +586,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
       child: ListTile(
         key: ValueKey<String>('candidate_${candidate.name}'),
         contentPadding: EdgeInsets.zero,
-        title: Text(candidate.name, style: TextStyle(
+        title: PlayerName(candidate.name, players: widget.players, style: TextStyle(
           color: AppEventPalette.lightTextColor(Colors.white),
           fontSize: 17)
         ),
@@ -664,7 +664,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 5),
             child: Row(children: [
-              Expanded(child: Text(vote.key, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white)))),
+              Expanded(child: PlayerName(vote.key, players: widget.players, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white)))),
               Text(f('votesCount', <String, Object>{'count': vote.value}), style: const TextStyle(color: gold))
             ])
           ),
@@ -674,7 +674,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
         else ...[
           Text(t('eliminatedPlayer'), style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white70))),
           const SizedBox(height: 6),
-          Text(result.eliminatedName!, style: const TextStyle(
+          PlayerName(result.eliminatedName!, players: widget.players, style: const TextStyle(
               color: gold,
               fontSize: 25,
               fontWeight: FontWeight.bold)
@@ -714,7 +714,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 6),
             child: Row(children: [
-              Expanded(child: Text(player.name, style: TextStyle(color: player.eliminated? AppEventPalette.lightTextColor(Colors.white54) : AppEventPalette.lightTextColor(Colors.white)))),
+              Expanded(child: PlayerName(player.name, players: widget.players, style: TextStyle(color: player.eliminated? AppEventPalette.lightTextColor(Colors.white54) : AppEventPalette.lightTextColor(Colors.white)))),
               Text(_role(player.role), style: const TextStyle(color: gold))
             ])
           )

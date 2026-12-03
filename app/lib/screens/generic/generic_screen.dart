@@ -3,7 +3,6 @@ import '../../common/easter_egg.dart';
 import 'dart:async' show unawaited;
 
 import 'package:flutter/material.dart';
-import '../../common/player/player_avatar_selector.dart';
 import '../../common/player/player_name.dart';
 import '../../common/app_accessibility.dart';
 
@@ -639,8 +638,8 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
               if (promptParts == null)
                 easterDareText(Text(_displayPrompt(), style: promptStyle, textAlign: TextAlign.center))
               else
-                Text.rich(PlayerName.promptSpan(context, promptParts, logic.players, metrics.promptFontSize),
-                  style: promptStyle, textAlign: TextAlign.center),
+                DefaultTextStyle.merge(style: promptStyle, child: Text.rich(
+                  PlayerName.promptSpan(context, promptParts, logic.players, metrics.promptFontSize), textAlign: TextAlign.center)),
               if (teamChallenge != null && teamChallenge.onPhone) ...[
                 SizedBox(height: maxPromptHeight * 0.055),
                 ElevatedButton(
@@ -881,9 +880,8 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
             if (movable && !feedback)
               Icon(Icons.drag_indicator, color: labelColor, size: metrics.icon(16)),
             Expanded(
-              child: feedback
-                  ? PlayerName(player, players: logic.players, textAlign: TextAlign.center, style: playerStyle)
-                  : EditablePlayerName(player, players: logic.players, textAlign: TextAlign.center, style: playerStyle)
+              child: PlayerName(player, players: logic.players, opensAvatarSelector: !feedback,
+                textAlign: TextAlign.center, style: playerStyle)
             ),
             if (movable && !feedback)
               IconButton(

@@ -27,20 +27,15 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
 
   Color get _christmasTimerWarning => AppEventPalette.darkAppearance ? AppEventPalette.christmasAccentRed : const Color(0xFFFFC5CD);
 
-  Widget _buildOverlayPlayerHeader(OverlayLayoutMetrics metrics, String name, int position, int playerIndex) => Container(
+  Widget _buildOverlayPlayerHeader(OverlayLayoutMetrics metrics, String name, int position) => Container(
     padding: EdgeInsets.symmetric(horizontal: metrics.padding(20), vertical: metrics.gap(12)),
     decoration: _overlayInsetDecoration(12),
     child: Row(
       mainAxisSize: MainAxisSize.min,
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        Container(
-          width: metrics.icon(24),
-          height: metrics.icon(24),
-          margin: const EdgeInsets.only(right: 8),
-          child: avatarImage(_getPlayerIconPath(playerIndex), width: metrics.icon(24), height: metrics.icon(24), fit: BoxFit.contain)
-        ),
-        Text(name, style: TextStyle(color: _overlayInsetText, fontSize: metrics.font(18, minimum: 10), fontWeight: FontWeight.w600)),
+        Flexible(child: PlayerName(name, players: _logic.players, style: TextStyle(
+          color: _overlayInsetText, fontSize: metrics.font(18, minimum: 10), fontWeight: FontWeight.w600))),
         Container(
           margin: const EdgeInsets.symmetric(horizontal: 10),
           child: Text('•', style: TextStyle(color: AppEventPalette.christmasInvertedStyle
@@ -109,8 +104,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                           )
                         ),
 
-                        _buildOverlayPlayerHeader(metrics, gameLogic.diceOverlayPlayerName, gameLogic.diceOverlayPlayerPosition,
-                          gameLogic.currentPlayerIndex),
+                        _buildOverlayPlayerHeader(metrics, gameLogic.diceOverlayPlayerName, gameLogic.diceOverlayPlayerPosition),
 
                         SizedBox(height: metrics.gap(25)),
 
@@ -231,7 +225,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      _buildOverlayPlayerHeader(metrics, gameLogic.currentPlayerName, gameLogic.currentPlayerPosition, gameLogic.currentPlayerIndex),
+                      _buildOverlayPlayerHeader(metrics, gameLogic.currentPlayerName, gameLogic.currentPlayerPosition),
 
                       SizedBox(height: metrics.gap(25)),
 
@@ -476,16 +470,18 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                   textAlign: TextAlign.center
                 ),
                 SizedBox(height: metrics.gap(15)),
-                Text(
-                  context.l10n.playerWon(gameLogic.currentPlayerName),
-                  style: TextStyle(
-                    fontSize: metrics.font(28.8, minimum: 18),
-                    color: AppEventPalette.christmasDarkStyled
-                        ? AppEventPalette.christmasAccentGreen : AppEventPalette.festiveNeutral,
-                    fontWeight: FontWeight.w600
-                  ),
-                  textAlign: TextAlign.center
-                ),
+                Builder(builder: (context) {
+                  const marker = '\u0001';
+                  final parts = context.l10n.playerWon(marker).split(marker);
+                  final name = gameLogic.currentPlayerName;
+                  final style = TextStyle(fontSize: metrics.font(28.8, minimum: 18),
+                    color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.festiveNeutral,
+                    fontWeight: FontWeight.w600);
+                  return parts.length == 2
+                      ? PlayerName(name, players: gameLogic.players, prefix: parts.first, suffix: parts.last,
+                          style: style, textAlign: TextAlign.center)
+                      : Text(context.l10n.playerWon(name), style: style, textAlign: TextAlign.center);
+                }),
                 SizedBox(height: metrics.gap(40)),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,

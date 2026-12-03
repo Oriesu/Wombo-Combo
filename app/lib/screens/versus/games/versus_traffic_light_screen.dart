@@ -112,58 +112,42 @@ class _VersusTrafficLightScreenState extends State<VersusTrafficLightScreen> {
     final playerForeground = GamePlayerPalette.foreground(context, player);
     final enabled = (_phase == _LightPhase.red ||
         _phase == _LightPhase.green) && _times[player] == null;
-    return Expanded(
-      child: Listener(
-        behavior: HitTestBehavior.opaque,
-        // Timestamp the initial touch, not its release; a held finger on
-        // red cannot be released at green to evade a false start.
-        onPointerDown: enabled ? (_) => _tap(player) : null,
-        child: SizedBox(
-          height: height,
-          child: ElevatedButton(
-          onPressed: enabled ? () => _tap(player) : null,
-          style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-            backgroundColor: color,
-            foregroundColor: playerForeground,
-            disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
-              ? AppEventPalette.christmasDisabledRed : color.withValues(alpha: 0.65),
-            disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText : AppEventPalette.christmasDarkStyled
-              ? AppEventPalette.christmasDisabledOnRed : playerForeground,
-            padding: const EdgeInsets.all(8),
-            shape: RoundedRectangleBorder(
-              borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(14),
-              side: BorderSide(
-                color: AppEventPalette.christmasDarkStyled && (!enabled)
-                  ? AppEventPalette.christmasDisabledRedBorder
-                  : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : (highContrast ? Colors.white : Colors.white38)),
-                width: AppEventPalette.isSeasonal ? 2 : (highContrast ? 2 : 1)
-              )
-            )
-          )),
-          child: FittedBox(
-            fit: BoxFit.scaleDown,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                PlayerName(widget.players[player], textAlign: TextAlign.center, style: TextStyle(
-                    fontSize: LayoutMetrics.font(context, 19),
-                    fontWeight: FontWeight.w800)),
-                const SizedBox(height: 12),
-                Text(
-                  _phase == _LightPhase.finished || _times[player] != null
-                      ? _timeLabel(player, text)
-                      : text.value('lightPress'),
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: LayoutMetrics.font(context, 19),
-                    fontWeight: FontWeight.w800))
-              ]
-            )
+    final button = ElevatedButton(
+      onPressed: enabled ? () => _tap(player) : null,
+      style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+        backgroundColor: color,
+        foregroundColor: playerForeground,
+        disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
+          ? AppEventPalette.christmasDisabledRed : color.withValues(alpha: 0.65),
+        disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText : AppEventPalette.christmasDarkStyled
+          ? AppEventPalette.christmasDisabledOnRed : playerForeground,
+        padding: const EdgeInsets.all(8),
+        shape: RoundedRectangleBorder(
+          borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(14),
+          side: BorderSide(
+            color: AppEventPalette.christmasDarkStyled && (!enabled)
+              ? AppEventPalette.christmasDisabledRedBorder
+              : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : (highContrast ? Colors.white : Colors.white38)),
+            width: AppEventPalette.isSeasonal ? 2 : (highContrast ? 2 : 1)
           )
         )
-      )
-      )
+      )),
+      child: FittedBox(fit: BoxFit.scaleDown, child: Text(
+        _phase == _LightPhase.finished || _times[player] != null ? _timeLabel(player, text) : text.value('lightPress'),
+        textAlign: TextAlign.center, style: TextStyle(fontSize: LayoutMetrics.font(context, 19), fontWeight: FontWeight.w800)
+      ))
     );
+    return Expanded(child: SizedBox(height: height, child: Column(children: [
+      Flexible(child: PlayerName(widget.players[player], textAlign: TextAlign.center, maxLines: 1, overflow: TextOverflow.ellipsis,
+        style: TextStyle(color: AppEventPalette.headingColor, fontSize: LayoutMetrics.font(context, 16), fontWeight: FontWeight.w800))),
+      const SizedBox(height: 4),
+      Expanded(child: Listener(
+        behavior: HitTestBehavior.opaque,
+        // Timestamp the initial touch, not its release.
+        onPointerDown: enabled ? (_) => _tap(player) : null,
+        child: SizedBox.expand(child: button)
+      ))
+    ])));
   }
 
   @override

@@ -121,9 +121,9 @@ class _VersusMemoryScreenState extends State<VersusMemoryScreen> {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Text.rich(TextSpan(children: [
-                  PlayerName.span(context, widget.players[0]),
+                  PlayerName.span(context, widget.players[0], style: TextStyle(color: AppEventPalette.festiveNeutral)),
                   TextSpan(text: ': ${_scores[0]}   ·   '),
-                  PlayerName.span(context, widget.players[1]),
+                  PlayerName.span(context, widget.players[1], style: TextStyle(color: AppEventPalette.festiveNeutral)),
                   TextSpan(text: ': ${_scores[1]}')
                 ]),
                   textAlign: TextAlign.center,

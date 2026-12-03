@@ -1,6 +1,7 @@
 import '../../achievements/achievement_service.dart';
 import '../../common/player/avatar_image.dart';
 import '../../common/player/player_name.dart';
+import '../../common/player/player_avatar_selector.dart';
 import '../../achievements/game_play_clock.dart';
 import 'dart:async';
 import 'dart:math' as math;
@@ -144,6 +145,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                                 ),
                                 builder: (context, state, __) => GameBoard(
                                   playerPositions: state.positions,
+                                  players: _logic.players,
                                   movingPlayerIndex: state.movingPlayer,
                                   movementStartPosition: state.movementStart,
                                   movementSteps: state.movementSteps,
@@ -337,10 +339,12 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                     width: panelWidth * (24 / 379),
                     height: LayoutMetrics.screenH(context, 24),
                     margin: EdgeInsets.only(right: panelWidth * (10 / 379)),
-                    child: ListenableBuilder(
-                      listenable: AchievementService.instance,
-                      builder: (context, _) => avatarImage(_getPlayerIconPath(gameLogic.currentPlayerIndex),
-                        width: panelWidth * (24 / 379), height: LayoutMetrics.screenH(context, 24), fit: BoxFit.contain)
+                    child: PlayerAvatarTarget(name: gameLogic.currentPlayerName, players: gameLogic.players,
+                      child: ListenableBuilder(
+                        listenable: AchievementService.instance,
+                        builder: (context, _) => avatarImage(_getPlayerIconPath(gameLogic.currentPlayerIndex),
+                          width: panelWidth * (24 / 379), height: LayoutMetrics.screenH(context, 24), excludeFromSemantics: true)
+                      )
                     )
                   ),
                   Expanded(
@@ -354,7 +358,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                             color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.festiveNeutral.withValues(alpha: 0.9)
                           )
                         ),
-                        AdaptiveScrollableText(
+                        PlayerAvatarTarget(name: gameLogic.currentPlayerName, players: gameLogic.players, child: AdaptiveScrollableText(
                           text: gameLogic.currentPlayerName,
                           maxFontSize: panelWidth * (16 / 379) * LayoutMetrics.safety,
                           minFontSize: panelWidth * (10 / 379) * LayoutMetrics.safety,
@@ -367,7 +371,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                             shadows: AppEventPalette.usesFestiveSurfaces ? null
                                 : const [Shadow(blurRadius: 10, color: Color(0x26FFCC00))]
                           )
-                        )
+                        ))
                       ]
                     )
                   )

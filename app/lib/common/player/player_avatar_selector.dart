@@ -8,33 +8,33 @@ import '../../top_bar/achievements/shop_screen.dart';
 import '../event_theme.dart';
 import '../screen_components.dart';
 import 'avatar_image.dart';
-import 'player_name.dart';
 import 'player_provider.dart';
 
-class EditablePlayerName extends StatelessWidget {
-  const EditablePlayerName(this.name, {super.key, this.players, this.style, this.textAlign});
+class PlayerAvatarTarget extends StatelessWidget {
+  const PlayerAvatarTarget({super.key, required this.name, this.players, required this.child});
 
   final String name;
   final List<String>? players;
-  final TextStyle? style;
-  final TextAlign? textAlign;
+  final Widget child;
 
   @override
   Widget build(BuildContext context) {
     final registered = context.watch<PlayersProvider?>()?.players;
     final roster = registered != null && registered.contains(name) ? registered : players;
-    final label = PlayerName(name, players: roster, style: style, textAlign: textAlign, maxLines: 1, overflow: TextOverflow.ellipsis);
-    if (roster == null || !roster.contains(name)) return label;
+    if (roster == null || !roster.contains(name)) return child;
+
     void open() {
       final participants = List<String>.unmodifiable(roster);
       showGameOverlay(context, pageBuilder: (context, _, __) => _PlayerAvatarSelector(players: participants, initialPlayer: name));
     }
 
-    return Material(type: MaterialType.transparency, child: InkWell(
-      borderRadius: LightButtonTone.borderRadius,
-      onTap: open,
-      child: label
-    ));
+    return Semantics(label: name, button: true, excludeSemantics: true, onTap: open,
+      child: Material(type: MaterialType.transparency, child: InkWell(
+        borderRadius: LightButtonTone.borderRadius,
+        onTap: open,
+        child: child
+      ))
+    );
   }
 }
 
@@ -95,8 +95,12 @@ class _PlayerAvatarSelectorState extends State<_PlayerAvatarSelector> {
             Row(textDirection: TextDirection.ltr, children: [
               IconButton(tooltip: context.l10n.previous, color: accent, icon: const Icon(Icons.arrow_left),
                 onPressed: canMove ? () => _move(-1) : null),
-              Expanded(child: PlayerName(player, imagePath: activeImage, textAlign: TextAlign.center, maxLines: 2,
-                overflow: TextOverflow.ellipsis, style: TextStyle(color: ink, fontSize: 20, fontWeight: FontWeight.w700))),
+              Expanded(child: Row(textDirection: TextDirection.ltr, mainAxisAlignment: MainAxisAlignment.center, children: [
+                avatarImage(activeImage, width: 20, height: 20, excludeFromSemantics: true),
+                const SizedBox(width: 5),
+                Flexible(child: Text(player, textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis,
+                  style: TextStyle(color: ink, fontSize: 20, fontWeight: FontWeight.w700)))
+              ])),
               IconButton(tooltip: context.l10n.next, color: accent, icon: const Icon(Icons.arrow_right),
                 onPressed: canMove ? () => _move(1) : null)
             ]),

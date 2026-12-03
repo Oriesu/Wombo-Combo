@@ -1,6 +1,6 @@
 import '../../common/player/player_provider.dart';
 import 'package:flutter/material.dart';
-import '../../common/player/player_avatar_selector.dart';
+import '../../common/player/player_name.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/event_theme.dart';
@@ -343,7 +343,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
         mainAxisSize: MainAxisSize.min,
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Flexible(child: EditablePlayerName(playerName, players: widget.players,
+          Flexible(child: PlayerName(playerName, players: widget.players, maxLines: 1, overflow: TextOverflow.ellipsis,
             style: TextStyle(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.festiveNeutral,
                 fontWeight: FontWeight.w500, fontSize: LayoutMetrics.font(context, 14)))),
 
