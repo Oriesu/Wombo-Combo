@@ -649,7 +649,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                     foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
                     minimumSize: const Size(120, 48),
                     shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(12),
+                      borderRadius: LightButtonTone.borderRadius,
                       side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none
                     )
                   ),
@@ -727,11 +727,12 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     },
     style: ElevatedButton.styleFrom(
       minimumSize: const Size(0, 50),
-      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFF0066FF),
+      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context)
+          : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
       foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
       padding: const EdgeInsets.symmetric(horizontal: 8),
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: LightButtonTone.borderRadius,
         side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none
       )
     ),

@@ -21,8 +21,9 @@ void main() {
       await tester.tap(find.text('Open'));
       await tester.pumpAndSettle();
     }
-    Future<void> choose(LightButtonTone tone) async {
-      final button = find.byKey(ValueKey(tone));
+    Finder targetFor(LightButtonTone? tone) => find.byKey(tone == null ? const ValueKey('appearance-background') : ValueKey(tone));
+    Future<void> choose(LightButtonTone? tone) async {
+      final button = targetFor(tone);
       await tester.ensureVisible(button);
       await tester.tap(button);
       await tester.pumpAndSettle();
@@ -34,6 +35,17 @@ void main() {
     }
 
     await open();
+    final apply = tester.widget<ElevatedButton>(find.widgetWithText(ElevatedButton, 'Apply'));
+    final applyShape = apply.style!.shape!.resolve({})! as RoundedRectangleBorder;
+    for (final tone in [null, ...LightButtonTone.values]) {
+      final target = tester.widget<ElevatedButton>(targetFor(tone));
+      final shape = target.style!.shape!.resolve({WidgetState.selected})! as RoundedRectangleBorder;
+      expect(shape.borderRadius, applyShape.borderRadius);
+      expect(shape.side, BorderSide.none);
+      expect(target.style!.foregroundColor!.resolve({}), Colors.white);
+    }
+    await choose(null);
+    await setRed(120);
     await choose(LightButtonTone.first);
     expect(rgb(), [0, 204, 255]);
     await setRed(42);
@@ -43,16 +55,17 @@ void main() {
     await choose(LightButtonTone.first);
     expect(rgb(), [42, 204, 255]);
     expect(controller.buttonColor(LightButtonTone.first), LightButtonTone.first.initial);
+    expect(controller.lightColor, AppEventThemeController.defaultColor);
     await tester.tap(find.text('Apply'));
     await tester.pumpAndSettle();
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getInt(LightButtonTone.first.preferenceKey), 0xFF2ACCFF);
     expect(prefs.getInt(LightButtonTone.second.preferenceKey), 0xFF6400CC);
-    expect(controller.lightColor, AppEventThemeController.defaultColor);
+    expect(prefs.getInt(AppEventThemeController.colorKey), 0xFF7827B0);
     final context = tester.element(find.byKey(const ValueKey(LightButtonTone.first)));
     expect(GamePlayerPalette.background(context, 0), const Color(0xFF2ACCFF));
     expect(GamePlayerPalette.background(context, 1), const Color(0xFF6400CC));
-    expect(GamePlayerPalette.foreground(context, 0), Colors.black);
+    expect(GamePlayerPalette.foreground(context, 0), Colors.white);
     expect(GamePlayerPalette.foreground(context, 1), Colors.white);
     await setRed(10);
     await tester.tap(find.byIcon(Icons.arrow_back));
@@ -60,8 +73,8 @@ void main() {
     await open();
     await choose(LightButtonTone.first);
     expect(rgb(), [42, 204, 255]);
-    await choose(LightButtonTone.first);
-    expect(rgb(), [156, 39, 176]);
+    await choose(null);
+    expect(rgb(), [120, 39, 176]);
     AppDarkModeController.instance.previewDarkMode(true);
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey(LightButtonTone.first)), findsNothing);

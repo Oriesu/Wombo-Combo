@@ -931,7 +931,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                   : christmasDark ? AppEventPalette.christmasDisabledOnRed
                   : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
                 padding: const EdgeInsets.symmetric(vertical: 12),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+                shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                   side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canSpin ? AppEventPalette.christmasDisabledRedBorder
                     : AppEventPalette.border(context).withValues(alpha: christmasLight && !canSpin ? 0.45 : 1)), width: 1.5) : BorderSide.none)
               ),
@@ -967,7 +967,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                 : christmasDark ? AppEventPalette.christmasDisabledOnRed
                   : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
               padding: const EdgeInsets.symmetric(vertical: 12),
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+              shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                   side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canPrevious ? AppEventPalette.christmasDisabledRedBorder
                     : AppEventPalette.border(context).withValues(alpha: christmasLight && !canPrevious ? 0.45 : 1)), width: 1.5) : BorderSide.none)
             ),
@@ -995,7 +995,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                 : christmasDark ? AppEventPalette.christmasDisabledOnRed
                   : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
               padding: const EdgeInsets.symmetric(vertical: 12),
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+              shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                   side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canNext ? AppEventPalette.christmasDisabledRedBorder
                     : AppEventPalette.border(context).withValues(alpha: christmasLight && !canNext ? 0.45 : 1)), width: 1.5) : BorderSide.none)
             ),
@@ -1017,7 +1017,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                 : christmasDark ? AppEventPalette.christmasDisabledOnRed
                   : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
               padding: const EdgeInsets.symmetric(vertical: 12),
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+              shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                   side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canSpin ? AppEventPalette.christmasDisabledRedBorder
                     : AppEventPalette.border(context).withValues(alpha: christmasLight && !canSpin ? 0.45 : 1)), width: 1.5) : BorderSide.none)
             ),

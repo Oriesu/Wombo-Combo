@@ -35,6 +35,8 @@ Canonical media and game content live directly under `app/assets/`, not under `l
 
 Run builds from a full Git checkout so relative package dependencies resolve. Edit and stage canonical resources under `app/assets/`. Directory declarations include new files directly in the declared directory; update the appropriate package manifest for new directories or individual exceptions and maintain the application asset resolvers when introducing variants. Run `python3 -m scripts.audits.verify_asset_layout` and `python3 app/test/run.py <platform>` before building.
 
+In normal light mode, the Appearance RGB selector has three targets: the interface background, Button 1 and Button 2. Apply saves the three colors. Both button groups use white labels and icons and a shared 12 logical pixel corner radius. Manage team uses Button 1.
+
 Within each application, `lib/common/screen_components.dart` defines the common player palette, action-button style, overlay transitions and decorations, in-game overlay layers, alert styles, finite timer and timer display. Top-bar dialogs and the Teams modal use the common route transition. Wombo Combo overlays, the Horse Race start overlay, the roulette animation and the decorative Halloween overlay use the common layer; the roulette result uses the common alert style. Their game-specific contents, layout, focus, callbacks and animations remain local. Timer warning colors change at 50% elapsed in either direction; precision and durations are configurable. 1-2-3 retains its tick sound and the Easter zero collectible. Versus clocks tied to motion or precise game scheduling keep their own timing logic while using the shared display. 
 
 ### Source selection and application startup

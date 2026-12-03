@@ -252,7 +252,7 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
               disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText : AppEventPalette.christmasDarkStyled
                 ? AppEventPalette.christmasDisabledOnRed : buttonForeground,
               shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(12),
+                borderRadius: LightButtonTone.borderRadius,
                 side: BorderSide(
                   color: AppEventPalette.christmasDarkStyled && (!playable)
                     ? AppEventPalette.christmasDisabledRedBorder

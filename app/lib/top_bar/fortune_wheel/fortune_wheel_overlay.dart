@@ -292,7 +292,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                             fontSize: dialogWidth * (16 / 369) * LayoutMetrics.safety,
                             fontWeight: FontWeight.w600
                           ),
-                          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+                          shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                             side: AppEventPalette.isSeasonal ? BorderSide(
                               color: AppEventPalette.christmasDarkStyled
                                 ? (_spinController.isAnimating ? AppEventPalette.christmasDisabledGreenBorder : AppEventPalette.christmasInsetBorder)

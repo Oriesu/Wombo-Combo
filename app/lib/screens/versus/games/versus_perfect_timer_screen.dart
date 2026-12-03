@@ -143,7 +143,7 @@ class _PerfectTimerState extends State<VersusPerfectTimerScreen> {
                           : LightButtonTone.forPlayer(_player).fill(context, running ? const Color(0xFFCC2748) : const Color(0xFF0066FF)),
                       foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(_player).foreground(context, Colors.white),
                       shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(18),
+                        borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(18),
                         side: BorderSide(
                           color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : (contrast ? Colors.white : Colors.white38),
                           width: AppEventPalette.isSeasonal ? 2 : (contrast ? 2 : 1)))

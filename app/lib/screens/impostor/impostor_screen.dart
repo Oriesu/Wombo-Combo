@@ -803,7 +803,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                                   : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledOnRed
                                     : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white54),
                                 padding: const EdgeInsets.symmetric(horizontal: 8),
-                                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+                                shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                                   side: AppEventPalette.isSeasonal ? BorderSide(
                                     color: (AppEventPalette.christmasDarkStyled && footerAction.onPressed == null
                                       ? AppEventPalette.christmasDisabledRedBorder
