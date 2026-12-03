@@ -37,6 +37,12 @@ class MainActivity : FlutterActivity() {
         super.onStop()
     }
 
+    @Deprecated("Google Play flexible update uses the activity result callback")
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        playUpdateBridge?.onActivityResult(requestCode, resultCode)
+    }
+
     override fun onDestroy() {
         playUpdateBridge?.dispose()
         playUpdateBridge = null
