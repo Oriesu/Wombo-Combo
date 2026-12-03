@@ -1,6 +1,5 @@
 import '../../achievements/game_play_clock.dart';
 import '../../achievements/reward_shop.dart';
-import '../achievements/shop_screen.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -21,8 +20,7 @@ Future<void> showFortuneWheelOverlay(
   BuildContext context, {
     required List<String> players
   }) {
-    if (players.length < 2) return Future<void>.value();
-    if (!AchievementService.instance.owns(RewardShop.wheel)) return openRewardShop(context);
+    if (players.length < 2 || !AchievementService.instance.owns(RewardShop.wheel)) return Future<void>.value();
     AppAudioController.instance.playTick();
 
     final participants = List<String>.unmodifiable(players);

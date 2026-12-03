@@ -1,4 +1,6 @@
 import '../common/notification_dot.dart';
+import '../achievements/achievement_service.dart';
+import '../achievements/reward_shop.dart';
 import 'first_visit_notices.dart';
 import 'dart:math' as math;
 
@@ -104,8 +106,14 @@ class AppTopBar extends StatelessWidget {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: AchievementService.instance,
+    builder: (context, _) => _buildBar(context)
+  );
+
+  Widget _buildBar(BuildContext context) {
     final players = context.watch<PlayersProvider>().players;
+    final showWheel = players.length >= 2 && AchievementService.instance.owns(RewardShop.wheel);
     final localeScope = AppLocaleScope.of(context);
     final languageCode = localeScope.activeLocale.languageCode.toUpperCase();
     final topInset = MediaQuery.paddingOf(context).top;
@@ -160,8 +168,9 @@ class AppTopBar extends StatelessWidget {
                           icon: WebpIcon('ui_sports_esports.webp', color: iconAccent)
                         ),
                         SizedBox(width: buttonGap),
-                        if (players.length >= 2) ...[
+                        if (showWheel) ...[
                           IconButton(
+                            key: const ValueKey('fortune-wheel-button'),
                             tooltip: context.l10n.fortuneWheel,
                             onPressed: () => showFortuneWheelOverlay(context, players: players),
                             color: iconAccent,
@@ -210,7 +219,7 @@ class AppTopBar extends StatelessWidget {
                     final baseActionWidth = regularButtons * (controlSize + buttonGap) + 2 * languageInset + scaledIconSize + languageGap +
                       languageTextWidth + buttonGap;
                     final availableWidth = math.max(0.0,
-                      barConstraints.maxWidth - (controlSize + buttonGap + (players.length >= 2 ? controlSize + buttonGap * 3 + 1.5 : 0)));
+                      barConstraints.maxWidth - (controlSize + buttonGap + (showWheel ? controlSize + buttonGap * 3 + 1.5 : 0)));
                     final actionWidth = baseActionWidth + (usesWebGameLayout ? 3 * (controlSize + buttonGap) : 0);
 
                     final titleReserve = usesWebGameLayout && showTitle ? math.max(0.0, availableWidth - baseActionWidth) : 0.0;
