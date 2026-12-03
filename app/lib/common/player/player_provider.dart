@@ -8,7 +8,6 @@ import '../../achievements/reward_shop.dart';
 import 'linked_player_draw.dart';
 
 enum PlayerLinkTone {
-  complementary(180),
   complementaryMinus30(150),
   complementaryPlus30(210),
   backgroundMinus30(-30),
