@@ -9,6 +9,7 @@ import 'package:wombo_combo_test_target/achievements/achievement_service.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_visibility.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/common/player/player_name.dart';
+import 'package:wombo_combo_test_target/common/player/player_avatar_selector.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/top_bar/achievements/achievement_overlay.dart';
 import 'package:wombo_combo_test_target/top_bar/fortune_wheel/fortune_wheel_overlay.dart';
@@ -41,7 +42,7 @@ void main() {
     expect(RewardShop.available('pumpkin', DateTime(2026, 10, 31)), isTrue);
     expect(RewardShop.available('bunny', DateTime(2026, 4, 5)), isTrue);
     expect(RewardShop.mechanics.values, [100, 150, 200]);
-    expect(RewardShop.purchasableMechanics, {RewardShop.wheel});
+    expect(RewardShop.purchasableMechanics, {RewardShop.manual, RewardShop.wheel});
   });
 
   test('shop rotation keeps offers until the next 24 hour boundary including seasonal changes', () {
@@ -88,7 +89,7 @@ void main() {
     addTearDown(tester.view.resetDevicePixelRatio);
     await tester.pumpWidget(MaterialApp(
       builder: (context, child) => DefaultAssetBundle(bundle: AppEventThemeController.instance.bundle, child: child!),
-      home: const Scaffold(body: AchievementsTrophyButton())
+      home: const Scaffold(body: Column(children: [AchievementsTrophyButton(), EditablePlayerName('Ana', players: ['Ana', 'Bea'])]))
     ));
     await tester.pumpAndSettle();
     final service = AchievementService.instance;
@@ -148,14 +149,12 @@ void main() {
     expect(tester.getSize(imageCard).width, closeTo(tester.getSize(wheelCard).width, 0.1));
     final overlay = find.byKey(const ValueKey('shop-offer'));
     final buy = find.byKey(const ValueKey('shop-buy'));
-    for (final card in [manualCard, linksCard]) {
-      await tester.tap(card);
-      await tester.pumpAndSettle();
-      expect(find.descendant(of: overlay, matching: find.text('Coming soon')), findsOneWidget);
-      expect(tester.widget<ElevatedButton>(buy).onPressed, isNull);
-      await tester.tapAt(const Offset(12, 12));
-      await tester.pumpAndSettle();
-    }
+    await tester.tap(linksCard);
+    await tester.pumpAndSettle();
+    expect(find.descendant(of: overlay, matching: find.text('Coming soon')), findsOneWidget);
+    expect(tester.widget<ElevatedButton>(buy).onPressed, isNull);
+    await tester.tapAt(const Offset(12, 12));
+    await tester.pumpAndSettle();
     await tester.tap(imageCard);
     await tester.pumpAndSettle();
     expect(overlay, findsOneWidget);
@@ -196,15 +195,43 @@ void main() {
     expect(emptyCard, findsNWidgets(2));
     expect(tester.getTopLeft(emptyCard.last), emptyCardPosition);
     expect(tester.getTopLeft(imageCard), imagePosition);
-    await service.purchase(RewardShop.manual);
+    await tester.tap(manualCard);
+    await tester.pumpAndSettle();
+    expect(find.descendant(of: overlay, matching: find.text('100')), findsOneWidget);
+    await tester.tap(buy);
+    await tester.pumpAndSettle();
+    expect(service.owns(RewardShop.manual), isTrue);
     await service.purchase(RewardShop.links);
-    expect(service.owns(RewardShop.manual), isFalse);
     expect(service.owns(RewardShop.links), isFalse);
     await tester.pageBack();
     await tester.pumpAndSettle();
     await tester.tap(find.byIcon(Icons.arrow_back));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('trophy-pending-dot')), findsNothing);
+    final entry = find.byType(EditablePlayerName);
+    await tester.tap(find.descendant(of: entry, matching: find.byType(Image)));
+    await tester.pumpAndSettle();
+    final selector = find.byKey(const ValueKey('player-avatar-selector'));
+    final grid = tester.widget<GridView>(find.byKey(const ValueKey('player-avatar-grid')));
+    expect((grid.gridDelegate as SliverGridDelegateWithFixedCrossAxisCount).crossAxisCount, 2);
+    expect(find.descendant(of: selector, matching: find.byWidgetPredicate((w) => w is PlayerName && w.name == 'Ana')), findsOneWidget);
+    await tester.tap(find.byIcon(Icons.arrow_right));
+    await tester.pumpAndSettle();
+    expect(find.descendant(of: selector, matching: find.byWidgetPredicate((w) => w is PlayerName && w.name == 'Bea')), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('player-avatar-soda')));
+    await tester.pumpAndSettle();
+    expect(prefs.getString('avatar:Bea'), 'soda');
+    expect(service.imageFor('Bea', 1), RewardShop.image('soda'));
+    expect(prefs.getString('avatar:Ana'), isNull);
+    await tester.tap(find.byIcon(Icons.arrow_left));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('player-avatar-glass')));
+    await tester.pumpAndSettle();
+    await tester.tapAt(const Offset(12, 12));
+    await tester.pumpAndSettle();
+    expect(selector, findsNothing);
+    final updatedAvatar = tester.widget<Image>(find.descendant(of: entry, matching: find.byType(Image)));
+    expect((updatedAvatar.image as AssetImage).assetName, RewardShop.image('glass'));
     await prefs.setString('achievement_purchases_v1', '{"egg1":30,"egg7":30}');
     await prefs.setString('avatar:Ana', 'egg7');
     service.refreshRewards();

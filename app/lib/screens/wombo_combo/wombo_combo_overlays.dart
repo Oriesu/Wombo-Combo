@@ -204,8 +204,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
       },
       onHideMenu: () {
         gameLogic.setPlayersMenuVisible(false);
-      },
-      getPlayerIconPath: _getPlayerIconPath
+      }
     );
   }
 

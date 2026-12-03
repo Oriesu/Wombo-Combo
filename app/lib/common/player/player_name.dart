@@ -43,7 +43,11 @@ class PlayerName extends StatelessWidget {
       ]);
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: AchievementService.instance, builder: (context, _) => _buildLabel(context)
+  );
+
+  Widget _buildLabel(BuildContext context) {
     final label = span(context, name, players: players, imagePath: imagePath, fontSize: style?.fontSize);
     if (label.children == null) {
       return Text('$prefix$name$suffix', style: style, textAlign: textAlign, maxLines: maxLines, overflow: overflow);

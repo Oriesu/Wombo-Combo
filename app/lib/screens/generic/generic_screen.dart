@@ -3,6 +3,7 @@ import '../../common/easter_egg.dart';
 import 'dart:async' show unawaited;
 
 import 'package:flutter/material.dart';
+import '../../common/player/player_avatar_selector.dart';
 import '../../common/player/player_name.dart';
 import '../../common/app_accessibility.dart';
 
@@ -858,6 +859,8 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     Widget playerTile(String player, {required bool movable, bool feedback = false}) {
       final labelColor = AppEventPalette.christmasDarkStyled
           ? AppEventPalette.christmasAccentGreen : AppEventPalette.festiveNeutral;
+      final playerStyle = TextStyle(color: labelColor, fontWeight: FontWeight.w500,
+        fontSize: (panelWidth * 0.078).clamp(12.0, 16.0).toDouble() * LayoutMetrics.safety);
       return Container(
         width: double.infinity,
         constraints: BoxConstraints(minHeight: playerHeight),
@@ -878,11 +881,9 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
             if (movable && !feedback)
               Icon(Icons.drag_indicator, color: labelColor, size: metrics.icon(16)),
             Expanded(
-              child: PlayerName(player, players: logic.players,
-                textAlign: TextAlign.center,
-                style: TextStyle(color: labelColor, fontWeight: FontWeight.w500,
-                  fontSize: (panelWidth * 0.078).clamp(12.0, 16.0).toDouble() * LayoutMetrics.safety)
-              )
+              child: feedback
+                  ? PlayerName(player, players: logic.players, textAlign: TextAlign.center, style: playerStyle)
+                  : EditablePlayerName(player, players: logic.players, textAlign: TextAlign.center, style: playerStyle)
             ),
             if (movable && !feedback)
               IconButton(

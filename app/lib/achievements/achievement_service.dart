@@ -57,7 +57,13 @@ class AchievementService extends ChangeNotifier {
   }
   Future<void> selectIcon(String player, String id) => _enqueue(() async {
     await _ensureInitialized();
-    if (owns(RewardShop.manual) && ownedImages.contains(id)) await _prefs!.setString('avatar:$player', id);
+    if (!owns(RewardShop.manual) || !ownedImages.contains(id)) return;
+    try {
+      if (!await _prefs!.setString('avatar:$player', id)) throw StateError('Could not save player avatar');
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
+    }
   });
   List<String> get linkedPlayers => _prefs?.getStringList('reward_linked_players') ?? [];
   Future<void> linkPlayers(List<String> pair) => _enqueue(() async {

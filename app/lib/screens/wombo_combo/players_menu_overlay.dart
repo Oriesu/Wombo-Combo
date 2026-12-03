@@ -1,6 +1,6 @@
 import '../../common/player/player_provider.dart';
 import 'package:flutter/material.dart';
-import '../../common/player/player_name.dart';
+import '../../common/player/player_avatar_selector.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/event_theme.dart';
@@ -15,7 +15,6 @@ class PlayersMenuOverlay extends StatefulWidget {
   final VoidCallback onAddPlayer;
   final Function(int) onRemovePlayer;
   final VoidCallback onHideMenu;
-  final String Function(int) getPlayerIconPath;
 
   const PlayersMenuOverlay({
     super.key,
@@ -23,8 +22,7 @@ class PlayersMenuOverlay extends StatefulWidget {
     required this.newPlayerNameController,
     required this.onAddPlayer,
     required this.onRemovePlayer,
-    required this.onHideMenu,
-    required this.getPlayerIconPath
+    required this.onHideMenu
   });
 
   @override
@@ -345,9 +343,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
         mainAxisSize: MainAxisSize.min,
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Flexible(child: PlayerName(playerName, imagePath: widget.getPlayerIconPath(index),
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
+          Flexible(child: EditablePlayerName(playerName, players: widget.players,
             style: TextStyle(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.festiveNeutral,
                 fontWeight: FontWeight.w500, fontSize: LayoutMetrics.font(context, 14)))),
 
