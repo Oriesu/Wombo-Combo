@@ -8,12 +8,15 @@ import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
 import '../audio/app_audio_controller.dart';
 import '../dark_mode/app_dark_mode_controller.dart';
+import '../first_visit_notices.dart';
 import 'app_drinking_rules_controller.dart';
 import '../../l10n/l10n.dart';
 
 void showAppearanceOverlay(BuildContext context) {
   AppAudioController.instance.playTick();
-  Navigator.of(context).push(gameScreenRoute((_) => const _AppearanceScreen())).whenComplete(() {
+  final route = Navigator.of(context).push(gameScreenRoute((_) => const _AppearanceScreen()));
+  FirstVisitNotices.instance.opened(TopBarSection.appearance);
+  route.whenComplete(() {
     AppEventThemeController.instance.cancelAppearancePreview();
     AppDarkModeController.instance.cancelDarkModePreview();
   });

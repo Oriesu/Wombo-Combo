@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../l10n/l10n.dart';
 import 'audio/app_audio_controller.dart';
+import 'first_visit_notices.dart';
 
 const _linktreeUrl = 'https://linktr.ee/Oriesu';
 const _licensesUrl = 'https://wombocombo.netlify.app/creditos/';
@@ -15,12 +16,14 @@ const _buyMeACoffeeUrl = 'https://buymeacoffee.com/oriesu';
 Future<void> showSupportOverlay(BuildContext context) {
   AppAudioController.instance.playTick();
 
-  return showGameOverlay(context,
+  final route = showGameOverlay(context,
     respectReducedMotion: false,
     pageBuilder: (context, animation, secondaryAnimation) {
       return GestureDetector(behavior: HitTestBehavior.opaque, onTap: () => Navigator.of(context).pop(), child: const _SupportOverlay());
     }
   );
+  FirstVisitNotices.instance.opened(TopBarSection.support);
+  return route;
 }
 
 class _SupportOverlay extends StatelessWidget {
