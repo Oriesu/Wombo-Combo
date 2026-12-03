@@ -244,7 +244,7 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
           width: double.infinity,
           child: ElevatedButton(
             onPressed: playable ? () => _stopMarker(player) : null,
-            style: ElevatedButton.styleFrom(
+            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
               backgroundColor: buttonColor,
               foregroundColor: buttonForeground,
               disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
@@ -260,7 +260,7 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
                   width: AppEventPalette.isSeasonal ? 2 : (highContrast ? 2 : 1)
                 )
               )
-            ),
+            )),
             child: FittedBox(
               fit: BoxFit.scaleDown,
               child: Text(

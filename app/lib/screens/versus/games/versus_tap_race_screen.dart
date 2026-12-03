@@ -74,7 +74,7 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
           height: buttonHeight,
           child: ElevatedButton(
             onPressed: _finished ? null : () => _tap(player),
-            style: ElevatedButton.styleFrom(
+            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
               backgroundColor: color,
               foregroundColor: playerForeground,
               disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
@@ -93,7 +93,7 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
                     : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white.withValues(
                       alpha: highContrast ? 1 : 0.35)))
               )
-            ),
+            )),
             child: ExcludeSemantics(
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,

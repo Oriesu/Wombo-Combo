@@ -135,7 +135,9 @@ class AchievementService extends ChangeNotifier {
   Future<void> purchase(String id) => _enqueue(() async {
     await _ensureInitialized();
     if (owns(id)) return;
-    if (!RewardShop.mechanics.containsKey(id)) {
+    if (RewardShop.mechanics.containsKey(id)) {
+      if (!RewardShop.purchasableMechanics.contains(id)) return;
+    } else {
       final selection = await _selectionAt(DateTime.now());
       if (!selection.imageSlots(owns).contains(id)) return;
     }

@@ -679,6 +679,7 @@
   "achievementDescription_filthy_rich": "Hold 1,000 points at once.",
   "rewardShop_title": "Reward shop",
   "rewardShop_buy": "Buy",
+  "rewardShop_comingSoon": "Coming soon",
   "rewardShop_nextRefresh": "Refreshes in {time}",
   "rewardShop_manualIcons": "Choose player icons",
   "rewardShop_fortuneWheel": "Fortune wheel",

@@ -121,7 +121,7 @@ class _VersusTrafficLightScreenState extends State<VersusTrafficLightScreen> {
           height: height,
           child: ElevatedButton(
           onPressed: enabled ? () => _tap(player) : null,
-          style: ElevatedButton.styleFrom(
+          style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
             backgroundColor: color,
             foregroundColor: playerForeground,
             disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
@@ -138,7 +138,7 @@ class _VersusTrafficLightScreenState extends State<VersusTrafficLightScreen> {
                 width: AppEventPalette.isSeasonal ? 2 : (highContrast ? 2 : 1)
               )
             )
-          ),
+          )),
           child: FittedBox(
             fit: BoxFit.scaleDown,
             child: Column(

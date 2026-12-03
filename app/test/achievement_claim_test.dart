@@ -38,7 +38,8 @@ void main() {
     expect(RewardShop.available('gift', DateTime(2026, 12, 25)), isTrue);
     expect(RewardShop.available('pumpkin', DateTime(2026, 10, 31)), isTrue);
     expect(RewardShop.available('bunny', DateTime(2026, 4, 5)), isTrue);
-    expect(RewardShop.mechanics.values, [150]);
+    expect(RewardShop.mechanics.values, [100, 150, 200]);
+    expect(RewardShop.purchasableMechanics, {RewardShop.wheel});
   });
 
   test('shop rotation keeps offers until the next 24 hour boundary including seasonal changes', () {
@@ -126,10 +127,11 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('achievements-shop-button')));
     await tester.pumpAndSettle();
     expect(find.text('1485'), findsOneWidget);
-    expect(find.byKey(const ValueKey('shop-${RewardShop.manual}')), findsNothing);
-    expect(find.byKey(const ValueKey('shop-${RewardShop.links}')), findsNothing);
+    final manualCard = find.byKey(const ValueKey('shop-${RewardShop.manual}'));
     final wheelCard = find.byKey(const ValueKey('shop-${RewardShop.wheel}'));
-    expect(wheelCard, findsOneWidget);
+    final linksCard = find.byKey(const ValueKey('shop-${RewardShop.links}'));
+    expect(tester.getTopLeft(manualCard).dy, tester.getTopLeft(wheelCard).dy);
+    expect(tester.getTopLeft(linksCard).dy, tester.getTopLeft(wheelCard).dy);
     expect(find.byKey(ValueKey('shop-$offer')), findsNothing);
     final emptyCard = find.byKey(const ValueKey('shop-empty-card'));
     expect(emptyCard, findsOneWidget);
@@ -144,6 +146,14 @@ void main() {
     expect(tester.getSize(imageCard).width, closeTo(tester.getSize(wheelCard).width, 0.1));
     final overlay = find.byKey(const ValueKey('shop-offer'));
     final buy = find.byKey(const ValueKey('shop-buy'));
+    for (final card in [manualCard, linksCard]) {
+      await tester.tap(card);
+      await tester.pumpAndSettle();
+      expect(find.descendant(of: overlay, matching: find.text('Coming soon')), findsOneWidget);
+      expect(tester.widget<ElevatedButton>(buy).onPressed, isNull);
+      await tester.tapAt(const Offset(12, 12));
+      await tester.pumpAndSettle();
+    }
     await tester.tap(imageCard);
     await tester.pumpAndSettle();
     expect(overlay, findsOneWidget);

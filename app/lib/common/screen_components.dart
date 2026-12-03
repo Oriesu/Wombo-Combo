@@ -420,16 +420,17 @@ class GamePlayerPalette {
 }
 
 class GameActionButton extends ElevatedButton {
-  static ButtonStyle versusStyle(BuildContext context, {required int player, double minimumHeight = 50}) => ElevatedButton.styleFrom(
-    minimumSize: Size(0, minimumHeight),
-    backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.forPlayer(player).fill(context, const Color(0xFF0066FF)),
-    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(player).foreground(context, Colors.white),
-    shape: RoundedRectangleBorder(
-      borderRadius: LightButtonTone.borderRadius,
-      side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-          : (AppAccessibility.highContrast(context) ? Colors.white : Colors.white24))
-    )
-  );
+  static ButtonStyle versusStyle(BuildContext context, {required int player, double minimumHeight = 50}) =>
+    LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+      minimumSize: Size(0, minimumHeight),
+      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.forPlayer(player).fill(context, const Color(0xFF0066FF)),
+      foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(player).foreground(context, Colors.white),
+      shape: RoundedRectangleBorder(
+        borderRadius: LightButtonTone.borderRadius,
+        side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
+            : (AppAccessibility.highContrast(context) ? Colors.white : Colors.white24))
+      )
+    ));
 
   GameActionButton({super.key, required super.child, super.style, required VoidCallback? onPressed})
       : super(onPressed: onPressed == null ? null : () {

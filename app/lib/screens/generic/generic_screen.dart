@@ -645,7 +645,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                     AppAudioController.instance.playTick();
                     _launchTeamVersus(teamChallenge);
                   },
-                  style: ElevatedButton.styleFrom(
+                  style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                     backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
                     foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
                     minimumSize: const Size(120, 48),
@@ -653,7 +653,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                       borderRadius: LightButtonTone.borderRadius,
                       side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none
                     )
-                  ),
+                  )),
                   child: Text(
                     VersusText.of(context).value('start'),
                     textAlign: TextAlign.center,
@@ -726,7 +726,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
       AppAudioController.instance.playTick();
       _toggleTeamsModal();
     },
-    style: ElevatedButton.styleFrom(
+    style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
       minimumSize: const Size(0, 50),
       backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context)
           : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
@@ -736,7 +736,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
         borderRadius: LightButtonTone.borderRadius,
         side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none
       )
-    ),
+    )),
     child: Text(
       context.l10n.viewTeams,
       textAlign: TextAlign.center,

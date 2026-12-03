@@ -276,6 +276,8 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                               padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8),
                               backgroundColor: tone == null ? _interfaceDraft : _buttonDrafts[tone],
                               foregroundColor: Colors.white,
+                              disabledBackgroundColor: tone == null ? null : LightButtonTone.disabledFill(_buttonDrafts[tone]!),
+                              disabledForegroundColor: tone == null ? null : LightButtonTone.disabledForeground,
                               shape: const RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius)
                             ),
                             child: Text(tone == null ? context.l10n.appearanceLightColor
@@ -322,7 +324,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                           Expanded(
                             child: ElevatedButton(
                               onPressed: !_saving && (!colorEnabled || _valid) ? _applyPreferences : null,
-                              style: ElevatedButton.styleFrom(
+                              style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                                 backgroundColor: actionFill,
                                 foregroundColor: actionText,
                                 disabledBackgroundColor: !AppEventPalette.isSeasonal && highContrast ? Colors.black
@@ -338,7 +340,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                                 shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                                   side: highContrast || AppEventPalette.isSeasonal
                                       ? BorderSide(color: border) : BorderSide.none)
-                              ),
+                              )),
                               child: Text(context.l10n.appearanceApply, textAlign: TextAlign.center)
                             )
                           )

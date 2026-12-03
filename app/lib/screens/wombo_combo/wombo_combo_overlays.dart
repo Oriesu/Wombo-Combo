@@ -277,7 +277,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                             AppAudioController.instance.playTick();
                             gameLogic.start123Timer();
                           },
-                          style: ElevatedButton.styleFrom(
+                          style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                             backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : LightButtonTone.first.fill(context, const Color(0xFF00CCFF)),
                             foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground
                               : LightButtonTone.first.foreground(context, AppEventPalette.onBlueText(Colors.white)),
@@ -285,7 +285,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                             shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                               side: AppEventPalette.isChristmas ? BorderSide(color: AppEventPalette.christmasInsetBorder) : BorderSide.none),
                             minimumSize: Size(metrics.dialogWidth() * 0.5, metrics.buttonHeight)
-                          ),
+                          )),
                           child: Text(
                             context.l10n.startTimer,
                             textAlign: TextAlign.center,

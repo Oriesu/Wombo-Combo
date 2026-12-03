@@ -263,7 +263,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                       child: ElevatedButton.icon(
                         onPressed: _loadingEgg || _spinController.isAnimating ? null : _spin,
                         icon: FaIcon(FontAwesomeIcons.dharmachakra, size: dialogWidth * (18 / 369) * LayoutMetrics.safety),
-                        label: Text(context.l10n.spinRoulette), style: ElevatedButton.styleFrom(
+                        label: Text(context.l10n.spinRoulette), style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                           minimumSize: Size(48, LayoutMetrics.screenH(context, 48)),
                           foregroundColor: AppEventPalette.christmasDarkStyled
                                   ? AppEventPalette.christmasInsetForeground
@@ -300,7 +300,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                                   && !AppEventPalette.darkAppearance
                                   && _spinController.isAnimating ? 0.45 : 1),
                               width: 1.5) : BorderSide.none)
-                        )
+                        ))
                       )
                     )
                   ]
