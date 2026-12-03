@@ -20,21 +20,27 @@ class AdMobConsentManager extends ChangeNotifier {
   bool get gameInteractionAllowed => _gameInteractionAllowed;
   bool get privacyOptionsRequired => _privacyOptionsRequired;
 
+  void _logUpdateConsent(String message) => debugPrint('[WCPlayUpdate] consent ${DateTime.now().toIso8601String()} $message');
+
   void startConsentInfoUpdate() {
+    _logUpdateConsent('start existing=${_consentInfoUpdate != null}');
     _consentInfoUpdate ??= _requestConsentInfoUpdate();
   }
 
   Future<void> showConsentFormIfRequired() async {
+    _logUpdateConsent('form requested alreadyStarted=$_formFlowStarted');
     if (_formFlowStarted) return;
     _formFlowStarted = true;
 
     startConsentInfoUpdate();
     await _consentInfoUpdate;
 
+    _logUpdateConsent('info completed success=$_consentInfoUpdateSucceeded');
     if (!_consentInfoUpdateSucceeded) return;
 
     await ConsentForm.loadAndShowConsentFormIfRequired(
-      (_) async {
+      (error) async {
+        _logUpdateConsent('form callback errorCode=${error?.errorCode}');
         await _refreshPrivacyOptionsRequirement();
         await _refreshAdRequestPermission();
         _allowGameInteraction();
@@ -53,17 +59,20 @@ class AdMobConsentManager extends ChangeNotifier {
 
   Future<void> _requestConsentInfoUpdate() async {
     final completer = Completer<void>();
+    _logUpdateConsent('request consent info');
     final params = ConsentRequestParameters();
 
     ConsentInformation.instance.requestConsentInfoUpdate(
       params,
       () async {
+        _logUpdateConsent('info success callback');
         _consentInfoUpdateSucceeded = true;
         await _refreshPrivacyOptionsRequirement();
 
         await _refreshAdRequestPermission();
 
         final status = await ConsentInformation.instance.getConsentStatus();
+        _logUpdateConsent('status=$status');
         if (status != ConsentStatus.required) {
           _allowGameInteraction();
         }
@@ -72,7 +81,8 @@ class AdMobConsentManager extends ChangeNotifier {
           completer.complete();
         }
       },
-      (_) async {
+      (error) async {
+        _logUpdateConsent('info failure code=${error.errorCode}');
         await _refreshPrivacyOptionsRequirement();
         await _refreshAdRequestPermission();
         _allowGameInteraction();
@@ -84,16 +94,20 @@ class AdMobConsentManager extends ChangeNotifier {
     );
 
     await completer.future;
+    _logUpdateConsent('info completer finished');
   }
 
   void _allowGameInteraction() {
+    _logUpdateConsent('allow interaction previous=$_gameInteractionAllowed');
     if (_gameInteractionAllowed) return;
     _gameInteractionAllowed = true;
     notifyListeners();
   }
 
   Future<void> _refreshPrivacyOptionsRequirement() async {
+    _logUpdateConsent('privacy requirement query started');
     final status = await ConsentInformation.instance.getPrivacyOptionsRequirementStatus();
+    _logUpdateConsent('privacy requirement status=$status');
     final required = status == PrivacyOptionsRequirementStatus.required;
 
     if (_privacyOptionsRequired != required) {
@@ -103,10 +117,14 @@ class AdMobConsentManager extends ChangeNotifier {
   }
 
   Future<void> _refreshAdRequestPermission() async {
+    _logUpdateConsent('canRequestAds query started');
     final allowed = await ConsentInformation.instance.canRequestAds();
+    _logUpdateConsent('canRequestAds=$allowed sdkInitialized=$_adsSdkInitialized');
 
     if (allowed && !_adsSdkInitialized) {
+      _logUpdateConsent('ads SDK initialize started');
       await MobileAds.instance.initialize();
+      _logUpdateConsent('ads SDK initialize completed');
       _adsSdkInitialized = true;
     }
 
