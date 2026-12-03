@@ -3,11 +3,12 @@ import 'package:provider/provider.dart';
 
 import '../../achievements/achievement_service.dart';
 import 'avatar_image.dart';
+import 'player_avatar_selector.dart';
 import 'player_provider.dart';
 
 class PlayerName extends StatelessWidget {
   const PlayerName(this.name, {super.key, this.players, this.imagePath, this.style, this.textAlign, this.maxLines, this.overflow,
-    this.prefix = '', this.suffix = ''});
+    this.prefix = '', this.suffix = '', this.opensAvatarSelector = true});
 
   final String name, prefix, suffix;
   final List<String>? players;
@@ -16,8 +17,18 @@ class PlayerName extends StatelessWidget {
   final TextAlign? textAlign;
   final int? maxLines;
   final TextOverflow? overflow;
+  final bool opensAvatarSelector;
 
-  static TextSpan span(BuildContext context, String name, {List<String>? players, String? imagePath, TextStyle? style, double? fontSize}) {
+  static InlineSpan span(BuildContext context, String name, {List<String>? players, String? imagePath, TextStyle? style,
+    double? fontSize, int? maxLines, TextOverflow? overflow, bool opensAvatarSelector = true}) {
+    final visual = _visualSpan(context, name, players: players, imagePath: imagePath, style: style, fontSize: fontSize);
+    if (visual.children == null || !opensAvatarSelector) return visual;
+    return WidgetSpan(alignment: PlaceholderAlignment.middle, child: PlayerAvatarTarget(name: name, players: players,
+      child: Text.rich(visual, style: style?.copyWith(fontSize: fontSize) ?? TextStyle(fontSize: fontSize),
+        textScaler: TextScaler.noScaling, maxLines: maxLines, overflow: overflow)));
+  }
+
+  static TextSpan _visualSpan(BuildContext context, String name, {List<String>? players, String? imagePath, TextStyle? style, double? fontSize}) {
     final roster = context.watch<PlayersProvider?>()?.players ?? const <String>[];
     final rosterIndex = roster.indexOf(name);
     final index = rosterIndex >= 0 ? rosterIndex : (players?.indexOf(name) ?? -1);
@@ -48,8 +59,9 @@ class PlayerName extends StatelessWidget {
   );
 
   Widget _buildLabel(BuildContext context) {
-    final label = span(context, name, players: players, imagePath: imagePath, fontSize: style?.fontSize);
-    if (label.children == null) {
+    final label = span(context, name, players: players, imagePath: imagePath, style: style,
+      maxLines: maxLines, overflow: overflow, opensAvatarSelector: opensAvatarSelector);
+    if (label is TextSpan && label.children == null) {
       return Text('$prefix$name$suffix', style: style, textAlign: textAlign, maxLines: maxLines, overflow: overflow);
     }
     return Text.rich(TextSpan(children: [

@@ -1,4 +1,5 @@
 import '../../common/player/avatar_image.dart';
+import '../../common/player/player_avatar_selector.dart';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../../achievements/achievement_service.dart';
@@ -37,6 +38,7 @@ final class BoardCell {
 
 class GameBoard extends StatelessWidget {
   final List<int> playerPositions;
+  final List<String> players;
   final int? movingPlayerIndex;
   final int? movementStartPosition;
   final int movementSteps;
@@ -47,6 +49,7 @@ class GameBoard extends StatelessWidget {
   const GameBoard({
     super.key,
     required this.playerPositions,
+    required this.players,
     this.movingPlayerIndex,
     this.movementStartPosition,
     this.movementSteps = 0,
@@ -301,31 +304,34 @@ class GameBoard extends StatelessWidget {
     });
 
     return Positioned.fill(
-      child: IgnorePointer(
-        child: TweenAnimationBuilder<double>(
-          key: ValueKey('moving_player_${playerIndex}_${startPosition}_$steps'),
-          tween: Tween<double>(begin: 0.0, end: steps.toDouble()),
-          duration: Duration(milliseconds: steps * 220),
-          curve: Curves.linear,
-          onEnd: onMovementFinished,
-          child: Align(
-            alignment: Alignment.topLeft,
-            child: SizedBox(
-              width: markerSize,
-              height: markerSize,
-              child: avatarImage(getPlayerIconPath(playerIndex), fit: BoxFit.contain, excludeFromSemantics: true)
-            )
-          ),
-          builder: (context, progress, child) {
-            final segment = progress.floor().clamp(0, steps - 1).toInt();
-            final fraction = (progress - segment).clamp(0.0, 1.0).toDouble();
-            final offset = Offset.lerp(waypoints[segment], waypoints[segment + 1], fraction)!;
-            return Transform.translate(offset: offset, child: child);
-          }
-        )
+      child: TweenAnimationBuilder<double>(
+        key: ValueKey('moving_player_${playerIndex}_${startPosition}_$steps'),
+        tween: Tween<double>(begin: 0.0, end: steps.toDouble()),
+        duration: Duration(milliseconds: steps * 220),
+        curve: Curves.linear,
+        onEnd: onMovementFinished,
+        child: Align(
+          alignment: Alignment.topLeft,
+          child: SizedBox(
+            width: markerSize,
+            height: markerSize,
+            child: _avatarMarker(playerIndex, markerSize)
+          )
+        ),
+        builder: (context, progress, child) {
+          final segment = progress.floor().clamp(0, steps - 1).toInt();
+          final fraction = (progress - segment).clamp(0.0, 1.0).toDouble();
+          final offset = Offset.lerp(waypoints[segment], waypoints[segment + 1], fraction)!;
+          return Transform.translate(offset: offset, child: child);
+        }
       )
     );
   }
+
+  Widget _avatarMarker(int index, double size) => PlayerAvatarTarget(name: players[index], players: players,
+    child: ListenableBuilder(listenable: AchievementService.instance,
+      builder: (context, _) => avatarImage(getPlayerIconPath(index), width: size, height: size, excludeFromSemantics: true))
+  );
 
   List<Widget> _getPlayerMarkers(List<int> playersInCell, double cellSize) {
     final markers = <Widget>[];
@@ -345,10 +351,7 @@ class GameBoard extends StatelessWidget {
         Positioned(
           bottom: cellSize * (1 / 38),
           right: rightMargin,
-          child: ListenableBuilder(
-            listenable: AchievementService.instance,
-            builder: (context, _) => avatarImage(getPlayerIconPath(playerIndex), width: markerSize, height: markerSize, fit: BoxFit.contain)
-          )
+          child: _avatarMarker(playerIndex, markerSize)
         )
       );
     }

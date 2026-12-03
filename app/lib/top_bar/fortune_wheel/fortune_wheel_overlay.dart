@@ -212,13 +212,13 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                                     child: CustomPaint(
                                       size: Size.square(diameter),
                                       painter: painter,
-                                      child: ExcludeSemantics(child: SizedBox.square(
+                                      child: SizedBox.square(
                                         dimension: diameter,
                                         child: Stack(alignment: Alignment.center, children: [
                                           for (final (index, sector) in _layout.sectors.indexed)
                                             _sectorLabel(context, sector, painter._sectorColor(index), diameter, everyoneLabel)
                                         ])
-                                      ))
+                                      )
                                     )
                                   )
                                 ),

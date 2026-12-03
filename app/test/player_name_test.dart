@@ -44,7 +44,7 @@ void main() {
     final rtlLabel = find.byKey(rtl);
     final rtlImage = find.descendant(of: rtlLabel, matching: find.byType(Image));
     final richText = find.descendant(of: rtlLabel, matching: find.byType(RichText));
-    final paragraph = tester.renderObject<RenderParagraph>(richText);
+    final paragraph = tester.renderObject<RenderParagraph>(richText.last);
     final offset = paragraph.text.toPlainText(includeSemanticsLabels: false).indexOf('ريم');
     final nameBounds = paragraph.getBoxesForSelection(TextSelection(baseOffset: offset, extentOffset: offset + 3));
     final imageRight = tester.getRect(rtlImage).right;
@@ -53,4 +53,35 @@ void main() {
       expect(imageRight, lessThanOrEqualTo(paragraph.localToGlobal(Offset(box.left, 0)).dx));
     }
   });
+
+  testWidgets('a bound name in a game control opens the avatar chooser without activating the control', (tester) async {
+    var controlPresses = 0;
+    await tester.pumpWidget(MaterialApp(
+      builder: (_, child) => DefaultAssetBundle(bundle: EventAssetBundle(AppEventTheme.normal), child: child!),
+      home: Scaffold(body: Center(child: Builder(builder: (context) => ElevatedButton(
+        onPressed: () => controlPresses++,
+        child: Text.rich(TextSpan(children: [
+          PlayerName.span(context, 'Bea', players: const ['Ana', 'Bea']),
+          const TextSpan(text: ' · Play')
+        ]))
+      ))))
+    ));
+    final icon = find.descendant(of: find.byType(ElevatedButton), matching: find.byType(Image));
+    await tester.tap(icon);
+    await tester.pumpAndSettle();
+    final selector = find.byKey(const ValueKey('player-avatar-selector'));
+    expect(selector, findsOneWidget);
+    expect(find.descendant(of: selector, matching: find.text('Bea')), findsOneWidget);
+    expect(controlPresses, 0);
+    await tester.tapAt(const Offset(12, 12));
+    await tester.pumpAndSettle();
+
+    final button = find.byType(ElevatedButton);
+    final bounds = tester.getRect(button);
+    await tester.tapAt(Offset(bounds.right - 8, bounds.center.dy));
+    await tester.pumpAndSettle();
+    expect(controlPresses, 1);
+    expect(selector, findsNothing);
+  });
+
 }

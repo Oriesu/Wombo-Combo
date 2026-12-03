@@ -316,8 +316,10 @@ class AdaptiveScrollableText extends StatelessWidget {
 
         final inline = spanBuilder?.call(context, fontSize);
         if (inline != null) {
-          return SingleChildScrollView(primary: false, child: Text.rich(inline,
-            style: style.copyWith(fontSize: fontSize), textAlign: textAlign, softWrap: softWrap));
+          return SingleChildScrollView(primary: false, child: DefaultTextStyle.merge(
+            style: style.copyWith(fontSize: fontSize),
+            child: Text.rich(inline, textAlign: textAlign, softWrap: softWrap)
+          ));
         }
 
         final needsScroll = !fits(fontSize);

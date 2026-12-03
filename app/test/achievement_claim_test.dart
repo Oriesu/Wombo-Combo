@@ -9,7 +9,6 @@ import 'package:wombo_combo_test_target/achievements/achievement_service.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_visibility.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/common/player/player_name.dart';
-import 'package:wombo_combo_test_target/common/player/player_avatar_selector.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/top_bar/achievements/achievement_overlay.dart';
 import 'package:wombo_combo_test_target/top_bar/fortune_wheel/fortune_wheel_overlay.dart';
@@ -89,7 +88,7 @@ void main() {
     addTearDown(tester.view.resetDevicePixelRatio);
     await tester.pumpWidget(MaterialApp(
       builder: (context, child) => DefaultAssetBundle(bundle: AppEventThemeController.instance.bundle, child: child!),
-      home: const Scaffold(body: Column(children: [AchievementsTrophyButton(), EditablePlayerName('Ana', players: ['Ana', 'Bea'])]))
+      home: const Scaffold(body: Column(children: [AchievementsTrophyButton(), PlayerName('Ana', key: ValueKey('avatar-entry'), players: ['Ana', 'Bea'])]))
     ));
     await tester.pumpAndSettle();
     final service = AchievementService.instance;
@@ -208,16 +207,16 @@ void main() {
     await tester.tap(find.byIcon(Icons.arrow_back));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('trophy-pending-dot')), findsNothing);
-    final entry = find.byType(EditablePlayerName);
+    final entry = find.byKey(const ValueKey('avatar-entry'));
     await tester.tap(find.descendant(of: entry, matching: find.byType(Image)));
     await tester.pumpAndSettle();
     final selector = find.byKey(const ValueKey('player-avatar-selector'));
     final grid = tester.widget<GridView>(find.byKey(const ValueKey('player-avatar-grid')));
     expect((grid.gridDelegate as SliverGridDelegateWithFixedCrossAxisCount).crossAxisCount, 2);
-    expect(find.descendant(of: selector, matching: find.byWidgetPredicate((w) => w is PlayerName && w.name == 'Ana')), findsOneWidget);
+    expect(find.descendant(of: selector, matching: find.text('Ana')), findsOneWidget);
     await tester.tap(find.byIcon(Icons.arrow_right));
     await tester.pumpAndSettle();
-    expect(find.descendant(of: selector, matching: find.byWidgetPredicate((w) => w is PlayerName && w.name == 'Bea')), findsOneWidget);
+    expect(find.descendant(of: selector, matching: find.text('Bea')), findsOneWidget);
     await tester.tap(find.byKey(const ValueKey('player-avatar-soda')));
     await tester.pumpAndSettle();
     expect(prefs.getString('avatar:Bea'), 'soda');
