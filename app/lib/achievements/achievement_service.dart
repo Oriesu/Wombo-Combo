@@ -137,7 +137,7 @@ class AchievementService extends ChangeNotifier {
     if (owns(id)) return;
     if (!RewardShop.mechanics.containsKey(id)) {
       final selection = await _selectionAt(DateTime.now());
-      if (!selection.images.contains(id) && selection.event != id) return;
+      if (!selection.imageSlots(owns).contains(id)) return;
     }
     final wallet = _wallet(AchievementSyncUpdate());
     final price = RewardShop.price(id);

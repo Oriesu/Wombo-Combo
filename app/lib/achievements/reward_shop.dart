@@ -61,15 +61,24 @@ class ShopSelection {
 
   factory ShopSelection.draw(DateTime startsAt, Set<String> owned) {
     final pool = RewardShop.permanent.where((id) => !RewardShop.starters.contains(id) && !owned.contains(id)).toList()..shuffle(Random());
-    final events = RewardShop.seasonal.where((id) => RewardShop.available(id, startsAt.toLocal()));
-    return ShopSelection(startsAt, pool.take(5).toList(), events.firstOrNull);
+    final event = RewardShop.seasonal.where((id) => !owned.contains(id) && RewardShop.available(id, startsAt.toLocal())).firstOrNull;
+    return ShopSelection(startsAt, pool.take(5).toList(), event);
   }
 
   ShopSelection at(DateTime now, Set<String> owned) {
-    if (now.isBefore(expiresAt)) return this;
-    final start = startsAt.add(Duration(days: now.difference(startsAt).inDays));
-    return ShopSelection.draw(start, owned);
+    final selection = now.isBefore(expiresAt) ? this : ShopSelection.draw(
+      startsAt.add(Duration(days: now.difference(startsAt).inDays)), owned
+    );
+    final event = RewardShop.seasonal.where((id) =>
+      RewardShop.available(id, now.toLocal()) && (selection.event == id || !owned.contains(id))
+    ).firstOrNull;
+    return selection.event == event ? selection : ShopSelection(selection.startsAt, selection.images, event);
   }
+
+  List<String?> imageSlots(bool Function(String) owns) => List.generate(5, (index) {
+    final id = index == 4 && event != null ? event : (index < images.length ? images[index] : null);
+    return id == null || owns(id) ? null : id;
+  });
 
   Map<String, Object?> toJson() => {'start': startsAt.millisecondsSinceEpoch, 'images': images, 'event': event};
 

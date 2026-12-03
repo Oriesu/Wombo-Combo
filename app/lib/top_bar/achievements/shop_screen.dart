@@ -26,6 +26,8 @@ class _ShopScreen extends StatefulWidget {
 class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   final service = AchievementService.instance;
   Timer? _timer;
+  Timer? _countdownTimer;
+  final _clock = ValueNotifier(DateTime.now());
   ShopSelection? _selection;
   bool _loadError = false;
 
@@ -34,6 +36,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     _refresh();
+    _countdownTimer = Timer.periodic(const Duration(seconds: 1), (_) => _clock.value = DateTime.now());
   }
 
   @override
@@ -47,7 +50,11 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
       if (!mounted) return;
       setState(() { _selection = selection; _loadError = false; });
       _timer?.cancel();
-      _timer = Timer(selection.expiresAt.difference(DateTime.now()), _refresh);
+      final now = DateTime.now();
+      _clock.value = now;
+      final midnight = DateTime(now.year, now.month, now.day + 1);
+      final nextRefresh = selection.expiresAt.isBefore(midnight) ? selection.expiresAt : midnight;
+      _timer = Timer(nextRefresh.difference(now), _refresh);
     } catch (_) {
       if (mounted) setState(() => _loadError = true);
     }
@@ -57,6 +64,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
     _timer?.cancel();
+    _countdownTimer?.cancel();
+    _clock.dispose();
     super.dispose();
   }
 
@@ -81,8 +90,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
           final ink = AppEventPalette.topBarText(context);
           final icon = LayoutMetrics.topBarIconSize(context);
           final gap = LayoutMetrics.byWidth(context, 10);
-          final offers = _selection?.images.where((id) => !service.owns(id)).toList() ?? [];
-          final event = _selection?.event;
+          final offers = _selection?.imageSlots(service.owns);
           final mechanics = RewardShop.mechanics.keys.where((id) => !service.owns(id)).toList();
           return GameScaffold(body: SafeArea(child: Center(child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: LayoutMetrics.maxContentWidth),
@@ -95,15 +103,15 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                 SizedBox(width: gap / 2),
                 Text(balance?.toString() ?? '…', style: TextStyle(color: ink, fontSize: LayoutMetrics.font(context, 17)))
               ])),
+              if (_selection != null) _countdown(context, _selection!.expiresAt, ink, gap),
               Expanded(child: ListView(padding: LayoutMetrics.outerInsets(context, bottom: gap * 2), children: [
-                if (mechanics.isNotEmpty) _row(mechanics, balance, gap, mechanics: true),
+                if (mechanics.isNotEmpty) _row(mechanics, balance, gap, columns: mechanics.length),
                 if (_loadError || snapshot.hasError)
                   TextButton(onPressed: () { service.refreshRewards(); _refresh(); }, child: Text(context.l10n.achievementsRefreshProgress))
-                else if (_selection == null) const Center(child: CircularProgressIndicator())
+                else if (offers == null) const Center(child: CircularProgressIndicator())
                 else ...[
-                  for (var i = 0; i < offers.length; i += 2)
-                    _row(offers.skip(i).take(2).toList(), balance, gap),
-                  if (event != null && !service.owns(event)) _row([event], balance, gap)
+                  for (var i = 0; i < offers.length; i += 3)
+                    _row(offers.skip(i).take(3).toList(), balance, gap, columns: 3)
                 ],
                 if (service.owns(RewardShop.manual))
                   for (final player in players)
@@ -151,20 +159,34 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     );
   }
 
-  Widget _row(List<String> ids, int? balance, double gap, {bool mechanics = false}) {
+  Widget _countdown(BuildContext context, DateTime expiresAt, Color ink, double gap) => ValueListenableBuilder<DateTime>(
+    valueListenable: _clock,
+    builder: (context, now, _) {
+      final seconds = ((expiresAt.difference(now).inMilliseconds + 999) ~/ 1000).clamp(0, 86400);
+      final time = [seconds ~/ 3600, seconds ~/ 60 % 60, seconds % 60].map((part) => part.toString().padLeft(2, '0')).join(':');
+      return Padding(
+        padding: EdgeInsets.symmetric(horizontal: gap, vertical: gap / 2),
+        child: Text(context.l10n.shopText('nextRefresh').replaceAll('{time}', time),
+          key: const ValueKey('shop-countdown'), textAlign: TextAlign.center, style: TextStyle(color: ink))
+      );
+    }
+  );
+
+  Widget _row(List<String?> ids, int? balance, double gap, {required int columns}) {
     return Padding(padding: EdgeInsets.only(top: gap), child: LayoutBuilder(builder: (context, constraints) {
-      final width = (constraints.maxWidth - gap * (ids.length - 1)) / ids.length;
-      final height = mechanics ? width : constraints.maxWidth * 0.29;
+      final height = (constraints.maxWidth - gap * 2) / 3;
       return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        for (final (index, id) in ids.indexed) ...[
+        for (var index = 0; index < columns; index++) ...[
           if (index > 0) SizedBox(width: gap),
-          Expanded(child: _tile(id, height, balance, mechanics))
+          Expanded(child: index < ids.length && ids[index] != null
+              ? _tile(ids[index]!, height, balance) : SizedBox(height: height))
         ]
       ]);
     }));
   }
 
-  Widget _tile(String id, double height, int? balance, bool mechanic) {
+  Widget _tile(String id, double height, int? balance) {
+    final mechanic = RewardShop.mechanics.containsKey(id);
     final price = RewardShop.price(id);
     final enabled = balance != null && balance >= price;
     final ink = AppEventPalette.headingColor;
