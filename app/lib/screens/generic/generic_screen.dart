@@ -3,7 +3,9 @@ import '../../common/easter_egg.dart';
 import 'dart:async' show unawaited;
 
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import '../../common/player/player_name.dart';
+import '../../common/player/player_provider.dart';
 import '../../common/app_accessibility.dart';
 
 import 'generic_logic.dart';
@@ -85,7 +87,8 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
         _darePool: () => GameData.retos
       } : {_mainPool: _promptSource},
       players: _isTeams ? widget.players : (_hasPlayers ? widget.players : const []),
-      consumerKey: 'simple_prompt:${widget.game.name}'
+      consumerKey: 'simple_prompt:${widget.game.name}',
+      playerRoster: context.read<PlayersProvider?>()
     );
 
     if (_isTeams) {

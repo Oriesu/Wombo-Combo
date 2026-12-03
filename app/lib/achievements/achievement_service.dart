@@ -65,14 +65,6 @@ class AchievementService extends ChangeNotifier {
       rethrow;
     }
   });
-  List<String> get linkedPlayers => _prefs?.getStringList('reward_linked_players') ?? [];
-  Future<void> linkPlayers(List<String> pair) => _enqueue(() async {
-    await _ensureInitialized();
-    if (owns(RewardShop.links) && (pair.isEmpty || pair.toSet().length == 2 && pair.length == 2)) {
-      await _prefs!.setStringList('reward_linked_players', pair);
-    }
-  });
-
   AchievementRewards _wallet(AchievementSyncUpdate progress) {
     final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
     final shop = _shop;
@@ -493,6 +485,7 @@ class AchievementService extends ChangeNotifier {
   Future<void> _ensureInitialized() async {
     if (_initialized) return;
     _prefs = await SharedPreferences.getInstance();
+    if (_prefs!.containsKey('reward_linked_players')) await _prefs!.remove('reward_linked_players');
     _initialized = true;
   }
 

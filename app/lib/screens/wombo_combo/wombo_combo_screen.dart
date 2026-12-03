@@ -56,6 +56,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
     if (!identical(_playersProvider, playersProvider)) {
       _playersProvider?.removeListener(_syncPlayers);
       _playersProvider = playersProvider;
+      _logic.playerRoster = playersProvider;
       _playersProvider!.addListener(_syncPlayers);
     }
     _syncPlayers();

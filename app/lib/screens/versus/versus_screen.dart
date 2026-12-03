@@ -1,7 +1,10 @@
+import '../../common/player/linked_player_draw.dart';
 import '../../achievements/game_play_clock.dart';
 import 'dart:async' show unawaited;
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import '../../common/player/player_provider.dart';
 import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_service.dart';
 import 'versus_text.dart';
@@ -124,21 +127,24 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
           List<int>.generate(widget.players.length, (index) => index)
         );
       }
-      var candidates = _remainingPlayerIndices
+      final candidates = _remainingPlayerIndices
           .where((index) => !selected.contains(index))
           .toList(growable: false);
 
-      // Preserve the previous no-consecutive-pair behavior if possible.
+      var fallback = candidates;
+      // Preserve the previous no-consecutive-pair behavior in the uniform draw.
       if (slot == 1 && widget.players.length > 2 &&
           _duelists.length == 2 &&
           _duelists.contains(widget.players[selected.first])) {
         final alternatives = candidates
             .where((index) => !_duelists.contains(widget.players[index]))
             .toList(growable: false);
-        if (alternatives.isNotEmpty) candidates = alternatives;
+        if (alternatives.isNotEmpty) fallback = alternatives;
       }
 
-      final index = candidates[_random.nextInt(candidates.length)];
+      final index = LinkedPlayerDraw.pick(candidates, _random, nameOf: (index) => widget.players[index],
+        pair: context.read<PlayersProvider?>()?.linkedNames ?? const <String>[], anchor: selected.isEmpty ? null : widget.players[selected.last],
+        fallback: fallback);
       _remainingPlayerIndices.remove(index);
       selected.add(index);
     }

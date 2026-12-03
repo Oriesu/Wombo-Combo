@@ -61,11 +61,11 @@ class _PlayerAvatarSelectorState extends State<_PlayerAvatarSelector> {
 
   void _move(int step) => setState(() => _index = (_index + step) % widget.players.length);
 
-  Future<void> _select(String player, String id) async {
+  Future<void> _save(Future<void> Function() change) async {
     if (_saving) return;
     setState(() => _saving = true);
     try {
-      await _service.selectIcon(player, id);
+      await change();
     } catch (_) {
       if (mounted) ScaffoldMessenger.maybeOf(context)?.showSnackBar(SnackBar(content: Text(context.l10n.achievementsLoadError)));
     } finally {
@@ -115,7 +115,7 @@ class _PlayerAvatarSelectorState extends State<_PlayerAvatarSelector> {
                 final path = RewardShop.image(id);
                 final selected = path == activeImage;
                 final label = RewardShop.drinks.contains(id) ? id.replaceAll('-', ' ') : context.l10n.shopText(id);
-                void select() => _select(player, id);
+                void select() => _save(() => _service.selectIcon(player, id));
                 final onTap = canEdit && !_saving && !selected ? select : null;
                 return Semantics(label: label, button: true, selected: selected, enabled: onTap != null, onTap: onTap,
                   excludeSemantics: true,

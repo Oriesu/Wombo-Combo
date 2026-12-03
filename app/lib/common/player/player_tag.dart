@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'player_name.dart';
+import 'player_link_tag.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 import '../platform_configuration.dart';
 import '../layout_metrics.dart';
@@ -19,9 +20,10 @@ class PlayerTag extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return PlayerLinkTag(name: playerName, builder: (linkedBackground, linkedForeground) => Container(
       padding: EdgeInsets.symmetric(horizontal: LayoutMetrics.screenW(context, 12), vertical: LayoutMetrics.screenH(context, 8)),
       decoration: BoxDecoration(
+        gradient: linkedBackground,
         color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
             ? AppEventPalette.gridCardColor
             : (AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.1)),
@@ -32,7 +34,7 @@ class PlayerTag extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           Flexible(child: PlayerName(playerName, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(
-            color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.headingColor,
+            color: linkedForeground ?? (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.headingColor),
             fontWeight: FontWeight.w500,
             fontSize: LayoutMetrics.font(context, 14)
           ))),
@@ -107,6 +109,6 @@ class PlayerTag extends StatelessWidget {
             )
         ]
       )
-    );
+    ));
   }
 }

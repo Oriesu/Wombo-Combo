@@ -1,6 +1,7 @@
 import '../../common/player/player_provider.dart';
 import 'package:flutter/material.dart';
 import '../../common/player/player_name.dart';
+import '../../common/player/player_link_tag.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/event_theme.dart';
@@ -329,10 +330,11 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
 
   Widget _buildPlayerTag(int index, String playerName) {
     final metrics = OverlayLayoutMetrics(MediaQuery.sizeOf(context));
-    return Container(
+    return PlayerLinkTag(name: playerName, builder: (linkedBackground, linkedForeground) => Container(
       constraints: BoxConstraints(maxWidth: metrics.dialogWidth() * 0.88),
       padding: EdgeInsets.symmetric(horizontal: metrics.padding(12), vertical: metrics.gap(10)),
       decoration: BoxDecoration(
+        gradient: linkedBackground,
         color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
             ? AppEventPalette.panelColor
             : (AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.1)),
@@ -344,7 +346,8 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
           Flexible(child: PlayerName(playerName, players: widget.players, maxLines: 1, overflow: TextOverflow.ellipsis,
-            style: TextStyle(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.festiveNeutral,
+            style: TextStyle(color: linkedForeground ??
+                (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.festiveNeutral),
                 fontWeight: FontWeight.w500, fontSize: LayoutMetrics.font(context, 14)))),
 
           if (widget.players.length > 2) ...[
@@ -380,7 +383,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
           ]
         ]
       )
-    );
+    ));
   }
 
   void _addPlayer() {
