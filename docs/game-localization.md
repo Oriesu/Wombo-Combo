@@ -2,6 +2,8 @@
 
 Game content is localized independently of interface text. Each application loads `assets/i18n/game_data_*.json` catalogs through the local asset packages, selecting `app/assets/non_ios/i18n/` (Android, Android Legacy and Web) or `app/assets/ios/i18n/` (iOS). There are 227 game-data JSON catalogs per application: cultural content blocks for adapting references in prompts, not 227 distinct languages. Locale identifiers distinguish languages, scripts and regional varieties. UI text is handled separately by 125 ARB catalogs per application, including regional and script variants. Android, Android Legacy and Web use one canonical set of 227 game-data catalogs. Preserve the existing iOS-specific game content and semantic indices; do not replace iOS catalogs with Android catalogs. Edit and stage the appropriate canonical catalogs under `app/assets/` when editing translations; verify both content sets and all four application manifests. The interface catalog is documented in [UI localization](ui-localization.md).
 
+Keep the 29 Teams minigame entries together in the `equipos` list, with one localized `****` template per entry. The asset audit (`python3 -m scripts.audits.verify_asset_layout`) checks this in both catalog sets.
+
 ## Translation principles
 
 Use natural, attested vocabulary and idioms appropriate to the locale, its cultural references and the intended informal party-game register. For ordinary prompts, preserve the meaning, tone, negation, question or challenge structure and relevant context. Adapt references when necessary rather than copying literal foreign idioms. Compare the Spanish and English reference texts where meaning is ambiguous, while preserving intentional local adaptation.
