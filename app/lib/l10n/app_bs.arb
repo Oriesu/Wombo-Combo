@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "BEZ PROMJENA",
-  "betCount": "{count, plural, one{{count} oklada} few{{count} oklade} other{{count} oklada}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Prvi igrač",
   "previous": "Prethodni",
   "lastPlayer": "Posljednji igrač",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Dodirni za preskakanje",
   "homeWidgetFirstLaunch": "Otvori aplikaciju jednom da aktiviraš widget",
-  "enableDarkMode": "Uključi tamni režim",
-  "disableDarkMode": "Isključi tamni režim",
   "achievementsTitle": "Dostignuća",
   "achievementsRefreshProgress": "Napredak osvježavanja",
   "achievementsLoadError": "Nije moguće učitati napredak.",

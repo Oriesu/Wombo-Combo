@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ပြောင်းလဲမှု မရှိ",
-  "betCount": "{count, plural, =1{လောင်းကြေး 1 ခု} other{လောင်းကြေး {count} ခု}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "ပထမ ကစားသမား",
   "previous": "ယခင်",
   "lastPlayer": "နောက်ဆုံး ကစားသမား",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "အစီရင်ခံစာ မပို့နိုင်ပါ",
   "supportOnlineProjects": "ကျွန်ုပ်၏ ပရောဂျက်များကို အွန်လိုင်းပေါ်တွင် ဆက်လက်ရှိနေစေရန် ကူညီပေးနိုင်ပါသည်!",
   "supportOtherProjects": "အခြားပရောဂျက်များ",
-  "enableDarkMode": "အမှောင်မုဒ် ဖွင့်ရန်",
-  "disableDarkMode": "အမှောင်မုဒ် ပိတ်ရန်",
   "fortuneWheel": "ကံကောင်းခြင်းဘီး",
   "achievementsTitle": "အောင်မြင်မှုများ",
   "achievementsRefreshProgress": "တိုးတက်မှုကို ပြန်လည်စတင်ပါ။",

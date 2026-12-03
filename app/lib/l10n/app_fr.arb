@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "AUCUN CHANGEMENT",
-  "betCount": "{count, plural, =1{1 pari} other{{count} paris}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Premier joueur",
   "previous": "Précédent",
   "lastPlayer": "Dernier joueur",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Impossible d'envoyer le rapport",
   "supportOnlineProjects": "Tu peux m’aider à maintenir mes projets en ligne !",
   "supportOtherProjects": "Autres projets",
-  "enableDarkMode": "Activer le mode sombre",
-  "disableDarkMode": "Désactiver le mode sombre",
   "fortuneWheel": "Roue de la chance",
   "versusTextVersus": "Versus",
   "versusTextStart": "Commencer",

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "MUUDATUSI POLE",
-  "betCount": "{count, plural, =1{1 panus} other{{count} panust}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Esimene mängija",
   "previous": "Eelmine",
   "lastPlayer": "Viimane mängija",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Aruannet ei õnnestunud saata",
   "supportOnlineProjects": "Saad aidata mul oma projekte veebis hoida!",
   "supportOtherProjects": "Muud projektid",
-  "enableDarkMode": "Lülita tume režiim sisse",
-  "disableDarkMode": "Lülita tume režiim välja",
   "fortuneWheel": "Õnneratas",
   "achievementsTitle": "Saavutused",
   "achievementsRefreshProgress": "Värskenda edenemist",

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "MANA TIKRAYCHU",
-  "betCount": "{count, plural, =1{1 apuesta} other{{count} apuesta}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Ñawpaq pukllaq",
   "previous": "Ñawpaq",
   "lastPlayer": "Qhipa pukllaq",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Pasaypaq ñit’iy",
   "homeWidgetFirstLaunch": "Widgetta llamk’achinapaq app-ta huk kuti kichariy",
-  "enableDarkMode": "Yana rikch'ayta qallarichiy",
-  "disableDarkMode": "Yana rikch'ayta wañuchiy",
   "achievementsTitle": "Aypaykuna",
   "achievementsRefreshProgress": "Ñawpaqman puriyta musuqyachiy",
   "achievementsLoadError": "Mana ñawpaqman puriyta cargayta atirqanchu.",

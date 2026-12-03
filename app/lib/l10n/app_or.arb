@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "କୌଣସି ପରିବର୍ତ୍ତନ ନାହିଁ",
-  "betCount": "{count, plural, =1{1 ବାଜି} other{{count} ବାଜି}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "ପ୍ରଥମ ଖେଳାଳି",
   "previous": "ପୂର୍ବବର୍ତ୍ତୀ",
   "lastPlayer": "ଶେଷ ଖେଳାଳି",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "ରିପୋର୍ଟ ପଠାଇ ପାରିଲା ନାହିଁ",
   "supportOnlineProjects": "ମୋର ପ୍ରକଳ୍ପଗୁଡ଼ିକୁ ଅନଲାଇନ୍ ରଖିବାରେ ଆପଣ ମୋତେ ସାହାଯ୍ୟ କରିପାରିବେ!",
   "supportOtherProjects": "ଅନ୍ୟ ପ୍ରକଳ୍ପଗୁଡ଼ିକ",
-  "enableDarkMode": "ଡାର୍କ ମୋଡ୍ ଚାଲୁ କରନ୍ତୁ",
-  "disableDarkMode": "ଡାର୍କ ମୋଡ୍ ବନ୍ଦ କରନ୍ତୁ",
   "fortuneWheel": "ଭାଗ୍ୟ ଚକ୍ର",
   "achievementsTitle": "ସଫଳତା",
   "achievementsRefreshProgress": "ଅଗ୍ରଗତି ସତେଜ କରନ୍ତୁ |",

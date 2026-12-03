@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ALDAKETARIK EZ",
-  "betCount": "{count, plural, =1{apustu 1} other{{count} apustu}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Lehen jokalaria",
   "previous": "Aurrekoa",
   "lastPlayer": "Azken jokalaria",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Ukitu saltatzeko",
   "homeWidgetFirstLaunch": "Ireki aplikazioa behin widgeta aktibatzeko",
-  "enableDarkMode": "Aktibatu modu iluna",
-  "disableDarkMode": "Desaktibatu modu iluna",
   "achievementsTitle": "Lorpenak",
   "achievementsRefreshProgress": "Freskatu aurrerapena",
   "achievementsLoadError": "Ezin izan da kargatu aurrerapena.",

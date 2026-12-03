@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "GUN ATHARRACHADH",
-  "betCount": "{count, plural, =1{1 gheall} other{{count} geall}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "A’ chiad chluicheadair",
   "previous": "Roimhe",
   "lastPlayer": "An cluicheadair mu dheireadh",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Tap gus leum seachad",
   "homeWidgetFirstLaunch": "Fosgail an aplacaid aon turas gus am widget a chur an gnìomh",
-  "enableDarkMode": "Cuir am modh dorcha air",
-  "disableDarkMode": "Cuir am modh dorcha dheth",
   "achievementsTitle": "Euchdan",
   "achievementsRefreshProgress": "Ùraich adhartas",
   "achievementsLoadError": "Cha b' urrainn dhuinn adhartas a luchdadh.",

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "БЕЗ ПРОМЕНА",
-  "betCount": "{count, plural, one{{count} опклада} few{{count} опкладе} other{{count} опклада}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Први играч",
   "previous": "Претходни",
   "lastPlayer": "Последњи играч",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Извештај није могуће послати",
   "supportOnlineProjects": "Можеш ми помоћи да моји пројекти остану онлајн!",
   "supportOtherProjects": "Други пројекти",
-  "enableDarkMode": "Укључи тамни режим",
-  "disableDarkMode": "Искључи тамни режим",
   "fortuneWheel": "Точак среће",
   "achievementsTitle": "Достигнућа",
   "achievementsRefreshProgress": "Osveži napredak",

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "EBDA BIDLA",
-  "betCount": "{count, plural, =1{imħatra 1} other{{count} imħatri}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "L-ewwel plejer",
   "previous": "Ta’ qabel",
   "lastPlayer": "L-aħħar plejer",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Ma setax jintbagħat ir-rapport",
   "supportOnlineProjects": "Tista’ tgħinni nżomm il-proġetti tiegħi online!",
   "supportOtherProjects": "Proġetti oħra",
-  "enableDarkMode": "Ixgħel il-modalità skura",
-  "disableDarkMode": "Itfi l-modalità skura",
   "fortuneWheel": "Rota tax-xorti",
   "achievementsTitle": "Kisbiet",
   "achievementsRefreshProgress": "Aġġorna l-progress",

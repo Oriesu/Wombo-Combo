@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "HAKUNA MABADILIKO",
-  "betCount": "{count, plural, =1{dau 1} other{dau {count}}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Mchezaji wa kwanza",
   "previous": "Iliyotangulia",
   "lastPlayer": "Mchezaji wa mwisho",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Haikuweza kutuma ripoti",
   "supportOnlineProjects": "Unaweza kunisaidia kuweka miradi yangu mtandaoni!",
   "supportOtherProjects": "Miradi mingine",
-  "enableDarkMode": "Washa hali ya giza",
-  "disableDarkMode": "Zima hali ya giza",
   "fortuneWheel": "Gurudumu la Bahati",
   "achievementsTitle": "Mafanikio",
   "achievementsRefreshProgress": "Onyesha upya maendeleo",

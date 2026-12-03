@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ለውጢ የለን",
-  "betCount": "{count, plural, =1{1 ውርርድ} other{{count} ውርርድ}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "ቀዳማይ ተጻዋታይ",
   "previous": "ቀዳማይ",
   "lastPlayer": "መወዳእታ ተጻዋታይ",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "ሪፖርት ክስደድ ኣይከኣለን",
   "supportOnlineProjects": "ፕሮጀክታተይ ኣብ ኢንተርነት ንኽቕጽሉ ክትሕግዙኒ ትኽእሉ ኢኹም!",
   "supportOtherProjects": "ካልኦት ፕሮጀክታት",
-  "enableDarkMode": "ጸሊም ሞድ ኣብርህ",
-  "disableDarkMode": "ጸሊም ሞድ ኣጥፍእ",
   "fortuneWheel": "መንኰራኵር ዕድል",
   "achievementsTitle": "ዓወታት",
   "achievementsRefreshProgress": "ምዕባለ ምሕዳስ",

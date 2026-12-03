@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "EI MUUTOKSIA",
-  "betCount": "{count, plural, =1{1 panos} other{{count} panosta}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Ensimmäinen pelaaja",
   "previous": "Edellinen",
   "lastPlayer": "Viimeinen pelaaja",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Raporttia ei voitu lähettää",
   "supportOnlineProjects": "Voit auttaa minua pitämään projektini verkossa!",
   "supportOtherProjects": "Muut projektit",
-  "enableDarkMode": "Ota tumma tila käyttöön",
-  "disableDarkMode": "Poista tumma tila käytöstä",
   "fortuneWheel": "Onnenpyörä",
   "achievementsTitle": "Saavutukset",
   "achievementsRefreshProgress": "Päivitä edistyminen",

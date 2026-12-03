@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ÜÝTGEŞME ÝOK",
-  "betCount": "{count, plural, =1{1 jedel} other{{count} jedel}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Birinji oýunçy",
   "previous": "Öňki",
   "lastPlayer": "Soňky oýunçy",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Hasabaty iberip bolmady",
   "supportOnlineProjects": "Taslamalarymy onlaýn saklamaga kömek edip bilersiňiz!",
   "supportOtherProjects": "Beýleki taslamalar",
-  "enableDarkMode": "Garaňky düzgüni aç",
-  "disableDarkMode": "Garaňky düzgüni öçür",
   "fortuneWheel": "Şowlulyk çarhy",
   "achievementsTitle": "Üstünlikler",
   "achievementsRefreshProgress": "Ösüşi täzele",

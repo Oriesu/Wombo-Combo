@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "DEĞİŞİKLİK YOK",
-  "betCount": "{count, plural, =1{1 bahis} other{{count} bahis}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "İlk Oyuncu",
   "previous": "Önceki",
   "lastPlayer": "Son Oyuncu",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Rapor gönderilemedi",
   "supportOnlineProjects": "Projelerimi çevrimiçi tutmama yardımcı olabilirsin!",
   "supportOtherProjects": "Diğer projeler",
-  "enableDarkMode": "Koyu modu aç",
-  "disableDarkMode": "Koyu modu kapat",
   "fortuneWheel": "Şans Çarkı",
   "achievementsTitle": "Başarılar",
   "achievementsRefreshProgress": "İlerlemeyi yenile",

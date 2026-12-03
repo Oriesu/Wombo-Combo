@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "NTA MPINDUKA",
-  "betCount": "{count, plural, =1{zakwa 1} other{zakwa {count}}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Umukinnyi wa mbere",
   "previous": "Ibanjirije",
   "lastPlayer": "Umukinnyi wa nyuma",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Ntibyashobotse kohereza raporo",
   "supportOnlineProjects": "Ushobora kumfasha gukomeza imishinga yanjye kuri interineti!",
   "supportOtherProjects": "Indi mishinga",
-  "enableDarkMode": "Fungura uburyo bwijimye",
-  "disableDarkMode": "Funga uburyo bwijimye",
   "fortuneWheel": "Uruziga rw'amahirwe",
   "achievementsTitle": "Ibyagezweho",
   "achievementsRefreshProgress": "Hindura iterambere",

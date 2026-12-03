@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ENWEGHỊ MGbanwe",
-  "betCount": "{count, plural, =1{nzọ 1} other{nzọ {count}}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Onye egwuregwu mbụ",
   "previous": "Nke gara aga",
   "lastPlayer": "Onye egwuregwu ikpeazụ",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Enweghị ike izipu akụkọ ahụ",
   "supportOnlineProjects": "Ị nwere ike inyere m aka idobe ọrụ m na ịntanetị!",
   "supportOtherProjects": "Ọrụ ndị ọzọ",
-  "enableDarkMode": "Gbanye ọnọdụ gbara ọchịchịrị",
-  "disableDarkMode": "Gbanyụọ ọnọdụ gbara ọchịchịrị",
   "fortuneWheel": "Roulette nke chioma",
   "achievementsTitle": "Mmezu",
   "achievementsRefreshProgress": "Weghachite ọganihu",

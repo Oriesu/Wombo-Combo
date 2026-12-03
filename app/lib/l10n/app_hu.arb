@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "NINCS VÁLTOZÁS",
-  "betCount": "{count, plural, =1{1 tét} other{{count} tét}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Első játékos",
   "previous": "Előző",
   "lastPlayer": "Utolsó játékos",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "A jelentést nem sikerült elküldeni",
   "supportOnlineProjects": "Segíthetsz abban, hogy a projektjeim továbbra is elérhetők legyenek online!",
   "supportOtherProjects": "További projektek",
-  "enableDarkMode": "Sötét mód bekapcsolása",
-  "disableDarkMode": "Sötét mód kikapcsolása",
   "fortuneWheel": "Szerencsekerék",
   "achievementsTitle": "Eredmények",
   "achievementsRefreshProgress": "Haladás frissítése",

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "NSAKRAE BIARA NNI HƆ",
-  "betCount": "{count, plural, =1{bet 1} other{bet {count}}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Agofoni a odi kan",
   "previous": "Nea atwam",
   "lastPlayer": "Agofoni a ɔtwa to",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Antumi amane amanneɛbɔ no",
   "supportOnlineProjects": "Wubetumi aboa me ama me nnwuma akɔ so wɔ intanɛt so!",
   "supportOtherProjects": "Nnwuma foforo",
-  "enableDarkMode": "Sɔ sum mu nhyehyɛe no",
-  "disableDarkMode": "Dum sum mu nhyehyɛe no",
   "fortuneWheel": "Nhyira roulette",
   "achievementsTitle": "Nneɛma a wɔatumi ayɛ",
   "achievementsRefreshProgress": "Yɛ nkɔso foforo",

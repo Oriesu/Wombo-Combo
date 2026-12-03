@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "AKUKHO IZINGUQUKO",
-  "betCount": "{count, plural, =1{ukubheja 1} other{ukubheja {count}}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Umdlali wokuqala",
   "previous": "Okwangaphambilini",
   "lastPlayer": "Umdlali wokugcina",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Ayikwazanga ukuthumela umbiko",
   "supportOnlineProjects": "Ungangisiza ngigcine amaphrojekthi ami esebenza ku-inthanethi!",
   "supportOtherProjects": "Amanye amaphrojekthi",
-  "enableDarkMode": "Vula imodi emnyama",
-  "disableDarkMode": "Vala imodi emnyama",
   "fortuneWheel": "Isondo lenhlanhla",
   "achievementsTitle": "Izimpumelelo",
   "achievementsRefreshProgress": "Vuselela ukuqhubeka",

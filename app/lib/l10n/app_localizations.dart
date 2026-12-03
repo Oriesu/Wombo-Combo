@@ -149,10 +149,6 @@ class AppLocalizations {
   String get webLoadGamesFailed => _text('webLoadGamesFailed');
   String appStartupFailed(Object error) => _format('appStartupFailed', <String, Object>{'error': error});
 
-  String get enableDarkMode => _text('enableDarkMode');
-
-  String get disableDarkMode => _text('disableDarkMode');
-
   String get enterName => _text('enterName');
 
   String get duplicateName => _text('duplicateName');
@@ -430,8 +426,6 @@ class AppLocalizations {
   String drinksHidalgos(int count) => _plural('drinksHidalgos', count);
 
   String get noChanges => _text('noChanges');
-
-  String betCount(int count) => _plural('betCount', count);
 
   String get firstPlayer => _text('firstPlayer');
 

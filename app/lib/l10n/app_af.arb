@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "GEEN VERANDERINGS",
-  "betCount": "{count, plural, =1{1 weddenskap} other{{count} weddenskappe}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Eerste speler",
   "previous": "Vorige",
   "lastPlayer": "Laaste speler",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Kon nie die verslag stuur nie.",
   "supportOnlineProjects": "Jy kan my help om my projekte aanlyn te hou!",
   "supportOtherProjects": "Ander projekte",
-  "enableDarkMode": "Skakel donker modus aan",
-  "disableDarkMode": "Skakel donker modus af",
   "fortuneWheel": "Gelukswiel",
   "achievementsTitle": "Prestasies",
   "achievementsRefreshProgress": "Herlaai vordering",

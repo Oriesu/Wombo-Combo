@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "འགྱུར་བ་མེད",
-  "betCount": "{count, plural, =1{རྒྱན་1} other{རྒྱན་{count}}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "རྩེད་མི་དང་པ",
   "previous": "ཧེ་མ",
   "lastPlayer": "རྩེད་མི་མཇུག",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "སྙན་ཞུ་གཏང་མ་ཚུགས།",
   "supportOnlineProjects": "ངའི་ལས་འཆར་ཚུ་དྲྭ་ཐོག་ལུ་བཞག་ནི་ལུ་ཁྱོད་ཀྱིས་རོགས་རམ་འབད་ཚུགས།",
   "supportOtherProjects": "ལས་འཆར་གཞན་ཚུ",
-  "enableDarkMode": "མུན་ནག་གི་ཐབས་ལམ་འགོ་བཙུགས།",
-  "disableDarkMode": "མུན་ནག་གི་ཐབས་ལམ་སྒོ་བསྡམས།",
   "fortuneWheel": "ལས་སྐལ་གྱི་འཁོར་ལོ",
   "achievementsTitle": "གྲུབ་འབྲས།",
   "achievementsRefreshProgress": "ཡར་འཕེལ་གསརཔ་བཟོ།",

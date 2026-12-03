@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "BEZ IZMAIŅĀM",
-  "betCount": "{count, plural, one{{count} likme} other{{count} likmes}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Pirmais spēlētājs",
   "previous": "Iepriekšējais",
   "lastPlayer": "Pēdējais spēlētājs",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Neizdevās nosūtīt ziņojumu",
   "supportOnlineProjects": "Tu vari palīdzēt man uzturēt savus projektus tiešsaistē!",
   "supportOtherProjects": "Citi projekti",
-  "enableDarkMode": "Ieslēgt tumšo režīmu",
-  "disableDarkMode": "Izslēgt tumšo režīmu",
   "fortuneWheel": "Laimes rats",
   "achievementsTitle": "Sasniegumi",
   "achievementsRefreshProgress": "Atsvaidzināt progresu",

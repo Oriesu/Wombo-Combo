@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "වෙනසක් නැහැ",
-  "betCount": "{count, plural, =1{ඔට්ටුවක් 1} other{ඔට්ටු {count}}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "පළමු ක්‍රීඩකයා",
   "previous": "පෙර",
   "lastPlayer": "අවසාන ක්‍රීඩකයා",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "වාර්තාව යැවිය නොහැකි විය",
   "supportOnlineProjects": "මගේ ව්‍යාපෘති මාර්ගගතව පවත්වා ගැනීමට ඔබට මට උදව් කළ හැකිය!",
   "supportOtherProjects": "වෙනත් ව්‍යාපෘති",
-  "enableDarkMode": "අඳුරු ප්‍රකාරය සක්‍රිය කරන්න",
-  "disableDarkMode": "අඳුරු ප්‍රකාරය අක්‍රිය කරන්න",
   "fortuneWheel": "වාසනා චක්‍රය",
   "achievementsTitle": "ජයග්රහණ",
   "achievementsRefreshProgress": "ප්‍රගතිය නැවුම් කරන්න",

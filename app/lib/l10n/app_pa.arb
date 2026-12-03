@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ਕੋਈ ਤਬਦੀਲੀ ਨਹੀਂ",
-  "betCount": "{count, plural, =1{1 ਸ਼ਰਤ} other{{count} ਸ਼ਰਤਾਂ}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "ਪਹਿਲਾ ਖਿਡਾਰੀ",
   "previous": "ਪਿਛਲਾ",
   "lastPlayer": "ਆਖਰੀ ਖਿਡਾਰੀ",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "ਰਿਪੋਰਟ ਭੇਜੀ ਨਹੀਂ ਜਾ ਸਕੀ",
   "supportOnlineProjects": "ਤੁਸੀਂ ਮੇਰੇ ਪ੍ਰੋਜੈਕਟਾਂ ਨੂੰ ਔਨਲਾਈਨ ਰੱਖਣ ਵਿੱਚ ਮੇਰੀ ਮਦਦ ਕਰ ਸਕਦੇ ਹੋ!",
   "supportOtherProjects": "ਹੋਰ ਪ੍ਰੋਜੈਕਟ",
-  "enableDarkMode": "ਡਾਰਕ ਮੋਡ ਚਾਲੂ ਕਰੋ",
-  "disableDarkMode": "ਡਾਰਕ ਮੋਡ ਬੰਦ ਕਰੋ",
   "fortuneWheel": "ਕਿਸਮਤ ਦਾ ਪਹੀਆ",
   "achievementsTitle": "ਪ੍ਰਾਪਤੀਆਂ",
   "achievementsRefreshProgress": "ਪ੍ਰਗਤੀ ਨੂੰ ਤਾਜ਼ਾ ਕਰੋ",

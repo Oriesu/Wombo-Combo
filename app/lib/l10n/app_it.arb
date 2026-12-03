@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "NESSUN CAMBIAMENTO",
-  "betCount": "{count, plural, =1{1 puntata} other{{count} puntate}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Primo Giocatore",
   "previous": "Precedente",
   "lastPlayer": "Ultimo Giocatore",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Impossibile inviare la segnalazione",
   "supportOnlineProjects": "Puoi aiutarmi a mantenere online i miei progetti!",
   "supportOtherProjects": "Altri progetti",
-  "enableDarkMode": "Attiva modalità scura",
-  "disableDarkMode": "Disattiva modalità scura",
   "fortuneWheel": "Ruota della fortuna",
   "versusTextVersus": "Versus",
   "versusTextStart": "Inizia",

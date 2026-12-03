@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ӨӨРЧЛӨЛТГҮЙ",
-  "betCount": "{count, plural, =1{1 бооцоо} other{{count} бооцоо}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Эхний тоглогч",
   "previous": "Өмнөх",
   "lastPlayer": "Сүүлийн тоглогч",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Тайланг илгээж чадсангүй",
   "supportOnlineProjects": "Миний төслүүдийг онлайн байлгахад тусалж болно!",
   "supportOtherProjects": "Бусад төслүүд",
-  "enableDarkMode": "Харанхуй горимыг асаах",
-  "disableDarkMode": "Харанхуй горимыг унтраах",
   "fortuneWheel": "Азын хүрд",
   "achievementsTitle": "Амжилтууд",
   "achievementsRefreshProgress": "Явцыг сэргээх",

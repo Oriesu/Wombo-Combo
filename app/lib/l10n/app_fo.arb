@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ONGAR BROYTINGAR",
-  "betCount": "{count, plural, =1{1 veðmál} other{{count} veðmál}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Fyrsti Spælari",
   "previous": "Fyrri",
   "lastPlayer": "Síðsti Spælari",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Kundi ikki senda frágreiðingina",
   "supportOnlineProjects": "Tú kanst hjálpa mær at halda verkætlanunum hjá mær á netinum!",
   "supportOtherProjects": "Aðrar verkætlanir",
-  "enableDarkMode": "Kveik myrka støðu",
-  "disableDarkMode": "Sløkk myrka støðu",
   "fortuneWheel": "Eydnuhjólið",
   "achievementsTitle": "Avrik",
   "achievementsRefreshProgress": "Fríska framgongdina",

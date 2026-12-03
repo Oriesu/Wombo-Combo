@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ORA ANA OWAH-OWAHAN",
-  "betCount": "{count, plural, =1{1 taruhan} other{{count} taruhan}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Pemain pisanan",
   "previous": "Sadurunge",
   "lastPlayer": "Pemain pungkasan",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Tutul kanggo ngliwati",
   "homeWidgetFirstLaunch": "Bukak aplikasi sapisan kanggo ngaktifake widget",
-  "enableDarkMode": "Aktifake mode peteng",
-  "disableDarkMode": "Pateni mode peteng",
   "achievementsTitle": "Prestasi",
   "achievementsRefreshProgress": "Anyari kemajuan",
   "achievementsLoadError": "Ora bisa mbukak kemajuan.",

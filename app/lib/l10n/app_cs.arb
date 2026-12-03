@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "BEZE ZMĚN",
-  "betCount": "{count, plural, =1{1 sázka} few{{count} sázky} other{{count} sázek}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "První hráč",
   "previous": "Předchozí",
   "lastPlayer": "Poslední hráč",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Hlášení se nepodařilo odeslat",
   "supportOnlineProjects": "Můžeš mi pomoci udržet mé projekty online!",
   "supportOtherProjects": "Další projekty",
-  "enableDarkMode": "Zapnout tmavý režim",
-  "disableDarkMode": "Vypnout tmavý režim",
   "fortuneWheel": "Kolo štěstí",
   "achievementsTitle": "Úspěchy",
   "achievementsRefreshProgress": "Obnovit pokrok",

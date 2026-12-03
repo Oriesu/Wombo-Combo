@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "மாற்றங்கள் இல்லை",
-  "betCount": "{count, plural, =1{1 பந்தயம்} other{{count} பந்தயங்கள்}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "முதல் வீரர்",
   "previous": "முந்தைய",
   "lastPlayer": "கடைசி வீரர்",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "அறிக்கையை அனுப்ப முடியவில்லை",
   "supportOnlineProjects": "என் திட்டங்களை இணையத்தில் தொடர்ந்து செயல்பட வைக்க நீங்கள் உதவலாம்!",
   "supportOtherProjects": "பிற திட்டங்கள்",
-  "enableDarkMode": "இருண்ட பயன்முறையை இயக்கு",
-  "disableDarkMode": "இருண்ட பயன்முறையை முடக்கு",
   "fortuneWheel": "அதிர்ஷ்டச் சக்கரம்",
   "achievementsTitle": "சாதனைகள்",
   "achievementsRefreshProgress": "முன்னேற்றத்தைப் புதுப்பிக்கவும்",

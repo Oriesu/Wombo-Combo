@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ไม่มีการเปลี่ยนแปลง",
-  "betCount": "{count, plural, =1{1 การเดิมพัน} other{{count} การเดิมพัน}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "ผู้เล่นคนแรก",
   "previous": "ก่อนหน้า",
   "lastPlayer": "ผู้เล่นคนสุดท้าย",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "ไม่สามารถส่งรายงานได้",
   "supportOnlineProjects": "คุณสามารถช่วยให้โปรเจกต์ของฉันออนไลน์ต่อไปได้!",
   "supportOtherProjects": "โปรเจกต์อื่น ๆ",
-  "enableDarkMode": "เปิดโหมดมืด",
-  "disableDarkMode": "ปิดโหมดมืด",
   "fortuneWheel": "วงล้อแห่งโชค",
   "achievementsTitle": "ความสำเร็จ",
   "achievementsRefreshProgress": "รีเฟรชความคืบหน้า",

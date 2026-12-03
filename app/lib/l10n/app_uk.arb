@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "БЕЗ ЗМІН",
-  "betCount": "{count, plural, one{{count} ставка} few{{count} ставки} many{{count} ставок} other{{count} ставки}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Перший гравець",
   "previous": "Попередній",
   "lastPlayer": "Останній гравець",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Не вдалося надіслати звіт",
   "supportOnlineProjects": "Ти можеш допомогти мені підтримувати мої проєкти онлайн!",
   "supportOtherProjects": "Інші проєкти",
-  "enableDarkMode": "Увімкнути темний режим",
-  "disableDarkMode": "Вимкнути темний режим",
   "fortuneWheel": "Колесо фортуни",
   "achievementsTitle": "Досягнення",
   "achievementsRefreshProgress": "Перебіг оновлення",

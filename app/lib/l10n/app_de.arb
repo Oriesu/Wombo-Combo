@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "KEINE ÄNDERUNGEN",
-  "betCount": "{count, plural, =1{1 Einsatz} other{{count} Einsätze}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Erster Spieler",
   "previous": "Zurück",
   "lastPlayer": "Letzter Spieler",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Bericht konnte nicht gesendet werden",
   "supportOnlineProjects": "Du kannst mir helfen, meine Projekte online zu halten!",
   "supportOtherProjects": "Andere Projekte",
-  "enableDarkMode": "Dunkelmodus aktivieren",
-  "disableDarkMode": "Dunkelmodus deaktivieren",
   "fortuneWheel": "Glücksrad",
   "versusTextVersus": "Versus",
   "versusTextStart": "Starten",

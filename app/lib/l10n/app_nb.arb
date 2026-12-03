@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "INGEN ENDRINGER",
-  "betCount": "{count, plural, =1{1 innsats} other{{count} innsatser}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Første spiller",
   "previous": "Forrige",
   "lastPlayer": "Siste spiller",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Kunne ikke sende rapporten",
   "supportOnlineProjects": "Du kan hjelpe meg med å holde prosjektene mine på nett!",
   "supportOtherProjects": "Andre prosjekter",
-  "enableDarkMode": "Slå på mørk modus",
-  "disableDarkMode": "Slå av mørk modus",
   "fortuneWheel": "Lykkehjulet",
   "achievementsTitle": "Prestasjoner",
   "achievementsRefreshProgress": "Oppdater fremdriften",

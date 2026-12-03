@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ՓՈՓՈԽՈՒԹՅՈՒՆ ՉԿԱ",
-  "betCount": "{count, plural, =1{1 խաղադրույք} other{{count} խաղադրույք}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Առաջին խաղացող",
   "previous": "Նախորդ",
   "lastPlayer": "Վերջին խաղացող",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Չհաջողվեց ուղարկել հաղորդումը",
   "supportOnlineProjects": "Դուք կարող եք օգնել ինձ պահպանել իմ նախագծերը առցանց։",
   "supportOtherProjects": "Այլ նախագծեր",
-  "enableDarkMode": "Միացնել մութ ռեժիմը",
-  "disableDarkMode": "Անջատել մութ ռեժիմը",
   "fortuneWheel": "Բախտի անիվ",
   "achievementsTitle": "Ձեռքբերումներ",
   "achievementsRefreshProgress": "Թարմացրեք առաջընթացը",

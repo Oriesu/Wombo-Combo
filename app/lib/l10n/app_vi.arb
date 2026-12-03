@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "KHÔNG THAY ĐỔI",
-  "betCount": "{count, plural, =1{1 cược} other{{count} cược}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Người chơi đầu tiên",
   "previous": "Trước",
   "lastPlayer": "Người chơi cuối cùng",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Không thể gửi báo cáo",
   "supportOnlineProjects": "Bạn có thể giúp tôi duy trì các dự án của mình trực tuyến!",
   "supportOtherProjects": "Các dự án khác",
-  "enableDarkMode": "Bật chế độ tối",
-  "disableDarkMode": "Tắt chế độ tối",
   "fortuneWheel": "Vòng quay may mắn",
   "achievementsTitle": "Thành tựu",
   "achievementsRefreshProgress": "Làm mới tiến trình",

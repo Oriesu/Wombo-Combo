@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "GAN ATHRÚ",
-  "betCount": "{count, plural, =1{1 gheall} other{{count} geall}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "An chéad imreoir",
   "previous": "Roimhe seo",
   "lastPlayer": "An t-imreoir deireanach",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Tapáil chun scipeáil",
   "homeWidgetFirstLaunch": "Oscail an aip uair amháin chun an ghiuirléid a ghníomhachtú",
-  "enableDarkMode": "Cuir an mód dorcha ar siúl",
-  "disableDarkMode": "Múch an mód dorcha",
   "achievementsTitle": "Éachtaí",
   "achievementsRefreshProgress": "Dul chun cinn a athnuachan",
   "achievementsLoadError": "Níorbh fhéidir an dul chun cinn a lódáil.",

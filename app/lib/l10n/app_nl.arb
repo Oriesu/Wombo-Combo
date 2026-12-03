@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "GEEN WIJZIGINGEN",
-  "betCount": "{count, plural, =1{1 inzet} other{{count} inzetten}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Eerste Speler",
   "previous": "Vorige",
   "lastPlayer": "Laatste Speler",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Rapport kon niet worden verzonden",
   "supportOnlineProjects": "Je kunt me helpen mijn projecten online te houden!",
   "supportOtherProjects": "Andere projecten",
-  "enableDarkMode": "Donkere modus inschakelen",
-  "disableDarkMode": "Donkere modus uitschakelen",
   "fortuneWheel": "Rad van Fortuin",
   "achievementsTitle": "Prestaties",
   "achievementsRefreshProgress": "Vernieuw de voortgang",

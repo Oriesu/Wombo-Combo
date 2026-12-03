@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "INGEN ENDRINGAR",
-  "betCount": "{count, plural, =1{1 innsats} other{{count} innsatsar}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Første spelar",
   "previous": "Førre",
   "lastPlayer": "Siste spelar",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Trykk for å hoppe over",
   "homeWidgetFirstLaunch": "Opne appen éin gong for å aktivere widgeten",
-  "enableDarkMode": "Slå på mørk modus",
-  "disableDarkMode": "Slå av mørk modus",
   "achievementsTitle": "Prestasjonar",
   "achievementsRefreshProgress": "Oppdater framdrifta",
   "achievementsLoadError": "Kunne ikkje laste framdrifta.",

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "БЕЗ ЗМЕН",
-  "betCount": "{count, plural, one{{count} стаўка} few{{count} стаўкі} many{{count} ставак} other{{count} стаўкі}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Першы гулец",
   "previous": "Папярэдні",
   "lastPlayer": "Апошні гулец",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Націсні, каб прапусціць",
   "homeWidgetFirstLaunch": "Адкрый праграму адзін раз, каб актываваць віджэт",
-  "enableDarkMode": "Уключыць цёмны рэжым",
-  "disableDarkMode": "Выключыць цёмны рэжым",
   "achievementsTitle": "Дасягненні",
   "achievementsRefreshProgress": "Абнавіць прагрэс",
   "achievementsLoadError": "Не атрымалася загрузіць прагрэс.",

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "БЕ ТАҒЙИР",
-  "betCount": "{count, plural, =1{1 шарт} other{{count} шарт}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Бозингари аввал",
   "previous": "Қаблӣ",
   "lastPlayer": "Бозингари охир",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Гузориш фиристода нашуд",
   "supportOnlineProjects": "Шумо метавонед ба ман кӯмак кунед, ки лоиҳаҳоям онлайн боқӣ монанд!",
   "supportOtherProjects": "Лоиҳаҳои дигар",
-  "enableDarkMode": "Фаъол кардани реҷаи торик",
-  "disableDarkMode": "Хомӯш кардани реҷаи торик",
   "fortuneWheel": "Чархи бахт",
   "achievementsTitle": "Муваффакиятхо",
   "achievementsRefreshProgress": "Навсозии пешрафт",

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "O‘ZGARISH YO‘Q",
-  "betCount": "{count, plural, =1{1 garov} other{{count} garov}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Birinchi o‘yinchi",
   "previous": "Oldingi",
   "lastPlayer": "Oxirgi o‘yinchi",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Hisobotni yuborib bo‘lmadi",
   "supportOnlineProjects": "Loyihalarimni onlayn saqlab turishimga yordam bera olasiz!",
   "supportOtherProjects": "Boshqa loyihalar",
-  "enableDarkMode": "Qorongʻi rejimni yoqish",
-  "disableDarkMode": "Qorongʻi rejimni oʻchirish",
   "fortuneWheel": "Omad g‘ildiragi",
   "achievementsTitle": "Yutuqlar",
   "achievementsRefreshProgress": "Jarayonni yangilash",

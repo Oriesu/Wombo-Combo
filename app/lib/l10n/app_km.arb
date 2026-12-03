@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "គ្មានការផ្លាស់ប្តូរ",
-  "betCount": "{count, plural, =1{ការភ្នាល់ 1} other{ការភ្នាល់ {count}}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "អ្នកលេងទីមួយ",
   "previous": "មុន",
   "lastPlayer": "អ្នកលេងចុងក្រោយ",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "មិនអាចផ្ញើរបាយការណ៍បាន",
   "supportOnlineProjects": "អ្នកអាចជួយខ្ញុំរក្សាគម្រោងរបស់ខ្ញុំឱ្យនៅលើអ៊ីនធឺណិតបាន!",
   "supportOtherProjects": "គម្រោងផ្សេងទៀត",
-  "enableDarkMode": "បើកមុខងារងងឹត",
-  "disableDarkMode": "បិទមុខងារងងឹត",
   "fortuneWheel": "កង់សំណាង",
   "achievementsTitle": "សមិទ្ធិផល",
   "achievementsRefreshProgress": "ធ្វើឱ្យដំណើរការឡើងវិញ",

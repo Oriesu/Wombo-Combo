@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "PA NDRYSHIME",
-  "betCount": "{count, plural, =1{1 bast} other{{count} baste}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Lojtari i parë",
   "previous": "I mëparshmi",
   "lastPlayer": "Lojtari i fundit",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Raporti nuk u dërgua dot",
   "supportOnlineProjects": "Mund të më ndihmosh t'i mbaj projektet e mia online!",
   "supportOtherProjects": "Projekte të tjera",
-  "enableDarkMode": "Aktivizo modalitetin e errët",
-  "disableDarkMode": "Çaktivizo modalitetin e errët",
   "fortuneWheel": "Rrota e fatit",
   "achievementsTitle": "Arritjet",
   "achievementsRefreshProgress": "Rifresko progresin",

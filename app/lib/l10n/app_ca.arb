@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "SENSE CANVIS",
-  "betCount": "{count, plural, =1{1 aposta} other{{count} apostes}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Primer jugador",
   "previous": "Anterior",
   "lastPlayer": "Últim jugador",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "No s'ha pogut enviar l'informe",
   "supportOnlineProjects": "Pots ajudar-me a mantenir els meus projectes en línia!",
   "supportOtherProjects": "Altres projectes",
-  "enableDarkMode": "Activa el mode fosc",
-  "disableDarkMode": "Desactiva el mode fosc",
   "fortuneWheel": "Ruleta de la sort",
   "versusTextVersus": "Versus",
   "versusTextStart": "Començar",

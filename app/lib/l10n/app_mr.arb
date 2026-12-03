@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "बदल नाहीत",
-  "betCount": "{count, plural, =1{1 पैज} other{{count} पैजा}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "पहिला खेळाडू",
   "previous": "मागील",
   "lastPlayer": "शेवटचा खेळाडू",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "अहवाल पाठवता आला नाही",
   "supportOnlineProjects": "माझे प्रकल्प ऑनलाइन सुरू ठेवण्यासाठी तुम्ही मला मदत करू शकता!",
   "supportOtherProjects": "इतर प्रकल्प",
-  "enableDarkMode": "डार्क मोड चालू करा",
-  "disableDarkMode": "डार्क मोड बंद करा",
   "fortuneWheel": "नशिबाचे चक्र",
   "achievementsTitle": "उपलब्धी",
   "achievementsRefreshProgress": "प्रगती रीफ्रेश करा",
