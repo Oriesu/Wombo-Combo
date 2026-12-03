@@ -2,6 +2,7 @@ import '../../achievements/game_play_clock.dart';
 import 'dart:async' show unawaited;
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../common/player/player_name.dart';
 import '../../common/flutter_compat.dart';
 
 import '../../common/ad_banner.dart';
@@ -435,7 +436,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
       _panel(Column(children: [
         Text(t('passTo'), style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white70))),
         const SizedBox(height: 8),
-        Text(player.name, textAlign: TextAlign.center, style: const TextStyle(
+        PlayerName(player.name, players: widget.players, textAlign: TextAlign.center, style: const TextStyle(
           color: gold,
           fontSize: 28,
           fontWeight: FontWeight.bold)
@@ -792,7 +793,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                             height: footerHeight,
                             child: ElevatedButton(
                               onPressed: footerAction.onPressed,
-                              style: ElevatedButton.styleFrom(
+                              style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                                 backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, blue),
                                 foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
                                 disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
@@ -810,7 +811,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                                       : AppEventPalette.border(context).withValues(
                                         alpha: christmasLight && footerAction.onPressed == null ? 0.45 : 1)), width: 1.5
                                   ) : BorderSide.none)
-                              ),
+                              )),
                               child: FittedBox(
                                 fit: BoxFit.scaleDown,
                                 child: Text(

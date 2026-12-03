@@ -1,6 +1,12 @@
 part of 'wombo_combo_screen.dart';
 
 extension _WomboComboOverlayBuilders on _WomboComboScreenState {
+  InlineSpan Function(BuildContext, double)? _playerPromptSpan(WomboComboLogic logic, String content) {
+    final parts = logic.playerPromptParts(content);
+    if (parts == null) return null;
+    return (context, fontSize) => PlayerName.promptSpan(context, parts, logic.players, fontSize);
+  }
+
   /// Nested Christmas surfaces invert red/green without affecting accessibility.
   BoxDecoration _overlayInsetDecoration(
     double radius, {
@@ -136,6 +142,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                           child: AdaptiveScrollableText(
                             key: ValueKey(gameLogic.diceOverlayContent),
                             text: gameLogic.diceOverlayContent,
+                            spanBuilder: _playerPromptSpan(gameLogic, gameLogic.diceOverlayContent),
                             maxFontSize: metrics.font(24, minimum: 18),
                             minFontSize: metrics.font(14, minimum: 12),
                             style: TextStyle(color: _overlayInsetText, fontWeight: FontWeight.w500, height: 1.4),
@@ -256,6 +263,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                         child: AdaptiveScrollableText(
                           key: ValueKey(gameLogic.currentContent),
                           text: gameLogic.currentContent,
+                          spanBuilder: _playerPromptSpan(gameLogic, gameLogic.currentContent),
                           maxFontSize: metrics.font(24, minimum: 18),
                           minFontSize: metrics.font(14, minimum: 12),
                           style: TextStyle(
@@ -277,7 +285,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                             AppAudioController.instance.playTick();
                             gameLogic.start123Timer();
                           },
-                          style: ElevatedButton.styleFrom(
+                          style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                             backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : LightButtonTone.first.fill(context, const Color(0xFF00CCFF)),
                             foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground
                               : LightButtonTone.first.foreground(context, AppEventPalette.onBlueText(Colors.white)),
@@ -285,7 +293,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                             shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                               side: AppEventPalette.isChristmas ? BorderSide(color: AppEventPalette.christmasInsetBorder) : BorderSide.none),
                             minimumSize: Size(metrics.dialogWidth() * 0.5, metrics.buttonHeight)
-                          ),
+                          )),
                           child: Text(
                             context.l10n.startTimer,
                             textAlign: TextAlign.center,

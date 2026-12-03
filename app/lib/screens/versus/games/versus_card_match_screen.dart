@@ -3,6 +3,7 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 
 import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
@@ -248,7 +249,7 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
         height: height,
         child: ElevatedButton(
           onPressed: enabled ? () => _tap(player) : null,
-          style: ElevatedButton.styleFrom(
+          style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
             backgroundColor: color,
             foregroundColor: playerForeground,
             disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
@@ -266,13 +267,13 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
                 width: AppEventPalette.isSeasonal ? 2 : (highContrast ? 2 : 1)
               )
             )
-          ),
+          )),
           child: FittedBox(
             fit: BoxFit.scaleDown,
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text(
+                PlayerName(
                   widget.players[player],
                   maxLines: 2,
                   textAlign: TextAlign.center,
@@ -344,7 +345,7 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
                       child: Column(
                         mainAxisSize: MainAxisSize.min,
                         children: [
-                          Text(widget.players[player], textAlign: TextAlign.center,
+                          PlayerName(widget.players[player], textAlign: TextAlign.center,
                             maxLines: 2,
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(

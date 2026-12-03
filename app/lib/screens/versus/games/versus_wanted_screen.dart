@@ -5,6 +5,7 @@ import '../../../common/event_theme.dart';
 import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/layout_metrics.dart';
@@ -341,7 +342,7 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
                               child: Column(
                                 mainAxisAlignment: MainAxisAlignment.center,
                                 children: [
-                                  Text(widget.players[player],
+                                  PlayerName(widget.players[player],
                                     maxLines: 2,
                                     textAlign: TextAlign.center,
                                     overflow: TextOverflow.ellipsis,

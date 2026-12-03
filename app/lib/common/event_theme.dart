@@ -27,6 +27,22 @@ enum LightButtonTone {
 
   Color fill(BuildContext context, Color fallback) => active ? _configured(context) : fallback;
   Color foreground(BuildContext context, Color fallback) => active ? Colors.white : fallback;
+  static Color disabledFill(Color fill) => fill.withValues(alpha: 0.3);
+  static final disabledForeground = Colors.white.withValues(alpha: 0.5);
+
+  static ButtonStyle withDisabledAppearance(ButtonStyle style) {
+    final fill = style.backgroundColor?.resolve({});
+    if (!first.active || fill == null) return style;
+    return style.copyWith(
+      backgroundColor: WidgetStateProperty.resolveWith((states) =>
+          states.contains(WidgetState.disabled) ? disabledFill(fill) : style.backgroundColor?.resolve(states)),
+      foregroundColor: WidgetStateProperty.resolveWith((states) =>
+          states.contains(WidgetState.disabled) ? disabledForeground : style.foregroundColor?.resolve(states)),
+      side: WidgetStateProperty.resolveWith((states) =>
+          states.contains(WidgetState.disabled) ? BorderSide.none : style.side?.resolve(states))
+    );
+  }
+
   static LightButtonTone forPlayer(int player) => player == 0 ? first : second;
 }
 

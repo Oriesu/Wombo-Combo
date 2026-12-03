@@ -2,6 +2,7 @@ import '../../../achievements/achievement_service.dart';
 import 'dart:async' show unawaited;
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/seasonal_cards.dart';
@@ -175,7 +176,7 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text(widget.players[player], textAlign: TextAlign.center, style: TextStyle(
+        PlayerName(widget.players[player], textAlign: TextAlign.center, style: TextStyle(
             fontSize: 16, fontWeight: FontWeight.w700, color: AppEventPalette.lightTextColor(Colors.white))),
         const SizedBox(height: 8),
         Row(
@@ -232,12 +233,12 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
       width: double.infinity,
       child: ElevatedButton(
         onPressed: _flippingCard ? null : callback,
-        style: ElevatedButton.styleFrom(
+        style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
           minimumSize: const Size(0, 50),
           backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.forPlayer(_turn).fill(context, const Color(0xFF18AADD)),
           foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(_turn).foreground(context, Colors.white),
           shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-            side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none)),
+            side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none))),
         child: Text(label, textAlign: TextAlign.center)
       )
     )

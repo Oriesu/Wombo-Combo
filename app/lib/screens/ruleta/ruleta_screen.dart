@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+import '../../common/player/player_name.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/app_assets.dart';
@@ -105,11 +106,12 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                 SafeArea(
                   child: Center(
                     child: ConstrainedBox(
-                      constraints: const BoxConstraints(maxWidth: 500),
+                      constraints: BoxConstraints(maxWidth: _hasPlayers ? double.infinity : 500),
                       child: Padding(
                         padding: const EdgeInsets.all(12),
                         child: LayoutBuilder(
                           builder: (context, constraints) {
+                            const maxPanelWidth = 476.0;
                             final contentHeight = constraints.maxHeight;
                             final controlsHeight = _hasPlayers
                                 ? math.min(contentHeight, math.max(contentHeight * 0.057, _rouletteActionButtonHeight(context))) : 0.0;
@@ -126,14 +128,14 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                               height: contentHeight,
                               child: Column(
                                 children: [
-                                  _buildHeader(headerHeight),
+                                  ConstrainedBox(constraints: const BoxConstraints(maxWidth: maxPanelWidth), child: _buildHeader(headerHeight)),
                                   SizedBox(height: headerMesaGap),
-                                  _buildMesaApuestas(mesaHeight),
+                                  ConstrainedBox(constraints: const BoxConstraints(maxWidth: maxPanelWidth), child: _buildMesaApuestas(mesaHeight)),
                                   if (_hasPlayers) ...[
                                     SizedBox(height: playersGap),
                                     _buildJugadoresSection(playersHeight),
                                     SizedBox(height: controlsGap),
-                                    SizedBox(height: controlsHeight, child: _buildControles())
+                                    SizedBox(width: maxPanelWidth, height: controlsHeight, child: _buildControles())
                                   ],
                                   const Spacer()
                                 ]
@@ -215,8 +217,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                                 ),
                                 children: [
                                   TextSpan(text: '${context.l10n.turnOf} '),
-                                  TextSpan(
-                                    text: logic.currentPlayer,
+                                  PlayerName.span(context, logic.currentPlayer, players: widget.players,
+                                    fontSize: LayoutMetrics.font(context, 14),
                                     style: TextStyle(
                                       fontWeight: FontWeight.w700,
                                       color: AppEventPalette.isSeasonal ? AppEventPalette.onBlueText(AppEventPalette.overlayAccent(context))
@@ -749,6 +751,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
     return ConstrainedBox(
       constraints: BoxConstraints(maxHeight: maxHeight),
       child: Container(
+        width: double.infinity,
         padding: const EdgeInsets.all(8),
         decoration: BoxDecoration(
           color: AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.05),
@@ -815,30 +818,14 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                                       ? AppEventPalette.christmasIndicatorBorder : AppEventPalette.border(context))
                                     : (isCurrent ? Border.all(color: const Color(0xFFFF00CC)) : null)
                               ),
-                              child: Column(
-                                mainAxisSize: MainAxisSize.min,
-                                children: [
-                                  Text(
-                                    player,
-                                    style: TextStyle(
-                                      color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.lightPrimaryText,
-                                      fontSize: LayoutMetrics.font(context, 10),
-                                      fontWeight: isCurrent ? FontWeight.w600 : FontWeight.w500
-                                    ),
-                                    textAlign: TextAlign.center
-                                  ),
-                                  if (tieneApuestas)
-                                    Text(
-                                      context.l10n.betCount(apuestasPlayer.length),
-                                      style: TextStyle(
-                                        color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen
-                                          : (AppEventPalette.usesFestiveSurfaces ? AppEventPalette.lightPrimaryText
-                                            : (AppEventPalette.isHalloween ? AppEventPalette.overlayAccent(context) : Colors.greenAccent)),
-                                        fontSize: LayoutMetrics.font(context, 8)
-                                      ),
-                                      textAlign: TextAlign.center
-                                    )
-                                ]
+                              child: PlayerName(player, players: widget.players,
+                                maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center,
+                                style: TextStyle(
+                                  color: AppEventPalette.christmasDarkStyled
+                                      ? AppEventPalette.christmasAccentGreen : AppEventPalette.lightPrimaryText,
+                                  fontSize: LayoutMetrics.font(context, 10),
+                                  fontWeight: isCurrent ? FontWeight.w600 : FontWeight.w500
+                                )
                               )
                             );
                           }).toList()
@@ -920,7 +907,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
           Expanded(
             child: ElevatedButton(
               onPressed: canSpin ? _girarRuleta : null,
-              style: ElevatedButton.styleFrom(
+              style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                 backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF00CC)),
                 foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.second.foreground(context, Colors.white),
                 disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
@@ -934,7 +921,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                 shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                   side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canSpin ? AppEventPalette.christmasDisabledRedBorder
                     : AppEventPalette.border(context).withValues(alpha: christmasLight && !canSpin ? 0.45 : 1)), width: 1.5) : BorderSide.none)
-              ),
+              )),
               child: _scrollableControlText(context.l10n.spinRoulette)
             )
           )
@@ -955,7 +942,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                 logic.anteriorJugador();
               });
             } : null,
-            style: ElevatedButton.styleFrom(
+            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
               backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF6600)),
               foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.second.foreground(context, Colors.white),
               disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
@@ -970,7 +957,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
               shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                   side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canPrevious ? AppEventPalette.christmasDisabledRedBorder
                     : AppEventPalette.border(context).withValues(alpha: christmasLight && !canPrevious ? 0.45 : 1)), width: 1.5) : BorderSide.none)
-            ),
+            )),
             child: _scrollableControlText(logic.esPrimerJugador() ? context.l10n.firstPlayer : context.l10n.previous)
           )
         ),
@@ -983,7 +970,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                 logic.siguienteJugador();
               });
             } : null,
-            style: ElevatedButton.styleFrom(
+            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
               backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
               foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
               disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
@@ -998,7 +985,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
               shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                   side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canNext ? AppEventPalette.christmasDisabledRedBorder
                     : AppEventPalette.border(context).withValues(alpha: christmasLight && !canNext ? 0.45 : 1)), width: 1.5) : BorderSide.none)
-            ),
+            )),
             child: _scrollableControlText(logic.esUltimoJugador() ? context.l10n.lastPlayer : context.l10n.next)
           )
         ),
@@ -1006,7 +993,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
         Expanded(
           child: ElevatedButton(
             onPressed: canSpin ? _girarRuleta : null,
-            style: ElevatedButton.styleFrom(
+            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
               backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF00CC)),
               foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.second.foreground(context, Colors.white),
               disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
@@ -1020,7 +1007,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
               shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                   side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canSpin ? AppEventPalette.christmasDisabledRedBorder
                     : AppEventPalette.border(context).withValues(alpha: christmasLight && !canSpin ? 0.45 : 1)), width: 1.5) : BorderSide.none)
-            ),
+            )),
             child: _scrollableControlText(context.l10n.spinRoulette)
           )
         )

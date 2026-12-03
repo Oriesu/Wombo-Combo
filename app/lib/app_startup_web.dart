@@ -4,6 +4,7 @@ import 'dart:async' show unawaited;
 import 'package:flutter/material.dart';
 import 'package:flutter_web_plugins/url_strategy.dart';
 
+import 'achievements/achievement_service.dart';
 import 'app.dart';
 import 'common/event_theme.dart';
 import 'common/players_storage.dart';
@@ -34,6 +35,7 @@ Future<void> startApp() async {
   await darkModeFuture;
   await AppDrinkingRulesController.instance.initialize();
   await AppEventThemeController.instance.initialize();
+  await AchievementService.instance.initialize();
 
   runApp(MyApp(initialLocale: initialUiLocale, initialActiveLocale: initialActiveLocale, initialPlayers: initialPlayers, runtime: const WebAppRuntime()));
 

@@ -70,7 +70,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   }
 
   void _showOffer(String id, int? balance) {
-    final mechanic = RewardShop.mechanics.containsKey(id);
+    final isAvailable = !RewardShop.mechanics.containsKey(id) || RewardShop.purchasableMechanics.contains(id);
     final price = RewardShop.price(id);
     final label = _label(id);
     var purchasing = false;
@@ -93,7 +93,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                 Text(label, textAlign: TextAlign.center, style: TextStyle(
                   color: ink, fontSize: LayoutMetrics.font(context, 20), fontWeight: FontWeight.w700)),
                 SizedBox(height: gap),
-                if (mechanic && !AppAccessibility.reduceMotion(context))
+                if (id == RewardShop.wheel && !AppAccessibility.reduceMotion(context))
                   Image.asset('assets/ruletas/fortune_wheel_preview.gif',
                     width: previewSize, height: previewSize, excludeFromSemantics: true)
                 else
@@ -103,7 +103,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                 SizedBox(height: gap),
                 ElevatedButton(
                   key: const ValueKey('shop-buy'),
-                  onPressed: purchasing || balance == null || balance < price ? null : () async {
+                  onPressed: !isAvailable || purchasing || balance == null || balance < price ? null : () async {
                     setDialogState(() { purchasing = true; purchaseFailed = false; });
                     try {
                       await service.purchase(id);
@@ -118,13 +118,13 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                     }
                     setDialogState(() { purchasing = false; purchaseFailed = true; });
                   },
-                  style: ElevatedButton.styleFrom(
+                  style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                     minimumSize: const Size(120, 48),
                     backgroundColor: seasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
                     foregroundColor: seasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
                     shape: const RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius)
-                  ),
-                  child: Text(context.l10n.shopText('buy'))
+                  )),
+                  child: Text(context.l10n.shopText(isAvailable ? 'buy' : 'comingSoon'))
                 ),
                 if (purchaseFailed)
                   Text(context.l10n.achievementsLoadError, textAlign: TextAlign.center, style: TextStyle(color: ink))
@@ -138,9 +138,12 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
 
   String _label(String id) => RewardShop.drinks.contains(id) ? id.replaceAll('-', ' ') : context.l10n.shopText(id);
 
-  Widget _symbol(BuildContext context, String id, double size) => id == RewardShop.wheel
-      ? WebpIcon('ui_dharmachakra.webp', size: size, color: AppEventPalette.topBarIcon(context))
-      : avatarImage(RewardShop.image(id), height: size, excludeFromSemantics: true);
+  Widget _symbol(BuildContext context, String id, double size) => switch (id) {
+    RewardShop.wheel => WebpIcon('ui_dharmachakra.webp', size: size, color: AppEventPalette.topBarIcon(context)),
+    RewardShop.manual => Icon(Icons.face, size: size, color: AppEventPalette.headingColor),
+    RewardShop.links => Icon(Icons.link, size: size, color: AppEventPalette.headingColor),
+    _ => avatarImage(RewardShop.image(id), height: size, excludeFromSemantics: true)
+  };
 
   Widget _price(BuildContext context, int price, Color color) => Row(mainAxisAlignment: MainAxisAlignment.center, children: [
     Image.asset('assets/memory/diamond.webp', width: LayoutMetrics.icon(context, 17), excludeFromSemantics: true),
@@ -236,7 +239,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     }
     final mechanic = RewardShop.mechanics.containsKey(id);
     final price = RewardShop.price(id);
-    final enabled = balance != null && balance >= price;
+    final enabled = (!mechanic || RewardShop.purchasableMechanics.contains(id)) && balance != null && balance >= price;
     final label = _label(id);
     void onTap() => _showOffer(id, balance);
     final symbol = _symbol(context, id, height * (mechanic ? 0.35 : 0.66));

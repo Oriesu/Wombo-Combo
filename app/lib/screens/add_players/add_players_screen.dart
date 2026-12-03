@@ -549,7 +549,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                                 AppAudioController.instance.playTick();
                                 addPlayer(playersProvider, context);
                               },
-                              style: ElevatedButton.styleFrom(
+                              style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                                 backgroundColor: AppEventPalette.isSeasonal
                                     ? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
                                         ? AppEventPalette.gridCardColor : AppEventPalette.action(context))
@@ -569,7 +569,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                                   side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context) : Colors.transparent)
                                 ),
                                 elevation: 4
-                              ),
+                              )),
                               child: FittedBox(
                                 fit: BoxFit.scaleDown,
                                 child: Text(

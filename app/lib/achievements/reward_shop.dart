@@ -30,7 +30,8 @@ abstract final class RewardShop {
   static final seasonal = List<String>.unmodifiable(_eventImages.keys);
   static const legacyEggs = {'egg1', 'egg2', 'egg3', 'egg4', 'egg5', 'egg6', 'egg7'};
   static final images = List<String>.unmodifiable([...permanent, ...seasonal]);
-  static const mechanics = {wheel: 150};
+  static const mechanics = {manual: 100, wheel: 150, links: 200};
+  static const purchasableMechanics = {wheel};
   static int price(String id) {
     if (mechanics.containsKey(id)) return mechanics[id]!;
     if (starters.contains(id) || id == 'gift') return 0;
@@ -45,7 +46,7 @@ abstract final class RewardShop {
     if (id == 'bunny') {
       return AppEventThemeController.isEasterDate(date);
     }
-    return permanent.contains(id) || mechanics.containsKey(id);
+    return permanent.contains(id) || purchasableMechanics.contains(id);
   }
 
   static String image(String id) => 'assets/players/${_addedPermanent[id] ?? _eventImages[id] ?? id}.webp';

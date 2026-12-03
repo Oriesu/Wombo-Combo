@@ -67,6 +67,14 @@ void main() {
     expect(GamePlayerPalette.background(context, 1), const Color(0xFF6400CC));
     expect(GamePlayerPalette.foreground(context, 0), Colors.white);
     expect(GamePlayerPalette.foreground(context, 1), Colors.white);
+    for (final (player, color) in [const Color(0xFF2ACCFF), const Color(0xFF6400CC)].indexed) {
+      final style = GameActionButton.versusStyle(context, player: player);
+      const disabled = {WidgetState.disabled};
+      expect(style.backgroundColor!.resolve({}), color);
+      expect(style.backgroundColor!.resolve(disabled), color.withValues(alpha: 0.3));
+      expect(style.foregroundColor!.resolve(disabled), Colors.white.withValues(alpha: 0.5));
+      expect(style.side!.resolve(disabled), BorderSide.none);
+    }
     await setRed(10);
     await tester.tap(find.byIcon(Icons.arrow_back));
     await tester.pumpAndSettle();

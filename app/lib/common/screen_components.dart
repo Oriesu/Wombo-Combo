@@ -268,7 +268,8 @@ class AdaptiveScrollableText extends StatelessWidget {
     this.step = 0.5,
     this.textAlign = TextAlign.center,
     this.softWrap = true,
-    this.maxLines
+    this.maxLines,
+    this.spanBuilder
   }) : assert(maxFontSize >= minFontSize),
   assert(step > 0);
 
@@ -280,6 +281,7 @@ class AdaptiveScrollableText extends StatelessWidget {
   final TextAlign textAlign;
   final bool softWrap;
   final int? maxLines;
+  final InlineSpan Function(BuildContext, double)? spanBuilder;
 
   @override
   Widget build(BuildContext context) {
@@ -302,12 +304,20 @@ class AdaptiveScrollableText extends StatelessWidget {
             maxLines: maxLines
           )..layout(maxWidth: maxWidth);
 
-          return !painter.didExceedMaxLines && painter.height <= maxHeight;
+          final fits = !painter.didExceedMaxLines && painter.height <= maxHeight;
+          painter.dispose();
+          return fits;
         }
 
         var fontSize = maxFontSize;
         while (fontSize > minFontSize && !fits(fontSize)) {
           fontSize = (fontSize - step).clamp(minFontSize, maxFontSize).toDouble();
+        }
+
+        final inline = spanBuilder?.call(context, fontSize);
+        if (inline != null) {
+          return SingleChildScrollView(primary: false, child: Text.rich(inline,
+            style: style.copyWith(fontSize: fontSize), textAlign: textAlign, softWrap: softWrap));
         }
 
         final needsScroll = !fits(fontSize);
@@ -420,16 +430,17 @@ class GamePlayerPalette {
 }
 
 class GameActionButton extends ElevatedButton {
-  static ButtonStyle versusStyle(BuildContext context, {required int player, double minimumHeight = 50}) => ElevatedButton.styleFrom(
-    minimumSize: Size(0, minimumHeight),
-    backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.forPlayer(player).fill(context, const Color(0xFF0066FF)),
-    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(player).foreground(context, Colors.white),
-    shape: RoundedRectangleBorder(
-      borderRadius: LightButtonTone.borderRadius,
-      side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-          : (AppAccessibility.highContrast(context) ? Colors.white : Colors.white24))
-    )
-  );
+  static ButtonStyle versusStyle(BuildContext context, {required int player, double minimumHeight = 50}) =>
+    LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+      minimumSize: Size(0, minimumHeight),
+      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.forPlayer(player).fill(context, const Color(0xFF0066FF)),
+      foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(player).foreground(context, Colors.white),
+      shape: RoundedRectangleBorder(
+        borderRadius: LightButtonTone.borderRadius,
+        side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
+            : (AppAccessibility.highContrast(context) ? Colors.white : Colors.white24))
+      )
+    ));
 
   GameActionButton({super.key, required super.child, super.style, required VoidCallback? onPressed})
       : super(onPressed: onPressed == null ? null : () {

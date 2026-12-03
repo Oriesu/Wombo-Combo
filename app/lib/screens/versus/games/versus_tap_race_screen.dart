@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
@@ -74,7 +75,7 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
           height: buttonHeight,
           child: ElevatedButton(
             onPressed: _finished ? null : () => _tap(player),
-            style: ElevatedButton.styleFrom(
+            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
               backgroundColor: color,
               foregroundColor: playerForeground,
               disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
@@ -93,12 +94,12 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
                     : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white.withValues(
                       alpha: highContrast ? 1 : 0.35)))
               )
-            ),
+            )),
             child: ExcludeSemantics(
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Text(
+                  PlayerName(
                     widget.players[player],
                     maxLines: 2,
                     textAlign: TextAlign.center,
