@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "冇變化",
-  "betCount": "{count, plural, =1{1 注} other{{count} 注}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "第一位玩家",
   "previous": "上一位",
   "lastPlayer": "最後一位玩家",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "未能傳送報告",
   "supportOnlineProjects": "你可以幫我維持啲項目喺網上運作！",
   "supportOtherProjects": "其他項目",
-  "enableDarkMode": "開啟深色模式",
-  "disableDarkMode": "關閉深色模式",
   "fortuneWheel": "幸運輪盤",
   "achievementsTitle": "成就",
   "achievementsRefreshProgress": "刷新進度",

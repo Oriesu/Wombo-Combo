@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "NO CHANGES",
-  "betCount": "{count, plural, =1{1 bet} other{{count} bets}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "First Player",
   "previous": "Previous",
   "lastPlayer": "Last Player",
@@ -250,8 +242,6 @@
   "bugReportSendFailedCopied": "Could not send. The report was copied to the clipboard.",
   "bugReportSendFailed": "Could not send the report",
   "supportOnlineProjects": "You can help me keep my projects online!",
-  "enableDarkMode": "Enable dark mode",
-  "disableDarkMode": "Disable dark mode",
   "supportOtherProjects": "Other projects",
   "fortuneWheel": "Fortune Wheel",
   "versusTextVersus": "Versus",
@@ -679,7 +669,6 @@
   "achievementDescription_filthy_rich": "Hold 1,000 points at once.",
   "rewardShop_title": "Reward shop",
   "rewardShop_buy": "Buy",
-  "rewardShop_comingSoon": "Coming soon",
   "rewardShop_nextRefresh": "Refreshes in {time}",
   "rewardShop_manualIcons": "Choose player icons",
   "rewardShop_fortuneWheel": "Fortune wheel",

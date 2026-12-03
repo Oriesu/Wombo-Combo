@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ӨЗГЕРІС ЖОҚ",
-  "betCount": "{count, plural, =1{1 бәс} other{{count} бәс}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Бірінші ойыншы",
   "previous": "Алдыңғы",
   "lastPlayer": "Соңғы ойыншы",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Есепті жіберу мүмкін болмады",
   "supportOnlineProjects": "Жобаларымды онлайн күйде сақтауға көмектесе аласыз!",
   "supportOtherProjects": "Басқа жобалар",
-  "enableDarkMode": "Қараңғы режимді қосу",
-  "disableDarkMode": "Қараңғы режимді өшіру",
   "fortuneWheel": "Сәттілік дөңгелегі",
   "achievementsTitle": "Жетістіктер",
   "achievementsRefreshProgress": "Прогрессті жаңарту",

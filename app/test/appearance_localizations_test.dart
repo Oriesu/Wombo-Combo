@@ -7,7 +7,7 @@ void main() {
   test('appearance tables contain complete, unique translation rows', () {
     expect(appearanceTranslations, hasLength(114));
     for (final entry in appearanceTranslations.entries) {
-      expect(entry.value, hasLength(15), reason: entry.key);
+      expect(entry.value, hasLength(13), reason: entry.key);
       expect(entry.value.every((value) => value.trim().isNotEmpty), isTrue, reason: entry.key);
     }
   });
@@ -20,7 +20,7 @@ void main() {
     expect(es.appearanceButton(2), 'Botón 2');
     final en = AppLocalizations(const Locale('en', 'AU'));
     expect(en.viewTeams, 'Manage team');
-    expect(en.appearanceSelectedColor, 'Selected colour');
+    expect(en.appearanceLightColor, 'Light interface colour');
     expect(AppLocalizations(const Locale('pt', 'BR')).viewTeams, 'Gerenciar equipe');
     expect(AppLocalizations(const Locale('pt', 'PT')).viewTeams, 'Gerir equipa');
     expect(AppLocalizations(const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant')).appearanceApply, '套用');
@@ -32,9 +32,9 @@ void main() {
       final l = AppLocalizations(locale);
       expect([
         l.manageTeam, l.appearanceTitle, l.appearanceEventInterface,
-        l.appearanceDarkMode, l.appearanceHighContrastPriority,
+        l.appearanceDarkMode,
         l.appearanceLightColor, l.appearanceColorAvailability,
-        l.appearanceNormalOnly, l.appearanceSelectedColor, l.appearanceRed,
+        l.appearanceNormalOnly, l.appearanceRed,
         l.appearanceGreen, l.appearanceBlue, l.appearanceInvalidColor,
         l.appearanceApply, l.appearanceButton(1), l.appearanceButton(2)
       ].every((value) => value.trim().isNotEmpty), isTrue, reason: locale.toString());
@@ -45,8 +45,8 @@ void main() {
     final kln = AppLocalizations(const Locale('kln', 'KE'));
     expect(chr.viewTeams, appearanceTranslations['chr']![0]);
     expect(kln.viewTeams, appearanceTranslations['kln_KE']![0]);
-    expect(chr.appearanceApply, appearanceTranslations['chr']![13]);
-    expect(kln.appearanceApply, appearanceTranslations['kln_KE']![13]);
+    expect(chr.appearanceApply, appearanceTranslations['chr']![11]);
+    expect(kln.appearanceApply, appearanceTranslations['kln_KE']![11]);
     expect(chr.appearanceTitle, isNot('Appearance'));
     expect(kln.appearanceTitle, isNot('Appearance'));
     expect(AppLocalizations(const Locale('kln')).appearanceTitle, kln.appearanceTitle);

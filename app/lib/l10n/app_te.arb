@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "మార్పులు లేవు",
-  "betCount": "{count, plural, =1{1 పందెం} other{{count} పందాలు}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "మొదటి ఆటగాడు",
   "previous": "మునుపటి",
   "lastPlayer": "చివరి ఆటగాడు",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "నివేదిక పంపలేకపోయాం",
   "supportOnlineProjects": "నా ప్రాజెక్ట్‌లను ఆన్‌లైన్‌లో కొనసాగించడానికి మీరు సహాయం చేయవచ్చు!",
   "supportOtherProjects": "ఇతర ప్రాజెక్ట్‌లు",
-  "enableDarkMode": "డార్క్ మోడ్‌ను ఆన్ చేయండి",
-  "disableDarkMode": "డార్క్ మోడ్‌ను ఆఫ్ చేయండి",
   "fortuneWheel": "అదృష్ట చక్రం",
   "achievementsTitle": "విజయాలు",
   "achievementsRefreshProgress": "పురోగతిని రిఫ్రెష్ చేయండి",

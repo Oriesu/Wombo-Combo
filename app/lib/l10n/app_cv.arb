@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "УЛШӐНУ ҪУК",
-  "betCount": "{count, plural, =1{1 ставка} other{{count} ставка}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Пӗрремӗш вӑйӑҫ",
   "previous": "Малтанхи",
   "lastPlayer": "Юлашки вӑйӑҫ",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Сиксе иртме пус",
   "homeWidgetFirstLaunch": "Виджета активлатма приложенине пӗрре уҫӑр",
-  "enableDarkMode": "Тӗттӗм режимӑна хутса ярасси",
-  "disableDarkMode": "Тӗттӗм режимӑна сӳнтересси",
   "achievementsTitle": "Ҫитӗнӳсем",
   "achievementsRefreshProgress": "Ӗҫе ҫӗнетмелле",
   "achievementsLoadError": "Ӗҫе ҫӗклеме май килмерӗ.",

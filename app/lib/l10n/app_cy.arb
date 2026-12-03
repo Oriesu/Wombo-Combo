@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "DIM NEWIDIADAU",
-  "betCount": "{count, plural, =1{1 bet} other{{count} bet}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Chwaraewr cyntaf",
   "previous": "Blaenorol",
   "lastPlayer": "Chwaraewr olaf",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Tapiwch i hepgor",
   "homeWidgetFirstLaunch": "Agorwch yr ap unwaith i actifadu’r teclyn",
-  "enableDarkMode": "Galluogi modd tywyll",
-  "disableDarkMode": "Analluogi modd tywyll",
   "achievementsTitle": "Llwyddiannau",
   "achievementsRefreshProgress": "Adnewyddu cynnydd",
   "achievementsLoadError": "Methu llwytho cynnydd.",

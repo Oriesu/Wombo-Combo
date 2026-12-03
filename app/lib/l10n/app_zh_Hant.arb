@@ -121,14 +121,6 @@
     }
   },
   "noChanges": "無變化",
-  "betCount": "{count, plural, =1{1個下注} other{{count}個下注}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "lastPlayer": "最後一位玩家",
   "spinRoulette": "旋轉輪盤",
   "rouletteResult": "輪盤結果",
@@ -144,8 +136,6 @@
   "homeWidgetFirstLaunch": "開啟應用程式一次即可啟用小工具",
   "supportOnlineProjects": "你可以幫助我讓我的專案持續在線！",
   "supportOtherProjects": "其他專案",
-  "enableDarkMode": "開啟深色模式",
-  "disableDarkMode": "關閉深色模式",
   "fortuneWheel": "幸運轉盤",
   "bugReportTitle": "報告錯誤",
   "bugReportTypeLabel": "錯誤型別",

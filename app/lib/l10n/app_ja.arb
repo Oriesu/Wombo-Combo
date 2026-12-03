@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "変更なし",
-  "betCount": "{count, plural, =1{1件の賭け} other{{count}件の賭け}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "最初のプレイヤー",
   "previous": "前へ",
   "lastPlayer": "最後のプレイヤー",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "レポートを送信できませんでした",
   "supportOnlineProjects": "私のプロジェクトをオンラインで維持するために協力していただけます！",
   "supportOtherProjects": "ほかのプロジェクト",
-  "enableDarkMode": "ダークモードを有効にする",
-  "disableDarkMode": "ダークモードを無効にする",
   "fortuneWheel": "幸運のルーレット",
   "achievementsTitle": "実績",
   "achievementsRefreshProgress": "進行状況の更新",

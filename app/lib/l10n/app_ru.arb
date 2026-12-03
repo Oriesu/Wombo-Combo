@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "БЕЗ ИЗМЕНЕНИЙ",
-  "betCount": "{count, plural, one{{count} ставка} few{{count} ставки} many{{count} ставок} other{{count} ставки}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Первый игрок",
   "previous": "Предыдущий",
   "lastPlayer": "Последний игрок",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Не удалось отправить отчёт",
   "supportOnlineProjects": "Ты можешь помочь мне поддерживать мои проекты онлайн!",
   "supportOtherProjects": "Другие проекты",
-  "enableDarkMode": "Включить тёмную тему",
-  "disableDarkMode": "Выключить тёмную тему",
   "fortuneWheel": "Колесо фортуны",
   "achievementsTitle": "Достижения",
   "achievementsRefreshProgress": "Обновить прогресс",

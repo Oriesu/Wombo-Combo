@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "कुनै परिवर्तन छैन",
-  "betCount": "{count, plural, =1{१ बाजी} other{{count} बाजी}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "पहिलो खेलाडी",
   "previous": "अघिल्लो",
   "lastPlayer": "अन्तिम खेलाडी",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "रिपोर्ट पठाउन सकिएन",
   "supportOnlineProjects": "तपाईंले मेरा परियोजनाहरू अनलाइन राख्न मलाई सहयोग गर्न सक्नुहुन्छ!",
   "supportOtherProjects": "अन्य परियोजनाहरू",
-  "enableDarkMode": "डार्क मोड खोल्नुहोस्",
-  "disableDarkMode": "डार्क मोड बन्द गर्नुहोस्",
   "fortuneWheel": "भाग्यको चक्र",
   "achievementsTitle": "उपलब्धिहरू",
   "achievementsRefreshProgress": "प्रगति ताजा गर्नुहोस्",

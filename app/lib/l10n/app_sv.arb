@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "INGA ÄNDRINGAR",
-  "betCount": "{count, plural, =1{1 insats} other{{count} insatser}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Första spelaren",
   "previous": "Föregående",
   "lastPlayer": "Sista spelaren",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Kunde inte skicka rapporten",
   "supportOnlineProjects": "Du kan hjälpa mig att hålla mina projekt online!",
   "supportOtherProjects": "Andra projekt",
-  "enableDarkMode": "Aktivera mörkt läge",
-  "disableDarkMode": "Inaktivera mörkt läge",
   "fortuneWheel": "Lyckohjul",
   "achievementsTitle": "Prestationer",
   "achievementsRefreshProgress": "Uppdatera framsteg",

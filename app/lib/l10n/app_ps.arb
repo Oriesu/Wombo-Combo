@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "بدلون نشته",
-  "betCount": "{count, plural, =1{۱ شرط} other{{count} شرطونه}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "لومړی لوبغاړی",
   "previous": "مخکینی",
   "lastPlayer": "وروستی لوبغاړی",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "راپور ونه لېږل شو",
   "supportOnlineProjects": "تاسو کولی شئ زما د پروژو په آنلاین ساتلو کې مرسته وکړئ!",
   "supportOtherProjects": "نورې پروژې",
-  "enableDarkMode": "تیاره حالت فعال کړئ",
-  "disableDarkMode": "تیاره حالت بند کړئ",
   "fortuneWheel": "د بخت څرخ",
   "achievementsTitle": "لاسته راوړنې",
   "achievementsRefreshProgress": "پرمختګ تازه کړئ",

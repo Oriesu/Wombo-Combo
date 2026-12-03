@@ -124,7 +124,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                     foregroundColor: seasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
                     shape: const RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius)
                   )),
-                  child: Text(context.l10n.shopText(isAvailable ? 'buy' : 'comingSoon'))
+                  child: Text(context.l10n.shopText('buy'))
                 ),
                 if (purchaseFailed)
                   Text(context.l10n.achievementsLoadError, textAlign: TextAlign.center, style: TextStyle(color: ink))

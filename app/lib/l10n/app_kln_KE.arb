@@ -6,8 +6,6 @@
   "skipTimer": "Tar sait",
   "supportOnlineProjects": "Imuch itoret boisiosiek che miten en lieng'it.",
   "supportOtherProjects": "Boisiosiek alak",
-  "enableDarkMode": "Tesen komosiet ne motet",
-  "disableDarkMode": "Kong'et komosiet ne motet",
   "fortuneWheel": "Roulette nebo kanyor",
   "addNamesUnlockModes": "Tesen pich che uren si kobit ureriosiek, tetutik ak tebutik alak.",
   "achievementsTitle": "Tuguk che kikonyoru",
@@ -311,7 +309,6 @@
       }
     }
   },
-  "betCount": "{count, plural, =1{1 chebet} other{{count} chebetich}}",
   "impostorTextEveryonesRoles": "Boisiosiekab pich tugul",
   "impostorTextFinishRevealRoles": "Katar ak geer boisiosiek",
   "versusTextTeamsRepresentative": "Lewen chito en tibik tugul ne ur ****",
@@ -335,13 +332,6 @@
   "impostorTextVotingResults": "Ng'alekab kura",
   "raceAboutToStart": "Urerietab farasi nam nguni!",
   "impostorTextSeeFinalResult": "Geer ng'alekab kura ne bo let",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "@playerWon": {
     "placeholders": {
       "player": {

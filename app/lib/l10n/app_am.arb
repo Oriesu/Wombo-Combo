@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ምንም ለውጥ የለም",
-  "betCount": "{count, plural, =1{1 ውርርድ} other{{count} ውርርዶች}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "የመጀመሪያ ተጫዋች",
   "previous": "ቀዳሚ",
   "lastPlayer": "የመጨረሻ ተጫዋች",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "ሪፖርቱን መላክ አልተቻለም",
   "supportOnlineProjects": "ፕሮጀክቶቼን በመስመር ላይ እንዳቆይ ልትረዳኝ ትችላለህ!",
   "supportOtherProjects": "ሌሎች ፕሮጀክቶች",
-  "enableDarkMode": "ጨለማ ሁነታን አንቃ",
-  "disableDarkMode": "ጨለማ ሁነታን አጥፋ",
   "fortuneWheel": "የእድል መንኮራኩር",
   "achievementsTitle": "ስኬቶች",
   "achievementsRefreshProgress": "እድገትን አድስ",

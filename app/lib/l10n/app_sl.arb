@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "BREZ SPREMEMB",
-  "betCount": "{count, plural, one{{count} stava} two{{count} stavi} few{{count} stave} other{{count} stav}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Prvi igralec",
   "previous": "Prejšnji",
   "lastPlayer": "Zadnji igralec",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Poročila ni bilo mogoče poslati",
   "supportOnlineProjects": "Lahko mi pomagaš ohraniti moje projekte na spletu!",
   "supportOtherProjects": "Drugi projekti",
-  "enableDarkMode": "Vklopi temni način",
-  "disableDarkMode": "Izklopi temni način",
   "fortuneWheel": "Kolo sreče",
   "achievementsTitle": "Dosežki",
   "achievementsRefreshProgress": "Osveži napredek",

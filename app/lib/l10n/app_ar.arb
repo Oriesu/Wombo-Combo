@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "لا تغييرات",
-  "betCount": "{count, plural, =1{رهان واحد} =2{رهانان} few{{count} رهانات} many{{count} رهانًا} other{{count} رهان}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "اللاعب الأول",
   "previous": "السابق",
   "lastPlayer": "اللاعب الأخير",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "تعذر إرسال التقرير",
   "supportOnlineProjects": "يمكنك مساعدتي في إبقاء مشاريعي متاحة على الإنترنت!",
   "supportOtherProjects": "مشاريع أخرى",
-  "enableDarkMode": "تفعيل الوضع الداكن",
-  "disableDarkMode": "إيقاف الوضع الداكن",
   "fortuneWheel": "عجلة الحظ",
   "achievementsTitle": "الإنجازات",
   "achievementsRefreshProgress": "تحديث التقدم",

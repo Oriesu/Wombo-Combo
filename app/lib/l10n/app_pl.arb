@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "BRAK ZMIAN",
-  "betCount": "{count, plural, =1{1 zakład} few{{count} zakłady} many{{count} zakładów} other{{count} zakładu}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Pierwszy gracz",
   "previous": "Poprzedni",
   "lastPlayer": "Ostatni gracz",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Nie udało się wysłać zgłoszenia",
   "supportOnlineProjects": "Możesz pomóc mi utrzymać moje projekty online!",
   "supportOtherProjects": "Inne projekty",
-  "enableDarkMode": "Włącz tryb ciemny",
-  "disableDarkMode": "Wyłącz tryb ciemny",
   "fortuneWheel": "Koło fortuny",
   "achievementsTitle": "Osiągnięcia",
   "achievementsRefreshProgress": "Odśwież postęp",

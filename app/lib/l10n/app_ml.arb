@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "മാറ്റമില്ല",
-  "betCount": "{count, plural, =1{1 പന്തയം} other{{count} പന്തയങ്ങൾ}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "ആദ്യ കളിക്കാരൻ",
   "previous": "മുമ്പത്തെ",
   "lastPlayer": "അവസാന കളിക്കാരൻ",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "റിപ്പോർട്ട് അയയ്ക്കാനായില്ല",
   "supportOnlineProjects": "എന്റെ പ്രോജക്റ്റുകൾ ഓൺലൈനിൽ നിലനിർത്താൻ നിങ്ങൾക്ക് എന്നെ സഹായിക്കാം!",
   "supportOtherProjects": "മറ്റ് പ്രോജക്റ്റുകൾ",
-  "enableDarkMode": "ഡാർക്ക് മോഡ് ഓണാക്കുക",
-  "disableDarkMode": "ഡാർക്ക് മോഡ് ഓഫാക്കുക",
   "fortuneWheel": "ഭാഗ്യചക്രം",
   "achievementsTitle": "നേട്ടങ്ങൾ",
   "achievementsRefreshProgress": "പുരോഗതി പുതുക്കുക",

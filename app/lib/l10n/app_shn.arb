@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ဢမ်ႇမီးလွင်ႈလႅၵ်ႈလၢႆႈ",
-  "betCount": "{count, plural, =1{လွင်ႈဝၢင်းမၼ်ႈၸႂ် 1} other{လွင်ႈဝၢင်းမၼ်ႈၸႂ် {count}}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "ၽူႈလဵၼ်ႈၵေႃႉဢွၼ်တၢင်း",
   "previous": "ပူၼ်ႉမႃး",
   "lastPlayer": "ၽူႈလဵၼ်ႈၵေႃႉလိုၼ်း",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "သူင်ႇလၢႆးငၢၼ်းဢမ်ႇလႆႈ",
   "supportOnlineProjects": "ၸွႆႈႁႂ်ႈၶူင်းၵၢၼ်ၶႃႈယူႇၼိူဝ်ဢွၼ်ႊလၢႆႊလႆႈ!",
   "supportOtherProjects": "ၶူင်းၵၢၼ်တၢင်ႇဢၼ်",
-  "enableDarkMode": "ပိုတ်ႇၽၢင်ႁၢင်ႈလမ်",
-  "disableDarkMode": "ပိၵ်ႉၽၢင်ႁၢင်ႈလမ်",
   "fortuneWheel": "ၵွင်ႇၶွင်ၵၢမ်ႇလီ",
   "achievementsTitle": "လွင်ႈဢွင်ႇမၢၼ်",
   "achievementsRefreshProgress": "ႁဵတ်းႁႂ်ႈၶိုၼ်ႈယႂ်ႇမႂ်ႇသုင်",

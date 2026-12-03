@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "NDAIPÓRI ÑEMOAMBUE",
-  "betCount": "{count, plural, =1{1 apuesta} other{{count} apuesta}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Ñembosaráihára peteĩha",
   "previous": "Mboyvegua",
   "lastPlayer": "Ñembosaráihára paha",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Epoko ehasa hag̃ua",
   "homeWidgetFirstLaunch": "Eipe’a app peteĩ jey emomba’apo hag̃ua widget",
-  "enableDarkMode": "Emboguata teko ypytũ",
-  "disableDarkMode": "Embogue teko ypytũ",
   "achievementsTitle": "Umi mba’e ojehupytýva",
   "achievementsRefreshProgress": "Ombopyahu progreso",
   "achievementsLoadError": "Ndaikatúi okargá progreso.",

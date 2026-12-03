@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "WALANG PAGBABAGO",
-  "betCount": "{count, plural, =1{1 taya} other{{count} taya}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Unang Manlalaro",
   "previous": "Nakaraan",
   "lastPlayer": "Huling Manlalaro",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Hindi maipadala ang ulat",
   "supportOnlineProjects": "Matutulungan mo akong panatilihing online ang mga proyekto ko!",
   "supportOtherProjects": "Iba pang proyekto",
-  "enableDarkMode": "I-on ang dark mode",
-  "disableDarkMode": "I-off ang dark mode",
   "fortuneWheel": "Gulong ng Suwerte",
   "achievementsTitle": "Mga tagumpay",
   "achievementsRefreshProgress": "I-update ang progreso",

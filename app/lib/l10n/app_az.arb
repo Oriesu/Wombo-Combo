@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "DƏYİŞİKLİK YOXDUR",
-  "betCount": "{count, plural, =1{1 mərc} other{{count} mərc}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Birinci oyunçu",
   "previous": "Əvvəlki",
   "lastPlayer": "Son oyunçu",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Hesabatı göndərmək mümkün olmadı",
   "supportOnlineProjects": "Layihələrimi onlayn saxlamağıma kömək edə bilərsiniz!",
   "supportOtherProjects": "Digər layihələr",
-  "enableDarkMode": "Qaranlıq rejimi aktivləşdir",
-  "disableDarkMode": "Qaranlıq rejimi söndür",
   "fortuneWheel": "Şans çarxı",
   "achievementsTitle": "Nailiyyətlər",
   "achievementsRefreshProgress": "Tərəqqi təzələyin",

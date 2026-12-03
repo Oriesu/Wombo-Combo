@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "কোনো পরিবর্তন নেই",
-  "betCount": "{count, plural, =1{১টি বাজি} other{{count}টি বাজি}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "প্রথম খেলোয়াড়",
   "previous": "আগের",
   "lastPlayer": "শেষ খেলোয়াড়",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "রিপোর্ট পাঠানো যায়নি",
   "supportOnlineProjects": "আমার প্রকল্পগুলো অনলাইনে রাখতে আপনি আমাকে সাহায্য করতে পারেন!",
   "supportOtherProjects": "অন্যান্য প্রকল্প",
-  "enableDarkMode": "ডার্ক মোড চালু করুন",
-  "disableDarkMode": "ডার্ক মোড বন্ধ করুন",
   "fortuneWheel": "ভাগ্যের চাকা",
   "achievementsTitle": "অর্জন",
   "achievementsRefreshProgress": "অগ্রগতি রিফ্রেশ করুন",

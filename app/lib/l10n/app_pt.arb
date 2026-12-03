@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "SEM ALTERAÇÕES",
-  "betCount": "{count, plural, =1{1 aposta} other{{count} apostas}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Primeiro Jogador",
   "previous": "Anterior",
   "lastPlayer": "Último Jogador",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Não foi possível enviar o relatório",
   "supportOnlineProjects": "Podes ajudar-me a manter os meus projetos online!",
   "supportOtherProjects": "Outros projetos",
-  "enableDarkMode": "Ativar modo escuro",
-  "disableDarkMode": "Desativar modo escuro",
   "fortuneWheel": "Roda da Sorte",
   "versusTextVersus": "Versus",
   "versusTextStart": "Começar",

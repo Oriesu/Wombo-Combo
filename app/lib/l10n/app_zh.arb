@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "无变化",
-  "betCount": "{count, plural, =1{1个下注} other{{count}个下注}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "第一位玩家",
   "previous": "上一位",
   "lastPlayer": "最后一位玩家",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "无法发送报告",
   "supportOnlineProjects": "你可以帮助我让我的项目持续在线！",
   "supportOtherProjects": "其他项目",
-  "enableDarkMode": "开启深色模式",
-  "disableDarkMode": "关闭深色模式",
   "fortuneWheel": "幸运转盘",
   "achievementsTitle": "成就",
   "achievementsRefreshProgress": "刷新进度",

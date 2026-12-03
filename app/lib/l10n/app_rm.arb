@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "NAGINAS MIDAdAS",
-  "betCount": "{count, plural, =1{1 apuesta} other{{count} apuestas}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Emprim giugader",
   "previous": "Precedent",
   "lastPlayer": "Ultim giugader",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Tutga per sursiglir",
   "homeWidgetFirstLaunch": "Avra l’app ina giada per activar il widget",
-  "enableDarkMode": "Activar il modus stgir",
-  "disableDarkMode": "Deactivar il modus stgir",
   "achievementsTitle": "Prestaziuns",
   "achievementsRefreshProgress": "Actualisar il progress",
   "achievementsLoadError": "Il progress n'ha betg pudì vegnir chargià.",

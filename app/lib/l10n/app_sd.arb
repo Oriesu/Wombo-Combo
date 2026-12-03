@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ڪابه تبديلي ناهي",
-  "betCount": "{count, plural, =1{1 شرط} other{{count} شرط}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "پهريون رانديگر",
   "previous": "اڳيون",
   "lastPlayer": "آخري رانديگر",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "رپورٽ موڪلي نه سگهيو",
   "supportOnlineProjects": "توهان منهنجي منصوبن کي آن لائن رکڻ ۾ مدد ڪري سگهو ٿا!",
   "supportOtherProjects": "ٻيا منصوبا",
-  "enableDarkMode": "ڊارڪ موڊ چالو ڪريو",
-  "disableDarkMode": "ڊارڪ موڊ بند ڪريو",
   "fortuneWheel": "قسمت جو ڦيٿو",
   "achievementsTitle": "حاصلات",
   "achievementsRefreshProgress": "ترقي کي تازو ڪريو",

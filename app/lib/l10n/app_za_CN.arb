@@ -2,8 +2,6 @@
   "@@locale": "za_CN",
   "supportOnlineProjects": "Mwngz ndaej bang gou hawj gij gungcanj gou youq vangjluj.",
   "supportOtherProjects": "Gij gungcanj daih",
-  "enableDarkMode": "Dajhai aenqseiz cingqgoeng",
-  "disableDarkMode": "Gven aenqseiz cingqgoeng",
   "fortuneWheel": "Aen ruleta ciengzloek",
   "addNamesUnlockModes": "Gyaj bouxguh'angq daeuj hai gij yiengh guh'angq, doxsaiq caeuq cam lai ndeu.",
   "achievementsTitle": "Gij cingzcik",
@@ -208,7 +206,6 @@
   "roulettePayoutTwoToOne": "2:1",
   "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
   "betLossDetail": "{bet}: -{amount}",
-  "betCount": "{count, plural, =1{1 cawjduz} other{{count} cawjduz}}",
   "everyoneAnswers": "Bouxboux cungj han",
   "everyoneDrinks": "Bouxboux cungj gwn laeuj!",
   "everyoneFinishesDrink": "Bouxboux cungj gwn laeuj liux!",
@@ -313,13 +310,6 @@
       },
       "amount": {
         "type": "String"
-      }
-    }
-  },
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
       }
     }
   },

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "BE PAKEITIMŲ",
-  "betCount": "{count, plural, one{{count} statymas} few{{count} statymai} other{{count} statymų}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Pirmas žaidėjas",
   "previous": "Ankstesnis",
   "lastPlayer": "Paskutinis žaidėjas",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Nepavyko išsiųsti pranešimo",
   "supportOnlineProjects": "Gali padėti man išlaikyti savo projektus internete!",
   "supportOtherProjects": "Kiti projektai",
-  "enableDarkMode": "Įjungti tamsųjį režimą",
-  "disableDarkMode": "Išjungti tamsųjį režimą",
   "fortuneWheel": "Laimės ratas",
   "achievementsTitle": "Pasiekimai",
   "achievementsRefreshProgress": "Atnaujinti pažangą",

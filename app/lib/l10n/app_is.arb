@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ENGAR BREYTINGAR",
-  "betCount": "{count, plural, one{{count} veðmál} other{{count} veðmál}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Fyrsti leikmaður",
   "previous": "Fyrri",
   "lastPlayer": "Síðasti leikmaður",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Ekki tókst að senda skýrsluna",
   "supportOnlineProjects": "Þú getur hjálpað mér að halda verkefnunum mínum á netinu!",
   "supportOtherProjects": "Önnur verkefni",
-  "enableDarkMode": "Kveikja á dökkri stillingu",
-  "disableDarkMode": "Slökkva á dökkri stillingu",
   "fortuneWheel": "Lukkuhjól",
   "achievementsTitle": "Afrek",
   "achievementsRefreshProgress": "Endurnýja framfarir",

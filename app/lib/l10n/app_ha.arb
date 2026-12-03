@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "BABU CANJI",
-  "betCount": "{count, plural, =1{fare 1} other{fare {count}}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Ɗan wasa na farko",
   "previous": "Na baya",
   "lastPlayer": "Ɗan wasa na ƙarshe",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Ba a iya aika rahoton ba",
   "supportOnlineProjects": "Za ka iya taimaka mini in ci gaba da ajiye ayyukana a yanar gizo!",
   "supportOtherProjects": "Sauran ayyuka",
-  "enableDarkMode": "Kunna yanayin duhu",
-  "disableDarkMode": "Kashe yanayin duhu",
   "fortuneWheel": "Dabaran sa'a",
   "achievementsTitle": "Nasarorin da aka samu",
   "achievementsRefreshProgress": "Sabunta ci gaba",

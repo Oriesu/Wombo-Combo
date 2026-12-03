@@ -213,14 +213,6 @@
     }
   },
   "noChanges": "Ꮭ ᎦᏁᏟᏴᏍᏗ",
-  "betCount": "{count, plural, =1{1 ᎦᏘᏴᏍᏗ} other{{count} ᎦᏘᏴᏍᏗ}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "ᎢᎬᏱ ᏗᏁᏟᏴᏍᏗ",
   "previous": "ᎤᎶᏐᏅ",
   "lastPlayer": "ᎣᏂ ᏗᏁᏟᏴᏍᏗ",
@@ -237,8 +229,6 @@
   },
   "tapToSkip": "ᎯᏂᎩ ᎯᏍᏆᎸᎢ",
   "homeWidgetFirstLaunch": "Widget ᏗᎦᏂᏴᏗ ᎠᏓᏅᏙ ᏌᏊ ᎢᏳᏩᎫᏗ ᎯᏍᏚᎢ",
-  "enableDarkMode": "ᎤᎵᏏᎩ ᏗᎪᏩᏛᏗ ᎯᏍᏚᎢ",
-  "disableDarkMode": "ᎤᎵᏏᎩ ᏗᎪᏩᏛᏗ ᎯᎠᏍᏚᎢ",
   "achievementsTitle": "ᏗᎦᏓᏂᎸᏨ",
   "achievementsRefreshProgress": "ᎤᏁᏟᏴᏍᏗ ᎯᏁᏟᏴ",
   "achievementsLoadError": "ᎤᏁᏟᏴᏍᏗ Ꮭ ᏰᎵ ᏱᎦᏂᏴᏗ.",

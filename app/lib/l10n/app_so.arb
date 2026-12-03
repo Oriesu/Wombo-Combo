@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ISBEDDEL MA JIRO",
-  "betCount": "{count, plural, =1{1 sharad} other{{count} sharad}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Ciyaartoyga koowaad",
   "previous": "Kii hore",
   "lastPlayer": "Ciyaartoyga ugu dambeeya",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Warbixinta lama diri karin",
   "supportOnlineProjects": "Waxaad iga caawin kartaa inaan mashaariicdayda ku sii hayo internetka!",
   "supportOtherProjects": "Mashaariic kale",
-  "enableDarkMode": "Daar habka mugdiga",
-  "disableDarkMode": "Dami habka mugdiga",
   "fortuneWheel": "Giraangirta nasiibka",
   "achievementsTitle": "Guulihii",
   "achievementsRefreshProgress": "Dib u cusboonaysii horumarka",

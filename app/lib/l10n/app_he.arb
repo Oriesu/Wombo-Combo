@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ללא שינויים",
-  "betCount": "{count, plural, =1{הימור אחד} =2{שני הימורים} other{{count} הימורים}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "השחקן הראשון",
   "previous": "הקודם",
   "lastPlayer": "השחקן האחרון",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "לא ניתן לשלוח את הדוח",
   "supportOnlineProjects": "אפשר לעזור לי להשאיר את הפרויקטים שלי באינטרנט!",
   "supportOtherProjects": "פרויקטים נוספים",
-  "enableDarkMode": "הפעלת מצב כהה",
-  "disableDarkMode": "כיבוי מצב כהה",
   "fortuneWheel": "גלגל המזל",
   "achievementsTitle": "הישגים",
   "achievementsRefreshProgress": "רענן את ההתקדמות",

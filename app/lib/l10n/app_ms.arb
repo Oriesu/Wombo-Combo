@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "TIADA PERUBAHAN",
-  "betCount": "{count, plural, =1{1 taruhan} other{{count} taruhan}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Pemain Pertama",
   "previous": "Sebelumnya",
   "lastPlayer": "Pemain Terakhir",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Laporan tidak dapat dihantar",
   "supportOnlineProjects": "Anda boleh membantu saya mengekalkan projek saya dalam talian!",
   "supportOtherProjects": "Projek lain",
-  "enableDarkMode": "Hidupkan mod gelap",
-  "disableDarkMode": "Matikan mod gelap",
   "fortuneWheel": "Roda Tuah",
   "achievementsTitle": "Pencapaian",
   "achievementsRefreshProgress": "Muat semula kemajuan",

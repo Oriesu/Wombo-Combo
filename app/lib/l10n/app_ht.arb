@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "PA GEN CHANJMAN",
-  "betCount": "{count, plural, =1{1 parye} other{{count} parye}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Premye Jwè",
   "previous": "Anvan",
   "lastPlayer": "Dènye Jwè",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Pa t kapab voye rapò a",
   "supportOnlineProjects": "Ou ka ede m kenbe pwojè mwen yo sou entènèt!",
   "supportOtherProjects": "Lòt pwojè",
-  "enableDarkMode": "Aktive mòd nwa",
-  "disableDarkMode": "Dezaktive mòd nwa",
   "fortuneWheel": "Wou chans",
   "achievementsTitle": "Reyalizasyon",
   "achievementsRefreshProgress": "Rafrechi pwogrè",

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "کوئی تبدیلی نہیں",
-  "betCount": "{count, plural, =1{1 شرط} other{{count} شرطیں}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "پہلا کھلاڑی",
   "previous": "پچھلا",
   "lastPlayer": "آخری کھلاڑی",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "رپورٹ نہیں بھیجی جا سکی",
   "supportOnlineProjects": "آپ میرے پروجیکٹس کو آن لائن رکھنے میں میری مدد کر سکتے ہیں!",
   "supportOtherProjects": "دیگر پروجیکٹس",
-  "enableDarkMode": "ڈارک موڈ آن کریں",
-  "disableDarkMode": "ڈارک موڈ آف کریں",
   "fortuneWheel": "قسمت کا پہیہ",
   "achievementsTitle": "کامیابیاں",
   "achievementsRefreshProgress": "پیشرفت کو تازہ کریں۔",

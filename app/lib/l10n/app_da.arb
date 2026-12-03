@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "INGEN ÆNDRINGER",
-  "betCount": "{count, plural, =1{1 indsats} other{{count} indsatser}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Første spiller",
   "previous": "Forrige",
   "lastPlayer": "Sidste spiller",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Kunne ikke sende rapporten",
   "supportOnlineProjects": "Du kan hjælpe mig med at holde mine projekter online!",
   "supportOtherProjects": "Andre projekter",
-  "enableDarkMode": "Slå mørk tilstand til",
-  "disableDarkMode": "Slå mørk tilstand fra",
   "fortuneWheel": "Lykkehjulet",
   "achievementsTitle": "Præstationer",
   "achievementsRefreshProgress": "Opdater fremskridt",

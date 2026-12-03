@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "KÒ SÍ ÀYÍPADÀ",
-  "betCount": "{count, plural, =1{tẹtẹ 1} other{tẹtẹ {count}}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Oṣere àkọ́kọ́",
   "previous": "Tẹ́lẹ̀",
   "lastPlayer": "Oṣere ìkẹyìn",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "A kò lè fi ìròyìn ránṣẹ́",
   "supportOnlineProjects": "O lè ràn mí lọ́wọ́ láti jẹ́ kí àwọn iṣẹ́ akanṣe mi wà lórí ayélujára!",
   "supportOtherProjects": "Àwọn iṣẹ́ akanṣe míì",
-  "enableDarkMode": "Tan ipo òkùnkùn sílẹ̀",
-  "disableDarkMode": "Pa ipo òkùnkùn",
   "fortuneWheel": "Kẹ̀kẹ́ oríire",
   "achievementsTitle": "Awọn aṣeyọri",
   "achievementsRefreshProgress": "Ilọsiwaju sọtun",

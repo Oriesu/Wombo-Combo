@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "SEN CAMBIOS",
-  "betCount": "{count, plural, =1{1 aposta} other{{count} apostas}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Primeiro xogador",
   "previous": "Anterior",
   "lastPlayer": "Último xogador",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Toca para saltar",
   "homeWidgetFirstLaunch": "Abre a aplicación unha vez para activar o widget",
-  "enableDarkMode": "Activar o modo escuro",
-  "disableDarkMode": "Desactivar o modo escuro",
   "achievementsTitle": "Logros",
   "achievementsRefreshProgress": "Actualizar o progreso",
   "achievementsLoadError": "Non se puido cargar o progreso.",

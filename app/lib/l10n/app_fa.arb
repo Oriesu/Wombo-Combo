@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "بدون تغییر",
-  "betCount": "{count, plural, =1{۱ شرط} other{{count} شرط}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "بازیکن اول",
   "previous": "قبلی",
   "lastPlayer": "بازیکن آخر",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "گزارش ارسال نشد",
   "supportOnlineProjects": "می‌توانید به من کمک کنید پروژه‌هایم را آنلاین نگه دارم!",
   "supportOtherProjects": "پروژه‌های دیگر",
-  "enableDarkMode": "فعال کردن حالت تاریک",
-  "disableDarkMode": "غیرفعال کردن حالت تاریک",
   "fortuneWheel": "چرخ شانس",
   "achievementsTitle": "دستاوردها",
   "achievementsRefreshProgress": "پیشرفت را تازه کنید",

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ŽEDNE ZMĚNY",
-  "betCount": "{count, plural, =1{1 stawka} other{{count} stawkow}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Prědny grajaŕ",
   "previous": "Pjerwjejšny",
   "lastPlayer": "Slědny grajaŕ",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Pótikni za pśeskócenje",
   "homeWidgetFirstLaunch": "Wócyń nałoženje raz, aby widget aktiwěrował",
-  "enableDarkMode": "Śamny modus zašaltowaś",
-  "disableDarkMode": "Śamny modus wušaltowaś",
   "achievementsTitle": "Wuspěchy",
   "achievementsRefreshProgress": "Póstup aktualizěrowaś",
   "achievementsLoadError": "Póstup njedajo se zacytaś.",

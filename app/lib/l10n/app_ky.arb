@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ӨЗГӨРҮҮ ЖОК",
-  "betCount": "{count, plural, =1{1 коюму} other{{count} коюму}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Биринчи оюнчу",
   "previous": "Мурунку",
   "lastPlayer": "Акыркы оюнчу",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Отчетту жөнөтүү мүмкүн болгон жок",
   "supportOnlineProjects": "Долбоорлорумду онлайн сактоого жардам бере аласыз!",
   "supportOtherProjects": "Башка долбоорлор",
-  "enableDarkMode": "Караңгы режимди күйгүзүү",
-  "disableDarkMode": "Караңгы режимди өчүрүү",
   "fortuneWheel": "Ийгилик дөңгөлөгү",
   "achievementsTitle": "Жетишкендиктер",
   "achievementsRefreshProgress": "Прогрессти жаңылоо",

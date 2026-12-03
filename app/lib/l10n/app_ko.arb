@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "변경 없음",
-  "betCount": "{count, plural, =1{베팅 1개} other{베팅 {count}개}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "첫 번째 플레이어",
   "previous": "이전",
   "lastPlayer": "마지막 플레이어",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "보고서를 보내지 못했습니다",
   "supportOnlineProjects": "제 프로젝트가 온라인에서 계속 운영되도록 도와주실 수 있어요!",
   "supportOtherProjects": "다른 프로젝트",
-  "enableDarkMode": "다크 모드 켜기",
-  "disableDarkMode": "다크 모드 끄기",
   "fortuneWheel": "행운의 룰렛",
   "achievementsTitle": "업적",
   "achievementsRefreshProgress": "진행 상황 새로 고침",

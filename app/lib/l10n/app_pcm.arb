@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "NO CHANGE",
-  "betCount": "{count, plural, =1{1 bet} other{{count} bets}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "First player",
   "previous": "Previous",
   "lastPlayer": "Last player",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "E no fit send the report",
   "supportOnlineProjects": "You fit help me keep my projects online!",
   "supportOtherProjects": "Oda projects",
-  "enableDarkMode": "Put dark mode on",
-  "disableDarkMode": "Put dark mode off",
   "fortuneWheel": "Luck Wheel",
   "achievementsTitle": "Wetin you don achieve",
   "achievementsRefreshProgress": "Update your progress",

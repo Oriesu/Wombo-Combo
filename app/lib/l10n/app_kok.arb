@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "बदल ना",
-  "betCount": "{count, plural, =1{1 पैज} other{{count} पैजो}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "पयलो खेळगडो",
   "previous": "फाटलो",
   "lastPlayer": "निमाणो खेळगडो",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "अहवाल धाडूंक जमलें ना",
   "supportOnlineProjects": "तुमी म्हाका म्हजे प्रकल्प ऑनलायन दवरपाक मदत करूंक शकतात!",
   "supportOtherProjects": "हेर प्रकल्प",
-  "enableDarkMode": "डार्क मोड चालू करात",
-  "disableDarkMode": "डार्क मोड बंद करात",
   "fortuneWheel": "नशिबाचें चाक",
   "achievementsTitle": "साध्यताय",
   "achievementsRefreshProgress": "प्रगती ताजी करप",

@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "کوئی تبدیلی نہیں",
-  "betCount": "{count, plural, =1{1 شرت} other{{count} شرتاں}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "پہلا کھڈاری",
   "previous": "پچھلا",
   "lastPlayer": "آکھری کھڈاری",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "رپورٹ بھےجی نہیں جا سکی",
   "supportOnlineProjects": "تسیں مےرے پروجےکٹاں نوں اونلااین رکھن وچ مےری مدد کر سکدے ہو!",
   "supportOtherProjects": "ہور پروجےکٹ",
-  "enableDarkMode": "ڈارک موڈ چالو کرو",
-  "disableDarkMode": "ڈارک موڈ بںد کرو",
   "fortuneWheel": "کسمت دا پہیآ",
   "achievementsTitle": "پراپتیآں",
   "achievementsRefreshProgress": "پرگتی نوں تازا کرو",

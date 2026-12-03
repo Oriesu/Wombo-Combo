@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "FĂRĂ MODIFICĂRI",
-  "betCount": "{count, plural, =1{1 pariu} few{{count} pariuri} other{{count} de pariuri}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Primul jucător",
   "previous": "Anterior",
   "lastPlayer": "Ultimul jucător",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Raportul nu a putut fi trimis",
   "supportOnlineProjects": "Mă poți ajuta să-mi păstrez proiectele online!",
   "supportOtherProjects": "Alte proiecte",
-  "enableDarkMode": "Activează modul întunecat",
-  "disableDarkMode": "Dezactivează modul întunecat",
   "fortuneWheel": "Roata norocului",
   "achievementsTitle": "Realizări",
   "achievementsRefreshProgress": "Reîmprospătați progresul",

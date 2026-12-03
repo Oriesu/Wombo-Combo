@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ΧΩΡΙΣ ΑΛΛΑΓΕΣ",
-  "betCount": "{count, plural, =1{1 στοίχημα} other{{count} στοιχήματα}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Πρώτος Παίκτης",
   "previous": "Προηγούμενος",
   "lastPlayer": "Τελευταίος Παίκτης",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Δεν ήταν δυνατή η αποστολή της αναφοράς",
   "supportOnlineProjects": "Μπορείς να με βοηθήσεις να διατηρώ τα έργα μου online!",
   "supportOtherProjects": "Άλλα έργα",
-  "enableDarkMode": "Ενεργοποίηση σκοτεινής λειτουργίας",
-  "disableDarkMode": "Απενεργοποίηση σκοτεινής λειτουργίας",
   "fortuneWheel": "Τροχός της τύχης",
   "achievementsTitle": "Επιτεύγματα",
   "achievementsRefreshProgress": "Ανανέωση προόδου",

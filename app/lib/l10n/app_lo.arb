@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ບໍ່ມີການປ່ຽນແປງ",
-  "betCount": "{count, plural, =1{1 ເດີມພັນ} other{{count} ເດີມພັນ}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "ຜູ້ຫຼິ້ນຄົນທຳອິດ",
   "previous": "ກ່ອນໜ້າ",
   "lastPlayer": "ຜູ້ຫຼິ້ນຄົນສຸດທ້າຍ",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "ສົ່ງລາຍງານບໍ່ໄດ້",
   "supportOnlineProjects": "ທ່ານສາມາດຊ່ວຍຂ້ອຍຮັກສາໂຄງການຂອງຂ້ອຍໃຫ້ຢູ່ອອນລາຍໄດ້!",
   "supportOtherProjects": "ໂຄງການອື່ນໆ",
-  "enableDarkMode": "ເປີດໂໝດມືດ",
-  "disableDarkMode": "ປິດໂໝດມືດ",
   "fortuneWheel": "ວົງລໍ້ໂຊກດີ",
   "achievementsTitle": "ຜົນສຳເລັດ",
   "achievementsRefreshProgress": "ໂຫຼດຂໍ້ມູນຄວາມຄືບໜ້າຄືນໃໝ່",

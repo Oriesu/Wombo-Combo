@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "ҮҘГӘРЕШ ЮҠ",
-  "betCount": "{count, plural, =1{1 ставка} other{{count} ставка}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Беренсе уйынсы",
   "previous": "Алдағы",
   "lastPlayer": "Һуңғы уйынсы",
@@ -236,8 +228,6 @@
   },
   "tapToSkip": "Үткәреп ебәреү өсөн баҫ",
   "homeWidgetFirstLaunch": "Виджетты әүҙемләштереү өсөн ҡушымтаны бер тапҡыр асығыҙ",
-  "enableDarkMode": "Ҡараңғы режимды ҡабыҙыу",
-  "disableDarkMode": "Ҡараңғы режимды һүндереү",
   "achievementsTitle": "Ҡаҙаныштар .",
   "achievementsRefreshProgress": "Прогресс яңыртыу",
   "achievementsLoadError": "Прогресс йөкләй алманы.",

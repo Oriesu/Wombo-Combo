@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "কোনো পৰিৱৰ্তন নাই",
-  "betCount": "{count, plural, =1{১টা বাজি} other{{count}টা বাজি}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "প্ৰথম খেলুৱৈ",
   "previous": "আগৰ",
   "lastPlayer": "শেষ খেলুৱৈ",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "ৰিপ'ৰ্ট পঠিয়াব পৰা নগ'ল",
   "supportOnlineProjects": "মোৰ প্ৰকল্পসমূহ অনলাইনত ৰাখিবলৈ আপুনি মোক সহায় কৰিব পাৰে!",
   "supportOtherProjects": "অন্যান্য প্ৰকল্প",
-  "enableDarkMode": "ডাৰ্ক মোড সক্ৰিয় কৰক",
-  "disableDarkMode": "ডাৰ্ক মোড নিষ্ক্ৰিয় কৰক",
   "fortuneWheel": "ভাগ্যৰ চকা",
   "achievementsTitle": "কৃতিত্ব",
   "achievementsRefreshProgress": "অগ্ৰগতি সতেজ কৰক",

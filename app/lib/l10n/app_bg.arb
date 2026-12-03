@@ -212,14 +212,6 @@
     }
   },
   "noChanges": "БЕЗ ПРОМЕНИ",
-  "betCount": "{count, plural, =1{1 залог} other{{count} залога}}",
-  "@betCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "firstPlayer": "Първи играч",
   "previous": "Предишен",
   "lastPlayer": "Последен играч",
@@ -251,8 +243,6 @@
   "bugReportSendFailed": "Докладът не можа да бъде изпратен",
   "supportOnlineProjects": "Можеш да ми помогнеш да поддържам проектите си онлайн!",
   "supportOtherProjects": "Други проекти",
-  "enableDarkMode": "Включване на тъмен режим",
-  "disableDarkMode": "Изключване на тъмен режим",
   "fortuneWheel": "Колелото на късмета",
   "achievementsTitle": "Постижения",
   "achievementsRefreshProgress": "Опресняване на напредъка",
