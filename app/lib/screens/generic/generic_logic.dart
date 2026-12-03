@@ -1,5 +1,4 @@
-import '../../common/player/linked_player_draw.dart';
-import '../../achievements/achievement_service.dart';
+import '../../common/player/player_provider.dart';
 import 'dart:async';
 import 'dart:math';
 
@@ -54,6 +53,7 @@ class PromptUtils {
     bool excludeCurrentPlayer = false,
     bool processPlaceholders = false,
     bool hasTurnPlayer = true,
+    PlayersProvider? playerRoster,
     Random? random,
     VersusChallenge? versusChallenge
   }) {
@@ -74,13 +74,14 @@ class PromptUtils {
       currentPlayerIndex: currentPlayerIndex,
       excludeCurrentPlayer: excludeCurrentPlayer
     );
-    final pair = AchievementService.instance.linkedPlayers;
+    final pair = playerRoster?.linkedNames ?? const <String>[];
     final turnPlayer = hasTurnPlayer && currentPlayerIndex >= 0 && currentPlayerIndex < players.length
         ? players[currentPlayerIndex] : null;
     final playerBindings = <String>[];
     var anchor = turnPlayer;
     while (playerBindings.length < playerCount && availablePlayers.isNotEmpty) {
-      final picked = LinkedPlayerDraw.pick(availablePlayers, generator, nameOf: (player) => player, pair: pair, anchor: anchor);
+      final picked = playerRoster?.drawPlayer(availablePlayers, generator, anchor: anchor) ??
+          availablePlayers[generator.nextInt(availablePlayers.length)];
       availablePlayers.remove(picked);
       playerBindings.add(picked);
       if (pair.contains(picked)) anchor = picked;
@@ -118,7 +119,8 @@ class PromptUtils {
     String text,
     List<String> players, {
       int currentPlayerIndex = 0,
-      bool excludeCurrentPlayer = false
+      bool excludeCurrentPlayer = false,
+      PlayersProvider? playerRoster
     }) {
       final selection = createSelection(
         poolKey: '',
@@ -127,7 +129,8 @@ class PromptUtils {
         players: players,
         currentPlayerIndex: currentPlayerIndex,
         excludeCurrentPlayer: excludeCurrentPlayer,
-        processPlaceholders: true
+        processPlaceholders: true,
+        playerRoster: playerRoster
       );
       return renderSelection(text, selection);
     }
@@ -198,12 +201,15 @@ class PromptGameLogic {
     List<String> players = const <String>[],
     this.timerSeconds = 10,
     this.consumerKey,
+    this.playerRoster,
     PromptPoolRepository? poolRepository
   }) : players = List<String>.from(players),
   _poolRepository = poolRepository ?? PromptPoolRepository.instance,
   timeLeft = timerSeconds {
     _restoreSnapshot();
   }
+
+  final PlayersProvider? playerRoster;
 
   String? get _currentTemplate {
     final sourceKey = _currentSourceKey;
@@ -317,6 +323,7 @@ class PromptGameLogic {
         excludeCurrentPlayer: excludeCurrentPlayer,
         processPlaceholders: processPlaceholders,
         hasTurnPlayer: !resolveTeamVersus,
+        playerRoster: playerRoster,
         versusChallenge: versusChallenge
       );
       _showContent = true;

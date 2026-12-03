@@ -65,24 +65,6 @@ class AchievementService extends ChangeNotifier {
       rethrow;
     }
   });
-  static const _linkedPlayersKey = 'reward_linked_players';
-
-  List<String> get linkedPlayers {
-    final pair = _prefs?.getStringList(_linkedPlayersKey);
-    return owns(RewardShop.links) && pair != null && pair.length == 2 && pair[0] != pair[1] ? pair : const <String>[];
-  }
-
-  Future<void> linkPlayers(List<String> pair) => _enqueue(() async {
-    await _ensureInitialized();
-    if (!owns(RewardShop.links) || (pair.isNotEmpty && (pair.length != 2 || pair[0] == pair[1]))) return;
-    try {
-      if (!await _prefs!.setStringList(_linkedPlayersKey, pair)) throw StateError('Could not save linked players');
-    } catch (_) {
-      await _prefs!.reload();
-      rethrow;
-    }
-  });
-
   AchievementRewards _wallet(AchievementSyncUpdate progress) {
     final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
     final shop = _shop;
@@ -503,6 +485,7 @@ class AchievementService extends ChangeNotifier {
   Future<void> _ensureInitialized() async {
     if (_initialized) return;
     _prefs = await SharedPreferences.getInstance();
+    if (_prefs!.containsKey('reward_linked_players')) await _prefs!.remove('reward_linked_players');
     _initialized = true;
   }
 

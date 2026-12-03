@@ -3,6 +3,8 @@ import '../../achievements/game_play_clock.dart';
 import 'dart:async' show unawaited;
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import '../../common/player/player_provider.dart';
 import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_service.dart';
 import 'versus_text.dart';
@@ -141,7 +143,7 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
       }
 
       final index = LinkedPlayerDraw.pick(candidates, _random, nameOf: (index) => widget.players[index],
-        pair: AchievementService.instance.linkedPlayers, anchor: selected.isEmpty ? null : widget.players[selected.last],
+        pair: context.read<PlayersProvider?>()?.linkedNames ?? const <String>[], anchor: selected.isEmpty ? null : widget.players[selected.last],
         fallback: fallback);
       _remainingPlayerIndices.remove(index);
       selected.add(index);

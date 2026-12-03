@@ -1,3 +1,4 @@
+import '../../common/player/player_provider.dart';
 import 'dart:async';
 import 'dart:math';
 
@@ -131,6 +132,7 @@ class WomboComboLogic extends ChangeNotifier {
   BoardCellType? _activeCellType;
   String? _contentLocale;
   PromptSelection? _activeSelection;
+  PlayersProvider? playerRoster;
   bool _disposed = false;
   bool _diceSoundStarted = false;
 
@@ -370,7 +372,8 @@ class WomboComboLogic extends ChangeNotifier {
       players: _players,
       currentPlayerIndex: currentPlayerIndex,
       excludeCurrentPlayer: true,
-      processPlaceholders: true
+      processPlaceholders: true,
+      playerRoster: playerRoster
     );
     return PromptUtils.renderSelection(contentArray[selectedIndex], _activeSelection!);
   }
@@ -380,7 +383,7 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   String processText(String text) {
-    return PromptUtils.processText(text, _players, currentPlayerIndex: currentPlayerIndex, excludeCurrentPlayer: true);
+    return PromptUtils.processText(text, _players, currentPlayerIndex: currentPlayerIndex, excludeCurrentPlayer: true, playerRoster: playerRoster);
   }
 
   void rollDice({bool reduceMotion = false}) {

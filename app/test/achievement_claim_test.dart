@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
@@ -11,6 +12,8 @@ import 'package:wombo_combo_test_target/achievements/achievement_service.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_visibility.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/common/player/player_name.dart';
+import 'package:wombo_combo_test_target/common/player/player_provider.dart';
+import 'package:wombo_combo_test_target/common/player/player_tag.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_logic.dart';
 import 'package:wombo_combo_test_target/top_bar/achievements/achievement_overlay.dart';
@@ -89,10 +92,18 @@ void main() {
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
-    await tester.pumpWidget(MaterialApp(
+    final roster = PlayersProvider(initialPlayers: const ['Ana', 'Bea']);
+    addTearDown(roster.dispose);
+    await tester.pumpWidget(ChangeNotifierProvider.value(value: roster, child: MaterialApp(
       builder: (context, child) => DefaultAssetBundle(bundle: AppEventThemeController.instance.bundle, child: child!),
-      home: const Scaffold(body: Column(children: [AchievementsTrophyButton(), PlayerName('Ana', key: ValueKey('avatar-entry'), players: ['Ana', 'Bea'])]))
-    ));
+      home: Scaffold(body: Column(children: [
+        const AchievementsTrophyButton(),
+        Row(children: [
+          PlayerTag(key: const ValueKey('avatar-entry'), playerName: 'Ana', onRemove: () => roster.removePlayer('Ana')),
+          PlayerTag(playerName: 'Bea', onRemove: () => roster.removePlayer('Bea'))
+        ])
+      ]))
+    )));
     await tester.pumpAndSettle();
     final service = AchievementService.instance;
     final horse = achievementEntries.firstWhere((item) => item.key == AchievementKeys.horseRaceFourSuits);
@@ -213,6 +224,35 @@ void main() {
     await tester.tap(find.byIcon(Icons.arrow_back));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('trophy-pending-dot')), findsNothing);
+    final anaTag = find.byKey(const ValueKey('link-player-Ana'));
+    final beaTag = find.byKey(const ValueKey('link-player-Bea'));
+    Future<void> dragPlayer(Finder source, Finder target) async {
+      final gesture = await tester.startGesture(tester.getCenter(source));
+      await tester.pump(const Duration(milliseconds: 600));
+      await gesture.moveTo(tester.getCenter(target));
+      await tester.pump();
+      await gesture.up();
+      await tester.pumpAndSettle();
+    }
+    await dragPlayer(anaTag, beaTag);
+    expect(roster.linkedNames, ['Ana', 'Bea']);
+    expect(prefs.containsKey('reward_linked_players'), isFalse);
+    for (final tag in [anaTag, beaTag]) {
+      final linkedDecoration = find.descendant(of: tag, matching: find.byWidgetPredicate(
+        (widget) => widget is Container && widget.decoration is BoxDecoration &&
+            (widget.decoration as BoxDecoration).gradient != null
+      ));
+      expect(linkedDecoration, findsOneWidget);
+    }
+    await dragPlayer(beaTag, anaTag);
+    expect(roster.linkedNames, isEmpty);
+    await dragPlayer(anaTag, beaTag);
+    final oldId = roster.identityOf('Bea');
+    roster.removePlayer('Bea');
+    roster.addPlayer('Bea');
+    expect(roster.identityOf('Bea'), isNot(same(oldId)));
+    expect(roster.linkedNames, isEmpty);
+    await tester.pumpAndSettle();
     final entry = find.byKey(const ValueKey('avatar-entry'));
     await tester.tap(find.descendant(of: entry, matching: find.byType(Image)));
     await tester.pumpAndSettle();
@@ -220,29 +260,35 @@ void main() {
     final grid = tester.widget<GridView>(find.byKey(const ValueKey('player-avatar-grid')));
     expect((grid.gridDelegate as SliverGridDelegateWithFixedCrossAxisCount).crossAxisCount, 2);
     expect(find.descendant(of: selector, matching: find.text('Ana')), findsOneWidget);
-    final link = find.byKey(const ValueKey('linked-player-select'));
-    await tester.tap(link);
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('Bea').last);
-    await tester.pumpAndSettle();
-    expect(service.linkedPlayers, ['Ana', 'Bea']);
+    expect(find.byType(DropdownButton<String>), findsNothing);
 
     const names = ['Ana', 'Bea', 'Leo', 'Mila', 'Nora'];
     final random = Random(23);
+    final drawRoster = PlayersProvider(initialPlayers: names);
+    addTearDown(drawRoster.dispose);
+    final firstCycle = List.generate(names.length, (_) => drawRoster.drawPlayer(names, random));
+    final nextCycle = List.generate(names.length, (_) => drawRoster.drawPlayer(names, random));
+    expect(firstCycle.toSet(), names.toSet());
+    expect(nextCycle.toSet(), names.toSet());
+    expect(firstCycle.last, isNot(nextCycle.first));
+
+    drawRoster.toggleLink(drawRoster.identityOf('Ana')!, drawRoster.identityOf('Bea')!);
     final currentTurn = List.generate(1200, (_) => PromptUtils.createSelection(
-      poolKey: 'test', index: 0, text: '----', players: names, excludeCurrentPlayer: true, processPlaceholders: true, random: random
+      poolKey: 'test', index: 0, text: '----', players: names, excludeCurrentPlayer: true, processPlaceholders: true,
+      playerRoster: drawRoster, random: random
     ).playerBindings.single);
     expect(currentTurn, isNot(contains('Ana')));
     expect(currentTurn.where((name) => name == 'Bea').length, greaterThanOrEqualTo(600));
     final followUps = List.generate(2000, (_) => PromptUtils.createSelection(
-      poolKey: 'test', index: 0, text: '---- / ----', players: names, hasTurnPlayer: false, processPlaceholders: true, random: random
+      poolKey: 'test', index: 0, text: '---- / ----', players: names, hasTurnPlayer: false, processPlaceholders: true,
+      playerRoster: drawRoster, random: random
     ).playerBindings).where((draw) => draw.first == 'Ana').toList();
     expect(followUps.length, greaterThan(250));
     expect(followUps.where((draw) => draw.last == 'Bea').length, greaterThanOrEqualTo(followUps.length / 2));
 
     await tester.tap(find.byIcon(Icons.arrow_right));
     await tester.pumpAndSettle();
-    expect(tester.widget<DropdownButton<String>>(link).value, 'Ana');
+    expect(find.descendant(of: selector, matching: find.text('Bea')), findsOneWidget);
     await tester.tap(find.byKey(const ValueKey('player-avatar-soda')));
     await tester.pumpAndSettle();
     expect(prefs.getString('avatar:Bea'), 'soda');
@@ -250,9 +296,6 @@ void main() {
     expect(prefs.getString('avatar:Ana'), isNull);
     await tester.tap(find.byIcon(Icons.arrow_left));
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const ValueKey('linked-player-clear')));
-    await tester.pumpAndSettle();
-    expect(service.linkedPlayers, isEmpty);
     await tester.tap(find.byKey(const ValueKey('player-avatar-glass')));
     await tester.pumpAndSettle();
     await tester.tapAt(const Offset(12, 12));
