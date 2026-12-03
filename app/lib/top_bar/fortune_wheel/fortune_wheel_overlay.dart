@@ -11,6 +11,7 @@ import '../../common/event_theme.dart';
 import '../../common/easter_egg.dart';
 import '../../achievements/achievement_service.dart';
 import '../../common/layout_metrics.dart';
+import '../../common/player/player_name.dart';
 import '../../common/screen_components.dart';
 import '../../l10n/l10n.dart';
 import '../audio/app_audio_controller.dart';
@@ -133,7 +134,8 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
     final everyoneLabel = context.l10n.everyoneDrinks;
     final dialogWidth = math.min(460.0, LayoutMetrics.screenWidth(context) * LayoutMetrics.wheelDialogWidthFraction);
     final dialogInset = dialogWidth * LayoutMetrics.wheelSideInsetFraction;
-    final result = selected == null ? '' : _layout.sectors[selected].player ?? everyoneLabel;
+    final selectedPlayer = selected == null ? null : _layout.sectors[selected].player;
+    final result = selected == null ? '' : selectedPlayer ?? everyoneLabel;
 
     return Material(
       color: Colors.transparent,
@@ -194,6 +196,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                     LayoutBuilder(
                       builder: (context, constraints) {
                         final diameter = constraints.maxWidth * LayoutMetrics.wheelDiameterFraction;
+                        final painter = _FortuneWheelPainter(layout: _layout, rotation: _rotation, highContrast: highContrast);
                         return Center(
                           child: SizedBox(
                             width: diameter,
@@ -208,23 +211,14 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                                     value: result,
                                     child: CustomPaint(
                                       size: Size.square(diameter),
-                                      painter: _FortuneWheelPainter(
-                                        layout: _layout,
-                                        rotation: _rotation,
-                                        everyoneLabel: everyoneLabel,
-                                        highContrast: highContrast,
-                                        textScaler: MediaQuery.textScalerOf(context),
-                                        textDirection: Directionality.of(context)
-                                      ),
-                                      child: _layout.sectors[1].isEgg ? SizedBox.square(
+                                      painter: painter,
+                                      child: ExcludeSemantics(child: SizedBox.square(
                                         dimension: diameter,
-                                        child: Center(child: Transform.translate(
-                                          offset: Offset.fromDirection(_rotation - math.pi / 2 + FortuneWheelLayout.everyoneSweep +
-                                            FortuneWheelLayout.eggSweep / 2, (diameter / 2 - 3) * 0.61),
-                                          child: Image.asset('assets/eventos/pascua/huevo7.webp', width: diameter * 0.10,
-                                            excludeFromSemantics: true)
-                                        ))
-                                      ) : null
+                                        child: Stack(alignment: Alignment.center, children: [
+                                          for (final (index, sector) in _layout.sectors.indexed)
+                                            _sectorLabel(context, sector, painter._sectorColor(index), diameter, everyoneLabel)
+                                        ])
+                                      ))
                                     )
                                   )
                                 ),
@@ -248,6 +242,8 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                           child: _eggResult ? Image.asset('assets/eventos/pascua/huevo7.webp', semanticLabel: context.l10n.achievementEasterEgg)
                               : AdaptiveScrollableText(
                             text: result,
+                            spanBuilder: selectedPlayer == null ? null
+                                : (context, fontSize) => PlayerName.span(context, selectedPlayer, players: widget.players, fontSize: fontSize),
                             maxFontSize: LayoutMetrics.screenH(context, 20) * LayoutMetrics.safety,
                             minFontSize: LayoutMetrics.screenH(context, 12) * LayoutMetrics.safety,
                             maxLines: 2,
@@ -312,24 +308,48 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
       )
     );
   }
+
+  Widget _sectorLabel(BuildContext context, FortuneWheelSector sector, Color fill, double diameter, String everyoneLabel) {
+    final radius = diameter / 2 - 3;
+    final angle = _rotation - math.pi / 2 + sector.start + sector.sweep / 2;
+    final offset = Offset.fromDirection(angle, radius * 0.61);
+    if (sector.isEgg) {
+      return Transform.translate(offset: offset, child: Image.asset('assets/eventos/pascua/huevo7.webp',
+        width: diameter * 0.10, excludeFromSemantics: true));
+    }
+
+    var textAngle = angle + math.pi / 2;
+    if (math.cos(textAngle) < 0) textAngle += math.pi;
+    final labelWidth = math.min(radius * 1.10, radius * math.max(0.14, 0.75 * sector.sweep));
+    final style = TextStyle(
+      color: AppEventPalette.isLightEasterBlue(fill) ? AppEventPalette.easterPink : AppEventPalette.lightTextColor(Colors.white),
+      fontSize: diameter * (sector.sweep < 0.36 ? 10 / 306 : 13 / 306) * LayoutMetrics.safety,
+      fontWeight: FontWeight.w700,
+      height: 1.05,
+      shadows: const [Shadow(color: Colors.black54, blurRadius: 3)]
+    );
+    final player = sector.player;
+    return Transform.translate(offset: offset, child: Transform.rotate(angle: textAngle,
+      child: SizedBox(width: labelWidth, height: radius * 0.35, child: FittedBox(fit: BoxFit.scaleDown,
+        child: SizedBox(width: labelWidth, child: player == null
+            ? Text(everyoneLabel, style: style, textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis)
+            : PlayerName(player, players: widget.players, style: style, textAlign: TextAlign.center,
+                maxLines: 2, overflow: TextOverflow.ellipsis))
+      ))
+    ));
+  }
 }
 
 class _FortuneWheelPainter extends CustomPainter {
   const _FortuneWheelPainter({
     required this.layout,
     required this.rotation,
-    required this.everyoneLabel,
-    required this.highContrast,
-    required this.textScaler,
-    required this.textDirection
+    required this.highContrast
   });
 
   final FortuneWheelLayout layout;
   final double rotation;
-  final String everyoneLabel;
   final bool highContrast;
-  final TextScaler textScaler;
-  final TextDirection textDirection;
 
   static const List<Color> _playerColors = [
     Color(0xFF1565C0),
@@ -370,52 +390,6 @@ class _FortuneWheelPainter extends CustomPainter {
       canvas.drawPath(path, border);
     }
 
-    for (var i = 0; i < layout.sectors.length; i++) {
-      final sector = layout.sectors[i];
-      final startAngle = -math.pi / 2 + sector.start + rotation;
-      final angle = startAngle + sector.sweep / 2;
-      final anchor = center + Offset(math.cos(angle) * radius * 0.61, math.sin(angle) * radius * 0.61);
-      if (sector.isEgg) continue;
-      final label = sector.player ?? everyoneLabel;
-      final labelWidth = math.min(radius * 1.10, radius * math.max(0.14, 0.75 * sector.sweep));
-      final baseFont = size.width * (sector.sweep < 0.36 ? 10 / 306 : 13 / 306) * LayoutMetrics.safety;
-      final minFont = baseFont * 0.62;
-      TextPainter makeLabel(double fontSize) => TextPainter(
-        text: TextSpan(
-          text: label,
-          style: TextStyle(
-            color: AppEventPalette.isLightEasterBlue(_sectorColor(i)) ? AppEventPalette.easterPink : AppEventPalette.lightTextColor(Colors.white),
-            fontSize: fontSize,
-            fontWeight: FontWeight.w700,
-            height: 1.05,
-            shadows: const [Shadow(color: Colors.black54, blurRadius: 3)]
-          )
-        ),
-        textAlign: TextAlign.center,
-        textDirection: textDirection,
-        textScaler: textScaler,
-        maxLines: 2,
-        ellipsis: '…'
-      )..layout(maxWidth: labelWidth);
-
-      var fontSize = baseFont;
-      var text = makeLabel(fontSize);
-      while (fontSize > minFont && (text.didExceedMaxLines || text.height > radius * 0.35)) {
-        text.dispose();
-        fontSize = math.max(minFont, fontSize - baseFont * 0.05);
-        text = makeLabel(fontSize);
-      }
-
-      canvas.save();
-      canvas.translate(anchor.dx, anchor.dy);
-      var textAngle = angle + math.pi / 2;
-      if (math.cos(textAngle) < 0) textAngle += math.pi;
-      canvas.rotate(textAngle);
-      text.paint(canvas, Offset(-text.width / 2, -text.height / 2));
-      text.dispose();
-      canvas.restore();
-    }
-
     canvas.drawCircle(center, radius, border);
     canvas.drawCircle(center, radius * 0.075, Paint()..color = AppEventPalette.normalTone(const Color(0xFF24003D), 0.30));
     canvas.drawCircle(center, radius * 0.075, border);
@@ -424,8 +398,5 @@ class _FortuneWheelPainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant _FortuneWheelPainter oldDelegate) => rotation != oldDelegate.rotation ||
       layout != oldDelegate.layout ||
-      everyoneLabel != oldDelegate.everyoneLabel ||
-      highContrast != oldDelegate.highContrast ||
-      textScaler != oldDelegate.textScaler ||
-      textDirection != oldDelegate.textDirection;
+      highContrast != oldDelegate.highContrast;
 }
