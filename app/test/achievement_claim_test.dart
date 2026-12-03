@@ -50,16 +50,24 @@ void main() {
     expect(initial.event, isNull);
     final persisted = ShopSelection.fromJson(initial.toJson());
     expect(persisted.at(DateTime(2026, 12, 19, 11, 59), owned).images, initial.images);
-    expect(persisted.at(DateTime(2026, 12, 19, 11, 59), owned).event, isNull);
+    final firstEventOffer = persisted.at(DateTime(2026, 12, 19, 11, 59), owned);
+    expect(firstEventOffer.imageSlots(owned.contains), [...initial.images.take(4), 'gift']);
+    final purchased = {...owned, initial.images[1], 'gift'};
+    expect(firstEventOffer.at(DateTime(2026, 12, 19, 11, 59), purchased).imageSlots(purchased.contains),
+      [initial.images[0], null, initial.images[2], initial.images[3], null]);
+    final nextRotation = firstEventOffer.at(firstEventOffer.expiresAt, purchased);
+    expect(nextRotation.event, isNull);
+    expect(nextRotation.imageSlots(purchased.contains), everyElement(isNotNull));
     final holiday = persisted.at(DateTime(2026, 12, 19, 12), owned);
     expect(holiday.event, 'gift');
     final lastDay = holiday.at(DateTime(2027, 1, 1, 11), owned);
-    expect(lastDay.event, 'gift');
+    expect(lastDay.event, isNull);
     expect(lastDay.expiresAt, DateTime(2027, 1, 1, 12));
     expect(lastDay.at(lastDay.expiresAt, owned).event, isNull);
     final lastImage = RewardShop.permanent.last;
     final almostSoldOut = ShopSelection.draw(initial.startsAt, RewardShop.permanent.where((id) => id != lastImage).toSet());
     expect(almostSoldOut.images, [lastImage]);
+    expect(almostSoldOut.imageSlots((_) => false), [lastImage, null, null, null, null]);
   });
 
   testWidgets('a previously unlocked reward can be claimed only once at narrow width', (tester) async {
@@ -116,6 +124,13 @@ void main() {
     final wheelCard = find.byKey(ValueKey('shop-${RewardShop.wheel}'));
     final manualWidth = tester.getSize(manualCard).width;
     expect(tester.getTopLeft(manualCard).dy, tester.getTopLeft(wheelCard).dy);
+    final countdown = tester.widget<Text>(find.byKey(const ValueKey('shop-countdown')));
+    expect(countdown.data, matches(RegExp(r'\d{2}:\d{2}:\d{2}')));
+    final selection = await service.shopSelection();
+    final image = selection.imageSlots(service.owns).whereType<String>().first;
+    final imageCard = find.byKey(ValueKey('shop-$image'));
+    final imageTop = tester.getTopLeft(imageCard);
+    expect(tester.getSize(imageCard).width, closeTo(manualWidth, 0.1));
     expect(find.byKey(ValueKey('shop-$offer')), findsNothing);
     await tester.tap(find.text('150'));
     await tester.pumpAndSettle();
@@ -123,6 +138,7 @@ void main() {
     expect(find.text('1335'), findsOneWidget);
     expect(wheelCard, findsNothing);
     expect(tester.getSize(manualCard).width, greaterThan(manualWidth));
+    expect(tester.getTopLeft(imageCard).dx, imageTop.dx);
     await tester.pageBack();
     await tester.pumpAndSettle();
     await tester.tap(find.byIcon(Icons.arrow_back));

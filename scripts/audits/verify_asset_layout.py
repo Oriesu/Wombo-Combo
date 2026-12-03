@@ -1,4 +1,5 @@
 """Verify the asset package declarations and each application's resource selection."""
+import json
 import re
 from pathlib import Path
 
@@ -130,7 +131,22 @@ def verify_platform(platform):
     return len(actual), count
 
 
+def verify_team_catalog(path):
+    catalog = json.loads(path.read_text(encoding="utf-8"))
+    teams = catalog.get("equipos") if isinstance(catalog, dict) else None
+    if not isinstance(teams, list) or any(not isinstance(entry, str) for entry in teams):
+        raise ValueError(f"{path}: equipos must be a list of strings")
+    markers = [index for index, entry in enumerate(teams) if "****" in entry]
+    if len(markers) != 29:
+        raise ValueError(f"{path}: expected 29 Teams minigame entries, got {len(markers)}")
+    if markers[-1] - markers[0] != 28:
+        raise ValueError(f"{path}: Teams minigame entries must be consecutive")
+
+
 def main():
+    for package in (IOS, NON_IOS):
+        for path in sorted((COMMON_ASSETS / PACKAGES[package] / "i18n").glob("game_data_*.json")):
+            verify_team_catalog(path)
     for platform in PLATFORMS:
         count, locales = verify_platform(platform)
         print(f"{platform}: {count} packaged resources, {locales} game catalogs")

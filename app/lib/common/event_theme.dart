@@ -14,6 +14,8 @@ enum LightButtonTone {
   second(Color(0xFFFF00CC), 'app_light_button_2_v1');
 
   const LightButtonTone(this.initial, this.preferenceKey);
+  static const borderRadius = BorderRadius.all(Radius.circular(12));
+
   final Color initial;
   final String preferenceKey;
 
@@ -24,8 +26,7 @@ enum LightButtonTone {
   }
 
   Color fill(BuildContext context, Color fallback) => active ? _configured(context) : fallback;
-  Color foreground(BuildContext context, Color fallback) => active ? contrastText(_configured(context)) : fallback;
-  static Color contrastText(Color fill) => fill.computeLuminance() > 0.179 ? Colors.black : Colors.white;
+  Color foreground(BuildContext context, Color fallback) => active ? Colors.white : fallback;
   static LightButtonTone forPlayer(int player) => player == 0 ? first : second;
 }
 

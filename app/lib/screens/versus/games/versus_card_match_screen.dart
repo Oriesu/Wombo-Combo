@@ -258,7 +258,7 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
             padding: const EdgeInsets.all(8),
             minimumSize: const Size(0, 48),
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(14),
               side: BorderSide(
                 color: AppEventPalette.christmasDarkStyled && (!enabled)
                   ? AppEventPalette.christmasDisabledRedBorder

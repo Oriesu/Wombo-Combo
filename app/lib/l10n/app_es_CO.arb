@@ -1,5 +1,6 @@
 {
   "@@locale": "es_CO",
   "supportLicenses": "Ver licencias",
-  "drinkingRules": "Reglas de beber"
+  "drinkingRules": "Reglas de beber",
+  "losingTeamDrinks": "El equipo perdedor bebe"
 }

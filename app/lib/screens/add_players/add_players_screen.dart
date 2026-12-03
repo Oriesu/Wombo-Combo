@@ -564,7 +564,8 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                                   vertical: LayoutMetrics.screenH(context, 15)
                                 ),
                                 shape: RoundedRectangleBorder(
-                                  borderRadius: BorderRadius.circular(layoutViewportWidth * (10 / 372)),
+                                  borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius
+                                      : BorderRadius.circular(layoutViewportWidth * (10 / 372)),
                                   side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context) : Colors.transparent)
                                 ),
                                 elevation: 4

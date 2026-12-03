@@ -209,7 +209,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                                   ? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.lightPrimaryText
                                     : AppEventPalette.actionText(context)) : LightButtonTone.first.foreground(context, Colors.white)),
                               padding: EdgeInsets.symmetric(horizontal: metrics.padding(20)),
-                              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+                              shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                                 side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.isChristmas
                                   ? AppEventPalette.christmasInsetBorder : AppEventPalette.border(context)) : BorderSide.none),
                               minimumSize: Size(metrics.dialogWidth() * 0.23, metrics.buttonHeight)

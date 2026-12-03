@@ -6,5 +6,6 @@
   "enableDarkMode": "Dunkelmodus aktivieren",
   "disableDarkMode": "Dunkelmodus deaktivieren",
   "supportLicenses": "Lizenzen ansehen",
-  "drinkingRules": "Trinkregeln"
+  "drinkingRules": "Trinkregeln",
+  "losingTeamDrinks": "Das Verliererteam trinkt"
 }

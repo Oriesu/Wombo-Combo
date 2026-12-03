@@ -46,7 +46,6 @@ class AppTopBar extends StatelessWidget {
   );
 
   void _showLanguageOverlay(BuildContext context) {
-    FirstVisitNotices.instance.opened(TopBarSection.language);
     final localeScope = AppLocaleScope.of(context);
     AppAudioController.instance.playTick();
 
@@ -57,6 +56,7 @@ class AppTopBar extends StatelessWidget {
         return LanguageSelectorOverlay(activeLocale: localeScope.activeLocale, onLocaleSelected: localeScope.onLocaleSelected);
       }
     );
+    FirstVisitNotices.instance.opened(TopBarSection.language);
   }
 
   void _openGamesScreen(BuildContext context) {
@@ -255,10 +255,7 @@ class AppTopBar extends StatelessWidget {
                             ],
                             IconButton(
                               tooltip: context.l10n.supportProjectTooltip,
-                              onPressed: () {
-                                FirstVisitNotices.instance.opened(TopBarSection.support);
-                                showSupportOverlay(context);
-                              },
+                              onPressed: () => showSupportOverlay(context),
                               color: iconAccent,
                               iconSize: scaledIconSize,
                               padding: EdgeInsets.zero,
@@ -268,10 +265,7 @@ class AppTopBar extends StatelessWidget {
                             SizedBox(width: buttonGap),
                             IconButton(
                               tooltip: context.l10n.appearanceTitle,
-                              onPressed: () {
-                                FirstVisitNotices.instance.opened(TopBarSection.appearance);
-                                showAppearanceOverlay(context);
-                              },
+                              onPressed: () => showAppearanceOverlay(context),
                               color: iconAccent,
                               iconSize: scaledIconSize,
                               padding: EdgeInsets.zero,

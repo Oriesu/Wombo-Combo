@@ -570,6 +570,7 @@
   "frikiQuestionPenalty_mn_CN": "ᠮᠡᠳᠡᠬᠭᠦᠢ ᠡᠰᠸᠡᠯ ᠳᠠᠸᠼᠠᠨ ᠬᠦᠨ ᠤᠨᠳᠠᠠᠭᠠᠠ ᠳᠤᠤᠰᠭᠠᠨᠠ",
   "frikiQuestionPenalty_mn_MN": "Мэдэхгүй эсвэл давтсан хүн ундаагаа дуусгана",
   "drinkingRules": "Архи уух дүрэм",
+  "losingTeamDrinks": "Хожигдсон баг ууна",
   "achievementTitle_minigame_explorer": "Бичил тоглоом судлаач",
   "achievementDescription_minigame_explorer": "Тоглоомын сангаас 13 бичил тоглоомыг бүгдийг нь тогло.",
   "achievementTitle_impostor_role_master": "Бүх дүрийн мастер",

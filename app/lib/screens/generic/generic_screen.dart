@@ -289,8 +289,9 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
         return context.l10n.preferenceExplanation;
       case SimplePromptGame.oneTwoThree:
         return context.l10n.drinkForEachMissing;
+      case SimplePromptGame.equipos:
+        return context.l10n.losingTeamDrinks;
       case SimplePromptGame.verdadReto:
-        case SimplePromptGame.equipos:
         return '';
     }
   }
@@ -649,7 +650,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                     foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
                     minimumSize: const Size(120, 48),
                     shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(12),
+                      borderRadius: LightButtonTone.borderRadius,
                       side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none
                     )
                   ),
@@ -663,7 +664,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                   )
                 )
               ],
-              if (!_isTruthDare && !_isTeams && _showDrinkingRules) ...[
+              if (!_isTruthDare && _showDrinkingRules) ...[
                 SizedBox(height: maxPromptHeight * 0.05),
                 Container(
                   padding: EdgeInsets.symmetric(horizontal: contentWidth * 0.047, vertical: maxPromptHeight * 0.023),
@@ -727,11 +728,12 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     },
     style: ElevatedButton.styleFrom(
       minimumSize: const Size(0, 50),
-      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFF0066FF),
+      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context)
+          : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
       foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
       padding: const EdgeInsets.symmetric(horizontal: 8),
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: LightButtonTone.borderRadius,
         side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none
       )
     ),

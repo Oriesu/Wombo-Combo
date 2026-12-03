@@ -291,6 +291,7 @@ class AppLocalizations {
   String appearanceButton(int number) => _appearanceText(14).replaceAll('{n}', number.toString());
   String get appearanceApply => _appearanceText(13);
   String get drinkingRules => _text('drinkingRules');
+  String get losingTeamDrinks => _text('losingTeamDrinks');
   String get viewTeams => manageTeam;
 
   String get teams => _text('teams');

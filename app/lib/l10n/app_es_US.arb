@@ -2,5 +2,6 @@
   "@@locale": "es_US",
   "supportLicenses": "Ver licencias",
   "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago",
-  "drinkingRules": "Reglas de beber"
+  "drinkingRules": "Reglas de beber",
+  "losingTeamDrinks": "El equipo perdedor bebe"
 }

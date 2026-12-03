@@ -570,6 +570,7 @@
   "supportLicenses": "ดูสัญญาอนุญาต",
   "frikiQuestionPenalty": "ใครคิดไม่ออกหรือพูดซ้ำ ต้องดื่มให้หมดแก้ว",
   "drinkingRules": "กติกาการดื่ม",
+  "losingTeamDrinks": "ทีมที่แพ้ต้องดื่ม",
   "achievementTitle_minigame_explorer": "นักสำรวจมินิเกม",
   "achievementDescription_minigame_explorer": "เล่นมินิเกมทั้ง 13 เกมจากแกลเลอรี",
   "achievementTitle_impostor_role_master": "เซียนทุกบทบาท",

@@ -282,7 +282,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                             foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground
                               : LightButtonTone.first.foreground(context, AppEventPalette.onBlueText(Colors.white)),
                             padding: EdgeInsets.symmetric(horizontal: metrics.padding(32), vertical: metrics.gap(16)),
-                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+                            shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                               side: AppEventPalette.isChristmas ? BorderSide(color: AppEventPalette.christmasInsetBorder) : BorderSide.none),
                             minimumSize: Size(metrics.dialogWidth() * 0.5, metrics.buttonHeight)
                           ),

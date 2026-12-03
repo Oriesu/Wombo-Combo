@@ -425,7 +425,7 @@ class GameActionButton extends ElevatedButton {
     backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.forPlayer(player).fill(context, const Color(0xFF0066FF)),
     foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(player).foreground(context, Colors.white),
     shape: RoundedRectangleBorder(
-      borderRadius: BorderRadius.circular(12),
+      borderRadius: LightButtonTone.borderRadius,
       side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
           : (AppAccessibility.highContrast(context) ? Colors.white : Colors.white24))
     )

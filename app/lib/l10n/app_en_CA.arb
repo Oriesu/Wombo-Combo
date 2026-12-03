@@ -1,5 +1,6 @@
 {
   "@@locale": "en_CA",
   "supportLicenses": "View licences",
-  "drinkingRules": "Drinking rules"
+  "drinkingRules": "Drinking rules",
+  "losingTeamDrinks": "The losing team drinks"
 }

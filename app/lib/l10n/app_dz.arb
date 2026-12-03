@@ -546,5 +546,6 @@
   "impostorTextTapToReveal": "གསལ་སྟོན་འབད་ནི་ལུ་ཨེབ་གཏང་།",
   "supportLicenses": "ཆོག་ཐམ་ཚུ་བལྟ།",
   "frikiQuestionPenalty": "མ་དྲན་པའམ་ལོག་སླབ་མི་གིས་རང་གི་འཐུང་ཆས་ཚར་རྫོགས་འཐུང།",
-  "drinkingRules": "ཆང་འཐུང་ནིའི་ལམ་ལུགས།"
+  "drinkingRules": "ཆང་འཐུང་ནིའི་ལམ་ལུགས།",
+  "losingTeamDrinks": "ཕམ་མི་སྡེ་ཚན་གྱིས་འཐུང་ནི།"
 }

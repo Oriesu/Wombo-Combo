@@ -130,7 +130,7 @@ class _VersusTrafficLightScreenState extends State<VersusTrafficLightScreen> {
               ? AppEventPalette.christmasDisabledOnRed : playerForeground,
             padding: const EdgeInsets.all(8),
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(14),
               side: BorderSide(
                 color: AppEventPalette.christmasDarkStyled && (!enabled)
                   ? AppEventPalette.christmasDisabledRedBorder

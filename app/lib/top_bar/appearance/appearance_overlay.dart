@@ -8,12 +8,15 @@ import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
 import '../audio/app_audio_controller.dart';
 import '../dark_mode/app_dark_mode_controller.dart';
+import '../first_visit_notices.dart';
 import 'app_drinking_rules_controller.dart';
 import '../../l10n/l10n.dart';
 
 void showAppearanceOverlay(BuildContext context) {
   AppAudioController.instance.playTick();
-  Navigator.of(context).push(gameScreenRoute((_) => const _AppearanceScreen())).whenComplete(() {
+  final route = Navigator.of(context).push(gameScreenRoute((_) => const _AppearanceScreen()));
+  FirstVisitNotices.instance.opened(TopBarSection.appearance);
+  route.whenComplete(() {
     AppEventThemeController.instance.cancelAppearancePreview();
     AppDarkModeController.instance.cancelDarkModePreview();
   });
@@ -49,7 +52,8 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
     _draftDrinkingRules = _drinkingRules.enabled;
   }
 
-  bool get _valid => AppEventThemeController.validColor(_draft);
+  bool get _valid => AppEventThemeController.validColor(_interfaceDraft) &&
+      _buttonDrafts.values.every(AppEventThemeController.validColor);
 
   void _choose(Color color) {
     if (_saving) return;
@@ -66,7 +70,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
   void _updateColorPreview() {
     // The palette itself suppresses RGB in seasonal, dark and high-contrast modes.
     // Keep the last valid provisional color when switching back to normal light.
-    if (_editing == null && _valid) _events.previewLightColor(_interfaceDraft);
+    if (_editing == null && AppEventThemeController.validColor(_interfaceDraft)) _events.previewLightColor(_interfaceDraft);
   }
 
   Future<void> _applyPreferences() async {
@@ -133,7 +137,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
           ? Colors.white : AppEventPalette.isSeasonal
               ? (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetForeground
                   : AppEventPalette.actionText(context))
-              : LightButtonTone.contrastText(actionFill);
+              : Colors.white;
       return Scaffold(
         backgroundColor: background,
         body: DecoratedBox(
@@ -229,15 +233,6 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                     if (colorEnabled) ...[
                       Text(context.l10n.appearanceNormalOnly, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white))),
                       const SizedBox(height: 12),
-                      Semantics(
-                        label: '${context.l10n.appearanceSelectedColor}: #${_format(_draft)}',
-                        child: Container(
-                          height: 48,
-                          decoration: BoxDecoration(color: _draft, border: Border.all(color: Colors.white),
-                              borderRadius: BorderRadius.circular(10))
-                        )
-                      ),
-                      const SizedBox(height: 8),
                     ],
                     if (colorEnabled || AppEventPalette.isEaster)
                       HorizontalScrollRegion(
@@ -271,18 +266,21 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                       _slider(context.l10n.appearanceBlue, 0, accent),
                       const SizedBox(height: 12),
                       IntrinsicHeight(child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                        for (final tone in LightButtonTone.values) ...[
-                          if (tone == LightButtonTone.second) const SizedBox(width: 8),
+                        for (final tone in [null, ...LightButtonTone.values]) ...[
+                          if (tone != null) const SizedBox(width: 8),
                           Expanded(child: Semantics(selected: _editing == tone, child: ElevatedButton(
-                            key: ValueKey(tone),
-                            onPressed: _saving ? null : () => setState(() => _editing = _editing == tone ? null : tone),
+                            key: tone == null ? const ValueKey('appearance-background') : ValueKey(tone),
+                            onPressed: _saving ? null : () => setState(() => _editing = tone),
                             style: ElevatedButton.styleFrom(
                               minimumSize: const Size(48, 48),
-                              backgroundColor: _buttonDrafts[tone],
-                              foregroundColor: LightButtonTone.contrastText(_buttonDrafts[tone]!),
-                              side: _editing == tone ? BorderSide(color: LightButtonTone.contrastText(_buttonDrafts[tone]!), width: 3) : null
+                              padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8),
+                              backgroundColor: tone == null ? _interfaceDraft : _buttonDrafts[tone],
+                              foregroundColor: Colors.white,
+                              shape: const RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius)
                             ),
-                            child: Text(context.l10n.appearanceButton(tone.index + 1), textAlign: TextAlign.center)
+                            child: Text(tone == null ? context.l10n.appearanceLightColor
+                                : context.l10n.appearanceButton(tone.index + 1), textAlign: TextAlign.center,
+                              style: _editing == tone ? const TextStyle(fontWeight: FontWeight.w700) : null)
                           )))
                         ]
                       ])),
@@ -337,7 +335,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                                     : Colors.white,
                                 minimumSize: const Size(48, 48),
                                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 12),
-                                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+                                shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
                                   side: highContrast || AppEventPalette.isSeasonal
                                       ? BorderSide(color: border) : BorderSide.none)
                               ),

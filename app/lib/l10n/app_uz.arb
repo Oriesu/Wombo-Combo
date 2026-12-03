@@ -570,5 +570,6 @@
   "supportLicenses": "Litsenziyalarni ko‘rish",
   "frikiQuestionPenalty_uz_AF": "بیلمهگهن یاکی تهکرارلهگهن ادهم ستهکهنینی توگهتسین",
   "frikiQuestionPenalty_uz_UZ": "Bilmay qolgan yoki takrorlagan o‘z ichimligini tugatadi",
-  "drinkingRules": "Spirtli ichimlik ichish qoidalari"
+  "drinkingRules": "Spirtli ichimlik ichish qoidalari",
+  "losingTeamDrinks": "Yutqazgan jamoa ichadi"
 }

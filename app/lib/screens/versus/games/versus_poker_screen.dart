@@ -236,7 +236,7 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
           minimumSize: const Size(0, 50),
           backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.forPlayer(_turn).fill(context, const Color(0xFF18AADD)),
           foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(_turn).foreground(context, Colors.white),
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+          shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
             side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none)),
         child: Text(label, textAlign: TextAlign.center)
       )
