@@ -537,6 +537,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Tik om te openbaar",
     "supportLicenses": "Bekyk lisensies",
     "drinkingRules": "Drinkreëls",
+    "losingTeamDrinks": "Die verloorspan drink",
     "achievementTitle_minigame_explorer": "Minispeletjie-ontdekker",
     "achievementDescription_minigame_explorer": "Speel al 13 minispeletjies uit die galery.",
     "achievementTitle_impostor_role_master": "Meester van elke rol",
@@ -956,7 +957,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Pia kaad no so na da no adi wɔ kokoam.",
     "impostorTextTapToReveal": "Klik so na da no adi",
     "supportLicenses": "Hwɛ tumi krataa",
-    "drinkingRules": "Nsa nom ho mmara"
+    "drinkingRules": "Nsa nom ho mmara",
+    "losingTeamDrinks": "Kuw a edi nkogu no nom"
   },
   "am": <String, Object>{
     "enterName": "እባክዎ ስም ያስገቡ",
@@ -1348,6 +1350,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "ለማሳየት መታ ያድርጉ",
     "supportLicenses": "ፈቃዶችን ይመልከቱ",
     "drinkingRules": "የመጠጥ ሕጎች",
+    "losingTeamDrinks": "የተሸነፈው ቡድን ይጠጣል",
     "achievementTitle_minigame_explorer": "የትናንሽ ጨዋታዎች አሳሽ",
     "achievementDescription_minigame_explorer": "ሁሉንም 13 ትናንሽ ጨዋታዎች ከጨዋታ ማዕከሉ ተጫወት።",
     "achievementTitle_impostor_role_master": "የሁሉም ሚናዎች ባለሙያ",
@@ -1794,7 +1797,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "محترف جميع الأدوار",
     "achievementDescription_impostor_role_master": "فُز في لعبة المحتال باللاعب نفسه في أدوار المدني والمحتال والمتسلل.",
     "achievementTitle_filthy_rich": "فاحش الثراء",
-    "achievementDescription_filthy_rich": "اجمع ١٬٠٠٠ نقطة في رصيدك في وقت واحد."
+    "achievementDescription_filthy_rich": "اجمع ١٬٠٠٠ نقطة في رصيدك في وقت واحد.",
+    "losingTeamDrinks": "الفريق الخاسر يشرب"
   },
   "as": <String, Object>{
     "enterName": "অনুগ্ৰহ কৰি এটা নাম লিখক",
@@ -2204,7 +2208,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "ব্যক্তিগতভাৱে প্ৰকাশ কৰিবলৈ কাৰ্ডখন টেপ কৰক।",
     "impostorTextTapToReveal": "প্ৰকাশ কৰিবলৈ টেপ কৰক",
     "supportLicenses": "অনুজ্ঞাপত্ৰসমূহ চাওক",
-    "drinkingRules": "সুৰাপানৰ নিয়ম"
+    "drinkingRules": "সুৰাপানৰ নিয়ম",
+    "losingTeamDrinks": "পৰাজিত দলটোৱে পান কৰে"
   },
   "az": <String, Object>{
     "enterName": "Zəhmət olmasa, ad daxil et",
@@ -2613,6 +2618,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Aşkar etmək üçün toxunun",
     "supportLicenses": "Lisenziyalara bax",
     "drinkingRules": "İçki qaydaları",
+    "losingTeamDrinks": "Uduzan komanda içir",
     "achievementTitle_minigame_explorer": "Mini oyunlar kəşfiyyatçısı",
     "achievementDescription_minigame_explorer": "Qalereyadan bütün 13 mini oyunu oyna.",
     "achievementTitle_impostor_role_master": "Bütün rolların ustası",
@@ -3026,7 +3032,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Картаға ҡағыла, уны шәхси асыу өсөн.",
     "impostorTextTapToReveal": "Асыу өсөн баҫығыҙ",
     "supportLicenses": "Лицензияларҙы ҡарау",
-    "drinkingRules": "Эсемлек эсеү ҡағиҙәләре"
+    "drinkingRules": "Эсемлек эсеү ҡағиҙәләре",
+    "losingTeamDrinks": "Еңелгән команда эсә"
   },
   "be": <String, Object>{
     "enterName": "Калі ласка, увядзі імя",
@@ -3464,6 +3471,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Націсніце, каб паказаць",
     "supportLicenses": "Праглядзець ліцэнзіі",
     "drinkingRules": "Правілы ўжывання алкаголю",
+    "losingTeamDrinks": "Каманда, якая прайграла, п’е",
     "achievementTitle_minigame_explorer": "Даследчык міні-гульняў",
     "achievementDescription_minigame_explorer": "Згуляй ва ўсе 13 міні-гульняў з галерэі.",
     "achievementTitle_impostor_role_master": "Майстар усіх роляў",
@@ -3889,6 +3897,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Докоснете, за да разкриете",
     "supportLicenses": "Преглед на лицензите",
     "drinkingRules": "Правила за пиене",
+    "losingTeamDrinks": "Загубилият отбор пие",
     "achievementTitle_minigame_explorer": "Изследовател на миниигрите",
     "achievementDescription_minigame_explorer": "Играй всичките 13 миниигри от галерията.",
     "achievementTitle_impostor_role_master": "Майстор на всички роли",
@@ -4309,7 +4318,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "সব ভূমিকায় ওস্তাদ",
     "achievementDescription_impostor_role_master": "ইমপোস্টরে একই খেলোয়াড় হিসেবে সাধারণ নাগরিক, ছদ্মবেশী ও অনুপ্রবেশকারী ভূমিকায় জেতো।",
     "achievementTitle_filthy_rich": "অঢেল সম্পদ",
-    "achievementDescription_filthy_rich": "একসঙ্গে ১,০০০ পয়েন্ট জমাও।"
+    "achievementDescription_filthy_rich": "একসঙ্গে ১,০০০ পয়েন্ট জমাও।",
+    "losingTeamDrinks": "হেরে যাওয়া দলটি পান করে"
   },
   "bs": <String, Object>{
     "enterName": "Unesite ime",
@@ -4727,7 +4737,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Dodirnite karticu da je otkrijete privatno.",
     "impostorTextTapToReveal": "Dodirnite da otkrijete",
     "supportLicenses": "Prikaži licence",
-    "drinkingRules": "Pravila za piće"
+    "drinkingRules": "Pravila za piće",
+    "losingTeamDrinks": "Ekipa koja izgubi pije"
   },
   "ca": <String, Object>{
     "enterName": "Si us plau, introdueix un nom",
@@ -5131,7 +5142,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Mestre de tots els rols",
     "achievementDescription_impostor_role_master": "Guanya a Impostor amb el mateix jugador com a civil, impostor i infiltrat.",
     "achievementTitle_filthy_rich": "Fastigosament ric",
-    "achievementDescription_filthy_rich": "Acumula 1.000 punts de saldo."
+    "achievementDescription_filthy_rich": "Acumula 1.000 punts de saldo.",
+    "losingTeamDrinks": "L’equip perdedor beu"
   },
   "chr": <String, Object>{
     "impostorTextEliminatedPlayer": "ᏗᎦᏓᎴᏒ ᏗᏁᏟᏴᏍᏗ",
@@ -5472,7 +5484,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "ᎯᏂᎩ ᏣᏤᎵ ᎤᏕᎵᏓ ᏆᎴᎷ ᎯᎪᏩᏘ",
     "impostorTextHideBeforePass": "ᏆᎴᎷ ᎯᏍᏚᎲᎦ, ᏗᏝᏃᎮᏗ ᎯᏁᎭ.",
     "supportLicenses": "ᎪᏪᎵ ᎠᎵᏍᎪᎸᏗᏍᎩ",
-    "drinkingRules": "ᎠᎦᏗ ᏗᎧᎿᏩᏛᏍᏗ"
+    "drinkingRules": "ᎠᎦᏗ ᏗᎧᎿᏩᏛᏍᏗ",
+    "losingTeamDrinks": "ᎤᏠᏍᎦ ᎦᏚᏩᏗ ᎤᎾᎦᏗ"
   },
   "cs": <String, Object>{
     "enterName": "Zadejte jméno",
@@ -5892,6 +5905,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Klepnutím zobrazíte",
     "supportLicenses": "Zobrazit licence",
     "drinkingRules": "Pravidla pití",
+    "losingTeamDrinks": "Poražený tým pije",
     "achievementTitle_minigame_explorer": "Průzkumník miniher",
     "achievementDescription_minigame_explorer": "Zahraj si všech 13 miniher z galerie.",
     "achievementTitle_impostor_role_master": "Mistr všech rolí",
@@ -6305,7 +6319,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Карточкӑна пусса ӑна вӑрттӑн уҫса парӑр.",
     "impostorTextTapToReveal": "Уҫса пама пусӑр",
     "supportLicenses": "Лицензисене пӑх",
-    "drinkingRules": "Эрех ӗҫес йӗркесем"
+    "drinkingRules": "Эрех ӗҫес йӗркесем",
+    "losingTeamDrinks": "Ҫӗнтерӗлнӗ команда ӗҫет"
   },
   "cy": <String, Object>{
     "enterName": "Rhowch enw",
@@ -6721,7 +6736,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Tapiwch y cerdyn i'w ddatgelu'n breifat.",
     "impostorTextTapToReveal": "Tapiwch i ddatgelu",
     "supportLicenses": "Gweld trwyddedau",
-    "drinkingRules": "Rheolau yfed"
+    "drinkingRules": "Rheolau yfed",
+    "losingTeamDrinks": "Mae’r tîm sy’n colli yn yfed"
   },
   "da": <String, Object>{
     "enterName": "Indtast et navn",
@@ -7131,6 +7147,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Tryk for at afsløre",
     "supportLicenses": "Se licenser",
     "drinkingRules": "Drikkeregler",
+    "losingTeamDrinks": "Det tabende hold drikker",
     "achievementTitle_minigame_explorer": "Minispilsudforsker",
     "achievementDescription_minigame_explorer": "Spil alle 13 minispil fra galleriet.",
     "achievementTitle_impostor_role_master": "Mester i alle roller",
@@ -7545,7 +7562,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Meister aller Rollen",
     "achievementDescription_impostor_role_master": "Gewinne in Impostor mit demselben Spieler als Zivilist, Hochstapler und Undercover-Agent.",
     "achievementTitle_filthy_rich": "Stinkreich",
-    "achievementDescription_filthy_rich": "Sammle ein Guthaben von 1.000 Punkten an."
+    "achievementDescription_filthy_rich": "Sammle ein Guthaben von 1.000 Punkten an.",
+    "losingTeamDrinks": "Das Verliererteam trinkt"
   },
   "de_CH": <String, Object>{
     "addNamesUnlockModes": "Füge Spieler hinzu, um weitere Modi, Herausforderungen und Fragen freizuschalten",
@@ -7554,7 +7572,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "enableDarkMode": "Dunkelmodus aktivieren",
     "disableDarkMode": "Dunkelmodus deaktivieren",
     "supportLicenses": "Lizenzen ansehen",
-    "drinkingRules": "Trinkregeln"
+    "drinkingRules": "Trinkregeln",
+    "losingTeamDrinks": "Das Verliererteam trinkt"
   },
   "dsb": <String, Object>{
     "enterName": "Pšosym zapódajśo mě",
@@ -7955,7 +7974,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Tipni na kórtu, aby ju jano za tebje wótekšył.",
     "impostorTextTapToReveal": "Wótkšyśe tipnuś",
     "supportLicenses": "Licency pokazaś",
-    "drinkingRules": "Pšawidła piśa"
+    "drinkingRules": "Pšawidła piśa",
+    "losingTeamDrinks": "Pśegrałe mustwo pijo"
   },
   "dz": <String, Object>{
     "enterName": "མིང་བཙུགས་གནང་།",
@@ -8379,7 +8399,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "སྒེར་གྱི་ཐོག་ལས་གསལ་སྟོན་འབད་ནི་ལུ་ ཤོག་བྱང་འདི་ཨེབ་གཏང་།",
     "impostorTextTapToReveal": "གསལ་སྟོན་འབད་ནི་ལུ་ཨེབ་གཏང་།",
     "supportLicenses": "ཆོག་ཐམ་ཚུ་བལྟ།",
-    "drinkingRules": "ཆང་འཐུང་ནིའི་ལམ་ལུགས།"
+    "drinkingRules": "ཆང་འཐུང་ནིའི་ལམ་ལུགས།",
+    "losingTeamDrinks": "ཕམ་མི་སྡེ་ཚན་གྱིས་འཐུང་ནི།"
   },
   "el": <String, Object>{
     "enterName": "Εισαγάγετε ένα όνομα",
@@ -8801,6 +8822,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Πατήστε για αποκάλυψη",
     "supportLicenses": "Προβολή αδειών",
     "drinkingRules": "Κανόνες ποτού",
+    "losingTeamDrinks": "Η ομάδα που χάνει πίνει",
     "achievementTitle_minigame_explorer": "Εξερευνητής μίνι παιχνιδιών",
     "achievementDescription_minigame_explorer": "Παίξε και τα 13 μίνι παιχνίδια από τη συλλογή.",
     "achievementTitle_impostor_role_master": "Δάσκαλος όλων των ρόλων",
@@ -9249,16 +9271,19 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
   "en_AU": <String, Object>{
     "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
     "supportLicenses": "View licences",
-    "drinkingRules": "Drinking rules"
+    "drinkingRules": "Drinking rules",
+    "losingTeamDrinks": "The losing team drinks"
   },
   "en_CA": <String, Object>{
     "supportLicenses": "View licences",
-    "drinkingRules": "Drinking rules"
+    "drinkingRules": "Drinking rules",
+    "losingTeamDrinks": "The losing team drinks"
   },
   "en_GB": <String, Object>{
     "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
     "supportLicenses": "View licences",
-    "drinkingRules": "Drinking rules"
+    "drinkingRules": "Drinking rules",
+    "losingTeamDrinks": "The losing team drinks"
   },
   "es": <String, Object>{
     "enterName": "Por favor, ingresa un nombre",
@@ -9711,32 +9736,38 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tocá para omitir",
     "homeWidgetFirstLaunch": "Abrí la app una vez para activar el widget",
     "supportLicenses": "Ver licencias",
-    "drinkingRules": "Reglas de beber"
+    "drinkingRules": "Reglas de beber",
+    "losingTeamDrinks": "El equipo perdedor bebe"
   },
   "es_CL": <String, Object>{
     "supportLicenses": "Ver licencias",
-    "drinkingRules": "Reglas de beber"
+    "drinkingRules": "Reglas de beber",
+    "losingTeamDrinks": "El equipo perdedor bebe"
   },
   "es_CO": <String, Object>{
     "supportLicenses": "Ver licencias",
-    "drinkingRules": "Reglas de beber"
+    "drinkingRules": "Reglas de beber",
+    "losingTeamDrinks": "El equipo perdedor bebe"
   },
   "es_ES": <String, Object>{
     "addNamesHint": "Añadir nombres",
     "betOnWinningHorse": "Apostad por el caballo que creáis que va a ganar",
     "webLoadGamesFailed": "No se han podido cargar los juegos. Comprueba tu conexión.",
     "supportLicenses": "Ver licencias",
-    "drinkingRules": "Reglas de beber"
+    "drinkingRules": "Reglas de beber",
+    "losingTeamDrinks": "El equipo perdedor bebe"
   },
   "es_MX": <String, Object>{
     "deck": "Baraja",
     "webLoadGamesFailed": "No se pudieron cargar los juegos. Revisa tu conexión.",
     "supportLicenses": "Ver licencias",
-    "drinkingRules": "Reglas de beber"
+    "drinkingRules": "Reglas de beber",
+    "losingTeamDrinks": "El equipo perdedor bebe"
   },
   "es_US": <String, Object>{
     "supportLicenses": "Ver licencias",
-    "drinkingRules": "Reglas de beber"
+    "drinkingRules": "Reglas de beber",
+    "losingTeamDrinks": "El equipo perdedor bebe"
   },
   "et": <String, Object>{
     "enterName": "Palun sisesta nimi",
@@ -10147,6 +10178,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Puuduta, et näha",
     "supportLicenses": "Vaata litsentse",
     "drinkingRules": "Joomisreeglid",
+    "losingTeamDrinks": "Kaotanud võistkond joob",
     "achievementTitle_minigame_explorer": "Minimängude avastaja",
     "achievementDescription_minigame_explorer": "Mängi galeriist kõiki 13 minimängu.",
     "achievementTitle_impostor_role_master": "Kõigi rollide meister",
@@ -10571,7 +10603,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Rol guztien maisua",
     "achievementDescription_impostor_role_master": "Irabazi Inpostorean jokalari berarekin zibil, inpostore eta infiltratu gisa.",
     "achievementTitle_filthy_rich": "Izugarri aberats",
-    "achievementDescription_filthy_rich": "Pilatu 1.000 puntu saldoan."
+    "achievementDescription_filthy_rich": "Pilatu 1.000 puntu saldoan.",
+    "losingTeamDrinks": "Talde galtzaileak edaten du"
   },
   "fa": <String, Object>{
     "enterName": "لطفاً یک اسم وارد کن",
@@ -10983,6 +11016,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "برای نمایش ضربه بزنید",
     "supportLicenses": "مشاهده مجوزها",
     "drinkingRules": "قوانین نوشیدن الکل",
+    "losingTeamDrinks": "تیم بازنده می‌نوشد",
     "achievementTitle_minigame_explorer": "کاوشگر بازی‌های کوچک",
     "achievementDescription_minigame_explorer": "هر ۱۳ بازی کوچک را از گالری بازی‌ها انجام بده.",
     "achievementTitle_impostor_role_master": "استاد همهٔ نقش‌ها",
@@ -11400,6 +11434,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Napauta paljastaaksesi",
     "supportLicenses": "Näytä lisenssit",
     "drinkingRules": "Juomissäännöt",
+    "losingTeamDrinks": "Hävinnyt joukkue juo",
     "achievementTitle_minigame_explorer": "Minipelien löytöretkeilijä",
     "achievementDescription_minigame_explorer": "Pelaa kaikkia 13 minipeliä minipeligalleriasta.",
     "achievementTitle_impostor_role_master": "Kaikkien roolien mestari",
@@ -11833,6 +11868,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "I-tap para ipakita",
     "supportLicenses": "Tingnan ang mga lisensya",
     "drinkingRules": "Mga tuntunin sa pag-inom",
+    "losingTeamDrinks": "Iinom ang natalong koponan",
     "achievementTitle_minigame_explorer": "Manlalakbay ng mga minigame",
     "achievementDescription_minigame_explorer": "Laruin ang lahat ng 13 minigame mula sa galeriya.",
     "achievementTitle_impostor_role_master": "Dalubhasa sa lahat ng papel",
@@ -12249,7 +12285,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Trýst fyri at avdúka",
     "impostorTextTapCardPrivately": "Trýst á kortið fyri at síggja tað, uttan at onnur síggja tað.",
     "supportLicenses": "Vís loyvi",
-    "drinkingRules": "Drekkireglur"
+    "drinkingRules": "Drekkireglur",
+    "losingTeamDrinks": "Liðið, sum tapir, drekkur"
   },
   "fr": <String, Object>{
     "enterName": "Veuillez saisir un nom",
@@ -12658,7 +12695,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Maître de tous les rôles",
     "achievementDescription_impostor_role_master": "Dans Imposteur, gagne avec le même joueur dans les rôles de civil, d’imposteur et d’infiltré.",
     "achievementTitle_filthy_rich": "Riche à crever",
-    "achievementDescription_filthy_rich": "Atteins un solde de 1 000 points."
+    "achievementDescription_filthy_rich": "Atteins un solde de 1 000 points.",
+    "losingTeamDrinks": "L’équipe perdante boit"
   },
   "fr_CA": <String, Object>{
     "gameTruthDare": "Vérité ou Conséquence",
@@ -12678,7 +12716,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "addNamesUnlockModes": "Ajoutez des joueurs pour débloquer plus de modes, de défis et de questions",
     "achievementsRefreshProgress": "Mettre à jour la progression",
     "supportLicenses": "Voir les licences",
-    "drinkingRules": "Règles de consommation d’alcool"
+    "drinkingRules": "Règles de consommation d’alcool",
+    "losingTeamDrinks": "L’équipe perdante boit"
   },
   "ga": <String, Object>{
     "enterName": "Cuir ainm isteach, le do thoil",
@@ -13093,7 +13132,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Tapáil an cárta chun é a nochtadh go príobháideach.",
     "impostorTextTapToReveal": "Tapáil chun a nochtadh",
     "supportLicenses": "Féach ar na ceadúnais",
-    "drinkingRules": "Rialacha óil"
+    "drinkingRules": "Rialacha óil",
+    "losingTeamDrinks": "Ólann an fhoireann a chailleann"
   },
   "gd": <String, Object>{
     "enterName": "Cuir a-steach ainm",
@@ -13524,7 +13564,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Tap air a’ chairt gus a nochdadh gu prìobhaideach.",
     "impostorTextTapToReveal": "Tap air gus nochdadh",
     "supportLicenses": "Faic na ceadan",
-    "drinkingRules": "Riaghailtean òil"
+    "drinkingRules": "Riaghailtean òil",
+    "losingTeamDrinks": "Bidh an sgioba a chailleas ag òl"
   },
   "gl": <String, Object>{
     "enterName": "Introduce un nome, por favor",
@@ -13939,7 +13980,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Mestre de todos os roles",
     "achievementDescription_impostor_role_master": "Gaña en Impostor co mesmo xogador como civil, impostor e infiltrado.",
     "achievementTitle_filthy_rich": "Asquerosamente rico",
-    "achievementDescription_filthy_rich": "Acumula 1.000 puntos de saldo."
+    "achievementDescription_filthy_rich": "Acumula 1.000 puntos de saldo.",
+    "losingTeamDrinks": "O equipo perdedor bebe"
   },
   "gn": <String, Object>{
     "enterName": "Emoinge ehai peteĩ téra",
@@ -14352,7 +14394,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Epoko pe tarhéta rehe reikuaa hag̃ua privádo.",
     "impostorTextTapToReveal": "Epoko reikuaauka hag̃ua",
     "supportLicenses": "Ehecha tembieja",
-    "drinkingRules": "Regla vevída je’urã"
+    "drinkingRules": "Regla vevída je’urã",
+    "losingTeamDrinks": "Aty operdéva hoy’u"
   },
   "gu": <String, Object>{
     "enterName": "કૃપા કરીને નામ દાખલ કરો",
@@ -14759,6 +14802,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "જાહેર કરવા માટે ટૅપ કરો",
     "supportLicenses": "લાઇસન્સ જુઓ",
     "drinkingRules": "દારૂ પીવાના નિયમો",
+    "losingTeamDrinks": "હારેલી ટીમ પીવે છે",
     "achievementTitle_minigame_explorer": "મિનિગેમ સંશોધક",
     "achievementDescription_minigame_explorer": "ગૅલેરીમાંથી બધી ૧૩ મિનિગેમ રમો.",
     "achievementTitle_impostor_role_master": "દરેક ભૂમિકાના માસ્ટર",
@@ -15176,7 +15220,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Matsa katin don bayyana shi a keɓe.",
     "impostorTextTapToReveal": "Matsa don bayyanawa",
     "supportLicenses": "Duba lasisi",
-    "drinkingRules": "Ka’idojin shan giya"
+    "drinkingRules": "Ka’idojin shan giya",
+    "losingTeamDrinks": "Ƙungiyar da ta sha kashi tana sha"
   },
   "he": <String, Object>{
     "enterName": "יש להזין שם",
@@ -15578,6 +15623,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "הקש כדי לחשוף",
     "supportLicenses": "הצגת רישיונות",
     "drinkingRules": "כללי השתייה",
+    "losingTeamDrinks": "הקבוצה המפסידה שותה",
     "achievementTitle_minigame_explorer": "חוקר המיני־משחקים",
     "achievementDescription_minigame_explorer": "שחקו בכל 13 המיני־משחקים מתוך הגלריה.",
     "achievementTitle_impostor_role_master": "אלוף בכל התפקידים",
@@ -16000,7 +16046,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "हर भूमिका के माहिर",
     "achievementDescription_impostor_role_master": "इम्पोस्टर में एक ही खिलाड़ी के रूप में नागरिक, ढोंगी और घुसपैठिए की भूमिकाओं में जीतें।",
     "achievementTitle_filthy_rich": "बेशुमार दौलत",
-    "achievementDescription_filthy_rich": "एक साथ 1,000 अंक जमा करो।"
+    "achievementDescription_filthy_rich": "एक साथ 1,000 अंक जमा करो।",
+    "losingTeamDrinks": "हारने वाली टीम पीती है"
   },
   "hr": <String, Object>{
     "enterName": "Unesite ime",
@@ -16419,6 +16466,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Dodirnite za otkrivanje",
     "supportLicenses": "Prikaži licence",
     "drinkingRules": "Pravila za piće",
+    "losingTeamDrinks": "Ekipa koja izgubi pije",
     "achievementTitle_minigame_explorer": "Istraživač miniigara",
     "achievementDescription_minigame_explorer": "Odigraj svih 13 miniigara iz galerije.",
     "achievementTitle_impostor_role_master": "Majstor svih uloga",
@@ -16826,7 +16874,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Stłóč na kartu, zo by ju jenož za tebje wotkrył.",
     "impostorTextTapToReveal": "K wotkryću tipować",
     "supportLicenses": "Licency pokazać",
-    "drinkingRules": "Prawidła pića"
+    "drinkingRules": "Prawidła pića",
+    "losingTeamDrinks": "Prohrate mustwo pije"
   },
   "ht": <String, Object>{
     "enterName": "Tanpri antre yon non",
@@ -17226,7 +17275,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Tape kat la pou revele li an prive.",
     "impostorTextTapToReveal": "Tape pou revele",
     "supportLicenses": "Gade lisans yo",
-    "drinkingRules": "Règ pou bwè"
+    "drinkingRules": "Règ pou bwè",
+    "losingTeamDrinks": "Ekip ki pèdi a bwè"
   },
   "hu": <String, Object>{
     "enterName": "Adj meg egy nevet",
@@ -17644,6 +17694,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Koppintson a felfedéshez",
     "supportLicenses": "Licencek megtekintése",
     "drinkingRules": "Ivási szabályok",
+    "losingTeamDrinks": "A vesztes csapat iszik",
     "achievementTitle_minigame_explorer": "Minijáték-felfedező",
     "achievementDescription_minigame_explorer": "Játssz mind a 13 minijátékkal a galériából.",
     "achievementTitle_impostor_role_master": "Minden szerep mestere",
@@ -18063,6 +18114,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Հպեք՝ բացահայտելու համար",
     "supportLicenses": "Դիտել լիցենզիաները",
     "drinkingRules": "Խմելու կանոններ",
+    "losingTeamDrinks": "Պարտված թիմը խմում է",
     "achievementTitle_minigame_explorer": "Մինի խաղերի բացահայտող",
     "achievementDescription_minigame_explorer": "Պատկերասրահից խաղա բոլոր 13 մինի խաղերը։",
     "achievementTitle_impostor_role_master": "Բոլոր դերերի վարպետ",
@@ -18489,7 +18541,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Ahli Semua Peran",
     "achievementDescription_impostor_role_master": "Menangkan Impostor dengan pemain yang sama sebagai warga sipil, penipu, dan penyusup.",
     "achievementTitle_filthy_rich": "Tajir melintir",
-    "achievementDescription_filthy_rich": "Kumpulkan saldo 1.000 poin sekaligus."
+    "achievementDescription_filthy_rich": "Kumpulkan saldo 1.000 poin sekaligus.",
+    "losingTeamDrinks": "Tim yang kalah minum"
   },
   "ig": <String, Object>{
     "enterName": "Biko tinye aha",
@@ -18901,7 +18954,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Kpatụ kaadị ahụ ka ikpughe ya na nzuzo.",
     "impostorTextTapToReveal": "Pịa iji kpughee",
     "supportLicenses": "Lee ikikere",
-    "drinkingRules": "Iwu ịṅụ mmanya"
+    "drinkingRules": "Iwu ịṅụ mmanya",
+    "losingTeamDrinks": "Ndị otu meriri emeri na-aṅụ mmanya"
   },
   "is": <String, Object>{
     "enterName": "Sláðu inn nafn",
@@ -19311,6 +19365,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Ýttu til að sýna",
     "supportLicenses": "Skoða leyfi",
     "drinkingRules": "Drykkjureglur",
+    "losingTeamDrinks": "Liðið sem tapar drekkur",
     "achievementTitle_minigame_explorer": "Könnuður smáleikja",
     "achievementDescription_minigame_explorer": "Spilaðu alla 13 smáleikina úr leikjasafninu.",
     "achievementTitle_impostor_role_master": "Meistari allra hlutverka",
@@ -19725,7 +19780,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Maestro di tutti i ruoli",
     "achievementDescription_impostor_role_master": "In Impostore, vinci con lo stesso giocatore nei ruoli di civile, impostore e infiltrato.",
     "achievementTitle_filthy_rich": "Schifosamente ricco",
-    "achievementDescription_filthy_rich": "Raggiungi un saldo di 1.000 punti."
+    "achievementDescription_filthy_rich": "Raggiungi un saldo di 1.000 punti.",
+    "losingTeamDrinks": "La squadra perdente beve"
   },
   "ja": <String, Object>{
     "enterName": "名前を入力してください",
@@ -20114,7 +20170,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "全役職の達人",
     "achievementDescription_impostor_role_master": "インポスターで、同じプレイヤーが市民、インポスター、潜入者の各役職で勝利しよう。",
     "achievementTitle_filthy_rich": "桁違いの大金持ち",
-    "achievementDescription_filthy_rich": "所持ポイントを1,000まで貯めよう。"
+    "achievementDescription_filthy_rich": "所持ポイントを1,000まで貯めよう。",
+    "losingTeamDrinks": "負けたチームが飲む"
   },
   "jv": <String, Object>{
     "enterName": "Mangga lebokna jeneng",
@@ -20525,7 +20582,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Tutul kertu kanggo mbukak kanthi pribadi.",
     "impostorTextTapToReveal": "Tutul kanggo mbukak",
     "supportLicenses": "Deleng lisensi",
-    "drinkingRules": "Aturan ngombé alkohol"
+    "drinkingRules": "Aturan ngombé alkohol",
+    "losingTeamDrinks": "Tim sing kalah ngombe"
   },
   "ka": <String, Object>{
     "enterName": "შეიყვანე სახელი",
@@ -20938,6 +20996,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "შეეხეთ გამოსავლენად",
     "supportLicenses": "ლიცენზიების ნახვა",
     "drinkingRules": "დალევის წესები",
+    "losingTeamDrinks": "დამარცხებული გუნდი სვამს",
     "achievementTitle_minigame_explorer": "მინი თამაშების მკვლევარი",
     "achievementDescription_minigame_explorer": "გალერეიდან ითამაშე ცამეტივე მინი თამაში.",
     "achievementTitle_impostor_role_master": "ყველა როლის ოსტატი",
@@ -21354,6 +21413,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Картаны басқаларға көрсетпей ашу үшін оны түртіңіз.",
     "supportLicenses": "Лицензияларды көру",
     "drinkingRules": "Ішімдік ішу ережелері",
+    "losingTeamDrinks": "Жеңілген команда ішеді",
     "achievementTitle_minigame_explorer": "Шағын ойындар зерттеушісі",
     "achievementDescription_minigame_explorer": "Галереядағы 13 шағын ойынның бәрін ойна.",
     "achievementTitle_impostor_role_master": "Барлық рөлдің шебері",
@@ -21797,7 +21857,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Korti tooruk nammineq saqqummiunniarlugu.",
     "impostorTextTapToReveal": "Saqqummissallugu tooruk",
     "supportLicenses": "Akuersissutit takukkit",
-    "drinkingRules": "Imigassartornermut malittarisassat"
+    "drinkingRules": "Imigassartornermut malittarisassat",
+    "losingTeamDrinks": "Holdi ajorsartoq imissaaq"
   },
   "kln_KE": <String, Object>{
     "versusTextSpade": "Rotok",
@@ -22154,7 +22215,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Geer karat nyun kityo",
     "impostorTextHideBeforePass": "Ker karat, gon simoit.",
     "supportLicenses": "Kero laisensiet",
-    "drinkingRules": "Ng’alekab yee"
+    "drinkingRules": "Ng’alekab yee",
+    "losingTeamDrinks": "Tibisiet ne kibiir yee"
   },
   "km": <String, Object>{
     "enterName": "សូមបញ្ចូលឈ្មោះ",
@@ -22557,6 +22619,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "ប៉ះដើម្បីបង្ហាញ",
     "supportLicenses": "មើលអាជ្ញាបណ្ណ",
     "drinkingRules": "ច្បាប់នៃការផឹកស្រា",
+    "losingTeamDrinks": "ក្រុមដែលចាញ់ត្រូវផឹក",
     "achievementTitle_minigame_explorer": "អ្នករុករកហ្គេមខ្នាតតូច",
     "achievementDescription_minigame_explorer": "លេងហ្គេមខ្នាតតូចទាំង ១៣ ពីវិចិត្រសាល។",
     "achievementTitle_impostor_role_master": "ម្ចាស់គ្រប់តួនាទី",
@@ -22980,6 +23043,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "ಬಹಿರಂಗಪಡಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ",
     "supportLicenses": "ಪರವಾನಗಿಗಳನ್ನು ವೀಕ್ಷಿಸಿ",
     "drinkingRules": "ಮದ್ಯಪಾನದ ನಿಯಮಗಳು",
+    "losingTeamDrinks": "ಸೋತ ತಂಡ ಕುಡಿಯುತ್ತದೆ",
     "achievementTitle_minigame_explorer": "ಮಿನಿಗೇಮ್ ಅನ್ವೇಷಕ",
     "achievementDescription_minigame_explorer": "ಗ್ಯಾಲರಿಯಿಂದ ಎಲ್ಲಾ 13 ಮಿನಿಗೇಮ್‌ಗಳನ್ನು ಆಡಿ.",
     "achievementTitle_impostor_role_master": "ಎಲ್ಲ ಪಾತ್ರಗಳ ಪಾರಂಗತ",
@@ -23374,7 +23438,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "모든 역할의 달인",
     "achievementDescription_impostor_role_master": "임포스터에서 같은 플레이어로 시민, 임포스터, 잠입자 역할을 맡아 각각 승리하세요.",
     "achievementTitle_filthy_rich": "억만장자",
-    "achievementDescription_filthy_rich": "보유 포인트를 1,000점까지 모으세요."
+    "achievementDescription_filthy_rich": "보유 포인트를 1,000점까지 모으세요.",
+    "losingTeamDrinks": "진 팀이 마셔요"
   },
   "kok": <String, Object>{
     "enterName": "उपकार करून नांव घालात",
@@ -23781,7 +23846,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "कार्ड खाजगी रितीन उक्तें करपाक टॅप करात.",
     "impostorTextTapToReveal": "उक्ते करपाक टॅप करात",
     "supportLicenses": "परवाने पळयात",
-    "drinkingRules": "सोरो पियेवपाचे नेम"
+    "drinkingRules": "सोरो पियेवपाचे नेम",
+    "losingTeamDrinks": "हारिल्लो पंगड पिये"
   },
   "ky": <String, Object>{
     "enterName": "Сураныч, ат киргизиңиз",
@@ -24192,6 +24258,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Ачыктоо үчүн таптаңыз",
     "supportLicenses": "Лицензияларды көрүү",
     "drinkingRules": "Ичимдик ичүү эрежелери",
+    "losingTeamDrinks": "Жеңилген команда ичет",
     "achievementTitle_minigame_explorer": "Чакан оюндардын изилдөөчүсү",
     "achievementDescription_minigame_explorer": "Галереядан 13 чакан оюндун баарын ойно.",
     "achievementTitle_impostor_role_master": "Бардык ролдордун устаты",
@@ -24600,6 +24667,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "ແຕະເພື່ອເປີດເຜີຍ",
     "supportLicenses": "ເບິ່ງໃບອະນຸຍາດ",
     "drinkingRules": "ກົດການດື່ມເຫຼົ້າ",
+    "losingTeamDrinks": "ທີມທີ່ແພ້ຕ້ອງດື່ມ",
     "achievementTitle_minigame_explorer": "ນັກສຳຫຼວດມິນິເກມ",
     "achievementDescription_minigame_explorer": "ຫຼິ້ນມິນິເກມທັງ 13 ເກມຈາກຄັງເກມ.",
     "achievementTitle_impostor_role_master": "ຜູ້ຊຳນານທຸກບົດບາດ",
@@ -25028,6 +25096,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Palieskite, kad atskleistumėte",
     "supportLicenses": "Peržiūrėti licencijas",
     "drinkingRules": "Gėrimo taisyklės",
+    "losingTeamDrinks": "Pralaimėjusi komanda geria",
     "achievementTitle_minigame_explorer": "Minižaidimų tyrinėtojas",
     "achievementDescription_minigame_explorer": "Galerijoje sužaisk visus 13 minižaidimų.",
     "achievementTitle_impostor_role_master": "Visų vaidmenų meistras",
@@ -25447,6 +25516,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Pieskarieties, lai atklātu",
     "supportLicenses": "Skatīt licences",
     "drinkingRules": "Dzeršanas noteikumi",
+    "losingTeamDrinks": "Zaudējusī komanda dzer",
     "achievementTitle_minigame_explorer": "Minispēļu pētnieks",
     "achievementDescription_minigame_explorer": "Izspēlē visas 13 minispēles no galerijas.",
     "achievementTitle_impostor_role_master": "Visu lomu meistars",
@@ -25864,6 +25934,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Допрете за да откриете",
     "supportLicenses": "Преглед на лиценците",
     "drinkingRules": "Правила за пиење",
+    "losingTeamDrinks": "Тимот што загубил пие",
     "achievementTitle_minigame_explorer": "Истражувач на миниигри",
     "achievementDescription_minigame_explorer": "Одиграј ги сите 13 миниигри од галеријата.",
     "achievementTitle_impostor_role_master": "Мајстор на сите улоги",
@@ -26290,6 +26361,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "വെളിപ്പെടുത്താൻ ടാപ്പ് ചെയ്യുക",
     "supportLicenses": "ലൈസൻസുകൾ കാണുക",
     "drinkingRules": "മദ്യപാന നിയമങ്ങൾ",
+    "losingTeamDrinks": "തോറ്റ ടീം കുടിക്കും",
     "achievementTitle_minigame_explorer": "മിനിഗെയിം പര്യവേക്ഷകൻ",
     "achievementDescription_minigame_explorer": "ഗാലറിയിൽ നിന്ന് 13 മിനിഗെയിമുകളും കളിക്കുക.",
     "achievementTitle_impostor_role_master": "എല്ലാ വേഷങ്ങളിലും മിടുക്കൻ",
@@ -26706,6 +26778,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Илчлэхийн тулд товшино уу",
     "supportLicenses": "Лицензүүдийг харах",
     "drinkingRules": "Архи уух дүрэм",
+    "losingTeamDrinks": "Хожигдсон баг ууна",
     "achievementTitle_minigame_explorer": "Бичил тоглоом судлаач",
     "achievementDescription_minigame_explorer": "Тоглоомын сангаас 13 бичил тоглоомыг бүгдийг нь тогло.",
     "achievementTitle_impostor_role_master": "Бүх дүрийн мастер",
@@ -27119,6 +27192,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "प्रकट करण्यासाठी टॅप करा",
     "supportLicenses": "परवाने पहा",
     "drinkingRules": "मद्यपानाचे नियम",
+    "losingTeamDrinks": "हरलेला संघ पितो",
     "achievementTitle_minigame_explorer": "मिनीगेमचा शोधक",
     "achievementDescription_minigame_explorer": "गॅलरीतून सर्व १३ मिनीगेम खेळा.",
     "achievementTitle_impostor_role_master": "सर्व भूमिकांचा मास्टर",
@@ -27540,6 +27614,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Ketik untuk mendedahkan",
     "supportLicenses": "Lihat lesen",
     "drinkingRules": "Peraturan minum alkohol",
+    "losingTeamDrinks": "Pasukan yang kalah minum",
     "achievementTitle_minigame_explorer": "Penjelajah Permainan Mini",
     "achievementDescription_minigame_explorer": "Main kesemua 13 permainan mini dari galeri.",
     "achievementTitle_impostor_role_master": "Pakar Semua Peranan",
@@ -27956,7 +28031,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Tektek il-karta biex tikxefha privatament.",
     "impostorTextTapToReveal": "Tektek biex tikxef",
     "supportLicenses": "Ara l-liċenzji",
-    "drinkingRules": "Regoli tax-xorb"
+    "drinkingRules": "Regoli tax-xorb",
+    "losingTeamDrinks": "It-tim li jitlef jixrob"
   },
   "my": <String, Object>{
     "enterName": "အမည်တစ်ခု ထည့်ပါ",
@@ -28375,6 +28451,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "ဖော်ထုတ်ရန် တို့ပါ။",
     "supportLicenses": "လိုင်စင်များ ကြည့်ရန်",
     "drinkingRules": "အရက်သောက်ခြင်း စည်းမျဉ်းများ",
+    "losingTeamDrinks": "ရှုံးတဲ့အသင်း သောက်ရမယ်",
     "achievementTitle_minigame_explorer": "မီနီဂိမ်း စူးစမ်းသူ",
     "achievementDescription_minigame_explorer": "ဂိမ်းပြခန်းမှ မီနီဂိမ်း ၁၃ မျိုးလုံးကို ကစားပါ။",
     "achievementTitle_impostor_role_master": "အခန်းကဏ္ဍအားလုံး၏ ဆရာ",
@@ -28793,6 +28870,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Trykk for å avsløre",
     "supportLicenses": "Vis lisenser",
     "drinkingRules": "Drikkeregler",
+    "losingTeamDrinks": "Laget som taper, drikker",
     "achievementTitle_minigame_explorer": "Minispillutforsker",
     "achievementDescription_minigame_explorer": "Spill alle de 13 minispillene fra galleriet.",
     "achievementTitle_impostor_role_master": "Mester i alle roller",
@@ -29209,6 +29287,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "प्रकट गर्न ट्याप गर्नुहोस्",
     "supportLicenses": "इजाजतपत्रहरू हेर्नुहोस्",
     "drinkingRules": "मदिरा पिउने नियमहरू",
+    "losingTeamDrinks": "हार्ने टोलीले पिउँछ",
     "achievementTitle_minigame_explorer": "मिनिगेम अन्वेषक",
     "achievementDescription_minigame_explorer": "ग्यालरीबाट सबै १३ मिनिगेम खेल्नुहोस्।",
     "achievementTitle_impostor_role_master": "सबै भूमिकाका निपुण खेलाडी",
@@ -29631,12 +29710,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Meester van alle rollen",
     "achievementDescription_impostor_role_master": "Win in Impostor met dezelfde speler als burger, bedrieger en infiltrant.",
     "achievementTitle_filthy_rich": "Stinkend rijk",
-    "achievementDescription_filthy_rich": "Spaar een saldo van 1.000 punten bij elkaar."
+    "achievementDescription_filthy_rich": "Spaar een saldo van 1.000 punten bij elkaar.",
+    "losingTeamDrinks": "Het verliezende team drinkt"
   },
   "nl_BE": <String, Object>{
     "adultWarning": "Deze app bevat volwassen thema's en verwijzingen naar alcohol. Alleen bedoeld voor meerderjarigen",
     "supportLicenses": "Licenties bekijken",
-    "drinkingRules": "Drinkregels"
+    "drinkingRules": "Drinkregels",
+    "losingTeamDrinks": "Het verliezende team drinkt"
   },
   "nn": <String, Object>{
     "enterName": "Skriv inn eit namn",
@@ -30043,7 +30124,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Trykk på kortet for å sjå det i skjul.",
     "impostorTextTapToReveal": "Trykk for å avsløra",
     "supportLicenses": "Vis lisensar",
-    "drinkingRules": "Drikkereglar"
+    "drinkingRules": "Drikkereglar",
+    "losingTeamDrinks": "Laget som taper, drikk"
   },
   "or": <String, Object>{
     "enterName": "ଦୟାକରି ଗୋଟିଏ ନାମ ଲେଖନ୍ତୁ",
@@ -30451,7 +30533,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "ଏହାକୁ ବ୍ୟକ୍ତିଗତ ଭାବରେ ପ୍ରକାଶ କରିବାକୁ କାର୍ଡ ଟ୍ୟାପ୍ କରନ୍ତୁ |",
     "impostorTextTapToReveal": "ପ୍ରକାଶ କରିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ |",
     "supportLicenses": "ଲାଇସେନ୍ସଗୁଡ଼ିକ ଦେଖନ୍ତୁ",
-    "drinkingRules": "ମଦ ପିଇବାର ନିୟମ"
+    "drinkingRules": "ମଦ ପିଇବାର ନିୟମ",
+    "losingTeamDrinks": "ହାରିଥିବା ଦଳ ପିଏ"
   },
   "pa_Arab_PK": <String, Object>{
     "enterName": "مہربانی کرکے ناں درج کرو",
@@ -30860,6 +30943,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "پرگٹ کرن لئی ٹےپ کرو",
     "supportLicenses": "لائسنس ویکھو",
     "drinkingRules": "شراب پیݨ دے اصول",
+    "losingTeamDrinks": "ہارن والی ٹیم پیندی اے",
     "achievementTitle_minigame_explorer": "منی گیماں دا کھوجی",
     "achievementDescription_minigame_explorer": "گیلری توں ساریاں ۱۳ منی گیماں کھیڈو۔",
     "achievementTitle_impostor_role_master": "سارے کرداراں دا ماہر",
@@ -31273,6 +31357,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "ਪ੍ਰਗਟ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ",
     "supportLicenses": "ਲਾਇਸੈਂਸ ਵੇਖੋ",
     "drinkingRules": "ਸ਼ਰਾਬ ਪੀਣ ਦੇ ਨਿਯਮ",
+    "losingTeamDrinks": "ਹਾਰਨ ਵਾਲੀ ਟੀਮ ਪੀਂਦੀ ਹੈ",
     "achievementTitle_filthy_rich": "ਬੇਹੱਦ ਅਮੀਰ",
     "achievementDescription_filthy_rich": "ਇੱਕੋ ਵੇਲੇ 1,000 ਅੰਕ ਜਮ੍ਹਾਂ ਕਰੋ।"
   },
@@ -31681,7 +31766,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Tap the card to see am where others no fit look.",
     "impostorTextTapToReveal": "Tap to see am",
     "supportLicenses": "See di laisens dem",
-    "drinkingRules": "Rules for how to drink"
+    "drinkingRules": "Rules for how to drink",
+    "losingTeamDrinks": "Di team wey lose go drink"
   },
   "pl": <String, Object>{
     "enterName": "Wpisz imię",
@@ -32120,7 +32206,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Mistrz wszystkich ról",
     "achievementDescription_impostor_role_master": "W grze Oszust wygraj tym samym graczem jako cywil, oszust i tajny agent.",
     "achievementTitle_filthy_rich": "Obrzydliwie bogaty",
-    "achievementDescription_filthy_rich": "Zgromadź na koncie 1000 punktów."
+    "achievementDescription_filthy_rich": "Zgromadź na koncie 1000 punktów.",
+    "losingTeamDrinks": "Przegrana drużyna pije"
   },
   "ps": <String, Object>{
     "enterName": "مهرباني وکړه یو نوم ولیکه",
@@ -32523,7 +32610,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "په شخصي توګه د ښکاره کولو لپاره کارت ټایپ کړئ.",
     "impostorTextTapToReveal": "د ښکاره کولو لپاره ټایپ کړئ",
     "supportLicenses": "جوازونه وګورئ",
-    "drinkingRules": "د شرابو څښلو اصول"
+    "drinkingRules": "د شرابو څښلو اصول",
+    "losingTeamDrinks": "بایلونکې لوبډله څښي"
   },
   "pt": <String, Object>{
     "enterName": "Por favor, introduza um nome",
@@ -32928,7 +33016,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Mestre de todos os papéis",
     "achievementDescription_impostor_role_master": "Em Impostor, vence com o mesmo jogador como civil, impostor e infiltrado.",
     "achievementTitle_filthy_rich": "Podre de rico",
-    "achievementDescription_filthy_rich": "Acumule um saldo de 1.000 pontos."
+    "achievementDescription_filthy_rich": "Acumule um saldo de 1.000 pontos.",
+    "losingTeamDrinks": "A equipa que perde bebe"
   },
   "pt_BR": <String, Object>{
     "achievementDescription_generic_all_played": "Explore todos os modos de jogo.",
@@ -32989,6 +33078,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Toque para revelar",
     "supportLicenses": "Ver licenças",
     "drinkingRules": "Regras de consumo de álcool",
+    "losingTeamDrinks": "O time que perde bebe",
     "achievementTitle_minigame_explorer": "Explorador de minijogos",
     "achievementDescription_minigame_explorer": "Jogue os 13 minijogos pela galeria.",
     "achievementTitle_impostor_role_master": "Mestre de todos os papéis",
@@ -33408,7 +33498,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Tarjetata ñit’iy sapallaykipi rikuchinaykipaq.",
     "impostorTextTapToReveal": "Rikuchinaykipaq ñitiy",
     "supportLicenses": "Saqillaykunata qhaway",
-    "drinkingRules": "Ukyanapaq kamachiykuna"
+    "drinkingRules": "Ukyanapaq kamachiykuna",
+    "losingTeamDrinks": "Atipachisqa equipo ukyan"
   },
   "rm": <String, Object>{
     "enterName": "Endatescha per plaschair in num",
@@ -33817,6 +33908,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Tippar per scuvrir",
     "supportLicenses": "Mussar las licenzas",
     "drinkingRules": "Reglas per baiver",
+    "losingTeamDrinks": "L’equipa che perda baiva",
     "achievementTitle_minigame_explorer": "Exploratur da minigieus",
     "achievementDescription_minigame_explorer": "Gioga tut ils 13 minigieus da la galaria.",
     "achievementTitle_impostor_role_master": "Maister da tut las rollas",
@@ -34244,6 +34336,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Atingeți pentru a dezvălui",
     "supportLicenses": "Vezi licențele",
     "drinkingRules": "Reguli de băut",
+    "losingTeamDrinks": "Echipa care pierde bea",
     "achievementTitle_minigame_explorer": "Explorator de minijocuri",
     "achievementDescription_minigame_explorer": "Joacă toate cele 13 minijocuri din galerie.",
     "achievementTitle_impostor_role_master": "Maestrul tuturor rolurilor",
@@ -34694,7 +34787,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_impostor_role_master":
       "В «Самозванце» победи одним и тем же игроком в ролях мирного жителя, самозванца и тайного агента.",
     "achievementTitle_filthy_rich": "Сказочно богат",
-    "achievementDescription_filthy_rich": "Накопи на счету 1 000 очков."
+    "achievementDescription_filthy_rich": "Накопи на счету 1 000 очков.",
+    "losingTeamDrinks": "Проигравшая команда пьёт"
   },
   "rw": <String, Object>{
     "enterName": "Andika izina",
@@ -35101,7 +35195,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Kanda ikarita kugirango uyigaragaze wenyine.",
     "impostorTextTapToReveal": "Kanda kugirango uhishure",
     "supportLicenses": "Reba impushya",
-    "drinkingRules": "Amategeko yo kunywa inzoga"
+    "drinkingRules": "Amategeko yo kunywa inzoga",
+    "losingTeamDrinks": "Ikipe itsinzwe iranywa"
   },
   "sd": <String, Object>{
     "enterName": "مهرباني ڪري نالو داخل ڪريو",
@@ -35503,7 +35598,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "ان کي ذاتي طور تي ظاهر ڪرڻ لاءِ ڪارڊ تي ٽيپ ڪريو.",
     "impostorTextTapToReveal": "ظاهر ڪرڻ لاءِ ٽيپ ڪريو",
     "supportLicenses": "لائسنس ڏسو",
-    "drinkingRules": "شراب پيئڻ جا قاعدا"
+    "drinkingRules": "شراب پيئڻ جا قاعدا",
+    "losingTeamDrinks": "هارائيندڙ ٽيم پيئي ٿي"
   },
   "shn": <String, Object>{
     "enterName": "ၶႅၼ်းတေႃႈသႂ်ႇၸိုဝ်ႈ",
@@ -35917,7 +36013,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "ၼဵၵ်းတီႈၶႅပ်းၼၼ်ႉ ႁႂ်ႈပိုတ်ႇၼႄ သုၼ်ႇတူဝ်။",
     "impostorTextTapToReveal": "ၼဵၵ်းတႃႇပိုတ်ႇၼႄ",
     "supportLicenses": "တူၺ်းဝႂ်",
-    "drinkingRules": "ပၵ်းပိူင်လွင်ႈၵိၼ်လဝ်ႈ"
+    "drinkingRules": "ပၵ်းပိူင်လွင်ႈၵိၼ်လဝ်ႈ",
+    "losingTeamDrinks": "ၸုမ်းဢၼ်သုမ်းၼၼ်ႉ တေလႆႈသူပ်း"
   },
   "si": <String, Object>{
     "enterName": "කරුණාකර නමක් ඇතුළත් කරන්න",
@@ -36329,6 +36426,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "හෙළි කිරීමට තට්ටු කරන්න",
     "supportLicenses": "බලපත්‍ර බලන්න",
     "drinkingRules": "මත්පැන් පානය කිරීමේ නීති",
+    "losingTeamDrinks": "පරාජිත කණ්ඩායම බොනවා",
     "achievementTitle_minigame_explorer": "කුඩා ක්‍රීඩා ගවේෂකයා",
     "achievementDescription_minigame_explorer": "ගැලරියෙන් කුඩා ක්‍රීඩා 13ම ක්‍රීඩා කරන්න.",
     "achievementTitle_impostor_role_master": "සියලු භූමිකාවන්හි ප්‍රවීණයා",
@@ -36753,6 +36851,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Klepnutím zobrazíte",
     "supportLicenses": "Zobraziť licencie",
     "drinkingRules": "Pravidlá pitia",
+    "losingTeamDrinks": "Porazený tím pije",
     "achievementTitle_minigame_explorer": "Prieskumník minihier",
     "achievementDescription_minigame_explorer": "Zahraj si všetkých 13 minihier z galérie.",
     "achievementTitle_impostor_role_master": "Majster všetkých rolí",
@@ -37193,6 +37292,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Tapnite za razkritje",
     "supportLicenses": "Prikaži licence",
     "drinkingRules": "Pravila pitja",
+    "losingTeamDrinks": "Ekipa, ki izgubi, pije",
     "achievementTitle_minigame_explorer": "Raziskovalec miniiger",
     "achievementDescription_minigame_explorer": "Odigraj vseh 13 miniiger iz galerije.",
     "achievementTitle_impostor_role_master": "Mojster vseh vlog",
@@ -37623,7 +37723,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Taabo kaadhka si aad si gaar ah ugu muujiso.",
     "impostorTextTapToReveal": "Taabo si aad u muujiso",
     "supportLicenses": "Eeg shatiyada",
-    "drinkingRules": "Xeerarka cabbidda khamriga"
+    "drinkingRules": "Xeerarka cabbidda khamriga",
+    "losingTeamDrinks": "Kooxda laga adkaado way cabtaa"
   },
   "sq": <String, Object>{
     "enterName": "Të lutem, shkruaj një emër",
@@ -38036,6 +38137,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Trokit për të zbuluar",
     "supportLicenses": "Shiko licencat",
     "drinkingRules": "Rregullat e pirjes",
+    "losingTeamDrinks": "Ekipi humbës pi",
     "achievementTitle_minigame_explorer": "Eksplorues i minilojërave",
     "achievementDescription_minigame_explorer": "Luaj të 13 minilojërat nga galeria.",
     "achievementTitle_impostor_role_master": "Mjeshtër i të gjitha roleve",
@@ -38458,6 +38560,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Додирните да бисте открили",
     "supportLicenses": "Прикажи лиценце",
     "drinkingRules": "Правила пијења",
+    "losingTeamDrinks": "Екипа која изгуби пије",
     "achievementTitle_minigame_explorer": "Истраживач мини-игара",
     "achievementDescription_minigame_explorer": "Одиграј свих 13 мини-игара из галерије.",
     "achievementTitle_impostor_role_master": "Мајстор свих улога",
@@ -38877,6 +38980,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Dodirnite da biste otkrili",
     "supportLicenses": "Prikaži licence",
     "drinkingRules": "Pravila pijenja",
+    "losingTeamDrinks": "Ekipa koja izgubi pije",
     "achievementTitle_filthy_rich": "Bezobrazno bogat",
     "achievementDescription_filthy_rich": "Sakupi 1.000 poena na računu."
   },
@@ -39284,6 +39388,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Tryck för att visa",
     "supportLicenses": "Visa licenser",
     "drinkingRules": "Dryckesregler",
+    "losingTeamDrinks": "Det förlorande laget dricker",
     "achievementTitle_minigame_explorer": "Minispelsutforskare",
     "achievementDescription_minigame_explorer": "Spela alla 13 minispelen från galleriet.",
     "achievementTitle_impostor_role_master": "Mästare på alla roller",
@@ -39705,6 +39810,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Gusa ili kufichua",
     "supportLicenses": "Tazama leseni",
     "drinkingRules": "Kanuni za kunywa pombe",
+    "losingTeamDrinks": "Timu iliyoshindwa inakunywa",
     "achievementTitle_minigame_explorer": "Mvumbuzi wa michezo midogo",
     "achievementDescription_minigame_explorer": "Cheza michezo yote 13 midogo kutoka kwenye matunzio.",
     "achievementTitle_impostor_role_master": "Bingwa wa majukumu yote",
@@ -40135,6 +40241,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "வெளிப்படுத்த தட்டவும்",
     "supportLicenses": "உரிமங்களைப் பார்க்கவும்",
     "drinkingRules": "மது அருந்துவதற்கான விதிகள்",
+    "losingTeamDrinks": "தோற்ற அணி குடிக்கும்",
     "achievementTitle_minigame_explorer": "சிறு விளையாட்டு ஆய்வாளர்",
     "achievementDescription_minigame_explorer": "கேலரியிலிருந்து 13 சிறு விளையாட்டுகளையும் விளையாடுங்கள்.",
     "achievementTitle_impostor_role_master": "எல்லாப் பாத்திரங்களிலும் வல்லவர்",
@@ -40555,6 +40662,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "బహిర్గతం చేయడానికి నొక్కండి",
     "supportLicenses": "లైసెన్స్‌లను చూడండి",
     "drinkingRules": "మద్యం తాగే నియమాలు",
+    "losingTeamDrinks": "ఓడిన జట్టు తాగుతుంది",
     "achievementTitle_minigame_explorer": "మినీగేమ్ అన్వేషకుడు",
     "achievementDescription_minigame_explorer": "గ్యాలరీ నుంచి మొత్తం 13 మినీగేమ్‌లు ఆడండి.",
     "achievementTitle_impostor_role_master": "అన్ని పాత్రల్లో నిపుణుడు",
@@ -40977,7 +41085,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Кортро клик кунед, то онро ба таври хусусӣ ошкор созед.",
     "impostorTextTapToReveal": "Барои ошкор кардан клик кунед",
     "supportLicenses": "Дидани иҷозатномаҳо",
-    "drinkingRules": "Қоидаҳои нӯшидани машрубот"
+    "drinkingRules": "Қоидаҳои нӯшидани машрубот",
+    "losingTeamDrinks": "Дастаи мағлуб менӯшад"
   },
   "th": <String, Object>{
     "enterName": "กรุณาใส่ชื่อ",
@@ -41377,6 +41486,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "แตะเพื่อเปิดเผย",
     "supportLicenses": "ดูสัญญาอนุญาต",
     "drinkingRules": "กติกาการดื่ม",
+    "losingTeamDrinks": "ทีมที่แพ้ต้องดื่ม",
     "achievementTitle_minigame_explorer": "นักสำรวจมินิเกม",
     "achievementDescription_minigame_explorer": "เล่นมินิเกมทั้ง 13 เกมจากแกลเลอรี",
     "achievementTitle_impostor_role_master": "เซียนทุกบทบาท",
@@ -41773,7 +41883,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "ነቲ ካርድ ብምጥዋቕ ብብሕቲ ክትገልጾ።",
     "impostorTextTapToReveal": "ንምግላጽ ጠውቕ",
     "supportLicenses": "ፍቓዳት ርአ",
-    "drinkingRules": "ሕግታት ምስታይ መስተ"
+    "drinkingRules": "ሕግታት ምስታይ መስተ",
+    "losingTeamDrinks": "ዝተሳዕረት ጋንታ ትሰቲ"
   },
   "tk": <String, Object>{
     "enterName": "Ady giriz",
@@ -42177,7 +42288,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Şahsy maglumatlary açmak üçin karta basyň.",
     "impostorTextTapToReveal": "Açmak üçin basyň",
     "supportLicenses": "Ygtyýarnamalary gör",
-    "drinkingRules": "Spirtli içgi içmegiň düzgünleri"
+    "drinkingRules": "Spirtli içgi içmegiň düzgünleri",
+    "losingTeamDrinks": "Utulan topar içýär"
   },
   "tr": <String, Object>{
     "enterName": "Lütfen bir ad girin",
@@ -42592,7 +42704,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Tüm Rollerin Ustası",
     "achievementDescription_impostor_role_master": "Sahtekâr oyununda aynı oyuncuyla sivil, sahtekâr ve sızmacı olarak kazan.",
     "achievementTitle_filthy_rich": "Akıl almaz zenginlik",
-    "achievementDescription_filthy_rich": "Bakiyende aynı anda 1.000 puan biriktir."
+    "achievementDescription_filthy_rich": "Bakiyende aynı anda 1.000 puan biriktir.",
+    "losingTeamDrinks": "Kaybeden takım içer"
   },
   "uk": <String, Object>{
     "enterName": "Введіть ім'я",
@@ -43033,7 +43146,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "Майстер усіх ролей",
     "achievementDescription_impostor_role_master": "У «Самозванці» переможи тим самим гравцем у ролях цивільного, самозванця й таємного агента.",
     "achievementTitle_filthy_rich": "Казково багатий",
-    "achievementDescription_filthy_rich": "Накопич на рахунку 1 000 очок."
+    "achievementDescription_filthy_rich": "Накопич на рахунку 1 000 очок.",
+    "losingTeamDrinks": "Команда, яка програла, п’є"
   },
   "ur": <String, Object>{
     "enterName": "براہِ کرم ایک نام درج کریں",
@@ -43444,6 +43558,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "ظاہر کرنے کے لیے تھپتھپائیں۔",
     "supportLicenses": "لائسنس دیکھیں",
     "drinkingRules": "شراب پینے کے اصول",
+    "losingTeamDrinks": "ہارنے والی ٹیم پیتی ہے",
     "achievementTitle_minigame_explorer": "منی گیمز کا کھوجی",
     "achievementDescription_minigame_explorer": "گیلری سے تمام ۱۳ منی گیمز کھیلیں۔",
     "achievementTitle_impostor_role_master": "تمام کرداروں کا ماہر",
@@ -43867,7 +43982,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Tap the card to reveal it privately.",
     "impostorTextTapToReveal": "Ochish uchun bosing",
     "supportLicenses": "Litsenziyalarni ko‘rish",
-    "drinkingRules": "Spirtli ichimlik ichish qoidalari"
+    "drinkingRules": "Spirtli ichimlik ichish qoidalari",
+    "losingTeamDrinks": "Yutqazgan jamoa ichadi"
   },
   "vi": <String, Object>{
     "enterName": "Vui lòng nhập tên",
@@ -44278,6 +44394,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Nhấn để tiết lộ",
     "supportLicenses": "Xem giấy phép",
     "drinkingRules": "Luật uống rượu",
+    "losingTeamDrinks": "Đội thua uống",
     "achievementTitle_minigame_explorer": "Nhà thám hiểm trò chơi nhỏ",
     "achievementDescription_minigame_explorer": "Chơi đủ 13 trò chơi nhỏ từ thư viện.",
     "achievementTitle_impostor_role_master": "Bậc thầy mọi vai trò",
@@ -44692,7 +44809,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapCardPrivately": "Fọwọ ba kaadi lati fi han ni ikọkọ.",
     "impostorTextTapToReveal": "Fọwọ ba lati ṣafihan",
     "supportLicenses": "Wo àwọn ìwé-àṣẹ",
-    "drinkingRules": "Àwọn òfin mímu ọtí"
+    "drinkingRules": "Àwọn òfin mímu ọtí",
+    "losingTeamDrinks": "Ẹgbẹ́ tó pàdánù yóò mu"
   },
   "yue": <String, Object>{
     "enterName": "請輸入名",
@@ -45077,6 +45195,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "㩒一下就可以顯示",
     "supportLicenses": "查看授權條款",
     "drinkingRules": "飲酒規則",
+    "losingTeamDrinks": "輸咗嗰隊要飲",
     "achievementTitle_minigame_explorer": "小遊戲探險家",
     "achievementDescription_minigame_explorer": "喺遊戲庫玩齊13款小遊戲。",
     "achievementTitle_impostor_role_master": "全角色高手",
@@ -45494,7 +45613,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextHideBeforePass": "Cangz baiz gonq hawj denva bae.",
     "impostorTextTapCardPrivately": "Diemj baiz daeuj yawj gag.",
     "supportLicenses": "Yawj cingjcanq",
-    "drinkingRules": "Gvejdingh gwn laeuj"
+    "drinkingRules": "Gvejdingh gwn laeuj",
+    "losingTeamDrinks": "Duivuj su gwn laeuj"
   },
   "zh": <String, Object>{
     "enterName": "请输入姓名",
@@ -45883,7 +46003,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "全角色大师",
     "achievementDescription_impostor_role_master": "在冒牌者游戏中，用同一位玩家分别以平民、冒牌者和潜伏者的身份获胜。",
     "achievementTitle_filthy_rich": "富得流油",
-    "achievementDescription_filthy_rich": "将可用积分攒到1,000分。"
+    "achievementDescription_filthy_rich": "将可用积分攒到1,000分。",
+    "losingTeamDrinks": "输掉的队伍喝酒"
   },
   "zh_Hant": <String, Object>{
     "enterName": "請輸入姓名",
@@ -46247,7 +46368,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_impostor_role_master": "全角色大師",
     "achievementDescription_impostor_role_master": "在冒牌者遊戲中，用同一位玩家分別以平民、冒牌者和潛伏者的身分獲勝。",
     "achievementTitle_filthy_rich": "富得流油",
-    "achievementDescription_filthy_rich": "將可用點數存到 1,000 點。"
+    "achievementDescription_filthy_rich": "將可用點數存到 1,000 點。",
+    "losingTeamDrinks": "輸掉的隊伍喝酒"
   },
   "zu": <String, Object>{
     "enterName": "Sicela ufake igama",
@@ -46669,6 +46791,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextTapToReveal": "Thepha ukuze uveze",
     "supportLicenses": "Buka amalayisensi",
     "drinkingRules": "Imithetho yokuphuza utshwala",
+    "losingTeamDrinks": "Iqembu elihluliwe liyaphuza",
     "achievementTitle_minigame_explorer": "Umhloli wemidlalo emincane",
     "achievementDescription_minigame_explorer": "Dlala yonke imidlalo emincane engu-13 egalari.",
     "achievementTitle_impostor_role_master": "Ingcweti yazo zonke izindima",

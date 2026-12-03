@@ -570,6 +570,7 @@
   "supportLicenses": "Se licenser",
   "frikiQuestionPenalty": "Den, der ikke kan komme på noget nyt eller gentager noget, bunder glasset",
   "drinkingRules": "Drikkeregler",
+  "losingTeamDrinks": "Det tabende hold drikker",
   "achievementTitle_minigame_explorer": "Minispilsudforsker",
   "achievementDescription_minigame_explorer": "Spil alle 13 minispil fra galleriet.",
   "achievementTitle_impostor_role_master": "Mester i alle roller",

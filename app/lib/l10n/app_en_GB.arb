@@ -2,5 +2,6 @@
   "@@locale": "en_GB",
   "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
   "supportLicenses": "View licences",
-  "drinkingRules": "Drinking rules"
+  "drinkingRules": "Drinking rules",
+  "losingTeamDrinks": "The losing team drinks"
 }

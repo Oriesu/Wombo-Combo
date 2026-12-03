@@ -570,6 +570,7 @@
   "supportLicenses": "Vis lisenser",
   "frikiQuestionPenalty": "Den som ikke kommer på noe nytt eller gjentar noe som allerede er sagt, tømmer glasset",
   "drinkingRules": "Drikkeregler",
+  "losingTeamDrinks": "Laget som taper, drikker",
   "achievementTitle_minigame_explorer": "Minispillutforsker",
   "achievementDescription_minigame_explorer": "Spill alle de 13 minispillene fra galleriet.",
   "achievementTitle_impostor_role_master": "Mester i alle roller",

@@ -569,5 +569,6 @@
   "supportLicenses": "جوازونه وګورئ",
   "frikiQuestionPenalty_ps_AF": "څوک چې ونه پوهېږي یا تکرار وکړي، خپل ګیلاس دې خلاص کړي",
   "frikiQuestionPenalty_ps_PK": "څوک چې نوی ځواب ور نه کړي یا تکرار یې کړي، خپل ګیلاس دې ختم کړي.",
-  "drinkingRules": "د شرابو څښلو اصول"
+  "drinkingRules": "د شرابو څښلو اصول",
+  "losingTeamDrinks": "بایلونکې لوبډله څښي"
 }
