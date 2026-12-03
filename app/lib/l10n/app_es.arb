@@ -596,6 +596,7 @@
   "achievementTitle_filthy_rich": "Asquerosamente rico",
   "achievementDescription_filthy_rich": "Acumula 1.000 puntos de saldo.",
   "rewardShop_title": "Tienda de recompensas",
+  "rewardShop_buy": "Comprar",
   "rewardShop_nextRefresh": "Se actualiza en {time}",
   "rewardShop_manualIcons": "Elegir iconos de jugadores",
   "rewardShop_fortuneWheel": "Ruleta de la Fortuna",

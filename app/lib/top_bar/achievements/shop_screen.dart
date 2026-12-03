@@ -1,17 +1,16 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
 
 import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_service.dart';
 import '../../achievements/reward_shop.dart';
+import '../../common/app_accessibility.dart';
 import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/screen_components.dart';
 import '../../common/webp_icon.dart';
 import '../../common/player/avatar_image.dart';
-import '../../common/player/player_provider.dart';
 import '../../l10n/l10n.dart';
 
 Future<void> openRewardShop(BuildContext context) => Navigator.of(context).push(gameScreenRoute((_) => const _ShopScreen()));
@@ -69,18 +68,87 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     super.dispose();
   }
 
-  Future<void> _buy(String id) async {
-    try {
-      await service.purchase(id);
-      if (mounted && _selection != null && !DateTime.now().isBefore(_selection!.expiresAt)) await _refresh();
-    } catch (_) {
-      if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.l10n.achievementsLoadError)));
-    }
+  void _showOffer(String id, int? balance) {
+    final mechanic = RewardShop.mechanics.containsKey(id);
+    final price = RewardShop.price(id);
+    final label = _label(id);
+    var purchasing = false;
+    var purchaseFailed = false;
+    showGameOverlay(context, pageBuilder: (context, _, __) => StatefulBuilder(
+      builder: (context, setDialogState) {
+        final ink = AppEventPalette.headingColor;
+        final gap = LayoutMetrics.byWidth(context, 16);
+        final previewSize = LayoutMetrics.byWidth(context, 160);
+        final seasonal = AppEventPalette.isSeasonal;
+        return Dialog(
+          key: const ValueKey('shop-offer'),
+          backgroundColor: Colors.transparent,
+          child: Container(
+            constraints: const BoxConstraints(maxWidth: 340),
+            decoration: gameOverlayDecoration(context),
+            child: SingleChildScrollView(
+              padding: EdgeInsets.all(gap),
+              child: Column(mainAxisSize: MainAxisSize.min, children: [
+                Text(label, textAlign: TextAlign.center, style: TextStyle(
+                  color: ink, fontSize: LayoutMetrics.font(context, 20), fontWeight: FontWeight.w700)),
+                SizedBox(height: gap),
+                if (mechanic && !AppAccessibility.reduceMotion(context))
+                  Image.asset('assets/ruletas/fortune_wheel_preview.gif',
+                    width: previewSize, height: previewSize, excludeFromSemantics: true)
+                else
+                  _symbol(context, id, previewSize),
+                SizedBox(height: gap),
+                _price(context, price, ink),
+                SizedBox(height: gap),
+                ElevatedButton(
+                  key: const ValueKey('shop-buy'),
+                  onPressed: purchasing || balance == null || balance < price ? null : () async {
+                    setDialogState(() { purchasing = true; purchaseFailed = false; });
+                    try {
+                      await service.purchase(id);
+                      if (mounted && _selection != null && !DateTime.now().isBefore(_selection!.expiresAt)) await _refresh();
+                      if (!context.mounted) return;
+                      if (service.owns(id)) {
+                        Navigator.of(context).pop();
+                        return;
+                      }
+                    } catch (_) {
+                      if (!context.mounted) return;
+                    }
+                    setDialogState(() { purchasing = false; purchaseFailed = true; });
+                  },
+                  style: ElevatedButton.styleFrom(
+                    minimumSize: const Size(120, 48),
+                    backgroundColor: seasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
+                    foregroundColor: seasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
+                    shape: const RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius)
+                  ),
+                  child: Text(context.l10n.shopText('buy'))
+                ),
+                if (purchaseFailed)
+                  Text(context.l10n.achievementsLoadError, textAlign: TextAlign.center, style: TextStyle(color: ink))
+              ])
+            )
+          )
+        );
+      }
+    ));
   }
+
+  String _label(String id) => RewardShop.drinks.contains(id) ? id.replaceAll('-', ' ') : context.l10n.shopText(id);
+
+  Widget _symbol(BuildContext context, String id, double size) => id == RewardShop.wheel
+      ? WebpIcon('ui_dharmachakra.webp', size: size, color: AppEventPalette.topBarIcon(context))
+      : avatarImage(RewardShop.image(id), height: size, excludeFromSemantics: true);
+
+  Widget _price(BuildContext context, int price, Color color) => Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+    Image.asset('assets/memory/diamond.webp', width: LayoutMetrics.icon(context, 17), excludeFromSemantics: true),
+    SizedBox(width: LayoutMetrics.byWidth(context, 4)),
+    Text('$price', style: TextStyle(color: color, fontSize: LayoutMetrics.font(context, 15)))
+  ]);
 
   @override
   Widget build(BuildContext context) {
-    final players = context.watch<PlayersProvider?>()?.players ?? const <String>[];
     return ListenableBuilder(
       listenable: Listenable.merge([service, AppEventThemeController.instance]),
       builder: (context, _) => FutureBuilder<AchievementRewards>(
@@ -105,52 +173,14 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
               ])),
               if (_selection != null) _countdown(context, _selection!.expiresAt, ink, gap),
               Expanded(child: ListView(padding: LayoutMetrics.outerInsets(context, bottom: gap * 2), children: [
-                if (mechanics.isNotEmpty) _row(mechanics, balance, gap, columns: mechanics.length),
+                if (mechanics.isNotEmpty) _row(mechanics, balance, gap, columns: 3),
                 if (_loadError || snapshot.hasError)
                   TextButton(onPressed: () { service.refreshRewards(); _refresh(); }, child: Text(context.l10n.achievementsRefreshProgress))
                 else if (offers == null) const Center(child: CircularProgressIndicator())
                 else ...[
                   for (var i = 0; i < offers.length; i += 3)
                     _row(offers.skip(i).take(3).toList(), balance, gap, columns: 3)
-                ],
-                if (service.owns(RewardShop.manual))
-                  for (final player in players)
-                    ListTile(
-                      textColor: ink, iconColor: ink, title: Text(player),
-                      trailing: DropdownButton<String>(
-                        iconEnabledColor: ink,
-                        value: service.ownedImages.firstWhere((id) => RewardShop.image(id) == service.imageFor(player, players.indexOf(player))),
-                        items: [
-                          for (final id in service.ownedImages)
-                            DropdownMenuItem(value: id, child: avatarImage(RewardShop.image(id), width: 32, height: 32))
-                        ],
-                        onChanged: (id) {
-                          if (id != null) service.selectIcon(player, id);
-                        }
-                      )
-                    ),
-                if (service.owns(RewardShop.links) && players.length >= 2)
-                  ListTile(
-                    textColor: ink, iconColor: ink,
-                    title: Text(context.l10n.shopText(RewardShop.links)),
-                    subtitle: Text(service.linkedPlayers.join(' + ')),
-                    trailing: IconButton(icon: const Icon(Icons.link_off), onPressed: () => service.linkPlayers([])),
-                    onTap: () async {
-                      Future<String?> pick(List<String> names) => showDialog<String>(
-                        context: context,
-                        builder: (context) => SimpleDialog(
-                          title: Text(context.l10n.shopText(RewardShop.links)),
-                          children: [
-                            for (final name in names) SimpleDialogOption(onPressed: () => Navigator.pop(context, name), child: Text(name))
-                          ]
-                        )
-                      );
-                      final first = await pick(players);
-                      if (first == null || !context.mounted) return;
-                      final second = await pick(players.where((p) => p != first).toList());
-                      if (second != null) await service.linkPlayers([first, second]);
-                    }
-                  )
+                ]
               ]))
             ])
           ))));
@@ -191,17 +221,11 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     final enabled = balance != null && balance >= price;
     final ink = AppEventPalette.headingColor;
     final radius = BorderRadius.circular(LayoutMetrics.byWidth(context, 12));
-    final label = RewardShop.drinks.contains(id) ? id.replaceAll('-', ' ') : context.l10n.shopText(id);
-    final onTap = enabled ? () => _buy(id) : null;
+    final label = _label(id);
+    void onTap() => _showOffer(id, balance);
     final padding = LayoutMetrics.byWidth(context, 8);
-    final symbolSize = height * (mechanic ? 0.35 : 0.66);
-    final symbol = switch (id) {
-      RewardShop.wheel => WebpIcon('ui_dharmachakra.webp', size: symbolSize, color: AppEventPalette.topBarIcon(context)),
-      RewardShop.manual => Icon(Icons.face, size: symbolSize, color: ink),
-      RewardShop.links => Icon(Icons.link, size: symbolSize, color: ink),
-      _ => avatarImage(RewardShop.image(id), height: symbolSize)
-    };
-    return Semantics(label: '$label · $price ${context.l10n.versusText("precisionPoints")}', button: true, enabled: enabled, onTap: onTap,
+    final symbol = _symbol(context, id, height * (mechanic ? 0.35 : 0.66));
+    return Semantics(label: '$label · $price ${context.l10n.versusText("precisionPoints")}', button: true, onTap: onTap,
       child: ExcludeSemantics(child: Material(color: Colors.transparent, child: InkWell(
         key: ValueKey('shop-$id'), onTap: onTap, borderRadius: radius,
         child: Column(children: [
@@ -217,11 +241,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                   style: TextStyle(color: ink, fontSize: LayoutMetrics.font(context, 14), fontWeight: FontWeight.w600))))
               ]
             ])),
-          Padding(padding: EdgeInsets.only(top: padding / 2), child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-            Image.asset('assets/memory/diamond.webp', width: LayoutMetrics.icon(context, 17)),
-            SizedBox(width: padding / 2),
-            Text('$price', style: TextStyle(color: enabled ? ink : ink.withValues(alpha: 0.65), fontSize: LayoutMetrics.font(context, 15)))
-          ]))
+          Padding(padding: EdgeInsets.only(top: padding / 2), child: _price(context, price, enabled ? ink : ink.withValues(alpha: 0.65)))
         ])
       )))
     );
