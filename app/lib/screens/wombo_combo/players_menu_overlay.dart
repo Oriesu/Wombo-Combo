@@ -1,7 +1,6 @@
 import '../../common/player/player_provider.dart';
 import 'package:flutter/material.dart';
-import '../../common/player/player_name.dart';
-import '../../common/player/player_link_tag.dart';
+import '../../common/player/player_tag.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/event_theme.dart';
@@ -263,11 +262,15 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                                 child: Wrap(
                                   spacing: 8,
                                   runSpacing: 8,
-                                  children: widget.players.asMap().entries.map((entry) {
-                                    final index = entry.key;
-                                    final player = entry.value;
-                                    return _buildPlayerTag(index, player);
-                                  }).toList()
+                                  children: [
+                                    for (final (index, player) in widget.players.indexed)
+                                      PlayerTag(
+                                        key: ValueKey(player),
+                                        playerName: player,
+                                        players: widget.players,
+                                        onRemove: widget.players.length > 2 ? () => widget.onRemovePlayer(index) : null
+                                      )
+                                  ]
                                 )
                               )
                               )
@@ -328,63 +331,6 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
     );
   }
 
-  Widget _buildPlayerTag(int index, String playerName) {
-    final metrics = OverlayLayoutMetrics(MediaQuery.sizeOf(context));
-    return PlayerLinkTag(name: playerName, builder: (linkedBackground, linkedForeground) => Container(
-      constraints: BoxConstraints(maxWidth: metrics.dialogWidth() * 0.88),
-      padding: EdgeInsets.symmetric(horizontal: metrics.padding(12), vertical: metrics.gap(10)),
-      decoration: BoxDecoration(
-        color: linkedBackground ?? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-            ? AppEventPalette.panelColor
-            : (AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.1))),
-        borderRadius: BorderRadius.circular(8),
-        border: AppEventPalette.isSeasonal ? Border.all(color: AppEventPalette.border(context)) : null
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Flexible(child: PlayerName(playerName, players: widget.players, maxLines: 1, overflow: TextOverflow.ellipsis,
-            style: TextStyle(color: linkedForeground ??
-                (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.festiveNeutral),
-                fontWeight: FontWeight.w500, fontSize: LayoutMetrics.font(context, 14)))),
-
-          if (widget.players.length > 2) ...[
-            SizedBox(width: metrics.padding(10)),
-            AccessibleTapTarget(
-              label: '${MaterialLocalizations.of(context).deleteButtonTooltip}: $playerName',
-              onTap: () {
-                AppAudioController.instance.playTick();
-                _removePlayer(index);
-              },
-              child: ElevatedButton(
-              onPressed: () {
-                AppAudioController.instance.playTick();
-                _removePlayer(index);
-              },
-              style: ElevatedButton.styleFrom(
-                backgroundColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetFill
-                  : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.primary(context)
-                    : (AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor : Colors.transparent)),
-                foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground
-                    : AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                    ? AppEventPalette.lightPrimaryText
-                    : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF6B6B)),
-                padding: EdgeInsets.all(metrics.padding(4)),
-                minimumSize: Size(metrics.buttonHeight * 0.8, metrics.buttonHeight * 0.8),
-                shape: CircleBorder(side: AppEventPalette.isSeasonal
-                  ? BorderSide(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetBorder : AppEventPalette.border(context))
-                  : BorderSide.none)
-              ),
-              child: Icon(Icons.close, size: metrics.icon(16))
-              )
-            )
-          ]
-        ]
-      )
-    ));
-  }
-
   void _addPlayer() {
     final name = _localTextController.text.trim();
     if (name.isEmpty) {
@@ -408,10 +354,6 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
     widget.newPlayerNameController.clear();
 
     _textFieldFocusNode.requestFocus();
-  }
-
-  void _removePlayer(int index) {
-    widget.onRemovePlayer(index);
   }
 
   void _showSnackBar(String message) {
