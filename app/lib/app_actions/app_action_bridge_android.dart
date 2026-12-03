@@ -1,4 +1,5 @@
 import 'package:flutter/services.dart';
+import 'package:flutter/foundation.dart';
 
 abstract final class AppActionBridge {
   static const MethodChannel _channel = MethodChannel('com.javiersanchez.wombo_combo/app_actions');
@@ -6,7 +7,8 @@ abstract final class AppActionBridge {
   static Future<String?> takeInitialFeature() async {
     try {
       return await _channel.invokeMethod<String>('takeInitialFeature');
-    } catch (_) {
+    } catch (error, stack) {
+      debugPrint('[WCPlayUpdate] initial shortcut channel failed type=${error.runtimeType}\n$stack');
       return null;
     }
   }
