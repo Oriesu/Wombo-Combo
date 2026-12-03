@@ -23,10 +23,9 @@ class PlayerTag extends StatelessWidget {
     return PlayerLinkTag(name: playerName, builder: (linkedBackground, linkedForeground) => Container(
       padding: EdgeInsets.symmetric(horizontal: LayoutMetrics.screenW(context, 12), vertical: LayoutMetrics.screenH(context, 8)),
       decoration: BoxDecoration(
-        gradient: linkedBackground,
-        color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+        color: linkedBackground ?? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
             ? AppEventPalette.gridCardColor
-            : (AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.1)),
+            : (AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.1))),
         borderRadius: BorderRadius.circular(LayoutMetrics.screenW(context, 8)),
         border: AppEventPalette.isSeasonal ? Border.all(color: AppEventPalette.gridBorder(context)) : null
       ),

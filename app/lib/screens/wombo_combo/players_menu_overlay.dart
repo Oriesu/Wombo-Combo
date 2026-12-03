@@ -334,10 +334,9 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
       constraints: BoxConstraints(maxWidth: metrics.dialogWidth() * 0.88),
       padding: EdgeInsets.symmetric(horizontal: metrics.padding(12), vertical: metrics.gap(10)),
       decoration: BoxDecoration(
-        gradient: linkedBackground,
-        color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+        color: linkedBackground ?? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
             ? AppEventPalette.panelColor
-            : (AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.1)),
+            : (AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.1))),
         borderRadius: BorderRadius.circular(8),
         border: AppEventPalette.isSeasonal ? Border.all(color: AppEventPalette.border(context)) : null
       ),
