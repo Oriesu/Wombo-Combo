@@ -1,3 +1,4 @@
+import '../../common/player/linked_player_draw.dart';
 import '../../achievements/achievement_service.dart';
 import 'dart:async';
 import 'dart:math';
@@ -52,6 +53,8 @@ class PromptUtils {
     int currentPlayerIndex = 0,
     bool excludeCurrentPlayer = false,
     bool processPlaceholders = false,
+    bool hasTurnPlayer = true,
+    Random? random,
     VersusChallenge? versusChallenge
   }) {
     if (!processPlaceholders) {
@@ -60,25 +63,28 @@ class PromptUtils {
 
     final numberCount = '####'.allMatches(text).length;
     final playerCount = '----'.allMatches(text).length;
-    final random = Random();
+    final generator = random ?? Random();
 
     final numberBindings = <int>[
-      for (int i = 0; i < numberCount; i++) random.nextInt(9) + 2
+      for (int i = 0; i < numberCount; i++) generator.nextInt(9) + 2
     ];
 
     final availablePlayers = getAvailablePlayers(
       players,
       currentPlayerIndex: currentPlayerIndex,
       excludeCurrentPlayer: excludeCurrentPlayer
-    )..shuffle(random);
-
+    );
     final pair = AchievementService.instance.linkedPlayers;
-    if (playerCount >= 2 && pair.length == 2 && availablePlayers.contains(pair[0]) &&
-        availablePlayers.contains(pair[1]) && random.nextBool()) {
-      availablePlayers.removeWhere(pair.contains);
-      availablePlayers.insertAll(0, random.nextBool() ? pair : pair.reversed);
+    final turnPlayer = hasTurnPlayer && currentPlayerIndex >= 0 && currentPlayerIndex < players.length
+        ? players[currentPlayerIndex] : null;
+    final playerBindings = <String>[];
+    var anchor = turnPlayer;
+    while (playerBindings.length < playerCount && availablePlayers.isNotEmpty) {
+      final picked = LinkedPlayerDraw.pick(availablePlayers, generator, nameOf: (player) => player, pair: pair, anchor: anchor);
+      availablePlayers.remove(picked);
+      playerBindings.add(picked);
+      if (pair.contains(picked)) anchor = picked;
     }
-    final playerBindings = availablePlayers.take(playerCount).toList(growable: false);
 
     return PromptSelection(poolKey: poolKey, index: index, playerBindings: playerBindings, numberBindings: numberBindings,
       versusChallenge: versusChallenge);
@@ -270,6 +276,7 @@ class PromptGameLogic {
       bool resolveTeamVersus = false,
       bool Function(String text)? isSelectable
     }) async {
+      final turnIndex = advancePlayer && players.isNotEmpty ? (_currentPlayerIndex + 1) % players.length : _currentPlayerIndex;
       final source = sources[sourceKey]?.call() ?? const <String>[];
       final currentIndex = _currentSelection?.poolKey == poolKey ? _currentSelection?.index : null;
 
@@ -281,7 +288,7 @@ class PromptGameLogic {
           final text = source[index];
           if (isSelectable != null && !isSelectable(text)) return false;
           if (!processPlaceholders) return true;
-          return PromptUtils.canProcessText(text, players, currentPlayerIndex: _currentPlayerIndex, excludeCurrentPlayer: excludeCurrentPlayer);
+          return PromptUtils.canProcessText(text, players, currentPlayerIndex: turnIndex, excludeCurrentPlayer: excludeCurrentPlayer);
         }
       );
 
@@ -306,9 +313,10 @@ class PromptGameLogic {
         index: contentIndex,
         text: source[contentIndex],
         players: players,
-        currentPlayerIndex: _currentPlayerIndex,
+        currentPlayerIndex: turnIndex,
         excludeCurrentPlayer: excludeCurrentPlayer,
         processPlaceholders: processPlaceholders,
+        hasTurnPlayer: !resolveTeamVersus,
         versusChallenge: versusChallenge
       );
       _showContent = true;

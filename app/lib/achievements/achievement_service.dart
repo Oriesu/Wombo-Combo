@@ -65,11 +65,21 @@ class AchievementService extends ChangeNotifier {
       rethrow;
     }
   });
-  List<String> get linkedPlayers => _prefs?.getStringList('reward_linked_players') ?? [];
+  static const _linkedPlayersKey = 'reward_linked_players';
+
+  List<String> get linkedPlayers {
+    final pair = _prefs?.getStringList(_linkedPlayersKey);
+    return owns(RewardShop.links) && pair != null && pair.length == 2 && pair[0] != pair[1] ? pair : const <String>[];
+  }
+
   Future<void> linkPlayers(List<String> pair) => _enqueue(() async {
     await _ensureInitialized();
-    if (owns(RewardShop.links) && (pair.isEmpty || pair.toSet().length == 2 && pair.length == 2)) {
-      await _prefs!.setStringList('reward_linked_players', pair);
+    if (!owns(RewardShop.links) || (pair.isNotEmpty && (pair.length != 2 || pair[0] == pair[1]))) return;
+    try {
+      if (!await _prefs!.setStringList(_linkedPlayersKey, pair)) throw StateError('Could not save linked players');
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
     }
   });
 

@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -10,6 +12,7 @@ import 'package:wombo_combo_test_target/achievements/achievement_visibility.dart
 import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/common/player/player_name.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_logic.dart';
 import 'package:wombo_combo_test_target/top_bar/achievements/achievement_overlay.dart';
 import 'package:wombo_combo_test_target/top_bar/fortune_wheel/fortune_wheel_overlay.dart';
 
@@ -41,7 +44,7 @@ void main() {
     expect(RewardShop.available('pumpkin', DateTime(2026, 10, 31)), isTrue);
     expect(RewardShop.available('bunny', DateTime(2026, 4, 5)), isTrue);
     expect(RewardShop.mechanics.values, [100, 150, 200]);
-    expect(RewardShop.purchasableMechanics, {RewardShop.manual, RewardShop.wheel});
+    expect(RewardShop.purchasableMechanics, {RewardShop.manual, RewardShop.wheel, RewardShop.links});
   });
 
   test('shop rotation keeps offers until the next 24 hour boundary including seasonal changes', () {
@@ -150,8 +153,8 @@ void main() {
     final buy = find.byKey(const ValueKey('shop-buy'));
     await tester.tap(linksCard);
     await tester.pumpAndSettle();
-    expect(find.descendant(of: overlay, matching: find.text('Coming soon')), findsOneWidget);
-    expect(tester.widget<ElevatedButton>(buy).onPressed, isNull);
+    expect(find.descendant(of: overlay, matching: find.text('200')), findsOneWidget);
+    expect(tester.widget<ElevatedButton>(buy).onPressed, isNotNull);
     await tester.tapAt(const Offset(12, 12));
     await tester.pumpAndSettle();
     await tester.tap(imageCard);
@@ -200,8 +203,11 @@ void main() {
     await tester.tap(buy);
     await tester.pumpAndSettle();
     expect(service.owns(RewardShop.manual), isTrue);
-    await service.purchase(RewardShop.links);
-    expect(service.owns(RewardShop.links), isFalse);
+    await tester.tap(linksCard);
+    await tester.pumpAndSettle();
+    await tester.tap(buy);
+    await tester.pumpAndSettle();
+    expect(service.owns(RewardShop.links), isTrue);
     await tester.pageBack();
     await tester.pumpAndSettle();
     await tester.tap(find.byIcon(Icons.arrow_back));
@@ -214,9 +220,29 @@ void main() {
     final grid = tester.widget<GridView>(find.byKey(const ValueKey('player-avatar-grid')));
     expect((grid.gridDelegate as SliverGridDelegateWithFixedCrossAxisCount).crossAxisCount, 2);
     expect(find.descendant(of: selector, matching: find.text('Ana')), findsOneWidget);
+    final link = find.byKey(const ValueKey('linked-player-select'));
+    await tester.tap(link);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Bea').last);
+    await tester.pumpAndSettle();
+    expect(service.linkedPlayers, ['Ana', 'Bea']);
+
+    const names = ['Ana', 'Bea', 'Leo', 'Mila', 'Nora'];
+    final random = Random(23);
+    final currentTurn = List.generate(1200, (_) => PromptUtils.createSelection(
+      poolKey: 'test', index: 0, text: '----', players: names, excludeCurrentPlayer: true, processPlaceholders: true, random: random
+    ).playerBindings.single);
+    expect(currentTurn, isNot(contains('Ana')));
+    expect(currentTurn.where((name) => name == 'Bea').length, greaterThanOrEqualTo(600));
+    final followUps = List.generate(2000, (_) => PromptUtils.createSelection(
+      poolKey: 'test', index: 0, text: '---- / ----', players: names, hasTurnPlayer: false, processPlaceholders: true, random: random
+    ).playerBindings).where((draw) => draw.first == 'Ana').toList();
+    expect(followUps.length, greaterThan(250));
+    expect(followUps.where((draw) => draw.last == 'Bea').length, greaterThanOrEqualTo(followUps.length / 2));
+
     await tester.tap(find.byIcon(Icons.arrow_right));
     await tester.pumpAndSettle();
-    expect(find.descendant(of: selector, matching: find.text('Bea')), findsOneWidget);
+    expect(tester.widget<DropdownButton<String>>(link).value, 'Ana');
     await tester.tap(find.byKey(const ValueKey('player-avatar-soda')));
     await tester.pumpAndSettle();
     expect(prefs.getString('avatar:Bea'), 'soda');
@@ -224,6 +250,9 @@ void main() {
     expect(prefs.getString('avatar:Ana'), isNull);
     await tester.tap(find.byIcon(Icons.arrow_left));
     await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('linked-player-clear')));
+    await tester.pumpAndSettle();
+    expect(service.linkedPlayers, isEmpty);
     await tester.tap(find.byKey(const ValueKey('player-avatar-glass')));
     await tester.pumpAndSettle();
     await tester.tapAt(const Offset(12, 12));

@@ -8,6 +8,7 @@ import '../../top_bar/achievements/shop_screen.dart';
 import '../event_theme.dart';
 import '../screen_components.dart';
 import 'avatar_image.dart';
+import 'linked_player_draw.dart';
 import 'player_provider.dart';
 
 class PlayerAvatarTarget extends StatelessWidget {
@@ -61,11 +62,11 @@ class _PlayerAvatarSelectorState extends State<_PlayerAvatarSelector> {
 
   void _move(int step) => setState(() => _index = (_index + step) % widget.players.length);
 
-  Future<void> _select(String player, String id) async {
+  Future<void> _save(Future<void> Function() change) async {
     if (_saving) return;
     setState(() => _saving = true);
     try {
-      await _service.selectIcon(player, id);
+      await change();
     } catch (_) {
       if (mounted) ScaffoldMessenger.maybeOf(context)?.showSnackBar(SnackBar(content: Text(context.l10n.achievementsLoadError)));
     } finally {
@@ -80,6 +81,8 @@ class _PlayerAvatarSelectorState extends State<_PlayerAvatarSelector> {
       final player = widget.players[_index];
       final canMove = !_saving && widget.players.length > 1;
       final canEdit = _service.owns(RewardShop.manual);
+      final canLink = _service.owns(RewardShop.links) && widget.players.length > 1;
+      final partner = LinkedPlayerDraw.partnerOf(player, _service.linkedPlayers);
       final icons = _service.ownedImages;
       final activeImage = _service.imageFor(player, _index);
       final accent = AppEventPalette.overlayAccent(context);
@@ -104,6 +107,26 @@ class _PlayerAvatarSelectorState extends State<_PlayerAvatarSelector> {
               IconButton(tooltip: context.l10n.next, color: accent, icon: const Icon(Icons.arrow_right),
                 onPressed: canMove ? () => _move(1) : null)
             ]),
+            if (canLink)
+              Row(children: [
+                Expanded(child: DropdownButton<String>(
+                  key: const ValueKey('linked-player-select'),
+                  isExpanded: true,
+                  value: widget.players.contains(partner) ? partner : null,
+                  hint: Text(context.l10n.shopText(RewardShop.links), overflow: TextOverflow.ellipsis),
+                  items: [
+                    for (final other in widget.players)
+                      if (other != player) DropdownMenuItem(value: other, child: Text(other, overflow: TextOverflow.ellipsis))
+                  ],
+                  onChanged: _saving ? null : (other) {
+                    if (other != null) _save(() => _service.linkPlayers([player, other]));
+                  }
+                )),
+                if (partner != null)
+                  IconButton(key: const ValueKey('linked-player-clear'), icon: const Icon(Icons.link_off), color: accent,
+                    tooltip: MaterialLocalizations.of(context).deleteButtonTooltip,
+                    onPressed: _saving ? null : () => _save(() => _service.linkPlayers([])))
+              ]),
             const SizedBox(height: 10),
             Flexible(child: GridView.builder(
               key: const ValueKey('player-avatar-grid'),
@@ -115,7 +138,7 @@ class _PlayerAvatarSelectorState extends State<_PlayerAvatarSelector> {
                 final path = RewardShop.image(id);
                 final selected = path == activeImage;
                 final label = RewardShop.drinks.contains(id) ? id.replaceAll('-', ' ') : context.l10n.shopText(id);
-                void select() => _select(player, id);
+                void select() => _save(() => _service.selectIcon(player, id));
                 final onTap = canEdit && !_saving && !selected ? select : null;
                 return Semantics(label: label, button: true, selected: selected, enabled: onTap != null, onTap: onTap,
                   excludeSemantics: true,
