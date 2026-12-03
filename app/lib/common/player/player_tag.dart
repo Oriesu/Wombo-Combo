@@ -9,17 +9,20 @@ import '../event_theme.dart';
 import '../../top_bar/audio/app_audio_controller.dart';
 
 class PlayerTag extends StatelessWidget {
-  final VoidCallback onRemove;
+  final VoidCallback? onRemove;
+  final List<String>? players;
   final String playerName;
 
   const PlayerTag({
     super.key,
-    required this.onRemove,
-    required this.playerName
+    required this.playerName,
+    this.onRemove,
+    this.players
   });
 
   @override
   Widget build(BuildContext context) {
+    final remove = onRemove;
     return PlayerLinkTag(name: playerName, builder: (linkedBackground, linkedForeground) => Container(
       padding: EdgeInsets.symmetric(horizontal: LayoutMetrics.screenW(context, 12), vertical: LayoutMetrics.screenH(context, 8)),
       decoration: BoxDecoration(
@@ -32,80 +35,82 @@ class PlayerTag extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Flexible(child: PlayerName(playerName, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(
+          Flexible(child: PlayerName(playerName, players: players, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(
             color: linkedForeground ?? (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.headingColor),
             fontWeight: FontWeight.w500,
             fontSize: LayoutMetrics.font(context, 14)
           ))),
-          SizedBox(width: LayoutMetrics.screenW(context, 8)),
-          // Identificador estable para automatizar las capturas en debug.
-          // En release se mantiene intacta la accesibilidad anterior.
-          if (kDebugMode && debugPlayerMarkers)
-            Semantics(
-              label: 'wombo.debug.remove:$playerName',
-              button: true,
-              onTap: () {
-                AppAudioController.instance.playTick();
-                onRemove();
-              },
-              child: ExcludeSemantics(
-                child: GestureDetector(
-                  onTap: () {
-                    AppAudioController.instance.playTick();
-                    onRemove();
-                  },
-                  child: Container(
-                    width: LayoutMetrics.screenW(context, 20),
-                    height: LayoutMetrics.screenH(context, 20),
-                    decoration: BoxDecoration(
-                      color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                        ? AppEventPalette.primary(context)
-                        : (AppEventPalette.christmasDarkStyled ? AppEventPalette.darkChristmasGreen : Colors.transparent),
-                      shape: BoxShape.circle,
-                      border: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                        ? Border.all(color: Colors.white)
-                        : (AppEventPalette.christmasDarkStyled ? Border.all(color: AppEventPalette.lightChristmasRed) : null)
-                    ),
-                    child: Icon(
-                      Icons.close,
-                      size: LayoutMetrics.icon(context, 16),
-                      color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                        ? AppEventPalette.festiveNeutral
-                        : (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentRed
-                          : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF6B6B)))
+          if (remove != null) ...[
+            SizedBox(width: LayoutMetrics.screenW(context, 8)),
+            // Identificador estable para automatizar las capturas en debug.
+            // En release se mantiene intacta la accesibilidad anterior.
+            if (kDebugMode && debugPlayerMarkers)
+              Semantics(
+                label: 'wombo.debug.remove:$playerName',
+                button: true,
+                onTap: () {
+                  AppAudioController.instance.playTick();
+                  remove();
+                },
+                child: ExcludeSemantics(
+                  child: GestureDetector(
+                    onTap: () {
+                      AppAudioController.instance.playTick();
+                      remove();
+                    },
+                    child: Container(
+                      width: LayoutMetrics.screenW(context, 20),
+                      height: LayoutMetrics.screenH(context, 20),
+                      decoration: BoxDecoration(
+                        color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+                          ? AppEventPalette.primary(context)
+                          : (AppEventPalette.christmasDarkStyled ? AppEventPalette.darkChristmasGreen : Colors.transparent),
+                        shape: BoxShape.circle,
+                        border: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+                          ? Border.all(color: Colors.white)
+                          : (AppEventPalette.christmasDarkStyled ? Border.all(color: AppEventPalette.lightChristmasRed) : null)
+                      ),
+                      child: Icon(
+                        Icons.close,
+                        size: LayoutMetrics.icon(context, 16),
+                        color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+                          ? AppEventPalette.festiveNeutral
+                          : (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentRed
+                            : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF6B6B)))
+                      )
                     )
                   )
                 )
               )
-            )
-          else
-            GestureDetector(
-              onTap: () {
-                AppAudioController.instance.playTick();
-                onRemove();
-              },
-              child: Container(
-                width: LayoutMetrics.screenW(context, 20),
-                height: LayoutMetrics.screenH(context, 20),
-                decoration: BoxDecoration(
-                  color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                    ? AppEventPalette.primary(context)
-                    : (AppEventPalette.christmasDarkStyled ? AppEventPalette.darkChristmasGreen : Colors.transparent),
-                  shape: BoxShape.circle,
-                  border: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                    ? Border.all(color: Colors.white)
-                    : (AppEventPalette.christmasDarkStyled ? Border.all(color: AppEventPalette.lightChristmasRed) : null)
-                ),
-                child: Icon(
-                  Icons.close,
-                  size: LayoutMetrics.icon(context, 16),
-                  color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                    ? AppEventPalette.festiveNeutral
-                    : (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentRed
-                      : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF6B6B)))
+            else
+              GestureDetector(
+                onTap: () {
+                  AppAudioController.instance.playTick();
+                  remove();
+                },
+                child: Container(
+                  width: LayoutMetrics.screenW(context, 20),
+                  height: LayoutMetrics.screenH(context, 20),
+                  decoration: BoxDecoration(
+                    color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+                      ? AppEventPalette.primary(context)
+                      : (AppEventPalette.christmasDarkStyled ? AppEventPalette.darkChristmasGreen : Colors.transparent),
+                    shape: BoxShape.circle,
+                    border: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+                      ? Border.all(color: Colors.white)
+                      : (AppEventPalette.christmasDarkStyled ? Border.all(color: AppEventPalette.lightChristmasRed) : null)
+                  ),
+                  child: Icon(
+                    Icons.close,
+                    size: LayoutMetrics.icon(context, 16),
+                    color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+                      ? AppEventPalette.festiveNeutral
+                      : (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentRed
+                        : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF6B6B)))
+                  )
                 )
               )
-            )
+          ]
         ]
       )
     ));
