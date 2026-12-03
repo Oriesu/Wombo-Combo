@@ -10,20 +10,21 @@ import 'package:wombo_combo_test_target/data/game_data.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('adding the exact review player credits the wallet only once', () async {
+  test('both exact review names share a single credit per installation', () async {
     SharedPreferences.setMockInitialValues({});
     await GameData.ensureLoaded(const Locale('es'));
     final players = PlayersProvider();
     final service = AchievementService.instance;
     const name = 'TestingAndReview';
+    const alias = 'TestAndReview';
     expect(PlayersProvider.acceptsNameLength(name), isTrue);
     expect(PlayersProvider.acceptsNameLength(name.toLowerCase()), isFalse);
     players.addPlayer('Testing');
+    players.addPlayer(alias.toLowerCase());
+    await service.readLocalProgress();
     expect((await service.rewards).points, 0);
 
-    players.addPlayer(name);
-    players.removePlayer(name);
-    players.addPlayer(name);
+    players.addPlayer(alias);
     await service.readLocalProgress();
     final wallet = await service.rewards;
     expect(wallet.points, 1000);
@@ -31,8 +32,9 @@ void main() {
     final offer = (await service.shopSelection()).images.first;
     await service.purchase(offer);
     await (await SharedPreferences.getInstance()).reload();
-    players.removePlayer(name);
     players.addPlayer(name);
+    players.removePlayer(alias);
+    players.addPlayer(alias);
     await service.readLocalProgress();
     expect((await service.rewards).points, 985);
     players.dispose();
