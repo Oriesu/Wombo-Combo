@@ -289,8 +289,9 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
         return context.l10n.preferenceExplanation;
       case SimplePromptGame.oneTwoThree:
         return context.l10n.drinkForEachMissing;
+      case SimplePromptGame.equipos:
+        return context.l10n.losingTeamDrinks;
       case SimplePromptGame.verdadReto:
-        case SimplePromptGame.equipos:
         return '';
     }
   }
@@ -663,7 +664,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                   )
                 )
               ],
-              if (!_isTruthDare && !_isTeams && _showDrinkingRules) ...[
+              if (!_isTruthDare && _showDrinkingRules) ...[
                 SizedBox(height: maxPromptHeight * 0.05),
                 Container(
                   padding: EdgeInsets.symmetric(horizontal: contentWidth * 0.047, vertical: maxPromptHeight * 0.023),
