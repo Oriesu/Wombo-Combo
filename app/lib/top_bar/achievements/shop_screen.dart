@@ -94,7 +94,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                   color: ink, fontSize: LayoutMetrics.font(context, 20), fontWeight: FontWeight.w700)),
                 SizedBox(height: gap),
                 if (id == RewardShop.wheel && !AppAccessibility.reduceMotion(context))
-                  Image.asset('assets/ruletas/fortune_wheel_preview.gif',
+                  Image.asset('assets/ruletas/fortune_wheel_preview.webp',
                     width: previewSize, height: previewSize, excludeFromSemantics: true)
                 else
                   _symbol(context, id, previewSize),

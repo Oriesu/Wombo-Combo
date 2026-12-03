@@ -8,8 +8,10 @@ import 'package:wombo_combo_test_target/achievements/reward_shop.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_service.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_visibility.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
+import 'package:wombo_combo_test_target/common/player/player_name.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/top_bar/achievements/achievement_overlay.dart';
+import 'package:wombo_combo_test_target/top_bar/fortune_wheel/fortune_wheel_overlay.dart';
 
 void main() {
   test('the reward schedule respects difficulty and places pending rewards first', () {
@@ -169,7 +171,7 @@ void main() {
     expect(overlay, findsOneWidget);
     expect(find.descendant(of: overlay, matching: find.text('150')), findsOneWidget);
     expect(tester.widgetList<Image>(find.descendant(of: overlay, matching: find.byType(Image))).any(
-      (image) => image.image is AssetImage && (image.image as AssetImage).assetName.endsWith('fortune_wheel_preview.gif')
+      (image) => image.image is AssetImage && (image.image as AssetImage).assetName.endsWith('fortune_wheel_preview.webp')
     ), isTrue);
     final shape = tester.widget<ElevatedButton>(buy).style!.shape!.resolve({}) as RoundedRectangleBorder;
     expect(shape.borderRadius, LightButtonTone.borderRadius);
@@ -180,6 +182,17 @@ void main() {
     expect(service.owns(RewardShop.wheel), isTrue);
     expect(find.text('1335'), findsOneWidget);
     expect(wheelCard, findsNothing);
+    final shopContext = tester.element(find.byKey(const ValueKey('shop-countdown')));
+    final wheelOverlay = showFortuneWheelOverlay(shopContext, players: ['Ana', 'Bea']);
+    await tester.pumpAndSettle();
+    for (final (index, player) in ['Ana', 'Bea'].indexed) {
+      final label = find.byWidgetPredicate((widget) => widget is PlayerName && widget.name == player);
+      final image = tester.widget<Image>(find.descendant(of: label, matching: find.byType(Image)));
+      expect((image.image as AssetImage).assetName, service.imageFor(player, index));
+    }
+    await tester.tap(find.byIcon(Icons.close));
+    await tester.pumpAndSettle();
+    await wheelOverlay;
     expect(emptyCard, findsNWidgets(2));
     expect(tester.getTopLeft(emptyCard.last), emptyCardPosition);
     expect(tester.getTopLeft(imageCard), imagePosition);

@@ -1157,8 +1157,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       if (_hasPlayers) ...[
-                        Text(
-                          resultado['jugador'],
+                        PlayerName(
+                          resultado['jugador'] as String, players: widget.players,
                           style: TextStyle(
                             color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetForeground : AppEventPalette.lightPrimaryText,
                             fontWeight: FontWeight.w600,

@@ -19,7 +19,7 @@ void main() {
     for (final path in [...RewardShop.images.map(RewardShop.image), 'assets/icons/beer.webp', 'assets/icons/ui_bug.webp', 'assets/eventos/pascua/huevo1.webp',
       'assets/i18n/game_data_es_ES.json', 'assets/dados/dice_roll.__AUDIO_EXT__', 'assets/barajaEsp/card_flip.__AUDIO_EXT__', 'assets/tick.wav',
       'assets/icons/ui_github.webp', 'assets/icons/ui_google_play.webp', 'assets/icons/ui_app_store.webp',
-      'assets/ruletas/fortune_wheel_preview.gif']) {
+      'assets/ruletas/fortune_wheel_preview.webp']) {
       final key = appAssetKey(path);
       expect(keys, contains(key));
       expect((await rootBundle.load(key)).lengthInBytes, greaterThan(0));
