@@ -10,6 +10,13 @@ import '../screen_components.dart';
 import 'avatar_image.dart';
 import 'player_provider.dart';
 
+Future<void> showPlayerAvatarSelector(BuildContext context, {required String name, required List<String> players}) {
+  if (!players.contains(name)) return Future<void>.value();
+  final participants = List<String>.unmodifiable(players);
+  return showGameOverlay(context, pageBuilder: (context, _, __) =>
+      _PlayerAvatarSelector(players: participants, initialPlayer: name));
+}
+
 class PlayerAvatarTarget extends StatelessWidget {
   const PlayerAvatarTarget({super.key, required this.name, this.players, required this.child});
 
@@ -23,10 +30,7 @@ class PlayerAvatarTarget extends StatelessWidget {
     final roster = registered != null && registered.contains(name) ? registered : players;
     if (roster == null || !roster.contains(name)) return child;
 
-    void open() {
-      final participants = List<String>.unmodifiable(roster);
-      showGameOverlay(context, pageBuilder: (context, _, __) => _PlayerAvatarSelector(players: participants, initialPlayer: name));
-    }
+    void open() => showPlayerAvatarSelector(context, name: name, players: roster);
 
     return Semantics(label: name, button: true, excludeSemantics: true, onTap: open,
       child: Material(type: MaterialType.transparency, child: InkWell(

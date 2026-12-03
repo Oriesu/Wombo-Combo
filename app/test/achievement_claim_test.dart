@@ -93,16 +93,16 @@ void main() {
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
-    final roster = PlayersProvider(initialPlayers: const ['Ana', 'Bea']);
+    final roster = PlayersProvider(initialPlayers: const ['Ana', 'Bea', 'Leo']);
     addTearDown(roster.dispose);
     await tester.pumpWidget(ChangeNotifierProvider.value(value: roster, child: MaterialApp(
       builder: (context, child) => DefaultAssetBundle(bundle: AppEventThemeController.instance.bundle, child: child!),
       home: Scaffold(body: Column(children: [
         const AchievementsTrophyButton(),
-        Row(children: [
-          PlayerTag(key: const ValueKey('avatar-entry'), playerName: 'Ana', onRemove: () => roster.removePlayer('Ana')),
-          PlayerTag(playerName: 'Bea', onRemove: () => roster.removePlayer('Bea'))
-        ])
+        Consumer<PlayersProvider>(builder: (context, players, _) => Wrap(children: [
+          for (final name in players.players)
+            PlayerTag(key: ValueKey('avatar-entry-$name'), playerName: name, onRemove: () => players.removePlayer(name))
+        ]))
       ]))
     )));
     await tester.pumpAndSettle();
@@ -228,7 +228,7 @@ void main() {
     final anaTag = find.byKey(const ValueKey('link-player-Ana'));
     final beaTag = find.byKey(const ValueKey('link-player-Bea'));
     Future<void> dragPlayer(Finder source, Finder target) async {
-      final gesture = await tester.startGesture(tester.getCenter(source));
+      final gesture = await tester.startGesture(tester.getTopLeft(source) + const Offset(3, 5));
       await tester.pump(const Duration(milliseconds: 600));
       await gesture.moveTo(tester.getCenter(target));
       await tester.pump();
@@ -249,6 +249,14 @@ void main() {
       ));
       expect(linkedDecoration, findsOneWidget);
     }
+    final leoTag = find.byKey(const ValueKey('link-player-Leo'));
+    await dragPlayer(anaTag, leoTag);
+    expect(roster.linkedPartnerOf('Ana'), 'Leo');
+    expect(roster.linkedPartnerOf('Leo'), 'Ana');
+    expect(roster.linkedPartnerOf('Bea'), isNull);
+    await dragPlayer(leoTag, anaTag);
+    expect(roster.linkedPartnerOf('Ana'), isNull);
+    await dragPlayer(anaTag, beaTag);
     await dragPlayer(beaTag, anaTag);
     expect(roster.linkedPartnerOf('Ana'), isNull);
     await dragPlayer(anaTag, beaTag);
@@ -290,8 +298,13 @@ void main() {
     }
 
     await tester.pumpAndSettle();
-    final entry = find.byKey(const ValueKey('avatar-entry'));
-    await tester.tap(find.descendant(of: entry, matching: find.byType(Image)));
+    final removeLeo = find.descendant(of: find.byKey(const ValueKey('avatar-entry-Leo')), matching: find.byIcon(Icons.close));
+    await tester.tap(removeLeo);
+    await tester.pumpAndSettle();
+    expect(roster.players, isNot(contains('Leo')));
+    expect(find.byKey(const ValueKey('player-avatar-selector')), findsNothing);
+    final entry = find.byKey(const ValueKey('avatar-entry-Ana'));
+    await tester.tapAt(tester.getTopLeft(entry) + const Offset(3, 5));
     await tester.pumpAndSettle();
     final selector = find.byKey(const ValueKey('player-avatar-selector'));
     final grid = tester.widget<GridView>(find.byKey(const ValueKey('player-avatar-grid')));
