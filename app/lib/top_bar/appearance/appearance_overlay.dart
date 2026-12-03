@@ -225,8 +225,9 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                       }
                     ),
                     const Divider(color: Colors.white38),
-                    Semantics(header: true, child: Text(context.l10n.appearanceLightColor,
-                        style: TextStyle(fontWeight: FontWeight.bold, color: AppEventPalette.lightTextColor(Colors.white)))),
+                    if (!colorEnabled)
+                      Semantics(header: true, child: Text(context.l10n.appearanceLightColor,
+                          style: TextStyle(fontWeight: FontWeight.bold, color: AppEventPalette.lightTextColor(Colors.white)))),
                     const SizedBox(height: 8),
                     if (!colorEnabled)
                       Text(context.l10n.appearanceColorAvailability, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white))),
