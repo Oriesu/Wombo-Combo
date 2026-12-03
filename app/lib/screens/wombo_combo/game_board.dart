@@ -1,6 +1,7 @@
 import '../../common/player/avatar_image.dart';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../achievements/achievement_service.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/event_theme.dart';
 import '../../l10n/l10n.dart';
@@ -344,11 +345,9 @@ class GameBoard extends StatelessWidget {
         Positioned(
           bottom: cellSize * (1 / 38),
           right: rightMargin,
-          child: avatarImage(
-            getPlayerIconPath(playerIndex),
-            width: markerSize,
-            height: markerSize,
-            fit: BoxFit.contain
+          child: ListenableBuilder(
+            listenable: AchievementService.instance,
+            builder: (context, _) => avatarImage(getPlayerIconPath(playerIndex), width: markerSize, height: markerSize, fit: BoxFit.contain)
           )
         )
       );

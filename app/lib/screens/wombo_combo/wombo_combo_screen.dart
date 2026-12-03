@@ -337,11 +337,10 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                     width: panelWidth * (24 / 379),
                     height: LayoutMetrics.screenH(context, 24),
                     margin: EdgeInsets.only(right: panelWidth * (10 / 379)),
-                    child: avatarImage(
-                      _getPlayerIconPath(gameLogic.currentPlayerIndex),
-                      width: panelWidth * (24 / 379),
-                      height: LayoutMetrics.screenH(context, 24),
-                      fit: BoxFit.contain
+                    child: ListenableBuilder(
+                      listenable: AchievementService.instance,
+                      builder: (context, _) => avatarImage(_getPlayerIconPath(gameLogic.currentPlayerIndex),
+                        width: panelWidth * (24 / 379), height: LayoutMetrics.screenH(context, 24), fit: BoxFit.contain)
                     )
                   ),
                   Expanded(

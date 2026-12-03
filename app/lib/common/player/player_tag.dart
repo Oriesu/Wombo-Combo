@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'player_name.dart';
+import 'player_avatar_selector.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 import '../platform_configuration.dart';
 import '../layout_metrics.dart';
@@ -31,7 +31,7 @@ class PlayerTag extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Flexible(child: PlayerName(playerName, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(
+          Flexible(child: EditablePlayerName(playerName, style: TextStyle(
             color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.headingColor,
             fontWeight: FontWeight.w500,
             fontSize: LayoutMetrics.font(context, 14)
