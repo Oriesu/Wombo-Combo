@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
@@ -100,6 +101,8 @@ class _PerfectTimerState extends State<VersusPerfectTimerScreen> {
           _Stage.running => text.value('clockStop'),
           _ => ''
         };
+        final instructionStyle = TextStyle(color: AppEventPalette.lightTextColor(Colors.white),
+          fontSize: LayoutMetrics.font(context, 18), fontWeight: FontWeight.w700);
         return Padding(
           padding: EdgeInsets.symmetric(
             horizontal: available.width * 0.018,
@@ -113,7 +116,7 @@ class _PerfectTimerState extends State<VersusPerfectTimerScreen> {
                     fontSize: LayoutMetrics.font(context, 18))),
                 SizedBox(height: available.height * 0.04),
                 for (var i = 0; i < 2; i++) ...[
-                  Text('${widget.players[i]}: ${_seconds(_times[i]!)}', textAlign: TextAlign.center, style: TextStyle(
+                  PlayerName(widget.players[i], suffix: ': ${_seconds(_times[i]!)}', textAlign: TextAlign.center, style: TextStyle(
                       color: AppAccessibility.readableAccentText(context,
                         i == 0 ? const Color(0xFF9BE6FF) :
                             const Color(0xFFFFA9DA)),
@@ -122,16 +125,15 @@ class _PerfectTimerState extends State<VersusPerfectTimerScreen> {
                   SizedBox(height: available.height * 0.025)
                 ]
               ] else ...[
-                Text(switch (_stage) {
-                  _Stage.ready => _player == 0
-                      ? text.value('clockTarget')
-                      : '${text.value('clockPass')} ${widget.players[_player]}',
-                  _Stage.running => text.value('clockRunning'),
-                  _ => ''
-                }, textAlign: TextAlign.center,
-                  style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white),
-                    fontSize: LayoutMetrics.font(context, 18),
-                    fontWeight: FontWeight.w700)),
+                if (_stage == _Stage.ready && _player != 0)
+                  PlayerName(widget.players[_player], prefix: '${text.value('clockPass')} ', textAlign: TextAlign.center,
+                    style: instructionStyle)
+                else
+                  Text(switch (_stage) {
+                    _Stage.ready => text.value('clockTarget'),
+                    _Stage.running => text.value('clockRunning'),
+                    _ => ''
+                  }, textAlign: TextAlign.center, style: instructionStyle),
                 SizedBox(height: available.height * 0.06),
                 SizedBox(
                   width: LayoutMetrics.containerWidth(available.width, 0.72),

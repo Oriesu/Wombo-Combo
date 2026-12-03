@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../common/player/player_name.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/screen_components.dart';
@@ -94,6 +95,24 @@ class VersusGameFrame extends StatelessWidget {
         ? context.l10n.nextChallenge
         : start != null ? t.value('start') : null;
 
+    Widget scoreboardLabel(String message) {
+      final fontSize = LayoutMetrics.font(context, result != null ? 21 : 16);
+      final style = TextStyle(color: AppEventPalette.lightTextColor(Colors.white), fontSize: fontSize, fontWeight: FontWeight.w800);
+      if (!anonymous) {
+        const marker = '\u0001';
+        final template = result == null ? t.turn(marker) : t.winner(marker);
+        final segments = template.split(marker);
+        if (segments.length == 2) {
+          for (final player in players) {
+            if (message == '${segments.first}$player${segments.last}') {
+              return PlayerName(player, prefix: segments.first, suffix: segments.last, style: style, textAlign: TextAlign.center);
+            }
+          }
+        }
+      }
+      return Text(message, textAlign: TextAlign.center, style: style);
+    }
+
     Widget panel({required Widget child, EdgeInsets? padding}) => GamePanel(
       width: double.infinity,
       padding: padding ?? const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
@@ -172,16 +191,7 @@ class VersusGameFrame extends StatelessWidget {
                 panel(
                   child: Semantics(
                     liveRegion: true,
-                    child: Text(
-                      result ?? status!,
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        color: AppEventPalette.lightTextColor(Colors.white),
-                        fontSize: LayoutMetrics.font(
-                            context, result != null ? 21 : 16),
-                        fontWeight: FontWeight.w800
-                      )
-                    )
+                    child: scoreboardLabel(result ?? status!)
                   )
                 ),
                 const SizedBox(height: 12)
@@ -263,7 +273,7 @@ class VersusGameFrame extends StatelessWidget {
                                     Row(
                                       children: [
                                         Expanded(
-                                          child: Text(players[0],
+                                          child: PlayerName(players[0],
                                             maxLines: largeText ? 3 : 2,
                                             overflow: TextOverflow.ellipsis,
                                             textAlign: TextAlign.center,
@@ -279,7 +289,7 @@ class VersusGameFrame extends StatelessWidget {
                                             fontSize: LayoutMetrics.font(context, 23)))
                                         ),
                                         Expanded(
-                                          child: Text(players[1],
+                                          child: PlayerName(players[1],
                                             maxLines: largeText ? 3 : 2,
                                             overflow: TextOverflow.ellipsis,
                                             textAlign: TextAlign.center,
@@ -323,12 +333,7 @@ class VersusGameFrame extends StatelessWidget {
                               panel(
                                 child: Semantics(
                                   liveRegion: true,
-                                  child: Text(result ?? status!, textAlign: TextAlign.center, style: TextStyle(
-                                      color: AppEventPalette.lightTextColor(Colors.white),
-                                      fontSize: LayoutMetrics.font(context,
-                                        result != null ? 21 : 16),
-                                      fontWeight: FontWeight.w800)
-                                  )
+                                  child: scoreboardLabel(result ?? status!)
                                 )
                               )
                             ],

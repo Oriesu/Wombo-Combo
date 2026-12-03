@@ -84,21 +84,29 @@ class PromptUtils {
       versusChallenge: versusChallenge);
   }
 
-  static String renderSelection(String text, PromptSelection selection) {
+  static List<({String text, bool isPlayer})> renderSelectionParts(String text, PromptSelection selection) {
     var result = text;
-
     for (final number in selection.numberBindings) {
       if (!result.contains('####')) break;
       result = result.replaceFirst('####', number.toString());
     }
+    if (selection.playerBindings.isEmpty) return [(text: result, isPlayer: false)];
 
+    final parts = <({String text, bool isPlayer})>[];
+    var start = 0;
     for (final player in selection.playerBindings) {
-      if (!result.contains('----')) break;
-      result = result.replaceFirst('----', player);
+      final marker = result.indexOf('----', start);
+      if (marker < 0) break;
+      if (marker > start) parts.add((text: result.substring(start, marker), isPlayer: false));
+      parts.add((text: player, isPlayer: true));
+      start = marker + 4;
     }
-
-    return result;
+    if (start < result.length) parts.add((text: result.substring(start), isPlayer: false));
+    return parts;
   }
+
+  static String renderSelection(String text, PromptSelection selection) =>
+      renderSelectionParts(text, selection).map((part) => part.text).join();
 
   static String processText(
     String text,
@@ -191,15 +199,28 @@ class PromptGameLogic {
     _restoreSnapshot();
   }
 
-  String get currentContent {
+  String? get _currentTemplate {
     final sourceKey = _currentSourceKey;
     final selection = _currentSelection;
-    if (sourceKey == null || selection == null) return '';
+    if (sourceKey == null || selection == null) return null;
 
     final source = sources[sourceKey]?.call() ?? const <String>[];
-    if (selection.index < 0 || selection.index >= source.length) return '';
+    if (selection.index < 0 || selection.index >= source.length) return null;
+    return source[selection.index];
+  }
 
-    return PromptUtils.renderSelection(source[selection.index], selection);
+  String get currentContent {
+    final template = _currentTemplate;
+    final selection = _currentSelection;
+    return template == null || selection == null ? '' : PromptUtils.renderSelection(template, selection);
+  }
+
+  List<({String text, bool isPlayer})>? playerPromptParts(VersusText text) {
+    final template = _currentTemplate;
+    final selection = _currentSelection;
+    if (template == null || selection == null || selection.playerBindings.isEmpty) return null;
+    final challenge = currentVersusChallenge;
+    return PromptUtils.renderSelectionParts(challenge == null ? template : template.replaceFirst('****', challenge.title(text)), selection);
   }
 
   VersusChallenge? get currentVersusChallenge => _currentSelection?.versusChallenge;

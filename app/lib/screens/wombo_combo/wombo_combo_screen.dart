@@ -1,5 +1,6 @@
 import '../../achievements/achievement_service.dart';
 import '../../common/player/avatar_image.dart';
+import '../../common/player/player_name.dart';
 import '../../achievements/game_play_clock.dart';
 import 'dart:async';
 import 'dart:math' as math;

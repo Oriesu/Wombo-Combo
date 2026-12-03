@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
@@ -94,7 +95,7 @@ class _DiceDuelState extends State<VersusDiceDuelScreen> {
       child: ExcludeSemantics(child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Text(widget.players[player],
+          PlayerName(widget.players[player],
             maxLines: AppAccessibility.largeText(context) ? 3 : 2,
             overflow: TextOverflow.ellipsis,
             textAlign: TextAlign.center,

@@ -2,6 +2,7 @@ import '../../../common/event_theme.dart';
 import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../versus_game_frame.dart';
 import '../versus_text.dart';
@@ -163,8 +164,7 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
                 label: '${widget.players[0]} ${_scores[0]}, ${widget.players[1]} ${_scores[1]}',
                 child: Align(
                   alignment: Alignment.center,
-                  child: Text(
-                    '${widget.players[0]}  ·  ${_scores[0]}',
+                  child: PlayerName(widget.players[0], suffix: '  ·  ${_scores[0]}',
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       color: AppEventPalette.lightTextColor(Colors.white), fontSize: 18,
@@ -209,8 +209,7 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
                 )
               ),
               const SizedBox(height: 8),
-              Text(
-                '${widget.players[1]}  ·  ${_scores[1]}',
+              PlayerName(widget.players[1], suffix: '  ·  ${_scores[1]}',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   color: AppEventPalette.lightTextColor(Colors.white), fontSize: 18,

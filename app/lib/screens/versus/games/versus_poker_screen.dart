@@ -2,6 +2,7 @@ import '../../../achievements/achievement_service.dart';
 import 'dart:async' show unawaited;
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/seasonal_cards.dart';
@@ -175,7 +176,7 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text(widget.players[player], textAlign: TextAlign.center, style: TextStyle(
+        PlayerName(widget.players[player], textAlign: TextAlign.center, style: TextStyle(
             fontSize: 16, fontWeight: FontWeight.w700, color: AppEventPalette.lightTextColor(Colors.white))),
         const SizedBox(height: 8),
         Row(

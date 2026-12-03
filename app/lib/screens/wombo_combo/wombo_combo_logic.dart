@@ -247,14 +247,25 @@ class WomboComboLogic extends ChangeNotifier {
     return null;
   }
 
+  String? _activeTemplate(PromptSelection selection) {
+    final source = _sourceForPool(selection.poolKey);
+    if (source == null || selection.index < 0 || selection.index >= source.length) return null;
+    return source[selection.index];
+  }
+
   String? _renderActiveSelection() {
     final selection = _activeSelection;
-    if (selection == null) return null;
-    final source = _sourceForPool(selection.poolKey);
-    if (source == null || selection.index < 0 || selection.index >= source.length) {
-      return null;
-    }
-    return PromptUtils.renderSelection(source[selection.index], selection);
+    final template = selection == null ? null : _activeTemplate(selection);
+    return selection == null || template == null ? null : PromptUtils.renderSelection(template, selection);
+  }
+
+  List<({String text, bool isPlayer})>? playerPromptParts(String content) {
+    final selection = _activeSelection;
+    if (selection == null || selection.playerBindings.isEmpty) return null;
+    final template = _activeTemplate(selection);
+    if (template == null) return null;
+    final parts = PromptUtils.renderSelectionParts(template, selection);
+    return parts.map((part) => part.text).join() == content ? parts : null;
   }
 
   void _refreshVisibleLocalizedContent() {

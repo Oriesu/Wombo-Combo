@@ -2,6 +2,7 @@ import '../../../achievements/achievement_service.dart';
 import 'dart:async' show unawaited;
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
@@ -215,7 +216,8 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
           return insetGame(Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Text('${text.value('higherPass')} ${widget.players[_player]}', textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white),
+              PlayerName(widget.players[_player], prefix: '${text.value('higherPass')} ', textAlign: TextAlign.center,
+                style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white),
                   fontSize: LayoutMetrics.font(context, 18))),
               SizedBox(height: gap),
               _action(context, text.value('higherReady'), _ready)
@@ -255,7 +257,7 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
                         child: Column(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
-                            Text(widget.players[player],
+                            PlayerName(widget.players[player],
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               textAlign: TextAlign.center,

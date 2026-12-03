@@ -3,6 +3,7 @@ import '../../common/easter_egg.dart';
 import 'dart:async' show unawaited;
 
 import 'package:flutter/material.dart';
+import '../../common/player/player_name.dart';
 import '../../common/app_accessibility.dart';
 
 import 'generic_logic.dart';
@@ -382,8 +383,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                   color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.lightPrimaryText
                 )
               ),
-              TextSpan(
-                text: logic.currentPlayer,
+              PlayerName.span(context, logic.currentPlayer, players: logic.players,
                 style: TextStyle(
                   fontSize: (contentWidth * 0.044).clamp(14.0, 16.0).toDouble(),
                   fontWeight: FontWeight.w700,
@@ -608,6 +608,13 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     final contentWidth = metrics.contentWidth;
     final maxPromptHeight = metrics.maxPromptHeight;
     final teamChallenge = _activeTeamVersusChallenge;
+    final promptParts = logic.playerPromptParts(VersusText.of(context));
+    final promptStyle = TextStyle(
+      fontSize: metrics.promptFontSize,
+      fontWeight: FontWeight.w500,
+      color: AppAccessibility.readableAccentText(context, _promptColor()),
+      height: _isTruthDare ? 1.6 : 1.5
+    );
     final promptPanel = Semantics(
       liveRegion: true,
       child: Container(
@@ -628,16 +635,11 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              easterDareText(Text(
-                _displayPrompt(),
-                style: TextStyle(
-                  fontSize: metrics.promptFontSize,
-                  fontWeight: FontWeight.w500,
-                  color: AppAccessibility.readableAccentText(context, _promptColor()),
-                  height: _isTruthDare ? 1.6 : 1.5
-                ),
-                textAlign: TextAlign.center
-              )),
+              if (promptParts == null)
+                easterDareText(Text(_displayPrompt(), style: promptStyle, textAlign: TextAlign.center))
+              else
+                Text.rich(PlayerName.promptSpan(context, promptParts, logic.players, metrics.promptFontSize),
+                  style: promptStyle, textAlign: TextAlign.center),
               if (teamChallenge != null && teamChallenge.onPhone) ...[
                 SizedBox(height: maxPromptHeight * 0.055),
                 ElevatedButton(
@@ -876,8 +878,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
             if (movable && !feedback)
               Icon(Icons.drag_indicator, color: labelColor, size: metrics.icon(16)),
             Expanded(
-              child: Text(
-                player,
+              child: PlayerName(player, players: logic.players,
                 textAlign: TextAlign.center,
                 style: TextStyle(color: labelColor, fontWeight: FontWeight.w500,
                   fontSize: (panelWidth * 0.078).clamp(12.0, 16.0).toDouble() * LayoutMetrics.safety)

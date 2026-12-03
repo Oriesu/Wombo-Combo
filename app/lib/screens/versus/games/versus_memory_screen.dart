@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
@@ -119,8 +120,12 @@ class _VersusMemoryScreenState extends State<VersusMemoryScreen> {
         return Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text(
-                  '${widget.players[0]}: ${_scores[0]}   ·   ${widget.players[1]}: ${_scores[1]}',
+                Text.rich(TextSpan(children: [
+                  PlayerName.span(context, widget.players[0]),
+                  TextSpan(text: ': ${_scores[0]}   ·   '),
+                  PlayerName.span(context, widget.players[1]),
+                  TextSpan(text: ': ${_scores[1]}')
+                ]),
                   textAlign: TextAlign.center,
                   style: TextStyle(color: AppEventPalette.festiveNeutral, fontWeight: FontWeight.w600)
                 ),

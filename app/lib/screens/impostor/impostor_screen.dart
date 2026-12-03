@@ -2,6 +2,7 @@ import '../../achievements/game_play_clock.dart';
 import 'dart:async' show unawaited;
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../common/player/player_name.dart';
 import '../../common/flutter_compat.dart';
 
 import '../../common/ad_banner.dart';
@@ -435,7 +436,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
       _panel(Column(children: [
         Text(t('passTo'), style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white70))),
         const SizedBox(height: 8),
-        Text(player.name, textAlign: TextAlign.center, style: const TextStyle(
+        PlayerName(player.name, players: widget.players, textAlign: TextAlign.center, style: const TextStyle(
           color: gold,
           fontSize: 28,
           fontWeight: FontWeight.bold)

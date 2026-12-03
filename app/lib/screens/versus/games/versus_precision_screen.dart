@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 
 import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
@@ -155,7 +156,7 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Expanded(
-                child: Text(
+                child: PlayerName(
                   widget.players[player],
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,

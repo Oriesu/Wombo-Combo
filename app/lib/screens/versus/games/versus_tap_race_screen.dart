@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
@@ -98,7 +99,7 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Text(
+                  PlayerName(
                     widget.players[player],
                     maxLines: 2,
                     textAlign: TextAlign.center,

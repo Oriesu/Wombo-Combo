@@ -1,6 +1,7 @@
 import 'dart:async' show unawaited;
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
@@ -179,7 +180,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text(widget.players[player], textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white),
+        PlayerName(widget.players[player], textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white),
             fontSize: LayoutMetrics.font(context, 18),
             fontWeight: FontWeight.w700)),
         const SizedBox(height: 8),
@@ -258,7 +259,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
           84.0, math.max(55.0, available.width * 0.20));
         if (_phase == _BlackjackPhase.passPhone) {
           return Column(mainAxisSize: MainAxisSize.min, children: [
-            Text(widget.players[_player], textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white),
+            PlayerName(widget.players[_player], textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white),
                 fontSize: LayoutMetrics.font(context, 21),
                 fontWeight: FontWeight.w700)),
             const SizedBox(height: 12),

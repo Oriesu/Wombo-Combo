@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
@@ -144,7 +145,7 @@ class _VersusTrafficLightScreenState extends State<VersusTrafficLightScreen> {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text(widget.players[player], textAlign: TextAlign.center, style: TextStyle(
+                PlayerName(widget.players[player], textAlign: TextAlign.center, style: TextStyle(
                     fontSize: LayoutMetrics.font(context, 19),
                     fontWeight: FontWeight.w800)),
                 const SizedBox(height: 12),
