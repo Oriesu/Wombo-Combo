@@ -121,6 +121,7 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
   /// Refill only after every player has been selected once.
   List<String> _takeDuelists() {
     final selected = <int>[];
+    final roster = context.read<PlayersProvider?>();
     for (var slot = 0; slot < 2; slot++) {
       if (_remainingPlayerIndices.isEmpty) {
         _remainingPlayerIndices.addAll(
@@ -143,7 +144,7 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
       }
 
       final index = LinkedPlayerDraw.pick(candidates, _random, nameOf: (index) => widget.players[index],
-        pair: context.read<PlayersProvider?>()?.linkedNames ?? const <String>[], anchor: selected.isEmpty ? null : widget.players[selected.last],
+        partners: [if (selected.isNotEmpty) roster?.linkedPartnerOf(widget.players[selected.last])],
         fallback: fallback);
       _remainingPlayerIndices.remove(index);
       selected.add(index);

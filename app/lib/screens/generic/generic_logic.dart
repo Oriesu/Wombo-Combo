@@ -74,17 +74,17 @@ class PromptUtils {
       currentPlayerIndex: currentPlayerIndex,
       excludeCurrentPlayer: excludeCurrentPlayer
     );
-    final pair = playerRoster?.linkedNames ?? const <String>[];
     final turnPlayer = hasTurnPlayer && currentPlayerIndex >= 0 && currentPlayerIndex < players.length
         ? players[currentPlayerIndex] : null;
     final playerBindings = <String>[];
-    var anchor = turnPlayer;
+    String? lastLinkedPlayer;
     while (playerBindings.length < playerCount && availablePlayers.isNotEmpty) {
-      final picked = playerRoster?.drawPlayer(availablePlayers, generator, anchor: anchor) ??
+      final picked = playerRoster?.drawPlayer(availablePlayers, generator,
+        turnPlayer: turnPlayer, lastLinkedPlayer: lastLinkedPlayer) ??
           availablePlayers[generator.nextInt(availablePlayers.length)];
       availablePlayers.remove(picked);
       playerBindings.add(picked);
-      if (pair.contains(picked)) anchor = picked;
+      if (playerRoster?.linkedPartnerOf(picked) != null) lastLinkedPlayer = picked;
     }
 
     return PromptSelection(poolKey: poolKey, index: index, playerBindings: playerBindings, numberBindings: numberBindings,

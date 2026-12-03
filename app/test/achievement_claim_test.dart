@@ -12,6 +12,7 @@ import 'package:wombo_combo_test_target/achievements/achievement_service.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_visibility.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/common/player/player_name.dart';
+import 'package:wombo_combo_test_target/common/player/player_link_tag.dart';
 import 'package:wombo_combo_test_target/common/player/player_provider.dart';
 import 'package:wombo_combo_test_target/common/player/player_tag.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
@@ -235,23 +236,59 @@ void main() {
       await tester.pumpAndSettle();
     }
     await dragPlayer(anaTag, beaTag);
-    expect(roster.linkedNames, ['Ana', 'Bea']);
+    expect(roster.linkedPartnerOf('Ana'), 'Bea');
+    expect(roster.linkedPartnerOf('Bea'), 'Ana');
+    final base = AppEventPalette.scaffoldColor(tester.element(anaTag));
+    final linkedColor = PlayerLinkTag.colorFor(base, PlayerLinkTone.complementary);
+    expect(linkedColor.a, 1);
     expect(prefs.containsKey('reward_linked_players'), isFalse);
     for (final tag in [anaTag, beaTag]) {
       final linkedDecoration = find.descendant(of: tag, matching: find.byWidgetPredicate(
         (widget) => widget is Container && widget.decoration is BoxDecoration &&
-            (widget.decoration as BoxDecoration).gradient != null
+            (widget.decoration as BoxDecoration).color == linkedColor
       ));
       expect(linkedDecoration, findsOneWidget);
     }
     await dragPlayer(beaTag, anaTag);
-    expect(roster.linkedNames, isEmpty);
+    expect(roster.linkedPartnerOf('Ana'), isNull);
     await dragPlayer(anaTag, beaTag);
     final oldId = roster.identityOf('Bea');
     roster.removePlayer('Bea');
     roster.addPlayer('Bea');
     expect(roster.identityOf('Bea'), isNot(same(oldId)));
-    expect(roster.linkedNames, isEmpty);
+    expect(roster.linkedPartnerOf('Ana'), isNull);
+    final paletteRoster = PlayersProvider(initialPlayers: List.generate(16, (index) => '$index'));
+    addTearDown(paletteRoster.dispose);
+    void link(int first, int second) => paletteRoster.toggleLink(
+      paletteRoster.identityOf('$first')!, paletteRoster.identityOf('$second')!
+    );
+    for (var index = 0; index < 6; index++) {
+      link(index * 2, index * 2 + 1);
+    }
+    final assigned = List.generate(6, (index) => paletteRoster.linkedToneOf('${index * 2}'));
+    expect(assigned, [...PlayerLinkTone.values, PlayerLinkTone.complementary]);
+    for (var index = 0; index < 6; index++) {
+      expect(paletteRoster.linkedToneOf('${index * 2 + 1}'), assigned[index]);
+    }
+    link(3, 2);
+    expect(paletteRoster.linkedToneOf('2'), isNull);
+    link(12, 13);
+    expect(paletteRoster.linkedToneOf('12'), PlayerLinkTone.complementaryMinus30);
+    expect(paletteRoster.linkedToneOf('13'), PlayerLinkTone.complementaryMinus30);
+    link(14, 15);
+    expect(paletteRoster.linkedToneOf('14'), PlayerLinkTone.complementaryMinus30);
+    for (final index in [0, 2, 3, 4, 5]) {
+      expect(paletteRoster.linkedToneOf('${index * 2}'), assigned[index]);
+    }
+
+    final exampleBackground = HSLColor.fromAHSL(1, 220, 0.65, 0.4).toColor();
+    final palette = PlayerLinkTone.values.map((tone) => PlayerLinkTag.colorFor(exampleBackground, tone)).toList();
+    expect(palette.toSet(), hasLength(5));
+    for (final (index, hue) in [40, 10, 70, 190, 250].indexed) {
+      expect(palette[index].a, 1);
+      expect(HSLColor.fromColor(palette[index]).hue, closeTo(hue, 1));
+    }
+
     await tester.pumpAndSettle();
     final entry = find.byKey(const ValueKey('avatar-entry'));
     await tester.tap(find.descendant(of: entry, matching: find.byType(Image)));

@@ -7,6 +7,19 @@ import '../../achievements/achievement_service.dart';
 import '../../achievements/reward_shop.dart';
 import 'linked_player_draw.dart';
 
+enum PlayerLinkTone {
+  complementary(180),
+  complementaryMinus30(150),
+  complementaryPlus30(210),
+  backgroundMinus30(-30),
+  backgroundPlus30(30);
+
+  const PlayerLinkTone(this.hueOffset);
+  final double hueOffset;
+}
+
+typedef _PlayerLink = ({Object first, Object second, PlayerLinkTone tone});
+
 class PlayersProvider extends ChangeNotifier {
   PlayersProvider({List<String> initialPlayers = const []}) {
     for (final name in initialPlayers) {
@@ -17,7 +30,7 @@ class PlayersProvider extends ChangeNotifier {
   final List<String> _players = <String>[];
   final _identities = <String, Object>{};
   final _remainingDraws = <Object>{};
-  final _linked = <Object>[];
+  final _links = <_PlayerLink>[];
   Object? _lastDraw;
   late final UnmodifiableListView<String> _playersView = UnmodifiableListView<String>(_players);
 
@@ -25,32 +38,42 @@ class PlayersProvider extends ChangeNotifier {
 
   Object? identityOf(String name) => _identities[name];
 
-  int? linkedSideOf(String name) {
-    final identity = identityOf(name);
-    if (identity == null) return null;
-    final side = _linked.indexOf(identity);
-    return side < 0 ? null : side;
+  _PlayerLink? _linkFor(Object? identity) => _links.where((link) =>
+      identical(link.first, identity) || identical(link.second, identity)).firstOrNull;
+
+  PlayerLinkTone? linkedToneOf(String name) => _linkFor(identityOf(name))?.tone;
+
+  String? linkedPartnerOf(String? name) {
+    final identity = name == null ? null : identityOf(name);
+    final link = _linkFor(identity);
+    if (link == null) return null;
+    final partner = identical(link.first, identity) ? link.second : link.first;
+    return _identities.entries.where((entry) => identical(entry.value, partner)).firstOrNull?.key;
   }
 
-  List<String> get linkedNames => [
-    for (final identity in _linked)
-      ..._identities.entries.where((entry) => identical(entry.value, identity)).map((entry) => entry.key)
-  ];
+  PlayerLinkTone _nextLinkTone() {
+    final uses = List.filled(PlayerLinkTone.values.length, 0);
+    for (final link in _links) {
+      uses[link.tone.index]++;
+    }
+    return PlayerLinkTone.values.reduce((best, tone) => uses[tone.index] < uses[best.index] ? tone : best);
+  }
 
   bool canLink(Object source, Object target) => AchievementService.instance.owns(RewardShop.links) &&
       !identical(source, target) && _identities.containsValue(source) && _identities.containsValue(target);
 
   void toggleLink(Object source, Object target) {
     if (!canLink(source, target)) return;
-    final wasLinked = _linked.contains(source) && _linked.contains(target);
-    _linked.clear();
-    if (!wasLinked) {
-      _linked.addAll(_identities.values.where((identity) => identical(identity, source) || identical(identity, target)));
+    final sourceLink = _linkFor(source);
+    final targetLink = _linkFor(target);
+    _links.removeWhere((link) => link == sourceLink || link == targetLink);
+    if (sourceLink == null || sourceLink != targetLink) {
+      _links.add((first: source, second: target, tone: _nextLinkTone()));
     }
     notifyListeners();
   }
 
-  String drawPlayer(List<String> eligible, Random random, {String? anchor}) {
+  String drawPlayer(List<String> eligible, Random random, {String? turnPlayer, String? lastLinkedPlayer}) {
     List<String> unplayed() => eligible.where((name) => _remainingDraws.contains(identityOf(name))).toList();
     var pending = unplayed();
     if (pending.isEmpty) {
@@ -61,7 +84,7 @@ class PlayersProvider extends ChangeNotifier {
       if (pending.length > 1) pending.removeWhere((name) => identical(identityOf(name), _lastDraw));
     }
     final chosen = LinkedPlayerDraw.pick(eligible, random, nameOf: (name) => name,
-      pair: linkedNames, anchor: anchor, fallback: pending.isEmpty ? eligible : pending);
+      partners: [linkedPartnerOf(turnPlayer), linkedPartnerOf(lastLinkedPlayer)], fallback: pending.isEmpty ? eligible : pending);
     _lastDraw = identityOf(chosen);
     _remainingDraws.remove(_lastDraw);
     return chosen;
@@ -92,7 +115,7 @@ class PlayersProvider extends ChangeNotifier {
     if (identity == null) return;
     _players.remove(name);
     _remainingDraws.remove(identity);
-    if (_linked.contains(identity)) _linked.clear();
+    _links.remove(_linkFor(identity));
     if (identical(_lastDraw, identity)) _lastDraw = null;
     _notifyAndSync();
   }
@@ -106,7 +129,7 @@ class PlayersProvider extends ChangeNotifier {
     _players.clear();
     _identities.clear();
     _remainingDraws.clear();
-    _linked.clear();
+    _links.clear();
     _lastDraw = null;
     _notifyAndSync();
   }

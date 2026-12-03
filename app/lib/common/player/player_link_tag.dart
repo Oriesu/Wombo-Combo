@@ -12,17 +12,12 @@ class PlayerLinkTag extends StatelessWidget {
   const PlayerLinkTag({super.key, required this.name, required this.builder});
 
   final String name;
-  final Widget Function(Gradient? background, Color? foreground) builder;
+  final Widget Function(Color? background, Color? foreground) builder;
 
-  (Gradient, Color) _palette(BuildContext context, int side) {
-    final background = HSLColor.fromColor(AppEventPalette.scaffoldColor(context));
-    final hue = background.saturation > 0.02 ? background.hue : HSLColor.fromColor(AppEventThemeController.instance.lightColor).hue;
-    final complement = ((hue + 180) % 360).toDouble();
-    Color tint(double offset) => HSLColor.fromAHSL(1, (complement + offset) % 360,
-      background.saturation.clamp(0.55, 0.8).toDouble(), background.lightness > 0.5 ? 0.30 : 0.75).toColor();
-    final colors = side == 0 ? [tint(0), tint(0)] : [tint(-30), tint(30)];
-    final minimumLuminance = colors.map((color) => color.computeLuminance()).reduce((a, b) => a < b ? a : b);
-    return (LinearGradient(colors: colors), minimumLuminance > 0.179 ? Colors.black : Colors.white);
+  static Color colorFor(Color background, PlayerLinkTone tone) {
+    final hsl = HSLColor.fromColor(background);
+    return HSLColor.fromAHSL(1, (hsl.hue + tone.hueOffset) % 360,
+      hsl.saturation.clamp(0.55, 0.8).toDouble(), hsl.lightness > 0.5 ? 0.30 : 0.75).toColor();
   }
 
   @override
@@ -32,9 +27,11 @@ class PlayerLinkTag extends StatelessWidget {
       final roster = context.watch<PlayersProvider?>();
       final identity = roster?.identityOf(name);
       if (roster == null || identity == null || !AchievementService.instance.owns(RewardShop.links)) return builder(null, null);
-      final side = roster.linkedSideOf(name);
-      final palette = side == null ? null : _palette(context, side);
-      final tag = builder(palette?.$1, palette?.$2);
+      final tone = roster.linkedToneOf(name);
+      final base = AppEventPalette.customNormalActive ? AppEventPalette.normalColor : AppEventPalette.scaffoldColor(context);
+      final background = tone == null ? null : colorFor(base, tone);
+      final ink = background == null ? null : (background.computeLuminance() > 0.179 ? Colors.black : Colors.white);
+      final tag = builder(background, ink);
       return DragTarget<Object>(
         key: ValueKey('link-player-$name'),
         onWillAcceptWithDetails: (details) => roster.canLink(details.data, identity),
