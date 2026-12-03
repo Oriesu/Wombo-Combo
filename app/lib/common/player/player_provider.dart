@@ -28,9 +28,7 @@ class PlayersProvider extends ChangeNotifier {
 
   final List<String> _players = <String>[];
   final _identities = <String, Object>{};
-  final _remainingDraws = <Object>{};
   final _links = <_PlayerLink>[];
-  Object? _lastDraw;
   late final UnmodifiableListView<String> _playersView = UnmodifiableListView<String>(_players);
 
   List<String> get players => _playersView;
@@ -72,28 +70,19 @@ class PlayersProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-  String drawPlayer(List<String> eligible, Random random, {String? turnPlayer, String? lastLinkedPlayer}) {
-    List<String> unplayed() => eligible.where((name) => _remainingDraws.contains(identityOf(name))).toList();
-    var pending = unplayed();
-    if (pending.isEmpty) {
-      _remainingDraws
-        ..clear()
-        ..addAll(_identities.values);
-      pending = unplayed();
-      if (pending.length > 1) pending.removeWhere((name) => identical(identityOf(name), _lastDraw));
-    }
-    final chosen = LinkedPlayerDraw.pick(eligible, random, nameOf: (name) => name,
-      partners: [linkedPartnerOf(turnPlayer), linkedPartnerOf(lastLinkedPlayer)], fallback: pending.isEmpty ? eligible : pending);
-    _lastDraw = identityOf(chosen);
-    _remainingDraws.remove(_lastDraw);
-    return chosen;
+  String drawPromptPlayer(List<String> eligible, Random random, {String? turnPlayer, required List<String> previousPlayers}) {
+    final turnPartner = linkedPartnerOf(turnPlayer);
+    final previousPartner = previousPlayers.reversed.map(linkedPartnerOf).where(eligible.contains).firstOrNull;
+    final partners = [turnPartner, previousPartner];
+    final otherPlayers = eligible.where((name) => !partners.contains(name)).toList();
+    return LinkedPlayerDraw.pick(eligible, random, nameOf: (name) => name,
+      partners: partners, fallback: otherPlayers.isEmpty ? eligible : otherPlayers);
   }
 
   void _addToRoster(String name) {
     final identity = Object();
     _players.add(name);
     _identities[name] = identity;
-    _remainingDraws.add(identity);
   }
 
   static const reviewPlayerName = 'TestingAndReview';
@@ -113,9 +102,7 @@ class PlayersProvider extends ChangeNotifier {
     final identity = _identities.remove(name);
     if (identity == null) return;
     _players.remove(name);
-    _remainingDraws.remove(identity);
     _links.remove(_linkFor(identity));
-    if (identical(_lastDraw, identity)) _lastDraw = null;
     _notifyAndSync();
   }
 
@@ -127,9 +114,7 @@ class PlayersProvider extends ChangeNotifier {
     if (_players.isEmpty) return;
     _players.clear();
     _identities.clear();
-    _remainingDraws.clear();
     _links.clear();
-    _lastDraw = null;
     _notifyAndSync();
   }
 

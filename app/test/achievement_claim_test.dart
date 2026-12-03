@@ -316,25 +316,55 @@ void main() {
     final random = Random(23);
     final drawRoster = PlayersProvider(initialPlayers: names);
     addTearDown(drawRoster.dispose);
-    final firstCycle = List.generate(names.length, (_) => drawRoster.drawPlayer(names, random));
-    final nextCycle = List.generate(names.length, (_) => drawRoster.drawPlayer(names, random));
-    expect(firstCycle.toSet(), names.toSet());
-    expect(nextCycle.toSet(), names.toSet());
-    expect(firstCycle.last, isNot(nextCycle.first));
+
+    List<String> select(String text, {bool hasTurnPlayer = true}) => PromptUtils.createSelection(
+      poolKey: 'test', index: 0, text: text, players: names, hasTurnPlayer: hasTurnPlayer, processPlaceholders: true,
+      playerRoster: drawRoster, random: random
+    ).playerBindings;
+
+    List<String> sample({required List<String> eligible, List<String> previous = const [], String? turn}) =>
+      List.generate(6000, (_) => drawRoster.drawPromptPlayer(eligible, random, turnPlayer: turn, previousPlayers: previous));
+
+    void expectProbability(List<String> draws, String name, double probability) {
+      expect(draws.where((draw) => draw == name).length / draws.length, closeTo(probability, 0.025), reason: name);
+    }
+
+    expect(PromptUtils.canProcessText('---- ----', ['Ana', 'Bea']), isFalse);
+    expect(PromptUtils.canProcessText('---- ----', ['Ana', 'Bea'], hasTurnPlayer: false), isTrue);
+    final unlinked = List.generate(6000, (_) => select('----').single);
+    expect(unlinked, isNot(contains('Ana')));
+    for (final name in names.skip(1)) {
+      expectProbability(unlinked, name, 0.25);
+    }
 
     drawRoster.toggleLink(drawRoster.identityOf('Ana')!, drawRoster.identityOf('Bea')!);
-    final currentTurn = List.generate(1200, (_) => PromptUtils.createSelection(
-      poolKey: 'test', index: 0, text: '----', players: names, excludeCurrentPlayer: true, processPlaceholders: true,
-      playerRoster: drawRoster, random: random
-    ).playerBindings.single);
+    drawRoster.toggleLink(drawRoster.identityOf('Leo')!, drawRoster.identityOf('Mila')!);
+    final currentTurn = List.generate(6000, (_) => select('----').single);
     expect(currentTurn, isNot(contains('Ana')));
-    expect(currentTurn.where((name) => name == 'Bea').length, greaterThanOrEqualTo(600));
-    final followUps = List.generate(2000, (_) => PromptUtils.createSelection(
-      poolKey: 'test', index: 0, text: '---- / ----', players: names, hasTurnPlayer: false, processPlaceholders: true,
-      playerRoster: drawRoster, random: random
-    ).playerBindings).where((draw) => draw.first == 'Ana').toList();
-    expect(followUps.length, greaterThan(250));
-    expect(followUps.where((draw) => draw.last == 'Bea').length, greaterThanOrEqualTo(followUps.length / 2));
+    expectProbability(currentTurn, 'Bea', 0.5);
+    for (final name in ['Leo', 'Mila', 'Nora']) {
+      expectProbability(currentTurn, name, 1 / 6);
+    }
+
+    final followUps = sample(eligible: ['Bea', 'Mila', 'Nora'], previous: ['Leo']);
+    expectProbability(followUps, 'Mila', 0.5);
+    expectProbability(followUps, 'Bea', 0.25);
+    expectProbability(followUps, 'Nora', 0.25);
+
+    final twoPartners = sample(eligible: ['Bea', 'Mila', 'Nora'], previous: ['Leo'], turn: 'Ana');
+    expect(twoPartners.toSet(), {'Bea', 'Mila'});
+    expectProbability(twoPartners, 'Bea', 0.5);
+
+    final resolvedPair = sample(eligible: ['Mila', 'Nora'], previous: ['Leo', 'Bea'], turn: 'Ana');
+    expectProbability(resolvedPair, 'Mila', 0.5);
+    expect(resolvedPair.toSet(), {'Mila', 'Nora'});
+
+    final resolvedLaterPair = sample(eligible: ['Bea', 'Nora', 'Eva'], previous: ['Ana', 'Leo', 'Mila']);
+    expectProbability(resolvedLaterPair, 'Bea', 0.5);
+    expectProbability(resolvedLaterPair, 'Nora', 0.25);
+    expectProbability(resolvedLaterPair, 'Eva', 0.25);
+    expect(select('---- ---- ---- ----').toSet(), {'Bea', 'Leo', 'Mila', 'Nora'});
+    expect(select('---- ---- ---- ---- ----', hasTurnPlayer: false).toSet(), names.toSet());
 
     await tester.tap(find.byIcon(Icons.arrow_right));
     await tester.pumpAndSettle();

@@ -34,12 +34,14 @@ class PromptUtils {
     String text,
     List<String> players, {
       int currentPlayerIndex = 0,
-      bool excludeCurrentPlayer = false
+      bool excludeCurrentPlayer = false,
+      bool hasTurnPlayer = true
     }) {
       final placeholderCount = '----'.allMatches(text).length;
       if (placeholderCount == 0) return true;
 
-      final availablePlayers = getAvailablePlayers(players, currentPlayerIndex: currentPlayerIndex, excludeCurrentPlayer: excludeCurrentPlayer);
+      final availablePlayers = getAvailablePlayers(players, currentPlayerIndex: currentPlayerIndex,
+        excludeCurrentPlayer: excludeCurrentPlayer || hasTurnPlayer);
 
       return availablePlayers.length >= placeholderCount;
     }
@@ -72,19 +74,17 @@ class PromptUtils {
     final availablePlayers = getAvailablePlayers(
       players,
       currentPlayerIndex: currentPlayerIndex,
-      excludeCurrentPlayer: excludeCurrentPlayer
+      excludeCurrentPlayer: excludeCurrentPlayer || hasTurnPlayer
     );
     final turnPlayer = hasTurnPlayer && currentPlayerIndex >= 0 && currentPlayerIndex < players.length
         ? players[currentPlayerIndex] : null;
     final playerBindings = <String>[];
-    String? lastLinkedPlayer;
     while (playerBindings.length < playerCount && availablePlayers.isNotEmpty) {
-      final picked = playerRoster?.drawPlayer(availablePlayers, generator,
-        turnPlayer: turnPlayer, lastLinkedPlayer: lastLinkedPlayer) ??
+      final picked = playerRoster?.drawPromptPlayer(availablePlayers, generator,
+        turnPlayer: turnPlayer, previousPlayers: playerBindings) ??
           availablePlayers[generator.nextInt(availablePlayers.length)];
       availablePlayers.remove(picked);
       playerBindings.add(picked);
-      if (playerRoster?.linkedPartnerOf(picked) != null) lastLinkedPlayer = picked;
     }
 
     return PromptSelection(poolKey: poolKey, index: index, playerBindings: playerBindings, numberBindings: numberBindings,
@@ -140,13 +140,9 @@ class PromptUtils {
       int currentPlayerIndex = 0,
       bool excludeCurrentPlayer = false
     }) {
-      if (!excludeCurrentPlayer) return List<String>.from(players);
-      if (players.isEmpty) return <String>[];
-
-      return <String>[
-        for (int i = 0; i < players.length; i++)
-          if (i != currentPlayerIndex) players[i]
-      ];
+      final excluded = excludeCurrentPlayer && currentPlayerIndex >= 0 && currentPlayerIndex < players.length
+          ? players[currentPlayerIndex] : null;
+      return players.toSet().where((name) => name != excluded).toList();
     }
 }
 
@@ -294,7 +290,8 @@ class PromptGameLogic {
           final text = source[index];
           if (isSelectable != null && !isSelectable(text)) return false;
           if (!processPlaceholders) return true;
-          return PromptUtils.canProcessText(text, players, currentPlayerIndex: turnIndex, excludeCurrentPlayer: excludeCurrentPlayer);
+          return PromptUtils.canProcessText(text, players, currentPlayerIndex: turnIndex,
+            excludeCurrentPlayer: excludeCurrentPlayer, hasTurnPlayer: !resolveTeamVersus);
         }
       );
 
