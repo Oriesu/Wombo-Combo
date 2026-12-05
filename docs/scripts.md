@@ -139,9 +139,9 @@ The capture locale list includes device tags for all Google Play store listing l
 | `android_device.sh` | Connected physical Android device, default serial `ZY22MGVTBR` |
 | `web.sh` | Release build and local HTTP server |
 
-Android scripts compile debug APKs, verify device identity and connection, reuse an already-running matching emulator, wait for startup and launch the installed application. The default installation uses `adb install -r` to retain data. Select another physical device with `DEVICE=SERIAL ./scripts/run/android_device.sh`.
+Android scripts compile debug APKs, verify device identity and connection, reuse an already-running matching emulator, wait for startup and launch the installed application. The emulator scripts install with `adb install -r`, then clear the app's local data with `adb shell pm clear` before launching it. Append `--keep-data` to preserve progress and settings when testing updates. The physical-device script retains data by default; select another physical device with `DEVICE=SERIAL ./scripts/run/android_device.sh`.
 
-For clean installation, append `--clean` to an Android entry point. This uninstalls the application and deletes its local data. Both emulator scripts also request cache trimming to free 1 GB before installation. Emulators remain running after the script finishes.
+For a full clean installation, append `--clean` to an Android entry point. This uninstalls the application before installation and deletes its local data. `--clean` and `--keep-data` cannot be combined. Android Legacy requests cache trimming to free 2 GB before installation; modern Android requests 1 GB only with `--clean`. Emulators remain running after the script finishes.
 
 The Android scripts default to Java 17 at `/usr/lib/jvm/java-17-openjdk-amd64`, Android SDK at `$HOME/Android/Sdk`, modern Flutter at `$HOME/flutter/bin/flutter` and Legacy at `$HOME/flutter_legacy/bin/flutter`. Set `JAVA_HOME`, `ANDROID_HOME` (or `ANDROID_SDK_ROOT`) and `FLUTTER_BIN` to override paths. Bash, ADB and GNU `timeout` are required for emulator execution.
 
