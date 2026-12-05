@@ -181,9 +181,17 @@
 </head>
 <body>
   <script>
-    if (/^\/(privacidad|creditos)\/?$/.test(window.location.pathname)) {
+    const publicPageTitles = new Map([
+      ['/privacidad', 'Privacy policy'],
+      ['/creditos', 'Credits and licenses'],
+      ['/accesibilidad', 'Accessibility'],
+      ['/sobre', 'About Wombo Combo'],
+      ['/soporte', 'Support'],
+    ]);
+    const publicPageTitle = publicPageTitles.get(window.location.pathname.replace(/\/$/, ''));
+    if (publicPageTitle) {
       document.documentElement.lang = 'en';
-      document.title = (window.location.pathname.startsWith('/creditos') ? 'Credits and licenses' : 'Privacy policy') + ' | Wombo Combo';
+      document.title = publicPageTitle + ' | Wombo Combo';
       document.documentElement.classList.add('public-info');
     }
   </script>

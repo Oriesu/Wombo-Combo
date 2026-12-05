@@ -144,7 +144,9 @@ Include small and large displays, long names, a right-to-left locale, a locale w
 
 ## Public information pages
 
-Credits and Privacy reuse the web app theme and text scaling. The screens expose headings to assistive technology, mark their content as English and support text selection. Verify keyboard navigation, screen-reader headings and readability with enlarged text on both routes.
+The [public accessibility page](https://wombocombo.netlify.app/accesibilidad) summarizes available adaptations, known barriers, verification limitations and ways to report accessibility problems. It does not assert WCAG conformance. The web app accepts `/accesibilidad` and `/accesibilidad/`.
+
+Credits, Privacy and Accessibility reuse the web app theme and text scaling. The screens expose headings to assistive technology, mark their content as English and support text selection. Verify keyboard navigation, screen-reader headings and readability with enlarged text on all three pages, including direct entry and navigation between them.
 
 ## Reporting accessibility barriers
 

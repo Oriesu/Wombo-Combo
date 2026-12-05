@@ -1,6 +1,6 @@
 # Licenses, credits and third-party acknowledgements
 
-This file contains the repository credits and links to applicable license texts, notices and provenance records. The localized **View licenses** button in Android, Android Legacy, iOS and Web points to the [public credits page](https://wombocombo.netlify.app/creditos/). A separate Flutter licenses button opens the software notices collected by Flutter from the application bundle; the web credits page also provides direct access to its software notices.
+This file contains the repository credits and links to applicable license texts, notices and provenance records. The localized **About Wombo Combo** button in Android, Android Legacy, iOS and Web points to the [public credits page](https://wombocombo.netlify.app/creditos/). A separate Flutter licenses button opens the software notices collected by Flutter from the application bundle; the web credits page also provides direct access to its software notices.
 
 ## License directory
 

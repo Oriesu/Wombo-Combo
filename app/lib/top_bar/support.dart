@@ -9,7 +9,7 @@ import 'audio/app_audio_controller.dart';
 import 'first_visit_notices.dart';
 
 const _linktreeUrl = 'https://linktr.ee/Oriesu';
-const _licensesUrl = 'https://wombocombo.netlify.app/creditos/';
+const _aboutUrl = 'https://wombocombo.netlify.app/sobre/';
 const _paypalUrl = 'https://www.paypal.com/qrcodes/p2pqrc/KLRAD9FJ2Y5YY';
 const _buyMeACoffeeUrl = 'https://buymeacoffee.com/oriesu';
 
@@ -143,7 +143,7 @@ class _SupportOverlay extends StatelessWidget {
                           const SizedBox(width: 8),
                           Expanded(
                             child: TextButton.icon(
-                              onPressed: () => _openLink(context, _licensesUrl),
+                              onPressed: () => _openLink(context, _aboutUrl),
                               icon: Icon(Icons.open_in_new, size: LayoutMetrics.icon(context, 23)),
                               label: Text(context.l10n.supportLicenses, textAlign: TextAlign.center),
                               style: TextButton.styleFrom(

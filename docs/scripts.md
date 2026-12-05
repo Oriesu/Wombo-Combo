@@ -145,7 +145,21 @@ For a full clean installation, append `--clean` to an Android entry point. This 
 
 The Android scripts default to Java 17 at `/usr/lib/jvm/java-17-openjdk-amd64`, Android SDK at `$HOME/Android/Sdk`, modern Flutter at `$HOME/flutter/bin/flutter` and Legacy at `$HOME/flutter_legacy/bin/flutter`. Set `JAVA_HOME`, `ANDROID_HOME` (or `ANDROID_SDK_ROOT`) and `FLUTTER_BIN` to override paths. Bash, ADB and GNU `timeout` are required for emulator execution.
 
-Web serves `build/web` at `http://localhost:8080` using Python 3. The script prepares entry points for direct visits to `/creditos/` and `/privacidad/`. Pass a port, for example `./scripts/run/web.sh 8081`. The server binds only to the local interface; stop it with Ctrl+C.
+Web serves `build/web` at `http://localhost:8080` using Python 3. The script prepares entry points for direct visits to `/creditos/`, `/privacidad/`, `/accesibilidad/`, `/sobre/` and `/soporte/`. Pass a port, for example `./scripts/run/web.sh 8081`. The server binds only to the local interface; stop it with Ctrl+C.
+
+### Public website and app-ads.txt
+
+The public information routes accept paths with or without a trailing slash. Check all five pages directly, including on a landscape touch device, and confirm their English content and navigation. The About button in the app opens `/sobre/`; the separate Flutter licenses button is unchanged.
+
+The English Support page includes a report form using the shared `BugReportLogic` and the existing `submit-bug-report` Edge Function. It supports the existing categories, a required description of at most 1,000 characters, a preview and clipboard copy, and a selectable report if submission fails. Web reports add `source: public_support` to the existing diagnostics. The production origin is already allowed; local and preview origins may be rejected by CORS. Test the form with the shared Flutter widget tests (no live submissions). After deployment, verify the production origin and submit a deliberately identified test report only when authorized.
+
+The AdMob seller declaration lives at `platforms/web/web/app-ads.txt`. Netlify publishes it at the root of the website as plain text, and the build checks that it includes the Android publisher declaration. After deployment, verify the live response:
+
+```sh
+curl -fsS -D - https://wombocombo.netlify.app/app-ads.txt
+```
+
+The response should be HTTP 200, with a text/plain content type and the Google seller entry matching the publisher portion of the modern Android AdMob application ID. Confirm the publisher ID and crawler verification status in AdMob, and make sure the developer website in Google Play points to the Netlify site.
 
 ## Release builds
 
@@ -371,7 +385,7 @@ done
 
 On macOS, from platforms/ios, run `bash ../../app/tool/ios/bootstrap_ios.sh` before building a fresh native project. The generated `platforms/ios/ios/` project is local and ignored by Git; keep reproducible native changes in `app/tool/ios/` and its templates. In contrast, the Android native sources and Gradle convention plugin under `app/android/` are canonical and tracked; only their generated outputs and local settings are ignored. It prepares shortcuts/widgets and the locale hook. Its deployment target is iOS 15.0, distinct from the installed Xcode SDK and store submission requirements. The Build and Archive hook declares all four orientations for iPad and the generic Info.plist key, with a portrait-only iPhone override. The release script validates the final IPA's orientations and declared locales before copying it or publishing versions. For manual builds, run `python3 app/tool/ios/sync_ios_localizations.py --verify-ipa PATH` from the repository root. Check signing and the installed Xcode SDK separately.
 
-The checked-in netlify.toml defines base platforms/web, Flutter 3.47.7, command `bash ../../app/tool/web/netlify_build.sh`, publish directory build/web, SPA redirects and cache revalidation. The helper generates the ignored Web icons from the canonical app icon and builds using `flutter build web --release --no-wasm-dry-run`. This is repository configuration, not confirmation of the live hosting provider. For other providers, verify equivalent settings and deployment bindings.
+The checked-in netlify.toml defines base platforms/web, Flutter 3.47.7, command `bash ../../app/tool/web/netlify_build.sh`, publish directory build/web, SPA redirects and cache revalidation. The helper generates the ignored Web icons from the canonical app icon and builds using `flutter build web --release --no-wasm-dry-run`. The production website is [wombocombo.netlify.app](https://wombocombo.netlify.app/). After deployment, verify the home page and direct navigation to `/privacidad/`, `/creditos/` and `/accesibilidad` (with and without trailing slashes). For other providers, verify equivalent settings and deployment bindings.
 
 Store upload, GitHub Release upload and a successful local build are distinct.
 

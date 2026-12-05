@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/link.dart';
 
+import 'support_report_form.dart';
+
 enum PublicInfoPage {
   privacy('/privacidad/', 'Privacy policy'),
-  credits('/creditos/', 'Credits and licenses');
+  credits('/creditos/', 'Credits and licenses'),
+  accessibility('/accesibilidad/', 'Accessibility'),
+  about('/sobre/', 'About Wombo Combo'),
+  support('/soporte/', 'Support');
 
   const PublicInfoPage(this.path, this.title);
 
@@ -59,7 +64,10 @@ class PublicInfoScreen extends StatelessWidget {
                                   ),
                                 ...switch (page) {
                                   PublicInfoPage.privacy => _privacy(textTheme),
-                                  PublicInfoPage.credits => _credits(textTheme)
+                                  PublicInfoPage.credits => _credits(textTheme),
+                                  PublicInfoPage.accessibility => _accessibility(textTheme),
+                                  PublicInfoPage.about => _about(textTheme),
+                                  PublicInfoPage.support => _support(textTheme)
                                 }
                               ]
                             )
@@ -95,6 +103,57 @@ class PublicInfoScreen extends StatelessWidget {
     )
   );
 
+  static List<Widget> _about(TextTheme theme) => [
+    _section(theme, 'What is Wombo Combo?',
+      'Wombo Combo is a collection of social and party games designed for friends to play together. '
+      'It brings together board games, card games, quizzes, team activities and other group challenges in one application. '
+      'The game is intended for adults aged 18 or older; some activities contain references to alcohol or suggestive themes. '
+      'Participation in any challenge is voluntary.'),
+    _section(theme, 'Platforms and features',
+      'Wombo Combo is available for Android (including Android Legacy) and Web, with an iOS version in development. '
+      'Game availability and features may vary by platform. The app includes customizable appearance, language and sound settings, '
+      'achievements and seasonal content. The modern Android version may display advertising; the other versions do not.', [
+        _link('Play in your browser', '/')
+      ]),
+    _section(theme, 'Developer',
+      'Wombo Combo is developed and maintained by Javier Sánchez Martínez (Oriesu). '
+      'The project repository provides source code, documentation and information about third-party materials.', [
+        _link('Wombo Combo on GitHub', 'https://github.com/Oriesu/Wombo-Combo')
+      ]),
+    _section(theme, 'Information and help',
+      'Read our public information pages or contact the developer if you need assistance.', [
+        _link('Support and contact', PublicInfoPage.support.path),
+        _link('Privacy policy', PublicInfoPage.privacy.path),
+        _link('Accessibility', PublicInfoPage.accessibility.path),
+        _link('Credits and licenses', PublicInfoPage.credits.path)
+      ])
+  ];
+
+  static List<Widget> _support(TextTheme theme) => [
+    _section(theme, 'Contact the developer',
+      'For technical problems, questions, translation corrections or feedback, contact the developer, '
+      'Javier Sánchez Martínez (Oriesu), using the email address below. You can also use the report form below or the in-app report form when available.', [
+        _link('javiersanchezmartinez2006@gmail.com', 'mailto:javiersanchezmartinez2006@gmail.com?subject=Wombo%20Combo%20Support')
+      ]),
+    _section(theme, 'Report a problem',
+      'Include the app version, platform, device and operating system or browser version, the affected screen or game, '
+      'steps to reproduce the problem, and what you expected to happen. If necessary, email screenshots that do not contain personal '
+      'information or secret game content. Do not send passwords, account credentials or other sensitive information.'),
+    const SizedBox(height: 16),
+    const SupportReportForm(),
+    _section(theme, 'Troubleshooting',
+      'Make sure you are using the latest available version. Try closing and reopening the app or refreshing the web page. '
+      'If a problem persists, report it with the details above. Avoid clearing app or browser data unless you are willing to lose '
+      'locally stored preferences and progress.'),
+    _section(theme, 'Privacy and accessibility',
+      'For privacy requests, consult the privacy policy and contact the controller by email. For accessibility barriers, '
+      'include the assistive technology or accessibility settings you use and the affected screen or interaction.', [
+        _link('Privacy policy', PublicInfoPage.privacy.path),
+        _link('Accessibility', PublicInfoPage.accessibility.path),
+        _link('About Wombo Combo', PublicInfoPage.about.path)
+      ])
+  ];
+
   static List<Widget> _privacy(TextTheme theme) => [
     Text('Last updated: 1 December 2026', style: theme.bodyMedium),
     _section(theme, 'Controller, scope and age',
@@ -109,7 +168,7 @@ class PublicInfoScreen extends StatelessWidget {
       'backups and progress synchronised with external services are managed separately. Local game data is not automatically sent to the '
       'developer during ordinary gameplay, but some of it may be included in a report you choose to submit.'),
     _section(theme, 'Optional reports and contact',
-      'When you submit a translation, functionality or other problem report, the service hosted on Supabase receives its category, '
+      'When you submit a translation, functionality or other problem report in the app or on the public Support page, the service hosted on Supabase receives its category, '
       'description, date and diagnostics. These may include platform, language, release mode, volume, screen dimensions and scaling, Android '
       'manufacturer, brand, model and operating system version, and depending on the screen, game state or displayed text. You can copy and '
       'review the report before submitting it. Reports are not required to play. To reduce automated submissions, the report service '
@@ -170,6 +229,37 @@ class PublicInfoScreen extends StatelessWidget {
       'practices change.', [
         _link('Email the controller', 'mailto:javiersanchezmartinez2006@gmail.com'),
         _link('Spanish Data Protection Agency', 'https://www.aepd.es/')
+      ])
+  ];
+
+  static List<Widget> _accessibility(TextTheme theme) => [
+    _section(theme, 'Scope',
+      'Wombo Combo provides accessibility adaptations across Android, Android Legacy, iOS and Web. '
+      'This information describes available features and known limitations; it is not a declaration of WCAG conformance.'),
+    _section(theme, 'Appearance, text and motion',
+      'The app supports text scaling, responsive layouts, dark and high-contrast appearance, configurable colors and adjustable audio. '
+      'Compatible screens respect system reduced-motion settings by shortening or removing animations. '
+      'Motion required by game mechanics may remain, and contrast and readability have not been verified for every custom palette or layout.'),
+    _section(theme, 'Assistive technology',
+      'Semantic labels, button roles, selection states and live announcements are provided where implemented. '
+      'Selected games announce prompts, card states, scores or results. '
+      'Compatibility with TalkBack, VoiceOver, voice control, web screen readers and keyboard navigation varies by platform and game. '
+      'Complete runtime testing with these technologies is still required.'),
+    _section(theme, 'Known barriers',
+      'Timed, reflex, visual-search, precision and simultaneous-interaction games may lack equivalent nonvisual, untimed or '
+      'single-switch alternatives. Drag-and-drop, spatial board navigation and gestures may also present barriers. '
+      'Screen readers may speak secret words or cards after they are revealed. '
+      'Physical and social challenges may require abilities beyond the interface.'),
+    _section(theme, 'Evaluation',
+      'WCAG 2.2 is used as a design and evaluation reference. Systematic contrast measurement and complete screen-reader and keyboard '
+      'testing are necessary before claiming conformance. Automated tests alone do not establish accessibility.', [
+        _link('WCAG 2.2', 'https://www.w3.org/TR/WCAG22/'),
+        _link('Technical accessibility guide', 'https://github.com/Oriesu/Wombo-Combo/blob/main/docs/accessibility.md')
+      ]),
+    _section(theme, 'Report an accessibility barrier',
+      'Use the in-app report form if accessible, or contact the developer by email. Include the app version, platform, screen or game, '
+      'assistive technology, reproduction steps and expected and observed behavior. Avoid sharing personal information or secret game content.', [
+        _link('Email the developer', 'mailto:javiersanchezmartinez2006@gmail.com')
       ])
   ];
 
