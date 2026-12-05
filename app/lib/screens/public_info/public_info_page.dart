@@ -3,7 +3,8 @@ import 'package:url_launcher/link.dart';
 
 enum PublicInfoPage {
   privacy('/privacidad/', 'Privacy policy'),
-  credits('/creditos/', 'Credits and licenses');
+  credits('/creditos/', 'Credits and licenses'),
+  accessibility('/accesibilidad/', 'Accessibility');
 
   const PublicInfoPage(this.path, this.title);
 
@@ -59,7 +60,8 @@ class PublicInfoScreen extends StatelessWidget {
                                   ),
                                 ...switch (page) {
                                   PublicInfoPage.privacy => _privacy(textTheme),
-                                  PublicInfoPage.credits => _credits(textTheme)
+                                  PublicInfoPage.credits => _credits(textTheme),
+                                  PublicInfoPage.accessibility => _accessibility(textTheme)
                                 }
                               ]
                             )
@@ -170,6 +172,37 @@ class PublicInfoScreen extends StatelessWidget {
       'practices change.', [
         _link('Email the controller', 'mailto:javiersanchezmartinez2006@gmail.com'),
         _link('Spanish Data Protection Agency', 'https://www.aepd.es/')
+      ])
+  ];
+
+  static List<Widget> _accessibility(TextTheme theme) => [
+    _section(theme, 'Scope',
+      'Wombo Combo provides accessibility adaptations across Android, Android Legacy, iOS and Web. '
+      'This information describes available features and known limitations; it is not a declaration of WCAG conformance.'),
+    _section(theme, 'Appearance, text and motion',
+      'The app supports text scaling, responsive layouts, dark and high-contrast appearance, configurable colors and adjustable audio. '
+      'Compatible screens respect system reduced-motion settings by shortening or removing animations. '
+      'Motion required by game mechanics may remain, and contrast and readability have not been verified for every custom palette or layout.'),
+    _section(theme, 'Assistive technology',
+      'Semantic labels, button roles, selection states and live announcements are provided where implemented. '
+      'Selected games announce prompts, card states, scores or results. '
+      'Compatibility with TalkBack, VoiceOver, voice control, web screen readers and keyboard navigation varies by platform and game. '
+      'Complete runtime testing with these technologies is still required.'),
+    _section(theme, 'Known barriers',
+      'Timed, reflex, visual-search, precision and simultaneous-interaction games may lack equivalent nonvisual, untimed or '
+      'single-switch alternatives. Drag-and-drop, spatial board navigation and gestures may also present barriers. '
+      'Screen readers may speak secret words or cards after they are revealed. '
+      'Physical and social challenges may require abilities beyond the interface.'),
+    _section(theme, 'Evaluation',
+      'WCAG 2.2 is used as a design and evaluation reference. Systematic contrast measurement and complete screen-reader and keyboard '
+      'testing are necessary before claiming conformance. Automated tests alone do not establish accessibility.', [
+        _link('WCAG 2.2', 'https://www.w3.org/TR/WCAG22/'),
+        _link('Technical accessibility guide', 'https://github.com/Oriesu/Wombo-Combo/blob/main/docs/accessibility.md')
+      ]),
+    _section(theme, 'Report an accessibility barrier',
+      'Use the in-app report form if accessible, or contact the developer by email. Include the app version, platform, screen or game, '
+      'assistive technology, reproduction steps and expected and observed behavior. Avoid sharing personal information or secret game content.', [
+        _link('Email the developer', 'mailto:javiersanchezmartinez2006@gmail.com')
       ])
   ];
 
