@@ -68,7 +68,7 @@ class BugReportLogic {
   }) async {
     final report = await buildReport(context: context, category: category, additionalInfo: additionalInfo, extraDiagnostics: extraDiagnostics);
 
-    await submitBugReport(_submitUrl, _anonKey, report);
+    await sendPreparedReport(report);
   }
 
   static Future<void> copyReport({
@@ -79,8 +79,12 @@ class BugReportLogic {
   }) async {
     final report = await buildReport(context: context, category: category, additionalInfo: additionalInfo, extraDiagnostics: extraDiagnostics);
 
-    await Clipboard.setData(ClipboardData(text: report));
+    await copyPreparedReport(report);
   }
+
+  static Future<void> sendPreparedReport(String report) => submitBugReport(_submitUrl, _anonKey, report);
+
+  static Future<void> copyPreparedReport(String report) => Clipboard.setData(ClipboardData(text: report));
 
   static Future<Map<String, Object?>> _collectDiagnostics(
     BuildContext context, {

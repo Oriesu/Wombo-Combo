@@ -151,6 +151,8 @@ Web serves `build/web` at `http://localhost:8080` using Python 3. The script pre
 
 The public information routes accept paths with or without a trailing slash. Check all five pages directly, including on a landscape touch device, and confirm their English content and navigation. The About button in the app opens `/sobre/`; the separate Flutter licenses button is unchanged.
 
+The English Support page includes a report form using the shared `BugReportLogic` and the existing `submit-bug-report` Edge Function. It supports the existing categories, a required description of at most 1,000 characters, a preview and clipboard copy, and a selectable report if submission fails. Web reports add `source: public_support` to the existing diagnostics. The production origin is already allowed; local and preview origins may be rejected by CORS. Test the form with the shared Flutter widget tests (no live submissions). After deployment, verify the production origin and submit a deliberately identified test report only when authorized.
+
 The AdMob seller declaration lives at `platforms/web/web/app-ads.txt`. Netlify publishes it at the root of the website as plain text, and the build checks that it includes the Android publisher declaration. After deployment, verify the live response:
 
 ```sh

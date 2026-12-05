@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/link.dart';
 
+import 'support_report_form.dart';
+
 enum PublicInfoPage {
   privacy('/privacidad/', 'Privacy policy'),
   credits('/creditos/', 'Credits and licenses'),
@@ -130,13 +132,15 @@ class PublicInfoScreen extends StatelessWidget {
   static List<Widget> _support(TextTheme theme) => [
     _section(theme, 'Contact the developer',
       'For technical problems, questions, translation corrections or feedback, contact the developer, '
-      'Javier Sánchez Martínez (Oriesu), using the email address below. You can also use the in-app report form when available.', [
+      'Javier Sánchez Martínez (Oriesu), using the email address below. You can also use the report form below or the in-app report form when available.', [
         _link('javiersanchezmartinez2006@gmail.com', 'mailto:javiersanchezmartinez2006@gmail.com?subject=Wombo%20Combo%20Support')
       ]),
     _section(theme, 'Report a problem',
       'Include the app version, platform, device and operating system or browser version, the affected screen or game, '
-      'steps to reproduce the problem, and what you expected to happen. Screenshots may help if they do not contain personal '
+      'steps to reproduce the problem, and what you expected to happen. If necessary, email screenshots that do not contain personal '
       'information or secret game content. Do not send passwords, account credentials or other sensitive information.'),
+    const SizedBox(height: 16),
+    const SupportReportForm(),
     _section(theme, 'Troubleshooting',
       'Make sure you are using the latest available version. Try closing and reopening the app or refreshing the web page. '
       'If a problem persists, report it with the details above. Avoid clearing app or browser data unless you are willing to lose '
@@ -164,7 +168,7 @@ class PublicInfoScreen extends StatelessWidget {
       'backups and progress synchronised with external services are managed separately. Local game data is not automatically sent to the '
       'developer during ordinary gameplay, but some of it may be included in a report you choose to submit.'),
     _section(theme, 'Optional reports and contact',
-      'When you submit a translation, functionality or other problem report, the service hosted on Supabase receives its category, '
+      'When you submit a translation, functionality or other problem report in the app or on the public Support page, the service hosted on Supabase receives its category, '
       'description, date and diagnostics. These may include platform, language, release mode, volume, screen dimensions and scaling, Android '
       'manufacturer, brand, model and operating system version, and depending on the screen, game state or displayed text. You can copy and '
       'review the report before submitting it. Reports are not required to play. To reduce automated submissions, the report service '
