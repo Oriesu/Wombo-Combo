@@ -40,6 +40,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    AppEventThemeController.instance.addListener(_onSeasonChanged);
     _logShop('init timezone=${DateTime.now().timeZoneOffset} lifecycle=${WidgetsBinding.instance.lifecycleState}');
     _refresh();
     _countdownTimer = Timer.periodic(const Duration(seconds: 1), (timer) {
@@ -60,14 +61,18 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     if (state == AppLifecycleState.resumed) _refresh();
   }
 
+  void _onSeasonChanged() {
+    if (mounted) unawaited(_refresh());
+  }
+
   Future<void> _refresh() async {
     final request = ++_refreshSequence;
     final elapsed = Stopwatch()..start();
     _logShop('refresh=$request start');
     try {
       final selection = await service.shopSelection();
-      if (!mounted) {
-        _logShop('refresh=$request ignored: disposed');
+      if (!mounted || request != _refreshSequence) {
+        _logShop('refresh=$request ignored: disposed or superseded');
         return;
       }
       _logShop('refresh=$request loaded elapsedMs=${elapsed.elapsedMilliseconds} '
@@ -82,7 +87,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
       _timer = Timer(nextRefresh.difference(now), _refresh);
     } catch (error, stack) {
       _logShop('refresh=$request failed elapsedMs=${elapsed.elapsedMilliseconds} type=${error.runtimeType}\n$stack');
-      if (mounted) setState(() => _loadError = true);
+      if (mounted && request == _refreshSequence) setState(() => _loadError = true);
     }
   }
 
@@ -90,6 +95,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   void dispose() {
     _logShop('dispose');
     WidgetsBinding.instance.removeObserver(this);
+    AppEventThemeController.instance.removeListener(_onSeasonChanged);
     _timer?.cancel();
     _countdownTimer?.cancel();
     _clock.dispose();
