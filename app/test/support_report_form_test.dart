@@ -29,10 +29,10 @@ void main() {
       },
       sendReport: (report) async { sent.add(report); }
     ));
-    expect(tester.widget<ElevatedButton>(find.widgetWithText(ElevatedButton, 'Send report')).onPressed, isNull);
+    expect(tester.widget<ElevatedButton>(find.ancestor(of: find.text('Send report'), matching: find.byWidgetPredicate((widget) => widget is ElevatedButton))).onPressed, isNull);
     await tester.enterText(find.byType(TextField), '   ');
     await tester.pump();
-    expect(tester.widget<ElevatedButton>(find.widgetWithText(ElevatedButton, 'Send report')).onPressed, isNull);
+    expect(tester.widget<ElevatedButton>(find.ancestor(of: find.text('Send report'), matching: find.byWidgetPredicate((widget) => widget is ElevatedButton))).onPressed, isNull);
     await tester.enterText(find.byType(TextField), 'Example error');
     await tester.pump();
     await tapAction(tester, 'Preview report');
@@ -43,6 +43,21 @@ void main() {
     expect(builds, 1);
     expect(find.text('Report sent. Thank you for your feedback.'), findsOneWidget);
     expect(tester.widget<TextField>(find.byType(TextField)).controller!.text, isEmpty);
+  });
+
+  testWidgets('failed submission copies the report and keeps the description', (tester) async {
+    final copied = <String>[];
+    await openForm(tester, SupportReportForm(
+      prepareReport: (context, category, description) async => 'report: $description',
+      sendReport: (report) async { throw StateError('offline'); },
+      copyReport: (report) async { copied.add(report); }
+    ));
+    await tester.enterText(find.byType(TextField), 'Example error');
+    await tester.pump();
+    await tapAction(tester, 'Send report');
+    expect(copied, ['report: Example error']);
+    expect(find.textContaining('The report was copied'), findsOneWidget);
+    expect(tester.widget<TextField>(find.byType(TextField)).controller!.text, 'Example error');
   });
 
   testWidgets('failed submission and clipboard preserve the report', (tester) async {
