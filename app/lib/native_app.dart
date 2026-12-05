@@ -159,11 +159,13 @@ class NativeAppRuntime extends AppRuntime {
   @override
   void attach(bool Function() isMounted, Future<void> Function() refreshLocale) {
     _isMounted = isMounted;
+    if (!iosBuild) _logPlayUpdate('attach callbackPresent=${checkUpdates != null}');
     AdMobConsentManager.instance.addListener(_handleConsentChanged);
     AppDrinkingRulesController.instance.addListener(appearanceChanged);
     AppActionBridge.setFeatureHandler(_handleAppActionFeature);
     unawaited(refreshLocale());
     WidgetsBinding.instance.addPostFrameCallback((_) async {
+      if (!iosBuild) _logPlayUpdate('first frame; starting consent form and initial shortcut resolution');
       AdMobConsentManager.instance.showConsentFormIfRequired();
       await _consumePendingAppAction();
     });
@@ -186,25 +188,39 @@ class NativeAppRuntime extends AppRuntime {
 
   @override
   void resume() {
+    if (!iosBuild) _logPlayUpdate('resume; alreadyRequested=$_playUpdateCheckRequested');
     unawaited(AchievementService.instance.syncAll());
     if (iosBuild && Platform.isIOS) unawaited(_consumePendingAppAction());
   }
 
   void _handleConsentChanged() {
+    if (!iosBuild) _logPlayUpdate('consent changed allowed=${AdMobConsentManager.instance.gameInteractionAllowed} mounted=${_isMounted()}');
     if (!_isMounted()) return;
     _tryOpenPendingAppAction();
     _maybeCheckForPlayUpdates();
   }
 
   Future<void> _consumePendingAppAction() async {
+    if (!iosBuild) _logPlayUpdate('initial shortcut resolution started');
     final feature = await AppActionBridge.takeInitialFeature();
+    if (!iosBuild) _logPlayUpdate('initial shortcut resolved present=${feature != null} mounted=${_isMounted()}');
     if (!_isMounted()) return;
     _initialAppActionResolved = true;
     if (feature != null) await _handleAppActionFeature(feature);
     _maybeCheckForPlayUpdates();
   }
 
+  void _logPlayUpdate(String message) {
+    debugPrint('[WCPlayUpdate] ${DateTime.now().toIso8601String()} $message');
+  }
+
   void _maybeCheckForPlayUpdates() {
+    if (!iosBuild) {
+      _logPlayUpdate('gate callbackPresent=${checkUpdates != null} mounted=${_isMounted()} '
+        'initialActionResolved=$_initialAppActionResolved openedFromAction=$_openedFromAppAction '
+        'alreadyRequested=$_playUpdateCheckRequested consentAllowed=${AdMobConsentManager.instance.gameInteractionAllowed} '
+        'lifecycle=${WidgetsBinding.instance.lifecycleState}');
+    }
     // Never cover the ad consent form or a game launched from a shortcut.
     // The native layer handles rollout eligibility and per-version cooldown.
     if (checkUpdates == null || !_isMounted() ||
@@ -216,6 +232,7 @@ class NativeAppRuntime extends AppRuntime {
     }
 
     _playUpdateCheckRequested = true;
+    _logPlayUpdate('gate passed; invoking update service');
     unawaited(checkUpdates!());
   }
 

@@ -115,9 +115,11 @@ class AchievementService extends ChangeNotifier {
   Future<ShopSelection> _selectionAt(DateTime now) async {
     await _ensureInitialized();
     final saved = _prefs!.getString(_selectionKey);
+    debugPrint('[WCShopTimer] selectionAt now=${now.toIso8601String()} saved=${saved != null}');
     final previous = saved == null ? null : ShopSelection.fromJson(jsonDecode(saved) as Map<String, dynamic>);
     final owned = _shop.keys.toSet();
     final selection = previous?.at(now, owned) ?? ShopSelection.draw(now, owned);
+    debugPrint('[WCShopTimer] selection previousStart=${previous?.startsAt.toIso8601String()} start=${selection.startsAt.toIso8601String()} expires=${selection.expiresAt.toIso8601String()} changed=${!identical(selection, previous)}');
     if (!identical(selection, previous)) {
       if (!await _prefs!.setString(_selectionKey, jsonEncode(selection.toJson()))) throw StateError('Could not save shop selection');
     }
@@ -125,7 +127,12 @@ class AchievementService extends ChangeNotifier {
   }
 
   Future<ShopSelection> shopSelection() {
-    final next = _mutationQueue.then((_) => _selectionAt(DateTime.now()));
+    final wait = Stopwatch()..start();
+    debugPrint('[WCShopTimer] shopSelection queued');
+    final next = _mutationQueue.then((_) {
+      debugPrint('[WCShopTimer] shopSelection dequeued waitMs=${wait.elapsedMilliseconds}');
+      return _selectionAt(DateTime.now());
+    });
     _mutationQueue = next.then<void>((_) {}, onError: (Object _) {});
     return next;
   }

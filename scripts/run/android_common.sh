@@ -16,12 +16,12 @@ fail() {
 run_android() {
   local platform="$1" device="$2" avd="$3" port="$4" api="$5"
   shift 5
-  local clean=false sdk="$HOME/flutter/bin/flutter" actual deadline
-  if [[ "${1:-}" == --clean ]]; then
-    clean=true
-    shift
-  fi
-  [[ $# -eq 0 ]] || fail 'Uso: script [--clean]'
+  local clean=false keep_data=false sdk="$HOME/flutter/bin/flutter" actual deadline
+  case "${1:-}" in
+    --clean) clean=true; shift ;;
+    --keep-data) keep_data=true; shift ;;
+  esac
+  [[ $# -eq 0 ]] || fail 'Uso: script [--clean | --keep-data]'
   if [[ "$platform" == android_legacy ]]; then
     sdk="$HOME/flutter_legacy/bin/flutter"
   fi
@@ -56,6 +56,10 @@ run_android() {
   "$sdk" pub get
   "$sdk" build apk --debug --target=main.dart --no-pub
   [[ "$(adb -s "$device" get-state 2>/dev/null || true)" == device ]] || fail "Dispositivo desconectado: $device"
+  if [[ -n "$avd" ]]; then
+    actual="$(adb -s "$device" emu avd name | tr -d '\r')"
+    [[ "${actual%%$'\n'*}" == "$avd" ]] || fail "AVD incorrecto en $device: $actual"
+  fi
   if "$clean"; then
     printf 'Instalación limpia: se eliminarán los datos locales de %s en %s.\n' "$PACKAGE" "$device"
     if adb -s "$device" shell pm path "$PACKAGE" | grep '^package:' >/dev/null; then
@@ -69,5 +73,10 @@ run_android() {
     adb -s "$device" shell pm trim-caches 2G
   fi
   adb -s "$device" install -r build/app/outputs/flutter-apk/app-debug.apk
+  if [[ -n "$avd" ]] && ! "$keep_data"; then
+    printf 'Reiniciando los datos locales de %s en %s.\n' "$PACKAGE" "$device"
+    actual="$(adb -s "$device" shell pm clear "$PACKAGE" | tr -d '\r')" || fail "No se pudieron borrar los datos de $PACKAGE en $device"
+    [[ "$actual" == Success ]] || fail "No se pudieron borrar los datos de $PACKAGE en $device: $actual"
+  fi
   adb -s "$device" shell monkey -p "$PACKAGE" 1
 }

@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart' show debugPrint;
 
 import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_service.dart';
@@ -30,38 +31,64 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   final _clock = ValueNotifier(DateTime.now());
   ShopSelection? _selection;
   bool _loadError = false;
+  int _lastLoggedRemaining = -1;
+  int _refreshSequence = 0;
+
+  void _logShop(String message) => debugPrint('[WCShopTimer] ${DateTime.now().toIso8601String()} $message');
 
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    _logShop('init timezone=${DateTime.now().timeZoneOffset} lifecycle=${WidgetsBinding.instance.lifecycleState}');
     _refresh();
-    _countdownTimer = Timer.periodic(const Duration(seconds: 1), (_) => _clock.value = DateTime.now());
+    _countdownTimer = Timer.periodic(const Duration(seconds: 1), (timer) {
+      final now = DateTime.now();
+      final previous = _clock.value;
+      final delta = now.difference(previous).inMilliseconds;
+      if (timer.tick <= 3 || timer.tick % 60 == 0 || delta < 0 || delta > 2500) {
+        _logShop('tick=${timer.tick} wallDeltaMs=$delta selectionReady=${_selection != null} '
+          'remainingMs=${_selection?.expiresAt.difference(now).inMilliseconds}');
+      }
+      _clock.value = now;
+    });
   }
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
+    _logShop('lifecycle=$state');
     if (state == AppLifecycleState.resumed) _refresh();
   }
 
   Future<void> _refresh() async {
+    final request = ++_refreshSequence;
+    final elapsed = Stopwatch()..start();
+    _logShop('refresh=$request start');
     try {
       final selection = await service.shopSelection();
-      if (!mounted) return;
+      if (!mounted) {
+        _logShop('refresh=$request ignored: disposed');
+        return;
+      }
+      _logShop('refresh=$request loaded elapsedMs=${elapsed.elapsedMilliseconds} '
+        'startsAt=${selection.startsAt.toIso8601String()} expiresAt=${selection.expiresAt.toIso8601String()}');
       setState(() { _selection = selection; _loadError = false; });
       _timer?.cancel();
       final now = DateTime.now();
       _clock.value = now;
       final midnight = DateTime(now.year, now.month, now.day + 1);
       final nextRefresh = selection.expiresAt.isBefore(midnight) ? selection.expiresAt : midnight;
+      _logShop('refresh=$request schedule next=${nextRefresh.toIso8601String()} delayMs=${nextRefresh.difference(now).inMilliseconds}');
       _timer = Timer(nextRefresh.difference(now), _refresh);
-    } catch (_) {
+    } catch (error, stack) {
+      _logShop('refresh=$request failed elapsedMs=${elapsed.elapsedMilliseconds} type=${error.runtimeType}\n$stack');
       if (mounted) setState(() => _loadError = true);
     }
   }
 
   @override
   void dispose() {
+    _logShop('dispose');
     WidgetsBinding.instance.removeObserver(this);
     _timer?.cancel();
     _countdownTimer?.cancel();
@@ -197,10 +224,15 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     valueListenable: _clock,
     builder: (context, now, _) {
       final seconds = ((expiresAt.difference(now).inMilliseconds + 999) ~/ 1000).clamp(0, 86400);
+      final template = context.l10n.shopText('nextRefresh');
+      if (_lastLoggedRemaining == -1 || (seconds != _lastLoggedRemaining && (seconds % 60 == 0 || seconds == 0))) {
+        _logShop('render countdown remainingSeconds=$seconds templateHasTime=${template.contains('{time}')}');
+      }
+      _lastLoggedRemaining = seconds;
       final time = [seconds ~/ 3600, seconds ~/ 60 % 60, seconds % 60].map((part) => part.toString().padLeft(2, '0')).join(':');
       return Padding(
         padding: EdgeInsets.symmetric(horizontal: gap, vertical: gap / 2),
-        child: Text(context.l10n.shopText('nextRefresh').replaceAll('{time}', time),
+        child: Text(template.replaceAll('{time}', time),
           key: const ValueKey('shop-countdown'), textAlign: TextAlign.center, style: TextStyle(color: ink))
       );
     }
