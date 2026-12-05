@@ -15,7 +15,7 @@ python3 "$ROOT/app/tool/prepare_sources.py" web
 "$SDK" pub get
 "$(dirname -- "$SDK")/dart" --packages=.dart_tool/package_config.json ../../app/tool/web/generate_web_icons.dart
 "$SDK" build web --release --target=main.dart --no-pub
-for page in creditos privacidad; do
+for page in creditos privacidad accesibilidad sobre soporte; do
   mkdir -p "build/web/$page"
   cp build/web/index.html "build/web/$page/index.html"
 done

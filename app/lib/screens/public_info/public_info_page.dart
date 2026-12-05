@@ -4,7 +4,9 @@ import 'package:url_launcher/link.dart';
 enum PublicInfoPage {
   privacy('/privacidad/', 'Privacy policy'),
   credits('/creditos/', 'Credits and licenses'),
-  accessibility('/accesibilidad/', 'Accessibility');
+  accessibility('/accesibilidad/', 'Accessibility'),
+  about('/sobre/', 'About Wombo Combo'),
+  support('/soporte/', 'Support');
 
   const PublicInfoPage(this.path, this.title);
 
@@ -61,7 +63,9 @@ class PublicInfoScreen extends StatelessWidget {
                                 ...switch (page) {
                                   PublicInfoPage.privacy => _privacy(textTheme),
                                   PublicInfoPage.credits => _credits(textTheme),
-                                  PublicInfoPage.accessibility => _accessibility(textTheme)
+                                  PublicInfoPage.accessibility => _accessibility(textTheme),
+                                  PublicInfoPage.about => _about(textTheme),
+                                  PublicInfoPage.support => _support(textTheme)
                                 }
                               ]
                             )
@@ -96,6 +100,55 @@ class PublicInfoScreen extends StatelessWidget {
       ]
     )
   );
+
+  static List<Widget> _about(TextTheme theme) => [
+    _section(theme, 'What is Wombo Combo?',
+      'Wombo Combo is a collection of social and party games designed for friends to play together. '
+      'It brings together board games, card games, quizzes, team activities and other group challenges in one application. '
+      'The game is intended for adults aged 18 or older; some activities contain references to alcohol or suggestive themes. '
+      'Participation in any challenge is voluntary.'),
+    _section(theme, 'Platforms and features',
+      'Wombo Combo is available for Android (including Android Legacy) and Web, with an iOS version in development. '
+      'Game availability and features may vary by platform. The app includes customizable appearance, language and sound settings, '
+      'achievements and seasonal content. The modern Android version may display advertising; the other versions do not.', [
+        _link('Play in your browser', '/')
+      ]),
+    _section(theme, 'Developer',
+      'Wombo Combo is developed and maintained by Javier Sánchez Martínez (Oriesu). '
+      'The project repository provides source code, documentation and information about third-party materials.', [
+        _link('Wombo Combo on GitHub', 'https://github.com/Oriesu/Wombo-Combo')
+      ]),
+    _section(theme, 'Information and help',
+      'Read our public information pages or contact the developer if you need assistance.', [
+        _link('Support and contact', PublicInfoPage.support.path),
+        _link('Privacy policy', PublicInfoPage.privacy.path),
+        _link('Accessibility', PublicInfoPage.accessibility.path),
+        _link('Credits and licenses', PublicInfoPage.credits.path)
+      ])
+  ];
+
+  static List<Widget> _support(TextTheme theme) => [
+    _section(theme, 'Contact the developer',
+      'For technical problems, questions, translation corrections or feedback, contact the developer, '
+      'Javier Sánchez Martínez (Oriesu), using the email address below. You can also use the in-app report form when available.', [
+        _link('javiersanchezmartinez2006@gmail.com', 'mailto:javiersanchezmartinez2006@gmail.com?subject=Wombo%20Combo%20Support')
+      ]),
+    _section(theme, 'Report a problem',
+      'Include the app version, platform, device and operating system or browser version, the affected screen or game, '
+      'steps to reproduce the problem, and what you expected to happen. Screenshots may help if they do not contain personal '
+      'information or secret game content. Do not send passwords, account credentials or other sensitive information.'),
+    _section(theme, 'Troubleshooting',
+      'Make sure you are using the latest available version. Try closing and reopening the app or refreshing the web page. '
+      'If a problem persists, report it with the details above. Avoid clearing app or browser data unless you are willing to lose '
+      'locally stored preferences and progress.'),
+    _section(theme, 'Privacy and accessibility',
+      'For privacy requests, consult the privacy policy and contact the controller by email. For accessibility barriers, '
+      'include the assistive technology or accessibility settings you use and the affected screen or interaction.', [
+        _link('Privacy policy', PublicInfoPage.privacy.path),
+        _link('Accessibility', PublicInfoPage.accessibility.path),
+        _link('About Wombo Combo', PublicInfoPage.about.path)
+      ])
+  ];
 
   static List<Widget> _privacy(TextTheme theme) => [
     Text('Last updated: 1 December 2026', style: theme.bodyMedium),

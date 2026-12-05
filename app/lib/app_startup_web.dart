@@ -52,6 +52,8 @@ class WebAppRuntime extends AppRuntime {
     '/privacidad' || '/privacidad/' => 'Privacy policy | Wombo Combo',
     '/creditos' || '/creditos/' => 'Credits and licenses | Wombo Combo',
     '/accesibilidad' || '/accesibilidad/' => 'Accessibility | Wombo Combo',
+    '/sobre' || '/sobre/' => 'About Wombo Combo | Wombo Combo',
+    '/soporte' || '/soporte/' => 'Support | Wombo Combo',
     _ => 'Wombo Combo'
   };
 

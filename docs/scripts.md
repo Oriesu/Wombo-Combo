@@ -145,7 +145,19 @@ For a full clean installation, append `--clean` to an Android entry point. This 
 
 The Android scripts default to Java 17 at `/usr/lib/jvm/java-17-openjdk-amd64`, Android SDK at `$HOME/Android/Sdk`, modern Flutter at `$HOME/flutter/bin/flutter` and Legacy at `$HOME/flutter_legacy/bin/flutter`. Set `JAVA_HOME`, `ANDROID_HOME` (or `ANDROID_SDK_ROOT`) and `FLUTTER_BIN` to override paths. Bash, ADB and GNU `timeout` are required for emulator execution.
 
-Web serves `build/web` at `http://localhost:8080` using Python 3. The script prepares entry points for direct visits to `/creditos/` and `/privacidad/`. Pass a port, for example `./scripts/run/web.sh 8081`. The server binds only to the local interface; stop it with Ctrl+C.
+Web serves `build/web` at `http://localhost:8080` using Python 3. The script prepares entry points for direct visits to `/creditos/`, `/privacidad/`, `/accesibilidad/`, `/sobre/` and `/soporte/`. Pass a port, for example `./scripts/run/web.sh 8081`. The server binds only to the local interface; stop it with Ctrl+C.
+
+### Public website and app-ads.txt
+
+The public information routes accept paths with or without a trailing slash. Check all five pages directly, including on a landscape touch device, and confirm their English content and navigation. The About button in the app opens `/sobre/`; the separate Flutter licenses button is unchanged.
+
+The AdMob seller declaration lives at `platforms/web/web/app-ads.txt`. Netlify publishes it at the root of the website as plain text, and the build checks that it includes the Android publisher declaration. After deployment, verify the live response:
+
+```sh
+curl -fsS -D - https://wombocombo.netlify.app/app-ads.txt
+```
+
+The response should be HTTP 200, with a text/plain content type and the Google seller entry matching the publisher portion of the modern Android AdMob application ID. Confirm the publisher ID and crawler verification status in AdMob, and make sure the developer website in Google Play points to the Netlify site.
 
 ## Release builds
 
