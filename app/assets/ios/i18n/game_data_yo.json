@@ -557,7 +557,7 @@
     "Ta ló ṣeé ṣe jù láti lu ihò ọ̀ṣọ́ sí ẹ̀yà ìbímọ rẹ?",
     "Ta ló ṣeé ṣe jù láti jẹ́ kí kondomu rẹ kọjá ọjọ́ lílò?",
     "Ta ló ṣeé ṣe jù láti tú àṣírí jáde láìmọ̀ọ́mọ̀?",
-    "Ta ló ṣeé ṣe jù láti gba ohunkóhun gbọ́? Ẹni náà mu díẹ̀ lẹ́ẹ̀mẹ́ta. Tó bá tún gba èyí gbọ́, jẹ́ kó mu gbogbo mẹ́tẹ̀ẹ̀ta. Tí kò bá gbà, kó mu díẹ̀ lẹ́ẹ̀kan",
+    "Ta ló ṣeé ṣe jù láti gba ohunkóhun gbọ́?",
     "Ta ló ṣeé ṣe jù láti fi ọwọ́ pa ẹ̀yà ìbímọ ara rẹ ní gbangba?",
     "Ta ló ṣeé ṣe jù láti máa fi ọwọ́ pa ẹ̀yà ìbímọ ara rẹ lọ́pọ̀ jù?",
     "Ta ló ṣeé ṣe jù láti wọ ìjà?",
@@ -584,7 +584,7 @@
     "Ta ló ṣeé ṣe jù láti fi fọ́tò síta láìbìkítà bí gbogbo ènìyàn yòókù ṣe burú nínú rẹ?",
     "Ta ló ṣeé ṣe jù láti wọ ìṣòro pẹ̀lú àwọn òbí rẹ nítorí pé ó wà níbí lálẹ́ yìí?",
     "Ta ló ṣeé ṣe jù láti gba ọ̀sẹ̀ méjì kí ó tó dáhùn ìfiranṣẹ́?",
-    "Ta ló ṣeé ṣe jù láti ran ọ lọ́wọ́ nígbà tí o ń dì mọ́ ilé ìgbọ̀nsẹ̀? Áńgẹ́lì yìí lè fi mímu rẹ fún ẹlòmíràn",
+    "Ta ló ṣeé ṣe jù láti ran ọ lọ́wọ́ nígbà tí o ń dì mọ́ ilé ìgbọ̀nsẹ̀?",
     "Ta ló ṣeé ṣe jù láti ní kòfẹ́ àtọwọ́dá tó tóbi jù?",
     "Ta ló ṣeé ṣe jù láti jẹ́ kí wọ́n lé e kúrò ní ilé ijó alẹ́?",
     "Ta ló ṣeé ṣe jù láti ní ìbálòpọ̀ lọ́pọ̀ jù nínú ọjọ́ kan?",
@@ -1395,7 +1395,7 @@
     "Gbogbo ènìyàn mu iye kan náà tí wọ́n mu ní ìyípo tó kọjá"
   ],
   "yoNuncaFrases": [
-    "Ẹ máa yí ká, olúkúlùkù sọ ohun kan tí kò tíì ṣe rí. Ẹnikẹ́ni tó ti ṣe é máa mu",
+    "Ẹ máa yí ká, olúkúlùkù sọ ohun kan tí kò tíì ṣe rí.",
     "Kò sí ẹni tó ti sọ fún mi rí pé temi kékeré",
     "Kò sí ẹni tó ti sọ fún mi rí pé mo máa ń hanrun",
     "Kò sí ẹni tó ti ní kí n rọra nítorí pé mo yara ju rí",
