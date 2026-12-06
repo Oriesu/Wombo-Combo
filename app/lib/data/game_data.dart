@@ -3,7 +3,6 @@ import 'dart:ui' show Locale, PlatformDispatcher;
 import 'package:flutter/foundation.dart' show FlutterError;
 import 'package:flutter/services.dart' show rootBundle;
 
-import '../common/platform_configuration.dart';
 import '../common/app_assets.dart';
 import '../l10n/locale_routes.dart';
 
@@ -133,11 +132,6 @@ class GameData {
           entries.insertAll(45, <String>[localizedPrompt, localizedPrompt]);
         }
         // Catalogs with 29 placeholders are already in sync.
-      }
-      if (key == 'retos' && entries.length == seasonalDareCatalogLength) {
-        for (final index in seasonalDareExclusions) {
-          entries.removeAt(index);
-        }
       }
       result[key] = List<String>.unmodifiable(entries);
     }

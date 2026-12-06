@@ -137,11 +137,11 @@
     "ios": "top_bar/achievements/achievement_native_ui_ios.dart",
     "web": "top_bar/achievements/achievement_native_ui_web.dart"
   },
-  "common/platform_configuration.dart": {
-    "android": "common/platform_configuration_android.dart",
-    "android_legacy": "common/platform_configuration_android_legacy.dart",
-    "ios": "common/platform_configuration_ios.dart",
-    "web": "common/platform_configuration_web.dart"
+  "common/platform_target.dart": {
+    "android": "common/platform_target_android.dart",
+    "android_legacy": "common/platform_target_android_legacy.dart",
+    "ios": "common/platform_target_ios.dart",
+    "web": "common/platform_target_web.dart"
   },
   "app_startup.dart": {
     "android": "app_startup_android.dart",
