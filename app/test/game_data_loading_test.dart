@@ -22,19 +22,13 @@ void main() {
     expect(GameData.frikiQuestions.any((question) => question.contains('(valen expresiones)')), isTrue);
   });
 
-  test('seasonal filtering preserves the selected catalog order', () async {
+  test('current dare catalogs preserve every entry in order', () async {
     final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_ES.json'));
     final catalog = jsonDecode(raw) as Map<String, dynamic>;
     final expected = (catalog['retos'] as List<dynamic>).cast<String>().toList();
     expect(expected.length, seasonalDareCatalogLength);
-    if (usesIosTarget) {
-      expect(expected.length, 253);
-      expect(seasonalDareExclusions, isEmpty);
-    } else {
-      for (final index in seasonalDareExclusions) {
-        expected.removeAt(index);
-      }
-    }
+    expect(expected.length, usesIosTarget ? 253 : 285);
+    expect(seasonalDareExclusions, isEmpty);
     await GameData.loadForLocale(const Locale('es', 'ES'));
     expect(GameData.retos, orderedEquals(expected));
   });
