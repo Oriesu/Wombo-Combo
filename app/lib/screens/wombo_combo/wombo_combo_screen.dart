@@ -73,7 +73,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
       final provider = AssetImage('assets/dados/dado$value.webp');
       unawaited(precacheImage(provider, context));
       final stream = provider.resolve(configuration);
-      final listener = ImageStreamListener((image, _) => image.dispose(), onError: (_, __) {});
+      final listener = ImageStreamListener((image, _) => image.dispose(), onError: (error, stackTrace) {});
       stream.addListener(listener);
       _diceImageStreams.add((stream, listener));
     }
@@ -124,7 +124,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                                 name: logic.currentPlayerName,
                                 position: logic.currentPlayerPosition
                               ),
-                              builder: (context, _, __) => _buildGameInfo(context.read<WomboComboLogic>())
+                              builder: (context, state, child) => _buildGameInfo(context.read<WomboComboLogic>())
                             ),
                           SizedBox(height: sectionGap),
                           SizedBox(
@@ -144,7 +144,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                                   movementStart: logic.movementStartPosition,
                                   movementSteps: logic.movementSteps
                                 ),
-                                builder: (context, state, __) => GameBoard(
+                                builder: (context, state, child) => GameBoard(
                                   playerPositions: state.positions,
                                   players: _logic.players,
                                   movingPlayerIndex: state.movingPlayer,
@@ -174,7 +174,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                                 noPlayers: logic.players.isEmpty,
                                 dice: logic.diceValue
                               ),
-                              builder: (context, _, __) => _buildBottomButtons(context, context.read<WomboComboLogic>())
+                              builder: (context, state, child) => _buildBottomButtons(context, context.read<WomboComboLogic>())
                             )
                         ]
                       )
