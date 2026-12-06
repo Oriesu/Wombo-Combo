@@ -253,7 +253,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
               ? (AppEventPalette.darkAppearance ? AppEventPalette.panelColor : AppEventPalette.primary(context))
               : (AppEventPalette.isHalloween ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.05)),
           borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.1))
+          border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : AppEventPalette.uiWhite.withValues(alpha: 0.1))
         ),
         child: Padding(
           padding: const EdgeInsets.all(8),
@@ -311,7 +311,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
         decoration: BoxDecoration(
           color: AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.05),
           borderRadius: BorderRadius.circular(8),
-          border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.1))
+          border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : AppEventPalette.uiWhite.withValues(alpha: 0.1))
         ),
         child: apuestasActuales.isEmpty ? Center(
           child: Text(
@@ -376,7 +376,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                                 color: AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor : Colors.white.withValues(alpha: 0.1),
                                 borderRadius: BorderRadius.circular(12),
                                 border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-                                    : Colors.white.withValues(alpha: 0.2))
+                                    : AppEventPalette.uiWhite.withValues(alpha: 0.2))
                               ),
                               child: Row(
                                 mainAxisSize: MainAxisSize.min,
@@ -755,7 +755,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
         decoration: BoxDecoration(
           color: AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.05),
           borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.1))
+          border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : AppEventPalette.uiWhite.withValues(alpha: 0.1))
         ),
         child: LayoutBuilder(
           builder: (context, constraints) {

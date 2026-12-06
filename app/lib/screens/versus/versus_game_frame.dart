@@ -116,7 +116,7 @@ class VersusGameFrame extends StatelessWidget {
     Widget panel({required Widget child, EdgeInsets? padding}) => GamePanel(
       width: double.infinity,
       padding: padding ?? const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-      borderColor: highContrast ? Colors.white : Colors.white24,
+      borderColor: highContrast ? AppEventPalette.uiWhite : AppEventPalette.neutralInk(Colors.white24),
       color: highContrast ? Colors.black : null,
       child: child
     );
@@ -149,7 +149,8 @@ class VersusGameFrame extends StatelessWidget {
                             style: GameActionButton.actionStyle(context, tone: start != null ? LightButtonTone.first : null,
                               minimumSize: const Size(0, 50),
                               side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
-                                : (highContrast ? Colors.white : Colors.white24), width: AppEventPalette.isSeasonal ? 1.5 : 1)),
+                                : (highContrast ? AppEventPalette.uiWhite
+                                  : AppEventPalette.neutralInk(Colors.white24)), width: AppEventPalette.isSeasonal ? 1.5 : 1)),
                             child: Text(buttonLabel, textAlign: TextAlign.center, style: TextStyle(
                                 fontWeight: FontWeight.w700,
                                 fontSize: LayoutMetrics.font(context, 15))

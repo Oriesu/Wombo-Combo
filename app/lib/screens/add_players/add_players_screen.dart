@@ -307,7 +307,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                             : AppEventPalette.christmasDarkStyled && !enabled
                             ? AppEventPalette.christmasDisabledRedBorder
                             : AppEventPalette.gridBorder(context).withValues(alpha: enabled ? 1 : 0.45))
-                    : Colors.white.withValues(alpha: enabled ? 0.2 : 0.1)),
+                    : AppEventPalette.uiWhite.withValues(alpha: enabled ? 0.2 : 0.1)),
                 boxShadow: [
                   BoxShadow(color: Colors.black.withValues(alpha: 0.2), blurRadius: 4, offset: const Offset(0, 2))
                 ]
@@ -613,7 +613,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                     SizedBox(height: LayoutMetrics.screenH(context, 10)),
                     Container(
                       height: 1,
-                      color: Colors.white.withValues(alpha: 0.2),
+                      color: AppEventPalette.uiWhite.withValues(alpha: 0.2),
                       margin: EdgeInsets.symmetric(vertical: LayoutMetrics.screenH(context, 10))
                     ),
                     gameGrid()

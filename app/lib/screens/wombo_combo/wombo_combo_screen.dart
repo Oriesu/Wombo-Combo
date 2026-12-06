@@ -280,11 +280,12 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                 onPressed: () => _logic.setPlayersMenuVisible(true),
                 style: ElevatedButton.styleFrom(
                   backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : Colors.white.withValues(alpha: 0.1),
-                  foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground : Colors.white,
+                  foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground : AppEventPalette.uiWhite,
                   padding: EdgeInsets.symmetric(horizontal: width * (20 / 379), vertical: LayoutMetrics.screenH(context, 12)),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(width * (12 / 379)),
-                    side: BorderSide(color: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetBorder : Colors.white.withValues(alpha: 0.2))
+                    side: BorderSide(color: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetBorder
+                      : AppEventPalette.uiWhite.withValues(alpha: 0.2))
                   ),
                   elevation: 0,
                   minimumSize: Size(width * (200 / 379), LayoutMetrics.screenH(context, 44))

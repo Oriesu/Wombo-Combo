@@ -135,7 +135,7 @@ class _SupportOverlay extends StatelessWidget {
                               icon: Icon(Icons.description_outlined, size: LayoutMetrics.icon(context, 23)),
                               label: Text('${MaterialLocalizations.of(context).licensesPageTitle} (Flutter)', textAlign: TextAlign.center),
                               style: TextButton.styleFrom(
-                                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white,
+                                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.uiWhite,
                                 padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8)
                               )
                             )
@@ -147,7 +147,7 @@ class _SupportOverlay extends StatelessWidget {
                               icon: Icon(Icons.open_in_new, size: LayoutMetrics.icon(context, 23)),
                               label: Text(context.l10n.supportLicenses, textAlign: TextAlign.center),
                               style: TextButton.styleFrom(
-                                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white,
+                                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.uiWhite,
                                 padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8)
                               )
                             )
@@ -158,7 +158,7 @@ class _SupportOverlay extends StatelessWidget {
                         onPressed: () => _openLink(context, _linktreeUrl),
                         icon: Icon(Icons.link_rounded, size: LayoutMetrics.icon(context, 23)),
                         label: Text(context.l10n.supportOtherProjects), style: TextButton.styleFrom(
-                          foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white,
+                          foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.uiWhite,
                           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
                           textStyle: TextStyle(
                             fontSize: LayoutMetrics.font(context, 16),

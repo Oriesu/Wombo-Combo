@@ -212,7 +212,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
           color: AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.05),
           borderRadius: BorderRadius.circular(20),
           border: Border.all(color: AppEventPalette.isSeasonal
-              ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.1))
+              ? AppEventPalette.border(context) : AppEventPalette.uiWhite.withValues(alpha: 0.1))
         ),
         child: LayoutBuilder(
           builder: (context, constraints) {
@@ -258,7 +258,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
         decoration: BoxDecoration(
           color: Colors.white.withValues(alpha: 0.1),
           borderRadius: BorderRadius.circular(15),
-          border: Border.all(color: Colors.white.withValues(alpha: 0.3))
+          border: Border.all(color: AppEventPalette.neutralInk(Colors.white30))
         ),
         child: LayoutBuilder(
           builder: (context, constraints) {
@@ -293,7 +293,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
         decoration: BoxDecoration(
           color: Colors.white.withValues(alpha: 0.08),
           borderRadius: BorderRadius.circular(15),
-          border: Border.all(color: Colors.white.withValues(alpha: 0.1))
+          border: Border.all(color: AppEventPalette.uiWhite.withValues(alpha: 0.1))
         ),
         child: LayoutBuilder(
           builder: (context, constraints) {
@@ -438,7 +438,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
               : (AppEventPalette.isHalloween ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.05)),
           borderRadius: BorderRadius.circular(20),
           border: Border.all(color: AppEventPalette.isSeasonal
-              ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.1))
+              ? AppEventPalette.border(context) : AppEventPalette.uiWhite.withValues(alpha: 0.1))
         ),
         child: LayoutBuilder(
           builder: (context, constraints) {
@@ -494,7 +494,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
                 decoration: BoxDecoration(
                   color: Colors.white.withValues(alpha: 0.05),
                   borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: Colors.white.withValues(alpha: 0.3))
+                  border: Border.all(color: AppEventPalette.neutralInk(Colors.white30))
                 ),
                 child: Center(
                   child: FittedBox(
@@ -570,7 +570,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
                 decoration: BoxDecoration(
                   color: Colors.white.withValues(alpha: 0.05),
                   borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: Colors.white.withValues(alpha: 0.3))
+                  border: Border.all(color: AppEventPalette.neutralInk(Colors.white30))
                 ),
                 child: Center(
                   child: FittedBox(
@@ -719,7 +719,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
                 padding: EdgeInsets.all(metrics.padding(24)),
                 darkBackground: darkOverlay,
                 radius: 22,
-                borderColor: Colors.white24,
+                borderColor: AppEventPalette.neutralInk(Colors.white24),
                 gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight,
                   colors: [AppEventPalette.normalTone(const Color(0xFF24103D), 0.30), AppEventPalette.normalTone(const Color(0xFF3A123B), 0.40)]),
                 shadows: [

@@ -147,7 +147,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
               clipBehavior: Clip.antiAlias,
               radius: 22,
               gradient: AppEventPalette.normalOverlayGradient,
-              borderColor: Colors.white.withValues(alpha: 0.16),
+              borderColor: AppEventPalette.uiWhite.withValues(alpha: 0.16),
               shadows: [
                 BoxShadow(color: Colors.black.withValues(alpha: 0.45), blurRadius: 24, offset: const Offset(0, 12))
               ],
@@ -162,7 +162,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                     Row(
                       children: [
                         FaIcon(FontAwesomeIcons.dharmachakra,
-                          color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white,
+                          color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.uiWhite,
                           size: dialogWidth * (19 / 369) * LayoutMetrics.safety),
                         SizedBox(width: LayoutMetrics.screenH(context, 10)),
                         Expanded(
@@ -185,7 +185,8 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                             Navigator.of(context).pop();
                           },
                           icon: Icon(Icons.close,
-                            color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white70,
+                            color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context)
+                              : AppEventPalette.neutralInk(Colors.white70),
                             size: dialogWidth * (24 / 369) * LayoutMetrics.safety)
                         )
                       ]
@@ -223,7 +224,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                                 Positioned(
                                   top: 0,
                                   child: Icon(Icons.arrow_drop_down, size: diameter * (40 / 306) * LayoutMetrics.safety,
-                                    color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white)
+                                    color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.uiWhite)
                                 )
                               ]
                             )
@@ -281,7 +282,8 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                           disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
                             : AppEventPalette.christmasDarkStyled
                               ? AppEventPalette.christmasDisabledOnGreen
-                                  : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white54),
+                                  : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+                    ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : AppEventPalette.neutralInk(Colors.white54)),
                           textStyle: TextStyle(
                             fontSize: dialogWidth * (16 / 369) * LayoutMetrics.safety,
                             fontWeight: FontWeight.w600

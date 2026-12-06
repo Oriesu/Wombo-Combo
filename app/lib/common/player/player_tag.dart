@@ -67,7 +67,7 @@ class PlayerTag extends StatelessWidget {
                           : (AppEventPalette.christmasDarkStyled ? AppEventPalette.darkChristmasGreen : Colors.transparent),
                         shape: BoxShape.circle,
                         border: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                          ? Border.all(color: Colors.white)
+                          ? Border.all(color: AppEventPalette.uiWhite)
                           : (AppEventPalette.christmasDarkStyled ? Border.all(color: AppEventPalette.lightChristmasRed) : null)
                       ),
                       child: Icon(
@@ -97,7 +97,7 @@ class PlayerTag extends StatelessWidget {
                       : (AppEventPalette.christmasDarkStyled ? AppEventPalette.darkChristmasGreen : Colors.transparent),
                     shape: BoxShape.circle,
                     border: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                      ? Border.all(color: Colors.white)
+                      ? Border.all(color: AppEventPalette.uiWhite)
                       : (AppEventPalette.christmasDarkStyled ? Border.all(color: AppEventPalette.lightChristmasRed) : null)
                   ),
                   child: Icon(

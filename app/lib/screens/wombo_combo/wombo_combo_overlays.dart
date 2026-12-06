@@ -63,7 +63,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
     width: metrics.dialogWidth(), constraints: BoxConstraints(maxWidth: metrics.dialogWidth()),
     margin: EdgeInsets.all(metrics.gap(20)), padding: EdgeInsets.all(metrics.padding(padding)),
     color: AppEventPalette.normalTone(const Color(0xFF2a0044), 0.34), radius: 25,
-    borderColor: Colors.white.withValues(alpha: 0.2),
+    borderColor: AppEventPalette.uiWhite.withValues(alpha: 0.2),
     shadows: [BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: 30, offset: Offset(0, shadowOffset))],
     child: child
   );
@@ -127,7 +127,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                           constraints: BoxConstraints(maxHeight: metrics.height * 0.385),
                           padding: EdgeInsets.all(metrics.padding(20)),
                           decoration: _overlayInsetDecoration(16,
-                            regularOutline: Colors.white.withValues(alpha: 0.2)
+                            regularOutline: AppEventPalette.uiWhite.withValues(alpha: 0.2)
                           ),
                           child: AdaptiveScrollableText(
                             key: ValueKey(gameLogic.diceOverlayContent),
@@ -225,7 +225,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                         constraints: BoxConstraints(maxHeight: metrics.height * 0.26),
                         padding: EdgeInsets.all(metrics.padding(20)),
                         decoration: _overlayInsetDecoration(16,
-                            regularOutline: Colors.white.withValues(alpha: 0.2)
+                            regularOutline: AppEventPalette.uiWhite.withValues(alpha: 0.2)
                           ),
                         child: AdaptiveScrollableText(
                           key: ValueKey(gameLogic.currentContent),
@@ -291,12 +291,12 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                             },
                             style: ElevatedButton.styleFrom(
                               backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : Colors.white.withValues(alpha: 0.2),
-                              foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground : Colors.white,
+                              foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground : AppEventPalette.uiWhite,
                               padding: EdgeInsets.symmetric(horizontal: metrics.padding(24), vertical: metrics.gap(14)),
                               shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(12),
                                 side: BorderSide(color: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetBorder
-                                  : Colors.white.withValues(alpha: 0.3))
+                                  : AppEventPalette.neutralInk(Colors.white30))
                               ),
                               minimumSize: Size(metrics.buttonHeight, metrics.buttonHeight)
                             ),
@@ -339,7 +339,8 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
               gradient: AppAccessibility.highContrast(context)
                   ? null : AppEventPalette.background(context).gradient,
               borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: AppEventPalette.isChristmas ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.2)),
+              border: Border.all(color: AppEventPalette.isChristmas ? AppEventPalette.border(context)
+                : AppEventPalette.uiWhite.withValues(alpha: 0.2)),
               boxShadow: [
                 BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: 20, offset: const Offset(0, 10))
               ]

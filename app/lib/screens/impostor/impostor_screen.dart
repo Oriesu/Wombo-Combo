@@ -232,7 +232,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
       icon: Icon(icon), iconSize: control * 0.56, color: color,
       disabledColor: AppEventPalette.christmasDarkStyled ? color.withValues(alpha: 0.55)
           : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-              ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white30),
+              ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : AppEventPalette.neutralInk(Colors.white30)),
       padding: EdgeInsets.zero, constraints: BoxConstraints.tightFor(width: control, height: control)
     );
     return Row(children: [
@@ -261,8 +261,10 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
     final gap = (MediaQuery.sizeOf(context).height * 0.010).clamp(5.0, 9.0).toDouble();
     final inset = LayoutMetrics.byWidth(context, 12, minimum: 9, maximum: 14);
     final smallText = LayoutMetrics.font(context, 13);
-    final dividerColor = AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen.withValues(alpha: 0.6) : Colors.white24;
-    final infoColor = AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82) : Colors.white60;
+    final dividerColor = AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen.withValues(alpha: 0.6)
+      : AppEventPalette.neutralInk(Colors.white24);
+    final infoColor = AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82)
+      : AppEventPalette.neutralInk(Colors.white60);
     Widget divider() => Divider(height: gap * 1.2, color: dividerColor);
     Widget info(String key) => Text(t(key), style: TextStyle(color: infoColor, fontSize: smallText));
 
@@ -563,7 +565,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
           fontSize: 17)
         ),
         trailing: Icon(_choice == candidate.name ? Icons.radio_button_checked : Icons.radio_button_unchecked, color: _choice == candidate.name ? gold
-          : Colors.white54),
+          : AppEventPalette.neutralInk(Colors.white54)),
         onTap: () => setState(() => _choice = candidate.name)
       )
     ),
@@ -640,7 +642,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
               Text(f('votesCount', <String, Object>{'count': vote.value}), style: const TextStyle(color: gold))
             ])
           ),
-        const Divider(color: Colors.white24, height: 30),
+        Divider(color: AppEventPalette.neutralInk(Colors.white24), height: 30),
         if (result.isTie)
           Text(t('votingTie'), textAlign: TextAlign.center, style: const TextStyle(color: gold, fontSize: 18))
         else ...[
@@ -766,7 +768,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                               onPressed: footerAction.onPressed,
                               style: GameActionButton.navigationStyle(context, tone: LightButtonTone.first, fallback: blue,
                                 enabled: footerAction.onPressed != null, padding: const EdgeInsets.symmetric(horizontal: 8),
-                                disabledFill: Colors.white12, disabledForeground: Colors.white54),
+                                disabledFill: Colors.white12, disabledForeground: AppEventPalette.neutralInk(Colors.white54)),
                               child: FittedBox(
                                 fit: BoxFit.scaleDown,
                                 child: Text(

@@ -505,7 +505,8 @@ class GameActionButton extends ElevatedButton {
           : (disabledFill ?? fill.withValues(alpha: seasonal ? seasonalDisabledAlpha : 0.3)),
       disabledForeground: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
           : festiveDark ? AppEventPalette.christmasDisabledOnRed
-          : festiveLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : (disabledForeground ?? Colors.white.withValues(alpha: 0.5)),
+          : festiveLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70)
+              : AppEventPalette.neutralInk(disabledForeground ?? Colors.white.withValues(alpha: 0.5)),
       side: seasonal ? BorderSide(width: 1.5, color: festiveDark && !enabled ? AppEventPalette.christmasDisabledRedBorder
           : AppEventPalette.border(context).withValues(alpha: festiveLight && !enabled ? 0.45 : 1)) : BorderSide.none
     );

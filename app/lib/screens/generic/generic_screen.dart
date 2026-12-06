@@ -489,7 +489,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
           color: AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.05),
           borderRadius: BorderRadius.circular(groupHeight * 0.10),
           border: Border.all(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen
-            : (AppEventPalette.isSeasonal ? AppEventPalette.primary(context) : Colors.white.withValues(alpha: 0.1))),
+            : (AppEventPalette.isSeasonal ? AppEventPalette.primary(context) : AppEventPalette.uiWhite.withValues(alpha: 0.1))),
           boxShadow: [
             BoxShadow(color: Colors.black.withValues(alpha: 0.3), blurRadius: 8, offset: const Offset(0, 8))
           ]
@@ -615,7 +615,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
           borderRadius: BorderRadius.circular(18),
           border: Border.all(color: AppEventPalette.isSeasonal
             ? AppEventPalette.border(context)
-            : (_isTruthDare ? _promptColor().withValues(alpha: 0.3) : Colors.white.withValues(alpha: 0.2))),
+            : (_isTruthDare ? _promptColor().withValues(alpha: 0.3) : AppEventPalette.uiWhite.withValues(alpha: 0.2))),
           boxShadow: [
             BoxShadow(color: Colors.black.withValues(alpha: 0.4), blurRadius: 8, offset: const Offset(0, 8))
           ]
@@ -745,7 +745,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
         gradient: AppEventPalette.isSeasonal || AppAccessibility.highContrast(context)
             ? null : AppEventPalette.background(context).gradient,
         borderRadius: BorderRadius.circular(contentWidth * 0.045),
-        border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.2)),
+        border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : AppEventPalette.uiWhite.withValues(alpha: 0.2)),
         boxShadow: [
           BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: metrics.padding(20), offset: Offset(0, metrics.gap(10)))
         ]
@@ -772,7 +772,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                   AppAudioController.instance.playTick();
                   Navigator.of(dialogContext).pop();
                 },
-                color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white,
+                color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.uiWhite,
                 iconSize: metrics.icon(24),
                 icon: const Icon(Icons.close),
                 tooltip: MaterialLocalizations.of(dialogContext).closeButtonTooltip
@@ -820,7 +820,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     final panelWidth = (metrics.dialogWidth(500) - 2 * metrics.dialogWidth(500) * 0.047 - metrics.dialogWidth(500) * 0.045) / 2;
     final panelPadding = panelWidth * 0.09;
     final playerHeight = metrics.buttonHeight * 0.86;
-    final highlight = AppAccessibility.highContrast(context) ? Colors.white
+    final highlight = AppAccessibility.highContrast(context) ? AppEventPalette.uiWhite
         : AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : color;
 
     void move(String player, bool destinationBlue) {
@@ -888,7 +888,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
           border: Border.all(
             width: candidateData.isNotEmpty ? 2 : 1,
             color: candidateData.isNotEmpty ? highlight : AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasRed
-                : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.1))
+                : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : AppEventPalette.uiWhite.withValues(alpha: 0.1))
           )
         ),
         child: Column(

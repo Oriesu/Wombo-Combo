@@ -45,7 +45,7 @@ class _BugReportDialogState extends State<BugReportDialog> {
   Color get _inputFill => _christmasLight || _christmasDark
       ? _controlColor : AppEventPalette.festiveNeutral.withValues(alpha: 0.07);
   Color get _inputOutline => _christmasDark ? AppEventPalette.christmasInsetBorder
-      : (_christmasLight ? AppEventPalette.festiveNeutral : Colors.white.withValues(alpha: 0.12));
+      : (_christmasLight ? AppEventPalette.festiveNeutral : AppEventPalette.neutralInk(Colors.white12));
   Color get _inputText => _christmasDark ? AppEventPalette.christmasInsetForeground : AppEventPalette.lightPrimaryText;
 
   String _categoryLabel(AppLocalizations l10n, BugReportCategory category) {
@@ -201,7 +201,7 @@ class _BugReportDialogState extends State<BugReportDialog> {
   Widget _buildHeader() {
     return Row(
       children: <Widget>[
-        Icon(Icons.bug_report_outlined, color: AppEventPalette.isSeasonal ? _accent : Colors.white, size: LayoutMetrics.icon(context, 22)),
+        Icon(Icons.bug_report_outlined, color: AppEventPalette.isSeasonal ? _accent : AppEventPalette.uiWhite, size: LayoutMetrics.icon(context, 22)),
         const SizedBox(width: 10),
         Expanded(
           child: Text(
@@ -219,7 +219,8 @@ class _BugReportDialogState extends State<BugReportDialog> {
             Navigator.of(context).pop();
           },
           tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
-          icon: Icon(Icons.close, color: AppEventPalette.isSeasonal ? _accent : Colors.white70, size: LayoutMetrics.icon(context, 24)),
+          icon: Icon(Icons.close, color: AppEventPalette.isSeasonal ? _accent
+            : AppEventPalette.neutralInk(Colors.white70), size: LayoutMetrics.icon(context, 24)),
           splashRadius: 20
         )
       ]
