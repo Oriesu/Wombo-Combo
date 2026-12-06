@@ -50,7 +50,6 @@ class _ShopScreenState extends State<_ShopScreen> {
         final ink = AppEventPalette.headingColor;
         final gap = LayoutMetrics.byWidth(context, 16);
         final previewSize = LayoutMetrics.byWidth(context, 160);
-        final seasonal = AppEventPalette.isSeasonal;
         return Dialog(
           key: const ValueKey('shop-offer'),
           backgroundColor: Colors.transparent,
@@ -90,12 +89,7 @@ class _ShopScreenState extends State<_ShopScreen> {
                     }
                     setDialogState(() { purchasing = false; purchaseFailed = true; });
                   },
-                  style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-                    minimumSize: const Size(120, 48),
-                    backgroundColor: seasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
-                    foregroundColor: seasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
-                    shape: const RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius)
-                  )),
+                  style: GameButtonStyles.action(context, minimumSize: const Size(120, 48)),
                   child: Text(context.l10n.shopText('buy'))
                 ),
                 if (purchaseFailed)
@@ -186,11 +180,9 @@ class _ShopScreenState extends State<_ShopScreen> {
   Widget _row(List<String?> ids, int? balance, double gap) {
     return Padding(padding: EdgeInsets.only(top: gap), child: LayoutBuilder(builder: (context, constraints) {
       final height = (constraints.maxWidth - gap * (_columns - 1)) / _columns;
-      return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        for (var index = 0; index < _columns; index++) ...[
-          if (index > 0) SizedBox(width: gap),
-          Expanded(child: index < ids.length ? _tile(ids[index], height, balance) : const SizedBox.shrink())
-        ]
+      return EqualWidthGameRow(gap: gap, children: [
+        for (var index = 0; index < _columns; index++)
+          index < ids.length ? _tile(ids[index], height, balance) : const SizedBox.shrink()
       ]);
     }));
   }
@@ -198,9 +190,7 @@ class _ShopScreenState extends State<_ShopScreen> {
   Widget _card(double height, BorderRadius radius, double padding, {Widget? child}) => Container(
     key: child == null ? const ValueKey('shop-empty-card') : null,
     height: height, width: double.infinity, padding: EdgeInsets.all(padding),
-    decoration: BoxDecoration(borderRadius: radius,
-      color: AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor : Colors.white.withValues(alpha: 0.05),
-      border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.gridBorder(context) : Colors.white.withValues(alpha: 0.2))),
+    decoration: GameGridDecoration.standard(context, radius: radius),
     child: child
   );
 

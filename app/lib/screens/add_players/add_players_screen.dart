@@ -207,52 +207,6 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
     }
   }
 
-  Widget _buildAdaptiveGameTitle(String name, {bool enabled = true}) {
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final maxFontSize = math.min(
-          constraints.maxWidth * LayoutMetrics.gameTitleFontFraction,
-          constraints.maxHeight * 0.42
-        ) * LayoutMetrics.safety;
-        final minFontSize = maxFontSize * 0.60;
-        const step = 0.5;
-        var fontSize = maxFontSize;
-        final textDirection = Directionality.of(context);
-        final textScaler = MediaQuery.textScalerOf(context);
-
-        while (fontSize > minFontSize) {
-          final painter = TextPainter(
-            text: TextSpan(
-              text: name,
-              style: TextStyle(fontWeight: FontWeight.w500, fontSize: fontSize, height: 1.15)
-            ),
-            maxLines: MediaQuery.textScalerOf(context).scale(12) >= 18 ? 3 : 2,
-            textDirection: textDirection,
-            textScaler: textScaler
-          )..layout(maxWidth: constraints.maxWidth);
-
-          if (!painter.didExceedMaxLines && painter.height <= constraints.maxHeight) {
-            break;
-          }
-          fontSize -= step;
-        }
-
-        return Center(
-          child: Text(
-            name,
-            style: TextStyle(color: AppEventPalette.isHalloween && !enabled ? AppEventPalette.halloweenDisabledText
-              : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen
-              : (AppEventPalette.usesFestiveSurfaces && !enabled && !AppEventPalette.darkAppearance ? AppEventPalette.festiveNeutral.withAlpha(179) : AppEventPalette.headingColor),
-                    fontWeight: FontWeight.w500, fontSize: fontSize, height: 1.15),
-            textAlign: TextAlign.center,
-            maxLines: MediaQuery.textScalerOf(context).scale(12) >= 18 ? 3 : 2,
-            overflow: TextOverflow.ellipsis
-          )
-        );
-      }
-    );
-  }
-
   Widget _buildGameModeCard({
     required String iconPath,
     required String name,
@@ -290,28 +244,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
             child: Container(
               height: double.infinity,
               padding: EdgeInsets.symmetric(horizontal: cardWidth * (8 / 167), vertical: LayoutMetrics.screenH(context, 8)),
-              decoration: BoxDecoration(
-                color: AppEventPalette.isEaster && !AppEventPalette.darkAppearance && !enabled
-                    ? AppEventPalette.lightDisabledFill : AppEventPalette.isHalloween && !enabled
-                    ? AppEventPalette.halloweenDisabledFill
-                    : AppEventPalette.christmasDarkStyled && !enabled
-                    ? AppEventPalette.christmasDisabledRed
-                    : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance && !enabled
-                        ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0))
-                        : (AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor : Colors.white.withValues(alpha: 0.05))),
-                borderRadius: BorderRadius.circular(cardWidth * (12 / 167)),
-                border: Border.all(
-                  color: AppEventPalette.isSeasonal
-                    ? (AppEventPalette.isHalloween && !enabled
-                            ? AppEventPalette.halloweenDisabledBorder
-                            : AppEventPalette.christmasDarkStyled && !enabled
-                            ? AppEventPalette.christmasDisabledRedBorder
-                            : AppEventPalette.gridBorder(context).withValues(alpha: enabled ? 1 : 0.45))
-                    : Colors.white.withValues(alpha: enabled ? 0.2 : 0.1)),
-                boxShadow: [
-                  BoxShadow(color: Colors.black.withValues(alpha: 0.2), blurRadius: 4, offset: const Offset(0, 2))
-                ]
-              ),
+              decoration: GameGridDecoration.mode(context, enabled: enabled, radius: BorderRadius.circular(cardWidth * (12 / 167))),
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -321,7 +254,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                         && !enabled ? 0.55 : 1.0),
                       child: iconWidget))),
                   SizedBox(height: LayoutMetrics.screenH(context, 4)),
-                  Expanded(flex: 2, child: _buildAdaptiveGameTitle(name, enabled: enabled))
+                  Expanded(flex: 2, child: AdaptiveGridTitle(text: name, enabled: enabled))
                 ]
               )
             )
@@ -345,7 +278,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
 
       Widget twoGameRow(Widget left, Widget right) {
         return Expanded(
-          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [Expanded(child: left), SizedBox(width: gap), Expanded(child: right)])
+          child: EqualWidthGameRow(children: [left, right], gap: gap, crossAxisAlignment: CrossAxisAlignment.stretch)
         );
       }
 
@@ -713,8 +646,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
       body: usesWebGameLayout ? Stack(
         fit: StackFit.expand,
         children: [
-          Container(
-            decoration: GameScaffold.decorationFor(context),
+          EventScreenSurface(
             child: SafeArea(top: false, child: _buildViewportBody())
           ),
           if (_startingGame)
@@ -722,8 +654,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
               child: ColoredBox(color: Color(0x99000000), child: Center(child: CircularProgressIndicator(color: Color(0xFF29B6F6))))
             )
         ]
-      ) : Container(
-        decoration: GameScaffold.decorationFor(context),
+      ) : EventScreenSurface(
         child: SafeArea(top: false, child: _buildViewportBody())
       )
     );

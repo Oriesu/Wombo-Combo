@@ -749,7 +749,6 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
   @override
   Widget build(BuildContext context) {
     final footerAction = _footerAction;
-    final christmasLight = AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance;
     final footerHeight = (MediaQuery.sizeOf(context).height * 0.06).clamp(48.0, 56.0).toDouble();
     final viewportWidth = MediaQuery.sizeOf(context).width;
     final footerWidth = math.min(540.0, LayoutMetrics.containerWidth(viewportWidth, 0.94));
@@ -793,25 +792,9 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                             height: footerHeight,
                             child: ElevatedButton(
                               onPressed: footerAction.onPressed,
-                              style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-                                backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, blue),
-                                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
-                                disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
-                                  : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledRed
-                                    : (christmasLight
-                                      ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0)) : Colors.white12),
-                                disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
-                                  : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledOnRed
-                                    : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white54),
-                                padding: const EdgeInsets.symmetric(horizontal: 8),
-                                shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-                                  side: AppEventPalette.isSeasonal ? BorderSide(
-                                    color: (AppEventPalette.christmasDarkStyled && footerAction.onPressed == null
-                                      ? AppEventPalette.christmasDisabledRedBorder
-                                      : AppEventPalette.border(context).withValues(
-                                        alpha: christmasLight && footerAction.onPressed == null ? 0.45 : 1)), width: 1.5
-                                  ) : BorderSide.none)
-                              )),
+                              style: GameButtonStyles.navigation(context, tone: LightButtonTone.first, fallback: blue,
+                                enabled: footerAction.onPressed != null, padding: const EdgeInsets.symmetric(horizontal: 8),
+                                normalDisabledFill: Colors.white12, normalDisabledForeground: Colors.white54),
                               child: FittedBox(
                                 fit: BoxFit.scaleDown,
                                 child: Text(
