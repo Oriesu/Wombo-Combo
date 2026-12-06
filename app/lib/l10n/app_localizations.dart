@@ -276,7 +276,7 @@ class AppLocalizations {
   String get appearanceEventInterface => _appearanceText(2);
   String get appearanceDarkMode => _appearanceText(3);
   String get appearanceLightColor => _appearanceText(4);
-  String get appearanceColorAvailability => _appearanceText(5);
+  String get appearanceDarkColor => _appearanceText(5);
   String get appearanceNormalOnly => _appearanceText(6);
   String get appearanceRed => _appearanceText(7);
   String get appearanceGreen => _appearanceText(8);

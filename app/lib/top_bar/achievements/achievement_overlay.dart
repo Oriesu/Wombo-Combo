@@ -138,14 +138,17 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
     final headerColor = AppEventPalette.topBarIcon(context);
 
     return GameScaffold(
-      body: SafeArea(
+      body: SafeArea(top: false,
         child: Center(
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: LayoutMetrics.maxContentWidth),
             child: Column(
               children: [
-              Padding(
-                padding: EdgeInsets.fromLTRB(gap * 2, gap * 2, gap, gap * 1.5),
+              Container(
+                key: const ValueKey('achievements-header'),
+                color: AppEventPalette.topBarBackground,
+                padding: LayoutMetrics.outerInsets(context, bottom: LayoutMetrics.screenH(context, 8)).copyWith(
+                  top: MediaQuery.paddingOf(context).top + LayoutMetrics.screenH(context, 8)),
                 child: Row(
                   children: [
                     IconButton(
@@ -173,11 +176,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                           context.l10n.achievementsTitle,
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
-                          style: TextStyle(
-                            color: AppEventPalette.topBarText(context),
-                            fontSize: LayoutMetrics.font(context, 20),
-                            fontWeight: FontWeight.w700
-                          )
+                          style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20))
                         )
                       )
                     ),
@@ -194,7 +193,8 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                               SizedBox(width: gap / 2),
                               Semantics(
                                 label: context.l10n.versusText('precisionPoints'),
-                                child: Text(points?.toString() ?? '…', style: TextStyle(color: headerColor, fontSize: LayoutMetrics.font(context, 17)))
+                                child: Text(points?.toString() ?? '…', style:
+                                  AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 17)))
                               )
                             ])
                           )
@@ -351,7 +351,7 @@ class _AchievementTile extends StatelessWidget {
                 : AppEventPalette.normalTone(const Color(0xFF24172F), 0.30))),
           borderRadius: BorderRadius.circular(13),
           border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-              : (highContrast ? Colors.white70 : (done ? const Color(0x66FFD166) : Colors.white12)))
+              : (highContrast ? AppEventPalette.uiWhite : (done ? const Color(0x66FFD166) : Colors.white12)))
         ),
         padding: const EdgeInsets.all(12),
         child: Row(
@@ -375,7 +375,7 @@ class _AchievementTile extends StatelessWidget {
                     FontAwesomeIcons.lock,
                     size: tileIconSize * 0.45,
                     color: AppEventPalette.christmasDarkStyled
-                      ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.65) : Colors.white54
+                      ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.65) : AppEventPalette.neutralInk(Colors.white54)
                   )
             ),
             const SizedBox(width: 12),

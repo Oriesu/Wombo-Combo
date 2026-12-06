@@ -57,11 +57,14 @@ class AppEventThemeController extends ChangeNotifier {
   static const defaultColor = Color(0xFF9C27B0);
   static const eventsKey = 'app_event_interfaces_v1';
   static const colorKey = 'app_light_color_v1';
+  static const darkColorKey = 'app_dark_color_v1';
   bool _eventsEnabled = true;
   Color _lightColor = defaultColor;
+  Color _darkColor = Colors.white;
   final _buttonColors = {for (final tone in LightButtonTone.values) tone: tone.initial};
   Color buttonColor(LightButtonTone tone) => _buttonColors[tone]!;
   final ValueNotifier<Color?> _colorPreview = ValueNotifier<Color?>(null);
+  final ValueNotifier<Color?> _darkColorPreview = ValueNotifier<Color?>(null);
   final ValueNotifier<bool?> _eventsPreview = ValueNotifier<bool?>(null);
   AppEventTheme _calendarTheme = AppEventTheme.normal;
   AppEventTheme? _reviewTheme;
@@ -78,11 +81,34 @@ class AppEventThemeController extends ChangeNotifier {
 
   void cancelAppearancePreview() {
     cancelLightColorPreview();
+    _darkColorPreview.value = null;
     cancelEventsPreview();
   }
   Color get lightColor => _lightColor;
   Color get effectiveLightColor => _colorPreview.value ?? _lightColor;
   ValueListenable<Color?> get colorPreview => _colorPreview;
+  Color get darkColor => _darkColor;
+  Color get effectiveDarkColor => _darkColorPreview.value ?? _darkColor;
+  ValueListenable<Color?> get darkColorPreview => _darkColorPreview;
+
+  // Preserve the selected RGB while protecting readability on black.
+  static Color readableDarkColor(Color color) {
+    if (color.computeLuminance() >= 0.175) return color;
+    var low = 0.0, high = 1.0;
+    for (var i = 0; i < 16; i++) {
+      final mid = (low + high) / 2;
+      if (Color.lerp(color, Colors.white, mid)!.computeLuminance() >= 0.175) {
+        high = mid;
+      } else {
+        low = mid;
+      }
+    }
+    return Color.lerp(color, Colors.white, high)!;
+  }
+
+  void previewDarkColor(Color color) {
+    if (validColor(color)) _darkColorPreview.value = color;
+  }
 
   // Preview notifications are UI-only; committed listeners also update widgets.
   void previewLightColor(Color color) {
@@ -169,6 +195,8 @@ class AppEventThemeController extends ChangeNotifier {
       }
       final raw = prefs.getInt(colorKey);
       if (raw != null && validColor(Color(raw))) _lightColor = Color(raw);
+      final dark = Color(prefs.getInt(darkColorKey) ?? Colors.white.toARGB32());
+      _darkColor = validColor(dark) ? dark : Colors.white;
     } catch (_) {}
     refreshDate();
   }
@@ -185,14 +213,18 @@ class AppEventThemeController extends ChangeNotifier {
     _dateTimer = Timer(midnight.difference(now), refreshDate);
   }
 
-  Future<void> applyPreferences({required bool eventsEnabled, Color? lightColor, Map<LightButtonTone, Color> buttonColors = const {}}) async {
+  Future<void> applyPreferences({
+    required bool eventsEnabled, Color? lightColor, Color? darkColor, Map<LightButtonTone, Color> buttonColors = const {}
+  }) async {
     final nextColor = lightColor != null && validColor(lightColor)
         ? lightColor : _lightColor;
+    final nextDark = darkColor != null && validColor(darkColor) ? darkColor : _darkColor;
     final edits = buttonColors.entries.where((e) => validColor(e.value) && buttonColor(e.key) != e.value).toList();
-    if (_eventsEnabled != eventsEnabled || _lightColor != nextColor || edits.isNotEmpty) {
+    if (_eventsEnabled != eventsEnabled || _lightColor != nextColor || _darkColor != nextDark || edits.isNotEmpty) {
       _buttonColors.addEntries(edits);
       _eventsEnabled = eventsEnabled;
       _lightColor = nextColor;
+      _darkColor = nextDark;
       _calendarTheme = eventForDate(DateTime.now());
       notifyListeners();
       _persist();
@@ -206,6 +238,7 @@ class AppEventThemeController extends ChangeNotifier {
       final prefs = await SharedPreferences.getInstance();
       await prefs.setBool(eventsKey, _eventsEnabled);
       await prefs.setInt(colorKey, _lightColor.toARGB32());
+      await prefs.setInt(darkColorKey, _darkColor.toARGB32());
       for (final tone in LightButtonTone.values) {
         await prefs.setInt(tone.preferenceKey, buttonColor(tone).toARGB32());
       }
@@ -287,13 +320,17 @@ class AppEventPalette {
   static bool get isChristmas => selected == AppEventTheme.christmas;
   static bool get isEaster => selected == AppEventTheme.easter;
   static bool get usesFestiveSurfaces => isChristmas || isEaster;
+  static Color get darkInk => AppEventThemeController.readableDarkColor(AppEventThemeController.instance.effectiveDarkColor);
+  static Color get uiWhite => !isSeasonal && darkAppearance ? darkInk : Colors.white;
+  static Color neutralInk(Color color) => !isSeasonal && darkAppearance && color.r == 1 && color.g == 1 && color.b == 1
+      ? darkInk.withValues(alpha: color.a) : color;
   static Color lightTextColor(Color color) =>
-      isEaster && !darkAppearance ? const Color(0xFFFFE777).withValues(alpha: color.a) : color;
+      isEaster && !darkAppearance ? const Color(0xFFFFE777).withValues(alpha: color.a) : neutralInk(color);
   static Color get lightDisabledFill => const Color(0xFF551035);
 
   static const easterPink = Color(0xFFD46FA2);
   static bool get lightEaster => isEaster && !darkAppearance;
-  static Color onBlueText(Color fallback) => lightEaster ? easterPink : fallback;
+  static Color onBlueText(Color fallback) => lightEaster ? easterPink : neutralInk(fallback);
   static Color get lightPrimaryText => onBlueText(festiveNeutral);
   static bool isLightEasterBlue(Color surface) {
     if (!lightEaster) return false;
@@ -302,7 +339,7 @@ class AppEventPalette {
   }
   static Color textOnInset(Color original) => onBlueText(lightTextColor(original));
 
-  static Color get festiveNeutral => festiveColor(Colors.white, const Color(0xFFFFE777));
+  static Color get festiveNeutral => festiveColor(uiWhite, const Color(0xFFFFE777));
   static Color festiveColor(Color christmas, Color easter) =>
       isEaster ? (darkAppearance ? easter : easterLightColor(easter)) : christmas;
 
@@ -467,7 +504,7 @@ class AppEventPalette {
   static Color topBarIcon(BuildContext context) {
     if (usesFestiveSurfaces) return darkAppearance ? christmasAccentGreen : festiveNeutral;
     if (isHalloween) return primary(context);
-    return Colors.white;
+    return uiWhite;
   }
 
   static Color topBarText(BuildContext context) {
@@ -483,24 +520,24 @@ class AppEventPalette {
       return darkAppearance ? lightChristmasGreen : festiveNeutral;
     }
     if (isHalloween) return primary(context);
-    return Colors.white.withValues(alpha: 0.2);
+    return uiWhite.withValues(alpha: darkAppearance ? 1 : 0.2);
   }
 
   static Color overlayAccent(BuildContext context) {
     if (usesFestiveSurfaces && !darkAppearance) return festiveNeutral;
     if (usesFestiveSurfaces) return christmasAccentGreen;
     if (isHalloween) return primary(context);
-    return Colors.white;
+    return uiWhite;
   }
 
   static Color overlayBackground(BuildContext context) =>
       isSeasonal ? panelColor : (MediaQuery.highContrastOf(context) ? Colors.black : normalTone(const Color(0xFF24003D), 0.30));
 
   static Color scrollbarThumb(BuildContext context) =>
-      isSeasonal ? overlayAccent(context) : Colors.white.withValues(alpha: 0.85);
+      isSeasonal ? overlayAccent(context) : uiWhite.withValues(alpha: 0.85);
 
   static Color scrollbarTrack(BuildContext context) =>
-      isSeasonal ? overlayAccent(context).withValues(alpha: 0.22) : Colors.white.withValues(alpha: 0.18);
+      overlayAccent(context).withValues(alpha: isSeasonal ? 0.22 : 0.18);
 
   static ThemeData forMode(AppEventTheme theme, {required bool dark}) {
     if (theme == AppEventTheme.normal) {

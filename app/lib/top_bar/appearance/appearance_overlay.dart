@@ -33,9 +33,10 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
   final _dark = AppDarkModeController.instance;
   final _drinkingRules = AppDrinkingRulesController.instance;
   late Color _interfaceDraft;
+  late Color _darkDraft;
   late final Map<LightButtonTone, Color> _buttonDrafts;
   LightButtonTone? _editing;
-  Color get _draft => _editing == null ? _interfaceDraft : _buttonDrafts[_editing]!;
+  Color get _draft => _dark.effectiveEnabled ? _darkDraft : (_editing == null ? _interfaceDraft : _buttonDrafts[_editing]!);
   late bool _draftEvents;
   late bool _draftDrinkingRules;
   bool _saving = false;
@@ -47,18 +48,21 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
   void initState() {
     super.initState();
     _interfaceDraft = _events.lightColor;
+    _darkDraft = _events.darkColor;
     _buttonDrafts = {for (final tone in LightButtonTone.values) tone: _events.buttonColor(tone)};
     _draftEvents = _events.eventsEnabled;
     _draftDrinkingRules = _drinkingRules.enabled;
   }
 
-  bool get _valid => AppEventThemeController.validColor(_interfaceDraft) &&
+  bool get _valid => AppEventThemeController.validColor(_darkDraft) && AppEventThemeController.validColor(_interfaceDraft) &&
       _buttonDrafts.values.every(AppEventThemeController.validColor);
 
   void _choose(Color color) {
     if (_saving) return;
     setState(() {
-      if (_editing == null) {
+      if (_dark.effectiveEnabled) {
+        _darkDraft = color;
+      } else if (_editing == null) {
         _interfaceDraft = color;
       } else {
         _buttonDrafts[_editing!] = color;
@@ -68,9 +72,11 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
   }
 
   void _updateColorPreview() {
-    // The palette itself suppresses RGB in seasonal, dark and high-contrast modes.
-    // Keep the last valid provisional color when switching back to normal light.
-    if (_editing == null && AppEventThemeController.validColor(_interfaceDraft)) _events.previewLightColor(_interfaceDraft);
+    if (_dark.effectiveEnabled) {
+      _events.previewDarkColor(_darkDraft);
+    } else if (_editing == null) {
+      _events.previewLightColor(_interfaceDraft);
+    }
   }
 
   Future<void> _applyPreferences() async {
@@ -80,7 +86,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
     try {
       await Future.wait([
         _events.applyPreferences(eventsEnabled: _draftEvents,
-          lightColor: _interfaceDraft, buttonColors: _buttonDrafts),
+          lightColor: _interfaceDraft, darkColor: _darkDraft, buttonColors: _buttonDrafts),
         if (_dark.darkPreview.value != null) _dark.setEnabled(_dark.effectiveEnabled),
         if (_drinkingRules.enabled != _draftDrinkingRules) _drinkingRules.setEnabled(_draftDrinkingRules)
       ]);
@@ -91,7 +97,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
 
   Widget _presetTile(Color color) => Container(width: 48, height: 48,
                                   decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(12),
-                                    border: Border.all(color: Colors.white, width: color.toARGB32() == _draft.toARGB32() ? 3 : 1)),
+                                    border: Border.all(color: AppEventPalette.uiWhite, width: color.toARGB32() == _draft.toARGB32() ? 3 : 1)),
                                   child: color.toARGB32() == _draft.toARGB32()
                                       ? Icon(Icons.check, color: color.computeLuminance() > 0.179 ? Colors.black : Colors.white) : null);
 
@@ -106,7 +112,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
           child: Slider(
             value: value.toDouble(), min: 0, max: 255, divisions: 255,
             semanticFormatterCallback: (v) => '$label: ${v.round()}',
-            activeColor: accent, inactiveColor: Colors.white30,
+            activeColor: accent, inactiveColor: AppEventPalette.uiWhite.withValues(alpha: 0.3),
             onChanged: _saving ? null : (v) => _choose(Color((_draft.toARGB32() & ~(255 << shift)) | (v.round() << shift)))
           )
         )
@@ -116,25 +122,25 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
 
   @override
   Widget build(BuildContext context) => AnimatedBuilder(
-    animation: Listenable.merge([_events, _dark, _events.colorPreview, _events.eventsPreview, _dark.darkPreview]),
+    animation: Listenable.merge([_events, _dark, _events.colorPreview, _events.darkColorPreview, _events.eventsPreview, _dark.darkPreview]),
     builder: (context, _) {
       final accent = AppEventPalette.overlayAccent(context);
       final background = !AppEventPalette.isSeasonal && _dark.effectiveEnabled
           ? Colors.black : AppEventPalette.overlayBackground(context);
-      final colorEnabled = !_dark.effectiveEnabled;
+      final darkMode = _dark.effectiveEnabled;
       final highContrast = _dark.effectiveHighContrast;
       final useGradient = !AppEventPalette.isSeasonal && !highContrast && !_dark.effectiveEnabled;
       final border = AppEventPalette.isSeasonal
           ? AppEventPalette.border(context)
-          : (highContrast ? Colors.white : Colors.white.withValues(alpha: 0.16));
-      final titleColor = AppEventPalette.isSeasonal ? accent : Colors.white;
+          : (highContrast ? AppEventPalette.uiWhite : Colors.white.withValues(alpha: 0.16));
+      final titleColor = AppEventPalette.isSeasonal ? accent : AppEventPalette.uiWhite;
       final actionFill = !AppEventPalette.isSeasonal && _dark.effectiveEnabled
           ? Colors.black : AppEventPalette.isSeasonal
               ? (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetFill
                   : AppEventPalette.action(context))
               : _buttonDrafts[LightButtonTone.second]!;
       final actionText = !AppEventPalette.isSeasonal && _dark.effectiveEnabled
-          ? Colors.white : AppEventPalette.isSeasonal
+          ? AppEventPalette.uiWhite : AppEventPalette.isSeasonal
               ? (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetForeground
                   : AppEventPalette.actionText(context))
               : Colors.white;
@@ -148,10 +154,10 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                 constraints: const BoxConstraints(maxWidth: 600),
                 child: Theme(
               data: Theme.of(context).copyWith(
-                textTheme: Theme.of(context).textTheme.apply(bodyColor: Colors.white, displayColor: Colors.white),
+                textTheme: Theme.of(context).textTheme.apply(bodyColor: AppEventPalette.uiWhite, displayColor: AppEventPalette.uiWhite),
                 colorScheme: ColorScheme.dark(primary: accent, onPrimary: accent.computeLuminance() > 0.179 ? Colors.black : Colors.white,
-                  surface: background, onSurface: Colors.white),
-                unselectedWidgetColor: Colors.white70
+                  surface: background, onSurface: AppEventPalette.uiWhite),
+                unselectedWidgetColor: AppEventPalette.uiWhite.withValues(alpha: 0.7)
               ),
               child: Column(
                 mainAxisSize: MainAxisSize.max,
@@ -224,24 +230,19 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                         setState(() => _draftDrinkingRules = value);
                       }
                     ),
-                    const Divider(color: Colors.white38),
-                    if (!colorEnabled)
-                      Semantics(header: true, child: Text(context.l10n.appearanceLightColor,
-                          style: TextStyle(fontWeight: FontWeight.bold, color: AppEventPalette.lightTextColor(Colors.white)))),
+                    Divider(color: AppEventPalette.uiWhite.withValues(alpha: 0.38)),
+                    if (darkMode)
+                      Semantics(header: true, child: Text(context.l10n.appearanceDarkColor,
+                        style: TextStyle(fontWeight: FontWeight.bold, color: AppEventPalette.lightTextColor(Colors.white)))),
                     const SizedBox(height: 8),
-                    if (!colorEnabled)
-                      Text(context.l10n.appearanceColorAvailability, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white))),
-                    if (colorEnabled) ...[
+                    if (AppEventPalette.isSeasonal)
                       Text(context.l10n.appearanceNormalOnly, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white))),
-                      const SizedBox(height: 12),
-                    ],
-                    if (colorEnabled || AppEventPalette.isEaster)
-                      HorizontalScrollRegion(
+                    HorizontalScrollRegion(
                         child: Row(
                           mainAxisSize: MainAxisSize.min,
                           children: [
                           for (final color in [Colors.green, Colors.cyan, Colors.blue, Colors.pink,
-                            AppEventThemeController.defaultColor, Colors.red, Colors.orange, Colors.yellow])
+                            darkMode ? Colors.white : AppEventThemeController.defaultColor, Colors.red, Colors.orange, Colors.yellow])
                             Padding(
                               padding: const EdgeInsetsDirectional.only(end: 8),
                               child: AccessibleTapTarget(
@@ -260,13 +261,14 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                           ]
                         )
                       ),
-                    if (colorEnabled) ...[
+                    ...[
                       const SizedBox(height: 12),
+                      if (darkMode) Container(height: 24, color: AppEventThemeController.readableDarkColor(_darkDraft)),
                       _slider(context.l10n.appearanceRed, 16, accent),
                       _slider(context.l10n.appearanceGreen, 8, accent),
                       _slider(context.l10n.appearanceBlue, 0, accent),
                       const SizedBox(height: 12),
-                      IntrinsicHeight(child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                      if (!darkMode) IntrinsicHeight(child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                         for (final tone in [null, ...LightButtonTone.values]) ...[
                           if (tone != null) const SizedBox(width: 8),
                           Expanded(child: Semantics(selected: _editing == tone, child: ElevatedButton(
@@ -313,7 +315,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                               },
                               style: OutlinedButton.styleFrom(
                                 foregroundColor: titleColor,
-                                side: BorderSide(color: highContrast ? Colors.white : border),
+                                side: BorderSide(color: border),
                                 minimumSize: const Size(48, 48),
                                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 12),
                                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))
@@ -324,7 +326,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                           const SizedBox(width: 10),
                           Expanded(
                             child: ElevatedButton(
-                              onPressed: !_saving && (!colorEnabled || _valid) ? _applyPreferences : null,
+                              onPressed: !_saving && _valid ? _applyPreferences : null,
                               style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                                 backgroundColor: actionFill,
                                 foregroundColor: actionText,
@@ -332,7 +334,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                                     : AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
                                     : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledGreen
                                     : Colors.white12,
-                                disabledForegroundColor: !AppEventPalette.isSeasonal && highContrast ? Colors.white70
+                                disabledForegroundColor: !AppEventPalette.isSeasonal && highContrast ? AppEventPalette.uiWhite.withValues(alpha: 0.7)
                                     : AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
                                     : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledOnGreen
                                     : Colors.white,

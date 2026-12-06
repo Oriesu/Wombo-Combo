@@ -95,6 +95,39 @@ void main() {
       await controller.applyPreferences(eventsEnabled: true, lightColor: AppEventThemeController.defaultColor);
     }
   });
+  test('dark RGB is independent and persists on Apply with readable contrast', () async {
+    SharedPreferences.setMockInitialValues({});
+    final controller = AppEventThemeController.instance;
+    final dark = AppDarkModeController.instance;
+    const accent = Color(0xFF00CCFF);
+    await controller.applyPreferences(eventsEnabled: false, darkColor: Colors.white, lightColor: AppEventThemeController.defaultColor);
+    dark.previewDarkMode(true);
+    try {
+      controller.previewDarkColor(accent);
+      expect(controller.darkColor, Colors.white);
+      expect(AppEventPalette.uiWhite, accent);
+      expect(AppEventPalette.headingColor, accent);
+      expect(controller.lightColor, AppEventThemeController.defaultColor);
+      controller.cancelAppearancePreview();
+      expect(AppEventPalette.uiWhite, Colors.white);
+      controller.previewDarkColor(Colors.black);
+      expect(AppEventPalette.darkInk.computeLuminance(), greaterThanOrEqualTo(0.175));
+      await controller.applyPreferences(eventsEnabled: false, darkColor: accent);
+      expect(controller.darkColorPreview.value, isNull);
+      final prefs = await SharedPreferences.getInstance();
+      expect(prefs.getInt(AppEventThemeController.darkColorKey), accent.toARGB32());
+      controller.previewEventsEnabled(true);
+      controller.setReviewTheme(AppEventTheme.halloween);
+      expect(AppEventPalette.uiWhite, Colors.white);
+      expect(AppEventPalette.headingColor, isNot(accent));
+    } finally {
+      controller.cancelAppearancePreview();
+      controller.setReviewTheme(null);
+      dark.cancelDarkModePreview();
+      await controller.applyPreferences(eventsEnabled: true, darkColor: Colors.white);
+    }
+  });
+
   test('event switch preview does not change committed preferences', () async {
     SharedPreferences.setMockInitialValues({});
     final controller = AppEventThemeController.instance;

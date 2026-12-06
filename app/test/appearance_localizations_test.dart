@@ -16,11 +16,13 @@ void main() {
     final es = AppLocalizations(const Locale('es', 'MX'));
     expect(es.viewTeams, 'Gestionar equipo');
     expect(es.appearanceApply, 'Aplicar');
+    expect(es.appearanceDarkColor, 'Color de la interfaz oscura');
     expect(es.appearanceButton(1), 'Botón 1');
     expect(es.appearanceButton(2), 'Botón 2');
     final en = AppLocalizations(const Locale('en', 'AU'));
     expect(en.viewTeams, 'Manage team');
     expect(en.appearanceLightColor, 'Light interface colour');
+    expect(en.appearanceDarkColor, 'Dark interface colour');
     expect(AppLocalizations(const Locale('pt', 'BR')).viewTeams, 'Gerenciar equipe');
     expect(AppLocalizations(const Locale('pt', 'PT')).viewTeams, 'Gerir equipa');
     expect(AppLocalizations(const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant')).appearanceApply, '套用');
@@ -33,7 +35,7 @@ void main() {
       expect([
         l.manageTeam, l.appearanceTitle, l.appearanceEventInterface,
         l.appearanceDarkMode,
-        l.appearanceLightColor, l.appearanceColorAvailability,
+        l.appearanceLightColor, l.appearanceDarkColor,
         l.appearanceNormalOnly, l.appearanceRed,
         l.appearanceGreen, l.appearanceBlue, l.appearanceInvalidColor,
         l.appearanceApply, l.appearanceButton(1), l.appearanceButton(2)

@@ -226,10 +226,10 @@ class GameBackButton extends StatelessWidget {
         backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.panelColor
             : (AppAccessibility.highContrast(context) ? Colors.black : Colors.white.withValues(alpha: 0.1)),
         foregroundColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen
-          : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white),
+          : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : AppEventPalette.uiWhite),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(radius),
           side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-              : (AppAccessibility.highContrast(context) ? Colors.white : Colors.white.withValues(alpha: 0.2)))),
+              : (AppAccessibility.highContrast(context) ? AppEventPalette.uiWhite : Colors.white.withValues(alpha: 0.2)))),
         padding: padding,
         minimumSize: minimumSize ?? const Size(48, 48),
         tapTargetSize: tapTargetSize,
@@ -396,7 +396,7 @@ class GamePanel extends StatelessWidget {
         border: Border.all(color: seasonal
             ? (AppEventPalette.christmasDarkStyled && christmasRed && AppEventPalette.usesFestiveSurfaces
                 ? AppEventPalette.redPanelBorder(context) : AppEventPalette.border(context)).withValues(alpha: highContrast ? 1 : 0.9)
-            : (highContrast ? Colors.white : (borderColor ?? Colors.white.withValues(alpha: 0.1)))),
+            : (highContrast ? AppEventPalette.uiWhite : (borderColor ?? Colors.white.withValues(alpha: 0.1)))),
         boxShadow: shadows
       ),
       child: child
@@ -407,7 +407,7 @@ class GamePanel extends StatelessWidget {
 BoxDecoration gameGridCardDecoration(BuildContext context, BorderRadius radius, {bool highContrast = false}) => BoxDecoration(
   color: AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor : (highContrast ? Colors.black : Colors.white.withValues(alpha: 0.05)),
   border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.gridBorder(context)
-      : (highContrast ? Colors.white : Colors.white.withValues(alpha: 0.2))),
+      : (highContrast ? AppEventPalette.uiWhite : Colors.white.withValues(alpha: 0.2))),
   borderRadius: radius
 );
 
@@ -458,7 +458,8 @@ class GameActionButton extends ElevatedButton {
     BorderSide side = BorderSide.none, BorderRadiusGeometry radius = LightButtonTone.borderRadius
   }) => LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
     backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : (tone?.fill(context, fallback) ?? fallback),
-    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : (tone?.foreground(context, Colors.white) ?? Colors.white),
+    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context)
+        : (tone?.foreground(context, AppEventPalette.uiWhite) ?? AppEventPalette.uiWhite),
     disabledBackgroundColor: disabledFill, disabledForegroundColor: disabledForeground,
     minimumSize: minimumSize, padding: padding,
     shape: RoundedRectangleBorder(borderRadius: radius, side: side)
@@ -467,7 +468,7 @@ class GameActionButton extends ElevatedButton {
   static ButtonStyle versusStyle(BuildContext context, {required int player, double minimumHeight = 50}) => actionStyle(
     context, tone: LightButtonTone.forPlayer(player), minimumSize: Size(0, minimumHeight),
     side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-        : (AppAccessibility.highContrast(context) ? Colors.white : Colors.white24))
+        : (AppAccessibility.highContrast(context) ? AppEventPalette.uiWhite : Colors.white24))
   );
 
   static ButtonStyle playerStyle(BuildContext context, {
@@ -485,7 +486,7 @@ class GameActionButton extends ElevatedButton {
       borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(radius),
       side: BorderSide(width: AppEventPalette.isSeasonal || highContrast ? 2 : 1,
         color: AppEventPalette.christmasDarkStyled && !enabled ? AppEventPalette.christmasDisabledRedBorder
-            : AppEventPalette.isSeasonal ? AppEventPalette.border(context) : (highContrast ? Colors.white : normalBorder))
+            : AppEventPalette.isSeasonal ? AppEventPalette.border(context) : (highContrast ? AppEventPalette.uiWhite : normalBorder))
     )
   ));
 
@@ -598,7 +599,8 @@ BoxDecoration gameOverlayDecoration(BuildContext context) => BoxDecoration(
       : (AppAccessibility.highContrast(context) ? Colors.black : null),
   gradient: AppEventPalette.isSeasonal || AppAccessibility.highContrast(context) ? null : AppEventPalette.normalOverlayGradient,
   borderRadius: BorderRadius.circular(22),
-  border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.16)),
+  border: Border.all(color: AppEventPalette.isSeasonal || AppAccessibility.highContrast(context)
+      ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.16)),
   boxShadow: [
     BoxShadow(color: Colors.black.withValues(alpha: 0.45), blurRadius: 24, offset: const Offset(0, 12))
   ]

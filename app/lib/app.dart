@@ -72,6 +72,7 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
     AppDarkModeController.instance.addListener(_onDarkModeChanged);
     AppEventThemeController.instance.addListener(_onEventThemeChanged);
     AppEventThemeController.instance.colorPreview.addListener(_onColorPreviewChanged);
+    AppEventThemeController.instance.darkColorPreview.addListener(_onColorPreviewChanged);
     AppEventThemeController.instance.eventsPreview.addListener(_onColorPreviewChanged);
     AppDarkModeController.instance.darkPreview.addListener(_onColorPreviewChanged);
     widget.runtime.attach(() => mounted, _refreshActiveLocale);
@@ -83,6 +84,7 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
     AppDarkModeController.instance.removeListener(_onDarkModeChanged);
     AppEventThemeController.instance.removeListener(_onEventThemeChanged);
     AppEventThemeController.instance.colorPreview.removeListener(_onColorPreviewChanged);
+    AppEventThemeController.instance.darkColorPreview.removeListener(_onColorPreviewChanged);
     AppEventThemeController.instance.eventsPreview.removeListener(_onColorPreviewChanged);
     AppDarkModeController.instance.darkPreview.removeListener(_onColorPreviewChanged);
     WidgetsBinding.instance.removeObserver(this);
@@ -185,10 +187,14 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
   @override
   Widget build(BuildContext context) {
     final appearance = AppDarkModeController.instance;
+    final ink = AppEventPalette.darkInk;
     final contrastTheme = ThemeData(
       brightness: Brightness.dark,
       fontFamilyFallback: widget.runtime.fontFallback(_activeLocale),
-      colorScheme: const ColorScheme.dark(primary: Colors.white, onPrimary: Colors.black, surface: Colors.black, onSurface: Colors.white),
+      colorScheme: ColorScheme.dark(primary: ink, onPrimary: Colors.black, secondary: ink, onSecondary: Colors.black,
+        surface: Colors.black, onSurface: ink, outline: ink),
+      textTheme: ThemeData.dark().textTheme.apply(bodyColor: ink, displayColor: ink),
+      iconTheme: IconThemeData(color: ink), dividerColor: ink, unselectedWidgetColor: ink,
       useMaterial3: false
     );
     return ChangeNotifierProvider(
@@ -224,6 +230,7 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
           ));
         },
         themeAnimationDuration: AppEventThemeController.instance.colorPreview.value != null ||
+            AppEventThemeController.instance.darkColorPreview.value != null ||
             AppEventThemeController.instance.eventsPreview.value != null || appearance.darkPreview.value != null
             ? Duration.zero : const Duration(milliseconds: 200),
         themeMode: appearance.effectiveEnabled ? ThemeMode.dark : ThemeMode.light,
