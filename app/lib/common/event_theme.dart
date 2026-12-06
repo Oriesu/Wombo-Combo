@@ -457,6 +457,13 @@ class AppEventPalette {
       usesFestiveSurfaces && !christmasDarkStyled ? Theme.of(context).colorScheme.onSecondary
           : Theme.of(context).colorScheme.onPrimary;
 
+  static Color get topBarBackground => isHalloween || christmasDarkStyled ? Colors.black
+      : usesFestiveSurfaces ? (isEaster ? const Color(0xFFA51C60) : const Color(0xDD17482E)) : Colors.transparent;
+
+  static TextStyle topBarTextStyle(BuildContext context, double fontSize) => TextStyle(
+    color: topBarText(context), fontSize: fontSize, fontWeight: FontWeight.w600, height: 1
+  );
+
   static Color topBarIcon(BuildContext context) {
     if (usesFestiveSurfaces) return darkAppearance ? christmasAccentGreen : festiveNeutral;
     if (isHalloween) return primary(context);

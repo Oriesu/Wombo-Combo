@@ -52,4 +52,52 @@ void main() {
       }
     }
   });
+
+  testWidgets('top bar, grid and mode headings share the active appearance', (tester) async {
+    final events = AppEventThemeController.instance;
+    final dark = AppDarkModeController.instance;
+    addTearDown(() {
+      events.cancelAppearancePreview();
+      events.setReviewTheme(null);
+      dark.cancelDarkModePreview();
+    });
+    events.previewEventsEnabled(true);
+    for (final event in AppEventTheme.values) {
+      events.setReviewTheme(event);
+      for (final isDark in [false, true]) {
+        dark.previewDarkMode(isDark);
+        await tester.pumpWidget(MaterialApp(
+          theme: AppEventPalette.forMode(event, dark: isDark),
+          home: Scaffold(body: Column(children: [
+            GameTitle.panel('Mode', 25),
+            const GamePanel(key: ValueKey('appearance-grid-test'), christmasRed: true, child: SizedBox(height: 32))
+          ]))
+        ));
+        final heading = tester.widget<Text>(find.text('Mode'));
+        expect(heading.style!.color, AppEventPalette.headingColor);
+        final titlePanel = find.ancestor(of: find.text('Mode'), matching: find.byType(GamePanel));
+        expect(titlePanel, findsOneWidget);
+        final panels = tester.widgetList<GamePanel>(find.byType(GamePanel)).toList();
+        expect(panels.first.christmasRed, isFalse);
+        expect(panels.last.christmasRed, isTrue);
+        final expectedBar = event == AppEventTheme.normal ? Colors.transparent
+            : isDark || event == AppEventTheme.halloween ? Colors.black
+            : event == AppEventTheme.easter ? const Color(0xFFA51C60) : const Color(0xDD17482E);
+        expect(AppEventPalette.topBarBackground, expectedBar);
+        final context = tester.element(find.text('Mode'));
+        expect(AppEventPalette.topBarTextStyle(context, 20).color, AppEventPalette.topBarText(context));
+        final card = gameGridCardDecoration(context, BorderRadius.circular(12));
+        if (event != AppEventTheme.normal) {
+          final titleSurface = tester.widget<Container>(find.descendant(of: titlePanel, matching: find.byType(Container)));
+          final gridSurface = tester.widget<Container>(find.descendant(
+            of: find.byKey(const ValueKey('appearance-grid-test')), matching: find.byType(Container)));
+          expect((titleSurface.decoration as BoxDecoration).color, AppEventPalette.panelColor);
+          expect((gridSurface.decoration as BoxDecoration).color,
+            AppEventPalette.usesFestiveSurfaces ? AppEventPalette.christmasRedPanelColor : AppEventPalette.panelColor);
+          expect(card.color, AppEventPalette.gridCardColor);
+          expect((card.border! as Border).top.color, AppEventPalette.gridBorder(context));
+        }
+      }
+    }
+  });
 }

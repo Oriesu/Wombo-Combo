@@ -810,23 +810,8 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                 child: Column(
                   children: [
                     Padding(
-                      padding: EdgeInsets.fromLTRB(
-                        contentWidth * 0.02,
-                        contentHeight * 0.008,
-                        contentWidth * 0.02,
-                        contentHeight * 0.012
-                      ),
-                      child: Text(
-                        context.l10n.gameImpostor,
-                        textAlign: TextAlign.center,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
-                          color: AppEventPalette.lightTextColor(Colors.white),
-                          fontSize: LayoutMetrics.font(context, 25),
-                          fontWeight: FontWeight.bold
-                        )
-                      )
+                      padding: EdgeInsets.fromLTRB(contentWidth * 0.04, contentHeight * 0.008, contentWidth * 0.04, contentHeight * 0.012),
+                      child: GameTitle.panel(context.l10n.gameImpostor, LayoutMetrics.font(context, 25), maxLines: 2)
                     ),
                     Expanded(
                       child: _phase == _Phase.setup ? _setupViewport() : _phase == _Phase.vote && _showBallot ? Padding(

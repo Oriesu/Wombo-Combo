@@ -190,28 +190,51 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
           final gap = LayoutMetrics.byWidth(context, 10);
           final offers = _selection?.imageSlots(service.owns);
           final mechanics = RewardShop.mechanics.keys.map((id) => service.owns(id) ? null : id).toList();
-          return GameScaffold(body: SafeArea(child: Center(child: ConstrainedBox(
+          final verticalInset = LayoutMetrics.screenH(context, 8);
+          final sideInset = LayoutMetrics.screenWidth(context) * LayoutMetrics.outerGutter;
+          final control = LayoutMetrics.topBarControlSize(context);
+          return GameScaffold(body: SafeArea(top: false, child: Center(child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: LayoutMetrics.maxContentWidth),
             child: Column(children: [
-              Padding(padding: EdgeInsets.symmetric(horizontal: gap, vertical: gap / 2), child: Row(children: [
-                SizedBox.square(dimension: LayoutMetrics.topBarControlSize(context), child: BackButton(color: AppEventPalette.topBarIcon(context))),
-                Expanded(child: Text(context.l10n.shopText('title'), maxLines: 2, overflow: TextOverflow.ellipsis,
-                  style: TextStyle(color: ink, fontSize: LayoutMetrics.font(context, 20), fontWeight: FontWeight.w700))),
-                Image.asset('assets/memory/diamond.webp', width: icon, height: icon),
-                SizedBox(width: gap / 2),
-                Text(balance?.toString() ?? '…', style: TextStyle(color: ink, fontSize: LayoutMetrics.font(context, 17)))
-              ])),
-              if (_selection != null) _countdown(context, _selection!.expiresAt, ink, gap),
-              Expanded(child: ListView(padding: LayoutMetrics.outerInsets(context, bottom: gap * 2), children: [
-                if (mechanics.isNotEmpty) _row(mechanics, balance, gap),
-                if (_loadError || snapshot.hasError)
-                  TextButton(onPressed: () { service.refreshRewards(); _refresh(); }, child: Text(context.l10n.achievementsRefreshProgress))
-                else if (offers == null) const Center(child: CircularProgressIndicator())
-                else ...[
-                  for (var i = 0; i < offers.length; i += _columns)
-                    _row(offers.skip(i).take(_columns).toList(), balance, gap)
+              Container(
+                key: const ValueKey('shop-header'),
+                color: AppEventPalette.topBarBackground,
+                padding: EdgeInsets.fromLTRB(sideInset, MediaQuery.paddingOf(context).top + verticalInset, sideInset, verticalInset),
+                child: Column(children: [
+                  Row(children: [
+                    IconButton(
+                      tooltip: MaterialLocalizations.of(context).backButtonTooltip,
+                      onPressed: () => Navigator.maybePop(context),
+                      icon: const BackButtonIcon(), color: AppEventPalette.topBarIcon(context), iconSize: icon,
+                      padding: EdgeInsets.zero, constraints: BoxConstraints.tightFor(width: control, height: control)
+                    ),
+                    Expanded(child: Semantics(header: true, child: Text(context.l10n.shopText('title'),
+                      maxLines: 2, overflow: TextOverflow.ellipsis,
+                      style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20))))),
+                    Image.asset('assets/memory/diamond.webp', width: icon, height: icon, excludeFromSemantics: true),
+                    SizedBox(width: gap / 2),
+                    Text(balance?.toString() ?? '…', style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 17)))
+                  ]),
+                  if (_selection != null) _countdown(context, _selection!.expiresAt, ink, gap)
+                ])
+              ),
+              Expanded(child: ListView(
+                padding: LayoutMetrics.outerInsets(context, bottom: gap * 2).copyWith(top: gap),
+                children: [
+                  GamePanel(
+                    key: const ValueKey('shop-grid'), christmasRed: true, padding: const EdgeInsets.all(12),
+                    child: Column(children: [
+                      if (mechanics.isNotEmpty) _row(mechanics, balance, gap),
+                      if (_loadError || snapshot.hasError)
+                        TextButton(onPressed: () { service.refreshRewards(); _refresh(); }, child: Text(context.l10n.achievementsRefreshProgress))
+                      else if (offers == null) const Center(child: CircularProgressIndicator())
+                      else
+                        for (var i = 0; i < offers.length; i += _columns)
+                          _row(offers.skip(i).take(_columns).toList(), balance, gap)
+                    ])
+                  )
                 ]
-              ]))
+              ))
             ])
           ))));
         }
@@ -252,7 +275,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   Widget _card(double height, BorderRadius radius, double padding, {Widget? child}) => Container(
     key: child == null ? const ValueKey('shop-empty-card') : null,
     height: height, width: double.infinity, padding: EdgeInsets.all(padding),
-    decoration: gameGridCardDecoration(context, radius),
+    decoration: gameGridCardDecoration(context, radius, highContrast: AppAccessibility.highContrast(context)),
     child: child
   );
 

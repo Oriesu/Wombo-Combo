@@ -126,17 +126,11 @@ class AppTopBar extends StatelessWidget {
     final textScaler = MediaQuery.textScalerOf(context);
 
     final iconAccent = AppEventPalette.topBarIcon(context);
-    final titleAccent = AppEventPalette.topBarText(context);
     final scaledIconSize = LayoutMetrics.topBarIconSize(context);
 
     final controlSize = LayoutMetrics.topBarControlSize(context);
 
-    final topBarTextStyle = TextStyle(
-      color: titleAccent,
-      fontSize: LayoutMetrics.font(context, 20),
-      fontWeight: FontWeight.w600,
-      height: 1
-    );
+    final topBarTextStyle = AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20));
 
     return Align(
       alignment: Alignment.topCenter,
@@ -144,11 +138,7 @@ class AppTopBar extends StatelessWidget {
         constraints: const BoxConstraints(maxWidth: 500),
         child: Container(
           padding: EdgeInsets.only(left: sideInset, right: sideInset, top: topInset + verticalInset, bottom: verticalInset),
-          decoration: BoxDecoration(
-            color: (AppEventPalette.isHalloween || AppEventPalette.christmasDarkStyled) ? Colors.black
-                : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                    ? (AppEventPalette.isEaster ? const Color(0xFFA51C60) : const Color(0xDD17482E)) : Colors.transparent)
-          ),
+          color: AppEventPalette.topBarBackground,
           child: Row(
             textDirection: TextDirection.ltr,
             children: [

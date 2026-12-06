@@ -11,6 +11,7 @@ import 'package:wombo_combo_test_target/achievements/reward_shop.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_service.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_visibility.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
+import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/common/player/player_name.dart';
 import 'package:wombo_combo_test_target/common/player/player_link_tag.dart';
 import 'package:wombo_combo_test_target/common/player/player_provider.dart';
@@ -144,6 +145,10 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('achievements-shop-button')));
     await tester.pumpAndSettle();
     expect(find.text('1485'), findsOneWidget);
+    final shopHeader = tester.widget<Container>(find.byKey(const ValueKey('shop-header')));
+    expect(shopHeader.color, AppEventPalette.topBarBackground);
+    final shopGrid = tester.widget<GamePanel>(find.byKey(const ValueKey('shop-grid')));
+    expect(shopGrid.christmasRed, isTrue);
     final manualCard = find.byKey(const ValueKey('shop-${RewardShop.manual}'));
     final wheelCard = find.byKey(const ValueKey('shop-${RewardShop.wheel}'));
     final linksCard = find.byKey(const ValueKey('shop-${RewardShop.links}'));

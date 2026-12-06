@@ -161,11 +161,11 @@ class GamesScreen extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        GameTitle.heading(title, GameTitle.titleStyle(fontSize: LayoutMetrics.font(context, 26))),
+                        GameTitle.panel(title, LayoutMetrics.font(context, 26)),
                         const SizedBox(height: 16),
                         GamePanel(
                           christmasRed: true,
-          padding: const EdgeInsets.all(12),
+                          padding: const EdgeInsets.all(12),
                           child: LayoutBuilder(
                             builder: (context, gridBounds) {
                               const spacing = 10.0;

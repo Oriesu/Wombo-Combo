@@ -415,8 +415,14 @@ class GameTitle extends Text {
   GameTitle({super.key, required String text, required double fontSize, bool shadow = false})
       : super(text, style: titleStyle(fontSize: fontSize, shadow: shadow), textAlign: TextAlign.center);
 
-  static Widget heading(String text, TextStyle style) => Semantics(
-    header: true, child: Text(text, textAlign: TextAlign.center, style: style)
+  static Widget heading(String text, TextStyle style, {int? maxLines}) => Semantics(
+    header: true, child: Text(text, textAlign: TextAlign.center, style: style,
+      maxLines: maxLines, overflow: maxLines == null ? null : TextOverflow.ellipsis)
+  );
+
+  static Widget panel(String text, double fontSize, {int? maxLines}) => GamePanel(
+    width: double.infinity, padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+    child: heading(text, titleStyle(fontSize: fontSize), maxLines: maxLines)
   );
 
   static TextStyle titleStyle({double? fontSize, bool shadow = false, double? letterSpacing}) => TextStyle(
