@@ -112,7 +112,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
           child: Slider(
             value: value.toDouble(), min: 0, max: 255, divisions: 255,
             semanticFormatterCallback: (v) => '$label: ${v.round()}',
-            activeColor: accent, inactiveColor: AppEventPalette.uiWhite.withValues(alpha: 0.3),
+            activeColor: accent, inactiveColor: AppAccessibility.readableText(context, AppEventPalette.uiWhite.withValues(alpha: 0.3)),
             onChanged: _saving ? null : (v) => _choose(Color((_draft.toARGB32() & ~(255 << shift)) | (v.round() << shift)))
           )
         )
@@ -175,6 +175,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                       children: [
                         IconButton(
                           tooltip: context.l10n.back,
+                          constraints: AppAccessibility.tapTarget,
                           icon: Icon(Icons.arrow_back, color: titleColor),
                           onPressed: _saving ? null : () {
                             AppAudioController.instance.playTick();

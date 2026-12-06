@@ -1,6 +1,12 @@
 import 'package:flutter/material.dart';
 
 abstract final class AppAccessibility {
+  static const double minimumTouchSize = 48;
+  static const tapTarget = BoxConstraints(minWidth: minimumTouchSize, minHeight: minimumTouchSize);
+
+  static Color readableText(BuildContext context, Color color) =>
+      highContrast(context) ? color.withValues(alpha: 1) : color;
+
   static bool reduceMotion(BuildContext context) {
     final features = WidgetsBinding.instance.platformDispatcher.accessibilityFeatures;
     return MediaQuery.disableAnimationsOf(context) || features.reduceMotion;

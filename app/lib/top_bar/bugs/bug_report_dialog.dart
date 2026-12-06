@@ -17,8 +17,7 @@ Future<void> showBugReportDialog(
     BugDiagnosticsBuilder? diagnosticsBuilder
   }) {
     return showGameOverlay(context,
-      respectReducedMotion: false,
-    pageBuilder: (context, animation, secondaryAnimation) {
+      pageBuilder: (context, animation, secondaryAnimation) {
         return BugReportDialog(diagnosticsBuilder: diagnosticsBuilder);
       }
     );
@@ -44,7 +43,8 @@ class _BugReportDialogState extends State<BugReportDialog> {
       : (_christmasDark ? AppEventPalette.darkChristmasGreen : _accent);
   Color get _inputFill => _christmasLight || _christmasDark
       ? _controlColor : AppEventPalette.festiveNeutral.withValues(alpha: 0.07);
-  Color get _inputOutline => _christmasDark ? AppEventPalette.christmasInsetBorder
+  Color get _inputOutline => AppAccessibility.highContrast(context) && !AppEventPalette.isSeasonal ? AppEventPalette.uiWhite
+      : _christmasDark ? AppEventPalette.christmasInsetBorder
       : (_christmasLight ? AppEventPalette.festiveNeutral : AppEventPalette.neutralInk(Colors.white12));
   Color get _inputText => _christmasDark ? AppEventPalette.christmasInsetForeground : AppEventPalette.lightPrimaryText;
 
@@ -155,33 +155,15 @@ class _BugReportDialogState extends State<BugReportDialog> {
                   children: <Widget>[
                     _buildHeader(),
                     const SizedBox(height: 18),
-                    Text(
-                      context.l10n.bugReportTypeLabel,
-                      style: TextStyle(
-                        color: _christmasDark ? AppEventPalette.christmasAccentGreen : AppEventPalette.festiveNeutral.withAlpha(178),
-                        fontSize: LayoutMetrics.font(context, 13),
-                        fontWeight: FontWeight.w600
-                      )
-                    ),
-                    const SizedBox(height: 8),
                     _buildCategorySelector(),
                     const SizedBox(height: 18),
-                    Text(
-                      context.l10n.bugReportAdditionalInfoLabel,
-                      style: TextStyle(
-                        color: _christmasDark ? AppEventPalette.christmasAccentGreen : AppEventPalette.festiveNeutral.withAlpha(178),
-                        fontSize: LayoutMetrics.font(context, 13),
-                        fontWeight: FontWeight.w600
-                      )
-                    ),
-                    const SizedBox(height: 8),
                     _buildDetailsField(),
                     const SizedBox(height: 14),
                     Text(
                       context.l10n.bugReportDiagnosticsNote,
                       style: TextStyle(
-                        color: _christmasDark ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.74)
-                            : AppEventPalette.lightTextColor(Colors.white).withValues(alpha: 0.52),
+                        color: AppAccessibility.readableText(context, _christmasDark ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.74)
+                            : AppEventPalette.lightTextColor(Colors.white).withValues(alpha: 0.52)),
                         fontSize: LayoutMetrics.font(context, 11.5),
                         height: 1.35
                       )
@@ -204,14 +186,14 @@ class _BugReportDialogState extends State<BugReportDialog> {
         Icon(Icons.bug_report_outlined, color: AppEventPalette.isSeasonal ? _accent : AppEventPalette.uiWhite, size: LayoutMetrics.icon(context, 22)),
         const SizedBox(width: 10),
         Expanded(
-          child: Text(
+          child: Semantics(header: true, child: Text(
             context.l10n.bugReportTitle,
             style: TextStyle(
               color: AppEventPalette.isSeasonal ? _accent : AppEventPalette.lightTextColor(Colors.white),
               fontSize: LayoutMetrics.font(context, 20),
               fontWeight: FontWeight.w700
             )
-          )
+          ))
         ),
         IconButton(
           onPressed: _preparingReport ? null : () {
@@ -221,7 +203,7 @@ class _BugReportDialogState extends State<BugReportDialog> {
           tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
           icon: Icon(Icons.close, color: AppEventPalette.isSeasonal ? _accent
             : AppEventPalette.neutralInk(Colors.white70), size: LayoutMetrics.icon(context, 24)),
-          splashRadius: 20
+          splashRadius: 20, constraints: AppAccessibility.tapTarget
         )
       ]
     );
@@ -233,12 +215,13 @@ class _BugReportDialogState extends State<BugReportDialog> {
       dropdownColor: _christmasLight || _christmasDark ? _controlColor
           : (AppEventPalette.isSeasonal ? AppEventPalette.overlayBackground(context)
               : (AppAccessibility.highContrast(context) ? const Color(0xFF161616) : const Color(0xFF330033))),
-      iconEnabledColor: _christmasDark ? _inputText : AppEventPalette.festiveNeutral.withAlpha(178),
+      iconEnabledColor: _christmasDark ? _inputText : AppAccessibility.readableText(context, AppEventPalette.festiveNeutral.withAlpha(178)),
       style: TextStyle(
         color: _inputText,
         fontSize: LayoutMetrics.font(context, 15)
       ),
       decoration: InputDecoration(
+        labelText: context.l10n.bugReportTypeLabel,
         filled: true,
         fillColor: _inputFill,
         contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
@@ -273,9 +256,12 @@ class _BugReportDialogState extends State<BugReportDialog> {
       ),
       cursorColor: _christmasDark ? _inputText : _accent,
       decoration: InputDecoration(
+        labelText: context.l10n.bugReportAdditionalInfoLabel,
         hintText: context.l10n.bugReportAdditionalInfoHint,
-        hintStyle: TextStyle(color: _christmasDark ? _inputText.withValues(alpha: 0.78) : AppEventPalette.textOnInset(Colors.white38)),
-        counterStyle: TextStyle(color: _christmasDark ? _inputText.withValues(alpha: 0.78) : AppEventPalette.lightTextColor(Colors.white38)),
+        hintStyle: TextStyle(color: AppAccessibility.readableText(context,
+          _christmasDark ? _inputText.withValues(alpha: 0.78) : AppEventPalette.textOnInset(Colors.white38))),
+        counterStyle: TextStyle(color: AppAccessibility.readableText(context,
+          _christmasDark ? _inputText.withValues(alpha: 0.78) : AppEventPalette.lightTextColor(Colors.white38))),
         filled: true,
         fillColor: _inputFill,
         contentPadding: const EdgeInsets.all(14),
@@ -303,8 +289,9 @@ class _BugReportDialogState extends State<BugReportDialog> {
               : _controlColor.withValues(alpha: _christmasLight ? 0.7 : 0.35),
           disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
             : _christmasDark ? AppEventPalette.christmasDisabledOnGreen
-              : (_christmasLight ? AppEventPalette.onBlueText(AppEventPalette.festiveNeutral.withValues(alpha: 0.70)) : null),
-          padding: const EdgeInsets.symmetric(vertical: 13),
+              : (_christmasLight ? AppEventPalette.onBlueText(AppEventPalette.festiveNeutral.withValues(alpha: 0.70))
+                  : AppAccessibility.highContrast(context) ? AppEventPalette.uiWhite : null),
+          minimumSize: const Size(48, 48), padding: const EdgeInsets.symmetric(vertical: 13),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(13),
             side: _christmasDark ? BorderSide(color: _preparingReport || !_hasDetails
                   ? AppEventPalette.christmasDisabledGreenBorder : _inputOutline) : BorderSide.none),
