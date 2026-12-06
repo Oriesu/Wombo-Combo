@@ -167,7 +167,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
           fit: BoxFit.contain,
           filterQuality: FilterQuality.high,
           excludeFromSemantics: true,
-          errorBuilder: (_, __, ___) => const WebpIcon(
+          errorBuilder: (context, error, stackTrace) => const WebpIcon(
             'ui_broken_image_outlined.webp', color: Colors.white)
         )
       )
@@ -203,7 +203,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
             controller: _cardScrollControllers[player],
             scrollDirection: Axis.horizontal,
             itemCount: _hands[player].length,
-            separatorBuilder: (_, __) => const SizedBox(width: 5),
+            separatorBuilder: (context, index) => const SizedBox(width: 5),
             itemBuilder: (context, index) => Container(
               padding: const EdgeInsets.all(2),
               decoration: BoxDecoration(
