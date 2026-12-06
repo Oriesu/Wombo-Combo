@@ -107,7 +107,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     final label = _label(id);
     var purchasing = false;
     var purchaseFailed = false;
-    showGameOverlay(context, pageBuilder: (context, _, __) => StatefulBuilder(
+    showGameOverlay(context, pageBuilder: (context, animation, secondaryAnimation) => StatefulBuilder(
       builder: (context, setDialogState) {
         final ink = AppEventPalette.headingColor;
         final gap = LayoutMetrics.byWidth(context, 16);
