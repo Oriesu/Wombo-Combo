@@ -154,6 +154,16 @@ void main() {
     final linksCard = find.byKey(const ValueKey('shop-${RewardShop.links}'));
     expect(tester.getTopLeft(manualCard).dy, tester.getTopLeft(wheelCard).dy);
     expect(tester.getTopLeft(linksCard).dy, tester.getTopLeft(wheelCard).dy);
+    final back = find.byTooltip(MaterialLocalizations.of(tester.element(manualCard)).backButtonTooltip);
+    expect(tester.getSize(back).height, greaterThanOrEqualTo(48));
+    expect(tester.widget<Text>(find.text('1485')).semanticsLabel, 'Balance: 1485');
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    tester.platformDispatcher.textScaleFactorTestValue = 2;
+    await tester.pumpAndSettle();
+    expect(tester.getTopLeft(manualCard).dy, lessThan(tester.getTopLeft(wheelCard).dy));
+    expect(tester.takeException(), isNull);
+    tester.platformDispatcher.clearTextScaleFactorTestValue();
+    await tester.pumpAndSettle();
     expect(find.byKey(ValueKey('shop-$offer')), findsNothing);
     final emptyCard = find.byKey(const ValueKey('shop-empty-card'));
     expect(emptyCard, findsOneWidget);

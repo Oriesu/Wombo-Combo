@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
@@ -13,7 +14,7 @@ import '../../common/webp_icon.dart';
 import '../../common/player/avatar_image.dart';
 import '../../l10n/l10n.dart';
 
-Future<void> openRewardShop(BuildContext context) => Navigator.of(context).push(gameScreenRoute((_) => const _ShopScreen()));
+Future<void> openRewardShop(BuildContext context) => Navigator.of(context).push(gameScreenRoute((_) => const _ShopScreen(), context: context));
 
 class _ShopScreen extends StatefulWidget {
   const _ShopScreen();
@@ -23,7 +24,6 @@ class _ShopScreen extends StatefulWidget {
 }
 
 class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
-  static const _columns = 3;
   final service = AchievementService.instance;
   Timer? _timer;
   Timer? _countdownTimer;
@@ -121,8 +121,13 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
             child: SingleChildScrollView(
               padding: EdgeInsets.all(gap),
               child: Column(mainAxisSize: MainAxisSize.min, children: [
-                Text(label, textAlign: TextAlign.center, style: TextStyle(
-                  color: ink, fontSize: LayoutMetrics.font(context, 20), fontWeight: FontWeight.w700)),
+                Row(children: [
+                  Expanded(child: Semantics(header: true, child: Text(label, textAlign: TextAlign.center, style: TextStyle(
+                    color: ink, fontSize: LayoutMetrics.font(context, 20), fontWeight: FontWeight.w700)))),
+                  IconButton(onPressed: purchasing ? null : () => Navigator.of(context).pop(),
+                    tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
+                    icon: Icon(Icons.close, color: ink), constraints: AppAccessibility.tapTarget)
+                ]),
                 SizedBox(height: gap),
                 if (id == RewardShop.wheel && !AppAccessibility.reduceMotion(context))
                   Image.asset('assets/ruletas/fortune_wheel_preview.webp',
@@ -153,7 +158,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                   child: Text(context.l10n.shopText('buy'))
                 ),
                 if (purchaseFailed)
-                  Text(context.l10n.achievementsLoadError, textAlign: TextAlign.center, style: TextStyle(color: ink))
+                  Semantics(liveRegion: true, child: Text(context.l10n.achievementsLoadError,
+                    textAlign: TextAlign.center, style: TextStyle(color: ink)))
               ])
             )
           )
@@ -174,7 +180,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   Widget _price(BuildContext context, int price, Color color) => Row(mainAxisAlignment: MainAxisAlignment.center, children: [
     Image.asset('assets/memory/diamond.webp', width: LayoutMetrics.icon(context, 17), excludeFromSemantics: true),
     SizedBox(width: LayoutMetrics.byWidth(context, 4)),
-    Text('$price', style: TextStyle(color: color, fontSize: LayoutMetrics.font(context, 15)))
+    Flexible(child: Text('$price', style: TextStyle(color: color, fontSize: LayoutMetrics.font(context, 15))))
   ]);
 
   @override
@@ -192,7 +198,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
           final mechanics = RewardShop.mechanics.keys.map((id) => service.owns(id) ? null : id).toList();
           final verticalInset = LayoutMetrics.screenH(context, 8);
           final sideInset = LayoutMetrics.screenWidth(context) * LayoutMetrics.outerGutter;
-          final control = LayoutMetrics.topBarControlSize(context);
+          final control = LayoutMetrics.topBarControlSize(context).clamp(AppAccessibility.minimumTouchSize, 64.0).toDouble();
+          final columns = MediaQuery.textScalerOf(context).scale(14) >= 28 ? 1 : AppAccessibility.largeText(context) ? 2 : 3;
           return GameScaffold(body: SafeArea(top: false, child: Center(child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: LayoutMetrics.maxContentWidth),
             child: Column(children: [
@@ -209,11 +216,12 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                       padding: EdgeInsets.zero, constraints: BoxConstraints.tightFor(width: control, height: control)
                     ),
                     Expanded(child: Semantics(header: true, child: Text(context.l10n.shopText('title'),
-                      maxLines: 2, overflow: TextOverflow.ellipsis,
                       style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20))))),
                     Image.asset('assets/memory/diamond.webp', width: icon, height: icon, excludeFromSemantics: true),
                     SizedBox(width: gap / 2),
-                    Text(balance?.toString() ?? '…', style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 17)))
+                    Flexible(child: Text(balance?.toString() ?? '…',
+                      semanticsLabel: '${context.l10n.shopText("balance")}: ${balance ?? "…"}',
+                      style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 17))))
                   ]),
                   if (_selection != null) _countdown(context, _selection!.expiresAt, ink, gap)
                 ])
@@ -224,13 +232,14 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                   GamePanel(
                     key: const ValueKey('shop-grid'), christmasRed: true, padding: const EdgeInsets.all(12),
                     child: Column(children: [
-                      if (mechanics.isNotEmpty) _row(mechanics, balance, gap),
+                      for (var i = 0; i < mechanics.length; i += columns)
+                        _row(mechanics.skip(i).take(columns).toList(), balance, gap, columns, mechanics: true),
                       if (_loadError || snapshot.hasError)
                         TextButton(onPressed: () { service.refreshRewards(); _refresh(); }, child: Text(context.l10n.achievementsRefreshProgress))
                       else if (offers == null) const Center(child: CircularProgressIndicator())
                       else
-                        for (var i = 0; i < offers.length; i += _columns)
-                          _row(offers.skip(i).take(_columns).toList(), balance, gap)
+                        for (var i = 0; i < offers.length; i += columns)
+                          _row(offers.skip(i).take(columns).toList(), balance, gap, columns)
                     ])
                   )
                 ]
@@ -260,13 +269,29 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     }
   );
 
-  Widget _row(List<String?> ids, int? balance, double gap) {
+  TextStyle _mechanicLabelStyle(BuildContext context) => TextStyle(
+    color: AppEventPalette.headingColor, fontSize: LayoutMetrics.font(context, 14), fontWeight: FontWeight.w600
+  );
+
+  Widget _row(List<String?> ids, int? balance, double gap, int columns, {bool mechanics = false}) {
     return Padding(padding: EdgeInsets.only(top: gap), child: LayoutBuilder(builder: (context, constraints) {
-      final height = (constraints.maxWidth - gap * (_columns - 1)) / _columns;
+      final width = (constraints.maxWidth - gap * (columns - 1)) / columns;
+      var height = width;
+      if (mechanics) {
+        final padding = LayoutMetrics.byWidth(context, 8);
+        for (final id in RewardShop.mechanics.keys) {
+          final style = DefaultTextStyle.of(context).style.merge(_mechanicLabelStyle(context));
+          final painter = TextPainter(text: TextSpan(text: _label(id), style: style),
+            textDirection: Directionality.of(context), textScaler: MediaQuery.textScalerOf(context))
+            ..layout(maxWidth: math.max(1.0, width - padding * 2));
+          height = math.max(height, width * 0.35 + painter.height + padding * 2.5 + 2);
+          painter.dispose();
+        }
+      }
       return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        for (var index = 0; index < _columns; index++) ...[
+        for (var index = 0; index < columns; index++) ...[
           if (index > 0) SizedBox(width: gap),
-          Expanded(child: index < ids.length ? _tile(ids[index], height, balance) : const SizedBox.shrink())
+          Expanded(child: index < ids.length ? _tile(ids[index], width, height, balance) : const SizedBox.shrink())
         ]
       ]);
     }));
@@ -274,12 +299,12 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
 
   Widget _card(double height, BorderRadius radius, double padding, {Widget? child}) => Container(
     key: child == null ? const ValueKey('shop-empty-card') : null,
-    height: height, width: double.infinity, padding: EdgeInsets.all(padding),
+    constraints: BoxConstraints(minHeight: height), width: double.infinity, padding: EdgeInsets.all(padding),
     decoration: gameGridCardDecoration(context, radius, highContrast: AppAccessibility.highContrast(context)),
     child: child
   );
 
-  Widget _tile(String? id, double height, int? balance) {
+  Widget _tile(String? id, double width, double height, int? balance) {
     final ink = AppEventPalette.headingColor;
     final radius = BorderRadius.circular(LayoutMetrics.byWidth(context, 12));
     final padding = LayoutMetrics.byWidth(context, 8);
@@ -294,20 +319,21 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     final enabled = (!mechanic || RewardShop.purchasableMechanics.contains(id)) && balance != null && balance >= price;
     final label = _label(id);
     void onTap() => _showOffer(id, balance);
-    final symbol = _symbol(context, id, height * (mechanic ? 0.35 : 0.66));
-    return Semantics(label: '$label · $price ${context.l10n.versusText("precisionPoints")}', button: true, onTap: onTap,
+    final symbol = _symbol(context, id, width * (mechanic ? 0.35 : 0.66));
+    return Semantics(label: '$label · $price ${context.l10n.versusText("precisionPoints")}',
+      value: enabled ? context.l10n.shopText('buy') : context.l10n.achievementsLocked, button: true, onTap: onTap,
       child: ExcludeSemantics(child: Material(color: Colors.transparent, child: InkWell(
         key: ValueKey('shop-$id'), onTap: onTap, borderRadius: radius,
         child: Column(children: [
           _card(height, radius, padding, child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-              Flexible(flex: 3, child: FittedBox(fit: BoxFit.scaleDown, child: symbol)),
+              symbol,
               if (mechanic) ...[
                 SizedBox(height: padding / 2),
-                Flexible(flex: 2, child: FittedBox(fit: BoxFit.scaleDown, child: Text(label, textAlign: TextAlign.center,
-                  style: TextStyle(color: ink, fontSize: LayoutMetrics.font(context, 14), fontWeight: FontWeight.w600))))
+                Text(label, textAlign: TextAlign.center, style: _mechanicLabelStyle(context))
               ]
             ])),
-          Padding(padding: EdgeInsets.only(top: padding / 2), child: _price(context, price, enabled ? ink : ink.withValues(alpha: 0.65)))
+          Padding(padding: EdgeInsets.only(top: padding / 2),
+            child: _price(context, price, enabled ? ink : AppAccessibility.readableText(context, ink.withValues(alpha: 0.65))))
         ])
       )))
     );

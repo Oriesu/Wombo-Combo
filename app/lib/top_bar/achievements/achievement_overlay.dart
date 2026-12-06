@@ -19,7 +19,7 @@ import 'shop_screen.dart';
 /// No separate counters or unlock criteria are introduced here.
 Future<void> showAchievementsOverlay(BuildContext context, {bool playClick = true}) {
   if (playClick) AppAudioController.instance.playTick();
-  return Navigator.of(context).push(gameScreenRoute((_) => const _AchievementsScreen()));
+  return Navigator.of(context).push(gameScreenRoute((_) => const _AchievementsScreen(), context: context));
 }
 
 Future<void> openAchievements(BuildContext context) => showAchievementsOverlay(context);
@@ -132,8 +132,8 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final headerActionSize = LayoutMetrics.topBarControlSize(context);
-    final iconSize = LayoutMetrics.topBarIconSize(context);
+    final headerActionSize = LayoutMetrics.topBarControlSize(context).clamp(AppAccessibility.minimumTouchSize, 64.0).toDouble();
+    final iconSize = LayoutMetrics.topBarIconSize(context).clamp(0.0, 32.0).toDouble();
     final gap = LayoutMetrics.byWidth(context, 6);
     final headerColor = AppEventPalette.topBarIcon(context);
 
@@ -149,8 +149,8 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                 color: AppEventPalette.topBarBackground,
                 padding: LayoutMetrics.outerInsets(context, bottom: LayoutMetrics.screenH(context, 8)).copyWith(
                   top: MediaQuery.paddingOf(context).top + LayoutMetrics.screenH(context, 8)),
-                child: Row(
-                  children: [
+                child: LayoutBuilder(builder: (context, constraints) {
+                  final leading = <Widget>[
                     IconButton(
                       tooltip: context.l10n.back,
                       onPressed: () {
@@ -169,36 +169,21 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                       )
                     ),
                     SizedBox(width: gap),
-                    Expanded(
-                      child: Semantics(
-                        header: true,
-                        child: Text(
-                          context.l10n.achievementsTitle,
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
-                          style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20))
-                        )
-                      )
-                    ),
+                  ];
+                  final title = Semantics(header: true, child: Text(
+                    context.l10n.achievementsTitle,
+                    style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20))
+                  ));
+                  final actions = <Widget>[
                     FutureBuilder<AchievementRewards>(
                       future: _progress,
                       builder: (context, snapshot) {
-                        final points = snapshot.data?.points;
-                        return ConstrainedBox(
-                          constraints: BoxConstraints(maxWidth: headerActionSize * 2),
-                          child: FittedBox(
-                            fit: BoxFit.scaleDown,
-                            child: Row(mainAxisSize: MainAxisSize.min, children: [
-                              _RewardIcon(size: iconSize),
-                              SizedBox(width: gap / 2),
-                              Semantics(
-                                label: context.l10n.versusText('precisionPoints'),
-                                child: Text(points?.toString() ?? '…', style:
-                                  AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 17)))
-                              )
-                            ])
-                          )
-                        );
+                        final points = snapshot.data?.points?.toString() ?? '…';
+                        return Wrap(crossAxisAlignment: WrapCrossAlignment.center, spacing: gap / 2, children: [
+                          _RewardIcon(size: iconSize),
+                          Text(points, semanticsLabel: '${context.l10n.shopText("balance")}: $points',
+                            style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 17)))
+                        ]);
                       }
                     ),
                     if (showNativeAchievementButton)
@@ -225,12 +210,19 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                       tooltip: context.l10n.shopText('title'),
                       key: const ValueKey('achievements-shop-button'),
                       icon: Icon(Icons.storefront_outlined, size: iconSize, color: headerColor),
-                      disabledColor: headerColor.withValues(alpha: 0.45),
+                      disabledColor: AppAccessibility.readableText(context, headerColor.withValues(alpha: 0.45)),
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                     )
-                  ]
-                )
+                  ];
+                  if (constraints.maxWidth >= 420 && !AppAccessibility.largeText(context)) {
+                    return Row(children: [...leading, Expanded(child: title), ...actions]);
+                  }
+                  return Column(children: [
+                    Row(children: [...leading, Expanded(child: title)]),
+                    Wrap(alignment: WrapAlignment.end, crossAxisAlignment: WrapCrossAlignment.center, spacing: gap, children: actions)
+                  ]);
+                })
               ),
               if (_nativeUnavailable)
                 Padding(
@@ -284,7 +276,8 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                               ),
                               const SizedBox(height: 9),
                               LinearProgressIndicator(
-                                value: completed / total,
+                                value: total == 0 ? 0 : completed / total,
+                                semanticsLabel: context.l10n.achievementsCount(completed, total),
                                 minHeight: 7,
                                 borderRadius: BorderRadius.circular(8),
                                 backgroundColor: Colors.white24,
@@ -374,8 +367,8 @@ class _AchievementTile extends StatelessWidget {
                 : FaIcon(
                     FontAwesomeIcons.lock,
                     size: tileIconSize * 0.45,
-                    color: AppEventPalette.christmasDarkStyled
-                      ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.65) : AppEventPalette.neutralInk(Colors.white54)
+                    color: AppAccessibility.readableText(context, AppEventPalette.christmasDarkStyled
+                        ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.65) : AppEventPalette.neutralInk(Colors.white54))
                   )
             ),
             const SizedBox(width: 12),
@@ -394,13 +387,15 @@ class _AchievementTile extends StatelessWidget {
                   const SizedBox(height: 3),
                   Text(
                     context.l10n.achievementDescription(item.key),
-                    style: TextStyle(color: AppEventPalette.christmasDarkStyled
-                      ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.8) : AppEventPalette.lightTextColor(Colors.white70), fontSize: 13)
+                    style: TextStyle(color: AppAccessibility.readableText(context, AppEventPalette.christmasDarkStyled
+                        ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.8) : AppEventPalette.lightTextColor(Colors.white70)), fontSize: 13)
                   ),
                   if (showsAchievementProgress(item, progress)) ...[
                     const SizedBox(height: 9),
                     LinearProgressIndicator(
                       value: steps / item.target!,
+                      semanticsLabel: context.l10n.achievementTitle(item.key),
+                      semanticsValue: '$steps / ${item.target}',
                       minHeight: 5,
                       borderRadius: BorderRadius.circular(6),
                       backgroundColor: Colors.white24,
@@ -409,8 +404,8 @@ class _AchievementTile extends StatelessWidget {
                     const SizedBox(height: 4),
                     Text(
                       '$steps / ${item.target}',
-                      style: TextStyle(color: AppEventPalette.christmasDarkStyled
-                        ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.8) : AppEventPalette.lightTextColor(Colors.white70), fontSize: 12)
+                      style: TextStyle(color: AppAccessibility.readableText(context, AppEventPalette.christmasDarkStyled
+                        ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.8) : AppEventPalette.lightTextColor(Colors.white70)), fontSize: 12)
                     )
                   ] else ...[
                     const SizedBox(height: 5),
@@ -418,8 +413,8 @@ class _AchievementTile extends StatelessWidget {
                       status,
                       style: TextStyle(
                         color: done ? (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166))
-                          : (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.65)
-                            : AppEventPalette.lightTextColor(Colors.white54)),
+                          : AppAccessibility.readableText(context, AppEventPalette.christmasDarkStyled
+                              ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.65) : AppEventPalette.lightTextColor(Colors.white54)),
                         fontSize: 12,
                         fontWeight: FontWeight.w600
                       )
@@ -433,6 +428,7 @@ class _AchievementTile extends StatelessWidget {
                 key: ValueKey('claim-${item.key}'),
                 tooltip: '${context.l10n.achievementTitle(item.key)} · +${item.reward} ${context.l10n.versusText('precisionPoints')}',
                 onPressed: onClaim,
+                constraints: AppAccessibility.tapTarget,
                 icon: _RewardIcon(size: tileIconSize * 0.8, pending: true)
               )
           ]
