@@ -1,7 +1,6 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/foundation.dart' show debugPrint;
 
 import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_service.dart';
