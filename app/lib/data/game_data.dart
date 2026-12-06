@@ -43,14 +43,14 @@ class GameData {
 
     final routedBlock = localeRouteFor(languageCode: language, scriptCode: script, countryCode: country);
 
-    final candidates = <String>[
-      if (routedBlock != null) routedBlock,
-      if (exactWithScript != null) exactWithScript,
-      if (regional != null) regional,
+    final candidates = <String?>[
+      routedBlock,
+      exactWithScript,
+      regional,
       if (script != null && script.isNotEmpty) '${language}_$script',
       language,
       gameDataUltimateFallback
-    ];
+    ].whereType<String>();
 
     FlutterError? lastError;
     for (final code in candidates.toSet()) {
