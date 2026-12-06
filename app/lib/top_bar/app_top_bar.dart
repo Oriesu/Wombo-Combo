@@ -2,6 +2,7 @@ import '../common/notification_dot.dart';
 import '../achievements/achievement_service.dart';
 import '../achievements/reward_shop.dart';
 import 'first_visit_notices.dart';
+import 'top_bar_action_button.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -87,14 +88,13 @@ class AppTopBar extends StatelessWidget {
   }
 
   Widget _webLinkButton(BuildContext context, String label, String asset, Color accent, double size, double iconSize, String? url) {
-    return IconButton(
+    return topBarActionButton(
       tooltip: label,
       onPressed: url == null ? null : () => _openWebLink(context, url),
       color: accent,
       disabledColor: accent.withValues(alpha: 0.4),
       iconSize: iconSize,
-      padding: EdgeInsets.zero,
-      constraints: BoxConstraints.tightFor(width: size, height: size),
+      size: size,
       icon: WebpIcon(asset, color: url == null ? accent.withValues(alpha: 0.4) : accent)
     );
   }
@@ -157,25 +157,23 @@ class AppTopBar extends StatelessWidget {
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                      IconButton(
+                      topBarActionButton(
                         tooltip: GamesScreen.titleFor(context),
                         onPressed: () => _openGamesScreen(context),
                         color: iconAccent,
                         iconSize: scaledIconSize,
-                        padding: EdgeInsets.zero,
-                        constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
+                        size: controlSize,
                         icon: WebpIcon('ui_sports_esports.webp', color: iconAccent)
                       ),
                       SizedBox(width: buttonGap),
                       if (showWheel) ...[
-                        IconButton(
+                        topBarActionButton(
                           key: const ValueKey('fortune-wheel-button'),
                           tooltip: context.l10n.fortuneWheel,
                           onPressed: () => showFortuneWheelOverlay(context, players: players),
                           color: iconAccent,
                           iconSize: scaledIconSize,
-                          padding: EdgeInsets.zero,
-                          constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
+                          size: controlSize,
                           icon: WebpIcon('ui_dharmachakra.webp', color: iconAccent)
                         ),
                         SizedBox(width: buttonGap),
@@ -240,19 +238,18 @@ class AppTopBar extends StatelessWidget {
                                   AchievementsTrophyButton(size: controlSize, iconSize: scaledIconSize),
                                   SizedBox(width: buttonGap),
                                   if (connectionController.hasConnection) ...[
-                                    IconButton(
+                                    topBarActionButton(
                                       tooltip: context.l10n.bugReportTitle,
                                       onPressed: () => _openBugReport(context),
                                       color: iconAccent,
                                       iconSize: scaledIconSize,
-                                      padding: EdgeInsets.zero,
-                                      constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
+                                      size: controlSize,
                                       icon: WebpIcon('ui_bug.webp', color: iconAccent)
                                     ),
                                     SizedBox(width: buttonGap)
                                   ],
                                   if (consentManager.privacyOptionsRequired) ...[
-                                    IconButton(
+                                    topBarActionButton(
                                       tooltip: context.l10n.privacyOptionsTooltip,
                                       onPressed: () async {
                                         AppAudioController.instance.playTick();
@@ -261,33 +258,30 @@ class AppTopBar extends StatelessWidget {
                                       },
                                       color: iconAccent,
                                       iconSize: scaledIconSize,
-                                      padding: EdgeInsets.zero,
-                                      constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
+                                      size: controlSize,
                                       icon: WebpIcon('ui_privacy_tip_outlined.webp', color: iconAccent)
                                     ),
                                     SizedBox(width: buttonGap)
                                   ],
-                                  IconButton(
+                                  topBarActionButton(
                                     tooltip: context.l10n.supportProjectTooltip,
                                     onPressed: () => showSupportOverlay(context),
                                     color: iconAccent,
                                     iconSize: scaledIconSize,
-                                    padding: EdgeInsets.zero,
-                                    constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
+                                    size: controlSize,
                                     icon: _sectionIcon(TopBarSection.support, 'ui_mug_hot.webp', iconAccent, scaledIconSize)
                                   ),
                                   SizedBox(width: buttonGap),
-                                  IconButton(
+                                  topBarActionButton(
                                     tooltip: context.l10n.appearanceTitle,
                                     onPressed: () => showAppearanceOverlay(context),
                                     color: iconAccent,
                                     iconSize: scaledIconSize,
-                                    padding: EdgeInsets.zero,
-                                    constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
+                                    size: controlSize,
                                     icon: _sectionIcon(TopBarSection.appearance, 'ui_palette_outlined.webp', iconAccent, scaledIconSize)
                                   ),
                                   SizedBox(width: buttonGap),
-                                  IconButton(
+                                  topBarActionButton(
                                     tooltip: context.l10n.volumeTooltip,
                                     onPressed: () async {
                                       await volumeController.cycle();
@@ -295,8 +289,7 @@ class AppTopBar extends StatelessWidget {
                                     },
                                     color: iconAccent,
                                     iconSize: scaledIconSize,
-                                    padding: EdgeInsets.zero,
-                                    constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
+                                    size: controlSize,
                                     icon: WebpIcon(_volumeIcon(volumeController.volume), color: iconAccent)
                                   ),
                                   SizedBox(width: buttonGap),

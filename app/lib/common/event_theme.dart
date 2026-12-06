@@ -1,13 +1,15 @@
 import 'dart:async';
-import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../top_bar/dark_mode/app_dark_mode_controller.dart';
-import 'app_assets.dart';
 
-enum AppEventTheme { normal, christmas, halloween, easter }
+import 'event_calendar.dart';
+import 'event_asset_bundle.dart';
+
+export 'event_calendar.dart' show AppEventTheme;
+export 'event_asset_bundle.dart';
 
 enum LightButtonTone {
   first(Color(0xFF00CCFF), 'app_light_button_1_v1'),
@@ -113,49 +115,11 @@ class AppEventThemeController extends ChangeNotifier {
     return _bundles.putIfAbsent(theme, () => EventAssetBundle(theme));
   }
 
-  // Inclusive windows, evaluated against the device's local calendar date.
-  static bool isHalloweenDate(DateTime date) =>
-      (date.month == 10 && date.day >= 21) ||
-      (date.month == 11 && date.day <= 4);
-
-  static bool isChristmasDate(DateTime date) =>
-      date.month == 12 && date.day >= 19;
-
-  // Gregorian Easter Sunday (Meeus/Jones/Butcher computus).
-  static DateTime easterSunday(int year) {
-    final a = year % 19;
-    final b = year ~/ 100;
-    final c = year % 100;
-    final d = b ~/ 4;
-    final e = b % 4;
-    final f = (b + 8) ~/ 25;
-    final g = (b - f + 1) ~/ 3;
-    final h = (19 * a + b - d - g + 15) % 30;
-    final i = c ~/ 4;
-    final k = c % 4;
-    final l = (32 + 2 * e + 2 * i - h - k) % 7;
-    final m = (a + 11 * h + 22 * l) ~/ 451;
-    final n = h + l - 7 * m + 114;
-    return DateTime(year, n ~/ 31, n % 31 + 1);
-  }
-
-  // Thursday before Palm Sunday through Wednesday after Easter Sunday.
-  // Compare civil dates in UTC to avoid daylight-saving time arithmetic.
-  static bool isEasterDate(DateTime date) {
-    final easter = easterSunday(date.year);
-    final sunday = DateTime.utc(easter.year, easter.month, easter.day);
-    final day = DateTime.utc(date.year, date.month, date.day);
-    final offset = day.difference(sunday).inDays;
-    return offset >= -10 && offset <= 3;
-  }
-
-  static AppEventTheme eventForDate(DateTime date, {bool eventsEnabled = true}) {
-    if (!eventsEnabled) return AppEventTheme.normal;
-    if (isHalloweenDate(date)) return AppEventTheme.halloween;
-    if (isChristmasDate(date)) return AppEventTheme.christmas;
-    if (isEasterDate(date)) return AppEventTheme.easter;
-    return AppEventTheme.normal;
-  }
+  static bool isHalloweenDate(DateTime date) => EventCalendar.isHalloweenDate(date);
+  static bool isChristmasDate(DateTime date) => EventCalendar.isChristmasDate(date);
+  static DateTime easterSunday(int year) => EventCalendar.easterSunday(year);
+  static bool isEasterDate(DateTime date) => EventCalendar.isEasterDate(date);
+  static AppEventTheme eventForDate(DateTime date, {bool eventsEnabled = true}) => EventCalendar.eventForDate(date, eventsEnabled: eventsEnabled);
 
   static bool validColor(Color color) => (color.toARGB32() >>> 24) == 0xFF;
 
@@ -212,73 +176,6 @@ class AppEventThemeController extends ChangeNotifier {
     }).catchError((Object _) {});
   }
 
-}
-
-/// Maps existing images to seasonal alternatives; missing alternatives
-/// automatically fall back to the original image. This is installed as a
-/// DefaultAssetBundle, so existing Image.asset usages do not need changing.
-class EventAssetBundle extends CachingAssetBundle {
-  EventAssetBundle(this.theme);
-  final AppEventTheme theme;
-
-  static const _christmasIcons = <String>{
-    'no_way.webp', 'horse_race_icon.webp', 'nerd.webp', 'thinking.webp',
-    'question.webp', 'truth_or_dare_icon.webp'
-  };
-  static const _halloweenIcons = <String>{
-    'horse_race_icon.webp', 'nerd.webp', 'thinking.webp',
-    'beer.webp', 'no_way.webp', 'question.webp', 'truth_or_dare_icon.webp', 'impostor.webp'
-  };
-
-  String _override(String path) {
-    if (theme == AppEventTheme.normal || theme == AppEventTheme.easter || !path.startsWith('assets/')) {
-      // A previously dealt seasonal joker may still be visible after switching
-      // off events in a running game. Normal decks never draw new jokers.
-      if ((theme == AppEventTheme.normal || theme == AppEventTheme.easter) &&
-          RegExp(r'^assets/(barajaEsp|poker)/comodin_[12]\.webp$').hasMatch(path)) {
-        return path.replaceFirst('assets/', 'assets/eventos/navidad/');
-      }
-      return path;
-    }
-    final prefix = theme == AppEventTheme.christmas
-        ? 'assets/eventos/navidad/'
-        : 'assets/eventos/halloween/';
-    const icons = 'assets/icons/';
-    const spanishCards = 'assets/barajaEsp/';
-    const poker = 'assets/poker/';
-
-    if (path.startsWith(icons)) {
-      final filename = path.substring(icons.length);
-      final available = theme == AppEventTheme.christmas
-          ? _christmasIcons : _halloweenIcons;
-      return available.contains(filename) ? '${prefix}icons/$filename' : path;
-    }
-    if (path.startsWith(spanishCards)) {
-      return '${prefix}barajaEsp/${path.substring(spanishCards.length)}';
-    }
-    if (path.startsWith(poker)) {
-      // The seasonal poker decks do not include a card-back image.
-      if (path.endsWith('/Reverso.webp')) return path;
-      return '${prefix}poker/${path.substring(poker.length)}';
-    }
-    return path;
-  }
-
-  Future<T> _loadThemed<T>(String key, Future<T> Function(String) loader) async {
-    final themed = _override(key);
-    if (themed == key) return loader(appAssetKey(key));
-    try {
-      return await loader(appAssetKey(themed));
-    } catch (_) {
-      return loader(appAssetKey(key));
-    }
-  }
-
-  @override
-  Future<ByteData> load(String key) => _loadThemed(key, rootBundle.load);
-
-  @override
-  Future<ui.ImmutableBuffer> loadBuffer(String key) => _loadThemed(key, rootBundle.loadBuffer);
 }
 
 class AppEventPalette {

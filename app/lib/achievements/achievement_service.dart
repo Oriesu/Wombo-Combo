@@ -12,6 +12,7 @@ import 'reward_shop.dart';
 import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
 import 'achievement_routing.dart';
+import 'achievement_wallet_storage.dart';
 
 class AchievementService extends ChangeNotifier {
   AchievementService._();
@@ -22,7 +23,7 @@ class AchievementService extends ChangeNotifier {
   bool _initialized = false;
   Future<void> _mutationQueue = Future<void>.value();
 
-  static const _claimedKey = 'achievement_claimed_rewards_v1';
+  final _walletStorage = AchievementWalletStorage();
   Future<AchievementRewards>? _rewards;
 
   Future<AchievementRewards> get rewards => _rewards ??= _readRewards();
@@ -32,18 +33,9 @@ class AchievementService extends ChangeNotifier {
     return _wallet(progress);
   }
 
-  static const _shopKey = 'achievement_purchases_v1';
-  static const _reviewCreditKey = 'achievement_review_credit_v1';
-  static const _reviewCredit = 1000;
-  static const _playKey = 'achievement_play_ms_v1';
-  Map<String, dynamic> get _shop {
-    final purchases = jsonDecode(_prefs?.getString(_shopKey) ?? '{}') as Map<String, dynamic>;
-    for (final id in RewardShop.legacyEggs) {
-      final paid = purchases.remove(id);
-      if (paid is int) purchases['bunny'] = (purchases['bunny'] as int? ?? 0) + paid;
-    }
-    return purchases;
-  }
+  Map<String, dynamic> get _shop => _walletStorage.purchases(_prefs);
+  AchievementRewards _wallet(AchievementSyncUpdate progress) => _walletStorage.rewards(_prefs!, progress);
+
   bool owns(String id) => RewardShop.starters.contains(id) || _shop.containsKey(id);
   List<String> get ownedImages {
     final purchased = _shop;
@@ -65,23 +57,11 @@ class AchievementService extends ChangeNotifier {
       rethrow;
     }
   });
-  AchievementRewards _wallet(AchievementSyncUpdate progress) {
-    final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
-    final shop = _shop;
-    final spent = shop.values.whereType<int>().fold(0, (a,b) => a+b);
-    final hours = (_prefs!.getInt(_playKey) ?? 0) ~/ Duration.millisecondsPerHour;
-    progress.unlock.addAll(claimed);
-    final reviewPoints = _prefs!.getBool(_reviewCreditKey) == true ? _reviewCredit : 0;
-    final result = AchievementRewards(progress, claimed, adjustment: hours * 10 + reviewPoints - spent);
-    if (result.points >= 1000 || shop['richUnlocked'] == true) progress.unlock.add(AchievementKeys.filthyRich);
-    return result;
-  }
-
   Future<void> creditReviewPoints() => _enqueue(() async {
     await _ensureInitialized();
-    if (_prefs!.getBool(_reviewCreditKey) == true) return;
+    if (_prefs!.getBool(AchievementWalletStorage.reviewCreditKey) == true) return;
     try {
-      if (!await _prefs!.setBool(_reviewCreditKey, true)) throw StateError('Could not save review credit');
+      if (!await _prefs!.setBool(AchievementWalletStorage.reviewCreditKey, true)) throw StateError('Could not save review credit');
     } catch (_) {
       await _prefs!.reload();
       rethrow;
@@ -92,10 +72,10 @@ class AchievementService extends ChangeNotifier {
   Future<void> recordPlayTime(Duration elapsed) => _enqueue(() async {
     await _ensureInitialized();
     if (elapsed.inMilliseconds <= 0) return;
-    final previous = _prefs!.getInt(_playKey) ?? 0;
+    final previous = _prefs!.getInt(AchievementWalletStorage.playKey) ?? 0;
     final updated = previous + elapsed.inMilliseconds;
     try {
-      if (!await _prefs!.setInt(_playKey, updated)) throw StateError('Could not save play time');
+      if (!await _prefs!.setInt(AchievementWalletStorage.playKey, updated)) throw StateError('Could not save play time');
     } catch (_) {
       await _prefs!.reload();
       rethrow;
@@ -149,11 +129,11 @@ class AchievementService extends ChangeNotifier {
     final wallet = _wallet(AchievementSyncUpdate());
     final price = RewardShop.price(id);
     if (wallet.points < price) return;
-    final next = _shop;
+    final next = Map<String, dynamic>.of(_shop);
     next[id] = price;
     if (wallet.points >= 1000) next['richUnlocked'] = true;
     try {
-      if (!await _prefs!.setString(_shopKey, jsonEncode(next))) throw StateError('Could not save purchase');
+      if (!await _prefs!.setString(AchievementWalletStorage.shopKey, jsonEncode(next))) throw StateError('Could not save purchase');
     } catch (_) {
       await _prefs!.reload();
       rethrow;
@@ -167,13 +147,13 @@ class AchievementService extends ChangeNotifier {
 
   Future<void> claim(AchievementEntry item) => _enqueue(() async {
     await _ensureInitialized();
-    final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
+    final claimed = _prefs!.getStringList(AchievementWalletStorage.claimedKey)?.toSet() ?? <String>{};
     if (claimed.contains(item.key) || !achievementEntries.contains(item)) return;
     final before = _wallet(await _collectLocalProgress());
     if (!before.canClaim(item)) return;
     claimed.add(item.key);
     try {
-      if (!await _prefs!.setStringList(_claimedKey, claimed.toList())) throw StateError('Could not save achievement reward');
+      if (!await _prefs!.setStringList(AchievementWalletStorage.claimedKey, claimed.toList())) throw StateError('Could not save achievement reward');
     } catch (_) {
       await _prefs!.reload();
       rethrow;
