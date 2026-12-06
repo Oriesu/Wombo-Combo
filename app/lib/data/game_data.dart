@@ -5,10 +5,12 @@ import 'package:flutter/services.dart' show rootBundle;
 
 import '../common/app_assets.dart';
 import '../l10n/locale_routes.dart';
+import 'game_catalog_cache.dart';
 
 class GameData {
   static Map<String, List<String>>? _data;
   static String? _loadedLocale;
+  static final _cache = GameCatalogCache<Map<String, List<String>>>();
 
   static bool get isLoaded => _data != null;
   static String? get loadedLocale => _loadedLocale;
@@ -54,13 +56,14 @@ class GameData {
     FlutterError? lastError;
     for (final code in candidates.toSet()) {
       try {
-        final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_$code.json'));
-        final decoded = jsonDecode(raw);
-        if (decoded is! Map<String, dynamic>) {
-          throw const FormatException('game_data.json debe contener un objeto JSON en la raíz.');
-        }
-
-        _data = _validateAndFreeze(decoded);
+        _data = await _cache.load(code, () async {
+          final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_$code.json'));
+          final decoded = jsonDecode(raw);
+          if (decoded is! Map<String, dynamic>) {
+            throw const FormatException('game_data.json debe contener un objeto JSON en la raíz.');
+          }
+          return _validateAndFreeze(decoded);
+        });
         _loadedLocale = code;
         return;
       } on FlutterError catch (error) {

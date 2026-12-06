@@ -220,14 +220,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
     );
   }
 
-  Widget _button(String label, VoidCallback? action) => SizedBox(
-    width: double.infinity,
-    child: ElevatedButton(
-      onPressed: action,
-      style: GameActionButton.versusStyle(context, player: _player),
-      child: Text(label, textAlign: TextAlign.center, style: TextStyle(fontSize: LayoutMetrics.font(context, 16)))
-    )
-  );
+  Widget _button(String label, VoidCallback? action) => versusTurnButton(context, player: _player, label: label, onPressed: action);
 
   @override
   Widget build(BuildContext context) {

@@ -451,6 +451,18 @@ class GameActionButton extends ElevatedButton {
         });
 }
 
+Widget versusTurnButton(BuildContext context, {
+  required int player, required String label, required VoidCallback? onPressed,
+  double minimumHeight = 50, double fontSize = 16, FontWeight? fontWeight
+}) => SizedBox(
+  width: double.infinity,
+  child: ElevatedButton(
+    onPressed: onPressed,
+    style: GameActionButton.versusStyle(context, player: player, minimumHeight: minimumHeight),
+    child: Text(label, textAlign: TextAlign.center, style: TextStyle(fontSize: LayoutMetrics.font(context, fontSize), fontWeight: fontWeight))
+  )
+);
+
 /// In-game overlays retain their existing content, layout and dismissal rules.
 class GameOverlayLayer extends StatelessWidget {
   const GameOverlayLayer({

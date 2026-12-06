@@ -6,11 +6,12 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../common/event_theme.dart';
 import '../common/platform_configuration.dart';
-import '../data/game_data.dart';
 import 'achievement_backend.dart';
 import 'reward_shop.dart';
 import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
+import 'achievement_local_progress.dart';
+import 'reward_shop_storage.dart';
 import 'achievement_routing.dart';
 import 'achievement_wallet_storage.dart';
 
@@ -90,20 +91,9 @@ class AchievementService extends ChangeNotifier {
     }
   }, refresh: false);
 
-  static const _selectionKey = 'reward_shop_selection_v1';
-
   Future<ShopSelection> _selectionAt(DateTime now) async {
     await _ensureInitialized();
-    final saved = _prefs!.getString(_selectionKey);
-    debugPrint('[WCShopTimer] selectionAt now=${now.toIso8601String()} saved=${saved != null}');
-    final previous = saved == null ? null : ShopSelection.fromJson(jsonDecode(saved) as Map<String, dynamic>);
-    final owned = _shop.keys.toSet();
-    final selection = previous?.at(now, owned) ?? ShopSelection.draw(now, owned);
-    debugPrint('[WCShopTimer] selection previousStart=${previous?.startsAt.toIso8601String()} start=${selection.startsAt.toIso8601String()} expires=${selection.expiresAt.toIso8601String()} changed=${!identical(selection, previous)}');
-    if (!identical(selection, previous)) {
-      if (!await _prefs!.setString(_selectionKey, jsonEncode(selection.toJson()))) throw StateError('Could not save shop selection');
-    }
-    return selection;
+    return readShopSelection(_prefs!, now, _shop.keys.toSet());
   }
 
   Future<ShopSelection> shopSelection() {
@@ -119,25 +109,7 @@ class AchievementService extends ChangeNotifier {
 
   Future<void> purchase(String id) => _enqueue(() async {
     await _ensureInitialized();
-    if (owns(id)) return;
-    if (RewardShop.mechanics.containsKey(id)) {
-      if (!RewardShop.purchasableMechanics.contains(id)) return;
-    } else {
-      final selection = await _selectionAt(DateTime.now());
-      if (!selection.imageSlots(owns).contains(id)) return;
-    }
-    final wallet = _wallet(AchievementSyncUpdate());
-    final price = RewardShop.price(id);
-    if (wallet.points < price) return;
-    final next = Map<String, dynamic>.of(_shop);
-    next[id] = price;
-    if (wallet.points >= 1000) next['richUnlocked'] = true;
-    try {
-      if (!await _prefs!.setString(AchievementWalletStorage.shopKey, jsonEncode(next))) throw StateError('Could not save purchase');
-    } catch (_) {
-      await _prefs!.reload();
-      rethrow;
-    }
+    await purchaseReward(_prefs!, _walletStorage, id);
   });
 
   void refreshRewards() {
@@ -181,7 +153,7 @@ class AchievementService extends ChangeNotifier {
       if (length <= 0 || index < 0 || index >= length) return;
       await _ensureInitialized();
 
-      final discovered = await _readDiscovered(poolKey, length);
+      final discovered = await readAchievementDiscovered(_prefs!, poolKey, length);
       if (!discovered.add(index)) return;
 
       await AchievementBackend.writePool(_prefs!, '$discoveredPrefix$poolKey', jsonEncode(discovered.toList()..sort()));
@@ -235,37 +207,24 @@ class AchievementService extends ChangeNotifier {
 
   Future<void> recordGalleryMinigame(String game) => _enqueue(() async {
     await _ensureInitialized();
-    const key = 'achievement_gallery_games_v1';
+    const key = galleryGamesKey;
     final games = _prefs!.getStringList(key)?.toSet() ?? <String>{};
     if (games.add(game)) {
       await _prefs!.setStringList(key, games.toList());
-      await _syncRemote(_crossModeProgress());
+      await _syncRemote(crossModeProgress(_prefs!));
     }
   });
 
   Future<void> recordImpostorWins(Map<String, String> winners) => _enqueue(() async {
     await _ensureInitialized();
-    const key = 'achievement_impostor_role_wins_v1';
+    const key = impostorRoleWinsKey;
     final wins = _prefs!.getStringList(key)?.toSet() ?? <String>{};
     for (final entry in winners.entries) {
       wins.add(jsonEncode([entry.key.trim().toLowerCase(), entry.value]));
     }
     await _prefs!.setStringList(key, wins.toList());
-    await _syncRemote(_crossModeProgress());
+    await _syncRemote(crossModeProgress(_prefs!));
   });
-
-  AchievementSyncUpdate _crossModeProgress() {
-    final roles = <String, Set<String>>{};
-    for (final record in _prefs!.getStringList('achievement_impostor_role_wins_v1') ?? const <String>[]) {
-      final pair = (jsonDecode(record) as List).cast<String>();
-      (roles[pair.first] ??= <String>{}).add(pair.last);
-    }
-    final games = _prefs!.getStringList('achievement_gallery_games_v1') ?? const <String>[];
-    return AchievementSyncUpdate(steps: {
-      if (games.isNotEmpty) AchievementKeys.minigameExplorer: games.toSet().length,
-      if (roles.isNotEmpty) AchievementKeys.impostorRoleMaster: roles.values.map((won) => won.length).reduce((a, b) => a > b ? a : b)
-    });
-  }
 
   Future<void> recordGenericModePlayed(GenericAchievementMode mode) {
     return _enqueue(() async {
@@ -367,42 +326,7 @@ class AchievementService extends ChangeNotifier {
 
   Future<AchievementSyncUpdate> _collectLocalProgress() async {
     await _ensureInitialized();
-    final update = _crossModeProgress();
-    if (!GameData.isLoaded && usesWebGameLayout) await GameData.ensureLoaded();
-
-    await AchievementBackend.mergeWidgetEggs(_prefs!);
-    final lengths = GameData.isLoaded ? _poolLengths() : const <String, int>{};
-    for (final entry in lengths.entries) {
-      final discovered = await _readDiscovered(entry.key, entry.value);
-      update.merge(AchievementRules.forPromptPool(
-        poolKey: entry.key,
-        discovered: discovered.length,
-        total: entry.value
-      ));
-    }
-
-    final prefs = _prefs!;
-    update.merge(await _explorerProgress());
-
-    if (prefs.getBool(womboFinishedKey) == true) {
-      update.unlock.add(AchievementKeys.womboComboChampion);
-    }
-    if (prefs.getBool(roulettePlayedKey) == true) {
-      update.unlock.add(AchievementKeys.roulettePlaceYourBets);
-    }
-    if (prefs.getBool(rouletteZeroWinKey) == true) {
-      update.unlock.add(AchievementKeys.rouletteMasterOfGambling);
-    }
-    if (prefs.getBool(horseRacePlayedKey) == true) {
-      update.unlock.add(AchievementKeys.horseRacePlayed);
-    }
-
-    final horseSuits = prefs.getStringList(horseSuitsKey)?.toSet() ?? <String>{};
-    if (horseSuits.length == 4) {
-      update.unlock.add(AchievementKeys.horseRaceFourSuits);
-    }
-    update.merge(_seasonalProgress());
-    return update;
+    return collectAchievementLocalProgress(_prefs!);
   }
 
   Future<bool> isAuthenticated() => AchievementBackend.isAuthenticated();
@@ -439,32 +363,6 @@ class AchievementService extends ChangeNotifier {
       await _syncRemote(update);
     });
   }
-
-  Future<Set<int>> _readDiscovered(String poolKey, int length) async {
-    final raw = await AchievementBackend.readPool(_prefs!, '$discoveredPrefix$poolKey');
-    if (raw != null && (usesWebGameLayout || raw.isNotEmpty)) {
-      return _decodeIndexSet(raw, length);
-    }
-
-    final remainingRaw = await AchievementBackend.readPool(_prefs!, '$remainingPrefix$poolKey');
-    if (remainingRaw == null || (!usesWebGameLayout && remainingRaw.isEmpty)) return <int>{};
-
-    final remaining = _decodeIndexSet(remainingRaw, length);
-    final discovered = <int>{
-      for (var index = 0; index < length; index++)
-        if (!remaining.contains(index)) index
-    };
-
-    if (usesWebGameLayout || discovered.isNotEmpty) {
-      await AchievementBackend.writePool(_prefs!, '$discoveredPrefix$poolKey', jsonEncode(discovered.toList()..sort()));
-    }
-
-    return discovered;
-  }
-
-  Set<int> _decodeIndexSet(String raw, int length) => decodeAchievementIndexSet(raw, length);
-
-  Map<String, int> _poolLengths() => achievementPoolLengths();
 
   Future<void> _syncRemote(AchievementSyncUpdate update) => AchievementBackend.sync(update);
 

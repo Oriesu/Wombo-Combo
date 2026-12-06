@@ -9,6 +9,7 @@ import 'package:flutter/material.dart';
 import '../common/screen_components.dart';
 import '../common/layout_metrics.dart';
 import '../common/horizontal_scroll_region.dart';
+import '../common/selected_listenable_builder.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'appearance/appearance_overlay.dart';
@@ -106,14 +107,15 @@ class AppTopBar extends StatelessWidget {
   }
 
   @override
-  Widget build(BuildContext context) => ListenableBuilder(
+  Widget build(BuildContext context) => SelectedListenableBuilder<bool>(
     listenable: AchievementService.instance,
-    builder: (context, _) => _buildBar(context)
+    select: () => AchievementService.instance.owns(RewardShop.wheel),
+    builder: (context, ownsWheel) => _buildBar(context, ownsWheel)
   );
 
-  Widget _buildBar(BuildContext context) {
+  Widget _buildBar(BuildContext context, bool ownsWheel) {
     final players = context.watch<PlayersProvider>().players;
-    final showWheel = players.length >= 2 && AchievementService.instance.owns(RewardShop.wheel);
+    final showWheel = players.length >= 2 && ownsWheel;
     final localeScope = AppLocaleScope.of(context);
     final languageCode = localeScope.activeLocale.languageCode.toUpperCase();
     final topInset = MediaQuery.paddingOf(context).top;
@@ -185,7 +187,7 @@ class AppTopBar extends StatelessWidget {
                         SizedBox(width: buttonGap * 2)
                       ]
                   ]
-                )
+               )
               ),
               Expanded(
                 child: LayoutBuilder(
@@ -199,10 +201,9 @@ class AppTopBar extends StatelessWidget {
                         ) : const SizedBox.shrink()
                       ),
                       AnimatedBuilder(
-                        animation: usesWebGameLayout ? AppVolumeController.instance : Listenable.merge([
+                        animation: Listenable.merge(usesWebGameLayout ? const <Listenable>[] : [
                           AppConnectionController.instance,
-                          AdMobConsentManager.instance,
-                          AppVolumeController.instance
+                          AdMobConsentManager.instance
                         ]),
                         builder: (context, child) {
                           final connectionController = AppConnectionController.instance;
@@ -281,16 +282,19 @@ class AppTopBar extends StatelessWidget {
                                     icon: _sectionIcon(TopBarSection.appearance, 'ui_palette_outlined.webp', iconAccent, scaledIconSize)
                                   ),
                                   SizedBox(width: buttonGap),
-                                  topBarActionButton(
-                                    tooltip: context.l10n.volumeTooltip,
-                                    onPressed: () async {
-                                      await volumeController.cycle();
-                                      AppAudioController.instance.playTick();
-                                    },
-                                    color: iconAccent,
-                                    iconSize: scaledIconSize,
-                                    size: controlSize,
-                                    icon: WebpIcon(_volumeIcon(volumeController.volume), color: iconAccent)
+                                  ListenableBuilder(
+                                    listenable: volumeController,
+                                    builder: (context, child) => topBarActionButton(
+                                      tooltip: context.l10n.volumeTooltip,
+                                      onPressed: () async {
+                                        await volumeController.cycle();
+                                        AppAudioController.instance.playTick();
+                                      },
+                                      color: iconAccent,
+                                      iconSize: scaledIconSize,
+                                      size: controlSize,
+                                      icon: WebpIcon(_volumeIcon(volumeController.volume), color: iconAccent)
+                                    )
                                   ),
                                   SizedBox(width: buttonGap),
                                   Semantics(
@@ -312,11 +316,11 @@ class AppTopBar extends StatelessWidget {
                                                 SizedBox(width: languageGap),
                                                 Text(languageCode, style: topBarTextStyle)
                                               ]
-                                            )
-                                          )
-                                        )
-                                      )
-                                    )
+                                           )
+                                         )
+                                       )
+                                     )
+                                   )
                                   ),
                                   if (usesWebGameLayout) ...[
                                     SizedBox(width: buttonGap),
@@ -329,19 +333,19 @@ class AppTopBar extends StatelessWidget {
                                     _webLinkButton(context, 'App Store', 'ui_app_store.webp', iconAccent, controlSize, scaledIconSize, null)
                                   ]
                                 ]
-                              )
-                            )
+                             )
+                           )
                           );
                         }
-                      )
+                     )
                     ]
-                  )
-                )
-              )
+                 )
+               )
+             )
             ]
-          )
-        )
-      )
+         )
+       )
+     )
     );
   }
 }
