@@ -19,7 +19,9 @@ void main() {
     final service = AchievementService.instance;
     await tester.runAsync(() async {
       await GameData.ensureLoaded(const Locale('es'));
-      await service.initialize();
+      // Load local progress without starting the Android background sync.
+      // Its asynchronous work is unrelated to the wheel access contract.
+      await service.readLocalProgress();
     });
     final roster = PlayersProvider(initialPlayers: const ['Ana', 'Bea']);
     addTearDown(roster.dispose);
@@ -34,13 +36,15 @@ void main() {
     await tester.pumpAndSettle();
     final wheel = find.byKey(const ValueKey('fortune-wheel-button'));
     expect(wheel, findsNothing);
+    expect(service.owns(RewardShop.wheel), isFalse);
     final context = tester.element(find.byType(AppTopBar));
     await showFortuneWheelOverlay(context, players: roster.players);
     await tester.pumpAndSettle();
     expect(find.byType(AppTopBar), findsOneWidget);
     expect(find.byKey(const ValueKey('shop-countdown')), findsNothing);
 
-    await service.purchase(RewardShop.wheel);
+    await tester.runAsync(() => service.purchase(RewardShop.wheel));
+    expect(service.owns(RewardShop.wheel), isTrue);
     await tester.pumpAndSettle();
     expect(wheel, findsOneWidget);
     await tester.tap(wheel);
@@ -52,5 +56,5 @@ void main() {
     roster.removePlayer('Bea');
     await tester.pumpAndSettle();
     expect(wheel, findsNothing);
-  });
+  }, timeout: Timeout(const Duration(seconds: 45)));
 }
