@@ -114,7 +114,7 @@ class _DiceDuelState extends State<VersusDiceDuelScreen> {
               fit: BoxFit.contain,
               filterQuality: FilterQuality.high,
               excludeFromSemantics: true,
-              errorBuilder: (_, __, ___) => Text(
+              errorBuilder: (context, error, stackTrace) => Text(
                 value?.toString() ?? '?',
                 style: TextStyle(
                   color: AppEventPalette.lightTextColor(Colors.white),
