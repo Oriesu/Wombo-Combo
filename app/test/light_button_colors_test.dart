@@ -13,6 +13,7 @@ void main() {
     final controller = AppEventThemeController.instance;
     await controller.applyPreferences(eventsEnabled: false);
     await tester.pumpWidget(MaterialApp(
+      builder: (context, child) => DefaultAssetBundle(bundle: controller.bundle, child: child!),
       home: Scaffold(body: Builder(builder: (context) => TextButton(
         onPressed: () => showAppearanceOverlay(context), child: const Text('Open')
       )))
