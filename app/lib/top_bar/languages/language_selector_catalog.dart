@@ -168,11 +168,11 @@ void _putCountryOption({
     return locale.languageCode == languageCode && locale.countryCode == country;
   }).map((entry) => entry.key).toList(growable: false);
 
-  final tag = matchingLanguageTags.isNotEmpty ? _bestLocaleTag(matchingLanguageTags, targetScript) : <String>[
+  final tag = matchingLanguageTags.isNotEmpty ? _bestLocaleTag(matchingLanguageTags, targetScript) : <String?>[
     languageCode,
-    if (targetScript != null) targetScript,
+    targetScript,
     country
-  ].join('_');
+  ].whereType<String>().join('_');
 
   options.putIfAbsent(tag, () => _LocaleSeed(tag: tag));
 }
