@@ -297,7 +297,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                           child: ListView.separated(
                             padding: const EdgeInsets.fromLTRB(12, 0, 12, 16),
                             itemCount: total,
-                            separatorBuilder: (_, __) => const SizedBox(height: 8),
+                            separatorBuilder: (context, index) => const SizedBox(height: 8),
                             itemBuilder: (context, index) => _AchievementTile(
                               item: visibleEntries[index],
                               progress: progress,
