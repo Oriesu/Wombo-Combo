@@ -145,7 +145,7 @@ class _PerfectTimerState extends State<VersusPerfectTimerScreen> {
                       fallback: running ? const Color(0xFFCC2748) : const Color(0xFF0066FF),
                       radius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(18),
                       side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-                        : (contrast ? Colors.white : Colors.white38), width: AppEventPalette.isSeasonal || contrast ? 2 : 1)),
+                        : (contrast ? AppEventPalette.uiWhite : Colors.white38), width: AppEventPalette.isSeasonal || contrast ? 2 : 1)),
                     child: FittedBox(
                       fit: BoxFit.scaleDown,
                       child: Text(label, textAlign: TextAlign.center, style: TextStyle(

@@ -189,7 +189,7 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
                 color: highContrast ? Colors.black : const Color(0xFF201435),
                 borderRadius: BorderRadius.circular(12),
                 border: Border.all(
-                  color: highContrast ? Colors.white : Colors.white38)
+                  color: highContrast ? AppEventPalette.uiWhite : Colors.white38)
               ),
               child: ClipRRect(
                 borderRadius: BorderRadius.circular(12),

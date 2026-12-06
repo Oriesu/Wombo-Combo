@@ -132,7 +132,7 @@ class _VersusTicTacToeScreenState extends State<VersusTicTacToeScreen> {
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(8),
           side: BorderSide(
-            color: highContrast ? Colors.white : Colors.white38
+            color: highContrast ? AppEventPalette.uiWhite : Colors.white38
           )
         ),
         child: InkWell(

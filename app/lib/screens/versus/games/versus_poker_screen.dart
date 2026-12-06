@@ -205,7 +205,7 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
                             border: Border.all(
                               color: selecting && _selected.contains(i)
                                   ? const Color(0xFFFFB500)
-                                  : highContrast ? Colors.white : Colors.white54,
+                                  : highContrast ? AppEventPalette.uiWhite : Colors.white54,
                               width: selecting && _selected.contains(i) ? 3 : 1
                             )
                           ),

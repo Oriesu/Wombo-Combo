@@ -209,7 +209,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(6),
                 border: Border.all(
-                  color: highContrast ? Colors.white : Colors.white30,
+                  color: highContrast ? AppEventPalette.uiWhite : Colors.white30,
                   width: highContrast ? 2 : 1)
               ),
               child: _card(context, _hands[player][index], width)

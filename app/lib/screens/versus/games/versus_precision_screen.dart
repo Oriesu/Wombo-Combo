@@ -200,7 +200,7 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
                         : const Color(0xFF261936),
                     borderRadius: BorderRadius.circular(10),
                     border: Border.all(
-                      color: highContrast ? Colors.white : Colors.white38
+                      color: highContrast ? AppEventPalette.uiWhite : Colors.white38
                     )
                   ),
                   child: ClipRRect(
