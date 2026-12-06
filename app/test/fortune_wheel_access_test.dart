@@ -16,13 +16,15 @@ import 'package:wombo_combo_test_target/top_bar/fortune_wheel/fortune_wheel_over
 void main() {
   testWidgets('the wheel appears in the top bar after purchase and a locked attempt leaves the route unchanged', (tester) async {
     SharedPreferences.setMockInitialValues({'achievement_review_credit_v1': true});
+    debugPrint('[WCWheelTest] load catalog');
+    await tester.runAsync(() => GameData.ensureLoaded(const Locale('es')));
+    // Keep the service's future queue and mocked preferences in the same
+    // fake-async zone. Waiting on that queue inside runAsync can deadlock.
     final service = AchievementService.instance;
-    await tester.runAsync(() async {
-      await GameData.ensureLoaded(const Locale('es'));
-      // Load local progress without starting the Android background sync.
-      // Its asynchronous work is unrelated to the wheel access contract.
-      await service.readLocalProgress();
-    });
+    debugPrint('[WCWheelTest] load local progress');
+    await service.readLocalProgress();
+    expect((await service.rewards).points, 1000);
+    debugPrint('[WCWheelTest] mount top bar');
     final roster = PlayersProvider(initialPlayers: const ['Ana', 'Bea']);
     addTearDown(roster.dispose);
     await tester.pumpWidget(ChangeNotifierProvider.value(value: roster, child: AppLocaleScope(
@@ -33,28 +35,34 @@ void main() {
         home: const Scaffold(body: AppTopBar(showTitle: false))
       )
     )));
-    await tester.pumpAndSettle();
+    await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 5));
     final wheel = find.byKey(const ValueKey('fortune-wheel-button'));
     expect(wheel, findsNothing);
     expect(service.owns(RewardShop.wheel), isFalse);
     final context = tester.element(find.byType(AppTopBar));
+    debugPrint('[WCWheelTest] try locked overlay');
     await showFortuneWheelOverlay(context, players: roster.players);
-    await tester.pumpAndSettle();
+    await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 5));
     expect(find.byType(AppTopBar), findsOneWidget);
     expect(find.byKey(const ValueKey('shop-countdown')), findsNothing);
 
-    await tester.runAsync(() => service.purchase(RewardShop.wheel));
+    debugPrint('[WCWheelTest] purchase wheel');
+    await service.purchase(RewardShop.wheel);
     expect(service.owns(RewardShop.wheel), isTrue);
-    await tester.pumpAndSettle();
+    await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 5));
     expect(wheel, findsOneWidget);
+    debugPrint('[WCWheelTest] open purchased wheel');
     await tester.tap(wheel);
-    await tester.pumpAndSettle();
+    await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 5));
     expect(find.byType(PlayerName), findsNWidgets(2));
 
+    debugPrint('[WCWheelTest] close wheel');
     await tester.tap(find.byIcon(Icons.close));
-    await tester.pumpAndSettle();
+    await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 5));
+    debugPrint('[WCWheelTest] remove second player');
     roster.removePlayer('Bea');
-    await tester.pumpAndSettle();
+    await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 5));
     expect(wheel, findsNothing);
+    debugPrint('[WCWheelTest] completed');
   }, timeout: Timeout(const Duration(seconds: 45)));
 }
