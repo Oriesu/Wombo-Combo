@@ -564,12 +564,13 @@ RoundedRectangleBorder gameAlertShape(BuildContext context) => RoundedRectangleB
 );
 
 /// The same full-screen fade used when entering and leaving a game.
-PageRouteBuilder<void> gameScreenRoute(WidgetBuilder builder) => PageRouteBuilder<void>(
+PageRouteBuilder<void> gameScreenRoute(WidgetBuilder builder, {BuildContext? context}) => PageRouteBuilder<void>(
   pageBuilder: (context, animation, secondaryAnimation) => builder(context),
   transitionsBuilder: (context, animation, secondaryAnimation, child) =>
       FadeTransition(opacity: animation, child: child),
-  transitionDuration: const Duration(milliseconds: 200),
-  reverseTransitionDuration: const Duration(milliseconds: 200)
+  transitionDuration: context == null ? const Duration(milliseconds: 200) : AppAccessibility.duration(context, const Duration(milliseconds: 200)),
+  reverseTransitionDuration: context == null ? const Duration(milliseconds: 200)
+      : AppAccessibility.duration(context, const Duration(milliseconds: 200))
 );
 
 Future<void> showGameOverlay(BuildContext context, {

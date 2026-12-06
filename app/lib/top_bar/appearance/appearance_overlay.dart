@@ -14,7 +14,7 @@ import '../../l10n/l10n.dart';
 
 void showAppearanceOverlay(BuildContext context) {
   AppAudioController.instance.playTick();
-  final route = Navigator.of(context).push(gameScreenRoute((_) => const _AppearanceScreen()));
+  final route = Navigator.of(context).push(gameScreenRoute((_) => const _AppearanceScreen(), context: context));
   FirstVisitNotices.instance.opened(TopBarSection.appearance);
   route.whenComplete(() {
     AppEventThemeController.instance.cancelAppearancePreview();
@@ -231,12 +231,15 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                       }
                     ),
                     Divider(color: AppEventPalette.uiWhite.withValues(alpha: 0.38)),
-                    if (darkMode)
-                      Semantics(header: true, child: Text(context.l10n.appearanceDarkColor,
+                    if (darkMode || AppEventPalette.isSeasonal)
+                      Semantics(header: true, child: Text(darkMode ? context.l10n.appearanceDarkColor : context.l10n.appearanceLightColor,
                         style: TextStyle(fontWeight: FontWeight.bold, color: AppEventPalette.lightTextColor(Colors.white)))),
                     const SizedBox(height: 8),
-                    if (AppEventPalette.isSeasonal)
+                    if (AppEventPalette.isSeasonal) ...[
                       Text(context.l10n.appearanceNormalOnly, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white))),
+                      if (AppEventPalette.isEaster)
+                        const Center(child: EasterReplacement(5, size: 48, original: SizedBox.shrink()))
+                    ] else ...[
                     HorizontalScrollRegion(
                         child: Row(
                           mainAxisSize: MainAxisSize.min,
@@ -248,20 +251,17 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                               child: AccessibleTapTarget(
                               label: '#${_format(color)}',
                               selected: color.toARGB32() == _draft.toARGB32(),
-                              onTap: () => _choose(color),
+                              onTap: _saving ? null : () => _choose(color),
                               child: InkWell(
-                                onTap: () => _choose(color),
+                                onTap: _saving ? null : () => _choose(color),
                                 borderRadius: BorderRadius.circular(12),
-                                child: color == Colors.yellow
-                                    ? EasterReplacement(5, size: 48, original: _presetTile(color), onTap: () => _choose(color))
-                                    : _presetTile(color)
+                                child: _presetTile(color)
                               )
                             )
                             )
                           ]
                         )
                       ),
-                    ...[
                       const SizedBox(height: 12),
                       if (darkMode) Container(height: 24, color: AppEventThemeController.readableDarkColor(_darkDraft)),
                       _slider(context.l10n.appearanceRed, 16, accent),

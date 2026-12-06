@@ -86,8 +86,34 @@ void main() {
     AppDarkModeController.instance.previewDarkMode(true);
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey(LightButtonTone.first)), findsNothing);
+    expect(find.byType(Slider), findsNWidgets(3));
+    expect(find.text('Dark interface color'), findsOneWidget);
     expect(GamePlayerPalette.background(tester.element(find.byType(Scaffold).last), 0), const Color(0xFF0066FF));
     AppDarkModeController.instance.cancelDarkModePreview();
     await tester.pumpAndSettle();
+    addTearDown(() {
+      controller.cancelAppearancePreview();
+      controller.setReviewTheme(null);
+    });
+    controller.previewEventsEnabled(true);
+    for (final event in [AppEventTheme.christmas, AppEventTheme.halloween, AppEventTheme.easter]) {
+      controller.setReviewTheme(event);
+      await tester.pumpAndSettle();
+      expect(find.byType(Slider), findsNothing, reason: event.name);
+      expect(targetFor(null), findsNothing);
+      expect(targetFor(LightButtonTone.first), findsNothing);
+      expect(targetFor(LightButtonTone.second), findsNothing);
+      expect(find.text('Applies to the normal interface; events retain their colors.'), findsOneWidget);
+      AppDarkModeController.instance.previewDarkMode(true);
+      await tester.pumpAndSettle();
+      expect(find.byType(Slider), findsNothing);
+      expect(find.text('Dark interface color'), findsOneWidget);
+      AppDarkModeController.instance.cancelDarkModePreview();
+      await tester.pumpAndSettle();
+    }
+    controller.previewEventsEnabled(false);
+    await tester.pumpAndSettle();
+    expect(find.byType(Slider), findsNWidgets(3));
+    expect(rgb(), [120, 39, 176]);
   });
 }
