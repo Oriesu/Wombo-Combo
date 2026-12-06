@@ -166,8 +166,16 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
   }
 
   Widget _action(BuildContext context, String text, VoidCallback action) {
-    return versusTurnButton(context, player: _player, label: text,
-      onPressed: _flippingCard ? null : action, fontWeight: FontWeight.w700);
+    return SizedBox(
+      width: double.infinity,
+      child: ElevatedButton(
+        onPressed: _flippingCard ? null : action,
+        style: GameActionButton.versusStyle(context, player: _player),
+        child: Text(text, textAlign: TextAlign.center, style: TextStyle(
+            fontSize: LayoutMetrics.font(context, 16),
+            fontWeight: FontWeight.w700))
+      )
+    );
   }
 
   @override

@@ -874,7 +874,8 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
           // until the initial overlay has been dismissed.
           ExcludeSemantics(
             excluding: _showRaceStartOverlay,
-            child: EventScreenSurface(
+            child: Container(
+              decoration: GameScaffold.decorationFor(context),
             child: SafeArea(
               child: LayoutBuilder(
                 builder: (context, constraints) {

@@ -245,8 +245,23 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
           width: double.infinity,
           child: ElevatedButton(
             onPressed: playable ? () => _stopMarker(player) : null,
-            style: GameButtonStyles.playerControl(context, fill: buttonColor, foreground: buttonForeground,
-              enabled: playable, highContrast: highContrast, disabledAlpha: 0.48, normalBorder: Colors.white24),
+            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+              backgroundColor: buttonColor,
+              foregroundColor: buttonForeground,
+              disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
+                ? AppEventPalette.christmasDisabledRed : buttonColor.withValues(alpha: 0.48),
+              disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText : AppEventPalette.christmasDarkStyled
+                ? AppEventPalette.christmasDisabledOnRed : buttonForeground,
+              shape: RoundedRectangleBorder(
+                borderRadius: LightButtonTone.borderRadius,
+                side: BorderSide(
+                  color: AppEventPalette.christmasDarkStyled && (!playable)
+                    ? AppEventPalette.christmasDisabledRedBorder
+                    : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : (highContrast ? Colors.white : Colors.white24)),
+                  width: AppEventPalette.isSeasonal ? 2 : (highContrast ? 2 : 1)
+                )
+              )
+            )),
             child: FittedBox(
               fit: BoxFit.scaleDown,
               child: Text(

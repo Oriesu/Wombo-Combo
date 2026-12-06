@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../../achievements/achievement_catalog.dart';
@@ -10,7 +12,6 @@ import '../../common/screen_components.dart';
 import '../../common/webp_icon.dart';
 import '../../common/player/avatar_image.dart';
 import '../../l10n/l10n.dart';
-import 'shop_rotation_controller.dart';
 
 Future<void> openRewardShop(BuildContext context) => Navigator.of(context).push(gameScreenRoute((_) => const _ShopScreen()));
 
@@ -21,21 +22,82 @@ class _ShopScreen extends StatefulWidget {
   State<_ShopScreen> createState() => _ShopScreenState();
 }
 
-class _ShopScreenState extends State<_ShopScreen> {
+class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   static const _columns = 3;
   final service = AchievementService.instance;
-  final _rotation = ShopRotationController(AchievementService.instance.shopSelection);
+  Timer? _timer;
+  Timer? _countdownTimer;
+  final _clock = ValueNotifier(DateTime.now());
+  ShopSelection? _selection;
+  bool _loadError = false;
   int _lastLoggedRemaining = -1;
+  int _refreshSequence = 0;
+
+  void _logShop(String message) => debugPrint('[WCShopTimer] ${DateTime.now().toIso8601String()} $message');
 
   @override
   void initState() {
     super.initState();
-    _rotation.start();
+    WidgetsBinding.instance.addObserver(this);
+    AppEventThemeController.instance.addListener(_onSeasonChanged);
+    _logShop('init timezone=${DateTime.now().timeZoneOffset} lifecycle=${WidgetsBinding.instance.lifecycleState}');
+    _refresh();
+    _countdownTimer = Timer.periodic(const Duration(seconds: 1), (timer) {
+      final now = DateTime.now();
+      final previous = _clock.value;
+      final delta = now.difference(previous).inMilliseconds;
+      if (timer.tick <= 3 || timer.tick % 60 == 0 || delta < 0 || delta > 2500) {
+        _logShop('tick=${timer.tick} wallDeltaMs=$delta selectionReady=${_selection != null} '
+          'remainingMs=${_selection?.expiresAt.difference(now).inMilliseconds}');
+      }
+      _clock.value = now;
+    });
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    _logShop('lifecycle=$state');
+    if (state == AppLifecycleState.resumed) _refresh();
+  }
+
+  void _onSeasonChanged() {
+    if (mounted) unawaited(_refresh());
+  }
+
+  Future<void> _refresh() async {
+    final request = ++_refreshSequence;
+    final elapsed = Stopwatch()..start();
+    _logShop('refresh=$request start');
+    try {
+      final selection = await service.shopSelection();
+      if (!mounted || request != _refreshSequence) {
+        _logShop('refresh=$request ignored: disposed or superseded');
+        return;
+      }
+      _logShop('refresh=$request loaded elapsedMs=${elapsed.elapsedMilliseconds} '
+        'startsAt=${selection.startsAt.toIso8601String()} expiresAt=${selection.expiresAt.toIso8601String()}');
+      setState(() { _selection = selection; _loadError = false; });
+      _timer?.cancel();
+      final now = DateTime.now();
+      _clock.value = now;
+      final midnight = DateTime(now.year, now.month, now.day + 1);
+      final nextRefresh = selection.expiresAt.isBefore(midnight) ? selection.expiresAt : midnight;
+      _logShop('refresh=$request schedule next=${nextRefresh.toIso8601String()} delayMs=${nextRefresh.difference(now).inMilliseconds}');
+      _timer = Timer(nextRefresh.difference(now), _refresh);
+    } catch (error, stack) {
+      _logShop('refresh=$request failed elapsedMs=${elapsed.elapsedMilliseconds} type=${error.runtimeType}\n$stack');
+      if (mounted && request == _refreshSequence) setState(() => _loadError = true);
+    }
   }
 
   @override
   void dispose() {
-    _rotation.dispose();
+    _logShop('dispose');
+    WidgetsBinding.instance.removeObserver(this);
+    AppEventThemeController.instance.removeListener(_onSeasonChanged);
+    _timer?.cancel();
+    _countdownTimer?.cancel();
+    _clock.dispose();
     super.dispose();
   }
 
@@ -50,6 +112,7 @@ class _ShopScreenState extends State<_ShopScreen> {
         final ink = AppEventPalette.headingColor;
         final gap = LayoutMetrics.byWidth(context, 16);
         final previewSize = LayoutMetrics.byWidth(context, 160);
+        final seasonal = AppEventPalette.isSeasonal;
         return Dialog(
           key: const ValueKey('shop-offer'),
           backgroundColor: Colors.transparent,
@@ -76,9 +139,7 @@ class _ShopScreenState extends State<_ShopScreen> {
                     setDialogState(() { purchasing = true; purchaseFailed = false; });
                     try {
                       await service.purchase(id);
-                      if (mounted && _rotation.selection != null && !DateTime.now().isBefore(_rotation.selection!.expiresAt)) {
-                        await _rotation.refresh();
-                      }
+                      if (mounted && _selection != null && !DateTime.now().isBefore(_selection!.expiresAt)) await _refresh();
                       if (!context.mounted) return;
                       if (service.owns(id)) {
                         Navigator.of(context).pop();
@@ -89,7 +150,12 @@ class _ShopScreenState extends State<_ShopScreen> {
                     }
                     setDialogState(() { purchasing = false; purchaseFailed = true; });
                   },
-                  style: GameButtonStyles.action(context, minimumSize: const Size(120, 48)),
+                  style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+                    minimumSize: const Size(120, 48),
+                    backgroundColor: seasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
+                    foregroundColor: seasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
+                    shape: const RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius)
+                  )),
                   child: Text(context.l10n.shopText('buy'))
                 ),
                 if (purchaseFailed)
@@ -120,7 +186,7 @@ class _ShopScreenState extends State<_ShopScreen> {
   @override
   Widget build(BuildContext context) {
     return ListenableBuilder(
-      listenable: Listenable.merge([service, AppEventThemeController.instance, _rotation]),
+      listenable: Listenable.merge([service, AppEventThemeController.instance]),
       builder: (context, _) => FutureBuilder<AchievementRewards>(
         future: service.rewards,
         builder: (context, snapshot) {
@@ -128,7 +194,7 @@ class _ShopScreenState extends State<_ShopScreen> {
           final ink = AppEventPalette.topBarText(context);
           final icon = LayoutMetrics.topBarIconSize(context);
           final gap = LayoutMetrics.byWidth(context, 10);
-          final offers = _rotation.selection?.imageSlots(service.owns);
+          final offers = _selection?.imageSlots(service.owns);
           final mechanics = RewardShop.mechanics.keys.map((id) => service.owns(id) ? null : id).toList();
           return GameScaffold(body: SafeArea(child: Center(child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: LayoutMetrics.maxContentWidth),
@@ -141,11 +207,11 @@ class _ShopScreenState extends State<_ShopScreen> {
                 SizedBox(width: gap / 2),
                 Text(balance?.toString() ?? '…', style: TextStyle(color: ink, fontSize: LayoutMetrics.font(context, 17)))
               ])),
-              if (_rotation.selection != null) _countdown(context, _rotation.selection!.expiresAt, ink, gap),
+              if (_selection != null) _countdown(context, _selection!.expiresAt, ink, gap),
               Expanded(child: ListView(padding: LayoutMetrics.outerInsets(context, bottom: gap * 2), children: [
                 if (mechanics.isNotEmpty) _row(mechanics, balance, gap),
-                if (_rotation.loadError || snapshot.hasError)
-                  TextButton(onPressed: () { service.refreshRewards(); _rotation.refresh(); }, child: Text(context.l10n.achievementsRefreshProgress))
+                if (_loadError || snapshot.hasError)
+                  TextButton(onPressed: () { service.refreshRewards(); _refresh(); }, child: Text(context.l10n.achievementsRefreshProgress))
                 else if (offers == null) const Center(child: CircularProgressIndicator())
                 else ...[
                   for (var i = 0; i < offers.length; i += _columns)
@@ -160,12 +226,12 @@ class _ShopScreenState extends State<_ShopScreen> {
   }
 
   Widget _countdown(BuildContext context, DateTime expiresAt, Color ink, double gap) => ValueListenableBuilder<DateTime>(
-    valueListenable: _rotation.clock,
+    valueListenable: _clock,
     builder: (context, now, _) {
       final seconds = ((expiresAt.difference(now).inMilliseconds + 999) ~/ 1000).clamp(0, 86400);
       final template = context.l10n.shopText('nextRefresh');
       if (_lastLoggedRemaining == -1 || (seconds != _lastLoggedRemaining && (seconds % 60 == 0 || seconds == 0))) {
-        _rotation.log('render countdown remainingSeconds=$seconds templateHasTime=${template.contains('{time}')}');
+        _logShop('render countdown remainingSeconds=$seconds templateHasTime=${template.contains('{time}')}');
       }
       _lastLoggedRemaining = seconds;
       final time = [seconds ~/ 3600, seconds ~/ 60 % 60, seconds % 60].map((part) => part.toString().padLeft(2, '0')).join(':');
@@ -180,9 +246,11 @@ class _ShopScreenState extends State<_ShopScreen> {
   Widget _row(List<String?> ids, int? balance, double gap) {
     return Padding(padding: EdgeInsets.only(top: gap), child: LayoutBuilder(builder: (context, constraints) {
       final height = (constraints.maxWidth - gap * (_columns - 1)) / _columns;
-      return EqualWidthGameRow(gap: gap, children: [
-        for (var index = 0; index < _columns; index++)
-          index < ids.length ? _tile(ids[index], height, balance) : const SizedBox.shrink()
+      return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        for (var index = 0; index < _columns; index++) ...[
+          if (index > 0) SizedBox(width: gap),
+          Expanded(child: index < ids.length ? _tile(ids[index], height, balance) : const SizedBox.shrink())
+        ]
       ]);
     }));
   }
@@ -190,7 +258,9 @@ class _ShopScreenState extends State<_ShopScreen> {
   Widget _card(double height, BorderRadius radius, double padding, {Widget? child}) => Container(
     key: child == null ? const ValueKey('shop-empty-card') : null,
     height: height, width: double.infinity, padding: EdgeInsets.all(padding),
-    decoration: GameGridDecoration.standard(context, radius: radius),
+    decoration: BoxDecoration(borderRadius: radius,
+      color: AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor : Colors.white.withValues(alpha: 0.05),
+      border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.gridBorder(context) : Colors.white.withValues(alpha: 0.2))),
     child: child
   );
 

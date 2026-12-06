@@ -650,8 +650,15 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                     AppAudioController.instance.playTick();
                     _launchTeamVersus(teamChallenge);
                   },
-                  style: GameButtonStyles.action(context, minimumSize: const Size(120, 48),
-                    side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none),
+                  style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+                    backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
+                    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
+                    minimumSize: const Size(120, 48),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: LightButtonTone.borderRadius,
+                      side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none
+                    )
+                  )),
                   child: Text(
                     VersusText.of(context).value('start'),
                     textAlign: TextAlign.center,
@@ -724,9 +731,17 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
       AppAudioController.instance.playTick();
       _toggleTeamsModal();
     },
-    style: GameButtonStyles.action(context, minimumSize: const Size(0, 50),
+    style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+      minimumSize: const Size(0, 50),
+      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context)
+          : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
+      foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
       padding: const EdgeInsets.symmetric(horizontal: 8),
-      side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none),
+      shape: RoundedRectangleBorder(
+        borderRadius: LightButtonTone.borderRadius,
+        side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none
+      )
+    )),
     child: Text(
       context.l10n.viewTeams,
       textAlign: TextAlign.center,

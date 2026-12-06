@@ -146,10 +146,15 @@ class VersusGameFrame extends StatelessWidget {
                               AppAudioController.instance.playTick();
                               (next ?? start)?.call();
                             },
-                            style: GameButtonStyles.action(context, tone: start != null ? LightButtonTone.first : null,
+                            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                               minimumSize: const Size(0, 50),
-                              side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
-                                  : (highContrast ? Colors.white : Colors.white24), width: AppEventPalette.isSeasonal ? 1.5 : 1)),
+                              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : (start != null ? LightButtonTone.first.fill(context, const Color(0xFF0066FF)) : const Color(0xFF0066FF)),
+                              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : (start != null ? LightButtonTone.first.foreground(context, Colors.white) : Colors.white),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: LightButtonTone.borderRadius,
+                                side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
+                                    : (highContrast ? Colors.white : Colors.white24), width: AppEventPalette.isSeasonal ? 1.5 : 1))
+                            )),
                             child: Text(buttonLabel, textAlign: TextAlign.center, style: TextStyle(
                                 fontWeight: FontWeight.w700,
                                 fontSize: LayoutMetrics.font(context, 15))
@@ -256,10 +261,13 @@ class VersusGameFrame extends StatelessWidget {
                                     child: Column(
                                 mainAxisSize: MainAxisSize.min,
                                 children: [
-                                  if (showTitle) GameHeading(text: title.toUpperCase(), style: TextStyle(
-                                    color: AppEventPalette.lightTextColor(Colors.white),
-                                    fontSize: LayoutMetrics.font(context, 23),
-                                    fontWeight: FontWeight.w800)),
+                                  if (showTitle) Semantics(
+                                    header: true,
+                                    child: Text(title.toUpperCase(), textAlign: TextAlign.center, style: TextStyle(
+                                        color: AppEventPalette.lightTextColor(Colors.white),
+                                        fontSize: LayoutMetrics.font(context, 23),
+                                        fontWeight: FontWeight.w800))
+                                  ),
                                   if (displayPlayers) ...[
                                     if (showTitle) const SizedBox(height: 12),
                                     Row(

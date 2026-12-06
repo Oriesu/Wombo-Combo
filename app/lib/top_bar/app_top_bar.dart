@@ -2,14 +2,12 @@ import '../common/notification_dot.dart';
 import '../achievements/achievement_service.dart';
 import '../achievements/reward_shop.dart';
 import 'first_visit_notices.dart';
-import 'top_bar_action_button.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import '../common/screen_components.dart';
 import '../common/layout_metrics.dart';
 import '../common/horizontal_scroll_region.dart';
-import '../common/selected_listenable_builder.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'appearance/appearance_overlay.dart';
@@ -89,13 +87,14 @@ class AppTopBar extends StatelessWidget {
   }
 
   Widget _webLinkButton(BuildContext context, String label, String asset, Color accent, double size, double iconSize, String? url) {
-    return topBarActionButton(
+    return IconButton(
       tooltip: label,
       onPressed: url == null ? null : () => _openWebLink(context, url),
       color: accent,
       disabledColor: accent.withValues(alpha: 0.4),
       iconSize: iconSize,
-      size: size,
+      padding: EdgeInsets.zero,
+      constraints: BoxConstraints.tightFor(width: size, height: size),
       icon: WebpIcon(asset, color: url == null ? accent.withValues(alpha: 0.4) : accent)
     );
   }
@@ -107,15 +106,14 @@ class AppTopBar extends StatelessWidget {
   }
 
   @override
-  Widget build(BuildContext context) => SelectedListenableBuilder<bool>(
+  Widget build(BuildContext context) => ListenableBuilder(
     listenable: AchievementService.instance,
-    select: () => AchievementService.instance.owns(RewardShop.wheel),
-    builder: (context, ownsWheel) => _buildBar(context, ownsWheel)
+    builder: (context, _) => _buildBar(context)
   );
 
-  Widget _buildBar(BuildContext context, bool ownsWheel) {
+  Widget _buildBar(BuildContext context) {
     final players = context.watch<PlayersProvider>().players;
-    final showWheel = players.length >= 2 && ownsWheel;
+    final showWheel = players.length >= 2 && AchievementService.instance.owns(RewardShop.wheel);
     final localeScope = AppLocaleScope.of(context);
     final languageCode = localeScope.activeLocale.languageCode.toUpperCase();
     final topInset = MediaQuery.paddingOf(context).top;
@@ -159,23 +157,25 @@ class AppTopBar extends StatelessWidget {
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                      topBarActionButton(
+                      IconButton(
                         tooltip: GamesScreen.titleFor(context),
                         onPressed: () => _openGamesScreen(context),
                         color: iconAccent,
                         iconSize: scaledIconSize,
-                        size: controlSize,
+                        padding: EdgeInsets.zero,
+                        constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
                         icon: WebpIcon('ui_sports_esports.webp', color: iconAccent)
                       ),
                       SizedBox(width: buttonGap),
                       if (showWheel) ...[
-                        topBarActionButton(
+                        IconButton(
                           key: const ValueKey('fortune-wheel-button'),
                           tooltip: context.l10n.fortuneWheel,
                           onPressed: () => showFortuneWheelOverlay(context, players: players),
                           color: iconAccent,
                           iconSize: scaledIconSize,
-                          size: controlSize,
+                          padding: EdgeInsets.zero,
+                          constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
                           icon: WebpIcon('ui_dharmachakra.webp', color: iconAccent)
                         ),
                         SizedBox(width: buttonGap),
@@ -187,7 +187,7 @@ class AppTopBar extends StatelessWidget {
                         SizedBox(width: buttonGap * 2)
                       ]
                   ]
-               )
+                )
               ),
               Expanded(
                 child: LayoutBuilder(
@@ -201,9 +201,10 @@ class AppTopBar extends StatelessWidget {
                         ) : const SizedBox.shrink()
                       ),
                       AnimatedBuilder(
-                        animation: Listenable.merge(usesWebGameLayout ? const <Listenable>[] : [
+                        animation: usesWebGameLayout ? AppVolumeController.instance : Listenable.merge([
                           AppConnectionController.instance,
-                          AdMobConsentManager.instance
+                          AdMobConsentManager.instance,
+                          AppVolumeController.instance
                         ]),
                         builder: (context, child) {
                           final connectionController = AppConnectionController.instance;
@@ -239,18 +240,19 @@ class AppTopBar extends StatelessWidget {
                                   AchievementsTrophyButton(size: controlSize, iconSize: scaledIconSize),
                                   SizedBox(width: buttonGap),
                                   if (connectionController.hasConnection) ...[
-                                    topBarActionButton(
+                                    IconButton(
                                       tooltip: context.l10n.bugReportTitle,
                                       onPressed: () => _openBugReport(context),
                                       color: iconAccent,
                                       iconSize: scaledIconSize,
-                                      size: controlSize,
+                                      padding: EdgeInsets.zero,
+                                      constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
                                       icon: WebpIcon('ui_bug.webp', color: iconAccent)
                                     ),
                                     SizedBox(width: buttonGap)
                                   ],
                                   if (consentManager.privacyOptionsRequired) ...[
-                                    topBarActionButton(
+                                    IconButton(
                                       tooltip: context.l10n.privacyOptionsTooltip,
                                       onPressed: () async {
                                         AppAudioController.instance.playTick();
@@ -259,42 +261,43 @@ class AppTopBar extends StatelessWidget {
                                       },
                                       color: iconAccent,
                                       iconSize: scaledIconSize,
-                                      size: controlSize,
+                                      padding: EdgeInsets.zero,
+                                      constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
                                       icon: WebpIcon('ui_privacy_tip_outlined.webp', color: iconAccent)
                                     ),
                                     SizedBox(width: buttonGap)
                                   ],
-                                  topBarActionButton(
+                                  IconButton(
                                     tooltip: context.l10n.supportProjectTooltip,
                                     onPressed: () => showSupportOverlay(context),
                                     color: iconAccent,
                                     iconSize: scaledIconSize,
-                                    size: controlSize,
+                                    padding: EdgeInsets.zero,
+                                    constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
                                     icon: _sectionIcon(TopBarSection.support, 'ui_mug_hot.webp', iconAccent, scaledIconSize)
                                   ),
                                   SizedBox(width: buttonGap),
-                                  topBarActionButton(
+                                  IconButton(
                                     tooltip: context.l10n.appearanceTitle,
                                     onPressed: () => showAppearanceOverlay(context),
                                     color: iconAccent,
                                     iconSize: scaledIconSize,
-                                    size: controlSize,
+                                    padding: EdgeInsets.zero,
+                                    constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
                                     icon: _sectionIcon(TopBarSection.appearance, 'ui_palette_outlined.webp', iconAccent, scaledIconSize)
                                   ),
                                   SizedBox(width: buttonGap),
-                                  ListenableBuilder(
-                                    listenable: volumeController,
-                                    builder: (context, child) => topBarActionButton(
-                                      tooltip: context.l10n.volumeTooltip,
-                                      onPressed: () async {
-                                        await volumeController.cycle();
-                                        AppAudioController.instance.playTick();
-                                      },
-                                      color: iconAccent,
-                                      iconSize: scaledIconSize,
-                                      size: controlSize,
-                                      icon: WebpIcon(_volumeIcon(volumeController.volume), color: iconAccent)
-                                    )
+                                  IconButton(
+                                    tooltip: context.l10n.volumeTooltip,
+                                    onPressed: () async {
+                                      await volumeController.cycle();
+                                      AppAudioController.instance.playTick();
+                                    },
+                                    color: iconAccent,
+                                    iconSize: scaledIconSize,
+                                    padding: EdgeInsets.zero,
+                                    constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
+                                    icon: WebpIcon(_volumeIcon(volumeController.volume), color: iconAccent)
                                   ),
                                   SizedBox(width: buttonGap),
                                   Semantics(
@@ -316,11 +319,11 @@ class AppTopBar extends StatelessWidget {
                                                 SizedBox(width: languageGap),
                                                 Text(languageCode, style: topBarTextStyle)
                                               ]
-                                           )
-                                         )
-                                       )
-                                     )
-                                   )
+                                            )
+                                          )
+                                        )
+                                      )
+                                    )
                                   ),
                                   if (usesWebGameLayout) ...[
                                     SizedBox(width: buttonGap),
@@ -333,19 +336,19 @@ class AppTopBar extends StatelessWidget {
                                     _webLinkButton(context, 'App Store', 'ui_app_store.webp', iconAccent, controlSize, scaledIconSize, null)
                                   ]
                                 ]
-                             )
-                           )
+                              )
+                            )
                           );
                         }
-                     )
+                      )
                     ]
-                 )
-               )
-             )
+                  )
+                )
+              )
             ]
-         )
-       )
-     )
+          )
+        )
+      )
     );
   }
 }

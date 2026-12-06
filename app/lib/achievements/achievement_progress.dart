@@ -19,8 +19,6 @@ const String womboFinishedKey = 'achievement_wombo_finished_v1';
 const String roulettePlayedKey = 'achievement_roulette_played_v1';
 const String rouletteZeroWinKey = 'achievement_roulette_zero_win_v1';
 const String horseRacePlayedKey = 'achievement_horse_race_played_v1';
-const String galleryGamesKey = 'achievement_gallery_games_v1';
-const String impostorRoleWinsKey = 'achievement_impostor_role_wins_v1';
 
 const achievementEasterEggIds = <String>{
   'never_have_i_ever', 'most_likely', 'terrible_decisions', 'truth_or_dare', 'one_two_three', 'team_challenges', 'impostor'
@@ -86,16 +84,3 @@ Map<String, int> achievementPoolLengths() => <String, int>{
   AchievementPoolKeys.impostorPairs: AchievementPoolKeys.impostorWordCount,
   AchievementPoolKeys.neverHaveIEver: GameData.yoNuncaFrases.length
 };
-
-AchievementSyncUpdate crossModeProgress(SharedPreferences prefs) {
-  final roles = <String, Set<String>>{};
-  for (final record in prefs.getStringList(impostorRoleWinsKey) ?? const <String>[]) {
-    final pair = (jsonDecode(record) as List).cast<String>();
-    (roles[pair.first] ??= <String>{}).add(pair.last);
-  }
-  final games = prefs.getStringList(galleryGamesKey) ?? const <String>[];
-  return AchievementSyncUpdate(steps: {
-    if (games.isNotEmpty) AchievementKeys.minigameExplorer: games.toSet().length,
-    if (roles.isNotEmpty) AchievementKeys.impostorRoleMaster: roles.values.map((won) => won.length).reduce((a, b) => a > b ? a : b)
-  });
-}

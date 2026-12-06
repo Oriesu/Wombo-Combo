@@ -40,8 +40,6 @@ Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible De
 
 Run maintenance commands from the repository root. Each Flutter application has its own dependencies and build configuration. Run `python3 app/tool/prepare_sources.py all` after checkout or changes to shared Dart sources before using Flutter directly. The run, release and test scripts prepare the selected application automatically. Generated local `lib/` views are ignored by Git; edit the canonical source tree instead. Each `platforms/<platform>/main.dart` delegates to the common asynchronous entry point, with platform-specific startup adapters. For direct Web builds, run `flutter pub get` followed by `dart --packages=.dart_tool/package_config.json ../../app/tool/web/generate_web_icons.dart` from `platforms/web/`; the Web run and deployment scripts generate these icons automatically.
 
-Use `python3 app/tool/validate.py all` for source preparation, dependency resolution, strict analysis and shared Flutter tests with each platform's own SDK.
-
 Use the [run and release scripts](docs/scripts.md) to build the applications, start Android emulators, install on a connected device, serve Web locally and prepare signed release artifacts.
 
 Run the relevant local checks before publishing. The remote iOS workflow additionally verifies the SDK, signing, IPA metadata, bundled notices and artifact integrity before any optional upload to App Store Connect.

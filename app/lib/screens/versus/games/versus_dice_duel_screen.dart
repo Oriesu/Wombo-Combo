@@ -173,8 +173,20 @@ class _DiceDuelState extends State<VersusDiceDuelScreen> {
           ),
           if (!_finished) ...[
             const SizedBox(height: 20),
-            versusTurnButton(context, player: _turn, label: _rolling ? context.l10n.wait : text.value('diceRoll'),
-              onPressed: _rolling ? null : _roll, minimumHeight: 52, fontSize: 17, fontWeight: FontWeight.w700)
+            SizedBox(
+              width: double.infinity,
+              child: ElevatedButton(
+                onPressed: _rolling ? null : _roll,
+                style: GameActionButton.versusStyle(context, player: _turn, minimumHeight: 52),
+                child: Text(
+                  _rolling ? context.l10n.wait
+                      : text.value('diceRoll'),
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: LayoutMetrics.font(context, 17),
+                    fontWeight: FontWeight.w700)
+                )
+              )
+            )
           ]
         ]);
       }

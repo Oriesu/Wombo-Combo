@@ -83,6 +83,7 @@ class GamesScreen extends StatelessWidget {
 
   Widget _buildCard(BuildContext context, VersusChallenge game) {
     final name = game.title(VersusText.of(context));
+    final highContrast = AppAccessibility.highContrast(context);
     return Semantics(
       button: true,
       label: name,
@@ -94,7 +95,16 @@ class GamesScreen extends StatelessWidget {
             onTap: () => _openGame(context, game),
             borderRadius: BorderRadius.circular(12),
             child: Ink(
-              decoration: GameGridDecoration.standard(context, radius: BorderRadius.circular(12), respectHighContrast: true),
+              decoration: BoxDecoration(
+                color: AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor
+                  : (highContrast ? Colors.black : Colors.white.withValues(alpha: 0.05)),
+                border: Border.all(
+                  color: AppEventPalette.isSeasonal
+                    ? AppEventPalette.gridBorder(context)
+                    : (highContrast ? Colors.white : Colors.white.withValues(alpha: 0.2))
+                ),
+                borderRadius: BorderRadius.circular(12)
+              ),
               child: Padding(
                 padding: const EdgeInsets.all(10),
                 child: LayoutBuilder(
@@ -160,15 +170,59 @@ class GamesScreen extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        GameHeading(text: title, style: GameTitle.titleStyle(fontSize: LayoutMetrics.font(context, 26))),
+                        Semantics(
+                          header: true,
+                          child: Text(
+                            title,
+                            textAlign: TextAlign.center,
+                            style: GameTitle.titleStyle(
+                              fontSize: LayoutMetrics.font(context, 26)
+                            )
+                          )
+                        ),
                         const SizedBox(height: 16),
                         GamePanel(
                           christmasRed: true,
           padding: const EdgeInsets.all(12),
-                          child: PairedGameGrid(
-                            gridKey: const ValueKey('games_minigames_grid'),
-                            itemCount: _games.length, childAspectRatio: largeText ? 0.83 : 1.03,
-                            itemBuilder: (context, index) => _buildCard(context, _games[index])
+                          child: LayoutBuilder(
+                            builder: (context, gridBounds) {
+                              const spacing = 10.0;
+                              final fullWidthLast = _games.length.isOdd;
+                              final pairedCount = fullWidthLast
+                                  ? _games.length - 1
+                                  : _games.length;
+                              final cardWidth = (gridBounds.maxWidth - spacing) / 2;
+                              final cardHeight = cardWidth / (largeText ? 0.83 : 1.03);
+
+                              return Column(
+                                children: [
+                                  GridView.builder(
+                                    key: const ValueKey('games_minigames_grid'),
+                                    shrinkWrap: true,
+                                    physics:
+                                        const NeverScrollableScrollPhysics(),
+                                    itemCount: pairedCount,
+                                    gridDelegate:
+                                        SliverGridDelegateWithFixedCrossAxisCount(
+                                      crossAxisCount: 2,
+                                      crossAxisSpacing: spacing,
+                                      mainAxisSpacing: spacing,
+                                      childAspectRatio:
+                                          largeText ? 0.83 : 1.03
+                                    ),
+                                    itemBuilder: (context, index) => _buildCard(context, _games[index])
+                                  ),
+                                  if (fullWidthLast) ...[
+                                    const SizedBox(height: spacing),
+                                    SizedBox(
+                                      width: double.infinity,
+                                      height: cardHeight,
+                                      child: _buildCard(context, _games.last)
+                                    )
+                                  ]
+                                ]
+                              );
+                            }
                           )
                         )
                       ]
