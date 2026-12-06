@@ -41,6 +41,7 @@ abstract final class RewardShop {
   }
 
   static bool available(String id, DateTime date) {
+    date = AppEventThemeController.instance.seasonalDate(date);
     if (id == 'gift') return AppEventThemeController.isChristmasDate(date);
     if (id == 'pumpkin') return AppEventThemeController.isHalloweenDate(date);
     if (id == 'bunny') {

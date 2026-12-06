@@ -31,7 +31,7 @@ class _EasterEggAreaState extends State<EasterEggArea> {
 
   @override
   Widget build(BuildContext context) {
-    if (!AppEventThemeController.instance.effectiveEventsEnabled || !AppEventThemeController.isEasterDate(DateTime.now())) return widget.child;
+    if (!AppEventPalette.isEaster) return widget.child;
     if (EasterReplacement.ids.containsValue(widget.id)) return widget.child;
     return Stack(fit: StackFit.expand, children: [widget.child,
       PositionedDirectional(end: 2, bottom: 2, child: FutureBuilder<bool>(future: _found, builder: (context, snapshot) {

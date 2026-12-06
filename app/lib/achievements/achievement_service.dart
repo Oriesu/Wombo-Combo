@@ -231,8 +231,7 @@ class AchievementService extends ChangeNotifier {
   }
 
   Future<void> recordEasterEgg(String id) async {
-    if (!AppEventThemeController.instance.effectiveEventsEnabled ||
-        !AppEventThemeController.isEasterDate(DateTime.now()) || !easterEggIds.contains(id)) {
+    if (!AppEventPalette.isEaster || !easterEggIds.contains(id)) {
       return;
     }
     await _recordSeasonalItem(eggsKey, id);

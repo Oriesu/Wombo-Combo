@@ -3,6 +3,7 @@ import 'dart:collection';
 import 'dart:math';
 import 'package:flutter/foundation.dart';
 import '../players_storage.dart';
+import '../event_theme.dart';
 import '../../achievements/achievement_service.dart';
 import '../../achievements/reward_shop.dart';
 import 'linked_player_draw.dart';
@@ -87,6 +88,16 @@ class PlayersProvider extends ChangeNotifier {
 
   static const reviewPlayerName = 'TestingAndReview';
   static const _reviewPlayerAlias = 'TestAndReview';
+  static const _seasonalReviewNames = {
+    'XReview': AppEventTheme.christmas,
+    'EasterReview': AppEventTheme.easter,
+    'SpookyReview': AppEventTheme.halloween
+  };
+
+  /// Most recently added seasonal review player wins; removing that player
+  /// falls back to the previous review player, or the real calendar.
+  static AppEventTheme? reviewThemeForPlayers(Iterable<String> names) =>
+      names.toList().reversed.map((name) => _seasonalReviewNames[name]).whereType<AppEventTheme>().firstOrNull;
 
   static bool acceptsNameLength(String name) => name.length <= 15 || name == reviewPlayerName;
 
@@ -119,6 +130,7 @@ class PlayersProvider extends ChangeNotifier {
   }
 
   void _notifyAndSync() {
+    AppEventThemeController.instance.setReviewTheme(reviewThemeForPlayers(_players));
     notifyListeners();
     unawaited(PlayersStorage.savePlayers(_players));
   }

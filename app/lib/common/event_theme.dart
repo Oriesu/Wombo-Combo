@@ -64,6 +64,7 @@ class AppEventThemeController extends ChangeNotifier {
   final ValueNotifier<Color?> _colorPreview = ValueNotifier<Color?>(null);
   final ValueNotifier<bool?> _eventsPreview = ValueNotifier<bool?>(null);
   AppEventTheme _calendarTheme = AppEventTheme.normal;
+  AppEventTheme? _reviewTheme;
   final Map<AppEventTheme, AssetBundle> _bundles = {};
   Timer? _dateTimer;
   Future<void> _saveQueue = Future<void>.value();
@@ -89,7 +90,24 @@ class AppEventThemeController extends ChangeNotifier {
   }
 
   void cancelLightColorPreview() => _colorPreview.value = null;
-  AppEventTheme get selected => effectiveEventsEnabled ? _calendarTheme : AppEventTheme.normal;
+  AppEventTheme get selected => effectiveEventsEnabled
+      ? (_reviewTheme ?? _calendarTheme) : AppEventTheme.normal;
+
+  /// Explicitly disclosed seasonal preview for the review-player roster.
+  /// Does not change the device clock or persist a separate preference.
+  void setReviewTheme(AppEventTheme? theme) {
+    if (_reviewTheme == theme) return;
+    _reviewTheme = theme;
+    notifyListeners();
+  }
+
+  /// Only for seasonal eligibility checks, never for elapsed time or expiry.
+  DateTime seasonalDate(DateTime actual) => switch (_reviewTheme) {
+    AppEventTheme.christmas => DateTime(actual.year, 12, 25),
+    AppEventTheme.halloween => DateTime(actual.year, 10, 31),
+    AppEventTheme.easter => easterSunday(actual.year),
+    _ => actual
+  };
   AssetBundle get bundle {
     final theme = selected;
     return _bundles.putIfAbsent(theme, () => EventAssetBundle(theme));
