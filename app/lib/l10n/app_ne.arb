@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "सबै भूमिकाका निपुण खेलाडी",
   "achievementDescription_impostor_role_master": "इम्पोस्टरमा एउटै खेलाडीले नागरिक, ढोंगी र घुसपैठियाको भूमिकामा जित्नुहोस्।",
   "achievementTitle_filthy_rich": "अथाह धनी",
-  "achievementDescription_filthy_rich": "एकै समयमा १,००० अङ्क जम्मा गर्नुहोस्।"
+  "achievementDescription_filthy_rich": "एकै समयमा १,००० अङ्क जम्मा गर्नुहोस्।",
+  "manageTeam": "टोली व्यवस्थापन गर्नुहोस्",
+  "appearanceTitle": "रूप",
+  "appearanceEventInterface": "कार्यक्रमको इन्टरफेस",
+  "appearanceDarkMode": "डार्क मोड",
+  "appearanceLightColor": "उज्यालो इन्टरफेसको रङ",
+  "appearanceNormalOnly": "सामान्य इन्टरफेसमा लागू हुन्छ; कार्यक्रमका रङहरू यथावत् रहन्छन्।",
+  "appearanceRed": "रातो",
+  "appearanceGreen": "हरियो",
+  "appearanceBlue": "नीलो",
+  "appearanceInvalidColor": "सेतो र कालो रङ अनुमति छैन।",
+  "appearanceApply": "लागू गर्नुहोस्",
+  "appearanceButton": "बटन {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "राम्रा बच्चाहरू",
+  "christmasNaughtyTeam": "बदमास बच्चाहरू"
 }

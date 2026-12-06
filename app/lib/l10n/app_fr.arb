@@ -578,5 +578,26 @@
   "achievementTitle_impostor_role_master": "Maître de tous les rôles",
   "achievementDescription_impostor_role_master": "Dans Imposteur, gagne avec le même joueur dans les rôles de civil, d’imposteur et d’infiltré.",
   "achievementTitle_filthy_rich": "Riche à crever",
-  "achievementDescription_filthy_rich": "Atteins un solde de 1 000 points."
+  "achievementDescription_filthy_rich": "Atteins un solde de 1 000 points.",
+  "manageTeam": "Gérer l’équipe",
+  "appearanceTitle": "Apparence",
+  "appearanceEventInterface": "Interface des événements",
+  "appearanceDarkMode": "Mode sombre",
+  "appearanceLightColor": "Couleur de l’interface claire",
+  "appearanceNormalOnly": "S’applique à l’interface normale ; les événements conservent leurs couleurs.",
+  "appearanceRed": "Rouge",
+  "appearanceGreen": "Vert",
+  "appearanceBlue": "Bleu",
+  "appearanceInvalidColor": "Le blanc et le noir ne sont pas autorisés.",
+  "appearanceApply": "Appliquer",
+  "appearanceButton": "Bouton {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Enfants sages",
+  "christmasNaughtyTeam": "Enfants turbulents"
 }

@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'generate_ui_localizations.dart' as gen;
 import 'ui_localization_source.dart';
 
@@ -95,5 +97,21 @@ void main() {
     editedRejected = true;
   }
   require(editedRejected, 'Historical literal changed without layout review');
+  final root = Directory.systemTemp.createTempSync('wombo-arb-layout-');
+  try {
+    final folder = Directory.fromUri(root.uri.resolve('app/lib/l10n/'))..createSync(recursive: true);
+    File.fromUri(folder.uri.resolve('app_en.arb')).writeAsStringSync('{"@@locale":"en","caption":"English"}');
+    require(gen.loadArbs(root, 'app').length == 1, 'Canonical ARB was not loaded');
+    File.fromUri(folder.uri.resolve('appearance_en.arb')).writeAsStringSync('{"@@locale":"en"}');
+    var thematicRejected = false;
+    try {
+      gen.loadArbs(root, 'app');
+    } on StateError {
+      thematicRejected = true;
+    }
+    require(thematicRejected, 'Thematic ARB was accepted');
+  } finally {
+    root.deleteSync(recursive: true);
+  }
   print('UI catalog generation tests passed');
 }

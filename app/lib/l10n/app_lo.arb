@@ -565,5 +565,26 @@
   "achievementTitle_impostor_role_master": "ຜູ້ຊຳນານທຸກບົດບາດ",
   "achievementDescription_impostor_role_master": "ໃນເກມ Impostor ໃຫ້ຜູ້ຫຼິ້ນຄົນດຽວຊະນະໃນບົດບາດພົນລະເຮືອນ, ຜູ້ປອມຕົວ ແລະ ສາຍລັບ.",
   "achievementTitle_filthy_rich": "ຮັ່ງມີມະຫາສານ",
-  "achievementDescription_filthy_rich": "ສະສົມໃຫ້ມີ 1,000 ຄະແນນໃນຍອດຄົງເຫຼືອ."
+  "achievementDescription_filthy_rich": "ສະສົມໃຫ້ມີ 1,000 ຄະແນນໃນຍອດຄົງເຫຼືອ.",
+  "manageTeam": "ຈັດການທີມ",
+  "appearanceTitle": "ຮູບລັກສະນະ",
+  "appearanceEventInterface": "ໜ້າຈໍກິດຈະກຳ",
+  "appearanceDarkMode": "ໂໝດມືດ",
+  "appearanceLightColor": "ສີໜ້າຈໍໂໝດສະຫວ່າງ",
+  "appearanceNormalOnly": "ໃຊ້ກັບໜ້າຈໍປົກກະຕິ; ກິດຈະກຳຍັງຮັກສາສີເດີມ.",
+  "appearanceRed": "ສີແດງ",
+  "appearanceGreen": "ສີຂຽວ",
+  "appearanceBlue": "ສີຟ້າ",
+  "appearanceInvalidColor": "ບໍ່ອະນຸຍາດສີຂາວ ແລະສີດຳ.",
+  "appearanceApply": "ນຳໃຊ້",
+  "appearanceButton": "ປຸ່ມ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ເດັກດີ",
+  "christmasNaughtyTeam": "ເດັກດື້"
 }

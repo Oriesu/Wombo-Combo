@@ -559,5 +559,26 @@
   "supportLicenses": "Дар бораи Wombo Combo",
   "frikiQuestionPenalty": "Касе, ки дигар чизе ба ёдаш наояд ё ҷавобро такрор кунад, нӯшокиашро то охир менӯшад",
   "drinkingRules": "Қоидаҳои нӯшидани машрубот",
-  "losingTeamDrinks": "Дастаи мағлуб менӯшад"
+  "losingTeamDrinks": "Дастаи мағлуб менӯшад",
+  "manageTeam": "Идоракунии даста",
+  "appearanceTitle": "Намуди зоҳирӣ",
+  "appearanceEventInterface": "Интерфейси чорабиниҳо",
+  "appearanceDarkMode": "Реҷаи торик",
+  "appearanceLightColor": "Ранги интерфейси равшан",
+  "appearanceNormalOnly": "Ба интерфейси муқаррарӣ татбиқ мешавад; чорабиниҳо рангҳои худро нигоҳ медоранд.",
+  "appearanceRed": "Сурх",
+  "appearanceGreen": "Сабз",
+  "appearanceBlue": "Кабуд",
+  "appearanceInvalidColor": "Рангҳои сафед ва сиёҳ иҷозат дода намешаванд.",
+  "appearanceApply": "Татбиқ кардан",
+  "appearanceButton": "Тугмаи {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Кӯдакони хуб",
+  "christmasNaughtyTeam": "Кӯдакони шӯх"
 }

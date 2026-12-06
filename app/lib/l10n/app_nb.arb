@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Mester i alle roller",
   "achievementDescription_impostor_role_master": "Vinn i Impostor med samme spiller som sivil, bedrager og infiltratør.",
   "achievementTitle_filthy_rich": "Søkkrik",
-  "achievementDescription_filthy_rich": "Samle opp en saldo på 1 000 poeng."
+  "achievementDescription_filthy_rich": "Samle opp en saldo på 1 000 poeng.",
+  "manageTeam": "Administrer lag",
+  "appearanceTitle": "Utseende",
+  "appearanceEventInterface": "Hendelsesgrensesnitt",
+  "appearanceDarkMode": "Mørk modus",
+  "appearanceLightColor": "Farge på lyst grensesnitt",
+  "appearanceNormalOnly": "Gjelder det vanlige grensesnittet; hendelser beholder fargene sine.",
+  "appearanceRed": "Rød",
+  "appearanceGreen": "Grønn",
+  "appearanceBlue": "Blå",
+  "appearanceInvalidColor": "Hvitt og svart er ikke tillatt.",
+  "appearanceApply": "Bruk",
+  "appearanceButton": "Knapp {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Snille barn",
+  "christmasNaughtyTeam": "Slemme barn"
 }

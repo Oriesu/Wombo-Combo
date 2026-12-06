@@ -565,5 +565,26 @@
   "achievementTitle_impostor_role_master": "Mestre de todos os roles",
   "achievementDescription_impostor_role_master": "Gaña en Impostor co mesmo xogador como civil, impostor e infiltrado.",
   "achievementTitle_filthy_rich": "Asquerosamente rico",
-  "achievementDescription_filthy_rich": "Acumula 1.000 puntos de saldo."
+  "achievementDescription_filthy_rich": "Acumula 1.000 puntos de saldo.",
+  "manageTeam": "Xestionar equipo",
+  "appearanceTitle": "Aparencia",
+  "appearanceEventInterface": "Interface de eventos",
+  "appearanceDarkMode": "Modo escuro",
+  "appearanceLightColor": "Cor da interface clara",
+  "appearanceNormalOnly": "Aplícase á interface normal; os eventos conservan as súas cores.",
+  "appearanceRed": "Vermello",
+  "appearanceGreen": "Verde",
+  "appearanceBlue": "Azul",
+  "appearanceInvalidColor": "O branco e o negro non están permitidos.",
+  "appearanceApply": "Aplicar",
+  "appearanceButton": "Botón {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Nenos bos",
+  "christmasNaughtyTeam": "Nenos malos"
 }

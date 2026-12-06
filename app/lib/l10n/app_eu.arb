@@ -565,5 +565,26 @@
   "achievementTitle_impostor_role_master": "Rol guztien maisua",
   "achievementDescription_impostor_role_master": "Irabazi Inpostorean jokalari berarekin zibil, inpostore eta infiltratu gisa.",
   "achievementTitle_filthy_rich": "Izugarri aberats",
-  "achievementDescription_filthy_rich": "Pilatu 1.000 puntu saldoan."
+  "achievementDescription_filthy_rich": "Pilatu 1.000 puntu saldoan.",
+  "manageTeam": "Taldea kudeatu",
+  "appearanceTitle": "Itxura",
+  "appearanceEventInterface": "Ekitaldien interfazea",
+  "appearanceDarkMode": "Modu iluna",
+  "appearanceLightColor": "Interfaze argiaren kolorea",
+  "appearanceNormalOnly": "Interfaze arruntari aplikatzen zaio; ekitaldiek beren koloreak mantentzen dituzte.",
+  "appearanceRed": "Gorria",
+  "appearanceGreen": "Berdea",
+  "appearanceBlue": "Urdina",
+  "appearanceInvalidColor": "Zuria eta beltza ez daude baimenduta.",
+  "appearanceApply": "Aplikatu",
+  "appearanceButton": "{n}. botoia",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Haur zintzoak",
+  "christmasNaughtyTeam": "Haur bihurriak"
 }

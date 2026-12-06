@@ -30,6 +30,10 @@ Keep SDK-independent Gradle build logic in `app/android/build-logic/`. Keep shar
 
 Edit and stage canonical resources directly under `app/assets/`. The `wombo_combo_assets` Flutter package declares universal directories; the nested packages `non_ios`, `ios`, `standard`, `native` and `android_legacy` declare only their own resources. Each application selects the appropriate package dependencies. Do not recreate individual asset directories, symlinks or duplicated files. Maintain the application asset resolvers and run `python3 -m scripts.audits.verify_asset_layout` after asset changes.
 
+## UI localization
+
+Keep exactly one canonical `app_<locale>.arb` per translated language or intentionally supported regional/script variant in `app/lib/l10n/`. Put all UI labels in those catalogs, never in separate menu-specific ARBs or manually maintained Dart translation tables. Preserve existing regional fallbacks, placeholders and metadata. Generate derived Dart files with the existing UI localization generator.
+
 ## Documentation maintenance
 
 Update the relevant guide when changing gameplay, progress, native integration, localization, assets, builds or backend behavior. Maintain platform parity and document intentional differences. Distinguish the 125 UI ARB catalogs (including regional/script variants) from the 227 game-content JSON cultural blocks per application. Do not describe either count as distinct languages. Describe the complete current state of the project, distinguishing implementation, external configuration and verified behavior. Replace obsolete descriptions rather than appending patch narratives, dated snapshots or audit logs. Git records development history; private audit evidence stays outside the documentation. Keep provenance in docs/asset-licenses.md; never publish private evidence or credentials.

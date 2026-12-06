@@ -560,5 +560,26 @@
   "frikiQuestionPenalty_tk_AF": "بیلمېدیک یا-دا گایتالان ادام ستاکانىنى گۇتارسىن",
   "frikiQuestionPenalty_tk_TM": "Bilmedik ýa-da gaýtalap aýdan adam stakanyny gutarsyn",
   "drinkingRules": "Spirtli içgi içmegiň düzgünleri",
-  "losingTeamDrinks": "Utulan topar içýär"
+  "losingTeamDrinks": "Utulan topar içýär",
+  "manageTeam": "Topary dolandyrmak",
+  "appearanceTitle": "Daşky görnüş",
+  "appearanceEventInterface": "Çäreleriň interfeýsi",
+  "appearanceDarkMode": "Garaňky düzgün",
+  "appearanceLightColor": "Açyk interfeýsiň reňki",
+  "appearanceNormalOnly": "Adaty interfeýse ulanylýar; çäreler öz reňklerini saklaýar.",
+  "appearanceRed": "Gyzyl",
+  "appearanceGreen": "Ýaşyl",
+  "appearanceBlue": "Gök",
+  "appearanceInvalidColor": "Ak we gara reňklere rugsat berilmeýär.",
+  "appearanceApply": "Ulan",
+  "appearanceButton": "Düwme {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Gowy çagalar",
+  "christmasNaughtyTeam": "Tertipsiz çagalar"
 }

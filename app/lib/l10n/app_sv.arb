@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Mästare på alla roller",
   "achievementDescription_impostor_role_master": "Vinn i Impostor med samma spelare som civil, bedragare och infiltratör.",
   "achievementTitle_filthy_rich": "Snuskigt rik",
-  "achievementDescription_filthy_rich": "Samla ihop ett saldo på 1 000 poäng."
+  "achievementDescription_filthy_rich": "Samla ihop ett saldo på 1 000 poäng.",
+  "manageTeam": "Hantera lag",
+  "appearanceTitle": "Utseende",
+  "appearanceEventInterface": "Evenemangsgränssnitt",
+  "appearanceDarkMode": "Mörkt läge",
+  "appearanceLightColor": "Färg på det ljusa gränssnittet",
+  "appearanceNormalOnly": "Gäller det vanliga gränssnittet; evenemang behåller sina färger.",
+  "appearanceRed": "Röd",
+  "appearanceGreen": "Grön",
+  "appearanceBlue": "Blå",
+  "appearanceInvalidColor": "Vitt och svart är inte tillåtna.",
+  "appearanceApply": "Verkställ",
+  "appearanceButton": "Knapp {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Snälla barn",
+  "christmasNaughtyTeam": "Busiga barn"
 }

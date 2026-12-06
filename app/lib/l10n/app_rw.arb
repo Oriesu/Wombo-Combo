@@ -559,5 +559,26 @@
   "supportLicenses": "Ibyerekeye Wombo Combo",
   "frikiQuestionPenalty": "Utabona ikindi cyangwa usubiramo icyavuzwe arangize icyo anywa",
   "drinkingRules": "Amategeko yo kunywa inzoga",
-  "losingTeamDrinks": "Ikipe itsinzwe iranywa"
+  "losingTeamDrinks": "Ikipe itsinzwe iranywa",
+  "manageTeam": "Gucunga ikipe",
+  "appearanceTitle": "Imiterere",
+  "appearanceEventInterface": "Isura y'ibirori",
+  "appearanceDarkMode": "Uburyo bwijimye",
+  "appearanceLightColor": "Ibara ry'isura ibengerana",
+  "appearanceNormalOnly": "Bikora ku isura isanzwe; ibirori bigumana amabara yabyo.",
+  "appearanceRed": "Umutuku",
+  "appearanceGreen": "Icyatsi",
+  "appearanceBlue": "Ubururu",
+  "appearanceInvalidColor": "Umweru n'umukara ntibyemewe.",
+  "appearanceApply": "Koresha",
+  "appearanceButton": "Buto {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Abana beza",
+  "christmasNaughtyTeam": "Abana b’indakoreka"
 }

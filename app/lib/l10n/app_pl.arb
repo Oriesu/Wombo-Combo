@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Mistrz wszystkich ról",
   "achievementDescription_impostor_role_master": "W grze Oszust wygraj tym samym graczem jako cywil, oszust i tajny agent.",
   "achievementTitle_filthy_rich": "Obrzydliwie bogaty",
-  "achievementDescription_filthy_rich": "Zgromadź na koncie 1000 punktów."
+  "achievementDescription_filthy_rich": "Zgromadź na koncie 1000 punktów.",
+  "manageTeam": "Zarządzaj drużyną",
+  "appearanceTitle": "Wygląd",
+  "appearanceEventInterface": "Interfejs wydarzeń",
+  "appearanceDarkMode": "Tryb ciemny",
+  "appearanceLightColor": "Kolor jasnego interfejsu",
+  "appearanceNormalOnly": "Dotyczy zwykłego interfejsu; wydarzenia zachowują swoje kolory.",
+  "appearanceRed": "Czerwony",
+  "appearanceGreen": "Zielony",
+  "appearanceBlue": "Niebieski",
+  "appearanceInvalidColor": "Biały i czarny są niedozwolone.",
+  "appearanceApply": "Zastosuj",
+  "appearanceButton": "Przycisk {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Grzeczne dzieci",
+  "christmasNaughtyTeam": "Niegrzeczne dzieci"
 }

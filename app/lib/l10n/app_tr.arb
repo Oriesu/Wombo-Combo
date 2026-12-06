@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Tüm Rollerin Ustası",
   "achievementDescription_impostor_role_master": "Sahtekâr oyununda aynı oyuncuyla sivil, sahtekâr ve sızmacı olarak kazan.",
   "achievementTitle_filthy_rich": "Akıl almaz zenginlik",
-  "achievementDescription_filthy_rich": "Bakiyende aynı anda 1.000 puan biriktir."
+  "achievementDescription_filthy_rich": "Bakiyende aynı anda 1.000 puan biriktir.",
+  "manageTeam": "Takımı yönet",
+  "appearanceTitle": "Görünüm",
+  "appearanceEventInterface": "Etkinlik arayüzü",
+  "appearanceDarkMode": "Koyu mod",
+  "appearanceLightColor": "Açık arayüz rengi",
+  "appearanceNormalOnly": "Normal arayüze uygulanır; etkinlikler kendi renklerini korur.",
+  "appearanceRed": "Kırmızı",
+  "appearanceGreen": "Yeşil",
+  "appearanceBlue": "Mavi",
+  "appearanceInvalidColor": "Beyaz ve siyaha izin verilmez.",
+  "appearanceApply": "Uygula",
+  "appearanceButton": "Düğme {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Uslu çocuklar",
+  "christmasNaughtyTeam": "Yaramaz çocuklar"
 }

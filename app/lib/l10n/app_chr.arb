@@ -487,5 +487,26 @@
   "impostorTextHideBeforePass": "ᏆᎴᎷ ᎯᏍᏚᎲᎦ, ᏗᏝᏃᎮᏗ ᎯᏁᎭ.",
   "supportLicenses": "Wombo Combo ᎧᏃᎮᏓ",
   "drinkingRules": "ᎠᎦᏗ ᏗᎧᎿᏩᏛᏍᏗ",
-  "losingTeamDrinks": "ᎤᏠᏍᎦ ᎦᏚᏩᏗ ᎤᎾᎦᏗ"
+  "losingTeamDrinks": "ᎤᏠᏍᎦ ᎦᏚᏩᏗ ᎤᎾᎦᏗ",
+  "manageTeam": "ᎦᏚᏩᏗ ᏗᏁᏟᏴᏍᏗ",
+  "appearanceTitle": "ᎦᎾᏄᎪᏨᎢ",
+  "appearanceEventInterface": "ᎠᎵᎮᎵᏍᏗ ᏗᎪᏩᏛᏗ",
+  "appearanceDarkMode": "ᎤᎵᏏᎩ ᏗᎪᏩᏛᏗ",
+  "appearanceLightColor": "ᎢᎦᎢ ᏗᎪᏩᏛᏗ ᏗᎧᏃᏗ",
+  "appearanceNormalOnly": "ᏗᎪᏩᏛᏗ ᎤᏠᏱ ᎬᏙᏗ; ᎠᎵᎮᎵᏍᏗ ᏗᎧᏃᏗ Ꮭ ᏱᎦᏁᏟᏴᏍᎦ.",
+  "appearanceRed": "ᎩᎦᎨ",
+  "appearanceGreen": "ᎢᏤᏍᏛ",
+  "appearanceBlue": "ᏌᎪᏂᎨ",
+  "appearanceInvalidColor": "ᎤᏁᎦ ᎠᎴ ᎬᎿᎨ Ꮭ ᏰᎵ ᏱᎬᏙᏗ.",
+  "appearanceApply": "ᎯᏁᏟᏴ",
+  "appearanceButton": "ᎦᏗ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ᏗᏂᏲᏟ ᎣᏍᏓ",
+  "christmasNaughtyTeam": "ᏗᏂᏲᏟ ᎤᏲ"
 }

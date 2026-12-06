@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "เซียนทุกบทบาท",
   "achievementDescription_impostor_role_master": "ชนะเกมอิมโพสเตอร์ด้วยผู้เล่นคนเดิมในบทบาทพลเมือง ตัวปลอม และสายลับ",
   "achievementTitle_filthy_rich": "รวยล้นฟ้า",
-  "achievementDescription_filthy_rich": "สะสมแต้มให้มียอดคงเหลือ 1,000 แต้ม"
+  "achievementDescription_filthy_rich": "สะสมแต้มให้มียอดคงเหลือ 1,000 แต้ม",
+  "manageTeam": "จัดการทีม",
+  "appearanceTitle": "รูปลักษณ์",
+  "appearanceEventInterface": "ธีมกิจกรรม",
+  "appearanceDarkMode": "โหมดมืด",
+  "appearanceLightColor": "สีของอินเทอร์เฟซโหมดสว่าง",
+  "appearanceNormalOnly": "ใช้กับอินเทอร์เฟซปกติ โดยกิจกรรมจะคงสีของตัวเองไว้",
+  "appearanceRed": "แดง",
+  "appearanceGreen": "เขียว",
+  "appearanceBlue": "น้ำเงิน",
+  "appearanceInvalidColor": "ไม่อนุญาตให้ใช้สีขาวและสีดำ",
+  "appearanceApply": "นำไปใช้",
+  "appearanceButton": "ปุ่มที่ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "เด็กดี",
+  "christmasNaughtyTeam": "เด็กดื้อ"
 }

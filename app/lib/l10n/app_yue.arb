@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "全角色高手",
   "achievementDescription_impostor_role_master": "玩冒牌者嗰陣，用同一個玩家分別扮平民、冒牌者同臥底贏一場。",
   "achievementTitle_filthy_rich": "富到流油",
-  "achievementDescription_filthy_rich": "儲夠 1,000 分結餘。"
+  "achievementDescription_filthy_rich": "儲夠 1,000 分結餘。",
+  "manageTeam": "管理隊伍",
+  "appearanceTitle": "外觀",
+  "appearanceEventInterface": "活動介面",
+  "appearanceDarkMode": "深色模式",
+  "appearanceLightColor": "淺色介面顏色",
+  "appearanceNormalOnly": "適用於普通介面；活動會保留自己嘅顏色。",
+  "appearanceRed": "紅色",
+  "appearanceGreen": "綠色",
+  "appearanceBlue": "藍色",
+  "appearanceInvalidColor": "唔可以用白色同黑色。",
+  "appearanceApply": "套用",
+  "appearanceButton": "按鈕{n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "乖細路",
+  "christmasNaughtyTeam": "曳細路"
 }

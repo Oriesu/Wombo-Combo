@@ -691,5 +691,26 @@
   "rewardShop_bunny": "Easter bunny",
   "rewardShop_bowling": "Bowling pin",
   "rewardShop_dart": "Dart",
-  "rewardShop_billiards": "Billiard ball"
+  "rewardShop_billiards": "Billiard ball",
+  "manageTeam": "Manage team",
+  "appearanceTitle": "Appearance",
+  "appearanceEventInterface": "Event interface",
+  "appearanceDarkMode": "Dark mode interface",
+  "appearanceLightColor": "Light interface color",
+  "appearanceNormalOnly": "Applies to the normal interface; events retain their colors.",
+  "appearanceRed": "Red",
+  "appearanceGreen": "Green",
+  "appearanceBlue": "Blue",
+  "appearanceInvalidColor": "White and black are not allowed.",
+  "appearanceApply": "Apply",
+  "appearanceButton": "Button {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Good kids",
+  "christmasNaughtyTeam": "Naughty kids"
 }

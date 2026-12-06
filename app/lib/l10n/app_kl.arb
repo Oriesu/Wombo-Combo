@@ -537,5 +537,26 @@
   "supportLicenses": "Wombo Combo pillugu",
   "frikiQuestionPenalty": "Taaguisinnaajunnaartoq imaluunniit uteqqittoq imigassani nungullugu imissaaq",
   "drinkingRules": "Imigassartornermut malittarisassat",
-  "losingTeamDrinks": "Holdi ajorsartoq imissaaq"
+  "losingTeamDrinks": "Holdi ajorsartoq imissaaq",
+  "manageTeam": "Holdi aqullugu",
+  "appearanceTitle": "Isikkua",
+  "appearanceEventInterface": "Nalliuttorsiornerni isikkua",
+  "appearanceDarkMode": "Taarnerusumik isikkoq",
+  "appearanceLightColor": "Qaamasumik isikkullip qalipaataa",
+  "appearanceNormalOnly": "Nalinginnaasumik isikkumut atuuppoq; nalliuttorsiornerit qalipaatitik attatiinnassavaat.",
+  "appearanceRed": "Aappalaartoq",
+  "appearanceGreen": "Qorsuk",
+  "appearanceBlue": "Tungujortoq",
+  "appearanceInvalidColor": "Qaqortoq qernertorlu atorneqarsinnaanngillat.",
+  "appearanceApply": "Atoruk",
+  "appearanceButton": "Toortagaq {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Meeqqat naalattut",
+  "christmasNaughtyTeam": "Meeqqat naalanngitsut"
 }

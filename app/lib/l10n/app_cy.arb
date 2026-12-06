@@ -559,5 +559,26 @@
   "achievementEasterEgg": "Wy Pasg cudd",
   "supportLicenses": "Ynglŷn â Wombo Combo",
   "drinkingRules": "Rheolau yfed",
-  "losingTeamDrinks": "Mae’r tîm sy’n colli yn yfed"
+  "losingTeamDrinks": "Mae’r tîm sy’n colli yn yfed",
+  "manageTeam": "Rheoli tîm",
+  "appearanceTitle": "Gwedd",
+  "appearanceEventInterface": "Rhyngwyneb digwyddiadau",
+  "appearanceDarkMode": "Modd tywyll",
+  "appearanceLightColor": "Lliw’r rhyngwyneb golau",
+  "appearanceNormalOnly": "Mae’n berthnasol i’r rhyngwyneb arferol; mae digwyddiadau’n cadw eu lliwiau.",
+  "appearanceRed": "Coch",
+  "appearanceGreen": "Gwyrdd",
+  "appearanceBlue": "Glas",
+  "appearanceInvalidColor": "Ni chaniateir gwyn na du.",
+  "appearanceApply": "Cymhwyso",
+  "appearanceButton": "Botwm {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Plant da",
+  "christmasNaughtyTeam": "Plant drwg"
 }

@@ -567,5 +567,26 @@
   "achievementTitle_impostor_role_master": "Pakar Semua Peranan",
   "achievementDescription_impostor_role_master": "Menang dalam Impostor dengan pemain yang sama sebagai orang awam, penyamar dan penyusup.",
   "achievementTitle_filthy_rich": "Kaya raya",
-  "achievementDescription_filthy_rich": "Kumpulkan baki 1,000 mata pada satu masa."
+  "achievementDescription_filthy_rich": "Kumpulkan baki 1,000 mata pada satu masa.",
+  "manageTeam": "Urus pasukan",
+  "appearanceTitle": "Penampilan",
+  "appearanceEventInterface": "Antara muka acara",
+  "appearanceDarkMode": "Mod gelap",
+  "appearanceLightColor": "Warna antara muka cerah",
+  "appearanceNormalOnly": "Digunakan pada antara muka biasa; acara mengekalkan warnanya.",
+  "appearanceRed": "Merah",
+  "appearanceGreen": "Hijau",
+  "appearanceBlue": "Biru",
+  "appearanceInvalidColor": "Putih dan hitam tidak dibenarkan.",
+  "appearanceApply": "Guna",
+  "appearanceButton": "Butang {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Budak baik",
+  "christmasNaughtyTeam": "Budak nakal"
 }

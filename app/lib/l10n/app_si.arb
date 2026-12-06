@@ -565,5 +565,26 @@
   "achievementTitle_impostor_role_master": "සියලු භූමිකාවන්හි ප්‍රවීණයා",
   "achievementDescription_impostor_role_master": "ඉම්පෝස්ටර්හි එකම ක්‍රීඩකයා ලෙස සිවිල් වැසියා, වංචාකරු සහ රහස් නියෝජිතයා යන භූමිකා තුනෙන්ම ජයගන්න.",
   "achievementTitle_filthy_rich": "අතිශයින් ධනවත්",
-  "achievementDescription_filthy_rich": "එකවර ඔබේ ශේෂයේ ලකුණු 1,000ක් රැස් කරන්න."
+  "achievementDescription_filthy_rich": "එකවර ඔබේ ශේෂයේ ලකුණු 1,000ක් රැස් කරන්න.",
+  "manageTeam": "කණ්ඩායම කළමනාකරණය කරන්න",
+  "appearanceTitle": "පෙනුම",
+  "appearanceEventInterface": "උත්සව අතුරුමුහුණත",
+  "appearanceDarkMode": "අඳුරු ප්‍රකාරය",
+  "appearanceLightColor": "ආලෝක අතුරුමුහුණතේ වර්ණය",
+  "appearanceNormalOnly": "සාමාන්‍ය අතුරුමුහුණතට යෙදේ; උත්සවවල වර්ණ නොවෙනස්ව පවතී.",
+  "appearanceRed": "රතු",
+  "appearanceGreen": "කොළ",
+  "appearanceBlue": "නිල්",
+  "appearanceInvalidColor": "සුදු සහ කළු වර්ණවලට අවසර නැත.",
+  "appearanceApply": "යොදන්න",
+  "appearanceButton": "බොත්තම {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "හොඳ ළමයි",
+  "christmasNaughtyTeam": "දඟ ළමයි"
 }

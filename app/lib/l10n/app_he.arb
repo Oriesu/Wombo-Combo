@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "אלוף בכל התפקידים",
   "achievementDescription_impostor_role_master": "נצחו במשחק המתחזה עם אותו שחקן בתפקידי האזרח, המתחזה והסוכן הסמוי.",
   "achievementTitle_filthy_rich": "עשיר כקורח",
-  "achievementDescription_filthy_rich": "צברו יתרה של 1,000 נקודות."
+  "achievementDescription_filthy_rich": "צברו יתרה של 1,000 נקודות.",
+  "manageTeam": "ניהול קבוצה",
+  "appearanceTitle": "מראה",
+  "appearanceEventInterface": "ממשק אירועים",
+  "appearanceDarkMode": "מצב כהה",
+  "appearanceLightColor": "צבע הממשק הבהיר",
+  "appearanceNormalOnly": "חל על הממשק הרגיל; האירועים שומרים על הצבעים שלהם.",
+  "appearanceRed": "אדום",
+  "appearanceGreen": "ירוק",
+  "appearanceBlue": "כחול",
+  "appearanceInvalidColor": "לבן ושחור אינם מותרים.",
+  "appearanceApply": "החל",
+  "appearanceButton": "כפתור {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ילדים טובים",
+  "christmasNaughtyTeam": "ילדים שובבים"
 }

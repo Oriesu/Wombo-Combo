@@ -563,5 +563,26 @@
   "achievementTitle_impostor_role_master": "Maister da tut las rollas",
   "achievementDescription_impostor_role_master": "Gudogna en Impostur cun il medem giugader sco civil, impostur ed agent infiltrà.",
   "achievementTitle_filthy_rich": "Ritgamain bainstant",
-  "achievementDescription_filthy_rich": "Rimna 1 000 puncts sin tes conto."
+  "achievementDescription_filthy_rich": "Rimna 1 000 puncts sin tes conto.",
+  "manageTeam": "Administrar l’equipa",
+  "appearanceTitle": "Apparientscha",
+  "appearanceEventInterface": "Interfatscha d’occurrenzas",
+  "appearanceDarkMode": "Modus stgir",
+  "appearanceLightColor": "Colur da l’interfatscha clera",
+  "appearanceNormalOnly": "Vala per l’interfatscha normala; las occurrenzas mantegnan lur colurs.",
+  "appearanceRed": "Cotschen",
+  "appearanceGreen": "Verd",
+  "appearanceBlue": "Blau",
+  "appearanceInvalidColor": "Alv e nair n’èn betg permess.",
+  "appearanceApply": "Applitgar",
+  "appearanceButton": "Buttun {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Uffants bravs",
+  "christmasNaughtyTeam": "Uffants malobedaivels"
 }

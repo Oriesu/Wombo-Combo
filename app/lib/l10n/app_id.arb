@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Ahli Semua Peran",
   "achievementDescription_impostor_role_master": "Menangkan Impostor dengan pemain yang sama sebagai warga sipil, penipu, dan penyusup.",
   "achievementTitle_filthy_rich": "Tajir melintir",
-  "achievementDescription_filthy_rich": "Kumpulkan saldo 1.000 poin sekaligus."
+  "achievementDescription_filthy_rich": "Kumpulkan saldo 1.000 poin sekaligus.",
+  "manageTeam": "Kelola tim",
+  "appearanceTitle": "Tampilan",
+  "appearanceEventInterface": "Antarmuka acara",
+  "appearanceDarkMode": "Mode gelap",
+  "appearanceLightColor": "Warna antarmuka terang",
+  "appearanceNormalOnly": "Berlaku untuk antarmuka normal; acara mempertahankan warnanya.",
+  "appearanceRed": "Merah",
+  "appearanceGreen": "Hijau",
+  "appearanceBlue": "Biru",
+  "appearanceInvalidColor": "Putih dan hitam tidak diizinkan.",
+  "appearanceApply": "Terapkan",
+  "appearanceButton": "Tombol {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Anak baik",
+  "christmasNaughtyTeam": "Anak nakal"
 }

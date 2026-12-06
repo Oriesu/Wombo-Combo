@@ -536,5 +536,26 @@
   "impostorTextTapToReveal": "Epoko reikuaauka hag̃ua",
   "supportLicenses": "Wombo Combo rehegua",
   "drinkingRules": "Regla vevída je’urã",
-  "losingTeamDrinks": "Aty operdéva hoy’u"
+  "losingTeamDrinks": "Aty operdéva hoy’u",
+  "manageTeam": "Emoakã aty",
+  "appearanceTitle": "Jehecha",
+  "appearanceEventInterface": "Arete rehegua jehecha",
+  "appearanceDarkMode": "Modo pytũ",
+  "appearanceLightColor": "Jehecha hesakãva sa'y",
+  "appearanceNormalOnly": "Ojepuru jehecha jepiveguápe; aretekuéra oguereko gueteri isa'y.",
+  "appearanceRed": "Pytã",
+  "appearanceGreen": "Hovyũ",
+  "appearanceBlue": "Hovy",
+  "appearanceInvalidColor": "Morotĩ ha hũ ndaikatúi ojepuru.",
+  "appearanceApply": "Eipuru",
+  "appearanceButton": "Votõ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Mitã porã",
+  "christmasNaughtyTeam": "Mitã akãhatã"
 }

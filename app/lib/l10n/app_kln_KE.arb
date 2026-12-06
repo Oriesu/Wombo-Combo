@@ -452,5 +452,26 @@
   "impostorTextHideBeforePass": "Ker karat, gon simoit.",
   "supportLicenses": "Ng’alek che bo Wombo Combo",
   "drinkingRules": "Ng’alekab yee",
-  "losingTeamDrinks": "Tibisiet ne kibiir yee"
+  "losingTeamDrinks": "Tibisiet ne kibiir yee",
+  "manageTeam": "Chob tibit",
+  "appearanceTitle": "Togonet",
+  "appearanceEventInterface": "Komosietab tuguk che kigase",
+  "appearanceDarkMode": "Komosiet ne motet",
+  "appearanceLightColor": "Kalait nebo komosiet ne lel",
+  "appearanceNormalOnly": "Kigase en komosiet ne kawaida; tuguk che kigase korib kalaitikwak.",
+  "appearanceRed": "Pirir",
+  "appearanceGreen": "Nyalil",
+  "appearanceBlue": "Buluu",
+  "appearanceInvalidColor": "Ma kimuch keitokisien kalait ne lel ak ne tui.",
+  "appearanceApply": "Itokisien",
+  "appearanceButton": "Kitutiet {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Lakok che mie",
+  "christmasNaughtyTeam": "Lakok che ya"
 }

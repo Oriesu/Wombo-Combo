@@ -560,5 +560,26 @@
   "supportLicenses": "Dwar Wombo Combo",
   "frikiQuestionPenalty": "Min jeħel jew jirrepeti jispiċċa t-tazza.",
   "drinkingRules": "Regoli tax-xorb",
-  "losingTeamDrinks": "It-tim li jitlef jixrob"
+  "losingTeamDrinks": "It-tim li jitlef jixrob",
+  "manageTeam": "Immaniġġja t-tim",
+  "appearanceTitle": "Dehra",
+  "appearanceEventInterface": "Interfaċċa tal-avvenimenti",
+  "appearanceDarkMode": "Modalità skura",
+  "appearanceLightColor": "Kulur tal-interfaċċa ċara",
+  "appearanceNormalOnly": "Japplika għall-interfaċċa normali; l-avvenimenti jżommu l-kuluri tagħhom.",
+  "appearanceRed": "Aħmar",
+  "appearanceGreen": "Aħdar",
+  "appearanceBlue": "Blu",
+  "appearanceInvalidColor": "L-abjad u l-iswed mhumiex permessi.",
+  "appearanceApply": "Applika",
+  "appearanceButton": "Buttuna {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Tfal bravi",
+  "christmasNaughtyTeam": "Tfal imqarbin"
 }

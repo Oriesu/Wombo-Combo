@@ -560,5 +560,26 @@
   "supportLicenses": "Um Wombo Combo",
   "frikiQuestionPenalty": "Tann, sum ikki kemur í tankar um fleiri ella endurtekur seg, tømir glasið",
   "drinkingRules": "Drekkireglur",
-  "losingTeamDrinks": "Liðið, sum tapir, drekkur"
+  "losingTeamDrinks": "Liðið, sum tapir, drekkur",
+  "manageTeam": "Umsit lið",
+  "appearanceTitle": "Útsjónd",
+  "appearanceEventInterface": "Tiltaksmarkamót",
+  "appearanceDarkMode": "Myrkur hamur",
+  "appearanceLightColor": "Litur á ljósum markamóti",
+  "appearanceNormalOnly": "Geldur vanliga markamótið; tiltøk varðveita sínar litir.",
+  "appearanceRed": "Reytt",
+  "appearanceGreen": "Grønt",
+  "appearanceBlue": "Blátt",
+  "appearanceInvalidColor": "Hvítt og svart eru ikki loyvd.",
+  "appearanceApply": "Nýt",
+  "appearanceButton": "Knøttur {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Fitt børn",
+  "christmasNaughtyTeam": "Óskikkilig børn"
 }

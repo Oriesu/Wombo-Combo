@@ -568,5 +568,26 @@
   "achievementTitle_impostor_role_master": "Meester van alle rollen",
   "achievementDescription_impostor_role_master": "Win in Impostor met dezelfde speler als burger, bedrieger en infiltrant.",
   "achievementTitle_filthy_rich": "Stinkend rijk",
-  "achievementDescription_filthy_rich": "Spaar een saldo van 1.000 punten bij elkaar."
+  "achievementDescription_filthy_rich": "Spaar een saldo van 1.000 punten bij elkaar.",
+  "manageTeam": "Team beheren",
+  "appearanceTitle": "Uiterlijk",
+  "appearanceEventInterface": "Evenementinterface",
+  "appearanceDarkMode": "Donkere modus",
+  "appearanceLightColor": "Kleur van de lichte interface",
+  "appearanceNormalOnly": "Geldt voor de normale interface; evenementen behouden hun kleuren.",
+  "appearanceRed": "Rood",
+  "appearanceGreen": "Groen",
+  "appearanceBlue": "Blauw",
+  "appearanceInvalidColor": "Wit en zwart zijn niet toegestaan.",
+  "appearanceApply": "Toepassen",
+  "appearanceButton": "Knop {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Brave kinderen",
+  "christmasNaughtyTeam": "Stoute kinderen"
 }

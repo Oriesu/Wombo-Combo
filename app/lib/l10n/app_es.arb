@@ -609,5 +609,26 @@
   "rewardShop_bunny": "Conejo de Pascua",
   "rewardShop_bowling": "Bolo",
   "rewardShop_dart": "Dardo",
-  "rewardShop_billiards": "Bola de billar"
+  "rewardShop_billiards": "Bola de billar",
+  "manageTeam": "Gestionar equipo",
+  "appearanceTitle": "Apariencia",
+  "appearanceEventInterface": "Interfaz de evento",
+  "appearanceDarkMode": "Interfaz de modo oscuro",
+  "appearanceLightColor": "Color de la interfaz clara",
+  "appearanceNormalOnly": "Se aplica a la interfaz normal; los eventos conservan sus colores.",
+  "appearanceRed": "Rojo",
+  "appearanceGreen": "Verde",
+  "appearanceBlue": "Azul",
+  "appearanceInvalidColor": "El blanco y el negro no están permitidos.",
+  "appearanceApply": "Aplicar",
+  "appearanceButton": "Botón {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Niños buenos",
+  "christmasNaughtyTeam": "Niños malos"
 }

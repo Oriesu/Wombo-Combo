@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Майстер усіх ролей",
   "achievementDescription_impostor_role_master": "У «Самозванці» переможи тим самим гравцем у ролях цивільного, самозванця й таємного агента.",
   "achievementTitle_filthy_rich": "Казково багатий",
-  "achievementDescription_filthy_rich": "Накопич на рахунку 1 000 очок."
+  "achievementDescription_filthy_rich": "Накопич на рахунку 1 000 очок.",
+  "manageTeam": "Керування командою",
+  "appearanceTitle": "Вигляд",
+  "appearanceEventInterface": "Інтерфейс подій",
+  "appearanceDarkMode": "Темний режим",
+  "appearanceLightColor": "Колір світлого інтерфейсу",
+  "appearanceNormalOnly": "Застосовується до звичайного інтерфейсу; події зберігають свої кольори.",
+  "appearanceRed": "Червоний",
+  "appearanceGreen": "Зелений",
+  "appearanceBlue": "Синій",
+  "appearanceInvalidColor": "Білий і чорний кольори не дозволені.",
+  "appearanceApply": "Застосувати",
+  "appearanceButton": "Кнопка {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Слухняні діти",
+  "christmasNaughtyTeam": "Неслухняні діти"
 }

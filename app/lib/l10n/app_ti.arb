@@ -552,5 +552,26 @@
   "supportLicenses": "ብዛዕባ Wombo Combo",
   "frikiQuestionPenalty": "መልሲ ዝሰኣነ ወይ ዝደገመ መስተኡ ይወድእ",
   "drinkingRules": "ሕግታት ምስታይ መስተ",
-  "losingTeamDrinks": "ዝተሳዕረት ጋንታ ትሰቲ"
+  "losingTeamDrinks": "ዝተሳዕረት ጋንታ ትሰቲ",
+  "manageTeam": "ጋንታ ኣመሓድር",
+  "appearanceTitle": "ትርኢት",
+  "appearanceEventInterface": "ገጽ ፍጻመታት",
+  "appearanceDarkMode": "ጸልማት ሞድ",
+  "appearanceLightColor": "ሕብሪ ብሩህ ገጽ",
+  "appearanceNormalOnly": "ንመደበኛ ገጽ ይምልከት፤ ፍጻመታት ሕብሮም ይሕልዉ።",
+  "appearanceRed": "ቀይሕ",
+  "appearanceGreen": "ቀጠልያ",
+  "appearanceBlue": "ሰማያዊ",
+  "appearanceInvalidColor": "ጻዕዳን ጸሊምን ኣይፍቀዱን።",
+  "appearanceApply": "ተግብር",
+  "appearanceButton": "መልጎም {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ጽቡቓት ቆልዑ",
+  "christmasNaughtyTeam": "ዘይእዘዙ ቆልዑ"
 }

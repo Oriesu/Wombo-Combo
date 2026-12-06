@@ -559,5 +559,26 @@
   "achievementEasterEgg": "Skriveno uskršnje jaje",
   "supportLicenses": "O igri Wombo Combo",
   "drinkingRules": "Pravila za piće",
-  "losingTeamDrinks": "Ekipa koja izgubi pije"
+  "losingTeamDrinks": "Ekipa koja izgubi pije",
+  "manageTeam": "Upravljaj ekipom",
+  "appearanceTitle": "Izgled",
+  "appearanceEventInterface": "Sučelje događaja",
+  "appearanceDarkMode": "Tamni način",
+  "appearanceLightColor": "Boja svijetlog sučelja",
+  "appearanceNormalOnly": "Primjenjuje se na uobičajeno sučelje; događaji zadržavaju svoje boje.",
+  "appearanceRed": "Crvena",
+  "appearanceGreen": "Zelena",
+  "appearanceBlue": "Plava",
+  "appearanceInvalidColor": "Bijela i crna nisu dozvoljene.",
+  "appearanceApply": "Primijeni",
+  "appearanceButton": "Dugme {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Dobra djeca",
+  "christmasNaughtyTeam": "Nestašna djeca"
 }

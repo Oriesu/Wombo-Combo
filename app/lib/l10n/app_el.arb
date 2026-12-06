@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Δάσκαλος όλων των ρόλων",
   "achievementDescription_impostor_role_master": "Στον Απατεώνα, κέρδισε με τον ίδιο παίκτη ως πολίτης, απατεώνας και μυστικός πράκτορας.",
   "achievementTitle_filthy_rich": "Ζάπλουτος",
-  "achievementDescription_filthy_rich": "Συγκέντρωσε 1.000 πόντους στο υπόλοιπό σου."
+  "achievementDescription_filthy_rich": "Συγκέντρωσε 1.000 πόντους στο υπόλοιπό σου.",
+  "manageTeam": "Διαχείριση ομάδας",
+  "appearanceTitle": "Εμφάνιση",
+  "appearanceEventInterface": "Διεπαφή εκδηλώσεων",
+  "appearanceDarkMode": "Σκοτεινή λειτουργία",
+  "appearanceLightColor": "Χρώμα φωτεινής διεπαφής",
+  "appearanceNormalOnly": "Εφαρμόζεται στην κανονική διεπαφή· οι εκδηλώσεις διατηρούν τα χρώματά τους.",
+  "appearanceRed": "Κόκκινο",
+  "appearanceGreen": "Πράσινο",
+  "appearanceBlue": "Μπλε",
+  "appearanceInvalidColor": "Δεν επιτρέπονται το λευκό και το μαύρο.",
+  "appearanceApply": "Εφαρμογή",
+  "appearanceButton": "Κουμπί {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Καλά παιδιά",
+  "christmasNaughtyTeam": "Άτακτα παιδιά"
 }

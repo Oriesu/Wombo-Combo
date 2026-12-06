@@ -559,5 +559,26 @@
   "supportLicenses": "Wombo Comboৰ বিষয়ে",
   "frikiQuestionPenalty": "যিয়ে নতুন নাম ক'ব নোৱাৰে বা পুনৰায় কয়, নিজৰ গিলাচ শেষ কৰিব",
   "drinkingRules": "সুৰাপানৰ নিয়ম",
-  "losingTeamDrinks": "পৰাজিত দলটোৱে পান কৰে"
+  "losingTeamDrinks": "পৰাজিত দলটোৱে পান কৰে",
+  "manageTeam": "দল পৰিচালনা কৰক",
+  "appearanceTitle": "ৰূপ",
+  "appearanceEventInterface": "অনুষ্ঠানৰ আন্তঃপৃষ্ঠ",
+  "appearanceDarkMode": "ডাৰ্ক মোড",
+  "appearanceLightColor": "পোহৰ আন্তঃপৃষ্ঠৰ ৰং",
+  "appearanceNormalOnly": "সাধাৰণ আন্তঃপৃষ্ঠত প্ৰযোজ্য; অনুষ্ঠানৰ ৰং অপৰিৱৰ্তিত থাকে।",
+  "appearanceRed": "ৰঙা",
+  "appearanceGreen": "সেউজীয়া",
+  "appearanceBlue": "নীলা",
+  "appearanceInvalidColor": "বগা আৰু ক'লা ৰং অনুমোদিত নহয়।",
+  "appearanceApply": "প্ৰয়োগ কৰক",
+  "appearanceButton": "বুটাম {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ভাল ল’ৰা-ছোৱালী",
+  "christmasNaughtyTeam": "দুষ্ট ল’ৰা-ছোৱালী"
 }

@@ -569,5 +569,26 @@
   "achievementTitle_impostor_role_master": "எல்லாப் பாத்திரங்களிலும் வல்லவர்",
   "achievementDescription_impostor_role_master": "இம்போஸ்டரில் ஒரே வீரராகக் குடிமகன், போலி நபர், ஊடுருவலாளர் ஆகிய மூன்று பாத்திரங்களிலும் வெல்லுங்கள்.",
   "achievementTitle_filthy_rich": "பெரும் பணக்காரர்",
-  "achievementDescription_filthy_rich": "ஒரே நேரத்தில் 1,000 புள்ளிகளைச் சேமிக்கவும்."
+  "achievementDescription_filthy_rich": "ஒரே நேரத்தில் 1,000 புள்ளிகளைச் சேமிக்கவும்.",
+  "manageTeam": "அணியை நிர்வகி",
+  "appearanceTitle": "தோற்றம்",
+  "appearanceEventInterface": "நிகழ்வு இடைமுகம்",
+  "appearanceDarkMode": "இருண்ட பயன்முறை",
+  "appearanceLightColor": "வெளிர் இடைமுகத்தின் நிறம்",
+  "appearanceNormalOnly": "வழக்கமான இடைமுகத்திற்குப் பொருந்தும்; நிகழ்வுகளின் நிறங்கள் மாறாது.",
+  "appearanceRed": "சிவப்பு",
+  "appearanceGreen": "பச்சை",
+  "appearanceBlue": "நீலம்",
+  "appearanceInvalidColor": "வெள்ளை மற்றும் கருப்பு அனுமதிக்கப்படாது.",
+  "appearanceApply": "பயன்படுத்து",
+  "appearanceButton": "பொத்தான் {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "நல்ல குழந்தைகள்",
+  "christmasNaughtyTeam": "குறும்புக் குழந்தைகள்"
 }

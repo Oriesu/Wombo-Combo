@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Dalubhasa sa lahat ng papel",
   "achievementDescription_impostor_role_master": "Manalo sa Impostor bilang sibilyan, impostor at infiltrator gamit ang iisang manlalaro.",
   "achievementTitle_filthy_rich": "Sobrang yaman",
-  "achievementDescription_filthy_rich": "Mag-ipon ng 1,000 puntos sa iyong balanse."
+  "achievementDescription_filthy_rich": "Mag-ipon ng 1,000 puntos sa iyong balanse.",
+  "manageTeam": "Pamahalaan ang koponan",
+  "appearanceTitle": "Hitsura",
+  "appearanceEventInterface": "Interface ng kaganapan",
+  "appearanceDarkMode": "Madilim na mode",
+  "appearanceLightColor": "Kulay ng maliwanag na interface",
+  "appearanceNormalOnly": "Para sa normal na interface; mananatili ang mga kulay ng kaganapan.",
+  "appearanceRed": "Pula",
+  "appearanceGreen": "Berde",
+  "appearanceBlue": "Asul",
+  "appearanceInvalidColor": "Hindi pinapayagan ang puti at itim.",
+  "appearanceApply": "Ilapat",
+  "appearanceButton": "Pindutan {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Mababait na bata",
+  "christmasNaughtyTeam": "Makukulit na bata"
 }

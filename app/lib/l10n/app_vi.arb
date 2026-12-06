@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Bậc thầy mọi vai trò",
   "achievementDescription_impostor_role_master": "Trong Kẻ giả mạo, thắng bằng cùng một người chơi ở cả ba vai dân thường, kẻ giả mạo và người trà trộn.",
   "achievementTitle_filthy_rich": "Giàu nứt đố đổ vách",
-  "achievementDescription_filthy_rich": "Tích đủ 1.000 điểm trong số dư."
+  "achievementDescription_filthy_rich": "Tích đủ 1.000 điểm trong số dư.",
+  "manageTeam": "Quản lý đội",
+  "appearanceTitle": "Giao diện",
+  "appearanceEventInterface": "Giao diện sự kiện",
+  "appearanceDarkMode": "Chế độ tối",
+  "appearanceLightColor": "Màu giao diện sáng",
+  "appearanceNormalOnly": "Áp dụng cho giao diện thông thường; các sự kiện giữ nguyên màu sắc riêng.",
+  "appearanceRed": "Đỏ",
+  "appearanceGreen": "Xanh lá",
+  "appearanceBlue": "Xanh dương",
+  "appearanceInvalidColor": "Không được chọn màu trắng hoặc đen.",
+  "appearanceApply": "Áp dụng",
+  "appearanceButton": "Nút {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Trẻ ngoan",
+  "christmasNaughtyTeam": "Trẻ hư"
 }

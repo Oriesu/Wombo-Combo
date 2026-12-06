@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "सर्व भूमिकांचा मास्टर",
   "achievementDescription_impostor_role_master": "इम्पोस्टरमध्ये एकाच खेळाडूने नागरिक, तोतया आणि घुसखोर या तिन्ही भूमिकांत विजय मिळवा.",
   "achievementTitle_filthy_rich": "गडगंज श्रीमंत",
-  "achievementDescription_filthy_rich": "एकाच वेळी १,००० गुण शिल्लक साठवा."
+  "achievementDescription_filthy_rich": "एकाच वेळी १,००० गुण शिल्लक साठवा.",
+  "manageTeam": "संघ व्यवस्थापित करा",
+  "appearanceTitle": "स्वरूप",
+  "appearanceEventInterface": "इव्हेंट इंटरफेस",
+  "appearanceDarkMode": "डार्क मोड",
+  "appearanceLightColor": "लाइट इंटरफेसचा रंग",
+  "appearanceNormalOnly": "सामान्य इंटरफेसला लागू होते; इव्हेंटचे रंग कायम राहतात.",
+  "appearanceRed": "लाल",
+  "appearanceGreen": "हिरवा",
+  "appearanceBlue": "निळा",
+  "appearanceInvalidColor": "पांढरा आणि काळा रंग अनुमत नाहीत.",
+  "appearanceApply": "लागू करा",
+  "appearanceButton": "बटण {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "चांगली मुले",
+  "christmasNaughtyTeam": "खोडकर मुले"
 }

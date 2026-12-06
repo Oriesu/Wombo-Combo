@@ -559,5 +559,26 @@
   "supportLicenses": "Nípa Wombo Combo",
   "frikiQuestionPenalty": "Ẹnikẹ́ni tí kò bá rí ọ̀kan sọ tàbí tó tún ọ̀kan sọ gbọ́dọ̀ mu ohun mímu rẹ tán",
   "drinkingRules": "Àwọn òfin mímu ọtí",
-  "losingTeamDrinks": "Ẹgbẹ́ tó pàdánù yóò mu"
+  "losingTeamDrinks": "Ẹgbẹ́ tó pàdánù yóò mu",
+  "manageTeam": "Ṣàkóso ẹgbẹ́",
+  "appearanceTitle": "Ìrísí",
+  "appearanceEventInterface": "Ojú ìbánisọ̀rọ̀ ayẹyẹ",
+  "appearanceDarkMode": "Ipò òkùnkùn",
+  "appearanceLightColor": "Àwọ̀ ojú ìbánisọ̀rọ̀ ìmọ́lẹ̀",
+  "appearanceNormalOnly": "Ó kan ojú ìbánisọ̀rọ̀ déédéé; àwọn ayẹyẹ pa àwọ̀ tiwọn mọ́.",
+  "appearanceRed": "Pupa",
+  "appearanceGreen": "Àwọ̀ ewé",
+  "appearanceBlue": "Búlúù",
+  "appearanceInvalidColor": "A kò gba funfun àti dúdú láàyè.",
+  "appearanceApply": "Mú ṣiṣẹ́",
+  "appearanceButton": "Bọ́tìnì {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Àwọn ọmọ rere",
+  "christmasNaughtyTeam": "Àwọn ọmọ alágídí"
 }

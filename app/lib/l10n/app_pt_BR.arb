@@ -76,5 +76,26 @@
   "achievementTitle_minigame_explorer": "Explorador de minijogos",
   "achievementDescription_minigame_explorer": "Jogue os 13 minijogos pela galeria.",
   "achievementTitle_impostor_role_master": "Mestre de todos os papéis",
-  "achievementDescription_impostor_role_master": "Em Impostor, vença com o mesmo jogador como civil, impostor e infiltrado."
+  "achievementDescription_impostor_role_master": "Em Impostor, vença com o mesmo jogador como civil, impostor e infiltrado.",
+  "manageTeam": "Gerenciar equipe",
+  "appearanceTitle": "Aparência",
+  "appearanceEventInterface": "Interface de eventos",
+  "appearanceDarkMode": "Modo escuro",
+  "appearanceLightColor": "Cor da interface clara",
+  "appearanceNormalOnly": "Aplica-se à interface normal; os eventos mantêm suas cores.",
+  "appearanceRed": "Vermelho",
+  "appearanceGreen": "Verde",
+  "appearanceBlue": "Azul",
+  "appearanceInvalidColor": "Branco e preto não são permitidos.",
+  "appearanceApply": "Aplicar",
+  "appearanceButton": "Botão {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Crianças boazinhas",
+  "christmasNaughtyTeam": "Crianças travessas"
 }

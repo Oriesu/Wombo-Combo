@@ -565,5 +565,26 @@
   "achievementTitle_impostor_role_master": "Բոլոր դերերի վարպետ",
   "achievementDescription_impostor_role_master": "«Ինքնակոչ» խաղում նույն խաղացողով հաղթիր քաղաքացու, ինքնակոչի և ներթափանցողի դերերում։",
   "achievementTitle_filthy_rich": "Անհավատալիորեն հարուստ",
-  "achievementDescription_filthy_rich": "Միաժամանակ կուտակիր 1 000 միավոր։"
+  "achievementDescription_filthy_rich": "Միաժամանակ կուտակիր 1 000 միավոր։",
+  "manageTeam": "Կառավարել թիմը",
+  "appearanceTitle": "Տեսք",
+  "appearanceEventInterface": "Միջոցառումների միջերես",
+  "appearanceDarkMode": "Մուգ ռեժիմ",
+  "appearanceLightColor": "Բաց միջերեսի գույնը",
+  "appearanceNormalOnly": "Կիրառվում է սովորական միջերեսին. միջոցառումները պահպանում են իրենց գույները։",
+  "appearanceRed": "Կարմիր",
+  "appearanceGreen": "Կանաչ",
+  "appearanceBlue": "Կապույտ",
+  "appearanceInvalidColor": "Սպիտակն ու սևը թույլատրված չեն։",
+  "appearanceApply": "Կիրառել",
+  "appearanceButton": "Կոճակ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Լավ երեխաներ",
+  "christmasNaughtyTeam": "Չարաճճի երեխաներ"
 }

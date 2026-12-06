@@ -559,5 +559,26 @@
   "achievementEasterEgg": "Gøymt påskeegg",
   "supportLicenses": "Om Wombo Combo",
   "drinkingRules": "Drikkereglar",
-  "losingTeamDrinks": "Laget som taper, drikk"
+  "losingTeamDrinks": "Laget som taper, drikk",
+  "manageTeam": "Administrer lag",
+  "appearanceTitle": "Utsjånad",
+  "appearanceEventInterface": "Hendingsgrensesnitt",
+  "appearanceDarkMode": "Mørk modus",
+  "appearanceLightColor": "Farge på lyst grensesnitt",
+  "appearanceNormalOnly": "Gjeld det vanlege grensesnittet; hendingar beheld fargane sine.",
+  "appearanceRed": "Raud",
+  "appearanceGreen": "Grøn",
+  "appearanceBlue": "Blå",
+  "appearanceInvalidColor": "Kvitt og svart er ikkje tillate.",
+  "appearanceApply": "Bruk",
+  "appearanceButton": "Knapp {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Snille barn",
+  "christmasNaughtyTeam": "Slemme barn"
 }

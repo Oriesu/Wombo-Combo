@@ -560,5 +560,26 @@
   "frikiQuestionPenalty_sd_IN": "जो नवें सांगूंक शकना वा repeat करता, ताणें आपलो ग्लास सोंपोवचो",
   "frikiQuestionPenalty_sd_PK": "جنهن کي نئون جواب نه سُجهي يا جواب ورجائي، پنهنجو ڊرنڪ ختم ڪري",
   "drinkingRules": "شراب پيئڻ جا قاعدا",
-  "losingTeamDrinks": "هارائيندڙ ٽيم پيئي ٿي"
+  "losingTeamDrinks": "هارائيندڙ ٽيم پيئي ٿي",
+  "manageTeam": "ٽيم سنڀاليو",
+  "appearanceTitle": "ڏيک",
+  "appearanceEventInterface": "ايونٽ انٽرفيس",
+  "appearanceDarkMode": "اونداهو موڊ",
+  "appearanceLightColor": "هلڪي انٽرفيس جو رنگ",
+  "appearanceNormalOnly": "عام انٽرفيس تي لاڳو ٿئي ٿو؛ ايونٽ پنهنجا رنگ برقرار رکن ٿا.",
+  "appearanceRed": "ڳاڙهو",
+  "appearanceGreen": "سائو",
+  "appearanceBlue": "نيرو",
+  "appearanceInvalidColor": "اڇو ۽ ڪارو رنگ جي اجازت ناهي.",
+  "appearanceApply": "لاڳو ڪريو",
+  "appearanceButton": "بٽڻ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "سٺا ٻار",
+  "christmasNaughtyTeam": "شرارتي ٻار"
 }

@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Maestrul tuturor rolurilor",
   "achievementDescription_impostor_role_master": "În Impostor, câștigă cu același jucător ca civil, impostor și infiltrat.",
   "achievementTitle_filthy_rich": "Putred de bogat",
-  "achievementDescription_filthy_rich": "Strânge un sold de 1.000 de puncte."
+  "achievementDescription_filthy_rich": "Strânge un sold de 1.000 de puncte.",
+  "manageTeam": "Gestionează echipa",
+  "appearanceTitle": "Aspect",
+  "appearanceEventInterface": "Interfața evenimentelor",
+  "appearanceDarkMode": "Mod întunecat",
+  "appearanceLightColor": "Culoarea interfeței luminoase",
+  "appearanceNormalOnly": "Se aplică interfeței normale; evenimentele își păstrează culorile.",
+  "appearanceRed": "Roșu",
+  "appearanceGreen": "Verde",
+  "appearanceBlue": "Albastru",
+  "appearanceInvalidColor": "Albul și negrul nu sunt permise.",
+  "appearanceApply": "Aplică",
+  "appearanceButton": "Butonul {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Copii cuminți",
+  "christmasNaughtyTeam": "Copii neastâmpărați"
 }

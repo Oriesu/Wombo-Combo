@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Мајстор на сите улоги",
   "achievementDescription_impostor_role_master": "Во „Измамник“ победи со истиот играч како цивил, измамник и таен агент.",
   "achievementTitle_filthy_rich": "Баснословно богат",
-  "achievementDescription_filthy_rich": "Собери 1.000 поени на сметката."
+  "achievementDescription_filthy_rich": "Собери 1.000 поени на сметката.",
+  "manageTeam": "Управувај со тимот",
+  "appearanceTitle": "Изглед",
+  "appearanceEventInterface": "Интерфејс за настани",
+  "appearanceDarkMode": "Темниот режим",
+  "appearanceLightColor": "Боја на светлиот интерфејс",
+  "appearanceNormalOnly": "Се применува на нормалниот интерфејс; настаните ги задржуваат своите бои.",
+  "appearanceRed": "Црвена",
+  "appearanceGreen": "Зелена",
+  "appearanceBlue": "Сина",
+  "appearanceInvalidColor": "Белата и црната боја не се дозволени.",
+  "appearanceApply": "Примени",
+  "appearanceButton": "Копче {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Добри деца",
+  "christmasNaughtyTeam": "Палави деца"
 }

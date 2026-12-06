@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Maestro di tutti i ruoli",
   "achievementDescription_impostor_role_master": "In Impostore, vinci con lo stesso giocatore nei ruoli di civile, impostore e infiltrato.",
   "achievementTitle_filthy_rich": "Schifosamente ricco",
-  "achievementDescription_filthy_rich": "Raggiungi un saldo di 1.000 punti."
+  "achievementDescription_filthy_rich": "Raggiungi un saldo di 1.000 punti.",
+  "manageTeam": "Gestisci squadra",
+  "appearanceTitle": "Aspetto",
+  "appearanceEventInterface": "Interfaccia eventi",
+  "appearanceDarkMode": "Modalità scura",
+  "appearanceLightColor": "Colore dell’interfaccia chiara",
+  "appearanceNormalOnly": "Si applica all’interfaccia normale; gli eventi mantengono i loro colori.",
+  "appearanceRed": "Rosso",
+  "appearanceGreen": "Verde",
+  "appearanceBlue": "Blu",
+  "appearanceInvalidColor": "Il bianco e il nero non sono consentiti.",
+  "appearanceApply": "Applica",
+  "appearanceButton": "Pulsante {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Bambini buoni",
+  "christmasNaughtyTeam": "Bambini cattivi"
 }

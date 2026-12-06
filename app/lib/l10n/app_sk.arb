@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Majster všetkých rolí",
   "achievementDescription_impostor_role_master": "V hre Podvodník vyhraj s tým istým hráčom ako civilista, podvodník aj infiltrátor.",
   "achievementTitle_filthy_rich": "Nechutne bohatý",
-  "achievementDescription_filthy_rich": "Maj na účte naraz 1 000 bodov."
+  "achievementDescription_filthy_rich": "Maj na účte naraz 1 000 bodov.",
+  "manageTeam": "Spravovať tím",
+  "appearanceTitle": "Vzhľad",
+  "appearanceEventInterface": "Rozhranie udalostí",
+  "appearanceDarkMode": "Tmavý režim",
+  "appearanceLightColor": "Farba svetlého rozhrania",
+  "appearanceNormalOnly": "Platí pre bežné rozhranie; udalosti si zachovávajú svoje farby.",
+  "appearanceRed": "Červená",
+  "appearanceGreen": "Zelená",
+  "appearanceBlue": "Modrá",
+  "appearanceInvalidColor": "Biela a čierna nie sú povolené.",
+  "appearanceApply": "Použiť",
+  "appearanceButton": "Tlačidlo {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Poslušné deti",
+  "christmasNaughtyTeam": "Neposlušné deti"
 }

@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Mjeshtër i të gjitha roleve",
   "achievementDescription_impostor_role_master": "Në Impostor fito me të njëjtin lojtar si civil, mashtrues dhe i infiltruar.",
   "achievementTitle_filthy_rich": "Pasanik përrallor",
-  "achievementDescription_filthy_rich": "Grumbullo 1 000 pikë në llogari."
+  "achievementDescription_filthy_rich": "Grumbullo 1 000 pikë në llogari.",
+  "manageTeam": "Menaxho ekipin",
+  "appearanceTitle": "Pamja",
+  "appearanceEventInterface": "Ndërfaqja e ngjarjeve",
+  "appearanceDarkMode": "Modaliteti i errët",
+  "appearanceLightColor": "Ngjyra e ndërfaqes së çelët",
+  "appearanceNormalOnly": "Zbatohet në ndërfaqen normale; ngjarjet ruajnë ngjyrat e tyre.",
+  "appearanceRed": "E kuqe",
+  "appearanceGreen": "E gjelbër",
+  "appearanceBlue": "Blu",
+  "appearanceInvalidColor": "E bardha dhe e zeza nuk lejohen.",
+  "appearanceApply": "Zbato",
+  "appearanceButton": "Butoni {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Fëmijët e mirë",
+  "christmasNaughtyTeam": "Fëmijët e prapë"
 }

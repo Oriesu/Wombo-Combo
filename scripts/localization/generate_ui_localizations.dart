@@ -25,11 +25,12 @@ bool sameValue(Object? a, Object? b) {
 
 Arbs loadArbs(Directory root, String project) {
   final folder = Directory.fromUri(root.uri.resolve('$project/lib/l10n/'));
-  final files = folder.listSync().whereType<File>().where((file) => RegExp(r'^app_.+\.arb$').hasMatch(file.uri.pathSegments.last)).toList()
+  final files = folder.listSync().whereType<File>().where((file) => file.path.endsWith('.arb')).toList()
       ..sort((a, b) => a.path.compareTo(b.path));
   final result = <String, Map<String, Object?>>{};
   for (final file in files) {
     final name = file.uri.pathSegments.last;
+    if (!RegExp(r'^app_.+\.arb$').hasMatch(name)) throw StateError('Noncanonical ARB: $project/$name');
     final locale = name.substring(4, name.length - 4);
     final row = (jsonDecode(file.readAsStringSync()) as Map).cast<String, Object?>();
     final declared = row['@@locale'];

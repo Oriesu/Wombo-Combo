@@ -559,5 +559,26 @@
   "supportLicenses": "Game da Wombo Combo",
   "frikiQuestionPenalty": "Wanda ya kasa ko ya maimaita ya ƙarasa abin shansa",
   "drinkingRules": "Ka’idojin shan giya",
-  "losingTeamDrinks": "Ƙungiyar da ta sha kashi tana sha"
+  "losingTeamDrinks": "Ƙungiyar da ta sha kashi tana sha",
+  "manageTeam": "Gudanar da ƙungiya",
+  "appearanceTitle": "Siffa",
+  "appearanceEventInterface": "Fuskar abubuwan musamman",
+  "appearanceDarkMode": "Yanayin duhu",
+  "appearanceLightColor": "Launin fuskar haske",
+  "appearanceNormalOnly": "Ya shafi fuskar al'ada; abubuwan musamman suna riƙe launukansu.",
+  "appearanceRed": "Ja",
+  "appearanceGreen": "Kore",
+  "appearanceBlue": "Shuɗi",
+  "appearanceInvalidColor": "Ba a yarda da fari da baƙi ba.",
+  "appearanceApply": "Aiwatar",
+  "appearanceButton": "Maɓalli {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Yara nagari",
+  "christmasNaughtyTeam": "Yara masu fitina"
 }

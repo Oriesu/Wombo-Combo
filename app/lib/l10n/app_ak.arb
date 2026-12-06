@@ -537,5 +537,26 @@
   "supportLicenses": "Wombo Combo ho nsɛm",
   "frikiQuestionPenalty": "Obi a onnya bi nka anaa ɔsan ka nea wɔaka dedaw no nnom ne kuruwa no nyinaa",
   "drinkingRules": "Nsa nom ho mmara",
-  "losingTeamDrinks": "Kuw a edi nkogu no nom"
+  "losingTeamDrinks": "Kuw a edi nkogu no nom",
+  "manageTeam": "Hwɛ kuw no so",
+  "appearanceTitle": "Sɛnea ɛte",
+  "appearanceEventInterface": "Afahyɛ anim",
+  "appearanceDarkMode": "Esum tebea",
+  "appearanceLightColor": "Anim a ɛhyerɛn no ahosuo",
+  "appearanceNormalOnly": "Ɛfa anim a wɔtaa de di dwuma no ho; afahyɛ ahorow no kura wɔn ahosuo mu.",
+  "appearanceRed": "Kɔkɔɔ",
+  "appearanceGreen": "Ahabanmono",
+  "appearanceBlue": "Bruu",
+  "appearanceInvalidColor": "Wɔmma ho kwan sɛ wode fitaa ne tuntum bedi dwuma.",
+  "appearanceApply": "Fa di dwuma",
+  "appearanceButton": "Bɔtn {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Mmofra pa",
+  "christmasNaughtyTeam": "Mmofra asoɔden"
 }

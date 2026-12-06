@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Kõigi rollide meister",
   "achievementDescription_impostor_role_master": "Võida mängus Impostor sama mängijaga tsiviilisiku, petise ja salaagendina.",
   "achievementTitle_filthy_rich": "Ropult rikas",
-  "achievementDescription_filthy_rich": "Kogu oma kontole korraga 1000 punkti."
+  "achievementDescription_filthy_rich": "Kogu oma kontole korraga 1000 punkti.",
+  "manageTeam": "Halda meeskonda",
+  "appearanceTitle": "Välimus",
+  "appearanceEventInterface": "Sündmuste kujundus",
+  "appearanceDarkMode": "Tume režiim",
+  "appearanceLightColor": "Heleda kasutajaliidese värv",
+  "appearanceNormalOnly": "Kehtib tavaliidesele; sündmused säilitavad oma värvid.",
+  "appearanceRed": "Punane",
+  "appearanceGreen": "Roheline",
+  "appearanceBlue": "Sinine",
+  "appearanceInvalidColor": "Valge ja must pole lubatud.",
+  "appearanceApply": "Rakenda",
+  "appearanceButton": "Nupp {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Head lapsed",
+  "christmasNaughtyTeam": "Pahad lapsed"
 }

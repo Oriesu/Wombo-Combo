@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Majstor svih uloga",
   "achievementDescription_impostor_role_master": "U igri Varalica pobijedi s istim igračem kao civil, varalica i infiltrator.",
   "achievementTitle_filthy_rich": "Bezbrazno bogat",
-  "achievementDescription_filthy_rich": "Skupi 1000 bodova na računu."
+  "achievementDescription_filthy_rich": "Skupi 1000 bodova na računu.",
+  "manageTeam": "Upravljaj ekipom",
+  "appearanceTitle": "Izgled",
+  "appearanceEventInterface": "Sučelje događaja",
+  "appearanceDarkMode": "Tamni način rada",
+  "appearanceLightColor": "Boja svijetlog sučelja",
+  "appearanceNormalOnly": "Primjenjuje se na uobičajeno sučelje; događaji zadržavaju svoje boje.",
+  "appearanceRed": "Crvena",
+  "appearanceGreen": "Zelena",
+  "appearanceBlue": "Plava",
+  "appearanceInvalidColor": "Bijela i crna nisu dopuštene.",
+  "appearanceApply": "Primijeni",
+  "appearanceButton": "Gumb {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Dobra djeca",
+  "christmasNaughtyTeam": "Nestašna djeca"
 }

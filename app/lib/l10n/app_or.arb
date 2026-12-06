@@ -559,5 +559,26 @@
   "supportLicenses": "Wombo Combo ବିଷୟରେ",
   "frikiQuestionPenalty": "ଯିଏ ନୂଆ ଗୋଟିଏ କହିପାରିବ ନାହିଁ କିମ୍ବା ପୁଣି କହିବ, ନିଜ ଗ୍ଲାସ ଶେଷ କରିବ",
   "drinkingRules": "ମଦ ପିଇବାର ନିୟମ",
-  "losingTeamDrinks": "ହାରିଥିବା ଦଳ ପିଏ"
+  "losingTeamDrinks": "ହାରିଥିବା ଦଳ ପିଏ",
+  "manageTeam": "ଦଳ ପରିଚାଳନା କରନ୍ତୁ",
+  "appearanceTitle": "ଦୃଶ୍ୟ",
+  "appearanceEventInterface": "ଇଭେଣ୍ଟ ଇଣ୍ଟରଫେସ୍",
+  "appearanceDarkMode": "ଡାର୍କ ମୋଡ୍",
+  "appearanceLightColor": "ଲାଇଟ୍ ଇଣ୍ଟରଫେସର ରଙ୍ଗ",
+  "appearanceNormalOnly": "ସାଧାରଣ ଇଣ୍ଟରଫେସରେ ଲାଗୁ ହୁଏ; ଇଭେଣ୍ଟର ନିଜସ୍ୱ ରଙ୍ଗ ରହିଥାଏ।",
+  "appearanceRed": "ଲାଲ",
+  "appearanceGreen": "ସବୁଜ",
+  "appearanceBlue": "ନୀଳ",
+  "appearanceInvalidColor": "ଧଳା ଓ କଳା ରଙ୍ଗ ଅନୁମୋଦିତ ନୁହେଁ।",
+  "appearanceApply": "ଲାଗୁ କରନ୍ତୁ",
+  "appearanceButton": "ବଟନ୍ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ଭଲ ପିଲାମାନେ",
+  "christmasNaughtyTeam": "ଦୁଷ୍ଟ ପିଲାମାନେ"
 }

@@ -560,5 +560,26 @@
   "frikiQuestionPenalty_ps_AF": "څوک چې ونه پوهېږي یا تکرار وکړي، خپل ګیلاس دې خلاص کړي",
   "frikiQuestionPenalty_ps_PK": "څوک چې نوی ځواب ور نه کړي یا تکرار یې کړي، خپل ګیلاس دې ختم کړي.",
   "drinkingRules": "د شرابو څښلو اصول",
-  "losingTeamDrinks": "بایلونکې لوبډله څښي"
+  "losingTeamDrinks": "بایلونکې لوبډله څښي",
+  "manageTeam": "ډله اداره کړئ",
+  "appearanceTitle": "بڼه",
+  "appearanceEventInterface": "د پېښو مخ",
+  "appearanceDarkMode": "تیاره حالت",
+  "appearanceLightColor": "د روښانه مخ رنګ",
+  "appearanceNormalOnly": "پر عادي مخ پلي کېږي؛ پېښې خپل رنګونه ساتي.",
+  "appearanceRed": "سور",
+  "appearanceGreen": "شین",
+  "appearanceBlue": "آبي",
+  "appearanceInvalidColor": "سپین او تور رنګونه اجازه نه لري.",
+  "appearanceApply": "پلي کول",
+  "appearanceButton": "تڼۍ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ښه ماشومان",
+  "christmasNaughtyTeam": "شوخ ماشومان"
 }

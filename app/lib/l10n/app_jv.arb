@@ -558,5 +558,26 @@
   "achievementEasterEgg": "Endhog Paskah sing didhelikake",
   "supportLicenses": "Babagan Wombo Combo",
   "drinkingRules": "Aturan ngombé alkohol",
-  "losingTeamDrinks": "Tim sing kalah ngombe"
+  "losingTeamDrinks": "Tim sing kalah ngombe",
+  "manageTeam": "Atur tim",
+  "appearanceTitle": "Tampilan",
+  "appearanceEventInterface": "Antarmuka acara",
+  "appearanceDarkMode": "Mode peteng",
+  "appearanceLightColor": "Werna antarmuka padhang",
+  "appearanceNormalOnly": "Ditrapake ing antarmuka biasa; acara tetep nganggo wernane dhewe.",
+  "appearanceRed": "Abang",
+  "appearanceGreen": "Ijo",
+  "appearanceBlue": "Biru",
+  "appearanceInvalidColor": "Putih lan ireng ora diidini.",
+  "appearanceApply": "Terapake",
+  "appearanceButton": "Tombol {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Bocah apik",
+  "christmasNaughtyTeam": "Bocah nakal"
 }

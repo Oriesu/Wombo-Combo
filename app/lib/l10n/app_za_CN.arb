@@ -516,5 +516,26 @@
   "supportLicenses": "Gaejsiu Wombo Combo",
   "frikiQuestionPenalty_za": "Siengj mbouj ok roxnaeuz gangj doxdoengz, gwn liux boi",
   "drinkingRules": "Gvejdingh gwn laeuj",
-  "losingTeamDrinks": "Duivuj su gwn laeuj"
+  "losingTeamDrinks": "Duivuj su gwn laeuj",
+  "manageTeam": "Gvanjlij duivuj",
+  "appearanceTitle": "Yienghsag",
+  "appearanceEventInterface": "Gaiqmienh hozdung",
+  "appearanceDarkMode": "Mozsiz ndaem",
+  "appearanceLightColor": "Saek gaiqmienh rongh",
+  "appearanceNormalOnly": "Yungh youq gaiqmienh bingzciengz; hozdung vanzlij boujliuz saek bonjfaenh.",
+  "appearanceRed": "Nding",
+  "appearanceGreen": "Loeg",
+  "appearanceBlue": "Lamz",
+  "appearanceInvalidColor": "Saek hau caeuq ndaem mbouj yungh ndaej.",
+  "appearanceApply": "Yungh",
+  "appearanceButton": "Niu {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Lwgnyingz ndei",
+  "christmasNaughtyTeam": "Lwgnyingz mbouj dingq vah"
 }

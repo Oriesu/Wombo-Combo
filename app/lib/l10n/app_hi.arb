@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "हर भूमिका के माहिर",
   "achievementDescription_impostor_role_master": "इम्पोस्टर में एक ही खिलाड़ी के रूप में नागरिक, ढोंगी और घुसपैठिए की भूमिकाओं में जीतें।",
   "achievementTitle_filthy_rich": "बेशुमार दौलत",
-  "achievementDescription_filthy_rich": "एक साथ 1,000 अंक जमा करो।"
+  "achievementDescription_filthy_rich": "एक साथ 1,000 अंक जमा करो।",
+  "manageTeam": "टीम प्रबंधित करें",
+  "appearanceTitle": "दिखावट",
+  "appearanceEventInterface": "इवेंट इंटरफ़ेस",
+  "appearanceDarkMode": "डार्क मोड",
+  "appearanceLightColor": "लाइट इंटरफ़ेस का रंग",
+  "appearanceNormalOnly": "सामान्य इंटरफ़ेस पर लागू होता है; इवेंट अपने रंग बनाए रखते हैं।",
+  "appearanceRed": "लाल",
+  "appearanceGreen": "हरा",
+  "appearanceBlue": "नीला",
+  "appearanceInvalidColor": "सफ़ेद और काले रंग की अनुमति नहीं है।",
+  "appearanceApply": "लागू करें",
+  "appearanceButton": "बटन {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "अच्छे बच्चे",
+  "christmasNaughtyTeam": "शरारती बच्चे"
 }

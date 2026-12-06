@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "تمام کرداروں کا ماہر",
   "achievementDescription_impostor_role_master": "امپوسٹر میں ایک ہی کھلاڑی کے ساتھ شہری، بہروپیے اور درانداز کے کرداروں میں جیتیں۔",
   "achievementTitle_filthy_rich": "بے حد دولت مند",
-  "achievementDescription_filthy_rich": "ایک ساتھ 1,000 پوائنٹس جمع کریں۔"
+  "achievementDescription_filthy_rich": "ایک ساتھ 1,000 پوائنٹس جمع کریں۔",
+  "manageTeam": "ٹیم کا انتظام کریں",
+  "appearanceTitle": "ظاہری شکل",
+  "appearanceEventInterface": "تقریبات کا انٹرفیس",
+  "appearanceDarkMode": "ڈارک موڈ",
+  "appearanceLightColor": "لائٹ انٹرفیس کا رنگ",
+  "appearanceNormalOnly": "عام انٹرفیس پر لاگو ہوتا ہے؛ تقریبات اپنے رنگ برقرار رکھتی ہیں۔",
+  "appearanceRed": "سرخ",
+  "appearanceGreen": "سبز",
+  "appearanceBlue": "نیلا",
+  "appearanceInvalidColor": "سفید اور سیاہ رنگ کی اجازت نہیں ہے۔",
+  "appearanceApply": "لاگو کریں",
+  "appearanceButton": "بٹن {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "اچھے بچے",
+  "christmasNaughtyTeam": "شرارتی بچے"
 }

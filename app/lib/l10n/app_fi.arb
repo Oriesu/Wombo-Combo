@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Kaikkien roolien mestari",
   "achievementDescription_impostor_role_master": "Voita Impostorissa samalla pelaajalla siviilinä, huijarina ja soluttautujana.",
   "achievementTitle_filthy_rich": "Ökyrikas",
-  "achievementDescription_filthy_rich": "Kerää saldoosi 1 000 pistettä."
+  "achievementDescription_filthy_rich": "Kerää saldoosi 1 000 pistettä.",
+  "manageTeam": "Hallitse joukkuetta",
+  "appearanceTitle": "Ulkoasu",
+  "appearanceEventInterface": "Tapahtumien käyttöliittymä",
+  "appearanceDarkMode": "Tumma tila",
+  "appearanceLightColor": "Vaalean käyttöliittymän väri",
+  "appearanceNormalOnly": "Koskee tavallista käyttöliittymää; tapahtumat säilyttävät värinsä.",
+  "appearanceRed": "Punainen",
+  "appearanceGreen": "Vihreä",
+  "appearanceBlue": "Sininen",
+  "appearanceInvalidColor": "Valkoinen ja musta eivät ole sallittuja.",
+  "appearanceApply": "Käytä",
+  "appearanceButton": "Painike {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Kiltit lapset",
+  "christmasNaughtyTeam": "Tuhmat lapset"
 }

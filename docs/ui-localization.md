@@ -8,7 +8,7 @@ Interface translations use ARB catalogs and generated Dart maps. The canonical t
 
 `AppLocalizations` resolves the effective value from the generated base and override maps, taking regional inheritance and fallback priority into account. Locale order, base omissions, override keys and compatibility exceptions are defined in `scripts/localization/ui_localization_layout.json`. Metadata is stored once in the canonical ARBs.
 
-Specialized appearance and Christmas team-name catalogs have their own contracts. They follow the application localization fallback chain, with direct translation or regional inheritance; additional locale tags can inherit a base-language translation or English. Cherokee and Kalenjin appearance wording requires native-speaker validation. The specialized catalogs are covered by Flutter tests rather than the main ARB auditor.
+All interface labels, including Appearance and Christmas team names, belong in the same canonical ARB for each language or intentionally supported regional/script variant. Do not create separate ARBs or hand-maintained Dart translation tables for individual menus or label groups. Appearance and Christmas team names retain their established regional fallback aliases, with 114 direct translations and 11 canonical regional variants inheriting these labels. Additional locale tags can inherit a base-language translation or English. Cherokee and Kalenjin appearance wording requires native-speaker validation.
 
 Game prompts and Impostor vocabulary use separate JSON catalogs; see [Game localization](game-localization.md).
 
@@ -37,7 +37,7 @@ dart scripts/localization/audit_ui_localizations.dart --strict
 
 The read-only auditor compares the common ARBs with the Dart values actually used by `AppLocalizations`, including overrides, inheritance and `count` plurals. It reports missing values, mismatched text, direct-map-only keys and locales without an ARB. Strict mode fails for unresolved ARB keys or differing effective values.
 
-Specialized appearance and team-name translations must also be checked with the corresponding Flutter tests. Structural parity cannot certify idiomatic translations, grammar or cultural suitability.
+Appearance and team-name translations are included in the generated maps and the ARB auditor; their regional fallback behavior must also be checked with the corresponding Flutter tests. Structural parity cannot certify idiomatic translations, grammar or cultural suitability.
 
 ## Maintenance utilities
 

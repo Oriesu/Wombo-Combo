@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Майстор на всички роли",
   "achievementDescription_impostor_role_master": "В „Самозванец“ спечели с един и същ играч като цивилен, самозванец и внедрен агент.",
   "achievementTitle_filthy_rich": "Баснословно богат",
-  "achievementDescription_filthy_rich": "Натрупай 1000 точки в баланса си."
+  "achievementDescription_filthy_rich": "Натрупай 1000 точки в баланса си.",
+  "manageTeam": "Управление на отбора",
+  "appearanceTitle": "Външен вид",
+  "appearanceEventInterface": "Интерфейс за събития",
+  "appearanceDarkMode": "Тъмен режим",
+  "appearanceLightColor": "Цвят на светлия интерфейс",
+  "appearanceNormalOnly": "Прилага се към нормалния интерфейс; събитията запазват цветовете си.",
+  "appearanceRed": "Червено",
+  "appearanceGreen": "Зелено",
+  "appearanceBlue": "Синьо",
+  "appearanceInvalidColor": "Бялото и черното не са позволени.",
+  "appearanceApply": "Приложи",
+  "appearanceButton": "Бутон {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Послушни деца",
+  "christmasNaughtyTeam": "Непослушни деца"
 }

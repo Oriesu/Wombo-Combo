@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Visų vaidmenų meistras",
   "achievementDescription_impostor_role_master": "Žaidime „Apsišaukėlis“ su tuo pačiu žaidėju laimėk kaip civilis, apsišaukėlis ir infiltruotas agentas.",
   "achievementTitle_filthy_rich": "Pasakiškai turtingas",
-  "achievementDescription_filthy_rich": "Sukaupk 1 000 taškų savo sąskaitoje."
+  "achievementDescription_filthy_rich": "Sukaupk 1 000 taškų savo sąskaitoje.",
+  "manageTeam": "Tvarkyti komandą",
+  "appearanceTitle": "Išvaizda",
+  "appearanceEventInterface": "Renginių sąsaja",
+  "appearanceDarkMode": "Tamsusis režimas",
+  "appearanceLightColor": "Šviesiosios sąsajos spalva",
+  "appearanceNormalOnly": "Taikoma įprastai sąsajai; renginiai išlaiko savo spalvas.",
+  "appearanceRed": "Raudona",
+  "appearanceGreen": "Žalia",
+  "appearanceBlue": "Mėlyna",
+  "appearanceInvalidColor": "Balta ir juoda spalvos neleidžiamos.",
+  "appearanceApply": "Taikyti",
+  "appearanceButton": "{n} mygtukas",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Geri vaikai",
+  "christmasNaughtyTeam": "Išdykę vaikai"
 }

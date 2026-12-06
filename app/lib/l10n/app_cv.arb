@@ -536,5 +536,26 @@
   "impostorTextTapToReveal": "Уҫса пама пусӑр",
   "supportLicenses": "Wombo Combo ҫинчен",
   "drinkingRules": "Эрех ӗҫес йӗркесем",
-  "losingTeamDrinks": "Ҫӗнтерӗлнӗ команда ӗҫет"
+  "losingTeamDrinks": "Ҫӗнтерӗлнӗ команда ӗҫет",
+  "manageTeam": "Командӑна ерт",
+  "appearanceTitle": "Тӑс̧ӗ-пичӗ",
+  "appearanceEventInterface": "Уявсен интерфейсӗ",
+  "appearanceDarkMode": "Тӗттӗм режим",
+  "appearanceLightColor": "Светлӑ интерфейс тӗсӗ",
+  "appearanceNormalOnly": "Яланхи интерфейс валли; уявсем хӑйсен тӗсӗсене упраса хӑвараҫҫӗ.",
+  "appearanceRed": "Хӗрлӗ",
+  "appearanceGreen": "Симӗс",
+  "appearanceBlue": "Кӑвак",
+  "appearanceInvalidColor": "Шурӑпа хура тӗссене юрамасть.",
+  "appearanceApply": "Усӑ кур",
+  "appearanceButton": "Тӳме {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Лайӑх ачасем",
+  "christmasNaughtyTeam": "Шухӑ ачасем"
 }

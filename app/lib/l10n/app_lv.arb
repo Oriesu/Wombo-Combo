@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Visu lomu meistars",
   "achievementDescription_impostor_role_master": "Spēlē „Viltvārdis“ ar vienu un to pašu spēlētāju uzvari civiliedzīvotāja, viltvārža un slepenā aģenta lomā.",
   "achievementTitle_filthy_rich": "Pasakaini bagāts",
-  "achievementDescription_filthy_rich": "Sakrāj savā kontā 1000 punktu."
+  "achievementDescription_filthy_rich": "Sakrāj savā kontā 1000 punktu.",
+  "manageTeam": "Pārvaldīt komandu",
+  "appearanceTitle": "Izskats",
+  "appearanceEventInterface": "Notikumu saskarne",
+  "appearanceDarkMode": "Tumšais režīms",
+  "appearanceLightColor": "Gaišās saskarnes krāsa",
+  "appearanceNormalOnly": "Attiecas uz parasto saskarni; notikumi saglabā savas krāsas.",
+  "appearanceRed": "Sarkana",
+  "appearanceGreen": "Zaļa",
+  "appearanceBlue": "Zila",
+  "appearanceInvalidColor": "Baltā un melnā krāsa nav atļauta.",
+  "appearanceApply": "Lietot",
+  "appearanceButton": "{n}. poga",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Labi bērni",
+  "christmasNaughtyTeam": "Nerātni bērni"
 }

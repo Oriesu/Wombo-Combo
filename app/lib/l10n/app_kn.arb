@@ -565,5 +565,26 @@
   "achievementTitle_impostor_role_master": "ಎಲ್ಲ ಪಾತ್ರಗಳ ಪಾರಂಗತ",
   "achievementDescription_impostor_role_master": "ಇಂಪೋಸ್ಟರ್‌ನಲ್ಲಿ ಒಂದೇ ಆಟಗಾರನಾಗಿ ನಾಗರಿಕ, ವಂಚಕ ಮತ್ತು ಒಳನುಸುಳುಗಾರ ಪಾತ್ರಗಳಲ್ಲಿ ಗೆಲ್ಲಿ.",
   "achievementTitle_filthy_rich": "ಅಪಾರ ಶ್ರೀಮಂತ",
-  "achievementDescription_filthy_rich": "ಒಂದೇ ಬಾರಿಗೆ 1,000 ಅಂಕಗಳನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ."
+  "achievementDescription_filthy_rich": "ಒಂದೇ ಬಾರಿಗೆ 1,000 ಅಂಕಗಳನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ.",
+  "manageTeam": "ತಂಡವನ್ನು ನಿರ್ವಹಿಸಿ",
+  "appearanceTitle": "ಗೋಚರತೆ",
+  "appearanceEventInterface": "ಈವೆಂಟ್ ಇಂಟರ್ಫೇಸ್",
+  "appearanceDarkMode": "ಡಾರ್ಕ್ ಮೋಡ್",
+  "appearanceLightColor": "ಲೈಟ್ ಇಂಟರ್ಫೇಸ್ ಬಣ್ಣ",
+  "appearanceNormalOnly": "ಸಾಮಾನ್ಯ ಇಂಟರ್ಫೇಸ್‌ಗೆ ಅನ್ವಯಿಸುತ್ತದೆ; ಈವೆಂಟ್‌ಗಳ ಬಣ್ಣಗಳು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತವೆ.",
+  "appearanceRed": "ಕೆಂಪು",
+  "appearanceGreen": "ಹಸಿರು",
+  "appearanceBlue": "ನೀಲಿ",
+  "appearanceInvalidColor": "ಬಿಳಿ ಮತ್ತು ಕಪ್ಪು ಬಣ್ಣಗಳಿಗೆ ಅನುಮತಿ ಇಲ್ಲ.",
+  "appearanceApply": "ಅನ್ವಯಿಸಿ",
+  "appearanceButton": "ಬಟನ್ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ಒಳ್ಳೆಯ ಮಕ್ಕಳು",
+  "christmasNaughtyTeam": "ತುಂಟ ಮಕ್ಕಳು"
 }

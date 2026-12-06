@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "全役職の達人",
   "achievementDescription_impostor_role_master": "インポスターで、同じプレイヤーが市民、インポスター、潜入者の各役職で勝利しよう。",
   "achievementTitle_filthy_rich": "桁違いの大金持ち",
-  "achievementDescription_filthy_rich": "所持ポイントを1,000まで貯めよう。"
+  "achievementDescription_filthy_rich": "所持ポイントを1,000まで貯めよう。",
+  "manageTeam": "チームを管理",
+  "appearanceTitle": "外観",
+  "appearanceEventInterface": "イベント用テーマ",
+  "appearanceDarkMode": "ダークモード",
+  "appearanceLightColor": "ライトテーマの色",
+  "appearanceNormalOnly": "通常の画面に適用されます。イベントの色は変わりません。",
+  "appearanceRed": "赤",
+  "appearanceGreen": "緑",
+  "appearanceBlue": "青",
+  "appearanceInvalidColor": "白と黒は使用できません。",
+  "appearanceApply": "適用",
+  "appearanceButton": "ボタン{n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "いい子たち",
+  "christmasNaughtyTeam": "悪い子たち"
 }

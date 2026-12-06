@@ -559,5 +559,26 @@
   "supportLicenses": "Ku saabsan Wombo Combo",
   "frikiQuestionPenalty": "Qofkii wax kale waaya ama wax hore loo sheegay ku celceliya, cabitaankiisa ha dhammeeyo",
   "drinkingRules": "Xeerarka cabbidda khamriga",
-  "losingTeamDrinks": "Kooxda laga adkaado way cabtaa"
+  "losingTeamDrinks": "Kooxda laga adkaado way cabtaa",
+  "manageTeam": "Maamul kooxda",
+  "appearanceTitle": "Muuqaal",
+  "appearanceEventInterface": "Muuqaalka munaasabadaha",
+  "appearanceDarkMode": "Habka mugdiga",
+  "appearanceLightColor": "Midabka muuqaalka iftiinka",
+  "appearanceNormalOnly": "Waxay khusaysaa muuqaalka caadiga ah; munaasabaduhu midabadooda way haystaan.",
+  "appearanceRed": "Casaan",
+  "appearanceGreen": "Cagaar",
+  "appearanceBlue": "Buluug",
+  "appearanceInvalidColor": "Caddaan iyo madow lama oggola.",
+  "appearanceApply": "Ku dabaq",
+  "appearanceButton": "Badhanka {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Carruur fiican",
+  "christmasNaughtyTeam": "Carruur madax adag"
 }

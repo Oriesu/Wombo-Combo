@@ -565,5 +565,26 @@
   "achievementTitle_impostor_role_master": "سارے کرداراں دا ماہر",
   "achievementDescription_impostor_role_master": "امپوسٹر وچ اکّو کھڈاری نال شہری، بہروپیے تے درانداز دے کرداراں وچ جتّو۔",
   "achievementTitle_filthy_rich": "انت دا امیر",
-  "achievementDescription_filthy_rich": "اکّو ویلے ۱۰۰۰ پوائنٹ جمع کرو۔"
+  "achievementDescription_filthy_rich": "اکّو ویلے ۱۰۰۰ پوائنٹ جمع کرو۔",
+  "manageTeam": "ٹیم دا انتظام کرو",
+  "appearanceTitle": "دکھ",
+  "appearanceEventInterface": "سمگم دا انٹرفیس",
+  "appearanceDarkMode": "ڈارک موڈ",
+  "appearanceLightColor": "لائٹ انٹرفیس دا رنگ",
+  "appearanceNormalOnly": "عام انٹرفیس تے لاگو ہندا اے؛ سمگم اپنے رنگ برقرار رکھدے نیں۔",
+  "appearanceRed": "لال",
+  "appearanceGreen": "ہرا",
+  "appearanceBlue": "نیلا",
+  "appearanceInvalidColor": "چٹے تے کالے رنگ دی اجازت نئیں۔",
+  "appearanceApply": "لاگو کرو",
+  "appearanceButton": "بٹن {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "چنگے بچے",
+  "christmasNaughtyTeam": "شرارتی بچے"
 }

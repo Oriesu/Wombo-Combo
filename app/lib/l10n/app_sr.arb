@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Мајстор свих улога",
   "achievementDescription_impostor_role_master": "У игри Уљез победи истим играчем као цивил, уљез и тајни агент.",
   "achievementTitle_filthy_rich": "Безобразно богат",
-  "achievementDescription_filthy_rich": "Сакупи 1.000 поена на рачуну."
+  "achievementDescription_filthy_rich": "Сакупи 1.000 поена на рачуну.",
+  "manageTeam": "Управљај тимом",
+  "appearanceTitle": "Изглед",
+  "appearanceEventInterface": "Интерфејс догађаја",
+  "appearanceDarkMode": "Тамни режим",
+  "appearanceLightColor": "Боја светлог интерфејса",
+  "appearanceNormalOnly": "Примењује се на уобичајени интерфејс; догађаји задржавају своје боје.",
+  "appearanceRed": "Црвена",
+  "appearanceGreen": "Зелена",
+  "appearanceBlue": "Плава",
+  "appearanceInvalidColor": "Бела и црна нису дозвољене.",
+  "appearanceApply": "Примени",
+  "appearanceButton": "Дугме {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Добра деца",
+  "christmasNaughtyTeam": "Несташна деца"
 }

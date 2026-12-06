@@ -565,5 +565,26 @@
   "achievementTitle_impostor_role_master": "દરેક ભૂમિકાના માસ્ટર",
   "achievementDescription_impostor_role_master": "ઇમ્પોસ્ટરમાં એક જ ખેલાડી તરીકે નાગરિક, ઢોંગી અને ઘૂસણખોરની ભૂમિકામાં જીતો.",
   "achievementTitle_filthy_rich": "બેહદ ધનિક",
-  "achievementDescription_filthy_rich": "એકસાથે 1,000 પૉઇન્ટ ભેગા કરો."
+  "achievementDescription_filthy_rich": "એકસાથે 1,000 પૉઇન્ટ ભેગા કરો.",
+  "manageTeam": "ટીમનું સંચાલન કરો",
+  "appearanceTitle": "દેખાવ",
+  "appearanceEventInterface": "ઇવેન્ટનું ઇન્ટરફેસ",
+  "appearanceDarkMode": "ડાર્ક મોડ",
+  "appearanceLightColor": "લાઇટ ઇન્ટરફેસનો રંગ",
+  "appearanceNormalOnly": "સામાન્ય ઇન્ટરફેસને લાગુ પડે છે; ઇવેન્ટના રંગો બદલાતા નથી.",
+  "appearanceRed": "લાલ",
+  "appearanceGreen": "લીલો",
+  "appearanceBlue": "વાદળી",
+  "appearanceInvalidColor": "સફેદ અને કાળા રંગની મંજૂરી નથી.",
+  "appearanceApply": "લાગુ કરો",
+  "appearanceButton": "બટન {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "સારા બાળકો",
+  "christmasNaughtyTeam": "તોફાની બાળકો"
 }

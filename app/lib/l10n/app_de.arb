@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Meister aller Rollen",
   "achievementDescription_impostor_role_master": "Gewinne in Impostor mit demselben Spieler als Zivilist, Hochstapler und Undercover-Agent.",
   "achievementTitle_filthy_rich": "Stinkreich",
-  "achievementDescription_filthy_rich": "Sammle ein Guthaben von 1.000 Punkten an."
+  "achievementDescription_filthy_rich": "Sammle ein Guthaben von 1.000 Punkten an.",
+  "manageTeam": "Team verwalten",
+  "appearanceTitle": "Darstellung",
+  "appearanceEventInterface": "Ereignisdesign",
+  "appearanceDarkMode": "Dunkelmodus",
+  "appearanceLightColor": "Farbe der hellen Oberfläche",
+  "appearanceNormalOnly": "Gilt für die normale Oberfläche; Ereignisse behalten ihre Farben.",
+  "appearanceRed": "Rot",
+  "appearanceGreen": "Grün",
+  "appearanceBlue": "Blau",
+  "appearanceInvalidColor": "Weiß und Schwarz sind nicht zulässig.",
+  "appearanceApply": "Anwenden",
+  "appearanceButton": "Schaltfläche {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Brave Kinder",
+  "christmasNaughtyTeam": "Unartige Kinder"
 }

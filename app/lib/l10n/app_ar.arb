@@ -572,5 +572,26 @@
   "achievementTitle_impostor_role_master": "محترف جميع الأدوار",
   "achievementDescription_impostor_role_master": "فُز في لعبة المحتال باللاعب نفسه في أدوار المدني والمحتال والمتسلل.",
   "achievementTitle_filthy_rich": "فاحش الثراء",
-  "achievementDescription_filthy_rich": "اجمع ١٬٠٠٠ نقطة في رصيدك في وقت واحد."
+  "achievementDescription_filthy_rich": "اجمع ١٬٠٠٠ نقطة في رصيدك في وقت واحد.",
+  "manageTeam": "إدارة الفريق",
+  "appearanceTitle": "المظهر",
+  "appearanceEventInterface": "واجهة المناسبات",
+  "appearanceDarkMode": "واجهة الوضع الداكن",
+  "appearanceLightColor": "لون الواجهة الفاتحة",
+  "appearanceNormalOnly": "ينطبق على الواجهة العادية؛ تحتفظ المناسبات بألوانها.",
+  "appearanceRed": "أحمر",
+  "appearanceGreen": "أخضر",
+  "appearanceBlue": "أزرق",
+  "appearanceInvalidColor": "لا يُسمح بالأبيض والأسود.",
+  "appearanceApply": "تطبيق",
+  "appearanceButton": "الزر {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "الأطفال الطيبون",
+  "christmasNaughtyTeam": "الأطفال المشاغبون"
 }

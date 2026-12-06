@@ -559,5 +559,26 @@
   "achievementEasterEgg": "Ubh Chásca i bhfolach",
   "supportLicenses": "Maidir le Wombo Combo",
   "drinkingRules": "Rialacha óil",
-  "losingTeamDrinks": "Ólann an fhoireann a chailleann"
+  "losingTeamDrinks": "Ólann an fhoireann a chailleann",
+  "manageTeam": "Bainistigh foireann",
+  "appearanceTitle": "Cuma",
+  "appearanceEventInterface": "Comhéadan imeachtaí",
+  "appearanceDarkMode": "Mód dorcha",
+  "appearanceLightColor": "Dath an chomhéadain ghil",
+  "appearanceNormalOnly": "Baineann sé leis an ngnáth-chomhéadan; coinníonn imeachtaí a ndathanna.",
+  "appearanceRed": "Dearg",
+  "appearanceGreen": "Glas",
+  "appearanceBlue": "Gorm",
+  "appearanceInvalidColor": "Ní cheadaítear bán ná dubh.",
+  "appearanceApply": "Cuir i bhfeidhm",
+  "appearanceButton": "Cnaipe {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Páistí maithe",
+  "christmasNaughtyTeam": "Páistí dána"
 }

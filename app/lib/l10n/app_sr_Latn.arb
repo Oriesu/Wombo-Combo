@@ -531,5 +531,26 @@
   "drinkingRules": "Pravila pijenja",
   "losingTeamDrinks": "Ekipa koja izgubi pije",
   "achievementTitle_filthy_rich": "Bezobrazno bogat",
-  "achievementDescription_filthy_rich": "Sakupi 1.000 poena na računu."
+  "achievementDescription_filthy_rich": "Sakupi 1.000 poena na računu.",
+  "manageTeam": "Upravljaj timom",
+  "appearanceTitle": "Izgled",
+  "appearanceEventInterface": "Interfejs događaja",
+  "appearanceDarkMode": "Tamni režim",
+  "appearanceLightColor": "Boja svetlog interfejsa",
+  "appearanceNormalOnly": "Primenjuje se na uobičajeni interfejs; događaji zadržavaju svoje boje.",
+  "appearanceRed": "Crvena",
+  "appearanceGreen": "Zelena",
+  "appearanceBlue": "Plava",
+  "appearanceInvalidColor": "Bela i crna nisu dozvoljene.",
+  "appearanceApply": "Primeni",
+  "appearanceButton": "Dugme {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Dobra deca",
+  "christmasNaughtyTeam": "Nestašna deca"
 }

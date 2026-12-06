@@ -537,5 +537,26 @@
   "supportLicenses": "လွင်ႈ Wombo Combo",
   "frikiQuestionPenalty": "ၽႂ်ဢမ်ႇဝူၼ်ႉဢွၵ်ႇ ဢမ်ႇၼၼ်လၢတ်ႈထပ်း ၵိၼ်ၼႂ်းၵွၵ်းႁႂ်ႈသဵင်ႈ",
   "drinkingRules": "ပၵ်းပိူင်လွင်ႈၵိၼ်လဝ်ႈ",
-  "losingTeamDrinks": "ၸုမ်းဢၼ်သုမ်းၼၼ်ႉ တေလႆႈသူပ်း"
+  "losingTeamDrinks": "ၸုမ်းဢၼ်သုမ်းၼၼ်ႉ တေလႆႈသူပ်း",
+  "manageTeam": "ၸတ်းၵၢၼ်ၸုမ်း",
+  "appearanceTitle": "ၾၢင်ႁၢင်ႈ",
+  "appearanceEventInterface": "ၼႃႈတႃပၢင်ပွႆး",
+  "appearanceDarkMode": "ပိူင်လပ်းသိင်ႇ",
+  "appearanceLightColor": "သီၼႃႈတႃၸႅင်ႈလႅင်း",
+  "appearanceNormalOnly": "ၸႂ်ႉတႃႇၼႃႈတႃပိူင်ပဵၼ်ယူႇ; ပၢင်ပွႆးၵဵပ်းသီၶွင်မၼ်းဝႆႉ။",
+  "appearanceRed": "လႅင်",
+  "appearanceGreen": "ၶဵဝ်",
+  "appearanceBlue": "ၼမ်ႉငိုၼ်း",
+  "appearanceInvalidColor": "ဢမ်ႇပၼ်ၸႂ်ႉသီၶၢဝ်လႄႈလမ်။",
+  "appearanceApply": "ၸႂ်ႉ",
+  "appearanceButton": "ၼဵၼ် {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "လုၵ်ႈဢွၼ်ႇလီ",
+  "christmasNaughtyTeam": "လုၵ်ႈဢွၼ်ႇဢမ်ႇထွမ်ႇၵႂၢမ်း"
 }

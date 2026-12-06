@@ -537,5 +537,26 @@
   "supportLicenses": "Wombo Combo གི་སྐོར།",
   "frikiQuestionPenalty": "མ་དྲན་པའམ་ལོག་སླབ་མི་གིས་རང་གི་འཐུང་ཆས་ཚར་རྫོགས་འཐུང།",
   "drinkingRules": "ཆང་འཐུང་ནིའི་ལམ་ལུགས།",
-  "losingTeamDrinks": "ཕམ་མི་སྡེ་ཚན་གྱིས་འཐུང་ནི།"
+  "losingTeamDrinks": "ཕམ་མི་སྡེ་ཚན་གྱིས་འཐུང་ནི།",
+  "manageTeam": "སྡེ་ཚན་འཛིན་སྐྱོང་འཐབ།",
+  "appearanceTitle": "མཐོང་སྣང་།",
+  "appearanceEventInterface": "དུས་སྟོན་གྱི་ངོས།",
+  "appearanceDarkMode": "གནག་ནག་ཐབས་ལམ།",
+  "appearanceLightColor": "འོད་གསལ་ངོས་ཀྱི་ཚོས་གཞི།",
+  "appearanceNormalOnly": "སྤྱིར་བཏང་ངོས་ལུ་ལག་ལེན་འཐབ་ཨིན། དུས་སྟོན་ཚུ་གི་ཚོས་གཞི་མི་འགྱུར།",
+  "appearanceRed": "དམརཔོ",
+  "appearanceGreen": "ལྗང་ཁུ",
+  "appearanceBlue": "སྔོན་པོ",
+  "appearanceInvalidColor": "དཀརཔོ་དང་གནགཔོ་ལག་ལེན་འཐབ་མི་ཆོག།",
+  "appearanceApply": "ལག་ལེན་འཐབ།",
+  "appearanceButton": "ཨེབ་རྟ་ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ཨ་ལུ་ལེགས་ཤོམ།",
+  "christmasNaughtyTeam": "ཨ་ལུ་མ་རུངས་པ།"
 }

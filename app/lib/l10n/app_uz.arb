@@ -561,5 +561,26 @@
   "frikiQuestionPenalty_uz_AF": "بیلمهگهن یاکی تهکرارلهگهن ادهم ستهکهنینی توگهتسین",
   "frikiQuestionPenalty_uz_UZ": "Bilmay qolgan yoki takrorlagan o‘z ichimligini tugatadi",
   "drinkingRules": "Spirtli ichimlik ichish qoidalari",
-  "losingTeamDrinks": "Yutqazgan jamoa ichadi"
+  "losingTeamDrinks": "Yutqazgan jamoa ichadi",
+  "manageTeam": "Jamoani boshqarish",
+  "appearanceTitle": "Ko‘rinish",
+  "appearanceEventInterface": "Tadbirlar interfeysi",
+  "appearanceDarkMode": "Qorong‘i rejim",
+  "appearanceLightColor": "Yorug‘ interfeys rangi",
+  "appearanceNormalOnly": "Oddiy interfeysga qo‘llanadi; tadbirlar o‘z ranglarini saqlaydi.",
+  "appearanceRed": "Qizil",
+  "appearanceGreen": "Yashil",
+  "appearanceBlue": "Ko‘k",
+  "appearanceInvalidColor": "Oq va qora ranglarga ruxsat yo‘q.",
+  "appearanceApply": "Qo‘llash",
+  "appearanceButton": "{n}-tugma",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Odobli bolalar",
+  "christmasNaughtyTeam": "Sho‘x bolalar"
 }

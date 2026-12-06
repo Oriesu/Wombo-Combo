@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Mojster vseh vlog",
   "achievementDescription_impostor_role_master": "V igri Slepar z istim igralcem zmagaj kot civilist, slepar in tajni agent.",
   "achievementTitle_filthy_rich": "Nesramno bogat",
-  "achievementDescription_filthy_rich": "Na računu zberi 1.000 točk."
+  "achievementDescription_filthy_rich": "Na računu zberi 1.000 točk.",
+  "manageTeam": "Upravljaj ekipo",
+  "appearanceTitle": "Videz",
+  "appearanceEventInterface": "Vmesnik dogodkov",
+  "appearanceDarkMode": "Temni način",
+  "appearanceLightColor": "Barva svetlega vmesnika",
+  "appearanceNormalOnly": "Velja za običajni vmesnik; dogodki ohranijo svoje barve.",
+  "appearanceRed": "Rdeča",
+  "appearanceGreen": "Zelena",
+  "appearanceBlue": "Modra",
+  "appearanceInvalidColor": "Bela in črna nista dovoljeni.",
+  "appearanceApply": "Uporabi",
+  "appearanceButton": "Gumb {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Pridni otroci",
+  "christmasNaughtyTeam": "Poredni otroci"
 }

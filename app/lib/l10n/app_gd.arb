@@ -559,5 +559,26 @@
   "achievementEasterEgg": "Ugh Càisge falaichte",
   "supportLicenses": "Mu Wombo Combo",
   "drinkingRules": "Riaghailtean òil",
-  "losingTeamDrinks": "Bidh an sgioba a chailleas ag òl"
+  "losingTeamDrinks": "Bidh an sgioba a chailleas ag òl",
+  "manageTeam": "Stiùir an sgioba",
+  "appearanceTitle": "Coltas",
+  "appearanceEventInterface": "Eadar-aghaidh thachartasan",
+  "appearanceDarkMode": "Modh dorcha",
+  "appearanceLightColor": "Dath an eadar-aghaidh shoilleir",
+  "appearanceNormalOnly": "Buinidh e ris an eadar-aghaidh àbhaisteach; cumaidh tachartasan an dathan fhèin.",
+  "appearanceRed": "Dearg",
+  "appearanceGreen": "Uaine",
+  "appearanceBlue": "Gorm",
+  "appearanceInvalidColor": "Chan eil geal no dubh ceadaichte.",
+  "appearanceApply": "Cuir an sàs",
+  "appearanceButton": "Putan {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Clann mhath",
+  "christmasNaughtyTeam": "Clann dhàna"
 }

@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Bütün rolların ustası",
   "achievementDescription_impostor_role_master": "İmpostor oyununda eyni oyunçu ilə mülki şəxs, saxtakar və sızmış agent kimi qalib gəl.",
   "achievementTitle_filthy_rich": "Hədsiz varlı",
-  "achievementDescription_filthy_rich": "Balansında eyni vaxtda 1 000 xal topla."
+  "achievementDescription_filthy_rich": "Balansında eyni vaxtda 1 000 xal topla.",
+  "manageTeam": "Komandanı idarə et",
+  "appearanceTitle": "Görünüş",
+  "appearanceEventInterface": "Tədbir interfeysi",
+  "appearanceDarkMode": "Qaranlıq rejim",
+  "appearanceLightColor": "Açıq interfeysin rəngi",
+  "appearanceNormalOnly": "Adi interfeysə tətbiq olunur; tədbirlər öz rənglərini saxlayır.",
+  "appearanceRed": "Qırmızı",
+  "appearanceGreen": "Yaşıl",
+  "appearanceBlue": "Mavi",
+  "appearanceInvalidColor": "Ağ və qara rənglərə icazə verilmir.",
+  "appearanceApply": "Tətbiq et",
+  "appearanceButton": "Düymə {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Yaxşı uşaqlar",
+  "christmasNaughtyTeam": "Dəcəl uşaqlar"
 }

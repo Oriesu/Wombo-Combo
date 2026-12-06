@@ -568,5 +568,26 @@
   "achievementTitle_impostor_role_master": "Мастер всех ролей",
   "achievementDescription_impostor_role_master": "В «Самозванце» победи одним и тем же игроком в ролях мирного жителя, самозванца и тайного агента.",
   "achievementTitle_filthy_rich": "Сказочно богат",
-  "achievementDescription_filthy_rich": "Накопи на счету 1 000 очков."
+  "achievementDescription_filthy_rich": "Накопи на счету 1 000 очков.",
+  "manageTeam": "Управление командой",
+  "appearanceTitle": "Внешний вид",
+  "appearanceEventInterface": "Интерфейс событий",
+  "appearanceDarkMode": "Тёмный режим",
+  "appearanceLightColor": "Цвет светлого интерфейса",
+  "appearanceNormalOnly": "Применяется к обычному интерфейсу; события сохраняют свои цвета.",
+  "appearanceRed": "Красный",
+  "appearanceGreen": "Зелёный",
+  "appearanceBlue": "Синий",
+  "appearanceInvalidColor": "Белый и чёрный цвета недопустимы.",
+  "appearanceApply": "Применить",
+  "appearanceButton": "Кнопка {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Хорошие дети",
+  "christmasNaughtyTeam": "Непослушные дети"
 }

@@ -536,5 +536,26 @@
   "impostorTextTapToReveal": "K wotkryću tipować",
   "supportLicenses": "Wo Wombo Combo",
   "drinkingRules": "Prawidła pića",
-  "losingTeamDrinks": "Prohrate mustwo pije"
+  "losingTeamDrinks": "Prohrate mustwo pije",
+  "manageTeam": "Mustwo zrjadować",
+  "appearanceTitle": "Napohlad",
+  "appearanceEventInterface": "Powjerch zarjadowanjow",
+  "appearanceDarkMode": "Ćmowy modus",
+  "appearanceLightColor": "Barba swětłeho powjercha",
+  "appearanceNormalOnly": "Płaći za normalny powjerch; zarjadowanja wobchowaja swoje barby.",
+  "appearanceRed": "Čerwjeny",
+  "appearanceGreen": "Zeleny",
+  "appearanceBlue": "Módry",
+  "appearanceInvalidColor": "Běły a čorny njejstej dowolenej.",
+  "appearanceApply": "Nałožić",
+  "appearanceButton": "Tłóčatko {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Posłusne dźěći",
+  "christmasNaughtyTeam": "Njeposłusne dźěći"
 }

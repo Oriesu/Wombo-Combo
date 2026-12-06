@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "എല്ലാ വേഷങ്ങളിലും മിടുക്കൻ",
   "achievementDescription_impostor_role_master": "ഇംപോസ്റ്ററിൽ ഒരേ കളിക്കാരനായി സാധാരണക്കാരൻ, ആൾമാറാട്ടക്കാരൻ, നുഴഞ്ഞുകയറ്റക്കാരൻ എന്നീ വേഷങ്ങളിൽ ജയിക്കുക.",
   "achievementTitle_filthy_rich": "അതിസമ്പന്നൻ",
-  "achievementDescription_filthy_rich": "ഒരേസമയം 1,000 പോയിന്റ് സമ്പാദിച്ച് കൈവശം വയ്ക്കൂ."
+  "achievementDescription_filthy_rich": "ഒരേസമയം 1,000 പോയിന്റ് സമ്പാദിച്ച് കൈവശം വയ്ക്കൂ.",
+  "manageTeam": "ടീം നിയന്ത്രിക്കുക",
+  "appearanceTitle": "രൂപഭാവം",
+  "appearanceEventInterface": "ഇവന്റ് ഇന്റർഫേസ്",
+  "appearanceDarkMode": "ഡാർക്ക് മോഡ്",
+  "appearanceLightColor": "ലൈറ്റ് ഇന്റർഫേസിന്റെ നിറം",
+  "appearanceNormalOnly": "സാധാരണ ഇന്റർഫേസിന് ബാധകം; ഇവന്റുകളുടെ നിറങ്ങൾ മാറ്റമില്ലാതെ തുടരും.",
+  "appearanceRed": "ചുവപ്പ്",
+  "appearanceGreen": "പച്ച",
+  "appearanceBlue": "നീല",
+  "appearanceInvalidColor": "വെള്ളയും കറുപ്പും അനുവദനീയമല്ല.",
+  "appearanceApply": "പ്രയോഗിക്കുക",
+  "appearanceButton": "ബട്ടൺ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "നല്ല കുട്ടികൾ",
+  "christmasNaughtyTeam": "കുസൃതി കുട്ടികൾ"
 }

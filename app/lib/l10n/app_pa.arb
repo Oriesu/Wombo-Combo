@@ -563,5 +563,26 @@
   "drinkingRules": "ਸ਼ਰਾਬ ਪੀਣ ਦੇ ਨਿਯਮ",
   "losingTeamDrinks": "ਹਾਰਨ ਵਾਲੀ ਟੀਮ ਪੀਂਦੀ ਹੈ",
   "achievementTitle_filthy_rich": "ਬੇਹੱਦ ਅਮੀਰ",
-  "achievementDescription_filthy_rich": "ਇੱਕੋ ਵੇਲੇ 1,000 ਅੰਕ ਜਮ੍ਹਾਂ ਕਰੋ।"
+  "achievementDescription_filthy_rich": "ਇੱਕੋ ਵੇਲੇ 1,000 ਅੰਕ ਜਮ੍ਹਾਂ ਕਰੋ।",
+  "manageTeam": "ਟੀਮ ਦਾ ਪ੍ਰਬੰਧ ਕਰੋ",
+  "appearanceTitle": "ਦਿੱਖ",
+  "appearanceEventInterface": "ਸਮਾਗਮ ਦਾ ਇੰਟਰਫੇਸ",
+  "appearanceDarkMode": "ਡਾਰਕ ਮੋਡ",
+  "appearanceLightColor": "ਲਾਈਟ ਇੰਟਰਫੇਸ ਦਾ ਰੰਗ",
+  "appearanceNormalOnly": "ਆਮ ਇੰਟਰਫੇਸ 'ਤੇ ਲਾਗੂ ਹੁੰਦਾ ਹੈ; ਸਮਾਗਮ ਆਪਣੇ ਰੰਗ ਬਰਕਰਾਰ ਰੱਖਦੇ ਹਨ।",
+  "appearanceRed": "ਲਾਲ",
+  "appearanceGreen": "ਹਰਾ",
+  "appearanceBlue": "ਨੀਲਾ",
+  "appearanceInvalidColor": "ਚਿੱਟੇ ਅਤੇ ਕਾਲੇ ਰੰਗ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ।",
+  "appearanceApply": "ਲਾਗੂ ਕਰੋ",
+  "appearanceButton": "ਬਟਨ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ਚੰਗੇ ਬੱਚੇ",
+  "christmasNaughtyTeam": "ਸ਼ਰਾਰਤੀ ਬੱਚੇ"
 }

@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Бүх дүрийн мастер",
   "achievementDescription_impostor_role_master": "Импосторт нэг тоглогчоор энгийн иргэн, хуурамч этгээд, нууц ажилтны дүр бүрээр ял.",
   "achievementTitle_filthy_rich": "Хагартлаа баян",
-  "achievementDescription_filthy_rich": "Дансандаа нэг дор 1,000 оноо хуримтлуул."
+  "achievementDescription_filthy_rich": "Дансандаа нэг дор 1,000 оноо хуримтлуул.",
+  "manageTeam": "Баг удирдах",
+  "appearanceTitle": "Харагдах байдал",
+  "appearanceEventInterface": "Үйл явдлын интерфэйс",
+  "appearanceDarkMode": "Бараан горим",
+  "appearanceLightColor": "Цайвар интерфэйсийн өнгө",
+  "appearanceNormalOnly": "Ердийн интерфэйст үйлчилнэ; үйл явдал өөрийн өнгөө хадгална.",
+  "appearanceRed": "Улаан",
+  "appearanceGreen": "Ногоон",
+  "appearanceBlue": "Цэнхэр",
+  "appearanceInvalidColor": "Цагаан ба хар өнгө зөвшөөрөхгүй.",
+  "appearanceApply": "Хэрэглэх",
+  "appearanceButton": "Товч {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Сайн хүүхдүүд",
+  "christmasNaughtyTeam": "Дэггүй хүүхдүүд"
 }

@@ -565,5 +565,26 @@
   "achievementTitle_impostor_role_master": "ყველა როლის ოსტატი",
   "achievementDescription_impostor_role_master": "თამაშში „თვითმარქვია“ ერთი და იმავე მოთამაშით მოიგე მოქალაქის, თვითმარქვიასა და შეგზავნილი აგენტის როლებში.",
   "achievementTitle_filthy_rich": "ზღაპრულად მდიდარი",
-  "achievementDescription_filthy_rich": "დააგროვე 1 000 ქულა ბალანსზე."
+  "achievementDescription_filthy_rich": "დააგროვე 1 000 ქულა ბალანსზე.",
+  "manageTeam": "გუნდის მართვა",
+  "appearanceTitle": "გარეგნობა",
+  "appearanceEventInterface": "ღონისძიებების ინტერფეისი",
+  "appearanceDarkMode": "მუქი რეჟიმი",
+  "appearanceLightColor": "ღია ინტერფეისის ფერი",
+  "appearanceNormalOnly": "ვრცელდება ჩვეულებრივ ინტერფეისზე; ღონისძიებები ინარჩუნებს საკუთარ ფერებს.",
+  "appearanceRed": "წითელი",
+  "appearanceGreen": "მწვანე",
+  "appearanceBlue": "ლურჯი",
+  "appearanceInvalidColor": "თეთრი და შავი დაუშვებელია.",
+  "appearanceApply": "გამოყენება",
+  "appearanceButton": "ღილაკი {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "კარგი ბავშვები",
+  "christmasNaughtyTeam": "ცელქი ბავშვები"
 }

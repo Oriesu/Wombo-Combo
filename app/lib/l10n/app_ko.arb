@@ -568,5 +568,26 @@
   "achievementTitle_impostor_role_master": "모든 역할의 달인",
   "achievementDescription_impostor_role_master": "임포스터에서 같은 플레이어로 시민, 임포스터, 잠입자 역할을 맡아 각각 승리하세요.",
   "achievementTitle_filthy_rich": "억만장자",
-  "achievementDescription_filthy_rich": "보유 포인트를 1,000점까지 모으세요."
+  "achievementDescription_filthy_rich": "보유 포인트를 1,000점까지 모으세요.",
+  "manageTeam": "팀 관리",
+  "appearanceTitle": "모양",
+  "appearanceEventInterface": "이벤트 인터페이스",
+  "appearanceDarkMode": "다크 모드",
+  "appearanceLightColor": "라이트 인터페이스 색상",
+  "appearanceNormalOnly": "일반 인터페이스에 적용되며 이벤트는 고유한 색상을 유지합니다.",
+  "appearanceRed": "빨강",
+  "appearanceGreen": "초록",
+  "appearanceBlue": "파랑",
+  "appearanceInvalidColor": "흰색과 검은색은 허용되지 않습니다.",
+  "appearanceApply": "적용",
+  "appearanceButton": "버튼 {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "착한 아이들",
+  "christmasNaughtyTeam": "말썽꾸러기 아이들"
 }

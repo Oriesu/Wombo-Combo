@@ -565,5 +565,26 @@
   "achievementTitle_impostor_role_master": "Ingcweti yazo zonke izindima",
   "achievementDescription_impostor_role_master": "Ku-Impostor, nqoba ngomdlali oyedwa njengesakhamuzi, umkhohlisi nenhloli.",
   "achievementTitle_filthy_rich": "Ucebe ngokweqile",
-  "achievementDescription_filthy_rich": "Qongelela amaphuzu angu-1 000 ngesikhathi esisodwa."
+  "achievementDescription_filthy_rich": "Qongelela amaphuzu angu-1 000 ngesikhathi esisodwa.",
+  "manageTeam": "Phatha iqembu",
+  "appearanceTitle": "Ukubukeka",
+  "appearanceEventInterface": "Isixhumi semicimbi",
+  "appearanceDarkMode": "Imodi emnyama",
+  "appearanceLightColor": "Umbala wesixhumi esikhanyayo",
+  "appearanceNormalOnly": "Kusebenza esixhumini esijwayelekile; imicimbi igcina imibala yayo.",
+  "appearanceRed": "Obomvu",
+  "appearanceGreen": "Oluhlaza okotshani",
+  "appearanceBlue": "Oluhlaza okwesibhakabhaka",
+  "appearanceInvalidColor": "Okumhlophe nokumnyama akuvunyelwe.",
+  "appearanceApply": "Sebenzisa",
+  "appearanceButton": "Inkinobho {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Izingane ezinhle",
+  "christmasNaughtyTeam": "Izingane ezigangile"
 }

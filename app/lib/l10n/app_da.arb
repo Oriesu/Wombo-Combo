@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "Mester i alle roller",
   "achievementDescription_impostor_role_master": "Vind i Impostor med samme spiller som civil, bedrager og infiltrator.",
   "achievementTitle_filthy_rich": "Stinkende rig",
-  "achievementDescription_filthy_rich": "Hav 1.000 point på kontoen på én gang."
+  "achievementDescription_filthy_rich": "Hav 1.000 point på kontoen på én gang.",
+  "manageTeam": "Administrer hold",
+  "appearanceTitle": "Udseende",
+  "appearanceEventInterface": "Begivenhedsgrænseflade",
+  "appearanceDarkMode": "Mørk tilstand",
+  "appearanceLightColor": "Farve på lys grænseflade",
+  "appearanceNormalOnly": "Gælder den normale grænseflade; begivenheder beholder deres farver.",
+  "appearanceRed": "Rød",
+  "appearanceGreen": "Grøn",
+  "appearanceBlue": "Blå",
+  "appearanceInvalidColor": "Hvid og sort er ikke tilladt.",
+  "appearanceApply": "Anvend",
+  "appearanceButton": "Knap {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Artige børn",
+  "christmasNaughtyTeam": "Uartige børn"
 }

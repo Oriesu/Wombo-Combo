@@ -559,5 +559,26 @@
   "supportLicenses": "About Wombo Combo",
   "frikiQuestionPenalty": "Anybody wey no fit think of another one, or repeat one, finish im drink",
   "drinkingRules": "Rules for how to drink",
-  "losingTeamDrinks": "Di team wey lose go drink"
+  "losingTeamDrinks": "Di team wey lose go drink",
+  "manageTeam": "Manage team",
+  "appearanceTitle": "How e dey look",
+  "appearanceEventInterface": "Event interface",
+  "appearanceDarkMode": "Dark mode",
+  "appearanceLightColor": "Light interface colour",
+  "appearanceNormalOnly": "E dey work for normal interface; events go keep their own colours.",
+  "appearanceRed": "Red",
+  "appearanceGreen": "Green",
+  "appearanceBlue": "Blue",
+  "appearanceInvalidColor": "White and black no dey allowed.",
+  "appearanceApply": "Apply",
+  "appearanceButton": "Bọtin {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Good pikin dem",
+  "christmasNaughtyTeam": "Stubborn pikin dem"
 }

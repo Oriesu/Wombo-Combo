@@ -536,5 +536,26 @@
   "impostorTextTapToReveal": "Rikuchinaykipaq ñitiy",
   "supportLicenses": "Wombo Combo-manta",
   "drinkingRules": "Ukyanapaq kamachiykuna",
-  "losingTeamDrinks": "Atipachisqa equipo ukyan"
+  "losingTeamDrinks": "Atipachisqa equipo ukyan",
+  "manageTeam": "Equipota kamachiy",
+  "appearanceTitle": "Rikch'aynin",
+  "appearanceEventInterface": "Raymikunapa interfaznin",
+  "appearanceDarkMode": "Tutayaq modo",
+  "appearanceLightColor": "K'anchaq interfazpa llimp'in",
+  "appearanceNormalOnly": "Sapa p'unchaw interfazpaqmi; raymikuna kikin llimp'inkunata waqaychanku.",
+  "appearanceRed": "Puka",
+  "appearanceGreen": "Q’umir",
+  "appearanceBlue": "Anqas",
+  "appearanceInvalidColor": "Yuraqta yanata ima manam churayta atinkichu.",
+  "appearanceApply": "Churay",
+  "appearanceButton": "Ñitina {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Allin wawakuna",
+  "christmasNaughtyTeam": "Mana kasukuq wawakuna"
 }

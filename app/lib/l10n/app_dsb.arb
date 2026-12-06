@@ -536,5 +536,26 @@
   "impostorTextTapToReveal": "Wótkšyśe tipnuś",
   "supportLicenses": "Wó Wombo Combo",
   "drinkingRules": "Pšawidła piśa",
-  "losingTeamDrinks": "Pśegrałe mustwo pijo"
+  "losingTeamDrinks": "Pśegrałe mustwo pijo",
+  "manageTeam": "Mustwo zastojaś",
+  "appearanceTitle": "Wuglěd",
+  "appearanceEventInterface": "Pówjerch zarědowanjow",
+  "appearanceDarkMode": "Śamny modus",
+  "appearanceLightColor": "Barwa swětłego pówjercha",
+  "appearanceNormalOnly": "Płaśi za normalny pówjerch; zarědowanja wobchowaju swóje barwy.",
+  "appearanceRed": "Cerwjeny",
+  "appearanceGreen": "Zeleny",
+  "appearanceBlue": "Módry",
+  "appearanceInvalidColor": "Běły a carny njejstej dowólonej.",
+  "appearanceApply": "Nałožyś",
+  "appearanceButton": "Tłocašk {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Pósłušne źiśi",
+  "christmasNaughtyTeam": "Njepósłušne źiśi"
 }

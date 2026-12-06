@@ -9,8 +9,6 @@ import 'app_localizations_data.dart';
 import 'game_localization_overrides.dart';
 import 'friki_question_penalties.dart';
 import 'app_localizations_extra_locales.dart';
-import 'appearance_translations.dart';
-import 'christmas_team_localizations.dart';
 
 const Map<String, String> _languageAliases = <String, String>{
   'no': 'nb'
@@ -253,7 +251,7 @@ class AppLocalizations {
     return _text(lookupKey);
   }
 
-  Iterable<String> get _appearanceFallbackKeys sync* {
+  Iterable<String> get _regionalFallbackKeys sync* {
     for (final localeKey in _fallbackKeys) {
       yield const <String, String>{
         'en_AU': 'en_GB', 'en_NZ': 'en_GB', 'en_IE': 'en_GB',
@@ -264,25 +262,22 @@ class AppLocalizations {
     }
   }
 
-  String _regionalText(Map<String, List<String>> catalog, int index) {
-    final row = _firstLocalized<List<String>>(_appearanceFallbackKeys, (localeKey) => catalog[localeKey]) ?? catalog['en']!;
-    return row[index];
-  }
+  String _regionalText(String key) =>
+      _firstLocalized<String>(_regionalFallbackKeys, (localeKey) => appLocalizationData[localeKey]?[key] as String?) ??
+          appLocalizationData['en']![key] as String;
 
-  String _appearanceText(int index) => _regionalText(appearanceTranslations, index);
-
-  String get manageTeam => _appearanceText(0);
-  String get appearanceTitle => _appearanceText(1);
-  String get appearanceEventInterface => _appearanceText(2);
-  String get appearanceDarkMode => _appearanceText(3);
-  String get appearanceLightColor => _appearanceText(4);
-  String get appearanceNormalOnly => _appearanceText(5);
-  String get appearanceRed => _appearanceText(6);
-  String get appearanceGreen => _appearanceText(7);
-  String get appearanceBlue => _appearanceText(8);
-  String get appearanceInvalidColor => _appearanceText(9);
-  String appearanceButton(int number) => _appearanceText(11).replaceAll('{n}', number.toString());
-  String get appearanceApply => _appearanceText(10);
+  String get manageTeam => _regionalText('manageTeam');
+  String get appearanceTitle => _regionalText('appearanceTitle');
+  String get appearanceEventInterface => _regionalText('appearanceEventInterface');
+  String get appearanceDarkMode => _regionalText('appearanceDarkMode');
+  String get appearanceLightColor => _regionalText('appearanceLightColor');
+  String get appearanceNormalOnly => _regionalText('appearanceNormalOnly');
+  String get appearanceRed => _regionalText('appearanceRed');
+  String get appearanceGreen => _regionalText('appearanceGreen');
+  String get appearanceBlue => _regionalText('appearanceBlue');
+  String get appearanceInvalidColor => _regionalText('appearanceInvalidColor');
+  String appearanceButton(int number) => _regionalText('appearanceButton').replaceAll('{n}', number.toString());
+  String get appearanceApply => _regionalText('appearanceApply');
   String get drinkingRules => _text('drinkingRules');
   String get losingTeamDrinks => _text('losingTeamDrinks');
   String get viewTeams => manageTeam;
@@ -295,7 +290,7 @@ class AppLocalizations {
 
   String teamName({required bool blue, required bool christmas}) {
     if (!christmas) return blue ? blueTeam : redTeam;
-    return _regionalText(christmasTeamLocalizations, blue ? 0 : 1);
+    return _regionalText(blue ? 'christmasGoodTeam' : 'christmasNaughtyTeam');
   }
 
   String get managePlayers => _text('managePlayers');

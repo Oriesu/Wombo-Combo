@@ -567,5 +567,26 @@
   "achievementTitle_impostor_role_master": "استاد همهٔ نقش‌ها",
   "achievementDescription_impostor_role_master": "در بازی شیاد با یک بازیکن در هر سه نقش شهروند، شیاد و نفوذی برنده شو.",
   "achievementTitle_filthy_rich": "ثروتمند افسانه‌ای",
-  "achievementDescription_filthy_rich": "موجودی امتیازهایت را به ۱٬۰۰۰ برسان."
+  "achievementDescription_filthy_rich": "موجودی امتیازهایت را به ۱٬۰۰۰ برسان.",
+  "manageTeam": "مدیریت تیم",
+  "appearanceTitle": "ظاهر",
+  "appearanceEventInterface": "رابط رویدادها",
+  "appearanceDarkMode": "حالت تاریک",
+  "appearanceLightColor": "رنگ رابط روشن",
+  "appearanceNormalOnly": "برای رابط عادی اعمال می‌شود؛ رویدادها رنگ‌های خود را حفظ می‌کنند.",
+  "appearanceRed": "قرمز",
+  "appearanceGreen": "سبز",
+  "appearanceBlue": "آبی",
+  "appearanceInvalidColor": "رنگ سفید و سیاه مجاز نیست.",
+  "appearanceApply": "اعمال",
+  "appearanceButton": "دکمهٔ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "بچه‌های خوب",
+  "christmasNaughtyTeam": "بچه‌های شیطان"
 }

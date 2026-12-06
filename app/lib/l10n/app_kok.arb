@@ -537,5 +537,26 @@
   "supportLicenses": "Wombo Combo विशीं",
   "frikiQuestionPenalty": "जो नवें उत्तर दिवंक शकना वा repeat करता, ताणें आपलो ग्लास सोंपोवचो",
   "drinkingRules": "सोरो पियेवपाचे नेम",
-  "losingTeamDrinks": "हारिल्लो पंगड पिये"
+  "losingTeamDrinks": "हारिल्लो पंगड पिये",
+  "manageTeam": "पंगड वेवस्थापन करात",
+  "appearanceTitle": "दिसप",
+  "appearanceEventInterface": "कार्यक्रमाचो इंटरफेस",
+  "appearanceDarkMode": "काळो मोड",
+  "appearanceLightColor": "उजवाड इंटरफेसाचो रंग",
+  "appearanceNormalOnly": "सामान्य इंटरफेसाक लागू जाता; कार्यक्रमांचे रंग बदलनात.",
+  "appearanceRed": "तांबडो",
+  "appearanceGreen": "पाचवो",
+  "appearanceBlue": "निळो",
+  "appearanceInvalidColor": "धवो आनी काळो रंग वापरूंक मेळना.",
+  "appearanceApply": "लागू करात",
+  "appearanceButton": "बटण {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "बरीं भुरगीं",
+  "christmasNaughtyTeam": "खोडकर भुरगीं"
 }

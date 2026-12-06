@@ -537,5 +537,26 @@
   "achievementTitle_impostor_role_master": "全角色大師",
   "achievementDescription_impostor_role_master": "在冒牌者遊戲中，用同一位玩家分別以平民、冒牌者和潛伏者的身分獲勝。",
   "achievementTitle_filthy_rich": "富得流油",
-  "achievementDescription_filthy_rich": "將可用點數存到 1,000 點。"
+  "achievementDescription_filthy_rich": "將可用點數存到 1,000 點。",
+  "manageTeam": "管理隊伍",
+  "appearanceTitle": "外觀",
+  "appearanceEventInterface": "活動介面",
+  "appearanceDarkMode": "深色模式",
+  "appearanceLightColor": "淺色介面色彩",
+  "appearanceNormalOnly": "適用於一般介面；活動保留各自的色彩。",
+  "appearanceRed": "紅色",
+  "appearanceGreen": "綠色",
+  "appearanceBlue": "藍色",
+  "appearanceInvalidColor": "不允許使用白色和黑色。",
+  "appearanceApply": "套用",
+  "appearanceButton": "按鈕{n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "乖孩子",
+  "christmasNaughtyTeam": "調皮孩子"
 }

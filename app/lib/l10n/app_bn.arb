@@ -566,5 +566,26 @@
   "achievementTitle_impostor_role_master": "সব ভূমিকায় ওস্তাদ",
   "achievementDescription_impostor_role_master": "ইমপোস্টরে একই খেলোয়াড় হিসেবে সাধারণ নাগরিক, ছদ্মবেশী ও অনুপ্রবেশকারী ভূমিকায় জেতো।",
   "achievementTitle_filthy_rich": "অঢেল সম্পদ",
-  "achievementDescription_filthy_rich": "একসঙ্গে ১,০০০ পয়েন্ট জমাও।"
+  "achievementDescription_filthy_rich": "একসঙ্গে ১,০০০ পয়েন্ট জমাও।",
+  "manageTeam": "দল পরিচালনা করুন",
+  "appearanceTitle": "চেহারা",
+  "appearanceEventInterface": "ইভেন্ট ইন্টারফেস",
+  "appearanceDarkMode": "ডার্ক মোড",
+  "appearanceLightColor": "হালকা ইন্টারফেসের রং",
+  "appearanceNormalOnly": "সাধারণ ইন্টারফেসে প্রযোজ্য; ইভেন্টের নিজস্ব রং অপরিবর্তিত থাকে।",
+  "appearanceRed": "লাল",
+  "appearanceGreen": "সবুজ",
+  "appearanceBlue": "নীল",
+  "appearanceInvalidColor": "সাদা ও কালো রং অনুমোদিত নয়।",
+  "appearanceApply": "প্রয়োগ করুন",
+  "appearanceButton": "বোতাম {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ভালো বাচ্চারা",
+  "christmasNaughtyTeam": "দুষ্টু বাচ্চারা"
 }

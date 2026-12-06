@@ -551,5 +551,26 @@
   "achievementEasterEgg": "Йәшерелгән Пасха йомортҡаһы",
   "supportLicenses": "Wombo Combo тураһында",
   "drinkingRules": "Эсемлек эсеү ҡағиҙәләре",
-  "losingTeamDrinks": "Еңелгән команда эсә"
+  "losingTeamDrinks": "Еңелгән команда эсә",
+  "manageTeam": "Команда менән идара итеү",
+  "appearanceTitle": "Тышҡы күренеш",
+  "appearanceEventInterface": "Саралар интерфейсы",
+  "appearanceDarkMode": "Ҡараңғы режим",
+  "appearanceLightColor": "Яҡты интерфейс төҫө",
+  "appearanceNormalOnly": "Ғәҙәти интерфейсҡа ҡулланыла; саралар үҙ төҫтәрен һаҡлай.",
+  "appearanceRed": "Ҡыҙыл",
+  "appearanceGreen": "Йәшел",
+  "appearanceBlue": "Зәңгәр",
+  "appearanceInvalidColor": "Аҡ һәм ҡара төҫтәр рөхсәт ителмәй.",
+  "appearanceApply": "Ҡулланыу",
+  "appearanceButton": "Төймә {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Яҡшы балалар",
+  "christmasNaughtyTeam": "Шаян балалар"
 }

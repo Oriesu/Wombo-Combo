@@ -559,5 +559,26 @@
   "supportLicenses": "Konsènan Wombo Combo",
   "frikiQuestionPenalty": "Moun ki pa jwenn youn oswa ki repete yon repons fini bwason li",
   "drinkingRules": "Règ pou bwè",
-  "losingTeamDrinks": "Ekip ki pèdi a bwè"
+  "losingTeamDrinks": "Ekip ki pèdi a bwè",
+  "manageTeam": "Jere ekip la",
+  "appearanceTitle": "Aparans",
+  "appearanceEventInterface": "Entèfas evènman",
+  "appearanceDarkMode": "Mòd fonse",
+  "appearanceLightColor": "Koulè entèfas klè a",
+  "appearanceNormalOnly": "Aplike sou entèfas nòmal la; evènman yo kenbe koulè pa yo.",
+  "appearanceRed": "Wouj",
+  "appearanceGreen": "Vèt",
+  "appearanceBlue": "Ble",
+  "appearanceInvalidColor": "Blan ak nwa pa otorize.",
+  "appearanceApply": "Aplike",
+  "appearanceButton": "Bouton {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "Timoun saj",
+  "christmasNaughtyTeam": "Timoun dezòd"
 }

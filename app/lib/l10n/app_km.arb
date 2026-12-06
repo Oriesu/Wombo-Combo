@@ -565,5 +565,26 @@
   "achievementTitle_impostor_role_master": "ម្ចាស់គ្រប់តួនាទី",
   "achievementDescription_impostor_role_master": "ក្នុងហ្គេមជនក្លែងបន្លំ ឈ្នះជាមួយអ្នកលេងដដែលក្នុងតួនាទីជាពលរដ្ឋ ជនក្លែងបន្លំ និងជនបង្កប់។",
   "achievementTitle_filthy_rich": "មានស្តុកស្តម្ភ",
-  "achievementDescription_filthy_rich": "សន្សំពិន្ទុឱ្យបាន 1,000 ក្នុងសមតុល្យរបស់អ្នក។"
+  "achievementDescription_filthy_rich": "សន្សំពិន្ទុឱ្យបាន 1,000 ក្នុងសមតុល្យរបស់អ្នក។",
+  "manageTeam": "គ្រប់គ្រងក្រុម",
+  "appearanceTitle": "រូបរាង",
+  "appearanceEventInterface": "ផ្ទៃប្រើប្រាស់សម្រាប់ព្រឹត្តិការណ៍",
+  "appearanceDarkMode": "មុខងារងងឹត",
+  "appearanceLightColor": "ពណ៌ផ្ទៃប្រើប្រាស់ភ្លឺ",
+  "appearanceNormalOnly": "អនុវត្តចំពោះផ្ទៃប្រើប្រាស់ធម្មតា; ព្រឹត្តិការណ៍រក្សាពណ៌ផ្ទាល់ខ្លួន។",
+  "appearanceRed": "ក្រហម",
+  "appearanceGreen": "បៃតង",
+  "appearanceBlue": "ខៀវ",
+  "appearanceInvalidColor": "មិនអនុញ្ញាតពណ៌ស និងខ្មៅទេ។",
+  "appearanceApply": "អនុវត្ត",
+  "appearanceButton": "ប៊ូតុង {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "christmasGoodTeam": "ក្មេងល្អ",
+  "christmasNaughtyTeam": "ក្មេងខិល"
 }
