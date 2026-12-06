@@ -178,10 +178,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
         widthFactor: 0.42,
         child: SizedBox(
           height: height,
-          child: GamePanel(
-            padding: EdgeInsets.symmetric(horizontal: 16, vertical: (height * 0.10).clamp(6.0, 14.0).toDouble()),
-            radius: 16,
-            child: LayoutBuilder(
+          child: GameTitle.panel(
+            LayoutBuilder(
               builder: (context, constraints) {
                 final titleSize = (constraints.maxHeight * (_hasPlayers ? 0.31 : 0.38)).clamp(18.0, 24.0).toDouble();
 
@@ -235,7 +233,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                   ]
                 );
               }
-            )
+            ),
+            padding: EdgeInsets.symmetric(horizontal: 16, vertical: (height * 0.10).clamp(6.0, 14.0).toDouble())
           )
         )
       )

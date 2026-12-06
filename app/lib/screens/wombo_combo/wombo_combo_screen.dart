@@ -261,22 +261,19 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
       builder: (context, constraints) {
         final width = constraints.maxWidth;
         final inset = width * LayoutMetrics.boardInsetFraction;
-        return GamePanel(
-          width: double.infinity,
-          padding: EdgeInsets.symmetric(horizontal: inset, vertical: LayoutMetrics.screenH(context, 16)),
-          radius: width * (18 / 379),
-          child: Column(
+        return GameTitle.panel(
+          Column(
             mainAxisSize: MainAxisSize.min,
             children: [
               SizedBox(
                 height: LayoutMetrics.screenH(context, 35),
-                child: AdaptiveScrollableText(
+                child: Semantics(header: true, child: AdaptiveScrollableText(
                   text: 'Wombo Combo',
                   maxFontSize: width * (28 / 379) * LayoutMetrics.safety,
                   minFontSize: width * (18 / 379) * LayoutMetrics.safety,
                   maxLines: 2,
-                  style: GameTitle.titleStyle(shadow: true, letterSpacing: -0.5)
-                )
+                  style: GameTitle.titleStyle(letterSpacing: -0.5)
+                ))
               ),
               SizedBox(height: LayoutMetrics.screenH(context, 12)),
               GameActionButton(
@@ -312,7 +309,8 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                 )
               )
             ]
-          )
+          ),
+          padding: EdgeInsets.symmetric(horizontal: inset, vertical: LayoutMetrics.screenH(context, 16))
         );
       }
     );

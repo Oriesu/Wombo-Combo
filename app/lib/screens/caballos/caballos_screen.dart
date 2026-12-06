@@ -195,30 +195,14 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
     return '${context.l10n.gameHorseRace}. $positions$cards';
   }
 
-  Widget _buildHeader(_HorseRaceLayout layout) {
-    return SizedBox(
-      height: layout.headerHeight,
-      child: GamePanel(
-        width: double.infinity,
-        padding: const EdgeInsets.symmetric(horizontal: 20),
-        alignment: Alignment.center,
-        radius: 20,
-        shadows: [
-          BoxShadow(color: Colors.black.withValues(alpha: 0.3), blurRadius: 8, offset: const Offset(0, 8))
-        ],
-        child: Row(
-          children: [
-            Expanded(
-              child: FittedBox(
-                fit: BoxFit.scaleDown,
-                child: GameTitle(text: context.l10n.gameHorseRace, fontSize: LayoutMetrics.font(context, 28))
-              )
-            )
-          ]
-        )
-      )
-    );
-  }
+  Widget _buildHeader(_HorseRaceLayout layout) => SizedBox(
+    height: layout.headerHeight,
+    child: GameTitle.panel(
+      FittedBox(fit: BoxFit.scaleDown,
+        child: GameTitle(text: context.l10n.gameHorseRace, fontSize: LayoutMetrics.font(context, 28))),
+      padding: const EdgeInsets.symmetric(horizontal: 20), alignment: Alignment.center
+    )
+  );
 
   Widget _buildTrack(_HorseRaceLayout layout) {
     return SizedBox(

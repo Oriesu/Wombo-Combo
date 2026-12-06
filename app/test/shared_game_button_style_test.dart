@@ -69,7 +69,7 @@ void main() {
         await tester.pumpWidget(MaterialApp(
           theme: AppEventPalette.forMode(event, dark: isDark),
           home: Scaffold(body: Column(children: [
-            GameTitle.panel('Mode', 25),
+            GameTitle.panel(GameTitle.heading('Mode', GameTitle.titleStyle(fontSize: 25))),
             const GamePanel(key: ValueKey('appearance-grid-test'), christmasRed: true, child: SizedBox(height: 32))
           ]))
         ));
@@ -79,6 +79,8 @@ void main() {
         expect(titlePanel, findsOneWidget);
         final panels = tester.widgetList<GamePanel>(find.byType(GamePanel)).toList();
         expect(panels.first.christmasRed, isFalse);
+        expect(panels.first.radius, 18);
+        expect(panels.first.shadows, hasLength(1));
         expect(panels.last.christmasRed, isTrue);
         final expectedBar = event == AppEventTheme.normal ? Colors.transparent
             : isDark || event == AppEventTheme.halloween ? Colors.black

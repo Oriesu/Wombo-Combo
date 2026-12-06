@@ -400,33 +400,21 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
       );
     }
 
-    return GamePanel(
-      width: double.infinity,
-      padding: EdgeInsets.all(metrics.headerPadding),
-      shadows: [
-        BoxShadow(color: Colors.black.withValues(alpha: 0.3), blurRadius: 6, offset: const Offset(0, 6))
-      ],
-      child: Stack(
-        alignment: Alignment.center,
-        children: [
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 32),
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(minHeight: 36),
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  GameTitle(text: _title(), fontSize: metrics.headerTitleFontSize, shadow: true),
-                  if (turnContent != null) ...[
-                    SizedBox(height: metrics.headerHeight * 0.13),
-                    turnContent
-                  ]
-                ]
-              )
-            )
-          )
-        ]
-      )
+    return GameTitle.panel(
+      ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 36),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            GameTitle(text: _title(), fontSize: metrics.headerTitleFontSize),
+            if (turnContent != null) ...[
+              SizedBox(height: metrics.headerHeight * 0.13),
+              turnContent
+            ]
+          ]
+        )
+      ),
+      padding: EdgeInsets.symmetric(horizontal: metrics.headerPadding + 32, vertical: metrics.headerPadding)
     );
   }
 

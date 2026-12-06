@@ -248,12 +248,8 @@ class VersusGameFrame extends StatelessWidget {
                         child: Column(
                           mainAxisSize: MainAxisSize.min,
                           children: [
-                            if (showTitle || displayPlayers) panel(
-                              child: Stack(
-                                children: [
-                                  Padding(
-                                    padding: const EdgeInsets.symmetric(horizontal: 36),
-                                    child: Column(
+                            if (showTitle || displayPlayers) GameTitle.panel(
+                              Column(
                                 mainAxisSize: MainAxisSize.min,
                                 children: [
                                   if (showTitle) GameTitle.heading(title.toUpperCase(),
@@ -291,10 +287,8 @@ class VersusGameFrame extends StatelessWidget {
                                     )
                                   ]
                                 ]
-                                    )
-                                  )
-                                ]
-                              )
+                              ),
+                              padding: const EdgeInsets.symmetric(horizontal: 52, vertical: 14)
                             ),
                             if (displayBetPrompt || (instructions?.isNotEmpty ?? false)) ...[
                               const SizedBox(height: 12),

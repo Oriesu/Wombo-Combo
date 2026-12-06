@@ -412,7 +412,7 @@ BoxDecoration gameGridCardDecoration(BuildContext context, BorderRadius radius, 
 );
 
 class GameTitle extends Text {
-  GameTitle({super.key, required String text, required double fontSize, bool shadow = false})
+  GameTitle({super.key, required String text, required double fontSize, bool shadow = true})
       : super(text, style: titleStyle(fontSize: fontSize, shadow: shadow), textAlign: TextAlign.center);
 
   static Widget heading(String text, TextStyle style, {int? maxLines}) => Semantics(
@@ -420,12 +420,15 @@ class GameTitle extends Text {
       maxLines: maxLines, overflow: maxLines == null ? null : TextOverflow.ellipsis)
   );
 
-  static Widget panel(String text, double fontSize, {int? maxLines}) => GamePanel(
-    width: double.infinity, padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-    child: heading(text, titleStyle(fontSize: fontSize), maxLines: maxLines)
+  static Widget panel(Widget child, {
+    EdgeInsetsGeometry padding = const EdgeInsets.symmetric(horizontal: 16, vertical: 10), AlignmentGeometry? alignment
+  }) => GamePanel(
+    width: double.infinity, padding: padding, alignment: alignment,
+    shadows: [BoxShadow(color: Colors.black.withValues(alpha: 0.3), blurRadius: 6, offset: const Offset(0, 6))],
+    child: child
   );
 
-  static TextStyle titleStyle({double? fontSize, bool shadow = false, double? letterSpacing}) => TextStyle(
+  static TextStyle titleStyle({double? fontSize, bool shadow = true, double? letterSpacing}) => TextStyle(
     fontSize: fontSize,
     fontWeight: FontWeight.w800,
     color: AppEventPalette.headingColor,
