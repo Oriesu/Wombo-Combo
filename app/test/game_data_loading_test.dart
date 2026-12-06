@@ -26,7 +26,7 @@ void main() {
     final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_ES.json'));
     final catalog = jsonDecode(raw) as Map<String, dynamic>;
     final expected = (catalog['retos'] as List<dynamic>).cast<String>().toList();
-    expect(expected.length, usesIosTarget ? 253 : 285);
+    expect(expected.length, usesIosTarget ? 252 : 284);
     await GameData.loadForLocale(const Locale('es', 'ES'));
     expect(GameData.retos, orderedEquals(expected));
   });
