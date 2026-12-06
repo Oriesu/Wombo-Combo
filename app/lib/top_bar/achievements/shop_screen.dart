@@ -112,7 +112,6 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
         final ink = AppEventPalette.headingColor;
         final gap = LayoutMetrics.byWidth(context, 16);
         final previewSize = LayoutMetrics.byWidth(context, 160);
-        final seasonal = AppEventPalette.isSeasonal;
         return Dialog(
           key: const ValueKey('shop-offer'),
           backgroundColor: Colors.transparent,
@@ -150,12 +149,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                     }
                     setDialogState(() { purchasing = false; purchaseFailed = true; });
                   },
-                  style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-                    minimumSize: const Size(120, 48),
-                    backgroundColor: seasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
-                    foregroundColor: seasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
-                    shape: const RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius)
-                  )),
+                  style: GameActionButton.actionStyle(context, minimumSize: const Size(120, 48)),
                   child: Text(context.l10n.shopText('buy'))
                 ),
                 if (purchaseFailed)

@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
+import '../../../common/screen_components.dart';
 import '../../../common/seasonal_cards.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
@@ -233,12 +234,9 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
       width: double.infinity,
       child: ElevatedButton(
         onPressed: _flippingCard ? null : callback,
-        style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-          minimumSize: const Size(0, 50),
-          backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.forPlayer(_turn).fill(context, const Color(0xFF18AADD)),
-          foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(_turn).foreground(context, Colors.white),
-          shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-            side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none))),
+        style: GameActionButton.actionStyle(context, tone: LightButtonTone.forPlayer(_turn),
+          fallback: const Color(0xFF18AADD), minimumSize: const Size(0, 50),
+          side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none),
         child: Text(label, textAlign: TextAlign.center)
       )
     )

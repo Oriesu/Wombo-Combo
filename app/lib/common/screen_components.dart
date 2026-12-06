@@ -439,17 +439,42 @@ class GamePlayerPalette {
 }
 
 class GameActionButton extends ElevatedButton {
-  static ButtonStyle versusStyle(BuildContext context, {required int player, double minimumHeight = 50}) =>
-    LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-      minimumSize: Size(0, minimumHeight),
-      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.forPlayer(player).fill(context, const Color(0xFF0066FF)),
-      foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(player).foreground(context, Colors.white),
-      shape: RoundedRectangleBorder(
-        borderRadius: LightButtonTone.borderRadius,
-        side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-            : (AppAccessibility.highContrast(context) ? Colors.white : Colors.white24))
-      )
-    ));
+  static ButtonStyle actionStyle(BuildContext context, {
+    LightButtonTone? tone = LightButtonTone.first, Color fallback = const Color(0xFF0066FF),
+    Size? minimumSize, EdgeInsetsGeometry? padding, Color? disabledFill, Color? disabledForeground,
+    BorderSide side = BorderSide.none, BorderRadiusGeometry radius = LightButtonTone.borderRadius
+  }) => LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+    backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : (tone?.fill(context, fallback) ?? fallback),
+    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : (tone?.foreground(context, Colors.white) ?? Colors.white),
+    disabledBackgroundColor: disabledFill, disabledForegroundColor: disabledForeground,
+    minimumSize: minimumSize, padding: padding,
+    shape: RoundedRectangleBorder(borderRadius: radius, side: side)
+  ));
+
+  static ButtonStyle versusStyle(BuildContext context, {required int player, double minimumHeight = 50}) => actionStyle(
+    context, tone: LightButtonTone.forPlayer(player), minimumSize: Size(0, minimumHeight),
+    side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
+        : (AppAccessibility.highContrast(context) ? Colors.white : Colors.white24))
+  );
+
+  static ButtonStyle playerStyle(BuildContext context, {
+    required Color fill, required Color foreground, required bool enabled, required bool highContrast,
+    required double disabledAlpha, Color normalBorder = Colors.white38, double radius = 14,
+    EdgeInsetsGeometry? padding, Size? minimumSize, double? elevation
+  }) => LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+    backgroundColor: fill, foregroundColor: foreground,
+    disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
+        : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledRed : fill.withValues(alpha: disabledAlpha),
+    disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
+        : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledOnRed : foreground,
+    padding: padding, minimumSize: minimumSize, elevation: elevation,
+    shape: RoundedRectangleBorder(
+      borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(radius),
+      side: BorderSide(width: AppEventPalette.isSeasonal || highContrast ? 2 : 1,
+        color: AppEventPalette.christmasDarkStyled && !enabled ? AppEventPalette.christmasDisabledRedBorder
+            : AppEventPalette.isSeasonal ? AppEventPalette.border(context) : (highContrast ? Colors.white : normalBorder))
+    )
+  ));
 
   static ButtonStyle navigationStyle(BuildContext context, {
     required LightButtonTone tone, required Color fallback, required bool enabled, required EdgeInsetsGeometry padding,
@@ -459,21 +484,17 @@ class GameActionButton extends ElevatedButton {
     final festiveDark = AppEventPalette.christmasDarkStyled;
     final seasonal = AppEventPalette.isSeasonal;
     final fill = seasonal ? AppEventPalette.action(context) : tone.fill(context, fallback);
-    return LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-      backgroundColor: fill,
-      foregroundColor: seasonal ? AppEventPalette.actionText(context) : tone.foreground(context, Colors.white),
-      disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
+    return actionStyle(context, tone: tone, fallback: fallback, padding: padding,
+      disabledFill: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
           : festiveDark ? AppEventPalette.christmasDisabledRed
           : festiveLight ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0))
           : (disabledFill ?? fill.withValues(alpha: seasonal ? seasonalDisabledAlpha : 0.3)),
-      disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
+      disabledForeground: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
           : festiveDark ? AppEventPalette.christmasDisabledOnRed
           : festiveLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : (disabledForeground ?? Colors.white.withValues(alpha: 0.5)),
-      padding: padding,
-      shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-        side: seasonal ? BorderSide(width: 1.5, color: festiveDark && !enabled ? AppEventPalette.christmasDisabledRedBorder
-            : AppEventPalette.border(context).withValues(alpha: festiveLight && !enabled ? 0.45 : 1)) : BorderSide.none)
-    ));
+      side: seasonal ? BorderSide(width: 1.5, color: festiveDark && !enabled ? AppEventPalette.christmasDisabledRedBorder
+          : AppEventPalette.border(context).withValues(alpha: festiveLight && !enabled ? 0.45 : 1)) : BorderSide.none
+    );
   }
 
   GameActionButton({super.key, required super.child, super.style, required VoidCallback? onPressed})

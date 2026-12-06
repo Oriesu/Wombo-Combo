@@ -146,15 +146,10 @@ class VersusGameFrame extends StatelessWidget {
                               AppAudioController.instance.playTick();
                               (next ?? start)?.call();
                             },
-                            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+                            style: GameActionButton.actionStyle(context, tone: start != null ? LightButtonTone.first : null,
                               minimumSize: const Size(0, 50),
-                              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : (start != null ? LightButtonTone.first.fill(context, const Color(0xFF0066FF)) : const Color(0xFF0066FF)),
-                              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : (start != null ? LightButtonTone.first.foreground(context, Colors.white) : Colors.white),
-                              shape: RoundedRectangleBorder(
-                                borderRadius: LightButtonTone.borderRadius,
-                                side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
-                                    : (highContrast ? Colors.white : Colors.white24), width: AppEventPalette.isSeasonal ? 1.5 : 1))
-                            )),
+                              side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
+                                : (highContrast ? Colors.white : Colors.white24), width: AppEventPalette.isSeasonal ? 1.5 : 1)),
                             child: Text(buttonLabel, textAlign: TextAlign.center, style: TextStyle(
                                 fontWeight: FontWeight.w700,
                                 fontSize: LayoutMetrics.font(context, 15))

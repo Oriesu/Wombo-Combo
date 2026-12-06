@@ -75,26 +75,10 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
           height: buttonHeight,
           child: ElevatedButton(
             onPressed: _finished ? null : () => _tap(player),
-            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-              backgroundColor: color,
-              foregroundColor: playerForeground,
-              disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
-                ? AppEventPalette.christmasDisabledRed : color.withValues(alpha: 0.65),
-              disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText : AppEventPalette.christmasDarkStyled
-                ? AppEventPalette.christmasDisabledOnRed : playerForeground,
-              padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6),
-              minimumSize: const Size(0, 48),
-              elevation: 0,
-              shape: RoundedRectangleBorder(
-                borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(16),
-                side: BorderSide(
-                  width: AppEventPalette.isSeasonal ? 2 : (highContrast ? 2 : 1),
-                  color: AppEventPalette.christmasDarkStyled && (_finished)
-                    ? AppEventPalette.christmasDisabledRedBorder
-                    : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white.withValues(
-                      alpha: highContrast ? 1 : 0.35)))
-              )
-            )),
+            style: GameActionButton.playerStyle(context, fill: color, foreground: playerForeground,
+              enabled: !_finished, highContrast: highContrast, disabledAlpha: 0.65,
+              normalBorder: Colors.white.withValues(alpha: 0.35), radius: 16,
+              padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6), minimumSize: const Size(0, 48), elevation: 0),
             child: ExcludeSemantics(
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
