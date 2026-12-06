@@ -225,45 +225,23 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
   Widget _counter(String title, int current, int minimum, int maximum,
       ValueChanged<int> onChange) {
     final control = LayoutMetrics.byWidth(context, 46, minimum: 44, maximum: 48);
+    final color = AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : gold;
+    Widget step(int delta, IconData icon, bool enabled) => IconButton(
+      tooltip: '$title: ${current + delta}',
+      onPressed: enabled ? () => onChange(current + delta) : null,
+      icon: Icon(icon), iconSize: control * 0.56, color: color,
+      disabledColor: AppEventPalette.christmasDarkStyled ? color.withValues(alpha: 0.55)
+          : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+              ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white30),
+      padding: EdgeInsets.zero, constraints: BoxConstraints.tightFor(width: control, height: control)
+    );
     return Row(children: [
-      Expanded(
-        child: Text(title, style: TextStyle(
-            color: AppEventPalette.christmasIndicatorText,
-            fontSize: LayoutMetrics.font(context, 15)
-          )
-        )
-      ),
-      IconButton(
-        tooltip: '$title: ${current - 1}',
-        onPressed: current > minimum ? () => onChange(current - 1) : null,
-        icon: const Icon(Icons.remove_circle_outline),
-        iconSize: control * 0.56,
-        color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : gold,
-        disabledColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.55)
-          : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white30),
-        padding: EdgeInsets.zero,
-        constraints: BoxConstraints.tightFor(width: control, height: control)
-      ),
-      SizedBox(
-        width: control * 0.65,
-        child: Text(current.toString(), textAlign: TextAlign.center, style: TextStyle(
-            color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : gold,
-            fontSize: LayoutMetrics.font(context, 20),
-            fontWeight: FontWeight.bold
-          )
-        )
-      ),
-      IconButton(
-        tooltip: '$title: ${current + 1}',
-        onPressed: current < maximum ? () => onChange(current + 1) : null,
-        icon: const Icon(Icons.add_circle_outline),
-        iconSize: control * 0.56,
-        color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : gold,
-        disabledColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.55)
-          : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white30),
-        padding: EdgeInsets.zero,
-        constraints: BoxConstraints.tightFor(width: control, height: control)
-      )
+      Expanded(child: Text(title, style: TextStyle(
+        color: AppEventPalette.christmasIndicatorText, fontSize: LayoutMetrics.font(context, 15)))),
+      step(-1, Icons.remove_circle_outline, current > minimum),
+      SizedBox(width: control * 0.65, child: Text(current.toString(), textAlign: TextAlign.center,
+        style: TextStyle(color: color, fontSize: LayoutMetrics.font(context, 20), fontWeight: FontWeight.bold))),
+      step(1, Icons.add_circle_outline, current < maximum)
     ]);
   }
 
@@ -283,6 +261,11 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
     final gap = (MediaQuery.sizeOf(context).height * 0.010).clamp(5.0, 9.0).toDouble();
     final inset = LayoutMetrics.byWidth(context, 12, minimum: 9, maximum: 14);
     final smallText = LayoutMetrics.font(context, 13);
+    final dividerColor = AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen.withValues(alpha: 0.6) : Colors.white24;
+    final infoColor = AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82) : Colors.white60;
+    Widget divider() => Divider(height: gap * 1.2, color: dividerColor);
+    Widget info(String key) => Text(t(key), style: TextStyle(color: infoColor, fontSize: smallText));
+
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -324,8 +307,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
             children: [
               if (_anonymousMode) ...[
                 _counter(context.l10n.playersLabel, _anonymousPlayerCount, 0, 99, _setAnonymousPlayerCount),
-                Divider(height: gap * 1.2,
-                  color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen.withValues(alpha: 0.6) : Colors.white24)
+                divider()
               ],
               _counter(t('impostorCounter'), _impostors, 1,
                 maxImpostors < 1 ? 1 : maxImpostors, (value) {
@@ -338,22 +320,16 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                   _capSelectedWords();
                 });
               }),
-              Divider(height: gap * 1.2,
-                color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen.withValues(alpha: 0.6) : Colors.white24),
+              divider(),
               _counter(t('undercoverCounter'), _infiltrators, 0, half - _impostors < 0 ? 0 : half - _impostors, (value) => setState(() {
                   _infiltrators = value;
                   _capSelectedWords();
                 })
               ),
-              Text(t('undercoverInfo'), style: TextStyle(
-                color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82) : Colors.white60,
-                fontSize: smallText)),
-              Divider(height: gap * 1.2,
-                color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen.withValues(alpha: 0.6) : Colors.white24),
+              info('undercoverInfo'),
+              divider(),
               _counter(t('keyWords'), _wordCount, 1, _maxWords < 1 ? 1 : _maxWords, (value) => setState(() => _wordCount = value)),
-              Text(t('keyWordsInfo'), style: TextStyle(
-                color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82) : Colors.white60,
-                fontSize: smallText))
+              info('keyWordsInfo')
             ]
           ),
           padding: EdgeInsets.symmetric(horizontal: inset, vertical: gap * 0.6)
@@ -369,9 +345,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                 dense: true,
                 contentPadding: EdgeInsets.zero,
                 title: Text(t('secretVoting'), style: TextStyle(color: AppEventPalette.christmasIndicatorText)),
-                subtitle: Text(t('secretVotingInfo'), style: TextStyle(
-                  color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82) : Colors.white60,
-                  fontSize: smallText)),
+                subtitle: info('secretVotingInfo'),
                 value: _secret,
                 activeColor: switchRed,
                 activeTrackColor: switchRed?.withValues(alpha: 0.65),
@@ -388,9 +362,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                   contentPadding: EdgeInsets.zero,
                   title: Text(t('multipleRounds'), style: TextStyle(
                     color: AppEventPalette.christmasIndicatorText)),
-                  subtitle: Text(t('multipleRoundsInfo'), style: TextStyle(
-                    color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82) : Colors.white60,
-                    fontSize: smallText)),
+                  subtitle: info('multipleRoundsInfo'),
                   value: _multiple,
                   activeColor: switchRed,
                   activeTrackColor: switchRed?.withValues(alpha: 0.65),

@@ -285,7 +285,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
           onTap: activate,
           child: Opacity(
             opacity: AppEventPalette.isHalloween
-              || (AppEventPalette.usesFestiveSurfaces && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled))
+              || (AppEventPalette.usesFestiveSurfaces)
                 ? 1.0 : (enabled ? 1.0 : 0.4),
             child: Container(
               height: double.infinity,
@@ -317,7 +317,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                 children: [
                   Flexible(flex: 3, child: FittedBox(fit: BoxFit.scaleDown,
                     child: Opacity(opacity: AppEventPalette.isHalloween && !enabled ? 0.85
-                      : (AppEventPalette.usesFestiveSurfaces && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
+                      : (AppEventPalette.usesFestiveSurfaces
                         && !enabled ? 0.55 : 1.0),
                       child: iconWidget))),
                   SizedBox(height: LayoutMetrics.screenH(context, 4)),
@@ -465,19 +465,16 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                                       ? AppEventPalette.headingColor.withValues(alpha: 0.72) : AppEventPalette.lightTextColor(Colors.white54)),
                                   filled: true,
                                   fillColor: AppEventPalette.usesFestiveSurfaces
-                                    && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
                                       ? AppEventPalette.gridCardColor : Colors.white.withValues(alpha: 0.1),
                                   border: OutlineInputBorder(
                                     borderRadius: BorderRadius.circular(layoutViewportWidth * (10 / 372)),
                                     borderSide: BorderSide.none
                                   ),
                                   enabledBorder: AppEventPalette.usesFestiveSurfaces
-                                    && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
                                       ? OutlineInputBorder(borderRadius: BorderRadius.circular(layoutViewportWidth * (10 / 372)),
                                           borderSide: BorderSide(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasCard
                                             : AppEventPalette.festiveNeutral, width: 1.5)) : null,
                                   focusedBorder: AppEventPalette.usesFestiveSurfaces
-                                    && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
                                       ? OutlineInputBorder(borderRadius: BorderRadius.circular(layoutViewportWidth * (10 / 372)),
                                           borderSide: BorderSide(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasCard
                                             : AppEventPalette.festiveNeutral, width: 2)) : null,
@@ -652,6 +649,10 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final content = Container(
+      decoration: GameScaffold.decorationFor(context),
+      child: SafeArea(top: false, child: _buildViewportBody())
+    );
     return Scaffold(
       backgroundColor: AppAccessibility.highContrast(context) ? Colors.black : AppEventPalette.scaffoldColor(context),
       extendBodyBehindAppBar: true,
@@ -659,19 +660,13 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
       body: usesWebGameLayout ? Stack(
         fit: StackFit.expand,
         children: [
-          Container(
-            decoration: GameScaffold.decorationFor(context),
-            child: SafeArea(top: false, child: _buildViewportBody())
-          ),
+          content,
           if (_startingGame)
             const Positioned.fill(
               child: ColoredBox(color: Color(0x99000000), child: Center(child: CircularProgressIndicator(color: Color(0xFF29B6F6))))
             )
         ]
-      ) : Container(
-        decoration: GameScaffold.decorationFor(context),
-        child: SafeArea(top: false, child: _buildViewportBody())
-      )
+      ) : content
     );
   }
 }

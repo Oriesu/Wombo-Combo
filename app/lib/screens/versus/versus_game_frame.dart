@@ -256,13 +256,9 @@ class VersusGameFrame extends StatelessWidget {
                                     child: Column(
                                 mainAxisSize: MainAxisSize.min,
                                 children: [
-                                  if (showTitle) Semantics(
-                                    header: true,
-                                    child: Text(title.toUpperCase(), textAlign: TextAlign.center, style: TextStyle(
-                                        color: AppEventPalette.lightTextColor(Colors.white),
-                                        fontSize: LayoutMetrics.font(context, 23),
-                                        fontWeight: FontWeight.w800))
-                                  ),
+                                  if (showTitle) GameTitle.heading(title.toUpperCase(), TextStyle(
+                                    color: AppEventPalette.lightTextColor(Colors.white),
+                                    fontSize: LayoutMetrics.font(context, 23), fontWeight: FontWeight.w800)),
                                   if (displayPlayers) ...[
                                     if (showTitle) const SizedBox(height: 12),
                                     Row(

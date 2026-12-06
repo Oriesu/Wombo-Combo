@@ -415,6 +415,10 @@ class GameTitle extends Text {
   GameTitle({super.key, required String text, required double fontSize, bool shadow = false})
       : super(text, style: titleStyle(fontSize: fontSize, shadow: shadow), textAlign: TextAlign.center);
 
+  static Widget heading(String text, TextStyle style) => Semantics(
+    header: true, child: Text(text, textAlign: TextAlign.center, style: style)
+  );
+
   static TextStyle titleStyle({double? fontSize, bool shadow = false, double? letterSpacing}) => TextStyle(
     fontSize: fontSize,
     fontWeight: FontWeight.w800,
@@ -496,6 +500,17 @@ class GameActionButton extends ElevatedButton {
           : AppEventPalette.border(context).withValues(alpha: festiveLight && !enabled ? 0.45 : 1)) : BorderSide.none
     );
   }
+
+  static Widget turn(BuildContext context, {
+    required int player, required String label, required VoidCallback? onPressed,
+    double minimumHeight = 50, double fontSize = 16, FontWeight? fontWeight
+  }) => SizedBox(
+    width: double.infinity,
+    child: ElevatedButton(
+      onPressed: onPressed, style: versusStyle(context, player: player, minimumHeight: minimumHeight),
+      child: Text(label, textAlign: TextAlign.center, style: TextStyle(fontSize: LayoutMetrics.font(context, fontSize), fontWeight: fontWeight))
+    )
+  );
 
   GameActionButton({super.key, required super.child, super.style, required VoidCallback? onPressed})
       : super(onPressed: onPressed == null ? null : () {

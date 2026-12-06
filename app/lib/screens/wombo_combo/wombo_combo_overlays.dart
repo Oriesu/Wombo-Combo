@@ -59,6 +59,24 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
     )
   );
 
+  Widget _overlayPanel(OverlayLayoutMetrics metrics, Widget child, {double padding = 30, double shadowOffset = 20}) => GamePanel(
+    width: metrics.dialogWidth(), constraints: BoxConstraints(maxWidth: metrics.dialogWidth()),
+    margin: EdgeInsets.all(metrics.gap(20)), padding: EdgeInsets.all(metrics.padding(padding)),
+    color: AppEventPalette.normalTone(const Color(0xFF2a0044), 0.34), radius: 25,
+    borderColor: Colors.white.withValues(alpha: 0.2),
+    shadows: [BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: 30, offset: Offset(0, shadowOffset))],
+    child: child
+  );
+
+  Widget _overlayTitle(OverlayLayoutMetrics metrics, String text, {double size = 32}) => Text(
+    text, textAlign: TextAlign.center, style: TextStyle(
+      fontSize: metrics.font(size, minimum: 18), fontWeight: FontWeight.bold,
+      color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen
+          : AppEventPalette.isChristmas ? AppEventPalette.festiveNeutral : const Color(0xFFFFCC00),
+      shadows: const [Shadow(blurRadius: 10, color: Colors.black)]
+    )
+  );
+
   Widget _buildDiceOverlay(WomboComboLogic gameLogic) {
     final metrics = OverlayLayoutMetrics(MediaQuery.sizeOf(context));
     return GameOverlayLayer(
@@ -77,16 +95,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
               child: SingleChildScrollView(
                 child: GestureDetector(
                   onTap: () {},
-                  child: GamePanel(
-                    width: metrics.dialogWidth(),
-                    constraints: BoxConstraints(maxWidth: metrics.dialogWidth()),
-                    margin: EdgeInsets.all(metrics.gap(20)),
-                    padding: EdgeInsets.all(metrics.padding(30)),
-                    color: AppEventPalette.normalTone(const Color(0xFF2a0044), 0.34),
-                    radius: 25,
-                    borderColor: Colors.white.withValues(alpha: 0.2),
-                    shadows: [BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: 30, offset: const Offset(0, 20))],
-                    child: Column(
+                  child: _overlayPanel(metrics, Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         Container(
@@ -109,20 +118,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                         SizedBox(height: metrics.gap(25)),
 
                         if (gameLogic.diceOverlayTitle.isNotEmpty) ...[
-                          Text(
-                            gameLogic.diceOverlayTitle,
-                            style: TextStyle(
-                              fontSize: metrics.font(32, minimum: 18),
-                              fontWeight: FontWeight.bold,
-                              color: AppEventPalette.christmasDarkStyled
-                                ? AppEventPalette.christmasAccentGreen
-                                  : AppEventPalette.isChristmas ? AppEventPalette.festiveNeutral : const Color(0xFFFFCC00),
-                              shadows: [
-                                Shadow(blurRadius: 10, color: Colors.black)
-                              ]
-                            ),
-                            textAlign: TextAlign.center
-                          ),
+                          _overlayTitle(metrics, gameLogic.diceOverlayTitle),
                           SizedBox(height: metrics.gap(20))
                         ],
 
@@ -213,36 +209,14 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
             child: SingleChildScrollView(
               child: GestureDetector(
                 onTap: () {},
-                child: GamePanel(
-                  width: metrics.dialogWidth(),
-                  constraints: BoxConstraints(maxWidth: metrics.dialogWidth()),
-                  margin: EdgeInsets.all(metrics.gap(20)),
-                  padding: EdgeInsets.all(metrics.padding(30)),
-                  color: AppEventPalette.normalTone(const Color(0xFF2a0044), 0.34),
-                  radius: 25,
-                  borderColor: Colors.white.withValues(alpha: 0.2),
-                  shadows: [BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: 30, offset: const Offset(0, 20))],
-                  child: Column(
+                child: _overlayPanel(metrics, Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
                       _buildOverlayPlayerHeader(metrics, gameLogic.currentPlayerName, gameLogic.currentPlayerPosition),
 
                       SizedBox(height: metrics.gap(25)),
 
-                      Text(
-                        context.l10n.game321Drink,
-                        style: TextStyle(
-                          fontSize: metrics.font(32, minimum: 18),
-                          fontWeight: FontWeight.bold,
-                          color: AppEventPalette.christmasDarkStyled
-                            ? AppEventPalette.christmasAccentGreen
-                              : AppEventPalette.isChristmas ? AppEventPalette.festiveNeutral : const Color(0xFFFFCC00),
-                          shadows: [
-                            Shadow(blurRadius: 10, color: Colors.black)
-                          ]
-                        ),
-                        textAlign: TextAlign.center
-                      ),
+                      _overlayTitle(metrics, context.l10n.game321Drink),
 
                       SizedBox(height: metrics.gap(20)),
 
@@ -432,43 +406,30 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
     );
   }
 
+  ButtonStyle _victoryButtonStyle(OverlayLayoutMetrics metrics, Color fill) => ElevatedButton.styleFrom(
+    backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : fill,
+    foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground : Colors.white,
+    padding: EdgeInsets.symmetric(horizontal: metrics.padding(24), vertical: metrics.gap(16)),
+    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
+      side: AppEventPalette.isChristmas ? BorderSide(color: AppEventPalette.christmasInsetBorder) : BorderSide.none),
+    elevation: 6, shadowColor: (AppEventPalette.isChristmas ? AppEventPalette.christmasInsetBorder : fill).withValues(alpha: 0.4),
+    minimumSize: Size(metrics.buttonHeight, metrics.buttonHeight)
+  );
+
   Widget _buildVictoryOverlay(BuildContext context, WomboComboLogic gameLogic) {
     final metrics = OverlayLayoutMetrics(MediaQuery.sizeOf(context));
     return GameOverlayLayer(
       opacity: 0.9,
       child: Center(
         child: SingleChildScrollView(
-          child: GamePanel(
-            width: metrics.dialogWidth(),
-            constraints: BoxConstraints(maxWidth: metrics.dialogWidth()),
-            margin: EdgeInsets.all(metrics.gap(20)),
-            padding: EdgeInsets.all(metrics.padding(40)),
-            color: AppEventPalette.normalTone(const Color(0xFF2a0044), 0.34),
-            radius: 25,
-            borderColor: Colors.white.withValues(alpha: 0.2),
-            shadows: [
-              BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: 30, offset: const Offset(0, 15))
-            ],
-            child: Column(
+          child: _overlayPanel(metrics, Column(
               mainAxisSize: MainAxisSize.min,
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Image.asset('assets/icons/celebrate.webp', width: metrics.icon(80), height: metrics.icon(80), fit: BoxFit.contain,
                   excludeFromSemantics: true),
                 SizedBox(height: metrics.gap(20)),
-                Text(
-                  context.l10n.congratulations,
-                  style: TextStyle(
-                    fontSize: metrics.font(40, minimum: 18),
-                    fontWeight: FontWeight.bold,
-                    color: AppEventPalette.christmasDarkStyled
-                      ? AppEventPalette.christmasAccentGreen : AppEventPalette.isChristmas ? AppEventPalette.festiveNeutral : const Color(0xFFFFCC00),
-                    shadows: [
-                      Shadow(blurRadius: 10, color: Colors.black)
-                    ]
-                  ),
-                  textAlign: TextAlign.center
-                ),
+                _overlayTitle(metrics, context.l10n.congratulations, size: 40),
                 SizedBox(height: metrics.gap(15)),
                 Builder(builder: (context) {
                   const marker = '\u0001';
@@ -488,17 +449,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                   children: [
                     GameActionButton(
                       onPressed: gameLogic.restartGame,
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : const Color(0xFF00CC55),
-                        foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground : Colors.white,
-                        padding: EdgeInsets.symmetric(horizontal: metrics.padding(24), vertical: metrics.gap(16)),
-                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
-                              side: AppEventPalette.isChristmas ? BorderSide(color: AppEventPalette.christmasInsetBorder) : BorderSide.none),
-                        elevation: 6,
-                        shadowColor: (AppEventPalette.isChristmas ? AppEventPalette.christmasInsetBorder
-                          : const Color(0xFF00CC55)).withValues(alpha: 0.4),
-                        minimumSize: Size(metrics.buttonHeight, metrics.buttonHeight)
-                      ),
+                      style: _victoryButtonStyle(metrics, const Color(0xFF00CC55)),
                       child: Text(context.l10n.playAgain, style: TextStyle( fontSize: metrics.font(16, minimum: 10), fontWeight: FontWeight.w600 ))
                     ),
 
@@ -506,17 +457,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
 
                     GameActionButton(
                       onPressed: () => Navigator.of(context).pop(),
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : const Color(0xFFFF6B6B),
-                        foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground : Colors.white,
-                        padding: EdgeInsets.symmetric(horizontal: metrics.padding(24), vertical: metrics.gap(16)),
-                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
-                              side: AppEventPalette.isChristmas ? BorderSide(color: AppEventPalette.christmasInsetBorder) : BorderSide.none),
-                        elevation: 6,
-                        shadowColor: (AppEventPalette.isChristmas ? AppEventPalette.christmasInsetBorder
-                          : const Color(0xFFFF6B6B)).withValues(alpha: 0.4),
-                        minimumSize: Size(metrics.buttonHeight, metrics.buttonHeight)
-                      ),
+                      style: _victoryButtonStyle(metrics, const Color(0xFFFF6B6B)),
                       child: Text(
                         context.l10n.back,
                         textAlign: TextAlign.center,
@@ -540,7 +481,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                   )
                 )
               ]
-            )
+            ), padding: 40, shadowOffset: 15
           )
         )
       )
