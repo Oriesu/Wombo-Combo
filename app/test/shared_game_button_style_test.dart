@@ -66,13 +66,18 @@ void main() {
       events.setReviewTheme(event);
       for (final isDark in [false, true]) {
         dark.previewDarkMode(isDark);
+        final theme = AppEventPalette.forMode(event, dark: isDark);
         await tester.pumpWidget(MaterialApp(
-          theme: AppEventPalette.forMode(event, dark: isDark),
+          // Match the production app's immediate theme changes during appearance previews.
+          themeAnimationDuration: Duration.zero,
+          theme: theme,
           home: Scaffold(body: Column(children: [
             GameTitle.panel(GameTitle.heading('Mode', GameTitle.titleStyle(fontSize: 25))),
             const GamePanel(key: ValueKey('appearance-grid-test'), christmasRed: true, child: SizedBox(height: 32))
           ]))
         ));
+        await tester.pumpAndSettle();
+        expect(Theme.of(tester.element(find.text('Mode'))).colorScheme, theme.colorScheme);
         final heading = tester.widget<Text>(find.text('Mode'));
         expect(heading.style!.color, AppEventPalette.headingColor);
         final titlePanel = find.ancestor(of: find.text('Mode'), matching: find.byType(GamePanel));
