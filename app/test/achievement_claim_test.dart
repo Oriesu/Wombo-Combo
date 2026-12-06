@@ -142,7 +142,14 @@ void main() {
     await service.claim(achievementEntries.last);
     expect((await service.rewards).points, 1485);
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const ValueKey('achievements-shop-button')));
+    final achievementHeader = find.byKey(const ValueKey('achievements-header'));
+    final shopButton = find.byKey(const ValueKey('achievements-shop-button'));
+    final backButton = find.descendant(of: achievementHeader, matching: find.byIcon(Icons.arrow_back));
+    expect(tester.getCenter(shopButton).dy, closeTo(tester.getCenter(backButton).dy, 0.1));
+    expect(find.descendant(of: achievementHeader, matching: find.byType(SingleChildScrollView)), findsOneWidget);
+    await tester.ensureVisible(shopButton);
+    await tester.pumpAndSettle();
+    await tester.tap(shopButton);
     await tester.pumpAndSettle();
     expect(find.text('1485'), findsOneWidget);
     final shopHeader = tester.widget<Container>(find.byKey(const ValueKey('shop-header')));
@@ -169,7 +176,7 @@ void main() {
     expect(emptyCard, findsOneWidget);
     final emptyCardPosition = tester.getTopLeft(emptyCard);
     final countdown = tester.widget<Text>(find.byKey(const ValueKey('shop-countdown')));
-    expect(countdown.data, matches(RegExp(r'\d{2}:\d{2}:\d{2}')));
+    expect(countdown.data, matches(RegExp(r'^\d{2}:\d{2}:\d{2}$')));
 
     final selection = await service.shopSelection();
     final image = selection.imageSlots(service.owns).whereType<String>().first;

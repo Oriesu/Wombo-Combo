@@ -232,15 +232,10 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                       }
                     ),
                     Divider(color: AppEventPalette.uiWhite.withValues(alpha: 0.38)),
-                    if (darkMode || AppEventPalette.isSeasonal)
-                      Semantics(header: true, child: Text(darkMode ? context.l10n.appearanceDarkColor : context.l10n.appearanceLightColor,
-                        style: TextStyle(fontWeight: FontWeight.bold, color: AppEventPalette.lightTextColor(Colors.white)))),
                     const SizedBox(height: 8),
-                    if (AppEventPalette.isSeasonal) ...[
-                      Text(context.l10n.appearanceNormalOnly, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white))),
-                      if (AppEventPalette.isEaster)
-                        const Center(child: EasterReplacement(5, size: 48, original: SizedBox.shrink()))
-                    ] else ...[
+                    if (AppEventPalette.isSeasonal)
+                      Text(context.l10n.appearanceNormalOnly, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white)))
+                    else ...[
                     HorizontalScrollRegion(
                         child: Row(
                           mainAxisSize: MainAxisSize.min,
@@ -256,7 +251,9 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                               child: InkWell(
                                 onTap: _saving ? null : () => _choose(color),
                                 borderRadius: BorderRadius.circular(12),
-                                child: _presetTile(color)
+                                child: color == Colors.yellow
+                                    ? EasterReplacement(5, size: 48, original: _presetTile(color), onTap: () => _choose(color))
+                                    : _presetTile(color)
                               )
                             )
                             )
@@ -264,12 +261,14 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                         )
                       ),
                       const SizedBox(height: 12),
-                      if (darkMode) Container(height: 24, color: AppEventThemeController.readableDarkColor(_darkDraft)),
                       _slider(context.l10n.appearanceRed, 16, accent),
                       _slider(context.l10n.appearanceGreen, 8, accent),
                       _slider(context.l10n.appearanceBlue, 0, accent),
                       const SizedBox(height: 12),
-                      if (!darkMode) IntrinsicHeight(child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                      if (darkMode)
+                        Container(key: const ValueKey('appearance-dark-preview'), height: 24,
+                          color: AppEventThemeController.readableDarkColor(_darkDraft))
+                      else IntrinsicHeight(child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                         for (final tone in [null, ...LightButtonTone.values]) ...[
                           if (tone != null) const SizedBox(width: 8),
                           Expanded(child: Semantics(selected: _editing == tone, child: ElevatedButton(

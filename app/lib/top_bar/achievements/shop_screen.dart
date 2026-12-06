@@ -255,15 +255,15 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     valueListenable: _clock,
     builder: (context, now, _) {
       final seconds = ((expiresAt.difference(now).inMilliseconds + 999) ~/ 1000).clamp(0, 86400);
-      final template = context.l10n.shopText('nextRefresh');
       if (_lastLoggedRemaining == -1 || (seconds != _lastLoggedRemaining && (seconds % 60 == 0 || seconds == 0))) {
-        _logShop('render countdown remainingSeconds=$seconds templateHasTime=${template.contains('{time}')}');
+        _logShop('render countdown remainingSeconds=$seconds');
       }
       _lastLoggedRemaining = seconds;
       final time = [seconds ~/ 3600, seconds ~/ 60 % 60, seconds % 60].map((part) => part.toString().padLeft(2, '0')).join(':');
       return Padding(
         padding: EdgeInsets.symmetric(horizontal: gap, vertical: gap / 2),
-        child: Text(template.replaceAll('{time}', time),
+        child: Text(time,
+          semanticsLabel: context.l10n.shopText('nextRefresh').replaceAll('{time}', time),
           key: const ValueKey('shop-countdown'), textAlign: TextAlign.center, style: TextStyle(color: ink))
       );
     }

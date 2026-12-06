@@ -4,6 +4,7 @@ import '../../common/screen_components.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
 import '../../common/app_accessibility.dart';
+import '../../common/horizontal_scroll_region.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/event_theme.dart';
 import '../../l10n/l10n.dart';
@@ -149,8 +150,8 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                 color: AppEventPalette.topBarBackground,
                 padding: LayoutMetrics.outerInsets(context, bottom: LayoutMetrics.screenH(context, 8)).copyWith(
                   top: MediaQuery.paddingOf(context).top + LayoutMetrics.screenH(context, 8)),
-                child: LayoutBuilder(builder: (context, constraints) {
-                  final leading = <Widget>[
+                child: Row(children: [
+                  Padding(padding: const EdgeInsets.only(bottom: 8), child:
                     IconButton(
                       tooltip: context.l10n.back,
                       onPressed: () {
@@ -160,7 +161,10 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                       icon: Icon(Icons.arrow_back, size: iconSize, color: headerColor),
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
-                    ),
+                    )
+                  ),
+                  Expanded(child: HorizontalScrollRegion(
+                    child: Row(mainAxisSize: MainAxisSize.min, children: [
                     FutureBuilder<AchievementRewards>(
                       future: _progress,
                       builder: (context, snapshot) => _RewardIcon(
@@ -169,19 +173,17 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                       )
                     ),
                     SizedBox(width: gap),
-                  ];
-                  final title = Semantics(header: true, child: Text(
-                    context.l10n.achievementsTitle,
-                    style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20))
-                  ));
-                  final actions = <Widget>[
+                    Semantics(header: true, child: Text(context.l10n.achievementsTitle,
+                      maxLines: 1, style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20)))),
+                    SizedBox(width: gap),
                     FutureBuilder<AchievementRewards>(
                       future: _progress,
                       builder: (context, snapshot) {
                         final points = snapshot.data?.points?.toString() ?? '…';
-                        return Wrap(crossAxisAlignment: WrapCrossAlignment.center, spacing: gap / 2, children: [
+                        return Row(mainAxisSize: MainAxisSize.min, children: [
                           _RewardIcon(size: iconSize),
-                          Text(points, semanticsLabel: '${context.l10n.shopText("balance")}: $points',
+                          SizedBox(width: gap / 2),
+                          Text(points, maxLines: 1, semanticsLabel: '${context.l10n.shopText("balance")}: $points',
                             style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 17)))
                         ]);
                       }
@@ -214,15 +216,9 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                     )
-                  ];
-                  if (constraints.maxWidth >= 420 && !AppAccessibility.largeText(context)) {
-                    return Row(children: [...leading, Expanded(child: title), ...actions]);
-                  }
-                  return Column(children: [
-                    Row(children: [...leading, Expanded(child: title)]),
-                    Wrap(alignment: WrapAlignment.end, crossAxisAlignment: WrapCrossAlignment.center, spacing: gap, children: actions)
-                  ]);
-                })
+                    ])
+                  ))
+                ])
               ),
               if (_nativeUnavailable)
                 Padding(

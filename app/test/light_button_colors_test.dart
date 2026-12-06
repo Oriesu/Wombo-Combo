@@ -88,7 +88,10 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey(LightButtonTone.first)), findsNothing);
     expect(find.byType(Slider), findsNWidgets(3));
-    expect(find.text('Dark interface color'), findsOneWidget);
+    expect(find.text('Dark interface color'), findsNothing);
+    final darkPreview = find.byKey(const ValueKey('appearance-dark-preview'));
+    expect(darkPreview, findsOneWidget);
+    expect(tester.getTopLeft(darkPreview).dy, greaterThan(tester.getBottomLeft(find.byType(Slider).last).dy));
     expect(GamePlayerPalette.background(tester.element(find.byType(Scaffold).last), 0), const Color(0xFF0066FF));
     AppDarkModeController.instance.cancelDarkModePreview();
     await tester.pumpAndSettle();
@@ -104,11 +107,13 @@ void main() {
       expect(targetFor(null), findsNothing);
       expect(targetFor(LightButtonTone.first), findsNothing);
       expect(targetFor(LightButtonTone.second), findsNothing);
+      expect(darkPreview, findsNothing);
       expect(find.text('Applies to the normal interface; events retain their colors.'), findsOneWidget);
       AppDarkModeController.instance.previewDarkMode(true);
       await tester.pumpAndSettle();
       expect(find.byType(Slider), findsNothing);
-      expect(find.text('Dark interface color'), findsOneWidget);
+      expect(find.text('Dark interface color'), findsNothing);
+      expect(darkPreview, findsNothing);
       AppDarkModeController.instance.cancelDarkModePreview();
       await tester.pumpAndSettle();
     }
