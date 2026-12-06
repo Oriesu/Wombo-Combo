@@ -1,35 +1,37 @@
 #!/usr/bin/env python3
 """Run the shared Flutter tests against each application's own code and SDK."""
 import argparse
-import os
 from pathlib import Path
 import re
-import shutil
 import subprocess
 import sys
 import tempfile
 
-ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from scripts.repository_layout import ROOT, PLATFORMS, platform_spec, flutter_executable
+
 SOURCE = Path(__file__).resolve().parent
-PLATFORMS = ("android", "android_legacy", "ios", "web")
 
 
 def replacements(platform):
+    spec = platform_spec(platform)
+    other_catalog = "non_ios" if spec.catalog_group == "ios" else "ios"
+    other_icons = "standard" if spec.icon_group == "legacy" else "legacy"
     return {
-        "wombo_combo_test_target": "wombo_combo_android" if platform == "android_legacy" else f"wombo_combo_{platform}",
-        "__AUDIO_EXT__": "m4a" if platform == "ios" else "ogg",
-        "__ASSET_COUNT__": "677" if platform == "web" else "678",
-        "__CATALOG_PACKAGE__": "wombo_combo_assets_ios" if platform == "ios" else "wombo_combo_assets_non_ios",
-        "__OTHER_CATALOG_PACKAGE__": "wombo_combo_assets_non_ios" if platform == "ios" else "wombo_combo_assets_ios",
-        "__OTHER_ICON_PACKAGE__": "wombo_combo_assets_standard" if platform == "android_legacy" else "wombo_combo_assets_legacy",
-        "__NATIVE_COUNT__": "0" if platform == "web" else "1"
+        "wombo_combo_test_target": spec.package_name,
+        "__AUDIO_EXT__": spec.audio_extension,
+        "__ASSET_COUNT__": str(spec.asset_count),
+        "__DARE_COUNT__": str(spec.dare_count),
+        "__CATALOG_PACKAGE__": spec.catalog_package,
+        "__OTHER_CATALOG_PACKAGE__": f"wombo_combo_assets_{other_catalog}",
+        "__OTHER_ICON_PACKAGE__": f"wombo_combo_assets_{other_icons}",
+        "__NATIVE_COUNT__": str(int(spec.native_assets))
     }
-
 
 def materialize(platform, directory):
     for source in sorted(SOURCE.rglob("*_test.dart")):
         relative = source.relative_to(SOURCE)
-        if relative == Path("updates/play_update_service_test.dart") and platform not in ("android", "android_legacy"):
+        if relative == Path("updates/play_update_service_test.dart") and not platform_spec(platform).play_updates:
             continue
         content = source.read_text(encoding="utf-8")
         for token, value in replacements(platform).items():
@@ -41,8 +43,9 @@ def materialize(platform, directory):
         target.write_text(content, encoding="utf-8")
 
 
-def run(platform, flutter, extra):
-    subprocess.check_call([sys.executable, str(ROOT / "app/tool/prepare_sources.py"), platform])
+def run(platform, flutter, extra, *, prepare=True):
+    if prepare:
+        subprocess.check_call([sys.executable, str(ROOT / "app/tool/prepare_sources.py"), platform])
     project = ROOT / "platforms" / platform
     test_dir = project / "test"
     created = not test_dir.exists()
@@ -69,12 +72,10 @@ def main():
     platforms = PLATFORMS if args.platform == "all" else (args.platform,)
     failures = []
     for platform in platforms:
-        if platform == "android_legacy":
-            flutter = args.flutter or os.environ.get("FLUTTER_LEGACY_BIN", str(Path.home() / "flutter_legacy/bin/flutter"))
-        else:
-            flutter = args.flutter or os.environ.get("FLUTTER_BIN", shutil.which("flutter") or str(Path.home() / "flutter/bin/flutter"))
-        if not shutil.which(flutter):
-            parser.error(f"Flutter executable not found: {flutter}")
+        try:
+            flutter = flutter_executable(platform, args.flutter)
+        except FileNotFoundError as error:
+            parser.error(str(error))
         print(f"Testing {platform}", flush=True)
         if run(platform, flutter, extra):
             failures.append(platform)

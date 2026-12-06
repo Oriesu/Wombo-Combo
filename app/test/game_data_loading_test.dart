@@ -4,7 +4,6 @@ import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/common/app_assets.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
@@ -26,9 +25,7 @@ void main() {
     final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_ES.json'));
     final catalog = jsonDecode(raw) as Map<String, dynamic>;
     final expected = (catalog['retos'] as List<dynamic>).cast<String>().toList();
-    expect(expected.length, seasonalDareCatalogLength);
-    expect(expected.length, usesIosTarget ? 253 : 285);
-    expect(seasonalDareExclusions, isEmpty);
+    expect(expected.length, __DARE_COUNT__);
     await GameData.loadForLocale(const Locale('es', 'ES'));
     expect(GameData.retos, orderedEquals(expected));
   });

@@ -33,18 +33,7 @@ For the default Ubuntu SDK locations:
   deno test app/supabase/functions/submit-bug-report/request_guards_test.ts
   deno check app/supabase/functions/submit-bug-report/index.ts
   python3 -m scripts.achievements.verify_achievement_registry
-  for platform in android android_legacy ios web; do
-    sdk="$HOME/flutter/bin/flutter"
-    if [ "$platform" = android_legacy ]; then
-      sdk="$HOME/flutter_legacy/bin/flutter"
-    fi
-    (
-      cd "platforms/$platform"
-      "$sdk" pub get
-      "$sdk" analyze --no-pub --fatal-infos --fatal-warnings
-      python3 ../../app/test/run.py "$platform" --flutter "$sdk" -- --no-pub
-    )
-  done
+  python3 app/tool/validate.py all
 )
 ```
 
@@ -393,9 +382,17 @@ Store upload, GitHub Release upload and a successful local build are distinct.
 
 The seven Easter images are stored in `app/assets/eventos/pascua/` and bundled into each application through the shared package as `huevo1.webp` through `huevo7.webp`. Preserve identical filenames and artwork across the four applications; see the [filename register](asset-licenses.md#easter-asset-filename-register). Visual placement, pubspec declarations and runtime integration are separate tasks.
 
-## Shared Flutter tests
+## Shared Flutter validation and tests
 
-From the repository root:
+Run preparation, dependency resolution, strict analysis and the Flutter tests with one command:
+
+```bash
+python3 app/tool/validate.py all
+```
+
+Use a single platform in place of `all` when needed. The validator uses each platform's SDK, resolves dependencies once, and runs analysis and tests with `--no-pub`. It reports each stage and returns a nonzero exit code if any platform fails; dependency or preparation failures skip dependent stages. The SDK and platform metadata are shared with the existing source selector and test runner through `scripts/repository_layout.py`. Use `FLUTTER_BIN` and `FLUTTER_LEGACY_BIN` to select SDKs, or `--flutter` for one platform. The command does not build, sign or publish an application, and does not replace the repository audits above.
+
+To run only the shared Flutter tests from the repository root:
 
 ```bash
 python3 app/test/run.py android

@@ -12,8 +12,9 @@ import posixpath
 import re
 import sys
 
-ROOT = Path(__file__).resolve().parents[2]
-PLATFORMS = ("android", "android_legacy", "ios", "web")
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from scripts.repository_layout import ROOT, PLATFORMS, platform_spec
+
 MARKER = ".wombo-generated.json"
 
 
@@ -78,7 +79,7 @@ def digest(path):
 
 def validate_imports(platform, sources):
     """Check selected local Dart imports, including conditional URI branches."""
-    own_package = "wombo_combo_android" if platform == "android_legacy" else f"wombo_combo_{platform}"
+    own_package = platform_spec(platform).package_name
     directive = re.compile(r"""(?m)^\s*(?:import|export|part)\s+(['"][^;]+);""")
     quoted = re.compile(r"""['"]([^'"]+)['"]""")
     for logical, source in sources.items():
