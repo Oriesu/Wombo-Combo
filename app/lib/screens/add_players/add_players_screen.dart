@@ -343,6 +343,27 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
       final gap = viewportWidth * LayoutMetrics.cardGap;
       final inset = viewportWidth * LayoutMetrics.gridInset;
 
+      final games = [
+        ('no_way', context.l10n.gameYoNunca, 'yo-nunca'),
+        ('thinking', context.l10n.gameMostLikely, 'quien-mas-probable'),
+        ('ballot_box', context.l10n.gameTerribleDecisions, 'terribles-decisiones'),
+        ('truth_or_dare_icon', context.l10n.gameTruthDare, 'verdad-reto'),
+        ('123_icon', context.l10n.game321Drink, '123'),
+        ('casino-roulette', context.l10n.gameDrinkRoulette, 'ruleta'),
+        ('horse_race_icon', context.l10n.gameHorseRace, 'caballos'),
+        ('teams_vs_icon', context.l10n.teams, 'equipos'),
+        ('versus', context.l10n.versusText('versus'), 'versus'),
+        ('impostor', context.l10n.gameImpostor, 'impostor'),
+        ('spiral', context.l10n.gameWomboCombo, 'wombo-combo')
+      ];
+
+      Widget card(int index) {
+        final (icon, name, type) = games[index];
+        return _buildGameModeCard(iconPath: 'assets/icons/$icon.webp', name: name,
+          enabled: type != 'wombo-combo' || playersProvider.players.length >= 2,
+          gameType: type, playersProvider: playersProvider);
+      }
+
       Widget twoGameRow(Widget left, Widget right) {
         return Expanded(
           child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [Expanded(child: left), SizedBox(width: gap), Expanded(child: right)])
@@ -358,86 +379,11 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
           radius: viewportWidth * (18 / 372),
           child: Column(
             children: [
-              twoGameRow(
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/no_way.webp', name: context.l10n.gameYoNunca,
-                  enabled: true, gameType: 'yo-nunca', playersProvider: playersProvider
-                ),
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/thinking.webp',
-                  name: context.l10n.gameMostLikely,
-                  enabled: true,
-                  gameType: 'quien-mas-probable',
-                  playersProvider: playersProvider
-                )
-              ),
-              SizedBox(height: LayoutMetrics.screenH(context, 10)),
-              twoGameRow(
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/ballot_box.webp',
-                  name: context.l10n.gameTerribleDecisions,
-                  enabled: true,
-                  gameType: 'terribles-decisiones',
-                  playersProvider: playersProvider
-                ),
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/truth_or_dare_icon.webp',
-                  name: context.l10n.gameTruthDare,
-                  enabled: true,
-                  gameType: 'verdad-reto',
-                  playersProvider: playersProvider
-                )
-              ),
-              SizedBox(height: LayoutMetrics.screenH(context, 10)),
-              twoGameRow(
-                _buildGameModeCard(iconPath: 'assets/icons/123_icon.webp', name: context.l10n.game321Drink, enabled: true, gameType: '123',
-                  playersProvider: playersProvider),
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/casino-roulette.webp',
-                  name: context.l10n.gameDrinkRoulette,
-                  enabled: true,
-                  gameType: 'ruleta',
-                  playersProvider: playersProvider
-                )
-              ),
-              SizedBox(height: LayoutMetrics.screenH(context, 10)),
-              twoGameRow(
-                _buildGameModeCard(iconPath: 'assets/icons/horse_race_icon.webp', name: context.l10n.gameHorseRace, enabled: true,
-                  gameType: 'caballos', playersProvider: playersProvider),
-                _buildGameModeCard(iconPath: 'assets/icons/teams_vs_icon.webp', name: context.l10n.teams, enabled: true, gameType: 'equipos',
-                  playersProvider: playersProvider)
-              ),
-              SizedBox(height: LayoutMetrics.screenH(context, 10)),
-              twoGameRow(
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/versus.webp',
-                  name: context.l10n.versusText('versus'),
-                  enabled: true,
-                  gameType: 'versus',
-                  playersProvider: playersProvider
-                ),
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/impostor.webp',
-                  name: context.l10n.gameImpostor,
-                  enabled: true,
-                  gameType: 'impostor',
-                  playersProvider: playersProvider
-                )
-              ),
-              SizedBox(height: LayoutMetrics.screenH(context, 10)),
-              Expanded(
-                child: SizedBox(
-                  // Wombo Combo spans the entire responsive game grid.
-                  width: double.infinity,
-                  child: _buildGameModeCard(
-                    iconPath: 'assets/icons/spiral.webp',
-                    name: context.l10n.gameWomboCombo,
-                    enabled: playersProvider.players.length >= 2,
-                    gameType: 'wombo-combo',
-                    playersProvider: playersProvider
-                  )
-                )
-              ),
+              for (var index = 0; index < games.length - 1; index += 2) ...[
+                twoGameRow(card(index), card(index + 1)),
+                SizedBox(height: LayoutMetrics.screenH(context, 10))
+              ],
+              Expanded(child: SizedBox(width: double.infinity, child: card(games.length - 1))),
               SizedBox(height: LayoutMetrics.screenH(context, 12)),
               Text(
                 context.l10n.adultWarning,

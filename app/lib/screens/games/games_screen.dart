@@ -95,16 +95,7 @@ class GamesScreen extends StatelessWidget {
             onTap: () => _openGame(context, game),
             borderRadius: BorderRadius.circular(12),
             child: Ink(
-              decoration: BoxDecoration(
-                color: AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor
-                  : (highContrast ? Colors.black : Colors.white.withValues(alpha: 0.05)),
-                border: Border.all(
-                  color: AppEventPalette.isSeasonal
-                    ? AppEventPalette.gridBorder(context)
-                    : (highContrast ? Colors.white : Colors.white.withValues(alpha: 0.2))
-                ),
-                borderRadius: BorderRadius.circular(12)
-              ),
+              decoration: gameGridCardDecoration(context, BorderRadius.circular(12), highContrast: highContrast),
               child: Padding(
                 padding: const EdgeInsets.all(10),
                 child: LayoutBuilder(

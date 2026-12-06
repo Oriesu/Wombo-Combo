@@ -404,6 +404,13 @@ class GamePanel extends StatelessWidget {
   }
 }
 
+BoxDecoration gameGridCardDecoration(BuildContext context, BorderRadius radius, {bool highContrast = false}) => BoxDecoration(
+  color: AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor : (highContrast ? Colors.black : Colors.white.withValues(alpha: 0.05)),
+  border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.gridBorder(context)
+      : (highContrast ? Colors.white : Colors.white.withValues(alpha: 0.2))),
+  borderRadius: radius
+);
+
 class GameTitle extends Text {
   GameTitle({super.key, required String text, required double fontSize, bool shadow = false})
       : super(text, style: titleStyle(fontSize: fontSize, shadow: shadow), textAlign: TextAlign.center);
@@ -443,6 +450,31 @@ class GameActionButton extends ElevatedButton {
             : (AppAccessibility.highContrast(context) ? Colors.white : Colors.white24))
       )
     ));
+
+  static ButtonStyle navigationStyle(BuildContext context, {
+    required LightButtonTone tone, required Color fallback, required bool enabled, required EdgeInsetsGeometry padding,
+    Color? disabledFill, Color? disabledForeground, double seasonalDisabledAlpha = 0.3
+  }) {
+    final festiveLight = AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance;
+    final festiveDark = AppEventPalette.christmasDarkStyled;
+    final seasonal = AppEventPalette.isSeasonal;
+    final fill = seasonal ? AppEventPalette.action(context) : tone.fill(context, fallback);
+    return LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+      backgroundColor: fill,
+      foregroundColor: seasonal ? AppEventPalette.actionText(context) : tone.foreground(context, Colors.white),
+      disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
+          : festiveDark ? AppEventPalette.christmasDisabledRed
+          : festiveLight ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0))
+          : (disabledFill ?? fill.withValues(alpha: seasonal ? seasonalDisabledAlpha : 0.3)),
+      disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
+          : festiveDark ? AppEventPalette.christmasDisabledOnRed
+          : festiveLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : (disabledForeground ?? Colors.white.withValues(alpha: 0.5)),
+      padding: padding,
+      shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
+        side: seasonal ? BorderSide(width: 1.5, color: festiveDark && !enabled ? AppEventPalette.christmasDisabledRedBorder
+            : AppEventPalette.border(context).withValues(alpha: festiveLight && !enabled ? 0.45 : 1)) : BorderSide.none)
+    ));
+  }
 
   GameActionButton({super.key, required super.child, super.style, required VoidCallback? onPressed})
       : super(onPressed: onPressed == null ? null : () {

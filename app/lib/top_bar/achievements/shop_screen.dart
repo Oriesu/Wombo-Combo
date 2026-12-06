@@ -258,9 +258,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   Widget _card(double height, BorderRadius radius, double padding, {Widget? child}) => Container(
     key: child == null ? const ValueKey('shop-empty-card') : null,
     height: height, width: double.infinity, padding: EdgeInsets.all(padding),
-    decoration: BoxDecoration(borderRadius: radius,
-      color: AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor : Colors.white.withValues(alpha: 0.05),
-      border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.gridBorder(context) : Colors.white.withValues(alpha: 0.2))),
+    decoration: gameGridCardDecoration(context, radius),
     child: child
   );
 

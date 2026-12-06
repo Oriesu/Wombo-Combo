@@ -893,124 +893,42 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   }
 
   Widget _buildControles() {
-    final christmasLight = AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance;
-    final christmasDark = AppEventPalette.christmasDarkStyled;
     final canSpin = logic.todosHanApostado() && !logic.ruletaGirando;
     final canPrevious = !logic.esPrimerJugador() && !logic.ruletaGirando;
     final canNext = logic.puedePasarSiguiente() && !logic.ruletaGirando;
-    if (!_hasPlayers) {
-      return Row(
-        crossAxisAlignment: CrossAxisAlignment.center,
-        children: [
-          GameBackButton(label: context.l10n.back, onPressed: () => Navigator.pop(context)),
-          const SizedBox(width: 6),
-          Expanded(
-            child: ElevatedButton(
-              onPressed: canSpin ? _girarRuleta : null,
-              style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-                backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF00CC)),
-                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.second.foreground(context, Colors.white),
-                disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
-                  : christmasDark ? AppEventPalette.christmasDisabledRed
-                  : (christmasLight ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0))
-                    : (AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF00CC))).withValues(alpha: 0.3)),
-                disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
-                  : christmasDark ? AppEventPalette.christmasDisabledOnRed
-                  : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
-                padding: const EdgeInsets.symmetric(vertical: 12),
-                shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-                  side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canSpin ? AppEventPalette.christmasDisabledRedBorder
-                    : AppEventPalette.border(context).withValues(alpha: christmasLight && !canSpin ? 0.45 : 1)), width: 1.5) : BorderSide.none)
-              )),
-              child: _scrollableControlText(context.l10n.spinRoulette)
-            )
-          )
-        ]
-      );
-    }
+
+    Widget control(String label, LightButtonTone tone, Color fallback, VoidCallback? onPressed, {double seasonalAlpha = 0.3}) =>
+      Expanded(child: ElevatedButton(
+        onPressed: onPressed,
+        style: GameActionButton.navigationStyle(context, tone: tone, fallback: fallback,
+          enabled: onPressed != null, padding: const EdgeInsets.symmetric(vertical: 12), seasonalDisabledAlpha: seasonalAlpha),
+        child: _scrollableControlText(label)
+      ));
 
     return Row(
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
         GameBackButton(label: context.l10n.back, onPressed: () => Navigator.pop(context)),
         const SizedBox(width: 6),
-        Expanded(
-          child: ElevatedButton(
-            onPressed: canPrevious ? () {
+        if (_hasPlayers) ...[
+          control(logic.esPrimerJugador() ? context.l10n.firstPlayer : context.l10n.previous,
+            LightButtonTone.second, const Color(0xFFFF6600), canPrevious ? () {
               AppAudioController.instance.playTick();
               setState(() {
                 logic.anteriorJugador();
               });
-            } : null,
-            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF6600)),
-              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.second.foreground(context, Colors.white),
-              disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
-                : christmasDark ? AppEventPalette.christmasDisabledRed
-                  : (christmasLight ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0))
-                    : (AppEventPalette.isSeasonal ? AppEventPalette.action(context).withValues(alpha: 0.28)
-                    : LightButtonTone.second.fill(context, const Color(0xFFFF6600)).withValues(alpha: 0.3))),
-              disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
-                : christmasDark ? AppEventPalette.christmasDisabledOnRed
-                  : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
-              padding: const EdgeInsets.symmetric(vertical: 12),
-              shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-                  side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canPrevious ? AppEventPalette.christmasDisabledRedBorder
-                    : AppEventPalette.border(context).withValues(alpha: christmasLight && !canPrevious ? 0.45 : 1)), width: 1.5) : BorderSide.none)
-            )),
-            child: _scrollableControlText(logic.esPrimerJugador() ? context.l10n.firstPlayer : context.l10n.previous)
-          )
-        ),
-        const SizedBox(width: 6),
-        Expanded(
-          child: ElevatedButton(
-            onPressed: canNext ? () {
+            } : null, seasonalAlpha: 0.28),
+          const SizedBox(width: 6),
+          control(logic.esUltimoJugador() ? context.l10n.lastPlayer : context.l10n.next,
+            LightButtonTone.first, const Color(0xFF0066FF), canNext ? () {
               AppAudioController.instance.playTick();
               setState(() {
                 logic.siguienteJugador();
               });
-            } : null,
-            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
-              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
-              disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
-                : christmasDark ? AppEventPalette.christmasDisabledRed
-                  : (christmasLight ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0))
-                    : (AppEventPalette.isSeasonal ? AppEventPalette.action(context).withValues(alpha: 0.28)
-                    : LightButtonTone.first.fill(context, const Color(0xFF0066FF)).withValues(alpha: 0.3))),
-              disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
-                : christmasDark ? AppEventPalette.christmasDisabledOnRed
-                  : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
-              padding: const EdgeInsets.symmetric(vertical: 12),
-              shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-                  side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canNext ? AppEventPalette.christmasDisabledRedBorder
-                    : AppEventPalette.border(context).withValues(alpha: christmasLight && !canNext ? 0.45 : 1)), width: 1.5) : BorderSide.none)
-            )),
-            child: _scrollableControlText(logic.esUltimoJugador() ? context.l10n.lastPlayer : context.l10n.next)
-          )
-        ),
-        const SizedBox(width: 6),
-        Expanded(
-          child: ElevatedButton(
-            onPressed: canSpin ? _girarRuleta : null,
-            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF00CC)),
-              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.second.foreground(context, Colors.white),
-              disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
-                : christmasDark ? AppEventPalette.christmasDisabledRed
-                  : (christmasLight ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0))
-                    : (AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF00CC))).withValues(alpha: 0.3)),
-              disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
-                : christmasDark ? AppEventPalette.christmasDisabledOnRed
-                  : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white.withValues(alpha: 0.5)),
-              padding: const EdgeInsets.symmetric(vertical: 12),
-              shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-                  side: AppEventPalette.isSeasonal ? BorderSide(color: (christmasDark && !canSpin ? AppEventPalette.christmasDisabledRedBorder
-                    : AppEventPalette.border(context).withValues(alpha: christmasLight && !canSpin ? 0.45 : 1)), width: 1.5) : BorderSide.none)
-            )),
-            child: _scrollableControlText(context.l10n.spinRoulette)
-          )
-        )
+            } : null, seasonalAlpha: 0.28),
+          const SizedBox(width: 6)
+        ],
+        control(context.l10n.spinRoulette, LightButtonTone.second, const Color(0xFFFF00CC), canSpin ? _girarRuleta : null)
       ]
     );
   }
