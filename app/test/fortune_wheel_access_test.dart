@@ -11,6 +11,7 @@ import 'package:wombo_combo_test_target/common/player/player_provider.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/l10n/app_locale_scope.dart';
 import 'package:wombo_combo_test_target/top_bar/app_top_bar.dart';
+import 'package:wombo_combo_test_target/top_bar/appearance/app_drinking_rules_controller.dart';
 import 'package:wombo_combo_test_target/top_bar/fortune_wheel/fortune_wheel_overlay.dart';
 
 void main() {
@@ -55,6 +56,16 @@ void main() {
     await tester.tap(wheel);
     await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 5));
     expect(find.byType(PlayerName), findsNWidgets(2));
+    final drinkingRules = AppDrinkingRulesController.instance;
+    await drinkingRules.initialize();
+    await drinkingRules.setEnabled(false);
+    await tester.pump();
+    expect(find.text('Everyone wins!'), findsOneWidget);
+    expect(find.text('Everyone drinks!'), findsNothing);
+    await drinkingRules.setEnabled(true);
+    await tester.pump();
+    expect(find.text('Everyone drinks!'), findsOneWidget);
+    expect(find.text('Everyone wins!'), findsNothing);
 
     debugPrint('[WCWheelTest] close wheel');
     await tester.tap(find.byIcon(Icons.close));

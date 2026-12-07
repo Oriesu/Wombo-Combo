@@ -33,7 +33,7 @@ void main() {
 
   test('shop prices and seasons apply to every image and mechanic', () {
     expect(RewardShop.starters.map(RewardShop.image), [
-      for (final name in ['hielo', 'vaso', 'botella', 'wine-bottle', 'movil']) 'assets/players/$name.webp'
+      for (final name in ['hielo', 'dardo', 'botella', 'villar', 'movil']) 'assets/players/$name.webp'
     ]);
     expect(RewardShop.permanent.take(5), orderedEquals(RewardShop.starters));
     expect(RewardShop.permanent.length, 31);
@@ -405,13 +405,13 @@ void main() {
     expect(prefs.getString('avatar:Ana'), isNull);
     await tester.tap(find.byIcon(Icons.arrow_left));
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const ValueKey('player-avatar-glass')));
+    await tester.tap(find.byKey(const ValueKey('player-avatar-dart')));
     await tester.pumpAndSettle();
     await tester.tapAt(const Offset(12, 12));
     await tester.pumpAndSettle();
     expect(selector, findsNothing);
     final updatedAvatar = tester.widget<Image>(find.descendant(of: entry, matching: find.byType(Image)));
-    expect((updatedAvatar.image as AssetImage).assetName, RewardShop.image('glass'));
+    expect((updatedAvatar.image as AssetImage).assetName, RewardShop.image('dart'));
     await prefs.setString('achievement_purchases_v1', '{"egg1":30,"egg7":30}');
     await prefs.setString('avatar:Ana', 'egg7');
     service.refreshRewards();

@@ -1,4 +1,6 @@
+import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/screens/wombo_combo/game_board.dart';
@@ -27,6 +29,34 @@ void main() {
       expect(WomboComboLogic.hasOptionalDrinkingLabel(type), optional.contains(type), reason: type.name);
     }
     expect(WomboComboLogic.hasOptionalDrinkingLabel(null), isFalse);
+  });
+
+  test('both board variants currently keep the original rules and instructions', () async {
+    SharedPreferences.setMockInitialValues({});
+    final controller = AppDrinkingRulesController.instance;
+    await controller.initialize();
+    await controller.setEnabled(false);
+    final l10n = AppLocalizations(const Locale('en'));
+    final original = WomboComboLogic(players: const ['Ana', 'Bea'], l10n: l10n);
+    final normal = WomboComboLogic(players: const ['Ana', 'Bea'], l10n: l10n, withAlcohol: false);
+    addTearDown(original.dispose);
+    addTearDown(normal.dispose);
+    expect(original.withAlcohol, isTrue);
+    expect(normal.withAlcohol, isFalse);
+    expect(original.showDrinkingRules, isTrue);
+    expect(normal.showDrinkingRules, isTrue);
+    expect(normal.boardConfig, orderedEquals(original.boardConfig));
+    await controller.setEnabled(true);
+    expect(original.showDrinkingRules, isTrue);
+  });
+
+  test('board and wheel labels have English and Spanish translations', () {
+    final en = AppLocalizations(const Locale('en'));
+    final es = AppLocalizations(const Locale('es'));
+    expect([en.boardModeNormal, en.boardModeWithAlcohol, en.everyoneWins],
+      ['Normal', 'With alcohol', 'Everyone wins!']);
+    expect([es.boardModeNormal, es.boardModeWithAlcohol, es.everyoneWins],
+      ['Normal', 'Con alcohol', '¡Todos ganan!']);
   });
 
   test('a confirmed drinking rules preference survives initialization', () async {
