@@ -4,6 +4,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import Mock, call, patch
 from pathlib import Path
 from xml.etree.ElementTree import Element
 
@@ -39,8 +40,14 @@ class FakeEmulator:
         else:
             self.at = max(self.at - 1, 0)
 
-    def find(self, nodes, label):
+    def find(self, nodes, label, *, enabled=False):
         return next((n for n in nodes if n.get('text') == label), None)
+
+    def hide_keyboard(self):
+        pass
+
+    def tap(self, target):
+        self.tapped = target.get('text')
 
     def screen(self, path):
         self.shots.append(path.name)
@@ -88,6 +95,61 @@ class CaptureTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             capture.capture_home_bottom()
         self.assertFalse(emu.shots)
+
+    def test_game_finds_reordered_mode_above_current_scroll(self):
+        capture, emu = self.capture([
+            [node('Impostor')],
+            [node('Yo nunca')],
+            [node('Wombo Combo')],
+        ])
+        capture.labels['gameImpostor'] = 'Impostor'
+        emu.at = 1
+        capture.game('gameImpostor')
+        self.assertEqual(emu.tapped, 'Impostor')
+        self.assertIn('up', emu.swipes)
+
+    def test_game_finds_board_below_current_scroll(self):
+        capture, emu = self.capture([
+            [node('Impostor')],
+            [node('Yo nunca')],
+            [node('Wombo Combo')],
+        ])
+        capture.game('gameWomboCombo')
+        self.assertEqual(emu.tapped, 'Wombo Combo')
+        self.assertEqual(emu.swipes, ['down', 'down'])
+
+    def test_board_selects_localized_normal_before_screenshot(self):
+        emu = Mock()
+        labels = {
+            'boardModeNormal': 'Normal',
+            'boardModeWithAlcohol': 'Con alcohol',
+            'managePlayersButton': 'Gestionar jugadores',
+            'back': 'Volver',
+        }
+        capture = capture_play.Capture(emu, labels, Path('/tmp'), 1)
+        capture.game = Mock()
+        capture.back = Mock()
+        with patch.object(capture_play.time, 'sleep'):
+            capture.board()
+        capture.game.assert_called_once_with('gameWomboCombo')
+        self.assertEqual(emu.mock_calls, [
+            call.control('Con alcohol'),
+            call.press('Normal'),
+            call.control('Gestionar jugadores'),
+            call.control('Volver'),
+            call.screen(Path('/tmp/06_wombo_combo.png')),
+        ])
+        capture.back.assert_called_once_with()
+
+    def test_board_does_not_capture_if_selector_is_missing(self):
+        emu = Mock()
+        emu.control.side_effect = RuntimeError('No apareció el selector')
+        capture = capture_play.Capture(emu, {'boardModeWithAlcohol': 'Con alcohol'}, Path('/tmp'), 1)
+        capture.game = Mock()
+        with self.assertRaises(RuntimeError):
+            capture.board()
+        emu.press.assert_not_called()
+        emu.screen.assert_not_called()
 
     def test_route_parsing(self):
         with tempfile.TemporaryDirectory() as folder:

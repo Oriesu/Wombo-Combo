@@ -340,12 +340,21 @@ class Capture:
   def game(self, key):
     self.emu.hide_keyboard()
     label = self.labels[key]
-    for _ in range(5):
-      found = self.emu.find(self.emu.nodes(), label, enabled=True)
-      if found is not None:
-        self.emu.tap(found)
-        return
-      self.emu.swipe('down')
+    # La cuadrícula tiene seis filas y conserva su desplazamiento al volver.
+    # Busca por etiqueta localizada en ambos sentidos, no por fila/coordenadas.
+    for direction in ('down', 'up'):
+      previous = None
+      for _ in range(10):
+        nodes = self.emu.nodes()
+        found = self.emu.find(nodes, label, enabled=True)
+        if found is not None:
+          self.emu.tap(found)
+          return
+        signature = self.home_signature(nodes)
+        if signature == previous:
+          break
+        previous = signature
+        self.emu.swipe(direction)
     raise RuntimeError(f'No apareció el modo {label}')
   def back(self):
     self.emu.press(self.labels['back'])
@@ -357,6 +366,18 @@ class Capture:
     self.emu.control(self.labels['back'])
     time.sleep(0.35)
     self.shot(filename)
+    self.back()
+  def board(self):
+    self.game('gameWomboCombo')
+    # El selector inicial es obligatorio incluso con Reglas de beber desactivadas.
+    # Comprueba que está presente y elige Normal en el idioma de la ficha.
+    self.emu.control(self.labels['boardModeWithAlcohol'])
+    self.emu.press(self.labels['boardModeNormal'])
+    # No captures el selector: espera a un control exclusivo del tablero.
+    self.emu.control(self.labels['managePlayersButton'])
+    self.emu.control(self.labels['back'])
+    time.sleep(0.35)
+    self.shot('06_wombo_combo')
     self.back()
   def impostor(self):
     # No dependemos de una traducción concreta: con 3 jugadores y los ajustes
@@ -485,7 +506,7 @@ class Capture:
     self.simple('gameYoNunca', '03_yo_nunca')
     self.simple('gameTruthDare', '04_verdad_o_reto')
     self.pong()
-    self.simple('gameWomboCombo', '06_wombo_combo', verify_title=False)
+    self.board()
     self.game('gameHorseRace')
     self.emu.press(self.labels['startRace'])
     self.emu.control(self.labels['drawCard'])
@@ -544,7 +565,10 @@ def find_sources(output, routes, candidates):
   return sources
 
 def main():
-  parser = argparse.ArgumentParser(description='Captura ocho pantallas de Wombo Combo por ficha, según las rutas reales de la app.')
+  parser = argparse.ArgumentParser(
+    description='Captura ocho pantallas de Wombo Combo por ficha, según las rutas reales de la app.',
+    epilog='Antes de empezar, desactiva Reglas de beber en Apariencia y pulsa Aplicar. '
+           'Usa una carpeta --out nueva para regenerar capturas de esta versión sin reutilizar las anteriores.')
   parser.add_argument('--app', type=Path, default=DEFAULT_APP, help='Directorio del proyecto Flutter Android')
   parser.add_argument('--adb', default=shutil.which('adb') or str(ADB_HOME))
   parser.add_argument('--device', default='emulator-5554')
