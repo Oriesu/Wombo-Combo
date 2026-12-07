@@ -143,6 +143,88 @@ class CaptureTests(unittest.TestCase):
         ])
         capture.back.assert_called_once_with()
 
+    def test_board_selects_with_alcohol(self):
+        emu = Mock()
+        labels = {
+            'boardModeNormal': 'Normal', 'boardModeWithAlcohol': 'Con alcohol',
+            'managePlayersButton': 'Gestionar jugadores', 'back': 'Volver',
+        }
+        capture = capture_play.Capture(emu, labels, Path('/tmp'), 1)
+        capture.game = Mock()
+        capture.back = Mock()
+        with patch.object(capture_play.time, 'sleep'):
+            capture.board(with_alcohol=True)
+        emu.press.assert_called_once_with('Con alcohol')
+        emu.screen.assert_called_once_with(Path('/tmp/09_wombo_combo_con_alcohol.png'))
+
+    def test_drinking_switch_uses_only_labeled_checkable_control(self):
+        emu = capture_play.Emulator('adb', 'emulator-5554')
+        emu.width = emu.height = 100
+        capture = capture_play.Capture(emu, {'drinkingRules': 'Reglas de beber'}, Path('/tmp'), 1)
+        plain = node('Reglas de beber')
+        switch = node(content_desc='Reglas de beber')
+        switch.set('checkable', 'true')
+        switch.set('checked', 'false')
+        self.assertIs(capture.drinking_switch([plain, switch]), switch)
+
+    def test_set_drinking_rules_toggles_and_saves(self):
+        emu = Mock()
+        switch = node('Reglas de beber')
+        switch.set('checked', 'false')
+        emu.await_nodes.side_effect = [switch, True]
+        capture = capture_play.Capture(emu, {
+            'appearanceTitle': 'Apariencia', 'drinkingRules': 'Reglas de beber',
+            'appearanceApply': 'Aplicar',
+        }, Path('/tmp'), 1)
+        capture.home = Mock()
+        capture.back = Mock()
+        capture.set_drinking_rules(True)
+        emu.tap.assert_called_once_with(switch)
+        self.assertEqual(emu.press.call_args_list, [call('Apariencia'), call('Aplicar')])
+        emu.control.assert_called_once_with('Aplicar')
+        capture.back.assert_called_once_with()
+
+    def test_drinking_rules_already_correct_does_not_toggle(self):
+        emu = Mock()
+        switch = node('Reglas de beber')
+        switch.set('checked', 'false')
+        emu.await_nodes.return_value = switch
+        capture = capture_play.Capture(emu, {
+            'appearanceTitle': 'Apariencia', 'drinkingRules': 'Reglas de beber',
+        }, Path('/tmp'), 1)
+        capture.home = Mock()
+        capture.back = Mock()
+        capture.set_drinking_rules(False)
+        emu.tap.assert_not_called()
+        emu.press.assert_called_once_with('Apariencia')
+        capture.back.assert_called_once_with()
+
+    def test_yo_nunca_rejects_visible_label_in_neutral_capture(self):
+        emu = Mock()
+        emu.nodes.return_value = [node('Beben quienes lo hayan hecho')]
+        emu.words.side_effect = capture_play.Emulator.words
+        capture = capture_play.Capture(emu, {
+            'gameYoNunca': 'Yo Nunca', 'back': 'Volver',
+            'thoseWhoDidDrink': 'Beben quienes lo hayan hecho',
+        }, Path('/tmp'), 1)
+        capture.game = Mock()
+        with patch.object(capture_play.time, 'sleep'), self.assertRaises(RuntimeError):
+            capture.yo_nunca()
+        emu.screen.assert_not_called()
+
+    def test_run_captures_both_variants_and_resets_rules(self):
+        emu = Mock()
+        capture = capture_play.Capture(emu, {'add': 'Add', 'startRace': 'Start', 'drawCard': 'Draw'}, Path('/tmp'), 1)
+        for method in ('home', 'clear_players', 'set_drinking_rules', 'capture_home_bottom',
+                       'add_players', 'impostor', 'yo_nunca', 'simple', 'pong', 'board',
+                       'game', 'shot', 'back', 'roulette'):
+            setattr(capture, method, Mock())
+        capture.run()
+        self.assertEqual(capture.set_drinking_rules.call_args_list, [call(False), call(True), call(False)])
+        self.assertEqual(capture.yo_nunca.call_args_list, [call(), call(with_label=True)])
+        self.assertEqual(capture.board.call_args_list, [call(), call(with_alcohol=True)])
+        self.assertEqual(len(capture_play.CAPTURE_FILES), 10)
+
     def test_board_does_not_capture_if_selector_is_missing(self):
         emu = Mock()
         emu.control.side_effect = RuntimeError('No apareció el selector')
@@ -195,7 +277,7 @@ class CaptureTests(unittest.TestCase):
             with ZipFile(archive, 'w') as zipped:
                 for name in names:
                     zipped.writestr(f'es-ES/{name}', data)
-            self.assertEqual(capture_play.restore_archive(out, archive, {'es-ES'}), 7)
+            self.assertEqual(capture_play.restore_archive(out, archive, {'es-ES'}), len(names) - 1)
             for name in names:
                 with Image.open(directory / name) as image:
                     self.assertEqual(image.size, (1179, 2556))

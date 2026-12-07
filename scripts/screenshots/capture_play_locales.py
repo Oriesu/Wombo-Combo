@@ -24,7 +24,8 @@ PNG = b'\x89PNG\r\n\x1a\n'
 CAPTURE_SIZE = (1179, 2556)  # ancho, alto
 CAPTURE_FILES = {
   '01_principal_abajo.png', '02_impostor.png', '03_yo_nunca.png', '04_verdad_o_reto.png',
-  '05_pong.png', '06_wombo_combo.png', '07_caballos.png', '08_ruleta.png'
+  '05_pong.png', '06_wombo_combo.png', '07_caballos.png', '08_ruleta.png',
+  '09_wombo_combo_con_alcohol.png', '10_yo_nunca_con_etiqueta.png'
 }
 PLAY_LOCALES = '''
 af-ZA sq-AL de-DE am-ET ar-EG hy-AM az-AZ bn-BD be-BY my-MM bg-BG kn-IN ca-ES cs-CZ
@@ -412,17 +413,56 @@ class Capture:
     time.sleep(0.35)
     self.shot(filename)
     self.back()
-  def board(self):
+  def drinking_switch(self, nodes):
+    label = normalize(self.labels['drinkingRules'])
+    for node in nodes:
+      if (node.get('checkable') == 'true' and node.get('checked') in ('true', 'false')
+          and label in self.emu.words(node) and self.emu.point(node)):
+        return node
+    return None
+  def set_drinking_rules(self, enabled):
+    self.home()
+    self.emu.press(self.labels['appearanceTitle'])
+    control = self.emu.await_nodes(self.drinking_switch, repr(self.labels['drinkingRules']))
+    expected = str(enabled).lower()
+    if control.get('checked') != expected:
+      self.emu.tap(control)
+      self.emu.await_nodes(
+        lambda ns: (switch := self.drinking_switch(ns)) is not None and switch.get('checked') == expected,
+        'el nuevo estado de Reglas de beber')
+      self.emu.press(self.labels['appearanceApply'])
+      # Aplicar guarda sin cerrar Apariencia; espera a que termine el guardado.
+      self.emu.control(self.labels['appearanceApply'])
+    self.back()
+  def yo_nunca(self, *, with_label=False):
+    self.game('gameYoNunca')
+    self.emu.control(self.labels['gameYoNunca'])
+    self.emu.control(self.labels['back'])
+    instruction = normalize(self.labels['thoseWhoDidDrink'])
+    def visible(nodes):
+      return any(
+        instruction == normalize(node.get(key, ''))
+        or instruction in self.emu.words(node)
+        for node in nodes for key in ('text', 'content-desc')
+      )
+    if with_label:
+      self.emu.await_nodes(visible, repr(self.labels['thoseWhoDidDrink']))
+    else:
+      time.sleep(0.35)
+      if visible(self.emu.nodes()):
+        raise RuntimeError('Yo Nunca todavía muestra la etiqueta de beber')
+    self.shot('10_yo_nunca_con_etiqueta' if with_label else '03_yo_nunca')
+    self.back()
+  def board(self, *, with_alcohol=False):
     self.game('gameWomboCombo')
-    # El selector inicial es obligatorio incluso con Reglas de beber desactivadas.
-    # Comprueba que está presente y elige Normal en el idioma de la ficha.
+    # Comprueba el selector localizado y elige explícitamente la variante.
     self.emu.control(self.labels['boardModeWithAlcohol'])
-    self.emu.press(self.labels['boardModeNormal'])
+    self.emu.press(self.labels['boardModeWithAlcohol' if with_alcohol else 'boardModeNormal'])
     # No captures el selector: espera a un control exclusivo del tablero.
     self.emu.control(self.labels['managePlayersButton'])
     self.emu.control(self.labels['back'])
     time.sleep(0.35)
-    self.shot('06_wombo_combo')
+    self.shot('09_wombo_combo_con_alcohol' if with_alcohol else '06_wombo_combo')
     self.back()
   def impostor(self):
     # No dependemos de una traducción concreta: con 3 jugadores y los ajustes
@@ -545,13 +585,19 @@ class Capture:
     self.home()
     self.emu.control(self.labels['add'], seconds=30)
     self.clear_players()
+    self.set_drinking_rules(False)
     self.capture_home_bottom()
     self.add_players()
     self.impostor()
-    self.simple('gameYoNunca', '03_yo_nunca')
+    self.yo_nunca()
+    self.set_drinking_rules(True)
+    self.yo_nunca(with_label=True)
+    # No heredar la etiqueta de beber en los demás modos.
+    self.set_drinking_rules(False)
     self.simple('gameTruthDare', '04_verdad_o_reto')
     self.pong()
     self.board()
+    self.board(with_alcohol=True)
     self.game('gameHorseRace')
     self.emu.press(self.labels['startRace'])
     self.emu.control(self.labels['drawCard'])
@@ -611,9 +657,9 @@ def find_sources(output, routes, candidates):
 
 def main():
   parser = argparse.ArgumentParser(
-    description='Captura ocho pantallas PNG de 1179 × 2556 por ficha, según las rutas reales de la app.',
-    epilog='Antes de empezar, desactiva Reglas de beber en Apariencia y pulsa Aplicar. '
-           'Usa una carpeta --out nueva para regenerar capturas de esta versión sin reutilizar las anteriores.')
+    description='Captura diez pantallas PNG de 1179 × 2556 por ficha, según las rutas reales de la app.',
+    epilog='El script ajusta Reglas de beber automáticamente y captura ambas variantes de Yo Nunca y Wombo Combo. '
+           'Usa una carpeta --out nueva o aparta las capturas antiguas si pertenecen a otra versión.')
   parser.add_argument('--app', type=Path, default=DEFAULT_APP, help='Directorio del proyecto Flutter Android')
   parser.add_argument('--adb', default=shutil.which('adb') or str(ADB_HOME))
   parser.add_argument('--device', default='emulator-5554')
@@ -714,7 +760,7 @@ def main():
           staging = Path(pending_dir)
           Capture(emu, Labels(args.app, routes.ui(tag)), staging, spin_delay).run()
           if not is_complete(staging):
-            raise RuntimeError('La sesión no produjo las ocho capturas esperadas')
+            raise RuntimeError(f'La sesión no produjo las {len(CAPTURE_FILES)} capturas esperadas')
           directory.mkdir(exist_ok=True)
           for name in sorted(CAPTURE_FILES):
             destination = directory / name
@@ -724,7 +770,7 @@ def main():
         sources[key] = tag
         captured += 1
         completed.append(tag)
-        print(f'[{tag}] 8 capturas guardadas', flush=True)
+        print(f'[{tag}] {len(CAPTURE_FILES)} capturas guardadas', flush=True)
       except AppSessionLost as exc:
         print(f'[{tag}] {exc} {len(completed)} fichas completadas.', flush=True)
         return 2
