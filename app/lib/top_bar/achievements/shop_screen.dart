@@ -104,6 +104,12 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
 
   void _showOffer(String id, int? balance) {
     final mechanic = RewardShop.mechanics.containsKey(id);
+    final preview = switch (id) {
+      RewardShop.manual => 'assets/shop/manual_icons_preview.webp',
+      RewardShop.links => 'assets/shop/linked_players_preview.webp',
+      RewardShop.wheel => 'assets/shop/fortune_wheel_preview.webp',
+      _ => null
+    };
     final isAvailable = !mechanic || RewardShop.purchasableMechanics.contains(id);
     final price = RewardShop.price(id);
     final label = _label(id);
@@ -114,6 +120,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
         final ink = AppEventPalette.headingColor;
         final gap = LayoutMetrics.byWidth(context, 16);
         final previewSize = LayoutMetrics.byWidth(context, 160);
+        final animationHeight = math.min(LayoutMetrics.byWidth(context, 420), MediaQuery.sizeOf(context).height * 0.53);
         return Dialog(
           key: const ValueKey('shop-offer'),
           backgroundColor: Colors.transparent,
@@ -131,9 +138,10 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                     icon: Icon(Icons.close, color: ink), constraints: AppAccessibility.tapTarget)
                 ]),
                 SizedBox(height: gap),
-                if (id == RewardShop.wheel && !AppAccessibility.reduceMotion(context))
-                  Image.asset('assets/ruletas/fortune_wheel_preview.webp',
-                    width: previewSize, height: previewSize, excludeFromSemantics: true)
+                if (preview != null && !AppAccessibility.reduceMotion(context))
+                  Image.asset(preview, key: ValueKey('shop-preview-$id'),
+                    width: animationHeight * 276 / 520, height: animationHeight, fit: BoxFit.contain, excludeFromSemantics: true,
+                    errorBuilder: (context, error, stackTrace) => _symbol(context, id, previewSize))
                 else
                   Semantics(label: mechanic ? null : label, image: !mechanic, child: _symbol(context, id, previewSize)),
                 SizedBox(height: gap),
