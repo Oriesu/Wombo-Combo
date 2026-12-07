@@ -171,19 +171,19 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
     _choosingBoard = true;
     bool? withAlcohol;
     try {
-      await showGameOverlay(context, pageBuilder: (dialogContext, animation, secondaryAnimation) {
+      await showGameOverlay(context, barrierDismissible: true, pageBuilder: (dialogContext, animation, secondaryAnimation) {
         void select(bool value) {
           if (withAlcohol != null) return;
           withAlcohol = value;
           Navigator.of(dialogContext).pop();
         }
-        return Material(
-          color: Colors.transparent,
-          child: SafeArea(
-            minimum: const EdgeInsets.all(16),
-            child: Center(
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 420),
+        return SafeArea(
+          minimum: const EdgeInsets.all(16),
+          child: Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 420),
+              child: Material(
+                color: Colors.transparent,
                 child: Container(
                   decoration: gameOverlayDecoration(dialogContext),
                   padding: const EdgeInsets.all(16),
@@ -192,18 +192,11 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                       mainAxisSize: MainAxisSize.min,
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        Row(children: [
-                          Expanded(child: Semantics(header: true, child: Text(
-                            dialogContext.l10n.gameWomboCombo,
-                            style: TextStyle(color: AppEventPalette.overlayAccent(dialogContext),
-                              fontSize: 20, fontWeight: FontWeight.w600)
-                          ))),
-                          IconButton(
-                            tooltip: MaterialLocalizations.of(dialogContext).closeButtonTooltip,
-                            onPressed: () => Navigator.of(dialogContext).pop(),
-                            icon: Icon(Icons.close, color: AppEventPalette.overlayAccent(dialogContext))
-                          )
-                        ]),
+                        Semantics(header: true, child: Text(
+                          dialogContext.l10n.gameWomboCombo,
+                          style: TextStyle(color: AppEventPalette.overlayAccent(dialogContext),
+                            fontSize: 20, fontWeight: FontWeight.w600)
+                        )),
                         const SizedBox(height: 12),
                         IntrinsicHeight(
                           child: Row(
