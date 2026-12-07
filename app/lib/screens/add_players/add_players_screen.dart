@@ -41,6 +41,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
 
   int? _adPreloadWidth;
   bool _startingGame = false;
+  bool _choosingBoard = false;
 
   @override
   void initState() {
@@ -165,6 +166,74 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
     }
   }
 
+  Future<void> _chooseBoard(List<String> players) async {
+    if (_choosingBoard || _startingGame) return;
+    _choosingBoard = true;
+    bool? withAlcohol;
+    try {
+      await showGameOverlay(context, pageBuilder: (dialogContext, animation, secondaryAnimation) {
+        void select(bool value) {
+          if (withAlcohol != null) return;
+          withAlcohol = value;
+          Navigator.of(dialogContext).pop();
+        }
+        return Material(
+          color: Colors.transparent,
+          child: SafeArea(
+            minimum: const EdgeInsets.all(16),
+            child: Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 420),
+                child: Container(
+                  decoration: gameOverlayDecoration(dialogContext),
+                  padding: const EdgeInsets.all(16),
+                  child: SingleChildScrollView(
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Row(children: [
+                          Expanded(child: Semantics(header: true, child: Text(
+                            dialogContext.l10n.gameWomboCombo,
+                            style: TextStyle(color: AppEventPalette.overlayAccent(dialogContext),
+                              fontSize: 20, fontWeight: FontWeight.w600)
+                          ))),
+                          IconButton(
+                            tooltip: MaterialLocalizations.of(dialogContext).closeButtonTooltip,
+                            onPressed: () => Navigator.of(dialogContext).pop(),
+                            icon: Icon(Icons.close, color: AppEventPalette.overlayAccent(dialogContext))
+                          )
+                        ]),
+                        const SizedBox(height: 12),
+                        GameActionButton(
+                          style: GameActionButton.actionStyle(dialogContext, minimumSize: const Size(0, 48)),
+                          onPressed: () => select(false),
+                          child: Text(dialogContext.l10n.boardModeNormal, textAlign: TextAlign.center)
+                        ),
+                        const SizedBox(height: 12),
+                        GameActionButton(
+                          style: GameActionButton.actionStyle(dialogContext, tone: LightButtonTone.second,
+                            minimumSize: const Size(0, 48)),
+                          onPressed: () => select(true),
+                          child: Text(dialogContext.l10n.boardModeWithAlcohol, textAlign: TextAlign.center)
+                        )
+                      ]
+                    )
+                  )
+                )
+              )
+            )
+          )
+        );
+      });
+    } finally {
+      _choosingBoard = false;
+    }
+    final choice = withAlcohol;
+    if (!mounted || choice == null) return;
+    _startGameWithTransition(WomboComboScreen(players: List<String>.of(players), withAlcohol: choice));
+  }
+
   void startGame(String gameType, PlayersProvider playersProvider) {
     if (!_consentManager.gameInteractionAllowed) return;
 
@@ -175,7 +244,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
         _startGameWithTransition(const SimplePromptScreen(game: SimplePromptGame.yoNunca));
       break;
       case 'wombo-combo':
-        _startGameWithTransition(WomboComboScreen(players: players));
+        unawaited(_chooseBoard(players));
       break;
       case 'impostor':
         _startGameWithTransition(ImpostorScreen(players: List<String>.of(players)));

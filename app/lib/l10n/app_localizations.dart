@@ -333,6 +333,9 @@ class AppLocalizations {
   String get communistRoundTitle => _text('communistRoundTitle');
 
   String get everyoneDrinks => _text('everyoneDrinks');
+  String get everyoneWins => _text('everyoneWins');
+  String get boardModeNormal => _text('boardModeNormal');
+  String get boardModeWithAlcohol => _text('boardModeWithAlcohol');
 
   String get cellLabel => _text('cellLabel');
 

@@ -8,7 +8,7 @@ The palette button in the top bar opens a dedicated appearance settings screen i
 | --- | --- |
 | Event interface | Enabled by default; selects the applicable calendar event |
 | Dark interface | Unified dark/high-contrast appearance, controlled manually or by system high-contrast changes |
-| Drinking rules | Disabled by default on iOS; enabled by default on other targets; controls the shared drinking-penalty labels in four prompt modes |
+| Drinking rules | Disabled by default on iOS; enabled by default on other targets; controls the shared drinking-penalty labels in compatible standalone modes and the Fortune Wheel collective outcome; the original board always displays its instructions |
 | Light interface color | Opaque six-digit RGB color, including pure black and pure white; applies to the normal light palette |
 | Button 1 and Button 2 | Independent normal-light RGB action colors, initially `#00CCFF` and `#FF00CC`. Select a button to edit it with the RGB sliders. In normal dark mode both use opaque black fills and the readable generic dark RGB for text, icons and borders. Seasonal palettes retain their own styling. |
 

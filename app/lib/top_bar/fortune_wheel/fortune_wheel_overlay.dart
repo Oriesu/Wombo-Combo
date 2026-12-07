@@ -14,6 +14,7 @@ import '../../common/player/player_name.dart';
 import '../../common/screen_components.dart';
 import '../../l10n/l10n.dart';
 import '../audio/app_audio_controller.dart';
+import '../appearance/app_drinking_rules_controller.dart';
 import 'fortune_wheel_logic.dart';
 
 Future<void> showFortuneWheelOverlay(
@@ -56,6 +57,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
   void initState() {
     super.initState();
     _layout = FortuneWheelLayout(widget.players);
+    AppDrinkingRulesController.instance.addListener(_onDrinkingRulesChanged);
     if (AppEventPalette.isEaster) {
       _loadingEgg = true;
       _loadEgg();
@@ -65,8 +67,13 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
       ..addStatusListener(_onSpinStatus);
   }
 
+  void _onDrinkingRulesChanged() {
+    if (mounted) setState(() {});
+  }
+
   @override
   void dispose() {
+    AppDrinkingRulesController.instance.removeListener(_onDrinkingRulesChanged);
     _spinController.dispose();
     super.dispose();
   }
@@ -129,7 +136,8 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
   Widget build(BuildContext context) {
     final highContrast = AppAccessibility.highContrast(context);
     final selected = _selectedIndex;
-    final everyoneLabel = context.l10n.everyoneDrinks;
+    final everyoneLabel = AppDrinkingRulesController.instance.enabled
+        ? context.l10n.everyoneDrinks : context.l10n.everyoneWins;
     final dialogWidth = math.min(460.0, LayoutMetrics.screenWidth(context) * LayoutMetrics.wheelDialogWidthFraction);
     final dialogInset = dialogWidth * LayoutMetrics.wheelSideInsetFraction;
     final selectedPlayer = selected == null ? null : _layout.sectors[selected].player;

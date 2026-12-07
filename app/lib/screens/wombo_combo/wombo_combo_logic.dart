@@ -6,7 +6,6 @@ import 'package:flutter/foundation.dart';
 import '../../common/screen_components.dart';
 
 import '../../top_bar/audio/app_audio_controller.dart';
-import '../../top_bar/appearance/app_drinking_rules_controller.dart';
 import '../../data/game_data.dart';
 import '../../data/prompt_pool_repository.dart';
 import '../../achievements/achievement_service.dart';
@@ -136,17 +135,23 @@ class WomboComboLogic extends ChangeNotifier {
   bool _disposed = false;
   bool _diceSoundStarted = false;
 
+  // The Normal variant currently shares the original board; its rules will be
+  // separated using this flag before the alcohol-free variant is released.
+  final bool withAlcohol;
+
   WomboComboLogic({
     required List<String> players,
-    required AppLocalizations l10n
+    required AppLocalizations l10n,
+    this.withAlcohol = true
   }) : _l10n = l10n {
     _players = List<String>.unmodifiable(players);
     _contentLocale = GameData.loadedLocale;
     _playerPositions = List<int>.unmodifiable(List<int>.filled(_players.length, 1));
-    AppDrinkingRulesController.instance.addListener(_onDrinkingRulesChanged);
   }
 
-  bool get showDrinkingRules => AppDrinkingRulesController.instance.enabled;
+  // The original board always displays its complete instructions. Until the
+  // Normal rules are implemented, the placeholder also uses the original rules.
+  bool get showDrinkingRules => true;
 
   static bool hasOptionalDrinkingLabel(BoardCellType? type) => const <BoardCellType>{
     BoardCellType.yoNunca, BoardCellType.geek, BoardCellType.mostLikely,
@@ -155,8 +160,6 @@ class WomboComboLogic extends ChangeNotifier {
 
   String get visibleDiceOverlayExplanation =>
       !showDrinkingRules && hasOptionalDrinkingLabel(_activeCellType) ? '' : diceOverlayExplanation;
-
-  void _onDrinkingRulesChanged() => notifyListeners();
 
   List<String> get players => _players;
   List<BoardCell> get boardConfig => _boardConfig;
@@ -173,7 +176,6 @@ class WomboComboLogic extends ChangeNotifier {
   @override
   void dispose() {
     _disposed = true;
-    AppDrinkingRulesController.instance.removeListener(_onDrinkingRulesChanged);
     timer123Interval?.cancel();
     _diceRollTimer?.cancel();
     _diceButtonTimer?.cancel();

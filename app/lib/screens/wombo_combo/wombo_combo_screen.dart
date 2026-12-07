@@ -25,7 +25,8 @@ part 'wombo_combo_overlays.dart';
 
 class WomboComboScreen extends StatefulWidget {
   final List<String> players;
-  const WomboComboScreen({super.key, required this.players});
+  final bool withAlcohol;
+  const WomboComboScreen({super.key, required this.players, this.withAlcohol = true});
 
   @override
   State<WomboComboScreen> createState() => _WomboComboScreenState();
@@ -42,7 +43,8 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
   @override
   void initState() {
     super.initState();
-    _logic = WomboComboLogic(players: widget.players, l10n: lookupAppLocalizations(WidgetsBinding.instance.platformDispatcher.locale));
+    _logic = WomboComboLogic(players: widget.players, withAlcohol: widget.withAlcohol,
+      l10n: lookupAppLocalizations(WidgetsBinding.instance.platformDispatcher.locale));
   }
 
   @override
