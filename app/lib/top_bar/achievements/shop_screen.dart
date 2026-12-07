@@ -103,7 +103,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   }
 
   void _showOffer(String id, int? balance) {
-    final isAvailable = !RewardShop.mechanics.containsKey(id) || RewardShop.purchasableMechanics.contains(id);
+    final mechanic = RewardShop.mechanics.containsKey(id);
+    final isAvailable = !mechanic || RewardShop.purchasableMechanics.contains(id);
     final price = RewardShop.price(id);
     final label = _label(id);
     var purchasing = false;
@@ -123,8 +124,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
               padding: EdgeInsets.all(gap),
               child: Column(mainAxisSize: MainAxisSize.min, children: [
                 Row(children: [
-                  Expanded(child: Semantics(header: true, child: Text(label, textAlign: TextAlign.center, style: TextStyle(
-                    color: ink, fontSize: LayoutMetrics.font(context, 20), fontWeight: FontWeight.w700)))),
+                  Expanded(child: mechanic ? Semantics(header: true, child: Text(label, textAlign: TextAlign.center, style: TextStyle(
+                    color: ink, fontSize: LayoutMetrics.font(context, 20), fontWeight: FontWeight.w700))) : const SizedBox.shrink()),
                   IconButton(onPressed: purchasing ? null : () => Navigator.of(context).pop(),
                     tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
                     icon: Icon(Icons.close, color: ink), constraints: AppAccessibility.tapTarget)
@@ -134,7 +135,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                   Image.asset('assets/ruletas/fortune_wheel_preview.webp',
                     width: previewSize, height: previewSize, excludeFromSemantics: true)
                 else
-                  _symbol(context, id, previewSize),
+                  Semantics(label: mechanic ? null : label, image: !mechanic, child: _symbol(context, id, previewSize)),
                 SizedBox(height: gap),
                 _price(context, price, ink),
                 SizedBox(height: gap),
