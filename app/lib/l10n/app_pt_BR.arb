@@ -96,5 +96,13 @@
   "everyoneWins": "Todos ganham!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "Com álcool",
-  "versusTextBoardMatch": "---- e ---- se enfrentam em ****"
+  "versusTextBoardMatch": "---- e ---- se enfrentam em ****",
+  "rewardShop_controller": "Controle de videogame",
+  "rewardShop_gift": "Papai Noel",
+  "rewardShop_joker": "Coringa",
+  "rewardShop_disco": "Globo espelhado",
+  "rewardShop_bowling": "Pino de boliche",
+  "rewardShop_nextRefresh": "Atualiza em {time}",
+  "rewardShop_heel": "Sapato de salto alto",
+  "rewardShop_linkedPlayers": "Vincular jogadores"
 }
