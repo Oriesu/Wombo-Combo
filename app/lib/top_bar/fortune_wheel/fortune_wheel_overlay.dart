@@ -134,6 +134,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
     final dialogInset = dialogWidth * LayoutMetrics.wheelSideInsetFraction;
     final selectedPlayer = selected == null ? null : _layout.sectors[selected].player;
     final result = selected == null ? '' : selectedPlayer ?? everyoneLabel;
+    final resultStyle = TextStyle(color: AppEventPalette.overlayAccent(context), fontWeight: FontWeight.w700);
 
     return Material(
       color: Colors.transparent,
@@ -195,7 +196,8 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                     LayoutBuilder(
                       builder: (context, constraints) {
                         final diameter = constraints.maxWidth * LayoutMetrics.wheelDiameterFraction;
-                        final painter = _FortuneWheelPainter(layout: _layout, rotation: _rotation, highContrast: highContrast);
+                        final painter = _FortuneWheelPainter(layout: _layout, rotation: _rotation, highContrast: highContrast,
+                          borderColor: AppEventPalette.overlayAccent(context));
                         return Center(
                           child: SizedBox(
                             width: diameter,
@@ -242,12 +244,12 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                               : AdaptiveScrollableText(
                             text: result,
                             spanBuilder: selectedPlayer == null ? null
-                                : (context, fontSize) => PlayerName.span(context, selectedPlayer, players: widget.players, fontSize: fontSize),
+                                : (context, fontSize) => PlayerName.span(context, selectedPlayer, players: widget.players,
+                                  style: resultStyle.copyWith(fontSize: fontSize), fontSize: fontSize),
                             maxFontSize: LayoutMetrics.screenH(context, 20) * LayoutMetrics.safety,
                             minFontSize: LayoutMetrics.screenH(context, 12) * LayoutMetrics.safety,
                             maxLines: 2,
-                            style: TextStyle(color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.lightTextColor(Colors.white),
-                              fontWeight: FontWeight.w700)
+                            style: resultStyle
                           )
                         )
                       )
@@ -344,12 +346,14 @@ class _FortuneWheelPainter extends CustomPainter {
   const _FortuneWheelPainter({
     required this.layout,
     required this.rotation,
-    required this.highContrast
+    required this.highContrast,
+    required this.borderColor
   });
 
   final FortuneWheelLayout layout;
   final double rotation;
   final bool highContrast;
+  final Color borderColor;
 
   static const List<Color> _playerColors = [
     Color(0xFF1565C0),
@@ -374,7 +378,7 @@ class _FortuneWheelPainter extends CustomPainter {
     final radius = math.min(size.width, size.height) / 2 - 3;
     final circle = Rect.fromCircle(center: center, radius: radius);
     final border = Paint()
-      ..color = Colors.white.withValues(alpha: highContrast ? 1 : 0.85)
+      ..color = borderColor
       ..style = PaintingStyle.stroke
       ..strokeWidth = 2;
 
@@ -398,5 +402,5 @@ class _FortuneWheelPainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant _FortuneWheelPainter oldDelegate) => rotation != oldDelegate.rotation ||
       layout != oldDelegate.layout ||
-      highContrast != oldDelegate.highContrast;
+      highContrast != oldDelegate.highContrast || borderColor != oldDelegate.borderColor;
 }

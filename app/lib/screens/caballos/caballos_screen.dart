@@ -604,6 +604,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
     final showPlayAgain = isGameFinished && !_turnInProgress;
     final actionDisabled = _turnInProgress || (showPlayAgain && !_restartButtonEnabled);
     final usesLightButtonTone = LightButtonTone.second.active && !showPlayAgain;
+    final usesDarkButtonTone = LightButtonTone.darkActive && !showPlayAgain;
     final lightFill = LightButtonTone.second.fill(context, const Color(0xFFFF00CC));
 
     final VoidCallback? activate = actionDisabled ? null : showPlayAgain ? () {
@@ -626,11 +627,11 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
               alignment: Alignment.center,
               padding: const EdgeInsets.symmetric(horizontal: 15),
               decoration: BoxDecoration(
-                color: AppEventPalette.isSeasonal
+                color: usesDarkButtonTone ? Colors.black : AppEventPalette.isSeasonal
                     ? (actionDisabled ? (AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
                         ? AppEventPalette.christmasDisabledRed : AppEventPalette.gridCardColor)
                     : AppEventPalette.action(context)) : null,
-                gradient: AppEventPalette.isSeasonal ? null : LinearGradient(
+                gradient: AppEventPalette.isSeasonal || usesDarkButtonTone ? null : LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
                   colors: usesLightButtonTone
@@ -642,11 +643,12 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
                           : [AppEventPalette.normalAction(const Color(0xFFFF00CC)), AppEventPalette.normalAction(const Color(0xFFCC00FF), 0.32)]
                 ),
                 borderRadius: usesLightButtonTone ? LightButtonTone.borderRadius : BorderRadius.circular(20),
-                border: AppEventPalette.isSeasonal ? Border.all(color:
+                border: usesDarkButtonTone ? Border.all(color: AppEventPalette.darkInk, width: 1.5)
+                    : AppEventPalette.isSeasonal ? Border.all(color:
                   AppEventPalette.isHalloween && actionDisabled ? AppEventPalette.halloweenDisabledBorder
                     : AppEventPalette.christmasDarkStyled && actionDisabled
                       ? AppEventPalette.christmasDisabledRedBorder : AppEventPalette.border(context)) : null,
-                boxShadow: actionDisabled ? [] : [
+                boxShadow: actionDisabled || usesDarkButtonTone ? [] : [
                   BoxShadow(
                     color: AppEventPalette.isSeasonal
                       ? AppEventPalette.primary(context).withValues(alpha: 0.35)
@@ -664,7 +666,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
                   style: TextStyle(
                     fontSize: LayoutMetrics.font(context, 18),
                     fontWeight: FontWeight.w700,
-                    color: actionDisabled ? (usesLightButtonTone ? LightButtonTone.disabledForeground
+                    color: usesDarkButtonTone ? AppEventPalette.darkInk : actionDisabled ? (usesLightButtonTone ? LightButtonTone.disabledForeground
                         : AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText : AppEventPalette.christmasDarkStyled
                         ? AppEventPalette.christmasDisabledOnRed : AppEventPalette.festiveNeutral.withAlpha(138))
                       : AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : (showPlayAgain ? AppEventPalette.lightTextColor(Colors.white)

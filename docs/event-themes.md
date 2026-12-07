@@ -10,7 +10,7 @@ The palette button in the top bar opens a dedicated appearance settings screen i
 | Dark interface | Unified dark/high-contrast appearance, controlled manually or by system high-contrast changes |
 | Drinking rules | Disabled by default on iOS; enabled by default on other targets; controls the shared drinking-penalty labels in four prompt modes |
 | Light interface color | Opaque six-digit RGB color, including pure black and pure white; applies to the normal light palette |
-| Button 1 and Button 2 | Independent normal-light RGB action colors, initially `#00CCFF` and `#FF00CC`. Select a button to edit it with the RGB sliders. |
+| Button 1 and Button 2 | Independent normal-light RGB action colors, initially `#00CCFF` and `#FF00CC`. Select a button to edit it with the RGB sliders. In normal dark mode both use opaque black fills and the readable generic dark RGB for text, icons and borders. Seasonal palettes retain their own styling. |
 
 Dark/high-contrast appearance follows the latest confirmed manual change or actual system high-contrast change. The system dark theme does not activate it. The last observed contrast value and the confirmed dark state are stored separately to preserve manual overrides across restarts. See [Accessibility](accessibility.md) for initialization and assistive-technology behavior.
 

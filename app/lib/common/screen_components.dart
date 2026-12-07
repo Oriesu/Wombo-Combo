@@ -463,7 +463,7 @@ class GameActionButton extends ElevatedButton {
     disabledBackgroundColor: disabledFill, disabledForegroundColor: disabledForeground,
     minimumSize: minimumSize, padding: padding,
     shape: RoundedRectangleBorder(borderRadius: radius, side: side)
-  ));
+  ), useDarkTone: tone != null);
 
   static ButtonStyle versusStyle(BuildContext context, {required int player, double minimumHeight = 50}) => actionStyle(
     context, tone: LightButtonTone.forPlayer(player), minimumSize: Size(0, minimumHeight),

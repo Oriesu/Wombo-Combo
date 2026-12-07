@@ -92,7 +92,20 @@ void main() {
     final darkPreview = find.byKey(const ValueKey('appearance-dark-preview'));
     expect(darkPreview, findsOneWidget);
     expect(tester.getTopLeft(darkPreview).dy, greaterThan(tester.getBottomLeft(find.byType(Slider).last).dy));
-    expect(GamePlayerPalette.background(tester.element(find.byType(Scaffold).last), 0), const Color(0xFF0066FF));
+    final darkContext = tester.element(find.byType(Scaffold).last);
+    controller.previewDarkColor(const Color(0xFF00CCFF));
+    await tester.pumpAndSettle();
+    for (final player in [0, 1]) {
+      expect(GamePlayerPalette.background(darkContext, player), Colors.black);
+      expect(GamePlayerPalette.foreground(darkContext, player), const Color(0xFF00CCFF));
+      final style = GameActionButton.versusStyle(darkContext, player: player);
+      for (final states in [<WidgetState>{}, {WidgetState.disabled}]) {
+        expect(style.backgroundColor!.resolve(states), Colors.black);
+        expect(style.foregroundColor!.resolve(states), const Color(0xFF00CCFF));
+        expect(style.side!.resolve(states)!.color, const Color(0xFF00CCFF));
+      }
+    }
+    controller.cancelAppearancePreview();
     AppDarkModeController.instance.cancelDarkModePreview();
     await tester.pumpAndSettle();
     addTearDown(() {
