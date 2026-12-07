@@ -30,6 +30,29 @@ void main() {
     expect(timeline.frameAt(const Duration(milliseconds: 166)), 0);
   });
 
+  test('progressive playback displays the first frame and waits at buffer boundary', () {
+    final partial = ShopPreviewTimeline(const [Duration(milliseconds: 100)]);
+    var position = partial.advance(Duration.zero, const Duration(milliseconds: 16),
+        complete: false);
+    expect(partial.frameAt(position), 0);
+    position = partial.advance(position, const Duration(seconds: 4), complete: false);
+    expect(position, const Duration(microseconds: 99999));
+    expect(partial.frameAt(position), 0);
+
+    final buffered = ShopPreviewTimeline(const [
+      Duration(milliseconds: 100), Duration(milliseconds: 200)
+    ]);
+    position = buffered.advance(position, const Duration(milliseconds: 1), complete: false);
+    expect(buffered.frameAt(position), 1);
+    position = buffered.advance(position, const Duration(seconds: 1), complete: false);
+    expect(buffered.frameAt(position), 1);
+    position = buffered.advance(position, const Duration(microseconds: 1), complete: true);
+    expect(position, Duration.zero);
+    expect(buffered.frameAt(position), 0);
+    position = buffered.advance(position, const Duration(seconds: 3000), complete: true);
+    expect(position, Duration.zero);
+  });
+
   testWidgets('reduced motion shows only the static preview without starting a decoder', (tester) async {
     const fallbackKey = ValueKey('static-preview');
     await tester.pumpWidget(MaterialApp(home: MediaQuery(
