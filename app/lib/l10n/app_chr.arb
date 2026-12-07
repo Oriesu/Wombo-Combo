@@ -503,5 +503,8 @@
   "versusTextBlackjack": "Blackjack",
   "versusTextBlackjackHit": "ᏆᎴᎷ ᎯᎩ",
   "versusTextBlackjackStand": "ᎯᏍᏆᎸᎢ",
-  "versusTextDiceRoll": "ᏗᎦᎵᏍᏓᏴᏗ ᎯᏂᎩ ᏗᎦᎳᏍᏗ"
+  "versusTextDiceRoll": "ᏗᎦᎵᏍᏓᏴᏗ ᎯᏂᎩ ᏗᎦᎳᏍᏗ",
+  "rewardShop_pumpkin": "ᎢᏯ",
+  "rewardShop_phone": "ᏗᎵᏃᎮᏗ",
+  "rewardShop_bunny": "ᎯᏌ ᏚᎴᎯᏌᏅ ᏥᏍᏚ"
 }

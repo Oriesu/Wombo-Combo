@@ -471,10 +471,12 @@
   "rewardShop_buy": "Al",
   "rewardShop_title": "Duka nebo tuguk che ki nyor",
   "rewardShop_balance": "Pointisiek che mite",
-  "rewardShop_phone": "Simoit",
+  "rewardShop_phone": "Simet",
   "rewardShop_glass": "Kikombet ne mami tuguk",
   "rewardShop_manualIcons": "Lewen itondosiekab pich",
   "rewardShop_images": "Itondosiekab pich",
   "rewardShop_nextRefresh": "Ibok kora en {time}",
-  "horseRaceProgressA11y": "{suit}: {position} en {total}"
+  "horseRaceProgressA11y": "{suit}: {position} en {total}",
+  "rewardShop_pumpkin": "Soteet",
+  "rewardShop_bunny": "Kiplekwet nebo Easter"
 }
