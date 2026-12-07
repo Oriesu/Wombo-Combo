@@ -1,9 +1,12 @@
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:wombo_combo_test_target/top_bar/achievements/shop_mechanic_preview.dart';
+import 'package:wombo_combo_test_target/top_bar/achievements/shop_preview_webp.dart';
+import 'package:wombo_combo_test_target/common/app_assets.dart';
 
 class _TestFrame implements ui.FrameInfo {
   _TestFrame(this.image);
@@ -47,6 +50,44 @@ class _TestCodec implements ui.Codec {
 void main() {
   const fallbackKey = ValueKey('static-preview');
   const previewAsset = 'assets/shop/manual_icons_preview.webp';
+
+  testWidgets('all three WebPs decode every source frame and retain the final duration',
+      (tester) async {
+    await tester.runAsync(() async {
+      const expected = <String, (int, int, int)>{
+        'manual_icons_preview.webp': (106, 11418, 717),
+        'fortune_wheel_preview.webp': (94, 9418, 1250),
+        'linked_players_preview.webp': (120, 13418, 717)
+      };
+      for (final entry in expected.entries) {
+        final data = await rootBundle.load(appAssetKey('assets/shop/${entry.key}'));
+        final source = ShopPreviewWebp.parse(
+          data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes));
+        expect(source.width, 276);
+        expect(source.height, 520);
+        expect(source.frameCount, entry.value.$1);
+        expect(source.duration.inMilliseconds, entry.value.$2);
+        expect(source.durationAt(source.frameCount - 1).inMilliseconds, entry.value.$3);
+
+        final codec = source.openCodec();
+        try {
+          // Decode every real frame, not only a simulated timeline.
+          for (var i = 0; i < source.frameCount; i++) {
+            final frame = await codec.getNextFrame();
+            try {
+              expect(frame.image.width, source.width);
+              expect(frame.image.height, source.height);
+              expect(frame.duration, source.durationAt(i));
+            } finally {
+              frame.image.dispose();
+            }
+          }
+        } finally {
+          codec.dispose();
+        }
+      }
+    });
+  });
 
   testWidgets('restarts playback without TickerMode and respects reduced motion',
       (tester) async {
