@@ -31,7 +31,7 @@ void main() {
     expect(WomboComboLogic.hasOptionalDrinkingLabel(null), isFalse);
   });
 
-  test('both board variants currently keep the original rules and instructions', () async {
+  test('Normal starts with one-use drinking cells already transformed', () async {
     SharedPreferences.setMockInitialValues({});
     final controller = AppDrinkingRulesController.instance;
     await controller.initialize();
@@ -45,7 +45,35 @@ void main() {
     expect(normal.withAlcohol, isFalse);
     expect(original.showDrinkingRules, isTrue);
     expect(normal.showDrinkingRules, isTrue);
-    expect(normal.boardConfig, orderedEquals(original.boardConfig));
+    const replacements = <int, BoardCellType>{
+      2: BoardCellType.mostLikely,
+      45: BoardCellType.challenge,
+      62: BoardCellType.truth,
+      79: BoardCellType.preference
+    };
+    void expectNormalBoard() {
+      expect(normal.boardConfig.map((cell) => cell.number),
+        orderedEquals(original.boardConfig.map((cell) => cell.number)));
+      for (final cell in normal.boardConfig) {
+        final originalCell = original.boardConfig.firstWhere((other) => other.number == cell.number);
+        expect(cell.type, replacements[cell.number] ?? originalCell.type,
+          reason: 'Cell ${cell.number}');
+        if (!replacements.containsKey(cell.number)) {
+          expect(cell.content, originalCell.content);
+        }
+      }
+      expect(normal.boardConfig.any((cell) =>
+        cell.type == BoardCellType.communist || cell.type == BoardCellType.finishDrink), isFalse);
+    }
+
+    expectNormalBoard();
+    expect(original.boardConfig.where((cell) => cell.type == BoardCellType.communist)
+      .map((cell) => cell.number), unorderedEquals([2, 62]));
+    expect(original.boardConfig.where((cell) => cell.type == BoardCellType.finishDrink)
+      .map((cell) => cell.number), unorderedEquals([45, 79]));
+    normal.restartGame();
+    original.restartGame();
+    expectNormalBoard();
     await controller.setEnabled(true);
     expect(original.showDrinkingRules, isTrue);
   });

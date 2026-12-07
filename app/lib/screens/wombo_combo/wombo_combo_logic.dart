@@ -102,7 +102,7 @@ class WomboComboLogic extends ChangeNotifier {
 
   AppLocalizations _l10n;
   List<String> _players = const <String>[];
-  List<BoardCell> _boardConfig = _initialBoardConfig;
+  late List<BoardCell> _boardConfig;
   List<int> _playerPositions = const <int>[];
   int currentPlayerIndex = 0;
   int diceValue = 6;
@@ -135,8 +135,7 @@ class WomboComboLogic extends ChangeNotifier {
   bool _disposed = false;
   bool _diceSoundStarted = false;
 
-  // The Normal variant currently shares the original board; its rules will be
-  // separated using this flag before the alcohol-free variant is released.
+  // The Normal variant starts with the four one-use drinking cells transformed.
   final bool withAlcohol;
 
   WomboComboLogic({
@@ -144,13 +143,13 @@ class WomboComboLogic extends ChangeNotifier {
     required AppLocalizations l10n,
     this.withAlcohol = true
   }) : _l10n = l10n {
+    _boardConfig = _createInitialBoardConfig();
     _players = List<String>.unmodifiable(players);
     _contentLocale = GameData.loadedLocale;
     _playerPositions = List<int>.unmodifiable(List<int>.filled(_players.length, 1));
   }
 
-  // The original board always displays its complete instructions. Until the
-  // Normal rules are implemented, the placeholder also uses the original rules.
+  // Both variants still display the remaining original instructions.
   bool get showDrinkingRules => true;
 
   static bool hasOptionalDrinkingLabel(BoardCellType? type) => const <BoardCellType>{
@@ -577,26 +576,26 @@ class WomboComboLogic extends ChangeNotifier {
     }
   }
 
+  static BoardCell? _transformedCell(int position) => switch (position) {
+    2 => const BoardCell(type: BoardCellType.mostLikely, number: 2, content: 'assets/icons/thinking.webp'),
+    62 => const BoardCell(type: BoardCellType.truth, number: 62, content: 'assets/icons/question.webp'),
+    45 => const BoardCell(type: BoardCellType.challenge, number: 45, content: 'assets/icons/lightning.webp'),
+    79 => const BoardCell(type: BoardCellType.preference, number: 79, content: 'assets/icons/ballot_box.webp'),
+    _ => null
+  };
+
+  List<BoardCell> _createInitialBoardConfig() {
+    if (withAlcohol) return _initialBoardConfig;
+    return List<BoardCell>.unmodifiable(
+      _initialBoardConfig.map((cell) => _transformedCell(cell.number) ?? cell)
+    );
+  }
+
   void _transformCell(int position) {
     final index = _boardConfig.indexWhere((cell) => cell.number == position);
     if (index == -1) return;
 
-    BoardCell? replacement;
-    switch (position) {
-      case 2:
-        replacement = const BoardCell(type: BoardCellType.mostLikely, number: 2, content: 'assets/icons/thinking.webp');
-      break;
-      case 62:
-        replacement = const BoardCell(type: BoardCellType.truth, number: 62, content: 'assets/icons/question.webp');
-      break;
-      case 45:
-        replacement = const BoardCell(type: BoardCellType.challenge, number: 45, content: 'assets/icons/lightning.webp');
-      break;
-      case 79:
-        replacement = const BoardCell(type: BoardCellType.preference, number: 79, content: 'assets/icons/ballot_box.webp');
-      break;
-    }
-
+    final replacement = _transformedCell(position);
     if (replacement == null) return;
 
     final updated = List<BoardCell>.from(_boardConfig);
@@ -716,7 +715,7 @@ class WomboComboLogic extends ChangeNotifier {
     _diceButtonTimer?.cancel();
     _diceButtonTimer = null;
 
-    _boardConfig = _initialBoardConfig;
+    _boardConfig = _createInitialBoardConfig();
     _playerPositions = List<int>.unmodifiable(List<int>.filled(_players.length, 1));
     currentPlayerIndex = 0;
     diceValue = 6;
