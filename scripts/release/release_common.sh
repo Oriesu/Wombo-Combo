@@ -52,11 +52,14 @@ PY
   ) || fail 'Versión o código fuera de rango'
   cd "$ROOT"
   [[ "$(git branch --show-current)" == main ]] || fail 'Ejecutar desde la rama main'
-  [[ -z "$(git status --porcelain --untracked-files=no)" ]] || fail 'Hay cambios versionados pendientes; confirma o guarda los cambios primero'
   git fetch origin main
   if ! "$PUBLISH_ONLY"; then
     [[ "$(git rev-parse HEAD)" == "$(git rev-parse origin/main)" ]] || fail 'main no está sincronizada con origin/main; revisa git status y git pull'
   fi
+  # Una compilación anterior puede haber dejado únicamente los números de versión.
+  # Recupera esos cambios sin tocar código, dependencias ni el índice de Git.
+  python3 "$ROOT/scripts/release/recover_versions.py" || fail 'Hay cambios versionados pendientes; confirma o guarda los cambios primero'
+  [[ -z "$(git status --porcelain --untracked-files=no)" ]] || fail 'Hay cambios versionados pendientes; confirma o guarda los cambios primero'
   mkdir -p "$OUT"
   git check-ignore -q "$OUT/" || fail 'La carpeta de artefactos debe estar ignorada por Git'
   if "$PUBLISH_RELEASE"; then
