@@ -48,7 +48,7 @@ void main() {
     expect(original.withAlcohol, isTrue);
     expect(normal.withAlcohol, isFalse);
     expect(original.showDrinkingRules, isTrue);
-    expect(normal.showDrinkingRules, isTrue);
+    expect(normal.showDrinkingRules, isFalse);
     const replacements = <int, BoardCellType>{
       2: BoardCellType.mostLikely,
       7: BoardCellType.versus,
@@ -92,6 +92,7 @@ void main() {
     expectNormalBoard();
     await controller.setEnabled(true);
     expect(original.showDrinkingRules, isTrue);
+    expect(normal.showDrinkingRules, isFalse);
   });
 
   test('Versus board prompt binds both players and the localized minigame', () {
@@ -124,6 +125,7 @@ void main() {
       await tester.pump(const Duration(milliseconds: 60));
       logic.showTimeoutMessageFunc();
       expect(logic.showTimeoutMessage, isTrue);
+      expect(logic.showDrinkingRules, withAlcohol);
       logic.skipTimer();
       expect(logic.showTimeoutMessage, isFalse);
       expect(logic.currentPlayerIndex, 0);
