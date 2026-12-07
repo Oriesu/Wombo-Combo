@@ -2,7 +2,6 @@ import 'dart:convert';
 import 'dart:io';
 
 import '../../app/lib/l10n/app_localizations_data.dart' as shared;
-import '../../app/lib/l10n/game_localization_overrides.dart' as sharedOverrides;
 
 import 'ui_localization_source.dart';
 export 'ui_localization_source.dart';
@@ -28,7 +27,11 @@ Map<String, Object> audit(Directory root, String project, Catalog base, Catalog 
     final keys = arb.keys.where((key) => !key.startsWith('@')).toSet();
     for (final key in keys) {
       checked++;
-      final actual = resolve(base, overrides, locale, key);
+      const penaltyKey = 'frikiQuestionPenalty';
+      final actual = key == penaltyKey
+          ? shared.frikiQuestionPenalties[locale == 'en' ? 'en_world' : locale]
+          : key.startsWith('${penaltyKey}_') ? shared.frikiQuestionPenalties[key.substring(penaltyKey.length + 1)]
+          : resolve(base, overrides, locale, key);
       final label = '$locale/$key';
       if (actual == null) {
         missingRuntime.add(label);
@@ -55,7 +58,7 @@ Map<String, Object> audit(Directory root, String project, Catalog base, Catalog 
 }
 
 Map<String, (Catalog, Catalog)> loadCatalogs() => <String, (Catalog, Catalog)>{
-  'app': (shared.appLocalizationData, sharedOverrides.gameLocalizationOverrides)
+  'app': (shared.appLocalizationData, shared.gameLocalizationOverrides)
 };
 
 Map<String, List<String>> loadLocaleTags() => {

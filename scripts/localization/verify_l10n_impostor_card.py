@@ -111,7 +111,7 @@ def verify() -> int:
 
         bulgarian = read_json(localizations / "app_bg.arb")
         bg_dart = dart_string_values(dart_data, "bg", "Object")
-        extra = (localizations / "game_localization_overrides.dart").read_text(encoding="utf-8")
+        extra = dart_data
         bg_extra = dart_string_values(extra, "bg", "String")
         for key, value in bulgarian.items():
             if not isinstance(value, str) or key.startswith("@"):

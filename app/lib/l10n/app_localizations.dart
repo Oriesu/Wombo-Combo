@@ -6,8 +6,6 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 import 'app_localizations_data.dart';
-import 'game_localization_overrides.dart';
-import 'friki_question_penalties.dart';
 import 'app_localizations_extra_locales.dart';
 
 const Map<String, String> _languageAliases = <String, String>{

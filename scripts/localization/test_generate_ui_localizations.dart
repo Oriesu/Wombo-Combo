@@ -43,10 +43,12 @@ void main() {
   require(!generatedBase['de_CH']!.containsKey('mode'), 'Fallback was materialized');
   require(resolve(generatedBase, generatedOverrides, 'de_CH', 'mode') == 'Aktuell', 'Regional fallback changed');
   require(gen.sameValue(layout['localeTags'], tags), 'Locale order changed');
-  final baseSource = gen.renderCatalog(generatedBase, 'appLocalizationData', 'Object', tags: tags);
-  final overrideSource = gen.renderCatalog(generatedOverrides, 'gameLocalizationOverrides', 'String');
-  require(baseSource.split('\n').every((line) => line.runes.length <= 150), 'Line too long');
-  gen.verifyRendered(baseSource, overrideSource, generatedBase, generatedOverrides, tags);
+  const penalties = {'en_world': 'Penalty', 'de_CH': 'Strafe'};
+  final source = gen.renderData(generatedBase, generatedOverrides, tags, penalties);
+  require(source.split('\n').every((line) => line.runes.length <= 150), 'Line too long');
+  gen.verifyRendered(source, generatedBase, generatedOverrides, tags, penalties);
+  require(gen.planFiles(Directory.current, arbs, layout).keys.single == 'app/lib/l10n/app_localizations_data.dart',
+    'Generator must emit one Dart data file');
   final mirrored = gen.mirrorArb(arbs['en']!, {
     '@@locale': 'en',
     'caption': 'Old',
