@@ -73,6 +73,16 @@ class ShopPreviewTimeline {
   final List<int> _ends = [];
   Duration get duration => Duration(microseconds: _ends.last);
 
+  /// Pause at the last buffered frame until decoding catches up. Once the
+  /// entire cycle is available, wrap around indefinitely.
+  Duration advance(Duration elapsed, Duration delta, {required bool complete}) {
+    final next = elapsed.inMicroseconds + delta.inMicroseconds;
+    final end = _ends.last;
+    return Duration(microseconds: complete
+        ? next % end
+        : (next < end ? next : end - 1));
+  }
+
   int frameAt(Duration elapsed) {
     final time = elapsed.inMicroseconds % _ends.last;
     var low = 0, high = _ends.length - 1;
@@ -89,10 +99,20 @@ class ShopPreviewTimeline {
 }
 
 class _LoopingWebpState extends State<_LoopingWebp> with SingleTickerProviderStateMixin {
+  // The dialog is narrow. Limit decoded memory to about 31 MiB for even the
+  // longest preview, rather than holding all full-resolution frames.
+  static const _decodeWidth = 207;
+  static const _frameTimeout = Duration(seconds: 5);
+
   late final Ticker _ticker;
-  List<ui.Image> _frames = [];
+  final List<ui.Image> _frames = [];
+  final List<Duration> _durations = [];
   ShopPreviewTimeline? _timeline;
+  Duration _playhead = Duration.zero;
+  Duration _lastTick = Duration.zero;
   int _frameIndex = 0;
+  bool _complete = false;
+  ImageProvider? _nativeFallback;
 
   @override
   void initState() {
@@ -102,65 +122,89 @@ class _LoopingWebpState extends State<_LoopingWebp> with SingleTickerProviderSta
   }
 
   Future<void> _preload() async {
+    ui.Codec? codec;
+    Future<ui.FrameInfo>? pendingFrame;
     try {
       final data = await rootBundle.load(appAssetKey(widget.asset));
       if (!mounted) return;
       final bytes = data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
-      // Only the open offer is decoded. Retry at a smaller resolution if
-      // full-resolution decoding fails, e.g. on memory-constrained devices.
-      for (final width in <int?>[null, 207]) {
+      codec = await ui.instantiateImageCodec(bytes, targetWidth: _decodeWidth);
+      if (!mounted) return;
+      final count = codec.frameCount;
+      if (count < 2) throw StateError('Expected an animated WebP, got $count frame(s)');
+      debugPrint('[WCShopPreview] ${widget.asset}: decoding $count frames');
+      for (var i = 0; i < count; i++) {
         if (!mounted) return;
-        ui.Codec? codec;
-        final frames = <ui.Image>[];
-        final durations = <Duration>[];
-        var adopted = false;
-        try {
-          codec = await ui.instantiateImageCodec(bytes, targetWidth: width);
-          if (!mounted) return;
-          final count = codec.frameCount;
-          if (count < 2) throw StateError('Expected an animated WebP, got $count frame(s)');
-          for (var i = 0; i < count; i++) {
-            if (!mounted) return;
-            final frame = await codec.getNextFrame();
-            if (!mounted) {
-              frame.image.dispose();
-              return;
-            }
-            frames.add(frame.image);
-            durations.add(frame.duration);
-          }
-          final timeline = ShopPreviewTimeline(durations);
-          if (!mounted) return;
-          setState(() {
-            _frames = frames;
-            _timeline = timeline;
-            _frameIndex = 0;
-          });
-          adopted = true;
-          debugPrint('[WCShopPreview] ${widget.asset}: preloaded ${frames.length} frames, '
-              '${timeline.duration.inMilliseconds} ms, loop unlimited, width=${width ?? frames.first.width}');
-          _ticker.start();
+        pendingFrame = codec.getNextFrame();
+        final frame = await pendingFrame.timeout(_frameTimeout);
+        pendingFrame = null;
+        if (!mounted) {
+          frame.image.dispose();
           return;
-        } catch (error, stack) {
-          if (mounted) debugPrint('[WCShopPreview] ${widget.asset}: preload failed width=$width: $error\n$stack');
-        } finally {
-          codec?.dispose();
-          if (!adopted) {
-            for (final frame in frames) {
-              frame.dispose();
-            }
-          }
+        }
+        _frames.add(frame.image);
+        _durations.add(frame.duration);
+        _timeline = ShopPreviewTimeline(_durations);
+
+        // Render and begin playback immediately. Later frames are decoded
+        // ahead of playback; the ticker waits at the buffer boundary.
+        if (i == 0) {
+          setState(() {});
+          _ticker.start();
+          debugPrint('[WCShopPreview] ${widget.asset}: first frame ready');
         }
       }
+      _complete = true;
+      debugPrint('[WCShopPreview] ${widget.asset}: buffered ${_frames.length} frames, '
+          '${_timeline!.duration.inMilliseconds} ms, loop unlimited');
     } catch (error, stack) {
-      if (mounted) debugPrint('[WCShopPreview] ${widget.asset}: asset load failed: $error\n$stack');
+      if (mounted) {
+        debugPrint('[WCShopPreview] ${widget.asset}: progressive decode failed: $error\n$stack');
+        _showNativeFallback();
+      }
+    } finally {
+      // A timed-out decode may still be running in the engine. Dispose its
+      // image and codec when it finishes rather than disposing mid-decode.
+      final pending = pendingFrame;
+      if (pending == null) {
+        codec?.dispose();
+      } else {
+        final delayedCodec = codec;
+        unawaited(pending.then<void>((frame) {
+          frame.image.dispose();
+          delayedCodec?.dispose();
+        }, onError: (Object error, StackTrace stack) {
+          delayedCodec?.dispose();
+        }));
+      }
     }
+  }
+
+  void _showNativeFallback() {
+    _ticker.stop();
+    final discarded = List<ui.Image>.of(_frames);
+    setState(() {
+      _nativeFallback = ResizeImage.resizeIfNeeded(
+        _decodeWidth, null, AssetImage(appAssetKey(widget.asset)));
+      _frames.clear();
+      _durations.clear();
+      _timeline = null;
+    });
+    // The old RawImage may still be painted until this frame ends.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      for (final frame in discarded) {
+        frame.dispose();
+      }
+    });
   }
 
   void _tick(Duration elapsed) {
     final timeline = _timeline;
     if (!mounted || timeline == null) return;
-    final next = timeline.frameAt(elapsed);
+    final delta = elapsed - _lastTick;
+    _lastTick = elapsed;
+    _playhead = timeline.advance(_playhead, delta, complete: _complete);
+    final next = timeline.frameAt(_playhead);
     if (next != _frameIndex) setState(() => _frameIndex = next);
   }
 
@@ -170,11 +214,26 @@ class _LoopingWebpState extends State<_LoopingWebp> with SingleTickerProviderSta
     for (final frame in _frames) {
       frame.dispose();
     }
+    final provider = _nativeFallback;
+    if (provider != null) unawaited(provider.evict());
     super.dispose();
   }
 
   @override
-  Widget build(BuildContext context) => _frames.isEmpty
-      ? Center(child: widget.fallback)
-      : RawImage(image: _frames[_frameIndex], fit: BoxFit.contain);
+  Widget build(BuildContext context) {
+    final provider = _nativeFallback;
+    if (provider != null) {
+      // The bundled WebPs have an infinite loop count. Use Flutter's native
+      // playback if the explicit frame decoder cannot complete the buffer.
+      return Image(image: provider, fit: BoxFit.contain,
+        excludeFromSemantics: true,
+        errorBuilder: (context, error, stack) {
+          debugPrint('[WCShopPreview] ${widget.asset}: native playback failed: $error');
+          return Center(child: widget.fallback);
+        });
+    }
+    return _frames.isEmpty
+        ? Center(child: widget.fallback)
+        : RawImage(image: _frames[_frameIndex], fit: BoxFit.contain);
+  }
 }
