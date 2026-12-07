@@ -65,8 +65,8 @@ def verify(path, version, build):
     if profile not in archive.namelist():
       raise ValueError("Exported IPA lacks its provisioning profile")
   sdk = re.fullmatch(r"iphoneos(\d+)(?:\.\d+)*", info.get("DTSDKName", ""))
-  if not sdk or int(sdk.group(1)) < 27:
-    raise ValueError("Exported IPA must use iOS SDK 27 or later")
+  if not sdk or int(sdk.group(1)) < 26:
+    raise ValueError("Exported IPA must use iOS SDK 26 or later")
   if (
     info.get("CFBundleIdentifier") != BUNDLE_ID
     or info.get("CFBundleShortVersionString") != version

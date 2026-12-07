@@ -90,9 +90,14 @@ class SigningTests(unittest.TestCase):
     with redirect_stdout(io.StringIO()):
       verify(self.make_ipa(), "3.0.4", "91")
 
-  def test_old_sdk(self):
+  def test_sdk_26_is_supported(self):
     self.info["DTSDKName"] = "iphoneos26.2"
-    with self.assertRaisesRegex(ValueError, "SDK 27"):
+    with redirect_stdout(io.StringIO()):
+      verify(self.make_ipa(), "3.0.4", "91")
+
+  def test_old_sdk(self):
+    self.info["DTSDKName"] = "iphoneos18.5"
+    with self.assertRaisesRegex(ValueError, "SDK 26"):
       verify(self.make_ipa(), "3.0.4", "91")
 
   def test_wrong_version(self):

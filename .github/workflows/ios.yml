@@ -35,7 +35,7 @@ concurrency:
 jobs:
   ios:
     if: github.repository == 'Oriesu/Wombo-Combo' && github.ref == 'refs/heads/main' && github.event.repository.private == false
-    runs-on: xcode-27
+    runs-on: macos-latest
     environment: ios-signing
     timeout-minutes: 60
     outputs:
@@ -60,7 +60,8 @@ jobs:
           [[ "$(uname -m)" == arm64 ]]
           xcodebuild -version
           sdk="$(xcrun --sdk iphoneos --show-sdk-version)"
-          [[ "${sdk%%.*}" -ge 27 ]]
+          # SDK 26 is accepted for the current release; raise to 27 when Apple requires it.
+          [[ "${sdk%%.*}" -ge 26 ]]
           echo "iOS SDK: $sdk"
 
       - name: Install pinned Flutter
@@ -113,7 +114,7 @@ jobs:
   testflight:
     needs: ios
     if: inputs.upload_testflight && github.repository == 'Oriesu/Wombo-Combo' && github.ref == 'refs/heads/main' && github.event.repository.private == false
-    runs-on: xcode-27
+    runs-on: macos-latest
     environment: ios-upload
     timeout-minutes: 30
     steps:

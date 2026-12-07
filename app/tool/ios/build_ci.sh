@@ -9,7 +9,7 @@ build="$2"
 [[ "$version" =~ ^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]]
 [[ "$build" =~ ^[1-9][0-9]*$ ]]
 [[ "$(uname -m)" == arm64 && "$(uname -s)" == Darwin ]]
-[[ "$(xcrun --sdk iphoneos --show-sdk-version | cut -d. -f1)" -ge 27 ]]
+[[ "$(xcrun --sdk iphoneos --show-sdk-version | cut -d. -f1)" -ge 26 ]]
 : "${RUNNER_TEMP:?Missing runner temporary directory}"
 : "${IOS_CERTIFICATE_BASE64:?Missing distribution certificate secret}"
 : "${IOS_CERTIFICATE_PASSWORD:?Missing certificate password secret}"
