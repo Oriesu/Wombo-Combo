@@ -39,7 +39,7 @@ android {
         applicationId = "com.javiersanchez.wombo_combo"
         minSdk = flutter.minSdkVersion
         targetSdk = 36
-        versionCode = 92
+        versionCode = 94
         versionName = "3.1.0"
     }
 

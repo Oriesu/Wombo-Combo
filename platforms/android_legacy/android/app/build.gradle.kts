@@ -41,7 +41,7 @@ android {
         minSdk = flutter.minSdkVersion
         maxSdk = 23
         targetSdk = 36
-        versionCode = 93
+        versionCode = 95
         versionName = "3.1.1"
     }
 
