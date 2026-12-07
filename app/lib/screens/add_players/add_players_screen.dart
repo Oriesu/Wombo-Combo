@@ -205,17 +205,24 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                           )
                         ]),
                         const SizedBox(height: 12),
-                        GameActionButton(
-                          style: GameActionButton.actionStyle(dialogContext, minimumSize: const Size(0, 48)),
-                          onPressed: () => select(false),
-                          child: Text(dialogContext.l10n.boardModeNormal, textAlign: TextAlign.center)
-                        ),
-                        const SizedBox(height: 12),
-                        GameActionButton(
-                          style: GameActionButton.actionStyle(dialogContext, tone: LightButtonTone.second,
-                            minimumSize: const Size(0, 48)),
-                          onPressed: () => select(true),
-                          child: Text(dialogContext.l10n.boardModeWithAlcohol, textAlign: TextAlign.center)
+                        IntrinsicHeight(
+                          child: Row(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              Expanded(child: GameActionButton(
+                                style: GameActionButton.actionStyle(dialogContext, minimumSize: const Size(0, 48)),
+                                onPressed: () => select(false),
+                                child: Text(dialogContext.l10n.boardModeNormal, textAlign: TextAlign.center)
+                              )),
+                              const SizedBox(width: 12),
+                              Expanded(child: GameActionButton(
+                                style: GameActionButton.actionStyle(dialogContext, tone: LightButtonTone.second,
+                                  minimumSize: const Size(0, 48)),
+                                onPressed: () => select(true),
+                                child: Text(dialogContext.l10n.boardModeWithAlcohol, textAlign: TextAlign.center)
+                              ))
+                            ]
+                          )
                         )
                       ]
                     )

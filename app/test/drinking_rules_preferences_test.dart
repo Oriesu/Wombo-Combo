@@ -5,6 +5,9 @@ import 'package:wombo_combo_test_target/l10n/app_localizations_data.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/screens/wombo_combo/game_board.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_logic.dart';
+import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
+import 'package:wombo_combo_test_target/screens/versus/versus_text.dart';
 import 'package:wombo_combo_test_target/screens/wombo_combo/wombo_combo_logic.dart';
 import 'package:wombo_combo_test_target/top_bar/appearance/app_drinking_rules_controller.dart';
 
@@ -89,6 +92,43 @@ void main() {
     expectNormalBoard();
     await controller.setEnabled(true);
     expect(original.showDrinkingRules, isTrue);
+  });
+
+  test('Versus board prompt binds both players and the localized minigame', () {
+    const selection = PromptSelection(poolKey: 'womboComboVersusChallenges', index: 2,
+      playerBindings: ['Ana', 'Bea'], versusChallenge: VersusChallenge.ticTacToe);
+    for (final language in ['es', 'en', 'fr', 'ja', 'ar']) {
+      final text = VersusText(AppLocalizations(Locale(language)));
+      final template = text.boardMatchTemplate.replaceFirst('****', selection.versusChallenge!.title(text));
+      final parts = PromptUtils.renderSelectionParts(template, selection);
+      expect(parts.where((part) => part.isPlayer).map((part) => part.text), ['Ana', 'Bea']);
+      final rendered = parts.map((part) => part.text).join();
+      expect(rendered, contains(selection.versusChallenge!.title(text)));
+      expect(rendered, isNot(contains('----')));
+      expect(rendered, isNot(contains('****')));
+    }
+  });
+
+  testWidgets('321 can be dismissed before starting or after timeout in both boards', (tester) async {
+    for (final withAlcohol in [true, false]) {
+      final logic = WomboComboLogic(players: const ['Ana', 'Bea'],
+        l10n: AppLocalizations(const Locale('en')), withAlcohol: withAlcohol);
+      logic.show123Timer('Prompt');
+      await tester.pump(const Duration(milliseconds: 60));
+      expect(logic.is123Active, isTrue);
+      logic.skipTimer();
+      logic.skipTimer();
+      expect(logic.is123Active, isFalse);
+      expect(logic.currentPlayerIndex, 1);
+      logic.show123Timer('Prompt');
+      await tester.pump(const Duration(milliseconds: 60));
+      logic.showTimeoutMessageFunc();
+      expect(logic.showTimeoutMessage, isTrue);
+      logic.skipTimer();
+      expect(logic.showTimeoutMessage, isFalse);
+      expect(logic.currentPlayerIndex, 0);
+      logic.dispose();
+    }
   });
 
   test('board and wheel labels have English and Spanish translations', () {

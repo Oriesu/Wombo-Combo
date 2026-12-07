@@ -81,11 +81,11 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
     return GameOverlayLayer(
       opacity: 0.9,
       child: Semantics(
-        button: versus == null,
-        label: versus == null ? context.l10n.tapAnywhereToContinue : null,
-        onTap: versus == null ? gameLogic.hideDiceOverlay : null,
+        button: true,
+        label: context.l10n.tapAnywhereToContinue,
+        onTap: gameLogic.hideDiceOverlay,
         child: GestureDetector(
-          onTap: versus == null ? gameLogic.hideDiceOverlay : null,
+          onTap: gameLogic.hideDiceOverlay,
           child: Container(
             color: Colors.transparent,
             child: Center(
@@ -95,7 +95,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                   child: _overlayPanel(metrics, Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        if (versus == null) Container(
+                        Container(
                           margin: const EdgeInsets.only(bottom: 20),
                           padding: EdgeInsets.symmetric(horizontal: metrics.padding(16), vertical: metrics.gap(8)),
                           decoration: _overlayInsetDecoration(20),
@@ -140,10 +140,6 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
 
                         if (versus != null) ...[
                           SizedBox(height: metrics.gap(20)),
-                          Text(gameLogic.versusPlayers.join(' · '),
-                            textAlign: TextAlign.center,
-                            style: TextStyle(color: _overlayInsetText, fontSize: metrics.font(18, minimum: 12))),
-                          SizedBox(height: metrics.gap(16)),
                           ElevatedButton(
                             onPressed: () => _launchBoardVersus(gameLogic, versus),
                             style: GameActionButton.actionStyle(context, minimumSize: const Size(120, 48),
@@ -213,6 +209,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
     return GameOverlayLayer(
       opacity: 0.9,
       child: GestureDetector(
+        onTap: gameLogic.skipTimer,
         child: Container(
           color: Colors.transparent,
           child: Center(
@@ -222,6 +219,10 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                 child: _overlayPanel(metrics, Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
+                      Text(context.l10n.tapAnywhereToContinue,
+                        textAlign: TextAlign.center,
+                        style: TextStyle(color: _overlayInsetText, fontSize: LayoutMetrics.font(context, 12))),
+                      SizedBox(height: metrics.gap(16)),
                       _buildOverlayPlayerHeader(metrics, gameLogic.currentPlayerName, gameLogic.currentPlayerPosition),
 
                       SizedBox(height: metrics.gap(25)),
@@ -341,9 +342,14 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
     final metrics = OverlayLayoutMetrics(MediaQuery.sizeOf(context));
     return GameOverlayLayer(
       opacity: 0.82,
-      child: Center(
-        child: SingleChildScrollView(
-          child: Container(
+      child: GestureDetector(
+        onTap: gameLogic.skipTimer,
+        behavior: HitTestBehavior.opaque,
+        child: Center(
+          child: SingleChildScrollView(
+            child: GestureDetector(
+              onTap: () {},
+              child: Container(
             width: metrics.dialogWidth(),
             constraints: BoxConstraints(maxWidth: metrics.dialogWidth()),
             margin: EdgeInsets.all(metrics.gap(20)),
@@ -381,8 +387,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                 ElevatedButton(
                   onPressed: () {
                     AppAudioController.instance.playTick();
-                    gameLogic.showTimeoutMessageFlag = false;
-                    gameLogic.nextPlayer();
+                    gameLogic.skipTimer();
                   },
                   style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                     backgroundColor: AppEventPalette.christmasInvertedStyle ? AppEventPalette.christmasInsetFill
@@ -406,6 +411,8 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                   )
                 )
               ]
+            )
+          )
             )
           )
         )

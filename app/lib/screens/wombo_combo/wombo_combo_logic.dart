@@ -131,10 +131,8 @@ class WomboComboLogic extends ChangeNotifier {
   int diceOverlayPlayerPosition = 0;
   String diceOverlayPlayerName = '';
   BoardCellType? _activeCellType;
-  VersusChallenge? _activeVersusChallenge;
-  List<String> _versusPlayers = const <String>[];
-  VersusChallenge? get activeVersusChallenge => _activeCellType == BoardCellType.versus ? _activeVersusChallenge : null;
-  List<String> get versusPlayers => _versusPlayers;
+  VersusChallenge? get activeVersusChallenge => _activeCellType == BoardCellType.versus ? _activeSelection?.versusChallenge : null;
+  List<String> get versusPlayers => activeVersusChallenge == null ? const <String>[] : _activeSelection!.playerBindings;
   String? _contentLocale;
   PromptSelection? _activeSelection;
   PlayersProvider? playerRoster;
@@ -221,10 +219,11 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   void updateLocalizations(AppLocalizations l10n) {
+    final uiLocaleChanged = _l10n.localeName != l10n.localeName;
     _l10n = l10n;
 
     final locale = GameData.loadedLocale;
-    if (_contentLocale == locale) return;
+    if (_contentLocale == locale && !(uiLocaleChanged && activeVersusChallenge != null)) return;
 
     _contentLocale = locale;
     scheduleMicrotask(() {
@@ -257,6 +256,10 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   String? _activeTemplate(PromptSelection selection) {
+    if (selection.versusChallenge case final challenge?) {
+      final text = VersusText(_l10n);
+      return text.boardMatchTemplate.replaceFirst('****', challenge.title(text));
+    }
     final source = _sourceForPool(selection.poolKey);
     if (source == null || selection.index < 0 || selection.index >= source.length) return null;
     return source[selection.index];
@@ -298,7 +301,7 @@ class WomboComboLogic extends ChangeNotifier {
     switch (activeCellType) {
       case BoardCellType.versus:
         title = _l10n.versusText('versus');
-        content = _activeVersusChallenge?.title(VersusText(_l10n)) ?? '';
+        content = localizedSelection ?? '';
         explanation = '';
         break;
       case BoardCellType.rule:
@@ -546,13 +549,17 @@ class WomboComboLogic extends ChangeNotifier {
         final challenge = challenges[index ?? _random.nextInt(challenges.length)];
         final opponents = List<int>.generate(_players.length, (i) => i)
           ..remove(currentPlayerIndex);
-        _activeVersusChallenge = challenge;
-        _versusPlayers = List<String>.unmodifiable(<String>[
-          _players[currentPlayerIndex],
-          opponents.isEmpty ? _l10n.lastPlayer : _players[opponents[_random.nextInt(opponents.length)]]
-        ]);
+        _activeSelection = PromptSelection(
+          poolKey: 'womboComboVersusChallenges',
+          index: challenge.index,
+          playerBindings: List<String>.unmodifiable(<String>[
+            _players[currentPlayerIndex],
+            opponents.isEmpty ? _l10n.lastPlayer : _players[opponents[_random.nextInt(opponents.length)]]
+          ]),
+          versusChallenge: challenge
+        );
         showDiceOverlayContent(title: _l10n.versusText('versus'),
-          content: challenge.title(VersusText(_l10n)), playerName: currentPlayer);
+          content: _renderActiveSelection() ?? '', playerName: currentPlayer);
         break;
       case BoardCellType.rule:
         content = await _getPrompt(PromptPoolKeys.rules, GameData.rules);
@@ -673,8 +680,6 @@ class WomboComboLogic extends ChangeNotifier {
   void hideDiceOverlay() {
     if (!showDiceOverlay) return;
     showDiceOverlay = false;
-    _activeVersusChallenge = null;
-    _versusPlayers = const <String>[];
     _activeCellType = null;
     _activeSelection = null;
     Future<void>.delayed(const Duration(milliseconds: 50), () {
@@ -698,6 +703,7 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   void start123Timer() {
+    if (!is123Active || timeLeft123 != timer123Seconds + 1) return;
     timer123Interval?.cancel();
     timeLeft123--;
     notifyListeners();
@@ -717,13 +723,16 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   void showTimeoutMessageFunc() {
+    if (!is123Active) return;
+    timer123Interval?.cancel();
+    timer123Interval = null;
     is123Active = false;
     showTimeoutMessageFlag = true;
     notifyListeners();
   }
 
   void skipTimer() {
-    if (!is123Active) return;
+    if (!is123Active && !showTimeoutMessageFlag) return;
 
     timer123Interval?.cancel();
     timer123Interval = null;
@@ -774,8 +783,6 @@ class WomboComboLogic extends ChangeNotifier {
     isDiceButtonDisabled = false;
     showTimeoutMessageFlag = false;
     showVictoryScreen = false;
-    _activeVersusChallenge = null;
-    _versusPlayers = const <String>[];
     _activeCellType = null;
     _activeSelection = null;
     notifyListeners();
