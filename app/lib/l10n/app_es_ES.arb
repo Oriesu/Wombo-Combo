@@ -2,13 +2,13 @@
   "@@locale": "es_ES",
   "addNamesHint": "Añadir nombres",
   "betOnWinningHorse": "Apostad por el caballo que creáis que va a ganar",
-  "webLoadGamesFailed": "No se han podido cargar los juegos. Comprueba tu conexión.",
-  "supportLicenses": "Sobre Wombo Combo",
-  "frikiQuestionPenalty": "El que no sepa o repita se acaba el cubata",
-  "drinkingRules": "Reglas de beber",
-  "losingTeamDrinks": "El equipo perdedor bebe",
-  "everyoneWins": "¡Todos ganan!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "Con alcohol",
-  "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
+  "drinkingRules": "Reglas de beber",
+  "everyoneWins": "¡Todos ganan!",
+  "frikiQuestionPenalty": "El que no sepa o repita se acaba el cubata",
+  "losingTeamDrinks": "El equipo perdedor bebe",
+  "supportLicenses": "Sobre Wombo Combo",
+  "versusTextBoardMatch": "---- y ---- se enfrentan en ****",
+  "webLoadGamesFailed": "No se han podido cargar los juegos. Comprueba tu conexión."
 }

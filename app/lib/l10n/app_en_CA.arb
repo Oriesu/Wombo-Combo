@@ -1,11 +1,11 @@
 {
   "@@locale": "en_CA",
-  "supportLicenses": "About Wombo Combo",
-  "drinkingRules": "Drinking rules",
-  "losingTeamDrinks": "The losing team drinks",
-  "everyoneWins": "Everyone wins!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "With alcohol",
-  "versusTextBoardMatch": "---- and ---- face off in ****",
-  "frikiQuestionPenalty": "Anyone who can't think of one or repeats one finishes their drink"
+  "drinkingRules": "Drinking rules",
+  "everyoneWins": "Everyone wins!",
+  "frikiQuestionPenalty": "Anyone who can't think of one or repeats one finishes their drink",
+  "losingTeamDrinks": "The losing team drinks",
+  "supportLicenses": "About Wombo Combo",
+  "versusTextBoardMatch": "---- and ---- face off in ****"
 }

@@ -1,11 +1,11 @@
 {
   "@@locale": "nl_BE",
   "adultWarning": "Deze app bevat volwassen thema's en verwijzingen naar alcohol. Alleen bedoeld voor meerderjarigen",
-  "supportLicenses": "Over Wombo Combo",
-  "drinkingRules": "Drinkregels",
-  "losingTeamDrinks": "Het verliezende team drinkt",
-  "everyoneWins": "Iedereen wint!",
   "boardModeNormal": "Normaal",
   "boardModeWithAlcohol": "Met alcohol",
+  "drinkingRules": "Drinkregels",
+  "everyoneWins": "Iedereen wint!",
+  "losingTeamDrinks": "Het verliezende team drinkt",
+  "supportLicenses": "Over Wombo Combo",
   "versusTextBoardMatch": "---- en ---- nemen het tegen elkaar op in ****"
 }

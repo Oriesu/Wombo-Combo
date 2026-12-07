@@ -1,11 +1,11 @@
 {
   "@@locale": "es_US",
-  "supportLicenses": "Sobre Wombo Combo",
-  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago",
-  "drinkingRules": "Reglas de beber",
-  "losingTeamDrinks": "El equipo perdedor bebe",
-  "everyoneWins": "¡Todos ganan!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "Con alcohol",
+  "drinkingRules": "Reglas de beber",
+  "everyoneWins": "¡Todos ganan!",
+  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago",
+  "losingTeamDrinks": "El equipo perdedor bebe",
+  "supportLicenses": "Sobre Wombo Combo",
   "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
 }

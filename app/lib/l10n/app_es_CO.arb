@@ -1,10 +1,10 @@
 {
   "@@locale": "es_CO",
-  "supportLicenses": "Sobre Wombo Combo",
-  "drinkingRules": "Reglas de beber",
-  "losingTeamDrinks": "El equipo perdedor bebe",
-  "everyoneWins": "¡Todos ganan!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "Con alcohol",
+  "drinkingRules": "Reglas de beber",
+  "everyoneWins": "¡Todos ganan!",
+  "losingTeamDrinks": "El equipo perdedor bebe",
+  "supportLicenses": "Sobre Wombo Combo",
   "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
 }

@@ -1,20 +1,8 @@
 {
   "@@locale": "en_GB",
   "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
-  "supportLicenses": "About Wombo Combo",
-  "drinkingRules": "Drinking rules",
-  "losingTeamDrinks": "The losing team drinks",
-  "manageTeam": "Manage team",
-  "appearanceTitle": "Appearance",
-  "appearanceEventInterface": "Event interface",
-  "appearanceDarkMode": "Dark mode interface",
-  "appearanceLightColor": "Light interface colour",
-  "appearanceNormalOnly": "Applies to the normal interface; events retain their colours.",
-  "appearanceRed": "Red",
-  "appearanceGreen": "Green",
-  "appearanceBlue": "Blue",
-  "appearanceInvalidColor": "White and black are not allowed.",
   "appearanceApply": "Apply",
+  "appearanceBlue": "Blue",
   "appearanceButton": "Button {n}",
   "@appearanceButton": {
     "placeholders": {
@@ -23,10 +11,22 @@
       }
     }
   },
-  "christmasGoodTeam": "Good children",
-  "christmasNaughtyTeam": "Naughty children",
-  "everyoneWins": "Everyone wins!",
+  "appearanceDarkMode": "Dark mode interface",
+  "appearanceEventInterface": "Event interface",
+  "appearanceGreen": "Green",
+  "appearanceInvalidColor": "White and black are not allowed.",
+  "appearanceLightColor": "Light interface colour",
+  "appearanceNormalOnly": "Applies to the normal interface; events retain their colours.",
+  "appearanceRed": "Red",
+  "appearanceTitle": "Appearance",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "With alcohol",
+  "christmasGoodTeam": "Good children",
+  "christmasNaughtyTeam": "Naughty children",
+  "drinkingRules": "Drinking rules",
+  "everyoneWins": "Everyone wins!",
+  "losingTeamDrinks": "The losing team drinks",
+  "manageTeam": "Manage team",
+  "supportLicenses": "About Wombo Combo",
   "versusTextBoardMatch": "---- and ---- face off in ****"
 }
