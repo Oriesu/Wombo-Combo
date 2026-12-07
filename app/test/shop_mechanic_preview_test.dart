@@ -1,68 +1,129 @@
+import 'dart:ui' as ui;
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:wombo_combo_test_target/top_bar/achievements/shop_mechanic_preview.dart';
 
+class _TestFrame implements ui.FrameInfo {
+  _TestFrame(this.image);
+  @override
+  final ui.Image image;
+  @override
+  Duration get duration => const Duration(milliseconds: 100);
+}
+
+class _TestCodec implements ui.Codec {
+  _TestCodec(this.images);
+  final List<ui.Image> images;
+  int decoded = 0;
+  bool disposed = false;
+
+  @override
+  int get frameCount => 2;
+  @override
+  int get repetitionCount => 0;
+
+  @override
+  Future<ui.FrameInfo> getNextFrame() async {
+    if (disposed || decoded >= frameCount) throw StateError('Invalid codec use');
+    final recorder = ui.PictureRecorder();
+    ui.Canvas(recorder).drawColor(
+      decoded == 0 ? Colors.red : Colors.blue, ui.BlendMode.src);
+    final picture = recorder.endRecording();
+    final image = picture.toImageSync(2, 2);
+    picture.dispose();
+    images.add(image);
+    decoded++;
+    return _TestFrame(image);
+  }
+
+  @override
+  void dispose() {
+    disposed = true;
+  }
+}
+
 void main() {
-  test('preloaded timeline repeats indefinitely with original frame durations', () {
-    final timeline = ShopPreviewTimeline(const [
-      Duration(milliseconds: 66), Duration(milliseconds: 134), Duration(milliseconds: 300)
-    ]);
-    expect(timeline.duration, const Duration(milliseconds: 500));
-    expect(timeline.frameAt(Duration.zero), 0);
-    expect(timeline.frameAt(const Duration(milliseconds: 65)), 0);
-    expect(timeline.frameAt(const Duration(milliseconds: 66)), 1);
-    expect(timeline.frameAt(const Duration(milliseconds: 199)), 1);
-    expect(timeline.frameAt(const Duration(milliseconds: 200)), 2);
-    expect(timeline.frameAt(const Duration(milliseconds: 499)), 2);
-    for (final cycles in [1, 2, 100, 10000]) {
-      final start = Duration(milliseconds: cycles * 500);
-      expect(timeline.frameAt(start), 0);
-      expect(timeline.frameAt(start + const Duration(milliseconds: 66)), 1);
-      expect(timeline.frameAt(start + const Duration(milliseconds: 200)), 2);
+  const fallbackKey = ValueKey('static-preview');
+  const previewAsset = 'assets/shop/manual_icons_preview.webp';
+
+  testWidgets('restarts playback without TickerMode and respects reduced motion',
+      (tester) async {
+    final codecs = <_TestCodec>[];
+    final images = <ui.Image>[];
+    Future<ui.Codec> openCodec() async {
+      final codec = _TestCodec(images);
+      codecs.add(codec);
+      return codec;
     }
-  });
 
-  test('zero-duration frames receive a nonzero display interval', () {
-    final timeline = ShopPreviewTimeline(const [Duration.zero, Duration(milliseconds: 100)]);
-    expect(timeline.duration, const Duration(milliseconds: 166));
-    expect(timeline.frameAt(const Duration(milliseconds: 66)), 1);
-    expect(timeline.frameAt(const Duration(milliseconds: 166)), 0);
-  });
+    Widget build({required bool reduced}) => MaterialApp(home: MediaQuery(
+      data: MediaQueryData(disableAnimations: reduced),
+      child: TickerMode(enabled: false, child: ShopMechanicPreview(
+        asset: previewAsset, width: 138, height: 260,
+        fallback: const Icon(Icons.face, key: fallbackKey),
+        debugOpenCodec: openCodec
+      ))
+    ));
 
-  test('progressive playback displays the first frame and waits at buffer boundary', () {
-    final partial = ShopPreviewTimeline(const [Duration(milliseconds: 100)]);
-    var position = partial.advance(Duration.zero, const Duration(milliseconds: 16),
-        complete: false);
-    expect(partial.frameAt(position), 0);
-    position = partial.advance(position, const Duration(seconds: 4), complete: false);
-    expect(position, const Duration(microseconds: 99999));
-    expect(partial.frameAt(position), 0);
+    await tester.pumpWidget(build(reduced: false));
+    await tester.pump();
+    await tester.pump();
+    final raw = find.descendant(of: find.byType(ShopMechanicPreview),
+      matching: find.byType(RawImage));
+    expect(raw, findsOneWidget);
+    expect(tester.widget<RawImage>(raw).image, same(images.first));
+    expect(find.byKey(fallbackKey), findsNothing);
 
-    final buffered = ShopPreviewTimeline(const [
-      Duration(milliseconds: 100), Duration(milliseconds: 200)
-    ]);
-    position = buffered.advance(position, const Duration(milliseconds: 1), complete: false);
-    expect(buffered.frameAt(position), 1);
-    position = buffered.advance(position, const Duration(seconds: 1), complete: false);
-    expect(buffered.frameAt(position), 1);
-    position = buffered.advance(position, const Duration(microseconds: 1), complete: true);
-    expect(position, Duration.zero);
-    expect(buffered.frameAt(position), 0);
-    position = buffered.advance(position, const Duration(seconds: 3000), complete: true);
-    expect(position, Duration.zero);
+    // Advance one frame per iteration. No widget is removed between cycles.
+    for (var i = 0; i < 8; i++) {
+      final previous = tester.widget<RawImage>(raw).image;
+      await tester.pump(const Duration(milliseconds: 200));
+      await tester.pump();
+      await tester.pump();
+      expect(raw, findsOneWidget);
+      expect(tester.widget<RawImage>(raw).image, isNot(same(previous)));
+      expect(find.byKey(fallbackKey), findsNothing);
+    }
+    expect(codecs.length, greaterThanOrEqualTo(4));
+    expect(codecs.take(codecs.length - 1).every((codec) => codec.disposed), isTrue);
+
+    await tester.pumpWidget(build(reduced: true));
+    await tester.pump();
+    expect(raw, findsNothing);
+    expect(find.byKey(fallbackKey), findsOneWidget);
+    expect(codecs.every((codec) => codec.disposed), isTrue);
+    final count = codecs.length;
+    await tester.pump(const Duration(seconds: 30));
+    expect(codecs.length, count);
+
+    await tester.pumpWidget(build(reduced: false));
+    await tester.pump();
+    await tester.pump();
+    expect(raw, findsOneWidget);
+    expect(codecs.length, greaterThan(count));
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump();
+    expect(codecs.every((codec) => codec.disposed), isTrue);
+    expect(tester.takeException(), isNull);
   });
 
   testWidgets('reduced motion shows only the static preview without starting a decoder', (tester) async {
-    const fallbackKey = ValueKey('static-preview');
+    var opened = false;
     await tester.pumpWidget(MaterialApp(home: MediaQuery(
       data: const MediaQueryData(disableAnimations: true),
-      child: const ShopMechanicPreview(asset: 'assets/shop/manual_icons_preview.webp',
-        width: 138, height: 260, fallback: Icon(Icons.face, key: fallbackKey))
+      child: ShopMechanicPreview(asset: previewAsset,
+        width: 138, height: 260, fallback: const Icon(Icons.face, key: fallbackKey),
+        debugOpenCodec: () async {
+          opened = true;
+          throw StateError('Reduced motion must not decode');
+        })
     )));
     expect(find.byKey(fallbackKey), findsOneWidget);
     expect(find.byType(RawImage), findsNothing);
     await tester.pump(const Duration(minutes: 2));
+    expect(opened, isFalse);
     expect(find.byKey(fallbackKey), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
