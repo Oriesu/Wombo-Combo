@@ -576,11 +576,12 @@ Future<void> showGameOverlay(BuildContext context, {
   required RoutePageBuilder pageBuilder,
   bool fadeOnly = false,
   bool respectReducedMotion = true,
+  bool barrierDismissible = true,
   double barrierOpacity = 0.72
 }) async {
   await showGeneralDialog<void>(
     context: context,
-    barrierDismissible: true,
+    barrierDismissible: barrierDismissible,
     barrierLabel: MaterialLocalizations.of(context).modalBarrierDismissLabel,
     barrierColor: Colors.black.withValues(alpha: barrierOpacity),
     transitionDuration: respectReducedMotion

@@ -186,10 +186,14 @@ void main() {
     final overlay = find.byKey(const ValueKey('shop-offer'));
     final buy = find.byKey(const ValueKey('shop-buy'));
     await tester.tap(linksCard);
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 250));
     expect(find.descendant(of: overlay, matching: find.text('200')), findsOneWidget);
     expect(tester.widget<ElevatedButton>(buy).onPressed, isNotNull);
     await tester.tapAt(const Offset(12, 12));
+    await tester.pump(const Duration(milliseconds: 250));
+    expect(overlay, findsOneWidget);
+    await tester.tap(find.descendant(of: overlay, matching: find.byIcon(Icons.close)));
     await tester.pumpAndSettle();
     await tester.tap(imageCard);
     await tester.pumpAndSettle();
@@ -202,12 +206,13 @@ void main() {
     expect(service.owns(image), isFalse);
 
     await tester.tap(wheelCard);
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 250));
     expect(overlay, findsOneWidget);
     expect(find.descendant(of: overlay, matching: find.text('150')), findsOneWidget);
-    expect(tester.widgetList<Image>(find.descendant(of: overlay, matching: find.byType(Image))).any(
-      (image) => image.image is AssetImage && (image.image as AssetImage).assetName.endsWith('fortune_wheel_preview.webp')
-    ), isTrue);
+    expect(find.byKey(const ValueKey('shop-preview-${RewardShop.wheel}')), findsOneWidget);
+    await tester.pump(const Duration(minutes: 2));
+    expect(overlay, findsOneWidget);
     final shape = tester.widget<ElevatedButton>(buy).style!.shape!.resolve({}) as RoundedRectangleBorder;
     expect(shape.borderRadius, LightButtonTone.borderRadius);
     expect(service.owns(RewardShop.wheel), isFalse);
@@ -232,13 +237,15 @@ void main() {
     expect(tester.getTopLeft(emptyCard.last), emptyCardPosition);
     expect(tester.getTopLeft(imageCard), imagePosition);
     await tester.tap(manualCard);
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 250));
     expect(find.descendant(of: overlay, matching: find.text('100')), findsOneWidget);
     await tester.tap(buy);
     await tester.pumpAndSettle();
     expect(service.owns(RewardShop.manual), isTrue);
     await tester.tap(linksCard);
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 250));
     await tester.tap(buy);
     await tester.pumpAndSettle();
     expect(service.owns(RewardShop.links), isTrue);

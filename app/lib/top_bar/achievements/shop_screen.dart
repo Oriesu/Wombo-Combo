@@ -14,6 +14,7 @@ import '../../common/webp_icon.dart';
 import '../../common/player/avatar_image.dart';
 import '../../l10n/l10n.dart';
 import '../achievement_top_bar.dart';
+import 'shop_mechanic_preview.dart';
 
 Future<void> openRewardShop(BuildContext context) => Navigator.of(context).push(gameScreenRoute((_) => const _ShopScreen(), context: context));
 
@@ -115,7 +116,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     final label = _label(id);
     var purchasing = false;
     var purchaseFailed = false;
-    showGameOverlay(context, pageBuilder: (context, animation, secondaryAnimation) => StatefulBuilder(
+    showGameOverlay(context, barrierDismissible: !mechanic,
+      pageBuilder: (context, animation, secondaryAnimation) => StatefulBuilder(
       builder: (context, setDialogState) {
         final ink = AppEventPalette.headingColor;
         final gap = LayoutMetrics.byWidth(context, 16);
@@ -138,10 +140,10 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                     icon: Icon(Icons.close, color: ink), constraints: AppAccessibility.tapTarget)
                 ]),
                 SizedBox(height: gap),
-                if (preview != null && !AppAccessibility.reduceMotion(context))
-                  Image.asset(preview, key: ValueKey('shop-preview-$id'),
-                    width: animationHeight * 276 / 520, height: animationHeight, fit: BoxFit.contain, excludeFromSemantics: true,
-                    errorBuilder: (context, error, stackTrace) => _symbol(context, id, previewSize))
+                if (preview != null)
+                  ShopMechanicPreview(asset: preview, key: ValueKey('shop-preview-$id'),
+                    width: animationHeight * 276 / 520, height: animationHeight,
+                    fallback: _symbol(context, id, previewSize))
                 else
                   Semantics(label: mechanic ? null : label, image: !mechanic, child: _symbol(context, id, previewSize)),
                 SizedBox(height: gap),
