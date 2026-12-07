@@ -630,7 +630,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                 easterDareText(Text(_displayPrompt(), style: promptStyle, textAlign: TextAlign.center))
               else
                 DefaultTextStyle.merge(style: promptStyle, child: Text.rich(
-                  PlayerName.promptSpan(context, promptParts, logic.players, metrics.promptFontSize), textAlign: TextAlign.center)),
+                  PlayerName.promptSpan(context, promptParts, logic.players, metrics.promptFontSize, style: promptStyle), textAlign: TextAlign.center)),
               if (teamChallenge != null && teamChallenge.onPhone) ...[
                 SizedBox(height: maxPromptHeight * 0.055),
                 ElevatedButton(

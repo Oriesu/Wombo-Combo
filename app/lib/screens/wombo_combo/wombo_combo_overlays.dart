@@ -4,8 +4,27 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
   InlineSpan Function(BuildContext, double)? _playerPromptSpan(WomboComboLogic logic, String content) {
     final parts = logic.playerPromptParts(content);
     if (parts == null) return null;
-    return (context, fontSize) => PlayerName.promptSpan(context, parts, logic.players, fontSize);
+    return (context, fontSize) => PlayerName.promptSpan(context, parts, logic.players, fontSize,
+      style: _overlayPromptStyle);
   }
+
+  TextStyle get _overlayPromptStyle => TextStyle(
+    color: _overlayInsetText, fontWeight: FontWeight.w500, height: 1.4
+  );
+
+  Widget _overlayDismissHint(OverlayLayoutMetrics metrics) => Container(
+    margin: const EdgeInsets.only(bottom: 20),
+    padding: EdgeInsets.symmetric(horizontal: metrics.padding(16), vertical: metrics.gap(8)),
+    decoration: _overlayInsetDecoration(20),
+    child: Text(
+      context.l10n.tapAnywhereToContinue,
+      style: TextStyle(
+        color: _overlayInsetText.withValues(alpha: 0.85),
+        fontSize: LayoutMetrics.font(context, 12)
+      ),
+      textAlign: TextAlign.center
+    )
+  );
 
   /// Nested Christmas surfaces invert red/green without affecting accessibility.
   BoxDecoration _overlayInsetDecoration(
@@ -95,20 +114,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                   child: _overlayPanel(metrics, Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        Container(
-                          margin: const EdgeInsets.only(bottom: 20),
-                          padding: EdgeInsets.symmetric(horizontal: metrics.padding(16), vertical: metrics.gap(8)),
-                          decoration: _overlayInsetDecoration(20),
-                          child: Text(
-                            context.l10n.tapAnywhereToContinue,
-                            style: TextStyle(
-                              color: AppEventPalette.christmasInvertedStyle
-                                ? AppEventPalette.onBlueText(_overlayInsetText.withValues(alpha: 0.85)) : AppEventPalette.lightTextColor(Colors.white54),
-                              fontSize: LayoutMetrics.font(context, 12)
-                            ),
-                            textAlign: TextAlign.center
-                          )
-                        ),
+                        _overlayDismissHint(metrics),
 
                         _buildOverlayPlayerHeader(metrics, gameLogic.diceOverlayPlayerName, gameLogic.diceOverlayPlayerPosition),
 
@@ -132,7 +138,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                             spanBuilder: _playerPromptSpan(gameLogic, gameLogic.diceOverlayContent),
                             maxFontSize: metrics.font(24, minimum: 18),
                             minFontSize: metrics.font(14, minimum: 12),
-                            style: TextStyle(color: _overlayInsetText, fontWeight: FontWeight.w500, height: 1.4),
+                            style: _overlayPromptStyle,
                             textAlign: TextAlign.center,
                             softWrap: true
                           )
@@ -219,10 +225,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                 child: _overlayPanel(metrics, Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      Text(context.l10n.tapAnywhereToContinue,
-                        textAlign: TextAlign.center,
-                        style: TextStyle(color: _overlayInsetText, fontSize: LayoutMetrics.font(context, 12))),
-                      SizedBox(height: metrics.gap(16)),
+                      _overlayDismissHint(metrics),
                       _buildOverlayPlayerHeader(metrics, gameLogic.currentPlayerName, gameLogic.currentPlayerPosition),
 
                       SizedBox(height: metrics.gap(25)),
@@ -244,11 +247,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                           spanBuilder: _playerPromptSpan(gameLogic, gameLogic.currentContent),
                           maxFontSize: metrics.font(24, minimum: 18),
                           minFontSize: metrics.font(14, minimum: 12),
-                          style: TextStyle(
-                            color: _overlayInsetText,
-                            fontWeight: FontWeight.w500,
-                            height: 1.4
-                          ),
+                          style: _overlayPromptStyle,
                           textAlign: TextAlign.center,
                           softWrap: true
                         )
