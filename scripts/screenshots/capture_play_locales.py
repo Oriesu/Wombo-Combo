@@ -1,4 +1,5 @@
 import argparse
+from io import BytesIO
 import json
 import math
 import os
@@ -20,6 +21,7 @@ RECEIVER = f'{PACKAGE}/.DebugLocaleReceiver'
 DEFAULT_APP = Path.home() / 'Development/wombo_combo/platforms/android'
 ADB_HOME = Path(os.environ.get('ANDROID_HOME', Path.home() / 'Android/Sdk')) / 'platform-tools/adb'
 PNG = b'\x89PNG\r\n\x1a\n'
+CAPTURE_SIZE = (1179, 2556)  # ancho, alto
 CAPTURE_FILES = {
   '01_principal_abajo.png', '02_impostor.png', '03_yo_nunca.png', '04_verdad_o_reto.png',
   '05_pong.png', '06_wombo_combo.png', '07_caballos.png', '08_ruleta.png'
@@ -40,6 +42,49 @@ GALLERY_TITLES = {
 
 def normalize(text):
   return ' '.join(''.join(c for c in unicodedata.normalize('NFKC', text) if unicodedata.category(c) != 'Cf').split())
+
+def image_library():
+  try:
+    from PIL import Image
+  except ImportError as exc:
+    raise RuntimeError('Instala Pillow con python3 -m pip install Pillow antes de capturar') from exc
+  return Image
+
+def resize_capture(data):
+  if not data.startswith(PNG) or not data.endswith(b'IEND\xaeB\x60\x82'):
+    raise RuntimeError('La captura no es un PNG completo')
+  Image = image_library()
+  with Image.open(BytesIO(data)) as image:
+    image.load()
+    if image.size == CAPTURE_SIZE and image.mode == 'RGB':
+      return data
+    # Conserva toda la pantalla: sin recortar ni añadir bandas.
+    with image.convert('RGB') as rgb:
+      with rgb.resize(CAPTURE_SIZE, Image.Resampling.LANCZOS) as resized:
+        output = BytesIO()
+        resized.save(output, format='PNG')
+        return output.getvalue()
+
+def resize_existing(output, locales):
+  # Las fichas completas y las parciales también se reutilizan.
+  # Normaliza sus dimensiones antes de decidir qué falta capturar.
+  for tag in locales:
+    directory = output / tag
+    for name in CAPTURE_FILES:
+      path = directory / name
+      if not path.is_file() or path.stat().st_size == 0:
+        continue
+      data = path.read_bytes()
+      resized = resize_capture(data)
+      if resized == data:
+        continue
+      with tempfile.NamedTemporaryFile(dir=directory, suffix='.png', delete=False) as tmp:
+        temporary = Path(tmp.name)
+      try:
+        temporary.write_bytes(resized)
+        temporary.replace(path)
+      finally:
+        temporary.unlink(missing_ok=True)
 
 def animation_seconds(path):
   data = path.read_bytes()
@@ -217,7 +262,7 @@ class Emulator:
     data = self.adb('exec-out', f'{action}screencap -p', binary=True)
     if not data.startswith(PNG) or not data.endswith(b'IEND\xaeB`\x82'):
       raise RuntimeError('El emulador no devolvió un PNG completo')
-    path.write_bytes(data)
+    path.write_bytes(resize_capture(data))
   def prepare(self):
     if self.adb('get-state').strip() != 'device':
       raise RuntimeError('El emulador no está conectado')
@@ -553,7 +598,7 @@ def restore_archive(output, archive, locales):
         if not data.startswith(PNG):
           raise RuntimeError(f'PNG inválido en {archive}: {entry.filename}')
         directory.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(data)
+        path.write_bytes(resize_capture(data))
         restored += 1
   return restored
 
@@ -566,7 +611,7 @@ def find_sources(output, routes, candidates):
 
 def main():
   parser = argparse.ArgumentParser(
-    description='Captura ocho pantallas de Wombo Combo por ficha, según las rutas reales de la app.',
+    description='Captura ocho pantallas PNG de 1179 × 2556 por ficha, según las rutas reales de la app.',
     epilog='Antes de empezar, desactiva Reglas de beber en Apariencia y pulsa Aplicar. '
            'Usa una carpeta --out nueva para regenerar capturas de esta versión sin reutilizar las anteriores.')
   parser.add_argument('--app', type=Path, default=DEFAULT_APP, help='Directorio del proyecto Flutter Android')
@@ -605,11 +650,13 @@ def main():
     parser.error(f'No aparece el ZIP de capturas previas: {archive}')
   if not args.solo_plan:
     try:
+      image_library()
+      resize_existing(args.out, candidates)
       restored = restore_archive(args.out, archive, set(candidates))
       if restored:
         print(f'Recuperadas {restored} imágenes del ZIP sin sobrescribir imágenes existentes.', flush=True)
     except (BadZipFile, OSError, RuntimeError) as exc:
-      parser.exit(2, f'No se pudieron recuperar las capturas previas: {exc}\n')
+      parser.exit(2, f'No se pudieron preparar las capturas previas: {exc}\n')
   sources = {}
   for tag in candidates:
     if is_complete(args.out / tag):
