@@ -478,12 +478,12 @@
       }
     }
   },
-  "impostorTextTimeToGiveClues": "Time to give clues!",
-  "impostorTextFirstToSpeak": "First to speak",
+  "impostorTextTimeToGiveClues": "सुराग देने का समय आ गया है!",
+  "impostorTextFirstToSpeak": "पहले बोलने वाला",
   "impostorTextDescribeWords": "शब्दों को सीधे कहे बिना उनका वर्णन करें। पता करो कौन दिखावा कर रहा है.",
   "impostorTextStartSecretVoting": "Start secret voting",
   "impostorTextManualVotingInfo": "मतदान कैसे करना है यह स्वयं तय करें। ऐप उन वोटों को एकत्र नहीं करेगा।",
-  "impostorTextFinishRevealRoles": "Finish and reveal roles",
+  "impostorTextFinishRevealRoles": "खेल खत्म करें और भूमिकाएँ बताएँ",
   "impostorTextPassVoter": "मतदाता को उपकरण दें. किसी और को विकल्प नहीं देखना चाहिए.",
   "impostorTextShowCandidates": "उम्मीदवार दिखाएं",
   "impostorTextChooseElimination": "चुनें कि किसे खत्म करना है. आप अपने लिए वोट नहीं कर सकते.",
