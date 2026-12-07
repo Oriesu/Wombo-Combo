@@ -116,8 +116,11 @@ class AppEventThemeController extends ChangeNotifier {
   }
 
   void cancelLightColorPreview() => _colorPreview.value = null;
-  AppEventTheme get selected => effectiveEventsEnabled
-      ? (_reviewTheme ?? _calendarTheme) : AppEventTheme.normal;
+  AppEventTheme get seasonalTheme => _reviewTheme ?? _calendarTheme;
+  AppEventTheme get selected => effectiveEventsEnabled ? seasonalTheme : AppEventTheme.normal;
+
+  bool canCollectEasterEgg(String id) => selected == AppEventTheme.easter ||
+      (id == 'one_two_three' && seasonalTheme == AppEventTheme.easter);
 
   /// Explicitly disclosed seasonal preview for the review-player roster.
   /// Does not change the device clock or persist a separate preference.

@@ -13,6 +13,7 @@ import '../../common/screen_components.dart';
 import '../../common/webp_icon.dart';
 import '../../common/player/avatar_image.dart';
 import '../../l10n/l10n.dart';
+import '../achievement_top_bar.dart';
 
 Future<void> openRewardShop(BuildContext context) => Navigator.of(context).push(gameScreenRoute((_) => const _ShopScreen(), context: context));
 
@@ -191,40 +192,20 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
         future: service.rewards,
         builder: (context, snapshot) {
           final balance = snapshot.data?.points;
-          final ink = AppEventPalette.topBarText(context);
-          final icon = LayoutMetrics.topBarIconSize(context);
           final gap = LayoutMetrics.byWidth(context, 10);
           final offers = _selection?.imageSlots(service.owns);
           final mechanics = RewardShop.mechanics.keys.map((id) => service.owns(id) ? null : id).toList();
-          final verticalInset = LayoutMetrics.screenH(context, 8);
-          final sideInset = LayoutMetrics.screenWidth(context) * LayoutMetrics.outerGutter;
-          final control = LayoutMetrics.topBarControlSize(context).clamp(AppAccessibility.minimumTouchSize, 64.0).toDouble();
           final columns = MediaQuery.textScalerOf(context).scale(14) >= 28 ? 1 : AppAccessibility.largeText(context) ? 2 : 3;
           return GameScaffold(body: SafeArea(top: false, child: Center(child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: LayoutMetrics.maxContentWidth),
             child: Column(children: [
-              Container(
+              AchievementTopBar(
                 key: const ValueKey('shop-header'),
-                color: AppEventPalette.topBarBackground,
-                padding: EdgeInsets.fromLTRB(sideInset, MediaQuery.paddingOf(context).top + verticalInset, sideInset, verticalInset),
-                child: Column(children: [
-                  Row(children: [
-                    IconButton(
-                      tooltip: MaterialLocalizations.of(context).backButtonTooltip,
-                      onPressed: () => Navigator.maybePop(context),
-                      icon: const BackButtonIcon(), color: AppEventPalette.topBarIcon(context), iconSize: icon,
-                      padding: EdgeInsets.zero, constraints: BoxConstraints.tightFor(width: control, height: control)
-                    ),
-                    Expanded(child: Semantics(header: true, child: Text(context.l10n.shopText('title'),
-                      style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20))))),
-                    Image.asset('assets/memory/diamond.webp', width: icon, height: icon, excludeFromSemantics: true),
-                    SizedBox(width: gap / 2),
-                    Flexible(child: Text(balance?.toString() ?? '…',
-                      semanticsLabel: '${context.l10n.shopText("balance")}: ${balance ?? "…"}',
-                      style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 17))))
-                  ]),
-                  if (_selection != null) _countdown(context, _selection!.expiresAt, ink, gap)
-                ])
+                title: context.l10n.shopText('title'),
+                actions: [
+                  TopBarRewardBalance(points: balance),
+                  if (_selection != null) _countdown(context, _selection!.expiresAt)
+                ]
               ),
               Expanded(child: ListView(
                 padding: LayoutMetrics.outerInsets(context, bottom: gap * 2).copyWith(top: gap),
@@ -251,7 +232,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     );
   }
 
-  Widget _countdown(BuildContext context, DateTime expiresAt, Color ink, double gap) => ValueListenableBuilder<DateTime>(
+  Widget _countdown(BuildContext context, DateTime expiresAt) => ValueListenableBuilder<DateTime>(
     valueListenable: _clock,
     builder: (context, now, _) {
       final seconds = ((expiresAt.difference(now).inMilliseconds + 999) ~/ 1000).clamp(0, 86400);
@@ -261,10 +242,10 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
       _lastLoggedRemaining = seconds;
       final time = [seconds ~/ 3600, seconds ~/ 60 % 60, seconds % 60].map((part) => part.toString().padLeft(2, '0')).join(':');
       return Padding(
-        padding: EdgeInsets.symmetric(horizontal: gap, vertical: gap / 2),
-        child: Text(time,
+        padding: EdgeInsets.only(left: topBarButtonGap(context)),
+        child: Text(time, maxLines: 1,
           semanticsLabel: context.l10n.shopText('nextRefresh').replaceAll('{time}', time),
-          key: const ValueKey('shop-countdown'), textAlign: TextAlign.center, style: TextStyle(color: ink))
+          key: const ValueKey('shop-countdown'), style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20)))
       );
     }
   );

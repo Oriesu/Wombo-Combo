@@ -95,6 +95,15 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
     }
   }
 
+  Widget _appearancePreset(Color color) {
+    final original = AccessibleTapTarget(
+      label: '#${_format(color)}', selected: color.toARGB32() == _draft.toARGB32(),
+      onTap: _saving ? null : () => _choose(color),
+      child: InkWell(onTap: _saving ? null : () => _choose(color), borderRadius: BorderRadius.circular(12), child: _presetTile(color))
+    );
+    return color == Colors.yellow && !_saving ? EasterReplacement(5, size: 48, original: original, onTap: () => _choose(color)) : original;
+  }
+
   Widget _presetTile(Color color) => Container(width: 48, height: 48,
                                   decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(12),
                                     border: Border.all(color: AppEventPalette.uiWhite, width: color.toARGB32() == _draft.toARGB32() ? 3 : 1)),
@@ -244,18 +253,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                             darkMode ? Colors.white : AppEventThemeController.defaultColor, Colors.red, Colors.orange, Colors.yellow])
                             Padding(
                               padding: const EdgeInsetsDirectional.only(end: 8),
-                              child: AccessibleTapTarget(
-                              label: '#${_format(color)}',
-                              selected: color.toARGB32() == _draft.toARGB32(),
-                              onTap: _saving ? null : () => _choose(color),
-                              child: InkWell(
-                                onTap: _saving ? null : () => _choose(color),
-                                borderRadius: BorderRadius.circular(12),
-                                child: color == Colors.yellow
-                                    ? EasterReplacement(5, size: 48, original: _presetTile(color), onTap: () => _choose(color))
-                                    : _presetTile(color)
-                              )
-                            )
+                              child: _appearancePreset(color)
                             )
                           ]
                         )

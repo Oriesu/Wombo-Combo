@@ -54,7 +54,7 @@ Gregorian Easter Sunday is calculated each year. Turning off Event interface sel
 
 During the effective Christmas theme, Team Challenges and Versus games launched from Teams display localized nice-list and naughty-list labels for the blue and red teams. Team identities, membership, scores and rules remain independent of their labels.
 
-The Easter egg collection and seasonal achievements are described in [Achievements](achievements.md).
+The Easter egg collection and seasonal achievements are described in [Achievements](achievements.md). The yellow appearance preset is replaced by the uncollected fifth egg during Easter even when the event interface is disabled, including in an unapplied appearance preview.
 
 ## Seasonal resources
 

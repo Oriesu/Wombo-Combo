@@ -42,6 +42,32 @@ void main() {
     }
   });
 
+  test('appearance egg remains collectible with Easter interface disabled or previewed off', () async {
+    SharedPreferences.setMockInitialValues({});
+    final controller = AppEventThemeController.instance;
+    await controller.applyPreferences(eventsEnabled: true);
+    controller.setReviewTheme(AppEventTheme.easter);
+    try {
+      expect(controller.canCollectEasterEgg('one_two_three'), isTrue);
+      controller.previewEventsEnabled(false);
+      expect(controller.selected, AppEventTheme.normal);
+      expect(controller.eventsEnabled, isTrue);
+      expect(controller.canCollectEasterEgg('one_two_three'), isTrue);
+      expect(controller.canCollectEasterEgg('impostor'), isFalse);
+      controller.cancelEventsPreview();
+      expect(controller.selected, AppEventTheme.easter);
+      await controller.applyPreferences(eventsEnabled: false);
+      expect(controller.selected, AppEventTheme.normal);
+      expect(controller.canCollectEasterEgg('one_two_three'), isTrue);
+      controller.setReviewTheme(AppEventTheme.halloween);
+      expect(controller.canCollectEasterEgg('one_two_three'), isFalse);
+    } finally {
+      controller.setReviewTheme(null);
+      controller.cancelEventsPreview();
+      await controller.applyPreferences(eventsEnabled: true);
+    }
+  });
+
   test('opaque RGB accepts pure black and white', () {
     expect(AppEventThemeController.validColor(Colors.black), isTrue);
     expect(AppEventThemeController.validColor(Colors.white), isTrue);

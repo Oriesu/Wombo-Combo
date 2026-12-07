@@ -4,7 +4,7 @@ import '../../common/screen_components.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
 import '../../common/app_accessibility.dart';
-import '../../common/horizontal_scroll_region.dart';
+import '../achievement_top_bar.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/event_theme.dart';
 import '../../l10n/l10n.dart';
@@ -133,9 +133,8 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final headerActionSize = LayoutMetrics.topBarControlSize(context).clamp(AppAccessibility.minimumTouchSize, 64.0).toDouble();
-    final iconSize = LayoutMetrics.topBarIconSize(context).clamp(0.0, 32.0).toDouble();
-    final gap = LayoutMetrics.byWidth(context, 6);
+    final headerActionSize = LayoutMetrics.topBarControlSize(context);
+    final iconSize = LayoutMetrics.topBarIconSize(context);
     final headerColor = AppEventPalette.topBarIcon(context);
 
     return GameScaffold(
@@ -145,80 +144,43 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
             constraints: const BoxConstraints(maxWidth: LayoutMetrics.maxContentWidth),
             child: Column(
               children: [
-              Container(
+              AchievementTopBar(
                 key: const ValueKey('achievements-header'),
-                color: AppEventPalette.topBarBackground,
-                padding: LayoutMetrics.outerInsets(context, bottom: LayoutMetrics.screenH(context, 8)).copyWith(
-                  top: MediaQuery.paddingOf(context).top + LayoutMetrics.screenH(context, 8)),
-                child: Row(children: [
-                  Padding(padding: const EdgeInsets.only(bottom: 8), child:
-                    IconButton(
-                      tooltip: context.l10n.back,
-                      onPressed: () {
-                        AppAudioController.instance.playTick();
-                        Navigator.of(context).pop();
-                      },
-                      icon: Icon(Icons.arrow_back, size: iconSize, color: headerColor),
-                      padding: EdgeInsets.zero,
-                      constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
-                    )
+                title: context.l10n.achievementsTitle,
+                actions: [
+                  FutureBuilder<AchievementRewards>(
+                    future: _progress,
+                    builder: (context, snapshot) => TopBarRewardBalance(points: snapshot.data?.points)
                   ),
-                  Expanded(child: HorizontalScrollRegion(
-                    child: Row(mainAxisSize: MainAxisSize.min, children: [
-                    FutureBuilder<AchievementRewards>(
-                      future: _progress,
-                      builder: (context, snapshot) => _RewardIcon(
-                        size: iconSize, pending: snapshot.data?.hasPending ?? false, trophy: true,
-                        color: headerColor
-                      )
-                    ),
-                    SizedBox(width: gap),
-                    Semantics(header: true, child: Text(context.l10n.achievementsTitle,
-                      maxLines: 1, style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20)))),
-                    SizedBox(width: gap),
-                    FutureBuilder<AchievementRewards>(
-                      future: _progress,
-                      builder: (context, snapshot) {
-                        final points = snapshot.data?.points?.toString() ?? '…';
-                        return Row(mainAxisSize: MainAxisSize.min, children: [
-                          _RewardIcon(size: iconSize),
-                          SizedBox(width: gap / 2),
-                          Text(points, maxLines: 1, semanticsLabel: '${context.l10n.shopText("balance")}: $points',
-                            style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 17)))
-                        ]);
-                      }
-                    ),
-                    if (showNativeAchievementButton)
-                      IconButton(
-                        tooltip: 'Google Play Games',
-                        onPressed: _openingNative ? null : _openGooglePlayAchievements,
-                        icon: WebpIcon('ui_google_play.webp', color: headerColor, size: iconSize),
-                        padding: EdgeInsets.zero,
-                        constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
-                      ),
+                  if (showNativeAchievementButton)
                     IconButton(
-                      tooltip: context.l10n.achievementsRefreshProgress,
-                      onPressed: () {
-                        AppAudioController.instance.playTick();
-                        AchievementService.instance.refreshRewards();
-                      },
-                      icon: Icon(Icons.refresh, size: iconSize, color: headerColor),
+                      tooltip: 'Google Play Games',
+                      onPressed: _openingNative ? null : _openGooglePlayAchievements,
+                      icon: WebpIcon('ui_google_play.webp', color: headerColor, size: iconSize),
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                     ),
+                  IconButton(
+                    tooltip: context.l10n.achievementsRefreshProgress,
+                    onPressed: () {
+                      AppAudioController.instance.playTick();
+                      AchievementService.instance.refreshRewards();
+                    },
+                    icon: Icon(Icons.refresh, size: iconSize, color: headerColor),
+                    padding: EdgeInsets.zero,
+                    constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
+                  ),
 
-                    IconButton(
-                      onPressed: () => openRewardShop(context),
-                      tooltip: context.l10n.shopText('title'),
-                      key: const ValueKey('achievements-shop-button'),
-                      icon: Icon(Icons.storefront_outlined, size: iconSize, color: headerColor),
-                      disabledColor: AppAccessibility.readableText(context, headerColor.withValues(alpha: 0.45)),
-                      padding: EdgeInsets.zero,
-                      constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
-                    )
-                    ])
-                  ))
-                ])
+                  IconButton(
+                    onPressed: () => openRewardShop(context),
+                    tooltip: context.l10n.shopText('title'),
+                    key: const ValueKey('achievements-shop-button'),
+                    icon: Icon(Icons.storefront_outlined, size: iconSize, color: headerColor),
+                    disabledColor: AppAccessibility.readableText(context, headerColor.withValues(alpha: 0.45)),
+                    padding: EdgeInsets.zero,
+                    constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
+                  )
+                ]
               ),
               if (_nativeUnavailable)
                 Padding(

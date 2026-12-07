@@ -18,6 +18,7 @@ import 'audio/app_audio_controller.dart';
 import 'audio/app_volume_controller.dart';
 import '../l10n/app_locale_scope.dart';
 import 'achievements/achievement_overlay.dart';
+import 'achievement_top_bar.dart';
 import '../l10n/l10n.dart';
 import 'consent.dart';
 import 'app_connection_controller.dart';
@@ -120,7 +121,7 @@ class AppTopBar extends StatelessWidget {
     final barWidth = LayoutMetrics.screenWidth(context);
     final sideInset = barWidth * LayoutMetrics.outerGutter;
     final verticalInset = LayoutMetrics.screenH(context, 8);
-    final buttonGap = barWidth * (4 / LayoutMetrics.referenceWidth);
+    final buttonGap = topBarButtonGap(context);
     final languageInset = barWidth * (6 / LayoutMetrics.referenceWidth);
     final languageGap = barWidth * (5 / LayoutMetrics.referenceWidth);
     final textScaler = MediaQuery.textScalerOf(context);
@@ -169,11 +170,7 @@ class AppTopBar extends StatelessWidget {
                           icon: WebpIcon('ui_dharmachakra.webp', color: iconAccent)
                         ),
                         SizedBox(width: buttonGap),
-                        Container(
-                          width: 1.5,
-                          height: controlSize * 0.8,
-                          color: iconAccent.withValues(alpha: 0.6)
-                        ),
+                        topBarSeparator(context),
                         SizedBox(width: buttonGap * 2)
                       ]
                   ]
