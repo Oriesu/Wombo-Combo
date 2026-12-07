@@ -49,9 +49,10 @@ void main() {
     const replacements = <int, BoardCellType>{
       2: BoardCellType.mostLikely,
       7: BoardCellType.versus,
-      19: BoardCellType.preference,
+      19: BoardCellType.yoNunca,
       33: BoardCellType.preference,
-      43: BoardCellType.geek,
+      42: BoardCellType.geek,
+      43: BoardCellType.preference,
       44: BoardCellType.oneTwoThree,
       45: BoardCellType.challenge,
       62: BoardCellType.truth,

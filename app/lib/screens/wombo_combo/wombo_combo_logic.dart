@@ -619,9 +619,10 @@ class WomboComboLogic extends ChangeNotifier {
   // must still replace its cells exactly as before when they are activated.
   static BoardCell? _normalReplacement(int position) => switch (position) {
     7 => const BoardCell(type: BoardCellType.versus, number: 7, content: 'assets/icons/versus.webp'),
-    19 => const BoardCell(type: BoardCellType.preference, number: 19, content: 'assets/icons/ballot_box.webp'),
+    19 => const BoardCell(type: BoardCellType.yoNunca, number: 19, content: 'assets/icons/no_way.webp'),
     33 => const BoardCell(type: BoardCellType.preference, number: 33, content: 'assets/icons/ballot_box.webp'),
-    43 => const BoardCell(type: BoardCellType.geek, number: 43, content: 'assets/icons/nerd.webp'),
+    42 => const BoardCell(type: BoardCellType.geek, number: 42, content: 'assets/icons/nerd.webp'),
+    43 => const BoardCell(type: BoardCellType.preference, number: 43, content: 'assets/icons/ballot_box.webp'),
     44 => const BoardCell(type: BoardCellType.oneTwoThree, number: 44, content: 'assets/icons/123_icon.webp'),
     69 => const BoardCell(type: BoardCellType.challenge, number: 69, content: 'assets/icons/lightning.webp'),
     79 => const BoardCell(type: BoardCellType.yoNunca, number: 79, content: 'assets/icons/no_way.webp'),
