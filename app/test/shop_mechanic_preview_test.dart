@@ -4,6 +4,32 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/top_bar/achievements/shop_mechanic_preview.dart';
 
 void main() {
+  test('preloaded timeline repeats indefinitely with original frame durations', () {
+    final timeline = ShopPreviewTimeline(const [
+      Duration(milliseconds: 66), Duration(milliseconds: 134), Duration(milliseconds: 300)
+    ]);
+    expect(timeline.duration, const Duration(milliseconds: 500));
+    expect(timeline.frameAt(Duration.zero), 0);
+    expect(timeline.frameAt(const Duration(milliseconds: 65)), 0);
+    expect(timeline.frameAt(const Duration(milliseconds: 66)), 1);
+    expect(timeline.frameAt(const Duration(milliseconds: 199)), 1);
+    expect(timeline.frameAt(const Duration(milliseconds: 200)), 2);
+    expect(timeline.frameAt(const Duration(milliseconds: 499)), 2);
+    for (final cycles in [1, 2, 100, 10000]) {
+      final start = Duration(milliseconds: cycles * 500);
+      expect(timeline.frameAt(start), 0);
+      expect(timeline.frameAt(start + const Duration(milliseconds: 66)), 1);
+      expect(timeline.frameAt(start + const Duration(milliseconds: 200)), 2);
+    }
+  });
+
+  test('zero-duration frames receive a nonzero display interval', () {
+    final timeline = ShopPreviewTimeline(const [Duration.zero, Duration(milliseconds: 100)]);
+    expect(timeline.duration, const Duration(milliseconds: 166));
+    expect(timeline.frameAt(const Duration(milliseconds: 66)), 1);
+    expect(timeline.frameAt(const Duration(milliseconds: 166)), 0);
+  });
+
   testWidgets('reduced motion shows only the static preview without starting a decoder', (tester) async {
     const fallbackKey = ValueKey('static-preview');
     await tester.pumpWidget(MaterialApp(home: MediaQuery(
