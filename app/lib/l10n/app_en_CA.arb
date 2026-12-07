@@ -6,5 +6,6 @@
   "everyoneWins": "Everyone wins!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "With alcohol",
-  "versusTextBoardMatch": "---- and ---- face off in ****"
+  "versusTextBoardMatch": "---- and ---- face off in ****",
+  "frikiQuestionPenalty": "Anyone who can't think of one or repeats one finishes their drink"
 }

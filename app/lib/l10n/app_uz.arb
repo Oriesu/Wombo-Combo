@@ -558,8 +558,6 @@
   "achievementDescription_easter_eggs": "Yashirilgan yettita Pasxa tuxumini top.",
   "achievementEasterEgg": "Yashirilgan Pasxa tuxumi",
   "supportLicenses": "Wombo Combo haqida",
-  "frikiQuestionPenalty_uz_AF": "بیلمهگهن یاکی تهکرارلهگهن ادهم ستهکهنینی توگهتسین",
-  "frikiQuestionPenalty_uz_UZ": "Bilmay qolgan yoki takrorlagan o‘z ichimligini tugatadi",
   "drinkingRules": "Spirtli ichimlik ichish qoidalari",
   "losingTeamDrinks": "Yutqazgan jamoa ichadi",
   "manageTeam": "Jamoani boshqarish",
@@ -586,5 +584,6 @@
   "everyoneWins": "Hamma g‘alaba qozonadi!",
   "boardModeNormal": "Oddiy",
   "boardModeWithAlcohol": "Alkogol bilan",
-  "versusTextBoardMatch": "---- va ---- **** o‘yinida bellashadi"
+  "versusTextBoardMatch": "---- va ---- **** o‘yinida bellashadi",
+  "frikiQuestionPenalty": "Bilmay qolgan yoki takrorlagan o‘z ichimligini tugatadi"
 }

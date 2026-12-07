@@ -590,5 +590,6 @@
   "everyoneWins": "Усе перамагаюць!",
   "boardModeNormal": "Звычайны",
   "boardModeWithAlcohol": "З алкаголем",
-  "versusTextBoardMatch": "---- і ---- спаборнічаюць у ****"
+  "versusTextBoardMatch": "---- і ---- спаборнічаюць у ****",
+  "frikiQuestionPenalty": "Хто не можа прыдумаць адказ або паўтараецца, дапівае свой напой."
 }

@@ -4,6 +4,7 @@ import 'dart:io';
 import '../../app/lib/l10n/app_localizations_data.dart' as shared;
 
 import 'ui_localization_source.dart';
+import 'generate_ui_localizations.dart' as gen;
 export 'ui_localization_source.dart';
 
 Map<String, Object> audit(Directory root, String project, Catalog base, Catalog overrides) {
@@ -27,11 +28,7 @@ Map<String, Object> audit(Directory root, String project, Catalog base, Catalog 
     final keys = arb.keys.where((key) => !key.startsWith('@')).toSet();
     for (final key in keys) {
       checked++;
-      const penaltyKey = 'frikiQuestionPenalty';
-      final actual = key == penaltyKey
-          ? shared.frikiQuestionPenalties[locale == 'en' ? 'en_world' : locale]
-          : key.startsWith('${penaltyKey}_') ? shared.frikiQuestionPenalties[key.substring(penaltyKey.length + 1)]
-          : resolve(base, overrides, locale, key);
+      final actual = resolve(base, overrides, locale, key);
       final label = '$locale/$key';
       if (actual == null) {
         missingRuntime.add(label);
@@ -80,6 +77,13 @@ void main(List<String> args) {
     report[entry.key] = result;
     differences += (result['missingRuntime'] as List).length + (result['valueDifferences'] as List).length;
   }
+  final penalties = gen.loadFrikiQuestionPenalties(root, gen.loadArbs(root, 'app'));
+  final penaltyDifferences = {
+    for (final locale in {...penalties.keys, ...shared.frikiQuestionPenalties.keys})
+      if (penalties[locale] != shared.frikiQuestionPenalties[locale]) locale
+  }.toList()..sort();
+  report['catalogPenaltyDifferences'] = penaltyDifferences;
+  differences += penaltyDifferences.length;
   stdout.writeln(const JsonEncoder.withIndent('  ').convert(report));
   if (args.contains('--strict') && differences > 0) exitCode = 1;
 }

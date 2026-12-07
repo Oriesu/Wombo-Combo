@@ -9,5 +9,6 @@
   "everyoneWins": "Alle gewinnen!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "Mit Alkohol",
-  "versusTextBoardMatch": "---- und ---- treten in **** gegeneinander an"
+  "versusTextBoardMatch": "---- und ---- treten in **** gegeneinander an",
+  "frikiQuestionPenalty": "Wer nichts mehr weiss oder etwas wiederholt, trinkt sein Glas leer"
 }

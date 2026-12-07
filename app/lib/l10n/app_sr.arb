@@ -558,7 +558,6 @@
   "achievementDescription_easter_eggs": "Пронађи свих седам скривених ускршњих јаја.",
   "achievementEasterEgg": "Скривено ускршње јаје",
   "supportLicenses": "О игри Wombo Combo",
-  "frikiQuestionPenalty": "Ko ne zna dalje ili ponovi nešto, ispija čašu",
   "drinkingRules": "Правила пијења",
   "losingTeamDrinks": "Екипа која изгуби пије",
   "achievementTitle_minigame_explorer": "Истраживач мини-игара",
@@ -591,5 +590,6 @@
   "everyoneWins": "Сви побеђују!",
   "boardModeNormal": "Нормално",
   "boardModeWithAlcohol": "Са алкохолом",
-  "versusTextBoardMatch": "---- и ---- се надмећу у игри ****"
+  "versusTextBoardMatch": "---- и ---- се надмећу у игри ****",
+  "frikiQuestionPenalty": "Ко не зна даље или понови нешто, испија чашу"
 }

@@ -558,8 +558,6 @@
   "achievementDescription_easter_eggs": "هر هفت تخم‌مرغ پنهان عید پاک را پیدا کنید.",
   "achievementEasterEgg": "تخم‌مرغ پنهان عید پاک",
   "supportLicenses": "درباره Wombo Combo",
-  "frikiQuestionPenalty_fa_AF": "هر کسی چیزی یادش نیاد یا تکراری بگه، نوشیدنی‌اش را تموم می‌کند",
-  "frikiQuestionPenalty_fa_IR": "هرکی چیزی یادش نیاد یا تکراری بگه، لیوان مشروبش رو تموم می‌کنه",
   "drinkingRules": "قوانین نوشیدن الکل",
   "losingTeamDrinks": "تیم بازنده می‌نوشد",
   "achievementTitle_minigame_explorer": "کاوشگر بازی‌های کوچک",
@@ -592,5 +590,6 @@
   "everyoneWins": "همه برنده می‌شوند!",
   "boardModeNormal": "عادی",
   "boardModeWithAlcohol": "با الکل",
-  "versusTextBoardMatch": "---- و ---- در **** با هم رقابت می‌کنند"
+  "versusTextBoardMatch": "---- و ---- در **** با هم رقابت می‌کنند",
+  "frikiQuestionPenalty": "هرکی چیزی یادش نیاد یا تکراری بگه، لیوان مشروبش رو تموم می‌کنه"
 }

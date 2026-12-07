@@ -1,20 +1,17 @@
 #!/usr/bin/env python3
-"""Move the localized Friki Questions label from game JSON into canonical ARBs."""
+"""Validate normalized Friki Questions ARBs and their generated content labels."""
 
 import argparse
 import json
 from pathlib import Path
-import re
 import sys
+import subprocess
 
 ROOT = Path(__file__).resolve().parents[2]
 KEY = 'frikiQuestionPenalty'
 GENERATED = 'app_localizations_data.dart'
 PENALTY_MARKER = 'const Map<String, String> frikiQuestionPenalties = <String, String>{'
 PLATFORMS = {'ios': 22, 'non_ios': 23}
-PENALTY_LINE = re.compile(
-    r'^  "frikiQuestionPenalty":\s*\[\s*"(?:[^"\\]|\\.)*"\s*\],\n', re.MULTILINE
-)
 
 
 def literal(value):
@@ -53,24 +50,28 @@ def read_json(path):
     return raw, json.loads(raw)
 
 
-def destination(locale, arbs):
-    if locale == 'en_world':
-        return 'en', KEY
-    if locale in arbs:
-        return locale, KEY
-    parts = locale.split('_')
-    for count in range(len(parts) - 1, 0, -1):
-        parent = '_'.join(parts[:count])
-        if parent in arbs:
-            return parent, f'{KEY}_{locale}'
-    # Zhuang has a regional interface ARB but no language-only ARB.
-    return ('za_CN' if locale == 'za' else 'en'), f'{KEY}_{locale}'
+def read_labels(root):
+    folder = root / 'app/lib/l10n'
+    arbs = {p.stem[4:]: read_json(p)[1] for p in folder.glob('app_*.arb')}
+    for locale, row in arbs.items():
+        if any(key.startswith(KEY + '_') or key.startswith('@' + KEY + '_') for key in row):
+            raise ValueError(f'{locale}: locale-suffixed label key')
+        if KEY in row and (not isinstance(row[KEY], str) or not row[KEY].strip()):
+            raise ValueError(f'{locale}: empty UI label')
+    content = {}
+    for path in (folder / 'catalog_labels').glob('*.arb'):
+        locale = path.stem.removeprefix('app_')
+        _, row = read_json(path)
+        if path.stem != f'app_{locale}' or set(row) != {'@@locale', KEY} or row['@@locale'] != locale:
+            raise ValueError(f'{path}: invalid catalog label ARB')
+        if not isinstance(row[KEY], str) or not row[KEY].strip():
+            raise ValueError(f'{path}: empty catalog label')
+        content[locale] = row[KEY]
+    return arbs, content
 
 
 def plan(root):
-    folder = root / 'app/lib/l10n'
-    arbs = {p.stem[4:]: p for p in folder.glob('app_*.arb')}
-    additions = {}
+    arbs, content = read_labels(root)
     catalogs = {
         platform: {p.stem.removeprefix('game_data_'): p for p in
                    (root / f'app/assets/{platform}/i18n').glob('game_data_*.json')}
@@ -80,68 +81,40 @@ def plan(root):
     if not locales or locales != set(catalogs['non_ios']):
         raise ValueError('iOS and non-iOS locale sets differ or are empty')
     values = {}
-    changes = {}
-    migrated = 0
     for locale in sorted(locales):
-        tag, key = destination(locale, arbs)
-        arb = arbs[tag]
-        _, arb_data = read_json(arb)
-        candidates = []
-        existing = arb_data.get(key)
-        if existing is not None:
-            candidates.append(existing)
-        rows = []
+        value = content.pop(locale, None)
+        ui_tag = 'en' if locale == 'en_world' else locale
+        if value is None and ui_tag in arbs:
+            parts = ui_tag.split('_')
+            tags = [ui_tag]
+            if len(parts) == 3:
+                tags += ['_'.join(parts[:2]), f'{parts[0]}_{parts[2]}']
+            if len(parts) > 1:
+                tags.append(parts[0])
+            value = next((arbs[tag][KEY] for tag in tags if KEY in arbs.get(tag, {})), None)
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f'{locale}: missing localized label')
         for platform, expected_count in PLATFORMS.items():
             path = catalogs[platform][locale]
-            raw, data = read_json(path)
-            questions = data.get('frikiQuestions')
-            if not isinstance(questions, list) or len(questions) != expected_count or not all(isinstance(q, str) and q.strip() for q in questions):
-                raise ValueError(f'{path}: expected {expected_count} nonempty questions')
+            _, data = read_json(path)
             if KEY in data:
-                penalty = data[KEY]
-                if not isinstance(penalty, list) or len(penalty) != 1:
-                    raise ValueError(f'{path}: invalid legacy penalty')
-                candidates.append(penalty[0])
-            rows.append((path, raw, data))
-        if not candidates or not all(isinstance(v, str) and v.strip() and v == candidates[0] for v in candidates):
-            raise ValueError(f'{locale}: missing or conflicting labels')
-        value = candidates[0]
-        for path, raw, data in rows:
-            if any(value.casefold() in q.casefold() for q in data['frikiQuestions']):
+                raise ValueError(f'{path}: legacy penalty must not be in game JSON')
+            questions = data.get('frikiQuestions')
+            if not isinstance(questions, list) or len(questions) != expected_count or not all(
+                isinstance(q, str) and q.strip() for q in questions
+            ):
+                raise ValueError(f'{path}: expected {expected_count} nonempty questions')
+            if any(value.casefold() in q.casefold() for q in questions):
                 raise ValueError(f'{path}: penalty remains inside a question')
-            if KEY not in data:
-                continue
-            updated, count = PENALTY_LINE.subn('', raw)
-            expected = dict(data)
-            del expected[KEY]
-            if count != 1 or json.loads(updated) != expected:
-                raise ValueError(f'{path}: unsafe removal or unrelated changes')
-            changes[path] = updated
-            migrated += 1
-        if existing is None:
-            additions.setdefault(arb, {})[key] = value
         values[locale] = value
-    expected = {destination(locale, arbs) for locale in locales}
-    for tag, arb in arbs.items():
-        raw, data = read_json(arb)
-        for key in data:
-            if (key == KEY or key.startswith(KEY + '_')) and (tag, key) not in expected:
-                raise ValueError(f'{arb}: unexpected penalty key {key}')
-        if arb in additions:
-            extra = json.dumps(additions[arb], ensure_ascii=False, indent=2)[1:-1]
-            updated = raw.rstrip().removesuffix('}').rstrip() + ',' + extra + '\n}\n'
-            if json.loads(updated) != {**data, **additions[arb]}:
-                raise ValueError(f'{arb}: unsafe ARB insertion')
-            changes[arb] = updated
-    generated = folder / GENERATED
+    if content:
+        raise ValueError(f'Catalog labels without game data: {", ".join(sorted(content))}')
+    generated = root / 'app/lib/l10n' / GENERATED
     source = generated.read_text(encoding='utf-8')
     if source.count(PENALTY_MARKER) != 1:
-        raise ValueError(f'{generated}: expected one penalty map; regenerate the UI catalogs first')
-    prefix, _, _ = source.partition(PENALTY_MARKER)
-    expected_generated = prefix + render_labels(values)
-    if source != expected_generated:
-        changes[generated] = expected_generated
-    return changes, len(locales), migrated
+        raise ValueError(f'{generated}: expected one penalty map')
+    _, _, tail = source.partition(PENALTY_MARKER)
+    return PENALTY_MARKER + tail == render_labels(values), len(locales)
 
 
 def main():
@@ -151,20 +124,17 @@ def main():
     modes.add_argument('--check', action='store_true')
     args = parser.parse_args()
     try:
-        changes, locales, catalogs = plan(ROOT)
+        matches, locales = plan(ROOT)
+        if args.apply:
+            return subprocess.run(
+                ['dart', 'scripts/localization/generate_ui_localizations.dart', '--apply'],
+                cwd=ROOT, check=False
+            ).returncode
     except (ValueError, OSError) as exc:
-        print(f'Friki Questions migration failed: {exc}', file=sys.stderr)
+        print(f'Friki Questions validation failed: {exc}', file=sys.stderr)
         return 1
-    if args.apply:
-        # Validate all inputs before changing any file.
-        for path, content in changes.items():
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(content, encoding='utf-8')
-        print(f'{locales} locales, {catalogs} JSON catalogs migrated; {len(changes)} files updated.')
-    else:
-        print(f'{locales} locales, {catalogs} JSON catalogs still require migration; {len(changes)} files differ.')
-        return int(bool(changes))
-    return 0
+    print(f'{locales} catalog labels validated; generated content map {"matches" if matches else "differs"}.')
+    return int(not matches)
 
 
 if __name__ == '__main__':

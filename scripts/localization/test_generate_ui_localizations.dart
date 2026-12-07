@@ -47,8 +47,8 @@ void main() {
   final source = gen.renderData(generatedBase, generatedOverrides, tags, penalties);
   require(source.split('\n').every((line) => line.runes.length <= 150), 'Line too long');
   gen.verifyRendered(source, generatedBase, generatedOverrides, tags, penalties);
-  require(gen.planFiles(Directory.current, arbs, layout).keys.single == 'app/lib/l10n/app_localizations_data.dart',
-    'Generator must emit one Dart data file');
+  require(gen.texts({'frikiQuestionPenalty': 'Penalty'})['frikiQuestionPenalty'] == 'Penalty',
+    'Friki Questions must be a normal UI label');
   final mirrored = gen.mirrorArb(arbs['en']!, {
     '@@locale': 'en',
     'caption': 'Old',
@@ -104,6 +104,38 @@ void main() {
     final folder = Directory.fromUri(root.uri.resolve('app/lib/l10n/'))..createSync(recursive: true);
     File.fromUri(folder.uri.resolve('app_en.arb')).writeAsStringSync('{"@@locale":"en","caption":"English"}');
     require(gen.loadArbs(root, 'app').length == 1, 'Canonical ARB was not loaded');
+    for (final platform in ['ios', 'non_ios']) {
+      final content = Directory.fromUri(root.uri.resolve('app/assets/$platform/i18n/'))..createSync(recursive: true);
+      for (final locale in ['en_world', 'aa', 'de_CH']) {
+        File.fromUri(content.uri.resolve('game_data_$locale.json')).writeAsStringSync('{}');
+      }
+    }
+    final labels = Directory.fromUri(folder.uri.resolve('catalog_labels/'))..createSync();
+    File.fromUri(labels.uri.resolve('app_aa.arb')).writeAsStringSync(
+      '{"@@locale":"aa","frikiQuestionPenalty":"Afar label"}');
+    final penaltyArbs = <String, Map<String, Object?>>{
+      'en': {'frikiQuestionPenalty': 'Penalty'},
+      'de': {'frikiQuestionPenalty': 'Strafe'},
+      'de_CH': {}
+    };
+    final penaltyLabels = gen.loadFrikiQuestionPenalties(root, penaltyArbs);
+    require(gen.sameValue(penaltyLabels, {'en_world': 'Penalty', 'aa': 'Afar label', 'de_CH': 'Strafe'}),
+      'Content-specific or regional Friki Questions resolution changed');
+    final penaltyLayout = gen.makeLayout(penaltyArbs, {
+      'en': {'frikiQuestionPenalty': 'Penalty'}, 'de': {'frikiQuestionPenalty': 'Strafe'}, 'de_CH': {}
+    }, {}, ['en', 'de', 'de_CH']);
+    require(gen.planFiles(root, penaltyArbs, penaltyLayout).keys.single == 'app/lib/l10n/app_localizations_data.dart',
+      'Generator must emit one Dart data file');
+    File.fromUri(folder.uri.resolve('app_en.arb')).writeAsStringSync(
+      '{"@@locale":"en","frikiQuestionPenalty_aa":"Wrong"}');
+    var suffixRejected = false;
+    try {
+      gen.loadArbs(root, 'app');
+    } on StateError {
+      suffixRejected = true;
+    }
+    require(suffixRejected, 'Language-suffixed Friki Questions key was accepted');
+    File.fromUri(folder.uri.resolve('app_en.arb')).writeAsStringSync('{"@@locale":"en","caption":"English"}');
     File.fromUri(folder.uri.resolve('appearance_en.arb')).writeAsStringSync('{"@@locale":"en"}');
     var thematicRejected = false;
     try {

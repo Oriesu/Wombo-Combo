@@ -557,8 +557,6 @@
   "achievementDescription_easter_eggs": "ايسٽر جا لڪايل ستئي آنا ڳوليو.",
   "achievementEasterEgg": "لڪايل ايسٽر جو آنو",
   "supportLicenses": "Wombo Combo بابت",
-  "frikiQuestionPenalty_sd_IN": "जो नवें सांगूंक शकना वा repeat करता, ताणें आपलो ग्लास सोंपोवचो",
-  "frikiQuestionPenalty_sd_PK": "جنهن کي نئون جواب نه سُجهي يا جواب ورجائي، پنهنجو ڊرنڪ ختم ڪري",
   "drinkingRules": "شراب پيئڻ جا قاعدا",
   "losingTeamDrinks": "هارائيندڙ ٽيم پيئي ٿي",
   "manageTeam": "ٽيم سنڀاليو",
@@ -585,5 +583,6 @@
   "everyoneWins": "سڀ کٽن ٿا!",
   "boardModeNormal": "عام",
   "boardModeWithAlcohol": "شراب سان",
-  "versusTextBoardMatch": "---- ۽ ---- هڪ ٻئي سان **** ۾ مقابلو ڪندا"
+  "versusTextBoardMatch": "---- ۽ ---- هڪ ٻئي سان **** ۾ مقابلو ڪندا",
+  "frikiQuestionPenalty": "جنهن کي نئون جواب نه سُجهي يا جواب ورجائي، پنهنجو ڊرنڪ ختم ڪري"
 }

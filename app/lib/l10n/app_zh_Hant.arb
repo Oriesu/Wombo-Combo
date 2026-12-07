@@ -531,7 +531,6 @@
   "supportLicenses": "關於 Wombo Combo",
   "drinkingRules": "飲酒規則",
   "losingTeamDrinks": "輸掉的隊伍喝酒",
-  "frikiQuestionPenalty_zh_Hant_TW": "想不到或講重複的人把自己的酒喝完",
   "achievementTitle_minigame_explorer": "小遊戲探險家",
   "achievementDescription_minigame_explorer": "從遊戲庫遊玩全部13款小遊戲。",
   "achievementTitle_impostor_role_master": "全角色大師",
@@ -562,5 +561,6 @@
   "everyoneWins": "所有人都贏了！",
   "boardModeNormal": "普通",
   "boardModeWithAlcohol": "飲酒模式",
-  "versusTextBoardMatch": "---- 和 ---- 將在 **** 中展開對決"
+  "versusTextBoardMatch": "---- 和 ---- 將在 **** 中展開對決",
+  "frikiQuestionPenalty": "想不到或講重複的人把自己的酒喝完"
 }

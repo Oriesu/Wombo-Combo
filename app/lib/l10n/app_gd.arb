@@ -584,5 +584,6 @@
   "everyoneWins": "Tha a h-uile duine a’ buannachadh!",
   "boardModeNormal": "Àbhaisteach",
   "boardModeWithAlcohol": "Le deoch-làidir",
-  "versusTextBoardMatch": "Tha ---- agus ---- a' farpais ann an ****"
+  "versusTextBoardMatch": "Tha ---- agus ---- a' farpais ann an ****",
+  "frikiQuestionPenalty": "Ge bith cò nach smaoinich air freagairt no a nì ath-aithris, crìochnaichidh e an deoch aige."
 }

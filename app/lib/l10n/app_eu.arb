@@ -590,5 +590,6 @@
   "everyoneWins": "Denek irabazten dute!",
   "boardModeNormal": "Arrunta",
   "boardModeWithAlcohol": "Alkoholarekin",
-  "versusTextBoardMatch": "---- eta ---- elkarren aurka lehiatuko dira **** jokoan"
+  "versusTextBoardMatch": "---- eta ---- elkarren aurka lehiatuko dira **** jokoan",
+  "frikiQuestionPenalty": "Erantzunik bururatzen ez zaionak edo erantzun bat errepikatzen duenak bere edaria amaitu behar du."
 }

@@ -557,8 +557,6 @@
   "achievementDescription_easter_eggs": "Нуугдсан баярын долоон өндгийг бүгдийг ол.",
   "achievementEasterEgg": "Нуугдсан баярын өндөг",
   "supportLicenses": "Wombo Combo-ийн тухай",
-  "frikiQuestionPenalty_mn_CN": "ᠮᠡᠳᠡᠬᠭᠦᠢ ᠡᠰᠸᠡᠯ ᠳᠠᠸᠼᠠᠨ ᠬᠦᠨ ᠤᠨᠳᠠᠠᠭᠠᠠ ᠳᠤᠤᠰᠭᠠᠨᠠ",
-  "frikiQuestionPenalty_mn_MN": "Мэдэхгүй эсвэл давтсан хүн ундаагаа дуусгана",
   "drinkingRules": "Архи уух дүрэм",
   "losingTeamDrinks": "Хожигдсон баг ууна",
   "achievementTitle_minigame_explorer": "Бичил тоглоом судлаач",
@@ -591,5 +589,6 @@
   "everyoneWins": "Бүгд хожно!",
   "boardModeNormal": "Энгийн",
   "boardModeWithAlcohol": "Согтууруулах ундаатай",
-  "versusTextBoardMatch": "---- болон ---- **** тоглоомд өрсөлдөнө"
+  "versusTextBoardMatch": "---- болон ---- **** тоглоомд өрсөлдөнө",
+  "frikiQuestionPenalty": "Мэдэхгүй эсвэл давтсан хүн ундаагаа дуусгана"
 }

@@ -39,5 +39,6 @@
   "everyoneWins": "¡Todos ganan!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "Con alcohol",
-  "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
+  "versusTextBoardMatch": "---- y ---- se enfrentan en ****",
+  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
 }

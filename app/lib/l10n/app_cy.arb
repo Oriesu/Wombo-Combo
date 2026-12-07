@@ -584,5 +584,6 @@
   "everyoneWins": "Mae pawb yn ennill!",
   "boardModeNormal": "Arferol",
   "boardModeWithAlcohol": "Gydag alcohol",
-  "versusTextBoardMatch": "Mae ---- a ---- yn cystadlu yn ****"
+  "versusTextBoardMatch": "Mae ---- a ---- yn cystadlu yn ****",
+  "frikiQuestionPenalty": "Mae pwy bynnag na all feddwl am ateb neu sy’n ailadrodd un yn gorffen ei ddiod."
 }

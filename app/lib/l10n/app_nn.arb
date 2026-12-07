@@ -584,5 +584,6 @@
   "everyoneWins": "Alle vinn!",
   "boardModeNormal": "Vanleg",
   "boardModeWithAlcohol": "Med alkohol",
-  "versusTextBoardMatch": "---- og ---- møtest til duell i ****"
+  "versusTextBoardMatch": "---- og ---- møtest til duell i ****",
+  "frikiQuestionPenalty": "Den som ikkje kjem på noko eller gjentek eit svar, drikk opp drikka si."
 }

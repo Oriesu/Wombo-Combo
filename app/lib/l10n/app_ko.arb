@@ -560,9 +560,6 @@
   "supportLicenses": "Wombo Combo 정보",
   "drinkingRules": "음주 규칙",
   "losingTeamDrinks": "진 팀이 마셔요",
-  "frikiQuestionPenalty_ko_CN": "생각이 안 나거나 이미 나온 걸 말하면 잔을 비워",
-  "frikiQuestionPenalty_ko_KP": "생각이 안 나거나 이미 나온 걸 말하면 잔을 비워",
-  "frikiQuestionPenalty_ko_KR": "생각이 안 나거나 이미 나온 걸 말하면 자기 잔을 비워",
   "achievementTitle_minigame_explorer": "미니게임 탐험가",
   "achievementDescription_minigame_explorer": "갤러리에서 미니게임 13종을 모두 플레이하세요.",
   "achievementTitle_impostor_role_master": "모든 역할의 달인",
@@ -593,5 +590,6 @@
   "everyoneWins": "모두 승리!",
   "boardModeNormal": "일반",
   "boardModeWithAlcohol": "음주 모드",
-  "versusTextBoardMatch": "----와 ----가 ****에서 대결합니다"
+  "versusTextBoardMatch": "----와 ----가 ****에서 대결합니다",
+  "frikiQuestionPenalty": "생각이 안 나거나 이미 나온 걸 말하면 자기 잔을 비워"
 }

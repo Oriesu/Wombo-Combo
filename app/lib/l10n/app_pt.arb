@@ -560,9 +560,6 @@
   "supportLicenses": "Sobre Wombo Combo",
   "drinkingRules": "Regras de consumo de álcool",
   "losingTeamDrinks": "A equipa que perde bebe",
-  "frikiQuestionPenalty_pt_AFRICA": "Quem não souber ou repetir acaba o copo",
-  "frikiQuestionPenalty_pt_PT": "Quem não souber ou repetir acaba o copo",
-  "frikiQuestionPenalty_pt_TL": "Quem não souber ou repetir acaba o copo",
   "achievementTitle_minigame_explorer": "Explorador de minijogos",
   "achievementDescription_minigame_explorer": "Joga aos 13 minijogos a partir da galeria.",
   "achievementTitle_impostor_role_master": "Mestre de todos os papéis",
@@ -593,5 +590,6 @@
   "everyoneWins": "Todos ganham!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "Com álcool",
-  "versusTextBoardMatch": "---- e ---- defrontam-se em ****"
+  "versusTextBoardMatch": "---- e ---- defrontam-se em ****",
+  "frikiQuestionPenalty": "Quem não souber ou repetir acaba o copo"
 }

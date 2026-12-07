@@ -556,5 +556,6 @@
   "everyoneWins": "Svi pobeđuju!",
   "boardModeNormal": "Normalno",
   "boardModeWithAlcohol": "Sa alkoholom",
-  "versusTextBoardMatch": "---- i ---- se nadmeću u igri ****"
+  "versusTextBoardMatch": "---- i ---- se nadmeću u igri ****",
+  "frikiQuestionPenalty": "Ko ne zna dalje ili ponovi nešto, ispija čašu"
 }

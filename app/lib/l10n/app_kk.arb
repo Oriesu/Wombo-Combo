@@ -557,8 +557,6 @@
   "achievementDescription_easter_eggs": "Жасырылған жеті Пасха жұмыртқасын тап.",
   "achievementEasterEgg": "Жасырылған Пасха жұмыртқасы",
   "supportLicenses": "Wombo Combo туралы",
-  "frikiQuestionPenalty_kk_KZ": "Білмей қалған немесе қайталаған адам өз сусынын тауысады",
-  "frikiQuestionPenalty_kk_MN": "بئلمەي قالغان نەمەسە قايتالاغان ادام ٶز سۋسىنىن تاۋىسادى",
   "drinkingRules": "Ішімдік ішу ережелері",
   "losingTeamDrinks": "Жеңілген команда ішеді",
   "achievementTitle_minigame_explorer": "Шағын ойындар зерттеушісі",
@@ -591,5 +589,6 @@
   "everyoneWins": "Барлығы жеңеді!",
   "boardModeNormal": "Қалыпты",
   "boardModeWithAlcohol": "Алкогольмен",
-  "versusTextBoardMatch": "---- мен ---- **** ойынында жарысады"
+  "versusTextBoardMatch": "---- мен ---- **** ойынында жарысады",
+  "frikiQuestionPenalty": "Білмей қалған немесе қайталаған адам өз сусынын тауысады"
 }

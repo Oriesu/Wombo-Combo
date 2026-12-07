@@ -557,8 +557,6 @@
   "achievementDescription_easter_eggs": "Gizlenen ýedi Pasha ýumurtgasynyň ählisini tap.",
   "achievementEasterEgg": "Gizlenen Pasha ýumurtgasy",
   "supportLicenses": "Wombo Combo barada",
-  "frikiQuestionPenalty_tk_AF": "بیلمېدیک یا-دا گایتالان ادام ستاکانىنى گۇتارسىن",
-  "frikiQuestionPenalty_tk_TM": "Bilmedik ýa-da gaýtalap aýdan adam stakanyny gutarsyn",
   "drinkingRules": "Spirtli içgi içmegiň düzgünleri",
   "losingTeamDrinks": "Utulan topar içýär",
   "manageTeam": "Topary dolandyrmak",
@@ -585,5 +583,6 @@
   "everyoneWins": "Hemmeler ýeňýär!",
   "boardModeNormal": "Adaty",
   "boardModeWithAlcohol": "Alkogolly",
-  "versusTextBoardMatch": "---- we ---- **** oýnunda bäsleşýärler"
+  "versusTextBoardMatch": "---- we ---- **** oýnunda bäsleşýärler",
+  "frikiQuestionPenalty": "Bilmedik ýa-da gaýtalap aýdan adam stakanyny gutarsyn"
 }

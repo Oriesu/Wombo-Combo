@@ -560,9 +560,6 @@
   "supportLicenses": "Over Wombo Combo",
   "drinkingRules": "Drinkregels",
   "losingTeamDrinks": "Het verliezende team drinkt",
-  "frikiQuestionPenalty_nl_CARIBE": "Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg",
-  "frikiQuestionPenalty_nl_NL_BE": "Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg",
-  "frikiQuestionPenalty_nl_SR": "Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg",
   "achievementTitle_minigame_explorer": "Minigameverkenner",
   "achievementDescription_minigame_explorer": "Speel alle 13 minigames vanuit de galerij.",
   "achievementTitle_impostor_role_master": "Meester van alle rollen",
@@ -593,5 +590,6 @@
   "everyoneWins": "Iedereen wint!",
   "boardModeNormal": "Normaal",
   "boardModeWithAlcohol": "Met alcohol",
-  "versusTextBoardMatch": "---- en ---- nemen het tegen elkaar op in ****"
+  "versusTextBoardMatch": "---- en ---- nemen het tegen elkaar op in ****",
+  "frikiQuestionPenalty": "Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg"
 }

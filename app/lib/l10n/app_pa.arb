@@ -558,8 +558,6 @@
   "achievementDescription_easter_eggs": "ਲੁਕਾਏ ਹੋਏ ਈਸਟਰ ਦੇ ਸੱਤੇ ਅੰਡੇ ਲੱਭੋ।",
   "achievementEasterEgg": "ਲੁਕਾਇਆ ਹੋਇਆ ਈਸਟਰ ਦਾ ਅੰਡਾ",
   "supportLicenses": "Wombo Combo ਬਾਰੇ",
-  "frikiQuestionPenalty_pa_IN": "ਜੋ ਨਵਾਂ ਨਾ ਦੱਸ ਸਕੇ ਜਾਂ ਦੁਹਰਾ ਦੇਵੇ, ਆਪਣਾ ਗਲਾਸ ਖਤਮ ਕਰੇ",
-  "frikiQuestionPenalty_pa_PK": "جو نواں نہ دس سکے یا دہرا دیوے، اپنا گلاس ختم کرے",
   "drinkingRules": "ਸ਼ਰਾਬ ਪੀਣ ਦੇ ਨਿਯਮ",
   "losingTeamDrinks": "ਹਾਰਨ ਵਾਲੀ ਟੀਮ ਪੀਂਦੀ ਹੈ",
   "achievementTitle_filthy_rich": "ਬੇਹੱਦ ਅਮੀਰ",
@@ -588,5 +586,6 @@
   "everyoneWins": "ਸਾਰੇ ਜਿੱਤਦੇ ਹਨ!",
   "boardModeNormal": "ਆਮ",
   "boardModeWithAlcohol": "ਸ਼ਰਾਬ ਨਾਲ",
-  "versusTextBoardMatch": "---- ਅਤੇ ---- **** ਵਿੱਚ ਇੱਕ ਦੂਜੇ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਨਗੇ"
+  "versusTextBoardMatch": "---- ਅਤੇ ---- **** ਵਿੱਚ ਇੱਕ ਦੂਜੇ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਨਗੇ",
+  "frikiQuestionPenalty": "ਜੋ ਨਵਾਂ ਨਾ ਦੱਸ ਸਕੇ ਜਾਂ ਦੁਹਰਾ ਦੇਵੇ, ਆਪਣਾ ਗਲਾਸ ਖਤਮ ਕਰੇ"
 }

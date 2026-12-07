@@ -34,16 +34,20 @@ Arbs loadArbs(Directory root, String project) {
     final row = (jsonDecode(file.readAsStringSync()) as Map).cast<String, Object?>();
     final declared = row['@@locale'];
     if (declared is String && declared.replaceAll('-', '_') != locale) throw StateError('Locale mismatch: $project/$name');
+    if (row.keys.any((key) => key.startsWith('${frikiPenaltyKey}_') || key.startsWith('@${frikiPenaltyKey}_'))) {
+      throw StateError('Locale-suffixed Friki Questions key in $name');
+    }
     result[locale] = row;
   }
   if (!result.containsKey('en')) throw StateError('Missing English ARB: $project');
   return result;
 }
 
-bool isPenaltyKey(String key) => key == frikiPenaltyKey || key.startsWith('${frikiPenaltyKey}_');
-
-Map<String, Object?> texts(Map<String, Object?> arb) =>
-    Map.fromEntries(arb.entries.where((entry) => !entry.key.startsWith('@') && !isPenaltyKey(entry.key)));
+Map<String, Object?> texts(Map<String, Object?> arb) => {
+  for (final entry in arb.entries)
+    if (!entry.key.startsWith('@') && entry.key != frikiPenaltyKey) entry.key: entry.value,
+  if (arb.containsKey(frikiPenaltyKey)) frikiPenaltyKey: arb[frikiPenaltyKey]
+};
 
 bool isCountPlural(String value) => RegExp(r'^\{\s*count\s*,\s*plural\s*,').hasMatch(value);
 
@@ -265,20 +269,56 @@ Map<String, Object?> mirrorArb(Map<String, Object?> source, Map<String, Object?>
   return result;
 }
 
-// Game-content locales are cultural catalog identifiers, not necessarily
-// supported interface locale tags. Keep them out of the UI locale layout.
-Map<String, String> loadFrikiQuestionPenalties(Arbs arbs) {
-  final values = <String, String>{};
-  for (final arb in arbs.entries) {
-    for (final entry in arb.value.entries.where((entry) => isPenaltyKey(entry.key))) {
-      final defaultLocale = arb.key == 'en' ? 'en_world' : arb.key;
-      final locale = entry.key == frikiPenaltyKey ? defaultLocale : entry.key.substring(frikiPenaltyKey.length + 1);
-      final value = entry.value;
-      if (value is! String || value.trim().isEmpty || locale.isEmpty) throw StateError('Invalid Friki Questions label: $locale');
-      if (values.containsKey(locale)) throw StateError('Duplicate Friki Questions label: $locale');
-      values[locale] = value;
+// Cultural catalog identifiers are not necessarily UI locale tags. A
+// catalog-only ARB contains the same key as the canonical UI ARBs.
+Map<String, String> loadFrikiQuestionPenalties(Directory root, Arbs arbs) {
+  final folder = Directory.fromUri(root.uri.resolve('app/lib/l10n/catalog_labels/'));
+  final catalogLabels = <String, String>{};
+  if (folder.existsSync()) {
+    for (final file in folder.listSync().whereType<File>()) {
+      final name = file.uri.pathSegments.last;
+      if (!name.endsWith('.arb')) continue;
+      if (!RegExp(r'^app_.+\.arb$').hasMatch(name)) throw StateError('Invalid catalog label ARB: $name');
+      final locale = name.substring(4, name.length - 4);
+      final row = (jsonDecode(file.readAsStringSync()) as Map).cast<String, Object?>();
+      final value = row[frikiPenaltyKey];
+      if (row['@@locale'] != locale || row.length != 2 || value is! String || value.trim().isEmpty) {
+        throw StateError('Invalid Friki Questions catalog label: $locale');
+      }
+      if (catalogLabels.containsKey(locale)) throw StateError('Duplicate catalog label: $locale');
+      catalogLabels[locale] = value;
     }
   }
+
+  Set<String> catalogLocales(String platform) {
+    final folder = Directory.fromUri(root.uri.resolve('app/assets/$platform/i18n/'));
+    return {
+      for (final file in folder.listSync().whereType<File>())
+        if (RegExp(r'^game_data_.+\.json$').hasMatch(file.uri.pathSegments.last))
+          file.uri.pathSegments.last.substring(10, file.uri.pathSegments.last.length - 5)
+    };
+  }
+
+  final ios = catalogLocales('ios');
+  final nonIos = catalogLocales('non_ios');
+  if (ios.isEmpty || ios.difference(nonIos).isNotEmpty || nonIos.difference(ios).isNotEmpty) {
+    throw StateError('Game-content locale sets differ or are empty');
+  }
+  final values = <String, String>{};
+  for (final locale in ios) {
+    final uiTag = locale == 'en_world' ? 'en' : locale;
+    Object? value = catalogLabels.remove(locale);
+    if (value == null && arbs.containsKey(uiTag)) {
+      for (final tag in fallbackKeys(uiTag)) {
+        if (tag == 'en' && uiTag.split('_').first != 'en') continue;
+        value = arbs[tag]?[frikiPenaltyKey];
+        if (value != null) break;
+      }
+    }
+    if (value is! String || value.trim().isEmpty) throw StateError('Missing Friki Questions label: $locale');
+    values[locale] = value;
+  }
+  if (catalogLabels.isNotEmpty) throw StateError('Labels without a game catalog: ${catalogLabels.keys.join(', ')}');
   return values;
 }
 
@@ -298,7 +338,7 @@ String renderFrikiQuestionPenalties(Map<String, String> values) {
 Map<String, String> planFiles(Directory root, Arbs arbs, Map<String, Object?> layout, {bool validate = false}) {
   final (base, overrides) = buildCatalogs(arbs, layout);
   final tags = stringList(layout['localeTags']);
-  final penalties = loadFrikiQuestionPenalties(arbs);
+  final penalties = loadFrikiQuestionPenalties(root, arbs);
   final source = renderData(base, overrides, tags, penalties);
   if (validate) verifyRendered(source, base, overrides, tags, penalties);
   return {'app/lib/l10n/$baseName': source};

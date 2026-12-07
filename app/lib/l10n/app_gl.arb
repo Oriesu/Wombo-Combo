@@ -590,5 +590,6 @@
   "everyoneWins": "Todo o mundo gaña!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "Con alcohol",
-  "versusTextBoardMatch": "---- e ---- enfróntanse en ****"
+  "versusTextBoardMatch": "---- e ---- enfróntanse en ****",
+  "frikiQuestionPenalty": "Quen non saiba que dicir ou repita unha resposta remata a súa bebida."
 }

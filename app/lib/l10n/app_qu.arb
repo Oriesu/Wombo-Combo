@@ -561,5 +561,6 @@
   "everyoneWins": "Llapanmi atipanku!",
   "boardModeNormal": "Sapa kuti",
   "boardModeWithAlcohol": "Alcoholwan",
-  "versusTextBoardMatch": "---- hinallataq ---- **** pukllaypi atipanakunku"
+  "versusTextBoardMatch": "---- hinallataq ---- **** pukllaypi atipanakunku",
+  "frikiQuestionPenalty": "Mana musuq kutichiyta yuyariq utaq kutichiyta kutipaqqa upyananta tukuchun."
 }

@@ -584,5 +584,6 @@
   "everyoneWins": "Bíonn an bua ag gach duine!",
   "boardModeNormal": "Gnáth",
   "boardModeWithAlcohol": "Le halcól",
-  "versusTextBoardMatch": "Téann ---- agus ---- in iomaíocht in ****"
+  "versusTextBoardMatch": "Téann ---- agus ---- in iomaíocht in ****",
+  "frikiQuestionPenalty": "An té nach féidir leis freagra a thabhairt nó a dhéanann freagra a athrá, ólann sé a dheoch go deireadh."
 }

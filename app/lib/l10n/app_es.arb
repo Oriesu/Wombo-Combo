@@ -577,12 +577,6 @@
   "supportLicenses": "Sobre Wombo Combo",
   "drinkingRules": "Reglas de beber",
   "losingTeamDrinks": "El equipo perdedor bebe",
-  "frikiQuestionPenalty_es_ANDINO": "Quien no sepa o repita, se acaba el vaso",
-  "frikiQuestionPenalty_es_CARIBE": "Quien no sepa o repita, se acaba el vaso",
-  "frikiQuestionPenalty_es_CENTROAMERICA": "Quien no sepa o repita, se acaba el trago",
-  "frikiQuestionPenalty_es_GQ": "Quien no sepa o repita termina su bebida",
-  "frikiQuestionPenalty_es_NORANDINO": "Quien no sepa o repita, se acaba el vaso",
-  "frikiQuestionPenalty_es_RIOPLATENSE": "Quien no sepa o repita, se acaba el trago",
   "achievementTitle_minigame_explorer": "Explorador de minijuegos",
   "achievementDescription_minigame_explorer": "Juega a los 13 minijuegos desde la galería de minijuegos.",
   "achievementTitle_impostor_role_master": "Maestro de todos los roles",
@@ -634,5 +628,6 @@
     }
   },
   "christmasGoodTeam": "Niños buenos",
-  "christmasNaughtyTeam": "Niños malos"
+  "christmasNaughtyTeam": "Niños malos",
+  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el vaso"
 }

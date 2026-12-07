@@ -583,5 +583,6 @@
   "everyoneWins": "Kabeh menang!",
   "boardModeNormal": "Biasa",
   "boardModeWithAlcohol": "Kanthi alkohol",
-  "versusTextBoardMatch": "---- lan ---- tandhing ing ****"
+  "versusTextBoardMatch": "---- lan ---- tandhing ing ****",
+  "frikiQuestionPenalty": "Sapa sing ora bisa mikir wangsulan utawa mbaleni wangsulan, kudu ngentekake ombene."
 }

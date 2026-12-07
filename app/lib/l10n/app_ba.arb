@@ -576,5 +576,6 @@
   "everyoneWins": "Бөтәһе лә еңә!",
   "boardModeNormal": "Ғәҙәти",
   "boardModeWithAlcohol": "Алкоголь менән",
-  "versusTextBoardMatch": "---- һәм ---- **** уйынында ярышалар"
+  "versusTextBoardMatch": "---- һәм ---- **** уйынында ярышалар",
+  "frikiQuestionPenalty": "Яуап таба алмаған йәки ҡабатлаған кеше үҙ эсемлеген эсеп бөтөрә."
 }

@@ -560,19 +560,6 @@
   "supportLicenses": "À propos de Wombo Combo",
   "drinkingRules": "Règles de consommation d’alcool",
   "losingTeamDrinks": "L’équipe perdante boit",
-  "frikiQuestionPenalty_fr_ANTILLES": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_CENTRAL_AFRICA": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_DJ": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_EUROPE": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_GF": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_GREAT_LAKES": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_KM_YT": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_MAGHREB": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_MELANESIA": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_MG": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_MU_RE_SC": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_POLYNESIA": "La personne qui sèche ou répète une réponse finit son verre",
-  "frikiQuestionPenalty_fr_WEST_AFRICA": "La personne qui sèche ou répète une réponse finit son verre",
   "achievementTitle_minigame_explorer": "Explorateur de mini-jeux",
   "achievementDescription_minigame_explorer": "Joue aux 13 mini-jeux depuis la galerie.",
   "achievementTitle_impostor_role_master": "Maître de tous les rôles",
@@ -603,5 +590,6 @@
   "everyoneWins": "Tout le monde gagne !",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "Avec alcool",
-  "versusTextBoardMatch": "---- et ---- s’affrontent dans ****"
+  "versusTextBoardMatch": "---- et ---- s’affrontent dans ****",
+  "frikiQuestionPenalty": "La personne qui sèche ou répète une réponse finit son verre"
 }
