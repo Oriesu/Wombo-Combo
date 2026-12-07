@@ -4,7 +4,7 @@ import '../common/event_theme.dart';
 
 abstract final class RewardShop {
   static const manual = 'manualIcons', wheel = 'fortuneWheel', links = 'linkedPlayers';
-  static const starters = ['ice', 'glass', 'soda', 'wine-bottle', 'phone'];
+  static const starters = ['ice', 'dart', 'soda', 'billiards', 'phone'];
   static const drinks = [
     'aguardiente', 'amaretto-sour', 'anis', 'cerveza-negra', 'champagne',
     'conac',

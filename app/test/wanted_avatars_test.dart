@@ -20,6 +20,9 @@ void main() {
     await tester.tap(find.widgetWithText(ElevatedButton, VersusText.of(frame).value('start')));
     await tester.pump();
     await tester.pump();
+    expect(RewardShop.starters, ['ice', 'dart', 'soda', 'billiards', 'phone']);
+    expect(RewardShop.price('glass'), 15);
+    expect(RewardShop.price('wine-bottle'), 15);
     final allowed = [...RewardShop.starters, 'gift'].map(RewardShop.image).toSet();
     final avatars = tester.widgetList<Image>(find.byType(Image)).map((image) => image.image)
         .whereType<AssetImage>().map((asset) => asset.assetName).where((path) => path.startsWith('assets/players/')).toList();

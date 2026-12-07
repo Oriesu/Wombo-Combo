@@ -1,6 +1,6 @@
 # Game modes and rules
 
-Wombo Combo is a shared-device party game. Manage players and select a mode on the initial screen. The implementation in each application's lib/screens/ is authoritative for detailed rules.
+Wombo Combo is a shared-device party game. Manage players and select a mode on the initial screen. The grid pairs Impostor with Truth or Dare, Never Have I Ever with Most Likely, 3, 2, 1...! with Team Challenges, Horse Race with Terrible Decisions, and Versus with Drinking Roulette. Wombo Combo occupies the final full-width row. The implementation in each application's lib/screens/ is authoritative for detailed rules.
 
 Registered player names display their assigned avatars in the player and team managers, Roulette roster and results, Fortune Wheel sectors and results, turn and handoff indicators, and Versus. Names drawn into catalog prompts also display their respective avatars. Roulette wraps its roster to the available screen width and indicates betting activity with color.
 

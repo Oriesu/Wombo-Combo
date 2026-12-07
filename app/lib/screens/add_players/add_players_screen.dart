@@ -344,16 +344,16 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
       final inset = viewportWidth * LayoutMetrics.gridInset;
 
       final games = [
+        ('impostor', context.l10n.gameImpostor, 'impostor'),
+        ('truth_or_dare_icon', context.l10n.gameTruthDare, 'verdad-reto'),
         ('no_way', context.l10n.gameYoNunca, 'yo-nunca'),
         ('thinking', context.l10n.gameMostLikely, 'quien-mas-probable'),
-        ('ballot_box', context.l10n.gameTerribleDecisions, 'terribles-decisiones'),
-        ('truth_or_dare_icon', context.l10n.gameTruthDare, 'verdad-reto'),
         ('123_icon', context.l10n.game321Drink, '123'),
-        ('casino-roulette', context.l10n.gameDrinkRoulette, 'ruleta'),
-        ('horse_race_icon', context.l10n.gameHorseRace, 'caballos'),
         ('teams_vs_icon', context.l10n.teams, 'equipos'),
+        ('horse_race_icon', context.l10n.gameHorseRace, 'caballos'),
+        ('ballot_box', context.l10n.gameTerribleDecisions, 'terribles-decisiones'),
         ('versus', context.l10n.versusText('versus'), 'versus'),
-        ('impostor', context.l10n.gameImpostor, 'impostor'),
+        ('casino-roulette', context.l10n.gameDrinkRoulette, 'ruleta'),
         ('spiral', context.l10n.gameWomboCombo, 'wombo-combo')
       ];
 
