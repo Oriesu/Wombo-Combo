@@ -583,5 +583,6 @@
   "christmasNaughtyTeam": "Stubborn pikin dem",
   "everyoneWins": "Everybody win!",
   "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "With alcohol"
+  "boardModeWithAlcohol": "With alcohol",
+  "versusTextBoardMatch": "---- and ---- go compete for ****"
 }

@@ -6,5 +6,6 @@
   "losingTeamDrinks": "Het verliezende team drinkt",
   "everyoneWins": "Iedereen wint!",
   "boardModeNormal": "Normaal",
-  "boardModeWithAlcohol": "Met alcohol"
+  "boardModeWithAlcohol": "Met alcohol",
+  "versusTextBoardMatch": "---- en ---- nemen het tegen elkaar op in ****"
 }

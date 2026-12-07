@@ -591,5 +591,6 @@
   "christmasNaughtyTeam": "淘气孩子",
   "everyoneWins": "所有人都赢了！",
   "boardModeNormal": "普通",
-  "boardModeWithAlcohol": "饮酒模式"
+  "boardModeWithAlcohol": "饮酒模式",
+  "versusTextBoardMatch": "---- 和 ---- 将在 **** 中展开对决"
 }

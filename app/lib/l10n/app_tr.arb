@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Yaramaz çocuklar",
   "everyoneWins": "Herkes kazanır!",
   "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Alkollü"
+  "boardModeWithAlcohol": "Alkollü",
+  "versusTextBoardMatch": "---- ve ---- **** oyununda karşı karşıya geliyor"
 }

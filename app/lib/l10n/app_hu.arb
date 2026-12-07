@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Rossz gyerekek",
   "everyoneWins": "Mindenki nyer!",
   "boardModeNormal": "Normál",
-  "boardModeWithAlcohol": "Alkohollal"
+  "boardModeWithAlcohol": "Alkohollal",
+  "versusTextBoardMatch": "---- és ---- összecsapnak ebben a játékban: ****"
 }

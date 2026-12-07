@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Niegrzeczne dzieci",
   "everyoneWins": "Wszyscy wygrywają!",
   "boardModeNormal": "Normalny",
-  "boardModeWithAlcohol": "Z alkoholem"
+  "boardModeWithAlcohol": "Z alkoholem",
+  "versusTextBoardMatch": "---- i ---- zmierzą się w grze ****"
 }

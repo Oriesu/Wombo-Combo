@@ -591,5 +591,6 @@
   "christmasNaughtyTeam": "بچه‌های شیطان",
   "everyoneWins": "همه برنده می‌شوند!",
   "boardModeNormal": "عادی",
-  "boardModeWithAlcohol": "با الکل"
+  "boardModeWithAlcohol": "با الکل",
+  "versusTextBoardMatch": "---- و ---- در **** با هم رقابت می‌کنند"
 }

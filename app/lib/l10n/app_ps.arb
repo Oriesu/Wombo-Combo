@@ -584,5 +584,6 @@
   "christmasNaughtyTeam": "شوخ ماشومان",
   "everyoneWins": "ټول ګټي!",
   "boardModeNormal": "عادي",
-  "boardModeWithAlcohol": "له الکولو سره"
+  "boardModeWithAlcohol": "له الکولو سره",
+  "versusTextBoardMatch": "---- او ---- په **** کې له یو بل سره سیالي کوي"
 }

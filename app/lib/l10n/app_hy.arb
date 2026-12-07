@@ -589,5 +589,6 @@
   "christmasNaughtyTeam": "Չարաճճի երեխաներ",
   "everyoneWins": "Բոլորը հաղթում են!",
   "boardModeNormal": "Սովորական",
-  "boardModeWithAlcohol": "Ալկոհոլով"
+  "boardModeWithAlcohol": "Ալկոհոլով",
+  "versusTextBoardMatch": "---- և ---- մրցում են **** խաղում"
 }

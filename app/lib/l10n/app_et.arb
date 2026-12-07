@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Pahad lapsed",
   "everyoneWins": "Kõik võidavad!",
   "boardModeNormal": "Tavaline",
-  "boardModeWithAlcohol": "Alkoholiga"
+  "boardModeWithAlcohol": "Alkoholiga",
+  "versusTextBoardMatch": "---- ja ---- võistlevad mängus ****"
 }

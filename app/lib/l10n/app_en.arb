@@ -90,6 +90,7 @@
   "everyoneWins": "Everyone wins!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "With alcohol",
+  "versusTextBoardMatch": "---- and ---- face off in ****",
   "cellLabel": "Square:",
   "wait": "Wait...",
   "tapDiceToRoll": "Tap the die\nto roll",

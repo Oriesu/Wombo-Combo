@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Watoto watundu",
   "everyoneWins": "Kila mtu anashinda!",
   "boardModeNormal": "Kawaida",
-  "boardModeWithAlcohol": "Na pombe"
+  "boardModeWithAlcohol": "Na pombe",
+  "versusTextBoardMatch": "---- na ---- wanashindana katika ****"
 }

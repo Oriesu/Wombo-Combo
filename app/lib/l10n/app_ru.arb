@@ -592,5 +592,6 @@
   "christmasNaughtyTeam": "Непослушные дети",
   "everyoneWins": "Все выигрывают!",
   "boardModeNormal": "Обычный",
-  "boardModeWithAlcohol": "С алкоголем"
+  "boardModeWithAlcohol": "С алкоголем",
+  "versusTextBoardMatch": "---- и ---- сразятся в игре ****"
 }

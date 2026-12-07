@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "बदमास बच्चाहरू",
   "everyoneWins": "सबै जित्छन्!",
   "boardModeNormal": "सामान्य",
-  "boardModeWithAlcohol": "मदिरासहित"
+  "boardModeWithAlcohol": "मदिरासहित",
+  "versusTextBoardMatch": "---- र ---- **** खेलमा आमनेसामने हुन्छन्"
 }

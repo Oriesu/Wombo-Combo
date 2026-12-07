@@ -602,5 +602,6 @@
   "christmasNaughtyTeam": "Enfants turbulents",
   "everyoneWins": "Tout le monde gagne !",
   "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Avec alcool"
+  "boardModeWithAlcohol": "Avec alcool",
+  "versusTextBoardMatch": "---- et ---- s’affrontent dans ****"
 }

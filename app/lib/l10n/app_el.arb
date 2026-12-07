@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Άτακτα παιδιά",
   "everyoneWins": "Όλοι κερδίζουν!",
   "boardModeNormal": "Κανονικό",
-  "boardModeWithAlcohol": "Με αλκοόλ"
+  "boardModeWithAlcohol": "Με αλκοόλ",
+  "versusTextBoardMatch": "Ο/Η ---- και ο/η ---- αναμετρώνται στο ****"
 }

@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Tuhmat lapset",
   "everyoneWins": "Kaikki voittavat!",
   "boardModeNormal": "Normaali",
-  "boardModeWithAlcohol": "Alkoholilla"
+  "boardModeWithAlcohol": "Alkoholilla",
+  "versusTextBoardMatch": "---- ja ---- ottavat yhteen pelissä ****"
 }

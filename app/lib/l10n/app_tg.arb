@@ -583,5 +583,6 @@
   "christmasNaughtyTeam": "Кӯдакони шӯх",
   "everyoneWins": "Ҳама ғолиб мешаванд!",
   "boardModeNormal": "Муқаррарӣ",
-  "boardModeWithAlcohol": "Бо машрубот"
+  "boardModeWithAlcohol": "Бо машрубот",
+  "versusTextBoardMatch": "---- ва ---- дар бозии **** рақобат мекунанд"
 }

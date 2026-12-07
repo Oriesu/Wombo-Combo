@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Палави деца",
   "everyoneWins": "Сите победуваат!",
   "boardModeNormal": "Нормален",
-  "boardModeWithAlcohol": "Со алкохол"
+  "boardModeWithAlcohol": "Со алкохол",
+  "versusTextBoardMatch": "---- и ---- се натпреваруваат во ****"
 }

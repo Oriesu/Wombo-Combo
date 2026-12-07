@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "เด็กดื้อ",
   "everyoneWins": "ทุกคนชนะ!",
   "boardModeNormal": "ปกติ",
-  "boardModeWithAlcohol": "มีแอลกอฮอล์"
+  "boardModeWithAlcohol": "มีแอลกอฮอล์",
+  "versusTextBoardMatch": "---- และ ---- ดวลกันในเกม ****"
 }

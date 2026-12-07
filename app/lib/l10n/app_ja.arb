@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "悪い子たち",
   "everyoneWins": "全員勝ち！",
   "boardModeNormal": "通常",
-  "boardModeWithAlcohol": "飲酒あり"
+  "boardModeWithAlcohol": "飲酒あり",
+  "versusTextBoardMatch": "---- と ---- が **** で対決する"
 }

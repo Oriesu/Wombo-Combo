@@ -596,5 +596,6 @@
   "christmasNaughtyTeam": "الأطفال المشاغبون",
   "everyoneWins": "الجميع يفوز!",
   "boardModeNormal": "عادي",
-  "boardModeWithAlcohol": "مع الكحول"
+  "boardModeWithAlcohol": "مع الكحول",
+  "versusTextBoardMatch": "يتنافس ---- و---- في ****"
 }

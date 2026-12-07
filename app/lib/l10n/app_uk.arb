@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Неслухняні діти",
   "everyoneWins": "Усі перемагають!",
   "boardModeNormal": "Звичайний",
-  "boardModeWithAlcohol": "З алкоголем"
+  "boardModeWithAlcohol": "З алкоголем",
+  "versusTextBoardMatch": "---- і ---- змагаються у грі ****"
 }

@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Óþekk börn",
   "everyoneWins": "Allir vinna!",
   "boardModeNormal": "Venjulegt",
-  "boardModeWithAlcohol": "Með áfengi"
+  "boardModeWithAlcohol": "Með áfengi",
+  "versusTextBoardMatch": "---- og ---- keppa í ****"
 }

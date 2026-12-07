@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Fëmijët e prapë",
   "everyoneWins": "Të gjithë fitojnë!",
   "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Me alkool"
+  "boardModeWithAlcohol": "Me alkool",
+  "versusTextBoardMatch": "---- dhe ---- përballen në ****"
 }

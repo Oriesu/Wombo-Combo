@@ -7,5 +7,6 @@
   "losingTeamDrinks": "The losing team drinks",
   "everyoneWins": "Everyone wins!",
   "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "With alcohol"
+  "boardModeWithAlcohol": "With alcohol",
+  "versusTextBoardMatch": "---- and ---- face off in ****"
 }

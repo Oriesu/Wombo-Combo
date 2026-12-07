@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Išdykę vaikai",
   "everyoneWins": "Visi laimi!",
   "boardModeNormal": "Įprastas",
-  "boardModeWithAlcohol": "Su alkoholiu"
+  "boardModeWithAlcohol": "Su alkoholiu",
+  "versusTextBoardMatch": "---- ir ---- varžosi žaidime ****"
 }

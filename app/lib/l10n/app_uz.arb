@@ -585,5 +585,6 @@
   "christmasNaughtyTeam": "Sho‘x bolalar",
   "everyoneWins": "Hamma g‘alaba qozonadi!",
   "boardModeNormal": "Oddiy",
-  "boardModeWithAlcohol": "Alkogol bilan"
+  "boardModeWithAlcohol": "Alkogol bilan",
+  "versusTextBoardMatch": "---- va ---- **** o‘yinida bellashadi"
 }

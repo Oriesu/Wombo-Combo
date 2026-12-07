@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Anak nakal",
   "everyoneWins": "Semua menang!",
   "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Dengan alkohol"
+  "boardModeWithAlcohol": "Dengan alkohol",
+  "versusTextBoardMatch": "---- dan ---- berhadapan dalam ****"
 }

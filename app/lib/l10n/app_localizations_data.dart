@@ -557,7 +557,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Stout kinders",
     "everyoneWins": "Almal wen!",
     "boardModeNormal": "Normaal",
-    "boardModeWithAlcohol": "Met alkohol"
+    "boardModeWithAlcohol": "Met alkohol",
+    "versusTextBoardMatch": "---- en ---- pak mekaar in ****"
   },
   "ak": <String, Object>{
     "enterName": "Yɛsrɛ wo, kyerɛw din bi",
@@ -986,7 +987,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Mmofra asoɔden",
     "everyoneWins": "Obiara di nkonim!",
     "boardModeNormal": "Nea ɛtaa ba",
-    "boardModeWithAlcohol": "Ne nsa"
+    "boardModeWithAlcohol": "Ne nsa",
+    "versusTextBoardMatch": "---- ne ---- di akansie wɔ **** mu"
   },
   "am": <String, Object>{
     "enterName": "እባክዎ ስም ያስገቡ",
@@ -1398,7 +1400,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ተንኮለኛ ልጆች",
     "everyoneWins": "ሁሉም ያሸንፋሉ!",
     "boardModeNormal": "መደበኛ",
-    "boardModeWithAlcohol": "ከአልኮል ጋር"
+    "boardModeWithAlcohol": "ከአልኮል ጋር",
+    "versusTextBoardMatch": "---- እና ---- በ**** ይወዳደራሉ"
   },
   "ar": <String, Object>{
     "enterName": "يرجى إدخال اسم",
@@ -1854,7 +1857,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "الأطفال المشاغبون",
     "everyoneWins": "الجميع يفوز!",
     "boardModeNormal": "عادي",
-    "boardModeWithAlcohol": "مع الكحول"
+    "boardModeWithAlcohol": "مع الكحول",
+    "versusTextBoardMatch": "يتنافس ---- و---- في ****"
   },
   "as": <String, Object>{
     "enterName": "অনুগ্ৰহ কৰি এটা নাম লিখক",
@@ -2279,7 +2283,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "দুষ্ট ল’ৰা-ছোৱালী",
     "everyoneWins": "সকলোৱে জিকে!",
     "boardModeNormal": "সাধাৰণ",
-    "boardModeWithAlcohol": "মদৰ সৈতে"
+    "boardModeWithAlcohol": "মদৰ সৈতে",
+    "versusTextBoardMatch": "---- আৰু ---- এ ****-ত প্ৰতিযোগিতা কৰে"
   },
   "az": <String, Object>{
     "enterName": "Zəhmət olmasa, ad daxil et",
@@ -2708,7 +2713,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Dəcəl uşaqlar",
     "everyoneWins": "Hamı qalib gəlir!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Spirtli içki ilə"
+    "boardModeWithAlcohol": "Spirtli içki ilə",
+    "versusTextBoardMatch": "---- və ---- **** oyununda qarşılaşırlar"
   },
   "ba": <String, Object>{
     "enterName": "Зинһар, исем индерегеҙ",
@@ -3131,7 +3137,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Шаян балалар",
     "everyoneWins": "Бөтәһе лә еңә!",
     "boardModeNormal": "Ғәҙәти",
-    "boardModeWithAlcohol": "Алкоголь менән"
+    "boardModeWithAlcohol": "Алкоголь менән",
+    "versusTextBoardMatch": "---- һәм ---- **** уйынында ярышалар"
   },
   "be": <String, Object>{
     "enterName": "Калі ласка, увядзі імя",
@@ -3589,7 +3596,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Непаслухмяныя дзеці",
     "everyoneWins": "Усе перамагаюць!",
     "boardModeNormal": "Звычайны",
-    "boardModeWithAlcohol": "З алкаголем"
+    "boardModeWithAlcohol": "З алкаголем",
+    "versusTextBoardMatch": "---- і ---- спаборнічаюць у ****"
   },
   "bg": <String, Object>{
     "enterName": "Въведете име",
@@ -4029,7 +4037,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Непослушни деца",
     "everyoneWins": "Всички печелят!",
     "boardModeNormal": "Нормален",
-    "boardModeWithAlcohol": "С алкохол"
+    "boardModeWithAlcohol": "С алкохол",
+    "versusTextBoardMatch": "---- и ---- се изправят един срещу друг в ****"
   },
   "bn": <String, Object>{
     "enterName": "একটি নাম লিখুন",
@@ -4459,7 +4468,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "দুষ্টু বাচ্চারা",
     "everyoneWins": "সবাই জেতে!",
     "boardModeNormal": "সাধারণ",
-    "boardModeWithAlcohol": "অ্যালকোহলসহ"
+    "boardModeWithAlcohol": "অ্যালকোহলসহ",
+    "versusTextBoardMatch": "---- ও ---- **** খেলায় মুখোমুখি হবে"
   },
   "bs": <String, Object>{
     "enterName": "Unesite ime",
@@ -4892,7 +4902,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Nestašna djeca",
     "everyoneWins": "Svi pobjeđuju!",
     "boardModeNormal": "Normalno",
-    "boardModeWithAlcohol": "S alkoholom"
+    "boardModeWithAlcohol": "S alkoholom",
+    "versusTextBoardMatch": "---- i ---- se suočavaju u igri ****"
   },
   "ca": <String, Object>{
     "enterName": "Si us plau, introdueix un nom",
@@ -5311,7 +5322,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Nens dolents",
     "everyoneWins": "Tothom guanya!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Amb alcohol"
+    "boardModeWithAlcohol": "Amb alcohol",
+    "versusTextBoardMatch": "---- i ---- s'enfronten a ****"
   },
   "chr": <String, Object>{
     "impostorTextEliminatedPlayer": "ᏗᎦᏓᎴᏒ ᏗᏁᏟᏴᏍᏗ",
@@ -5667,7 +5679,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ᏗᏂᏲᏟ ᎤᏲ",
     "everyoneWins": "ᎾᏂᎥ ᎤᏂᏓᏂᎸᏨ!",
     "boardModeNormal": "ᎤᏠᏱ",
-    "boardModeWithAlcohol": "ᎠᎦᏗ ᎠᎴ"
+    "boardModeWithAlcohol": "ᎠᎦᏗ ᎠᎴ",
+    "versusTextBoardMatch": "---- ᎠᎴ ---- ᎠᏁᎶᏗᏍᎩ ****"
   },
   "cs": <String, Object>{
     "enterName": "Zadejte jméno",
@@ -6107,7 +6120,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Zlobivé děti",
     "everyoneWins": "Všichni vyhrávají!",
     "boardModeNormal": "Normální",
-    "boardModeWithAlcohol": "S alkoholem"
+    "boardModeWithAlcohol": "S alkoholem",
+    "versusTextBoardMatch": "---- a ---- se utkají ve hře ****"
   },
   "cv": <String, Object>{
     "enterName": "Тархасшӑн, ят кӗртӗр",
@@ -6530,7 +6544,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Шухӑ ачасем",
     "everyoneWins": "Пурте ҫӗнтереҫҫӗ!",
     "boardModeNormal": "Яланхи",
-    "boardModeWithAlcohol": "Алкогольпе"
+    "boardModeWithAlcohol": "Алкогольпе",
+    "versusTextBoardMatch": "---- тата ---- **** вăйăра ăмăртса выляççĕ"
   },
   "cy": <String, Object>{
     "enterName": "Rhowch enw",
@@ -6961,7 +6976,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Plant drwg",
     "everyoneWins": "Mae pawb yn ennill!",
     "boardModeNormal": "Arferol",
-    "boardModeWithAlcohol": "Gydag alcohol"
+    "boardModeWithAlcohol": "Gydag alcohol",
+    "versusTextBoardMatch": "Mae ---- a ---- yn cystadlu yn ****"
   },
   "da": <String, Object>{
     "enterName": "Indtast et navn",
@@ -7391,7 +7407,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Uartige børn",
     "everyoneWins": "Alle vinder!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Med alkohol"
+    "boardModeWithAlcohol": "Med alkohol",
+    "versusTextBoardMatch": "---- og ---- dyster i ****"
   },
   "de": <String, Object>{
     "enterName": "Bitte gib einen Namen ein",
@@ -7815,7 +7832,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Unartige Kinder",
     "everyoneWins": "Alle gewinnen!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Mit Alkohol"
+    "boardModeWithAlcohol": "Mit Alkohol",
+    "versusTextBoardMatch": "---- und ---- treten in **** gegeneinander an"
   },
   "de_CH": <String, Object>{
     "addNamesUnlockModes": "Füge Spieler hinzu, um weitere Modi, Herausforderungen und Fragen freizuschalten",
@@ -7826,7 +7844,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "losingTeamDrinks": "Das Verliererteam trinkt",
     "everyoneWins": "Alle gewinnen!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Mit Alkohol"
+    "boardModeWithAlcohol": "Mit Alkohol",
+    "versusTextBoardMatch": "---- und ---- treten in **** gegeneinander an"
   },
   "dsb": <String, Object>{
     "enterName": "Pšosym zapódajśo mě",
@@ -8242,7 +8261,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Njepósłušne źiśi",
     "everyoneWins": "Wšykne dobywaju!",
     "boardModeNormal": "Normalny",
-    "boardModeWithAlcohol": "Z alkoholom"
+    "boardModeWithAlcohol": "Z alkoholom",
+    "versusTextBoardMatch": "---- a ---- w **** pśeśiwo sebje grajotej"
   },
   "dz": <String, Object>{
     "enterName": "མིང་བཙུགས་གནང་།",
@@ -8681,7 +8701,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ཨ་ལུ་མ་རུངས་པ།",
     "everyoneWins": "ག་ར་རྒྱལ་ཁ་ཐོབ!",
     "boardModeNormal": "སྤྱིར་བཏང་",
-    "boardModeWithAlcohol": "ཆང་དང་བཅསཔ།"
+    "boardModeWithAlcohol": "ཆང་དང་བཅསཔ།",
+    "versusTextBoardMatch": "---- དང་ ---- གིས་ **** ནང་འགྲན་བསྡུར་འབདཝ་ཨིན།"
   },
   "el": <String, Object>{
     "enterName": "Εισαγάγετε ένα όνομα",
@@ -9123,7 +9144,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Άτακτα παιδιά",
     "everyoneWins": "Όλοι κερδίζουν!",
     "boardModeNormal": "Κανονικό",
-    "boardModeWithAlcohol": "Με αλκοόλ"
+    "boardModeWithAlcohol": "Με αλκοόλ",
+    "versusTextBoardMatch": "Ο/Η ---- και ο/η ---- αναμετρώνται στο ****"
   },
   "en": <String, Object>{
     "enterName": "Please enter a name",
@@ -9195,6 +9217,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "everyoneWins": "Everyone wins!",
     "boardModeNormal": "Normal",
     "boardModeWithAlcohol": "With alcohol",
+    "versusTextBoardMatch": "---- and ---- face off in ****",
     "cellLabel": "Square:",
     "wait": "Wait...",
     "tapDiceToRoll": "Tap the die\nto roll",
@@ -9586,7 +9609,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "losingTeamDrinks": "The losing team drinks",
     "everyoneWins": "Everyone wins!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "With alcohol"
+    "boardModeWithAlcohol": "With alcohol",
+    "versusTextBoardMatch": "---- and ---- face off in ****"
   },
   "en_CA": <String, Object>{
     "supportLicenses": "About Wombo Combo",
@@ -9594,7 +9618,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "losingTeamDrinks": "The losing team drinks",
     "everyoneWins": "Everyone wins!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "With alcohol"
+    "boardModeWithAlcohol": "With alcohol",
+    "versusTextBoardMatch": "---- and ---- face off in ****"
   },
   "en_GB": <String, Object>{
     "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
@@ -9617,7 +9642,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Naughty children",
     "everyoneWins": "Everyone wins!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "With alcohol"
+    "boardModeWithAlcohol": "With alcohol",
+    "versusTextBoardMatch": "---- and ---- face off in ****"
   },
   "es": <String, Object>{
     "enterName": "Por favor, ingresa un nombre",
@@ -9689,6 +9715,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "everyoneWins": "¡Todos ganan!",
     "boardModeNormal": "Normal",
     "boardModeWithAlcohol": "Con alcohol",
+    "versusTextBoardMatch": "---- y ---- se enfrentan en ****",
     "cellLabel": "Casilla:",
     "wait": "Espera...",
     "tapDiceToRoll": "Toca el dado\npara tirar",
@@ -10090,7 +10117,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "losingTeamDrinks": "El equipo perdedor bebe",
     "everyoneWins": "¡Todos ganan!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Con alcohol"
+    "boardModeWithAlcohol": "Con alcohol",
+    "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
   },
   "es_CL": <String, Object>{
     "supportLicenses": "Sobre Wombo Combo",
@@ -10098,7 +10126,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "losingTeamDrinks": "El equipo perdedor bebe",
     "everyoneWins": "¡Todos ganan!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Con alcohol"
+    "boardModeWithAlcohol": "Con alcohol",
+    "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
   },
   "es_CO": <String, Object>{
     "supportLicenses": "Sobre Wombo Combo",
@@ -10106,7 +10135,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "losingTeamDrinks": "El equipo perdedor bebe",
     "everyoneWins": "¡Todos ganan!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Con alcohol"
+    "boardModeWithAlcohol": "Con alcohol",
+    "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
   },
   "es_ES": <String, Object>{
     "addNamesHint": "Añadir nombres",
@@ -10117,7 +10147,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "losingTeamDrinks": "El equipo perdedor bebe",
     "everyoneWins": "¡Todos ganan!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Con alcohol"
+    "boardModeWithAlcohol": "Con alcohol",
+    "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
   },
   "es_MX": <String, Object>{
     "deck": "Baraja",
@@ -10127,7 +10158,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "losingTeamDrinks": "El equipo perdedor bebe",
     "everyoneWins": "¡Todos ganan!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Con alcohol"
+    "boardModeWithAlcohol": "Con alcohol",
+    "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
   },
   "es_US": <String, Object>{
     "supportLicenses": "Sobre Wombo Combo",
@@ -10135,7 +10167,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "losingTeamDrinks": "El equipo perdedor bebe",
     "everyoneWins": "¡Todos ganan!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Con alcohol"
+    "boardModeWithAlcohol": "Con alcohol",
+    "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
   },
   "et": <String, Object>{
     "enterName": "Palun sisesta nimi",
@@ -10566,7 +10599,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Pahad lapsed",
     "everyoneWins": "Kõik võidavad!",
     "boardModeNormal": "Tavaline",
-    "boardModeWithAlcohol": "Alkoholiga"
+    "boardModeWithAlcohol": "Alkoholiga",
+    "versusTextBoardMatch": "---- ja ---- võistlevad mängus ****"
   },
   "eu": <String, Object>{
     "enterName": "Idatzi izen bat, mesedez",
@@ -11000,7 +11034,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Haur bihurriak",
     "everyoneWins": "Denek irabazten dute!",
     "boardModeNormal": "Arrunta",
-    "boardModeWithAlcohol": "Alkoholarekin"
+    "boardModeWithAlcohol": "Alkoholarekin",
+    "versusTextBoardMatch": "---- eta ---- elkarren aurka lehiatuko dira **** jokoan"
   },
   "fa": <String, Object>{
     "enterName": "لطفاً یک اسم وارد کن",
@@ -11432,7 +11467,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "بچه‌های شیطان",
     "everyoneWins": "همه برنده می‌شوند!",
     "boardModeNormal": "عادی",
-    "boardModeWithAlcohol": "با الکل"
+    "boardModeWithAlcohol": "با الکل",
+    "versusTextBoardMatch": "---- و ---- در **** با هم رقابت می‌کنند"
   },
   "fi": <String, Object>{
     "enterName": "Syötä nimi",
@@ -11864,7 +11900,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Tuhmat lapset",
     "everyoneWins": "Kaikki voittavat!",
     "boardModeNormal": "Normaali",
-    "boardModeWithAlcohol": "Alkoholilla"
+    "boardModeWithAlcohol": "Alkoholilla",
+    "versusTextBoardMatch": "---- ja ---- ottavat yhteen pelissä ****"
   },
   "fil": <String, Object>{
     "enterName": "Maglagay ng pangalan",
@@ -12312,7 +12349,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Makukulit na bata",
     "everyoneWins": "Panalo ang lahat!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "May alak"
+    "boardModeWithAlcohol": "May alak",
+    "versusTextBoardMatch": "---- at ---- ay maghaharap sa ****"
   },
   "fo": <String, Object>{
     "enterName": "Skriva eitt navn",
@@ -12738,7 +12776,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Óskikkilig børn",
     "everyoneWins": "Øll vinna!",
     "boardModeNormal": "Vanligt",
-    "boardModeWithAlcohol": "Við alkoholi"
+    "boardModeWithAlcohol": "Við alkoholi",
+    "versusTextBoardMatch": "---- og ---- kappast í ****"
   },
   "fr": <String, Object>{
     "enterName": "Veuillez saisir un nom",
@@ -13162,7 +13201,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Enfants turbulents",
     "everyoneWins": "Tout le monde gagne !",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Avec alcool"
+    "boardModeWithAlcohol": "Avec alcool",
+    "versusTextBoardMatch": "---- et ---- s’affrontent dans ****"
   },
   "fr_CA": <String, Object>{
     "gameTruthDare": "Vérité ou Conséquence",
@@ -13186,7 +13226,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "losingTeamDrinks": "L’équipe perdante boit",
     "everyoneWins": "Tout le monde gagne !",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Avec alcool"
+    "boardModeWithAlcohol": "Avec alcool",
+    "versusTextBoardMatch": "---- et ---- s’affrontent dans ****"
   },
   "ga": <String, Object>{
     "enterName": "Cuir ainm isteach, le do thoil",
@@ -13616,7 +13657,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Páistí dána",
     "everyoneWins": "Bíonn an bua ag gach duine!",
     "boardModeNormal": "Gnáth",
-    "boardModeWithAlcohol": "Le halcól"
+    "boardModeWithAlcohol": "Le halcól",
+    "versusTextBoardMatch": "Téann ---- agus ---- in iomaíocht in ****"
   },
   "gd": <String, Object>{
     "enterName": "Cuir a-steach ainm",
@@ -14062,7 +14104,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Clann dhàna",
     "everyoneWins": "Tha a h-uile duine a’ buannachadh!",
     "boardModeNormal": "Àbhaisteach",
-    "boardModeWithAlcohol": "Le deoch-làidir"
+    "boardModeWithAlcohol": "Le deoch-làidir",
+    "versusTextBoardMatch": "Tha ---- agus ---- a' farpais ann an ****"
   },
   "gl": <String, Object>{
     "enterName": "Introduce un nome, por favor",
@@ -14492,7 +14535,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Nenos malos",
     "everyoneWins": "Todo o mundo gaña!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Con alcohol"
+    "boardModeWithAlcohol": "Con alcohol",
+    "versusTextBoardMatch": "---- e ---- enfróntanse en ****"
   },
   "gn": <String, Object>{
     "enterName": "Emoinge ehai peteĩ téra",
@@ -14920,7 +14964,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Mitã akãhatã",
     "everyoneWins": "Opavave ogana!",
     "boardModeNormal": "Jepivegua",
-    "boardModeWithAlcohol": "Alcohol reheve"
+    "boardModeWithAlcohol": "Alcohol reheve",
+    "versusTextBoardMatch": "---- ha ---- oñombohovái ****-pe"
   },
   "gu": <String, Object>{
     "enterName": "કૃપા કરીને નામ દાખલ કરો",
@@ -15347,7 +15392,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "તોફાની બાળકો",
     "everyoneWins": "બધા જીતે છે!",
     "boardModeNormal": "સામાન્ય",
-    "boardModeWithAlcohol": "દારૂ સાથે"
+    "boardModeWithAlcohol": "દારૂ સાથે",
+    "versusTextBoardMatch": "---- અને ---- ****માં એકબીજા સામે રમશે"
   },
   "ha": <String, Object>{
     "enterName": "Da fatan shigar da suna",
@@ -15774,7 +15820,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Yara masu fitina",
     "everyoneWins": "Kowa ya yi nasara!",
     "boardModeNormal": "Na yau da kullum",
-    "boardModeWithAlcohol": "Da barasa"
+    "boardModeWithAlcohol": "Da barasa",
+    "versusTextBoardMatch": "---- da ---- za su fafata a ****"
   },
   "he": <String, Object>{
     "enterName": "יש להזין שם",
@@ -16196,7 +16243,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ילדים שובבים",
     "everyoneWins": "כולם מנצחים!",
     "boardModeNormal": "רגיל",
-    "boardModeWithAlcohol": "עם אלכוהול"
+    "boardModeWithAlcohol": "עם אלכוהול",
+    "versusTextBoardMatch": "---- ו---- מתחרים זה בזה ב־****"
   },
   "hi": <String, Object>{
     "enterName": "कृपया एक नाम दर्ज करें",
@@ -16628,7 +16676,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "शरारती बच्चे",
     "everyoneWins": "सब जीतते हैं!",
     "boardModeNormal": "सामान्य",
-    "boardModeWithAlcohol": "शराब के साथ"
+    "boardModeWithAlcohol": "शराब के साथ",
+    "versusTextBoardMatch": "---- और ---- **** में आमने-सामने होंगे"
   },
   "hr": <String, Object>{
     "enterName": "Unesite ime",
@@ -17067,7 +17116,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Nestašna djeca",
     "everyoneWins": "Svi pobjeđuju!",
     "boardModeNormal": "Normalno",
-    "boardModeWithAlcohol": "S alkoholom"
+    "boardModeWithAlcohol": "S alkoholom",
+    "versusTextBoardMatch": "---- i ---- natječu se u igri ****"
   },
   "hsb": <String, Object>{
     "enterName": "Prošu zapodajće mjeno",
@@ -17484,7 +17534,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Njeposłusne dźěći",
     "everyoneWins": "Wšitcy dobywaja!",
     "boardModeNormal": "Normalny",
-    "boardModeWithAlcohol": "Z alkoholom"
+    "boardModeWithAlcohol": "Z alkoholom",
+    "versusTextBoardMatch": "---- a ---- stej so w **** napřećo"
   },
   "ht": <String, Object>{
     "enterName": "Tanpri antre yon non",
@@ -17899,7 +17950,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Timoun dezòd",
     "everyoneWins": "Tout moun genyen!",
     "boardModeNormal": "Nòmal",
-    "boardModeWithAlcohol": "Ak alkòl"
+    "boardModeWithAlcohol": "Ak alkòl",
+    "versusTextBoardMatch": "---- ak ---- ap fè konpetisyon nan ****"
   },
   "hu": <String, Object>{
     "enterName": "Adj meg egy nevet",
@@ -18337,7 +18389,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Rossz gyerekek",
     "everyoneWins": "Mindenki nyer!",
     "boardModeNormal": "Normál",
-    "boardModeWithAlcohol": "Alkohollal"
+    "boardModeWithAlcohol": "Alkohollal",
+    "versusTextBoardMatch": "---- és ---- összecsapnak ebben a játékban: ****"
   },
   "hy": <String, Object>{
     "enterName": "Մուտքագրիր անուն",
@@ -18771,7 +18824,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Չարաճճի երեխաներ",
     "everyoneWins": "Բոլորը հաղթում են!",
     "boardModeNormal": "Սովորական",
-    "boardModeWithAlcohol": "Ալկոհոլով"
+    "boardModeWithAlcohol": "Ալկոհոլով",
+    "versusTextBoardMatch": "---- և ---- մրցում են **** խաղում"
   },
   "id": <String, Object>{
     "enterName": "Silakan masukkan nama",
@@ -19207,7 +19261,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Anak nakal",
     "everyoneWins": "Semua menang!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Dengan alkohol"
+    "boardModeWithAlcohol": "Dengan alkohol",
+    "versusTextBoardMatch": "---- dan ---- berhadapan dalam ****"
   },
   "ig": <String, Object>{
     "enterName": "Biko tinye aha",
@@ -19634,7 +19689,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Ụmụaka na-eme isi ike",
     "everyoneWins": "Onye ọ bụla meriri!",
     "boardModeNormal": "Nkịtị",
-    "boardModeWithAlcohol": "Ya na mmanya"
+    "boardModeWithAlcohol": "Ya na mmanya",
+    "versusTextBoardMatch": "---- na ---- na-asọ mpi na ****"
   },
   "is": <String, Object>{
     "enterName": "Sláðu inn nafn",
@@ -20064,7 +20120,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Óþekk börn",
     "everyoneWins": "Allir vinna!",
     "boardModeNormal": "Venjulegt",
-    "boardModeWithAlcohol": "Með áfengi"
+    "boardModeWithAlcohol": "Með áfengi",
+    "versusTextBoardMatch": "---- og ---- keppa í ****"
   },
   "it": <String, Object>{
     "enterName": "Inserisci un nome",
@@ -20488,7 +20545,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Bambini cattivi",
     "everyoneWins": "Vincono tutti!",
     "boardModeNormal": "Normale",
-    "boardModeWithAlcohol": "Con alcol"
+    "boardModeWithAlcohol": "Con alcol",
+    "versusTextBoardMatch": "---- e ---- si sfidano a ****"
   },
   "ja": <String, Object>{
     "enterName": "名前を入力してください",
@@ -20892,7 +20950,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "悪い子たち",
     "everyoneWins": "全員勝ち！",
     "boardModeNormal": "通常",
-    "boardModeWithAlcohol": "飲酒あり"
+    "boardModeWithAlcohol": "飲酒あり",
+    "versusTextBoardMatch": "---- と ---- が **** で対決する"
   },
   "jv": <String, Object>{
     "enterName": "Mangga lebokna jeneng",
@@ -21318,7 +21377,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Bocah nakal",
     "everyoneWins": "Kabeh menang!",
     "boardModeNormal": "Biasa",
-    "boardModeWithAlcohol": "Kanthi alkohol"
+    "boardModeWithAlcohol": "Kanthi alkohol",
+    "versusTextBoardMatch": "---- lan ---- tandhing ing ****"
   },
   "ka": <String, Object>{
     "enterName": "შეიყვანე სახელი",
@@ -21752,7 +21812,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ცელქი ბავშვები",
     "everyoneWins": "ყველა იგებს!",
     "boardModeNormal": "ჩვეულებრივი",
-    "boardModeWithAlcohol": "ალკოჰოლით"
+    "boardModeWithAlcohol": "ალკოჰოლით",
+    "versusTextBoardMatch": "---- და ---- ერთმანეთს ეჯიბრებიან თამაშში ****"
   },
   "kk": <String, Object>{
     "enterName": "Атты енгіз",
@@ -22182,7 +22243,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Тентек балалар",
     "everyoneWins": "Барлығы жеңеді!",
     "boardModeNormal": "Қалыпты",
-    "boardModeWithAlcohol": "Алкогольмен"
+    "boardModeWithAlcohol": "Алкогольмен",
+    "versusTextBoardMatch": "---- мен ---- **** ойынында жарысады"
   },
   "kl": <String, Object>{
     "enterName": "Ateq allaguk",
@@ -22635,7 +22697,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Meeqqat naalanngitsut",
     "everyoneWins": "Tamarmik ajugaapput!",
     "boardModeNormal": "Nalinginnaasoq",
-    "boardModeWithAlcohol": "Imigassalik"
+    "boardModeWithAlcohol": "Imigassalik",
+    "versusTextBoardMatch": "---- aamma ---- ****-mi unammipput"
   },
   "kln_KE": <String, Object>{
     "versusTextSpade": "Rotok",
@@ -23007,7 +23070,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Lakok che ya",
     "everyoneWins": "Bik tugul nyor!",
     "boardModeNormal": "Kawaida",
-    "boardModeWithAlcohol": "Ak beek che legach"
+    "boardModeWithAlcohol": "Ak beek che legach",
+    "versusTextBoardMatch": "---- ak ---- kokimnyorchi eng' ****"
   },
   "km": <String, Object>{
     "enterName": "សូមបញ្ចូលឈ្មោះ",
@@ -23430,7 +23494,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ក្មេងខិល",
     "everyoneWins": "គ្រប់គ្នាឈ្នះ!",
     "boardModeNormal": "ធម្មតា",
-    "boardModeWithAlcohol": "ជាមួយគ្រឿងស្រវឹង"
+    "boardModeWithAlcohol": "ជាមួយគ្រឿងស្រវឹង",
+    "versusTextBoardMatch": "---- និង ---- ប្រកួតគ្នាក្នុង ****"
   },
   "kn": <String, Object>{
     "enterName": "ದಯವಿಟ್ಟು ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
@@ -23868,7 +23933,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ತುಂಟ ಮಕ್ಕಳು",
     "everyoneWins": "ಎಲ್ಲರೂ ಗೆಲ್ಲುತ್ತಾರೆ!",
     "boardModeNormal": "ಸಾಮಾನ್ಯ",
-    "boardModeWithAlcohol": "ಮದ್ಯದೊಂದಿಗೆ"
+    "boardModeWithAlcohol": "ಮದ್ಯದೊಂದಿಗೆ",
+    "versusTextBoardMatch": "---- ಮತ್ತು ---- **** ಆಟದಲ್ಲಿ ಮುಖಾಮುಖಿಯಾಗುತ್ತಾರೆ"
   },
   "ko": <String, Object>{
     "enterName": "이름을 입력하세요",
@@ -24272,7 +24338,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "말썽꾸러기 아이들",
     "everyoneWins": "모두 승리!",
     "boardModeNormal": "일반",
-    "boardModeWithAlcohol": "음주 모드"
+    "boardModeWithAlcohol": "음주 모드",
+    "versusTextBoardMatch": "----와 ----가 ****에서 대결합니다"
   },
   "kok": <String, Object>{
     "enterName": "उपकार करून नांव घालात",
@@ -24694,7 +24761,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "खोडकर भुरगीं",
     "everyoneWins": "सगळे जिखतात!",
     "boardModeNormal": "सामान्य",
-    "boardModeWithAlcohol": "सोऱ्या वांगडा"
+    "boardModeWithAlcohol": "सोऱ्या वांगडा",
+    "versusTextBoardMatch": "---- आनी ---- **** खेळांत एकामेकां आड खेळटात"
   },
   "ky": <String, Object>{
     "enterName": "Сураныч, ат киргизиңиз",
@@ -25125,7 +25193,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Тентек балдар",
     "everyoneWins": "Баары жеңет!",
     "boardModeNormal": "Кадимки",
-    "boardModeWithAlcohol": "Алкоголь менен"
+    "boardModeWithAlcohol": "Алкоголь менен",
+    "versusTextBoardMatch": "---- жана ---- **** оюнунда беттешет"
   },
   "lo": <String, Object>{
     "enterName": "ກະລຸນາໃສ່ຊື່",
@@ -25548,7 +25617,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ເດັກດື້",
     "everyoneWins": "ທຸກຄົນຊະນະ!",
     "boardModeNormal": "ປົກກະຕິ",
-    "boardModeWithAlcohol": "ມີເຫຼົ້າ"
+    "boardModeWithAlcohol": "ມີເຫຼົ້າ",
+    "versusTextBoardMatch": "---- ແລະ ---- ແຂ່ງກັນໃນ ****"
   },
   "lt": <String, Object>{
     "enterName": "Įvesk vardą",
@@ -25992,7 +26062,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Išdykę vaikai",
     "everyoneWins": "Visi laimi!",
     "boardModeNormal": "Įprastas",
-    "boardModeWithAlcohol": "Su alkoholiu"
+    "boardModeWithAlcohol": "Su alkoholiu",
+    "versusTextBoardMatch": "---- ir ---- varžosi žaidime ****"
   },
   "lv": <String, Object>{
     "enterName": "Lūdzu, ievadi vārdu",
@@ -26426,7 +26497,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Nerātni bērni",
     "everyoneWins": "Visi uzvar!",
     "boardModeNormal": "Parastais",
-    "boardModeWithAlcohol": "Ar alkoholu"
+    "boardModeWithAlcohol": "Ar alkoholu",
+    "versusTextBoardMatch": "---- un ---- sacenšas spēlē ****"
   },
   "mk": <String, Object>{
     "enterName": "Внеси име",
@@ -26857,7 +26929,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Палави деца",
     "everyoneWins": "Сите победуваат!",
     "boardModeNormal": "Нормален",
-    "boardModeWithAlcohol": "Со алкохол"
+    "boardModeWithAlcohol": "Со алкохол",
+    "versusTextBoardMatch": "---- и ---- се натпреваруваат во ****"
   },
   "ml": <String, Object>{
     "enterName": "ദയവായി ഒരു പേര് നൽകുക",
@@ -27299,7 +27372,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "കുസൃതി കുട്ടികൾ",
     "everyoneWins": "എല്ലാവരും ജയിക്കുന്നു!",
     "boardModeNormal": "സാധാരണ",
-    "boardModeWithAlcohol": "മദ്യത്തോടൊപ്പം"
+    "boardModeWithAlcohol": "മദ്യത്തോടൊപ്പം",
+    "versusTextBoardMatch": "---- ഉം ---- ഉം **** കളിയിൽ ഏറ്റുമുട്ടുന്നു"
   },
   "mn": <String, Object>{
     "enterName": "Нэр оруулна уу",
@@ -27729,7 +27803,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Дэггүй хүүхдүүд",
     "everyoneWins": "Бүгд хожно!",
     "boardModeNormal": "Энгийн",
-    "boardModeWithAlcohol": "Согтууруулах ундаатай"
+    "boardModeWithAlcohol": "Согтууруулах ундаатай",
+    "versusTextBoardMatch": "---- болон ---- **** тоглоомд өрсөлдөнө"
   },
   "mr": <String, Object>{
     "enterName": "कृपया नाव टाका",
@@ -28157,7 +28232,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "खोडकर मुले",
     "everyoneWins": "सगळे जिंकतात!",
     "boardModeNormal": "सामान्य",
-    "boardModeWithAlcohol": "मद्याबरोबर"
+    "boardModeWithAlcohol": "मद्याबरोबर",
+    "versusTextBoardMatch": "---- आणि ---- **** खेळात एकमेकांशी स्पर्धा करतील"
   },
   "ms": <String, Object>{
     "enterName": "Sila masukkan nama",
@@ -28593,7 +28669,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Budak nakal",
     "everyoneWins": "Semua menang!",
     "boardModeNormal": "Biasa",
-    "boardModeWithAlcohol": "Dengan alkohol"
+    "boardModeWithAlcohol": "Dengan alkohol",
+    "versusTextBoardMatch": "---- dan ---- berentap dalam ****"
   },
   "mt": <String, Object>{
     "enterName": "Jekk jogħġbok daħħal isem",
@@ -29019,7 +29096,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Tfal imqarbin",
     "everyoneWins": "Kulħadd jirbaħ!",
     "boardModeNormal": "Normali",
-    "boardModeWithAlcohol": "Bl-alkoħol"
+    "boardModeWithAlcohol": "Bl-alkoħol",
+    "versusTextBoardMatch": "---- u ---- jikkompetu kontra xulxin f’****"
   },
   "my": <String, Object>{
     "enterName": "အမည်တစ်ခု ထည့်ပါ",
@@ -29459,7 +29537,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ကလေးဆိုးများ",
     "everyoneWins": "အားလုံးအနိုင်ရသည်!",
     "boardModeNormal": "ပုံမှန်",
-    "boardModeWithAlcohol": "အရက်ပါ"
+    "boardModeWithAlcohol": "အရက်ပါ",
+    "versusTextBoardMatch": "---- နှင့် ---- တို့ **** တွင် ယှဉ်ပြိုင်ကြမည်"
   },
   "nb": <String, Object>{
     "enterName": "Skriv inn et navn",
@@ -29891,7 +29970,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Slemme barn",
     "everyoneWins": "Alle vinner!",
     "boardModeNormal": "Vanlig",
-    "boardModeWithAlcohol": "Med alkohol"
+    "boardModeWithAlcohol": "Med alkohol",
+    "versusTextBoardMatch": "---- og ---- møtes til duell i ****"
   },
   "ne": <String, Object>{
     "enterName": "कृपया नाम लेख्नुहोस्",
@@ -30322,7 +30402,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "बदमास बच्चाहरू",
     "everyoneWins": "सबै जित्छन्!",
     "boardModeNormal": "सामान्य",
-    "boardModeWithAlcohol": "मदिरासहित"
+    "boardModeWithAlcohol": "मदिरासहित",
+    "versusTextBoardMatch": "---- र ---- **** खेलमा आमनेसामने हुन्छन्"
   },
   "nl": <String, Object>{
     "enterName": "Voer een naam in",
@@ -30754,7 +30835,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Stoute kinderen",
     "everyoneWins": "Iedereen wint!",
     "boardModeNormal": "Normaal",
-    "boardModeWithAlcohol": "Met alcohol"
+    "boardModeWithAlcohol": "Met alcohol",
+    "versusTextBoardMatch": "---- en ---- nemen het tegen elkaar op in ****"
   },
   "nl_BE": <String, Object>{
     "adultWarning": "Deze app bevat volwassen thema's en verwijzingen naar alcohol. Alleen bedoeld voor meerderjarigen",
@@ -30763,7 +30845,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "losingTeamDrinks": "Het verliezende team drinkt",
     "everyoneWins": "Iedereen wint!",
     "boardModeNormal": "Normaal",
-    "boardModeWithAlcohol": "Met alcohol"
+    "boardModeWithAlcohol": "Met alcohol",
+    "versusTextBoardMatch": "---- en ---- nemen het tegen elkaar op in ****"
   },
   "nn": <String, Object>{
     "enterName": "Skriv inn eit namn",
@@ -31185,7 +31268,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Slemme barn",
     "everyoneWins": "Alle vinn!",
     "boardModeNormal": "Vanleg",
-    "boardModeWithAlcohol": "Med alkohol"
+    "boardModeWithAlcohol": "Med alkohol",
+    "versusTextBoardMatch": "---- og ---- møtest til duell i ****"
   },
   "or": <String, Object>{
     "enterName": "ଦୟାକରି ଗୋଟିଏ ନାମ ଲେଖନ୍ତୁ",
@@ -31608,7 +31692,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ଦୁଷ୍ଟ ପିଲାମାନେ",
     "everyoneWins": "ସମସ୍ତେ ଜିତନ୍ତି!",
     "boardModeNormal": "ସାଧାରଣ",
-    "boardModeWithAlcohol": "ମଦ ସହିତ"
+    "boardModeWithAlcohol": "ମଦ ସହିତ",
+    "versusTextBoardMatch": "---- ଏବଂ ---- **** ଖେଳରେ ପରସ୍ପର ସହ ପ୍ରତିଯୋଗିତା କରିବେ"
   },
   "pa_Arab_PK": <String, Object>{
     "enterName": "مہربانی کرکے ناں درج کرو",
@@ -32037,7 +32122,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "شرارتی بچے",
     "everyoneWins": "سارے جتدے نیں!",
     "boardModeNormal": "عام",
-    "boardModeWithAlcohol": "شراب نال"
+    "boardModeWithAlcohol": "شراب نال",
+    "versusTextBoardMatch": "---- تے ---- **** وچ اک دوجے نال مقابلہ کرن گے"
   },
   "pa": <String, Object>{
     "enterName": "ਕਿਰਪਾ ਕਰਕੇ ਨਾਮ ਦਰਜ ਕਰੋ",
@@ -32461,7 +32547,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ਸ਼ਰਾਰਤੀ ਬੱਚੇ",
     "everyoneWins": "ਸਾਰੇ ਜਿੱਤਦੇ ਹਨ!",
     "boardModeNormal": "ਆਮ",
-    "boardModeWithAlcohol": "ਸ਼ਰਾਬ ਨਾਲ"
+    "boardModeWithAlcohol": "ਸ਼ਰਾਬ ਨਾਲ",
+    "versusTextBoardMatch": "---- ਅਤੇ ---- **** ਵਿੱਚ ਇੱਕ ਦੂਜੇ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਨਗੇ"
   },
   "pcm": <String, Object>{
     "enterName": "Abeg put name",
@@ -32883,7 +32970,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Stubborn pikin dem",
     "everyoneWins": "Everybody win!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "With alcohol"
+    "boardModeWithAlcohol": "With alcohol",
+    "versusTextBoardMatch": "---- and ---- go compete for ****"
   },
   "pl": <String, Object>{
     "enterName": "Wpisz imię",
@@ -33337,7 +33425,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Niegrzeczne dzieci",
     "everyoneWins": "Wszyscy wygrywają!",
     "boardModeNormal": "Normalny",
-    "boardModeWithAlcohol": "Z alkoholem"
+    "boardModeWithAlcohol": "Z alkoholem",
+    "versusTextBoardMatch": "---- i ---- zmierzą się w grze ****"
   },
   "ps": <String, Object>{
     "enterName": "مهرباني وکړه یو نوم ولیکه",
@@ -33755,7 +33844,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "شوخ ماشومان",
     "everyoneWins": "ټول ګټي!",
     "boardModeNormal": "عادي",
-    "boardModeWithAlcohol": "له الکولو سره"
+    "boardModeWithAlcohol": "له الکولو سره",
+    "versusTextBoardMatch": "---- او ---- په **** کې له یو بل سره سیالي کوي"
   },
   "pt": <String, Object>{
     "enterName": "Por favor, introduza um nome",
@@ -34175,7 +34265,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Meninos malcomportados",
     "everyoneWins": "Todos ganham!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Com álcool"
+    "boardModeWithAlcohol": "Com álcool",
+    "versusTextBoardMatch": "---- e ---- defrontam-se em ****"
   },
   "pt_BR": <String, Object>{
     "achievementDescription_generic_all_played": "Explore todos os modos de jogo.",
@@ -34257,7 +34348,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Crianças travessas",
     "everyoneWins": "Todos ganham!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Com álcool"
+    "boardModeWithAlcohol": "Com álcool",
+    "versusTextBoardMatch": "---- e ---- se enfrentam em ****"
   },
   "qu": <String, Object>{
     "enterName": "Ama hina kaspa huk sutita qillqay",
@@ -34688,7 +34780,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Mana kasukuq wawakuna",
     "everyoneWins": "Llapanmi atipanku!",
     "boardModeNormal": "Sapa kuti",
-    "boardModeWithAlcohol": "Alcoholwan"
+    "boardModeWithAlcohol": "Alcoholwan",
+    "versusTextBoardMatch": "---- hinallataq ---- **** pukllaypi atipanakunku"
   },
   "rm": <String, Object>{
     "enterName": "Endatescha per plaschair in num",
@@ -35117,7 +35210,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Uffants malobedaivels",
     "everyoneWins": "Tuts gudognan!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Cun alcohol"
+    "boardModeWithAlcohol": "Cun alcohol",
+    "versusTextBoardMatch": "---- e ---- concurran in ****"
   },
   "ro": <String, Object>{
     "enterName": "Introdu un nume",
@@ -35559,7 +35653,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Copii neastâmpărați",
     "everyoneWins": "Toată lumea câștigă!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Cu alcool"
+    "boardModeWithAlcohol": "Cu alcool",
+    "versusTextBoardMatch": "---- și ---- se înfruntă în ****"
   },
   "ru": <String, Object>{
     "enterName": "Введите имя",
@@ -36019,7 +36114,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Непослушные дети",
     "everyoneWins": "Все выигрывают!",
     "boardModeNormal": "Обычный",
-    "boardModeWithAlcohol": "С алкоголем"
+    "boardModeWithAlcohol": "С алкоголем",
+    "versusTextBoardMatch": "---- и ---- сразятся в игре ****"
   },
   "rw": <String, Object>{
     "enterName": "Andika izina",
@@ -36441,7 +36537,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Abana b’indakoreka",
     "everyoneWins": "Bose baratsinda!",
     "boardModeNormal": "Bisanzwe",
-    "boardModeWithAlcohol": "Hamwe n'inzoga"
+    "boardModeWithAlcohol": "Hamwe n'inzoga",
+    "versusTextBoardMatch": "---- na ---- barushanwa mu mukino wa ****"
   },
   "sd": <String, Object>{
     "enterName": "مهرباني ڪري نالو داخل ڪريو",
@@ -36858,7 +36955,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "شرارتي ٻار",
     "everyoneWins": "سڀ کٽن ٿا!",
     "boardModeNormal": "عام",
-    "boardModeWithAlcohol": "شراب سان"
+    "boardModeWithAlcohol": "شراب سان",
+    "versusTextBoardMatch": "---- ۽ ---- هڪ ٻئي سان **** ۾ مقابلو ڪندا"
   },
   "shn": <String, Object>{
     "enterName": "ၶႅၼ်းတေႃႈသႂ်ႇၸိုဝ်ႈ",
@@ -37287,7 +37385,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "လုၵ်ႈဢွၼ်ႇဢမ်ႇထွမ်ႇၵႂၢမ်း",
     "everyoneWins": "ၵူႈၵေႃႉဢွင်ႇပေႉ!",
     "boardModeNormal": "ပိူင်ပဵၼ်",
-    "boardModeWithAlcohol": "တင်းလဝ်ႈ"
+    "boardModeWithAlcohol": "တင်းလဝ်ႈ",
+    "versusTextBoardMatch": "---- လႄႈ ---- တေၶေႉၶဵင်ႇၵၼ်ၼႂ်း ****"
   },
   "si": <String, Object>{
     "enterName": "කරුණාකර නමක් ඇතුළත් කරන්න",
@@ -37720,7 +37819,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "දඟ ළමයි",
     "everyoneWins": "හැමෝම දිනනවා!",
     "boardModeNormal": "සාමාන්‍ය",
-    "boardModeWithAlcohol": "මත්පැන් සමඟ"
+    "boardModeWithAlcohol": "මත්පැන් සමඟ",
+    "versusTextBoardMatch": "---- සහ ---- **** ක්‍රීඩාවේදී එකිනෙකාට එරෙහිව තරග කරති"
   },
   "sk": <String, Object>{
     "enterName": "Zadajte meno",
@@ -38158,7 +38258,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Neposlušné deti",
     "everyoneWins": "Všetci vyhrávajú!",
     "boardModeNormal": "Normálny",
-    "boardModeWithAlcohol": "S alkoholom"
+    "boardModeWithAlcohol": "S alkoholom",
+    "versusTextBoardMatch": "---- a ---- sa stretnú v hre ****"
   },
   "sl": <String, Object>{
     "enterName": "Vnesite ime",
@@ -38613,7 +38714,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Poredni otroci",
     "everyoneWins": "Vsi zmagajo!",
     "boardModeNormal": "Običajno",
-    "boardModeWithAlcohol": "Z alkoholom"
+    "boardModeWithAlcohol": "Z alkoholom",
+    "versusTextBoardMatch": "---- in ---- se pomerita v igri ****"
   },
   "so": <String, Object>{
     "enterName": "Fadlan geli magac",
@@ -39053,7 +39155,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Carruur madax adag",
     "everyoneWins": "Qof walba wuu guuleystaa!",
     "boardModeNormal": "Caadi",
-    "boardModeWithAlcohol": "Khamri leh"
+    "boardModeWithAlcohol": "Khamri leh",
+    "versusTextBoardMatch": "---- iyo ---- waxay ku tartamayaan ****"
   },
   "sq": <String, Object>{
     "enterName": "Të lutem, shkruaj një emër",
@@ -39486,7 +39589,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Fëmijët e prapë",
     "everyoneWins": "Të gjithë fitojnë!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Me alkool"
+    "boardModeWithAlcohol": "Me alkool",
+    "versusTextBoardMatch": "---- dhe ---- përballen në ****"
   },
   "sr": <String, Object>{
     "enterName": "Унесите име",
@@ -39923,7 +40027,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Несташна деца",
     "everyoneWins": "Сви побеђују!",
     "boardModeNormal": "Нормално",
-    "boardModeWithAlcohol": "Са алкохолом"
+    "boardModeWithAlcohol": "Са алкохолом",
+    "versusTextBoardMatch": "---- и ---- се надмећу у игри ****"
   },
   "sr_Latn": <String, Object>{
     "enterName": "Unesite ime",
@@ -40353,7 +40458,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Nestašna deca",
     "everyoneWins": "Svi pobeđuju!",
     "boardModeNormal": "Normalno",
-    "boardModeWithAlcohol": "Sa alkoholom"
+    "boardModeWithAlcohol": "Sa alkoholom",
+    "versusTextBoardMatch": "---- i ---- se nadmeću u igri ****"
   },
   "sv": <String, Object>{
     "enterName": "Ange ett namn",
@@ -40779,7 +40885,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Busiga barn",
     "everyoneWins": "Alla vinner!",
     "boardModeNormal": "Normalt",
-    "boardModeWithAlcohol": "Med alkohol"
+    "boardModeWithAlcohol": "Med alkohol",
+    "versusTextBoardMatch": "---- och ---- möts i ****"
   },
   "sw": <String, Object>{
     "enterName": "Tafadhali weka jina",
@@ -41215,7 +41322,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Watoto watundu",
     "everyoneWins": "Kila mtu anashinda!",
     "boardModeNormal": "Kawaida",
-    "boardModeWithAlcohol": "Na pombe"
+    "boardModeWithAlcohol": "Na pombe",
+    "versusTextBoardMatch": "---- na ---- wanashindana katika ****"
   },
   "ta": <String, Object>{
     "enterName": "தயவுசெய்து ஒரு பெயரை உள்ளிடுங்கள்",
@@ -41661,7 +41769,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "குறும்புக் குழந்தைகள்",
     "everyoneWins": "அனைவரும் வெற்றி பெறுகிறார்கள்!",
     "boardModeNormal": "சாதாரணம்",
-    "boardModeWithAlcohol": "மதுவுடன்"
+    "boardModeWithAlcohol": "மதுவுடன்",
+    "versusTextBoardMatch": "---- மற்றும் ---- **** விளையாட்டில் மோதுகின்றனர்"
   },
   "te": <String, Object>{
     "enterName": "దయచేసి పేరు నమోదు చేయండి",
@@ -42095,7 +42204,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "అల్లరి పిల్లలు",
     "everyoneWins": "అందరూ గెలుస్తారు!",
     "boardModeNormal": "సాధారణం",
-    "boardModeWithAlcohol": "మద్యంతో"
+    "boardModeWithAlcohol": "మద్యంతో",
+    "versusTextBoardMatch": "---- మరియు ---- **** ఆటలో తలపడతారు"
   },
   "tg": <String, Object>{
     "enterName": "Номро ворид кунед",
@@ -42527,7 +42637,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Кӯдакони шӯх",
     "everyoneWins": "Ҳама ғолиб мешаванд!",
     "boardModeNormal": "Муқаррарӣ",
-    "boardModeWithAlcohol": "Бо машрубот"
+    "boardModeWithAlcohol": "Бо машрубот",
+    "versusTextBoardMatch": "---- ва ---- дар бозии **** рақобат мекунанд"
   },
   "th": <String, Object>{
     "enterName": "กรุณาใส่ชื่อ",
@@ -42947,7 +43058,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "เด็กดื้อ",
     "everyoneWins": "ทุกคนชนะ!",
     "boardModeNormal": "ปกติ",
-    "boardModeWithAlcohol": "มีแอลกอฮอล์"
+    "boardModeWithAlcohol": "มีแอลกอฮอล์",
+    "versusTextBoardMatch": "---- และ ---- ดวลกันในเกม ****"
   },
   "ti": <String, Object>{
     "enterName": "በጃኹም ስም ኣእትዉ",
@@ -43353,7 +43465,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "ዘይእዘዙ ቆልዑ",
     "everyoneWins": "ኩሉ ይዕወት!",
     "boardModeNormal": "መደበኛ",
-    "boardModeWithAlcohol": "ምስ ኣልኮል"
+    "boardModeWithAlcohol": "ምስ ኣልኮል",
+    "versusTextBoardMatch": "---- ን ---- ን ኣብ **** ይወዳደሩ"
   },
   "tk": <String, Object>{
     "enterName": "Ady giriz",
@@ -43772,7 +43885,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Tertipsiz çagalar",
     "everyoneWins": "Hemmeler ýeňýär!",
     "boardModeNormal": "Adaty",
-    "boardModeWithAlcohol": "Alkogolly"
+    "boardModeWithAlcohol": "Alkogolly",
+    "versusTextBoardMatch": "---- we ---- **** oýnunda bäsleşýärler"
   },
   "tr": <String, Object>{
     "enterName": "Lütfen bir ad girin",
@@ -44202,7 +44316,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Yaramaz çocuklar",
     "everyoneWins": "Herkes kazanır!",
     "boardModeNormal": "Normal",
-    "boardModeWithAlcohol": "Alkollü"
+    "boardModeWithAlcohol": "Alkollü",
+    "versusTextBoardMatch": "---- ve ---- **** oyununda karşı karşıya geliyor"
   },
   "uk": <String, Object>{
     "enterName": "Введіть ім'я",
@@ -44658,7 +44773,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Неслухняні діти",
     "everyoneWins": "Усі перемагають!",
     "boardModeNormal": "Звичайний",
-    "boardModeWithAlcohol": "З алкоголем"
+    "boardModeWithAlcohol": "З алкоголем",
+    "versusTextBoardMatch": "---- і ---- змагаються у грі ****"
   },
   "ur": <String, Object>{
     "enterName": "براہِ کرم ایک نام درج کریں",
@@ -45089,7 +45205,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "شرارتی بچے",
     "everyoneWins": "سب جیتتے ہیں!",
     "boardModeNormal": "عام",
-    "boardModeWithAlcohol": "شراب کے ساتھ"
+    "boardModeWithAlcohol": "شراب کے ساتھ",
+    "versusTextBoardMatch": "---- اور ---- **** میں ایک دوسرے کا مقابلہ کریں گے"
   },
   "uz": <String, Object>{
     "enterName": "Iltimos, ism kiriting",
@@ -45522,7 +45639,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Sho‘x bolalar",
     "everyoneWins": "Hamma g‘alaba qozonadi!",
     "boardModeNormal": "Oddiy",
-    "boardModeWithAlcohol": "Alkogol bilan"
+    "boardModeWithAlcohol": "Alkogol bilan",
+    "versusTextBoardMatch": "---- va ---- **** o‘yinida bellashadi"
   },
   "vi": <String, Object>{
     "enterName": "Vui lòng nhập tên",
@@ -45954,7 +46072,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Trẻ hư",
     "everyoneWins": "Mọi người đều thắng!",
     "boardModeNormal": "Thông thường",
-    "boardModeWithAlcohol": "Có đồ uống có cồn"
+    "boardModeWithAlcohol": "Có đồ uống có cồn",
+    "versusTextBoardMatch": "---- và ---- đối đầu trong ****"
   },
   "yo": <String, Object>{
     "enterName": "Jọ̀wọ́ tẹ orúkọ kan",
@@ -46377,7 +46496,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Àwọn ọmọ alágídí",
     "everyoneWins": "Gbogbo ènìyàn ló ṣẹ́gun!",
     "boardModeNormal": "Déédéé",
-    "boardModeWithAlcohol": "Pẹ̀lú ọtí"
+    "boardModeWithAlcohol": "Pẹ̀lú ọtí",
+    "versusTextBoardMatch": "---- àti ---- ń díje nínú ****"
   },
   "yue": <String, Object>{
     "enterName": "請輸入名",
@@ -46782,7 +46902,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "曳細路",
     "everyoneWins": "個個都贏！",
     "boardModeNormal": "普通",
-    "boardModeWithAlcohol": "飲酒模式"
+    "boardModeWithAlcohol": "飲酒模式",
+    "versusTextBoardMatch": "---- 同 ---- 喺 **** 入面對決"
   },
   "za_CN": <String, Object>{
     "supportOnlineProjects": "Mwngz ndaej bang gou hawj gij gungcanj gou youq vangjluj.",
@@ -47209,7 +47330,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Lwgnyingz mbouj dingq vah",
     "everyoneWins": "Bouxboux cungj ndaej!",
     "boardModeNormal": "Bingzciengz",
-    "boardModeWithAlcohol": "Miz laeuj"
+    "boardModeWithAlcohol": "Miz laeuj",
+    "versusTextBoardMatch": "---- caeuq ---- beijsaeq youq ****"
   },
   "zh": <String, Object>{
     "enterName": "请输入姓名",
@@ -47613,7 +47735,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "淘气孩子",
     "everyoneWins": "所有人都赢了！",
     "boardModeNormal": "普通",
-    "boardModeWithAlcohol": "饮酒模式"
+    "boardModeWithAlcohol": "饮酒模式",
+    "versusTextBoardMatch": "---- 和 ---- 将在 **** 中展开对决"
   },
   "zh_Hant": <String, Object>{
     "enterName": "請輸入姓名",
@@ -47992,7 +48115,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "調皮孩子",
     "everyoneWins": "所有人都贏了！",
     "boardModeNormal": "普通",
-    "boardModeWithAlcohol": "飲酒模式"
+    "boardModeWithAlcohol": "飲酒模式",
+    "versusTextBoardMatch": "---- 和 ---- 將在 **** 中展開對決"
   },
   "zu": <String, Object>{
     "enterName": "Sicela ufake igama",
@@ -48434,7 +48558,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Izingane ezigangile",
     "everyoneWins": "Bonke bayawina!",
     "boardModeNormal": "Okuvamile",
-    "boardModeWithAlcohol": "Ngotshwala"
+    "boardModeWithAlcohol": "Ngotshwala",
+    "versusTextBoardMatch": "---- no ---- bancintisana ku-****"
   }
 };
 

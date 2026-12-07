@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Busiga barn",
   "everyoneWins": "Alla vinner!",
   "boardModeNormal": "Normalt",
-  "boardModeWithAlcohol": "Med alkohol"
+  "boardModeWithAlcohol": "Med alkohol",
+  "versusTextBoardMatch": "---- och ---- möts i ****"
 }

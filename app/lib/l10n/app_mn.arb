@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Дэггүй хүүхдүүд",
   "everyoneWins": "Бүгд хожно!",
   "boardModeNormal": "Энгийн",
-  "boardModeWithAlcohol": "Согтууруулах ундаатай"
+  "boardModeWithAlcohol": "Согтууруулах ундаатай",
+  "versusTextBoardMatch": "---- болон ---- **** тоглоомд өрсөлдөнө"
 }

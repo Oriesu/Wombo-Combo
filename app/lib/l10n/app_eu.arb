@@ -589,5 +589,6 @@
   "christmasNaughtyTeam": "Haur bihurriak",
   "everyoneWins": "Denek irabazten dute!",
   "boardModeNormal": "Arrunta",
-  "boardModeWithAlcohol": "Alkoholarekin"
+  "boardModeWithAlcohol": "Alkoholarekin",
+  "versusTextBoardMatch": "---- eta ---- elkarren aurka lehiatuko dira **** jokoan"
 }

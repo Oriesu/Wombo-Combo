@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Slemme barn",
   "everyoneWins": "Alle vinner!",
   "boardModeNormal": "Vanlig",
-  "boardModeWithAlcohol": "Med alkohol"
+  "boardModeWithAlcohol": "Med alkohol",
+  "versusTextBoardMatch": "---- og ---- møtes til duell i ****"
 }

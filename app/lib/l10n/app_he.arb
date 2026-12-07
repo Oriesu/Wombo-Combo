@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "ילדים שובבים",
   "everyoneWins": "כולם מנצחים!",
   "boardModeNormal": "רגיל",
-  "boardModeWithAlcohol": "עם אלכוהול"
+  "boardModeWithAlcohol": "עם אלכוהול",
+  "versusTextBoardMatch": "---- ו---- מתחרים זה בזה ב־****"
 }

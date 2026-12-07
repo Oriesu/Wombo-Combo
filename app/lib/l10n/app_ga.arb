@@ -583,5 +583,6 @@
   "christmasNaughtyTeam": "Páistí dána",
   "everyoneWins": "Bíonn an bua ag gach duine!",
   "boardModeNormal": "Gnáth",
-  "boardModeWithAlcohol": "Le halcól"
+  "boardModeWithAlcohol": "Le halcól",
+  "versusTextBoardMatch": "Téann ---- agus ---- in iomaíocht in ****"
 }

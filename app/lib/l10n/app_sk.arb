@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Neposlušné deti",
   "everyoneWins": "Všetci vyhrávajú!",
   "boardModeNormal": "Normálny",
-  "boardModeWithAlcohol": "S alkoholom"
+  "boardModeWithAlcohol": "S alkoholom",
+  "versusTextBoardMatch": "---- a ---- sa stretnú v hre ****"
 }

@@ -589,5 +589,6 @@
   "christmasNaughtyTeam": "Nenos malos",
   "everyoneWins": "Todo o mundo gaña!",
   "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Con alcohol"
+  "boardModeWithAlcohol": "Con alcohol",
+  "versusTextBoardMatch": "---- e ---- enfróntanse en ****"
 }

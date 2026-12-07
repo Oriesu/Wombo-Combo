@@ -583,5 +583,6 @@
   "christmasNaughtyTeam": "Clann dhàna",
   "everyoneWins": "Tha a h-uile duine a’ buannachadh!",
   "boardModeNormal": "Àbhaisteach",
-  "boardModeWithAlcohol": "Le deoch-làidir"
+  "boardModeWithAlcohol": "Le deoch-làidir",
+  "versusTextBoardMatch": "Tha ---- agus ---- a' farpais ann an ****"
 }

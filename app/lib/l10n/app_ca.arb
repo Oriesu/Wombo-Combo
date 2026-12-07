@@ -590,5 +590,6 @@
   "christmasNaughtyTeam": "Nens dolents",
   "everyoneWins": "Tothom guanya!",
   "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Amb alcohol"
+  "boardModeWithAlcohol": "Amb alcohol",
+  "versusTextBoardMatch": "---- i ---- s'enfronten a ****"
 }

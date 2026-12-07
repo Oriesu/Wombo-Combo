@@ -38,5 +38,6 @@
   "losingTeamDrinks": "El equipo perdedor bebe",
   "everyoneWins": "¡Todos ganan!",
   "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Con alcohol"
+  "boardModeWithAlcohol": "Con alcohol",
+  "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
 }

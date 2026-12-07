@@ -555,5 +555,6 @@
   "christmasNaughtyTeam": "Nestašna deca",
   "everyoneWins": "Svi pobeđuju!",
   "boardModeNormal": "Normalno",
-  "boardModeWithAlcohol": "Sa alkoholom"
+  "boardModeWithAlcohol": "Sa alkoholom",
+  "versusTextBoardMatch": "---- i ---- se nadmeću u igri ****"
 }

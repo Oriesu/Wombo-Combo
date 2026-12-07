@@ -561,5 +561,6 @@
   "christmasNaughtyTeam": "Meeqqat naalanngitsut",
   "everyoneWins": "Tamarmik ajugaapput!",
   "boardModeNormal": "Nalinginnaasoq",
-  "boardModeWithAlcohol": "Imigassalik"
+  "boardModeWithAlcohol": "Imigassalik",
+  "versusTextBoardMatch": "---- aamma ---- ****-mi unammipput"
 }

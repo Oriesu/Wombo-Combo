@@ -90,6 +90,7 @@
   "everyoneWins": "¡Todos ganan!",
   "boardModeNormal": "Normal",
   "boardModeWithAlcohol": "Con alcohol",
+  "versusTextBoardMatch": "---- y ---- se enfrentan en ****",
   "cellLabel": "Casilla:",
   "wait": "Espera...",
   "tapDiceToRoll": "Toca el dado\npara tirar",

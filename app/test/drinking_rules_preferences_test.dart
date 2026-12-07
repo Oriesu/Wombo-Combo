@@ -140,6 +140,20 @@ void main() {
       ['Normal', 'Con alcohol', '¡Todos ganan!']);
   });
 
+  test('every canonical UI locale defines a complete Versus board prompt', () {
+    for (final tag in appLocalizationLocaleTags) {
+      final label = appLocalizationData[tag]?['versusTextBoardMatch'];
+      expect(label, isA<String>(), reason: tag);
+      final template = label as String;
+      expect('----'.allMatches(template).length, 2, reason: tag);
+      expect('****'.allMatches(template).length, 1, reason: tag);
+    }
+    expect(VersusText(AppLocalizations(const Locale('es'))).boardMatchTemplate,
+      '---- y ---- se enfrentan en ****');
+    expect(VersusText(AppLocalizations(const Locale('en'))).boardMatchTemplate,
+      '---- and ---- face off in ****');
+  });
+
   test('every canonical UI locale defines the three board and wheel labels', () {
     for (final tag in appLocalizationLocaleTags) {
       final labels = appLocalizationData[tag];
