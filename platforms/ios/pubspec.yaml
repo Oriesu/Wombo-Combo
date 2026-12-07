@@ -2,7 +2,7 @@ name: wombo_combo_ios
 description: Wombo Combo - iOS version
 publish_to: 'none'
 
-version: 3.0.5+92
+version: 3.1.0+92
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
