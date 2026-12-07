@@ -40,7 +40,7 @@ android {
         minSdk = flutter.minSdkVersion
         targetSdk = 36
         versionCode = 92
-        versionName = "3.0.5"
+        versionName = "3.1.0"
     }
 
     signingConfigs {
