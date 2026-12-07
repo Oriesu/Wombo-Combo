@@ -19,7 +19,7 @@ enum WomboGameMode: String, AppEnum {
         .mostLikely: "Most Likely",
         .terribleDecisions: "Terrible Decisions",
         .truthOrDare: "Truth or Dare",
-        .oneTwoThree: Locale.current.languageCode == "es" ? "¡3, 2, 1...!" : "3, 2, 1...!",
+        .oneTwoThree "3, 2, 1...!",
         .roulette: "Drink Roulette",
         .horseRace: "Horse Race",
         .teams: "Teams"
