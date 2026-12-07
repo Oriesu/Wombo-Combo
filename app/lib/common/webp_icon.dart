@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'event_theme.dart';
 
 class WebpIcon extends StatelessWidget {
   const WebpIcon(this.asset, {super.key, this.color, this.size});
@@ -11,7 +12,8 @@ class WebpIcon extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = IconTheme.of(context);
     final extent = size ?? theme.size ?? 24;
-    final tint = color ?? theme.color;
+    final original = color ?? theme.color;
+    final tint = original == null ? null : AppEventPalette.neutralInk(original);
     final opacity = theme.opacity ?? 1;
     final effectiveTint = tint?.withValues(alpha: (tint.a * opacity).clamp(0.0, 1.0).toDouble());
     return Image.asset(

@@ -400,33 +400,21 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
       );
     }
 
-    return GamePanel(
-      width: double.infinity,
-      padding: EdgeInsets.all(metrics.headerPadding),
-      shadows: [
-        BoxShadow(color: Colors.black.withValues(alpha: 0.3), blurRadius: 6, offset: const Offset(0, 6))
-      ],
-      child: Stack(
-        alignment: Alignment.center,
-        children: [
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 32),
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(minHeight: 36),
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  GameTitle(text: _title(), fontSize: metrics.headerTitleFontSize, shadow: true),
-                  if (turnContent != null) ...[
-                    SizedBox(height: metrics.headerHeight * 0.13),
-                    turnContent
-                  ]
-                ]
-              )
-            )
-          )
-        ]
-      )
+    return GameTitle.panel(
+      ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 36),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            GameTitle(text: _title(), fontSize: metrics.headerTitleFontSize),
+            if (turnContent != null) ...[
+              SizedBox(height: metrics.headerHeight * 0.13),
+              turnContent
+            ]
+          ]
+        )
+      ),
+      padding: EdgeInsets.symmetric(horizontal: metrics.headerPadding + 32, vertical: metrics.headerPadding)
     );
   }
 
@@ -501,7 +489,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
           color: AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.05),
           borderRadius: BorderRadius.circular(groupHeight * 0.10),
           border: Border.all(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen
-            : (AppEventPalette.isSeasonal ? AppEventPalette.primary(context) : Colors.white.withValues(alpha: 0.1))),
+            : (AppEventPalette.isSeasonal ? AppEventPalette.primary(context) : AppEventPalette.uiWhite.withValues(alpha: 0.1))),
           boxShadow: [
             BoxShadow(color: Colors.black.withValues(alpha: 0.3), blurRadius: 8, offset: const Offset(0, 8))
           ]
@@ -627,7 +615,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
           borderRadius: BorderRadius.circular(18),
           border: Border.all(color: AppEventPalette.isSeasonal
             ? AppEventPalette.border(context)
-            : (_isTruthDare ? _promptColor().withValues(alpha: 0.3) : Colors.white.withValues(alpha: 0.2))),
+            : (_isTruthDare ? _promptColor().withValues(alpha: 0.3) : AppEventPalette.uiWhite.withValues(alpha: 0.2))),
           boxShadow: [
             BoxShadow(color: Colors.black.withValues(alpha: 0.4), blurRadius: 8, offset: const Offset(0, 8))
           ]
@@ -642,7 +630,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                 easterDareText(Text(_displayPrompt(), style: promptStyle, textAlign: TextAlign.center))
               else
                 DefaultTextStyle.merge(style: promptStyle, child: Text.rich(
-                  PlayerName.promptSpan(context, promptParts, logic.players, metrics.promptFontSize), textAlign: TextAlign.center)),
+                  PlayerName.promptSpan(context, promptParts, logic.players, metrics.promptFontSize, style: promptStyle), textAlign: TextAlign.center)),
               if (teamChallenge != null && teamChallenge.onPhone) ...[
                 SizedBox(height: maxPromptHeight * 0.055),
                 ElevatedButton(
@@ -650,15 +638,8 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                     AppAudioController.instance.playTick();
                     _launchTeamVersus(teamChallenge);
                   },
-                  style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-                    backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
-                    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
-                    minimumSize: const Size(120, 48),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: LightButtonTone.borderRadius,
-                      side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none
-                    )
-                  )),
+                  style: GameActionButton.actionStyle(context, minimumSize: const Size(120, 48),
+                    side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none),
                   child: Text(
                     VersusText.of(context).value('start'),
                     textAlign: TextAlign.center,
@@ -731,17 +712,9 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
       AppAudioController.instance.playTick();
       _toggleTeamsModal();
     },
-    style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-      minimumSize: const Size(0, 50),
-      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context)
-          : LightButtonTone.first.fill(context, const Color(0xFF0066FF)),
-      foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+    style: GameActionButton.actionStyle(context, minimumSize: const Size(0, 50),
       padding: const EdgeInsets.symmetric(horizontal: 8),
-      shape: RoundedRectangleBorder(
-        borderRadius: LightButtonTone.borderRadius,
-        side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none
-      )
-    )),
+      side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none),
     child: Text(
       context.l10n.viewTeams,
       textAlign: TextAlign.center,
@@ -764,19 +737,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
       width: contentWidth,
       constraints: BoxConstraints(maxHeight: metrics.height * 0.76),
       padding: EdgeInsets.all(pad),
-      decoration: BoxDecoration(
-        color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-            ? AppEventPalette.panelColor
-            : (AppEventPalette.isSeasonal ? AppEventPalette.overlayBackground(context)
-                : (AppAccessibility.highContrast(context) ? Colors.black : AppEventPalette.background(context).color)),
-        gradient: AppEventPalette.isSeasonal || AppAccessibility.highContrast(context)
-            ? null : AppEventPalette.background(context).gradient,
-        borderRadius: BorderRadius.circular(contentWidth * 0.045),
-        border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.2)),
-        boxShadow: [
-          BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: metrics.padding(20), offset: Offset(0, metrics.gap(10)))
-        ]
-      ),
+      decoration: gameOverlayDecoration(context),
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -789,7 +750,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                   style: TextStyle(
                     fontSize: (contentWidth * 0.052).clamp(18.0, 24.0).toDouble() * LayoutMetrics.safety,
                     fontWeight: FontWeight.w700,
-                    color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF00CC)
+                    color: AppEventPalette.overlayAccent(context)
                   ),
                   textAlign: TextAlign.center
                 )
@@ -799,7 +760,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                   AppAudioController.instance.playTick();
                   Navigator.of(dialogContext).pop();
                 },
-                color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white,
+                color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.uiWhite,
                 iconSize: metrics.icon(24),
                 icon: const Icon(Icons.close),
                 tooltip: MaterialLocalizations.of(dialogContext).closeButtonTooltip
@@ -847,7 +808,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     final panelWidth = (metrics.dialogWidth(500) - 2 * metrics.dialogWidth(500) * 0.047 - metrics.dialogWidth(500) * 0.045) / 2;
     final panelPadding = panelWidth * 0.09;
     final playerHeight = metrics.buttonHeight * 0.86;
-    final highlight = AppAccessibility.highContrast(context) ? Colors.white
+    final highlight = AppAccessibility.highContrast(context) ? AppEventPalette.uiWhite
         : AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : color;
 
     void move(String player, bool destinationBlue) {
@@ -915,7 +876,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
           border: Border.all(
             width: candidateData.isNotEmpty ? 2 : 1,
             color: candidateData.isNotEmpty ? highlight : AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasRed
-                : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.1))
+                : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : AppEventPalette.uiWhite.withValues(alpha: 0.1))
           )
         ),
         child: Column(

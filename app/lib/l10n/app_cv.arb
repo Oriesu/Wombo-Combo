@@ -1,156 +1,142 @@
 {
   "@@locale": "cv",
-  "enterName": "Тархасшӑн, ят кӗртӗр",
-  "duplicateName": "Ку ят пур ӗнтӗ",
-  "nameTooLong": "Ят 15 паллӑран вӑрӑм пулма пултараймасть",
-  "gameYoNunca": "Эпӗ нихӑҫан та... туни ҫук",
-  "gameMostLikely": "Кам ытларах пултарӗ...?",
-  "gameTerribleDecisions": "Начар йышӑнусем",
-  "gameHorseRace": "Ут чуптарӑвӗ",
-  "gameTruthDare": "Тӗрӗслӗх е хӑюлӑх",
-  "game321Drink": "3, 2, 1...!",
-  "gameDrinkRoulette": "Ӗҫмелли рулетка",
-  "adultWarning": "Ку приложенире ҫитӗннисене валли темӑсем тата алкоголь ҫинчен асӑнусем пур. Вӑл ҫитӗннисем валли ҫеҫ",
-  "addNamesHint": "Ятсем хуш",
+  "achievementDescription_christmas_list_switch": "Раштавра вылякана Хӗл Мучин лайӑх тата шухӑ ачасен спискисем хушшинче куҫар.",
+  "achievementDescription_countdown_100": "100 каялла шутламалли ыйту тупӑр.",
+  "achievementDescription_countdown_300": "300 каялла шутламалли ыйту тупӑр.",
+  "achievementDescription_countdown_all": "Кашни каялла шутламалли ыйтӑва уҫӑр.",
+  "achievementDescription_daredevil_100": "100 хӑюлӑх тупӑр.",
+  "achievementDescription_daredevil_all": "Кашни хӑюлӑха уҫӑр.",
+  "achievementDescription_easter_eggs": "Мӑнкунта пытартнӑ ҫичӗ ҫӑмартана пурне те туп.",
+  "achievementDescription_filthy_rich": "Пӗр вӑхӑтра 1000 очко пух.",
+  "achievementDescription_generic_321_played": "Выля 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Пурте вылянӑ режимсене тӗрӗсле.",
+  "achievementDescription_generic_impostor_played": "Ултавҫӑ вылявне пӗр хут выля.",
+  "achievementDescription_generic_most_likely_played": "Чи шанчӑклӑ выля.",
+  "achievementDescription_generic_never_played": "Нихҫан та эпӗ нихҫан та выляман.",
+  "achievementDescription_generic_teams_played": "Командӑпа выляса илӗр.",
+  "achievementDescription_generic_terrible_played": "Хӑрушӑ йышӑнусем выля.",
+  "achievementDescription_generic_truth_dare_played": "Чӑнлӑх е хӑюлӑх выля.",
+  "achievementDescription_generic_versus_played": "Versus вылявне пӗр хут выля.",
+  "achievementDescription_halloween_jokers": "Хӗллоуинӑн тӑватӑ джокерне икӗ колодӑран та туп.",
+  "achievementDescription_horse_race_four_suits": "Тӑватӑ костюмран кашнинпех ҫӗнтерӗр.",
+  "achievementDescription_horse_race_played": "Лаша чупӑвӗ пуҫла.",
+  "achievementDescription_impostor_100": "Ултавҫӑ вылявӗнче гражданинсен 100 тӗрлӗ сӑмахне туп.",
+  "achievementDescription_impostor_all": "Ултавҫӑ вылявӗнче гражданинсен пур сӑмахне те туп.",
+  "achievementDescription_impostor_role_master": "Ултавҫӑ вылявӗнче пӗр выляканпа гражданин, ултавҫӑ тата вӑрттӑн вылякан пулса ҫӗнтер.",
+  "achievementDescription_minigame_explorer": "Пӗчӗк вылявсен галерейинчи 13 вылява пурне те выля.",
+  "achievementDescription_most_likely_legend": "Кашни чи шанчӑклӑ ыйтӑва уҫӑр.",
+  "achievementDescription_never_100": "100 нихҫан та эпӗ нихҫан та пулман ыйтусене тупӑр.",
+  "achievementDescription_never_300": "300 нихҫан та эпӗ нихҫан та пулман ыйтусене тупӑр.",
+  "achievementDescription_never_500": "500 нихҫан та эпӗ нихҫан та пулман ыйтусене тупӑр.",
+  "achievementDescription_never_all": "Кашни «Эпӗ нихӑҫан та... туни ҫук» ыйтӑва уҫӑр.",
+  "achievementDescription_roulette_master_of_gambling": "Рулетка ставкине нуль ҫине выляса илӗр.",
+  "achievementDescription_roulette_place_your_bets": "Пӗрре рулетка выля.",
+  "achievementDescription_team_challenge_champion": "Кашни команда задачине уҫӑр.",
+  "achievementDescription_terrible_decisions_expert": "Кашни хӑрушӑ йышӑнӑва уҫса парӑр.",
+  "achievementDescription_truth_seeker": "Кашни чӑнлӑха уҫса парӑр.",
+  "achievementDescription_wombo_combo_bottoms_up": "Ӗҫмелли ҫинчен калакан кашни сӑмаха пӗлӗр.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo вӑййа вӗҫлӗр.",
+  "achievementDescription_wombo_combo_geek": "Кашни ыйтӑва уҫӑр.",
+  "achievementDescription_wombo_combo_rulebook": "Кашни правилӑна уҫса парӑр.",
+  "achievementEasterEgg": "Пытартнӑ Мӑнкун ҫӑмарти",
+  "achievementsCount": "{completed} {total} уҫӑлнӑ",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Ӗҫе ҫӗклеме май килмерӗ.",
+  "achievementsLocked": "Ҫӑраҫҫи",
+  "achievementsPlayUnavailable": "Google Play Games ҫук. Хӑвӑрӑн ҫитӗнӳсене кунта курма пултаратӑр.",
+  "achievementsRefreshProgress": "Ӗҫе ҫӗнетмелле",
+  "achievementsTitle": "Ҫитӗнӳсем",
+  "achievementsUnlocked": "Уҫнӑ",
+  "achievementTitle_christmas_list_switch": "Раштав: Лайӑх-и е шухӑ-и?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Ҫӗнӗ ҫын",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Эксперт",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Легенда",
+  "achievementTitle_daredevil_100": "Чӑнлӑх е хӑюлӑх: Хӑюллӑ",
+  "achievementTitle_daredevil_all": "Чӑнлӑх е хӑюлӑх: Хӑюллӑ II",
+  "achievementTitle_easter_eggs": "Мӑнкун: Ҫӑмарта шыракан",
+  "achievementTitle_filthy_rich": "Питӗ пуян",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: каялла шутлама пуҫларӗҫ",
+  "achievementTitle_generic_all_played": "Парти режимӗн эксплорерӗ",
+  "achievementTitle_generic_impostor_played": "Ултавҫӑ: Шанмасӑр",
+  "achievementTitle_generic_most_likely_played": "Чи шанчӑклӑ: Пӗрремӗш суйласа илӳ",
+  "achievementTitle_generic_never_played": "Эпӗ нихҫан та пулман: пӗрремӗш тур",
+  "achievementTitle_generic_teams_played": "Команда ыйтӑвӗсем: Команда выляканӗ",
+  "achievementTitle_generic_terrible_played": "Хӑрушӑ йышӑнусем: йывӑр суйласа илӳ",
+  "achievementTitle_generic_truth_dare_played": "Чӑнлӑх е хӑюлӑх: сирӗн хускану",
+  "achievementTitle_generic_versus_played": "Versus: Пӗрремӗш ӑмӑрту",
+  "achievementTitle_halloween_jokers": "Апокалипсисӑн тӑватӑ джокерӗ",
+  "achievementTitle_horse_race_four_suits": "Лаша чупӑвӗ: тӑватӑ костюм",
+  "achievementTitle_horse_race_played": "Лаша чупӑвӗ: пуҫламӑш йӗр",
+  "achievementTitle_impostor_100": "Ултавҫӑ: Ултав ӑсти",
+  "achievementTitle_impostor_all": "Ултавҫӑ: Легенда",
+  "achievementTitle_impostor_role_master": "Пур рольсен ӑсти",
+  "achievementTitle_minigame_explorer": "Пӗчӗк вылявсем тӗпчевҫи",
+  "achievementTitle_most_likely_legend": "Чи шанчӑклӑ легенда",
+  "achievementTitle_never_100": "Эпӗ нихҫан та пулман: Ҫӗнӗ ҫын",
+  "achievementTitle_never_300": "Эпӗ нихҫан та пулман: яланхи",
+  "achievementTitle_never_500": "Эпӗ нихҫан та: эксперт",
+  "achievementTitle_never_all": "Эпӗ нихҫан та пулман: Легенда",
+  "achievementTitle_roulette_master_of_gambling": "Рулетка: Вӑйӑ ӑсти",
+  "achievementTitle_roulette_place_your_bets": "Рулетка: ставкӑсем тӑвӑр",
+  "achievementTitle_team_challenge_champion": "Команда ӑмӑртӑвӗн чемпионӗ",
+  "achievementTitle_terrible_decisions_expert": "Хӑрушӑ йышӑнусем тӑвакан эксперт",
+  "achievementTitle_truth_seeker": "Чӑнлӑх е хӑюлӑх: Чӑнлӑх шыравҫи",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Аялтан ҫӳлелле",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Чемпион",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Гик",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo правилӑсем",
   "add": "Хуш",
+  "addNamesHint": "Ятсем хуш",
   "addNamesUnlockModes": "Тата режимсене, чӗнӳсене тата ыйтусене уҫма вӑйӑҫсем хушӑр",
-  "discards": "Пӑрахнӑ картӑсем",
-  "empty": "Пушӑ",
-  "placeYourBets": "Ставкӑрсене лартӑр!",
-  "deck": "Карта колоди",
-  "deckCards": "{count, plural, =0{0 карта} =1{1 карта} other{{count} карта}}",
-  "@deckCards": {
+  "adultWarning": "Ку приложенире ҫитӗннисене валли темӑсем тата алкоголь ҫинчен асӑнусем пур. Вӑл ҫитӗннисем валли ҫеҫ",
+  "appearanceApply": "Усӑ кур",
+  "appearanceBlue": "Кӑвак",
+  "appearanceButton": "Тӳме {n}",
+  "@appearanceButton": {
     "placeholders": {
-      "count": {
+      "n": {
         "type": "int"
       }
     }
   },
-  "playAgain": "Тепӗр хут вӑйӑ",
-  "drawCard": "Карта ил",
-  "raceAboutToStart": "Чуптару пуҫланать!",
-  "betOnWinningHorse": "Ҫӗнтерет тесе шутланӑ ут ҫине ставка лартӑр",
-  "startRace": "Чуптарӑва пуҫла",
-  "back": "Каялла",
-  "suitOros": "Укҫа",
-  "suitCopas": "Кубоксем",
-  "suitEspadas": "Хӗҫсем",
-  "suitBastos": "Патаксем",
-  "turnOf": "Черет:",
-  "drinkForEachMissing": "Калама маннӑ кашни япала валли ӗҫ",
-  "nextPlayer": "Тепӗр вӑйӑҫ",
-  "thoseWhoDidDrink": "Ун тунисем ӗҫеҫҫӗ! 🍻",
-  "yoNuncaUpper": "ЭПӖ НИХӐҪАН ТА... ТУНИ ҪУК",
-  "mostLikelyUpper": "КАМ ЫТЛАРАХ ПУЛТАРӖ...?",
-  "whatDoYouPreferUpper": "ЭСӖ МӖН СУЙЛАН?",
-  "choose": "Суйла:",
-  "truthUpper": "ТӖРӖСЛӖХ",
-  "dareUpper": "ХӐЮЛӐХ",
-  "playersLabel": "Вӑйӑҫсем:",
-  "nextChallenge": "Тепӗр хӑюлӑх",
-  "viewTeams": "Командӑсене пӑх",
-  "teams": "Командӑсем",
-  "blueTeam": "Кӑвак команда",
-  "redTeam": "Хӗрлӗ команда",
-  "managePlayers": "Вӑйӑҫсене ертсе пыр",
-  "managePlayersButton": "Вӑйӑҫсене ертсе пыр",
-  "playerNameHint": "Вӑйӑҫ ячӗ",
-  "currentPlayers": "Хальхи вӑйӑҫсем ({count})",
-  "@currentPlayers": {
+  "appearanceDarkMode": "Тӗттӗм режим",
+  "appearanceEventInterface": "Уявсен интерфейсӗ",
+  "appearanceGreen": "Симӗс",
+  "appearanceInvalidColor": "Шурӑпа хура тӗссене юрамасть.",
+  "appearanceLightColor": "Светлӑ интерфейс тӗсӗ",
+  "appearanceNormalOnly": "Яланхи интерфейс валли; уявсем хӑйсен тӗсӗсене упраса хӑвараҫҫӗ.",
+  "appearanceRed": "Хӗрлӗ",
+  "appearanceTitle": "Тӑс̧ӗ-пичӗ",
+  "appStartupFailed": "Пуҫлаймарӗ Wombo Combo.\n{error}",
+  "@appStartupFailed": {
     "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "changesSavedAutomatically": "Улшӑнусем автоматла сыхланаҫҫӗ",
-  "playersReady": "{count, plural, =1{1 вӑйӑҫ хатӗр} other{{count} вӑйӑҫ хатӗр}}",
-  "@playersReady": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "cellRuleTitle": "Правило",
-  "cellChallengeTitle": "Хӑюлӑх",
-  "cellGeekQuestionTitle": "Гик ыйтӑвӗ",
-  "everyoneAnswers": "Пурте хуравлаҫҫӗ",
-  "selectedPlayerDrinks": "Суйланӑ вӑйӑҫ ӗҫет",
-  "truthTitle": "Тӗрӗслӗх",
-  "everyoneFinishesDrink": "Пурте хӑйсен ӗҫмеллине пӗтереҫҫӗ!",
-  "drinkTitle": "Ӗҫ!",
-  "cheers": "Сывлӑхшӑн 🍻",
-  "drinkActionTitle": "Ӗҫсе пӗтер!",
-  "preferenceTitle": "Эсӗ мӗн суйлан?",
-  "preferenceExplanation": "Пурте хуравлаҫҫӗ; сахалраххисем ӗҫеҫҫӗ",
-  "communistRoundContent": "КОММУНИСТЛА РАУНД ☭: пӗр вӑйӑҫ ӗҫмелле пулсан, пурте ӗҫеҫҫӗ",
-  "communistRoundTitle": "КОММУНИСТЛА РАУНД!",
-  "everyoneDrinks": "Пурте ӗҫеҫҫӗ!",
-  "cellLabel": "Клетка:",
-  "wait": "Кӗт...",
-  "tapDiceToRoll": "Кубик ҫине пус\nпӑрахма",
-  "tapAnywhereToContinue": "Малалла кайма кирек ӑҫта пус",
-  "cellNumber": "Клетка {number}",
-  "@cellNumber": {
-    "placeholders": {
-      "number": {
-        "type": "int"
-      }
-    }
-  },
-  "startTimer": "Таймер пуҫла",
-  "secondsRemaining": "секунд юлнӑ",
-  "skipTimer": "Таймер ҫине сик",
-  "timeUp": "Вӑхӑт пӗтрӗ!",
-  "continueButton": "Малалла",
-  "congratulations": "Саламлатпӑр!",
-  "playerWon": "{player} вӑйӑра ҫӗнтерчӗ",
-  "@playerWon": {
-    "placeholders": {
-      "player": {
+      "error": {
         "type": "String"
       }
     }
   },
-  "thanksForPlaying": "Wombo Combo вӑйӑшӑн тав!",
-  "noBetsYet": "Ставкӑсем ҫук-ха",
-  "myBets": "Ман ставкӑсем:",
-  "rouletteRed": "Хӗрлӗ",
-  "rouletteBlack": "Хура",
-  "rouletteGreen": "Симӗс",
-  "@rouletteGreen": {
-    "description": "Color verde de la ruleta"
-  },
-  "rouletteEven": "Тӗкӗр",
-  "rouletteOdd": "Тӗкӗр мар",
-  "rouletteFirstDozen": "1-мӗш вунӑ иккӗ",
-  "rouletteSecondDozen": "2-мӗш вунӑ иккӗ",
-  "rouletteThirdDozen": "3-мӗш вунӑ иккӗ",
-  "rouletteColumnOne": "Колонка 1",
-  "rouletteColumnTwo": "Колонка 2",
-  "rouletteColumnThree": "Колонка 3",
-  "roulettePayoutTwoToOne": "2 к 1",
-  "rouletteRedUpper": "ХӖРЛӖ",
-  "rouletteBlackUpper": "ХУРА",
-  "rouletteEvenUpper": "ТӖКӖР",
-  "rouletteOddUpper": "ТӖКӖР МАР",
-  "sipCount": "{count, plural, =1{1 сыпӑм} other{{count} сыпӑм}}",
-  "@sipCount": {
+  "back": "Каялла",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
     "placeholders": {
-      "count": {
-        "type": "int"
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
       }
     }
   },
-  "hidalgoCount": "{count, plural, =1{1 стакан} other{{count} стакан}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
+  "betOnWinningHorse": "Ҫӗнтерет тесе шутланӑ ут ҫине ставка лартӑр",
   "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
   "@betWinDetail": {
     "placeholders": {
@@ -168,19 +154,68 @@
       }
     }
   },
-  "betLossDetail": "{bet}: -{amount}",
-  "@betLossDetail": {
+  "blueTeam": "Кӑвак команда",
+  "boardModeNormal": "Яланхи",
+  "boardModeWithAlcohol": "Алкогольпе",
+  "bugReportAdditionalInfoHint": "Мӗн пулчӗ? Мӗн пуласса кӗтнӗ эсӗ?",
+  "bugReportAdditionalInfoLabel": "Хушма информаци",
+  "bugReportCategoryFunctionality": "Функционаллӑх",
+  "bugReportCategoryOther": "Ытти",
+  "bugReportCategoryTranslation": "Куҫару",
+  "bugReportDiagnosticsNote": "Хальхи экранри техника даннӑйӗсем автоматла майпа кӗреҫҫӗ. Вылякансен ячӗсене кӗртмен.",
+  "bugReportSend": "Отчет ярса парӑр",
+  "bugReportSendFailed": "Отчета ярса параймарӑмӑр",
+  "bugReportSendFailedCopied": "Яраймарӑмӑр. Отчета буфер ҫине ҫырса хунӑ.",
+  "bugReportSending": "Яратӑп...",
+  "bugReportSent": "Отчет ӑнӑҫлӑ ярса панӑ",
+  "bugReportTitle": "Йӑнӑш ҫинчен пӗлтерӗр",
+  "bugReportTypeLabel": "Йӑнӑш тӗсӗ",
+  "cellChallengeTitle": "Хӑюлӑх",
+  "cellGeekQuestionTitle": "Гик ыйтӑвӗ",
+  "cellLabel": "Клетка:",
+  "cellNumber": "Клетка {number}",
+  "@cellNumber": {
     "placeholders": {
-      "bet": {
-        "type": "String"
-      },
-      "amount": {
-        "type": "String"
+      "number": {
+        "type": "int"
       }
     }
   },
-  "winsSipsToDistribute": "{count, plural, =1{ПАРМА 1 СЫПӐМ ҪӖНТЕР} other{ПАРМА {count} СЫПӐМ ҪӖНТЕР}}",
-  "@winsSipsToDistribute": {
+  "cellRuleTitle": "Правило",
+  "changesSavedAutomatically": "Улшӑнусем автоматла сыхланаҫҫӗ",
+  "cheers": "Сывлӑхшӑн 🍻",
+  "choose": "Суйла:",
+  "christmasGoodTeam": "Лайӑх ачасем",
+  "christmasNaughtyTeam": "Шухӑ ачасем",
+  "communistRoundContent": "КОММУНИСТЛА РАУНД ☭: пӗр вӑйӑҫ ӗҫмелле пулсан, пурте ӗҫеҫҫӗ",
+  "communistRoundTitle": "КОММУНИСТЛА РАУНД!",
+  "congratulations": "Саламлатпӑр!",
+  "continueButton": "Малалла",
+  "currentPlayers": "Хальхи вӑйӑҫсем ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "ХӐЮЛӐХ",
+  "deck": "Карта колоди",
+  "deckCards": "{count, plural, =0{0 карта} =1{1 карта} other{{count} карта}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Пӑрахнӑ картӑсем",
+  "drawCard": "Карта ил",
+  "drinkActionTitle": "Ӗҫсе пӗтер!",
+  "drinkForEachMissing": "Калама маннӑ кашни япала валли ӗҫ",
+  "drinkingRules": "Эрех ӗҫес йӗркесем",
+  "drinksHidalgos": "{count, plural, =1{1 СТАКАН ӖҪ} other{{count} СТАКАН ӖҪ}}",
+  "@drinksHidalgos": {
     "placeholders": {
       "count": {
         "type": "int"
@@ -195,29 +230,180 @@
       }
     }
   },
-  "winsHidalgosToDistribute": "{count, plural, =1{ПАРМА 1 СТАКАН ҪӖНТЕР} other{ПАРМА {count} СТАКАН ҪӖНТЕР}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksHidalgos": "{count, plural, =1{1 СТАКАН ӖҪ} other{{count} СТАКАН ӖҪ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "noChanges": "УЛШӐНУ ҪУК",
+  "drinkTitle": "Ӗҫ!",
+  "duplicateName": "Ку ят пур ӗнтӗ",
+  "empty": "Пушӑ",
+  "enterName": "Тархасшӑн, ят кӗртӗр",
+  "everyoneDrinks": "Пурте ӗҫеҫҫӗ!",
+  "everyoneFinishesDrink": "Пурте хӑйсен ӗҫмеллине пӗтереҫҫӗ!",
+  "everyoneWins": "Пурте ҫӗнтереҫҫӗ!",
   "firstPlayer": "Пӗрремӗш вӑйӑҫ",
-  "previous": "Малтанхи",
+  "fortuneWheel": "Ӑнӑҫу урапи",
+  "frikiQuestionPenalty": "Ҫӗнӗ хурав тупайман е каланӑ хуравне каллех каланӑ ҫын хӑйӗн ӗҫмеллине ӗҫсе пӗтерет.",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Йӑнӑш: Плата настройка туман",
+  "gameDrinkRoulette": "Ӗҫмелли рулетка",
+  "gameHorseRace": "Ут чуптарӑвӗ",
+  "gameImpostor": "Ултавҫӑ",
+  "gameMostLikely": "Кам ытларах пултарӗ...?",
+  "gameTerribleDecisions": "Начар йышӑнусем",
+  "gameTruthDare": "Тӗрӗслӗх е хӑюлӑх",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Эпӗ нихӑҫан та... туни ҫук",
+  "hidalgoCount": "{count, plural, =1{1 стакан} other{{count} стакан}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Виджета активлатма приложенине пӗрре уҫӑр",
+  "horseRaceProgressA11y": "{suit}: {total} тапхӑртан {position}-мӗшӗ",
+  "impostorTextAllImpostorsFound": "Пур ултавҫӑсене те тупнӑ!",
+  "impostorTextAtLeastThree": "Сахалтан та 3 вылякан кирлӗ.",
+  "impostorTextBeginDiscussion": "Сӳтсе явма пуҫлӑр",
+  "impostorTextChooseElimination": "Кама пӗтермеллине суйласа илӗр. Эсир хӑвӑршӑн сасӑлама пултараймастӑр.",
+  "impostorTextConfirmVote": "Сасӑлава ҫирӗплетӗр",
+  "impostorTextDescribeWords": "Сӑмахсене тӳррӗн каламасӑр ҫырса кӑтартӑр. Кам суя тунине пӗлӗр.",
+  "impostorTextEliminatedPlayer": "Пӗтернӗ вылякан",
+  "impostorTextEveryonesRoles": "Кашни ҫыннӑн ролӗсем",
+  "impostorTextFinishRevealRoles": "Рольсене вӗҫлесе уҫса парӑр",
+  "impostorTextFirstToSpeak": "Чи малтан калаҫмалла",
+  "impostorTextGameOver": "Вӑйӑ пӗтрӗ",
+  "impostorTextHideCard": "Карточкӑна пытар",
+  "impostorTextImpostor": "Ултавҫӑ",
+  "impostorTextImpostorCard": "Эсӗ — ултавҫӑ. Пӗрлешӗр!",
+  "impostorTextImpostorCounter": "Ултавҫӑсем (сӑмах ҫук)",
+  "impostorTextImpostorsWin": "Ултавҫӑсем ытти вылякансемпе пӗр тан е вӗсенчен ытларах.",
+  "impostorTextKeyWords": "Тӗп сӑмахсем",
+  "impostorTextKeyWordsInfo": "Кашни икӗ ахаль ҫыншӑн пӗр сӑмахран ытла мар (виҫҫӗ таран). Сӑмахсене валеҫсе параҫҫӗ: кашни вылякан пӗр карточка кӑна илет.",
+  "impostorTextManualVotingInfo": "Мӗнле сасӑламаллине хӑвӑрах татса парӑр. Приложени ҫав сасӑсене пухмасть.",
+  "impostorTextMultipleRounds": "Темиҫе сасӑлав турӗ",
+  "impostorTextMultipleRoundsInfo": "Пур ултавҫӑсене те тупиччен е вӗсем юлнӑ ытти вылякансен шучӗпе танлашиччен ҫапла тӑвӑр.",
+  "impostorTextNewGame": "Çӗнӗ вӑйӑ",
+  "impostorTextNextPlayer": "Тепӗр вылякан",
+  "impostorTextNextRound": "Тепӗр тур",
+  "impostorTextPassTo": "Ҫакна куҫар",
+  "impostorTextPassVoter": "Прибора суйлавҫӑна парӑр. Суйласа илнине урӑх никам та курмалла мар.",
+  "impostorTextPlayerCount": "{count} вылякан",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Яланхи",
+  "impostorTextRevealCard": "Карточкӑна уҫса пар",
+  "impostorTextRoleLimits": "Ултавҫӑсем: ҫурринчен те сахалрах. Ултавҫӑсемпе вӑрттӑн ӗҫлекенсем пӗрлешсен: ҫурри вылякансенчен ытла мар.",
+  "impostorTextRoleValue": "Роль: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Ҫаврашка {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Сирӗн вӑрттӑн карточка",
+  "impostorTextSecretVoting": "Вӑрттӑн сасӑлав",
+  "impostorTextSecretVotingInfo": "Кашни вылякан уйрӑм сасӑлать.",
+  "impostorTextSeeFinalResult": "Юлашки результата пӑхӑр",
+  "impostorTextSetUpGame": "Вӑйӑ йӗркеле",
+  "impostorTextShowCandidates": "Кандидатсене кӑтартӑр",
+  "impostorTextStartError": "Вӑййа пуҫлаймарӑм. Настройкӑсене тӗрӗслӗр.",
+  "impostorTextStartGame": "Вӑйӑ пуҫла",
+  "impostorTextStartSecretVoting": "Вӑрттӑн сасӑлама пуҫлӑр",
+  "impostorTextTimeToGiveClues": "Ҫул кӑтартма вӑхӑт!",
+  "impostorTextUndercover": "Вӑрттӑн",
+  "impostorTextUndercoverCounter": "Вӑрттӑн (пӗр евӗрлӗ сӑмах)",
+  "impostorTextUndercoverInfo": "Вӑрттӑн вылякан урӑх сӑмах курать те вӗсен рольне пӗлмест.",
+  "impostorTextVoteAgain": "Тепӗр хут сасӑлӑр",
+  "impostorTextVotesCount": "{count} сасӑ",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Сасӑлав вӗҫленчӗ.",
+  "impostorTextVotingResults": "Сасӑлав результачӗсем",
+  "impostorTextVotingTie": "Галстук: никама та пӗтермеҫҫӗ.",
   "lastPlayer": "Юлашки вӑйӑҫ",
+  "losingTeamDrinks": "Ҫӗнтерӗлнӗ команда ӗҫет",
+  "managePlayers": "Вӑйӑҫсене ертсе пыр",
+  "managePlayersButton": "Вӑйӑҫсене ертсе пыр",
+  "manageTeam": "Командӑна ерт",
+  "mostLikelyUpper": "КАМ ЫТЛАРАХ ПУЛТАРӖ...?",
+  "myBets": "Ман ставкӑсем:",
+  "nameTooLong": "Ят 15 паллӑран вӑрӑм пулма пултараймасть",
   "next": "Тепӗр",
-  "spinRoulette": "Рулеткана ҫавӑр",
-  "rouletteResult": "Рулетка результачӗ",
+  "nextChallenge": "Тепӗр хӑюлӑх",
+  "nextPlayer": "Тепӗр вӑйӑҫ",
+  "noBetsYet": "Ставкӑсем ҫук-ха",
+  "noChanges": "УЛШӐНУ ҪУК",
+  "placeYourBets": "Ставкӑрсене лартӑр!",
+  "playAgain": "Тепӗр хут вӑйӑ",
+  "playerNameHint": "Вӑйӑҫ ячӗ",
+  "playersLabel": "Вӑйӑҫсем:",
+  "playersReady": "{count, plural, =1{1 вӑйӑҫ хатӗр} other{{count} вӑйӑҫ хатӗр}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} вӑйӑра ҫӗнтерчӗ",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Пурте хуравлаҫҫӗ; сахалраххисем ӗҫеҫҫӗ",
+  "preferenceTitle": "Эсӗ мӗн суйлан?",
+  "previous": "Малтанхи",
+  "privacyOptionsTooltip": "Конфиденциаллӑх опцийӗсем",
+  "raceAboutToStart": "Чуптару пуҫланать!",
+  "redTeam": "Хӗрлӗ команда",
+  "rewardShop_balance": "Баланс",
+  "rewardShop_billiards": "Бильярд шари",
+  "rewardShop_bowling": "Боулинг кегли",
+  "rewardShop_bunny": "Мӑнкун мулкачӗ",
+  "rewardShop_buy": "Туян",
+  "rewardShop_can": "Газлӑ ӗҫмелли шыв банки",
+  "rewardShop_controller": "Вылӑн контроллерӗ",
+  "rewardShop_dart": "Дартс ухи",
+  "rewardShop_disco": "Диско шари",
+  "rewardShop_fortuneWheel": "Ӑнӑҫу урапи",
+  "rewardShop_gift": "Хӗл Мучи",
+  "rewardShop_glass": "Пушӑ стакан",
+  "rewardShop_heel": "Ҫӳллӗ каблук",
+  "rewardShop_horse": "Ут",
+  "rewardShop_ice": "Пӑр кубикӗ",
+  "rewardShop_images": "Вылякансен паллисем",
+  "rewardShop_impostor": "Ултавҫӑ",
+  "rewardShop_joker": "Джокер",
+  "rewardShop_linkedPlayers": "Вылякансене пӗрлештер",
+  "rewardShop_manualIcons": "Вылякансен паллисене суйла",
+  "rewardShop_nextRefresh": "{time} хыҫҫӑн ҫӗнетӗлӗ",
+  "rewardShop_phone": "Телефон",
+  "rewardShop_pumpkin": "Кавӑн",
+  "rewardShop_soda": "Газлӑ ӗҫмелли шыв бутылки",
+  "rewardShop_title": "Парне лавкки",
+  "rouletteBlack": "Хура",
+  "rouletteBlackUpper": "ХУРА",
   "rouletteColorResult": "Тӗс: {color}",
   "@rouletteColorResult": {
     "placeholders": {
@@ -226,315 +412,193 @@
       }
     }
   },
-  "tapToSkip": "Сиксе иртме пус",
-  "homeWidgetFirstLaunch": "Виджета активлатма приложенине пӗрре уҫӑр",
-  "achievementsTitle": "Ҫитӗнӳсем",
-  "achievementsRefreshProgress": "Ӗҫе ҫӗнетмелле",
-  "achievementsLoadError": "Ӗҫе ҫӗклеме май килмерӗ.",
-  "achievementsCount": "{completed} {total} уҫӑлнӑ",
-  "achievementsUnlocked": "Уҫнӑ",
-  "achievementsLocked": "Ҫӑраҫҫи",
-  "achievementsPlayUnavailable": "Google Play Games ҫук. Хӑвӑрӑн ҫитӗнӳсене кунта курма пултаратӑр.",
-  "supportOpenLinkFailed": "Ссылкӑна уҫма май килмерӗ.",
-  "supportProjectTooltip": "Проекта пулӑшӑр",
-  "privacyOptionsTooltip": "Конфиденциаллӑх опцийӗсем",
-  "volumeTooltip": "Том",
-  "gameBoardNotConfigured": "Йӑнӑш: Плата настройка туман",
-  "webLoadGamesFailed": "Вӑйӑсене ҫӗклеме май килмерӗ. Хӑвӑрӑн ҫыхӑнӑва тӗрӗслӗр.",
-  "appStartupFailed": "Пуҫлаймарӗ Wombo Combo.\n{error}",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo правилӑсем",
-  "achievementDescription_wombo_combo_rulebook": "Кашни правилӑна уҫса парӑр.",
-  "achievementTitle_team_challenge_champion": "Команда ӑмӑртӑвӗн чемпионӗ",
-  "achievementDescription_team_challenge_champion": "Кашни команда задачине уҫӑр.",
-  "achievementTitle_terrible_decisions_expert": "Хӑрушӑ йышӑнусем тӑвакан эксперт",
-  "achievementDescription_terrible_decisions_expert": "Кашни хӑрушӑ йышӑнӑва уҫса парӑр.",
-  "achievementTitle_truth_seeker": "Чӑнлӑх е хӑюлӑх: Чӑнлӑх шыравҫи",
-  "achievementDescription_truth_seeker": "Кашни чӑнлӑха уҫса парӑр.",
-  "achievementTitle_wombo_combo_geek": "Wombo Combo Гик",
-  "achievementDescription_wombo_combo_geek": "Кашни ыйтӑва уҫӑр.",
-  "achievementTitle_most_likely_legend": "Чи шанчӑклӑ легенда",
-  "achievementDescription_most_likely_legend": "Кашни чи шанчӑклӑ ыйтӑва уҫӑр.",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Аялтан ҫӳлелле",
-  "achievementDescription_wombo_combo_bottoms_up": "Ӗҫмелли ҫинчен калакан кашни сӑмаха пӗлӗр.",
-  "achievementTitle_wombo_combo_champion": "Wombo Combo Чемпион",
-  "achievementDescription_wombo_combo_champion": "Wombo Combo вӑййа вӗҫлӗр.",
-  "achievementTitle_roulette_place_your_bets": "Рулетка: ставкӑсем тӑвӑр",
-  "achievementDescription_roulette_place_your_bets": "Пӗрре рулетка выля.",
-  "achievementTitle_roulette_master_of_gambling": "Рулетка: Вӑйӑ ӑсти",
-  "achievementDescription_roulette_master_of_gambling": "Рулетка ставкине нуль ҫине выляса илӗр.",
-  "achievementTitle_daredevil_100": "Чӑнлӑх е хӑюлӑх: Хӑюллӑ",
-  "achievementDescription_daredevil_100": "100 хӑюлӑх тупӑр.",
-  "achievementTitle_daredevil_all": "Чӑнлӑх е хӑюлӑх: Хӑюллӑ II",
-  "achievementDescription_daredevil_all": "Кашни хӑюлӑха уҫӑр.",
-  "achievementTitle_countdown_100": "3, 2, 1...!: Ҫӗнӗ ҫын",
-  "achievementDescription_countdown_100": "100 каялла шутламалли ыйту тупӑр.",
-  "achievementTitle_countdown_300": "3, 2, 1...!: Эксперт",
-  "achievementDescription_countdown_300": "300 каялла шутламалли ыйту тупӑр.",
-  "achievementTitle_countdown_all": "3, 2, 1...!: Легенда",
-  "achievementDescription_countdown_all": "Кашни каялла шутламалли ыйтӑва уҫӑр.",
-  "achievementTitle_never_100": "Эпӗ нихҫан та пулман: Ҫӗнӗ ҫын",
-  "achievementDescription_never_100": "100 нихҫан та эпӗ нихҫан та пулман ыйтусене тупӑр.",
-  "achievementTitle_never_300": "Эпӗ нихҫан та пулман: яланхи",
-  "achievementDescription_never_300": "300 нихҫан та эпӗ нихҫан та пулман ыйтусене тупӑр.",
-  "achievementTitle_never_500": "Эпӗ нихҫан та: эксперт",
-  "achievementDescription_never_500": "500 нихҫан та эпӗ нихҫан та пулман ыйтусене тупӑр.",
-  "achievementTitle_never_all": "Эпӗ нихҫан та пулман: Легенда",
-  "achievementDescription_never_all": "Кашни «Эпӗ нихӑҫан та... туни ҫук» ыйтӑва уҫӑр.",
-  "achievementTitle_horse_race_played": "Лаша чупӑвӗ: пуҫламӑш йӗр",
-  "achievementDescription_horse_race_played": "Лаша чупӑвӗ пуҫла.",
-  "achievementTitle_horse_race_four_suits": "Лаша чупӑвӗ: тӑватӑ костюм",
-  "achievementDescription_horse_race_four_suits": "Тӑватӑ костюмран кашнинпех ҫӗнтерӗр.",
-  "achievementTitle_generic_never_played": "Эпӗ нихҫан та пулман: пӗрремӗш тур",
-  "achievementDescription_generic_never_played": "Нихҫан та эпӗ нихҫан та выляман.",
-  "achievementTitle_generic_most_likely_played": "Чи шанчӑклӑ: Пӗрремӗш суйласа илӳ",
-  "achievementDescription_generic_most_likely_played": "Чи шанчӑклӑ выля.",
-  "achievementTitle_generic_terrible_played": "Хӑрушӑ йышӑнусем: йывӑр суйласа илӳ",
-  "achievementDescription_generic_terrible_played": "Хӑрушӑ йышӑнусем выля.",
-  "achievementTitle_generic_truth_dare_played": "Чӑнлӑх е хӑюлӑх: сирӗн хускану",
-  "achievementDescription_generic_truth_dare_played": "Чӑнлӑх е хӑюлӑх выля.",
-  "achievementTitle_generic_321_played": "3, 2, 1...!: каялла шутлама пуҫларӗҫ",
-  "achievementDescription_generic_321_played": "Выля 3, 2, 1...!",
-  "achievementTitle_generic_teams_played": "Команда ыйтӑвӗсем: Команда выляканӗ",
-  "achievementDescription_generic_teams_played": "Командӑпа выляса илӗр.",
-  "achievementTitle_generic_all_played": "Парти режимӗн эксплорерӗ",
-  "achievementDescription_generic_all_played": "Пурте вылянӑ режимсене тӗрӗсле.",
-  "@achievementsCount": {
+  "rouletteColumnOne": "Колонка 1",
+  "rouletteColumnThree": "Колонка 3",
+  "rouletteColumnTwo": "Колонка 2",
+  "rouletteEven": "Тӗкӗр",
+  "rouletteEvenUpper": "ТӖКӖР",
+  "rouletteFirstDozen": "1-мӗш вунӑ иккӗ",
+  "rouletteGreen": "Симӗс",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Тӗкӗр мар",
+  "rouletteOddUpper": "ТӖКӖР МАР",
+  "roulettePayoutTwoToOne": "2 к 1",
+  "rouletteRed": "Хӗрлӗ",
+  "rouletteRedUpper": "ХӖРЛӖ",
+  "rouletteResult": "Рулетка результачӗ",
+  "rouletteSecondDozen": "2-мӗш вунӑ иккӗ",
+  "rouletteThirdDozen": "3-мӗш вунӑ иккӗ",
+  "secondsRemaining": "секунд юлнӑ",
+  "selectedPlayerDrinks": "Суйланӑ вӑйӑҫ ӗҫет",
+  "sipCount": "{count, plural, =1{1 сыпӑм} other{{count} сыпӑм}}",
+  "@sipCount": {
     "placeholders": {
-      "completed": {
-        "type": "int"
-      },
-      "total": {
+      "count": {
         "type": "int"
       }
     }
   },
-  "@appStartupFailed": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "gameWomboCombo": "Wombo Combo",
-  "bugReportTitle": "Йӑнӑш ҫинчен пӗлтерӗр",
-  "bugReportTypeLabel": "Йӑнӑш тӗсӗ",
-  "bugReportCategoryTranslation": "Куҫару",
-  "bugReportCategoryFunctionality": "Функционаллӑх",
-  "bugReportCategoryOther": "Ытти",
-  "bugReportAdditionalInfoLabel": "Хушма информаци",
-  "bugReportAdditionalInfoHint": "Мӗн пулчӗ? Мӗн пуласса кӗтнӗ эсӗ?",
-  "bugReportDiagnosticsNote": "Хальхи экранри техника даннӑйӗсем автоматла майпа кӗреҫҫӗ. Вылякансен ячӗсене кӗртмен.",
-  "bugReportSend": "Отчет ярса парӑр",
-  "bugReportSending": "Яратӑп...",
-  "bugReportSent": "Отчет ӑнӑҫлӑ ярса панӑ",
-  "bugReportSendFailedCopied": "Яраймарӑмӑр. Отчета буфер ҫине ҫырса хунӑ.",
-  "bugReportSendFailed": "Отчета ярса параймарӑмӑр",
+  "skipTimer": "Таймер ҫине сик",
+  "spinRoulette": "Рулеткана ҫавӑр",
+  "startRace": "Чуптарӑва пуҫла",
+  "startTimer": "Таймер пуҫла",
+  "suitBastos": "Патаксем",
+  "suitCopas": "Кубоксем",
+  "suitEspadas": "Хӗҫсем",
+  "suitOros": "Укҫа",
+  "supportLicenses": "Wombo Combo ҫинчен",
   "supportOnlineProjects": "Эсир мана хамӑн проектсене онлайнра тытма пулӑшма пултаратӑр!",
+  "supportOpenLinkFailed": "Ссылкӑна уҫма май килмерӗ.",
   "supportOtherProjects": "Ытти проектсем",
-  "fortuneWheel": "Ӑнӑҫу урапи",
-  "versusTextVersus": "Хирӗҫле",
-  "versusTextStart": "Пуҫла",
+  "supportProjectTooltip": "Проекта пулӑшӑр",
+  "tapAnywhereToContinue": "Малалла кайма кирек ӑҫта пус",
+  "tapDiceToRoll": "Кубик ҫине пус\nпӑрахма",
+  "tapToSkip": "Сиксе иртме пус",
+  "teams": "Командӑсем",
+  "thanksForPlaying": "Wombo Combo вӑйӑшӑн тав!",
+  "thoseWhoDidDrink": "Ун тунисем ӗҫеҫҫӗ! 🍻",
+  "timeUp": "Вӑхӑт пӗтрӗ!",
+  "truthTitle": "Тӗрӗслӗх",
+  "truthUpper": "ТӖРӖСЛӖХ",
+  "turnOf": "Черет:",
+  "versusTextArmWrestle": "Армрестлинг",
+  "versusTextArmWrestleInfo": "Чавсасене ҫирӗп сӗтел ҫине хурӑр, алӑсене тытӑр та тепӗр выляканӑн аллине антарма тӑрӑшӑр. Ыратсан ҫийӗнчех чарӑнӑр.",
   "versusTextBetPrompt": "Кам ҫӗнтерӗ тесе шутлатӑр? Ставкӑсем тӑвӑр!",
-  "versusTextTicTacToeInfo": "Черетлӗ пулӑр. Ҫӗнтерме виҫҫӗн йӗр тӑвӑр.",
-  "versusTextCell": "Квадрат",
-  "versusTextEmptyCell": "пушӑ",
+  "versusTextBlackjack": "Блэкджек",
+  "versusTextBlackjackHit": "Карта ил",
+  "versusTextBlackjackInfo": "Хӑшпӗр вылякан икшер карта илет. Тата карта ил е чарӑн. 21-тен иртмен чи пысӑк сумма ҫӗнтерет.",
+  "versusTextBlackjackStand": "Чарӑн",
+  "versusTextBoardMatch": "---- тата ---- **** вăйăра ăмăртса выляççĕ",
   "versusTextCard": "Карточка",
-  "versusTextFaceDown": "питне аялалла",
-  "versusTextMatched": "танлаштарнӑ",
-  "versusTextHeart": "чӗре",
-  "versusTextCoin": "укҫа",
-  "versusTextDiamond": "алмаз",
-  "versusTextClover": "клевер",
-  "versusTextCrown": "корона",
-  "versusTextSpade": "кӗреҫе",
-  "versusTextUp": "Ҫӳлелле",
-  "versusTextDown": "Аялалла",
-  "versusTextPongField": "Портрет Понг. Ҫӳлти е аялти кӗсмене горизонтальлӗ шутарӑр.",
-  "versusTextRockPaper": "Чул, хут, хачӑ",
-  "versusTextOddsEvens": "Шанчӑксем е мӑшӑрсем",
-  "versusTextTicTacToe": "Тик-так",
-  "versusTextPong": "Ретро-понг",
-  "versusTextMemory": "Астӑвӑм",
-  "versusTextThumbWar": "Пӳрне вӑрҫи",
-  "versusTextStaring": "Старинг конкурсӗ",
-  "versusTextHighFive": "Рефлекслӑ дуэль",
-  "versusTextRockPaperInfo": "Виҫҫӗшӗнче иккӗшӗ те чул, хут е хачӑ кӑтартаҫҫӗ. Виҫӗ ҫӗнтерӳрен чи лайӑххи.",
-  "versusTextOddsEvensInfo": "Мӑшӑр мар е мӑшӑр суйласа илӗр, унтан кашниех пӗр вӑхӑтрах 0-ран пуҫласа 5 пӳрне таран кӑтартӑр. Вӗсене пӗрлештерсе ҫӗнтерӳҫе тупӑр.",
-  "versusTextThumbWarInfo": "Алӑсене ҫыхӑр та тепӗр выляканӑн пысӑк пӳрнине виҫӗ ҫеккунт хушши ҫаклатма тӑрӑшӑр.",
-  "versusTextStaringInfo": "Пӗр-пӗрне куҫран пӑхӑр. Чи малтан куҫне мӑч-мӑч хупать е кулать, ҫавӑ выляса ярать.",
-  "versusTextHighFiveInfo": "Аллусене тӑс. Тепӗр выляканӑн аллине туртса кӑлариччен шаккаса пӑхӑр. Кашни хӑтлану хыҫҫӑн рольсене улӑштарӑр.",
-  "versusTextTurn": "Ҫаврӑну:",
-  "versusTextWins": "ҫӗнтерет!",
-  "versusTextDraw": "Ӳкер!",
-  "versusTextMemoryInfo": "Пӗр пек мӑшӑрсем тупӑр. Шӑрпӑк сире тепӗр черет парать.",
-  "versusTextPongInfo": "Кашни вылякан хӑйӗн телефонӗн вӗҫӗнчи кӗсмене тытса тӑрать. Малтан 3 очко пухсан ҫӗнтерет.",
-  "versusTextAgain": "Тепӗр хут выля",
-  "versusTextAtLeastTwo": "Versus выляма сахалтан та икӗ вылякан хушӑр.",
+  "versusTextCardMatch": "Пӗр пек карточкӑсем",
+  "versusTextCardMatchCorrect": "Тӗрӗс! +1",
+  "versusTextCardMatchFalse": "Йӑнӑш! -1",
+  "versusTextCardMatchInfo": "Икӗ карточкӑна 20 ҫеккунт хушши пӑхӑр. Иккӗшӗ те пӗр пек хак кӑтартсан, тепӗр вылякан умӗн хӑвӑрӑн кнопкӑна пусӑр. Пӗрремӗш хут тӗрӗс ҫапсан 1 балл пухӑнать; хаксем уйрӑлса тӑнӑ чухне пусни 1 балл тӑрать. Чи пысӑк балл ҫӗнтерет.",
+  "versusTextCardMatchRound": "Мӑшӑр",
+  "versusTextCardMatchTap": "ПӖР КИЛНИ!",
+  "versusTextCardRank": "ранг",
+  "versusTextCell": "Квадрат",
+  "versusTextClockPass": "Телефона ҫак ҫынна парӑр",
+  "versusTextClockRunning": "Вӑхӑт пытаннӑ. Май килнӗ таран пилӗк ҫеккунт ҫывӑхарах чарӑнӑр.",
+  "versusTextClockStart": "Пуҫламӑш таймерӗ",
+  "versusTextClockStop": "ЧАРӐН!",
+  "versusTextClockTarget": "Тӗллев: 5.000 с",
   "versusTextClose": "Хуп",
-  "versusTextLeft": "Сулахай",
-  "versusTextRight": "Тӗрӗс",
+  "versusTextClover": "клевер",
+  "versusTextCoin": "укҫа",
+  "versusTextCrown": "корона",
+  "versusTextDanceDuel": "Ташӑ ҫапӑҫӑвӗ",
+  "versusTextDanceDuelInfo": "Иккӗшӗ те ушкӑн суйласа илнӗ юрӑпа е ритмпа 20 ҫеккунт ташлаҫҫӗ. Ыттисем пурте ҫӗнтерӳҫе суйласа илеҫҫӗ.",
+  "versusTextDiamond": "алмаз",
+  "versusTextDiceDuel": "Кубикпа ӑмӑрту",
+  "versusTextDiceDuelInfo": "Хӑшпӗр вылякан пӗр кубик ывӑтат. Чи пысӑк хисеп ҫӗнтерет; пӗрешкел хисепсем пулсан, ҫӗнтерӳҫӗ ҫук.",
+  "versusTextDiceRoll": "Кубик ывӑт",
+  "versusTextDraw": "Ӳкер!",
+  "versusTextEmptyCell": "пушӑ",
+  "versusTextFaceDown": "питне аялалла",
+  "versusTextFashionShow": "Подиум дуэль",
+  "versusTextFashionShowInfo": "Хӑвӑрӑн чи хӑйне евӗрлӗ взлетно-посадочнӑй ҫулпа черетпе утӑр. Сирӗн кашнинех 20 ҫеккунт таран вӑхӑт пур. Ушкӑн чи лайӑх подиумшӑн сасӑлать.",
+  "versusTextFlexibilityDuel": "Ҫемҫелӗх дуэлӗ",
+  "versusTextFlexibilityDuelInfo": "Тӳрӗ чӗркуҫҫисемпе тӑрӑр та ура пӳрнисене тӗкӗнме тӑрӑшӑр. Чӗркуҫҫине авмасӑр аяккарах ҫитекен вылякан ҫӗнтерет. Вӑйпа ан тӑсӑр.",
+  "versusTextFloorRaceDuel": "Урай чупӑвӗ",
+  "versusTextFloorRaceDuelInfo": "Уҫӑ та шанчӑклӑ урайӗнче иккӗшӗ те урисене пӗрле тытса, аллисене ӳт-пӳпе юнашар тытса выртаҫҫӗ. Ҫывӑхри килӗшӳллӗ финиша ҫитиччен тӑмасӑр чупӑр. Кансӗр пулсан чарӑнӑр.",
+  "versusTextHeart": "чӗре",
+  "versusTextHigher": "Аслӑрах",
+  "versusTextHigherContinue": "Тепӗр карточка",
+  "versusTextHigherCorrect": "Тӗрӗс!",
+  "versusTextHigherLower": "Ҫӳлте е аяларах",
+  "versusTextHigherLowerInfo": "Телефонпа черетпе калаҫӑр. Кашни вылякан тепӗр карт ҫӳллӗрех е аяларах пулассине пилӗк хутчен малтанах пӗлтерет. Туз чи пысӑкки; чи тӗрӗс прогнозсем ҫӗнтереҫҫӗ.",
+  "versusTextHigherPass": "Телефона ҫак ҫынна парӑр",
+  "versusTextHigherProgress": "Прогноз",
+  "versusTextHigherReady": "Манӑн карточкӑна кӑтарт",
+  "versusTextHigherWrong": "Ҫук!",
+  "versusTextHighFive": "Рефлекслӑ дуэль",
+  "versusTextHighFiveInfo": "Аллусене тӑс. Тепӗр выляканӑн аллине туртса кӑлариччен шаккаса пӑхӑр. Кашни хӑтлану хыҫҫӑн рольсене улӑштарӑр.",
+  "versusTextJokeDuel": "Начар шӳт дуэль",
+  "versusTextJokeDuelInfo": "Черетпе кулмасӑр ухмахла шӳтсем каласа парӑр. Чи малтан кулакан вылякан выляса ярать. Иккӗшӗ те кулмасан, ушкӑн чи кулӑшлине суйласа илет.",
+  "versusTextLightFalseStart": "Суя пуҫламӑш",
+  "versusTextLightFinished": "Пӗтернӗ",
+  "versusTextLightNoReaction": "Реакци ҫук",
+  "versusTextLightNow": "КАЙ!",
+  "versusTextLightPress": "ШАККАНИ!",
+  "versusTextLightWait": "КӖТ",
+  "versusTextLower": "Аялти",
+  "versusTextMatched": "танлаштарнӑ",
+  "versusTextMemory": "Астӑвӑм",
+  "versusTextMemoryInfo": "Пӗр пек мӑшӑрсем тупӑр. Шӑрпӑк сире тепӗр черет парать.",
+  "versusTextObjectFlirtDuel": "Япала илӗртӗвӗн дуэлӗ",
+  "versusTextObjectFlirtDuelInfo": "Кашни вылякан чӗрӗ мар япалана, сӑмахран, лампӑна е минтере, вылянчӑклӑн, пултаруллӑн мухтать. Ушкӑн чи кулӑшла спектакльшӗн сасӑлать.",
+  "versusTextOddsEvens": "Шанчӑксем е мӑшӑрсем",
+  "versusTextOddsEvensInfo": "Мӑшӑр мар е мӑшӑр суйласа илӗр, унтан кашниех пӗр вӑхӑтрах 0-ран пуҫласа 5 пӳрне таран кӑтартӑр. Вӗсене пӗрлештерсе ҫӗнтерӳҫе тупӑр.",
+  "versusTextParanormalStoryDuel": "Паранормальнӑй историсем",
+  "versusTextParanormalStoryDuelInfo": "Кашни вылякан хӑйӗн чи тӗлӗнмелле паранормаллӑ е вӑрттӑн историйӗпе паллаштарать. Ушкӑн чи витӗмлӗ историшӗн сасӑлать.",
+  "versusTextPerfectTimer": "Питӗ лайӑх секундомер",
+  "versusTextPerfectTimerInfo": "Кашни вылякан вӑрттӑн таймера шӑпах 5 пин ҫеккунтра чарма тӑрӑшать. Ҫаврӑнусем хушшинче телефона ҫавӑрса илӗр. Чи ҫывӑххи ҫӗнтерет.",
   "versusTextPoker": "5-картлӑ покер",
+  "versusTextPokerDraw": "Ҫирӗплет алӑпа",
   "versusTextPokerIntro": "Кашни вылякан пилӗк карт илет, виҫҫӗшне улӑштарма пултарать. Чи лайӑх алӑ ҫӗнтерет. Ҫаврӑнусем хушшинче телефона ҫавӑрса илӗр.",
   "versusTextPokerPass": "Телефона ятлӑ вылякана парӑр. Вӗсем кӑна хӑйсен аллине уҫса памалла.",
   "versusTextPokerReveal": "Манӑн карттӑсене уҫса парӑр",
   "versusTextPokerSelection": "Улӑштарма виҫӗ карттӑ таран суйласа илӗр е пиллӗкӗшне те хӑварӑр.",
-  "versusTextPokerDraw": "Ҫирӗплет алӑпа",
-  "versusTextCardRank": "ранг",
-  "versusTextAssetError": "Карточка ӳкерчӗкӗсене ҫӗклеме май ҫук.",
-  "versusTextWanted": "Шыранӑ",
-  "versusTextWantedInfo": "Хӑвӑрӑн уйри 35 куҫакан ӳкерчӗк хушшинче 3 пӗр пек значок тупӑр. Пӗрремӗшӗнчен пур 3 ҫӗнтерӗве те тупмалла. ҫеккунтран ытларах бал ҫӗнтерет; пӗр пек баллсем — ничья.",
-  "versusTextWantedFind": "Туп",
-  "versusTextWantedItem": "Куҫакан ӳкерчӗк",
-  "versusTextArmWrestle": "Армрестлинг",
-  "versusTextArmWrestleInfo": "Чавсасене ҫирӗп сӗтел ҫине хурӑр, алӑсене тытӑр та тепӗр выляканӑн аллине антарма тӑрӑшӑр. Ыратсан ҫийӗнчех чарӑнӑр.",
-  "versusTextTapRace": "Тап спринт",
-  "versusTextTapRaceInfo": "Икӗ вылякан та хӑйсен кнопкине 10 ҫеккунт хушши май пур таран хӑвӑртрах пусаҫҫӗ. Чи нумай балл пухакан ҫӗнтерет.",
-  "versusTextTap": "ШАККАНИ!",
-  "versusTextTrafficLight": "Светофор",
-  "versusTextTrafficLightInfo": "Симӗс тӗсе кӗтӗр, унтан хӑвӑрӑн кнопкӑна пусӑр. Хӗрлӗ чухне тапни — суя пуҫламӑш, ҫухатать. Чи хӑвӑрт реакци ҫӗнтерет.",
-  "versusTextLightWait": "КӖТ",
-  "versusTextLightNow": "КАЙ!",
-  "versusTextLightPress": "ШАККАНИ!",
-  "versusTextLightFalseStart": "Суя пуҫламӑш",
-  "versusTextLightNoReaction": "Реакци ҫук",
-  "versusTextLightFinished": "Пӗтернӗ",
-  "versusTextPerfectTimer": "Питӗ лайӑх секундомер",
-  "versusTextPerfectTimerInfo": "Кашни вылякан вӑрттӑн таймера шӑпах 5 пин ҫеккунтра чарма тӑрӑшать. Ҫаврӑнусем хушшинче телефона ҫавӑрса илӗр. Чи ҫывӑххи ҫӗнтерет.",
-  "versusTextClockPass": "Телефона ҫак ҫынна парӑр",
-  "versusTextClockStart": "Пуҫламӑш таймерӗ",
-  "versusTextClockStop": "ЧАРӐН!",
-  "versusTextClockTarget": "Тӗллев: 5.000 с",
-  "versusTextClockRunning": "Вӑхӑт пытаннӑ. Май килнӗ таран пилӗк ҫеккунт ҫывӑхарах чарӑнӑр.",
-  "versusTextDanceDuel": "Ташӑ ҫапӑҫӑвӗ",
-  "versusTextDanceDuelInfo": "Иккӗшӗ те ушкӑн суйласа илнӗ юрӑпа е ритмпа 20 ҫеккунт ташлаҫҫӗ. Ыттисем пурте ҫӗнтерӳҫе суйласа илеҫҫӗ.",
-  "versusTextHigherLower": "Ҫӳлте е аяларах",
-  "versusTextHigherLowerInfo": "Телефонпа черетпе калаҫӑр. Кашни вылякан тепӗр карт ҫӳллӗрех е аяларах пулассине пилӗк хутчен малтанах пӗлтерет. Туз чи пысӑкки; чи тӗрӗс прогнозсем ҫӗнтереҫҫӗ.",
-  "versusTextHigher": "Аслӑрах",
-  "versusTextLower": "Аялти",
-  "versusTextHigherPass": "Телефона ҫак ҫынна парӑр",
-  "versusTextHigherReady": "Манӑн карточкӑна кӑтарт",
-  "versusTextHigherProgress": "Прогноз",
-  "versusTextHigherCorrect": "Тӗрӗс!",
-  "versusTextHigherWrong": "Ҫук!",
-  "versusTextHigherContinue": "Тепӗр карточка",
-  "versusTextCardMatch": "Пӗр пек карточкӑсем",
-  "versusTextCardMatchInfo": "Икӗ карточкӑна 20 ҫеккунт хушши пӑхӑр. Иккӗшӗ те пӗр пек хак кӑтартсан, тепӗр вылякан умӗн хӑвӑрӑн кнопкӑна пусӑр. Пӗрремӗш хут тӗрӗс ҫапсан 1 балл пухӑнать; хаксем уйрӑлса тӑнӑ чухне пусни 1 балл тӑрать. Чи пысӑк балл ҫӗнтерет.",
-  "versusTextCardMatchTap": "ПӖР КИЛНИ!",
-  "versusTextCardMatchRound": "Мӑшӑр",
-  "versusTextCardMatchCorrect": "Тӗрӗс! +1",
-  "versusTextCardMatchFalse": "Йӑнӑш! -1",
+  "versusTextPong": "Ретро-понг",
+  "versusTextPongField": "Портрет Понг. Ҫӳлти е аялти кӗсмене горизонтальлӗ шутарӑр.",
+  "versusTextPongInfo": "Кашни вылякан хӑйӗн телефонӗн вӗҫӗнчи кӗсмене тытса тӑрать. Малтан 3 очко пухсан ҫӗнтерет.",
   "versusTextPrecision": "Тӗрӗслӗх",
-  "versusTextPrecisionInfo": "Икӗ вылякан та хӑйсен куҫакан маркерне май килнӗ таран центр патне ҫывӑхарах чараҫҫӗ. Сирӗн кашнинчех 3 хутчен хӑтланса пӑхмалла, пурӗ 15 ҫеккунт. Кашни хӑтланни 100 балл таран пухать; чи пысӑк пӗтӗмӗшле ҫӗнтерӳ.",
-  "versusTextPrecisionPoints": "балл",
-  "versusTextPrecisionTarget": "Куҫакан маркера варринче чарӑр",
-  "versusTextPrecisionStop": "ЧАРӐН!",
-  "versusTextPrecisionLast": "Юлашки хут хӑтланни",
   "versusTextPrecisionAttempt": "Хӑтланни",
-  "versusTextFashionShow": "Подиум дуэль",
-  "versusTextFashionShowInfo": "Хӑвӑрӑн чи хӑйне евӗрлӗ взлетно-посадочнӑй ҫулпа черетпе утӑр. Сирӗн кашнинех 20 ҫеккунт таран вӑхӑт пур. Ушкӑн чи лайӑх подиумшӑн сасӑлать.",
-  "versusTextSquatDuel": "Кукленсе ларнӑ дуэль",
-  "versusTextSquatDuelInfo": "Иккӗшӗ те 20 ҫеккунтра май килнӗ таран нумайрах йӗркеллӗ ларса лараҫҫӗ. Тӗрӗс тунӑ приседанисене ҫеҫ шутлӑр; пысӑкрах хисеп ҫӗнтерет. Ыратнине туйсан чарӑнӑр.",
+  "versusTextPrecisionInfo": "Икӗ вылякан та хӑйсен куҫакан маркерне май килнӗ таран центр патне ҫывӑхарах чараҫҫӗ. Сирӗн кашнинчех 3 хутчен хӑтланса пӑхмалла, пурӗ 15 ҫеккунт. Кашни хӑтланни 100 балл таран пухать; чи пысӑк пӗтӗмӗшле ҫӗнтерӳ.",
+  "versusTextPrecisionLast": "Юлашки хут хӑтланни",
+  "versusTextPrecisionPoints": "балл",
+  "versusTextPrecisionStop": "ЧАРӐН!",
+  "versusTextPrecisionTarget": "Куҫакан маркера варринче чарӑр",
   "versusTextPushUpDuel": "Отжимание дуэль",
   "versusTextPushUpDuelInfo": "Иккӗшӗ те 20 ҫеккунтра май килнӗ таран нумайрах отжимание тӑваҫҫӗ. Тӗрӗс тунӑ тепӗр хут каланине ҫеҫ шутламалла; пысӑкрах хисеп ҫӗнтерет. Ыратнине туйсан чарӑнӑр.",
-  "versusTextJokeDuel": "Начар шӳт дуэль",
-  "versusTextJokeDuelInfo": "Черетпе кулмасӑр ухмахла шӳтсем каласа парӑр. Чи малтан кулакан вылякан выляса ярать. Иккӗшӗ те кулмасан, ушкӑн чи кулӑшлине суйласа илет.",
-  "versusTextFlexibilityDuel": "Ҫемҫелӗх дуэлӗ",
-  "versusTextFlexibilityDuelInfo": "Тӳрӗ чӗркуҫҫисемпе тӑрӑр та ура пӳрнисене тӗкӗнме тӑрӑшӑр. Чӗркуҫҫине авмасӑр аяккарах ҫитекен вылякан ҫӗнтерет. Вӑйпа ан тӑсӑр.",
-  "versusTextParanormalStoryDuel": "Паранормальнӑй историсем",
-  "versusTextParanormalStoryDuelInfo": "Кашни вылякан хӑйӗн чи тӗлӗнмелле паранормаллӑ е вӑрттӑн историйӗпе паллаштарать. Ушкӑн чи витӗмлӗ историшӗн сасӑлать.",
+  "versusTextRockPaper": "Чул, хут, хачӑ",
+  "versusTextRockPaperInfo": "Виҫҫӗшӗнче иккӗшӗ те чул, хут е хачӑ кӑтартаҫҫӗ. Виҫӗ ҫӗнтерӳрен чи лайӑххи.",
+  "versusTextSpade": "кӗреҫе",
+  "versusTextSquatDuel": "Кукленсе ларнӑ дуэль",
+  "versusTextSquatDuelInfo": "Иккӗшӗ те 20 ҫеккунтра май килнӗ таран нумайрах йӗркеллӗ ларса лараҫҫӗ. Тӗрӗс тунӑ приседанисене ҫеҫ шутлӑр; пысӑкрах хисеп ҫӗнтерет. Ыратнине туйсан чарӑнӑр.",
+  "versusTextStaring": "Старинг конкурсӗ",
+  "versusTextStaringInfo": "Пӗр-пӗрне куҫран пӑхӑр. Чи малтан куҫне мӑч-мӑч хупать е кулать, ҫавӑ выляса ярать.",
+  "versusTextStart": "Пуҫла",
+  "versusTextTap": "ШАККАНИ!",
+  "versusTextTapRace": "Тап спринт",
+  "versusTextTapRaceInfo": "Икӗ вылякан та хӑйсен кнопкине 10 ҫеккунт хушши май пур таран хӑвӑртрах пусаҫҫӗ. Чи нумай балл пухакан ҫӗнтерет.",
+  "versusTextThumbWar": "Пӳрне вӑрҫи",
+  "versusTextThumbWarInfo": "Алӑсене ҫыхӑр та тепӗр выляканӑн пысӑк пӳрнине виҫӗ ҫеккунт хушши ҫаклатма тӑрӑшӑр.",
+  "versusTextTicTacToe": "Тик-так",
+  "versusTextTicTacToeInfo": "Черетлӗ пулӑр. Ҫӗнтерме виҫҫӗн йӗр тӑвӑр.",
+  "versusTextTrafficLight": "Светофор",
+  "versusTextTrafficLightInfo": "Симӗс тӗсе кӗтӗр, унтан хӑвӑрӑн кнопкӑна пусӑр. Хӗрлӗ чухне тапни — суя пуҫламӑш, ҫухатать. Чи хӑвӑрт реакци ҫӗнтерет.",
+  "versusTextTurn": "Ҫаврӑну:",
   "versusTextTwerkDuel": "Тверк дуэль",
   "versusTextTwerkDuelInfo": "Икӗ вылякан та кӗске тверк ташши ташлаҫҫӗ. Ушкӑн чи хӑйне евӗрлӗ спектакльшӗн сасӑлать; хутшӑнасси ирӗклӗ.",
-  "versusTextObjectFlirtDuel": "Япала илӗртӗвӗн дуэлӗ",
-  "versusTextObjectFlirtDuelInfo": "Кашни вылякан чӗрӗ мар япалана, сӑмахран, лампӑна е минтере, вылянчӑклӑн, пултаруллӑн мухтать. Ушкӑн чи кулӑшла спектакльшӗн сасӑлать.",
-  "versusTextFloorRaceDuel": "Урай чупӑвӗ",
-  "versusTextFloorRaceDuelInfo": "Уҫӑ та шанчӑклӑ урайӗнче иккӗшӗ те урисене пӗрле тытса, аллисене ӳт-пӳпе юнашар тытса выртаҫҫӗ. Ҫывӑхри килӗшӳллӗ финиша ҫитиччен тӑмасӑр чупӑр. Кансӗр пулсан чарӑнӑр.",
-  "versusTextTeamsRepresentative": "Кашни команда **** ӑмӑртма представитель суйласа илет",
-  "versusTextTeamsSelectRepresentative": "Кашни командӑран пӗрер представитель суйласа илӗр",
+  "versusTextVersus": "Хирӗҫле",
   "versusTextVs": "В.С.",
-  "impostorTextRegular": "Яланхи",
-  "impostorTextUndercover": "Вӑрттӑн",
-  "impostorTextImpostor": "Ултавҫӑ",
-  "impostorTextSetUpGame": "Вӑйӑ йӗркеле",
-  "impostorTextPlayerCount": "{count} вылякан",
-  "impostorTextRoleLimits": "Ултавҫӑсем: ҫурринчен те сахалрах. Ултавҫӑсемпе вӑрттӑн ӗҫлекенсем пӗрлешсен: ҫурри вылякансенчен ытла мар.",
-  "impostorTextAtLeastThree": "Сахалтан та 3 вылякан кирлӗ.",
-  "impostorTextImpostorCounter": "Ултавҫӑсем (сӑмах ҫук)",
-  "impostorTextUndercoverCounter": "Вӑрттӑн (пӗр евӗрлӗ сӑмах)",
-  "impostorTextUndercoverInfo": "Вӑрттӑн вылякан урӑх сӑмах курать те вӗсен рольне пӗлмест.",
-  "impostorTextKeyWords": "Тӗп сӑмахсем",
-  "impostorTextKeyWordsInfo": "Кашни икӗ ахаль ҫыншӑн пӗр сӑмахран ытла мар (виҫҫӗ таран). Сӑмахсене валеҫсе параҫҫӗ: кашни вылякан пӗр карточка кӑна илет.",
-  "impostorTextSecretVoting": "Вӑрттӑн сасӑлав",
-  "impostorTextSecretVotingInfo": "Кашни вылякан уйрӑм сасӑлать.",
-  "impostorTextMultipleRounds": "Темиҫе сасӑлав турӗ",
-  "impostorTextMultipleRoundsInfo": "Пур ултавҫӑсене те тупиччен е вӗсем юлнӑ ытти вылякансен шучӗпе танлашиччен ҫапла тӑвӑр.",
-  "impostorTextStartGame": "Вӑйӑ пуҫла",
-  "impostorTextBeginDiscussion": "Сӳтсе явма пуҫлӑр",
-  "impostorTextNextPlayer": "Тепӗр вылякан",
-  "impostorTextPassTo": "Ҫакна куҫар",
-  "impostorTextSecretCard": "Сирӗн вӑрттӑн карточка",
-  "impostorTextHideCard": "Карточкӑна пытар",
-  "impostorTextRevealCard": "Карточкӑна уҫса пар",
-  "impostorTextImpostorCard": "Эсӗ — ултавҫӑ. Пӗрлешӗр!",
-  "impostorTextRoundNumber": "Ҫаврашка {round}",
-  "impostorTextTimeToGiveClues": "Ҫул кӑтартма вӑхӑт!",
-  "impostorTextFirstToSpeak": "Чи малтан калаҫмалла",
-  "impostorTextDescribeWords": "Сӑмахсене тӳррӗн каламасӑр ҫырса кӑтартӑр. Кам суя тунине пӗлӗр.",
-  "impostorTextStartSecretVoting": "Вӑрттӑн сасӑлама пуҫлӑр",
-  "impostorTextManualVotingInfo": "Мӗнле сасӑламаллине хӑвӑрах татса парӑр. Приложени ҫав сасӑсене пухмасть.",
-  "impostorTextFinishRevealRoles": "Рольсене вӗҫлесе уҫса парӑр",
-  "impostorTextPassVoter": "Прибора суйлавҫӑна парӑр. Суйласа илнине урӑх никам та курмалла мар.",
-  "impostorTextShowCandidates": "Кандидатсене кӑтартӑр",
-  "impostorTextChooseElimination": "Кама пӗтермеллине суйласа илӗр. Эсир хӑвӑршӑн сасӑлама пултараймастӑр.",
-  "impostorTextConfirmVote": "Сасӑлава ҫирӗплетӗр",
-  "impostorTextVotingResults": "Сасӑлав результачӗсем",
-  "impostorTextVotesCount": "{count} сасӑ",
-  "impostorTextVotingTie": "Галстук: никама та пӗтермеҫҫӗ.",
-  "impostorTextEliminatedPlayer": "Пӗтернӗ вылякан",
-  "impostorTextRoleValue": "Роль: {role}",
-  "impostorTextVoteAgain": "Тепӗр хут сасӑлӑр",
-  "impostorTextNextRound": "Тепӗр тур",
-  "impostorTextSeeFinalResult": "Юлашки результата пӑхӑр",
-  "impostorTextAllImpostorsFound": "Пур ултавҫӑсене те тупнӑ!",
-  "impostorTextImpostorsWin": "Ултавҫӑсем ытти вылякансемпе пӗр тан е вӗсенчен ытларах.",
-  "impostorTextVotingComplete": "Сасӑлав вӗҫленчӗ.",
-  "impostorTextGameOver": "Вӑйӑ пӗтрӗ",
-  "impostorTextEveryonesRoles": "Кашни ҫыннӑн ролӗсем",
-  "impostorTextNewGame": "Çӗнӗ вӑйӑ",
-  "impostorTextStartError": "Вӑййа пуҫлаймарӑм. Настройкӑсене тӗрӗслӗр.",
-  "gameImpostor": "Ултавҫӑ",
-  "@impostorTextPlayerCount": {
+  "versusTextWanted": "Шыранӑ",
+  "versusTextWantedFind": "Туп",
+  "versusTextWantedInfo": "Хӑвӑрӑн уйри 35 куҫакан ӳкерчӗк хушшинче 3 пӗр пек значок тупӑр. Пӗрремӗшӗнчен пур 3 ҫӗнтерӗве те тупмалла. ҫеккунтран ытларах бал ҫӗнтерет; пӗр пек баллсем — ничья.",
+  "versusTextWins": "ҫӗнтерет!",
+  "volumeTooltip": "Том",
+  "wait": "Кӗт...",
+  "webLoadGamesFailed": "Вӑйӑсене ҫӗклеме май килмерӗ. Хӑвӑрӑн ҫыхӑнӑва тӗрӗслӗр.",
+  "whatDoYouPreferUpper": "ЭСӖ МӖН СУЙЛАН?",
+  "winsHidalgosToDistribute": "{count, plural, =1{ПАРМА 1 СТАКАН ҪӖНТЕР} other{ПАРМА {count} СТАКАН ҪӖНТЕР}}",
+  "@winsHidalgosToDistribute": {
     "placeholders": {
       "count": {
         "type": "int"
       }
     }
   },
-  "@impostorTextRoundNumber": {
-    "placeholders": {
-      "round": {
-        "type": "int"
-      }
-    }
-  },
-  "@impostorTextVotesCount": {
+  "winsSipsToDistribute": "{count, plural, =1{ПАРМА 1 СЫПӐМ ҪӖНТЕР} other{ПАРМА {count} СЫПӐМ ҪӖНТЕР}}",
+  "@winsSipsToDistribute": {
     "placeholders": {
       "count": {
         "type": "int"
       }
     }
   },
-  "@impostorTextRoleValue": {
-    "placeholders": {
-      "role": {
-        "type": "String"
-      }
-    }
-  },
-  "equiposMode": "Командӑсем",
-  "impostorTextHideBeforePass": "Устройствӑна париччен карттӑна пытарӑр.",
-  "impostorTextTapCardPrivately": "Карточкӑна пусса ӑна вӑрттӑн уҫса парӑр.",
-  "impostorTextTapToReveal": "Уҫса пама пусӑр",
-  "supportLicenses": "Wombo Combo ҫинчен",
-  "drinkingRules": "Эрех ӗҫес йӗркесем",
-  "losingTeamDrinks": "Ҫӗнтерӗлнӗ команда ӗҫет"
+  "yoNuncaUpper": "ЭПӖ НИХӐҪАН ТА... ТУНИ ҪУК"
 }

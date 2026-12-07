@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
+import '../../../common/screen_components.dart';
 import '../../../common/layout_metrics.dart';
 import '../versus_game_frame.dart';
 import '../versus_text.dart';
@@ -140,16 +141,11 @@ class _PerfectTimerState extends State<VersusPerfectTimerScreen> {
                   height: buttonHeight,
                   child: ElevatedButton(
                     onPressed: _press,
-                    style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-                      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context)
-                          : LightButtonTone.forPlayer(_player).fill(context, running ? const Color(0xFFCC2748) : const Color(0xFF0066FF)),
-                      foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.forPlayer(_player).foreground(context, Colors.white),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(18),
-                        side: BorderSide(
-                          color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : (contrast ? Colors.white : Colors.white38),
-                          width: AppEventPalette.isSeasonal ? 2 : (contrast ? 2 : 1)))
-                    )),
+                    style: GameActionButton.actionStyle(context, tone: LightButtonTone.forPlayer(_player),
+                      fallback: running ? const Color(0xFFCC2748) : const Color(0xFF0066FF),
+                      radius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(18),
+                      side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
+                        : (contrast ? AppEventPalette.uiWhite : Colors.white38), width: AppEventPalette.isSeasonal || contrast ? 2 : 1)),
                     child: FittedBox(
                       fit: BoxFit.scaleDown,
                       child: Text(label, textAlign: TextAlign.center, style: TextStyle(

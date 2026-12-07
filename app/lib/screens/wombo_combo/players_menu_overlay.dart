@@ -79,17 +79,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                 ),
                 margin: EdgeInsets.all(metrics.gap(20)),
                 padding: EdgeInsets.all(metrics.padding(25)),
-                decoration: BoxDecoration(
-                  color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.panelColor
-                      : (AppEventPalette.isSeasonal ? AppEventPalette.overlayBackground(context)
-                          : (AppAccessibility.highContrast(context) ? Colors.black : AppEventPalette.normalTone(const Color(0xFF2a0044), 0.34))),
-                  borderRadius: BorderRadius.circular(20),
-                  border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-                    : (AppAccessibility.highContrast(context) ? Colors.white70 : Colors.white.withValues(alpha: 0.2))),
-                  boxShadow: [
-                    BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: 30, offset: const Offset(0, 20))
-                  ]
-                ),
+                decoration: gameOverlayDecoration(context),
                 child: SingleChildScrollView(
                   child: Column(
                   mainAxisSize: MainAxisSize.min,
@@ -106,7 +96,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                           style: TextStyle(
                             fontSize: metrics.font(22, minimum: 14),
                             fontWeight: FontWeight.bold,
-                            color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFCC00)
+                            color: AppEventPalette.overlayAccent(context)
                           )
                         )),
                         SizedBox(width: metrics.padding(8)),
@@ -125,17 +115,17 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                             backgroundColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetFill
                               : (AppEventPalette.isSeasonal ? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
                                 ? AppEventPalette.primary(context) : AppEventPalette.action(context))
-                                : Colors.white.withValues(alpha: 0.1)),
+                                : (LightButtonTone.darkActive ? Colors.black : Colors.white.withValues(alpha: 0.1))),
                             foregroundColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetForeground
                               : (AppEventPalette.isSeasonal
                                 ? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.lightPrimaryText
-                                  : AppEventPalette.actionText(context)) : Colors.white),
+                                  : AppEventPalette.actionText(context)) : AppEventPalette.uiWhite),
                             padding: EdgeInsets.all(metrics.padding(8)),
                             minimumSize: Size(metrics.buttonHeight, metrics.buttonHeight),
                             shape: CircleBorder(side: AppEventPalette.isSeasonal
                                 ? BorderSide(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetBorder
                                   : AppEventPalette.border(context))
-                                : BorderSide.none)
+                                : LightButtonTone.darkActive ? BorderSide(color: AppEventPalette.darkInk) : BorderSide.none)
                           ),
                           child: Icon(Icons.close, size: metrics.icon(20))
                           )
@@ -237,7 +227,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                             style: TextStyle(
                               fontSize: metrics.font(18, minimum: 14),
                               fontWeight: FontWeight.w600,
-                              color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFF00CCFF)
+                              color: AppEventPalette.overlayAccent(context)
                             )
                           ),
                           SizedBox(height: metrics.gap(15)),

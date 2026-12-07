@@ -167,7 +167,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
           fit: BoxFit.contain,
           filterQuality: FilterQuality.high,
           excludeFromSemantics: true,
-          errorBuilder: (_, __, ___) => const WebpIcon(
+          errorBuilder: (context, error, stackTrace) => const WebpIcon(
             'ui_broken_image_outlined.webp', color: Colors.white)
         )
       )
@@ -203,13 +203,13 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
             controller: _cardScrollControllers[player],
             scrollDirection: Axis.horizontal,
             itemCount: _hands[player].length,
-            separatorBuilder: (_, __) => const SizedBox(width: 5),
+            separatorBuilder: (context, index) => const SizedBox(width: 5),
             itemBuilder: (context, index) => Container(
               padding: const EdgeInsets.all(2),
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(6),
                 border: Border.all(
-                  color: highContrast ? Colors.white : Colors.white30,
+                  color: highContrast ? AppEventPalette.uiWhite : Colors.white30,
                   width: highContrast ? 2 : 1)
               ),
               child: _card(context, _hands[player][index], width)
@@ -220,14 +220,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
     );
   }
 
-  Widget _button(String label, VoidCallback? action) => SizedBox(
-    width: double.infinity,
-    child: ElevatedButton(
-      onPressed: action,
-      style: GameActionButton.versusStyle(context, player: _player),
-      child: Text(label, textAlign: TextAlign.center, style: TextStyle(fontSize: LayoutMetrics.font(context, 16)))
-    )
-  );
+  Widget _button(String label, VoidCallback? action) => GameActionButton.turn(context, player: _player, label: label, onPressed: action);
 
   @override
   Widget build(BuildContext context) {

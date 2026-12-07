@@ -6,13 +6,14 @@ import 'package:flutter/foundation.dart';
 import '../../common/screen_components.dart';
 
 import '../../top_bar/audio/app_audio_controller.dart';
-import '../../top_bar/appearance/app_drinking_rules_controller.dart';
 import '../../data/game_data.dart';
 import '../../data/prompt_pool_repository.dart';
 import '../../achievements/achievement_service.dart';
 import '../../l10n/app_localizations.dart';
 import 'game_board.dart';
 import '../generic/generic_logic.dart';
+import '../versus/versus_challenge.dart';
+import '../versus/versus_text.dart';
 
 class WomboComboLogic extends ChangeNotifier {
   static const List<BoardCell> _initialBoardConfig = <BoardCell>[
@@ -103,7 +104,7 @@ class WomboComboLogic extends ChangeNotifier {
 
   AppLocalizations _l10n;
   List<String> _players = const <String>[];
-  List<BoardCell> _boardConfig = _initialBoardConfig;
+  late List<BoardCell> _boardConfig;
   List<int> _playerPositions = const <int>[];
   int currentPlayerIndex = 0;
   int diceValue = 6;
@@ -130,23 +131,29 @@ class WomboComboLogic extends ChangeNotifier {
   int diceOverlayPlayerPosition = 0;
   String diceOverlayPlayerName = '';
   BoardCellType? _activeCellType;
+  VersusChallenge? get activeVersusChallenge => _activeCellType == BoardCellType.versus ? _activeSelection?.versusChallenge : null;
+  List<String> get versusPlayers => activeVersusChallenge == null ? const <String>[] : _activeSelection!.playerBindings;
   String? _contentLocale;
   PromptSelection? _activeSelection;
   PlayersProvider? playerRoster;
   bool _disposed = false;
   bool _diceSoundStarted = false;
 
+  // Normal uses its own initial layout, without rule and drinking-action cells.
+  final bool withAlcohol;
+
   WomboComboLogic({
     required List<String> players,
-    required AppLocalizations l10n
+    required AppLocalizations l10n,
+    this.withAlcohol = true
   }) : _l10n = l10n {
+    _boardConfig = _createInitialBoardConfig();
     _players = List<String>.unmodifiable(players);
     _contentLocale = GameData.loadedLocale;
     _playerPositions = List<int>.unmodifiable(List<int>.filled(_players.length, 1));
-    AppDrinkingRulesController.instance.addListener(_onDrinkingRulesChanged);
   }
 
-  bool get showDrinkingRules => AppDrinkingRulesController.instance.enabled;
+  bool get showDrinkingRules => withAlcohol;
 
   static bool hasOptionalDrinkingLabel(BoardCellType? type) => const <BoardCellType>{
     BoardCellType.yoNunca, BoardCellType.geek, BoardCellType.mostLikely,
@@ -155,8 +162,6 @@ class WomboComboLogic extends ChangeNotifier {
 
   String get visibleDiceOverlayExplanation =>
       !showDrinkingRules && hasOptionalDrinkingLabel(_activeCellType) ? '' : diceOverlayExplanation;
-
-  void _onDrinkingRulesChanged() => notifyListeners();
 
   List<String> get players => _players;
   List<BoardCell> get boardConfig => _boardConfig;
@@ -173,7 +178,6 @@ class WomboComboLogic extends ChangeNotifier {
   @override
   void dispose() {
     _disposed = true;
-    AppDrinkingRulesController.instance.removeListener(_onDrinkingRulesChanged);
     timer123Interval?.cancel();
     _diceRollTimer?.cancel();
     _diceButtonTimer?.cancel();
@@ -214,10 +218,11 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   void updateLocalizations(AppLocalizations l10n) {
+    final uiLocaleChanged = _l10n.localeName != l10n.localeName;
     _l10n = l10n;
 
     final locale = GameData.loadedLocale;
-    if (_contentLocale == locale) return;
+    if (_contentLocale == locale && !(uiLocaleChanged && activeVersusChallenge != null)) return;
 
     _contentLocale = locale;
     scheduleMicrotask(() {
@@ -250,6 +255,10 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   String? _activeTemplate(PromptSelection selection) {
+    if (selection.versusChallenge case final challenge?) {
+      final text = VersusText(_l10n);
+      return text.boardMatchTemplate.replaceFirst('****', challenge.title(text));
+    }
     final source = _sourceForPool(selection.poolKey);
     if (source == null || selection.index < 0 || selection.index >= source.length) return null;
     return source[selection.index];
@@ -289,6 +298,11 @@ class WomboComboLogic extends ChangeNotifier {
     String? explanation;
 
     switch (activeCellType) {
+      case BoardCellType.versus:
+        title = _l10n.versusText('versus');
+        content = localizedSelection ?? '';
+        explanation = '';
+        break;
       case BoardCellType.rule:
         title = _l10n.cellRuleTitle;
       explanation = '';
@@ -303,7 +317,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.geek:
         title = _l10n.cellGeekQuestionTitle;
-      explanation = _l10n.frikiQuestionPenaltyFor(GameData.loadedLocale) ?? GameData.frikiQuestionPenalty ?? _l10n.everyoneAnswers;
+      explanation = _l10n.frikiQuestionPenalty;
       break;
       case BoardCellType.mostLikely:
         title = _l10n.gameMostLikely;
@@ -522,6 +536,30 @@ class WomboComboLogic extends ChangeNotifier {
     _activeSelection = null;
 
     switch (cellType) {
+      case BoardCellType.versus:
+        final challenges = VersusChallenge.values.where((challenge) => challenge.onPhone).toList(growable: false);
+        int? index;
+        try {
+          index = await _poolRepository.takeIndex(poolKey: 'womboComboVersusChallenges', length: challenges.length);
+        } catch (_) {
+          // A temporary storage failure must not block the board turn.
+        }
+        if (_disposed || _activeCellType != BoardCellType.versus || _players.isEmpty) return;
+        final challenge = challenges[index ?? _random.nextInt(challenges.length)];
+        final opponents = List<int>.generate(_players.length, (i) => i)
+          ..remove(currentPlayerIndex);
+        _activeSelection = PromptSelection(
+          poolKey: 'womboComboVersusChallenges',
+          index: challenge.index,
+          playerBindings: List<String>.unmodifiable(<String>[
+            _players[currentPlayerIndex],
+            opponents.isEmpty ? _l10n.lastPlayer : _players[opponents[_random.nextInt(opponents.length)]]
+          ]),
+          versusChallenge: challenge
+        );
+        showDiceOverlayContent(title: _l10n.versusText('versus'),
+          content: _renderActiveSelection() ?? '', playerName: currentPlayer);
+        break;
       case BoardCellType.rule:
         content = await _getPrompt(PromptPoolKeys.rules, GameData.rules);
       showDiceOverlayContent(title: _l10n.cellRuleTitle, content: content, playerName: currentPlayer);
@@ -536,7 +574,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.geek:
         content = await _getPrompt(PromptPoolKeys.frikiQuestions, GameData.frikiQuestions);
-      showDiceOverlayContent(title: _l10n.cellGeekQuestionTitle, content: content, explanation: _l10n.frikiQuestionPenaltyFor(GameData.loadedLocale) ?? GameData.frikiQuestionPenalty ?? _l10n.everyoneAnswers, playerName: currentPlayer);
+      showDiceOverlayContent(title: _l10n.cellGeekQuestionTitle, content: content, explanation: _l10n.frikiQuestionPenalty, playerName: currentPlayer);
       break;
       case BoardCellType.mostLikely:
         content = await _getPrompt(PromptPoolKeys.quienMasProbableFrases, GameData.quienMasProbableFrases);
@@ -575,26 +613,40 @@ class WomboComboLogic extends ChangeNotifier {
     }
   }
 
+  static BoardCell? _transformedCell(int position) => switch (position) {
+    2 => const BoardCell(type: BoardCellType.mostLikely, number: 2, content: 'assets/icons/thinking.webp'),
+    62 => const BoardCell(type: BoardCellType.truth, number: 62, content: 'assets/icons/question.webp'),
+    45 => const BoardCell(type: BoardCellType.challenge, number: 45, content: 'assets/icons/lightning.webp'),
+    79 => const BoardCell(type: BoardCellType.preference, number: 79, content: 'assets/icons/ballot_box.webp'),
+    _ => null
+  };
+
+  // Keep the original one-use transformations separate: the alcohol variant
+  // must still replace its cells exactly as before when they are activated.
+  static BoardCell? _normalReplacement(int position) => switch (position) {
+    7 => const BoardCell(type: BoardCellType.versus, number: 7, content: 'assets/icons/versus.webp'),
+    19 => const BoardCell(type: BoardCellType.yoNunca, number: 19, content: 'assets/icons/no_way.webp'),
+    33 => const BoardCell(type: BoardCellType.preference, number: 33, content: 'assets/icons/ballot_box.webp'),
+    42 => const BoardCell(type: BoardCellType.geek, number: 42, content: 'assets/icons/nerd.webp'),
+    43 => const BoardCell(type: BoardCellType.preference, number: 43, content: 'assets/icons/ballot_box.webp'),
+    44 => const BoardCell(type: BoardCellType.oneTwoThree, number: 44, content: 'assets/icons/123_icon.webp'),
+    69 => const BoardCell(type: BoardCellType.challenge, number: 69, content: 'assets/icons/lightning.webp'),
+    79 => const BoardCell(type: BoardCellType.yoNunca, number: 79, content: 'assets/icons/no_way.webp'),
+    _ => _transformedCell(position)
+  };
+
+  List<BoardCell> _createInitialBoardConfig() {
+    if (withAlcohol) return _initialBoardConfig;
+    return List<BoardCell>.unmodifiable(
+      _initialBoardConfig.map((cell) => _normalReplacement(cell.number) ?? cell)
+    );
+  }
+
   void _transformCell(int position) {
     final index = _boardConfig.indexWhere((cell) => cell.number == position);
     if (index == -1) return;
 
-    BoardCell? replacement;
-    switch (position) {
-      case 2:
-        replacement = const BoardCell(type: BoardCellType.mostLikely, number: 2, content: 'assets/icons/thinking.webp');
-      break;
-      case 62:
-        replacement = const BoardCell(type: BoardCellType.truth, number: 62, content: 'assets/icons/question.webp');
-      break;
-      case 45:
-        replacement = const BoardCell(type: BoardCellType.challenge, number: 45, content: 'assets/icons/lightning.webp');
-      break;
-      case 79:
-        replacement = const BoardCell(type: BoardCellType.preference, number: 79, content: 'assets/icons/ballot_box.webp');
-      break;
-    }
-
+    final replacement = _transformedCell(position);
     if (replacement == null) return;
 
     final updated = List<BoardCell>.from(_boardConfig);
@@ -625,6 +677,7 @@ class WomboComboLogic extends ChangeNotifier {
       }
 
   void hideDiceOverlay() {
+    if (!showDiceOverlay) return;
     showDiceOverlay = false;
     _activeCellType = null;
     _activeSelection = null;
@@ -649,6 +702,7 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   void start123Timer() {
+    if (!is123Active || timeLeft123 != timer123Seconds + 1) return;
     timer123Interval?.cancel();
     timeLeft123--;
     notifyListeners();
@@ -668,13 +722,16 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   void showTimeoutMessageFunc() {
+    if (!is123Active) return;
+    timer123Interval?.cancel();
+    timer123Interval = null;
     is123Active = false;
     showTimeoutMessageFlag = true;
     notifyListeners();
   }
 
   void skipTimer() {
-    if (!is123Active) return;
+    if (!is123Active && !showTimeoutMessageFlag) return;
 
     timer123Interval?.cancel();
     timer123Interval = null;
@@ -714,7 +771,7 @@ class WomboComboLogic extends ChangeNotifier {
     _diceButtonTimer?.cancel();
     _diceButtonTimer = null;
 
-    _boardConfig = _initialBoardConfig;
+    _boardConfig = _createInitialBoardConfig();
     _playerPositions = List<int>.unmodifiable(List<int>.filled(_players.length, 1));
     currentPlayerIndex = 0;
     diceValue = 6;

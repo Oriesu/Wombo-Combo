@@ -116,7 +116,7 @@ class VersusGameFrame extends StatelessWidget {
     Widget panel({required Widget child, EdgeInsets? padding}) => GamePanel(
       width: double.infinity,
       padding: padding ?? const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-      borderColor: highContrast ? Colors.white : Colors.white24,
+      borderColor: highContrast ? AppEventPalette.uiWhite : AppEventPalette.neutralInk(Colors.white24),
       color: highContrast ? Colors.black : null,
       child: child
     );
@@ -146,15 +146,11 @@ class VersusGameFrame extends StatelessWidget {
                               AppAudioController.instance.playTick();
                               (next ?? start)?.call();
                             },
-                            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+                            style: GameActionButton.actionStyle(context, tone: start != null ? LightButtonTone.first : null,
                               minimumSize: const Size(0, 50),
-                              backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : (start != null ? LightButtonTone.first.fill(context, const Color(0xFF0066FF)) : const Color(0xFF0066FF)),
-                              foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : (start != null ? LightButtonTone.first.foreground(context, Colors.white) : Colors.white),
-                              shape: RoundedRectangleBorder(
-                                borderRadius: LightButtonTone.borderRadius,
-                                side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
-                                    : (highContrast ? Colors.white : Colors.white24), width: AppEventPalette.isSeasonal ? 1.5 : 1))
-                            )),
+                              side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
+                                : (highContrast ? AppEventPalette.uiWhite
+                                  : AppEventPalette.neutralInk(Colors.white24)), width: AppEventPalette.isSeasonal ? 1.5 : 1)),
                             child: Text(buttonLabel, textAlign: TextAlign.center, style: TextStyle(
                                 fontWeight: FontWeight.w700,
                                 fontSize: LayoutMetrics.font(context, 15))
@@ -253,21 +249,12 @@ class VersusGameFrame extends StatelessWidget {
                         child: Column(
                           mainAxisSize: MainAxisSize.min,
                           children: [
-                            if (showTitle || displayPlayers) panel(
-                              child: Stack(
-                                children: [
-                                  Padding(
-                                    padding: const EdgeInsets.symmetric(horizontal: 36),
-                                    child: Column(
+                            if (showTitle || displayPlayers) GameTitle.panel(
+                              Column(
                                 mainAxisSize: MainAxisSize.min,
                                 children: [
-                                  if (showTitle) Semantics(
-                                    header: true,
-                                    child: Text(title.toUpperCase(), textAlign: TextAlign.center, style: TextStyle(
-                                        color: AppEventPalette.lightTextColor(Colors.white),
-                                        fontSize: LayoutMetrics.font(context, 23),
-                                        fontWeight: FontWeight.w800))
-                                  ),
+                                  if (showTitle) GameTitle.heading(title.toUpperCase(),
+                                    GameTitle.titleStyle(fontSize: LayoutMetrics.font(context, 23))),
                                   if (displayPlayers) ...[
                                     if (showTitle) const SizedBox(height: 12),
                                     Row(
@@ -301,10 +288,8 @@ class VersusGameFrame extends StatelessWidget {
                                     )
                                   ]
                                 ]
-                                    )
-                                  )
-                                ]
-                              )
+                              ),
+                              padding: const EdgeInsets.symmetric(horizontal: 52, vertical: 14)
                             ),
                             if (displayBetPrompt || (instructions?.isNotEmpty ?? false)) ...[
                               const SizedBox(height: 12),

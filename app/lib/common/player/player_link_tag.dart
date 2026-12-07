@@ -47,7 +47,7 @@ class PlayerLinkTag extends StatelessWidget {
           AppAudioController.instance.playTick();
           roster.toggleLink(details.data, identity);
         },
-        builder: (context, _, __) {
+        builder: (context, candidateData, rejectedData) {
           Size? feedbackSize;
           return LongPressDraggable<Object>(
             data: identity,

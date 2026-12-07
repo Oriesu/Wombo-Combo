@@ -41,6 +41,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
 
   int? _adPreloadWidth;
   bool _startingGame = false;
+  bool _choosingBoard = false;
 
   @override
   void initState() {
@@ -165,6 +166,74 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
     }
   }
 
+  Future<void> _chooseBoard(List<String> players) async {
+    if (_choosingBoard || _startingGame) return;
+    _choosingBoard = true;
+    bool? withAlcohol;
+    try {
+      await showGameOverlay(context, barrierDismissible: true, pageBuilder: (dialogContext, animation, secondaryAnimation) {
+        void select(bool value) {
+          if (withAlcohol != null) return;
+          withAlcohol = value;
+          Navigator.of(dialogContext).pop();
+        }
+        return SafeArea(
+          minimum: const EdgeInsets.all(16),
+          child: Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 420),
+              child: Material(
+                color: Colors.transparent,
+                child: Container(
+                  decoration: gameOverlayDecoration(dialogContext),
+                  padding: const EdgeInsets.all(16),
+                  child: SingleChildScrollView(
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Semantics(header: true, child: Text(
+                          dialogContext.l10n.gameWomboCombo,
+                          style: TextStyle(color: AppEventPalette.overlayAccent(dialogContext),
+                            fontSize: 20, fontWeight: FontWeight.w600)
+                        )),
+                        const SizedBox(height: 12),
+                        IntrinsicHeight(
+                          child: Row(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              Expanded(child: GameActionButton(
+                                style: GameActionButton.actionStyle(dialogContext, minimumSize: const Size(0, 48)),
+                                onPressed: () => select(false),
+                                child: Text(dialogContext.l10n.boardModeNormal, textAlign: TextAlign.center)
+                              )),
+                              const SizedBox(width: 12),
+                              Expanded(child: GameActionButton(
+                                style: GameActionButton.actionStyle(dialogContext, tone: LightButtonTone.second,
+                                  minimumSize: const Size(0, 48)),
+                                onPressed: () => select(true),
+                                child: Text(dialogContext.l10n.boardModeWithAlcohol, textAlign: TextAlign.center)
+                              ))
+                            ]
+                          )
+                        )
+                      ]
+                    )
+                  )
+                )
+              )
+            )
+          )
+        );
+      });
+    } finally {
+      _choosingBoard = false;
+    }
+    final choice = withAlcohol;
+    if (!mounted || choice == null) return;
+    _startGameWithTransition(WomboComboScreen(players: List<String>.of(players), withAlcohol: choice));
+  }
+
   void startGame(String gameType, PlayersProvider playersProvider) {
     if (!_consentManager.gameInteractionAllowed) return;
 
@@ -175,7 +244,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
         _startGameWithTransition(const SimplePromptScreen(game: SimplePromptGame.yoNunca));
       break;
       case 'wombo-combo':
-        _startGameWithTransition(WomboComboScreen(players: players));
+        unawaited(_chooseBoard(players));
       break;
       case 'impostor':
         _startGameWithTransition(ImpostorScreen(players: List<String>.of(players)));
@@ -285,7 +354,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
           onTap: activate,
           child: Opacity(
             opacity: AppEventPalette.isHalloween
-              || (AppEventPalette.usesFestiveSurfaces && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled))
+              || (AppEventPalette.usesFestiveSurfaces)
                 ? 1.0 : (enabled ? 1.0 : 0.4),
             child: Container(
               height: double.infinity,
@@ -307,7 +376,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                             : AppEventPalette.christmasDarkStyled && !enabled
                             ? AppEventPalette.christmasDisabledRedBorder
                             : AppEventPalette.gridBorder(context).withValues(alpha: enabled ? 1 : 0.45))
-                    : Colors.white.withValues(alpha: enabled ? 0.2 : 0.1)),
+                    : AppEventPalette.uiWhite.withValues(alpha: enabled ? 0.2 : 0.1)),
                 boxShadow: [
                   BoxShadow(color: Colors.black.withValues(alpha: 0.2), blurRadius: 4, offset: const Offset(0, 2))
                 ]
@@ -317,7 +386,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                 children: [
                   Flexible(flex: 3, child: FittedBox(fit: BoxFit.scaleDown,
                     child: Opacity(opacity: AppEventPalette.isHalloween && !enabled ? 0.85
-                      : (AppEventPalette.usesFestiveSurfaces && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
+                      : (AppEventPalette.usesFestiveSurfaces
                         && !enabled ? 0.55 : 1.0),
                       child: iconWidget))),
                   SizedBox(height: LayoutMetrics.screenH(context, 4)),
@@ -343,6 +412,27 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
       final gap = viewportWidth * LayoutMetrics.cardGap;
       final inset = viewportWidth * LayoutMetrics.gridInset;
 
+      final games = [
+        ('impostor', context.l10n.gameImpostor, 'impostor'),
+        ('truth_or_dare_icon', context.l10n.gameTruthDare, 'verdad-reto'),
+        ('no_way', context.l10n.gameYoNunca, 'yo-nunca'),
+        ('thinking', context.l10n.gameMostLikely, 'quien-mas-probable'),
+        ('123_icon', context.l10n.game321Drink, '123'),
+        ('teams_vs_icon', context.l10n.teams, 'equipos'),
+        ('horse_race_icon', context.l10n.gameHorseRace, 'caballos'),
+        ('ballot_box', context.l10n.gameTerribleDecisions, 'terribles-decisiones'),
+        ('versus', context.l10n.versusText('versus'), 'versus'),
+        ('casino-roulette', context.l10n.gameDrinkRoulette, 'ruleta'),
+        ('spiral', context.l10n.gameWomboCombo, 'wombo-combo')
+      ];
+
+      Widget card(int index) {
+        final (icon, name, type) = games[index];
+        return _buildGameModeCard(iconPath: 'assets/icons/$icon.webp', name: name,
+          enabled: type != 'wombo-combo' || playersProvider.players.length >= 2,
+          gameType: type, playersProvider: playersProvider);
+      }
+
       Widget twoGameRow(Widget left, Widget right) {
         return Expanded(
           child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [Expanded(child: left), SizedBox(width: gap), Expanded(child: right)])
@@ -358,86 +448,11 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
           radius: viewportWidth * (18 / 372),
           child: Column(
             children: [
-              twoGameRow(
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/no_way.webp', name: context.l10n.gameYoNunca,
-                  enabled: true, gameType: 'yo-nunca', playersProvider: playersProvider
-                ),
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/thinking.webp',
-                  name: context.l10n.gameMostLikely,
-                  enabled: true,
-                  gameType: 'quien-mas-probable',
-                  playersProvider: playersProvider
-                )
-              ),
-              SizedBox(height: LayoutMetrics.screenH(context, 10)),
-              twoGameRow(
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/ballot_box.webp',
-                  name: context.l10n.gameTerribleDecisions,
-                  enabled: true,
-                  gameType: 'terribles-decisiones',
-                  playersProvider: playersProvider
-                ),
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/truth_or_dare_icon.webp',
-                  name: context.l10n.gameTruthDare,
-                  enabled: true,
-                  gameType: 'verdad-reto',
-                  playersProvider: playersProvider
-                )
-              ),
-              SizedBox(height: LayoutMetrics.screenH(context, 10)),
-              twoGameRow(
-                _buildGameModeCard(iconPath: 'assets/icons/123_icon.webp', name: context.l10n.game321Drink, enabled: true, gameType: '123',
-                  playersProvider: playersProvider),
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/casino-roulette.webp',
-                  name: context.l10n.gameDrinkRoulette,
-                  enabled: true,
-                  gameType: 'ruleta',
-                  playersProvider: playersProvider
-                )
-              ),
-              SizedBox(height: LayoutMetrics.screenH(context, 10)),
-              twoGameRow(
-                _buildGameModeCard(iconPath: 'assets/icons/horse_race_icon.webp', name: context.l10n.gameHorseRace, enabled: true,
-                  gameType: 'caballos', playersProvider: playersProvider),
-                _buildGameModeCard(iconPath: 'assets/icons/teams_vs_icon.webp', name: context.l10n.teams, enabled: true, gameType: 'equipos',
-                  playersProvider: playersProvider)
-              ),
-              SizedBox(height: LayoutMetrics.screenH(context, 10)),
-              twoGameRow(
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/versus.webp',
-                  name: context.l10n.versusText('versus'),
-                  enabled: true,
-                  gameType: 'versus',
-                  playersProvider: playersProvider
-                ),
-                _buildGameModeCard(
-                  iconPath: 'assets/icons/impostor.webp',
-                  name: context.l10n.gameImpostor,
-                  enabled: true,
-                  gameType: 'impostor',
-                  playersProvider: playersProvider
-                )
-              ),
-              SizedBox(height: LayoutMetrics.screenH(context, 10)),
-              Expanded(
-                child: SizedBox(
-                  // Wombo Combo spans the entire responsive game grid.
-                  width: double.infinity,
-                  child: _buildGameModeCard(
-                    iconPath: 'assets/icons/spiral.webp',
-                    name: context.l10n.gameWomboCombo,
-                    enabled: playersProvider.players.length >= 2,
-                    gameType: 'wombo-combo',
-                    playersProvider: playersProvider
-                  )
-                )
-              ),
+              for (var index = 0; index < games.length - 1; index += 2) ...[
+                twoGameRow(card(index), card(index + 1)),
+                SizedBox(height: LayoutMetrics.screenH(context, 10))
+              ],
+              Expanded(child: SizedBox(width: double.infinity, child: card(games.length - 1))),
               SizedBox(height: LayoutMetrics.screenH(context, 12)),
               Text(
                 context.l10n.adultWarning,
@@ -519,19 +534,16 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                                       ? AppEventPalette.headingColor.withValues(alpha: 0.72) : AppEventPalette.lightTextColor(Colors.white54)),
                                   filled: true,
                                   fillColor: AppEventPalette.usesFestiveSurfaces
-                                    && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
                                       ? AppEventPalette.gridCardColor : Colors.white.withValues(alpha: 0.1),
                                   border: OutlineInputBorder(
                                     borderRadius: BorderRadius.circular(layoutViewportWidth * (10 / 372)),
                                     borderSide: BorderSide.none
                                   ),
                                   enabledBorder: AppEventPalette.usesFestiveSurfaces
-                                    && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
                                       ? OutlineInputBorder(borderRadius: BorderRadius.circular(layoutViewportWidth * (10 / 372)),
                                           borderSide: BorderSide(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasCard
                                             : AppEventPalette.festiveNeutral, width: 1.5)) : null,
                                   focusedBorder: AppEventPalette.usesFestiveSurfaces
-                                    && (!AppEventPalette.darkAppearance || AppEventPalette.christmasDarkStyled)
                                       ? OutlineInputBorder(borderRadius: BorderRadius.circular(layoutViewportWidth * (10 / 372)),
                                           borderSide: BorderSide(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasCard
                                             : AppEventPalette.festiveNeutral, width: 2)) : null,
@@ -670,7 +682,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                     SizedBox(height: LayoutMetrics.screenH(context, 10)),
                     Container(
                       height: 1,
-                      color: Colors.white.withValues(alpha: 0.2),
+                      color: AppEventPalette.uiWhite.withValues(alpha: 0.2),
                       margin: EdgeInsets.symmetric(vertical: LayoutMetrics.screenH(context, 10))
                     ),
                     gameGrid()
@@ -706,6 +718,10 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final content = Container(
+      decoration: GameScaffold.decorationFor(context),
+      child: SafeArea(top: false, child: _buildViewportBody())
+    );
     return Scaffold(
       backgroundColor: AppAccessibility.highContrast(context) ? Colors.black : AppEventPalette.scaffoldColor(context),
       extendBodyBehindAppBar: true,
@@ -713,19 +729,13 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
       body: usesWebGameLayout ? Stack(
         fit: StackFit.expand,
         children: [
-          Container(
-            decoration: GameScaffold.decorationFor(context),
-            child: SafeArea(top: false, child: _buildViewportBody())
-          ),
+          content,
           if (_startingGame)
             const Positioned.fill(
               child: ColoredBox(color: Color(0x99000000), child: Center(child: CircularProgressIndicator(color: Color(0xFF29B6F6))))
             )
         ]
-      ) : Container(
-        decoration: GameScaffold.decorationFor(context),
-        child: SafeArea(top: false, child: _buildViewportBody())
-      )
+      ) : content
     );
   }
 }

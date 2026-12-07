@@ -4,6 +4,7 @@ import '../../common/screen_components.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
 import '../../common/app_accessibility.dart';
+import '../achievement_top_bar.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/event_theme.dart';
 import '../../l10n/l10n.dart';
@@ -19,7 +20,7 @@ import 'shop_screen.dart';
 /// No separate counters or unlock criteria are introduced here.
 Future<void> showAchievementsOverlay(BuildContext context, {bool playClick = true}) {
   if (playClick) AppAudioController.instance.playTick();
-  return Navigator.of(context).push(gameScreenRoute((_) => const _AchievementsScreen()));
+  return Navigator.of(context).push(gameScreenRoute((_) => const _AchievementsScreen(), context: context));
 }
 
 Future<void> openAchievements(BuildContext context) => showAchievementsOverlay(context);
@@ -134,103 +135,52 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
   Widget build(BuildContext context) {
     final headerActionSize = LayoutMetrics.topBarControlSize(context);
     final iconSize = LayoutMetrics.topBarIconSize(context);
-    final gap = LayoutMetrics.byWidth(context, 6);
     final headerColor = AppEventPalette.topBarIcon(context);
 
     return GameScaffold(
-      body: SafeArea(
+      body: SafeArea(top: false,
         child: Center(
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: LayoutMetrics.maxContentWidth),
             child: Column(
               children: [
-              Padding(
-                padding: EdgeInsets.fromLTRB(gap * 2, gap * 2, gap, gap * 1.5),
-                child: Row(
-                  children: [
+              AchievementTopBar(
+                key: const ValueKey('achievements-header'),
+                title: context.l10n.achievementsTitle,
+                actions: [
+                  FutureBuilder<AchievementRewards>(
+                    future: _progress,
+                    builder: (context, snapshot) => TopBarRewardBalance(points: snapshot.data?.points)
+                  ),
+                  if (showNativeAchievementButton)
                     IconButton(
-                      tooltip: context.l10n.back,
-                      onPressed: () {
-                        AppAudioController.instance.playTick();
-                        Navigator.of(context).pop();
-                      },
-                      icon: Icon(Icons.arrow_back, size: iconSize, color: headerColor),
+                      tooltip: 'Google Play Games',
+                      onPressed: _openingNative ? null : _openGooglePlayAchievements,
+                      icon: WebpIcon('ui_google_play.webp', color: headerColor, size: iconSize),
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                     ),
-                    FutureBuilder<AchievementRewards>(
-                      future: _progress,
-                      builder: (context, snapshot) => _RewardIcon(
-                        size: iconSize, pending: snapshot.data?.hasPending ?? false, trophy: true,
-                        color: headerColor
-                      )
-                    ),
-                    SizedBox(width: gap),
-                    Expanded(
-                      child: Semantics(
-                        header: true,
-                        child: Text(
-                          context.l10n.achievementsTitle,
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
-                          style: TextStyle(
-                            color: AppEventPalette.topBarText(context),
-                            fontSize: LayoutMetrics.font(context, 20),
-                            fontWeight: FontWeight.w700
-                          )
-                        )
-                      )
-                    ),
-                    FutureBuilder<AchievementRewards>(
-                      future: _progress,
-                      builder: (context, snapshot) {
-                        final points = snapshot.data?.points;
-                        return ConstrainedBox(
-                          constraints: BoxConstraints(maxWidth: headerActionSize * 2),
-                          child: FittedBox(
-                            fit: BoxFit.scaleDown,
-                            child: Row(mainAxisSize: MainAxisSize.min, children: [
-                              _RewardIcon(size: iconSize),
-                              SizedBox(width: gap / 2),
-                              Semantics(
-                                label: context.l10n.versusText('precisionPoints'),
-                                child: Text(points?.toString() ?? '…', style: TextStyle(color: headerColor, fontSize: LayoutMetrics.font(context, 17)))
-                              )
-                            ])
-                          )
-                        );
-                      }
-                    ),
-                    if (showNativeAchievementButton)
-                      IconButton(
-                        tooltip: 'Google Play Games',
-                        onPressed: _openingNative ? null : _openGooglePlayAchievements,
-                        icon: WebpIcon('ui_google_play.webp', color: headerColor, size: iconSize),
-                        padding: EdgeInsets.zero,
-                        constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
-                      ),
-                    IconButton(
-                      tooltip: context.l10n.achievementsRefreshProgress,
-                      onPressed: () {
-                        AppAudioController.instance.playTick();
-                        AchievementService.instance.refreshRewards();
-                      },
-                      icon: Icon(Icons.refresh, size: iconSize, color: headerColor),
-                      padding: EdgeInsets.zero,
-                      constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
-                    ),
+                  IconButton(
+                    tooltip: context.l10n.achievementsRefreshProgress,
+                    onPressed: () {
+                      AppAudioController.instance.playTick();
+                      AchievementService.instance.refreshRewards();
+                    },
+                    icon: Icon(Icons.refresh, size: iconSize, color: headerColor),
+                    padding: EdgeInsets.zero,
+                    constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
+                  ),
 
-                    IconButton(
-                      onPressed: () => openRewardShop(context),
-                      tooltip: context.l10n.shopText('title'),
-                      key: const ValueKey('achievements-shop-button'),
-                      icon: Icon(Icons.storefront_outlined, size: iconSize, color: headerColor),
-                      disabledColor: headerColor.withValues(alpha: 0.45),
-                      padding: EdgeInsets.zero,
-                      constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
-                    )
-                  ]
-                )
+                  IconButton(
+                    onPressed: () => openRewardShop(context),
+                    tooltip: context.l10n.shopText('title'),
+                    key: const ValueKey('achievements-shop-button'),
+                    icon: Icon(Icons.storefront_outlined, size: iconSize, color: headerColor),
+                    disabledColor: AppAccessibility.readableText(context, headerColor.withValues(alpha: 0.45)),
+                    padding: EdgeInsets.zero,
+                    constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
+                  )
+                ]
               ),
               if (_nativeUnavailable)
                 Padding(
@@ -284,7 +234,8 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                               ),
                               const SizedBox(height: 9),
                               LinearProgressIndicator(
-                                value: completed / total,
+                                value: total == 0 ? 0 : completed / total,
+                                semanticsLabel: context.l10n.achievementsCount(completed, total),
                                 minHeight: 7,
                                 borderRadius: BorderRadius.circular(8),
                                 backgroundColor: Colors.white24,
@@ -297,7 +248,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                           child: ListView.separated(
                             padding: const EdgeInsets.fromLTRB(12, 0, 12, 16),
                             itemCount: total,
-                            separatorBuilder: (_, __) => const SizedBox(height: 8),
+                            separatorBuilder: (context, index) => const SizedBox(height: 8),
                             itemBuilder: (context, index) => _AchievementTile(
                               item: visibleEntries[index],
                               progress: progress,
@@ -351,7 +302,7 @@ class _AchievementTile extends StatelessWidget {
                 : AppEventPalette.normalTone(const Color(0xFF24172F), 0.30))),
           borderRadius: BorderRadius.circular(13),
           border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-              : (highContrast ? Colors.white70 : (done ? const Color(0x66FFD166) : Colors.white12)))
+              : (highContrast ? AppEventPalette.uiWhite : (done ? const Color(0x66FFD166) : Colors.white12)))
         ),
         padding: const EdgeInsets.all(12),
         child: Row(
@@ -374,8 +325,8 @@ class _AchievementTile extends StatelessWidget {
                 : FaIcon(
                     FontAwesomeIcons.lock,
                     size: tileIconSize * 0.45,
-                    color: AppEventPalette.christmasDarkStyled
-                      ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.65) : Colors.white54
+                    color: AppAccessibility.readableText(context, AppEventPalette.christmasDarkStyled
+                        ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.65) : AppEventPalette.neutralInk(Colors.white54))
                   )
             ),
             const SizedBox(width: 12),
@@ -394,13 +345,15 @@ class _AchievementTile extends StatelessWidget {
                   const SizedBox(height: 3),
                   Text(
                     context.l10n.achievementDescription(item.key),
-                    style: TextStyle(color: AppEventPalette.christmasDarkStyled
-                      ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.8) : AppEventPalette.lightTextColor(Colors.white70), fontSize: 13)
+                    style: TextStyle(color: AppAccessibility.readableText(context, AppEventPalette.christmasDarkStyled
+                        ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.8) : AppEventPalette.lightTextColor(Colors.white70)), fontSize: 13)
                   ),
                   if (showsAchievementProgress(item, progress)) ...[
                     const SizedBox(height: 9),
                     LinearProgressIndicator(
                       value: steps / item.target!,
+                      semanticsLabel: context.l10n.achievementTitle(item.key),
+                      semanticsValue: '$steps / ${item.target}',
                       minHeight: 5,
                       borderRadius: BorderRadius.circular(6),
                       backgroundColor: Colors.white24,
@@ -409,8 +362,8 @@ class _AchievementTile extends StatelessWidget {
                     const SizedBox(height: 4),
                     Text(
                       '$steps / ${item.target}',
-                      style: TextStyle(color: AppEventPalette.christmasDarkStyled
-                        ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.8) : AppEventPalette.lightTextColor(Colors.white70), fontSize: 12)
+                      style: TextStyle(color: AppAccessibility.readableText(context, AppEventPalette.christmasDarkStyled
+                        ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.8) : AppEventPalette.lightTextColor(Colors.white70)), fontSize: 12)
                     )
                   ] else ...[
                     const SizedBox(height: 5),
@@ -418,8 +371,8 @@ class _AchievementTile extends StatelessWidget {
                       status,
                       style: TextStyle(
                         color: done ? (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFFD166))
-                          : (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.65)
-                            : AppEventPalette.lightTextColor(Colors.white54)),
+                          : AppAccessibility.readableText(context, AppEventPalette.christmasDarkStyled
+                              ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.65) : AppEventPalette.lightTextColor(Colors.white54)),
                         fontSize: 12,
                         fontWeight: FontWeight.w600
                       )
@@ -433,6 +386,7 @@ class _AchievementTile extends StatelessWidget {
                 key: ValueKey('claim-${item.key}'),
                 tooltip: '${context.l10n.achievementTitle(item.key)} · +${item.reward} ${context.l10n.versusText('precisionPoints')}',
                 onPressed: onClaim,
+                constraints: AppAccessibility.tapTarget,
                 icon: _RewardIcon(size: tileIconSize * 0.8, pending: true)
               )
           ]

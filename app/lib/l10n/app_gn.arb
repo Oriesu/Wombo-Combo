@@ -1,156 +1,142 @@
 {
   "@@locale": "gn",
-  "enterName": "Emoinge ehai peteĩ téra",
-  "duplicateName": "Ko téra oĩma",
-  "nameTooLong": "Pe téra ndaikatúi ohasa 15 tai",
-  "gameYoNunca": "Che araka’eve...",
-  "gameMostLikely": "Máva ikatuve...?",
-  "gameTerribleDecisions": "Jeporavo vaiete",
-  "gameHorseRace": "Kavaju ñani",
-  "gameTruthDare": "Añete térã desafío",
-  "game321Drink": "3, 2, 1...!",
-  "gameDrinkRoulette": "Je’u ruleta",
-  "adultWarning": "Ko app oguereko mba’e kakuaávape g̃uarã ha ñe’ẽ alcohol rehegua. Kakuaávape g̃uarãnte",
-  "addNamesHint": "Emoĩ téra",
+  "achievementDescription_christmas_list_switch": "Embohasa peteĩ ñembosaráihápe Papá Noel mitã porã ha akãhatã lista apytépe Navidad-pe.",
+  "achievementDescription_countdown_100": "Eikuaa 100 cuenta regresiva ñe’ẽmondo.",
+  "achievementDescription_countdown_300": "Eikuaa 300 cuenta regresiva ñe’ẽmondo.",
+  "achievementDescription_countdown_all": "Edescubri opaite cuenta regresiva ñe’ẽmondo.",
+  "achievementDescription_daredevil_100": "Descubre 100 atrevimiento rehegua.",
+  "achievementDescription_daredevil_all": "Descubri opa atrevimiento.",
+  "achievementDescription_easter_eggs": "Ejuhu umi siete Pascua rupi'a oñeñomíva.",
+  "achievementDescription_filthy_rich": "Eguereko 1.000 punto peteĩ jave.",
+  "achievementDescription_generic_321_played": "Ñembosarái 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Eha’ã opa umi modo ñembosarái.",
+  "achievementDescription_generic_impostor_played": "Eha'ã Impostor peteĩ jey.",
+  "achievementDescription_generic_most_likely_played": "Oñembosarái Oiménevéva.",
+  "achievementDescription_generic_never_played": "Play Araka'eve Che Araka'eve.",
+  "achievementDescription_generic_teams_played": "Ñeha’ã Desafío Equipo rehegua.",
+  "achievementDescription_generic_terrible_played": "Eñembosarái Decisiones vaiete rehe.",
+  "achievementDescription_generic_truth_dare_played": "Eñembosarái Añetegua térã Atrevimiento.",
+  "achievementDescription_generic_versus_played": "Eha'ã Versus peteĩ jey.",
+  "achievementDescription_halloween_jokers": "Ejuhu umi irundy joker Halloween rehegua mokõive kuatia atyguágui.",
+  "achievementDescription_horse_race_four_suits": "Egana peteĩteĩ umi irundy traje reheve.",
+  "achievementDescription_horse_race_played": "Eñepyrũ peteĩ karréra kavaju rehegua.",
+  "achievementDescription_impostor_100": "Ejuhu 100 ñe'ẽ iñambuéva civil-kuéra mba'éva Impostor-pe.",
+  "achievementDescription_impostor_all": "Ejuhu opa ñe'ẽ civil-kuéra mba'éva Impostor-pe.",
+  "achievementDescription_impostor_role_master": "Impostor-pe egana peteĩ ñembosaráiha reheve civil, impostor ha infiltrado ramo.",
+  "achievementDescription_minigame_explorer": "Eha'ã umi 13 minijuego oĩva galería-pe.",
+  "achievementDescription_most_likely_legend": "Edescubri opaite ñe’ẽmondo Oiménevéva.",
+  "achievementDescription_never_100": "Descubre 100 Araka'eve ndajapói mba'e'apopy.",
+  "achievementDescription_never_300": "Descubre 300 Araka'eve ndajapói ñe'ẽmondo.",
+  "achievementDescription_never_500": "Descubre 500 Araka'eve ndajapói ñe'ẽmondo.",
+  "achievementDescription_never_all": "Descubre cada araka'eve Che Araka'eve Ñe'ẽmondo.",
+  "achievementDescription_roulette_master_of_gambling": "Ogana peteĩ apuesta ruleta cero rehe.",
+  "achievementDescription_roulette_place_your_bets": "Eñembosarái ruleta peteĩ jey.",
+  "achievementDescription_team_challenge_champion": "Pedescubri opa desafío equipo rehegua.",
+  "achievementDescription_terrible_decisions_expert": "Pedescubri opa decisión vaiete.",
+  "achievementDescription_truth_seeker": "Edescubri opa añetegua.",
+  "achievementDescription_wombo_combo_bottoms_up": "Edescubri opa mba’e ojey’úva.",
+  "achievementDescription_wombo_combo_champion": "Omohu'ã peteĩ ñembosarái Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Edescubri opa porandu geek rehegua.",
+  "achievementDescription_wombo_combo_rulebook": "Edescubri opaite regla.",
+  "achievementEasterEgg": "Pascua rupi'a oñeñomíva",
+  "achievementsCount": "{completed} de {total} ojedesblokea",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Ndaikatúi okargá progreso.",
+  "achievementsLocked": "Oñemboty",
+  "achievementsPlayUnavailable": "Google Play Games ndojeguerekói. Ikatu rehecha ko’ápe umi mba’e rehupytyva’ekue.",
+  "achievementsRefreshProgress": "Ombopyahu progreso",
+  "achievementsTitle": "Umi mba’e ojehupytýva",
+  "achievementsUnlocked": "Ojedesblokea",
+  "achievementTitle_christmas_list_switch": "Navidad: Mitã porã térã akãhatã?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Pyahu",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Experto",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Ñemombe’u",
+  "achievementTitle_daredevil_100": "Añete térã desafío: Py’aguasu",
+  "achievementTitle_daredevil_all": "Añete térã desafío: Py’aguasu II",
+  "achievementTitle_easter_eggs": "Pascua: Hupi'a rekahára",
+  "achievementTitle_filthy_rich": "Ipláta heta",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Oñepyrũ Conteo Regresivo",
+  "achievementTitle_generic_all_played": "Modo Partido rehegua Explorador",
+  "achievementTitle_generic_impostor_played": "Impostor: Ojesospecha hese",
+  "achievementTitle_generic_most_likely_played": "Oiménevéva: Primera Selección",
+  "achievementTitle_generic_never_played": "Araka’eve Ndajapói: Primera Ronda",
+  "achievementTitle_generic_teams_played": "Umi Desafío Equipo rehegua: Jugador de Equipo",
+  "achievementTitle_generic_terrible_played": "Decisiones vaiete: Jeporavo hasýva",
+  "achievementTitle_generic_truth_dare_played": "Añetegua térã Atrevimiento: Nde Mudanza",
+  "achievementTitle_generic_versus_played": "Versus: Ñorairõ peteĩha",
+  "achievementTitle_halloween_jokers": "Irundy joker apocalipsis rehegua",
+  "achievementTitle_horse_race_four_suits": "Kavaju Ñembosarái: Irundy Traje",
+  "achievementTitle_horse_race_played": "Kavaju Ñembosarái: Línea Ñepyrũrã",
+  "achievementTitle_impostor_100": "Impostor: Mbotavy rerekua",
+  "achievementTitle_impostor_all": "Impostor: Tembiasakue",
+  "achievementTitle_impostor_role_master": "Opaite rol rerekua",
+  "achievementTitle_minigame_explorer": "Minijuego rekahára",
+  "achievementTitle_most_likely_legend": "Leyenda Oiménevéva",
+  "achievementTitle_never_100": "Araka'eve Ndajapói: Pyahu",
+  "achievementTitle_never_300": "Araka’eve Ndajapói: Regular",
+  "achievementTitle_never_500": "Araka’eve Ndajapói: Experto",
+  "achievementTitle_never_all": "Araka'eve Ndajapói: Leyenda",
+  "achievementTitle_roulette_master_of_gambling": "Ruleta: Mbo’ehára Juego de Azar rehegua",
+  "achievementTitle_roulette_place_your_bets": "Ruleta: Emoĩ nde apuestas",
+  "achievementTitle_team_challenge_champion": "Campeón Desafío Equipo rehegua",
+  "achievementTitle_terrible_decisions_expert": "Decisiones vaiete rehegua Experto",
+  "achievementTitle_truth_seeker": "Añetegua térã Atrevimiento: Añetegua Buscador",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Yvy gotyo Yvate gotyo",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Campeón rehegua",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek rehegua",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Reglamento rehegua",
   "add": "Emoĩ",
+  "addNamesHint": "Emoĩ téra",
   "addNamesUnlockModes": "Emoĩ ñembosaráihára eipe'a hag̃ua hetave juego modo, desafío ha porandu",
-  "discards": "Kuatia oñemombóva",
-  "empty": "Nandi",
-  "placeYourBets": "Pemoĩ pende apuesta!",
-  "deck": "Kuatia aty",
-  "deckCards": "{count, plural, =0{0 kuatia} =1{1 kuatia} other{{count} kuatia}}",
-  "@deckCards": {
+  "adultWarning": "Ko app oguereko mba’e kakuaávape g̃uarã ha ñe’ẽ alcohol rehegua. Kakuaávape g̃uarãnte",
+  "appearanceApply": "Eipuru",
+  "appearanceBlue": "Hovy",
+  "appearanceButton": "Votõ {n}",
+  "@appearanceButton": {
     "placeholders": {
-      "count": {
+      "n": {
         "type": "int"
       }
     }
   },
-  "playAgain": "Ñembosarái jey",
-  "drawCard": "Eguenohẽ kuatia",
-  "raceAboutToStart": "Pe ñani oñepyrũta!",
-  "betOnWinningHorse": "Eapuesta pe kavaju reimo’ãva oganataha rehe",
-  "startRace": "Eñepyrũ ñani",
-  "back": "Tapykue",
-  "suitOros": "Moneda",
-  "suitCopas": "Kópa",
-  "suitEspadas": "Kyse puku",
-  "suitBastos": "Yvyra",
-  "turnOf": "Túno:",
-  "drinkForEachMissing": "Hoy’u peteĩteĩ ndere’éiva rehe",
-  "nextPlayer": "Ñembosaráihára oúva",
-  "thoseWhoDidDrink": "Umi OJAPÓMAVA hoy’u! 🍻",
-  "yoNuncaUpper": "CHE ARAKA’EVE...",
-  "mostLikelyUpper": "MÁVA IKATUVE...?",
-  "whatDoYouPreferUpper": "MBA’ÉPA REIPORAVÓNE?",
-  "choose": "Eiporavo:",
-  "truthUpper": "AÑETE",
-  "dareUpper": "DESAFÍO",
-  "playersLabel": "Ñembosaráihára:",
-  "nextChallenge": "Desafío oúva",
-  "viewTeams": "Ehecha atykuéra",
-  "teams": "Atykuéra",
-  "blueTeam": "Aty hovy",
-  "redTeam": "Aty pytã",
-  "managePlayers": "Eñangareko ñembosaráihárare",
-  "managePlayersButton": "Eñangareko ñembosaráihárare",
-  "playerNameHint": "Ñembosaráihára réra",
-  "currentPlayers": "Ñembosaráihára ko’ág̃agua ({count})",
-  "@currentPlayers": {
+  "appearanceDarkMode": "Modo pytũ",
+  "appearanceEventInterface": "Arete rehegua jehecha",
+  "appearanceGreen": "Hovyũ",
+  "appearanceInvalidColor": "Morotĩ ha hũ ndaikatúi ojepuru.",
+  "appearanceLightColor": "Jehecha hesakãva sa'y",
+  "appearanceNormalOnly": "Ojepuru jehecha jepiveguápe; aretekuéra oguereko gueteri isa'y.",
+  "appearanceRed": "Pytã",
+  "appearanceTitle": "Jehecha",
+  "appStartupFailed": "Ndikatúi oñepyrũ Wombo Combo.\n{error}",
+  "@appStartupFailed": {
     "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "changesSavedAutomatically": "Umi ñemoambue oñeñongatu ijeheguiete",
-  "playersReady": "{count, plural, =1{1 ñembosaráihára oĩma} other{{count} ñembosaráihára oĩma}}",
-  "@playersReady": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "cellRuleTitle": "Regla",
-  "cellChallengeTitle": "Desafío",
-  "cellGeekQuestionTitle": "Geek porandu",
-  "everyoneAnswers": "Opavave ombohovái",
-  "selectedPlayerDrinks": "Ñembosaráihára ojeporavóva hoy’u",
-  "truthTitle": "Añete",
-  "everyoneFinishesDrink": "Opavave omohu’ã ho’úva!",
-  "drinkTitle": "Hoy’u!",
-  "cheers": "Tesãi rehe 🍻",
-  "drinkActionTitle": "Hoy’upa!",
-  "preferenceTitle": "Mba’épa reiporavóne?",
-  "preferenceExplanation": "Opavave ombohovái, sa’ive oĩva hoy’u",
-  "communistRoundContent": "RONDA KOMUNISTA ☭: peteĩ ñembosaráihára hoy’uva’erãramo, opavave hoy’u",
-  "communistRoundTitle": "RONDA KOMUNISTA!",
-  "everyoneDrinks": "Opavave hoy’u!",
-  "cellLabel": "Kuatia renda:",
-  "wait": "Eha’arõ...",
-  "tapDiceToRoll": "Epoko dado rehe\nemombo hag̃ua",
-  "tapAnywhereToContinue": "Epoko oimeraẽ hendápe eku’e hag̃ua",
-  "cellNumber": "Kuatia renda {number}",
-  "@cellNumber": {
-    "placeholders": {
-      "number": {
-        "type": "int"
-      }
-    }
-  },
-  "startTimer": "Emoñepyrũ aravo",
-  "secondsRemaining": "segundo hembýva",
-  "skipTimer": "Ehasa aravo",
-  "timeUp": "Opa aravo!",
-  "continueButton": "Eku’e",
-  "congratulations": "Vy’apavẽ!",
-  "playerWon": "{player} ogana ñembosarái",
-  "@playerWon": {
-    "placeholders": {
-      "player": {
+      "error": {
         "type": "String"
       }
     }
   },
-  "thanksForPlaying": "Aguyje peñembosarái haguére Wombo Combo!",
-  "noBetsYet": "Ndaipóri gueteri apuesta",
-  "myBets": "Che apuesta:",
-  "rouletteRed": "Pytã",
-  "rouletteBlack": "Hũ",
-  "rouletteGreen": "Hovyũ",
-  "@rouletteGreen": {
-    "description": "Color verde de la ruleta"
-  },
-  "rouletteEven": "Par",
-  "rouletteOdd": "Impar",
-  "rouletteFirstDozen": "1ª docena",
-  "rouletteSecondDozen": "2ª docena",
-  "rouletteThirdDozen": "3ª docena",
-  "rouletteColumnOne": "Columna 1",
-  "rouletteColumnTwo": "Columna 2",
-  "rouletteColumnThree": "Columna 3",
-  "roulettePayoutTwoToOne": "2 a 1",
-  "rouletteRedUpper": "PYTÃ",
-  "rouletteBlackUpper": "HŨ",
-  "rouletteEvenUpper": "PAR",
-  "rouletteOddUpper": "IMPAR",
-  "sipCount": "{count, plural, =1{1 tykuere} other{{count} tykuere}}",
-  "@sipCount": {
+  "back": "Tapykue",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
     "placeholders": {
-      "count": {
-        "type": "int"
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
       }
     }
   },
-  "hidalgoCount": "{count, plural, =1{1 vaso} other{{count} vaso}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
+  "betOnWinningHorse": "Eapuesta pe kavaju reimo’ãva oganataha rehe",
   "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
   "@betWinDetail": {
     "placeholders": {
@@ -168,19 +154,68 @@
       }
     }
   },
-  "betLossDetail": "{bet}: -{amount}",
-  "@betLossDetail": {
+  "blueTeam": "Aty hovy",
+  "boardModeNormal": "Jepivegua",
+  "boardModeWithAlcohol": "Alcohol reheve",
+  "bugReportAdditionalInfoHint": "Mbaʼépa oiko? ¿Mbaʼépa rehaʼarõ raʼe oiko?",
+  "bugReportAdditionalInfoLabel": "Marandu ambuéva",
+  "bugReportCategoryFunctionality": "Funcionalidad rehegua",
+  "bugReportCategoryOther": "Ambue",
+  "bugReportCategoryTranslation": "Ñembohasaha",
+  "bugReportDiagnosticsNote": "Umi dato técnico pantalla ko’áĝaguágui oike ijeheguiete. Ndoikéi umi jugador réra.",
+  "bugReportSend": "Omondo marandu",
+  "bugReportSendFailed": "Ndikatúi omondo marandu",
+  "bugReportSendFailedCopied": "Ndaikatúi omondo. Pe informe ojekopia pe portapapeles-pe.",
+  "bugReportSending": "Omondovo...",
+  "bugReportSent": "Marandu oñemondo porãva",
+  "bugReportTitle": "Emombe’u peteĩ jejavy",
+  "bugReportTypeLabel": "Error tipo rehegua",
+  "cellChallengeTitle": "Desafío",
+  "cellGeekQuestionTitle": "Geek porandu",
+  "cellLabel": "Kuatia renda:",
+  "cellNumber": "Kuatia renda {number}",
+  "@cellNumber": {
     "placeholders": {
-      "bet": {
-        "type": "String"
-      },
-      "amount": {
-        "type": "String"
+      "number": {
+        "type": "int"
       }
     }
   },
-  "winsSipsToDistribute": "{count, plural, =1{OGANA 1 TYKUERE OME’Ẽ HAG̃UA} other{OGANA {count} TYKUERE OME’Ẽ HAG̃UA}}",
-  "@winsSipsToDistribute": {
+  "cellRuleTitle": "Regla",
+  "changesSavedAutomatically": "Umi ñemoambue oñeñongatu ijeheguiete",
+  "cheers": "Tesãi rehe 🍻",
+  "choose": "Eiporavo:",
+  "christmasGoodTeam": "Mitã porã",
+  "christmasNaughtyTeam": "Mitã akãhatã",
+  "communistRoundContent": "RONDA KOMUNISTA ☭: peteĩ ñembosaráihára hoy’uva’erãramo, opavave hoy’u",
+  "communistRoundTitle": "RONDA KOMUNISTA!",
+  "congratulations": "Vy’apavẽ!",
+  "continueButton": "Eku’e",
+  "currentPlayers": "Ñembosaráihára ko’ág̃agua ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "DESAFÍO",
+  "deck": "Kuatia aty",
+  "deckCards": "{count, plural, =0{0 kuatia} =1{1 kuatia} other{{count} kuatia}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kuatia oñemombóva",
+  "drawCard": "Eguenohẽ kuatia",
+  "drinkActionTitle": "Hoy’upa!",
+  "drinkForEachMissing": "Hoy’u peteĩteĩ ndere’éiva rehe",
+  "drinkingRules": "Regla vevída je’urã",
+  "drinksHidalgos": "{count, plural, =1{HOY’U 1 VASO} other{HOY’U {count} VASO}}",
+  "@drinksHidalgos": {
     "placeholders": {
       "count": {
         "type": "int"
@@ -195,266 +230,62 @@
       }
     }
   },
-  "winsHidalgosToDistribute": "{count, plural, =1{OGANA 1 VASO OME’Ẽ HAG̃UA} other{OGANA {count} VASO OME’Ẽ HAG̃UA}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksHidalgos": "{count, plural, =1{HOY’U 1 VASO} other{HOY’U {count} VASO}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "noChanges": "NDAIPÓRI ÑEMOAMBUE",
+  "drinkTitle": "Hoy’u!",
+  "duplicateName": "Ko téra oĩma",
+  "empty": "Nandi",
+  "enterName": "Emoinge ehai peteĩ téra",
+  "everyoneDrinks": "Opavave hoy’u!",
+  "everyoneFinishesDrink": "Opavave omohu’ã ho’úva!",
+  "everyoneWins": "Opavave ogana!",
   "firstPlayer": "Ñembosaráihára peteĩha",
-  "previous": "Mboyvegua",
-  "lastPlayer": "Ñembosaráihára paha",
-  "next": "Oúva",
-  "spinRoulette": "Embojere ruleta",
-  "rouletteResult": "Ruleta resultado",
-  "rouletteColorResult": "Sa’y: {color}",
-  "@rouletteColorResult": {
-    "placeholders": {
-      "color": {
-        "type": "String"
-      }
-    }
-  },
-  "tapToSkip": "Epoko ehasa hag̃ua",
-  "homeWidgetFirstLaunch": "Eipe’a app peteĩ jey emomba’apo hag̃ua widget",
-  "achievementsTitle": "Umi mba’e ojehupytýva",
-  "achievementsRefreshProgress": "Ombopyahu progreso",
-  "achievementsLoadError": "Ndaikatúi okargá progreso.",
-  "achievementsCount": "{completed} de {total} ojedesblokea",
-  "achievementsUnlocked": "Ojedesblokea",
-  "achievementsLocked": "Oñemboty",
-  "achievementsPlayUnavailable": "Google Play Games ndojeguerekói. Ikatu rehecha ko’ápe umi mba’e rehupytyva’ekue.",
-  "supportOpenLinkFailed": "Ndaikatúi ojeipe’a pe enlace.",
-  "supportProjectTooltip": "Oipytyvõ proyecto",
-  "privacyOptionsTooltip": "Umi opción privacidad rehegua",
-  "volumeTooltip": "Volumen rehegua",
-  "gameBoardNotConfigured": "Jejavy: Tablero noñemohendaporãi",
-  "webLoadGamesFailed": "Ndaikatúi okargávo ñembosarái. Ehecháke ne joaju.",
-  "appStartupFailed": "Ndikatúi oñepyrũ Wombo Combo.\n{error}",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Reglamento rehegua",
-  "achievementDescription_wombo_combo_rulebook": "Edescubri opaite regla.",
-  "achievementTitle_team_challenge_champion": "Campeón Desafío Equipo rehegua",
-  "achievementDescription_team_challenge_champion": "Pedescubri opa desafío equipo rehegua.",
-  "achievementTitle_terrible_decisions_expert": "Decisiones vaiete rehegua Experto",
-  "achievementDescription_terrible_decisions_expert": "Pedescubri opa decisión vaiete.",
-  "achievementTitle_truth_seeker": "Añetegua térã Atrevimiento: Añetegua Buscador",
-  "achievementDescription_truth_seeker": "Edescubri opa añetegua.",
-  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek rehegua",
-  "achievementDescription_wombo_combo_geek": "Edescubri opa porandu geek rehegua.",
-  "achievementTitle_most_likely_legend": "Leyenda Oiménevéva",
-  "achievementDescription_most_likely_legend": "Edescubri opaite ñe’ẽmondo Oiménevéva.",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Yvy gotyo Yvate gotyo",
-  "achievementDescription_wombo_combo_bottoms_up": "Edescubri opa mba’e ojey’úva.",
-  "achievementTitle_wombo_combo_champion": "Wombo Combo Campeón rehegua",
-  "achievementDescription_wombo_combo_champion": "Omohu'ã peteĩ ñembosarái Wombo Combo.",
-  "achievementTitle_roulette_place_your_bets": "Ruleta: Emoĩ nde apuestas",
-  "achievementDescription_roulette_place_your_bets": "Eñembosarái ruleta peteĩ jey.",
-  "achievementTitle_roulette_master_of_gambling": "Ruleta: Mbo’ehára Juego de Azar rehegua",
-  "achievementDescription_roulette_master_of_gambling": "Ogana peteĩ apuesta ruleta cero rehe.",
-  "achievementTitle_daredevil_100": "Añete térã desafío: Py’aguasu",
-  "achievementDescription_daredevil_100": "Descubre 100 atrevimiento rehegua.",
-  "achievementTitle_daredevil_all": "Añete térã desafío: Py’aguasu II",
-  "achievementDescription_daredevil_all": "Descubri opa atrevimiento.",
-  "achievementTitle_countdown_100": "3, 2, 1...!: Pyahu",
-  "achievementDescription_countdown_100": "Eikuaa 100 cuenta regresiva ñe’ẽmondo.",
-  "achievementTitle_countdown_300": "3, 2, 1...!: Experto",
-  "achievementDescription_countdown_300": "Eikuaa 300 cuenta regresiva ñe’ẽmondo.",
-  "achievementTitle_countdown_all": "3, 2, 1...!: Ñemombe’u",
-  "achievementDescription_countdown_all": "Edescubri opaite cuenta regresiva ñe’ẽmondo.",
-  "achievementTitle_never_100": "Araka'eve Ndajapói: Pyahu",
-  "achievementDescription_never_100": "Descubre 100 Araka'eve ndajapói mba'e'apopy.",
-  "achievementTitle_never_300": "Araka’eve Ndajapói: Regular",
-  "achievementDescription_never_300": "Descubre 300 Araka'eve ndajapói ñe'ẽmondo.",
-  "achievementTitle_never_500": "Araka’eve Ndajapói: Experto",
-  "achievementDescription_never_500": "Descubre 500 Araka'eve ndajapói ñe'ẽmondo.",
-  "achievementTitle_never_all": "Araka'eve Ndajapói: Leyenda",
-  "achievementDescription_never_all": "Descubre cada araka'eve Che Araka'eve Ñe'ẽmondo.",
-  "achievementTitle_horse_race_played": "Kavaju Ñembosarái: Línea Ñepyrũrã",
-  "achievementDescription_horse_race_played": "Eñepyrũ peteĩ karréra kavaju rehegua.",
-  "achievementTitle_horse_race_four_suits": "Kavaju Ñembosarái: Irundy Traje",
-  "achievementDescription_horse_race_four_suits": "Egana peteĩteĩ umi irundy traje reheve.",
-  "achievementTitle_generic_never_played": "Araka’eve Ndajapói: Primera Ronda",
-  "achievementDescription_generic_never_played": "Play Araka'eve Che Araka'eve.",
-  "achievementTitle_generic_most_likely_played": "Oiménevéva: Primera Selección",
-  "achievementDescription_generic_most_likely_played": "Oñembosarái Oiménevéva.",
-  "achievementTitle_generic_terrible_played": "Decisiones vaiete: Jeporavo hasýva",
-  "achievementDescription_generic_terrible_played": "Eñembosarái Decisiones vaiete rehe.",
-  "achievementTitle_generic_truth_dare_played": "Añetegua térã Atrevimiento: Nde Mudanza",
-  "achievementDescription_generic_truth_dare_played": "Eñembosarái Añetegua térã Atrevimiento.",
-  "achievementTitle_generic_321_played": "3, 2, 1...!: Oñepyrũ Conteo Regresivo",
-  "achievementDescription_generic_321_played": "Ñembosarái 3, 2, 1...!",
-  "achievementTitle_generic_teams_played": "Umi Desafío Equipo rehegua: Jugador de Equipo",
-  "achievementDescription_generic_teams_played": "Ñeha’ã Desafío Equipo rehegua.",
-  "achievementTitle_generic_all_played": "Modo Partido rehegua Explorador",
-  "achievementDescription_generic_all_played": "Eha’ã opa umi modo ñembosarái.",
-  "@achievementsCount": {
-    "placeholders": {
-      "completed": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "@appStartupFailed": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "gameWomboCombo": "Wombo Combo",
-  "bugReportTitle": "Emombe’u peteĩ jejavy",
-  "bugReportTypeLabel": "Error tipo rehegua",
-  "bugReportCategoryTranslation": "Ñembohasaha",
-  "bugReportCategoryFunctionality": "Funcionalidad rehegua",
-  "bugReportCategoryOther": "Ambue",
-  "bugReportAdditionalInfoLabel": "Marandu ambuéva",
-  "bugReportAdditionalInfoHint": "Mbaʼépa oiko? ¿Mbaʼépa rehaʼarõ raʼe oiko?",
-  "bugReportDiagnosticsNote": "Umi dato técnico pantalla ko’áĝaguágui oike ijeheguiete. Ndoikéi umi jugador réra.",
-  "bugReportSend": "Omondo marandu",
-  "bugReportSending": "Omondovo...",
-  "bugReportSent": "Marandu oñemondo porãva",
-  "bugReportSendFailedCopied": "Ndaikatúi omondo. Pe informe ojekopia pe portapapeles-pe.",
-  "bugReportSendFailed": "Ndikatúi omondo marandu",
-  "supportOnlineProjects": "¡Ikatu chepytyvõ añongatu haĝua che proyectokuéra en línea!",
-  "supportOtherProjects": "Ambue tembiaporã",
   "fortuneWheel": "Rueda de la Fortuna rehegua",
-  "versusTextVersus": "Versus rehegua",
-  "versusTextStart": "Eñepyrũ",
-  "versusTextBetPrompt": "Mávapa nde ere oganataha? ¡Emoĩ nde apuestakuéra!",
-  "versusTextTicTacToeInfo": "Peñeturna. Ejapo petet línea mbohapy rehegua regana hagua.",
-  "versusTextCell": "Hakambyrundýva",
-  "versusTextEmptyCell": "nandi",
-  "versusTextCard": "Tarjeta",
-  "versusTextFaceDown": "hova yvýre",
-  "versusTextMatched": "ombojoaju",
-  "versusTextHeart": "korasõ",
-  "versusTextCoin": "moneda rehegua",
-  "versusTextDiamond": "diamante rehegua",
-  "versusTextClover": "trébol rehegua",
-  "versusTextCrown": "corona",
-  "versusTextSpade": "pala",
-  "versusTextUp": "Yvate gotyo",
-  "versusTextDown": "Oguejy",
-  "versusTextPongField": "Retrato Pong rehegua. Emoinge pe pala yvate térã iguypegua horizontalmente.",
-  "versusTextRockPaper": "Ita, kuatia, tijera",
-  "versusTextOddsEvens": "Probabilidad térã par",
-  "versusTextTicTacToe": "Tic-tac-py rehegua",
-  "versusTextPong": "Pong retro rehegua",
-  "versusTextMemory": "Mandu’a rehegua",
-  "versusTextThumbWar": "Ñorairõ pulgar rehegua",
-  "versusTextStaring": "Concurso ojesarekóva",
-  "versusTextHighFive": "Duelo reflejo rehegua",
-  "versusTextRockPaperInfo": "Mbohapy ári, mokõivéva ohechauka ita, kuatia térã tijera. Iporãvéva mbohapy victoria-gui.",
-  "versusTextOddsEvensInfo": "Eiporavo impar téra par, upéi petettet ohechauka 0 guive 5 kuã peve petet jave. Ñamoĩve umíva jajuhu hag̃ua pe oganáva.",
-  "versusTextThumbWarInfo": "Emboty nde po ha eñeha’ã emboja ambue jugador poguasu mbohapy segundo aja.",
-  "versusTextStaringInfo": "Pemaña ojuehe ñande resa rehe. Pe primero opyrũ térã opukavy operde.",
-  "versusTextHighFiveInfo": "Eipyso nde po. Eñeha’ã embota ambue jugador po oipe’a mboyve hikuái. Embohasa umi rol peteĩteĩ ñeha’ã rire.",
-  "versusTextTurn": "Ojere: 1.1.",
-  "versusTextWins": "ogana!",
-  "versusTextDraw": "Moha'anga!",
-  "versusTextMemoryInfo": "Eheka umi pareja ojoajúva. Peteĩ partido ome’ẽ ndéve ambue giro.",
-  "versusTextPongInfo": "Káda jugador ocontrola pe pala oĩva iteléfono pahaitépe. Primero a 3 puntos ogana.",
-  "versusTextAgain": "Eñembosarái jey",
-  "versusTextAtLeastTwo": "Oñemoĩve mokõi jugador jepe oha'ã haguã Versus.",
-  "versusTextClose": "Oñemboty",
-  "versusTextLeft": "Izquierda gotyo",
-  "versusTextRight": "Oĩ porã",
-  "versusTextPoker": "5-Tarjeta Empate Poker rehegua",
-  "versusTextPokerIntro": "Káda jugador ohupyty po tarjeta ha ikatu omyengovia mbohapy peve. Pe po iporãvéva ogana. Embohasa pe teléfono umi giro mbytépe.",
-  "versusTextPokerPass": "Embohasa teléfono pe jugador héravape. Ha’ekuéra añoite ohechaukava’erã ipo.",
-  "versusTextPokerReveal": "Eikuaauka che tarjetakuéra",
-  "versusTextPokerSelection": "Eiporavo mbohapy tarhéta peve remyengovia hag̃ua, térã eñongatu umi cinco.",
-  "versusTextPokerDraw": "Omoañete po",
-  "versusTextCardRank": "rango rehegua",
-  "versusTextAssetError": "Ndaikatúi ojekarga umi tarjeta ra’ãnga.",
-  "versusTextWanted": "Ojeipota",
-  "versusTextWantedInfo": "Eheka umi 3 icono ojoajúva 35 taꞌãngamýi omýiva apytépe nde rógape. Primero ojuhu opa umi 3 victoria. 20 segundo rire, ogana pe puntuación ijyvatevéva; puntuación joja ha'e peteî empate.",
-  "versusTextWantedFind": "Eheka",
-  "versusTextWantedItem": "Ta’ãnga omýiva",
-  "versusTextArmWrestle": "Lucha de brazos rehegua",
-  "versusTextArmWrestleInfo": "Emoĩ nde codo peteĩ mesa estable ári, eñapytĩ nde po ha eñeha’ã emboguejy ambue jugador po. Epyta pya’e hasýramo.",
-  "versusTextTapRace": "Ojepoko sprint rehe",
-  "versusTextTapRaceInfo": "Mokõive oha'ãva opoko ibotón imba'éva pya'e ikatuháicha 10 segundo aja. Pe puntuación ijyvatevéva ogana.",
-  "versusTextTap": "YSẼHA!",
-  "versusTextTrafficLight": "Semáforo rehegua",
-  "versusTextTrafficLightInfo": "Eha’arõ verde, upéi epoko nde botón tee rehe. Peteĩ grifo pytã aja ha’e peteĩ ñepyrũ japu ha operde. Pe reacción pya’eve ogana.",
-  "versusTextLightWait": "EHA'ARÕ",
-  "versusTextLightNow": "HO!",
-  "versusTextLightPress": "YSẼHA!",
-  "versusTextLightFalseStart": "Ñepyrũ japu",
-  "versusTextLightNoReaction": "Ndaipóri reacción",
-  "versusTextLightFinished": "Oñemohu’ã",
-  "versusTextPerfectTimer": "Cronómetro perfecto",
-  "versusTextPerfectTimerInfo": "Káda jugador oñeha’ã ñemiháme ojoko peteĩ temporizador exactamente 5.000 segundo-pe. Embohasa pe teléfono umi giro mbytépe. Pe hi’aguĩvéva ogana.",
-  "versusTextClockPass": "Embohasa pe teléfono to",
-  "versusTextClockStart": "Ñepyrũrã temporizador",
-  "versusTextClockStop": "¡EJOPY!",
-  "versusTextClockTarget": "Ojehupytyséva: 5.000 s",
-  "versusTextClockRunning": "Pe tiémpo ningo kañyhápe. Epyta hi’aguĩve ikatuháicha cinco segúndope.",
-  "versusTextDanceDuel": "Jeroky ñorairõ",
-  "versusTextDanceDuelInfo": "Mokõivéva ojeroky 20 segundo aja peteĩ purahéi térã ritmo oiporavóvape pe aty. Mayma ambuéva oiporavo pe oganáva.",
-  "versusTextHigherLower": "Yvate térã ijyvatevéva",
-  "versusTextHigherLowerInfo": "Peñeturna pe teléfono reheve. Káda jugador opredese pe ficha oúva yvateve térã ijyvatevétapa, cinco veces. As ha’e ijyvatevéva; umi predicción hekopetevéva ogana.",
-  "versusTextHigher": "Yvateve",
-  "versusTextLower": "Ijyvatevéva",
-  "versusTextHigherPass": "Embohasa pe teléfono to",
-  "versusTextHigherReady": "Ehechauka che tarjeta",
-  "versusTextHigherProgress": "Predicción rehegua",
-  "versusTextHigherCorrect": "Hekokatúva!",
-  "versusTextHigherWrong": "¡Ndaha’éi ningo hekopete!",
-  "versusTextHigherContinue": "Tarjeta oúva",
-  "versusTextCardMatch": "Tarjeta ojoajúva",
-  "versusTextCardMatchInfo": "Ejesareko umi mokõi tarhétare 20 segúndo aja. Mokõivéva ohechaukáramo peteĩchagua valor, epoko nde botón rehe ambue jugador mboyve. Peteĩ primer grifo hekopete ogana 1 punto; ojetapykuévo umi valor iñambue jave ojehepyme’ẽ 1 punto. Puntuación ijyvatevéva ogana.",
-  "versusTextCardMatchTap": "PARTIDO!",
-  "versusTextCardMatchRound": "Papyjoja",
-  "versusTextCardMatchCorrect": "Hekokatúva! +1",
-  "versusTextCardMatchFalse": "¡Ojavy! -1",
-  "versusTextPrecision": "Precisión rehegua",
-  "versusTextPrecisionInfo": "Mokõive jugador ojoko marcador omýiva ijehegui hi'aguĩveháicha centro-gui. Reguereko 3 ñeha’ã peteĩteĩ ha 15 segundo en total. Káda ñeha’ã ogana 100 punto peve; pe total ijyvatevéva ogana.",
-  "versusTextPrecisionPoints": "puntos rehegua",
-  "versusTextPrecisionTarget": "Ejoko pe marcador omýiva mbytépe",
-  "versusTextPrecisionStop": "¡EJOPY!",
-  "versusTextPrecisionLast": "Ñeha’ã paha",
-  "versusTextPrecisionAttempt": "Ñeha’ã",
-  "versusTextFashionShow": "Duelo pasarela rehegua",
-  "versusTextFashionShowInfo": "Peñeturna peguata haĝua pende pista originalvéva. Káda uno peguereko 20 segúndo peve. Ko grupo ovota pasarela iporãvéva rehe.",
-  "versusTextSquatDuel": "Duelo squat rehegua",
-  "versusTextSquatDuelInfo": "Mokõivéva ojapo heta squat controlado ikatuháicha 20 segundo-pe. Ojeipapa umi squat oñembotýmava hekopete añoite; pe número yvatevéva ogana. Epyta reñandu ramo hasy.",
-  "versusTextPushUpDuel": "Duelo empuje-up rehegua",
-  "versusTextPushUpDuelInfo": "Mokõivéva ojapo heta empuje controlado ikatuháicha 20 segundo-pe. Oipapa umi repetición oñembotýmava hekopete añoite; pe número yvatevéva ogana. Epyta reñandu ramo hasy.",
-  "versusTextJokeDuel": "Duelo de broma vai",
-  "versusTextJokeDuelInfo": "Peñeturna pemombeʼu hag̃ua umi broma tavy pepukaʼỹre. Pe primer jugador opukava’ekue operde. Ni peteĩva ndopukavýiramo, pe grúpo oiporavo pe igústovéva.",
-  "versusTextFlexibilityDuel": "Duelo de flexibilidad rehegua",
-  "versusTextFlexibilityDuelInfo": "Eñembo’y nde jyva recto reheve ha eñeha’ã epoko nde pyti’a rehe. Pe jugador ohupytyva mombyryve odobla'ỹre ijyva ogana. Ani reforsa pe estiramiento.",
-  "versusTextParanormalStoryDuel": "Umi tembiasakue paranormal rehegua",
-  "versusTextParanormalStoryDuelInfo": "Káda jugador okomparti hembiasakue paranormal térã misterioso iñextrañovéva. Ko grupo ovota tembiasa impresionantevéva rehe.",
-  "versusTextTwerkDuel": "Duelo Twerk rehegua",
-  "versusTextTwerkDuelInfo": "Mokõive oha'ãva ojapo peteĩ jeroky mbyky twerk. Pe aty ovota pe actuación originalvéva rehe; oike haguã ha’e opcional.",
-  "versusTextObjectFlirtDuel": "Duelo encanto objeto rehegua",
-  "versusTextObjectFlirtDuelInfo": "Káda jugador ojapo peteĩ complimento juguetón, creativo peteĩ mba’e oikove’ỹvape, ha’eháicha peteĩ lámpara térã cojín. Ko grupo ovota actuación iñembosaráivéva rehe.",
-  "versusTextFloorRaceDuel": "Carrera piso rehegua",
-  "versusTextFloorRaceDuelInfo": "Peteĩ piso hesakã ha isegúrovape, mokõivéva oñeno ipy oñondive ha ipo hete ykére. Carrera peteĩ línea de meta hi’aguĩvape oñemoneĩvape oñembo’y’ỹre. Epyta incómodo ramo.",
-  "versusTextTeamsRepresentative": "Káda ekípo oiporavo peteĩ representante okompeti hag̃ua **** -pe.",
-  "versusTextTeamsSelectRepresentative": "Eiporavo peteĩ representante káda ekípogui",
-  "versusTextVs": "VS",
-  "impostorTextRegular": "Regular",
-  "impostorTextUndercover": "Encubierto",
+  "frikiQuestionPenalty": "Pe ndojuhúiva mbohovái pyahu térã he’íva jey peteĩ mbohovái, tombopa hoy’úva.",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Jejavy: Tablero noñemohendaporãi",
+  "gameDrinkRoulette": "Je’u ruleta",
+  "gameHorseRace": "Kavaju ñani",
+  "gameImpostor": "Impostor",
+  "gameMostLikely": "Máva ikatuve...?",
+  "gameTerribleDecisions": "Jeporavo vaiete",
+  "gameTruthDare": "Añete térã desafío",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Che araka’eve...",
+  "hidalgoCount": "{count, plural, =1{1 vaso} other{{count} vaso}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Eipe’a app peteĩ jey emomba’apo hag̃ua widget",
+  "horseRaceProgressA11y": "{suit}: etapa {position} de {total}",
+  "impostorTextAllImpostorsFound": "¡Opavave impostor ojejuhu!",
+  "impostorTextAtLeastThree": "Oñeikotevê por lo menos 3 jugador.",
+  "impostorTextBeginDiscussion": "Eñepyrũ eñemongeta",
+  "impostorTextChooseElimination": "Eiporavo mávapepa remboykéta. Ndaikatúi revota ndejehe.",
+  "impostorTextConfirmVote": "Omoañete vóto",
+  "impostorTextDescribeWords": "Emombe’u umi ñe’ẽ ere’ỹre directamente. Eikuaa mávapa ojapo gua’u.",
+  "impostorTextEliminatedPlayer": "Jugador oñemboykéva",
+  "impostorTextEveryonesRoles": "Mayma tapicha rembiapo",
+  "impostorTextFinishRevealRoles": "Omohu’ã ha ojekuaauka umi rol",
+  "impostorTextFirstToSpeak": "Ñe’ẽ raẽ",
+  "impostorTextGameOver": "Ñembosarái opa",
+  "impostorTextHideCard": "Oñomi tarjeta",
   "impostorTextImpostor": "Impostor",
-  "impostorTextSetUpGame": "Omohenda ñembosarái",
+  "impostorTextImpostorCard": "Nde ha’e pe impostor. ¡Eñembojehe'a!",
+  "impostorTextImpostorCounter": "Umi impostor (ndaipóri ñe’ẽ) .",
+  "impostorTextImpostorsWin": "Umi impostor ombojoja térã hetave umi jugador hembývagui.",
+  "impostorTextKeyWords": "Ñe’ẽ tenondegua",
+  "impostorTextKeyWordsInfo": "Máximo peteĩ ñe’ẽ clave cada mokõi civil regular-pe g̃uarã (mbohapy peve). Oñeme’ẽ ñe’ẽ: peteĩteĩva oha’ãva ohupyty peteĩ tarjeta añónte.",
+  "impostorTextManualVotingInfo": "Pedesidi mba'éichapa pevotáta pendejehegui. Ko app ndombyatymo'ãi umi vóto.",
+  "impostorTextMultipleRounds": "Heta ronda de voto rehegua",
+  "impostorTextMultipleRoundsInfo": "Jajapo jey ojejuhu peve opavave impostor térã ombojoja hikuái mboy ambue jugador hembýva.",
+  "impostorTextNewGame": "Ñembosarái pyahu",
+  "impostorTextNextPlayer": "Jugador oúva",
+  "impostorTextNextRound": "Pe ronda oúvape",
+  "impostorTextPassTo": "Ohasávo to",
+  "impostorTextPassVoter": "Ombohasa aparato elector-pe. Avave ambue ndohecháiva’erã pe jeporavo.",
   "impostorTextPlayerCount": "{count} oha'ãva",
   "@impostorTextPlayerCount": {
     "placeholders": {
@@ -463,54 +294,9 @@
       }
     }
   },
-  "impostorTextRoleLimits": "Umi impostor: estrictamente mbovyvéva la mitad-gui. Umi impostor ha encubierto oñembojoajúva: máximo la mitad umi jugador-kuéra.",
-  "impostorTextAtLeastThree": "Oñeikotevê por lo menos 3 jugador.",
-  "impostorTextImpostorCounter": "Umi impostor (ndaipóri ñe’ẽ) .",
-  "impostorTextUndercoverCounter": "Undercover (ñe’ẽ ojoguáva) .",
-  "impostorTextUndercoverInfo": "Pe jugador encubierto ohecha peteĩ ñe’ẽ iñambuéva ha ndoikuaái ifunción.",
-  "impostorTextKeyWords": "Ñe’ẽ tenondegua",
-  "impostorTextKeyWordsInfo": "Máximo peteĩ ñe’ẽ clave cada mokõi civil regular-pe g̃uarã (mbohapy peve). Oñeme’ẽ ñe’ẽ: peteĩteĩva oha’ãva ohupyty peteĩ tarjeta añónte.",
-  "impostorTextSecretVoting": "Votación secreta rehegua",
-  "impostorTextSecretVotingInfo": "Káda jugador ovota privado-pe.",
-  "impostorTextMultipleRounds": "Heta ronda de voto rehegua",
-  "impostorTextMultipleRoundsInfo": "Jajapo jey ojejuhu peve opavave impostor térã ombojoja hikuái mboy ambue jugador hembýva.",
-  "impostorTextStartGame": "Eñepyrũ ñembosarái",
-  "impostorTextBeginDiscussion": "Eñepyrũ eñemongeta",
-  "impostorTextNextPlayer": "Jugador oúva",
-  "impostorTextPassTo": "Ohasávo to",
-  "impostorTextSecretCard": "Nde tarjeta secreta",
-  "impostorTextHideCard": "Oñomi tarjeta",
+  "impostorTextRegular": "Regular",
   "impostorTextRevealCard": "Tarjeta ojekuaauka haguã",
-  "impostorTextImpostorCard": "Nde ha’e pe impostor. ¡Eñembojehe'a!",
-  "impostorTextRoundNumber": "Ronda {round} rehegua",
-  "@impostorTextRoundNumber": {
-    "placeholders": {
-      "round": {
-        "type": "int"
-      }
-    }
-  },
-  "impostorTextTimeToGiveClues": "¡Tiempo ñame’ẽ haĝua pista!",
-  "impostorTextFirstToSpeak": "Ñe’ẽ raẽ",
-  "impostorTextDescribeWords": "Emombe’u umi ñe’ẽ ere’ỹre directamente. Eikuaa mávapa ojapo gua’u.",
-  "impostorTextStartSecretVoting": "Oñepyrũ voto ñemiháme",
-  "impostorTextManualVotingInfo": "Pedesidi mba'éichapa pevotáta pendejehegui. Ko app ndombyatymo'ãi umi vóto.",
-  "impostorTextFinishRevealRoles": "Omohu’ã ha ojekuaauka umi rol",
-  "impostorTextPassVoter": "Ombohasa aparato elector-pe. Avave ambue ndohecháiva’erã pe jeporavo.",
-  "impostorTextShowCandidates": "Ohechauka umi candidato",
-  "impostorTextChooseElimination": "Eiporavo mávapepa remboykéta. Ndaikatúi revota ndejehe.",
-  "impostorTextConfirmVote": "Omoañete vóto",
-  "impostorTextVotingResults": "Umi resultado votación rehegua",
-  "impostorTextVotesCount": "{count} voto",
-  "@impostorTextVotesCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "impostorTextVotingTie": "Corbata: avave noñemboykéi.",
-  "impostorTextEliminatedPlayer": "Jugador oñemboykéva",
+  "impostorTextRoleLimits": "Umi impostor: estrictamente mbovyvéva la mitad-gui. Umi impostor ha encubierto oñembojoajúva: máximo la mitad umi jugador-kuéra.",
   "impostorTextRoleValue": "Papel: {role}. Ñe’ẽpoty ha ñe’ẽpoty",
   "@impostorTextRoleValue": {
     "placeholders": {
@@ -519,22 +305,300 @@
       }
     }
   },
-  "impostorTextVoteAgain": "Evota jey",
-  "impostorTextNextRound": "Pe ronda oúvape",
+  "impostorTextRoundNumber": "Ronda {round} rehegua",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Nde tarjeta secreta",
+  "impostorTextSecretVoting": "Votación secreta rehegua",
+  "impostorTextSecretVotingInfo": "Káda jugador ovota privado-pe.",
   "impostorTextSeeFinalResult": "Ehecha resultado paha",
-  "impostorTextAllImpostorsFound": "¡Opavave impostor ojejuhu!",
-  "impostorTextImpostorsWin": "Umi impostor ombojoja térã hetave umi jugador hembývagui.",
-  "impostorTextVotingComplete": "Oñemohu'ã votación.",
-  "impostorTextGameOver": "Ñembosarái opa",
-  "impostorTextEveryonesRoles": "Mayma tapicha rembiapo",
-  "impostorTextNewGame": "Ñembosarái pyahu",
+  "impostorTextSetUpGame": "Omohenda ñembosarái",
+  "impostorTextShowCandidates": "Ohechauka umi candidato",
   "impostorTextStartError": "Ndaikatúi oñepyrũ pe ñembosarái. Ehecháke umi ñemboheko.",
-  "gameImpostor": "Impostor",
-  "equiposMode": "Atykuéra",
-  "impostorTextHideBeforePass": "Eñomi pe tarhéta rembohasa mboyve pe aparáto.",
-  "impostorTextTapCardPrivately": "Epoko pe tarhéta rehe reikuaa hag̃ua privádo.",
-  "impostorTextTapToReveal": "Epoko reikuaauka hag̃ua",
+  "impostorTextStartGame": "Eñepyrũ ñembosarái",
+  "impostorTextStartSecretVoting": "Oñepyrũ voto ñemiháme",
+  "impostorTextTimeToGiveClues": "¡Tiempo ñame’ẽ haĝua pista!",
+  "impostorTextUndercover": "Encubierto",
+  "impostorTextUndercoverCounter": "Undercover (ñe’ẽ ojoguáva) .",
+  "impostorTextUndercoverInfo": "Pe jugador encubierto ohecha peteĩ ñe’ẽ iñambuéva ha ndoikuaái ifunción.",
+  "impostorTextVoteAgain": "Evota jey",
+  "impostorTextVotesCount": "{count} voto",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Oñemohu'ã votación.",
+  "impostorTextVotingResults": "Umi resultado votación rehegua",
+  "impostorTextVotingTie": "Corbata: avave noñemboykéi.",
+  "lastPlayer": "Ñembosaráihára paha",
+  "losingTeamDrinks": "Aty operdéva hoy’u",
+  "managePlayers": "Eñangareko ñembosaráihárare",
+  "managePlayersButton": "Eñangareko ñembosaráihárare",
+  "manageTeam": "Emoakã aty",
+  "mostLikelyUpper": "MÁVA IKATUVE...?",
+  "myBets": "Che apuesta:",
+  "nameTooLong": "Pe téra ndaikatúi ohasa 15 tai",
+  "next": "Oúva",
+  "nextChallenge": "Desafío oúva",
+  "nextPlayer": "Ñembosaráihára oúva",
+  "noBetsYet": "Ndaipóri gueteri apuesta",
+  "noChanges": "NDAIPÓRI ÑEMOAMBUE",
+  "placeYourBets": "Pemoĩ pende apuesta!",
+  "playAgain": "Ñembosarái jey",
+  "playerNameHint": "Ñembosaráihára réra",
+  "playersLabel": "Ñembosaráihára:",
+  "playersReady": "{count, plural, =1{1 ñembosaráihára oĩma} other{{count} ñembosaráihára oĩma}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ogana ñembosarái",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Opavave ombohovái, sa’ive oĩva hoy’u",
+  "preferenceTitle": "Mba’épa reiporavóne?",
+  "previous": "Mboyvegua",
+  "privacyOptionsTooltip": "Umi opción privacidad rehegua",
+  "raceAboutToStart": "Pe ñani oñepyrũta!",
+  "redTeam": "Aty pytã",
+  "rewardShop_balance": "Saldo",
+  "rewardShop_billiards": "Billar bola",
+  "rewardShop_bowling": "Bolo",
+  "rewardShop_bunny": "Pascua tapiti",
+  "rewardShop_buy": "Ejogua",
+  "rewardShop_can": "Gaseosa lata",
+  "rewardShop_controller": "Ñembosarái control",
+  "rewardShop_dart": "Dardo",
+  "rewardShop_disco": "Bola de disco",
+  "rewardShop_fortuneWheel": "Rueda de la Fortuna",
+  "rewardShop_gift": "Papá Noel",
+  "rewardShop_glass": "Vaso nandi",
+  "rewardShop_heel": "Sapatu pyta yvate",
+  "rewardShop_horse": "Kavaju",
+  "rewardShop_ice": "Yrypy'a pehẽ",
+  "rewardShop_images": "Ñembosaráiha ta'ãnga",
+  "rewardShop_impostor": "Impostor",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Embojoaju ñembosaráihakuérape",
+  "rewardShop_manualIcons": "Eiporavo ta'ãnga ñembosaráiha",
+  "rewardShop_nextRefresh": "Oñembopyahu {time} rire",
+  "rewardShop_phone": "Pumbyry",
+  "rewardShop_pumpkin": "Andai",
+  "rewardShop_soda": "Gaseosa ryru",
+  "rewardShop_title": "Ñeme'ẽ jopói ñemuha",
+  "rouletteBlack": "Hũ",
+  "rouletteBlackUpper": "HŨ",
+  "rouletteColorResult": "Sa’y: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Columna 1",
+  "rouletteColumnThree": "Columna 3",
+  "rouletteColumnTwo": "Columna 2",
+  "rouletteEven": "Par",
+  "rouletteEvenUpper": "PAR",
+  "rouletteFirstDozen": "1ª docena",
+  "rouletteGreen": "Hovyũ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Impar",
+  "rouletteOddUpper": "IMPAR",
+  "roulettePayoutTwoToOne": "2 a 1",
+  "rouletteRed": "Pytã",
+  "rouletteRedUpper": "PYTÃ",
+  "rouletteResult": "Ruleta resultado",
+  "rouletteSecondDozen": "2ª docena",
+  "rouletteThirdDozen": "3ª docena",
+  "secondsRemaining": "segundo hembýva",
+  "selectedPlayerDrinks": "Ñembosaráihára ojeporavóva hoy’u",
+  "sipCount": "{count, plural, =1{1 tykuere} other{{count} tykuere}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Ehasa aravo",
+  "spinRoulette": "Embojere ruleta",
+  "startRace": "Eñepyrũ ñani",
+  "startTimer": "Emoñepyrũ aravo",
+  "suitBastos": "Yvyra",
+  "suitCopas": "Kópa",
+  "suitEspadas": "Kyse puku",
+  "suitOros": "Moneda",
   "supportLicenses": "Wombo Combo rehegua",
-  "drinkingRules": "Regla vevída je’urã",
-  "losingTeamDrinks": "Aty operdéva hoy’u"
+  "supportOnlineProjects": "¡Ikatu chepytyvõ añongatu haĝua che proyectokuéra en línea!",
+  "supportOpenLinkFailed": "Ndaikatúi ojeipe’a pe enlace.",
+  "supportOtherProjects": "Ambue tembiaporã",
+  "supportProjectTooltip": "Oipytyvõ proyecto",
+  "tapAnywhereToContinue": "Epoko oimeraẽ hendápe eku’e hag̃ua",
+  "tapDiceToRoll": "Epoko dado rehe\nemombo hag̃ua",
+  "tapToSkip": "Epoko ehasa hag̃ua",
+  "teams": "Atykuéra",
+  "thanksForPlaying": "Aguyje peñembosarái haguére Wombo Combo!",
+  "thoseWhoDidDrink": "Umi OJAPÓMAVA hoy’u! 🍻",
+  "timeUp": "Opa aravo!",
+  "truthTitle": "Añete",
+  "truthUpper": "AÑETE",
+  "turnOf": "Túno:",
+  "versusTextArmWrestle": "Lucha de brazos rehegua",
+  "versusTextArmWrestleInfo": "Emoĩ nde codo peteĩ mesa estable ári, eñapytĩ nde po ha eñeha’ã emboguejy ambue jugador po. Epyta pya’e hasýramo.",
+  "versusTextBetPrompt": "Mávapa nde ere oganataha? ¡Emoĩ nde apuestakuéra!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Ejerure kuatia",
+  "versusTextBlackjackInfo": "Peteĩteĩ oñembosaráiva ohupyty mokõi kuatia. Ejerure ambue kuatia térã epyta. Ogana upe ohupytyvéva 21 ohasa'ỹre.",
+  "versusTextBlackjackStand": "Epyta",
+  "versusTextBoardMatch": "---- ha ---- oñombohovái ****-pe",
+  "versusTextCard": "Tarjeta",
+  "versusTextCardMatch": "Tarjeta ojoajúva",
+  "versusTextCardMatchCorrect": "Hekokatúva! +1",
+  "versusTextCardMatchFalse": "¡Ojavy! -1",
+  "versusTextCardMatchInfo": "Ejesareko umi mokõi tarhétare 20 segúndo aja. Mokõivéva ohechaukáramo peteĩchagua valor, epoko nde botón rehe ambue jugador mboyve. Peteĩ primer grifo hekopete ogana 1 punto; ojetapykuévo umi valor iñambue jave ojehepyme’ẽ 1 punto. Puntuación ijyvatevéva ogana.",
+  "versusTextCardMatchRound": "Papyjoja",
+  "versusTextCardMatchTap": "PARTIDO!",
+  "versusTextCardRank": "rango rehegua",
+  "versusTextCell": "Hakambyrundýva",
+  "versusTextClockPass": "Embohasa pe teléfono to",
+  "versusTextClockRunning": "Pe tiémpo ningo kañyhápe. Epyta hi’aguĩve ikatuháicha cinco segúndope.",
+  "versusTextClockStart": "Ñepyrũrã temporizador",
+  "versusTextClockStop": "¡EJOPY!",
+  "versusTextClockTarget": "Ojehupytyséva: 5.000 s",
+  "versusTextClose": "Oñemboty",
+  "versusTextClover": "trébol rehegua",
+  "versusTextCoin": "moneda rehegua",
+  "versusTextCrown": "corona",
+  "versusTextDanceDuel": "Jeroky ñorairõ",
+  "versusTextDanceDuelInfo": "Mokõivéva ojeroky 20 segundo aja peteĩ purahéi térã ritmo oiporavóvape pe aty. Mayma ambuéva oiporavo pe oganáva.",
+  "versusTextDiamond": "diamante rehegua",
+  "versusTextDiceDuel": "Dado ñorairõ",
+  "versusTextDiceDuelInfo": "Peteĩteĩ omombo peteĩ dado. Ogana pe número tuichavéva; ojogueraha ramo, joja.",
+  "versusTextDiceRoll": "Emombo dado",
+  "versusTextDraw": "Moha'anga!",
+  "versusTextEmptyCell": "nandi",
+  "versusTextFaceDown": "hova yvýre",
+  "versusTextFashionShow": "Duelo pasarela rehegua",
+  "versusTextFashionShowInfo": "Peñeturna peguata haĝua pende pista originalvéva. Káda uno peguereko 20 segúndo peve. Ko grupo ovota pasarela iporãvéva rehe.",
+  "versusTextFlexibilityDuel": "Duelo de flexibilidad rehegua",
+  "versusTextFlexibilityDuelInfo": "Eñembo’y nde jyva recto reheve ha eñeha’ã epoko nde pyti’a rehe. Pe jugador ohupytyva mombyryve odobla'ỹre ijyva ogana. Ani reforsa pe estiramiento.",
+  "versusTextFloorRaceDuel": "Carrera piso rehegua",
+  "versusTextFloorRaceDuelInfo": "Peteĩ piso hesakã ha isegúrovape, mokõivéva oñeno ipy oñondive ha ipo hete ykére. Carrera peteĩ línea de meta hi’aguĩvape oñemoneĩvape oñembo’y’ỹre. Epyta incómodo ramo.",
+  "versusTextHeart": "korasõ",
+  "versusTextHigher": "Yvateve",
+  "versusTextHigherContinue": "Tarjeta oúva",
+  "versusTextHigherCorrect": "Hekokatúva!",
+  "versusTextHigherLower": "Yvate térã ijyvatevéva",
+  "versusTextHigherLowerInfo": "Peñeturna pe teléfono reheve. Káda jugador opredese pe ficha oúva yvateve térã ijyvatevétapa, cinco veces. As ha’e ijyvatevéva; umi predicción hekopetevéva ogana.",
+  "versusTextHigherPass": "Embohasa pe teléfono to",
+  "versusTextHigherProgress": "Predicción rehegua",
+  "versusTextHigherReady": "Ehechauka che tarjeta",
+  "versusTextHigherWrong": "¡Ndaha’éi ningo hekopete!",
+  "versusTextHighFive": "Duelo reflejo rehegua",
+  "versusTextHighFiveInfo": "Eipyso nde po. Eñeha’ã embota ambue jugador po oipe’a mboyve hikuái. Embohasa umi rol peteĩteĩ ñeha’ã rire.",
+  "versusTextJokeDuel": "Duelo de broma vai",
+  "versusTextJokeDuelInfo": "Peñeturna pemombeʼu hag̃ua umi broma tavy pepukaʼỹre. Pe primer jugador opukava’ekue operde. Ni peteĩva ndopukavýiramo, pe grúpo oiporavo pe igústovéva.",
+  "versusTextLightFalseStart": "Ñepyrũ japu",
+  "versusTextLightFinished": "Oñemohu’ã",
+  "versusTextLightNoReaction": "Ndaipóri reacción",
+  "versusTextLightNow": "HO!",
+  "versusTextLightPress": "YSẼHA!",
+  "versusTextLightWait": "EHA'ARÕ",
+  "versusTextLower": "Ijyvatevéva",
+  "versusTextMatched": "ombojoaju",
+  "versusTextMemory": "Mandu’a rehegua",
+  "versusTextMemoryInfo": "Eheka umi pareja ojoajúva. Peteĩ partido ome’ẽ ndéve ambue giro.",
+  "versusTextObjectFlirtDuel": "Duelo encanto objeto rehegua",
+  "versusTextObjectFlirtDuelInfo": "Káda jugador ojapo peteĩ complimento juguetón, creativo peteĩ mba’e oikove’ỹvape, ha’eháicha peteĩ lámpara térã cojín. Ko grupo ovota actuación iñembosaráivéva rehe.",
+  "versusTextOddsEvens": "Probabilidad térã par",
+  "versusTextOddsEvensInfo": "Eiporavo impar téra par, upéi petettet ohechauka 0 guive 5 kuã peve petet jave. Ñamoĩve umíva jajuhu hag̃ua pe oganáva.",
+  "versusTextParanormalStoryDuel": "Umi tembiasakue paranormal rehegua",
+  "versusTextParanormalStoryDuelInfo": "Káda jugador okomparti hembiasakue paranormal térã misterioso iñextrañovéva. Ko grupo ovota tembiasa impresionantevéva rehe.",
+  "versusTextPerfectTimer": "Cronómetro perfecto",
+  "versusTextPerfectTimerInfo": "Káda jugador oñeha’ã ñemiháme ojoko peteĩ temporizador exactamente 5.000 segundo-pe. Embohasa pe teléfono umi giro mbytépe. Pe hi’aguĩvéva ogana.",
+  "versusTextPoker": "5-Tarjeta Empate Poker rehegua",
+  "versusTextPokerDraw": "Omoañete po",
+  "versusTextPokerIntro": "Káda jugador ohupyty po tarjeta ha ikatu omyengovia mbohapy peve. Pe po iporãvéva ogana. Embohasa pe teléfono umi giro mbytépe.",
+  "versusTextPokerPass": "Embohasa teléfono pe jugador héravape. Ha’ekuéra añoite ohechaukava’erã ipo.",
+  "versusTextPokerReveal": "Eikuaauka che tarjetakuéra",
+  "versusTextPokerSelection": "Eiporavo mbohapy tarhéta peve remyengovia hag̃ua, térã eñongatu umi cinco.",
+  "versusTextPong": "Pong retro rehegua",
+  "versusTextPongField": "Retrato Pong rehegua. Emoinge pe pala yvate térã iguypegua horizontalmente.",
+  "versusTextPongInfo": "Káda jugador ocontrola pe pala oĩva iteléfono pahaitépe. Primero a 3 puntos ogana.",
+  "versusTextPrecision": "Precisión rehegua",
+  "versusTextPrecisionAttempt": "Ñeha’ã",
+  "versusTextPrecisionInfo": "Mokõive jugador ojoko marcador omýiva ijehegui hi'aguĩveháicha centro-gui. Reguereko 3 ñeha’ã peteĩteĩ ha 15 segundo en total. Káda ñeha’ã ogana 100 punto peve; pe total ijyvatevéva ogana.",
+  "versusTextPrecisionLast": "Ñeha’ã paha",
+  "versusTextPrecisionPoints": "puntos rehegua",
+  "versusTextPrecisionStop": "¡EJOPY!",
+  "versusTextPrecisionTarget": "Ejoko pe marcador omýiva mbytépe",
+  "versusTextPushUpDuel": "Duelo empuje-up rehegua",
+  "versusTextPushUpDuelInfo": "Mokõivéva ojapo heta empuje controlado ikatuháicha 20 segundo-pe. Oipapa umi repetición oñembotýmava hekopete añoite; pe número yvatevéva ogana. Epyta reñandu ramo hasy.",
+  "versusTextRockPaper": "Ita, kuatia, tijera",
+  "versusTextRockPaperInfo": "Mbohapy ári, mokõivéva ohechauka ita, kuatia térã tijera. Iporãvéva mbohapy victoria-gui.",
+  "versusTextSpade": "pala",
+  "versusTextSquatDuel": "Duelo squat rehegua",
+  "versusTextSquatDuelInfo": "Mokõivéva ojapo heta squat controlado ikatuháicha 20 segundo-pe. Ojeipapa umi squat oñembotýmava hekopete añoite; pe número yvatevéva ogana. Epyta reñandu ramo hasy.",
+  "versusTextStaring": "Concurso ojesarekóva",
+  "versusTextStaringInfo": "Pemaña ojuehe ñande resa rehe. Pe primero opyrũ térã opukavy operde.",
+  "versusTextStart": "Eñepyrũ",
+  "versusTextTap": "YSẼHA!",
+  "versusTextTapRace": "Ojepoko sprint rehe",
+  "versusTextTapRaceInfo": "Mokõive oha'ãva opoko ibotón imba'éva pya'e ikatuháicha 10 segundo aja. Pe puntuación ijyvatevéva ogana.",
+  "versusTextThumbWar": "Ñorairõ pulgar rehegua",
+  "versusTextThumbWarInfo": "Emboty nde po ha eñeha’ã emboja ambue jugador poguasu mbohapy segundo aja.",
+  "versusTextTicTacToe": "Tic-tac-py rehegua",
+  "versusTextTicTacToeInfo": "Peñeturna. Ejapo petet línea mbohapy rehegua regana hagua.",
+  "versusTextTrafficLight": "Semáforo rehegua",
+  "versusTextTrafficLightInfo": "Eha’arõ verde, upéi epoko nde botón tee rehe. Peteĩ grifo pytã aja ha’e peteĩ ñepyrũ japu ha operde. Pe reacción pya’eve ogana.",
+  "versusTextTurn": "Ojere: 1.1.",
+  "versusTextTwerkDuel": "Duelo Twerk rehegua",
+  "versusTextTwerkDuelInfo": "Mokõive oha'ãva ojapo peteĩ jeroky mbyky twerk. Pe aty ovota pe actuación originalvéva rehe; oike haguã ha’e opcional.",
+  "versusTextVersus": "Versus rehegua",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Ojeipota",
+  "versusTextWantedFind": "Eheka",
+  "versusTextWantedInfo": "Eheka umi 3 icono ojoajúva 35 taꞌãngamýi omýiva apytépe nde rógape. Primero ojuhu opa umi 3 victoria. 20 segundo rire, ogana pe puntuación ijyvatevéva; puntuación joja ha'e peteî empate.",
+  "versusTextWins": "ogana!",
+  "volumeTooltip": "Volumen rehegua",
+  "wait": "Eha’arõ...",
+  "webLoadGamesFailed": "Ndaikatúi okargávo ñembosarái. Ehecháke ne joaju.",
+  "whatDoYouPreferUpper": "MBA’ÉPA REIPORAVÓNE?",
+  "winsHidalgosToDistribute": "{count, plural, =1{OGANA 1 VASO OME’Ẽ HAG̃UA} other{OGANA {count} VASO OME’Ẽ HAG̃UA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{OGANA 1 TYKUERE OME’Ẽ HAG̃UA} other{OGANA {count} TYKUERE OME’Ẽ HAG̃UA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "CHE ARAKA’EVE..."
 }

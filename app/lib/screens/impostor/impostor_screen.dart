@@ -225,45 +225,23 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
   Widget _counter(String title, int current, int minimum, int maximum,
       ValueChanged<int> onChange) {
     final control = LayoutMetrics.byWidth(context, 46, minimum: 44, maximum: 48);
+    final color = AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : gold;
+    Widget step(int delta, IconData icon, bool enabled) => IconButton(
+      tooltip: '$title: ${current + delta}',
+      onPressed: enabled ? () => onChange(current + delta) : null,
+      icon: Icon(icon), iconSize: control * 0.56, color: color,
+      disabledColor: AppEventPalette.christmasDarkStyled ? color.withValues(alpha: 0.55)
+          : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+              ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : AppEventPalette.neutralInk(Colors.white30)),
+      padding: EdgeInsets.zero, constraints: BoxConstraints.tightFor(width: control, height: control)
+    );
     return Row(children: [
-      Expanded(
-        child: Text(title, style: TextStyle(
-            color: AppEventPalette.christmasIndicatorText,
-            fontSize: LayoutMetrics.font(context, 15)
-          )
-        )
-      ),
-      IconButton(
-        tooltip: '$title: ${current - 1}',
-        onPressed: current > minimum ? () => onChange(current - 1) : null,
-        icon: const Icon(Icons.remove_circle_outline),
-        iconSize: control * 0.56,
-        color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : gold,
-        disabledColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.55)
-          : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white30),
-        padding: EdgeInsets.zero,
-        constraints: BoxConstraints.tightFor(width: control, height: control)
-      ),
-      SizedBox(
-        width: control * 0.65,
-        child: Text(current.toString(), textAlign: TextAlign.center, style: TextStyle(
-            color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : gold,
-            fontSize: LayoutMetrics.font(context, 20),
-            fontWeight: FontWeight.bold
-          )
-        )
-      ),
-      IconButton(
-        tooltip: '$title: ${current + 1}',
-        onPressed: current < maximum ? () => onChange(current + 1) : null,
-        icon: const Icon(Icons.add_circle_outline),
-        iconSize: control * 0.56,
-        color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : gold,
-        disabledColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.55)
-          : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white30),
-        padding: EdgeInsets.zero,
-        constraints: BoxConstraints.tightFor(width: control, height: control)
-      )
+      Expanded(child: Text(title, style: TextStyle(
+        color: AppEventPalette.christmasIndicatorText, fontSize: LayoutMetrics.font(context, 15)))),
+      step(-1, Icons.remove_circle_outline, current > minimum),
+      SizedBox(width: control * 0.65, child: Text(current.toString(), textAlign: TextAlign.center,
+        style: TextStyle(color: color, fontSize: LayoutMetrics.font(context, 20), fontWeight: FontWeight.bold))),
+      step(1, Icons.add_circle_outline, current < maximum)
     ]);
   }
 
@@ -283,6 +261,13 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
     final gap = (MediaQuery.sizeOf(context).height * 0.010).clamp(5.0, 9.0).toDouble();
     final inset = LayoutMetrics.byWidth(context, 12, minimum: 9, maximum: 14);
     final smallText = LayoutMetrics.font(context, 13);
+    final dividerColor = AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen.withValues(alpha: 0.6)
+      : AppEventPalette.neutralInk(Colors.white24);
+    final infoColor = AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82)
+      : AppEventPalette.neutralInk(Colors.white60);
+    Widget divider() => Divider(height: gap * 1.2, color: dividerColor);
+    Widget info(String key) => Text(t(key), style: TextStyle(color: infoColor, fontSize: smallText));
+
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -324,8 +309,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
             children: [
               if (_anonymousMode) ...[
                 _counter(context.l10n.playersLabel, _anonymousPlayerCount, 0, 99, _setAnonymousPlayerCount),
-                Divider(height: gap * 1.2,
-                  color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen.withValues(alpha: 0.6) : Colors.white24)
+                divider()
               ],
               _counter(t('impostorCounter'), _impostors, 1,
                 maxImpostors < 1 ? 1 : maxImpostors, (value) {
@@ -338,22 +322,16 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                   _capSelectedWords();
                 });
               }),
-              Divider(height: gap * 1.2,
-                color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen.withValues(alpha: 0.6) : Colors.white24),
+              divider(),
               _counter(t('undercoverCounter'), _infiltrators, 0, half - _impostors < 0 ? 0 : half - _impostors, (value) => setState(() {
                   _infiltrators = value;
                   _capSelectedWords();
                 })
               ),
-              Text(t('undercoverInfo'), style: TextStyle(
-                color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82) : Colors.white60,
-                fontSize: smallText)),
-              Divider(height: gap * 1.2,
-                color: AppEventPalette.christmasDarkStyled ? AppEventPalette.lightChristmasGreen.withValues(alpha: 0.6) : Colors.white24),
+              info('undercoverInfo'),
+              divider(),
               _counter(t('keyWords'), _wordCount, 1, _maxWords < 1 ? 1 : _maxWords, (value) => setState(() => _wordCount = value)),
-              Text(t('keyWordsInfo'), style: TextStyle(
-                color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82) : Colors.white60,
-                fontSize: smallText))
+              info('keyWordsInfo')
             ]
           ),
           padding: EdgeInsets.symmetric(horizontal: inset, vertical: gap * 0.6)
@@ -369,9 +347,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                 dense: true,
                 contentPadding: EdgeInsets.zero,
                 title: Text(t('secretVoting'), style: TextStyle(color: AppEventPalette.christmasIndicatorText)),
-                subtitle: Text(t('secretVotingInfo'), style: TextStyle(
-                  color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82) : Colors.white60,
-                  fontSize: smallText)),
+                subtitle: info('secretVotingInfo'),
                 value: _secret,
                 activeColor: switchRed,
                 activeTrackColor: switchRed?.withValues(alpha: 0.65),
@@ -388,9 +364,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                   contentPadding: EdgeInsets.zero,
                   title: Text(t('multipleRounds'), style: TextStyle(
                     color: AppEventPalette.christmasIndicatorText)),
-                  subtitle: Text(t('multipleRoundsInfo'), style: TextStyle(
-                    color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.82) : Colors.white60,
-                    fontSize: smallText)),
+                  subtitle: info('multipleRoundsInfo'),
                   value: _multiple,
                   activeColor: switchRed,
                   activeTrackColor: switchRed?.withValues(alpha: 0.65),
@@ -591,7 +565,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
           fontSize: 17)
         ),
         trailing: Icon(_choice == candidate.name ? Icons.radio_button_checked : Icons.radio_button_unchecked, color: _choice == candidate.name ? gold
-          : Colors.white54),
+          : AppEventPalette.neutralInk(Colors.white54)),
         onTap: () => setState(() => _choice = candidate.name)
       )
     ),
@@ -668,7 +642,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
               Text(f('votesCount', <String, Object>{'count': vote.value}), style: const TextStyle(color: gold))
             ])
           ),
-        const Divider(color: Colors.white24, height: 30),
+        Divider(color: AppEventPalette.neutralInk(Colors.white24), height: 30),
         if (result.isTie)
           Text(t('votingTie'), textAlign: TextAlign.center, style: const TextStyle(color: gold, fontSize: 18))
         else ...[
@@ -749,7 +723,6 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
   @override
   Widget build(BuildContext context) {
     final footerAction = _footerAction;
-    final christmasLight = AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance;
     final footerHeight = (MediaQuery.sizeOf(context).height * 0.06).clamp(48.0, 56.0).toDouble();
     final viewportWidth = MediaQuery.sizeOf(context).width;
     final footerWidth = math.min(540.0, LayoutMetrics.containerWidth(viewportWidth, 0.94));
@@ -793,25 +766,9 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                             height: footerHeight,
                             child: ElevatedButton(
                               onPressed: footerAction.onPressed,
-                              style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-                                backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, blue),
-                                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
-                                disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
-                                  : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledRed
-                                    : (christmasLight
-                                      ? AppEventPalette.festiveColor(const Color(0xFF134D30), const Color(0xFF36E0E0)) : Colors.white12),
-                                disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
-                                  : AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasDisabledOnRed
-                                    : (christmasLight ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white54),
-                                padding: const EdgeInsets.symmetric(horizontal: 8),
-                                shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-                                  side: AppEventPalette.isSeasonal ? BorderSide(
-                                    color: (AppEventPalette.christmasDarkStyled && footerAction.onPressed == null
-                                      ? AppEventPalette.christmasDisabledRedBorder
-                                      : AppEventPalette.border(context).withValues(
-                                        alpha: christmasLight && footerAction.onPressed == null ? 0.45 : 1)), width: 1.5
-                                  ) : BorderSide.none)
-                              )),
+                              style: GameActionButton.navigationStyle(context, tone: LightButtonTone.first, fallback: blue,
+                                enabled: footerAction.onPressed != null, padding: const EdgeInsets.symmetric(horizontal: 8),
+                                disabledFill: Colors.white12, disabledForeground: AppEventPalette.neutralInk(Colors.white54)),
                               child: FittedBox(
                                 fit: BoxFit.scaleDown,
                                 child: Text(
@@ -855,23 +812,9 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                 child: Column(
                   children: [
                     Padding(
-                      padding: EdgeInsets.fromLTRB(
-                        contentWidth * 0.02,
-                        contentHeight * 0.008,
-                        contentWidth * 0.02,
-                        contentHeight * 0.012
-                      ),
-                      child: Text(
-                        context.l10n.gameImpostor,
-                        textAlign: TextAlign.center,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
-                          color: AppEventPalette.lightTextColor(Colors.white),
-                          fontSize: LayoutMetrics.font(context, 25),
-                          fontWeight: FontWeight.bold
-                        )
-                      )
+                      padding: EdgeInsets.fromLTRB(contentWidth * 0.04, contentHeight * 0.008, contentWidth * 0.04, contentHeight * 0.012),
+                      child: GameTitle.panel(GameTitle.heading(context.l10n.gameImpostor,
+                        GameTitle.titleStyle(fontSize: LayoutMetrics.font(context, 25)), maxLines: 2))
                     ),
                     Expanded(
                       child: _phase == _Phase.setup ? _setupViewport() : _phase == _Phase.vote && _showBallot ? Padding(

@@ -21,11 +21,15 @@ import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
 import '../../top_bar/app_top_bar.dart';
 
+import '../versus/versus_screen.dart';
+import '../versus/versus_text.dart';
+
 part 'wombo_combo_overlays.dart';
 
 class WomboComboScreen extends StatefulWidget {
   final List<String> players;
-  const WomboComboScreen({super.key, required this.players});
+  final bool withAlcohol;
+  const WomboComboScreen({super.key, required this.players, this.withAlcohol = true});
 
   @override
   State<WomboComboScreen> createState() => _WomboComboScreenState();
@@ -34,6 +38,21 @@ class WomboComboScreen extends StatefulWidget {
 class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<WomboComboScreen> {
   final TextEditingController _newPlayerNameController = TextEditingController();
   late final WomboComboLogic _logic;
+  bool _launchingBoardVersus = false;
+
+  Future<void> _launchBoardVersus(WomboComboLogic logic, VersusChallenge challenge) async {
+    if (_launchingBoardVersus || !logic.showDiceOverlay || logic.activeVersusChallenge != challenge) return;
+    _launchingBoardVersus = true;
+    try {
+      AppAudioController.instance.playTick();
+      await Navigator.of(context).push<void>(MaterialPageRoute<void>(
+        builder: (_) => VersusScreen(players: logic.versusPlayers, fixedChallenge: challenge)
+      ));
+      if (mounted && logic.activeVersusChallenge == challenge) logic.hideDiceOverlay();
+    } finally {
+      _launchingBoardVersus = false;
+    }
+  }
   PlayersProvider? _playersProvider;
   ImageConfiguration? _diceImageConfiguration;
   final List<(ImageStream, ImageStreamListener)> _diceImageStreams = [];
@@ -42,7 +61,8 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
   @override
   void initState() {
     super.initState();
-    _logic = WomboComboLogic(players: widget.players, l10n: lookupAppLocalizations(WidgetsBinding.instance.platformDispatcher.locale));
+    _logic = WomboComboLogic(players: widget.players, withAlcohol: widget.withAlcohol,
+      l10n: lookupAppLocalizations(WidgetsBinding.instance.platformDispatcher.locale));
   }
 
   @override
@@ -73,7 +93,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
       final provider = AssetImage('assets/dados/dado$value.webp');
       unawaited(precacheImage(provider, context));
       final stream = provider.resolve(configuration);
-      final listener = ImageStreamListener((image, _) => image.dispose(), onError: (_, __) {});
+      final listener = ImageStreamListener((image, _) => image.dispose(), onError: (error, stackTrace) {});
       stream.addListener(listener);
       _diceImageStreams.add((stream, listener));
     }
@@ -124,7 +144,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                                 name: logic.currentPlayerName,
                                 position: logic.currentPlayerPosition
                               ),
-                              builder: (context, _, __) => _buildGameInfo(context.read<WomboComboLogic>())
+                              builder: (context, state, child) => _buildGameInfo(context.read<WomboComboLogic>())
                             ),
                           SizedBox(height: sectionGap),
                           SizedBox(
@@ -144,7 +164,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                                   movementStart: logic.movementStartPosition,
                                   movementSteps: logic.movementSteps
                                 ),
-                                builder: (context, state, __) => GameBoard(
+                                builder: (context, state, child) => GameBoard(
                                   playerPositions: state.positions,
                                   players: _logic.players,
                                   movingPlayerIndex: state.movingPlayer,
@@ -174,7 +194,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                                 noPlayers: logic.players.isEmpty,
                                 dice: logic.diceValue
                               ),
-                              builder: (context, _, __) => _buildBottomButtons(context, context.read<WomboComboLogic>())
+                              builder: (context, state, child) => _buildBottomButtons(context, context.read<WomboComboLogic>())
                             )
                         ]
                       )
@@ -261,33 +281,31 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
       builder: (context, constraints) {
         final width = constraints.maxWidth;
         final inset = width * LayoutMetrics.boardInsetFraction;
-        return GamePanel(
-          width: double.infinity,
-          padding: EdgeInsets.symmetric(horizontal: inset, vertical: LayoutMetrics.screenH(context, 16)),
-          radius: width * (18 / 379),
-          child: Column(
+        return GameTitle.panel(
+          Column(
             mainAxisSize: MainAxisSize.min,
             children: [
               SizedBox(
                 height: LayoutMetrics.screenH(context, 35),
-                child: AdaptiveScrollableText(
+                child: Semantics(header: true, child: AdaptiveScrollableText(
                   text: 'Wombo Combo',
                   maxFontSize: width * (28 / 379) * LayoutMetrics.safety,
                   minFontSize: width * (18 / 379) * LayoutMetrics.safety,
                   maxLines: 2,
-                  style: GameTitle.titleStyle(shadow: true, letterSpacing: -0.5)
-                )
+                  style: GameTitle.titleStyle(letterSpacing: -0.5)
+                ))
               ),
               SizedBox(height: LayoutMetrics.screenH(context, 12)),
               GameActionButton(
                 onPressed: () => _logic.setPlayersMenuVisible(true),
                 style: ElevatedButton.styleFrom(
                   backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : Colors.white.withValues(alpha: 0.1),
-                  foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground : Colors.white,
+                  foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground : AppEventPalette.uiWhite,
                   padding: EdgeInsets.symmetric(horizontal: width * (20 / 379), vertical: LayoutMetrics.screenH(context, 12)),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(width * (12 / 379)),
-                    side: BorderSide(color: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetBorder : Colors.white.withValues(alpha: 0.2))
+                    side: BorderSide(color: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetBorder
+                      : AppEventPalette.uiWhite.withValues(alpha: 0.2))
                   ),
                   elevation: 0,
                   minimumSize: Size(width * (200 / 379), LayoutMetrics.screenH(context, 44))
@@ -312,7 +330,8 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                 )
               )
             ]
-          )
+          ),
+          padding: EdgeInsets.symmetric(horizontal: inset, vertical: LayoutMetrics.screenH(context, 16))
         );
       }
     );

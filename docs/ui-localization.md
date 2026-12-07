@@ -4,11 +4,11 @@ The applications share 125 UI ARB catalogs (including regional and script varian
 
 ## Catalog architecture
 
-Interface translations use ARB catalogs and generated Dart maps. The canonical text source is `app/lib/l10n/app_*.arb`. All four applications select the same ARBs, generated maps and locale routes; system-locale and browser-specific behavior is maintained in the platform variants in the same directory.
+Interface translations use ARB catalogs and a single generated Dart data file, `app/lib/l10n/app_localizations_data.dart`. The canonical text source is `app/lib/l10n/app_*.arb`. All four applications select the same ARBs, generated data and locale routes; system-locale and browser-specific behavior is maintained in the platform variants in the same directory.
 
-`AppLocalizations` resolves the effective value from the generated base and override maps, taking regional inheritance and fallback priority into account. Locale order, base omissions, override keys and compatibility exceptions are defined in `scripts/localization/ui_localization_layout.json`. Metadata is stored once in the canonical ARBs.
+`AppLocalizations` resolves the effective value from the base and override maps in that file, taking regional inheritance and fallback priority into account. The Friki Questions penalty is a normal UI label named `frikiQuestionPenalty`. Its translation follows the active interface locale independently of the selected cultural content block. Regional UI ARBs inherit the base label unless an actual linguistic difference requires an override. Cultural catalog identifiers are not UI ARB locale identifiers. Never add locale-suffixed label keys. Locale order, base omissions, override keys and compatibility exceptions are defined in `scripts/localization/ui_localization_layout.json`. Metadata is stored once in the canonical ARBs.
 
-Specialized appearance and Christmas team-name catalogs have their own contracts. They follow the application localization fallback chain, with direct translation or regional inheritance; additional locale tags can inherit a base-language translation or English. Cherokee and Kalenjin appearance wording requires native-speaker validation. The specialized catalogs are covered by Flutter tests rather than the main ARB auditor.
+All interface labels, including Appearance and Christmas team names, belong in the same canonical ARB for each language or intentionally supported regional/script variant. Do not create separate UI ARBs or hand-maintained Dart translation tables for individual menus or label groups. Do not create ARBs for cultural content blocks; those identifiers belong exclusively to game-content JSON catalogs. Appearance and Christmas team names retain their established regional fallback aliases, with 114 direct translations and 11 canonical regional variants inheriting these labels. Additional locale tags can inherit a base-language translation or English. Cherokee and Kalenjin appearance wording requires native-speaker validation.
 
 Game prompts and Impostor vocabulary use separate JSON catalogs; see [Game localization](game-localization.md).
 
@@ -26,7 +26,7 @@ The generator reconstructs its output from the ARB source and layout, without re
 
 Review locale additions, direct override priorities and inherited values explicitly in the layout. Preserve placeholders, ICU plural forms, metadata, locale order and application-specific differences. Compatibility fields `legacyBaseValues` and `literalPlurals` represent exceptional base-map values and literal plural-like strings when required by the layout; do not add or change them without verifying the resulting effective values.
 
-Version the affected ARBs, generated Dart maps and any intentionally changed layout metadata together.
+Version the affected ARBs, the generated Dart data file and any intentionally changed layout metadata together.
 
 ## Auditing
 
@@ -37,7 +37,7 @@ dart scripts/localization/audit_ui_localizations.dart --strict
 
 The read-only auditor compares the common ARBs with the Dart values actually used by `AppLocalizations`, including overrides, inheritance and `count` plurals. It reports missing values, mismatched text, direct-map-only keys and locales without an ARB. Strict mode fails for unresolved ARB keys or differing effective values.
 
-Specialized appearance and team-name translations must also be checked with the corresponding Flutter tests. Structural parity cannot certify idiomatic translations, grammar or cultural suitability.
+Appearance and team-name translations are included in the generated maps and the ARB auditor; their regional fallback behavior must also be checked with the corresponding Flutter tests. Structural parity cannot certify idiomatic translations, grammar or cultural suitability.
 
 ## Maintenance utilities
 

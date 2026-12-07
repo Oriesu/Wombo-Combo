@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../common/screen_components.dart';
+import '../common/app_accessibility.dart';
 import '../common/event_theme.dart';
 import '../common/layout_metrics.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -17,7 +18,6 @@ Future<void> showSupportOverlay(BuildContext context) {
   AppAudioController.instance.playTick();
 
   final route = showGameOverlay(context,
-    respectReducedMotion: false,
     pageBuilder: (context, animation, secondaryAnimation) {
       return GestureDetector(behavior: HitTestBehavior.opaque, onTap: () => Navigator.of(context).pop(), child: const _SupportOverlay());
     }
@@ -52,7 +52,8 @@ class _SupportOverlay extends StatelessWidget {
     return Semantics(
       link: true,
       label: description,
-      child: SizedBox(
+      onTap: () => _openLink(context, url),
+      child: ExcludeSemantics(child: SizedBox(
         width: dimension,
         height: dimension,
         child: Material(
@@ -67,7 +68,7 @@ class _SupportOverlay extends StatelessWidget {
             )
           )
         )
-      )
+      ))
     );
   }
 
@@ -97,16 +98,19 @@ class _SupportOverlay extends StatelessWidget {
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      Text(
-                        context.l10n.supportOnlineProjects,
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.lightTextColor(Colors.white),
-                          fontSize: LayoutMetrics.font(context, 18),
-                          fontWeight: FontWeight.w600,
-                          height: 1.35
+                      Row(children: [
+                        Expanded(child: Semantics(header: true, child: Text(
+                          context.l10n.supportOnlineProjects, textAlign: TextAlign.center,
+                          style: TextStyle(color: AppEventPalette.overlayAccent(context), fontSize: LayoutMetrics.font(context, 18),
+                            fontWeight: FontWeight.w600, height: 1.35)
+                        ))),
+                        IconButton(
+                          tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
+                          icon: Icon(Icons.close, color: AppEventPalette.overlayAccent(context)),
+                          onPressed: () => Navigator.of(context).pop(),
+                          constraints: AppAccessibility.tapTarget
                         )
-                      ),
+                      ]),
                       const SizedBox(height: 20),
                       LayoutBuilder(
                         builder: (context, constraints) {
@@ -124,42 +128,34 @@ class _SupportOverlay extends StatelessWidget {
                         }
                       ),
                       const SizedBox(height: 18),
-                      Row(
-                        children: [
-                          Expanded(
-                            child: TextButton.icon(
-                              onPressed: () {
-                                AppAudioController.instance.playTick();
-                                showLicensePage(context: context, applicationName: 'Wombo Combo');
-                              },
-                              icon: Icon(Icons.description_outlined, size: LayoutMetrics.icon(context, 23)),
-                              label: Text('${MaterialLocalizations.of(context).licensesPageTitle} (Flutter)', textAlign: TextAlign.center),
-                              style: TextButton.styleFrom(
-                                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white,
-                                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8)
-                              )
-                            )
-                          ),
-                          const SizedBox(width: 8),
-                          Expanded(
-                            child: TextButton.icon(
-                              onPressed: () => _openLink(context, _aboutUrl),
-                              icon: Icon(Icons.open_in_new, size: LayoutMetrics.icon(context, 23)),
-                              label: Text(context.l10n.supportLicenses, textAlign: TextAlign.center),
-                              style: TextButton.styleFrom(
-                                foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white,
-                                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8)
-                              )
-                            )
-                          )
-                        ]
-                      ),
+                      LayoutBuilder(builder: (context, constraints) {
+                        final width = AppAccessibility.largeText(context) ? constraints.maxWidth : (constraints.maxWidth - 8) / 2;
+                        return Wrap(spacing: 8, runSpacing: 4, children: [
+                          SizedBox(width: width, child: TextButton.icon(
+                            onPressed: () {
+                              AppAudioController.instance.playTick();
+                              showLicensePage(context: context, applicationName: 'Wombo Combo');
+                            },
+                            icon: Icon(Icons.description_outlined, size: LayoutMetrics.icon(context, 23)),
+                            label: Text('${MaterialLocalizations.of(context).licensesPageTitle} (Flutter)', textAlign: TextAlign.center),
+                            style: TextButton.styleFrom(foregroundColor: AppEventPalette.overlayAccent(context),
+                              minimumSize: const Size(48, 48), padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8))
+                          )),
+                          SizedBox(width: width, child: TextButton.icon(
+                            onPressed: () => _openLink(context, _aboutUrl),
+                            icon: Icon(Icons.open_in_new, size: LayoutMetrics.icon(context, 23)),
+                            label: Text(context.l10n.supportLicenses, textAlign: TextAlign.center),
+                            style: TextButton.styleFrom(foregroundColor: AppEventPalette.overlayAccent(context),
+                              minimumSize: const Size(48, 48), padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8))
+                          ))
+                        ]);
+                      }),
                       TextButton.icon(
                         onPressed: () => _openLink(context, _linktreeUrl),
                         icon: Icon(Icons.link_rounded, size: LayoutMetrics.icon(context, 23)),
                         label: Text(context.l10n.supportOtherProjects), style: TextButton.styleFrom(
-                          foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white,
-                          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                          foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.uiWhite,
+                          minimumSize: const Size(48, 48), padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
                           textStyle: TextStyle(
                             fontSize: LayoutMetrics.font(context, 16),
                             fontWeight: FontWeight.w600

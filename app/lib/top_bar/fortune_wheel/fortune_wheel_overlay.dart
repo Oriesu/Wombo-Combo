@@ -129,11 +129,12 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
   Widget build(BuildContext context) {
     final highContrast = AppAccessibility.highContrast(context);
     final selected = _selectedIndex;
-    final everyoneLabel = context.l10n.everyoneDrinks;
+    final everyoneLabel = context.l10n.everyoneWins;
     final dialogWidth = math.min(460.0, LayoutMetrics.screenWidth(context) * LayoutMetrics.wheelDialogWidthFraction);
     final dialogInset = dialogWidth * LayoutMetrics.wheelSideInsetFraction;
     final selectedPlayer = selected == null ? null : _layout.sectors[selected].player;
     final result = selected == null ? '' : selectedPlayer ?? everyoneLabel;
+    final resultStyle = TextStyle(color: AppEventPalette.overlayAccent(context), fontWeight: FontWeight.w700);
 
     return Material(
       color: Colors.transparent,
@@ -142,15 +143,10 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
         child: Center(
           child: ConstrainedBox(
             constraints: BoxConstraints(maxWidth: dialogWidth, maxHeight: MediaQuery.sizeOf(context).height * 0.88 * LayoutMetrics.safety),
-            child: GamePanel(
+            child: Container(
               width: double.infinity,
               clipBehavior: Clip.antiAlias,
-              radius: 22,
-              gradient: AppEventPalette.normalOverlayGradient,
-              borderColor: Colors.white.withValues(alpha: 0.16),
-              shadows: [
-                BoxShadow(color: Colors.black.withValues(alpha: 0.45), blurRadius: 24, offset: const Offset(0, 12))
-              ],
+              decoration: gameOverlayDecoration(context),
               child: SingleChildScrollView(
                 padding: EdgeInsets.fromLTRB(
                   dialogInset, LayoutMetrics.screenH(context, 12),
@@ -162,7 +158,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                     Row(
                       children: [
                         FaIcon(FontAwesomeIcons.dharmachakra,
-                          color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white,
+                          color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.uiWhite,
                           size: dialogWidth * (19 / 369) * LayoutMetrics.safety),
                         SizedBox(width: LayoutMetrics.screenH(context, 10)),
                         Expanded(
@@ -185,7 +181,8 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                             Navigator.of(context).pop();
                           },
                           icon: Icon(Icons.close,
-                            color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white70,
+                            color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context)
+                              : AppEventPalette.neutralInk(Colors.white70),
                             size: dialogWidth * (24 / 369) * LayoutMetrics.safety)
                         )
                       ]
@@ -194,7 +191,8 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                     LayoutBuilder(
                       builder: (context, constraints) {
                         final diameter = constraints.maxWidth * LayoutMetrics.wheelDiameterFraction;
-                        final painter = _FortuneWheelPainter(layout: _layout, rotation: _rotation, highContrast: highContrast);
+                        final painter = _FortuneWheelPainter(layout: _layout, rotation: _rotation, highContrast: highContrast,
+                          borderColor: AppEventPalette.overlayAccent(context));
                         return Center(
                           child: SizedBox(
                             width: diameter,
@@ -223,7 +221,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                                 Positioned(
                                   top: 0,
                                   child: Icon(Icons.arrow_drop_down, size: diameter * (40 / 306) * LayoutMetrics.safety,
-                                    color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : Colors.white)
+                                    color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.uiWhite)
                                 )
                               ]
                             )
@@ -241,12 +239,12 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                               : AdaptiveScrollableText(
                             text: result,
                             spanBuilder: selectedPlayer == null ? null
-                                : (context, fontSize) => PlayerName.span(context, selectedPlayer, players: widget.players, fontSize: fontSize),
+                                : (context, fontSize) => PlayerName.span(context, selectedPlayer, players: widget.players,
+                                  style: resultStyle.copyWith(fontSize: fontSize), fontSize: fontSize),
                             maxFontSize: LayoutMetrics.screenH(context, 20) * LayoutMetrics.safety,
                             minFontSize: LayoutMetrics.screenH(context, 12) * LayoutMetrics.safety,
                             maxLines: 2,
-                            style: TextStyle(color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : AppEventPalette.lightTextColor(Colors.white),
-                              fontWeight: FontWeight.w700)
+                            style: resultStyle
                           )
                         )
                       )
@@ -281,7 +279,8 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                           disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
                             : AppEventPalette.christmasDarkStyled
                               ? AppEventPalette.christmasDisabledOnGreen
-                                  : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : Colors.white54),
+                                  : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+                    ? AppEventPalette.festiveNeutral.withValues(alpha: 0.70) : AppEventPalette.neutralInk(Colors.white54)),
                           textStyle: TextStyle(
                             fontSize: dialogWidth * (16 / 369) * LayoutMetrics.safety,
                             fontWeight: FontWeight.w600
@@ -342,12 +341,14 @@ class _FortuneWheelPainter extends CustomPainter {
   const _FortuneWheelPainter({
     required this.layout,
     required this.rotation,
-    required this.highContrast
+    required this.highContrast,
+    required this.borderColor
   });
 
   final FortuneWheelLayout layout;
   final double rotation;
   final bool highContrast;
+  final Color borderColor;
 
   static const List<Color> _playerColors = [
     Color(0xFF1565C0),
@@ -372,7 +373,7 @@ class _FortuneWheelPainter extends CustomPainter {
     final radius = math.min(size.width, size.height) / 2 - 3;
     final circle = Rect.fromCircle(center: center, radius: radius);
     final border = Paint()
-      ..color = Colors.white.withValues(alpha: highContrast ? 1 : 0.85)
+      ..color = borderColor
       ..style = PaintingStyle.stroke
       ..strokeWidth = 2;
 
@@ -396,5 +397,5 @@ class _FortuneWheelPainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant _FortuneWheelPainter oldDelegate) => rotation != oldDelegate.rotation ||
       layout != oldDelegate.layout ||
-      highContrast != oldDelegate.highContrast;
+      highContrast != oldDelegate.highContrast || borderColor != oldDelegate.borderColor;
 }

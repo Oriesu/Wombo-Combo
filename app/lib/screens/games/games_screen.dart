@@ -95,16 +95,7 @@ class GamesScreen extends StatelessWidget {
             onTap: () => _openGame(context, game),
             borderRadius: BorderRadius.circular(12),
             child: Ink(
-              decoration: BoxDecoration(
-                color: AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor
-                  : (highContrast ? Colors.black : Colors.white.withValues(alpha: 0.05)),
-                border: Border.all(
-                  color: AppEventPalette.isSeasonal
-                    ? AppEventPalette.gridBorder(context)
-                    : (highContrast ? Colors.white : Colors.white.withValues(alpha: 0.2))
-                ),
-                borderRadius: BorderRadius.circular(12)
-              ),
+              decoration: gameGridCardDecoration(context, BorderRadius.circular(12), highContrast: highContrast),
               child: Padding(
                 padding: const EdgeInsets.all(10),
                 child: LayoutBuilder(
@@ -170,20 +161,11 @@ class GamesScreen extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        Semantics(
-                          header: true,
-                          child: Text(
-                            title,
-                            textAlign: TextAlign.center,
-                            style: GameTitle.titleStyle(
-                              fontSize: LayoutMetrics.font(context, 26)
-                            )
-                          )
-                        ),
+                        GameTitle.panel(GameTitle.heading(title, GameTitle.titleStyle(fontSize: LayoutMetrics.font(context, 26)))),
                         const SizedBox(height: 16),
                         GamePanel(
                           christmasRed: true,
-          padding: const EdgeInsets.all(12),
+                          padding: const EdgeInsets.all(12),
                           child: LayoutBuilder(
                             builder: (context, gridBounds) {
                               const spacing = 10.0;

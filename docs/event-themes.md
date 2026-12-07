@@ -8,11 +8,13 @@ The palette button in the top bar opens a dedicated appearance settings screen i
 | --- | --- |
 | Event interface | Enabled by default; selects the applicable calendar event |
 | Dark interface | Unified dark/high-contrast appearance, controlled manually or by system high-contrast changes |
-| Drinking rules | Disabled by default on iOS; enabled by default on other targets; controls the shared drinking-penalty labels in four prompt modes |
+| Drinking rules | Disabled by default on iOS; enabled by default on other targets; controls the shared drinking-penalty labels in compatible standalone modes and the Fortune Wheel collective outcome; the original board always displays its instructions |
 | Light interface color | Opaque six-digit RGB color, including pure black and pure white; applies to the normal light palette |
-| Button 1 and Button 2 | Independent normal-light RGB action colors, initially `#00CCFF` and `#FF00CC`. Select a button to edit it with the RGB sliders. |
+| Button 1 and Button 2 | Independent normal-light RGB action colors, initially `#00CCFF` and `#FF00CC`. Select a button to edit it with the RGB sliders. In normal dark mode both use opaque black fills and the readable generic dark RGB for text, icons and borders. Seasonal palettes retain their own styling. |
 
 Dark/high-contrast appearance follows the latest confirmed manual change or actual system high-contrast change. The system dark theme does not activate it. The last observed contrast value and the confirmed dark state are stored separately to preserve manual overrides across restarts. See [Accessibility](accessibility.md) for initialization and assistive-technology behavior.
+
+Custom modal overlays share the normal-light background gradient (Material alerts use a matching solid surface), an opaque black background and generic RGB outline in normal dark mode, and the active seasonal surface and outline during events. Titles and neutral controls follow the overlay accent; semantic warning and game-specific indicators retain their distinct meanings. Full-screen appearance and achievements views keep their own layout.
 
 The appearance switches and RGB controls preview the effective appearance, including seasonal assets, without saving settings or updating home-screen widgets. Apply saves preferences, including the drinking-rules preference; Close and back navigation discard unconfirmed edits. A real system contrast change cancels an earlier dark preview. Invalid RGB values cannot enter the preview.
 
@@ -54,7 +56,7 @@ Gregorian Easter Sunday is calculated each year. Turning off Event interface sel
 
 During the effective Christmas theme, Team Challenges and Versus games launched from Teams display localized nice-list and naughty-list labels for the blue and red teams. Team identities, membership, scores and rules remain independent of their labels.
 
-The Easter egg collection and seasonal achievements are described in [Achievements](achievements.md).
+The Easter egg collection and seasonal achievements are described in [Achievements](achievements.md). The yellow appearance preset is replaced by the uncollected fifth egg during Easter even when the event interface is disabled, including in an unapplied appearance preview.
 
 ## Seasonal resources
 

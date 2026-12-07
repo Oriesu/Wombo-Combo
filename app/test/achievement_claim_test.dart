@@ -11,6 +11,7 @@ import 'package:wombo_combo_test_target/achievements/reward_shop.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_service.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_visibility.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
+import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/common/player/player_name.dart';
 import 'package:wombo_combo_test_target/common/player/player_link_tag.dart';
 import 'package:wombo_combo_test_target/common/player/player_provider.dart';
@@ -32,7 +33,7 @@ void main() {
 
   test('shop prices and seasons apply to every image and mechanic', () {
     expect(RewardShop.starters.map(RewardShop.image), [
-      for (final name in ['hielo', 'vaso', 'botella', 'wine-bottle', 'movil']) 'assets/players/$name.webp'
+      for (final name in ['hielo', 'dardo', 'botella', 'villar', 'movil']) 'assets/players/$name.webp'
     ]);
     expect(RewardShop.permanent.take(5), orderedEquals(RewardShop.starters));
     expect(RewardShop.permanent.length, 31);
@@ -141,20 +142,41 @@ void main() {
     await service.claim(achievementEntries.last);
     expect((await service.rewards).points, 1485);
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const ValueKey('achievements-shop-button')));
+    final achievementHeader = find.byKey(const ValueKey('achievements-header'));
+    final shopButton = find.byKey(const ValueKey('achievements-shop-button'));
+    final backButton = find.descendant(of: achievementHeader, matching: find.byIcon(Icons.arrow_back));
+    expect(tester.getCenter(shopButton).dy, closeTo(tester.getCenter(backButton).dy, 0.1));
+    expect(find.descendant(of: achievementHeader, matching: find.byType(SingleChildScrollView)), findsOneWidget);
+    await tester.ensureVisible(shopButton);
+    await tester.pumpAndSettle();
+    await tester.tap(shopButton);
     await tester.pumpAndSettle();
     expect(find.text('1485'), findsOneWidget);
+    final shopHeader = tester.widget<Container>(find.byKey(const ValueKey('shop-header')));
+    expect(shopHeader.color, AppEventPalette.topBarBackground);
+    final shopGrid = tester.widget<GamePanel>(find.byKey(const ValueKey('shop-grid')));
+    expect(shopGrid.christmasRed, isTrue);
     final manualCard = find.byKey(const ValueKey('shop-${RewardShop.manual}'));
     final wheelCard = find.byKey(const ValueKey('shop-${RewardShop.wheel}'));
     final linksCard = find.byKey(const ValueKey('shop-${RewardShop.links}'));
     expect(tester.getTopLeft(manualCard).dy, tester.getTopLeft(wheelCard).dy);
     expect(tester.getTopLeft(linksCard).dy, tester.getTopLeft(wheelCard).dy);
+    final back = find.byTooltip(MaterialLocalizations.of(tester.element(manualCard)).backButtonTooltip);
+    expect(tester.getSize(back).height, greaterThanOrEqualTo(48));
+    expect(tester.widget<Text>(find.text('1485')).semanticsLabel, 'Balance: 1485');
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    tester.platformDispatcher.textScaleFactorTestValue = 2;
+    await tester.pumpAndSettle();
+    expect(tester.getTopLeft(manualCard).dy, lessThan(tester.getTopLeft(wheelCard).dy));
+    expect(tester.takeException(), isNull);
+    tester.platformDispatcher.clearTextScaleFactorTestValue();
+    await tester.pumpAndSettle();
     expect(find.byKey(ValueKey('shop-$offer')), findsNothing);
     final emptyCard = find.byKey(const ValueKey('shop-empty-card'));
     expect(emptyCard, findsOneWidget);
     final emptyCardPosition = tester.getTopLeft(emptyCard);
     final countdown = tester.widget<Text>(find.byKey(const ValueKey('shop-countdown')));
-    expect(countdown.data, matches(RegExp(r'\d{2}:\d{2}:\d{2}')));
+    expect(countdown.data, matches(RegExp(r'^\d{2}:\d{2}:\d{2}$')));
 
     final selection = await service.shopSelection();
     final image = selection.imageSlots(service.owns).whereType<String>().first;
@@ -164,10 +186,14 @@ void main() {
     final overlay = find.byKey(const ValueKey('shop-offer'));
     final buy = find.byKey(const ValueKey('shop-buy'));
     await tester.tap(linksCard);
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 250));
     expect(find.descendant(of: overlay, matching: find.text('200')), findsOneWidget);
     expect(tester.widget<ElevatedButton>(buy).onPressed, isNotNull);
     await tester.tapAt(const Offset(12, 12));
+    await tester.pump(const Duration(milliseconds: 250));
+    expect(overlay, findsOneWidget);
+    await tester.tap(find.descendant(of: overlay, matching: find.byIcon(Icons.close)));
     await tester.pumpAndSettle();
     await tester.tap(imageCard);
     await tester.pumpAndSettle();
@@ -180,12 +206,13 @@ void main() {
     expect(service.owns(image), isFalse);
 
     await tester.tap(wheelCard);
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 250));
     expect(overlay, findsOneWidget);
     expect(find.descendant(of: overlay, matching: find.text('150')), findsOneWidget);
-    expect(tester.widgetList<Image>(find.descendant(of: overlay, matching: find.byType(Image))).any(
-      (image) => image.image is AssetImage && (image.image as AssetImage).assetName.endsWith('fortune_wheel_preview.webp')
-    ), isTrue);
+    expect(find.byKey(const ValueKey('shop-preview-${RewardShop.wheel}')), findsOneWidget);
+    await tester.pump(const Duration(minutes: 2));
+    expect(overlay, findsOneWidget);
     final shape = tester.widget<ElevatedButton>(buy).style!.shape!.resolve({}) as RoundedRectangleBorder;
     expect(shape.borderRadius, LightButtonTone.borderRadius);
     expect(service.owns(RewardShop.wheel), isFalse);
@@ -210,13 +237,15 @@ void main() {
     expect(tester.getTopLeft(emptyCard.last), emptyCardPosition);
     expect(tester.getTopLeft(imageCard), imagePosition);
     await tester.tap(manualCard);
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 250));
     expect(find.descendant(of: overlay, matching: find.text('100')), findsOneWidget);
     await tester.tap(buy);
     await tester.pumpAndSettle();
     expect(service.owns(RewardShop.manual), isTrue);
     await tester.tap(linksCard);
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 250));
     await tester.tap(buy);
     await tester.pumpAndSettle();
     expect(service.owns(RewardShop.links), isTrue);
@@ -376,13 +405,13 @@ void main() {
     expect(prefs.getString('avatar:Ana'), isNull);
     await tester.tap(find.byIcon(Icons.arrow_left));
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const ValueKey('player-avatar-glass')));
+    await tester.tap(find.byKey(const ValueKey('player-avatar-dart')));
     await tester.pumpAndSettle();
     await tester.tapAt(const Offset(12, 12));
     await tester.pumpAndSettle();
     expect(selector, findsNothing);
     final updatedAvatar = tester.widget<Image>(find.descendant(of: entry, matching: find.byType(Image)));
-    expect((updatedAvatar.image as AssetImage).assetName, RewardShop.image('glass'));
+    expect((updatedAvatar.image as AssetImage).assetName, RewardShop.image('dart'));
     await prefs.setString('achievement_purchases_v1', '{"egg1":30,"egg7":30}');
     await prefs.setString('avatar:Ana', 'egg7');
     service.refreshRewards();

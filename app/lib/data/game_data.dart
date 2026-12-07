@@ -3,7 +3,6 @@ import 'dart:ui' show Locale, PlatformDispatcher;
 import 'package:flutter/foundation.dart' show FlutterError;
 import 'package:flutter/services.dart' show rootBundle;
 
-import '../common/platform_configuration.dart';
 import '../common/app_assets.dart';
 import '../l10n/locale_routes.dart';
 
@@ -21,7 +20,6 @@ class GameData {
 
   static List<String> get rules => _list('rules');
   static List<String> get frikiQuestions => _list('frikiQuestions');
-  static String? get frikiQuestionPenalty => _data?['frikiQuestionPenalty']?.first;
   static List<String> get challenges123 => _list('challenges123');
   static List<String> get quienMasProbableFrases => _list('quienMasProbableFrases');
   static List<String> get preferencias => _list('preferencias');
@@ -43,14 +41,14 @@ class GameData {
 
     final routedBlock = localeRouteFor(languageCode: language, scriptCode: script, countryCode: country);
 
-    final candidates = <String>[
-      if (routedBlock != null) routedBlock,
-      if (exactWithScript != null) exactWithScript,
-      if (regional != null) regional,
+    final candidates = <String?>[
+      routedBlock,
+      exactWithScript,
+      regional,
       if (script != null && script.isNotEmpty) '${language}_$script',
       language,
       gameDataUltimateFallback
-    ];
+    ].whereType<String>();
 
     FlutterError? lastError;
     for (final code in candidates.toSet()) {
@@ -134,20 +132,7 @@ class GameData {
         }
         // Catalogs with 29 placeholders are already in sync.
       }
-      if (key == 'retos' && entries.length == seasonalDareCatalogLength) {
-        for (final index in seasonalDareExclusions) {
-          entries.removeAt(index);
-        }
-      }
       result[key] = List<String>.unmodifiable(entries);
-    }
-
-    if (normalized.containsKey('frikiQuestionPenalty')) {
-      final penalty = normalized['frikiQuestionPenalty'];
-      if (penalty is! List || penalty.length != 1 || penalty.first is! String || (penalty.first as String).trim().isEmpty) {
-        throw const FormatException('Invalid frikiQuestionPenalty label.');
-      }
-      result['frikiQuestionPenalty'] = List<String>.unmodifiable(penalty.cast<String>());
     }
 
     // Locales without reviewed Impostor translations use the English catalog.

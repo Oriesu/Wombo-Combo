@@ -54,6 +54,34 @@ void main() {
     }
   });
 
+  testWidgets('bound prompt names and avatars retain the explicit game text style', (tester) async {
+    const players = ['Ana', 'Bea'];
+    const parts = [(text: 'Ana', isPlayer: true), (text: ' vs ', isPlayer: false), (text: 'Bea', isPlayer: true)];
+    for (final color in [Colors.white, const Color(0xFF00CCFF), const Color(0xFFFFE777)]) {
+      late TextSpan prompt;
+      await tester.pumpWidget(MaterialApp(
+        builder: (_, child) => DefaultAssetBundle(bundle: EventAssetBundle(AppEventTheme.normal), child: child!),
+        home: Scaffold(body: Builder(builder: (context) {
+          final style = TextStyle(color: color, fontWeight: FontWeight.w500, height: 1.4);
+          prompt = PlayerName.promptSpan(context, parts, players, 18, style: style);
+          return Text.rich(prompt, style: const TextStyle(color: Colors.black));
+        }))
+      ));
+      expect(prompt.style?.color, color);
+      final names = prompt.children!.whereType<WidgetSpan>().toList();
+      expect(names, hasLength(2));
+      for (final name in names) {
+        final rich = find.descendant(of: find.byWidget(name.child), matching: find.byType(Text));
+        expect(rich, findsOneWidget);
+        final text = tester.widget<Text>(rich);
+        expect(text.style?.color, color);
+        expect(text.style?.fontWeight, FontWeight.w500);
+        expect(text.style?.fontSize, 18);
+        expect(text.style?.height, 1.4);
+      }
+    }
+  });
+
   testWidgets('a bound name in a game control opens the avatar chooser without activating the control', (tester) async {
     var controlPresses = 0;
     await tester.pumpWidget(MaterialApp(

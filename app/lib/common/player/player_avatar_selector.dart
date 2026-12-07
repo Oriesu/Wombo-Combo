@@ -13,7 +13,7 @@ import 'player_provider.dart';
 Future<void> showPlayerAvatarSelector(BuildContext context, {required String name, required List<String> players}) {
   if (!players.contains(name)) return Future<void>.value();
   final participants = List<String>.unmodifiable(players);
-  return showGameOverlay(context, pageBuilder: (context, _, __) =>
+  return showGameOverlay(context, pageBuilder: (context, animation, secondaryAnimation) =>
       _PlayerAvatarSelector(players: participants, initialPlayer: name));
 }
 
@@ -136,7 +136,8 @@ class _PlayerAvatarSelectorState extends State<_PlayerAvatarSelector> {
               }
             )),
             if (!canEdit)
-              TextButton(onPressed: () => openRewardShop(context), child: Text(context.l10n.shopText('title')))
+              TextButton(onPressed: () => openRewardShop(context), style: TextButton.styleFrom(foregroundColor: accent),
+                child: Text(context.l10n.shopText('title')))
           ])
         )
       );

@@ -171,7 +171,7 @@ class _VersusMemoryScreenState extends State<VersusMemoryScreen> {
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(10),
                             side: BorderSide(color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                                ? AppEventPalette.festiveNeutral : (highContrast ? Colors.white : Colors.white38), width: 1.5)
+                                ? AppEventPalette.festiveNeutral : (highContrast ? AppEventPalette.uiWhite : Colors.white38), width: 1.5)
                           ),
                           clipBehavior: Clip.antiAlias,
                           child: InkWell(

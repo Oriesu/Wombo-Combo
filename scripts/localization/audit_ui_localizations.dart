@@ -2,9 +2,9 @@ import 'dart:convert';
 import 'dart:io';
 
 import '../../app/lib/l10n/app_localizations_data.dart' as shared;
-import '../../app/lib/l10n/game_localization_overrides.dart' as sharedOverrides;
 
 import 'ui_localization_source.dart';
+import 'generate_ui_localizations.dart' as gen;
 export 'ui_localization_source.dart';
 
 Map<String, Object> audit(Directory root, String project, Catalog base, Catalog overrides) {
@@ -55,7 +55,7 @@ Map<String, Object> audit(Directory root, String project, Catalog base, Catalog 
 }
 
 Map<String, (Catalog, Catalog)> loadCatalogs() => <String, (Catalog, Catalog)>{
-  'app': (shared.appLocalizationData, sharedOverrides.gameLocalizationOverrides)
+  'app': (shared.appLocalizationData, shared.gameLocalizationOverrides)
 };
 
 Map<String, List<String>> loadLocaleTags() => {
@@ -69,6 +69,7 @@ void main(List<String> args) {
     return;
   }
   final root = Directory.fromUri(Platform.script.resolve('../../'));
+  gen.loadArbs(root, 'app');
   final catalogs = loadCatalogs();
   final report = <String, Object>{};
   var differences = 0;

@@ -114,24 +114,9 @@ class _VersusTrafficLightScreenState extends State<VersusTrafficLightScreen> {
         _phase == _LightPhase.green) && _times[player] == null;
     final button = ElevatedButton(
       onPressed: enabled ? () => _tap(player) : null,
-      style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-        backgroundColor: color,
-        foregroundColor: playerForeground,
-        disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
-          ? AppEventPalette.christmasDisabledRed : color.withValues(alpha: 0.65),
-        disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText : AppEventPalette.christmasDarkStyled
-          ? AppEventPalette.christmasDisabledOnRed : playerForeground,
-        padding: const EdgeInsets.all(8),
-        shape: RoundedRectangleBorder(
-          borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(14),
-          side: BorderSide(
-            color: AppEventPalette.christmasDarkStyled && (!enabled)
-              ? AppEventPalette.christmasDisabledRedBorder
-              : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : (highContrast ? Colors.white : Colors.white38)),
-            width: AppEventPalette.isSeasonal ? 2 : (highContrast ? 2 : 1)
-          )
-        )
-      )),
+      style: GameActionButton.playerStyle(context, fill: color, foreground: playerForeground,
+        enabled: enabled, highContrast: highContrast, disabledAlpha: 0.65,
+        padding: const EdgeInsets.all(8)),
       child: FittedBox(fit: BoxFit.scaleDown, child: Text(
         _phase == _LightPhase.finished || _times[player] != null ? _timeLabel(player, text) : text.value('lightPress'),
         textAlign: TextAlign.center, style: TextStyle(fontSize: LayoutMetrics.font(context, 19), fontWeight: FontWeight.w800)

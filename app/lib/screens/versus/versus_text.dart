@@ -11,6 +11,8 @@ class VersusText {
 
   String value(String key) => localizations.versusText(key);
 
+  String get boardMatchTemplate => value('boardMatch');
+
   String turn(String player) => '${value('turn')} $player';
   String winner(String player) => '$player ${value('wins')}';
 }

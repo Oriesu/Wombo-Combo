@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'generate_ui_localizations.dart' as gen;
 import 'ui_localization_source.dart';
 
@@ -41,10 +43,11 @@ void main() {
   require(!generatedBase['de_CH']!.containsKey('mode'), 'Fallback was materialized');
   require(resolve(generatedBase, generatedOverrides, 'de_CH', 'mode') == 'Aktuell', 'Regional fallback changed');
   require(gen.sameValue(layout['localeTags'], tags), 'Locale order changed');
-  final baseSource = gen.renderCatalog(generatedBase, 'appLocalizationData', 'Object', tags: tags);
-  final overrideSource = gen.renderCatalog(generatedOverrides, 'gameLocalizationOverrides', 'String');
-  require(baseSource.split('\n').every((line) => line.runes.length <= 150), 'Line too long');
-  gen.verifyRendered(baseSource, overrideSource, generatedBase, generatedOverrides, tags);
+  final source = gen.renderData(generatedBase, generatedOverrides, tags);
+  require(source.split('\n').every((line) => line.runes.length <= 150), 'Line too long');
+  gen.verifyRendered(source, generatedBase, generatedOverrides, tags);
+  require(gen.texts({'frikiQuestionPenalty': 'Penalty'})['frikiQuestionPenalty'] == 'Penalty',
+    'Friki Questions must be a normal UI label');
   final mirrored = gen.mirrorArb(arbs['en']!, {
     '@@locale': 'en',
     'caption': 'Old',
@@ -95,5 +98,55 @@ void main() {
     editedRejected = true;
   }
   require(editedRejected, 'Historical literal changed without layout review');
+  final root = Directory.systemTemp.createTempSync('wombo-arb-layout-');
+  try {
+    final folder = Directory.fromUri(root.uri.resolve('app/lib/l10n/'))..createSync(recursive: true);
+    File.fromUri(folder.uri.resolve('app_en.arb')).writeAsStringSync('{"@@locale":"en","caption":"English"}');
+    require(gen.loadArbs(root, 'app').length == 1, 'Canonical ARB was not loaded');
+    final penaltyArbs = <String, Map<String, Object?>>{
+      'en': {'frikiQuestionPenalty': 'Penalty'},
+      'de': {'frikiQuestionPenalty': 'Strafe'},
+      'de_CH': {}
+    };
+    final penaltyLayout = gen.makeLayout(penaltyArbs, {
+      'en': {'frikiQuestionPenalty': 'Penalty'}, 'de': {'frikiQuestionPenalty': 'Strafe'}, 'de_CH': {}
+    }, {}, ['en', 'de', 'de_CH']);
+    final (penaltyBase, penaltyOverrides) = gen.buildCatalogs(penaltyArbs, penaltyLayout);
+    require(resolve(penaltyBase, penaltyOverrides, 'de_CH', 'frikiQuestionPenalty') == 'Strafe', 'Regional inheritance changed');
+    require(resolve(penaltyBase, penaltyOverrides, 'aa', 'frikiQuestionPenalty') == 'Penalty', 'UI fallback changed');
+    require(gen.planFiles(root, penaltyArbs, penaltyLayout).keys.single == 'app/lib/l10n/app_localizations_data.dart',
+      'Generator must emit one Dart data file');
+    File.fromUri(folder.uri.resolve('app_en.arb')).writeAsStringSync(
+      '{"@@locale":"en","frikiQuestionPenalty_aa":"Wrong"}');
+    var suffixRejected = false;
+    try {
+      gen.loadArbs(root, 'app');
+    } on StateError {
+      suffixRejected = true;
+    }
+    require(suffixRejected, 'Language-suffixed Friki Questions key was accepted');
+    final nested = Directory.fromUri(folder.uri.resolve('catalog_labels/'))..createSync();
+    File.fromUri(nested.uri.resolve('app_aa.arb')).writeAsStringSync('{"@@locale":"aa","frikiQuestionPenalty":"Afar label"}');
+    File.fromUri(folder.uri.resolve('app_en.arb')).writeAsStringSync('{"@@locale":"en","caption":"English"}');
+    var nestedRejected = false;
+    try {
+      gen.loadArbs(root, 'app');
+    } on StateError {
+      nestedRejected = true;
+    }
+    require(nestedRejected, 'Nested ARB was accepted');
+    nested.deleteSync(recursive: true);
+    File.fromUri(folder.uri.resolve('app_en.arb')).writeAsStringSync('{"@@locale":"en","caption":"English"}');
+    File.fromUri(folder.uri.resolve('appearance_en.arb')).writeAsStringSync('{"@@locale":"en"}');
+    var thematicRejected = false;
+    try {
+      gen.loadArbs(root, 'app');
+    } on StateError {
+      thematicRejected = true;
+    }
+    require(thematicRejected, 'Thematic ARB was accepted');
+  } finally {
+    root.deleteSync(recursive: true);
+  }
   print('UI catalog generation tests passed');
 }

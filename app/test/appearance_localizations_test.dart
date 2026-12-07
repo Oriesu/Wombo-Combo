@@ -1,14 +1,19 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
-import 'package:wombo_combo_test_target/l10n/appearance_translations.dart';
+import 'package:wombo_combo_test_target/l10n/app_localizations_data.dart';
 
 void main() {
-  test('appearance tables contain complete, unique translation rows', () {
-    expect(appearanceTranslations, hasLength(114));
-    for (final entry in appearanceTranslations.entries) {
-      expect(entry.value, hasLength(13), reason: entry.key);
-      expect(entry.value.every((value) => value.trim().isNotEmpty), isTrue, reason: entry.key);
+  test('appearance labels are complete in the canonical localization data', () {
+    const keys = <String>[
+      'manageTeam', 'appearanceTitle', 'appearanceEventInterface', 'appearanceDarkMode', 'appearanceLightColor', 'appearanceNormalOnly',
+      'appearanceRed', 'appearanceGreen', 'appearanceBlue', 'appearanceInvalidColor', 'appearanceApply', 'appearanceButton'
+    ];
+    final rows = appLocalizationData.entries.where((entry) => keys.any(entry.value.containsKey));
+    expect(rows, hasLength(114));
+    for (final entry in rows) {
+      expect(keys.every((key) => entry.value[key] is String && (entry.value[key] as String).trim().isNotEmpty), isTrue, reason: entry.key);
+      expect(entry.value['appearanceButton'], contains('{n}'), reason: entry.key);
     }
   });
 
@@ -33,7 +38,7 @@ void main() {
       expect([
         l.manageTeam, l.appearanceTitle, l.appearanceEventInterface,
         l.appearanceDarkMode,
-        l.appearanceLightColor, l.appearanceColorAvailability,
+        l.appearanceLightColor,
         l.appearanceNormalOnly, l.appearanceRed,
         l.appearanceGreen, l.appearanceBlue, l.appearanceInvalidColor,
         l.appearanceApply, l.appearanceButton(1), l.appearanceButton(2)
@@ -43,10 +48,10 @@ void main() {
   test('Cherokee and Kalenjin use dedicated appearance labels', () {
     final chr = AppLocalizations(const Locale('chr'));
     final kln = AppLocalizations(const Locale('kln', 'KE'));
-    expect(chr.viewTeams, appearanceTranslations['chr']![0]);
-    expect(kln.viewTeams, appearanceTranslations['kln_KE']![0]);
-    expect(chr.appearanceApply, appearanceTranslations['chr']![11]);
-    expect(kln.appearanceApply, appearanceTranslations['kln_KE']![11]);
+    expect(chr.viewTeams, appLocalizationData['chr']!['manageTeam']);
+    expect(kln.viewTeams, appLocalizationData['kln_KE']!['manageTeam']);
+    expect(chr.appearanceApply, appLocalizationData['chr']!['appearanceApply']);
+    expect(kln.appearanceApply, appLocalizationData['kln_KE']!['appearanceApply']);
     expect(chr.appearanceTitle, isNot('Appearance'));
     expect(kln.appearanceTitle, isNot('Appearance'));
     expect(AppLocalizations(const Locale('kln')).appearanceTitle, kln.appearanceTitle);

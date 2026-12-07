@@ -106,9 +106,11 @@ Future<void> _initializeAndRunApp({required bool iosBuild, Future<void> Function
   runApp(MyApp(initialLocale: initialUiLocale, initialActiveLocale: initialActiveLocale,
     runtime: NativeAppRuntime(iosBuild: iosBuild, checkUpdates: checkUpdates)));
 
-  if (iosBuild) WidgetsBinding.instance.addPostFrameCallback((_) {
-    if (Platform.isIOS) unawaited(_initializeIOSAudio());
-  });
+  if (iosBuild) {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (Platform.isIOS) unawaited(_initializeIOSAudio());
+    });
+  }
 }
 
 Future<void> _initializeIOSAudio() async {

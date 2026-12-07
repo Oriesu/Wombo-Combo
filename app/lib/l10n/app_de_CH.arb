@@ -1,9 +1,14 @@
 {
   "@@locale": "de_CH",
   "addNamesUnlockModes": "Füge Spieler hinzu, um weitere Modi, Herausforderungen und Fragen freizuschalten",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Mit Alkohol",
+  "drinkingRules": "Trinkregeln",
+  "everyoneWins": "Alle gewinnen!",
+  "frikiQuestionPenalty": "Wer nichts mehr weiss oder etwas wiederholt, trinkt sein Glas leer",
+  "losingTeamDrinks": "Das Verliererteam trinkt",
+  "supportLicenses": "Über Wombo Combo",
   "supportOnlineProjects": "Du kannst mir helfen, meine Projekte online zu halten!",
   "supportOtherProjects": "Andere Projekte",
-  "supportLicenses": "Über Wombo Combo",
-  "drinkingRules": "Trinkregeln",
-  "losingTeamDrinks": "Das Verliererteam trinkt"
+  "versusTextBoardMatch": "---- und ---- treten in **** gegeneinander an"
 }

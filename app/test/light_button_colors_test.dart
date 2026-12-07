@@ -13,6 +13,7 @@ void main() {
     final controller = AppEventThemeController.instance;
     await controller.applyPreferences(eventsEnabled: false);
     await tester.pumpWidget(MaterialApp(
+      builder: (context, child) => DefaultAssetBundle(bundle: controller.bundle, child: child!),
       home: Scaffold(body: Builder(builder: (context) => TextButton(
         onPressed: () => showAppearanceOverlay(context), child: const Text('Open')
       )))
@@ -86,8 +87,52 @@ void main() {
     AppDarkModeController.instance.previewDarkMode(true);
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey(LightButtonTone.first)), findsNothing);
-    expect(GamePlayerPalette.background(tester.element(find.byType(Scaffold).last), 0), const Color(0xFF0066FF));
+    expect(find.byType(Slider), findsNWidgets(3));
+    expect(find.text('Dark interface color'), findsNothing);
+    final darkPreview = find.byKey(const ValueKey('appearance-dark-preview'));
+    expect(darkPreview, findsOneWidget);
+    expect(tester.getTopLeft(darkPreview).dy, greaterThan(tester.getBottomLeft(find.byType(Slider).last).dy));
+    final darkContext = tester.element(find.byType(Scaffold).last);
+    controller.previewDarkColor(const Color(0xFF00CCFF));
+    await tester.pumpAndSettle();
+    for (final player in [0, 1]) {
+      expect(GamePlayerPalette.background(darkContext, player), Colors.black);
+      expect(GamePlayerPalette.foreground(darkContext, player), const Color(0xFF00CCFF));
+      final style = GameActionButton.versusStyle(darkContext, player: player);
+      for (final states in [<WidgetState>{}, {WidgetState.disabled}]) {
+        expect(style.backgroundColor!.resolve(states), Colors.black);
+        expect(style.foregroundColor!.resolve(states), const Color(0xFF00CCFF));
+        expect(style.side!.resolve(states)!.color, const Color(0xFF00CCFF));
+      }
+    }
+    controller.cancelAppearancePreview();
     AppDarkModeController.instance.cancelDarkModePreview();
     await tester.pumpAndSettle();
+    addTearDown(() {
+      controller.cancelAppearancePreview();
+      controller.setReviewTheme(null);
+    });
+    controller.previewEventsEnabled(true);
+    for (final event in [AppEventTheme.christmas, AppEventTheme.halloween, AppEventTheme.easter]) {
+      controller.setReviewTheme(event);
+      await tester.pumpAndSettle();
+      expect(find.byType(Slider), findsNothing, reason: event.name);
+      expect(targetFor(null), findsNothing);
+      expect(targetFor(LightButtonTone.first), findsNothing);
+      expect(targetFor(LightButtonTone.second), findsNothing);
+      expect(darkPreview, findsNothing);
+      expect(find.text('Applies to the normal interface; events retain their colors.'), findsOneWidget);
+      AppDarkModeController.instance.previewDarkMode(true);
+      await tester.pumpAndSettle();
+      expect(find.byType(Slider), findsNothing);
+      expect(find.text('Dark interface color'), findsNothing);
+      expect(darkPreview, findsNothing);
+      AppDarkModeController.instance.cancelDarkModePreview();
+      await tester.pumpAndSettle();
+    }
+    controller.previewEventsEnabled(false);
+    await tester.pumpAndSettle();
+    expect(find.byType(Slider), findsNWidgets(3));
+    expect(rgb(), [120, 39, 176]);
   });
 }

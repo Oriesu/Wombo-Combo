@@ -1,9 +1,12 @@
 """Pruebas de captura de pantalla independientes de ADB y del emulador."""
 import importlib.util
+from io import BytesIO
+from zipfile import ZipFile
 import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import Mock, call, patch
 from pathlib import Path
 from xml.etree.ElementTree import Element
 
@@ -39,8 +42,14 @@ class FakeEmulator:
         else:
             self.at = max(self.at - 1, 0)
 
-    def find(self, nodes, label):
+    def find(self, nodes, label, *, enabled=False):
         return next((n for n in nodes if n.get('text') == label), None)
+
+    def hide_keyboard(self):
+        pass
+
+    def tap(self, target):
+        self.tapped = target.get('text')
 
     def screen(self, path):
         self.shots.append(path.name)
@@ -88,6 +97,109 @@ class CaptureTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             capture.capture_home_bottom()
         self.assertFalse(emu.shots)
+
+    def test_game_finds_reordered_mode_above_current_scroll(self):
+        capture, emu = self.capture([
+            [node('Impostor')],
+            [node('Yo nunca')],
+            [node('Wombo Combo')],
+        ])
+        capture.labels['gameImpostor'] = 'Impostor'
+        emu.at = 1
+        capture.game('gameImpostor')
+        self.assertEqual(emu.tapped, 'Impostor')
+        self.assertIn('up', emu.swipes)
+
+    def test_game_finds_board_below_current_scroll(self):
+        capture, emu = self.capture([
+            [node('Impostor')],
+            [node('Yo nunca')],
+            [node('Wombo Combo')],
+        ])
+        capture.game('gameWomboCombo')
+        self.assertEqual(emu.tapped, 'Wombo Combo')
+        self.assertEqual(emu.swipes, ['down', 'down'])
+
+    def test_board_selects_localized_normal_before_screenshot(self):
+        emu = Mock()
+        labels = {
+            'boardModeNormal': 'Normal',
+            'boardModeWithAlcohol': 'Con alcohol',
+            'managePlayersButton': 'Gestionar jugadores',
+            'back': 'Volver',
+        }
+        capture = capture_play.Capture(emu, labels, Path('/tmp'), 1)
+        capture.game = Mock()
+        capture.back = Mock()
+        with patch.object(capture_play.time, 'sleep'):
+            capture.board()
+        capture.game.assert_called_once_with('gameWomboCombo')
+        self.assertEqual(emu.mock_calls, [
+            call.control('Con alcohol'),
+            call.press('Normal'),
+            call.control('Gestionar jugadores'),
+            call.control('Volver'),
+            call.screen(Path('/tmp/06_wombo_combo.png')),
+        ])
+        capture.back.assert_called_once_with()
+
+    def test_board_does_not_capture_if_selector_is_missing(self):
+        emu = Mock()
+        emu.control.side_effect = RuntimeError('No apareció el selector')
+        capture = capture_play.Capture(emu, {'boardModeWithAlcohol': 'Con alcohol'}, Path('/tmp'), 1)
+        capture.game = Mock()
+        with self.assertRaises(RuntimeError):
+            capture.board()
+        emu.press.assert_not_called()
+        emu.screen.assert_not_called()
+
+    @staticmethod
+    def sample_png(size=(1080, 2400)):
+        from PIL import Image
+        output = BytesIO()
+        with Image.new('RGBA', size, (20, 40, 60, 255)) as image:
+            image.save(output, format='PNG')
+        return output.getvalue()
+
+    def test_resize_capture_exact_dimensions(self):
+        from PIL import Image
+        resized = capture_play.resize_capture(self.sample_png())
+        with Image.open(BytesIO(resized)) as image:
+            self.assertEqual(image.size, (1179, 2556))
+            self.assertEqual(image.mode, 'RGB')
+            self.assertEqual(image.getpixel((0, 0)), (20, 40, 60))
+        self.assertEqual(capture_play.resize_capture(resized), resized)
+
+    def test_emulator_screen_writes_resized_png(self):
+        from PIL import Image
+        emulator = capture_play.Emulator('adb', 'emulator-5554')
+        with tempfile.TemporaryDirectory() as folder:
+            target = Path(folder) / '08_ruleta.png'
+            with patch.object(emulator, 'adb', return_value=self.sample_png()):
+                emulator.screen(target, 'input tap 10 20; sleep 1; ')
+            with Image.open(target) as image:
+                self.assertEqual(image.size, (1179, 2556))
+
+    def test_existing_and_archived_captures_are_resized(self):
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            out = root / 'captures'
+            directory = out / 'es-ES'
+            directory.mkdir(parents=True)
+            data = self.sample_png((60, 120))
+            names = sorted(capture_play.CAPTURE_FILES)
+            (directory / names[0]).write_bytes(data)
+            capture_play.resize_existing(out, ['es-ES'])
+            archive = root / 'captures.zip'
+            with ZipFile(archive, 'w') as zipped:
+                for name in names:
+                    zipped.writestr(f'es-ES/{name}', data)
+            self.assertEqual(capture_play.restore_archive(out, archive, {'es-ES'}), 7)
+            for name in names:
+                with Image.open(directory / name) as image:
+                    self.assertEqual(image.size, (1179, 2556))
+            self.assertTrue(capture_play.is_complete(directory))
 
     def test_route_parsing(self):
         with tempfile.TemporaryDirectory() as folder:

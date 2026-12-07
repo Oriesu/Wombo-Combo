@@ -1,156 +1,142 @@
 {
   "@@locale": "dz",
-  "enterName": "མིང་བཙུགས་གནང་།",
-  "duplicateName": "མིང་འདི་ཧེ་མ་ལས་ཡོད།",
-  "nameTooLong": "མིང་འདི་ཡིག་འབྲུ་15 ལས་རིངམ་འབད་མི་ཆོག",
-  "gameYoNunca": "ང་གིས་ནམ་ཡང་...",
-  "gameMostLikely": "ག་ལུ་མང་ཤོས་སྲིད?",
-  "gameTerribleDecisions": "གདམ་ཁ་སྡུག་ཤོས",
-  "gameHorseRace": "རྟ་རྒྱུག",
-  "gameTruthDare": "བདེན་པ་ཡང་ན་དཔའ་བཅམ",
-  "game321Drink": "3, 2, 1...!",
-  "gameDrinkRoulette": "འཐུང་ནིའི་རུ་ལེཊ",
-  "adultWarning": "ཨེཔ་འདི་ནང་ལོ་ན་སྨིན་པའི་དོན་ཚན་དང་ཆང་གི་གཏམ་ཚིག་ཡོད། ལོ་ན་སྨིན་པ་ཚུ་གི་དོན་ལུ་རྐྱངམ་ཅིག་ཨིན།",
-  "addNamesHint": "མིང་ཚུ་ཁ་སྐོང་རྐྱབ",
+  "achievementDescription_christmas_list_switch": "ཀི་རིས་མས་སྐབས་རྩེད་མི་གཅིག་སཱན་ཊའི་ཨ་ལུ་ལེགས་ཤོམ་དང་མ་རུངས་པའི་ཐོ་གཉིས་ཀྱི་བར་ན་སྤོ།",
+  "achievementDescription_countdown_100": "གྱངས་ཁ་བརྐྱབ་ནིའི་བརྡ་སྟོན་100 འཚོལ་ཞིབ་འབད།",
+  "achievementDescription_countdown_300": "གྱངས་ཁ་བརྐྱབ་ནིའི་བརྡ་སྟོན་ 300 འཚོལ་ཞིབ་འབད།",
+  "achievementDescription_countdown_all": "གྱངས་ཁ་བརྐྱབ་ནིའི་བརྡ་འཕྲིན་རེ་རེ་བཞིན་འཚོལ་ཞིབ་འབད།",
+  "achievementDescription_daredevil_100": "100 dares འཚོལ་ཞིབ་འབད།",
+  "achievementDescription_daredevil_all": "བློ་སྟོབས་ག་ར་འཚོལ་ཞིབ་འབད།",
+  "achievementDescription_easter_eggs": "ཨིས་ཊར་གྱི་སྦ་བཞག་པའི་སྒོང་རྡོག་བདུན་ཆ་མཉམ་འཚོལ།",
+  "achievementDescription_filthy_rich": "སྐར་མ་ 1000 གཅིག་ཁར་བསག།",
+  "achievementDescription_generic_321_played": "རྩེད། 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "རྩེད་མོའི་ཐབས་ལམ་ཆ་མཉམ་རྩེད།",
+  "achievementDescription_generic_impostor_played": "རྫུས་མ་བཟོ་མིའི་རྩེད་མོ་ཚར་གཅིག་རྩེད།",
+  "achievementDescription_generic_most_likely_played": "མང་ཤོས་འབྱུང་སྲིད།",
+  "achievementDescription_generic_never_played": "Play ནམ་ཡང་ང་གིས་ནམ་ཡང་མེད།",
+  "achievementDescription_generic_teams_played": "སྡེ་ཚན་གདོང་ལེན་ཚུ་རྩེད།",
+  "achievementDescription_generic_terrible_played": "ཐག་གཅོད་འཇིགས་སུ་རུང་བ་ཚུ་རྩེད།",
+  "achievementDescription_generic_truth_dare_played": "བདེན་པའམ་བློ་ཁོག་རྩེད།",
+  "achievementDescription_generic_versus_played": "Versus ཚར་གཅིག་རྩེད།",
+  "achievementDescription_halloween_jokers": "ཧེ་ལོ་ཝིན་གྱི་ཇོ་ཀར་བཞི་ཆ་མཉམ་ཤོག་བྱང་ཕུང་གཉིས་ནང་ལས་འཚོལ།",
+  "achievementDescription_horse_race_four_suits": "གྱོན་ཆས་བཞི་རེ་རེ་བཞིན་དུ་རྒྱལ་ཁ་ཐོབ།",
+  "achievementDescription_horse_race_played": "རྟ་རྒྱུག་འགོ་བཙུགས།",
+  "achievementDescription_impostor_100": "རྫུས་མ་བཟོ་མིའི་རྩེད་མོ་ནང་མི་སེར་གྱི་ཚིག་མ་འདྲཝ་ 100 འཚོལ།",
+  "achievementDescription_impostor_all": "རྫུས་མ་བཟོ་མིའི་རྩེད་མོ་ནང་མི་སེར་གྱི་ཚིག་ཆ་མཉམ་འཚོལ།",
+  "achievementDescription_impostor_role_master": "རྫུས་མ་བཟོ་མིའི་རྩེད་མོ་ནང་རྩེད་མི་གཅིག་གིས་མི་སེར་དང་རྫུས་མ་བཟོ་མི་དེ་ལས་གསང་བའི་རྩེད་མི་སྦེ་རྒྱལ་ཁ་ཐོབ།",
+  "achievementDescription_minigame_explorer": "རྩེད་མོ་ཆུང་ཀུའི་གནས་སྡུད་ནང་གི་རྩེད་མོ་ 13 ཆ་མཉམ་རྩེད།",
+  "achievementDescription_most_likely_legend": "མང་ཤོས་འབྱུང་སྲིད་པའི་བརྡ་སྟོན་རེ་རེ་བཞིན་འཚོལ་ཞིབ་འབད།",
+  "achievementDescription_never_100": "Discover 100 ནམ་ཡང་ང་གིས་ནམ་ཡང་བརྡ་སྟོན།",
+  "achievementDescription_never_300": "Discover 300 ནམ་ཡང་ ང་གིས་ ནམ་ཡང་ བརྡ་སྟོན་འབད་མ་ཚུགས།",
+  "achievementDescription_never_500": "Discover 500 ནམ་ཡང་ ང་གིས་ ནམ་ཡང་ བརྡ་སྟོན་འབད་མ་ཚུགས།",
+  "achievementDescription_never_all": "Discover every ནམ་ཡང་ ང་གིས་ ནམ་ཡང་ བརྡ་སྟོན་འབད་མ་ཚུགས།",
+  "achievementDescription_roulette_master_of_gambling": "ཀླད་ཀོར་གུ་རུ་ལེ་ཊི་རྩེད་འགྲན་རྒྱལ་ཁ་ཐོབ།",
+  "achievementDescription_roulette_place_your_bets": "རུ་ལེ་ཊི་ཚར་གཅིག་རྩེད།",
+  "achievementDescription_team_challenge_champion": "སྡེ་ཚན་གྱི་གདོང་ལེན་ག་ར་འཚོལ་ཞིབ་འབད།",
+  "achievementDescription_terrible_decisions_expert": "ཐག་གཅོད་འཇིགས་སུ་རུང་བ་ག་ར་འཚོལ་ཞིབ་འབད།",
+  "achievementDescription_truth_seeker": "བདེན་པ་ག་ར་འཚོལ་ཞིབ་འབད།",
+  "achievementDescription_wombo_combo_bottoms_up": "འཐུང་ཆུའི་བརྡ་སྟོན་རེ་རེ་བཞིན་འཚོལ་ཞིབ་འབད།",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo རྩེདམོ་ཅིག་མཇུག་བསྡུ།",
+  "achievementDescription_wombo_combo_geek": "གིག་དྲི་བ་ག་ར་འཚོལ་ཞིབ་འབད།",
+  "achievementDescription_wombo_combo_rulebook": "ལམ་ལུགས་ག་ར་འཚོལ་ཞིབ་འབད།",
+  "achievementEasterEgg": "སྦ་བཞག་པའི་ཨིས་ཊར་སྒོང་རྡོག།",
+  "achievementsCount": "{completed} གི་ {total} ལྡེ་མིག་ཕྱེ་ཡོདཔ།",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "ཡར་འཕེལ་མངོན་གསལ་འབད་མ་ཚུགས།",
+  "achievementsLocked": "ལྡེ་མིག་བརྐྱབ།",
+  "achievementsPlayUnavailable": "Google Play Games འཐོབ་མི་ཐུབ། ཁྱོད་རའི་གྲུབ་འབྲས་ཚུ་ ནཱ་ལས་བལྟ་ཚུགས།",
+  "achievementsRefreshProgress": "ཡར་འཕེལ་གསརཔ་བཟོ།",
+  "achievementsTitle": "གྲུབ་འབྲས།",
+  "achievementsUnlocked": "ལྡེ་མིག་ཕྱེ་ཡོདཔ།",
+  "achievementTitle_christmas_list_switch": "ཀི་རིས་མས། ལེགས་ཤོམ་ཡང་ན་མ་རུངས་པ།",
+  "achievementTitle_countdown_100": "3, 2, 1...!: རུཀི།",
+  "achievementTitle_countdown_300": "3, 2, 1...!: མཁས་པ།",
+  "achievementTitle_countdown_all": "3, 2, 1...!: གཏམ་རྒྱུད།",
+  "achievementTitle_daredevil_100": "བདེན་པ་ཡང་ན་བློ་ཁོག: བློ་ཁོག་ཅན།",
+  "achievementTitle_daredevil_all": "བདེན་པའམ་བློ་ཁོག་: བློ་ཁོག་གཉིས་པ།",
+  "achievementTitle_easter_eggs": "ཨིས་ཊར། སྒོང་རྡོག་འཚོལ་མི།",
+  "achievementTitle_filthy_rich": "ཕྱུགཔོ་སྦོམ།",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: གྱངས་ཁ་འགོ་བཙུགས་ཡོད།",
+  "achievementTitle_generic_all_played": "ཚོགས་པ་ཐབས་ལམ་འཚོལ་ཞིབ་པ།",
+  "achievementTitle_generic_impostor_played": "རྫུས་མ་བཟོ་མི། དོགས་པ་ཟ་མི།",
+  "achievementTitle_generic_most_likely_played": "མང་ཤོས་འབྱུང་སྲིད།: དང་པོ།",
+  "achievementTitle_generic_never_played": "ང་ནམ་ཡང་མ་བྱུང་། སྐོར་ཐེངས་དང་པོ།",
+  "achievementTitle_generic_teams_played": "སྡེ་ཚན་གྱི་གདོང་ལེན།: སྡེ་ཚན་གྱི་རྩེད་འགྲན་པ།",
+  "achievementTitle_generic_terrible_played": "ཐག་གཅོད་འཇིགས་སུ་རུང་བ། གདམ་ཁ་ལྕི་བ།",
+  "achievementTitle_generic_truth_dare_played": "བདེན་པའམ་བློ་ཁོག་: ཁྱོད་ཀྱི་གཡོ་འགུལ།",
+  "achievementTitle_generic_versus_played": "Versus: འགྲན་བསྡུར་དང་པ།",
+  "achievementTitle_halloween_jokers": "འཇིག་རྟེན་མཐའ་མའི་ཇོ་ཀར་བཞི།",
+  "achievementTitle_horse_race_four_suits": "རྟ་རྒྱུག: གྱོན་ཆས་བཞི།",
+  "achievementTitle_horse_race_played": "རྟ་རྒྱུག: འགོ་ཚུགས་ཐིག",
+  "achievementTitle_impostor_100": "རྫུས་མ་བཟོ་མི། གཡོ་སྒྱུ་ལུ་མཁས་པ།",
+  "achievementTitle_impostor_all": "རྫུས་མ་བཟོ་མི། གཏམ་རྒྱུད།",
+  "achievementTitle_impostor_role_master": "འགན་ཁུར་ཆ་མཉམ་ལུ་མཁས་པ།",
+  "achievementTitle_minigame_explorer": "རྩེད་མོ་ཆུང་ཀུ་འཚོལ་མི།",
+  "achievementTitle_most_likely_legend": "མང་ཤོས་འབྱུང་སྲིད་པའི་གཏམ་རྒྱུད།",
+  "achievementTitle_never_100": "ང་ནམ་ཡང་མ་བྱུང་།: རུཀི།",
+  "achievementTitle_never_300": "ངས་ནམ་ཡང་མ་བྱས།: དུས་རྒྱུན་",
+  "achievementTitle_never_500": "ངས་ནམ་ཡང་མ་བྱས།: མཁས་པ།",
+  "achievementTitle_never_all": "ང་ནམ་ཡང་མེད།: གཏམ་རྒྱུད།",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: རྩེད་མོའི་མཁས་པ།",
+  "achievementTitle_roulette_place_your_bets": "རུ་ལེ་ཊི།: ཁྱོད་ཀྱི་རྩེད་མོ་བཙུགས།",
+  "achievementTitle_team_challenge_champion": "སྡེ་ཚན་གདོང་ལེན་རྒྱལ་ཁ་ཐོབ་མི།",
+  "achievementTitle_terrible_decisions_expert": "འཇིགས་སུ་རུང་བའི་ཐག་གཅོད་མཁས་པ།",
+  "achievementTitle_truth_seeker": "བདེན་པའམ་བློ་སྤོབས།: བདེན་པ་འཚོལ་མཁན།",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: འོག་ལས་ཡར།",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo རྒྱལ་ཁ་ཐོབ་མི།",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo གིཀ།",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ཁྲིམས་དེབ།",
   "add": "ཁ་སྐོང་རྐྱབ",
+  "addNamesHint": "མིང་ཚུ་ཁ་སྐོང་རྐྱབ",
   "addNamesUnlockModes": "རྩེད་ཐངས་དང་གདོང་ལེན་དང་དྲི་བ་མང་སུ་ཁ་ཕྱེ་ནིའི་དོན་ལུ་རྩེད་མི་ཁ་སྐོང་རྐྱབ",
-  "discards": "བཀོ་བཞག",
-  "empty": "སྟོངམ",
-  "placeYourBets": "རྒྱན་བཙུགས!",
-  "deck": "ཤོག་བྱང་ཕུང་",
-  "deckCards": "{count, plural, =0{ཤོག་བྱང་0} =1{ཤོག་བྱང་1} other{ཤོག་བྱང་{count}}}",
-  "@deckCards": {
+  "adultWarning": "ཨེཔ་འདི་ནང་ལོ་ན་སྨིན་པའི་དོན་ཚན་དང་ཆང་གི་གཏམ་ཚིག་ཡོད། ལོ་ན་སྨིན་པ་ཚུ་གི་དོན་ལུ་རྐྱངམ་ཅིག་ཨིན།",
+  "appearanceApply": "ལག་ལེན་འཐབ།",
+  "appearanceBlue": "སྔོན་པོ",
+  "appearanceButton": "ཨེབ་རྟ་ {n}",
+  "@appearanceButton": {
     "placeholders": {
-      "count": {
+      "n": {
         "type": "int"
       }
     }
   },
-  "playAgain": "ལོག་རྩེ",
-  "drawCard": "ཤོག་བྱང་འཐེན",
-  "raceAboutToStart": "རྒྱུག་འགྲན་འགོ་བཙུགས་ནི་ཨིན!",
-  "betOnWinningHorse": "རྒྱལ་ནི་ཨིན་མནོ་མི་རྟ་ལུ་རྒྱན་བཙུགས",
-  "startRace": "རྒྱུག་འགྲན་འགོ་བཙུགས",
-  "back": "རྒྱབ",
-  "suitOros": "དངུལ་ཀྲམ",
-  "suitCopas": "ཕོརཔ",
-  "suitEspadas": "རལ་གྲི",
-  "suitBastos": "དབྱུག་པ",
-  "turnOf": "རེས་སྐོར:",
-  "drinkForEachMissing": "མ་སླབ་མི་རེ་རེའི་དོན་ལུ་འཐུང་",
-  "nextPlayer": "རྩེད་མི་ཤུལ་མ",
-  "thoseWhoDidDrink": "དེ་འབད་མིའམ་རང་ལུ་དེ་འབད་མི་ཚུ་འཐུང་! 🍻",
-  "yoNuncaUpper": "ང་གིས་ནམ་ཡང་...",
-  "mostLikelyUpper": "ག་ལུ་མང་ཤོས་སྲིད?",
-  "whatDoYouPreferUpper": "ཁྱོད་ཀྱིས་ག་ཅི་གདམ?",
-  "choose": "གདམ:",
-  "truthUpper": "བདེན་པ",
-  "dareUpper": "དཔའ་བཅམ",
-  "playersLabel": "རྩེད་མི:",
-  "nextChallenge": "དཔའ་བཅམ་ཤུལ་མ",
-  "viewTeams": "སྡེ་ཚན་བལྟ",
-  "teams": "སྡེ་ཚན",
-  "blueTeam": "སྔོན་པོའི་སྡེ་ཚན",
-  "redTeam": "དམར་པོའི་སྡེ་ཚན",
-  "managePlayers": "རྩེད་མི་འཛིན་སྐྱོང་",
-  "managePlayersButton": "རྩེད་མི་འཛིན་སྐྱོང་",
-  "playerNameHint": "རྩེད་མིའི་མིང",
-  "currentPlayers": "ད་ལྟོའི་རྩེད་མི ({count})",
-  "@currentPlayers": {
+  "appearanceDarkMode": "གནག་ནག་ཐབས་ལམ།",
+  "appearanceEventInterface": "དུས་སྟོན་གྱི་ངོས།",
+  "appearanceGreen": "ལྗང་ཁུ",
+  "appearanceInvalidColor": "དཀརཔོ་དང་གནགཔོ་ལག་ལེན་འཐབ་མི་ཆོག།",
+  "appearanceLightColor": "འོད་གསལ་ངོས་ཀྱི་ཚོས་གཞི།",
+  "appearanceNormalOnly": "སྤྱིར་བཏང་ངོས་ལུ་ལག་ལེན་འཐབ་ཨིན། དུས་སྟོན་ཚུ་གི་ཚོས་གཞི་མི་འགྱུར།",
+  "appearanceRed": "དམརཔོ",
+  "appearanceTitle": "མཐོང་སྣང་།",
+  "appStartupFailed": "འགོ་བཙུགས་མ་ཚུགས་ Wombo Combo.\n{error}",
+  "@appStartupFailed": {
     "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "changesSavedAutomatically": "འགྱུར་བ་ཚུ་རང་བཞིན་གྱིས་སྲུང་བཞག་འབདཝ་ཨིན",
-  "playersReady": "{count, plural, =1{རྩེད་མི་1 གྲ་སྒྲིག་ཨིན} other{རྩེད་མི་{count} གྲ་སྒྲིག་ཨིན}}",
-  "@playersReady": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "cellRuleTitle": "ལམ་ལུགས",
-  "cellChallengeTitle": "དཔའ་བཅམ",
-  "cellGeekQuestionTitle": "Geek དྲི་བ",
-  "everyoneAnswers": "ག་ར་ལན་སླབ",
-  "selectedPlayerDrinks": "གདམ་ཁ་རྐྱབ་མི་རྩེད་མི་འཐུང་",
-  "truthTitle": "བདེན་པ",
-  "everyoneFinishesDrink": "ག་ར་རང་གི་འཐུང་ཆས་རྫོགས་ཚུན་འཐུང་!",
-  "drinkTitle": "འཐུང་!",
-  "cheers": "ཕོརཔ་ཡར་འཐུ! 🍻",
-  "drinkActionTitle": "འཐུང་!",
-  "preferenceTitle": "ཁྱོད་ཀྱིས་ག་ཅི་གདམ?",
-  "preferenceExplanation": "ག་ར་ལན་སླབ། ཉུང་ཤོས་ཚུ་འཐུང་",
-  "communistRoundContent": "ཀོ་མུ་ནིསཊ་རེས་སྐོར ☭: རྩེད་མི་གཅིག་གིས་འཐུང་དགོ་པ་ཅིན་ག་ར་འཐུང་",
-  "communistRoundTitle": "ཀོ་མུ་ནིསཊ་རེས་སྐོར!",
-  "everyoneDrinks": "ག་ར་འཐུང་!",
-  "cellLabel": "གྲུ་བཞི:",
-  "wait": "བསྒུག...",
-  "tapDiceToRoll": "ཤོ་གུ་ཨེབ\nབཀོ་ནིའི་དོན་ལུ",
-  "tapAnywhereToContinue": "འཕྲོ་མཐུད་ནིའི་དོན་ལུ་ག་ཏེ་ཨེབ་རུང་བཏུབ",
-  "cellNumber": "གྲུ་བཞི {number}",
-  "@cellNumber": {
-    "placeholders": {
-      "number": {
-        "type": "int"
-      }
-    }
-  },
-  "startTimer": "ཆུ་ཚོད་འགོ་བཙུགས",
-  "secondsRemaining": "སྐར་ཆ་ལྷག་ལུས",
-  "skipTimer": "ཆུ་ཚོད་གོམ་འགྱོ",
-  "timeUp": "དུས་ཚོད་རྫོགས་སོང་!",
-  "continueButton": "འཕྲོ་མཐུད",
-  "congratulations": "ལེགས་སོ!",
-  "playerWon": "{player} གིས་རྩེདམོ་རྒྱལ་ཡི",
-  "@playerWon": {
-    "placeholders": {
-      "player": {
+      "error": {
         "type": "String"
       }
     }
   },
-  "thanksForPlaying": "Wombo Combo རྩེ་མི་ལུ་བཀའ་དྲིན་ཆེ!",
-  "noBetsYet": "ད་ལྟོ་ཚུན་རྒྱན་མེད",
-  "myBets": "ངེའི་རྒྱན:",
-  "rouletteRed": "དམརཔོ",
-  "rouletteBlack": "གནགཔོ",
-  "rouletteGreen": "ལྗང་ཁུ",
-  "@rouletteGreen": {
-    "description": "Color verde de la ruleta"
-  },
-  "rouletteEven": "ཆ་ཅན",
-  "rouletteOdd": "ཡ་ཅན",
-  "rouletteFirstDozen": "བཅུ་གཉིས་ཚན་1",
-  "rouletteSecondDozen": "བཅུ་གཉིས་ཚན་2",
-  "rouletteThirdDozen": "བཅུ་གཉིས་ཚན་3",
-  "rouletteColumnOne": "ཀེར་ཐིག་1",
-  "rouletteColumnTwo": "ཀེར་ཐིག་2",
-  "rouletteColumnThree": "ཀེར་ཐིག་3",
-  "roulettePayoutTwoToOne": "2 ལས་1",
-  "rouletteRedUpper": "དམརཔོ",
-  "rouletteBlackUpper": "གནགཔོ",
-  "rouletteEvenUpper": "ཆ་ཅན",
-  "rouletteOddUpper": "ཡ་ཅན",
-  "sipCount": "{count, plural, =1{ཁམ་1} other{ཁམ་{count}}}",
-  "@sipCount": {
+  "back": "རྒྱབ",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
     "placeholders": {
-      "count": {
-        "type": "int"
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
       }
     }
   },
-  "hidalgoCount": "{count, plural, =1{ཕོརཔ་1} other{ཕོརཔ་{count}}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
+  "betOnWinningHorse": "རྒྱལ་ནི་ཨིན་མནོ་མི་རྟ་ལུ་རྒྱན་བཙུགས",
   "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
   "@betWinDetail": {
     "placeholders": {
@@ -168,19 +154,68 @@
       }
     }
   },
-  "betLossDetail": "{bet}: -{amount}",
-  "@betLossDetail": {
+  "blueTeam": "སྔོན་པོའི་སྡེ་ཚན",
+  "boardModeNormal": "སྤྱིར་བཏང་",
+  "boardModeWithAlcohol": "ཆང་དང་བཅསཔ།",
+  "bugReportAdditionalInfoHint": "ག་ཅི་བྱུང་ཡི? ག་ཅི་བྱུང་དགོཔ་སྦེ་རེ་བ་བསྐྱེད་ཅི?",
+  "bugReportAdditionalInfoLabel": "བརྡ་དོན་ཁ་སྐོང་།",
+  "bugReportCategoryFunctionality": "ལས་འགན།",
+  "bugReportCategoryOther": "གཞན།",
+  "bugReportCategoryTranslation": "སྐད་བསྒྱུར།",
+  "bugReportDiagnosticsNote": "ད་ལྟོའི་གསལ་གཞིའི་ཐབས་རིག་གནས་ཚུལ་རང་བཞིན་གྱིས་བཙུགསཔ་ཨིན། རྩེད་མིའི་མིང་མི་བཙུགས།",
+  "bugReportSend": "སྙན་ཞུ་གཏང་།",
+  "bugReportSendFailed": "སྙན་ཞུ་གཏང་མ་ཚུགས།",
+  "bugReportSendFailedCopied": "གཏང་མ་ཚུགས། སྙན་ཞུ་འདི་འདྲ་བཤུས་གདན་གུ་འདྲ་བཤུས་འབད་ཡི།",
+  "bugReportSending": "གཏང་དོ…",
+  "bugReportSent": "སྙན་ཞུ་ལེགས་ཤོམ་སྦེ་བཏང་ཡི།",
+  "bugReportTitle": "འཛོལ་བ་སྙན་ཞུ་འབད།",
+  "bugReportTypeLabel": "འཛོལ་བའི་དབྱེ་བ།",
+  "cellChallengeTitle": "དཔའ་བཅམ",
+  "cellGeekQuestionTitle": "Geek དྲི་བ",
+  "cellLabel": "གྲུ་བཞི:",
+  "cellNumber": "གྲུ་བཞི {number}",
+  "@cellNumber": {
     "placeholders": {
-      "bet": {
-        "type": "String"
-      },
-      "amount": {
-        "type": "String"
+      "number": {
+        "type": "int"
       }
     }
   },
-  "winsSipsToDistribute": "{count, plural, =1{བྱིན་ནིའི་ཁམ་1 ཐོབ} other{བྱིན་ནིའི་ཁམ་{count} ཐོབ}}",
-  "@winsSipsToDistribute": {
+  "cellRuleTitle": "ལམ་ལུགས",
+  "changesSavedAutomatically": "འགྱུར་བ་ཚུ་རང་བཞིན་གྱིས་སྲུང་བཞག་འབདཝ་ཨིན",
+  "cheers": "ཕོརཔ་ཡར་འཐུ! 🍻",
+  "choose": "གདམ:",
+  "christmasGoodTeam": "ཨ་ལུ་ལེགས་ཤོམ།",
+  "christmasNaughtyTeam": "ཨ་ལུ་མ་རུངས་པ།",
+  "communistRoundContent": "ཀོ་མུ་ནིསཊ་རེས་སྐོར ☭: རྩེད་མི་གཅིག་གིས་འཐུང་དགོ་པ་ཅིན་ག་ར་འཐུང་",
+  "communistRoundTitle": "ཀོ་མུ་ནིསཊ་རེས་སྐོར!",
+  "congratulations": "ལེགས་སོ!",
+  "continueButton": "འཕྲོ་མཐུད",
+  "currentPlayers": "ད་ལྟོའི་རྩེད་མི ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "དཔའ་བཅམ",
+  "deck": "ཤོག་བྱང་ཕུང་",
+  "deckCards": "{count, plural, =0{ཤོག་བྱང་0} =1{ཤོག་བྱང་1} other{ཤོག་བྱང་{count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "བཀོ་བཞག",
+  "drawCard": "ཤོག་བྱང་འཐེན",
+  "drinkActionTitle": "འཐུང་!",
+  "drinkForEachMissing": "མ་སླབ་མི་རེ་རེའི་དོན་ལུ་འཐུང་",
+  "drinkingRules": "ཆང་འཐུང་ནིའི་ལམ་ལུགས།",
+  "drinksHidalgos": "{count, plural, =1{ཕོརཔ་1 འཐུང་} other{ཕོརཔ་{count} འཐུང་}}",
+  "@drinksHidalgos": {
     "placeholders": {
       "count": {
         "type": "int"
@@ -195,29 +230,180 @@
       }
     }
   },
-  "winsHidalgosToDistribute": "{count, plural, =1{བྱིན་ནིའི་ཕོརཔ་1 ཐོབ} other{བྱིན་ནིའི་ཕོརཔ་{count} ཐོབ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksHidalgos": "{count, plural, =1{ཕོརཔ་1 འཐུང་} other{ཕོརཔ་{count} འཐུང་}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "noChanges": "འགྱུར་བ་མེད",
+  "drinkTitle": "འཐུང་!",
+  "duplicateName": "མིང་འདི་ཧེ་མ་ལས་ཡོད།",
+  "empty": "སྟོངམ",
+  "enterName": "མིང་བཙུགས་གནང་།",
+  "everyoneDrinks": "ག་ར་འཐུང་!",
+  "everyoneFinishesDrink": "ག་ར་རང་གི་འཐུང་ཆས་རྫོགས་ཚུན་འཐུང་!",
+  "everyoneWins": "ག་ར་རྒྱལ་ཁ་ཐོབ!",
   "firstPlayer": "རྩེད་མི་དང་པ",
-  "previous": "ཧེ་མ",
+  "fortuneWheel": "ལས་སྐལ་གྱི་འཁོར་ལོ",
+  "frikiQuestionPenalty": "མ་དྲན་པའམ་ལོག་སླབ་མི་གིས་རང་གི་འཐུང་ཆས་ཚར་རྫོགས་འཐུང།",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "འཛོལ་བ: བུར་གཞོང་རིམ་སྒྲིག་མ་འབད་བས།",
+  "gameDrinkRoulette": "འཐུང་ནིའི་རུ་ལེཊ",
+  "gameHorseRace": "རྟ་རྒྱུག",
+  "gameImpostor": "རྫུས་མ་བཟོ་མི།",
+  "gameMostLikely": "ག་ལུ་མང་ཤོས་སྲིད?",
+  "gameTerribleDecisions": "གདམ་ཁ་སྡུག་ཤོས",
+  "gameTruthDare": "བདེན་པ་ཡང་ན་དཔའ་བཅམ",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "ང་གིས་ནམ་ཡང་...",
+  "hidalgoCount": "{count, plural, =1{ཕོརཔ་1} other{ཕོརཔ་{count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "ཝི་ཇེཊ་ལཱ་འབད་བཅུག་ནི་ལུ་ཨེཔ་ཐེངས་གཅིག་ཁ་ཕྱེ",
+  "horseRaceProgressA11y": "{suit}: གོ་རིམ་ {total} ལས་ {position}",
+  "impostorTextAllImpostorsFound": "མགོ་སྐོར་གཏོང་བ་ཆ་མཉམ་མཐོང་ཡོད།",
+  "impostorTextAtLeastThree": "ཉུང་མཐར་ཡང་རྩེད་འགྲན་པ་ 3 དགོས།",
+  "impostorTextBeginDiscussion": "གྲོས་བསྡུར་འགོ་བཙུགས།",
+  "impostorTextChooseElimination": "ག་ལུ་རྩ་མེད་གཏང་ནི་ཨིན་ན་ གདམ་ཁ་རྐྱབ། ཁྱོད་རང་གིས་ཚོགས་རྒྱན་བཙུགས་མི་ཆོག།",
+  "impostorTextConfirmVote": "ཚོགས་རྒྱན་གཏན་འཁེལ།",
+  "impostorTextDescribeWords": "ཚིག་ཚུ་ཐད་ཀར་དུ་མ་སླབ་པར་འགྲེལ་བཤད་རྐྱབ། སུ་གིས་རྫུས་མ་བཟོ་དོ་ཡོདཔ་ཨིན་ན་ ཤེས་དགོ།",
+  "impostorTextEliminatedPlayer": "རྩ་མེད་བཏང་ཡོད་པའི་རྩེད་འགྲན་པ།",
+  "impostorTextEveryonesRoles": "མི་རེ་རེའི་འགན་འཁྲི།",
+  "impostorTextFinishRevealRoles": "འགན་ཁུར་མཇུག་བསྡུ་ནི་དང་གསལ་སྟོན་འབད་ནི།",
+  "impostorTextFirstToSpeak": "དང་པ་སླབ་ནི།",
+  "impostorTextGameOver": "རྩེདམོ་མཇུག་བསྡུ་ཡོདཔ།",
+  "impostorTextHideCard": "ཤོག་བྱང་སྦ།",
+  "impostorTextImpostor": "རྫུས་མ་བཟོ་མི།",
+  "impostorTextImpostorCard": "ཁྱོད་ནི་མགོ་སྐོར་གཏོང་མཁན་ཨིན། ནང་ལུ་སླ་བསྲེ།",
+  "impostorTextImpostorCounter": "Imposters (མིང་ཚིག་མེད།)",
+  "impostorTextImpostorsWin": "རྫུས་མ་བཟོ་མི་ཚུ་གིས་ ལྷག་ལུས་རྩེད་འགྲན་པ་ཚུ་དང་འདྲ་མཉམ་ཡང་ན་ མངམ་སྦེ་བཟོཝ་ཨིན།",
+  "impostorTextKeyWords": "གནད་འགག་ཚིག།",
+  "impostorTextKeyWordsInfo": "དུས་རྒྱུན་གྱི་ཞི་བའི་མི་སེར་གཉིས་རེ་ལུ་ མཐོ་ཤོས་མིང་ཚིག་གཅིག་ (གསུམ་ཚུན་)། ཚིག་ཚུ་བཀྲམ་སྤེལ་འབད་ཡོདཔ་ཨིན་: རྩེད་འགྲན་པ་རེ་ལུ་ ཤོག་བྱང་གཅིག་རྐྱངམ་ཅིག་ཐོབ་ཨིན།",
+  "impostorTextManualVotingInfo": "ཚོགས་རྒྱན་ག་དེ་སྦེ་བཙུགས་ནི་ཨིན་ན་ རང་གིས་ཐག་བཅད་དགོ། མཉེན་ཆས་འདི་གིས་ ཚོགས་རྒྱན་དེ་ཚུ་ བསྡུ་མི་བཏུབ།",
+  "impostorTextMultipleRounds": "འོས་ཤོག་སྐོར་རིམ་མང་པོ།",
+  "impostorTextMultipleRoundsInfo": "མགོ་སྐོར་རྐྱབ་མི་ཚུ་ཆ་མཉམ་མ་ཐོབ་ཚུན་ཚོད་ ཡང་ན་ ལྷག་ལུས་རྩེད་འགྲན་པ་གཞན་ཚུ་གི་གྱངས་ཁ་འདྲ་མཉམ་བཟོ་ཚུན་ཚོད་ བསྐྱར་ལོག་འབད།",
+  "impostorTextNewGame": "རྩེདམོ་གསརཔ།",
+  "impostorTextNextPlayer": "ཤུལ་མམ་གྱི་རྩེད་འགྲན་པ།",
+  "impostorTextNextRound": "སྐོར་ཐེངས་རྗེས་མ།",
+  "impostorTextPassTo": "ལུ་སྤྲོད།",
+  "impostorTextPassVoter": "ཐབས་འཕྲུལ་འདི་ཚོགས་རྒྱན་བཙུགས་མི་ལུ་སྤྲོད་དགོ། གཞན་གྱིས་གདམ་ཁ་འདི་མཐོང་མི་དགོ།",
+  "impostorTextPlayerCount": "{count} རྩེད་མཁན།",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "རྒྱུན་སྲིང་།",
+  "impostorTextRevealCard": "ཤོག་བྱང་གསལ་སྟོན་འབད།",
+  "impostorTextRoleLimits": "Impostors: དམ་དམ་སྦེ་ཕྱེད་ཀ་ལས་ཉུང་བ། མགོ་སྐོར་རྐྱབ་མི་དང་ གསང་བའི་ཐོག་ལས་ མཉམ་སྡེབ་འབད་བ་ཅིན་ མང་ཤོས་ཅིག་རང་ རྩེད་འགྲན་པ་ཕྱེད་ཀ་ཨིན།",
+  "impostorTextRoleValue": "འགན་འཁུར་: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "སྐོར་ཐེངས་ {round}།",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "ཁྱོད་ཀྱི་གསང་བའི་ཤོག་བྱང་།",
+  "impostorTextSecretVoting": "གསང་བའི་འོས་བསྡུ།",
+  "impostorTextSecretVotingInfo": "རྩེད་འགྲན་པ་རེ་རེ་གིས་ སྒེར་གྱི་ཚོགས་རྒྱན་བཙུགས།",
+  "impostorTextSeeFinalResult": "མཐའ་མའི་གྲུབ་འབྲས་བལྟ།",
+  "impostorTextSetUpGame": "རྩེདམོ་གཞི་སྒྲིག་འབད།",
+  "impostorTextShowCandidates": "འདེམས་ངོ་ཚུ་སྟོན།",
+  "impostorTextStartError": "རྩེདམོ་འགོ་བཙུགས་མ་ཚུགས། སྒྲིག་སྟངས་ཚུ་ཞིབ་དཔྱད་འབད།",
+  "impostorTextStartGame": "རྩེདམོ་འགོ་བཙུགས།",
+  "impostorTextStartSecretVoting": "གསང་བའི་ཚོགས་རྒྱན་འགོ་བཙུགས།",
+  "impostorTextTimeToGiveClues": "ལམ་སྟོན་བྱིན་པའི་དུས་ཚོད།",
+  "impostorTextUndercover": "གསང་བའི་འོག་ལུ།",
+  "impostorTextUndercoverCounter": "Undercover ༼མིང་ཚིག་འདྲ་བ།༽",
+  "impostorTextUndercoverInfo": "གསང་བའི་རྩེད་འགྲན་པ་གིས་ མིང་ཚིག་སོ་སོ་ཅིག་མཐོངམ་ལས་ ཁོང་རའི་འགན་ཁུར་འདི་ མི་ཤེས།",
+  "impostorTextVoteAgain": "ཚོགས་རྒྱན་བསྐྱར་དུ་བཙུགས།",
+  "impostorTextVotesCount": "{count}།",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ཚོགས་རྒྱན་བཙུགས་ཚར་ཡོདཔ།",
+  "impostorTextVotingResults": "ཚོགས་རྒྱན་གྱི་གྲུབ་འབྲས།",
+  "impostorTextVotingTie": "Tie: མི་གཅིག་ཡང་རྩ་མེད་བཏང་མེད།",
   "lastPlayer": "རྩེད་མི་མཇུག",
+  "losingTeamDrinks": "ཕམ་མི་སྡེ་ཚན་གྱིས་འཐུང་ནི།",
+  "managePlayers": "རྩེད་མི་འཛིན་སྐྱོང་",
+  "managePlayersButton": "རྩེད་མི་འཛིན་སྐྱོང་",
+  "manageTeam": "སྡེ་ཚན་འཛིན་སྐྱོང་འཐབ།",
+  "mostLikelyUpper": "ག་ལུ་མང་ཤོས་སྲིད?",
+  "myBets": "ངེའི་རྒྱན:",
+  "nameTooLong": "མིང་འདི་ཡིག་འབྲུ་15 ལས་རིངམ་འབད་མི་ཆོག",
   "next": "ཤུལ་མ",
-  "spinRoulette": "རུ་ལེཊ་བསྒྱིར",
-  "rouletteResult": "རུ་ལེཊ་གྲུབ་འབྲས",
+  "nextChallenge": "དཔའ་བཅམ་ཤུལ་མ",
+  "nextPlayer": "རྩེད་མི་ཤུལ་མ",
+  "noBetsYet": "ད་ལྟོ་ཚུན་རྒྱན་མེད",
+  "noChanges": "འགྱུར་བ་མེད",
+  "placeYourBets": "རྒྱན་བཙུགས!",
+  "playAgain": "ལོག་རྩེ",
+  "playerNameHint": "རྩེད་མིའི་མིང",
+  "playersLabel": "རྩེད་མི:",
+  "playersReady": "{count, plural, =1{རྩེད་མི་1 གྲ་སྒྲིག་ཨིན} other{རྩེད་མི་{count} གྲ་སྒྲིག་ཨིན}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} གིས་རྩེདམོ་རྒྱལ་ཡི",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "ག་ར་ལན་སླབ། ཉུང་ཤོས་ཚུ་འཐུང་",
+  "preferenceTitle": "ཁྱོད་ཀྱིས་ག་ཅི་གདམ?",
+  "previous": "ཧེ་མ",
+  "privacyOptionsTooltip": "སྒེར་དོན་གདམ་ཁ།",
+  "raceAboutToStart": "རྒྱུག་འགྲན་འགོ་བཙུགས་ནི་ཨིན!",
+  "redTeam": "དམར་པོའི་སྡེ་ཚན",
+  "rewardShop_balance": "ལྷག་ལུས།",
+  "rewardShop_billiards": "བི་ལི་ཡརཌ་རིལ་བུ།",
+  "rewardShop_bowling": "བོ་ལིང་རྩེད་ཆས།",
+  "rewardShop_bunny": "ཨིས་ཊར་རི་བོང་།",
+  "rewardShop_buy": "ཉོ།",
+  "rewardShop_can": "འཐུང་ཆུའི་ཊིན།",
+  "rewardShop_controller": "རྩེད་མོ་ཚད་འཛིན་འཕྲུལ་ཆས།",
+  "rewardShop_dart": "མདའ་ཆུང་།",
+  "rewardShop_disco": "ཌིས་ཀོ་བཱོལ།",
+  "rewardShop_fortuneWheel": "ལས་སྐལ་གྱི་འཁོར་ལོ།",
+  "rewardShop_gift": "སཱན་ཊ་ཀློས།",
+  "rewardShop_glass": "ཕོརཔ་སྟོངམ།",
+  "rewardShop_heel": "རྟིང་པ་མཐོ་བའི་ལྷམ།",
+  "rewardShop_horse": "རྟ།",
+  "rewardShop_ice": "ཁྱེགས་རོམ་དུམ་བུ།",
+  "rewardShop_images": "རྩེད་མིའི་རྟགས།",
+  "rewardShop_impostor": "རྫུས་མ་བཟོ་མི།",
+  "rewardShop_joker": "ཇོ་ཀར།",
+  "rewardShop_linkedPlayers": "རྩེད་མི་ཚུ་མཐུད།",
+  "rewardShop_manualIcons": "རྩེད་མིའི་རྟགས་ཚུ་གདམ་ཁ་རྐྱབ།",
+  "rewardShop_nextRefresh": "{time} གི་ཤུལ་ལས་གསརཔ་བཟོ་འོང་།",
+  "rewardShop_phone": "བརྒྱུད་འཕྲིན།",
+  "rewardShop_pumpkin": "ཀུ་བེ།",
+  "rewardShop_soda": "འཐུང་ཆུའི་ཤེལ་དམ།",
+  "rewardShop_title": "གསོལ་རས་ཚོང་ཁང་།",
+  "rouletteBlack": "གནགཔོ",
+  "rouletteBlackUpper": "གནགཔོ",
   "rouletteColorResult": "ཚོས་གཞི: {color}",
   "@rouletteColorResult": {
     "placeholders": {
@@ -226,316 +412,193 @@
       }
     }
   },
-  "tapToSkip": "གོམ་འགྱོ་ནིའི་དོན་ལུ་ཨེབ",
-  "homeWidgetFirstLaunch": "ཝི་ཇེཊ་ལཱ་འབད་བཅུག་ནི་ལུ་ཨེཔ་ཐེངས་གཅིག་ཁ་ཕྱེ",
-  "bugReportTitle": "འཛོལ་བ་སྙན་ཞུ་འབད།",
-  "bugReportTypeLabel": "འཛོལ་བའི་དབྱེ་བ།",
-  "bugReportCategoryTranslation": "སྐད་བསྒྱུར།",
-  "bugReportCategoryFunctionality": "ལས་འགན།",
-  "bugReportCategoryOther": "གཞན།",
-  "bugReportAdditionalInfoLabel": "བརྡ་དོན་ཁ་སྐོང་།",
-  "bugReportAdditionalInfoHint": "ག་ཅི་བྱུང་ཡི? ག་ཅི་བྱུང་དགོཔ་སྦེ་རེ་བ་བསྐྱེད་ཅི?",
-  "bugReportDiagnosticsNote": "ད་ལྟོའི་གསལ་གཞིའི་ཐབས་རིག་གནས་ཚུལ་རང་བཞིན་གྱིས་བཙུགསཔ་ཨིན། རྩེད་མིའི་མིང་མི་བཙུགས།",
-  "bugReportSend": "སྙན་ཞུ་གཏང་།",
-  "bugReportSending": "གཏང་དོ…",
-  "bugReportSent": "སྙན་ཞུ་ལེགས་ཤོམ་སྦེ་བཏང་ཡི།",
-  "bugReportSendFailedCopied": "གཏང་མ་ཚུགས། སྙན་ཞུ་འདི་འདྲ་བཤུས་གདན་གུ་འདྲ་བཤུས་འབད་ཡི།",
-  "bugReportSendFailed": "སྙན་ཞུ་གཏང་མ་ཚུགས།",
+  "rouletteColumnOne": "ཀེར་ཐིག་1",
+  "rouletteColumnThree": "ཀེར་ཐིག་3",
+  "rouletteColumnTwo": "ཀེར་ཐིག་2",
+  "rouletteEven": "ཆ་ཅན",
+  "rouletteEvenUpper": "ཆ་ཅན",
+  "rouletteFirstDozen": "བཅུ་གཉིས་ཚན་1",
+  "rouletteGreen": "ལྗང་ཁུ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "ཡ་ཅན",
+  "rouletteOddUpper": "ཡ་ཅན",
+  "roulettePayoutTwoToOne": "2 ལས་1",
+  "rouletteRed": "དམརཔོ",
+  "rouletteRedUpper": "དམརཔོ",
+  "rouletteResult": "རུ་ལེཊ་གྲུབ་འབྲས",
+  "rouletteSecondDozen": "བཅུ་གཉིས་ཚན་2",
+  "rouletteThirdDozen": "བཅུ་གཉིས་ཚན་3",
+  "secondsRemaining": "སྐར་ཆ་ལྷག་ལུས",
+  "selectedPlayerDrinks": "གདམ་ཁ་རྐྱབ་མི་རྩེད་མི་འཐུང་",
+  "sipCount": "{count, plural, =1{ཁམ་1} other{ཁམ་{count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "ཆུ་ཚོད་གོམ་འགྱོ",
+  "spinRoulette": "རུ་ལེཊ་བསྒྱིར",
+  "startRace": "རྒྱུག་འགྲན་འགོ་བཙུགས",
+  "startTimer": "ཆུ་ཚོད་འགོ་བཙུགས",
+  "suitBastos": "དབྱུག་པ",
+  "suitCopas": "ཕོརཔ",
+  "suitEspadas": "རལ་གྲི",
+  "suitOros": "དངུལ་ཀྲམ",
+  "supportLicenses": "Wombo Combo གི་སྐོར།",
   "supportOnlineProjects": "ངའི་ལས་འཆར་ཚུ་དྲྭ་ཐོག་ལུ་བཞག་ནི་ལུ་ཁྱོད་ཀྱིས་རོགས་རམ་འབད་ཚུགས།",
-  "supportOtherProjects": "ལས་འཆར་གཞན་ཚུ",
-  "fortuneWheel": "ལས་སྐལ་གྱི་འཁོར་ལོ",
-  "achievementsTitle": "གྲུབ་འབྲས།",
-  "achievementsRefreshProgress": "ཡར་འཕེལ་གསརཔ་བཟོ།",
-  "achievementsLoadError": "ཡར་འཕེལ་མངོན་གསལ་འབད་མ་ཚུགས།",
-  "achievementsCount": "{completed} གི་ {total} ལྡེ་མིག་ཕྱེ་ཡོདཔ།",
-  "achievementsUnlocked": "ལྡེ་མིག་ཕྱེ་ཡོདཔ།",
-  "achievementsLocked": "ལྡེ་མིག་བརྐྱབ།",
-  "achievementsPlayUnavailable": "Google Play Games འཐོབ་མི་ཐུབ། ཁྱོད་རའི་གྲུབ་འབྲས་ཚུ་ ནཱ་ལས་བལྟ་ཚུགས།",
   "supportOpenLinkFailed": "འབྲེལ་ལམ་ཁ་ཕྱེ་མ་ཚུགས།",
+  "supportOtherProjects": "ལས་འཆར་གཞན་ཚུ",
   "supportProjectTooltip": "ལས་གཞི་རྒྱབ་སྐྱོར།",
-  "privacyOptionsTooltip": "སྒེར་དོན་གདམ་ཁ།",
-  "volumeTooltip": "སྐད་ཤུགས།",
-  "gameBoardNotConfigured": "འཛོལ་བ: བུར་གཞོང་རིམ་སྒྲིག་མ་འབད་བས།",
-  "webLoadGamesFailed": "རྩེདམོ་ཚུ་མངོན་གསལ་འབད་མ་ཚུགས། ཁྱོད་ཀྱི་མཐུད་ལམ་ཞིབ་དཔྱད་འབད།",
-  "appStartupFailed": "འགོ་བཙུགས་མ་ཚུགས་ Wombo Combo.\n{error}",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ཁྲིམས་དེབ།",
-  "achievementDescription_wombo_combo_rulebook": "ལམ་ལུགས་ག་ར་འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_team_challenge_champion": "སྡེ་ཚན་གདོང་ལེན་རྒྱལ་ཁ་ཐོབ་མི།",
-  "achievementDescription_team_challenge_champion": "སྡེ་ཚན་གྱི་གདོང་ལེན་ག་ར་འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_terrible_decisions_expert": "འཇིགས་སུ་རུང་བའི་ཐག་གཅོད་མཁས་པ།",
-  "achievementDescription_terrible_decisions_expert": "ཐག་གཅོད་འཇིགས་སུ་རུང་བ་ག་ར་འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_truth_seeker": "བདེན་པའམ་བློ་སྤོབས།: བདེན་པ་འཚོལ་མཁན།",
-  "achievementDescription_truth_seeker": "བདེན་པ་ག་ར་འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_wombo_combo_geek": "Wombo Combo གིཀ།",
-  "achievementDescription_wombo_combo_geek": "གིག་དྲི་བ་ག་ར་འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_most_likely_legend": "མང་ཤོས་འབྱུང་སྲིད་པའི་གཏམ་རྒྱུད།",
-  "achievementDescription_most_likely_legend": "མང་ཤོས་འབྱུང་སྲིད་པའི་བརྡ་སྟོན་རེ་རེ་བཞིན་འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: འོག་ལས་ཡར།",
-  "achievementDescription_wombo_combo_bottoms_up": "འཐུང་ཆུའི་བརྡ་སྟོན་རེ་རེ་བཞིན་འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_wombo_combo_champion": "Wombo Combo རྒྱལ་ཁ་ཐོབ་མི།",
-  "achievementDescription_wombo_combo_champion": "Wombo Combo རྩེདམོ་ཅིག་མཇུག་བསྡུ།",
-  "achievementTitle_roulette_place_your_bets": "རུ་ལེ་ཊི།: ཁྱོད་ཀྱི་རྩེད་མོ་བཙུགས།",
-  "achievementDescription_roulette_place_your_bets": "རུ་ལེ་ཊི་ཚར་གཅིག་རྩེད།",
-  "achievementTitle_roulette_master_of_gambling": "Roulette: རྩེད་མོའི་མཁས་པ།",
-  "achievementDescription_roulette_master_of_gambling": "ཀླད་ཀོར་གུ་རུ་ལེ་ཊི་རྩེད་འགྲན་རྒྱལ་ཁ་ཐོབ།",
-  "achievementTitle_daredevil_100": "བདེན་པ་ཡང་ན་བློ་ཁོག: བློ་ཁོག་ཅན།",
-  "achievementDescription_daredevil_100": "100 dares འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_daredevil_all": "བདེན་པའམ་བློ་ཁོག་: བློ་ཁོག་གཉིས་པ།",
-  "achievementDescription_daredevil_all": "བློ་སྟོབས་ག་ར་འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_countdown_100": "3, 2, 1...!: རུཀི།",
-  "achievementDescription_countdown_100": "གྱངས་ཁ་བརྐྱབ་ནིའི་བརྡ་སྟོན་100 འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_countdown_300": "3, 2, 1...!: མཁས་པ།",
-  "achievementDescription_countdown_300": "གྱངས་ཁ་བརྐྱབ་ནིའི་བརྡ་སྟོན་ 300 འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_countdown_all": "3, 2, 1...!: གཏམ་རྒྱུད།",
-  "achievementDescription_countdown_all": "གྱངས་ཁ་བརྐྱབ་ནིའི་བརྡ་འཕྲིན་རེ་རེ་བཞིན་འཚོལ་ཞིབ་འབད།",
-  "achievementTitle_never_100": "ང་ནམ་ཡང་མ་བྱུང་།: རུཀི།",
-  "achievementDescription_never_100": "Discover 100 ནམ་ཡང་ང་གིས་ནམ་ཡང་བརྡ་སྟོན།",
-  "achievementTitle_never_300": "ངས་ནམ་ཡང་མ་བྱས།: དུས་རྒྱུན་",
-  "achievementDescription_never_300": "Discover 300 ནམ་ཡང་ ང་གིས་ ནམ་ཡང་ བརྡ་སྟོན་འབད་མ་ཚུགས།",
-  "achievementTitle_never_500": "ངས་ནམ་ཡང་མ་བྱས།: མཁས་པ།",
-  "achievementDescription_never_500": "Discover 500 ནམ་ཡང་ ང་གིས་ ནམ་ཡང་ བརྡ་སྟོན་འབད་མ་ཚུགས།",
-  "achievementTitle_never_all": "ང་ནམ་ཡང་མེད།: གཏམ་རྒྱུད།",
-  "achievementDescription_never_all": "Discover every ནམ་ཡང་ ང་གིས་ ནམ་ཡང་ བརྡ་སྟོན་འབད་མ་ཚུགས།",
-  "achievementTitle_horse_race_played": "རྟ་རྒྱུག: འགོ་ཚུགས་ཐིག",
-  "achievementDescription_horse_race_played": "རྟ་རྒྱུག་འགོ་བཙུགས།",
-  "achievementTitle_horse_race_four_suits": "རྟ་རྒྱུག: གྱོན་ཆས་བཞི།",
-  "achievementDescription_horse_race_four_suits": "གྱོན་ཆས་བཞི་རེ་རེ་བཞིན་དུ་རྒྱལ་ཁ་ཐོབ།",
-  "achievementTitle_generic_never_played": "ང་ནམ་ཡང་མ་བྱུང་། སྐོར་ཐེངས་དང་པོ།",
-  "achievementDescription_generic_never_played": "Play ནམ་ཡང་ང་གིས་ནམ་ཡང་མེད།",
-  "achievementTitle_generic_most_likely_played": "མང་ཤོས་འབྱུང་སྲིད།: དང་པོ།",
-  "achievementDescription_generic_most_likely_played": "མང་ཤོས་འབྱུང་སྲིད།",
-  "achievementTitle_generic_terrible_played": "ཐག་གཅོད་འཇིགས་སུ་རུང་བ། གདམ་ཁ་ལྕི་བ།",
-  "achievementDescription_generic_terrible_played": "ཐག་གཅོད་འཇིགས་སུ་རུང་བ་ཚུ་རྩེད།",
-  "achievementTitle_generic_truth_dare_played": "བདེན་པའམ་བློ་ཁོག་: ཁྱོད་ཀྱི་གཡོ་འགུལ།",
-  "achievementDescription_generic_truth_dare_played": "བདེན་པའམ་བློ་ཁོག་རྩེད།",
-  "achievementTitle_generic_321_played": "3, 2, 1...!: གྱངས་ཁ་འགོ་བཙུགས་ཡོད།",
-  "achievementDescription_generic_321_played": "རྩེད། 3, 2, 1...!",
-  "achievementTitle_generic_teams_played": "སྡེ་ཚན་གྱི་གདོང་ལེན།: སྡེ་ཚན་གྱི་རྩེད་འགྲན་པ།",
-  "achievementDescription_generic_teams_played": "སྡེ་ཚན་གདོང་ལེན་ཚུ་རྩེད།",
-  "achievementTitle_generic_all_played": "ཚོགས་པ་ཐབས་ལམ་འཚོལ་ཞིབ་པ།",
-  "achievementDescription_generic_all_played": "རྩེད་མོའི་ཐབས་ལམ་ཆ་མཉམ་རྩེད།",
-  "@achievementsCount": {
-    "placeholders": {
-      "completed": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "@appStartupFailed": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "gameWomboCombo": "Wombo Combo",
-  "versusTextVersus": "གདོང་ལེན།",
-  "versusTextStart": "འགོ་བཙུགས།",
+  "tapAnywhereToContinue": "འཕྲོ་མཐུད་ནིའི་དོན་ལུ་ག་ཏེ་ཨེབ་རུང་བཏུབ",
+  "tapDiceToRoll": "ཤོ་གུ་ཨེབ\nབཀོ་ནིའི་དོན་ལུ",
+  "tapToSkip": "གོམ་འགྱོ་ནིའི་དོན་ལུ་ཨེབ",
+  "teams": "སྡེ་ཚན",
+  "thanksForPlaying": "Wombo Combo རྩེ་མི་ལུ་བཀའ་དྲིན་ཆེ!",
+  "thoseWhoDidDrink": "དེ་འབད་མིའམ་རང་ལུ་དེ་འབད་མི་ཚུ་འཐུང་! 🍻",
+  "timeUp": "དུས་ཚོད་རྫོགས་སོང་!",
+  "truthTitle": "བདེན་པ",
+  "truthUpper": "བདེན་པ",
+  "turnOf": "རེས་སྐོར:",
+  "versusTextArmWrestle": "ལགཔ་གི་རྩལ་འཐེན།",
+  "versusTextArmWrestleInfo": "ཁྱོད་ཀྱི་གཞུ་དབྱིབས་ཚུ་ བརྟན་ཏོག་ཏོ་ཡོད་པའི་ ཐིག་ཁྲམ་གུ་བཀལ་ཏེ་ ལགཔ་བསྡམ་ཞིནམ་ལས་ གཞན་མི་རྩེད་འགྲན་པ་གི་ལགཔ་འདི་ མར་ཕབ་འབད་ནི་གི་དཔའ་བཅམ། གལ་སྲིད་ན་ཚ་བྱུང་པ་ཅིན་ དེ་འཕྲོ་ལས་བཀག་དགོ།",
   "versusTextBetPrompt": "ཁྱོད་ཀྱིས་ག་ལུ་རྒྱལ་ཁ་ཐོབ་འོང་ཟེར་མནོཝ་སྨོ? ཁྱོད་ཀྱི་བརྩོན་འགྲུས་བཙུགས།",
-  "versusTextTicTacToeInfo": "སྐོར་རྒྱབ་འབད། རྒྱལ་ཁ་ཐོབ་ནིའི་དོན་ལུ་ གྲལ་ཐིག་གསུམ་བཟོ།",
-  "versusTextCell": "གྲུ་བཞི།",
-  "versusTextEmptyCell": "སྟོང་པ།",
+  "versusTextBlackjack": "བེལེཀ་ཇེཀ།",
+  "versusTextBlackjackHit": "ཤོག་བྱང་ལེན།",
+  "versusTextBlackjackInfo": "རྩེད་མི་རེ་ལུ་ཤོག་བྱང་གཉིས་ཐོབ། ཤོག་བྱང་འཐེབ་ལེན་ཡང་ན་བཀག། 21 ལས་མ་ལྷག་པའི་སྡོམ་མང་ཤོས་ཀྱིས་རྒྱལ་ཁ་ཐོབ།",
+  "versusTextBlackjackStand": "བཀག།",
+  "versusTextBoardMatch": "---- དང་ ---- གིས་ **** ནང་འགྲན་བསྡུར་འབདཝ་ཨིན།",
   "versusTextCard": "ཤོག་བྱང་།",
-  "versusTextFaceDown": "གདོང་མར་འབབ།",
-  "versusTextMatched": "མཐུན་སྒྲིག་འབད་ཡོདཔ།",
-  "versusTextHeart": "སེམས།",
-  "versusTextCoin": "དངུལ་ཆུ།",
-  "versusTextDiamond": "རྡོ་རྗེ།",
-  "versusTextClover": "ཀ་ལོཝར།",
-  "versusTextCrown": "དབུ་རྒྱན།",
-  "versusTextSpade": "སྤེ།",
-  "versusTextUp": "ཡར་འཕར།",
-  "versusTextDown": "མར།",
-  "versusTextPongField": "པར་རིས་པོང་། མགོ་ཡང་ན་མཇུག་གི་ གདན་འདི་ ཐད་སྙོམས་སྦེ་བཤུད།",
-  "versusTextRockPaper": "རྡོ་དང་ཤོག་བུ་གཅུས་གཟེར་།",
-  "versusTextOddsEvens": "གོ་སྐབས་ཡང་ན་ཆ་སྙོམས།",
-  "versusTextTicTacToe": "ཊིག-ཊེག་ཊོ།",
-  "versusTextPong": "རེ་ཊོ་པོང་།",
-  "versusTextMemory": "དྲན་ཤེས།",
-  "versusTextThumbWar": "མཐེ་བོང་དམག་འཁྲུག།",
-  "versusTextStaring": "སི་ཊར་འགྲན་བསྡུར།",
-  "versusTextHighFive": "རི་ཕེལེགསི་ཌུའེལ་",
-  "versusTextRockPaperInfo": "གསུམ་ལུ་ གཉིས་ཆ་ར་གིས་ རྡོ་དང་ཤོག་གུ་ ཡང་ན་ གཅུས་གཟེར་ཚུ་སྟོནམ་ཨིན། རྒྱལ་ཁ་གསུམ་ལས་དྲག་ཤོས།",
-  "versusTextOddsEvensInfo": "ཕྱེད་ཀ་ཡང་ན་ཆ་གྲངས་གདམ་ཁ་རྐྱབ་ཞིནམ་ལས་ རེ་རེ་གིས་ དུས་མཉམ་ལུ་ མཛུབ་མོ་0 ལས་5 ཚུན་སྟོནམ་ཨིན། རྒྱལ་ཁ་ཐོབ་མི་འདི་འཚོལ་ནིའི་དོན་ལུ་ དེ་ཚུ་བསྡོམས་དགོ།",
-  "versusTextThumbWarInfo": "ལགཔ་བསྡམ་ཞིནམ་ལས་ སྐར་ཆ་གསུམ་གྱི་རིང་ལུ་ གཞན་མི་རྩེད་འགྲན་པ་གི་མཐེ་བོང་འདི་ བཙུགས་ནིའི་དཔའ་བཅམ།",
-  "versusTextStaringInfo": "གཅིག་གིས་གཅིག་གི་མིག་ཏོ་ནང་བལྟ། མིག་བཙུམ་ཡང་ན་གད་མོ་ཤོར་མི་འགོ་དང་པ་འདི་ཕམ་འོང་།",
-  "versusTextHighFiveInfo": "ལག་པ་བརྐྱངས་ཏེ། གཞན་རྩེད་འགྲན་པ་གི་ལགཔ་འདི་ འཐེན་མ་བཏང་པའི་ཧེ་མ་ ཨེབ་ནིའི་དཔའ་བཅམ། དཔའ་བཅམ་རེ་རེ་གི་ཤུལ་ལས་ འགན་ཁུར་ཚུ་སོར་བསྒྱུར་འབད།",
-  "versusTextTurn": "བསྒྱིར།",
-  "versusTextWins": "རྒྱལ་ཁ་ཐོབ།",
-  "versusTextDraw": "པར༌བྲི༌ནི!",
-  "versusTextMemoryInfo": "མཐུན་སྒྲིག་ཆ་གཅིག་འཚོལ། མཐུན་སྒྲིག་ཅིག་གིས་ ཁྱོད་ལུ་ སྐོར་རྒྱབ་གཞན་ཅིག་བྱིནམ་ཨིན།",
-  "versusTextPongInfo": "རྩེད་འགྲན་པ་རེ་རེ་གིས་ ཁོང་རའི་ཁ་པར་མཇུག་ལུ་ གྲུ་ཆུང་ཚད་འཛིན་འབདཝ་ཨིན། དང་པ་ལས་ 3 ཚུན་རྒྱལ་ཁ་ཐོབ།",
-  "versusTextAgain": "ཡང་བསྐྱར་རྩེད།",
-  "versusTextAtLeastTwo": "ཝར་སཱསི་རྩེད་ནིའི་དོན་ལུ་ ཉུང་མཐའ་རྩེད་འགྲན་པ་གཉིས་ཁ་སྐོང་འབད།",
+  "versusTextCardMatch": "མཐུན་སྒྲིག་ཤོག་བྱང་ཚུ།",
+  "versusTextCardMatchCorrect": "བདེན་པ་! +1 .",
+  "versusTextCardMatchFalse": "འཛོལ་བ་! -1 .",
+  "versusTextCardMatchInfo": "སྐར་ཆ་20 གི་རིང་ལུ་ ཤོག་བྱང་གཉིས་བལྟ། གཉིས་ཆ་ར་གིས་ གནས་གོང་གཅིག་མཚུངས་སྟོན་པའི་སྐབས་ རྩེདམོ་རྩེ་མི་གཞན་མི་གི་ཧེ་མ་ ཁྱོད་རའི་ཨེབ་རྟ་འདི་ཨེབ་གཏང་། A correct first tap earns 1 point; tapping when values differ costs 1 point. སྐུགས་མཐོ་ཤོས་ཐོབ་ཡོདཔ།",
+  "versusTextCardMatchRound": "ཆ་གཅིག།",
+  "versusTextCardMatchTap": "མཐུན༌སྒྲིག!",
+  "versusTextCardRank": "གནས་རིམ།",
+  "versusTextCell": "གྲུ་བཞི།",
+  "versusTextClockPass": "ཁ་པར་འདི་ 1 ལུ་སྤྲོད།",
+  "versusTextClockRunning": "དུས་ཚོད་ནི་སྦས་ཡོད། སྐར་ཆ་ལྔ་ཚུན་ཚོད་ ག་དེ་དྲག་དྲག་སྦེ་ བཀག་བཞག།",
+  "versusTextClockStart": "དུས་ཚོད་འགོ་བཙུགས།",
+  "versusTextClockStop": "བཀག་པ!",
+  "versusTextClockTarget": "དམིགས་ཚད་: 5.000 s",
   "versusTextClose": "ཁ་བསྡམས།",
-  "versusTextLeft": "གཡོན་ཕྱོགས།",
-  "versusTextRight": "གཡས་ཕྱོགས།",
+  "versusTextClover": "ཀ་ལོཝར།",
+  "versusTextCoin": "དངུལ་ཆུ།",
+  "versusTextCrown": "དབུ་རྒྱན།",
+  "versusTextDanceDuel": "ཞབས་ཁྲའི་དམག་འཁྲུག།",
+  "versusTextDanceDuelInfo": "གཉིས་ཆ་ར་གིས་ སྡེ་ཚན་གྱིས་གདམ་ཁ་རྐྱབ་མི་ ཞབས་ཁྲ་ཡང་ན་ རོལ་དབྱངས་ལུ་ སྐར་ཆ་20 གི་རིང་ ཞབས་ཁྲ་རྐྱབ་ཨིན། གཞན་ག་ར་གིས་ རྒྱལ་ཁ་ཐོབ་མི་འདི་ འདམ་ཁ་རྐྱབ་ཨིན།",
+  "versusTextDiamond": "རྡོ་རྗེ།",
+  "versusTextDiceDuel": "ཤོ་རྩེད་འགྲན་བསྡུར།",
+  "versusTextDiceDuelInfo": "རྩེད་མི་རེ་གིས་ཤོ་གཅིག་རྐྱབ། ཨང་མཐོ་ཤོས་ཀྱིས་རྒྱལ་ཁ་ཐོབ། འདྲ་མཉམ་འབད་བ་ཅིན་རྒྱལ་མི་མེད།",
+  "versusTextDiceRoll": "ཤོ་རྐྱབ།",
+  "versusTextDraw": "པར༌བྲི༌ནི!",
+  "versusTextEmptyCell": "སྟོང་པ།",
+  "versusTextFaceDown": "གདོང་མར་འབབ།",
+  "versusTextFashionShow": "ཀེཊ་ཝལཀ་དམག་འཁྲུག",
+  "versusTextFashionShowInfo": "ཁྱོད་ཀྱི་རྒྱུག་ལམ་ངོ་མ་ཤོས་འདི་ སྐོར་རྒྱབ་འབད། ཁྱོད་རེ་རེ་ལུ་སྐར་ཆ་20 ཚུན་ཡོད། སྡེ་ཚན་གྱིས་ ཀེཊ་ཝལ་དྲག་ཤོས་ལུ་ ཚོགས་རྒྱན་བཙུགསཔ་ཨིན།",
+  "versusTextFlexibilityDuel": "བསྒྱུར་བཅོས་ཅན་གྱི་འཐབ་འཛིང་།",
+  "versusTextFlexibilityDuelInfo": "སྤུས་མོ་ཕྲང་ཏང་ཏ་སྦེ་ལོང་སྟེ་ རྐང་མའི་མཛུབ་མོ་ཚུ་ ལགཔ་བརྐྱབ་ནིའི་དཔའ་བཅམ། སྤུས་མོ་མ་བསྒུར་བར་ཐག་རིང་སར་ལྷོད་མི་རྩེད་འགྲན་པ་གིས་རྒྱལ་ཁ་ཐོབ་ཨིན། བསྣར་ནི་འདི་བཙན་ཤེད་ཀྱིས་མ་འབད།",
+  "versusTextFloorRaceDuel": "ས་གཞིའི་འགྲན་བསྡུར།",
+  "versusTextFloorRaceDuelInfo": "གསལ་ཏོག་ཏོ་དང་ཉེན་སྲུང་ཡོད་པའི་ས་ཁར་ གཉིས་ཆ་ར་ རྐངམ་གཅིག་ཁར་ ལགཔ་གཅིག་ཁར་ གཟུགས་ཀྱི་ མཐའ་མར་ ཉལ་དགོ། ལངས་མ་དགོ་པར་ ཉེ་འདབས་ལུ་ མོས་མཐུན་འབད་ཡོད་པའི་ མཇུག་བསྡུ་ཐིག་ལུ་ འགྲན་བསྡུར་འབད། བདེ་ཏོག་ཏོ་མེད་པ་ཅིན་ བཀག།",
+  "versusTextHeart": "སེམས།",
+  "versusTextHigher": "མཐོ་བ།",
+  "versusTextHigherContinue": "ཤོག་བྱང་ཤུལ་མམ།",
+  "versusTextHigherCorrect": "བདེན་པ་!",
+  "versusTextHigherLower": "མཐོ་དམའ།",
+  "versusTextHigherLowerInfo": "ཁ་པར་དང་གཅིག་ཁར་ སྐོར་རྒྱབ་འབད། རྩེད་འགྲན་པ་རེ་རེ་གིས་ ཤུལ་མའི་ཤོག་བྱང་འདི་ མཐོ་དྲགས་དང་ དམའ་དྲགས་འོང་ག་ ཚར་ལྔ་སྔོན་དཔག་འབདཝ་ཨིན། Ace ནི་མཐོ་ཤོས་ཡིན། ཚོད་དཔག་བདེན་པ་ཤོས་འདི་རྒྱལ་ཁ་ཐོབ་ཨིན།",
+  "versusTextHigherPass": "ཁ་པར་འདི་ 1 ལུ་སྤྲོད།",
+  "versusTextHigherProgress": "སྔོན་དཔག།",
+  "versusTextHigherReady": "ངའི་ཤོག་བྱང་སྟོན།",
+  "versusTextHigherWrong": "དེ་སྦེ་མེན།",
+  "versusTextHighFive": "རི་ཕེལེགསི་ཌུའེལ་",
+  "versusTextHighFiveInfo": "ལག་པ་བརྐྱངས་ཏེ། གཞན་རྩེད་འགྲན་པ་གི་ལགཔ་འདི་ འཐེན་མ་བཏང་པའི་ཧེ་མ་ ཨེབ་ནིའི་དཔའ་བཅམ། དཔའ་བཅམ་རེ་རེ་གི་ཤུལ་ལས་ འགན་ཁུར་ཚུ་སོར་བསྒྱུར་འབད།",
+  "versusTextJokeDuel": "ངན་པའི་དགོད་བྲོའི་འགྲན་བསྡུར།",
+  "versusTextJokeDuelInfo": "གད་མོ་མ་གད་པར་ དགོད་བྲོ་ཆོ་མེད་ཚུ་ སྐོར་རྒྱབ་འབད། གད་མོ་ཤོར་མི་རྩེད་འགྲན་པ་འགོ་དང་པ་འདི་ཕམ་འོང་། གལ་སྲིད་ གཉིས་ཆ་ར་གིས་ གད་མོ་མ་ཤོར་པ་ཅིན་ སྡེ་ཚན་གྱིས་ དགོད་བྲོ་ཤོས་འདི་ གདམ་ཁ་རྐྱབ་ཨིན།",
+  "versusTextLightFalseStart": "འགོ་བཙུགས་རྫུན་མ།",
+  "versusTextLightFinished": "མཇུག་བསྡུ་ཡོདཔ།",
+  "versusTextLightNoReaction": "ལན་འདེབས་མེད།",
+  "versusTextLightNow": "འགྱོ!",
+  "versusTextLightPress": "ཁབ་ཏོ!",
+  "versusTextLightWait": "WAIT",
+  "versusTextLower": "དམའ་བ།",
+  "versusTextMatched": "མཐུན་སྒྲིག་འབད་ཡོདཔ།",
+  "versusTextMemory": "དྲན་ཤེས།",
+  "versusTextMemoryInfo": "མཐུན་སྒྲིག་ཆ་གཅིག་འཚོལ། མཐུན་སྒྲིག་ཅིག་གིས་ ཁྱོད་ལུ་ སྐོར་རྒྱབ་གཞན་ཅིག་བྱིནམ་ཨིན།",
+  "versusTextObjectFlirtDuel": "དངོས་པོའི་མཛེས་སྡུག་འཐབ་འཛིང་།",
+  "versusTextObjectFlirtDuelInfo": "རྩེད་འགྲན་པ་རེ་རེ་གིས་ གློག་མེ་དང་ ཡང་ན་ བཀབ་སྟེགས་བཟུམ་གྱི་ སྲོག་མེད་པའི་དངོས་པོ་ཚུ་ལུ་ རྩེདམོ་དང་ གསར་གཏོད་ཀྱི་ བསྟོད་པ་རྐྱབ་ཨིན། སྡེ་ཚན་གྱིས་ དགོད་བྲོ་ཅན་གྱི་འཁྲབ་སྟོན་ལུ་ ཚོགས་རྒྱན་བཙུགསཔ་ཨིན།",
+  "versusTextOddsEvens": "གོ་སྐབས་ཡང་ན་ཆ་སྙོམས།",
+  "versusTextOddsEvensInfo": "ཕྱེད་ཀ་ཡང་ན་ཆ་གྲངས་གདམ་ཁ་རྐྱབ་ཞིནམ་ལས་ རེ་རེ་གིས་ དུས་མཉམ་ལུ་ མཛུབ་མོ་0 ལས་5 ཚུན་སྟོནམ་ཨིན། རྒྱལ་ཁ་ཐོབ་མི་འདི་འཚོལ་ནིའི་དོན་ལུ་ དེ་ཚུ་བསྡོམས་དགོ།",
+  "versusTextParanormalStoryDuel": "ཆོས་ཉིད་ལས་འདས་པའི་ལོ་རྒྱུས།",
+  "versusTextParanormalStoryDuelInfo": "རྩེད་འགྲན་པ་རེ་རེ་གིས་ ཁོང་རའི་ མ་འདྲཝ་ ཡང་ན་ ཡ་མཚན་ཅན་གྱི་ ལོ་རྒྱུས་ཚུ་ བརྗེ་སོར་འབདཝ་ཨིན། སྡེ་ཚན་གྱིས་ སེམས་ཁར་འབབ་ཚུགས་པའི་ ལོ་རྒྱུས་ལུ་ ཚོགས་རྒྱན་བཙུགསཔ་ཨིན།",
+  "versusTextPerfectTimer": "ཆུ་ཚོད་བཀག་ཆས་ཡང་དག་པ།",
+  "versusTextPerfectTimerInfo": "རྩེད་འགྲན་པ་རེ་རེ་གིས་ གསང་བའི་ཐོག་ལས་ སྐར་ཆ་5.000 ལུ་ དུས་ཚོད་བཀག་ཐབས་འབདཝ་ཨིན། སྐོར་གྱི་བར་ན་ཁ་པར་བཏང་། ཉེ་ཤོས་འདི་རྒྱལ་ཁ་ཐོབ།",
   "versusTextPoker": "5-ཤོག་བྱང་འབྲི་བའི་པོ་ཀར།",
+  "versusTextPokerDraw": "ལགཔ་ངེས་གཏན་བཟོ།",
   "versusTextPokerIntro": "རྩེད་འགྲན་པ་རེ་ལུ་ ཤོག་བྱང་ལྔ་རེ་ཐོབ་སྟེ་ གསུམ་ཚུན་ཚོད་ ཚབ་བཙུགས་ཚུགས། ལགཔ་དྲག་ཤོས་འདི་གིས་རྒྱལ་ཁ་ཐོབ་ཨིན། སྐོར་གྱི་བར་ན་ཁ་པར་བཏང་།",
   "versusTextPokerPass": "ཁ་པར་འདི་མིང་བཏགས་ཡོད་པའི་རྩེདམོ་རྩེ་མི་ལུ་སྤྲོད། ཁོང་རྐྱངམ་གཅིག་གིས་ ལགཔ་གསལ་སྟོན་འབད་དགོ།",
   "versusTextPokerReveal": "ངའི་ཤོག་བྱང་གསལ་སྟོན་འབད།",
   "versusTextPokerSelection": "ཚབ་བཙུགས་ནིའི་དོན་ལུ་ ཤོག་བྱང་གསུམ་ཚུན་སེལ་འཐུ་འབད་ ཡང་ན་ ལྔ་ཆ་ར་བཞག།",
-  "versusTextPokerDraw": "ལགཔ་ངེས་གཏན་བཟོ།",
-  "versusTextCardRank": "གནས་རིམ།",
-  "versusTextAssetError": "ཤོག་བྱང་གི་གཟུགས་བརྙན་ཚུ་ མངོན་གསལ་འབད་མ་ཚུགས།",
-  "versusTextWanted": "འཚོལ་ཡོདཔ།",
-  "versusTextWantedInfo": "ཁྱོད་རའི་ས་སྒོ་ནང་ སྤོ་བཤུད་འབད་མི་གཟུགས་བརྙན་35 གི་བར་ན་ མཐུན་སྒྲིག་འབད་མི་ངོས་དཔར་3 འཚོལ། དང་པ་ རྒྱལ་ཁ་ 3 ཆ་མཉམ་འཚོལ་དགོ། སྐར་ཆ་ 20 གི་ཤུལ་ལས་ སྐུགས་མཐོ་ཤོས་ཐོབ་མི་འདི་གིས་ རྒྱལ་ཁ་ཐོབ་ཨིན། སྐུགས་འདྲ་མཉམ་འདི་ འདྲ་མཉམ་ཨིན།",
-  "versusTextWantedFind": "འཚོལ།",
-  "versusTextWantedItem": "སྤོ་བཤུད་འབད་མི་གཟུགས་བརྙན།",
-  "versusTextArmWrestle": "ལགཔ་གི་རྩལ་འཐེན།",
-  "versusTextArmWrestleInfo": "ཁྱོད་ཀྱི་གཞུ་དབྱིབས་ཚུ་ བརྟན་ཏོག་ཏོ་ཡོད་པའི་ ཐིག་ཁྲམ་གུ་བཀལ་ཏེ་ ལགཔ་བསྡམ་ཞིནམ་ལས་ གཞན་མི་རྩེད་འགྲན་པ་གི་ལགཔ་འདི་ མར་ཕབ་འབད་ནི་གི་དཔའ་བཅམ། གལ་སྲིད་ན་ཚ་བྱུང་པ་ཅིན་ དེ་འཕྲོ་ལས་བཀག་དགོ།",
-  "versusTextTapRace": "སི་པྲིན་ཊི་ལུ་ཨེབ་གཏང་།",
-  "versusTextTapRaceInfo": "རྩེད་འགྲན་པ་གཉིས་ཆ་ར་གིས་ སྐར་ཆ་10 གི་རིང་ལུ་ རང་སོའི་ཨེབ་རྟ་འདི་ མགྱོགས་དྲགས་སྦེ་ ཨེབ་གཏང་འབདཝ་ཨིན། སྐུགས་མཐོ་ཤོས་ཐོབ་མི་ལུ་རྒྱལ་ཁ་ཐོབ་ཨིན།",
-  "versusTextTap": "ཁབ་ཏོ!",
-  "versusTextTrafficLight": "འགྲིམ་འགྲུལ་གློག་སྒྲོན།",
-  "versusTextTrafficLightInfo": "ལྗང་ཁུ་ལུ་སྒུག་ཞིནམ་ལས་ ཁྱོད་རའི་ཨེབ་རྟ་འདི་ཨེབ། དམརཔོ་སྦེ་ཡོད་པའི་སྐབས་ལུ་ ཨེབ་གཏང་འབད་ནི་འདི་ འགོ་བཙུགས་རྫུན་མ་ཨིནམ་དང་ གྱོང་རྒུད་ཕོགཔ་ཨིན། ལན་ལོག་མགྱོགས་ཤོས་འདི་གིས་རྒྱལ་ཁ་ཐོབ་ཨིན།",
-  "versusTextLightWait": "WAIT",
-  "versusTextLightNow": "འགྱོ!",
-  "versusTextLightPress": "ཁབ་ཏོ!",
-  "versusTextLightFalseStart": "འགོ་བཙུགས་རྫུན་མ།",
-  "versusTextLightNoReaction": "ལན་འདེབས་མེད།",
-  "versusTextLightFinished": "མཇུག་བསྡུ་ཡོདཔ།",
-  "versusTextPerfectTimer": "ཆུ་ཚོད་བཀག་ཆས་ཡང་དག་པ།",
-  "versusTextPerfectTimerInfo": "རྩེད་འགྲན་པ་རེ་རེ་གིས་ གསང་བའི་ཐོག་ལས་ སྐར་ཆ་5.000 ལུ་ དུས་ཚོད་བཀག་ཐབས་འབདཝ་ཨིན། སྐོར་གྱི་བར་ན་ཁ་པར་བཏང་། ཉེ་ཤོས་འདི་རྒྱལ་ཁ་ཐོབ།",
-  "versusTextClockPass": "ཁ་པར་འདི་ 1 ལུ་སྤྲོད།",
-  "versusTextClockStart": "དུས་ཚོད་འགོ་བཙུགས།",
-  "versusTextClockStop": "བཀག་པ!",
-  "versusTextClockTarget": "དམིགས་ཚད་: 5.000 s",
-  "versusTextClockRunning": "དུས་ཚོད་ནི་སྦས་ཡོད། སྐར་ཆ་ལྔ་ཚུན་ཚོད་ ག་དེ་དྲག་དྲག་སྦེ་ བཀག་བཞག།",
-  "versusTextDanceDuel": "ཞབས་ཁྲའི་དམག་འཁྲུག།",
-  "versusTextDanceDuelInfo": "གཉིས་ཆ་ར་གིས་ སྡེ་ཚན་གྱིས་གདམ་ཁ་རྐྱབ་མི་ ཞབས་ཁྲ་ཡང་ན་ རོལ་དབྱངས་ལུ་ སྐར་ཆ་20 གི་རིང་ ཞབས་ཁྲ་རྐྱབ་ཨིན། གཞན་ག་ར་གིས་ རྒྱལ་ཁ་ཐོབ་མི་འདི་ འདམ་ཁ་རྐྱབ་ཨིན།",
-  "versusTextHigherLower": "མཐོ་དམའ།",
-  "versusTextHigherLowerInfo": "ཁ་པར་དང་གཅིག་ཁར་ སྐོར་རྒྱབ་འབད། རྩེད་འགྲན་པ་རེ་རེ་གིས་ ཤུལ་མའི་ཤོག་བྱང་འདི་ མཐོ་དྲགས་དང་ དམའ་དྲགས་འོང་ག་ ཚར་ལྔ་སྔོན་དཔག་འབདཝ་ཨིན། Ace ནི་མཐོ་ཤོས་ཡིན། ཚོད་དཔག་བདེན་པ་ཤོས་འདི་རྒྱལ་ཁ་ཐོབ་ཨིན།",
-  "versusTextHigher": "མཐོ་བ།",
-  "versusTextLower": "དམའ་བ།",
-  "versusTextHigherPass": "ཁ་པར་འདི་ 1 ལུ་སྤྲོད།",
-  "versusTextHigherReady": "ངའི་ཤོག་བྱང་སྟོན།",
-  "versusTextHigherProgress": "སྔོན་དཔག།",
-  "versusTextHigherCorrect": "བདེན་པ་!",
-  "versusTextHigherWrong": "དེ་སྦེ་མེན།",
-  "versusTextHigherContinue": "ཤོག་བྱང་ཤུལ་མམ།",
-  "versusTextCardMatch": "མཐུན་སྒྲིག་ཤོག་བྱང་ཚུ།",
-  "versusTextCardMatchInfo": "སྐར་ཆ་20 གི་རིང་ལུ་ ཤོག་བྱང་གཉིས་བལྟ། གཉིས་ཆ་ར་གིས་ གནས་གོང་གཅིག་མཚུངས་སྟོན་པའི་སྐབས་ རྩེདམོ་རྩེ་མི་གཞན་མི་གི་ཧེ་མ་ ཁྱོད་རའི་ཨེབ་རྟ་འདི་ཨེབ་གཏང་། A correct first tap earns 1 point; tapping when values differ costs 1 point. སྐུགས་མཐོ་ཤོས་ཐོབ་ཡོདཔ།",
-  "versusTextCardMatchTap": "མཐུན༌སྒྲིག!",
-  "versusTextCardMatchRound": "ཆ་གཅིག།",
-  "versusTextCardMatchCorrect": "བདེན་པ་! +1 .",
-  "versusTextCardMatchFalse": "འཛོལ་བ་! -1 .",
+  "versusTextPong": "རེ་ཊོ་པོང་།",
+  "versusTextPongField": "པར་རིས་པོང་། མགོ་ཡང་ན་མཇུག་གི་ གདན་འདི་ ཐད་སྙོམས་སྦེ་བཤུད།",
+  "versusTextPongInfo": "རྩེད་འགྲན་པ་རེ་རེ་གིས་ ཁོང་རའི་ཁ་པར་མཇུག་ལུ་ གྲུ་ཆུང་ཚད་འཛིན་འབདཝ་ཨིན། དང་པ་ལས་ 3 ཚུན་རྒྱལ་ཁ་ཐོབ།",
   "versusTextPrecision": "གཏན་ཚིགས།",
-  "versusTextPrecisionInfo": "རྩེད་འགྲན་པ་གཉིས་ཆ་ར་གིས་ རང་སོའི་འགུལ་སྐྱོད་ཀྱི་རྟགས་འདི་ ག་དེ་དྲག་དྲག་སྦེ་ ལྟེ་བ་གི་ཉེ་འདབས་ལུ་ བཀག་བཞགཔ་ཨིན། ཁྱོད་ལུ་ དཔའ་བཅམ་མི་ 3 རེ་དང་ བསྡོམས་སྐར་ཆ་ 15 ཡོདཔ་ཨིན། དཔའ་བཅམ་རེ་རེ་གིས་ སྐུགས་100 ཚུན་ཐོབ་ཨིན། བསྡོམས་རྩིས་མཐོ་ཤོས་རྒྱལ་ཁ་ཐོབ་ཡོདཔ།",
-  "versusTextPrecisionPoints": "སྐར་གྲངས།",
-  "versusTextPrecisionTarget": "སྤོ་བཤུད་འབད་མི་རྟགས་འདི་དབུས་ལུ་བཀག།",
-  "versusTextPrecisionStop": "བཀག!",
-  "versusTextPrecisionLast": "མཐའ་མའི་འབད་བརྩོན།",
   "versusTextPrecisionAttempt": "དཔའ་བཅམ།",
-  "versusTextFashionShow": "ཀེཊ་ཝལཀ་དམག་འཁྲུག",
-  "versusTextFashionShowInfo": "ཁྱོད་ཀྱི་རྒྱུག་ལམ་ངོ་མ་ཤོས་འདི་ སྐོར་རྒྱབ་འབད། ཁྱོད་རེ་རེ་ལུ་སྐར་ཆ་20 ཚུན་ཡོད། སྡེ་ཚན་གྱིས་ ཀེཊ་ཝལ་དྲག་ཤོས་ལུ་ ཚོགས་རྒྱན་བཙུགསཔ་ཨིན།",
-  "versusTextSquatDuel": "མགུ་ཏོ་བརྐྱངས་པའི་དམག་འཁྲུག",
-  "versusTextSquatDuelInfo": "གཉིས་ཆ་ར་གིས་ སྐར་ཆ་20 ནང་ ཚད་འཛིན་འབད་བའི་ མགུ་ཏོ་ག་དེ་མང་མང་བཟོཝ་ཨིན། ལེགས་ཤོམ་སྦེ་མཇུག་བསྡུ་ཡོད་པའི་ squats ཚུ་རྐྱངམ་ཅིག་རྩིས་རྐྱབ། ཨང་གྲངས་མཐོ་དྲགས་འདི་གིས་རྒྱལ་ཁ་ཐོབ་ཨིན། ན་ཟུག་འབྱུང་པ་ཅིན་བཀག་དགོ།",
+  "versusTextPrecisionInfo": "རྩེད་འགྲན་པ་གཉིས་ཆ་ར་གིས་ རང་སོའི་འགུལ་སྐྱོད་ཀྱི་རྟགས་འདི་ ག་དེ་དྲག་དྲག་སྦེ་ ལྟེ་བ་གི་ཉེ་འདབས་ལུ་ བཀག་བཞགཔ་ཨིན། ཁྱོད་ལུ་ དཔའ་བཅམ་མི་ 3 རེ་དང་ བསྡོམས་སྐར་ཆ་ 15 ཡོདཔ་ཨིན། དཔའ་བཅམ་རེ་རེ་གིས་ སྐུགས་100 ཚུན་ཐོབ་ཨིན། བསྡོམས་རྩིས་མཐོ་ཤོས་རྒྱལ་ཁ་ཐོབ་ཡོདཔ།",
+  "versusTextPrecisionLast": "མཐའ་མའི་འབད་བརྩོན།",
+  "versusTextPrecisionPoints": "སྐར་གྲངས།",
+  "versusTextPrecisionStop": "བཀག!",
+  "versusTextPrecisionTarget": "སྤོ་བཤུད་འབད་མི་རྟགས་འདི་དབུས་ལུ་བཀག།",
   "versusTextPushUpDuel": "འདྲུད་འཐེན།",
   "versusTextPushUpDuelInfo": "གཉིས་ཆ་ར་གིས་ སྐར་ཆ་20 ནང་ ཚད་འཛིན་འབད་ཡོད་པའི་ བསྐུལ་མ་ཚུ་ ག་དེ་དྲག་དྲག་འབདཝ་ཨིན། ལེགས་ཤོམ་སྦེ་མཇུག་བསྡུ་ཡོད་པའི་བསྐྱར་ལོག་ཚུ་རྐྱངམ་ཅིག་རྩིས་རྐྱབ། ཨང་གྲངས་མཐོ་དྲགས་འདི་གིས་རྒྱལ་ཁ་ཐོབ་ཨིན། ན་ཟུག་འབྱུང་པ་ཅིན་བཀག་དགོ།",
-  "versusTextJokeDuel": "ངན་པའི་དགོད་བྲོའི་འགྲན་བསྡུར།",
-  "versusTextJokeDuelInfo": "གད་མོ་མ་གད་པར་ དགོད་བྲོ་ཆོ་མེད་ཚུ་ སྐོར་རྒྱབ་འབད། གད་མོ་ཤོར་མི་རྩེད་འགྲན་པ་འགོ་དང་པ་འདི་ཕམ་འོང་། གལ་སྲིད་ གཉིས་ཆ་ར་གིས་ གད་མོ་མ་ཤོར་པ་ཅིན་ སྡེ་ཚན་གྱིས་ དགོད་བྲོ་ཤོས་འདི་ གདམ་ཁ་རྐྱབ་ཨིན།",
-  "versusTextFlexibilityDuel": "བསྒྱུར་བཅོས་ཅན་གྱི་འཐབ་འཛིང་།",
-  "versusTextFlexibilityDuelInfo": "སྤུས་མོ་ཕྲང་ཏང་ཏ་སྦེ་ལོང་སྟེ་ རྐང་མའི་མཛུབ་མོ་ཚུ་ ལགཔ་བརྐྱབ་ནིའི་དཔའ་བཅམ། སྤུས་མོ་མ་བསྒུར་བར་ཐག་རིང་སར་ལྷོད་མི་རྩེད་འགྲན་པ་གིས་རྒྱལ་ཁ་ཐོབ་ཨིན། བསྣར་ནི་འདི་བཙན་ཤེད་ཀྱིས་མ་འབད།",
-  "versusTextParanormalStoryDuel": "ཆོས་ཉིད་ལས་འདས་པའི་ལོ་རྒྱུས།",
-  "versusTextParanormalStoryDuelInfo": "རྩེད་འགྲན་པ་རེ་རེ་གིས་ ཁོང་རའི་ མ་འདྲཝ་ ཡང་ན་ ཡ་མཚན་ཅན་གྱི་ ལོ་རྒྱུས་ཚུ་ བརྗེ་སོར་འབདཝ་ཨིན། སྡེ་ཚན་གྱིས་ སེམས་ཁར་འབབ་ཚུགས་པའི་ ལོ་རྒྱུས་ལུ་ ཚོགས་རྒྱན་བཙུགསཔ་ཨིན།",
+  "versusTextRockPaper": "རྡོ་དང་ཤོག་བུ་གཅུས་གཟེར་།",
+  "versusTextRockPaperInfo": "གསུམ་ལུ་ གཉིས་ཆ་ར་གིས་ རྡོ་དང་ཤོག་གུ་ ཡང་ན་ གཅུས་གཟེར་ཚུ་སྟོནམ་ཨིན། རྒྱལ་ཁ་གསུམ་ལས་དྲག་ཤོས།",
+  "versusTextSpade": "སྤེ།",
+  "versusTextSquatDuel": "མགུ་ཏོ་བརྐྱངས་པའི་དམག་འཁྲུག",
+  "versusTextSquatDuelInfo": "གཉིས་ཆ་ར་གིས་ སྐར་ཆ་20 ནང་ ཚད་འཛིན་འབད་བའི་ མགུ་ཏོ་ག་དེ་མང་མང་བཟོཝ་ཨིན། ལེགས་ཤོམ་སྦེ་མཇུག་བསྡུ་ཡོད་པའི་ squats ཚུ་རྐྱངམ་ཅིག་རྩིས་རྐྱབ། ཨང་གྲངས་མཐོ་དྲགས་འདི་གིས་རྒྱལ་ཁ་ཐོབ་ཨིན། ན་ཟུག་འབྱུང་པ་ཅིན་བཀག་དགོ།",
+  "versusTextStaring": "སི་ཊར་འགྲན་བསྡུར།",
+  "versusTextStaringInfo": "གཅིག་གིས་གཅིག་གི་མིག་ཏོ་ནང་བལྟ། མིག་བཙུམ་ཡང་ན་གད་མོ་ཤོར་མི་འགོ་དང་པ་འདི་ཕམ་འོང་།",
+  "versusTextStart": "འགོ་བཙུགས།",
+  "versusTextTap": "ཁབ་ཏོ!",
+  "versusTextTapRace": "སི་པྲིན་ཊི་ལུ་ཨེབ་གཏང་།",
+  "versusTextTapRaceInfo": "རྩེད་འགྲན་པ་གཉིས་ཆ་ར་གིས་ སྐར་ཆ་10 གི་རིང་ལུ་ རང་སོའི་ཨེབ་རྟ་འདི་ མགྱོགས་དྲགས་སྦེ་ ཨེབ་གཏང་འབདཝ་ཨིན། སྐུགས་མཐོ་ཤོས་ཐོབ་མི་ལུ་རྒྱལ་ཁ་ཐོབ་ཨིན།",
+  "versusTextThumbWar": "མཐེ་བོང་དམག་འཁྲུག།",
+  "versusTextThumbWarInfo": "ལགཔ་བསྡམ་ཞིནམ་ལས་ སྐར་ཆ་གསུམ་གྱི་རིང་ལུ་ གཞན་མི་རྩེད་འགྲན་པ་གི་མཐེ་བོང་འདི་ བཙུགས་ནིའི་དཔའ་བཅམ།",
+  "versusTextTicTacToe": "ཊིག-ཊེག་ཊོ།",
+  "versusTextTicTacToeInfo": "སྐོར་རྒྱབ་འབད། རྒྱལ་ཁ་ཐོབ་ནིའི་དོན་ལུ་ གྲལ་ཐིག་གསུམ་བཟོ།",
+  "versusTextTrafficLight": "འགྲིམ་འགྲུལ་གློག་སྒྲོན།",
+  "versusTextTrafficLightInfo": "ལྗང་ཁུ་ལུ་སྒུག་ཞིནམ་ལས་ ཁྱོད་རའི་ཨེབ་རྟ་འདི་ཨེབ། དམརཔོ་སྦེ་ཡོད་པའི་སྐབས་ལུ་ ཨེབ་གཏང་འབད་ནི་འདི་ འགོ་བཙུགས་རྫུན་མ་ཨིནམ་དང་ གྱོང་རྒུད་ཕོགཔ་ཨིན། ལན་ལོག་མགྱོགས་ཤོས་འདི་གིས་རྒྱལ་ཁ་ཐོབ་ཨིན།",
+  "versusTextTurn": "བསྒྱིར།",
   "versusTextTwerkDuel": "ཊི་ཝརཀ་ཌུའེལ།",
   "versusTextTwerkDuelInfo": "རྩེད་འགྲན་པ་གཉིས་ཆ་ར་གིས་ ཊཝརཀ་ཞབས་ཁྲ་ཐུང་ཀུ་ཅིག་རྐྱབ་ཨིན། སྡེ་ཚན་གྱིས་ འཁྲབ་སྟོན་ངོ་མ་ཤོས་ལུ་ ཚོགས་རྒྱན་བཙུགསཔ་ཨིན། འཛུལ་ཞུགས་འབད་ནི་འདི་གདམ་ཁ་ཅན་ཨིན།",
-  "versusTextObjectFlirtDuel": "དངོས་པོའི་མཛེས་སྡུག་འཐབ་འཛིང་།",
-  "versusTextObjectFlirtDuelInfo": "རྩེད་འགྲན་པ་རེ་རེ་གིས་ གློག་མེ་དང་ ཡང་ན་ བཀབ་སྟེགས་བཟུམ་གྱི་ སྲོག་མེད་པའི་དངོས་པོ་ཚུ་ལུ་ རྩེདམོ་དང་ གསར་གཏོད་ཀྱི་ བསྟོད་པ་རྐྱབ་ཨིན། སྡེ་ཚན་གྱིས་ དགོད་བྲོ་ཅན་གྱི་འཁྲབ་སྟོན་ལུ་ ཚོགས་རྒྱན་བཙུགསཔ་ཨིན།",
-  "versusTextFloorRaceDuel": "ས་གཞིའི་འགྲན་བསྡུར།",
-  "versusTextFloorRaceDuelInfo": "གསལ་ཏོག་ཏོ་དང་ཉེན་སྲུང་ཡོད་པའི་ས་ཁར་ གཉིས་ཆ་ར་ རྐངམ་གཅིག་ཁར་ ལགཔ་གཅིག་ཁར་ གཟུགས་ཀྱི་ མཐའ་མར་ ཉལ་དགོ། ལངས་མ་དགོ་པར་ ཉེ་འདབས་ལུ་ མོས་མཐུན་འབད་ཡོད་པའི་ མཇུག་བསྡུ་ཐིག་ལུ་ འགྲན་བསྡུར་འབད། བདེ་ཏོག་ཏོ་མེད་པ་ཅིན་ བཀག།",
-  "versusTextTeamsRepresentative": "སྡེ་ཚན་རེ་རེ་གིས་ **** ནང་འགྲན་བསྡུར་འབད་ནིའི་དོན་ལུ་ ངོ་ཚབ་གདམ་ཁ་རྐྱབ་ཨིན།",
-  "versusTextTeamsSelectRepresentative": "སྡེ་ཚན་རེ་རེ་ལས་ ངོ་ཚབ་རེ་གདམ་ཁ་རྐྱབས།",
+  "versusTextVersus": "གདོང་ལེན།",
   "versusTextVs": "VS",
-  "impostorTextRegular": "རྒྱུན་སྲིང་།",
-  "impostorTextUndercover": "གསང་བའི་འོག་ལུ།",
-  "impostorTextImpostor": "རྫུས་མ་བཟོ་མི།",
-  "impostorTextSetUpGame": "རྩེདམོ་གཞི་སྒྲིག་འབད།",
-  "impostorTextPlayerCount": "{count} རྩེད་མཁན།",
-  "impostorTextRoleLimits": "Impostors: དམ་དམ་སྦེ་ཕྱེད་ཀ་ལས་ཉུང་བ། མགོ་སྐོར་རྐྱབ་མི་དང་ གསང་བའི་ཐོག་ལས་ མཉམ་སྡེབ་འབད་བ་ཅིན་ མང་ཤོས་ཅིག་རང་ རྩེད་འགྲན་པ་ཕྱེད་ཀ་ཨིན།",
-  "impostorTextAtLeastThree": "ཉུང་མཐར་ཡང་རྩེད་འགྲན་པ་ 3 དགོས།",
-  "impostorTextImpostorCounter": "Imposters (མིང་ཚིག་མེད།)",
-  "impostorTextUndercoverCounter": "Undercover ༼མིང་ཚིག་འདྲ་བ།༽",
-  "impostorTextUndercoverInfo": "གསང་བའི་རྩེད་འགྲན་པ་གིས་ མིང་ཚིག་སོ་སོ་ཅིག་མཐོངམ་ལས་ ཁོང་རའི་འགན་ཁུར་འདི་ མི་ཤེས།",
-  "impostorTextKeyWords": "གནད་འགག་ཚིག།",
-  "impostorTextKeyWordsInfo": "དུས་རྒྱུན་གྱི་ཞི་བའི་མི་སེར་གཉིས་རེ་ལུ་ མཐོ་ཤོས་མིང་ཚིག་གཅིག་ (གསུམ་ཚུན་)། ཚིག་ཚུ་བཀྲམ་སྤེལ་འབད་ཡོདཔ་ཨིན་: རྩེད་འགྲན་པ་རེ་ལུ་ ཤོག་བྱང་གཅིག་རྐྱངམ་ཅིག་ཐོབ་ཨིན།",
-  "impostorTextSecretVoting": "གསང་བའི་འོས་བསྡུ།",
-  "impostorTextSecretVotingInfo": "རྩེད་འགྲན་པ་རེ་རེ་གིས་ སྒེར་གྱི་ཚོགས་རྒྱན་བཙུགས།",
-  "impostorTextMultipleRounds": "འོས་ཤོག་སྐོར་རིམ་མང་པོ།",
-  "impostorTextMultipleRoundsInfo": "མགོ་སྐོར་རྐྱབ་མི་ཚུ་ཆ་མཉམ་མ་ཐོབ་ཚུན་ཚོད་ ཡང་ན་ ལྷག་ལུས་རྩེད་འགྲན་པ་གཞན་ཚུ་གི་གྱངས་ཁ་འདྲ་མཉམ་བཟོ་ཚུན་ཚོད་ བསྐྱར་ལོག་འབད།",
-  "impostorTextStartGame": "རྩེདམོ་འགོ་བཙུགས།",
-  "impostorTextBeginDiscussion": "གྲོས་བསྡུར་འགོ་བཙུགས།",
-  "impostorTextNextPlayer": "ཤུལ་མམ་གྱི་རྩེད་འགྲན་པ།",
-  "impostorTextPassTo": "ལུ་སྤྲོད།",
-  "impostorTextSecretCard": "ཁྱོད་ཀྱི་གསང་བའི་ཤོག་བྱང་།",
-  "impostorTextHideCard": "ཤོག་བྱང་སྦ།",
-  "impostorTextRevealCard": "ཤོག་བྱང་གསལ་སྟོན་འབད།",
-  "impostorTextImpostorCard": "ཁྱོད་ནི་མགོ་སྐོར་གཏོང་མཁན་ཨིན། ནང་ལུ་སླ་བསྲེ།",
-  "impostorTextRoundNumber": "སྐོར་ཐེངས་ {round}།",
-  "impostorTextTimeToGiveClues": "ལམ་སྟོན་བྱིན་པའི་དུས་ཚོད།",
-  "impostorTextFirstToSpeak": "དང་པ་སླབ་ནི།",
-  "impostorTextDescribeWords": "ཚིག་ཚུ་ཐད་ཀར་དུ་མ་སླབ་པར་འགྲེལ་བཤད་རྐྱབ། སུ་གིས་རྫུས་མ་བཟོ་དོ་ཡོདཔ་ཨིན་ན་ ཤེས་དགོ།",
-  "impostorTextStartSecretVoting": "གསང་བའི་ཚོགས་རྒྱན་འགོ་བཙུགས།",
-  "impostorTextManualVotingInfo": "ཚོགས་རྒྱན་ག་དེ་སྦེ་བཙུགས་ནི་ཨིན་ན་ རང་གིས་ཐག་བཅད་དགོ། མཉེན་ཆས་འདི་གིས་ ཚོགས་རྒྱན་དེ་ཚུ་ བསྡུ་མི་བཏུབ།",
-  "impostorTextFinishRevealRoles": "འགན་ཁུར་མཇུག་བསྡུ་ནི་དང་གསལ་སྟོན་འབད་ནི།",
-  "impostorTextPassVoter": "ཐབས་འཕྲུལ་འདི་ཚོགས་རྒྱན་བཙུགས་མི་ལུ་སྤྲོད་དགོ། གཞན་གྱིས་གདམ་ཁ་འདི་མཐོང་མི་དགོ།",
-  "impostorTextShowCandidates": "འདེམས་ངོ་ཚུ་སྟོན།",
-  "impostorTextChooseElimination": "ག་ལུ་རྩ་མེད་གཏང་ནི་ཨིན་ན་ གདམ་ཁ་རྐྱབ། ཁྱོད་རང་གིས་ཚོགས་རྒྱན་བཙུགས་མི་ཆོག།",
-  "impostorTextConfirmVote": "ཚོགས་རྒྱན་གཏན་འཁེལ།",
-  "impostorTextVotingResults": "ཚོགས་རྒྱན་གྱི་གྲུབ་འབྲས།",
-  "impostorTextVotesCount": "{count}།",
-  "impostorTextVotingTie": "Tie: མི་གཅིག་ཡང་རྩ་མེད་བཏང་མེད།",
-  "impostorTextEliminatedPlayer": "རྩ་མེད་བཏང་ཡོད་པའི་རྩེད་འགྲན་པ།",
-  "impostorTextRoleValue": "འགན་འཁུར་: {role}",
-  "impostorTextVoteAgain": "ཚོགས་རྒྱན་བསྐྱར་དུ་བཙུགས།",
-  "impostorTextNextRound": "སྐོར་ཐེངས་རྗེས་མ།",
-  "impostorTextSeeFinalResult": "མཐའ་མའི་གྲུབ་འབྲས་བལྟ།",
-  "impostorTextAllImpostorsFound": "མགོ་སྐོར་གཏོང་བ་ཆ་མཉམ་མཐོང་ཡོད།",
-  "impostorTextImpostorsWin": "རྫུས་མ་བཟོ་མི་ཚུ་གིས་ ལྷག་ལུས་རྩེད་འགྲན་པ་ཚུ་དང་འདྲ་མཉམ་ཡང་ན་ མངམ་སྦེ་བཟོཝ་ཨིན།",
-  "impostorTextVotingComplete": "ཚོགས་རྒྱན་བཙུགས་ཚར་ཡོདཔ།",
-  "impostorTextGameOver": "རྩེདམོ་མཇུག་བསྡུ་ཡོདཔ།",
-  "impostorTextEveryonesRoles": "མི་རེ་རེའི་འགན་འཁྲི།",
-  "impostorTextNewGame": "རྩེདམོ་གསརཔ།",
-  "impostorTextStartError": "རྩེདམོ་འགོ་བཙུགས་མ་ཚུགས། སྒྲིག་སྟངས་ཚུ་ཞིབ་དཔྱད་འབད།",
-  "gameImpostor": "རྫུས་མ་བཟོ་མི།",
-  "@impostorTextPlayerCount": {
+  "versusTextWanted": "འཚོལ་ཡོདཔ།",
+  "versusTextWantedFind": "འཚོལ།",
+  "versusTextWantedInfo": "ཁྱོད་རའི་ས་སྒོ་ནང་ སྤོ་བཤུད་འབད་མི་གཟུགས་བརྙན་35 གི་བར་ན་ མཐུན་སྒྲིག་འབད་མི་ངོས་དཔར་3 འཚོལ། དང་པ་ རྒྱལ་ཁ་ 3 ཆ་མཉམ་འཚོལ་དགོ། སྐར་ཆ་ 20 གི་ཤུལ་ལས་ སྐུགས་མཐོ་ཤོས་ཐོབ་མི་འདི་གིས་ རྒྱལ་ཁ་ཐོབ་ཨིན། སྐུགས་འདྲ་མཉམ་འདི་ འདྲ་མཉམ་ཨིན།",
+  "versusTextWins": "རྒྱལ་ཁ་ཐོབ།",
+  "volumeTooltip": "སྐད་ཤུགས།",
+  "wait": "བསྒུག...",
+  "webLoadGamesFailed": "རྩེདམོ་ཚུ་མངོན་གསལ་འབད་མ་ཚུགས། ཁྱོད་ཀྱི་མཐུད་ལམ་ཞིབ་དཔྱད་འབད།",
+  "whatDoYouPreferUpper": "ཁྱོད་ཀྱིས་ག་ཅི་གདམ?",
+  "winsHidalgosToDistribute": "{count, plural, =1{བྱིན་ནིའི་ཕོརཔ་1 ཐོབ} other{བྱིན་ནིའི་ཕོརཔ་{count} ཐོབ}}",
+  "@winsHidalgosToDistribute": {
     "placeholders": {
       "count": {
         "type": "int"
       }
     }
   },
-  "@impostorTextRoundNumber": {
-    "placeholders": {
-      "round": {
-        "type": "int"
-      }
-    }
-  },
-  "@impostorTextVotesCount": {
+  "winsSipsToDistribute": "{count, plural, =1{བྱིན་ནིའི་ཁམ་1 ཐོབ} other{བྱིན་ནིའི་ཁམ་{count} ཐོབ}}",
+  "@winsSipsToDistribute": {
     "placeholders": {
       "count": {
         "type": "int"
       }
     }
   },
-  "@impostorTextRoleValue": {
-    "placeholders": {
-      "role": {
-        "type": "String"
-      }
-    }
-  },
-  "equiposMode": "སྡེ་ཚན",
-  "impostorTextHideBeforePass": "ཐབས་འཕྲུལ་འདི་མ་སྤྲོད་པའི་ཧེ་མ་ ཤོག་བྱང་འདི་སྦ་བཞག།",
-  "impostorTextTapCardPrivately": "སྒེར་གྱི་ཐོག་ལས་གསལ་སྟོན་འབད་ནི་ལུ་ ཤོག་བྱང་འདི་ཨེབ་གཏང་།",
-  "impostorTextTapToReveal": "གསལ་སྟོན་འབད་ནི་ལུ་ཨེབ་གཏང་།",
-  "supportLicenses": "Wombo Combo གི་སྐོར།",
-  "frikiQuestionPenalty": "མ་དྲན་པའམ་ལོག་སླབ་མི་གིས་རང་གི་འཐུང་ཆས་ཚར་རྫོགས་འཐུང།",
-  "drinkingRules": "ཆང་འཐུང་ནིའི་ལམ་ལུགས།",
-  "losingTeamDrinks": "ཕམ་མི་སྡེ་ཚན་གྱིས་འཐུང་ནི།"
+  "yoNuncaUpper": "ང་གིས་ནམ་ཡང་..."
 }

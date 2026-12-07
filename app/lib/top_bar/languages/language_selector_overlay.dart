@@ -27,7 +27,7 @@ class LanguageSelectorOverlay extends StatefulWidget {
 }
 
 class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
-  Color get _accent => AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFF29B6F6);
+  Color get _accent => AppEventPalette.overlayAccent(context);
   static const Color _localeOptionBackground = Color(0xFF1B002B);
 
   final _searchFocus = FocusNode();
@@ -140,7 +140,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
                 children: [
                   _buildHeader(context, languages),
                   Padding(padding: const EdgeInsets.fromLTRB(16, 0, 16, 14), child: _buildSearchField(context)),
-                  Container(height: 1, color: Colors.white.withValues(alpha: 0.10)),
+                  Container(height: 1, color: AppEventPalette.uiWhite.withValues(alpha: 0.10)),
                   Expanded(
                     child: languages == null ? Center(
                       child: CircularProgressIndicator(color: _accent, strokeWidth: 2.5)
@@ -178,7 +178,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
       ),
       child: Row(
         children: [
-          Icon(Icons.public, size: LayoutMetrics.icon(context, 20), color: AppEventPalette.isSeasonal ? _accent : Colors.white),
+          Icon(Icons.public, size: LayoutMetrics.icon(context, 20), color: AppEventPalette.isSeasonal ? _accent : AppEventPalette.uiWhite),
           const SizedBox(width: 8),
           Expanded(
             child: Text(
@@ -198,7 +198,8 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
               AppAudioController.instance.playTick();
               Navigator.of(context).pop();
             },
-            icon: Icon(Icons.close, color: AppEventPalette.isSeasonal ? _accent : Colors.white70, size: LayoutMetrics.icon(context, 24)),
+            icon: Icon(Icons.close, color: AppEventPalette.isSeasonal ? _accent
+              : AppEventPalette.neutralInk(Colors.white70), size: LayoutMetrics.icon(context, 24)),
             splashRadius: 20,
             tooltip: MaterialLocalizations.of(context).closeButtonTooltip
           )
@@ -219,26 +220,27 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
         hintText: MaterialLocalizations.of(context).searchFieldLabel,
         hintStyle: TextStyle(color: AppEventPalette.lightTextColor(Colors.white54)),
         prefixIcon: Center(widthFactor: 1, heightFactor: 1, child: EasterReplacement(1, size: LayoutMetrics.icon(context, 21),
-          onTap: () => _searchFocus.requestFocus(), original: Icon(Icons.search, color: Colors.white54, size: LayoutMetrics.icon(context, 21)))),
+          onTap: () => _searchFocus.requestFocus(), original: Icon(Icons.search,
+            color: AppEventPalette.neutralInk(Colors.white54), size: LayoutMetrics.icon(context, 21)))),
         suffixIcon: _query.isEmpty ? null : IconButton(
           onPressed: () {
             AppAudioController.instance.playTick();
             _searchController.clear();
             setState(() => _query = '');
           },
-          icon: Icon(Icons.clear, color: Colors.white54, size: LayoutMetrics.icon(context, 19))
+          icon: Icon(Icons.clear, color: AppEventPalette.neutralInk(Colors.white54), size: LayoutMetrics.icon(context, 19))
         ),
         filled: true,
         fillColor: Colors.white.withValues(alpha: 0.07),
         contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(13),
-          borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.12))
+          borderSide: BorderSide(color: LightButtonTone.darkActive ? AppEventPalette.darkInk : AppEventPalette.neutralInk(Colors.white12))
         ),
         focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(13), borderSide: BorderSide(color: _accent, width: 1.2)),
         disabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(13),
-          borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.08))
+          borderSide: BorderSide(color: AppEventPalette.uiWhite.withValues(alpha: 0.08))
         )
       ),
       onChanged: (value) {
@@ -251,7 +253,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
     final visible = languages.where(_matchesLanguage).toList(growable: false);
 
     if (visible.isEmpty) {
-      return Center(child: Icon(Icons.search_off, size: LayoutMetrics.icon(context, 34), color: Colors.white38));
+      return Center(child: Icon(Icons.search_off, size: LayoutMetrics.icon(context, 34), color: AppEventPalette.neutralInk(Colors.white38)));
     }
 
     return ListView.builder(
@@ -373,7 +375,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
                       localeTag: option.tag,
                       base: TextStyle(
                         color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen
-                          : (active ? AppEventPalette.textOnInset(Colors.white) : Colors.white60),
+                          : (active ? AppEventPalette.textOnInset(Colors.white) : AppEventPalette.lightTextColor(Colors.white60)),
                         fontSize: LayoutMetrics.font(context, 14),
                         fontWeight: active ? FontWeight.w600 : FontWeight.w400
                       )

@@ -35,4 +35,18 @@ void main() {
     expect(find.text('Origin'), findsOneWidget);
     expect(find.text('Destination'), findsNothing);
   });
+
+  testWidgets('menu route respects reduced motion in the current viewport', (tester) async {
+    late BuildContext context;
+    await tester.pumpWidget(MaterialApp(home: MediaQuery(
+      data: const MediaQueryData(disableAnimations: true),
+      child: Builder(builder: (ctx) {
+        context = ctx;
+        return const SizedBox.shrink();
+      })
+    )));
+    final route = gameScreenRoute((_) => const SizedBox.shrink(), context: context);
+    expect(route.transitionDuration, Duration.zero);
+    expect(route.reverseTransitionDuration, Duration.zero);
+  });
 }

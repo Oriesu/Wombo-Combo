@@ -1,156 +1,142 @@
 {
   "@@locale": "shn",
-  "enterName": "ၶႅၼ်းတေႃႈသႂ်ႇၸိုဝ်ႈ",
-  "duplicateName": "ၸိုဝ်ႈၼႆႉမီးယဝ်ႉ",
-  "nameTooLong": "ၸိုဝ်ႈတေဢမ်ႇလႆႈယၢဝ်းလိူဝ် 15 တူဝ်",
-  "gameYoNunca": "ၵဝ်ၶႃႈဢမ်ႇယၢမ်ႈ...",
-  "gameMostLikely": "ၽႂ်တေမီးတိုဝ်ႉတၢင်းလိူဝ်သေပိူၼ်ႈ...?",
-  "gameTerribleDecisions": "ၵၢၼ်တႅပ်းတတ်းႁၢႆႉ",
-  "gameHorseRace": "ပၢင်ၶႄႉမႃႉ",
-  "gameTruthDare": "တႄႉတႄႉ ဢမ်ႇၼၼ် တႃႉတၢႆ",
-  "game321Drink": "3, 2, 1...!",
-  "gameDrinkRoulette": "ရူဝ်ႇလႅတ်ႉသူပ်း",
-  "adultWarning": "ဢႅပ်ႉၼႆႉမီးလွင်ႈၽူႈယႂ်ႇလႄႈလွင်ႈလဝ်ႈ။ မၼ်းပဵၼ်တွၼ်ႈတႃႇၽူႈယႂ်ႇၵူၺ်း",
-  "addNamesHint": "ထႅမ်ၸိုဝ်ႈ",
+  "achievementDescription_christmas_list_switch": "ၼႂ်းၶရိတ်ႉသမၢတ်ႉ ၶၢႆႉၽူႈလဵၼ်ႈၵေႃႉၼိုင်ႈ ၼႂ်းသဵၼ်ႈမၢႆလုၵ်ႈဢွၼ်ႇလီ လႄႈလုၵ်ႈဢွၼ်ႇဢမ်ႇထွမ်ႇၵႂၢမ်းၶွင် Santa။",
+  "achievementDescription_countdown_100": "ႁႃႁၼ် 100 ၶေႃႈ ဢၼ်ၼပ်ႉၶိုၼ်း။",
+  "achievementDescription_countdown_300": "ႁႃႁၼ် 300 ၶေႃႈၼပ်ႉၶိုၼ်း။",
+  "achievementDescription_countdown_all": "ၶူၼ်ႉႁႃ ၶေႃႈသင်ႇ ၼပ်ႉၶိုၼ်းၵူႈဢၼ်။",
+  "achievementDescription_daredevil_100": "ၶူၼ်ႉႁႃ 100 ႁတ်းႁၢၼ်။",
+  "achievementDescription_daredevil_all": "ၶူၼ်ႉႁႃၵူႈ dare ။",
+  "achievementDescription_easter_eggs": "ႁႃႁၼ်ၶႆႇ Easter ဢၼ်သိူင်ႇဝႆႉ ၸဵတ်းၼူၺ်ႇတင်းမူတ်း။",
+  "achievementDescription_filthy_rich": "မီးၶႅတ်ႉၶူင်း 1,000 တီႈၼိုင်ႈၵမ်း။",
+  "achievementDescription_generic_321_played": "လဵၼ်ႈ 3, 2, 1...!။",
+  "achievementDescription_generic_all_played": "ၸၢမ်းလဵၼ်ႈ ၾၢင်ႁၢင်ႈ လဵၼ်ႈ တင်းမူတ်း။",
+  "achievementDescription_generic_impostor_played": "လဵၼ်ႈၽူႈယွၵ်ႇလႅၼ် ၼိုင်ႈပွၵ်ႈ။",
+  "achievementDescription_generic_most_likely_played": "လဵၼ်ႈၼမ်သေပိူၼ်ႈ။",
+  "achievementDescription_generic_never_played": "Play ဢမ်ႇတွၼ်ႉမီးၵဝ်ယၢမ်ႈ။",
+  "achievementDescription_generic_teams_played": "လဵၼ်ႈၸုမ်းၶဵင်ႇတႃႉ။",
+  "achievementDescription_generic_terrible_played": "လဵၼ်ႈတႅပ်းတတ်း ဢၼ်လီၵူဝ်။",
+  "achievementDescription_generic_truth_dare_played": "လဵၼ်ႈ လွင်ႈမၢၼ်ႇမႅၼ်ႈ ဢမ်ႇၼၼ် ႁတ်းႁၢၼ်။",
+  "achievementDescription_generic_versus_played": "လဵၼ်ႈ Versus ၼိုင်ႈပွၵ်ႈ။",
+  "achievementDescription_halloween_jokers": "ႁႃႁၼ်ၸူဝ်ႇၵႃႇ Halloween သီႇဝႂ်တင်းမူတ်း ၼႂ်းၵွင်ၶႅပ်းသွင်ၵွင်။",
+  "achievementDescription_horse_race_four_suits": "ဢွင်ႇပေႉ တင်းသိူဝ်ႈ 4 ဢၼ်ၼၼ်ႉ ၼိုင်ႈဢၼ်။",
+  "achievementDescription_horse_race_played": "တႄႇပၢင်ၶႄႉၶဵင်ႇမႃႉ။",
+  "achievementDescription_impostor_100": "ႁႃႁၼ်ၶေႃႈၵႂၢမ်းၽူႈလဵၼ်ႈယူဝ်းယူဝ်း 100 ဢၼ် ဢမ်ႇမိူၼ်ၵၼ် ၼႂ်းၽူႈယွၵ်ႇလႅၼ်။",
+  "achievementDescription_impostor_all": "ႁႃႁၼ်ၶေႃႈၵႂၢမ်းၽူႈလဵၼ်ႈယူဝ်းယူဝ်းတင်းမူတ်း ၼႂ်းၽူႈယွၵ်ႇလႅၼ်။",
+  "achievementDescription_impostor_role_master": "ၼႂ်းၽူႈယွၵ်ႇလႅၼ် ၸႂ်ႉၽူႈလဵၼ်ႈၵေႃႉလဵဝ် ဢွင်ႇပေႉပဵၼ်ၽူႈလဵၼ်ႈယူဝ်းယူဝ်း၊ ၽူႈယွၵ်ႇလႅၼ် လႄႈၽူႈလဵၼ်ႈလပ်ႉလွင်း။",
+  "achievementDescription_minigame_explorer": "လဵၼ်ႈဂိမ်းလဵၵ်ႉတင်း 13 ဢၼ် ၼႂ်းတီႈႁူမ်ႈဂိမ်းလဵၵ်ႉ။",
+  "achievementDescription_most_likely_legend": "ၶူၼ်ႉႁႃ ၶေႃႈသင်ႇ ၽႂ်တေမီးတိုဝ်ႉတၢင်းလိူဝ်သေပိူၼ်ႈ...? ၵူႈဢၼ်။",
+  "achievementDescription_never_100": "ၶူၼ်ႉႁႃ 100 ဢမ်ႇတွၼ်ႉမီး ၵဝ်ယၢမ်ႈ ၶေႃႈသင်ႇ။",
+  "achievementDescription_never_300": "ၶူၼ်ႉႁႃ 300 ဢမ်ႇတွၼ်ႉမီး ၵဝ်ယၢမ်ႈ ၶေႃႈသင်ႇ။",
+  "achievementDescription_never_500": "ၶူၼ်ႉႁႃ 500 ဢမ်ႇတွၼ်ႉမီး ၵဝ်ယၢမ်ႈ ၶေႃႈသင်ႇ။",
+  "achievementDescription_never_all": "ၶူၼ်ႉႁႃ ၵူႈၶေႃႈ ဢမ်ႇယၢမ်ႈမီးမႃး။",
+  "achievementDescription_roulette_master_of_gambling": "ပေႉ ရူဝ်ႇလီႇ တီႈသုၼ်။",
+  "achievementDescription_roulette_place_your_bets": "လဵၼ်ႈရူဝ်ႇလီႇ ၵမ်းၼိုင်ႈ။",
+  "achievementDescription_team_challenge_champion": "ၶူၼ်ႉႁႃ လွင်ႈၶဵင်ႇတႃႉၸုမ်းၵူႈၸုမ်း။",
+  "achievementDescription_terrible_decisions_expert": "ၶူၼ်ႉႁႃ ၶေႃႈတႅပ်းတတ်း ဢၼ်လီၵူဝ်ၵူႈဢၼ်။",
+  "achievementDescription_truth_seeker": "ၶူၼ်ႉႁႃလွင်ႈမၢၼ်ႇမႅၼ်ႈၵူႈလွင်ႈလွင်ႈ။",
+  "achievementDescription_wombo_combo_bottoms_up": "ၶူၼ်ႉႁႃ ၶေႃႈသင်ႇၵိၼ်ၵူႈဢၼ်။",
+  "achievementDescription_wombo_combo_champion": "ယဝ်ႉတူဝ်ႈ ၵဵမ်း Wombo Combo ဢၼ်ၼိုင်ႈ။",
+  "achievementDescription_wombo_combo_geek": "ၶူၼ်ႉႁႃၶေႃႈထၢမ် geek ၵူႈဢၼ်။",
+  "achievementDescription_wombo_combo_rulebook": "ၶူၼ်ႉႁႃပၵ်းပိူင်ၵူႈဢၼ်။",
+  "achievementEasterEgg": "ၶႆႇ Easter ဢၼ်သိူင်ႇဝႆႉ",
+  "achievementsCount": "{completed} ၶွင် {total} ပိုတ်ႇဝႆႉ",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "ဢမ်ႇၸၢင်ႈ load လွင်ႈၶိုၼ်ႈယႂ်ႇ။",
+  "achievementsLocked": "ပိၵ်ႉဝႆႉ",
+  "achievementsPlayUnavailable": "Google Play Games ဢမ်ႇလႆႈၶႃႈ။ လွင်ႈဢွင်ႇမၢၼ်ၸဝ်ႈၵဝ်ႇ တူၺ်းလႆႈတီႈၼႆႈၶႃႈ။",
+  "achievementsRefreshProgress": "ႁဵတ်းႁႂ်ႈၶိုၼ်ႈယႂ်ႇမႂ်ႇသုင်",
+  "achievementsTitle": "လွင်ႈဢွင်ႇမၢၼ်",
+  "achievementsUnlocked": "ပိုတ်ႇၽုၺ်ႇ",
+  "achievementTitle_christmas_list_switch": "ၶရိတ်ႉသမၢတ်ႉ: လီႁိုဝ်ဢမ်ႇထွမ်ႇၵႂၢမ်း?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: ၽူႈလဵၼ်ႈမႂ်ႇ",
+  "achievementTitle_countdown_300": "3, 2, 1...!: ၽူႈလူင်ႉလႅၼ်ႇ",
+  "achievementTitle_countdown_all": "3, 2, 1...!: ဢပုမ်ႇ",
+  "achievementTitle_daredevil_100": "လွင်ႈမၢၼ်ႇမႅၼ်ႈ ဢမ်ႇၼၼ် လွင်ႈႁတ်းႁၢၼ် : လွင်ႈႁတ်းႁၢၼ်",
+  "achievementTitle_daredevil_all": "လွင်ႈမၢၼ်ႇမႅၼ်ႈ ဢမ်ႇၼၼ် လွင်ႈႁတ်းႁၢၼ် : ႁတ်းႁၢၼ် II",
+  "achievementTitle_easter_eggs": "Easter: ၽူႈၸွၵ်ႈႁႃၶႆႇ",
+  "achievementTitle_filthy_rich": "မီးငိုၼ်းၼမ်တႄႉ",
+  "achievementTitle_generic_321_played": "3, 2, 1...! : တႄႇၼပ်ႉၶိုၼ်း",
+  "achievementTitle_generic_all_played": "ၽူႈလဵပ်ႈႁဵၼ်း လၢႆးပႃႇတီႇ",
+  "achievementTitle_generic_impostor_played": "ၽူႈယွၵ်ႇလႅၼ်: ထုၵ်ႇထၢင်ႇထိူမ်",
+  "achievementTitle_generic_most_likely_played": "ဢၼ်လႅပ်ႈတေပဵၼ်လႆႈၼမ်သုတ်း - လိူၵ်ႈဢွၼ်တၢင်းသုတ်း",
+  "achievementTitle_generic_never_played": "ဢမ်ႇတွၼ်ႉယၢမ်ႈ - ပွၵ်ႈဢွၼ်တၢင်းသုတ်း",
+  "achievementTitle_generic_teams_played": "လွင်ႈၶဵင်ႇတႃႉၸုမ်း - ၽူႈလဵၼ်ႈၸုမ်း",
+  "achievementTitle_generic_terrible_played": "လွင်ႈတႅပ်းတတ်းဢၼ်လီၵူဝ် - လွင်ႈလိူၵ်ႈဢၼ်ယၢပ်ႇ",
+  "achievementTitle_generic_truth_dare_played": "လွင်ႈမၢၼ်ႇမႅၼ်ႈ ဢမ်ႇၼၼ် လွင်ႈႁတ်းႁၢၼ် - လွင်ႈၶၢႆႉတီႈၸဝ်ႈၵဝ်ႇ",
+  "achievementTitle_generic_versus_played": "Versus: ပၢင်ၶႄႉၵၼ်ၵမ်းဢွၼ်တၢင်း",
+  "achievementTitle_halloween_jokers": "ၸူဝ်ႇၵႃႇသီႇဝႂ် ဝၼ်းသုတ်းၵမ်ႇၽႃႇ",
+  "achievementTitle_horse_race_four_suits": "ပၢင်ၶႄႉၶဵင်ႇမႃႉ - သုတ်ႉသီႇသိူဝ်ႈ",
+  "achievementTitle_horse_race_played": "ပၢင်ၶႄႉၶဵင်ႇမႃႉ - သၢႆတႄႇ",
+  "achievementTitle_impostor_100": "ၽူႈယွၵ်ႇလႅၼ်: ၽူႈၵတ်ႉၶႅၼ်ႇယွၵ်ႇလႅၼ်",
+  "achievementTitle_impostor_all": "ၽူႈယွၵ်ႇလႅၼ်: ၽူႈမီးၸိုဝ်ႈသဵင်",
+  "achievementTitle_impostor_role_master": "ၽူႈၵတ်ႉၶႅၼ်ႇၼႃႈတီႈတင်းမူတ်း",
+  "achievementTitle_minigame_explorer": "ၽူႈၸွၵ်ႈႁႃဂိမ်းလဵၵ်ႉ",
+  "achievementTitle_most_likely_legend": "ဢပုမ်ႇဢၼ်လႅပ်ႈတေပဵၼ်လႆႈၼမ်သေပိူၼ်ႈ",
+  "achievementTitle_never_100": "ဢမ်ႇတွၼ်ႉယၢမ်ႈမီးမႃး: ၽူႈလဵၼ်ႈမႂ်ႇ",
+  "achievementTitle_never_300": "ဢမ်ႇတွၼ်ႉမီးမႃးသေပွၵ်ႈ: တႃႇသေႇ",
+  "achievementTitle_never_500": "ဢမ်ႇတွၼ်ႉယၢမ်ႈ - ၽူႈလူင်ႉလႅၼ်ႇ",
+  "achievementTitle_never_all": "ဢမ်ႇတွၼ်ႉမီးၵဝ်ယၢမ်ႈ: ဢပုမ်ႇ",
+  "achievementTitle_roulette_master_of_gambling": "ရူဝ်ႇလႅတ်ႉ - မေႃလဵၼ်ႈၵဵမ်း",
+  "achievementTitle_roulette_place_your_bets": "ရူဝ်ႇလႅတ်ႉ: ဝၢင်းငိုၼ်း",
+  "achievementTitle_team_challenge_champion": "ၸုမ်းၶဵင်ႇတႃႉ ၽူႈၵတ်ႉၶႅၼ်ႇ",
+  "achievementTitle_terrible_decisions_expert": "ၽူႈလူင်ႉလႅၼ်ႇ လွင်ႈတႅပ်းတတ်း ဢၼ်လီၵူဝ်",
+  "achievementTitle_truth_seeker": "လွင်ႈမၢၼ်ႇမႅၼ်ႈ ဢမ်ႇၼၼ် ႁတ်းႁၢၼ် - ၽူႈႁႃလွင်ႈမၢၼ်ႇမႅၼ်ႈ",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: တႂ်ႈၶိုၼ်ႈ",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo ၶျႅမ်ႇပီႇယၼ်ႇ",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo ၵိၵ်ႉ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ပပ်ႉပၵ်းပိူင်",
   "add": "ထႅမ်",
+  "addNamesHint": "ထႅမ်ၸိုဝ်ႈ",
   "addNamesUnlockModes": "ထႅမ်ၽူႈလဵၼ်ႈ တႃႇပိုတ်ႇပိူင်ၵဵမ်း ၶေႃႈတႃႉတၢႆႇ လႄႈ ၶေႃႈထၢမ် ထႅင်ႈ",
-  "discards": "ၶႅပ်းတီႈပွႆႇပႅတ်ႈ",
-  "empty": "ပဝ်ႇ",
-  "placeYourBets": "ဝၢင်းလွင်ႈလွင်ႈမၼ်ႈၸႂ်သူ!",
-  "deck": "ၵွင်ၶႅပ်း",
-  "deckCards": "{count, plural, =0{0 ၶႅပ်း} =1{1 ၶႅပ်း} other{{count} ၶႅပ်း}}",
-  "@deckCards": {
+  "adultWarning": "ဢႅပ်ႉၼႆႉမီးလွင်ႈၽူႈယႂ်ႇလႄႈလွင်ႈလဝ်ႈ။ မၼ်းပဵၼ်တွၼ်ႈတႃႇၽူႈယႂ်ႇၵူၺ်း",
+  "appearanceApply": "ၸႂ်ႉ",
+  "appearanceBlue": "ၼမ်ႉငိုၼ်း",
+  "appearanceButton": "ၼဵၼ် {n}",
+  "@appearanceButton": {
     "placeholders": {
-      "count": {
+      "n": {
         "type": "int"
       }
     }
   },
-  "playAgain": "လဵၼ်ႈထႅင်ႈ",
-  "drawCard": "ယူႇၶႅပ်း",
-  "raceAboutToStart": "ပၢင်ၶႄႉတေတႄႇယဝ်ႉ!",
-  "betOnWinningHorse": "ဝၢင်းမၼ်ႈၸႂ်တီႈမႃႉတီႈသူထၢင်ႇတေဢွင်ႇပေႉ",
-  "startRace": "တႄႇပၢင်ၶႄႉ",
-  "back": "ၶိုၼ်း",
-  "suitOros": "ငိုၼ်းၵွၼ်ႈ",
-  "suitCopas": "ၵွၵ်း",
-  "suitEspadas": "လၢပ်ႇ",
-  "suitBastos": "မႆႉ",
-  "turnOf": "ပွၵ်ႈ:",
-  "drinkForEachMissing": "သူပ်းတွၼ်ႈတႃႇၵူႈလွင်ႈတီႈလုတ်ႈ",
-  "nextPlayer": "ၽူႈလဵၼ်ႈထႅင်ႈ",
-  "thoseWhoDidDrink": "ၽူႈတီႈယၢမ်ႈႁဵတ်းမၼ်း ဢမ်ႇၼၼ် ၽူႈတီႈၶၢမ်ႇႁဵတ်းမၼ်း သူပ်း! 🍻",
-  "yoNuncaUpper": "ၵဝ်ၶႃႈဢမ်ႇယၢမ်ႈ...",
-  "mostLikelyUpper": "ၽႂ်တေမီးတိုဝ်ႉတၢင်းလိူဝ်သေပိူၼ်ႈ...?",
-  "whatDoYouPreferUpper": "သူတေလိုလၢႆးလႂ်?",
-  "choose": "လိူၵ်ႈ:",
-  "truthUpper": "တႄႉတႄႉ",
-  "dareUpper": "တႃႉတၢႆ",
-  "playersLabel": "ၽူႈလဵၼ်ႈ:",
-  "nextChallenge": "တႃႉတၢႆထႅင်ႈ",
-  "viewTeams": "တူၺ်းၸုမ်း",
-  "teams": "ၸုမ်း",
-  "blueTeam": "ၸုမ်းသီၼမ်ႉငိုၼ်း",
-  "redTeam": "ၸုမ်းသီလႅင်",
-  "managePlayers": "ၵုမ်းၵမ်ၽူႈလဵၼ်ႈ",
-  "managePlayersButton": "ၵုမ်းၵမ်ၽူႈလဵၼ်ႈ",
-  "playerNameHint": "ၸိုဝ်ႈၽူႈလဵၼ်ႈ",
-  "currentPlayers": "ၽူႈလဵၼ်ႈယၢမ်းလဵဝ် ({count})",
-  "@currentPlayers": {
+  "appearanceDarkMode": "ပိူင်လပ်းသိင်ႇ",
+  "appearanceEventInterface": "ၼႃႈတႃပၢင်ပွႆး",
+  "appearanceGreen": "ၶဵဝ်",
+  "appearanceInvalidColor": "ဢမ်ႇပၼ်ၸႂ်ႉသီၶၢဝ်လႄႈလမ်။",
+  "appearanceLightColor": "သီၼႃႈတႃၸႅင်ႈလႅင်း",
+  "appearanceNormalOnly": "ၸႂ်ႉတႃႇၼႃႈတႃပိူင်ပဵၼ်ယူႇ; ပၢင်ပွႆးၵဵပ်းသီၶွင်မၼ်းဝႆႉ။",
+  "appearanceRed": "လႅင်",
+  "appearanceTitle": "ၾၢင်ႁၢင်ႈ",
+  "appStartupFailed": "ဢမ်ႇတႄႇလႆႈ Wombo Combo.\n{error}",
+  "@appStartupFailed": {
     "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "changesSavedAutomatically": "လွင်ႈလႅၵ်ႈလၢႆႈတေသိမ်းဢေႃႈတူဝ်ႇမႅတ်ႉ",
-  "playersReady": "{count, plural, =1{ၽူႈလဵၼ်ႈ 1 ၵေႃႉ တႅင်ႈတူဝ်ႈ} other{ၽူႈလဵၼ်ႈ {count} ၵေႃႉ တႅင်ႈတူဝ်ႈ}}",
-  "@playersReady": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "cellRuleTitle": "ၵฎ",
-  "cellChallengeTitle": "တႃႉတၢႆ",
-  "cellGeekQuestionTitle": "ၶေႃႈထၢမ် geek",
-  "everyoneAnswers": "ၵူႈၵေႃႉတွပ်ႇ",
-  "selectedPlayerDrinks": "ၽူႈလဵၼ်ႈတီႈလိူၵ်ႈ သူပ်း",
-  "truthTitle": "တႄႉတႄႉ",
-  "everyoneFinishesDrink": "ၵူႈၵေႃႉသူပ်းၼမ်ႉတူဝ်ၵဝ်ႇႁႂ်ႈသုတ်း!",
-  "drinkTitle": "သူပ်း!",
-  "cheers": "မႂ်ႇသုင် 🍻",
-  "drinkActionTitle": "သူပ်းႁႂ်ႈသုတ်း!",
-  "preferenceTitle": "သူတေလိုလၢႆးလႂ်?",
-  "preferenceExplanation": "ၵူႈၵေႃႉတွပ်ႇ; ၸုမ်းဢေႇသူပ်း",
-  "communistRoundContent": "ပွၵ်ႈၶွမ်ႇမိဝ်ႇၼိတ်ႉ ☭: ပေႃးၽူႈလဵၼ်ႈ 1 ၵေႃႉတေလႆႈသူပ်း ၵူႈၵေႃႉသူပ်း",
-  "communistRoundTitle": "ပွၵ်ႈၶွမ်ႇမိဝ်ႇၼိတ်ႉ!",
-  "everyoneDrinks": "ၵူႈၵေႃႉသူပ်း!",
-  "cellLabel": "ၶွပ်ႇ:",
-  "wait": "ပႂ်ႉ...",
-  "tapDiceToRoll": "ၼဵၵ်း dice\nတႃႇပွႆႇ",
-  "tapAnywhereToContinue": "ၼဵၵ်းတီႈလႂ်ၵေႃႈလႆႈ တႃႇသိုပ်ႇ",
-  "cellNumber": "ၶွပ်ႇ {number}",
-  "@cellNumber": {
-    "placeholders": {
-      "number": {
-        "type": "int"
-      }
-    }
-  },
-  "startTimer": "တႄႇတႆႇမႃႇ",
-  "secondsRemaining": "ဝိၼႃႇတီႇၵိုတ်း",
-  "skipTimer": "ၶၢမ်ႈတႆႇမႃႇ",
-  "timeUp": "ၶၢဝ်းယၢမ်းသုတ်းယဝ်ႉ!",
-  "continueButton": "သိုပ်ႇ",
-  "congratulations": "ယိၼ်းၸူမ်း!",
-  "playerWon": "{player} ပေႉၵဵမ်းယဝ်ႉ",
-  "@playerWon": {
-    "placeholders": {
-      "player": {
+      "error": {
         "type": "String"
       }
     }
   },
-  "thanksForPlaying": "ယိၼ်းၸူမ်းတီႈလဵၼ်ႈ Wombo Combo!",
-  "noBetsYet": "ပႆႇမီးလွင်ႈဝၢင်းမၼ်ႈၸႂ်",
-  "myBets": "လွင်ႈဝၢင်းမၼ်ႈၸႂ်ၶႃႈ:",
-  "rouletteRed": "လႅင်",
-  "rouletteBlack": "လမ်",
-  "rouletteGreen": "ၶဵဝ်",
-  "@rouletteGreen": {
-    "description": "Color verde de la ruleta"
-  },
-  "rouletteEven": "ၵူႈ",
-  "rouletteOdd": "မႄႈ",
-  "rouletteFirstDozen": "12 ၸုမ်း 1",
-  "rouletteSecondDozen": "12 ၸုမ်း 2",
-  "rouletteThirdDozen": "12 ၸုမ်း 3",
-  "rouletteColumnOne": "ထႅဝ် 1",
-  "rouletteColumnTwo": "ထႅဝ် 2",
-  "rouletteColumnThree": "ထႅဝ် 3",
-  "roulettePayoutTwoToOne": "2 တေႃႇ 1",
-  "rouletteRedUpper": "လႅင်",
-  "rouletteBlackUpper": "လမ်",
-  "rouletteEvenUpper": "ၵူႈ",
-  "rouletteOddUpper": "မႄႈ",
-  "sipCount": "{count, plural, =1{1 ဢိုၵ်ႉ} other{{count} ဢိုၵ်ႉ}}",
-  "@sipCount": {
+  "back": "ၶိုၼ်း",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
     "placeholders": {
-      "count": {
-        "type": "int"
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
       }
     }
   },
-  "hidalgoCount": "{count, plural, =1{1 ၵွၵ်း} other{{count} ၵွၵ်း}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
+  "betOnWinningHorse": "ဝၢင်းမၼ်ႈၸႂ်တီႈမႃႉတီႈသူထၢင်ႇတေဢွင်ႇပေႉ",
   "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
   "@betWinDetail": {
     "placeholders": {
@@ -168,19 +154,68 @@
       }
     }
   },
-  "betLossDetail": "{bet}: -{amount}",
-  "@betLossDetail": {
+  "blueTeam": "ၸုမ်းသီၼမ်ႉငိုၼ်း",
+  "boardModeNormal": "ပိူင်ပဵၼ်",
+  "boardModeWithAlcohol": "တင်းလဝ်ႈ",
+  "bugReportAdditionalInfoHint": "မီးသင်ပဵၼ်ၵႂႃႇ? သူၸဝ်ႈမုင်ႈမွင်းဝႃႈတေမီးသင်ပဵၼ်?",
+  "bugReportAdditionalInfoLabel": "ၶေႃႈမုၼ်းထႅမ်",
+  "bugReportCategoryFunctionality": "ၵၢၼ်ႁဵတ်းၵၢၼ်",
+  "bugReportCategoryOther": "တၢင်ႇဢၼ်",
+  "bugReportCategoryTranslation": "ပိၼ်ႇၽႃႇသႃႇ",
+  "bugReportDiagnosticsNote": "ၶေႃႈမုၼ်းတေႊၵၼိၵ်းတီႈၼႃႈၸေႃးယၢမ်းလဵဝ် တေထုၵ်ႇသႂ်ႇၶဝ်ႈႁင်းမၼ်း။ ၸိုဝ်ႈၽူႈလဵၼ်ႈတေဢမ်ႇသႂ်ႇၶဝ်ႈ။",
+  "bugReportSend": "သူင်ႇလၢႆးငၢၼ်း",
+  "bugReportSendFailed": "သူင်ႇလၢႆးငၢၼ်းဢမ်ႇလႆႈ",
+  "bugReportSendFailedCopied": "သူင်ႇဢမ်ႇလႆႈ။ လၢႆးငၢၼ်းထုၵ်ႇၵွပ်ႇဝႆႉတီႈ clipboard။",
+  "bugReportSending": "တိုၵ်ႉသူင်ႇ…",
+  "bugReportSent": "သူင်ႇလၢႆးငၢၼ်းယဝ်ႉတူဝ်ႈလီ",
+  "bugReportTitle": "လၢႆးငၢၼ်းၶေႃႈၽိတ်းပိူင်ႈ",
+  "bugReportTypeLabel": "ၸိူဝ်းၶေႃႈၽိတ်းပိူင်ႈ",
+  "cellChallengeTitle": "တႃႉတၢႆ",
+  "cellGeekQuestionTitle": "ၶေႃႈထၢမ် geek",
+  "cellLabel": "ၶွပ်ႇ:",
+  "cellNumber": "ၶွပ်ႇ {number}",
+  "@cellNumber": {
     "placeholders": {
-      "bet": {
-        "type": "String"
-      },
-      "amount": {
-        "type": "String"
+      "number": {
+        "type": "int"
       }
     }
   },
-  "winsSipsToDistribute": "{count, plural, =1{ပေႉ 1 ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ} other{ပေႉ {count} ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ}}",
-  "@winsSipsToDistribute": {
+  "cellRuleTitle": "ၵฎ",
+  "changesSavedAutomatically": "လွင်ႈလႅၵ်ႈလၢႆႈတေသိမ်းဢေႃႈတူဝ်ႇမႅတ်ႉ",
+  "cheers": "မႂ်ႇသုင် 🍻",
+  "choose": "လိူၵ်ႈ:",
+  "christmasGoodTeam": "လုၵ်ႈဢွၼ်ႇလီ",
+  "christmasNaughtyTeam": "လုၵ်ႈဢွၼ်ႇဢမ်ႇထွမ်ႇၵႂၢမ်း",
+  "communistRoundContent": "ပွၵ်ႈၶွမ်ႇမိဝ်ႇၼိတ်ႉ ☭: ပေႃးၽူႈလဵၼ်ႈ 1 ၵေႃႉတေလႆႈသူပ်း ၵူႈၵေႃႉသူပ်း",
+  "communistRoundTitle": "ပွၵ်ႈၶွမ်ႇမိဝ်ႇၼိတ်ႉ!",
+  "congratulations": "ယိၼ်းၸူမ်း!",
+  "continueButton": "သိုပ်ႇ",
+  "currentPlayers": "ၽူႈလဵၼ်ႈယၢမ်းလဵဝ် ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "တႃႉတၢႆ",
+  "deck": "ၵွင်ၶႅပ်း",
+  "deckCards": "{count, plural, =0{0 ၶႅပ်း} =1{1 ၶႅပ်း} other{{count} ၶႅပ်း}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "ၶႅပ်းတီႈပွႆႇပႅတ်ႈ",
+  "drawCard": "ယူႇၶႅပ်း",
+  "drinkActionTitle": "သူပ်းႁႂ်ႈသုတ်း!",
+  "drinkForEachMissing": "သူပ်းတွၼ်ႈတႃႇၵူႈလွင်ႈတီႈလုတ်ႈ",
+  "drinkingRules": "ပၵ်းပိူင်လွင်ႈၵိၼ်လဝ်ႈ",
+  "drinksHidalgos": "{count, plural, =1{သူပ်း 1 ၵွၵ်း} other{သူပ်း {count} ၵွၵ်း}}",
+  "@drinksHidalgos": {
     "placeholders": {
       "count": {
         "type": "int"
@@ -195,265 +230,62 @@
       }
     }
   },
-  "winsHidalgosToDistribute": "{count, plural, =1{ပေႉ 1 ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ} other{ပေႉ {count} ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksHidalgos": "{count, plural, =1{သူပ်း 1 ၵွၵ်း} other{သူပ်း {count} ၵွၵ်း}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "noChanges": "ဢမ်ႇမီးလွင်ႈလႅၵ်ႈလၢႆႈ",
+  "drinkTitle": "သူပ်း!",
+  "duplicateName": "ၸိုဝ်ႈၼႆႉမီးယဝ်ႉ",
+  "empty": "ပဝ်ႇ",
+  "enterName": "ၶႅၼ်းတေႃႈသႂ်ႇၸိုဝ်ႈ",
+  "everyoneDrinks": "ၵူႈၵေႃႉသူပ်း!",
+  "everyoneFinishesDrink": "ၵူႈၵေႃႉသူပ်းၼမ်ႉတူဝ်ၵဝ်ႇႁႂ်ႈသုတ်း!",
+  "everyoneWins": "ၵူႈၵေႃႉဢွင်ႇပေႉ!",
   "firstPlayer": "ၽူႈလဵၼ်ႈၵေႃႉဢွၼ်တၢင်း",
-  "previous": "ပူၼ်ႉမႃး",
-  "lastPlayer": "ၽူႈလဵၼ်ႈၵေႃႉလိုၼ်း",
-  "next": "ထႅင်ႈ",
-  "spinRoulette": "ပၼ်ရူဝ်ႇလႅတ်ႉမုၼ်း",
-  "rouletteResult": "ၽွၼ်းရူဝ်ႇလႅတ်ႉ",
-  "rouletteColorResult": "သီ: {color}",
-  "@rouletteColorResult": {
-    "placeholders": {
-      "color": {
-        "type": "String"
-      }
-    }
-  },
-  "tapToSkip": "ၼဵၵ်းတႃႇၶၢမ်ႈ",
-  "homeWidgetFirstLaunch": "ပိုတ်ႇဢႅပ်ႉၼိုင်ႈပွၵ်ႈ တႃႇႁႂ်ႈ widget ႁဵတ်းၵၢၼ်",
-  "bugReportTitle": "လၢႆးငၢၼ်းၶေႃႈၽိတ်းပိူင်ႈ",
-  "bugReportTypeLabel": "ၸိူဝ်းၶေႃႈၽိတ်းပိူင်ႈ",
-  "bugReportCategoryTranslation": "ပိၼ်ႇၽႃႇသႃႇ",
-  "bugReportCategoryFunctionality": "ၵၢၼ်ႁဵတ်းၵၢၼ်",
-  "bugReportCategoryOther": "တၢင်ႇဢၼ်",
-  "bugReportAdditionalInfoLabel": "ၶေႃႈမုၼ်းထႅမ်",
-  "bugReportAdditionalInfoHint": "မီးသင်ပဵၼ်ၵႂႃႇ? သူၸဝ်ႈမုင်ႈမွင်းဝႃႈတေမီးသင်ပဵၼ်?",
-  "bugReportDiagnosticsNote": "ၶေႃႈမုၼ်းတေႊၵၼိၵ်းတီႈၼႃႈၸေႃးယၢမ်းလဵဝ် တေထုၵ်ႇသႂ်ႇၶဝ်ႈႁင်းမၼ်း။ ၸိုဝ်ႈၽူႈလဵၼ်ႈတေဢမ်ႇသႂ်ႇၶဝ်ႈ။",
-  "bugReportSend": "သူင်ႇလၢႆးငၢၼ်း",
-  "bugReportSending": "တိုၵ်ႉသူင်ႇ…",
-  "bugReportSent": "သူင်ႇလၢႆးငၢၼ်းယဝ်ႉတူဝ်ႈလီ",
-  "bugReportSendFailedCopied": "သူင်ႇဢမ်ႇလႆႈ။ လၢႆးငၢၼ်းထုၵ်ႇၵွပ်ႇဝႆႉတီႈ clipboard။",
-  "bugReportSendFailed": "သူင်ႇလၢႆးငၢၼ်းဢမ်ႇလႆႈ",
-  "supportOnlineProjects": "ၸွႆႈႁႂ်ႈၶူင်းၵၢၼ်ၶႃႈယူႇၼိူဝ်ဢွၼ်ႊလၢႆႊလႆႈ!",
-  "supportOtherProjects": "ၶူင်းၵၢၼ်တၢင်ႇဢၼ်",
   "fortuneWheel": "ၵွင်ႇၶွင်ၵၢမ်ႇလီ",
-  "achievementsTitle": "လွင်ႈဢွင်ႇမၢၼ်",
-  "achievementsRefreshProgress": "ႁဵတ်းႁႂ်ႈၶိုၼ်ႈယႂ်ႇမႂ်ႇသုင်",
-  "achievementsLoadError": "ဢမ်ႇၸၢင်ႈ load လွင်ႈၶိုၼ်ႈယႂ်ႇ။",
-  "achievementsCount": "{completed} ၶွင် {total} ပိုတ်ႇဝႆႉ",
-  "achievementsUnlocked": "ပိုတ်ႇၽုၺ်ႇ",
-  "achievementsLocked": "ပိၵ်ႉဝႆႉ",
-  "achievementsPlayUnavailable": "Google Play Games ဢမ်ႇလႆႈၶႃႈ။ လွင်ႈဢွင်ႇမၢၼ်ၸဝ်ႈၵဝ်ႇ တူၺ်းလႆႈတီႈၼႆႈၶႃႈ။",
-  "supportOpenLinkFailed": "ဢမ်ႇၸၢင်ႈပိုတ်ႇလိင်ႉ။",
-  "supportProjectTooltip": "ၵမ်ႉထႅမ်ၶူင်းၵၢၼ်",
-  "privacyOptionsTooltip": "တၢင်းလိူၵ်ႈလွင်ႈသုၼ်ႇတူဝ်",
-  "volumeTooltip": "သဵင်",
+  "frikiQuestionPenalty": "ၽႂ်ဢမ်ႇဝူၼ်ႉဢွၵ်ႇ ဢမ်ႇၼၼ်လၢတ်ႈထပ်း ၵိၼ်ၼႂ်းၵွၵ်းႁႂ်ႈသဵင်ႈ",
+  "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "ၽိတ်းပိူင်ႈ: ဢမ်ႇလႆႈၶပ်ႉၶိုင် Board",
-  "webLoadGamesFailed": "ဢမ်ႇၸၢင်ႈ load ၵဵမ်းလႆႈ။ တူၺ်းလွင်ႈၵပ်းသိုပ်ႇၸဝ်ႈၵဝ်ႇ။",
-  "appStartupFailed": "ဢမ်ႇတႄႇလႆႈ Wombo Combo.\n{error}",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ပပ်ႉပၵ်းပိူင်",
-  "achievementDescription_wombo_combo_rulebook": "ၶူၼ်ႉႁႃပၵ်းပိူင်ၵူႈဢၼ်။",
-  "achievementTitle_team_challenge_champion": "ၸုမ်းၶဵင်ႇတႃႉ ၽူႈၵတ်ႉၶႅၼ်ႇ",
-  "achievementDescription_team_challenge_champion": "ၶူၼ်ႉႁႃ လွင်ႈၶဵင်ႇတႃႉၸုမ်းၵူႈၸုမ်း။",
-  "achievementTitle_terrible_decisions_expert": "ၽူႈလူင်ႉလႅၼ်ႇ လွင်ႈတႅပ်းတတ်း ဢၼ်လီၵူဝ်",
-  "achievementDescription_terrible_decisions_expert": "ၶူၼ်ႉႁႃ ၶေႃႈတႅပ်းတတ်း ဢၼ်လီၵူဝ်ၵူႈဢၼ်။",
-  "achievementTitle_truth_seeker": "လွင်ႈမၢၼ်ႇမႅၼ်ႈ ဢမ်ႇၼၼ် ႁတ်းႁၢၼ် - ၽူႈႁႃလွင်ႈမၢၼ်ႇမႅၼ်ႈ",
-  "achievementDescription_truth_seeker": "ၶူၼ်ႉႁႃလွင်ႈမၢၼ်ႇမႅၼ်ႈၵူႈလွင်ႈလွင်ႈ။",
-  "achievementTitle_wombo_combo_geek": "Wombo Combo ၵိၵ်ႉ",
-  "achievementDescription_wombo_combo_geek": "ၶူၼ်ႉႁႃၶေႃႈထၢမ် geek ၵူႈဢၼ်။",
-  "achievementTitle_most_likely_legend": "ဢပုမ်ႇဢၼ်လႅပ်ႈတေပဵၼ်လႆႈၼမ်သေပိူၼ်ႈ",
-  "achievementDescription_most_likely_legend": "ၶူၼ်ႉႁႃ ၶေႃႈသင်ႇ ၽႂ်တေမီးတိုဝ်ႉတၢင်းလိူဝ်သေပိူၼ်ႈ...? ၵူႈဢၼ်။",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: တႂ်ႈၶိုၼ်ႈ",
-  "achievementDescription_wombo_combo_bottoms_up": "ၶူၼ်ႉႁႃ ၶေႃႈသင်ႇၵိၼ်ၵူႈဢၼ်။",
-  "achievementTitle_wombo_combo_champion": "Wombo Combo ၶျႅမ်ႇပီႇယၼ်ႇ",
-  "achievementDescription_wombo_combo_champion": "ယဝ်ႉတူဝ်ႈ ၵဵမ်း Wombo Combo ဢၼ်ၼိုင်ႈ။",
-  "achievementTitle_roulette_place_your_bets": "ရူဝ်ႇလႅတ်ႉ: ဝၢင်းငိုၼ်း",
-  "achievementDescription_roulette_place_your_bets": "လဵၼ်ႈရူဝ်ႇလီႇ ၵမ်းၼိုင်ႈ။",
-  "achievementTitle_roulette_master_of_gambling": "ရူဝ်ႇလႅတ်ႉ - မေႃလဵၼ်ႈၵဵမ်း",
-  "achievementDescription_roulette_master_of_gambling": "ပေႉ ရူဝ်ႇလီႇ တီႈသုၼ်။",
-  "achievementTitle_daredevil_100": "လွင်ႈမၢၼ်ႇမႅၼ်ႈ ဢမ်ႇၼၼ် လွင်ႈႁတ်းႁၢၼ် : လွင်ႈႁတ်းႁၢၼ်",
-  "achievementDescription_daredevil_100": "ၶူၼ်ႉႁႃ 100 ႁတ်းႁၢၼ်။",
-  "achievementTitle_daredevil_all": "လွင်ႈမၢၼ်ႇမႅၼ်ႈ ဢမ်ႇၼၼ် လွင်ႈႁတ်းႁၢၼ် : ႁတ်းႁၢၼ် II",
-  "achievementDescription_daredevil_all": "ၶူၼ်ႉႁႃၵူႈ dare ။",
-  "achievementTitle_countdown_100": "3, 2, 1...!: ၽူႈလဵၼ်ႈမႂ်ႇ",
-  "achievementDescription_countdown_100": "ႁႃႁၼ် 100 ၶေႃႈ ဢၼ်ၼပ်ႉၶိုၼ်း။",
-  "achievementTitle_countdown_300": "3, 2, 1...!: ၽူႈလူင်ႉလႅၼ်ႇ",
-  "achievementDescription_countdown_300": "ႁႃႁၼ် 300 ၶေႃႈၼပ်ႉၶိုၼ်း။",
-  "achievementTitle_countdown_all": "3, 2, 1...!: ဢပုမ်ႇ",
-  "achievementDescription_countdown_all": "ၶူၼ်ႉႁႃ ၶေႃႈသင်ႇ ၼပ်ႉၶိုၼ်းၵူႈဢၼ်။",
-  "achievementTitle_never_100": "ဢမ်ႇတွၼ်ႉယၢမ်ႈမီးမႃး: ၽူႈလဵၼ်ႈမႂ်ႇ",
-  "achievementDescription_never_100": "ၶူၼ်ႉႁႃ 100 ဢမ်ႇတွၼ်ႉမီး ၵဝ်ယၢမ်ႈ ၶေႃႈသင်ႇ။",
-  "achievementTitle_never_300": "ဢမ်ႇတွၼ်ႉမီးမႃးသေပွၵ်ႈ: တႃႇသေႇ",
-  "achievementDescription_never_300": "ၶူၼ်ႉႁႃ 300 ဢမ်ႇတွၼ်ႉမီး ၵဝ်ယၢမ်ႈ ၶေႃႈသင်ႇ။",
-  "achievementTitle_never_500": "ဢမ်ႇတွၼ်ႉယၢမ်ႈ - ၽူႈလူင်ႉလႅၼ်ႇ",
-  "achievementDescription_never_500": "ၶူၼ်ႉႁႃ 500 ဢမ်ႇတွၼ်ႉမီး ၵဝ်ယၢမ်ႈ ၶေႃႈသင်ႇ။",
-  "achievementTitle_never_all": "ဢမ်ႇတွၼ်ႉမီးၵဝ်ယၢမ်ႈ: ဢပုမ်ႇ",
-  "achievementDescription_never_all": "ၶူၼ်ႉႁႃ ၵူႈၶေႃႈ ဢမ်ႇယၢမ်ႈမီးမႃး။",
-  "achievementTitle_horse_race_played": "ပၢင်ၶႄႉၶဵင်ႇမႃႉ - သၢႆတႄႇ",
-  "achievementDescription_horse_race_played": "တႄႇပၢင်ၶႄႉၶဵင်ႇမႃႉ။",
-  "achievementTitle_horse_race_four_suits": "ပၢင်ၶႄႉၶဵင်ႇမႃႉ - သုတ်ႉသီႇသိူဝ်ႈ",
-  "achievementDescription_horse_race_four_suits": "ဢွင်ႇပေႉ တင်းသိူဝ်ႈ 4 ဢၼ်ၼၼ်ႉ ၼိုင်ႈဢၼ်။",
-  "achievementTitle_generic_never_played": "ဢမ်ႇတွၼ်ႉယၢမ်ႈ - ပွၵ်ႈဢွၼ်တၢင်းသုတ်း",
-  "achievementDescription_generic_never_played": "Play ဢမ်ႇတွၼ်ႉမီးၵဝ်ယၢမ်ႈ။",
-  "achievementTitle_generic_most_likely_played": "ဢၼ်လႅပ်ႈတေပဵၼ်လႆႈၼမ်သုတ်း - လိူၵ်ႈဢွၼ်တၢင်းသုတ်း",
-  "achievementDescription_generic_most_likely_played": "လဵၼ်ႈၼမ်သေပိူၼ်ႈ။",
-  "achievementTitle_generic_terrible_played": "လွင်ႈတႅပ်းတတ်းဢၼ်လီၵူဝ် - လွင်ႈလိူၵ်ႈဢၼ်ယၢပ်ႇ",
-  "achievementDescription_generic_terrible_played": "လဵၼ်ႈတႅပ်းတတ်း ဢၼ်လီၵူဝ်။",
-  "achievementTitle_generic_truth_dare_played": "လွင်ႈမၢၼ်ႇမႅၼ်ႈ ဢမ်ႇၼၼ် လွင်ႈႁတ်းႁၢၼ် - လွင်ႈၶၢႆႉတီႈၸဝ်ႈၵဝ်ႇ",
-  "achievementDescription_generic_truth_dare_played": "လဵၼ်ႈ လွင်ႈမၢၼ်ႇမႅၼ်ႈ ဢမ်ႇၼၼ် ႁတ်းႁၢၼ်။",
-  "achievementTitle_generic_321_played": "3, 2, 1...! : တႄႇၼပ်ႉၶိုၼ်း",
-  "achievementDescription_generic_321_played": "လဵၼ်ႈ 3, 2, 1...!။",
-  "achievementTitle_generic_teams_played": "လွင်ႈၶဵင်ႇတႃႉၸုမ်း - ၽူႈလဵၼ်ႈၸုမ်း",
-  "achievementDescription_generic_teams_played": "လဵၼ်ႈၸုမ်းၶဵင်ႇတႃႉ။",
-  "achievementTitle_generic_all_played": "ၽူႈလဵပ်ႈႁဵၼ်း လၢႆးပႃႇတီႇ",
-  "achievementDescription_generic_all_played": "ၸၢမ်းလဵၼ်ႈ ၾၢင်ႁၢင်ႈ လဵၼ်ႈ တင်းမူတ်း။",
-  "@achievementsCount": {
-    "placeholders": {
-      "completed": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "@appStartupFailed": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
+  "gameDrinkRoulette": "ရူဝ်ႇလႅတ်ႉသူပ်း",
+  "gameHorseRace": "ပၢင်ၶႄႉမႃႉ",
+  "gameImpostor": "ၽူႈယွၵ်ႇလႅၼ်",
+  "gameMostLikely": "ၽႂ်တေမီးတိုဝ်ႉတၢင်းလိူဝ်သေပိူၼ်ႈ...?",
+  "gameTerribleDecisions": "ၵၢၼ်တႅပ်းတတ်းႁၢႆႉ",
+  "gameTruthDare": "တႄႉတႄႉ ဢမ်ႇၼၼ် တႃႉတၢႆ",
   "gameWomboCombo": "Wombo Combo",
-  "versusTextVersus": "တေႃႇၵၼ်",
-  "versusTextStart": "တႄႇ",
-  "versusTextBetPrompt": "ထၢင်ႇဝႃႈၽႂ်တေပေႉ၊ ဝၢင်းငိုၼ်းသူ!",
-  "versusTextTicTacToeInfo": "ဢဝ်ပိၼ်ႇပၢႆႇၵၼ်။ ႁဵတ်းသၢႆသၢမ်သၢႆ ႁႂ်ႈဢွင်ႇပေႉ။",
-  "versusTextCell": "သီႇၸဵင်ႇ",
-  "versusTextEmptyCell": "ဢမ်ႇမီးသင်",
-  "versusTextCard": "ၶႅပ်းဝႂ်",
-  "versusTextFaceDown": "ၼႃႈလူင်း",
-  "versusTextMatched": "ဢၼ်ထုၵ်ႇၵၼ်",
-  "versusTextHeart": "ႁူဝ်ၸႂ်",
-  "versusTextCoin": "ငိုၼ်းၶမ်း",
-  "versusTextDiamond": "ႁိၼ်ၶမ်း",
-  "versusTextClover": "ၶူဝ်ႇလူဝ်ႇ",
-  "versusTextCrown": "ၶုၼ်ႁေႃၶမ်း",
-  "versusTextSpade": "ၶွၼ်ႉ",
-  "versusTextUp": "ၶိုၼ်ႈ",
-  "versusTextDown": "လူင်း",
-  "versusTextPongField": "ၶႅပ်းႁၢင်ႈပွင်ႇ။ ဢဝ်ၽႅၼ်ႇၼိူဝ် ဢမ်ႇၼၼ် ၽႅၼ်ႇတႂ်ႈ လႅၵ်ႈလၢႆႈ ႁႂ်ႈယၢဝ်း။",
-  "versusTextRockPaper": "မၢၵ်ႇႁိၼ် ၸေႈ ၵႅတ်ႉသ်",
-  "versusTextOddsEvens": "ဢွတ်ႉ ဢမ်ႇၼၼ် ဢွတ်ႉ",
-  "versusTextTicTacToe": "တိၵ်ႉတၵ်ႉ",
-  "versusTextPong": "ရႅတ်ႉထရူဝ်ႇပွင်း",
-  "versusTextMemory": "လွင်ႈမၢႆတွင်း",
-  "versusTextThumbWar": "ပၢင်တိုၵ်းၼိဝ်ႉမိုဝ်း",
-  "versusTextStaring": "ပၢင်ၶေႉၶဵင်ႇတူၺ်း",
-  "versusTextHighFive": "ပၢင်တိုၵ်းၶိုၼ်း",
-  "versusTextRockPaperInfo": "တီႈသၢမ်ၼၼ်ႉ တင်းသွင်ၼႄ မၢၵ်ႇႁိၼ် ၸေႈ ဢမ်ႇၼၼ် ၵႅတ်ႉသ်။ ဢၼ်လီသုတ်း ၼႂ်းသၢမ်ဢၼ် ဢွင်ႇပေႉ။",
-  "versusTextOddsEvensInfo": "လိူၵ်ႈဢဝ် odd ဢမ်ႇၼၼ် even ယဝ်ႉ ၼႄၼိဝ်ႉမိုဝ်း 0 တေႃႇထိုင် 5 ၼိဝ်ႉ မိူဝ်ႈလဵဝ်ၵၼ်။ ဢဝ်မႃးႁူမ်ႈၵၼ်သေ ႁႃၽူႈဢွင်ႇပေႉ။",
-  "versusTextThumbWarInfo": "ပိၵ်ႉမိုဝ်းသေ ၶတ်းၸႂ် ပိတ်ႉၼိဝ်ႉမိုဝ်း ၽူႈလဵၼ်ႈတၢင်ႇၵေႃႉ တႃႇၶၢဝ်းတၢင်း သၢမ်ၸူဝ်ႈမူင်း။",
-  "versusTextStaringInfo": "တူၺ်းၼႃႈၵၼ်၊ ၵေႃႉဢၼ်ၸၵ်းတႃ ဢမ်ႇၼၼ် ႁွင်ႉႁႆႈဢွၼ်တၢင်းသုတ်းၼၼ်ႉ သုမ်း။",
-  "versusTextHighFiveInfo": "ယိုတ်ႈမိုဝ်းဢွၵ်ႇ၊ ၶတ်းၸႂ် တဵၵ်းမိုဝ်း ၽူႈလဵၼ်ႈတၢင်ႇၵေႃႉ ၵွၼ်ႇၶဝ်ပႆႇၸၼ်ဢွၵ်ႇ။ လႅၵ်ႈလၢႆႈပုၼ်ႈၽွၼ်း ဝၢႆးသေ ၶတ်းၸႂ်ၵူႈပွၵ်ႈ။",
-  "versusTextTurn": "ပိၼ်ႇ:",
-  "versusTextWins": "ဢွင်ႇပေႉ!",
-  "versusTextDraw": "တႅမ်ႈႁၢင်ႊ!",
-  "versusTextMemoryInfo": "ႁႃၵူႈဢၼ်ထုၵ်ႇၵၼ်။ ပၢင်ၶေႉၶဵင်ႇ ပၼ်ၶၢဝ်းယၢမ်းထႅင်ႈ။",
-  "versusTextPongInfo": "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ ၵုမ်းထိင်း ၽႅၼ်ႇလိၼ် တီႈသုတ်းၾူၼ်းၶဝ်ၼၼ်ႉယဝ်ႉ။ ဢွၼ်တၢင်းသုတ်း တေႃႇထိုင် 3 ဝၢၵ်ႈ ပေႉ။",
-  "versusTextAgain": "လဵၼ်ႈထႅင်ႈ",
-  "versusTextAtLeastTwo": "ဢဝ်ၽူႈလဵၼ်ႈ တီႈဢေႇသုတ်းမၼ်း သွင်ၵေႃႉ မႃးလဵၼ်ႈ Versus ။",
-  "versusTextClose": "ဢိုတ်း",
-  "versusTextLeft": "ၽၢႆႇသၢႆႉ",
-  "versusTextRight": "ၶႂႃ",
-  "versusTextPoker": "5-ဝႂ်ၸၼ်ပဝ်ႇၵႃႇ",
-  "versusTextPokerIntro": "ၽူႈလဵၼ်ႈၼိုင်ႈၵေႃႉ လႆႈဝႂ် 5 ဝႂ်သေ ၸၢင်ႈတႅၼ်းလႆႈ 3 ဝႂ်။ မိုဝ်းဢၼ်လီသုတ်း ဢွင်ႇပေႉ။ ပူၼ်ႉၾူၼ်း ၼႂ်းၵႄႈ ဝၢႆႇ။",
-  "versusTextPokerPass": "သူင်ႇၾူၼ်းပၼ်ၽူႈလဵၼ်ႈဢၼ်မီးၸိုဝ်ႈၼၼ်ႉ။ ၶဝ်ၵူၺ်း ႁႂ်ႈပိုတ်ႇၼႄမိုဝ်းၶဝ်။",
-  "versusTextPokerReveal": "ပိုတ်ႇၼႄၶႅပ်းဝႂ်ၶႃႈ",
-  "versusTextPokerSelection": "လိူၵ်ႈဢဝ် ၶႅပ်းဝႂ် တေႃႇထိုင် သၢမ်ၶႅပ်း တႃႇတေတႅၼ်းတၢင် ဢမ်ႇၼၼ် သိမ်းဝႆႉ ႁႃႈၶႅပ်းၼၼ်ႉ တင်းမူတ်း။",
-  "versusTextPokerDraw": "မၵ်းမၼ်ႈမိုဝ်း",
-  "versusTextCardRank": "ၸၼ်ႉထၢၼ်ႈ",
-  "versusTextAssetError": "ဢမ်ႇၸၢင်ႈဢဝ်ၶႅပ်းႁၢင်ႈၶႅပ်း။",
-  "versusTextWanted": "ႁႃ",
-  "versusTextWantedInfo": "ႁႃတူၺ်း ႁၢင်ႈၽၢင် ဢၼ်ထုၵ်ႇမႅၼ်ႈၵၼ် 3 ဢၼ် ၼႂ်းၵႄႈ ၶႅပ်းႁၢင်ႈ ဢၼ်ၶၢႆႉၵႂႃႇမႃး 35 ဢၼ် ဢၼ်မီးၼႂ်း တူင်ႇဝူင်းတူဝ်ၵဝ်ႇၼၼ်ႉ။ ဢွၼ်တၢင်းသုတ်း တႃႇႁႃ 3 ဢွင်ႇပေႉတင်းမူတ်း။ ဝၢႆးသေ 20 ၸူဝ်ႈမူင်းယဝ်ႉ ဢၼ်လႆႈၶႅပ်းၼမ်လိူဝ်ၼၼ်ႉ ဢွင်ႇပေႉ၊ ၶႅပ်းၵၢင်ၸႂ်ၽဵင်ႇၵၼ် ပဵၼ်ၶႅပ်းၵၢင်ၸႂ်။",
-  "versusTextWantedFind": "ႁႃ",
-  "versusTextWantedItem": "ၶႅပ်းႁၢင်ႈၶၢႆႉ",
-  "versusTextArmWrestle": "ပၢင်လဵၼ်ႈၶႅၼ်",
-  "versusTextArmWrestleInfo": "ဢဝ်ၶွၼ်ႉၸဝ်ႈၵဝ်ႇ တမ်းဝႆႉၼိူဝ်ၽိူၼ်ဢၼ်ၼိမ်သဝ်းသေ ၵမ်ႉမိုဝ်းၵၼ်သေ ၶတ်းၸႂ်ႁႂ်ႈမိုဝ်းၽူႈလဵၼ်ႈထႅင်ႈၵေႃႉၼိုင်ႈ လူင်း။ ပေႃးၸဵပ်းၼႆ ၵိုတ်းပႅတ်ႈၵမ်းလဵဝ်။",
-  "versusTextTapRace": "ၼဵၵ်း sprint",
-  "versusTextTapRaceInfo": "ၽူႈလဵၼ်ႈတင်းသွင်ၵေႃႉ ၼဵၵ်းၼဵၼ်ၽႂ်မၼ်း ႁႂ်ႈဝႆးဝႆး တႃႇၶၢဝ်းတၢင်း 10 ၸူဝ်ႈမူင်း။ ဢၼ်လႆႈၶႅပ်းၼမ်သေပိူၼ်ႈၼၼ်ႉ ဢွင်ႇပေႉ။",
-  "versusTextTap": "ၵွၵ်ႉၼမ်ႉ!",
-  "versusTextTrafficLight": "သၢႆလႅင်းတၢင်း",
-  "versusTextLightWait": "ပႂ်ႉ",
-  "versusTextLightNow": "ၵႂႃႇ!",
-  "versusTextLightPress": "ၵွၵ်ႉၼမ်ႉ!",
-  "versusTextLightFalseStart": "တႄႇၽိတ်း",
-  "versusTextLightNoReaction": "ဢမ်ႇမီးလွင်ႈတုမ်ႉတွပ်ႇသင်",
-  "versusTextLightFinished": "ယဝ်ႉတူဝ်ႈ",
-  "versusTextPerfectTimer": "ၶၢဝ်းယၢမ်းၵိုတ်းဢၼ်တဵမ်ထူၼ်ႈ",
-  "versusTextPerfectTimerInfo": "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ လပ်ႉလွင်းၶတ်းၸႂ် ၵိုတ်းယိုတ်း ၶၢဝ်းယၢမ်း ဢၼ်မီး 5.000 ၸူဝ်ႈမူင်း တႅတ်ႈတေႃးၼၼ်ႉယဝ်ႉ။ ပူၼ်ႉၾူၼ်း ၼႂ်းၵႄႈ ဝၢႆႇ။ ဢၼ်ၸမ်သုတ်းၼၼ်ႉ ပေႉ။",
-  "versusTextClockPass": "သူင်ႇၽူင်းၵႂႃႇတီႈ",
-  "versusTextClockStart": "တႄႇၶၢဝ်းယၢမ်း",
-  "versusTextClockStop": "ၵိုတ်း!",
-  "versusTextClockTarget": "ယိူင်းဢၢၼ်း 5.000 s",
-  "versusTextClockRunning": "ၶၢဝ်းယၢမ်းမၼ်းလပ်ႉဝႆႉ။ ၵိုတ်းႁႂ်ႈၸမ်ၸမ် ႁႃႈၸူဝ်ႈမူင်း။",
-  "versusTextDanceDuel": "ပၢင်တိုၵ်းၵႃႈ",
-  "versusTextDanceDuelInfo": "တင်းသွင်ၵေႃႉ ၵႃႈ 20 ၸူဝ်ႈမူင်း ၸွမ်းၽဵင်းၵႂၢမ်း ဢမ်ႇၼၼ် သဵင်ဢၼ်ၸုမ်းၶဝ်လိူၵ်ႈဝႆႉၼၼ်ႉ။ ၵူၼ်းတၢင်ႇၵေႃႉ လိူၵ်ႈၽူႈဢွင်ႇပေႉၵူႈၵေႃႉ။",
-  "versusTextHigherLower": "သုင်လႄႈတႅမ်ႇ",
-  "versusTextHigherLowerInfo": "ဢဝ်ၾူၼ်း လႅၵ်ႈလၢႆႈၵၼ်။ ၽူႈလဵၼ်ႈၵူႈၵေႃႉ တေလၢမ်းၶၢတ်ႈဝႃႈ ဝႂ်ဢၼ်တေမႃးထႅင်ႈၼၼ်ႉ တေသုင်လိူဝ်ႁိုဝ် တေတႅမ်ႇလိူဝ် ႁႃႈပွၵ်ႈ။ ဢႅတ်ႉ သုင်သုတ်း၊ ဢၼ်လၢမ်းၶၢတ်ႈမႅၼ်ႈသေပိူၼ်ႈၼၼ်ႉ ဢွင်ႇပေႉ။",
-  "versusTextHigher": "သုင်လိူဝ်",
-  "versusTextLower": "တႂ်ႈ",
-  "versusTextHigherPass": "သူင်ႇၽူင်းၵႂႃႇတီႈ",
-  "versusTextHigherReady": "ၼႄဝႂ်ၶႃႈ",
-  "versusTextHigherProgress": "ၶေႃႈလၢမ်းၶၢတ်ႈ",
-  "versusTextHigherCorrect": "မႅၼ်ႈ!",
-  "versusTextHigherWrong": "ဢမ်ႇၸႂ်ႈတႄႉတႄႉ!",
-  "versusTextHigherContinue": "ၶႅပ်းထႅင်ႈဢၼ်ၼိုင်ႈ",
-  "versusTextCardMatch": "ၶႅပ်းဢၼ်ထုၵ်ႇၵၼ်",
-  "versusTextCardMatchInfo": "တူၺ်းၶႅပ်းသွင်ဢၼ်ၼၼ်ႉ 20 ၸူဝ်ႈမူင်း။ မိူဝ်ႈတင်းသွင်ဢၼ်ၼႄ ၵႃႈၶၼ်မိူၼ်ၵၼ်ၼၼ်ႉ ၼဵၵ်းၼဵၼ်ၸဝ်ႈၵဝ်ႇ ဢွၼ်တၢင်း ၽူႈလဵၼ်ႈတၢင်ႇၵေႃႉ။ တဵၵ်းဢွၼ်တၢင်းသုတ်း ဢၼ်မႅၼ်ႈၼၼ်ႉ လႆႈ 1 ဝၢၵ်ႈ၊ tapping မိူဝ်ႈၵႃႈၶၼ်ပိူင်ႈၵၼ် ၵႃႈၶၼ် 1 ၶေႃႈ။ ဢၼ်လႆႈၶႅပ်းၼမ်သုတ်း ဢွင်ႇပေႉ။",
-  "versusTextCardMatchTap": "ပၢင်ၶႄႉသဵင်ႇ!",
-  "versusTextCardMatchRound": "ၵူပ်ႉ",
-  "versusTextCardMatchCorrect": "မႅၼ်ႈ! +1.",
-  "versusTextCardMatchFalse": "ၽိတ်း! -1.",
-  "versusTextPrecision": "လွင်ႈတႅတ်ႈတေႃး",
-  "versusTextPrecisionInfo": "ၽူႈလဵၼ်ႈတင်းသွင်ၵေႃႉ ၵိုတ်းယိုတ်း လွင်ႈၶၢႆႉတီႈ တူဝ်ၵဝ်ႇ ႁႂ်ႈၸမ်ၵၢင်မၼ်း ၼင်ႇပွင်ပဵၼ်လႆႈ။ ၸဝ်ႈၵဝ်ႇ တေလႆႈၶတ်းၸႂ် ၼိုင်ႈပွၵ်ႈ 3 ပွၵ်ႈ ႁူမ်ႈၵၼ် 15 ၸူဝ်ႈမူင်း။ ၶတ်းၸႂ်ၼိုင်ႈပွၵ်ႈ လႆႈ 100 ဝၢၵ်ႈ၊ ႁူမ်ႈၵၼ်ၼမ်သုတ်း လႆႈဢွင်ႇပေႉ။",
-  "versusTextPrecisionPoints": "10 ဝၢၵ်ႈ",
-  "versusTextPrecisionTarget": "ၵိုတ်းယိုတ်း မၢႆတွင်း ဢၼ်ၶၢႆႉၵႂႃႇ တီႈၵၢင်မၼ်း",
-  "versusTextPrecisionStop": "ၵိုတ်း!",
-  "versusTextPrecisionLast": "ၶတ်းၸႂ်ၵမ်းလိုၼ်းသုတ်း",
-  "versusTextPrecisionAttempt": "ၶတ်းၸႂ်",
-  "versusTextFashionShow": "ပၢင်ၶေႉၶဵင်ႇ ၶႅတ်ႉဝွၵ်ႉ",
-  "versusTextFashionShowInfo": "လႅၵ်ႈလၢႆႈပႆသဵၼ်ႈတၢင်း ဢၼ်ပဵၼ် မူႇမၼ်းလိူဝ်ပိူၼ်ႈ။ ၸဝ်ႈၵဝ်ႇ ၼိုင်ႈၵေႃႉလႂ် မီးၶၢဝ်းယၢမ်း 20 ၸူဝ်ႈမူင်း။ ၸုမ်းပၼ်သဵင် တႃႇၶႅတ်ႉဝွၵ်ႉ ဢၼ်လီသုတ်း။",
-  "versusTextSquatDuel": "ပၢင်ၶေႉၶဵင်ႇ ၵူမ်ႈၵွမ်း",
-  "versusTextSquatDuelInfo": "တင်းသွင်ၵေႃႉၼႆႉ ႁဵတ်းလႆႈ လွင်ႈၵူင်ၶေႃး ဢၼ်ၵုမ်းထိင်းလႆႈ ၼမ်ၼမ် ၼႂ်းၶၢဝ်းတၢင်း 20 ၸူဝ်ႈမူင်း။ ၼပ်ႉသွၼ်ႇ ႁႂ်ႈယဝ်ႉတူဝ်ႈလီငၢမ်းၵူၺ်း၊ ဢၼ်ၼမ်လိူဝ်ၼၼ်ႉ ဢွင်ႇပေႉ။ ပေႃးႁၼ်ၸဵပ်းၼႆ ၵိုတ်း။",
-  "versusTextPushUpDuel": "ပၢင်တိုၵ်းတဵၵ်းၶိုၼ်ႈ",
-  "versusTextPushUpDuelInfo": "တင်းသွင်ဢၼ်ၼႆႉ ႁဵတ်းပၼ် ၵၢၼ်ထွၼ်တူဝ် ဢၼ်ၵုမ်းထိင်းလႆႈ ၼမ်ၼမ် ၼႂ်းၶၢဝ်းတၢင်း 20 ၸူဝ်ႈမူင်း။ ၼပ်ႉၶိုၼ်း ဢၼ်ယဝ်ႉတူဝ်ႈလီငၢမ်းၼၼ်ႉၵွႆး၊ ဢၼ်ၼမ်လိူဝ်ၼၼ်ႉ ဢွင်ႇပေႉ။ ပေႃးႁၼ်ၸဵပ်းၼႆ ၵိုတ်း။",
-  "versusTextJokeDuel": "ပၢင်တိုၵ်း လွင်ႈလဵၼ်ႈၸိူင်းဢမ်ႇလီ",
-  "versusTextJokeDuelInfo": "လႅၵ်ႈလၢႆႈလၢတ်ႈၵႂၢမ်းလဵၼ်ႈ ဢၼ်ဢမ်ႇႁွင်ႉႁႆႈ။ ၽူႈလဵၼ်ႈဢၼ်ႁွင်ႉဢွၼ်တၢင်းသုတ်းၼၼ်ႉ သုမ်း။ သင်ဝႃႈ ဢမ်ႇႁွင်ႉႁႆႈၼႆ ၸုမ်းၶဝ်လိူၵ်ႈဢဝ် ဢၼ်လီမူၼ်ႈသိူဝ်းသေပိူၼ်ႈ။",
-  "versusTextFlexibilityDuel": "လွင်ႈလႅၵ်ႈလၢႆႈ လွင်ႈၶေႉၶဵင်ႇ",
-  "versusTextFlexibilityDuelInfo": "ၸုၵ်းၶူႈၼင်ၽဵင်ႇသေ ၶတ်းၸႂ်ယိပ်းၼိဝ်ႉတိၼ်။ ၽူႈလဵၼ်ႈဢၼ်ဢမ်ႇၵူမ်ႈၶူႈၼင်သေ ႁွတ်ႈထိုင်ၵႆၼၼ်ႉ တေဢွင်ႇပေႉ။ ယႃႇပေတဵၵ်းယိုတ်ႈ။",
-  "versusTextParanormalStoryDuel": "ၸိူင်းဢၼ်ဢမ်ႇမိူၼ်ပိူင်ပဵၼ်",
-  "versusTextParanormalStoryDuelInfo": "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ ၽၢၵ်ႇတွၼ်ႈပၼ် ပိုၼ်းဢၼ်လၢၵ်ႇလၢႆး ဢမ်ႇၼၼ် ဢၼ်လပ်ႉလွင်း ဢၼ်လၢၵ်ႇလၢႆးသေပိူၼ်ႈ။ ၸုမ်းပၼ်သဵင် တႃႇၸိူင်းဢၼ်လီထၢင်ႇထိူမ်လိူဝ်ပိူၼ်ႈ။",
-  "versusTextTwerkDuel": "ပၢင်တိုၵ်း Twerk",
-  "versusTextTwerkDuelInfo": "ၽူႈလဵၼ်ႈတင်းသွင်ၵေႃႉ ၼႄတၢင်းၵႃႈ twerk ပွတ်း။ ၸုမ်းပၼ်သဵင် တႃႇတေၼႄ ဢၼ်ပဵၼ် မူႇမၼ်းလိူဝ်ပိူၼ်ႈ၊ ၶဝ်ႈႁူမ်ႈၸွမ်းၼႆႉ ပဵၼ်တၢင်းလိူၵ်ႈ။",
-  "versusTextObjectFlirtDuel": "ၶူဝ်းၶွင် ၸၼ်ၸႂ် duel",
-  "versusTextObjectFlirtDuelInfo": "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ ႁဵတ်းလွင်ႈလဵၼ်ႈ ဢၼ်ၶူင်သၢင်ႈ လွင်ႈယွင်ႈယေႃး ၶူဝ်းၶွင်ဢၼ်ဢမ်ႇမီးၸႂ် မိူၼ်ၼင်ႇ ၾႆး ဢမ်ႇၼၼ် ၽႃႈၼွၼ်း။ ၸုမ်းပၼ်သဵင် တႃႇတေၼႄ ဢၼ်လီမူၼ်ႈသိူဝ်းသေပိူၼ်ႈ။",
-  "versusTextFloorRaceDuel": "ပၢင်ၶႄႉၶဵင်ႇၽိူၼ်",
-  "versusTextFloorRaceDuelInfo": "ၼိူဝ်ၽိူၼ်ဢၼ်ၸႅင်ႈလႅင်း ဢၼ်လွတ်ႈၽေးၼၼ်ႉ တင်းသွင်ၵေႃႉ ၼွၼ်းဢဝ်တိၼ်ႁူမ်ႈၵၼ် ၶႅၼ်ၸွမ်းတူဝ်။ ၶႄႉၶဵင်ႇၵႂႃႇတီႈသၢႆဢၼ်လႆႈတူၵ်းလူင်းၵၼ်ဝႆႉ ဢၼ်မီးႁိမ်းႁွမ်းၼၼ်ႉ ဢမ်ႇလူဝ်ႇၸုၵ်း။ ၵိုတ်းယင်ႉ ပေႃးဢမ်ႇပေႃးၸႂ်။",
-  "versusTextTeamsRepresentative": "ၸုမ်းလႂ်ၸုမ်းၼၼ်ႉ လိူၵ်ႈၽူႈတၢင်တူဝ်ၶဝ်ႈၶႅင်ႇၼႂ်း ****",
-  "versusTextTeamsSelectRepresentative": "လိူၵ်ႈၽူႈတၢင်တူဝ် ၼႂ်းၸုမ်းလႂ်ၸုမ်းၼၼ်ႉ ၼိုင်ႈၵေႃႉ",
-  "versusTextVs": "VS",
-  "impostorTextRegular": "ၸွမ်းပိူင်",
-  "impostorTextUndercover": "လပ်ႉလွင်း",
+  "gameYoNunca": "ၵဝ်ၶႃႈဢမ်ႇယၢမ်ႈ...",
+  "hidalgoCount": "{count, plural, =1{1 ၵွၵ်း} other{{count} ၵွၵ်း}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "ပိုတ်ႇဢႅပ်ႉၼိုင်ႈပွၵ်ႈ တႃႇႁႂ်ႈ widget ႁဵတ်းၵၢၼ်",
+  "horseRaceProgressA11y": "{suit}: ၶၵ်ႉတွၼ်ႈ {position} ၼႂ်း {total}",
+  "impostorTextAllImpostorsFound": "ၵူၼ်းလႅၼ်ၵူၼ်း လႆႈႁၼ်မူတ်းယဝ်ႉ!",
+  "impostorTextAtLeastThree": "တီႈဢေႇသုတ်း လူဝ်ႇၽူႈလဵၼ်ႈ 3 ၵေႃႉ။",
+  "impostorTextBeginDiscussion": "တႄႇဢုပ်ႇၵၼ်",
+  "impostorTextChooseElimination": "လိူၵ်ႈၽႂ် တေယႃႉပႅတ်ႈ။ တွတ်ႈၶႅပ်းၵၢင်ၸႂ်တူဝ်ၵဝ်ႇဢမ်ႇလႆႈ၊",
+  "impostorTextConfirmVote": "မၵ်းမၼ်ႈၶႅပ်းၵၢင်ၸႂ်",
+  "impostorTextDescribeWords": "ဢမ်ႇလၢတ်ႈၵမ်းသိုဝ်ႈသေ ၼႄပၼ်ၶေႃႈၵႂၢမ်း။ ႁႃတူၺ်းဝႃႈ ၽႂ်ႁဵတ်းၵႅင်ႈ၊",
+  "impostorTextEliminatedPlayer": "ၽူႈလဵၼ်ႈဢၼ်ထုၵ်ႇထွၼ်ဢွၵ်ႇ",
+  "impostorTextEveryonesRoles": "ပုၼ်ႈၽွၼ်းၵူႈၵေႃႉ",
+  "impostorTextFinishRevealRoles": "ယဝ်ႉတူဝ်ႈလႄႈ ပိုတ်ႇၼႄ ပုၼ်ႈၽွၼ်း",
+  "impostorTextFirstToSpeak": "လၢတ်ႈဢွၼ်တၢင်းသုတ်း",
+  "impostorTextGameOver": "ၵဵမ်းယဝ်ႉတူဝ်ႈၵႂႃႇ",
+  "impostorTextHideCard": "လပ်ႉၶႅပ်း",
   "impostorTextImpostor": "ၽူႈယွၵ်ႇလႅၼ်",
-  "impostorTextSetUpGame": "တင်ႈၵဵမ်း",
+  "impostorTextImpostorCard": "ၸဝ်ႈၵဝ်ႇပဵၼ်ၽူႈလႅၼ်။ ယႃႇပၼ်ၽႂ်ႁူႉတူဝ်ၸဝ်ႈၵဝ်ႇ!",
+  "impostorTextImpostorCounter": "ၽူႈလႅၼ်ၵူၼ်း (ဢမ်ႇမီးၶေႃႈၵႂၢမ်း)",
+  "impostorTextImpostorsWin": "ၽူႈလႅၼ်ၵူၼ်း ၽဵင်ႇၵၼ် ဢမ်ႇၼၼ် ၼမ်လိူဝ် ၽူႈလဵၼ်ႈဢၼ်ၵိုတ်းဝႆႉ။",
+  "impostorTextKeyWords": "ၶေႃႈၵႂၢမ်းလမ်ႇလွင်ႈ",
+  "impostorTextKeyWordsInfo": "ၵူၼ်းမိူင်း ဢၼ်ပဵၼ်ပိူင်ၵဝ်ႇ သွင်ၵေႃႉၼၼ်ႉ ၼမ်သုတ်း ၼိုင်ႈၶေႃႈ (တေႃႇထိုင် သၢမ်ၵေႃႉ)။ ၶေႃႈၵႂၢမ်း ဢၼ်ၸႅၵ်ႇၽႄဝႆႉ - ၽူႈလဵၼ်ႈၼိုင်ႈၵေႃႉ လႆႈႁပ်ႉဝႂ်ၼိုင်ႈဝႂ်ၵူၺ်း။",
+  "impostorTextManualVotingInfo": "လၢႆးတွတ်ႈၶႅပ်းၵၢင်ၸႂ် တႅပ်းတတ်းႁင်းၵူၺ်း။ ဢႅပ်ႉၼႆႉ တေဢမ်ႇၵဵပ်းၶႅပ်းၵၢင်ၸႂ်ၸိူဝ်းၼၼ်ႉ။",
+  "impostorTextMultipleRounds": "တွတ်ႈၶႅပ်းၵၢင်ၸႂ်လၢႆလၢႆပွၵ်ႈ",
+  "impostorTextMultipleRoundsInfo": "ႁဵတ်းထႅင်ႈ တေႃႇထိုင် ၽူႈလႅၼ်ၵူၼ်း တင်းမူတ်း ဢမ်ႇၼၼ် ၶဝ်ပဵင်းၵၼ်တင်း ၽူႈလဵၼ်ႈတၢင်ႇၵေႃႉ ဢၼ်ၵိုတ်းဝႆႉၼၼ်ႉ။",
+  "impostorTextNewGame": "ၵဵမ်းမႂ်ႇ",
+  "impostorTextNextPlayer": "ၽူႈလဵၼ်ႈထႅင်ႈ",
+  "impostorTextNextRound": "ပွၵ်ႈၼႃႈ",
+  "impostorTextPassTo": "ပူၼ်ႉၵႂႃႇတီႈ",
+  "impostorTextPassVoter": "ဢဝ်ၶိူင်ႈၼၼ်ႉ သူင်ႇပၼ်ၽူႈပၼ်သဵင်။ ၽႂ်ၵေႃႈဢမ်ႇထုၵ်ႇလီႁၼ် လွင်ႈလိူၵ်ႈ။",
   "impostorTextPlayerCount": "ၽူႈလဵၼ်ႈ{count}",
   "@impostorTextPlayerCount": {
     "placeholders": {
@@ -462,54 +294,9 @@
       }
     }
   },
-  "impostorTextRoleLimits": "ၽူႈလႅၼ် - တႅတ်ႈၼႅတ်ႈ ဢေႇလိူဝ်ၶိုင်ႈ။ ၽူႈလႅၼ်ၵူၼ်းလႄႈ ၽူႈလပ်ႉလွင်း ႁူမ်ႈၵၼ် - တီႈၼမ်သုတ်း ၽူႈလဵၼ်ႈၶိုင်ႈၼိုင်ႈ။",
-  "impostorTextAtLeastThree": "တီႈဢေႇသုတ်း လူဝ်ႇၽူႈလဵၼ်ႈ 3 ၵေႃႉ။",
-  "impostorTextImpostorCounter": "ၽူႈလႅၼ်ၵူၼ်း (ဢမ်ႇမီးၶေႃႈၵႂၢမ်း)",
-  "impostorTextUndercoverCounter": "လပ်ႉလွင်း (ၶေႃႈၵႂၢမ်းဢၼ်မိူၼ်ၵၼ်)",
-  "impostorTextUndercoverInfo": "ၽူႈလဵၼ်ႈမၢၵ်ႇၼင် ဢၼ်လပ်ႉလွင်းၼၼ်ႉ ႁၼ်ၶေႃႈၵႂၢမ်းပိူင်ႈၵၼ်သေ ဢမ်ႇႁူႉပုၼ်ႈၽွၼ်းၶဝ်။",
-  "impostorTextKeyWords": "ၶေႃႈၵႂၢမ်းလမ်ႇလွင်ႈ",
-  "impostorTextKeyWordsInfo": "ၵူၼ်းမိူင်း ဢၼ်ပဵၼ်ပိူင်ၵဝ်ႇ သွင်ၵေႃႉၼၼ်ႉ ၼမ်သုတ်း ၼိုင်ႈၶေႃႈ (တေႃႇထိုင် သၢမ်ၵေႃႉ)။ ၶေႃႈၵႂၢမ်း ဢၼ်ၸႅၵ်ႇၽႄဝႆႉ - ၽူႈလဵၼ်ႈၼိုင်ႈၵေႃႉ လႆႈႁပ်ႉဝႂ်ၼိုင်ႈဝႂ်ၵူၺ်း။",
-  "impostorTextSecretVoting": "တွတ်ႈၶႅပ်းၵၢင်ၸႂ်လပ်ႉလွင်း",
-  "impostorTextSecretVotingInfo": "ၽူႈလဵၼ်ႈၽႂ်မၼ်း ပၼ်သဵင်သုၼ်ႇတူဝ်။",
-  "impostorTextMultipleRounds": "တွတ်ႈၶႅပ်းၵၢင်ၸႂ်လၢႆလၢႆပွၵ်ႈ",
-  "impostorTextMultipleRoundsInfo": "ႁဵတ်းထႅင်ႈ တေႃႇထိုင် ၽူႈလႅၼ်ၵူၼ်း တင်းမူတ်း ဢမ်ႇၼၼ် ၶဝ်ပဵင်းၵၼ်တင်း ၽူႈလဵၼ်ႈတၢင်ႇၵေႃႉ ဢၼ်ၵိုတ်းဝႆႉၼၼ်ႉ။",
-  "impostorTextStartGame": "တႄႇၵဵမ်း",
-  "impostorTextBeginDiscussion": "တႄႇဢုပ်ႇၵၼ်",
-  "impostorTextNextPlayer": "ၽူႈလဵၼ်ႈထႅင်ႈ",
-  "impostorTextPassTo": "ပူၼ်ႉၵႂႃႇတီႈ",
-  "impostorTextSecretCard": "ဝႂ်လပ်ႉၸဝ်ႈၵဝ်ႇ",
-  "impostorTextHideCard": "လပ်ႉၶႅပ်း",
+  "impostorTextRegular": "ၸွမ်းပိူင်",
   "impostorTextRevealCard": "ပိုတ်ႇၼႄၶႅပ်း",
-  "impostorTextImpostorCard": "ၸဝ်ႈၵဝ်ႇပဵၼ်ၽူႈလႅၼ်။ ယႃႇပၼ်ၽႂ်ႁူႉတူဝ်ၸဝ်ႈၵဝ်ႇ!",
-  "impostorTextRoundNumber": "ႁွပ်ႈ {round}",
-  "@impostorTextRoundNumber": {
-    "placeholders": {
-      "round": {
-        "type": "int"
-      }
-    }
-  },
-  "impostorTextTimeToGiveClues": "ၶၢဝ်းယၢမ်းပၼ်ၶေႃႈၼႄႉၼမ်း!",
-  "impostorTextFirstToSpeak": "လၢတ်ႈဢွၼ်တၢင်းသုတ်း",
-  "impostorTextDescribeWords": "ဢမ်ႇလၢတ်ႈၵမ်းသိုဝ်ႈသေ ၼႄပၼ်ၶေႃႈၵႂၢမ်း။ ႁႃတူၺ်းဝႃႈ ၽႂ်ႁဵတ်းၵႅင်ႈ၊",
-  "impostorTextStartSecretVoting": "တႄႇတွတ်ႈၶႅပ်းၵၢင်ၸႂ်လပ်ႉ",
-  "impostorTextManualVotingInfo": "လၢႆးတွတ်ႈၶႅပ်းၵၢင်ၸႂ် တႅပ်းတတ်းႁင်းၵူၺ်း။ ဢႅပ်ႉၼႆႉ တေဢမ်ႇၵဵပ်းၶႅပ်းၵၢင်ၸႂ်ၸိူဝ်းၼၼ်ႉ။",
-  "impostorTextFinishRevealRoles": "ယဝ်ႉတူဝ်ႈလႄႈ ပိုတ်ႇၼႄ ပုၼ်ႈၽွၼ်း",
-  "impostorTextPassVoter": "ဢဝ်ၶိူင်ႈၼၼ်ႉ သူင်ႇပၼ်ၽူႈပၼ်သဵင်။ ၽႂ်ၵေႃႈဢမ်ႇထုၵ်ႇလီႁၼ် လွင်ႈလိူၵ်ႈ။",
-  "impostorTextShowCandidates": "ၼႄၽူႈၶဝ်ႈၶေႉၶဵင်ႇ",
-  "impostorTextChooseElimination": "လိူၵ်ႈၽႂ် တေယႃႉပႅတ်ႈ။ တွတ်ႈၶႅပ်းၵၢင်ၸႂ်တူဝ်ၵဝ်ႇဢမ်ႇလႆႈ၊",
-  "impostorTextConfirmVote": "မၵ်းမၼ်ႈၶႅပ်းၵၢင်ၸႂ်",
-  "impostorTextVotingResults": "ၽွၼ်းၵၢၼ်တွတ်ႈၶႅပ်းၵၢင်ၸႂ်",
-  "impostorTextVotesCount": "ၶႅပ်းၵၢင်ၸႂ်{count}",
-  "@impostorTextVotesCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "impostorTextVotingTie": "တီး- ဢမ်ႇမီးၽႂ်ထုၵ်ႇထွၼ်ဢွၵ်ႇ။",
-  "impostorTextEliminatedPlayer": "ၽူႈလဵၼ်ႈဢၼ်ထုၵ်ႇထွၼ်ဢွၵ်ႇ",
+  "impostorTextRoleLimits": "ၽူႈလႅၼ် - တႅတ်ႈၼႅတ်ႈ ဢေႇလိူဝ်ၶိုင်ႈ။ ၽူႈလႅၼ်ၵူၼ်းလႄႈ ၽူႈလပ်ႉလွင်း ႁူမ်ႈၵၼ် - တီႈၼမ်သုတ်း ၽူႈလဵၼ်ႈၶိုင်ႈၼိုင်ႈ။",
   "impostorTextRoleValue": "ပုၼ်ႈၽွၼ်း {role}",
   "@impostorTextRoleValue": {
     "placeholders": {
@@ -518,24 +305,300 @@
       }
     }
   },
-  "impostorTextVoteAgain": "တွတ်ႈၶႅပ်းၵၢင်ၸႂ်ထႅင်ႈ",
-  "impostorTextNextRound": "ပွၵ်ႈၼႃႈ",
+  "impostorTextRoundNumber": "ႁွပ်ႈ {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "ဝႂ်လပ်ႉၸဝ်ႈၵဝ်ႇ",
+  "impostorTextSecretVoting": "တွတ်ႈၶႅပ်းၵၢင်ၸႂ်လပ်ႉလွင်း",
+  "impostorTextSecretVotingInfo": "ၽူႈလဵၼ်ႈၽႂ်မၼ်း ပၼ်သဵင်သုၼ်ႇတူဝ်။",
   "impostorTextSeeFinalResult": "တူၺ်းၶေႃႈတွပ်ႇၵမ်းလိုၼ်းသုတ်း",
-  "impostorTextAllImpostorsFound": "ၵူၼ်းလႅၼ်ၵူၼ်း လႆႈႁၼ်မူတ်းယဝ်ႉ!",
-  "impostorTextImpostorsWin": "ၽူႈလႅၼ်ၵူၼ်း ၽဵင်ႇၵၼ် ဢမ်ႇၼၼ် ၼမ်လိူဝ် ၽူႈလဵၼ်ႈဢၼ်ၵိုတ်းဝႆႉ။",
-  "impostorTextVotingComplete": "ၵၢၼ်တွတ်ႈၶႅပ်းၵၢင်ၸႂ် ယဝ်ႉတူဝ်ႈၵႂႃႇ။",
-  "impostorTextGameOver": "ၵဵမ်းယဝ်ႉတူဝ်ႈၵႂႃႇ",
-  "impostorTextEveryonesRoles": "ပုၼ်ႈၽွၼ်းၵူႈၵေႃႉ",
-  "impostorTextNewGame": "ၵဵမ်းမႂ်ႇ",
+  "impostorTextSetUpGame": "တင်ႈၵဵမ်း",
+  "impostorTextShowCandidates": "ၼႄၽူႈၶဝ်ႈၶေႉၶဵင်ႇ",
   "impostorTextStartError": "ဢမ်ႇၸၢင်ႈတႄႇၵဵမ်း။ တူၺ်းတီႈ Setting မၼ်း။",
-  "gameImpostor": "ၽူႈယွၵ်ႇလႅၼ်",
-  "versusTextTrafficLightInfo": "ပႂ်ႉသီၶဵဝ်ယဝ်ႉ ၼဵၵ်းတီႈၼဵၼ်တူဝ်ၵဝ်ႇ။ တဵၵ်းမိူဝ်ႈပဵၼ်သီလႅင်ၼၼ်ႉ ပဵၼ်လွင်ႈတႄႇၽိတ်းသေ သုမ်း။ ဢၼ်တုမ်ႉတွပ်ႇဝႆးသေပိူၼ်ႈၼၼ်ႉ ဢွင်ႇပေႉ။",
-  "equiposMode": "ၸုမ်း",
-  "impostorTextHideBeforePass": "ၵွၼ်ႇပႆႇပူၼ်ႉၶိူင်ႈၼၼ်ႉ ႁႂ်ႈလပ်ႉၶႅပ်း။",
-  "impostorTextTapCardPrivately": "ၼဵၵ်းတီႈၶႅပ်းၼၼ်ႉ ႁႂ်ႈပိုတ်ႇၼႄ သုၼ်ႇတူဝ်။",
-  "impostorTextTapToReveal": "ၼဵၵ်းတႃႇပိုတ်ႇၼႄ",
+  "impostorTextStartGame": "တႄႇၵဵမ်း",
+  "impostorTextStartSecretVoting": "တႄႇတွတ်ႈၶႅပ်းၵၢင်ၸႂ်လပ်ႉ",
+  "impostorTextTimeToGiveClues": "ၶၢဝ်းယၢမ်းပၼ်ၶေႃႈၼႄႉၼမ်း!",
+  "impostorTextUndercover": "လပ်ႉလွင်း",
+  "impostorTextUndercoverCounter": "လပ်ႉလွင်း (ၶေႃႈၵႂၢမ်းဢၼ်မိူၼ်ၵၼ်)",
+  "impostorTextUndercoverInfo": "ၽူႈလဵၼ်ႈမၢၵ်ႇၼင် ဢၼ်လပ်ႉလွင်းၼၼ်ႉ ႁၼ်ၶေႃႈၵႂၢမ်းပိူင်ႈၵၼ်သေ ဢမ်ႇႁူႉပုၼ်ႈၽွၼ်းၶဝ်။",
+  "impostorTextVoteAgain": "တွတ်ႈၶႅပ်းၵၢင်ၸႂ်ထႅင်ႈ",
+  "impostorTextVotesCount": "ၶႅပ်းၵၢင်ၸႂ်{count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ၵၢၼ်တွတ်ႈၶႅပ်းၵၢင်ၸႂ် ယဝ်ႉတူဝ်ႈၵႂႃႇ။",
+  "impostorTextVotingResults": "ၽွၼ်းၵၢၼ်တွတ်ႈၶႅပ်းၵၢင်ၸႂ်",
+  "impostorTextVotingTie": "တီး- ဢမ်ႇမီးၽႂ်ထုၵ်ႇထွၼ်ဢွၵ်ႇ။",
+  "lastPlayer": "ၽူႈလဵၼ်ႈၵေႃႉလိုၼ်း",
+  "losingTeamDrinks": "ၸုမ်းဢၼ်သုမ်းၼၼ်ႉ တေလႆႈသူပ်း",
+  "managePlayers": "ၵုမ်းၵမ်ၽူႈလဵၼ်ႈ",
+  "managePlayersButton": "ၵုမ်းၵမ်ၽူႈလဵၼ်ႈ",
+  "manageTeam": "ၸတ်းၵၢၼ်ၸုမ်း",
+  "mostLikelyUpper": "ၽႂ်တေမီးတိုဝ်ႉတၢင်းလိူဝ်သေပိူၼ်ႈ...?",
+  "myBets": "လွင်ႈဝၢင်းမၼ်ႈၸႂ်ၶႃႈ:",
+  "nameTooLong": "ၸိုဝ်ႈတေဢမ်ႇလႆႈယၢဝ်းလိူဝ် 15 တူဝ်",
+  "next": "ထႅင်ႈ",
+  "nextChallenge": "တႃႉတၢႆထႅင်ႈ",
+  "nextPlayer": "ၽူႈလဵၼ်ႈထႅင်ႈ",
+  "noBetsYet": "ပႆႇမီးလွင်ႈဝၢင်းမၼ်ႈၸႂ်",
+  "noChanges": "ဢမ်ႇမီးလွင်ႈလႅၵ်ႈလၢႆႈ",
+  "placeYourBets": "ဝၢင်းလွင်ႈလွင်ႈမၼ်ႈၸႂ်သူ!",
+  "playAgain": "လဵၼ်ႈထႅင်ႈ",
+  "playerNameHint": "ၸိုဝ်ႈၽူႈလဵၼ်ႈ",
+  "playersLabel": "ၽူႈလဵၼ်ႈ:",
+  "playersReady": "{count, plural, =1{ၽူႈလဵၼ်ႈ 1 ၵေႃႉ တႅင်ႈတူဝ်ႈ} other{ၽူႈလဵၼ်ႈ {count} ၵေႃႉ တႅင်ႈတူဝ်ႈ}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ပေႉၵဵမ်းယဝ်ႉ",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "ၵူႈၵေႃႉတွပ်ႇ; ၸုမ်းဢေႇသူပ်း",
+  "preferenceTitle": "သူတေလိုလၢႆးလႂ်?",
+  "previous": "ပူၼ်ႉမႃး",
+  "privacyOptionsTooltip": "တၢင်းလိူၵ်ႈလွင်ႈသုၼ်ႇတူဝ်",
+  "raceAboutToStart": "ပၢင်ၶႄႉတေတႄႇယဝ်ႉ!",
+  "redTeam": "ၸုမ်းသီလႅင်",
+  "rewardShop_balance": "ၶႅတ်ႉၶူင်းတီႈၵိုတ်း",
+  "rewardShop_billiards": "မၢၵ်ႇ billiard",
+  "rewardShop_bowling": "သဝ်ႁူၺ်ႈလိူင်ႈ Bowling",
+  "rewardShop_bunny": "မၢၵ်ႇႁၢင်ႈ Easter rabbit",
+  "rewardShop_buy": "သိုဝ်ႉ",
+  "rewardShop_can": "ၵွၵ်ႈၼမ်ႉဢတ်ႇလူမ်း",
+  "rewardShop_controller": "ၶိူင်ႈၵုမ်းၵမ်ဂိမ်း",
+  "rewardShop_dart": "လုၵ်ႈၵွၼ်း Dart",
+  "rewardShop_disco": "မၢၵ်ႇတီႇသၵူဝ်ႇ",
+  "rewardShop_fortuneWheel": "ၵွင်ႇၶွင်ၵၢမ်ႇလီ",
+  "rewardShop_gift": "သၢၼ်ႇတႃႇၶလေႃႉ",
+  "rewardShop_glass": "ၵွၵ်းၼမ်ႉပဝ်ႇ",
+  "rewardShop_heel": "ၶႅပ်းတိၼ်သူၼ်ႈသုင်",
+  "rewardShop_horse": "မႃႉ",
+  "rewardShop_ice": "ၵွၼ်ႈၼမ်ႉၶႅင်",
+  "rewardShop_images": "ႁၢင်ႈမၢႆၽူႈလဵၼ်ႈ",
+  "rewardShop_impostor": "ၽူႈယွၵ်ႇလႅၼ်",
+  "rewardShop_joker": "ၸူဝ်ႇၵႃႇ",
+  "rewardShop_linkedPlayers": "ၵပ်းသိုပ်ႇၽူႈလဵၼ်ႈ",
+  "rewardShop_manualIcons": "လိူၵ်ႈႁၢင်ႈမၢႆၽူႈလဵၼ်ႈ",
+  "rewardShop_nextRefresh": "တေမႂ်ႇထႅင်ႈဝၢႆး {time}",
+  "rewardShop_phone": "ၾူၼ်း",
+  "rewardShop_pumpkin": "မၢၵ်ႇဢို",
+  "rewardShop_soda": "ၶႂတ်ႇၼမ်ႉဢတ်ႇလူမ်း",
+  "rewardShop_title": "ႁၢၼ်ႉၶၢႆရၢင်းဝလ်း",
+  "rouletteBlack": "လမ်",
+  "rouletteBlackUpper": "လမ်",
+  "rouletteColorResult": "သီ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "ထႅဝ် 1",
+  "rouletteColumnThree": "ထႅဝ် 3",
+  "rouletteColumnTwo": "ထႅဝ် 2",
+  "rouletteEven": "ၵူႈ",
+  "rouletteEvenUpper": "ၵူႈ",
+  "rouletteFirstDozen": "12 ၸုမ်း 1",
+  "rouletteGreen": "ၶဵဝ်",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "မႄႈ",
+  "rouletteOddUpper": "မႄႈ",
+  "roulettePayoutTwoToOne": "2 တေႃႇ 1",
+  "rouletteRed": "လႅင်",
+  "rouletteRedUpper": "လႅင်",
+  "rouletteResult": "ၽွၼ်းရူဝ်ႇလႅတ်ႉ",
+  "rouletteSecondDozen": "12 ၸုမ်း 2",
+  "rouletteThirdDozen": "12 ၸုမ်း 3",
+  "secondsRemaining": "ဝိၼႃႇတီႇၵိုတ်း",
+  "selectedPlayerDrinks": "ၽူႈလဵၼ်ႈတီႈလိူၵ်ႈ သူပ်း",
+  "sipCount": "{count, plural, =1{1 ဢိုၵ်ႉ} other{{count} ဢိုၵ်ႉ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "ၶၢမ်ႈတႆႇမႃႇ",
+  "spinRoulette": "ပၼ်ရူဝ်ႇလႅတ်ႉမုၼ်း",
+  "startRace": "တႄႇပၢင်ၶႄႉ",
+  "startTimer": "တႄႇတႆႇမႃႇ",
+  "suitBastos": "မႆႉ",
+  "suitCopas": "ၵွၵ်း",
+  "suitEspadas": "လၢပ်ႇ",
+  "suitOros": "ငိုၼ်းၵွၼ်ႈ",
   "supportLicenses": "လွင်ႈ Wombo Combo",
-  "frikiQuestionPenalty": "ၽႂ်ဢမ်ႇဝူၼ်ႉဢွၵ်ႇ ဢမ်ႇၼၼ်လၢတ်ႈထပ်း ၵိၼ်ၼႂ်းၵွၵ်းႁႂ်ႈသဵင်ႈ",
-  "drinkingRules": "ပၵ်းပိူင်လွင်ႈၵိၼ်လဝ်ႈ",
-  "losingTeamDrinks": "ၸုမ်းဢၼ်သုမ်းၼၼ်ႉ တေလႆႈသူပ်း"
+  "supportOnlineProjects": "ၸွႆႈႁႂ်ႈၶူင်းၵၢၼ်ၶႃႈယူႇၼိူဝ်ဢွၼ်ႊလၢႆႊလႆႈ!",
+  "supportOpenLinkFailed": "ဢမ်ႇၸၢင်ႈပိုတ်ႇလိင်ႉ။",
+  "supportOtherProjects": "ၶူင်းၵၢၼ်တၢင်ႇဢၼ်",
+  "supportProjectTooltip": "ၵမ်ႉထႅမ်ၶူင်းၵၢၼ်",
+  "tapAnywhereToContinue": "ၼဵၵ်းတီႈလႂ်ၵေႃႈလႆႈ တႃႇသိုပ်ႇ",
+  "tapDiceToRoll": "ၼဵၵ်း dice\nတႃႇပွႆႇ",
+  "tapToSkip": "ၼဵၵ်းတႃႇၶၢမ်ႈ",
+  "teams": "ၸုမ်း",
+  "thanksForPlaying": "ယိၼ်းၸူမ်းတီႈလဵၼ်ႈ Wombo Combo!",
+  "thoseWhoDidDrink": "ၽူႈတီႈယၢမ်ႈႁဵတ်းမၼ်း ဢမ်ႇၼၼ် ၽူႈတီႈၶၢမ်ႇႁဵတ်းမၼ်း သူပ်း! 🍻",
+  "timeUp": "ၶၢဝ်းယၢမ်းသုတ်းယဝ်ႉ!",
+  "truthTitle": "တႄႉတႄႉ",
+  "truthUpper": "တႄႉတႄႉ",
+  "turnOf": "ပွၵ်ႈ:",
+  "versusTextArmWrestle": "ပၢင်လဵၼ်ႈၶႅၼ်",
+  "versusTextArmWrestleInfo": "ဢဝ်ၶွၼ်ႉၸဝ်ႈၵဝ်ႇ တမ်းဝႆႉၼိူဝ်ၽိူၼ်ဢၼ်ၼိမ်သဝ်းသေ ၵမ်ႉမိုဝ်းၵၼ်သေ ၶတ်းၸႂ်ႁႂ်ႈမိုဝ်းၽူႈလဵၼ်ႈထႅင်ႈၵေႃႉၼိုင်ႈ လူင်း။ ပေႃးၸဵပ်းၼႆ ၵိုတ်းပႅတ်ႈၵမ်းလဵဝ်။",
+  "versusTextBetPrompt": "ထၢင်ႇဝႃႈၽႂ်တေပေႉ၊ ဝၢင်းငိုၼ်းသူ!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "ဢဝ်ၶႅပ်းဝႂ်",
+  "versusTextBlackjackInfo": "ၽူႈလဵၼ်ႈၵူႈၵေႃႉလႆႈၶႅပ်းဝႂ်သွင်ဝႂ်။ ဢဝ်ၶႅပ်းဝႂ်ထႅင်ႈ ဢမ်ႇၼၼ် ၵိုတ်း။ ၽႂ်လႆႈၶႅတ်ႉၶူင်းသုင်သုတ်း ဢမ်ႇပူၼ်ႉ 21 ၵေႃႉၼၼ်ႉဢွင်ႇပေႉ။",
+  "versusTextBlackjackStand": "ၵိုတ်း",
+  "versusTextBoardMatch": "---- လႄႈ ---- တေၶေႉၶဵင်ႇၵၼ်ၼႂ်း ****",
+  "versusTextCard": "ၶႅပ်းဝႂ်",
+  "versusTextCardMatch": "ၶႅပ်းဢၼ်ထုၵ်ႇၵၼ်",
+  "versusTextCardMatchCorrect": "မႅၼ်ႈ! +1.",
+  "versusTextCardMatchFalse": "ၽိတ်း! -1.",
+  "versusTextCardMatchInfo": "တူၺ်းၶႅပ်းသွင်ဢၼ်ၼၼ်ႉ 20 ၸူဝ်ႈမူင်း။ မိူဝ်ႈတင်းသွင်ဢၼ်ၼႄ ၵႃႈၶၼ်မိူၼ်ၵၼ်ၼၼ်ႉ ၼဵၵ်းၼဵၼ်ၸဝ်ႈၵဝ်ႇ ဢွၼ်တၢင်း ၽူႈလဵၼ်ႈတၢင်ႇၵေႃႉ။ တဵၵ်းဢွၼ်တၢင်းသုတ်း ဢၼ်မႅၼ်ႈၼၼ်ႉ လႆႈ 1 ဝၢၵ်ႈ၊ tapping မိူဝ်ႈၵႃႈၶၼ်ပိူင်ႈၵၼ် ၵႃႈၶၼ် 1 ၶေႃႈ။ ဢၼ်လႆႈၶႅပ်းၼမ်သုတ်း ဢွင်ႇပေႉ။",
+  "versusTextCardMatchRound": "ၵူပ်ႉ",
+  "versusTextCardMatchTap": "ပၢင်ၶႄႉသဵင်ႇ!",
+  "versusTextCardRank": "ၸၼ်ႉထၢၼ်ႈ",
+  "versusTextCell": "သီႇၸဵင်ႇ",
+  "versusTextClockPass": "သူင်ႇၽူင်းၵႂႃႇတီႈ",
+  "versusTextClockRunning": "ၶၢဝ်းယၢမ်းမၼ်းလပ်ႉဝႆႉ။ ၵိုတ်းႁႂ်ႈၸမ်ၸမ် ႁႃႈၸူဝ်ႈမူင်း။",
+  "versusTextClockStart": "တႄႇၶၢဝ်းယၢမ်း",
+  "versusTextClockStop": "ၵိုတ်း!",
+  "versusTextClockTarget": "ယိူင်းဢၢၼ်း 5.000 s",
+  "versusTextClose": "ဢိုတ်း",
+  "versusTextClover": "ၶူဝ်ႇလူဝ်ႇ",
+  "versusTextCoin": "ငိုၼ်းၶမ်း",
+  "versusTextCrown": "ၶုၼ်ႁေႃၶမ်း",
+  "versusTextDanceDuel": "ပၢင်တိုၵ်းၵႃႈ",
+  "versusTextDanceDuelInfo": "တင်းသွင်ၵေႃႉ ၵႃႈ 20 ၸူဝ်ႈမူင်း ၸွမ်းၽဵင်းၵႂၢမ်း ဢမ်ႇၼၼ် သဵင်ဢၼ်ၸုမ်းၶဝ်လိူၵ်ႈဝႆႉၼၼ်ႉ။ ၵူၼ်းတၢင်ႇၵေႃႉ လိူၵ်ႈၽူႈဢွင်ႇပေႉၵူႈၵေႃႉ။",
+  "versusTextDiamond": "ႁိၼ်ၶမ်း",
+  "versusTextDiceDuel": "ၶႄႉၵၼ်ပွႆႇ dice",
+  "versusTextDiceDuelInfo": "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ ပွႆႇ dice ၼိုင်ႈလုၵ်ႈ။ မၢႆသုင်သုတ်းဢွင်ႇပေႉ၊ မၢႆမိူၼ်ၵၼ်တႄႉ သမိူဝ်ၵၼ်။",
+  "versusTextDiceRoll": "ပွႆႇ dice",
+  "versusTextDraw": "တႅမ်ႈႁၢင်ႊ!",
+  "versusTextEmptyCell": "ဢမ်ႇမီးသင်",
+  "versusTextFaceDown": "ၼႃႈလူင်း",
+  "versusTextFashionShow": "ပၢင်ၶေႉၶဵင်ႇ ၶႅတ်ႉဝွၵ်ႉ",
+  "versusTextFashionShowInfo": "လႅၵ်ႈလၢႆႈပႆသဵၼ်ႈတၢင်း ဢၼ်ပဵၼ် မူႇမၼ်းလိူဝ်ပိူၼ်ႈ။ ၸဝ်ႈၵဝ်ႇ ၼိုင်ႈၵေႃႉလႂ် မီးၶၢဝ်းယၢမ်း 20 ၸူဝ်ႈမူင်း။ ၸုမ်းပၼ်သဵင် တႃႇၶႅတ်ႉဝွၵ်ႉ ဢၼ်လီသုတ်း။",
+  "versusTextFlexibilityDuel": "လွင်ႈလႅၵ်ႈလၢႆႈ လွင်ႈၶေႉၶဵင်ႇ",
+  "versusTextFlexibilityDuelInfo": "ၸုၵ်းၶူႈၼင်ၽဵင်ႇသေ ၶတ်းၸႂ်ယိပ်းၼိဝ်ႉတိၼ်။ ၽူႈလဵၼ်ႈဢၼ်ဢမ်ႇၵူမ်ႈၶူႈၼင်သေ ႁွတ်ႈထိုင်ၵႆၼၼ်ႉ တေဢွင်ႇပေႉ။ ယႃႇပေတဵၵ်းယိုတ်ႈ။",
+  "versusTextFloorRaceDuel": "ပၢင်ၶႄႉၶဵင်ႇၽိူၼ်",
+  "versusTextFloorRaceDuelInfo": "ၼိူဝ်ၽိူၼ်ဢၼ်ၸႅင်ႈလႅင်း ဢၼ်လွတ်ႈၽေးၼၼ်ႉ တင်းသွင်ၵေႃႉ ၼွၼ်းဢဝ်တိၼ်ႁူမ်ႈၵၼ် ၶႅၼ်ၸွမ်းတူဝ်။ ၶႄႉၶဵင်ႇၵႂႃႇတီႈသၢႆဢၼ်လႆႈတူၵ်းလူင်းၵၼ်ဝႆႉ ဢၼ်မီးႁိမ်းႁွမ်းၼၼ်ႉ ဢမ်ႇလူဝ်ႇၸုၵ်း။ ၵိုတ်းယင်ႉ ပေႃးဢမ်ႇပေႃးၸႂ်။",
+  "versusTextHeart": "ႁူဝ်ၸႂ်",
+  "versusTextHigher": "သုင်လိူဝ်",
+  "versusTextHigherContinue": "ၶႅပ်းထႅင်ႈဢၼ်ၼိုင်ႈ",
+  "versusTextHigherCorrect": "မႅၼ်ႈ!",
+  "versusTextHigherLower": "သုင်လႄႈတႅမ်ႇ",
+  "versusTextHigherLowerInfo": "ဢဝ်ၾူၼ်း လႅၵ်ႈလၢႆႈၵၼ်။ ၽူႈလဵၼ်ႈၵူႈၵေႃႉ တေလၢမ်းၶၢတ်ႈဝႃႈ ဝႂ်ဢၼ်တေမႃးထႅင်ႈၼၼ်ႉ တေသုင်လိူဝ်ႁိုဝ် တေတႅမ်ႇလိူဝ် ႁႃႈပွၵ်ႈ။ ဢႅတ်ႉ သုင်သုတ်း၊ ဢၼ်လၢမ်းၶၢတ်ႈမႅၼ်ႈသေပိူၼ်ႈၼၼ်ႉ ဢွင်ႇပေႉ။",
+  "versusTextHigherPass": "သူင်ႇၽူင်းၵႂႃႇတီႈ",
+  "versusTextHigherProgress": "ၶေႃႈလၢမ်းၶၢတ်ႈ",
+  "versusTextHigherReady": "ၼႄဝႂ်ၶႃႈ",
+  "versusTextHigherWrong": "ဢမ်ႇၸႂ်ႈတႄႉတႄႉ!",
+  "versusTextHighFive": "ပၢင်တိုၵ်းၶိုၼ်း",
+  "versusTextHighFiveInfo": "ယိုတ်ႈမိုဝ်းဢွၵ်ႇ၊ ၶတ်းၸႂ် တဵၵ်းမိုဝ်း ၽူႈလဵၼ်ႈတၢင်ႇၵေႃႉ ၵွၼ်ႇၶဝ်ပႆႇၸၼ်ဢွၵ်ႇ။ လႅၵ်ႈလၢႆႈပုၼ်ႈၽွၼ်း ဝၢႆးသေ ၶတ်းၸႂ်ၵူႈပွၵ်ႈ။",
+  "versusTextJokeDuel": "ပၢင်တိုၵ်း လွင်ႈလဵၼ်ႈၸိူင်းဢမ်ႇလီ",
+  "versusTextJokeDuelInfo": "လႅၵ်ႈလၢႆႈလၢတ်ႈၵႂၢမ်းလဵၼ်ႈ ဢၼ်ဢမ်ႇႁွင်ႉႁႆႈ။ ၽူႈလဵၼ်ႈဢၼ်ႁွင်ႉဢွၼ်တၢင်းသုတ်းၼၼ်ႉ သုမ်း။ သင်ဝႃႈ ဢမ်ႇႁွင်ႉႁႆႈၼႆ ၸုမ်းၶဝ်လိူၵ်ႈဢဝ် ဢၼ်လီမူၼ်ႈသိူဝ်းသေပိူၼ်ႈ။",
+  "versusTextLightFalseStart": "တႄႇၽိတ်း",
+  "versusTextLightFinished": "ယဝ်ႉတူဝ်ႈ",
+  "versusTextLightNoReaction": "ဢမ်ႇမီးလွင်ႈတုမ်ႉတွပ်ႇသင်",
+  "versusTextLightNow": "ၵႂႃႇ!",
+  "versusTextLightPress": "ၵွၵ်ႉၼမ်ႉ!",
+  "versusTextLightWait": "ပႂ်ႉ",
+  "versusTextLower": "တႂ်ႈ",
+  "versusTextMatched": "ဢၼ်ထုၵ်ႇၵၼ်",
+  "versusTextMemory": "လွင်ႈမၢႆတွင်း",
+  "versusTextMemoryInfo": "ႁႃၵူႈဢၼ်ထုၵ်ႇၵၼ်။ ပၢင်ၶေႉၶဵင်ႇ ပၼ်ၶၢဝ်းယၢမ်းထႅင်ႈ။",
+  "versusTextObjectFlirtDuel": "ၶူဝ်းၶွင် ၸၼ်ၸႂ် duel",
+  "versusTextObjectFlirtDuelInfo": "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ ႁဵတ်းလွင်ႈလဵၼ်ႈ ဢၼ်ၶူင်သၢင်ႈ လွင်ႈယွင်ႈယေႃး ၶူဝ်းၶွင်ဢၼ်ဢမ်ႇမီးၸႂ် မိူၼ်ၼင်ႇ ၾႆး ဢမ်ႇၼၼ် ၽႃႈၼွၼ်း။ ၸုမ်းပၼ်သဵင် တႃႇတေၼႄ ဢၼ်လီမူၼ်ႈသိူဝ်းသေပိူၼ်ႈ။",
+  "versusTextOddsEvens": "ဢွတ်ႉ ဢမ်ႇၼၼ် ဢွတ်ႉ",
+  "versusTextOddsEvensInfo": "လိူၵ်ႈဢဝ် odd ဢမ်ႇၼၼ် even ယဝ်ႉ ၼႄၼိဝ်ႉမိုဝ်း 0 တေႃႇထိုင် 5 ၼိဝ်ႉ မိူဝ်ႈလဵဝ်ၵၼ်။ ဢဝ်မႃးႁူမ်ႈၵၼ်သေ ႁႃၽူႈဢွင်ႇပေႉ။",
+  "versusTextParanormalStoryDuel": "ၸိူင်းဢၼ်ဢမ်ႇမိူၼ်ပိူင်ပဵၼ်",
+  "versusTextParanormalStoryDuelInfo": "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ ၽၢၵ်ႇတွၼ်ႈပၼ် ပိုၼ်းဢၼ်လၢၵ်ႇလၢႆး ဢမ်ႇၼၼ် ဢၼ်လပ်ႉလွင်း ဢၼ်လၢၵ်ႇလၢႆးသေပိူၼ်ႈ။ ၸုမ်းပၼ်သဵင် တႃႇၸိူင်းဢၼ်လီထၢင်ႇထိူမ်လိူဝ်ပိူၼ်ႈ။",
+  "versusTextPerfectTimer": "ၶၢဝ်းယၢမ်းၵိုတ်းဢၼ်တဵမ်ထူၼ်ႈ",
+  "versusTextPerfectTimerInfo": "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ လပ်ႉလွင်းၶတ်းၸႂ် ၵိုတ်းယိုတ်း ၶၢဝ်းယၢမ်း ဢၼ်မီး 5.000 ၸူဝ်ႈမူင်း တႅတ်ႈတေႃးၼၼ်ႉယဝ်ႉ။ ပူၼ်ႉၾူၼ်း ၼႂ်းၵႄႈ ဝၢႆႇ။ ဢၼ်ၸမ်သုတ်းၼၼ်ႉ ပေႉ။",
+  "versusTextPoker": "5-ဝႂ်ၸၼ်ပဝ်ႇၵႃႇ",
+  "versusTextPokerDraw": "မၵ်းမၼ်ႈမိုဝ်း",
+  "versusTextPokerIntro": "ၽူႈလဵၼ်ႈၼိုင်ႈၵေႃႉ လႆႈဝႂ် 5 ဝႂ်သေ ၸၢင်ႈတႅၼ်းလႆႈ 3 ဝႂ်။ မိုဝ်းဢၼ်လီသုတ်း ဢွင်ႇပေႉ။ ပူၼ်ႉၾူၼ်း ၼႂ်းၵႄႈ ဝၢႆႇ။",
+  "versusTextPokerPass": "သူင်ႇၾူၼ်းပၼ်ၽူႈလဵၼ်ႈဢၼ်မီးၸိုဝ်ႈၼၼ်ႉ။ ၶဝ်ၵူၺ်း ႁႂ်ႈပိုတ်ႇၼႄမိုဝ်းၶဝ်။",
+  "versusTextPokerReveal": "ပိုတ်ႇၼႄၶႅပ်းဝႂ်ၶႃႈ",
+  "versusTextPokerSelection": "လိူၵ်ႈဢဝ် ၶႅပ်းဝႂ် တေႃႇထိုင် သၢမ်ၶႅပ်း တႃႇတေတႅၼ်းတၢင် ဢမ်ႇၼၼ် သိမ်းဝႆႉ ႁႃႈၶႅပ်းၼၼ်ႉ တင်းမူတ်း။",
+  "versusTextPong": "ရႅတ်ႉထရူဝ်ႇပွင်း",
+  "versusTextPongField": "ၶႅပ်းႁၢင်ႈပွင်ႇ။ ဢဝ်ၽႅၼ်ႇၼိူဝ် ဢမ်ႇၼၼ် ၽႅၼ်ႇတႂ်ႈ လႅၵ်ႈလၢႆႈ ႁႂ်ႈယၢဝ်း။",
+  "versusTextPongInfo": "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ ၵုမ်းထိင်း ၽႅၼ်ႇလိၼ် တီႈသုတ်းၾူၼ်းၶဝ်ၼၼ်ႉယဝ်ႉ။ ဢွၼ်တၢင်းသုတ်း တေႃႇထိုင် 3 ဝၢၵ်ႈ ပေႉ။",
+  "versusTextPrecision": "လွင်ႈတႅတ်ႈတေႃး",
+  "versusTextPrecisionAttempt": "ၶတ်းၸႂ်",
+  "versusTextPrecisionInfo": "ၽူႈလဵၼ်ႈတင်းသွင်ၵေႃႉ ၵိုတ်းယိုတ်း လွင်ႈၶၢႆႉတီႈ တူဝ်ၵဝ်ႇ ႁႂ်ႈၸမ်ၵၢင်မၼ်း ၼင်ႇပွင်ပဵၼ်လႆႈ။ ၸဝ်ႈၵဝ်ႇ တေလႆႈၶတ်းၸႂ် ၼိုင်ႈပွၵ်ႈ 3 ပွၵ်ႈ ႁူမ်ႈၵၼ် 15 ၸူဝ်ႈမူင်း။ ၶတ်းၸႂ်ၼိုင်ႈပွၵ်ႈ လႆႈ 100 ဝၢၵ်ႈ၊ ႁူမ်ႈၵၼ်ၼမ်သုတ်း လႆႈဢွင်ႇပေႉ။",
+  "versusTextPrecisionLast": "ၶတ်းၸႂ်ၵမ်းလိုၼ်းသုတ်း",
+  "versusTextPrecisionPoints": "10 ဝၢၵ်ႈ",
+  "versusTextPrecisionStop": "ၵိုတ်း!",
+  "versusTextPrecisionTarget": "ၵိုတ်းယိုတ်း မၢႆတွင်း ဢၼ်ၶၢႆႉၵႂႃႇ တီႈၵၢင်မၼ်း",
+  "versusTextPushUpDuel": "ပၢင်တိုၵ်းတဵၵ်းၶိုၼ်ႈ",
+  "versusTextPushUpDuelInfo": "တင်းသွင်ဢၼ်ၼႆႉ ႁဵတ်းပၼ် ၵၢၼ်ထွၼ်တူဝ် ဢၼ်ၵုမ်းထိင်းလႆႈ ၼမ်ၼမ် ၼႂ်းၶၢဝ်းတၢင်း 20 ၸူဝ်ႈမူင်း။ ၼပ်ႉၶိုၼ်း ဢၼ်ယဝ်ႉတူဝ်ႈလီငၢမ်းၼၼ်ႉၵွႆး၊ ဢၼ်ၼမ်လိူဝ်ၼၼ်ႉ ဢွင်ႇပေႉ။ ပေႃးႁၼ်ၸဵပ်းၼႆ ၵိုတ်း။",
+  "versusTextRockPaper": "မၢၵ်ႇႁိၼ် ၸေႈ ၵႅတ်ႉသ်",
+  "versusTextRockPaperInfo": "တီႈသၢမ်ၼၼ်ႉ တင်းသွင်ၼႄ မၢၵ်ႇႁိၼ် ၸေႈ ဢမ်ႇၼၼ် ၵႅတ်ႉသ်။ ဢၼ်လီသုတ်း ၼႂ်းသၢမ်ဢၼ် ဢွင်ႇပေႉ။",
+  "versusTextSpade": "ၶွၼ်ႉ",
+  "versusTextSquatDuel": "ပၢင်ၶေႉၶဵင်ႇ ၵူမ်ႈၵွမ်း",
+  "versusTextSquatDuelInfo": "တင်းသွင်ၵေႃႉၼႆႉ ႁဵတ်းလႆႈ လွင်ႈၵူင်ၶေႃး ဢၼ်ၵုမ်းထိင်းလႆႈ ၼမ်ၼမ် ၼႂ်းၶၢဝ်းတၢင်း 20 ၸူဝ်ႈမူင်း။ ၼပ်ႉသွၼ်ႇ ႁႂ်ႈယဝ်ႉတူဝ်ႈလီငၢမ်းၵူၺ်း၊ ဢၼ်ၼမ်လိူဝ်ၼၼ်ႉ ဢွင်ႇပေႉ။ ပေႃးႁၼ်ၸဵပ်းၼႆ ၵိုတ်း။",
+  "versusTextStaring": "ပၢင်ၶေႉၶဵင်ႇတူၺ်း",
+  "versusTextStaringInfo": "တူၺ်းၼႃႈၵၼ်၊ ၵေႃႉဢၼ်ၸၵ်းတႃ ဢမ်ႇၼၼ် ႁွင်ႉႁႆႈဢွၼ်တၢင်းသုတ်းၼၼ်ႉ သုမ်း။",
+  "versusTextStart": "တႄႇ",
+  "versusTextTap": "ၵွၵ်ႉၼမ်ႉ!",
+  "versusTextTapRace": "ၼဵၵ်း sprint",
+  "versusTextTapRaceInfo": "ၽူႈလဵၼ်ႈတင်းသွင်ၵေႃႉ ၼဵၵ်းၼဵၼ်ၽႂ်မၼ်း ႁႂ်ႈဝႆးဝႆး တႃႇၶၢဝ်းတၢင်း 10 ၸူဝ်ႈမူင်း။ ဢၼ်လႆႈၶႅပ်းၼမ်သေပိူၼ်ႈၼၼ်ႉ ဢွင်ႇပေႉ။",
+  "versusTextThumbWar": "ပၢင်တိုၵ်းၼိဝ်ႉမိုဝ်း",
+  "versusTextThumbWarInfo": "ပိၵ်ႉမိုဝ်းသေ ၶတ်းၸႂ် ပိတ်ႉၼိဝ်ႉမိုဝ်း ၽူႈလဵၼ်ႈတၢင်ႇၵေႃႉ တႃႇၶၢဝ်းတၢင်း သၢမ်ၸူဝ်ႈမူင်း။",
+  "versusTextTicTacToe": "တိၵ်ႉတၵ်ႉ",
+  "versusTextTicTacToeInfo": "ဢဝ်ပိၼ်ႇပၢႆႇၵၼ်။ ႁဵတ်းသၢႆသၢမ်သၢႆ ႁႂ်ႈဢွင်ႇပေႉ။",
+  "versusTextTrafficLight": "သၢႆလႅင်းတၢင်း",
+  "versusTextTrafficLightInfo": "ပႂ်ႉသီၶဵဝ်ယဝ်ႉ ၼဵၵ်းတီႈၼဵၼ်တူဝ်ၵဝ်ႇ။ တဵၵ်းမိူဝ်ႈပဵၼ်သီလႅင်ၼၼ်ႉ ပဵၼ်လွင်ႈတႄႇၽိတ်းသေ သုမ်း။ ဢၼ်တုမ်ႉတွပ်ႇဝႆးသေပိူၼ်ႈၼၼ်ႉ ဢွင်ႇပေႉ။",
+  "versusTextTurn": "ပိၼ်ႇ:",
+  "versusTextTwerkDuel": "ပၢင်တိုၵ်း Twerk",
+  "versusTextTwerkDuelInfo": "ၽူႈလဵၼ်ႈတင်းသွင်ၵေႃႉ ၼႄတၢင်းၵႃႈ twerk ပွတ်း။ ၸုမ်းပၼ်သဵင် တႃႇတေၼႄ ဢၼ်ပဵၼ် မူႇမၼ်းလိူဝ်ပိူၼ်ႈ၊ ၶဝ်ႈႁူမ်ႈၸွမ်းၼႆႉ ပဵၼ်တၢင်းလိူၵ်ႈ။",
+  "versusTextVersus": "တေႃႇၵၼ်",
+  "versusTextVs": "VS",
+  "versusTextWanted": "ႁႃ",
+  "versusTextWantedFind": "ႁႃ",
+  "versusTextWantedInfo": "ႁႃတူၺ်း ႁၢင်ႈၽၢင် ဢၼ်ထုၵ်ႇမႅၼ်ႈၵၼ် 3 ဢၼ် ၼႂ်းၵႄႈ ၶႅပ်းႁၢင်ႈ ဢၼ်ၶၢႆႉၵႂႃႇမႃး 35 ဢၼ် ဢၼ်မီးၼႂ်း တူင်ႇဝူင်းတူဝ်ၵဝ်ႇၼၼ်ႉ။ ဢွၼ်တၢင်းသုတ်း တႃႇႁႃ 3 ဢွင်ႇပေႉတင်းမူတ်း။ ဝၢႆးသေ 20 ၸူဝ်ႈမူင်းယဝ်ႉ ဢၼ်လႆႈၶႅပ်းၼမ်လိူဝ်ၼၼ်ႉ ဢွင်ႇပေႉ၊ ၶႅပ်းၵၢင်ၸႂ်ၽဵင်ႇၵၼ် ပဵၼ်ၶႅပ်းၵၢင်ၸႂ်။",
+  "versusTextWins": "ဢွင်ႇပေႉ!",
+  "volumeTooltip": "သဵင်",
+  "wait": "ပႂ်ႉ...",
+  "webLoadGamesFailed": "ဢမ်ႇၸၢင်ႈ load ၵဵမ်းလႆႈ။ တူၺ်းလွင်ႈၵပ်းသိုပ်ႇၸဝ်ႈၵဝ်ႇ။",
+  "whatDoYouPreferUpper": "သူတေလိုလၢႆးလႂ်?",
+  "winsHidalgosToDistribute": "{count, plural, =1{ပေႉ 1 ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ} other{ပေႉ {count} ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ပေႉ 1 ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ} other{ပေႉ {count} ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "ၵဝ်ၶႃႈဢမ်ႇယၢမ်ႈ..."
 }

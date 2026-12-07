@@ -1,13 +1,14 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
-import 'package:wombo_combo_test_target/l10n/christmas_team_localizations.dart';
-import 'package:wombo_combo_test_target/l10n/appearance_translations.dart';
+import 'package:wombo_combo_test_target/l10n/app_localizations_data.dart';
 
 void main() {
   test('Christmas team labels cover every translated UI locale', () {
-    final keys = appearanceTranslations.keys.toSet();
-    expect(christmasTeamLocalizations.keys.toSet(), keys);
+    final rows = appLocalizationData.entries;
+    final keys = rows.where((entry) => entry.value.containsKey('manageTeam')).map((entry) => entry.key).toSet();
+    expect(rows.where((entry) => entry.value.containsKey('christmasGoodTeam')).map((entry) => entry.key).toSet(), keys);
+    expect(rows.where((entry) => entry.value.containsKey('christmasNaughtyTeam')).map((entry) => entry.key).toSet(), keys);
     for (final locale in AppLocalizations.supportedLocales) {
       final l10n = AppLocalizations(locale);
       final good = l10n.teamName(blue: true, christmas: true);

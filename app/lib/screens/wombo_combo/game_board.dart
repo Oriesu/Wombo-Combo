@@ -20,7 +20,8 @@ enum BoardCellType {
   finishDrink,
   drinkAction,
   preference,
-  communist
+  communist,
+  versus
 }
 
 final class BoardCell {
@@ -65,6 +66,7 @@ class GameBoard extends StatelessWidget {
       case BoardCellType.end:
         return const Color(0xFF483D8B);
       case BoardCellType.rule:
+      case BoardCellType.versus:
         return const Color(0xFFFF4500);
       case BoardCellType.challenge:
         return const Color(0xFFFF00CC);
@@ -213,6 +215,7 @@ class GameBoard extends StatelessWidget {
             BoardCellType.start => '',
             BoardCellType.end => '',
             BoardCellType.rule => context.l10n.cellRuleTitle,
+            BoardCellType.versus => context.l10n.versusText('versus'),
             BoardCellType.challenge => context.l10n.cellChallengeTitle,
             BoardCellType.yoNunca => context.l10n.gameYoNunca,
             BoardCellType.geek => context.l10n.cellGeekQuestionTitle,

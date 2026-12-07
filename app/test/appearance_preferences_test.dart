@@ -42,6 +42,32 @@ void main() {
     }
   });
 
+  test('appearance egg remains collectible with Easter interface disabled or previewed off', () async {
+    SharedPreferences.setMockInitialValues({});
+    final controller = AppEventThemeController.instance;
+    await controller.applyPreferences(eventsEnabled: true);
+    controller.setReviewTheme(AppEventTheme.easter);
+    try {
+      expect(controller.canCollectEasterEgg('one_two_three'), isTrue);
+      controller.previewEventsEnabled(false);
+      expect(controller.selected, AppEventTheme.normal);
+      expect(controller.eventsEnabled, isTrue);
+      expect(controller.canCollectEasterEgg('one_two_three'), isTrue);
+      expect(controller.canCollectEasterEgg('impostor'), isFalse);
+      controller.cancelEventsPreview();
+      expect(controller.selected, AppEventTheme.easter);
+      await controller.applyPreferences(eventsEnabled: false);
+      expect(controller.selected, AppEventTheme.normal);
+      expect(controller.canCollectEasterEgg('one_two_three'), isTrue);
+      controller.setReviewTheme(AppEventTheme.halloween);
+      expect(controller.canCollectEasterEgg('one_two_three'), isFalse);
+    } finally {
+      controller.setReviewTheme(null);
+      controller.cancelEventsPreview();
+      await controller.applyPreferences(eventsEnabled: true);
+    }
+  });
+
   test('opaque RGB accepts pure black and white', () {
     expect(AppEventThemeController.validColor(Colors.black), isTrue);
     expect(AppEventThemeController.validColor(Colors.white), isTrue);
@@ -95,6 +121,39 @@ void main() {
       await controller.applyPreferences(eventsEnabled: true, lightColor: AppEventThemeController.defaultColor);
     }
   });
+  test('dark RGB is independent and persists on Apply with readable contrast', () async {
+    SharedPreferences.setMockInitialValues({});
+    final controller = AppEventThemeController.instance;
+    final dark = AppDarkModeController.instance;
+    const accent = Color(0xFF00CCFF);
+    await controller.applyPreferences(eventsEnabled: false, darkColor: Colors.white, lightColor: AppEventThemeController.defaultColor);
+    dark.previewDarkMode(true);
+    try {
+      controller.previewDarkColor(accent);
+      expect(controller.darkColor, Colors.white);
+      expect(AppEventPalette.uiWhite, accent);
+      expect(AppEventPalette.headingColor, accent);
+      expect(controller.lightColor, AppEventThemeController.defaultColor);
+      controller.cancelAppearancePreview();
+      expect(AppEventPalette.uiWhite, Colors.white);
+      controller.previewDarkColor(Colors.black);
+      expect(AppEventPalette.darkInk.computeLuminance(), greaterThanOrEqualTo(0.175));
+      await controller.applyPreferences(eventsEnabled: false, darkColor: accent);
+      expect(controller.darkColorPreview.value, isNull);
+      final prefs = await SharedPreferences.getInstance();
+      expect(prefs.getInt(AppEventThemeController.darkColorKey), accent.toARGB32());
+      controller.previewEventsEnabled(true);
+      controller.setReviewTheme(AppEventTheme.halloween);
+      expect(AppEventPalette.uiWhite, Colors.white);
+      expect(AppEventPalette.headingColor, isNot(accent));
+    } finally {
+      controller.cancelAppearancePreview();
+      controller.setReviewTheme(null);
+      dark.cancelDarkModePreview();
+      await controller.applyPreferences(eventsEnabled: true, darkColor: Colors.white);
+    }
+  });
+
   test('event switch preview does not change committed preferences', () async {
     SharedPreferences.setMockInitialValues({});
     final controller = AppEventThemeController.instance;

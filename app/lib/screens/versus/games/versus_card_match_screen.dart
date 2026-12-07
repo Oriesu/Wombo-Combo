@@ -249,25 +249,9 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
         height: height,
         child: ElevatedButton(
           onPressed: enabled ? () => _tap(player) : null,
-          style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-            backgroundColor: color,
-            foregroundColor: playerForeground,
-            disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill : AppEventPalette.christmasDarkStyled
-              ? AppEventPalette.christmasDisabledRed : color.withValues(alpha: 0.57),
-            disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText : AppEventPalette.christmasDarkStyled
-              ? AppEventPalette.christmasDisabledOnRed : playerForeground,
-            padding: const EdgeInsets.all(8),
-            minimumSize: const Size(0, 48),
-            shape: RoundedRectangleBorder(
-              borderRadius: LightButtonTone.first.active ? LightButtonTone.borderRadius : BorderRadius.circular(14),
-              side: BorderSide(
-                color: AppEventPalette.christmasDarkStyled && (!enabled)
-                  ? AppEventPalette.christmasDisabledRedBorder
-                  : (AppEventPalette.isSeasonal ? AppEventPalette.border(context) : (highContrast ? Colors.white : Colors.white38)),
-                width: AppEventPalette.isSeasonal ? 2 : (highContrast ? 2 : 1)
-              )
-            )
-          )),
+          style: GameActionButton.playerStyle(context, fill: color, foreground: playerForeground,
+            enabled: enabled, highContrast: highContrast, disabledAlpha: 0.57,
+            padding: const EdgeInsets.all(8), minimumSize: const Size(0, 48)),
           child: FittedBox(
             fit: BoxFit.scaleDown,
             child: Column(

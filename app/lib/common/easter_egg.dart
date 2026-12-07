@@ -94,7 +94,7 @@ class _EasterReplacementState extends State<EasterReplacement> with WidgetsBindi
   @override
   Widget build(BuildContext context) {
     final id = EasterReplacement.ids[widget.number]!;
-    if (!AppEventPalette.isEaster) return widget.original;
+    if (!AppEventThemeController.instance.canCollectEasterEgg(id)) return widget.original;
     return ValueListenableBuilder<Set<String>>(valueListenable: collected, builder: (context, saved, _) {
       if (saved.contains(id)) return widget.original;
       return FutureBuilder<bool>(future: found, builder: (context, snapshot) {
