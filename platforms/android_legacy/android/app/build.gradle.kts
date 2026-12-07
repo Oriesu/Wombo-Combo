@@ -42,7 +42,7 @@ android {
         maxSdk = 23
         targetSdk = 36
         versionCode = 93
-        versionName = "3.0.6"
+        versionName = "3.1.1"
     }
 
     signingConfigs {
