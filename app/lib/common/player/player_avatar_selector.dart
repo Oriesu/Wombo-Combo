@@ -136,7 +136,8 @@ class _PlayerAvatarSelectorState extends State<_PlayerAvatarSelector> {
               }
             )),
             if (!canEdit)
-              TextButton(onPressed: () => openRewardShop(context), child: Text(context.l10n.shopText('title')))
+              TextButton(onPressed: () => openRewardShop(context), style: TextButton.styleFrom(foregroundColor: accent),
+                child: Text(context.l10n.shopText('title')))
           ])
         )
       );

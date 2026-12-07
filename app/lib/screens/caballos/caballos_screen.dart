@@ -704,7 +704,6 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
 
   Widget _buildRaceStartOverlay() {
     final metrics = OverlayLayoutMetrics(MediaQuery.sizeOf(context));
-    final darkOverlay = AppAccessibility.highContrast(context) || Theme.of(context).brightness == Brightness.dark;
     final horses = CaballosLogic.suits.map((suit) => logic.horses[suit]).whereType<Horse>().toList();
 
     return Positioned.fill(
@@ -716,17 +715,10 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
           child: Center(
             child: ConstrainedBox(
               constraints: BoxConstraints(maxWidth: metrics.dialogWidth(430)),
-              child: GamePanel(
+              child: Container(
                 width: double.infinity,
                 padding: EdgeInsets.all(metrics.padding(24)),
-                darkBackground: darkOverlay,
-                radius: 22,
-                borderColor: AppEventPalette.neutralInk(Colors.white24),
-                gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight,
-                  colors: [AppEventPalette.normalTone(const Color(0xFF24103D), 0.30), AppEventPalette.normalTone(const Color(0xFF3A123B), 0.40)]),
-                shadows: [
-                  BoxShadow(color: Colors.black.withValues(alpha: 0.45), blurRadius: 18, offset: const Offset(0, 10))
-                ],
+                decoration: gameOverlayDecoration(context),
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [

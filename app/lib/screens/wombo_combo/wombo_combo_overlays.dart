@@ -15,15 +15,16 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
   }) => BoxDecoration(
     color: AppEventPalette.christmasInvertedStyle
         ? AppEventPalette.christmasInsetFill
-        : (regularFill ?? Colors.white.withValues(alpha: 0.1)),
+        : LightButtonTone.darkActive ? Colors.black : (regularFill ?? Colors.white.withValues(alpha: 0.1)),
     borderRadius: BorderRadius.circular(radius),
     border: AppEventPalette.christmasInvertedStyle
         ? Border.all(color: AppEventPalette.christmasInsetBorder)
-        : (regularOutline == null ? null : Border.all(color: regularOutline))
+        : LightButtonTone.darkActive ? Border.all(color: AppEventPalette.darkInk)
+          : (regularOutline == null ? null : Border.all(color: regularOutline))
   );
 
   Color get _overlayInsetText => AppEventPalette.christmasInvertedStyle
-      ? AppEventPalette.christmasInsetForeground : AppEventPalette.festiveNeutral;
+      ? AppEventPalette.christmasInsetForeground : AppEventPalette.overlayAccent(context);
 
   Color get _christmasTimerWarning => AppEventPalette.darkAppearance ? AppEventPalette.christmasAccentRed : const Color(0xFFFFC5CD);
 
@@ -51,7 +52,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
           child: Text(
             context.l10n.cellNumber(position),
             style: TextStyle(color: AppEventPalette.christmasInvertedStyle
-                  ? _overlayInsetText : const Color(0xFF00CCFF),
+                  ? _overlayInsetText : LightButtonTone.darkActive ? AppEventPalette.darkInk : const Color(0xFF00CCFF),
                   fontSize: metrics.font(14, minimum: 10), fontWeight: FontWeight.w600)
           )
         )
@@ -59,20 +60,17 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
     )
   );
 
-  Widget _overlayPanel(OverlayLayoutMetrics metrics, Widget child, {double padding = 30, double shadowOffset = 20}) => GamePanel(
+  Widget _overlayPanel(OverlayLayoutMetrics metrics, Widget child, {double padding = 30}) => Container(
     width: metrics.dialogWidth(), constraints: BoxConstraints(maxWidth: metrics.dialogWidth()),
     margin: EdgeInsets.all(metrics.gap(20)), padding: EdgeInsets.all(metrics.padding(padding)),
-    color: AppEventPalette.normalTone(const Color(0xFF2a0044), 0.34), radius: 25,
-    borderColor: AppEventPalette.uiWhite.withValues(alpha: 0.2),
-    shadows: [BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: 30, offset: Offset(0, shadowOffset))],
+    decoration: gameOverlayDecoration(context),
     child: child
   );
 
   Widget _overlayTitle(OverlayLayoutMetrics metrics, String text, {double size = 32}) => Text(
     text, textAlign: TextAlign.center, style: TextStyle(
       fontSize: metrics.font(size, minimum: 18), fontWeight: FontWeight.bold,
-      color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen
-          : AppEventPalette.isChristmas ? AppEventPalette.festiveNeutral : const Color(0xFFFFCC00),
+      color: AppEventPalette.overlayAccent(context),
       shadows: const [Shadow(blurRadius: 10, color: Colors.black)]
     )
   );
@@ -155,7 +153,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                               style: TextStyle(
                                 fontSize: metrics.font(19.2, minimum: 10),
                                 color: AppEventPalette.christmasInvertedStyle
-                                  ? _overlayInsetText : const Color(0xFF00CC55),
+                                  ? _overlayInsetText : LightButtonTone.darkActive ? AppEventPalette.darkInk : const Color(0xFF00CC55),
                                 fontWeight: FontWeight.w600,
                                 fontStyle: FontStyle.italic
                               ),
@@ -234,8 +232,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                           maxFontSize: metrics.font(24, minimum: 18),
                           minFontSize: metrics.font(14, minimum: 12),
                           style: TextStyle(
-                            color: AppEventPalette.christmasInvertedStyle
-                              ? _overlayInsetText : const Color(0xFFFFC107),
+                            color: _overlayInsetText,
                             fontWeight: FontWeight.w500,
                             height: 1.4
                           ),
@@ -253,12 +250,16 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                             gameLogic.start123Timer();
                           },
                           style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-                            backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : LightButtonTone.first.fill(context, const Color(0xFF00CCFF)),
-                            foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground
-                              : LightButtonTone.first.foreground(context, AppEventPalette.onBlueText(Colors.white)),
+                            backgroundColor: AppEventPalette.christmasInvertedStyle ? AppEventPalette.christmasInsetFill
+                              : AppEventPalette.isSeasonal ? AppEventPalette.action(context)
+                                : LightButtonTone.first.fill(context, const Color(0xFF00CCFF)),
+                            foregroundColor: AppEventPalette.christmasInvertedStyle ? AppEventPalette.christmasInsetForeground
+                              : AppEventPalette.isSeasonal ? AppEventPalette.actionText(context)
+                                : LightButtonTone.first.foreground(context, AppEventPalette.onBlueText(Colors.white)),
                             padding: EdgeInsets.symmetric(horizontal: metrics.padding(32), vertical: metrics.gap(16)),
                             shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-                              side: AppEventPalette.isChristmas ? BorderSide(color: AppEventPalette.christmasInsetBorder) : BorderSide.none),
+                              side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.christmasInvertedStyle
+                              ? AppEventPalette.christmasInsetBorder : AppEventPalette.border(context)) : BorderSide.none),
                             minimumSize: Size(metrics.dialogWidth() * 0.5, metrics.buttonHeight)
                           )),
                           child: Text(
@@ -289,9 +290,11 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                               AppAudioController.instance.playTick();
                               gameLogic.skipTimer();
                             },
-                            style: ElevatedButton.styleFrom(
-                              backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : Colors.white.withValues(alpha: 0.2),
-                              foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground : AppEventPalette.uiWhite,
+                            style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+                              backgroundColor: AppEventPalette.christmasInvertedStyle ? AppEventPalette.christmasInsetFill
+                                : AppEventPalette.isSeasonal ? AppEventPalette.action(context) : Colors.white.withValues(alpha: 0.2),
+                              foregroundColor: AppEventPalette.christmasInvertedStyle ? AppEventPalette.christmasInsetForeground
+                                : AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : AppEventPalette.uiWhite,
                               padding: EdgeInsets.symmetric(horizontal: metrics.padding(24), vertical: metrics.gap(14)),
                               shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(12),
@@ -299,7 +302,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                                   : AppEventPalette.neutralInk(Colors.white30))
                               ),
                               minimumSize: Size(metrics.buttonHeight, metrics.buttonHeight)
-                            ),
+                            )),
                             child: Text(
                               context.l10n.skipTimer,
                               textAlign: TextAlign.center,
@@ -333,18 +336,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
             constraints: BoxConstraints(maxWidth: metrics.dialogWidth()),
             margin: EdgeInsets.all(metrics.gap(20)),
             padding: EdgeInsets.all(metrics.padding(25)),
-            decoration: BoxDecoration(
-              color: AppEventPalette.isChristmas ? AppEventPalette.panelColor
-                : (AppAccessibility.highContrast(context) ? Colors.black : AppEventPalette.background(context).color),
-              gradient: AppAccessibility.highContrast(context)
-                  ? null : AppEventPalette.background(context).gradient,
-              borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: AppEventPalette.isChristmas ? AppEventPalette.border(context)
-                : AppEventPalette.uiWhite.withValues(alpha: 0.2)),
-              boxShadow: [
-                BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: 20, offset: const Offset(0, 10))
-              ]
-            ),
+            decoration: gameOverlayDecoration(context),
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
@@ -380,16 +372,18 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                     gameLogic.showTimeoutMessageFlag = false;
                     gameLogic.nextPlayer();
                   },
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : const Color(0xFF00CCFF),
-                    foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground
-                      : AppEventPalette.onBlueText(Colors.white),
+                  style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+                    backgroundColor: AppEventPalette.christmasInvertedStyle ? AppEventPalette.christmasInsetFill
+                        : AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.first.fill(context, const Color(0xFF00CCFF)),
+                    foregroundColor: AppEventPalette.christmasInvertedStyle ? AppEventPalette.christmasInsetForeground
+                        : AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : LightButtonTone.first.foreground(context, Colors.white),
                     padding: EdgeInsets.symmetric(horizontal: metrics.padding(32), vertical: metrics.gap(14)),
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
-                              side: AppEventPalette.isChristmas ? BorderSide(color: AppEventPalette.christmasInsetBorder) : BorderSide.none),
+                              side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.christmasInvertedStyle
+                              ? AppEventPalette.christmasInsetBorder : AppEventPalette.border(context)) : BorderSide.none),
                     minimumSize: Size(metrics.dialogWidth() * 0.5, metrics.buttonHeight),
                     elevation: 0
-                  ),
+                  )),
                   child: Text(
                     context.l10n.continueButton,
                     textAlign: TextAlign.center,
@@ -407,15 +401,18 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
     );
   }
 
-  ButtonStyle _victoryButtonStyle(OverlayLayoutMetrics metrics, Color fill) => ElevatedButton.styleFrom(
-    backgroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetFill : fill,
-    foregroundColor: AppEventPalette.isChristmas ? AppEventPalette.christmasInsetForeground : Colors.white,
+  ButtonStyle _victoryButtonStyle(OverlayLayoutMetrics metrics, Color fill) => LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+    backgroundColor: AppEventPalette.christmasInvertedStyle ? AppEventPalette.christmasInsetFill
+        : AppEventPalette.isSeasonal ? AppEventPalette.action(context) : fill,
+    foregroundColor: AppEventPalette.christmasInvertedStyle ? AppEventPalette.christmasInsetForeground
+        : AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
     padding: EdgeInsets.symmetric(horizontal: metrics.padding(24), vertical: metrics.gap(16)),
     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
-      side: AppEventPalette.isChristmas ? BorderSide(color: AppEventPalette.christmasInsetBorder) : BorderSide.none),
+      side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.christmasInvertedStyle
+                              ? AppEventPalette.christmasInsetBorder : AppEventPalette.border(context)) : BorderSide.none),
     elevation: 6, shadowColor: (AppEventPalette.isChristmas ? AppEventPalette.christmasInsetBorder : fill).withValues(alpha: 0.4),
     minimumSize: Size(metrics.buttonHeight, metrics.buttonHeight)
-  );
+  ));
 
   Widget _buildVictoryOverlay(BuildContext context, WomboComboLogic gameLogic) {
     final metrics = OverlayLayoutMetrics(MediaQuery.sizeOf(context));
@@ -482,7 +479,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                   )
                 )
               ]
-            ), padding: 40, shadowOffset: 15
+            ), padding: 40
           )
         )
       )

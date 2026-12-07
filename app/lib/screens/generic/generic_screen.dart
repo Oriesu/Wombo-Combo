@@ -737,19 +737,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
       width: contentWidth,
       constraints: BoxConstraints(maxHeight: metrics.height * 0.76),
       padding: EdgeInsets.all(pad),
-      decoration: BoxDecoration(
-        color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-            ? AppEventPalette.panelColor
-            : (AppEventPalette.isSeasonal ? AppEventPalette.overlayBackground(context)
-                : (AppAccessibility.highContrast(context) ? Colors.black : AppEventPalette.background(context).color)),
-        gradient: AppEventPalette.isSeasonal || AppAccessibility.highContrast(context)
-            ? null : AppEventPalette.background(context).gradient,
-        borderRadius: BorderRadius.circular(contentWidth * 0.045),
-        border: Border.all(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context) : AppEventPalette.uiWhite.withValues(alpha: 0.2)),
-        boxShadow: [
-          BoxShadow(color: Colors.black.withValues(alpha: 0.5), blurRadius: metrics.padding(20), offset: Offset(0, metrics.gap(10)))
-        ]
-      ),
+      decoration: gameOverlayDecoration(context),
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -762,7 +750,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                   style: TextStyle(
                     fontSize: (contentWidth * 0.052).clamp(18.0, 24.0).toDouble() * LayoutMetrics.safety,
                     fontWeight: FontWeight.w700,
-                    color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF00CC)
+                    color: AppEventPalette.overlayAccent(context)
                   ),
                   textAlign: TextAlign.center
                 )

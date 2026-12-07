@@ -139,9 +139,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
       final darkMode = _dark.effectiveEnabled;
       final highContrast = _dark.effectiveHighContrast;
       final useGradient = !AppEventPalette.isSeasonal && !highContrast && !_dark.effectiveEnabled;
-      final border = AppEventPalette.isSeasonal
-          ? AppEventPalette.border(context)
-          : (highContrast ? AppEventPalette.uiWhite : Colors.white.withValues(alpha: 0.16));
+      final border = gameOverlayBorder(context);
       final titleColor = AppEventPalette.isSeasonal ? accent : AppEventPalette.uiWhite;
       final actionFill = !AppEventPalette.isSeasonal && _dark.effectiveEnabled
           ? Colors.black : AppEventPalette.isSeasonal

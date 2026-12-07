@@ -1029,7 +1029,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
               Text(
                 context.l10n.rouletteResult,
                 style: TextStyle(
-                  color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF00CC),
+                  color: AppEventPalette.overlayAccent(context),
                   fontSize: LayoutMetrics.font(context, 18),
                   fontWeight: FontWeight.w700
                 ),
@@ -1039,7 +1039,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
               Text(
                 numero.toString(),
                 style: TextStyle(
-                  color: AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFF00CCFF),
+                  color: AppEventPalette.overlayAccent(context),
                   fontSize: LayoutMetrics.font(context, 36),
                   fontWeight: FontWeight.w800
                 )
@@ -1050,8 +1050,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                   color: AppEventPalette.christmasDarkStyled
                       ? AppEventPalette.overlayAccent(context)
                       : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.festiveNeutral
-                        : (usesWebGameLayout ? (color == 'rojo' ? Colors.red : color == 'negro' ? Colors.black : Colors.green)
-                          : (color == 'rojo' ? Colors.redAccent : color == 'negro' ? AppEventPalette.lightTextColor(Colors.white) : Colors.lightGreenAccent))),
+                        : (color == 'rojo' ? Colors.redAccent : color == 'negro' ? AppEventPalette.lightTextColor(Colors.white)
+                            : Colors.lightGreenAccent)),
                   fontSize: LayoutMetrics.font(context, 16),
                   fontWeight: FontWeight.w600
                 )
@@ -1113,11 +1113,11 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                     logic.reiniciarParaSiguienteRonda();
                   });
                 },
-                style: ElevatedButton.styleFrom(
+                style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                   backgroundColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetFill
                     : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
                       ? AppEventPalette.primary(context)
-                      : (AppEventPalette.isSeasonal ? AppEventPalette.action(context) : const Color(0xFFFF00CC))),
+                      : (AppEventPalette.isSeasonal ? AppEventPalette.action(context) : LightButtonTone.second.fill(context, const Color(0xFFFF00CC)))),
                   foregroundColor: AppEventPalette.christmasDarkStyled
                       ? AppEventPalette.christmasInsetForeground
                       : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
@@ -1127,7 +1127,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12),
                     side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.christmasDarkStyled
                             ? AppEventPalette.christmasInsetBorder : AppEventPalette.border(context), width: 2) : BorderSide.none)
-                ),
+                )),
                 child: Text(context.l10n.continueButton, textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w600))
               )
             ]

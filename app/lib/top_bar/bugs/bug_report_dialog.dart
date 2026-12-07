@@ -37,13 +37,15 @@ class BugReportDialog extends StatefulWidget {
 
 class _BugReportDialogState extends State<BugReportDialog> {
   bool get _christmasLight => AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance && !AppAccessibility.highContrast(context);
-  Color get _accent => AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF00CC);
+  Color get _accent => AppEventPalette.overlayAccent(context);
   bool get _christmasDark => AppEventPalette.christmasDarkStyled;
   Color get _controlColor => _christmasLight ? AppEventPalette.primary(context)
-      : (_christmasDark ? AppEventPalette.darkChristmasGreen : _accent);
+      : (_christmasDark ? AppEventPalette.darkChristmasGreen
+          : AppEventPalette.isSeasonal ? _accent : LightButtonTone.second.fill(context, const Color(0xFFFF00CC)));
   Color get _inputFill => _christmasLight || _christmasDark
       ? _controlColor : AppEventPalette.festiveNeutral.withValues(alpha: 0.07);
-  Color get _inputOutline => AppAccessibility.highContrast(context) && !AppEventPalette.isSeasonal ? AppEventPalette.uiWhite
+  Color get _inputOutline => LightButtonTone.darkActive || (AppAccessibility.highContrast(context) && !AppEventPalette.isSeasonal)
+      ? AppEventPalette.uiWhite
       : _christmasDark ? AppEventPalette.christmasInsetBorder
       : (_christmasLight ? AppEventPalette.festiveNeutral : AppEventPalette.neutralInk(Colors.white12));
   Color get _inputText => _christmasDark ? AppEventPalette.christmasInsetForeground : AppEventPalette.lightPrimaryText;
@@ -214,7 +216,8 @@ class _BugReportDialogState extends State<BugReportDialog> {
       value: _category,
       dropdownColor: _christmasLight || _christmasDark ? _controlColor
           : (AppEventPalette.isSeasonal ? AppEventPalette.overlayBackground(context)
-              : (AppAccessibility.highContrast(context) ? const Color(0xFF161616) : const Color(0xFF330033))),
+              : (LightButtonTone.darkActive || AppAccessibility.highContrast(context) ? Colors.black
+                : AppEventPalette.normalTone(const Color(0xFF330033), 0.40))),
       iconEnabledColor: _christmasDark ? _inputText : AppAccessibility.readableText(context, AppEventPalette.festiveNeutral.withAlpha(178)),
       style: TextStyle(
         color: _inputText,
@@ -280,7 +283,7 @@ class _BugReportDialogState extends State<BugReportDialog> {
       width: double.infinity,
       child: ElevatedButton.icon(
         onPressed: _preparingReport || !_hasDetails ? null : _submitReport,
-        style: ElevatedButton.styleFrom(
+        style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
           backgroundColor: _controlColor,
           foregroundColor: _christmasDark ? _inputText
             : (_christmasLight ? AppEventPalette.lightPrimaryText : (AppEventPalette.isSeasonal ? Colors.black : Colors.white)),
@@ -296,7 +299,7 @@ class _BugReportDialogState extends State<BugReportDialog> {
             side: _christmasDark ? BorderSide(color: _preparingReport || !_hasDetails
                   ? AppEventPalette.christmasDisabledGreenBorder : _inputOutline) : BorderSide.none),
           elevation: 0
-        ),
+        )),
         icon: _preparingReport
             ? SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2,
               color: _christmasDark ? _inputText : AppEventPalette.festiveNeutral))

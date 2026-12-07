@@ -14,6 +14,8 @@ The palette button in the top bar opens a dedicated appearance settings screen i
 
 Dark/high-contrast appearance follows the latest confirmed manual change or actual system high-contrast change. The system dark theme does not activate it. The last observed contrast value and the confirmed dark state are stored separately to preserve manual overrides across restarts. See [Accessibility](accessibility.md) for initialization and assistive-technology behavior.
 
+Custom modal overlays share the normal-light background gradient (Material alerts use a matching solid surface), an opaque black background and generic RGB outline in normal dark mode, and the active seasonal surface and outline during events. Titles and neutral controls follow the overlay accent; semantic warning and game-specific indicators retain their distinct meanings. Full-screen appearance and achievements views keep their own layout.
+
 The appearance switches and RGB controls preview the effective appearance, including seasonal assets, without saving settings or updating home-screen widgets. Apply saves preferences, including the drinking-rules preference; Close and back navigation discard unconfirmed edits. A real system contrast change cancels an earlier dark preview. Invalid RGB values cannot enter the preview.
 
 The screen uses native switches, labeled RGB sliders and swatches, a horizontally scrollable color row, a scrollable body and standard page navigation. Appearance and team labels follow the localization fallback chain; see [UI localization](ui-localization.md).

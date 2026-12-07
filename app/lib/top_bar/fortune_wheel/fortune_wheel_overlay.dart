@@ -143,15 +143,10 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
         child: Center(
           child: ConstrainedBox(
             constraints: BoxConstraints(maxWidth: dialogWidth, maxHeight: MediaQuery.sizeOf(context).height * 0.88 * LayoutMetrics.safety),
-            child: GamePanel(
+            child: Container(
               width: double.infinity,
               clipBehavior: Clip.antiAlias,
-              radius: 22,
-              gradient: AppEventPalette.normalOverlayGradient,
-              borderColor: AppEventPalette.uiWhite.withValues(alpha: 0.16),
-              shadows: [
-                BoxShadow(color: Colors.black.withValues(alpha: 0.45), blurRadius: 24, offset: const Offset(0, 12))
-              ],
+              decoration: gameOverlayDecoration(context),
               child: SingleChildScrollView(
                 padding: EdgeInsets.fromLTRB(
                   dialogInset, LayoutMetrics.screenH(context, 12),

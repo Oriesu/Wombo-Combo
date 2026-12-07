@@ -555,12 +555,11 @@ class GameOverlayLayer extends StatelessWidget {
 Color gameAlertBackground(BuildContext context) => AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
     ? AppEventPalette.panelColor
     : (AppEventPalette.isSeasonal ? AppEventPalette.overlayBackground(context)
-        : (AppAccessibility.highContrast(context) ? Colors.black : AppEventPalette.scaffoldColor(context)));
+        : (LightButtonTone.darkActive || AppAccessibility.highContrast(context) ? Colors.black : AppEventPalette.scaffoldColor(context)));
 
 RoundedRectangleBorder gameAlertShape(BuildContext context) => RoundedRectangleBorder(
-  borderRadius: BorderRadius.circular(16),
-  side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
-      : Colors.white.withValues(alpha: 0.2), width: 2)
+  borderRadius: BorderRadius.circular(22),
+  side: BorderSide(color: gameOverlayBorder(context))
 );
 
 /// The same full-screen fade used when entering and leaving a game.
@@ -596,13 +595,16 @@ Future<void> showGameOverlay(BuildContext context, {
   );
 }
 
+Color gameOverlayBorder(BuildContext context) => AppEventPalette.isSeasonal ? AppEventPalette.border(context)
+    : (LightButtonTone.darkActive || AppAccessibility.highContrast(context) ? AppEventPalette.uiWhite : Colors.white.withValues(alpha: 0.16));
+
 BoxDecoration gameOverlayDecoration(BuildContext context) => BoxDecoration(
   color: AppEventPalette.isSeasonal ? AppEventPalette.overlayBackground(context)
-      : (AppAccessibility.highContrast(context) ? Colors.black : null),
-  gradient: AppEventPalette.isSeasonal || AppAccessibility.highContrast(context) ? null : AppEventPalette.normalOverlayGradient,
+      : (LightButtonTone.darkActive || AppAccessibility.highContrast(context) ? Colors.black : null),
+  gradient: AppEventPalette.isSeasonal || LightButtonTone.darkActive || AppAccessibility.highContrast(context)
+      ? null : AppEventPalette.normalOverlayGradient,
   borderRadius: BorderRadius.circular(22),
-  border: Border.all(color: AppEventPalette.isSeasonal || AppAccessibility.highContrast(context)
-      ? AppEventPalette.border(context) : Colors.white.withValues(alpha: 0.16)),
+  border: Border.all(color: gameOverlayBorder(context)),
   boxShadow: [
     BoxShadow(color: Colors.black.withValues(alpha: 0.45), blurRadius: 24, offset: const Offset(0, 12))
   ]

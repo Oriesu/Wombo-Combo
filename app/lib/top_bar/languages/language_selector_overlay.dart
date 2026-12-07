@@ -27,7 +27,7 @@ class LanguageSelectorOverlay extends StatefulWidget {
 }
 
 class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
-  Color get _accent => AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFF29B6F6);
+  Color get _accent => AppEventPalette.overlayAccent(context);
   static const Color _localeOptionBackground = Color(0xFF1B002B);
 
   final _searchFocus = FocusNode();
@@ -235,7 +235,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
         contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(13),
-          borderSide: BorderSide(color: AppEventPalette.neutralInk(Colors.white12))
+          borderSide: BorderSide(color: LightButtonTone.darkActive ? AppEventPalette.darkInk : AppEventPalette.neutralInk(Colors.white12))
         ),
         focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(13), borderSide: BorderSide(color: _accent, width: 1.2)),
         disabledBorder: OutlineInputBorder(
@@ -375,7 +375,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
                       localeTag: option.tag,
                       base: TextStyle(
                         color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen
-                          : (active ? AppEventPalette.textOnInset(Colors.white) : Colors.white60),
+                          : (active ? AppEventPalette.textOnInset(Colors.white) : AppEventPalette.lightTextColor(Colors.white60)),
                         fontSize: LayoutMetrics.font(context, 14),
                         fontWeight: active ? FontWeight.w600 : FontWeight.w400
                       )
