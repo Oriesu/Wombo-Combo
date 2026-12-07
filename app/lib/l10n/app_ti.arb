@@ -573,5 +573,8 @@
     }
   },
   "christmasGoodTeam": "ጽቡቓት ቆልዑ",
-  "christmasNaughtyTeam": "ዘይእዘዙ ቆልዑ"
+  "christmasNaughtyTeam": "ዘይእዘዙ ቆልዑ",
+  "everyoneWins": "ኩሉ ይዕወት!",
+  "boardModeNormal": "መደበኛ",
+  "boardModeWithAlcohol": "ምስ ኣልኮል"
 }

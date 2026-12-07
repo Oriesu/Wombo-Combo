@@ -588,5 +588,8 @@
     }
   },
   "christmasGoodTeam": "بچه‌های خوب",
-  "christmasNaughtyTeam": "بچه‌های شیطان"
+  "christmasNaughtyTeam": "بچه‌های شیطان",
+  "everyoneWins": "همه برنده می‌شوند!",
+  "boardModeNormal": "عادی",
+  "boardModeWithAlcohol": "با الکل"
 }

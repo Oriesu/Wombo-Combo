@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Mababait na bata",
-  "christmasNaughtyTeam": "Makukulit na bata"
+  "christmasNaughtyTeam": "Makukulit na bata",
+  "everyoneWins": "Panalo ang lahat!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "May alak"
 }

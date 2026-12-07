@@ -554,7 +554,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Pas toe",
     "appearanceButton": "Knoppie {n}",
     "christmasGoodTeam": "Soet kinders",
-    "christmasNaughtyTeam": "Stout kinders"
+    "christmasNaughtyTeam": "Stout kinders",
+    "everyoneWins": "Almal wen!",
+    "boardModeNormal": "Normaal",
+    "boardModeWithAlcohol": "Met alkohol"
   },
   "ak": <String, Object>{
     "enterName": "Yɛsrɛ wo, kyerɛw din bi",
@@ -980,7 +983,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Fa di dwuma",
     "appearanceButton": "Bɔtn {n}",
     "christmasGoodTeam": "Mmofra pa",
-    "christmasNaughtyTeam": "Mmofra asoɔden"
+    "christmasNaughtyTeam": "Mmofra asoɔden",
+    "everyoneWins": "Obiara di nkonim!",
+    "boardModeNormal": "Nea ɛtaa ba",
+    "boardModeWithAlcohol": "Ne nsa"
   },
   "am": <String, Object>{
     "enterName": "እባክዎ ስም ያስገቡ",
@@ -1389,7 +1395,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "ተግብር",
     "appearanceButton": "አዝራር {n}",
     "christmasGoodTeam": "ጥሩ ልጆች",
-    "christmasNaughtyTeam": "ተንኮለኛ ልጆች"
+    "christmasNaughtyTeam": "ተንኮለኛ ልጆች",
+    "everyoneWins": "ሁሉም ያሸንፋሉ!",
+    "boardModeNormal": "መደበኛ",
+    "boardModeWithAlcohol": "ከአልኮል ጋር"
   },
   "ar": <String, Object>{
     "enterName": "يرجى إدخال اسم",
@@ -1842,7 +1851,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "تطبيق",
     "appearanceButton": "الزر {n}",
     "christmasGoodTeam": "الأطفال الطيبون",
-    "christmasNaughtyTeam": "الأطفال المشاغبون"
+    "christmasNaughtyTeam": "الأطفال المشاغبون",
+    "everyoneWins": "الجميع يفوز!",
+    "boardModeNormal": "عادي",
+    "boardModeWithAlcohol": "مع الكحول"
   },
   "as": <String, Object>{
     "enterName": "অনুগ্ৰহ কৰি এটা নাম লিখক",
@@ -2264,7 +2276,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "প্ৰয়োগ কৰক",
     "appearanceButton": "বুটাম {n}",
     "christmasGoodTeam": "ভাল ল’ৰা-ছোৱালী",
-    "christmasNaughtyTeam": "দুষ্ট ল’ৰা-ছোৱালী"
+    "christmasNaughtyTeam": "দুষ্ট ল’ৰা-ছোৱালী",
+    "everyoneWins": "সকলোৱে জিকে!",
+    "boardModeNormal": "সাধাৰণ",
+    "boardModeWithAlcohol": "মদৰ সৈতে"
   },
   "az": <String, Object>{
     "enterName": "Zəhmət olmasa, ad daxil et",
@@ -2690,7 +2705,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Tətbiq et",
     "appearanceButton": "Düymə {n}",
     "christmasGoodTeam": "Yaxşı uşaqlar",
-    "christmasNaughtyTeam": "Dəcəl uşaqlar"
+    "christmasNaughtyTeam": "Dəcəl uşaqlar",
+    "everyoneWins": "Hamı qalib gəlir!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Spirtli içki ilə"
   },
   "ba": <String, Object>{
     "enterName": "Зинһар, исем индерегеҙ",
@@ -3110,7 +3128,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Ҡулланыу",
     "appearanceButton": "Төймә {n}",
     "christmasGoodTeam": "Яҡшы балалар",
-    "christmasNaughtyTeam": "Шаян балалар"
+    "christmasNaughtyTeam": "Шаян балалар",
+    "everyoneWins": "Бөтәһе лә еңә!",
+    "boardModeNormal": "Ғәҙәти",
+    "boardModeWithAlcohol": "Алкоголь менән"
   },
   "be": <String, Object>{
     "enterName": "Калі ласка, увядзі імя",
@@ -3565,7 +3586,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Ужыць",
     "appearanceButton": "Кнопка {n}",
     "christmasGoodTeam": "Паслухмяныя дзеці",
-    "christmasNaughtyTeam": "Непаслухмяныя дзеці"
+    "christmasNaughtyTeam": "Непаслухмяныя дзеці",
+    "everyoneWins": "Усе перамагаюць!",
+    "boardModeNormal": "Звычайны",
+    "boardModeWithAlcohol": "З алкаголем"
   },
   "bg": <String, Object>{
     "enterName": "Въведете име",
@@ -4002,7 +4026,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Приложи",
     "appearanceButton": "Бутон {n}",
     "christmasGoodTeam": "Послушни деца",
-    "christmasNaughtyTeam": "Непослушни деца"
+    "christmasNaughtyTeam": "Непослушни деца",
+    "everyoneWins": "Всички печелят!",
+    "boardModeNormal": "Нормален",
+    "boardModeWithAlcohol": "С алкохол"
   },
   "bn": <String, Object>{
     "enterName": "একটি নাম লিখুন",
@@ -4429,7 +4456,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "প্রয়োগ করুন",
     "appearanceButton": "বোতাম {n}",
     "christmasGoodTeam": "ভালো বাচ্চারা",
-    "christmasNaughtyTeam": "দুষ্টু বাচ্চারা"
+    "christmasNaughtyTeam": "দুষ্টু বাচ্চারা",
+    "everyoneWins": "সবাই জেতে!",
+    "boardModeNormal": "সাধারণ",
+    "boardModeWithAlcohol": "অ্যালকোহলসহ"
   },
   "bs": <String, Object>{
     "enterName": "Unesite ime",
@@ -4859,7 +4889,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Primijeni",
     "appearanceButton": "Dugme {n}",
     "christmasGoodTeam": "Dobra djeca",
-    "christmasNaughtyTeam": "Nestašna djeca"
+    "christmasNaughtyTeam": "Nestašna djeca",
+    "everyoneWins": "Svi pobjeđuju!",
+    "boardModeNormal": "Normalno",
+    "boardModeWithAlcohol": "S alkoholom"
   },
   "ca": <String, Object>{
     "enterName": "Si us plau, introdueix un nom",
@@ -5275,7 +5308,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Aplica",
     "appearanceButton": "Botó {n}",
     "christmasGoodTeam": "Nens bons",
-    "christmasNaughtyTeam": "Nens dolents"
+    "christmasNaughtyTeam": "Nens dolents",
+    "everyoneWins": "Tothom guanya!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Amb alcohol"
   },
   "chr": <String, Object>{
     "impostorTextEliminatedPlayer": "ᏗᎦᏓᎴᏒ ᏗᏁᏟᏴᏍᏗ",
@@ -5628,7 +5664,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "ᎯᏁᏟᏴ",
     "appearanceButton": "ᎦᏗ {n}",
     "christmasGoodTeam": "ᏗᏂᏲᏟ ᎣᏍᏓ",
-    "christmasNaughtyTeam": "ᏗᏂᏲᏟ ᎤᏲ"
+    "christmasNaughtyTeam": "ᏗᏂᏲᏟ ᎤᏲ",
+    "everyoneWins": "ᎾᏂᎥ ᎤᏂᏓᏂᎸᏨ!",
+    "boardModeNormal": "ᎤᏠᏱ",
+    "boardModeWithAlcohol": "ᎠᎦᏗ ᎠᎴ"
   },
   "cs": <String, Object>{
     "enterName": "Zadejte jméno",
@@ -6065,7 +6104,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Použít",
     "appearanceButton": "Tlačítko {n}",
     "christmasGoodTeam": "Hodné děti",
-    "christmasNaughtyTeam": "Zlobivé děti"
+    "christmasNaughtyTeam": "Zlobivé děti",
+    "everyoneWins": "Všichni vyhrávají!",
+    "boardModeNormal": "Normální",
+    "boardModeWithAlcohol": "S alkoholem"
   },
   "cv": <String, Object>{
     "enterName": "Тархасшӑн, ят кӗртӗр",
@@ -6485,7 +6527,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Усӑ кур",
     "appearanceButton": "Тӳме {n}",
     "christmasGoodTeam": "Лайӑх ачасем",
-    "christmasNaughtyTeam": "Шухӑ ачасем"
+    "christmasNaughtyTeam": "Шухӑ ачасем",
+    "everyoneWins": "Пурте ҫӗнтереҫҫӗ!",
+    "boardModeNormal": "Яланхи",
+    "boardModeWithAlcohol": "Алкогольпе"
   },
   "cy": <String, Object>{
     "enterName": "Rhowch enw",
@@ -6913,7 +6958,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Cymhwyso",
     "appearanceButton": "Botwm {n}",
     "christmasGoodTeam": "Plant da",
-    "christmasNaughtyTeam": "Plant drwg"
+    "christmasNaughtyTeam": "Plant drwg",
+    "everyoneWins": "Mae pawb yn ennill!",
+    "boardModeNormal": "Arferol",
+    "boardModeWithAlcohol": "Gydag alcohol"
   },
   "da": <String, Object>{
     "enterName": "Indtast et navn",
@@ -7340,7 +7388,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Anvend",
     "appearanceButton": "Knap {n}",
     "christmasGoodTeam": "Artige børn",
-    "christmasNaughtyTeam": "Uartige børn"
+    "christmasNaughtyTeam": "Uartige børn",
+    "everyoneWins": "Alle vinder!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Med alkohol"
   },
   "de": <String, Object>{
     "enterName": "Bitte gib einen Namen ein",
@@ -7761,7 +7812,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Anwenden",
     "appearanceButton": "Schaltfläche {n}",
     "christmasGoodTeam": "Brave Kinder",
-    "christmasNaughtyTeam": "Unartige Kinder"
+    "christmasNaughtyTeam": "Unartige Kinder",
+    "everyoneWins": "Alle gewinnen!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Mit Alkohol"
   },
   "de_CH": <String, Object>{
     "addNamesUnlockModes": "Füge Spieler hinzu, um weitere Modi, Herausforderungen und Fragen freizuschalten",
@@ -7769,7 +7823,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "supportOtherProjects": "Andere Projekte",
     "supportLicenses": "Über Wombo Combo",
     "drinkingRules": "Trinkregeln",
-    "losingTeamDrinks": "Das Verliererteam trinkt"
+    "losingTeamDrinks": "Das Verliererteam trinkt",
+    "everyoneWins": "Alle gewinnen!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Mit Alkohol"
   },
   "dsb": <String, Object>{
     "enterName": "Pšosym zapódajśo mě",
@@ -8182,7 +8239,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Nałožyś",
     "appearanceButton": "Tłocašk {n}",
     "christmasGoodTeam": "Pósłušne źiśi",
-    "christmasNaughtyTeam": "Njepósłušne źiśi"
+    "christmasNaughtyTeam": "Njepósłušne źiśi",
+    "everyoneWins": "Wšykne dobywaju!",
+    "boardModeNormal": "Normalny",
+    "boardModeWithAlcohol": "Z alkoholom"
   },
   "dz": <String, Object>{
     "enterName": "མིང་བཙུགས་གནང་།",
@@ -8618,7 +8678,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "ལག་ལེན་འཐབ།",
     "appearanceButton": "ཨེབ་རྟ་ {n}",
     "christmasGoodTeam": "ཨ་ལུ་ལེགས་ཤོམ།",
-    "christmasNaughtyTeam": "ཨ་ལུ་མ་རུངས་པ།"
+    "christmasNaughtyTeam": "ཨ་ལུ་མ་རུངས་པ།",
+    "everyoneWins": "ག་ར་རྒྱལ་ཁ་ཐོབ!",
+    "boardModeNormal": "སྤྱིར་བཏང་",
+    "boardModeWithAlcohol": "ཆང་དང་བཅསཔ།"
   },
   "el": <String, Object>{
     "enterName": "Εισαγάγετε ένα όνομα",
@@ -9057,7 +9120,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Εφαρμογή",
     "appearanceButton": "Κουμπί {n}",
     "christmasGoodTeam": "Καλά παιδιά",
-    "christmasNaughtyTeam": "Άτακτα παιδιά"
+    "christmasNaughtyTeam": "Άτακτα παιδιά",
+    "everyoneWins": "Όλοι κερδίζουν!",
+    "boardModeNormal": "Κανονικό",
+    "boardModeWithAlcohol": "Με αλκοόλ"
   },
   "en": <String, Object>{
     "enterName": "Please enter a name",
@@ -9517,12 +9583,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
     "supportLicenses": "About Wombo Combo",
     "drinkingRules": "Drinking rules",
-    "losingTeamDrinks": "The losing team drinks"
+    "losingTeamDrinks": "The losing team drinks",
+    "everyoneWins": "Everyone wins!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "With alcohol"
   },
   "en_CA": <String, Object>{
     "supportLicenses": "About Wombo Combo",
     "drinkingRules": "Drinking rules",
-    "losingTeamDrinks": "The losing team drinks"
+    "losingTeamDrinks": "The losing team drinks",
+    "everyoneWins": "Everyone wins!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "With alcohol"
   },
   "en_GB": <String, Object>{
     "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
@@ -9542,7 +9614,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Apply",
     "appearanceButton": "Button {n}",
     "christmasGoodTeam": "Good children",
-    "christmasNaughtyTeam": "Naughty children"
+    "christmasNaughtyTeam": "Naughty children",
+    "everyoneWins": "Everyone wins!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "With alcohol"
   },
   "es": <String, Object>{
     "enterName": "Por favor, ingresa un nombre",
@@ -10012,17 +10087,26 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "homeWidgetFirstLaunch": "Abrí la app una vez para activar el widget",
     "supportLicenses": "Sobre Wombo Combo",
     "drinkingRules": "Reglas de beber",
-    "losingTeamDrinks": "El equipo perdedor bebe"
+    "losingTeamDrinks": "El equipo perdedor bebe",
+    "everyoneWins": "¡Todos ganan!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Con alcohol"
   },
   "es_CL": <String, Object>{
     "supportLicenses": "Sobre Wombo Combo",
     "drinkingRules": "Reglas de beber",
-    "losingTeamDrinks": "El equipo perdedor bebe"
+    "losingTeamDrinks": "El equipo perdedor bebe",
+    "everyoneWins": "¡Todos ganan!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Con alcohol"
   },
   "es_CO": <String, Object>{
     "supportLicenses": "Sobre Wombo Combo",
     "drinkingRules": "Reglas de beber",
-    "losingTeamDrinks": "El equipo perdedor bebe"
+    "losingTeamDrinks": "El equipo perdedor bebe",
+    "everyoneWins": "¡Todos ganan!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Con alcohol"
   },
   "es_ES": <String, Object>{
     "addNamesHint": "Añadir nombres",
@@ -10030,19 +10114,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "webLoadGamesFailed": "No se han podido cargar los juegos. Comprueba tu conexión.",
     "supportLicenses": "Sobre Wombo Combo",
     "drinkingRules": "Reglas de beber",
-    "losingTeamDrinks": "El equipo perdedor bebe"
+    "losingTeamDrinks": "El equipo perdedor bebe",
+    "everyoneWins": "¡Todos ganan!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Con alcohol"
   },
   "es_MX": <String, Object>{
     "deck": "Baraja",
     "webLoadGamesFailed": "No se pudieron cargar los juegos. Revisa tu conexión.",
     "supportLicenses": "Sobre Wombo Combo",
     "drinkingRules": "Reglas de beber",
-    "losingTeamDrinks": "El equipo perdedor bebe"
+    "losingTeamDrinks": "El equipo perdedor bebe",
+    "everyoneWins": "¡Todos ganan!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Con alcohol"
   },
   "es_US": <String, Object>{
     "supportLicenses": "Sobre Wombo Combo",
     "drinkingRules": "Reglas de beber",
-    "losingTeamDrinks": "El equipo perdedor bebe"
+    "losingTeamDrinks": "El equipo perdedor bebe",
+    "everyoneWins": "¡Todos ganan!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Con alcohol"
   },
   "et": <String, Object>{
     "enterName": "Palun sisesta nimi",
@@ -10470,7 +10563,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Rakenda",
     "appearanceButton": "Nupp {n}",
     "christmasGoodTeam": "Head lapsed",
-    "christmasNaughtyTeam": "Pahad lapsed"
+    "christmasNaughtyTeam": "Pahad lapsed",
+    "everyoneWins": "Kõik võidavad!",
+    "boardModeNormal": "Tavaline",
+    "boardModeWithAlcohol": "Alkoholiga"
   },
   "eu": <String, Object>{
     "enterName": "Idatzi izen bat, mesedez",
@@ -10901,7 +10997,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Aplikatu",
     "appearanceButton": "{n}. botoia",
     "christmasGoodTeam": "Haur zintzoak",
-    "christmasNaughtyTeam": "Haur bihurriak"
+    "christmasNaughtyTeam": "Haur bihurriak",
+    "everyoneWins": "Denek irabazten dute!",
+    "boardModeNormal": "Arrunta",
+    "boardModeWithAlcohol": "Alkoholarekin"
   },
   "fa": <String, Object>{
     "enterName": "لطفاً یک اسم وارد کن",
@@ -11330,7 +11429,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "اعمال",
     "appearanceButton": "دکمهٔ {n}",
     "christmasGoodTeam": "بچه‌های خوب",
-    "christmasNaughtyTeam": "بچه‌های شیطان"
+    "christmasNaughtyTeam": "بچه‌های شیطان",
+    "everyoneWins": "همه برنده می‌شوند!",
+    "boardModeNormal": "عادی",
+    "boardModeWithAlcohol": "با الکل"
   },
   "fi": <String, Object>{
     "enterName": "Syötä nimi",
@@ -11759,7 +11861,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Käytä",
     "appearanceButton": "Painike {n}",
     "christmasGoodTeam": "Kiltit lapset",
-    "christmasNaughtyTeam": "Tuhmat lapset"
+    "christmasNaughtyTeam": "Tuhmat lapset",
+    "everyoneWins": "Kaikki voittavat!",
+    "boardModeNormal": "Normaali",
+    "boardModeWithAlcohol": "Alkoholilla"
   },
   "fil": <String, Object>{
     "enterName": "Maglagay ng pangalan",
@@ -12204,7 +12309,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Ilapat",
     "appearanceButton": "Pindutan {n}",
     "christmasGoodTeam": "Mababait na bata",
-    "christmasNaughtyTeam": "Makukulit na bata"
+    "christmasNaughtyTeam": "Makukulit na bata",
+    "everyoneWins": "Panalo ang lahat!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "May alak"
   },
   "fo": <String, Object>{
     "enterName": "Skriva eitt navn",
@@ -12627,7 +12735,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Nýt",
     "appearanceButton": "Knøttur {n}",
     "christmasGoodTeam": "Fitt børn",
-    "christmasNaughtyTeam": "Óskikkilig børn"
+    "christmasNaughtyTeam": "Óskikkilig børn",
+    "everyoneWins": "Øll vinna!",
+    "boardModeNormal": "Vanligt",
+    "boardModeWithAlcohol": "Við alkoholi"
   },
   "fr": <String, Object>{
     "enterName": "Veuillez saisir un nom",
@@ -13048,7 +13159,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Appliquer",
     "appearanceButton": "Bouton {n}",
     "christmasGoodTeam": "Enfants sages",
-    "christmasNaughtyTeam": "Enfants turbulents"
+    "christmasNaughtyTeam": "Enfants turbulents",
+    "everyoneWins": "Tout le monde gagne !",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Avec alcool"
   },
   "fr_CA": <String, Object>{
     "gameTruthDare": "Vérité ou Conséquence",
@@ -13069,7 +13183,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementsRefreshProgress": "Mettre à jour la progression",
     "supportLicenses": "À propos de Wombo Combo",
     "drinkingRules": "Règles de consommation d’alcool",
-    "losingTeamDrinks": "L’équipe perdante boit"
+    "losingTeamDrinks": "L’équipe perdante boit",
+    "everyoneWins": "Tout le monde gagne !",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Avec alcool"
   },
   "ga": <String, Object>{
     "enterName": "Cuir ainm isteach, le do thoil",
@@ -13496,7 +13613,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Cuir i bhfeidhm",
     "appearanceButton": "Cnaipe {n}",
     "christmasGoodTeam": "Páistí maithe",
-    "christmasNaughtyTeam": "Páistí dána"
+    "christmasNaughtyTeam": "Páistí dána",
+    "everyoneWins": "Bíonn an bua ag gach duine!",
+    "boardModeNormal": "Gnáth",
+    "boardModeWithAlcohol": "Le halcól"
   },
   "gd": <String, Object>{
     "enterName": "Cuir a-steach ainm",
@@ -13939,7 +14059,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Cuir an sàs",
     "appearanceButton": "Putan {n}",
     "christmasGoodTeam": "Clann mhath",
-    "christmasNaughtyTeam": "Clann dhàna"
+    "christmasNaughtyTeam": "Clann dhàna",
+    "everyoneWins": "Tha a h-uile duine a’ buannachadh!",
+    "boardModeNormal": "Àbhaisteach",
+    "boardModeWithAlcohol": "Le deoch-làidir"
   },
   "gl": <String, Object>{
     "enterName": "Introduce un nome, por favor",
@@ -14366,7 +14489,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Aplicar",
     "appearanceButton": "Botón {n}",
     "christmasGoodTeam": "Nenos bos",
-    "christmasNaughtyTeam": "Nenos malos"
+    "christmasNaughtyTeam": "Nenos malos",
+    "everyoneWins": "Todo o mundo gaña!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Con alcohol"
   },
   "gn": <String, Object>{
     "enterName": "Emoinge ehai peteĩ téra",
@@ -14791,7 +14917,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Eipuru",
     "appearanceButton": "Votõ {n}",
     "christmasGoodTeam": "Mitã porã",
-    "christmasNaughtyTeam": "Mitã akãhatã"
+    "christmasNaughtyTeam": "Mitã akãhatã",
+    "everyoneWins": "Opavave ogana!",
+    "boardModeNormal": "Jepivegua",
+    "boardModeWithAlcohol": "Alcohol reheve"
   },
   "gu": <String, Object>{
     "enterName": "કૃપા કરીને નામ દાખલ કરો",
@@ -15215,7 +15344,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "લાગુ કરો",
     "appearanceButton": "બટન {n}",
     "christmasGoodTeam": "સારા બાળકો",
-    "christmasNaughtyTeam": "તોફાની બાળકો"
+    "christmasNaughtyTeam": "તોફાની બાળકો",
+    "everyoneWins": "બધા જીતે છે!",
+    "boardModeNormal": "સામાન્ય",
+    "boardModeWithAlcohol": "દારૂ સાથે"
   },
   "ha": <String, Object>{
     "enterName": "Da fatan shigar da suna",
@@ -15639,7 +15771,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Aiwatar",
     "appearanceButton": "Maɓalli {n}",
     "christmasGoodTeam": "Yara nagari",
-    "christmasNaughtyTeam": "Yara masu fitina"
+    "christmasNaughtyTeam": "Yara masu fitina",
+    "everyoneWins": "Kowa ya yi nasara!",
+    "boardModeNormal": "Na yau da kullum",
+    "boardModeWithAlcohol": "Da barasa"
   },
   "he": <String, Object>{
     "enterName": "יש להזין שם",
@@ -16058,7 +16193,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "החל",
     "appearanceButton": "כפתור {n}",
     "christmasGoodTeam": "ילדים טובים",
-    "christmasNaughtyTeam": "ילדים שובבים"
+    "christmasNaughtyTeam": "ילדים שובבים",
+    "everyoneWins": "כולם מנצחים!",
+    "boardModeNormal": "רגיל",
+    "boardModeWithAlcohol": "עם אלכוהול"
   },
   "hi": <String, Object>{
     "enterName": "कृपया एक नाम दर्ज करें",
@@ -16487,7 +16625,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "लागू करें",
     "appearanceButton": "बटन {n}",
     "christmasGoodTeam": "अच्छे बच्चे",
-    "christmasNaughtyTeam": "शरारती बच्चे"
+    "christmasNaughtyTeam": "शरारती बच्चे",
+    "everyoneWins": "सब जीतते हैं!",
+    "boardModeNormal": "सामान्य",
+    "boardModeWithAlcohol": "शराब के साथ"
   },
   "hr": <String, Object>{
     "enterName": "Unesite ime",
@@ -16923,7 +17064,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Primijeni",
     "appearanceButton": "Gumb {n}",
     "christmasGoodTeam": "Dobra djeca",
-    "christmasNaughtyTeam": "Nestašna djeca"
+    "christmasNaughtyTeam": "Nestašna djeca",
+    "everyoneWins": "Svi pobjeđuju!",
+    "boardModeNormal": "Normalno",
+    "boardModeWithAlcohol": "S alkoholom"
   },
   "hsb": <String, Object>{
     "enterName": "Prošu zapodajće mjeno",
@@ -17337,7 +17481,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Nałožić",
     "appearanceButton": "Tłóčatko {n}",
     "christmasGoodTeam": "Posłusne dźěći",
-    "christmasNaughtyTeam": "Njeposłusne dźěći"
+    "christmasNaughtyTeam": "Njeposłusne dźěći",
+    "everyoneWins": "Wšitcy dobywaja!",
+    "boardModeNormal": "Normalny",
+    "boardModeWithAlcohol": "Z alkoholom"
   },
   "ht": <String, Object>{
     "enterName": "Tanpri antre yon non",
@@ -17749,7 +17896,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Aplike",
     "appearanceButton": "Bouton {n}",
     "christmasGoodTeam": "Timoun saj",
-    "christmasNaughtyTeam": "Timoun dezòd"
+    "christmasNaughtyTeam": "Timoun dezòd",
+    "everyoneWins": "Tout moun genyen!",
+    "boardModeNormal": "Nòmal",
+    "boardModeWithAlcohol": "Ak alkòl"
   },
   "hu": <String, Object>{
     "enterName": "Adj meg egy nevet",
@@ -18184,7 +18334,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Alkalmaz",
     "appearanceButton": "{n}. gomb",
     "christmasGoodTeam": "Jó gyerekek",
-    "christmasNaughtyTeam": "Rossz gyerekek"
+    "christmasNaughtyTeam": "Rossz gyerekek",
+    "everyoneWins": "Mindenki nyer!",
+    "boardModeNormal": "Normál",
+    "boardModeWithAlcohol": "Alkohollal"
   },
   "hy": <String, Object>{
     "enterName": "Մուտքագրիր անուն",
@@ -18615,7 +18768,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Կիրառել",
     "appearanceButton": "Կոճակ {n}",
     "christmasGoodTeam": "Լավ երեխաներ",
-    "christmasNaughtyTeam": "Չարաճճի երեխաներ"
+    "christmasNaughtyTeam": "Չարաճճի երեխաներ",
+    "everyoneWins": "Բոլորը հաղթում են!",
+    "boardModeNormal": "Սովորական",
+    "boardModeWithAlcohol": "Ալկոհոլով"
   },
   "id": <String, Object>{
     "enterName": "Silakan masukkan nama",
@@ -19048,7 +19204,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Terapkan",
     "appearanceButton": "Tombol {n}",
     "christmasGoodTeam": "Anak baik",
-    "christmasNaughtyTeam": "Anak nakal"
+    "christmasNaughtyTeam": "Anak nakal",
+    "everyoneWins": "Semua menang!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Dengan alkohol"
   },
   "ig": <String, Object>{
     "enterName": "Biko tinye aha",
@@ -19472,7 +19631,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Tinye",
     "appearanceButton": "Bọtịnụ {n}",
     "christmasGoodTeam": "Ụmụaka ọma",
-    "christmasNaughtyTeam": "Ụmụaka na-eme isi ike"
+    "christmasNaughtyTeam": "Ụmụaka na-eme isi ike",
+    "everyoneWins": "Onye ọ bụla meriri!",
+    "boardModeNormal": "Nkịtị",
+    "boardModeWithAlcohol": "Ya na mmanya"
   },
   "is": <String, Object>{
     "enterName": "Sláðu inn nafn",
@@ -19899,7 +20061,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Nota",
     "appearanceButton": "Hnappur {n}",
     "christmasGoodTeam": "Góð börn",
-    "christmasNaughtyTeam": "Óþekk börn"
+    "christmasNaughtyTeam": "Óþekk börn",
+    "everyoneWins": "Allir vinna!",
+    "boardModeNormal": "Venjulegt",
+    "boardModeWithAlcohol": "Með áfengi"
   },
   "it": <String, Object>{
     "enterName": "Inserisci un nome",
@@ -20320,7 +20485,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Applica",
     "appearanceButton": "Pulsante {n}",
     "christmasGoodTeam": "Bambini buoni",
-    "christmasNaughtyTeam": "Bambini cattivi"
+    "christmasNaughtyTeam": "Bambini cattivi",
+    "everyoneWins": "Vincono tutti!",
+    "boardModeNormal": "Normale",
+    "boardModeWithAlcohol": "Con alcol"
   },
   "ja": <String, Object>{
     "enterName": "名前を入力してください",
@@ -20721,7 +20889,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "適用",
     "appearanceButton": "ボタン{n}",
     "christmasGoodTeam": "いい子たち",
-    "christmasNaughtyTeam": "悪い子たち"
+    "christmasNaughtyTeam": "悪い子たち",
+    "everyoneWins": "全員勝ち！",
+    "boardModeNormal": "通常",
+    "boardModeWithAlcohol": "飲酒あり"
   },
   "jv": <String, Object>{
     "enterName": "Mangga lebokna jeneng",
@@ -21144,7 +21315,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Terapake",
     "appearanceButton": "Tombol {n}",
     "christmasGoodTeam": "Bocah apik",
-    "christmasNaughtyTeam": "Bocah nakal"
+    "christmasNaughtyTeam": "Bocah nakal",
+    "everyoneWins": "Kabeh menang!",
+    "boardModeNormal": "Biasa",
+    "boardModeWithAlcohol": "Kanthi alkohol"
   },
   "ka": <String, Object>{
     "enterName": "შეიყვანე სახელი",
@@ -21575,7 +21749,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "გამოყენება",
     "appearanceButton": "ღილაკი {n}",
     "christmasGoodTeam": "კარგი ბავშვები",
-    "christmasNaughtyTeam": "ცელქი ბავშვები"
+    "christmasNaughtyTeam": "ცელქი ბავშვები",
+    "everyoneWins": "ყველა იგებს!",
+    "boardModeNormal": "ჩვეულებრივი",
+    "boardModeWithAlcohol": "ალკოჰოლით"
   },
   "kk": <String, Object>{
     "enterName": "Атты енгіз",
@@ -22002,7 +22179,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Қолдану",
     "appearanceButton": "{n}-түйме",
     "christmasGoodTeam": "Тәртіпті балалар",
-    "christmasNaughtyTeam": "Тентек балалар"
+    "christmasNaughtyTeam": "Тентек балалар",
+    "everyoneWins": "Барлығы жеңеді!",
+    "boardModeNormal": "Қалыпты",
+    "boardModeWithAlcohol": "Алкогольмен"
   },
   "kl": <String, Object>{
     "enterName": "Ateq allaguk",
@@ -22452,7 +22632,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Atoruk",
     "appearanceButton": "Toortagaq {n}",
     "christmasGoodTeam": "Meeqqat naalattut",
-    "christmasNaughtyTeam": "Meeqqat naalanngitsut"
+    "christmasNaughtyTeam": "Meeqqat naalanngitsut",
+    "everyoneWins": "Tamarmik ajugaapput!",
+    "boardModeNormal": "Nalinginnaasoq",
+    "boardModeWithAlcohol": "Imigassalik"
   },
   "kln_KE": <String, Object>{
     "versusTextSpade": "Rotok",
@@ -22821,7 +23004,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Itokisien",
     "appearanceButton": "Kitutiet {n}",
     "christmasGoodTeam": "Lakok che mie",
-    "christmasNaughtyTeam": "Lakok che ya"
+    "christmasNaughtyTeam": "Lakok che ya",
+    "everyoneWins": "Bik tugul nyor!",
+    "boardModeNormal": "Kawaida",
+    "boardModeWithAlcohol": "Ak beek che legach"
   },
   "km": <String, Object>{
     "enterName": "សូមបញ្ចូលឈ្មោះ",
@@ -23241,7 +23427,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "អនុវត្ត",
     "appearanceButton": "ប៊ូតុង {n}",
     "christmasGoodTeam": "ក្មេងល្អ",
-    "christmasNaughtyTeam": "ក្មេងខិល"
+    "christmasNaughtyTeam": "ក្មេងខិល",
+    "everyoneWins": "គ្រប់គ្នាឈ្នះ!",
+    "boardModeNormal": "ធម្មតា",
+    "boardModeWithAlcohol": "ជាមួយគ្រឿងស្រវឹង"
   },
   "kn": <String, Object>{
     "enterName": "ದಯವಿಟ್ಟು ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
@@ -23676,7 +23865,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "ಅನ್ವಯಿಸಿ",
     "appearanceButton": "ಬಟನ್ {n}",
     "christmasGoodTeam": "ಒಳ್ಳೆಯ ಮಕ್ಕಳು",
-    "christmasNaughtyTeam": "ತುಂಟ ಮಕ್ಕಳು"
+    "christmasNaughtyTeam": "ತುಂಟ ಮಕ್ಕಳು",
+    "everyoneWins": "ಎಲ್ಲರೂ ಗೆಲ್ಲುತ್ತಾರೆ!",
+    "boardModeNormal": "ಸಾಮಾನ್ಯ",
+    "boardModeWithAlcohol": "ಮದ್ಯದೊಂದಿಗೆ"
   },
   "ko": <String, Object>{
     "enterName": "이름을 입력하세요",
@@ -24077,7 +24269,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "적용",
     "appearanceButton": "버튼 {n}",
     "christmasGoodTeam": "착한 아이들",
-    "christmasNaughtyTeam": "말썽꾸러기 아이들"
+    "christmasNaughtyTeam": "말썽꾸러기 아이들",
+    "everyoneWins": "모두 승리!",
+    "boardModeNormal": "일반",
+    "boardModeWithAlcohol": "음주 모드"
   },
   "kok": <String, Object>{
     "enterName": "उपकार करून नांव घालात",
@@ -24496,7 +24691,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "लागू करात",
     "appearanceButton": "बटण {n}",
     "christmasGoodTeam": "बरीं भुरगीं",
-    "christmasNaughtyTeam": "खोडकर भुरगीं"
+    "christmasNaughtyTeam": "खोडकर भुरगीं",
+    "everyoneWins": "सगळे जिखतात!",
+    "boardModeNormal": "सामान्य",
+    "boardModeWithAlcohol": "सोऱ्या वांगडा"
   },
   "ky": <String, Object>{
     "enterName": "Сураныч, ат киргизиңиз",
@@ -24924,7 +25122,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Колдонуу",
     "appearanceButton": "{n}-баскыч",
     "christmasGoodTeam": "Жакшы балдар",
-    "christmasNaughtyTeam": "Тентек балдар"
+    "christmasNaughtyTeam": "Тентек балдар",
+    "everyoneWins": "Баары жеңет!",
+    "boardModeNormal": "Кадимки",
+    "boardModeWithAlcohol": "Алкоголь менен"
   },
   "lo": <String, Object>{
     "enterName": "ກະລຸນາໃສ່ຊື່",
@@ -25344,7 +25545,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "ນຳໃຊ້",
     "appearanceButton": "ປຸ່ມ {n}",
     "christmasGoodTeam": "ເດັກດີ",
-    "christmasNaughtyTeam": "ເດັກດື້"
+    "christmasNaughtyTeam": "ເດັກດື້",
+    "everyoneWins": "ທຸກຄົນຊະນະ!",
+    "boardModeNormal": "ປົກກະຕິ",
+    "boardModeWithAlcohol": "ມີເຫຼົ້າ"
   },
   "lt": <String, Object>{
     "enterName": "Įvesk vardą",
@@ -25785,7 +25989,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Taikyti",
     "appearanceButton": "{n} mygtukas",
     "christmasGoodTeam": "Geri vaikai",
-    "christmasNaughtyTeam": "Išdykę vaikai"
+    "christmasNaughtyTeam": "Išdykę vaikai",
+    "everyoneWins": "Visi laimi!",
+    "boardModeNormal": "Įprastas",
+    "boardModeWithAlcohol": "Su alkoholiu"
   },
   "lv": <String, Object>{
     "enterName": "Lūdzu, ievadi vārdu",
@@ -26216,7 +26423,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Lietot",
     "appearanceButton": "{n}. poga",
     "christmasGoodTeam": "Labi bērni",
-    "christmasNaughtyTeam": "Nerātni bērni"
+    "christmasNaughtyTeam": "Nerātni bērni",
+    "everyoneWins": "Visi uzvar!",
+    "boardModeNormal": "Parastais",
+    "boardModeWithAlcohol": "Ar alkoholu"
   },
   "mk": <String, Object>{
     "enterName": "Внеси име",
@@ -26644,7 +26854,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Примени",
     "appearanceButton": "Копче {n}",
     "christmasGoodTeam": "Добри деца",
-    "christmasNaughtyTeam": "Палави деца"
+    "christmasNaughtyTeam": "Палави деца",
+    "everyoneWins": "Сите победуваат!",
+    "boardModeNormal": "Нормален",
+    "boardModeWithAlcohol": "Со алкохол"
   },
   "ml": <String, Object>{
     "enterName": "ദയവായി ഒരു പേര് നൽകുക",
@@ -27083,7 +27296,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "പ്രയോഗിക്കുക",
     "appearanceButton": "ബട്ടൺ {n}",
     "christmasGoodTeam": "നല്ല കുട്ടികൾ",
-    "christmasNaughtyTeam": "കുസൃതി കുട്ടികൾ"
+    "christmasNaughtyTeam": "കുസൃതി കുട്ടികൾ",
+    "everyoneWins": "എല്ലാവരും ജയിക്കുന്നു!",
+    "boardModeNormal": "സാധാരണ",
+    "boardModeWithAlcohol": "മദ്യത്തോടൊപ്പം"
   },
   "mn": <String, Object>{
     "enterName": "Нэр оруулна уу",
@@ -27510,7 +27726,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Хэрэглэх",
     "appearanceButton": "Товч {n}",
     "christmasGoodTeam": "Сайн хүүхдүүд",
-    "christmasNaughtyTeam": "Дэггүй хүүхдүүд"
+    "christmasNaughtyTeam": "Дэггүй хүүхдүүд",
+    "everyoneWins": "Бүгд хожно!",
+    "boardModeNormal": "Энгийн",
+    "boardModeWithAlcohol": "Согтууруулах ундаатай"
   },
   "mr": <String, Object>{
     "enterName": "कृपया नाव टाका",
@@ -27935,7 +28154,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "लागू करा",
     "appearanceButton": "बटण {n}",
     "christmasGoodTeam": "चांगली मुले",
-    "christmasNaughtyTeam": "खोडकर मुले"
+    "christmasNaughtyTeam": "खोडकर मुले",
+    "everyoneWins": "सगळे जिंकतात!",
+    "boardModeNormal": "सामान्य",
+    "boardModeWithAlcohol": "मद्याबरोबर"
   },
   "ms": <String, Object>{
     "enterName": "Sila masukkan nama",
@@ -28368,7 +28590,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Guna",
     "appearanceButton": "Butang {n}",
     "christmasGoodTeam": "Budak baik",
-    "christmasNaughtyTeam": "Budak nakal"
+    "christmasNaughtyTeam": "Budak nakal",
+    "everyoneWins": "Semua menang!",
+    "boardModeNormal": "Biasa",
+    "boardModeWithAlcohol": "Dengan alkohol"
   },
   "mt": <String, Object>{
     "enterName": "Jekk jogħġbok daħħal isem",
@@ -28791,7 +29016,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Applika",
     "appearanceButton": "Buttuna {n}",
     "christmasGoodTeam": "Tfal bravi",
-    "christmasNaughtyTeam": "Tfal imqarbin"
+    "christmasNaughtyTeam": "Tfal imqarbin",
+    "everyoneWins": "Kulħadd jirbaħ!",
+    "boardModeNormal": "Normali",
+    "boardModeWithAlcohol": "Bl-alkoħol"
   },
   "my": <String, Object>{
     "enterName": "အမည်တစ်ခု ထည့်ပါ",
@@ -29228,7 +29456,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "အသုံးပြုရန်",
     "appearanceButton": "ခလုတ် {n}",
     "christmasGoodTeam": "ကလေးလိမ္မာများ",
-    "christmasNaughtyTeam": "ကလေးဆိုးများ"
+    "christmasNaughtyTeam": "ကလေးဆိုးများ",
+    "everyoneWins": "အားလုံးအနိုင်ရသည်!",
+    "boardModeNormal": "ပုံမှန်",
+    "boardModeWithAlcohol": "အရက်ပါ"
   },
   "nb": <String, Object>{
     "enterName": "Skriv inn et navn",
@@ -29657,7 +29888,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Bruk",
     "appearanceButton": "Knapp {n}",
     "christmasGoodTeam": "Snille barn",
-    "christmasNaughtyTeam": "Slemme barn"
+    "christmasNaughtyTeam": "Slemme barn",
+    "everyoneWins": "Alle vinner!",
+    "boardModeNormal": "Vanlig",
+    "boardModeWithAlcohol": "Med alkohol"
   },
   "ne": <String, Object>{
     "enterName": "कृपया नाम लेख्नुहोस्",
@@ -30085,7 +30319,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "लागू गर्नुहोस्",
     "appearanceButton": "बटन {n}",
     "christmasGoodTeam": "राम्रा बच्चाहरू",
-    "christmasNaughtyTeam": "बदमास बच्चाहरू"
+    "christmasNaughtyTeam": "बदमास बच्चाहरू",
+    "everyoneWins": "सबै जित्छन्!",
+    "boardModeNormal": "सामान्य",
+    "boardModeWithAlcohol": "मदिरासहित"
   },
   "nl": <String, Object>{
     "enterName": "Voer een naam in",
@@ -30514,13 +30751,19 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Toepassen",
     "appearanceButton": "Knop {n}",
     "christmasGoodTeam": "Brave kinderen",
-    "christmasNaughtyTeam": "Stoute kinderen"
+    "christmasNaughtyTeam": "Stoute kinderen",
+    "everyoneWins": "Iedereen wint!",
+    "boardModeNormal": "Normaal",
+    "boardModeWithAlcohol": "Met alcohol"
   },
   "nl_BE": <String, Object>{
     "adultWarning": "Deze app bevat volwassen thema's en verwijzingen naar alcohol. Alleen bedoeld voor meerderjarigen",
     "supportLicenses": "Over Wombo Combo",
     "drinkingRules": "Drinkregels",
-    "losingTeamDrinks": "Het verliezende team drinkt"
+    "losingTeamDrinks": "Het verliezende team drinkt",
+    "everyoneWins": "Iedereen wint!",
+    "boardModeNormal": "Normaal",
+    "boardModeWithAlcohol": "Met alcohol"
   },
   "nn": <String, Object>{
     "enterName": "Skriv inn eit namn",
@@ -30939,7 +31182,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Bruk",
     "appearanceButton": "Knapp {n}",
     "christmasGoodTeam": "Snille barn",
-    "christmasNaughtyTeam": "Slemme barn"
+    "christmasNaughtyTeam": "Slemme barn",
+    "everyoneWins": "Alle vinn!",
+    "boardModeNormal": "Vanleg",
+    "boardModeWithAlcohol": "Med alkohol"
   },
   "or": <String, Object>{
     "enterName": "ଦୟାକରି ଗୋଟିଏ ନାମ ଲେଖନ୍ତୁ",
@@ -31359,7 +31605,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "ଲାଗୁ କରନ୍ତୁ",
     "appearanceButton": "ବଟନ୍ {n}",
     "christmasGoodTeam": "ଭଲ ପିଲାମାନେ",
-    "christmasNaughtyTeam": "ଦୁଷ୍ଟ ପିଲାମାନେ"
+    "christmasNaughtyTeam": "ଦୁଷ୍ଟ ପିଲାମାନେ",
+    "everyoneWins": "ସମସ୍ତେ ଜିତନ୍ତି!",
+    "boardModeNormal": "ସାଧାରଣ",
+    "boardModeWithAlcohol": "ମଦ ସହିତ"
   },
   "pa_Arab_PK": <String, Object>{
     "enterName": "مہربانی کرکے ناں درج کرو",
@@ -31785,7 +32034,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "لاگو کرو",
     "appearanceButton": "بٹن {n}",
     "christmasGoodTeam": "چنگے بچے",
-    "christmasNaughtyTeam": "شرارتی بچے"
+    "christmasNaughtyTeam": "شرارتی بچے",
+    "everyoneWins": "سارے جتدے نیں!",
+    "boardModeNormal": "عام",
+    "boardModeWithAlcohol": "شراب نال"
   },
   "pa": <String, Object>{
     "enterName": "ਕਿਰਪਾ ਕਰਕੇ ਨਾਮ ਦਰਜ ਕਰੋ",
@@ -32206,7 +32458,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "ਲਾਗੂ ਕਰੋ",
     "appearanceButton": "ਬਟਨ {n}",
     "christmasGoodTeam": "ਚੰਗੇ ਬੱਚੇ",
-    "christmasNaughtyTeam": "ਸ਼ਰਾਰਤੀ ਬੱਚੇ"
+    "christmasNaughtyTeam": "ਸ਼ਰਾਰਤੀ ਬੱਚੇ",
+    "everyoneWins": "ਸਾਰੇ ਜਿੱਤਦੇ ਹਨ!",
+    "boardModeNormal": "ਆਮ",
+    "boardModeWithAlcohol": "ਸ਼ਰਾਬ ਨਾਲ"
   },
   "pcm": <String, Object>{
     "enterName": "Abeg put name",
@@ -32625,7 +32880,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Apply",
     "appearanceButton": "Bọtin {n}",
     "christmasGoodTeam": "Good pikin dem",
-    "christmasNaughtyTeam": "Stubborn pikin dem"
+    "christmasNaughtyTeam": "Stubborn pikin dem",
+    "everyoneWins": "Everybody win!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "With alcohol"
   },
   "pl": <String, Object>{
     "enterName": "Wpisz imię",
@@ -33076,7 +33334,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Zastosuj",
     "appearanceButton": "Przycisk {n}",
     "christmasGoodTeam": "Grzeczne dzieci",
-    "christmasNaughtyTeam": "Niegrzeczne dzieci"
+    "christmasNaughtyTeam": "Niegrzeczne dzieci",
+    "everyoneWins": "Wszyscy wygrywają!",
+    "boardModeNormal": "Normalny",
+    "boardModeWithAlcohol": "Z alkoholem"
   },
   "ps": <String, Object>{
     "enterName": "مهرباني وکړه یو نوم ولیکه",
@@ -33491,7 +33752,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "پلي کول",
     "appearanceButton": "تڼۍ {n}",
     "christmasGoodTeam": "ښه ماشومان",
-    "christmasNaughtyTeam": "شوخ ماشومان"
+    "christmasNaughtyTeam": "شوخ ماشومان",
+    "everyoneWins": "ټول ګټي!",
+    "boardModeNormal": "عادي",
+    "boardModeWithAlcohol": "له الکولو سره"
   },
   "pt": <String, Object>{
     "enterName": "Por favor, introduza um nome",
@@ -33908,7 +34172,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Aplicar",
     "appearanceButton": "Botão {n}",
     "christmasGoodTeam": "Meninos bem-comportados",
-    "christmasNaughtyTeam": "Meninos malcomportados"
+    "christmasNaughtyTeam": "Meninos malcomportados",
+    "everyoneWins": "Todos ganham!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Com álcool"
   },
   "pt_BR": <String, Object>{
     "achievementDescription_generic_all_played": "Explore todos os modos de jogo.",
@@ -33987,7 +34254,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Aplicar",
     "appearanceButton": "Botão {n}",
     "christmasGoodTeam": "Crianças boazinhas",
-    "christmasNaughtyTeam": "Crianças travessas"
+    "christmasNaughtyTeam": "Crianças travessas",
+    "everyoneWins": "Todos ganham!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Com álcool"
   },
   "qu": <String, Object>{
     "enterName": "Ama hina kaspa huk sutita qillqay",
@@ -34415,7 +34685,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Churay",
     "appearanceButton": "Ñitina {n}",
     "christmasGoodTeam": "Allin wawakuna",
-    "christmasNaughtyTeam": "Mana kasukuq wawakuna"
+    "christmasNaughtyTeam": "Mana kasukuq wawakuna",
+    "everyoneWins": "Llapanmi atipanku!",
+    "boardModeNormal": "Sapa kuti",
+    "boardModeWithAlcohol": "Alcoholwan"
   },
   "rm": <String, Object>{
     "enterName": "Endatescha per plaschair in num",
@@ -34841,7 +35114,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Applitgar",
     "appearanceButton": "Buttun {n}",
     "christmasGoodTeam": "Uffants bravs",
-    "christmasNaughtyTeam": "Uffants malobedaivels"
+    "christmasNaughtyTeam": "Uffants malobedaivels",
+    "everyoneWins": "Tuts gudognan!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Cun alcohol"
   },
   "ro": <String, Object>{
     "enterName": "Introdu un nume",
@@ -35280,7 +35556,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Aplică",
     "appearanceButton": "Butonul {n}",
     "christmasGoodTeam": "Copii cuminți",
-    "christmasNaughtyTeam": "Copii neastâmpărați"
+    "christmasNaughtyTeam": "Copii neastâmpărați",
+    "everyoneWins": "Toată lumea câștigă!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Cu alcool"
   },
   "ru": <String, Object>{
     "enterName": "Введите имя",
@@ -35737,7 +36016,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Применить",
     "appearanceButton": "Кнопка {n}",
     "christmasGoodTeam": "Хорошие дети",
-    "christmasNaughtyTeam": "Непослушные дети"
+    "christmasNaughtyTeam": "Непослушные дети",
+    "everyoneWins": "Все выигрывают!",
+    "boardModeNormal": "Обычный",
+    "boardModeWithAlcohol": "С алкоголем"
   },
   "rw": <String, Object>{
     "enterName": "Andika izina",
@@ -36156,7 +36438,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Koresha",
     "appearanceButton": "Buto {n}",
     "christmasGoodTeam": "Abana beza",
-    "christmasNaughtyTeam": "Abana b’indakoreka"
+    "christmasNaughtyTeam": "Abana b’indakoreka",
+    "everyoneWins": "Bose baratsinda!",
+    "boardModeNormal": "Bisanzwe",
+    "boardModeWithAlcohol": "Hamwe n'inzoga"
   },
   "sd": <String, Object>{
     "enterName": "مهرباني ڪري نالو داخل ڪريو",
@@ -36570,7 +36855,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "لاڳو ڪريو",
     "appearanceButton": "بٽڻ {n}",
     "christmasGoodTeam": "سٺا ٻار",
-    "christmasNaughtyTeam": "شرارتي ٻار"
+    "christmasNaughtyTeam": "شرارتي ٻار",
+    "everyoneWins": "سڀ کٽن ٿا!",
+    "boardModeNormal": "عام",
+    "boardModeWithAlcohol": "شراب سان"
   },
   "shn": <String, Object>{
     "enterName": "ၶႅၼ်းတေႃႈသႂ်ႇၸိုဝ်ႈ",
@@ -36996,7 +37284,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "ၸႂ်ႉ",
     "appearanceButton": "ၼဵၼ် {n}",
     "christmasGoodTeam": "လုၵ်ႈဢွၼ်ႇလီ",
-    "christmasNaughtyTeam": "လုၵ်ႈဢွၼ်ႇဢမ်ႇထွမ်ႇၵႂၢမ်း"
+    "christmasNaughtyTeam": "လုၵ်ႈဢွၼ်ႇဢမ်ႇထွမ်ႇၵႂၢမ်း",
+    "everyoneWins": "ၵူႈၵေႃႉဢွင်ႇပေႉ!",
+    "boardModeNormal": "ပိူင်ပဵၼ်",
+    "boardModeWithAlcohol": "တင်းလဝ်ႈ"
   },
   "si": <String, Object>{
     "enterName": "කරුණාකර නමක් ඇතුළත් කරන්න",
@@ -37426,7 +37717,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "යොදන්න",
     "appearanceButton": "බොත්තම {n}",
     "christmasGoodTeam": "හොඳ ළමයි",
-    "christmasNaughtyTeam": "දඟ ළමයි"
+    "christmasNaughtyTeam": "දඟ ළමයි",
+    "everyoneWins": "හැමෝම දිනනවා!",
+    "boardModeNormal": "සාමාන්‍ය",
+    "boardModeWithAlcohol": "මත්පැන් සමඟ"
   },
   "sk": <String, Object>{
     "enterName": "Zadajte meno",
@@ -37861,7 +38155,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Použiť",
     "appearanceButton": "Tlačidlo {n}",
     "christmasGoodTeam": "Poslušné deti",
-    "christmasNaughtyTeam": "Neposlušné deti"
+    "christmasNaughtyTeam": "Neposlušné deti",
+    "everyoneWins": "Všetci vyhrávajú!",
+    "boardModeNormal": "Normálny",
+    "boardModeWithAlcohol": "S alkoholom"
   },
   "sl": <String, Object>{
     "enterName": "Vnesite ime",
@@ -38313,7 +38610,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Uporabi",
     "appearanceButton": "Gumb {n}",
     "christmasGoodTeam": "Pridni otroci",
-    "christmasNaughtyTeam": "Poredni otroci"
+    "christmasNaughtyTeam": "Poredni otroci",
+    "everyoneWins": "Vsi zmagajo!",
+    "boardModeNormal": "Običajno",
+    "boardModeWithAlcohol": "Z alkoholom"
   },
   "so": <String, Object>{
     "enterName": "Fadlan geli magac",
@@ -38750,7 +39050,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Ku dabaq",
     "appearanceButton": "Badhanka {n}",
     "christmasGoodTeam": "Carruur fiican",
-    "christmasNaughtyTeam": "Carruur madax adag"
+    "christmasNaughtyTeam": "Carruur madax adag",
+    "everyoneWins": "Qof walba wuu guuleystaa!",
+    "boardModeNormal": "Caadi",
+    "boardModeWithAlcohol": "Khamri leh"
   },
   "sq": <String, Object>{
     "enterName": "Të lutem, shkruaj një emër",
@@ -39180,7 +39483,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Zbato",
     "appearanceButton": "Butoni {n}",
     "christmasGoodTeam": "Fëmijët e mirë",
-    "christmasNaughtyTeam": "Fëmijët e prapë"
+    "christmasNaughtyTeam": "Fëmijët e prapë",
+    "everyoneWins": "Të gjithë fitojnë!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Me alkool"
   },
   "sr": <String, Object>{
     "enterName": "Унесите име",
@@ -39614,7 +39920,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Примени",
     "appearanceButton": "Дугме {n}",
     "christmasGoodTeam": "Добра деца",
-    "christmasNaughtyTeam": "Несташна деца"
+    "christmasNaughtyTeam": "Несташна деца",
+    "everyoneWins": "Сви побеђују!",
+    "boardModeNormal": "Нормално",
+    "boardModeWithAlcohol": "Са алкохолом"
   },
   "sr_Latn": <String, Object>{
     "enterName": "Unesite ime",
@@ -40041,7 +40350,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Primeni",
     "appearanceButton": "Dugme {n}",
     "christmasGoodTeam": "Dobra deca",
-    "christmasNaughtyTeam": "Nestašna deca"
+    "christmasNaughtyTeam": "Nestašna deca",
+    "everyoneWins": "Svi pobeđuju!",
+    "boardModeNormal": "Normalno",
+    "boardModeWithAlcohol": "Sa alkoholom"
   },
   "sv": <String, Object>{
     "enterName": "Ange ett namn",
@@ -40464,7 +40776,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Verkställ",
     "appearanceButton": "Knapp {n}",
     "christmasGoodTeam": "Snälla barn",
-    "christmasNaughtyTeam": "Busiga barn"
+    "christmasNaughtyTeam": "Busiga barn",
+    "everyoneWins": "Alla vinner!",
+    "boardModeNormal": "Normalt",
+    "boardModeWithAlcohol": "Med alkohol"
   },
   "sw": <String, Object>{
     "enterName": "Tafadhali weka jina",
@@ -40897,7 +41212,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Tekeleza",
     "appearanceButton": "Kitufe {n}",
     "christmasGoodTeam": "Watoto wazuri",
-    "christmasNaughtyTeam": "Watoto watundu"
+    "christmasNaughtyTeam": "Watoto watundu",
+    "everyoneWins": "Kila mtu anashinda!",
+    "boardModeNormal": "Kawaida",
+    "boardModeWithAlcohol": "Na pombe"
   },
   "ta": <String, Object>{
     "enterName": "தயவுசெய்து ஒரு பெயரை உள்ளிடுங்கள்",
@@ -41340,7 +41658,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "பயன்படுத்து",
     "appearanceButton": "பொத்தான் {n}",
     "christmasGoodTeam": "நல்ல குழந்தைகள்",
-    "christmasNaughtyTeam": "குறும்புக் குழந்தைகள்"
+    "christmasNaughtyTeam": "குறும்புக் குழந்தைகள்",
+    "everyoneWins": "அனைவரும் வெற்றி பெறுகிறார்கள்!",
+    "boardModeNormal": "சாதாரணம்",
+    "boardModeWithAlcohol": "மதுவுடன்"
   },
   "te": <String, Object>{
     "enterName": "దయచేసి పేరు నమోదు చేయండి",
@@ -41771,7 +42092,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "వర్తింపజేయండి",
     "appearanceButton": "బటన్ {n}",
     "christmasGoodTeam": "మంచి పిల్లలు",
-    "christmasNaughtyTeam": "అల్లరి పిల్లలు"
+    "christmasNaughtyTeam": "అల్లరి పిల్లలు",
+    "everyoneWins": "అందరూ గెలుస్తారు!",
+    "boardModeNormal": "సాధారణం",
+    "boardModeWithAlcohol": "మద్యంతో"
   },
   "tg": <String, Object>{
     "enterName": "Номро ворид кунед",
@@ -42200,7 +42524,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Татбиқ кардан",
     "appearanceButton": "Тугмаи {n}",
     "christmasGoodTeam": "Кӯдакони хуб",
-    "christmasNaughtyTeam": "Кӯдакони шӯх"
+    "christmasNaughtyTeam": "Кӯдакони шӯх",
+    "everyoneWins": "Ҳама ғолиб мешаванд!",
+    "boardModeNormal": "Муқаррарӣ",
+    "boardModeWithAlcohol": "Бо машрубот"
   },
   "th": <String, Object>{
     "enterName": "กรุณาใส่ชื่อ",
@@ -42617,7 +42944,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "นำไปใช้",
     "appearanceButton": "ปุ่มที่ {n}",
     "christmasGoodTeam": "เด็กดี",
-    "christmasNaughtyTeam": "เด็กดื้อ"
+    "christmasNaughtyTeam": "เด็กดื้อ",
+    "everyoneWins": "ทุกคนชนะ!",
+    "boardModeNormal": "ปกติ",
+    "boardModeWithAlcohol": "มีแอลกอฮอล์"
   },
   "ti": <String, Object>{
     "enterName": "በጃኹም ስም ኣእትዉ",
@@ -43020,7 +43350,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "ተግብር",
     "appearanceButton": "መልጎም {n}",
     "christmasGoodTeam": "ጽቡቓት ቆልዑ",
-    "christmasNaughtyTeam": "ዘይእዘዙ ቆልዑ"
+    "christmasNaughtyTeam": "ዘይእዘዙ ቆልዑ",
+    "everyoneWins": "ኩሉ ይዕወት!",
+    "boardModeNormal": "መደበኛ",
+    "boardModeWithAlcohol": "ምስ ኣልኮል"
   },
   "tk": <String, Object>{
     "enterName": "Ady giriz",
@@ -43436,7 +43769,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Ulan",
     "appearanceButton": "Düwme {n}",
     "christmasGoodTeam": "Gowy çagalar",
-    "christmasNaughtyTeam": "Tertipsiz çagalar"
+    "christmasNaughtyTeam": "Tertipsiz çagalar",
+    "everyoneWins": "Hemmeler ýeňýär!",
+    "boardModeNormal": "Adaty",
+    "boardModeWithAlcohol": "Alkogolly"
   },
   "tr": <String, Object>{
     "enterName": "Lütfen bir ad girin",
@@ -43863,7 +44199,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Uygula",
     "appearanceButton": "Düğme {n}",
     "christmasGoodTeam": "Uslu çocuklar",
-    "christmasNaughtyTeam": "Yaramaz çocuklar"
+    "christmasNaughtyTeam": "Yaramaz çocuklar",
+    "everyoneWins": "Herkes kazanır!",
+    "boardModeNormal": "Normal",
+    "boardModeWithAlcohol": "Alkollü"
   },
   "uk": <String, Object>{
     "enterName": "Введіть ім'я",
@@ -44316,7 +44655,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Застосувати",
     "appearanceButton": "Кнопка {n}",
     "christmasGoodTeam": "Слухняні діти",
-    "christmasNaughtyTeam": "Неслухняні діти"
+    "christmasNaughtyTeam": "Неслухняні діти",
+    "everyoneWins": "Усі перемагають!",
+    "boardModeNormal": "Звичайний",
+    "boardModeWithAlcohol": "З алкоголем"
   },
   "ur": <String, Object>{
     "enterName": "براہِ کرم ایک نام درج کریں",
@@ -44744,7 +45086,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "لاگو کریں",
     "appearanceButton": "بٹن {n}",
     "christmasGoodTeam": "اچھے بچے",
-    "christmasNaughtyTeam": "شرارتی بچے"
+    "christmasNaughtyTeam": "شرارتی بچے",
+    "everyoneWins": "سب جیتتے ہیں!",
+    "boardModeNormal": "عام",
+    "boardModeWithAlcohol": "شراب کے ساتھ"
   },
   "uz": <String, Object>{
     "enterName": "Iltimos, ism kiriting",
@@ -45174,7 +45519,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Qo‘llash",
     "appearanceButton": "{n}-tugma",
     "christmasGoodTeam": "Odobli bolalar",
-    "christmasNaughtyTeam": "Sho‘x bolalar"
+    "christmasNaughtyTeam": "Sho‘x bolalar",
+    "everyoneWins": "Hamma g‘alaba qozonadi!",
+    "boardModeNormal": "Oddiy",
+    "boardModeWithAlcohol": "Alkogol bilan"
   },
   "vi": <String, Object>{
     "enterName": "Vui lòng nhập tên",
@@ -45603,7 +45951,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Áp dụng",
     "appearanceButton": "Nút {n}",
     "christmasGoodTeam": "Trẻ ngoan",
-    "christmasNaughtyTeam": "Trẻ hư"
+    "christmasNaughtyTeam": "Trẻ hư",
+    "everyoneWins": "Mọi người đều thắng!",
+    "boardModeNormal": "Thông thường",
+    "boardModeWithAlcohol": "Có đồ uống có cồn"
   },
   "yo": <String, Object>{
     "enterName": "Jọ̀wọ́ tẹ orúkọ kan",
@@ -46023,7 +46374,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Mú ṣiṣẹ́",
     "appearanceButton": "Bọ́tìnì {n}",
     "christmasGoodTeam": "Àwọn ọmọ rere",
-    "christmasNaughtyTeam": "Àwọn ọmọ alágídí"
+    "christmasNaughtyTeam": "Àwọn ọmọ alágídí",
+    "everyoneWins": "Gbogbo ènìyàn ló ṣẹ́gun!",
+    "boardModeNormal": "Déédéé",
+    "boardModeWithAlcohol": "Pẹ̀lú ọtí"
   },
   "yue": <String, Object>{
     "enterName": "請輸入名",
@@ -46425,7 +46779,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "套用",
     "appearanceButton": "按鈕{n}",
     "christmasGoodTeam": "乖細路",
-    "christmasNaughtyTeam": "曳細路"
+    "christmasNaughtyTeam": "曳細路",
+    "everyoneWins": "個個都贏！",
+    "boardModeNormal": "普通",
+    "boardModeWithAlcohol": "飲酒模式"
   },
   "za_CN": <String, Object>{
     "supportOnlineProjects": "Mwngz ndaej bang gou hawj gij gungcanj gou youq vangjluj.",
@@ -46849,7 +47206,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Yungh",
     "appearanceButton": "Niu {n}",
     "christmasGoodTeam": "Lwgnyingz ndei",
-    "christmasNaughtyTeam": "Lwgnyingz mbouj dingq vah"
+    "christmasNaughtyTeam": "Lwgnyingz mbouj dingq vah",
+    "everyoneWins": "Bouxboux cungj ndaej!",
+    "boardModeNormal": "Bingzciengz",
+    "boardModeWithAlcohol": "Miz laeuj"
   },
   "zh": <String, Object>{
     "enterName": "请输入姓名",
@@ -47250,7 +47610,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "应用",
     "appearanceButton": "按钮{n}",
     "christmasGoodTeam": "乖孩子",
-    "christmasNaughtyTeam": "淘气孩子"
+    "christmasNaughtyTeam": "淘气孩子",
+    "everyoneWins": "所有人都赢了！",
+    "boardModeNormal": "普通",
+    "boardModeWithAlcohol": "饮酒模式"
   },
   "zh_Hant": <String, Object>{
     "enterName": "請輸入姓名",
@@ -47626,7 +47989,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "套用",
     "appearanceButton": "按鈕{n}",
     "christmasGoodTeam": "乖孩子",
-    "christmasNaughtyTeam": "調皮孩子"
+    "christmasNaughtyTeam": "調皮孩子",
+    "everyoneWins": "所有人都贏了！",
+    "boardModeNormal": "普通",
+    "boardModeWithAlcohol": "飲酒模式"
   },
   "zu": <String, Object>{
     "enterName": "Sicela ufake igama",
@@ -48065,7 +48431,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceApply": "Sebenzisa",
     "appearanceButton": "Inkinobho {n}",
     "christmasGoodTeam": "Izingane ezinhle",
-    "christmasNaughtyTeam": "Izingane ezigangile"
+    "christmasNaughtyTeam": "Izingane ezigangile",
+    "everyoneWins": "Bonke bayawina!",
+    "boardModeNormal": "Okuvamile",
+    "boardModeWithAlcohol": "Ngotshwala"
   }
 };
 

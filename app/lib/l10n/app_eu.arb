@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "Haur zintzoak",
-  "christmasNaughtyTeam": "Haur bihurriak"
+  "christmasNaughtyTeam": "Haur bihurriak",
+  "everyoneWins": "Denek irabazten dute!",
+  "boardModeNormal": "Arrunta",
+  "boardModeWithAlcohol": "Alkoholarekin"
 }

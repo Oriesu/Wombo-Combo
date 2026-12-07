@@ -590,5 +590,8 @@
     }
   },
   "christmasGoodTeam": "நல்ல குழந்தைகள்",
-  "christmasNaughtyTeam": "குறும்புக் குழந்தைகள்"
+  "christmasNaughtyTeam": "குறும்புக் குழந்தைகள்",
+  "everyoneWins": "அனைவரும் வெற்றி பெறுகிறார்கள்!",
+  "boardModeNormal": "சாதாரணம்",
+  "boardModeWithAlcohol": "மதுவுடன்"
 }

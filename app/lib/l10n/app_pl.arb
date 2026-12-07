@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Grzeczne dzieci",
-  "christmasNaughtyTeam": "Niegrzeczne dzieci"
+  "christmasNaughtyTeam": "Niegrzeczne dzieci",
+  "everyoneWins": "Wszyscy wygrywają!",
+  "boardModeNormal": "Normalny",
+  "boardModeWithAlcohol": "Z alkoholem"
 }

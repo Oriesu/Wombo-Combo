@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "ເດັກດີ",
-  "christmasNaughtyTeam": "ເດັກດື້"
+  "christmasNaughtyTeam": "ເດັກດື້",
+  "everyoneWins": "ທຸກຄົນຊະນະ!",
+  "boardModeNormal": "ປົກກະຕິ",
+  "boardModeWithAlcohol": "ມີເຫຼົ້າ"
 }

@@ -588,5 +588,8 @@
     }
   },
   "christmasGoodTeam": "乖孩子",
-  "christmasNaughtyTeam": "淘气孩子"
+  "christmasNaughtyTeam": "淘气孩子",
+  "everyoneWins": "所有人都赢了！",
+  "boardModeNormal": "普通",
+  "boardModeWithAlcohol": "饮酒模式"
 }

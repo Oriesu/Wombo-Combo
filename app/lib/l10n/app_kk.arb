@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Тәртіпті балалар",
-  "christmasNaughtyTeam": "Тентек балалар"
+  "christmasNaughtyTeam": "Тентек балалар",
+  "everyoneWins": "Барлығы жеңеді!",
+  "boardModeNormal": "Қалыпты",
+  "boardModeWithAlcohol": "Алкогольмен"
 }

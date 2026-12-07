@@ -6,5 +6,8 @@
   "supportLicenses": "Sobre Wombo Combo",
   "frikiQuestionPenalty": "El que no sepa o repita se acaba el cubata",
   "drinkingRules": "Reglas de beber",
-  "losingTeamDrinks": "El equipo perdedor bebe"
+  "losingTeamDrinks": "El equipo perdedor bebe",
+  "everyoneWins": "¡Todos ganan!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Con alcohol"
 }

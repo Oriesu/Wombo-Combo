@@ -584,5 +584,8 @@
     }
   },
   "christmasGoodTeam": "ਚੰਗੇ ਬੱਚੇ",
-  "christmasNaughtyTeam": "ਸ਼ਰਾਰਤੀ ਬੱਚੇ"
+  "christmasNaughtyTeam": "ਸ਼ਰਾਰਤੀ ਬੱਚੇ",
+  "everyoneWins": "ਸਾਰੇ ਜਿੱਤਦੇ ਹਨ!",
+  "boardModeNormal": "ਆਮ",
+  "boardModeWithAlcohol": "ਸ਼ਰਾਬ ਨਾਲ"
 }

@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "ಒಳ್ಳೆಯ ಮಕ್ಕಳು",
-  "christmasNaughtyTeam": "ತುಂಟ ಮಕ್ಕಳು"
+  "christmasNaughtyTeam": "ತುಂಟ ಮಕ್ಕಳು",
+  "everyoneWins": "ಎಲ್ಲರೂ ಗೆಲ್ಲುತ್ತಾರೆ!",
+  "boardModeNormal": "ಸಾಮಾನ್ಯ",
+  "boardModeWithAlcohol": "ಮದ್ಯದೊಂದಿಗೆ"
 }

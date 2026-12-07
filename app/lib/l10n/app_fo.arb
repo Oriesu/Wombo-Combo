@@ -581,5 +581,8 @@
     }
   },
   "christmasGoodTeam": "Fitt børn",
-  "christmasNaughtyTeam": "Óskikkilig børn"
+  "christmasNaughtyTeam": "Óskikkilig børn",
+  "everyoneWins": "Øll vinna!",
+  "boardModeNormal": "Vanligt",
+  "boardModeWithAlcohol": "Við alkoholi"
 }

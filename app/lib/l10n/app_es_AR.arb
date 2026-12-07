@@ -35,5 +35,8 @@
   },
   "supportLicenses": "Sobre Wombo Combo",
   "drinkingRules": "Reglas de beber",
-  "losingTeamDrinks": "El equipo perdedor bebe"
+  "losingTeamDrinks": "El equipo perdedor bebe",
+  "everyoneWins": "¡Todos ganan!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Con alcohol"
 }

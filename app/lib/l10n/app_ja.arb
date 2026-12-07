@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "いい子たち",
-  "christmasNaughtyTeam": "悪い子たち"
+  "christmasNaughtyTeam": "悪い子たち",
+  "everyoneWins": "全員勝ち！",
+  "boardModeNormal": "通常",
+  "boardModeWithAlcohol": "飲酒あり"
 }

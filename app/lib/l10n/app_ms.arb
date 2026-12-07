@@ -588,5 +588,8 @@
     }
   },
   "christmasGoodTeam": "Budak baik",
-  "christmasNaughtyTeam": "Budak nakal"
+  "christmasNaughtyTeam": "Budak nakal",
+  "everyoneWins": "Semua menang!",
+  "boardModeNormal": "Biasa",
+  "boardModeWithAlcohol": "Dengan alkohol"
 }

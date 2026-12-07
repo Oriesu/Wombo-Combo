@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "चांगली मुले",
-  "christmasNaughtyTeam": "खोडकर मुले"
+  "christmasNaughtyTeam": "खोडकर मुले",
+  "everyoneWins": "सगळे जिंकतात!",
+  "boardModeNormal": "सामान्य",
+  "boardModeWithAlcohol": "मद्याबरोबर"
 }

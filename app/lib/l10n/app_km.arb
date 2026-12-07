@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "ក្មេងល្អ",
-  "christmasNaughtyTeam": "ក្មេងខិល"
+  "christmasNaughtyTeam": "ក្មេងខិល",
+  "everyoneWins": "គ្រប់គ្នាឈ្នះ!",
+  "boardModeNormal": "ធម្មតា",
+  "boardModeWithAlcohol": "ជាមួយគ្រឿងស្រវឹង"
 }

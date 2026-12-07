@@ -589,5 +589,8 @@
     }
   },
   "christmasGoodTeam": "착한 아이들",
-  "christmasNaughtyTeam": "말썽꾸러기 아이들"
+  "christmasNaughtyTeam": "말썽꾸러기 아이들",
+  "everyoneWins": "모두 승리!",
+  "boardModeNormal": "일반",
+  "boardModeWithAlcohol": "음주 모드"
 }

@@ -580,5 +580,8 @@
     }
   },
   "christmasGoodTeam": "Ụmụaka ọma",
-  "christmasNaughtyTeam": "Ụmụaka na-eme isi ike"
+  "christmasNaughtyTeam": "Ụmụaka na-eme isi ike",
+  "everyoneWins": "Onye ọ bụla meriri!",
+  "boardModeNormal": "Nkịtị",
+  "boardModeWithAlcohol": "Ya na mmanya"
 }

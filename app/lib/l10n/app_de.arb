@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Brave Kinder",
-  "christmasNaughtyTeam": "Unartige Kinder"
+  "christmasNaughtyTeam": "Unartige Kinder",
+  "everyoneWins": "Alle gewinnen!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Mit Alkohol"
 }

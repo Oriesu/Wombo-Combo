@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Bambini buoni",
-  "christmasNaughtyTeam": "Bambini cattivi"
+  "christmasNaughtyTeam": "Bambini cattivi",
+  "everyoneWins": "Vincono tutti!",
+  "boardModeNormal": "Normale",
+  "boardModeWithAlcohol": "Con alcol"
 }

@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Snälla barn",
-  "christmasNaughtyTeam": "Busiga barn"
+  "christmasNaughtyTeam": "Busiga barn",
+  "everyoneWins": "Alla vinner!",
+  "boardModeNormal": "Normalt",
+  "boardModeWithAlcohol": "Med alkohol"
 }

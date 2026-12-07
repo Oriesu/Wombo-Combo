@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "ကလေးလိမ္မာများ",
-  "christmasNaughtyTeam": "ကလေးဆိုးများ"
+  "christmasNaughtyTeam": "ကလေးဆိုးများ",
+  "everyoneWins": "အားလုံးအနိုင်ရသည်!",
+  "boardModeNormal": "ပုံမှန်",
+  "boardModeWithAlcohol": "အရက်ပါ"
 }

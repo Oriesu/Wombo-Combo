@@ -508,5 +508,8 @@
     }
   },
   "christmasGoodTeam": "ᏗᏂᏲᏟ ᎣᏍᏓ",
-  "christmasNaughtyTeam": "ᏗᏂᏲᏟ ᎤᏲ"
+  "christmasNaughtyTeam": "ᏗᏂᏲᏟ ᎤᏲ",
+  "everyoneWins": "ᎾᏂᎥ ᎤᏂᏓᏂᎸᏨ!",
+  "boardModeNormal": "ᎤᏠᏱ",
+  "boardModeWithAlcohol": "ᎠᎦᏗ ᎠᎴ"
 }

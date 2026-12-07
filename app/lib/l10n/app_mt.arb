@@ -581,5 +581,8 @@
     }
   },
   "christmasGoodTeam": "Tfal bravi",
-  "christmasNaughtyTeam": "Tfal imqarbin"
+  "christmasNaughtyTeam": "Tfal imqarbin",
+  "everyoneWins": "Kulħadd jirbaħ!",
+  "boardModeNormal": "Normali",
+  "boardModeWithAlcohol": "Bl-alkoħol"
 }

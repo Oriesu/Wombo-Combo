@@ -558,5 +558,8 @@
     }
   },
   "christmasGoodTeam": "လုၵ်ႈဢွၼ်ႇလီ",
-  "christmasNaughtyTeam": "လုၵ်ႈဢွၼ်ႇဢမ်ႇထွမ်ႇၵႂၢမ်း"
+  "christmasNaughtyTeam": "လုၵ်ႈဢွၼ်ႇဢမ်ႇထွမ်ႇၵႂၢမ်း",
+  "everyoneWins": "ၵူႈၵေႃႉဢွင်ႇပေႉ!",
+  "boardModeNormal": "ပိူင်ပဵၼ်",
+  "boardModeWithAlcohol": "တင်းလဝ်ႈ"
 }

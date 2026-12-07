@@ -580,5 +580,8 @@
     }
   },
   "christmasGoodTeam": "Good pikin dem",
-  "christmasNaughtyTeam": "Stubborn pikin dem"
+  "christmasNaughtyTeam": "Stubborn pikin dem",
+  "everyoneWins": "Everybody win!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "With alcohol"
 }

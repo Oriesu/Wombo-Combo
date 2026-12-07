@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Послушни деца",
-  "christmasNaughtyTeam": "Непослушни деца"
+  "christmasNaughtyTeam": "Непослушни деца",
+  "everyoneWins": "Всички печелят!",
+  "boardModeNormal": "Нормален",
+  "boardModeWithAlcohol": "С алкохол"
 }

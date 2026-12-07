@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Jó gyerekek",
-  "christmasNaughtyTeam": "Rossz gyerekek"
+  "christmasNaughtyTeam": "Rossz gyerekek",
+  "everyoneWins": "Mindenki nyer!",
+  "boardModeNormal": "Normál",
+  "boardModeWithAlcohol": "Alkohollal"
 }

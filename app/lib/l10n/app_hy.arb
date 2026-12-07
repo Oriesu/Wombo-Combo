@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "Լավ երեխաներ",
-  "christmasNaughtyTeam": "Չարաճճի երեխաներ"
+  "christmasNaughtyTeam": "Չարաճճի երեխաներ",
+  "everyoneWins": "Բոլորը հաղթում են!",
+  "boardModeNormal": "Սովորական",
+  "boardModeWithAlcohol": "Ալկոհոլով"
 }

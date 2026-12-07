@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Trẻ ngoan",
-  "christmasNaughtyTeam": "Trẻ hư"
+  "christmasNaughtyTeam": "Trẻ hư",
+  "everyoneWins": "Mọi người đều thắng!",
+  "boardModeNormal": "Thông thường",
+  "boardModeWithAlcohol": "Có đồ uống có cồn"
 }

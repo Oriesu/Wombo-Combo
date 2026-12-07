@@ -557,5 +557,8 @@
     }
   },
   "christmasGoodTeam": "Pósłušne źiśi",
-  "christmasNaughtyTeam": "Njepósłušne źiśi"
+  "christmasNaughtyTeam": "Njepósłušne źiśi",
+  "everyoneWins": "Wšykne dobywaju!",
+  "boardModeNormal": "Normalny",
+  "boardModeWithAlcohol": "Z alkoholom"
 }

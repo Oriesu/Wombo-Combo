@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Geri vaikai",
-  "christmasNaughtyTeam": "Išdykę vaikai"
+  "christmasNaughtyTeam": "Išdykę vaikai",
+  "everyoneWins": "Visi laimi!",
+  "boardModeNormal": "Įprastas",
+  "boardModeWithAlcohol": "Su alkoholiu"
 }

@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "Паслухмяныя дзеці",
-  "christmasNaughtyTeam": "Непаслухмяныя дзеці"
+  "christmasNaughtyTeam": "Непаслухмяныя дзеці",
+  "everyoneWins": "Усе перамагаюць!",
+  "boardModeNormal": "Звычайны",
+  "boardModeWithAlcohol": "З алкаголем"
 }

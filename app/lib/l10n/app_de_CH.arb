@@ -5,5 +5,8 @@
   "supportOtherProjects": "Andere Projekte",
   "supportLicenses": "Über Wombo Combo",
   "drinkingRules": "Trinkregeln",
-  "losingTeamDrinks": "Das Verliererteam trinkt"
+  "losingTeamDrinks": "Das Verliererteam trinkt",
+  "everyoneWins": "Alle gewinnen!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Mit Alkohol"
 }

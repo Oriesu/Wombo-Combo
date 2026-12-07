@@ -558,5 +558,8 @@
     }
   },
   "christmasGoodTeam": "बरीं भुरगीं",
-  "christmasNaughtyTeam": "खोडकर भुरगीं"
+  "christmasNaughtyTeam": "खोडकर भुरगीं",
+  "everyoneWins": "सगळे जिखतात!",
+  "boardModeNormal": "सामान्य",
+  "boardModeWithAlcohol": "सोऱ्या वांगडा"
 }

@@ -580,5 +580,8 @@
     }
   },
   "christmasGoodTeam": "Abana beza",
-  "christmasNaughtyTeam": "Abana b’indakoreka"
+  "christmasNaughtyTeam": "Abana b’indakoreka",
+  "everyoneWins": "Bose baratsinda!",
+  "boardModeNormal": "Bisanzwe",
+  "boardModeWithAlcohol": "Hamwe n'inzoga"
 }

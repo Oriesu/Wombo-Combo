@@ -572,5 +572,8 @@
     }
   },
   "christmasGoodTeam": "Яҡшы балалар",
-  "christmasNaughtyTeam": "Шаян балалар"
+  "christmasNaughtyTeam": "Шаян балалар",
+  "everyoneWins": "Бөтәһе лә еңә!",
+  "boardModeNormal": "Ғәҙәти",
+  "boardModeWithAlcohol": "Алкоголь менән"
 }

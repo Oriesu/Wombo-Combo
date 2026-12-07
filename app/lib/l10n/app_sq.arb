@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Fëmijët e mirë",
-  "christmasNaughtyTeam": "Fëmijët e prapë"
+  "christmasNaughtyTeam": "Fëmijët e prapë",
+  "everyoneWins": "Të gjithë fitojnë!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Me alkool"
 }

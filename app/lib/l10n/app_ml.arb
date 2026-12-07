@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "നല്ല കുട്ടികൾ",
-  "christmasNaughtyTeam": "കുസൃതി കുട്ടികൾ"
+  "christmasNaughtyTeam": "കുസൃതി കുട്ടികൾ",
+  "everyoneWins": "എല്ലാവരും ജയിക്കുന്നു!",
+  "boardModeNormal": "സാധാരണ",
+  "boardModeWithAlcohol": "മദ്യത്തോടൊപ്പം"
 }

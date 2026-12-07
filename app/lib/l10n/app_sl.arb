@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Pridni otroci",
-  "christmasNaughtyTeam": "Poredni otroci"
+  "christmasNaughtyTeam": "Poredni otroci",
+  "everyoneWins": "Vsi zmagajo!",
+  "boardModeNormal": "Običajno",
+  "boardModeWithAlcohol": "Z alkoholom"
 }

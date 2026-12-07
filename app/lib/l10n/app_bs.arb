@@ -580,5 +580,8 @@
     }
   },
   "christmasGoodTeam": "Dobra djeca",
-  "christmasNaughtyTeam": "Nestašna djeca"
+  "christmasNaughtyTeam": "Nestašna djeca",
+  "everyoneWins": "Svi pobjeđuju!",
+  "boardModeNormal": "Normalno",
+  "boardModeWithAlcohol": "S alkoholom"
 }

@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "Izingane ezinhle",
-  "christmasNaughtyTeam": "Izingane ezigangile"
+  "christmasNaughtyTeam": "Izingane ezigangile",
+  "everyoneWins": "Bonke bayawina!",
+  "boardModeNormal": "Okuvamile",
+  "boardModeWithAlcohol": "Ngotshwala"
 }

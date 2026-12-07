@@ -580,5 +580,8 @@
     }
   },
   "christmasGoodTeam": "Páistí maithe",
-  "christmasNaughtyTeam": "Páistí dána"
+  "christmasNaughtyTeam": "Páistí dána",
+  "everyoneWins": "Bíonn an bua ag gach duine!",
+  "boardModeNormal": "Gnáth",
+  "boardModeWithAlcohol": "Le halcól"
 }

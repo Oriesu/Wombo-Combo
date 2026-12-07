@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "เด็กดี",
-  "christmasNaughtyTeam": "เด็กดื้อ"
+  "christmasNaughtyTeam": "เด็กดื้อ",
+  "everyoneWins": "ทุกคนชนะ!",
+  "boardModeNormal": "ปกติ",
+  "boardModeWithAlcohol": "มีแอลกอฮอล์"
 }

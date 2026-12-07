@@ -18,5 +18,8 @@
   "supportLicenses": "À propos de Wombo Combo",
   "frikiQuestionPenalty": "La personne qui ne trouve plus rien ou répète une réponse cale son verre",
   "drinkingRules": "Règles de consommation d’alcool",
-  "losingTeamDrinks": "L’équipe perdante boit"
+  "losingTeamDrinks": "L’équipe perdante boit",
+  "everyoneWins": "Tout le monde gagne !",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Avec alcool"
 }

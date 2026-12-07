@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Góð börn",
-  "christmasNaughtyTeam": "Óþekk börn"
+  "christmasNaughtyTeam": "Óþekk börn",
+  "everyoneWins": "Allir vinna!",
+  "boardModeNormal": "Venjulegt",
+  "boardModeWithAlcohol": "Með áfengi"
 }

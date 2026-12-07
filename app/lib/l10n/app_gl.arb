@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "Nenos bos",
-  "christmasNaughtyTeam": "Nenos malos"
+  "christmasNaughtyTeam": "Nenos malos",
+  "everyoneWins": "Todo o mundo gaña!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Con alcohol"
 }

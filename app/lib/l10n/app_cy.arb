@@ -580,5 +580,8 @@
     }
   },
   "christmasGoodTeam": "Plant da",
-  "christmasNaughtyTeam": "Plant drwg"
+  "christmasNaughtyTeam": "Plant drwg",
+  "everyoneWins": "Mae pawb yn ennill!",
+  "boardModeNormal": "Arferol",
+  "boardModeWithAlcohol": "Gydag alcohol"
 }

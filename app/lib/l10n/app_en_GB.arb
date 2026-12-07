@@ -24,5 +24,8 @@
     }
   },
   "christmasGoodTeam": "Good children",
-  "christmasNaughtyTeam": "Naughty children"
+  "christmasNaughtyTeam": "Naughty children",
+  "everyoneWins": "Everyone wins!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "With alcohol"
 }

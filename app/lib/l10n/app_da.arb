@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Artige børn",
-  "christmasNaughtyTeam": "Uartige børn"
+  "christmasNaughtyTeam": "Uartige børn",
+  "everyoneWins": "Alle vinder!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Med alkohol"
 }

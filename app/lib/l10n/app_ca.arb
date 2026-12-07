@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Nens bons",
-  "christmasNaughtyTeam": "Nens dolents"
+  "christmasNaughtyTeam": "Nens dolents",
+  "everyoneWins": "Tothom guanya!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Amb alcohol"
 }

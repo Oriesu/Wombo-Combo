@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Сайн хүүхдүүд",
-  "christmasNaughtyTeam": "Дэггүй хүүхдүүд"
+  "christmasNaughtyTeam": "Дэггүй хүүхдүүд",
+  "everyoneWins": "Бүгд хожно!",
+  "boardModeNormal": "Энгийн",
+  "boardModeWithAlcohol": "Согтууруулах ундаатай"
 }

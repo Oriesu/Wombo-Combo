@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Poslušné deti",
-  "christmasNaughtyTeam": "Neposlušné deti"
+  "christmasNaughtyTeam": "Neposlušné deti",
+  "everyoneWins": "Všetci vyhrávajú!",
+  "boardModeNormal": "Normálny",
+  "boardModeWithAlcohol": "S alkoholom"
 }

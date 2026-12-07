@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Uslu çocuklar",
-  "christmasNaughtyTeam": "Yaramaz çocuklar"
+  "christmasNaughtyTeam": "Yaramaz çocuklar",
+  "everyoneWins": "Herkes kazanır!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Alkollü"
 }

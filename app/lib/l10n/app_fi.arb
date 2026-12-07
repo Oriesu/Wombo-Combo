@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Kiltit lapset",
-  "christmasNaughtyTeam": "Tuhmat lapset"
+  "christmasNaughtyTeam": "Tuhmat lapset",
+  "everyoneWins": "Kaikki voittavat!",
+  "boardModeNormal": "Normaali",
+  "boardModeWithAlcohol": "Alkoholilla"
 }

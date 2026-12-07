@@ -584,5 +584,8 @@
     }
   },
   "christmasGoodTeam": "Uffants bravs",
-  "christmasNaughtyTeam": "Uffants malobedaivels"
+  "christmasNaughtyTeam": "Uffants malobedaivels",
+  "everyoneWins": "Tuts gudognan!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Cun alcohol"
 }

@@ -599,5 +599,8 @@
     }
   },
   "christmasGoodTeam": "Enfants sages",
-  "christmasNaughtyTeam": "Enfants turbulents"
+  "christmasNaughtyTeam": "Enfants turbulents",
+  "everyoneWins": "Tout le monde gagne !",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Avec alcool"
 }

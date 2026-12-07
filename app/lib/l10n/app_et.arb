@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Head lapsed",
-  "christmasNaughtyTeam": "Pahad lapsed"
+  "christmasNaughtyTeam": "Pahad lapsed",
+  "everyoneWins": "Kõik võidavad!",
+  "boardModeNormal": "Tavaline",
+  "boardModeWithAlcohol": "Alkoholiga"
 }

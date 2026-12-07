@@ -580,5 +580,8 @@
     }
   },
   "christmasGoodTeam": "ভাল ল’ৰা-ছোৱালী",
-  "christmasNaughtyTeam": "দুষ্ট ল’ৰা-ছোৱালী"
+  "christmasNaughtyTeam": "দুষ্ট ল’ৰা-ছোৱালী",
+  "everyoneWins": "সকলোৱে জিকে!",
+  "boardModeNormal": "সাধাৰণ",
+  "boardModeWithAlcohol": "মদৰ সৈতে"
 }

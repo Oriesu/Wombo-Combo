@@ -581,5 +581,8 @@
     }
   },
   "christmasGoodTeam": "سٺا ٻار",
-  "christmasNaughtyTeam": "شرارتي ٻار"
+  "christmasNaughtyTeam": "شرارتي ٻار",
+  "everyoneWins": "سڀ کٽن ٿا!",
+  "boardModeNormal": "عام",
+  "boardModeWithAlcohol": "شراب سان"
 }

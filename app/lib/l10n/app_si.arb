@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "හොඳ ළමයි",
-  "christmasNaughtyTeam": "දඟ ළමයි"
+  "christmasNaughtyTeam": "දඟ ළමයි",
+  "everyoneWins": "හැමෝම දිනනවා!",
+  "boardModeNormal": "සාමාන්‍ය",
+  "boardModeWithAlcohol": "මත්පැන් සමඟ"
 }

@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Καλά παιδιά",
-  "christmasNaughtyTeam": "Άτακτα παιδιά"
+  "christmasNaughtyTeam": "Άτακτα παιδιά",
+  "everyoneWins": "Όλοι κερδίζουν!",
+  "boardModeNormal": "Κανονικό",
+  "boardModeWithAlcohol": "Με αλκοόλ"
 }

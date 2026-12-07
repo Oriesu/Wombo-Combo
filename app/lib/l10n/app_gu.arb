@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "સારા બાળકો",
-  "christmasNaughtyTeam": "તોફાની બાળકો"
+  "christmasNaughtyTeam": "તોફાની બાળકો",
+  "everyoneWins": "બધા જીતે છે!",
+  "boardModeNormal": "સામાન્ય",
+  "boardModeWithAlcohol": "દારૂ સાથે"
 }

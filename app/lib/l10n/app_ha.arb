@@ -580,5 +580,8 @@
     }
   },
   "christmasGoodTeam": "Yara nagari",
-  "christmasNaughtyTeam": "Yara masu fitina"
+  "christmasNaughtyTeam": "Yara masu fitina",
+  "everyoneWins": "Kowa ya yi nasara!",
+  "boardModeNormal": "Na yau da kullum",
+  "boardModeWithAlcohol": "Da barasa"
 }

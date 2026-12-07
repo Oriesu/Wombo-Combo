@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Snille barn",
-  "christmasNaughtyTeam": "Slemme barn"
+  "christmasNaughtyTeam": "Slemme barn",
+  "everyoneWins": "Alle vinner!",
+  "boardModeNormal": "Vanlig",
+  "boardModeWithAlcohol": "Med alkohol"
 }

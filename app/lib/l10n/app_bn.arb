@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "ভালো বাচ্চারা",
-  "christmasNaughtyTeam": "দুষ্টু বাচ্চারা"
+  "christmasNaughtyTeam": "দুষ্টু বাচ্চারা",
+  "everyoneWins": "সবাই জেতে!",
+  "boardModeNormal": "সাধারণ",
+  "boardModeWithAlcohol": "অ্যালকোহলসহ"
 }

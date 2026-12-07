@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
+import 'package:wombo_combo_test_target/l10n/app_localizations_data.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/screens/wombo_combo/game_board.dart';
@@ -85,6 +86,16 @@ void main() {
       ['Normal', 'With alcohol', 'Everyone wins!']);
     expect([es.boardModeNormal, es.boardModeWithAlcohol, es.everyoneWins],
       ['Normal', 'Con alcohol', '¡Todos ganan!']);
+  });
+
+  test('every canonical UI locale defines the three board and wheel labels', () {
+    for (final tag in appLocalizationLocaleTags) {
+      final labels = appLocalizationData[tag];
+      for (final key in ['boardModeNormal', 'boardModeWithAlcohol', 'everyoneWins']) {
+        expect(labels?[key], isA<String>().having((value) => value.trim(), 'non-empty', isNotEmpty),
+          reason: '$tag/$key');
+      }
+    }
   });
 
   test('a confirmed drinking rules preference survives initialization', () async {

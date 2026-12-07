@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Labi bērni",
-  "christmasNaughtyTeam": "Nerātni bērni"
+  "christmasNaughtyTeam": "Nerātni bērni",
+  "everyoneWins": "Visi uzvar!",
+  "boardModeNormal": "Parastais",
+  "boardModeWithAlcohol": "Ar alkoholu"
 }

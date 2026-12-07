@@ -580,5 +580,8 @@
     }
   },
   "christmasGoodTeam": "Clann mhath",
-  "christmasNaughtyTeam": "Clann dhàna"
+  "christmasNaughtyTeam": "Clann dhàna",
+  "everyoneWins": "Tha a h-uile duine a’ buannachadh!",
+  "boardModeNormal": "Àbhaisteach",
+  "boardModeWithAlcohol": "Le deoch-làidir"
 }

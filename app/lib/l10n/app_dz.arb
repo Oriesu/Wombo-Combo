@@ -558,5 +558,8 @@
     }
   },
   "christmasGoodTeam": "ཨ་ལུ་ལེགས་ཤོམ།",
-  "christmasNaughtyTeam": "ཨ་ལུ་མ་རུངས་པ།"
+  "christmasNaughtyTeam": "ཨ་ལུ་མ་རུངས་པ།",
+  "everyoneWins": "ག་ར་རྒྱལ་ཁ་ཐོབ!",
+  "boardModeNormal": "སྤྱིར་བཏང་",
+  "boardModeWithAlcohol": "ཆང་དང་བཅསཔ།"
 }

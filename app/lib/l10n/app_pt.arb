@@ -589,5 +589,8 @@
     }
   },
   "christmasGoodTeam": "Meninos bem-comportados",
-  "christmasNaughtyTeam": "Meninos malcomportados"
+  "christmasNaughtyTeam": "Meninos malcomportados",
+  "everyoneWins": "Todos ganham!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Com álcool"
 }

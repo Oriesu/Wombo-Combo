@@ -579,5 +579,8 @@
     }
   },
   "christmasGoodTeam": "Bocah apik",
-  "christmasNaughtyTeam": "Bocah nakal"
+  "christmasNaughtyTeam": "Bocah nakal",
+  "everyoneWins": "Kabeh menang!",
+  "boardModeNormal": "Biasa",
+  "boardModeWithAlcohol": "Kanthi alkohol"
 }

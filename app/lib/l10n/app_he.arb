@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "ילדים טובים",
-  "christmasNaughtyTeam": "ילדים שובבים"
+  "christmasNaughtyTeam": "ילדים שובבים",
+  "everyoneWins": "כולם מנצחים!",
+  "boardModeNormal": "רגיל",
+  "boardModeWithAlcohol": "עם אלכוהול"
 }

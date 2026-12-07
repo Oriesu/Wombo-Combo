@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "राम्रा बच्चाहरू",
-  "christmasNaughtyTeam": "बदमास बच्चाहरू"
+  "christmasNaughtyTeam": "बदमास बच्चाहरू",
+  "everyoneWins": "सबै जित्छन्!",
+  "boardModeNormal": "सामान्य",
+  "boardModeWithAlcohol": "मदिरासहित"
 }

@@ -558,5 +558,8 @@
     }
   },
   "christmasGoodTeam": "Meeqqat naalattut",
-  "christmasNaughtyTeam": "Meeqqat naalanngitsut"
+  "christmasNaughtyTeam": "Meeqqat naalanngitsut",
+  "everyoneWins": "Tamarmik ajugaapput!",
+  "boardModeNormal": "Nalinginnaasoq",
+  "boardModeWithAlcohol": "Imigassalik"
 }

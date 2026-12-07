@@ -580,5 +580,8 @@
     }
   },
   "christmasGoodTeam": "Timoun saj",
-  "christmasNaughtyTeam": "Timoun dezòd"
+  "christmasNaughtyTeam": "Timoun dezòd",
+  "everyoneWins": "Tout moun genyen!",
+  "boardModeNormal": "Nòmal",
+  "boardModeWithAlcohol": "Ak alkòl"
 }

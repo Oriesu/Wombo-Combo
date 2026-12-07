@@ -581,5 +581,8 @@
     }
   },
   "christmasGoodTeam": "ښه ماشومان",
-  "christmasNaughtyTeam": "شوخ ماشومان"
+  "christmasNaughtyTeam": "شوخ ماشومان",
+  "everyoneWins": "ټول ګټي!",
+  "boardModeNormal": "عادي",
+  "boardModeWithAlcohol": "له الکولو سره"
 }

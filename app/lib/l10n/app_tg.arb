@@ -580,5 +580,8 @@
     }
   },
   "christmasGoodTeam": "Кӯдакони хуб",
-  "christmasNaughtyTeam": "Кӯдакони шӯх"
+  "christmasNaughtyTeam": "Кӯдакони шӯх",
+  "everyoneWins": "Ҳама ғолиб мешаванд!",
+  "boardModeNormal": "Муқаррарӣ",
+  "boardModeWithAlcohol": "Бо машрубот"
 }

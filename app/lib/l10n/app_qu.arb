@@ -557,5 +557,8 @@
     }
   },
   "christmasGoodTeam": "Allin wawakuna",
-  "christmasNaughtyTeam": "Mana kasukuq wawakuna"
+  "christmasNaughtyTeam": "Mana kasukuq wawakuna",
+  "everyoneWins": "Llapanmi atipanku!",
+  "boardModeNormal": "Sapa kuti",
+  "boardModeWithAlcohol": "Alcoholwan"
 }

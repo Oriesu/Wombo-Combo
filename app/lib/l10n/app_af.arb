@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Soet kinders",
-  "christmasNaughtyTeam": "Stout kinders"
+  "christmasNaughtyTeam": "Stout kinders",
+  "everyoneWins": "Almal wen!",
+  "boardModeNormal": "Normaal",
+  "boardModeWithAlcohol": "Met alkohol"
 }

@@ -2,5 +2,8 @@
   "@@locale": "en_CA",
   "supportLicenses": "About Wombo Combo",
   "drinkingRules": "Drinking rules",
-  "losingTeamDrinks": "The losing team drinks"
+  "losingTeamDrinks": "The losing team drinks",
+  "everyoneWins": "Everyone wins!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "With alcohol"
 }

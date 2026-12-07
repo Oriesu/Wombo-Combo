@@ -593,5 +593,8 @@
     }
   },
   "christmasGoodTeam": "الأطفال الطيبون",
-  "christmasNaughtyTeam": "الأطفال المشاغبون"
+  "christmasNaughtyTeam": "الأطفال المشاغبون",
+  "everyoneWins": "الجميع يفوز!",
+  "boardModeNormal": "عادي",
+  "boardModeWithAlcohol": "مع الكحول"
 }

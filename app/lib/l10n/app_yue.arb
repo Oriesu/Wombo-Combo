@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "乖細路",
-  "christmasNaughtyTeam": "曳細路"
+  "christmasNaughtyTeam": "曳細路",
+  "everyoneWins": "個個都贏！",
+  "boardModeNormal": "普通",
+  "boardModeWithAlcohol": "飲酒模式"
 }

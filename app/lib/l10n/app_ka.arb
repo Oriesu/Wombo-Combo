@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "კარგი ბავშვები",
-  "christmasNaughtyTeam": "ცელქი ბავშვები"
+  "christmasNaughtyTeam": "ცელქი ბავშვები",
+  "everyoneWins": "ყველა იგებს!",
+  "boardModeNormal": "ჩვეულებრივი",
+  "boardModeWithAlcohol": "ალკოჰოლით"
 }

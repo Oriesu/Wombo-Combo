@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "اچھے بچے",
-  "christmasNaughtyTeam": "شرارتی بچے"
+  "christmasNaughtyTeam": "شرارتی بچے",
+  "everyoneWins": "سب جیتتے ہیں!",
+  "boardModeNormal": "عام",
+  "boardModeWithAlcohol": "شراب کے ساتھ"
 }

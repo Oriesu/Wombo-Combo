@@ -557,5 +557,8 @@
     }
   },
   "christmasGoodTeam": "Лайӑх ачасем",
-  "christmasNaughtyTeam": "Шухӑ ачасем"
+  "christmasNaughtyTeam": "Шухӑ ачасем",
+  "everyoneWins": "Пурте ҫӗнтереҫҫӗ!",
+  "boardModeNormal": "Яланхи",
+  "boardModeWithAlcohol": "Алкогольпе"
 }

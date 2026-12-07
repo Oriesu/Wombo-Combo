@@ -4,5 +4,8 @@
   "supportLicenses": "About Wombo Combo",
   "frikiQuestionPenalty_en_AU_NZ": "Anyone who cannot think of one or repeats one finishes their drink",
   "drinkingRules": "Drinking rules",
-  "losingTeamDrinks": "The losing team drinks"
+  "losingTeamDrinks": "The losing team drinks",
+  "everyoneWins": "Everyone wins!",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "With alcohol"
 }

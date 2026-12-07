@@ -586,5 +586,8 @@
     }
   },
   "christmasGoodTeam": "ጥሩ ልጆች",
-  "christmasNaughtyTeam": "ተንኮለኛ ልጆች"
+  "christmasNaughtyTeam": "ተንኮለኛ ልጆች",
+  "everyoneWins": "ሁሉም ያሸንፋሉ!",
+  "boardModeNormal": "መደበኛ",
+  "boardModeWithAlcohol": "ከአልኮል ጋር"
 }

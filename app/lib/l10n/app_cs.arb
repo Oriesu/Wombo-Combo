@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Hodné děti",
-  "christmasNaughtyTeam": "Zlobivé děti"
+  "christmasNaughtyTeam": "Zlobivé děti",
+  "everyoneWins": "Všichni vyhrávají!",
+  "boardModeNormal": "Normální",
+  "boardModeWithAlcohol": "S alkoholem"
 }

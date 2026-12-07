@@ -587,5 +587,8 @@
     }
   },
   "christmasGoodTeam": "Добри деца",
-  "christmasNaughtyTeam": "Палави деца"
+  "christmasNaughtyTeam": "Палави деца",
+  "everyoneWins": "Сите победуваат!",
+  "boardModeNormal": "Нормален",
+  "boardModeWithAlcohol": "Со алкохол"
 }
