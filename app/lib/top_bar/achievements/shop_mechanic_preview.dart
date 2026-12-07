@@ -1,5 +1,4 @@
 import 'dart:async';
-import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
@@ -7,6 +6,7 @@ import 'package:flutter/services.dart';
 
 import '../../common/app_accessibility.dart';
 import '../../common/app_assets.dart';
+import 'shop_preview_webp.dart';
 
 /// Plays the demonstration while its overlay is visible, without relying on
 /// the platform's interpretation of the WebP repetition count.
@@ -79,10 +79,10 @@ class _LoopingWebpState extends State<_LoopingWebp> {
     unawaited(_play());
   }
 
-  // Like the drink roulette, preload only the compressed asset and decode one
-  // frame ahead. A fresh codec starts each cycle, independently of loop metadata.
+  // Read the complete frame list from the compressed WebP and decode static
+  // patches in order. A fresh compositor starts each completed cycle.
   Future<void> _play() async {
-    Uint8List? bytes;
+    ShopPreviewWebp? source;
     var cycles = 0;
     while (_active) {
       ui.Codec? codec;
@@ -92,19 +92,36 @@ class _LoopingWebpState extends State<_LoopingWebp> {
         if (openCodec != null) {
           codec = await openCodec();
         } else {
-          if (bytes == null) {
+          if (source == null) {
             final data = await rootBundle.load(appAssetKey(widget.asset));
-            bytes = data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
+            if (!_active) return;
+            source = ShopPreviewWebp.parse(
+              data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes));
+            debugPrint('[WCShopPreview] ${widget.asset}: ${source.frameCount} source frames, '
+                '${source.duration.inMilliseconds} ms per cycle');
           }
           if (!_active) return;
-          codec = await ui.instantiateImageCodec(bytes);
+          codec = source.openCodec();
         }
         if (!_active) return;
         final count = codec.frameCount;
         if (count < 2) throw StateError('Expected an animated WebP, got $count frame(s)');
         for (var i = 0; i < count; i++) {
           if (!_active) return;
-          final frame = await codec.getNextFrame();
+          // Retry this exact source frame, never jump back to frame zero
+          // because of a transient failure halfway through the sequence.
+          ui.FrameInfo? frame;
+          while (_active && frame == null) {
+            try {
+              frame = await codec.getNextFrame();
+            } catch (error, stack) {
+              if (!_active) return;
+              debugPrint('[WCShopPreview] ${widget.asset}: frame ${i + 1}/$count failed; '
+                  'retrying same frame: $error\n$stack');
+              await _wait(const Duration(seconds: 1));
+            }
+          }
+          if (frame == null) return;
           if (!_active) {
             frame.image.dispose();
             return;
@@ -136,6 +153,12 @@ class _LoopingWebpState extends State<_LoopingWebp> {
             debugPrint('[WCShopPreview] ${widget.asset}: first frame visible ($count frames)');
           }
         }
+        // Include the complete hold time of the last frame before declaring
+        // the cycle finished. The first frame of the next cycle cannot cut it.
+        final remaining = _currentDuration - _frameClock.elapsed;
+        if (remaining > Duration.zero) await _wait(remaining);
+        if (!_active) return;
+        _currentDuration = Duration.zero;
         cycles++;
         if (cycles == 1 || cycles % 10 == 0) {
           debugPrint('[WCShopPreview] ${widget.asset}: completed $cycles cycles; restarting');
