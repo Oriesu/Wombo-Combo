@@ -153,8 +153,7 @@ class WomboComboLogic extends ChangeNotifier {
     _playerPositions = List<int>.unmodifiable(List<int>.filled(_players.length, 1));
   }
 
-  // Both variants still display the remaining original instructions.
-  bool get showDrinkingRules => true;
+  bool get showDrinkingRules => withAlcohol;
 
   static bool hasOptionalDrinkingLabel(BoardCellType? type) => const <BoardCellType>{
     BoardCellType.yoNunca, BoardCellType.geek, BoardCellType.mostLikely,
