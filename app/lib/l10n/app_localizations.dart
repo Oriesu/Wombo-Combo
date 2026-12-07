@@ -310,8 +310,7 @@ class AppLocalizations {
   String get cellGeekQuestionTitle => _text('cellGeekQuestionTitle');
 
   String get everyoneAnswers => _text('everyoneAnswers');
-  String frikiQuestionPenalty({String? catalogLocale}) =>
-      frikiQuestionPenalties[catalogLocale] ?? _text('frikiQuestionPenalty');
+  String get frikiQuestionPenalty => _text('frikiQuestionPenalty');
 
   String get selectedPlayerDrinks => _text('selectedPlayerDrinks');
 

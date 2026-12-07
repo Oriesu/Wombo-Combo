@@ -15,23 +15,25 @@ void main() {
   test('geek questions expose a separate localized penalty', () async {
     await GameData.loadForLocale(const Locale('es', 'ES'));
     final l10n = AppLocalizations(const Locale('es', 'ES'));
-    expect(l10n.frikiQuestionPenalty(catalogLocale: GameData.loadedLocale), 'El que no sepa o repita se acaba el cubata');
-    expect(GameData.frikiQuestionPenalty, isNull);
+    expect(l10n.frikiQuestionPenalty, 'El que no sepa o repita se acaba el cubata');
+    final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_ES.json'));
+    expect((jsonDecode(raw) as Map<String, dynamic>).containsKey('frikiQuestionPenalty'), isFalse);
     expect(GameData.frikiQuestions.first, 'Por turnos, nombrad animes');
     expect(GameData.frikiQuestions.every((question) => !question.contains('se acaba el cubata')), isTrue);
     expect(GameData.frikiQuestions.any((question) => question.contains('(valen expresiones)')), isTrue);
   });
 
-  test('Friki penalty uses the content locale or the inherited UI label', () {
+  test('Friki penalty follows the interface independently of loaded game content', () async {
+    await GameData.loadForLocale(const Locale('es', 'ES'));
     final es = AppLocalizations(const Locale('es'));
     final esEs = AppLocalizations(const Locale('es', 'ES'));
     final esCo = AppLocalizations(const Locale('es', 'CO'));
     final en = AppLocalizations(const Locale('en'));
-    expect(esCo.frikiQuestionPenalty(), es.frikiQuestionPenalty());
-    expect(esEs.frikiQuestionPenalty(), 'El que no sepa o repita se acaba el cubata');
-    expect(en.frikiQuestionPenalty(catalogLocale: 'es_ES'), esEs.frikiQuestionPenalty());
-    expect(en.frikiQuestionPenalty(catalogLocale: 'en_world'), en.frikiQuestionPenalty());
-    expect(en.frikiQuestionPenalty(catalogLocale: 'aa'), isNot(en.frikiQuestionPenalty()));
+    expect(esCo.frikiQuestionPenalty, es.frikiQuestionPenalty);
+    expect(esEs.frikiQuestionPenalty, 'El que no sepa o repita se acaba el cubata');
+    expect(en.frikiQuestionPenalty, 'Anyone who cannot think of one or repeats one finishes their drink');
+    await GameData.loadForLocale(const Locale('en'));
+    expect(esEs.frikiQuestionPenalty, 'El que no sepa o repita se acaba el cubata');
   });
 
   test('current dare catalogs preserve every entry in order', () async {

@@ -24,7 +24,13 @@ bool sameValue(Object? a, Object? b) {
 
 Arbs loadArbs(Directory root, String project) {
   final folder = Directory.fromUri(root.uri.resolve('$project/lib/l10n/'));
-  final files = folder.listSync().whereType<File>().where((file) => file.path.endsWith('.arb')).toList()
+  final entries = folder.listSync();
+  for (final directory in entries.whereType<Directory>()) {
+    if (directory.listSync(recursive: true, followLinks: false).whereType<File>().any((file) => file.path.endsWith('.arb'))) {
+      throw StateError('Noncanonical nested ARB directory: ${directory.path}');
+    }
+  }
+  final files = entries.whereType<File>().where((file) => file.path.endsWith('.arb')).toList()
       ..sort((a, b) => a.path.compareTo(b.path));
   final result = <String, Map<String, Object?>>{};
   for (final file in files) {
@@ -227,26 +233,25 @@ String renderCatalog(Catalog catalog, String name, String valueType, {List<Strin
   return lines.join('\n');
 }
 
-String renderData(Catalog base, Catalog overrides, List<String> tags, Map<String, String> penalties) {
+String renderData(Catalog base, Catalog overrides, List<String> tags) {
   final baseSource = renderCatalog(base, 'appLocalizationData', 'Object', tags: tags);
   final overrideSource = renderCatalog(overrides, 'gameLocalizationOverrides', 'String');
-  final penaltySource = renderFrikiQuestionPenalties(penalties);
   final headerLength = generatedHeader.length + 1;
-  return '$baseSource\n${overrideSource.substring(headerLength)}\n${penaltySource.substring(headerLength)}';
+  return '$baseSource\n${overrideSource.substring(headerLength)}';
 }
 
-void verifyRendered(String source, Catalog base, Catalog overrides, List<String> tags, Map<String, String> penalties) {
+void verifyRendered(String source, Catalog base, Catalog overrides, List<String> tags) {
   final temp = Directory.systemTemp.createTempSync('wombo-l10n-');
   try {
     File.fromUri(temp.uri.resolve(baseName)).writeAsStringSync(source);
     final runner = File.fromUri(temp.uri.resolve('verify.dart'));
     runner.writeAsStringSync(
       "import 'dart:convert';\nimport '$baseName';\n"
-      'void main() => print(jsonEncode([appLocalizationData, gameLocalizationOverrides, appLocalizationLocaleTags, frikiQuestionPenalties]));\n'
+      'void main() => print(jsonEncode([appLocalizationData, gameLocalizationOverrides, appLocalizationLocaleTags]));\n'
     );
     final result = Process.runSync(Platform.resolvedExecutable, [runner.path]);
     if (result.exitCode != 0) throw StateError('Generated Dart failed compilation:\n${result.stderr}');
-    if (!sameValue(jsonDecode(result.stdout as String), [base, overrides, tags, penalties])) {
+    if (!sameValue(jsonDecode(result.stdout as String), [base, overrides, tags])) {
       throw StateError('Generated Dart round trip changed localization data');
     }
   } finally {
@@ -269,78 +274,11 @@ Map<String, Object?> mirrorArb(Map<String, Object?> source, Map<String, Object?>
   return result;
 }
 
-// Cultural catalog identifiers are not necessarily UI locale tags. A
-// catalog-only ARB contains the same key as the canonical UI ARBs.
-Map<String, String> loadFrikiQuestionPenalties(Directory root, Arbs arbs) {
-  final folder = Directory.fromUri(root.uri.resolve('app/lib/l10n/catalog_labels/'));
-  final catalogLabels = <String, String>{};
-  if (folder.existsSync()) {
-    for (final file in folder.listSync().whereType<File>()) {
-      final name = file.uri.pathSegments.last;
-      if (!name.endsWith('.arb')) continue;
-      if (!RegExp(r'^app_.+\.arb$').hasMatch(name)) throw StateError('Invalid catalog label ARB: $name');
-      final locale = name.substring(4, name.length - 4);
-      final row = (jsonDecode(file.readAsStringSync()) as Map).cast<String, Object?>();
-      final value = row[frikiPenaltyKey];
-      if (row['@@locale'] != locale || row.length != 2 || value is! String || value.trim().isEmpty) {
-        throw StateError('Invalid Friki Questions catalog label: $locale');
-      }
-      if (catalogLabels.containsKey(locale)) throw StateError('Duplicate catalog label: $locale');
-      catalogLabels[locale] = value;
-    }
-  }
-
-  Set<String> catalogLocales(String platform) {
-    final folder = Directory.fromUri(root.uri.resolve('app/assets/$platform/i18n/'));
-    return {
-      for (final file in folder.listSync().whereType<File>())
-        if (RegExp(r'^game_data_.+\.json$').hasMatch(file.uri.pathSegments.last))
-          file.uri.pathSegments.last.substring(10, file.uri.pathSegments.last.length - 5)
-    };
-  }
-
-  final ios = catalogLocales('ios');
-  final nonIos = catalogLocales('non_ios');
-  if (ios.isEmpty || ios.difference(nonIos).isNotEmpty || nonIos.difference(ios).isNotEmpty) {
-    throw StateError('Game-content locale sets differ or are empty');
-  }
-  final values = <String, String>{};
-  for (final locale in ios) {
-    final uiTag = locale == 'en_world' ? 'en' : locale;
-    Object? value = catalogLabels.remove(locale);
-    if (value == null && arbs.containsKey(uiTag)) {
-      for (final tag in fallbackKeys(uiTag)) {
-        if (tag == 'en' && uiTag.split('_').first != 'en') continue;
-        value = arbs[tag]?[frikiPenaltyKey];
-        if (value != null) break;
-      }
-    }
-    if (value is! String || value.trim().isEmpty) throw StateError('Missing Friki Questions label: $locale');
-    values[locale] = value;
-  }
-  if (catalogLabels.isNotEmpty) throw StateError('Labels without a game catalog: ${catalogLabels.keys.join(', ')}');
-  return values;
-}
-
-String renderFrikiQuestionPenalties(Map<String, String> values) {
-  final keys = values.keys.toList()..sort();
-  final lines = <String>[
-    generatedHeader,
-    'const Map<String, String> frikiQuestionPenalties = <String, String>{',
-    for (final key in keys)
-      ...renderEntry(key, values[key]!, 2, key == keys.last ? '' : ','),
-    '};',
-    ''
-  ];
-  return lines.join('\n');
-}
-
 Map<String, String> planFiles(Directory root, Arbs arbs, Map<String, Object?> layout, {bool validate = false}) {
   final (base, overrides) = buildCatalogs(arbs, layout);
   final tags = stringList(layout['localeTags']);
-  final penalties = loadFrikiQuestionPenalties(root, arbs);
-  final source = renderData(base, overrides, tags, penalties);
-  if (validate) verifyRendered(source, base, overrides, tags, penalties);
+  final source = renderData(base, overrides, tags);
+  if (validate) verifyRendered(source, base, overrides, tags);
   return {'app/lib/l10n/$baseName': source};
 }
 

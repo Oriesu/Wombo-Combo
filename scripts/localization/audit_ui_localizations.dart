@@ -69,6 +69,7 @@ void main(List<String> args) {
     return;
   }
   final root = Directory.fromUri(Platform.script.resolve('../../'));
+  gen.loadArbs(root, 'app');
   final catalogs = loadCatalogs();
   final report = <String, Object>{};
   var differences = 0;
@@ -77,13 +78,6 @@ void main(List<String> args) {
     report[entry.key] = result;
     differences += (result['missingRuntime'] as List).length + (result['valueDifferences'] as List).length;
   }
-  final penalties = gen.loadFrikiQuestionPenalties(root, gen.loadArbs(root, 'app'));
-  final penaltyDifferences = {
-    for (final locale in {...penalties.keys, ...shared.frikiQuestionPenalties.keys})
-      if (penalties[locale] != shared.frikiQuestionPenalties[locale]) locale
-  }.toList()..sort();
-  report['catalogPenaltyDifferences'] = penaltyDifferences;
-  differences += penaltyDifferences.length;
   stdout.writeln(const JsonEncoder.withIndent('  ').convert(report));
   if (args.contains('--strict') && differences > 0) exitCode = 1;
 }
