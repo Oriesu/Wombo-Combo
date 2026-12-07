@@ -32,7 +32,7 @@ void main() {
     expect(WomboComboLogic.hasOptionalDrinkingLabel(null), isFalse);
   });
 
-  test('Normal starts with one-use drinking cells already transformed', () async {
+  test('Normal starts with the separate non-drinking-action layout', () async {
     SharedPreferences.setMockInitialValues({});
     final controller = AppDrinkingRulesController.instance;
     await controller.initialize();
@@ -48,9 +48,15 @@ void main() {
     expect(normal.showDrinkingRules, isTrue);
     const replacements = <int, BoardCellType>{
       2: BoardCellType.mostLikely,
+      7: BoardCellType.versus,
+      19: BoardCellType.preference,
+      33: BoardCellType.preference,
+      43: BoardCellType.geek,
+      44: BoardCellType.oneTwoThree,
       45: BoardCellType.challenge,
       62: BoardCellType.truth,
-      79: BoardCellType.preference
+      69: BoardCellType.challenge,
+      79: BoardCellType.yoNunca
     };
     void expectNormalBoard() {
       expect(normal.boardConfig.map((cell) => cell.number),
@@ -64,7 +70,9 @@ void main() {
         }
       }
       expect(normal.boardConfig.any((cell) =>
-        cell.type == BoardCellType.communist || cell.type == BoardCellType.finishDrink), isFalse);
+        cell.type == BoardCellType.communist || cell.type == BoardCellType.finishDrink ||
+        cell.type == BoardCellType.drinkAction || cell.type == BoardCellType.rule), isFalse);
+      expect(normal.boardConfig.firstWhere((cell) => cell.number == 7).content, 'assets/icons/versus.webp');
     }
 
     expectNormalBoard();
@@ -72,6 +80,9 @@ void main() {
       .map((cell) => cell.number), unorderedEquals([2, 62]));
     expect(original.boardConfig.where((cell) => cell.type == BoardCellType.finishDrink)
       .map((cell) => cell.number), unorderedEquals([45, 79]));
+    expect(original.boardConfig.firstWhere((cell) => cell.number == 7).type, BoardCellType.rule);
+    expect(original.boardConfig.where((cell) => cell.type == BoardCellType.drinkAction)
+      .map((cell) => cell.number), unorderedEquals([19, 33, 44, 69]));
     normal.restartGame();
     original.restartGame();
     expectNormalBoard();

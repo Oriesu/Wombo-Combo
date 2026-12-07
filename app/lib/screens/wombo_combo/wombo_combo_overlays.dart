@@ -77,16 +77,15 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
 
   Widget _buildDiceOverlay(WomboComboLogic gameLogic) {
     final metrics = OverlayLayoutMetrics(MediaQuery.sizeOf(context));
+    final versus = gameLogic.activeVersusChallenge;
     return GameOverlayLayer(
       opacity: 0.9,
       child: Semantics(
-        button: true,
-        label: context.l10n.tapAnywhereToContinue,
-        onTap: gameLogic.hideDiceOverlay,
+        button: versus == null,
+        label: versus == null ? context.l10n.tapAnywhereToContinue : null,
+        onTap: versus == null ? gameLogic.hideDiceOverlay : null,
         child: GestureDetector(
-          onTap: () {
-            gameLogic.hideDiceOverlay();
-          },
+          onTap: versus == null ? gameLogic.hideDiceOverlay : null,
           child: Container(
             color: Colors.transparent,
             child: Center(
@@ -96,7 +95,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                   child: _overlayPanel(metrics, Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        Container(
+                        if (versus == null) Container(
                           margin: const EdgeInsets.only(bottom: 20),
                           padding: EdgeInsets.symmetric(horizontal: metrics.padding(16), vertical: metrics.gap(8)),
                           decoration: _overlayInsetDecoration(20),
@@ -139,6 +138,19 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                           )
                         ),
 
+                        if (versus != null) ...[
+                          SizedBox(height: metrics.gap(20)),
+                          Text(gameLogic.versusPlayers.join(' · '),
+                            textAlign: TextAlign.center,
+                            style: TextStyle(color: _overlayInsetText, fontSize: metrics.font(18, minimum: 12))),
+                          SizedBox(height: metrics.gap(16)),
+                          ElevatedButton(
+                            onPressed: () => _launchBoardVersus(gameLogic, versus),
+                            style: GameActionButton.actionStyle(context, minimumSize: const Size(120, 48),
+                              side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none),
+                            child: Text(VersusText.of(context).value('start'), textAlign: TextAlign.center)
+                          )
+                        ],
                         if (gameLogic.visibleDiceOverlayExplanation.isNotEmpty) ...[
                           SizedBox(height: metrics.gap(20)),
                           Container(

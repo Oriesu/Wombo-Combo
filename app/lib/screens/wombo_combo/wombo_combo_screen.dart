@@ -21,6 +21,9 @@ import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
 import '../../top_bar/app_top_bar.dart';
 
+import '../versus/versus_screen.dart';
+import '../versus/versus_text.dart';
+
 part 'wombo_combo_overlays.dart';
 
 class WomboComboScreen extends StatefulWidget {
@@ -35,6 +38,21 @@ class WomboComboScreen extends StatefulWidget {
 class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<WomboComboScreen> {
   final TextEditingController _newPlayerNameController = TextEditingController();
   late final WomboComboLogic _logic;
+  bool _launchingBoardVersus = false;
+
+  Future<void> _launchBoardVersus(WomboComboLogic logic, VersusChallenge challenge) async {
+    if (_launchingBoardVersus || !logic.showDiceOverlay || logic.activeVersusChallenge != challenge) return;
+    _launchingBoardVersus = true;
+    try {
+      AppAudioController.instance.playTick();
+      await Navigator.of(context).push<void>(MaterialPageRoute<void>(
+        builder: (_) => VersusScreen(players: logic.versusPlayers, fixedChallenge: challenge)
+      ));
+      if (mounted && logic.activeVersusChallenge == challenge) logic.hideDiceOverlay();
+    } finally {
+      _launchingBoardVersus = false;
+    }
+  }
   PlayersProvider? _playersProvider;
   ImageConfiguration? _diceImageConfiguration;
   final List<(ImageStream, ImageStreamListener)> _diceImageStreams = [];
