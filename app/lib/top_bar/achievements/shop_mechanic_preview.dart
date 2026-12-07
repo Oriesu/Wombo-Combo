@@ -137,7 +137,8 @@ class _LoopingWebpState extends State<_LoopingWebp> {
           }
 
           final previous = _currentFrame;
-          setState(() => _currentFrame = frame.image);
+          final nextImage = frame.image;
+          setState(() => _currentFrame = nextImage);
           if (previous != null) {
             WidgetsBinding.instance.addPostFrameCallback((_) => previous.dispose());
           }
