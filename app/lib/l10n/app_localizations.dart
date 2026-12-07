@@ -309,7 +309,6 @@ class AppLocalizations {
 
   String get cellGeekQuestionTitle => _text('cellGeekQuestionTitle');
 
-  String get everyoneAnswers => _text('everyoneAnswers');
   String get frikiQuestionPenalty => _text('frikiQuestionPenalty');
 
   String get selectedPlayerDrinks => _text('selectedPlayerDrinks');
