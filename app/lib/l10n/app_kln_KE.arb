@@ -461,5 +461,20 @@
   "everyoneWins": "Bik tugul nyor!",
   "boardModeNormal": "Kawaida",
   "boardModeWithAlcohol": "Ak beek che legach",
-  "versusTextBoardMatch": "---- ak ---- kokimnyorchi eng' ****"
+  "versusTextBoardMatch": "---- ak ---- kokimnyorchi eng' ****",
+  "rewardShop_fortuneWheel": "Roulette nebo kanyor",
+  "rewardShop_impostor": "Chito ne ma mi ng'alek",
+  "rewardShop_horse": "Farasi",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Nyor karat",
+  "versusTextBlackjackStand": "Tar",
+  "rewardShop_buy": "Al",
+  "rewardShop_title": "Duka nebo tuguk che ki nyor",
+  "rewardShop_balance": "Pointisiek che mite",
+  "rewardShop_phone": "Simoit",
+  "rewardShop_glass": "Kikombet ne mami tuguk",
+  "rewardShop_manualIcons": "Lewen itondosiekab pich",
+  "rewardShop_images": "Itondosiekab pich",
+  "rewardShop_nextRefresh": "Ibok kora en {time}",
+  "horseRaceProgressA11y": "{suit}: {position} en {total}"
 }

@@ -496,5 +496,12 @@
   "everyoneWins": "ᎾᏂᎥ ᎤᏂᏓᏂᎸᏨ!",
   "boardModeNormal": "ᎤᏠᏱ",
   "boardModeWithAlcohol": "ᎠᎦᏗ ᎠᎴ",
-  "versusTextBoardMatch": "---- ᎠᎴ ---- ᎠᏁᎶᏗᏍᎩ ****"
+  "versusTextBoardMatch": "---- ᎠᎴ ---- ᎠᏁᎶᏗᏍᎩ ****",
+  "rewardShop_fortuneWheel": "ᏥᎬᏩᎶᏗ ᎷᎴᏗ",
+  "rewardShop_impostor": "ᎦᏰᎪᎩ",
+  "rewardShop_horse": "ᏐᏈᎵ",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "ᏆᎴᎷ ᎯᎩ",
+  "versusTextBlackjackStand": "ᎯᏍᏆᎸᎢ",
+  "versusTextDiceRoll": "ᏗᎦᎵᏍᏓᏴᏗ ᎯᏂᎩ ᏗᎦᎳᏍᏗ"
 }

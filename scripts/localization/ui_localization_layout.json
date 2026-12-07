@@ -672,6 +672,12 @@
       "versusTextDiceDuelInfo",
       "versusTextDiceRoll"
     ],
+    "chr": [
+      "versusTextBlackjack",
+      "versusTextBlackjackHit",
+      "versusTextBlackjackStand",
+      "versusTextDiceRoll"
+    ],
     "cs": [
       "achievementDescription_christmas_list_switch",
       "achievementDescription_easter_eggs",
@@ -1616,6 +1622,11 @@
       "versusTextDiceDuelInfo",
       "versusTextDiceRoll"
     ],
+    "kln_KE": [
+      "versusTextBlackjack",
+      "versusTextBlackjackHit",
+      "versusTextBlackjackStand"
+    ],
     "km": [
       "achievementDescription_christmas_list_switch",
       "achievementDescription_easter_eggs",
@@ -2407,6 +2418,30 @@
       "versusTextDiceDuelInfo",
       "versusTextDiceRoll"
     ],
+    "shn": [
+      "achievementDescription_christmas_list_switch",
+      "achievementDescription_easter_eggs",
+      "achievementDescription_generic_impostor_played",
+      "achievementDescription_generic_versus_played",
+      "achievementDescription_halloween_jokers",
+      "achievementDescription_impostor_100",
+      "achievementDescription_impostor_all",
+      "achievementEasterEgg",
+      "achievementTitle_christmas_list_switch",
+      "achievementTitle_easter_eggs",
+      "achievementTitle_generic_impostor_played",
+      "achievementTitle_generic_versus_played",
+      "achievementTitle_halloween_jokers",
+      "achievementTitle_impostor_100",
+      "achievementTitle_impostor_all",
+      "versusTextBlackjack",
+      "versusTextBlackjackHit",
+      "versusTextBlackjackInfo",
+      "versusTextBlackjackStand",
+      "versusTextDiceDuel",
+      "versusTextDiceDuelInfo",
+      "versusTextDiceRoll"
+    ],
     "si": [
       "achievementDescription_christmas_list_switch",
       "achievementDescription_easter_eggs",
@@ -2937,6 +2972,30 @@
       "versusTextDiceDuelInfo",
       "versusTextDiceRoll"
     ],
+    "za_CN": [
+      "achievementDescription_christmas_list_switch",
+      "achievementDescription_easter_eggs",
+      "achievementDescription_generic_impostor_played",
+      "achievementDescription_generic_versus_played",
+      "achievementDescription_halloween_jokers",
+      "achievementDescription_impostor_100",
+      "achievementDescription_impostor_all",
+      "achievementEasterEgg",
+      "achievementTitle_christmas_list_switch",
+      "achievementTitle_easter_eggs",
+      "achievementTitle_generic_impostor_played",
+      "achievementTitle_generic_versus_played",
+      "achievementTitle_halloween_jokers",
+      "achievementTitle_impostor_100",
+      "achievementTitle_impostor_all",
+      "versusTextBlackjack",
+      "versusTextBlackjackHit",
+      "versusTextBlackjackInfo",
+      "versusTextBlackjackStand",
+      "versusTextDiceDuel",
+      "versusTextDiceDuelInfo",
+      "versusTextDiceRoll"
+    ],
     "zh": [
       "achievementDescription_christmas_list_switch",
       "achievementDescription_easter_eggs",
@@ -3317,7 +3376,11 @@
       "versusTextDiceRoll"
     ],
     "chr": [
-      "achievementDescription_generic_all_played"
+      "achievementDescription_generic_all_played",
+      "versusTextBlackjack",
+      "versusTextBlackjackHit",
+      "versusTextBlackjackStand",
+      "versusTextDiceRoll"
     ],
     "cs": [
       "achievementDescription_christmas_list_switch",
@@ -4308,7 +4371,10 @@
       "versusTextDiceRoll"
     ],
     "kln_KE": [
-      "achievementDescription_generic_all_played"
+      "achievementDescription_generic_all_played",
+      "versusTextBlackjack",
+      "versusTextBlackjackHit",
+      "versusTextBlackjackStand"
     ],
     "km": [
       "achievementDescription_christmas_list_switch",
@@ -5143,7 +5209,29 @@
       "versusTextDiceRoll"
     ],
     "shn": [
-      "achievementDescription_generic_all_played"
+      "achievementDescription_christmas_list_switch",
+      "achievementDescription_easter_eggs",
+      "achievementDescription_generic_all_played",
+      "achievementDescription_generic_impostor_played",
+      "achievementDescription_generic_versus_played",
+      "achievementDescription_halloween_jokers",
+      "achievementDescription_impostor_100",
+      "achievementDescription_impostor_all",
+      "achievementEasterEgg",
+      "achievementTitle_christmas_list_switch",
+      "achievementTitle_easter_eggs",
+      "achievementTitle_generic_impostor_played",
+      "achievementTitle_generic_versus_played",
+      "achievementTitle_halloween_jokers",
+      "achievementTitle_impostor_100",
+      "achievementTitle_impostor_all",
+      "versusTextBlackjack",
+      "versusTextBlackjackHit",
+      "versusTextBlackjackInfo",
+      "versusTextBlackjackStand",
+      "versusTextDiceDuel",
+      "versusTextDiceDuelInfo",
+      "versusTextDiceRoll"
     ],
     "si": [
       "achievementDescription_christmas_list_switch",
@@ -5698,7 +5786,29 @@
       "versusTextDiceRoll"
     ],
     "za_CN": [
-      "achievementDescription_generic_all_played"
+      "achievementDescription_christmas_list_switch",
+      "achievementDescription_easter_eggs",
+      "achievementDescription_generic_all_played",
+      "achievementDescription_generic_impostor_played",
+      "achievementDescription_generic_versus_played",
+      "achievementDescription_halloween_jokers",
+      "achievementDescription_impostor_100",
+      "achievementDescription_impostor_all",
+      "achievementEasterEgg",
+      "achievementTitle_christmas_list_switch",
+      "achievementTitle_easter_eggs",
+      "achievementTitle_generic_impostor_played",
+      "achievementTitle_generic_versus_played",
+      "achievementTitle_halloween_jokers",
+      "achievementTitle_impostor_100",
+      "achievementTitle_impostor_all",
+      "versusTextBlackjack",
+      "versusTextBlackjackHit",
+      "versusTextBlackjackInfo",
+      "versusTextBlackjackStand",
+      "versusTextDiceDuel",
+      "versusTextDiceDuelInfo",
+      "versusTextDiceRoll"
     ],
     "zh": [
       "achievementDescription_christmas_list_switch",
