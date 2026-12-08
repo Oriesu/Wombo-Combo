@@ -221,7 +221,7 @@ On macOS, the default is a local Xcode build with Flutter and distribution signi
 
 ### Remote iOS builds (GitHub Actions)
 
-The manual [Build iOS IPA workflow](../.github/workflows/ios.yml) uses the standard Apple Silicon `xcode-27` runner and pinned Flutter 3.47.7 revision. The source checkout must be the canonical public repository's `main` branch; the jobs skip private repositories and forks before allocating runners. The workflow token has read-only contents permission, external actions are pinned by commit SHA, and the jobs use separate protected environments. Standard public runners are intended for this flow; do not switch to a paid larger runner. Review applicable Actions usage and billing settings before changing runner types or repository visibility.
+The manual [Build iOS IPA and Simulator workflow](../.github/workflows/ios.yml) uses the standard Apple Silicon `xcode-27` runner and pinned Flutter 3.47.7 revision. The source checkout must be the canonical public repository's `main` branch; the jobs skip private repositories and forks before allocating runners. The workflow token has read-only contents permission, external actions are pinned by commit SHA, and the jobs use separate protected environments. Standard public runners are intended for this flow; do not switch to a paid larger runner. Review applicable Actions usage and billing settings before changing runner types or repository visibility.
 
 #### Commands from Ubuntu or macOS
 
@@ -229,8 +229,8 @@ Start with a clean, synchronized main and an authenticated GitHub CLI with workf
 
 | Command arguments after `ios.sh VERSION CODE` | Result |
 | --- | --- |
-| None | Local Xcode build on macOS; remote signed IPA on Linux |
-| `--remote` | Remote signed IPA on either OS |
+| None | Local Xcode builds on macOS; remote signed IPA and simulator ZIP on Linux |
+| `--remote` | Remote signed IPA and simulator ZIP on either OS |
 | `--release` | Build and update the rolling GitHub Release |
 | `--testflight` | Remote build and upload to App Store Connect |
 | `--release --testflight` | Remote build, Apple upload and GitHub Release publication |
@@ -244,9 +244,9 @@ git pull --ff-only origin main
 
 Replace VERSION and CODE with the intended new version and an unused store build number. Do not send the same build twice. `--publish-only` cannot be combined with `--remote` or `--testflight`.
 
-The remote script updates, commits and pushes the iOS pubspec version **before** dispatching the workflow, even without `--release`. It selects the execution using a unique request ID and verifies its exact source SHA. The workflow confirms the expected checkout and SDK, regenerates localizations, bootstraps the native project, runs signing tests and produces a distribution IPA. It checks the bundle ID, version/build, SDK (27 or later), orientations, declared locales, notices and code signature. The verified IPA and its SHA-256 manifest are uploaded as an artifact retained for one day.
+The remote script updates, commits and pushes the iOS pubspec version **before** dispatching the workflow, even without `--release`. It selects the execution using a unique request ID and verifies its exact source SHA. The workflow confirms the expected checkout and SDK, regenerates localizations, bootstraps the native project, runs signing tests and produces a distribution IPA. It checks the bundle ID, version/build, SDK (27 or later), orientations, declared locales, notices and code signature. The verified IPA and its SHA-256 manifest are uploaded as an artifact retained for one day. An independent unsigned job builds the Flutter debug app for the iOS simulator, verifies its version, Mach-O platform and ARM64 architecture, and uploads a separate ZIP with its SHA-256 manifest. The simulator job does not access signing or App Store Connect secrets.
 
-When requested, a separate upload job downloads that exact artifact, compares its SHA-256 with the build-job output and submits it using `xcrun altool`. The invoking script waits for the execution, downloads the artifact, checks its digest, metadata and notices again, copies the IPA to `releases/ios.ipa` and records its source commit and hashes in the existing local receipt. With `--release`, it additionally publishes the IPA to `current` while preserving Android assets. Without `--release`, the GitHub Release and tag remain unchanged. The workflow itself does not push source or edit GitHub Releases.
+When requested, a separate upload job downloads that exact artifact, compares its SHA-256 with the build-job output and submits it using `xcrun altool`. The invoking script waits for the execution, downloads the artifact, checks its digest, metadata and notices again, copies the IPA to `releases/ios.ipa` and records its source commit and hashes in the existing local receipt. It also verifies and copies the simulator archive to `releases/ios-simulator.zip`. Upload this ZIP directly to Appetize.io; it contains the `.app` bundle rather than an IPA or a device build. Local macOS builds generate the same ZIP for the host simulator architecture. With `--release`, it additionally publishes the IPA to `current` while preserving Android assets; the simulator ZIP is for testing only and is not published to GitHub Releases or included in the IPA release receipt. Without `--release`, the GitHub Release and tag remain unchanged. The workflow itself does not push source or edit GitHub Releases.
 
 #### One-time credential configuration
 
@@ -323,7 +323,7 @@ gh run view RUN_ID --log-failed
 gh run download RUN_ID --name wombo-combo-ios-VERSION-CODE --dir releases/audit/ci-test
 ```
 
-Replace placeholders with real values. Manual dispatch does not change the tracked pubspec or create a release receipt; use the release script for normal versioned publications. If the build succeeds but the Apple upload fails, the script attempts to download and preserve the signed IPA and receipt before returning a failure. Check App Store Connect for the build before retrying an ambiguous upload. If Apple has not received it and the artifact is still available, retry only failed jobs with `gh run rerun RUN_ID --failed`. If Apple received the binary, do not resend it. If the local download was interrupted, recover the artifact before its one-day expiry and verify its manifest and metadata. To publish an already recorded IPA to GitHub, use `--publish-only`; it never retries the Apple upload. If the receipt is absent, use the verified actual build SHA with `--publish-only --source-commit SHA` only after independently checking the binary's provenance.
+Replace placeholders with real values. Manual dispatch does not change the tracked pubspec or create a release receipt; use the release script for normal versioned publications. If the signed build succeeds but the simulator build or Apple upload fails, the script attempts to download and preserve the signed IPA and receipt before returning a failure. The simulator and Apple upload jobs are independent; check each job before retrying. Check App Store Connect for the build before retrying an ambiguous upload. If Apple has not received it and the artifact is still available, retry only failed jobs with `gh run rerun RUN_ID --failed`. If Apple received the binary, do not resend it. If the local download was interrupted, recover the artifact before its one-day expiry and verify its manifest and metadata. To publish an already recorded IPA to GitHub, use `--publish-only`; it never retries the Apple upload. If the receipt is absent, use the verified actual build SHA with `--publish-only --source-commit SHA` only after independently checking the binary's provenance.
 
 An `altool` success means Apple accepted the upload, not that processing, beta review, export-compliance questions or tester distribution are complete. Check the build in [TestFlight](https://appstoreconnect.apple.com/) before distributing it or submitting it for App Review. Neither the workflow nor the release script submits an app for App Review or explicitly assigns tester groups; existing App Store Connect distribution settings can still apply.
 
@@ -345,7 +345,7 @@ Artifacts are copied to `releases/` in the repository root:
 | --- | --- |
 | Android | `android.aab`, `android.apk` |
 | Android Legacy | `android_legacy.aab`, `android_legacy.apk` |
-| iOS | `ios.ipa` |
+| iOS | `ios.ipa`, `ios-simulator.zip` |
 
 The directory is ignored by Git. Filenames are fixed: successful builds replace the corresponding files and remove older version-suffixed copies of the same artifact type from the local release directory. Other platforms are unaffected. Local release scripts commit only tracked version files and push to `origin/main` after all builds for that script succeed. Remote iOS commits and pushes the tracked version first so Actions can build the exact versioned source; a failed remote build does not roll back that commit. Keep signing credentials, generated native files and machine-specific properties out of Git.
 
