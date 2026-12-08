@@ -1,0 +1,373 @@
+import argparse
+import json
+import os
+from pathlib import Path
+import sys
+import time
+from urllib.parse import urlparse
+from uuid import uuid4
+
+from scripts.achievements.sync_translations import ROOT, catalog_for, registry
+
+API = "https://api.appstoreconnect.apple.com"
+BUNDLE_ID = "com.javiersanchez.womboCombo"
+ACHIEVEMENTS = "gameCenterAchievements"
+VERSIONS = "gameCenterAchievementVersions"
+LOCALIZATIONS = "gameCenterAchievementLocalizations"
+DRAFT = "PREPARE_FOR_SUBMISSION"
+BUDGET = 1000
+MAX_POINTS = 100
+GOOGLE_POINTS = {
+  "wombo_combo_rulebook": 25,
+  "team_challenge_champion": 70,
+  "terrible_decisions_expert": 85,
+  "truth_seeker": 105,
+  "wombo_combo_geek": 25,
+  "most_likely_legend": 75,
+  "wombo_combo_bottoms_up": 60,
+  "wombo_combo_champion": 20,
+  "roulette_place_your_bets": 5,
+  "roulette_master_of_gambling": 150,
+  "daredevil_100": 70,
+  "daredevil_all": 110,
+  "countdown_100": 70,
+  "countdown_300": 120,
+  "countdown_all": 75,
+  "never_100": 70,
+  "never_300": 120,
+  "never_500": 120,
+  "never_all": 140,
+  "horse_race_played": 5,
+  "horse_race_four_suits": 15,
+  "generic_never_played": 5,
+  "generic_most_likely_played": 5,
+  "generic_terrible_played": 5,
+  "generic_truth_dare_played": 5,
+  "generic_321_played": 5,
+  "generic_teams_played": 5,
+  "generic_all_played": 20,
+  "generic_impostor_played": 5,
+  "generic_versus_played": 5,
+  "impostor_100": 70,
+  "impostor_all": 90,
+  "halloween_jokers": 35,
+  "christmas_list_switch": 10,
+  "easter_eggs": 45,
+  "minigame_explorer": 35,
+  "impostor_role_master": 20,
+  "filthy_rich": 100
+}
+LOCALES = {
+  "ar-SA": "ar", "zh-Hans": "zh-CN", "zh-Hant": "zh-TW", "da": "da-DK", "nl-NL": "nl-NL",
+  "en-AU": "en-AU", "en-CA": "en-CA", "en-GB": "en-GB", "en-US": "en-US", "fi": "fi-FI",
+  "fr-CA": "fr-CA", "fr-FR": "fr-FR", "de-DE": "de-DE", "el": "el-GR", "hi": "hi-IN",
+  "id": "id-ID", "it": "it-IT", "ja": "ja-JP", "ko": "ko-KR", "ms": "ms-MY", "no": "no-NO",
+  "pt-BR": "pt-BR", "pt-PT": "pt-PT", "ru": "ru-RU", "es-MX": "es-419", "es-ES": "es-ES",
+  "sv": "sv-SE", "th": "th", "tr": "tr-TR", "vi": "vi"
+}
+
+
+def allocate_points(weights, budget=BUDGET):
+  total = sum(weights.values())
+  if not weights or any(type(value) is not int or value <= 0 for value in weights.values()):
+    raise ValueError("Invalid Google Play point values")
+  if not 0 < budget <= BUDGET:
+    raise ValueError("Invalid Apple point budget")
+  result = {key: value * budget // total for key, value in weights.items()}
+  ranked = sorted(weights, key=lambda key: (-(weights[key] * budget % total), -weights[key], key))
+  for key in ranked[:budget - sum(result.values())]:
+    result[key] += 1
+  if sum(result.values()) != budget or any(not 1 <= value <= MAX_POINTS for value in result.values()):
+    raise ValueError("Proportional allocation does not fit Apple limits")
+  return result
+
+
+def desired_catalog():
+  _, keys = registry()
+  if len(keys) != 38 or set(keys) != set(GOOGLE_POINTS):
+    raise ValueError("Google Play and Game Center keys differ")
+  if sum(GOOGLE_POINTS.values()) != 2000:
+    raise ValueError("Review the documented Play Games points")
+  catalog = {}
+  points = allocate_points(GOOGLE_POINTS)
+  for key in keys:
+    catalog[key] = {"points": points[key], "localizations": {}}
+
+  for apple_locale, google_locale in LOCALES.items():
+    source, data = catalog_for(google_locale)
+    print(f"{apple_locale} <- {google_locale}: {source}")
+    names = set()
+    for key in catalog:
+      name = data.get(f"achievementTitle_{key}")
+      description = data.get(f"achievementDescription_{key}")
+      if not isinstance(name, str) or not name.strip() or not isinstance(description, str) or not description.strip():
+        raise ValueError(f"{apple_locale}: missing text for {key}")
+      if name in names:
+        raise ValueError(f"{apple_locale}: duplicate name {name!r}")
+      names.add(name)
+      catalog[key]["localizations"][apple_locale] = {
+        "name": name, "beforeEarnedDescription": description, "afterEarnedDescription": description
+      }
+  return catalog
+
+
+class Apple:
+  def __init__(self):
+    import jwt
+    import requests
+
+    self.jwt = jwt
+    self.session = requests.Session()
+    self.key_id = os.environ.get("ASC_KEY_ID", "")
+    self.issuer = os.environ.get("ASC_ISSUER_ID", "")
+    self.key = os.environ.get("ASC_PRIVATE_KEY", "")
+    if not all((self.key_id, self.issuer, self.key)):
+      raise RuntimeError("Missing App Store Connect API credentials")
+    self.token = None
+    self.expires = 0
+
+  def request(self, method, path, **kwargs):
+    url = API + path if path.startswith("/") else path
+    parsed = urlparse(url)
+    if parsed.scheme != "https" or parsed.netloc != "api.appstoreconnect.apple.com" or parsed.username or parsed.password:
+      raise ValueError("Unexpected App Store Connect URL")
+    for attempt in range(5):
+      now = int(time.time())
+      if now >= self.expires - 60:
+        self.expires = now + 600
+        self.token = self.jwt.encode(
+          {"iss": self.issuer, "iat": now, "exp": self.expires, "aud": "appstoreconnect-v1"},
+          self.key, algorithm="ES256", headers={"kid": self.key_id}
+        )
+      response = self.session.request(
+        method, url, headers={"Authorization": f"Bearer {self.token}", "Accept": "application/json"},
+        timeout=60, allow_redirects=False, **kwargs
+      )
+      if response.status_code == 429 and attempt < 4:
+        delay = response.headers.get("Retry-After", "15")
+        time.sleep(min(120, max(1, int(delay))) if delay.isdigit() else 15)
+        continue
+      if not response.ok or response.is_redirect:
+        try:
+          errors = response.json().get("errors", [])
+          details = "; ".join(f"{e.get('code', '')}: {e.get('detail') or e.get('title', '')}" for e in errors)
+        except ValueError:
+          details = response.reason
+        raise RuntimeError(f"{method} {parsed.path}: HTTP {response.status_code}: {details}")
+      return response.json() if response.content else {}
+    raise RuntimeError("Rate limit exceeded")
+
+  def get(self, path, **kwargs):
+    return self.request("GET", path, **kwargs)["data"]
+
+  def list(self, path, params=None):
+    records = []
+    visited = set()
+    while path:
+      if path in visited:
+        raise RuntimeError("Repeated App Store Connect pagination URL")
+      visited.add(path)
+      page = self.request("GET", path, params=params)
+      records.extend(page["data"])
+      path = page.get("links", {}).get("next")
+      params = None
+    return records
+
+  def post(self, path, data):
+    return self.request("POST", path, json=data)["data"]
+
+  def patch(self, path, data):
+    return self.request("PATCH", path, json=data)["data"]
+
+
+def relationship(kind, identifier):
+  return {"data": {"type": kind, "id": identifier}}
+
+
+def attributes_for(key, item):
+  return {
+    "referenceName": key, "points": item["points"], "repeatable": False,
+    "showBeforeEarned": True
+  }
+
+
+def achievement_payload(detail, key, item):
+  version = {"type": VERSIONS, "id": str(uuid4())}
+  return {
+    "data": {
+      "type": ACHIEVEMENTS, "attributes": {"vendorIdentifier": key, **attributes_for(key, item)},
+      "relationships": {"gameCenterDetail": relationship("gameCenterDetails", detail), "versions": {"data": [version]}}
+    },
+    "included": [version]
+  }
+
+
+def localization_payload(version, locale, fields):
+  return {"data": {
+    "type": LOCALIZATIONS, "attributes": {"locale": locale, **fields},
+    "relationships": {"version": relationship(VERSIONS, version)}
+  }}
+
+
+def index_by(records, attribute):
+  result = {}
+  for record in records:
+    key = record["attributes"][attribute]
+    if key in result:
+      raise ValueError(f"Duplicate remote {attribute}: {key}")
+    result[key] = record
+  return result
+
+
+def get_detail(api):
+  apps = api.list("/v1/apps", {"filter[bundleId]": BUNDLE_ID, "limit": 10})
+  matches = [app for app in apps if app["attributes"]["bundleId"] == BUNDLE_ID]
+  if len(matches) != 1:
+    raise RuntimeError(f"Expected one App Store Connect app for {BUNDLE_ID}")
+  detail = api.get(f"/v1/apps/{matches[0]['id']}/gameCenterDetail", params={"include": "gameCenterGroup"})
+  if not detail:
+    raise RuntimeError("Enable Game Center for the app before synchronizing")
+  group = detail.get("relationships", {}).get("gameCenterGroup", {})
+  if "data" not in group or group["data"] is not None:
+    raise RuntimeError("Cannot verify standalone Game Center configuration; grouped apps are not supported")
+  return detail["id"]
+
+
+def versions_for(api, achievement):
+  return api.list(f"/v2/{ACHIEVEMENTS}/{achievement['id']}/versions", {"limit": 200})
+
+
+def newest_version(versions):
+  if not versions:
+    return None
+  return max(versions, key=lambda version: version["attributes"]["version"])
+
+
+def localizations_for(api, version):
+  if version is None:
+    return {}
+  return index_by(api.list(f"/v2/{VERSIONS}/{version['id']}/localizations", {"limit": 200}), "locale")
+
+
+def changed_fields(current, expected):
+  return {key: value for key, value in expected.items() if current.get(key) != value}
+
+
+def build_plan(api, detail, desired):
+  remote = index_by(api.list(f"/v1/gameCenterDetails/{detail}/gameCenterAchievementsV2", {"limit": 200}), "vendorIdentifier")
+  foreign = set(remote) - set(desired)
+  if foreign:
+    raise RuntimeError(f"Unexpected remote achievements; no changes made: {', '.join(sorted(foreign))}")
+  plan = []
+  for key, item in desired.items():
+    existing = remote.get(key)
+    if existing is None:
+      plan.append((key, "create", None, None, {}, item["localizations"]))
+      continue
+
+    attributes = existing["attributes"]
+    if attributes.get("archived"):
+      raise RuntimeError(f"{key}: archived achievement needs manual review")
+    versions = versions_for(api, existing)
+    version = newest_version(versions)
+    fields = changed_fields(attributes, attributes_for(key, item))
+    remote_texts = localizations_for(api, version)
+    texts = {
+      locale: fields for locale, fields in item["localizations"].items()
+      if locale not in remote_texts or changed_fields(remote_texts[locale]["attributes"], fields)
+    }
+    editable = version is not None and version["attributes"]["state"] == DRAFT
+    if fields and (not editable or any(v["attributes"]["state"] != DRAFT for v in versions)):
+      raise RuntimeError(f"{key}: changing existing non-draft achievement properties requires manual review")
+    if texts and version is not None and not editable:
+      raise RuntimeError(f"{key}: create an editable draft version in App Store Connect before updating texts")
+    if fields or texts or version is None:
+      plan.append((key, "update", existing, version, fields, texts))
+    else:
+      print(f"{key}: unchanged")
+  return plan
+
+
+def apply_plan(api, detail, desired, plan):
+  def priority(change):
+    _, operation, existing, _, fields, _ = change
+    if operation == "update" and "points" in fields and fields["points"] < existing["attributes"]["points"]:
+      return 0
+    return 1
+
+  for key, operation, existing, version, fields, texts in sorted(plan, key=priority):
+    if operation == "create":
+      existing = api.post(f"/v2/{ACHIEVEMENTS}", achievement_payload(detail, key, desired[key]))
+      version = newest_version(versions_for(api, existing))
+    else:
+      fresh = api.get(f"/v2/{ACHIEVEMENTS}/{existing['id']}")
+      if fresh["attributes"] != existing["attributes"]:
+        raise RuntimeError(f"{key}: remote achievement changed since preview; rerun")
+      fresh_version = newest_version(versions_for(api, existing))
+      if (fresh_version or {}).get("id") != (version or {}).get("id"):
+        raise RuntimeError(f"{key}: remote version changed since preview; rerun")
+      if fields:
+        if fresh_version is None or fresh_version["attributes"]["state"] != DRAFT:
+          raise RuntimeError(f"{key}: version no longer editable")
+        api.patch(f"/v2/{ACHIEVEMENTS}/{existing['id']}", {
+          "data": {"type": ACHIEVEMENTS, "id": existing["id"], "attributes": fields}
+        })
+      version = fresh_version
+
+    if version is None:
+      version = api.post(f"/v2/{VERSIONS}", {
+        "data": {"type": VERSIONS, "relationships": {"achievement": relationship(ACHIEVEMENTS, existing["id"])}}
+      })
+    if version["attributes"]["state"] != DRAFT:
+      raise RuntimeError(f"{key}: version no longer editable")
+    current = localizations_for(api, version)
+    for locale, values in texts.items():
+      record = current.get(locale)
+      if record is None:
+        api.post(f"/v2/{LOCALIZATIONS}", localization_payload(version["id"], locale, values))
+      else:
+        changes = changed_fields(record["attributes"], values)
+        if changes:
+          api.patch(f"/v2/{LOCALIZATIONS}/{record['id']}", {
+            "data": {"type": LOCALIZATIONS, "id": record["id"], "attributes": changes}
+          })
+      print(f"{key}: {locale} synchronized", flush=True)
+
+
+def main():
+  parser = argparse.ArgumentParser(description="Preview or synchronize Wombo Combo Game Center achievement metadata")
+  mode = parser.add_mutually_exclusive_group()
+  mode.add_argument("--check-local", action="store_true")
+  mode.add_argument("--apply", action="store_true")
+  args = parser.parse_args()
+  desired = desired_catalog()
+  for key, item in desired.items():
+    print(f"{key}: Google {GOOGLE_POINTS[key]} -> Apple {item['points']}")
+  print(f"{len(desired)} achievements; {sum(item['points'] for item in desired.values())} points; "
+        f"{len(LOCALES)} locales; {len(desired) * len(LOCALES)} localizations")
+  if args.check_local:
+    return 0
+
+  api = Apple()
+  detail = get_detail(api)
+  plan = build_plan(api, detail, desired)
+  for key, operation, _, _, fields, texts in plan:
+    print(f"{operation}: {key}; changed properties {fields}; {len(texts)} localizations")
+  print(f"{len(plan)} achievements require changes")
+  if args.apply:
+    apply_plan(api, detail, desired, plan)
+    if build_plan(api, detail, desired):
+      raise RuntimeError("Remote verification found pending changes; rerun")
+    print("Remote points and localizations verified. No submission or publication requested.")
+  else:
+    print("Preview only; no remote changes. Use --apply to synchronize.")
+  print("Game Center images and submission status are not managed by this script.")
+  return 0
+
+
+if __name__ == "__main__":
+  try:
+    raise SystemExit(main())
+  except (RuntimeError, ValueError, KeyError) as error:
+    print(str(error), file=sys.stderr)
+    raise SystemExit(1)

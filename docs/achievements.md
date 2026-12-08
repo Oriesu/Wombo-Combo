@@ -12,46 +12,46 @@ The shop charges 15 points per permanent image and 30 per event image during its
 
 Standard achievements unlock when their condition is met. Incremental achievements track distinct progress up to their target. Internal keys are stable identifiers; titles and descriptions are localized.
 
-| Key | English title | Requirement | Type | In-game points | Play points | Play Games ID |
-| --- | --- | --- | --- | --- | --- | --- |
-| `wombo_combo_rulebook` | Wombo Combo Rulebook | Discover every rule. | Standard | 40 | 25 | `CgkIrrqRrvASEAIQCg` |
-| `team_challenge_champion` | Team Challenge Champion | Discover every team challenge. | Standard | 50 | 70 | `CgkIrrqRrvASEAIQAw` |
-| `terrible_decisions_expert` | Terrible Decisions Expert | Discover every terrible decision. | Standard | 50 | 85 | `CgkIrrqRrvASEAIQGA` |
-| `truth_seeker` | Truth or Dare: Truth Seeker | Discover every truth. | Standard | 50 | 105 | `CgkIrrqRrvASEAIQFA` |
-| `wombo_combo_geek` | Wombo Combo Geek | Discover every geek question. | Standard | 100 | 25 | `CgkIrrqRrvASEAIQDQ` |
-| `most_likely_legend` | Most Likely Legend | Discover every Most Likely prompt. | Standard | 50 | 75 | `CgkIrrqRrvASEAIQBw` |
-| `wombo_combo_bottoms_up` | Wombo Combo: Bottoms Up | Discover every drinking prompt. | Standard | 100 | 60 | `CgkIrrqRrvASEAIQAA` |
-| `wombo_combo_champion` | Wombo Combo Champion | Finish a Wombo Combo game. | Standard | 25 | 20 | `CgkIrrqRrvASEAIQCQ` |
-| `roulette_place_your_bets` | Roulette: Place Your Bets | Play roulette once. | Standard | 10 | 5 | `CgkIrrqRrvASEAIQBA` |
-| `roulette_master_of_gambling` | Roulette: Master of Gambling | Win a roulette bet on zero. | Standard | 50 | 150 | `CgkIrrqRrvASEAIQBQ` |
-| `daredevil_100` | Truth or Dare: Daredevil | Discover 100 dares. | Incremental (100) | 60 | 70 | `CgkIrrqRrvASEAIQBg` |
-| `daredevil_all` | Truth or Dare: Daredevil II | Discover every dare. | Standard | 60 | 110 | `CgkIrrqRrvASEAIQGg` |
-| `countdown_100` | 3, 2, 1...!: Rookie | Discover 100 countdown prompts. | Incremental (100) | 40 | 70 | `CgkIrrqRrvASEAIQCw` |
-| `countdown_300` | 3, 2, 1...!: Expert | Discover 300 countdown prompts. | Incremental (300) | 50 | 120 | `CgkIrrqRrvASEAIQDg` |
-| `countdown_all` | 3, 2, 1...!: Legend | Discover every countdown prompt. | Standard | 60 | 75 | `CgkIrrqRrvASEAIQFg` |
-| `never_100` | Never Have I Ever: Rookie | Discover 100 Never Have I Ever prompts. | Incremental (100) | 40 | 70 | `CgkIrrqRrvASEAIQGw` |
-| `never_300` | Never Have I Ever: Regular | Discover 300 Never Have I Ever prompts. | Incremental (300) | 60 | 120 | `CgkIrrqRrvASEAIQEw` |
-| `never_500` | Never Have I Ever: Expert | Discover 500 Never Have I Ever prompts. | Incremental (500) | 60 | 120 | `CgkIrrqRrvASEAIQEg` |
-| `never_all` | Never Have I Ever: Legend | Discover every Never Have I Ever prompt. | Standard | 60 | 140 | `CgkIrrqRrvASEAIQGQ` |
-| `horse_race_played` | Horse Race: Starting Line | Start a horse race. | Standard | 10 | 5 | `CgkIrrqRrvASEAIQDw` |
-| `horse_race_four_suits` | Horse Race: Four Suits | Win with each of the four suits. | Standard | 60 | 15 | `CgkIrrqRrvASEAIQEA` |
-| `generic_never_played` | Never Have I Ever: First Round | Play Never Have I Ever. | Standard | 10 | 5 | `CgkIrrqRrvASEAIQCA` |
-| `generic_most_likely_played` | Most Likely: First Pick | Play Most Likely. | Standard | 10 | 5 | `CgkIrrqRrvASEAIQDA` |
-| `generic_terrible_played` | Terrible Decisions: Tough Choice | Play Terrible Decisions. | Standard | 10 | 5 | `CgkIrrqRrvASEAIQAQ` |
-| `generic_truth_dare_played` | Truth or Dare: Your Move | Play Truth or Dare. | Standard | 10 | 5 | `CgkIrrqRrvASEAIQFQ` |
-| `generic_321_played` | 3, 2, 1...!: Countdown Started | Play 3, 2, 1...! | Standard | 10 | 5 | `CgkIrrqRrvASEAIQFw` |
-| `generic_teams_played` | Team Challenges: Team Player | Play Team Challenges. | Standard | 10 | 5 | `CgkIrrqRrvASEAIQAg` |
-| `generic_all_played` | Party Mode Explorer | Explore all game modes. | Standard | 40 | 20 | `CgkIrrqRrvASEAIQEQ` |
-| `generic_impostor_played` | Impostor: Under Suspicion | Play Impostor once. | Standard | 10 | 5 | `CgkIrrqRrvASEAIQHg` |
-| `generic_versus_played` | Versus: First Duel | Play Versus once. | Standard | 10 | 5 | `CgkIrrqRrvASEAIQHw` |
-| `impostor_100` | Impostor: Master of Deception | Discover 100 different civilian words in Impostor. | Incremental (100) | 60 | 70 | `CgkIrrqRrvASEAIQIA` |
-| `impostor_all` | Impostor: Legend | Discover all civilian words in Impostor. | Standard | 60 | 90 | `CgkIrrqRrvASEAIQIQ` |
-| `halloween_jokers` | The Four Jokers of the Apocalypse | Reveal all four Halloween jokers from both decks. | Incremental (4) | 40 | 35 | `CgkIrrqRrvASEAIQIg` |
-| `christmas_list_switch` | Christmas: Naughty or Nice? | Move a player between Santa's nice and naughty lists during Christmas. | Standard | 25 | 10 | `CgkIrrqRrvASEAIQIw` |
-| `easter_eggs` | Easter: Egg Hunter | Find all seven hidden eggs during Easter. | Incremental (7) | 100 | 45 | `CgkIrrqRrvASEAIQJA` |
-| `minigame_explorer` | Minigame Explorer | Play all 13 gallery minigames. | Incremental (13) | 60 | 35 | `CgkIrrqRrvASEAIQJg` |
-| `impostor_role_master` | Master of All Roles | Win as a civilian, impostor and infiltrator with the same player. | Incremental (3) | 40 | 20 | `CgkIrrqRrvASEAIQJQ` |
-| `filthy_rich` | Filthy Rich | Hold 1,000 in-game points at once. | Standard | 500 | 100 | `CgkIrrqRrvASEAIQJw` |
+| Key | English title | Requirement | Type | In-game points | Play points | Game Center points | Play Games ID |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `wombo_combo_rulebook` | Wombo Combo Rulebook | Discover every rule. | Standard | 40 | 25 | 13 | `CgkIrrqRrvASEAIQCg` |
+| `team_challenge_champion` | Team Challenge Champion | Discover every team challenge. | Standard | 50 | 70 | 35 | `CgkIrrqRrvASEAIQAw` |
+| `terrible_decisions_expert` | Terrible Decisions Expert | Discover every terrible decision. | Standard | 50 | 85 | 43 | `CgkIrrqRrvASEAIQGA` |
+| `truth_seeker` | Truth or Dare: Truth Seeker | Discover every truth. | Standard | 50 | 105 | 53 | `CgkIrrqRrvASEAIQFA` |
+| `wombo_combo_geek` | Wombo Combo Geek | Discover every geek question. | Standard | 100 | 25 | 13 | `CgkIrrqRrvASEAIQDQ` |
+| `most_likely_legend` | Most Likely Legend | Discover every Most Likely prompt. | Standard | 50 | 75 | 38 | `CgkIrrqRrvASEAIQBw` |
+| `wombo_combo_bottoms_up` | Wombo Combo: Bottoms Up | Discover every drinking prompt. | Standard | 100 | 60 | 30 | `CgkIrrqRrvASEAIQAA` |
+| `wombo_combo_champion` | Wombo Combo Champion | Finish a Wombo Combo game. | Standard | 25 | 20 | 10 | `CgkIrrqRrvASEAIQCQ` |
+| `roulette_place_your_bets` | Roulette: Place Your Bets | Play roulette once. | Standard | 10 | 5 | 2 | `CgkIrrqRrvASEAIQBA` |
+| `roulette_master_of_gambling` | Roulette: Master of Gambling | Win a roulette bet on zero. | Standard | 50 | 150 | 75 | `CgkIrrqRrvASEAIQBQ` |
+| `daredevil_100` | Truth or Dare: Daredevil | Discover 100 dares. | Incremental (100) | 60 | 70 | 35 | `CgkIrrqRrvASEAIQBg` |
+| `daredevil_all` | Truth or Dare: Daredevil II | Discover every dare. | Standard | 60 | 110 | 55 | `CgkIrrqRrvASEAIQGg` |
+| `countdown_100` | 3, 2, 1...!: Rookie | Discover 100 countdown prompts. | Incremental (100) | 40 | 70 | 35 | `CgkIrrqRrvASEAIQCw` |
+| `countdown_300` | 3, 2, 1...!: Expert | Discover 300 countdown prompts. | Incremental (300) | 50 | 120 | 60 | `CgkIrrqRrvASEAIQDg` |
+| `countdown_all` | 3, 2, 1...!: Legend | Discover every countdown prompt. | Standard | 60 | 75 | 38 | `CgkIrrqRrvASEAIQFg` |
+| `never_100` | Never Have I Ever: Rookie | Discover 100 Never Have I Ever prompts. | Incremental (100) | 40 | 70 | 35 | `CgkIrrqRrvASEAIQGw` |
+| `never_300` | Never Have I Ever: Regular | Discover 300 Never Have I Ever prompts. | Incremental (300) | 60 | 120 | 60 | `CgkIrrqRrvASEAIQEw` |
+| `never_500` | Never Have I Ever: Expert | Discover 500 Never Have I Ever prompts. | Incremental (500) | 60 | 120 | 60 | `CgkIrrqRrvASEAIQEg` |
+| `never_all` | Never Have I Ever: Legend | Discover every Never Have I Ever prompt. | Standard | 60 | 140 | 70 | `CgkIrrqRrvASEAIQGQ` |
+| `horse_race_played` | Horse Race: Starting Line | Start a horse race. | Standard | 10 | 5 | 2 | `CgkIrrqRrvASEAIQDw` |
+| `horse_race_four_suits` | Horse Race: Four Suits | Win with each of the four suits. | Standard | 60 | 15 | 8 | `CgkIrrqRrvASEAIQEA` |
+| `generic_never_played` | Never Have I Ever: First Round | Play Never Have I Ever. | Standard | 10 | 5 | 2 | `CgkIrrqRrvASEAIQCA` |
+| `generic_most_likely_played` | Most Likely: First Pick | Play Most Likely. | Standard | 10 | 5 | 2 | `CgkIrrqRrvASEAIQDA` |
+| `generic_terrible_played` | Terrible Decisions: Tough Choice | Play Terrible Decisions. | Standard | 10 | 5 | 2 | `CgkIrrqRrvASEAIQAQ` |
+| `generic_truth_dare_played` | Truth or Dare: Your Move | Play Truth or Dare. | Standard | 10 | 5 | 2 | `CgkIrrqRrvASEAIQFQ` |
+| `generic_321_played` | 3, 2, 1...!: Countdown Started | Play 3, 2, 1...! | Standard | 10 | 5 | 2 | `CgkIrrqRrvASEAIQFw` |
+| `generic_teams_played` | Team Challenges: Team Player | Play Team Challenges. | Standard | 10 | 5 | 2 | `CgkIrrqRrvASEAIQAg` |
+| `generic_all_played` | Party Mode Explorer | Explore all game modes. | Standard | 40 | 20 | 10 | `CgkIrrqRrvASEAIQEQ` |
+| `generic_impostor_played` | Impostor: Under Suspicion | Play Impostor once. | Standard | 10 | 5 | 2 | `CgkIrrqRrvASEAIQHg` |
+| `generic_versus_played` | Versus: First Duel | Play Versus once. | Standard | 10 | 5 | 2 | `CgkIrrqRrvASEAIQHw` |
+| `impostor_100` | Impostor: Master of Deception | Discover 100 different civilian words in Impostor. | Incremental (100) | 60 | 70 | 35 | `CgkIrrqRrvASEAIQIA` |
+| `impostor_all` | Impostor: Legend | Discover all civilian words in Impostor. | Standard | 60 | 90 | 45 | `CgkIrrqRrvASEAIQIQ` |
+| `halloween_jokers` | The Four Jokers of the Apocalypse | Reveal all four Halloween jokers from both decks. | Incremental (4) | 40 | 35 | 18 | `CgkIrrqRrvASEAIQIg` |
+| `christmas_list_switch` | Christmas: Naughty or Nice? | Move a player between Santa's nice and naughty lists during Christmas. | Standard | 25 | 10 | 5 | `CgkIrrqRrvASEAIQIw` |
+| `easter_eggs` | Easter: Egg Hunter | Find all seven hidden eggs during Easter. | Incremental (7) | 100 | 45 | 23 | `CgkIrrqRrvASEAIQJA` |
+| `minigame_explorer` | Minigame Explorer | Play all 13 gallery minigames. | Incremental (13) | 60 | 35 | 18 | `CgkIrrqRrvASEAIQJg` |
+| `impostor_role_master` | Master of All Roles | Win as a civilian, impostor and infiltrator with the same player. | Incremental (3) | 40 | 20 | 10 | `CgkIrrqRrvASEAIQJQ` |
+| `filthy_rich` | Filthy Rich | Hold 1,000 in-game points at once. | Standard | 500 | 100 | 50 | `CgkIrrqRrvASEAIQJw` |
 
 ## Progress rules
 
@@ -134,7 +134,7 @@ Test the direct minigames gallery separately from random Versus, including its p
 
 ## Apple Game Center configuration
 
-Enable Game Center on the explicit `com.javiersanchez.womboCombo` App ID in Apple Developer, and create the 38 achievements in App Store Connect under Game Center with identifiers matching the keys in `app/lib/achievements/achievement_catalog.dart`. Configure their localized names, descriptions, icons and Apple's points budget separately from Wombo Combo's internal rewards. Regenerate the App Store provisioning profile and replace the existing `IOS_PROFILE_BASE64` GitHub Actions secret. The CI build enables the entitlement only when the decoded profile supports it; simulator and existing profiles without it retain local progress. For local macOS signing with a matching profile use `WOMBO_GAME_CENTER=1 ./scripts/release/ios.sh VERSION BUILD`. Test sign-in, incremental progress, already unlocked achievements, offline operation, account changes and reinstallation with an actual signed build. Game Center alone does not back up internal purchases, claimed rewards, avatars or discovery records; those are synchronized separately by the cloud-save feature described below.
+Enable Game Center on the explicit `com.javiersanchez.womboCombo` App ID in Apple Developer, and synchronize the 38 Game Center achievements using the workflow below. Their identifiers match the keys in `app/lib/achievements/achievement_catalog.dart`. Configure their icons separately. Regenerate the App Store provisioning profile and replace the existing `IOS_PROFILE_BASE64` GitHub Actions secret. The CI build enables the entitlement only when the decoded profile supports it; simulator and existing profiles without it retain local progress. For local macOS signing with a matching profile use `WOMBO_GAME_CENTER=1 ./scripts/release/ios.sh VERSION BUILD`. Test sign-in, incremental progress, already unlocked achievements, offline operation, account changes and reinstallation with an actual signed build. Game Center alone does not back up internal purchases, claimed rewards, avatars or discovery records; those are synchronized separately by the cloud-save feature described below.
 
 ## Progress cloud saves
 
@@ -149,3 +149,21 @@ Cloud reconciliation runs on startup, sign-in, resume, reconnection, manual achi
 - Android: enable Saved Games in the Play Games Services project in Play Console, publish the game configuration, and test with an authorized account and a correctly signed Android/Legacy build. See [Saved games for Android](https://developer.android.com/games/pgs/android/saved-games).
 - iOS: in addition to Game Center, enable iCloud Documents on the explicit App ID and register/select the container `iCloud.com.javiersanchez.womboCombo`. Regenerate the distribution provisioning profile with Game Center, CloudDocuments and this container in both the iCloud and ubiquity container identifiers; replace `IOS_PROFILE_BASE64`. CI enables cloud saves only when those entitlements are present. On macOS, `WOMBO_CLOUD_SAVE=1 ./scripts/release/ios.sh VERSION BUILD` enables both capabilities for local signing with a matching profile. See [GameKit saved games](https://developer.apple.com/documentation/gamekit/saving-the-player-s-game-data-to-an-icloud-account).
 - Before release, validate the two-platform native builds and cloud behavior using two physical devices per service, offline progress, concurrent purchases, conflict versions, account changes, malformed saves, reinstallation and unsuccessful network calls. Code and unit-test coverage do not establish that the external console configuration is published or that restoration has succeeded on a real device.
+
+## Synchronize Apple Game Center metadata
+
+The Apple score budget is 1,000 points across the 38 achievements, allocated proportionally from the documented 2,000 Play Games points using integer largest-remainder rounding, breaking ties in favor of the higher original point value and then stable keys. The ten 5-point Google achievements are worth 2 Apple points; the other odd point values round up. The Google points and internal rewards are unchanged. The table above records the resulting allocation.
+
+The script reuses the same ARB catalogs and locale routing as `scripts/achievements/sync_translations.py`, not a separate translation inventory. It maps the 30 locales listed in Apple's Game Center language code reference to existing Google Play locale codes and uses the existing requirement description for both pre-earned and earned text. Text is preserved verbatim; validation errors from Apple must be resolved rather than silently truncating translations. The source is the repository's Google Play translation input, not a live export of the Google console. The Play point values are the documented draft configuration, not a live read.
+
+Use the [App Store Connect API](https://developer.apple.com/documentation/appstoreconnectapi/game-center) v2 achievements and localization resources. The GitHub workflow `game-center.yml` runs on `main` only and uses the existing `ios-upload` environment and `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_PRIVATE_KEY` secrets. The key must have access to Wombo Combo and permission to manage Game Center. The workflow defaults to a read-only preview; explicitly enable `apply` to create or update drafts and read back their points and text. It refuses to modify non-draft properties, grouped apps, unexpected achievements or archived achievements. Failed writes may leave partial drafts; re-running the preview and apply resumes by identifier and locale. No deletion, publication or submission is performed.
+
+```bash
+python3 -m scripts.achievements.sync_game_center --check-local
+python3 -m unittest scripts.achievements.test_sync_game_center
+# After the workflow is available on main:
+gh workflow run game-center.yml --ref main -f apply=false
+gh workflow run game-center.yml --ref main -f apply=true
+```
+
+Game Center requires localized RGB achievement images at 1024 × 1024 pixels. The existing Google Play icons are not stored in the repository as an achievement image set; this workflow does not upload images. Add the required images and review the draft metadata before separately submitting the Game Center components. External API permission, locale acceptance, image uploads and review have not been verified by the local checks. See [achievement requirements](https://developer.apple.com/help/app-store-connect/reference/game-center/achievements) and [Game Center language codes](https://help.apple.com/asc/appsspec/en.lproj/static.html#language-codes).
