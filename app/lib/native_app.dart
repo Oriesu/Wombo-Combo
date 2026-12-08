@@ -191,7 +191,7 @@ class NativeAppRuntime extends AppRuntime {
   @override
   void resume() {
     if (!iosBuild) _logPlayUpdate('resume; alreadyRequested=$_playUpdateCheckRequested');
-    unawaited(AchievementService.instance.syncAll());
+    AchievementService.instance.recoverOnReconnect();
     if (iosBuild && Platform.isIOS) unawaited(_consumePendingAppAction());
   }
 

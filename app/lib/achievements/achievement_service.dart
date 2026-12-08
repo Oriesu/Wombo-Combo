@@ -179,7 +179,7 @@ class AchievementService extends ChangeNotifier {
       await _prefs!.reload();
       rethrow;
     }
-    if (item.key == AchievementKeys.filthyRich || (before.points < 1000 && before.points + item.reward >= 1000)) {
+    if ((item.key == AchievementKeys.filthyRich && locallyComplete) || (before.points < 1000 && before.points + item.reward >= 1000)) {
       await _syncRemote(AchievementSyncUpdate(unlock: {AchievementKeys.filthyRich}));
     }
   });
@@ -373,10 +373,13 @@ class AchievementService extends ChangeNotifier {
 
   Future<void> syncAll() {
     if (!AchievementBackend.startsRemoteSync) return Future<void>.value();
-    return _syncInFlight ??= _enqueue(() async {
-      final local = _wallet(await _collectLocalProgress()).progress;
-      await _syncRemote(local);
+    if (_syncInFlight != null) return _syncInFlight!;
+    final local = _mutationQueue.then((_) async => _wallet(await _collectLocalProgress()).progress);
+    _mutationQueue = local.then<void>((_) {}, onError: (Object _) {});
+    return _syncInFlight = local.then<void>((progress) async {
+      await _syncRemote(progress);
       _remoteProgress.apply(await AchievementBackend.loadRemoteProgress());
+      refreshRewards();
     }).whenComplete(() { _syncInFlight = null; });
   }
 
