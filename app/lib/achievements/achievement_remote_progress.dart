@@ -46,6 +46,10 @@ class RemoteAchievementProgress {
     }
   }
 
+  void restrictTo(String owner) {
+    if (_playerId != owner) apply(const RemoteAchievementSnapshot(playerId: null));
+  }
+
   AchievementSyncUpdate combinedWith(AchievementSyncUpdate local) =>
       AchievementSyncUpdate()..merge(local)..merge(_progress);
 }

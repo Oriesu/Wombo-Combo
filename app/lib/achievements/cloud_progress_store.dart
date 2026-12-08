@@ -11,6 +11,7 @@ class CloudProgressStore {
   CloudProgressStore(this.prefs);
 
   final SharedPreferences prefs;
+  static const _pendingRestoreKey = 'achievement_cloud_pending_restore_v1';
 
   Future<void> _require(Future<bool> write) async {
     if (!await write) throw StateError('Could not persist cloud progress');
@@ -94,10 +95,21 @@ class CloudProgressStore {
     );
   }
 
+  Future<void> recoverPendingRestore() async {
+    final raw = prefs.getString(_pendingRestoreKey);
+    if (raw != null) await restore(CloudProgress.fromJson(jsonDecode(raw)));
+  }
+
   Future<CloudProgress> restore(CloudProgress incoming) async {
-    final merged = (await capture()).merge(incoming);
+    var merged = (await capture()).merge(incoming);
+    final raw = prefs.getString(_pendingRestoreKey);
+    if (raw != null) merged = merged.merge(CloudProgress.fromJson(jsonDecode(raw)));
+    await _require(prefs.setString(_pendingRestoreKey, jsonEncode(merged.toJson())));
+
+    final remoteClaims = merged.lists[cloudRemoteClaimedKey];
+    if (remoteClaims != null) await _require(prefs.setStringList(cloudRemoteClaimedKey, remoteClaims.toList()..sort()));
     for (final entry in merged.lists.entries) {
-      await _require(prefs.setStringList(entry.key, entry.value.toList()..sort()));
+      if (entry.key != cloudRemoteClaimedKey) await _require(prefs.setStringList(entry.key, entry.value.toList()..sort()));
     }
     for (final key in merged.flags) {
       if (prefs.getBool(key) != true) await _require(prefs.setBool(key, true));
@@ -116,6 +128,8 @@ class CloudProgressStore {
       await AchievementBackend.writePool(prefs, key, jsonEncode(combined.toList()..sort()));
     }
     await AchievementBackend.mergeWidgetEggs(prefs);
-    return capture();
+    final saved = await capture();
+    await _require(prefs.remove(_pendingRestoreKey));
+    return saved;
   }
 }

@@ -60,7 +60,7 @@ internal class CloudProgressBridge(private val activity: Activity) {
                 }
                 val names = try {
                     if (task.result?.isStale == true) null
-                    else buffer.map { it.uniqueName }.filter { it.startsWith(prefix) }.distinct()
+                    else buffer.mapNotNull { it.uniqueName?.takeIf { name -> name.startsWith(prefix) } }.distinct()
                 } finally {
                     buffer.release()
                 }
@@ -90,11 +90,11 @@ internal class CloudProgressBridge(private val activity: Activity) {
                             if (conflict == null) emptyList() else listOf(conflict.snapshot, conflict.conflictingSnapshot)
                         } else listOfNotNull(data.data)
                         val contents = versions.map { readAndClose(client, it) }
-                        if (contents.isEmpty() || contents.any { it == null || it.isEmpty() }) {
+                        if (contents.isEmpty() || contents.any { it == null }) {
                             complete(result, null)
                             return@opened
                         }
-                        contents.filterNotNull().forEach { files.add(mapOf("name" to name, "data" to it)) }
+                        contents.filterNotNull().filter { it.isNotEmpty() }.forEach { files.add(mapOf("name" to name, "data" to it)) }
                         readNext(index + 1)
                     }
                 }

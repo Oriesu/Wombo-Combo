@@ -156,7 +156,7 @@ abstract final class AchievementBackend {
     }
   }
 
-  static Future<void> sync(AchievementSyncUpdate update) async {
+  static Future<void> sync(AchievementSyncUpdate update, {String? owner}) async {
     if (!startsRemoteSync || update.isEmpty) return;
 
     try {
@@ -165,6 +165,7 @@ abstract final class AchievementBackend {
         <String, Object>{
           'unlock': update.unlock.toList(growable: false),
           'steps': update.steps,
+          if (owner != null) 'playerId': owner,
           if (Platform.isIOS) 'percent': gameCenterPercentages(update)
         }
       ).timeout(_playGamesTimeout);

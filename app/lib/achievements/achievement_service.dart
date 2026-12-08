@@ -389,7 +389,13 @@ class AchievementService extends ChangeNotifier {
     final local = _mutationQueue.then((_) async => _wallet(await _collectLocalProgress()).progress);
     _mutationQueue = local.then<void>((_) {}, onError: (Object _) {});
     await _syncRemote(await local);
-    _remoteProgress.apply(await AchievementBackend.loadRemoteProgress());
+    final remote = await AchievementBackend.loadRemoteProgress();
+    final owner = _prefs!.getString(cloudOwnerKey);
+    if (owner != null && remote != null && remote.playerId != owner) {
+      _remoteProgress.apply(const RemoteAchievementSnapshot(playerId: null));
+    } else {
+      _remoteProgress.apply(remote);
+    }
     refreshRewards();
   }
 
@@ -425,6 +431,7 @@ class AchievementService extends ChangeNotifier {
       final restored = _mutationQueue.then((_) async {
         if (!_cloudStore.acceptsOwner(snapshot.owner)) return null;
         await _cloudStore.bindOwner(snapshot.owner);
+        _remoteProgress.restrictTo(snapshot.owner);
         await _collectLocalProgress();
         final merged = await _cloudStore.restore(incoming);
         var name = await _cloudStore.slot();
@@ -557,12 +564,17 @@ class AchievementService extends ChangeNotifier {
 
   Map<String, int> _poolLengths() => achievementPoolLengths();
 
-  Future<void> _syncRemote(AchievementSyncUpdate update) => AchievementBackend.sync(update);
+  Future<void> _syncRemote(AchievementSyncUpdate update) => AchievementBackend.sync(update, owner: _prefs?.getString(cloudOwnerKey));
 
   Future<void> _ensureInitialized() async {
     if (_initialized) return;
     _prefs = await SharedPreferences.getInstance();
     if (_prefs!.containsKey('reward_linked_players')) await _prefs!.remove('reward_linked_players');
+    try {
+      await _cloudStore.recoverPendingRestore();
+    } catch (error) {
+      debugPrint('Cloud restore pending retry: $error');
+    }
     _initialized = true;
   }
 

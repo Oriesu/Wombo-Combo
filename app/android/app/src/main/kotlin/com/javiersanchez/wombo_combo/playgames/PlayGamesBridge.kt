@@ -75,6 +75,7 @@ class PlayGamesBridge(
         result: MethodChannel.Result,
     ) {
         val arguments = rawArguments as? Map<*, *> ?: emptyMap<Any?, Any?>()
+        val owner = arguments["playerId"] as? String
         val unlockKeys = (arguments["unlock"] as? List<*>)
             .orEmpty()
             .filterIsInstance<String>()
@@ -107,40 +108,58 @@ class PlayGamesBridge(
                     return@addOnCompleteListener
                 }
 
-                val achievements = PlayGames.getAchievementsClient(activity)
-                val missing = linkedSetOf<String>()
-                val pending = mutableListOf<Pair<String, Task<*>>>()
-
-                for (key in unlockKeys) {
-                    val id = PlayGamesConfiguration.achievementId(activity, key)
-                    if (id == null) {
-                        missing.add(key)
-                    } else {
-                        pending.add(key to achievements.unlockImmediate(id))
+                if (owner == null) {
+                    reportAchievements(unlockKeys, stepValues, result)
+                } else {
+                    PlayGames.getPlayersClient(activity).currentPlayerId.addOnCompleteListener { player ->
+                        if (!player.isSuccessful || player.result != owner) {
+                            result.success(mapOf("authenticated" to false))
+                        } else {
+                            reportAchievements(unlockKeys, stepValues, result)
+                        }
                     }
-                }
-
-                for ((key, steps) in stepValues) {
-                    if (key in unlockKeys) continue
-                    val id = PlayGamesConfiguration.achievementId(activity, key)
-                    if (id == null) {
-                        missing.add(key)
-                    } else {
-                        pending.add(key to achievements.setStepsImmediate(id, steps))
-                    }
-                }
-
-                Tasks.whenAllComplete(pending.map { it.second }).addOnCompleteListener {
-                    result.success(
-                        mapOf(
-                            "authenticated" to true,
-                            "projectConfigured" to true,
-                            "missingAchievementKeys" to missing.toList(),
-                            "failedAchievementKeys" to pending.filter { !it.second.isSuccessful }.map { it.first }.distinct()
-                        )
-                    )
                 }
             }
+    }
+
+    private fun reportAchievements(
+        unlockKeys: List<String>,
+        stepValues: Map<String, Int>,
+        result: MethodChannel.Result
+    ) {
+        val achievements = PlayGames.getAchievementsClient(activity)
+        val missing = linkedSetOf<String>()
+        val pending = mutableListOf<Pair<String, Task<*>>>()
+
+        for (key in unlockKeys) {
+            val id = PlayGamesConfiguration.achievementId(activity, key)
+            if (id == null) {
+                missing.add(key)
+            } else {
+                pending.add(key to achievements.unlockImmediate(id))
+            }
+        }
+
+        for ((key, steps) in stepValues) {
+            if (key in unlockKeys) continue
+            val id = PlayGamesConfiguration.achievementId(activity, key)
+            if (id == null) {
+                missing.add(key)
+            } else {
+                pending.add(key to achievements.setStepsImmediate(id, steps))
+            }
+        }
+
+        Tasks.whenAllComplete(pending.map { it.second }).addOnCompleteListener {
+            result.success(
+                mapOf(
+                    "authenticated" to true,
+                    "projectConfigured" to true,
+                    "missingAchievementKeys" to missing.toList(),
+                    "failedAchievementKeys" to pending.filter { !it.second.isSuccessful }.map { it.first }.distinct()
+                )
+            )
+        }
     }
 
     private fun loadAchievements(result: MethodChannel.Result) {

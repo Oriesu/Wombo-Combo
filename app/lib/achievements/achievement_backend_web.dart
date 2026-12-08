@@ -23,5 +23,5 @@ abstract final class AchievementBackend {
   static Future<RemoteAchievementSnapshot?> loadRemoteProgress() async => null;
   static Future<CloudSaveSnapshot?> loadCloudSaves() async => null;
   static Future<bool> saveCloudProgress({required String owner, required String name, required String data, String? previous}) async => false;
-  static Future<void> sync(AchievementSyncUpdate update) async {}
+  static Future<void> sync(AchievementSyncUpdate update, {String? owner}) async {}
 }

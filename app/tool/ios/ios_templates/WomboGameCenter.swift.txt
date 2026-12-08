@@ -113,12 +113,16 @@ private final class WomboGameCenterBridge: NSObject, GKGameCenterControllerDeleg
                 return
             }
             let arguments = call.arguments as? [String: Any]
+            if let owner = arguments?["playerId"] as? String, owner != player.gamePlayerID {
+                result(["authenticated": false])
+                return
+            }
             let values = arguments?["percent"] as? [String: NSNumber] ?? [:]
             let playerID = player.gamePlayerID
             let updates = values.compactMap { key, number -> GKAchievement? in
                 let value = number.doubleValue
                 guard value.isFinite, value > 0, value <= 100 else { return nil }
-                let item = GKAchievement(identifier: key, player: player)
+                let item = GKAchievement(identifier: key)
                 item.percentComplete = value
                 item.showsCompletionBanner = true
                 return item
