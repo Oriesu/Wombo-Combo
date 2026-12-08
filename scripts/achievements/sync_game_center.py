@@ -3,6 +3,7 @@ import json
 import os
 from pathlib import Path
 import sys
+import unicodedata
 import time
 from urllib.parse import urlparse
 
@@ -16,6 +17,8 @@ LOCALIZATIONS = "gameCenterAchievementLocalizations"
 DRAFT = "PREPARE_FOR_SUBMISSION"
 BUDGET = 1000
 MAX_POINTS = 100
+TITLE_LIMIT = 30
+DESCRIPTION_LIMIT = 200
 GOOGLE_POINTS = {
   "wombo_combo_rulebook": 25,
   "team_challenge_champion": 70,
@@ -81,6 +84,52 @@ def allocate_points(weights, budget=BUDGET):
   return result
 
 
+def title_size(text):
+  return len(text.encode("utf-16-le")) // 2
+
+
+def description_size(text):
+  return len(text.encode("utf-8"))
+
+
+def fit_text(text, limit, measure):
+  if measure(text) <= limit:
+    return text
+  prefix = ""
+  for char in text:
+    if measure(prefix + char + "…") > limit:
+      break
+    prefix += char
+  while prefix and unicodedata.combining(prefix[-1]):
+    prefix = prefix[:-1]
+  words = prefix.rstrip().rsplit(maxsplit=1)
+  if len(words) == 2 and measure(words[0]) >= limit * 0.65:
+    prefix = words[0]
+  return prefix.rstrip(" ,;:-") + "…"
+
+
+def fit_title(name):
+  if title_size(name) <= TITLE_LIMIT:
+    return name
+  head, separator, tail = name.partition(":")
+  tail = tail.strip()
+  if separator and 2 <= title_size(tail) <= TITLE_LIMIT - 5:
+    return fit_text(head.strip(), TITLE_LIMIT - title_size(tail) - 2, title_size) + ": " + tail
+  return fit_text(name, TITLE_LIMIT, title_size)
+
+
+def unique_title(name, used, reserved):
+  fitted = fit_title(name)
+  if fitted not in used and (fitted == name or fitted not in reserved):
+    return fitted
+  for index in range(2, 100):
+    suffix = f" ({index})"
+    candidate = fit_text(fitted, TITLE_LIMIT - title_size(suffix), title_size) + suffix
+    if candidate not in used and candidate not in reserved:
+      return candidate
+  raise ValueError(f"Cannot assign a unique Game Center title: {name}")
+
+
 def desired_catalog():
   _, keys = registry()
   if len(keys) != 38 or set(keys) != set(GOOGLE_POINTS):
@@ -96,16 +145,30 @@ def desired_catalog():
     source, data = catalog_for(google_locale)
     print(f"{apple_locale} <- {google_locale}: {source}")
     names = set()
+    source_names = set()
+    reserved = {
+      data.get(f"achievementTitle_{key}") for key in catalog
+      if isinstance(data.get(f"achievementTitle_{key}"), str) and title_size(data[f"achievementTitle_{key}"]) <= TITLE_LIMIT
+    }
     for key in catalog:
       name = data.get(f"achievementTitle_{key}")
       description = data.get(f"achievementDescription_{key}")
       if not isinstance(name, str) or not name.strip() or not isinstance(description, str) or not description.strip():
         raise ValueError(f"{apple_locale}: missing text for {key}")
-      if name in names:
-        raise ValueError(f"{apple_locale}: duplicate name {name!r}")
-      names.add(name)
+      if name in source_names:
+        raise ValueError(f"{apple_locale}: duplicate source name {name!r}")
+      source_names.add(name)
+      fitted = unique_title(name, names, reserved)
+      names.add(fitted)
+      short_description = fit_text(description, DESCRIPTION_LIMIT, description_size)
+      if fitted != name:
+        print(f"Apple title adaptation {apple_locale}/{key}: {name!r} -> {fitted!r}")
+      if short_description != description:
+        print(f"Apple description adaptation {apple_locale}/{key}: {description!r} -> {short_description!r}")
+      if not 2 <= title_size(fitted) <= TITLE_LIMIT or not 2 <= description_size(short_description) <= DESCRIPTION_LIMIT:
+        raise ValueError(f"{apple_locale}/{key}: invalid Apple text length")
       catalog[key]["localizations"][apple_locale] = {
-        "name": name, "beforeEarnedDescription": description, "afterEarnedDescription": description
+        "name": fitted, "beforeEarnedDescription": short_description, "afterEarnedDescription": short_description
       }
   return catalog
 
