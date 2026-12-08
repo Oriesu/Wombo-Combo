@@ -3,7 +3,7 @@ import 'dart:io' show Platform;
 import '../../achievements/achievement_service.dart';
 
 const bool guardNativeAchievementOpening = false;
-bool get showNativeAchievementButton => Platform.isAndroid;
+bool get showNativeAchievementButton => Platform.isIOS;
 Future<bool> openNativeAchievements() async {
   final service = AchievementService.instance;
   final opened = await service.showAchievements();

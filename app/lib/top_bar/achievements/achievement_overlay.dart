@@ -13,6 +13,7 @@ import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_visibility.dart';
 import '../../achievements/achievement_service.dart';
 import '../../common/webp_icon.dart';
+import '../../common/platform_configuration.dart';
 import 'achievement_native_ui.dart';
 import 'shop_screen.dart';
 
@@ -155,9 +156,10 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                   ),
                   if (showNativeAchievementButton)
                     IconButton(
-                      tooltip: 'Google Play Games',
+                      tooltip: usesIosTarget ? 'Game Center' : 'Google Play Games',
                       onPressed: _openingNative ? null : _openGooglePlayAchievements,
-                      icon: WebpIcon('ui_google_play.webp', color: headerColor, size: iconSize),
+                      icon: usesIosTarget ? Icon(Icons.emoji_events_outlined, color: headerColor, size: iconSize)
+                        : WebpIcon('ui_google_play.webp', color: headerColor, size: iconSize),
                       padding: EdgeInsets.zero,
                       constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                     ),

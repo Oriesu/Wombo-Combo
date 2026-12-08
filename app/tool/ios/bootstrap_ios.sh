@@ -189,6 +189,8 @@ if scene_delegate.exists():
         scene_delegate.write_text(scene_source)
 PY
 
+python3 ../../app/tool/ios/install_game_center.py
+
 # Empaqueta los avisos generados por CocoaPods y los conecta al registro Flutter.
 python3 ../../app/tool/ios/install_native_notices.py
 

@@ -5,6 +5,7 @@ import 'achievement_remote_progress.dart';
 
 abstract final class AchievementBackend {
   static const bool startsRemoteSync = false;
+  static void registerAuthenticationListener(void Function() onChanged) {}
 
   static Future<String?> readPool(SharedPreferences prefs, String key) async => prefs.getString(key);
 

@@ -11,13 +11,21 @@ import '../common/platform_configuration.dart';
 import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
 import 'achievement_remote_progress.dart';
+import 'game_center_progress.dart';
 
 abstract final class AchievementBackend {
   static const MethodChannel _channel = MethodChannel('com.javiersanchez.wombo_combo/play_games');
   static const Duration _playGamesTimeout = Duration(seconds: 6);
   static const _widgetEggKeys = {'truth_or_dare': 'easter_dare_found', 'team_challenges': 'easter_123_found'};
 
-  static bool get startsRemoteSync => usesAndroidTarget || Platform.isAndroid;
+  static bool get startsRemoteSync => Platform.isAndroid || Platform.isIOS;
+
+  static void registerAuthenticationListener(void Function() onChanged) {
+    if (!Platform.isIOS) return;
+    _channel.setMethodCallHandler((call) async {
+      if (call.method == 'authenticationChanged') onChanged();
+    });
+  }
   static bool get _hasWidgetEggs => usesAndroidTarget && Platform.isAndroid;
 
   static Future<String?> readPool(SharedPreferences prefs, String key) async =>
@@ -61,7 +69,7 @@ abstract final class AchievementBackend {
   }
 
   static Future<bool> isAuthenticated() async {
-    if (!Platform.isAndroid) return false;
+    if (!startsRemoteSync) return false;
     try {
       final value = await _channel.invokeMethod<bool>('isAuthenticated').timeout(_playGamesTimeout) ?? false;
       return value;
@@ -75,7 +83,7 @@ abstract final class AchievementBackend {
   }
 
   static Future<bool> signIn(Future<void> Function() syncLocalProgress) async {
-    if (!Platform.isAndroid) return false;
+    if (!startsRemoteSync) return false;
     try {
       final authenticated = await _channel.invokeMethod<bool>('signIn').timeout(_playGamesTimeout) ?? false;
       if (authenticated) await syncLocalProgress();
@@ -90,7 +98,7 @@ abstract final class AchievementBackend {
   }
 
   static Future<bool> showAchievements() async {
-    if (!Platform.isAndroid) return false;
+    if (!startsRemoteSync) return false;
     try {
       final opened = await _channel.invokeMethod<bool>('showAchievements').timeout(_playGamesTimeout) ?? false;
       return opened;
@@ -104,10 +112,11 @@ abstract final class AchievementBackend {
   }
 
   static Future<RemoteAchievementSnapshot?> loadRemoteProgress() async {
-    if (!Platform.isAndroid) return null;
+    if (!startsRemoteSync) return null;
     try {
       final result = await _channel.invokeMapMethod<String, Object?>('loadAchievements').timeout(_playGamesTimeout);
-      return result == null ? null : RemoteAchievementSnapshot.fromPlatform(result);
+      if (result == null) return null;
+      return RemoteAchievementSnapshot.fromPlatform(Platform.isIOS ? gameCenterSnapshot(result) : result);
     } on TimeoutException {
       return null;
     } on PlatformException {
@@ -118,14 +127,15 @@ abstract final class AchievementBackend {
   }
 
   static Future<void> sync(AchievementSyncUpdate update) async {
-    if (!Platform.isAndroid || update.isEmpty) return;
+    if (!startsRemoteSync || update.isEmpty) return;
 
     try {
       final result = await _channel.invokeMapMethod<String, Object?>(
         'syncAchievements',
         <String, Object>{
           'unlock': update.unlock.toList(growable: false),
-          'steps': update.steps
+          'steps': update.steps,
+          if (Platform.isIOS) 'percent': gameCenterPercentages(update)
         }
       ).timeout(_playGamesTimeout);
       if (result?['authenticated'] == true) {

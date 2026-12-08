@@ -1,0 +1,137 @@
+private final class WomboGameCenterBridge: NSObject, GKGameCenterControllerDelegate {
+    private let channel: FlutterMethodChannel
+    private var authenticationStarted = false
+    private var pendingAuthentication: UIViewController?
+    private var enabled: Bool {
+        Bundle.main.object(forInfoDictionaryKey: "WomboGameCenterEnabled") as? Bool == true
+    }
+
+    init(messenger: FlutterBinaryMessenger) {
+        channel = FlutterMethodChannel(
+            name: "com.javiersanchez.wombo_combo/play_games",
+            binaryMessenger: messenger
+        )
+        super.init()
+        channel.setMethodCallHandler { [weak self] call, result in
+            guard let self else {
+                result(FlutterError(code: "bridge_unavailable", message: nil, details: nil))
+                return
+            }
+            self.handle(call, result: result)
+        }
+    }
+
+    private func presenter() -> UIViewController? {
+        let root = UIApplication.shared.connectedScenes
+            .compactMap { $0 as? UIWindowScene }
+            .filter { $0.activationState == .foregroundActive }
+            .flatMap { $0.windows }
+            .first { $0.isKeyWindow }?.rootViewController
+        var top = root
+        while let presented = top?.presentedViewController { top = presented }
+        return top
+    }
+
+    private func presentPendingAuthentication() {
+        guard let controller = pendingAuthentication, let host = presenter(), host !== controller else { return }
+        guard !host.isBeingDismissed, !host.isBeingPresented else { return }
+        pendingAuthentication = nil
+        host.present(controller, animated: true)
+    }
+
+    func authenticateIfNeeded() {
+        guard enabled else { return }
+        if !authenticationStarted {
+            authenticationStarted = true
+            GKLocalPlayer.local.authenticateHandler = { [weak self] controller, _ in
+                DispatchQueue.main.async {
+                    guard let self else { return }
+                    self.pendingAuthentication = controller
+                    self.presentPendingAuthentication()
+                    self.channel.invokeMethod("authenticationChanged", arguments: nil)
+                }
+            }
+        }
+        presentPendingAuthentication()
+    }
+
+    private func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
+        let player = GKLocalPlayer.local
+        switch call.method {
+        case "isAuthenticated", "signIn":
+            authenticateIfNeeded()
+            result(enabled && player.isAuthenticated)
+        case "showAchievements":
+            authenticateIfNeeded()
+            guard enabled, player.isAuthenticated, let host = presenter() else {
+                result(false)
+                return
+            }
+            let controller = GKGameCenterViewController(state: .achievements)
+            controller.gameCenterDelegate = self
+            host.present(controller, animated: true)
+            result(true)
+        case "loadAchievements":
+            authenticateIfNeeded()
+            guard enabled, player.isAuthenticated else {
+                result(["authenticated": false])
+                return
+            }
+            let playerID = player.gamePlayerID
+            GKAchievement.loadAchievements { achievements, error in
+                DispatchQueue.main.async {
+                    guard player.isAuthenticated, player.gamePlayerID == playerID else {
+                        result(FlutterError(code: "achievement_player_changed", message: nil, details: nil))
+                        return
+                    }
+                    guard error == nil, let achievements else {
+                        result(["authenticated": true, "playerId": playerID])
+                        return
+                    }
+                    var percent: [String: Double] = [:]
+                    for item in achievements {
+                        percent[item.identifier] = max(percent[item.identifier] ?? 0, item.percentComplete)
+                    }
+                    result(["authenticated": true, "playerId": playerID, "percent": percent])
+                }
+            }
+        case "syncAchievements":
+            authenticateIfNeeded()
+            guard enabled, player.isAuthenticated else {
+                result(["authenticated": false])
+                return
+            }
+            let arguments = call.arguments as? [String: Any]
+            let values = arguments?["percent"] as? [String: NSNumber] ?? [:]
+            let playerID = player.gamePlayerID
+            let updates = values.compactMap { key, number -> GKAchievement? in
+                let value = number.doubleValue
+                guard value.isFinite, value > 0, value <= 100 else { return nil }
+                let item = GKAchievement(identifier: key, player: player)
+                item.percentComplete = value
+                item.showsCompletionBanner = true
+                return item
+            }
+            guard !updates.isEmpty else {
+                result(["authenticated": true])
+                return
+            }
+            GKAchievement.report(updates) { error in
+                DispatchQueue.main.async {
+                    guard player.isAuthenticated, player.gamePlayerID == playerID else {
+                        result(FlutterError(code: "achievement_player_changed", message: nil, details: nil))
+                        return
+                    }
+                    result(["authenticated": true, "failedAchievementKeys": error == nil ? [] : updates.map { $0.identifier }])
+                }
+            }
+        default:
+            result(FlutterMethodNotImplemented)
+        }
+    }
+
+    func gameCenterViewControllerDidFinish(_ gameCenterViewController: GKGameCenterViewController) {
+        gameCenterViewController.dismiss(animated: true)
+        channel.invokeMethod("authenticationChanged", arguments: nil)
+    }
+}

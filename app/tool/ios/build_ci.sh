@@ -56,6 +56,7 @@ security find-identity -v -p codesigning "$keychain" > "$temp/identities.txt"
 
 metadata="$(python3 "$ROOT/app/tool/ios/ci_signing.py" prepare "$temp")"
 read -r team uuid identity <<< "$metadata"
+python3 "$ROOT/app/tool/ios/install_game_center.py" --profile "$temp/profile.plist"
 profiles="$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"
 mkdir -p "$profiles"
 profile_path="$profiles/$uuid.mobileprovision"

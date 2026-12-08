@@ -43,6 +43,11 @@ python3 "$ROOT/app/tool/prepare_sources.py" ios
 if [[ ! -d ios/Runner.xcodeproj || ! -f ios/Runner/Info.plist ]]; then
   bash ../../app/tool/ios/bootstrap_ios.sh
 fi
+if [[ "${WOMBO_GAME_CENTER:-0}" == 1 ]]; then
+  python3 ../../app/tool/ios/install_game_center.py --enable
+else
+  python3 ../../app/tool/ios/install_game_center.py
+fi
 python3 ../../app/tool/ios/install_native_notices.py
 python3 ../../app/tool/ios/sync_ios_localizations.py --install-hook
 

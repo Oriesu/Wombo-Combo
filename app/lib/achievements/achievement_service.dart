@@ -188,6 +188,7 @@ class AchievementService extends ChangeNotifier {
     if (_initialized) return;
     await _ensureInitialized();
     if (AchievementBackend.startsRemoteSync) {
+      AchievementBackend.registerAuthenticationListener(recoverOnReconnect);
       recoverOnReconnect();
       unawaited(Future<void>.delayed(const Duration(seconds: 3), recoverOnReconnect));
     }
