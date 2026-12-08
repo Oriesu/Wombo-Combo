@@ -43,7 +43,9 @@ python3 "$ROOT/app/tool/prepare_sources.py" ios
 if [[ ! -d ios/Runner.xcodeproj || ! -f ios/Runner/Info.plist ]]; then
   bash ../../app/tool/ios/bootstrap_ios.sh
 fi
-if [[ "${WOMBO_GAME_CENTER:-0}" == 1 ]]; then
+if [[ "${WOMBO_CLOUD_SAVE:-0}" == 1 ]]; then
+  python3 ../../app/tool/ios/install_game_center.py --enable-cloud
+elif [[ "${WOMBO_GAME_CENTER:-0}" == 1 ]]; then
   python3 ../../app/tool/ios/install_game_center.py --enable
 else
   python3 ../../app/tool/ios/install_game_center.py

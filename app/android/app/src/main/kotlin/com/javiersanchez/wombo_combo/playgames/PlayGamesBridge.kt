@@ -17,6 +17,8 @@ class PlayGamesBridge(
         PlayGamesConfiguration.CHANNEL,
     )
 
+    private val cloud = CloudProgressBridge(activity)
+
     init {
         channel.setMethodCallHandler { call, result ->
             when (call.method) {
@@ -56,6 +58,10 @@ class PlayGamesBridge(
                 "syncAchievements" -> syncAchievements(call.arguments, result)
 
                 "loadAchievements" -> loadAchievements(result)
+
+                "loadCloudSaves" -> cloud.load(result)
+
+                "saveCloudProgress" -> cloud.save(call.arguments, result)
 
                 "showAchievements" -> showAchievements(result)
 

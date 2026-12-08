@@ -2,6 +2,12 @@ private final class WomboGameCenterBridge: NSObject, GKGameCenterControllerDeleg
     private let channel: FlutterMethodChannel
     private var authenticationStarted = false
     private var pendingAuthentication: UIViewController?
+    private var cloudRunning = false
+    private let cloudPrefix = "wc-progress-v1-"
+    private var cloudEnabled: Bool {
+        enabled && Bundle.main.object(forInfoDictionaryKey: "WomboCloudSaveEnabled") as? Bool == true
+    }
+
     private var enabled: Bool {
         Bundle.main.object(forInfoDictionaryKey: "WomboGameCenterEnabled") as? Bool == true
     }
@@ -95,6 +101,11 @@ private final class WomboGameCenterBridge: NSObject, GKGameCenterControllerDeleg
                     result(["authenticated": true, "playerId": playerID, "percent": percent])
                 }
             }
+        case "loadCloudSaves":
+            authenticateIfNeeded()
+            loadCloudSaves(result: result)
+        case "saveCloudProgress":
+            saveCloudProgress(call.arguments, result: result)
         case "syncAchievements":
             authenticateIfNeeded()
             guard enabled, player.isAuthenticated else {
@@ -127,6 +138,114 @@ private final class WomboGameCenterBridge: NSObject, GKGameCenterControllerDeleg
             }
         default:
             result(FlutterMethodNotImplemented)
+        }
+    }
+
+    private func cloudIdentityMatches(_ owner: String, token: NSObject) -> Bool {
+        let player = GKLocalPlayer.local
+        guard player.isAuthenticated, player.gamePlayerID == owner,
+              let current = FileManager.default.ubiquityIdentityToken as? NSObject else { return false }
+        return token.isEqual(current)
+    }
+
+    private func finishCloud(_ result: FlutterResult, _ value: Any?) {
+        cloudRunning = false
+        result(value)
+    }
+
+    private func loadCloudSaves(result: @escaping FlutterResult) {
+        let player = GKLocalPlayer.local
+        guard cloudEnabled, !cloudRunning, player.isAuthenticated,
+              let token = FileManager.default.ubiquityIdentityToken as? NSObject else {
+            result(nil)
+            return
+        }
+        cloudRunning = true
+        let owner = player.gamePlayerID
+        player.fetchSavedGames { games, error in
+            DispatchQueue.main.async {
+                guard error == nil, let games, self.cloudIdentityMatches(owner, token: token) else {
+                    self.finishCloud(result, nil)
+                    return
+                }
+                let selected = games.filter { $0.name?.hasPrefix(self.cloudPrefix) == true }
+                var files: [[String: String]] = []
+                func readNext(_ index: Int) {
+                    guard self.cloudIdentityMatches(owner, token: token) else {
+                        self.finishCloud(result, nil)
+                        return
+                    }
+                    guard index < selected.count else {
+                        self.finishCloud(result, ["authenticated": true, "playerId": owner, "files": files])
+                        return
+                    }
+                    let save = selected[index]
+                    save.loadData { data, error in
+                        DispatchQueue.main.async {
+                            guard error == nil, let name = save.name, let data, data.count <= 2 * 1024 * 1024,
+                                  let text = String(data: data, encoding: .utf8), !text.isEmpty else {
+                                self.finishCloud(result, nil)
+                                return
+                            }
+                            files.append(["name": name, "data": text])
+                            readNext(index + 1)
+                        }
+                    }
+                }
+                readNext(0)
+            }
+        }
+    }
+
+    private func saveCloudProgress(_ raw: Any?, result: @escaping FlutterResult) {
+        guard cloudEnabled, !cloudRunning,
+              let args = raw as? [String: Any], let owner = args["playerId"] as? String,
+              let name = args["name"] as? String,
+              name.range(of: "^wc-progress-v1-[0-9a-f]{32}$", options: .regularExpression) != nil,
+              let text = args["data"] as? String, let data = text.data(using: .utf8),
+              !data.isEmpty, data.count <= 2 * 1024 * 1024,
+              let token = FileManager.default.ubiquityIdentityToken as? NSObject,
+              cloudIdentityMatches(owner, token: token) else {
+            result(false)
+            return
+        }
+        cloudRunning = true
+        let previous = args["previous"] as? String
+        let player = GKLocalPlayer.local
+        func commit() {
+            guard self.cloudIdentityMatches(owner, token: token) else {
+                self.finishCloud(result, false)
+                return
+            }
+            player.saveGameData(data, withName: name) { saved, error in
+                DispatchQueue.main.async {
+                    self.finishCloud(result, error == nil && saved != nil && self.cloudIdentityMatches(owner, token: token))
+                }
+            }
+        }
+        player.fetchSavedGames { games, error in
+            DispatchQueue.main.async {
+                guard error == nil, let games, self.cloudIdentityMatches(owner, token: token) else {
+                    self.finishCloud(result, false)
+                    return
+                }
+                let matches = games.filter { $0.name == name }
+                if matches.isEmpty && previous == nil {
+                    commit()
+                } else if matches.count == 1, let previous {
+                    matches[0].loadData { current, error in
+                        DispatchQueue.main.async {
+                            guard error == nil, let current, String(data: current, encoding: .utf8) == previous else {
+                                self.finishCloud(result, false)
+                                return
+                            }
+                            commit()
+                        }
+                    }
+                } else {
+                    self.finishCloud(result, false)
+                }
+            }
         }
     }
 
