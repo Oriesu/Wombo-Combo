@@ -12,6 +12,7 @@ import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
 import 'achievement_remote_progress.dart';
 import 'game_center_progress.dart';
+import 'cloud_progress.dart';
 
 abstract final class AchievementBackend {
   static const MethodChannel _channel = MethodChannel('com.javiersanchez.wombo_combo/play_games');
@@ -123,6 +124,35 @@ abstract final class AchievementBackend {
       return null;
     } on MissingPluginException {
       return null;
+    }
+  }
+
+  static Future<CloudSaveSnapshot?> loadCloudSaves() async {
+    if (!startsRemoteSync) return null;
+    try {
+      final result = await _channel.invokeMapMethod<String, Object?>('loadCloudSaves').timeout(const Duration(seconds: 25));
+      return result == null ? null : CloudSaveSnapshot.fromPlatform(result);
+    } on TimeoutException {
+      return null;
+    } on PlatformException {
+      return null;
+    } on MissingPluginException {
+      return null;
+    }
+  }
+
+  static Future<bool> saveCloudProgress({required String owner, required String name, required String data, String? previous}) async {
+    if (!startsRemoteSync) return false;
+    try {
+      return await _channel.invokeMethod<bool>('saveCloudProgress', {
+        'playerId': owner, 'name': name, 'data': data, 'previous': previous
+      }).timeout(const Duration(seconds: 25)) ?? false;
+    } on TimeoutException {
+      return false;
+    } on PlatformException {
+      return false;
+    } on MissingPluginException {
+      return false;
     }
   }
 

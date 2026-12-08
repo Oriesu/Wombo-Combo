@@ -1,0 +1,121 @@
+import 'dart:convert';
+
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'achievement_backend.dart';
+import 'achievement_catalog.dart';
+import 'achievement_progress.dart';
+import 'cloud_progress.dart';
+
+class CloudProgressStore {
+  CloudProgressStore(this.prefs);
+
+  final SharedPreferences prefs;
+
+  Future<void> _require(Future<bool> write) async {
+    if (!await write) throw StateError('Could not persist cloud progress');
+  }
+
+  Future<String> device() async {
+    final saved = prefs.getString(cloudDeviceKey);
+    if (saved != null && saved.isNotEmpty) return saved;
+    final id = newCloudId();
+    await _require(prefs.setString(cloudDeviceKey, id));
+    return id;
+  }
+
+  Future<String> slot({bool rotate = false}) async {
+    final saved = prefs.getString(cloudSlotKey);
+    if (!rotate && saved != null && saved.startsWith(cloudSavePrefix)) return saved;
+    final id = '$cloudSavePrefix${newCloudId()}';
+    await _require(prefs.setString(cloudSlotKey, id));
+    return id;
+  }
+
+  bool acceptsOwner(String owner) => prefs.getString(cloudOwnerKey) == null || prefs.getString(cloudOwnerKey) == owner;
+
+  Future<void> bindOwner(String owner) async {
+    if (!acceptsOwner(owner)) throw StateError('Cloud progress belongs to another account');
+    if (prefs.getString(cloudOwnerKey) == null) await _require(prefs.setString(cloudOwnerKey, owner));
+  }
+
+  Map<String, int> get playLedger => readCloudPlayLedger(prefs.getString(cloudPlayLedgerKey), prefs.getInt(cloudPlayKey) ?? 0);
+  int get playMilliseconds => cloudPlayTotal(playLedger);
+
+  Future<void> _writePlayLedger(Map<String, int> ledger) async {
+    await _require(prefs.setString(cloudPlayLedgerKey, jsonEncode(ledger)));
+    await _require(prefs.setInt(cloudPlayKey, cloudPlayTotal(ledger)));
+  }
+
+  Future<void> addPlayTime(int milliseconds) async {
+    final id = await device();
+    final ledger = playLedger;
+    ledger[id] = (ledger[id] ?? 0) + milliseconds;
+    await _writePlayLedger(ledger);
+  }
+
+  Map<String, CloudAvatarSelection> _avatarClock() {
+    final raw = jsonDecode(prefs.getString(cloudAvatarClockKey) ?? '{}') as Map<String, dynamic>;
+    return raw.map((key, value) => MapEntry(key, CloudAvatarSelection.fromJson(value)));
+  }
+
+  Future<void> selectAvatar(String player, String avatar) async {
+    final clock = _avatarClock();
+    final previous = clock[player]?.clock ?? 0;
+    final now = DateTime.now().millisecondsSinceEpoch;
+    clock[player] = CloudAvatarSelection(avatar, now > previous ? now : previous + 1, await device());
+    await _require(prefs.setString('avatar:$player', avatar));
+    await _require(prefs.setString(cloudAvatarClockKey, jsonEncode(clock.map((key, value) => MapEntry(key, value.toJson())))));
+  }
+
+  Future<CloudProgress> capture() async {
+    final id = await device();
+    final rawShop = Map<String, Object?>.from(jsonDecode(prefs.getString(cloudShopKey) ?? '{}') as Map);
+    final avatars = _avatarClock();
+    for (final key in prefs.getKeys().where((key) => key.startsWith('avatar:'))) {
+      final name = key.substring(7), avatar = prefs.getString(key);
+      if (avatar == null) continue;
+      final saved = avatars[name];
+      if (saved == null || saved.avatar != avatar) {
+        avatars[name] = CloudAvatarSelection(avatar, saved == null ? 0 : saved.clock + 1, id);
+      }
+    }
+    final discoveries = <String, Set<int>>{};
+    for (final key in AchievementPoolKeys.all) {
+      final raw = await AchievementBackend.readPool(prefs, '$discoveredPrefix$key');
+      if (raw == null) continue;
+      discoveries[key] = decodeAchievementIndexSet(raw, 9007199254740991);
+    }
+    return CloudProgress(
+      lists: {for (final key in cloudListKeys) if (prefs.containsKey(key)) key: (prefs.getStringList(key) ?? []).toSet()},
+      flags: {for (final key in cloudFlagKeys) if (prefs.getBool(key) == true) key},
+      purchases: CloudProgress.canonicalPurchases(rawShop), richUnlocked: rawShop['richUnlocked'] == true,
+      playLedger: playLedger, avatars: avatars, discoveries: discoveries
+    );
+  }
+
+  Future<CloudProgress> restore(CloudProgress incoming) async {
+    final merged = (await capture()).merge(incoming);
+    for (final entry in merged.lists.entries) {
+      await _require(prefs.setStringList(entry.key, entry.value.toList()..sort()));
+    }
+    for (final key in merged.flags) {
+      if (prefs.getBool(key) != true) await _require(prefs.setBool(key, true));
+    }
+    final shop = <String, Object>{...merged.purchases, if (merged.richUnlocked) 'richUnlocked': true};
+    await _require(prefs.setString(cloudShopKey, jsonEncode(shop)));
+    await _writePlayLedger(merged.playLedger);
+    for (final entry in merged.avatars.entries) {
+      await _require(prefs.setString('avatar:${entry.key}', entry.value.avatar));
+    }
+    await _require(prefs.setString(cloudAvatarClockKey, jsonEncode(merged.avatars.map((key, value) => MapEntry(key, value.toJson())))));
+    for (final entry in merged.discoveries.entries) {
+      final key = '$discoveredPrefix${entry.key}';
+      final current = await AchievementBackend.readPool(prefs, key);
+      final combined = {...entry.value, if (current != null) ...decodeAchievementIndexSet(current, 9007199254740991)};
+      await AchievementBackend.writePool(prefs, key, jsonEncode(combined.toList()..sort()));
+    }
+    await AchievementBackend.mergeWidgetEggs(prefs);
+    return capture();
+  }
+}

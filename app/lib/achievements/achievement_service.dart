@@ -1,4 +1,4 @@
-import 'dart:async' show unawaited;
+import 'dart:async' show Timer, unawaited;
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
@@ -13,6 +13,8 @@ import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
 import 'achievement_routing.dart';
 import 'achievement_remote_progress.dart';
+import 'cloud_progress.dart';
+import 'cloud_progress_store.dart';
 
 class AchievementService extends ChangeNotifier {
   AchievementService._();
@@ -24,6 +26,9 @@ class AchievementService extends ChangeNotifier {
   Future<void> _mutationQueue = Future<void>.value();
   final _remoteProgress = RemoteAchievementProgress();
   Future<void>? _syncInFlight;
+  Future<void>? _cloudSyncInFlight;
+  Timer? _cloudTimer;
+  bool _cloudDirty = false;
 
   static const _claimedKey = 'achievement_claimed_rewards_v1';
   static const _remoteClaimedKey = 'achievement_remote_claimed_rewards_v1';
@@ -39,7 +44,7 @@ class AchievementService extends ChangeNotifier {
   static const _shopKey = 'achievement_purchases_v1';
   static const _reviewCreditKey = 'achievement_review_credit_v1';
   static const _reviewCredit = 1000;
-  static const _playKey = 'achievement_play_ms_v1';
+  CloudProgressStore get _cloudStore => CloudProgressStore(_prefs!);
   Map<String, dynamic> get _shop {
     final purchases = jsonDecode(_prefs?.getString(_shopKey) ?? '{}') as Map<String, dynamic>;
     for (final id in RewardShop.legacyEggs) {
@@ -63,7 +68,7 @@ class AchievementService extends ChangeNotifier {
     await _ensureInitialized();
     if (!owns(RewardShop.manual) || !ownedImages.contains(id)) return;
     try {
-      if (!await _prefs!.setString('avatar:$player', id)) throw StateError('Could not save player avatar');
+      await _cloudStore.selectAvatar(player, id);
     } catch (_) {
       await _prefs!.reload();
       rethrow;
@@ -73,7 +78,7 @@ class AchievementService extends ChangeNotifier {
     final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
     final shop = _shop;
     final spent = shop.values.whereType<int>().fold(0, (a,b) => a+b);
-    final hours = (_prefs!.getInt(_playKey) ?? 0) ~/ Duration.millisecondsPerHour;
+    final hours = _cloudStore.playMilliseconds ~/ Duration.millisecondsPerHour;
     final remoteClaims = _prefs!.getStringList(_remoteClaimedKey)?.toSet() ?? <String>{};
     progress.unlock.addAll(claimed.difference(remoteClaims));
     final reviewPoints = _prefs!.getBool(_reviewCreditKey) == true ? _reviewCredit : 0;
@@ -85,10 +90,10 @@ class AchievementService extends ChangeNotifier {
   Future<void> recordPlayTime(Duration elapsed) => _enqueue(() async {
     await _ensureInitialized();
     if (elapsed.inMilliseconds <= 0) return;
-    final previous = _prefs!.getInt(_playKey) ?? 0;
+    final previous = _cloudStore.playMilliseconds;
     final updated = previous + elapsed.inMilliseconds;
     try {
-      if (!await _prefs!.setInt(_playKey, updated)) throw StateError('Could not save play time');
+      await _cloudStore.addPlayTime(elapsed.inMilliseconds);
     } catch (_) {
       await _prefs!.reload();
       rethrow;
@@ -375,13 +380,72 @@ class AchievementService extends ChangeNotifier {
   Future<void> syncAll() {
     if (!AchievementBackend.startsRemoteSync) return Future<void>.value();
     if (_syncInFlight != null) return _syncInFlight!;
+    return _syncInFlight = _runSync().whenComplete(() { _syncInFlight = null; });
+  }
+
+  Future<void> _runSync() async {
+    await _ensureInitialized();
+    await _syncCloud();
     final local = _mutationQueue.then((_) async => _wallet(await _collectLocalProgress()).progress);
     _mutationQueue = local.then<void>((_) {}, onError: (Object _) {});
-    return _syncInFlight = local.then<void>((progress) async {
-      await _syncRemote(progress);
-      _remoteProgress.apply(await AchievementBackend.loadRemoteProgress());
+    await _syncRemote(await local);
+    _remoteProgress.apply(await AchievementBackend.loadRemoteProgress());
+    refreshRewards();
+  }
+
+  void _scheduleCloudSave() {
+    if (!AchievementBackend.startsRemoteSync) return;
+    _cloudDirty = true;
+    _cloudTimer ??= Timer(const Duration(seconds: 30), () {
+      _cloudTimer = null;
+      if (_cloudDirty) unawaited(_syncCloud());
+    });
+  }
+
+  Future<void> _syncCloud() {
+    if (!AchievementBackend.startsRemoteSync) return Future<void>.value();
+    if (_cloudSyncInFlight != null) return _cloudSyncInFlight!;
+    return _cloudSyncInFlight = _reconcileCloud().catchError((Object error) {
+      debugPrint('Cloud progress synchronization failed: $error');
+    }).whenComplete(() { _cloudSyncInFlight = null; });
+  }
+
+  Future<void> _reconcileCloud() async {
+    await _ensureInitialized();
+    final snapshot = await AchievementBackend.loadCloudSaves();
+    if (snapshot == null || !_cloudStore.acceptsOwner(snapshot.owner)) return;
+    var incoming = CloudProgress();
+    for (final file in snapshot.files) {
+      final decoded = CloudProgress.decode(file.data, snapshot.owner);
+      if (decoded != null) incoming = incoming.merge(decoded);
+    }
+
+    _cloudDirty = false;
+    try {
+      final restored = _mutationQueue.then((_) async {
+        if (!_cloudStore.acceptsOwner(snapshot.owner)) return null;
+        await _cloudStore.bindOwner(snapshot.owner);
+        await _collectLocalProgress();
+        final merged = await _cloudStore.restore(incoming);
+        var name = await _cloudStore.slot();
+        var existing = snapshot.files.where((file) => file.name == name).toList();
+        if (existing.length > 1 || (existing.length == 1 && CloudProgress.decode(existing.single.data, snapshot.owner) == null)) {
+          name = await _cloudStore.slot(rotate: true);
+          existing = [];
+        }
+        return (name: name, data: merged.encode(snapshot.owner), previous: existing.singleOrNull?.data);
+      });
+      _mutationQueue = restored.then<void>((_) {}, onError: (Object _) {});
+      final save = await restored;
+      if (save == null) return;
       refreshRewards();
-    }).whenComplete(() { _syncInFlight = null; });
+      if (save.data != save.previous) {
+        final saved = await AchievementBackend.saveCloudProgress(owner: snapshot.owner, name: save.name, data: save.data, previous: save.previous);
+        if (!saved) _cloudDirty = true;
+      }
+    } finally {
+      if (_cloudDirty) _scheduleCloudSave();
+    }
   }
 
   Future<AchievementSyncUpdate> readLocalProgress() {
@@ -503,7 +567,9 @@ class AchievementService extends ChangeNotifier {
   }
 
   Future<void> _enqueue(Future<void> Function() operation, {bool refresh = true}) {
-    final pending = _mutationQueue.then((_) => operation());
+    final pending = _mutationQueue.then((_) => operation()).whenComplete(() {
+      _scheduleCloudSave();
+    });
     final next = refresh ? pending.whenComplete(refreshRewards) : pending;
     _mutationQueue = next.catchError((Object _) {});
     return next;
