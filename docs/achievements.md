@@ -156,14 +156,14 @@ The Apple score budget is 1,000 points across the 38 achievements, allocated pro
 
 The script reuses the same ARB catalogs and locale routing as `scripts/achievements/sync_translations.py`, not a separate translation inventory. It maps the 30 locales listed in Apple's Game Center language code reference to existing Google Play locale codes and uses the existing requirement description for both pre-earned and earned text. Text is preserved verbatim; validation errors from Apple must be resolved rather than silently truncating translations. The source is the repository's Google Play translation input, not a live export of the Google console. The Play point values are the documented draft configuration, not a live read.
 
-Use the [App Store Connect API](https://developer.apple.com/documentation/appstoreconnectapi/game-center) v2 achievements and localization resources. The GitHub workflow `game-center.yml` runs on `main` only and uses the existing `ios-upload` environment and `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_PRIVATE_KEY` secrets. The key must have access to Wombo Combo and permission to manage Game Center. The workflow defaults to a read-only preview; explicitly enable `apply` to create or update drafts and read back their points and text. It refuses to modify non-draft properties, grouped apps, unexpected achievements or archived achievements. Failed writes may leave partial drafts; re-running the preview and apply resumes by identifier and locale. No deletion, publication or submission is performed.
+Use the [App Store Connect API](https://developer.apple.com/documentation/appstoreconnectapi/game-center) v2 achievements and localization resources. The GitHub workflow `game-center.yml` runs on `feat/player-roster-reordering` only while the integration is under development and uses the existing `ios-upload` environment and `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_PRIVATE_KEY` secrets. The key must have access to Wombo Combo and permission to manage Game Center. The workflow defaults to a read-only preview; explicitly enable `apply` to create or update drafts and read back their points and text. It refuses to modify non-draft properties, grouped apps, unexpected achievements or archived achievements. Failed writes may leave partial drafts; re-running the preview and apply resumes by identifier and locale. No deletion, publication or submission is performed.
 
 ```bash
 python3 -m scripts.achievements.sync_game_center --check-local
 python3 -m unittest scripts.achievements.test_sync_game_center
-# After the workflow is available on main:
-gh workflow run game-center.yml --ref main -f apply=false
-gh workflow run game-center.yml --ref main -f apply=true
+# While the integration is under development:
+gh workflow run game-center.yml --ref feat/player-roster-reordering -f apply=false
+gh workflow run game-center.yml --ref feat/player-roster-reordering -f apply=true
 ```
 
 Game Center requires localized RGB achievement images at 1024 × 1024 pixels. The existing Google Play icons are not stored in the repository as an achievement image set; this workflow does not upload images. Add the required images and review the draft metadata before separately submitting the Game Center components. External API permission, locale acceptance, image uploads and review have not been verified by the local checks. See [achievement requirements](https://developer.apple.com/help/app-store-connect/reference/game-center/achievements) and [Game Center language codes](https://help.apple.com/asc/appsspec/en.lproj/static.html#language-codes).

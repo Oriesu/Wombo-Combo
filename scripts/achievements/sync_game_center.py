@@ -5,7 +5,6 @@ from pathlib import Path
 import sys
 import time
 from urllib.parse import urlparse
-from uuid import uuid4
 
 from scripts.achievements.sync_translations import ROOT, catalog_for, registry
 
@@ -192,7 +191,7 @@ def attributes_for(key, item):
 
 
 def achievement_payload(detail, key, item):
-  version = {"type": VERSIONS, "id": str(uuid4())}
+  version = {"type": VERSIONS, "id": "${version}"}
   return {
     "data": {
       "type": ACHIEVEMENTS, "attributes": {"vendorIdentifier": key, **attributes_for(key, item)},

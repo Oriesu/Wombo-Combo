@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   sync:
-    if: github.repository == 'Oriesu/Wombo-Combo' && github.ref == 'refs/heads/main'
+    if: github.repository == 'Oriesu/Wombo-Combo' && github.ref == 'refs/heads/feat/player-roster-reordering'
     runs-on: ubuntu-latest
     environment: ios-upload
     timeout-minutes: 90

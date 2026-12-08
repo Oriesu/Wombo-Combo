@@ -38,6 +38,7 @@ class GameCenterTest(unittest.TestCase):
     self.assertEqual(body["data"]["attributes"]["vendorIdentifier"], "test_key")
     self.assertEqual(body["data"]["relationships"]["versions"]["data"], body["included"])
     self.assertEqual(body["included"][0]["type"], VERSIONS)
+    self.assertEqual(body["included"][0]["id"], "${version}")
     local = localization_payload("version", "en-US", {"name": "Name"})
     self.assertEqual(local["data"]["type"], LOCALIZATIONS)
     self.assertEqual(local["data"]["relationships"]["version"]["data"], {"type": VERSIONS, "id": "version"})
