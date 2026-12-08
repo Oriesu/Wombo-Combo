@@ -12,6 +12,7 @@ import 'reward_shop.dart';
 import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
 import 'achievement_routing.dart';
+import 'achievement_remote_progress.dart';
 
 class AchievementService extends ChangeNotifier {
   AchievementService._();
@@ -21,8 +22,11 @@ class AchievementService extends ChangeNotifier {
   SharedPreferences? _prefs;
   bool _initialized = false;
   Future<void> _mutationQueue = Future<void>.value();
+  final _remoteProgress = RemoteAchievementProgress();
+  Future<void>? _syncInFlight;
 
   static const _claimedKey = 'achievement_claimed_rewards_v1';
+  static const _remoteClaimedKey = 'achievement_remote_claimed_rewards_v1';
   Future<AchievementRewards>? _rewards;
 
   Future<AchievementRewards> get rewards => _rewards ??= _readRewards();
@@ -70,7 +74,8 @@ class AchievementService extends ChangeNotifier {
     final shop = _shop;
     final spent = shop.values.whereType<int>().fold(0, (a,b) => a+b);
     final hours = (_prefs!.getInt(_playKey) ?? 0) ~/ Duration.millisecondsPerHour;
-    progress.unlock.addAll(claimed);
+    final remoteClaims = _prefs!.getStringList(_remoteClaimedKey)?.toSet() ?? <String>{};
+    progress.unlock.addAll(claimed.difference(remoteClaims));
     final reviewPoints = _prefs!.getBool(_reviewCreditKey) == true ? _reviewCredit : 0;
     final result = AchievementRewards(progress, claimed, adjustment: hours * 10 + reviewPoints - spent);
     if (result.points >= 1000 || shop['richUnlocked'] == true) progress.unlock.add(AchievementKeys.filthyRich);
@@ -157,10 +162,18 @@ class AchievementService extends ChangeNotifier {
     await _ensureInitialized();
     final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
     if (claimed.contains(item.key) || !achievementEntries.contains(item)) return;
-    final before = _wallet(await _collectLocalProgress());
+    final local = await _collectLocalProgress();
+    final before = _wallet(_remoteProgress.combinedWith(local));
     if (!before.canClaim(item)) return;
+    final locallyComplete = item.isComplete(_wallet(local).progress);
     claimed.add(item.key);
     try {
+      if (!locallyComplete) {
+        final remoteClaims = _prefs!.getStringList(_remoteClaimedKey)?.toSet() ?? <String>{};
+        if (remoteClaims.add(item.key) && !await _prefs!.setStringList(_remoteClaimedKey, remoteClaims.toList())) {
+          throw StateError('Could not save remote reward origin');
+        }
+      }
       if (!await _prefs!.setStringList(_claimedKey, claimed.toList())) throw StateError('Could not save achievement reward');
     } catch (_) {
       await _prefs!.reload();
@@ -175,8 +188,8 @@ class AchievementService extends ChangeNotifier {
     if (_initialized) return;
     await _ensureInitialized();
     if (AchievementBackend.startsRemoteSync) {
-      unawaited(syncAll());
-      unawaited(Future<void>.delayed(const Duration(seconds: 3), syncAll));
+      recoverOnReconnect();
+      unawaited(Future<void>.delayed(const Duration(seconds: 3), recoverOnReconnect));
     }
   }
 
@@ -359,16 +372,16 @@ class AchievementService extends ChangeNotifier {
   }
 
   Future<void> syncAll() {
-    if (usesWebGameLayout) return Future<void>.value();
-    return _enqueue(() async {
-      await _syncRemote(_wallet(await _collectLocalProgress()).progress);
-    });
+    if (!AchievementBackend.startsRemoteSync) return Future<void>.value();
+    return _syncInFlight ??= _enqueue(() async {
+      final local = _wallet(await _collectLocalProgress()).progress;
+      await _syncRemote(local);
+      _remoteProgress.apply(await AchievementBackend.loadRemoteProgress());
+    }).whenComplete(() { _syncInFlight = null; });
   }
 
-  // Read from the same local state used to synchronize Google Play Games.
-  // A snapshot is also available on iOS and while offline.
   Future<AchievementSyncUpdate> readLocalProgress() {
-    final next = _mutationQueue.then((_) => _collectLocalProgress());
+    final next = _mutationQueue.then((_) async => _remoteProgress.combinedWith(await _collectLocalProgress()));
     _mutationQueue = next.then<void>((_) {}, onError: (Object _) {});
     return next;
   }
@@ -427,7 +440,9 @@ class AchievementService extends ChangeNotifier {
   Future<bool> showAchievements() => AchievementBackend.showAchievements();
 
   void recoverOnReconnect() {
-    if (usesAndroidTarget) unawaited(syncAll());
+    if (AchievementBackend.startsRemoteSync) {
+      unawaited(syncAll().catchError((Object error) => debugPrint('Achievement synchronization failed: $error')));
+    }
   }
 
   Future<void> _recordBooleanAchievement({

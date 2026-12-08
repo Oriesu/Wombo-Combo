@@ -2,6 +2,9 @@ package com.javiersanchez.wombo_combo.playgames
 
 import android.app.Activity
 import com.google.android.gms.games.PlayGames
+import com.google.android.gms.games.achievement.Achievement
+import com.google.android.gms.tasks.Task
+import com.google.android.gms.tasks.Tasks
 import io.flutter.plugin.common.BinaryMessenger
 import io.flutter.plugin.common.MethodChannel
 
@@ -52,6 +55,8 @@ class PlayGamesBridge(
 
                 "syncAchievements" -> syncAchievements(call.arguments, result)
 
+                "loadAchievements" -> loadAchievements(result)
+
                 "showAchievements" -> showAchievements(result)
 
                 else -> result.notImplemented()
@@ -98,33 +103,103 @@ class PlayGamesBridge(
 
                 val achievements = PlayGames.getAchievementsClient(activity)
                 val missing = linkedSetOf<String>()
+                val pending = mutableListOf<Pair<String, Task<*>>>()
 
                 for (key in unlockKeys) {
                     val id = PlayGamesConfiguration.achievementId(activity, key)
                     if (id == null) {
                         missing.add(key)
                     } else {
-                        achievements.unlockImmediate(id)
+                        pending.add(key to achievements.unlockImmediate(id))
                     }
                 }
 
                 for ((key, steps) in stepValues) {
+                    if (key in unlockKeys) continue
                     val id = PlayGamesConfiguration.achievementId(activity, key)
                     if (id == null) {
                         missing.add(key)
                     } else {
-                        achievements.setStepsImmediate(id, steps)
+                        pending.add(key to achievements.setStepsImmediate(id, steps))
                     }
                 }
 
-                result.success(
-                    mapOf(
-                        "authenticated" to true,
-                        "projectConfigured" to true,
-                        "missingAchievementKeys" to missing.toList(),
+                Tasks.whenAllComplete(pending.map { it.second }).addOnCompleteListener {
+                    result.success(
+                        mapOf(
+                            "authenticated" to true,
+                            "projectConfigured" to true,
+                            "missingAchievementKeys" to missing.toList(),
+                            "failedAchievementKeys" to pending.filter { !it.second.isSuccessful }.map { it.first }.distinct()
+                        )
                     )
-                )
+                }
             }
+    }
+
+    private fun loadAchievements(result: MethodChannel.Result) {
+        PlayGames.getGamesSignInClient(activity).isAuthenticated.addOnCompleteListener auth@{ authTask ->
+            if (!authTask.isSuccessful) {
+                result.error("achievement_auth_failed", authTask.exception?.message, null)
+                return@auth
+            }
+            if (authTask.result?.isAuthenticated != true) {
+                result.success(mapOf("authenticated" to false))
+                return@auth
+            }
+
+            val players = PlayGames.getPlayersClient(activity)
+            players.currentPlayerId.addOnCompleteListener player@{ playerTask ->
+                if (!playerTask.isSuccessful || playerTask.result.isNullOrBlank()) {
+                    result.error("achievement_player_failed", playerTask.exception?.message, null)
+                    return@player
+                }
+                val playerId = playerTask.result
+                val achievements = PlayGames.getAchievementsClient(activity)
+                val keys = PlayGamesConfiguration.achievementKeysById(activity)
+
+                fun load(forceReload: Boolean) {
+                    achievements.load(forceReload).addOnCompleteListener loaded@{ task ->
+                        val buffer = if (task.isSuccessful) task.result?.get() else null
+                        if (buffer == null && forceReload) {
+                            load(false)
+                            return@loaded
+                        }
+                        val unlock = linkedSetOf<String>()
+                        val steps = linkedMapOf<String, Int>()
+                        if (buffer != null) {
+                            try {
+                                for (achievement in buffer) {
+                                    val key = keys[achievement.achievementId] ?: continue
+                                    if (achievement.state == Achievement.STATE_UNLOCKED) unlock.add(key)
+                                    if (achievement.type == Achievement.TYPE_INCREMENTAL) {
+                                        steps[key] = achievement.currentSteps.coerceAtLeast(0)
+                                    }
+                                }
+                            } finally {
+                                buffer.release()
+                            }
+                        }
+                        players.currentPlayerId.addOnCompleteListener { verified ->
+                            if (!verified.isSuccessful || verified.result != playerId) {
+                                result.error("achievement_player_changed", null, null)
+                            } else if (buffer == null) {
+                                result.success(mapOf("authenticated" to true, "playerId" to playerId))
+                            } else {
+                                result.success(mapOf(
+                                    "authenticated" to true,
+                                    "playerId" to playerId,
+                                    "unlock" to unlock.toList(),
+                                    "steps" to steps,
+                                    "stale" to (task.result?.isStale == true)
+                                ))
+                            }
+                        }
+                    }
+                }
+                load(true)
+            }
+        }
     }
 
     private fun showAchievements(result: MethodChannel.Result) {

@@ -1,6 +1,7 @@
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'achievement_catalog.dart';
+import 'achievement_remote_progress.dart';
 
 abstract final class AchievementBackend {
   static const bool startsRemoteSync = false;
@@ -17,5 +18,6 @@ abstract final class AchievementBackend {
   static Future<bool> isAuthenticated() async => false;
   static Future<bool> signIn(Future<void> Function() syncLocalProgress) async => false;
   static Future<bool> showAchievements() async => false;
+  static Future<RemoteAchievementSnapshot?> loadRemoteProgress() async => null;
   static Future<void> sync(AchievementSyncUpdate update) async {}
 }

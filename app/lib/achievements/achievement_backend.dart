@@ -1,6 +1,7 @@
 import 'dart:async' show TimeoutException;
 import 'dart:io' show Platform;
 
+import 'package:flutter/foundation.dart' show debugPrint;
 import 'package:flutter/services.dart';
 import 'package:home_widget/home_widget.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -9,6 +10,7 @@ import '../common/home_widget_controller.dart';
 import '../common/platform_configuration.dart';
 import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
+import 'achievement_remote_progress.dart';
 
 abstract final class AchievementBackend {
   static const MethodChannel _channel = MethodChannel('com.javiersanchez.wombo_combo/play_games');
@@ -101,17 +103,37 @@ abstract final class AchievementBackend {
     }
   }
 
+  static Future<RemoteAchievementSnapshot?> loadRemoteProgress() async {
+    if (!Platform.isAndroid) return null;
+    try {
+      final result = await _channel.invokeMapMethod<String, Object?>('loadAchievements').timeout(_playGamesTimeout);
+      return result == null ? null : RemoteAchievementSnapshot.fromPlatform(result);
+    } on TimeoutException {
+      return null;
+    } on PlatformException {
+      return null;
+    } on MissingPluginException {
+      return null;
+    }
+  }
+
   static Future<void> sync(AchievementSyncUpdate update) async {
     if (!Platform.isAndroid || update.isEmpty) return;
 
     try {
-      await _channel.invokeMethod<Object?>(
+      final result = await _channel.invokeMapMethod<String, Object?>(
         'syncAchievements',
         <String, Object>{
           'unlock': update.unlock.toList(growable: false),
           'steps': update.steps
         }
       ).timeout(_playGamesTimeout);
+      if (result?['authenticated'] == true) {
+        final failed = result?['failedAchievementKeys'];
+        final missing = result?['missingAchievementKeys'];
+        if (failed is List && failed.isNotEmpty) debugPrint('Play Games achievement writes pending retry: $failed');
+        if (missing is List && missing.isNotEmpty) debugPrint('Play Games achievement IDs not configured: $missing');
+      }
     } on TimeoutException {
       return;
     } on PlatformException {

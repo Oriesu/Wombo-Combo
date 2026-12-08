@@ -58,6 +58,9 @@ object PlayGamesConfiguration {
         return context.getString(resource).takeIf(::isConfiguredValue)
     }
 
+    fun achievementKeysById(context: Context): Map<String, String> =
+        achievementResources.keys.mapNotNull { key -> achievementId(context, key)?.let { it to key } }.toMap()
+
     fun missingAchievementKeys(context: Context): List<String> =
         achievementResources.keys.filter { achievementId(context, it) == null }
 

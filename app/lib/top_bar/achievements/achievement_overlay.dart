@@ -94,6 +94,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
     super.initState();
     AchievementService.instance.addListener(_onCalendarChanged);
     AppEventThemeController.instance.addListener(_onCalendarChanged);
+    AchievementService.instance.recoverOnReconnect();
   }
 
   @override
@@ -165,6 +166,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                     onPressed: () {
                       AppAudioController.instance.playTick();
                       AchievementService.instance.refreshRewards();
+                      AchievementService.instance.recoverOnReconnect();
                     },
                     icon: Icon(Icons.refresh, size: iconSize, color: headerColor),
                     padding: EdgeInsets.zero,
