@@ -19,7 +19,9 @@ class GameCenterImagesTest(unittest.TestCase):
     with TemporaryDirectory() as directory:
       path = Path(directory) / "icon.png"
       Image.new("RGBA", (512, 512), (40, 30, 20, 255)).save(path)
-      image = Image.open(BytesIO(prepare_image(path)))
+      converted = prepare_image(path)
+      self.assertEqual(converted, prepare_image(path))
+      image = Image.open(BytesIO(converted))
       self.assertEqual(image.size, (1024, 1024))
       self.assertEqual(image.mode, "RGB")
       self.assertAlmostEqual(image.info["dpi"][0], 72, places=1)

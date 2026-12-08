@@ -44,7 +44,8 @@ jobs:
           "$RUNNER_TEMP/game-center-venv/bin/python" -m pip install 'PyJWT[crypto]==2.10.1' 'requests==2.32.5' 'Pillow==12.0.0'
 
       - name: Validate image upload logic
-        run: "$RUNNER_TEMP/game-center-venv/bin/python" -m unittest scripts.achievements.test_game_center_images
+        run: |
+          "$RUNNER_TEMP/game-center-venv/bin/python" -m unittest scripts.achievements.test_game_center_images
 
       - name: Synchronize draft metadata and images
         env:

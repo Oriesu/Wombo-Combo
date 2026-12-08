@@ -51,7 +51,7 @@ FILES = {
 
 
 def prepare_image(path):
-  from PIL import Image, ImageCms
+  from PIL import Image, ImageCms, PngImagePlugin
 
   with Image.open(path) as original:
     if original.size not in {(512, 512), (1024, 1024)} or original.format != "PNG":
@@ -67,7 +67,9 @@ def prepare_image(path):
     if image.size != (1024, 1024):
       image = image.resize((1024, 1024), Image.Resampling.LANCZOS)
     output = BytesIO()
-    image.save(output, "PNG", dpi=(72, 72), icc_profile=srgb.tobytes())
+    metadata = PngImagePlugin.PngInfo()
+    metadata.add(b"sRGB", b"\x00")
+    image.save(output, "PNG", dpi=(72, 72), pnginfo=metadata)
     return output.getvalue()
 
 
