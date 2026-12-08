@@ -4,19 +4,21 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../../top_bar/audio/app_audio_controller.dart';
 import '../event_theme.dart';
 import 'player_provider.dart';
 
+typedef _RosterDragData = ({Object owner, Object identity});
+
 class PlayerRosterDragRegion extends StatefulWidget {
   const PlayerRosterDragRegion({super.key, required this.players, required this.controller, required this.axis,
-    required this.itemBuilder, required this.layoutBuilder});
+    required this.itemBuilder, required this.layoutBuilder, this.onCommitted});
 
   final List<String> players;
   final ScrollController controller;
   final Axis axis;
   final Widget Function(BuildContext, String, bool, PlayerLinkTone?) itemBuilder;
   final Widget Function(BuildContext, List<Widget>) layoutBuilder;
+  final VoidCallback? onCommitted;
 
   @override
   State<PlayerRosterDragRegion> createState() => _PlayerRosterDragRegionState();
@@ -26,6 +28,7 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
   static const _hoverDelay = Duration(milliseconds: 450);
   static const _scrollInterval = Duration(milliseconds: 16);
   final _viewportKey = GlobalKey();
+  final _dragOwner = Object();
   final _itemKeys = <String, GlobalKey>{};
   Object? _source;
   String? _sourceName;
@@ -43,6 +46,7 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
   }
 
   void _start(Object identity, String name) {
+    if (_source != null) return;
     _hoverTimer?.cancel();
     _scrollTimer?.cancel();
     setState(() {
@@ -141,9 +145,9 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
     }
   }
 
-  void _finish() {
-    if (!mounted || _source == null) return;
-    _updateTarget();
+  void _finish(Object identity, {required bool commit}) {
+    if (!mounted || !identical(_source, identity)) return;
+    if (commit) _updateTarget();
     final source = _source!;
     final link = _linkTarget;
     final insertion = _insertion;
@@ -158,13 +162,14 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
       _hover = null;
       _linkTarget = null;
     });
+    if (!commit) return;
     final target = link == null ? null : roster.identityOf(link);
     if (target != null && roster.canLink(source, target)) {
-      AppAudioController.instance.playTick();
       roster.toggleLink(source, target);
+      widget.onCommitted?.call();
     } else if (insertion != null) {
       final index = roster.players.indexOf(insertion.name);
-      if (index >= 0 && roster.movePlayer(source, index + (insertion.before ? 0 : 1))) AppAudioController.instance.playTick();
+      if (index >= 0 && roster.movePlayer(source, index + (insertion.before ? 0 : 1))) widget.onCommitted?.call();
     }
   }
 
@@ -198,8 +203,8 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
         child: Stack(
           clipBehavior: Clip.none,
           children: [
-            KeyedSubtree(key: itemKey, child: identity == null ? tag : LongPressDraggable<Object>(
-              data: identity,
+            KeyedSubtree(key: itemKey, child: identity == null ? tag : LongPressDraggable<_RosterDragData>(
+              data: (owner: _dragOwner, identity: identity),
               maxSimultaneousDrags: _source == null || identical(_source, identity) ? 1 : 0,
               hitTestBehavior: HitTestBehavior.opaque,
               dragAnchorStrategy: (draggable, dragContext, position) {
@@ -208,10 +213,11 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
               },
               onDragStarted: () => _start(identity, name),
               onDragUpdate: (details) {
+                if (!identical(_source, identity)) return;
                 _pointer = details.globalPosition;
                 _updateTarget();
               },
-              onDragEnd: (_) => _finish(),
+              onDragEnd: (_) => _finish(identity, commit: false),
               feedback: Builder(builder: (_) => Material(type: MaterialType.transparency,
                 child: SizedBox.fromSize(size: feedbackSize, child: widget.itemBuilder(context, name, false, null)))),
               childWhenDragging: IgnorePointer(child: Opacity(opacity: 0.45, child: tag)),
@@ -235,6 +241,10 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
         )
       ));
     }
-    return KeyedSubtree(key: _viewportKey, child: widget.layoutBuilder(context, items));
+    return KeyedSubtree(key: _viewportKey, child: DragTarget<_RosterDragData>(
+      onWillAcceptWithDetails: (details) => identical(details.data.owner, _dragOwner),
+      onAcceptWithDetails: (details) => _finish(details.data.identity, commit: true),
+      builder: (context, _, __) => widget.layoutBuilder(context, items)
+    ));
   }
 }

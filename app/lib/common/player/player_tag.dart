@@ -30,7 +30,7 @@ class PlayerTag extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final remove = onRemove;
-    final duration = MediaQuery.disableAnimationsOf(context) ? Duration.zero : const Duration(milliseconds: 150);
+    final duration = !managedDrag || MediaQuery.disableAnimationsOf(context) ? Duration.zero : const Duration(milliseconds: 150);
     return PlayerLinkTag(name: playerName, managedDrag: managedDrag, previewActive: previewActive, previewTone: previewTone,
       builder: (linkedBackground, linkedForeground) => AnimatedContainer(
       duration: duration,

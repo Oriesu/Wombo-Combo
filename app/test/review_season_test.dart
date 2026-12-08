@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_visibility.dart';
 import 'package:wombo_combo_test_target/achievements/reward_shop.dart';
@@ -6,10 +7,12 @@ import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/common/player/player_provider.dart';
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
   final controller = AppEventThemeController.instance;
   tearDown(() => controller.setReviewTheme(null));
 
   test('former seasonal review names do not override the calendar', () {
+    SharedPreferences.setMockInitialValues({});
     final actual = controller.seasonalTheme;
     final players = PlayersProvider(initialPlayers: ['XReview', 'EasterReview', 'SpookyReview']);
     expect(controller.seasonalTheme, actual);

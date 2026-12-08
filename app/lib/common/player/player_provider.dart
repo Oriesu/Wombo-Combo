@@ -136,7 +136,7 @@ class PlayersProvider extends ChangeNotifier {
 
   void _notifyAndSync() {
     notifyListeners();
-    unawaited(PlayersStorage.savePlayers(_players));
+    unawaited(PlayersStorage.savePlayers(List<String>.of(_players)));
   }
 
   bool get hasEnoughPlayers => _players.length >= 2;

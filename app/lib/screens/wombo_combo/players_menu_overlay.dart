@@ -255,6 +255,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                                 players: widget.players,
                                 controller: _playersScrollController,
                                 axis: Axis.vertical,
+                                onCommitted: AppAudioController.instance.playTick,
                                 itemBuilder: (context, player, preview, tone) => PlayerTag(
                                   playerName: player,
                                   players: widget.players,

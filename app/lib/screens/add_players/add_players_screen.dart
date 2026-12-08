@@ -608,6 +608,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                                 players: players,
                                 controller: _playersScrollController,
                                 axis: Axis.horizontal,
+                                onCommitted: AppAudioController.instance.playTick,
                                 itemBuilder: (context, player, preview, tone) => PlayerTag(
                                   playerName: player, players: players, onRemove: () => _removePlayer(player),
                                   managedDrag: true, previewActive: preview, previewTone: tone
