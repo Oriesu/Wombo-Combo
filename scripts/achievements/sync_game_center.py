@@ -65,7 +65,11 @@ LOCALES = {
   "fr-CA": "fr-CA", "fr-FR": "fr-FR", "de-DE": "de-DE", "el": "el-GR", "hi": "hi-IN",
   "id": "id-ID", "it": "it-IT", "ja": "ja-JP", "ko": "ko-KR", "ms": "ms-MY", "no": "no-NO",
   "pt-BR": "pt-BR", "pt-PT": "pt-PT", "ru": "ru-RU", "es-MX": "es-419", "es-ES": "es-ES",
-  "sv": "sv-SE", "th": "th", "tr": "tr-TR", "vi": "vi"
+  "sv": "sv-SE", "th": "th", "tr": "tr-TR", "vi": "vi",
+  "bn-BD": "bn-BD", "kn-IN": "kn-IN", "ca": "ca", "cs": "cs-CZ", "hr": "hr", "sk": "sk-SK",
+  "sl-SI": "sl-SI", "gu-IN": "gu", "he": "iw-IL", "hu": "hu-HU", "ml-IN": "ml-IN", "mr-IN": "mr-IN",
+  "or-IN": "or-IN", "pa-IN": "pa-IN", "pl": "pl-PL", "ro": "ro", "ta-IN": "ta-IN", "te-IN": "te-IN",
+  "uk": "uk-UA", "ur-PK": "ur-PK"
 }
 
 
@@ -401,8 +405,15 @@ def main():
   mode = parser.add_mutually_exclusive_group()
   mode.add_argument("--check-local", action="store_true")
   mode.add_argument("--apply", action="store_true")
+  parser.add_argument("--images", action="store_true", help="Include achievement images from scripts/achievements/images")
+  parser.add_argument("--max-images", type=int, default=0, help="Limit new image uploads per execution; zero means unlimited")
   args = parser.parse_args()
   desired = desired_catalog()
+  if args.max_images < 0 or (args.max_images and not args.images):
+    parser.error("--max-images requires --images and a nonnegative limit")
+  if args.images:
+    from scripts.achievements.game_center_images import load_images, synchronize_images
+    images = load_images(set(desired))
   for key, item in desired.items():
     print(f"{key}: Google {GOOGLE_POINTS[key]} -> Apple {item['points']}")
   print(f"{len(desired)} achievements; {sum(item['points'] for item in desired.values())} points; "
@@ -423,7 +434,11 @@ def main():
     print("Remote points and localizations verified. No submission or publication requested.")
   else:
     print("Preview only; no remote changes. Use --apply to synchronize.")
-  print("Game Center images and submission status are not managed by this script.")
+  if args.images:
+    synchronize_images(api, detail, desired, images, apply=args.apply, max_images=args.max_images)
+  else:
+    print("Image synchronization disabled; use --images to include images.")
+  print("No submission or publication requested.")
   return 0
 
 

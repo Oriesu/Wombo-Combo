@@ -25,7 +25,7 @@ class GameCenterTest(unittest.TestCase):
   def test_catalog_matches_localization_source(self):
     catalog = desired_catalog()
     self.assertEqual(len(catalog), 38)
-    self.assertEqual(len(LOCALES), 30)
+    self.assertEqual(len(LOCALES), 50)
     for item in catalog.values():
       self.assertEqual(set(item["localizations"]), set(LOCALES))
       for fields in item["localizations"].values():

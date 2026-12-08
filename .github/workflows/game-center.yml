@@ -4,9 +4,17 @@ on:
   workflow_dispatch:
     inputs:
       apply:
-        description: Create or update draft achievements and localizations (never submit)
+        description: Create or update draft achievements, localizations and images (never submit)
         type: boolean
         default: false
+      images:
+        description: Include the 38 achievement images (requires images directory)
+        type: boolean
+        default: true
+      max_images:
+        description: Maximum image uploads per execution (0 for all)
+        type: number
+        default: 0
 
 permissions:
   contents: read
@@ -17,10 +25,10 @@ concurrency:
 
 jobs:
   sync:
-    if: github.repository == 'Oriesu/Wombo-Combo' && github.ref == 'refs/heads/feat/player-roster-reordering'
+    if: github.repository == 'Oriesu/Wombo-Combo' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/feat/player-roster-reordering')
     runs-on: ubuntu-latest
     environment: ios-upload
-    timeout-minutes: 90
+    timeout-minutes: 360
     steps:
       - name: Checkout
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
@@ -33,19 +41,28 @@ jobs:
       - name: Install API dependencies
         run: |
           python3 -m venv "$RUNNER_TEMP/game-center-venv"
-          "$RUNNER_TEMP/game-center-venv/bin/python" -m pip install 'PyJWT[crypto]==2.10.1' 'requests==2.32.5'
+          "$RUNNER_TEMP/game-center-venv/bin/python" -m pip install 'PyJWT[crypto]==2.10.1' 'requests==2.32.5' 'Pillow==12.0.0'
 
-      - name: Synchronize draft metadata
+      - name: Validate image upload logic
+        run: "$RUNNER_TEMP/game-center-venv/bin/python" -m unittest scripts.achievements.test_game_center_images
+
+      - name: Synchronize draft metadata and images
         env:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
           APPLY: ${{ inputs.apply }}
+          IMAGES: ${{ inputs.images }}
+          MAX_IMAGES: ${{ inputs.max_images }}
         shell: bash
         run: |
           set -euo pipefail
           args=()
           if [[ "$APPLY" == true ]]; then
             args+=(--apply)
+          fi
+          if [[ "$IMAGES" == true ]]; then
+            [[ "$MAX_IMAGES" =~ ^[0-9]+$ ]]
+            args+=(--images --max-images "$MAX_IMAGES")
           fi
           "$RUNNER_TEMP/game-center-venv/bin/python" -m scripts.achievements.sync_game_center "${args[@]}"
