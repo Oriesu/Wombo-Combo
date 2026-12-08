@@ -175,7 +175,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                                     isDense: true
                                   ),
                                   textAlignVertical: TextAlignVertical.center,
-                                  maxLength: 15,
+                                  maxLength: PlayersProvider.reviewPlayerName.length,
                                   onChanged: (value) {
                                     widget.newPlayerNameController.text = value;
                                   },

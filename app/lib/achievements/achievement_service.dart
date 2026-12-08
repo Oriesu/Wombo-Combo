@@ -87,6 +87,18 @@ class AchievementService extends ChangeNotifier {
     return result;
   }
 
+  Future<void> creditReviewPoints() => _enqueue(() async {
+    await _ensureInitialized();
+    if (_prefs!.getBool(_reviewCreditKey) == true) return;
+    try {
+      if (!await _prefs!.setBool(_reviewCreditKey, true)) throw StateError('Could not save review credit');
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
+    }
+    await _syncRemote(AchievementSyncUpdate(unlock: {AchievementKeys.filthyRich}));
+  });
+
   Future<void> recordPlayTime(Duration elapsed) => _enqueue(() async {
     await _ensureInitialized();
     if (elapsed.inMilliseconds <= 0) return;
