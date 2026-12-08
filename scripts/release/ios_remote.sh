@@ -3,7 +3,7 @@
 build_remote_ios() (
   set -euo pipefail
   local repo="Oriesu/Wombo-Combo" request title run_id run_json status conclusion attempt
-  local expected artifact temp watch_status=0
+  local expected artifact simulator_artifact temp watch_status=0
   command -v gh >/dev/null || fail 'Instala GitHub CLI (gh)'
   gh auth status --hostname github.com || fail 'Autenticación de GitHub CLI no disponible'
   [[ "$(gh api "repos/$repo" --jq .private)" == false ]] || fail 'El workflow remoto requiere el repositorio público'
@@ -76,8 +76,39 @@ PY
   python3 "$ROOT/scripts/audits/verify_release_notices.py" --ipa-file "$temp/ios.ipa"
   copy_artifact "$temp/ios.ipa" ios.ipa
   release_receipt record ios --source-commit "$expected" >/dev/null
+  simulator_artifact="wombo-combo-ios-simulator-$NEW_VERSION-$NEW_CODE"
+  if ! gh run download "$run_id" --repo "$repo" --name "$simulator_artifact" --dir "$temp/simulator"; then
+    fail "No hay ZIP de simulador descargable; IPA conservada. Revisa $run_id y reintenta solo el trabajo fallido."
+  fi
+  python3 - "$temp/simulator" <<'PY'
+import hashlib
+from pathlib import Path
+import re
+import sys
+import zipfile
+
+root = Path(sys.argv[1])
+archive = root / "ios-simulator.zip"
+match = re.fullmatch(r"([0-9a-f]{64}) +ios-simulator\.zip", (root / "ios-simulator.zip.sha256").read_text().strip())
+if not match:
+    raise SystemExit("Manifiesto SHA-256 del simulador inválido")
+digest = hashlib.sha256()
+with archive.open("rb") as handle:
+    for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+        digest.update(chunk)
+if digest.hexdigest() != match.group(1):
+    raise SystemExit("SHA-256 del simulador no coincide")
+with zipfile.ZipFile(archive) as package:
+    apps = {name.split("/")[0] for name in package.namelist() if name.split("/")[0].endswith(".app")}
+    if len(apps) != 1 or f"{next(iter(apps))}/Info.plist" not in package.namelist():
+        raise SystemExit("El ZIP no contiene un único paquete .app")
+    if package.testzip() is not None:
+        raise SystemExit("ZIP del simulador dañado")
+print("SHA-256 del simulador verificado:", digest.hexdigest())
+PY
+  copy_artifact "$temp/simulator/ios-simulator.zip" ios-simulator.zip
   if [[ "$conclusion" != success ]]; then
-    fail "CI terminó con $conclusion (watch=$watch_status). IPA conservada; revisa $run_id y reintenta solo el trabajo fallido, no subas el mismo build dos veces."
+    fail "CI terminó con $conclusion (watch=$watch_status). Artefactos conservados; revisa $run_id y reintenta solo el trabajo fallido, no subas el mismo build dos veces."
   fi
   if "$TESTFLIGHT"; then
     printf 'Envío a App Store Connect completado; queda el procesamiento de Apple.\n'
