@@ -3,7 +3,6 @@ import 'dart:collection';
 import 'dart:math';
 import 'package:flutter/foundation.dart';
 import '../players_storage.dart';
-import '../event_theme.dart';
 import '../../achievements/achievement_service.dart';
 import '../../achievements/reward_shop.dart';
 import 'linked_player_draw.dart';
@@ -49,16 +48,24 @@ class PlayersProvider extends ChangeNotifier {
     return _identities.entries.where((entry) => identical(entry.value, partner)).firstOrNull?.key;
   }
 
-  PlayerLinkTone _nextLinkTone() {
+  PlayerLinkTone _nextLinkTone({_PlayerLink? excludingFirst, _PlayerLink? excludingSecond}) {
     final uses = List.filled(PlayerLinkTone.values.length, 0);
     for (final link in _links) {
-      uses[link.tone.index]++;
+      if (link != excludingFirst && link != excludingSecond) uses[link.tone.index]++;
     }
     return PlayerLinkTone.values.reduce((best, tone) => uses[tone.index] < uses[best.index] ? tone : best);
   }
 
   bool canLink(Object source, Object target) => AchievementService.instance.owns(RewardShop.links) &&
       !identical(source, target) && _identities.containsValue(source) && _identities.containsValue(target);
+
+  PlayerLinkTone? previewLinkTone(Object source, Object target) {
+    if (!canLink(source, target)) return null;
+    final sourceLink = _linkFor(source);
+    final targetLink = _linkFor(target);
+    if (sourceLink != null && sourceLink == targetLink) return null;
+    return _nextLinkTone(excludingFirst: sourceLink, excludingSecond: targetLink);
+  }
 
   void toggleLink(Object source, Object target) {
     if (!canLink(source, target)) return;
@@ -86,25 +93,23 @@ class PlayersProvider extends ChangeNotifier {
     _identities[name] = identity;
   }
 
-  static const reviewPlayerName = 'TestingAndReview';
-  static const _reviewPlayerAlias = 'TestAndReview';
-  static const _seasonalReviewNames = {
-    'XReview': AppEventTheme.christmas,
-    'EasterReview': AppEventTheme.easter,
-    'SpookyReview': AppEventTheme.halloween
-  };
+  static bool acceptsNameLength(String name) => name.length <= 15;
 
-  /// Most recently added seasonal review player wins; removing that player
-  /// falls back to the previous review player, or the real calendar.
-  static AppEventTheme? reviewThemeForPlayers(Iterable<String> names) =>
-      names.toList().reversed.map((name) => _seasonalReviewNames[name]).whereType<AppEventTheme>().firstOrNull;
-
-  static bool acceptsNameLength(String name) => name.length <= 15 || name == reviewPlayerName;
+  bool movePlayer(Object identity, int insertionIndex) {
+    final name = _identities.entries.where((entry) => identical(entry.value, identity)).firstOrNull?.key;
+    if (name == null || insertionIndex < 0 || insertionIndex > _players.length) return false;
+    final from = _players.indexOf(name);
+    final to = insertionIndex > from ? insertionIndex - 1 : insertionIndex;
+    if (from == to) return false;
+    _players.removeAt(from);
+    _players.insert(to, name);
+    _notifyAndSync();
+    return true;
+  }
 
   void addPlayer(String name) {
     if (!_players.contains(name)) {
       _addToRoster(name);
-      if (name == reviewPlayerName || name == _reviewPlayerAlias) unawaited(AchievementService.instance.creditReviewPoints());
       _notifyAndSync();
     }
   }
@@ -130,7 +135,6 @@ class PlayersProvider extends ChangeNotifier {
   }
 
   void _notifyAndSync() {
-    AppEventThemeController.instance.setReviewTheme(reviewThemeForPlayers(_players));
     notifyListeners();
     unawaited(PlayersStorage.savePlayers(_players));
   }

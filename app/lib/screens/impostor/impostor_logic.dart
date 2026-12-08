@@ -48,8 +48,8 @@ class ImpostorSettings {
     if (wordCount < 1 || wordCount > maxWords) {
       throw ArgumentError('Each keyword requires at least two regular civilians (maximum three).');
     }
-    if (multipleVotingRounds && !secretVoting) {
-      throw ArgumentError('Multiple voting rounds require secret voting.');
+    if (multipleVotingRounds && (!secretVoting || playerCount <= 3)) {
+      throw ArgumentError('Multiple voting rounds require secret voting and at least four players.');
     }
   }
 }

@@ -126,7 +126,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
           infiltrators: _infiltrators,
           wordCount: _wordCount,
           secretVoting: !anonymous && _secret,
-          multipleVotingRounds: !anonymous && _secret && _multiple
+          multipleVotingRounds: !anonymous && _secret && playerNames.length > 3 && _multiple
         ),
         locale: locale
       );
@@ -358,7 +358,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                   if (!value) _multiple = false;
                 })
               ),
-              if (_secret)
+              if (_secret && _playerCount > 3)
                 compatibleSwitchTile(context: context, adaptive: true,
                   dense: true,
                   contentPadding: EdgeInsets.zero,

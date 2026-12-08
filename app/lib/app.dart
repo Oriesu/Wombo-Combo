@@ -67,7 +67,6 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
     super.initState();
     _uiLocale = widget.initialLocale;
     _activeLocale = widget.initialActiveLocale;
-    AppEventThemeController.instance.setReviewTheme(PlayersProvider.reviewThemeForPlayers(widget.initialPlayers));
     WidgetsBinding.instance.addObserver(this);
     AppDarkModeController.instance.addListener(_onDarkModeChanged);
     AppEventThemeController.instance.addListener(_onEventThemeChanged);

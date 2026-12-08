@@ -19,6 +19,7 @@ import '../../top_bar/audio/app_audio_controller.dart';
 import '../../common/player/player_provider.dart';
 import '../../top_bar/consent.dart';
 import '../../common/player/player_tag.dart';
+import '../../common/player/player_roster_drag_region.dart';
 import '../../common/ad_banner.dart';
 import '../../l10n/l10n.dart';
 import '../caballos/caballos_screen.dart';
@@ -603,17 +604,18 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
                             SizedBox(
                               height: LayoutMetrics.screenH(context, 40) * (MediaQuery.textScalerOf(context).scale(12) / 12)
                                   .clamp(1.0, 1.5) + 8,
-                              child: HorizontalScrollRegion(
+                              child: PlayerRosterDragRegion(
+                                players: players,
                                 controller: _playersScrollController,
-                                child: Row(
-                                    mainAxisSize: MainAxisSize.min,
-                                    children: [
-                                      for (final player in players) ...[
-                                        PlayerTag(onRemove: () => _removePlayer(player), playerName: player),
-                                        SizedBox(width: LayoutMetrics.screenW(context, 8))
-                                      ]
-                                    ]
-                                  )
+                                axis: Axis.horizontal,
+                                itemBuilder: (context, player, preview, tone) => PlayerTag(
+                                  playerName: player, players: players, onRemove: () => _removePlayer(player),
+                                  managedDrag: true, previewActive: preview, previewTone: tone
+                                ),
+                                layoutBuilder: (context, items) => HorizontalScrollRegion(
+                                  controller: _playersScrollController,
+                                  child: Row(mainAxisSize: MainAxisSize.min, children: items)
+                                )
                               )
                             ),
                         if (players.isEmpty) ...[

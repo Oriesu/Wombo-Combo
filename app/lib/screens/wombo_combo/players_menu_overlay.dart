@@ -1,6 +1,7 @@
 import '../../common/player/player_provider.dart';
 import 'package:flutter/material.dart';
 import '../../common/player/player_tag.dart';
+import '../../common/player/player_roster_drag_region.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/event_theme.dart';
@@ -32,6 +33,7 @@ class PlayersMenuOverlay extends StatefulWidget {
 class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
   final FocusNode _textFieldFocusNode = FocusNode();
   final TextEditingController _localTextController = TextEditingController();
+  final ScrollController _playersScrollController = ScrollController();
 
   @override
   void initState() {
@@ -55,6 +57,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
   void dispose() {
     _textFieldFocusNode.dispose();
     _localTextController.dispose();
+    _playersScrollController.dispose();
     super.dispose();
   }
 
@@ -172,7 +175,7 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                                     isDense: true
                                   ),
                                   textAlignVertical: TextAlignVertical.center,
-                                  maxLength: PlayersProvider.reviewPlayerName.length,
+                                  maxLength: 15,
                                   onChanged: (value) {
                                     widget.newPlayerNameController.text = value;
                                   },
@@ -248,19 +251,21 @@ class _PlayersMenuOverlayState extends State<PlayersMenuOverlay> {
                                   ? BoxDecoration(borderRadius: BorderRadius.circular(12),
                                     border: Border.all(color: AppEventPalette.christmasInsetBorder))
                                   : null,
-                              child: SingleChildScrollView(
-                                child: Wrap(
-                                  spacing: 8,
-                                  runSpacing: 8,
-                                  children: [
-                                    for (final (index, player) in widget.players.indexed)
-                                      PlayerTag(
-                                        key: ValueKey(player),
-                                        playerName: player,
-                                        players: widget.players,
-                                        onRemove: widget.players.length > 2 ? () => widget.onRemovePlayer(index) : null
-                                      )
-                                  ]
+                              child: PlayerRosterDragRegion(
+                                players: widget.players,
+                                controller: _playersScrollController,
+                                axis: Axis.vertical,
+                                itemBuilder: (context, player, preview, tone) => PlayerTag(
+                                  playerName: player,
+                                  players: widget.players,
+                                  managedDrag: true,
+                                  previewActive: preview,
+                                  previewTone: tone,
+                                  onRemove: widget.players.length > 2 ? () => widget.onRemovePlayer(widget.players.indexOf(player)) : null
+                                ),
+                                layoutBuilder: (context, items) => SingleChildScrollView(
+                                  controller: _playersScrollController,
+                                  child: Wrap(runSpacing: 8, children: items)
                                 )
                               )
                               )

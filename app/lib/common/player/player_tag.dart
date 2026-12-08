@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'player_name.dart';
 import 'player_link_tag.dart';
+import 'player_provider.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 import '../platform_configuration.dart';
 import '../layout_metrics.dart';
@@ -12,18 +13,27 @@ class PlayerTag extends StatelessWidget {
   final VoidCallback? onRemove;
   final List<String>? players;
   final String playerName;
+  final bool managedDrag;
+  final bool previewActive;
+  final PlayerLinkTone? previewTone;
 
   const PlayerTag({
     super.key,
     required this.playerName,
     this.onRemove,
-    this.players
+    this.players,
+    this.managedDrag = false,
+    this.previewActive = false,
+    this.previewTone
   });
 
   @override
   Widget build(BuildContext context) {
     final remove = onRemove;
-    return PlayerLinkTag(name: playerName, builder: (linkedBackground, linkedForeground) => Container(
+    final duration = MediaQuery.disableAnimationsOf(context) ? Duration.zero : const Duration(milliseconds: 150);
+    return PlayerLinkTag(name: playerName, managedDrag: managedDrag, previewActive: previewActive, previewTone: previewTone,
+      builder: (linkedBackground, linkedForeground) => AnimatedContainer(
+      duration: duration,
       padding: EdgeInsets.symmetric(horizontal: LayoutMetrics.screenW(context, 12), vertical: LayoutMetrics.screenH(context, 8)),
       decoration: BoxDecoration(
         color: linkedBackground ?? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
@@ -35,11 +45,16 @@ class PlayerTag extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Flexible(child: PlayerName(playerName, players: players, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(
-            color: linkedForeground ?? (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.headingColor),
-            fontWeight: FontWeight.w500,
-            fontSize: LayoutMetrics.font(context, 14)
-          ))),
+          Flexible(child: TweenAnimationBuilder<Color?>(
+            duration: duration,
+            tween: ColorTween(end: linkedForeground ??
+              (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.headingColor)),
+            builder: (context, color, _) => PlayerName(playerName, players: players, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(
+              color: color,
+              fontWeight: FontWeight.w500,
+              fontSize: LayoutMetrics.font(context, 14)
+            ))
+          )),
           if (remove != null) ...[
             SizedBox(width: LayoutMetrics.screenW(context, 8)),
             // Identificador estable para automatizar las capturas en debug.

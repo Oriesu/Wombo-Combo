@@ -9,9 +9,12 @@ import 'player_avatar_selector.dart';
 import 'player_provider.dart';
 
 class PlayerLinkTag extends StatelessWidget {
-  const PlayerLinkTag({super.key, required this.name, required this.builder});
+  const PlayerLinkTag({super.key, required this.name, required this.builder, this.managedDrag = false, this.previewActive = false, this.previewTone});
 
   final String name;
+  final bool managedDrag;
+  final bool previewActive;
+  final PlayerLinkTone? previewTone;
   final Widget Function(Color? background, Color? foreground) builder;
 
   static Color colorFor(Color background, PlayerLinkTone tone) {
@@ -28,7 +31,7 @@ class PlayerLinkTag extends StatelessWidget {
       final identity = roster?.identityOf(name);
       if (roster == null || identity == null) return builder(null, null);
       final canLink = AchievementService.instance.owns(RewardShop.links);
-      final tone = canLink ? roster.linkedToneOf(name) : null;
+      final tone = canLink ? (previewActive ? previewTone : roster.linkedToneOf(name)) : null;
       final base = AppEventPalette.customNormalActive ? AppEventPalette.normalColor : AppEventPalette.scaffoldColor(context);
       final background = tone == null ? null : colorFor(base, tone);
       final ink = background == null ? null : (background.computeLuminance() > 0.179 ? Colors.black : Colors.white);
@@ -39,7 +42,7 @@ class PlayerLinkTag extends StatelessWidget {
         onTap: () => showPlayerAvatarSelector(context, name: name, players: roster.players),
         child: tag
       );
-      if (!canLink) return tappableTag;
+      if (!canLink || managedDrag) return tappableTag;
       return DragTarget<Object>(
         key: ValueKey('link-player-$name'),
         onWillAcceptWithDetails: (details) => roster.canLink(details.data, identity),

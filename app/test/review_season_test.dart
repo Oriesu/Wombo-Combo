@@ -9,13 +9,13 @@ void main() {
   final controller = AppEventThemeController.instance;
   tearDown(() => controller.setReviewTheme(null));
 
-  test('review names are exact and latest remaining name wins', () {
-    expect(PlayersProvider.reviewThemeForPlayers(['TestingAndReview', 'xreview']), isNull);
-    expect(PlayersProvider.reviewThemeForPlayers(['XReview']), AppEventTheme.christmas);
-    expect(PlayersProvider.reviewThemeForPlayers(['XReview', 'EasterReview']), AppEventTheme.easter);
-    expect(PlayersProvider.reviewThemeForPlayers(['XReview', 'EasterReview', 'SpookyReview']), AppEventTheme.halloween);
-    expect(PlayersProvider.reviewThemeForPlayers(['XReview', 'EasterReview', 'Alice']), AppEventTheme.easter);
-    expect(PlayersProvider.reviewThemeForPlayers(['Alice']), isNull);
+  test('former seasonal review names do not override the calendar', () {
+    final actual = controller.seasonalTheme;
+    final players = PlayersProvider(initialPlayers: ['XReview', 'EasterReview', 'SpookyReview']);
+    expect(controller.seasonalTheme, actual);
+    players.removePlayer('SpookyReview');
+    expect(controller.seasonalTheme, actual);
+    players.dispose();
   });
 
   test('preview switches shop and achievement eligibility without moving the clock', () {

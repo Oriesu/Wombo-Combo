@@ -197,20 +197,14 @@ class WomboComboLogic extends ChangeNotifier {
       isRolling = false;
     }
 
+    final previousTurn = currentPlayerName;
+    final positions = {for (final (index, name) in _players.indexed) name: _playerPositions[index]};
     _players = List<String>.unmodifiable(newPlayers);
-    final positions = List<int>.from(_playerPositions);
-
-    if (positions.length < _players.length) {
-      positions.addAll(List<int>.filled(_players.length - positions.length, 1));
-    } else if (positions.length > _players.length) {
-      positions.removeRange(_players.length, positions.length);
-    }
-
-    _playerPositions = List<int>.unmodifiable(positions);
-
-    if (_players.isEmpty) {
-      currentPlayerIndex = 0;
-    } else if (currentPlayerIndex >= _players.length) {
+    _playerPositions = List<int>.unmodifiable(_players.map((name) => positions[name] ?? 1));
+    final turn = _players.indexOf(previousTurn);
+    if (turn >= 0) {
+      currentPlayerIndex = turn;
+    } else if (_players.isEmpty || currentPlayerIndex >= _players.length) {
       currentPlayerIndex = 0;
     }
 
