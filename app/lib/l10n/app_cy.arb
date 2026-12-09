@@ -1,0 +1,604 @@
+{
+  "@@locale": "cy",
+  "achievementDescription_christmas_list_switch": "Symuda chwaraewr rhwng rhestrau Siôn Corn o blant da a drwg dros y Nadolig.",
+  "achievementDescription_countdown_100": "Darganfyddwch 100 o anogwyr cyfrif i lawr.",
+  "achievementDescription_countdown_300": "Darganfyddwch 300 o anogwyr cyfrif i lawr.",
+  "achievementDescription_countdown_all": "Darganfyddwch bob anogwr cyfrif i lawr.",
+  "achievementDescription_daredevil_100": "Darganfod 100 dares.",
+  "achievementDescription_daredevil_all": "Darganfod pob meiddio.",
+  "achievementDescription_easter_eggs": "Darganfydda bob un o'r saith wy Pasg cudd.",
+  "achievementDescription_filthy_rich": "Medda 1,000 o bwyntiau ar yr un pryd.",
+  "achievementDescription_generic_321_played": "Chwarae 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Archwilia bob modd gêm.",
+  "achievementDescription_generic_impostor_played": "Chwaraea'r Ffugiwr unwaith.",
+  "achievementDescription_generic_most_likely_played": "Chwarae Mwyaf Tebygol.",
+  "achievementDescription_generic_never_played": "Chwarae Byth Dw i Erioed.",
+  "achievementDescription_generic_teams_played": "Heriau Tîm Chwarae.",
+  "achievementDescription_generic_terrible_played": "Chwarae Penderfyniadau Ofnadwy.",
+  "achievementDescription_generic_truth_dare_played": "Chwarae Gwir neu Dare.",
+  "achievementDescription_generic_versus_played": "Chwaraea Ornest unwaith.",
+  "achievementDescription_halloween_jokers": "Darganfydda bedwar jôcar Calan Gaeaf o'r ddau becyn cardiau.",
+  "achievementDescription_horse_race_four_suits": "Ennill gyda phob un o'r pedair siwt.",
+  "achievementDescription_horse_race_played": "Dechrau ras geffylau.",
+  "achievementDescription_impostor_100": "Darganfydda 100 o eiriau gwahanol y dinasyddion yn y Ffugiwr.",
+  "achievementDescription_impostor_all": "Darganfydda holl eiriau'r dinasyddion yn y Ffugiwr.",
+  "achievementDescription_impostor_role_master": "Yn Impostor, enilla fel sifiliad, twyllwr ac ymdreiddydd gyda’r un chwaraewr.",
+  "achievementDescription_minigame_explorer": "Chwaraea bob un o’r 13 gêm fach yn yr oriel gemau bach.",
+  "achievementDescription_most_likely_legend": "Darganfyddwch bob anogwr Mwyaf Tebygol.",
+  "achievementDescription_never_100": "Darganfyddwch 100 o anogwyr Nad ydw i Erioed.",
+  "achievementDescription_never_300": "Darganfyddwch 300 o anogwyr Nad ydw i Erioed.",
+  "achievementDescription_never_500": "Darganfyddwch 500 o anogwyr Nad ydw i Erioed.",
+  "achievementDescription_never_all": "Darganfyddwch bob anogwr Nad ydw i Erioed.",
+  "achievementDescription_roulette_master_of_gambling": "Enillwch bet roulette ar sero.",
+  "achievementDescription_roulette_place_your_bets": "Chwarae roulette unwaith.",
+  "achievementDescription_team_challenge_champion": "Darganfyddwch bob her tîm.",
+  "achievementDescription_terrible_decisions_expert": "Darganfyddwch bob penderfyniad ofnadwy.",
+  "achievementDescription_truth_seeker": "Darganfod pob gwirionedd.",
+  "achievementDescription_wombo_combo_bottoms_up": "Darganfyddwch bob anogwr yfed.",
+  "achievementDescription_wombo_combo_champion": "Gorffen gêm Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Darganfyddwch bob cwestiwn geek.",
+  "achievementDescription_wombo_combo_rulebook": "Darganfod pob rheol.",
+  "achievementEasterEgg": "Wy Pasg cudd",
+  "achievementsCount": "{completed} o {total} heb ei gloi",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Methu llwytho cynnydd.",
+  "achievementsLocked": "Wedi'i gloi",
+  "achievementsPlayUnavailable": "Nid yw Google Play Games ar gael. Gallwch weld eich cyflawniadau yma.",
+  "achievementsRefreshProgress": "Adnewyddu cynnydd",
+  "achievementsTitle": "Llwyddiannau",
+  "achievementsUnlocked": "Wedi'i ddatgloi",
+  "achievementTitle_christmas_list_switch": "Nadolig: O un rhestr i'r llall",
+  "achievementTitle_countdown_100": "3, 2, 1...!: dechreuwr",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Arbenigwr",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Chwedl",
+  "achievementTitle_daredevil_100": "Gwir neu her: mentrwr",
+  "achievementTitle_daredevil_all": "Gwir neu her: mentrwr II",
+  "achievementTitle_easter_eggs": "Pasg: Heliwr wyau",
+  "achievementTitle_filthy_rich": "Cyfoethog dros ben",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Dechreuwyd Cyfri",
+  "achievementTitle_generic_all_played": "Archwiliwr Modd Parti",
+  "achievementTitle_generic_impostor_played": "Y Ffugiwr: Dan amheuaeth",
+  "achievementTitle_generic_most_likely_played": "Mwyaf Tebygol: Dewis Cyntaf",
+  "achievementTitle_generic_never_played": "Erioed Dwi Erioed: Rownd Gyntaf",
+  "achievementTitle_generic_teams_played": "Heriau Tîm: Chwaraewr Tîm",
+  "achievementTitle_generic_terrible_played": "Penderfyniadau Ofnadwy: Dewis Anodd",
+  "achievementTitle_generic_truth_dare_played": "Gwir neu Feiddio: Eich Symudiad",
+  "achievementTitle_generic_versus_played": "Gornest: Y ornest gyntaf",
+  "achievementTitle_halloween_jokers": "Pedwar jôcar yr Apocalyps",
+  "achievementTitle_horse_race_four_suits": "Ras Geffylau: Pedair Siwt",
+  "achievementTitle_horse_race_played": "Ras Geffylau: Start Line",
+  "achievementTitle_impostor_100": "Y Ffugiwr: Meistr twyll",
+  "achievementTitle_impostor_all": "Y Ffugiwr: Chwedl",
+  "achievementTitle_impostor_role_master": "Meistr pob rôl",
+  "achievementTitle_minigame_explorer": "Archwiliwr y gemau bach",
+  "achievementTitle_most_likely_legend": "Chwedl Mwyaf Tebygol",
+  "achievementTitle_never_100": "Erioed Dwi Erioed: dechreuwr",
+  "achievementTitle_never_300": "Erioed Dwi Erioed: Rheolaidd",
+  "achievementTitle_never_500": "Erioed Dwi Erioed: Arbenigwr",
+  "achievementTitle_never_all": "Nac ydw i Erioed: Chwedl",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Meistr Hapchwarae",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Rhowch Eich Betiau",
+  "achievementTitle_team_challenge_champion": "Hyrwyddwr Her Tîm",
+  "achievementTitle_terrible_decisions_expert": "Arbenigwr Penderfyniadau Ofnadwy",
+  "achievementTitle_truth_seeker": "Gwirionedd neu Feiddi: Chwiliwr Gwirionedd",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Gwaelodion i Fyny",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Pencampwr",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Llyfr Rheolau",
+  "add": "Ychwanegu",
+  "addNamesHint": "Ychwanegu enwau",
+  "addNamesUnlockModes": "Ychwanegwch chwaraewyr i ddatgloi mwy o foddau, heriau a chwestiynau",
+  "adultWarning": "Mae’r ap hwn yn cynnwys themâu i oedolion a chyfeiriadau at alcohol. Ar gyfer oedolion yn unig y mae",
+  "appearanceApply": "Cymhwyso",
+  "appearanceBlue": "Glas",
+  "appearanceButton": "Botwm {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Modd tywyll",
+  "appearanceEventInterface": "Rhyngwyneb digwyddiadau",
+  "appearanceGreen": "Gwyrdd",
+  "appearanceInvalidColor": "Ni chaniateir gwyn na du.",
+  "appearanceLightColor": "Lliw’r rhyngwyneb golau",
+  "appearanceNormalOnly": "Mae’n berthnasol i’r rhyngwyneb arferol; mae digwyddiadau’n cadw eu lliwiau.",
+  "appearanceRed": "Coch",
+  "appearanceTitle": "Gwedd",
+  "appStartupFailed": "Methu cychwyn Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Yn ôl",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Betiwch ar y ceffyl rydych chi’n meddwl fydd yn ennill",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Tîm glas",
+  "boardModeNormal": "Arferol",
+  "boardModeWithAlcohol": "Gydag alcohol",
+  "bugReportAdditionalInfoHint": "Beth ddigwyddodd? Beth oeddech chi'n disgwyl i ddigwydd?",
+  "bugReportAdditionalInfoLabel": "Gwybodaeth ychwanegol",
+  "bugReportCategoryFunctionality": "Ymarferoldeb",
+  "bugReportCategoryOther": "Arall",
+  "bugReportCategoryTranslation": "Cyfieithiad",
+  "bugReportDiagnosticsNote": "Mae data technegol o'r sgrin gyfredol yn cael ei gynnwys yn awtomatig. Nid yw enwau chwaraewyr wedi'u cynnwys.",
+  "bugReportSend": "Anfon adroddiad",
+  "bugReportSendFailed": "Methu anfon yr adroddiad",
+  "bugReportSendFailedCopied": "Methu anfon. Cafodd yr adroddiad ei gopïo i'r clipfwrdd.",
+  "bugReportSending": "Wrthi'n anfon…",
+  "bugReportSent": "Adroddiad wedi'i anfon yn llwyddiannus",
+  "bugReportTitle": "Rhoi gwybod am gamgymeriad",
+  "bugReportTypeLabel": "Math o wall",
+  "cellChallengeTitle": "Her",
+  "cellGeekQuestionTitle": "Cwestiwn geek",
+  "cellLabel": "Sgwâr:",
+  "cellNumber": "Sgwâr {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Rheol",
+  "changesSavedAutomatically": "Caiff newidiadau eu cadw’n awtomatig",
+  "cheers": "Iechyd da 🍻",
+  "choose": "Dewiswch:",
+  "christmasGoodTeam": "Plant da",
+  "christmasNaughtyTeam": "Plant drwg",
+  "communistRoundContent": "ROWND GOMIWNYDDOL ☭: os oes rhaid i un chwaraewr yfed, mae pawb yn yfed",
+  "communistRoundTitle": "ROWND GOMIWNYDDOL!",
+  "congratulations": "Llongyfarchiadau!",
+  "continueButton": "Parhau",
+  "currentPlayers": "Chwaraewyr presennol ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "HER",
+  "deck": "Pecyn",
+  "deckCards": "{count, plural, =0{0 cerdyn} =1{1 cerdyn} other{{count} cerdyn}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Cardiau wedi’u taflu",
+  "drawCard": "Tynnu cerdyn",
+  "drinkActionTitle": "Yfwch lan!",
+  "drinkForEachMissing": "Yfwch am bob un rydych chi’n ei fethu",
+  "drinkingRules": "Rheolau yfed",
+  "drinksHidalgos": "{count, plural, =1{YFWCH 1 GWYDRAID} other{YFWCH {count} GWYDRAID}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{YFWCH 1 LLYMAID} other{YFWCH {count} LLYMAID}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Yfwch!",
+  "duplicateName": "Mae’r enw hwn eisoes yn bodoli",
+  "empty": "Gwag",
+  "enterName": "Rhowch enw",
+  "everyoneDrinks": "Mae pawb yn yfed!",
+  "everyoneFinishesDrink": "Mae pawb yn gorffen eu diod!",
+  "everyoneWins": "Mae pawb yn ennill!",
+  "firstPlayer": "Chwaraewr cyntaf",
+  "fortuneWheel": "Olwyn Ffortiwn",
+  "frikiQuestionPenalty": "Mae pwy bynnag na all feddwl am ateb neu sy’n ailadrodd un yn gorffen ei ddiod.",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Gwall: Bwrdd heb ei ffurfweddu",
+  "gameDrinkRoulette": "Roulette yfed",
+  "gameHorseRace": "Ras geffylau",
+  "gameImpostor": "Impostor",
+  "gameMostLikely": "Pwy sydd fwyaf tebygol o...?",
+  "gameTerribleDecisions": "Penderfyniadau ofnadwy",
+  "gameTruthDare": "Gwir neu her",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Dw i erioed wedi...",
+  "hidalgoCount": "{count, plural, =1{1 gwydraid} other{{count} gwydraid}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Agorwch yr ap unwaith i actifadu’r teclyn",
+  "horseRaceProgressA11y": "{suit}: cam {position} o {total}",
+  "impostorTextAllImpostorsFound": "Daethpwyd o hyd i bob impostors!",
+  "impostorTextAtLeastThree": "Mae angen o leiaf 3 chwaraewr.",
+  "impostorTextBeginDiscussion": "Dechrau trafodaeth",
+  "impostorTextChooseElimination": "Dewiswch pwy i'w ddileu. Ni allwch bleidleisio drosoch eich hun.",
+  "impostorTextConfirmVote": "Cadarnhau pleidlais",
+  "impostorTextDescribeWords": "Disgrifiwch y geiriau heb eu dweud yn uniongyrchol. Darganfyddwch pwy sy'n smalio.",
+  "impostorTextEliminatedPlayer": "Chwaraewr wedi'i ddileu",
+  "impostorTextEveryonesRoles": "Rolau pawb",
+  "impostorTextFinishRevealRoles": "Gorffen a datgelu rolau",
+  "impostorTextFirstToSpeak": "Cyntaf i siarad",
+  "impostorTextGameOver": "Gêm drosodd",
+  "impostorTextHideCard": "Cuddio cerdyn",
+  "impostorTextImpostor": "Impostor",
+  "impostorTextImpostorCard": "Ti yw'r impostor. Paid â datgelu pwy wyt ti!",
+  "impostorTextImpostorCounter": "Impostors (dim gair)",
+  "impostorTextImpostorsWin": "Mae mewnforwyr yn gyfartal neu'n fwy na'r chwaraewyr sy'n weddill.",
+  "impostorTextKeyWords": "Geiriau allweddol",
+  "impostorTextKeyWordsInfo": "Uchafswm un gair allweddol ar gyfer pob dau sifiliaid arferol (hyd at dri). Mae geiriau'n cael eu dosbarthu: mae pob chwaraewr yn derbyn un cerdyn yn unig.",
+  "impostorTextManualVotingInfo": "Penderfynwch sut i bleidleisio eich hunain. Ni fydd yr ap yn casglu'r pleidleisiau hynny.",
+  "impostorTextMultipleRounds": "Rowndiau pleidleisio lluosog",
+  "impostorTextMultipleRoundsInfo": "Ailadroddwch nes y deuir o hyd i'r holl droswyr neu eu bod yn gyfartal â nifer y chwaraewyr eraill sy'n weddill.",
+  "impostorTextNewGame": "Gêm newydd",
+  "impostorTextNextPlayer": "Chwaraewr nesaf",
+  "impostorTextNextRound": "Rownd nesaf",
+  "impostorTextPassTo": "Pasiwch i",
+  "impostorTextPassVoter": "Pasiwch y ddyfais i'r pleidleisiwr. Ni ddylai neb arall weld y dewis.",
+  "impostorTextPlayerCount": "{count} o chwaraewyr",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Rheolaidd",
+  "impostorTextRevealCard": "Datgelu cerdyn",
+  "impostorTextRoleLimits": "Mewnfudwyr: ychydig yn llai na hanner. Cyfuno mewnboswyr a chudd: hanner y chwaraewyr ar y mwyaf.",
+  "impostorTextRoleValue": "Rôl: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Rownd {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Eich cerdyn cyfrinachol",
+  "impostorTextSecretVoting": "Pleidleisio cyfrinachol",
+  "impostorTextSecretVotingInfo": "Mae pob chwaraewr yn pleidleisio'n breifat.",
+  "impostorTextSeeFinalResult": "Gweler y canlyniad terfynol",
+  "impostorTextSetUpGame": "Gosod gêm",
+  "impostorTextShowCandidates": "Dangos ymgeiswyr",
+  "impostorTextStartError": "Methu dechrau'r gêm. Gwiriwch y gosodiadau.",
+  "impostorTextStartGame": "Dechrau gêm",
+  "impostorTextStartSecretVoting": "Dechrau pleidleisio cyfrinachol",
+  "impostorTextTimeToGiveClues": "Amser i roi cliwiau!",
+  "impostorTextUndercover": "Cudd",
+  "impostorTextUndercoverCounter": "cudd (gair tebyg)",
+  "impostorTextUndercoverInfo": "Mae'r chwaraewr cudd yn gweld gair gwahanol ac nid yw'n gwybod ei rôl.",
+  "impostorTextVoteAgain": "Pleidleisiwch eto",
+  "impostorTextVotesCount": "{count} o bleidleisiau",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Mae'r pleidleisio wedi'i gwblhau.",
+  "impostorTextVotingResults": "Canlyniadau pleidleisio",
+  "impostorTextVotingTie": "Clymu: does neb yn cael ei ddileu.",
+  "lastPlayer": "Chwaraewr olaf",
+  "losingTeamDrinks": "Mae’r tîm sy’n colli yn yfed",
+  "managePlayers": "Rheoli chwaraewyr",
+  "managePlayersButton": "Rheoli chwaraewyr",
+  "manageTeam": "Rheoli tîm",
+  "mostLikelyUpper": "PWY SYDD FWYAF TEBYGOL O...?",
+  "myBets": "Fy metiau:",
+  "nameTooLong": "Ni all yr enw fod yn hwy na 15 nod",
+  "next": "Nesaf",
+  "nextChallenge": "Her nesaf",
+  "nextPlayer": "Chwaraewr nesaf",
+  "noBetsYet": "Dim betiau eto",
+  "noChanges": "DIM NEWIDIADAU",
+  "placeYourBets": "Rhowch eich betiau!",
+  "playAgain": "Chwarae eto",
+  "playerNameHint": "Enw’r chwaraewr",
+  "playersLabel": "Chwaraewyr:",
+  "playersReady": "{count, plural, =1{1 chwaraewr yn barod} other{{count} chwaraewr yn barod}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "Mae {player} wedi ennill y gêm",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Mae pawb yn ateb; mae’r lleiafrif yn yfed",
+  "preferenceTitle": "Beth fyddai’n well gennych?",
+  "previous": "Blaenorol",
+  "privacyOptionsTooltip": "Opsiynau preifatrwydd",
+  "raceAboutToStart": "Mae’r ras ar fin dechrau!",
+  "redTeam": "Tîm coch",
+  "rewardShop_balance": "Balans",
+  "rewardShop_billiards": "Pêl biliards",
+  "rewardShop_bowling": "Pin bowlio",
+  "rewardShop_bunny": "Cwningen y Pasg",
+  "rewardShop_buy": "Prynu",
+  "rewardShop_can": "Can diod befriog",
+  "rewardShop_controller": "Rheolydd gêm",
+  "rewardShop_dart": "Dart",
+  "rewardShop_disco": "Pêl ddisgo",
+  "rewardShop_fortuneWheel": "Olwyn ffortiwn",
+  "rewardShop_gift": "Siôn Corn",
+  "rewardShop_glass": "Gwydr gwag",
+  "rewardShop_heel": "Esgid sawdl uchel",
+  "rewardShop_horse": "Ceffyl",
+  "rewardShop_ice": "Ciwb iâ",
+  "rewardShop_images": "Eiconau chwaraewyr",
+  "rewardShop_impostor": "Twyllwr",
+  "rewardShop_joker": "Jocer",
+  "rewardShop_linkedPlayers": "Cysylltu chwaraewyr",
+  "rewardShop_manualIcons": "Dewis eiconau chwaraewyr",
+  "rewardShop_nextRefresh": "Yn adnewyddu ymhen {time}",
+  "rewardShop_phone": "Ffôn",
+  "rewardShop_pumpkin": "Pwmpen",
+  "rewardShop_soda": "Potel diod befriog",
+  "rewardShop_title": "Siop wobrau",
+  "rouletteBlack": "Du",
+  "rouletteBlackUpper": "DU",
+  "rouletteColorResult": "Lliw: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Colofn 1",
+  "rouletteColumnThree": "Colofn 3",
+  "rouletteColumnTwo": "Colofn 2",
+  "rouletteEven": "Eilrif",
+  "rouletteEvenUpper": "EILRIF",
+  "rouletteFirstDozen": "Dwsin 1af",
+  "rouletteGreen": "Gwyrdd",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Odrif",
+  "rouletteOddUpper": "ODRIF",
+  "roulettePayoutTwoToOne": "2 i 1",
+  "rouletteRed": "Coch",
+  "rouletteRedUpper": "COCH",
+  "rouletteResult": "Canlyniad y roulette",
+  "rouletteSecondDozen": "2il ddwsin",
+  "rouletteThirdDozen": "3ydd dwsin",
+  "secondsRemaining": "eiliad ar ôl",
+  "selectedPlayerDrinks": "Mae’r chwaraewr a ddewiswyd yn yfed",
+  "sipCount": "{count, plural, =1{1 llymaid} other{{count} llymaid}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Hepgor yr amserydd",
+  "spinRoulette": "Troelli’r roulette",
+  "startRace": "Dechrau’r ras",
+  "startTimer": "Dechrau’r amserydd",
+  "suitBastos": "Clybiau",
+  "suitCopas": "Cwpanau",
+  "suitEspadas": "Cleddyfau",
+  "suitOros": "Darnau arian",
+  "supportLicenses": "Ynglŷn â Wombo Combo",
+  "supportOnlineProjects": "Gallwch chi fy helpu i gadw fy mhrosiectau ar-lein!",
+  "supportOpenLinkFailed": "Methu agor y ddolen.",
+  "supportOtherProjects": "Prosiectau eraill",
+  "supportProjectTooltip": "Cefnogwch y prosiect",
+  "tapAnywhereToContinue": "Tapiwch unrhyw le i barhau",
+  "tapDiceToRoll": "Tapiwch y dis\ni rolio",
+  "tapToSkip": "Tapiwch i hepgor",
+  "teams": "Timau",
+  "thanksForPlaying": "Diolch am chwarae Wombo Combo!",
+  "thoseWhoDidDrink": "Mae’r rhai SYDD wedi’i wneud yn yfed! 🍻",
+  "timeUp": "Mae’r amser ar ben!",
+  "truthTitle": "Gwir",
+  "truthUpper": "GWIR",
+  "turnOf": "Tro:",
+  "versusTextArmWrestle": "Ymgodymu braich",
+  "versusTextArmWrestleInfo": "Rhowch eich penelinoedd ar fwrdd sefydlog, claspiwch eich dwylo a cheisiwch ostwng llaw'r chwaraewr arall. Stopiwch ar unwaith os yw'n brifo.",
+  "versusTextBetPrompt": "Pwy ydych chi'n meddwl fydd yn ennill? Rhowch eich betiau!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Cymryd cerdyn",
+  "versusTextBlackjackInfo": "Mae pob chwaraewr yn cael dau gerdyn. Cymerwch ragor neu stopiwch. Y cyfanswm uchaf heb fynd dros 21 sy'n ennill.",
+  "versusTextBlackjackStand": "Stopio",
+  "versusTextBoardMatch": "Mae ---- a ---- yn cystadlu yn ****",
+  "versusTextCard": "Cerdyn",
+  "versusTextCardMatch": "Cardiau paru",
+  "versusTextCardMatchCorrect": "Cywir! +1",
+  "versusTextCardMatchFalse": "Anghywir! -1",
+  "versusTextCardMatchInfo": "Gwyliwch y ddau gerdyn am 20 eiliad. Pan fydd y ddau yn dangos yr un gwerth, tapiwch eich botwm cyn y chwaraewr arall. Mae tap cyntaf cywir yn ennill 1 pwynt; mae tapio pan fo gwerthoedd yn wahanol yn costio 1 pwynt. Y sgôr uchaf sy'n ennill.",
+  "versusTextCardMatchRound": "Pâr",
+  "versusTextCardMatchTap": "CYFATEB!",
+  "versusTextCardRank": "rheng",
+  "versusTextCell": "Sgwâr",
+  "versusTextClockPass": "Pasiwch y ffôn i",
+  "versusTextClockRunning": "Mae'r amser wedi'i guddio. Stopiwch mor agos â phosibl at bum eiliad.",
+  "versusTextClockStart": "Amserydd cychwyn",
+  "versusTextClockStop": "AROS!",
+  "versusTextClockTarget": "Targed: 5.000 s",
+  "versusTextClose": "Cau",
+  "versusTextClover": "meillion",
+  "versusTextCoin": "darn arian",
+  "versusTextCrown": "goron",
+  "versusTextDanceDuel": "Brwydr dawns",
+  "versusTextDanceDuelInfo": "Mae'r ddau yn dawnsio am 20 eiliad i gân neu rythm a ddewiswyd gan y grŵp. Mae pawb arall yn dewis yr enillydd.",
+  "versusTextDiamond": "diemwnt",
+  "versusTextDiceDuel": "Gornest dis",
+  "versusTextDiceDuelInfo": "Mae pob chwaraewr yn taflu un dis. Y rhif uchaf sy'n ennill; os ydynt yn gyfartal, mae'n gyfartal.",
+  "versusTextDiceRoll": "Taflu'r dis",
+  "versusTextDraw": "Tynnwch lun!",
+  "versusTextEmptyCell": "gwag",
+  "versusTextFaceDown": "wyneb i lawr",
+  "versusTextFashionShow": "Duel catwalk",
+  "versusTextFashionShowInfo": "Cymerwch eich tro i gerdded eich rhedfa fwyaf gwreiddiol. Mae gan bob un ohonoch hyd at 20 eiliad. Mae'r grŵp yn pleidleisio dros y catwalk gorau.",
+  "versusTextFlexibilityDuel": "Duel hyblygrwydd",
+  "versusTextFlexibilityDuelInfo": "Sefwch gyda'ch pengliniau syth a cheisiwch gyffwrdd â bysedd eich traed. Mae'r chwaraewr sy'n ymestyn ymhellach heb blygu ei ben-glin yn ennill. Peidiwch â gorfodi'r ymestyn.",
+  "versusTextFloorRaceDuel": "Ras llawr",
+  "versusTextFloorRaceDuelInfo": "Ar lawr clir, diogel, mae'r ddau yn gorwedd gyda'i gilydd gyda'i gilydd a breichiau ochr yn ochr â'r corff. Rasio i linell derfyn y cytunwyd arni gerllaw heb sefyll. Stopiwch os yw'n anghyfforddus.",
+  "versusTextHeart": "calon",
+  "versusTextHigher": "Uwch",
+  "versusTextHigherContinue": "Cerdyn nesaf",
+  "versusTextHigherCorrect": "Cywir!",
+  "versusTextHigherLower": "Uwch neu is",
+  "versusTextHigherLowerInfo": "Cymerwch eich tro gyda'r ffôn. Mae pob chwaraewr yn rhagweld a fydd y cerdyn nesaf yn uwch neu'n is, bum gwaith. Ace sydd uchaf; y rhagfynegiadau mwyaf cywir sy'n ennill.",
+  "versusTextHigherPass": "Pasiwch y ffôn i",
+  "versusTextHigherProgress": "Rhagfynegiad",
+  "versusTextHigherReady": "Dangoswch fy ngherdyn",
+  "versusTextHigherWrong": "Ddim yn hollol!",
+  "versusTextHighFive": "Duel atgyrch",
+  "versusTextHighFiveInfo": "Daliwch eich dwylo allan. Ceisiwch dapio llaw'r chwaraewr arall cyn ei dynnu i ffwrdd. Newid rolau ar ôl pob ymgais.",
+  "versusTextJokeDuel": "Duel jôc drwg",
+  "versusTextJokeDuelInfo": "Cymerwch eich tro yn dweud jôcs gwirion heb chwerthin. Mae'r chwaraewr cyntaf i chwerthin yn colli. Os nad yw’r naill na’r llall yn chwerthin, y grŵp sy’n dewis y mwyaf doniol.",
+  "versusTextLightFalseStart": "Dechrau ffug",
+  "versusTextLightFinished": "Wedi gorffen",
+  "versusTextLightNoReaction": "Dim adwaith",
+  "versusTextLightNow": "EWCH!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightWait": "AROS",
+  "versusTextLower": "Is",
+  "versusTextMatched": "cyfateb",
+  "versusTextMemory": "Cof",
+  "versusTextMemoryInfo": "Dod o hyd i barau sy'n cyfateb. Mae gêm yn rhoi tro arall i chi.",
+  "versusTextObjectFlirtDuel": "Gornest swyn gwrthrych",
+  "versusTextObjectFlirtDuelInfo": "Mae pob chwaraewr yn canmol gwrthrych difywyd, fel lamp neu glustog, yn chwareus, yn greadigol. Mae'r grŵp yn pleidleisio am y perfformiad mwyaf doniol.",
+  "versusTextOddsEvens": "Ods neu eilrifau",
+  "versusTextOddsEvensInfo": "Dewiswch odrif neu eilrif, yna mae pob un yn dangos 0 i 5 bys ar yr un pryd. Ychwanegwch nhw i ddod o hyd i'r enillydd.",
+  "versusTextParanormalStoryDuel": "Straeon paranormal",
+  "versusTextParanormalStoryDuelInfo": "Mae pob chwaraewr yn rhannu ei stori ryfedd neu baranormal rhyfeddaf. Mae'r grŵp yn pleidleisio am y stori fwyaf trawiadol.",
+  "versusTextPerfectTimer": "Stopwats perffaith",
+  "versusTextPerfectTimerInfo": "Mae pob chwaraewr yn gyfrinachol yn ceisio atal amserydd ar union 5.000 eiliad. Pasiwch y ffôn rhwng troadau. Yr agosaf sy'n ennill.",
+  "versusTextPoker": "Poker Tynnu 5-Cerdyn",
+  "versusTextPokerDraw": "Cadarnhau llaw",
+  "versusTextPokerIntro": "Mae pob chwaraewr yn cael pum cerdyn a gall gymryd lle hyd at dri. Y llaw orau sy'n ennill. Pasiwch y ffôn rhwng troadau.",
+  "versusTextPokerPass": "Pasiwch y ffôn i'r chwaraewr a enwir. Dim ond nhw ddylai ddatgelu eu llaw.",
+  "versusTextPokerReveal": "Datgelwch fy nghardiau",
+  "versusTextPokerSelection": "Dewiswch hyd at dri cherdyn i'w newid, neu cadwch y pump.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Portread Pong. Sleidiwch y padl uchaf neu waelod yn llorweddol.",
+  "versusTextPongInfo": "Mae pob chwaraewr yn rheoli'r padl ar ddiwedd y ffôn. Y cyntaf i 3 phwynt sy'n ennill.",
+  "versusTextPrecision": "Manwl",
+  "versusTextPrecisionAttempt": "Ymgais",
+  "versusTextPrecisionInfo": "Mae'r ddau chwaraewr yn atal eu marciwr symud eu hunain mor agos at y canol â phosib. Mae gennych 3 ymgais yr un a chyfanswm o 15 eiliad. Mae pob ymgais yn ennill hyd at 100 pwynt; y cyfanswm uchaf sy'n ennill.",
+  "versusTextPrecisionLast": "Ymgais olaf",
+  "versusTextPrecisionPoints": "pwyntiau",
+  "versusTextPrecisionStop": "AROS!",
+  "versusTextPrecisionTarget": "Stopiwch y marciwr symud yn y canol",
+  "versusTextPushUpDuel": "Duel gwthio i fyny",
+  "versusTextPushUpDuelInfo": "Mae'r ddau yn gwneud cymaint o push-ups rheoledig â phosibl mewn 20 eiliad. Cyfrwch ailadroddiadau sydd wedi'u cwblhau'n gywir yn unig; y nifer uwch sy'n ennill. Stopiwch os ydych chi'n teimlo poen.",
+  "versusTextRockPaper": "Roc, papur, siswrn",
+  "versusTextRockPaperInfo": "Ar dri, mae'r ddau yn dangos roc, papur neu siswrn. Gorau o dair buddugoliaeth.",
+  "versusTextSpade": "rhaw",
+  "versusTextSquatDuel": "Cyrcyda duel",
+  "versusTextSquatDuelInfo": "Mae'r ddau yn gwneud cymaint o sgwatiau rheoledig â phosibl mewn 20 eiliad. Cyfrwch sgwatiau sydd wedi'u cwblhau'n gywir yn unig; y nifer uwch sy'n ennill. Stopiwch os ydych chi'n teimlo poen.",
+  "versusTextStaring": "Cystadleuaeth serennu",
+  "versusTextStaringInfo": "Edrychwch ar eich gilydd yn y llygaid. Mae'r cyntaf i blincio neu chwerthin yn colli.",
+  "versusTextStart": "Cychwyn",
+  "versusTextTap": "TAP!",
+  "versusTextTapRace": "Tap sbrint",
+  "versusTextTapRaceInfo": "Mae'r ddau chwaraewr yn tapio eu botwm eu hunain mor gyflym â phosib am 10 eiliad. Y sgôr uchaf sy'n ennill.",
+  "versusTextThumbWar": "Rhyfel bawd",
+  "versusTextThumbWarInfo": "Clowch eich dwylo a cheisiwch binio bawd y chwaraewr arall am dair eiliad.",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextTicTacToeInfo": "Cymerwch eich tro. Gwnewch linell o dri i ennill.",
+  "versusTextTrafficLight": "Golau traffig",
+  "versusTextTrafficLightInfo": "Arhoswch am wyrdd, yna tapiwch eich botwm eich hun. Mae tap tra coch yn ddechrau ffug ac yn colli. Yr adwaith cyflymaf sy'n ennill.",
+  "versusTextTurn": "Trowch:",
+  "versusTextTwerkDuel": "gornest Twerk",
+  "versusTextTwerkDuelInfo": "Mae'r ddau chwaraewr yn perfformio dawns twerk byr. Mae'r grŵp yn pleidleisio am y perfformiad mwyaf gwreiddiol; mae ymuno yn ddewisol.",
+  "versusTextVersus": "Yn erbyn",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Eisiau",
+  "versusTextWantedFind": "Darganfod",
+  "versusTextWantedInfo": "Dewch o hyd i'r 3 eicon cyfatebol ymhlith 35 o ddelweddau symudol yn eich maes eich hun. Yn gyntaf i ddarganfod pob un o'r 3 buddugoliaeth. Ar ôl 20 eiliad, y sgôr uwch sy'n ennill; mae sgorau cyfartal yn gêm gyfartal.",
+  "versusTextWins": "yn ennill!",
+  "volumeTooltip": "Cyfrol",
+  "wait": "Arhoswch...",
+  "webLoadGamesFailed": "Methu llwytho gemau. Gwiriwch eich cysylltiad.",
+  "whatDoYouPreferUpper": "BETH FYDDAI’N WELL GENNYCH?",
+  "winsHidalgosToDistribute": "{count, plural, =1{ENNILL 1 GWYDRAID I’W ROI} other{ENNILL {count} GWYDRAID I’W RHOI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ENNILL 1 LLYMAID I’W ROI} other{ENNILL {count} LLYMAID I’W RHOI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "DW I ERIOED WEDI..."
+}

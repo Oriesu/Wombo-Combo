@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <capability android:name="actions.intent.OPEN_APP_FEATURE">
+        <intent
+            android:targetPackage="com.javiersanchez.wombo_combo"
+            android:targetClass="com.javiersanchez.wombo_combo.MainActivity">
+            <parameter
+                android:name="feature"
+                android:key="featureParam" />
+        </intent>
+        <intent
+            android:targetPackage="com.javiersanchez.wombo_combo"
+            android:targetClass="com.javiersanchez.wombo_combo.MainActivity" />
+    </capability>
+
+    <shortcut
+        android:shortcutId="yo_nunca"
+        android:shortcutShortLabel="@string/game_yo_nunca">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/app_action_yo_nunca_names" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="most_likely"
+        android:shortcutShortLabel="@string/game_most_likely">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/app_action_most_likely_names" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="terrible_decisions"
+        android:shortcutShortLabel="@string/game_terrible_decisions">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/app_action_terrible_decisions_names" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="truth_or_dare"
+        android:shortcutShortLabel="@string/game_truth_dare">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/app_action_truth_or_dare_names" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="one_two_three"
+        android:shortcutShortLabel="@string/game321_drink">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/app_action_one_two_three_names" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="drink_roulette"
+        android:shortcutShortLabel="@string/game_drink_roulette">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/app_action_drink_roulette_names" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="horse_race"
+        android:shortcutShortLabel="@string/game_horse_race">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/app_action_horse_race_names" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="teams"
+        android:shortcutShortLabel="@string/teams">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/app_action_teams_names" />
+        </capability-binding>
+    </shortcut>
+
+    <capability
+        android:name="custom.actions.intent.GET_YO_NUNCA_PROMPT"
+        app:queryPatterns="@array/app_action_get_yo_nunca_queries">
+        <app-widget
+            android:identifier="GET_YO_NUNCA_PROMPT_WIDGET"
+            android:targetClass="com.javiersanchez.wombo_combo.widgets.YoNuncaWidgetProvider"
+            android:targetPackage="com.javiersanchez.wombo_combo">
+            <extra android:name="hasTts" android:value="true" />
+        </app-widget>
+    </capability>
+
+    <capability
+        android:name="custom.actions.intent.GET_MOST_LIKELY_PROMPT"
+        app:queryPatterns="@array/app_action_get_most_likely_queries">
+        <app-widget
+            android:identifier="GET_MOST_LIKELY_PROMPT_WIDGET"
+            android:targetClass="com.javiersanchez.wombo_combo.widgets.QuienMasProbableWidgetProvider"
+            android:targetPackage="com.javiersanchez.wombo_combo">
+            <extra android:name="hasTts" android:value="true" />
+        </app-widget>
+    </capability>
+
+    <capability
+        android:name="custom.actions.intent.GET_TERRIBLE_DECISION_PROMPT"
+        app:queryPatterns="@array/app_action_get_terrible_decision_queries">
+        <app-widget
+            android:identifier="GET_TERRIBLE_DECISION_PROMPT_WIDGET"
+            android:targetClass="com.javiersanchez.wombo_combo.widgets.TerriblesDecisionesWidgetProvider"
+            android:targetPackage="com.javiersanchez.wombo_combo">
+            <extra android:name="hasTts" android:value="true" />
+        </app-widget>
+    </capability>
+
+    <capability
+        android:name="custom.actions.intent.GET_TRUTH_PROMPT"
+        app:queryPatterns="@array/app_action_get_truth_queries">
+        <app-widget
+            android:identifier="GET_TRUTH_PROMPT_WIDGET"
+            android:targetClass="com.javiersanchez.wombo_combo.widgets.TruthDareWidgetProvider"
+            android:targetPackage="com.javiersanchez.wombo_combo">
+            <extra android:name="hasTts" android:value="true" />
+        </app-widget>
+    </capability>
+
+    <capability
+        android:name="custom.actions.intent.GET_DARE_PROMPT"
+        app:queryPatterns="@array/app_action_get_dare_queries">
+        <app-widget
+            android:identifier="GET_DARE_PROMPT_WIDGET"
+            android:targetClass="com.javiersanchez.wombo_combo.widgets.TruthDareWidgetProvider"
+            android:targetPackage="com.javiersanchez.wombo_combo">
+            <extra android:name="hasTts" android:value="true" />
+        </app-widget>
+    </capability>
+
+    <capability
+        android:name="custom.actions.intent.GET_ONE_TWO_THREE_PROMPT"
+        app:queryPatterns="@array/app_action_get_one_two_three_queries">
+        <app-widget
+            android:identifier="GET_ONE_TWO_THREE_PROMPT_WIDGET"
+            android:targetClass="com.javiersanchez.wombo_combo.widgets.OneTwoThreeWidgetProvider"
+            android:targetPackage="com.javiersanchez.wombo_combo">
+            <extra android:name="hasTts" android:value="true" />
+        </app-widget>
+    </capability>
+</shortcuts>

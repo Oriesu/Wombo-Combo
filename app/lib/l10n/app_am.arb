@@ -1,0 +1,604 @@
+{
+  "@@locale": "am",
+  "achievementDescription_christmas_list_switch": "በገና ወቅት ተጫዋችን በሳንታ ታዛዥና ተንኮለኛ ልጆች ዝርዝሮች መካከል አዛውር።",
+  "achievementDescription_countdown_100": "100 ቆጠራ ጥያቄዎችን ያግኙ።",
+  "achievementDescription_countdown_300": "300 ቆጠራ ጥያቄዎችን ያግኙ።",
+  "achievementDescription_countdown_all": "እያንዳንዱን የመቁጠር ጥያቄን ያግኙ።",
+  "achievementDescription_daredevil_100": "100 ድፍረቶችን ያግኙ።",
+  "achievementDescription_daredevil_all": "እያንዳንዱን ድፍረት ያግኙ።",
+  "achievementDescription_easter_eggs": "ሰባቱን የተደበቁ የፋሲካ እንቁላሎች አግኝ።",
+  "achievementDescription_filthy_rich": "በአንድ ጊዜ 1,000 ነጥቦች ይኑሩዎት።",
+  "achievementDescription_generic_321_played": "ተጫወት 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "ሁሉንም የጨዋታ ሁነታዎች ይሞክሩ።",
+  "achievementDescription_generic_impostor_played": "አስመሳይን አንድ ጊዜ ተጫወት።",
+  "achievementDescription_generic_most_likely_played": "በጣም የሚቻለውን ያጫውቱ።",
+  "achievementDescription_generic_never_played": "በጭራሽ አጫውት.",
+  "achievementDescription_generic_teams_played": "የቡድን ተግዳሮቶችን አጫውት።",
+  "achievementDescription_generic_terrible_played": "አስፈሪ ውሳኔዎችን ይጫወቱ።",
+  "achievementDescription_generic_truth_dare_played": "እውነት ወይም ድፍረትን ይጫወቱ።",
+  "achievementDescription_generic_versus_played": "ፍልሚያን አንድ ጊዜ ተጫወት።",
+  "achievementDescription_halloween_jokers": "ከሁለቱ የካርድ ስብስቦች አራቱን የሃሎዊን ጆከሮች አግኝ።",
+  "achievementDescription_horse_race_four_suits": "በእያንዳንዱ አራት ልብሶች ያሸንፉ.",
+  "achievementDescription_horse_race_played": "የፈረስ ውድድር ጀምር።",
+  "achievementDescription_impostor_100": "በአስመሳይ ጨዋታ 100 የተለያዩ የተራ ተጫዋቾች ቃላትን አግኝ።",
+  "achievementDescription_impostor_all": "በአስመሳይ ጨዋታ ሁሉንም የተራ ተጫዋቾች ቃላት አግኝ።",
+  "achievementDescription_impostor_role_master": "በኢምፖስተር በአንድ ተጫዋች እንደ ዜጋ፣ አስመሳይ እና ሰርጎ ገብ አሸንፍ።",
+  "achievementDescription_minigame_explorer": "ሁሉንም 13 ትናንሽ ጨዋታዎች ከጨዋታ ማዕከሉ ተጫወት።",
+  "achievementDescription_most_likely_legend": "ሁሉንም በጣም የሚቻሉ ጥያቄዎችን ያግኙ።",
+  "achievementDescription_never_100": "አግኝ 100 በጭራሽ ጠይቄ አላውቅም።",
+  "achievementDescription_never_300": "300 በፍፁም አላገኘሁም መጠይቆችን ያግኙ።",
+  "achievementDescription_never_500": "500 በፍፁም አላገኘሁም መጠይቆችን ያግኙ።",
+  "achievementDescription_never_all": "በፍፁም አላገኘሁም የሚለውን እያንዳንዱን ያግኙ።",
+  "achievementDescription_roulette_master_of_gambling": "ዜሮ ላይ ሩሌት ውርርድ አሸንፉ.",
+  "achievementDescription_roulette_place_your_bets": "ሩሌት አንዴን ይጫወቱ።",
+  "achievementDescription_team_challenge_champion": "እያንዳንዱን የቡድን ፈተና ያግኙ።",
+  "achievementDescription_terrible_decisions_expert": "እያንዳንዱን አስከፊ ውሳኔ ያግኙ።",
+  "achievementDescription_truth_seeker": "እያንዳንዱን እውነት እወቅ።",
+  "achievementDescription_wombo_combo_bottoms_up": "እያንዳንዱን የመጠጫ ጥያቄ ያግኙ።",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo ጨዋታ ጨርስ።",
+  "achievementDescription_wombo_combo_geek": "እያንዳንዱን የጊክ ጥያቄ ያግኙ።",
+  "achievementDescription_wombo_combo_rulebook": "እያንዳንዱን ደንብ ያግኙ።",
+  "achievementEasterEgg": "የተደበቀ የፋሲካ እንቁላል",
+  "achievementsCount": "{completed} ከ {total} ተከፍቷል።",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "እድገትን መጫን አልተቻለም።",
+  "achievementsLocked": "ተቆልፏል",
+  "achievementsPlayUnavailable": "Google Play Games የለም። ስኬቶችህን እዚህ ማየት ትችላለህ።",
+  "achievementsRefreshProgress": "እድገትን አድስ",
+  "achievementsTitle": "ስኬቶች",
+  "achievementsUnlocked": "ተከፍቷል።",
+  "achievementTitle_christmas_list_switch": "ገና፡ ከአንድ ዝርዝር ወደ ሌላ",
+  "achievementTitle_countdown_100": "3, 2, 1...!፡ ሮኪ",
+  "achievementTitle_countdown_300": "3, 2, 1...!፡ አዋቂ",
+  "achievementTitle_countdown_all": "3, 2, 1...!፡ አፈ ታሪክ",
+  "achievementTitle_daredevil_100": "እውነት ወይስ ድፍረት፡ ድፍረት",
+  "achievementTitle_daredevil_all": "እውነት ወይስ ድፍረት፡ ዳግማዊ ዳሬድቪል",
+  "achievementTitle_easter_eggs": "ፋሲካ፡ እንቁላል ፈላጊ",
+  "achievementTitle_filthy_rich": "እጅግ ሀብታም",
+  "achievementTitle_generic_321_played": "3, 2, 1...!፡ መቁጠር ተጀመረ",
+  "achievementTitle_generic_all_played": "የድግስ ሁነታ አሳሽ",
+  "achievementTitle_generic_impostor_played": "አስመሳይ፡ ተጠርጣሪ",
+  "achievementTitle_generic_most_likely_played": "በጣም የሚቻለው፡ የመጀመሪያው ምርጫ",
+  "achievementTitle_generic_never_played": "መቼም የለኝም፡ የመጀመሪያ ዙር",
+  "achievementTitle_generic_teams_played": "የቡድን ተግዳሮቶች፡ የቡድን ተጫዋች",
+  "achievementTitle_generic_terrible_played": "አስፈሪ ውሳኔዎች፡ ከባድ ምርጫ",
+  "achievementTitle_generic_truth_dare_played": "እውነት ወይም ድፍረት፡ የእርስዎ እንቅስቃሴ",
+  "achievementTitle_generic_versus_played": "ፍልሚያ፡ የመጀመሪያ ግጥሚያ",
+  "achievementTitle_halloween_jokers": "የፍጻሜው ዓለም አራቱ ጆከሮች",
+  "achievementTitle_horse_race_four_suits": "የፈረስ ውድድር: አራት ልብሶች",
+  "achievementTitle_horse_race_played": "የፈረስ ውድድር፡ የመነሻ መስመር",
+  "achievementTitle_impostor_100": "አስመሳይ፡ የማታለል ጌታ",
+  "achievementTitle_impostor_all": "አስመሳይ፡ አፈ ታሪክ",
+  "achievementTitle_impostor_role_master": "የሁሉም ሚናዎች ባለሙያ",
+  "achievementTitle_minigame_explorer": "የትናንሽ ጨዋታዎች አሳሽ",
+  "achievementTitle_most_likely_legend": "በጣም አይቀርም አፈ ታሪክ",
+  "achievementTitle_never_100": "መቼም የለኝም፡- ሩኪ",
+  "achievementTitle_never_300": "መቼም የለኝም፡ መደበኛ",
+  "achievementTitle_never_500": "መቼም የለኝም፡ ባለሙያ",
+  "achievementTitle_never_all": "መቼም የለኝም፡ አፈ ታሪክ",
+  "achievementTitle_roulette_master_of_gambling": "ሩሌት: የቁማር ማስተር",
+  "achievementTitle_roulette_place_your_bets": "ሩሌት: የእርስዎን ውርርድ ያስቀምጡ",
+  "achievementTitle_team_challenge_champion": "የቡድን ውድድር ሻምፒዮን",
+  "achievementTitle_terrible_decisions_expert": "አስፈሪ ውሳኔዎች ባለሙያ",
+  "achievementTitle_truth_seeker": "እውነት ወይስ ድፍረት፡ እውነት ፈላጊ",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ከታች ወደ ላይ",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo ሻምፒዮን",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo ጌክ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ደንብ መጽሐፍ",
+  "add": "ጨምር",
+  "addNamesHint": "ስሞችን ጨምር",
+  "addNamesUnlockModes": "ተጨማሪ የጨዋታ ሁኔታዎችን፣ ፈተናዎችን እና ጥያቄዎችን ለመክፈት ተጫዋቾችን ጨምር",
+  "adultWarning": "ይህ መተግበሪያ የአዋቂዎች ይዘትና የአልኮል ማጣቀሻዎች አሉት። ለአዋቂዎች ብቻ የታሰበ ነው",
+  "appearanceApply": "ተግብር",
+  "appearanceBlue": "ሰማያዊ",
+  "appearanceButton": "አዝራር {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "ጨለማ ሁነታ",
+  "appearanceEventInterface": "የዝግጅት ገጽታ",
+  "appearanceGreen": "አረንጓዴ",
+  "appearanceInvalidColor": "ነጭና ጥቁር አይፈቀዱም።",
+  "appearanceLightColor": "የብርሃን ገጽታ ቀለም",
+  "appearanceNormalOnly": "ለመደበኛው ገጽታ ብቻ ይሠራል፤ ዝግጅቶች ቀለሞቻቸውን ይጠብቃሉ።",
+  "appearanceRed": "ቀይ",
+  "appearanceTitle": "ገጽታ",
+  "appStartupFailed": "Wombo Combo.\n{error} መጀመር አልተቻለም",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "ተመለስ",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "ያሸንፋል ብለህ በምታስበው ፈረስ ላይ ተወራረድ",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "ሰማያዊ ቡድን",
+  "boardModeNormal": "መደበኛ",
+  "boardModeWithAlcohol": "ከአልኮል ጋር",
+  "bugReportAdditionalInfoHint": "ምን ተከሰተ? ምን እንዲከሰት ጠብቀው ነበር?",
+  "bugReportAdditionalInfoLabel": "ተጨማሪ መረጃ",
+  "bugReportCategoryFunctionality": "አሰራር",
+  "bugReportCategoryOther": "ሌላ",
+  "bugReportCategoryTranslation": "ትርጉም",
+  "bugReportDiagnosticsNote": "የአሁኑ ማያ ገጽ ቴክኒካዊ መረጃ በራስ-ሰር ይካተታል። የተጫዋቾች ስሞች አይካተቱም።",
+  "bugReportSend": "ሪፖርት ላክ",
+  "bugReportSendFailed": "ሪፖርቱን መላክ አልተቻለም",
+  "bugReportSendFailedCopied": "መላክ አልተቻለም። ሪፖርቱ ወደ ቅንጥብ ሰሌዳ ተቀድቷል።",
+  "bugReportSending": "በመላክ ላይ…",
+  "bugReportSent": "ሪፖርቱ በተሳካ ሁኔታ ተልኳል",
+  "bugReportTitle": "ስህተት ሪፖርት ያድርጉ",
+  "bugReportTypeLabel": "የስህተት አይነት",
+  "cellChallengeTitle": "ፈተና",
+  "cellGeekQuestionTitle": "የጂክ ጥያቄ",
+  "cellLabel": "ሳጥን:",
+  "cellNumber": "ሳጥን {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "ህግ",
+  "changesSavedAutomatically": "ለውጦች በራስ-ሰር ይቀመጣሉ",
+  "cheers": "ቺርስ 🍻",
+  "choose": "ምረጥ:",
+  "christmasGoodTeam": "ጥሩ ልጆች",
+  "christmasNaughtyTeam": "ተንኮለኛ ልጆች",
+  "communistRoundContent": "የኮሚኒስት ዙር ☭፣ አንድ ተጫዋች መጠጣት ካለበት ሁሉም ይጠጣሉ",
+  "communistRoundTitle": "የኮሚኒስት ዙር!",
+  "congratulations": "እንኳን ደስ አለህ!",
+  "continueButton": "ቀጥል",
+  "currentPlayers": "አሁን ያሉ ተጫዋቾች ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "ድፍረት",
+  "deck": "የካርድ ቁልል",
+  "deckCards": "{count, plural, =0{0 ካርዶች} =1{1 ካርድ} other{{count} ካርዶች}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "የተጣሉ",
+  "drawCard": "ካርድ አውጣ",
+  "drinkActionTitle": "ጠጣ!",
+  "drinkForEachMissing": "ላልተናገርከው ለእያንዳንዱ ጠጣ",
+  "drinkingRules": "የመጠጥ ሕጎች",
+  "drinksHidalgos": "{count, plural, =1{1 ብርጭቆ ጠጣ} other{{count} ብርጭቆዎች ጠጣ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ጉንጭ ጠጣ} other{{count} ጉንጮች ጠጣ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ጠጣ!",
+  "duplicateName": "ይህ ስም አስቀድሞ አለ",
+  "empty": "ባዶ",
+  "enterName": "እባክዎ ስም ያስገቡ",
+  "everyoneDrinks": "ሁሉም ይጠጣል!",
+  "everyoneFinishesDrink": "ሁሉም መጠጡን ይጨርስ!",
+  "everyoneWins": "ሁሉም ያሸንፋሉ!",
+  "firstPlayer": "የመጀመሪያ ተጫዋች",
+  "fortuneWheel": "የእድል መንኮራኩር",
+  "frikiQuestionPenalty": "አዲስ ያልተናገረ ወይም የደገመ ብርጭቆውን ይጨርስ",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "ስህተት፡ ቦርዱ አልተዋቀረም።",
+  "gameDrinkRoulette": "የመጠጥ ሩሌት",
+  "gameHorseRace": "የፈረስ ውድድር",
+  "gameImpostor": "አስመሳይ",
+  "gameMostLikely": "ማን የበለጠ ሊሆን ይችላል?",
+  "gameTerribleDecisions": "አስከፊ ውሳኔዎች",
+  "gameTruthDare": "እውነት ወይስ ድፍረት",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "እኔ ፈጽሞ አላውቅም",
+  "hidalgoCount": "{count, plural, =1{1 ብርጭቆ} other{{count} ብርጭቆዎች}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "ዊጅቱን ለማንቃት መተግበሪያውን አንድ ጊዜ ክፈት",
+  "horseRaceProgressA11y": "{suit}፦ ደረጃ {position} ከ {total}",
+  "impostorTextAllImpostorsFound": "ሁሉም አስመሳዮች ተገኝተዋል!",
+  "impostorTextAtLeastThree": "ቢያንስ 3 ተጫዋቾች ያስፈልጋሉ።",
+  "impostorTextBeginDiscussion": "ውይይት ጀምር",
+  "impostorTextChooseElimination": "ማንን እንደሚያስወግድ ይምረጡ። ለራስህ ድምጽ መስጠት አትችልም።",
+  "impostorTextConfirmVote": "ድምጽ አረጋግጥ",
+  "impostorTextDescribeWords": "ቃላቶቹን በቀጥታ ሳይናገሩ ይግለጹ. ማን እንደሚያስመስል ይወቁ።",
+  "impostorTextEliminatedPlayer": "የተሰረዘ ተጫዋች",
+  "impostorTextEveryonesRoles": "የሁሉም ሰው ሚና",
+  "impostorTextFinishRevealRoles": "ይጨርሱ እና ሚናዎችን ይግለጹ",
+  "impostorTextFirstToSpeak": "መጀመሪያ መናገር",
+  "impostorTextGameOver": "ጨዋታው አልቋል",
+  "impostorTextHideCard": "ካርድ ደብቅ",
+  "impostorTextImpostor": "አስመሳይ",
+  "impostorTextImpostorCard": "አንተ አስመሳይ ነህ። ማንነትህን አትግለጥ!",
+  "impostorTextImpostorCounter": "አስመሳይ (ምንም ቃል የለም)",
+  "impostorTextImpostorsWin": "አስመሳዮች ከቀሩት ተጫዋቾች ጋር እኩል ናቸው ወይም ይበልጣሉ።",
+  "impostorTextKeyWords": "ቁልፍ ቃላት",
+  "impostorTextKeyWordsInfo": "ለእያንዳንዱ ሁለት መደበኛ ሲቪሎች ከፍተኛው አንድ ቁልፍ ቃል (እስከ ሶስት)። ቃላቶች ተሰራጭተዋል: እያንዳንዱ ተጫዋች አንድ ካርድ ብቻ ይቀበላል.",
+  "impostorTextManualVotingInfo": "እንዴት እንደሚመርጡ ይወስኑ። መተግበሪያው እነዚያን ድምፆች አይሰበስብም።",
+  "impostorTextMultipleRounds": "በርካታ የምርጫ ዙሮች",
+  "impostorTextMultipleRoundsInfo": "ሁሉም አስመሳዮች እስካልተገኙ ድረስ ይድገሙ ወይም የተቀሩትን ሌሎች ተጫዋቾች ቁጥር እኩል ይሆናል።",
+  "impostorTextNewGame": "አዲስ ጨዋታ",
+  "impostorTextNextPlayer": "ቀጣይ ተጫዋች",
+  "impostorTextNextRound": "ቀጣዩ ዙር",
+  "impostorTextPassTo": "ማለፍ ወደ",
+  "impostorTextPassVoter": "መሳሪያውን ወደ መራጩ ያስተላልፉ. ሌላ ማንም ሰው ምርጫውን ማየት የለበትም.",
+  "impostorTextPlayerCount": "{count} ተጫዋቾች",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "መደበኛ",
+  "impostorTextRevealCard": "የመገለጫ ካርድ",
+  "impostorTextRoleLimits": "አስመሳዮች: በጥብቅ ከግማሽ ያነሰ. አስመሳይ እና በድብቅ የተዋሃዱ፡ ቢበዛ ግማሽ ተጫዋቾች።",
+  "impostorTextRoleValue": "ሚና፡ {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "ዙር {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "ሚስጥራዊ ካርድዎ",
+  "impostorTextSecretVoting": "ሚስጥራዊ ድምጽ መስጠት",
+  "impostorTextSecretVotingInfo": "እያንዳንዱ ተጫዋች በግል ድምጽ ይሰጣል።",
+  "impostorTextSeeFinalResult": "የመጨረሻውን ውጤት ይመልከቱ",
+  "impostorTextSetUpGame": "ጨዋታውን ያዋቅሩ",
+  "impostorTextShowCandidates": "እጩዎችን አሳይ",
+  "impostorTextStartError": "ጨዋታውን መጀመር አልተቻለም። ቅንብሮቹን ይፈትሹ.",
+  "impostorTextStartGame": "ጨዋታውን ጀምር",
+  "impostorTextStartSecretVoting": "ሚስጥራዊ ድምጽ መስጠት ይጀምሩ",
+  "impostorTextTimeToGiveClues": "ፍንጮች ለመስጠት ጊዜ!",
+  "impostorTextUndercover": "በድብቅ",
+  "impostorTextUndercoverCounter": "በድብቅ (ተመሳሳይ ቃል)",
+  "impostorTextUndercoverInfo": "የተደበቀ ተጫዋች ሌላ ቃል አይቷል እና ሚናቸውን አያውቅም።",
+  "impostorTextVoteAgain": "እንደገና ድምጽ ይስጡ",
+  "impostorTextVotesCount": "{count} ድምጽ",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ድምጽ መስጠት ተጠናቀቀ።",
+  "impostorTextVotingResults": "የድምጽ አሰጣጥ ውጤቶች",
+  "impostorTextVotingTie": "ማሰር፡ ማንም አይወገድም።",
+  "lastPlayer": "የመጨረሻ ተጫዋች",
+  "losingTeamDrinks": "የተሸነፈው ቡድን ይጠጣል",
+  "managePlayers": "ተጫዋቾችን አስተዳድር",
+  "managePlayersButton": "ተጫዋቾችን አስተዳድር",
+  "manageTeam": "ቡድን አስተዳድር",
+  "mostLikelyUpper": "ማን የበለጠ ሊሆን ይችላል?",
+  "myBets": "ውርርዶቼ:",
+  "nameTooLong": "ስሙ ከ15 ቁምፊዎች መብለጥ አይችልም",
+  "next": "ቀጣይ",
+  "nextChallenge": "ቀጣይ ፈተና",
+  "nextPlayer": "ቀጣይ ተጫዋች",
+  "noBetsYet": "እስካሁን ውርርድ የለም",
+  "noChanges": "ምንም ለውጥ የለም",
+  "placeYourBets": "ውርርዳችሁን አስገቡ!",
+  "playAgain": "እንደገና ተጫወት",
+  "playerNameHint": "የተጫዋች ስም",
+  "playersLabel": "ተጫዋቾች:",
+  "playersReady": "{count, plural, =1{1 ተጫዋች ዝግጁ ነው} other{{count} ተጫዋቾች ዝግጁ ናቸው}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ጨዋታውን አሸንፏል",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "ሁሉም ይመልሳል፣ አናሳዎቹ ይጠጣሉ",
+  "preferenceTitle": "የቱን ትመርጣለህ?",
+  "previous": "ቀዳሚ",
+  "privacyOptionsTooltip": "የግላዊነት አማራጮች",
+  "raceAboutToStart": "ውድድሩ ሊጀምር ነው!",
+  "redTeam": "ቀይ ቡድን",
+  "rewardShop_balance": "ቀሪ ሂሳብ",
+  "rewardShop_billiards": "የቢሊያርድ ኳስ",
+  "rewardShop_bowling": "የቦውሊንግ ፒን",
+  "rewardShop_bunny": "የፋሲካ ጥንቸል",
+  "rewardShop_buy": "ግዛ",
+  "rewardShop_can": "የለስላሳ መጠጥ ቆርቆሮ",
+  "rewardShop_controller": "የጨዋታ መቆጣጠሪያ",
+  "rewardShop_dart": "የዳርት ፍላጻ",
+  "rewardShop_disco": "የዲስኮ ኳስ",
+  "rewardShop_fortuneWheel": "የዕድል ጎማ",
+  "rewardShop_gift": "ሳንታ ክላውስ",
+  "rewardShop_glass": "ባዶ ብርጭቆ",
+  "rewardShop_heel": "ባለከፍተኛ ተረከዝ ጫማ",
+  "rewardShop_horse": "ፈረስ",
+  "rewardShop_ice": "የበረዶ ቁራጭ",
+  "rewardShop_images": "የተጫዋቾች አዶዎች",
+  "rewardShop_impostor": "አስመሳይ",
+  "rewardShop_joker": "ጆከር",
+  "rewardShop_linkedPlayers": "ተጫዋቾችን አገናኝ",
+  "rewardShop_manualIcons": "የተጫዋቾችን አዶዎች ምረጥ",
+  "rewardShop_nextRefresh": "ከ {time} በኋላ ይታደሳል",
+  "rewardShop_phone": "ስልክ",
+  "rewardShop_pumpkin": "ዱባ",
+  "rewardShop_soda": "የለስላሳ መጠጥ ጠርሙስ",
+  "rewardShop_title": "የሽልማት መደብር",
+  "rouletteBlack": "ጥቁር",
+  "rouletteBlackUpper": "ጥቁር",
+  "rouletteColorResult": "ቀለም: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "አምድ 1",
+  "rouletteColumnThree": "አምድ 3",
+  "rouletteColumnTwo": "አምድ 2",
+  "rouletteEven": "ጥንድ",
+  "rouletteEvenUpper": "ጥንድ",
+  "rouletteFirstDozen": "1ኛ ደርዘን",
+  "rouletteGreen": "አረንጓዴ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "ነጠላ",
+  "rouletteOddUpper": "ነጠላ",
+  "roulettePayoutTwoToOne": "2 ለ 1",
+  "rouletteRed": "ቀይ",
+  "rouletteRedUpper": "ቀይ",
+  "rouletteResult": "የሩሌት ውጤት",
+  "rouletteSecondDozen": "2ኛ ደርዘን",
+  "rouletteThirdDozen": "3ኛ ደርዘን",
+  "secondsRemaining": "የቀሩ ሰከንዶች",
+  "selectedPlayerDrinks": "የተመረጠው ተጫዋች ይጠጣ",
+  "sipCount": "{count, plural, =1{1 ጉንጭ} other{{count} ጉንጮች}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "ሰዓት ቆጣሪውን ዝለል",
+  "spinRoulette": "ሩሌቱን አሽከርክር",
+  "startRace": "ውድድሩን ጀምር",
+  "startTimer": "ሰዓት ቆጣሪ ጀምር",
+  "suitBastos": "ዱላዎች",
+  "suitCopas": "ጽዋዎች",
+  "suitEspadas": "ሰይፎች",
+  "suitOros": "ሳንቲሞች",
+  "supportLicenses": "ስለ Wombo Combo",
+  "supportOnlineProjects": "ፕሮጀክቶቼን በመስመር ላይ እንዳቆይ ልትረዳኝ ትችላለህ!",
+  "supportOpenLinkFailed": "አገናኙን መክፈት አልተቻለም።",
+  "supportOtherProjects": "ሌሎች ፕሮጀክቶች",
+  "supportProjectTooltip": "ፕሮጀክቱን ይደግፉ",
+  "tapAnywhereToContinue": "ለመቀጠል የትኛውንም ቦታ ንካ",
+  "tapDiceToRoll": "ዳይሱን ንካ\nለመወርወር",
+  "tapToSkip": "ለመዝለል ንካ",
+  "teams": "ቡድኖች",
+  "thanksForPlaying": "Wombo Combo ስለተጫወታችሁ እናመሰግናለን!",
+  "thoseWhoDidDrink": "ያደረጉት ወይም የተደረገባቸው ሰዎች ይጠጣሉ! 🍻",
+  "timeUp": "ጊዜው አልቋል!",
+  "truthTitle": "እውነት",
+  "truthUpper": "እውነት",
+  "turnOf": "ተራው የ:",
+  "versusTextArmWrestle": "የክንድ ትግል",
+  "versusTextArmWrestleInfo": "ክርኖችዎን በተረጋጋ ጠረጴዛ ላይ ያስቀምጡ ፣ እጆችዎን ያጨቡ እና የሌላውን ተጫዋች እጅ ዝቅ ለማድረግ ይሞክሩ። የሚጎዳ ከሆነ ወዲያውኑ ያቁሙ.",
+  "versusTextBetPrompt": "ማን ያሸንፋል ብለው ያስባሉ? ውርርድዎን ያስቀምጡ!",
+  "versusTextBlackjack": "ብላክጃክ",
+  "versusTextBlackjackHit": "ካርድ ውሰድ",
+  "versusTextBlackjackInfo": "እያንዳንዱ ተጫዋች ሁለት ካርዶችን ይቀበላል። ተጨማሪ ካርድ መውሰድ ወይም ማቆም ይችላል። 21 ሳይበልጥ ከፍተኛው ድምር ያሸንፋል።",
+  "versusTextBlackjackStand": "ቁም",
+  "versusTextBoardMatch": "---- እና ---- በ**** ይወዳደራሉ",
+  "versusTextCard": "ካርድ",
+  "versusTextCardMatch": "ተዛማጅ ካርዶች",
+  "versusTextCardMatchCorrect": "ትክክል! +1",
+  "versusTextCardMatchFalse": "ስህተት! -1",
+  "versusTextCardMatchInfo": "ሁለቱን ካርዶች ለ20 ሰከንድ ይመልከቱ። ሁለቱም ተመሳሳይ እሴት ሲያሳዩ፣ ከሌላው ተጫዋች በፊት የእርስዎን ቁልፍ ይንኩ። ትክክለኛ የመጀመሪያ መታ ማድረግ 1 ነጥብ ያገኛል; እሴቶች ሲለያዩ መታ ማድረግ 1 ነጥብ ያስከፍላል። ከፍተኛ ነጥብ ያሸንፋል።",
+  "versusTextCardMatchRound": "ጥንድ",
+  "versusTextCardMatchTap": "ግጥሚያ!",
+  "versusTextCardRank": "ደረጃ",
+  "versusTextCell": "ካሬ",
+  "versusTextClockPass": "ስልኩን ወደ ያስተላልፉ",
+  "versusTextClockRunning": "ጊዜው ተደብቋል። በተቻለ መጠን በቅርብ እስከ አምስት ሰከንዶች ያቁሙ.",
+  "versusTextClockStart": "ሰዓት ቆጣሪን ጀምር",
+  "versusTextClockStop": "ተወ!",
+  "versusTextClockTarget": "ዒላማ: 5,000 s",
+  "versusTextClose": "ዝጋ",
+  "versusTextClover": "ክሎቨር",
+  "versusTextCoin": "ሳንቲም",
+  "versusTextCrown": "አክሊል",
+  "versusTextDanceDuel": "የዳንስ ጦርነት",
+  "versusTextDanceDuelInfo": "ሁለቱም በቡድኑ ለተመረጠው ዘፈን ወይም ሪትም ለ20 ሰከንድ ይጨፍራሉ። ሁሉም አሸናፊውን ይመርጣል.",
+  "versusTextDiamond": "አልማዝ",
+  "versusTextDiceDuel": "የዳይስ ውድድር",
+  "versusTextDiceDuelInfo": "እያንዳንዱ ተጫዋች አንድ ዳይስ ይጥላል። ትልቁ ቁጥር ያሸንፋል፤ እኩል ከሆነ አቻ ነው።",
+  "versusTextDiceRoll": "ዳይስ ጣል",
+  "versusTextDraw": "ይሳሉ!",
+  "versusTextEmptyCell": "ባዶ",
+  "versusTextFaceDown": "ፊት ለፊት",
+  "versusTextFashionShow": "Catwalk ዱል",
+  "versusTextFashionShowInfo": "የመጀመሪያውን ማኮብኮቢያዎን በየተራ ይራመዱ። እያንዳንዳችሁ እስከ 20 ሰከንድ ድረስ አላችሁ። ቡድኑ ለምርጥ የድመት ጉዞ ድምጽ ይሰጣል።",
+  "versusTextFlexibilityDuel": "ተለዋዋጭነት ድብልብል",
+  "versusTextFlexibilityDuelInfo": "ቀጥ ባሉ ጉልበቶች ይቁሙ እና የእግር ጣቶችዎን ለመንካት ይሞክሩ. ጉልበታቸውን ሳይታጠፉ ወደ ፊት የሚደርስ ተጫዋች ያሸንፋል። ዝርጋታውን አያስገድዱ.",
+  "versusTextFloorRaceDuel": "የወለል ውድድር",
+  "versusTextFloorRaceDuelInfo": "ጥርት ባለ አስተማማኝ ወለል ላይ ሁለቱም እግሮች አንድ ላይ እና ክንዶች ከሰውነት ጋር አብረው ይተኛሉ። ሳትቆሙ በአቅራቢያ ወደሚገኝ የተስማማበት የማጠናቀቂያ መስመር ይሽቀዳደሙ። የማይመች ከሆነ ያቁሙ።",
+  "versusTextHeart": "ልብ",
+  "versusTextHigher": "ከፍ ያለ",
+  "versusTextHigherContinue": "ቀጣይ ካርድ",
+  "versusTextHigherCorrect": "ትክክል!",
+  "versusTextHigherLower": "ከፍተኛ ወይም ዝቅተኛ",
+  "versusTextHigherLowerInfo": "በስልኩ ተራ ይውሰዱ። እያንዳንዱ ተጫዋች ቀጣዩ ካርድ አምስት ጊዜ ከፍ ወይም ዝቅ እንደሚል ይተነብያል። Ace ከፍተኛ ነው; በጣም ትክክለኛዎቹ ትንበያዎች ያሸንፋሉ።",
+  "versusTextHigherPass": "ስልኩን ወደ ያስተላልፉ",
+  "versusTextHigherProgress": "ትንበያ",
+  "versusTextHigherReady": "ካርዴን አሳይ",
+  "versusTextHigherWrong": "በትክክል አይደለም!",
+  "versusTextHighFive": "Reflex duel",
+  "versusTextHighFiveInfo": "እጆችዎን ያዙ. ከመጎተትዎ በፊት የሌላውን ተጫዋች እጅ ለመንካት ይሞክሩ። ከእያንዳንዱ ሙከራ በኋላ ሚናዎችን ይቀይሩ።",
+  "versusTextJokeDuel": "መጥፎ የቀልድ ድብድብ",
+  "versusTextJokeDuelInfo": "ተራ በተራ ሳትሳቁ የሞኝ ቀልዶችን ተናገር። የመጀመሪያው የሚስቅ ተጫዋች ይሸነፋል። ሁለቱም ካልሳቁ ቡድኑ በጣም አስቂኝውን ይመርጣል።",
+  "versusTextLightFalseStart": "የውሸት ጅምር",
+  "versusTextLightFinished": "ጨርሷል",
+  "versusTextLightNoReaction": "ምንም ምላሽ የለም።",
+  "versusTextLightNow": "ሂድ!",
+  "versusTextLightPress": "መታ ያድርጉ!",
+  "versusTextLightWait": "ጠብቅ",
+  "versusTextLower": "ዝቅ",
+  "versusTextMatched": "ተዛመደ",
+  "versusTextMemory": "ማህደረ ትውስታ",
+  "versusTextMemoryInfo": "የሚዛመዱ ጥንዶችን ያግኙ። ግጥሚያ ሌላ ዙር ይሰጥዎታል።",
+  "versusTextObjectFlirtDuel": "የነገር ማራኪ ድብል",
+  "versusTextObjectFlirtDuelInfo": "እያንዳንዱ ተጫዋች ተጫዋች፣ ግዑዝ ነገርን ለምሳሌ እንደ መብራት ወይም ትራስ ያለ ምስጋና ያቀርባል። ቡድኑ በጣም አስቂኝ አፈጻጸምን ይመርጣል።",
+  "versusTextOddsEvens": "ዕድሎች ወይም እክሎች",
+  "versusTextOddsEvensInfo": "እንግዳ ወይም እኩል ምረጥ፣ ከዚያ እያንዳንዱ ከ0 እስከ 5 ጣቶችን በተመሳሳይ ጊዜ አሳይ። አሸናፊውን ለማግኘት ጨምረው።",
+  "versusTextParanormalStoryDuel": "Paranormal ታሪኮች",
+  "versusTextParanormalStoryDuelInfo": "እያንዳንዱ ተጫዋች በጣም የሚገርመውን ፓራኖርማል ወይም ሚስጥራዊ ታሪኩን ያካፍላል። ቡድኑ በጣም አስደናቂ የሆነውን ታሪክ ይመርጣል።",
+  "versusTextPerfectTimer": "ፍጹም የሩጫ ሰዓት",
+  "versusTextPerfectTimerInfo": "እያንዳንዱ ተጫዋች ሰዓት ቆጣሪን በትክክል በ5,000 ሰከንድ ለማቆም በድብቅ ይሞክራል። ስልኩን በመጠምዘዣ መካከል ያስተላልፉ። የቅርብ ያሸንፋል።",
+  "versusTextPoker": "5-የካርድ ስዕል ቁማር",
+  "versusTextPokerDraw": "እጅን ያረጋግጡ",
+  "versusTextPokerIntro": "እያንዳንዱ ተጫዋች አምስት ካርዶችን ያገኛል እና እስከ ሶስት ሊተካ ይችላል. ምርጥ እጅ ያሸንፋል። ስልኩን በመጠምዘዣ መካከል ያስተላልፉ።",
+  "versusTextPokerPass": "ስልኩን ለተጠቀሰው ተጫዋች ያስተላልፉ። እነሱ ብቻ እጃቸውን መግለጥ አለባቸው.",
+  "versusTextPokerReveal": "ካርዶቼን አሳይ",
+  "versusTextPokerSelection": "ለመተካት እስከ ሶስት ካርዶችን ይምረጡ ወይም አምስቱን ያቆዩ።",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "የቁም ፖንግ የላይኛውን ወይም የታችኛውን መቅዘፊያ በአግድም ያንሸራትቱ።",
+  "versusTextPongInfo": "እያንዳንዱ ተጫዋች በስልኩ መጨረሻ ላይ መቅዘፊያውን ይቆጣጠራል። ከአንደኛ እስከ 3 ነጥብ ያሸንፋል።",
+  "versusTextPrecision": "ትክክለኛነት",
+  "versusTextPrecisionAttempt": "ሙከራ",
+  "versusTextPrecisionInfo": "ሁለቱም ተጫዋቾች በተቻለ መጠን ወደ መሃሉ ቅርብ ሆነው የራሳቸውን ተንቀሳቃሽ ምልክት ያቆማሉ። እያንዳንዳቸው 3 ሙከራዎች እና በአጠቃላይ 15 ሰከንዶች አሉዎት። እያንዳንዱ ሙከራ እስከ 100 ነጥብ ይደርሳል; ከፍተኛው ጠቅላላ ያሸንፋል.",
+  "versusTextPrecisionLast": "የመጨረሻ ሙከራ",
+  "versusTextPrecisionPoints": "ነጥቦች",
+  "versusTextPrecisionStop": "አቁም!",
+  "versusTextPrecisionTarget": "በመሃል ላይ የሚንቀሳቀስ ምልክት ያቁሙ",
+  "versusTextPushUpDuel": "ግፋ-አፕ ዱል",
+  "versusTextPushUpDuelInfo": "ሁለቱም በተቻለ መጠን ብዙ ቁጥጥር የሚደረግላቸው ፑሽ አፕ በ20 ሰከንድ ውስጥ ያደርጋሉ። በትክክል የተጠናቀቁ ድግግሞሾችን ብቻ ይቁጠሩ; ከፍተኛ ቁጥር ያሸንፋል. ህመም ከተሰማዎት ያቁሙ.",
+  "versusTextRockPaper": "ሮክ, ወረቀት, መቀስ",
+  "versusTextRockPaperInfo": "በሶስት ላይ, ሁለቱም ሮክ, ወረቀት ወይም መቀስ ያሳያሉ. የሶስት ድሎች ምርጥ።",
+  "versusTextSpade": "ስፓድ",
+  "versusTextSquatDuel": "ስኳት ዱል",
+  "versusTextSquatDuelInfo": "ሁለቱም በተቻለ መጠን ብዙ ቁጥጥር የሚደረግባቸው ስኩዊቶች በ20 ሰከንድ ውስጥ ያደርጋሉ። በትክክል የተጠናቀቁ ስኩዊቶችን ብቻ ይቁጠሩ; ከፍተኛ ቁጥር ያሸንፋል. ህመም ከተሰማዎት ያቁሙ.",
+  "versusTextStaring": "ፉክክር",
+  "versusTextStaringInfo": "በዓይኖች ውስጥ እርስ በርሳችሁ ተያዩ. የመጀመሪያው ብልጭ ድርግም የሚሉ ወይም የሚስቁ ይሸነፋሉ.",
+  "versusTextStart": "ጀምር",
+  "versusTextTap": "መታ ያድርጉ!",
+  "versusTextTapRace": "Sprint ንካ",
+  "versusTextTapRaceInfo": "ሁለቱም ተጫዋቾች በተቻለ ፍጥነት ለ10 ሰከንድ የየራሳቸውን ቁልፍ ይንኩ። ከፍተኛው ነጥብ ያሸንፋል።",
+  "versusTextThumbWar": "የአውራ ጣት ጦርነት",
+  "versusTextThumbWarInfo": "እጆችን ቆልፍ እና የሌላውን ተጫዋች አውራ ጣት ለሶስት ሰከንድ ለማያያዝ ይሞክሩ።",
+  "versusTextTicTacToe": "ቲክ-ታክ-ጣት",
+  "versusTextTicTacToeInfo": "ተራ ውሰድ። ለማሸነፍ የሶስት መስመር ይስሩ።",
+  "versusTextTrafficLight": "የትራፊክ መብራት",
+  "versusTextTrafficLightInfo": "አረንጓዴውን ይጠብቁ እና ከዚያ የራስዎን ቁልፍ ይንኩ። ቀይ ሳለ መታ ማድረግ የውሸት ጅምር እና ኪሳራ ነው። በጣም ፈጣን ምላሽ ያሸንፋል።",
+  "versusTextTurn": "መዞር፡-",
+  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuelInfo": "ሁለቱም ተጫዋቾች አጭር የቴርክ ዳንስ ያደርጋሉ። ቡድኑ በጣም የመጀመሪያ አፈጻጸም ድምጽ ይሰጣል; መቀላቀል አማራጭ ነው።",
+  "versusTextVersus": "በተቃርኖ",
+  "versusTextVs": "ቪኤስ",
+  "versusTextWanted": "ተፈላጊ",
+  "versusTextWantedFind": "አግኝ",
+  "versusTextWantedInfo": "በእራስዎ መስክ ውስጥ ካሉ 35 ተንቀሳቃሽ ምስሎች መካከል 3 ተዛማጅ አዶዎችን ያግኙ። በመጀመሪያ ሁሉንም 3 ድሎች ለማግኘት። ከ 20 ሰከንድ በኋላ, ከፍተኛው ውጤት ያሸንፋል; እኩል ውጤቶች አቻ ናቸው።",
+  "versusTextWins": "ያሸንፋል!",
+  "volumeTooltip": "ድምጽ",
+  "wait": "ቆይ...",
+  "webLoadGamesFailed": "ጨዋታዎችን መጫን አልተቻለም። ግንኙነትዎን ያረጋግጡ።",
+  "whatDoYouPreferUpper": "የቱን ትመርጣለህ?",
+  "winsHidalgosToDistribute": "{count, plural, =1{ለመስጠት 1 ብርጭቆ አሸንፏል} other{ለመስጠት {count} ብርጭቆዎች አሸንፏል}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ለመስጠት 1 ጉንጭ አሸንፏል} other{ለመስጠት {count} ጉንጮች አሸንፏል}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "እኔ ፈጽሞ አላውቅም"
+}

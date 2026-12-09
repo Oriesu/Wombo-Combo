@@ -1,0 +1,604 @@
+{
+  "@@locale": "zu",
+  "achievementDescription_christmas_list_switch": "NgoKhisimusi, susa umdlali phakathi kwezinhlu zezingane ezinhle neziganile zikaSanta.",
+  "achievementDescription_countdown_100": "Thola imiyalo yokubala wehla eyi-100.",
+  "achievementDescription_countdown_300": "Zitholele 300 ukwaziswa kokubala wehla.",
+  "achievementDescription_countdown_all": "Thola zonke iziyalezo zokubala wehle.",
+  "achievementDescription_daredevil_100": "Thola 100 dares.",
+  "achievementDescription_daredevil_all": "Thola zonke isibindi.",
+  "achievementDescription_easter_eggs": "Thola wonke amaqanda ayisikhombisa ePhasika afihliwe.",
+  "achievementDescription_filthy_rich": "Qongelela amaphuzu angu-1 000 ngesikhathi esisodwa.",
+  "achievementDescription_generic_321_played": "Dlala 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Zama zonke izindlela zokudlala.",
+  "achievementDescription_generic_impostor_played": "Dlala uMkhohlisi kanye.",
+  "achievementDescription_generic_most_likely_played": "Dlala Okungenzeka.",
+  "achievementDescription_generic_never_played": "Dlala Angikaze Ngiphinde.",
+  "achievementDescription_generic_teams_played": "Dlala Izinselele Zeqembu.",
+  "achievementDescription_generic_terrible_played": "Dlala Izinqumo Ezimbi.",
+  "achievementDescription_generic_truth_dare_played": "Dlala Iqiniso noma Isibindi.",
+  "achievementDescription_generic_versus_played": "Dlala uMqhudelwano kanye.",
+  "achievementDescription_halloween_jokers": "Thola wonke ama-joker amane e-Halloween emaphaketheni womabili amakhadi.",
+  "achievementDescription_horse_race_four_suits": "Wina ngesudi ngayinye kwamane.",
+  "achievementDescription_horse_race_played": "Qala umjaho wamahhashi.",
+  "achievementDescription_impostor_100": "Thola amagama ayi-100 ahlukene abadlali abavamile kuMkhohlisi.",
+  "achievementDescription_impostor_all": "Thola wonke amagama abadlali abavamile kuMkhohlisi.",
+  "achievementDescription_impostor_role_master": "Ku-Impostor, nqoba ngomdlali oyedwa njengesakhamuzi, umkhohlisi nenhloli.",
+  "achievementDescription_minigame_explorer": "Dlala yonke imidlalo emincane engu-13 egalari.",
+  "achievementDescription_most_likely_legend": "Thola konke okungenzeka kakhulu ukwaziswa.",
+  "achievementDescription_never_100": "Zitholele 100 Angikaze Ngake Ngake ngatshelwa.",
+  "achievementDescription_never_300": "Zitholele 300 Angikaze Ngake Ngake ngatshelwa.",
+  "achievementDescription_never_500": "Zitholele 500 Angikaze Ngake Ngake ngatshelwa.",
+  "achievementDescription_never_all": "Thola zonke izitatimende zomdlalo othi «Angikaze ngi...».",
+  "achievementDescription_roulette_master_of_gambling": "Wina ukubheja kwe-roulette ngoziro.",
+  "achievementDescription_roulette_place_your_bets": "Dlala i-roulette kanye.",
+  "achievementDescription_team_challenge_champion": "Zitholele yonke inselele yeqembu.",
+  "achievementDescription_terrible_decisions_expert": "Zitholele zonke izinqumo ezimbi.",
+  "achievementDescription_truth_seeker": "Thola wonke amaqiniso.",
+  "achievementDescription_wombo_combo_bottoms_up": "Zitholele zonke iziyalezo zokuphuza.",
+  "achievementDescription_wombo_combo_champion": "Qedela umdlalo we-Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Thola yonke imibuzo ye-geek.",
+  "achievementDescription_wombo_combo_rulebook": "Zitholele yonke imithetho.",
+  "achievementEasterEgg": "Iqanda lePhasika elifihliwe",
+  "achievementsCount": "{completed} of {total} ivuliwe",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Ayikwazanga ukulayisha ukuqhubeka.",
+  "achievementsLocked": "Kukhiyiwe",
+  "achievementsPlayUnavailable": "Google Play Games ayitholakali. Ungabuka izimpumelelo zakho lapha.",
+  "achievementsRefreshProgress": "Vuselela ukuqhubeka",
+  "achievementsTitle": "Izimpumelelo",
+  "achievementsUnlocked": "Kuvuliwe",
+  "achievementTitle_christmas_list_switch": "UKhisimusi: Ukusuka kolunye uhlu uye kolunye",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Umqali",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Isazi",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Inganekwane",
+  "achievementTitle_daredevil_100": "Iqiniso noma inselelo: Onesibindi",
+  "achievementTitle_daredevil_all": "Iqiniso noma inselelo: Onesibindi II",
+  "achievementTitle_easter_eggs": "Iphasika: Umzingeli wamaqanda",
+  "achievementTitle_filthy_rich": "Ucebe ngokweqile",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Ukubala wehle kuqalile",
+  "achievementTitle_generic_all_played": "Umhloli wemidlalo yamaphathi",
+  "achievementTitle_generic_impostor_played": "Umkhohlisi: Uyasolwa",
+  "achievementTitle_generic_most_likely_played": "Okungenzeka kakhulu: Khetha Okokuqala",
+  "achievementTitle_generic_never_played": "Angikaze Ngike Ngake: Umjikelezo Wokuqala",
+  "achievementTitle_generic_teams_played": "Izinselele zeqembu: Umdlali Weqembu",
+  "achievementTitle_generic_terrible_played": "Izinqumo ezimbi: Ukukhetha Okunzima",
+  "achievementTitle_generic_truth_dare_played": "Iqiniso noma Isibindi: Ukuhamba Kwakho",
+  "achievementTitle_generic_versus_played": "Umqhudelwano: Umncintiswano wokuqala",
+  "achievementTitle_halloween_jokers": "Ama-joker amane okuphela komhlaba",
+  "achievementTitle_horse_race_four_suits": "Umjaho Wamahhashi: Amasudi Amane",
+  "achievementTitle_horse_race_played": "Umjaho Wamahhashi: Umugqa Wokuqala",
+  "achievementTitle_impostor_100": "Umkhohlisi: Ingcweti yokukhohlisa",
+  "achievementTitle_impostor_all": "Umkhohlisi: Ingwazi",
+  "achievementTitle_impostor_role_master": "Ingcweti yazo zonke izindima",
+  "achievementTitle_minigame_explorer": "Umhloli wemidlalo emincane",
+  "achievementTitle_most_likely_legend": "Okungenzeka Inganekwane",
+  "achievementTitle_never_100": "Angikaze Ngike Ngake: Umqali",
+  "achievementTitle_never_300": "Angikaze Ngike Ngake: Njalo",
+  "achievementTitle_never_500": "Angikaze Ngike Ngake: Expert",
+  "achievementTitle_never_all": "Angikaze Ngake Ngake: Legend",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Master of Ukugembula",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Beka Ukubhejwa Kwakho",
+  "achievementTitle_team_challenge_champion": "Umpetha wezinselele zeqembu",
+  "achievementTitle_terrible_decisions_expert": "Isazi Sezinqumo Ezimbi",
+  "achievementTitle_truth_seeker": "Iqiniso noma Isibindi: Umfuni Weqiniso",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Qeda isiphuzo!",
+  "achievementTitle_wombo_combo_champion": "Umpetha we-Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Isazi se-Wombo Combo",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Incwadi yomthetho",
+  "add": "Engeza",
+  "addNamesHint": "Engeza amagama",
+  "addNamesUnlockModes": "Engeza abadlali ukuze uvule ezinye izindlela zokudlala, izinselelo nemibuzo",
+  "adultWarning": "Lolu hlelo lokusebenza luqukethe izihloko zabantu abadala nezinkomba zotshwala. Luhloselwe abantu abadala kuphela",
+  "appearanceApply": "Sebenzisa",
+  "appearanceBlue": "Oluhlaza okwesibhakabhaka",
+  "appearanceButton": "Inkinobho {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Imodi emnyama",
+  "appearanceEventInterface": "Isixhumi semicimbi",
+  "appearanceGreen": "Oluhlaza okotshani",
+  "appearanceInvalidColor": "Okumhlophe nokumnyama akuvunyelwe.",
+  "appearanceLightColor": "Umbala wesixhumi esikhanyayo",
+  "appearanceNormalOnly": "Kusebenza esixhumini esijwayelekile; imicimbi igcina imibala yayo.",
+  "appearanceRed": "Obomvu",
+  "appearanceTitle": "Ukubukeka",
+  "appStartupFailed": "Ayikwazanga ukuqala Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Emuva",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Bheja ihhashi ocabanga ukuthi lizowina",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Iqembu eliluhlaza okwesibhakabhaka",
+  "boardModeNormal": "Okuvamile",
+  "boardModeWithAlcohol": "Ngotshwala",
+  "bugReportAdditionalInfoHint": "Kwenzekeni? Ubulindele ukuthi kwenzekeni?",
+  "bugReportAdditionalInfoLabel": "Ulwazi olwengeziwe",
+  "bugReportCategoryFunctionality": "Ukusebenza",
+  "bugReportCategoryOther": "Okunye",
+  "bugReportCategoryTranslation": "Ukuhumusha",
+  "bugReportDiagnosticsNote": "Idatha yobuchwepheshe yesikrini samanje ifakwa ngokuzenzakalela. Amagama abadlali awafakwa.",
+  "bugReportSend": "Thumela umbiko",
+  "bugReportSendFailed": "Ayikwazanga ukuthumela umbiko",
+  "bugReportSendFailedCopied": "Ayikwazanga ukuthumela. Umbiko ukopishelwe ebhodini lokunamathisela.",
+  "bugReportSending": "Iyathumela…",
+  "bugReportSent": "Umbiko uthunyelwe ngempumelelo",
+  "bugReportTitle": "Bika iphutha",
+  "bugReportTypeLabel": "Uhlobo lwephutha",
+  "cellChallengeTitle": "Inselelo",
+  "cellGeekQuestionTitle": "Umbuzo we-geek",
+  "cellLabel": "Isikwele:",
+  "cellNumber": "Isikwele {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Umthetho",
+  "changesSavedAutomatically": "Izinguquko zigcinwa ngokuzenzakalela",
+  "cheers": "Impilo 🍻",
+  "choose": "Khetha:",
+  "christmasGoodTeam": "Izingane ezinhle",
+  "christmasNaughtyTeam": "Izingane ezigangile",
+  "communistRoundContent": "UMZUNGEZO WAMAKHOMUNISTI ☭: uma umdlali oyedwa kufanele aphuze, wonke umuntu uyaphuza",
+  "communistRoundTitle": "UMZUNGEZO WAMAKHOMUNISTI!",
+  "congratulations": "Siyakuhalalisela!",
+  "continueButton": "Qhubeka",
+  "currentPlayers": "Abadlali bamanje ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "INSELELO",
+  "deck": "Idekhi",
+  "deckCards": "{count, plural, =0{amakhadi 0} =1{ikhadi 1} other{amakhadi {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Amakhadi alahliwe",
+  "drawCard": "Donsa ikhadi",
+  "drinkActionTitle": "Phuza uqede!",
+  "drinkForEachMissing": "Phuza ngakunye ongakushongo",
+  "drinkingRules": "Imithetho yokuphuza utshwala",
+  "drinksHidalgos": "{count, plural, =1{PHUZA INGILAZI 1} other{PHUZA IZINGILAZI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{PHUZA OKUNCANE 1} other{PHUZA OKUNCANE {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Phuza!",
+  "duplicateName": "Leli gama selikhona",
+  "empty": "Akunalutho",
+  "enterName": "Sicela ufake igama",
+  "everyoneDrinks": "Wonke umuntu uyaphuza!",
+  "everyoneFinishesDrink": "Wonke umuntu uqeda isiphuzo sakhe!",
+  "everyoneWins": "Bonke bayawina!",
+  "firstPlayer": "Umdlali wokuqala",
+  "fortuneWheel": "Isondo lenhlanhla",
+  "frikiQuestionPenalty": "Ongakwazi ukuphendula noma ophinda impendulo uqeda isiphuzo sakhe",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Iphutha: Ibhodi ayilungiselelwe",
+  "gameDrinkRoulette": "I-roulette yokuphuza",
+  "gameHorseRace": "Umjaho wamahhashi",
+  "gameImpostor": "Umkhohlisi",
+  "gameMostLikely": "Ubani okungenzeka kakhulu ukuthi...?",
+  "gameTerribleDecisions": "Izinqumo ezimbi",
+  "gameTruthDare": "Iqiniso noma inselelo",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Angikaze ngi...",
+  "hidalgoCount": "{count, plural, =1{ingilazi 1} other{izingilazi {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Vula uhlelo lokusebenza kanye ukuze uvule i-widget",
+  "horseRaceProgressA11y": "{suit}: isigaba {position} kwezingu-{total}",
+  "impostorTextAllImpostorsFound": "Kwatholakala bonke abakhohlisi!",
+  "impostorTextAtLeastThree": "Kudingeka okungenani abadlali abangu-3.",
+  "impostorTextBeginDiscussion": "Qala ingxoxo",
+  "impostorTextChooseElimination": "Khetha ukuthi uzosusa bani. Awukwazi ukuvotela wena.",
+  "impostorTextConfirmVote": "Qinisekisa ivoti",
+  "impostorTextDescribeWords": "Chaza amagama ngaphandle kokuwasho ngokuqondile. Thola ukuthi ubani ozenzisayo.",
+  "impostorTextEliminatedPlayer": "Umdlali osusiwe",
+  "impostorTextEveryonesRoles": "Izindima zawo wonke umuntu",
+  "impostorTextFinishRevealRoles": "Qeda futhi uveze izindima",
+  "impostorTextFirstToSpeak": "Okokuqala ukukhuluma",
+  "impostorTextGameOver": "Umdlalo uphelile",
+  "impostorTextHideCard": "Fihla ikhadi",
+  "impostorTextImpostor": "Umkhohlisi",
+  "impostorTextImpostorCard": "Wena ungumkhohlisi. Ungazivezi!",
+  "impostorTextImpostorCounter": "Abakhohlisi (alikho igama)",
+  "impostorTextImpostorsWin": "Abakhohlisi bayalingana noma bayabadlula abadlali abasele.",
+  "impostorTextKeyWords": "Amagama ayisihluthulelo",
+  "impostorTextKeyWordsInfo": "Ubuningi begama elingukhiye elilodwa kubo bonke abantu ababili abavamile (kufika kwabathathu). Amagama ayasakazwa: umdlali ngamunye uthola ikhadi elilodwa nje.",
+  "impostorTextManualVotingInfo": "Nquma ukuthi nizovota kanjani nina. Uhlelo lokusebenza ngeke luqoqe lawo mavoti.",
+  "impostorTextMultipleRounds": "Imijikelezo yokuvota eminingi",
+  "impostorTextMultipleRoundsInfo": "Phinda kuze kutholakale bonke abakhohlisi noma belingana nenani labanye abadlali abasele.",
+  "impostorTextNewGame": "Umdlalo omusha",
+  "impostorTextNextPlayer": "Umdlali olandelayo",
+  "impostorTextNextRound": "Umzuliswano olandelayo",
+  "impostorTextPassTo": "Dlulela ku",
+  "impostorTextPassVoter": "Dlulisela idivayisi kumvoti. Akekho omunye okufanele abone ukukhetha.",
+  "impostorTextPlayerCount": "{count} abadlali",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Okuvamile",
+  "impostorTextRevealCard": "Veza ikhadi",
+  "impostorTextRoleLimits": "Abakhohlisi: ngaphansi ngokuqinile kwesigamu. Abakhohlisi nabacashile kuhlangene: okungenani uhhafu wabadlali.",
+  "impostorTextRoleValue": "Iqhaza: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Idatha ye-{round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Ikhadi lakho eliyimfihlo",
+  "impostorTextSecretVoting": "Ukuvota okuyimfihlo",
+  "impostorTextSecretVotingInfo": "Umdlali ngamunye uvota ngasese.",
+  "impostorTextSeeFinalResult": "Bona umphumela wokugcina",
+  "impostorTextSetUpGame": "Setha umdlalo",
+  "impostorTextShowCandidates": "Bonisa amakhandidethi",
+  "impostorTextStartError": "Ayikwazanga ukuqala umdlalo. Hlola izilungiselelo.",
+  "impostorTextStartGame": "Qala umdlalo",
+  "impostorTextStartSecretVoting": "Qala ukuvota okuyimfihlo",
+  "impostorTextTimeToGiveClues": "Isikhathi sokunikeza imikhondo!",
+  "impostorTextUndercover": "I-Undercover",
+  "impostorTextUndercoverCounter": "I-Undercover (igama elifanayo)",
+  "impostorTextUndercoverInfo": "Umdlali ocashile ubona igama elihlukile futhi akayazi indima yakhe.",
+  "impostorTextVoteAgain": "Vota futhi",
+  "impostorTextVotesCount": "{count} amavoti",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Ukuvota kuqediwe.",
+  "impostorTextVotingResults": "Imiphumela yokuvota",
+  "impostorTextVotingTie": "I-Thai: akekho osusiwe.",
+  "lastPlayer": "Umdlali wokugcina",
+  "losingTeamDrinks": "Iqembu elihluliwe liyaphuza",
+  "managePlayers": "Phatha abadlali",
+  "managePlayersButton": "Phatha abadlali",
+  "manageTeam": "Phatha iqembu",
+  "mostLikelyUpper": "UBANI OKUNGENZEKA KAKHULU UKUTHI...?",
+  "myBets": "Ukubheja kwami:",
+  "nameTooLong": "Igama alikwazi ukudlula izinhlamvu eziyi-15",
+  "next": "Okulandelayo",
+  "nextChallenge": "Inselelo elandelayo",
+  "nextPlayer": "Umdlali olandelayo",
+  "noBetsYet": "Akukho ukubheja okwamanje",
+  "noChanges": "AKUKHO IZINGUQUKO",
+  "placeYourBets": "Bhejani!",
+  "playAgain": "Dlala futhi",
+  "playerNameHint": "Igama lomdlali",
+  "playersLabel": "Abadlali:",
+  "playersReady": "{count, plural, =1{umdlali 1 ulungile} other{abadlali {count} balungile}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} uwine umdlalo",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Wonke umuntu uyaphendula; iqembu elincane liyaphuza",
+  "preferenceTitle": "Yikuphi ongakhetha?",
+  "previous": "Okwangaphambilini",
+  "privacyOptionsTooltip": "Izinketho zobumfihlo",
+  "raceAboutToStart": "Umjaho usuzoqala!",
+  "redTeam": "Iqembu elibomvu",
+  "rewardShop_balance": "Ibhalansi",
+  "rewardShop_billiards": "Ibhola le-billiard",
+  "rewardShop_bowling": "Iphini le-bowling",
+  "rewardShop_bunny": "Unogwaja wePhasika",
+  "rewardShop_buy": "Thenga",
+  "rewardShop_can": "Ikani lesiphuzo esinegesi",
+  "rewardShop_controller": "Isilawuli somdlalo",
+  "rewardShop_dart": "Umcibisholo we-darts",
+  "rewardShop_disco": "Ibhola le-disco",
+  "rewardShop_fortuneWheel": "Isondo lenhlanhla",
+  "rewardShop_gift": "USanta Claus",
+  "rewardShop_glass": "Ingilazi engenalutho",
+  "rewardShop_heel": "Isicathulo esinesithende esiphakeme",
+  "rewardShop_horse": "Ihhashi",
+  "rewardShop_ice": "Iqhwa eliyikhyubhu",
+  "rewardShop_images": "Izithonjana zabadlali",
+  "rewardShop_impostor": "Umkhohlisi",
+  "rewardShop_joker": "UJoker",
+  "rewardShop_linkedPlayers": "Xhumanisa abadlali",
+  "rewardShop_manualIcons": "Khetha izithonjana zabadlali",
+  "rewardShop_nextRefresh": "Sizovuselelwa ngemva kwe-{time}",
+  "rewardShop_phone": "Ucingo",
+  "rewardShop_pumpkin": "Ithanga",
+  "rewardShop_soda": "Ibhodlela lesiphuzo esinegesi",
+  "rewardShop_title": "Isitolo semiklomelo",
+  "rouletteBlack": "Mnyama",
+  "rouletteBlackUpper": "MNYAMA",
+  "rouletteColorResult": "Umbala: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Ikholomu 1",
+  "rouletteColumnThree": "Ikholomu 3",
+  "rouletteColumnTwo": "Ikholomu 2",
+  "rouletteEven": "Ngokulingana",
+  "rouletteEvenUpper": "LINGANA",
+  "rouletteFirstDozen": "Idazini 1",
+  "rouletteGreen": "Luhlaza",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Okungalingani",
+  "rouletteOddUpper": "AKULINGANI",
+  "roulettePayoutTwoToOne": "2 ku-1",
+  "rouletteRed": "Bomvu",
+  "rouletteRedUpper": "BOMVU",
+  "rouletteResult": "Umphumela we-roulette",
+  "rouletteSecondDozen": "Idazini 2",
+  "rouletteThirdDozen": "Idazini 3",
+  "secondsRemaining": "imizuzwana esele",
+  "selectedPlayerDrinks": "Umdlali okhethiwe uyaphuza",
+  "sipCount": "{count, plural, =1{ukuphuza okuncane 1} other{ukuphuza okuncane {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Yeqa isibali sikhathi",
+  "spinRoulette": "Zungezisa i-roulette",
+  "startRace": "Qala umjaho",
+  "startTimer": "Qala isibali sikhathi",
+  "suitBastos": "Izinduku",
+  "suitCopas": "Izinkomishi",
+  "suitEspadas": "Izinkemba",
+  "suitOros": "Izinhlamvu zemali",
+  "supportLicenses": "Mayelana ne-Wombo Combo",
+  "supportOnlineProjects": "Ungangisiza ngigcine amaphrojekthi ami esebenza ku-inthanethi!",
+  "supportOpenLinkFailed": "Ayikwazanga ukuvula isixhumanisi.",
+  "supportOtherProjects": "Amanye amaphrojekthi",
+  "supportProjectTooltip": "Sekela iphrojekthi",
+  "tapAnywhereToContinue": "Thepha noma kuphi ukuze uqhubeke",
+  "tapDiceToRoll": "Thepha idayisi\nukuze uliphonse",
+  "tapToSkip": "Thepha ukuze weqe",
+  "teams": "Amaqembu",
+  "thanksForPlaying": "Siyabonga ngokudlala i-Wombo Combo!",
+  "thoseWhoDidDrink": "Labo abakwenzile noma abenzelwe khona bayaphuza! 🍻",
+  "timeUp": "Isikhathi siphelile!",
+  "truthTitle": "Iqiniso",
+  "truthUpper": "IQINISO",
+  "turnOf": "Ithuba lika:",
+  "versusTextArmWrestle": "Ukubambana kwengalo",
+  "versusTextArmWrestleInfo": "Beka izindololwane zakho phezu kwetafula elizinzile, hlanganisa izandla bese uzama ukwehlisa isandla somunye umdlali. Yeka ngokushesha uma kubuhlungu.",
+  "versusTextBetPrompt": "Ucabanga ukuthi ubani ozowina? Beka ukubheja kwakho!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Cela ikhadi",
+  "versusTextBlackjackInfo": "Umdlali ngamunye uthola amakhadi amabili. Angacela amanye noma ame. Othola amaphuzu amaningi angadluli ku-21 uyawina.",
+  "versusTextBlackjackStand": "Yima",
+  "versusTextBoardMatch": "---- no ---- bancintisana ku-****",
+  "versusTextCard": "Ikhadi",
+  "versusTextCardMatch": "Amakhadi afanayo",
+  "versusTextCardMatchCorrect": "Kulungile! +1",
+  "versusTextCardMatchFalse": "Akulungile! -1",
+  "versusTextCardMatchInfo": "Buka amakhadi amabili imizuzwana engu-20. Uma zombili zibonisa inani elifanayo, thepha inkinobho yakho ngaphambi komunye umdlali. Ukuthepha okulungile kokuqala kuzuza iphoyinti elingu-1; ukuthepha uma amanani ehluka kubiza iphoyinti elingu-1. Ukuwina amaphuzu aphezulu.",
+  "versusTextCardMatchRound": "Bhangqa",
+  "versusTextCardMatchTap": "UMESHI!",
+  "versusTextCardRank": "isikhundla",
+  "versusTextCell": "Isikwele",
+  "versusTextClockPass": "Dlulisela ucingo ku",
+  "versusTextClockRunning": "Isikhathi sifihliwe. Yima eduze ngangokunokwenzeka kumasekhondi amahlanu.",
+  "versusTextClockStart": "Qala isibali sikhathi",
+  "versusTextClockStop": "IMA!",
+  "versusTextClockTarget": "Ithagethi: 5.000 s",
+  "versusTextClose": "Vala",
+  "versusTextClover": "i-clover",
+  "versusTextCoin": "uhlamvu lwemali",
+  "versusTextCrown": "umqhele",
+  "versusTextDanceDuel": "Impi yokudansa",
+  "versusTextDanceDuelInfo": "Kokubili kudansa imizuzwana engama-20 kuya engomeni noma kusigqi esikhethwe yiqembu. Bonke abanye bakhetha owinile.",
+  "versusTextDiamond": "idayimane",
+  "versusTextDiceDuel": "Umncintiswano wamadayi",
+  "versusTextDiceDuelInfo": "Umdlali ngamunye uphonsa idayisi elilodwa. Inombolo enkulu iyawina; uma zilingana, kuyadonsana.",
+  "versusTextDiceRoll": "Phonsa idayisi",
+  "versusTextDraw": "Dweba!",
+  "versusTextEmptyCell": "ayinalutho",
+  "versusTextFaceDown": "ubuso bubheke phansi",
+  "versusTextFashionShow": "Catwalk duel",
+  "versusTextFashionShowInfo": "Shintshanani ngokuhamba umzila wakho wezindiza wokuqala. Ngamunye wenu unemizuzwana engama-20. Iqembu ivotela i-catwalk ehamba phambili.",
+  "versusTextFlexibilityDuel": "I-duel evumelana nezimo",
+  "versusTextFlexibilityDuelInfo": "Yima ngamadolo aqondile bese uzama ukuthinta izinzwane zakho. Umdlali ofinyelela kude ngaphandle kokugoba amadolo uyawina. Ungaphoqi ukwelula.",
+  "versusTextFloorRaceDuel": "Umjaho waphansi",
+  "versusTextFloorRaceDuelInfo": "Phansi esitezi esicacile, esiphephile, bobabili balala phansi benemilenze ndawonye nezingalo eduze komzimba. Qhudelana entanjeni okuvunyelwene ngayo eduze ngaphandle kokuma. Yima uma ungakhululekile.",
+  "versusTextHeart": "inhliziyo",
+  "versusTextHigher": "Phezulu",
+  "versusTextHigherContinue": "Ikhadi elilandelayo",
+  "versusTextHigherCorrect": "Kulungile!",
+  "versusTextHigherLower": "Phezulu noma ngaphansi",
+  "versusTextHigherLowerInfo": "Nishintshane ngocingo. Umdlali ngamunye ubikezela ukuthi ikhadi elilandelayo lizoba phezulu noma ngaphansi, izikhathi ezinhlanu. I-Ace iphakeme kakhulu; izibikezelo ezifanele kakhulu ziyawina.",
+  "versusTextHigherPass": "Dlulisela ucingo ku",
+  "versusTextHigherProgress": "Ukubikezela",
+  "versusTextHigherReady": "Bonisa ikhadi lami",
+  "versusTextHigherWrong": "Hhayi impela!",
+  "versusTextHighFive": "I-Reflex duel",
+  "versusTextHighFiveInfo": "Yelula izandla zakho. Zama ukuthinta isandla somunye umdlali ngaphambi kokuthi asikhiphe. Shintsha izindima ngemva komzamo ngamunye.",
+  "versusTextJokeDuel": "Bad joke duel",
+  "versusTextJokeDuelInfo": "Nishintshane ngokuxoxa amahlaya angasile ngaphandle kokuhleka. Umdlali wokuqala ukuhleka wehluliwe. Uma kungahleki, iqembu likhetha okuhlekisayo.",
+  "versusTextLightFalseStart": "Isiqalo esingamanga",
+  "versusTextLightFinished": "Kuqediwe",
+  "versusTextLightNoReaction": "Akukho ukusabela",
+  "versusTextLightNow": "HAMBA!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightWait": "LINDA",
+  "versusTextLower": "Phansi",
+  "versusTextMatched": "ifanisiwe",
+  "versusTextMemory": "Inkumbulo",
+  "versusTextMemoryInfo": "Thola amapheya afanayo. Okufanayo kukunikeza elinye ithuba.",
+  "versusTextObjectFlirtDuel": "I-duel ye-charm yento",
+  "versusTextObjectFlirtDuelInfo": "Umdlali ngamunye wenza ukudlala, ukuncoma okuhlakaniphile entweni engaphili, njengesibani noma umcamelo. Iqembu ivotela ukusebenza okuhlekisayo.",
+  "versusTextOddsEvens": "Odds noma izilinganiso",
+  "versusTextOddsEvensInfo": "Khetha okungajwayelekile noma okulinganayo, bese ubonisa iminwe engu-0 kuye kwemi-5 ngesikhathi esisodwa. Bangeze ukuze uthole owinile.",
+  "versusTextParanormalStoryDuel": "Izindaba Paranormal",
+  "versusTextParanormalStoryDuelInfo": "Umdlali ngamunye wabelana ngendaba yakhe exakile noma eyimfihlakalo. Iqembu ivotela indaba ehlaba umxhwele kakhulu.",
+  "versusTextPerfectTimer": "Isitophuwashi esiphelele",
+  "versusTextPerfectTimerInfo": "Umdlali ngamunye uzama ngokuyimfihlo ukumisa isibali sikhathi ngamasekhondi angu-5,000 ncamashi. Dlulisa ifoni phakathi kokushintshana. Oseduzane uyawina.",
+  "versusTextPoker": "5-Amakhadi Dweba Poker",
+  "versusTextPokerDraw": "Qinisekisa isandla",
+  "versusTextPokerIntro": "Umdlali ngamunye uthola amakhadi amahlanu futhi angashintsha afika kwamathathu. Isandla esingcono kakhulu siyawina. Dlulisa ifoni phakathi kokushintshana.",
+  "versusTextPokerPass": "Dlulisa ifoni kumdlali oqanjwe igama. Yibo kuphela okufanele baveze isandla sabo.",
+  "versusTextPokerReveal": "Veza amakhadi ami",
+  "versusTextPokerSelection": "Khetha amakhadi afika kwamathathu ozowashintsha, noma ugcine wonke amahlanu.",
+  "versusTextPong": "I-Retro Pong",
+  "versusTextPongField": "Isithombe se-Pong. Shelelisela i-paddle ephezulu noma engezansi ngokuvundlile.",
+  "versusTextPongInfo": "Umdlali ngamunye ulawula i-paddle ekugcineni kocingo. Amaphuzu okuqala kuya kwangu-3 awinile.",
+  "versusTextPrecision": "Ukunemba",
+  "versusTextPrecisionAttempt": "Umzamo",
+  "versusTextPrecisionInfo": "Bobabili abadlali bamisa owabo umaka onyakazayo eduze nendawo ngangokunokwenzeka. Unemizamo emi-3 ngakunye namasekhondi angu-15 isiyonke. Umzamo ngamunye uzuza amaphuzu afinyelela kwangu-100; inani eliphakeme kakhulu eliwinayo.",
+  "versusTextPrecisionLast": "Umzamo wokugcina",
+  "versusTextPrecisionPoints": "amaphuzu",
+  "versusTextPrecisionStop": "YIMA!",
+  "versusTextPrecisionTarget": "Misa umaka onyakazayo phakathi nendawo",
+  "versusTextPushUpDuel": "Push-up duel",
+  "versusTextPushUpDuelInfo": "Kokubili kwenza ama-push-ups alawulwayo amaningi ngangokunokwenzeka ngemizuzwana engama-20. Bala kuphela izimpinda eziqedwe kahle; the higher number wins. Stop if you feel pain.",
+  "versusTextRockPaper": "Itshe, iphepha, isikelo",
+  "versusTextRockPaperInfo": "Kokuthathu, kokubili kubonisa idwala, iphepha noma isikelo. Okungcono kakhulu kokuthathu.",
+  "versusTextSpade": "ifosholo",
+  "versusTextSquatDuel": "Squat duel",
+  "versusTextSquatDuelInfo": "Bobabili benza ama-squats amaningi alawulwayo ngangokunokwenzeka ngemizuzwana engu-20. Bala kuphela ama-squats aqedwe kahle; the higher number wins. Stop if you feel pain.",
+  "versusTextStaring": "Umncintiswano wokudlala",
+  "versusTextStaringInfo": "Babukane emehlweni. Owokuqala ukucwayiza noma ukuhleka uyalahlekelwa.",
+  "versusTextStart": "Qala",
+  "versusTextTap": "TAP!",
+  "versusTextTapRace": "Thepha i-sprint",
+  "versusTextTapRaceInfo": "Bobabili abadlali bachofoza inkinobho yabo ngokushesha ngangokunokwenzeka imizuzwana eyi-10. Isikolo esiphezulu siyawina.",
+  "versusTextThumbWar": "Impi yezithupha",
+  "versusTextThumbWarInfo": "Khiya izandla bese uzama ukuphina isithupha somunye umdlali imizuzwana emithathu.",
+  "versusTextTicTacToe": "I-Tic-tac-zwane",
+  "versusTextTicTacToeInfo": "Shintshanani. Yenza umugqa wabathathu ukuze uwine.",
+  "versusTextTrafficLight": "Isibani sethrafikhi",
+  "versusTextTrafficLightInfo": "Linda okuluhlaza, bese uthepha eyakho inkinobho. Ukuthepha ngenkathi kubomvu kuyisiqalo esingamanga futhi kuyalahleka. Ukusabela okushesha kakhulu kuyawina.",
+  "versusTextTurn": "Vula:",
+  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuelInfo": "Bobabili abadlali benza umdanso we-twerk omfushane. Iqembu ivotela ukusebenza koqobo; ukujoyina kungokuzithandela.",
+  "versusTextVersus": "Ngokuphambene",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Ofunwayo",
+  "versusTextWantedFind": "Thola",
+  "versusTextWantedInfo": "Thola izithonjana ezi-3 ezifanayo phakathi kwezithombe ezinyakazayo ezingama-35 emkhakheni wakho. Okokuqala ukuthola wonke ama-wins angu-3. Ngemva kwemizuzwana engu-20, amaphuzu aphezulu ayawina; amaphuzu alinganayo ayalingana.",
+  "versusTextWins": "uyawina!",
+  "volumeTooltip": "Ivolumu",
+  "wait": "Linda...",
+  "webLoadGamesFailed": "Ayikwazanga ukulayisha imidlalo. Hlola uxhumano lwakho.",
+  "whatDoYouPreferUpper": "YIKUPHI ONGAKHETHA?",
+  "winsHidalgosToDistribute": "{count, plural, =1{WINA INGILAZI 1 UKUNIKA ABANYE} other{WINA IZINGILAZI {count} UKUNIKA ABANYE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WINA UKUPHUZA OKUNCANE 1 UKUNIKA ABANYE} other{WINA UKUPHUZA OKUNCANE {count} UKUNIKA ABANYE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "ANGIKAZE NGI..."
+}

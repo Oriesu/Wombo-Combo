@@ -1,0 +1,44 @@
+{
+  "@@locale": "es_AR",
+  "addNamesUnlockModes": "Agregá jugadores para desbloquear más modos, retos y preguntas",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Con alcohol",
+  "choose": "Elegí:",
+  "drinkForEachMissing": "Tomá por cada una que te falte",
+  "drinkingRules": "Reglas de beber",
+  "drinksHidalgos": "{count, plural, =1{TOMÁ 1 COPA} other{TOMÁ {count} COPAS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{TOMÁ 1 TRAGO} other{TOMÁ {count} TRAGOS}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "enterName": "Por favor, ingresá un nombre",
+  "everyoneWins": "¡Todos ganan!",
+  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago",
+  "game321Drink": "¡3, 2, 1...!",
+  "homeWidgetFirstLaunch": "Abrí la app una vez para activar el widget",
+  "losingTeamDrinks": "El equipo perdedor bebe",
+  "supportLicenses": "Sobre Wombo Combo",
+  "tapAnywhereToContinue": "Tocá en cualquier lado para continuar",
+  "tapDiceToRoll": "Tocá el dado\npara tirar",
+  "tapToSkip": "Tocá para omitir",
+  "versusTextBoardMatch": "---- y ---- se enfrentan en ****",
+  "winsHidalgosToDistribute": "{count, plural, =1{GANÁ 1 COPA PARA REPARTIR} other{GANÁ {count} COPAS PARA REPARTIR}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

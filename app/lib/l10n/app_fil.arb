@@ -1,0 +1,604 @@
+{
+  "@@locale": "fil",
+  "achievementDescription_christmas_list_switch": "Ilipat ang isang manlalaro sa pagitan ng listahan ni Santa ng mababait at makukulit na bata tuwing Pasko.",
+  "achievementDescription_countdown_100": "Tuklasin ang 100 tanong sa 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Tuklasin ang 300 tanong sa 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Tuklasin ang lahat ng tanong sa 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Tuklasin ang 100 hamon.",
+  "achievementDescription_daredevil_all": "Tuklasin ang lahat ng hamon.",
+  "achievementDescription_easter_eggs": "Hanapin ang pitong nakatagong itlog sa Pasko ng Pagkabuhay.",
+  "achievementDescription_filthy_rich": "Mag-ipon ng 1,000 puntos sa iyong balanse.",
+  "achievementDescription_generic_321_played": "Maglaro ng 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Subukan ang lahat ng mode ng laro.",
+  "achievementDescription_generic_impostor_played": "Maglaro ng Impostor nang isang beses.",
+  "achievementDescription_generic_most_likely_played": "Maglaro ng Sino ang pinakamalamang.",
+  "achievementDescription_generic_never_played": "Maglaro ng Hindi Ko Pa Nagawa.",
+  "achievementDescription_generic_teams_played": "Maglaro ng Mga Hamon ng Koponan.",
+  "achievementDescription_generic_terrible_played": "Maglaro ng Mga Malalang Desisyon.",
+  "achievementDescription_generic_truth_dare_played": "Maglaro ng Katotohanan o Hamon.",
+  "achievementDescription_generic_versus_played": "Maglaro ng Versus nang isang beses.",
+  "achievementDescription_halloween_jokers": "Tuklasin ang apat na joker ng Halloween mula sa dalawang baraha.",
+  "achievementDescription_horse_race_four_suits": "Manalo gamit ang bawat isa sa apat na simbolo ng baraha.",
+  "achievementDescription_horse_race_played": "Magsimula ng karera ng kabayo.",
+  "achievementDescription_impostor_100": "Tuklasin ang 100 magkakaibang salita ng mga sibilyan sa Impostor.",
+  "achievementDescription_impostor_all": "Tuklasin ang lahat ng salita ng mga sibilyan sa Impostor.",
+  "achievementDescription_impostor_role_master": "Manalo sa Impostor bilang sibilyan, impostor at infiltrator gamit ang iisang manlalaro.",
+  "achievementDescription_minigame_explorer": "Laruin ang lahat ng 13 minigame mula sa galeriya.",
+  "achievementDescription_most_likely_legend": "Tuklasin ang lahat ng tanong sa Sino ang pinakamalamang.",
+  "achievementDescription_never_100": "Tuklasin ang 100 pahayag sa Hindi Ko Pa Nagawa.",
+  "achievementDescription_never_300": "Tuklasin ang 300 pahayag sa Hindi Ko Pa Nagawa.",
+  "achievementDescription_never_500": "Tuklasin ang 500 pahayag sa Hindi Ko Pa Nagawa.",
+  "achievementDescription_never_all": "Tuklasin ang lahat ng pahayag sa Hindi Ko Pa Nagawa.",
+  "achievementDescription_roulette_master_of_gambling": "Manalo ng taya sa roulette sa zero.",
+  "achievementDescription_roulette_place_your_bets": "Maglaro ng roulette minsan.",
+  "achievementDescription_team_challenge_champion": "Tuklasin ang bawat hamon ng koponan.",
+  "achievementDescription_terrible_decisions_expert": "Tuklasin ang bawat kahila-hilakbot na desisyon.",
+  "achievementDescription_truth_seeker": "Tuklasin ang bawat katotohanan.",
+  "achievementDescription_wombo_combo_bottoms_up": "Tuklasin ang bawat hamon sa pag-inom.",
+  "achievementDescription_wombo_combo_champion": "Tapusin ang isang Wombo Combo na laro.",
+  "achievementDescription_wombo_combo_geek": "Tuklasin ang bawat tanong na pang-trivia.",
+  "achievementDescription_wombo_combo_rulebook": "Tuklasin ang bawat panuntunan.",
+  "achievementEasterEgg": "Nakatagong itlog ng Pasko ng Pagkabuhay",
+  "achievementsCount": "{completed} sa {total} ang na-unlock",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Hindi ma-load ang progreso.",
+  "achievementsLocked": "Naka-lock",
+  "achievementsPlayUnavailable": "Hindi available ang Google Play Games. Maaari mong tingnan ang iyong mga tagumpay dito.",
+  "achievementsRefreshProgress": "I-update ang progreso",
+  "achievementsTitle": "Mga tagumpay",
+  "achievementsUnlocked": "Na-unlock",
+  "achievementTitle_christmas_list_switch": "Pasko: Mula sa isang listahan patungo sa kabila",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Baguhan",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Dalubhasa",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Alamat",
+  "achievementTitle_daredevil_100": "Katotohanan o Hamon: Matapang",
+  "achievementTitle_daredevil_all": "Katotohanan o Hamon: Matapang II",
+  "achievementTitle_easter_eggs": "Pasko ng Pagkabuhay: Mangangaso ng itlog",
+  "achievementTitle_filthy_rich": "Sobrang yaman",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Simula ng bilang",
+  "achievementTitle_generic_all_played": "Tagapagsubok ng mga laro",
+  "achievementTitle_generic_impostor_played": "Impostor: Pinaghihinalaan",
+  "achievementTitle_generic_most_likely_played": "Sino ang pinakamalamang?: Unang pili",
+  "achievementTitle_generic_never_played": "Hindi Ko Pa Nagawa: Unang round",
+  "achievementTitle_generic_teams_played": "Mga Hamon ng Koponan: Manlalaro ng Koponan",
+  "achievementTitle_generic_terrible_played": "Mga Malalang Desisyon: Mahirap na Pagpipilian",
+  "achievementTitle_generic_truth_dare_played": "Katotohanan o Hamon: Ikaw Naman",
+  "achievementTitle_generic_versus_played": "Versus: Unang tunggalian",
+  "achievementTitle_halloween_jokers": "Ang apat na joker ng Apokalipsis",
+  "achievementTitle_horse_race_four_suits": "Karera ng Kabayo: Apat na simbolo",
+  "achievementTitle_horse_race_played": "Karera ng Kabayo: Panimulang Linya",
+  "achievementTitle_impostor_100": "Impostor: Dalubhasa sa panlilinlang",
+  "achievementTitle_impostor_all": "Impostor: Alamat",
+  "achievementTitle_impostor_role_master": "Dalubhasa sa lahat ng papel",
+  "achievementTitle_minigame_explorer": "Manlalakbay ng mga minigame",
+  "achievementTitle_most_likely_legend": "Alamat ng pinakamalamang",
+  "achievementTitle_never_100": "Hindi Ko Pa Nagawa: Baguhan",
+  "achievementTitle_never_300": "Hindi Ko Pa Nagawa: Palaging naglalaro",
+  "achievementTitle_never_500": "Hindi Ko Pa Nagawa: Eksperto",
+  "achievementTitle_never_all": "Hindi Ko Pa Nagawa: Alamat",
+  "achievementTitle_roulette_master_of_gambling": "Ruleta: Dalubhasa sa pagtaya",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Ilagay ang Iyong Taya",
+  "achievementTitle_team_challenge_champion": "Kampeon sa mga hamon ng koponan",
+  "achievementTitle_terrible_decisions_expert": "Eksperto sa Kakila-kilabot na mga Desisyon",
+  "achievementTitle_truth_seeker": "Katotohanan o Hamon: Tagahanap ng Katotohanan",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ubusan ng inumin",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Kampeon",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo: Mahilig sa trivia",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo: Aklat ng mga tuntunin",
+  "add": "Idagdag",
+  "addNamesHint": "Magdagdag ng pangalan",
+  "addNamesUnlockModes": "Magdagdag ng mga manlalaro para ma-unlock ang iba pang mga laro, hamon at tanong.",
+  "adultWarning": "May mga temang para sa mga nasa hustong gulang at mga pagbanggit sa alak ang app na ito. Para lamang ito sa mga nasa hustong gulang.",
+  "appearanceApply": "Ilapat",
+  "appearanceBlue": "Asul",
+  "appearanceButton": "Pindutan {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Madilim na mode",
+  "appearanceEventInterface": "Interface ng kaganapan",
+  "appearanceGreen": "Berde",
+  "appearanceInvalidColor": "Hindi pinapayagan ang puti at itim.",
+  "appearanceLightColor": "Kulay ng maliwanag na interface",
+  "appearanceNormalOnly": "Para sa normal na interface; mananatili ang mga kulay ng kaganapan.",
+  "appearanceRed": "Pula",
+  "appearanceTitle": "Hitsura",
+  "appStartupFailed": "Hindi masimulan ang Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Bumalik",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Tumaya sa kabayong sa tingin ninyo ay mananalo",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Asul na koponan",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "May alak",
+  "bugReportAdditionalInfoHint": "Ano ang nangyari? Ano ang inaasahan mong mangyari?",
+  "bugReportAdditionalInfoLabel": "Karagdagang impormasyon",
+  "bugReportCategoryFunctionality": "Pag-andar",
+  "bugReportCategoryOther": "Iba pa",
+  "bugReportCategoryTranslation": "Pagsasalin",
+  "bugReportDiagnosticsNote": "Awtomatikong isinasama ang teknikal na data ng kasalukuyang screen. Hindi kasama ang mga pangalan ng manlalaro.",
+  "bugReportSend": "Ipadala ang ulat",
+  "bugReportSendFailed": "Hindi maipadala ang ulat",
+  "bugReportSendFailedCopied": "Hindi maipadala. Kinopya ang ulat sa clipboard.",
+  "bugReportSending": "Ipinapadala…",
+  "bugReportSent": "Matagumpay na naipadala ang ulat",
+  "bugReportTitle": "Mag-ulat ng error",
+  "bugReportTypeLabel": "Uri ng error",
+  "cellChallengeTitle": "Hamon",
+  "cellGeekQuestionTitle": "Tanong na pang-geek",
+  "cellLabel": "Puwesto:",
+  "cellNumber": "Puwesto {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Panuntunan",
+  "changesSavedAutomatically": "Awtomatikong sine-save ang mga pagbabago",
+  "cheers": "Cheers 🍻",
+  "choose": "Pumili:",
+  "christmasGoodTeam": "Mababait na bata",
+  "christmasNaughtyTeam": "Makukulit na bata",
+  "communistRoundContent": "KOMUNISTANG ROUND ☭ Kapag kailangang uminom ang isang manlalaro, iinom ang lahat.",
+  "communistRoundTitle": "KOMUNISTANG ROUND!",
+  "congratulations": "Binabati kita!",
+  "continueButton": "Magpatuloy",
+  "currentPlayers": "Mga kasalukuyang manlalaro ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "HAMON",
+  "deck": "Bunton ng baraha",
+  "deckCards": "{count, plural, =0{0 baraha} =1{1 baraha} other{{count} baraha}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Mga itinapong baraha",
+  "drawCard": "Bumunot ng baraha",
+  "drinkActionTitle": "Inom!",
+  "drinkForEachMissing": "Uminom para sa bawat kulang",
+  "drinkingRules": "Mga tuntunin sa pag-inom",
+  "drinksHidalgos": "{count, plural, =1{UMINOM NG 1 BASO} other{UMINOM NG {count} BASO}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{UMINOM NG 1 LAGOK} other{UMINOM NG {count} LAGOK}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Inom!",
+  "duplicateName": "Mayroon nang ganitong pangalan",
+  "empty": "Walang laman",
+  "enterName": "Maglagay ng pangalan",
+  "everyoneDrinks": "Lahat iinom!",
+  "everyoneFinishesDrink": "Uubusin ng lahat ang kanilang inumin!",
+  "everyoneWins": "Panalo ang lahat!",
+  "firstPlayer": "Unang Manlalaro",
+  "fortuneWheel": "Gulong ng Suwerte",
+  "frikiQuestionPenalty": "Kapag walang maisip o may naulit, ubusin ang inumin",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Error: Hindi na-configure ang board",
+  "gameDrinkRoulette": "Ruleta ng Inuman",
+  "gameHorseRace": "Karera ng Kabayo",
+  "gameImpostor": "Impostor",
+  "gameMostLikely": "Sino ang pinakamalamang na...?",
+  "gameTerribleDecisions": "Kakila-kilabot na mga Desisyon",
+  "gameTruthDare": "Katotohanan o Hamon",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Hindi Ko Pa Nagawa",
+  "hidalgoCount": "{count, plural, =1{1 baso} other{{count} baso}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Buksan ang app nang isang beses para ma-activate ang widget",
+  "horseRaceProgressA11y": "{suit}: yugto {position} sa {total}",
+  "impostorTextAllImpostorsFound": "Lahat ng impostor ay natagpuan!",
+  "impostorTextAtLeastThree": "Hindi bababa sa 3 manlalaro ang kinakailangan.",
+  "impostorTextBeginDiscussion": "Simulan ang talakayan",
+  "impostorTextChooseElimination": "Piliin kung sino ang aalisin. Hindi ka maaaring bumoto para sa iyong sarili.",
+  "impostorTextConfirmVote": "Kumpirmahin ang boto",
+  "impostorTextDescribeWords": "Ilarawan ang mga salita nang hindi binabanggit ang mismong mga iyon. Tukuyin kung sino ang nagpapanggap.",
+  "impostorTextEliminatedPlayer": "Natanggal na manlalaro",
+  "impostorTextEveryonesRoles": "Mga tungkulin ng bawat isa",
+  "impostorTextFinishRevealRoles": "Tapusin at ipakita ang mga tungkulin",
+  "impostorTextFirstToSpeak": "Unang magsasalita",
+  "impostorTextGameOver": "Tapos na ang laro",
+  "impostorTextHideCard": "Itago ang baraha",
+  "impostorTextImpostor": "Impostor",
+  "impostorTextImpostorCard": "Ikaw ang impostor. Huwag magpahalata!",
+  "impostorTextImpostorCounter": "Mga impostor (walang salita)",
+  "impostorTextImpostorsWin": "Kasingdami o mas marami na ang mga impostor kaysa sa natitirang ibang manlalaro.",
+  "impostorTextKeyWords": "Susing salita",
+  "impostorTextKeyWordsInfo": "Pinakamaraming isang susing salita sa bawat dalawang karaniwang manlalaro (hanggang tatlo). Isang card lamang ang matatanggap ng bawat manlalaro.",
+  "impostorTextManualVotingInfo": "Magpasya kung paano bumoto sa iyong sarili. Hindi kukunin ng app ang mga boto na iyon.",
+  "impostorTextMultipleRounds": "Maramihang round ng botohan",
+  "impostorTextMultipleRoundsInfo": "Ulitin ang botohan hanggang matagpuan ang lahat ng impostor o maging kasingdami nila ang natitirang ibang manlalaro.",
+  "impostorTextNewGame": "Bagong laro",
+  "impostorTextNextPlayer": "Susunod na manlalaro",
+  "impostorTextNextRound": "Susunod na round",
+  "impostorTextPassTo": "Ipasa sa",
+  "impostorTextPassVoter": "Ipasa ang aparato sa botante. Walang ibang dapat makakita ng pagpipilian.",
+  "impostorTextPlayerCount": "{count} manlalaro",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Regular",
+  "impostorTextRevealCard": "Ipakita ang baraha",
+  "impostorTextRoleLimits": "Dapat mas kaunti sa kalahati ang mga impostor. Hindi maaaring lumampas sa kalahati ng mga manlalaro ang kabuuang bilang ng impostor at undercover.",
+  "impostorTextRoleValue": "Tungkulin: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Round {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Ang iyong lihim na baraha",
+  "impostorTextSecretVoting": "Lihim na pagboto",
+  "impostorTextSecretVotingInfo": "Ang bawat manlalaro ay bumoto nang pribado.",
+  "impostorTextSeeFinalResult": "Tingnan ang huling resulta",
+  "impostorTextSetUpGame": "I-set up ang laro",
+  "impostorTextShowCandidates": "Ipakita ang mga kandidato",
+  "impostorTextStartError": "Hindi masimulan ang laro. Suriin ang mga setting.",
+  "impostorTextStartGame": "Simulan ang laro",
+  "impostorTextStartSecretVoting": "Simulan ang lihim na pagboto",
+  "impostorTextTimeToGiveClues": "Oras na para magbigay ng mga pahiwatig!",
+  "impostorTextUndercover": "Undercover",
+  "impostorTextUndercoverCounter": "Undercover (katulad na salita)",
+  "impostorTextUndercoverInfo": "Ibang salita ang nakikita ng undercover na manlalaro at hindi niya alam ang kaniyang papel.",
+  "impostorTextVoteAgain": "Bumoto muli",
+  "impostorTextVotesCount": "{count} boto",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Kumpleto na ang botohan.",
+  "impostorTextVotingResults": "Mga resulta ng pagboto",
+  "impostorTextVotingTie": "Tabla: walang natanggal.",
+  "lastPlayer": "Huling Manlalaro",
+  "losingTeamDrinks": "Iinom ang natalong koponan",
+  "managePlayers": "Pamahalaan ang mga manlalaro",
+  "managePlayersButton": "Pamahalaan ang mga manlalaro",
+  "manageTeam": "Pamahalaan ang koponan",
+  "mostLikelyUpper": "SINO ANG PINAKA-MALAMANG?",
+  "myBets": "Mga Taya Ko:",
+  "nameTooLong": "Hindi maaaring lumampas sa 15 karakter ang pangalan",
+  "next": "Susunod",
+  "nextChallenge": "Susunod na hamon",
+  "nextPlayer": "Susunod na Manlalaro",
+  "noBetsYet": "Wala pang taya",
+  "noChanges": "WALANG PAGBABAGO",
+  "placeYourBets": "Ilagay ang inyong mga taya!",
+  "playAgain": "Maglaro muli",
+  "playerNameHint": "Pangalan ng manlalaro",
+  "playersLabel": "Mga manlalaro:",
+  "playersReady": "{count, plural, =1{1 manlalaro ang handa} other{{count} manlalaro ang handa}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "Nanalo si {player} sa laro",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Lahat sasagot, iinom ang nasa minorya",
+  "preferenceTitle": "Alin ang mas gusto mo?",
+  "previous": "Nakaraan",
+  "privacyOptionsTooltip": "Mga opsyon sa privacy",
+  "raceAboutToStart": "Magsisimula na ang karera!",
+  "redTeam": "Pulang koponan",
+  "rewardShop_balance": "Balanse",
+  "rewardShop_billiards": "Bola ng bilyar",
+  "rewardShop_bowling": "Bowling pin",
+  "rewardShop_bunny": "Kuneho ng Pasko ng Pagkabuhay",
+  "rewardShop_buy": "Bilhin",
+  "rewardShop_can": "Lata ng soft drink",
+  "rewardShop_controller": "Game controller",
+  "rewardShop_dart": "Dart",
+  "rewardShop_disco": "Disco ball",
+  "rewardShop_fortuneWheel": "Gulong ng kapalaran",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Basong walang laman",
+  "rewardShop_heel": "Sapatos na may mataas na takong",
+  "rewardShop_horse": "Kabayo",
+  "rewardShop_ice": "Tipak ng yelo",
+  "rewardShop_images": "Mga icon ng manlalaro",
+  "rewardShop_impostor": "Impostor",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Iugnay ang mga manlalaro",
+  "rewardShop_manualIcons": "Pumili ng mga icon ng manlalaro",
+  "rewardShop_nextRefresh": "Magre-refresh sa loob ng {time}",
+  "rewardShop_phone": "Telepono",
+  "rewardShop_pumpkin": "Kalabasa",
+  "rewardShop_soda": "Bote ng soft drink",
+  "rewardShop_title": "Tindahan ng gantimpala",
+  "rouletteBlack": "Itim",
+  "rouletteBlackUpper": "ITIM",
+  "rouletteColorResult": "Kulay: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kolum 1",
+  "rouletteColumnThree": "Kolum 3",
+  "rouletteColumnTwo": "Kolum 2",
+  "rouletteEven": "Pares",
+  "rouletteEvenUpper": "PARES",
+  "rouletteFirstDozen": "Unang dosena",
+  "rouletteGreen": "Berde",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Di-pares",
+  "rouletteOddUpper": "DI-PARES",
+  "roulettePayoutTwoToOne": "2:1",
+  "rouletteRed": "Pula",
+  "rouletteRedUpper": "PULA",
+  "rouletteResult": "Resulta ng ruleta",
+  "rouletteSecondDozen": "Ikalawang dosena",
+  "rouletteThirdDozen": "Ikatlong dosena",
+  "secondsRemaining": "segundo ang natitira",
+  "selectedPlayerDrinks": "Iinom ang napiling manlalaro",
+  "sipCount": "{count, plural, =1{1 lagok} other{{count} lagok}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Laktawan ang Timer",
+  "spinRoulette": "Paikutin ang Roulette",
+  "startRace": "Simulan ang karera",
+  "startTimer": "Simulan ang Timer",
+  "suitBastos": "Baston",
+  "suitCopas": "Kopa",
+  "suitEspadas": "Espada",
+  "suitOros": "Barya",
+  "supportLicenses": "Tungkol sa Wombo Combo",
+  "supportOnlineProjects": "Matutulungan mo akong panatilihing online ang mga proyekto ko!",
+  "supportOpenLinkFailed": "Hindi mabuksan ang link.",
+  "supportOtherProjects": "Iba pang proyekto",
+  "supportProjectTooltip": "Suportahan ang proyekto",
+  "tapAnywhereToContinue": "I-tap kahit saan para magpatuloy",
+  "tapDiceToRoll": "I-tap ang dice\npara ihagis",
+  "tapToSkip": "I-tap para laktawan",
+  "teams": "Mga koponan",
+  "thanksForPlaying": "Salamat sa paglalaro ng Wombo Combo!",
+  "thoseWhoDidDrink": "Iinom ang sinumang nakagawa o nakaranas nito! 🍻",
+  "timeUp": "Ubos na ang oras!",
+  "truthTitle": "Katotohanan",
+  "truthUpper": "KATOTOHANAN",
+  "turnOf": "Turno ni:",
+  "versusTextArmWrestle": "Arm wrestling",
+  "versusTextArmWrestleInfo": "Ilagay ang iyong mga siko sa isang matatag na mesa, hawakan ang mga kamay at subukang ibaba ang kamay ng ibang manlalaro. Itigil kaagad kung masakit.",
+  "versusTextBetPrompt": "Sino sa tingin mo ang mananalo? Ilagay ang iyong mga taya!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Bunot ng baraha",
+  "versusTextBlackjackInfo": "Bawat manlalaro ay makakakuha ng dalawang baraha. Humugot pa o huminto. Panalo ang pinakamataas na puntos na hindi lalampas sa 21.",
+  "versusTextBlackjackStand": "Huminto",
+  "versusTextBoardMatch": "---- at ---- ay maghaharap sa ****",
+  "versusTextCard": "Baraha",
+  "versusTextCardMatch": "Pagtutugma ng baraha",
+  "versusTextCardMatchCorrect": "Tama! +1",
+  "versusTextCardMatchFalse": "Mali! -1",
+  "versusTextCardMatchInfo": "Tingnan ang dalawang baraha sa loob ng 20 segundo. Kapag magkapareho ang halaga, pindutin ang iyong button bago ang kalaban. May 1 puntos ang unang tamang pagpindot at bawas 1 puntos kapag magkaiba ang mga halaga. Panalo ang may pinakamataas na puntos.",
+  "versusTextCardMatchRound": "Magpares",
+  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardRank": "ranggo",
+  "versusTextCell": "Kahon",
+  "versusTextClockPass": "Ipasa ang telepono sa",
+  "versusTextClockRunning": "Nakatago ang oras. Huminto nang mas malapit hangga't maaari sa limang segundo.",
+  "versusTextClockStart": "Simulan ang timer",
+  "versusTextClockStop": "TIGIL!",
+  "versusTextClockTarget": "Target: 5.000 s",
+  "versusTextClose": "Isara",
+  "versusTextClover": "klouber",
+  "versusTextCoin": "barya",
+  "versusTextCrown": "korona",
+  "versusTextDanceDuel": "Labanan sa sayaw",
+  "versusTextDanceDuelInfo": "Parehong sumasayaw sa loob ng 20 segundo sa isang kanta o ritmong pinili ng grupo. Pinipili ng iba ang nanalo.",
+  "versusTextDiamond": "brilyante",
+  "versusTextDiceDuel": "Labanan ng dice",
+  "versusTextDiceDuelInfo": "Bawat manlalaro ay maghahagis ng isang dice. Panalo ang may mas mataas na bilang; kung pareho, tabla.",
+  "versusTextDiceRoll": "Ihagis ang dice",
+  "versusTextDraw": "Tabla!",
+  "versusTextEmptyCell": "walang laman",
+  "versusTextFaceDown": "mukha pababa",
+  "versusTextFashionShow": "Catwalk duel",
+  "versusTextFashionShowInfo": "Magpalitan sa paglalakad sa entablado na parang modelo. May hanggang 20 segundo ang bawat isa. Boboto ang grupo kung sino ang pinakamahusay.",
+  "versusTextFlexibilityDuel": "Duel ng kakayahang umangkop",
+  "versusTextFlexibilityDuelInfo": "Tumayo nang tuwid ang mga tuhod at subukang abutin ang mga daliri sa paa. Panalo ang mas malayong makaabot nang hindi yumuyuko ang tuhod. Huwag pilitin kung masakit.",
+  "versusTextFloorRaceDuel": "Floor race",
+  "versusTextFloorRaceDuelInfo": "Sa malinis at ligtas na sahig, humiga nang magkadikit ang mga binti at nakalapat ang mga braso sa tagiliran. Makipagkarera patungo sa napagkasunduang linya nang hindi tumatayo. Huminto kung hindi komportable.",
+  "versusTextHeart": "puso",
+  "versusTextHigher": "Mas mataas",
+  "versusTextHigherContinue": "Susunod na baraha",
+  "versusTextHigherCorrect": "Tama!",
+  "versusTextHigherLower": "Mas mataas o mas mababa",
+  "versusTextHigherLowerInfo": "Salitan sa telepono. Limang beses huhulaan ng bawat manlalaro kung mas mataas o mas mababa ang susunod na baraha. Pinakamataas ang alas; panalo ang may pinakamaraming tamang hula.",
+  "versusTextHigherPass": "Ipasa ang telepono sa",
+  "versusTextHigherProgress": "Hula",
+  "versusTextHigherReady": "Ipakita ang aking baraha",
+  "versusTextHigherWrong": "Hindi tama!",
+  "versusTextHighFive": "Paligsahan sa reaksiyon",
+  "versusTextHighFiveInfo": "Iunat ang iyong mga kamay. Subukang tapikin ang kamay ng ibang manlalaro bago nila ito hilahin. Lumipat ng mga tungkulin pagkatapos ng bawat pagsubok.",
+  "versusTextJokeDuel": "Paligsahan sa corny na biro",
+  "versusTextJokeDuelInfo": "Magsalitan sa pagsasabi ng mga corny na biro nang hindi tumatawa. Talo ang unang tumawa. Kung walang tumawa, ang grupo ang pipili ng pinakanakakatawa.",
+  "versusTextLightFalseStart": "Maling simula",
+  "versusTextLightFinished": "Tapos na",
+  "versusTextLightNoReaction": "Walang reaksyon",
+  "versusTextLightNow": "SIGE!",
+  "versusTextLightPress": "PINDUTIN!",
+  "versusTextLightWait": "MAGHINTAY",
+  "versusTextLower": "Ibaba",
+  "versusTextMatched": "tugma",
+  "versusTextMemory": "Alaala",
+  "versusTextMemoryInfo": "Maghanap ng magkatugmang pares. Kapag nakahanap ka ng pares, may isa ka pang pagkakataon.",
+  "versusTextObjectFlirtDuel": "Object charm duel",
+  "versusTextObjectFlirtDuelInfo": "Ang bawat manlalaro ay gumagawa ng mapaglaro, malikhaing papuri sa isang walang buhay na bagay, tulad ng lampara o unan. Ang grupo ay bumoto para sa pinakanakakatawang pagtatanghal.",
+  "versusTextOddsEvens": "Pares o impares",
+  "versusTextOddsEvensInfo": "Pumili ng pares o impares. Sabay na magpakita ng 0 hanggang 5 daliri bawat isa. Pagsamahin ang bilang; panalo ang nakapili kung pares o impares ang kabuuan.",
+  "versusTextParanormalStoryDuel": "Mga paranormal na kwento",
+  "versusTextParanormalStoryDuelInfo": "Ang bawat manlalaro ay nagbabahagi ng kanilang kakaibang paranormal o misteryosong kwento. Ang grupo ay bumoto para sa pinakakahanga-hangang kuwento.",
+  "versusTextPerfectTimer": "Perpektong stopwatch",
+  "versusTextPerfectTimerInfo": "Lihim na susubukang ihinto ng bawat manlalaro ang timer sa eksaktong 5.000 segundo. Ipasa ang telepono sa bawat turno. Panalo ang pinakamalapit.",
+  "versusTextPoker": "5-Card Draw Poker",
+  "versusTextPokerDraw": "Kumpirmahin ang kamay",
+  "versusTextPokerIntro": "Bawat manlalaro ay bibigyan ng limang baraha at maaaring magpalit ng hanggang tatlo. Ang may pinakamataas na kumbinasyon ang panalo. Ipasa ang telepono sa bawat turno.",
+  "versusTextPokerPass": "Ipasa ang telepono sa nakasaad na manlalaro. Siya lamang ang dapat makakita ng kaniyang mga baraha.",
+  "versusTextPokerReveal": "Ipakita ang aking mga baraha",
+  "versusTextPokerSelection": "Pumili ng hanggang tatlong barahang papalitan, o panatilihin ang lahat ng lima.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Patayong Pong. Igalaw nang pahalang ang paddle sa itaas o ibaba.",
+  "versusTextPongInfo": "Kinokontrol ng bawat manlalaro ang paddle sa kani-kanilang dulo ng telepono. Ang unang makakuha ng 3 puntos ang panalo.",
+  "versusTextPrecision": "Katumpakan",
+  "versusTextPrecisionAttempt": "Pagtatangka",
+  "versusTextPrecisionInfo": "Subukang ihinto ang gumagalaw na marka nang pinakamalapit sa gitna. May tatlong pagtatangka bawat manlalaro at 15 segundo sa kabuuan. Hanggang 100 puntos bawat pagtatangka; panalo ang may pinakamataas na kabuuang puntos.",
+  "versusTextPrecisionLast": "Huling pagtatangka",
+  "versusTextPrecisionPoints": "puntos",
+  "versusTextPrecisionStop": "TIGIL!",
+  "versusTextPrecisionTarget": "Itigil ang gumagalaw na marker sa gitna",
+  "versusTextPushUpDuel": "Push-up duel",
+  "versusTextPushUpDuelInfo": "Parehong gumagawa ng maraming kinokontrol na push-up hangga't maaari sa loob ng 20 segundo. Bilangin lamang ang wastong natapos na mga pag-uulit; panalo ang mas mataas na bilang. Itigil kung nararamdaman mo ang sakit.",
+  "versusTextRockPaper": "Bato, papel, gunting",
+  "versusTextRockPaperInfo": "Sa bilang na tatlo, sabay na magpakita ng bato, papel o gunting. Ang unang manalo nang dalawang beses ang panalo.",
+  "versusTextSpade": "Pika",
+  "versusTextSquatDuel": "Duel ng squat",
+  "versusTextSquatDuelInfo": "Parehong gumagawa ng maraming kinokontrol na squats hangga't maaari sa loob ng 20 segundo. Bilangin lamang ang wastong nakumpletong squats; panalo ang mas mataas na bilang. Itigil kung nararamdaman mo ang sakit.",
+  "versusTextStaring": "Paligsahan sa titigan",
+  "versusTextStaringInfo": "Magtinginan sa mata. Talo ang unang kumurap o tumawa.",
+  "versusTextStart": "Magsimula",
+  "versusTextTap": "TAP!",
+  "versusTextTapRace": "I-tap ang sprint",
+  "versusTextTapRaceInfo": "Sabay na pindutin nang paulit-ulit ang sariling button sa loob ng 10 segundo. Panalo ang may pinakamaraming pagpindot.",
+  "versusTextThumbWar": "Digmaan sa hinlalaki",
+  "versusTextThumbWarInfo": "Hawakan ang kamay ng kalaban at subukang idiin ang kaniyang hinlalaki sa loob ng tatlong segundo.",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextTicTacToeInfo": "Magpalitan. Gumawa ng isang linya ng tatlo upang manalo.",
+  "versusTextTrafficLight": "Ilaw ng trapiko",
+  "versusTextTrafficLightInfo": "Maghintay para sa berde, pagkatapos ay i-tap ang iyong sariling button. Ang isang tap habang pula ay isang maling simula at natatalo. Panalo ang pinakamabilis na reaksyon.",
+  "versusTextTurn": "Turno:",
+  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuelInfo": "Ang parehong mga manlalaro ay gumaganap ng isang maikling twerk dance. Ang grupo ay bumoto para sa pinaka orihinal na pagganap; opsyonal ang pagsali.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Hanapin",
+  "versusTextWantedFind": "Hanapin",
+  "versusTextWantedInfo": "Hanapin ang 3 magkaparehong simbolo sa 35 gumagalaw na larawan sa sarili mong bahagi ng screen. Ang unang makahanap ng tatlo ang panalo. Pagkalipas ng 20 segundo, ang may mas mataas na puntos ang panalo; kung pareho, tabla.",
+  "versusTextWins": "panalo!",
+  "volumeTooltip": "Lakas ng tunog",
+  "wait": "Sandali...",
+  "webLoadGamesFailed": "Hindi ma-load ang mga laro. Suriin ang iyong koneksyon.",
+  "whatDoYouPreferUpper": "ALIN ANG MAS GUSTO MO?",
+  "winsHidalgosToDistribute": "{count, plural, =1{PANALO NG 1 BASO NA IPAMIMIGAY} other{PANALO NG {count} BASO NA IPAMIMIGAY}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{PANALO NG 1 LAGOK NA IPAMIMIGAY} other{PANALO NG {count} LAGOK NA IPAMIMIGAY}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "HINDI KO PA NAGAWA"
+}

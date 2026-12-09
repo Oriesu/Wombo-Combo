@@ -1,0 +1,604 @@
+{
+  "@@locale": "ur",
+  "achievementDescription_christmas_list_switch": "کرسمس میں کسی کھلاڑی کو سانتا کی اچھے اور شرارتی بچوں کی فہرستوں کے درمیان منتقل کریں۔",
+  "achievementDescription_countdown_100": "100 الٹی گنتی کے اشارے دریافت کریں۔",
+  "achievementDescription_countdown_300": "300 الٹی گنتی کے اشارے دریافت کریں۔",
+  "achievementDescription_countdown_all": "ہر الٹی گنتی کا اشارہ دریافت کریں۔",
+  "achievementDescription_daredevil_100": "100 ہمت دریافت کریں۔",
+  "achievementDescription_daredevil_all": "ہر ہمت دریافت کریں۔",
+  "achievementDescription_easter_eggs": "ایسٹر کے ساتوں چھپے ہوئے انڈے تلاش کریں۔",
+  "achievementDescription_filthy_rich": "ایک ساتھ 1,000 پوائنٹس جمع کریں۔",
+  "achievementDescription_generic_321_played": "چلائیں 3، 2، 1...!۔",
+  "achievementDescription_generic_all_played": "کھیل کے تمام طریقے آزمائیں۔",
+  "achievementDescription_generic_impostor_played": "ایک بار بہروپیا کھیلیں۔",
+  "achievementDescription_generic_most_likely_played": "سب سے زیادہ امکان کھیلیں۔",
+  "achievementDescription_generic_never_played": "میں نے کبھی نہیں کھیلو۔",
+  "achievementDescription_generic_teams_played": "ٹیم چیلنجز کھیلیں۔",
+  "achievementDescription_generic_terrible_played": "خوفناک فیصلے کھیلیں۔",
+  "achievementDescription_generic_truth_dare_played": "سچ یا ہمت کھیلیں۔",
+  "achievementDescription_generic_versus_played": "ایک بار مقابلہ کھیلیں۔",
+  "achievementDescription_halloween_jokers": "تاش کی دونوں گڈیوں سے ہالووین کے چاروں جوکر دریافت کریں۔",
+  "achievementDescription_horse_race_four_suits": "چار سوٹ میں سے ہر ایک کے ساتھ جیتو۔",
+  "achievementDescription_horse_race_played": "گھوڑوں کی دوڑ شروع کریں۔",
+  "achievementDescription_impostor_100": "بہروپیا میں عام کھلاڑیوں کے ۱۰۰ مختلف الفاظ دریافت کریں۔",
+  "achievementDescription_impostor_all": "بہروپیا میں عام کھلاڑیوں کے تمام الفاظ دریافت کریں۔",
+  "achievementDescription_impostor_role_master": "امپوسٹر میں ایک ہی کھلاڑی کے ساتھ شہری، بہروپیے اور درانداز کے کرداروں میں جیتیں۔",
+  "achievementDescription_minigame_explorer": "گیلری سے تمام ۱۳ منی گیمز کھیلیں۔",
+  "achievementDescription_most_likely_legend": "ہر ممکنہ فوری طور پر دریافت کریں۔",
+  "achievementDescription_never_100": "دریافت کریں 100 کبھی بھی میں نے کبھی اشارہ نہیں کیا۔",
+  "achievementDescription_never_300": "دریافت کریں 300 کبھی بھی میں نے کبھی اشارہ نہیں کیا۔",
+  "achievementDescription_never_500": "«میں نے کبھی نہیں...» کے 500 جملے دریافت کریں۔",
+  "achievementDescription_never_all": "«میں نے کبھی نہیں...» کے تمام جملے دریافت کریں۔",
+  "achievementDescription_roulette_master_of_gambling": "صفر پر رولیٹی شرط جیتیں۔",
+  "achievementDescription_roulette_place_your_bets": "ایک بار رولیٹی کھیلیں۔",
+  "achievementDescription_team_challenge_champion": "ہر ٹیم چیلنج دریافت کریں۔",
+  "achievementDescription_terrible_decisions_expert": "ہر خوفناک فیصلے کو دریافت کریں۔",
+  "achievementDescription_truth_seeker": "ہر حقیقت کو دریافت کریں۔",
+  "achievementDescription_wombo_combo_bottoms_up": "ہر پینے کا اشارہ دریافت کریں۔",
+  "achievementDescription_wombo_combo_champion": "ایک Wombo Combo گیم ختم کریں۔",
+  "achievementDescription_wombo_combo_geek": "ہر جیک سوال دریافت کریں۔",
+  "achievementDescription_wombo_combo_rulebook": "ہر اصول کو دریافت کریں۔",
+  "achievementEasterEgg": "چھپا ہوا ایسٹر انڈا",
+  "achievementsCount": "{total} میں سے {completed} کو غیر مقفل کر دیا گیا۔",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "پیش رفت لوڈ نہیں ہو سکی۔",
+  "achievementsLocked": "مقفل",
+  "achievementsPlayUnavailable": "Google Play Games دستیاب نہیں ہے۔ آپ اپنی کامیابیوں کو یہاں دیکھ سکتے ہیں۔",
+  "achievementsRefreshProgress": "پیشرفت کو تازہ کریں۔",
+  "achievementsTitle": "کامیابیاں",
+  "achievementsUnlocked": "غیر مقفل",
+  "achievementTitle_christmas_list_switch": "کرسمس: ایک فہرست سے دوسری تک",
+  "achievementTitle_countdown_100": "3، 2، 1...!: روکی",
+  "achievementTitle_countdown_300": "3، 2، 1...!: ماہر",
+  "achievementTitle_countdown_all": "3، 2، 1...!: لیجنڈ",
+  "achievementTitle_daredevil_100": "سچ یا ہمت: ڈیئر ڈیول",
+  "achievementTitle_daredevil_all": "سچائی یا ہمت: ڈیئر ڈیول II",
+  "achievementTitle_easter_eggs": "ایسٹر: انڈوں کا شکاری",
+  "achievementTitle_filthy_rich": "بے حد دولت مند",
+  "achievementTitle_generic_321_played": "3، 2، 1...!: الٹی گنتی شروع ہو گئی۔",
+  "achievementTitle_generic_all_played": "پارٹی موڈ ایکسپلورر",
+  "achievementTitle_generic_impostor_played": "بہروپیا: شک کے گھیرے میں",
+  "achievementTitle_generic_most_likely_played": "سب سے زیادہ امکان: پہلا انتخاب",
+  "achievementTitle_generic_never_played": "میں نے کبھی نہیں کیا: پہلا دور",
+  "achievementTitle_generic_teams_played": "ٹیم چیلنجز: ٹیم پلیئر",
+  "achievementTitle_generic_terrible_played": "خوفناک فیصلے: سخت انتخاب",
+  "achievementTitle_generic_truth_dare_played": "سچائی یا ہمت: آپ کا اقدام",
+  "achievementTitle_generic_versus_played": "مقابلہ: پہلی ٹکر",
+  "achievementTitle_halloween_jokers": "قیامت کے چار جوکر",
+  "achievementTitle_horse_race_four_suits": "ہارس ریس: چار سوٹ",
+  "achievementTitle_horse_race_played": "گھوڑوں کی دوڑ: شروع ہونے والی لائن",
+  "achievementTitle_impostor_100": "بہروپیا: فریب کا ماہر",
+  "achievementTitle_impostor_all": "بہروپیا: افسانوی کھلاڑی",
+  "achievementTitle_impostor_role_master": "تمام کرداروں کا ماہر",
+  "achievementTitle_minigame_explorer": "منی گیمز کا کھوجی",
+  "achievementTitle_most_likely_legend": "سب سے زیادہ امکان لیجنڈ",
+  "achievementTitle_never_100": "میں نے کبھی نہیں کیا: روکی",
+  "achievementTitle_never_300": "میں نے کبھی نہیں کیا: باقاعدہ",
+  "achievementTitle_never_500": "میں نے کبھی نہیں کیا: ماہر",
+  "achievementTitle_never_all": "میں نے کبھی نہیں کیا: لیجنڈ",
+  "achievementTitle_roulette_master_of_gambling": "رولیٹی: جوئے کا ماسٹر",
+  "achievementTitle_roulette_place_your_bets": "رولیٹی: اپنی شرط لگائیں۔",
+  "achievementTitle_team_challenge_champion": "ٹیم چیلنج چیمپیئن",
+  "achievementTitle_terrible_decisions_expert": "خوفناک فیصلوں کا ماہر",
+  "achievementTitle_truth_seeker": "سچائی یا ہمت: سچائی کا متلاشی",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: نیچے سے اوپر",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo چیمپئن",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo گیک",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo رول بک",
+  "add": "شامل کریں",
+  "addNamesHint": "نام شامل کریں",
+  "addNamesUnlockModes": "مزید گیم موڈز، چیلنجز اور سوالات کھولنے کے لیے کھلاڑی شامل کریں",
+  "adultWarning": "اس ایپ میں بالغ موضوعات اور شراب کے حوالے شامل ہیں۔ یہ صرف بالغوں کے لیے ہے",
+  "appearanceApply": "لاگو کریں",
+  "appearanceBlue": "نیلا",
+  "appearanceButton": "بٹن {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "ڈارک موڈ",
+  "appearanceEventInterface": "تقریبات کا انٹرفیس",
+  "appearanceGreen": "سبز",
+  "appearanceInvalidColor": "سفید اور سیاہ رنگ کی اجازت نہیں ہے۔",
+  "appearanceLightColor": "لائٹ انٹرفیس کا رنگ",
+  "appearanceNormalOnly": "عام انٹرفیس پر لاگو ہوتا ہے؛ تقریبات اپنے رنگ برقرار رکھتی ہیں۔",
+  "appearanceRed": "سرخ",
+  "appearanceTitle": "ظاہری شکل",
+  "appStartupFailed": "شروع نہیں ہو سکا Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "واپس",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "اس گھوڑے پر شرط لگائیں جس کے جیتنے کا آپ کو لگتا ہے",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "نیلی ٹیم",
+  "boardModeNormal": "عام",
+  "boardModeWithAlcohol": "شراب کے ساتھ",
+  "bugReportAdditionalInfoHint": "کیا ہوا؟ آپ کو کیا توقع تھی کہ کیا ہوگا؟",
+  "bugReportAdditionalInfoLabel": "اضافی معلومات",
+  "bugReportCategoryFunctionality": "کارکردگی",
+  "bugReportCategoryOther": "دیگر",
+  "bugReportCategoryTranslation": "ترجمہ",
+  "bugReportDiagnosticsNote": "موجودہ اسکرین کا تکنیکی ڈیٹا خودکار طور پر شامل کیا جاتا ہے۔ کھلاڑیوں کے نام شامل نہیں کیے جاتے۔",
+  "bugReportSend": "رپورٹ بھیجیں",
+  "bugReportSendFailed": "رپورٹ نہیں بھیجی جا سکی",
+  "bugReportSendFailedCopied": "نہیں بھیج سکے۔ رپورٹ کلپ بورڈ پر کاپی کر دی گئی۔",
+  "bugReportSending": "بھیجی جا رہی ہے…",
+  "bugReportSent": "رپورٹ کامیابی سے بھیج دی گئی",
+  "bugReportTitle": "خرابی کی اطلاع دیں",
+  "bugReportTypeLabel": "خرابی کی قسم",
+  "cellChallengeTitle": "چیلنج",
+  "cellGeekQuestionTitle": "گیک سوال",
+  "cellLabel": "خانہ:",
+  "cellNumber": "خانہ {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "قاعدہ",
+  "changesSavedAutomatically": "تبدیلیاں خودکار طور پر محفوظ ہو جاتی ہیں",
+  "cheers": "چیئرز 🍻",
+  "choose": "منتخب کریں:",
+  "christmasGoodTeam": "اچھے بچے",
+  "christmasNaughtyTeam": "شرارتی بچے",
+  "communistRoundContent": "کمیونسٹ راؤنڈ ☭: اگر ایک کھلاڑی کو پینا پڑے تو سب پئیں گے",
+  "communistRoundTitle": "کمیونسٹ راؤنڈ!",
+  "congratulations": "مبارک ہو!",
+  "continueButton": "جاری رکھیں",
+  "currentPlayers": "موجودہ کھلاڑی ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "چیلنج",
+  "deck": "تاش کی گڈی",
+  "deckCards": "{count, plural, =0{0 کارڈ} =1{1 کارڈ} other{{count} کارڈ}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "پھینکے گئے کارڈ",
+  "drawCard": "کارڈ نکالیں",
+  "drinkActionTitle": "پی جاؤ!",
+  "drinkForEachMissing": "ہر چھوٹی ہوئی چیز پر پیو",
+  "drinkingRules": "شراب پینے کے اصول",
+  "drinksHidalgos": "{count, plural, =1{1 گلاس پیو} other{{count} گلاس پیو}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 گھونٹ پیو} other{{count} گھونٹ پیو}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "پیو!",
+  "duplicateName": "یہ نام پہلے سے موجود ہے",
+  "empty": "خالی",
+  "enterName": "براہِ کرم ایک نام درج کریں",
+  "everyoneDrinks": "سب پئیں!",
+  "everyoneFinishesDrink": "سب اپنا مشروب ختم کریں!",
+  "everyoneWins": "سب جیتتے ہیں!",
+  "firstPlayer": "پہلا کھلاڑی",
+  "fortuneWheel": "قسمت کا پہیہ",
+  "frikiQuestionPenalty": "جسے کچھ نہ سوجھے یا بات دہرائے، اپنا ڈرنک ختم کرے",
+  "game321Drink": "3، 2، 1...!",
+  "gameBoardNotConfigured": "خرابی: بورڈ کنفیگر نہیں ہوا۔",
+  "gameDrinkRoulette": "ڈرنکنگ رولیٹ",
+  "gameHorseRace": "گھوڑوں کی دوڑ",
+  "gameImpostor": "جعل ساز",
+  "gameMostLikely": "سب سے زیادہ امکان کس کا ہے کہ...؟",
+  "gameTerribleDecisions": "خوفناک فیصلے",
+  "gameTruthDare": "سچ یا چیلنج",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "میں نے کبھی نہیں...",
+  "hidalgoCount": "{count, plural, =1{1 گلاس} other{{count} گلاس}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "ویجٹ فعال کرنے کے لیے ایپ ایک بار کھولیں",
+  "horseRaceProgressA11y": "{suit}: مرحلہ {position}، کل {total}",
+  "impostorTextAllImpostorsFound": "تمام دھوکے باز مل گئے!",
+  "impostorTextAtLeastThree": "کم از کم 3 کھلاڑی درکار ہیں۔",
+  "impostorTextBeginDiscussion": "بحث شروع کریں۔",
+  "impostorTextChooseElimination": "منتخب کریں کہ کس کو ختم کرنا ہے۔ آپ اپنے لیے ووٹ نہیں دے سکتے۔",
+  "impostorTextConfirmVote": "ووٹ کی تصدیق کریں۔",
+  "impostorTextDescribeWords": "الفاظ کو براہ راست کہے بغیر بیان کریں۔ معلوم کریں کہ کون ڈرامہ کر رہا ہے۔",
+  "impostorTextEliminatedPlayer": "ختم شدہ کھلاڑی",
+  "impostorTextEveryonesRoles": "سب کے کردار",
+  "impostorTextFinishRevealRoles": "کردار کو ختم کریں اور ظاہر کریں۔",
+  "impostorTextFirstToSpeak": "سب سے پہلے بولنا",
+  "impostorTextGameOver": "کھیل ختم",
+  "impostorTextHideCard": "کارڈ چھپائیں۔",
+  "impostorTextImpostor": "جعل ساز",
+  "impostorTextImpostorCard": "تم دھوکے باز ہو۔ اپنی شناخت ظاہر نہ کرو!",
+  "impostorTextImpostorCounter": "دھوکے باز (کوئی لفظ نہیں)",
+  "impostorTextImpostorsWin": "دغاباز باقی کھلاڑیوں کے برابر یا اس سے زیادہ ہیں۔",
+  "impostorTextKeyWords": "کلیدی الفاظ",
+  "impostorTextKeyWordsInfo": "ہر دو عام شہریوں کے لیے زیادہ سے زیادہ ایک کلیدی لفظ (تین تک)۔ الفاظ تقسیم کیے جاتے ہیں: ہر کھلاڑی کو صرف ایک کارڈ ملتا ہے۔",
+  "impostorTextManualVotingInfo": "ووٹ دینے کا طریقہ خود فیصلہ کریں۔ ایپ ان ووٹوں کو جمع نہیں کرے گی۔",
+  "impostorTextMultipleRounds": "متعدد ووٹنگ راؤنڈ",
+  "impostorTextMultipleRoundsInfo": "اس وقت تک دہرائیں جب تک کہ تمام دھوکہ باز نہ مل جائیں یا وہ باقی باقی کھلاڑیوں کی تعداد کے برابر نہ ہوں۔",
+  "impostorTextNewGame": "نیا کھیل",
+  "impostorTextNextPlayer": "اگلا کھلاڑی",
+  "impostorTextNextRound": "اگلا دور",
+  "impostorTextPassTo": "پاس کرنا",
+  "impostorTextPassVoter": "ڈیوائس کو ووٹر تک پہنچائیں۔ کسی اور کو انتخاب نہیں دیکھنا چاہئے۔",
+  "impostorTextPlayerCount": "{count} کھلاڑی",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "باقاعدہ",
+  "impostorTextRevealCard": "کارڈ ظاہر کریں۔",
+  "impostorTextRoleLimits": "جعل ساز: نصف سے سختی سے کم۔ دھوکہ باز اور خفیہ مل کر: زیادہ سے زیادہ آدھے کھلاڑی۔",
+  "impostorTextRoleValue": "کردار: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "راؤنڈ {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "آپ کا خفیہ کارڈ",
+  "impostorTextSecretVoting": "خفیہ ووٹنگ",
+  "impostorTextSecretVotingInfo": "ہر کھلاڑی نجی طور پر ووٹ دیتا ہے۔",
+  "impostorTextSeeFinalResult": "حتمی نتیجہ دیکھیں",
+  "impostorTextSetUpGame": "گیم سیٹ کریں۔",
+  "impostorTextShowCandidates": "امیدوار دکھائیں۔",
+  "impostorTextStartError": "کھیل شروع نہیں ہو سکا۔ ترتیبات کو چیک کریں۔",
+  "impostorTextStartGame": "کھیل شروع کریں۔",
+  "impostorTextStartSecretVoting": "خفیہ ووٹنگ شروع کریں۔",
+  "impostorTextTimeToGiveClues": "سراگ دینے کا وقت!",
+  "impostorTextUndercover": "خفیہ",
+  "impostorTextUndercoverCounter": "خفیہ (مماثل لفظ)",
+  "impostorTextUndercoverInfo": "خفیہ کھلاڑی ایک مختلف لفظ دیکھتا ہے اور اپنے کردار کو نہیں جانتا۔",
+  "impostorTextVoteAgain": "دوبارہ ووٹ دیں۔",
+  "impostorTextVotesCount": "{count} ووٹ",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ووٹنگ مکمل ہو چکی ہے۔",
+  "impostorTextVotingResults": "ووٹنگ کے نتائج",
+  "impostorTextVotingTie": "ٹائی: کسی کو ختم نہیں کیا جاتا ہے۔",
+  "lastPlayer": "آخری کھلاڑی",
+  "losingTeamDrinks": "ہارنے والی ٹیم پیتی ہے",
+  "managePlayers": "کھلاڑیوں کا انتظام",
+  "managePlayersButton": "کھلاڑیوں کا انتظام",
+  "manageTeam": "ٹیم کا انتظام کریں",
+  "mostLikelyUpper": "سب سے زیادہ امکان کس کا ہے کہ...؟",
+  "myBets": "میری شرطیں:",
+  "nameTooLong": "نام 15 حروف سے زیادہ لمبا نہیں ہو سکتا",
+  "next": "اگلا",
+  "nextChallenge": "اگلا چیلنج",
+  "nextPlayer": "اگلا کھلاڑی",
+  "noBetsYet": "ابھی کوئی شرط نہیں",
+  "noChanges": "کوئی تبدیلی نہیں",
+  "placeYourBets": "اپنی شرطیں لگائیں!",
+  "playAgain": "دوبارہ کھیلیں",
+  "playerNameHint": "کھلاڑی کا نام",
+  "playersLabel": "کھلاڑی:",
+  "playersReady": "{count, plural, =1{1 کھلاڑی تیار} other{{count} کھلاڑی تیار}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} گیم جیت گیا",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "سب جواب دیں، اقلیت پئے گی",
+  "preferenceTitle": "آپ کیا پسند کریں گے؟",
+  "previous": "پچھلا",
+  "privacyOptionsTooltip": "رازداری کے اختیارات",
+  "raceAboutToStart": "دوڑ شروع ہونے والی ہے!",
+  "redTeam": "سرخ ٹیم",
+  "rewardShop_balance": "موجودہ رقم",
+  "rewardShop_billiards": "بلیئرڈ کی گیند",
+  "rewardShop_bowling": "بولنگ پن",
+  "rewardShop_bunny": "ایسٹر کا خرگوش",
+  "rewardShop_buy": "خریدیں",
+  "rewardShop_can": "سافٹ ڈرنک کا ڈبہ",
+  "rewardShop_controller": "گیم کنٹرولر",
+  "rewardShop_dart": "ڈارٹ",
+  "rewardShop_disco": "ڈسکو گیند",
+  "rewardShop_fortuneWheel": "قسمت کا پہیہ",
+  "rewardShop_gift": "سانتا کلاز",
+  "rewardShop_glass": "خالی گلاس",
+  "rewardShop_heel": "اونچی ایڑی کا جوتا",
+  "rewardShop_horse": "گھوڑا",
+  "rewardShop_ice": "برف کا ٹکڑا",
+  "rewardShop_images": "کھلاڑیوں کی علامتیں",
+  "rewardShop_impostor": "بہروپیا",
+  "rewardShop_joker": "جوکر",
+  "rewardShop_linkedPlayers": "کھلاڑیوں کو جوڑیں",
+  "rewardShop_manualIcons": "کھلاڑیوں کی علامتیں منتخب کریں",
+  "rewardShop_nextRefresh": "{time} بعد تازہ ہو گی",
+  "rewardShop_phone": "فون",
+  "rewardShop_pumpkin": "کدو",
+  "rewardShop_soda": "سافٹ ڈرنک کی بوتل",
+  "rewardShop_title": "انعامات کی دکان",
+  "rouletteBlack": "سیاہ",
+  "rouletteBlackUpper": "سیاہ",
+  "rouletteColorResult": "رنگ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "کالم 1",
+  "rouletteColumnThree": "کالم 3",
+  "rouletteColumnTwo": "کالم 2",
+  "rouletteEven": "جفت",
+  "rouletteEvenUpper": "جفت",
+  "rouletteFirstDozen": "پہلا درجن",
+  "rouletteGreen": "سبز",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "طاق",
+  "rouletteOddUpper": "طاق",
+  "roulettePayoutTwoToOne": "2 کے مقابلے 1",
+  "rouletteRed": "سرخ",
+  "rouletteRedUpper": "سرخ",
+  "rouletteResult": "رولیٹ کا نتیجہ",
+  "rouletteSecondDozen": "دوسرا درجن",
+  "rouletteThirdDozen": "تیسرا درجن",
+  "secondsRemaining": "سیکنڈ باقی",
+  "selectedPlayerDrinks": "منتخب کھلاڑی پئے",
+  "sipCount": "{count, plural, =1{1 گھونٹ} other{{count} گھونٹ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "ٹائمر چھوڑ دیں",
+  "spinRoulette": "رولیٹ گھمائیں",
+  "startRace": "دوڑ شروع کریں",
+  "startTimer": "ٹائمر شروع کریں",
+  "suitBastos": "ڈنڈے",
+  "suitCopas": "جام",
+  "suitEspadas": "تلواریں",
+  "suitOros": "سکے",
+  "supportLicenses": "Wombo Combo کے بارے میں",
+  "supportOnlineProjects": "آپ میرے پروجیکٹس کو آن لائن رکھنے میں میری مدد کر سکتے ہیں!",
+  "supportOpenLinkFailed": "لنک نہیں کھول سکا۔",
+  "supportOtherProjects": "دیگر پروجیکٹس",
+  "supportProjectTooltip": "منصوبے کی حمایت کریں۔",
+  "tapAnywhereToContinue": "جاری رکھنے کے لیے کہیں بھی چھوئیں",
+  "tapDiceToRoll": "پانسہ پھینکنے کے لیے\nاسے چھوئیں",
+  "tapToSkip": "چھوڑنے کے لیے چھوئیں",
+  "teams": "ٹیمیں",
+  "thanksForPlaying": "Wombo Combo کھیلنے کا شکریہ!",
+  "thoseWhoDidDrink": "جنہوں نے یہ کیا ہے یا جن کے ساتھ یہ کیا گیا ہے، وہ پئیں! 🍻",
+  "timeUp": "وقت ختم!",
+  "truthTitle": "سچ",
+  "truthUpper": "سچ",
+  "turnOf": "باری:",
+  "versusTextArmWrestle": "بازو کی کشتی",
+  "versusTextArmWrestleInfo": "اپنی کہنیوں کو ایک مستحکم میز پر رکھیں، ہاتھ پکڑیں اور دوسرے کھلاڑی کا ہاتھ نیچے کرنے کی کوشش کریں۔ اگر درد ہوتا ہے تو فوراً رک جائیں۔",
+  "versusTextBetPrompt": "آپ کے خیال میں کون جیتے گا؟ اپنی شرط لگائیں!",
+  "versusTextBlackjack": "بلیک جیک",
+  "versusTextBlackjackHit": "پتہ لیں",
+  "versusTextBlackjackInfo": "ہر کھلاڑی کو دو پتے ملتے ہیں۔ مزید پتے لیں یا رک جائیں۔ 21 سے تجاوز کیے بغیر سب سے زیادہ مجموعہ جیتتا ہے۔",
+  "versusTextBlackjackStand": "رک جائیں",
+  "versusTextBoardMatch": "---- اور ---- **** میں ایک دوسرے کا مقابلہ کریں گے",
+  "versusTextCard": "کارڈ",
+  "versusTextCardMatch": "میچنگ کارڈز",
+  "versusTextCardMatchCorrect": "درست! +1",
+  "versusTextCardMatchFalse": "غلط! -1",
+  "versusTextCardMatchInfo": "دونوں کارڈز کو 20 سیکنڈ تک دیکھیں۔ جب دونوں ایک جیسی قدر دکھائیں تو دوسرے کھلاڑی سے پہلے اپنے بٹن کو تھپتھپائیں۔ ایک درست پہلا نل 1 پوائنٹ حاصل کرتا ہے۔ قدروں میں فرق ہونے پر ٹیپ کرنے کی لاگت 1 پوائنٹ ہے۔ سب سے زیادہ اسکور جیتتا ہے۔",
+  "versusTextCardMatchRound": "جوڑا",
+  "versusTextCardMatchTap": "میچ!",
+  "versusTextCardRank": "درجہ",
+  "versusTextCell": "مربع",
+  "versusTextClockPass": "فون کو پاس کریں۔",
+  "versusTextClockRunning": "وقت چھپا ہوا ہے۔ ہر ممکن حد تک قریب سے پانچ سیکنڈ تک رکیں۔",
+  "versusTextClockStart": "ٹائمر شروع کریں۔",
+  "versusTextClockStop": "روکو!",
+  "versusTextClockTarget": "ہدف: 5.000 سیکنڈ",
+  "versusTextClose": "بند",
+  "versusTextClover": "سہ شاخہ",
+  "versusTextCoin": "سکہ",
+  "versusTextCrown": "تاج",
+  "versusTextDanceDuel": "رقص کی جنگ",
+  "versusTextDanceDuelInfo": "دونوں گروپ کے منتخب کردہ گانے یا تال پر 20 سیکنڈ تک رقص کرتے ہیں۔ باقی سب فاتح کو چنتے ہیں۔",
+  "versusTextDiamond": "ہیرا",
+  "versusTextDiceDuel": "پانسوں کا مقابلہ",
+  "versusTextDiceDuelInfo": "ہر کھلاڑی ایک پانسہ پھینکتا ہے۔ بڑا عدد جیتتا ہے؛ برابر ہونے پر میچ برابر ہوتا ہے۔",
+  "versusTextDiceRoll": "پانسہ پھینکیں",
+  "versusTextDraw": "ڈرا!",
+  "versusTextEmptyCell": "خالی",
+  "versusTextFaceDown": "نیچے کا سامنا",
+  "versusTextFashionShow": "کیٹ واک ڈوئل",
+  "versusTextFashionShowInfo": "اپنے سب سے اصلی رن وے پر چلتے ہوئے موڑ لیں۔ آپ میں سے ہر ایک کے پاس 20 سیکنڈ تک کا وقت ہے۔ گروپ بہترین کیٹ واک کے لیے ووٹ دیتا ہے۔",
+  "versusTextFlexibilityDuel": "لچکدار دوندویودق",
+  "versusTextFlexibilityDuelInfo": "سیدھے گھٹنوں کے ساتھ کھڑے ہوں اور اپنی انگلیوں کو چھونے کی کوشش کریں۔ جو کھلاڑی اپنے گھٹنوں کو موڑے بغیر آگے تک پہنچ جاتا ہے وہ جیت جاتا ہے۔ کھینچنے پر مجبور نہ کریں۔",
+  "versusTextFloorRaceDuel": "فرش کی دوڑ",
+  "versusTextFloorRaceDuelInfo": "صاف، محفوظ فرش پر، دونوں ٹانگیں ایک ساتھ اور بازو جسم کے ساتھ لیٹتے ہیں۔ کھڑے ہوئے بغیر قریبی متفقہ ختم لائن تک دوڑیں۔ اگر تکلیف نہ ہو تو رک جائیں۔",
+  "versusTextHeart": "دل",
+  "versusTextHigher": "اعلی",
+  "versusTextHigherContinue": "اگلا کارڈ",
+  "versusTextHigherCorrect": "درست!",
+  "versusTextHigherLower": "زیادہ یا کم",
+  "versusTextHigherLowerInfo": "فون کے ساتھ موڑ لیں۔ ہر کھلاڑی پیش گوئی کرتا ہے کہ آیا اگلا کارڈ زیادہ یا کم ہوگا، پانچ بار۔ اککا سب سے زیادہ ہے؛ سب سے درست پیشن گوئی جیت جاتی ہے.",
+  "versusTextHigherPass": "فون کو پاس کریں۔",
+  "versusTextHigherProgress": "پیشن گوئی",
+  "versusTextHigherReady": "میرا کارڈ دکھائیں۔",
+  "versusTextHigherWrong": "بالکل نہیں!",
+  "versusTextHighFive": "اضطراری دوندویودق",
+  "versusTextHighFiveInfo": "اپنے ہاتھ پکڑو۔ دوسرے کھلاڑی کے ہاتھ کو ہٹانے سے پہلے اسے تھپتھپانے کی کوشش کریں۔ ہر کوشش کے بعد کردار تبدیل کریں۔",
+  "versusTextJokeDuel": "برا مذاق دوندویودق",
+  "versusTextJokeDuelInfo": "باری باری ہنسے بغیر احمقانہ لطیفے سنائیں۔ ہنسنے والا پہلا کھلاڑی ہار جاتا ہے۔ اگر دونوں میں سے کوئی بھی نہیں ہنستا ہے، تو گروپ سب سے مزے دار کا انتخاب کرتا ہے۔",
+  "versusTextLightFalseStart": "غلط آغاز",
+  "versusTextLightFinished": "ختم",
+  "versusTextLightNoReaction": "کوئی ردعمل نہیں۔",
+  "versusTextLightNow": "جاؤ!",
+  "versusTextLightPress": "ٹیپ!",
+  "versusTextLightWait": "انتظار کرو",
+  "versusTextLower": "زیریں",
+  "versusTextMatched": "مماثل",
+  "versusTextMemory": "یادداشت",
+  "versusTextMemoryInfo": "مماثل جوڑے تلاش کریں۔ ایک میچ آپ کو ایک اور موڑ دیتا ہے۔",
+  "versusTextObjectFlirtDuel": "آبجیکٹ توجہ دوندویودق",
+  "versusTextObjectFlirtDuelInfo": "ہر کھلاڑی کسی بے جان چیز، جیسے لیمپ یا کشن کے لیے چنچل، تخلیقی تعریف کرتا ہے۔ گروپ دلچسپ ترین کارکردگی کو ووٹ دیتا ہے۔",
+  "versusTextOddsEvens": "مشکلات یا یکساں",
+  "versusTextOddsEvensInfo": "طاق یا جفت کا انتخاب کریں، پھر ہر ایک کو ایک ہی وقت میں 0 سے 5 انگلیاں دکھائیں۔ فاتح کو تلاش کرنے کے لیے انہیں شامل کریں۔",
+  "versusTextParanormalStoryDuel": "غیر معمولی کہانیاں",
+  "versusTextParanormalStoryDuelInfo": "ہر کھلاڑی اپنی عجیب و غریب غیر معمولی یا پراسرار کہانی شیئر کرتا ہے۔ گروپ سب سے زیادہ متاثر کن کہانی کو ووٹ دیتا ہے۔",
+  "versusTextPerfectTimer": "کامل اسٹاپ واچ",
+  "versusTextPerfectTimerInfo": "ہر کھلاڑی خفیہ طور پر ٹائمر کو بالکل 5.000 سیکنڈ پر روکنے کی کوشش کرتا ہے۔ موڑ کے درمیان فون پاس کریں۔ قریب ترین جیت۔",
+  "versusTextPoker": "5-کارڈ ڈرا پوکر",
+  "versusTextPokerDraw": "ہاتھ کی تصدیق کریں۔",
+  "versusTextPokerIntro": "ہر کھلاڑی کو پانچ کارڈ ملتے ہیں اور وہ تین تک بدل سکتے ہیں۔ بہترین ہاتھ جیتتا ہے۔ موڑ کے درمیان فون پاس کریں۔",
+  "versusTextPokerPass": "فون کو نامزد پلیئر تک پہنچائیں۔ صرف وہ اپنا ہاتھ ظاہر کریں۔",
+  "versusTextPokerReveal": "میرے کارڈز ظاہر کریں۔",
+  "versusTextPokerSelection": "تبدیل کرنے کے لیے تین کارڈ تک منتخب کریں، یا پانچوں کو رکھیں۔",
+  "versusTextPong": "ریٹرو پونگ",
+  "versusTextPongField": "پورٹریٹ پونگ۔ اوپر یا نیچے کے پیڈل کو افقی طور پر سلائیڈ کریں۔",
+  "versusTextPongInfo": "ہر کھلاڑی اپنے فون کے آخر میں پیڈل کو کنٹرول کرتا ہے۔ پہلے سے 3 پوائنٹس کی جیت۔",
+  "versusTextPrecision": "صحت سے متعلق",
+  "versusTextPrecisionAttempt": "کوشش",
+  "versusTextPrecisionInfo": "دونوں کھلاڑی اپنے اپنے متحرک مارکر کو مرکز کے قریب سے روکتے ہیں۔ آپ کے پاس ہر ایک میں 3 کوششیں اور کل 15 سیکنڈز ہیں۔ ہر کوشش 100 پوائنٹس تک حاصل کرتی ہے۔ سب سے زیادہ کل جیت.",
+  "versusTextPrecisionLast": "آخری کوشش",
+  "versusTextPrecisionPoints": "پوائنٹس",
+  "versusTextPrecisionStop": "روکو!",
+  "versusTextPrecisionTarget": "مرکز میں حرکت پذیر مارکر کو روکیں۔",
+  "versusTextPushUpDuel": "پش اپ ڈوئل",
+  "versusTextPushUpDuelInfo": "دونوں 20 سیکنڈ میں زیادہ سے زیادہ کنٹرولڈ پش اپس کرتے ہیں۔ صرف صحیح طریقے سے مکمل ہونے والی تکرار کو شمار کریں؛ زیادہ نمبر جیتتا ہے۔ اگر آپ درد محسوس کرتے ہیں تو رکیں۔",
+  "versusTextRockPaper": "چٹان، کاغذ، قینچی",
+  "versusTextRockPaperInfo": "تین پر، دونوں پتھر، کاغذ یا کینچی دکھاتے ہیں۔ تین میں سے بہترین جیت۔",
+  "versusTextSpade": "کودال",
+  "versusTextSquatDuel": "اسکواٹ ڈوئل",
+  "versusTextSquatDuelInfo": "دونوں 20 سیکنڈ میں زیادہ سے زیادہ کنٹرولڈ اسکواٹس کرتے ہیں۔ صرف صحیح طریقے سے مکمل شدہ اسکواٹس کو شمار کریں؛ زیادہ نمبر جیتتا ہے۔ اگر آپ درد محسوس کرتے ہیں تو رکیں۔",
+  "versusTextStaring": "گھورنے والا مقابلہ",
+  "versusTextStaringInfo": "ایک دوسرے کی آنکھوں میں دیکھو۔ سب سے پہلے پلک جھپکنے یا ہنسنے والا ہار جاتا ہے۔",
+  "versusTextStart": "شروع کریں۔",
+  "versusTextTap": "ٹیپ!",
+  "versusTextTapRace": "سپرنٹ کو تھپتھپائیں۔",
+  "versusTextTapRaceInfo": "دونوں کھلاڑی 10 سیکنڈ کے لیے جتنی جلدی ممکن ہو اپنے بٹن کو تھپتھپاتے ہیں۔ سب سے زیادہ سکور جیتتا ہے۔",
+  "versusTextThumbWar": "انگوٹھے کی جنگ",
+  "versusTextThumbWarInfo": "ہاتھوں کو لاک کریں اور دوسرے کھلاڑی کے انگوٹھے کو تین سیکنڈ تک پن کرنے کی کوشش کریں۔",
+  "versusTextTicTacToe": "ٹِک ٹِک ٹو",
+  "versusTextTicTacToeInfo": "موڑ لیں. جیتنے کے لیے تین کی لائن بنائیں۔",
+  "versusTextTrafficLight": "ٹریفک لائٹ",
+  "versusTextTrafficLightInfo": "سبز رنگ کا انتظار کریں، پھر اپنے بٹن کو تھپتھپائیں۔ ایک نل جبکہ سرخ ایک غلط آغاز ہے اور ہار جاتا ہے۔ تیز ترین ردعمل جیتتا ہے۔",
+  "versusTextTurn": "موڑ:",
+  "versusTextTwerkDuel": "Twerk دوندویودق",
+  "versusTextTwerkDuelInfo": "دونوں کھلاڑی مختصر ٹورک ڈانس کرتے ہیں۔ گروپ سب سے اصل کارکردگی کے لیے ووٹ دیتا ہے۔ شمولیت اختیاری ہے.",
+  "versusTextVersus": "بمقابلہ",
+  "versusTextVs": "VS",
+  "versusTextWanted": "مطلوب تھا۔",
+  "versusTextWantedFind": "تلاش کریں۔",
+  "versusTextWantedInfo": "اپنے فیلڈ میں 35 متحرک تصاویر میں سے 3 مماثل شبیہیں تلاش کریں۔ سب سے پہلے تمام 3 جیت تلاش کریں۔ 20 سیکنڈ کے بعد، زیادہ سکور جیت جاتا ہے۔ مساوی سکور ڈرا ہیں۔",
+  "versusTextWins": "جیتتا ہے!",
+  "volumeTooltip": "حجم",
+  "wait": "انتظار کریں...",
+  "webLoadGamesFailed": "گیمز لوڈ نہیں ہو سکے۔ اپنا کنکشن چیک کریں۔",
+  "whatDoYouPreferUpper": "آپ کیا پسند کریں گے؟",
+  "winsHidalgosToDistribute": "{count, plural, =1{بانٹنے کے لیے 1 گلاس جیتا} other{بانٹنے کے لیے {count} گلاس جیتے}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{بانٹنے کے لیے 1 گھونٹ جیتا} other{بانٹنے کے لیے {count} گھونٹ جیتے}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "میں نے کبھی نہیں..."
+}

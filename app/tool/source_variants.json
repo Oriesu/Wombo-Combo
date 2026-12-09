@@ -1,0 +1,164 @@
+{
+  "app_actions/app_action_bridge.dart": {
+    "android": "app_actions/app_action_bridge_android.dart",
+    "android_legacy": "app_actions/app_action_bridge_android.dart",
+    "ios": "app_actions/app_action_bridge_ios.dart",
+    "web": null
+  },
+  "app_actions/app_action_router.dart": {
+    "android": "app_actions/app_action_router.dart",
+    "android_legacy": "app_actions/app_action_router.dart",
+    "ios": "app_actions/app_action_router.dart",
+    "web": null
+  },
+  "common/ad_banner.dart": {
+    "android": "common/ad_banner_android.dart",
+    "android_legacy": "common/ad_banner.dart",
+    "ios": "common/ad_banner.dart",
+    "web": "common/ad_banner.dart"
+  },
+  "common/home_widget_controller.dart": {
+    "android": "common/home_widget_controller.dart",
+    "android_legacy": "common/home_widget_controller.dart",
+    "ios": "common/home_widget_controller.dart",
+    "web": null
+  },
+  "common/platform_widget_store.dart": {
+    "android": "common/platform_widget_store_android.dart",
+    "android_legacy": "common/platform_widget_store_android.dart",
+    "ios": "common/platform_widget_store_ios.dart",
+    "web": "common/platform_widget_store_web.dart"
+  },
+  "common/players_storage.dart": {
+    "android": "common/players_storage.dart",
+    "android_legacy": "common/players_storage.dart",
+    "ios": "common/players_storage.dart",
+    "web": "common/players_storage_web.dart"
+  },
+  "l10n/android_language_autonyms.dart": {
+    "android": null,
+    "android_legacy": null,
+    "ios": null,
+    "web": "l10n/android_language_autonyms.dart"
+  },
+  "l10n/locale_display_names_stub.dart": {
+    "android": null,
+    "android_legacy": null,
+    "ios": null,
+    "web": "l10n/locale_display_names_stub.dart"
+  },
+  "l10n/locale_display_names_web.dart": {
+    "android": null,
+    "android_legacy": null,
+    "ios": null,
+    "web": "l10n/locale_display_names_web.dart"
+  },
+  "l10n/system_locale.dart": {
+    "android": "l10n/system_locale.dart",
+    "android_legacy": "l10n/system_locale.dart",
+    "ios": "l10n/system_locale.dart",
+    "web": "l10n/system_locale_web.dart"
+  },
+  "l10n/web_font_support.dart": {
+    "android": null,
+    "android_legacy": null,
+    "ios": null,
+    "web": "l10n/web_font_support.dart"
+  },
+  "updates/play_update_service.dart": {
+    "android": "updates/play_update_service_android.dart",
+    "android_legacy": "updates/play_update_service_android.dart",
+    "ios": null,
+    "web": null
+  },
+  "screens/public_info/public_info_page.dart": {
+    "android": null,
+    "android_legacy": null,
+    "ios": null,
+    "web": "screens/public_info/public_info_page.dart"
+  },
+  "top_bar/audio/app_audio_platform.dart": {
+    "android": "top_bar/audio/app_audio_platform_android.dart",
+    "android_legacy": "top_bar/audio/app_audio_platform_android.dart",
+    "ios": "top_bar/audio/app_audio_platform_ios.dart",
+    "web": "top_bar/audio/app_audio_platform_web.dart"
+  },
+  "top_bar/audio/audio_native_tick.dart": {
+    "android": "top_bar/audio/audio_native_tick.dart",
+    "android_legacy": "top_bar/audio/audio_native_tick.dart",
+    "ios": "top_bar/audio/audio_native_tick.dart",
+    "web": null
+  },
+  "top_bar/audio/audio_tick_pool.dart": {
+    "android": null,
+    "android_legacy": null,
+    "ios": "top_bar/audio/audio_tick_pool.dart",
+    "web": "top_bar/audio/audio_tick_pool.dart"
+  },
+  "top_bar/bugs/bug_report_device.dart": {
+    "android": "top_bar/bugs/bug_report_device_android.dart",
+    "android_legacy": "top_bar/bugs/bug_report_device_android.dart",
+    "ios": "top_bar/bugs/bug_report_device_ios.dart",
+    "web": "top_bar/bugs/bug_report_device_web.dart"
+  },
+  "top_bar/bugs/bug_report_transport.dart": {
+    "android": "top_bar/bugs/bug_report_transport.dart",
+    "android_legacy": "top_bar/bugs/bug_report_transport.dart",
+    "ios": "top_bar/bugs/bug_report_transport.dart",
+    "web": "top_bar/bugs/bug_report_transport_web.dart"
+  },
+  "top_bar/consent.dart": {
+    "android": "top_bar/consent_android.dart",
+    "android_legacy": "top_bar/consent.dart",
+    "ios": "top_bar/consent.dart",
+    "web": "top_bar/consent.dart"
+  },
+  "top_bar/languages/language_selector_presentation.dart": {
+    "android": "top_bar/languages/language_selector_presentation_android.dart",
+    "android_legacy": "top_bar/languages/language_selector_presentation_android.dart",
+    "ios": "top_bar/languages/language_selector_presentation_ios.dart",
+    "web": "top_bar/languages/language_selector_presentation_web.dart"
+  },
+  "common/flutter_compat.dart": {
+    "android": "common/flutter_compat.dart",
+    "android_legacy": "common/flutter_compat_android_legacy.dart",
+    "ios": "common/flutter_compat.dart",
+    "web": "common/flutter_compat.dart"
+  },
+  "top_bar/app_connection_controller.dart": {
+    "android": "top_bar/app_connection_controller.dart",
+    "android_legacy": "top_bar/app_connection_controller.dart",
+    "ios": "top_bar/app_connection_controller.dart",
+    "web": "top_bar/app_connection_controller_web.dart"
+  },
+  "top_bar/achievements/achievement_native_ui.dart": {
+    "android": "top_bar/achievements/achievement_native_ui_android.dart",
+    "android_legacy": "top_bar/achievements/achievement_native_ui_android.dart",
+    "ios": "top_bar/achievements/achievement_native_ui_ios.dart",
+    "web": "top_bar/achievements/achievement_native_ui_web.dart"
+  },
+  "common/platform_target.dart": {
+    "android": "common/platform_target_android.dart",
+    "android_legacy": "common/platform_target_android_legacy.dart",
+    "ios": "common/platform_target_ios.dart",
+    "web": "common/platform_target_web.dart"
+  },
+  "app_startup.dart": {
+    "android": "app_startup_android.dart",
+    "android_legacy": "app_startup_android.dart",
+    "ios": "app_startup_ios.dart",
+    "web": "app_startup_web.dart"
+  },
+  "native_app.dart": {
+    "android": "native_app.dart",
+    "android_legacy": "native_app.dart",
+    "ios": "native_app.dart",
+    "web": null
+  },
+  "achievements/achievement_backend.dart": {
+    "android": "achievements/achievement_backend.dart",
+    "android_legacy": "achievements/achievement_backend.dart",
+    "ios": "achievements/achievement_backend.dart",
+    "web": "achievements/achievement_backend_web.dart"
+  }
+}

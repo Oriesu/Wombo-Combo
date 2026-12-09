@@ -1,0 +1,64 @@
+import groovy.json.JsonOutput
+import org.gradle.api.artifacts.component.ModuleComponentIdentifier
+import org.gradle.api.artifacts.component.ProjectComponentIdentifier
+
+gradle.projectsEvaluated { build ->
+    def target = System.getProperty('wombo.notice.project')
+    if (!target || build.rootProject.projectDir.canonicalFile != new File(target).canonicalFile) {
+        return
+    }
+    def app = build.rootProject.findProject(':app')
+    if (app == null) {
+        throw new GradleException('Android app project not found')
+    }
+    app.tasks.register('womboNativeNoticeInventory') {
+        doLast {
+            def output = System.getProperty('wombo.notice.inventory')
+            if (!output) {
+                throw new GradleException('Missing inventory output path')
+            }
+            def config = app.configurations.getByName('releaseRuntimeClasspath')
+            // Keep the release dependency graph (including dependencies of Flutter
+            // plugins), but resolve files only for external repository modules.
+            // Local Android libraries expose multiple secondary artifact variants
+            // and resolving them without a specific artifactType is ambiguous.
+            def components = config.incoming.resolutionResult.allComponents
+            def external = config.incoming.artifactView {
+                componentFilter { id -> id instanceof ModuleComponentIdentifier }
+            }
+            def records = external.artifacts.artifacts.collect { artifact ->
+                def id = artifact.id.componentIdentifier
+                def file = artifact.file
+                [
+                    group: id.group,
+                    name: id.module,
+                    version: id.version,
+                    artifact: file.name,
+                    type: file.name.contains('.') ? file.name.substring(file.name.lastIndexOf('.') + 1) : '',
+                    path: file.absolutePath
+                ]
+            }.sort { a, b ->
+                (a.group <=> b.group) ?:
+                    (a.name <=> b.name) ?:
+                    (a.version <=> b.version) ?:
+                    (a.path <=> b.path)
+            }
+            def localProjects = components.findAll {
+                it.id instanceof ProjectComponentIdentifier && it.id.projectPath != ':app'
+            }.collect { it.id.displayName }.unique().sort()
+            def moduleCoordinates = components.findAll {
+                it.id instanceof ModuleComponentIdentifier
+            }.collect { "${it.id.group}:${it.id.module}:${it.id.version}".toString() }.unique().sort()
+            def artifactCoordinates = records.collect {
+                "${it.group}:${it.name}:${it.version}".toString()
+            }.toSet()
+            def modulesWithoutArtifacts = moduleCoordinates.findAll { !artifactCoordinates.contains(it) }
+            def inventory = [
+                artifacts: records,
+                local_projects: localProjects,
+                modules_without_artifacts: modulesWithoutArtifacts
+            ]
+            new File(output).setText(JsonOutput.prettyPrint(JsonOutput.toJson(inventory)), 'UTF-8')
+        }
+    }
+}

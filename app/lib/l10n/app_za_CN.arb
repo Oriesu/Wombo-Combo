@@ -1,0 +1,583 @@
+{
+  "@@locale": "za_CN",
+  "achievementDescription_christmas_list_switch": "Youq Ciet Sengdan, yienh bouxguh'angq ndeu youq mingzdan lwgnyingz ndei caeuq mbouj dingq vah gij Santa.",
+  "achievementDescription_countdown_100": "Yawj 100 aen cam soq dauq.",
+  "achievementDescription_countdown_300": "Yawj 300 aen cam soq dauq.",
+  "achievementDescription_countdown_all": "Yawj daengz gij cam soq dauq.",
+  "achievementDescription_daredevil_100": "Yawj 100 aen doxsaiq.",
+  "achievementDescription_daredevil_all": "Yawj daengz gij doxsaiq.",
+  "achievementDescription_easter_eggs": "Ra ndaej caet aen daeg Fuzhoz Ciet daengz cungj daengz.",
+  "achievementDescription_filthy_rich": "Miz 1,000 faen youq cungj mwh.",
+  "achievementDescription_generic_321_played": "Guh'angq «3, 2, 1...!».",
+  "achievementDescription_generic_all_played": "Cangq guh'angq youxhi daengz cungj.",
+  "achievementDescription_generic_impostor_played": "Guh'angq Boux gyajok baez ndeu.",
+  "achievementDescription_generic_most_likely_played": "Guh'angq «Byawz ceiq miz ganj?».",
+  "achievementDescription_generic_never_played": "Guh'angq «Gou mijcaengz...».",
+  "achievementDescription_generic_teams_played": "Guh'angq gij doxsaiq doih.",
+  "achievementDescription_generic_terrible_played": "Guh'angq «Gij senjdingh mbouj ndei».",
+  "achievementDescription_generic_truth_dare_played": "Guh'angq «Vahsaed roxnaeuz Doxsaiq».",
+  "achievementDescription_generic_versus_played": "Guh'angq Versus baez ndeu.",
+  "achievementDescription_halloween_jokers": "Ra ndaej seiq cieng joker Halloween youq song gyoengq baiz.",
+  "achievementDescription_horse_race_four_suits": "Ndaej gvaq doxsaiq caeuq seiq doih daengz.",
+  "achievementDescription_horse_race_played": "Daj doxsaiq max.",
+  "achievementDescription_impostor_100": "Ra ndaej 100 goj vah mbouj doengz youq Boux gyajok.",
+  "achievementDescription_impostor_all": "Ra ndaej goj vah boux bingzciengz daengz cungj youq Boux gyajok.",
+  "achievementDescription_impostor_role_master": "Youq Boux gyajok, yungh bouxguh'angq cungj ndeu guh boux bingzciengz, boux gyajok caeuq boux maeuqboemz lij yingz.",
+  "achievementDescription_minigame_explorer": "Guh'angq daengz 13 aen youxhi iq youq galereih.",
+  "achievementDescription_most_likely_legend": "Yawj daengz gij cam «Byawz ceiq miz ganj?».",
+  "achievementDescription_never_100": "Yawj 100 aen cam «Gou mijcaengz...».",
+  "achievementDescription_never_300": "Yawj 300 aen cam «Gou mijcaengz...».",
+  "achievementDescription_never_500": "Yawj 500 aen cam «Gou mijcaengz...».",
+  "achievementDescription_never_all": "Yawj daengz gij cam «Gou mijcaengz...».",
+  "achievementDescription_roulette_master_of_gambling": "Ndaej cingz coengh duz 0 ndaw ruleta.",
+  "achievementDescription_roulette_place_your_bets": "Guh'angq ruleta baez ndeu.",
+  "achievementDescription_team_challenge_champion": "Yawj daengz gij doxsaiq doih.",
+  "achievementDescription_terrible_decisions_expert": "Yawj daengz gij senjdingh mbouj ndei.",
+  "achievementDescription_truth_seeker": "Yawj daengz gij vahsaed.",
+  "achievementDescription_wombo_combo_bottoms_up": "Yawj daengz gij cam gwn laeuj.",
+  "achievementDescription_wombo_combo_champion": "Haet liux aen guh'angq Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Yawj daengz gij cam geek.",
+  "achievementDescription_wombo_combo_rulebook": "Yawj daengz gij gvejdingh.",
+  "achievementEasterEgg": "Aen daeg Fuzhoz Ciet daengz",
+  "achievementsCount": "Gaenq hai {completed} / {total}",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Mbouj ndaej dawz gij cinjbu daeuj.",
+  "achievementsLocked": "Gaenq gven",
+  "achievementsPlayUnavailable": "Google Play Games mbouj ndaej yungh. Mwngz ndaej youq neix yawj gij cingzcik.",
+  "achievementsRefreshProgress": "Gaijmoq gij cinjbu",
+  "achievementsTitle": "Gij cingzcik",
+  "achievementsUnlocked": "Gaenq hai",
+  "achievementTitle_christmas_list_switch": "Ciet Sengdan: Ndei roxnaeuz mbouj ndei?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Bouxdaeuz",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Boux cingh",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Cienzvah",
+  "achievementTitle_daredevil_100": "Vahsaed roxnaeuz Doxsaiq: Boux mbouj lau",
+  "achievementTitle_daredevil_all": "Vahsaed roxnaeuz Doxsaiq: Boux mbouj lau II",
+  "achievementTitle_easter_eggs": "Fuzhoz Ciet: Boux camz ra daeg",
+  "achievementTitle_filthy_rich": "Boux fouq lai",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Daeuz demj",
+  "achievementTitle_generic_all_played": "Boux raen gij guh'angq",
+  "achievementTitle_generic_impostor_played": "Boux gyajok: Boux youzngiz",
+  "achievementTitle_generic_most_likely_played": "Byawz ceiq miz ganj?: Senj baez daeuz",
+  "achievementTitle_generic_never_played": "Gou mijcaengz...: Baez daeuz",
+  "achievementTitle_generic_teams_played": "Gij doxsaiq doih: Boux doih",
+  "achievementTitle_generic_terrible_played": "Gij senjdingh mbouj ndei: Senj nanh",
+  "achievementTitle_generic_truth_dare_played": "Vahsaed roxnaeuz Doxsaiq: Baez mwngz",
+  "achievementTitle_generic_versus_played": "Versus: Doxsaiq daih'it",
+  "achievementTitle_halloween_jokers": "Seiq cieng joker aen seiqgyaiq caengz",
+  "achievementTitle_horse_race_four_suits": "Doxsaiq max: Seiq baenz",
+  "achievementTitle_horse_race_played": "Doxsaiq max: Daeuz",
+  "achievementTitle_impostor_100": "Boux gyajok: Boux rox gyajok",
+  "achievementTitle_impostor_all": "Boux gyajok: Boux mingz deng",
+  "achievementTitle_impostor_role_master": "Boux rox daengz cungj gozsaek",
+  "achievementTitle_minigame_explorer": "Boux camzra youxhi iq",
+  "achievementTitle_most_likely_legend": "Byawz ceiq miz ganj?: Cienzvah",
+  "achievementTitle_never_100": "Gou mijcaengz...: Bouxdaeuz",
+  "achievementTitle_never_300": "Gou mijcaengz...: Boux yungh",
+  "achievementTitle_never_500": "Gou mijcaengz...: Boux cingh",
+  "achievementTitle_never_all": "Gou mijcaengz...: Cienzvah",
+  "achievementTitle_roulette_master_of_gambling": "Ruleta: Boux cingh daj doxcawj",
+  "achievementTitle_roulette_place_your_bets": "Ruleta: Cuengq gij cawjduz",
+  "achievementTitle_team_challenge_champion": "Gvanhgven doih doxsaiq",
+  "achievementTitle_terrible_decisions_expert": "Boux cingh gij senjdingh mbouj ndei",
+  "achievementTitle_truth_seeker": "Vahsaed roxnaeuz Doxsaiq: Boux ra vahsaed",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Gwn laeuj liux",
+  "achievementTitle_wombo_combo_champion": "Gvanhgven Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo: Boux geek",
+  "achievementTitle_wombo_combo_rulebook": "Saw gvejdingh Wombo Combo",
+  "add": "Dem",
+  "addNamesHint": "Gyaj gij mingz",
+  "addNamesUnlockModes": "Gyaj bouxguh'angq daeuj hai gij yiengh guh'angq, doxsaiq caeuq cam lai ndeu.",
+  "adultWarning": "Aen app neix miz gij neiyungz hawj boux baenzvunz caeuq gangj daengz gwn laeuj. Aen app neix cij hawj boux baenzvunz yungh.",
+  "appearanceApply": "Yungh",
+  "appearanceBlue": "Lamz",
+  "appearanceButton": "Niu {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Mozsiz ndaem",
+  "appearanceEventInterface": "Gaiqmienh hozdung",
+  "appearanceGreen": "Loeg",
+  "appearanceInvalidColor": "Saek hau caeuq ndaem mbouj yungh ndaej.",
+  "appearanceLightColor": "Saek gaiqmienh rongh",
+  "appearanceNormalOnly": "Yungh youq gaiqmienh bingzciengz; hozdung vanzlij boujliuz saek bonjfaenh.",
+  "appearanceRed": "Nding",
+  "appearanceTitle": "Yienghsag",
+  "appStartupFailed": "Mbouj ndaej hwnjdaeuz Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Doxdauq",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Cuengq cawjduz hawj duz max mwngz guj ndaej!",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Duivuj lamz",
+  "boardModeNormal": "Bingzciengz",
+  "boardModeWithAlcohol": "Miz laeuj",
+  "bugReportAdditionalInfoHint": "Miz maz saeh? Mwngz siengj miz maz saeh?",
+  "bugReportAdditionalInfoLabel": "Siusik lai ndeu",
+  "bugReportCategoryFunctionality": "Gunghnengz app",
+  "bugReportCategoryOther": "Gizyawz",
+  "bugReportCategoryTranslation": "Fanhig",
+  "bugReportDiagnosticsNote": "Gij siusik gisuz youq bingzmu geizneix gaenq dap haeuj gag. Mbouj miz gij mingz bouxguh'angq.",
+  "bugReportSend": "Soengq bauq loengloek",
+  "bugReportSendFailed": "Mbouj ndaej soengq bauq loengloek.",
+  "bugReportSendFailedCopied": "Mbouj ndaej soengq. Gaenq fuzceiq bauq loengloek bae ndaw clipboard.",
+  "bugReportSending": "Cingq soengq…",
+  "bugReportSent": "Soengq baenz lo.",
+  "bugReportTitle": "Bauq loengloek",
+  "bugReportTypeLabel": "Loih loengloek",
+  "cellChallengeTitle": "Doxsaiq",
+  "cellGeekQuestionTitle": "Cam geek",
+  "cellLabel": "Guengh:",
+  "cellNumber": "Guengh {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Gvejdingh",
+  "changesSavedAutomatically": "Gij gaijdoengh gaenq baujlouz gag.",
+  "cheers": "Gwn laeuj! 🍻",
+  "choose": "Genj:",
+  "christmasGoodTeam": "Lwgnyingz ndei",
+  "christmasNaughtyTeam": "Lwgnyingz mbouj dingq vah",
+  "communistRoundContent": "BAEZ GUNGCANJ ☭, danghnaeuz bouxguh'angq ndeu yaek gwn laeuj, bouxboux gwn laeuj.",
+  "communistRoundTitle": "BAEZ GUNGCANJ!",
+  "congratulations": "Goeng'hij!",
+  "continueButton": "Swnj",
+  "currentPlayers": "Gij bouxguh'angq ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "DOXSAIQ",
+  "deck": "Gij baiz",
+  "deckCards": "{count, plural, =0{0 baiz} =1{1 baiz} other{{count} baiz}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Gij baiz cawzok",
+  "drawCard": "Aeu baiz",
+  "drinkActionTitle": "Gwn laeuj!",
+  "drinkForEachMissing": "Moix aen loek, gwn laeuj baez ndeu.",
+  "drinkingRules": "Gvejdingh gwn laeuj",
+  "drinksHidalgos": "{count, plural, =1{GWN 1 CENJ} other{GWN {count} CENJ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{GWN 1 AMQ NOIX} other{GWN {count} AMQ NOIX}}",
+  "drinkTitle": "Gwn laeuj!",
+  "duplicateName": "Aen mingz neix gaenq miz",
+  "empty": "Hoengq",
+  "enterName": "Cingj gyaj mingz",
+  "everyoneDrinks": "Bouxboux cungj gwn laeuj!",
+  "everyoneFinishesDrink": "Bouxboux cungj gwn laeuj liux!",
+  "everyoneWins": "Bouxboux cungj ndaej!",
+  "firstPlayer": "Bouxguh'angq daeuzdaeuz",
+  "fortuneWheel": "Aen ruleta ciengzloek",
+  "frikiQuestionPenalty": "Siengj mbouj ok roxnaeuz gangj doxdoengz, gwn liux boi",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Loek: Mbouj gaenq cingjhoj daiz guh'angq",
+  "gameDrinkRoulette": "Ruleta gwn laeuj",
+  "gameHorseRace": "Doxsaiq max",
+  "gameImpostor": "Boux gyajok",
+  "gameMostLikely": "Byawz ceiq miz ganj?",
+  "gameTerribleDecisions": "Gij senjdingh mbouj ndei",
+  "gameTruthDare": "Vahsaed roxnaeuz Doxsaiq",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Gou mijcaengz...",
+  "hidalgoCount": "{count, plural, =1{1 cenj} other{{count} cenj}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Hai Wombo Combo baez ndeu, cij ndaej yungh widget.",
+  "horseRaceProgressA11y": "{suit}: dangq {position} / {total}",
+  "impostorTextAllImpostorsFound": "Ra ndaej gij boux gyajok daengz lo!",
+  "impostorTextAtLeastThree": "Ceiqnoix sam bouxguh'angq",
+  "impostorTextBeginDiscussion": "Hainduj doxgangj",
+  "impostorTextChooseElimination": "Senj boux yaek cawzok. Mwngz mbouj ndaej douzbiuq hawj bonjfaenh.",
+  "impostorTextConfirmVote": "Dinghcinj douzbiuq",
+  "impostorTextDescribeWords": "Gangj gij cih hawj bouxwnq rox, hoeng mbouj gangj gij cih bonjfaenh. Ra byawz dwg boux gyajok.",
+  "impostorTextEliminatedPlayer": "Bouxguh'angq deng cawzok",
+  "impostorTextEveryonesRoles": "Gij giek bouxboux",
+  "impostorTextFinishRevealRoles": "Liux caeuq yawj gij giek",
+  "impostorTextFirstToSpeak": "Boux gangj daeuzdaeuz",
+  "impostorTextGameOver": "Guh'angq liux lo",
+  "impostorTextHideCard": "Cangz baiz",
+  "impostorTextImpostor": "Boux gyajok",
+  "impostorTextImpostorCard": "Mwngz dwg boux gyajok. Gyajok ndei!",
+  "impostorTextImpostorCounter": "Gij boux gyajok (mbouj miz cih)",
+  "impostorTextImpostorsWin": "Gij boux gyajok doengz roxnaeuz lai gvaq gij bouxguh'angq lijmiz.",
+  "impostorTextKeyWords": "Gij cih muzbyauh",
+  "impostorTextKeyWordsInfo": "Moix song bouxguh'angq bingzciengz cij ndaej aen cih muzbyauh ndeu, ceiq lai sam aen. Moix bouxguh'angq cij ndaej baiz ndeu, gij cih faen hawj bouxboux.",
+  "impostorTextManualVotingInfo": "Mwngz gag dingh gij douzbiuq. App mbouj dawz gij douzbiuq daeuj.",
+  "impostorTextMultipleRounds": "Lai baez douzbiuq",
+  "impostorTextMultipleRoundsInfo": "Guh dauq baez dem, daengz ra ndaej gij boux gyajok daengz, roxnaeuz boux gyajok miz doengz roxnaeuz lai gvaq gij bouxguh'angq lijmiz.",
+  "impostorTextNewGame": "Guh'angq moq",
+  "impostorTextNextPlayer": "Bouxguh'angq baezlaeng",
+  "impostorTextNextRound": "Baezlaeng",
+  "impostorTextPassTo": "Hawj",
+  "impostorTextPassVoter": "Hawj denva bae hawj boux douzbiuq. Cij boux de ndaej yawj gij senjdingh.",
+  "impostorTextPlayerCount": "{count} bouxguh'angq",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Bouxguh'angq bingzciengz",
+  "impostorTextRevealCard": "Yawj baiz",
+  "impostorTextRoleLimits": "Gij boux gyajok bietsuz noix gvaq mbiengj gij bouxguh'angq. Gij boux gyajok caeuq gij boux maeuqboemz gyoengqhomj mbouj ndaej lai gvaq mbiengj gij bouxguh'angq.",
+  "impostorTextRoleValue": "Giek: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Baez {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Baiz mimiz",
+  "impostorTextSecretVoting": "Douzbiuq mimiz",
+  "impostorTextSecretVotingInfo": "Bouxguh'angq bouxboux douzbiuq mimiz.",
+  "impostorTextSeeFinalResult": "Yawj gij soq satlaeng",
+  "impostorTextSetUpGame": "Cingjhoj guh'angq",
+  "impostorTextShowCandidates": "Yawj gij boux ndaej senj",
+  "impostorTextStartError": "Mbouj ndaej hainduj guh'angq. Yawj gij cingjhoj.",
+  "impostorTextStartGame": "Hainduj guh'angq",
+  "impostorTextStartSecretVoting": "Hainduj douzbiuq mimiz",
+  "impostorTextTimeToGiveClues": "Seizgan hawj riz!",
+  "impostorTextUndercover": "Boux maeuqboemz",
+  "impostorTextUndercoverCounter": "Gij boux maeuqboemz (cih doxlumj)",
+  "impostorTextUndercoverInfo": "Boux maeuqboemz yawj cih mbouj doengz, mbouj rox giek bonjfaenh.",
+  "impostorTextVoteAgain": "Douzbiuq dauq",
+  "impostorTextVotesCount": "Douzbiuq: {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Douzbiuq liux lo.",
+  "impostorTextVotingResults": "Gij soq douzbiuq",
+  "impostorTextVotingTie": "Bingzgvaq: mbouj miz boux deng cawzok.",
+  "lastPlayer": "Bouxguh'angq cimhlaeng",
+  "losingTeamDrinks": "Duivuj su gwn laeuj",
+  "managePlayers": "Guenjleix gij bouxguh'angq",
+  "managePlayersButton": "Guenjleix gij bouxguh'angq",
+  "manageTeam": "Gvanjlij duivuj",
+  "mostLikelyUpper": "BYAWZ CEIQ MIZ GANJ?",
+  "myBets": "Gij cawjduz gou:",
+  "nameTooLong": "Mingz mbouj ndaej gvaq 15 aen cih.",
+  "next": "Swnj",
+  "nextChallenge": "Doxsaiq baezlaeng",
+  "nextPlayer": "Bouxguh'angq baezlaeng",
+  "noBetsYet": "Mbouj miz gij cawjduz",
+  "noChanges": "Mbouj miz gaijdoengh",
+  "placeYourBets": "Cuengq gij cawjduz!",
+  "playAgain": "Guh'angq dauq",
+  "playerNameHint": "Mingz bouxguh'angq",
+  "playersLabel": "Gij bouxguh'angq:",
+  "playersReady": "{count, plural, =1{1 bouxguh'angq gaenq caepcawq} other{{count} bouxguh'angq gaenq caepcawq}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ndaej gvaq guh'angq",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Gij bouxguh'angq bouxboux hoizdap; gij boux ceiq noix gwn laeuj.",
+  "preferenceTitle": "Mwngz ceiq siengj genj gaenq lawz?",
+  "previous": "Baezgonq",
+  "privacyOptionsTooltip": "Gij senjcanj baujdoh swsaen",
+  "raceAboutToStart": "Doxsaiq max yaek hainduj lo!",
+  "redTeam": "Duivuj nding",
+  "rewardShop_balance": "Suenj ciz doengx",
+  "rewardShop_billiards": "Gouz billiard",
+  "rewardShop_bowling": "Aen bowling pin",
+  "rewardShop_bunny": "Duzduq Fuzhoz Ciet",
+  "rewardShop_buy": "Caeux",
+  "rewardShop_can": "Gvanj suij gas",
+  "rewardShop_controller": "Aen guenjciq youxhi",
+  "rewardShop_dart": "Aen dart",
+  "rewardShop_disco": "Gouz disco",
+  "rewardShop_fortuneWheel": "Aen ruleta ciengzloek",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Boi hong",
+  "rewardShop_heel": "Haiz gaenh sang",
+  "rewardShop_horse": "Max",
+  "rewardShop_ice": "Gyaeuj bing",
+  "rewardShop_images": "Doengzdaeuz bouxguh'angq",
+  "rewardShop_impostor": "Boux gyajok",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Lienzciz bouxguh'angq",
+  "rewardShop_manualIcons": "Senj gij doengzdaeuz bouxguh'angq",
+  "rewardShop_nextRefresh": "{time} le caengj moq",
+  "rewardShop_phone": "Denvah",
+  "rewardShop_pumpkin": "Namzgvah",
+  "rewardShop_soda": "Binz suij gas",
+  "rewardShop_title": "Ranz gaiq raemxgwn raengz",
+  "rouletteBlack": "Ndaem",
+  "rouletteBlackUpper": "NDAEM",
+  "rouletteColorResult": "Saek: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Lied 1",
+  "rouletteColumnThree": "Lied 3",
+  "rouletteColumnTwo": "Lied 2",
+  "rouletteEven": "Suengsoq",
+  "rouletteEvenUpper": "SUENGSOQ",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Loeg",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Dansoq",
+  "rouletteOddUpper": "DANSOQ",
+  "roulettePayoutTwoToOne": "2:1",
+  "rouletteRed": "Nding",
+  "rouletteRedUpper": "NDING",
+  "rouletteResult": "Gij soq ruleta",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "Gij miux lij miz",
+  "selectedPlayerDrinks": "Bouxguh'angq deng senj gwn laeuj",
+  "sipCount": "{count, plural, =1{1 amq noix} other{{count} amq noix}}",
+  "skipTimer": "Gvaq dinghseiz",
+  "spinRoulette": "Baenq ruleta",
+  "startRace": "Hainduj doxsaiq max",
+  "startTimer": "Hainduj",
+  "suitBastos": "Faexmbaenq",
+  "suitCopas": "Cenj",
+  "suitEspadas": "Giemq",
+  "suitOros": "Ngaenzgeng",
+  "supportLicenses": "Gaejsiu Wombo Combo",
+  "supportOnlineProjects": "Mwngz ndaej bang gou hawj gij gungcanj gou youq vangjluj.",
+  "supportOpenLinkFailed": "Mbouj ndaej hai aen liengjciz.",
+  "supportOtherProjects": "Gij gungcanj daih",
+  "supportProjectTooltip": "Bangcoh aen gijsaeh neix",
+  "tapAnywhereToContinue": "Diemj gizrawz hix ndaej daeuj gvaq",
+  "tapDiceToRoll": "Diemj lwgsaek\ndaeuj caeh",
+  "tapToSkip": "Diemj daeuj gvaq",
+  "teams": "Duivuj",
+  "thanksForPlaying": "Gyo'mbaiq mwngz guh'angq Wombo Combo!",
+  "thoseWhoDidDrink": "Gij boux gaenq guh roxnaeuz deng vunz guh hawj bonjfaenh, gwn laeuj! 🍻",
+  "timeUp": "Seizgan liux lo!",
+  "truthTitle": "Vahsaed",
+  "truthUpper": "VAHSAED",
+  "turnOf": "Baez:",
+  "versusTextArmWrestle": "Beg fwngz",
+  "versusTextArmWrestleInfo": "Cuengq gennou youq gwnz daiz maenh, song boux doxgaem fwngz, sawq aeu fwngz bouxwnq roengz. Danghnaeuz get, dingz sikhaek.",
+  "versusTextBetPrompt": "Byawz ndaej gvaq? Cuengq gij cawjduz!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Ciu baiz",
+  "versusTextBlackjackInfo": "Moix bouxguh'angq ndaej song cieng baiz. Ciu baiz lai diuz roxnaeuz dingz. Suenq daengz mbouj gvaq 21, faen sang neix yingz.",
+  "versusTextBlackjackStand": "Dingz",
+  "versusTextBoardMatch": "---- caeuq ---- beijsaeq youq ****",
+  "versusTextCard": "Baiz",
+  "versusTextCardMatch": "Gij baiz doengz",
+  "versusTextCardMatchCorrect": "Deng! +1",
+  "versusTextCardMatchFalse": "Mbouj deng! -1",
+  "versusTextCardMatchInfo": "Yawj song baiz 20 miux. Dangh song baiz miz gij soq doengz, diemj niuj bonjfaenh gonq bouxwnq. Diemj deng gonq ndaej 1 faen; diemj seiz gij soq mbouj doengz su 1 faen. Boux miz faen ceiq lai ndaej gvaq.",
+  "versusTextCardMatchRound": "Song baiz",
+  "versusTextCardMatchTap": "DOENGZ!",
+  "versusTextCardRank": "Daengj",
+  "versusTextCell": "Guengh",
+  "versusTextClockPass": "Hawj denva bae",
+  "versusTextClockRunning": "Seizgan deng cangz. Dingz gaenh 5 miux.",
+  "versusTextClockStart": "Hainduj",
+  "versusTextClockStop": "DINGZ!",
+  "versusTextClockTarget": "Muzbyauh: 5.000 s",
+  "versusTextClose": "Gven",
+  "versusTextClover": "Nyaj sam mbaw",
+  "versusTextCoin": "ngaenzgeng",
+  "versusTextCrown": "Mauh vuengz",
+  "versusTextDanceDuel": "Doxsaiq diuqvuj",
+  "versusTextDanceDuelInfo": "Song boux diuqvuj 20 miux, yungh fwen roxnaeuz yinhyoz gyoengq bouxguh'angq senj. Gyoengq bouxwnq douzbiuq senj boux ndaej gvaq.",
+  "versusTextDiamond": "Cuenqsig",
+  "versusTextDiceDuel": "Doxsaiq lwgsaek",
+  "versusTextDiceDuelInfo": "Moix bouxguh'angq caeh lwgsaek ndeu. Soq sang neix yingz; soq doengz ndeu bingz.",
+  "versusTextDiceRoll": "Caeh lwgsaek",
+  "versusTextDraw": "Bingz!",
+  "versusTextEmptyCell": "hoengq",
+  "versusTextFaceDown": "Naj baiz bae laj",
+  "versusTextFashionShow": "Doxsaiq daenj buh",
+  "versusTextFashionShowInfo": "Song boux lunzlauz byaij lumj youq gwnz daiz daenj buh, moix boux ceiq lai 20 miux. Gyoengq bouxwnq douzbiuq senj boux byaij ceiq ndei.",
+  "versusTextFlexibilityDuel": "Doxsaiq lingzvued",
+  "versusTextFlexibilityDuelInfo": "Song boux ndwnz caeuq hoq cingq, sawq diemj niuxdin. Boux lawz diemj ndaej gyae gvaq mbouj gomq hoq, boux de ndaej gvaq. Gaej gengz ndang.",
+  "versusTextFloorRaceDuel": "Doxsaiq youq gwnz dieg",
+  "versusTextFloorRaceDuelInfo": "Youq gwnz dieg cingq caeuq bienh'onj, song boux ninz, song din doxgap caeuq fwngz youq henz ndang. Doxsaiq bae daengz gizdingh youq henz, mbouj ndaej ndwnz. Danghnaeuz get roxnaeuz mbouj sawj, dingz.",
+  "versusTextHeart": "sim",
+  "versusTextHigher": "Baihgwnz",
+  "versusTextHigherContinue": "Baiz baezlaeng",
+  "versusTextHigherCorrect": "Deng!",
+  "versusTextHigherLower": "Baihgwnz roxnaeuz baihlaj",
+  "versusTextHigherLowerInfo": "Song boux lunzlauz yungh denva. Moix boux caengh baiz baezlaeng ceiq sang roxnaeuz ceiq daemq haj baez. Baiz A sang ceiq; boux caengh deng ceiq lai ndaej gvaq.",
+  "versusTextHigherPass": "Hawj denva bae",
+  "versusTextHigherProgress": "Guj",
+  "versusTextHigherReady": "Yawj baiz gou",
+  "versusTextHigherWrong": "Mbouj deng!",
+  "versusTextHighFive": "Doxsaiq diemj fwngz",
+  "versusTextHighFiveInfo": "Song boux deuj fwngz ok. Caemh diemj fwngz bouxwnq gonq de daemh fwngz dauq. Moix baez vuenh giek.",
+  "versusTextJokeDuel": "Doxsaiq vahriu",
+  "versusTextJokeDuelInfo": "Song boux lunzlauz gangj vahriu, mbouj ndaej riu. Boux lawz riu daeuz, boux de su. Danghnaeuz song boux mbouj riu, gyoengq bouxwnq senj boux gangj ceiq hawj riu.",
+  "versusTextLightFalseStart": "Hainduj loek",
+  "versusTextLightFinished": "Liux lo",
+  "versusTextLightNoReaction": "Mbouj diemj",
+  "versusTextLightNow": "BAE!",
+  "versusTextLightPress": "DIEMJ!",
+  "versusTextLightWait": "CAJ",
+  "versusTextLower": "Baihlaj",
+  "versusTextMatched": "Doengz",
+  "versusTextMemory": "Geiq",
+  "versusTextMemoryInfo": "Ra song baiz doengz. Danghnaeuz ra ndaej song baiz doengz, mwngz ndaej guh baez ndeu dem.",
+  "versusTextObjectFlirtDuel": "Doxsaiq vahndei hawj doengxdengx",
+  "versusTextObjectFlirtDuelInfo": "Moix boux gangj vahndei miz vahriu hawj doengxdengx mbouj miz mingh. Gyoengq bouxwnq douzbiuq senj boux gangj ceiq hawj riu.",
+  "versusTextOddsEvens": "Dansoq roxnaeuz suengsoq",
+  "versusTextOddsEvensInfo": "Senj dansoq roxnaeuz suengsoq. Song boux doengzseiz ok 0 daengz 5 niuxfwngz. Gah gij soq daeuj senj boux ndaej gvaq.",
+  "versusTextParanormalStoryDuel": "Doxsaiq gojgaeqfangz",
+  "versusTextParanormalStoryDuelInfo": "Moix boux gangj gojgaeqfangz roxnaeuz gojgaeq gizguaiq bonjfaenh. Gyoengq bouxwnq douzbiuq senj gojgaeq ceiq hawj vunz geiq.",
+  "versusTextPerfectTimer": "Dinghseiz cinj",
+  "versusTextPerfectTimerInfo": "Moix boux cangz seizgan, dingz youq 5.000 miux. Hawj denva bae boux baezlaeng. Boux ceiq gaenh ndaej gvaq.",
+  "versusTextPoker": "Poker 5 baiz",
+  "versusTextPokerDraw": "Dinghcinj gij baiz",
+  "versusTextPokerIntro": "Moix boux ndaej haj baiz, ndaej vuenh ceiq lai sam baiz. Boux miz gij baiz ceiq ndei ndaej gvaq. Hawj denva bae hawj boux baezlaeng.",
+  "versusTextPokerPass": "Hawj denva bae hawj bouxguh'angq miz mingz. Cij boux de ndaej yawj gij baiz bonjfaenh.",
+  "versusTextPokerReveal": "Yawj gij baiz gou",
+  "versusTextPokerSelection": "Senj ceiq lai sam baiz daeuj vuenh, roxnaeuz baujlouz daengz haj baiz.",
+  "versusTextPong": "Pong gaeuq",
+  "versusTextPongField": "Pong youq bingzmu ndwn. Laeg aen baenj gwnz roxnaeuz laj bae baihswix caeuq baihsa.",
+  "versusTextPongInfo": "Moix boux gvanj aen baenj youq byai denva bonjfaenh. Boux ndaej 3 faen daeuz ndaej gvaq.",
+  "versusTextPrecision": "Cinj",
+  "versusTextPrecisionAttempt": "Baez",
+  "versusTextPrecisionInfo": "Song boux dingz aen geiqhauh doengh bonjfaenh gaenh gyang ceiq ndaej. Moix boux miz sam baez, ciengz 15 miux. Moix baez ndaej ceiq lai 100 faen; boux miz faen ceiq lai ndaej gvaq.",
+  "versusTextPrecisionLast": "Baez cimhlaeng",
+  "versusTextPrecisionPoints": "Faen",
+  "versusTextPrecisionStop": "DINGZ!",
+  "versusTextPrecisionTarget": "Dingz aen geiqhauh doengh youq gyang",
+  "versusTextPushUpDuel": "Doxsaiq push-up",
+  "versusTextPushUpDuelInfo": "Song boux guh push-up ceiq lai youq 20 miux. Cij demj gij baez guh ndei; boux guh ceiq lai ndaej gvaq. Danghnaeuz get, dingz.",
+  "versusTextRockPaper": "Rin, ceij, geuz",
+  "versusTextRockPaperInfo": "Demj daengz sam, song boux doengzseiz ok rin, ceij roxnaeuz geuz. Boux ndaej song baez daeuz ndaej gvaq.",
+  "versusTextSpade": "Baiz ♠",
+  "versusTextSquatDuel": "Doxsaiq bomx",
+  "versusTextSquatDuelInfo": "Song boux bomx ceiq lai youq 20 miux. Cij demj gij baez bomx ndei; boux bomx ceiq lai ndaej gvaq. Danghnaeuz get, dingz.",
+  "versusTextStaring": "Doxsaiq cim",
+  "versusTextStaringInfo": "Song boux doxcim da. Boux lawz gven da roxnaeuz riu daeuz, boux de su.",
+  "versusTextStart": "Hainduj",
+  "versusTextTap": "DIEMJ!",
+  "versusTextTapRace": "Doxsaiq diemj",
+  "versusTextTapRaceInfo": "Song boux diemj niuj bonjfaenh ceiq vaiq youq 10 miux. Boux miz faen ceiq lai ndaej gvaq.",
+  "versusTextThumbWar": "Doxsaiq mehfwngz",
+  "versusTextThumbWarInfo": "Song boux gaem fwngz. Gaem niuxmeh bouxwnq sam miux, mwngz ndaej gvaq.",
+  "versusTextTicTacToe": "Guh'angq X/O",
+  "versusTextTicTacToeInfo": "Moix boux guh baez ndeu. Boux lawz guh baenz diuz sam aen doengz, boux de ndaej gvaq.",
+  "versusTextTrafficLight": "Daeng nding caeuq loeg",
+  "versusTextTrafficLightInfo": "Caj daeng loeg, cij diemj niuj bonjfaenh. Dangh daeng nding lij diemj, dwg hainduj loek caeuq su. Boux diemj ceiq vaiq ndaej gvaq.",
+  "versusTextTurn": "Baez:",
+  "versusTextTwerkDuel": "Doxsaiq twerk",
+  "versusTextTwerkDuelInfo": "Song boux diuqvuj twerk itdiemj. Gyoengq bouxwnq douzbiuq senj boux diuqvuj ceiq miz aen yiengh moq; ndaej senj thamgia roxnaeuz mbouj thamgia.",
+  "versusTextVersus": "VS",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Ra gij doz",
+  "versusTextWantedFind": "Ra",
+  "versusTextWantedInfo": "Youq dieg bonjfaenh miz 35 doz doengh, ra sam aen doz doengz. Boux ra ndaej sam aen daeuz ndaej gvaq. Gvaq 20 miux, boux miz faen ceiq lai ndaej gvaq; faen doengz dwg bingzgvaq.",
+  "versusTextWins": "Ndaej!",
+  "volumeTooltip": "Siengloengh",
+  "wait": "Caj...",
+  "webLoadGamesFailed": "Mbouj ndaej dawz gij guh'angq daeuj. Cingj yawj lienzvangj.",
+  "whatDoYouPreferUpper": "MWNGZ CEIQ SIENGJ GENJ GAENQ LAWZ?",
+  "winsHidalgosToDistribute": "{count, plural, =1{NDAEJ 1 CENJ HAWJ BOUXWNQ} other{NDAEJ {count} CENJ HAWJ BOUXWNQ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{NDAEJ 1 AMQ NOIX HAWJ BOUXWNQ} other{NDAEJ {count} AMQ NOIX HAWJ BOUXWNQ}}",
+  "yoNuncaUpper": "GOU MIJCAENGZ..."
+}

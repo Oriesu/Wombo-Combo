@@ -1,0 +1,604 @@
+{
+  "@@locale": "so",
+  "achievementDescription_christmas_list_switch": "Xilliga Kirismaska, ciyaartoy u kala beddel liisaska carruurta fiican iyo kuwa madax adag ee Santa.",
+  "achievementDescription_countdown_100": "Soo hel 100 tirinta codadka",
+  "achievementDescription_countdown_300": "Soo hel 300 oo tirinta codadka",
+  "achievementDescription_countdown_all": "Soo ogow tirinta kasta oo degdeg ah.",
+  "achievementDescription_daredevil_100": "Soo ogow 100 geesinimo",
+  "achievementDescription_daredevil_all": "Soo ogow dhiirranaan kasta.",
+  "achievementDescription_easter_eggs": "Raadi toddobada ukun ee Ista ee qarsoon.",
+  "achievementDescription_filthy_rich": "Hayso 1,000 dhibcood isku mar.",
+  "achievementDescription_generic_321_played": "Ciyaar 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Tijaabi dhammaan hababka ciyaarta.",
+  "achievementDescription_generic_impostor_played": "Hal mar ciyaar Ismoodsiiyaha.",
+  "achievementDescription_generic_most_likely_played": "Ciyaarta Inta Badan",
+  "achievementDescription_generic_never_played": "Ciyaar Waligaa Waligayba.",
+  "achievementDescription_generic_teams_played": "Caqabadaha Kooxda Ciyaarta.",
+  "achievementDescription_generic_terrible_played": "Ciyaar Go'aamo Xun.",
+  "achievementDescription_generic_truth_dare_played": "Ciyaar Run ama Dhiirran.",
+  "achievementDescription_generic_versus_played": "Hal mar ciyaar Loollan.",
+  "achievementDescription_halloween_jokers": "Soo hel afarta kaar ee joker-ka Halloween ee labada xidhmo ee kaararka.",
+  "achievementDescription_horse_race_four_suits": "Ku guulayso mid kasta oo ka mid ah afarta suud.",
+  "achievementDescription_horse_race_played": "Bilow tartanka faraska.",
+  "achievementDescription_impostor_100": "Soo hel 100 eray oo kala duwan oo ciyaartoyda caadiga ah ee Ismoodsiiyaha.",
+  "achievementDescription_impostor_all": "Soo hel dhammaan erayada ciyaartoyda caadiga ah ee Ismoodsiiyaha.",
+  "achievementDescription_impostor_role_master": "Impostor gudaheeda, ku guulayso adigoo ah muwaadin caadi ah, is-yeelyeele iyo qof si qarsoodi ah u dhexgalay, isla ciyaaryahanka.",
+  "achievementDescription_minigame_explorer": "Ciyaar dhammaan 13-ka ciyaarood ee yaryar ee ku jira galalka ciyaaraha yaryar.",
+  "achievementDescription_most_likely_legend": "Soo ogow degdeg kasta oo ay suurtogal tahay.",
+  "achievementDescription_never_100": "Soo ogow 100 waligay ma aanan helin wax dareen ah.",
+  "achievementDescription_never_300": "Soo ogow 300 waligay ma dhicin wax dareen ah.",
+  "achievementDescription_never_500": "Soo ogow 500 waligay ma aanan helin wax dareen ah.",
+  "achievementDescription_never_all": "Soo ogow mid kasta oo aan waligey ku degdegin.",
+  "achievementDescription_roulette_master_of_gambling": "Ku guulayso sharad roulette eber ah.",
+  "achievementDescription_roulette_place_your_bets": "Play roulette hal mar.",
+  "achievementDescription_team_challenge_champion": "Soo ogow tartan koox kasta",
+  "achievementDescription_terrible_decisions_expert": "Soo ogow go'aan kasta oo xun.",
+  "achievementDescription_truth_seeker": "Ogow run kasta.",
+  "achievementDescription_wombo_combo_bottoms_up": "Soo ogow degdeg kasta oo cabitaan ah.",
+  "achievementDescription_wombo_combo_champion": "dhame ciyaarta Wombo Combo",
+  "achievementDescription_wombo_combo_geek": "Soo ogow su'aal kasta oo geek ah.",
+  "achievementDescription_wombo_combo_rulebook": "Soo ogow xeer kasta.",
+  "achievementEasterEgg": "Ukun Ista oo qarsoon",
+  "achievementsCount": "{completed} ee {total} la furay",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Waa la rari waayay horumarka",
+  "achievementsLocked": "Quful",
+  "achievementsPlayUnavailable": "Google Play Games lama heli karo. Waxaad ka arki kartaa guulahaaga halkan.",
+  "achievementsRefreshProgress": "Dib u cusboonaysii horumarka",
+  "achievementsTitle": "Guulihii",
+  "achievementsUnlocked": "Furmay",
+  "achievementTitle_christmas_list_switch": "Kirismas: Liis ilaa liis kale",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Bilow",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Khabiir",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Halyeey",
+  "achievementTitle_daredevil_100": "Run ama caqabad: geesi",
+  "achievementTitle_daredevil_all": "Run ama caqabad: geesi II",
+  "achievementTitle_easter_eggs": "Ista: Ugaarsadaha ukunta",
+  "achievementTitle_filthy_rich": "Taajir aad u ah",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Tirinta ayaa bilaabatay",
+  "achievementTitle_generic_all_played": "Qaabka Xisbiga Explorer",
+  "achievementTitle_generic_impostor_played": "Ismoodsiiyaha: Waa laga shakisan yahay",
+  "achievementTitle_generic_most_likely_played": "Inta badan: Dooro Koowaad",
+  "achievementTitle_generic_never_played": "Waligay Waligay Maan Lahayn: Wareega Koowaad",
+  "achievementTitle_generic_teams_played": "Caqabadaha Kooxda: Ciyaaryahanka Kooxda",
+  "achievementTitle_generic_terrible_played": "Go'aamo Xun: Doorasho Adag",
+  "achievementTitle_generic_truth_dare_played": "Run ama Dhiirran: Talaabadaada",
+  "achievementTitle_generic_versus_played": "Loollan: Tartankii ugu horreeyay",
+  "achievementTitle_halloween_jokers": "Afarta joker ee dhammaadka adduunka",
+  "achievementTitle_horse_race_four_suits": "Tartanka Fardaha: Afar Sud",
+  "achievementTitle_horse_race_played": "Tartanka Fardaha: Bilawga Line",
+  "achievementTitle_impostor_100": "Ismoodsiiyaha: Khabiirka khiyaanada",
+  "achievementTitle_impostor_all": "Ismoodsiiyaha: Halyey",
+  "achievementTitle_impostor_role_master": "Khabiirka doorarka oo dhan",
+  "achievementTitle_minigame_explorer": "Sahamiye ciyaaraha yaryar",
+  "achievementTitle_most_likely_legend": "Inta badan Halyeyga",
+  "achievementTitle_never_100": "Waligay Waligay maan helin: Bilow",
+  "achievementTitle_never_300": "Waligay Waligay: Joogto",
+  "achievementTitle_never_500": "Waligay Waligay Maan Lahayn: Khabiir",
+  "achievementTitle_never_all": "Waligay Waligay: Halyeyga",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Master of Khamaarka",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Dhig sharadkaaga",
+  "achievementTitle_team_challenge_champion": "Champion-ka Kooxda",
+  "achievementTitle_terrible_decisions_expert": "Khabiir Go'aamo Xun",
+  "achievementTitle_truth_seeker": "Run mise Dhiirran: Run-doon",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Cab ilaa dhammaadka!",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Horyaal",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Buugga Xeerarka",
+  "add": "Ku dar",
+  "addNamesHint": "Ku dar magacyo",
+  "addNamesUnlockModes": "Ku dar ciyaartoy si aad u furto habab badan, caqabado iyo su'aalo",
+  "adultWarning": "App-kan waxa ku jira mowduucyo dadka waaweyn iyo tixraacyo khamri. Waxa loogu talagalay dadka waaweyn oo keliya",
+  "appearanceApply": "Ku dabaq",
+  "appearanceBlue": "Buluug",
+  "appearanceButton": "Badhanka {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Habka mugdiga",
+  "appearanceEventInterface": "Muuqaalka munaasabadaha",
+  "appearanceGreen": "Cagaar",
+  "appearanceInvalidColor": "Caddaan iyo madow lama oggola.",
+  "appearanceLightColor": "Midabka muuqaalka iftiinka",
+  "appearanceNormalOnly": "Waxay khusaysaa muuqaalka caadiga ah; munaasabaduhu midabadooda way haystaan.",
+  "appearanceRed": "Casaan",
+  "appearanceTitle": "Muuqaal",
+  "appStartupFailed": "Ma bilaabi karo Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Dib",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Ku sharad faraska aad u malaynayso inuu guulaysanayo",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Kooxda buluugga",
+  "boardModeNormal": "Caadi",
+  "boardModeWithAlcohol": "Khamri leh",
+  "bugReportAdditionalInfoHint": "Maxaa dhacay? Maxaad filaysay inuu dhaco?",
+  "bugReportAdditionalInfoLabel": "Macluumaad dheeraad ah",
+  "bugReportCategoryFunctionality": "Shaqeynta",
+  "bugReportCategoryOther": "Kale",
+  "bugReportCategoryTranslation": "Turjumaad",
+  "bugReportDiagnosticsNote": "Xogta farsamada ee shaashadda hadda si otomaatig ah ayaa loogu daraa. Magacyada ciyaartoyda laguma daro.",
+  "bugReportSend": "Dir warbixinta",
+  "bugReportSendFailed": "Warbixinta lama diri karin",
+  "bugReportSendFailedCopied": "Lama diri karin. Warbixinta waxaa lagu koobiyeeyay clipboard-ka.",
+  "bugReportSending": "Diraya…",
+  "bugReportSent": "Warbixinta si guul leh ayaa loo diray",
+  "bugReportTitle": "Soo sheeg qalad",
+  "bugReportTypeLabel": "Nooca qaladka",
+  "cellChallengeTitle": "Loollan",
+  "cellGeekQuestionTitle": "Su’aal geek",
+  "cellLabel": "Sanduuq:",
+  "cellNumber": "Sanduuq {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Xeer",
+  "changesSavedAutomatically": "Isbeddellada si toos ah ayaa loo kaydiyaa",
+  "cheers": "Caafimaad 🍻",
+  "choose": "Dooro:",
+  "christmasGoodTeam": "Carruur fiican",
+  "christmasNaughtyTeam": "Carruur madax adag",
+  "communistRoundContent": "WAREEGGA SHUUCIGA ☭: haddii hal ciyaartoy cabbo, qof walba ha cabo",
+  "communistRoundTitle": "WAREEGGA SHUUCIGA!",
+  "congratulations": "Hambalyo!",
+  "continueButton": "Sii wad",
+  "currentPlayers": "Ciyaartoyda hadda ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "DHIIRRANAAN",
+  "deck": "Xirmo kaarar",
+  "deckCards": "{count, plural, =0{0 kaar} =1{1 kaar} other{{count} kaar}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kaararka la tuuray",
+  "drawCard": "Soo qaado kaar",
+  "drinkActionTitle": "Cab dhammaan!",
+  "drinkForEachMissing": "Cab mid kasta oo kaa maqnaada",
+  "drinkingRules": "Xeerarka cabbidda khamriga",
+  "drinksHidalgos": "{count, plural, =1{CAB 1 KOOB} other{CAB {count} KOOB}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{CAB 1 KABASHO} other{CAB {count} KABASHO}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Cab!",
+  "duplicateName": "Magacan hore ayuu u jiraa",
+  "empty": "Madhan",
+  "enterName": "Fadlan geli magac",
+  "everyoneDrinks": "Qof walba ha cabo!",
+  "everyoneFinishesDrink": "Qof walba ha dhammeeyo cabitaankiisa!",
+  "everyoneWins": "Qof walba wuu guuleystaa!",
+  "firstPlayer": "Ciyaartoyga koowaad",
+  "fortuneWheel": "Giraangirta nasiibka",
+  "frikiQuestionPenalty": "Qofkii wax kale waaya ama wax hore loo sheegay ku celceliya, cabitaankiisa ha dhammeeyo",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Khalad: Guddidu ma habaysan",
+  "gameDrinkRoulette": "Roulette cabitaan",
+  "gameHorseRace": "Tartanka fardaha",
+  "gameImpostor": "Imposter",
+  "gameMostLikely": "Yaa ugu badan inuu...?",
+  "gameTerribleDecisions": "Go’aanno xun",
+  "gameTruthDare": "Run mise dhiirranaan",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Weligay ma...",
+  "hidalgoCount": "{count, plural, =1{1 koob} other{{count} koob}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Fur app-ka hal mar si aad widget-ka u hawlgeliso",
+  "horseRaceProgressA11y": "{suit}: marxaladda {position} ee {total}",
+  "impostorTextAllImpostorsFound": "Dhammaan been-abuurayaashii waa la helay!",
+  "impostorTextAtLeastThree": "Ugu yaraan 3 ciyaartoy ayaa loo baahan yahay.",
+  "impostorTextBeginDiscussion": "Bilaw doodda",
+  "impostorTextChooseElimination": "Dooro cidda aad tirtirayso. Adigu ma dooran kartid naftaada.",
+  "impostorTextConfirmVote": "Xaqiiji codka",
+  "impostorTextDescribeWords": "Sifee erayada adigoon si toos ah u odhan. Soo ogow cidda is yeelyeelaysa.",
+  "impostorTextEliminatedPlayer": "Ciyaartoyga laga saaray",
+  "impostorTextEveryonesRoles": "Qof walba doorkiisa",
+  "impostorTextFinishRevealRoles": "Dhameys oo muuji doorarka",
+  "impostorTextFirstToSpeak": "Marka hore in la hadlo",
+  "impostorTextGameOver": "Ciyaartu way dhamaatay",
+  "impostorTextHideCard": "Qari kaadhka",
+  "impostorTextImpostor": "Imposter",
+  "impostorTextImpostorCard": "Adigu waxaad tahay khiyaanoolaha. Ha is muujin!",
+  "impostorTextImpostorCounter": "Dhagarqabayaal (ma jiro eray)",
+  "impostorTextImpostorsWin": "Dhagarqabayaashu way siman yihiin ama way ka badan yihiin ciyaartoyda hadhay.",
+  "impostorTextKeyWords": "Erayada muhiimka ah",
+  "impostorTextKeyWordsInfo": "Ugu badnaan hal erey oo muhiim ah labadii qof ee rayidka ah ee caadiga ah (ilaa saddex). Erayada waa la qaybiyaa: ciyaaryahan kasta wuxuu helayaa hal kaar oo keliya.",
+  "impostorTextManualVotingInfo": "Go'aanso sidaad u codayn lahaydeen. Appku ma ururin doono codadkaas.",
+  "impostorTextMultipleRounds": "Wareegyo codbixineed oo badan",
+  "impostorTextMultipleRoundsInfo": "Ku celi ilaa dhammaan laga helo been-abuurayaasha ama waxay la mid yihiin tirada ciyaartoyda kale ee soo hadhay.",
+  "impostorTextNewGame": "Ciyaar cusub",
+  "impostorTextNextPlayer": "Ciyaaryahanka xiga",
+  "impostorTextNextRound": "Wareega xiga",
+  "impostorTextPassTo": "U gudub",
+  "impostorTextPassVoter": "U gudbi aaladda cod-bixiyaha. Qof kale ma aha inuu arko doorashada.",
+  "impostorTextPlayerCount": "{count} ciyaartoy",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Joogto ah",
+  "impostorTextRevealCard": "Kaarka muujinta",
+  "impostorTextRoleLimits": "Impotors: aad uga yar kala badh. Istaraatiijiyada iyo qarsoodiga ayaa la isku daray: ugu badnaan kala bar ciyaartoyda.",
+  "impostorTextRoleValue": "Doorka: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Wareegii {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Kaarkaaga sirta ah",
+  "impostorTextSecretVoting": "Codeyn qarsoodi ah",
+  "impostorTextSecretVotingInfo": "Ciyaaryahan kastaa wuxuu u codeeyaa si gaar ah.",
+  "impostorTextSeeFinalResult": "Eeg natiijada kama dambaysta ah",
+  "impostorTextSetUpGame": "Dhig ciyaarta",
+  "impostorTextShowCandidates": "Muuji musharaxiinta",
+  "impostorTextStartError": "Ma bilaabi karayn ciyaarta Hubi dejinta",
+  "impostorTextStartGame": "Ciyaarta bilow",
+  "impostorTextStartSecretVoting": "Bilow codbixin qarsoodi ah",
+  "impostorTextTimeToGiveClues": "Waqti lagu bixiyo tilmaamo!",
+  "impostorTextUndercover": "Qarsoon",
+  "impostorTextUndercoverCounter": "Qarsoon (erey la mid ah)",
+  "impostorTextUndercoverInfo": "Ciyaartoyga qarsoodiga ah wuxuu arkaa kelmad kale mana garanayo doorkooda.",
+  "impostorTextVoteAgain": "Mar kale codee",
+  "impostorTextVotesCount": "{count} cod",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Codbixintu waa dhammaatay.",
+  "impostorTextVotingResults": "Natiijooyinka cod bixinta",
+  "impostorTextVotingTie": "Tie: qofna lama tirtirin.",
+  "lastPlayer": "Ciyaartoyga ugu dambeeya",
+  "losingTeamDrinks": "Kooxda laga adkaado way cabtaa",
+  "managePlayers": "Maamul ciyaartoyda",
+  "managePlayersButton": "Maamul ciyaartoyda",
+  "manageTeam": "Maamul kooxda",
+  "mostLikelyUpper": "YAA UGU BADAN INUU...?",
+  "myBets": "Sharadkayga:",
+  "nameTooLong": "Magacu kama dheeraan karo 15 xaraf",
+  "next": "Xiga",
+  "nextChallenge": "Loollanka xiga",
+  "nextPlayer": "Ciyaartoyga xiga",
+  "noBetsYet": "Weli sharad ma jiro",
+  "noChanges": "ISBEDDEL MA JIRO",
+  "placeYourBets": "Dhig sharadkiinna!",
+  "playAgain": "Mar kale ciyaar",
+  "playerNameHint": "Magaca ciyaartoyga",
+  "playersLabel": "Ciyaartoyda:",
+  "playersReady": "{count, plural, =1{1 ciyaartoy diyaar ah} other{{count} ciyaartoy diyaar ah}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ayaa ciyaarta guulaystay",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Qof walba ha jawaabo; kuwa yar ha cabbaan",
+  "preferenceTitle": "Kee baad dooran lahayd?",
+  "previous": "Kii hore",
+  "privacyOptionsTooltip": "Doorashooyinka gaarka ah",
+  "raceAboutToStart": "Tartanku wuu bilaabanayaa!",
+  "redTeam": "Kooxda casaanka",
+  "rewardShop_balance": "Hadhaaga",
+  "rewardShop_billiards": "Kubadda bilyaardiga",
+  "rewardShop_bowling": "Biinka bowling-ka",
+  "rewardShop_bunny": "Bakaylaha Easter-ka",
+  "rewardShop_buy": "Iibso",
+  "rewardShop_can": "Qasacad cabitaan soodho ah",
+  "rewardShop_controller": "Qalabka xakamaynta ciyaarta",
+  "rewardShop_dart": "Fallaarta darts-ka",
+  "rewardShop_disco": "Kubadda diskooga",
+  "rewardShop_fortuneWheel": "Giraangirta nasiibka",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Galaas madhan",
+  "rewardShop_heel": "Kabo cirib dheer",
+  "rewardShop_horse": "Faras",
+  "rewardShop_ice": "Xabbad baraf ah",
+  "rewardShop_images": "Astaamaha ciyaartoyda",
+  "rewardShop_impostor": "Is-yeelyeele",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Isku xir ciyaartoyda",
+  "rewardShop_manualIcons": "Dooro astaamaha ciyaartoyda",
+  "rewardShop_nextRefresh": "Waxa la cusboonaysiin doonaa {time} ka dib",
+  "rewardShop_phone": "Telefoon",
+  "rewardShop_pumpkin": "Bocor",
+  "rewardShop_soda": "Dhalo cabitaan soodho ah",
+  "rewardShop_title": "Dukaanka abaalmarinnada",
+  "rouletteBlack": "Madow",
+  "rouletteBlackUpper": "MADOW",
+  "rouletteColorResult": "Midab: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Tiir 1",
+  "rouletteColumnThree": "Tiir 3",
+  "rouletteColumnTwo": "Tiir 2",
+  "rouletteEven": "Lammaane",
+  "rouletteEvenUpper": "LAMMAANE",
+  "rouletteFirstDozen": "Darsinka 1aad",
+  "rouletteGreen": "Cagaar",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Keli",
+  "rouletteOddUpper": "KELI",
+  "roulettePayoutTwoToOne": "2 ilaa 1",
+  "rouletteRed": "Casaan",
+  "rouletteRedUpper": "CASAAN",
+  "rouletteResult": "Natiijada roulette",
+  "rouletteSecondDozen": "Darsinka 2aad",
+  "rouletteThirdDozen": "Darsinka 3aad",
+  "secondsRemaining": "ilbidhiqsi ayaa hadhay",
+  "selectedPlayerDrinks": "Ciyaartoyga la doortay ha cabo",
+  "sipCount": "{count, plural, =1{1 kabasho} other{{count} kabasho}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Ka bood saacadda",
+  "spinRoulette": "Wareeji roulette",
+  "startRace": "Bilow tartanka",
+  "startTimer": "Bilow saacadda",
+  "suitBastos": "Ulo",
+  "suitCopas": "Koobab",
+  "suitEspadas": "Seefaha",
+  "suitOros": "Qadaadiic",
+  "supportLicenses": "Ku saabsan Wombo Combo",
+  "supportOnlineProjects": "Waxaad iga caawin kartaa inaan mashaariicdayda ku sii hayo internetka!",
+  "supportOpenLinkFailed": "Ma furi karo isku xirka",
+  "supportOtherProjects": "Mashaariic kale",
+  "supportProjectTooltip": "Taageer mashruuca",
+  "tapAnywhereToContinue": "Meel kasta taabo si aad u sii waddo",
+  "tapDiceToRoll": "Taabo laadhuuga\nsi aad u tuurto",
+  "tapToSkip": "Taabo si aad uga boodo",
+  "teams": "Kooxo",
+  "thanksForPlaying": "Waad ku mahadsan tahay ciyaarista Wombo Combo!",
+  "thoseWhoDidDrink": "Kuwii sameeyay ama lagu sameeyay ha cabbaan! 🍻",
+  "timeUp": "Wakhtigu wuu dhammaaday!",
+  "truthTitle": "Run",
+  "truthUpper": "RUN",
+  "turnOf": "Wareegga:",
+  "versusTextArmWrestle": "legdanka gacanta",
+  "versusTextArmWrestleInfo": "Suxuladaada saar miis degan, gacmaha isku qabso oo isku day inaad hoos u dhigto gacanta ciyaaryahanka kale. Isla markiiba jooji haddii ay ku xanuunayso.",
+  "versusTextBetPrompt": "Yaad u malaynaysaa inuu guulaysan doono? Dhig sharadkaaga!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Qaado kaar",
+  "versusTextBlackjackInfo": "Ciyaaryahan kastaa wuxuu helaa laba kaar. Kaarar kale qaado ama joogso. Wadarta ugu badan ee aan dhaafin 21 ayaa guulaysata.",
+  "versusTextBlackjackStand": "Joogso",
+  "versusTextBoardMatch": "---- iyo ---- waxay ku tartamayaan ****",
+  "versusTextCard": "Kaadhka",
+  "versusTextCardMatch": "Kaararka ku habboon",
+  "versusTextCardMatchCorrect": "Sax! +1",
+  "versusTextCardMatchFalse": "Khalad! -1",
+  "versusTextCardMatchInfo": "Daawo labada kaadh 20 ilbiriqsi Marka ay labaduba muujiyaan qiime isku mid ah, ku dhufo badhankaada ka hor ciyaartoyga kale. Tuubada koowaad ee saxda ah waxay helaysaa 1 dhibcood; taabashada marka qiyamku kala duwan yahay qiimaha 1 dhibic. Dhibcaha ugu sarreeya ayaa guulaysta",
+  "versusTextCardMatchRound": "Lammaane",
+  "versusTextCardMatchTap": "KULAN!",
+  "versusTextCardRank": "darajo",
+  "versusTextCell": "Square",
+  "versusTextClockPass": "U gudbi taleefanka",
+  "versusTextClockRunning": "Waqtigu waa qarsoon yahay. Jooji sida ugu dhow ee suurtogalka ah ilaa shan ilbiriqsi.",
+  "versusTextClockStart": "Bilow saacada",
+  "versusTextClockStop": "JOOJI!",
+  "versusTextClockTarget": "Bartilmaameedka: 5,000 s",
+  "versusTextClose": "Xir",
+  "versusTextClover": "dhir",
+  "versusTextCoin": "qadaadiic",
+  "versusTextCrown": "taaj",
+  "versusTextDanceDuel": "Dagaal qoob ka ciyaar",
+  "versusTextDanceDuelInfo": "Labaduba waxay ku dheelaan 20 ilbiriqsi hees ama qaafiyad ay doorteen kooxdu. Qof kasta oo kale ayaa dooranaya guusha.",
+  "versusTextDiamond": "dheeman",
+  "versusTextDiceDuel": "Tartan laadhuu",
+  "versusTextDiceDuelInfo": "Ciyaaryahan kastaa wuxuu tuuraa hal laadhuu. Tirada ugu weyn ayaa guulaysata; haddii ay siman yihiin waa barbaro.",
+  "versusTextDiceRoll": "Tuur laadhuu",
+  "versusTextDraw": "Sawir!",
+  "versusTextEmptyCell": "madhan",
+  "versusTextFaceDown": "hoos u waji",
+  "versusTextFashionShow": "Catwalk",
+  "versusTextFashionShowInfo": "Si badheedh ah u soco dhabbahaaga ugu asalka ah. Mid kastaa wuxuu haystaa ilaa 20 ilbiriqsi. Kooxdu waxay u codaysaa catwalk ugu fiican.",
+  "versusTextFlexibilityDuel": "Dul dabacsanaan",
+  "versusTextFlexibilityDuelInfo": "Istaag jilba toosan oo isku day inaad taabato suulashaada. Ciyaartoyga meel fog gaadha isaga oo aan jilbaha dhigin ayaa guulaysta. Ha xoogin fidinta.",
+  "versusTextFloorRaceDuel": "Tartanka dabaqa",
+  "versusTextFloorRaceDuelInfo": "Dabaq cad oo badbaado leh, labaduba waxay jiifaan lugaha oo wadajira iyo gacmaha oo ay weheliyaan jidhka. Ku orda meel u dhow oo lagu heshiiyey adinkoon istaagin. Joogso hadday ku dhibto.",
+  "versusTextHeart": "wadnaha",
+  "versusTextHigher": "Sareeye",
+  "versusTextHigherContinue": "Kaarka xiga",
+  "versusTextHigherCorrect": "Sax!",
+  "versusTextHigherLower": "Sare ama ka hooseeya",
+  "versusTextHigherLowerInfo": "Taleefoonka ku beddel. Ciyaaryahan kastaa wuxuu saadaaliyaa in kaarka xiga uu noqon doono mid sare ama ka hooseeya, shan jeer. Ace ayaa ugu sarreeya; saadaasha ugu saxsan ayaa guulaysata.",
+  "versusTextHigherPass": "U gudbi taleefanka",
+  "versusTextHigherProgress": "Saadaasha",
+  "versusTextHigherReady": "Tus kaarkayga",
+  "versusTextHigherWrong": "Ma ahan!",
+  "versusTextHighFive": "Dib-u-celinta laba-geesoodka",
+  "versusTextHighFiveInfo": "Gacmaha u taag Isku day inaad taabato gacanta ciyaaryahanka kale ka hor inta aysan ka bixin. Bedel doorarka isku day kasta ka dib.",
+  "versusTextJokeDuel": "Dul kaftan xun",
+  "versusTextJokeDuelInfo": "Ku celceli kaftan doqonnimo ah adigoon qoslin. Laacibka ugu horreeya ee qosliya waa laga badiyay. Haddii midkoodna uusan qoslin, kooxdu waxay doorataa kan ugu qosolka badan.",
+  "versusTextLightFalseStart": "Bilow been ah",
+  "versusTextLightFinished": "Dhammaatay",
+  "versusTextLightNoReaction": "Wax falcelin ah ma leh",
+  "versusTextLightNow": "tag!",
+  "versusTextLightPress": "TABAD!",
+  "versusTextLightWait": "SUG",
+  "versusTextLower": "Hoose",
+  "versusTextMatched": "isku beegay",
+  "versusTextMemory": "Xusuusta",
+  "versusTextMemoryInfo": "Soo hel lammaane iswaafaqaya. Ciyaartu waxay ku siinaysaa leexasho kale.",
+  "versusTextObjectFlirtDuel": "Shayga soo jiidashada leh",
+  "versusTextObjectFlirtDuelInfo": "Ciyaaryahan kastaa waxa uu amaan hal abuur leh u sameeyaa shay aan noolayn, sida laambad ama barkin. Kooxdu waxay u codaysaa waxqabadka ugu qosolka badan.",
+  "versusTextOddsEvens": "Khayaali ama xitaa",
+  "versusTextOddsEvensInfo": "Dooro khayaali ama xitaa, ka dib mid kastaa wuxuu muujiyaa 0 ilaa 5 farood isku mar. Ku dar iyaga si aad u hesho guusha",
+  "versusTextParanormalStoryDuel": "Sheekooyin aan caadi ahayn",
+  "versusTextParanormalStoryDuelInfo": "Ciyaaryahan kastaa waxa uu la wadaagaa sheekadooda ugu yaabka badan ee aan caadiga ahayn ama qarsoodiga ah. Kooxdu waxay u codaysaa sheekada ugu cajiibsan.",
+  "versusTextPerfectTimer": "Saacadda joogsiga saxda ah",
+  "versusTextPerfectTimerInfo": "Ciyaaryahan kastaa wuxuu isku dayaa inuu si qarsoodi ah u joojiyo saacadda 5.000 oo ilbiriqsi. Taleefanka u gudbi inta u dhaxaysa leexashada Kuwa ugu dhow ayaa guuleysta.",
+  "versusTextPoker": "5-Kaarka Sawirka Turubka",
+  "versusTextPokerDraw": "Xaqiiji gacanta",
+  "versusTextPokerIntro": "Ciyaaryahan kastaa wuxuu helayaa shan kaadh wuxuuna bedeli karaa ilaa saddex kaadh. Gacanta ugu fiican ayaa guulaysata. Taleefanka u gudbi inta u dhaxaysa leexashada",
+  "versusTextPokerPass": "U gudbi taleefanka ciyaaryahanka la magacaabay. Kaliya waa inay gacantooda muujiyaan.",
+  "versusTextPokerReveal": "Muuji kaadhadhkayga",
+  "versusTextPokerSelection": "Dooro ilaa saddex kaadh si aad u bedesho, ama u hayso dhammaan shanta.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Sawirka Pong Si toosan u jiid dusha sare ama hoose.",
+  "versusTextPongInfo": "Ciyaartoyga kastaa wuxuu maamulaa suufka dhamaadka taleefanka. Kow ilaa 3 dhibcood ayaa lagu guulaysta",
+  "versusTextPrecision": "Saxnaanta",
+  "versusTextPrecisionAttempt": "Isku day",
+  "versusTextPrecisionInfo": "Labada ciyaaryahanba waxay joojiyaan calaamadahooda dhaqdhaqaaqa sida ugu dhow xarunta. Waxaad haysataa 3 isku day midkiiba iyo 15 sekan. Isku day kasta wuxuu kasbaday ilaa 100 dhibcood; wadarta guud ee ugu badan ayaa guulaysata.",
+  "versusTextPrecisionLast": "Isku daygii ugu dambeeyay",
+  "versusTextPrecisionPoints": "dhibcood",
+  "versusTextPrecisionStop": "JOOJI!",
+  "versusTextPrecisionTarget": "Jooji calaamadeeyaha dhaqdhaqaaqa ee xarunta",
+  "versusTextPushUpDuel": "Duel-ka-qaadka",
+  "versusTextPushUpDuelInfo": "Labaduba waxay sameeyaan riixitaanno badan oo la xakameeyey intii suurtagal ah 20 ilbiriqsi gudahood. Tiri ku celcelinta sida saxda ah loo dhameeyay oo kaliya; tirada sare ayaa guulaysata. Jooji haddii aad xanuun dareento.",
+  "versusTextRockPaper": "Dhagax, warqad, maqas",
+  "versusTextRockPaperInfo": "Saddexda, labaduba waxay muujinayaan dhagax, warqad ama maqas. Saddexda guulood ee ugu fiican",
+  "versusTextSpade": "baraf",
+  "versusTextSquatDuel": "Dul duleela",
+  "versusTextSquatDuelInfo": "Labaduba waxay sameeyaan squats badan oo la xakameeyey intii suurtagal ah 20 ilbiriqsi gudahood. Tiri kabo-jileecyada sida saxda ah loo dhammaystiray; tirada sare ayaa guulaysata. Jooji haddii aad xanuun dareento.",
+  "versusTextStaring": "Tartan xiddigeed",
+  "versusTextStaringInfo": "Indhaha isku fiirsada. Midka ugu horreeya ee indho-beelka ama qoslaa waa lumay.",
+  "versusTextStart": "Bilow",
+  "versusTextTap": "TABAD!",
+  "versusTextTapRace": "Taabo orodka",
+  "versusTextTapRaceInfo": "Labada ciyaaryahanba waxay taabtaan badhankooda sida ugu dhakhsaha badan ee suurtogalka ah 10 ilbiriqsi. Dhibcaha ugu sarreeya ayaa guuleysta.",
+  "versusTextThumbWar": "dagaal suulka",
+  "versusTextThumbWarInfo": "Gacmaha xir oo isku day inaad ku dhejiso suulka ciyaartoyga kale saddex ilbiriqsi.",
+  "versusTextTicTacToe": "Tic-tac-suul",
+  "versusTextTicTacToeInfo": "Isku rog. Samee saf saddex ah si aad u guuleysato.",
+  "versusTextTrafficLight": "Iftiinka taraafikada",
+  "versusTextTrafficLightInfo": "Sug cagaar, ka dibna taabo badhankaada. Tuubada marka ay guduudan tahay waa bilow been ah oo waayi. Falcelinta ugu dhakhsaha badan ayaa guulaysata.",
+  "versusTextTurn": "leexo:",
+  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuelInfo": "Labada ciyaaryahanba waxay sameeyaan qoob ka ciyaar gaaban oo twerk ah. Kooxdu waxay u codaysaa waxqabadka asalka ah; ku biiritaanku waa ikhtiyaari.",
+  "versusTextVersus": "Ka soo horjeeda",
+  "versusTextVs": "VS",
+  "versusTextWanted": "La rabo",
+  "versusTextWantedFind": "Hel",
+  "versusTextWantedInfo": "Ka hel 3 calaamadood oo iswaafaqaya oo ka mid ah 35 sawir oo dhaqaaqa gudaha goobtaada. Marka hore si aad u hesho dhammaan 3 guul. 20 ilbiriqsi ka dib, buundada sare ayaa guulaysata; dhibcaha siman waa barbaro.",
+  "versusTextWins": "guulaysta",
+  "volumeTooltip": "Mugga",
+  "wait": "Sug...",
+  "webLoadGamesFailed": "Waa la shubi waayay ciyaaraha Hubi xidhiidhkaaga",
+  "whatDoYouPreferUpper": "KEE BAAD DOORAN LAHAYD?",
+  "winsHidalgosToDistribute": "{count, plural, =1{KU GUULAYSO 1 KOOB OO AAD BIXISO} other{KU GUULAYSO {count} KOOB OO AAD BIXISO}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{KU GUULAYSO 1 KABASHO OO AAD BIXISO} other{KU GUULAYSO {count} KABASHO OO AAD BIXISO}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "WELIGAY MA..."
+}

@@ -1,0 +1,604 @@
+{
+  "@@locale": "cs",
+  "achievementDescription_christmas_list_switch": "O Vánocích přesuň hráče mezi seznamy hodných a zlobivých dětí.",
+  "achievementDescription_countdown_100": "Objevte 100 výzev k odpočítávání.",
+  "achievementDescription_countdown_300": "Objevte 300 výzev k odpočítávání.",
+  "achievementDescription_countdown_all": "Objevte každou výzvu k odpočítávání.",
+  "achievementDescription_daredevil_100": "Objevte 100 odvahy.",
+  "achievementDescription_daredevil_all": "Objevte každou odvahu.",
+  "achievementDescription_easter_eggs": "Najdi všech sedm schovaných velikonočních vajíček.",
+  "achievementDescription_filthy_rich": "Měj na účtu najednou 1 000 bodů.",
+  "achievementDescription_generic_321_played": "Hrát 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Prozkoumej všechny herní režimy.",
+  "achievementDescription_generic_impostor_played": "Zahraj si jednou Podvodníka.",
+  "achievementDescription_generic_most_likely_played": "Hrát s největší pravděpodobností.",
+  "achievementDescription_generic_never_played": "Hrát Nikdy jsem nikdy.",
+  "achievementDescription_generic_teams_played": "Hrajte týmové výzvy.",
+  "achievementDescription_generic_terrible_played": "Zahrajte si Hrozná rozhodnutí.",
+  "achievementDescription_generic_truth_dare_played": "Zahrajte si Pravdu, nebo úkol.",
+  "achievementDescription_generic_versus_played": "Zahraj si jednou Souboj.",
+  "achievementDescription_halloween_jokers": "Objev všechny čtyři halloweenské žolíky z obou balíčků.",
+  "achievementDescription_horse_race_four_suits": "Vyhrajte s každou ze čtyř barev.",
+  "achievementDescription_horse_race_played": "Začněte závodit na koních.",
+  "achievementDescription_impostor_100": "Objev 100 různých slov civilistů v Podvodníkovi.",
+  "achievementDescription_impostor_all": "Objev všechna slova civilistů v Podvodníkovi.",
+  "achievementDescription_impostor_role_master": "Ve hře Podvodník vyhraj se stejným hráčem jako civilista, podvodník i infiltrátor.",
+  "achievementDescription_minigame_explorer": "Zahraj si všech 13 miniher z galerie.",
+  "achievementDescription_most_likely_legend": "Objevte všechny nejpravděpodobnější výzvy.",
+  "achievementDescription_never_100": "Objevte 100 výzev, které jsem nikdy neměl.",
+  "achievementDescription_never_300": "Objevte 300 výzev Nikdy jsem nikdy.",
+  "achievementDescription_never_500": "Objevte 500 výzev Nikdy jsem nikdy.",
+  "achievementDescription_never_all": "Objevte každou výzvu Nikdy jsem nikdy.",
+  "achievementDescription_roulette_master_of_gambling": "Vyhrajte v ruletě sázku na nulu.",
+  "achievementDescription_roulette_place_your_bets": "Zahrajte si jednou ruletu.",
+  "achievementDescription_team_challenge_champion": "Objevte každou týmovou výzvu.",
+  "achievementDescription_terrible_decisions_expert": "Objevte každé hrozné rozhodnutí.",
+  "achievementDescription_truth_seeker": "Objevte každou pravdu.",
+  "achievementDescription_wombo_combo_bottoms_up": "Objevte každou výzvu k pití.",
+  "achievementDescription_wombo_combo_champion": "Dokončete hru Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Objevte každou geek otázku.",
+  "achievementDescription_wombo_combo_rulebook": "Objevte každé pravidlo.",
+  "achievementEasterEgg": "Schované velikonoční vajíčko",
+  "achievementsCount": "{completed} z {total} odemčeno",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Postup nelze načíst.",
+  "achievementsLocked": "Zamčeno",
+  "achievementsPlayUnavailable": "Google Play Games není k dispozici. Své úspěchy si můžete prohlédnout zde.",
+  "achievementsRefreshProgress": "Obnovit pokrok",
+  "achievementsTitle": "Úspěchy",
+  "achievementsUnlocked": "Odemčeno",
+  "achievementTitle_christmas_list_switch": "Vánoce: Z jednoho seznamu na druhý",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Nováček",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Expert",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Legenda",
+  "achievementTitle_daredevil_100": "Pravda, nebo úkol: odvážlivec",
+  "achievementTitle_daredevil_all": "Pravda, nebo úkol: odvážlivec II",
+  "achievementTitle_easter_eggs": "Velikonoce: Lovec vajíček",
+  "achievementTitle_filthy_rich": "Nechutně bohatý",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Odpočítávání zahájeno",
+  "achievementTitle_generic_all_played": "Průzkumník režimu večírku",
+  "achievementTitle_generic_impostor_played": "Podvodník: V podezření",
+  "achievementTitle_generic_most_likely_played": "Nejpravděpodobnější: První výběr",
+  "achievementTitle_generic_never_played": "Nikdy jsem nikdy: První kolo",
+  "achievementTitle_generic_teams_played": "Týmové výzvy: Týmový hráč",
+  "achievementTitle_generic_terrible_played": "Hrozná rozhodnutí: Těžká volba",
+  "achievementTitle_generic_truth_dare_played": "Pravda, nebo úkol: jsi na řadě",
+  "achievementTitle_generic_versus_played": "Souboj: První střetnutí",
+  "achievementTitle_halloween_jokers": "Čtyři žolíci Apokalypsy",
+  "achievementTitle_horse_race_four_suits": "Dostihy: čtyři barvy",
+  "achievementTitle_horse_race_played": "Dostih: Startovní čára",
+  "achievementTitle_impostor_100": "Podvodník: Mistr klamu",
+  "achievementTitle_impostor_all": "Podvodník: Legenda",
+  "achievementTitle_impostor_role_master": "Mistr všech rolí",
+  "achievementTitle_minigame_explorer": "Průzkumník miniher",
+  "achievementTitle_most_likely_legend": "Nejpravděpodobnější legenda",
+  "achievementTitle_never_100": "Nikdy jsem nikdy: Nováček",
+  "achievementTitle_never_300": "Nikdy jsem nikdy: Pravidelně",
+  "achievementTitle_never_500": "Nikdy jsem nikdy: Expert",
+  "achievementTitle_never_all": "Nikdy jsem: legenda",
+  "achievementTitle_roulette_master_of_gambling": "Ruleta: Mistr hazardu",
+  "achievementTitle_roulette_place_your_bets": "Ruleta: Umístěte své sázky",
+  "achievementTitle_team_challenge_champion": "Tým Challenge Champion",
+  "achievementTitle_terrible_decisions_expert": "Expert na hrozná rozhodnutí",
+  "achievementTitle_truth_seeker": "Pravda, nebo úkol: hledač pravdy",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Dnem nahoru",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Šampion",
+  "achievementTitle_wombo_combo_geek": "Nadšenec do Wombo Combo",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Pravidla",
+  "add": "Přidat",
+  "addNamesHint": "Přidat jména",
+  "addNamesUnlockModes": "Přidejte hráče a odemkněte další režimy, výzvy a otázky",
+  "adultWarning": "Tato aplikace obsahuje témata pro dospělé a zmínky o alkoholu. Je určena pouze plnoletým",
+  "appearanceApply": "Použít",
+  "appearanceBlue": "Modrá",
+  "appearanceButton": "Tlačítko {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Tmavý režim",
+  "appearanceEventInterface": "Rozhraní událostí",
+  "appearanceGreen": "Zelená",
+  "appearanceInvalidColor": "Bílá a černá nejsou povoleny.",
+  "appearanceLightColor": "Barva světlého rozhraní",
+  "appearanceNormalOnly": "Platí pro běžné rozhraní; události si zachovávají své barvy.",
+  "appearanceRed": "Červená",
+  "appearanceTitle": "Vzhled",
+  "appStartupFailed": "Nelze spustit Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Zpět",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Vsaďte na koně, o kterém si myslíte, že vyhraje",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Modrý tým",
+  "boardModeNormal": "Normální",
+  "boardModeWithAlcohol": "S alkoholem",
+  "bugReportAdditionalInfoHint": "Co se stalo? Co jste očekávali, že se stane?",
+  "bugReportAdditionalInfoLabel": "Další informace",
+  "bugReportCategoryFunctionality": "Funkčnost",
+  "bugReportCategoryOther": "Jiné",
+  "bugReportCategoryTranslation": "Překlad",
+  "bugReportDiagnosticsNote": "Technické údaje z aktuální obrazovky se přidávají automaticky. Jména hráčů se nepřidávají.",
+  "bugReportSend": "Odeslat hlášení",
+  "bugReportSendFailed": "Hlášení se nepodařilo odeslat",
+  "bugReportSendFailedCopied": "Odeslání se nezdařilo. Hlášení bylo zkopírováno do schránky.",
+  "bugReportSending": "Odesílání…",
+  "bugReportSent": "Hlášení bylo úspěšně odesláno",
+  "bugReportTitle": "Nahlásit chybu",
+  "bugReportTypeLabel": "Typ chyby",
+  "cellChallengeTitle": "Úkol",
+  "cellGeekQuestionTitle": "Geek otázka",
+  "cellLabel": "Políčko:",
+  "cellNumber": "Políčko {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Pravidlo",
+  "changesSavedAutomatically": "Změny se ukládají automaticky",
+  "cheers": "Na zdraví 🍻",
+  "choose": "Vyber:",
+  "christmasGoodTeam": "Hodné děti",
+  "christmasNaughtyTeam": "Zlobivé děti",
+  "communistRoundContent": "KOMUNISTICKÉ KOLO ☭, když má jeden hráč pít, pijí všichni",
+  "communistRoundTitle": "KOMUNISTICKÉ KOLO!",
+  "congratulations": "Gratulujeme!",
+  "continueButton": "Pokračovat",
+  "currentPlayers": "Aktuální hráči ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "ÚKOL",
+  "deck": "Balíček",
+  "deckCards": "{count, plural, =0{0 karet} =1{1 karta} few{{count} karty} other{{count} karet}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Odhozené karty",
+  "drawCard": "Líznout kartu",
+  "drinkActionTitle": "Pijeme!",
+  "drinkForEachMissing": "Za každou chybějící odpověď se napij",
+  "drinkingRules": "Pravidla pití",
+  "drinksHidalgos": "{count, plural, =1{PIJE 1 SKLENICI} few{PIJE {count} SKLENICE} other{PIJE {count} SKLENIC}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{PIJE 1 LOK} few{PIJE {count} LOKY} other{PIJE {count} LOKŮ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Pití!",
+  "duplicateName": "Toto jméno již existuje",
+  "empty": "Prázdné",
+  "enterName": "Zadejte jméno",
+  "everyoneDrinks": "Všichni pijí!",
+  "everyoneFinishesDrink": "Všichni dopijí svůj nápoj!",
+  "everyoneWins": "Všichni vyhrávají!",
+  "firstPlayer": "První hráč",
+  "fortuneWheel": "Kolo štěstí",
+  "frikiQuestionPenalty": "Kdo si nevzpomene na nic nového nebo něco zopakuje, vypije sklenici do dna",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Chyba: Deska není nakonfigurována",
+  "gameDrinkRoulette": "Alkoholová ruleta",
+  "gameHorseRace": "Koňské dostihy",
+  "gameImpostor": "Podvodník",
+  "gameMostLikely": "Kdo nejspíš...?",
+  "gameTerribleDecisions": "Hrozná rozhodnutí",
+  "gameTruthDare": "Pravda, nebo úkol",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Nikdy jsem",
+  "hidalgoCount": "{count, plural, =1{1 sklenice} few{{count} sklenice} other{{count} sklenic}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Pro aktivaci widgetu otevři aplikaci jednou",
+  "horseRaceProgressA11y": "{suit}: etapa {position} z {total}",
+  "impostorTextAllImpostorsFound": "Všichni podvodníci byli nalezeni!",
+  "impostorTextAtLeastThree": "Požadujeme alespoň 3 hráče.",
+  "impostorTextBeginDiscussion": "Zahájit diskusi",
+  "impostorTextChooseElimination": "Vyberte si, koho chcete odstranit. Nemůžete hlasovat pro sebe.",
+  "impostorTextConfirmVote": "Potvrďte hlasování",
+  "impostorTextDescribeWords": "Popište slova, aniž byste je vyslovovali přímo. Zjistěte, kdo předstírá.",
+  "impostorTextEliminatedPlayer": "Vyřazený hráč",
+  "impostorTextEveryonesRoles": "Role všech",
+  "impostorTextFinishRevealRoles": "Dokončete a odhalte role",
+  "impostorTextFirstToSpeak": "Nejprve mluvit",
+  "impostorTextGameOver": "Konec hry",
+  "impostorTextHideCard": "Skrýt kartu",
+  "impostorTextImpostor": "Podvodník",
+  "impostorTextImpostorCard": "Jsi podvodník. Nenech se odhalit!",
+  "impostorTextImpostorCounter": "Podvodníci (bez slova)",
+  "impostorTextImpostorsWin": "Podvodníci se rovnají nebo převyšují počet zbývajících hráčů.",
+  "impostorTextKeyWords": "Klíčová slova",
+  "impostorTextKeyWordsInfo": "Maximálně jedno klíčové slovo na každé dva běžné civilisty (až tři). Slova jsou rozdělena: každý hráč dostane pouze jednu kartu.",
+  "impostorTextManualVotingInfo": "Rozhodněte se sami, jak budete hlasovat. Aplikace tyto hlasy sbírat nebude.",
+  "impostorTextMultipleRounds": "Více kol hlasování",
+  "impostorTextMultipleRoundsInfo": "Opakujte, dokud nejsou nalezeni všichni podvodníci nebo dokud se nevyrovnají počtu zbývajících ostatních hráčů.",
+  "impostorTextNewGame": "Nová hra",
+  "impostorTextNextPlayer": "Další hráč",
+  "impostorTextNextRound": "Další kolo",
+  "impostorTextPassTo": "Přenést do",
+  "impostorTextPassVoter": "Předejte zařízení voliči. Nikdo jiný by neměl vidět výběr.",
+  "impostorTextPlayerCount": "{count} hráčů",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Pravidelné",
+  "impostorTextRevealCard": "Odhalit kartu",
+  "impostorTextRoleLimits": "Podvodníci: přísně méně než polovina. Podvodníci a tajní dohromady: maximálně polovina hráčů.",
+  "impostorTextRoleValue": "Role: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Kulaté {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Vaše tajná karta",
+  "impostorTextSecretVoting": "Tajné hlasování",
+  "impostorTextSecretVotingInfo": "Každý hráč hlasuje soukromě.",
+  "impostorTextSeeFinalResult": "Viz konečný výsledek",
+  "impostorTextSetUpGame": "Nastavit hru",
+  "impostorTextShowCandidates": "Zobrazit kandidáty",
+  "impostorTextStartError": "Hru nelze spustit. Zkontrolujte nastavení.",
+  "impostorTextStartGame": "Spustit hru",
+  "impostorTextStartSecretVoting": "Zahájit tajné hlasování",
+  "impostorTextTimeToGiveClues": "Čas dát vodítka!",
+  "impostorTextUndercover": "V utajení",
+  "impostorTextUndercoverCounter": "Tajemství (podobné slovo)",
+  "impostorTextUndercoverInfo": "Tajný hráč vidí jiné slovo a nezná svou roli.",
+  "impostorTextVoteAgain": "Hlasujte znovu",
+  "impostorTextVotesCount": "{count} hlasů",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Hlasování je dokončeno.",
+  "impostorTextVotingResults": "Výsledky hlasování",
+  "impostorTextVotingTie": "Kravata: nikdo není vyloučen.",
+  "lastPlayer": "Poslední hráč",
+  "losingTeamDrinks": "Poražený tým pije",
+  "managePlayers": "Správa hráčů",
+  "managePlayersButton": "Spravovat hráče",
+  "manageTeam": "Spravovat tým",
+  "mostLikelyUpper": "KDO NEJSPÍŠ...?",
+  "myBets": "Moje sázky:",
+  "nameTooLong": "Jméno nesmí mít více než 15 znaků",
+  "next": "Další",
+  "nextChallenge": "Další úkol",
+  "nextPlayer": "Další hráč",
+  "noBetsYet": "Zatím žádné sázky",
+  "noChanges": "BEZE ZMĚN",
+  "placeYourBets": "Vsaďte si!",
+  "playAgain": "Hrát znovu",
+  "playerNameHint": "Jméno hráče",
+  "playersLabel": "Hráči:",
+  "playersReady": "{count, plural, =1{1 hráč připraven} few{{count} hráči připraveni} other{{count} hráčů připraveno}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} vyhrál hru",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Všichni odpoví, menšina pije",
+  "preferenceTitle": "Co bys raději?",
+  "previous": "Předchozí",
+  "privacyOptionsTooltip": "Možnosti ochrany osobních údajů",
+  "raceAboutToStart": "Dostih za chvíli začne!",
+  "redTeam": "Červený tým",
+  "rewardShop_balance": "Zůstatek",
+  "rewardShop_billiards": "Kulečníková koule",
+  "rewardShop_bowling": "Bowlingová kuželka",
+  "rewardShop_bunny": "Velikonoční zajíček",
+  "rewardShop_buy": "Koupit",
+  "rewardShop_can": "Plechovka limonády",
+  "rewardShop_controller": "Herní ovladač",
+  "rewardShop_dart": "Šipka",
+  "rewardShop_disco": "Diskokoule",
+  "rewardShop_fortuneWheel": "Kolo štěstí",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Prázdná sklenice",
+  "rewardShop_heel": "Bota na vysokém podpatku",
+  "rewardShop_horse": "Kůň",
+  "rewardShop_ice": "Kostka ledu",
+  "rewardShop_images": "Ikony hráčů",
+  "rewardShop_impostor": "Podvodník",
+  "rewardShop_joker": "Žolík",
+  "rewardShop_linkedPlayers": "Propojit hráče",
+  "rewardShop_manualIcons": "Vybrat ikony hráčů",
+  "rewardShop_nextRefresh": "Obnoví se za {time}",
+  "rewardShop_phone": "Telefon",
+  "rewardShop_pumpkin": "Dýně",
+  "rewardShop_soda": "Láhev limonády",
+  "rewardShop_title": "Obchod s odměnami",
+  "rouletteBlack": "Černá",
+  "rouletteBlackUpper": "ČERNÁ",
+  "rouletteColorResult": "Barva: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Sloupec 1",
+  "rouletteColumnThree": "Sloupec 3",
+  "rouletteColumnTwo": "Sloupec 2",
+  "rouletteEven": "Sudé",
+  "rouletteEvenUpper": "SUDÉ",
+  "rouletteFirstDozen": "1. tucet",
+  "rouletteGreen": "Zelená",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Liché",
+  "rouletteOddUpper": "LICHÉ",
+  "roulettePayoutTwoToOne": "2 ku 1",
+  "rouletteRed": "Červená",
+  "rouletteRedUpper": "ČERVENÁ",
+  "rouletteResult": "Výsledek rulety",
+  "rouletteSecondDozen": "2. tucet",
+  "rouletteThirdDozen": "3. tucet",
+  "secondsRemaining": "sekund zbývá",
+  "selectedPlayerDrinks": "Vybraný hráč pije",
+  "sipCount": "{count, plural, =1{1 lok} few{{count} loky} other{{count} loků}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Přeskočit časovač",
+  "spinRoulette": "Roztočit ruletu",
+  "startRace": "Spustit dostih",
+  "startTimer": "Spustit časovač",
+  "suitBastos": "Hole",
+  "suitCopas": "Poháry",
+  "suitEspadas": "Meče",
+  "suitOros": "Mince",
+  "supportLicenses": "O aplikaci Wombo Combo",
+  "supportOnlineProjects": "Můžeš mi pomoci udržet mé projekty online!",
+  "supportOpenLinkFailed": "Odkaz nelze otevřít.",
+  "supportOtherProjects": "Další projekty",
+  "supportProjectTooltip": "Podpořte projekt",
+  "tapAnywhereToContinue": "Klepni kamkoli a pokračuj",
+  "tapDiceToRoll": "Klepni na kostku\na hoď",
+  "tapToSkip": "Klepnutím přeskočit",
+  "teams": "Týmy",
+  "thanksForPlaying": "Díky, že hraješ Wombo Combo!",
+  "thoseWhoDidDrink": "Kdo to udělal nebo komu to někdo udělal, pije! 🍻",
+  "timeUp": "Čas vypršel!",
+  "truthTitle": "Pravda",
+  "truthUpper": "PRAVDA",
+  "turnOf": "Na tahu:",
+  "versusTextArmWrestle": "Armwrestling",
+  "versusTextArmWrestleInfo": "Položte lokty na stabilní stůl, sepněte ruce a pokuste se snížit ruku druhého hráče. Okamžitě přestaňte, pokud to bolí.",
+  "versusTextBetPrompt": "Kdo podle vás vyhraje? Umístěte své sázky!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Vzít kartu",
+  "versusTextBlackjackInfo": "Každý hráč dostane dvě karty. Může si vzít další kartu nebo zůstat. Vyhrává nejvyšší součet do 21.",
+  "versusTextBlackjackStand": "Zůstat",
+  "versusTextBoardMatch": "---- a ---- se utkají ve hře ****",
+  "versusTextCard": "Card",
+  "versusTextCardMatch": "Odpovídající karty",
+  "versusTextCardMatchCorrect": "Správně! +1",
+  "versusTextCardMatchFalse": "Špatně! -1",
+  "versusTextCardMatchInfo": "Sledujte obě karty po dobu 20 sekund. Když oba ukazují stejnou hodnotu, klepněte na své tlačítko před druhým hráčem. Za správné první klepnutí získáte 1 bod; klepnutí, když se hodnoty liší, stojí 1 bod. Vyhrává nejvyšší skóre.",
+  "versusTextCardMatchRound": "Spárovat",
+  "versusTextCardMatchTap": "ZÁPAS!",
+  "versusTextCardRank": "hodnost",
+  "versusTextCell": "náměstí",
+  "versusTextClockPass": "Předejte telefon na",
+  "versusTextClockRunning": "Čas je skrytý. Zastavte se co nejblíže pěti sekundám.",
+  "versusTextClockStart": "Spustit časovač",
+  "versusTextClockStop": "ZASTÁVKA!",
+  "versusTextClockTarget": "Cíl: 5 000 s",
+  "versusTextClose": "Zavřít",
+  "versusTextClover": "jetel",
+  "versusTextCoin": "mince",
+  "versusTextCrown": "koruna",
+  "versusTextDanceDuel": "Taneční bitva",
+  "versusTextDanceDuelInfo": "Oba tančí 20 sekund na skladbu nebo rytmus, který si skupina vybere. Všichni ostatní volí vítěze.",
+  "versusTextDiamond": "diamant",
+  "versusTextDiceDuel": "Kostkový souboj",
+  "versusTextDiceDuelInfo": "Každý hráč hodí jednou kostkou. Vyšší číslo vyhrává; při shodě je remíza.",
+  "versusTextDiceRoll": "Hodit kostkou",
+  "versusTextDraw": "Remíza!",
+  "versusTextEmptyCell": "prázdný",
+  "versusTextFaceDown": "lícem dolů",
+  "versusTextFashionShow": "Souboj na molu",
+  "versusTextFashionShowInfo": "Střídejte se v chůzi po své nejoriginálnější ranveji. Každý z vás má až 20 sekund. Skupina hlasuje pro nejlepší přehlídkové molo.",
+  "versusTextFlexibilityDuel": "Souboj flexibility",
+  "versusTextFlexibilityDuelInfo": "Postavte se s rovnými koleny a zkuste se dotknout prstů na nohou. Vyhrává hráč, který dosáhne dál, aniž by ohýbal kolena. Protahování nevyvíjejte silou.",
+  "versusTextFloorRaceDuel": "Podlahový závod",
+  "versusTextFloorRaceDuelInfo": "Oba si lehnou na čistou a bezpečnou podlahu s nohama u sebe a rukama podél těla. Závod do blízké dohodnuté cílové čáry bez stání. Pokud je to nepříjemné, zastavte se.",
+  "versusTextHeart": "srdce",
+  "versusTextHigher": "vyšší",
+  "versusTextHigherContinue": "Další karta",
+  "versusTextHigherCorrect": "Správně!",
+  "versusTextHigherLower": "Vyšší nebo nižší",
+  "versusTextHigherLowerInfo": "Střídejte se s telefonem. Každý hráč pětkrát předpovídá, zda bude další karta vyšší nebo nižší. Eso je nejvyšší; vítězí nejpřesnější předpovědi.",
+  "versusTextHigherPass": "Předejte telefon na",
+  "versusTextHigherProgress": "Předpověď",
+  "versusTextHigherReady": "Ukaž moji kartu",
+  "versusTextHigherWrong": "Ne tak docela!",
+  "versusTextHighFive": "Reflexní souboj",
+  "versusTextHighFiveInfo": "Natáhněte ruce. Zkuste klepnout na ruku druhého hráče, než ji odtáhne. Po každém pokusu si vyměňte role.",
+  "versusTextJokeDuel": "Souboj špatných vtipů",
+  "versusTextJokeDuelInfo": "Střídejte se ve vyprávění hloupých vtipů bez smíchu. První hráč, který se zasměje, prohrává. Pokud se ani jeden nesměje, skupina vybere toho nejvtipnějšího.",
+  "versusTextLightFalseStart": "Špatný start",
+  "versusTextLightFinished": "Hotovo",
+  "versusTextLightNoReaction": "Žádná reakce",
+  "versusTextLightNow": "GO!",
+  "versusTextLightPress": "KLEPNĚTE!",
+  "versusTextLightWait": "ČEKEJTE",
+  "versusTextLower": "Nižší",
+  "versusTextMatched": "sladěno",
+  "versusTextMemory": "Paměť",
+  "versusTextMemoryInfo": "Najděte odpovídající dvojice. Zápas vám dá další tah.",
+  "versusTextObjectFlirtDuel": "Souboj kouzla objektů",
+  "versusTextObjectFlirtDuelInfo": "Každý hráč udělá hravou, kreativní kompliment neživému předmětu, jako je lampa nebo polštář. Skupina hlasuje pro nejvtipnější představení.",
+  "versusTextOddsEvens": "Kurzy nebo sudé",
+  "versusTextOddsEvensInfo": "Vyberte liché nebo sudé, pak každý ukáže 0 až 5 prstů současně. Sečtěte je a najděte vítěze.",
+  "versusTextParanormalStoryDuel": "Paranormální příběhy",
+  "versusTextParanormalStoryDuelInfo": "Každý hráč sdílí svůj nejpodivnější paranormální nebo tajemný příběh. Skupina hlasuje pro nejpůsobivější příběh.",
+  "versusTextPerfectTimer": "Perfektní stopky",
+  "versusTextPerfectTimerInfo": "Každý hráč se tajně snaží zastavit časovač přesně na 5 000 sekund. Předejte telefon mezi zatáčkami. Vyhrává nejbližší.",
+  "versusTextPoker": "5-Card Draw Poker",
+  "versusTextPokerDraw": "Potvrďte ruku",
+  "versusTextPokerIntro": "Každý hráč dostane pět karet a může vyměnit až tři. Nejlepší kombinace vyhrává. Předejte telefon mezi zatáčkami.",
+  "versusTextPokerPass": "Předejte telefon jmenovanému hráči. Pouze oni by měli odhalit svou ruku.",
+  "versusTextPokerReveal": "Odhal mé karty",
+  "versusTextPokerSelection": "Vyberte až tři karty, které chcete nahradit, nebo si ponechte všech pět.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Portrétní tenis. Posuňte horní nebo spodní pádlo vodorovně.",
+  "versusTextPongInfo": "Každý hráč ovládá pádlo na svém konci telefonu. První až 3 body vyhrává.",
+  "versusTextPrecision": "Přesnost",
+  "versusTextPrecisionAttempt": "Pokus",
+  "versusTextPrecisionInfo": "Oba hráči zastaví svou vlastní pohybující se značku co nejblíže středu. Každý máte 3 pokusy a celkem 15 sekund. Za každý pokus lze získat až 100 bodů; nejvyšší součet vyhrává.",
+  "versusTextPrecisionLast": "Poslední pokus",
+  "versusTextPrecisionPoints": "body",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionTarget": "Zastavte pohybující se značku ve středu",
+  "versusTextPushUpDuel": "Push-up duel",
+  "versusTextPushUpDuelInfo": "Oba udělají co nejvíce kontrolovaných kliků za 20 sekund. Počítejte pouze správně dokončená opakování; vyhrává vyšší číslo. Zastavte se, pokud cítíte bolest.",
+  "versusTextRockPaper": "Kámen, papír, nůžky",
+  "versusTextRockPaperInfo": "Na třech je na obou vidět kámen, papír nebo nůžky. Nejlepší ze tří výher.",
+  "versusTextSpade": "rýč",
+  "versusTextSquatDuel": "Souboj dřepů",
+  "versusTextSquatDuelInfo": "Oba udělají co nejvíce kontrolovaných dřepů za 20 sekund. Počítejte pouze správně dokončené dřepy; vyhrává vyšší číslo. Zastavte se, pokud cítíte bolest.",
+  "versusTextStaring": "Soutěž zírání",
+  "versusTextStaringInfo": "Podívejte se jeden druhému do očí. Kdo první mrkne nebo se zasměje, prohrává.",
+  "versusTextStart": "Začněte",
+  "versusTextTap": "KLEPNĚTE!",
+  "versusTextTapRace": "Klepněte na sprint",
+  "versusTextTapRaceInfo": "Oba hráči ťukají na své vlastní tlačítko co nejrychleji po dobu 10 sekund. Vyhrává nejvyšší skóre.",
+  "versusTextThumbWar": "Válka palců",
+  "versusTextThumbWarInfo": "Zamkněte ruce a zkuste na tři sekundy přišpendlit palec druhého hráče.",
+  "versusTextTicTacToe": "Piškvorky",
+  "versusTextTicTacToeInfo": "Střídejte se. Vytvořte řadu tří, abyste vyhráli.",
+  "versusTextTrafficLight": "Semafor",
+  "versusTextTrafficLightInfo": "Počkejte na zelenou a poté klepněte na své vlastní tlačítko. Klepnutím na červenou je nesprávný začátek a prohrává. Nejrychlejší reakce vyhrává.",
+  "versusTextTurn": "Otočit:",
+  "versusTextTwerkDuel": "Souboj twerků",
+  "versusTextTwerkDuelInfo": "Oba hráči předvádějí krátký tanec twerk. Skupina hlasuje pro nejoriginálnější představení; připojení je volitelné.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Hledaný",
+  "versusTextWantedFind": "Najít",
+  "versusTextWantedInfo": "Najděte 3 odpovídající ikony mezi 35 pohyblivými obrázky ve svém vlastním poli. Nejprve najděte všechny 3 výhry. Po 20 sekundách vyhrává vyšší skóre; stejné skóre je remíza.",
+  "versusTextWins": "vyhrává!",
+  "volumeTooltip": "Hlasitost",
+  "wait": "Počkej...",
+  "webLoadGamesFailed": "Hry nelze načíst. Zkontrolujte připojení.",
+  "whatDoYouPreferUpper": "CO BYS RADĚJI?",
+  "winsHidalgosToDistribute": "{count, plural, =1{VYHRÁVÁ 1 SKLENICI K ROZDÁNÍ} few{VYHRÁVÁ {count} SKLENICE K ROZDÁNÍ} other{VYHRÁVÁ {count} SKLENIC K ROZDÁNÍ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{VYHRÁVÁ 1 LOK K ROZDÁNÍ} few{VYHRÁVÁ {count} LOKY K ROZDÁNÍ} other{VYHRÁVÁ {count} LOKŮ K ROZDÁNÍ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "NIKDY JSEM"
+}

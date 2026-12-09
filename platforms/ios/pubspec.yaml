@@ -1,0 +1,54 @@
+name: wombo_combo_ios
+description: Wombo Combo - iOS version
+publish_to: 'none'
+
+version: 3.1.0+94
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  wombo_combo_assets:
+    path: ../../app/assets
+  wombo_combo_assets_ios:
+    path: ../../app/assets/ios
+  wombo_combo_assets_standard:
+    path: ../../app/assets/standard
+  wombo_combo_assets_native:
+    path: ../../app/assets/native
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  intl: ^0.20.3
+  audioplayers: ^6.8.1
+  font_awesome_flutter: ^11.0.0
+  url_launcher: ^6.3.2
+  shared_preferences: 2.5.5
+  provider: ^6.1.1
+  device_info_plus: ^13.2.0
+  home_widget: ^0.9.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  config:
+    enable-swift-package-manager: false
+  generate: false
+  uses-material-design: true
+
+
+flutter_launcher_icons:
+  android: false
+  ios: true
+  remove_alpha_ios: true
+  background_color_ios: "#1a0033"
+  image_path: "../../app/assets/icons/app_icon.webp"
+  adaptive_icon_background: "#1a0033"
+  adaptive_icon_foreground: "../../app/assets/icons/app_icon.webp"
+  min_sdk_android: 21

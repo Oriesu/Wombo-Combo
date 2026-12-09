@@ -1,0 +1,604 @@
+{
+  "@@locale": "zh",
+  "achievementDescription_christmas_list_switch": "圣诞节期间，将一名玩家在圣诞老人的乖孩子与淘气孩子名单之间调换。",
+  "achievementDescription_countdown_100": "发现 100 个倒计时提示。",
+  "achievementDescription_countdown_300": "发现 300 个倒计时提示。",
+  "achievementDescription_countdown_all": "发现每一个倒计时提示。",
+  "achievementDescription_daredevil_100": "探索 100 个挑战。",
+  "achievementDescription_daredevil_all": "发现每一个挑战。",
+  "achievementDescription_easter_eggs": "找到复活节期间藏起来的七枚彩蛋。",
+  "achievementDescription_filthy_rich": "将可用积分攒到1,000分。",
+  "achievementDescription_generic_321_played": "玩 3、2、1……！。",
+  "achievementDescription_generic_all_played": "探索所有游戏模式。",
+  "achievementDescription_generic_impostor_played": "玩一次卧底。",
+  "achievementDescription_generic_most_likely_played": "玩最有可能。",
+  "achievementDescription_generic_never_played": "播放《我从来没有过》。",
+  "achievementDescription_generic_teams_played": "玩团队挑战。",
+  "achievementDescription_generic_terrible_played": "播放《可怕的决定》。",
+  "achievementDescription_generic_truth_dare_played": "玩真心话大冒险。",
+  "achievementDescription_generic_versus_played": "玩一次对决。",
+  "achievementDescription_halloween_jokers": "发现两副牌中的四张万圣节鬼牌。",
+  "achievementDescription_horse_race_four_suits": "四种花色均获胜。",
+  "achievementDescription_horse_race_played": "开始一场赛马。",
+  "achievementDescription_impostor_100": "在卧底中发现100个不同的平民词语。",
+  "achievementDescription_impostor_all": "在卧底中发现所有平民词语。",
+  "achievementDescription_impostor_role_master": "在冒牌者游戏中，用同一位玩家分别以平民、冒牌者和潜伏者的身份获胜。",
+  "achievementDescription_minigame_explorer": "从游戏库中游玩全部13款小游戏。",
+  "achievementDescription_most_likely_legend": "发现每一个最有可能的提示。",
+  "achievementDescription_never_100": "发现 100 个我从未有过的提示。",
+  "achievementDescription_never_300": "发现 300 条我从来没有过的提示。",
+  "achievementDescription_never_500": "发现 500 个我从未有过的提示。",
+  "achievementDescription_never_all": "发现每一个我从未有过的提示。",
+  "achievementDescription_roulette_master_of_gambling": "赢得零赌注的轮盘赌。",
+  "achievementDescription_roulette_place_your_bets": "玩一次轮盘赌。",
+  "achievementDescription_team_challenge_champion": "发现每一个团队挑战。",
+  "achievementDescription_terrible_decisions_expert": "发现每一个可怕的决定。",
+  "achievementDescription_truth_seeker": "发现每一个真相。",
+  "achievementDescription_wombo_combo_bottoms_up": "发现每一个饮酒提示。",
+  "achievementDescription_wombo_combo_champion": "完成 Wombo Combo 游戏。",
+  "achievementDescription_wombo_combo_geek": "发现每个极客问题。",
+  "achievementDescription_wombo_combo_rulebook": "发现每一条规则。",
+  "achievementEasterEgg": "隐藏的复活节彩蛋",
+  "achievementsCount": "已解锁 {completed}/{total} 项成就",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "无法加载进度。",
+  "achievementsLocked": "锁定",
+  "achievementsPlayUnavailable": "Google Play Games 无法接通。您可以在这里查看您的成就。",
+  "achievementsRefreshProgress": "刷新进度",
+  "achievementsTitle": "成就",
+  "achievementsUnlocked": "解锁",
+  "achievementTitle_christmas_list_switch": "圣诞节：换个名单",
+  "achievementTitle_countdown_100": "3、2、1……！：新秀",
+  "achievementTitle_countdown_300": "3、2、1……！：专家",
+  "achievementTitle_countdown_all": "3、2、1……！：传奇",
+  "achievementTitle_daredevil_100": "真心话大冒险：夜魔侠",
+  "achievementTitle_daredevil_all": "真心话大冒险：夜魔侠 II",
+  "achievementTitle_easter_eggs": "复活节：彩蛋猎人",
+  "achievementTitle_filthy_rich": "富得流油",
+  "achievementTitle_generic_321_played": "3、2、1……！：倒计时开始",
+  "achievementTitle_generic_all_played": "派对模式探索者",
+  "achievementTitle_generic_impostor_played": "卧底：遭到怀疑",
+  "achievementTitle_generic_most_likely_played": "最有可能：第一选择",
+  "achievementTitle_generic_never_played": "我从来没有过：第一轮",
+  "achievementTitle_generic_teams_played": "团队挑战：团队合作者",
+  "achievementTitle_generic_terrible_played": "可怕的决定：艰难的选择",
+  "achievementTitle_generic_truth_dare_played": "真心话大冒险：你的行动",
+  "achievementTitle_generic_versus_played": "对决：初次交锋",
+  "achievementTitle_halloween_jokers": "天启四张鬼牌",
+  "achievementTitle_horse_race_four_suits": "赛马：四花色",
+  "achievementTitle_horse_race_played": "赛马：起跑线",
+  "achievementTitle_impostor_100": "卧底：欺骗大师",
+  "achievementTitle_impostor_all": "卧底：传奇",
+  "achievementTitle_impostor_role_master": "全角色大师",
+  "achievementTitle_minigame_explorer": "小游戏探险家",
+  "achievementTitle_most_likely_legend": "最有可能的传奇",
+  "achievementTitle_never_100": "我从来没有过：新秀",
+  "achievementTitle_never_300": "我从来没有过：常规",
+  "achievementTitle_never_500": "我从来没有过：专家",
+  "achievementTitle_never_all": "我从未有过：传奇",
+  "achievementTitle_roulette_master_of_gambling": "轮盘赌：赌博大师",
+  "achievementTitle_roulette_place_your_bets": "轮盘赌：下注",
+  "achievementTitle_team_challenge_champion": "团体挑战赛冠军",
+  "achievementTitle_terrible_decisions_expert": "糟糕的决定专家",
+  "achievementTitle_truth_seeker": "真心话大冒险：真理探索者",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo：自下而上",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo 冠军",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo 极客",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo 规则手册",
+  "add": "添加",
+  "addNamesHint": "添加姓名",
+  "addNamesUnlockModes": "添加玩家以解锁更多模式、挑战和问题",
+  "adultWarning": "此应用包含成人主题和酒精相关内容，仅适合成年人",
+  "appearanceApply": "应用",
+  "appearanceBlue": "蓝色",
+  "appearanceButton": "按钮{n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "深色模式",
+  "appearanceEventInterface": "活动界面",
+  "appearanceGreen": "绿色",
+  "appearanceInvalidColor": "不允许使用白色和黑色。",
+  "appearanceLightColor": "浅色界面颜色",
+  "appearanceNormalOnly": "适用于普通界面；活动保留各自的颜色。",
+  "appearanceRed": "红色",
+  "appearanceTitle": "外观",
+  "appStartupFailed": "无法启动Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "返回",
+  "betLossDetail": "{bet}：-{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "请押注你认为会获胜的马",
+  "betWinDetail": "{bet}：+{amount}（{stake} × {multiplier}）",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "蓝队",
+  "boardModeNormal": "普通",
+  "boardModeWithAlcohol": "饮酒模式",
+  "bugReportAdditionalInfoHint": "发生了什么？你原本希望发生什么？",
+  "bugReportAdditionalInfoLabel": "补充信息",
+  "bugReportCategoryFunctionality": "功能",
+  "bugReportCategoryOther": "其他",
+  "bugReportCategoryTranslation": "翻译",
+  "bugReportDiagnosticsNote": "当前屏幕的技术信息会自动附上。不包含玩家姓名。",
+  "bugReportSend": "发送报告",
+  "bugReportSendFailed": "无法发送报告",
+  "bugReportSendFailedCopied": "无法发送。报告已复制到剪贴板。",
+  "bugReportSending": "正在发送…",
+  "bugReportSent": "报告发送成功",
+  "bugReportTitle": "报告错误",
+  "bugReportTypeLabel": "错误类型",
+  "cellChallengeTitle": "挑战",
+  "cellGeekQuestionTitle": "极客问题",
+  "cellLabel": "格子：",
+  "cellNumber": "第{number}格",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "规则",
+  "changesSavedAutomatically": "更改会自动保存",
+  "cheers": "干杯 🍻",
+  "choose": "选择：",
+  "christmasGoodTeam": "乖孩子",
+  "christmasNaughtyTeam": "淘气孩子",
+  "communistRoundContent": "共产主义回合 ☭，如果一名玩家要喝，所有人都要喝",
+  "communistRoundTitle": "共产主义回合！",
+  "congratulations": "恭喜！",
+  "continueButton": "继续",
+  "currentPlayers": "当前玩家（{count}）",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "大冒险",
+  "deck": "牌堆",
+  "deckCards": "{count, plural, =0{0张牌} =1{1张牌} other{{count}张牌}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "弃牌",
+  "drawCard": "抽牌",
+  "drinkActionTitle": "开喝！",
+  "drinkForEachMissing": "每少一个就喝一口",
+  "drinkingRules": "饮酒规则",
+  "drinksHidalgos": "{count, plural, =1{喝1杯} other{喝{count}杯}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{喝1口} other{喝{count}口}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "喝酒！",
+  "duplicateName": "该姓名已存在",
+  "empty": "空",
+  "enterName": "请输入姓名",
+  "everyoneDrinks": "所有人都喝！",
+  "everyoneFinishesDrink": "所有人喝完杯中酒！",
+  "everyoneWins": "所有人都赢了！",
+  "firstPlayer": "第一位玩家",
+  "fortuneWheel": "幸运转盘",
+  "frikiQuestionPenalty": "想不到或重复的人把自己的酒喝完",
+  "game321Drink": "3、2、1……！",
+  "gameBoardNotConfigured": "错误：板未配置",
+  "gameDrinkRoulette": "饮酒轮盘",
+  "gameHorseRace": "赛马",
+  "gameImpostor": "冒充者",
+  "gameMostLikely": "谁最有可能？",
+  "gameTerribleDecisions": "艰难抉择",
+  "gameTruthDare": "真心话大冒险",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "我从来没有",
+  "hidalgoCount": "{count, plural, =1{1杯} other{{count}杯}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "打开一次应用以启用小组件",
+  "horseRaceProgressA11y": "{suit}：第{position}阶段，共{total}阶段",
+  "impostorTextAllImpostorsFound": "所有冒充者都被找出来了！",
+  "impostorTextAtLeastThree": "至少需要 3 名玩家。",
+  "impostorTextBeginDiscussion": "开始讨论",
+  "impostorTextChooseElimination": "选择要淘汰的玩家。不能投票给自己。",
+  "impostorTextConfirmVote": "确认投票",
+  "impostorTextDescribeWords": "描述词语，但不能直接说出词语。找出谁在假装知道。",
+  "impostorTextEliminatedPlayer": "被淘汰的玩家",
+  "impostorTextEveryonesRoles": "所有玩家的身份",
+  "impostorTextFinishRevealRoles": "结束并公开身份",
+  "impostorTextFirstToSpeak": "首先发言",
+  "impostorTextGameOver": "游戏结束",
+  "impostorTextHideCard": "隐藏卡牌",
+  "impostorTextImpostor": "冒充者",
+  "impostorTextImpostorCard": "你是冒充者。千万别露馅！",
+  "impostorTextImpostorCounter": "冒充者（没有词语）",
+  "impostorTextImpostorsWin": "冒充者人数已达到或超过其余玩家的人数。",
+  "impostorTextKeyWords": "关键词",
+  "impostorTextKeyWordsInfo": "每两名普通玩家最多可设置一个关键词（上限为三个）。词语会分发给玩家，每人只会拿到一张卡牌。",
+  "impostorTextManualVotingInfo": "请自行商定投票方式。应用不会记录这些选票。",
+  "impostorTextMultipleRounds": "多轮投票",
+  "impostorTextMultipleRoundsInfo": "重复投票，直到找出所有冒充者，或冒充者人数达到其余存活玩家的人数。",
+  "impostorTextNewGame": "新游戏",
+  "impostorTextNextPlayer": "下一位玩家",
+  "impostorTextNextRound": "下一轮",
+  "impostorTextPassTo": "交给",
+  "impostorTextPassVoter": "将设备交给投票者。其他人不应看到其选择。",
+  "impostorTextPlayerCount": "{count} 名玩家",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "普通玩家",
+  "impostorTextRevealCard": "显示卡牌",
+  "impostorTextRoleLimits": "冒充者人数必须少于玩家总数的一半。冒充者与卧底人数之和不得超过玩家总数的一半。",
+  "impostorTextRoleValue": "身份：{role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "第 {round} 轮",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "你的秘密卡牌",
+  "impostorTextSecretVoting": "秘密投票",
+  "impostorTextSecretVotingInfo": "每位玩家私下投票。",
+  "impostorTextSeeFinalResult": "查看最终结果",
+  "impostorTextSetUpGame": "设置游戏",
+  "impostorTextShowCandidates": "显示候选玩家",
+  "impostorTextStartError": "无法开始游戏。请检查设置。",
+  "impostorTextStartGame": "开始游戏",
+  "impostorTextStartSecretVoting": "开始秘密投票",
+  "impostorTextTimeToGiveClues": "该提供线索了！",
+  "impostorTextUndercover": "卧底",
+  "impostorTextUndercoverCounter": "卧底（相似词语）",
+  "impostorTextUndercoverInfo": "卧底会看到一个不同的词语，但不知道自己是卧底。",
+  "impostorTextVoteAgain": "再次投票",
+  "impostorTextVotesCount": "{count} 票",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "投票已结束。",
+  "impostorTextVotingResults": "投票结果",
+  "impostorTextVotingTie": "票数相同：无人被淘汰。",
+  "lastPlayer": "最后一位玩家",
+  "losingTeamDrinks": "输掉的队伍喝酒",
+  "managePlayers": "管理玩家",
+  "managePlayersButton": "管理玩家",
+  "manageTeam": "管理队伍",
+  "mostLikelyUpper": "谁最有可能？",
+  "myBets": "我的下注：",
+  "nameTooLong": "姓名不能超过15个字符",
+  "next": "下一位",
+  "nextChallenge": "下一个挑战",
+  "nextPlayer": "下一位玩家",
+  "noBetsYet": "暂无下注",
+  "noChanges": "无变化",
+  "placeYourBets": "请下注！",
+  "playAgain": "再玩一次",
+  "playerNameHint": "玩家姓名",
+  "playersLabel": "玩家：",
+  "playersReady": "{count, plural, =1{1名玩家已准备} other{{count}名玩家已准备}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player}赢得了游戏",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "所有人回答，少数派喝",
+  "preferenceTitle": "你更喜欢哪个？",
+  "previous": "上一位",
+  "privacyOptionsTooltip": "隐私选项",
+  "raceAboutToStart": "比赛即将开始！",
+  "redTeam": "红队",
+  "rewardShop_balance": "余额",
+  "rewardShop_billiards": "台球",
+  "rewardShop_bowling": "保龄球瓶",
+  "rewardShop_bunny": "复活节兔子",
+  "rewardShop_buy": "购买",
+  "rewardShop_can": "汽水罐",
+  "rewardShop_controller": "游戏手柄",
+  "rewardShop_dart": "飞镖",
+  "rewardShop_disco": "迪斯科球",
+  "rewardShop_fortuneWheel": "幸运转盘",
+  "rewardShop_gift": "圣诞老人",
+  "rewardShop_glass": "空杯",
+  "rewardShop_heel": "高跟鞋",
+  "rewardShop_horse": "马",
+  "rewardShop_ice": "冰块",
+  "rewardShop_images": "玩家图标",
+  "rewardShop_impostor": "内鬼",
+  "rewardShop_joker": "小丑牌",
+  "rewardShop_linkedPlayers": "关联玩家",
+  "rewardShop_manualIcons": "选择玩家图标",
+  "rewardShop_nextRefresh": "{time}后刷新",
+  "rewardShop_phone": "电话",
+  "rewardShop_pumpkin": "南瓜",
+  "rewardShop_soda": "汽水瓶",
+  "rewardShop_title": "奖励商店",
+  "rouletteBlack": "黑色",
+  "rouletteBlackUpper": "黑色",
+  "rouletteColorResult": "颜色：{color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "第1列",
+  "rouletteColumnThree": "第3列",
+  "rouletteColumnTwo": "第2列",
+  "rouletteEven": "偶数",
+  "rouletteEvenUpper": "偶数",
+  "rouletteFirstDozen": "第一组12个数字",
+  "rouletteGreen": "绿色",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "奇数",
+  "rouletteOddUpper": "奇数",
+  "roulettePayoutTwoToOne": "2赔1",
+  "rouletteRed": "红色",
+  "rouletteRedUpper": "红色",
+  "rouletteResult": "轮盘结果",
+  "rouletteSecondDozen": "第二组12个数字",
+  "rouletteThirdDozen": "第三组12个数字",
+  "secondsRemaining": "剩余秒数",
+  "selectedPlayerDrinks": "被选中的玩家喝",
+  "sipCount": "{count, plural, =1{1口} other{{count}口}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "跳过计时",
+  "spinRoulette": "旋转轮盘",
+  "startRace": "开始比赛",
+  "startTimer": "开始计时",
+  "suitBastos": "权杖",
+  "suitCopas": "圣杯",
+  "suitEspadas": "宝剑",
+  "suitOros": "金币",
+  "supportLicenses": "关于 Wombo Combo",
+  "supportOnlineProjects": "你可以帮助我让我的项目持续在线！",
+  "supportOpenLinkFailed": "无法打开链接。",
+  "supportOtherProjects": "其他项目",
+  "supportProjectTooltip": "支持项目",
+  "tapAnywhereToContinue": "点击任意位置继续",
+  "tapDiceToRoll": "点击骰子\n进行投掷",
+  "tapToSkip": "点击跳过",
+  "teams": "队伍",
+  "thanksForPlaying": "感谢游玩 Wombo Combo！",
+  "thoseWhoDidDrink": "做过这件事或被别人这样对待过的人喝！🍻",
+  "timeUp": "时间到！",
+  "truthTitle": "真心话",
+  "truthUpper": "真心话",
+  "turnOf": "轮到：",
+  "versusTextArmWrestle": "掰手腕",
+  "versusTextArmWrestleInfo": "把手肘放在稳固的桌子上，双手相握，尝试压下对方的手。如果感到疼痛，请立即停止。",
+  "versusTextBetPrompt": "你觉得谁会赢？快来下注！",
+  "versusTextBlackjack": "二十一点",
+  "versusTextBlackjackHit": "要牌",
+  "versusTextBlackjackInfo": "每位玩家获得两张牌，可以继续要牌或停牌。点数不超过21且最高者获胜。",
+  "versusTextBlackjackStand": "停牌",
+  "versusTextBoardMatch": "---- 和 ---- 将在 **** 中展开对决",
+  "versusTextCard": "卡牌",
+  "versusTextCardMatch": "卡牌配对",
+  "versusTextCardMatchCorrect": "正确！+1",
+  "versusTextCardMatchFalse": "错误！-1",
+  "versusTextCardMatchInfo": "在 20 秒内观察两张牌。当两张牌点数相同时，抢先点击自己的按钮。正确抢先得 1 分；点数不同却点击则扣 1 分。得分更高者获胜。",
+  "versusTextCardMatchRound": "一组",
+  "versusTextCardMatchTap": "配对！",
+  "versusTextCardRank": "牌面点数",
+  "versusTextCell": "格子",
+  "versusTextClockPass": "将手机交给",
+  "versusTextClockRunning": "时间已隐藏。尽量在接近五秒时停止。",
+  "versusTextClockStart": "开始计时",
+  "versusTextClockStop": "停止！",
+  "versusTextClockTarget": "目标：5.000 秒",
+  "versusTextClose": "关闭",
+  "versusTextClover": "四叶草",
+  "versusTextCoin": "硬币",
+  "versusTextCrown": "皇冠",
+  "versusTextDanceDuel": "舞蹈对决",
+  "versusTextDanceDuelInfo": "双方跟随小组选定的歌曲或节奏跳舞 20 秒。其他人投票选出胜者。",
+  "versusTextDiamond": "钻石",
+  "versusTextDiceDuel": "骰子对决",
+  "versusTextDiceDuelInfo": "每位玩家掷一次骰子。点数较大者获胜，相同则平局。",
+  "versusTextDiceRoll": "掷骰子",
+  "versusTextDraw": "平局！",
+  "versusTextEmptyCell": "空",
+  "versusTextFaceDown": "背面朝上",
+  "versusTextFashionShow": "走秀对决",
+  "versusTextFashionShowInfo": "轮流走出最有创意的台步。每人最多 20 秒。其他人投票选出最佳走秀。",
+  "versusTextFlexibilityDuel": "柔韧性对决",
+  "versusTextFlexibilityDuelInfo": "双膝伸直站立，尝试用手触碰脚趾。膝盖不弯曲且伸得更远者获胜。不要强行拉伸。",
+  "versusTextFloorRaceDuel": "地板竞速",
+  "versusTextFloorRaceDuelInfo": "在清空障碍物的安全地面上，两人并拢双腿、双臂贴身躺下。不站起身，向附近约定的终点移动。如感到不适，请停止。",
+  "versusTextHeart": "爱心",
+  "versusTextHigher": "更大",
+  "versusTextHigherContinue": "下一张牌",
+  "versusTextHigherCorrect": "猜对了！",
+  "versusTextHigherLower": "猜高低",
+  "versusTextHigherLowerInfo": "轮流使用手机。每人猜下一张牌比当前牌大还是小，共猜五次。A 最大，猜对次数最多者获胜。",
+  "versusTextHigherPass": "将手机交给",
+  "versusTextHigherProgress": "第几次预测",
+  "versusTextHigherReady": "查看我的卡牌",
+  "versusTextHigherWrong": "没猜中！",
+  "versusTextHighFive": "反应对决",
+  "versusTextHighFiveInfo": "伸出双手，在对方缩回手之前拍到对方的手。每次尝试后交换角色。",
+  "versusTextJokeDuel": "冷笑话对决",
+  "versusTextJokeDuelInfo": "轮流讲冷笑话，尽量不要笑。先笑的人输。如果都没笑，由其他人选出最好笑的笑话。",
+  "versusTextLightFalseStart": "抢跑",
+  "versusTextLightFinished": "已结束",
+  "versusTextLightNoReaction": "未作出反应",
+  "versusTextLightNow": "开始！",
+  "versusTextLightPress": "点击！",
+  "versusTextLightWait": "等待",
+  "versusTextLower": "更小",
+  "versusTextMatched": "配对成功",
+  "versusTextMemory": "记忆配对",
+  "versusTextMemoryInfo": "找出相同的卡牌。配对成功可再玩一回合。",
+  "versusTextObjectFlirtDuel": "物品撩人对决",
+  "versusTextObjectFlirtDuelInfo": "双方分别对一件无生命的物品（如台灯或靠垫）说一句有趣又有创意的赞美话。其他人投票选出最搞笑的表演。",
+  "versusTextOddsEvens": "单双数",
+  "versusTextOddsEvensInfo": "先选择单数或双数，再同时伸出 0 至 5 根手指。将手指数相加，判定胜负。",
+  "versusTextParanormalStoryDuel": "灵异故事对决",
+  "versusTextParanormalStoryDuelInfo": "双方各讲一个最奇怪的灵异或神秘故事。其他人投票选出最精彩的故事。",
+  "versusTextPerfectTimer": "精准秒表",
+  "versusTextPerfectTimerInfo": "每人轮流尝试在恰好 5.000 秒时停止计时器。计时结果保密，轮流传递手机。最接近目标者获胜。",
+  "versusTextPoker": "五张换牌扑克",
+  "versusTextPokerDraw": "确认手牌",
+  "versusTextPokerIntro": "每人获得五张牌，最多可换掉三张。牌型最大者获胜。轮到下一位时请传递手机。",
+  "versusTextPokerPass": "将手机交给指定玩家。只有该玩家可以查看自己的手牌。",
+  "versusTextPokerReveal": "查看我的手牌",
+  "versusTextPokerSelection": "最多选择三张牌更换，也可以保留全部五张。",
+  "versusTextPong": "复古乒乓",
+  "versusTextPongField": "竖屏乒乓：左右滑动顶部或底部球拍。",
+  "versusTextPongInfo": "双方分别控制手机两端的球拍。先得到 3 分的人获胜。",
+  "versusTextPrecision": "精准挑战",
+  "versusTextPrecisionAttempt": "尝试",
+  "versusTextPrecisionInfo": "双方分别在移动标记尽量靠近中心时停止标记。每人有 3 次机会，总共 15 秒。每次最多获得 100 分，累计分数更高者获胜。",
+  "versusTextPrecisionLast": "最后一次机会",
+  "versusTextPrecisionPoints": "分",
+  "versusTextPrecisionStop": "停止！",
+  "versusTextPrecisionTarget": "让移动标记停在中心",
+  "versusTextPushUpDuel": "俯卧撑对决",
+  "versusTextPushUpDuelInfo": "双方在 20 秒内尽可能多地完成规范俯卧撑。只计算动作正确的次数，次数更多者获胜。如感到疼痛，请停止。",
+  "versusTextRockPaper": "石头、剪刀、布",
+  "versusTextRockPaperInfo": "数到三，两人同时出石头、剪刀或布。三局两胜。",
+  "versusTextSpade": "黑桃",
+  "versusTextSquatDuel": "深蹲对决",
+  "versusTextSquatDuelInfo": "双方在 20 秒内尽可能多地完成规范深蹲。只计算动作正确的次数，次数更多者获胜。如感到疼痛，请停止。",
+  "versusTextStaring": "瞪眼比赛",
+  "versusTextStaringInfo": "互相对视。先眨眼或笑出声的人输。",
+  "versusTextStart": "开始",
+  "versusTextTap": "点击！",
+  "versusTextTapRace": "点击冲刺",
+  "versusTextTapRaceInfo": "双方在 10 秒内尽可能快地点击自己的按钮。得分更高者获胜。",
+  "versusTextThumbWar": "拇指大战",
+  "versusTextThumbWarInfo": "握住对方的手，尝试按住对方的拇指三秒钟。",
+  "versusTextTicTacToe": "井字棋",
+  "versusTextTicTacToeInfo": "轮流行动。率先连成一条三子直线者获胜。",
+  "versusTextTrafficLight": "红绿灯",
+  "versusTextTrafficLightInfo": "等待绿灯亮起，再点击自己的按钮。红灯时点击算抢跑，直接判负。反应最快者获胜。",
+  "versusTextTurn": "回合：",
+  "versusTextTwerkDuel": "电臀舞对决",
+  "versusTextTwerkDuelInfo": "双方各跳一段简短的电臀舞。其他人投票选出最有创意的表演；是否参加完全自愿。",
+  "versusTextVersus": "对战",
+  "versusTextVs": "对战",
+  "versusTextWanted": "寻找目标",
+  "versusTextWantedFind": "寻找",
+  "versusTextWantedInfo": "在自己的区域中，从 35 张移动的图片里找出 3 个指定图标。先全部找出者获胜。20 秒后，得分较高者获胜；相同则为平局。",
+  "versusTextWins": "获胜！",
+  "volumeTooltip": "体积",
+  "wait": "请稍候……",
+  "webLoadGamesFailed": "无法加载游戏。检查您的连接。",
+  "whatDoYouPreferUpper": "你更喜欢哪个？",
+  "winsHidalgosToDistribute": "{count, plural, =1{赢得1杯，可分配} other{赢得{count}杯，可分配}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{赢得1口，可分配} other{赢得{count}口，可分配}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "我从来没有"
+}

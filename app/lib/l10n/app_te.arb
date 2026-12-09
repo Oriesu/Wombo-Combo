@@ -1,0 +1,604 @@
+{
+  "@@locale": "te",
+  "achievementDescription_christmas_list_switch": "క్రిస్మస్ సమయంలో ఒక ఆటగాడిని శాంటా మంచి పిల్లల, అల్లరి పిల్లల జాబితాల మధ్య మార్చండి.",
+  "achievementDescription_countdown_100": "100 కౌంట్‌డౌన్ ప్రాంప్ట్‌లను కనుగొనండి.",
+  "achievementDescription_countdown_300": "300 కౌంట్‌డౌన్ ప్రాంప్ట్‌లను కనుగొనండి.",
+  "achievementDescription_countdown_all": "ప్రతి కౌంట్‌డౌన్ ప్రాంప్ట్‌ను కనుగొనండి.",
+  "achievementDescription_daredevil_100": "100 సాహసాలను కనుగొనండి.",
+  "achievementDescription_daredevil_all": "ప్రతి ధైర్యం కనుగొనండి.",
+  "achievementDescription_easter_eggs": "దాచిన ఏడు ఈస్టర్ గుడ్లనూ కనుగొనండి.",
+  "achievementDescription_filthy_rich": "ఒకేసారి 1,000 పాయింట్లను నిల్వ చేసుకోండి.",
+  "achievementDescription_generic_321_played": "ప్లే 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "అన్ని ఆట విధానాలనూ అన్వేషించండి.",
+  "achievementDescription_generic_impostor_played": "మారువేషగాడిని ఒక్కసారి ఆడండి.",
+  "achievementDescription_generic_most_likely_played": "ఎక్కువగా ఆడండి.",
+  "achievementDescription_generic_never_played": "ఎప్పుడూ ఆడలేదు.",
+  "achievementDescription_generic_teams_played": "జట్టు సవాళ్లను ఆడండి.",
+  "achievementDescription_generic_terrible_played": "భయంకరమైన నిర్ణయాలు ఆడండి.",
+  "achievementDescription_generic_truth_dare_played": "ట్రూత్ లేదా డేర్ ప్లే చేయండి.",
+  "achievementDescription_generic_versus_played": "ద్వంద్వాన్ని ఒక్కసారి ఆడండి.",
+  "achievementDescription_halloween_jokers": "రెండు పేక కట్టల్లోని హాలోవీన్ నాలుగు జోకర్లను కనుగొనండి.",
+  "achievementDescription_horse_race_four_suits": "ప్రతి నాలుగు సూట్‌లతో గెలవండి.",
+  "achievementDescription_horse_race_played": "గుర్రపు పందెం ప్రారంభించండి.",
+  "achievementDescription_impostor_100": "మారువేషగాడిలో సాధారణ ఆటగాళ్ల 100 వేర్వేరు పదాలను కనుగొనండి.",
+  "achievementDescription_impostor_all": "మారువేషగాడిలో సాధారణ ఆటగాళ్ల అన్ని పదాలను కనుగొనండి.",
+  "achievementDescription_impostor_role_master": "ఇంపోస్టర్‌లో ఒకే ఆటగాడితో పౌరుడు, మోసగాడు, చొరబాటుదారు పాత్రల్లో గెలవండి.",
+  "achievementDescription_minigame_explorer": "గ్యాలరీ నుంచి మొత్తం 13 మినీగేమ్‌లు ఆడండి.",
+  "achievementDescription_most_likely_legend": "ప్రతి అత్యంత సంభావ్య ప్రాంప్ట్‌ను కనుగొనండి.",
+  "achievementDescription_never_100": "డిస్కవర్ 100 నెవర్ హావ్ ఐ ఎవర్ ప్రాంప్ట్.",
+  "achievementDescription_never_300": "కనుగొనండి 300 నెవర్ హావ్ ఐ ఎవర్ ప్రాంప్ట్.",
+  "achievementDescription_never_500": "కనుగొనండి 500 నెవర్ హావ్ ఐ ఎవర్ ప్రాంప్ట్.",
+  "achievementDescription_never_all": "ప్రతి నెవర్ హావ్ ఐ ఎవర్ ప్రాంప్ట్‌ను కనుగొనండి.",
+  "achievementDescription_roulette_master_of_gambling": "సున్నాపై రౌలెట్ పందెం గెలవండి.",
+  "achievementDescription_roulette_place_your_bets": "ఒకసారి రౌలెట్ ఆడండి.",
+  "achievementDescription_team_challenge_champion": "ప్రతి జట్టు సవాలును కనుగొనండి.",
+  "achievementDescription_terrible_decisions_expert": "ప్రతి భయంకరమైన నిర్ణయాన్ని కనుగొనండి.",
+  "achievementDescription_truth_seeker": "ప్రతి సత్యాన్ని కనుగొనండి.",
+  "achievementDescription_wombo_combo_bottoms_up": "ప్రతి మద్యపాన ప్రాంప్ట్‌ను కనుగొనండి.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo గేమ్‌ను ముగించండి.",
+  "achievementDescription_wombo_combo_geek": "ప్రతి గీక్ ప్రశ్నను కనుగొనండి.",
+  "achievementDescription_wombo_combo_rulebook": "ప్రతి నియమాన్ని కనుగొనండి.",
+  "achievementEasterEgg": "దాచిన ఈస్టర్ గుడ్డు",
+  "achievementsCount": "{completed} ఆఫ్ {total} అన్‌లాక్ చేయబడింది",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "పురోగతిని లోడ్ చేయడం సాధ్యపడలేదు.",
+  "achievementsLocked": "లాక్ చేయబడింది",
+  "achievementsPlayUnavailable": "Google Play Games అందుబాటులో లేదు. మీరు మీ విజయాలను ఇక్కడ చూడవచ్చు.",
+  "achievementsRefreshProgress": "పురోగతిని రిఫ్రెష్ చేయండి",
+  "achievementsTitle": "విజయాలు",
+  "achievementsUnlocked": "అన్‌లాక్ చేయబడింది",
+  "achievementTitle_christmas_list_switch": "క్రిస్మస్: ఒక జాబితా నుంచి మరో జాబితాకు",
+  "achievementTitle_countdown_100": "3, 2, 1...!: రూకీ",
+  "achievementTitle_countdown_300": "3, 2, 1...!: నిపుణుడు",
+  "achievementTitle_countdown_all": "3, 2, 1...!: లెజెండ్",
+  "achievementTitle_daredevil_100": "ట్రూత్ ఆర్ డేర్: డేర్ డెవిల్",
+  "achievementTitle_daredevil_all": "ట్రూత్ ఆర్ డేర్: డేర్‌డెవిల్ II",
+  "achievementTitle_easter_eggs": "ఈస్టర్: గుడ్ల వేటగాడు",
+  "achievementTitle_filthy_rich": "అపర కుబేరుడు",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: కౌంట్‌డౌన్ ప్రారంభించబడింది",
+  "achievementTitle_generic_all_played": "పార్టీ మోడ్ ఎక్స్‌ప్లోరర్",
+  "achievementTitle_generic_impostor_played": "మారువేషగాడు: అనుమానాల మధ్య",
+  "achievementTitle_generic_most_likely_played": "చాలా మటుకు: మొదటి ఎంపిక",
+  "achievementTitle_generic_never_played": "నెవర్ హ్యావ్ ఐ ఎవర్: మొదటి రౌండ్",
+  "achievementTitle_generic_teams_played": "జట్టు సవాళ్లు: టీమ్ ప్లేయర్",
+  "achievementTitle_generic_terrible_played": "భయంకరమైన నిర్ణయాలు: కఠినమైన ఎంపిక",
+  "achievementTitle_generic_truth_dare_played": "ట్రూత్ ఆర్ డేర్: యువర్ మూవ్",
+  "achievementTitle_generic_versus_played": "ద్వంద్వం: తొలి పోరు",
+  "achievementTitle_halloween_jokers": "ప్రళయపు నలుగురు జోకర్లు",
+  "achievementTitle_horse_race_four_suits": "గుర్రపు పందెం: నాలుగు సూట్లు",
+  "achievementTitle_horse_race_played": "గుర్రపు పందెం: ప్రారంభ పంక్తి",
+  "achievementTitle_impostor_100": "మారువేషగాడు: మోసంలో దిట్ట",
+  "achievementTitle_impostor_all": "మారువేషగాడు: దిగ్గజం",
+  "achievementTitle_impostor_role_master": "అన్ని పాత్రల్లో నిపుణుడు",
+  "achievementTitle_minigame_explorer": "మినీగేమ్ అన్వేషకుడు",
+  "achievementTitle_most_likely_legend": "ఎక్కువగా లెజెండ్",
+  "achievementTitle_never_100": "నేను ఎప్పుడూ కలవలేదు: రూకీ",
+  "achievementTitle_never_300": "నెవర్ హావ్ ఐ ఎవర్: రెగ్యులర్",
+  "achievementTitle_never_500": "నేను ఎప్పుడూ కలవలేదు: నిపుణుడు",
+  "achievementTitle_never_all": "నెవర్ హ్యావ్ ఐ ఎవర్: లెజెండ్",
+  "achievementTitle_roulette_master_of_gambling": "రౌలెట్: మాస్టర్ ఆఫ్ గ్యాంబ్లింగ్",
+  "achievementTitle_roulette_place_your_bets": "రౌలెట్: మీ పందెం ఉంచండి",
+  "achievementTitle_team_challenge_champion": "టీమ్ ఛాలెంజ్ ఛాంపియన్",
+  "achievementTitle_terrible_decisions_expert": "భయంకరమైన నిర్ణయాల నిపుణుడు",
+  "achievementTitle_truth_seeker": "ట్రూత్ ఆర్ డేర్: ట్రూత్ సీకర్",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: బాటమ్స్ అప్",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo ఛాంపియన్",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo గీక్",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo రూల్ బుక్",
+  "add": "జోడించండి",
+  "addNamesHint": "పేర్లు జోడించండి",
+  "addNamesUnlockModes": "మరిన్ని గేమ్ మోడ్‌లు, సవాళ్లు మరియు ప్రశ్నలను అన్‌లాక్ చేయడానికి ఆటగాళ్లను జోడించండి",
+  "adultWarning": "ఈ యాప్‌లో పెద్దలకు సంబంధించిన విషయాలు మరియు మద్యం సూచనలు ఉన్నాయి. ఇది పెద్దలకు మాత్రమే",
+  "appearanceApply": "వర్తింపజేయండి",
+  "appearanceBlue": "నీలం",
+  "appearanceButton": "బటన్ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "డార్క్ మోడ్",
+  "appearanceEventInterface": "ఈవెంట్ ఇంటర్‌ఫేస్",
+  "appearanceGreen": "ఆకుపచ్చ",
+  "appearanceInvalidColor": "తెలుపు మరియు నలుపు రంగులకు అనుమతి లేదు.",
+  "appearanceLightColor": "లైట్ ఇంటర్‌ఫేస్ రంగు",
+  "appearanceNormalOnly": "సాధారణ ఇంటర్‌ఫేస్‌కు వర్తిస్తుంది; ఈవెంట్‌ల రంగులు మారవు.",
+  "appearanceRed": "ఎరుపు",
+  "appearanceTitle": "రూపం",
+  "appStartupFailed": "ప్రారంభించడం సాధ్యం కాలేదు Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "వెనక్కి",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "గెలుస్తుందని మీరు అనుకునే గుర్రంపై పందెం వేయండి",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "నీలి జట్టు",
+  "boardModeNormal": "సాధారణం",
+  "boardModeWithAlcohol": "మద్యంతో",
+  "bugReportAdditionalInfoHint": "ఏం జరిగింది? ఏం జరగాలని మీరు ఆశించారు?",
+  "bugReportAdditionalInfoLabel": "అదనపు సమాచారం",
+  "bugReportCategoryFunctionality": "పనితీరు",
+  "bugReportCategoryOther": "ఇతర",
+  "bugReportCategoryTranslation": "అనువాదం",
+  "bugReportDiagnosticsNote": "ప్రస్తుత స్క్రీన్ సాంకేతిక సమాచారం స్వయంచాలకంగా చేర్చబడుతుంది. ఆటగాళ్ల పేర్లు చేర్చబడవు.",
+  "bugReportSend": "నివేదిక పంపండి",
+  "bugReportSendFailed": "నివేదిక పంపలేకపోయాం",
+  "bugReportSendFailedCopied": "పంపలేకపోయాం. నివేదిక క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది.",
+  "bugReportSending": "పంపుతోంది…",
+  "bugReportSent": "నివేదిక విజయవంతంగా పంపబడింది",
+  "bugReportTitle": "లోపాన్ని నివేదించండి",
+  "bugReportTypeLabel": "లోపం రకం",
+  "cellChallengeTitle": "సవాలు",
+  "cellGeekQuestionTitle": "గీక్ ప్రశ్న",
+  "cellLabel": "గడి:",
+  "cellNumber": "గడి {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "నియమం",
+  "changesSavedAutomatically": "మార్పులు స్వయంచాలకంగా సేవ్ అవుతాయి",
+  "cheers": "చీర్స్ 🍻",
+  "choose": "ఎంచుకోండి:",
+  "christmasGoodTeam": "మంచి పిల్లలు",
+  "christmasNaughtyTeam": "అల్లరి పిల్లలు",
+  "communistRoundContent": "కమ్యూనిస్ట్ రౌండ్ ☭: ఒక ఆటగాడు తాగాల్సి వస్తే అందరూ తాగాలి",
+  "communistRoundTitle": "కమ్యూనిస్ట్ రౌండ్!",
+  "congratulations": "అభినందనలు!",
+  "continueButton": "కొనసాగించండి",
+  "currentPlayers": "ప్రస్తుత ఆటగాళ్లు ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "సవాలు",
+  "deck": "కార్డుల కట్టు",
+  "deckCards": "{count, plural, =0{0 కార్డులు} =1{1 కార్డు} other{{count} కార్డులు}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "విసిరిన కార్డులు",
+  "drawCard": "కార్డు తీయండి",
+  "drinkActionTitle": "పూర్తిగా తాగు!",
+  "drinkForEachMissing": "మిస్ అయిన ప్రతి దానికి తాగండి",
+  "drinkingRules": "మద్యం తాగే నియమాలు",
+  "drinksHidalgos": "{count, plural, =1{1 గ్లాసు తాగు} other{{count} గ్లాసులు తాగు}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 గుటక తాగు} other{{count} గుటకలు తాగు}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "తాగు!",
+  "duplicateName": "ఈ పేరు ఇప్పటికే ఉంది",
+  "empty": "ఖాళీ",
+  "enterName": "దయచేసి పేరు నమోదు చేయండి",
+  "everyoneDrinks": "అందరూ తాగాలి!",
+  "everyoneFinishesDrink": "అందరూ తమ పానీయం పూర్తి చేయాలి!",
+  "everyoneWins": "అందరూ గెలుస్తారు!",
+  "firstPlayer": "మొదటి ఆటగాడు",
+  "fortuneWheel": "అదృష్ట చక్రం",
+  "frikiQuestionPenalty": "కొత్తది చెప్పలేకపోయినా లేదా మళ్లీ చెప్పినా, తమ గ్లాస్ మొత్తం తాగాలి",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "లోపం: బోర్డ్ కాన్ఫిగర్ చేయబడలేదు",
+  "gameDrinkRoulette": "డ్రింకింగ్ రూలెట్",
+  "gameHorseRace": "గుర్రపు పందెం",
+  "gameImpostor": "మోసగాడు",
+  "gameMostLikely": "ఎవరికి ఎక్కువ అవకాశం ఉంది...?",
+  "gameTerribleDecisions": "భయంకర నిర్ణయాలు",
+  "gameTruthDare": "నిజమా సవాలా",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "నేను ఎప్పుడూ... చేయలేదు",
+  "hidalgoCount": "{count, plural, =1{1 గ్లాసు} other{{count} గ్లాసులు}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "విడ్జెట్‌ను సక్రియం చేయడానికి యాప్‌ను ఒకసారి తెరవండి",
+  "horseRaceProgressA11y": "{suit}: దశ {position}, మొత్తం {total}",
+  "impostorTextAllImpostorsFound": "మోసగాళ్లందరూ దొరికారు!",
+  "impostorTextAtLeastThree": "కనీసం 3 ఆటగాళ్లు అవసరం.",
+  "impostorTextBeginDiscussion": "చర్చ ప్రారంభించండి",
+  "impostorTextChooseElimination": "ఎవరిని తొలగించాలో ఎంచుకోండి. మీరు మీ కోసం ఓటు వేయలేరు.",
+  "impostorTextConfirmVote": "ఓటును నిర్ధారించండి",
+  "impostorTextDescribeWords": "పదాలను నేరుగా చెప్పకుండా వివరించండి. ఎవరు నటిస్తున్నారో తెలుసుకోండి.",
+  "impostorTextEliminatedPlayer": "తొలగించబడిన ఆటగాడు",
+  "impostorTextEveryonesRoles": "అందరి పాత్రలు",
+  "impostorTextFinishRevealRoles": "పూర్తి చేసి పాత్రలను బహిర్గతం చేయండి",
+  "impostorTextFirstToSpeak": "ముందుగా మాట్లాడాలి",
+  "impostorTextGameOver": "ఆట ముగిసింది",
+  "impostorTextHideCard": "కార్డును దాచు",
+  "impostorTextImpostor": "మోసగాడు",
+  "impostorTextImpostorCard": "నువ్వే మోసగాడివి. నీ గుర్తింపును బయటపెట్టకు!",
+  "impostorTextImpostorCounter": "మోసగాళ్ళు (పదం లేదు)",
+  "impostorTextImpostorsWin": "మోసగాళ్లు మిగిలిన ఆటగాళ్లతో సమానంగా లేదా అధిక సంఖ్యలో ఉన్నారు.",
+  "impostorTextKeyWords": "కీలక పదాలు",
+  "impostorTextKeyWordsInfo": "ప్రతి ఇద్దరు సాధారణ పౌరులకు గరిష్టంగా ఒక కీవర్డ్ (ముగ్గురు వరకు). పదాలు పంపిణీ చేయబడ్డాయి: ప్రతి క్రీడాకారుడు కేవలం ఒక కార్డును అందుకుంటాడు.",
+  "impostorTextManualVotingInfo": "ఎలా ఓటు వేయాలో మీరే నిర్ణయించుకోండి. యాప్ ఆ ఓట్లను సేకరించదు.",
+  "impostorTextMultipleRounds": "బహుళ ఓటింగ్ రౌండ్లు",
+  "impostorTextMultipleRoundsInfo": "అన్ని మోసగాళ్లు కనుగొనబడే వరకు లేదా వారు మిగిలిన ఇతర ఆటగాళ్ల సంఖ్యకు సమానం అయ్యే వరకు పునరావృతం చేయండి.",
+  "impostorTextNewGame": "కొత్త గేమ్",
+  "impostorTextNextPlayer": "తదుపరి ఆటగాడు",
+  "impostorTextNextRound": "తదుపరి రౌండ్",
+  "impostorTextPassTo": "పాస్",
+  "impostorTextPassVoter": "పరికరాన్ని ఓటరుకు పంపండి. ఎంపికను మరెవరూ చూడకూడదు.",
+  "impostorTextPlayerCount": "{count} మంది ఆటగాళ్లు",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "రెగ్యులర్",
+  "impostorTextRevealCard": "కార్డును బహిర్గతం చేయండి",
+  "impostorTextRoleLimits": "మోసగాళ్ళు: ఖచ్చితంగా సగం కంటే తక్కువ. మోసగాళ్లు మరియు రహస్యంగా కలిపి: గరిష్టంగా సగం మంది ఆటగాళ్లు.",
+  "impostorTextRoleValue": "పాత్ర: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "రౌండ్ {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "మీ రహస్య కార్డ్",
+  "impostorTextSecretVoting": "రహస్య ఓటింగ్",
+  "impostorTextSecretVotingInfo": "ప్రతి క్రీడాకారుడు ప్రైవేట్‌గా ఓటు వేస్తాడు.",
+  "impostorTextSeeFinalResult": "తుది ఫలితం చూడండి",
+  "impostorTextSetUpGame": "ఆటను సెటప్ చేయండి",
+  "impostorTextShowCandidates": "అభ్యర్థులను చూపించు",
+  "impostorTextStartError": "ఆట ప్రారంభించడం సాధ్యం కాలేదు. సెట్టింగ్‌లను తనిఖీ చేయండి.",
+  "impostorTextStartGame": "ఆట ప్రారంభించండి",
+  "impostorTextStartSecretVoting": "రహస్య ఓటింగ్ ప్రారంభించండి",
+  "impostorTextTimeToGiveClues": "ఆధారాలు ఇవ్వడానికి సమయం!",
+  "impostorTextUndercover": "రహస్యంగా",
+  "impostorTextUndercoverCounter": "అండర్‌కవర్ (ఇలాంటి పదం)",
+  "impostorTextUndercoverInfo": "అండర్‌కవర్ ప్లేయర్ వేరే పదాన్ని చూస్తాడు మరియు వారి పాత్ర తెలియదు.",
+  "impostorTextVoteAgain": "మళ్లీ ఓటు వేయండి",
+  "impostorTextVotesCount": "{count} ఓట్లు",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ఓటింగ్ పూర్తయింది.",
+  "impostorTextVotingResults": "ఓటింగ్ ఫలితాలు",
+  "impostorTextVotingTie": "టై: ఎవరూ తొలగించబడలేదు.",
+  "lastPlayer": "చివరి ఆటగాడు",
+  "losingTeamDrinks": "ఓడిన జట్టు తాగుతుంది",
+  "managePlayers": "ఆటగాళ్లను నిర్వహించండి",
+  "managePlayersButton": "ఆటగాళ్లను నిర్వహించండి",
+  "manageTeam": "జట్టును నిర్వహించండి",
+  "mostLikelyUpper": "ఎవరికి ఎక్కువ అవకాశం ఉంది...?",
+  "myBets": "నా పందాలు:",
+  "nameTooLong": "పేరు 15 అక్షరాల కంటే ఎక్కువ ఉండకూడదు",
+  "next": "తదుపరి",
+  "nextChallenge": "తదుపరి సవాలు",
+  "nextPlayer": "తదుపరి ఆటగాడు",
+  "noBetsYet": "ఇంకా పందాలు లేవు",
+  "noChanges": "మార్పులు లేవు",
+  "placeYourBets": "మీ పందాలు వేయండి!",
+  "playAgain": "మళ్లీ ఆడు",
+  "playerNameHint": "ఆటగాడి పేరు",
+  "playersLabel": "ఆటగాళ్లు:",
+  "playersReady": "{count, plural, =1{1 ఆటగాడు సిద్ధం} other{{count} ఆటగాళ్లు సిద్ధం}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} గేమ్ గెలిచారు",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "అందరూ సమాధానం చెబుతారు; తక్కువ మంది తాగుతారు",
+  "preferenceTitle": "మీరు ఏది ఎంచుకుంటారు?",
+  "previous": "మునుపటి",
+  "privacyOptionsTooltip": "గోప్యతా ఎంపికలు",
+  "raceAboutToStart": "పందెం ప్రారంభం కానుంది!",
+  "redTeam": "ఎరుపు జట్టు",
+  "rewardShop_balance": "నిల్వ",
+  "rewardShop_billiards": "బిలియర్డ్స్ బంతి",
+  "rewardShop_bowling": "బౌలింగ్ పిన్",
+  "rewardShop_bunny": "ఈస్టర్ కుందేలు",
+  "rewardShop_buy": "కొనండి",
+  "rewardShop_can": "శీతల పానీయపు డబ్బా",
+  "rewardShop_controller": "గేమ్ కంట్రోలర్",
+  "rewardShop_dart": "డార్ట్",
+  "rewardShop_disco": "డిస్కో బంతి",
+  "rewardShop_fortuneWheel": "అదృష్ట చక్రం",
+  "rewardShop_gift": "శాంతా క్లాజ్",
+  "rewardShop_glass": "ఖాళీ గ్లాసు",
+  "rewardShop_heel": "ఎత్తు మడమల చెప్పు",
+  "rewardShop_horse": "గుర్రం",
+  "rewardShop_ice": "మంచు ముక్క",
+  "rewardShop_images": "ఆటగాళ్ల చిహ్నాలు",
+  "rewardShop_impostor": "మోసగాడు",
+  "rewardShop_joker": "జోకర్",
+  "rewardShop_linkedPlayers": "ఆటగాళ్లను అనుసంధానించండి",
+  "rewardShop_manualIcons": "ఆటగాళ్ల చిహ్నాలను ఎంచుకోండి",
+  "rewardShop_nextRefresh": "{time}లో నవీకరించబడుతుంది",
+  "rewardShop_phone": "ఫోన్",
+  "rewardShop_pumpkin": "గుమ్మడికాయ",
+  "rewardShop_soda": "శీతల పానీయపు సీసా",
+  "rewardShop_title": "బహుమతుల దుకాణం",
+  "rouletteBlack": "నలుపు",
+  "rouletteBlackUpper": "నలుపు",
+  "rouletteColorResult": "రంగు: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "కాలమ్ 1",
+  "rouletteColumnThree": "కాలమ్ 3",
+  "rouletteColumnTwo": "కాలమ్ 2",
+  "rouletteEven": "సరి",
+  "rouletteEvenUpper": "సరి",
+  "rouletteFirstDozen": "1వ డజన్",
+  "rouletteGreen": "ఆకుపచ్చ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "బేసి",
+  "rouletteOddUpper": "బేసి",
+  "roulettePayoutTwoToOne": "2కి 1",
+  "rouletteRed": "ఎరుపు",
+  "rouletteRedUpper": "ఎరుపు",
+  "rouletteResult": "రూలెట్ ఫలితం",
+  "rouletteSecondDozen": "2వ డజన్",
+  "rouletteThirdDozen": "3వ డజన్",
+  "secondsRemaining": "సెకన్లు మిగిలాయి",
+  "selectedPlayerDrinks": "ఎంచుకున్న ఆటగాడు తాగాలి",
+  "sipCount": "{count, plural, =1{1 గుటక} other{{count} గుటకలు}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "టైమర్ దాటవేయండి",
+  "spinRoulette": "రూలెట్ తిప్పండి",
+  "startRace": "పందెం ప్రారంభించండి",
+  "startTimer": "టైమర్ ప్రారంభించండి",
+  "suitBastos": "కర్రలు",
+  "suitCopas": "కప్పులు",
+  "suitEspadas": "కత్తులు",
+  "suitOros": "నాణేలు",
+  "supportLicenses": "Wombo Combo గురించి",
+  "supportOnlineProjects": "నా ప్రాజెక్ట్‌లను ఆన్‌లైన్‌లో కొనసాగించడానికి మీరు సహాయం చేయవచ్చు!",
+  "supportOpenLinkFailed": "లింక్‌ని తెరవడం సాధ్యపడలేదు.",
+  "supportOtherProjects": "ఇతర ప్రాజెక్ట్‌లు",
+  "supportProjectTooltip": "ప్రాజెక్ట్‌కు మద్దతు ఇవ్వండి",
+  "tapAnywhereToContinue": "కొనసాగించడానికి ఎక్కడైనా ట్యాప్ చేయండి",
+  "tapDiceToRoll": "డైస్‌ను ట్యాప్ చేయండి\nవేయడానికి",
+  "tapToSkip": "దాటవేయడానికి ట్యాప్ చేయండి",
+  "teams": "జట్లు",
+  "thanksForPlaying": "Wombo Combo ఆడినందుకు ధన్యవాదాలు!",
+  "thoseWhoDidDrink": "అది చేసినవారు లేదా తమకు అది జరిగినవారు తాగాలి! 🍻",
+  "timeUp": "సమయం ముగిసింది!",
+  "truthTitle": "నిజం",
+  "truthUpper": "నిజం",
+  "turnOf": "వంతు:",
+  "versusTextArmWrestle": "ఆర్మ్ రెజ్లింగ్",
+  "versusTextArmWrestleInfo": "మీ మోచేతులను స్థిరమైన టేబుల్‌పై ఉంచండి, చేతులు పట్టుకుని, ఇతర ఆటగాడి చేతిని తగ్గించడానికి ప్రయత్నించండి. నొప్పిగా ఉంటే వెంటనే ఆపండి.",
+  "versusTextBetPrompt": "ఎవరు గెలుస్తారని అనుకుంటున్నారు? మీ పందెం వేయండి!",
+  "versusTextBlackjack": "బ్లాక్‌జాక్",
+  "versusTextBlackjackHit": "కార్డు తీసుకోండి",
+  "versusTextBlackjackInfo": "ప్రతి ఆటగాడికి రెండు కార్డులు వస్తాయి. మరిన్ని కార్డులు తీసుకోవచ్చు లేదా ఆగవచ్చు. 21 దాటకుండా అత్యధిక మొత్తం సాధించినవారు గెలుస్తారు.",
+  "versusTextBlackjackStand": "ఆగండి",
+  "versusTextBoardMatch": "---- మరియు ---- **** ఆటలో తలపడతారు",
+  "versusTextCard": "కార్డ్",
+  "versusTextCardMatch": "సరిపోలే కార్డులు",
+  "versusTextCardMatchCorrect": "కరెక్ట్! +1",
+  "versusTextCardMatchFalse": "తప్పు! -1",
+  "versusTextCardMatchInfo": "రెండు కార్డ్‌లను 20 సెకన్ల పాటు చూడండి. రెండూ ఒకే విలువను చూపినప్పుడు, ఇతర ప్లేయర్ కంటే ముందు మీ బటన్‌ను నొక్కండి. సరైన మొదటి ట్యాప్ 1 పాయింట్‌ను పొందుతుంది; విలువలు భిన్నంగా ఉన్నప్పుడు నొక్కడం 1 పాయింట్ ఖర్చు అవుతుంది. అత్యధిక స్కోరు విజయాలు.",
+  "versusTextCardMatchRound": "జత",
+  "versusTextCardMatchTap": "మ్యాచ్!",
+  "versusTextCardRank": "ర్యాంక్",
+  "versusTextCell": "చతురస్రం",
+  "versusTextClockPass": "ఫోన్ పాస్ చేయండి",
+  "versusTextClockRunning": "సమయం దాచబడింది. ఐదు సెకన్లకు వీలైనంత దగ్గరగా ఆపివేయండి.",
+  "versusTextClockStart": "టైమర్‌ని ప్రారంభించండి",
+  "versusTextClockStop": "ఆపు!",
+  "versusTextClockTarget": "లక్ష్యం: 5,000 సె",
+  "versusTextClose": "మూసివేయి",
+  "versusTextClover": "క్లోవర్",
+  "versusTextCoin": "నాణెం",
+  "versusTextCrown": "కిరీటం",
+  "versusTextDanceDuel": "నృత్య యుద్ధం",
+  "versusTextDanceDuelInfo": "సమూహం ఎంచుకున్న పాట లేదా రిథమ్‌కు ఇద్దరూ 20 సెకన్ల పాటు నృత్యం చేస్తారు. మిగతా అందరూ విజేతను ఎంచుకుంటారు.",
+  "versusTextDiamond": "వజ్రం",
+  "versusTextDiceDuel": "పాచికల పోటీ",
+  "versusTextDiceDuelInfo": "ప్రతి ఆటగాడు ఒక పాచిక వేస్తాడు. పెద్ద సంఖ్య గెలుస్తుంది; సమానమైతే డ్రా.",
+  "versusTextDiceRoll": "పాచిక వేయండి",
+  "versusTextDraw": "డ్రా!",
+  "versusTextEmptyCell": "ఖాళీ",
+  "versusTextFaceDown": "ముఖం కిందకి",
+  "versusTextFashionShow": "క్యాట్‌వాక్ బాకీలు",
+  "versusTextFashionShowInfo": "మీ అత్యంత అసలైన రన్‌వేలో టర్న్‌లు తీసుకోండి. మీరు ప్రతి ఒక్కరికి 20 సెకన్ల వరకు సమయం ఉంది. సమూహం ఉత్తమ క్యాట్‌వాక్‌కు ఓటు వేస్తుంది.",
+  "versusTextFlexibilityDuel": "వశ్యత బాకీలు",
+  "versusTextFlexibilityDuelInfo": "నేరుగా మోకాళ్లతో నిలబడి మీ కాలి వేళ్లను తాకేందుకు ప్రయత్నించండి. మోకాళ్లను వంచకుండా మరింత దూరం చేరుకున్న ఆటగాడు గెలుస్తాడు. సాగదీయడాన్ని బలవంతం చేయవద్దు.",
+  "versusTextFloorRaceDuel": "ఫ్లోర్ రేసు",
+  "versusTextFloorRaceDuelInfo": "ఒక స్పష్టమైన, సురక్షితమైన అంతస్తులో, ఇద్దరూ కలిసి కాళ్ళు మరియు చేతులు శరీరంతో పాటు పడుకోవాలి. నిలబడకుండా సమీపంలోని అంగీకరించిన ముగింపు రేఖకు రేస్ చేయండి. అసౌకర్యంగా ఉంటే ఆపండి.",
+  "versusTextHeart": "గుండె",
+  "versusTextHigher": "ఎక్కువ",
+  "versusTextHigherContinue": "తదుపరి కార్డ్",
+  "versusTextHigherCorrect": "కరెక్ట్!",
+  "versusTextHigherLower": "ఎక్కువ లేదా తక్కువ",
+  "versusTextHigherLowerInfo": "ఫోన్‌తో మలుపులు తీసుకోండి. ప్రతి క్రీడాకారుడు తదుపరి కార్డ్ ఎక్కువ లేదా తక్కువ అని ఐదు సార్లు అంచనా వేస్తాడు. ఏస్ అత్యధికం; చాలా సరైన అంచనాలు గెలుస్తాయి.",
+  "versusTextHigherPass": "ఫోన్ పాస్ చేయండి",
+  "versusTextHigherProgress": "అంచనా",
+  "versusTextHigherReady": "నా కార్డ్ చూపించు",
+  "versusTextHigherWrong": "పూర్తిగా లేదు!",
+  "versusTextHighFive": "రిఫ్లెక్స్ బాకీలు",
+  "versusTextHighFiveInfo": "మీ చేతులు పట్టుకోండి. ఇతర ఆటగాడి చేతిని తీసివేసే ముందు నొక్కడానికి ప్రయత్నించండి. ప్రతి ప్రయత్నం తర్వాత పాత్రలను మార్చండి.",
+  "versusTextJokeDuel": "చెడు జోక్ బాకీలు",
+  "versusTextJokeDuelInfo": "నవ్వకుండా వెర్రి జోకులు చెప్పండి. నవ్విన మొదటి ఆటగాడు ఓడిపోతాడు. ఇద్దరూ నవ్వకపోతే, సమూహం హాస్యాస్పదమైనదాన్ని ఎంచుకుంటుంది.",
+  "versusTextLightFalseStart": "తప్పుడు ప్రారంభం",
+  "versusTextLightFinished": "పూర్తయింది",
+  "versusTextLightNoReaction": "స్పందన లేదు",
+  "versusTextLightNow": "వెళ్ళు!",
+  "versusTextLightPress": "నొక్కండి!",
+  "versusTextLightWait": "వేచి ఉండండి",
+  "versusTextLower": "దిగువ",
+  "versusTextMatched": "సరిపోయింది",
+  "versusTextMemory": "జ్ఞాపకశక్తి",
+  "versusTextMemoryInfo": "సరిపోలే జతలను కనుగొనండి. ఒక మ్యాచ్ మీకు మరో మలుపు ఇస్తుంది.",
+  "versusTextObjectFlirtDuel": "వస్తువు ఆకర్షణ బాకీలు",
+  "versusTextObjectFlirtDuelInfo": "ప్రతి క్రీడాకారుడు దీపం లేదా కుషన్ వంటి నిర్జీవమైన వస్తువుకు ఉల్లాసభరితమైన, సృజనాత్మకమైన అభినందనలు చేస్తాడు. సమూహం హాస్యాస్పదమైన ప్రదర్శన కోసం ఓటు వేస్తుంది.",
+  "versusTextOddsEvens": "అసమానత లేదా సరి",
+  "versusTextOddsEvensInfo": "బేసి లేదా సరి ఎంచుకోండి, ఆపై ప్రతి ఒక్కటి ఒకే సమయంలో 0 నుండి 5 వేళ్లను చూపుతుంది. విజేతను కనుగొనడానికి వాటిని జోడించండి.",
+  "versusTextParanormalStoryDuel": "పారానార్మల్ కథలు",
+  "versusTextParanormalStoryDuelInfo": "ప్రతి ఆటగాడు వారి అసాధారణమైన అసాధారణమైన లేదా రహస్యమైన కథనాన్ని పంచుకుంటాడు. అత్యంత ఆకర్షణీయమైన కథనానికి సమూహం ఓటు వేసింది.",
+  "versusTextPerfectTimer": "పర్ఫెక్ట్ స్టాప్‌వాచ్",
+  "versusTextPerfectTimerInfo": "ప్రతి క్రీడాకారుడు రహస్యంగా టైమర్‌ను సరిగ్గా 5.000 సెకన్లలో ఆపడానికి ప్రయత్నిస్తాడు. మలుపుల మధ్య ఫోన్‌ను పాస్ చేయండి. సమీప విజయాలు.",
+  "versusTextPoker": "5-కార్డ్ డ్రా పోకర్",
+  "versusTextPokerDraw": "చేతిని నిర్ధారించండి",
+  "versusTextPokerIntro": "ప్రతి క్రీడాకారుడు ఐదు కార్డులను పొందుతాడు మరియు మూడు వరకు భర్తీ చేయవచ్చు. ఉత్తమ చేయి గెలుస్తుంది. మలుపుల మధ్య ఫోన్‌ను పాస్ చేయండి.",
+  "versusTextPokerPass": "పేరు పెట్టబడిన ప్లేయర్‌కు ఫోన్‌ని పంపండి. వారు మాత్రమే తమ చేతిని బహిర్గతం చేయాలి.",
+  "versusTextPokerReveal": "నా కార్డులను బహిర్గతం చేయి",
+  "versusTextPokerSelection": "భర్తీ చేయడానికి మూడు కార్డ్‌ల వరకు ఎంచుకోండి లేదా మొత్తం ఐదుని ఉంచండి.",
+  "versusTextPong": "రెట్రో పాంగ్",
+  "versusTextPongField": "పోర్ట్రెయిట్ పాంగ్. ఎగువ లేదా దిగువ తెడ్డును క్షితిజ సమాంతరంగా స్లైడ్ చేయండి.",
+  "versusTextPongInfo": "ప్రతి క్రీడాకారుడు వారి ఫోన్ చివర తెడ్డును నియంత్రిస్తారు. మొదటి నుండి 3 పాయింట్లు గెలుస్తారు.",
+  "versusTextPrecision": "ఖచ్చితత్వం",
+  "versusTextPrecisionAttempt": "ప్రయత్నం",
+  "versusTextPrecisionInfo": "ఇద్దరు ఆటగాళ్ళు తమ స్వంత మూవింగ్ మార్కర్‌ను వీలైనంత దగ్గరగా కేంద్రానికి దగ్గరగా ఆపుతారు. మీకు ఒక్కొక్కటి 3 ప్రయత్నాలు మరియు మొత్తం 15 సెకన్లు ఉన్నాయి. ప్రతి ప్రయత్నం 100 పాయింట్ల వరకు సంపాదిస్తుంది; అత్యధిక మొత్తం విజయాలు.",
+  "versusTextPrecisionLast": "చివరి ప్రయత్నం",
+  "versusTextPrecisionPoints": "పాయింట్లు",
+  "versusTextPrecisionStop": "ఆపు!",
+  "versusTextPrecisionTarget": "కదిలే మార్కర్‌ను మధ్యలో ఆపండి",
+  "versusTextPushUpDuel": "పుష్-అప్ ద్వంద్వ",
+  "versusTextPushUpDuelInfo": "రెండూ 20 సెకన్లలో వీలైనన్ని ఎక్కువ నియంత్రిత పుష్-అప్‌లను చేస్తాయి. సరిగ్గా పూర్తి చేసిన పునరావృతాలను మాత్రమే లెక్కించండి; అధిక సంఖ్య గెలుస్తుంది. మీకు నొప్పి అనిపిస్తే ఆపండి.",
+  "versusTextRockPaper": "రాక్, కాగితం, కత్తెర",
+  "versusTextRockPaperInfo": "మూడింటిలో, రెండూ రాక్, కాగితం లేదా కత్తెరను చూపుతాయి. మూడు విజయాలలో ఉత్తమమైనది.",
+  "versusTextSpade": "పార",
+  "versusTextSquatDuel": "స్క్వాట్ బాకీలు",
+  "versusTextSquatDuelInfo": "రెండూ 20 సెకన్లలో వీలైనన్ని ఎక్కువ నియంత్రిత స్క్వాట్‌లను చేస్తాయి. సరిగ్గా పూర్తయిన స్క్వాట్‌లను మాత్రమే లెక్కించండి; అధిక సంఖ్య గెలుస్తుంది. మీకు నొప్పి అనిపిస్తే ఆపండి.",
+  "versusTextStaring": "స్టార్టింగ్ పోటీ",
+  "versusTextStaringInfo": "కళ్లలోకి ఒకరినొకరు చూసుకోండి. మొదట రెప్పవేయడం లేదా నవ్వడం ఓడిపోతుంది.",
+  "versusTextStart": "ప్రారంభించండి",
+  "versusTextTap": "నొక్కండి!",
+  "versusTextTapRace": "స్ప్రింట్ నొక్కండి",
+  "versusTextTapRaceInfo": "ఇద్దరు ఆటగాళ్ళు తమ స్వంత బటన్‌ను 10 సెకన్ల పాటు వీలైనంత వేగంగా నొక్కండి. అత్యధిక స్కోరు గెలుస్తుంది.",
+  "versusTextThumbWar": "బొటనవేలు యుద్ధం",
+  "versusTextThumbWarInfo": "చేతులను లాక్ చేసి, ఇతర ఆటగాడి బొటనవేలును మూడు సెకన్ల పాటు పిన్ చేయడానికి ప్రయత్నించండి.",
+  "versusTextTicTacToe": "టిక్-టాక్-టో",
+  "versusTextTicTacToeInfo": "మలుపులు తీసుకోండి. గెలవడానికి మూడు లైన్లను చేయండి.",
+  "versusTextTrafficLight": "ట్రాఫిక్ లైట్",
+  "versusTextTrafficLightInfo": "ఆకుపచ్చ రంగు కోసం వేచి ఉండండి, ఆపై మీ స్వంత బటన్‌ను నొక్కండి. ఎరుపు రంగులో ఉన్నప్పుడు ట్యాప్ చేయడం తప్పుడు ప్రారంభం మరియు కోల్పోతుంది. వేగవంతమైన ప్రతిచర్య గెలుస్తుంది.",
+  "versusTextTurn": "మలుపు:",
+  "versusTextTwerkDuel": "ట్వెర్క్ బాకీలు",
+  "versusTextTwerkDuelInfo": "ఇద్దరు ఆటగాళ్ళు చిన్న ట్వెర్క్ డ్యాన్స్ చేస్తారు. సమూహం అత్యంత అసలైన పనితీరు కోసం ఓటు వేస్తుంది; చేరడం ఐచ్ఛికం.",
+  "versusTextVersus": "వర్సెస్",
+  "versusTextVs": "VS",
+  "versusTextWanted": "కావలెను",
+  "versusTextWantedFind": "కనుగొనండి",
+  "versusTextWantedInfo": "మీ స్వంత ఫీల్డ్‌లోని 35 కదిలే చిత్రాలలో 3 సరిపోలే చిహ్నాలను కనుగొనండి. మొత్తం 3 విజయాలను కనుగొనడంలో మొదటిది. 20 సెకన్ల తర్వాత, ఎక్కువ స్కోర్ గెలుస్తుంది; సమాన స్కోర్లు డ్రా.",
+  "versusTextWins": "విజయాలు!",
+  "volumeTooltip": "వాల్యూమ్",
+  "wait": "వేచి ఉండండి...",
+  "webLoadGamesFailed": "గేమ్‌లను లోడ్ చేయడం సాధ్యపడలేదు. మీ కనెక్షన్‌ని తనిఖీ చేయండి.",
+  "whatDoYouPreferUpper": "మీరు ఏది ఎంచుకుంటారు?",
+  "winsHidalgosToDistribute": "{count, plural, =1{పంచడానికి 1 గ్లాసు గెలుచుకో} other{పంచడానికి {count} గ్లాసులు గెలుచుకో}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{పంచడానికి 1 గుటక గెలుచుకో} other{పంచడానికి {count} గుటకలు గెలుచుకో}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "నేను ఎప్పుడూ... చేయలేదు"
+}

@@ -1,0 +1,604 @@
+{
+  "@@locale": "mn",
+  "achievementDescription_christmas_list_switch": "Зул сараар тоглогчийг Сантагийн сайн ба сахилгагүй хүүхдийн жагсаалтын хооронд шилжүүл.",
+  "achievementDescription_countdown_100": "100 тооллогын сануулгыг олж мэдээрэй.",
+  "achievementDescription_countdown_300": "300 тооллогын сануулгыг олж мэдээрэй.",
+  "achievementDescription_countdown_all": "Тооцооллын сануулга бүрийг олж мэдээрэй.",
+  "achievementDescription_daredevil_100": "100 зоригийг олж мэд.",
+  "achievementDescription_daredevil_all": "Зориг бүрийг олж мэд.",
+  "achievementDescription_easter_eggs": "Нуугдсан баярын долоон өндгийг бүгдийг ол.",
+  "achievementDescription_filthy_rich": "Дансандаа нэг дор 1,000 оноо хуримтлуул.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! тогло.",
+  "achievementDescription_generic_all_played": "Тоглоомын бүх горимыг турш.",
+  "achievementDescription_generic_impostor_played": "Хуурамч дүрийг нэг удаа тогло.",
+  "achievementDescription_generic_most_likely_played": "Хамгийн магадлалтайгаар тогло.",
+  "achievementDescription_generic_never_played": "Би хэзээ ч... тогло.",
+  "achievementDescription_generic_teams_played": "Багийн сорилтуудыг тогло.",
+  "achievementDescription_generic_terrible_played": "Аймшигтай шийдвэрүүдийг тогло.",
+  "achievementDescription_generic_truth_dare_played": "Үнэн эсвэл Зориг гэж тогло.",
+  "achievementDescription_generic_versus_played": "Дуэлийг нэг удаа тогло.",
+  "achievementDescription_halloween_jokers": "Хоёр багц хөзрийн Хэллоуины дөрвөн жокерыг бүгдийг ол.",
+  "achievementDescription_horse_race_four_suits": "Дөрвөн костюм тус бүрээр ял.",
+  "achievementDescription_horse_race_played": "Морин уралдааныг эхлүүл.",
+  "achievementDescription_impostor_100": "Хуурамч дүрд энгийн тоглогчдын 100 өөр үгийг ол.",
+  "achievementDescription_impostor_all": "Хуурамч дүрд энгийн тоглогчдын бүх үгийг ол.",
+  "achievementDescription_impostor_role_master": "Импосторт нэг тоглогчоор энгийн иргэн, хуурамч этгээд, нууц ажилтны дүр бүрээр ял.",
+  "achievementDescription_minigame_explorer": "Тоглоомын сангаас 13 бичил тоглоомыг бүгдийг нь тогло.",
+  "achievementDescription_most_likely_legend": "Хамгийн их магадлалтай сануулгыг олж мэдээрэй.",
+  "achievementDescription_never_100": "Би хэзээ ч... 100 сануулгыг олж мэдээрэй.",
+  "achievementDescription_never_300": "Би хэзээ ч... 300 сануулгыг олж мэдээрэй.",
+  "achievementDescription_never_500": "Би хэзээ ч... 500 сануулгыг олж мэдээрэй.",
+  "achievementDescription_never_all": "«Би хэзээ ч...» тоглоомын бүх өгүүлбэрийг нээгээрэй.",
+  "achievementDescription_roulette_master_of_gambling": "Тэг дээр рулет бооцоо хожоорой.",
+  "achievementDescription_roulette_place_your_bets": "Нэг удаа рулет тогло.",
+  "achievementDescription_team_challenge_champion": "Багийн сорилт бүрийг олж мэдээрэй.",
+  "achievementDescription_terrible_decisions_expert": "Аймшигтай шийдвэр бүрийг олж мэд.",
+  "achievementDescription_truth_seeker": "Бүх үнэнийг олж мэд.",
+  "achievementDescription_wombo_combo_bottoms_up": "Архи уух бүх цагийг олж мэдээрэй.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo тоглоомыг дуусга.",
+  "achievementDescription_wombo_combo_geek": "Геекийн асуулт бүрийг олж мэдээрэй.",
+  "achievementDescription_wombo_combo_rulebook": "Дүрэм бүрийг олж мэд.",
+  "achievementEasterEgg": "Нуугдсан баярын өндөг",
+  "achievementsCount": "{total}-ын {completed} түгжээгүй",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Явцыг ачаалж чадсангүй.",
+  "achievementsLocked": "Түгжигдсэн",
+  "achievementsPlayUnavailable": "Google Play Games байхгүй байна. Та эндээс амжилтаа харж болно.",
+  "achievementsRefreshProgress": "Явцыг сэргээх",
+  "achievementsTitle": "Амжилтууд",
+  "achievementsUnlocked": "Түгжээг тайлсан",
+  "achievementTitle_christmas_list_switch": "Зул сар: Нэг жагсаалтаас нөгөөд",
+  "achievementTitle_countdown_100": "3, 2, 1...!: шинэхэн",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Мэргэжилтэн",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Домог",
+  "achievementTitle_daredevil_100": "Үнэн эсвэл зориг: Зоригтон",
+  "achievementTitle_daredevil_all": "Үнэн эсвэл зориг: Зоригтон II",
+  "achievementTitle_easter_eggs": "Улаан өндөгний баяр: Өндөг ангууч",
+  "achievementTitle_filthy_rich": "Хагартлаа баян",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Тооцоолол эхэллээ",
+  "achievementTitle_generic_all_played": "Үдэшлэгийн горим судлаач",
+  "achievementTitle_generic_impostor_played": "Хуурамч дүр: Сэжигтэн",
+  "achievementTitle_generic_most_likely_played": "Хамгийн их магадлалтай: Эхний сонголт",
+  "achievementTitle_generic_never_played": "Би хэзээ ч байгаагүй: Эхний тойрог",
+  "achievementTitle_generic_teams_played": "Багийн сорилтууд: Багийн тоглогч",
+  "achievementTitle_generic_terrible_played": "Аймшигтай шийдвэрүүд: Хэцүү сонголт",
+  "achievementTitle_generic_truth_dare_played": "Үнэн эсвэл зориг: Таны алхам",
+  "achievementTitle_generic_versus_played": "Дуэль: Анхны тулаан",
+  "achievementTitle_halloween_jokers": "Сүйрлийн дөрвөн жокер",
+  "achievementTitle_horse_race_four_suits": "Хурдан морины уралдаан: Дөрвөн костюм",
+  "achievementTitle_horse_race_played": "Хурдан морины уралдаан: Гарааны шугам",
+  "achievementTitle_impostor_100": "Хуурамч дүр: Мэхлэхийн мастер",
+  "achievementTitle_impostor_all": "Хуурамч дүр: Домог",
+  "achievementTitle_impostor_role_master": "Бүх дүрийн мастер",
+  "achievementTitle_minigame_explorer": "Бичил тоглоом судлаач",
+  "achievementTitle_most_likely_legend": "Хамгийн магадлалтай домог",
+  "achievementTitle_never_100": "Би хэзээ ч байгаагүй: Шинэ тоглогч",
+  "achievementTitle_never_300": "Би хэзээ ч байгаагүй: Тогтмол",
+  "achievementTitle_never_500": "Би хэзээ ч байгаагүй: Мэргэжилтэн",
+  "achievementTitle_never_all": "Би хэзээ ч байгаагүй: Домог",
+  "achievementTitle_roulette_master_of_gambling": "Рулет: Мөрийтэй тоглоомын мастер",
+  "achievementTitle_roulette_place_your_bets": "Рулет: Бооцоо тавих",
+  "achievementTitle_team_challenge_champion": "Багийн сорилтын аварга",
+  "achievementTitle_terrible_decisions_expert": "Аймшигтай шийдвэрийн мэргэжилтэн",
+  "achievementTitle_truth_seeker": "Үнэн эсвэл зориг: Үнэнийг эрэлхийлэгч",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Доод дээшээ",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Аварга",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Геек",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Дүрмийн дэвтэр",
+  "add": "Нэмэх",
+  "addNamesHint": "Нэр нэмэх",
+  "addNamesUnlockModes": "Илүү олон горим, сорилт, асуултыг нээхийн тулд тоглогчид нэм",
+  "adultWarning": "Энэ апп нь насанд хүрэгчдийн сэдэв болон согтууруулах ундааны тухай агуулгатай. Зөвхөн насанд хүрэгчдэд зориулагдсан",
+  "appearanceApply": "Хэрэглэх",
+  "appearanceBlue": "Цэнхэр",
+  "appearanceButton": "Товч {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Бараан горим",
+  "appearanceEventInterface": "Үйл явдлын интерфэйс",
+  "appearanceGreen": "Ногоон",
+  "appearanceInvalidColor": "Цагаан ба хар өнгө зөвшөөрөхгүй.",
+  "appearanceLightColor": "Цайвар интерфэйсийн өнгө",
+  "appearanceNormalOnly": "Ердийн интерфэйст үйлчилнэ; үйл явдал өөрийн өнгөө хадгална.",
+  "appearanceRed": "Улаан",
+  "appearanceTitle": "Харагдах байдал",
+  "appStartupFailed": "Эхэлж чадсангүй Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Буцах",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Түрүүлнэ гэж бодсон мориндоо бооцоо тавь",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Цэнхэр баг",
+  "boardModeNormal": "Энгийн",
+  "boardModeWithAlcohol": "Согтууруулах ундаатай",
+  "bugReportAdditionalInfoHint": "Юу болсон бэ? Та юу болно гэж хүлээж байсан бэ?",
+  "bugReportAdditionalInfoLabel": "Нэмэлт мэдээлэл",
+  "bugReportCategoryFunctionality": "Ажиллагаа",
+  "bugReportCategoryOther": "Бусад",
+  "bugReportCategoryTranslation": "Орчуулга",
+  "bugReportDiagnosticsNote": "Одоогийн дэлгэцийн техникийн мэдээлэл автоматаар орно. Тоглогчдын нэр орохгүй.",
+  "bugReportSend": "Тайлан илгээх",
+  "bugReportSendFailed": "Тайланг илгээж чадсангүй",
+  "bugReportSendFailedCopied": "Илгээж чадсангүй. Тайланг санах ойд хууллаа.",
+  "bugReportSending": "Илгээж байна…",
+  "bugReportSent": "Тайлан амжилттай илгээгдлээ",
+  "bugReportTitle": "Алдаа мэдээлэх",
+  "bugReportTypeLabel": "Алдааны төрөл",
+  "cellChallengeTitle": "Сорилт",
+  "cellGeekQuestionTitle": "Гийк асуулт",
+  "cellLabel": "Нүд:",
+  "cellNumber": "Нүд {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Дүрэм",
+  "changesSavedAutomatically": "Өөрчлөлт автоматаар хадгалагдана",
+  "cheers": "Тулгая 🍻",
+  "choose": "Сонго:",
+  "christmasGoodTeam": "Сайн хүүхдүүд",
+  "christmasNaughtyTeam": "Дэггүй хүүхдүүд",
+  "communistRoundContent": "КОММУНИСТ ҮЕ ☭: нэг тоглогч уух ёстой бол бүгд ууна",
+  "communistRoundTitle": "КОММУНИСТ ҮЕ!",
+  "congratulations": "Баяр хүргэе!",
+  "continueButton": "Үргэлжлүүлэх",
+  "currentPlayers": "Одоогийн тоглогчид ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "ЗОРИГ",
+  "deck": "Хөзрийн багц",
+  "deckCards": "{count, plural, =0{0 хөзөр} =1{1 хөзөр} other{{count} хөзөр}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Хаясан хөзөр",
+  "drawCard": "Хөзөр татах",
+  "drinkActionTitle": "Ууж дуусга!",
+  "drinkForEachMissing": "Хэлж чадаагүй зүйл бүрийн төлөө уу",
+  "drinkingRules": "Архи уух дүрэм",
+  "drinksHidalgos": "{count, plural, =1{1 ХУНДАГА УУ} other{{count} ХУНДАГА УУ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 БАЛГА УУ} other{{count} БАЛГА УУ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Уу!",
+  "duplicateName": "Энэ нэр аль хэдийн байна",
+  "empty": "Хоосон",
+  "enterName": "Нэр оруулна уу",
+  "everyoneDrinks": "Бүгд ууна!",
+  "everyoneFinishesDrink": "Бүгд ундаагаа дуустал ууна!",
+  "everyoneWins": "Бүгд хожно!",
+  "firstPlayer": "Эхний тоглогч",
+  "fortuneWheel": "Азын хүрд",
+  "frikiQuestionPenalty": "Мэдэхгүй эсвэл давтсан хүн ундаагаа дуусгана",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Алдаа: Самбарыг тохируулаагүй байна",
+  "gameDrinkRoulette": "Архины рулет",
+  "gameHorseRace": "Морин уралдаан",
+  "gameImpostor": "Хуурамч",
+  "gameMostLikely": "Хэн хамгийн их магадлалтай вэ?",
+  "gameTerribleDecisions": "Аймшигтай сонголтууд",
+  "gameTruthDare": "Үнэн үү, зориг уу",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Би хэзээ ч...",
+  "hidalgoCount": "{count, plural, =1{1 хундага} other{{count} хундага}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Виджетийг идэвхжүүлэхийн тулд аппыг нэг удаа нээ",
+  "horseRaceProgressA11y": "{suit}: {total} үеийн {position}-р үе",
+  "impostorTextAllImpostorsFound": "Бүх луйварчид олдлоо!",
+  "impostorTextAtLeastThree": "Хамгийн багадаа 3 тоглогч шаардлагатай.",
+  "impostorTextBeginDiscussion": "Хэлэлцүүлгийг эхлүүлэх",
+  "impostorTextChooseElimination": "Хэнийг устгахаа сонго. Та өөрийнхөө төлөө санал өгөх боломжгүй.",
+  "impostorTextConfirmVote": "Санал өгөхийг баталгаажуулна уу",
+  "impostorTextDescribeWords": "Үгсийг шууд хэлэхгүйгээр тодорхойл. Хэн дүр эсгэж байгааг олж мэд.",
+  "impostorTextEliminatedPlayer": "Хасагдсан тоглогч",
+  "impostorTextEveryonesRoles": "Хүн бүрийн үүрэг",
+  "impostorTextFinishRevealRoles": "Дүрүүдийг дуусгаж, илчлэх",
+  "impostorTextFirstToSpeak": "Эхлээд ярих",
+  "impostorTextGameOver": "Тоглолт дууслаа",
+  "impostorTextHideCard": "Картыг нуух",
+  "impostorTextImpostor": "Хуурамч",
+  "impostorTextImpostorCard": "Чи бол хууран мэхлэгч. Өөрийгөө бүү илчил!",
+  "impostorTextImpostorCounter": "Хуурамч (үг хэлээгүй)",
+  "impostorTextImpostorsWin": "Хуурамчлагчдын тоо үлдсэн тоглогчидтой тэнцүү юмуу илүү байна.",
+  "impostorTextKeyWords": "Түлхүүр үгс",
+  "impostorTextKeyWordsInfo": "Хоёр энгийн иргэн бүрт хамгийн ихдээ нэг түлхүүр үг (гурв хүртэл). Үг тараасан: тоглогч бүр зөвхөн нэг карт хүлээн авдаг.",
+  "impostorTextManualVotingInfo": "Хэрхэн санал өгөхөө өөрөө шийдээрэй. Апп нь эдгээр саналыг цуглуулахгүй.",
+  "impostorTextMultipleRounds": "Олон удаагийн санал хураалт",
+  "impostorTextMultipleRoundsInfo": "Бүх хууран мэхлэгч олдох эсвэл бусад тоглогчдын тоотой тэнцэх хүртэл давтана.",
+  "impostorTextNewGame": "Шинэ тоглоом",
+  "impostorTextNextPlayer": "Дараагийн тоглогч",
+  "impostorTextNextRound": "Дараагийн тойрог",
+  "impostorTextPassTo": "руу дамжуулна",
+  "impostorTextPassVoter": "Төхөөрөмжийг сонгогчид өгөх. Сонголтыг өөр хэн ч харах ёсгүй.",
+  "impostorTextPlayerCount": "{count} тоглогч",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Тогтмол",
+  "impostorTextRevealCard": "Илчлэх карт",
+  "impostorTextRoleLimits": "Хуурамч: тэн хагасаас бага. Хууран мэхлэгч ба далд хүмүүсийг нэгтгэсэн: тоглогчдын тал хувь нь.",
+  "impostorTextRoleValue": "Үүрэг: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Дугуй {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Таны нууц карт",
+  "impostorTextSecretVoting": "Нууц санал хураалт",
+  "impostorTextSecretVotingInfo": "Тоглогч бүр хувийн саналаа өгдөг.",
+  "impostorTextSeeFinalResult": "Эцсийн үр дүнг харна уу",
+  "impostorTextSetUpGame": "Тоглоом тохируулах",
+  "impostorTextShowCandidates": "Нэр дэвшигчдийг харуулах",
+  "impostorTextStartError": "Тоглоомыг эхлүүлж чадсангүй. Тохиргоог шалгана уу.",
+  "impostorTextStartGame": "Тоглоом эхлүүлэх",
+  "impostorTextStartSecretVoting": "Нууц санал хураалтыг эхлүүлэх",
+  "impostorTextTimeToGiveClues": "Санаа өгөх цаг боллоо!",
+  "impostorTextUndercover": "Далд",
+  "impostorTextUndercoverCounter": "Далд (ижил төстэй үг)",
+  "impostorTextUndercoverInfo": "Нууц тоглогч өөр үг хардаг бөгөөд тэдний үүргийг мэддэггүй.",
+  "impostorTextVoteAgain": "Дахин саналаа өгнө үү",
+  "impostorTextVotesCount": "{count} санал",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Санал хураалт дууслаа.",
+  "impostorTextVotingResults": "Санал хураалтын дүн",
+  "impostorTextVotingTie": "Зангиа: хэн ч хасагдаагүй.",
+  "lastPlayer": "Сүүлийн тоглогч",
+  "losingTeamDrinks": "Хожигдсон баг ууна",
+  "managePlayers": "Тоглогчдыг удирдах",
+  "managePlayersButton": "Тоглогчдыг удирдах",
+  "manageTeam": "Баг удирдах",
+  "mostLikelyUpper": "ХЭН ХАМГИЙН ИХ МАГАДЛАЛТАЙ ВЭ?",
+  "myBets": "Миний бооцоо:",
+  "nameTooLong": "Нэр 15 тэмдэгтээс урт байж болохгүй",
+  "next": "Дараах",
+  "nextChallenge": "Дараагийн сорилт",
+  "nextPlayer": "Дараагийн тоглогч",
+  "noBetsYet": "Одоогоор бооцоо алга",
+  "noChanges": "ӨӨРЧЛӨЛТГҮЙ",
+  "placeYourBets": "Бооцоогоо тавиарай!",
+  "playAgain": "Дахин тоглох",
+  "playerNameHint": "Тоглогчийн нэр",
+  "playersLabel": "Тоглогчид:",
+  "playersReady": "{count, plural, =1{1 тоглогч бэлэн} other{{count} тоглогч бэлэн}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} тоглоомд яллаа",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Бүгд хариулна, цөөнх нь ууна",
+  "preferenceTitle": "Алийг нь сонгох вэ?",
+  "previous": "Өмнөх",
+  "privacyOptionsTooltip": "Нууцлалын сонголтууд",
+  "raceAboutToStart": "Уралдаан эхлэх гэж байна!",
+  "redTeam": "Улаан баг",
+  "rewardShop_balance": "Үлдэгдэл",
+  "rewardShop_billiards": "Бильярдын бөмбөг",
+  "rewardShop_bowling": "Боулингийн кегль",
+  "rewardShop_bunny": "Улаан өндөгний баярын туулай",
+  "rewardShop_buy": "Худалдаж авах",
+  "rewardShop_can": "Хийжүүлсэн ундааны лааз",
+  "rewardShop_controller": "Тоглоомын удирдлага",
+  "rewardShop_dart": "Дартсын сум",
+  "rewardShop_disco": "Диско бөмбөлөг",
+  "rewardShop_fortuneWheel": "Азын хүрд",
+  "rewardShop_gift": "Санта Клаус",
+  "rewardShop_glass": "Хоосон аяга",
+  "rewardShop_heel": "Өндөр өсгийтэй гутал",
+  "rewardShop_horse": "Морь",
+  "rewardShop_ice": "Мөсөн шоо",
+  "rewardShop_images": "Тоглогчдын дүрс",
+  "rewardShop_impostor": "Хуурамч дүр",
+  "rewardShop_joker": "Жокер",
+  "rewardShop_linkedPlayers": "Тоглогчдыг холбох",
+  "rewardShop_manualIcons": "Тоглогчдын дүрсийг сонгох",
+  "rewardShop_nextRefresh": "{time} дараа шинэчлэгдэнэ",
+  "rewardShop_phone": "Утас",
+  "rewardShop_pumpkin": "Хулуу",
+  "rewardShop_soda": "Хийжүүлсэн ундааны лонх",
+  "rewardShop_title": "Шагналын дэлгүүр",
+  "rouletteBlack": "Хар",
+  "rouletteBlackUpper": "ХАР",
+  "rouletteColorResult": "Өнгө: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Багана 1",
+  "rouletteColumnThree": "Багана 3",
+  "rouletteColumnTwo": "Багана 2",
+  "rouletteEven": "Тэгш",
+  "rouletteEvenUpper": "ТЭГШ",
+  "rouletteFirstDozen": "1-р арван хоёр",
+  "rouletteGreen": "Ногоон",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Сондгой",
+  "rouletteOddUpper": "СОНДГОЙ",
+  "roulettePayoutTwoToOne": "2-ын 1",
+  "rouletteRed": "Улаан",
+  "rouletteRedUpper": "УЛААН",
+  "rouletteResult": "Рулетийн үр дүн",
+  "rouletteSecondDozen": "2-р арван хоёр",
+  "rouletteThirdDozen": "3-р арван хоёр",
+  "secondsRemaining": "секунд үлдлээ",
+  "selectedPlayerDrinks": "Сонгогдсон тоглогч ууна",
+  "sipCount": "{count, plural, =1{1 балга} other{{count} балга}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Цаг алгасах",
+  "spinRoulette": "Рулет эргүүлэх",
+  "startRace": "Уралдаан эхлүүлэх",
+  "startTimer": "Цаг эхлүүлэх",
+  "suitBastos": "Цохиур",
+  "suitCopas": "Аяга",
+  "suitEspadas": "Сэлэм",
+  "suitOros": "Зоос",
+  "supportLicenses": "Wombo Combo-ийн тухай",
+  "supportOnlineProjects": "Миний төслүүдийг онлайн байлгахад тусалж болно!",
+  "supportOpenLinkFailed": "Холбоосыг нээж чадсангүй.",
+  "supportOtherProjects": "Бусад төслүүд",
+  "supportProjectTooltip": "Төслийг дэмжинэ",
+  "tapAnywhereToContinue": "Үргэлжлүүлэхийн тулд хаана ч товш",
+  "tapDiceToRoll": "Шоог товшоод\nшид",
+  "tapToSkip": "Алгасахын тулд товш",
+  "teams": "Багууд",
+  "thanksForPlaying": "Wombo Combo тоглосонд баярлалаа!",
+  "thoseWhoDidDrink": "Үүнийг хийсэн эсвэл өөрт нь ийм зүйл тохиолдсон хүмүүс ууна! 🍻",
+  "timeUp": "Цаг дууслаа!",
+  "truthTitle": "Үнэн",
+  "truthUpper": "ҮНЭН",
+  "turnOf": "Ээлж:",
+  "versusTextArmWrestle": "Гар барилдаан",
+  "versusTextArmWrestleInfo": "Тохойгоо тогтвортой ширээн дээр тавиад гараа тэврээд нөгөө тоглогчийн гарыг доошлуулахыг хичээ. Өвдөж байвал шууд зогсоо.",
+  "versusTextBetPrompt": "Хэн ялна гэж бодож байна? Бооцоо тавь!",
+  "versusTextBlackjack": "Блэкжек",
+  "versusTextBlackjackHit": "Хөзөр авах",
+  "versusTextBlackjackInfo": "Тоглогч бүр хоёр хөзөр авна. Нэмж хөзөр авах эсвэл зогсож болно. 21-ээс хэтрээгүй хамгийн өндөр оноо ялна.",
+  "versusTextBlackjackStand": "Зогсох",
+  "versusTextBoardMatch": "---- болон ---- **** тоглоомд өрсөлдөнө",
+  "versusTextCard": "Карт",
+  "versusTextCardMatch": "Тохирох картууд",
+  "versusTextCardMatchCorrect": "Зөв! +1",
+  "versusTextCardMatchFalse": "Буруу! -1",
+  "versusTextCardMatchInfo": "Хоёр картыг 20 секундын турш үзээрэй. Хоёулаа ижил утгыг харуулах үед нөгөө тоглогчийн өмнө товчлуураа товш. Эхний зөв товшилт нь 1 оноо авдаг; утгууд ялгаатай үед товших нь 1 оноотой болно. Хамгийн өндөр оноо авсан.",
+  "versusTextCardMatchRound": "Хос",
+  "versusTextCardMatchTap": "TATCH!",
+  "versusTextCardRank": "зэрэглэл",
+  "versusTextCell": "Дөрвөлжин",
+  "versusTextClockPass": "утсаа дамжуулна уу",
+  "versusTextClockRunning": "Цаг нь нуугдаж байна. Таван секунд хүртэл аль болох ойрхон зогс.",
+  "versusTextClockStart": "Цаг хэмжигчийг эхлүүлэх",
+  "versusTextClockStop": "ЗОГС!",
+  "versusTextClockTarget": "Зорилтот: 5000 сек",
+  "versusTextClose": "Хаах",
+  "versusTextClover": "гэрийн хошоонгор",
+  "versusTextCoin": "зоос",
+  "versusTextCrown": "титэм",
+  "versusTextDanceDuel": "Бүжгийн тулаан",
+  "versusTextDanceDuelInfo": "Хоёулаа хамтлагийн сонгосон дуу эсвэл хэмнэл дээр 20 секунд бүжиглэнэ. Бусад бүх хүмүүс ялагчийг сонгоно.",
+  "versusTextDiamond": "алмаз",
+  "versusTextDiceDuel": "Шооны тулаан",
+  "versusTextDiceDuelInfo": "Тоглогч бүр нэг шоо хаяна. Илүү их тоо ялна; ижил бол тэнцэнэ.",
+  "versusTextDiceRoll": "Шоо хаях",
+  "versusTextDraw": "Зур!",
+  "versusTextEmptyCell": "хоосон",
+  "versusTextFaceDown": "доош харуул",
+  "versusTextFashionShow": "Загварын тайзны тулаан",
+  "versusTextFashionShowInfo": "Өөрийнхөө хамгийн анхны нисэх зурвасыг ээлжлэн алхаарай. Та бүхэнд 20 секунд хүртэл хугацаа байна. Тус хамтлаг шилдэг загварын тайзнаа саналаа өгдөг.",
+  "versusTextFlexibilityDuel": "Уян хатан байдлын дуэл",
+  "versusTextFlexibilityDuelInfo": "Шулуун өвдгөөрөө зогсоод хөлийнхөө хуруунд хүрэхийг хичээ. Өвдөгөө нугалахгүйгээр илүү хол хүрсэн тоглогч ялна. Хүчээр сунгаж болохгүй.",
+  "versusTextFloorRaceDuel": "Шалны уралдаан",
+  "versusTextFloorRaceDuelInfo": "Тунгалаг, аюулгүй шалан дээр хоёулаа хөлөө нийлүүлэн хэвтээд, гараа биеийн хажууд байрлуулна. Ойролцоох тохиролцсон барианд зогсолтгүй уралд. Хэрэв эвгүй байвал зогсоо.",
+  "versusTextHeart": "зүрх",
+  "versusTextHigher": "Илүү өндөр",
+  "versusTextHigherContinue": "Дараагийн карт",
+  "versusTextHigherCorrect": "Зөв!",
+  "versusTextHigherLower": "Илүү өндөр эсвэл бага",
+  "versusTextHigherLowerInfo": "Утсаа ээлжлэн ав. Тоглогч бүр дараагийн карт нь өндөр эсвэл бага байх эсэхийг таван удаа урьдчилан таамаглаж байна. Ace хамгийн өндөр; хамгийн зөв таамаглал ялна.",
+  "versusTextHigherPass": "утсаа дамжуулна уу",
+  "versusTextHigherProgress": "Урьдчилан таамаглах",
+  "versusTextHigherReady": "Миний картыг үзүүл",
+  "versusTextHigherWrong": "Тийм биш!",
+  "versusTextHighFive": "Рефлексийн дуэл",
+  "versusTextHighFiveInfo": "Гараа сунга. Нөгөө тоглогчийн гарыг татахаас нь өмнө товшиж үзээрэй. Оролдлого бүрийн дараа дүрээ солих.",
+  "versusTextJokeDuel": "Муу онигоо дуэл",
+  "versusTextJokeDuelInfo": "Инээлгүй ээлжлэн тэнэг онигоо ярь. Хамгийн түрүүнд инээсэн тоглогч ялагдана. Аль аль нь инээхгүй бол баг хамгийн хөгжилтэйг нь сонгоно.",
+  "versusTextLightFalseStart": "Хуурамч эхлэл",
+  "versusTextLightFinished": "Дууслаа",
+  "versusTextLightNoReaction": "Ямар ч хариу үйлдэл үзүүлэхгүй",
+  "versusTextLightNow": "ЯВ!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightWait": "ХҮЛЭЭ",
+  "versusTextLower": "Доод",
+  "versusTextMatched": "таарсан",
+  "versusTextMemory": "Санах ой",
+  "versusTextMemoryInfo": "Тохирох хосуудыг олоорой. Тэмцээн танд дахин нэг эргэлт өгдөг.",
+  "versusTextObjectFlirtDuel": "Обьектийн сэтгэл татам дуэл",
+  "versusTextObjectFlirtDuelInfo": "Тоглогч бүр чийдэн, дэр гэх мэт амьгүй зүйлд хөгжилтэй, бүтээлч магтаал хэлдэг. Бүлэг хамгийн хөгжилтэй үзүүлбэрт санал өгдөг.",
+  "versusTextOddsEvens": "Хос эсвэл тэгш тоо",
+  "versusTextOddsEvensInfo": "Тэг эсвэл сондгойг сонгоод дараа нь тус бүр 0-5 хурууг нэгэн зэрэг харуулна. Ялагчийг олохын тулд тэдгээрийг нэмнэ үү.",
+  "versusTextParanormalStoryDuel": "Паранормаль түүхүүд",
+  "versusTextParanormalStoryDuelInfo": "Тоглогч бүр хамгийн хачирхалтай гаж үзэгдэл эсвэл нууцлаг түүхээ хуваалцдаг. Бүлэг хамгийн сэтгэл хөдөлгөм түүхийг сонгоход санал өгдөг.",
+  "versusTextPerfectTimer": "Төгс секунд хэмжигч",
+  "versusTextPerfectTimerInfo": "Тоглогч бүр таймерыг яг 5000 секундэд нууцаар зогсоохыг оролддог. Эргэлтийн хооронд утсаа дамжуулаарай. Хамгийн ойр байгаа нь ялна.",
+  "versusTextPoker": "5 карттай покер",
+  "versusTextPokerDraw": "Гараа баталгаажуулна уу",
+  "versusTextPokerIntro": "Тоглогч бүр таван карт авах ба гурвыг нь сольж болно. Хамгийн сайн гар ялна. Эргэлтийн хооронд утсаа дамжуулаарай.",
+  "versusTextPokerPass": "Нэрлэсэн тоглогч руу утсаа дамжуулна уу. Зөвхөн тэд гараа ил гаргах ёстой.",
+  "versusTextPokerReveal": "Миний картуудыг илчил",
+  "versusTextPokerSelection": "Орлуулахын тулд гурваас дээш карт сонгох эсвэл тавыг нь үлдээнэ үү.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Понг хөрөг. Дээд эсвэл доод сэлүүрийг хэвтээ байдлаар гулсуулна уу.",
+  "versusTextPongInfo": "Тоглогч бүр утасныхаа төгсгөлд байгаа сэлүүрийг удирддаг. Эхлээд 3 оноо авсан нь ялна.",
+  "versusTextPrecision": "Нарийвчлал",
+  "versusTextPrecisionAttempt": "оролдлого",
+  "versusTextPrecisionInfo": "Хоёр тоглогч хоёулаа төв рүү аль болох ойрхон өөрийн хөдөлгөөнт тэмдэглэгээг зогсооно. Танд тус бүр 3 оролдлого, нийт 15 секунд байна. оролдлого бүр 100 хүртэл оноо авдаг; хамгийн их нийт ялалт.",
+  "versusTextPrecisionLast": "Сүүлийн оролдлого",
+  "versusTextPrecisionPoints": "оноо",
+  "versusTextPrecisionStop": "ЗОГС!",
+  "versusTextPrecisionTarget": "Хөдөлгөөнт тэмдэглэгээг төв хэсэгт нь зогсоо",
+  "versusTextPushUpDuel": "Түлхэх тулаан",
+  "versusTextPushUpDuelInfo": "Аль аль нь 20 секундын дотор аль болох олон хяналттай түлхэлт хийдэг. Зөвхөн зохих ёсоор гүйцэтгэсэн давталтыг тоолох; өндөр тоо ялна. Хэрэв та өвдөлт мэдэрч байвал зогсоо.",
+  "versusTextRockPaper": "Чулуу, цаас, хайч",
+  "versusTextRockPaperInfo": "Гурван дээр хоёулаа чулуу, цаас эсвэл хайч харуулдаг. Гуравын шилдэг нь.",
+  "versusTextSpade": "хүрз",
+  "versusTextSquatDuel": "Скватын тулаан",
+  "versusTextSquatDuelInfo": "Аль аль нь 20 секундын дотор аль болох олон хяналттай squat хийдэг. Зөвхөн зохих ёсоор гүйцэтгэсэн squats-ыг тоолох; өндөр тоо ялна. Хэрэв та өвдөлт мэдэрч байвал зогсоо.",
+  "versusTextStaring": "Харах тэмцээн",
+  "versusTextStaringInfo": "Бие биенийхээ нүд рүү хар. Хамгийн түрүүнд нүдээ анивчих юм уу инээсэн нь ялагдана.",
+  "versusTextStart": "Эхлэх",
+  "versusTextTap": "TAP!",
+  "versusTextTapRace": "Спринт дээр товш",
+  "versusTextTapRaceInfo": "Хоёр тоглогч хоёулаа 10 секундын турш өөрийн товчлуурыг аль болох хурдан дарна. Хамгийн өндөр оноо авсан нь ялна.",
+  "versusTextThumbWar": "Эрхий хурууны дайн",
+  "versusTextThumbWarInfo": "Гараа түгжиж, нөгөө тоглогчийн эрхий хурууг гурван секундын турш зүүхийг хичээ.",
+  "versusTextTicTacToe": "Хурууны хуруу",
+  "versusTextTicTacToeInfo": "Ээлжлэх. Ялахын тулд гурвын эгнээ гарга.",
+  "versusTextTrafficLight": "Гэрлэн дохио",
+  "versusTextTrafficLightInfo": "Ногоон өнгө хүлээж, дараа нь өөрийн товчлуурыг дарна уу. Улаан байхад товших нь худал эхлэл бөгөөд хожигддог. Хамгийн хурдан хариу үйлдэл хийсэн хүн ялна.",
+  "versusTextTurn": "Эргэх:",
+  "versusTextTwerkDuel": "Тверк дуэл",
+  "versusTextTwerkDuelInfo": "Хоёр тоглогч хоёулаа богино тврк бүжиг хийдэг. Бүлэг хамгийн анхны гүйцэтгэлд санал өгдөг; нэгдэх нь сонголттой.",
+  "versusTextVersus": "Эсрэг",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Хүссэн",
+  "versusTextWantedFind": "Хай",
+  "versusTextWantedInfo": "Өөрийн талбарт байгаа 35 хөдөлгөөнт зургийн дунд тохирох 3 дүрсийг олоорой. Эхлээд бүх 3 ялалтыг олох болно. 20 секундын дараа илүү өндөр оноо авсан нь ялна; тэнцүү оноо тэнцэнэ.",
+  "versusTextWins": "ялсан!",
+  "volumeTooltip": "Эзлэхүүн",
+  "wait": "Хүлээгээрэй...",
+  "webLoadGamesFailed": "Тоглоомыг ачаалж чадсангүй. Холболтоо шалгана уу.",
+  "whatDoYouPreferUpper": "АЛИЙГ НЬ СОНГОХ ВЭ?",
+  "winsHidalgosToDistribute": "{count, plural, =1{ТАРААХ 1 ХУНДАГА ХОЖЛОО} other{ТАРААХ {count} ХУНДАГА ХОЖЛОО}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ТАРААХ 1 БАЛГА ХОЖЛОО} other{ТАРААХ {count} БАЛГА ХОЖЛОО}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "БИ ХЭЗЭЭ Ч..."
+}

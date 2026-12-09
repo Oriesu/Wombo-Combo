@@ -1,0 +1,604 @@
+{
+  "@@locale": "dsb",
+  "achievementDescription_christmas_list_switch": "Pśesuniśo ku Gódam grajarja mjazy lisćinoma pósłušnych a njepósłušnych źiśi Božego źiśa.",
+  "achievementDescription_countdown_100": "Wótkryjśo 100 pšašanjow wótlicowanja.",
+  "achievementDescription_countdown_300": "Wótkryjśo 300 pšašanjow wótlicowanja.",
+  "achievementDescription_countdown_all": "Wótkryjśo wšykne pšašanja wótlicowanja.",
+  "achievementDescription_daredevil_100": "Wótkryjśo 100 nadawkow.",
+  "achievementDescription_daredevil_all": "Wótkryjśo wšykne nadawki.",
+  "achievementDescription_easter_eggs": "Namakajśo wšykne sedym schowanych jatšownych jajow.",
+  "achievementDescription_filthy_rich": "Mějśo naraz 1 000 dypkow.",
+  "achievementDescription_generic_321_played": "Grajśo „3, 2, 1...!“.",
+  "achievementDescription_generic_all_played": "Wuslěźćo wšykne grajowe modusy.",
+  "achievementDescription_generic_impostor_played": "Grajśo jaden raz Wobšudnika.",
+  "achievementDescription_generic_most_likely_played": "Grajśo „Chto jo nejskerjej...?“.",
+  "achievementDescription_generic_never_played": "Grajśo „Njejsom hyšći nigda“.",
+  "achievementDescription_generic_teams_played": "Grajśo mustwowe nadawki.",
+  "achievementDescription_generic_terrible_played": "Grajśo „Groźne rozsudy“.",
+  "achievementDescription_generic_truth_dare_played": "Grajśo „Pšawda abo nadawk“.",
+  "achievementDescription_generic_versus_played": "Grajśo jaden raz Versus.",
+  "achievementDescription_halloween_jokers": "Wótkšyjśo wšykne styry jokery Halloween z wobyma kórtowyma kśipoma.",
+  "achievementDescription_horse_race_four_suits": "Dobyjśo z kuždeju ze styrich kartowych barwow.",
+  "achievementDescription_horse_race_played": "Zachopśo kóńske wuběgi.",
+  "achievementDescription_impostor_100": "Wótkšyjśo 100 rozdźělnych słowow cywilistow we Wobšudniku.",
+  "achievementDescription_impostor_all": "Wótkšyjśo wšykne słowa cywilistow we Wobšudniku.",
+  "achievementDescription_impostor_role_master": "Dobyjśo we Wobšudniku ako cywilist, wobšudnik a zakšyty grajaŕ z tym samskim grajarjom.",
+  "achievementDescription_minigame_explorer": "Grajśo wšykne 13 minigrajow z galerije minigrajow.",
+  "achievementDescription_most_likely_legend": "Wótkryjśo wšykne pšašanja „Chto jo nejskerjej...?“.",
+  "achievementDescription_never_100": "Wótkryjśo 100 pšašanjow „Njejsom hyšći nigda“.",
+  "achievementDescription_never_300": "Wótkryjśo 300 pšašanjow „Njejsom hyšći nigda“.",
+  "achievementDescription_never_500": "Wótkryjśo 500 pšašanjow „Njejsom hyšći nigda“.",
+  "achievementDescription_never_all": "Wótkryjśo wšykne pšašanja „Njejsom hyšći nigda“.",
+  "achievementDescription_roulette_master_of_gambling": "Dobyjśo stawku na nulu w ruleśe.",
+  "achievementDescription_roulette_place_your_bets": "Grajśo ruletu jaden raz.",
+  "achievementDescription_team_challenge_champion": "Wótkryjśo wšykne mustwowe nadawki.",
+  "achievementDescription_terrible_decisions_expert": "Wótkryjśo wšykne groźne rozsudy.",
+  "achievementDescription_truth_seeker": "Wótkryjśo wšykne pšašanja wó pšawźe.",
+  "achievementDescription_wombo_combo_bottoms_up": "Wótkryjśo wšykne nadawki k piśu.",
+  "achievementDescription_wombo_combo_champion": "Dokóńcćo graśe Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Wótkryjśo wšykne geekowe pšašanja.",
+  "achievementDescription_wombo_combo_rulebook": "Wótkryjśo wšykne pšawidła.",
+  "achievementEasterEgg": "Schowane jatšowne jajo",
+  "achievementsCount": "Wótwórjone: {completed}/{total}",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Póstup njedajo se zacytaś.",
+  "achievementsLocked": "Zamknjone",
+  "achievementsPlayUnavailable": "Google Play Games njejo k dispoziciji. Móžoš swóje wuspěchy how wiźeś.",
+  "achievementsRefreshProgress": "Póstup aktualizěrowaś",
+  "achievementsTitle": "Wuspěchy",
+  "achievementsUnlocked": "Wótwórjone",
+  "achievementTitle_christmas_list_switch": "Gódy: Pósłušny abo njepósłušny?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: zachopjeńca",
+  "achievementTitle_countdown_300": "3, 2, 1...!: ekspert",
+  "achievementTitle_countdown_all": "3, 2, 1...!: legenda",
+  "achievementTitle_daredevil_100": "Pšawda abo nadawk: bźez stracha",
+  "achievementTitle_daredevil_all": "Pšawda abo nadawk: bźez stracha II",
+  "achievementTitle_easter_eggs": "Jatšy: Jajowy gónjak",
+  "achievementTitle_filthy_rich": "Mimo měry bogaty",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: wótlicowanje zachopjone",
+  "achievementTitle_generic_all_played": "Wótkrywaŕ graśow za swěźeń",
+  "achievementTitle_generic_impostor_played": "Wobšudnik: Pód pódglědom",
+  "achievementTitle_generic_most_likely_played": "Chto jo nejskerjej...?: prědna wólba",
+  "achievementTitle_generic_never_played": "Njejsom hyšći nigda: prědna runda",
+  "achievementTitle_generic_teams_played": "Mustwowe nadawki: mustwowy grajaŕ",
+  "achievementTitle_generic_terrible_played": "Groźne rozsudy: śěžka wólba",
+  "achievementTitle_generic_truth_dare_played": "Pšawda abo nadawk: twój rěd",
+  "achievementTitle_generic_versus_played": "Versus: Prědny duel",
+  "achievementTitle_halloween_jokers": "Styry jokery apokalipsy",
+  "achievementTitle_horse_race_four_suits": "Kóńske wuběgi: styri barwy",
+  "achievementTitle_horse_race_played": "Kóńske wuběgi: start",
+  "achievementTitle_impostor_100": "Wobšudnik: Mištaŕ wobšuda",
+  "achievementTitle_impostor_all": "Wobšudnik: Legenda",
+  "achievementTitle_impostor_role_master": "Mištaŕ wšych rolow",
+  "achievementTitle_minigame_explorer": "Wuslěźowaŕ minigrajow",
+  "achievementTitle_most_likely_legend": "Chto jo nejskerjej...?: legenda",
+  "achievementTitle_never_100": "Njejsom hyšći nigda: zachopjeńca",
+  "achievementTitle_never_300": "Njejsom hyšći nigda: regularny",
+  "achievementTitle_never_500": "Njejsom hyšći nigda: ekspert",
+  "achievementTitle_never_all": "Njejsom hyšći nigda: legenda",
+  "achievementTitle_roulette_master_of_gambling": "Ruleta: měšter stawkow",
+  "achievementTitle_roulette_place_your_bets": "Ruleta: stajśo swóje stawki",
+  "achievementTitle_team_challenge_champion": "Měšter mustwowych nadawkow",
+  "achievementTitle_terrible_decisions_expert": "Ekspert groźnych rozsudow",
+  "achievementTitle_truth_seeker": "Pšawda abo nadawk: pytar pšawdy",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Do dna!",
+  "achievementTitle_wombo_combo_champion": "Šampion Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Geek Wombo Combo",
+  "achievementTitle_wombo_combo_rulebook": "Pšawidła Wombo Combo",
+  "add": "Pśidaś",
+  "addNamesHint": "Mjenja pśidaś",
+  "addNamesUnlockModes": "Pśidajśo grajarjow, aby dalšne modusy, wupominanja a pšašanja wótwórili",
+  "adultWarning": "Toś ta nałoženja wopśimujo temy za dorosćonych a pokaze na alkohol. Jo jano za dorosćonych",
+  "appearanceApply": "Nałožyś",
+  "appearanceBlue": "Módry",
+  "appearanceButton": "Tłocašk {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Śamny modus",
+  "appearanceEventInterface": "Pówjerch zarědowanjow",
+  "appearanceGreen": "Zeleny",
+  "appearanceInvalidColor": "Běły a carny njejstej dowólonej.",
+  "appearanceLightColor": "Barwa swětłego pówjercha",
+  "appearanceNormalOnly": "Płaśi za normalny pówjerch; zarědowanja wobchowaju swóje barwy.",
+  "appearanceRed": "Cerwjeny",
+  "appearanceTitle": "Wuglěd",
+  "appStartupFailed": "Wombo Combo njedajo se startowaś.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Slědk",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Staj na kóńa, wót kótaregož mysliš, až dobydnjo",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Módre mustwo",
+  "boardModeNormal": "Normalny",
+  "boardModeWithAlcohol": "Z alkoholom",
+  "bugReportAdditionalInfoHint": "Co jo se stało? Co sy ty wócakowała?",
+  "bugReportAdditionalInfoLabel": "pśidatne informacije",
+  "bugReportCategoryFunctionality": "funkcionalnosć",
+  "bugReportCategoryOther": "howacej",
+  "bugReportCategoryTranslation": "pśełožk",
+  "bugReportDiagnosticsNote": "Techniske daty aktualneje wobrazowki se awtomatiski pśidaju. Mjenja grajarjow se njepósrědnjaju.",
+  "bugReportSend": "Rozpšawa sćełaś",
+  "bugReportSendFailed": "Rozpšawa njejsu mógła pósłaś.",
+  "bugReportSendFailedCopied": "Sćełanje njejo se raźiło. Rozpšawa jo se do mjazywótkłada kopěrowała.",
+  "bugReportSending": "Wusćeła se…",
+  "bugReportSent": "Rozpšawa wuspěšnje wusćeła",
+  "bugReportTitle": "zmólki pśizjawiś",
+  "bugReportTypeLabel": "typ zmólkow",
+  "cellChallengeTitle": "Nadawk",
+  "cellGeekQuestionTitle": "Geek-pšašanje",
+  "cellLabel": "Pólo:",
+  "cellNumber": "Pólo {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Pšawidło",
+  "changesSavedAutomatically": "Změny se awtomatiski składuju",
+  "cheers": "Na strowje 🍻",
+  "choose": "Wubjeŕ:",
+  "christmasGoodTeam": "Pósłušne źiśi",
+  "christmasNaughtyTeam": "Njepósłušne źiśi",
+  "communistRoundContent": "KOMUNISTISKA RUNDA ☭: jolic jadyn grajaŕ musy piś, piju wšykne",
+  "communistRoundTitle": "KOMUNISTISKA RUNDA!",
+  "congratulations": "Glukužycenje!",
+  "continueButton": "Dalej",
+  "currentPlayers": "Aktualne grajarje ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "NADAWK",
+  "deck": "Kórty",
+  "deckCards": "{count, plural, =0{0 kórtow} =1{1 kórta} other{{count} kórtow}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Wótpołožone kórty",
+  "drawCard": "Kórtu śěgnuś",
+  "drinkActionTitle": "Wupij!",
+  "drinkForEachMissing": "Pij za kuždu felujucu",
+  "drinkingRules": "Pšawidła piśa",
+  "drinksHidalgos": "{count, plural, =1{PIJ 1 GLAŽKU} other{PIJ {count} GLAŽKOW}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{PIJ 1 SRK} other{PIJ {count} SRKOW}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Pij!",
+  "duplicateName": "Toś to mě južo eksistěrujo",
+  "empty": "Prozne",
+  "enterName": "Pšosym zapódajśo mě",
+  "everyoneDrinks": "Wšykne piju!",
+  "everyoneFinishesDrink": "Wšykne dopiju swóju piśe!",
+  "everyoneWins": "Wšykne dobywaju!",
+  "firstPlayer": "Prědny grajaŕ",
+  "fortuneWheel": "kólaso gluki",
+  "frikiQuestionPenalty": "Chtož njewě wótegrono abo jo wóspjetujo, wupijo swój napój.",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Zmólka: grajowe pólo njejo konfigurěrowane",
+  "gameDrinkRoulette": "Pijeca ruleta",
+  "gameHorseRace": "Kóńske wuběgi",
+  "gameImpostor": "wobšudnik",
+  "gameMostLikely": "Chto jo nejskerjej...?",
+  "gameTerribleDecisions": "Groźne rozsudy",
+  "gameTruthDare": "Pšawda abo nadawk",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Njejsom hyšći nigda...",
+  "hidalgoCount": "{count, plural, =1{1 glažka} other{{count} glažkow}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Wócyń nałoženje raz, aby widget aktiwěrował",
+  "horseRaceProgressA11y": "{suit}: etapa {position} z {total}",
+  "impostorTextAllImpostorsFound": "Wšych wobšudnikow su namakali!",
+  "impostorTextAtLeastThree": "Nanejmjenjej su tśi grajarje trjebne.",
+  "impostorTextBeginDiscussion": "diskusija zachopiś",
+  "impostorTextChooseElimination": "Wuzwól, chto se wuwalijo. Ty njesmějoš sam za sebje głosowaś.",
+  "impostorTextConfirmVote": "głos wobkšuśiś",
+  "impostorTextDescribeWords": "Wopišćo słowa, mimo až je direktnje pomjenijo. Wuslěźćo, chto jan tak gótujo.",
+  "impostorTextEliminatedPlayer": "wupadnjony grajaŕ",
+  "impostorTextEveryonesRoles": "rola wšych grajarjow",
+  "impostorTextFinishRevealRoles": "dokóńcowaś a role wótkšyś",
+  "impostorTextFirstToSpeak": "powědaj ako prědne",
+  "impostorTextGameOver": "graśe dokóńcowane",
+  "impostorTextHideCard": "kórta schowaś",
+  "impostorTextImpostor": "wobšudnik",
+  "impostorTextImpostorCard": "Ty sy wobšudnik. Njedaj sebje nic spomjetkowaś!",
+  "impostorTextImpostorCounter": "Wobšudnik (bźez słowka)",
+  "impostorTextImpostorsWin": "Wobšudniki su rowno tak wjele ako zbytne grajarje abo we wětšynje.",
+  "impostorTextKeyWords": "klucowe słowa",
+  "impostorTextKeyWordsInfo": "Nanejmjenjej jadno klucowe słowo za dwa normalnej grajarja (až do tśi). Słowa se rozdźěluju: Kuždy grajaŕ dostanjo jano jadnu kórtu.",
+  "impostorTextManualVotingInfo": "Rozsuźćo sami, kak wótgłosujośo. Toś ta app toś te głose njezapśimujo.",
+  "impostorTextMultipleRounds": "Někotare rundy wótgłosowanja.",
+  "impostorTextMultipleRoundsInfo": "Wóspjetujśo wótgłosowanje, daniž su wšykne wobšudniki namakali abo wóni su rowno tak wjele ako zbytne grajarje.",
+  "impostorTextNewGame": "nowe graśe",
+  "impostorTextNextPlayer": "pśiducy grajaŕ",
+  "impostorTextNextRound": "Pśiduca runda",
+  "impostorTextPassTo": "dalej pódaś",
+  "impostorTextPassVoter": "Daj rěd wótgłosujucej wósobje dalej. Nichten howacej njesmějo jeje wuzwólowanje wiźeś.",
+  "impostorTextPlayerCount": "{count} grajarjow",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "normalny grajaŕ",
+  "impostorTextRevealCard": "kórta wótkšyś",
+  "impostorTextRoleLimits": "Wobšudnik: mjenjej ako połojcu. Wobšudnik a zakšyte grajarje gromaźe: nejwušej połojcu wšych grajarjow.",
+  "impostorTextRoleValue": "Rola: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "runda {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Twója pótajmna kórta",
+  "impostorTextSecretVoting": "pótajmne wótgłosowanje",
+  "impostorTextSecretVotingInfo": "Kuždy grajaŕ pótajmnje wótgłosujo.",
+  "impostorTextSeeFinalResult": "kóńcny wuslědk pokazaś",
+  "impostorTextSetUpGame": "graśe wugótowaś",
+  "impostorTextShowCandidates": "kandidatow wuzjawiś",
+  "impostorTextStartError": "Graśe njejo se mógło zachopiś. Pśeglědaj nastajenja.",
+  "impostorTextStartGame": "graśe startowaś",
+  "impostorTextStartSecretVoting": "pótajmne wótgłosowanje startowaś",
+  "impostorTextTimeToGiveClues": "Cas za pokazki!",
+  "impostorTextUndercover": "zakšyty grajaŕ",
+  "impostorTextUndercoverCounter": "zakšyte grajarje (pódobne słowo)",
+  "impostorTextUndercoverInfo": "Zakšyty grajaŕ dostanjo druge słowo a njeznajo swóju rolu.",
+  "impostorTextVoteAgain": "znowego wótgłosowaś.",
+  "impostorTextVotesCount": "{count} głosow",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Wótgłosowanje jo dokóńcone.",
+  "impostorTextVotingResults": "wuslědk wótgłosowanja",
+  "impostorTextVotingTie": "Njerozsudnje: Nichten njewupadnjo.",
+  "lastPlayer": "Slědny grajaŕ",
+  "losingTeamDrinks": "Pśegrałe mustwo pijo",
+  "managePlayers": "Grajarje zastojaś",
+  "managePlayersButton": "Grajarje zastojaś",
+  "manageTeam": "Mustwo zastojaś",
+  "mostLikelyUpper": "CHTO JO NEJSKERJEJ...?",
+  "myBets": "Móje stawki:",
+  "nameTooLong": "Mě njesmějo dlejše ako 15 znamuškow byś",
+  "next": "Dalej",
+  "nextChallenge": "Pśiducy nadawk",
+  "nextPlayer": "Pśiducy grajaŕ",
+  "noBetsYet": "Hyšći žedne stawki",
+  "noChanges": "ŽEDNE ZMĚNY",
+  "placeYourBets": "Stajśo swóje stawki!",
+  "playAgain": "Hyšći raz graś",
+  "playerNameHint": "Mě grajarja",
+  "playersLabel": "Grajarje:",
+  "playersReady": "{count, plural, =1{1 grajaŕ gótowy} other{{count} grajarjow gótowych}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} jo graśe dobył",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Wšykne wótegranju; mjeńšyna pijo",
+  "preferenceTitle": "Co by radšej?",
+  "previous": "Pjerwjejšny",
+  "privacyOptionsTooltip": "Nastajenja priwatnosći",
+  "raceAboutToStart": "Wuběg se ned zapócyna!",
+  "redTeam": "Cerwjene mustwo",
+  "rewardShop_balance": "Kontowy staw",
+  "rewardShop_billiards": "Biliardowa kula",
+  "rewardShop_bowling": "Bowlingowy kegel",
+  "rewardShop_bunny": "Jatšowny zajac",
+  "rewardShop_buy": "Kupiś",
+  "rewardShop_can": "Tycka limonady",
+  "rewardShop_controller": "Grajowy kontroler",
+  "rewardShop_dart": "Dartowa tšělka",
+  "rewardShop_disco": "Diskokula",
+  "rewardShop_fortuneWheel": "Kólaso gluki",
+  "rewardShop_gift": "Božy źiśo",
+  "rewardShop_glass": "Prozny škleńca",
+  "rewardShop_heel": "Wusoki wótstawk",
+  "rewardShop_horse": "Kóń",
+  "rewardShop_ice": "Lodowy kwader",
+  "rewardShop_images": "Symbole grajarjow",
+  "rewardShop_impostor": "Wobšudnik",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Grajarje zwězaś",
+  "rewardShop_manualIcons": "Symbole grajarjow wubraś",
+  "rewardShop_nextRefresh": "Wobnowijo se za {time}",
+  "rewardShop_phone": "Telefon",
+  "rewardShop_pumpkin": "Dynta",
+  "rewardShop_soda": "Bleša limonady",
+  "rewardShop_title": "Wobchod mytow",
+  "rouletteBlack": "Carny",
+  "rouletteBlackUpper": "CARNY",
+  "rouletteColorResult": "Barwa: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Słup 1",
+  "rouletteColumnThree": "Słup 3",
+  "rouletteColumnTwo": "Słup 2",
+  "rouletteEven": "Rowny",
+  "rouletteEvenUpper": "ROWNY",
+  "rouletteFirstDozen": "1. tuzin",
+  "rouletteGreen": "Zeleny",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Njerowny",
+  "rouletteOddUpper": "NJEROWNY",
+  "roulettePayoutTwoToOne": "2 ku 1",
+  "rouletteRed": "Cerwjeny",
+  "rouletteRedUpper": "CERWJENY",
+  "rouletteResult": "Wuslědk rulety",
+  "rouletteSecondDozen": "2. tuzin",
+  "rouletteThirdDozen": "3. tuzin",
+  "secondsRemaining": "sekundow wušej",
+  "selectedPlayerDrinks": "Wubrany grajaŕ pijo",
+  "sipCount": "{count, plural, =1{1 srk} other{{count} srkow}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Casoměr pśeskócyś",
+  "spinRoulette": "Ruletu wjerśeś",
+  "startRace": "Wuběg startowaś",
+  "startTimer": "Casoměr startowaś",
+  "suitBastos": "Kije",
+  "suitCopas": "Kupki",
+  "suitEspadas": "Mjece",
+  "suitOros": "Pjenjeze",
+  "supportLicenses": "Wó Wombo Combo",
+  "supportOnlineProjects": "Ty móžoš mě pomoc, móje projekty online źaržaś!",
+  "supportOpenLinkFailed": "Wótkaz njedajo se wótwóriś.",
+  "supportOtherProjects": "druge projekty",
+  "supportProjectTooltip": "Projekt pódpěraś",
+  "tapAnywhereToContinue": "Pótikni něźi, aby pókšacował",
+  "tapDiceToRoll": "Pótikni kostku\naby chyśił",
+  "tapToSkip": "Pótikni za pśeskócenje",
+  "teams": "Mustwa",
+  "thanksForPlaying": "Źěkujomy se za graśe Wombo Combo!",
+  "thoseWhoDidDrink": "Tych, kótarež su to ZGÓTOWALI, piju! 🍻",
+  "timeUp": "Cas jo zajšeł!",
+  "truthTitle": "Pšawda",
+  "truthUpper": "PŠAWDA",
+  "turnOf": "Rěd:",
+  "versusTextArmWrestle": "rucne śišća",
+  "versusTextArmWrestleInfo": "Zepěrajśo łokśa wó stabilne blido a tłocćo ruku drugego dołoj. Pśestańśo pśi bólosćach ned.",
+  "versusTextBetPrompt": "Chto dobydnjo? Wótedajśo swóje pokazki!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Kórtu śěgnuś",
+  "versusTextBlackjackInfo": "Kuždy grajaŕ dostanjo dwě kórśe. Śěgniśo dalšne kórty abo zastajśo se. Nejwuša suma, kótaraž 21 njepśekšocyjo, dobydnjo.",
+  "versusTextBlackjackStand": "Zastajiś se",
+  "versusTextBoardMatch": "---- a ---- w **** pśeśiwo sebje grajotej",
+  "versusTextCard": "kórta",
+  "versusTextCardMatch": "samske kórty",
+  "versusTextCardMatchCorrect": "Pšawje! + 1",
+  "versusTextCardMatchFalse": "Wopaki! -1",
+  "versusTextCardMatchInfo": "Woglědajśo sebje 20 sekundow dłujko dwě kórśe. Maju samsku gódnotu, tipojśo pśed wašym pśeśiwnikom. Prědny pšawy tip pśinjaso 1 dypk; tip pśi wšakich gódnotach płaśi 1 dypk. Nejwuša licba dypkow dobydnjo.",
+  "versusTextCardMatchRound": "pórik",
+  "versusTextCardMatchTap": "GLEICH!",
+  "versusTextCardRank": "gódnota",
+  "versusTextCell": "pólo",
+  "versusTextClockPass": "Daj handy.",
+  "versusTextClockRunning": "Cas jo schowany. Pózastań tak blisko ako móžno pla pěś sekundow.",
+  "versusTextClockStart": "Stopowy zeger startowaś",
+  "versusTextClockStop": "STOPP!",
+  "versusTextClockTarget": "Cel: 5,000 s",
+  "versusTextClose": "Zamknuś",
+  "versusTextClover": "kwiśinowe łopjeno",
+  "versusTextCoin": "złotak",
+  "versusTextCrown": "krona",
+  "versusTextDanceDuel": "rejowaŕski duel",
+  "versusTextDanceDuelInfo": "Rejujśo wobej 20 sekundow dłujko k rytmusoju kupki. Te druge póstajaju, chto dobydnjo.",
+  "versusTextDiamond": "diamant",
+  "versusTextDiceDuel": "Duel z kócku",
+  "versusTextDiceDuelInfo": "Kuždy grajaŕ méta jadnu kócku. Nejwuše licba dobydnjo; rowne licby su njerozsudne.",
+  "versusTextDiceRoll": "Kócku métaś",
+  "versusTextDraw": "Njerozsudnje!",
+  "versusTextEmptyCell": "prozny",
+  "versusTextFaceDown": "zakšyte",
+  "versusTextFashionShow": "duel",
+  "versusTextFashionShowInfo": "Pokažćo jaden za drugim swój nejoriginelnjejšy běgowy wustup. Wy maśo ku dnju až do dwaźasća sekundow. Kupka wuzwólijo dobyśarja.",
+  "versusTextFlexibilityDuel": "duel wótglědanosći",
+  "versusTextFlexibilityDuelInfo": "Wopytajśo se ze wustrětym kólenom palcow dotyknuś. Chtož bźez pśeśiwjenja dalej pśiźo, dobydnjo.",
+  "versusTextFloorRaceDuel": "wužywanje",
+  "versusTextFloorRaceDuelInfo": "Lańśo se na lichu, wěstu zemju, ze zacynjonyma nogoma a rukoma na śěło. Pógibujśo se, mimo stawanja až do bliskego zaměra.",
+  "versusTextHeart": "wutšoba",
+  "versusTextHigher": "wušej",
+  "versusTextHigherContinue": "pśiduca kórta",
+  "versusTextHigherCorrect": "Pšawje!",
+  "versusTextHigherLower": "Wušy abo nižej",
+  "versusTextHigherLowerInfo": "Grajśo jaden za drugim. Kuždy tipujo pěś raz, lěc jo pśichodna kórta wuša abo nižejša. Ass licy ako nejwuša kórta.",
+  "versusTextHigherPass": "Daj handy.",
+  "versusTextHigherProgress": "pśedpowěsć",
+  "versusTextHigherReady": "Mója kórta pokazaś",
+  "versusTextHigherWrong": "Bóžko wopaki!",
+  "versusTextHighFive": "duel reakcije",
+  "versusTextHighFiveInfo": "Wopytajśo ruku drugego dotyknuś, nježli až se wuśěgnjo. Wuměńśo role.",
+  "versusTextJokeDuel": "Duel wótlěka",
+  "versusTextJokeDuelInfo": "Wulicujśo se wótměnjajuce špatne žorty, mimo až buźoš se smjaś. Chtož se ako prědny smějo, zgubijo. Njesmjejo se nichten, wuzwólijo kupka nejžlubjejšy žort.",
+  "versusTextLightFalseStart": "zmólka",
+  "versusTextLightFinished": "dokóńcone",
+  "versusTextLightNoReaction": "žedna reakcija",
+  "versusTextLightNow": "LOS!",
+  "versusTextLightPress": "TIP!",
+  "versusTextLightWait": "WARTEN",
+  "versusTextLower": "nižej",
+  "versusTextMatched": "pórik namakany",
+  "versusTextMemory": "memory",
+  "versusTextMemoryInfo": "Namakajśo póriki. Chtož pórik namakajo, jo znowa na śěgu.",
+  "versusTextObjectFlirtDuel": "objektowy šarme duel",
+  "versusTextObjectFlirtDuelInfo": "Cyńśo pśedmjat ako lampa abo zagłowk kreatiwny, luštny kompliment. Kupka wuzwólijo nejžlušy wustup.",
+  "versusTextOddsEvens": "rowne abo njerowne",
+  "versusTextOddsEvensInfo": "Wuzwólśo rowne abo njerowne a pokažćo rownocasnje 0 do 5 palcow. Licćo sumu.",
+  "versusTextParanormalStoryDuel": "paranormalne tšojeńka",
+  "versusTextParanormalStoryDuelInfo": "Wobej wulicujotej swóje nejwšednjejše paralelne abo pótajmne tšojeńko. Kupka wuzwólijo nejwěcej spomóžnjejšu.",
+  "versusTextPerfectTimer": "perfektny stopowy zeger",
+  "versusTextPerfectTimerInfo": "Kuždy wopytajo, njewidobny stopowy zeger pó móžnosći dokradnje pla 5,000 sekundow zaźaržaś. Dosega handy dalej.",
+  "versusTextPoker": "Poker pěś kórtow",
+  "versusTextPokerDraw": "ruku wobtwarźiś",
+  "versusTextPokerIntro": "Kuždy dostanjo pěś kórtkow a smějo až do tśich měniś. Nejžlěpša ruka dobydnjo.",
+  "versusTextPokerPass": "Daj handy pomjenjonemu grajarjeju.",
+  "versusTextPokerReveal": "Móje kórty pokazuju.",
+  "versusTextPokerSelection": "Wubjeŕ až do tśi kórtki.",
+  "versusTextPong": "retro-pong",
+  "versusTextPongField": "Werikalny pong. Pógibuj górny abo spódny derk na bok.",
+  "versusTextPongInfo": "Kuždy rukujo bijaŕ na swójom handyjowem kóńcu. Chtož ma prědny 3 dypki, dobydnjo.",
+  "versusTextPrecision": "preciznosć",
+  "versusTextPrecisionAttempt": "wopytanje",
+  "versusTextPrecisionInfo": "Wobej stopujotej swójomu pógibowanemu markoju pó móžnosći blisko pśi srjejźi. Maśo stawnje 3 wopyty a cełkownje 15 sekundow. Na wopyt dajo až do 100 dypkow. Nejwuša licba dypkow dobydnjo.",
+  "versusTextPrecisionLast": "Slědny wopyt",
+  "versusTextPrecisionPoints": "dypki",
+  "versusTextPrecisionStop": "STOPP!",
+  "versusTextPrecisionTarget": "Stopuj marker srjejźa",
+  "versusTextPushUpDuel": "zepěraŕ-duel",
+  "versusTextPushUpDuelInfo": "Gótujśo w 20 sekundach pó móžnosći wjele kontrolěrowanych lažecych zepěrow. Jano dopołne wóspjetowanja lice. Chtož wěcej docynijo, dobydnjo. Pśestańśo pśi bólosćach.",
+  "versusTextRockPaper": "nožyce, kamjeń, papjera,",
+  "versusTextRockPaperInfo": "Pokažćo na tśi nožyce, kamjeń abo papjera. Chtož dwójcy dobydnjo, dobydnjo.",
+  "versusTextSpade": "pik",
+  "versusTextSquatDuel": "zegibanje kólena duel",
+  "versusTextSquatDuelInfo": "Cyńśo w 20 sekundach pó móžnosći wjele kontrolěrowanych kólenow. Jano dopołne wóspjetowanja lice. Chtož wěcej docynijo, dobydnjo. Pśestańśo pśi bólosćach.",
+  "versusTextStaring": "póglědnjenje",
+  "versusTextStaringInfo": "Glědajśo se do wócowu. Chtož prědny blinkoco abo se smějo, zgubijo.",
+  "versusTextStart": "startowaś",
+  "versusTextTap": "TIP!",
+  "versusTextTapRace": "Tip-duel",
+  "versusTextTapRaceInfo": "Wobej tipujotej 10 sekundow dłujko tak cesto ako móžno na swóju šaltowanišćo. Wuša licba dypkow dobydnjo.",
+  "versusTextThumbWar": "wjerašk",
+  "versusTextThumbWarInfo": "Pśezwigniśo ruce a źaržćo pśeśiwnikojski palc tśi sekundy kšuśe.",
+  "versusTextTicTacToe": "Tic-Tac-Toe",
+  "versusTextTicTacToeInfo": "Grajśo wótměnjajucy. Chtož ma tśi w jadnom rěźe, dobydnjo.",
+  "versusTextTrafficLight": "ampla",
+  "versusTextTrafficLightInfo": "Pócakajśo na zeleny a pótom tipniśo na swój bublin. Chtož pla cerwjenego tipnjo, ma njepšawosć a zejgrajo. Nejspěšnjejša reakcija dobydnjo.",
+  "versusTextTurn": "Pśi śěgu:",
+  "versusTextTwerkDuel": "Źěłowy duel",
+  "versusTextTwerkDuelInfo": "Pokažćo wobej krotku papjercowu reju. Kupka wuzwólijo nejoriginelnjejšy wustup; wobźělenje jo dobrowólne.",
+  "versusTextVersus": "werus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedFind": "namakaj",
+  "versusTextWantedInfo": "Namakaj 3 celowe wobraze pód 35 gibnjonymi wobrazami w swójom pólu. Chtož prědny wšykne 3 namakajo, dobydnjo. Pó 20 sekundach dobydnjo wuša licba dypkow; pśi wurownanem stawje jo to njerozsudne.",
+  "versusTextWins": "dobydnjo!",
+  "volumeTooltip": "Sylnosć zwuka",
+  "wait": "Cakaj...",
+  "webLoadGamesFailed": "Graśa njedaju se zacytaś. Pśekontrolěruj swój zwisk.",
+  "whatDoYouPreferUpper": "CO BY RADŠEJ?",
+  "winsHidalgosToDistribute": "{count, plural, =1{DOBYWA 1 GLAŽKU K ROZDAWANJU} other{DOBYWA {count} GLAŽKOW K ROZDAWANJU}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{DOBYWA 1 SRK K ROZDAWANJU} other{DOBYWA {count} SRKOW K ROZDAWANJU}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "NJEJSOM HYŠĆI NIGDA..."
+}

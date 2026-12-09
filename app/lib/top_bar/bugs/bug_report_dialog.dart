@@ -1,0 +1,311 @@
+import 'package:flutter/material.dart';
+import '../../common/flutter_compat.dart';
+import '../../common/screen_components.dart';
+import '../../common/app_accessibility.dart';
+import '../../common/event_theme.dart';
+import '../../common/layout_metrics.dart';
+
+import '../../l10n/app_localizations.dart';
+import '../../l10n/l10n.dart';
+import '../audio/app_audio_controller.dart';
+import 'bug_report_logic.dart';
+
+typedef BugDiagnosticsBuilder = Map<String, Object?> Function();
+
+Future<void> showBugReportDialog(
+  BuildContext context, {
+    BugDiagnosticsBuilder? diagnosticsBuilder
+  }) {
+    return showGameOverlay(context,
+      pageBuilder: (context, animation, secondaryAnimation) {
+        return BugReportDialog(diagnosticsBuilder: diagnosticsBuilder);
+      }
+    );
+  }
+
+class BugReportDialog extends StatefulWidget {
+  const BugReportDialog({
+    super.key,
+    this.diagnosticsBuilder
+  });
+
+  final BugDiagnosticsBuilder? diagnosticsBuilder;
+
+  @override
+  State<BugReportDialog> createState() => _BugReportDialogState();
+}
+
+class _BugReportDialogState extends State<BugReportDialog> {
+  bool get _christmasLight => AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance && !AppAccessibility.highContrast(context);
+  Color get _accent => AppEventPalette.overlayAccent(context);
+  bool get _christmasDark => AppEventPalette.christmasDarkStyled;
+  Color get _controlColor => _christmasLight ? AppEventPalette.primary(context)
+      : (_christmasDark ? AppEventPalette.darkChristmasGreen
+          : AppEventPalette.isSeasonal ? _accent : LightButtonTone.second.fill(context, const Color(0xFFFF00CC)));
+  Color get _inputFill => _christmasLight || _christmasDark
+      ? _controlColor : AppEventPalette.festiveNeutral.withValues(alpha: 0.07);
+  Color get _inputOutline => LightButtonTone.darkActive || (AppAccessibility.highContrast(context) && !AppEventPalette.isSeasonal)
+      ? AppEventPalette.uiWhite
+      : _christmasDark ? AppEventPalette.christmasInsetBorder
+      : (_christmasLight ? AppEventPalette.festiveNeutral : AppEventPalette.neutralInk(Colors.white12));
+  Color get _inputText => _christmasDark ? AppEventPalette.christmasInsetForeground : AppEventPalette.lightPrimaryText;
+
+  String _categoryLabel(AppLocalizations l10n, BugReportCategory category) {
+    switch (category) {
+      case BugReportCategory.traduccion:
+        return l10n.bugReportCategoryTranslation;
+      case BugReportCategory.funcionamiento:
+        return l10n.bugReportCategoryFunctionality;
+      case BugReportCategory.otro:
+        return l10n.bugReportCategoryOther;
+    }
+  }
+
+  final TextEditingController _detailsController = TextEditingController();
+  BugReportCategory _category = BugReportCategory.funcionamiento;
+  bool _preparingReport = false;
+
+  bool get _hasDetails => _detailsController.text.trim().isNotEmpty;
+
+  @override
+  void initState() {
+    super.initState();
+    _detailsController.addListener(_onDetailsChanged);
+  }
+
+  void _onDetailsChanged() {
+    setState(() {});
+  }
+
+  @override
+  void dispose() {
+    _detailsController.removeListener(_onDetailsChanged);
+    _detailsController.dispose();
+    super.dispose();
+  }
+
+  Future<void> _submitReport() async {
+    if (_preparingReport) return;
+
+    AppAudioController.instance.playTick();
+    setState(() => _preparingReport = true);
+
+    try {
+      final extraDiagnostics = widget.diagnosticsBuilder?.call() ?? const <String, Object?>{};
+
+      await BugReportLogic.submitReport(
+        context: context,
+        category: _category,
+        additionalInfo: _detailsController.text,
+        extraDiagnostics: extraDiagnostics
+      );
+
+      if (!mounted) return;
+
+      final navigator = Navigator.of(context);
+      final messenger = ScaffoldMessenger.of(context);
+      setState(() => _preparingReport = false);
+      messenger.showSnackBar(SnackBar(content: Text(context.l10n.bugReportSent)));
+      navigator.pop();
+    } catch (_) {
+      if (!mounted) return;
+
+      try {
+        final extraDiagnostics = widget.diagnosticsBuilder?.call() ?? const <String, Object?>{};
+
+        await BugReportLogic.copyReport(
+          context: context,
+          category: _category,
+          additionalInfo: _detailsController.text,
+          extraDiagnostics: extraDiagnostics
+        );
+
+        if (!mounted) return;
+        setState(() => _preparingReport = false);
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.l10n.bugReportSendFailedCopied)));
+      } catch (_) {
+        if (!mounted) return;
+        setState(() => _preparingReport = false);
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.l10n.bugReportSendFailed)));
+      }
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final size = MediaQuery.sizeOf(context);
+
+    return Material(
+      color: Colors.transparent,
+      child: SafeArea(
+        minimum: const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
+        child: Center(
+          child: ConstrainedBox(
+            constraints: BoxConstraints(
+              maxWidth: (LayoutMetrics.screenWidth(context) * 0.92 * LayoutMetrics.safety).clamp(0.0, 480.0).toDouble(),
+              maxHeight: size.height * 0.82 * LayoutMetrics.safety
+            ),
+            child: Container(
+              width: double.infinity,
+              decoration: gameOverlayDecoration(context),
+              clipBehavior: Clip.antiAlias,
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: <Widget>[
+                    _buildHeader(),
+                    const SizedBox(height: 18),
+                    _buildCategorySelector(),
+                    const SizedBox(height: 18),
+                    _buildDetailsField(),
+                    const SizedBox(height: 14),
+                    Text(
+                      context.l10n.bugReportDiagnosticsNote,
+                      style: TextStyle(
+                        color: AppAccessibility.readableText(context, _christmasDark ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.74)
+                            : AppEventPalette.lightTextColor(Colors.white).withValues(alpha: 0.52)),
+                        fontSize: LayoutMetrics.font(context, 11.5),
+                        height: 1.35
+                      )
+                    ),
+                    const SizedBox(height: 20),
+                    _buildActions()
+                  ]
+                )
+              )
+            )
+          )
+        )
+      )
+    );
+  }
+
+  Widget _buildHeader() {
+    return Row(
+      children: <Widget>[
+        Icon(Icons.bug_report_outlined, color: AppEventPalette.isSeasonal ? _accent : AppEventPalette.uiWhite, size: LayoutMetrics.icon(context, 22)),
+        const SizedBox(width: 10),
+        Expanded(
+          child: Semantics(header: true, child: Text(
+            context.l10n.bugReportTitle,
+            style: TextStyle(
+              color: AppEventPalette.isSeasonal ? _accent : AppEventPalette.lightTextColor(Colors.white),
+              fontSize: LayoutMetrics.font(context, 20),
+              fontWeight: FontWeight.w700
+            )
+          ))
+        ),
+        IconButton(
+          onPressed: _preparingReport ? null : () {
+            AppAudioController.instance.playTick();
+            Navigator.of(context).pop();
+          },
+          tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
+          icon: Icon(Icons.close, color: AppEventPalette.isSeasonal ? _accent
+            : AppEventPalette.neutralInk(Colors.white70), size: LayoutMetrics.icon(context, 24)),
+          splashRadius: 20, constraints: AppAccessibility.tapTarget
+        )
+      ]
+    );
+  }
+
+  Widget _buildCategorySelector() {
+    return compatibleDropdownField<BugReportCategory>(
+      value: _category,
+      dropdownColor: _christmasLight || _christmasDark ? _controlColor
+          : (AppEventPalette.isSeasonal ? AppEventPalette.overlayBackground(context)
+              : (LightButtonTone.darkActive || AppAccessibility.highContrast(context) ? Colors.black
+                : AppEventPalette.normalTone(const Color(0xFF330033), 0.40))),
+      iconEnabledColor: _christmasDark ? _inputText : AppAccessibility.readableText(context, AppEventPalette.festiveNeutral.withAlpha(178)),
+      style: TextStyle(
+        color: _inputText,
+        fontSize: LayoutMetrics.font(context, 15)
+      ),
+      decoration: InputDecoration(
+        labelText: context.l10n.bugReportTypeLabel,
+        filled: true,
+        fillColor: _inputFill,
+        contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+        enabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(13),
+          borderSide: BorderSide(color: _inputOutline)
+        ),
+        focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(13),
+          borderSide: BorderSide(color: _christmasDark ? _inputOutline : _accent, width: 1.2))
+      ),
+      items: BugReportCategory.values.map((category) {
+        return DropdownMenuItem<BugReportCategory>(value: category, child: Text(_categoryLabel(context.l10n, category)));
+      }).toList(growable: false),
+      onChanged: _preparingReport ? null : (category) {
+        if (category == null) return;
+        AppAudioController.instance.playTick();
+        setState(() => _category = category);
+      }
+    );
+  }
+
+  Widget _buildDetailsField() {
+    return TextField(
+      controller: _detailsController,
+      enabled: !_preparingReport,
+      minLines: 4,
+      maxLines: 7,
+      maxLength: 1000,
+      style: TextStyle(
+        color: _inputText,
+        fontSize: LayoutMetrics.font(context, 15)
+      ),
+      cursorColor: _christmasDark ? _inputText : _accent,
+      decoration: InputDecoration(
+        labelText: context.l10n.bugReportAdditionalInfoLabel,
+        hintText: context.l10n.bugReportAdditionalInfoHint,
+        hintStyle: TextStyle(color: AppAccessibility.readableText(context,
+          _christmasDark ? _inputText.withValues(alpha: 0.78) : AppEventPalette.textOnInset(Colors.white38))),
+        counterStyle: TextStyle(color: AppAccessibility.readableText(context,
+          _christmasDark ? _inputText.withValues(alpha: 0.78) : AppEventPalette.lightTextColor(Colors.white38))),
+        filled: true,
+        fillColor: _inputFill,
+        contentPadding: const EdgeInsets.all(14),
+        enabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(13),
+          borderSide: BorderSide(color: _inputOutline)
+        ),
+        focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(13),
+          borderSide: BorderSide(color: _christmasDark ? _inputOutline : _accent, width: 1.2))
+      )
+    );
+  }
+
+  Widget _buildActions() {
+    return SizedBox(
+      width: double.infinity,
+      child: ElevatedButton.icon(
+        onPressed: _preparingReport || !_hasDetails ? null : _submitReport,
+        style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+          backgroundColor: _controlColor,
+          foregroundColor: _christmasDark ? _inputText
+            : (_christmasLight ? AppEventPalette.lightPrimaryText : (AppEventPalette.isSeasonal ? Colors.black : Colors.white)),
+          disabledBackgroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledFill
+            : _christmasDark ? AppEventPalette.christmasDisabledGreen
+              : _controlColor.withValues(alpha: _christmasLight ? 0.7 : 0.35),
+          disabledForegroundColor: AppEventPalette.isHalloween ? AppEventPalette.halloweenDisabledText
+            : _christmasDark ? AppEventPalette.christmasDisabledOnGreen
+              : (_christmasLight ? AppEventPalette.onBlueText(AppEventPalette.festiveNeutral.withValues(alpha: 0.70))
+                  : AppAccessibility.highContrast(context) ? AppEventPalette.uiWhite : null),
+          minimumSize: const Size(48, 48), padding: const EdgeInsets.symmetric(vertical: 13),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(13),
+            side: _christmasDark ? BorderSide(color: _preparingReport || !_hasDetails
+                  ? AppEventPalette.christmasDisabledGreenBorder : _inputOutline) : BorderSide.none),
+          elevation: 0
+        )),
+        icon: _preparingReport
+            ? SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2,
+              color: _christmasDark ? _inputText : AppEventPalette.festiveNeutral))
+            : Icon(Icons.send_outlined, size: LayoutMetrics.icon(context, 18)),
+        label: Text(_preparingReport ? context.l10n.bugReportSending : context.l10n.bugReportSend)
+      )
+    );
+  }
+}

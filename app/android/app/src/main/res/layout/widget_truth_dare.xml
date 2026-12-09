@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:weightSum="5"
+    android:background="@android:color/transparent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3"
+        android:background="@drawable/widget_surface_outline"
+        android:clipToOutline="true">
+
+        <ImageView
+            android:id="@+id/widget_custom_background"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/widget_custom_background"
+            android:scaleType="fitXY"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="6dp"
+            android:id="@+id/widget_surface"
+            android:background="@drawable/widget_outer_background">
+    
+            <TextView
+                android:id="@+id/widget_truth_button"
+                android:soundEffectsEnabled="false"
+                android:hapticFeedbackEnabled="false"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:gravity="center"
+                android:text="❓"
+                android:textSize="24sp"
+                android:textColor="#FFFFFFFF"
+                android:includeFontPadding="false"
+                android:background="@drawable/widget_button_truth" />
+    
+            <ListView
+                android:id="@+id/widget_truth_dare_list"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:divider="@null"
+                android:dividerHeight="0dp"
+                android:scrollbars="vertical"
+                android:fadeScrollbars="true"
+                android:overScrollMode="never"
+                android:listSelector="@android:color/transparent"
+                android:cacheColorHint="@android:color/transparent"
+                android:clipToPadding="false"
+                android:background="@drawable/widget_content_background" />
+    
+            <TextView
+                android:id="@+id/widget_dare_button"
+                android:soundEffectsEnabled="false"
+                android:hapticFeedbackEnabled="false"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:gravity="center"
+                android:text="⚡"
+                android:textSize="24sp"
+                android:textColor="#FFFFFFFF"
+                android:includeFontPadding="false"
+                android:background="@drawable/widget_button_dare" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>

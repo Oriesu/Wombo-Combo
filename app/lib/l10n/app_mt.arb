@@ -1,0 +1,604 @@
+{
+  "@@locale": "mt",
+  "achievementDescription_christmas_list_switch": "Matul il-Milied, ċaqlaq plejer bejn il-listi ta' tfal bravi u mqarrbin ta' Father Christmas.",
+  "achievementDescription_countdown_100": "Skopri 100 frażi tal-għadd lura.",
+  "achievementDescription_countdown_300": "Skopri 300 frażi tal-għadd lura.",
+  "achievementDescription_countdown_all": "Skopri l-frażijiet kollha tal-għadd lura.",
+  "achievementDescription_daredevil_100": "Skopri 100 dares.",
+  "achievementDescription_daredevil_all": "Skopri kull dare.",
+  "achievementDescription_easter_eggs": "Sib is-seba' bajdiet tal-Għid moħbija.",
+  "achievementDescription_filthy_rich": "Żomm 1,000 punt fl-istess ħin.",
+  "achievementDescription_generic_321_played": "Ilgħab 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Esplora l-modi kollha tal-logħob.",
+  "achievementDescription_generic_impostor_played": "Ilgħab Impostur darba.",
+  "achievementDescription_generic_most_likely_played": "Ilgħab L-Aktar Probabbli.",
+  "achievementDescription_generic_never_played": "Ilgħab Qatt ma...",
+  "achievementDescription_generic_teams_played": "Ilgħab l-Isfidi tat-Tim.",
+  "achievementDescription_generic_terrible_played": "Ilgħab Deċiżjonijiet Terribbli.",
+  "achievementDescription_generic_truth_dare_played": "Ilgħab Verità jew sfida.",
+  "achievementDescription_generic_versus_played": "Ilgħab Dwell darba.",
+  "achievementDescription_halloween_jokers": "Skopri l-erba' jokers ta' Halloween miż-żewġ pakketti tal-karti.",
+  "achievementDescription_horse_race_four_suits": "Irbaħ b'kull waħda mill-erba' ilbiesi.",
+  "achievementDescription_horse_race_played": "Ibda tiġrija taż-żwiemel.",
+  "achievementDescription_impostor_100": "Skopri 100 kelma differenti tal-plejers ċivili f'Impostur.",
+  "achievementDescription_impostor_all": "Skopri l-kliem kollu tal-plejers ċivili f'Impostur.",
+  "achievementDescription_impostor_role_master": "F’Impostor, irbaħ bħala ċivili, impostur u infiltrat bl-istess plejer.",
+  "achievementDescription_minigame_explorer": "Ilgħab it-13-il minilogħba kollha mill-gallerija tal-minilogħob.",
+  "achievementDescription_most_likely_legend": "Skopri kull pront l-Aktar Probabbli.",
+  "achievementDescription_never_100": "Skopri 100 Qatt Qatt Qatt iqajjem.",
+  "achievementDescription_never_300": "Skopri 300 Qatt Qatt Qatt iqajjem.",
+  "achievementDescription_never_500": "Skopri 500 Qatt Qatt Qatt iqajjem.",
+  "achievementDescription_never_all": "Skopri kull fil-pront Qatt Qatt.",
+  "achievementDescription_roulette_master_of_gambling": "Irbaħ bet roulette fuq żero.",
+  "achievementDescription_roulette_place_your_bets": "Play roulette darba.",
+  "achievementDescription_team_challenge_champion": "Skopri kull sfida tat-tim.",
+  "achievementDescription_terrible_decisions_expert": "Skopri kull deċiżjoni terribbli.",
+  "achievementDescription_truth_seeker": "Skopri kull verità.",
+  "achievementDescription_wombo_combo_bottoms_up": "Skopri kull pront tax-xorb.",
+  "achievementDescription_wombo_combo_champion": "Temm logħba Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Skopri kull mistoqsija geek.",
+  "achievementDescription_wombo_combo_rulebook": "Skopri kull regola.",
+  "achievementEasterEgg": "Bajda tal-Għid moħbija",
+  "achievementsCount": "{completed} ta' {total} jinfetaħ",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Ma setax jgħabbi l-progress.",
+  "achievementsLocked": "Imsakkar",
+  "achievementsPlayUnavailable": "Google Play Games mhux disponibbli. Tista' tara l-kisbiet tiegħek hawn.",
+  "achievementsRefreshProgress": "Aġġorna l-progress",
+  "achievementsTitle": "Kisbiet",
+  "achievementsUnlocked": "Jinfetaħ",
+  "achievementTitle_christmas_list_switch": "Milied: Minn lista għal oħra",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Bidu",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Espert",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Leġġenda",
+  "achievementTitle_daredevil_100": "Verità jew sfida: il-kuraġġuż",
+  "achievementTitle_daredevil_all": "Verità jew sfida: il-kuraġġuż II",
+  "achievementTitle_easter_eggs": "Għid: Kaċċatur tal-bajd",
+  "achievementTitle_filthy_rich": "Sinjur immens",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Inbeda Countdown",
+  "achievementTitle_generic_all_played": "Esploratur tal-logħob tal-festi",
+  "achievementTitle_generic_impostor_played": "Impostur: Taħt suspett",
+  "achievementTitle_generic_most_likely_played": "L-aktar Probabbli: L-Ewwel Agħżel",
+  "achievementTitle_generic_never_played": "Qatt Qatt: L-Ewwel Rawnd",
+  "achievementTitle_generic_teams_played": "Sfidi tat-Tim: Plejer tat-Tim",
+  "achievementTitle_generic_terrible_played": "Deċiżjonijiet Terribbli: Għażla Iebsa",
+  "achievementTitle_generic_truth_dare_played": "Verità jew sfida: imissek int",
+  "achievementTitle_generic_versus_played": "Dwell: L-ewwel sfida",
+  "achievementTitle_halloween_jokers": "L-erba' jokers tal-Apokalissi",
+  "achievementTitle_horse_race_four_suits": "Tiġrija taż-Żwiemel: Erba' Suits",
+  "achievementTitle_horse_race_played": "Tiġrija taż-Żwiemel: Linja tal-Bidu",
+  "achievementTitle_impostor_100": "Impostur: Mgħallem tal-qerq",
+  "achievementTitle_impostor_all": "Impostur: Leġġenda",
+  "achievementTitle_impostor_role_master": "Kaptan ta’ kull rwol",
+  "achievementTitle_minigame_explorer": "Esploratur tal-minilogħob",
+  "achievementTitle_most_likely_legend": "Leġġenda L-aktar Probabbli",
+  "achievementTitle_never_100": "Qatt Qatt: Bidu",
+  "achievementTitle_never_300": "Qatt Qatt: Regolari",
+  "achievementTitle_never_500": "Qatt Qatt: Espert",
+  "achievementTitle_never_all": "Qatt Qatt: Leġġenda",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Master of Gambling",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Poġġi l-Imħatri Tiegħek",
+  "achievementTitle_team_challenge_champion": "Rebbieħ tal-isfidi tat-tim",
+  "achievementTitle_terrible_decisions_expert": "Espert tad-Deċiżjonijiet Terribbli",
+  "achievementTitle_truth_seeker": "Verità jew Dare: Ifittex il-Verità",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Qlien 'l fuq",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Champion",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Ktieb tar-Regoli",
+  "add": "Żid",
+  "addNamesHint": "Żid ismijiet",
+  "addNamesUnlockModes": "Żid plejers biex tiftaħ aktar modi, sfidi u mistoqsijiet",
+  "adultWarning": "Din l-app fiha temi għall-adulti u referenzi għall-alkoħol. Hija maħsuba għall-adulti biss",
+  "appearanceApply": "Applika",
+  "appearanceBlue": "Blu",
+  "appearanceButton": "Buttuna {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Modalità skura",
+  "appearanceEventInterface": "Interfaċċa tal-avvenimenti",
+  "appearanceGreen": "Aħdar",
+  "appearanceInvalidColor": "L-abjad u l-iswed mhumiex permessi.",
+  "appearanceLightColor": "Kulur tal-interfaċċa ċara",
+  "appearanceNormalOnly": "Japplika għall-interfaċċa normali; l-avvenimenti jżommu l-kuluri tagħhom.",
+  "appearanceRed": "Aħmar",
+  "appearanceTitle": "Dehra",
+  "appStartupFailed": "Ma setgħetx tibda Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Lura",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Imħatra fuq iż-żiemel li taħseb li se jirbaħ",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Tim blu",
+  "boardModeNormal": "Normali",
+  "boardModeWithAlcohol": "Bl-alkoħol",
+  "bugReportAdditionalInfoHint": "X'ġara? X'kont qed tistenna li jiġri?",
+  "bugReportAdditionalInfoLabel": "Informazzjoni addizzjonali",
+  "bugReportCategoryFunctionality": "Funzjonament",
+  "bugReportCategoryOther": "Ieħor",
+  "bugReportCategoryTranslation": "Traduzzjoni",
+  "bugReportDiagnosticsNote": "Id-data teknika tal-iskrin attwali tiġi inkluża awtomatikament. L-ismijiet tal-plejers ma jiġux inklużi.",
+  "bugReportSend": "Ibgħat rapport",
+  "bugReportSendFailed": "Ma setax jintbagħat ir-rapport",
+  "bugReportSendFailedCopied": "Ma setax jintbagħat. Ir-rapport ġie kkupjat fil-clipboard.",
+  "bugReportSending": "Qed jintbagħat…",
+  "bugReportSent": "Ir-rapport intbagħat b'suċċess",
+  "bugReportTitle": "Irrapporta żball",
+  "bugReportTypeLabel": "Tip ta' żball",
+  "cellChallengeTitle": "Sfida",
+  "cellGeekQuestionTitle": "Mistoqsija geek",
+  "cellLabel": "Kaxxa:",
+  "cellNumber": "Kaxxa {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Regola",
+  "changesSavedAutomatically": "Il-bidliet jiġu salvati awtomatikament",
+  "cheers": "Saħħa 🍻",
+  "choose": "Agħżel:",
+  "christmasGoodTeam": "Tfal bravi",
+  "christmasNaughtyTeam": "Tfal imqarbin",
+  "communistRoundContent": "RAWND KOMUNISTA ☭: jekk plejer wieħed irid jixrob, jixrob kulħadd",
+  "communistRoundTitle": "RAWND KOMUNISTA!",
+  "congratulations": "Prosit!",
+  "continueButton": "Kompli",
+  "currentPlayers": "Plejers attwali ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "SFIDA",
+  "deck": "Mazz",
+  "deckCards": "{count, plural, =0{0 karti} =1{1 karta} other{{count} karti}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Karti mormija",
+  "drawCard": "Iġbed karta",
+  "drinkActionTitle": "Ixrobha!",
+  "drinkForEachMissing": "Ixrob għal kull waħda li tonqos",
+  "drinkingRules": "Regoli tax-xorb",
+  "drinksHidalgos": "{count, plural, =1{IXROB TAZZA 1} other{IXROB {count} TAZZI}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{IXROB BELGĦA 1} other{IXROB {count} BELGĦAT}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ixrob!",
+  "duplicateName": "Dan l-isem diġà jeżisti",
+  "empty": "Vojt",
+  "enterName": "Jekk jogħġbok daħħal isem",
+  "everyoneDrinks": "Kulħadd jixrob!",
+  "everyoneFinishesDrink": "Kulħadd jispiċċa x-xarba tiegħu!",
+  "everyoneWins": "Kulħadd jirbaħ!",
+  "firstPlayer": "L-ewwel plejer",
+  "fortuneWheel": "Rota tax-xorti",
+  "frikiQuestionPenalty": "Min jeħel jew jirrepeti jispiċċa t-tazza.",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Żball: Bord mhux konfigurat",
+  "gameDrinkRoulette": "Rulette tax-xorb",
+  "gameHorseRace": "Tiġrija taż-żwiemel",
+  "gameImpostor": "Impostor",
+  "gameMostLikely": "Min hu l-aktar probabbli li...?",
+  "gameTerribleDecisions": "Deċiżjonijiet terribbli",
+  "gameTruthDare": "Verità jew sfida",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Qatt ma...",
+  "hidalgoCount": "{count, plural, =1{tazza 1} other{{count} tazzi}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Iftaħ l-app darba biex tattiva l-widget",
+  "horseRaceProgressA11y": "{suit}: stadju {position} minn {total}",
+  "impostorTextAllImpostorsFound": "L-imposturi kollha nstabu!",
+  "impostorTextAtLeastThree": "Mill-inqas 3 plejers huma meħtieġa.",
+  "impostorTextBeginDiscussion": "Ibda diskussjoni",
+  "impostorTextChooseElimination": "Agħżel lil min telimina. Ma tistax tivvota għalik innifsek.",
+  "impostorTextConfirmVote": "Ikkonferma l-vot",
+  "impostorTextDescribeWords": "Iddeskrivi l-kliem mingħajr ma tgħidhom direttament. Skopri min qed jippretendi.",
+  "impostorTextEliminatedPlayer": "Plejer eliminat",
+  "impostorTextEveryonesRoles": "Ir-rwoli ta’ kulħadd",
+  "impostorTextFinishRevealRoles": "Temm u żvela r-rwoli",
+  "impostorTextFirstToSpeak": "L-ewwel biex titkellem",
+  "impostorTextGameOver": "Il-logħba spiċċat",
+  "impostorTextHideCard": "Aħbi l-karta",
+  "impostorTextImpostor": "Impostor",
+  "impostorTextImpostorCard": "Inti l-impostur. Tikxifx lilek innifsek!",
+  "impostorTextImpostorCounter": "Imposturi (l-ebda kelma)",
+  "impostorTextImpostorsWin": "Impostors huma ugwali jew akbar mill-plejers li fadal.",
+  "impostorTextKeyWords": "Kliem ewlieni",
+  "impostorTextKeyWordsInfo": "Massimu kelma prinċipali waħda għal kull żewġ ċivili regolari (sa tlieta). Il-kliem jitqassam: kull plejer jirċievi karta waħda biss.",
+  "impostorTextManualVotingInfo": "Iddeċiedu kif tivvotaw infuskom. L-app mhux se tiġbor dawk il-voti.",
+  "impostorTextMultipleRounds": "rawnds ta' votazzjoni multipli",
+  "impostorTextMultipleRoundsInfo": "Irrepeti sakemm jinstabu l-imposturi kollha jew ikunu ugwali għan-numru ta' plejers oħra li fadal.",
+  "impostorTextNewGame": "Logħba ġdida",
+  "impostorTextNextPlayer": "Plejer li jmiss",
+  "impostorTextNextRound": "Ir-rawnd li jmiss",
+  "impostorTextPassTo": "Għaddi għal",
+  "impostorTextPassVoter": "Għaddi l-apparat lill-votant. Ħadd ieħor m'għandu jara l-għażla.",
+  "impostorTextPlayerCount": "{count} plejers",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Regolari",
+  "impostorTextRevealCard": "Ikxef karta",
+  "impostorTextRoleLimits": "Impostors: strettament inqas minn nofs. Imposturi u moħbi flimkien: l-iktar nofs il-plejers.",
+  "impostorTextRoleValue": "Rwol: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Round {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Il-karta sigrieta tiegħek",
+  "impostorTextSecretVoting": "Votazzjoni sigrieta",
+  "impostorTextSecretVotingInfo": "Kull plejer jivvota privatament.",
+  "impostorTextSeeFinalResult": "Ara r-riżultat finali",
+  "impostorTextSetUpGame": "Twaqqaf logħba",
+  "impostorTextShowCandidates": "Uri kandidati",
+  "impostorTextStartError": "Ma setgħetx tibda l-logħba. Iċċekkja l-konfigurazzjoni.",
+  "impostorTextStartGame": "Ibda logħba",
+  "impostorTextStartSecretVoting": "Ibda l-votazzjoni sigrieta",
+  "impostorTextTimeToGiveClues": "Żmien li tagħti ħjiel!",
+  "impostorTextUndercover": "Moħbi",
+  "impostorTextUndercoverCounter": "Moħbi (kelma simili)",
+  "impostorTextUndercoverInfo": "Il-plejer moħbi jara kelma differenti u ma jafx ir-rwol tiegħu.",
+  "impostorTextVoteAgain": "Ivvota mill-ġdid",
+  "impostorTextVotesCount": "{count} voti",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Il-votazzjoni hija kompluta.",
+  "impostorTextVotingResults": "Riżultati tal-votazzjoni",
+  "impostorTextVotingTie": "Tie: ħadd ma jiġi eliminat.",
+  "lastPlayer": "L-aħħar plejer",
+  "losingTeamDrinks": "It-tim li jitlef jixrob",
+  "managePlayers": "Immaniġġja l-plejers",
+  "managePlayersButton": "Immaniġġja l-plejers",
+  "manageTeam": "Immaniġġja t-tim",
+  "mostLikelyUpper": "MIN HU L-AKTAR PROBABBLI LI...?",
+  "myBets": "L-imħatri tiegħi:",
+  "nameTooLong": "L-isem ma jistax ikun itwal minn 15-il karattru",
+  "next": "Li jmiss",
+  "nextChallenge": "Sfida li jmiss",
+  "nextPlayer": "Plejer li jmiss",
+  "noBetsYet": "Għad m’hemmx imħatri",
+  "noChanges": "EBDA BIDLA",
+  "placeYourBets": "Agħmlu l-imħatri tagħkom!",
+  "playAgain": "Erġa’ ilgħab",
+  "playerNameHint": "Isem il-plejer",
+  "playersLabel": "Plejers:",
+  "playersReady": "{count, plural, =1{Plejer 1 lest} other{{count} plejers lesti}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} rebaħ il-logħba",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Kulħadd iwieġeb, il-minoranza tixrob",
+  "preferenceTitle": "Xi tippreferi?",
+  "previous": "Ta’ qabel",
+  "privacyOptionsTooltip": "Għażliet ta' privatezza",
+  "raceAboutToStart": "It-tiġrija waslet biex tibda!",
+  "redTeam": "Tim aħmar",
+  "rewardShop_balance": "Bilanċ",
+  "rewardShop_billiards": "Boċċa tal-biljard",
+  "rewardShop_bowling": "Pin tal-bowling",
+  "rewardShop_bunny": "Fenek tal-Għid",
+  "rewardShop_buy": "Ixtri",
+  "rewardShop_can": "Bott ta’ xarba bil-gass",
+  "rewardShop_controller": "Kontrollur tal-logħob",
+  "rewardShop_dart": "Dart",
+  "rewardShop_disco": "Boċċa tad-diskoteka",
+  "rewardShop_fortuneWheel": "Rota tax-xorti",
+  "rewardShop_gift": "Santa Klaws",
+  "rewardShop_glass": "Tazza vojta",
+  "rewardShop_heel": "Żarbuna bit-takkuna għolja",
+  "rewardShop_horse": "Żiemel",
+  "rewardShop_ice": "Kubu tas-silġ",
+  "rewardShop_images": "Ikoni tal-plejers",
+  "rewardShop_impostor": "Impostur",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Għaqqad il-plejers",
+  "rewardShop_manualIcons": "Agħżel l-ikoni tal-plejers",
+  "rewardShop_nextRefresh": "Jiġġedded fi żmien {time}",
+  "rewardShop_phone": "Telefon",
+  "rewardShop_pumpkin": "Qargħa ħamra",
+  "rewardShop_soda": "Flixkun ta’ xarba bil-gass",
+  "rewardShop_title": "Ħanut tal-premjijiet",
+  "rouletteBlack": "Iswed",
+  "rouletteBlackUpper": "ISWED",
+  "rouletteColorResult": "Kulur: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kolonna 1",
+  "rouletteColumnThree": "Kolonna 3",
+  "rouletteColumnTwo": "Kolonna 2",
+  "rouletteEven": "Pari",
+  "rouletteEvenUpper": "PARI",
+  "rouletteFirstDozen": "L-ewwel tużżana",
+  "rouletteGreen": "Aħdar",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Fard",
+  "rouletteOddUpper": "FARD",
+  "roulettePayoutTwoToOne": "2 għal 1",
+  "rouletteRed": "Aħmar",
+  "rouletteRedUpper": "AĦMAR",
+  "rouletteResult": "Riżultat tar-roulette",
+  "rouletteSecondDozen": "It-tieni tużżana",
+  "rouletteThirdDozen": "It-tielet tużżana",
+  "secondsRemaining": "sekondi fadal",
+  "selectedPlayerDrinks": "Il-plejer magħżul jixrob",
+  "sipCount": "{count, plural, =1{belgħa 1} other{{count} belgħat}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Aqbeż it-tajmer",
+  "spinRoulette": "Dawwar ir-roulette",
+  "startRace": "Ibda t-tiġrija",
+  "startTimer": "Ibda t-tajmer",
+  "suitBastos": "Bsaten",
+  "suitCopas": "Tazzi",
+  "suitEspadas": "Xwabel",
+  "suitOros": "Muniti",
+  "supportLicenses": "Dwar Wombo Combo",
+  "supportOnlineProjects": "Tista’ tgħinni nżomm il-proġetti tiegħi online!",
+  "supportOpenLinkFailed": "Ma setgħetx tiftaħ il-link.",
+  "supportOtherProjects": "Proġetti oħra",
+  "supportProjectTooltip": "Appoġġa l-proġett",
+  "tapAnywhereToContinue": "Mess kullimkien biex tkompli",
+  "tapDiceToRoll": "Mess id-dadu\nbiex titfgħu",
+  "tapToSkip": "Mess biex taqbeż",
+  "teams": "Timijiet",
+  "thanksForPlaying": "Grazzi talli lgħabtu Wombo Combo!",
+  "thoseWhoDidDrink": "Dawk li għamluha jew li saritilhom jixorbu! 🍻",
+  "timeUp": "Il-ħin spiċċa!",
+  "truthTitle": "Verità",
+  "truthUpper": "VERITÀ",
+  "turnOf": "Imiss lil:",
+  "versusTextArmWrestle": "Arm wrestling",
+  "versusTextArmWrestleInfo": "Poġġi l-minkbejn tiegħek fuq mejda stabbli, agħfas l-idejn u ipprova tbaxxi l-idejn tal-plejer l-ieħor. Waqqaf immedjatament jekk tweġġa'.",
+  "versusTextBetPrompt": "Min taħseb li se jirbaħ? Poġġi l-imħatri tiegħek!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Ħu karta",
+  "versusTextBlackjackInfo": "Kull plejer jirċievi żewġ karti. Tista' tieħu aktar karti jew tieqaf. Jirbaħ l-ogħla total li ma jaqbiżx 21.",
+  "versusTextBlackjackStand": "Ieqaf",
+  "versusTextBoardMatch": "---- u ---- jikkompetu kontra xulxin f’****",
+  "versusTextCard": "Card",
+  "versusTextCardMatch": "Karti li jaqblu",
+  "versusTextCardMatchCorrect": "Ikkoreġi! +1",
+  "versusTextCardMatchFalse": "Ħażin! -1",
+  "versusTextCardMatchInfo": "Ara ż-żewġ karti għal 20 sekonda. Meta t-tnejn juru l-istess valur, tektek il-buttuna tiegħek qabel il-plejer l-ieħor. L-ewwel vit korretta jaqla' punt 1; it-tapping meta l-valuri jvarjaw jiswa punt 1. L-ogħla punteġġ jirbaħ.",
+  "versusTextCardMatchRound": "Par",
+  "versusTextCardMatchTap": "TQABBA!",
+  "versusTextCardRank": "rank",
+  "versusTextCell": "Pjazza",
+  "versusTextClockPass": "Għaddi t-telefon lil",
+  "versusTextClockRunning": "Il-ħin huwa moħbi. Waqqaf kemm jista 'jkun qrib ħames sekondi.",
+  "versusTextClockStart": "Ibda l-arloġġ",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Mira: 5.000 s",
+  "versusTextClose": "Agħlaq",
+  "versusTextClover": "silla",
+  "versusTextCoin": "munita",
+  "versusTextCrown": "kuruna",
+  "versusTextDanceDuel": "Battalja taż-żfin",
+  "versusTextDanceDuelInfo": "It-tnejn jiżfnu għal 20 sekonda fuq kanzunetta jew ritmu magħżul mill-grupp. Kulħadd jagħżel ir-rebbieħ.",
+  "versusTextDiamond": "djamant",
+  "versusTextDiceDuel": "Dwell tad-dadi",
+  "versusTextDiceDuelInfo": "Kull plejer jitfa' dadi wieħed. L-ogħla numru jirbaħ; jekk ikunu ndaqs, ikun hemm parità.",
+  "versusTextDiceRoll": "Itfa' d-dadi",
+  "versusTextDraw": "Iġbed!",
+  "versusTextEmptyCell": "vojta",
+  "versusTextFaceDown": "wiċċ' l isfel",
+  "versusTextFashionShow": "Catwalk duel",
+  "versusTextFashionShowInfo": "Ħu dawran mixi l-aktar runway oriġinali tiegħek. Kull wieħed għandek sa 20 sekonda. Il-grupp jivvota għall-aħjar catwalk.",
+  "versusTextFlexibilityDuel": "Duel ta' flessibilità",
+  "versusTextFlexibilityDuelInfo": "Stand b'irkopptejn dritti u ipprova tmiss saqajk. Jirbaħ il-plejer li jasal aktar ’il bogħod mingħajr ma jgħawweġ irkopptejh. Tisforzax il-medda.",
+  "versusTextFloorRaceDuel": "Tiġrija fl-art",
+  "versusTextFloorRaceDuelInfo": "Fuq art ċara u sigura, it-tnejn jimteddu b'riġlejn flimkien u dirgħajn maġenb il-ġisem. Tiġrija lejn linja finali miftiehma fil-qrib mingħajr wieqfa. Waqqaf jekk tkun skomda.",
+  "versusTextHeart": "qalb",
+  "versusTextHigher": "Ogħla",
+  "versusTextHigherContinue": "Karta li jmiss",
+  "versusTextHigherCorrect": "Ikkoreġi!",
+  "versusTextHigherLower": "Ogħla jew aktar baxxa",
+  "versusTextHigherLowerInfo": "Ħu dawran mat-telefon. Kull plejer ibassar jekk il-karta li jmiss se tkun ogħla jew aktar baxxa, ħames darbiet. Ace huwa l-ogħla; l-aktar previżjonijiet korretti jirbaħ.",
+  "versusTextHigherPass": "Għaddi t-telefon lil",
+  "versusTextHigherProgress": "Tbassir",
+  "versusTextHigherReady": "Uri l-karta tiegħi",
+  "versusTextHigherWrong": "Mhux pjuttost!",
+  "versusTextHighFive": "Dwel rifless",
+  "versusTextHighFiveInfo": "Żomm idejk. Ipprova tektek l-idejn tal-plejer l-ieħor qabel ma jiġbduha. Aqleb ir-rwoli wara kull tentattiv.",
+  "versusTextJokeDuel": "Dwell taċ-ċajta ħażina",
+  "versusTextJokeDuelInfo": "Jieħdu dawra tgħid ċajt iblah mingħajr tidħaq. L-ewwel plejer li jidħaq jitlef. Jekk la jidħak, il-grupp jagħżel l-aktar umoristiċi.",
+  "versusTextLightFalseStart": "Bidu falz",
+  "versusTextLightFinished": "Lest",
+  "versusTextLightNoReaction": "L-ebda reazzjoni",
+  "versusTextLightNow": "GO!",
+  "versusTextLightPress": "TAPPA!",
+  "versusTextLightWait": "STENNA",
+  "versusTextLower": "T'isfel",
+  "versusTextMatched": "imqabbla",
+  "versusTextMemory": "Memorja",
+  "versusTextMemoryInfo": "Sib pari li jaqblu. Taqbila tagħtik dawra oħra.",
+  "versusTextObjectFlirtDuel": "Oġġett charm duel",
+  "versusTextObjectFlirtDuelInfo": "Kull plejer jagħmel kumpliment kreattiv u jilgħab għal oġġett inanimat, bħal lampa jew kuxxin. Il-grupp jivvota għall-aktar prestazzjoni umoristiċi.",
+  "versusTextOddsEvens": "Odds jew evens",
+  "versusTextOddsEvensInfo": "Agħżel fard jew pari, imbagħad kull wieħed juri 0 sa 5 swaba fl-istess ħin. Żidhom biex issib ir-rebbieħ.",
+  "versusTextParanormalStoryDuel": "Stejjer paranormali",
+  "versusTextParanormalStoryDuelInfo": "Kull plejer jaqsam l-aktar istorja paranormali jew misterjuża tiegħu. Il-grupp jivvota għall-aktar storja impressjonanti.",
+  "versusTextPerfectTimer": "Istopwatch perfett",
+  "versusTextPerfectTimerInfo": "Kull plejer jipprova bil-moħbi jwaqqaf tajmer eżattament f'5.000 sekonda. Għaddi t-telefon bejn id-dawriet. L-eqreb jirbaħ.",
+  "versusTextPoker": "5-Card Draw Poker",
+  "versusTextPokerDraw": "Ikkonferma l-idejn",
+  "versusTextPokerIntro": "Kull plejer jieħu ħames karti u jista’ jissostitwixxi sa tlieta. L-aħjar idejn tirbaħ. Għaddi t-telefon bejn id-dawriet.",
+  "versusTextPokerPass": "Għaddi t-telefon lill-plejer imsemmi. Huma biss għandhom jikxfu idejhom.",
+  "versusTextPokerReveal": "Ikxef il-karti tiegħi",
+  "versusTextPokerSelection": "Agħżel sa tliet karti biex tissostitwixxi, jew żomm il-ħamsa kollha.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Ritratt Pong. Żerżaq il-qadfa ta 'fuq jew ta' isfel orizzontalment.",
+  "versusTextPongInfo": "Kull plejer jikkontrolla l-qadfa fit-tarf tagħhom tat-telefon. L-ewwel għal 3 punti jirbaħ.",
+  "versusTextPrecision": "Preċiżjoni",
+  "versusTextPrecisionAttempt": "Tentattiv",
+  "versusTextPrecisionInfo": "Iż-żewġ plejers iwaqqfu l-markatur li jiċċaqlaq tagħhom stess kemm jista’ jkun qrib iċ-ċentru. Għandek 3 tentattivi kull wieħed u 15-il sekonda b'kollox. Kull tentattiv jaqla’ sa 100 punt; l-ogħla rebħiet totali.",
+  "versusTextPrecisionLast": "L-aħħar tentattiv",
+  "versusTextPrecisionPoints": "punti",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionTarget": "Waqqaf il-markatur li jiċċaqlaq fiċ-ċentru",
+  "versusTextPushUpDuel": "Duel push-up",
+  "versusTextPushUpDuelInfo": "It-tnejn jagħmlu kemm jista' jkun push-ups kontrollati f'20 sekonda. Għadd biss ripetizzjonijiet kompluti kif suppost; in-numru ogħla jirbaħ. Waqqaf jekk tħoss uġigħ.",
+  "versusTextRockPaper": "Blat, karta, imqass",
+  "versusTextRockPaperInfo": "Fuq tlieta, it-tnejn juru blat, karta jew imqass. L-aħjar minn tliet rebħiet.",
+  "versusTextSpade": "spade",
+  "versusTextSquatDuel": "Squat duel",
+  "versusTextSquatDuelInfo": "It-tnejn jagħmlu kemm jista’ jkun squats ikkontrollati f’20 sekonda. Għadd biss squats kompluti kif suppost; in-numru ogħla jirbaħ. Waqqaf jekk tħoss uġigħ.",
+  "versusTextStaring": "Konkors ta' tluq",
+  "versusTextStaringInfo": "Ħares lil xulxin fl-għajnejn. L-ewwel li jteptep jew jidħaq jitlef.",
+  "versusTextStart": "Ibda",
+  "versusTextTap": "TAPPA!",
+  "versusTextTapRace": "Tektek sprint",
+  "versusTextTapRaceInfo": "Iż-żewġ plejers jisfruttaw il-buttuna tagħhom stess malajr kemm jista 'jkun għal 10 sekondi. L-ogħla punteġġ jirbaħ.",
+  "versusTextThumbWar": "Gwerra Thumb",
+  "versusTextThumbWarInfo": "Issakkar l-idejn u ipprova tpinġi l-kbir tal-plejer l-ieħor għal tliet sekondi.",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextTicTacToeInfo": "Ħu dawran. Agħmel linja ta 'tlieta biex tirbaħ.",
+  "versusTextTrafficLight": "Dawl tat-traffiku",
+  "versusTextTrafficLightInfo": "Stenna għall-aħdar, imbagħad tektek il-buttuna tiegħek. Vit filwaqt li aħmar huwa bidu falz u jitlef. L-aktar reazzjoni mgħaġġla tirbaħ.",
+  "versusTextTurn": "Dawwar:",
+  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuelInfo": "Iż-żewġ plejers iwettqu żfin qasir ta’ twerk. Il-grupp jivvota għall-aktar prestazzjoni oriġinali; li tgħaqqad hija fakultattiva.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Imfittex",
+  "versusTextWantedFind": "Sib",
+  "versusTextWantedInfo": "Sib it-3 ikoni li jaqblu fost 35 immaġini li jiċċaqalqu fil-qasam tiegħek. L-ewwel biex issib it-3 rebħiet kollha. Wara 20 sekonda, l-ogħla punteġġ jirbaħ; punteġġi ndaqs huma draw.",
+  "versusTextWins": "jirbaħ!",
+  "volumeTooltip": "Volum",
+  "wait": "Stenna...",
+  "webLoadGamesFailed": "Ma setgħetx tagħbija logħob. Iċċekkja l-konnessjoni tiegħek.",
+  "whatDoYouPreferUpper": "XI TIPPREĊEDI?",
+  "winsHidalgosToDistribute": "{count, plural, =1{TIRBAĦ TAZZA 1 BIEX TAGĦTIHA} other{TIRBAĦ {count} TAZZI BIEX TAGĦTIHOM}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{TIRBAĦ BELGĦA 1 BIEX TAGĦTIHA} other{TIRBAĦ {count} BELGĦAT BIEX TAGĦTIHOM}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "QATT MA..."
+}

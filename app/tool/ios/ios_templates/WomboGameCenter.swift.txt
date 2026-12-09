@@ -1,0 +1,377 @@
+private final class WomboGameCenterBridge: NSObject, GKGameCenterControllerDelegate {
+    private let channel: FlutterMethodChannel
+    private var authenticationStarted = false
+    private var authenticationPending = false
+    private var sessionWaiters: [FlutterResult] = []
+    private var pendingAuthentication: UIViewController?
+    private var cloudRunning = false
+    private var artworkOwner: String?
+    private var artworkDescriptions: [String: GKAchievementDescription] = [:]
+    private var artworkLoadedAt: Date?
+    private var artworkRequests: [(String, Bool, FlutterResult)] = []
+    private var artworkLoadID: UUID?
+    private let cloudPrefix = "wc-progress-v1-"
+    private var cloudEnabled: Bool {
+        enabled && Bundle.main.object(forInfoDictionaryKey: "WomboCloudSaveEnabled") as? Bool == true
+    }
+
+    private var enabled: Bool {
+        Bundle.main.object(forInfoDictionaryKey: "WomboGameCenterEnabled") as? Bool == true
+    }
+
+    init(messenger: FlutterBinaryMessenger) {
+        channel = FlutterMethodChannel(
+            name: "com.javiersanchez.wombo_combo/play_games",
+            binaryMessenger: messenger
+        )
+        super.init()
+        channel.setMethodCallHandler { [weak self] call, result in
+            guard let self else {
+                result(FlutterError(code: "bridge_unavailable", message: nil, details: nil))
+                return
+            }
+            self.handle(call, result: result)
+        }
+    }
+
+    private func presenter() -> UIViewController? {
+        let root = UIApplication.shared.connectedScenes
+            .compactMap { $0 as? UIWindowScene }
+            .filter { $0.activationState == .foregroundActive }
+            .flatMap { $0.windows }
+            .first { $0.isKeyWindow }?.rootViewController
+        var top = root
+        while let presented = top?.presentedViewController { top = presented }
+        return top
+    }
+
+    private func presentPendingAuthentication() {
+        guard let controller = pendingAuthentication, let host = presenter(), host !== controller else { return }
+        guard !host.isBeingDismissed, !host.isBeingPresented else { return }
+        pendingAuthentication = nil
+        host.present(controller, animated: true)
+    }
+
+    func authenticateIfNeeded() {
+        guard enabled else { return }
+        if !authenticationStarted {
+            authenticationStarted = true
+            authenticationPending = true
+            GKLocalPlayer.local.authenticateHandler = { [weak self] controller, error in
+                DispatchQueue.main.async {
+                    guard let self else { return }
+                    self.pendingAuthentication = controller
+                    self.presentPendingAuthentication()
+                    let player = GKLocalPlayer.local
+                    if controller != nil && !player.isAuthenticated { self.authenticationPending = true }
+                    if player.isAuthenticated || controller == nil {
+                        self.authenticationPending = false
+                        let waiters = self.sessionWaiters
+                        self.sessionWaiters.removeAll()
+                        if let error { NSLog("[WCProgress] Game Center authentication error %d", (error as NSError).code) }
+                        for waiter in waiters {
+                            if player.isAuthenticated {
+                                waiter(["authenticated": true, "playerId": player.gamePlayerID])
+                            } else if let error {
+                                waiter(FlutterError(code: "game_center_auth_failed", message: String((error as NSError).code), details: nil))
+                            } else {
+                                waiter(["authenticated": false])
+                            }
+                        }
+                    }
+                    self.channel.invokeMethod("authenticationChanged", arguments: nil)
+                }
+            }
+        }
+        presentPendingAuthentication()
+    }
+
+    private func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
+        let player = GKLocalPlayer.local
+        switch call.method {
+        case "isAuthenticated", "signIn":
+            authenticateIfNeeded()
+            result(enabled && player.isAuthenticated)
+        case "getSession":
+            authenticateIfNeeded()
+            guard enabled else { result(["authenticated": false]); return }
+            if player.isAuthenticated {
+                result(["authenticated": true, "playerId": player.gamePlayerID])
+            } else if authenticationPending {
+                let interactive = (call.arguments as? [String: Any])?["interactive"] as? Bool == true
+                if interactive { sessionWaiters.append(result) }
+                else { result(nil) }
+            } else {
+                result(["authenticated": false])
+            }
+        case "showAchievements":
+            let owner = (call.arguments as? [String: Any])?["playerId"] as? String
+            guard enabled, player.isAuthenticated, owner == player.gamePlayerID, let host = presenter() else {
+                result(false)
+                return
+            }
+            let controller = GKGameCenterViewController(state: .achievements)
+            controller.gameCenterDelegate = self
+            host.present(controller, animated: true)
+            result(true)
+        case "loadAchievements":
+            guard enabled, player.isAuthenticated else {
+                result(["authenticated": false])
+                return
+            }
+            let playerID = player.gamePlayerID
+            GKAchievement.loadAchievements { achievements, error in
+                DispatchQueue.main.async {
+                    guard player.isAuthenticated, player.gamePlayerID == playerID else {
+                        result(FlutterError(code: "achievement_player_changed", message: nil, details: nil))
+                        return
+                    }
+                    guard error == nil, let achievements else {
+                        if let error { NSLog("[WCProgress] Game Center load error %d", (error as NSError).code) }
+                        result(["authenticated": true, "playerId": playerID])
+                        return
+                    }
+                    var percent: [String: Double] = [:]
+                    for item in achievements {
+                        percent[item.identifier] = max(percent[item.identifier] ?? 0, item.percentComplete)
+                    }
+                    NSLog("[WCProgress] Game Center achievements loaded %d", percent.count)
+                    result(["authenticated": true, "playerId": playerID, "percent": percent])
+                }
+            }
+        case "loadAchievementImage":
+          guard let args = call.arguments as? [String: Any], let key = args["key"] as? String,
+                args["unlocked"] as? Bool == true, args["playerId"] as? String == player.gamePlayerID else {
+            result(nil)
+            return
+          }
+          loadAchievementImage(key, unlocked: args["unlocked"] as? Bool == true, result: result)
+        case "loadCloudSaves":
+            loadCloudSaves(result: result)
+        case "saveCloudProgress":
+            saveCloudProgress(call.arguments, result: result)
+        case "syncAchievements":
+            guard enabled, player.isAuthenticated else {
+                result(["authenticated": false])
+                return
+            }
+            let arguments = call.arguments as? [String: Any]
+            if arguments?["playerId"] as? String != player.gamePlayerID {
+                result(["authenticated": false])
+                return
+            }
+            let values = arguments?["percent"] as? [String: NSNumber] ?? [:]
+            let playerID = player.gamePlayerID
+            let updates = values.compactMap { key, number -> GKAchievement? in
+                let value = number.doubleValue
+                guard value.isFinite, value > 0, value <= 100 else { return nil }
+                let item = GKAchievement(identifier: key)
+                item.percentComplete = value
+                item.showsCompletionBanner = true
+                return item
+            }
+            guard !updates.isEmpty else {
+                result(["authenticated": true])
+                return
+            }
+            GKAchievement.report(updates) { error in
+                DispatchQueue.main.async {
+                    guard player.isAuthenticated, player.gamePlayerID == playerID else {
+                        result(FlutterError(code: "achievement_player_changed", message: nil, details: nil))
+                        return
+                    }
+                    if let error { NSLog("[WCProgress] Game Center write error %d", (error as NSError).code) }
+                    result(["authenticated": true, "failedAchievementKeys": error == nil ? [] : updates.map { $0.identifier }])
+                }
+            }
+        default:
+            result(FlutterMethodNotImplemented)
+        }
+    }
+
+  private func loadAchievementImage(_ key: String, unlocked: Bool, result: @escaping FlutterResult) {
+    let player = GKLocalPlayer.local
+    guard unlocked, enabled, player.isAuthenticated else {
+      result(nil)
+      return
+    }
+    let owner = player.gamePlayerID
+    if artworkOwner != owner {
+      let previous = artworkRequests
+      artworkRequests.removeAll()
+      artworkOwner = owner
+      artworkDescriptions.removeAll()
+      artworkLoadedAt = nil
+      artworkLoadID = nil
+      for (_, _, callback) in previous { callback(nil) }
+    }
+    if let loaded = artworkLoadedAt, Date().timeIntervalSince(loaded) < 60 {
+      deliverArtwork(key, unlocked: unlocked, owner: owner, result: result)
+      return
+    }
+    artworkRequests.append((key, unlocked, result))
+    guard artworkLoadID == nil else { return }
+    let loadID = UUID()
+    artworkLoadID = loadID
+    func finish(_ descriptions: [GKAchievementDescription]?) {
+      guard self.artworkLoadID == loadID else { return }
+      let requests = self.artworkRequests
+      self.artworkRequests.removeAll()
+      self.artworkLoadID = nil
+      guard player.isAuthenticated, player.gamePlayerID == owner, let descriptions else {
+        for (_, _, callback) in requests { callback(nil) }
+        return
+      }
+      self.artworkDescriptions.removeAll()
+      for description in descriptions { self.artworkDescriptions[description.identifier] = description }
+      self.artworkLoadedAt = Date()
+      for (requestedKey, done, callback) in requests {
+        self.deliverArtwork(requestedKey, unlocked: done, owner: owner, result: callback)
+      }
+    }
+    DispatchQueue.main.asyncAfter(deadline: .now() + 10) { finish(nil) }
+    GKAchievementDescription.loadAchievementDescriptions { descriptions, error in
+      DispatchQueue.main.async { finish(error == nil ? descriptions : nil) }
+    }
+  }
+
+  private func deliverArtwork(_ key: String, unlocked: Bool, owner: String, result: @escaping FlutterResult) {
+    guard unlocked, let description = artworkDescriptions[key] else {
+      result(nil)
+      return
+    }
+    description.loadImage { image, error in
+      DispatchQueue.main.async {
+        let player = GKLocalPlayer.local
+        guard player.isAuthenticated, player.gamePlayerID == owner, error == nil, let image else {
+          result(nil)
+          return
+        }
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1
+        let size = CGSize(width: 128, height: 128)
+        let rendered = UIGraphicsImageRenderer(size: size, format: format).image { _ in
+          image.draw(in: CGRect(origin: .zero, size: size))
+        }
+        guard let data = rendered.pngData() else {
+          result(nil)
+          return
+        }
+        result(FlutterStandardTypedData(bytes: data))
+      }
+    }
+  }
+
+    private func cloudIdentityMatches(_ owner: String, token: NSObject) -> Bool {
+        let player = GKLocalPlayer.local
+        guard player.isAuthenticated, player.gamePlayerID == owner,
+              let current = FileManager.default.ubiquityIdentityToken as? NSObject else { return false }
+        return token.isEqual(current)
+    }
+
+    private func finishCloud(_ result: FlutterResult, _ value: Any?) {
+        cloudRunning = false
+        result(value)
+    }
+
+    private func loadCloudSaves(result: @escaping FlutterResult) {
+        let player = GKLocalPlayer.local
+        guard cloudEnabled, !cloudRunning, player.isAuthenticated,
+              let token = FileManager.default.ubiquityIdentityToken as? NSObject else {
+            result(nil)
+            return
+        }
+        cloudRunning = true
+        let owner = player.gamePlayerID
+        player.fetchSavedGames { games, error in
+            DispatchQueue.main.async {
+                guard error == nil, let games, self.cloudIdentityMatches(owner, token: token) else {
+                    self.finishCloud(result, nil)
+                    return
+                }
+                let selected = games.filter { $0.name?.hasPrefix(self.cloudPrefix) == true }
+                var files: [[String: String]] = []
+                func readNext(_ index: Int) {
+                    guard self.cloudIdentityMatches(owner, token: token) else {
+                        self.finishCloud(result, nil)
+                        return
+                    }
+                    guard index < selected.count else {
+                        self.finishCloud(result, ["authenticated": true, "playerId": owner, "files": files])
+                        return
+                    }
+                    let save = selected[index]
+                    save.loadData { data, error in
+                        DispatchQueue.main.async {
+                            guard error == nil, let name = save.name, let data, data.count <= 2 * 1024 * 1024,
+                                  let text = String(data: data, encoding: .utf8), !text.isEmpty else {
+                                self.finishCloud(result, nil)
+                                return
+                            }
+                            files.append(["name": name, "data": text])
+                            readNext(index + 1)
+                        }
+                    }
+                }
+                readNext(0)
+            }
+        }
+    }
+
+    private func saveCloudProgress(_ raw: Any?, result: @escaping FlutterResult) {
+        guard cloudEnabled, !cloudRunning,
+              let args = raw as? [String: Any], let owner = args["playerId"] as? String,
+              let name = args["name"] as? String,
+              name.range(of: "^wc-progress-v1-[0-9a-f]{32}$", options: .regularExpression) != nil,
+              let text = args["data"] as? String, let data = text.data(using: .utf8),
+              !data.isEmpty, data.count <= 2 * 1024 * 1024,
+              let token = FileManager.default.ubiquityIdentityToken as? NSObject,
+              cloudIdentityMatches(owner, token: token) else {
+            result(false)
+            return
+        }
+        cloudRunning = true
+        let previous = args["previous"] as? String
+        let player = GKLocalPlayer.local
+        func commit() {
+            guard self.cloudIdentityMatches(owner, token: token) else {
+                self.finishCloud(result, false)
+                return
+            }
+            player.saveGameData(data, withName: name) { saved, error in
+                DispatchQueue.main.async {
+                    self.finishCloud(result, error == nil && saved != nil && self.cloudIdentityMatches(owner, token: token))
+                }
+            }
+        }
+        player.fetchSavedGames { games, error in
+            DispatchQueue.main.async {
+                guard error == nil, let games, self.cloudIdentityMatches(owner, token: token) else {
+                    self.finishCloud(result, false)
+                    return
+                }
+                let matches = games.filter { $0.name == name }
+                if matches.isEmpty && previous == nil {
+                    commit()
+                } else if matches.count == 1, let previous {
+                    matches[0].loadData { current, error in
+                        DispatchQueue.main.async {
+                            guard error == nil, let current, String(data: current, encoding: .utf8) == previous else {
+                                self.finishCloud(result, false)
+                                return
+                            }
+                            commit()
+                        }
+                    }
+                } else {
+                    self.finishCloud(result, false)
+                }
+            }
+        }
+    }
+
+    func gameCenterViewControllerDidFinish(_ gameCenterViewController: GKGameCenterViewController) {
+        gameCenterViewController.dismiss(animated: true)
+        channel.invokeMethod("authenticationChanged", arguments: nil)
+    }
+}

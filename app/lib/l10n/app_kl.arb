@@ -1,0 +1,604 @@
+{
+  "@@locale": "kl",
+  "achievementDescription_christmas_list_switch": "Juullimi pinnguaqat ataaseq Juulimaap meeqqanik naalattunik naalanngitsunillu allattorsimaffiisa akornanni nuuguk.",
+  "achievementDescription_countdown_100": "100-nik naatsorsuinermik piumasaqaatit nassaariuk.",
+  "achievementDescription_countdown_300": "300-nik naatsorsuinermik piumasaqaatit nassaariuk.",
+  "achievementDescription_countdown_all": "Nassaariuk countdown-imik piumasaqaatit tamarmik.",
+  "achievementDescription_daredevil_100": "100-nik darenik nassaarit.",
+  "achievementDescription_daredevil_all": "Nassaariuk dare tamarmik.",
+  "achievementDescription_easter_eggs": "Påskemi manniit toqqorsimasut arfineq-marluk tamaasa nassaarikkit.",
+  "achievementDescription_filthy_rich": "Pointit 1.000-it ataatsikkut pigikkit.",
+  "achievementDescription_generic_321_played": "Sungiusarneq 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Spillets periarfissai tamaasa misilikkit.",
+  "achievementDescription_generic_impostor_played": "Peqquserlunneq ataasiarlugu pinnguaatiguk.",
+  "achievementDescription_generic_most_likely_played": "Play Annerpaamik ilimanaateqartoq.",
+  "achievementDescription_generic_never_played": "Play Qaqugukkulluunniit.",
+  "achievementDescription_generic_teams_played": "Team-imik unammilligassaqarneq.",
+  "achievementDescription_generic_terrible_played": "Aalajangernerit pissanganartut sungiusarlugit.",
+  "achievementDescription_generic_truth_dare_played": "Piviusoq imaluunniit Dare-mik sungiusarneq.",
+  "achievementDescription_generic_versus_played": "Versus ataasiarlugu pinnguaatiguk.",
+  "achievementDescription_halloween_jokers": "Halloweenimi jokerit sisamat kortinik katersanit marlunnit tamaasa nassaarikkit.",
+  "achievementDescription_horse_race_four_suits": "Suut sisamat ataasiakkaat atorlugit ajugaagit.",
+  "achievementDescription_horse_race_played": "Hiistimik arpattarneq aallartissavat.",
+  "achievementDescription_impostor_100": "Peqquserlunneq-mi innuttaasut oqaasii assigiinngitsut 100-t nassaarikkit.",
+  "achievementDescription_impostor_all": "Peqquserlunneq-mi innuttaasut oqaasii tamaasa nassaarikkit.",
+  "achievementDescription_impostor_role_master": "Peqquserlunneq-mi pinnguaqat ataaseq atorlugu innuttaasoq, peqquserluttoq isertortumillu pinnguaqatitut ajugaagit.",
+  "achievementDescription_minigame_explorer": "Minispilit katersugaanni minispilit 13-it tamaasa pinnguaatikkit.",
+  "achievementDescription_most_likely_legend": "«Kina ilimanarnerpaava...?» pillugu piumasaqaatit tamarmik nassaariuk.",
+  "achievementDescription_never_100": "Nassaariuk 100 Suliarisimanngisaannarpunga... piumasaqaatit.",
+  "achievementDescription_never_300": "Nassaaruk 300 Suliarisimanngisaannarpunga... piumasaqaatit.",
+  "achievementDescription_never_500": "Nassaariuk 500 Suliarisimanngisaannarpunga... piumasaqaatit.",
+  "achievementDescription_never_all": "Suliarisimanngisaannarpunga...-imik piumasaqaatit tamarmik nassaariuk.",
+  "achievementDescription_roulette_master_of_gambling": "Rulette-mik nul-imik ajugaanissaq.",
+  "achievementDescription_roulette_place_your_bets": "Ataasiaannaq roulettemik sungiusarneq.",
+  "achievementDescription_team_challenge_champion": "Team-imi unammilligassat tamarmik nassaariuk.",
+  "achievementDescription_terrible_decisions_expert": "Aalajangernerit pissanganartut tamarmik nassaariuk.",
+  "achievementDescription_truth_seeker": "Piviusoq tamaat nassaariuk.",
+  "achievementDescription_wombo_combo_bottoms_up": "Imigassartornissamut piumasaqaatit tamarmik nassaariuk.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo-mik spilleq naammassiuk.",
+  "achievementDescription_wombo_combo_geek": "Geek-imik apeqqutit tamarmik nassaariuk.",
+  "achievementDescription_wombo_combo_rulebook": "Maleruagassat tamarmik nassaariuk.",
+  "achievementEasterEgg": "Påskep mannia toqqorsimasoq",
+  "achievementsCount": "{completed}-imik {total}-mik ammasumik",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Ineriartorneq ikkussinnaanngilaq.",
+  "achievementsLocked": "Lakkerneqarpoq",
+  "achievementsPlayUnavailable": "Google Play Games atorsinnaanngilaq. Angusatit uani takusinnaavatit.",
+  "achievementsRefreshProgress": "Ineriartorneq nutarterlugu",
+  "achievementsTitle": "Angusat",
+  "achievementsUnlocked": "Ammarneqarpoq",
+  "achievementTitle_christmas_list_switch": "Juulli: Naalattoq imaluunniit naalanngitsoq?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Nutaamik",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Immikkut ilisimasalik",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Oqaluttuaq",
+  "achievementTitle_daredevil_100": "Piviusoq imaluunniit Sapiitsuliorneq: Sapiitsuliorneq",
+  "achievementTitle_daredevil_all": "Piviusoq imaluunniit sapinngisaq: Sapinngisaq II",
+  "achievementTitle_easter_eggs": "Påske: Manninnik ujaasisoq",
+  "achievementTitle_filthy_rich": "Pisooq angisooq",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Naatsorsuinerit Aallartipput",
+  "achievementTitle_generic_all_played": "Party Mode-mik misissuisoq",
+  "achievementTitle_generic_impostor_played": "Peqquserlunneq: Pasineqartoq",
+  "achievementTitle_generic_most_likely_played": "Annerpaamik: Siullermik toqqagassaq",
+  "achievementTitle_generic_never_played": "Suliarisimanngisaannarpunga...: Runde siulleq",
+  "achievementTitle_generic_teams_played": "Holdini unammilligassat: Holdimi peqataasoq",
+  "achievementTitle_generic_terrible_played": "Aalajangernerit ajortut: Toqqagassaq ajortoq",
+  "achievementTitle_generic_truth_dare_played": "Piviusoq imaluunniit sapinngisaq: Illit ingerlaqqinnerit",
+  "achievementTitle_generic_versus_played": "Versus: Siullermeerluni unammineq",
+  "achievementTitle_halloween_jokers": "Apokalypsip jokerii sisamat",
+  "achievementTitle_horse_race_four_suits": "Histimik arpattarneq: Sisamat Suit",
+  "achievementTitle_horse_race_played": "Histimik arpanneq: Aallartitsivik",
+  "achievementTitle_impostor_100": "Peqquserlunneq: Salloqittaanermi pikkorissoq",
+  "achievementTitle_impostor_all": "Peqquserlunneq: Oqaluttuarisaanermi tusaamasaq",
+  "achievementTitle_impostor_role_master": "Rollinik tamanik pikkorissoq",
+  "achievementTitle_minigame_explorer": "Minispilinik misissueqqissaartoq",
+  "achievementTitle_most_likely_legend": "Ilimanarnerpaaq Legend",
+  "achievementTitle_never_100": "Suliarisimanngisaannarpunga: Nutaajusoq",
+  "achievementTitle_never_300": "Qangaluunniit: Regular",
+  "achievementTitle_never_500": "Never Have Uanga: Ekspert",
+  "achievementTitle_never_all": "Qangaluunniit: Legend",
+  "achievementTitle_roulette_master_of_gambling": "Rulette: Aningaasanoornermik mester",
+  "achievementTitle_roulette_place_your_bets": "Rulette: Illit pissartanngorniunnerit",
+  "achievementTitle_team_challenge_champion": "Holdini unammilligassani pissartaq",
+  "achievementTitle_terrible_decisions_expert": "Terrible Aalajangernerit pillugit immikkut ilisimasalik",
+  "achievementTitle_truth_seeker": "Piviusoq imaluunniit Dare: Piviusumik ujaasisoq",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Allat Up",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Pissartanngorniuttoq",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Maleruagassaq",
+  "add": "Ilannguk",
+  "addNamesHint": "Atit ilanngukkit",
+  "addNamesUnlockModes": "Pinnguartartunik ilanngussigit periutsit, unammilligassat apeqqutillu amerlanerit ammarniarlugit",
+  "adultWarning": "Appimi matumani inersimasunut tunngasunik aamma imigassamut innersuussutinik imaqarpoq. Inersimasuinnarnut naatsorsuussaavoq",
+  "appearanceApply": "Atoruk",
+  "appearanceBlue": "Tungujortoq",
+  "appearanceButton": "Toortagaq {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Taarnerusumik isikkoq",
+  "appearanceEventInterface": "Nalliuttorsiornerni isikkua",
+  "appearanceGreen": "Qorsuk",
+  "appearanceInvalidColor": "Qaqortoq qernertorlu atorneqarsinnaanngillat.",
+  "appearanceLightColor": "Qaamasumik isikkullip qalipaataa",
+  "appearanceNormalOnly": "Nalinginnaasumik isikkumut atuuppoq; nalliuttorsiornerit qalipaatitik attatiinnassavaat.",
+  "appearanceRed": "Aappalaartoq",
+  "appearanceTitle": "Isikkua",
+  "appStartupFailed": "Aallartissinnaanngilaq Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Uterit",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Hesti ajugaasussatut ilimagisat bet-eruk",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Holdi Tungujortoq",
+  "boardModeNormal": "Nalinginnaasoq",
+  "boardModeWithAlcohol": "Imigassalik",
+  "bugReportAdditionalInfoHint": "Suna piva? Suna pisoqarnissaa naatsorsuutigiviuk?",
+  "bugReportAdditionalInfoLabel": "Paasissutissat ilassutaasut",
+  "bugReportCategoryFunctionality": "Atuuffik",
+  "bugReportCategoryOther": "Alla",
+  "bugReportCategoryTranslation": "Nutserineq",
+  "bugReportDiagnosticsNote": "Skærmimi maannaittumi paasissutissat tekniskiusut nammineq ilanngunneqassapput. Spillerit aqqi ilanngunneqassanngillat.",
+  "bugReportSend": "Nalunaarusiaq nassiuguk",
+  "bugReportSendFailed": "Nalunaarusiaq nassiunneqarsinnaanngilaq",
+  "bugReportSendFailedCopied": "Nassiunneqarsinnaanngilaq. Nalunaarusiaq clipboardimut kopiineqarpoq.",
+  "bugReportSending": "Nassiunneqarpoq…",
+  "bugReportSent": "Nalunaarusiaq iluatsittumik nassiunneqarpoq",
+  "bugReportTitle": "Kukkunermik nalunaaruteqarit",
+  "bugReportTypeLabel": "Kukkunerup suussusia",
+  "cellChallengeTitle": "Unammilligassaq",
+  "cellGeekQuestionTitle": "Geek-imik Apeqqut",
+  "cellLabel": "Karsimi:",
+  "cellNumber": "Karsi {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Malittarisassaq",
+  "changesSavedAutomatically": "Allannguutit nammineerlutik toqqorneqartarput",
+  "cheers": "Kasuutta! 🍻",
+  "choose": "Toqqaruk:",
+  "christmasGoodTeam": "Meeqqat naalattut",
+  "christmasNaughtyTeam": "Meeqqat naalanngitsut",
+  "communistRoundContent": "KOMMUNISTISK RUNDI ☭, pinnguartoq ataaseq imissappat tamarmik imissapput",
+  "communistRoundTitle": "KOMMUNISTISK RUNDI!",
+  "congratulations": "Pilluarit!",
+  "continueButton": "Ingerlaqqigit",
+  "currentPlayers": "Pinnguartut Maanna ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "UNAMMILLIGASSAQ",
+  "deck": "Kortit",
+  "deckCards": "{count, plural, =0{kortit 0} =1{korti 1} other{kortit {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Igitassat",
+  "drawCard": "Kortimik tigusigit",
+  "drinkActionTitle": "Imerit!",
+  "drinkForEachMissing": "Ataaseq amigaatigigukku imerit",
+  "drinkingRules": "Imigassartornermut malittarisassat",
+  "drinksHidalgos": "{count, plural, =1{IMERFIK 1 NUNGULLUGU IMERUK} other{IMERFIIT {count} NUNGULLUGIT IMERUK}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ATAASIARLUNI IMERIT} other{{count}-RIARLUNI IMERIT}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Imerit!",
+  "duplicateName": "Ateq taanna pioreerpoq",
+  "empty": "Imaanngilaq",
+  "enterName": "Ateq allaguk",
+  "everyoneDrinks": "Tamarmik imissapput!",
+  "everyoneFinishesDrink": "Tamarmik imigassartik nungullugu imissavaat!",
+  "everyoneWins": "Tamarmik ajugaapput!",
+  "firstPlayer": "Pinnguartoq Siulleq",
+  "fortuneWheel": "Iluatsitsinerup kaavitittagaa",
+  "frikiQuestionPenalty": "Taaguisinnaajunnaartoq imaluunniit uteqqittoq imigassani nungullugu imissaaq",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Kukkuneq: Board-i aaqqissuunneqanngilaq",
+  "gameDrinkRoulette": "Imigassamik Roulette",
+  "gameHorseRace": "Hestinik Sukkaniunneq",
+  "gameImpostor": "Peqquserlunneq",
+  "gameMostLikely": "Kina ilimanarnerpaava...?",
+  "gameTerribleDecisions": "Toqqaanerit Ajortut",
+  "gameTruthDare": "Ilumoortoq imaluunniit Unammilligassaq",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Suliarisimanngisaannarpunga...",
+  "hidalgoCount": "{count, plural, =1{imerfik 1} other{imerfiit {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Widgeti atulersinniarlugu appi ataasiarlugu ammaruk",
+  "horseRaceProgressA11y": "{suit}: immikkoortoq {position} / {total}",
+  "impostorTextAllImpostorsFound": "Peqquserlussimasut tamarmik nassaarineqarput!",
+  "impostorTextAtLeastThree": "Minnerpaamik 3-nik sungiusaasunik pisariaqartitsisoqarpoq.",
+  "impostorTextBeginDiscussion": "Oqaloqatigiinneq aallartiguk",
+  "impostorTextChooseElimination": "Kikkut eqqortinniarlugit toqqaagit. Nammineq qinersisinnaanngilatit.",
+  "impostorTextConfirmVote": "Qinersineq uppernarsarlugu",
+  "impostorTextDescribeWords": "Oqaatsit toqqaannartumik oqaatigitinnagit nassuiaruk. Kikkut pissusilersornersut paasiniarlugu.",
+  "impostorTextEliminatedPlayer": "Timersortoq elimineqarsimasoq",
+  "impostorTextEveryonesRoles": "Kikkut tamarmik atugaat",
+  "impostorTextFinishRevealRoles": "Rollerit naammassillugit saqqummiukkit",
+  "impostorTextFirstToSpeak": "Siullermik oqaaseqarnissaq",
+  "impostorTextGameOver": "Spil naammassivoq",
+  "impostorTextHideCard": "Korti toqqoruk",
+  "impostorTextImpostor": "Peqquserlunneq",
+  "impostorTextImpostorCard": "Illit tassaavutit peqquserlussimasoq. Ilanngukkit!",
+  "impostorTextImpostorCounter": "Peqquserlussimasut (oqaaseqanngilaq)",
+  "impostorTextImpostorsWin": "Impostorit sinneruttunik sungiusaasunit naligiipput imaluunniit amerlanerupput.",
+  "impostorTextKeyWords": "Oqaatsit pingaarnerit",
+  "impostorTextKeyWordsInfo": "Annerpaamik ataaseq keyword-imik civilinut marlunnut nalinginnaasunut (pingasut tikillugit). Oqaatsit agguataarneqarput: sungiusaasut ataasiakkaat kortimik ataatsimik pissarsisarput.",
+  "impostorTextManualVotingInfo": "Qanoq qinersinissat nammineq aalajangersiuk. App-ip taakku qinersinerit katersorneq ajorpai.",
+  "impostorTextMultipleRounds": "Arlalinnik qinersisarneq",
+  "impostorTextMultipleRoundsInfo": "Taamaalillutit peqquserlussimasut tamarmik nassaarineqarnissaasa tungaanut imaluunniit sinneruttunik allanik sungiusaasunik naligiissitsinissaasa tungaanut.",
+  "impostorTextNewGame": "Spil nutaaq",
+  "impostorTextNextPlayer": "Tulliuttoq sungiusaasoq",
+  "impostorTextNextRound": "Runde tulliuttoq",
+  "impostorTextPassTo": "Pass-imut",
+  "impostorTextPassVoter": "Atortoq qinersisumut tunniukkit. Kikkulluunniit allat toqqagassaq takusinnaanngilaat.",
+  "impostorTextPlayerCount": "{count}-inik sungiusaasunik",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Nalinginnaasumik",
+  "impostorTextRevealCard": "Korti saqqummiukkit",
+  "impostorTextRoleLimits": "Peqquserlunniartut: affaannit ikinnerusut. Impostorit aamma undercover ataatsimoorlutik: annerpaamik sungiusaasut affaat.",
+  "impostorTextRoleValue": "Rolle: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Runde {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Illit isertortumik korti",
+  "impostorTextSecretVoting": "Isertortumik qinersineq",
+  "impostorTextSecretVotingInfo": "Arsaattartut ataasiakkaat namminneq qinersisarput.",
+  "impostorTextSeeFinalResult": "Kingullermik inerneq takuuk",
+  "impostorTextSetUpGame": "Spil-imik aaqqissuussineq",
+  "impostorTextShowCandidates": "Qinigassanngortittut takutikkit",
+  "impostorTextStartError": "Sungiusarneq aallartisinnaanngilaq. Inissiissutit misissukkit.",
+  "impostorTextStartGame": "Aallartitsineq spille",
+  "impostorTextStartSecretVoting": "Isertortumik qinersineq aallartissavat",
+  "impostorTextTimeToGiveClues": "Piffissanngorpoq tips-inik tunniussinissaq!",
+  "impostorTextUndercover": "Allatut oqaatigalugu",
+  "impostorTextUndercoverCounter": "Undercover (oqaaseq nalinginnaasoq)",
+  "impostorTextUndercoverInfo": "Undercover-imik sungiusaasuq allamik oqaaseq takusarpaa aammalu suliassatik nalunngilaa.",
+  "impostorTextVoteAgain": "Qinersisoqarnissaa",
+  "impostorTextVotesCount": "{count}-it qinersipput",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Qinersineq naammassivoq.",
+  "impostorTextVotingResults": "Qinersinermi inernerit",
+  "impostorTextVotingTie": "Tie: kialluunniit eliminateqanngilaq.",
+  "lastPlayer": "Pinnguartoq Kingulleq",
+  "losingTeamDrinks": "Holdi ajorsartoq imissaaq",
+  "managePlayers": "Pinnguartut Aqutsukkit",
+  "managePlayersButton": "Pinnguartut Aqutsukkit",
+  "manageTeam": "Holdi aqullugu",
+  "mostLikelyUpper": "KINA ILIMANARNERPAAVA...?",
+  "myBets": "Betikka:",
+  "nameTooLong": "Ateq 15-it sinnerlugit naqinneqarsinnaanngilaq",
+  "next": "Tullia",
+  "nextChallenge": "Unammilligassaq Tullia",
+  "nextPlayer": "Pinnguartoq Tullia",
+  "noBetsYet": "Suli bet-eqanngilaq",
+  "noChanges": "ALLANNGUUTIT SOQANNGILLAT",
+  "placeYourBets": "Bet-it inissikkit!",
+  "playAgain": "Pinnguaqqigit",
+  "playerNameHint": "Pinnguartup atia",
+  "playersLabel": "Pinnguartut:",
+  "playersReady": "{count, plural, =1{pinnguartoq 1 piareerpoq} other{pinnguartut {count} piareerput}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} pinnguaammi ajugaavoq",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Tamarmik akissapput, ikinnerussuteqartut imissapput",
+  "preferenceTitle": "Suna toqqassavit?",
+  "previous": "Siuliani",
+  "privacyOptionsTooltip": "Inuttut periarfissat",
+  "raceAboutToStart": "Sukkaniunneq aallartingajalerpoq!",
+  "redTeam": "Holdi Aappalaartoq",
+  "rewardShop_balance": "Pointit sinneruttut",
+  "rewardShop_billiards": "Billardkugle",
+  "rewardShop_bowling": "Bowlingkegle",
+  "rewardShop_bunny": "Påskep ukalia",
+  "rewardShop_buy": "Pisiuk",
+  "rewardShop_can": "Sodavandip dåsia",
+  "rewardShop_controller": "Spilcontroller",
+  "rewardShop_dart": "Dartip pilua",
+  "rewardShop_disco": "Diskokugle",
+  "rewardShop_fortuneWheel": "Iluatsitsinerup kaavitittagaa",
+  "rewardShop_gift": "Juulimaaq",
+  "rewardShop_glass": "Imerfik imaqanngitsoq",
+  "rewardShop_heel": "Kamik kigutilik portusooq",
+  "rewardShop_horse": "Hesti",
+  "rewardShop_ice": "Sikup kipparissortaa",
+  "rewardShop_images": "Pinnguaqatigiit ilisarnaataat",
+  "rewardShop_impostor": "Peqquserluttoq",
+  "rewardShop_joker": "Jokeri",
+  "rewardShop_linkedPlayers": "Pinnguaqatigiit ataqatigiissikkit",
+  "rewardShop_manualIcons": "Pinnguaqatigiit ilisarnaataat toqqakkit",
+  "rewardShop_nextRefresh": "{time} qaangiuppat nutarterneqassaaq",
+  "rewardShop_phone": "Oqarasuaat",
+  "rewardShop_pumpkin": "Græskari",
+  "rewardShop_soda": "Sodavandip puua",
+  "rewardShop_title": "Akissarsianik pisiniarfik",
+  "rouletteBlack": "Qernertoq",
+  "rouletteBlackUpper": "QERNERTOQ",
+  "rouletteColorResult": "Qalipaat: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kolonni 1",
+  "rouletteColumnThree": "Kolonni 3",
+  "rouletteColumnTwo": "Kolonni 2",
+  "rouletteEven": "Marlukkuutaat",
+  "rouletteEvenUpper": "MARLUKKUUTAAT",
+  "rouletteFirstDozen": "12-it siulliit",
+  "rouletteGreen": "Qorsuk",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Marlukkuutaanngitsut",
+  "rouletteOddUpper": "MARLUKKUUTAANNGITSUT",
+  "roulettePayoutTwoToOne": "2-mut 1",
+  "rouletteRed": "Aappalaartoq",
+  "rouletteRedUpper": "AAPPALAARTOQ",
+  "rouletteResult": "Roulette-p Inernera",
+  "rouletteSecondDozen": "12-it aappaat",
+  "rouletteThirdDozen": "12-it pingajuat",
+  "secondsRemaining": "sekundit sinneruttut",
+  "selectedPlayerDrinks": "Pinnguartoq toqqagaq imissaaq",
+  "sipCount": "{count, plural, =1{imerneq 1} other{imernerit {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Timeri qaangiinnaruk",
+  "spinRoulette": "Roulette Kaavitiguk",
+  "startRace": "Sukkaniunneq aallartiguk",
+  "startTimer": "Timeri aallartiguk",
+  "suitBastos": "Stavit",
+  "suitCopas": "Kopit",
+  "suitEspadas": "Panat",
+  "suitOros": "Aningaasat",
+  "supportLicenses": "Wombo Combo pillugu",
+  "supportOnlineProjects": "Suliniutikka internetimi pigiinnarnissaannut ikiorsinnaavinga!",
+  "supportOpenLinkFailed": "Link ammarsinnaanngilara.",
+  "supportOtherProjects": "Suliniutit allat",
+  "supportProjectTooltip": "Suliniut tapersersorlugu",
+  "tapAnywhereToContinue": "Sumulluunniit tooruk ingerlaqqinniarlutit",
+  "tapDiceToRoll": "Terningimut tooruk\nigerinniarlugu",
+  "tapToSkip": "Qaangiinnarniarlugu tooruk",
+  "teams": "Holdit",
+  "thanksForPlaying": "Wombo Combo pinnguaqatigigassi qujanaq!",
+  "thoseWhoDidDrink": "Taamaaliorsimasut imaluunniit taamaaliorfigineqarsimasut imissapput! 🍻",
+  "timeUp": "Piffissaq naavoq!",
+  "truthTitle": "Ilumoortoq",
+  "truthUpper": "ILUMOORTOQ",
+  "turnOf": "Tullinnguuppoq:",
+  "versusTextArmWrestle": "Arsaattarneq",
+  "versusTextArmWrestleInfo": "Alkuit bordimut stabilimut inissigukkit, assatit ikkukkit aammalu sungiusaasuup allap assaa allanngortinniarlugu misiliigit. Annilaangappat ingerlaannaq unitsiguk.",
+  "versusTextBetPrompt": "Kikkut ajugaassanersut isumaqarpit? Bet-it inissigukkit!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Kortimik tigusigit",
+  "versusTextBlackjackInfo": "Pinnguaqat tamarmik kortinik marlunnik tunineqassapput. Kortinik amerlanernik tigooraagit imaluunniit unitsigit. Katillugit 21-init amerlanerunngitsumik amerlanerpaamik pointilik ajugaavoq.",
+  "versusTextBlackjackStand": "Unitsigit",
+  "versusTextBoardMatch": "---- aamma ---- ****-mi unammipput",
+  "versusTextCard": "Korti",
+  "versusTextCardMatch": "Kortit naleqquttut",
+  "versusTextCardMatchCorrect": "Eqqortoq! +1",
+  "versusTextCardMatchFalse": "Eqqunngilaq! -1",
+  "versusTextCardMatchInfo": "Kortit marluk 20 sekundinik takukkit. Marluullutik assigiimmik pingaaruteqartumik takutitsippata, toortagaq allat sioqqullugit toqqaruk. Eqqortumik siullermik tap 1 point-imik pissarsivoq; tapping værdier assigiinngissuteqarpata 1 pointimik akeqarpoq. Højste score ajugaavoq.",
+  "versusTextCardMatchRound": "Paarsisoq",
+  "versusTextCardMatchTap": "ASSINGA!",
+  "versusTextCardRank": "rang",
+  "versusTextCell": "Kvadrat",
+  "versusTextClockPass": "Telefoni uunga ingerlateqqiguk",
+  "versusTextClockRunning": "Piffissaq toqqorsimavoq. Sapinngisamik sekundit pingasut qaninnerpaamik unitsigit.",
+  "versusTextClockStart": "Aallartitsineq timer",
+  "versusTextClockStop": "UNIGIT!",
+  "versusTextClockTarget": "Anguniagaq: 5.000 s",
+  "versusTextClose": "Qanittoq",
+  "versusTextClover": "kløver",
+  "versusTextCoin": "aningaasat",
+  "versusTextCrown": "koruuni",
+  "versusTextDanceDuel": "Qitinnermik unammineq",
+  "versusTextDanceDuelInfo": "Marluullutik 20 sekundinik qitittarput erinarsuummut imaluunniit rytmemut gruppip toqqarsimasaanut. Allat tamarmik ajugaasoq toqqartarpaat.",
+  "versusTextDiamond": "diamantimik",
+  "versusTextDiceDuel": "Terninginik unammineq",
+  "versusTextDiceDuelInfo": "Pinnguaqat tamarmik terningimik ataatsimik igitsissapput. Kisitsit annerpaaq ajugaavoq; naligiippata naligiittoqarpoq.",
+  "versusTextDiceRoll": "Terningi igiguk",
+  "versusTextDraw": "Titartagaq!",
+  "versusTextEmptyCell": "imaqanngitsoq",
+  "versusTextFaceDown": "allamut qiviartoq",
+  "versusTextFashionShow": "Catwalk-imi dueli",
+  "versusTextFashionShowInfo": "Piffissaq originaliunerpaaq atorlugu skifteqarlutit. Illit tamarmik immikkut 20 sekundit tikillugit piffissaqarputit. Gruppip catwalk pitsaanerpaaq qinersisarpaa.",
+  "versusTextFlexibilityDuel": "Flexibilitetimik unammineq",
+  "versusTextFlexibilityDuelInfo": "Knæ-nik toqqaannartumik nikkorfagit aammalu pissutsit toqqarniarlugit misiliigit. Timersortoq knæ-ni bøjeqanngikkaluarluni ungasinnerusoq tikissinnaasoq ajugaasarpoq. Streck-imik pinngitsaalisaanngilatit.",
+  "versusTextFloorRaceDuel": "Natermi arpanneq",
+  "versusTextFloorRaceDuelInfo": "Natermi ersarissumik, isumannaatsumillu, marluk tamarmik niaqorlunnikkut ataatsimut aammalu timip saniatigut arnat atorlugit inissisimapput. Qanittukkut isumaqatigiissutigineqarsimasumut arpanneq nikkorfatinnagu. Stop ajunngitsumik ingerlaguit.",
+  "versusTextHeart": "uummat",
+  "versusTextHigher": "Højere",
+  "versusTextHigherContinue": "Korti tulleq",
+  "versusTextHigherCorrect": "Eqqortoq!",
+  "versusTextHigherLower": "Qullermik imaluunniit qaffasissumik",
+  "versusTextHigherLowerInfo": "Telefoni atorlugu skifteqarit. Arsaattartut ataasiakkaat siulittuutigisarpaat korti tulleq qaffasissumik imaluunniit qaffasissumik, pingasoriarluni. Ace tassaavoq qullerpaaq; siulittuutit eqqornerpaat ajugaasarput.",
+  "versusTextHigherPass": "Telefoni uunga ingerlateqqiguk",
+  "versusTextHigherProgress": "Siulittuineq",
+  "versusTextHigherReady": "Korti takutikkit",
+  "versusTextHigherWrong": "Taamaanngilaq!",
+  "versusTextHighFive": "Refleks-duel",
+  "versusTextHighFiveInfo": "Aqqanillit tigujuk. Misilittakkit allap sungiusaasuata assaanik tappiffiginiarlugu, taakku aallarunneqannginneranni. Misilitsinnerit ataasiakkaat kingorna rollerinik allanngortitsisarneq.",
+  "versusTextJokeDuel": "Ajortumik pissanganartumik duel",
+  "versusTextJokeDuelInfo": "Oqaluttuarisaarneq sianiitsorpalaartoq qinngasaarineq ajorlugu. Timersortoq siulleq qinngasaartoq ajugaavoq. Arlaannaalluunniit qinngasaarpat gruppip qinngasaarinerpaaq toqqartarpaa.",
+  "versusTextLightFalseStart": "Eqqunngitsumik aallartitsineq",
+  "versusTextLightFinished": "Naammassivoq",
+  "versusTextLightNoReaction": "Reaktioneqanngilaq",
+  "versusTextLightNow": "GO!",
+  "versusTextLightPress": "TOORUK!",
+  "versusTextLightWait": "UTAQQARIT",
+  "versusTextLower": "Alla",
+  "versusTextMatched": "naleqqussarneqarpoq",
+  "versusTextMemory": "Eqqaamaneq",
+  "versusTextMemoryInfo": "Paarisat naleqquttut nassaarikkit. Match-ip allamik turneqartitsivoq.",
+  "versusTextObjectFlirtDuel": "Objekt-charme-mik duel",
+  "versusTextObjectFlirtDuelInfo": "Timersortartut ataasiakkaat atortumut uumassuteqanngitsumut, soorlu qullimmut imaluunniit assiaqummut, sungiusarlutik, piujuartitsisumik nersualaartarlutik. Gruppip tusarnaartitsineq nuannernerpaaq qinersisarpaa.",
+  "versusTextOddsEvens": "Odds imaluunniit eqimattat",
+  "versusTextOddsEvensInfo": "Toqqaruk odd imaluunniit even, taava tamarmik immikkut 0-imiit 5-imut finger-inik piffissami ataatsimi takutitsissapput. Eqquisoq nassaariniarlugu taakku ilanngukkit.",
+  "versusTextParanormalStoryDuel": "Oqaluttuat paranormaliusut",
+  "versusTextParanormalStoryDuelInfo": "Arsaattartut ataasiakkaat paranormalimik imaluunniit mysteriøsimik oqaluttuartik eqqumiitsumik oqaluttuaraat. Gruppip oqaluttuaq pissanganarnerpaaq qinersisarpaa.",
+  "versusTextPerfectTimer": "Stopur perfekt",
+  "versusTextPerfectTimerInfo": "Arsaattartut ataasiakkaat isertortumik timer-imik eqqortumik 5.000 sekundinik unitsitsiniarsaripput. Telefoni snur-it akornanni passeruk. Qaninnerpaaq ajugaavoq.",
+  "versusTextPoker": "5-Kort-imik unammineq Poker",
+  "versusTextPokerDraw": "Uppernarsaruk hånd",
+  "versusTextPokerIntro": "Arsaattartut ataasiakkaat kortinik pingasunik pissarsisarput, pingasullu tikillugit taarsersinnaallutik. Pitsaanerpaaq ajugaasarpoq. Telefoni snur-it akornanni passeruk.",
+  "versusTextPokerPass": "Telefoni aqqissuussisumut tunniukkit. Allaat taakku assaminnik saqqummiussisariaqarput.",
+  "versusTextPokerReveal": "Kortini saqqummiukkit",
+  "versusTextPokerSelection": "Kortit pingasut tikillugit taarserniarlugit toqqakkit, imaluunniit pingasut tamarmik pigiinnarlugit.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Portret Pong. Paddle qulaani imaluunniit ataani horisontalimik ikkukkit.",
+  "versusTextPongInfo": "Arsaattartut ataasiakkaat telefoniminni naanerani paddler aquppaat. Siullermik 3 pointinik ajugaavoq.",
+  "versusTextPrecision": "Eqqorluarneq",
+  "versusTextPrecisionAttempt": "Misilittagaq",
+  "versusTextPrecisionInfo": "Arsaattartut marluk tamarmik namminneq ingerlaarnermik markeritik sapinngisamik centerimut qaninnerpaamik unitsittarpaat. Illit tamarmik immikkut 3-nik misilittagaqarsinnaavutit aammalu katillugit 15 sekundinik. Misilitsinnermi ataasiakkaani 100 pointit tikillugit pissarsiarineqartarpoq; annerpaamik katillugit ajugaavoq.",
+  "versusTextPrecisionLast": "Kingullermik misileraaneq",
+  "versusTextPrecisionPoints": "pointinik pissarsivoq",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionTarget": "Centerimi ingerlaartoq markeri unitsiguk",
+  "versusTextPushUpDuel": "Push-up-imik dueli",
+  "versusTextPushUpDuelInfo": "Marluullutik 20 sekundit ingerlanerini sapinngisamik amerlanerpaanik push-up-inik kontrollereqartunik suliaqartarput. Uteqqiinerit eqqortumik naammassineqarsimasut kisimik naatsorsorlugit; amerlassusiat annerpaaq ajugaasarpoq. Annilaanganeq misigisimagukku unitsiguk.",
+  "versusTextRockPaper": "Qaqqa, pappiaraq, qisuariaaseq",
+  "versusTextRockPaperInfo": "Pingasut marluk tamarmik qaqqamik, pappiaqqamik imaluunniit qisummik takutitsipput. Pingasut ajugaaffigisaat pitsaanerpaaq.",
+  "versusTextSpade": "spade",
+  "versusTextSquatDuel": "Squat-duel",
+  "versusTextSquatDuelInfo": "Marluullutik 20 sekundit ingerlanerini sapinngisamik amerlanerpaanik kontrollereqartumik squatsisarput. Squat-it eqqortumik naammassineqarsimasut kisimik naatsorsorlugit; amerlassusiat annerpaaq ajugaasarpoq. Annilaanganeq misigisimagukku unitsiguk.",
+  "versusTextStaring": "Staring-imik unammisitsineq",
+  "versusTextStaringInfo": "Imminut qiviarlugit. Siullermik blink-ertoq imaluunniit qinngasaartoq tappippoq.",
+  "versusTextStart": "Aallartitsineq",
+  "versusTextTap": "TOORUK!",
+  "versusTextTapRace": "Sprint-imik tooruk",
+  "versusTextTapRaceInfo": "Arsaattartut marluk tamarmik namminneq toortagaq sapinngisamik sukkanerpaamik 10 sekundit atorlugit toqqartarpaat. Annerpaamik angusaqartoq ajugaavoq.",
+  "versusTextThumbWar": "Kullup sorsunnersuup",
+  "versusTextThumbWarInfo": "Aqqanillit ikkukkit aammalu spillerip allap kullua sekundit pingasut pinniarlugu misiliigit.",
+  "versusTextTicTacToe": "Tik-tak-toe",
+  "versusTextTicTacToeInfo": "Ukiukkut. Ajugaanissamut pingasunik linjemik suliaqarit.",
+  "versusTextTrafficLight": "Trafiklys",
+  "versusTextTrafficLightInfo": "Utaqqiuk grønt, taava nammineq toortagaq tooruk. Tappineq rødt tassaavoq falsk start aamma tappiffik. Sukkanerpaamik qisuariaateqartoq ajugaasarpoq.",
+  "versusTextTurn": "Turn:",
+  "versusTextTwerkDuel": "Twerk-imik unammineq",
+  "versusTextTwerkDuelInfo": "Arsaattartut marluk tamarmik twerk-imik qitinnermik sivisuumik tusarnaartitsipput. Gruppimi tusarnaartitsineq originaliunerpaaq qinersineqarpoq; ilaasortanngornissaq toqqarneqarsinnaavoq.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Piumasarineqarpoq",
+  "versusTextWantedFind": "Nassaariuk",
+  "versusTextWantedInfo": "Nammineq suliassaqarfimmi assit ingerlaartut 35-it akornanni ikonit 3-t naleqquttut nassaarikkit. Siullermik 3-t tamarmik ajugaaffigisaat nassaariniarlugit. sekundit qaangiuppata angusaq annerpaaq ajugaasarpoq; naligiimmik score-t tassaapput eqimattaq.",
+  "versusTextWins": "ajugaavoq!",
+  "volumeTooltip": "Volume",
+  "wait": "Utaqqigit...",
+  "webLoadGamesFailed": "Spillit ikkussinnaanngilai. Attaveqarnerit misissukkit.",
+  "whatDoYouPreferUpper": "SUNA TOQQASSAVIT?",
+  "winsHidalgosToDistribute": "{count, plural, =1{IMERFIMMIK 1-MIK TUNNIUSSASSAMIK AJUGAAVOQ} other{IMERFINNIK {count}-NIK TUNNIUSSASSAMIK AJUGAAVOQ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{IMERNERMIK 1-MIK TUNNIUSSASSAMIK AJUGAAVOQ} other{IMERNERNIK {count}-NIK TUNNIUSSASSAMIK AJUGAAVOQ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "SULIARISIMANNGISAANNARPUNGA..."
+}

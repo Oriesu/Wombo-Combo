@@ -1,0 +1,604 @@
+{
+  "@@locale": "ps",
+  "achievementDescription_christmas_list_switch": "د کرسمس پر مهال یو لوبغاړی د سانتا د ښو او شوخو ماشومانو د لېستونو ترمنځ واړوئ.",
+  "achievementDescription_countdown_100": "د شمیرنې 100 اشارې ومومئ.",
+  "achievementDescription_countdown_300": "د شمیرنې 300 اشارې ومومئ.",
+  "achievementDescription_countdown_all": "د شمیرنې هر پرامپټ ومومئ.",
+  "achievementDescription_daredevil_100": "100 ډارونه کشف کړئ.",
+  "achievementDescription_daredevil_all": "هر جرات کشف کړئ.",
+  "achievementDescription_easter_eggs": "د ایسټر ټولې اووه پټې هګۍ ومومئ.",
+  "achievementDescription_filthy_rich": "په یو وخت کې ۱۰۰۰ نمرې ولرئ.",
+  "achievementDescription_generic_321_played": "لوبه وکړئ ۳، ۲، ۱...!",
+  "achievementDescription_generic_all_played": "د لوبې ټولې بڼې وازمویئ.",
+  "achievementDescription_generic_impostor_played": "یو ځل غولوونکی ولوبوئ.",
+  "achievementDescription_generic_most_likely_played": "ډیر احتمال سره لوبه وکړئ.",
+  "achievementDescription_generic_never_played": "لوبه وکړئ هیڅکله مې نه دي کړي.",
+  "achievementDescription_generic_teams_played": "د ټیم ننګونو سره لوبې وکړئ.",
+  "achievementDescription_generic_terrible_played": "ناوړه پریکړې وکړئ.",
+  "achievementDescription_generic_truth_dare_played": "د حقیقت یا زړورتیا لوبه وکړئ.",
+  "achievementDescription_generic_versus_played": "یو ځل سیالي ولوبوئ.",
+  "achievementDescription_halloween_jokers": "د دواړو کارتونو له دستو د هالووین څلور واړه جوکران ومومئ.",
+  "achievementDescription_horse_race_four_suits": "د هر څلورو سوټونو سره وګټئ.",
+  "achievementDescription_horse_race_played": "د اسونو ریس پیل کړئ.",
+  "achievementDescription_impostor_100": "په غولوونکي کې د عادي لوبغاړو ۱۰۰ بېلابېلې کلمې ومومئ.",
+  "achievementDescription_impostor_all": "په غولوونکي کې د عادي لوبغاړو ټولې کلمې ومومئ.",
+  "achievementDescription_impostor_role_master": "په Impostor کې له یوه لوبغاړي سره د عادي وګړي، دروغجن او نفوذي په توګه بریالي شئ.",
+  "achievementDescription_minigame_explorer": "د وړو لوبو له ګالري څخه ټولې ۱۳ وړې لوبې وکړئ.",
+  "achievementDescription_most_likely_legend": "هر خورا احتمالي پرامپټ ومومئ.",
+  "achievementDescription_never_100": "کشف کړئ 100 هیڅکله ما هیڅکله نه هڅوي.",
+  "achievementDescription_never_300": "کشف کړئ 300 هیڅکله ما هیڅکله نه هڅوي.",
+  "achievementDescription_never_500": "کشف کړئ 500 هیڅکله ما هیڅکله نه هڅوي.",
+  "achievementDescription_never_all": "کشف کړئ هر کله چې زه هیڅکله هم نه پریږدم.",
+  "achievementDescription_roulette_master_of_gambling": "په صفر باندې د رولیټ شرط وګټئ.",
+  "achievementDescription_roulette_place_your_bets": "یو ځل رولیټ لوبه وکړئ.",
+  "achievementDescription_team_challenge_champion": "د هر ټیم ننګونه ومومئ.",
+  "achievementDescription_terrible_decisions_expert": "هره ناوړه پریکړه کشف کړئ.",
+  "achievementDescription_truth_seeker": "هر حقیقت کشف کړئ.",
+  "achievementDescription_wombo_combo_bottoms_up": "د څښاک هر وړاندیز ومومئ.",
+  "achievementDescription_wombo_combo_champion": "د Wombo Combo لوبه پای ته ورسوي.",
+  "achievementDescription_wombo_combo_geek": "هره ګیک پوښتنه ومومئ.",
+  "achievementDescription_wombo_combo_rulebook": "هر قاعده کشف کړئ.",
+  "achievementEasterEgg": "پټه د ایسټر هګۍ",
+  "achievementsCount": "د {total} څخه {completed} خلاص شوی",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "پرمختګ نشي پورته کولی.",
+  "achievementsLocked": "تړل شوی",
+  "achievementsPlayUnavailable": "Google Play Games شتون نلري. تاسو کولی شئ دلته خپلې لاسته راوړنې وګورئ.",
+  "achievementsRefreshProgress": "پرمختګ تازه کړئ",
+  "achievementsTitle": "لاسته راوړنې",
+  "achievementsUnlocked": "خلاص شوی",
+  "achievementTitle_christmas_list_switch": "کرسمس: له یوه لېست څخه بل ته",
+  "achievementTitle_countdown_100": "۳، ۲، ۱...!: روکی",
+  "achievementTitle_countdown_300": "۳، ۲، ۱...!: ماهر",
+  "achievementTitle_countdown_all": "۳، ۲، ۱...!: افسانه",
+  "achievementTitle_daredevil_100": "حقیقت یا زړورتیا: زړورتیا",
+  "achievementTitle_daredevil_all": "ریښتیا یا زړورتیا: زړورتیا II",
+  "achievementTitle_easter_eggs": "ایسټر: د هګیو ښکار",
+  "achievementTitle_filthy_rich": "ډېر شتمن",
+  "achievementTitle_generic_321_played": "۳، ۲، ۱...!: شمېرنه پیل شوه",
+  "achievementTitle_generic_all_played": "د ګوند حالت سپړونکی",
+  "achievementTitle_generic_impostor_played": "غولوونکی: تر شک لاندې",
+  "achievementTitle_generic_most_likely_played": "ډیری احتمال: لومړی انتخاب",
+  "achievementTitle_generic_never_played": "زه هیڅکله نه لرم: لومړی پړاو",
+  "achievementTitle_generic_teams_played": "د ټیم ننګونې: د ټیم لوبغاړی",
+  "achievementTitle_generic_terrible_played": "ناوړه پریکړې: سخت انتخاب",
+  "achievementTitle_generic_truth_dare_played": "حقیقت یا زړورتیا: ستاسو حرکت",
+  "achievementTitle_generic_versus_played": "سیالي: لومړۍ مقابله",
+  "achievementTitle_halloween_jokers": "د قیامت څلور جوکران",
+  "achievementTitle_horse_race_four_suits": "د اسونو ریس: څلور سوټونه",
+  "achievementTitle_horse_race_played": "د اسونو ریس: د پیل کرښه",
+  "achievementTitle_impostor_100": "غولوونکی: د چل استاد",
+  "achievementTitle_impostor_all": "غولوونکی: افسانه",
+  "achievementTitle_impostor_role_master": "د ټولو رولونو ماهر",
+  "achievementTitle_minigame_explorer": "د وړو لوبو پلټونکی",
+  "achievementTitle_most_likely_legend": "ډیر احتمالي افسانه",
+  "achievementTitle_never_100": "ما هیڅکله نه دی کړی: روکي",
+  "achievementTitle_never_300": "ما هیڅکله نه دی کړی: منظم",
+  "achievementTitle_never_500": "ما هیڅکله نه دی کړی: ماهر",
+  "achievementTitle_never_all": "ما هیڅکله نه دی کړی: افسانه",
+  "achievementTitle_roulette_master_of_gambling": "رولیټ: د قمار کولو ماسټر",
+  "achievementTitle_roulette_place_your_bets": "رولیټ: خپل شرطونه ځای په ځای کړئ",
+  "achievementTitle_team_challenge_champion": "د ټیم چیلنج اتل",
+  "achievementTitle_terrible_decisions_expert": "د سختو پریکړو ماهر",
+  "achievementTitle_truth_seeker": "حقیقت یا زړورتیا: د حقیقت غوښتونکي",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ښکته پورته",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo اتل",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo مقرره کتاب",
+  "add": "اضافه کړه",
+  "addNamesHint": "نومونه اضافه کړه",
+  "addNamesUnlockModes": "د نورو لوبې حالتونو، ننګونو او پوښتنو خلاصولو لپاره لوبغاړي اضافه کړه",
+  "adultWarning": "په دې اپ کې د لویانو موضوعات او د الکولو یادونې شته. دا یوازې د لویانو لپاره دی",
+  "appearanceApply": "پلي کول",
+  "appearanceBlue": "آبي",
+  "appearanceButton": "تڼۍ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "تیاره حالت",
+  "appearanceEventInterface": "د پېښو مخ",
+  "appearanceGreen": "شین",
+  "appearanceInvalidColor": "سپین او تور رنګونه اجازه نه لري.",
+  "appearanceLightColor": "د روښانه مخ رنګ",
+  "appearanceNormalOnly": "پر عادي مخ پلي کېږي؛ پېښې خپل رنګونه ساتي.",
+  "appearanceRed": "سور",
+  "appearanceTitle": "بڼه",
+  "appStartupFailed": "Wombo Combo.\n{error} پیل نشو",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "شاته",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "پر هغه اس شرط ولګوه چې فکر کوې ګټونکی به شي",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "آبي ډله",
+  "boardModeNormal": "عادي",
+  "boardModeWithAlcohol": "له الکولو سره",
+  "bugReportAdditionalInfoHint": "څه وشول؟ تاسو څه تمه لرله چې وشي؟",
+  "bugReportAdditionalInfoLabel": "اضافي معلومات",
+  "bugReportCategoryFunctionality": "فعالیت",
+  "bugReportCategoryOther": "نور",
+  "bugReportCategoryTranslation": "ژباړه",
+  "bugReportDiagnosticsNote": "د اوسنۍ پردې تخنیکي معلومات په اوتومات ډول شاملېږي. د لوبغاړو نومونه نه شاملېږي.",
+  "bugReportSend": "راپور ولېږئ",
+  "bugReportSendFailed": "راپور ونه لېږل شو",
+  "bugReportSendFailedCopied": "لېږل ونه شول. راپور کلیپبورډ ته کاپي شو.",
+  "bugReportSending": "لېږل کېږي…",
+  "bugReportSent": "راپور په بریالیتوب ولېږل شو",
+  "bugReportTitle": "د تېروتنې راپور ورکړئ",
+  "bugReportTypeLabel": "د تېروتنې ډول",
+  "cellChallengeTitle": "ننګونه",
+  "cellGeekQuestionTitle": "ګیک پوښتنه",
+  "cellLabel": "خانه:",
+  "cellNumber": "خانه {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "قاعده",
+  "changesSavedAutomatically": "بدلونونه په اوتومات ډول خوندي کېږي",
+  "cheers": "ستاسې په روغتیا 🍻",
+  "choose": "غوره کړه:",
+  "christmasGoodTeam": "ښه ماشومان",
+  "christmasNaughtyTeam": "شوخ ماشومان",
+  "communistRoundContent": "کمونیستي پړاو ☭: که یو لوبغاړی باید وڅښي، ټول څښي",
+  "communistRoundTitle": "کمونیستي پړاو!",
+  "congratulations": "مبارک!",
+  "continueButton": "دوام",
+  "currentPlayers": "اوسني لوبغاړي ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "جرئت",
+  "deck": "د کارتونو ډک",
+  "deckCards": "{count, plural, =0{۰ کارتونه} =1{۱ کارت} other{{count} کارتونه}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "غورځول شوي کارتونه",
+  "drawCard": "کارت واخله",
+  "drinkActionTitle": "پورته یې کړه!",
+  "drinkForEachMissing": "د هر پاتې شوي لپاره وڅښه",
+  "drinkingRules": "د شرابو څښلو اصول",
+  "drinksHidalgos": "{count, plural, =1{۱ ګیلاس وڅښه} other{{count} ګیلاسونه وڅښه}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{۱ غوړپ وڅښه} other{{count} غوړپونه وڅښه}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "وڅښه!",
+  "duplicateName": "دا نوم لا دمخه شته",
+  "empty": "تش",
+  "enterName": "مهرباني وکړه یو نوم ولیکه",
+  "everyoneDrinks": "ټول څښي!",
+  "everyoneFinishesDrink": "ټول خپل څښاک ختموي!",
+  "everyoneWins": "ټول ګټي!",
+  "firstPlayer": "لومړی لوبغاړی",
+  "fortuneWheel": "د بخت څرخ",
+  "frikiQuestionPenalty": "څوک چې ونه پوهېږي یا تکرار وکړي، خپل ګیلاس دې خلاص کړي",
+  "game321Drink": "۳، ۲، ۱...!",
+  "gameBoardNotConfigured": "تېروتنه: بورډ نه دی ترتیب شوی",
+  "gameDrinkRoulette": "د څښاک رولیټ",
+  "gameHorseRace": "د اسونو ځغلونه",
+  "gameImpostor": "دروغجن",
+  "gameMostLikely": "تر ټولو ډېر احتمال د چا دی چې...؟",
+  "gameTerribleDecisions": "وحشتناک انتخابونه",
+  "gameTruthDare": "رښتیا که جرئت",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "ما هېڅکله...",
+  "hidalgoCount": "{count, plural, =1{۱ ګیلاس} other{{count} ګیلاسونه}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "د ویجټ د فعالولو لپاره اپ یو ځل پرانیزه",
+  "horseRaceProgressA11y": "{suit}: له {total} څخه {position} پړاو",
+  "impostorTextAllImpostorsFound": "ټول جعلکاران وموندل شول!",
+  "impostorTextAtLeastThree": "لږترلږه 3 لوبغاړو ته اړتیا ده.",
+  "impostorTextBeginDiscussion": "بحث پیل کړئ",
+  "impostorTextChooseElimination": "د له منځه وړلو لپاره څوک غوره کړئ. تاسو نشئ کولی خپل ځان ته رایه ورکړئ.",
+  "impostorTextConfirmVote": "رایه تایید کړئ",
+  "impostorTextDescribeWords": "پرته له دې چې مستقیم ووایې کلمې تشریح کړئ. معلوم کړئ چې څوک بهانه کوي.",
+  "impostorTextEliminatedPlayer": "له منځه تللی لوبغاړی",
+  "impostorTextEveryonesRoles": "د هر چا رول",
+  "impostorTextFinishRevealRoles": "رولونه پای ته ورسوي او ښکاره کړي",
+  "impostorTextFirstToSpeak": "لومړی خبرې کول",
+  "impostorTextGameOver": "لوبه پای ته ورسیده",
+  "impostorTextHideCard": "کارت پټ کړئ",
+  "impostorTextImpostor": "دروغجن",
+  "impostorTextImpostorCard": "تاسو دروغجن یاست. خپل هویت مه ښکاره کوئ!",
+  "impostorTextImpostorCounter": "دروغجن (هیڅ کلمه)",
+  "impostorTextImpostorsWin": "تقلید کونکي د پاتې لوبغاړو سره مساوي یا ډیر دي.",
+  "impostorTextKeyWords": "کلیدي کلمې",
+  "impostorTextKeyWordsInfo": "د هرو دوه عادي ملکي وګړو لپاره اعظمي یوه کلیمه (تر دریو پورې). ټکي ویشل شوي: هر لوبغاړی یوازې یو کارت ترلاسه کوي.",
+  "impostorTextManualVotingInfo": "پریکړه وکړئ چې څنګه خپله رایه ورکړئ. ایپ به دا رایې راټولې نکړي.",
+  "impostorTextMultipleRounds": "د رایې ورکولو څو پړاوونه",
+  "impostorTextMultipleRoundsInfo": "تکرار کړئ تر هغه چې ټول جعل کونکي وموندل شي یا دوی د پاتې نورو لوبغاړو شمیر سره مساوي وي.",
+  "impostorTextNewGame": "نوې لوبه",
+  "impostorTextNextPlayer": "راتلونکی لوبغاړی",
+  "impostorTextNextRound": "بل پړاو",
+  "impostorTextPassTo": "ته انتقال کړه",
+  "impostorTextPassVoter": "رایه ورکوونکي ته وسیله انتقال کړئ. بل څوک باید انتخاب ونه ګوري.",
+  "impostorTextPlayerCount": "{count} لوبغاړي",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "منظم",
+  "impostorTextRevealCard": "کارت ښکاره کړئ",
+  "impostorTextRoleLimits": "جعلکاران: په کلکه له نیمایي څخه لږ. جعلکاران او پټ پټ ګډ: په نیمایي کې لوبغاړي.",
+  "impostorTextRoleValue": "رول: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "دوره {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "ستاسو پټ کارت",
+  "impostorTextSecretVoting": "پټه رایه ورکول",
+  "impostorTextSecretVotingInfo": "هر لوبغاړی په شخصي توګه رایه ورکوي.",
+  "impostorTextSeeFinalResult": "وروستۍ پایله وګورئ",
+  "impostorTextSetUpGame": "لوبه تنظیم کړئ",
+  "impostorTextShowCandidates": "نوماندان ښکاره کړئ",
+  "impostorTextStartError": "لوبه پیل نشوه. ترتیبات چیک کړئ.",
+  "impostorTextStartGame": "لوبه پیل کړئ",
+  "impostorTextStartSecretVoting": "پټه رایه اچونه پیل کړئ",
+  "impostorTextTimeToGiveClues": "د نښو ورکولو وخت!",
+  "impostorTextUndercover": "زیرک",
+  "impostorTextUndercoverCounter": "پټ پټ ( ورته کلمه )",
+  "impostorTextUndercoverInfo": "پټ لوبغاړی یو بل کلمه ګوري او د دوی رول نه پوهیږي.",
+  "impostorTextVoteAgain": "بیا رایه ورکړئ",
+  "impostorTextVotesCount": "{count} رایې",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "رایه اچونه بشپړه شوه.",
+  "impostorTextVotingResults": "د رای ورکولو پایلې",
+  "impostorTextVotingTie": "ټای: هیڅوک له منځه نه ځي.",
+  "lastPlayer": "وروستی لوبغاړی",
+  "losingTeamDrinks": "بایلونکې لوبډله څښي",
+  "managePlayers": "لوبغاړي اداره کړه",
+  "managePlayersButton": "لوبغاړي اداره کړه",
+  "manageTeam": "ډله اداره کړئ",
+  "mostLikelyUpper": "تر ټولو ډېر احتمال د چا دی چې...؟",
+  "myBets": "زما شرطونه:",
+  "nameTooLong": "نوم له ۱۵ تورو څخه اوږد نه شي کېدای",
+  "next": "بل",
+  "nextChallenge": "بله ننګونه",
+  "nextPlayer": "بل لوبغاړی",
+  "noBetsYet": "تر اوسه شرط نشته",
+  "noChanges": "بدلون نشته",
+  "placeYourBets": "خپل شرطونه کېږدئ!",
+  "playAgain": "بیا ولوبه",
+  "playerNameHint": "د لوبغاړي نوم",
+  "playersLabel": "لوبغاړي:",
+  "playersReady": "{count, plural, =1{۱ لوبغاړی چمتو دی} other{{count} لوبغاړي چمتو دي}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} لوبه وګټله",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "ټول ځواب ورکوي، لږکي څښي",
+  "preferenceTitle": "کوم یو غوره کوې؟",
+  "previous": "مخکینی",
+  "privacyOptionsTooltip": "د محرمیت اختیارونه",
+  "raceAboutToStart": "ځغلونه نږدې ده پیل شي!",
+  "redTeam": "سره ډله",
+  "rewardShop_balance": "پاتې حساب",
+  "rewardShop_billiards": "د بیلیارډ توپ",
+  "rewardShop_bowling": "د بولینګ پن",
+  "rewardShop_bunny": "د ایسټر سوی",
+  "rewardShop_buy": "واخلئ",
+  "rewardShop_can": "د ګاز لرونکي څښاک قوطی",
+  "rewardShop_controller": "د لوبې کنټرولر",
+  "rewardShop_dart": "د ډارټ غشی",
+  "rewardShop_disco": "د ډیسکو توپ",
+  "rewardShop_fortuneWheel": "د بخت څرخ",
+  "rewardShop_gift": "سانتا کلاز",
+  "rewardShop_glass": "تش ګیلاس",
+  "rewardShop_heel": "د لوړې پوندې بوټ",
+  "rewardShop_horse": "آس",
+  "rewardShop_ice": "د یخ ټوټه",
+  "rewardShop_images": "د لوبغاړو نښې",
+  "rewardShop_impostor": "دروغجن",
+  "rewardShop_joker": "جوکر",
+  "rewardShop_linkedPlayers": "لوبغاړي سره ونښلوئ",
+  "rewardShop_manualIcons": "د لوبغاړو نښې وټاکئ",
+  "rewardShop_nextRefresh": "له {time} وروسته تازه کېږي",
+  "rewardShop_phone": "ټیلیفون",
+  "rewardShop_pumpkin": "کدو",
+  "rewardShop_soda": "د ګاز لرونکي څښاک بوتل",
+  "rewardShop_title": "د انعامونو پلورنځی",
+  "rouletteBlack": "تور",
+  "rouletteBlackUpper": "تور",
+  "rouletteColorResult": "رنګ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "ستون ۱",
+  "rouletteColumnThree": "ستون ۳",
+  "rouletteColumnTwo": "ستون ۲",
+  "rouletteEven": "جفت",
+  "rouletteEvenUpper": "جفت",
+  "rouletteFirstDozen": "لومړۍ درجن",
+  "rouletteGreen": "شنه",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "طاق",
+  "rouletteOddUpper": "طاق",
+  "roulettePayoutTwoToOne": "۲ په ۱",
+  "rouletteRed": "سور",
+  "rouletteRedUpper": "سور",
+  "rouletteResult": "د رولیټ پایله",
+  "rouletteSecondDozen": "دوهمه درجن",
+  "rouletteThirdDozen": "درېیمه درجن",
+  "secondsRemaining": "ثانیې پاتې",
+  "selectedPlayerDrinks": "ټاکل شوی لوبغاړی څښي",
+  "sipCount": "{count, plural, =1{۱ غوړپ} other{{count} غوړپونه}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "ټایمر پرېږده",
+  "spinRoulette": "رولیټ وڅرخوه",
+  "startRace": "ځغلونه پیل کړه",
+  "startTimer": "ټایمر پیل کړه",
+  "suitBastos": "ډنډې",
+  "suitCopas": "جامونه",
+  "suitEspadas": "تورې",
+  "suitOros": "سکې",
+  "supportLicenses": "د Wombo Combo په اړه",
+  "supportOnlineProjects": "تاسو کولی شئ زما د پروژو په آنلاین ساتلو کې مرسته وکړئ!",
+  "supportOpenLinkFailed": "لینک خلاص نشو.",
+  "supportOtherProjects": "نورې پروژې",
+  "supportProjectTooltip": "د پروژې ملاتړ وکړئ",
+  "tapAnywhereToContinue": "د دوام لپاره هر ځای ټک ووهه",
+  "tapDiceToRoll": "د اچولو لپاره\nپر تاس ټک ووهه",
+  "tapToSkip": "د پرېښودو لپاره ټک ووهه",
+  "teams": "ډلې",
+  "thanksForPlaying": "د Wombo Combo د لوبولو مننه!",
+  "thoseWhoDidDrink": "چا چې دا کار کړی وي یا ورسره دا کار شوی وي، هغوی دې وڅښي! 🍻",
+  "timeUp": "وخت ختم شو!",
+  "truthTitle": "رښتیا",
+  "truthUpper": "رښتیا",
+  "turnOf": "وار د:",
+  "versusTextArmWrestle": "د بازو کشتۍ",
+  "versusTextArmWrestleInfo": "خپل کنډکونه په مستحکم میز کې ځای په ځای کړئ، لاسونه یې ونیسئ او د بل لوبغاړي لاس ښکته کولو هڅه وکړئ. که درد کوي سمدلاسه ودروئ.",
+  "versusTextBetPrompt": "ستاسو په اند څوک به وګټي؟ خپل شرطونه ځای په ځای کړئ!",
+  "versusTextBlackjack": "بلېک جېک",
+  "versusTextBlackjackHit": "کارت واخلئ",
+  "versusTextBlackjackInfo": "هر لوبغاړی دوه کارتونه اخلي. نور کارتونه واخلئ یا ودرېږئ. تر ۲۱ پورې تر ټولو لوړې نمرې ګټونکی دی.",
+  "versusTextBlackjackStand": "ودرېږئ",
+  "versusTextBoardMatch": "---- او ---- په **** کې له یو بل سره سیالي کوي",
+  "versusTextCard": "کارت",
+  "versusTextCardMatch": "د سمون کارتونه",
+  "versusTextCardMatchCorrect": "سمه ده! +1",
+  "versusTextCardMatchFalse": "غلط! -1",
+  "versusTextCardMatchInfo": "دوه کارتونه د 20 ثانیو لپاره وګورئ. کله چې دواړه ورته ارزښت وښیې، د بل لوبغاړي څخه مخکې خپل تڼۍ ټایپ کړئ. یو سم لومړی نل 1 ټکی ترلاسه کوي؛ ټایپ کول کله چې ارزښتونه توپیر ولري 1 ټکي لګښت لري. د لوړې نمرې ګټل.",
+  "versusTextCardMatchRound": "جوړه",
+  "versusTextCardMatchTap": "لوبه!",
+  "versusTextCardRank": "رتبه",
+  "versusTextCell": "مربع",
+  "versusTextClockPass": "تلیفون ته یې واستوئ",
+  "versusTextClockRunning": "وخت پټ دی. تر پنځو ثانیو پورې د امکان تر حده نږدې ودریږئ.",
+  "versusTextClockStart": "ټایمر پیل کړئ",
+  "versusTextClockStop": "ودروئ!",
+  "versusTextClockTarget": "هدف: 5.000 s",
+  "versusTextClose": "تړل",
+  "versusTextClover": "کلور",
+  "versusTextCoin": "سکه",
+  "versusTextCrown": "تاج",
+  "versusTextDanceDuel": "نڅا جګړه",
+  "versusTextDanceDuelInfo": "دواړه د ګروپ لخوا غوره شوي سندرې یا تال ته د 20 ثانیو لپاره نڅا کوي. نور هرڅوک ګټونکی غوره کوي.",
+  "versusTextDiamond": "الماس",
+  "versusTextDiceDuel": "د نرد سیالي",
+  "versusTextDiceDuelInfo": "هر لوبغاړی یوه دانه نرد غورځوي. لوړه شمېره ګټي؛ که برابر وي، لوبه مساوي ده.",
+  "versusTextDiceRoll": "نرد وغورځوئ",
+  "versusTextDraw": "رسم!",
+  "versusTextEmptyCell": "خالي",
+  "versusTextFaceDown": "مخامخ",
+  "versusTextFashionShow": "د کیټ واک دوه ګونی",
+  "versusTextFashionShowInfo": "د خپل ترټولو اصلي ځغاستې په لاره تګ وکړئ. تاسو هر یو تر 20 ثانیو پورې لرئ. ډله غوره کیټ واک ته رایه ورکوي.",
+  "versusTextFlexibilityDuel": "د انعطاف وړ لوبه",
+  "versusTextFlexibilityDuelInfo": "د مستقیم زنګون سره ودریږئ او هڅه وکړئ چې خپلو پښو ته لاس ورکړئ. هغه لوبغاړی چې د زنګونونو له ځړولو پرته لرې ته رسیږي ګټونکی دی. زور مه اخلئ.",
+  "versusTextFloorRaceDuel": "د پوړ ریس",
+  "versusTextFloorRaceDuelInfo": "په یو روښانه، خوندي فرش کې، دواړه د پښو سره یو ځای او د بدن تر څنګ لاسونه سره کښینئ. پرته له ودریدو نږدې موافق شوي پای لیکې ته سیالي وکړئ. ودرېږئ که نارامه وي.",
+  "versusTextHeart": "زړه",
+  "versusTextHigher": "لوړ",
+  "versusTextHigherContinue": "بل کارت",
+  "versusTextHigherCorrect": "سمه ده!",
+  "versusTextHigherLower": "لوړ یا ټیټ",
+  "versusTextHigherLowerInfo": "د تلیفون سره په وار وار سره وګرځئ. هر لوبغاړی وړاندوینه کوي چې آیا راتلونکی کارت به لوړ یا ټیټ وي، پنځه ځله. Ace لوړ دی؛ ترټولو درست وړاندوینې ګټونکي دي.",
+  "versusTextHigherPass": "تلیفون ته یې واستوئ",
+  "versusTextHigherProgress": "وړاندوینه",
+  "versusTextHigherReady": "زما کارت وښایاست",
+  "versusTextHigherWrong": "کافي نه!",
+  "versusTextHighFive": "انعکاس دوه اړخیزه",
+  "versusTextHighFiveInfo": "خپل لاسونه پورته کړئ. هڅه وکړئ د بل لوبغاړي لاس ټیک کړئ مخکې لدې چې دوی یې وباسي. د هرې هڅې وروسته رول بدل کړئ.",
+  "versusTextJokeDuel": "بد ټوکه دوه اړخیزه",
+  "versusTextJokeDuelInfo": "په وار وار سره له خندا پرته احمقانه ټوکې ووایئ. د خندا لومړنی لوبغاړی له لاسه ورکړ. که نه خندل، ډله تر ټولو خوندور غوره کوي.",
+  "versusTextLightFalseStart": "غلط پیل",
+  "versusTextLightFinished": "ختم شو",
+  "versusTextLightNoReaction": "هیڅ غبرګون نشته",
+  "versusTextLightNow": "لاړ شه!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightWait": "انتظار وکړئ",
+  "versusTextLower": "ښکته",
+  "versusTextMatched": "سمون",
+  "versusTextMemory": "حافظه",
+  "versusTextMemoryInfo": "د سمونې جوړې پیدا کړئ. یوه لوبه تاسو ته بل بدل درکوي.",
+  "versusTextObjectFlirtDuel": "د اعتراض د پام وړ ډویل",
+  "versusTextObjectFlirtDuelInfo": "هر لوبغاړی د یو بې ژونده څیز لکه څراغ یا کشن لپاره یو خوندور، تخلیقی ستاینه کوي. ډله د زړه پورې فعالیت لپاره رایه ورکوي.",
+  "versusTextOddsEvens": "توپیرونه او مساوي",
+  "versusTextOddsEvensInfo": "عجیب یا حتی غوره کړئ، بیا هر یو په ورته وخت کې له 0 څخه تر 5 ګوتو وښایئ. د ګټونکي موندلو لپاره یې اضافه کړئ.",
+  "versusTextParanormalStoryDuel": "غیر معمولي کیسې",
+  "versusTextParanormalStoryDuelInfo": "هر لوبغاړی خپله عجیبه غیر معمولي یا پراسرار کیسه شریکوي. ډله ترټولو اغیزمنه کیسه ته رایه ورکوي.",
+  "versusTextPerfectTimer": "کامل سټاپ واچ",
+  "versusTextPerfectTimerInfo": "هر لوبغاړی په پټه توګه هڅه کوي په دقیقه توګه په 5.000 ثانیو کې ټایمر ودروي. تلیفون د بارونو ترمینځ تیر کړئ. تر ټولو نږدې وګټي.",
+  "versusTextPoker": "5-کارډ ډرا پوکر",
+  "versusTextPokerDraw": "لاس تایید کړئ",
+  "versusTextPokerIntro": "هر لوبغاړی پنځه کارتونه ترلاسه کوي او کولی شي تر دریو پورې ځای ونیسي. غوره لاس به وګټي. تلیفون د بارونو ترمینځ تیر کړئ.",
+  "versusTextPokerPass": "تلیفون نومیدونکي لوبغاړي ته واستوئ. یوازې دوی باید خپل لاس ښکاره کړي.",
+  "versusTextPokerReveal": "زما کارتونه ښکاره کړئ",
+  "versusTextPokerSelection": "د بدلولو لپاره تر دریو پورې کارتونه غوره کړئ، یا ټول پنځه وساتئ.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "پورټریټ پینګ. پورتنۍ یا لاندنۍ پیډل په افقی ډول وغورځوئ.",
+  "versusTextPongInfo": "هر لوبغاړی د تلیفون په پای کې پیډل کنټرولوي. لومړی څخه تر 3 پوائنټونو ګټل.",
+  "versusTextPrecision": "دقیق",
+  "versusTextPrecisionAttempt": "هڅه",
+  "versusTextPrecisionInfo": "دواړه لوبغاړي د امکان تر حده مرکز ته نږدې خپل حرکت مارکر ودروي. تاسو په ټوله کې 3 هڅې او 15 ثانیې لرئ. هره هڅه تر 100 پوائنټونو ترلاسه کوي؛ تر ټولو لوړې بریا.",
+  "versusTextPrecisionLast": "وروستۍ هڅه",
+  "versusTextPrecisionPoints": "ټکي",
+  "versusTextPrecisionStop": "ودروئ!",
+  "versusTextPrecisionTarget": "د حرکت مارکر په مرکز کې ودروئ",
+  "versusTextPushUpDuel": "د پش اپ ډویل",
+  "versusTextPushUpDuelInfo": "دواړه په 20 ثانیو کې د امکان تر حده ډیری کنټرول شوي پش اپونه ترسره کوي. یوازې په سمه توګه بشپړ شوي تکرارونه حساب کړئ؛ لوړ شمیر به وګټي. که تاسو درد احساس کوئ نو ودریږئ.",
+  "versusTextRockPaper": "ډبره، کاغذ، کینچی",
+  "versusTextRockPaperInfo": "په دریو کې، دواړه ډبرې، کاغذ یا کینچۍ ښیي. د دریو څخه غوره بریا.",
+  "versusTextSpade": "کود",
+  "versusTextSquatDuel": "Squat ډویل",
+  "versusTextSquatDuelInfo": "دواړه په 20 ثانیو کې د امکان تر حده ډیری کنټرول شوي سکواټونه ترسره کوي. یوازې په سمه توګه بشپړ شوي سکواټونه حساب کړئ؛ لوړ شمیر به وګټي. که تاسو درد احساس کوئ نو ودریږئ.",
+  "versusTextStaring": "ستوری سیالی",
+  "versusTextStaringInfo": "په سترګو کې یو بل وګورئ. لومړی په سترګو کې خندل یا خندل له لاسه ورکوي.",
+  "versusTextStart": "پیل",
+  "versusTextTap": "TAP!",
+  "versusTextTapRace": "سپرینټ ټپ کړئ",
+  "versusTextTapRaceInfo": "دواړه لوبغاړي د 10 ثانیو لپاره د امکان تر حده ګړندي خپل تڼۍ ټایپ کوي. تر ټولو لوړې نمرې وګټي.",
+  "versusTextThumbWar": "د ګوتو جنګ",
+  "versusTextThumbWarInfo": "لاسونه بند کړئ او هڅه وکړئ د بل لوبغاړي ګوتې د دریو ثانیو لپاره پین ​​کړئ.",
+  "versusTextTicTacToe": "ټیک ټیک پیر",
+  "versusTextTicTacToeInfo": "باران واخلئ. د ګټلو لپاره درې کرښه جوړه کړئ.",
+  "versusTextTrafficLight": "د ترافیکو رڼا",
+  "versusTextTrafficLightInfo": "زرغون ته انتظار وکړئ، بیا خپل تڼۍ ټایپ کړئ. یو نل پداسې حال کې چې سور یو غلط پیل دی او له لاسه ورکوي. ترټولو چټک غبرګون وګټي.",
+  "versusTextTurn": "ګرځول:",
+  "versusTextTwerkDuel": "Twerk دوه اړخیزه",
+  "versusTextTwerkDuelInfo": "دواړه لوبغاړي د لنډ ټرک نڅا ترسره کوي. ډله تر ټولو اصلي فعالیت ته رایه ورکوي؛ ګډون کول اختیاري دي.",
+  "versusTextVersus": "په مقابل کې",
+  "versusTextVs": "VS",
+  "versusTextWanted": "غوښتل",
+  "versusTextWantedFind": "موندل",
+  "versusTextWantedInfo": "په خپل ساحه کې د 35 خوځنده عکسونو په مینځ کې 3 سمون لرونکي عکسونه ومومئ. لومړی د ټولو 3 بریا موندلو لپاره. د 20 ثانیو وروسته، لوړې نمرې وګټي؛ مساوي نمرې یو مساوي دي.",
+  "versusTextWins": "وګټي!",
+  "volumeTooltip": "حجم",
+  "wait": "صبر وکړه...",
+  "webLoadGamesFailed": "لوبې نشي پورته کولی. خپل پیوستون چیک کړئ.",
+  "whatDoYouPreferUpper": "کوم یو غوره کوې؟",
+  "winsHidalgosToDistribute": "{count, plural, =1{د ورکولو لپاره ۱ ګیلاس ګټي} other{د ورکولو لپاره {count} ګیلاسونه ګټي}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{د ورکولو لپاره ۱ غوړپ ګټي} other{د ورکولو لپاره {count} غوړپونه ګټي}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "ما هېڅکله..."
+}

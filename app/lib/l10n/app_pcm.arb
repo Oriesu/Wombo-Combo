@@ -1,0 +1,604 @@
+{
+  "@@locale": "pcm",
+  "achievementDescription_christmas_list_switch": "For Christmas, move one player between Santa list of good pikin dem and stubborn pikin dem.",
+  "achievementDescription_countdown_100": "See 100 countdown questions.",
+  "achievementDescription_countdown_300": "See 300 countdown questions.",
+  "achievementDescription_countdown_all": "See all di countdown questions.",
+  "achievementDescription_daredevil_100": "See 100 dares.",
+  "achievementDescription_daredevil_all": "See all di dares.",
+  "achievementDescription_easter_eggs": "Find all di seven Easter eggs wey dem hide.",
+  "achievementDescription_filthy_rich": "Get 1,000 points for hand at once.",
+  "achievementDescription_generic_321_played": "Play 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Try all di game modes.",
+  "achievementDescription_generic_impostor_played": "Play Impostor one time.",
+  "achievementDescription_generic_most_likely_played": "Play Who Fit Most Likely.",
+  "achievementDescription_generic_never_played": "Play I Never Ever.",
+  "achievementDescription_generic_teams_played": "Play Team Challenges.",
+  "achievementDescription_generic_terrible_played": "Play Terrible Decisions.",
+  "achievementDescription_generic_truth_dare_played": "Play Truth or Dare.",
+  "achievementDescription_generic_versus_played": "Play Versus one time.",
+  "achievementDescription_halloween_jokers": "Discover all di four Halloween jokers from both packs of cards.",
+  "achievementDescription_horse_race_four_suits": "Win with all di four suits.",
+  "achievementDescription_horse_race_played": "Start one horse race.",
+  "achievementDescription_impostor_100": "Discover 100 different words wey ordinary players get for Impostor.",
+  "achievementDescription_impostor_all": "Discover all di words wey ordinary players get for Impostor.",
+  "achievementDescription_impostor_role_master": "For Impostor, use di same player win as civilian, impostor and infiltrator.",
+  "achievementDescription_minigame_explorer": "Play all di 13 mini-games wey dey di mini-game gallery.",
+  "achievementDescription_most_likely_legend": "See all di Who Fit Most Likely questions.",
+  "achievementDescription_never_100": "See 100 I Never Ever questions.",
+  "achievementDescription_never_300": "See 300 I Never Ever questions.",
+  "achievementDescription_never_500": "See 500 I Never Ever questions.",
+  "achievementDescription_never_all": "See all di I Never Ever questions.",
+  "achievementDescription_roulette_master_of_gambling": "Win bet on zero for roulette.",
+  "achievementDescription_roulette_place_your_bets": "Play roulette one time.",
+  "achievementDescription_team_challenge_champion": "See all di team challenges.",
+  "achievementDescription_terrible_decisions_expert": "See all di terrible decisions.",
+  "achievementDescription_truth_seeker": "See all di truth questions.",
+  "achievementDescription_wombo_combo_bottoms_up": "See all di drinking tasks.",
+  "achievementDescription_wombo_combo_champion": "Finish one Wombo Combo game.",
+  "achievementDescription_wombo_combo_geek": "See all di geek questions.",
+  "achievementDescription_wombo_combo_rulebook": "See all di rules.",
+  "achievementEasterEgg": "Easter egg wey dem hide",
+  "achievementsCount": "{completed} out of {total} don open",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "E no fit load your progress.",
+  "achievementsLocked": "Never open",
+  "achievementsPlayUnavailable": "Google Play Games no dey available. You fit see wetin you don achieve here.",
+  "achievementsRefreshProgress": "Update your progress",
+  "achievementsTitle": "Wetin you don achieve",
+  "achievementsUnlocked": "Don open",
+  "achievementTitle_christmas_list_switch": "Christmas: From one list to another",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Beginner",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Expert",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Legend",
+  "achievementTitle_daredevil_100": "Truth or Dare: Person Wey No Dey Fear",
+  "achievementTitle_daredevil_all": "Truth or Dare: Fearless II",
+  "achievementTitle_easter_eggs": "Easter: Egg hunter",
+  "achievementTitle_filthy_rich": "Rich well-well",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Countdown Don Start",
+  "achievementTitle_generic_all_played": "Party Mode Explorer",
+  "achievementTitle_generic_impostor_played": "Impostor: Dem dey suspect you",
+  "achievementTitle_generic_most_likely_played": "Who Fit Most Likely: First Pick",
+  "achievementTitle_generic_never_played": "I Never Ever: First Round",
+  "achievementTitle_generic_teams_played": "Team Challenges: Team Player",
+  "achievementTitle_generic_terrible_played": "Terrible Decisions: Hard Choice",
+  "achievementTitle_generic_truth_dare_played": "Truth or Dare: Na Your Turn",
+  "achievementTitle_generic_versus_played": "Versus: First face-off",
+  "achievementTitle_halloween_jokers": "Di four jokers of di end of di world",
+  "achievementTitle_horse_race_four_suits": "Horse Race: Four Card Suits",
+  "achievementTitle_horse_race_played": "Horse Race: Starting Line",
+  "achievementTitle_impostor_100": "Impostor: Oga for trick",
+  "achievementTitle_impostor_all": "Impostor: Legend",
+  "achievementTitle_impostor_role_master": "Master of all roles",
+  "achievementTitle_minigame_explorer": "Mini-game explorer",
+  "achievementTitle_most_likely_legend": "Who Fit Most Likely: Legend",
+  "achievementTitle_never_100": "I Never Ever: Beginner",
+  "achievementTitle_never_300": "I Never Ever: Regular",
+  "achievementTitle_never_500": "I Never Ever: Expert",
+  "achievementTitle_never_all": "I Never Ever: Legend",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Oga for Betting",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Put Una Bet",
+  "achievementTitle_team_challenge_champion": "Oga for Team Challenges",
+  "achievementTitle_terrible_decisions_expert": "Oga for Terrible Decisions",
+  "achievementTitle_truth_seeker": "Truth or Dare: Person Wey Dey Find Truth",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Drink Am Finish",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Champion",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rule Book",
+  "add": "Add",
+  "addNamesHint": "Add names",
+  "addNamesUnlockModes": "Add players make more game modes, challenges and questions open",
+  "adultWarning": "Dis app get adult matter and e mention alcohol. Na only adults suppose use am",
+  "appearanceApply": "Apply",
+  "appearanceBlue": "Blue",
+  "appearanceButton": "Bọtin {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Dark mode",
+  "appearanceEventInterface": "Event interface",
+  "appearanceGreen": "Green",
+  "appearanceInvalidColor": "White and black no dey allowed.",
+  "appearanceLightColor": "Light interface colour",
+  "appearanceNormalOnly": "E dey work for normal interface; events go keep their own colours.",
+  "appearanceRed": "Red",
+  "appearanceTitle": "How e dey look",
+  "appStartupFailed": "Wombo Combo no fit start.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Back",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Bet for di horse wey you think say e go win",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Blue team",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "With alcohol",
+  "bugReportAdditionalInfoHint": "Wetin happen? Wetin you expect make happen?",
+  "bugReportAdditionalInfoLabel": "More information",
+  "bugReportCategoryFunctionality": "How e dey work",
+  "bugReportCategoryOther": "Other",
+  "bugReportCategoryTranslation": "Translation",
+  "bugReportDiagnosticsNote": "Technical data from the current screen go join automatically. Player names no go join.",
+  "bugReportSend": "Send report",
+  "bugReportSendFailed": "E no fit send the report",
+  "bugReportSendFailedCopied": "E no fit send. We copy the report put for clipboard.",
+  "bugReportSending": "Dey send…",
+  "bugReportSent": "Report don send well",
+  "bugReportTitle": "Report error",
+  "bugReportTypeLabel": "Type of error",
+  "cellChallengeTitle": "Challenge",
+  "cellGeekQuestionTitle": "Geek question",
+  "cellLabel": "Square:",
+  "cellNumber": "Square {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Rule",
+  "changesSavedAutomatically": "Changes dey save by themselves",
+  "cheers": "Cheers 🍻",
+  "choose": "Choose:",
+  "christmasGoodTeam": "Good pikin dem",
+  "christmasNaughtyTeam": "Stubborn pikin dem",
+  "communistRoundContent": "COMMUNIST ROUND ☭: if one player must drink, everybody drink",
+  "communistRoundTitle": "COMMUNIST ROUND!",
+  "congratulations": "Congrats!",
+  "continueButton": "Continue",
+  "currentPlayers": "Players now ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "DARE",
+  "deck": "Deck",
+  "deckCards": "{count, plural, =0{0 cards} =1{1 card} other{{count} cards}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Cards wey dem throw",
+  "drawCard": "Pick card",
+  "drinkActionTitle": "Drink am!",
+  "drinkForEachMissing": "Drink for every one wey you miss",
+  "drinkingRules": "Rules for how to drink",
+  "drinksHidalgos": "{count, plural, =1{DRINK 1 GLASS} other{DRINK {count} GLASSES}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{DRINK 1 SIP} other{DRINK {count} SIPS}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Drink!",
+  "duplicateName": "Dis name don already dey",
+  "empty": "Empty",
+  "enterName": "Abeg put name",
+  "everyoneDrinks": "Everybody drink!",
+  "everyoneFinishesDrink": "Everybody finish dia drink!",
+  "everyoneWins": "Everybody win!",
+  "firstPlayer": "First player",
+  "fortuneWheel": "Luck Wheel",
+  "frikiQuestionPenalty": "Anybody wey no fit think of another one, or repeat one, finish im drink",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Error: Dem never set up di board",
+  "gameDrinkRoulette": "Drink Roulette",
+  "gameHorseRace": "Horse Race",
+  "gameImpostor": "Pretender",
+  "gameMostLikely": "Who fit most likely...?",
+  "gameTerribleDecisions": "Terrible Decisions",
+  "gameTruthDare": "Truth or Dare",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "I never ever",
+  "hidalgoCount": "{count, plural, =1{1 glass} other{{count} glasses}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Open di app one time to activate di widget",
+  "horseRaceProgressA11y": "{suit}: stage {position} out of {total}",
+  "impostorTextAllImpostorsFound": "Una don find all the pretenders!",
+  "impostorTextAtLeastThree": "Una need at least 3 players.",
+  "impostorTextBeginDiscussion": "Start discussion",
+  "impostorTextChooseElimination": "Choose who go comot. You no fit vote for yourself.",
+  "impostorTextConfirmVote": "Confirm vote",
+  "impostorTextDescribeWords": "Describe the words without saying the words themselves. Find who dey pretend.",
+  "impostorTextEliminatedPlayer": "Player wey comot",
+  "impostorTextEveryonesRoles": "Everybody's role",
+  "impostorTextFinishRevealRoles": "Finish and show everybody's role",
+  "impostorTextFirstToSpeak": "Who go talk first",
+  "impostorTextGameOver": "Game don finish",
+  "impostorTextHideCard": "Hide card",
+  "impostorTextImpostor": "Pretender",
+  "impostorTextImpostorCard": "Na you be the pretender. Try blend in!",
+  "impostorTextImpostorCounter": "Pretenders (no word)",
+  "impostorTextImpostorsWin": "Pretenders don reach or pass the number of other players wey remain.",
+  "impostorTextKeyWords": "Key words",
+  "impostorTextKeyWordsInfo": "Choose at most one key word for every two normal players, up to three words altogether. Share the words so each player get only one card.",
+  "impostorTextManualVotingInfo": "Make una decide how una wan vote. The app no go collect those votes.",
+  "impostorTextMultipleRounds": "More than one voting round",
+  "impostorTextMultipleRoundsInfo": "Continue until una find all the pretenders or their number equal the other players wey remain.",
+  "impostorTextNewGame": "New game",
+  "impostorTextNextPlayer": "Next player",
+  "impostorTextNextRound": "Next round",
+  "impostorTextPassTo": "Pass am give",
+  "impostorTextPassVoter": "Pass the phone give the person wey wan vote. Nobody else suppose see their choice.",
+  "impostorTextPlayerCount": "{count} players",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Normal player",
+  "impostorTextRevealCard": "Show card",
+  "impostorTextRoleLimits": "Pretenders must be less than half of all players. Pretenders and secret players together must not pass half of all players.",
+  "impostorTextRoleValue": "Role: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Round {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Your secret card",
+  "impostorTextSecretVoting": "Secret vote",
+  "impostorTextSecretVotingInfo": "Each person vote where others no fit see.",
+  "impostorTextSeeFinalResult": "See final result",
+  "impostorTextSetUpGame": "Set the game",
+  "impostorTextShowCandidates": "Show who una fit vote for",
+  "impostorTextStartError": "The game no fit start. Check the settings.",
+  "impostorTextStartGame": "Start game",
+  "impostorTextStartSecretVoting": "Start secret vote",
+  "impostorTextTimeToGiveClues": "Time to give clues!",
+  "impostorTextUndercover": "Secret player",
+  "impostorTextUndercoverCounter": "Secret players (similar word)",
+  "impostorTextUndercoverInfo": "The secret player see a different word and no know their own role.",
+  "impostorTextVoteAgain": "Vote again",
+  "impostorTextVotesCount": "{count} votes",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Voting don finish.",
+  "impostorTextVotingResults": "Voting result",
+  "impostorTextVotingTie": "Na draw: nobody go comot.",
+  "lastPlayer": "Last player",
+  "losingTeamDrinks": "Di team wey lose go drink",
+  "managePlayers": "Manage players",
+  "managePlayersButton": "Manage players",
+  "manageTeam": "Manage team",
+  "mostLikelyUpper": "WHO FIT MOST LIKELY...?",
+  "myBets": "My bets:",
+  "nameTooLong": "Di name no fit pass 15 character",
+  "next": "Next",
+  "nextChallenge": "Next challenge",
+  "nextPlayer": "Next player",
+  "noBetsYet": "No bet yet",
+  "noChanges": "NO CHANGE",
+  "placeYourBets": "Put una bet!",
+  "playAgain": "Play again",
+  "playerNameHint": "Player name",
+  "playersLabel": "Players:",
+  "playersReady": "{count, plural, =1{1 player ready} other{{count} players ready}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} don win di game",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Everybody answer; di minority drink",
+  "preferenceTitle": "Which one you go rather?",
+  "previous": "Previous",
+  "privacyOptionsTooltip": "Privacy choices",
+  "raceAboutToStart": "Di race wan start!",
+  "redTeam": "Red team",
+  "rewardShop_balance": "Balance",
+  "rewardShop_billiards": "Billiard ball",
+  "rewardShop_bowling": "Bowling pin",
+  "rewardShop_bunny": "Easter rabbit",
+  "rewardShop_buy": "Buy am",
+  "rewardShop_can": "Can of soft drink",
+  "rewardShop_controller": "Game controller",
+  "rewardShop_dart": "Dart",
+  "rewardShop_disco": "Disco ball",
+  "rewardShop_fortuneWheel": "Wheel of luck",
+  "rewardShop_gift": "Father Christmas",
+  "rewardShop_glass": "Empty glass",
+  "rewardShop_heel": "High heel shoe",
+  "rewardShop_horse": "Horse",
+  "rewardShop_ice": "Ice block",
+  "rewardShop_images": "Player icons",
+  "rewardShop_impostor": "Person wey dey pretend",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Link players together",
+  "rewardShop_manualIcons": "Choose player icons",
+  "rewardShop_nextRefresh": "E go refresh after {time}",
+  "rewardShop_phone": "Phone",
+  "rewardShop_pumpkin": "Pumpkin",
+  "rewardShop_soda": "Bottle of soft drink",
+  "rewardShop_title": "Reward shop",
+  "rouletteBlack": "Black",
+  "rouletteBlackUpper": "BLACK",
+  "rouletteColorResult": "Color: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Column 1",
+  "rouletteColumnThree": "Column 3",
+  "rouletteColumnTwo": "Column 2",
+  "rouletteEven": "Even",
+  "rouletteEvenUpper": "EVEN",
+  "rouletteFirstDozen": "1st dozen",
+  "rouletteGreen": "Green",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Odd",
+  "rouletteOddUpper": "ODD",
+  "roulettePayoutTwoToOne": "2 to 1",
+  "rouletteRed": "Red",
+  "rouletteRedUpper": "RED",
+  "rouletteResult": "Roulette result",
+  "rouletteSecondDozen": "2nd dozen",
+  "rouletteThirdDozen": "3rd dozen",
+  "secondsRemaining": "seconds remain",
+  "selectedPlayerDrinks": "Di player wey dem choose drink",
+  "sipCount": "{count, plural, =1{1 sip} other{{count} sips}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Skip timer",
+  "spinRoulette": "Spin roulette",
+  "startRace": "Start race",
+  "startTimer": "Start timer",
+  "suitBastos": "Clubs",
+  "suitCopas": "Cups",
+  "suitEspadas": "Swords",
+  "suitOros": "Coins",
+  "supportLicenses": "About Wombo Combo",
+  "supportOnlineProjects": "You fit help me keep my projects online!",
+  "supportOpenLinkFailed": "E no fit open di link.",
+  "supportOtherProjects": "Oda projects",
+  "supportProjectTooltip": "Support dis project",
+  "tapAnywhereToContinue": "Tap anywhere to continue",
+  "tapDiceToRoll": "Tap di dice\nmake e roll",
+  "tapToSkip": "Tap to skip",
+  "teams": "Teams",
+  "thanksForPlaying": "Thanks for playing Wombo Combo!",
+  "thoseWhoDidDrink": "People wey don do am or wey person don do am to, make dem drink! 🍻",
+  "timeUp": "Time don finish!",
+  "truthTitle": "Truth",
+  "truthUpper": "TRUTH",
+  "turnOf": "Na turn of:",
+  "versusTextArmWrestle": "Arm wrestling",
+  "versusTextArmWrestleInfo": "Put una elbows for table wey strong, hold each other's hand, then try push the other person's hand down. Stop sharp-sharp if e pain.",
+  "versusTextBetPrompt": "Who you think go win? Make una place una bets!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Collect card",
+  "versusTextBlackjackInfo": "Each player go collect two cards. You fit collect more or stop. Person wey get highest total wey no pass 21 go win.",
+  "versusTextBlackjackStand": "Stop",
+  "versusTextBoardMatch": "---- and ---- go compete for ****",
+  "versusTextCard": "Card",
+  "versusTextCardMatch": "Cards wey match",
+  "versusTextCardMatchCorrect": "You correct! +1",
+  "versusTextCardMatchFalse": "You miss am! -1",
+  "versusTextCardMatchInfo": "Watch the two cards for 20 seconds. When both get the same value, tap your button before the other person. If you tap first and correct, you get 1 point. If you tap when dem different, you lose 1 point. Who get more points win.",
+  "versusTextCardMatchRound": "Pair",
+  "versusTextCardMatchTap": "DEM MATCH!",
+  "versusTextCardRank": "card value",
+  "versusTextCell": "Box",
+  "versusTextClockPass": "Pass the phone give",
+  "versusTextClockRunning": "The time hide. Try stop am as close to five seconds as you fit.",
+  "versusTextClockStart": "Start timer",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Target na 5.000 seconds",
+  "versusTextClose": "Close",
+  "versusTextClover": "clover",
+  "versusTextCoin": "coin",
+  "versusTextCrown": "crown",
+  "versusTextDanceDuel": "Dance challenge",
+  "versusTextDanceDuelInfo": "Both of una dance for 20 seconds to song or beat wey the group choose. The other people choose who win.",
+  "versusTextDiamond": "diamond",
+  "versusTextDiceDuel": "Dice challenge",
+  "versusTextDiceDuelInfo": "Each player go throw one dice. Na bigger number go win; if numbers equal, na draw.",
+  "versusTextDiceRoll": "Throw dice",
+  "versusTextDraw": "Na draw!",
+  "versusTextEmptyCell": "nothing dey inside",
+  "versusTextFaceDown": "face down",
+  "versusTextFashionShow": "Catwalk challenge",
+  "versusTextFashionShowInfo": "Take turns show your own special catwalk. Each person get up to 20 seconds. The group vote for the best catwalk.",
+  "versusTextFlexibilityDuel": "Stretch challenge",
+  "versusTextFlexibilityDuelInfo": "Stand with your knees straight and try touch your toes. Who reach farther without bending their knees win. No force the stretch.",
+  "versusTextFloorRaceDuel": "Floor race",
+  "versusTextFloorRaceDuelInfo": "For floor wey clear and safe, lie down with una legs together and arms by una sides. Race to one nearby finish line wey una agree on, without standing up. Stop if body no feel comfortable.",
+  "versusTextHeart": "heart",
+  "versusTextHigher": "Higher",
+  "versusTextHigherContinue": "Next card",
+  "versusTextHigherCorrect": "You correct!",
+  "versusTextHigherLower": "Higher or lower?",
+  "versusTextHigherLowerInfo": "Take turns with the phone. Each person guess five times whether the next card go higher or lower. Ace na the highest. Who guess correct pass win.",
+  "versusTextHigherPass": "Pass the phone give",
+  "versusTextHigherProgress": "Your guess",
+  "versusTextHigherReady": "Show my card",
+  "versusTextHigherWrong": "You miss am!",
+  "versusTextHighFive": "Who quick pass?",
+  "versusTextHighFiveInfo": "Stretch una hands out. Try touch the other person's hand before dem pull am away. Change roles after each try.",
+  "versusTextJokeDuel": "Dry joke challenge",
+  "versusTextJokeDuelInfo": "Take turns tell silly jokes without laughing. Who first laugh lose. If nobody laugh, the group choose who funny pass.",
+  "versusTextLightFalseStart": "You start too early",
+  "versusTextLightFinished": "E don finish",
+  "versusTextLightNoReaction": "You no react",
+  "versusTextLightNow": "GO!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightWait": "WAIT",
+  "versusTextLower": "Lower",
+  "versusTextMatched": "dem match",
+  "versusTextMemory": "Memory",
+  "versusTextMemoryInfo": "Find cards wey match. If you find one pair, you go play again.",
+  "versusTextObjectFlirtDuel": "Sweet-talk an object",
+  "versusTextObjectFlirtDuelInfo": "Each person sweet-talk one object, like lamp or cushion, in a playful and creative way. The group vote for who funny pass.",
+  "versusTextOddsEvens": "Odd or even",
+  "versusTextOddsEvensInfo": "Choose odd or even, then both of una show from 0 to 5 fingers at the same time. Add all the fingers to know who win.",
+  "versusTextParanormalStoryDuel": "Strange stories",
+  "versusTextParanormalStoryDuelInfo": "Each person tell their strangest story about something mysterious or supernatural. The group vote for the story wey impress dem pass.",
+  "versusTextPerfectTimer": "Stopwatch challenge",
+  "versusTextPerfectTimerInfo": "Each person secretly try stop the timer exactly for 5.000 seconds. Pass the phone after your turn. Who near the time pass win.",
+  "versusTextPoker": "Five-card poker",
+  "versusTextPokerDraw": "Confirm my cards",
+  "versusTextPokerIntro": "Each person get five cards and fit change up to three. Person wey get the best cards win. Pass the phone when your turn finish.",
+  "versusTextPokerPass": "Pass the phone give the player wey their name show. Na only that person suppose see their cards.",
+  "versusTextPokerReveal": "Show my cards",
+  "versusTextPokerSelection": "Choose up to three cards to change, or keep all five.",
+  "versusTextPong": "Old-school Pong",
+  "versusTextPongField": "Hold phone upright to play Pong. Move the top or bottom paddle left and right.",
+  "versusTextPongInfo": "Each person control the paddle for their own end of the phone. Who first reach 3 points win.",
+  "versusTextPrecision": "Aim well",
+  "versusTextPrecisionAttempt": "Try",
+  "versusTextPrecisionInfo": "Both of una stop una own moving marker as close to the middle as una fit. Each person get 3 tries and una get 15 seconds altogether. Each try fit give up to 100 points. Who get more points altogether win.",
+  "versusTextPrecisionLast": "Last try",
+  "versusTextPrecisionPoints": "points",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionTarget": "Stop the moving marker for the middle",
+  "versusTextPushUpDuel": "Push-up challenge",
+  "versusTextPushUpDuelInfo": "Both of una do as many push-ups as una fit control well for 20 seconds. Count only the ones wey una finish properly. Who do more win. Stop if e pain.",
+  "versusTextRockPaper": "Stone, paper, scissors",
+  "versusTextRockPaperInfo": "Count reach three, then both of una show stone, paper or scissors. Who win two out of three rounds win.",
+  "versusTextSpade": "spade",
+  "versusTextSquatDuel": "Squat challenge",
+  "versusTextSquatDuelInfo": "Both of una do as many squats as una fit control well for 20 seconds. Count only the ones wey una finish properly. Who do more win. Stop if e pain.",
+  "versusTextStaring": "Who go look away first?",
+  "versusTextStaringInfo": "Look each other for eye. Who first blink or laugh lose.",
+  "versusTextStart": "Start",
+  "versusTextTap": "TAP!",
+  "versusTextTapRace": "Who fit tap pass?",
+  "versusTextTapRaceInfo": "Both of una tap una own button as fast as una fit for 10 seconds. Who get more points win.",
+  "versusTextThumbWar": "Thumb fight",
+  "versusTextThumbWarInfo": "Hold each other's hand and try pin the other person's thumb down for three seconds.",
+  "versusTextTicTacToe": "Three for one line",
+  "versusTextTicTacToeInfo": "Make una take turns. Arrange three for one line to win.",
+  "versusTextTrafficLight": "Traffic light",
+  "versusTextTrafficLightInfo": "Wait make the light turn green, then tap your own button. If you tap when e still red, you start too early and you lose. Who react first win.",
+  "versusTextTurn": "Na this person's turn:",
+  "versusTextTwerkDuel": "Twerk challenge",
+  "versusTextTwerkDuelInfo": "Both of una do small twerk dance. The group vote for the person wey show the most original style. You fit choose whether you wan join.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Find am",
+  "versusTextWantedFind": "Find",
+  "versusTextWantedInfo": "Find the 3 pictures wey match among the 35 moving pictures for your own side. Who first find all 3 win. After 20 seconds, who get more points win. If points equal, na draw.",
+  "versusTextWins": "don win!",
+  "volumeTooltip": "Sound level",
+  "wait": "Wait...",
+  "webLoadGamesFailed": "E no fit load di games. Check your network.",
+  "whatDoYouPreferUpper": "WHICH ONE YOU GO RATHER?",
+  "winsHidalgosToDistribute": "{count, plural, =1{WIN 1 GLASS TO GIVE PERSON} other{WIN {count} GLASSES TO GIVE PEOPLE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WIN 1 SIP TO GIVE PERSON} other{WIN {count} SIPS TO GIVE PEOPLE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "I NEVER EVER"
+}

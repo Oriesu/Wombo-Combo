@@ -1,0 +1,604 @@
+{
+  "@@locale": "uz",
+  "achievementDescription_christmas_list_switch": "Rojdestvoda o‘yinchini Santaning yaxshi va sho‘x bolalar ro‘yxatlari orasida almashtir.",
+  "achievementDescription_countdown_100": "100 ta ortga hisoblash ko'rsatmalarini toping.",
+  "achievementDescription_countdown_300": "300 ta orqaga hisoblash ko'rsatmalarini kashf eting.",
+  "achievementDescription_countdown_all": "Har bir ortga hisoblash taklifini toping.",
+  "achievementDescription_daredevil_100": "100 ta jasoratni kashf eting.",
+  "achievementDescription_daredevil_all": "Har bir jasoratni kashf eting.",
+  "achievementDescription_easter_eggs": "Yashirilgan yettita Pasxa tuxumini top.",
+  "achievementDescription_filthy_rich": "Bir vaqtning o‘zida 1 000 ochkoga ega bo‘l.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! o'ynang.",
+  "achievementDescription_generic_all_played": "Barcha o‘yin rejimlarini kashf et.",
+  "achievementDescription_generic_impostor_played": "Aldamchini bir marta o‘yna.",
+  "achievementDescription_generic_most_likely_played": "Katta ehtimol bilan o'ynang.",
+  "achievementDescription_generic_never_played": "Hech qachon men hech qachon o'ynang.",
+  "achievementDescription_generic_teams_played": "Jamoaviy sinovlar o'ynang.",
+  "achievementDescription_generic_terrible_played": "Dahshatli qarorlarni o'ynang.",
+  "achievementDescription_generic_truth_dare_played": "Haqiqatmi yoki jasoratmi o'ynang.",
+  "achievementDescription_generic_versus_played": "Duelni bir marta o‘yna.",
+  "achievementDescription_halloween_jokers": "Ikkala karta dastasidagi to‘rtta Xellouin jokerini top.",
+  "achievementDescription_horse_race_four_suits": "To'rtta kostyumning har biri bilan g'alaba qozoning.",
+  "achievementDescription_horse_race_played": "Ot poygasini boshlang.",
+  "achievementDescription_impostor_100": "Aldamchida oddiy o‘yinchilarning 100 xil so‘zini top.",
+  "achievementDescription_impostor_all": "Aldamchida oddiy o‘yinchilarning barcha so‘zlarini top.",
+  "achievementDescription_impostor_role_master": "Impostor o‘yinida bir xil o‘yinchi bilan fuqaro, soxtakor va yashirin agent sifatida g‘alaba qozon.",
+  "achievementDescription_minigame_explorer": "Mini-o‘yinlar galereyasidagi 13 ta mini-o‘yinning barchasini o‘yna.",
+  "achievementDescription_most_likely_legend": "Har bir \"Ehtimol\" taklifini toping.",
+  "achievementDescription_never_100": "Men hech qachon ega bo'lmagan 100 ta taklifni kashf eting.",
+  "achievementDescription_never_300": "Men hech qachon ega bo‘lmagan 300 ta taklifni kashf eting.",
+  "achievementDescription_never_500": "Men hech qachon boʻlmagan 500 ta taklifni kashf eting.",
+  "achievementDescription_never_all": "Hech qachon ega bo'lmagan har bir taklifni kashf eting.",
+  "achievementDescription_roulette_master_of_gambling": "Ruletka garovini nolga kiriting.",
+  "achievementDescription_roulette_place_your_bets": "Ruletkani bir marta o'ynang.",
+  "achievementDescription_team_challenge_champion": "Har bir jamoaviy muammoni kashf eting.",
+  "achievementDescription_terrible_decisions_expert": "Har qanday dahshatli qarorni bilib oling.",
+  "achievementDescription_truth_seeker": "Har bir haqiqatni kashf qiling.",
+  "achievementDescription_wombo_combo_bottoms_up": "Har bir ichimlik taklifini bilib oling.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo oʻyinini tugating.",
+  "achievementDescription_wombo_combo_geek": "Har bir geek savolini toping.",
+  "achievementDescription_wombo_combo_rulebook": "Har bir qoidani bilib oling.",
+  "achievementEasterEgg": "Yashirilgan Pasxa tuxumi",
+  "achievementsCount": "{total} raqamining {completed} raqami ochildi",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Jarayon yuklanmadi.",
+  "achievementsLocked": "Qulflangan",
+  "achievementsPlayUnavailable": "Google Play Games mavjud emas. Siz o'z yutuqlaringizni shu yerda ko'rishingiz mumkin.",
+  "achievementsRefreshProgress": "Jarayonni yangilash",
+  "achievementsTitle": "Yutuqlar",
+  "achievementsUnlocked": "Qulfdan chiqarilgan",
+  "achievementTitle_christmas_list_switch": "Rojdestvo: Bir ro‘yxatdan boshqasiga",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Yangi o‘yinchi",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Ekspert",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Afsona",
+  "achievementTitle_daredevil_100": "Haqiqat yoki jasorat: Jasur o‘yinchi",
+  "achievementTitle_daredevil_all": "Haqiqat yoki jasorat: Jasur o‘yinchi II",
+  "achievementTitle_easter_eggs": "Pasxa: Tuxum ovchisi",
+  "achievementTitle_filthy_rich": "O‘ta boy",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Ortga hisoblash boshlandi",
+  "achievementTitle_generic_all_played": "Partiya rejimi Explorer",
+  "achievementTitle_generic_impostor_played": "Aldamchi: Shubha ostida",
+  "achievementTitle_generic_most_likely_played": "Katta ehtimollik: Birinchi tanlov",
+  "achievementTitle_generic_never_played": "Men hech qachon: Birinchi tur",
+  "achievementTitle_generic_teams_played": "Jamoa muammolari: Jamoa o'yinchisi",
+  "achievementTitle_generic_terrible_played": "Dahshatli qarorlar: qiyin tanlov",
+  "achievementTitle_generic_truth_dare_played": "Haqiqat yoki jasorat: sizning harakatingiz",
+  "achievementTitle_generic_versus_played": "Duel: Birinchi bellashuv",
+  "achievementTitle_halloween_jokers": "Qiyomatning to‘rt jokeri",
+  "achievementTitle_horse_race_four_suits": "Ot poygasi: to'rtta kostyum",
+  "achievementTitle_horse_race_played": "Ot poygasi: boshlang'ich chiziq",
+  "achievementTitle_impostor_100": "Aldamchi: Aldov ustasi",
+  "achievementTitle_impostor_all": "Aldamchi: Afsona",
+  "achievementTitle_impostor_role_master": "Barcha rollar ustasi",
+  "achievementTitle_minigame_explorer": "Mini-o‘yinlar tadqiqotchisi",
+  "achievementTitle_most_likely_legend": "Katta ehtimol bilan afsona",
+  "achievementTitle_never_100": "Men hech qachon bo'lmaganman: Yangi o‘yinchi",
+  "achievementTitle_never_300": "Menda hech qachon bo'lmagan: muntazam",
+  "achievementTitle_never_500": "Men hech qachon bo'lmaganman: ekspert",
+  "achievementTitle_never_all": "Menda hech qachon: afsona",
+  "achievementTitle_roulette_master_of_gambling": "Ruletka: Qimor o'yinlari ustasi",
+  "achievementTitle_roulette_place_your_bets": "Ruletka: pul tikish",
+  "achievementTitle_team_challenge_champion": "Jamoaviy sinovlar chempioni",
+  "achievementTitle_terrible_decisions_expert": "Dahshatli qarorlar bo'yicha mutaxassis",
+  "achievementTitle_truth_seeker": "Haqiqat yoki jasorat: haqiqat izlovchi",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Pastdan yuqoriga",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Chempion",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Qoidalar kitobi",
+  "add": "Qo‘shish",
+  "addNamesHint": "Ismlarni qo‘sh",
+  "addNamesUnlockModes": "Ko‘proq rejim, topshiriq va savollarni ochish uchun o‘yinchilar qo‘sh",
+  "adultWarning": "Bu ilovada kattalar uchun mavzular va alkogolga oid eslatmalar bor. Faqat kattalar uchun mo‘ljallangan",
+  "appearanceApply": "Qo‘llash",
+  "appearanceBlue": "Ko‘k",
+  "appearanceButton": "{n}-tugma",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Qorong‘i rejim",
+  "appearanceEventInterface": "Tadbirlar interfeysi",
+  "appearanceGreen": "Yashil",
+  "appearanceInvalidColor": "Oq va qora ranglarga ruxsat yo‘q.",
+  "appearanceLightColor": "Yorug‘ interfeys rangi",
+  "appearanceNormalOnly": "Oddiy interfeysga qo‘llanadi; tadbirlar o‘z ranglarini saqlaydi.",
+  "appearanceRed": "Qizil",
+  "appearanceTitle": "Ko‘rinish",
+  "appStartupFailed": "Boshlanmadi Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Orqaga",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Yutadi deb o‘ylagan otingga garov qo‘y",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Ko‘k jamoa",
+  "boardModeNormal": "Oddiy",
+  "boardModeWithAlcohol": "Alkogol bilan",
+  "bugReportAdditionalInfoHint": "Nima bo‘ldi? Nima bo‘lishini kutgandingiz?",
+  "bugReportAdditionalInfoLabel": "Qo‘shimcha ma’lumot",
+  "bugReportCategoryFunctionality": "Ishlash",
+  "bugReportCategoryOther": "Boshqa",
+  "bugReportCategoryTranslation": "Tarjima",
+  "bugReportDiagnosticsNote": "Joriy ekranning texnik ma’lumotlari avtomatik ravishda qo‘shiladi. O‘yinchilar ismlari qo‘shilmaydi.",
+  "bugReportSend": "Hisobot yuborish",
+  "bugReportSendFailed": "Hisobotni yuborib bo‘lmadi",
+  "bugReportSendFailedCopied": "Yuborib bo‘lmadi. Hisobot vaqtinchalik xotiraga nusxalandi.",
+  "bugReportSending": "Yuborilmoqda…",
+  "bugReportSent": "Hisobot muvaffaqiyatli yuborildi",
+  "bugReportTitle": "Xato haqida xabar berish",
+  "bugReportTypeLabel": "Xato turi",
+  "cellChallengeTitle": "Sinov",
+  "cellGeekQuestionTitle": "Gik savoli",
+  "cellLabel": "Katak:",
+  "cellNumber": "Katak {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Qoida",
+  "changesSavedAutomatically": "O‘zgarishlar avtomatik saqlanadi",
+  "cheers": "Sog‘liq uchun 🍻",
+  "choose": "Tanla:",
+  "christmasGoodTeam": "Odobli bolalar",
+  "christmasNaughtyTeam": "Sho‘x bolalar",
+  "communistRoundContent": "KOMMUNISTIK RAUND ☭: bir o‘yinchi ichishi kerak bo‘lsa, hamma ichadi",
+  "communistRoundTitle": "KOMMUNISTIK RAUND!",
+  "congratulations": "Tabriklaymiz!",
+  "continueButton": "Davom etish",
+  "currentPlayers": "Hozirgi o‘yinchilar ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "JUR’AT",
+  "deck": "Karta dastasi",
+  "deckCards": "{count, plural, =0{0 ta karta} =1{1 ta karta} other{{count} ta karta}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Tashlangan kartalar",
+  "drawCard": "Karta ol",
+  "drinkActionTitle": "Ichib yubor!",
+  "drinkForEachMissing": "Ayta olmagan har biri uchun ich",
+  "drinkingRules": "Spirtli ichimlik ichish qoidalari",
+  "drinksHidalgos": "{count, plural, =1{1 STAKAN ICH} other{{count} STAKAN ICH}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 QULTUM ICH} other{{count} QULTUM ICH}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ich!",
+  "duplicateName": "Bu ism allaqachon mavjud",
+  "empty": "Bo‘sh",
+  "enterName": "Iltimos, ism kiriting",
+  "everyoneDrinks": "Hamma ichadi!",
+  "everyoneFinishesDrink": "Hamma ichimligini tugatadi!",
+  "everyoneWins": "Hamma g‘alaba qozonadi!",
+  "firstPlayer": "Birinchi o‘yinchi",
+  "fortuneWheel": "Omad g‘ildiragi",
+  "frikiQuestionPenalty": "Bilmay qolgan yoki takrorlagan o‘z ichimligini tugatadi",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Xato: Kengash sozlanmagan",
+  "gameDrinkRoulette": "Ichimlik ruletkasi",
+  "gameHorseRace": "Ot poygasi",
+  "gameImpostor": "Firibgar",
+  "gameMostLikely": "Kim ko‘proq ehtimol bilan...?",
+  "gameTerribleDecisions": "Dahshatli tanlovlar",
+  "gameTruthDare": "Haqiqat yoki jur’at",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Men hech qachon...",
+  "hidalgoCount": "{count, plural, =1{1 stakan} other{{count} stakan}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Vidjetni faollashtirish uchun ilovani bir marta och",
+  "horseRaceProgressA11y": "{suit}: bosqich {position}, jami {total}",
+  "impostorTextAllImpostorsFound": "Barcha firibgarlar topildi!",
+  "impostorTextAtLeastThree": "Kamida 3 nafar futbolchi kerak.",
+  "impostorTextBeginDiscussion": "Munozarani boshlang",
+  "impostorTextChooseElimination": "Kimni yo'q qilishni tanlang. Siz o'zingiz uchun ovoz bera olmaysiz.",
+  "impostorTextConfirmVote": "Ovoz berishni tasdiqlang",
+  "impostorTextDescribeWords": "Describe the words without saying them directly. Find out who is pretending.",
+  "impostorTextEliminatedPlayer": "Chiqarilgan futbolchi",
+  "impostorTextEveryonesRoles": "Hammaning rollari",
+  "impostorTextFinishRevealRoles": "Rollarni tugating va oching",
+  "impostorTextFirstToSpeak": "Birinchi so'z",
+  "impostorTextGameOver": "O'yin tugadi",
+  "impostorTextHideCard": "Kartani yashirish",
+  "impostorTextImpostor": "Firibgar",
+  "impostorTextImpostorCard": "Siz firibgarsiz. O‘zingizni fosh qilmang!",
+  "impostorTextImpostorCounter": "Firibgarlar (so'z yo'q)",
+  "impostorTextImpostorsWin": "Impostorlar qolgan o'yinchilarga teng yoki ulardan ko'p.",
+  "impostorTextKeyWords": "Kalit so'zlar",
+  "impostorTextKeyWordsInfo": "Har ikki oddiy fuqaro uchun maksimal bitta kalit so'z (uchtagacha). So'zlar taqsimlanadi: har bir o'yinchi faqat bitta kartani oladi.",
+  "impostorTextManualVotingInfo": "Qanday ovoz berishni o‘zingiz hal qiling. Ilova bu ovozlarni hisobga olmaydi.",
+  "impostorTextMultipleRounds": "Bir nechta ovoz berish raundlari",
+  "impostorTextMultipleRoundsInfo": "Barcha firibgarlar topilmaguncha yoki ular qolgan boshqa o'yinchilar soniga tenglashguncha takrorlang.",
+  "impostorTextNewGame": "Yangi o'yin",
+  "impostorTextNextPlayer": "Keyingi o'yinchi",
+  "impostorTextNextRound": "Keyingi tur",
+  "impostorTextPassTo": "ga o'tish",
+  "impostorTextPassVoter": "Qurilmani ovoz beradigan o‘yinchiga uzating. Tanlovni boshqa hech kim ko‘rmasligi kerak.",
+  "impostorTextPlayerCount": "{count} o'yinchi",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Muntazam",
+  "impostorTextRevealCard": "Ochiq karta",
+  "impostorTextRoleLimits": "Firibgarlar: qat'iy yarmidan kam. Firibgarlar va yashirin birlashgan: o'yinchilarning ko'pi yarmi.",
+  "impostorTextRoleValue": "Rol: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Tur {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Sizning maxfiy kartangiz",
+  "impostorTextSecretVoting": "Yashirin ovoz berish",
+  "impostorTextSecretVotingInfo": "Har bir o'yinchi alohida ovoz beradi.",
+  "impostorTextSeeFinalResult": "Yakuniy natijaga qarang",
+  "impostorTextSetUpGame": "O'yinni sozlash",
+  "impostorTextShowCandidates": "Nomzodlarni ko'rsatish",
+  "impostorTextStartError": "O'yinni boshlay olmadi. Sozlamalarni tekshiring.",
+  "impostorTextStartGame": "O'yinni boshlang",
+  "impostorTextStartSecretVoting": "Yashirin ovoz berishni boshlang",
+  "impostorTextTimeToGiveClues": "Maslahatlar berish vaqti keldi!",
+  "impostorTextUndercover": "Yashirin",
+  "impostorTextUndercoverCounter": "Yashirin (shunga o'xshash so'z)",
+  "impostorTextUndercoverInfo": "Yashirin o'yinchi boshqa so'zni ko'radi va ularning rolini bilmaydi.",
+  "impostorTextVoteAgain": "Yana ovoz bering",
+  "impostorTextVotesCount": "{count} ovoz",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Ovoz berish tugallandi.",
+  "impostorTextVotingResults": "Ovoz berish natijalari",
+  "impostorTextVotingTie": "Galstuk: hech kim o'tkazib yuborilmaydi.",
+  "lastPlayer": "Oxirgi o‘yinchi",
+  "losingTeamDrinks": "Yutqazgan jamoa ichadi",
+  "managePlayers": "O‘yinchilarni boshqarish",
+  "managePlayersButton": "O‘yinchilarni boshqarish",
+  "manageTeam": "Jamoani boshqarish",
+  "mostLikelyUpper": "KIM KO‘PROQ EHTIMOL BILAN...?",
+  "myBets": "Mening garovlarim:",
+  "nameTooLong": "Ism 15 ta belgidan uzun bo‘lishi mumkin emas",
+  "next": "Keyingi",
+  "nextChallenge": "Keyingi sinov",
+  "nextPlayer": "Keyingi o‘yinchi",
+  "noBetsYet": "Hali garov yo‘q",
+  "noChanges": "O‘ZGARISH YO‘Q",
+  "placeYourBets": "Garovlaringizni qo‘ying!",
+  "playAgain": "Yana o‘ynash",
+  "playerNameHint": "O‘yinchi ismi",
+  "playersLabel": "O‘yinchilar:",
+  "playersReady": "{count, plural, =1{1 o‘yinchi tayyor} other{{count} o‘yinchi tayyor}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} o‘yinda yutdi",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Hamma javob beradi, ozchilik ichadi",
+  "preferenceTitle": "Qaysinisini tanlarding?",
+  "previous": "Oldingi",
+  "privacyOptionsTooltip": "Maxfiylik imkoniyatlari",
+  "raceAboutToStart": "Poyga boshlanmoqda!",
+  "redTeam": "Qizil jamoa",
+  "rewardShop_balance": "Qoldiq",
+  "rewardShop_billiards": "Bilyard shari",
+  "rewardShop_bowling": "Bouling kegli",
+  "rewardShop_bunny": "Pasxa quyoni",
+  "rewardShop_buy": "Sotib olish",
+  "rewardShop_can": "Gazli ichimlik bankasi",
+  "rewardShop_controller": "O‘yin boshqaruvchisi",
+  "rewardShop_dart": "Darts o‘qi",
+  "rewardShop_disco": "Disko shari",
+  "rewardShop_fortuneWheel": "Omad g‘ildiragi",
+  "rewardShop_gift": "Qorbobo",
+  "rewardShop_glass": "Bo‘sh stakan",
+  "rewardShop_heel": "Baland poshnali tufli",
+  "rewardShop_horse": "Ot",
+  "rewardShop_ice": "Muz bo‘lagi",
+  "rewardShop_images": "O‘yinchilar belgilari",
+  "rewardShop_impostor": "Soxtakor",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "O‘yinchilarni bog‘lash",
+  "rewardShop_manualIcons": "O‘yinchilar belgilarini tanlash",
+  "rewardShop_nextRefresh": "{time} dan keyin yangilanadi",
+  "rewardShop_phone": "Telefon",
+  "rewardShop_pumpkin": "Qovoq",
+  "rewardShop_soda": "Gazli ichimlik shishasi",
+  "rewardShop_title": "Mukofotlar do‘koni",
+  "rouletteBlack": "Qora",
+  "rouletteBlackUpper": "QORA",
+  "rouletteColorResult": "Rang: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "1-ustun",
+  "rouletteColumnThree": "3-ustun",
+  "rouletteColumnTwo": "2-ustun",
+  "rouletteEven": "Juft",
+  "rouletteEvenUpper": "JUFT",
+  "rouletteFirstDozen": "1-o‘nlik",
+  "rouletteGreen": "Yashil",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Toq",
+  "rouletteOddUpper": "TOQ",
+  "roulettePayoutTwoToOne": "2 ga 1",
+  "rouletteRed": "Qizil",
+  "rouletteRedUpper": "QIZIL",
+  "rouletteResult": "Ruletka natijasi",
+  "rouletteSecondDozen": "2-o‘nlik",
+  "rouletteThirdDozen": "3-o‘nlik",
+  "secondsRemaining": "soniya qoldi",
+  "selectedPlayerDrinks": "Tanlangan o‘yinchi ichadi",
+  "sipCount": "{count, plural, =1{1 qultum} other{{count} qultum}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Taymerni o‘tkazib yuborish",
+  "spinRoulette": "Ruletkani aylantir",
+  "startRace": "Poygani boshlash",
+  "startTimer": "Taymerni boshlash",
+  "suitBastos": "Tayoqlar",
+  "suitCopas": "Kuboklar",
+  "suitEspadas": "Qilichlar",
+  "suitOros": "Tangalar",
+  "supportLicenses": "Wombo Combo haqida",
+  "supportOnlineProjects": "Loyihalarimni onlayn saqlab turishimga yordam bera olasiz!",
+  "supportOpenLinkFailed": "Havolani ochib bo'lmadi.",
+  "supportOtherProjects": "Boshqa loyihalar",
+  "supportProjectTooltip": "Loyihani qo'llab-quvvatlang",
+  "tapAnywhereToContinue": "Davom etish uchun istalgan joyni bos",
+  "tapDiceToRoll": "Tashlash uchun\nzarni bos",
+  "tapToSkip": "O‘tkazib yuborish uchun bos",
+  "teams": "Jamoalar",
+  "thanksForPlaying": "Wombo Combo o‘ynaganingiz uchun rahmat!",
+  "thoseWhoDidDrink": "Buni qilganlar yoki boshidan o'tkazganlar ichadi! 🍻",
+  "timeUp": "Vaqt tugadi!",
+  "truthTitle": "Haqiqat",
+  "truthUpper": "HAQIQAT",
+  "turnOf": "Navbat:",
+  "versusTextArmWrestle": "Armrestling",
+  "versusTextArmWrestleInfo": "Tirsaklaringizni barqaror stolga qo'ying, qo'llaringizni mahkam bog'lang va boshqa o'yinchining qo'lini tushirishga harakat qiling. Agar og'riyotgan bo'lsa, darhol to'xtating.",
+  "versusTextBetPrompt": "Sizningcha, kim g'alaba qozonadi? Tikishlaringizni joylashtiring!",
+  "versusTextBlackjack": "Blekjek",
+  "versusTextBlackjackHit": "Karta olish",
+  "versusTextBlackjackInfo": "Har bir o‘yinchi ikkita karta oladi. Yana karta olish yoki to‘xtash mumkin. 21 dan oshmagan eng yuqori jami yutadi.",
+  "versusTextBlackjackStand": "To‘xtash",
+  "versusTextBoardMatch": "---- va ---- **** o‘yinida bellashadi",
+  "versusTextCard": "Karta",
+  "versusTextCardMatch": "Mos kartalar",
+  "versusTextCardMatchCorrect": "To'g'ri! +1",
+  "versusTextCardMatchFalse": "Noto'g'ri! -1",
+  "versusTextCardMatchInfo": "20 soniya davomida ikkita kartani tomosha qiling. Ikkalasi ham bir xil qiymatni ko'rsatsa, boshqa o'yinchidan oldin tugmani bosing. To'g'ri birinchi bosish 1 ball oladi; qiymatlar farq qilganda bosish 1 ball turadi. Eng yuqori ball yutadi.",
+  "versusTextCardMatchRound": "Juftlash",
+  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardRank": "daraja",
+  "versusTextCell": "Kvadrat",
+  "versusTextClockPass": "Telefonni uzating",
+  "versusTextClockRunning": "Vaqt yashirin. Besh soniyagacha imkon qadar yaqinroq to'xtang.",
+  "versusTextClockStart": "Taymerni ishga tushirish",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Maqsad: 5000 s",
+  "versusTextClose": "Yopish",
+  "versusTextClover": "yonca",
+  "versusTextCoin": "tanga",
+  "versusTextCrown": "toj",
+  "versusTextDanceDuel": "Raqs jangi",
+  "versusTextDanceDuelInfo": "Ikkalasi ham guruh tanlagan qo'shiq yoki ritm ostida 20 soniya davomida raqsga tushadi. Qolganlarning barchasi g'olibni tanlaydi.",
+  "versusTextDiamond": "olmos",
+  "versusTextDiceDuel": "Zar dueli",
+  "versusTextDiceDuelInfo": "Har bir o‘yinchi bitta zar tashlaydi. Katta son yutadi; teng bo‘lsa, durang.",
+  "versusTextDiceRoll": "Zar tashlash",
+  "versusTextDraw": "Chizing!",
+  "versusTextEmptyCell": "bo'sh",
+  "versusTextFaceDown": "yuzini pastga",
+  "versusTextFashionShow": "Catwalk dueli",
+  "versusTextFashionShowInfo": "Eng original uchish-qo'nish yo'lagini navbatma-navbat bosib o'ting. Har biringizga 20 soniyagacha vaqt beriladi. Guruh eng yaxshi podium uchun ovoz beradi.",
+  "versusTextFlexibilityDuel": "Moslashuvchanlik dueli",
+  "versusTextFlexibilityDuelInfo": "To'g'ri tizzalar bilan turing va oyoq barmoqlariga teginishga harakat qiling. Tizzalarini bukmasdan uzoqroqqa yetgan o'yinchi g'alaba qozonadi. Uzatishni majburlamang.",
+  "versusTextFloorRaceDuel": "Zamin poygasi",
+  "versusTextFloorRaceDuelInfo": "Toza, xavfsiz polda ikkala oyoqlarini birlashtirib, qo'llar bilan birga yotishadi. Yaqin atrofdagi kelishilgan marraga turmasdan poyga qiling. Agar noqulay bo'lsa, to'xtating.",
+  "versusTextHeart": "yurak",
+  "versusTextHigher": "Yuqori",
+  "versusTextHigherContinue": "Keyingi karta",
+  "versusTextHigherCorrect": "To'g'ri!",
+  "versusTextHigherLower": "Yuqori yoki pastroq",
+  "versusTextHigherLowerInfo": "Telefon bilan navbatma-navbat harakat qiling. Har bir o'yinchi keyingi karta yuqori yoki pastroq bo'lishini besh marta bashorat qiladi. Ace eng yuqori; eng to'g'ri bashorat g'alaba qozonadi.",
+  "versusTextHigherPass": "Telefonni uzating",
+  "versusTextHigherProgress": "Bashorat",
+  "versusTextHigherReady": "Mening kartamni ko'rsating",
+  "versusTextHigherWrong": "To'liq emas!",
+  "versusTextHighFive": "Refleks dueli",
+  "versusTextHighFiveInfo": "Qo'llaringizni uzating. Boshqa o'yinchining qo'lini tortib olishdan oldin unga tegib ko'ring. Har bir urinishdan keyin rollarni almashtiring.",
+  "versusTextJokeDuel": "Yomon hazil dueli",
+  "versusTextJokeDuelInfo": "Navbat bilan kulmasdan bema'ni hazillarni ayting. Birinchi kulgan o'yinchi yutqazadi. Ikkalasi ham kulmasa, guruh eng kulgilini tanlaydi.",
+  "versusTextLightFalseStart": "Noto'g'ri boshlash",
+  "versusTextLightFinished": "Tugallandi",
+  "versusTextLightNoReaction": "Reaktsiya yo'q",
+  "versusTextLightNow": "KET!",
+  "versusTextLightPress": "TOP!",
+  "versusTextLightWait": "KUTING",
+  "versusTextLower": "Pastroq",
+  "versusTextMatched": "mos keldi",
+  "versusTextMemory": "Xotira",
+  "versusTextMemoryInfo": "Mos juftlarni toping. Gugurt sizga yana bir burilish beradi.",
+  "versusTextObjectFlirtDuel": "Ob'ekt jozibasi dueli",
+  "versusTextObjectFlirtDuelInfo": "Har bir o'yinchi jonsiz narsaga, masalan, chiroq yoki yostiqqa o'ynoqi, ijodiy iltifot qiladi. Guruh eng kulgili chiqish uchun ovoz beradi.",
+  "versusTextOddsEvens": "Odds or evens",
+  "versusTextOddsEvensInfo": "Toq yoki juftni tanlang, so'ngra har birida bir vaqtning o'zida 0 dan 5 gacha barmoqlar ko'rsatiladi. G'olibni topish uchun ularni qo'shing.",
+  "versusTextParanormalStoryDuel": "Paranormal hikoyalar",
+  "versusTextParanormalStoryDuelInfo": "Har bir o'yinchi o'zining eng g'alati paranormal yoki sirli hikoyasini baham ko'radi. Guruh eng ta'sirli hikoyaga ovoz beradi.",
+  "versusTextPerfectTimer": "Mukammal sekundomer",
+  "versusTextPerfectTimerInfo": "Har bir o'yinchi yashirincha taymerni 5000 soniyada to'xtatishga harakat qiladi. Telefonni burilishlar orasida o'tkazing. Eng yaqin g'alaba qozonadi.",
+  "versusTextPoker": "5-karta Draw Poker",
+  "versusTextPokerDraw": "Qo'lni tasdiqlang",
+  "versusTextPokerIntro": "Har bir o'yinchi beshta kartani oladi va uchtasini almashtirishi mumkin. Eng yaxshi qo'l g'alaba qozonadi. Telefonni burilishlar orasida o'tkazing.",
+  "versusTextPokerPass": "Telefonni ko'rsatilgan pleyerga uzating. Faqat ular qo'llarini ochishlari kerak.",
+  "versusTextPokerReveal": "Mening kartalarimni oching",
+  "versusTextPokerSelection": "O'zgartirish uchun uchta kartani tanlang yoki beshtasini ham saqlang.",
+  "versusTextPong": "Retro tennis",
+  "versusTextPongField": "Portrait Pong. Yuqori yoki pastki eshkakni gorizontal ravishda siljiting.",
+  "versusTextPongInfo": "Har bir o'yinchi telefonning oxiridagi belkurakni boshqaradi. Birinchi 3 ochko g'alaba qozonadi.",
+  "versusTextPrecision": "Aniqlik",
+  "versusTextPrecisionAttempt": "Urinish",
+  "versusTextPrecisionInfo": "Ikkala o'yinchi ham o'zlarining harakatlanuvchi markerini iloji boricha markazga yaqinroq to'xtatadilar. Har birida 3 ta urinish va jami 15 soniya bor. Har bir urinish 100 ballgacha oladi; eng yuqori umumiy g'alaba.",
+  "versusTextPrecisionLast": "Oxirgi urinish",
+  "versusTextPrecisionPoints": "ball",
+  "versusTextPrecisionStop": "TO'XT!",
+  "versusTextPrecisionTarget": "Markazdagi harakatlanuvchi markerni to'xtating",
+  "versusTextPushUpDuel": "Push-up dueli",
+  "versusTextPushUpDuelInfo": "Ikkalasi ham 20 soniya ichida imkon qadar ko'proq boshqariladigan push-uplarni bajaradi. Faqat to'g'ri bajarilgan takroriy sonlarni hisoblang; ko'proq raqam yutadi. Agar og'riq his qilsangiz, to'xtating.",
+  "versusTextRockPaper": "Rock, paper, scissors",
+  "versusTextRockPaperInfo": "Uchtasida ham tosh, qog'oz yoki qaychi ko'rsatiladi. Uchlikning eng yaxshisi.",
+  "versusTextSpade": "spade",
+  "versusTextSquatDuel": "Squat dueli",
+  "versusTextSquatDuelInfo": "Ikkalasi ham 20 soniya ichida imkon qadar ko'proq nazorat ostida squats qiladi. Faqat to'g'ri bajarilgan squatlarni hisoblang; ko'proq raqam yutadi. Agar og'riq his qilsangiz, to'xtating.",
+  "versusTextStaring": "Yulduzlar musobaqasi",
+  "versusTextStaringInfo": "Bir-biringizning ko'zingizga qarang. Birinchi bo'lib miltillagan yoki kulgan yo'qotadi.",
+  "versusTextStart": "Boshlash",
+  "versusTextTap": "TOP!",
+  "versusTextTapRace": "Sprint-ga teging",
+  "versusTextTapRaceInfo": "Ikkala o'yinchi ham o'z tugmachalarini 10 soniya davomida iloji boricha tezroq bosadilar. Eng yuqori ball yutadi.",
+  "versusTextThumbWar": "Bosh barmoq urushi",
+  "versusTextThumbWarInfo": "Qo'llaringizni qulflang va boshqa o'yinchining bosh barmog'ini uch soniya ushlab turishga harakat qiling.",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextTicTacToeInfo": "Navbatga boring. G'alaba qozonish uchun uchta chiziq hosil qiling.",
+  "versusTextTrafficLight": "Svetofor",
+  "versusTextTrafficLightInfo": "Yashil rangni kuting, so'ngra o'z tugmachangizni bosing. Qizil bo'lganda teginish noto'g'ri boshlanish va yo'qotishdir. Eng tezkor reaktsiya g'alaba qozonadi.",
+  "versusTextTurn": "Burilish:",
+  "versusTextTwerkDuel": "Twerk dueli",
+  "versusTextTwerkDuelInfo": "Ikkala o'yinchi ham qisqa twerk raqsini ijro etadi. Guruh eng original ijro uchun ovoz beradi; qo'shilish ixtiyoriydir.",
+  "versusTextVersus": "Qarshi",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Istalgan",
+  "versusTextWantedFind": "Toping",
+  "versusTextWantedInfo": "O'z maydoningizdagi 35 ta harakatlanuvchi tasvir orasidan 3 ta mos piktogramma toping. Birinchi bo'lib barcha 3 g'alabani toping. 20 soniyadan keyin yuqori ball yutadi; teng hisoblar durang hisoblanadi.",
+  "versusTextWins": "g'alaba qozonadi!",
+  "volumeTooltip": "Ovoz balandligi",
+  "wait": "Kut...",
+  "webLoadGamesFailed": "Oʻyinlarni yuklab boʻlmadi. Ulanishingizni tekshiring.",
+  "whatDoYouPreferUpper": "QAYSINISINI TANLARDING?",
+  "winsHidalgosToDistribute": "{count, plural, =1{TARQATISH UCHUN 1 STAKAN YUTADI} other{TARQATISH UCHUN {count} STAKAN YUTADI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{TARQATISH UCHUN 1 QULTUM YUTADI} other{TARQATISH UCHUN {count} QULTUM YUTADI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "MEN HECH QACHON..."
+}

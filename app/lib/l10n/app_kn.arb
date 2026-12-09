@@ -1,0 +1,604 @@
+{
+  "@@locale": "kn",
+  "achievementDescription_christmas_list_switch": "ಕ್ರಿಸ್‌ಮಸ್‌ನಲ್ಲಿ ಆಟಗಾರನನ್ನು ಸಾಂಟಾದ ಒಳ್ಳೆಯ ಮತ್ತು ತುಂಟ ಮಕ್ಕಳ ಪಟ್ಟಿಗಳ ನಡುವೆ ಬದಲಿಸಿ.",
+  "achievementDescription_countdown_100": "100 ಕೌಂಟ್‌ಡೌನ್ ಪ್ರಾಂಪ್ಟ್‌ಗಳನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_countdown_300": "300 ಕೌಂಟ್‌ಡೌನ್ ಪ್ರಾಂಪ್ಟ್‌ಗಳನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_countdown_all": "ಪ್ರತಿ ಕೌಂಟ್ಡೌನ್ ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_daredevil_100": "100 ಸಾಹಸಗಳನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_daredevil_all": "ಪ್ರತಿ ಧೈರ್ಯವನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_easter_eggs": "ಈಸ್ಟರ್‌ನಲ್ಲಿ ಅಡಗಿರುವ ಏಳೂ ಮೊಟ್ಟೆಗಳನ್ನು ಹುಡುಕಿ.",
+  "achievementDescription_filthy_rich": "ಒಂದೇ ಬಾರಿಗೆ 1,000 ಅಂಕಗಳನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ.",
+  "achievementDescription_generic_321_played": "ಪ್ಲೇ 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "ಆಟದ ಎಲ್ಲಾ ವಿಧಾನಗಳನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_generic_impostor_played": "ವೇಷಧಾರಿ ಆಟವನ್ನು ಒಮ್ಮೆ ಆಡಿ.",
+  "achievementDescription_generic_most_likely_played": "ಹೆಚ್ಚಾಗಿ ಪ್ಲೇ ಮಾಡಿ.",
+  "achievementDescription_generic_never_played": "ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್ ಪ್ಲೇ ಮಾಡಿ.",
+  "achievementDescription_generic_teams_played": "ತಂಡದ ಸವಾಲುಗಳನ್ನು ಪ್ಲೇ ಮಾಡಿ.",
+  "achievementDescription_generic_terrible_played": "ಭಯಾನಕ ನಿರ್ಧಾರಗಳನ್ನು ಪ್ಲೇ ಮಾಡಿ.",
+  "achievementDescription_generic_truth_dare_played": "ಸತ್ಯ ಅಥವಾ ಧೈರ್ಯವನ್ನು ಪ್ಲೇ ಮಾಡಿ.",
+  "achievementDescription_generic_versus_played": "ದ್ವಂದ್ವ ಆಟವನ್ನು ಒಮ್ಮೆ ಆಡಿ.",
+  "achievementDescription_halloween_jokers": "ಎರಡೂ ಇಸ್ಪೀಟು ಕಟ್ಟುಗಳ ಹ್ಯಾಲೋವೀನ್‌ನ ನಾಲ್ಕೂ ಜೋಕರ್‌ಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಿ.",
+  "achievementDescription_horse_race_four_suits": "ಪ್ರತಿ ನಾಲ್ಕು ಸೂಟ್‌ಗಳೊಂದಿಗೆ ಗೆಲ್ಲಿರಿ.",
+  "achievementDescription_horse_race_played": "ಕುದುರೆ ಓಟವನ್ನು ಪ್ರಾರಂಭಿಸಿ.",
+  "achievementDescription_impostor_100": "ವೇಷಧಾರಿಯಲ್ಲಿ ಸಾಮಾನ್ಯ ಆಟಗಾರರ 100 ವಿಭಿನ್ನ ಪದಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಿ.",
+  "achievementDescription_impostor_all": "ವೇಷಧಾರಿಯಲ್ಲಿ ಸಾಮಾನ್ಯ ಆಟಗಾರರ ಎಲ್ಲಾ ಪದಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಿ.",
+  "achievementDescription_impostor_role_master": "ಇಂಪೋಸ್ಟರ್‌ನಲ್ಲಿ ಒಂದೇ ಆಟಗಾರನಾಗಿ ನಾಗರಿಕ, ವಂಚಕ ಮತ್ತು ಒಳನುಸುಳುಗಾರ ಪಾತ್ರಗಳಲ್ಲಿ ಗೆಲ್ಲಿ.",
+  "achievementDescription_minigame_explorer": "ಗ್ಯಾಲರಿಯಿಂದ ಎಲ್ಲಾ 13 ಮಿನಿಗೇಮ್‌ಗಳನ್ನು ಆಡಿ.",
+  "achievementDescription_most_likely_legend": "ಪ್ರತಿಯೊಂದು ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_never_100": "ಡಿಸ್ಕವರ್ 100 ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್ ಪ್ರಾಂಪ್ಟ್ಸ್.",
+  "achievementDescription_never_300": "ಡಿಸ್ಕವರ್ 300 ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್ ಪ್ರಾಂಪ್ಟ್ಸ್.",
+  "achievementDescription_never_500": "ಡಿಸ್ಕವರ್ 500 ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್ ಪ್ರಾಂಪ್ಟ್ಸ್.",
+  "achievementDescription_never_all": "ಪ್ರತಿ ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್ ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_roulette_master_of_gambling": "ಶೂನ್ಯದ ಮೇಲೆ ರೂಲೆಟ್ ಪಂತವನ್ನು ಗೆಲ್ಲಿರಿ.",
+  "achievementDescription_roulette_place_your_bets": "ಒಮ್ಮೆ ರೂಲೆಟ್ ಪ್ಲೇ ಮಾಡಿ.",
+  "achievementDescription_team_challenge_champion": "ಪ್ರತಿ ತಂಡದ ಸವಾಲನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_terrible_decisions_expert": "ಪ್ರತಿ ಭಯಾನಕ ನಿರ್ಧಾರವನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_truth_seeker": "ಪ್ರತಿಯೊಂದು ಸತ್ಯವನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_wombo_combo_bottoms_up": "ಪ್ರತಿ ಕುಡಿಯುವ ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo ಆಟವನ್ನು ಮುಗಿಸಿ.",
+  "achievementDescription_wombo_combo_geek": "ಪ್ರತಿ ಗೀಕ್ ಪ್ರಶ್ನೆಯನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementDescription_wombo_combo_rulebook": "ಪ್ರತಿಯೊಂದು ನಿಯಮವನ್ನು ಅನ್ವೇಷಿಸಿ.",
+  "achievementEasterEgg": "ಅಡಗಿರುವ ಈಸ್ಟರ್ ಮೊಟ್ಟೆ",
+  "achievementsCount": "{completed} ರಲ್ಲಿ {total} ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗಿದೆ",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "ಪ್ರಗತಿಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+  "achievementsLocked": "ಲಾಕ್ ಮಾಡಲಾಗಿದೆ",
+  "achievementsPlayUnavailable": "Google Play Games ಲಭ್ಯವಿಲ್ಲ. ನಿಮ್ಮ ಸಾಧನೆಗಳನ್ನು ನೀವು ಇಲ್ಲಿ ವೀಕ್ಷಿಸಬಹುದು.",
+  "achievementsRefreshProgress": "ಪ್ರಗತಿಯನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ",
+  "achievementsTitle": "ಸಾಧನೆಗಳು",
+  "achievementsUnlocked": "ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗಿದೆ",
+  "achievementTitle_christmas_list_switch": "ಕ್ರಿಸ್‌ಮಸ್: ಒಂದು ಪಟ್ಟಿಯಿಂದ ಮತ್ತೊಂದಕ್ಕೆ",
+  "achievementTitle_countdown_100": "3, 2, 1...!: ರೂಕಿ",
+  "achievementTitle_countdown_300": "3, 2, 1...!: ಪರಿಣಿತ",
+  "achievementTitle_countdown_all": "3, 2, 1...!: ಲೆಜೆಂಡ್",
+  "achievementTitle_daredevil_100": "ಸತ್ಯ ಅಥವಾ ಧೈರ್ಯ: ಡೇರ್‌ಡೆವಿಲ್",
+  "achievementTitle_daredevil_all": "ಸತ್ಯ ಅಥವಾ ಧೈರ್ಯ: ಡೇರ್‌ಡೆವಿಲ್ II",
+  "achievementTitle_easter_eggs": "ಈಸ್ಟರ್: ಮೊಟ್ಟೆ ಬೇಟೆಗಾರ",
+  "achievementTitle_filthy_rich": "ಅಪಾರ ಶ್ರೀಮಂತ",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: ಕೌಂಟ್‌ಡೌನ್ ಪ್ರಾರಂಭವಾಗಿದೆ",
+  "achievementTitle_generic_all_played": "ಪಾರ್ಟಿ ಮೋಡ್ ಎಕ್ಸ್‌ಪ್ಲೋರರ್",
+  "achievementTitle_generic_impostor_played": "ವೇಷಧಾರಿ: ಅನುಮಾನದ ಸುಳಿಯಲ್ಲಿ",
+  "achievementTitle_generic_most_likely_played": "ಹೆಚ್ಚಾಗಿ: ಮೊದಲ ಆಯ್ಕೆ",
+  "achievementTitle_generic_never_played": "ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್: ಮೊದಲ ಸುತ್ತು",
+  "achievementTitle_generic_teams_played": "ತಂಡದ ಸವಾಲುಗಳು: ತಂಡದ ಆಟಗಾರ",
+  "achievementTitle_generic_terrible_played": "ಭಯಾನಕ ನಿರ್ಧಾರಗಳು: ಕಠಿಣ ಆಯ್ಕೆ",
+  "achievementTitle_generic_truth_dare_played": "ಸತ್ಯ ಅಥವಾ ಧೈರ್ಯ: ನಿಮ್ಮ ನಡೆ",
+  "achievementTitle_generic_versus_played": "ದ್ವಂದ್ವ: ಮೊದಲ ಹಣಾಹಣಿ",
+  "achievementTitle_halloween_jokers": "ಪ್ರಳಯದ ನಾಲ್ಕು ಜೋಕರ್‌ಗಳು",
+  "achievementTitle_horse_race_four_suits": "ಕುದುರೆ ರೇಸ್: ನಾಲ್ಕು ಸೂಟ್‌ಗಳು",
+  "achievementTitle_horse_race_played": "ಕುದುರೆ ರೇಸ್: ಪ್ರಾರಂಭದ ಸಾಲು",
+  "achievementTitle_impostor_100": "ವೇಷಧಾರಿ: ಮೋಸದ ನಿಪುಣ",
+  "achievementTitle_impostor_all": "ವೇಷಧಾರಿ: ದಂತಕಥೆ",
+  "achievementTitle_impostor_role_master": "ಎಲ್ಲ ಪಾತ್ರಗಳ ಪಾರಂಗತ",
+  "achievementTitle_minigame_explorer": "ಮಿನಿಗೇಮ್ ಅನ್ವೇಷಕ",
+  "achievementTitle_most_likely_legend": "ಬಹುಪಾಲು ದಂತಕಥೆ",
+  "achievementTitle_never_100": "ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್: ರೂಕಿ",
+  "achievementTitle_never_300": "ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್: ರೆಗ್ಯುಲರ್",
+  "achievementTitle_never_500": "ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್: ಎಕ್ಸ್ಪರ್ಟ್",
+  "achievementTitle_never_all": "ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್: ಲೆಜೆಂಡ್",
+  "achievementTitle_roulette_master_of_gambling": "ರೂಲೆಟ್: ಜೂಜಿನ ಮಾಸ್ಟರ್",
+  "achievementTitle_roulette_place_your_bets": "ರೂಲೆಟ್: ನಿಮ್ಮ ಪಂತಗಳನ್ನು ಇರಿಸಿ",
+  "achievementTitle_team_challenge_champion": "ಟೀಮ್ ಚಾಲೆಂಜ್ ಚಾಂಪಿಯನ್",
+  "achievementTitle_terrible_decisions_expert": "ಭಯಾನಕ ನಿರ್ಧಾರಗಳ ತಜ್ಞ",
+  "achievementTitle_truth_seeker": "ಸತ್ಯ ಅಥವಾ ಧೈರ್ಯ: ಸತ್ಯ ಅನ್ವೇಷಕ",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ಬಾಟಮ್ಸ್ ಅಪ್",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo ಚಾಂಪಿಯನ್",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo ಗೀಕ್",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ನಿಯಮಪುಸ್ತಕ",
+  "add": "ಸೇರಿಸಿ",
+  "addNamesHint": "ಹೆಸರುಗಳನ್ನು ಸೇರಿಸಿ",
+  "addNamesUnlockModes": "ಹೆಚ್ಚಿನ ಆಟದ ಮೋಡ್‌ಗಳು, ಸವಾಲುಗಳು ಮತ್ತು ಪ್ರಶ್ನೆಗಳನ್ನು ಅನ್ಲಾಕ್ ಮಾಡಲು ಆಟಗಾರರನ್ನು ಸೇರಿಸಿ",
+  "adultWarning": "ಈ ಆಪ್‌ನಲ್ಲಿ ವಯಸ್ಕರ ವಿಷಯಗಳು ಮತ್ತು ಮದ್ಯದ ಉಲ್ಲೇಖಗಳಿವೆ. ಇದು ವಯಸ್ಕರಿಗಾಗಿ ಮಾತ್ರ",
+  "appearanceApply": "ಅನ್ವಯಿಸಿ",
+  "appearanceBlue": "ನೀಲಿ",
+  "appearanceButton": "ಬಟನ್ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "ಡಾರ್ಕ್ ಮೋಡ್",
+  "appearanceEventInterface": "ಈವೆಂಟ್ ಇಂಟರ್ಫೇಸ್",
+  "appearanceGreen": "ಹಸಿರು",
+  "appearanceInvalidColor": "ಬಿಳಿ ಮತ್ತು ಕಪ್ಪು ಬಣ್ಣಗಳಿಗೆ ಅನುಮತಿ ಇಲ್ಲ.",
+  "appearanceLightColor": "ಲೈಟ್ ಇಂಟರ್ಫೇಸ್ ಬಣ್ಣ",
+  "appearanceNormalOnly": "ಸಾಮಾನ್ಯ ಇಂಟರ್ಫೇಸ್‌ಗೆ ಅನ್ವಯಿಸುತ್ತದೆ; ಈವೆಂಟ್‌ಗಳ ಬಣ್ಣಗಳು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತವೆ.",
+  "appearanceRed": "ಕೆಂಪು",
+  "appearanceTitle": "ಗೋಚರತೆ",
+  "appStartupFailed": "ಪ್ರಾರಂಭಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "ಹಿಂದೆ",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "ಗೆಲ್ಲುತ್ತದೆ ಎಂದು ನೀವು ಭಾವಿಸುವ ಕುದುರೆಯ ಮೇಲೆ ಪಂತ ಇಡಿ",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "ನೀಲಿ ತಂಡ",
+  "boardModeNormal": "ಸಾಮಾನ್ಯ",
+  "boardModeWithAlcohol": "ಮದ್ಯದೊಂದಿಗೆ",
+  "bugReportAdditionalInfoHint": "ಏನಾಯಿತು? ಏನಾಗಬೇಕೆಂದು ನೀವು ನಿರೀಕ್ಷಿಸಿದ್ದಿರಿ?",
+  "bugReportAdditionalInfoLabel": "ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ",
+  "bugReportCategoryFunctionality": "ಕಾರ್ಯವಿಧಾನ",
+  "bugReportCategoryOther": "ಇತರೆ",
+  "bugReportCategoryTranslation": "ಅನುವಾದ",
+  "bugReportDiagnosticsNote": "ಪ್ರಸ್ತುತ ಪರದೆಯ ತಾಂತ್ರಿಕ ಮಾಹಿತಿಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸೇರಿಸಲಾಗುತ್ತದೆ. ಆಟಗಾರರ ಹೆಸರುಗಳನ್ನು ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ.",
+  "bugReportSend": "ವರದಿ ಕಳುಹಿಸಿ",
+  "bugReportSendFailed": "ವರದಿ ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ",
+  "bugReportSendFailedCopied": "ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ. ವರದಿಯನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ.",
+  "bugReportSending": "ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ…",
+  "bugReportSent": "ವರದಿ ಯಶಸ್ವಿಯಾಗಿ ಕಳುಹಿಸಲಾಗಿದೆ",
+  "bugReportTitle": "ದೋಷವನ್ನು ವರದಿ ಮಾಡಿ",
+  "bugReportTypeLabel": "ದೋಷದ ಪ್ರಕಾರ",
+  "cellChallengeTitle": "ಸವಾಲು",
+  "cellGeekQuestionTitle": "ಗೀಕ್ ಪ್ರಶ್ನೆ",
+  "cellLabel": "ಚೌಕ:",
+  "cellNumber": "ಚೌಕ {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "ನಿಯಮ",
+  "changesSavedAutomatically": "ಬದಲಾವಣೆಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಉಳಿಯುತ್ತವೆ",
+  "cheers": "ಚಿಯರ್ಸ್ 🍻",
+  "choose": "ಆಯ್ಕೆಮಾಡಿ:",
+  "christmasGoodTeam": "ಒಳ್ಳೆಯ ಮಕ್ಕಳು",
+  "christmasNaughtyTeam": "ತುಂಟ ಮಕ್ಕಳು",
+  "communistRoundContent": "ಕಮ್ಯುನಿಸ್ಟ್ ರೌಂಡ್ ☭: ಒಬ್ಬ ಆಟಗಾರ ಕುಡಿಯಬೇಕಾದರೆ ಎಲ್ಲರೂ ಕುಡಿಯುತ್ತಾರೆ",
+  "communistRoundTitle": "ಕಮ್ಯುನಿಸ್ಟ್ ರೌಂಡ್!",
+  "congratulations": "ಅಭಿನಂದನೆಗಳು!",
+  "continueButton": "ಮುಂದುವರಿಸಿ",
+  "currentPlayers": "ಪ್ರಸ್ತುತ ಆಟಗಾರರು ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "ಸವಾಲು",
+  "deck": "ಕಾರ್ಡ್ ಕಟ್ಟು",
+  "deckCards": "{count, plural, =0{0 ಕಾರ್ಡ್‌ಗಳು} =1{1 ಕಾರ್ಡ್} other{{count} ಕಾರ್ಡ್‌ಗಳು}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "ಬಿಟ್ಟ ಕಾರ್ಡ್‌ಗಳು",
+  "drawCard": "ಕಾರ್ಡ್ ಎಳೆಯಿರಿ",
+  "drinkActionTitle": "ಪೂರ್ತಿ ಕುಡಿ!",
+  "drinkForEachMissing": "ತಪ್ಪಿಸಿದ ಪ್ರತಿಯೊಂದಕ್ಕೂ ಕುಡಿ",
+  "drinkingRules": "ಮದ್ಯಪಾನದ ನಿಯಮಗಳು",
+  "drinksHidalgos": "{count, plural, =1{1 ಗ್ಲಾಸ್ ಕುಡಿ} other{{count} ಗ್ಲಾಸ್‌ಗಳನ್ನು ಕುಡಿ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ಗುಟುಕು ಕುಡಿ} other{{count} ಗುಟುಕುಗಳನ್ನು ಕುಡಿ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ಕುಡಿ!",
+  "duplicateName": "ಈ ಹೆಸರು ಈಗಾಗಲೇ ಇದೆ",
+  "empty": "ಖಾಲಿ",
+  "enterName": "ದಯವಿಟ್ಟು ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+  "everyoneDrinks": "ಎಲ್ಲರೂ ಕುಡಿಯಲಿ!",
+  "everyoneFinishesDrink": "ಎಲ್ಲರೂ ತಮ್ಮ ಪಾನೀಯವನ್ನು ಮುಗಿಸಲಿ!",
+  "everyoneWins": "ಎಲ್ಲರೂ ಗೆಲ್ಲುತ್ತಾರೆ!",
+  "firstPlayer": "ಮೊದಲ ಆಟಗಾರ",
+  "fortuneWheel": "ಅದೃಷ್ಟದ ಚಕ್ರ",
+  "frikiQuestionPenalty": "ಹೊಸದು ಹೇಳಲಾಗದವರು ಅಥವಾ ಪುನರಾವರ್ತಿಸಿದವರು ತಮ್ಮ ಗ್ಲಾಸ್ ಮುಗಿಸಬೇಕು",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "ದೋಷ: ಬೋರ್ಡ್ ಅನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿಲ್ಲ",
+  "gameDrinkRoulette": "ಕುಡಿಯುವ ರೂಲೆಟ್",
+  "gameHorseRace": "ಕುದುರೆ ಓಟ",
+  "gameImpostor": "ವಂಚಕ",
+  "gameMostLikely": "ಯಾರು ಹೆಚ್ಚು ಸಾಧ್ಯತೆ ಹೊಂದಿದ್ದಾರೆ...?",
+  "gameTerribleDecisions": "ಭಯಾನಕ ನಿರ್ಧಾರಗಳು",
+  "gameTruthDare": "ಸತ್ಯ ಅಥವಾ ಸವಾಲು",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "ನಾನು ಎಂದಿಗೂ... ಮಾಡಿಲ್ಲ",
+  "hidalgoCount": "{count, plural, =1{1 ಗ್ಲಾಸ್} other{{count} ಗ್ಲಾಸ್‌ಗಳು}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "ವಿಜೆಟ್ ಸಕ್ರಿಯಗೊಳಿಸಲು ಆಪ್ ಅನ್ನು ಒಮ್ಮೆ ತೆರೆಯಿರಿ",
+  "horseRaceProgressA11y": "{suit}: {total} ಹಂತಗಳಲ್ಲಿ {position}ನೇ ಹಂತ",
+  "impostorTextAllImpostorsFound": "ಎಲ್ಲಾ ವಂಚಕರು ಕಂಡುಬಂದಿದ್ದಾರೆ!",
+  "impostorTextAtLeastThree": "ಕನಿಷ್ಠ 3 ಆಟಗಾರರು ಅಗತ್ಯವಿದೆ.",
+  "impostorTextBeginDiscussion": "ಚರ್ಚೆ ಆರಂಭಿಸಿ",
+  "impostorTextChooseElimination": "ಯಾರನ್ನು ತೊಡೆದುಹಾಕಬೇಕೆಂದು ಆಯ್ಕೆಮಾಡಿ. ನೀವು ನಿಮಗಾಗಿ ಮತ ಚಲಾಯಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+  "impostorTextConfirmVote": "ಮತವನ್ನು ದೃಢೀಕರಿಸಿ",
+  "impostorTextDescribeWords": "ಪದಗಳನ್ನು ನೇರವಾಗಿ ಹೇಳದೆ ವಿವರಿಸಿ. ಯಾರು ನಟಿಸುತ್ತಿದ್ದಾರೆಂದು ಕಂಡುಹಿಡಿಯಿರಿ.",
+  "impostorTextEliminatedPlayer": "ಎಲಿಮಿನೇಟೆಡ್ ಆಟಗಾರ",
+  "impostorTextEveryonesRoles": "ಎಲ್ಲರ ಪಾತ್ರಗಳು",
+  "impostorTextFinishRevealRoles": "ಮುಗಿಸಿ ಮತ್ತು ಪಾತ್ರಗಳನ್ನು ಬಹಿರಂಗಪಡಿಸಿ",
+  "impostorTextFirstToSpeak": "ಮಾತನಾಡಲು ಮೊದಲು",
+  "impostorTextGameOver": "ಆಟ ಮುಗಿದಿದೆ",
+  "impostorTextHideCard": "ಕಾರ್ಡ್ ಮರೆಮಾಡಿ",
+  "impostorTextImpostor": "ವಂಚಕ",
+  "impostorTextImpostorCard": "ನೀನು ಮೋಸಗಾರ. ಇತರರಂತೆ ನಡೆ!",
+  "impostorTextImpostorCounter": "ವಂಚಕರು (ಪದವಿಲ್ಲ)",
+  "impostorTextImpostorsWin": "ಮೋಸಗಾರರು ಉಳಿದ ಆಟಗಾರರಿಗೆ ಸಮಾನ ಅಥವಾ ಹೆಚ್ಚಿನ ಸಂಖ್ಯೆಯಲ್ಲಿದ್ದಾರೆ.",
+  "impostorTextKeyWords": "ಪ್ರಮುಖ ಪದಗಳು",
+  "impostorTextKeyWordsInfo": "ಪ್ರತಿ ಇಬ್ಬರು ಸಾಮಾನ್ಯ ನಾಗರಿಕರಿಗೆ ಗರಿಷ್ಠ ಒಂದು ಕೀವರ್ಡ್ (ಮೂರು ವರೆಗೆ). ಪದಗಳನ್ನು ವಿತರಿಸಲಾಗಿದೆ: ಪ್ರತಿ ಆಟಗಾರನು ಕೇವಲ ಒಂದು ಕಾರ್ಡ್ ಅನ್ನು ಪಡೆಯುತ್ತಾನೆ.",
+  "impostorTextManualVotingInfo": "ನೀವೇ ಹೇಗೆ ಮತ ಹಾಕಬೇಕೆಂದು ನಿರ್ಧರಿಸಿ. ಅಪ್ಲಿಕೇಶನ್ ಆ ಮತಗಳನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ.",
+  "impostorTextMultipleRounds": "ಬಹು ಮತದಾನ ಸುತ್ತುಗಳು",
+  "impostorTextMultipleRoundsInfo": "ಎಲ್ಲಾ ಮೋಸಗಾರರು ಕಂಡುಬರುವವರೆಗೆ ಅಥವಾ ಅವರು ಉಳಿದಿರುವ ಇತರ ಆಟಗಾರರ ಸಂಖ್ಯೆಗೆ ಸಮನಾಗುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಿ.",
+  "impostorTextNewGame": "ಹೊಸ ಆಟ",
+  "impostorTextNextPlayer": "ಮುಂದಿನ ಆಟಗಾರ",
+  "impostorTextNextRound": "ಮುಂದಿನ ಸುತ್ತು",
+  "impostorTextPassTo": "ಗೆ ರವಾನಿಸಿ",
+  "impostorTextPassVoter": "ಸಾಧನವನ್ನು ಮತದಾರರಿಗೆ ರವಾನಿಸಿ. ಬೇರೆ ಯಾರೂ ಆಯ್ಕೆಯನ್ನು ನೋಡಬಾರದು.",
+  "impostorTextPlayerCount": "{count} ಆಟಗಾರರು",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "ನಿಯಮಿತ",
+  "impostorTextRevealCard": "ಕಾರ್ಡ್ ಅನ್ನು ಬಹಿರಂಗಪಡಿಸಿ",
+  "impostorTextRoleLimits": "ಮೋಸಗಾರರು: ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಅರ್ಧಕ್ಕಿಂತ ಕಡಿಮೆ. ವಂಚಕರು ಮತ್ತು ರಹಸ್ಯ ಸಂಯೋಜನೆ: ಹೆಚ್ಚೆಂದರೆ ಅರ್ಧದಷ್ಟು ಆಟಗಾರರು.",
+  "impostorTextRoleValue": "ಪಾತ್ರ: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "ಸುತ್ತು {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "ನಿಮ್ಮ ರಹಸ್ಯ ಕಾರ್ಡ್",
+  "impostorTextSecretVoting": "ರಹಸ್ಯ ಮತದಾನ",
+  "impostorTextSecretVotingInfo": "ಪ್ರತಿಯೊಬ್ಬ ಆಟಗಾರನು ಖಾಸಗಿಯಾಗಿ ಮತ ಚಲಾಯಿಸುತ್ತಾನೆ.",
+  "impostorTextSeeFinalResult": "ಅಂತಿಮ ಫಲಿತಾಂಶವನ್ನು ನೋಡಿ",
+  "impostorTextSetUpGame": "ಆಟವನ್ನು ಹೊಂದಿಸಿ",
+  "impostorTextShowCandidates": "ಅಭ್ಯರ್ಥಿಗಳನ್ನು ತೋರಿಸಿ",
+  "impostorTextStartError": "ಆಟವನ್ನು ಪ್ರಾರಂಭಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+  "impostorTextStartGame": "ಆಟವನ್ನು ಪ್ರಾರಂಭಿಸಿ",
+  "impostorTextStartSecretVoting": "ರಹಸ್ಯ ಮತದಾನವನ್ನು ಪ್ರಾರಂಭಿಸಿ",
+  "impostorTextTimeToGiveClues": "ಸುಳಿವುಗಳನ್ನು ನೀಡುವ ಸಮಯ!",
+  "impostorTextUndercover": "ರಹಸ್ಯವಾಗಿ",
+  "impostorTextUndercoverCounter": "ರಹಸ್ಯ (ಇದೇ ರೀತಿಯ ಪದ)",
+  "impostorTextUndercoverInfo": "ರಹಸ್ಯ ಆಟಗಾರನು ಬೇರೆ ಪದವನ್ನು ನೋಡುತ್ತಾನೆ ಮತ್ತು ಅವರ ಪಾತ್ರವನ್ನು ತಿಳಿದಿರುವುದಿಲ್ಲ.",
+  "impostorTextVoteAgain": "ಮತ್ತೊಮ್ಮೆ ಮತ ಹಾಕಿ",
+  "impostorTextVotesCount": "{count} ಮತಗಳು",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ಮತದಾನ ಪೂರ್ಣಗೊಂಡಿದೆ.",
+  "impostorTextVotingResults": "ಮತದಾನದ ಫಲಿತಾಂಶಗಳು",
+  "impostorTextVotingTie": "ಟೈ: ಯಾರೂ ಹೊರಹಾಕಲ್ಪಟ್ಟಿಲ್ಲ.",
+  "lastPlayer": "ಕೊನೆಯ ಆಟಗಾರ",
+  "losingTeamDrinks": "ಸೋತ ತಂಡ ಕುಡಿಯುತ್ತದೆ",
+  "managePlayers": "ಆಟಗಾರರನ್ನು ನಿರ್ವಹಿಸಿ",
+  "managePlayersButton": "ಆಟಗಾರರನ್ನು ನಿರ್ವಹಿಸಿ",
+  "manageTeam": "ತಂಡವನ್ನು ನಿರ್ವಹಿಸಿ",
+  "mostLikelyUpper": "ಯಾರು ಹೆಚ್ಚು ಸಾಧ್ಯತೆ ಹೊಂದಿದ್ದಾರೆ...?",
+  "myBets": "ನನ್ನ ಪಂತಗಳು:",
+  "nameTooLong": "ಹೆಸರು 15 ಅಕ್ಷರಗಳಿಗಿಂತ ಉದ್ದವಾಗಿರಬಾರದು",
+  "next": "ಮುಂದೆ",
+  "nextChallenge": "ಮುಂದಿನ ಸವಾಲು",
+  "nextPlayer": "ಮುಂದಿನ ಆಟಗಾರ",
+  "noBetsYet": "ಇನ್ನೂ ಪಂತಗಳಿಲ್ಲ",
+  "noChanges": "ಯಾವುದೇ ಬದಲಾವಣೆ ಇಲ್ಲ",
+  "placeYourBets": "ನಿಮ್ಮ ಪಂತಗಳನ್ನು ಇಡಿ!",
+  "playAgain": "ಮತ್ತೆ ಆಡಿ",
+  "playerNameHint": "ಆಟಗಾರರ ಹೆಸರು",
+  "playersLabel": "ಆಟಗಾರರು:",
+  "playersReady": "{count, plural, =1{1 ಆಟಗಾರ ಸಿದ್ಧ} other{{count} ಆಟಗಾರರು ಸಿದ್ಧ}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ಆಟವನ್ನು ಗೆದ್ದಿದ್ದಾರೆ",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "ಎಲ್ಲರೂ ಉತ್ತರಿಸುತ್ತಾರೆ; ಅಲ್ಪಸಂಖ್ಯಾತರು ಕುಡಿಯುತ್ತಾರೆ",
+  "preferenceTitle": "ನೀವು ಯಾವುದನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತೀರಿ?",
+  "previous": "ಹಿಂದಿನದು",
+  "privacyOptionsTooltip": "ಗೌಪ್ಯತೆ ಆಯ್ಕೆಗಳು",
+  "raceAboutToStart": "ಓಟ ಆರಂಭವಾಗಲಿದೆ!",
+  "redTeam": "ಕೆಂಪು ತಂಡ",
+  "rewardShop_balance": "ಉಳಿಕೆ",
+  "rewardShop_billiards": "ಬಿಲಿಯರ್ಡ್ಸ್ ಚೆಂಡು",
+  "rewardShop_bowling": "ಬೌಲಿಂಗ್ ಪಿನ್",
+  "rewardShop_bunny": "ಈಸ್ಟರ್ ಮೊಲ",
+  "rewardShop_buy": "ಖರೀದಿಸಿ",
+  "rewardShop_can": "ತಂಪು ಪಾನೀಯದ ಕ್ಯಾನ್",
+  "rewardShop_controller": "ಗೇಮ್ ನಿಯಂತ್ರಕ",
+  "rewardShop_dart": "ಡಾರ್ಟ್",
+  "rewardShop_disco": "ಡಿಸ್ಕೋ ಚೆಂಡು",
+  "rewardShop_fortuneWheel": "ಅದೃಷ್ಟದ ಚಕ್ರ",
+  "rewardShop_gift": "ಸಾಂಟಾ ಕ್ಲಾಸ್",
+  "rewardShop_glass": "ಖಾಲಿ ಗ್ಲಾಸ್",
+  "rewardShop_heel": "ಎತ್ತರದ ಹಿಮ್ಮಡಿಯ ಶೂ",
+  "rewardShop_horse": "ಕುದುರೆ",
+  "rewardShop_ice": "ಐಸ್ ತುಂಡು",
+  "rewardShop_images": "ಆಟಗಾರರ ಐಕಾನ್‌ಗಳು",
+  "rewardShop_impostor": "ವಂಚಕ",
+  "rewardShop_joker": "ಜೋಕರ್",
+  "rewardShop_linkedPlayers": "ಆಟಗಾರರನ್ನು ಸಂಪರ್ಕಿಸಿ",
+  "rewardShop_manualIcons": "ಆಟಗಾರರ ಐಕಾನ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "rewardShop_nextRefresh": "{time} ನಂತರ ನವೀಕರಿಸಲಾಗುತ್ತದೆ",
+  "rewardShop_phone": "ಫೋನ್",
+  "rewardShop_pumpkin": "ಕುಂಬಳಕಾಯಿ",
+  "rewardShop_soda": "ತಂಪು ಪಾನೀಯದ ಬಾಟಲಿ",
+  "rewardShop_title": "ಬಹುಮಾನಗಳ ಅಂಗಡಿ",
+  "rouletteBlack": "ಕಪ್ಪು",
+  "rouletteBlackUpper": "ಕಪ್ಪು",
+  "rouletteColorResult": "ಬಣ್ಣ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "ಕಾಲಮ್ 1",
+  "rouletteColumnThree": "ಕಾಲಮ್ 3",
+  "rouletteColumnTwo": "ಕಾಲಮ್ 2",
+  "rouletteEven": "ಸಮ",
+  "rouletteEvenUpper": "ಸಮ",
+  "rouletteFirstDozen": "1ನೇ ಡಜನ್",
+  "rouletteGreen": "ಹಸಿರು",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "ಬೆಸ",
+  "rouletteOddUpper": "ಬೆಸ",
+  "roulettePayoutTwoToOne": "2ಕ್ಕೆ 1",
+  "rouletteRed": "ಕೆಂಪು",
+  "rouletteRedUpper": "ಕೆಂಪು",
+  "rouletteResult": "ರೂಲೆಟ್ ಫಲಿತಾಂಶ",
+  "rouletteSecondDozen": "2ನೇ ಡಜನ್",
+  "rouletteThirdDozen": "3ನೇ ಡಜನ್",
+  "secondsRemaining": "ಸೆಕೆಂಡುಗಳು ಉಳಿದಿವೆ",
+  "selectedPlayerDrinks": "ಆಯ್ಕೆಯಾದ ಆಟಗಾರ ಕುಡಿಯಲಿ",
+  "sipCount": "{count, plural, =1{1 ಗುಟುಕು} other{{count} ಗುಟುಕುಗಳು}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "ಟೈಮರ್ ಬಿಟ್ಟುಬಿಡಿ",
+  "spinRoulette": "ರೂಲೆಟ್ ತಿರುಗಿಸಿ",
+  "startRace": "ಓಟ ಆರಂಭಿಸಿ",
+  "startTimer": "ಟೈಮರ್ ಆರಂಭಿಸಿ",
+  "suitBastos": "ದಂಡಗಳು",
+  "suitCopas": "ಕಪ್‌ಗಳು",
+  "suitEspadas": "ಕತ್ತಿಗಳು",
+  "suitOros": "ನಾಣ್ಯಗಳು",
+  "supportLicenses": "Wombo Combo ಕುರಿತು",
+  "supportOnlineProjects": "ನನ್ನ ಯೋಜನೆಗಳನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಉಳಿಸಿಕೊಳ್ಳಲು ನೀವು ಸಹಾಯ ಮಾಡಬಹುದು!",
+  "supportOpenLinkFailed": "ಲಿಂಕ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+  "supportOtherProjects": "ಇತರ ಯೋಜನೆಗಳು",
+  "supportProjectTooltip": "ಯೋಜನೆಯನ್ನು ಬೆಂಬಲಿಸಿ",
+  "tapAnywhereToContinue": "ಮುಂದುವರಿಸಲು ಎಲ್ಲಿಯಾದರೂ ಟ್ಯಾಪ್ ಮಾಡಿ",
+  "tapDiceToRoll": "ಡೈಸ್ ಟ್ಯಾಪ್ ಮಾಡಿ\nಎಸೆಯಲು",
+  "tapToSkip": "ಬಿಟ್ಟುಬಿಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ",
+  "teams": "ತಂಡಗಳು",
+  "thanksForPlaying": "Wombo Combo ಆಡಿದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು!",
+  "thoseWhoDidDrink": "ಅದನ್ನು ಮಾಡಿದವರು ಅಥವಾ ಅದನ್ನು ಅನುಭವಿಸಿದವರು ಕುಡಿಯಲಿ! 🍻",
+  "timeUp": "ಸಮಯ ಮುಗಿದಿದೆ!",
+  "truthTitle": "ಸತ್ಯ",
+  "truthUpper": "ಸತ್ಯ",
+  "turnOf": "ಸರದಿ:",
+  "versusTextArmWrestle": "ತೋಳಿನ ಕುಸ್ತಿ",
+  "versusTextArmWrestleInfo": "ನಿಮ್ಮ ಮೊಣಕೈಗಳನ್ನು ಸ್ಥಿರವಾದ ಮೇಜಿನ ಮೇಲೆ ಇರಿಸಿ, ಕೈಗಳನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ ಮತ್ತು ಇತರ ಆಟಗಾರನ ಕೈಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ. ನೋಯುತ್ತಿದ್ದರೆ ತಕ್ಷಣ ನಿಲ್ಲಿಸಿ.",
+  "versusTextBetPrompt": "ಯಾರು ಗೆಲ್ಲುತ್ತಾರೆ ಎಂದು ನೀವು ಭಾವಿಸುತ್ತೀರಿ? ನಿಮ್ಮ ಪಂತಗಳನ್ನು ಇರಿಸಿ!",
+  "versusTextBlackjack": "ಬ್ಲ್ಯಾಕ್‌ಜ್ಯಾಕ್",
+  "versusTextBlackjackHit": "ಎಲೆ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "versusTextBlackjackInfo": "ಪ್ರತಿ ಆಟಗಾರನಿಗೆ ಎರಡು ಎಲೆಗಳು ಸಿಗುತ್ತವೆ. ಇನ್ನಷ್ಟು ಎಲೆಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ ಅಥವಾ ನಿಲ್ಲಿ. 21 ಮೀರದ ಅತಿ ಹೆಚ್ಚಿನ ಮೊತ್ತ ಗೆಲ್ಲುತ್ತದೆ.",
+  "versusTextBlackjackStand": "ನಿಲ್ಲಿ",
+  "versusTextBoardMatch": "---- ಮತ್ತು ---- **** ಆಟದಲ್ಲಿ ಮುಖಾಮುಖಿಯಾಗುತ್ತಾರೆ",
+  "versusTextCard": "ಕಾರ್ಡ್",
+  "versusTextCardMatch": "ಹೊಂದಾಣಿಕೆಯ ಕಾರ್ಡ್‌ಗಳು",
+  "versusTextCardMatchCorrect": "ಸರಿ! +1",
+  "versusTextCardMatchFalse": "ತಪ್ಪು! -1",
+  "versusTextCardMatchInfo": "20 ಸೆಕೆಂಡುಗಳ ಕಾಲ ಎರಡು ಕಾರ್ಡ್‌ಗಳನ್ನು ವೀಕ್ಷಿಸಿ. ಎರಡೂ ಒಂದೇ ಮೌಲ್ಯವನ್ನು ತೋರಿಸಿದಾಗ, ಇತರ ಆಟಗಾರನ ಮೊದಲು ನಿಮ್ಮ ಬಟನ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ. ಸರಿಯಾದ ಮೊದಲ ಟ್ಯಾಪ್ 1 ಪಾಯಿಂಟ್ ಗಳಿಸುತ್ತದೆ; ಮೌಲ್ಯಗಳು ಭಿನ್ನವಾದಾಗ ಟ್ಯಾಪಿಂಗ್ 1 ಪಾಯಿಂಟ್ ವೆಚ್ಚವಾಗುತ್ತದೆ. ಅತ್ಯಧಿಕ ಸ್ಕೋರ್ ಗೆಲುವುಗಳು.",
+  "versusTextCardMatchRound": "ಜೋಡಿ",
+  "versusTextCardMatchTap": "ಪಂದ್ಯ!",
+  "versusTextCardRank": "ಶ್ರೇಣಿ",
+  "versusTextCell": "ಚೌಕ",
+  "versusTextClockPass": "ಫೋನ್ ಅನ್ನು ರವಾನಿಸಿ",
+  "versusTextClockRunning": "ಸಮಯ ಮರೆಯಾಗಿದೆ. ಐದು ಸೆಕೆಂಡುಗಳವರೆಗೆ ಸಾಧ್ಯವಾದಷ್ಟು ಹತ್ತಿರ ನಿಲ್ಲಿಸಿ.",
+  "versusTextClockStart": "ಟೈಮರ್ ಪ್ರಾರಂಭಿಸಿ",
+  "versusTextClockStop": "ನಿಲ್ಲಿಸು!",
+  "versusTextClockTarget": "ಗುರಿ: 5,000 ಸೆ",
+  "versusTextClose": "ಮುಚ್ಚಿ",
+  "versusTextClover": "ಕ್ಲೋವರ್",
+  "versusTextCoin": "ನಾಣ್ಯ",
+  "versusTextCrown": "ಕಿರೀಟ",
+  "versusTextDanceDuel": "ನೃತ್ಯ ಯುದ್ಧ",
+  "versusTextDanceDuelInfo": "ಗುಂಪು ಆಯ್ಕೆ ಮಾಡಿದ ಹಾಡು ಅಥವಾ ಲಯಕ್ಕೆ ಇಬ್ಬರೂ 20 ಸೆಕೆಂಡುಗಳ ಕಾಲ ನೃತ್ಯ ಮಾಡುತ್ತಾರೆ. ಉಳಿದವರೆಲ್ಲರೂ ವಿಜೇತರನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತಾರೆ.",
+  "versusTextDiamond": "ವಜ್ರ",
+  "versusTextDiceDuel": "ಪಗಡೆ ಸ್ಪರ್ಧೆ",
+  "versusTextDiceDuelInfo": "ಪ್ರತಿ ಆಟಗಾರನು ಒಂದು ಪಗಡೆಯನ್ನು ಎಸೆಯುತ್ತಾನೆ. ದೊಡ್ಡ ಸಂಖ್ಯೆ ಗೆಲ್ಲುತ್ತದೆ; ಸಮವಾದರೆ ಡ್ರಾ.",
+  "versusTextDiceRoll": "ಪಗಡೆ ಎಸೆಯಿರಿ",
+  "versusTextDraw": "ಡ್ರಾ!",
+  "versusTextEmptyCell": "ಖಾಲಿ",
+  "versusTextFaceDown": "ಮುಖ ಕೆಳಗೆ",
+  "versusTextFashionShow": "ಕ್ಯಾಟ್ವಾಕ್ ದ್ವಂದ್ವಯುದ್ಧ",
+  "versusTextFashionShowInfo": "ನಿಮ್ಮ ಅತ್ಯಂತ ಮೂಲ ಓಡುದಾರಿಯಲ್ಲಿ ನಡೆಯಲು ತಿರುವುಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ. ನೀವು ಪ್ರತಿಯೊಬ್ಬರೂ 20 ಸೆಕೆಂಡುಗಳವರೆಗೆ ಹೊಂದಿದ್ದೀರಿ. ಗುಂಪು ಅತ್ಯುತ್ತಮ ಕ್ಯಾಟ್‌ವಾಕ್‌ಗೆ ಮತ ಹಾಕುತ್ತದೆ.",
+  "versusTextFlexibilityDuel": "ಹೊಂದಿಕೊಳ್ಳುವಿಕೆ ದ್ವಂದ್ವಯುದ್ಧ",
+  "versusTextFlexibilityDuelInfo": "ನೇರ ಮೊಣಕಾಲುಗಳೊಂದಿಗೆ ನಿಂತು ನಿಮ್ಮ ಕಾಲ್ಬೆರಳುಗಳನ್ನು ಸ್ಪರ್ಶಿಸಲು ಪ್ರಯತ್ನಿಸಿ. ಮೊಣಕಾಲುಗಳನ್ನು ಬಗ್ಗಿಸದೆ ಹೆಚ್ಚು ದೂರ ತಲುಪುವ ಆಟಗಾರನು ಗೆಲ್ಲುತ್ತಾನೆ. ಹಿಗ್ಗಿಸುವಿಕೆಯನ್ನು ಒತ್ತಾಯಿಸಬೇಡಿ.",
+  "versusTextFloorRaceDuel": "ಮಹಡಿ ಓಟ",
+  "versusTextFloorRaceDuelInfo": "ಸ್ಪಷ್ಟವಾದ, ಸುರಕ್ಷಿತವಾದ ನೆಲದ ಮೇಲೆ, ಎರಡೂ ಕಾಲುಗಳನ್ನು ಒಟ್ಟಿಗೆ ಮತ್ತು ದೇಹದ ಜೊತೆಗೆ ತೋಳುಗಳನ್ನು ಮಲಗಿಸಿ. ನಿಲ್ಲದೆ ಹತ್ತಿರದ ಒಪ್ಪಿಗೆಯ ಅಂತಿಮ ಗೆರೆಯ ಓಟ. ಅನಾನುಕೂಲವಾಗಿದ್ದರೆ ನಿಲ್ಲಿಸಿ.",
+  "versusTextHeart": "ಹೃದಯ",
+  "versusTextHigher": "ಹೆಚ್ಚಿನದು",
+  "versusTextHigherContinue": "ಮುಂದಿನ ಕಾರ್ಡ್",
+  "versusTextHigherCorrect": "ಸರಿ!",
+  "versusTextHigherLower": "ಹೆಚ್ಚು ಅಥವಾ ಕಡಿಮೆ",
+  "versusTextHigherLowerInfo": "ಫೋನ್‌ನೊಂದಿಗೆ ತಿರುವುಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ. ಪ್ರತಿ ಆಟಗಾರನು ಮುಂದಿನ ಕಾರ್ಡ್ ಹೆಚ್ಚು ಅಥವಾ ಕಡಿಮೆ ಎಂದು ಐದು ಬಾರಿ ಊಹಿಸುತ್ತಾನೆ. ಏಸ್ ಅತ್ಯಧಿಕವಾಗಿದೆ; ಹೆಚ್ಚು ಸರಿಯಾದ ಮುನ್ನೋಟಗಳು ಗೆಲ್ಲುತ್ತವೆ.",
+  "versusTextHigherPass": "ಫೋನ್ ಅನ್ನು ರವಾನಿಸಿ",
+  "versusTextHigherProgress": "ಭವಿಷ್ಯ",
+  "versusTextHigherReady": "ನನ್ನ ಕಾರ್ಡ್ ತೋರಿಸು",
+  "versusTextHigherWrong": "ಸಾಕಷ್ಟು ಅಲ್ಲ!",
+  "versusTextHighFive": "ಪ್ರತಿಫಲಿತ ದ್ವಂದ್ವಯುದ್ಧ",
+  "versusTextHighFiveInfo": "ನಿಮ್ಮ ಕೈಗಳನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ. ಇತರ ಆಟಗಾರರು ಅದನ್ನು ಎಳೆಯುವ ಮೊದಲು ಅವರ ಕೈಯನ್ನು ಟ್ಯಾಪ್ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ. ಪ್ರತಿ ಪ್ರಯತ್ನದ ನಂತರ ಪಾತ್ರಗಳನ್ನು ಬದಲಾಯಿಸಿ.",
+  "versusTextJokeDuel": "ಕೆಟ್ಟ ಜೋಕ್ ದ್ವಂದ್ವಯುದ್ಧ",
+  "versusTextJokeDuelInfo": "ನಗದೆ ಸಿಲ್ಲಿ ಜೋಕ್‌ಗಳನ್ನು ಹೇಳುವ ಸರದಿಯನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ. ನಗುವ ಮೊದಲ ಆಟಗಾರ ಸೋಲುತ್ತಾನೆ. ಇಬ್ಬರೂ ನಗದಿದ್ದರೆ, ಗುಂಪು ತಮಾಷೆಯನ್ನು ಆರಿಸಿಕೊಳ್ಳುತ್ತದೆ.",
+  "versusTextLightFalseStart": "ತಪ್ಪು ಆರಂಭ",
+  "versusTextLightFinished": "ಮುಗಿದಿದೆ",
+  "versusTextLightNoReaction": "ಯಾವುದೇ ಪ್ರತಿಕ್ರಿಯೆ ಇಲ್ಲ",
+  "versusTextLightNow": "ಹೋಗು!",
+  "versusTextLightPress": "ಟ್ಯಾಪ್ ಮಾಡಿ!",
+  "versusTextLightWait": "ನಿರೀಕ್ಷಿಸಿ",
+  "versusTextLower": "ಕಡಿಮೆ",
+  "versusTextMatched": "ಹೊಂದಿಕೆಯಾಯಿತು",
+  "versusTextMemory": "ಸ್ಮರಣೆ",
+  "versusTextMemoryInfo": "ಹೊಂದಾಣಿಕೆಯ ಜೋಡಿಗಳನ್ನು ಹುಡುಕಿ. ಪಂದ್ಯವು ನಿಮಗೆ ಮತ್ತೊಂದು ತಿರುವು ನೀಡುತ್ತದೆ.",
+  "versusTextObjectFlirtDuel": "ವಸ್ತು ಮೋಡಿ ದ್ವಂದ್ವ",
+  "versusTextObjectFlirtDuelInfo": "ಪ್ರತಿಯೊಬ್ಬ ಆಟಗಾರನು ದೀಪ ಅಥವಾ ಕುಶನ್‌ನಂತಹ ನಿರ್ಜೀವ ವಸ್ತುವಿಗೆ ತಮಾಷೆಯ, ಸೃಜನಾತ್ಮಕ ಅಭಿನಂದನೆಯನ್ನು ಮಾಡುತ್ತಾನೆ. ಮೋಜಿನ ಪ್ರದರ್ಶನಕ್ಕಾಗಿ ಗುಂಪು ಮತ ಹಾಕುತ್ತದೆ.",
+  "versusTextOddsEvens": "ಆಡ್ಸ್ ಅಥವಾ ಸಮ",
+  "versusTextOddsEvensInfo": "ಬೆಸ ಅಥವಾ ಸಮ ಆಯ್ಕೆಮಾಡಿ, ನಂತರ ಪ್ರತಿಯೊಂದೂ ಒಂದೇ ಸಮಯದಲ್ಲಿ 0 ರಿಂದ 5 ಬೆರಳುಗಳನ್ನು ತೋರಿಸುತ್ತದೆ. ವಿಜೇತರನ್ನು ಹುಡುಕಲು ಅವರನ್ನು ಸೇರಿಸಿ.",
+  "versusTextParanormalStoryDuel": "ಅಧಿಸಾಮಾನ್ಯ ಕಥೆಗಳು",
+  "versusTextParanormalStoryDuelInfo": "ಪ್ರತಿಯೊಬ್ಬ ಆಟಗಾರನು ತನ್ನ ವಿಚಿತ್ರವಾದ ಅಧಿಸಾಮಾನ್ಯ ಅಥವಾ ನಿಗೂಢ ಕಥೆಯನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತಾನೆ. ಗುಂಪು ಅತ್ಯಂತ ಪ್ರಭಾವಶಾಲಿ ಕಥೆಗೆ ಮತ ಹಾಕುತ್ತದೆ.",
+  "versusTextPerfectTimer": "ಪರಿಪೂರ್ಣ ಸ್ಟಾಪ್‌ವಾಚ್",
+  "versusTextPerfectTimerInfo": "ಪ್ರತಿ ಆಟಗಾರನು ನಿಖರವಾಗಿ 5.000 ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಟೈಮರ್ ಅನ್ನು ನಿಲ್ಲಿಸಲು ರಹಸ್ಯವಾಗಿ ಪ್ರಯತ್ನಿಸುತ್ತಾನೆ. ತಿರುವುಗಳ ನಡುವೆ ಫೋನ್ ಅನ್ನು ರವಾನಿಸಿ. ಹತ್ತಿರದ ಗೆಲುವುಗಳು.",
+  "versusTextPoker": "5-ಕಾರ್ಡ್ ಡ್ರಾ ಪೋಕರ್",
+  "versusTextPokerDraw": "ಕೈಯನ್ನು ದೃಢೀಕರಿಸಿ",
+  "versusTextPokerIntro": "ಪ್ರತಿ ಆಟಗಾರನು ಐದು ಕಾರ್ಡ್‌ಗಳನ್ನು ಪಡೆಯುತ್ತಾನೆ ಮತ್ತು ಮೂರು ಕಾರ್ಡ್‌ಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು. ಅತ್ಯುತ್ತಮ ಕೈ ಗೆಲ್ಲುತ್ತದೆ. ತಿರುವುಗಳ ನಡುವೆ ಫೋನ್ ಅನ್ನು ರವಾನಿಸಿ.",
+  "versusTextPokerPass": "ಹೆಸರಿಸಲಾದ ಆಟಗಾರನಿಗೆ ಫೋನ್ ಅನ್ನು ರವಾನಿಸಿ. ಅವರು ಮಾತ್ರ ತಮ್ಮ ಕೈಯನ್ನು ಬಹಿರಂಗಪಡಿಸಬೇಕು.",
+  "versusTextPokerReveal": "ನನ್ನ ಕಾರ್ಡ್‌ಗಳನ್ನು ಬಹಿರಂಗಪಡಿಸಿ",
+  "versusTextPokerSelection": "ಬದಲಿಸಲು ಮೂರು ಕಾರ್ಡ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ ಎಲ್ಲಾ ಐದನ್ನು ಇರಿಸಿಕೊಳ್ಳಿ.",
+  "versusTextPong": "ರೆಟ್ರೋ ಪಾಂಗ್",
+  "versusTextPongField": "ಭಾವಚಿತ್ರ ಪಾಂಗ್. ಮೇಲಿನ ಅಥವಾ ಕೆಳಗಿನ ಪ್ಯಾಡಲ್ ಅನ್ನು ಅಡ್ಡಲಾಗಿ ಸ್ಲೈಡ್ ಮಾಡಿ.",
+  "versusTextPongInfo": "ಪ್ರತಿಯೊಬ್ಬ ಆಟಗಾರನು ತನ್ನ ಫೋನ್‌ನ ತುದಿಯಲ್ಲಿರುವ ಪ್ಯಾಡಲ್ ಅನ್ನು ನಿಯಂತ್ರಿಸುತ್ತಾನೆ. ಮೊದಲು 3 ಅಂಕಗಳನ್ನು ಗೆಲ್ಲುತ್ತದೆ.",
+  "versusTextPrecision": "ನಿಖರತೆ",
+  "versusTextPrecisionAttempt": "ಪ್ರಯತ್ನ",
+  "versusTextPrecisionInfo": "ಇಬ್ಬರೂ ಆಟಗಾರರು ತಮ್ಮದೇ ಆದ ಚಲಿಸುವ ಮಾರ್ಕರ್ ಅನ್ನು ಕೇಂದ್ರಕ್ಕೆ ಸಾಧ್ಯವಾದಷ್ಟು ಹತ್ತಿರ ನಿಲ್ಲಿಸುತ್ತಾರೆ. ನೀವು ತಲಾ 3 ಪ್ರಯತ್ನಗಳನ್ನು ಹೊಂದಿದ್ದೀರಿ ಮತ್ತು ಒಟ್ಟು 15 ಸೆಕೆಂಡುಗಳು. ಪ್ರತಿ ಪ್ರಯತ್ನವು 100 ಅಂಕಗಳನ್ನು ಗಳಿಸುತ್ತದೆ; ಅತ್ಯಧಿಕ ಒಟ್ಟು ಗೆಲುವುಗಳು.",
+  "versusTextPrecisionLast": "ಕೊನೆಯ ಪ್ರಯತ್ನ",
+  "versusTextPrecisionPoints": "ಅಂಕಗಳು",
+  "versusTextPrecisionStop": "ನಿಲ್ಲಿಸು!",
+  "versusTextPrecisionTarget": "ಚಲಿಸುವ ಮಾರ್ಕರ್ ಅನ್ನು ಮಧ್ಯದಲ್ಲಿ ನಿಲ್ಲಿಸಿ",
+  "versusTextPushUpDuel": "ಪುಷ್-ಅಪ್ ದ್ವಂದ್ವಯುದ್ಧ",
+  "versusTextPushUpDuelInfo": "ಎರಡೂ 20 ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಸಾಧ್ಯವಾದಷ್ಟು ನಿಯಂತ್ರಿತ ಪುಷ್-ಅಪ್‌ಗಳನ್ನು ಮಾಡುತ್ತವೆ. ಸರಿಯಾಗಿ ಪೂರ್ಣಗೊಂಡ ಪುನರಾವರ್ತನೆಗಳನ್ನು ಮಾತ್ರ ಎಣಿಸಿ; ಹೆಚ್ಚಿನ ಸಂಖ್ಯೆ ಗೆಲ್ಲುತ್ತದೆ. ನೀವು ನೋವು ಅನುಭವಿಸಿದರೆ ನಿಲ್ಲಿಸಿ.",
+  "versusTextRockPaper": "ಕಲ್ಲು, ಕಾಗದ, ಕತ್ತರಿ",
+  "versusTextRockPaperInfo": "ಮೂರರಲ್ಲಿ, ಎರಡೂ ರಾಕ್, ಪೇಪರ್ ಅಥವಾ ಕತ್ತರಿಗಳನ್ನು ತೋರಿಸುತ್ತವೆ. ಮೂರು ಅತ್ಯುತ್ತಮ ಗೆಲುವುಗಳು.",
+  "versusTextSpade": "ಗುದ್ದಲಿ",
+  "versusTextSquatDuel": "ಸ್ಕ್ವಾಟ್ ದ್ವಂದ್ವಯುದ್ಧ",
+  "versusTextSquatDuelInfo": "ಇಬ್ಬರೂ 20 ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಸಾಧ್ಯವಾದಷ್ಟು ನಿಯಂತ್ರಿತ ಸ್ಕ್ವಾಟ್‌ಗಳನ್ನು ಮಾಡುತ್ತಾರೆ. ಸರಿಯಾಗಿ ಪೂರ್ಣಗೊಂಡ ಸ್ಕ್ವಾಟ್‌ಗಳನ್ನು ಮಾತ್ರ ಎಣಿಸಿ; ಹೆಚ್ಚಿನ ಸಂಖ್ಯೆ ಗೆಲ್ಲುತ್ತದೆ. ನೀವು ನೋವು ಅನುಭವಿಸಿದರೆ ನಿಲ್ಲಿಸಿ.",
+  "versusTextStaring": "ಸ್ಟಾರ್ಟಿಂಗ್ ಸ್ಪರ್ಧೆ",
+  "versusTextStaringInfo": "ಕಣ್ಣುಗಳಲ್ಲಿ ಒಬ್ಬರನ್ನೊಬ್ಬರು ನೋಡಿ. ಮೊದಲು ಕಣ್ಣು ಮಿಟುಕಿಸುವ ಅಥವಾ ನಗುವವನು ಕಳೆದುಕೊಳ್ಳುತ್ತಾನೆ.",
+  "versusTextStart": "ಪ್ರಾರಂಭಿಸಿ",
+  "versusTextTap": "ಟ್ಯಾಪ್ ಮಾಡಿ!",
+  "versusTextTapRace": "ಸ್ಪ್ರಿಂಟ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ",
+  "versusTextTapRaceInfo": "ಇಬ್ಬರೂ ಆಟಗಾರರು 10 ಸೆಕೆಂಡುಗಳ ಕಾಲ ಸಾಧ್ಯವಾದಷ್ಟು ವೇಗವಾಗಿ ತಮ್ಮದೇ ಬಟನ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡುತ್ತಾರೆ. ಹೆಚ್ಚಿನ ಸ್ಕೋರ್ ಗೆಲ್ಲುತ್ತದೆ.",
+  "versusTextThumbWar": "ಹೆಬ್ಬೆರಳು ಯುದ್ಧ",
+  "versusTextThumbWarInfo": "ಕೈಗಳನ್ನು ಲಾಕ್ ಮಾಡಿ ಮತ್ತು ಇತರ ಆಟಗಾರನ ಹೆಬ್ಬೆರಳನ್ನು ಮೂರು ಸೆಕೆಂಡುಗಳ ಕಾಲ ಪಿನ್ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ.",
+  "versusTextTicTacToe": "ಟಿಕ್-ಟ್ಯಾಕ್-ಟೋ",
+  "versusTextTicTacToeInfo": "ತಿರುವುಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ. ಗೆಲ್ಲಲು ಮೂರು ಸಾಲನ್ನು ಮಾಡಿ.",
+  "versusTextTrafficLight": "ಸಂಚಾರ ದೀಪ",
+  "versusTextTrafficLightInfo": "ಹಸಿರು ಬಣ್ಣಕ್ಕಾಗಿ ನಿರೀಕ್ಷಿಸಿ, ನಂತರ ನಿಮ್ಮ ಸ್ವಂತ ಬಟನ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ. ಕೆಂಪು ಬಣ್ಣದಲ್ಲಿರುವಾಗ ಟ್ಯಾಪ್ ಮಾಡುವುದು ತಪ್ಪು ಪ್ರಾರಂಭ ಮತ್ತು ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ. ವೇಗವಾದ ಪ್ರತಿಕ್ರಿಯೆ ಗೆಲ್ಲುತ್ತದೆ.",
+  "versusTextTurn": "ತಿರುವು:",
+  "versusTextTwerkDuel": "ಟ್ವೆರ್ಕ್ ದ್ವಂದ್ವಯುದ್ಧ",
+  "versusTextTwerkDuelInfo": "ಇಬ್ಬರೂ ಆಟಗಾರರು ಸಣ್ಣ ಟ್ವೆರ್ಕ್ ನೃತ್ಯವನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತಾರೆ. ಗುಂಪು ಅತ್ಯಂತ ಮೂಲ ಕಾರ್ಯಕ್ಷಮತೆಗೆ ಮತ ಹಾಕುತ್ತದೆ; ಸೇರುವುದು ಐಚ್ಛಿಕ.",
+  "versusTextVersus": "ವಿರುದ್ಧ",
+  "versusTextVs": "ವಿ.ಎಸ್",
+  "versusTextWanted": "ಬೇಕಾಗಿದ್ದಾರೆ",
+  "versusTextWantedFind": "ಹುಡುಕಿ",
+  "versusTextWantedInfo": "ನಿಮ್ಮ ಸ್ವಂತ ಕ್ಷೇತ್ರದಲ್ಲಿ 35 ಚಲಿಸುವ ಚಿತ್ರಗಳಲ್ಲಿ 3 ಹೊಂದಾಣಿಕೆಯ ಐಕಾನ್‌ಗಳನ್ನು ಹುಡುಕಿ. ಎಲ್ಲಾ 3 ಗೆಲುವುಗಳನ್ನು ಹುಡುಕಲು ಮೊದಲು. 20 ಸೆಕೆಂಡುಗಳ ನಂತರ, ಹೆಚ್ಚಿನ ಸ್ಕೋರ್ ಗೆಲ್ಲುತ್ತದೆ; ಸಮಾನ ಅಂಕಗಳು ಡ್ರಾ ಆಗಿವೆ.",
+  "versusTextWins": "ಗೆಲ್ಲುತ್ತಾನೆ!",
+  "volumeTooltip": "ಸಂಪುಟ",
+  "wait": "ಕಾಯಿರಿ...",
+  "webLoadGamesFailed": "ಆಟಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+  "whatDoYouPreferUpper": "ನೀವು ಯಾವುದನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತೀರಿ?",
+  "winsHidalgosToDistribute": "{count, plural, =1{ಹಂಚಲು 1 ಗ್ಲಾಸ್ ಗೆಲ್ಲಿ} other{ಹಂಚಲು {count} ಗ್ಲಾಸ್‌ಗಳನ್ನು ಗೆಲ್ಲಿ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ಹಂಚಲು 1 ಗುಟುಕು ಗೆಲ್ಲಿ} other{ಹಂಚಲು {count} ಗುಟುಕುಗಳನ್ನು ಗೆಲ್ಲಿ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "ನಾನು ಎಂದಿಗೂ... ಮಾಡಿಲ್ಲ"
+}

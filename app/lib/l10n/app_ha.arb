@@ -1,0 +1,604 @@
+{
+  "@@locale": "ha",
+  "achievementDescription_christmas_list_switch": "A lokacin Kirsimeti, matsar da ɗan wasa tsakanin jerin yara nagari da masu fitina na Santa.",
+  "achievementDescription_countdown_100": "Gano abubuwan ƙidaya 100.",
+  "achievementDescription_countdown_300": "Gano abubuwan ƙidaya 300.",
+  "achievementDescription_countdown_all": "Gano kowane saurin kirgawa.",
+  "achievementDescription_daredevil_100": "Gano darussa 100.",
+  "achievementDescription_daredevil_all": "Gano kowane dare.",
+  "achievementDescription_easter_eggs": "Nemo duk ƙwai bakwai na Ista da aka ɓoye.",
+  "achievementDescription_filthy_rich": "Ka mallaki maki 1,000 lokaci guda.",
+  "achievementDescription_generic_321_played": "Wasa 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Gwada duk nau'ikan wasan.",
+  "achievementDescription_generic_impostor_played": "Buga Mayaudarin sau ɗaya.",
+  "achievementDescription_generic_most_likely_played": "Yi Yiwuwar Yi.",
+  "achievementDescription_generic_never_played": "Kunna Ban Taba Ba.",
+  "achievementDescription_generic_teams_played": "Kunna Kalubalen Ƙungiya.",
+  "achievementDescription_generic_terrible_played": "Kunna Mummunan Yanke shawara.",
+  "achievementDescription_generic_truth_dare_played": "Wasa Gaskiya Ko Dare.",
+  "achievementDescription_generic_versus_played": "Buga Fafatawa sau ɗaya.",
+  "achievementDescription_halloween_jokers": "Gano duk jokokin Halloween guda huɗu daga tarin katunan biyu.",
+  "achievementDescription_horse_race_four_suits": "Yi nasara da kowane ɗayan kwat ɗin guda huɗu.",
+  "achievementDescription_horse_race_played": "Fara tseren doki.",
+  "achievementDescription_impostor_100": "Gano kalmomi 100 daban-daban na 'yan wasa na gari a Mayaudari.",
+  "achievementDescription_impostor_all": "Gano duk kalmomin 'yan wasa na gari a Mayaudari.",
+  "achievementDescription_impostor_role_master": "A Impostor, yi nasara a matsayin farar hula, mai yaudara da mai kutse da ɗan wasa ɗaya.",
+  "achievementDescription_minigame_explorer": "Kunna duk ƙananan wasanni 13 da ke cikin kundin ƙananan wasanni.",
+  "achievementDescription_most_likely_legend": "Gano duk abin da ya fi yiwuwa.",
+  "achievementDescription_never_100": "Gano 100 Ban taɓa samun tsokaci ba.",
+  "achievementDescription_never_300": "Gano 300 Ban taɓa samun tsokaci ba.",
+  "achievementDescription_never_500": "Gano 500 Ban taɓa samun faɗakarwa ba.",
+  "achievementDescription_never_all": "Gano duk Ban taɓa samun faɗakarwa ba.",
+  "achievementDescription_roulette_master_of_gambling": "Lashe fare na roulette akan sifili.",
+  "achievementDescription_roulette_place_your_bets": "Yi wasan roulette sau ɗaya.",
+  "achievementDescription_team_challenge_champion": "Gano kowane ƙalubalen ƙungiya.",
+  "achievementDescription_terrible_decisions_expert": "Gano kowane mugun yanke shawara.",
+  "achievementDescription_truth_seeker": "Gano kowace gaskiya.",
+  "achievementDescription_wombo_combo_bottoms_up": "Gano kowane abin sha.",
+  "achievementDescription_wombo_combo_champion": "Gama wasan Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Gano kowace tambaya ta gunki.",
+  "achievementDescription_wombo_combo_rulebook": "Gano kowace doka.",
+  "achievementEasterEgg": "Ɓoyayyen ƙwan Ista",
+  "achievementsCount": "{completed} na {total} a buɗe",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "An kasa loda ci gaba.",
+  "achievementsLocked": "Kulle",
+  "achievementsPlayUnavailable": "Google Play Games babu. Kuna iya duba nasarorinku anan.",
+  "achievementsRefreshProgress": "Sabunta ci gaba",
+  "achievementsTitle": "Nasarorin da aka samu",
+  "achievementsUnlocked": "An buɗe",
+  "achievementTitle_christmas_list_switch": "Kirsimeti: Daga jerin suna zuwa wani",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Sabon ɗan wasa",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Gwani",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Almara",
+  "achievementTitle_daredevil_100": "Gaskiya ko ƙalubale: Jarumi",
+  "achievementTitle_daredevil_all": "Gaskiya ko ƙalubale: Jarumi II",
+  "achievementTitle_easter_eggs": "Ista: Mai farautar ƙwai",
+  "achievementTitle_filthy_rich": "Mai arziki sosai",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: An Fara Kirgawa",
+  "achievementTitle_generic_all_played": "Yanayin Party Explorer",
+  "achievementTitle_generic_impostor_played": "Mayaudari: Ana zargi",
+  "achievementTitle_generic_most_likely_played": "Mafi Yiwuwa: Zabi Na Farko",
+  "achievementTitle_generic_never_played": "Ban taɓa samun Na taɓa: Zagaye na Farko",
+  "achievementTitle_generic_teams_played": "Kalubalen Ƙungiya: Ƙungiya",
+  "achievementTitle_generic_terrible_played": "Mummunan Hukunce-hukunce: Zabi Mai Tauri",
+  "achievementTitle_generic_truth_dare_played": "Gaskiya Ko Dare: Yunkurinku",
+  "achievementTitle_generic_versus_played": "Fafatawa: Karawar farko",
+  "achievementTitle_halloween_jokers": "Jokoki huɗu na ƙarshen duniya",
+  "achievementTitle_horse_race_four_suits": "Horse Race: Hudu Suits",
+  "achievementTitle_horse_race_played": "Horse Race: Fara Layi",
+  "achievementTitle_impostor_100": "Mayaudari: Gwanin yaudara",
+  "achievementTitle_impostor_all": "Mayaudari: Fitaccen ɗan wasa",
+  "achievementTitle_impostor_role_master": "Gwanin dukkan matsayi",
+  "achievementTitle_minigame_explorer": "Mai binciken ƙananan wasanni",
+  "achievementTitle_most_likely_legend": "Mai yiwuwa Legend",
+  "achievementTitle_never_100": "Ban taɓa samun ni ba: Sabon ɗan wasa",
+  "achievementTitle_never_300": "Ban taɓa samun: Na yau da kullun",
+  "achievementTitle_never_500": "Ban taɓa samun: Gwani",
+  "achievementTitle_never_all": "Ban taɓa samun: Legend",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Jagora na Caca",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Sanya Fare na ku",
+  "achievementTitle_team_challenge_champion": "Gwarzon Kalubalen Ƙungiya",
+  "achievementTitle_terrible_decisions_expert": "Mummunan Hukunce-hukuncen Kwararru",
+  "achievementTitle_truth_seeker": "Gaskiya Ko Dare: Mai Neman Gaskiya",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Kasa Up",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Zakaran",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rulebook",
+  "add": "Ƙara",
+  "addNamesHint": "Ƙara sunaye",
+  "addNamesUnlockModes": "Ƙara ’yan wasa don buɗe ƙarin hanyoyin wasa, ƙalubale da tambayoyi",
+  "adultWarning": "Wannan manhaja tana ɗauke da batutuwan manya da ambaton barasa. An tsara ta ne ga manya kawai",
+  "appearanceApply": "Aiwatar",
+  "appearanceBlue": "Shuɗi",
+  "appearanceButton": "Maɓalli {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Yanayin duhu",
+  "appearanceEventInterface": "Fuskar abubuwan musamman",
+  "appearanceGreen": "Kore",
+  "appearanceInvalidColor": "Ba a yarda da fari da baƙi ba.",
+  "appearanceLightColor": "Launin fuskar haske",
+  "appearanceNormalOnly": "Ya shafi fuskar al'ada; abubuwan musamman suna riƙe launukansu.",
+  "appearanceRed": "Ja",
+  "appearanceTitle": "Siffa",
+  "appStartupFailed": "Ba za a iya fara Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Baya",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Yi fare a kan dokin da kake ganin zai ci",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Ƙungiyar shuɗi",
+  "boardModeNormal": "Na yau da kullum",
+  "boardModeWithAlcohol": "Da barasa",
+  "bugReportAdditionalInfoHint": "Me ya faru? Me kake tsammanin zai faru?",
+  "bugReportAdditionalInfoLabel": "Ƙarin bayani",
+  "bugReportCategoryFunctionality": "Aiki",
+  "bugReportCategoryOther": "Wani",
+  "bugReportCategoryTranslation": "Fassara",
+  "bugReportDiagnosticsNote": "Ana haɗa bayanan fasaha na allon yanzu ta atomatik. Ba a haɗa sunayen 'yan wasa ba.",
+  "bugReportSend": "Aika rahoto",
+  "bugReportSendFailed": "Ba a iya aika rahoton ba",
+  "bugReportSendFailedCopied": "Ba a iya aikawa ba. An kwafe rahoton zuwa clipboard.",
+  "bugReportSending": "Ana aikawa…",
+  "bugReportSent": "An aika rahoton cikin nasara",
+  "bugReportTitle": "Ba da rahoton kuskure",
+  "bugReportTypeLabel": "Nau'in kuskure",
+  "cellChallengeTitle": "Ƙalubale",
+  "cellGeekQuestionTitle": "Tambayar geek",
+  "cellLabel": "Murabba’i:",
+  "cellNumber": "Murabba’i {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Doka",
+  "changesSavedAutomatically": "Ana ajiye canje-canje ta atomatik",
+  "cheers": "Barka 🍻",
+  "choose": "Zaɓa:",
+  "christmasGoodTeam": "Yara nagari",
+  "christmasNaughtyTeam": "Yara masu fitina",
+  "communistRoundContent": "ZAGAYEN KWAMINIS ☭: idan ɗan wasa ɗaya zai sha, kowa ya sha",
+  "communistRoundTitle": "ZAGAYEN KWAMINIS!",
+  "congratulations": "Taya murna!",
+  "continueButton": "Ci gaba",
+  "currentPlayers": "’Yan wasa yanzu ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "ƘALUBALE",
+  "deck": "Tarin kati",
+  "deckCards": "{count, plural, =0{kati 0} =1{kati 1} other{kati {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Katunan da aka yar",
+  "drawCard": "Ɗauki kati",
+  "drinkActionTitle": "Sha duka!",
+  "drinkForEachMissing": "Sha saboda duk wanda ka rasa",
+  "drinkingRules": "Ka’idojin shan giya",
+  "drinksHidalgos": "{count, plural, =1{SHA GILASHI 1} other{SHA GILASHI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{SHA KURƁA 1} other{SHA KURƁA {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Sha!",
+  "duplicateName": "Wannan sunan ya riga ya wanzu",
+  "empty": "Babu komai",
+  "enterName": "Da fatan shigar da suna",
+  "everyoneDrinks": "Kowa ya sha!",
+  "everyoneFinishesDrink": "Kowa ya ƙarasa abin shansa!",
+  "everyoneWins": "Kowa ya yi nasara!",
+  "firstPlayer": "Ɗan wasa na farko",
+  "fortuneWheel": "Dabaran sa'a",
+  "frikiQuestionPenalty": "Wanda ya kasa ko ya maimaita ya ƙarasa abin shansa",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Kuskure: Ba a saita allo ba",
+  "gameDrinkRoulette": "Roulette na sha",
+  "gameHorseRace": "Gasar dawaki",
+  "gameImpostor": "Mai yaudara",
+  "gameMostLikely": "Wa ya fi yiwuwa ya...?",
+  "gameTerribleDecisions": "Munanan zaɓuɓɓuka",
+  "gameTruthDare": "Gaskiya ko ƙalubale",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Ban taɓa ba",
+  "hidalgoCount": "{count, plural, =1{gilashi 1} other{gilashi {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Buɗe manhajar sau ɗaya don kunna widget",
+  "horseRaceProgressA11y": "{suit}: mataki na {position} cikin {total}",
+  "impostorTextAllImpostorsFound": "An samu duk masu ridda!",
+  "impostorTextAtLeastThree": "Ana buƙatar akalla 'yan wasa 3.",
+  "impostorTextBeginDiscussion": "Fara tattaunawa",
+  "impostorTextChooseElimination": "Zabi wanda za a kawar. Ba za ku iya zabe da kanku ba.",
+  "impostorTextConfirmVote": "Tabbatar da zabe",
+  "impostorTextDescribeWords": "Bayyana kalmomin ba tare da faɗi su kai tsaye ba. Gano wanda ke yin riya.",
+  "impostorTextEliminatedPlayer": "Dan wasan da aka cire",
+  "impostorTextEveryonesRoles": "Matsayin kowa",
+  "impostorTextFinishRevealRoles": "Kammala da bayyana matsayin",
+  "impostorTextFirstToSpeak": "Farkon magana",
+  "impostorTextGameOver": "Wasa ya kare",
+  "impostorTextHideCard": "Boye kati",
+  "impostorTextImpostor": "Mai yaudara",
+  "impostorTextImpostorCard": "Kai ne mai yaudara. Kada ka tona asirinka!",
+  "impostorTextImpostorCounter": "Masu yaudara (babu kalma)",
+  "impostorTextImpostorsWin": "Masu fasikanci sun yi daidai ko sun fi sauran 'yan wasan yawa.",
+  "impostorTextKeyWords": "Mabuɗin kalmomi",
+  "impostorTextKeyWordsInfo": "Matsakaicin kalma ɗaya don kowane farar hula na yau da kullun guda biyu (har zuwa uku). Ana rarraba kalmomi: kowane ɗan wasa yana karɓar kati ɗaya kawai.",
+  "impostorTextManualVotingInfo": "Yanke shawarar yadda zaku jefa kanku. Ka'idar ba za ta karɓi waɗannan ƙuri'un ba.",
+  "impostorTextMultipleRounds": "Zagaye masu yawa",
+  "impostorTextMultipleRoundsInfo": "Maimaita har sai an sami duk masu ɓatanci ko kuma sun daidaita adadin sauran 'yan wasan da suka rage.",
+  "impostorTextNewGame": "Sabon wasa",
+  "impostorTextNextPlayer": "Dan wasa na gaba",
+  "impostorTextNextRound": "Zagaye na gaba",
+  "impostorTextPassTo": "Wuce zuwa",
+  "impostorTextPassVoter": "Wuce na'urar zuwa ga mai jefa ƙuri'a. Kada kowa ya ga zabin.",
+  "impostorTextPlayerCount": "{count} yan wasa",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Na yau da kullun",
+  "impostorTextRevealCard": "Katin bayyanawa",
+  "impostorTextRoleLimits": "Masu fasikanci: sosai kasa da rabi. Masu fasikanci da boye sun hade: a kalla rabin 'yan wasan.",
+  "impostorTextRoleValue": "Matsayi: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Farashin {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Katin sirrinka",
+  "impostorTextSecretVoting": "Zaben sirri",
+  "impostorTextSecretVotingInfo": "Kowane dan wasa yana yin zabe a asirce.",
+  "impostorTextSeeFinalResult": "Duba sakamako na ƙarshe",
+  "impostorTextSetUpGame": "Saita wasa",
+  "impostorTextShowCandidates": "Nuna 'yan takara",
+  "impostorTextStartError": "An kasa fara wasan. Duba saitunan.",
+  "impostorTextStartGame": "Fara wasa",
+  "impostorTextStartSecretVoting": "Fara zabe a asirce",
+  "impostorTextTimeToGiveClues": "Lokaci don ba da alamu!",
+  "impostorTextUndercover": "A boye",
+  "impostorTextUndercoverCounter": "Ƙarfafa (kamar kalma)",
+  "impostorTextUndercoverInfo": "Dan wasan boye yana ganin wata kalma ta daban kuma bai san matsayinsu ba.",
+  "impostorTextVoteAgain": "sake kada kuri'a",
+  "impostorTextVotesCount": "{count} kuri'u",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "An kammala kada kuri'a.",
+  "impostorTextVotingResults": "Sakamakon zabe",
+  "impostorTextVotingTie": "Daure: Ba a kawar da kowa.",
+  "lastPlayer": "Ɗan wasa na ƙarshe",
+  "losingTeamDrinks": "Ƙungiyar da ta sha kashi tana sha",
+  "managePlayers": "Sarrafa ’yan wasa",
+  "managePlayersButton": "Sarrafa ’yan wasa",
+  "manageTeam": "Gudanar da ƙungiya",
+  "mostLikelyUpper": "WA YA FI YIWUWA YA...?",
+  "myBets": "Fare na:",
+  "nameTooLong": "Sunan ba zai wuce haruffa 15 ba",
+  "next": "Na gaba",
+  "nextChallenge": "Ƙalubale na gaba",
+  "nextPlayer": "Ɗan wasa na gaba",
+  "noBetsYet": "Babu fare tukuna",
+  "noChanges": "BABU CANJI",
+  "placeYourBets": "Sanya fare-farenku!",
+  "playAgain": "Sake wasa",
+  "playerNameHint": "Sunan ɗan wasa",
+  "playersLabel": "’Yan wasa:",
+  "playersReady": "{count, plural, =1{ɗan wasa 1 a shirye} other{’yan wasa {count} a shirye}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ya ci wasan",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Kowa ya amsa; ƙananan rukuni su sha",
+  "preferenceTitle": "Wane ka fi so?",
+  "previous": "Na baya",
+  "privacyOptionsTooltip": "Zaɓuɓɓukan keɓantawa",
+  "raceAboutToStart": "Gasar tana gab da farawa!",
+  "redTeam": "Ƙungiyar ja",
+  "rewardShop_balance": "Ragowar kuɗi",
+  "rewardShop_billiards": "Ƙwallon biliyard",
+  "rewardShop_bowling": "Fil ɗin bowling",
+  "rewardShop_bunny": "Zomon Ista",
+  "rewardShop_buy": "Saya",
+  "rewardShop_can": "Gwangwanin lemo mai gas",
+  "rewardShop_controller": "Na'urar sarrafa wasa",
+  "rewardShop_dart": "Kibiyar darts",
+  "rewardShop_disco": "Ƙwallon disko",
+  "rewardShop_fortuneWheel": "Dabaran sa'a",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Gilashi mara komai",
+  "rewardShop_heel": "Takalmi mai dogon diddige",
+  "rewardShop_horse": "Doki",
+  "rewardShop_ice": "Ɗan ƙanƙara",
+  "rewardShop_images": "Gumakan 'yan wasa",
+  "rewardShop_impostor": "Mai yaudara",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Haɗa 'yan wasa",
+  "rewardShop_manualIcons": "Zaɓi gumakan 'yan wasa",
+  "rewardShop_nextRefresh": "Za a sabunta bayan {time}",
+  "rewardShop_phone": "Waya",
+  "rewardShop_pumpkin": "Kabewa",
+  "rewardShop_soda": "Kwalbar lemo mai gas",
+  "rewardShop_title": "Shagon lada",
+  "rouletteBlack": "Baƙi",
+  "rouletteBlackUpper": "BAƘI",
+  "rouletteColorResult": "Launi: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Ginshiki 1",
+  "rouletteColumnThree": "Ginshiki 3",
+  "rouletteColumnTwo": "Ginshiki 2",
+  "rouletteEven": "Cikakke",
+  "rouletteEvenUpper": "CIKAKKE",
+  "rouletteFirstDozen": "Dozin na 1",
+  "rouletteGreen": "Kore",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Mara cikakke",
+  "rouletteOddUpper": "MARA CIKAKKE",
+  "roulettePayoutTwoToOne": "2 zuwa 1",
+  "rouletteRed": "Ja",
+  "rouletteRedUpper": "JA",
+  "rouletteResult": "Sakamakon roulette",
+  "rouletteSecondDozen": "Dozin na 2",
+  "rouletteThirdDozen": "Dozin na 3",
+  "secondsRemaining": "daƙiƙa sun rage",
+  "selectedPlayerDrinks": "Ɗan wasan da aka zaɓa ya sha",
+  "sipCount": "{count, plural, =1{kurɓa 1} other{kurɓa {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Tsallake agogo",
+  "spinRoulette": "Juya roulette",
+  "startRace": "Fara gasar",
+  "startTimer": "Fara agogo",
+  "suitBastos": "Sanduna",
+  "suitCopas": "Kofuna",
+  "suitEspadas": "Takubba",
+  "suitOros": "Tsabar kuɗi",
+  "supportLicenses": "Game da Wombo Combo",
+  "supportOnlineProjects": "Za ka iya taimaka mini in ci gaba da ajiye ayyukana a yanar gizo!",
+  "supportOpenLinkFailed": "An kasa buɗe hanyar haɗin gwiwa.",
+  "supportOtherProjects": "Sauran ayyuka",
+  "supportProjectTooltip": "Goyi bayan aikin",
+  "tapAnywhereToContinue": "Taɓa ko’ina don ci gaba",
+  "tapDiceToRoll": "Taɓa ƙwallon lissafi\ndon jefawa",
+  "tapToSkip": "Taɓa don tsallakewa",
+  "teams": "Ƙungiyoyi",
+  "thanksForPlaying": "Na gode da yin Wombo Combo!",
+  "thoseWhoDidDrink": "Waɗanda suka yi shi ko aka yi musu, su sha! 🍻",
+  "timeUp": "Lokaci ya ƙare!",
+  "truthTitle": "Gaskiya",
+  "truthUpper": "GASKIYA",
+  "turnOf": "Juyin:",
+  "versusTextArmWrestle": "Kokawa da hannu",
+  "versusTextArmWrestleInfo": "Sanya gwiwar gwiwar ku akan tebur mai tsayayye, manne hannaye kuma kuyi ƙoƙarin rage hannun sauran ɗan wasan. Tsaya nan da nan idan ya yi zafi.",
+  "versusTextBetPrompt": "Wa kuke ganin zai yi nasara? Sanya faren ku!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Ɗauki kati",
+  "versusTextBlackjackInfo": "Kowane ɗan wasa yana karɓar kati biyu. Ɗauki ƙarin kati ko tsaya. Mafi yawan maki da bai wuce 21 ba shi ne mai nasara.",
+  "versusTextBlackjackStand": "Tsaya",
+  "versusTextBoardMatch": "---- da ---- za su fafata a ****",
+  "versusTextCard": "Katin",
+  "versusTextCardMatch": "Katunan daidaitawa",
+  "versusTextCardMatchCorrect": "Daidai! +1",
+  "versusTextCardMatchFalse": "Ba daidai ba! -1",
+  "versusTextCardMatchInfo": "Kalli katunan biyu na daƙiƙa 20. Lokacin da duka biyu suka nuna ƙima ɗaya, matsa maɓallin ku kafin ɗayan ɗan wasan. Daidaitaccen famfo na farko yana samun maki 1; bugawa lokacin da ƙima ta bambanta farashin maki 1. Mafi girman maki yayi nasara.",
+  "versusTextCardMatchRound": "Biyu",
+  "versusTextCardMatchTap": "MATSA!",
+  "versusTextCardRank": "matsayi",
+  "versusTextCell": "Dandalin",
+  "versusTextClockPass": "Wuce wayar zuwa",
+  "versusTextClockRunning": "Lokaci yana boye. Tsaya kusa da yiwuwa zuwa daƙiƙa biyar.",
+  "versusTextClockStart": "Fara mai ƙidayar lokaci",
+  "versusTextClockStop": "TSAYA!",
+  "versusTextClockTarget": "manufa: 5.000 s",
+  "versusTextClose": "Kusa",
+  "versusTextClover": "clover",
+  "versusTextCoin": "tsabar kudi",
+  "versusTextCrown": "kambi",
+  "versusTextDanceDuel": "Yakin rawa",
+  "versusTextDanceDuelInfo": "Dukansu suna rawa na daƙiƙa 20 zuwa waƙa ko kari da ƙungiyar ta zaɓa. Kowa ya zabi wanda ya ci nasara.",
+  "versusTextDiamond": "lu'u-lu'u",
+  "versusTextDiceDuel": "Gasar ɗan lido",
+  "versusTextDiceDuelInfo": "Kowane ɗan wasa yana jefa lido ɗaya. Lamba mafi girma ce ke cin nasara; idan sun yi daidai, kunnen doki ne.",
+  "versusTextDiceRoll": "Jefa lido",
+  "versusTextDraw": "Zana!",
+  "versusTextEmptyCell": "fanko",
+  "versusTextFaceDown": "fuskantar kasa",
+  "versusTextFashionShow": "Duel Catwalk",
+  "versusTextFashionShowInfo": "Yi bi da bi suna tafiya mafi kyawun titin jirginku na asali. Kowane ku yana da har zuwa daƙiƙa 20. Ƙungiya ta zaɓi mafi kyawun catwalk.",
+  "versusTextFlexibilityDuel": "Duel sassauci",
+  "versusTextFlexibilityDuelInfo": "Tsaya tare da madaidaiciyar gwiwoyi kuma kuyi ƙoƙarin taɓa yatsun kafa. Dan wasan da ya yi nisa ba tare da sun durkusa ba ya yi nasara. Karka tilastawa mikewa.",
+  "versusTextFloorRaceDuel": "tseren bene",
+  "versusTextFloorRaceDuelInfo": "A kan fili, amintaccen bene, duka biyun suna kwance tare da ƙafafu tare da hannuwa tare da jiki. Yi tsere zuwa layin gamawa da ke kusa ba tare da tsayawa ba. Tsaya idan ba dadi.",
+  "versusTextHeart": "zuciya",
+  "versusTextHigher": "Mafi girma",
+  "versusTextHigherContinue": "Kati na gaba",
+  "versusTextHigherCorrect": "Daidai!",
+  "versusTextHigherLower": "Mafi girma ko ƙasa",
+  "versusTextHigherLowerInfo": "Yi juyi da wayar. Kowane dan wasa yana hasashen ko katin na gaba zai kasance mafi girma ko ƙasa, sau biyar. Ace shine mafi girma; mafi daidaito tsinkaya nasara.",
+  "versusTextHigherPass": "Wuce wayar zuwa",
+  "versusTextHigherProgress": "Hasashen",
+  "versusTextHigherReady": "Nuna katina",
+  "versusTextHigherWrong": "Ba sosai ba!",
+  "versusTextHighFive": "Duel reflex",
+  "versusTextHighFiveInfo": "Rike hannuwanku. Yi ƙoƙarin taɓa hannun ɗayan ɗan wasan kafin su cire shi. Canja matsayi bayan kowane ƙoƙari.",
+  "versusTextJokeDuel": "Mugun wargi duel",
+  "versusTextJokeDuelInfo": "Juyowa yayi yana ba da dariya ba tare da dariya ba. Dan wasan da ya fara dariya ya rasa. Idan babu dariya, ƙungiyar ta zaɓi mafi ban dariya.",
+  "versusTextLightFalseStart": "Farkon karya",
+  "versusTextLightFinished": "An gama",
+  "versusTextLightNoReaction": "Babu amsa",
+  "versusTextLightNow": "GO!",
+  "versusTextLightPress": "TAP!",
+  "versusTextLightWait": "JIRA",
+  "versusTextLower": "Kasa",
+  "versusTextMatched": "daidaita",
+  "versusTextMemory": "Ƙwaƙwalwar ajiya",
+  "versusTextMemoryInfo": "Nemo madaidaicin nau'i-nau'i. Ashana yana baka wani juyi.",
+  "versusTextObjectFlirtDuel": "Abun fara'a duel",
+  "versusTextObjectFlirtDuelInfo": "Kowane ɗan wasa yana yin abin wasa, mai ƙirƙira yabo ga abu mara rai, kamar fitila ko matashin kai. Ƙungiyar ta zaɓe don mafi kyawun wasan kwaikwayo.",
+  "versusTextOddsEvens": "Rashin daidaituwa ko ma'ana",
+  "versusTextOddsEvensInfo": "Zaɓi m ko ma, sannan kowane yana nuna yatsu 0 zuwa 5 a lokaci guda. Ƙara su don nemo mai nasara.",
+  "versusTextParanormalStoryDuel": "Labaran al'ada",
+  "versusTextParanormalStoryDuelInfo": "Kowane ɗan wasa yana ba da labarin ban mamaki ko ban mamaki. Ƙungiyar ta zaɓi labarin mafi ban sha'awa.",
+  "versusTextPerfectTimer": "Cikakken agogon gudu",
+  "versusTextPerfectTimerInfo": "Kowane ɗan wasa yana ƙoƙarin tsayar da mai ƙidayar lokaci a asirce a cikin daƙiƙa 5.000 daidai. Wuce wayar tsakanin juyi. Mafi kusa yayi nasara.",
+  "versusTextPoker": "5-Katin Zana Poker",
+  "versusTextPokerDraw": "Tabbatar da hannu",
+  "versusTextPokerIntro": "Kowane dan wasa yana samun katunan biyar kuma yana iya maye gurbin har zuwa uku. Mafi kyawun hannun yana nasara. Wuce wayar tsakanin juyi.",
+  "versusTextPokerPass": "Canja wayar zuwa mai kunnawa mai suna. Sai kawai su bayyana hannunsu.",
+  "versusTextPokerReveal": "Bayyana katunana",
+  "versusTextPokerSelection": "Zaɓi katunan har zuwa uku don maye gurbin, ko adana duka biyar.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Hoton Pong. Zamar da filafili na sama ko ƙasa a kwance.",
+  "versusTextPongInfo": "Kowane mai kunnawa yana sarrafa filafin a ƙarshen wayar su. Na farko zuwa maki 3 nasara.",
+  "versusTextPrecision": "Daidaitawa",
+  "versusTextPrecisionAttempt": "Ƙoƙari",
+  "versusTextPrecisionInfo": "Duk 'yan wasan biyu suna dakatar da alamar motsi nasu a matsayin kusa da cibiyar kamar yadda zai yiwu. Kuna da ƙoƙari 3 kowane da daƙiƙa 15 gabaɗaya. Kowane ƙoƙari yana samun maki 100; mafi girman jimlar nasara.",
+  "versusTextPrecisionLast": "Ƙoƙarin ƙarshe",
+  "versusTextPrecisionPoints": "maki",
+  "versusTextPrecisionStop": "TSAYA!",
+  "versusTextPrecisionTarget": "Dakatar da alamar motsi a tsakiya",
+  "versusTextPushUpDuel": "Duel-up",
+  "versusTextPushUpDuelInfo": "Dukansu suna yin yawancin turawa masu sarrafawa gwargwadon yiwuwa a cikin daƙiƙa 20. Ƙididdige maimaita maimaitawar da aka kammala da kyau kawai; mafi girma lamba nasara. Dakata idan kun ji zafi.",
+  "versusTextRockPaper": "Rock, takarda, almakashi",
+  "versusTextRockPaperInfo": "A kan uku, duka suna nuna dutsen, takarda ko almakashi. Mafi kyawun nasara uku.",
+  "versusTextSpade": "spade",
+  "versusTextSquatDuel": "Squat duel",
+  "versusTextSquatDuelInfo": "Dukansu suna yin squats masu yawa da yawa kamar yadda zai yiwu a cikin daƙiƙa 20. Ƙididdigar squats kawai da aka kammala da kyau; mafi girma lamba nasara. Dakata idan kun ji zafi.",
+  "versusTextStaring": "Gasar kallo",
+  "versusTextStaringInfo": "Ku kalli juna cikin idanuwa. Wanda ya fara lumshe ido ko dariya ya bata.",
+  "versusTextStart": "Fara",
+  "versusTextTap": "TAP!",
+  "versusTextTapRace": "Matsa gudu",
+  "versusTextTapRaceInfo": "Duk 'yan wasan biyu suna matsa maɓallin nasu da sauri da sauri don 10 seconds. Mafi girman maki ya ci nasara.",
+  "versusTextThumbWar": "Yakin yatsa",
+  "versusTextThumbWarInfo": "Kulle hannaye kuma kuyi ƙoƙarin liƙa babban yatsan ɗan wasan na daƙiƙa uku.",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextTicTacToeInfo": "Ku bi da bi. Yi layi na uku don cin nasara.",
+  "versusTextTrafficLight": "Hasken zirga-zirga",
+  "versusTextTrafficLightInfo": "Jira kore, sannan danna maɓallin ku. Matsa yayin da ja karya ce farawa da hasara. Mafi saurin amsa yana samun nasara.",
+  "versusTextTurn": "Juya:",
+  "versusTextTwerkDuel": "Duk duel",
+  "versusTextTwerkDuelInfo": "Duk 'yan wasan biyu suna yin gajeriyar rawa ta twerk. Ƙungiya ta zaɓi mafi kyawun aiki na asali; shiga ba na tilas ba ne.",
+  "versusTextVersus": "Akasin haka",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Ana so",
+  "versusTextWantedFind": "Nemo",
+  "versusTextWantedInfo": "Nemo gumaka guda 3 masu daidaitawa tsakanin hotuna masu motsi 35 a cikin filin ku. Na farko don nemo duk nasara 3. Bayan daƙiƙa 20, ƙimar mafi girma ta ci nasara; daidai maki ne zane.",
+  "versusTextWins": "nasara!",
+  "volumeTooltip": "Ƙarar",
+  "wait": "Jira...",
+  "webLoadGamesFailed": "An kasa loda wasanni. Duba haɗin ku.",
+  "whatDoYouPreferUpper": "WANE KA FI SO?",
+  "winsHidalgosToDistribute": "{count, plural, =1{YA CI GILASHI 1 DON RABAWA} other{YA CI GILASHI {count} DON RABAWA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{YA CI KURƁA 1 DON RABAWA} other{YA CI KURƁA {count} DON RABAWA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "BAN TAƁA BA"
+}

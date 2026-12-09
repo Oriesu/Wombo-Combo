@@ -1,0 +1,75 @@
+# UI localization
+
+The applications share 125 UI ARB catalogs (including regional and script variants), not 125 distinct languages. The 227 game-data JSON catalogs per application are separate cultural content blocks for adapting references in game prompts. Neither catalog count is a count of independent languages.
+
+## Catalog architecture
+
+Interface translations use ARB catalogs and a single generated Dart data file, `app/lib/l10n/app_localizations_data.dart`. The canonical text source is `app/lib/l10n/app_*.arb`. All four applications select the same ARBs, generated data and locale routes; system-locale and browser-specific behavior is maintained in the platform variants in the same directory.
+
+`AppLocalizations` resolves the effective value from the base and override maps in that file, taking regional inheritance and fallback priority into account. The Friki Questions penalty is a normal UI label named `frikiQuestionPenalty`. Its translation follows the active interface locale independently of the selected cultural content block. Regional UI ARBs inherit the base label unless an actual linguistic difference requires an override. Cultural catalog identifiers are not UI ARB locale identifiers. Never add locale-suffixed label keys. Locale order, base omissions, override keys and compatibility exceptions are defined in `scripts/localization/ui_localization_layout.json`. Metadata is stored once in the canonical ARBs.
+
+All interface labels, including Appearance and Christmas team names, belong in the same canonical ARB for each language or intentionally supported regional/script variant. Do not create separate UI ARBs or hand-maintained Dart translation tables for individual menus or label groups. Do not create ARBs for cultural content blocks; those identifiers belong exclusively to game-content JSON catalogs. Appearance and Christmas team names retain their established regional fallback aliases, with 114 direct translations and 11 canonical regional variants inheriting these labels. Additional locale tags can inherit a base-language translation or English. Cherokee and Kalenjin appearance wording requires native-speaker validation.
+
+Game prompts and Impostor vocabulary use separate JSON catalogs; see [Game localization](game-localization.md).
+
+## Editing interface translations
+
+Edit canonical shared ARB text and metadata, not generated Dart maps. From the repository root:
+
+```sh
+dart scripts/localization/generate_ui_localizations.dart --apply
+dart scripts/localization/generate_ui_localizations.dart --check
+dart scripts/localization/audit_ui_localizations.dart --strict
+```
+
+The generator reconstructs its output from the ARB source and layout, without requiring the existing generated maps. It rejects missing or unexpected locales, stale layout entries, fallback conflicts and unsupported plural changes instead of silently changing lookup priority.
+
+Review locale additions, direct override priorities and inherited values explicitly in the layout. Preserve placeholders, ICU plural forms, metadata, locale order and application-specific differences. Compatibility fields `legacyBaseValues` and `literalPlurals` represent exceptional base-map values and literal plural-like strings when required by the layout; do not add or change them without verifying the resulting effective values.
+
+Version the affected ARBs, the generated Dart data file and any intentionally changed layout metadata together.
+
+## Auditing
+
+```sh
+dart scripts/localization/audit_ui_localizations.dart > /tmp/wombo-ui-localizations.json
+dart scripts/localization/audit_ui_localizations.dart --strict
+```
+
+The read-only auditor compares the common ARBs with the Dart values actually used by `AppLocalizations`, including overrides, inheritance and `count` plurals. It reports missing values, mismatched text, direct-map-only keys and locales without an ARB. Strict mode fails for unresolved ARB keys or differing effective values.
+
+Appearance and team-name translations are included in the generated maps and the ARB auditor; their regional fallback behavior must also be checked with the corresponding Flutter tests. Structural parity cannot certify idiomatic translations, grammar or cultural suitability.
+
+## Maintenance utilities
+
+The normal generation command is the only routine editing workflow. The following utilities serve specialized maintenance purposes:
+
+| Utility | Purpose |
+| --- | --- |
+| `bootstrap_ui_localizations.dart` | Reconstructs and validates a layout against existing catalogs, checking text parity, map ordering and compilable output before an explicit apply |
+| `sync_ui_localizations.dart` | Plans limited synchronization of approved direct map values into existing ARBs; preserves metadata and excludes placeholder changes, fallback materialization and new locales |
+| `test_generate_ui_localizations.dart` | Exercises generator contracts |
+| `test_sync_ui_localizations.dart` | Exercises conservative synchronization contracts |
+
+Do not run migration or repair utilities as ordinary translation editors. Review dry-run output, check generated catalogs and use `--apply` only when the maintenance operation is intentionally required.
+
+## Verification
+
+```sh
+dart scripts/localization/test_generate_ui_localizations.dart
+dart scripts/localization/test_sync_ui_localizations.dart
+dart scripts/localization/generate_ui_localizations.dart --check
+dart scripts/localization/audit_ui_localizations.dart --strict
+python3 -m scripts.localization.verify_l10n_impostor_card
+python3 -m scripts.audits.check_dart_style --summary
+git diff --check
+```
+
+Run relevant Flutter tests in all four applications. Check locale selection, fallback behavior, missing keys, plurals, placeholders, localized achievement and game labels, long strings, right-to-left layouts and assistive-technology announcements.
+
+## Native locale metadata
+
+Preserve native language and regional names in the selector. Native route generation uses app/tool/generate_native_locale_routes.dart, using the shared locale routes. On iOS, app/tool/ios/bootstrap_ios.sh installs the Xcode scheme localization hook. From platforms/ios, run `python3 ../../app/tool/ios/sync_ios_localizations.py --list-locales` to list computed locales without Info.plist; after bootstrap use `python3 ../../app/tool/ios/sync_ios_localizations.py --check`. The sync derives declarations from JSON catalogs and locale_routes.dart, preserves valid existing locales and adds missing ones. Verify the final IPA's plist on macOS. Store translations and native locale advertising are separate from Flutter's effective translations.
+
+## Licenses and credits link
+
+The support overlay uses `context.l10n.supportLicenses` for the localized About Wombo Combo button, which links to the [About page](https://wombocombo.netlify.app/sobre/). The public About, [Support](https://wombocombo.netlify.app/soporte/), Credits, Privacy and [Accessibility](https://wombocombo.netlify.app/accesibilidad) pages use English content independently of the app locale. The key is defined in all 125 shared ARB catalogs and included in the generated application localization maps. Regional variants may share wording; additional supported locale routes inherit from the existing application fallback chain. Low-resource translations (especially Cherokee, Kalenjin and Zhuang) need native-speaker review. The separate Flutter licenses button continues to open the bundled software notices. Credits and license text are indexed on CREDITS.md, and packaged notices are retained. Required local notices and store attributions must be verified before release. The repository link must be accessible without authentication before public release.

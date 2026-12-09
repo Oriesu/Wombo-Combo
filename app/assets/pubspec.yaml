@@ -1,0 +1,33 @@
+name: wombo_combo_assets
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  assets:
+    - barajaEsp/
+    - dados/
+    - eventos/halloween/
+    - eventos/halloween/barajaEsp/
+    - eventos/halloween/icons/
+    - eventos/halloween/poker/
+    - eventos/navidad/
+    - eventos/navidad/barajaEsp/
+    - eventos/navidad/icons/
+    - eventos/navidad/poker/
+    - eventos/pascua/
+    - fichas/
+    - icons/
+    - memory/
+    - players/
+    - poker/
+    - qrs/
+    - ruletas/
+    - shop/
+    - tick.wav

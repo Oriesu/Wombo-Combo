@@ -1,0 +1,604 @@
+{
+  "@@locale": "ka",
+  "achievementDescription_christmas_list_switch": "შობის დროს გადაიყვანე მოთამაშე სანტას კარგი და ცელქი ბავშვების სიებს შორის.",
+  "achievementDescription_countdown_100": "აღმოაჩინეთ 100 უკუთვლის მოთხოვნა.",
+  "achievementDescription_countdown_300": "აღმოაჩინეთ 300 უკუმთვლელი მოთხოვნა.",
+  "achievementDescription_countdown_all": "აღმოაჩინეთ ყოველი უკუთვლის მოთხოვნა.",
+  "achievementDescription_daredevil_100": "აღმოაჩინეთ 100 გაბედული.",
+  "achievementDescription_daredevil_all": "აღმოაჩინეთ ყოველი გაბედვა.",
+  "achievementDescription_easter_eggs": "იპოვე შვიდივე დამალული სააღდგომო კვერცხი.",
+  "achievementDescription_filthy_rich": "დააგროვე 1 000 ქულა ბალანსზე.",
+  "achievementDescription_generic_321_played": "ითამაშეთ 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "გამოსცადე თამაშის ყველა რეჟიმი.",
+  "achievementDescription_generic_impostor_played": "ერთხელ ითამაშე თაღლითი.",
+  "achievementDescription_generic_most_likely_played": "ითამაშეთ დიდი ალბათობით.",
+  "achievementDescription_generic_never_played": "ითამაშეთ «მე არასდროს...».",
+  "achievementDescription_generic_teams_played": "ითამაშეთ გუნდის გამოწვევები.",
+  "achievementDescription_generic_terrible_played": "ითამაშეთ საშინელი გადაწყვეტილებები.",
+  "achievementDescription_generic_truth_dare_played": "ითამაშეთ სიმართლე ან გაბედული.",
+  "achievementDescription_generic_versus_played": "ერთხელ ითამაშე დუელი.",
+  "achievementDescription_halloween_jokers": "აღმოაჩინე ჰელოუინის ოთხივე ჯოკერი ორივე ბანქოს დასტიდან.",
+  "achievementDescription_horse_race_four_suits": "გაიმარჯვეთ ოთხივე კოსტიუმით.",
+  "achievementDescription_horse_race_played": "დაიწყეთ დოღი.",
+  "achievementDescription_impostor_100": "აღმოაჩინე მშვიდობიანი მოთამაშეების 100 განსხვავებული სიტყვა თაღლითში.",
+  "achievementDescription_impostor_all": "აღმოაჩინე მშვიდობიანი მოთამაშეების ყველა სიტყვა თაღლითში.",
+  "achievementDescription_impostor_role_master": "თამაშში „თვითმარქვია“ ერთი და იმავე მოთამაშით მოიგე მოქალაქის, თვითმარქვიასა და შეგზავნილი აგენტის როლებში.",
+  "achievementDescription_minigame_explorer": "გალერეიდან ითამაშე ცამეტივე მინი თამაში.",
+  "achievementDescription_most_likely_legend": "აღმოაჩინეთ ყველა ყველაზე სავარაუდო მოთხოვნა.",
+  "achievementDescription_never_100": "აღმოაჩინეთ 100 მე არასდროს... მოთხოვნა.",
+  "achievementDescription_never_300": "აღმოაჩინეთ 300 მე არასდროს... მოთხოვნა.",
+  "achievementDescription_never_500": "აღმოაჩინეთ 500 მე არასდროს... მოთხოვნა.",
+  "achievementDescription_never_all": "აღმოაჩინეთ ყოველი მე არასდროს... მოთხოვნა.",
+  "achievementDescription_roulette_master_of_gambling": "მოიგეთ რულეტის ფსონი ნულზე.",
+  "achievementDescription_roulette_place_your_bets": "ითამაშე რულეტკა ერთხელ.",
+  "achievementDescription_team_challenge_champion": "აღმოაჩინეთ ყველა გუნდის გამოწვევა.",
+  "achievementDescription_terrible_decisions_expert": "აღმოაჩინეთ ყველა საშინელი გადაწყვეტილება.",
+  "achievementDescription_truth_seeker": "აღმოაჩინეთ ყველა სიმართლე.",
+  "achievementDescription_wombo_combo_bottoms_up": "აღმოაჩინეთ ყველა სასმელის მოთხოვნა.",
+  "achievementDescription_wombo_combo_champion": "დაასრულეთ Wombo Combo თამაში.",
+  "achievementDescription_wombo_combo_geek": "აღმოაჩინეთ ყველა გიკის შეკითხვა.",
+  "achievementDescription_wombo_combo_rulebook": "აღმოაჩინეთ ყველა წესი.",
+  "achievementEasterEgg": "დამალული სააღდგომო კვერცხი",
+  "achievementsCount": "{completed} {total}-დან განბლოკილია",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "პროგრესის ჩატვირთვა ვერ მოხერხდა.",
+  "achievementsLocked": "ჩაკეტილი",
+  "achievementsPlayUnavailable": "Google Play Games მიუწვდომელია. აქ შეგიძლიათ ნახოთ თქვენი მიღწევები.",
+  "achievementsRefreshProgress": "განაახლეთ პროგრესი",
+  "achievementsTitle": "მიღწევები",
+  "achievementsUnlocked": "განბლოკილია",
+  "achievementTitle_christmas_list_switch": "შობა: ერთი სიიდან მეორეში",
+  "achievementTitle_countdown_100": "3, 2, 1...!: ახალბედა",
+  "achievementTitle_countdown_300": "3, 2, 1...!: ექსპერტი",
+  "achievementTitle_countdown_all": "3, 2, 1...!: ლეგენდა",
+  "achievementTitle_daredevil_100": "სიმართლე ან გაბედა: გაბედული",
+  "achievementTitle_daredevil_all": "სიმართლე თუ გაბედა: გაბედული II",
+  "achievementTitle_easter_eggs": "აღდგომა: კვერცხებზე მონადირე",
+  "achievementTitle_filthy_rich": "ზღაპრულად მდიდარი",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: ათვლა დაიწყო",
+  "achievementTitle_generic_all_played": "წვეულების თამაშების მკვლევარი",
+  "achievementTitle_generic_impostor_played": "თაღლითი: ეჭვქვეშ",
+  "achievementTitle_generic_most_likely_played": "დიდი ალბათობით: პირველი არჩევანი",
+  "achievementTitle_generic_never_played": "მე არასდროს...: პირველი რაუნდი",
+  "achievementTitle_generic_teams_played": "გუნდის გამოწვევები: გუნდის მოთამაშე",
+  "achievementTitle_generic_terrible_played": "საშინელი გადაწყვეტილებები: მკაცრი არჩევანი",
+  "achievementTitle_generic_truth_dare_played": "სიმართლე ან გაბედა: შენი ნაბიჯი",
+  "achievementTitle_generic_versus_played": "დუელი: პირველი დაპირისპირება",
+  "achievementTitle_halloween_jokers": "აპოკალიფსის ოთხი ჯოკერი",
+  "achievementTitle_horse_race_four_suits": "დოღი: ოთხი კოსტიუმი",
+  "achievementTitle_horse_race_played": "დოღი: საწყისი ხაზი",
+  "achievementTitle_impostor_100": "თაღლითი: მოტყუების ოსტატი",
+  "achievementTitle_impostor_all": "თაღლითი: ლეგენდა",
+  "achievementTitle_impostor_role_master": "ყველა როლის ოსტატი",
+  "achievementTitle_minigame_explorer": "მინი თამაშების მკვლევარი",
+  "achievementTitle_most_likely_legend": "ყველაზე სავარაუდო ლეგენდა",
+  "achievementTitle_never_100": "მე არასდროს...: ახალბედა",
+  "achievementTitle_never_300": "მე არასდროს...: რეგულარული",
+  "achievementTitle_never_500": "მე არასდროს...: ექსპერტი",
+  "achievementTitle_never_all": "მე არასდროს...: ლეგენდა",
+  "achievementTitle_roulette_master_of_gambling": "რულეტკა: აზარტული თამაშების ოსტატი",
+  "achievementTitle_roulette_place_your_bets": "რულეტკა: განათავსეთ თქვენი ფსონები",
+  "achievementTitle_team_challenge_champion": "გუნდური გამოწვევის ჩემპიონი",
+  "achievementTitle_terrible_decisions_expert": "საშინელი გადაწყვეტილებების ექსპერტი",
+  "achievementTitle_truth_seeker": "სიმართლე ან გაბედა: ჭეშმარიტების მაძიებელი",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ქვედა ზემოთ",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo ჩემპიონი",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo გეკ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo რეგლამენტი",
+  "add": "დამატება",
+  "addNamesHint": "დაამატე სახელები",
+  "addNamesUnlockModes": "დაამატე მოთამაშეები მეტი რეჟიმის, გამოწვევისა და კითხვის გასახსნელად",
+  "adultWarning": "ეს აპი შეიცავს ზრდასრულ თემებს და ალკოჰოლის ხსენებას. განკუთვნილია მხოლოდ სრულწლოვნებისთვის",
+  "appearanceApply": "გამოყენება",
+  "appearanceBlue": "ლურჯი",
+  "appearanceButton": "ღილაკი {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "მუქი რეჟიმი",
+  "appearanceEventInterface": "ღონისძიებების ინტერფეისი",
+  "appearanceGreen": "მწვანე",
+  "appearanceInvalidColor": "თეთრი და შავი დაუშვებელია.",
+  "appearanceLightColor": "ღია ინტერფეისის ფერი",
+  "appearanceNormalOnly": "ვრცელდება ჩვეულებრივ ინტერფეისზე; ღონისძიებები ინარჩუნებს საკუთარ ფერებს.",
+  "appearanceRed": "წითელი",
+  "appearanceTitle": "გარეგნობა",
+  "appStartupFailed": "ვერ დავიწყე Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "უკან",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "დადე ფსონი ცხენზე, რომელიც გგონია რომ მოიგებს",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "ლურჯი გუნდი",
+  "boardModeNormal": "ჩვეულებრივი",
+  "boardModeWithAlcohol": "ალკოჰოლით",
+  "bugReportAdditionalInfoHint": "რა მოხდა? რას ელოდებოდით?",
+  "bugReportAdditionalInfoLabel": "დამატებითი ინფორმაცია",
+  "bugReportCategoryFunctionality": "ფუნქციონირება",
+  "bugReportCategoryOther": "სხვა",
+  "bugReportCategoryTranslation": "თარგმანი",
+  "bugReportDiagnosticsNote": "მიმდინარე ეკრანის ტექნიკური მონაცემები ავტომატურად ერთვის. მოთამაშეების სახელები არ ერთვის.",
+  "bugReportSend": "ანგარიშის გაგზავნა",
+  "bugReportSendFailed": "ანგარიშის გაგზავნა ვერ მოხერხდა",
+  "bugReportSendFailedCopied": "გაგზავნა ვერ მოხერხდა. ანგარიში დაკოპირდა ბუფერში.",
+  "bugReportSending": "იგზავნება…",
+  "bugReportSent": "ანგარიში წარმატებით გაიგზავნა",
+  "bugReportTitle": "შეცდომის შეტყობინება",
+  "bugReportTypeLabel": "შეცდომის ტიპი",
+  "cellChallengeTitle": "გამოწვევა",
+  "cellGeekQuestionTitle": "გიკ-კითხვა",
+  "cellLabel": "უჯრა:",
+  "cellNumber": "უჯრა {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "წესი",
+  "changesSavedAutomatically": "ცვლილებები ავტომატურად ინახება",
+  "cheers": "გაგვიმარჯოს 🍻",
+  "choose": "აირჩიე:",
+  "christmasGoodTeam": "კარგი ბავშვები",
+  "christmasNaughtyTeam": "ცელქი ბავშვები",
+  "communistRoundContent": "კომუნისტური რაუნდი ☭: თუ ერთ მოთამაშეს დალევა უწევს, ყველა სვამს",
+  "communistRoundTitle": "კომუნისტური რაუნდი!",
+  "congratulations": "გილოცავ!",
+  "continueButton": "გაგრძელება",
+  "currentPlayers": "მიმდინარე მოთამაშეები ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "მოქმედება",
+  "deck": "დასტა",
+  "deckCards": "{count, plural, =0{0 კარტი} =1{1 კარტი} other{{count} კარტი}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "გადაყრილი",
+  "drawCard": "აიღე კარტი",
+  "drinkActionTitle": "დალიე!",
+  "drinkForEachMissing": "დალიე თითო გამოტოვებულზე",
+  "drinkingRules": "დალევის წესები",
+  "drinksHidalgos": "{count, plural, =1{დალიე 1 ჭიქა} other{დალიე {count} ჭიქა}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{დალიე 1 ყლუპი} other{დალიე {count} ყლუპი}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "დალიე!",
+  "duplicateName": "ეს სახელი უკვე არსებობს",
+  "empty": "ცარიელი",
+  "enterName": "შეიყვანე სახელი",
+  "everyoneDrinks": "ყველა სვამს!",
+  "everyoneFinishesDrink": "ყველა ბოლომდე სვამს თავის სასმელს!",
+  "everyoneWins": "ყველა იგებს!",
+  "firstPlayer": "პირველი მოთამაშე",
+  "fortuneWheel": "იღბლის ბორბალი",
+  "frikiQuestionPenalty": "ვინც ვერ გაიხსენებს ან გაიმეორებს, თავის ალკოჰოლურ სასმელს ბოლომდე სვამს",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "შეცდომა: დაფა არ არის კონფიგურირებული",
+  "gameDrinkRoulette": "სასმელი რულეტკა",
+  "gameHorseRace": "დოღი",
+  "gameImpostor": "მატყუარა",
+  "gameMostLikely": "ვინ უფრო სავარაუდოა?",
+  "gameTerribleDecisions": "საშინელი არჩევანი",
+  "gameTruthDare": "სიმართლე თუ მოქმედება",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "მე არასდროს...",
+  "hidalgoCount": "{count, plural, =1{1 ჭიქა} other{{count} ჭიქა}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "ვიჯეტის გასააქტიურებლად აპი ერთხელ გახსენი",
+  "horseRaceProgressA11y": "{suit}: ეტაპი {position} / {total}",
+  "impostorTextAllImpostorsFound": "ყველა მატყუარა იპოვეს!",
+  "impostorTextAtLeastThree": "მინიმუმ 3 მოთამაშეა საჭირო.",
+  "impostorTextBeginDiscussion": "დაიწყე დისკუსია",
+  "impostorTextChooseElimination": "აირჩიე ვის აღმოფხვრა. თქვენ არ შეგიძლიათ ხმა მისცეთ საკუთარ თავს.",
+  "impostorTextConfirmVote": "ხმის დადასტურება",
+  "impostorTextDescribeWords": "აღწერეთ სიტყვები პირდაპირ თქმის გარეშე. გამოარკვიე ვინ ვითომ.",
+  "impostorTextEliminatedPlayer": "გამორიცხული მოთამაშე",
+  "impostorTextEveryonesRoles": "ყველას როლები",
+  "impostorTextFinishRevealRoles": "დაასრულეთ და გამოავლინეთ როლები",
+  "impostorTextFirstToSpeak": "პირველმა ისაუბრა",
+  "impostorTextGameOver": "თამაში დასრულდა",
+  "impostorTextHideCard": "ბარათის დამალვა",
+  "impostorTextImpostor": "მატყუარა",
+  "impostorTextImpostorCard": "შენ ხარ მატყუარა. თავი არ გაიმჟღავნო!",
+  "impostorTextImpostorCounter": "გამყიდველები (არა სიტყვა)",
+  "impostorTextImpostorsWin": "გამყიდველები უდრის ან აღემატება დარჩენილ მოთამაშეებს.",
+  "impostorTextKeyWords": "საკვანძო სიტყვები",
+  "impostorTextKeyWordsInfo": "მაქსიმუმ ერთი საკვანძო სიტყვა ყოველ ორ ჩვეულებრივ სამოქალაქო პირზე (სამამდე). სიტყვები ნაწილდება: თითოეული მოთამაშე იღებს მხოლოდ ერთ ბარათს.",
+  "impostorTextManualVotingInfo": "გადაწყვიტეთ როგორ მისცეთ ხმა საკუთარ თავს. აპლიკაცია არ დააგროვებს ამ ხმებს.",
+  "impostorTextMultipleRounds": "ხმის მიცემის მრავალი რაუნდი",
+  "impostorTextMultipleRoundsInfo": "გაიმეორეთ მანამ, სანამ ყველა მატყუარა არ მოიძებნება ან არ გაუტოლდება დარჩენილი მოთამაშეების რაოდენობას.",
+  "impostorTextNewGame": "ახალი თამაში",
+  "impostorTextNextPlayer": "შემდეგი მოთამაშე",
+  "impostorTextNextRound": "შემდეგი რაუნდი",
+  "impostorTextPassTo": "გადადით",
+  "impostorTextPassVoter": "გადასცეს მოწყობილობა ამომრჩეველს. სხვამ არჩევანი არ უნდა ნახოს.",
+  "impostorTextPlayerCount": "{count} მოთამაშე",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "რეგულარული",
+  "impostorTextRevealCard": "ბარათის გამოვლენა",
+  "impostorTextRoleLimits": "იმპოსტორები: მკაცრად ნახევარზე ნაკლები. გამყიდველები და ფარული კომბინირებული: მაქსიმუმ ნახევარი მოთამაშე.",
+  "impostorTextRoleValue": "როლი: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "რაუნდი {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "შენი საიდუმლო ბარათი",
+  "impostorTextSecretVoting": "ფარული ხმის მიცემა",
+  "impostorTextSecretVotingInfo": "თითოეული მოთამაშე პირადად აძლევს ხმას.",
+  "impostorTextSeeFinalResult": "იხილეთ საბოლოო შედეგი",
+  "impostorTextSetUpGame": "თამაშის დაყენება",
+  "impostorTextShowCandidates": "კანდიდატების ჩვენება",
+  "impostorTextStartError": "თამაშის დაწყება ვერ მოხერხდა. შეამოწმეთ პარამეტრები.",
+  "impostorTextStartGame": "თამაშის დაწყება",
+  "impostorTextStartSecretVoting": "დაიწყეთ ფარული კენჭისყრა",
+  "impostorTextTimeToGiveClues": "დროა მივცეთ მინიშნებები!",
+  "impostorTextUndercover": "ფარული",
+  "impostorTextUndercoverCounter": "ფარული (მსგავსი სიტყვა)",
+  "impostorTextUndercoverInfo": "ფარული მოთამაშე ხედავს სხვა სიტყვას და არ იცის მათი როლი.",
+  "impostorTextVoteAgain": "ისევ მიეცი ხმა",
+  "impostorTextVotesCount": "{count} ხმა",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ხმის მიცემა დასრულებულია.",
+  "impostorTextVotingResults": "ხმის მიცემის შედეგები",
+  "impostorTextVotingTie": "ჰალსტუხი: არავინ გამორიცხულია.",
+  "lastPlayer": "ბოლო მოთამაშე",
+  "losingTeamDrinks": "დამარცხებული გუნდი სვამს",
+  "managePlayers": "მოთამაშეების მართვა",
+  "managePlayersButton": "მოთამაშეების მართვა",
+  "manageTeam": "გუნდის მართვა",
+  "mostLikelyUpper": "ვინ უფრო სავარაუდოა?",
+  "myBets": "ჩემი ფსონები:",
+  "nameTooLong": "სახელი 15 სიმბოლოზე გრძელი ვერ იქნება",
+  "next": "შემდეგი",
+  "nextChallenge": "შემდეგი გამოწვევა",
+  "nextPlayer": "შემდეგი მოთამაშე",
+  "noBetsYet": "ჯერ ფსონები არ არის",
+  "noChanges": "ცვლილებები არაა",
+  "placeYourBets": "დადეთ ფსონები!",
+  "playAgain": "კიდევ ითამაშე",
+  "playerNameHint": "მოთამაშის სახელი",
+  "playersLabel": "მოთამაშეები:",
+  "playersReady": "{count, plural, =1{1 მოთამაშე მზადაა} other{{count} მოთამაშე მზადაა}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player}-მა მოიგო თამაში",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "ყველა პასუხობს, უმცირესობა სვამს",
+  "preferenceTitle": "რას აირჩევდი?",
+  "previous": "წინა",
+  "privacyOptionsTooltip": "კონფიდენციალურობის პარამეტრები",
+  "raceAboutToStart": "რბოლა მალე იწყება!",
+  "redTeam": "წითელი გუნდი",
+  "rewardShop_balance": "ნაშთი",
+  "rewardShop_billiards": "ბილიარდის ბურთი",
+  "rewardShop_bowling": "ბოულინგის კეგლი",
+  "rewardShop_bunny": "სააღდგომო კურდღელი",
+  "rewardShop_buy": "ყიდვა",
+  "rewardShop_can": "გაზიანი სასმლის ქილა",
+  "rewardShop_controller": "თამაშის კონტროლერი",
+  "rewardShop_dart": "დარტსის ისარი",
+  "rewardShop_disco": "დისკოს ბურთი",
+  "rewardShop_fortuneWheel": "იღბლის ბორბალი",
+  "rewardShop_gift": "თოვლის ბაბუა",
+  "rewardShop_glass": "ცარიელი ჭიქა",
+  "rewardShop_heel": "მაღალქუსლიანი ფეხსაცმელი",
+  "rewardShop_horse": "ცხენი",
+  "rewardShop_ice": "ყინულის კუბი",
+  "rewardShop_images": "მოთამაშეთა ხატულები",
+  "rewardShop_impostor": "თვითმარქვია",
+  "rewardShop_joker": "ჯოკერი",
+  "rewardShop_linkedPlayers": "მოთამაშეების დაკავშირება",
+  "rewardShop_manualIcons": "მოთამაშეთა ხატულების არჩევა",
+  "rewardShop_nextRefresh": "განახლდება {time} შემდეგ",
+  "rewardShop_phone": "ტელეფონი",
+  "rewardShop_pumpkin": "გოგრა",
+  "rewardShop_soda": "გაზიანი სასმლის ბოთლი",
+  "rewardShop_title": "ჯილდოების მაღაზია",
+  "rouletteBlack": "შავი",
+  "rouletteBlackUpper": "შავი",
+  "rouletteColorResult": "ფერი: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "სვეტი 1",
+  "rouletteColumnThree": "სვეტი 3",
+  "rouletteColumnTwo": "სვეტი 2",
+  "rouletteEven": "ლუწი",
+  "rouletteEvenUpper": "ლუწი",
+  "rouletteFirstDozen": "1-ლი თორმეტეული",
+  "rouletteGreen": "მწვანე",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "კენტი",
+  "rouletteOddUpper": "კენტი",
+  "roulettePayoutTwoToOne": "2 ერთზე",
+  "rouletteRed": "წითელი",
+  "rouletteRedUpper": "წითელი",
+  "rouletteResult": "რულეტკის შედეგი",
+  "rouletteSecondDozen": "მე-2 თორმეტეული",
+  "rouletteThirdDozen": "მე-3 თორმეტეული",
+  "secondsRemaining": "წამი დარჩა",
+  "selectedPlayerDrinks": "არჩეული მოთამაშე სვამს",
+  "sipCount": "{count, plural, =1{1 ყლუპი} other{{count} ყლუპი}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "ტაიმერის გამოტოვება",
+  "spinRoulette": "დაატრიალე რულეტკა",
+  "startRace": "დაიწყე რბოლა",
+  "startTimer": "ტაიმერის დაწყება",
+  "suitBastos": "ჯოხები",
+  "suitCopas": "თასები",
+  "suitEspadas": "ხმლები",
+  "suitOros": "მონეტები",
+  "supportLicenses": "Wombo Combo-ს შესახებ",
+  "supportOnlineProjects": "შეგიძლიათ დამეხმაროთ ჩემი პროექტების ონლაინ შენარჩუნებაში!",
+  "supportOpenLinkFailed": "ლინკის გახსნა ვერ მოხერხდა.",
+  "supportOtherProjects": "სხვა პროექტები",
+  "supportProjectTooltip": "მხარი დაუჭირეთ პროექტს",
+  "tapAnywhereToContinue": "დააჭირე ნებისმიერ ადგილს გასაგრძელებლად",
+  "tapDiceToRoll": "დააჭირე კამათელს\nგასაგორებლად",
+  "tapToSkip": "დააჭირე გამოსატოვებლად",
+  "teams": "გუნდები",
+  "thanksForPlaying": "მადლობა Wombo Combo-ს თამაშისთვის!",
+  "thoseWhoDidDrink": "ვინც ეს გააკეთა ან ვისაც ეს გაუკეთეს, სვამს! 🍻",
+  "timeUp": "დრო ამოიწურა!",
+  "truthTitle": "სიმართლე",
+  "truthUpper": "სიმართლე",
+  "turnOf": "სვლაა:",
+  "versusTextArmWrestle": "მკლავჭიდი",
+  "versusTextArmWrestleInfo": "მოათავსეთ იდაყვები სტაბილურ მაგიდაზე, მოხვიეთ ხელები და შეეცადეთ მეორე მოთამაშის ხელი დაწიოთ. დაუყოვნებლივ გააჩერეთ, თუ გტკივა.",
+  "versusTextBetPrompt": "თქვენი აზრით ვინ გაიმარჯვებს? განათავსეთ თქვენი ფსონები!",
+  "versusTextBlackjack": "ბლექჯექი",
+  "versusTextBlackjackHit": "კარტის აღება",
+  "versusTextBlackjackInfo": "თითოეული მოთამაშე იღებს ორ კარტს. შეგიძლიათ აიღოთ კიდევ კარტი ან გაჩერდეთ. იმარჯვებს ყველაზე მაღალი ჯამი, რომელიც 21-ს არ აჭარბებს.",
+  "versusTextBlackjackStand": "გაჩერება",
+  "versusTextBoardMatch": "---- და ---- ერთმანეთს ეჯიბრებიან თამაშში ****",
+  "versusTextCard": "ბარათი",
+  "versusTextCardMatch": "შესატყვისი ბარათები",
+  "versusTextCardMatchCorrect": "სწორია! +1",
+  "versusTextCardMatchFalse": "არასწორია! -1",
+  "versusTextCardMatchInfo": "უყურეთ ორ ბარათს 20 წამის განმავლობაში. როდესაც ორივე აჩვენებს ერთსა და იმავე მნიშვნელობას, შეეხეთ თქვენს ღილაკს სხვა მოთამაშის წინ. სწორი პირველი შეხება იღებს 1 ქულას; შეხება, როდესაც მნიშვნელობები განსხვავდება, ღირს 1 ქულა. უმაღლესი ქულა იმარჯვებს.",
+  "versusTextCardMatchRound": "წყვილი",
+  "versusTextCardMatchTap": "მატჩი!",
+  "versusTextCardRank": "წოდება",
+  "versusTextCell": "მოედანი",
+  "versusTextClockPass": "ჩააბარე ტელეფონი",
+  "versusTextClockRunning": "დრო იმალება. გააჩერეთ რაც შეიძლება ახლოს ხუთ წამამდე.",
+  "versusTextClockStart": "ტაიმერის დაწყება",
+  "versusTextClockStop": "გაჩერდი!",
+  "versusTextClockTarget": "მიზანი: 5000 წმ",
+  "versusTextClose": "დახურვა",
+  "versusTextClover": "სამყურა",
+  "versusTextCoin": "მონეტა",
+  "versusTextCrown": "გვირგვინი",
+  "versusTextDanceDuel": "საცეკვაო ბრძოლა",
+  "versusTextDanceDuelInfo": "ორივე ცეკვავს 20 წამის განმავლობაში ჯგუფის მიერ არჩეულ სიმღერაზე ან რიტმზე. ყველა დანარჩენი ირჩევს გამარჯვებულს.",
+  "versusTextDiamond": "ბრილიანტი",
+  "versusTextDiceDuel": "კამათლის დუელი",
+  "versusTextDiceDuelInfo": "თითოეული მოთამაშე აგორებს ერთ კამათელს. უფრო მაღალი რიცხვი იმარჯვებს; თანაბარი შედეგი ფრეა.",
+  "versusTextDiceRoll": "კამათლის გაგორება",
+  "versusTextDraw": "დახატე!",
+  "versusTextEmptyCell": "ცარიელი",
+  "versusTextFaceDown": "სახე ქვემოთ",
+  "versusTextFashionShow": "პოდიუმის დუელი",
+  "versusTextFashionShowInfo": "რიგრიგობით იარეთ თქვენს ყველაზე ორიგინალურ ასაფრენ ბილიკზე. თითოეულ თქვენგანს 20 წამამდე აქვს. ჯგუფი ხმას აძლევს საუკეთესო პოდიუმს.",
+  "versusTextFlexibilityDuel": "მოქნილობის დუელი",
+  "versusTextFlexibilityDuelInfo": "დადექით სწორი მუხლებით და შეეცადეთ შეეხოთ ფეხის თითებს. მოთამაშე, რომელიც მუხლების მოხრის გარეშე მიაღწევს შორს, იმარჯვებს. არ აიძულოთ გაჭიმვა.",
+  "versusTextFloorRaceDuel": "იატაკის რბოლა",
+  "versusTextFloorRaceDuelInfo": "სუფთა, უსაფრთხო იატაკზე, ორივე დაწექით ფეხები ერთად და ხელები სხეულის გასწვრივ. იარეთ ახლომდებარე შეთანხმებულ ფინიშამდე დგომის გარეშე. შეწყვიტე, თუ არასასიამოვნოა.",
+  "versusTextHeart": "გული",
+  "versusTextHigher": "უმაღლესი",
+  "versusTextHigherContinue": "შემდეგი ბარათი",
+  "versusTextHigherCorrect": "სწორია!",
+  "versusTextHigherLower": "უფრო მაღალი თუ ქვედა",
+  "versusTextHigherLowerInfo": "მორიგეობით დაკავდით ტელეფონით. თითოეული მოთამაშე იწინასწარმეტყველებს, შემდეგი კარტი უფრო მაღალი იქნება თუ დაბალი, ხუთჯერ. ტუზი ყველაზე მაღალია; ყველაზე სწორი პროგნოზი იმარჯვებს.",
+  "versusTextHigherPass": "ჩააბარე ტელეფონი",
+  "versusTextHigherProgress": "პროგნოზირება",
+  "versusTextHigherReady": "აჩვენე ჩემი ბარათი",
+  "versusTextHigherWrong": "არა მთლად!",
+  "versusTextHighFive": "რეფლექსური დუელი",
+  "versusTextHighFiveInfo": "გაშალე ხელები. სცადეთ დააჭიროთ მეორე მოთამაშის ხელს, სანამ ის არ გაიყვანს მას. შეცვალეთ როლები ყოველი მცდელობის შემდეგ.",
+  "versusTextJokeDuel": "ცუდი ხუმრობის დუელი",
+  "versusTextJokeDuelInfo": "მორიგეობით თქვით სულელური ხუმრობები სიცილის გარეშე. პირველი მოთამაშე, ვინც იცინის, კარგავს. თუ არც ერთი არ იცინის, ჯგუფი ირჩევს ყველაზე მხიარულს.",
+  "versusTextLightFalseStart": "ცრუ დაწყება",
+  "versusTextLightFinished": "დასრულდა",
+  "versusTextLightNoReaction": "არანაირი რეაქცია",
+  "versusTextLightNow": "წადი!",
+  "versusTextLightPress": "შეეხეთ!",
+  "versusTextLightWait": "დაელოდე",
+  "versusTextLower": "ქვედა",
+  "versusTextMatched": "დაემთხვა",
+  "versusTextMemory": "მეხსიერება",
+  "versusTextMemoryInfo": "იპოვნეთ შესაბამისი წყვილები. მატჩი სხვა შემობრუნებას გაძლევთ.",
+  "versusTextObjectFlirtDuel": "ობიექტის ხიბლის დუელი",
+  "versusTextObjectFlirtDuelInfo": "თითოეული მოთამაშე აკეთებს მხიარულ, შემოქმედებით კომპლიმენტს უსულო საგანს, როგორიცაა ნათურა ან ბალიში. ჯგუფი ხმას აძლევს ყველაზე სასაცილო შესრულებას.",
+  "versusTextOddsEvens": "შანსები ან ლუწები",
+  "versusTextOddsEvensInfo": "აირჩიეთ კენტი ან ლუწი, შემდეგ თითოეულმა აჩვენეთ 0-დან 5-მდე თითი ერთდროულად. დაამატეთ ისინი გამარჯვებულის მოსაძებნად.",
+  "versusTextParanormalStoryDuel": "პარანორმალური ისტორიები",
+  "versusTextParanormalStoryDuelInfo": "თითოეული მოთამაშე იზიარებს თავის უცნაურ პარანორმალურ ან იდუმალ ისტორიას. ჯგუფი ხმას აძლევს ყველაზე შთამბეჭდავ ისტორიას.",
+  "versusTextPerfectTimer": "იდეალური წამზომი",
+  "versusTextPerfectTimerInfo": "თითოეული მოთამაშე ფარულად ცდილობს შეაჩეროს ტაიმერი ზუსტად 5000 წამში. გადაიტანეთ ტელეფონი მოხვევებს შორის. უახლოესი იმარჯვებს.",
+  "versusTextPoker": "5-კარტიანი პოკერი",
+  "versusTextPokerDraw": "დაადასტურეთ ხელი",
+  "versusTextPokerIntro": "თითოეული მოთამაშე იღებს ხუთ ბარათს და შეუძლია შეცვალოს სამი. საუკეთესო ხელი იმარჯვებს. გადაიტანეთ ტელეფონი მოხვევებს შორის.",
+  "versusTextPokerPass": "გადაეცით ტელეფონი დასახელებულ მოთამაშეს. მხოლოდ მათ უნდა გამოავლინონ ხელი.",
+  "versusTextPokerReveal": "გამოავლინე ჩემი ბარათები",
+  "versusTextPokerSelection": "აირჩიეთ სამამდე კარტი ჩასანაცვლებლად, ან შეინახეთ ხუთივე.",
+  "versusTextPong": "რეტრო პონგი",
+  "versusTextPongField": "პორტრეტი პონგი. გაასრიალეთ ზედა ან ქვედა პანელი ჰორიზონტალურად.",
+  "versusTextPongInfo": "თითოეული მოთამაშე აკონტროლებს პადლს ტელეფონის ბოლოში. პირველი 3 ქულამდე იგებს.",
+  "versusTextPrecision": "სიზუსტე",
+  "versusTextPrecisionAttempt": "მცდელობა",
+  "versusTextPrecisionInfo": "ორივე მოთამაშე აჩერებს საკუთარ მოძრავ მარკერს რაც შეიძლება ახლოს ცენტრთან. თქვენ გაქვთ 3 მცდელობა და ჯამში 15 წამი. თითოეული მცდელობა აგროვებს 100 ქულას; ყველაზე მაღალი ჯამი იმარჯვებს.",
+  "versusTextPrecisionLast": "ბოლო მცდელობა",
+  "versusTextPrecisionPoints": "ქულები",
+  "versusTextPrecisionStop": "გაჩერდი!",
+  "versusTextPrecisionTarget": "გააჩერეთ მოძრავი მარკერი ცენტრში",
+  "versusTextPushUpDuel": "პუშ-აპ დუელი",
+  "versusTextPushUpDuelInfo": "ორივე აკეთებს რაც შეიძლება მეტ კონტროლირებად ბიძგს 20 წამში. დაითვალეთ მხოლოდ სწორად დასრულებული გამეორებები; მეტი რიცხვი იმარჯვებს. შეწყვიტე, თუ ტკივილს გრძნობ.",
+  "versusTextRockPaper": "ქვა, ქაღალდი, მაკრატელი",
+  "versusTextRockPaperInfo": "სამზე, ორივე აჩვენებს ქვას, ქაღალდს ან მაკრატელს. სამი გამარჯვებიდან საუკეთესო.",
+  "versusTextSpade": "ყვავი",
+  "versusTextSquatDuel": "ჩაჯდომის დუელი",
+  "versusTextSquatDuelInfo": "ორივე აკეთებს რაც შეიძლება მეტ კონტროლირებად ჩაჯდომას 20 წამში. დაითვალეთ მხოლოდ სწორად დასრულებული სკუტები; მეტი რიცხვი იმარჯვებს. შეწყვიტე, თუ ტკივილს გრძნობ.",
+  "versusTextStaring": "შეჯიბრი",
+  "versusTextStaringInfo": "შეხედეთ ერთმანეთს თვალებში. პირველი, ვინც თვალებს ახამხამებს ან იცინის, კარგავს.",
+  "versusTextStart": "დაწყება",
+  "versusTextTap": "შეეხეთ!",
+  "versusTextTapRace": "შეეხეთ სპრინტს",
+  "versusTextTapRaceInfo": "ორივე მოთამაშე 10 წამის განმავლობაში აჭერს საკუთარ ღილაკს რაც შეიძლება სწრაფად. უმაღლესი ქულა იმარჯვებს.",
+  "versusTextThumbWar": "თითების ომი",
+  "versusTextThumbWarInfo": "ჩაკეტეთ ხელები და შეეცადეთ დაამაგროთ მეორე მოთამაშის ცერა თითი სამი წამის განმავლობაში.",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextTicTacToeInfo": "მორიგეობით. გააკეთეთ სამი ხაზი გამარჯვებისთვის.",
+  "versusTextTrafficLight": "შუქნიშანი",
+  "versusTextTrafficLightInfo": "დაელოდეთ მწვანეს, შემდეგ შეეხეთ საკუთარ ღილაკს. წითელი შეხება არის ცრუ დასაწყისი და კარგავს. ყველაზე სწრაფი რეაქცია იმარჯვებს.",
+  "versusTextTurn": "შემობრუნება:",
+  "versusTextTwerkDuel": "Twerk დუელი",
+  "versusTextTwerkDuelInfo": "ორივე მოთამაშე ასრულებს მოკლე ტვერკის ცეკვას. ჯგუფი ხმას აძლევს ყველაზე ორიგინალურ შესრულებას; შეერთება არჩევითია.",
+  "versusTextVersus": "წინააღმდეგ",
+  "versusTextVs": "VS",
+  "versusTextWanted": "ძებნილი",
+  "versusTextWantedFind": "იპოვე",
+  "versusTextWantedInfo": "იპოვეთ 3 შესაბამისი ხატი თქვენს ველში 35 მოძრავ სურათს შორის. პირველმა იპოვა სამივე გამარჯვება. 20 წამის შემდეგ იმარჯვებს უმაღლესი ქულა; თანაბარი ქულები ფრეა.",
+  "versusTextWins": "იგებს!",
+  "volumeTooltip": "მოცულობა",
+  "wait": "მოიცადე...",
+  "webLoadGamesFailed": "თამაშების ჩატვირთვა ვერ მოხერხდა. შეამოწმეთ თქვენი კავშირი.",
+  "whatDoYouPreferUpper": "რას აირჩევდი?",
+  "winsHidalgosToDistribute": "{count, plural, =1{იგებ 1 ჭიქას გასაცემად} other{იგებ {count} ჭიქას გასაცემად}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{იგებ 1 ყლუპს გასაცემად} other{იგებ {count} ყლუპს გასაცემად}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "მე არასდროს..."
+}

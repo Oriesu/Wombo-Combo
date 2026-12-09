@@ -1,0 +1,151 @@
+*.class
+*.log
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+*.iml
+*.ipr
+*.iws
+.idea/
+*.zip
+
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+app.*.symbols
+
+app.*.map.json
+
+/platforms/*/app/debug
+/platforms/*/app/profile
+/platforms/*/app/release
+
+.widget_preview/
+
+# Google Play API local review files and private credentials
+play_listing_review*.json
+*service-account*.json
+
+# Resumable UI translation batches
+.arb_translation_cache/
+
+# Local Play Console listing maps and screenshot outputs (any working directory)
+fichas_play.csv
+capturas_google_play/
+capturas_play_predeterminada/
+capturas_play_predeterminada.zip
+
+# Local build outputs and signing credentials
+/app-release.apk
+*.jks
+*.keystore
+**/key.properties
+
+# Android Gradle build outputs
+/platforms/*/android/build/
+/platforms/*/android/app/build/
+
+# Local release artifacts
+/releases/
+.vercel
+.env*
+
+# Private signing material and local credentials
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+*.kdbx
+credentials.json
+client_secret*.json
+*service_account*.json
+secrets.json
+secrets.yaml
+secrets.yml
+.netlify/
+**/supabase/.temp/
+
+# Local shared Flutter package build files
+/app/assets/**/.dart_tool/
+/app/assets/**/build/
+/app/assets/**/pubspec.lock
+
+# Flutter application build output and local native configuration
+*.bak
+/platforms/*/build/
+/platforms/*/coverage/
+/platforms/*/android/.gradle/
+/platforms/*/android/local.properties
+/platforms/*/android/captures/
+/platforms/*/android/app/debug/
+/platforms/*/android/app/profile/
+/platforms/*/android/app/release/
+GeneratedPluginRegistrant.java
+.cxx/
+key.properties
+*.salive
+# The native iOS project is generated locally by app/tool/ios/bootstrap_ios.sh.
+/platforms/ios/ios/
+*.cer
+*.csr
+*.xcuserstate
+*.xcuserdata/
+
+# Temporary shared test materializations
+/platforms/*/test/wombo_shared_*/
+/platforms/*/.gitignore
+/platforms/*/**/.gitignore
+
+# Generated per-service Dart source views; edit app/lib instead.
+/platforms/*/lib/
+
+# Generated Web branding; use app/tool/web/generate_web_icons.dart.
+/platforms/web/web/favicon.png
+/platforms/web/web/icons/Icon-192.png
+/platforms/web/web/icons/Icon-512.png
+/platforms/web/web/icons/Icon-maskable-192.png
+/platforms/web/web/icons/Icon-maskable-512.png
+
+# Shared Android native sources are tracked; ignore only generated/local files.
+/app/build/
+/app/android/.gradle/
+/app/android/build/
+/app/android/local.properties
+/app/android/captures/
+/app/android/app/build/
+/app/android/app/debug/
+/app/android/app/profile/
+/app/android/app/release/
+/app/android/build-logic/.gradle/
+/app/android/build-logic/build/
+
+# Obsolete pre-refactor roots
+/android/
+/android_legacy/
+/ios/
+/web/
+/common/
+
+# Kotlin local caches
+.kotlin/

@@ -1,0 +1,604 @@
+{
+  "@@locale": "lt",
+  "achievementDescription_christmas_list_switch": "Per Kalėdas perkelk žaidėją tarp Kalėdų Senelio gerų ir neklaužadų vaikų sąrašų.",
+  "achievementDescription_countdown_100": "Atraskite 100 atgalinio skaičiavimo raginimų.",
+  "achievementDescription_countdown_300": "Atraskite 300 atgalinio skaičiavimo raginimų.",
+  "achievementDescription_countdown_all": "Atraskite kiekvieną atgalinio skaičiavimo raginimą.",
+  "achievementDescription_daredevil_100": "Atraskite 100 drąsų.",
+  "achievementDescription_daredevil_all": "Atraskite kiekvieną drąsą.",
+  "achievementDescription_easter_eggs": "Surask visus septynis paslėptus velykinius kiaušinius.",
+  "achievementDescription_filthy_rich": "Sukaupk 1 000 taškų savo sąskaitoje.",
+  "achievementDescription_generic_321_played": "Žaisti 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Išbandyk visus žaidimo režimus.",
+  "achievementDescription_generic_impostor_played": "Vieną kartą žaisk Apgaviką.",
+  "achievementDescription_generic_most_likely_played": "Žaisti greičiausiai.",
+  "achievementDescription_generic_never_played": "Žaisti Niekada neturiu.",
+  "achievementDescription_generic_teams_played": "Žaisk komandos iššūkius.",
+  "achievementDescription_generic_terrible_played": "Žaiskite „Siaubingus sprendimus“.",
+  "achievementDescription_generic_truth_dare_played": "Žaisk Tiesa ar iššūkis.",
+  "achievementDescription_generic_versus_played": "Vieną kartą žaisk Dvikovą.",
+  "achievementDescription_halloween_jokers": "Atrask visus keturis Helovino džokerius iš abiejų kortų kaladžių.",
+  "achievementDescription_horse_race_four_suits": "Laimėk su kiekvienu iš keturių kostiumų.",
+  "achievementDescription_horse_race_played": "Pradėkite žirgų lenktynes.",
+  "achievementDescription_impostor_100": "Atrask 100 skirtingų civilių žodžių Apgavike.",
+  "achievementDescription_impostor_all": "Atrask visus civilių žodžius Apgavike.",
+  "achievementDescription_impostor_role_master": "Žaidime „Apsišaukėlis“ su tuo pačiu žaidėju laimėk kaip civilis, apsišaukėlis ir infiltruotas agentas.",
+  "achievementDescription_minigame_explorer": "Galerijoje sužaisk visus 13 minižaidimų.",
+  "achievementDescription_most_likely_legend": "Atraskite kiekvieną labiausiai tikėtiną raginimą.",
+  "achievementDescription_never_100": "Atraskite 100 „Aš niekada...“ raginimų.",
+  "achievementDescription_never_300": "Atraskite 300 „Aš niekada...“ raginimų.",
+  "achievementDescription_never_500": "Atraskite 500 „Aš niekada...“ raginimų.",
+  "achievementDescription_never_all": "Atraskite kiekvieną „Aš niekada...“ raginimą.",
+  "achievementDescription_roulette_master_of_gambling": "Laimėk ruletės statymą ant nulio.",
+  "achievementDescription_roulette_place_your_bets": "Vieną kartą žaisti ruletę.",
+  "achievementDescription_team_challenge_champion": "Atraskite kiekvieną komandos iššūkį.",
+  "achievementDescription_terrible_decisions_expert": "Atraskite kiekvieną baisų sprendimą.",
+  "achievementDescription_truth_seeker": "Atraskite kiekvieną tiesą.",
+  "achievementDescription_wombo_combo_bottoms_up": "Atraskite kiekvieną raginimą gerti.",
+  "achievementDescription_wombo_combo_champion": "Užbaikite Wombo Combo žaidimą.",
+  "achievementDescription_wombo_combo_geek": "Atraskite kiekvieną „geek“ klausimą.",
+  "achievementDescription_wombo_combo_rulebook": "Atraskite kiekvieną taisyklę.",
+  "achievementEasterEgg": "Paslėptas velykinis kiaušinis",
+  "achievementsCount": "{completed} iš {total} atrakintas",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Nepavyko įkelti eigos.",
+  "achievementsLocked": "Užrakinta",
+  "achievementsPlayUnavailable": "Google Play Games nepasiekiamas. Savo pasiekimus galite peržiūrėti čia.",
+  "achievementsRefreshProgress": "Atnaujinti pažangą",
+  "achievementsTitle": "Pasiekimai",
+  "achievementsUnlocked": "Atrakinta",
+  "achievementTitle_christmas_list_switch": "Kalėdos: Iš vieno sąrašo į kitą",
+  "achievementTitle_countdown_100": "3, 2, 1...!: naujokas",
+  "achievementTitle_countdown_300": "3, 2, 1...!: ekspertas",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Legenda",
+  "achievementTitle_daredevil_100": "Tiesa ar drąsa: drąsuolis",
+  "achievementTitle_daredevil_all": "Tiesa ar drąsa: drąsuolis II",
+  "achievementTitle_easter_eggs": "Velykos: Kiaušinių medžiotojas",
+  "achievementTitle_filthy_rich": "Pasakiškai turtingas",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Pradėtas atgalinis skaičiavimas",
+  "achievementTitle_generic_all_played": "Vakarėlio režimo tyrinėtojas",
+  "achievementTitle_generic_impostor_played": "Apgavikas: Įtariamasis",
+  "achievementTitle_generic_most_likely_played": "Labiausiai tikėtina: pirmasis pasirinkimas",
+  "achievementTitle_generic_never_played": "Niekada neturėjau: pirmasis turas",
+  "achievementTitle_generic_teams_played": "Komandos iššūkiai: komandos žaidėjas",
+  "achievementTitle_generic_terrible_played": "Siaubingi sprendimai: sunkus pasirinkimas",
+  "achievementTitle_generic_truth_dare_played": "Tiesa ar drąsa: jūsų žingsnis",
+  "achievementTitle_generic_versus_played": "Dvikova: Pirmoji akistata",
+  "achievementTitle_halloween_jokers": "Keturi Apokalipsės džokeriai",
+  "achievementTitle_horse_race_four_suits": "Žirgų lenktynės: keturi kostiumai",
+  "achievementTitle_horse_race_played": "Žirgų lenktynės: starto linija",
+  "achievementTitle_impostor_100": "Apgavikas: Apgaulės meistras",
+  "achievementTitle_impostor_all": "Apgavikas: Legenda",
+  "achievementTitle_impostor_role_master": "Visų vaidmenų meistras",
+  "achievementTitle_minigame_explorer": "Minižaidimų tyrinėtojas",
+  "achievementTitle_most_likely_legend": "Labiausiai tikėtina legenda",
+  "achievementTitle_never_100": "Niekada neturėjau: naujokas",
+  "achievementTitle_never_300": "Niekada neturėjau: reguliariai",
+  "achievementTitle_never_500": "Niekada neturėjau: ekspertas",
+  "achievementTitle_never_all": "Niekada aš niekada: legenda",
+  "achievementTitle_roulette_master_of_gambling": "Ruletė: Azartinių lošimų meistras",
+  "achievementTitle_roulette_place_your_bets": "Ruletė: atlik statymus",
+  "achievementTitle_team_challenge_champion": "Komandos iššūkio čempionas",
+  "achievementTitle_terrible_decisions_expert": "Baisių sprendimų ekspertas",
+  "achievementTitle_truth_seeker": "Tiesa ar drąsa: tiesos ieškotojas",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: iš apačios į viršų",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Čempionas",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo žinovas",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Taisyklės",
+  "add": "Pridėti",
+  "addNamesHint": "Pridėk vardus",
+  "addNamesUnlockModes": "Pridėk žaidėjų, kad atrakintum daugiau režimų, iššūkių ir klausimų",
+  "adultWarning": "Šioje programėlėje yra suaugusiesiems skirtų temų ir nuorodų į alkoholį. Ji skirta tik suaugusiesiems",
+  "appearanceApply": "Taikyti",
+  "appearanceBlue": "Mėlyna",
+  "appearanceButton": "{n} mygtukas",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Tamsusis režimas",
+  "appearanceEventInterface": "Renginių sąsaja",
+  "appearanceGreen": "Žalia",
+  "appearanceInvalidColor": "Balta ir juoda spalvos neleidžiamos.",
+  "appearanceLightColor": "Šviesiosios sąsajos spalva",
+  "appearanceNormalOnly": "Taikoma įprastai sąsajai; renginiai išlaiko savo spalvas.",
+  "appearanceRed": "Raudona",
+  "appearanceTitle": "Išvaizda",
+  "appStartupFailed": "Nepavyko paleisti Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Atgal",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Statyk už žirgą, kuris, tavo manymu, laimės",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Mėlyna komanda",
+  "boardModeNormal": "Įprastas",
+  "boardModeWithAlcohol": "Su alkoholiu",
+  "bugReportAdditionalInfoHint": "Kas nutiko? Ko tikėjotės?",
+  "bugReportAdditionalInfoLabel": "Papildoma informacija",
+  "bugReportCategoryFunctionality": "Veikimas",
+  "bugReportCategoryOther": "Kita",
+  "bugReportCategoryTranslation": "Vertimas",
+  "bugReportDiagnosticsNote": "Dabartinio ekrano techniniai duomenys pridedami automatiškai. Žaidėjų vardai nepridedami.",
+  "bugReportSend": "Siųsti pranešimą",
+  "bugReportSendFailed": "Nepavyko išsiųsti pranešimo",
+  "bugReportSendFailedCopied": "Nepavyko išsiųsti. Pranešimas nukopijuotas į iškarpinę.",
+  "bugReportSending": "Siunčiama…",
+  "bugReportSent": "Pranešimas sėkmingai išsiųstas",
+  "bugReportTitle": "Pranešti apie klaidą",
+  "bugReportTypeLabel": "Klaidos tipas",
+  "cellChallengeTitle": "Iššūkis",
+  "cellGeekQuestionTitle": "Geek klausimas",
+  "cellLabel": "Langelis:",
+  "cellNumber": "Langelis {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cellRuleTitle": "Taisyklė",
+  "changesSavedAutomatically": "Pakeitimai išsaugomi automatiškai",
+  "cheers": "Į sveikatą 🍻",
+  "choose": "Rinkis:",
+  "christmasGoodTeam": "Geri vaikai",
+  "christmasNaughtyTeam": "Išdykę vaikai",
+  "communistRoundContent": "KOMUNISTINIS RAUNDAS ☭: jei gerti turi vienas žaidėjas, geria visi",
+  "communistRoundTitle": "KOMUNISTINIS RAUNDAS!",
+  "congratulations": "Sveikiname!",
+  "continueButton": "Tęsti",
+  "currentPlayers": "Dabartiniai žaidėjai ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "IŠŠŪKIS",
+  "deck": "Kaladė",
+  "deckCards": "{count, plural, =0{0 kortų} one{{count} korta} few{{count} kortos} other{{count} kortų}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Išmestos kortos",
+  "drawCard": "Traukti kortą",
+  "drinkActionTitle": "Išgerk!",
+  "drinkForEachMissing": "Gerk už kiekvieną nepasakytą",
+  "drinkingRules": "Gėrimo taisyklės",
+  "drinksHidalgos": "{count, plural, one{GERK {count} STIKLINĘ} few{GERK {count} STIKLINES} other{GERK {count} STIKLINIŲ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, one{GERK {count} GURKŠNĮ} few{GERK {count} GURKŠNIUS} other{GERK {count} GURKŠNIŲ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Gerk!",
+  "duplicateName": "Toks vardas jau yra",
+  "empty": "Tuščia",
+  "enterName": "Įvesk vardą",
+  "everyoneDrinks": "Visi geria!",
+  "everyoneFinishesDrink": "Visi pabaigia savo gėrimą!",
+  "everyoneWins": "Visi laimi!",
+  "firstPlayer": "Pirmas žaidėjas",
+  "fortuneWheel": "Laimės ratas",
+  "frikiQuestionPenalty": "Kas nebesugalvoja arba pakartoja, išgeria visą savo gėrimą.",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Klaida: plokštė nesukonfigūruota",
+  "gameDrinkRoulette": "Gėrimų ruletė",
+  "gameHorseRace": "Žirgų lenktynės",
+  "gameImpostor": "Apsimetėlis",
+  "gameMostLikely": "Kas greičiausiai...?",
+  "gameTerribleDecisions": "Baisūs pasirinkimai",
+  "gameTruthDare": "Tiesa ar iššūkis",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Aš niekada...",
+  "hidalgoCount": "{count, plural, one{{count} stiklinė} few{{count} stiklinės} other{{count} stiklinių}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWidgetFirstLaunch": "Atidaryk programėlę vieną kartą, kad suaktyvintum valdiklį",
+  "horseRaceProgressA11y": "{suit}: etapas {position} iš {total}",
+  "impostorTextAllImpostorsFound": "Visi apsimetėliai buvo rasti!",
+  "impostorTextAtLeastThree": "Reikalingi bent 3 žaidėjai.",
+  "impostorTextBeginDiscussion": "Pradėkite diskusiją",
+  "impostorTextChooseElimination": "Pasirinkite, ką pašalinti. Jūs negalite balsuoti už save.",
+  "impostorTextConfirmVote": "Patvirtinti balsavimą",
+  "impostorTextDescribeWords": "Apibūdinkite žodžius tiesiogiai jų nesakydami. Sužinokite, kas apsimeta.",
+  "impostorTextEliminatedPlayer": "Pašalintas žaidėjas",
+  "impostorTextEveryonesRoles": "Visų vaidmenys",
+  "impostorTextFinishRevealRoles": "Užbaikite ir atskleiskite vaidmenis",
+  "impostorTextFirstToSpeak": "Pirmas prabilęs",
+  "impostorTextGameOver": "Žaidimas baigtas",
+  "impostorTextHideCard": "Paslėpti kortelę",
+  "impostorTextImpostor": "Apsimetėlis",
+  "impostorTextImpostorCard": "Tu esi apsimetėlis. Neišsiduok!",
+  "impostorTextImpostorCounter": "Apgavikai (nėra žodžio)",
+  "impostorTextImpostorsWin": "Apgavikai yra lygūs likusiems žaidėjams arba jų skaičius viršija.",
+  "impostorTextKeyWords": "Pagrindiniai žodžiai",
+  "impostorTextKeyWordsInfo": "Daugiausia vienas raktinis žodis kas dviem įprastiems civiliams (iki trijų). Žodžiai paskirstomi: kiekvienas žaidėjas gauna tik vieną kortelę.",
+  "impostorTextManualVotingInfo": "Kaip balsuoti, nuspręskite patys. Programėlė tų balsų nesurinks.",
+  "impostorTextMultipleRounds": "Keli balsavimo turai",
+  "impostorTextMultipleRoundsInfo": "Kartokite tol, kol bus rasti visi apsišaukėliai arba jie bus lygūs likusių žaidėjų skaičiui.",
+  "impostorTextNewGame": "Naujas žaidimas",
+  "impostorTextNextPlayer": "Kitas žaidėjas",
+  "impostorTextNextRound": "Kitas turas",
+  "impostorTextPassTo": "Perduoti į",
+  "impostorTextPassVoter": "Perduokite prietaisą rinkėjui. Niekas kitas neturėtų matyti pasirinkimo.",
+  "impostorTextPlayerCount": "{count} žaidėjų",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Reguliarus",
+  "impostorTextRevealCard": "Atskleiskite kortelę",
+  "impostorTextRoleLimits": "Apgavikai: griežtai mažiau nei pusė. Apgavikai ir slaptieji kartu: daugiausia pusė žaidėjų.",
+  "impostorTextRoleValue": "Vaidmuo: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Apvalus {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Jūsų slapta kortelė",
+  "impostorTextSecretVoting": "Slaptas balsavimas",
+  "impostorTextSecretVotingInfo": "Kiekvienas žaidėjas balsuoja privačiai.",
+  "impostorTextSeeFinalResult": "Žiūrėkite galutinį rezultatą",
+  "impostorTextSetUpGame": "Nustatyti žaidimą",
+  "impostorTextShowCandidates": "Rodyti kandidatus",
+  "impostorTextStartError": "Nepavyko pradėti žaidimo. Patikrinkite nustatymus.",
+  "impostorTextStartGame": "Pradėti žaidimą",
+  "impostorTextStartSecretVoting": "Pradėkite slaptą balsavimą",
+  "impostorTextTimeToGiveClues": "Laikas duoti įkalčius!",
+  "impostorTextUndercover": "Slapta",
+  "impostorTextUndercoverCounter": "Slaptasis (panašus žodis)",
+  "impostorTextUndercoverInfo": "Slaptas žaidėjas mato kitokį žodį ir nežino savo vaidmens.",
+  "impostorTextVoteAgain": "Balsuok dar kartą",
+  "impostorTextVotesCount": "{count} balsų",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Balsavimas baigtas.",
+  "impostorTextVotingResults": "Balsavimo rezultatai",
+  "impostorTextVotingTie": "Kaklaraištis: niekas nėra pašalintas.",
+  "lastPlayer": "Paskutinis žaidėjas",
+  "losingTeamDrinks": "Pralaimėjusi komanda geria",
+  "managePlayers": "Tvarkyti žaidėjus",
+  "managePlayersButton": "Tvarkyti žaidėjus",
+  "manageTeam": "Tvarkyti komandą",
+  "mostLikelyUpper": "KAS GREIČIAUSIAI...?",
+  "myBets": "Mano statymai:",
+  "nameTooLong": "Vardas negali būti ilgesnis nei 15 simbolių",
+  "next": "Kitas",
+  "nextChallenge": "Kitas iššūkis",
+  "nextPlayer": "Kitas žaidėjas",
+  "noBetsYet": "Statymų dar nėra",
+  "noChanges": "BE PAKEITIMŲ",
+  "placeYourBets": "Statykite!",
+  "playAgain": "Žaisti dar kartą",
+  "playerNameHint": "Žaidėjo vardas",
+  "playersLabel": "Žaidėjai:",
+  "playersReady": "{count, plural, one{{count} žaidėjas pasiruošęs} few{{count} žaidėjai pasiruošę} other{{count} žaidėjų pasiruošę}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} laimėjo žaidimą",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceExplanation": "Atsako visi, mažuma geria",
+  "preferenceTitle": "Ką rinktumeisi?",
+  "previous": "Ankstesnis",
+  "privacyOptionsTooltip": "Privatumo parinktys",
+  "raceAboutToStart": "Lenktynės tuoj prasidės!",
+  "redTeam": "Raudona komanda",
+  "rewardShop_balance": "Likutis",
+  "rewardShop_billiards": "Biliardo rutulys",
+  "rewardShop_bowling": "Boulingo kėglis",
+  "rewardShop_bunny": "Velykų zuikis",
+  "rewardShop_buy": "Pirkti",
+  "rewardShop_can": "Gazuoto gėrimo skardinė",
+  "rewardShop_controller": "Žaidimų valdiklis",
+  "rewardShop_dart": "Strėlytė",
+  "rewardShop_disco": "Diskotekos kamuolys",
+  "rewardShop_fortuneWheel": "Laimės ratas",
+  "rewardShop_gift": "Kalėdų Senelis",
+  "rewardShop_glass": "Tuščia stiklinė",
+  "rewardShop_heel": "Aukštakulnis batelis",
+  "rewardShop_horse": "Arklys",
+  "rewardShop_ice": "Ledo kubelis",
+  "rewardShop_images": "Žaidėjų piktogramos",
+  "rewardShop_impostor": "Apsimetėlis",
+  "rewardShop_joker": "Džokeris",
+  "rewardShop_linkedPlayers": "Susieti žaidėjus",
+  "rewardShop_manualIcons": "Pasirinkti žaidėjų piktogramas",
+  "rewardShop_nextRefresh": "Atsinaujins po {time}",
+  "rewardShop_phone": "Telefonas",
+  "rewardShop_pumpkin": "Moliūgas",
+  "rewardShop_soda": "Gazuoto gėrimo butelis",
+  "rewardShop_title": "Apdovanojimų parduotuvė",
+  "rouletteBlack": "Juoda",
+  "rouletteBlackUpper": "JUODA",
+  "rouletteColorResult": "Spalva: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "1 stulpelis",
+  "rouletteColumnThree": "3 stulpelis",
+  "rouletteColumnTwo": "2 stulpelis",
+  "rouletteEven": "Lyginis",
+  "rouletteEvenUpper": "LYGINIS",
+  "rouletteFirstDozen": "1-a tuzinas",
+  "rouletteGreen": "Žalia",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Nelyginis",
+  "rouletteOddUpper": "NELYGINIS",
+  "roulettePayoutTwoToOne": "2 su 1",
+  "rouletteRed": "Raudona",
+  "rouletteRedUpper": "RAUDONA",
+  "rouletteResult": "Ruletės rezultatas",
+  "rouletteSecondDozen": "2-a tuzinas",
+  "rouletteThirdDozen": "3-ia tuzinas",
+  "secondsRemaining": "sekundžių liko",
+  "selectedPlayerDrinks": "Pasirinktas žaidėjas geria",
+  "sipCount": "{count, plural, one{{count} gurkšnis} few{{count} gurkšniai} other{{count} gurkšnių}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skipTimer": "Praleisti laikmatį",
+  "spinRoulette": "Sukti ruletę",
+  "startRace": "Pradėti lenktynes",
+  "startTimer": "Paleisti laikmatį",
+  "suitBastos": "Lazdos",
+  "suitCopas": "Taurės",
+  "suitEspadas": "Kardai",
+  "suitOros": "Monetos",
+  "supportLicenses": "Apie Wombo Combo",
+  "supportOnlineProjects": "Gali padėti man išlaikyti savo projektus internete!",
+  "supportOpenLinkFailed": "Nepavyko atidaryti nuorodos.",
+  "supportOtherProjects": "Kiti projektai",
+  "supportProjectTooltip": "Palaikykite projektą",
+  "tapAnywhereToContinue": "Paliesk bet kur, kad tęstum",
+  "tapDiceToRoll": "Paliesk kauliuką,\nkad mestum",
+  "tapToSkip": "Paliesk, kad praleistum",
+  "teams": "Komandos",
+  "thanksForPlaying": "Ačiū, kad žaidėte Wombo Combo!",
+  "thoseWhoDidDrink": "Tie, kurie tai darė arba kuriems tai buvo padaryta, geria! 🍻",
+  "timeUp": "Laikas baigėsi!",
+  "truthTitle": "Tiesa",
+  "truthUpper": "TIESA",
+  "turnOf": "Eilė:",
+  "versusTextArmWrestle": "Rankų lenkimas",
+  "versusTextArmWrestleInfo": "Padėkite alkūnes ant stabilaus stalo, suglauskite rankas ir pabandykite nuleisti kito žaidėjo ranką. Nedelsdami sustokite, jei skauda.",
+  "versusTextBetPrompt": "Kaip manote, kas laimės? Atlikite statymus!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Imti kortą",
+  "versusTextBlackjackInfo": "Kiekvienas žaidėjas gauna dvi kortas. Imk daugiau kortų arba sustok. Laimi didžiausia suma, neviršijanti 21.",
+  "versusTextBlackjackStand": "Sustoti",
+  "versusTextBoardMatch": "---- ir ---- varžosi žaidime ****",
+  "versusTextCard": "Kort",
+  "versusTextCardMatch": "Atitinkamos kortelės",
+  "versusTextCardMatchCorrect": "Teisingai! +1",
+  "versusTextCardMatchFalse": "Negerai! -1",
+  "versusTextCardMatchInfo": "Stebėkite dvi korteles 20 sekundžių. Kai abu rodo tą pačią reikšmę, bakstelėkite savo mygtuką prieš kitą žaidėją. Teisingas pirmasis bakstelėjimas uždirba 1 tašką; bakstelėjimas, kai vertės skiriasi, kainuoja 1 tašką. Laimi aukščiausias balas.",
+  "versusTextCardMatchRound": "Suporuoti",
+  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardRank": "rangas",
+  "versusTextCell": "Kvadratas",
+  "versusTextClockPass": "Perduokite telefoną",
+  "versusTextClockRunning": "Laikas paslėptas. Sustokite kuo arčiau penkių sekundžių.",
+  "versusTextClockStart": "Pradėti laikmatį",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Tikslas: 5 000 s",
+  "versusTextClose": "Uždaryti",
+  "versusTextClover": "dobilas",
+  "versusTextCoin": "moneta",
+  "versusTextCrown": "karūną",
+  "versusTextDanceDuel": "Šokių mūšis",
+  "versusTextDanceDuelInfo": "Abu šoka po 20 sekundžių pagal grupės pasirinktą dainą ar ritmą. Visi kiti išrenka nugalėtoją.",
+  "versusTextDiamond": "deimantas",
+  "versusTextDiceDuel": "Kauliukų dvikova",
+  "versusTextDiceDuelInfo": "Kiekvienas žaidėjas meta po vieną kauliuką. Laimi didesnis skaičius; vienodi skaičiai reiškia lygiąsias.",
+  "versusTextDiceRoll": "Mesti kauliuką",
+  "versusTextDraw": "Lygiosios!",
+  "versusTextEmptyCell": "tuščias",
+  "versusTextFaceDown": "veidu žemyn",
+  "versusTextFashionShow": "Podiumo dvikova",
+  "versusTextFashionShowInfo": "Pakaitomis eikite originaliausiu kilimo ir tūpimo taku. Kiekvienas turite iki 20 sekundžių. Grupė balsuoja už geriausią podiumą.",
+  "versusTextFlexibilityDuel": "Lankstumo dvikova",
+  "versusTextFlexibilityDuelInfo": "Atsistokite tiesiais keliais ir pabandykite paliesti kojų pirštus. Žaidėjas, kuris pasiekia toliau nesulenkdamas kelių, laimi. Neverskite tempimo jėga.",
+  "versusTextFloorRaceDuel": "Grindų lenktynės",
+  "versusTextFloorRaceDuelInfo": "Ant skaidrių, saugių grindų gulėkite abu suglausdami kojas, o rankas išilgai kūno. Lenktynės iki netoliese esančios sutartos finišo linijos nestovėdami. Sustokite, jei nepatogu.",
+  "versusTextHeart": "širdies",
+  "versusTextHigher": "Aukščiau",
+  "versusTextHigherContinue": "Kita kortelė",
+  "versusTextHigherCorrect": "Teisingai!",
+  "versusTextHigherLower": "Aukštesnis ar žemesnis",
+  "versusTextHigherLowerInfo": "Pakaitomis su telefonu. Kiekvienas žaidėjas penkis kartus nuspėja, ar kita korta bus didesnė ar mažesnė. Tūzas yra aukščiausias; teisingiausios prognozės laimi.",
+  "versusTextHigherPass": "Perduokite telefoną",
+  "versusTextHigherProgress": "Numatymas",
+  "versusTextHigherReady": "Parodyk mano kortelę",
+  "versusTextHigherWrong": "Ne visai!",
+  "versusTextHighFive": "Refleksinė dvikova",
+  "versusTextHighFiveInfo": "Ištiesk rankas. Pabandykite bakstelėti kito žaidėjo ranką, kol jis ją atitraukia. Keiskite vaidmenis po kiekvieno bandymo.",
+  "versusTextJokeDuel": "Blogų pokštų dvikova",
+  "versusTextJokeDuelInfo": "Pakaitomis pasakokite kvailus anekdotus, nesijuokdami. Pirmasis juokęsis žaidėjas pralaimi. Jei nei vienas nesijuokia, grupė išrenka juokingiausią.",
+  "versusTextLightFalseStart": "Klaidinga pradžia",
+  "versusTextLightFinished": "Baigta",
+  "versusTextLightNoReaction": "Jokios reakcijos",
+  "versusTextLightNow": "EIK!",
+  "versusTextLightPress": "TAIP!",
+  "versusTextLightWait": "PALAUKITE",
+  "versusTextLower": "Žemesnis",
+  "versusTextMatched": "atitiko",
+  "versusTextMemory": "Atmintis",
+  "versusTextMemoryInfo": "Raskite atitinkančias poras. Rungtynės suteikia jums dar vieną posūkį.",
+  "versusTextObjectFlirtDuel": "Objektų žavesio dvikova",
+  "versusTextObjectFlirtDuelInfo": "Kiekvienas žaidėjas žaismingai, kūrybiškai pagiria negyvą objektą, pavyzdžiui, lempą ar pagalvėlę. Grupė balsuoja už linksmiausią pasirodymą.",
+  "versusTextOddsEvens": "Šansai arba lygybės",
+  "versusTextOddsEvensInfo": "Pasirinkite nelyginį arba lyginį, tada kiekvienas parodykite nuo 0 iki 5 pirštų vienu metu. Pridėkite juos, kad surastumėte nugalėtoją.",
+  "versusTextParanormalStoryDuel": "Paranormalios istorijos",
+  "versusTextParanormalStoryDuelInfo": "Kiekvienas žaidėjas dalijasi savo keisčiausia paranormalia ar paslaptinga istorija. Grupė balsuoja už įspūdingiausią istoriją.",
+  "versusTextPerfectTimer": "Tobulas chronometras",
+  "versusTextPerfectTimerInfo": "Kiekvienas žaidėjas slapta bando sustabdyti laikmatį lygiai 5000 sekundžių. Perduokite telefoną tarp posūkių. Laimi artimiausias.",
+  "versusTextPoker": "5-Card Draw pokeris",
+  "versusTextPokerDraw": "Patvirtinti ranką",
+  "versusTextPokerIntro": "Kiekvienas žaidėjas gauna penkias kortas ir gali pakeisti iki trijų. Laimi geriausia ranka. Perduokite telefoną tarp posūkių.",
+  "versusTextPokerPass": "Perduokite telefoną nurodytam žaidėjui. Tik jie turėtų atskleisti savo ranką.",
+  "versusTextPokerReveal": "Atskleiskite mano korteles",
+  "versusTextPokerSelection": "Pasirinkite iki trijų kortelių, kurias norite pakeisti, arba pasilikite visas penkias.",
+  "versusTextPong": "Retro tenisas",
+  "versusTextPongField": "Portrait Pong. Paslinkite viršutinę arba apatinę irklą horizontaliai.",
+  "versusTextPongInfo": "Kiekvienas žaidėjas valdo irklą savo telefono gale. Laimi pirmas iki 3 taškų.",
+  "versusTextPrecision": "Tikslumas",
+  "versusTextPrecisionAttempt": "Bandymas",
+  "versusTextPrecisionInfo": "Abu žaidėjai sustabdo savo judantį žymeklį kuo arčiau centro. Turite 3 bandymus ir iš viso 15 sekundžių. Kiekvienas bandymas uždirba iki 100 taškų; didžiausias bendras laimėjimas.",
+  "versusTextPrecisionLast": "Paskutinis bandymas",
+  "versusTextPrecisionPoints": "taškų",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionTarget": "Sustabdykite judantį žymeklį centre",
+  "versusTextPushUpDuel": "Atsispaudimų dvikova",
+  "versusTextPushUpDuelInfo": "Abu atlieka kuo daugiau valdomų atsispaudimų per 20 sekundžių. Skaičiuokite tik tinkamai atliktus pakartojimus; didesnis skaičius laimi. Sustokite, jei jaučiate skausmą.",
+  "versusTextRockPaper": "Akmuo, popierius, žirklės",
+  "versusTextRockPaperInfo": "Ant trijų pavaizduota uola, popierius arba žirklės. Geriausias iš trijų laimi.",
+  "versusTextSpade": "kastuvas",
+  "versusTextSquatDuel": "Pritūpimų dvikova",
+  "versusTextSquatDuelInfo": "Abu atlieka kuo daugiau kontroliuojamų pritūpimų per 20 sekundžių. Skaičiuokite tik tinkamai atliktus pritūpimus; didesnis skaičius laimi. Sustokite, jei jaučiate skausmą.",
+  "versusTextStaring": "Žvaigždžių konkursas",
+  "versusTextStaringInfo": "Pažiūrėkite vienas kitam į akis. Pirmas sumirksėjęs ar nusijuokęs pralaimi.",
+  "versusTextStart": "Pradėti",
+  "versusTextTap": "TAIP!",
+  "versusTextTapRace": "Bakstelėkite sprintas",
+  "versusTextTapRaceInfo": "Abu žaidėjai bakstelėkite savo mygtuką kuo greičiau 10 sekundžių. Laimi aukščiausias balas.",
+  "versusTextThumbWar": "Nykščių karas",
+  "versusTextThumbWarInfo": "Užrakinkite rankas ir tris sekundes pabandykite prisegti kito žaidėjo nykštį.",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextTicTacToeInfo": "Paeiliui. Sudarykite trijų eilutę, kad laimėtumėte.",
+  "versusTextTrafficLight": "Šviesoforas",
+  "versusTextTrafficLightInfo": "Palaukite žalios spalvos, tada bakstelėkite savo mygtuką. Bakstelėjimas raudonai yra klaidinga pradžia ir pralaimi. Laimi greičiausia reakcija.",
+  "versusTextTurn": "Posūkis:",
+  "versusTextTwerkDuel": "Tverkų dvikova",
+  "versusTextTwerkDuelInfo": "Abu žaidėjai atlieka trumpą twerk šokį. Grupė balsuoja už originaliausią pasirodymą; prisijungti neprivaloma.",
+  "versusTextVersus": "Priešingai",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Norėjosi",
+  "versusTextWantedFind": "Rasti",
+  "versusTextWantedInfo": "Raskite 3 atitinkančias piktogramas tarp 35 judančių vaizdų savo lauke. Pirmas rasti visas 3 pergales. Po 20 sekundžių laimi didesnis balas; vienodi balai yra lygiosios.",
+  "versusTextWins": "laimi!",
+  "volumeTooltip": "Apimtis",
+  "wait": "Palauk...",
+  "webLoadGamesFailed": "Nepavyko įkelti žaidimų. Patikrinkite ryšį.",
+  "whatDoYouPreferUpper": "KĄ RINKTUMEISI?",
+  "winsHidalgosToDistribute": "{count, plural, one{LAIMI {count} STIKLINĘ, KURIĄ GALI ATIDUOTI} few{LAIMI {count} STIKLINES, KURIAS GALI ATIDUOTI} other{LAIMI {count} STIKLINIŲ, KURIAS GALI ATIDUOTI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, one{LAIMI {count} GURKŠNĮ, KURĮ GALI ATIDUOTI} few{LAIMI {count} GURKŠNIUS, KURIUOS GALI ATIDUOTI} other{LAIMI {count} GURKŠNIŲ, KURIUOS GALI ATIDUOTI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yoNuncaUpper": "AŠ NIEKADA..."
+}

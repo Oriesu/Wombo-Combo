@@ -1,0 +1,702 @@
+import 'dart:async' show Timer, unawaited;
+import 'dart:convert';
+import 'dart:typed_data' show Uint8List;
+
+import 'package:flutter/foundation.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../common/event_theme.dart';
+import '../common/platform_configuration.dart';
+import '../data/game_data.dart';
+import 'achievement_backend.dart';
+import 'reward_shop.dart';
+import 'achievement_catalog.dart';
+import 'achievement_progress.dart';
+import 'achievement_remote_queue.dart';
+import 'achievement_remote_progress.dart';
+import 'cloud_progress.dart';
+import 'cloud_progress_store.dart';
+
+class AchievementService extends ChangeNotifier {
+  AchievementService._();
+
+  static final AchievementService instance = AchievementService._();
+
+  SharedPreferences? _prefs;
+  bool _initialized = false;
+  Future<void> _mutationQueue = Future<void>.value();
+  final _remoteProgress = RemoteAchievementProgress();
+  Future<void>? _syncInFlight;
+  final _remoteQueue = AchievementRemoteQueue();
+  String? _artworkOwner;
+  bool _sessionReady = false;
+  int _artworkRevision = 0;
+  bool _syncAgain = false;
+  String? get artworkOwner => _artworkOwner;
+  int get artworkRevision => _artworkRevision;
+  Timer? _cloudTimer;
+  bool _cloudDirty = false;
+  bool _achievementDirty = false;
+  Timer? _retryTimer;
+  int _retrySeconds = 30;
+  bool _remoteStarted = false;
+
+  static const _claimedKey = 'achievement_claimed_rewards_v1';
+  static const _remoteClaimedKey = 'achievement_remote_claimed_rewards_v1';
+  Future<AchievementRewards>? _rewards;
+
+  Future<AchievementRewards> get rewards => _rewards ??= _readRewards();
+
+  Future<AchievementRewards> _readRewards() async {
+    final progress = await readLocalProgress();
+    return _wallet(progress);
+  }
+
+  static const _shopKey = 'achievement_purchases_v1';
+  static const _reviewCreditKey = 'achievement_review_credit_v1';
+  static const _reviewCredit = 1000;
+  CloudProgressStore get _cloudStore => CloudProgressStore(_prefs!);
+  Map<String, dynamic> get _shop {
+    final purchases = jsonDecode(_prefs?.getString(_shopKey) ?? '{}') as Map<String, dynamic>;
+    for (final id in RewardShop.legacyEggs) {
+      final paid = purchases.remove(id);
+      if (paid is int) purchases['bunny'] = (purchases['bunny'] as int? ?? 0) + paid;
+    }
+    return purchases;
+  }
+  bool owns(String id) => RewardShop.starters.contains(id) || _shop.containsKey(id);
+  List<String> get ownedImages {
+    final purchased = _shop;
+    return RewardShop.images.where((id) => RewardShop.starters.contains(id) || purchased.containsKey(id)).toList();
+  }
+  String imageFor(String name, int index) {
+    final icons = ownedImages;
+    final saved = _prefs?.getString('avatar:$name');
+    final chosen = RewardShop.legacyEggs.contains(saved) ? 'bunny' : saved;
+    return RewardShop.image(chosen != null && icons.contains(chosen) ? chosen : icons[index % icons.length]);
+  }
+  Future<void> selectIcon(String player, String id) => _enqueue(() async {
+    await _ensureInitialized();
+    if (!owns(RewardShop.manual) || !ownedImages.contains(id)) return;
+    try {
+      await _cloudStore.selectAvatar(player, id);
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
+    }
+  });
+  AchievementRewards _wallet(AchievementSyncUpdate progress) {
+    final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
+    final shop = _shop;
+    final spent = shop.values.whereType<int>().fold(0, (a,b) => a+b);
+    final hours = _cloudStore.playMilliseconds ~/ Duration.millisecondsPerHour;
+    final remoteClaims = _prefs!.getStringList(_remoteClaimedKey)?.toSet() ?? <String>{};
+    progress.unlock.addAll(claimed.difference(remoteClaims));
+    final reviewPoints = _prefs!.getBool(_reviewCreditKey) == true ? _reviewCredit : 0;
+    final result = AchievementRewards(progress, claimed, adjustment: hours * 10 + reviewPoints - spent);
+    if (result.points >= 1000 || shop['richUnlocked'] == true) progress.unlock.add(AchievementKeys.filthyRich);
+    return result;
+  }
+
+  Future<void> creditReviewPoints() async {
+    var credited = false;
+    await _enqueue(() async {
+      await _ensureInitialized();
+      if (_prefs!.getBool(_reviewCreditKey) == true) return;
+      try {
+        if (!await _prefs!.setBool(_reviewCreditKey, true)) throw StateError('Could not save review credit');
+      } catch (_) {
+        await _prefs!.reload();
+        rethrow;
+      }
+      credited = true;
+    });
+    // The local wallet has already refreshed. Native achievement synchronization must not block the bonus or purchases.
+    if (credited) recoverOnReconnect();
+  }
+
+  Future<void> recordPlayTime(Duration elapsed) => _enqueue(() async {
+    await _ensureInitialized();
+    if (elapsed.inMilliseconds <= 0) return;
+    final previous = _cloudStore.playMilliseconds;
+    final updated = previous + elapsed.inMilliseconds;
+    try {
+      await _cloudStore.addPlayTime(elapsed.inMilliseconds);
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
+    }
+    final hoursEarned = updated ~/ Duration.millisecondsPerHour - previous ~/ Duration.millisecondsPerHour;
+    if (hoursEarned > 0) {
+      refreshRewards();
+      final wallet = _wallet(AchievementSyncUpdate());
+      if (wallet.points >= 1000 && wallet.points - hoursEarned * 10 < 1000) {
+        await _syncRemote(AchievementSyncUpdate(unlock: {AchievementKeys.filthyRich}));
+      }
+    }
+  }, refresh: false);
+
+  static const _selectionKey = 'reward_shop_selection_v1';
+
+  Future<ShopSelection> _selectionAt(DateTime now) async {
+    await _ensureInitialized();
+    final saved = _prefs!.getString(_selectionKey);
+    debugPrint('[WCShopTimer] selectionAt now=${now.toIso8601String()} saved=${saved != null}');
+    final previous = saved == null ? null : ShopSelection.fromJson(jsonDecode(saved) as Map<String, dynamic>);
+    final owned = _shop.keys.toSet();
+    final selection = previous?.at(now, owned) ?? ShopSelection.draw(now, owned);
+    debugPrint('[WCShopTimer] selection previousStart=${previous?.startsAt.toIso8601String()} start=${selection.startsAt.toIso8601String()} expires=${selection.expiresAt.toIso8601String()} changed=${!identical(selection, previous)}');
+    if (!identical(selection, previous)) {
+      if (!await _prefs!.setString(_selectionKey, jsonEncode(selection.toJson()))) throw StateError('Could not save shop selection');
+    }
+    return selection;
+  }
+
+  Future<ShopSelection> shopSelection() {
+    final wait = Stopwatch()..start();
+    debugPrint('[WCShopTimer] shopSelection queued');
+    final next = _mutationQueue.then((_) {
+      debugPrint('[WCShopTimer] shopSelection dequeued waitMs=${wait.elapsedMilliseconds}');
+      return _selectionAt(DateTime.now());
+    });
+    _mutationQueue = next.then<void>((_) {}, onError: (Object _) {});
+    return next;
+  }
+
+  Future<void> purchase(String id) => _enqueue(() async {
+    await _ensureInitialized();
+    if (owns(id)) return;
+    if (RewardShop.mechanics.containsKey(id)) {
+      if (!RewardShop.purchasableMechanics.contains(id)) return;
+    } else {
+      final selection = await _selectionAt(DateTime.now());
+      if (!selection.imageSlots(owns).contains(id)) return;
+    }
+    final wallet = _wallet(AchievementSyncUpdate());
+    final price = RewardShop.price(id);
+    if (wallet.points < price) return;
+    final next = _shop;
+    next[id] = price;
+    if (wallet.points >= 1000) next['richUnlocked'] = true;
+    try {
+      if (!await _prefs!.setString(_shopKey, jsonEncode(next))) throw StateError('Could not save purchase');
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
+    }
+  });
+
+  void refreshRewards() {
+    _rewards = null;
+    notifyListeners();
+  }
+
+  Future<void> claim(AchievementEntry item) => _enqueue(() async {
+    await _ensureInitialized();
+    final claimed = _prefs!.getStringList(_claimedKey)?.toSet() ?? <String>{};
+    if (claimed.contains(item.key) || !achievementEntries.contains(item)) return;
+    final local = await _collectLocalProgress();
+    final before = _wallet(_remoteProgress.combinedWith(local));
+    if (!before.canClaim(item)) return;
+    final locallyComplete = item.isComplete(_wallet(local).progress);
+    claimed.add(item.key);
+    try {
+      if (!locallyComplete) {
+        final remoteClaims = _prefs!.getStringList(_remoteClaimedKey)?.toSet() ?? <String>{};
+        if (remoteClaims.add(item.key) && !await _prefs!.setStringList(_remoteClaimedKey, remoteClaims.toList())) {
+          throw StateError('Could not save remote reward origin');
+        }
+      }
+      if (!await _prefs!.setStringList(_claimedKey, claimed.toList())) throw StateError('Could not save achievement reward');
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
+    }
+    if ((item.key == AchievementKeys.filthyRich && locallyComplete) || (before.points < 1000 && before.points + item.reward >= 1000)) {
+      await _syncRemote(AchievementSyncUpdate(unlock: {AchievementKeys.filthyRich}));
+    }
+  });
+
+  Future<void> initialize() async {
+    await _ensureInitialized();
+    if (AchievementBackend.startsRemoteSync && !_remoteStarted) {
+      _remoteStarted = true;
+      AchievementBackend.registerAuthenticationListener(() {
+        if (_syncInFlight != null) _syncAgain = true;
+        recoverOnReconnect();
+      });
+      recoverOnReconnect();
+      unawaited(Future<void>.delayed(const Duration(seconds: 5), () {
+        if (!_sessionReady && _syncInFlight == null) recoverOnReconnect();
+      }));
+    }
+  }
+
+  Future<void> recordPromptDiscovered({
+    required String poolKey,
+    required int index,
+    required int length
+  }) {
+    return _enqueue(() async {
+      if (length <= 0 || index < 0 || index >= length) return;
+      await _ensureInitialized();
+
+      final discovered = await _readDiscovered(poolKey, length);
+      if (!discovered.add(index)) return;
+
+      await AchievementBackend.writePool(_prefs!, '$discoveredPrefix$poolKey', jsonEncode(discovered.toList()..sort()));
+
+      if (!usesWebGameLayout) {
+        await _syncRemote(AchievementRules.forPromptPool(poolKey: poolKey, discovered: discovered.length, total: length));
+      }
+    });
+  }
+
+  Future<bool> _legacyExplorerUnlocked() => legacyExplorerUnlocked(_prefs!);
+
+  Future<AchievementSyncUpdate> _explorerProgress() => explorerProgress(_prefs!);
+
+  static const easterEggIds = achievementEasterEggIds;
+
+  Future<void> recordHalloweenJoker(String deck, int number) async {
+    final id = '$deck:$number';
+    if (!AppEventPalette.isHalloween || !achievementJokerIds.contains(id)) return;
+    await _recordSeasonalItem(jokersKey, id);
+  }
+
+  Future<bool> hasEasterEgg(String id) async {
+    await _ensureInitialized();
+    if (await AchievementBackend.hasWidgetEgg(id)) return true;
+    return (_prefs!.getStringList(eggsKey) ?? const <String>[]).contains(id);
+  }
+
+  Future<void> recordEasterEgg(String id) async {
+    if (!AppEventThemeController.instance.canCollectEasterEgg(id) || !easterEggIds.contains(id)) {
+      return;
+    }
+    await _recordSeasonalItem(eggsKey, id);
+    await AchievementBackend.recordWidgetEgg(id);
+  }
+
+  Future<void> recordChristmasTeamSwitch() async {
+    if (!AppEventPalette.isChristmas) return;
+    await _recordBooleanAchievement(storageKey: christmasSwitchKey, achievementKey: AchievementKeys.christmasListSwitch);
+  }
+
+  Future<void> _recordSeasonalItem(String storageKey, String id) => _enqueue(() async {
+    await _ensureInitialized();
+    final ids = _prefs!.getStringList(storageKey)?.toSet() ?? <String>{};
+    if (!ids.add(id)) return;
+    await _prefs!.setStringList(storageKey, ids.toList()..sort());
+    if (!usesWebGameLayout) await _syncRemote(_seasonalProgress());
+  });
+
+  AchievementSyncUpdate _seasonalProgress() => seasonalProgress(_prefs!);
+
+  Future<void> recordGalleryMinigame(String game) => _enqueue(() async {
+    await _ensureInitialized();
+    const key = 'achievement_gallery_games_v1';
+    final games = _prefs!.getStringList(key)?.toSet() ?? <String>{};
+    if (games.add(game)) {
+      await _prefs!.setStringList(key, games.toList());
+      await _syncRemote(_crossModeProgress());
+    }
+  });
+
+  Future<void> recordImpostorWins(Map<String, String> winners) => _enqueue(() async {
+    await _ensureInitialized();
+    const key = 'achievement_impostor_role_wins_v1';
+    final wins = _prefs!.getStringList(key)?.toSet() ?? <String>{};
+    for (final entry in winners.entries) {
+      wins.add(jsonEncode([entry.key.trim().toLowerCase(), entry.value]));
+    }
+    await _prefs!.setStringList(key, wins.toList());
+    await _syncRemote(_crossModeProgress());
+  });
+
+  AchievementSyncUpdate _crossModeProgress() {
+    final roles = <String, Set<String>>{};
+    for (final record in _prefs!.getStringList('achievement_impostor_role_wins_v1') ?? const <String>[]) {
+      final pair = (jsonDecode(record) as List).cast<String>();
+      (roles[pair.first] ??= <String>{}).add(pair.last);
+    }
+    final games = _prefs!.getStringList('achievement_gallery_games_v1') ?? const <String>[];
+    return AchievementSyncUpdate(steps: {
+      if (games.isNotEmpty) AchievementKeys.minigameExplorer: games.toSet().length,
+      if (roles.isNotEmpty) AchievementKeys.impostorRoleMaster: roles.values.map((won) => won.length).reduce((a, b) => a > b ? a : b)
+    });
+  }
+
+  Future<void> recordGenericModePlayed(GenericAchievementMode mode) {
+    return _enqueue(() async {
+      await _ensureInitialized();
+      final prefs = _prefs!;
+      await _legacyExplorerUnlocked();
+      final played = prefs.getStringList(playedModesKey)?.toSet() ?? <String>{};
+      final changed = played.add(mode.storageKey);
+
+      if (changed) {
+        await prefs.setStringList(playedModesKey, played.toList()..sort());
+      }
+
+      if (!usesWebGameLayout) await _syncRemote(await _explorerProgress());
+    });
+  }
+
+  Future<void> recordWomboComboStarted() => _enqueue(() async {
+    await _ensureInitialized();
+    if (!usesWebGameLayout && _prefs!.getBool(womboStartedKey) == true) return;
+    await _prefs!.setBool(womboStartedKey, true);
+    if (!usesWebGameLayout) await _syncRemote(await _explorerProgress());
+  });
+
+  Future<void> recordWomboComboFinished() {
+    return _recordBooleanAchievement(storageKey: womboFinishedKey, achievementKey: AchievementKeys.womboComboChampion);
+  }
+
+  Future<void> recordRoulettePlayed({required bool wonOnZero}) {
+    return _enqueue(() async {
+      await _ensureInitialized();
+      final prefs = _prefs!;
+      final update = AchievementSyncUpdate();
+
+      if (usesWebGameLayout || prefs.getBool(roulettePlayedKey) != true) {
+        await prefs.setBool(roulettePlayedKey, true);
+      }
+      update.unlock.add(AchievementKeys.roulettePlaceYourBets);
+
+      if (wonOnZero) {
+        if (usesWebGameLayout || prefs.getBool(rouletteZeroWinKey) != true) {
+          await prefs.setBool(rouletteZeroWinKey, true);
+        }
+        update.unlock.add(AchievementKeys.rouletteMasterOfGambling);
+      }
+
+      if (!usesWebGameLayout) {
+        update.merge(await _explorerProgress());
+        await _syncRemote(update);
+      }
+    });
+  }
+
+  Future<void> recordHorseRaceStarted() {
+    return _recordBooleanAchievement(storageKey: horseRacePlayedKey, achievementKey: AchievementKeys.horseRacePlayed);
+  }
+
+  Future<void> recordHorseRaceWon(String suit) {
+    return _enqueue(() async {
+      await _ensureInitialized();
+      final normalizedSuit = suit.trim().toLowerCase();
+      if (!const <String>{'oros', 'copas', 'espadas', 'bastos'}.contains(normalizedSuit)) {
+        return;
+      }
+
+      final prefs = _prefs!;
+      final suits = prefs.getStringList(horseSuitsKey)?.toSet() ?? <String>{};
+      final changed = suits.add(normalizedSuit);
+      if (changed) {
+        await prefs.setStringList(horseSuitsKey, suits.toList()..sort());
+      }
+
+      await prefs.setBool(horseRacePlayedKey, true);
+      if (usesWebGameLayout) return;
+      final update = await _explorerProgress();
+      update.unlock.add(AchievementKeys.horseRacePlayed);
+      if (suits.length == 4) {
+        update.unlock.add(AchievementKeys.horseRaceFourSuits);
+      }
+
+      await _syncRemote(update);
+    });
+  }
+
+  Future<void> syncAll() {
+    if (!AchievementBackend.startsRemoteSync) return Future<void>.value();
+    if (_syncInFlight != null) return _syncInFlight!;
+    _retryTimer?.cancel();
+    _retryTimer = null;
+    return _syncInFlight = _remoteQueue.run(_runSync).whenComplete(() {
+      _syncInFlight = null;
+      if (_syncAgain) {
+        _syncAgain = false;
+        recoverOnReconnect();
+      }
+    });
+  }
+
+  Future<String?> _session({bool interactive = false}) async {
+    await _ensureInitialized();
+    final session = await AchievementBackend.session(interactive: interactive);
+    _sessionReady = false;
+    if (session == null) return null;
+    final owner = session.playerId;
+    if (owner == null || !_cloudStore.acceptsOwner(owner)) {
+      _remoteProgress.apply(const RemoteAchievementSnapshot(playerId: null));
+      _artworkOwner = null;
+      refreshRewards();
+      return null;
+    }
+    _remoteProgress.restrictTo(owner);
+    if (_artworkOwner != owner) {
+      _artworkOwner = null;
+      refreshRewards();
+    }
+    _sessionReady = true;
+    return owner;
+  }
+
+  Future<void> _runSync() async {
+    final owner = await _session();
+    if (owner == null) return;
+    ({String name, String data, String? previous})? save;
+    try {
+      save = await _restoreCloud(owner);
+    } catch (error) {
+      debugPrint('[WCProgress] cloud restore failed: $error');
+    }
+    final remote = await AchievementBackend.loadRemoteProgress();
+    if (remote != null && remote.playerId != owner) {
+      _sessionReady = false;
+      _artworkOwner = null;
+      _remoteProgress.apply(const RemoteAchievementSnapshot(playerId: null));
+      refreshRewards();
+      return;
+    }
+    final local = _mutationQueue.then((_) async {
+      if (!_cloudStore.acceptsOwner(owner)) return null;
+      if (remote?.progress != null) await _cloudStore.bindOwner(owner);
+      final progress = _wallet(await _collectLocalProgress()).progress;
+      _achievementDirty = false;
+      _remoteProgress.apply(remote);
+      return progress;
+    });
+    _mutationQueue = local.then<void>((_) {}, onError: (Object _) {});
+    final progress = await local;
+    if (progress == null) return;
+    if (remote?.progress != null) {
+      _artworkOwner = owner;
+      _artworkRevision++;
+    } else {
+      _sessionReady = false;
+    }
+    refreshRewards();
+    var retry = false;
+    if (remote != null && remote.progress != null && !remote.stale) {
+      if (!await AchievementBackend.sync(pendingAchievementUpdate(progress, remote.progress!), owner: owner)) {
+        _achievementDirty = true;
+        retry = true;
+      }
+    } else {
+      _achievementDirty = true;
+      retry = true;
+    }
+    if (save != null && save.data != save.previous) {
+      final saved = await AchievementBackend.saveCloudProgress(owner: owner, name: save.name, data: save.data, previous: save.previous);
+      if (!saved) {
+        _cloudDirty = true;
+        retry = true;
+      }
+    }
+    if (retry) {
+      _retryTimer ??= Timer(Duration(seconds: _retrySeconds), () {
+        _retryTimer = null;
+        if (_syncInFlight != null) _syncAgain = true;
+        recoverOnReconnect();
+      });
+      _retrySeconds = (_retrySeconds * 2).clamp(30, 300).toInt();
+    } else {
+      _retrySeconds = 30;
+    }
+  }
+
+  void _scheduleCloudSave() {
+    if (!AchievementBackend.startsRemoteSync) return;
+    _cloudDirty = true;
+    _achievementDirty = true;
+    _cloudTimer ??= Timer(const Duration(seconds: 30), () {
+      _cloudTimer = null;
+      if (!_cloudDirty && !_achievementDirty) return;
+      if (_syncInFlight != null) _syncAgain = true;
+      recoverOnReconnect();
+    });
+  }
+
+  Future<({String name, String data, String? previous})?> _restoreCloud(String owner) async {
+    final snapshot = await AchievementBackend.loadCloudSaves();
+    if (snapshot == null || snapshot.owner != owner || !_cloudStore.acceptsOwner(owner)) return null;
+    var incoming = CloudProgress();
+    for (final file in snapshot.files) {
+      final decoded = CloudProgress.decode(file.data, owner);
+      if (decoded != null) incoming = incoming.merge(decoded);
+    }
+    final restored = _mutationQueue.then((_) async {
+      if (!_cloudStore.acceptsOwner(owner)) return null;
+      await _cloudStore.bindOwner(owner);
+      _remoteProgress.restrictTo(owner);
+      await _collectLocalProgress();
+      final merged = await _cloudStore.restore(incoming);
+      var name = await _cloudStore.slot();
+      var existing = snapshot.files.where((file) => file.name == name).toList();
+      if (existing.length > 1 || (existing.length == 1 && CloudProgress.decode(existing.single.data, owner) == null)) {
+        name = await _cloudStore.slot(rotate: true);
+        existing = [];
+      }
+      _cloudDirty = false;
+      return (name: name, data: merged.encode(owner), previous: existing.singleOrNull?.data);
+    });
+    _mutationQueue = restored.then<void>((_) {}, onError: (Object _) {});
+    final save = await restored;
+    if (save != null) refreshRewards();
+    return save;
+  }
+
+  Future<AchievementSyncUpdate> readLocalProgress() {
+    final next = _mutationQueue.then((_) async => _remoteProgress.combinedWith(await _collectLocalProgress()));
+    _mutationQueue = next.then<void>((_) {}, onError: (Object _) {});
+    return next;
+  }
+
+  Future<AchievementSyncUpdate> _collectLocalProgress() async {
+    await _ensureInitialized();
+    final update = _crossModeProgress();
+    if (!GameData.isLoaded && usesWebGameLayout) await GameData.ensureLoaded();
+
+    await AchievementBackend.mergeWidgetEggs(_prefs!);
+    final lengths = GameData.isLoaded ? _poolLengths() : const <String, int>{};
+    for (final entry in lengths.entries) {
+      final discovered = await _readDiscovered(entry.key, entry.value);
+      update.merge(AchievementRules.forPromptPool(
+        poolKey: entry.key,
+        discovered: discovered.length,
+        total: entry.value
+      ));
+    }
+
+    final prefs = _prefs!;
+    update.merge(await _explorerProgress());
+
+    if (prefs.getBool(womboFinishedKey) == true) {
+      update.unlock.add(AchievementKeys.womboComboChampion);
+    }
+    if (prefs.getBool(roulettePlayedKey) == true) {
+      update.unlock.add(AchievementKeys.roulettePlaceYourBets);
+    }
+    if (prefs.getBool(rouletteZeroWinKey) == true) {
+      update.unlock.add(AchievementKeys.rouletteMasterOfGambling);
+    }
+    if (prefs.getBool(horseRacePlayedKey) == true) {
+      update.unlock.add(AchievementKeys.horseRacePlayed);
+    }
+
+    final horseSuits = prefs.getStringList(horseSuitsKey)?.toSet() ?? <String>{};
+    if (horseSuits.length == 4) {
+      update.unlock.add(AchievementKeys.horseRaceFourSuits);
+    }
+    update.merge(_seasonalProgress());
+    return update;
+  }
+
+  Future<bool> isAuthenticated() => _remoteQueue.run(() async => await _session() != null);
+
+  Future<bool> signIn() async {
+    final authenticated = await _remoteQueue.run(() async => await _session(interactive: true) != null);
+    if (authenticated) recoverOnReconnect();
+    return authenticated;
+  }
+
+  Future<bool> tryOpenGooglePlayAchievements() async {
+    if (!AchievementBackend.startsRemoteSync) return false;
+    final opened = await _remoteQueue.run(() async {
+      final owner = await _session(interactive: true);
+      return owner != null && await AchievementBackend.showAchievements(owner: owner);
+    });
+    if (opened) recoverOnReconnect();
+    return opened;
+  }
+
+  Future<bool> showAchievements() => tryOpenGooglePlayAchievements();
+
+  Future<Uint8List?> loadAchievementArtwork(String key, bool unlocked, {bool Function()? active}) async {
+    final owner = _artworkOwner;
+    if (!unlocked || owner == null || !_sessionReady) return null;
+    return _remoteQueue.run(() async {
+      if (!_sessionReady || _artworkOwner != owner || active?.call() == false) return null;
+      return AchievementBackend.loadAchievementImage(key, true, owner: owner);
+    }, priority: false);
+  }
+
+  void recoverOnReconnect() {
+    if (AchievementBackend.startsRemoteSync) {
+      unawaited(syncAll().catchError((Object error) => debugPrint('Achievement synchronization failed: $error')));
+    }
+  }
+
+  Future<void> _recordBooleanAchievement({
+    required String storageKey,
+    required String achievementKey
+  }) {
+    return _enqueue(() async {
+      await _ensureInitialized();
+      final prefs = _prefs!;
+      if (usesWebGameLayout || prefs.getBool(storageKey) != true) {
+        await prefs.setBool(storageKey, true);
+      }
+
+      if (usesWebGameLayout) return;
+      final update = await _explorerProgress();
+      update.unlock.add(achievementKey);
+      await _syncRemote(update);
+    });
+  }
+
+  Future<Set<int>> _readDiscovered(String poolKey, int length) async {
+    final raw = await AchievementBackend.readPool(_prefs!, '$discoveredPrefix$poolKey');
+    if (raw != null && (usesWebGameLayout || raw.isNotEmpty)) {
+      return _decodeIndexSet(raw, length);
+    }
+
+    final remainingRaw = await AchievementBackend.readPool(_prefs!, '$remainingPrefix$poolKey');
+    if (remainingRaw == null || (!usesWebGameLayout && remainingRaw.isEmpty)) return <int>{};
+
+    final remaining = _decodeIndexSet(remainingRaw, length);
+    final discovered = <int>{
+      for (var index = 0; index < length; index++)
+        if (!remaining.contains(index)) index
+    };
+
+    if (usesWebGameLayout || discovered.isNotEmpty) {
+      await AchievementBackend.writePool(_prefs!, '$discoveredPrefix$poolKey', jsonEncode(discovered.toList()..sort()));
+    }
+
+    return discovered;
+  }
+
+  Set<int> _decodeIndexSet(String raw, int length) => decodeAchievementIndexSet(raw, length);
+
+  Map<String, int> _poolLengths() => achievementPoolLengths();
+
+  Future<void> _syncRemote(AchievementSyncUpdate update) async {
+    if (!update.isEmpty) _scheduleCloudSave();
+  }
+
+  Future<void> _ensureInitialized() async {
+    if (_initialized) return;
+    _prefs = await SharedPreferences.getInstance();
+    if (_prefs!.containsKey('reward_linked_players')) await _prefs!.remove('reward_linked_players');
+    try {
+      await _cloudStore.recoverPendingRestore();
+    } catch (error) {
+      debugPrint('Cloud restore pending retry: $error');
+    }
+    _initialized = true;
+  }
+
+  Future<void> _enqueue(Future<void> Function() operation, {bool refresh = true}) {
+    final pending = _mutationQueue.then((_) => operation()).whenComplete(() {
+      _scheduleCloudSave();
+    });
+    final next = refresh ? pending.whenComplete(refreshRewards) : pending;
+    _mutationQueue = next.catchError((Object _) {});
+    return next;
+  }
+}
