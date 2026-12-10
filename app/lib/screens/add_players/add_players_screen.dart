@@ -235,6 +235,18 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
     _startGameWithTransition(WomboComboScreen(players: List<String>.of(players), withAlcohol: choice));
   }
 
+  Future<void> _chooseRoulette(List<String> players) async {
+    if (_choosingBoard || _startingGame) return;
+    _choosingBoard = true;
+    try {
+      final choice = await showRouletteModeOverlay(context);
+      if (!mounted || choice == null) return;
+      _startGameWithTransition(RuletaScreen(players: List<String>.of(players), mode: choice));
+    } finally {
+      _choosingBoard = false;
+    }
+  }
+
   void startGame(String gameType, PlayersProvider playersProvider) {
     if (!_consentManager.gameInteractionAllowed) return;
 
@@ -257,7 +269,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
         _startGameWithTransition(SimplePromptScreen(game: SimplePromptGame.verdadReto, players: players));
       break;
       case 'ruleta':
-        _startGameWithTransition(RuletaScreen(players: players));
+        unawaited(_chooseRoulette(players));
       break;
       case 'terribles-decisiones':
         _startGameWithTransition(const SimplePromptScreen(game: SimplePromptGame.terriblesDecisiones));

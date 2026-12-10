@@ -1,5 +1,9 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 import '../../l10n/app_localizations.dart';
+
+enum RouletteMode { shots, diamonds, forFun }
 
 class Apuesta {
   String tipo;
@@ -9,7 +13,9 @@ class Apuesta {
 }
 
 class RuletaLogic {
-  List<String> players;
+  final List<String> players;
+  final RouletteMode mode;
+  bool get usesPoints => mode != RouletteMode.shots;
   int currentPlayerIndex = 0;
   Map<String, List<Apuesta>> apuestas = {};
   final List<Apuesta> _apuestasSinJugadores = [];
@@ -34,13 +40,32 @@ class RuletaLogic {
     '24': 35, '25': 35, '26': 35, '27': 35, '28': 35, '29': 35, '30': 35, '32': 35, '33': 35, '34': 35, '35': 35, '36': 35
   };
 
-  final Map<String, int> valoresFichas = {'1': 1, '2': 2, '3': 3, 'hidalgo': 1};
+  Map<String, int> get valoresFichas => usesPoints
+      ? const {'1': 1, '5': 5, '25': 25, '100': 100}
+      : const {'1': 1, '2': 2, '3': 3, 'hidalgo': 1};
 
-  RuletaLogic(this.players) {
-    for (var player in players) {
+  RuletaLogic(List<String> players, {this.mode = RouletteMode.shots})
+      : players = mode == RouletteMode.diamonds ? const <String>[] : players {
+    for (final player in this.players) {
       apuestas[player] = [];
     }
   }
+
+  Iterable<Apuesta> get allBets => hasPlayers
+      ? apuestas.values.expand((bets) => bets) : _apuestasSinJugadores;
+
+  int get totalStake => allBets.fold(0, (total, bet) => total + valoresFichas[bet.ficha]!);
+
+  int payoutMultiplier(String type) {
+    final number = int.tryParse(type);
+    if (number != null && number >= 0 && number <= 36) return 35;
+    return multiplicadoresApuestas[type] ?? 1;
+  }
+
+  int netForResult(int number, String color) => allBets.fold(0, (total, bet) {
+    final value = valoresFichas[bet.ficha]!;
+    return total + (apuestaGana(bet.tipo, number, color) ? value * payoutMultiplier(bet.tipo) : -value);
+  });
 
   bool get hasPlayers => players.length >= 2;
   String get currentPlayer => hasPlayers ? players[currentPlayerIndex] : '';
@@ -82,7 +107,7 @@ class RuletaLogic {
   }
 
   void seleccionarFicha(String tipoFicha) {
-    fichaSeleccionada = tipoFicha;
+    if (valoresFichas.containsKey(tipoFicha)) fichaSeleccionada = tipoFicha;
   }
 
   void agregarApuesta(String tipoApuesta) {
@@ -130,7 +155,7 @@ class RuletaLogic {
   }
 
   Map<String, dynamic> girarRuleta() {
-    final numeroGanador = DateTime.now().millisecond % 37;
+    final numeroGanador = Random.secure().nextInt(37);
     final colorGanador = coloresRuleta[numeroGanador]!;
 
     return {'numero': numeroGanador, 'color': colorGanador};
@@ -218,6 +243,7 @@ class RuletaLogic {
     Map<String, dynamic> calcularResultado(String player, List<Apuesta> apuestasPlayer) {
       int tragosTotales = 0;
       int hidalgosTotales = 0;
+      int puntosTotales = 0;
       final detalles = <String>[];
 
       for (final apuesta in apuestasPlayer) {
@@ -228,8 +254,19 @@ class RuletaLogic {
         final valorFicha = valoresFichas[fichaTipo]!;
         final esHidalgo = fichaTipo == 'hidalgo';
 
+        if (usesPoints) {
+          final multiplicador = payoutMultiplier(tipo);
+          final importe = gano ? valorFicha * multiplicador : valorFicha;
+          final unidades = '$importe ${l10n.versusText('precisionPoints')}';
+          puntosTotales += gano ? importe : -importe;
+          detalles.add(gano
+              ? l10n.betWinDetail(getTextoApuesta(tipo, l10n), unidades, valorFicha, multiplicador)
+              : l10n.betLossDetail(getTextoApuesta(tipo, l10n), unidades));
+          continue;
+        }
+
         if (gano) {
-          final multiplicador = multiplicadoresApuestas[tipo] ?? 1;
+          final multiplicador = payoutMultiplier(tipo);
           final ganancia = valorFicha * multiplicador;
 
           if (esHidalgo) {
@@ -258,6 +295,10 @@ class RuletaLogic {
       }
 
       final partesResultado = <String>[];
+      if (usesPoints && puntosTotales != 0) {
+        final signed = puntosTotales > 0 ? '+$puntosTotales' : '$puntosTotales';
+        partesResultado.add('$signed ${l10n.versusText('precisionPoints')}');
+      }
 
       if (tragosTotales > 0) {
         partesResultado.add(l10n.winsSipsToDistribute(tragosTotales));
@@ -276,10 +317,15 @@ class RuletaLogic {
         'detalle': detalles.join('\n'),
         'resultado': partesResultado.isEmpty ? l10n.noChanges : partesResultado.join(' · '),
         'tragos': tragosTotales,
-        'hidalgos': hidalgosTotales
+        'hidalgos': hidalgosTotales,
+        'puntos': puntosTotales
       };
     }
 
+    if (mode == RouletteMode.diamonds) {
+      resultados.add(calcularResultado('', _apuestasSinJugadores));
+      return resultados;
+    }
     if (!hasPlayers) {
       for (final apuesta in _apuestasSinJugadores) {
         resultados.add(calcularResultado('', [apuesta]));

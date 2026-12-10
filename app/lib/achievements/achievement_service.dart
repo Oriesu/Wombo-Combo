@@ -94,9 +94,41 @@ class AchievementService extends ChangeNotifier {
     final remoteClaims = _prefs!.getStringList(_remoteClaimedKey)?.toSet() ?? <String>{};
     progress.unlock.addAll(claimed.difference(remoteClaims));
     final reviewPoints = _prefs!.getBool(_reviewCreditKey) == true ? _reviewCredit : 0;
-    final result = AchievementRewards(progress, claimed, adjustment: hours * 10 + reviewPoints - spent);
+    final roulettePoints = rouletteLedgerAdjustment(_prefs!.getStringList(cloudRouletteLedgerKey) ?? const <String>[]);
+    final result = AchievementRewards(progress, claimed, adjustment: hours * 10 + reviewPoints - spent + roulettePoints);
     if (result.points >= 1000 || shop['richUnlocked'] == true) progress.unlock.add(AchievementKeys.filthyRich);
     return result;
+  }
+
+  /// Validates the full stake and commits one signed wallet adjustment per round.
+  /// Serialized with purchases, claims, play-time credits and cloud restores.
+  Future<bool> settleRouletteRound({required String roundId, required int stake, required int net}) async {
+    if (!RegExp(r'^[a-f0-9]{32}$').hasMatch(roundId) || stake <= 0 || net < -stake || net > stake * 35) {
+      throw ArgumentError('Invalid roulette settlement');
+    }
+    var accepted = false;
+    await _enqueue(() async {
+      await _ensureInitialized();
+      final ledger = _prefs!.getStringList(cloudRouletteLedgerKey)?.toSet() ?? <String>{};
+      final entry = '$roundId:$net';
+      if (ledger.any((item) => item.startsWith('$roundId:'))) {
+        accepted = ledger.contains(entry);
+        return;
+      }
+      final balance = _wallet(AchievementSyncUpdate()).points;
+      if (balance < stake) return;
+      ledger.add(entry);
+      try {
+        if (!await _prefs!.setStringList(cloudRouletteLedgerKey, ledger.toList()..sort())) {
+          throw StateError('Could not save roulette settlement');
+        }
+      } catch (_) {
+        await _prefs!.reload();
+        rethrow;
+      }
+      accepted = true;
+    });
+    return accepted;
   }
 
   Future<void> creditReviewPoints() async {

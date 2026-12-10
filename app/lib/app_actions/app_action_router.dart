@@ -41,7 +41,7 @@ abstract final class AppActionFeatures {
     } else if (feature == oneTwoThree) {
       screen = SimplePromptScreen(game: SimplePromptGame.oneTwoThree, players: players);
     } else if (feature == drinkRoulette) {
-      screen = RuletaScreen(players: players);
+      screen = RouletteModeEntry(players: players);
     } else if (feature == horseRace) {
       screen = CaballosScreen(players: players);
     } else if (feature == teams) {

@@ -15,15 +15,29 @@ const cloudDeviceKey = 'achievement_cloud_device_v1';
 const cloudOwnerKey = 'achievement_cloud_owner_v1';
 const cloudSlotKey = 'achievement_cloud_slot_v1';
 const cloudSavePrefix = 'wc-progress-v1-';
+const cloudRouletteLedgerKey = 'achievement_roulette_ledger_v1';
 
 const cloudListKeys = <String>{
   playedModesKey, jokersKey, eggsKey, horseSuitsKey, cloudClaimedKey, cloudRemoteClaimedKey,
-  'achievement_gallery_games_v1', 'achievement_impostor_role_wins_v1'
+  'achievement_gallery_games_v1', 'achievement_impostor_role_wins_v1', cloudRouletteLedgerKey
 };
 const cloudFlagKeys = <String>{
   legacyExplorerKey, explorerMigrationKey, womboStartedKey, womboFinishedKey, roulettePlayedKey,
   rouletteZeroWinKey, horseRacePlayedKey, christmasSwitchKey, 'achievement_review_credit_v1'
 };
+
+/// Round IDs are immutable; cloud list union makes repeated restores idempotent.
+int rouletteLedgerAdjustment(Iterable<String> entries) {
+  final rounds = <String, int>{};
+  for (final entry in entries.toList()..sort()) {
+    final parts = entry.split(':');
+    if (parts.length != 2 || !RegExp(r'^[a-f0-9]{32}$').hasMatch(parts[0])) continue;
+    final delta = int.tryParse(parts[1]);
+    if (delta == null) continue;
+    rounds.putIfAbsent(parts[0], () => delta);
+  }
+  return rounds.values.fold(0, (sum, delta) => sum + delta);
+}
 
 String newCloudId() {
   final random = math.Random.secure();
