@@ -158,6 +158,20 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
     }
   }
 
+  Future<void> _authenticatePlatform() async {
+    if (_openingNative) return;
+    AppAudioController.instance.playTick();
+    setState(() => _openingNative = true);
+    try {
+      final authenticated = await AchievementService.instance.signIn();
+      if (mounted) setState(() => _nativeUnavailable = !authenticated);
+    } catch (_) {
+      if (mounted) setState(() => _nativeUnavailable = true);
+    } finally {
+      if (mounted) setState(() => _openingNative = false);
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final headerActionSize = LayoutMetrics.topBarControlSize(context);
@@ -215,10 +229,21 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
               if (_nativeUnavailable)
                 Padding(
                   padding: const EdgeInsets.fromLTRB(18, 0, 18, 10),
-                  child: Text(
-                    context.l10n.achievementsPlayUnavailable,
-                    style: TextStyle(color: AppEventPalette.onBlueText(const Color(0xFFFFD166)), fontSize: 13),
-                    textAlign: TextAlign.center
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text(
+                        context.l10n.achievementsPlayUnavailable,
+                        style: TextStyle(color: AppEventPalette.onBlueText(const Color(0xFFFFD166)), fontSize: 13),
+                        textAlign: TextAlign.center
+                      ),
+                      TextButton.icon(
+                        onPressed: _openingNative ? null : _authenticatePlatform,
+                        icon: const Icon(Icons.login),
+                        label: Text('${MaterialLocalizations.of(context).continueButtonLabel} · ${usesIosTarget ? 'Game Center' : 'Google Play Games'}'),
+                        style: TextButton.styleFrom(foregroundColor: AppEventPalette.onBlueText(const Color(0xFFFFD166)))
+                      )
+                    ]
                   )
                 ),
               Expanded(

@@ -70,11 +70,11 @@ abstract final class AchievementBackend {
     if (changed) await prefs.setStringList(eggsKey, eggs.toList()..sort());
   }
 
-  static Future<RemoteAchievementSnapshot?> session({bool interactive = false}) async {
+  static Future<RemoteAchievementSnapshot?> session({bool interactive = false, bool initial = false}) async {
     if (!startsRemoteSync) return null;
     try {
-      final result = await _channel.invokeMapMethod<String, Object?>('getSession', {'interactive': interactive})
-        .timeout(Duration(seconds: interactive ? 120 : 25));
+      final result = await _channel.invokeMapMethod<String, Object?>('getSession', {'interactive': interactive, 'initial': initial})
+        .timeout(Duration(seconds: interactive || initial ? 120 : 25));
       return result == null ? null : RemoteAchievementSnapshot.fromPlatform(result);
     } on TimeoutException {
       debugPrint('[WCProgress] session timed out');

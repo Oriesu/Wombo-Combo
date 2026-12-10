@@ -40,6 +40,7 @@ class AchievementService extends ChangeNotifier {
   Timer? _retryTimer;
   int _retrySeconds = 30;
   bool _remoteStarted = false;
+  bool _initialSessionCheck = false;
 
   static const _claimedKey = 'achievement_claimed_rewards_v1';
   static const _remoteClaimedKey = 'achievement_remote_claimed_rewards_v1';
@@ -221,6 +222,7 @@ class AchievementService extends ChangeNotifier {
     await _ensureInitialized();
     if (AchievementBackend.startsRemoteSync && !_remoteStarted) {
       _remoteStarted = true;
+      _initialSessionCheck = true;
       AchievementBackend.registerAuthenticationListener(() {
         if (_syncInFlight != null) _syncAgain = true;
         recoverOnReconnect();
@@ -424,9 +426,9 @@ class AchievementService extends ChangeNotifier {
     });
   }
 
-  Future<String?> _session({bool interactive = false}) async {
+  Future<String?> _session({bool interactive = false, bool initial = false}) async {
     await _ensureInitialized();
-    final session = await AchievementBackend.session(interactive: interactive);
+    final session = await AchievementBackend.session(interactive: interactive, initial: initial);
     _sessionReady = false;
     if (session == null) return null;
     final owner = session.playerId;
@@ -446,7 +448,9 @@ class AchievementService extends ChangeNotifier {
   }
 
   Future<void> _runSync() async {
-    final owner = await _session();
+    final initial = _initialSessionCheck;
+    _initialSessionCheck = false;
+    final owner = await _session(initial: initial);
     if (owner == null) return;
     ({String name, String data, String? previous})? save;
     try {
@@ -607,7 +611,7 @@ class AchievementService extends ChangeNotifier {
   Future<bool> tryOpenGooglePlayAchievements() async {
     if (!AchievementBackend.startsRemoteSync) return false;
     final opened = await _remoteQueue.run(() async {
-      final owner = await _session(interactive: true);
+      final owner = await _session();
       return owner != null && await AchievementBackend.showAchievements(owner: owner);
     });
     if (opened) recoverOnReconnect();

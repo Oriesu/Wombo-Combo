@@ -19,7 +19,7 @@ abstract final class AchievementBackend {
   static Future<bool> hasWidgetEgg(String id) async => false;
   static Future<void> recordWidgetEgg(String id) async {}
   static Future<void> mergeWidgetEggs(SharedPreferences prefs) async {}
-  static Future<RemoteAchievementSnapshot?> session({bool interactive = false}) async => null;
+  static Future<RemoteAchievementSnapshot?> session({bool interactive = false, bool initial = false}) async => null;
   static Future<bool> isAuthenticated() async => false;
   static Future<bool> signIn(Future<void> Function() syncLocalProgress) async => false;
   static Future<bool> showAchievements({String? owner}) async => false;

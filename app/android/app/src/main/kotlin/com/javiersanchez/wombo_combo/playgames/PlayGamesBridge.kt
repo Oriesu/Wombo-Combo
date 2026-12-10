@@ -11,6 +11,7 @@ import android.util.Log
 import com.google.android.gms.common.api.ApiException
 import com.google.android.gms.common.images.ImageManager
 import java.io.ByteArrayOutputStream
+import java.io.File
 import com.google.android.gms.games.PlayGames
 import com.google.android.gms.games.achievement.Achievement
 import com.google.android.gms.tasks.Task
@@ -31,6 +32,22 @@ class PlayGamesBridge(
     private val artwork = AchievementArtworkBridge(activity)
     private val sessionWaiters = mutableListOf<MethodChannel.Result>()
     private var sessionInteractive = false
+    private var sessionInitial = false
+    private val signInClient = PlayGames.getGamesSignInClient(activity)
+    private val playersClient = PlayGames.getPlayersClient(activity)
+    // Excluded from Android Auto Backup: a fresh installation starts a new policy.
+    private val initialSignInMarker = File(activity.noBackupFilesDir, "wc-play-games-sign-in-v1")
+    private var initialSignInHandled = initialSignInMarker.exists()
+
+    private fun markInitialSignInHandled(): Boolean {
+        initialSignInHandled = true
+        return try {
+            initialSignInMarker.exists() || initialSignInMarker.createNewFile()
+        } catch (error: Exception) {
+            Log.w("WCProgress", "cannot persist initial sign-in marker", error)
+            false
+        }
+    }
 
     init {
         channel.setMethodCallHandler { call, result ->
@@ -46,29 +63,15 @@ class PlayGamesBridge(
                     )
                 }
 
-                "isAuthenticated" -> {
-                    PlayGames.getGamesSignInClient(activity)
-                        .isAuthenticated
-                        .addOnCompleteListener { task ->
-                            result.success(
-                                task.isSuccessful &&
-                                    task.result?.isAuthenticated == true
-                            )
-                        }
-                }
+                "isAuthenticated" -> legacySession(false, result)
 
-                "signIn" -> {
-                    PlayGames.getGamesSignInClient(activity)
-                        .signIn()
-                        .addOnCompleteListener { task ->
-                            result.success(
-                                task.isSuccessful &&
-                                    task.result?.isAuthenticated == true
-                            )
-                        }
-                }
+                "signIn" -> legacySession(true, result)
 
-                "getSession" -> getSession(call.argument<Boolean>("interactive") == true, result)
+                "getSession" -> getSession(
+                    call.argument<Boolean>("interactive") == true,
+                    call.argument<Boolean>("initial") == true,
+                    result
+                )
 
                 "syncAchievements" -> syncAchievements(call.arguments, result)
 
@@ -87,14 +90,24 @@ class PlayGamesBridge(
         }
     }
 
-    private fun getSession(interactive: Boolean, result: MethodChannel.Result) {
+    private fun legacySession(interactive: Boolean, result: MethodChannel.Result) {
+        getSession(interactive, false, object : MethodChannel.Result {
+            override fun success(value: Any?) = result.success((value as? Map<*, *>)?.get("authenticated") == true)
+            override fun error(code: String, message: String?, details: Any?) = result.success(false)
+            override fun notImplemented() = result.notImplemented()
+        })
+    }
+
+    private fun getSession(interactive: Boolean, initial: Boolean, result: MethodChannel.Result) {
         sessionInteractive = sessionInteractive || interactive
+        sessionInitial = sessionInitial || initial
         sessionWaiters.add(result)
         if (sessionWaiters.size > 1) return
         fun finish(value: Map<String, Any>?, error: Exception? = null) {
             val waiters = sessionWaiters.toList()
             sessionWaiters.clear()
             sessionInteractive = false
+            sessionInitial = false
             if (error != null) Log.w("WCProgress", "session failed status=${(error as? ApiException)?.statusCode}")
             for (waiter in waiters) {
                 if (error != null) waiter.error("session_failed", (error as? ApiException)?.statusCode?.toString(), null)
@@ -102,7 +115,7 @@ class PlayGamesBridge(
             }
         }
         fun identify(attempt: Int) {
-            PlayGames.getPlayersClient(activity).currentPlayerId.addOnCompleteListener { player ->
+            playersClient.currentPlayerId.addOnCompleteListener { player ->
                 val owner = if (player.isSuccessful) player.result?.takeIf { it.isNotBlank() } else null
                 if (owner != null) {
                     Log.i("WCProgress", "session verified")
@@ -114,12 +127,19 @@ class PlayGamesBridge(
                 }
             }
         }
-        val client = PlayGames.getGamesSignInClient(activity)
-        client.isAuthenticated.addOnCompleteListener { checked ->
+        signInClient.isAuthenticated.addOnCompleteListener { checked ->
             if (checked.isSuccessful && checked.result?.isAuthenticated == true) {
+                if (!initialSignInHandled) markInitialSignInHandled()
                 identify(0)
-            } else if (sessionInteractive) {
-                client.signIn().addOnCompleteListener { signed ->
+            } else if (sessionInteractive || (sessionInitial && !initialSignInHandled && checked.isSuccessful)) {
+                val manual = sessionInteractive
+                val persisted = markInitialSignInHandled()
+                if (!manual && !persisted) {
+                    finish(mapOf("authenticated" to false))
+                    return@addOnCompleteListener
+                }
+                Log.i("WCProgress", "interactive sign-in requested manual=$manual")
+                signInClient.signIn().addOnCompleteListener { signed ->
                     if (signed.isSuccessful && signed.result?.isAuthenticated == true) identify(0)
                     else if (!signed.isSuccessful) finish(null, signed.exception ?: IllegalStateException("Sign-in failed"))
                     else finish(mapOf("authenticated" to false))

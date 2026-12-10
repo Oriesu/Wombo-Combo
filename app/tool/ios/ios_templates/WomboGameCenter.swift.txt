@@ -1,6 +1,8 @@
 private final class WomboGameCenterBridge: NSObject, GKGameCenterControllerDelegate {
     private let channel: FlutterMethodChannel
     private var authenticationStarted = false
+    private let initialAuthenticationKey = "wc-game-center-sign-in-v1"
+    private var manualAuthenticationAllowed = false
     private var authenticationPending = false
     private var sessionWaiters: [FlutterResult] = []
     private var pendingAuthentication: UIViewController?
@@ -48,12 +50,21 @@ private final class WomboGameCenterBridge: NSObject, GKGameCenterControllerDeleg
     private func presentPendingAuthentication() {
         guard let controller = pendingAuthentication, let host = presenter(), host !== controller else { return }
         guard !host.isBeingDismissed, !host.isBeingPresented else { return }
+        guard manualAuthenticationAllowed || !UserDefaults.standard.bool(forKey: initialAuthenticationKey) else { return }
+        UserDefaults.standard.set(true, forKey: initialAuthenticationKey)
+        manualAuthenticationAllowed = false
         pendingAuthentication = nil
+        NSLog("[WCProgress] Game Center interactive authentication requested")
         host.present(controller, animated: true)
     }
 
-    func authenticateIfNeeded() {
+    func authenticateIfNeeded(interactive: Bool = false) {
         guard enabled else { return }
+        if interactive && !GKLocalPlayer.local.isAuthenticated {
+            manualAuthenticationAllowed = true
+            // Explicit recovery may request a new GameKit handler after a completed failure.
+            if !authenticationPending && pendingAuthentication == nil { authenticationStarted = false }
+        }
         if !authenticationStarted {
             authenticationStarted = true
             authenticationPending = true
@@ -65,6 +76,8 @@ private final class WomboGameCenterBridge: NSObject, GKGameCenterControllerDeleg
                     let player = GKLocalPlayer.local
                     if controller != nil && !player.isAuthenticated { self.authenticationPending = true }
                     if player.isAuthenticated || controller == nil {
+                        if player.isAuthenticated { UserDefaults.standard.set(true, forKey: self.initialAuthenticationKey) }
+                        self.manualAuthenticationAllowed = false
                         self.authenticationPending = false
                         let waiters = self.sessionWaiters
                         self.sessionWaiters.removeAll()
@@ -90,15 +103,15 @@ private final class WomboGameCenterBridge: NSObject, GKGameCenterControllerDeleg
         let player = GKLocalPlayer.local
         switch call.method {
         case "isAuthenticated", "signIn":
-            authenticateIfNeeded()
+            authenticateIfNeeded(interactive: call.method == "signIn")
             result(enabled && player.isAuthenticated)
         case "getSession":
-            authenticateIfNeeded()
+            let interactive = (call.arguments as? [String: Any])?["interactive"] as? Bool == true
+            authenticateIfNeeded(interactive: interactive)
             guard enabled else { result(["authenticated": false]); return }
             if player.isAuthenticated {
                 result(["authenticated": true, "playerId": player.gamePlayerID])
             } else if authenticationPending {
-                let interactive = (call.arguments as? [String: Any])?["interactive"] as? Bool == true
                 if interactive { sessionWaiters.append(result) }
                 else { result(nil) }
             } else {
