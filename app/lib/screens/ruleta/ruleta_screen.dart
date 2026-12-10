@@ -885,7 +885,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   }
 
   Widget _chipImage(String chip) => ClipOval(
-    child: Image.asset(_getFichaImagePath(chip), fit: BoxFit.cover)
+    child: Image.asset(appAssetKey(_getFichaImagePath(chip)), fit: BoxFit.cover)
   );
 
   String _getFichaImagePath(String tipoFicha) {

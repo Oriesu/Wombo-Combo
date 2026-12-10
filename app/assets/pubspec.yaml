@@ -22,7 +22,14 @@ flutter:
     - eventos/navidad/icons/
     - eventos/navidad/poker/
     - eventos/pascua/
-    - fichas/
+    - fichas/ficha1.webp
+    - fichas/ficha2.webp
+    - fichas/ficha3.webp
+    - fichas/ficha4.webp
+    - fichas/ficha_puntos_1.webp
+    - fichas/ficha_puntos_5.webp
+    - fichas/ficha_puntos_25.webp
+    - fichas/ficha_puntos_100.webp
     - icons/
     - memory/
     - players/
