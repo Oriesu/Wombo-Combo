@@ -885,42 +885,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   }
 
   Widget _chipImage(String chip) => ClipOval(
-    child: Image.asset(
-      _getFichaImagePath(chip),
-      fit: BoxFit.cover,
-      errorBuilder: logic.usesPoints ? (context, error, stackTrace) => _numericChipFallback(chip) : null
-    )
+    child: Image.asset(_getFichaImagePath(chip), fit: BoxFit.cover)
   );
-
-  // Keep the game usable in source checkouts that have not installed the numeric WebPs.
-  // The actual assets always take priority over this temporary visual fallback.
-  Widget _numericChipFallback(String chip) {
-    final color = switch (chip) {
-      '5' => const Color(0xFFB79C20),
-      '25' => const Color(0xFFC33636),
-      '100' => const Color(0xFF63B744),
-      _ => const Color(0xFF299FE3)
-    };
-    return LayoutBuilder(builder: (context, constraints) {
-      final size = math.min(constraints.maxWidth, constraints.maxHeight);
-      return Center(child: SizedBox.square(
-        dimension: size,
-        child: DecoratedBox(
-          decoration: BoxDecoration(
-            color: color,
-            shape: BoxShape.circle,
-            border: Border.all(color: Colors.white70, width: size * 0.07)
-          ),
-          child: Center(child: FractionallySizedBox(
-            widthFactor: 0.65,
-            heightFactor: 0.56,
-            child: FittedBox(fit: BoxFit.contain,
-              child: Text(chip, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w500)))
-          ))
-        )
-      ));
-    });
-  }
 
   String _getFichaImagePath(String tipoFicha) {
     if (logic.usesPoints) {
