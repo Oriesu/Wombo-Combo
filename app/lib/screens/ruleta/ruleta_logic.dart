@@ -45,7 +45,7 @@ class RuletaLogic {
       : const {'1': 1, '2': 2, '3': 3, 'hidalgo': 1};
 
   RuletaLogic(List<String> players, {this.mode = RouletteMode.shots})
-      : players = mode == RouletteMode.diamonds ? const <String>[] : players {
+      : players = List<String>.of(players) {
     for (final player in this.players) {
       apuestas[player] = [];
     }
@@ -55,6 +55,23 @@ class RuletaLogic {
       ? apuestas.values.expand((bets) => bets) : _apuestasSinJugadores;
 
   int get totalStake => allBets.fold(0, (total, bet) => total + valoresFichas[bet.ficha]!);
+
+  bool canAffordChip(String chip, int? balance) {
+    final value = valoresFichas[chip];
+    if (value == null) return false;
+    return mode != RouletteMode.diamonds || (balance != null && totalStake + value <= balance);
+  }
+
+  /// Keep the current chip when affordable; otherwise select the lowest available value.
+  void ensureAffordableSelection(int? balance) {
+    if (canAffordChip(fichaSeleccionada, balance)) return;
+    for (final chip in valoresFichas.keys) {
+      if (canAffordChip(chip, balance)) {
+        fichaSeleccionada = chip;
+        return;
+      }
+    }
+  }
 
   int payoutMultiplier(String type) {
     final number = int.tryParse(type);
@@ -95,7 +112,9 @@ class RuletaLogic {
 
   bool todosHanApostado() {
     if (!hasPlayers) return _apuestasSinJugadores.isNotEmpty;
-    return players.every((player) => (apuestas[player]?.isNotEmpty ?? false));
+    final allHaveBets = players.every((player) => (apuestas[player]?.isNotEmpty ?? false));
+    // The account balance is shared. A player may pass without a bet in diamond mode.
+    return allHaveBets || (mode == RouletteMode.diamonds && esUltimoJugador() && totalStake > 0);
   }
 
   bool esUltimoJugador() {
@@ -103,7 +122,8 @@ class RuletaLogic {
   }
 
   bool puedePasarSiguiente() {
-    return hasPlayers && jugadorActualHaApostado() && !esUltimoJugador() && !ruletaGirando;
+    return hasPlayers && (mode == RouletteMode.diamonds || jugadorActualHaApostado()) &&
+        !esUltimoJugador() && !ruletaGirando;
   }
 
   void seleccionarFicha(String tipoFicha) {
@@ -135,7 +155,7 @@ class RuletaLogic {
   }
 
   void siguienteJugador() {
-    if (!hasPlayers || ruletaGirando || !jugadorActualHaApostado()) return;
+    if (!puedePasarSiguiente()) return;
 
     if (!esUltimoJugador()) {
       currentPlayerIndex = (currentPlayerIndex + 1) % players.length;
@@ -322,7 +342,7 @@ class RuletaLogic {
       };
     }
 
-    if (mode == RouletteMode.diamonds) {
+    if (mode == RouletteMode.diamonds && !hasPlayers) {
       resultados.add(calcularResultado('', _apuestasSinJugadores));
       return resultados;
     }
