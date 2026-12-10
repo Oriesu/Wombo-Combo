@@ -14,14 +14,121 @@ import 'package:flutter/services.dart';
 
 import '../../top_bar/audio/app_audio_controller.dart';
 import '../../achievements/achievement_service.dart';
+import '../../achievements/cloud_progress.dart' show newCloudId;
 import '../../l10n/l10n.dart';
 import '../../common/ad_banner.dart';
 import '../../common/platform_configuration.dart';
 import 'ruleta_logic.dart';
 
+
+Future<RouletteMode?> showRouletteModeOverlay(BuildContext context) async {
+  RouletteMode? choice;
+  await showGameOverlay(context, barrierDismissible: true, pageBuilder: (dialogContext, animation, secondaryAnimation) {
+    void select(RouletteMode mode) {
+      if (choice != null) return;
+      choice = mode;
+      Navigator.of(dialogContext).pop();
+    }
+
+    Widget button(RouletteMode mode, LightButtonTone tone, Widget child) => Expanded(
+      child: GameActionButton(
+        style: GameActionButton.actionStyle(dialogContext, tone: tone, minimumSize: const Size(0, 48)),
+        onPressed: () => select(mode),
+        child: child
+      )
+    );
+
+    return SafeArea(
+      minimum: const EdgeInsets.all(16),
+      child: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 420),
+          child: Material(
+            color: Colors.transparent,
+            child: Container(
+              decoration: gameOverlayDecoration(dialogContext),
+              padding: const EdgeInsets.all(16),
+              child: SingleChildScrollView(
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Semantics(header: true, child: Text(
+                      dialogContext.l10n.gameDrinkRoulette,
+                      style: TextStyle(color: AppEventPalette.overlayAccent(dialogContext),
+                        fontSize: 20, fontWeight: FontWeight.w600)
+                    )),
+                    const SizedBox(height: 12),
+                    IntrinsicHeight(
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          button(RouletteMode.shots, LightButtonTone.second,
+                            const Text('Shots', textAlign: TextAlign.center)),
+                          const SizedBox(width: 12),
+                          button(RouletteMode.diamonds, LightButtonTone.first,
+                            Image.asset('assets/memory/diamond.webp', width: 30, height: 30,
+                              semanticLabel: dialogContext.l10n.versusText('diamond'))),
+                          const SizedBox(width: 12),
+                          button(RouletteMode.forFun, LightButtonTone.second,
+                            const Text('For fun', textAlign: TextAlign.center))
+                        ]
+                      )
+                    )
+                  ]
+                )
+              )
+            )
+          )
+        )
+      )
+    );
+  });
+  return choice;
+}
+
+/// Entry point for shortcuts that do not pass through the player-selection screen.
+class RouletteModeEntry extends StatefulWidget {
+  const RouletteModeEntry({super.key, required this.players});
+  final List<String> players;
+
+  @override
+  State<RouletteModeEntry> createState() => _RouletteModeEntryState();
+}
+
+class _RouletteModeEntryState extends State<RouletteModeEntry> {
+  RouletteMode? _mode;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) unawaited(_choose());
+    });
+  }
+
+  Future<void> _choose() async {
+    final choice = await showRouletteModeOverlay(context);
+    if (!mounted) return;
+    if (choice == null) {
+      Navigator.of(context).pop();
+    } else {
+      setState(() => _mode = choice);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final mode = _mode;
+    if (mode != null) return RuletaScreen(players: widget.players, mode: mode);
+    return DecoratedBox(decoration: GameScaffold.decorationFor(context), child: const SizedBox.expand());
+  }
+}
+
 class RuletaScreen extends StatefulWidget {
   final List<String> players;
-  const RuletaScreen({super.key, required this.players});
+  final RouletteMode mode;
+  const RuletaScreen({super.key, required this.players, this.mode = RouletteMode.shots});
 
   @override
   RuletaScreenState createState() => RuletaScreenState();
@@ -41,7 +148,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   final Map<String, ByteData> _roulettePreloadedAssets = <String, ByteData>{};
   final ScrollController _betsScrollController = ScrollController();
   final ScrollController _playersScrollController = ScrollController();
-  bool get _hasPlayers => widget.players.length >= 2;
+  bool get _hasPlayers => logic.hasPlayers;
+  int? _balance;
   bool _mostrandoAnimacionRuleta = false;
   bool _cerrandoAnimacionRuleta = false;
   int? _numeroPendiente;
@@ -51,8 +159,29 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   @override
   void initState() {
     super.initState();
-    logic = RuletaLogic(widget.players);
+    logic = RuletaLogic(widget.players, mode: widget.mode);
+    if (widget.mode == RouletteMode.diamonds) {
+      AchievementService.instance.addListener(_onBalanceChanged);
+      _onBalanceChanged();
+    }
     _rouletteAssetsReady = _preloadRouletteAssets();
+  }
+
+  void _onBalanceChanged() => unawaited(_refreshBalance());
+
+  Future<void> _refreshBalance() async {
+    try {
+      final rewards = await AchievementService.instance.rewards;
+      if (mounted) setState(() => _balance = rewards.points);
+    } catch (_) {
+      if (mounted) setState(() => _balance = null);
+    }
+  }
+
+  void _showBalanceMessage() {
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+      content: Text("${context.l10n.shopText('balance')}: ${_balance ?? '…'}")
+    ));
   }
 
   Future<void> _preloadRouletteAssets() async {
@@ -70,6 +199,9 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
 
   @override
   void dispose() {
+    if (widget.mode == RouletteMode.diamonds) {
+      AchievementService.instance.removeListener(_onBalanceChanged);
+    }
     AppAudioController.instance.stopRouletteTicks();
     _roulettePreloadedAssets.clear();
     _betsScrollController.dispose();
@@ -79,7 +211,9 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
 
   @override
   Widget build(BuildContext context) {
-    return DecoratedBox(
+    return PopScope(
+      canPop: !logic.ruletaGirando,
+      child: DecoratedBox(
       decoration: GameScaffold.decorationFor(context),
       child: Stack(
         fit: StackFit.expand,
@@ -164,6 +298,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
             )
         ]
       )
+      )
     );
   }
 
@@ -229,7 +364,20 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                           )
                         )
                       )
-                    ]
+                    ],
+                    if (widget.mode == RouletteMode.diamonds)
+                      Flexible(child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Row(mainAxisSize: MainAxisSize.min, children: [
+                          Image.asset('assets/memory/diamond.webp', width: titleSize, height: titleSize,
+                            excludeFromSemantics: true),
+                          const SizedBox(width: 5),
+                          Text(_balance?.toString() ?? '…',
+                            semanticsLabel: "${context.l10n.shopText('balance')}: ${_balance ?? '…'}",
+                            style: TextStyle(color: AppEventPalette.overlayAccent(context),
+                              fontWeight: FontWeight.w600, fontSize: titleSize))
+                        ])
+                      ))
                   ]
                 );
               }
@@ -616,12 +764,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   }
 
   Widget _buildFichasGrid(double height) {
-    final fichas = [
-      {'tipo': '1', 'imagen': 'assets/fichas/ficha1.webp'},
-      {'tipo': '2', 'imagen': 'assets/fichas/ficha2.webp'},
-      {'tipo': '3', 'imagen': 'assets/fichas/ficha3.webp'},
-      {'tipo': 'hidalgo', 'imagen': 'assets/fichas/ficha4.webp'}
-    ];
+    final fichas = logic.valoresFichas.keys.map((tipo) =>
+      {'tipo': tipo, 'imagen': _getFichaImagePath(tipo)}).toList();
 
     const spacing = 2.0;
     final rowHeight = math.max(1.0, (height - spacing) / 2);
@@ -706,6 +850,9 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   }
 
   String _getFichaImagePath(String tipoFicha) {
+    if (logic.usesPoints) {
+      return 'assets/fichas/ficha_puntos_${logic.valoresFichas[tipoFicha] ?? 1}.webp';
+    }
     switch (tipoFicha) {
       case '1':
         return 'assets/fichas/ficha1.webp';
@@ -892,7 +1039,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   }
 
   Widget _buildControles() {
-    final canSpin = logic.todosHanApostado() && !logic.ruletaGirando;
+    final canSpin = logic.todosHanApostado() && !logic.ruletaGirando &&
+        (widget.mode != RouletteMode.diamonds || (_balance ?? 0) >= logic.totalStake);
     final canPrevious = !logic.esPrimerJugador() && !logic.ruletaGirando;
     final canNext = logic.puedePasarSiguiente() && !logic.ruletaGirando;
 
@@ -907,7 +1055,9 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
     return Row(
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-        GameBackButton(label: context.l10n.back, onPressed: () => Navigator.pop(context)),
+        GameBackButton(label: context.l10n.back, onPressed: () {
+          if (!logic.ruletaGirando) Navigator.pop(context);
+        }),
         const SizedBox(width: 6),
         if (_hasPlayers) ...[
           control(logic.esPrimerJugador() ? context.l10n.firstPlayer : context.l10n.previous,
@@ -934,6 +1084,11 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
 
   void _handleApuesta(String tipoApuesta) {
     if (logic.ruletaGirando) return;
+    if (widget.mode == RouletteMode.diamonds &&
+        logic.totalStake + logic.valoresFichas[logic.fichaSeleccionada]! > (_balance ?? 0)) {
+      _showBalanceMessage();
+      return;
+    }
 
     AppAudioController.instance.playTick();
     setState(() {
@@ -942,14 +1097,37 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   }
 
   Future<void> _girarRuleta() async {
-    if (logic.ruletaGirando) return;
+    if (logic.ruletaGirando || !logic.todosHanApostado()) return;
+    setState(() => logic.ruletaGirando = true);
 
-    final resultado = logic.girarRuleta();
-    final numero = resultado['numero'] as int;
-    final color = resultado['color'] as String;
+    late final int numero;
+    late final String color;
+    try {
+      final resultado = logic.girarRuleta();
+      numero = resultado['numero'] as int;
+      color = resultado['color'] as String;
+      if (widget.mode == RouletteMode.diamonds) {
+        final accepted = await AchievementService.instance.settleRouletteRound(
+          roundId: newCloudId(), stake: logic.totalStake, net: logic.netForResult(numero, color));
+        if (!mounted) return;
+        if (!accepted) {
+          setState(() => logic.ruletaGirando = false);
+          await _refreshBalance();
+          if (mounted) _showBalanceMessage();
+          return;
+        }
+      }
+    } catch (_) {
+      if (mounted) {
+        setState(() => logic.ruletaGirando = false);
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.l10n.achievementsLoadError)));
+      }
+      return;
+    }
+    if (!mounted) return;
 
     if (AppAccessibility.reduceMotion(context)) {
-      _mostrarResultados(numero, color);
+      await _mostrarResultados(numero, color);
       return;
     }
 
@@ -1005,16 +1183,16 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       _cerrandoAnimacionRuleta = false;
-      _mostrarResultados(numero, color);
+      unawaited(_mostrarResultados(numero, color));
     });
   }
 
-  void _mostrarResultados(int numero, String color) {
+  Future<void> _mostrarResultados(int numero, String color) async {
     unawaited(AchievementService.instance.recordRoulettePlayed(wonOnZero: logic.hasWinningZeroBet(numero)));
 
     final resultados = logic.calcularResultados(numero, color, context.l10n);
 
-    showDialog(
+    await showDialog<void>(
       context: context,
       barrierDismissible: false,
       builder: (context) => AlertDialog(
@@ -1094,8 +1272,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                         style: TextStyle(
                           color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetForeground
                                 : (AppEventPalette.isSeasonal ? AppEventPalette.textOnInset(Colors.white)
-                                : ((resultado['tragos'] > 0 || resultado['hidalgos'] > 0) ? const Color(0xFF00FF00)
-                                  : (resultado['tragos'] < 0 || resultado['hidalgos'] < 0)
+                                : ((resultado['puntos'] > 0 || resultado['tragos'] > 0 || resultado['hidalgos'] > 0) ? const Color(0xFF00FF00)
+                                  : (resultado['puntos'] < 0 || resultado['tragos'] < 0 || resultado['hidalgos'] < 0)
                                     ? const Color(0xFFFF4444) : const Color(0xFFCCCCCC))),
                           fontWeight: FontWeight.w600,
                           fontSize: LayoutMetrics.font(context, 10)
@@ -1109,9 +1287,6 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                 onPressed: () {
                   AppAudioController.instance.playTick();
                   Navigator.of(context).pop();
-                  setState(() {
-                    logic.reiniciarParaSiguienteRonda();
-                  });
                 },
                 style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
                   backgroundColor: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetFill
@@ -1135,6 +1310,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
         )
       )
     );
+    if (mounted) setState(() => logic.reiniciarParaSiguienteRonda());
   }
 }
 
