@@ -483,7 +483,7 @@
   "versusTextClockPass": "Dodaj telefon",
   "versusTextClockRunning": "Vrijeme je skriveno. Zaustavite se što bliže pet sekundi.",
   "versusTextClockStart": "Pokreni mjerač vremena",
-  "versusTextClockStop": "STOP!",
+  "versusTextClockStop": "STANI!",
   "versusTextClockTarget": "Cilj: 5.000 s",
   "versusTextClover": "djetelina",
   "versusTextCoin": "novčić",
@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Gotovo",
   "versusTextLightNoReaction": "Bez reakcije",
   "versusTextLightNow": "KRENI!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "DODIRNI!",
   "versusTextLightWait": "ČEKAJTE",
   "versusTextLower": "Niže",
   "versusTextMatched": "podudaran",
@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Oba igrača zaustavljaju vlastiti pokretni marker što je moguće bliže centru. Imate 3 pokušaja za svaki i ukupno 15 sekundi. Svaki pokušaj donosi do 100 bodova; najveći ukupni pobjednik.",
   "versusTextPrecisionLast": "Zadnji pokušaj",
   "versusTextPrecisionPoints": "bodova",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "STANI!",
   "versusTextPrecisionTarget": "Zaustavite pokretni marker u sredini",
   "versusTextPushUpDuel": "Duel sklekova",
   "versusTextPushUpDuelInfo": "I jedni i drugi rade što više kontroliranih sklekova u 20 sekundi. Brojite samo pravilno izvršena ponavljanja; veći broj pobjeđuje. Prestanite ako osjetite bol.",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Natjecanje u buljenju",
   "versusTextStaringInfo": "Gledajte se u oči. Tko prvi trepne ili se nasmije, gubi.",
   "versusTextStart": "Start",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "DODIRNI!",
   "versusTextTapRace": "Sprint dodirom",
   "versusTextTapRaceInfo": "Oba igrača dodiruju svoj gumb što je brže moguće 10 sekundi. Najbolji rezultat pobjeđuje.",
   "versusTextThumbWar": "Rat palcima",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "NIKAD NISAM"
+  "yoNuncaUpper": "NIKAD NISAM",
+  "rewardShop_reorderPlayers": "Promijeni redoslijed igrača",
+  "rewardShop_statistics": "Statistika igre",
+  "rewardShop_bottleGame": "Zavrti bocu",
+  "rewardShop_playTime": "Vrijeme igranja",
+  "rewardShop_features": "Značajke"
 }

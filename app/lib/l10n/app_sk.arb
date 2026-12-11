@@ -483,7 +483,7 @@
   "versusTextClockPass": "Odovzdajte telefón na",
   "versusTextClockRunning": "Čas je skrytý. Zastavte čo najbližšie k piatim sekundám.",
   "versusTextClockStart": "Spustiť časovač",
-  "versusTextClockStop": "STOP!",
+  "versusTextClockStop": "ZASTAV!",
   "versusTextClockTarget": "Cieľ: 5 000 s",
   "versusTextClover": "ďatelina",
   "versusTextCoin": "mince",
@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Dokončené",
   "versusTextLightNoReaction": "Žiadna reakcia",
   "versusTextLightNow": "CHOĎ!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "ŤUKNI!",
   "versusTextLightWait": "POČKAŤ",
   "versusTextLower": "Nižšia",
   "versusTextMatched": "spárované",
@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Obaja hráči zastavia svoju pohyblivú značku čo najbližšie k stredu. Každý máte 3 pokusy a celkovo 15 sekúnd. Za každý pokus získate až 100 bodov; najvyšší súčet vyhráva.",
   "versusTextPrecisionLast": "Posledný pokus",
   "versusTextPrecisionPoints": "bodov",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "ZASTAV!",
   "versusTextPrecisionTarget": "Zastavte pohyblivú značku v strede",
   "versusTextPushUpDuel": "Push-up duel",
   "versusTextPushUpDuelInfo": "Obaja urobia čo najviac kontrolovaných klikov za 20 sekúnd. Počítajte iba správne dokončené opakovania; vyhráva vyššie číslo. Zastavte, ak cítite bolesť.",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Súťaž v pohľade",
   "versusTextStaringInfo": "Pozrite sa jeden druhému do očí. Kto prvý žmurká alebo sa smeje, prehráva.",
   "versusTextStart": "Štart",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "ŤUKNI!",
   "versusTextTapRace": "Klepnite na šprint",
   "versusTextTapRaceInfo": "Obaja hráči stláčajú svoje vlastné tlačidlo čo najrýchlejšie po dobu 10 sekúnd. Vyhráva najvyššie skóre.",
   "versusTextThumbWar": "Vojna palcov",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "NIKDY SOM"
+  "yoNuncaUpper": "NIKDY SOM",
+  "rewardShop_reorderPlayers": "Zmeniť poradie hráčov",
+  "rewardShop_statistics": "Štatistiky hry",
+  "rewardShop_bottleGame": "Roztočiť fľašu",
+  "rewardShop_playTime": "Čas hrania",
+  "rewardShop_features": "Funkcie"
 }

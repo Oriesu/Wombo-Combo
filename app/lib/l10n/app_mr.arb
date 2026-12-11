@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "मी कधीच... केले नाही"
+  "yoNuncaUpper": "मी कधीच... केले नाही",
+  "rewardShop_reorderPlayers": "खेळाडूंचा क्रम बदला",
+  "rewardShop_statistics": "खेळाची आकडेवारी",
+  "rewardShop_bottleGame": "बाटली फिरवा",
+  "rewardShop_playTime": "खेळण्याचा वेळ",
+  "rewardShop_features": "सुविधा"
 }

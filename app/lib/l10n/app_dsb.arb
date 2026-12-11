@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "NJEJSOM HYŠĆI NIGDA..."
+  "yoNuncaUpper": "NJEJSOM HYŠĆI NIGDA...",
+  "rewardShop_reorderPlayers": "Pórěd grajarjow změniś",
+  "rewardShop_statistics": "Statistika grona",
+  "rewardShop_bottleGame": "Flašku wjerśeś",
+  "rewardShop_playTime": "Cas granja",
+  "rewardShop_features": "Funkcije"
 }

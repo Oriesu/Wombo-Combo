@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "মই কেতিয়াও... কৰা নাই"
+  "yoNuncaUpper": "মই কেতিয়াও... কৰা নাই",
+  "rewardShop_reorderPlayers": "খেলুৱৈৰ ক্ৰম সলনি কৰক",
+  "rewardShop_statistics": "খেলৰ পৰিসংখ্যা",
+  "rewardShop_bottleGame": "বটল ঘূৰাওক",
+  "rewardShop_playTime": "খেলাৰ সময়",
+  "rewardShop_features": "সুবিধাসমূহ"
 }

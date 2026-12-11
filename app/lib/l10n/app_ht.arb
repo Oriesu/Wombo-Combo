@@ -477,7 +477,7 @@
   "versusTextCardMatchFalse": "Mal! -1",
   "versusTextCardMatchInfo": "Gade de kat yo pou 20 segonn. Lè tou de montre menm valè a, tape bouton ou a anvan lòt jwè a. Yon premye tiyo kòrèk touche 1 pwen; tape lè valè diferan koute 1 pwen. Pi gwo nòt ranport.",
   "versusTextCardMatchRound": "Pè",
-  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchTap": "MENM KAT!",
   "versusTextCardRank": "ran",
   "versusTextCell": "Kare",
   "versusTextClockPass": "Pase telefòn nan",
@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Fini",
   "versusTextLightNoReaction": "Pa gen reyaksyon",
   "versusTextLightNow": "ALE!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "TOUCHE!",
   "versusTextLightWait": "Tann",
   "versusTextLower": "Pi ba",
   "versusTextMatched": "matche",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Konkou fikse",
   "versusTextStaringInfo": "Gade youn ak lòt nan je yo. Premye moun ki bat je oswa ri pèdi.",
   "versusTextStart": "Kòmanse",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "TOUCHE!",
   "versusTextTapRace": "Tape Sprint",
   "versusTextTapRaceInfo": "Tou de jwè yo tape pwòp bouton yo osi vit ke posib pou 10 segonn. Nòt ki pi wo a genyen.",
   "versusTextThumbWar": "Lagè pous",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "MWEN POKO JANM..."
+  "yoNuncaUpper": "MWEN POKO JANM...",
+  "rewardShop_reorderPlayers": "Chanje lòd jwè yo",
+  "rewardShop_statistics": "Estatistik jwèt la",
+  "rewardShop_bottleGame": "Vire boutèy la",
+  "rewardShop_playTime": "Tan jwèt",
+  "rewardShop_features": "Fonksyon"
 }

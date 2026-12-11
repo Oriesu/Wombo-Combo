@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "МАН ҲЕҶ ГОҲ..."
+  "yoNuncaUpper": "МАН ҲЕҶ ГОҲ...",
+  "rewardShop_reorderPlayers": "Тартиби бозигаронро иваз кунед",
+  "rewardShop_statistics": "Омори бозӣ",
+  "rewardShop_bottleGame": "Шишаро чархонед",
+  "rewardShop_playTime": "Вақти бозӣ",
+  "rewardShop_features": "Имконот"
 }

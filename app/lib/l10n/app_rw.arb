@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Byarangiye",
   "versusTextLightNoReaction": "Nta reaction",
   "versusTextLightNow": "Genda!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "KANDA!",
   "versusTextLightWait": "Tegereza",
   "versusTextLower": "Hasi",
   "versusTextMatched": "bihuye",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Amarushanwa yo kureba",
   "versusTextStaringInfo": "Murebane mu maso. Uwa mbere guhumbya cyangwa guseka aratsindwa.",
   "versusTextStart": "Tangira",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "KANDA!",
   "versusTextTapRace": "Kanda",
   "versusTextTapRaceInfo": "Abakinnyi bombi bakanda buto yabo byihuse bishoboka kumasegonda 10. Amanota menshi aratsinda.",
   "versusTextThumbWar": "Intambara",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "NTA NA RIMWE NIGEZE..."
+  "yoNuncaUpper": "NTA NA RIMWE NIGEZE...",
+  "rewardShop_reorderPlayers": "Hindura uko abakinnyi bakurikirana",
+  "rewardShop_statistics": "Imibare y’umukino",
+  "rewardShop_bottleGame": "Zengurutsa icupa",
+  "rewardShop_playTime": "Igihe cyo gukina",
+  "rewardShop_features": "Ibiranga umukino"
 }

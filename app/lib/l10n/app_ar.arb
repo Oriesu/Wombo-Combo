@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "لم أفعل أبدًا"
+  "yoNuncaUpper": "لم أفعل أبدًا",
+  "rewardShop_reorderPlayers": "إعادة ترتيب اللاعبين",
+  "rewardShop_statistics": "إحصائيات اللعبة",
+  "rewardShop_bottleGame": "تدوير الزجاجة",
+  "rewardShop_playTime": "وقت اللعب",
+  "rewardShop_features": "الميزات"
 }

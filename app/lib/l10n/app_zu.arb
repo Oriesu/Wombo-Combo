@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Kuqediwe",
   "versusTextLightNoReaction": "Akukho ukusabela",
   "versusTextLightNow": "HAMBA!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "THINTA!",
   "versusTextLightWait": "LINDA",
   "versusTextLower": "Phansi",
   "versusTextMatched": "ifanisiwe",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Umncintiswano wokudlala",
   "versusTextStaringInfo": "Babukane emehlweni. Owokuqala ukucwayiza noma ukuhleka uyalahlekelwa.",
   "versusTextStart": "Qala",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "THINTA!",
   "versusTextTapRace": "Thepha i-sprint",
   "versusTextTapRaceInfo": "Bobabili abadlali bachofoza inkinobho yabo ngokushesha ngangokunokwenzeka imizuzwana eyi-10. Isikolo esiphezulu siyawina.",
   "versusTextThumbWar": "Impi yezithupha",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ANGIKAZE NGI..."
+  "yoNuncaUpper": "ANGIKAZE NGI...",
+  "rewardShop_reorderPlayers": "Shintsha ukulandelana kwabadlali",
+  "rewardShop_statistics": "Izibalo zomdlalo",
+  "rewardShop_bottleGame": "Jikelezisa ibhodlela",
+  "rewardShop_playTime": "Isikhathi sokudlala",
+  "rewardShop_features": "Izici"
 }

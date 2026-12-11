@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ကျွန်တော်/ကျွန်မ ဘယ်တော့မှ..."
+  "yoNuncaUpper": "ကျွန်တော်/ကျွန်မ ဘယ်တော့မှ...",
+  "rewardShop_reorderPlayers": "ကစားသူအစီအစဉ် ပြောင်းရန်",
+  "rewardShop_statistics": "ဂိမ်းစာရင်းအင်း",
+  "rewardShop_bottleGame": "ပုလင်းလှည့်ရန်",
+  "rewardShop_playTime": "ကစားချိန်",
+  "rewardShop_features": "လုပ်ဆောင်ချက်များ"
 }

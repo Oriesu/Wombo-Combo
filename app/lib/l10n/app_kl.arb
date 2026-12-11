@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Arsaattartut marluk tamarmik namminneq ingerlaarnermik markeritik sapinngisamik centerimut qaninnerpaamik unitsittarpaat. Illit tamarmik immikkut 3-nik misilittagaqarsinnaavutit aammalu katillugit 15 sekundinik. Misilitsinnermi ataasiakkaani 100 pointit tikillugit pissarsiarineqartarpoq; annerpaamik katillugit ajugaavoq.",
   "versusTextPrecisionLast": "Kingullermik misileraaneq",
   "versusTextPrecisionPoints": "pointinik pissarsivoq",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "UNITSIGUK!",
   "versusTextPrecisionTarget": "Centerimi ingerlaartoq markeri unitsiguk",
   "versusTextPushUpDuel": "Push-up-imik dueli",
   "versusTextPushUpDuelInfo": "Marluullutik 20 sekundit ingerlanerini sapinngisamik amerlanerpaanik push-up-inik kontrollereqartunik suliaqartarput. Uteqqiinerit eqqortumik naammassineqarsimasut kisimik naatsorsorlugit; amerlassusiat annerpaaq ajugaasarpoq. Annilaanganeq misigisimagukku unitsiguk.",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "SULIARISIMANNGISAANNARPUNGA..."
+  "yoNuncaUpper": "SULIARISIMANNGISAANNARPUNGA...",
+  "rewardShop_reorderPlayers": "Spillertut tulleriinnerat allanngortiguk",
+  "rewardShop_statistics": "Spillip kisitsisitigut paasissutissartai",
+  "rewardShop_bottleGame": "Puiaasaq kaavitiguk",
+  "rewardShop_playTime": "Spillernerup sivisussusia",
+  "rewardShop_features": "Atuuffiit"
 }

@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Бүттү",
   "versusTextLightNoReaction": "Реакция жок",
   "versusTextLightNow": "GO!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "БАС!",
   "versusTextLightWait": "КҮТҮҢҮЗ",
   "versusTextLower": "Төмөнкү",
   "versusTextMatched": "дал келди",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Жылдыз конкурсу",
   "versusTextStaringInfo": "Бири-биринин көзүнө карагыла. Биринчи көзүн ирмеп же күлгөн адам утулуп калат.",
   "versusTextStart": "Баштоо",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "БАС!",
   "versusTextTapRace": "Спринтти таптаңыз",
   "versusTextTapRaceInfo": "Эки оюнчу тең 10 секундага мүмкүн болушунча тезирээк өз баскычтарын басышат. Эң көп упай жеңет.",
   "versusTextThumbWar": "Бармак согушу",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "МЕН ЭЧ КАЧАН... КЫЛГАН ЭМЕСМИН"
+  "yoNuncaUpper": "МЕН ЭЧ КАЧАН... КЫЛГАН ЭМЕСМИН",
+  "rewardShop_reorderPlayers": "Оюнчулардын иретин өзгөртүү",
+  "rewardShop_statistics": "Оюндун статистикасы",
+  "rewardShop_bottleGame": "Бөтөлкөнү айлантуу",
+  "rewardShop_playTime": "Оюн убактысы",
+  "rewardShop_features": "Мүмкүнчүлүктөр"
 }

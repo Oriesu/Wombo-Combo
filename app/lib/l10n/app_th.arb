@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ฉันไม่เคย"
+  "yoNuncaUpper": "ฉันไม่เคย",
+  "rewardShop_reorderPlayers": "เปลี่ยนลำดับผู้เล่น",
+  "rewardShop_statistics": "สถิติเกม",
+  "rewardShop_bottleGame": "หมุนขวด",
+  "rewardShop_playTime": "เวลาเล่น",
+  "rewardShop_features": "ฟีเจอร์"
 }

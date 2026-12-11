@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "Я НІКОЛІ НЕ..."
+  "yoNuncaUpper": "Я НІКОЛІ НЕ...",
+  "rewardShop_reorderPlayers": "Змяніць парадак гульцоў",
+  "rewardShop_statistics": "Статыстыка гульні",
+  "rewardShop_bottleGame": "Круціць бутэльку",
+  "rewardShop_playTime": "Час гульні",
+  "rewardShop_features": "Функцыі"
 }

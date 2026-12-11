@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "אף פעם לא"
+  "yoNuncaUpper": "אף פעם לא",
+  "rewardShop_reorderPlayers": "שינוי סדר השחקנים",
+  "rewardShop_statistics": "סטטיסטיקת משחק",
+  "rewardShop_bottleGame": "סיבוב הבקבוק",
+  "rewardShop_playTime": "זמן משחק",
+  "rewardShop_features": "תכונות"
 }

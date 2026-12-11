@@ -573,5 +573,10 @@
       }
     }
   },
-  "yoNuncaUpper": "我從來沒有"
+  "yoNuncaUpper": "我從來沒有",
+  "rewardShop_reorderPlayers": "調整玩家順序",
+  "rewardShop_statistics": "遊戲統計",
+  "rewardShop_bottleGame": "轉瓶子",
+  "rewardShop_playTime": "遊玩時間",
+  "rewardShop_features": "功能"
 }

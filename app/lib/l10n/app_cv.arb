@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ЭПӖ НИХӐҪАН ТА... ТУНИ ҪУК"
+  "yoNuncaUpper": "ЭПӖ НИХӐҪАН ТА... ТУНИ ҪУК",
+  "rewardShop_reorderPlayers": "Вăйăçăсен йĕркине улăштар",
+  "rewardShop_statistics": "Вăйă статистики",
+  "rewardShop_bottleGame": "Путылкăна çавăр",
+  "rewardShop_playTime": "Вăйă вăхăчĕ",
+  "rewardShop_features": "Функцисем"
 }

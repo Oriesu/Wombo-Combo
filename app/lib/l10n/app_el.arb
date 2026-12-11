@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ΠΟΤΕ ΔΕΝ ΕΧΩ"
+  "yoNuncaUpper": "ΠΟΤΕ ΔΕΝ ΕΧΩ",
+  "rewardShop_reorderPlayers": "Αλλαγή σειράς παικτών",
+  "rewardShop_statistics": "Στατιστικά παιχνιδιού",
+  "rewardShop_bottleGame": "Γύρισε το μπουκάλι",
+  "rewardShop_playTime": "Χρόνος παιχνιδιού",
+  "rewardShop_features": "Λειτουργίες"
 }

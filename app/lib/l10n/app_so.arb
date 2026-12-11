@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "WELIGAY MA..."
+  "yoNuncaUpper": "WELIGAY MA...",
+  "rewardShop_reorderPlayers": "Beddel kala horraynta ciyaartoyda",
+  "rewardShop_statistics": "Tirakoobka ciyaarta",
+  "rewardShop_bottleGame": "Wareeji dhalada",
+  "rewardShop_playTime": "Waqtiga ciyaarta",
+  "rewardShop_features": "Astaamaha"
 }

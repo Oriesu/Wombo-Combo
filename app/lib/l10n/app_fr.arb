@@ -327,7 +327,7 @@
   "impostorTextUndercoverCounter": "Infiltrés (mot similaire)",
   "impostorTextUndercoverInfo": "L'infiltré reçoit un mot différent sans savoir qu'il est infiltré.",
   "impostorTextVoteAgain": "Revoter",
-  "impostorTextVotesCount": "{count} votes",
+  "impostorTextVotesCount": "{count} voix",
   "@impostorTextVotesCount": {
     "placeholders": {
       "count": {

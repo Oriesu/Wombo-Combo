@@ -521,7 +521,7 @@
   "versusTextLightFinished": "ختم شو",
   "versusTextLightNoReaction": "هیڅ غبرګون نشته",
   "versusTextLightNow": "لاړ شه!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "ټک ورکړئ!",
   "versusTextLightWait": "انتظار وکړئ",
   "versusTextLower": "ښکته",
   "versusTextMatched": "سمون",
@@ -561,7 +561,7 @@
   "versusTextStaring": "ستوری سیالی",
   "versusTextStaringInfo": "په سترګو کې یو بل وګورئ. لومړی په سترګو کې خندل یا خندل له لاسه ورکوي.",
   "versusTextStart": "پیل",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "ټک ورکړئ!",
   "versusTextTapRace": "سپرینټ ټپ کړئ",
   "versusTextTapRaceInfo": "دواړه لوبغاړي د 10 ثانیو لپاره د امکان تر حده ګړندي خپل تڼۍ ټایپ کوي. تر ټولو لوړې نمرې وګټي.",
   "versusTextThumbWar": "د ګوتو جنګ",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ما هېڅکله..."
+  "yoNuncaUpper": "ما هېڅکله...",
+  "rewardShop_reorderPlayers": "د لوبغاړو ترتیب بدل کړئ",
+  "rewardShop_statistics": "د لوبې شمېرې",
+  "rewardShop_bottleGame": "بوتل وڅرخوئ",
+  "rewardShop_playTime": "د لوبې وخت",
+  "rewardShop_features": "ځانګړنې"
 }

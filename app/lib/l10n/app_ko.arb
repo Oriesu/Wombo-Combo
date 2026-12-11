@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "나는 한 번도"
+  "yoNuncaUpper": "나는 한 번도",
+  "rewardShop_reorderPlayers": "플레이어 순서 변경",
+  "rewardShop_statistics": "게임 통계",
+  "rewardShop_bottleGame": "병 돌리기",
+  "rewardShop_playTime": "플레이 시간",
+  "rewardShop_features": "기능"
 }

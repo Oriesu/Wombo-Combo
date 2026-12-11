@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Emechaala",
   "versusTextLightNoReaction": "Enweghị mmeghachi omume",
   "versusTextLightNow": "Gaba!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "METỤ!",
   "versusTextLightWait": "Chere",
   "versusTextLower": "Ala",
   "versusTextMatched": "dakọtara",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Asọmpi ikiri",
   "versusTextStaringInfo": "Leenụ ibe unu n'anya. Onye mbụ gbupụrụ isi ma ọ bụ chịa ọchị na-efunahụ ya.",
   "versusTextStart": "Malite",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "METỤ!",
   "versusTextTapRace": "Pịa sprint",
   "versusTextTapRaceInfo": "Ndị egwuregwu abụọ a kpatụ bọtịnụ nke ha ngwa ngwa o kwere mee maka sekọnd iri. Akara kacha elu na-emeri.",
   "versusTextThumbWar": "Agha mkpịsị aka",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "Ọ DỊGHỊ MGBE M..."
+  "yoNuncaUpper": "Ọ DỊGHỊ MGBE M...",
+  "rewardShop_reorderPlayers": "Hazigharịa usoro ndị egwuregwu",
+  "rewardShop_statistics": "Ọnụọgụ egwuregwu",
+  "rewardShop_bottleGame": "Tụgharịa karama ahụ",
+  "rewardShop_playTime": "Oge egwuregwu",
+  "rewardShop_features": "Atụmatụ"
 }

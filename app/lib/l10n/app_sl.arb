@@ -483,7 +483,7 @@
   "versusTextClockPass": "Predajte telefon",
   "versusTextClockRunning": "Čas je skrit. Ustavite se čim bližje petim sekundam.",
   "versusTextClockStart": "Zaženi časovnik",
-  "versusTextClockStop": "STOP!",
+  "versusTextClockStop": "USTAVI!",
   "versusTextClockTarget": "Cilj: 5.000 s",
   "versusTextClover": "detelja",
   "versusTextCoin": "kovanec",
@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Končano",
   "versusTextLightNoReaction": "Brez reakcije",
   "versusTextLightNow": "POJDI!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "TAPNI!",
   "versusTextLightWait": "POČAKAJ",
   "versusTextLower": "Nižje",
   "versusTextMatched": "ujemajo",
@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Oba igralca ustavita svoj premikajoči se marker čim bližje sredini. Na voljo imate 3 poskuse in skupaj 15 sekund. Vsak poskus prinese do 100 točk; največji skupni zmaga.",
   "versusTextPrecisionLast": "Zadnji poskus",
   "versusTextPrecisionPoints": "točke",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "USTAVI!",
   "versusTextPrecisionTarget": "Ustavite premikajoči se marker na sredini",
   "versusTextPushUpDuel": "Sklece dvoboj",
   "versusTextPushUpDuelInfo": "Oba naredita čim več kontroliranih sklec v 20 sekundah. Štejte le pravilno opravljene ponovitve; višja številka zmaga. Ustavite se, če čutite bolečino.",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Tekmovanje v strmenju",
   "versusTextStaringInfo": "Poglejte se v oči. Kdor prvi pomežikne ali se smeje, izgubi.",
   "versusTextStart": "Začetek",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "TAPNI!",
   "versusTextTapRace": "Tap sprint",
   "versusTextTapRaceInfo": "Oba igralca čim hitreje tapkata svoj gumb za 10 sekund. Zmaga najvišji rezultat.",
   "versusTextThumbWar": "Palčeva vojna",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "NIKOLI ŠE NISEM"
+  "yoNuncaUpper": "NIKOLI ŠE NISEM",
+  "rewardShop_reorderPlayers": "Spremeni vrstni red igralcev",
+  "rewardShop_statistics": "Statistika igre",
+  "rewardShop_bottleGame": "Zavrti steklenico",
+  "rewardShop_playTime": "Čas igranja",
+  "rewardShop_features": "Funkcije"
 }

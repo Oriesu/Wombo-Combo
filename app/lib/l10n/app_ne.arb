@@ -477,7 +477,7 @@
   "versusTextCardMatchFalse": "गलत! -1",
   "versusTextCardMatchInfo": "20 सेकेन्डका लागि दुई कार्डहरू हेर्नुहोस्। जब दुवैले समान मान देखाउँछन्, अर्को खेलाडी भन्दा पहिले आफ्नो बटन ट्याप गर्नुहोस्। सही पहिलो ट्यापले 1 अंक कमाउँछ; मानहरू फरक हुँदा ट्याप गर्दा 1 बिन्दु खर्च हुन्छ। उच्चतम स्कोर जित्छ।",
   "versusTextCardMatchRound": "जोडी",
-  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchTap": "जोडी!",
   "versusTextCardRank": "श्रेणी",
   "versusTextCell": "वर्ग",
   "versusTextClockPass": "फोन पास गर्नुहोस्",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "मैले कहिल्यै..."
+  "yoNuncaUpper": "मैले कहिल्यै...",
+  "rewardShop_reorderPlayers": "खेलाडीहरूको क्रम बदल्नुहोस्",
+  "rewardShop_statistics": "खेलको तथ्याङ्क",
+  "rewardShop_bottleGame": "बोतल घुमाउनुहोस्",
+  "rewardShop_playTime": "खेल्ने समय",
+  "rewardShop_features": "सुविधाहरू"
 }

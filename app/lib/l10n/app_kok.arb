@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "हांव केन्नाच... केलें ना"
+  "yoNuncaUpper": "हांव केन्नाच... केलें ना",
+  "rewardShop_reorderPlayers": "खेळगड्यांचो क्रम बदलात",
+  "rewardShop_statistics": "खेळाची आंकडेवारी",
+  "rewardShop_bottleGame": "बाटली घुंवडात",
+  "rewardShop_playTime": "खेळपाचो वेळ",
+  "rewardShop_features": "सुविधा"
 }

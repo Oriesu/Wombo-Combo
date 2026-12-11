@@ -483,7 +483,7 @@
   "versusTextClockPass": "Add át a telefont",
   "versusTextClockRunning": "Az idő el van rejtve. Álljon meg a lehető legközelebb öt másodperchez.",
   "versusTextClockStart": "Indítsa el az időzítőt",
-  "versusTextClockStop": "STOP!",
+  "versusTextClockStop": "ÁLLJ!",
   "versusTextClockTarget": "Cél: 5.000 s",
   "versusTextClover": "lóhere",
   "versusTextCoin": "érme",
@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Mindkét játékos állítsa le a saját mozgó jelzőjét a lehető legközelebb a középponthoz. 3 kísérleted van, összesen 15 másodperced. Minden kísérlet legfeljebb 100 pontot ér; a legtöbb nyer.",
   "versusTextPrecisionLast": "Utolsó próbálkozás",
   "versusTextPrecisionPoints": "pontokat",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "ÁLLJ!",
   "versusTextPrecisionTarget": "Állítsa le a mozgó jelölőt a közepén",
   "versusTextPushUpDuel": "Push-up párbaj",
   "versusTextPushUpDuelInfo": "Mindketten a lehető legtöbb irányított fekvőtámaszt végeznek 20 másodperc alatt. Csak a megfelelően befejezett ismétléseket számolja; a nagyobb szám nyer. Ha fájdalmat érez, hagyja abba.",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ÉN MÉG SOHA"
+  "yoNuncaUpper": "ÉN MÉG SOHA",
+  "rewardShop_reorderPlayers": "Játékosok sorrendjének módosítása",
+  "rewardShop_statistics": "Játékstatisztikák",
+  "rewardShop_bottleGame": "Üvegpörgetés",
+  "rewardShop_playTime": "Játékidő",
+  "rewardShop_features": "Funkciók"
 }

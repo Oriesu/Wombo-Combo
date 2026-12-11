@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "JAU N’HAI MAI..."
+  "yoNuncaUpper": "JAU N’HAI MAI...",
+  "rewardShop_reorderPlayers": "Midar la successiun dals giugaders",
+  "rewardShop_statistics": "Statistica dal gieu",
+  "rewardShop_bottleGame": "Far girar la buttiglia",
+  "rewardShop_playTime": "Temp da gieu",
+  "rewardShop_features": "Funcziuns"
 }

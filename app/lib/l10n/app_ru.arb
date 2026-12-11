@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "Я НИКОГДА НЕ"
+  "yoNuncaUpper": "Я НИКОГДА НЕ",
+  "rewardShop_reorderPlayers": "Изменить порядок игроков",
+  "rewardShop_statistics": "Статистика игры",
+  "rewardShop_bottleGame": "Бутылочка",
+  "rewardShop_playTime": "Время игры",
+  "rewardShop_features": "Функции"
 }

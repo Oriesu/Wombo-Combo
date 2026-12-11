@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "મેં ક્યારેય નથી..."
+  "yoNuncaUpper": "મેં ક્યારેય નથી...",
+  "rewardShop_reorderPlayers": "ખેલાડીઓનો ક્રમ બદલો",
+  "rewardShop_statistics": "રમતના આંકડા",
+  "rewardShop_bottleGame": "બોટલ ફેરવો",
+  "rewardShop_playTime": "રમતનો સમય",
+  "rewardShop_features": "સુવિધાઓ"
 }

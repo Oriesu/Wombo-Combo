@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "АЗ НИКОГА НЕ СЪМ"
+  "yoNuncaUpper": "АЗ НИКОГА НЕ СЪМ",
+  "rewardShop_reorderPlayers": "Пренареждане на играчите",
+  "rewardShop_statistics": "Статистика на играта",
+  "rewardShop_bottleGame": "Завърти бутилката",
+  "rewardShop_playTime": "Време за игра",
+  "rewardShop_features": "Функции"
 }

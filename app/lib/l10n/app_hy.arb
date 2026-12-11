@@ -483,7 +483,7 @@
   "versusTextClockPass": "Հեռախոսը փոխանցեք",
   "versusTextClockRunning": "Ժամանակը թաքնված է. Կանգնեք հնարավորինս մոտ հինգ վայրկյան:",
   "versusTextClockStart": "Սկսել ժամանակաչափը",
-  "versusTextClockStop": "STOP!",
+  "versusTextClockStop": "ԿԱՆԳՆԵՑՐՈ՛Ւ։",
   "versusTextClockTarget": "Նպատակը՝ 5000 վ",
   "versusTextClover": "երեքնուկ",
   "versusTextCoin": "մետաղադրամ",
@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Երկու խաղացողներն էլ կենտրոնին հնարավորինս մոտ կանգնեցնում են իրենց շարժվող նշիչը: Դուք ունեք 3-ական փորձ և ընդհանուր առմամբ 15 վայրկյան: Յուրաքանչյուր փորձ վաստակում է մինչև 100 միավոր; ամենաբարձր ընդհանուր հաղթում է:",
   "versusTextPrecisionLast": "Վերջին փորձը",
   "versusTextPrecisionPoints": "միավորներ",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "ԿԱՆԳՆԵՑՐՈ՛Ւ։",
   "versusTextPrecisionTarget": "Դադարեցրեք շարժվող նշիչը կենտրոնում",
   "versusTextPushUpDuel": "Հրում մենամարտ",
   "versusTextPushUpDuelInfo": "Երկուսն էլ հնարավորինս շատ կառավարվող հրումներ են անում 20 վայրկյանում: Հաշվեք միայն ճիշտ ավարտված կրկնությունները. այնքան բարձր թիվը հաղթում է: Դադարեցրեք, եթե ցավ եք զգում:",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ԵՍ ԵՐԲԵՔ ՉԵՄ..."
+  "yoNuncaUpper": "ԵՍ ԵՐԲԵՔ ՉԵՄ...",
+  "rewardShop_reorderPlayers": "Փոխել խաղացողների հերթականությունը",
+  "rewardShop_statistics": "Խաղի վիճակագրություն",
+  "rewardShop_bottleGame": "Պտտել շիշը",
+  "rewardShop_playTime": "Խաղի ժամանակը",
+  "rewardShop_features": "Գործառույթներ"
 }

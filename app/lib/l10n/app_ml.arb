@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ഞാൻ ഒരിക്കലും... ചെയ്തിട്ടില്ല"
+  "yoNuncaUpper": "ഞാൻ ഒരിക്കലും... ചെയ്തിട്ടില്ല",
+  "rewardShop_reorderPlayers": "കളിക്കാരുടെ ക്രമം മാറ്റുക",
+  "rewardShop_statistics": "കളിയുടെ സ്ഥിതിവിവരക്കണക്കുകൾ",
+  "rewardShop_bottleGame": "കുപ്പി കറക്കുക",
+  "rewardShop_playTime": "കളിച്ച സമയം",
+  "rewardShop_features": "സൗകര്യങ്ങൾ"
 }

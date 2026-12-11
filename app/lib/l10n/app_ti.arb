@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ፈጺመ ኣይ..."
+  "yoNuncaUpper": "ፈጺመ ኣይ...",
+  "rewardShop_reorderPlayers": "ቅደም ተኸተል ተጻወትቲ ቀይር",
+  "rewardShop_statistics": "ስታቲስቲክስ ጸወታ",
+  "rewardShop_bottleGame": "ጠርሙዝ ኣዙር",
+  "rewardShop_playTime": "ግዜ ጸወታ",
+  "rewardShop_features": "ተግባራት"
 }

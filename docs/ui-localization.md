@@ -24,6 +24,8 @@ dart scripts/localization/audit_ui_localizations.dart --strict
 
 The generator reconstructs its output from the ARB source and layout, without requiring the existing generated maps. It rejects missing or unexpected locales, stale layout entries, fallback conflicts and unsupported plural changes instead of silently changing lookup priority.
 
+When checking translation coverage, resolve each key through the locale fallback chain. Regional catalogs can omit labels inherited from their parent. Check identical source and target text in context, since product names, game names and placeholder-only formats can be shared across languages.
+
 Review locale additions, direct override priorities and inherited values explicitly in the layout. Preserve placeholders, ICU plural forms, metadata, locale order and application-specific differences. Compatibility fields `legacyBaseValues` and `literalPlurals` represent exceptional base-map values and literal plural-like strings when required by the layout; do not add or change them without verifying the resulting effective values.
 
 Version the affected ARBs, the generated Dart data file and any intentionally changed layout metadata together.

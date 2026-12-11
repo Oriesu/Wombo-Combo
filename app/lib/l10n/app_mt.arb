@@ -483,7 +483,7 @@
   "versusTextClockPass": "Għaddi t-telefon lil",
   "versusTextClockRunning": "Il-ħin huwa moħbi. Waqqaf kemm jista 'jkun qrib ħames sekondi.",
   "versusTextClockStart": "Ibda l-arloġġ",
-  "versusTextClockStop": "STOP!",
+  "versusTextClockStop": "WAQQAF!",
   "versusTextClockTarget": "Mira: 5.000 s",
   "versusTextClover": "silla",
   "versusTextCoin": "munita",
@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Iż-żewġ plejers iwaqqfu l-markatur li jiċċaqlaq tagħhom stess kemm jista’ jkun qrib iċ-ċentru. Għandek 3 tentattivi kull wieħed u 15-il sekonda b'kollox. Kull tentattiv jaqla’ sa 100 punt; l-ogħla rebħiet totali.",
   "versusTextPrecisionLast": "L-aħħar tentattiv",
   "versusTextPrecisionPoints": "punti",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "WAQQAF!",
   "versusTextPrecisionTarget": "Waqqaf il-markatur li jiċċaqlaq fiċ-ċentru",
   "versusTextPushUpDuel": "Duel push-up",
   "versusTextPushUpDuelInfo": "It-tnejn jagħmlu kemm jista' jkun push-ups kontrollati f'20 sekonda. Għadd biss ripetizzjonijiet kompluti kif suppost; in-numru ogħla jirbaħ. Waqqaf jekk tħoss uġigħ.",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "QATT MA..."
+  "yoNuncaUpper": "QATT MA...",
+  "rewardShop_reorderPlayers": "Ibdel l-ordni tal-plejers",
+  "rewardShop_statistics": "Statistika tal-logħba",
+  "rewardShop_bottleGame": "Dawwar il-flixkun",
+  "rewardShop_playTime": "Ħin tal-logħob",
+  "rewardShop_features": "Funzjonijiet"
 }

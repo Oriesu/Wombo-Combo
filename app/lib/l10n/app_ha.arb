@@ -521,7 +521,7 @@
   "versusTextLightFinished": "An gama",
   "versusTextLightNoReaction": "Babu amsa",
   "versusTextLightNow": "GO!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "TAƁA!",
   "versusTextLightWait": "JIRA",
   "versusTextLower": "Kasa",
   "versusTextMatched": "daidaita",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Gasar kallo",
   "versusTextStaringInfo": "Ku kalli juna cikin idanuwa. Wanda ya fara lumshe ido ko dariya ya bata.",
   "versusTextStart": "Fara",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "TAƁA!",
   "versusTextTapRace": "Matsa gudu",
   "versusTextTapRaceInfo": "Duk 'yan wasan biyu suna matsa maɓallin nasu da sauri da sauri don 10 seconds. Mafi girman maki ya ci nasara.",
   "versusTextThumbWar": "Yakin yatsa",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "BAN TAƁA BA"
+  "yoNuncaUpper": "BAN TAƁA BA",
+  "rewardShop_reorderPlayers": "Canja jerin ’yan wasa",
+  "rewardShop_statistics": "Ƙididdigar wasa",
+  "rewardShop_bottleGame": "Juya kwalba",
+  "rewardShop_playTime": "Lokacin wasa",
+  "rewardShop_features": "Fasaloli"
 }

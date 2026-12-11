@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "NJEJSYM HIŠĆE ŽENJE..."
+  "yoNuncaUpper": "NJEJSYM HIŠĆE ŽENJE...",
+  "rewardShop_reorderPlayers": "Porjad hrarjow změnić",
+  "rewardShop_statistics": "Hrajna statistika",
+  "rewardShop_bottleGame": "Blešu wjerćeć",
+  "rewardShop_playTime": "Hrajny čas",
+  "rewardShop_features": "Funkcije"
 }

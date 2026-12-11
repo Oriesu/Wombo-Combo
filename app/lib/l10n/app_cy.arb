@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Wedi gorffen",
   "versusTextLightNoReaction": "Dim adwaith",
   "versusTextLightNow": "EWCH!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "TAPIA!",
   "versusTextLightWait": "AROS",
   "versusTextLower": "Is",
   "versusTextMatched": "cyfateb",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Cystadleuaeth serennu",
   "versusTextStaringInfo": "Edrychwch ar eich gilydd yn y llygaid. Mae'r cyntaf i blincio neu chwerthin yn colli.",
   "versusTextStart": "Cychwyn",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "TAPIA!",
   "versusTextTapRace": "Tap sbrint",
   "versusTextTapRaceInfo": "Mae'r ddau chwaraewr yn tapio eu botwm eu hunain mor gyflym â phosib am 10 eiliad. Y sgôr uchaf sy'n ennill.",
   "versusTextThumbWar": "Rhyfel bawd",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "DW I ERIOED WEDI..."
+  "yoNuncaUpper": "DW I ERIOED WEDI...",
+  "rewardShop_reorderPlayers": "Aildrefnu chwaraewyr",
+  "rewardShop_statistics": "Ystadegau’r gêm",
+  "rewardShop_bottleGame": "Troelli’r botel",
+  "rewardShop_playTime": "Amser chwarae",
+  "rewardShop_features": "Nodweddion"
 }

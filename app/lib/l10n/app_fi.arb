@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "EN OLE KOSKAAN"
+  "yoNuncaUpper": "EN OLE KOSKAAN",
+  "rewardShop_reorderPlayers": "Muuta pelaajien järjestystä",
+  "rewardShop_statistics": "Pelitilastot",
+  "rewardShop_bottleGame": "Pyöritä pulloa",
+  "rewardShop_playTime": "Peliaika",
+  "rewardShop_features": "Ominaisuudet"
 }

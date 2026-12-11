@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Klaar",
   "versusTextLightNoReaction": "Geen reaksie nie",
   "versusTextLightNow": "GAAN!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "TIK!",
   "versusTextLightWait": "WAG",
   "versusTextLower": "Laer",
   "versusTextMatched": "ooreenstem",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Staar kompetisie",
   "versusTextStaringInfo": "Kyk mekaar in die oë. Die eerste wat knip of lag, verloor.",
   "versusTextStart": "Begin",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "TIK!",
   "versusTextTapRace": "Tik sprint",
   "versusTextTapRaceInfo": "Albei spelers tik hul eie knoppie so vinnig as moontlik vir 10 sekondes. Die hoogste telling wen.",
   "versusTextThumbWar": "Duim oorlog",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "EK HET NOG NOOIT"
+  "yoNuncaUpper": "EK HET NOG NOOIT",
+  "rewardShop_reorderPlayers": "Verander die volgorde van spelers",
+  "rewardShop_statistics": "Spelstatistiek",
+  "rewardShop_bottleGame": "Draai die bottel",
+  "rewardShop_playTime": "Speeltyd",
+  "rewardShop_features": "Funksies"
 }
