@@ -350,9 +350,9 @@ class AppTopBar extends StatelessWidget {
                       SizedBox(width: buttonGap),
                       if (showBottle) ...[
                         IconButton(key: const ValueKey('bottle-game-button'), tooltip: context.l10n.shopText(RewardShop.bottle),
-                          onPressed: canPlay ? () => showBottleGameOverlay(context, players: players) : null, padding: EdgeInsets.zero,
+                          onPressed: () => showBottleGameOverlay(context), padding: EdgeInsets.zero,
                           constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
-                          icon: BottleGraphic(size: scaledIconSize, color: canPlay ? iconAccent : iconAccent.withValues(alpha: 0.4))),
+                          icon: BottleGraphic(size: scaledIconSize, color: iconAccent)),
                         SizedBox(width: buttonGap)
                       ],
                       if (showWheel) ...[
