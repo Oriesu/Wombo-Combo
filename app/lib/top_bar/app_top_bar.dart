@@ -1,13 +1,12 @@
 import '../common/notification_dot.dart';
 import '../achievements/achievement_service.dart';
+import '../achievements/achievement_catalog.dart';
 import '../achievements/reward_shop.dart';
 import 'first_visit_notices.dart';
-import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import '../common/screen_components.dart';
 import '../common/layout_metrics.dart';
-import '../common/horizontal_scroll_region.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'appearance/appearance_overlay.dart';
@@ -32,6 +31,8 @@ import 'game_statistics_overlay.dart';
 import '../screens/games/games_screen.dart';
 import '../common/webp_icon.dart';
 
+enum _TopBarAction { statistics, achievements, bugReport, privacy, support, appearance, volume, language, github, googlePlay, appStore }
+
 class AppTopBar extends StatelessWidget {
   const AppTopBar({
     super.key,
@@ -41,14 +42,6 @@ class AppTopBar extends StatelessWidget {
 
   final bool showTitle;
   final BugDiagnosticsBuilder? bugDiagnosticsBuilder;
-
-  Widget _sectionIcon(TopBarSection section, String asset, Color color, double size) => ListenableBuilder(
-    listenable: FirstVisitNotices.instance,
-    builder: (context, child) => NotificationDot(
-      size: size, visible: FirstVisitNotices.instance.pending(section), dotKey: ValueKey('${section.name}-notice-dot'), child: child!
-    ),
-    child: WebpIcon(asset, color: color, size: size)
-  );
 
   void _showLanguageOverlay(BuildContext context) {
     final localeScope = AppLocaleScope.of(context);
@@ -89,23 +82,125 @@ class AppTopBar extends StatelessWidget {
     }
   }
 
-  Widget _webLinkButton(BuildContext context, String label, String asset, Color accent, double size, double iconSize, String? url) {
-    return IconButton(
-      tooltip: label,
-      onPressed: url == null ? null : () => _openWebLink(context, url),
-      color: accent,
-      disabledColor: accent.withValues(alpha: 0.4),
-      iconSize: iconSize,
-      padding: EdgeInsets.zero,
-      constraints: BoxConstraints.tightFor(width: size, height: size),
-      icon: WebpIcon(asset, color: url == null ? accent.withValues(alpha: 0.4) : accent)
-    );
-  }
-
   String _volumeIcon(double volume) {
     if (volume <= 0) return 'ui_volume_xmark.webp';
     if (volume < 0.75) return 'ui_volume_low.webp';
     return 'ui_volume_high.webp';
+  }
+
+  Future<void> _selectAction(BuildContext context, _TopBarAction action) async {
+    if (!context.mounted) return;
+    switch (action) {
+      case _TopBarAction.statistics:
+        showGameStatisticsOverlay(context);
+        return;
+      case _TopBarAction.achievements:
+        await openAchievements(context);
+        return;
+      case _TopBarAction.bugReport:
+        _openBugReport(context);
+        return;
+      case _TopBarAction.privacy:
+        AppAudioController.instance.playTick();
+        await AdMobConsentManager.instance.showPrivacyOptions();
+        AppAudioController.instance.playTick();
+        return;
+      case _TopBarAction.support:
+        showSupportOverlay(context);
+        return;
+      case _TopBarAction.appearance:
+        showAppearanceOverlay(context);
+        return;
+      case _TopBarAction.volume:
+        await AppVolumeController.instance.cycle();
+        AppAudioController.instance.playTick();
+        return;
+      case _TopBarAction.language:
+        _showLanguageOverlay(context);
+        return;
+      case _TopBarAction.github:
+        await _openWebLink(context, 'https://github.com/Oriesu/Wombo-Combo');
+        return;
+      case _TopBarAction.googlePlay:
+        await _openWebLink(context, 'https://play.google.com/store/apps/details?id=com.javiersanchez.wombo_combo&hl=es&pli=1');
+        return;
+      case _TopBarAction.appStore:
+        return;
+    }
+  }
+
+  Widget _actionsMenu(BuildContext context, {required bool showStats, required double controlSize, required double iconSize, required Color iconAccent}) {
+    final notices = FirstVisitNotices.instance;
+    final connection = AppConnectionController.instance;
+    final consent = AdMobConsentManager.instance;
+    final volume = AppVolumeController.instance;
+    return ListenableBuilder(
+      listenable: Listenable.merge([
+        notices, AppEventThemeController.instance, volume,
+        if (!usesWebGameLayout) ...[connection, consent]
+      ]),
+      builder: (context, _) => FutureBuilder<AchievementRewards>(
+        future: AchievementService.instance.rewards,
+        builder: (context, snapshot) {
+          final achievementsPending = (snapshot.data?.hasPending ?? false) || AchievementService.instance.hasFreeShopOffer;
+          final pending = achievementsPending || TopBarSection.values.any(notices.pending);
+          final languageCode = AppLocaleScope.of(context).activeLocale.languageCode.toUpperCase();
+          final menuInk = Theme.of(context).colorScheme.onSurface;
+          final menuIconSize = iconSize.clamp(20.0, 32.0).toDouble();
+          Widget asset(String name, {bool enabled = true}) => WebpIcon(name, size: menuIconSize,
+            color: enabled ? menuInk : menuInk.withValues(alpha: 0.38));
+          PopupMenuItem<_TopBarAction> item(_TopBarAction action, String label, Widget icon, {bool hasNotice = false, bool enabled = true, String? dotKey}) =>
+            PopupMenuItem<_TopBarAction>(
+              key: ValueKey(action == _TopBarAction.statistics ? 'game-statistics-button' : 'top-bar-menu-${action.name}'),
+              value: action,
+              enabled: enabled,
+              child: Row(children: [
+                NotificationDot(size: menuIconSize, visible: hasNotice,
+                  dotKey: ValueKey(dotKey ?? '${action.name}-notice-dot'), child: icon),
+                const SizedBox(width: 12),
+                Expanded(child: Text(label))
+              ])
+            );
+          return SizedBox.square(
+            dimension: controlSize,
+            child: PopupMenuButton<_TopBarAction>(
+              key: const ValueKey('top-bar-menu-button'),
+              tooltip: MaterialLocalizations.of(context).showMenuTooltip,
+              padding: EdgeInsets.zero,
+              iconSize: iconSize,
+              position: PopupMenuPosition.under,
+              icon: NotificationDot(
+                size: iconSize, visible: pending, dotKey: const ValueKey('top-bar-menu-pending-dot'),
+                child: Icon(Icons.menu, size: iconSize, color: iconAccent)
+              ),
+              onSelected: (action) => _selectAction(context, action),
+              itemBuilder: (context) => [
+                if (showStats)
+                  item(_TopBarAction.statistics, context.l10n.shopText(RewardShop.stats), Icon(Icons.bar_chart, size: menuIconSize, color: menuInk)),
+                item(_TopBarAction.achievements, context.l10n.achievementsTitle, asset('ui_trophy.webp'),
+                  hasNotice: achievementsPending, dotKey: 'trophy-pending-dot'),
+                if (connection.hasConnection)
+                  item(_TopBarAction.bugReport, context.l10n.bugReportTitle, asset('ui_bug.webp')),
+                if (consent.privacyOptionsRequired)
+                  item(_TopBarAction.privacy, context.l10n.privacyOptionsTooltip, asset('ui_privacy_tip_outlined.webp')),
+                item(_TopBarAction.support, context.l10n.supportProjectTooltip, asset('ui_mug_hot.webp'),
+                  hasNotice: notices.pending(TopBarSection.support)),
+                item(_TopBarAction.appearance, context.l10n.appearanceTitle, asset('ui_palette_outlined.webp'),
+                  hasNotice: notices.pending(TopBarSection.appearance)),
+                item(_TopBarAction.volume, context.l10n.volumeTooltip, asset(_volumeIcon(volume.volume))),
+                item(_TopBarAction.language, '${context.l10n.choose}: $languageCode', asset('ui_public.webp'),
+                  hasNotice: notices.pending(TopBarSection.language)),
+                if (usesWebGameLayout) ...[
+                  item(_TopBarAction.github, 'GitHub', asset('ui_github.webp')),
+                  item(_TopBarAction.googlePlay, 'Google Play', asset('ui_google_play.webp')),
+                  item(_TopBarAction.appStore, 'App Store', asset('ui_app_store.webp', enabled: false), enabled: false)
+                ]
+              ]
+            )
+          );
+        }
+      )
+    );
   }
 
   @override
@@ -119,16 +214,11 @@ class AppTopBar extends StatelessWidget {
     final showWheel = players.length >= 2 && AchievementService.instance.owns(RewardShop.wheel);
     final showBottle = players.length >= 2 && AchievementService.instance.owns(RewardShop.bottle);
     final showStats = AchievementService.instance.owns(RewardShop.stats);
-    final localeScope = AppLocaleScope.of(context);
-    final languageCode = localeScope.activeLocale.languageCode.toUpperCase();
     final topInset = MediaQuery.paddingOf(context).top;
     final barWidth = LayoutMetrics.screenWidth(context);
     final sideInset = barWidth * LayoutMetrics.outerGutter;
     final verticalInset = LayoutMetrics.screenH(context, 8);
     final buttonGap = topBarButtonGap(context);
-    final languageInset = barWidth * (6 / LayoutMetrics.referenceWidth);
-    final languageGap = barWidth * (5 / LayoutMetrics.referenceWidth);
-    final textScaler = MediaQuery.textScalerOf(context);
 
     final iconAccent = AppEventPalette.topBarIcon(context);
     final scaledIconSize = LayoutMetrics.topBarIconSize(context);
@@ -190,168 +280,13 @@ class AppTopBar extends StatelessWidget {
                 )
               ),
               Expanded(
-                child: LayoutBuilder(
-                  builder: (context, remainingConstraints) => Row(
-                    textDirection: TextDirection.ltr,
-                    children: [
-                      Expanded(
-                        child: showTitle ? Padding(
-                          padding: EdgeInsets.symmetric(horizontal: buttonGap, vertical: LayoutMetrics.screenH(context, 2)),
-                          child: Text('Wombo Combo', style: topBarTextStyle, maxLines: 1, overflow: TextOverflow.ellipsis)
-                        ) : const SizedBox.shrink()
-                      ),
-                      AnimatedBuilder(
-                        animation: usesWebGameLayout ? AppVolumeController.instance : Listenable.merge([
-                          AppConnectionController.instance,
-                          AdMobConsentManager.instance,
-                          AppVolumeController.instance
-                        ]),
-                        builder: (context, child) {
-                          final connectionController = AppConnectionController.instance;
-                          final consentManager = AdMobConsentManager.instance;
-                          final volumeController = AppVolumeController.instance;
-
-                          final languagePainter = TextPainter(
-                            text: TextSpan(text: languageCode, style: topBarTextStyle),
-                            textDirection: Directionality.of(context),
-                            textScaler: textScaler,
-                            maxLines: 1
-                          )..layout();
-                          final languageTextWidth = languagePainter.width;
-                          languagePainter.dispose();
-                          final regularButtons = 4 + (showStats ? 1 : 0) + (connectionController.hasConnection ? 1 : 0) + (consentManager.privacyOptionsRequired ? 1 : 0);
-                          final baseActionWidth = regularButtons * (controlSize + buttonGap) + 2 * languageInset + scaledIconSize + languageGap +
-                            languageTextWidth + buttonGap;
-                          // The outer Row has already laid out the leading controls.
-                          // Use their actual remaining space, including Material tap-target sizing.
-                          final availableWidth = remainingConstraints.maxWidth;
-                          final actionWidth = baseActionWidth + (usesWebGameLayout ? 3 * (controlSize + buttonGap) : 0);
-
-                          final titleReserve = usesWebGameLayout && showTitle ? math.max(0.0, availableWidth - baseActionWidth) : 0.0;
-
-                          return SizedBox(
-                            width: math.min(availableWidth - titleReserve, actionWidth),
-                            child: HorizontalScrollRegion(
-                              reverse: true,
-                              child: Row(
-                                mainAxisSize: MainAxisSize.min,
-                                children: [
-                                  // Share the horizontal scrollbar inset and alignment of the other icons.
-                                  if (showStats) ...[
-                                    IconButton(key: const ValueKey('game-statistics-button'), tooltip: context.l10n.shopText(RewardShop.stats),
-                                      onPressed: () => showGameStatisticsOverlay(context), padding: EdgeInsets.zero,
-                                      constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
-                                      icon: Icon(Icons.bar_chart, size: scaledIconSize, color: iconAccent)),
-                                    SizedBox(width: buttonGap)
-                                  ],
-                                  AchievementsTrophyButton(size: controlSize, iconSize: scaledIconSize),
-                                  SizedBox(width: buttonGap),
-                                  if (connectionController.hasConnection) ...[
-                                    IconButton(
-                                      tooltip: context.l10n.bugReportTitle,
-                                      onPressed: () => _openBugReport(context),
-                                      color: iconAccent,
-                                      iconSize: scaledIconSize,
-                                      padding: EdgeInsets.zero,
-                                      constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
-                                      icon: WebpIcon('ui_bug.webp', color: iconAccent)
-                                    ),
-                                    SizedBox(width: buttonGap)
-                                  ],
-                                  if (consentManager.privacyOptionsRequired) ...[
-                                    IconButton(
-                                      tooltip: context.l10n.privacyOptionsTooltip,
-                                      onPressed: () async {
-                                        AppAudioController.instance.playTick();
-                                        await consentManager.showPrivacyOptions();
-                                        AppAudioController.instance.playTick();
-                                      },
-                                      color: iconAccent,
-                                      iconSize: scaledIconSize,
-                                      padding: EdgeInsets.zero,
-                                      constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
-                                      icon: WebpIcon('ui_privacy_tip_outlined.webp', color: iconAccent)
-                                    ),
-                                    SizedBox(width: buttonGap)
-                                  ],
-                                  IconButton(
-                                    tooltip: context.l10n.supportProjectTooltip,
-                                    onPressed: () => showSupportOverlay(context),
-                                    color: iconAccent,
-                                    iconSize: scaledIconSize,
-                                    padding: EdgeInsets.zero,
-                                    constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
-                                    icon: _sectionIcon(TopBarSection.support, 'ui_mug_hot.webp', iconAccent, scaledIconSize)
-                                  ),
-                                  SizedBox(width: buttonGap),
-                                  IconButton(
-                                    tooltip: context.l10n.appearanceTitle,
-                                    onPressed: () => showAppearanceOverlay(context),
-                                    color: iconAccent,
-                                    iconSize: scaledIconSize,
-                                    padding: EdgeInsets.zero,
-                                    constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
-                                    icon: _sectionIcon(TopBarSection.appearance, 'ui_palette_outlined.webp', iconAccent, scaledIconSize)
-                                  ),
-                                  SizedBox(width: buttonGap),
-                                  IconButton(
-                                    tooltip: context.l10n.volumeTooltip,
-                                    onPressed: () async {
-                                      await volumeController.cycle();
-                                      AppAudioController.instance.playTick();
-                                    },
-                                    color: iconAccent,
-                                    iconSize: scaledIconSize,
-                                    padding: EdgeInsets.zero,
-                                    constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
-                                    icon: WebpIcon(_volumeIcon(volumeController.volume), color: iconAccent)
-                                  ),
-                                  SizedBox(width: buttonGap),
-                                  Semantics(
-                                    button: true,
-                                    label: '${context.l10n.choose}: $languageCode',
-                                    onTap: () => _showLanguageOverlay(context),
-                                    child: ExcludeSemantics(
-                                      child: GestureDetector(
-                                        behavior: HitTestBehavior.opaque,
-                                        onTap: () => _showLanguageOverlay(context),
-                                        child: ConstrainedBox(
-                                          constraints: BoxConstraints(minHeight: controlSize),
-                                          child: Padding(
-                                            padding: EdgeInsets.symmetric(horizontal: languageInset, vertical: LayoutMetrics.screenH(context, 6)),
-                                            child: Row(
-                                              mainAxisSize: MainAxisSize.min,
-                                              children: [
-                                                _sectionIcon(TopBarSection.language, 'ui_public.webp', iconAccent, scaledIconSize),
-                                                SizedBox(width: languageGap),
-                                                Text(languageCode, style: topBarTextStyle)
-                                              ]
-                                            )
-                                          )
-                                        )
-                                      )
-                                    )
-                                  ),
-                                  if (usesWebGameLayout) ...[
-                                    SizedBox(width: buttonGap),
-                                    _webLinkButton(context, 'GitHub', 'ui_github.webp', iconAccent, controlSize, scaledIconSize,
-                                      'https://github.com/Oriesu/Wombo-Combo'),
-                                    SizedBox(width: buttonGap),
-                                    _webLinkButton(context, 'Google Play', 'ui_google_play.webp', iconAccent, controlSize, scaledIconSize,
-                                      'https://play.google.com/store/apps/details?id=com.javiersanchez.wombo_combo&hl=es&pli=1'),
-                                    SizedBox(width: buttonGap),
-                                    _webLinkButton(context, 'App Store', 'ui_app_store.webp', iconAccent, controlSize, scaledIconSize, null)
-                                  ]
-                                ]
-                              )
-                            )
-                          );
-                        }
-                      )
-                    ]
-                  )
-                )
-              )
+                child: showTitle ? Padding(
+                  padding: EdgeInsets.symmetric(horizontal: buttonGap, vertical: LayoutMetrics.screenH(context, 2)),
+                  child: Text('Wombo Combo', style: topBarTextStyle, maxLines: 1, overflow: TextOverflow.ellipsis)
+                ) : const SizedBox.shrink()
+              ),
+              _actionsMenu(context, showStats: showStats, controlSize: controlSize,
+                iconSize: scaledIconSize, iconAccent: iconAccent)
             ]
           )
         )
