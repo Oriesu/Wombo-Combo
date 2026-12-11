@@ -71,7 +71,7 @@
   "achievementTitle_truth_seeker": "ᏚᏳᎪᏛ ᎠᎴ ᎠᏓᏅᏖᏗ: ᏚᏳᎪᏛ ᎤᏲᎲᏍᎩ",
   "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ᎤᏂᎦᏗ ᏫᏂᎵᏍᏆᏗ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ᎠᏓᏂᎸᏨ",
-  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo ᎠᏂᏏᎾᏌᏅ",
   "achievementTitle_wombo_combo_rulebook": "Wombo Combo ᏗᎧᏃᎮᏗ ᏗᏓᏁᎶᏗ",
   "add": "ᎯᏐᏅ",
   "addNamesHint": "ᏗᏙᎥ ᎯᏐᏅ",
@@ -507,5 +507,11 @@
   },
   "yoNuncaUpper": "Ꮭ ᎢᎸᎯᏳ... ᏱᏆᏛᏁᎸ",
   "achievementDescription_generic_impostor_played": "ᎦᏰᎪᎩ ᏌᏊ ᎢᏳ ᎯᏁᏟᏴ.",
-  "achievementDescription_generic_versus_played": "VS ᏌᏊ ᎢᏳ ᎯᏁᏟᏴ."
+  "achievementDescription_generic_versus_played": "VS ᏌᏊ ᎢᏳ ᎯᏁᏟᏴ.",
+  "rewardShop_buy": "ᏣᏩᎯ",
+  "rewardShop_gift": "ᏗᏍᏔᏲᎯ",
+  "achievementTitle_impostor_all": "ᎦᏰᎪᎩ: ᎠᏂᎩᏍᏗ",
+  "achievementTitle_generic_versus_played": "VS: ᎢᎬᏱᎢ ᎤᏙᏢᏒ",
+  "versusTextDiceDuel": "ᏗᎦᎵᏍᏓᏴᏗ ᎤᏙᏢᏒ",
+  "rewardShop_playTime": "ᏗᏁᏟᏴᏍᏗ ᎢᏳᎪᏗ"
 }

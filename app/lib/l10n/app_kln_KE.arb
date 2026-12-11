@@ -486,5 +486,14 @@
   "rewardShop_billiards": "Mpiret ab biliadi",
   "rewardShop_disco": "Mpiret ab disco",
   "rewardShop_playTime": "Kasarta ab ureryet",
-  "rewardShop_soda": "Chupait ab soda"
+  "rewardShop_soda": "Chupait ab soda",
+  "achievementTitle_impostor_all": "Chito ne ma mi ng'alek: Ne bo ng'alek tugul",
+  "achievementTitle_impostor_role_master": "Chito ne ngen boisiosiek tugul",
+  "achievementDescription_filthy_rich": "Tiny pointisiek 1,000 en sait agenge.",
+  "achievementTitle_minigame_explorer": "Chito ne geer ureriosiek che mengechen",
+  "rewardShop_joker": "Joker",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_bowling": "Pinit ab bowling",
+  "rewardShop_bottleGame": "Urerietab chupait",
+  "rewardShop_statistics": "Nambaisiekab ureriet"
 }

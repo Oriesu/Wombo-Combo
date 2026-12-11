@@ -675,9 +675,12 @@
     "chr": [
       "achievementDescription_generic_impostor_played",
       "achievementDescription_generic_versus_played",
+      "achievementTitle_generic_versus_played",
+      "achievementTitle_impostor_all",
       "versusTextBlackjack",
       "versusTextBlackjackHit",
       "versusTextBlackjackStand",
+      "versusTextDiceDuel",
       "versusTextDiceRoll"
     ],
     "cs": [
@@ -1629,6 +1632,7 @@
       "achievementDescription_generic_versus_played",
       "achievementEasterEgg",
       "achievementTitle_generic_versus_played",
+      "achievementTitle_impostor_all",
       "versusTextBlackjack",
       "versusTextBlackjackHit",
       "versusTextBlackjackStand"
@@ -3385,9 +3389,12 @@
       "achievementDescription_generic_all_played",
       "achievementDescription_generic_impostor_played",
       "achievementDescription_generic_versus_played",
+      "achievementTitle_generic_versus_played",
+      "achievementTitle_impostor_all",
       "versusTextBlackjack",
       "versusTextBlackjackHit",
       "versusTextBlackjackStand",
+      "versusTextDiceDuel",
       "versusTextDiceRoll"
     ],
     "cs": [
@@ -4384,6 +4391,7 @@
       "achievementDescription_generic_versus_played",
       "achievementEasterEgg",
       "achievementTitle_generic_versus_played",
+      "achievementTitle_impostor_all",
       "versusTextBlackjack",
       "versusTextBlackjackHit",
       "versusTextBlackjackStand"
