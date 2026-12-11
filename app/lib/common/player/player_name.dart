@@ -23,8 +23,12 @@ class PlayerName extends StatelessWidget {
     double? fontSize, int? maxLines, TextOverflow? overflow, bool opensAvatarSelector = true}) {
     final visual = _visualSpan(context, name, players: players, imagePath: imagePath, style: style, fontSize: fontSize);
     if (visual.children == null || !opensAvatarSelector) return visual;
+    // The inline avatar has its own Material; pass the intended text style
+    // explicitly so it does not depend on the surrounding route's defaults.
+    final inlineStyle = (Theme.of(context).textTheme.bodyMedium ?? const TextStyle())
+        .merge(style).copyWith(inherit: false, fontSize: fontSize ?? style?.fontSize);
     return WidgetSpan(alignment: PlaceholderAlignment.middle, child: PlayerAvatarTarget(name: name, players: players,
-      child: Text.rich(visual, style: style?.copyWith(fontSize: fontSize) ?? TextStyle(fontSize: fontSize),
+      child: Text.rich(visual, style: inlineStyle,
         textScaler: TextScaler.noScaling, maxLines: maxLines, overflow: overflow)));
   }
 

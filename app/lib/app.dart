@@ -219,10 +219,17 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
                     highContrast: appearance.effectiveHighContrast,
                     textScaler: LocaleTypography.textScalerFor(stableContext, _uiLocale)
                   ),
-                  child: LightButtonColors(child: HalloweenAnimationOverlay(
-                    enabled: AppEventPalette.isHalloween,
-                    child: child
-                  ))
+                  // Route builders may resolve text styles before entering a
+                  // Scaffold or Material. Supply real theme typography at
+                  // the navigator root instead of WidgetsApp's error style.
+                  child: DefaultTextStyle(
+                    style: (Theme.of(stableContext).textTheme.bodyMedium ?? const TextStyle())
+                        .copyWith(inherit: false),
+                    child: LightButtonColors(child: HalloweenAnimationOverlay(
+                      enabled: AppEventPalette.isHalloween,
+                      child: child
+                    ))
+                  )
                 )
               )
             )

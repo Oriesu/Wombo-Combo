@@ -289,6 +289,8 @@ class AdaptiveScrollableText extends StatelessWidget {
       builder: (context, constraints) {
         final textScaler = MediaQuery.textScalerOf(context);
         final textDirection = Directionality.of(context);
+        final resolvedStyle = (Theme.of(context).textTheme.bodyMedium ?? const TextStyle())
+            .merge(style).copyWith(inherit: false);
         final maxWidth = constraints.hasBoundedWidth ? constraints.maxWidth : double.infinity;
         final maxHeight = constraints.hasBoundedHeight ? constraints.maxHeight : double.infinity;
 
@@ -296,7 +298,7 @@ class AdaptiveScrollableText extends StatelessWidget {
           final painter = TextPainter(
             text: TextSpan(
               text: text,
-              style: style.copyWith(fontSize: fontSize)
+              style: resolvedStyle.copyWith(fontSize: fontSize)
             ),
             textAlign: textAlign,
             textDirection: textDirection,
@@ -316,16 +318,17 @@ class AdaptiveScrollableText extends StatelessWidget {
 
         final inline = spanBuilder?.call(context, fontSize);
         if (inline != null) {
-          return SingleChildScrollView(primary: false, child: DefaultTextStyle.merge(
-            style: style.copyWith(fontSize: fontSize),
-            child: Text.rich(inline, textAlign: textAlign, softWrap: softWrap)
+          return SingleChildScrollView(primary: false, child: Text.rich(
+            inline,
+            style: resolvedStyle.copyWith(fontSize: fontSize),
+            textAlign: textAlign, softWrap: softWrap
           ));
         }
 
         final needsScroll = !fits(fontSize);
         final textWidget = easterDareText(Text(
           text,
-          style: style.copyWith(fontSize: fontSize),
+          style: resolvedStyle.copyWith(fontSize: fontSize),
           textAlign: textAlign,
           softWrap: softWrap,
           maxLines: needsScroll ? null : maxLines,
