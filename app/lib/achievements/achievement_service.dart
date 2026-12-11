@@ -16,6 +16,7 @@ import 'achievement_remote_queue.dart';
 import 'achievement_remote_progress.dart';
 import 'cloud_progress.dart';
 import 'cloud_progress_store.dart';
+import 'game_stats_reporter.dart';
 
 class AchievementService extends ChangeNotifier {
   AchievementService._();
@@ -35,6 +36,7 @@ class AchievementService extends ChangeNotifier {
   String? get artworkOwner => _artworkOwner;
   int get artworkRevision => _artworkRevision;
   Timer? _cloudTimer;
+  Timer? _gameStatsProgressTimer;
   bool _cloudDirty = false;
   bool _achievementDirty = false;
   Timer? _retryTimer;
@@ -150,7 +152,9 @@ class AchievementService extends ChangeNotifier {
     if (credited) recoverOnReconnect();
   }
 
-  Future<void> recordPlayTime(Duration elapsed) => _enqueue(() async {
+  Future<void> recordPlayTime(Duration elapsed) {
+    final statsOwner = GameStatsReporter.owner;
+    return _enqueue(() async {
     await _ensureInitialized();
     if (elapsed.inMilliseconds <= 0) return;
     final previous = _cloudStore.playMilliseconds;
@@ -161,6 +165,7 @@ class AchievementService extends ChangeNotifier {
       await _prefs!.reload();
       rethrow;
     }
+    GameStatsReporter.totalTime(elapsed, owner: statsOwner);
     final hoursEarned = updated ~/ Duration.millisecondsPerHour - previous ~/ Duration.millisecondsPerHour;
     if (hoursEarned > 0) {
       refreshRewards();
@@ -169,7 +174,8 @@ class AchievementService extends ChangeNotifier {
         await _syncRemote(AchievementSyncUpdate(unlock: {AchievementKeys.filthyRich}));
       }
     }
-  }, refresh: false);
+    }, refresh: false);
+  }
 
   static const _selectionKey = 'reward_shop_selection_v1';
 
@@ -221,9 +227,33 @@ class AchievementService extends ChangeNotifier {
     }
   });
 
+  double gameProgressFraction(AchievementSyncUpdate progress) {
+    final completed = achievementEntries.where((item) => item.isComplete(progress)).length;
+    final mechanics = RewardShop.mechanics.keys.where(owns).length;
+    final total = achievementEntries.length + RewardShop.mechanics.length + RewardShop.images.length;
+    return total == 0 ? 0.0 : (completed + mechanics + ownedImages.length) / total;
+  }
+
+  void _scheduleGameStatsProgress() {
+    if (GameStatsReporter.owner == null) return;
+    _gameStatsProgressTimer ??= Timer(const Duration(seconds: 1), () {
+      _gameStatsProgressTimer = null;
+      final owner = GameStatsReporter.owner;
+      if (owner == null) return;
+      unawaited(rewards.then<void>((value) {
+        if (GameStatsReporter.owner == owner) {
+          GameStatsReporter.progress((gameProgressFraction(value.progress) * 100).round());
+        }
+      }).catchError((Object error) {
+        debugPrint('[WCGameStats] progress unavailable: ${error.runtimeType}');
+      }));
+    });
+  }
+
   void refreshRewards() {
     _rewards = null;
     notifyListeners();
+    _scheduleGameStatsProgress();
   }
 
   Future<void> claim(AchievementEntry item) => _enqueue(() async {
@@ -464,9 +494,13 @@ class AchievementService extends ChangeNotifier {
     await _ensureInitialized();
     final session = await AchievementBackend.session(interactive: interactive, initial: initial);
     _sessionReady = false;
-    if (session == null) return null;
+    if (session == null) {
+      GameStatsReporter.setOwner(null);
+      return null;
+    }
     final owner = session.playerId;
     if (owner == null || !_cloudStore.acceptsOwner(owner)) {
+      GameStatsReporter.setOwner(null);
       _remoteProgress.apply(const RemoteAchievementSnapshot(playerId: null));
       _artworkOwner = null;
       refreshRewards();
@@ -478,6 +512,8 @@ class AchievementService extends ChangeNotifier {
       refreshRewards();
     }
     _sessionReady = true;
+    GameStatsReporter.setOwner(owner);
+    _scheduleGameStatsProgress();
     return owner;
   }
 
@@ -494,6 +530,7 @@ class AchievementService extends ChangeNotifier {
     }
     final remote = await AchievementBackend.loadRemoteProgress();
     if (remote != null && remote.playerId != owner) {
+      GameStatsReporter.setOwner(null);
       _sessionReady = false;
       _artworkOwner = null;
       _remoteProgress.apply(const RemoteAchievementSnapshot(playerId: null));
