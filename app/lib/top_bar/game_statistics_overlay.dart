@@ -102,8 +102,7 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
     final completed = achievementEntries.where((item) => item.isComplete(rewards.progress)).length;
     final mechanics = RewardShop.mechanics.keys.where(service.owns).length;
     final images = service.ownedImages.length;
-    final total = achievementEntries.length + RewardShop.mechanics.length + RewardShop.images.length;
-    final fraction = (completed + mechanics + images) / total;
+    final fraction = service.gameProgressFraction(rewards.progress);
     return _section(labels[0], [
       Center(child: SizedBox.square(dimension: 104, child: Stack(alignment: Alignment.center, children: [
         SizedBox.expand(child: CircularProgressIndicator(value: fraction, strokeWidth: 9,
@@ -162,6 +161,7 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
           ('count:impostor', l.gameImpostor), ('count:horseRace', l.gameHorseRace),
           ('count:roulette', '${l.gameDrinkRoulette} · ${labels[17]}'),
           ('count:versusGeneration', labels[12]), ('count:womboCombo', l.gameWomboCombo),
+          if (service.owns(RewardShop.bottle)) ('count:bottle', '${l.shopText(RewardShop.bottle)} · ${labels[17]}'),
           if (service.owns(RewardShop.wheel)) ('count:fortuneWheel', '${l.shopText(RewardShop.wheel)} · ${labels[17]}')
         ]),
         _expandable(labels[13], [

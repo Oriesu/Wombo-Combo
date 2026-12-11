@@ -2,6 +2,8 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'game_stats_reporter.dart';
+
 class GameStatistics extends ChangeNotifier {
   GameStatistics._();
   static final instance = GameStatistics._();
@@ -28,6 +30,7 @@ class GameStatistics extends ChangeNotifier {
   }
 
   Future<void> _add(Map<String, int> increments) {
+    final owner = GameStatsReporter.owner;
     final next = _queue.then((_) async {
       final prefs = await SharedPreferences.getInstance();
       final updated = _decode(prefs.getString(storageKey));
@@ -38,6 +41,7 @@ class GameStatistics extends ChangeNotifier {
         throw StateError('Could not persist game statistics');
       }
       _counts = updated;
+      GameStatsReporter.activity(increments, owner: owner);
       notifyListeners();
     });
     _queue = next.catchError((Object error) { debugPrint('Game statistics: $error'); });
@@ -50,6 +54,7 @@ class GameStatistics extends ChangeNotifier {
 
   void prompt(String pool) => _add({'prompt:$pool': 1});
   void cell(String type) => _add({'cell:$type': 1});
+  void bottleSpin() => _add({'count:bottle': 1});
   void generation() => _add({'count:versusGeneration': 1});
   void versus(String challenge) => _add({'versus:$challenge': 1});
 

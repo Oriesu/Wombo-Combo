@@ -28,6 +28,7 @@ class PlayGamesBridge(
         PlayGamesConfiguration.CHANNEL,
     )
 
+    private val gameStats = PlatformGameStatsReporter(activity)
     private val cloud = CloudProgressBridge(activity)
     private val artwork = AchievementArtworkBridge(activity)
     private val sessionWaiters = mutableListOf<MethodChannel.Result>()
@@ -72,6 +73,8 @@ class PlayGamesBridge(
                     call.argument<Boolean>("initial") == true,
                     result
                 )
+
+                "recordGameStats" -> gameStats.record(call.arguments, result)
 
                 "syncAchievements" -> syncAchievements(call.arguments, result)
 
