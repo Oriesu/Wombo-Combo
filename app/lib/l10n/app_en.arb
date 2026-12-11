@@ -501,7 +501,6 @@
   "versusTextClockStart": "Start timer",
   "versusTextClockStop": "STOP!",
   "versusTextClockTarget": "Target: 5.000 s",
-  "versusTextClose": "Close",
   "versusTextClover": "clover",
   "versusTextCoin": "coin",
   "versusTextCrown": "crown",
@@ -620,7 +619,6 @@
   "rewardShop_reorderPlayers": "Reorder players",
   "rewardShop_statistics": "Game statistics",
   "rewardShop_bottleGame": "Spin the bottle",
-  "rewardShop_spinBottle": "Spin bottle",
   "rewardShop_playTime": "Play time",
   "rewardShop_features": "Features"
 }

@@ -485,7 +485,6 @@
   "versusTextClockStart": "Iniciar o cronómetro",
   "versusTextClockStop": "PARA!",
   "versusTextClockTarget": "Obxectivo: 5,000 s",
-  "versusTextClose": "Pechar",
   "versusTextClover": "trevo",
   "versusTextCoin": "moeda",
   "versusTextCrown": "coroa",
@@ -604,7 +603,6 @@
   "rewardShop_reorderPlayers": "Cambiar a orde",
   "rewardShop_statistics": "Estatísticas do xogo",
   "rewardShop_bottleGame": "Xogo da botella",
-  "rewardShop_spinBottle": "Xirar a botella",
   "rewardShop_playTime": "Tempo de xogo",
   "rewardShop_features": "Funcionalidades"
 }

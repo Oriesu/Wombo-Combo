@@ -485,7 +485,6 @@
   "versusTextClockStart": "Hasi tenporizadorea",
   "versusTextClockStop": "GELDITU!",
   "versusTextClockTarget": "Helburua: 5.000 s",
-  "versusTextClose": "Itxi",
   "versusTextClover": "hirusta",
   "versusTextCoin": "txanpon",
   "versusTextCrown": "koroa",
@@ -604,7 +603,6 @@
   "rewardShop_reorderPlayers": "Ordena aldatu",
   "rewardShop_statistics": "Jokoaren estatistikak",
   "rewardShop_bottleGame": "Botilaren jokoa",
-  "rewardShop_spinBottle": "Botila biratu",
   "rewardShop_playTime": "Joko-denbora",
   "rewardShop_features": "Funtzioak"
 }

@@ -485,7 +485,6 @@
   "versusTextClockStart": "Inicia el cronòmetre",
   "versusTextClockStop": "ATURA!",
   "versusTextClockTarget": "Objectiu: 5,000 s",
-  "versusTextClose": "Tancar",
   "versusTextClover": "trèvol",
   "versusTextCoin": "moneda",
   "versusTextCrown": "corona",
@@ -604,7 +603,6 @@
   "rewardShop_reorderPlayers": "Canviar l'ordre",
   "rewardShop_statistics": "Estadístiques del joc",
   "rewardShop_bottleGame": "Joc de l'ampolla",
-  "rewardShop_spinBottle": "Girar l'ampolla",
   "rewardShop_playTime": "Temps de joc",
   "rewardShop_features": "Funcionalitats"
 }

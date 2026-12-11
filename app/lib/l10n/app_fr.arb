@@ -485,7 +485,6 @@
   "versusTextClockStart": "Démarrer",
   "versusTextClockStop": "STOP !",
   "versusTextClockTarget": "Objectif : 5,000 s",
-  "versusTextClose": "Fermer",
   "versusTextClover": "trèfle",
   "versusTextCoin": "pièce",
   "versusTextCrown": "couronne",
@@ -604,7 +603,6 @@
   "rewardShop_reorderPlayers": "Changer l'ordre",
   "rewardShop_statistics": "Statistiques du jeu",
   "rewardShop_bottleGame": "Jeu de la bouteille",
-  "rewardShop_spinBottle": "Tourner la bouteille",
   "rewardShop_playTime": "Temps de jeu",
   "rewardShop_features": "Fonctionnalités"
 }

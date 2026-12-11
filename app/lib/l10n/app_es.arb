@@ -498,7 +498,6 @@
   "versusTextClockStart": "Iniciar cronómetro",
   "versusTextClockStop": "¡DETENER!",
   "versusTextClockTarget": "Objetivo: 5,000 s",
-  "versusTextClose": "Cerrar",
   "versusTextClover": "trébol",
   "versusTextCoin": "moneda",
   "versusTextCrown": "corona",
@@ -617,7 +616,6 @@
   "rewardShop_reorderPlayers": "Cambiar orden",
   "rewardShop_statistics": "Estadísticas del juego",
   "rewardShop_bottleGame": "Juego de la botella",
-  "rewardShop_spinBottle": "Girar botella",
   "rewardShop_playTime": "Tiempo de juego",
   "rewardShop_features": "Funcionalidades"
 }
