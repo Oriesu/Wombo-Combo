@@ -513,7 +513,6 @@ class AchievementService extends ChangeNotifier {
     }
     _sessionReady = true;
     GameStatsReporter.setOwner(owner);
-    _scheduleGameStatsProgress();
     return owner;
   }
 
