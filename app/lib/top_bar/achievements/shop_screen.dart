@@ -330,7 +330,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                 Text(label, textAlign: TextAlign.center, style: _mechanicLabelStyle(context))
               ]
             ])),
-            if (free) Positioned(top: 0, left: 0, child: NotificationDotMarker(key: ValueKey('shop-free-$id-dot'), size: 10))
+            if (free) Positioned(top: 0, right: 0, child: NotificationDotMarker(key: ValueKey('shop-free-$id-dot'), size: 10))
           ]),
           if (!owned)
             Padding(padding: EdgeInsets.only(top: padding / 2),

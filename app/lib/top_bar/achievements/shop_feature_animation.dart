@@ -91,7 +91,7 @@ class _ShopFeatureAnimationState extends State<ShopFeatureAnimation> with Single
             return Stack(alignment: Alignment.center, children: [
               for (var i = 0; i < 4; i++)
                 Align(alignment: Alignment(math.sin(i * math.pi / 2) * 0.95, -math.cos(i * math.pi / 2) * 0.95),
-                  child: SizedBox.square(dimension: size * 0.16, child: avatarImage(RewardShop.image(RewardShop.starters[i]),
+                  child: SizedBox.square(dimension: size * 0.16, child: avatarImage(RewardShop.image(const ['dart', 'billiards', 'phone', 'ice'][i]),
                     excludeFromSemantics: true))),
               Transform.rotate(angle: move * 8.5 * math.pi, child: BottleGraphic(size: size * 0.58, color: accent))
             ]);

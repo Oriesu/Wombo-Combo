@@ -41,10 +41,15 @@ class _BottlePainter extends CustomPainter {
       ..quadraticBezierTo(70, 45, 70, 54)..lineTo(70, 88)..quadraticBezierTo(70, 96, 62, 96)
       ..lineTo(38, 96)..quadraticBezierTo(30, 96, 30, 88)..lineTo(30, 54)..quadraticBezierTo(30, 45, 35, 41)
       ..quadraticBezierTo(43, 35, 43, 30)..close();
-    canvas.drawPath(path, Paint()..color = color);
-    canvas.drawRRect(RRect.fromRectAndRadius(const Rect.fromLTWH(34, 54, 32, 24), const Radius.circular(3)),
-      Paint()..color = color.computeLuminance() > 0.4 ? const Color(0xAA000000) : const Color(0xAAFFFFFF));
-    canvas.drawRRect(RRect.fromRectAndRadius(const Rect.fromLTWH(40, 2, 20, 7), const Radius.circular(2)), Paint()..color = color);
+    final outline = Paint()
+      ..color = color
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 4
+      ..strokeJoin = StrokeJoin.round
+      ..strokeCap = StrokeCap.round;
+    // An empty, uncapped bottle: no label or liquid fill.
+    canvas.drawPath(path, outline);
+    canvas.drawOval(const Rect.fromLTWH(40, 2, 20, 7), outline);
     canvas.restore();
   }
 

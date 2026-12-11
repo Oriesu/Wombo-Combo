@@ -219,7 +219,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                     onPressed: () => openRewardShop(context),
                     tooltip: context.l10n.shopText('title'),
                     key: const ValueKey('achievements-shop-button'),
-                    icon: NotificationDot(size: iconSize, leading: true, visible: AchievementService.instance.hasFreeShopOffer,
+                    icon: NotificationDot(size: iconSize, visible: AchievementService.instance.hasFreeShopOffer,
                       dotKey: const ValueKey('shop-pending-dot'), child: Icon(Icons.storefront_outlined, size: iconSize, color: headerColor)),
                     disabledColor: AppAccessibility.readableText(context, headerColor.withValues(alpha: 0.45)),
                     padding: EdgeInsets.zero,
@@ -473,7 +473,7 @@ class _RewardIcon extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => NotificationDot(
-    size: size, visible: pending, leading: trophy, dotKey: ValueKey(trophy ? 'trophy-pending-dot' : 'reward-pending-dot'),
+    size: size, visible: pending, dotKey: ValueKey(trophy ? 'trophy-pending-dot' : 'reward-pending-dot'),
     child: trophy ? WebpIcon('ui_trophy.webp', size: size, color: color ?? AppEventPalette.topBarIcon(context))
         : Image.asset('assets/memory/diamond.webp', width: size, height: size, excludeFromSemantics: true)
   );
