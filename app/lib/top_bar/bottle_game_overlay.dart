@@ -5,6 +5,7 @@ import 'package:flutter/physics.dart';
 
 import '../achievements/achievement_service.dart';
 import '../achievements/game_play_clock.dart';
+import '../achievements/game_statistics.dart';
 import '../achievements/reward_shop.dart';
 import '../common/app_accessibility.dart';
 import '../common/event_theme.dart';
@@ -141,6 +142,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
     _samples.clear();
     // Bound accidental extreme velocities, while keeping the sign of the gesture.
     velocity = velocity.clamp(-35.0, 35.0).toDouble();
+    if (velocity.abs() >= 0.08) GameStatistics.instance.bottleSpin();
     if (velocity.abs() < 0.08 || AppAccessibility.reduceMotion(context)) {
       _finish();
       return;
