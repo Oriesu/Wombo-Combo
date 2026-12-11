@@ -23,9 +23,13 @@ class VersusBannerHost extends InheritedWidget {
 
 /// Presentation of random Versus without named participants.
 class VersusPresentationScope extends InheritedWidget {
-  const VersusPresentationScope({super.key, required this.anonymous, required super.child});
+  const VersusPresentationScope({super.key, required this.anonymous, this.onPlayed, required super.child});
 
   final bool anonymous;
+  final VoidCallback? onPlayed;
+
+  static void recordPlayed(BuildContext context) =>
+      context.getInheritedWidgetOfExactType<VersusPresentationScope>()?.onPlayed?.call();
 
   static bool isAnonymous(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<VersusPresentationScope>()?.anonymous ?? false;
@@ -144,6 +148,9 @@ class VersusGameFrame extends StatelessWidget {
                           child: ElevatedButton(
                             onPressed: () {
                               AppAudioController.instance.playTick();
+                              if (start != null || (next != null && !showContent && result == null)) {
+                                VersusPresentationScope.recordPlayed(context);
+                              }
                               (next ?? start)?.call();
                             },
                             style: GameActionButton.actionStyle(context, tone: start != null ? LightButtonTone.first : null,

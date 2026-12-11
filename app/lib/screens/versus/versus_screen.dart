@@ -61,6 +61,15 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
   List<String> _duelists = const <String>[];
   bool _drawingRound = false;
   int _round = 0;
+  int _lastRecordedRound = 0;
+
+  void _recordPlayed() {
+    final challenge = _challenge;
+    if (challenge == null || _lastRecordedRound == _round) return;
+    _lastRecordedRound = _round;
+    GameStatistics.instance.versus(challenge.name);
+    if (!widget.teamMatch && !widget.fromGallery) GameStatistics.instance.group(widget.players);
+  }
 
   @override
   void initState() {
@@ -70,8 +79,6 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
       _challenge = fixed;
       _duelists = widget.players.take(2).toList(growable: false);
       _round = 1;
-      GameStatistics.instance.versus(fixed.name);
-      if (!widget.teamMatch && !widget.fromGallery) GameStatistics.instance.group(widget.players);
       unawaited(AchievementService.instance.recordGenericModePlayed(GenericAchievementMode.versus));
     } else {
       unawaited(_drawRound());
@@ -114,8 +121,6 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
       return;
     }
     GameStatistics.instance.generation();
-    GameStatistics.instance.versus(VersusChallenge.values[nextIndex].name);
-    GameStatistics.instance.group(widget.players);
     final selectedDuelists = widget.players.length < 2
         ? const <String>[] : _takeDuelists();
     setState(() {
@@ -199,6 +204,7 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
                     : const ValueKey<String>('physical'),
                 child: VersusPresentationScope(
                   anonymous: widget.players.length < 2,
+                  onPlayed: _recordPlayed,
                   child: switch (challenge) {
         VersusChallenge.ticTacToe => VersusTicTacToeScreen(
           players: duelists, onNext: _nextRound, onBack: _exit),
