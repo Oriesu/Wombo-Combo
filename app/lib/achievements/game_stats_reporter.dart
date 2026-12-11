@@ -43,6 +43,24 @@ abstract final class GameStatsReporter {
     'versus',
   };
 
+  /// Group all 29 modes to fit the 50 visible-stat limit. Their individual
+  /// identifiers are still sent unchanged for future configurations.
+  static const versusGroups = <String, String>{
+    'rockPaper': 'classic', 'oddsEvens': 'classic', 'ticTacToe': 'classic',
+    'diceDuel': 'classic',
+    'poker': 'cards', 'higherLower': 'cards', 'cardMatch': 'cards',
+    'blackjack': 'cards',
+    'pong': 'reaction', 'tapRace': 'reaction', 'trafficLight': 'reaction',
+    'perfectTimer': 'reaction', 'precision': 'reaction',
+    'memory': 'observation', 'wanted': 'observation',
+    'thumbWar': 'physical', 'armWrestle': 'physical', 'squatDuel': 'physical',
+    'pushUpDuel': 'physical', 'flexibilityDuel': 'physical', 'floorRaceDuel': 'physical',
+    'staring': 'social', 'highFive': 'social', 'jokeDuel': 'social',
+    'paranormalStoryDuel': 'social', 'objectFlirtDuel': 'social',
+    'danceDuel': 'performance', 'fashionShow': 'performance',
+    'twerkDuel': 'performance',
+  };
+
   /// Transform only known game counters. Never serialize player names,
   /// group statistics, prompt contents or arbitrary counter keys.
   @visibleForTesting
@@ -62,7 +80,8 @@ abstract final class GameStatsReporter {
         events.add({
           'eventName': 'gameActivity',
           'category': category,
-          'metric': key,
+          'metric': entry.key,
+          'versusGroup': category == 'versus' ? (versusGroups[key] ?? 'other') : 'none',
           'increment': entry.value,
         });
       }
