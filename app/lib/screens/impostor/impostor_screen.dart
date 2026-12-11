@@ -1,3 +1,4 @@
+import '../../achievements/game_statistics.dart';
 import '../../achievements/game_play_clock.dart';
 import 'dart:async' show unawaited;
 import 'dart:math' as math;
@@ -29,6 +30,9 @@ class ImpostorScreen extends StatefulWidget {
 }
 
 class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<ImpostorScreen> {
+  @override
+  String get statisticsMode => 'impostor';
+
   static const Color gold = Color(0xFFFFD166);
   static const Color blue = Color(0xFF0066FF);
 
@@ -131,6 +135,8 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
         locale: locale
       );
       if (!mounted) return;
+      GameStatistics.instance.game('impostor', anonymous ? const <String>[] : playerNames,
+        anonymousCount: anonymous ? playerNames.length : null);
       unawaited(AchievementService.instance.recordGenericModePlayed(GenericAchievementMode.impostor));
       AppAudioController.instance.playTick();
       setState(() {

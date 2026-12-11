@@ -65,6 +65,9 @@ class _BottleGameOverlay extends StatefulWidget {
 
 class _BottleGameOverlayState extends State<_BottleGameOverlay>
     with SingleTickerProviderStateMixin, GamePlayClock<_BottleGameOverlay> {
+  @override
+  String get statisticsMode => 'bottle';
+
   static const _turn = 2 * math.pi;
   static const _velocityWindow = Duration(milliseconds: 100);
   static const _releaseTimeout = Duration(milliseconds: 120);

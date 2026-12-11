@@ -1,3 +1,4 @@
+import '../achievements/game_statistics.dart';
 import 'dart:async' show unawaited;
 import 'dart:convert';
 import 'dart:math';
@@ -71,6 +72,7 @@ class PromptPoolRepository {
 
     unawaited(AchievementService.instance.recordPromptDiscovered(poolKey: poolKey, index: selected, length: length));
 
+    GameStatistics.instance.prompt(poolKey);
     return selected;
   }
 

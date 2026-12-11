@@ -75,7 +75,8 @@ class GamesScreen extends StatelessWidget {
       MaterialPageRoute<void>(
         builder: (_) => VersusScreen(
           players: duelists,
-          fixedChallenge: challenge
+          fixedChallenge: challenge,
+          fromGallery: true
         )
       )
     );

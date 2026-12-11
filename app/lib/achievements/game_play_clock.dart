@@ -1,3 +1,4 @@
+import 'game_statistics.dart';
 import 'dart:async';
 
 import 'package:flutter/widgets.dart';
@@ -5,6 +6,7 @@ import 'package:flutter/widgets.dart';
 import 'achievement_service.dart';
 
 mixin GamePlayClock<T extends StatefulWidget> on State<T> {
+  String? get statisticsMode => null;
   final _watch = Stopwatch();
   Timer? _checkpoint;
   late final AppLifecycleListener _lifecycle;
@@ -37,6 +39,8 @@ mixin GamePlayClock<T extends StatefulWidget> on State<T> {
     _watch.reset();
     if (elapsed.inMilliseconds > 0) {
       unawaited(AchievementService.instance.recordPlayTime(elapsed));
+      final mode = statisticsMode;
+      if (mode != null) GameStatistics.instance.time(mode, elapsed);
     }
   }
 

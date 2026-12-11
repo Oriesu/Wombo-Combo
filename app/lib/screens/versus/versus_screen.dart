@@ -1,3 +1,4 @@
+import '../../achievements/game_statistics.dart';
 import '../../common/player/linked_player_draw.dart';
 import '../../achievements/game_play_clock.dart';
 import 'dart:async' show unawaited;
@@ -34,9 +35,10 @@ export 'versus_challenge.dart' show VersusChallenge;
 import 'versus_challenge.dart';
 
 class VersusScreen extends StatefulWidget {
-  const VersusScreen({super.key, required this.players, this.fixedChallenge, this.teamMatch = false});
+  const VersusScreen({super.key, required this.players, this.fixedChallenge, this.teamMatch = false, this.fromGallery = false});
   final List<String> players;
   final bool teamMatch;
+  final bool fromGallery;
   /// When launched from Equipos, play this challenge using the chosen
   /// representatives and return to Equipos when it finishes.
   final VersusChallenge? fixedChallenge;
@@ -46,6 +48,9 @@ class VersusScreen extends StatefulWidget {
 }
 
 class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusScreen> {
+  @override
+  String get statisticsMode => 'versus';
+
   static const String _poolKey = 'versusChallenges';
   final math.Random _random = math.Random();
   // Used only when persistent storage is temporarily unavailable.
@@ -65,6 +70,8 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
       _challenge = fixed;
       _duelists = widget.players.take(2).toList(growable: false);
       _round = 1;
+      GameStatistics.instance.versus(fixed.name);
+      if (!widget.teamMatch && !widget.fromGallery) GameStatistics.instance.group(widget.players);
       unawaited(AchievementService.instance.recordGenericModePlayed(GenericAchievementMode.versus));
     } else {
       unawaited(_drawRound());
@@ -106,6 +113,9 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
       setState(() => _drawingRound = false);
       return;
     }
+    GameStatistics.instance.generation();
+    GameStatistics.instance.versus(VersusChallenge.values[nextIndex].name);
+    GameStatistics.instance.group(widget.players);
     final selectedDuelists = widget.players.length < 2
         ? const <String>[] : _takeDuelists();
     setState(() {

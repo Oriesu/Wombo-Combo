@@ -1,3 +1,4 @@
+import '../../achievements/game_statistics.dart';
 import '../../achievements/game_play_clock.dart';
 import 'dart:async';
 
@@ -48,6 +49,9 @@ class CaballosScreen extends StatefulWidget {
 }
 
 class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<CaballosScreen> {
+  @override
+  String get statisticsMode => 'horseRace';
+
   late CaballosLogic logic;
   Timer? _restartEnableTimer;
   bool _restartButtonEnabled = true;
@@ -167,6 +171,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
   }
 
   void _startRace() {
+    GameStatistics.instance.game('horseRace', widget.players);
     unawaited(AchievementService.instance.recordHorseRaceStarted());
     setState(() {
       _showRaceStartOverlay = false;

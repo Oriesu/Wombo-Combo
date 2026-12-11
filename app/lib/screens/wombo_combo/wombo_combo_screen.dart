@@ -36,6 +36,9 @@ class WomboComboScreen extends StatefulWidget {
 }
 
 class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<WomboComboScreen> {
+  @override
+  String get statisticsMode => 'womboCombo';
+
   final TextEditingController _newPlayerNameController = TextEditingController();
   late final WomboComboLogic _logic;
   bool _launchingBoardVersus = false;

@@ -1,3 +1,4 @@
+import '../../achievements/game_statistics.dart';
 import '../../achievements/game_play_clock.dart';
 import '../../achievements/reward_shop.dart';
 import 'dart:math' as math;
@@ -41,6 +42,9 @@ class _FortuneWheelOverlay extends StatefulWidget {
 }
 
 class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleTickerProviderStateMixin, GamePlayClock<_FortuneWheelOverlay> {
+  @override
+  String get statisticsMode => 'fortuneWheel';
+
   late FortuneWheelLayout _layout;
   bool _loadingEgg = false;
   bool _eggResult = false;
@@ -81,6 +85,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
   }
 
   void _finishSpin() {
+    GameStatistics.instance.game('fortuneWheel', widget.players);
     final index = _layout.sectorIndexAt(_endRotation);
     setState(() {
       _rotation = _endRotation;

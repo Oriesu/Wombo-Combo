@@ -1,3 +1,4 @@
+import '../../achievements/game_statistics.dart';
 import '../../common/player/player_provider.dart';
 import 'dart:async';
 import 'dart:math';
@@ -141,6 +142,7 @@ class WomboComboLogic extends ChangeNotifier {
 
   // Normal uses its own initial layout, without rule and drinking-action cells.
   final bool withAlcohol;
+  bool _statisticsStarted = false;
 
   WomboComboLogic({
     required List<String> players,
@@ -399,6 +401,10 @@ class WomboComboLogic extends ChangeNotifier {
       return;
     }
 
+    if (!_statisticsStarted) {
+      _statisticsStarted = true;
+      GameStatistics.instance.game('womboCombo', _players);
+    }
     unawaited(AchievementService.instance.recordWomboComboStarted());
     showTimeoutMessageFlag = false;
     isRolling = true;
@@ -495,6 +501,7 @@ class WomboComboLogic extends ChangeNotifier {
   void _completePlayerMovement(int playerIndex, int position) {
     final positions = List<int>.from(_playerPositions);
     positions[playerIndex] = position;
+    GameStatistics.instance.cell(_boardConfig.firstWhere((cell) => cell.number == position).type.name);
     _playerPositions = List<int>.unmodifiable(positions);
     movingPlayerIndex = null;
     movementStartPosition = null;
@@ -540,6 +547,7 @@ class WomboComboLogic extends ChangeNotifier {
         }
         if (_disposed || _activeCellType != BoardCellType.versus || _players.isEmpty) return;
         final challenge = challenges[index ?? _random.nextInt(challenges.length)];
+        GameStatistics.instance.generation();
         final opponents = List<int>.generate(_players.length, (i) => i)
           ..remove(currentPlayerIndex);
         _activeSelection = PromptSelection(
@@ -753,6 +761,7 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   void restartGame() {
+    _statisticsStarted = false;
     _landingTimer?.cancel();
     _landingTimer = null;
     movingPlayerIndex = null;

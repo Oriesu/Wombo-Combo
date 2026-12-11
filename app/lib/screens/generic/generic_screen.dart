@@ -1,3 +1,4 @@
+import '../../achievements/game_statistics.dart';
 import '../../achievements/game_play_clock.dart';
 import '../../common/easter_egg.dart';
 import 'dart:async' show unawaited;
@@ -49,12 +50,16 @@ class SimplePromptScreen extends StatefulWidget {
 }
 
 class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClock<SimplePromptScreen> {
+  @override
+  String get statisticsMode => widget.game.name;
+
   static const String _mainPool = 'main';
   static const String _truthPool = 'truth';
   static const String _darePool = 'dare';
 
   late PromptGameLogic logic;
   bool _waitingToStartTimer = false;
+  bool _statisticsGroupRecorded = false;
 
   bool get _isTruthDare => widget.game == SimplePromptGame.verdadReto;
   bool get _isOneTwoThree => widget.game == SimplePromptGame.oneTwoThree;
@@ -74,6 +79,10 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
   };
 
   void _recordModePlayed() {
+    if (!_statisticsGroupRecorded) {
+      _statisticsGroupRecorded = true;
+      GameStatistics.instance.group(context.read<PlayersProvider?>()?.players ?? widget.players);
+    }
     unawaited(AchievementService.instance.recordGenericModePlayed(_achievementMode));
   }
 

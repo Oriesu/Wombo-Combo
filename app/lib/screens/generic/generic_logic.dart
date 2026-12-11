@@ -1,3 +1,4 @@
+import '../../achievements/game_statistics.dart';
 import '../../common/player/player_provider.dart';
 import 'dart:async';
 import 'dart:math';
@@ -324,6 +325,7 @@ class PromptGameLogic {
         versusChallenge: versusChallenge
       );
       _showContent = true;
+      if (versusChallenge != null) GameStatistics.instance.generation();
       _saveSnapshot();
       onContentChanged?.call(currentContent);
 

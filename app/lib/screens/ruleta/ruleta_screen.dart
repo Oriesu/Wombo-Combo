@@ -1,3 +1,4 @@
+import '../../achievements/game_statistics.dart';
 import '../../achievements/game_play_clock.dart';
 import 'dart:async';
 import 'dart:math' as math;
@@ -149,6 +150,9 @@ class RuletaScreen extends StatefulWidget {
 }
 
 class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScreen> {
+  @override
+  String get statisticsMode => 'roulette:${widget.mode.name}';
+
   static const String _rouletteCommonAsset = 'assets/ruletas/roulette_common.webp';
   static const List<String> _rouletteAssetsToPreload = <String>[
     _rouletteCommonAsset,
@@ -1231,6 +1235,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   }
 
   Future<void> _mostrarResultados(int numero, String color) async {
+    GameStatistics.instance.game('roulette', widget.players);
     unawaited(AchievementService.instance.recordRoulettePlayed(wonOnZero: logic.hasWinningZeroBet(numero)));
 
     final resultados = logic.calcularResultados(numero, color, context.l10n);
