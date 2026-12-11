@@ -54,6 +54,7 @@ class GameStatistics extends ChangeNotifier {
 
   void prompt(String pool) => _add({'prompt:$pool': 1});
   void cell(String type) => _add({'cell:$type': 1});
+  void bottleSpin() => _add({'count:bottle': 1});
   void generation() => _add({'count:versusGeneration': 1});
   void versus(String challenge) => _add({'versus:$challenge': 1});
 
