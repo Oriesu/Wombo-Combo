@@ -294,7 +294,7 @@
       }
     }
   },
-  "impostorTextRegular": "Regular",
+  "impostorTextRegular": "Tapicha jepivegua",
   "impostorTextRevealCard": "Tarjeta ojekuaauka haguã",
   "impostorTextRoleLimits": "Umi impostor: estrictamente mbovyvéva la mitad-gui. Umi impostor ha encubierto oñembojoajúva: máximo la mitad umi jugador-kuéra.",
   "impostorTextRoleValue": "Papel: {role}. Ñe’ẽpoty ha ñe’ẽpoty",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "CHE ARAKA’EVE..."
+  "yoNuncaUpper": "CHE ARAKA’EVE...",
+  "rewardShop_bottleGame": "Embojere pe votélla",
+  "rewardShop_features": "Mba’e ikatúva rejapo",
+  "rewardShop_playTime": "Aravo ñembosarái rehegua",
+  "rewardShop_reorderPlayers": "Emohenda jey umi oñembosaráivape",
+  "rewardShop_statistics": "Estadística ñembosarái rehegua"
 }

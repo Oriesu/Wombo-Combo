@@ -477,5 +477,14 @@
   "whatDoYouPreferUpper": "NE NE IMOCHE?",
   "winsHidalgosToDistribute": "{count, plural, =1{Nyor kikombet agenge si igon} other{Nyor kikombok {count} si igon}}",
   "winsSipsToDistribute": "{count, plural, =1{Nyor funda agenge si igon} other{Nyor mafunda {count} si igon}}",
-  "yoNuncaUpper": "MATINYE..."
+  "yoNuncaUpper": "MATINYE...",
+  "achievementDescription_generic_impostor_played": "Ureren Chito ne ma mi ng’alek agenge.",
+  "achievementDescription_generic_versus_played": "Ureren VS agenge.",
+  "achievementEasterEgg": "Mayayat ab Pasaka ne ki uny",
+  "achievementTitle_filthy_rich": "Mogoriot mising",
+  "achievementTitle_generic_versus_played": "VS: Boryet netai",
+  "rewardShop_billiards": "Mpiret ab biliadi",
+  "rewardShop_disco": "Mpiret ab disco",
+  "rewardShop_playTime": "Kasarta ab ureryet",
+  "rewardShop_soda": "Chupait ab soda"
 }

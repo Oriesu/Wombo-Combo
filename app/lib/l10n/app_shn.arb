@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ၵဝ်ၶႃႈဢမ်ႇယၢမ်ႈ..."
+  "yoNuncaUpper": "ၵဝ်ၶႃႈဢမ်ႇယၢမ်ႈ...",
+  "rewardShop_bottleGame": "ၵဵမ်းပၼ်ႇတဝ်ႈၼမ်ႉ",
+  "rewardShop_features": "ႁၢင်ႊၽၢင်",
+  "rewardShop_playTime": "ၶၢဝ်းယၢမ်းလဵၼ်ႈ",
+  "rewardShop_reorderPlayers": "ၶိုၼ်းၶပ်ႉၽူႈလဵၼ်ႈ",
+  "rewardShop_statistics": "ၶေႃႈမုၼ်းတူဝ်ၼပ်ႉၵဵမ်း"
 }

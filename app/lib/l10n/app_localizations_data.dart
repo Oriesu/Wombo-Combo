@@ -258,7 +258,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drinkingRules": "Drinkreëls",
     "drinksHidalgos": <String, String>{"=1": "DRINK 1 GLAS", "other": "DRINK {count} GLASE"},
     "drinksSips": <String, String>{"=1": "DRINK 1 SLUK", "other": "DRINK {count} SLUKKE"},
-    "drinkTitle": "Drink!",
+    "drinkTitle": "Drink nou!",
     "duplicateName": "Hierdie naam bestaan reeds",
     "empty": "Leeg",
     "enterName": "Voer asseblief ’n naam in",
@@ -1368,7 +1368,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherProgress": "ትንበያ",
     "versusTextHigherReady": "ካርዴን አሳይ",
     "versusTextHigherWrong": "በትክክል አይደለም!",
-    "versusTextHighFive": "Reflex duel",
+    "versusTextHighFive": "የፈጣን ምላሽ ውድድር",
     "versusTextHighFiveInfo": "እጆችዎን ያዙ. ከመጎተትዎ በፊት የሌላውን ተጫዋች እጅ ለመንካት ይሞክሩ። ከእያንዳንዱ ሙከራ በኋላ ሚናዎችን ይቀይሩ።",
     "versusTextJokeDuel": "መጥፎ የቀልድ ድብድብ",
     "versusTextJokeDuelInfo": "ተራ በተራ ሳትሳቁ የሞኝ ቀልዶችን ተናገር። የመጀመሪያው የሚስቅ ተጫዋች ይሸነፋል። ሁለቱም ካልሳቁ ቡድኑ በጣም አስቂኝውን ይመርጣል።",
@@ -1430,7 +1430,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTrafficLight": "የትራፊክ መብራት",
     "versusTextTrafficLightInfo": "አረንጓዴውን ይጠብቁ እና ከዚያ የራስዎን ቁልፍ ይንኩ። ቀይ ሳለ መታ ማድረግ የውሸት ጅምር እና ኪሳራ ነው። በጣም ፈጣን ምላሽ ያሸንፋል።",
     "versusTextTurn": "መዞር፡-",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "የትወርክ ውድድር",
     "versusTextTwerkDuelInfo": "ሁለቱም ተጫዋቾች አጭር የቴርክ ዳንስ ያደርጋሉ። ቡድኑ በጣም የመጀመሪያ አፈጻጸም ድምጽ ይሰጣል; መቀላቀል አማራጭ ነው።",
     "versusTextVersus": "በተቃርኖ",
     "versusTextVs": "ቪኤስ",
@@ -2284,9 +2284,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightFalseStart": "মিছা আৰম্ভণি",
     "versusTextLightFinished": "শেষ হ’ল",
     "versusTextLightNoReaction": "কোনো প্ৰতিক্ৰিয়া নাই",
-    "versusTextLightNow": "GO!",
+    "versusTextLightNow": "এতিয়া!",
     "versusTextLightPress": "টিপক!",
-    "versusTextLightWait": "WAIT",
+    "versusTextLightWait": "ৰওক",
     "versusTextLower": "নিম্ন",
     "versusTextMatched": "মিল খাইছে",
     "versusTextMemory": "স্মৃতিশক্তি",
@@ -2327,7 +2327,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       " বিষ অনুভৱ কৰিলে বন্ধ কৰক।",
     "versusTextRockPaper": "শিল, কাগজ, কেঁচি",
     "versusTextRockPaperInfo": "তিনিটাত দুয়োটাতে শিল, কাগজ বা কেঁচি দেখা যায়। তিনিটা জয়ৰ ভিতৰত শ্ৰেষ্ঠ।",
-    "versusTextSpade": "spade",
+    "versusTextSpade": "ইস্কাপন",
     "versusTextSquatDuel": "স্কুৱেট ডুৱেল",
     "versusTextSquatDuelInfo":
       "দুয়োজনে 20 ছেকেণ্ডত যিমান পাৰি সিমান নিয়ন্ত্ৰিত স্কুৱেট কৰে। কেৱল সঠিকভাৱে সম্পূৰ্ণ কৰা স্কুৱেট গণনা কৰা; যিমানেই বেছি সংখ্যাই জয়ী হয়। বি"
@@ -2785,7 +2785,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Hər iki oyunçu 10 saniyə ərzində mümkün qədər tez öz düyməsinə toxunur. Ən yüksək xal qazanır.",
     "versusTextThumbWar": "Baş barmaq müharibəsi",
     "versusTextThumbWarInfo": "Əlləri bağlayın və digər oyunçunun baş barmağını üç saniyə sancmağa çalışın.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "İks-sıfır",
     "versusTextTicTacToeInfo": "Növbə edin. Qazanmaq üçün üçlü bir xətt çəkin.",
     "versusTextTrafficLight": "Svetofor",
     "versusTextTrafficLightInfo":
@@ -4700,8 +4700,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_terrible_decisions_expert": "Ekspert za strašne odluke",
     "achievementTitle_truth_seeker": "Istina ili izazov: Tragač za istinom",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: do dna!",
-    "achievementTitle_wombo_combo_champion": "Wombo Combo Champion",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_champion": "Šampion igre Wombo Combo",
+    "achievementTitle_wombo_combo_geek": "Poznavalac igre Wombo Combo",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo Pravilnik",
     "add": "Dodaj",
     "addNamesHint": "Dodaj imena",
@@ -4814,7 +4814,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextPassTo": "Predaj igraču",
     "impostorTextPassVoter": "Predajte uređaj biraču. Niko drugi ne bi trebao vidjeti izbor.",
     "impostorTextPlayerCount": "{count} igrača",
-    "impostorTextRegular": "Regular",
+    "impostorTextRegular": "Obični civil",
     "impostorTextRevealCard": "Otkrij karticu",
     "impostorTextRoleLimits": "Varalice: strogo manje od polovine. Varalice i prikriveni zajedno: najviše polovina igrača.",
     "impostorTextRoleValue": "Uloga: {role}",
@@ -5012,7 +5012,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPerfectTimer": "Savršena štoperica",
     "versusTextPerfectTimerInfo":
       "Svaki igrač potajno pokušava zaustaviti tajmer na tačno 5.000 sekundi. Prebacite telefon između okreta. Najbliži pobjeđuje.",
-    "versusTextPoker": "5-Card Draw Poker",
+    "versusTextPoker": "Poker s izvlačenjem pet karata",
     "versusTextPokerDraw": "Potvrdite ruku",
     "versusTextPokerIntro": "Svaki igrač dobiva pet karata i može zamijeniti do tri. Najbolja ruka pobjeđuje. Prebacite telefon između okreta.",
     "versusTextPokerPass": "Proslijedite telefon imenovanom igraču. Samo oni treba da otkriju svoju ruku.",
@@ -5049,7 +5049,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Oba igrača dodiruju svoje dugme što je brže moguće u trajanju od 10 sekundi. Najveći rezultat pobjeđuje.",
     "versusTextThumbWar": "Borba palčevima",
     "versusTextThumbWarInfo": "Zaključajte ruke i pokušajte da zakačite palac drugog igrača na tri sekunde.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Iks-oks",
     "versusTextTicTacToeInfo": "Smjenjujte se. Napravite red od tri za pobjedu.",
     "versusTextTrafficLight": "Semafor",
     "versusTextTrafficLightInfo":
@@ -5127,7 +5127,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementsTitle": "Assoliments",
     "achievementsUnlocked": "Desbloquejat",
     "achievementTitle_countdown_100": "3, 2, 1...!: principiant",
-    "achievementTitle_countdown_300": "3, 2, 1...!: Expert",
+    "achievementTitle_countdown_300": "3, 2, 1...!: Expert del compte enrere",
     "achievementTitle_countdown_all": "3, 2, 1...!: Llegenda",
     "achievementTitle_daredevil_100": "Veritat o repte: intrèpid",
     "achievementTitle_daredevil_all": "Veritat o repte: intrèpid II",
@@ -5907,7 +5907,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementsTitle": "Úspěchy",
     "achievementsUnlocked": "Odemčeno",
     "achievementTitle_countdown_100": "3, 2, 1...!: Nováček",
-    "achievementTitle_countdown_300": "3, 2, 1...!: Expert",
+    "achievementTitle_countdown_300": "3, 2, 1...!: Znalec",
     "achievementTitle_countdown_all": "3, 2, 1...!: Legenda",
     "achievementTitle_daredevil_100": "Pravda, nebo úkol: odvážlivec",
     "achievementTitle_daredevil_all": "Pravda, nebo úkol: odvážlivec II",
@@ -6052,7 +6052,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextRegular": "Pravidelné",
     "impostorTextRevealCard": "Odhalit kartu",
     "impostorTextRoleLimits": "Podvodníci: přísně méně než polovina. Podvodníci a tajní dohromady: maximálně polovina hráčů.",
-    "impostorTextRoleValue": "Role: {role}",
+    "impostorTextRoleValue": "Role hráče: {role}",
     "impostorTextRoundNumber": "Kulaté {round}",
     "impostorTextSecretCard": "Vaše tajná karta",
     "impostorTextSecretVoting": "Tajné hlasování",
@@ -6107,7 +6107,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_dart": "Šipka",
     "rewardShop_disco": "Diskokoule",
     "rewardShop_fortuneWheel": "Kolo štěstí",
-    "rewardShop_gift": "Santa Claus",
+    "rewardShop_gift": "Santa",
     "rewardShop_glass": "Prázdná sklenice",
     "rewardShop_heel": "Bota na vysokém podpatku",
     "rewardShop_horse": "Kůň",
@@ -6171,7 +6171,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Položte lokty na stabilní stůl, sepněte ruce a pokuste se snížit ruku druhého hráče. Okamžitě přestaňte, pokud to bolí.",
     "versusTextBetPrompt": "Kdo podle vás vyhraje? Umístěte své sázky!",
     "versusTextBoardMatch": "---- a ---- se utkají ve hře ****",
-    "versusTextCard": "Card",
+    "versusTextCard": "Karta",
     "versusTextCardMatch": "Odpovídající karty",
     "versusTextCardMatchCorrect": "Správně! +1",
     "versusTextCardMatchFalse": "Špatně! -1",
@@ -6228,7 +6228,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightFalseStart": "Špatný start",
     "versusTextLightFinished": "Hotovo",
     "versusTextLightNoReaction": "Žádná reakce",
-    "versusTextLightNow": "GO!",
+    "versusTextLightNow": "TEĎ!",
     "versusTextLightPress": "KLEPNĚTE!",
     "versusTextLightWait": "ČEKEJTE",
     "versusTextLower": "Nižší",
@@ -6246,7 +6246,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPerfectTimer": "Perfektní stopky",
     "versusTextPerfectTimerInfo":
       "Každý hráč se tajně snaží zastavit časovač přesně na 5 000 sekund. Předejte telefon mezi zatáčkami. Vyhrává nejbližší.",
-    "versusTextPoker": "5-Card Draw Poker",
+    "versusTextPoker": "Poker s výměnou pěti karet",
     "versusTextPokerDraw": "Potvrďte ruku",
     "versusTextPokerIntro": "Každý hráč dostane pět karet a může vyměnit až tři. Nejlepší kombinace vyhrává. Předejte telefon mezi zatáčkami.",
     "versusTextPokerPass": "Předejte telefon jmenovanému hráči. Pouze oni by měli odhalit svou ruku.",
@@ -6264,7 +6264,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecisionPoints": "body",
     "versusTextPrecisionStop": "STOP!",
     "versusTextPrecisionTarget": "Zastavte pohybující se značku ve středu",
-    "versusTextPushUpDuel": "Push-up duel",
+    "versusTextPushUpDuel": "Souboj v klicích",
     "versusTextPushUpDuelInfo":
       "Oba udělají co nejvíce kontrolovaných kliků za 20 sekund. Počítejte pouze správně dokončená opakování; vyhrává vyšší číslo. Zastavte se, poku"
       "d cítíte bolest.",
@@ -6835,7 +6835,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_truth_seeker": "Gwirionedd neu Feiddi: Chwiliwr Gwirionedd",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Gwaelodion i Fyny",
     "achievementTitle_wombo_combo_champion": "Wombo Combo Pencampwr",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_geek": "Arbenigwr Wombo Combo",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo Llyfr Rheolau",
     "add": "Ychwanegu",
     "addNamesHint": "Ychwanegu enwau",
@@ -7188,7 +7188,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Mae'r ddau chwaraewr yn tapio eu botwm eu hunain mor gyflym â phosib am 10 eiliad. Y sgôr uchaf sy'n ennill.",
     "versusTextThumbWar": "Rhyfel bawd",
     "versusTextThumbWarInfo": "Clowch eich dwylo a cheisiwch binio bawd y chwaraewr arall am dair eiliad.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Dim a chroes",
     "versusTextTicTacToeInfo": "Cymerwch eich tro. Gwnewch linell o dri i ennill.",
     "versusTextTrafficLight": "Golau traffig",
     "versusTextTrafficLightInfo":
@@ -7596,7 +7596,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPerfectTimer": "Perfekt stopur",
     "versusTextPerfectTimerInfo":
       "Hver spiller forsøger i al hemmelighed at stoppe en timer på præcis 5.000 sekunder. Send telefonen mellem svingene. Den nærmeste vinder.",
-    "versusTextPoker": "5-Card Draw Poker",
+    "versusTextPoker": "Femkortspoker med bytning",
     "versusTextPokerDraw": "Bekræft hånd",
     "versusTextPokerIntro": "Hver spiller får fem kort og kan erstatte op til tre. Den bedste hånd vinder. Send telefonen mellem svingene.",
     "versusTextPokerPass": "Giv telefonen til den navngivne afspiller. Kun de skal afsløre deres hånd.",
@@ -7620,7 +7620,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "vis du føler smerte.",
     "versusTextRockPaper": "Sten, papir, saks",
     "versusTextRockPaperInfo": "På tre viser begge sten, papir eller saks. Bedst af tre sejre.",
-    "versusTextSpade": "spade",
+    "versusTextSpade": "spar",
     "versusTextSquatDuel": "Duel i knæbøjninger",
     "versusTextSquatDuelInfo":
       "Begge laver så mange kontrollerede squats som muligt på 20 sekunder. Tæl kun korrekt gennemførte squats; jo højere tal vinder. Stop, hvis du "
@@ -7633,7 +7633,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Begge spillere trykker på deres egen knap så hurtigt som muligt i 10 sekunder. Den højeste score vinder.",
     "versusTextThumbWar": "Tommelfinger krig",
     "versusTextThumbWarInfo": "Lås hænder, og prøv at fastgøre den anden spillers tommelfinger i tre sekunder.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Kryds og bolle",
     "versusTextTicTacToeInfo": "Skift til. Lav en linje med tre for at vinde.",
     "versusTextTrafficLight": "Trafiklys",
     "versusTextTrafficLightInfo":
@@ -7645,7 +7645,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextVersus": "Versus",
     "versusTextVs": "VS",
     "versusTextWanted": "Eftersøgt",
-    "versusTextWantedFind": "Find",
+    "versusTextWantedFind": "Find symbolet",
     "versusTextWantedInfo":
       "Find de 3 matchende ikoner blandt 35 levende billeder i dit eget felt. Først til at finde alle 3 sejre. Efter 20 sekunder vinder den højeste "
       "score; lige score er uafgjort.",
@@ -8534,7 +8534,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTwerkDuelInfo": "Pokažćo wobej krotku papjercowu reju. Kupka wuzwólijo nejoriginelnjejšy wustup; wobźělenje jo dobrowólne.",
     "versusTextVersus": "werus",
     "versusTextVs": "VS",
-    "versusTextWanted": "Wanted",
+    "versusTextWanted": "Pyta se",
     "versusTextWantedFind": "namakaj",
     "versusTextWantedInfo":
       "Namakaj 3 celowe wobraze pód 35 gibnjonymi wobrazami w swójom pólu. Chtož prědny wšykne 3 namakajo, dobydnjo. Pó 20 sekundach dobydnjo wuša l"
@@ -8924,7 +8924,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightNoReaction": "ལན་འདེབས་མེད།",
     "versusTextLightNow": "འགྱོ!",
     "versusTextLightPress": "ཁབ་ཏོ!",
-    "versusTextLightWait": "WAIT",
+    "versusTextLightWait": "བསྒུག",
     "versusTextLower": "དམའ་བ།",
     "versusTextMatched": "མཐུན་སྒྲིག་འབད་ཡོདཔ།",
     "versusTextMemory": "དྲན་ཤེས།",
@@ -9009,6 +9009,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "winsHidalgosToDistribute": <String, String>{"=1": "བྱིན་ནིའི་ཕོརཔ་1 ཐོབ", "other": "བྱིན་ནིའི་ཕོརཔ་{count} ཐོབ"},
     "winsSipsToDistribute": <String, String>{"=1": "བྱིན་ནིའི་ཁམ་1 ཐོབ", "other": "བྱིན་ནིའི་ཁམ་{count} ཐོབ"},
     "yoNuncaUpper": "ང་གིས་ནམ་ཡང་...",
+    "rewardShop_bottleGame": "བུམ་པ་བསྒྱིར།",
+    "rewardShop_features": "ཁྱད་ཆོས།",
+    "rewardShop_playTime": "རྩེདམོ་གི་དུས་ཚོད།",
+    "rewardShop_reorderPlayers": "རྩེད་འགྲན་པ་ཚུ་ ལོག་རིམ་སྒྲིག་འབད།",
+    "rewardShop_statistics": "རྩེདམོ་གི་རྩིས་དཔྱད།",
     "frikiQuestionPenalty": "མ་དྲན་པའམ་ལོག་སླབ་མི་གིས་རང་གི་འཐུང་ཆས་ཚར་རྫོགས་འཐུང།"
   },
   "el": <String, Object>{
@@ -9436,7 +9441,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Και οι δύο παίκτες πατούν το δικό τους κουμπί όσο πιο γρήγορα γίνεται για 10 δευτερόλεπτα. Η υψηλότερη βαθμολογία κερδίζει.",
     "versusTextThumbWar": "Πόλεμος αντίχειρα",
     "versusTextThumbWarInfo": "Κλειδώστε τα χέρια και προσπαθήστε να καρφιτσώσετε τον αντίχειρα του άλλου παίκτη για τρία δευτερόλεπτα.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Τρίλιζα",
     "versusTextTicTacToeInfo": "Κάνω με τη σειρά. Κάντε μια γραμμή των τριών για να κερδίσετε.",
     "versusTextTrafficLight": "Φανάρι",
     "versusTextTrafficLightInfo":
@@ -10318,7 +10323,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightWait": "ESPERA",
     "versusTextLower": "Menor",
     "versusTextMatched": "pareja encontrada",
-    "versusTextMemory": "Memory",
+    "versusTextMemory": "Memoria",
     "versusTextMemoryInfo": "Encontrad las parejas iguales. Si aciertas, repites turno.",
     "versusTextObjectFlirtDuel": "Duelo de seducción de objetos",
     "versusTextObjectFlirtDuelInfo":
@@ -10516,7 +10521,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementsUnlocked": "Lukustamata",
     "achievementTitle_countdown_100": "3, 2, 1...!: algaja",
     "achievementTitle_countdown_300": "3, 2, 1...!: ekspert",
-    "achievementTitle_countdown_all": "3, 2, 1...!: Legend",
+    "achievementTitle_countdown_all": "3, 2, 1...!: Legendaarne mängija",
     "achievementTitle_daredevil_100": "Tõde või tegu: julge",
     "achievementTitle_daredevil_all": "Tõde või tegu: julge II",
     "achievementTitle_filthy_rich": "Ropult rikas",
@@ -10890,7 +10895,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Mõlemad mängijad puudutavad oma nuppu nii kiiresti kui võimalik 10 sekundi jooksul. Suurim punktisumma võidab.",
     "versusTextThumbWar": "Pöidla sõda",
     "versusTextThumbWarInfo": "Lukustage käed ja proovige teise mängija pöialt kolmeks sekundiks kinnitada.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Trips-traps-trull",
     "versusTextTicTacToeInfo": "Käi kordamööda. Võitmiseks tehke rida kolmest.",
     "versusTextTrafficLight": "Valgusfoor",
     "versusTextTrafficLightInfo":
@@ -12233,7 +12238,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Molemmat pelaajat napauttavat omaa painikettaan mahdollisimman nopeasti 10 sekunnin ajan. Korkein pistemäärä voittaa.",
     "versusTextThumbWar": "Peukalo sota",
     "versusTextThumbWarInfo": "Lukitse kädet ja yritä kiinnittää toisen pelaajan peukalo kolmen sekunnin ajan.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Ristinolla",
     "versusTextTicTacToeInfo": "Ota vuorotellen. Tee kolmen rivi voittaaksesi.",
     "versusTextTrafficLight": "Liikennevalo",
     "versusTextTrafficLightInfo":
@@ -12377,7 +12382,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "cellNumber": "Puwesto {number}",
     "cellRuleTitle": "Panuntunan",
     "changesSavedAutomatically": "Awtomatikong sine-save ang mga pagbabago",
-    "cheers": "Cheers 🍻",
+    "cheers": "Tagay 🍻",
     "choose": "Pumili:",
     "christmasGoodTeam": "Mababait na bata",
     "christmasNaughtyTeam": "Makukulit na bata",
@@ -12448,13 +12453,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextPassTo": "Ipasa sa",
     "impostorTextPassVoter": "Ipasa ang aparato sa botante. Walang ibang dapat makakita ng pagpipilian.",
     "impostorTextPlayerCount": "{count} manlalaro",
-    "impostorTextRegular": "Regular",
+    "impostorTextRegular": "Karaniwang sibilyan",
     "impostorTextRevealCard": "Ipakita ang baraha",
     "impostorTextRoleLimits":
       "Dapat mas kaunti sa kalahati ang mga impostor. Hindi maaaring lumampas sa kalahati ng mga manlalaro ang kabuuang bilang ng impostor at underc"
       "over.",
     "impostorTextRoleValue": "Tungkulin: {role}",
-    "impostorTextRoundNumber": "Round {round}",
+    "impostorTextRoundNumber": "Ikot {round}",
     "impostorTextSecretCard": "Ang iyong lihim na baraha",
     "impostorTextSecretVoting": "Lihim na pagboto",
     "impostorTextSecretVotingInfo": "Ang bawat manlalaro ay bumoto nang pribado.",
@@ -12465,7 +12470,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextStartGame": "Simulan ang laro",
     "impostorTextStartSecretVoting": "Simulan ang lihim na pagboto",
     "impostorTextTimeToGiveClues": "Oras na para magbigay ng mga pahiwatig!",
-    "impostorTextUndercover": "Undercover",
+    "impostorTextUndercover": "Lihim na manlalaro",
     "impostorTextUndercoverCounter": "Undercover (katulad na salita)",
     "impostorTextUndercoverInfo": "Ibang salita ang nakikita ng undercover na manlalaro at hindi niya alam ang kaniyang papel.",
     "impostorTextVoteAgain": "Bumoto muli",
@@ -12500,15 +12505,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "redTeam": "Pulang koponan",
     "rewardShop_balance": "Balanse",
     "rewardShop_billiards": "Bola ng bilyar",
-    "rewardShop_bowling": "Bowling pin",
+    "rewardShop_bowling": "Pin ng bowling",
     "rewardShop_bunny": "Kuneho ng Pasko ng Pagkabuhay",
     "rewardShop_buy": "Bilhin",
     "rewardShop_can": "Lata ng soft drink",
-    "rewardShop_controller": "Game controller",
-    "rewardShop_dart": "Dart",
-    "rewardShop_disco": "Disco ball",
+    "rewardShop_controller": "Pangkontrol ng laro",
+    "rewardShop_dart": "Pana sa darts",
+    "rewardShop_disco": "Bolang pangdisco",
     "rewardShop_fortuneWheel": "Gulong ng kapalaran",
-    "rewardShop_gift": "Santa Claus",
+    "rewardShop_gift": "Si Santa Claus",
     "rewardShop_glass": "Basong walang laman",
     "rewardShop_heel": "Sapatos na may mataas na takong",
     "rewardShop_horse": "Kabayo",
@@ -12567,7 +12572,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "truthTitle": "Katotohanan",
     "truthUpper": "KATOTOHANAN",
     "turnOf": "Turno ni:",
-    "versusTextArmWrestle": "Arm wrestling",
+    "versusTextArmWrestle": "Bunong-braso",
     "versusTextArmWrestleInfo":
       "Ilagay ang iyong mga siko sa isang matatag na mesa, hawakan ang mga kamay at subukang ibaba ang kamay ng ibang manlalaro. Itigil kaagad kung "
       "masakit.",
@@ -12588,7 +12593,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextClockRunning": "Nakatago ang oras. Huminto nang mas malapit hangga't maaari sa limang segundo.",
     "versusTextClockStart": "Simulan ang timer",
     "versusTextClockStop": "TIGIL!",
-    "versusTextClockTarget": "Target: 5.000 s",
+    "versusTextClockTarget": "Target na oras: 5.000 s",
     "versusTextClover": "klouber",
     "versusTextCoin": "barya",
     "versusTextCrown": "korona",
@@ -12598,14 +12603,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextDraw": "Tabla!",
     "versusTextEmptyCell": "walang laman",
     "versusTextFaceDown": "mukha pababa",
-    "versusTextFashionShow": "Catwalk duel",
+    "versusTextFashionShow": "Labanan sa rampa",
     "versusTextFashionShowInfo":
       "Magpalitan sa paglalakad sa entablado na parang modelo. May hanggang 20 segundo ang bawat isa. Boboto ang grupo kung sino ang pinakamahusay.",
     "versusTextFlexibilityDuel": "Duel ng kakayahang umangkop",
     "versusTextFlexibilityDuelInfo":
       "Tumayo nang tuwid ang mga tuhod at subukang abutin ang mga daliri sa paa. Panalo ang mas malayong makaabot nang hindi yumuyuko ang tuhod. Huw"
       "ag pilitin kung masakit.",
-    "versusTextFloorRaceDuel": "Floor race",
+    "versusTextFloorRaceDuel": "Paligsahan sa sahig",
     "versusTextFloorRaceDuelInfo":
       "Sa malinis at ligtas na sahig, humiga nang magkadikit ang mga binti at nakalapat ang mga braso sa tagiliran. Makipagkarera patungo sa napagka"
       "sunduang linya nang hindi tumatayo. Huminto kung hindi komportable.",
@@ -12639,7 +12644,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextMatched": "tugma",
     "versusTextMemory": "Alaala",
     "versusTextMemoryInfo": "Maghanap ng magkatugmang pares. Kapag nakahanap ka ng pares, may isa ka pang pagkakataon.",
-    "versusTextObjectFlirtDuel": "Object charm duel",
+    "versusTextObjectFlirtDuel": "Paligsahan sa pambobola ng bagay",
     "versusTextObjectFlirtDuelInfo":
       "Ang bawat manlalaro ay gumagawa ng mapaglaro, malikhaing papuri sa isang walang buhay na bagay, tulad ng lampara o unan. Ang grupo ay bumoto "
       "para sa pinakanakakatawang pagtatanghal.",
@@ -12655,7 +12660,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPerfectTimerInfo":
       "Lihim na susubukang ihinto ng bawat manlalaro ang timer sa eksaktong 5.000 segundo. Ipasa ang telepono sa bawat turno. Panalo ang pinakamalap"
       "it.",
-    "versusTextPoker": "5-Card Draw Poker",
+    "versusTextPoker": "Poker na may palitang limang baraha",
     "versusTextPokerDraw": "Kumpirmahin ang kamay",
     "versusTextPokerIntro":
       "Bawat manlalaro ay bibigyan ng limang baraha at maaaring magpalit ng hanggang tatlo. Ang may pinakamataas na kumbinasyon ang panalo. Ipasa an"
@@ -12675,7 +12680,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecisionPoints": "puntos",
     "versusTextPrecisionStop": "TIGIL!",
     "versusTextPrecisionTarget": "Itigil ang gumagalaw na marker sa gitna",
-    "versusTextPushUpDuel": "Push-up duel",
+    "versusTextPushUpDuel": "Labanan sa push-up",
     "versusTextPushUpDuelInfo":
       "Parehong gumagawa ng maraming kinokontrol na push-up hangga't maaari sa loob ng 20 segundo. Bilangin lamang ang wastong natapos na mga pag-uu"
       "lit; panalo ang mas mataas na bilang. Itigil kung nararamdaman mo ang sakit.",
@@ -12694,14 +12699,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Sabay na pindutin nang paulit-ulit ang sariling button sa loob ng 10 segundo. Panalo ang may pinakamaraming pagpindot.",
     "versusTextThumbWar": "Digmaan sa hinlalaki",
     "versusTextThumbWarInfo": "Hawakan ang kamay ng kalaban at subukang idiin ang kaniyang hinlalaki sa loob ng tatlong segundo.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Tres sa Hanay",
     "versusTextTicTacToeInfo": "Magpalitan. Gumawa ng isang linya ng tatlo upang manalo.",
     "versusTextTrafficLight": "Ilaw ng trapiko",
     "versusTextTrafficLightInfo":
       "Maghintay para sa berde, pagkatapos ay i-tap ang iyong sariling button. Ang isang tap habang pula ay isang maling simula at natatalo. Panalo "
       "ang pinakamabilis na reaksyon.",
     "versusTextTurn": "Turno:",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "Labanan sa twerk",
     "versusTextTwerkDuelInfo":
       "Ang parehong mga manlalaro ay gumaganap ng isang maikling twerk dance. Ang grupo ay bumoto para sa pinaka orihinal na pagganap; opsyonal ang "
       "pagsali.",
@@ -13593,7 +13598,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Faites chacun une courte danse twerk. Le groupe choisit la performance la plus originale ; participer est facultatif.",
     "versusTextVersus": "Versus",
     "versusTextVs": "VS",
-    "versusTextWanted": "Wanted",
+    "versusTextWanted": "Avis de recherche",
     "versusTextWantedFind": "Trouvez",
     "versusTextWantedInfo":
       "Trouvez les 3 exemplaires de la cible parmi 35 images mobiles dans votre zone. Le premier à trouver les 3 gagne. Après 20 secondes, le meille"
@@ -13708,7 +13713,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_truth_seeker": "Fírinne nó Dare: Iarrthóir na Fírinne",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bunús Aníos",
     "achievementTitle_wombo_combo_champion": "Wombo Combo Seaimpín",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_geek": "Saineolaí Wombo Combo",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo Leabhar Rialacha",
     "add": "Cuir leis",
     "addNamesHint": "Cuir ainmneacha leis",
@@ -14048,7 +14053,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextRockPaper": "Carraig, páipéar, siosúr",
     "versusTextRockPaperInfo": "Ar thrí cinn, taispeánann an dá cheann carraig, páipéar nó siosúr. Is fearr de thrí bua.",
     "versusTextSpade": "spád",
-    "versusTextSquatDuel": "Squat duel",
+    "versusTextSquatDuel": "Comórtas scuaiteanna",
     "versusTextSquatDuelInfo":
       "Déanann an bheirt an oiread squats rialaithe agus is féidir i 20 soicind. Ná déan ach squats comhlánaithe i gceart a chomhaireamh; Bhuaigh an"
       " líon is airde. Stop má bhraitheann tú pian.",
@@ -14067,7 +14072,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Fan le haghaidh glas, ansin Beartaíonn do chnaipe féin. Is tús bréagach é sconna agus dearg agus cailleann sé. Bhuaigh an t-imoibriú is tapúl"
       "a.",
     "versusTextTurn": "Cas:",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "Comórtas twerk",
     "versusTextTwerkDuelInfo": "Déanann an dá imreoir rince twerk gearr. Vótálann an grúpa don léiriú is bunaidh; tá páirt a ghlacadh i roghnach.",
     "versusTextVersus": "Versus",
     "versusTextVs": "VS",
@@ -14160,7 +14165,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_truth_seeker": "Fìrinn no dùbhlan: neach-sireadh na fìrinn",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bun os cionn",
     "achievementTitle_wombo_combo_champion": "Wombo Combo Curaidh",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_geek": "Eòlaiche Wombo Combo",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo Leabhar-riaghlaidh",
     "add": "Cuir ris",
     "addNamesHint": "Cuir ainmean ris",
@@ -14346,7 +14351,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_manualIcons": "Tagh ìomhaigheagan nan cluicheadairean",
     "rewardShop_nextRefresh": "Thèid ùrachadh ann an {time}",
     "rewardShop_phone": "Fòn",
-    "rewardShop_pumpkin": "Pumpkin",
+    "rewardShop_pumpkin": "Peapag",
     "rewardShop_soda": "Botal de dheoch bhuilgeanach",
     "rewardShop_title": "Bùth dhuaisean",
     "rouletteBlack": "Dubh",
@@ -14510,7 +14515,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextRockPaper": "Creag, pàipear, siosar",
     "versusTextRockPaperInfo": "Air trì, bidh an dithis a’ sealltainn roc, pàipear no siosar. As fheàrr de na trì buannaichean.",
     "versusTextSpade": "spaid",
-    "versusTextSquatDuel": "Squat duel",
+    "versusTextSquatDuel": "Farpais nan sguataichean",
     "versusTextSquatDuelInfo":
       "Bidh an dithis a’ dèanamh nas urrainn de squats fo smachd ann an 20 diog. Cunnt a-mhàin squats crìochnaichte gu ceart; bidh an àireamh as àir"
       "de a’ buannachadh. Stad ma tha thu a 'faireachdainn pian.",
@@ -15185,7 +15190,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextPassTo": "Ohasávo to",
     "impostorTextPassVoter": "Ombohasa aparato elector-pe. Avave ambue ndohecháiva’erã pe jeporavo.",
     "impostorTextPlayerCount": "{count} oha'ãva",
-    "impostorTextRegular": "Regular",
+    "impostorTextRegular": "Tapicha jepivegua",
     "impostorTextRevealCard": "Tarjeta ojekuaauka haguã",
     "impostorTextRoleLimits":
       "Umi impostor: estrictamente mbovyvéva la mitad-gui. Umi impostor ha encubierto oñembojoajúva: máximo la mitad umi jugador-kuéra.",
@@ -15447,6 +15452,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "winsHidalgosToDistribute": <String, String>{"=1": "OGANA 1 VASO OME’Ẽ HAG̃UA", "other": "OGANA {count} VASO OME’Ẽ HAG̃UA"},
     "winsSipsToDistribute": <String, String>{"=1": "OGANA 1 TYKUERE OME’Ẽ HAG̃UA", "other": "OGANA {count} TYKUERE OME’Ẽ HAG̃UA"},
     "yoNuncaUpper": "CHE ARAKA’EVE...",
+    "rewardShop_bottleGame": "Embojere pe votélla",
+    "rewardShop_features": "Mba’e ikatúva rejapo",
+    "rewardShop_playTime": "Aravo ñembosarái rehegua",
+    "rewardShop_reorderPlayers": "Emohenda jey umi oñembosaráivape",
+    "rewardShop_statistics": "Estadística ñembosarái rehegua",
     "frikiQuestionPenalty": "Pe ndojuhúiva mbohovái pyahu térã he’íva jey peteĩ mbohovái, tombopa hoy’úva."
   },
   "gu": <String, Object>{
@@ -15961,7 +15971,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Kasa Up",
     "achievementTitle_wombo_combo_champion": "Wombo Combo Zakaran",
     "achievementTitle_wombo_combo_geek": "Wombo Combo",
-    "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rulebook",
+    "achievementTitle_wombo_combo_rulebook": "Littafin ƙa’idojin Wombo Combo",
     "add": "Ƙara",
     "addNamesHint": "Ƙara sunaye",
     "addNamesUnlockModes": "Ƙara ’yan wasa don buɗe ƙarin hanyoyin wasa, ƙalubale da tambayoyi",
@@ -16213,7 +16223,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextClockStart": "Fara mai ƙidayar lokaci",
     "versusTextClockStop": "TSAYA!",
     "versusTextClockTarget": "manufa: 5.000 s",
-    "versusTextClover": "clover",
+    "versusTextClover": "ganyen kiloba",
     "versusTextCoin": "tsabar kudi",
     "versusTextCrown": "kambi",
     "versusTextDanceDuel": "Yakin rawa",
@@ -16253,7 +16263,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightFalseStart": "Farkon karya",
     "versusTextLightFinished": "An gama",
     "versusTextLightNoReaction": "Babu amsa",
-    "versusTextLightNow": "GO!",
+    "versusTextLightNow": "YAUWA!",
     "versusTextLightPress": "TAƁA!",
     "versusTextLightWait": "JIRA",
     "versusTextLower": "Kasa",
@@ -16297,8 +16307,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "wai; mafi girma lamba nasara. Dakata idan kun ji zafi.",
     "versusTextRockPaper": "Rock, takarda, almakashi",
     "versusTextRockPaperInfo": "A kan uku, duka suna nuna dutsen, takarda ko almakashi. Mafi kyawun nasara uku.",
-    "versusTextSpade": "spade",
-    "versusTextSquatDuel": "Squat duel",
+    "versusTextSpade": "alamar takobi",
+    "versusTextSquatDuel": "Gasar tsugunnawa",
     "versusTextSquatDuelInfo":
       "Dukansu suna yin squats masu yawa da yawa kamar yadda zai yiwu a cikin daƙiƙa 20. Ƙididdigar squats kawai da aka kammala da kyau; mafi girma "
       "lamba nasara. Dakata idan kun ji zafi.",
@@ -16310,7 +16320,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Duk 'yan wasan biyu suna matsa maɓallin nasu da sauri da sauri don 10 seconds. Mafi girman maki ya ci nasara.",
     "versusTextThumbWar": "Yakin yatsa",
     "versusTextThumbWarInfo": "Kulle hannaye kuma kuyi ƙoƙarin liƙa babban yatsan ɗan wasan na daƙiƙa uku.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Tsallake da da’ira",
     "versusTextTicTacToeInfo": "Ku bi da bi. Yi layi na uku don cin nasara.",
     "versusTextTrafficLight": "Hasken zirga-zirga",
     "versusTextTrafficLightInfo":
@@ -17641,7 +17651,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Oba igrača dodiruju svoj gumb što je brže moguće 10 sekundi. Najbolji rezultat pobjeđuje.",
     "versusTextThumbWar": "Rat palcima",
     "versusTextThumbWarInfo": "Zaključajte ruke i pokušajte pričvrstiti palac drugog igrača na tri sekunde.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Križić-kružić",
     "versusTextTicTacToeInfo": "Izmjenjujte se. Napravite niz od tri za pobjedu.",
     "versusTextTrafficLight": "Semafor",
     "versusTextTrafficLightInfo":
@@ -18098,7 +18108,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTwerkDuelInfo": "Pokazajće wobě krótku twor-reju. Skupina woli najoriginelniši wustup; wobdźělenje je dobrowólne.",
     "versusTextVersus": "Versus",
     "versusTextVs": "VS",
-    "versusTextWanted": "Wanted",
+    "versusTextWanted": "Pyta so",
     "versusTextWantedFind": "Namakaj",
     "versusTextWantedInfo":
       "Namakaj 3 cilowe wobrazy pod 35 pohibowanymi wobrazami w swojim polu. Štóž najprjedy wšitke 3 namaka, dobudźe. Po 20 sekundach dobudźe wyša l"
@@ -18535,7 +18545,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTwerkDuelInfo": "Tou de jwè yo fè yon kout dans twerk. Gwoup la vote pou pèfòmans ki pi orijinal la; rantre nan se opsyonèl.",
     "versusTextVersus": "Parapò ak",
     "versusTextVs": "VS",
-    "versusTextWanted": "Wanted",
+    "versusTextWanted": "Chèche yo",
     "versusTextWantedFind": "Jwenn",
     "versusTextWantedInfo":
       "Jwenn 3 ikon matche yo nan mitan 35 imaj k ap deplase nan pwòp jaden ou. Premye jwenn tout 3 viktwa. Apre 20 segonn, nòt ki pi wo a genyen; n"
@@ -18917,7 +18927,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightFalseStart": "Hamis indítás",
     "versusTextLightFinished": "kész",
     "versusTextLightNoReaction": "Semmi reakció",
-    "versusTextLightNow": "GO!",
+    "versusTextLightNow": "MOST!",
     "versusTextLightPress": "CSAP!",
     "versusTextLightWait": "VÁRJ",
     "versusTextLower": "Lejjebb",
@@ -18938,7 +18948,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPerfectTimerInfo":
       "Minden játékos titokban megpróbálja leállítani az időzítőt pontosan 5000 másodpercnél. Adja át a telefont a fordulatok között. A legközelebbi"
       " nyer.",
-    "versusTextPoker": "5-Card Draw Poker",
+    "versusTextPoker": "Ötlapos cserélős póker",
     "versusTextPokerDraw": "Erősítse meg a kezét",
     "versusTextPokerIntro":
       "Minden játékos kap öt lapot, és legfeljebb hármat cserélhet le. A legjobb kéz nyer. Adja át a telefont a fordulatok között.",
@@ -18972,12 +18982,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextStaringInfo": "Nézzenek egymás szemébe. Aki először pislog vagy nevet, az veszít.",
     "versusTextStart": "Indítsa el",
     "versusTextTap": "CSAP!",
-    "versusTextTapRace": "Tap sprint",
+    "versusTextTapRace": "Koppintóverseny",
     "versusTextTapRaceInfo":
       "Mindkét játékos 10 másodpercig a lehető leggyorsabban érintse meg a saját gombját. A legmagasabb pontszámot elérő nyer.",
     "versusTextThumbWar": "Hüvelykujj háború",
     "versusTextThumbWarInfo": "Zárd be a kezeket, és próbáld három másodpercig megszorítani a másik játékos hüvelykujját.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Amőba",
     "versusTextTicTacToeInfo": "Felváltva. Készíts egy hármas sort a győzelemhez.",
     "versusTextTrafficLight": "Közlekedési lámpa",
     "versusTextTrafficLightInfo":
@@ -18988,7 +18998,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Mindkét játékos egy rövid twerk táncot ad elő. A csoport a legeredetibb előadásra szavaz; a csatlakozás nem kötelező.",
     "versusTextVersus": "Versus",
     "versusTextVs": "VS",
-    "versusTextWanted": "Wanted",
+    "versusTextWanted": "Körözés",
     "versusTextWantedFind": "Keresse meg",
     "versusTextWantedInfo":
       "Keresse meg a 3 egyező ikont a 35 mozgókép között a saját mezőjében. Először találja meg mind a 3 győzelmet. 20 másodperc elteltével a magasa"
@@ -19427,7 +19437,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Երկու խաղացողներն էլ հնարավորինս արագ սեղմում են իրենց սեփական կոճակը 10 վայրկյան: Հաղթում է ամենաբարձր միավորը:",
     "versusTextThumbWar": "Բութ մատի պատերազմ",
     "versusTextThumbWarInfo": "Կողպեք ձեռքերը և փորձեք ամրացնել մյուս խաղացողի բութ մատը երեք վայրկյան:",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Խաչ ու զրո",
     "versusTextTicTacToeInfo": "Հերթով վերցրեք: Հաղթելու համար երեք գիծ կազմեք:",
     "versusTextTrafficLight": "Լուսացույց",
     "versusTextTrafficLightInfo":
@@ -19878,7 +19888,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Kedua pemain mengetuk tombolnya sendiri secepat mungkin selama 10 detik. Skor tertinggi menang.",
     "versusTextThumbWar": "Perang jempol",
     "versusTextThumbWarInfo": "Kunci tangan dan coba sematkan ibu jari pemain lain selama tiga detik.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Silang dan lingkaran",
     "versusTextTicTacToeInfo": "Bergiliran. Buatlah garis tiga untuk menang.",
     "versusTextTrafficLight": "Lampu lalu lintas",
     "versusTextTrafficLightInfo":
@@ -19978,7 +19988,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_truth_seeker": "Eziokwu ma ọ bụ obi ike: Onye na-achọ eziokwu",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: N'okpuru elu",
     "achievementTitle_wombo_combo_champion": "Wombo Combo onye mmeri",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_geek": "Ọkachamara Wombo Combo",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo Akwụkwọ iwu",
     "add": "Tinye",
     "addNamesHint": "Tinye aha",
@@ -20110,7 +20120,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextUndercoverCounter": "N'okpuru mkpuchi (okwu yiri ya)",
     "impostorTextUndercoverInfo": "Onye egwu zoro ezo na-ahụ okwu dị iche ma ọ maghị ọrụ ha.",
     "impostorTextVoteAgain": "votu ọzọ",
-    "impostorTextVotesCount": "{count} votes",
+    "impostorTextVotesCount": "{count} votu",
     "impostorTextVotingComplete": "Ntuli aka ezuola.",
     "impostorTextVotingResults": "Nsonaazụ ịtụ vootu",
     "impostorTextVotingTie": "Tie: Ọ dịghị onye a na-ewepụ.",
@@ -20223,7 +20233,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextCardMatchRound": "Jikọọ",
     "versusTextCardMatchTap": "MKỌTA!",
     "versusTextCardRank": "ọkwa",
-    "versusTextCell": "Square",
+    "versusTextCell": "Igbe",
     "versusTextClockPass": "Nyefee ekwentị na",
     "versusTextClockRunning": "Oge ezoro ezo. Kwụsị nso dị ka o kwere mee ruo sekọnd ise.",
     "versusTextClockStart": "Malite ngụ oge",
@@ -20315,8 +20325,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Kwụsị ma ọ bụrụ na ị na-enwe mmetụta mgbu.",
     "versusTextRockPaper": "Nkume, akwụkwọ, mkpa",
     "versusTextRockPaperInfo": "Na atọ, ha abụọ na-egosi nkume, akwụkwọ ma ọ bụ mkpa. Nke kacha mma nke mmeri atọ.",
-    "versusTextSpade": "spade",
-    "versusTextSquatDuel": "Squat duel",
+    "versusTextSpade": "akara spade",
+    "versusTextSquatDuel": "Asọmpi mgbatị squat",
     "versusTextSquatDuelInfo":
       "Ha abụọ na-eme ọtụtụ squats a na-achịkwa dị ka o kwere mee na 20 sekọnd. Gụọ naanị squats emechara nke ọma; ọnụ ọgụgụ dị elu na-emeri. Kwụsị "
       "ma ọ bụrụ na ị na-enwe mmetụta mgbu.",
@@ -21164,7 +21174,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightWait": "ATTENDI",
     "versusTextLower": "Più bassa",
     "versusTextMatched": "coppia trovata",
-    "versusTextMemory": "Memory",
+    "versusTextMemory": "Memoria",
     "versusTextMemoryInfo": "Trovate le coppie. Chi ne trova una gioca ancora.",
     "versusTextObjectFlirtDuel": "Sfida di charme con oggetti",
     "versusTextObjectFlirtDuelInfo":
@@ -21859,7 +21869,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextStartGame": "Miwiti game",
     "impostorTextStartSecretVoting": "Miwiti voting rahasia",
     "impostorTextTimeToGiveClues": "Wektu kanggo menehi pitunjuk!",
-    "impostorTextUndercover": "Undercover",
+    "impostorTextUndercover": "Pemain nyamar",
     "impostorTextUndercoverCounter": "Undercover (tembung sing padha)",
     "impostorTextUndercoverInfo": "Pamuter sing nyamar ndeleng tembung sing beda lan ora ngerti perane.",
     "impostorTextVoteAgain": "Vote maneh",
@@ -21981,7 +21991,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextClockRunning": "Wektu didhelikake. Mungkasi sabisa-bisa nganti limang detik.",
     "versusTextClockStart": "Wiwiti timer",
     "versusTextClockStop": "MANDHEG!",
-    "versusTextClockTarget": "Target: 5.000 s",
+    "versusTextClockTarget": "Ancasan: 5,000 detik",
     "versusTextClover": "semanggi",
     "versusTextCoin": "duwit receh",
     "versusTextCrown": "makutha",
@@ -22023,7 +22033,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightFalseStart": "wiwitan palsu",
     "versusTextLightFinished": "Rampung",
     "versusTextLightNoReaction": "Ora ana reaksi",
-    "versusTextLightNow": "GO!",
+    "versusTextLightNow": "SAIKI!",
     "versusTextLightPress": "TUTUL!",
     "versusTextLightWait": "NGENTENI",
     "versusTextLower": "Ngisor",
@@ -22053,7 +22063,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPong": "Retro Pong",
     "versusTextPongField": "Potret Pong. Geser paddle ndhuwur utawa ngisor kanthi horisontal.",
     "versusTextPongInfo": "Saben pemain ngontrol paddle ing mburi telpon. Pisanan nganti 3 poin menang.",
-    "versusTextPrecision": "Precision",
+    "versusTextPrecision": "Ketepatan",
     "versusTextPrecisionAttempt": "upaya",
     "versusTextPrecisionInfo":
       "Loro-lorone pemain mungkasi panandha obah dhewe minangka cedhak karo tengah sabisa. Sampeyan duwe 3 usaha saben lan 15 detik total. Saben nyo"
@@ -22068,7 +22078,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "mpeyan ngrasakake lara.",
     "versusTextRockPaper": "Batu, kertas, gunting",
     "versusTextRockPaperInfo": "Ing telung, loro nuduhake rock, kertas utawa gunting. Paling apik saka telung menang.",
-    "versusTextSpade": "spade",
+    "versusTextSpade": "sekop",
     "versusTextSquatDuel": "Duel jongkok",
     "versusTextSquatDuelInfo":
       "Loro-lorone nindakake squats sing bisa dikontrol sajrone 20 detik. Count mung mlaku rampung squats; nomer luwih menang. Mungkasi yen sampeyan"
@@ -22081,13 +22091,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Loro-lorone pemain nutul tombol dhewe kanthi cepet sajrone 10 detik. Skor paling dhuwur menang.",
     "versusTextThumbWar": "Perang jempol",
     "versusTextThumbWarInfo": "Kunci tangan lan coba jempol jempol pemain liyane sajrone telung detik.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Dolanan silang lan bunder",
     "versusTextTicTacToeInfo": "Gantian. Nggawe baris telu kanggo menang.",
     "versusTextTrafficLight": "Lampu lalu lintas",
     "versusTextTrafficLightInfo":
       "Ngenteni ijo, banjur tutul tombol sampeyan dhewe. A tunyuk nalika abang iku wiwitan palsu lan ilang. Reaksi paling cepet menang.",
     "versusTextTurn": "Giliran:",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "Adhu twerk",
     "versusTextTwerkDuelInfo": "Loro pemain nindakake tari twerk singkat. Klompok milih kanggo kinerja paling asli; gabung iku opsional.",
     "versusTextVersus": "mungsuh",
     "versusTextVs": "VS",
@@ -22531,7 +22541,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "ორივე მოთამაშე 10 წამის განმავლობაში აჭერს საკუთარ ღილაკს რაც შეიძლება სწრაფად. უმაღლესი ქულა იმარჯვებს.",
     "versusTextThumbWar": "თითების ომი",
     "versusTextThumbWarInfo": "ჩაკეტეთ ხელები და შეეცადეთ დაამაგროთ მეორე მოთამაშის ცერა თითი სამი წამის განმავლობაში.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "ჯვარი და ნული",
     "versusTextTicTacToeInfo": "მორიგეობით. გააკეთეთ სამი ხაზი გამარჯვებისთვის.",
     "versusTextTrafficLight": "შუქნიშანი",
     "versusTextTrafficLightInfo":
@@ -23450,7 +23460,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTrafficLightInfo":
       "Utaqqiuk grønt, taava nammineq toortagaq tooruk. Tappineq rødt tassaavoq falsk start aamma tappiffik. Sukkanerpaamik qisuariaateqartoq ajugaa"
       "sarpoq.",
-    "versusTextTurn": "Turn:",
+    "versusTextTurn": "Tulliuttoq:",
     "versusTextTwerkDuel": "Twerk-imik unammineq",
     "versusTextTwerkDuelInfo":
       "Arsaattartut marluk tamarmik twerk-imik qitinnermik sivisuumik tusarnaartitsipput. Gruppimi tusarnaartitsineq originaliunerpaaq qinersineqarp"
@@ -23851,7 +23861,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "whatDoYouPreferUpper": "NE NE IMOCHE?",
     "winsHidalgosToDistribute": <String, String>{"=1": "Nyor kikombet agenge si igon", "other": "Nyor kikombok {count} si igon"},
     "winsSipsToDistribute": <String, String>{"=1": "Nyor funda agenge si igon", "other": "Nyor mafunda {count} si igon"},
-    "yoNuncaUpper": "MATINYE..."
+    "yoNuncaUpper": "MATINYE...",
+    "achievementTitle_filthy_rich": "Mogoriot mising",
+    "rewardShop_billiards": "Mpiret ab biliadi",
+    "rewardShop_disco": "Mpiret ab disco",
+    "rewardShop_playTime": "Kasarta ab ureryet",
+    "rewardShop_soda": "Chupait ab soda"
   },
   "km": <String, Object>{
     "achievementDescription_countdown_100": "ស្វែងយល់ពីការរាប់ថយក្រោយចំនួន 100 ។",
@@ -24171,7 +24186,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextClockStart": "ចាប់ផ្តើមកម្មវិធីកំណត់ម៉ោង",
     "versusTextClockStop": "ឈប់!",
     "versusTextClockTarget": "គោលដៅ: 5,000 s",
-    "versusTextClover": "clover",
+    "versusTextClover": "ស្លឹកក្លូវើរ",
     "versusTextCoin": "កាក់",
     "versusTextCrown": "មកុដ",
     "versusTextDanceDuel": "របាំប្រយុទ្ធ",
@@ -24249,7 +24264,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "្នះ។ ឈប់សិនបើអ្នកមានអារម្មណ៍ឈឺចាប់។",
     "versusTextRockPaper": "ថ្ម ក្រដាស កន្ត្រៃ",
     "versusTextRockPaperInfo": "នៅលើបីបង្ហាញទាំងថ្ម ក្រដាស ឬកន្ត្រៃ។ ល្អបំផុតនៃការឈ្នះបី។",
-    "versusTextSpade": "spade",
+    "versusTextSpade": "សន្លឹកស្ពេត",
     "versusTextSquatDuel": "ការប្រកួត Squat",
     "versusTextSquatDuelInfo":
       "អ្នកទាំងពីរធ្វើ squats គ្រប់គ្រងឱ្យបានច្រើនតាមដែលអាចធ្វើទៅបានក្នុងរយៈពេល 20 វិនាទី។ រាប់តែ squats ដែលបានបញ្ចប់ត្រឹមត្រូវ; លេខកាន់តែខ្ពស់ឈ្នះ។"
@@ -24268,7 +24283,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTrafficLightInfo":
       "រង់ចាំពណ៌បៃតង បន្ទាប់មកចុចប៊ូតុងផ្ទាល់ខ្លួនរបស់អ្នក។ ការប៉ះខណៈពេលដែលពណ៌ក្រហមគឺជាការចាប់ផ្តើមមិនពិត និងចាញ់។ ប្រតិកម្មលឿនបំផុតឈ្នះ។",
     "versusTextTurn": "វេន៖",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "ប្រកួតរាំទ្វើក",
     "versusTextTwerkDuelInfo": "អ្នកលេងទាំងពីរសម្តែងក្បាច់រាំខ្លីៗ។ ក្រុមបោះឆ្នោតសម្រាប់ការសម្តែងដើមបំផុត; ការចូលរួមគឺស្រេចចិត្ត។",
     "versusTextVersus": "ធៀបនឹង",
     "versusTextVs": "VS",
@@ -25525,7 +25540,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightNoReaction": "प्रतिक्रिया ना",
     "versusTextLightNow": "गो!",
     "versusTextLightPress": "नळ!",
-    "versusTextLightWait": "WAIT",
+    "versusTextLightWait": "रावात",
     "versusTextLower": "सकयलें",
     "versusTextMatched": "जुळ्ळें",
     "versusTextMemory": "याद उरता",
@@ -25923,7 +25938,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextCardMatchRound": "Жуп",
     "versusTextCardMatchTap": "МАТЧ!",
     "versusTextCardRank": "даража",
-    "versusTextCell": "Square",
+    "versusTextCell": "Чарчы",
     "versusTextClockPass": "Телефонду бериңиз",
     "versusTextClockRunning": "Убакыт жашырылган. Мүмкүн болушунча беш секундага жакын токтоңуз.",
     "versusTextClockStart": "Таймерди баштоо",
@@ -25932,7 +25947,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextClover": "беде",
     "versusTextCoin": "тыйын",
     "versusTextCrown": "таажы",
-    "versusTextDanceDuel": "Dance battle",
+    "versusTextDanceDuel": "Бий таймашы",
     "versusTextDanceDuelInfo": "Экөө тең топ тандаган ырга же ритмге 20 секунд бийлейт. Калгандардын баары жеңүүчүнү тандайт.",
     "versusTextDiamond": "алмаз",
     "versusTextDraw": "Тартуу!",
@@ -25969,7 +25984,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightFalseStart": "Жалган баштоо",
     "versusTextLightFinished": "Бүттү",
     "versusTextLightNoReaction": "Реакция жок",
-    "versusTextLightNow": "GO!",
+    "versusTextLightNow": "АЗЫР!",
     "versusTextLightPress": "БАС!",
     "versusTextLightWait": "КҮТҮҢҮЗ",
     "versusTextLower": "Төмөнкү",
@@ -26026,7 +26041,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Эки оюнчу тең 10 секундага мүмкүн болушунча тезирээк өз баскычтарын басышат. Эң көп упай жеңет.",
     "versusTextThumbWar": "Бармак согушу",
     "versusTextThumbWarInfo": "Колдорду бекитип, башка оюнчунун бармагын үч секундага кадап көргүлө.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Крестик-нөл",
     "versusTextTicTacToeInfo": "кезектешип. Жеңиш үчүн үч сап түзүңүз.",
     "versusTextTrafficLight": "Светофор",
     "versusTextTrafficLightInfo":
@@ -26036,8 +26051,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTwerkDuelInfo": "Эки оюнчу тең кыска тврк бийин аткарышат. Топ эң оригиналдуу аткаруу үчүн добуш берет; кошулуу милдеттүү эмес.",
     "versusTextVersus": "Versus",
     "versusTextVs": "VS",
-    "versusTextWanted": "Wanted",
-    "versusTextWantedFind": "Find",
+    "versusTextWanted": "Издөөдө",
+    "versusTextWantedFind": "Тап",
     "versusTextWantedInfo":
       "Өзүңүздүн талааңыздагы 35 кыймылдуу сүрөттүн ичинен 3 дал келген иконканы табыңыз. Биринчи 3 утушту тең табат. 20 секунддан кийин, жогору бал"
       "л утуп алат; бирдей упайлар тең чыгуу болуп саналат.",
@@ -26374,7 +26389,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextClockStart": "ເລີ່ມໂມງຈັບເວລາ",
     "versusTextClockStop": "ຢຸດ!",
     "versusTextClockTarget": "ເປົ້າໝາຍ: 5.000 ວິນາທີ",
-    "versusTextClover": "clover",
+    "versusTextClover": "ໃບໂຄລເວີ",
     "versusTextCoin": "ຫຼຽນ",
     "versusTextCrown": "ມົງກຸດ",
     "versusTextDanceDuel": "ເຕັ້ນຮົບ",
@@ -26453,7 +26468,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextRockPaper": "ຫີນ, ເຈ້ຍ, ມີດຕັດ",
     "versusTextRockPaperInfo": "ໃນສາມ, ທັງສອງສະແດງໃຫ້ເຫັນຫີນ, ເຈ້ຍຫຼືມີດຕັດ. ດີທີ່ສຸດຂອງສາມຊະນະ.",
     "versusTextSpade": "ສະປາ",
-    "versusTextSquatDuel": "Squat duel",
+    "versusTextSquatDuel": "ແຂ່ງຂັນຢໍ່ຂາ",
     "versusTextSquatDuelInfo":
       "ທັງສອງເຮັດ squats ຄວບຄຸມຫຼາຍເທົ່າທີ່ເປັນໄປໄດ້ໃນ 20 ວິນາທີ. ນັບພຽງແຕ່ squats ສໍາເລັດຢ່າງຖືກຕ້ອງ; ຈໍານວນທີ່ສູງກວ່າຊະນະ. ຢຸດຖ້າທ່ານຮູ້ສຶກເຈັບປວດ"
       ".",
@@ -26465,13 +26480,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "ຜູ້ນທັງສອງແຕະປຸ່ມຂອງຕົນເອງໄວເທົ່າທີ່ເປັນໄປໄດ້ສໍາລັບ 10 ວິນາທີ. ຄະແນນສູງສຸດຊະນະ.",
     "versusTextThumbWar": "ສົງຄາມໂປ້",
     "versusTextThumbWarInfo": "ລັອກມື ແລະພະຍາຍາມປັກນິ້ວໂປ້ມືຂອງຜູ້ນອື່ນເປັນເວລາສາມວິນາທີ.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "ເກມກາກະບາດກັບວົງມົນ",
     "versusTextTicTacToeInfo": "ຫັນ. ເຮັດເສັ້ນຂອງສາມເພື່ອຊະນະ.",
     "versusTextTrafficLight": "ໄຟຈະລາຈອນ",
     "versusTextTrafficLightInfo":
       "ລໍຖ້າສີຂຽວ, ຈາກນັ້ນແຕະປຸ່ມຂອງທ່ານເອງ. ການແຕະໃນຂະນະທີ່ສີແດງແມ່ນການເລີ່ມຕົ້ນທີ່ບໍ່ຖືກຕ້ອງແລະສູນເສຍ. ປະຕິກິລິຍາໄວທີ່ສຸດຊະນະ.",
     "versusTextTurn": "ລ້ຽວ:",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "ແຂ່ງເຕັ້ນເທວີກ",
     "versusTextTwerkDuelInfo": "ຜູ້ນທັງສອງປະຕິບັດການເຕັ້ນ twerk ສັ້ນ. ກຸ່ມລົງຄະແນນສຽງສໍາລັບການປະຕິບັດຕົ້ນສະບັບຫຼາຍທີ່ສຸດ; ການເຂົ້າຮ່ວມເປັນທາງເລືອກ.",
     "versusTextVersus": "ທຽບກັບ",
     "versusTextVs": "VS",
@@ -26915,7 +26930,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Abu žaidėjai bakstelėkite savo mygtuką kuo greičiau 10 sekundžių. Laimi aukščiausias balas.",
     "versusTextThumbWar": "Nykščių karas",
     "versusTextThumbWarInfo": "Užrakinkite rankas ir tris sekundes pabandykite prisegti kito žaidėjo nykštį.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Kryžiukai ir nuliukai",
     "versusTextTicTacToeInfo": "Paeiliui. Sudarykite trijų eilutę, kad laimėtumėte.",
     "versusTextTrafficLight": "Šviesoforas",
     "versusTextTrafficLightInfo":
@@ -27373,7 +27388,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Abi spēlētāji pieskaras savai pogai, cik ātri vien iespējams 10 sekundes. Uzvar augstākais rezultāts.",
     "versusTextThumbWar": "Īkšķu karš",
     "versusTextThumbWarInfo": "Aizslēdziet rokas un trīs sekundes mēģiniet piespraust otra spēlētāja īkšķi.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Krustiņi un nullītes",
     "versusTextTicTacToeInfo": "Veikt pārmaiņus. Izveidojiet rindu no trim, lai uzvarētu.",
     "versusTextTrafficLight": "Luksofors",
     "versusTextTrafficLightInfo":
@@ -29434,7 +29449,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_dart": "Dart",
     "rewardShop_disco": "Bola disko",
     "rewardShop_fortuneWheel": "Roda Tuah",
-    "rewardShop_gift": "Santa Claus",
+    "rewardShop_gift": "Santa Klaus",
     "rewardShop_glass": "Gelas kosong",
     "rewardShop_heel": "Kasut tumit tinggi",
     "rewardShop_horse": "Kuda",
@@ -29615,13 +29630,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Kedua-dua pemain mengetik butang mereka sendiri secepat mungkin selama 10 saat. Skor tertinggi menang.",
     "versusTextThumbWar": "Perang ibu jari",
     "versusTextThumbWarInfo": "Kunci tangan dan cuba sematkan ibu jari pemain lain selama tiga saat.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Silang bulat",
     "versusTextTicTacToeInfo": "Bergilir-gilir. Buat barisan tiga untuk menang.",
     "versusTextTrafficLight": "Lampu isyarat",
     "versusTextTrafficLightInfo":
       "Tunggu hijau, kemudian ketik butang anda sendiri. Ketik semasa merah adalah permulaan palsu dan kalah. Reaksi terpantas menang.",
     "versusTextTurn": "Pusing:",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "Pertandingan tarian twerk",
     "versusTextTwerkDuelInfo":
       "Kedua-dua pemain melakukan tarian twerk pendek. Kumpulan mengundi untuk persembahan paling asli; menyertai adalah pilihan.",
     "versusTextVersus": "Berbanding",
@@ -29707,14 +29722,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_never_300": "Qatt Qatt: Regolari",
     "achievementTitle_never_500": "Qatt Qatt: Espert",
     "achievementTitle_never_all": "Qatt Qatt: Leġġenda",
-    "achievementTitle_roulette_master_of_gambling": "Roulette: Master of Gambling",
+    "achievementTitle_roulette_master_of_gambling": "Roulette: Surmast tal-Logħob tal-Ażżard",
     "achievementTitle_roulette_place_your_bets": "Roulette: Poġġi l-Imħatri Tiegħek",
     "achievementTitle_team_challenge_champion": "Rebbieħ tal-isfidi tat-tim",
     "achievementTitle_terrible_decisions_expert": "Espert tad-Deċiżjonijiet Terribbli",
     "achievementTitle_truth_seeker": "Verità jew Dare: Ifittex il-Verità",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Qlien 'l fuq",
-    "achievementTitle_wombo_combo_champion": "Wombo Combo Champion",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_champion": "Rebbieħ ta’ Wombo Combo",
+    "achievementTitle_wombo_combo_geek": "Espert ta’ Wombo Combo",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo Ktieb tar-Regoli",
     "add": "Żid",
     "addNamesHint": "Żid ismijiet",
@@ -29831,7 +29846,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextRevealCard": "Ikxef karta",
     "impostorTextRoleLimits": "Impostors: strettament inqas minn nofs. Imposturi u moħbi flimkien: l-iktar nofs il-plejers.",
     "impostorTextRoleValue": "Rwol: {role}",
-    "impostorTextRoundNumber": "Round {round}",
+    "impostorTextRoundNumber": "Rawnd {round}",
     "impostorTextSecretCard": "Il-karta sigrieta tiegħek",
     "impostorTextSecretVoting": "Votazzjoni sigrieta",
     "impostorTextSecretVotingInfo": "Kull plejer jivvota privatament.",
@@ -29882,7 +29897,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_buy": "Ixtri",
     "rewardShop_can": "Bott ta’ xarba bil-gass",
     "rewardShop_controller": "Kontrollur tal-logħob",
-    "rewardShop_dart": "Dart",
+    "rewardShop_dart": "Vleġġa tad-darts",
     "rewardShop_disco": "Boċċa tad-diskoteka",
     "rewardShop_fortuneWheel": "Rota tax-xorti",
     "rewardShop_gift": "Santa Klaws",
@@ -29944,12 +29959,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "truthTitle": "Verità",
     "truthUpper": "VERITÀ",
     "turnOf": "Imiss lil:",
-    "versusTextArmWrestle": "Arm wrestling",
+    "versusTextArmWrestle": "Lotta bid-driegħ",
     "versusTextArmWrestleInfo":
       "Poġġi l-minkbejn tiegħek fuq mejda stabbli, agħfas l-idejn u ipprova tbaxxi l-idejn tal-plejer l-ieħor. Waqqaf immedjatament jekk tweġġa'.",
     "versusTextBetPrompt": "Min taħseb li se jirbaħ? Poġġi l-imħatri tiegħek!",
     "versusTextBoardMatch": "---- u ---- jikkompetu kontra xulxin f’****",
-    "versusTextCard": "Card",
+    "versusTextCard": "Karta",
     "versusTextCardMatch": "Karti li jaqblu",
     "versusTextCardMatchCorrect": "Ikkoreġi! +1",
     "versusTextCardMatchFalse": "Ħażin! -1",
@@ -29958,7 +29973,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "aqla' punt 1; it-tapping meta l-valuri jvarjaw jiswa punt 1. L-ogħla punteġġ jirbaħ.",
     "versusTextCardMatchRound": "Par",
     "versusTextCardMatchTap": "TQABBA!",
-    "versusTextCardRank": "rank",
+    "versusTextCardRank": "Valur tal-karta",
     "versusTextCell": "Pjazza",
     "versusTextClockPass": "Għaddi t-telefon lil",
     "versusTextClockRunning": "Il-ħin huwa moħbi. Waqqaf kemm jista 'jkun qrib ħames sekondi.",
@@ -29974,7 +29989,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextDraw": "Iġbed!",
     "versusTextEmptyCell": "vojta",
     "versusTextFaceDown": "wiċċ' l isfel",
-    "versusTextFashionShow": "Catwalk duel",
+    "versusTextFashionShow": "Dwell fuq il-passaġġ tal-moda",
     "versusTextFashionShowInfo":
       "Ħu dawran mixi l-aktar runway oriġinali tiegħek. Kull wieħed għandek sa 20 sekonda. Il-grupp jivvota għall-aħjar catwalk.",
     "versusTextFlexibilityDuel": "Duel ta' flessibilità",
@@ -30005,7 +30020,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightFalseStart": "Bidu falz",
     "versusTextLightFinished": "Lest",
     "versusTextLightNoReaction": "L-ebda reazzjoni",
-    "versusTextLightNow": "GO!",
+    "versusTextLightNow": "ISSA!",
     "versusTextLightPress": "TAPPA!",
     "versusTextLightWait": "STENNA",
     "versusTextLower": "T'isfel",
@@ -30024,7 +30039,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPerfectTimer": "Istopwatch perfett",
     "versusTextPerfectTimerInfo":
       "Kull plejer jipprova bil-moħbi jwaqqaf tajmer eżattament f'5.000 sekonda. Għaddi t-telefon bejn id-dawriet. L-eqreb jirbaħ.",
-    "versusTextPoker": "5-Card Draw Poker",
+    "versusTextPoker": "Poker b’ħames karti li jistgħu jinbidlu",
     "versusTextPokerDraw": "Ikkonferma l-idejn",
     "versusTextPokerIntro":
       "Kull plejer jieħu ħames karti u jista’ jissostitwixxi sa tlieta. L-aħjar idejn tirbaħ. Għaddi t-telefon bejn id-dawriet.",
@@ -30049,8 +30064,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       " Waqqaf jekk tħoss uġigħ.",
     "versusTextRockPaper": "Blat, karta, imqass",
     "versusTextRockPaperInfo": "Fuq tlieta, it-tnejn juru blat, karta jew imqass. L-aħjar minn tliet rebħiet.",
-    "versusTextSpade": "spade",
-    "versusTextSquatDuel": "Squat duel",
+    "versusTextSpade": "spadi",
+    "versusTextSquatDuel": "Dwell tas-squats",
     "versusTextSquatDuelInfo":
       "It-tnejn jagħmlu kemm jista’ jkun squats ikkontrollati f’20 sekonda. Għadd biss squats kompluti kif suppost; in-numru ogħla jirbaħ. Waqqaf je"
       "kk tħoss uġigħ.",
@@ -30068,7 +30083,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTrafficLightInfo":
       "Stenna għall-aħdar, imbagħad tektek il-buttuna tiegħek. Vit filwaqt li aħmar huwa bidu falz u jitlef. L-aktar reazzjoni mgħaġġla tirbaħ.",
     "versusTextTurn": "Dawwar:",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "Dwell tat-twerk",
     "versusTextTwerkDuelInfo":
       "Iż-żewġ plejers iwettqu żfin qasir ta’ twerk. Il-grupp jivvota għall-aktar prestazzjoni oriġinali; li tgħaqqad hija fakultattiva.",
     "versusTextVersus": "Versus",
@@ -30280,7 +30295,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextRevealCard": "ကတ်ထုတ်ပြပါ။",
     "impostorTextRoleLimits":
       "အယောင်ဆောင်သူများ- ထက်ဝက်ထက်နည်းသည်။ အယောင်ဆောင်သူများနှင့် လျှို့ဝှက်ဝှက်များ ပေါင်းစပ်ထားသည်- အများစုမှာ ကစားသမားများထက်ဝက်ဖြစ်သည်။",
-    "impostorTextRoleValue": "Role: {role}",
+    "impostorTextRoleValue": "အခန်းကဏ္ဍ- {role}",
     "impostorTextRoundNumber": "အဝိုင်း {round}",
     "impostorTextSecretCard": "မင်းရဲ့လျှို့ဝှက်ကဒ်",
     "impostorTextSecretVoting": "လျှို့ဝှက်မဲပေးခြင်း",
@@ -30425,10 +30440,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextDraw": "ဆွဲ!",
     "versusTextEmptyCell": "ဗလာ",
     "versusTextFaceDown": "မှောက်လျက်",
-    "versusTextFashionShow": "Catwalk duel",
+    "versusTextFashionShow": "ဖက်ရှင်စင်မြင့် လမ်းလျှောက်ပြိုင်ပွဲ",
     "versusTextFashionShowInfo":
       "သင်၏မူရင်းပြေးလမ်းကို အလှည့်ကျလျှောက်ပါ။ သင်တစ်ဦးစီတွင် စက္ကန့် 20 အထိရှိသည်။ အဖွဲ့သည် အကောင်းဆုံး catwalk ကိုမဲပေးသည်။",
-    "versusTextFlexibilityDuel": "Flexibility duel",
+    "versusTextFlexibilityDuel": "ပျော့ပျောင်းမှု ပြိုင်ပွဲ",
     "versusTextFlexibilityDuelInfo":
       "မတ်တပ်ဒူးထောက်ပြီး ခြေချောင်းတွေကို ထိဖို့ကြိုးစားပါ။ ဒူးမညွှတ်ဘဲ အဝေးကိုရောက်တဲ့ ကစားသမားက အနိုင်ရတယ်။ အတင်းမဆွဲပါနဲ့။",
     "versusTextFloorRaceDuel": "ထပ်တွေ့ပါတယ်။",
@@ -30478,7 +30493,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPerfectTimerInfo":
       "ကစားသမားတစ်ဦးစီသည် စက္ကန့် 5,000 တွင် timer ကို တိတ်တဆိတ် ရပ်တန့်ရန် ကြိုးစားသည်။ အလှည့်အပြောင်းကြားတွင် ဖုန်းကိုဖြတ်ပါ။ အနီးစပ်ဆုံးအနိုင်ရသည"
       "်။",
-    "versusTextPoker": "5-Card Draw Poker",
+    "versusTextPoker": "ဖဲ ၅ ချပ်လဲ ပိုကာ",
     "versusTextPokerDraw": "လက်ကိုအတည်ပြုပါ။",
     "versusTextPokerIntro":
       "ကစားသမားတစ်ဦးစီသည် ကတ်ငါးကတ်ရရှိပြီး သုံးဦးအထိ အစားထိုးနိုင်သည်။ အကောင်းဆုံးလက်သည် အောင်နိုင်သည် ။ အလှည့်အပြောင်းကြားတွင် ဖုန်းကိုဖြတ်ပါ။",
@@ -30503,7 +30518,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "က်ပါ။ ပိုများသောနံပါတ်သည်အနိုင်ရသည်။ ဝေဒနာခံစားရရင် ရပ်လိုက်ပါ။",
     "versusTextRockPaper": "ကျောက်၊ စက္ကူ၊ ကတ်ကြေး",
     "versusTextRockPaperInfo": "သုံးခုစလုံးတွင် ကျောက်၊ စက္ကူ သို့မဟုတ် ကတ်ကြေးများကို ပြသပါ။ သုံးပွဲအနက် အကောင်းဆုံးဖြစ်သည်။",
-    "versusTextSpade": "spade",
+    "versusTextSpade": "စပိတ်",
     "versusTextSquatDuel": "ထိုင်ထတိုက်ပွဲ",
     "versusTextSquatDuelInfo":
       "နှစ်ယောက်စလုံး တတ်နိုင်သမျှ စက္ကန့် 20 အတွင်း ထိန်းချုပ်ထားသော ထိုင်ထများကို များများလုပ်ပါ။ မှန်ကန်စွာ ပြီးမြောက်သော squats များကိုသာ ရေတွက်"
@@ -30516,14 +30531,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "ကစားသမားနှစ်ဦးစလုံးသည် ၎င်းတို့၏ကိုယ်ပိုင်ခလုတ်ကို တတ်နိုင်သမျှမြန်အောင် 10 စက္ကန့်ထိနှိပ်ပါ။ ရမှတ်အများဆုံးအနိုင်ရ။",
     "versusTextThumbWar": "လက်မစစ်ပွဲ",
     "versusTextThumbWarInfo": "လက်များကို သော့ခတ်ပြီး အခြားကစားသမား၏လက်မကို သုံးစက္ကန့်ကြာ ချိတ်ရန် ကြိုးစားပါ။",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "ကြက်ခြေခတ်နှင့် စက်ဝိုင်း",
     "versusTextTicTacToeInfo": "အလှည့်ကျ။ အနိုင်ရရန် 3 လိုင်းကိုလုပ်ပါ။",
     "versusTextTrafficLight": "မီးပွိုင့်",
     "versusTextTrafficLightInfo":
       "အစိမ်းရောင်ကိုစောင့်ပါ၊ ထို့နောက် သင့်ကိုယ်ပိုင်ခလုတ်ကိုနှိပ်ပါ။ အနီရောင်ဖြစ်နေချိန်တွင် တစ်ချက်နှိပ်ခြင်းသည် မှားယွင်းသောစတင်မှုဖြစ်ပြီး ရှု"
       "ံးသည်။ အမြန်ဆုံးတုံ့ပြန်မှုက အနိုင်ရတယ်။",
     "versusTextTurn": "အလှည့်-",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "တွာ့ခ်အက ပြိုင်ပွဲ",
     "versusTextTwerkDuelInfo":
       "ကစားသမားနှစ်ဦးစလုံးသည် တိုတောင်းသော twerk အကကို ဖျော်ဖြေကြသည်။ အဖွဲ့သည် မူလစွမ်းဆောင်ရည်အရှိဆုံးကို မဲပေးသည်၊ ပါဝင်ခြင်းမှာ စိတ်ကြိုက်ရွေးချယ"
       "်နိုင်သည်။",
@@ -31482,7 +31497,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementsTitle": "Prestaties",
     "achievementsUnlocked": "Ontgrendeld",
     "achievementTitle_countdown_100": "3, 2, 1...!: beginner",
-    "achievementTitle_countdown_300": "3, 2, 1...!: Expert",
+    "achievementTitle_countdown_300": "3, 2, 1...!: Aftelspecialist",
     "achievementTitle_countdown_all": "3, 2, 1...!: Legende",
     "achievementTitle_daredevil_100": "Waarheid of uitdaging: waaghals",
     "achievementTitle_daredevil_all": "Waarheid of uitdaging: waaghals II",
@@ -32757,7 +32772,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "ଉଭୟ ଖେଳାଳି 10 ସେକେଣ୍ଡ ପାଇଁ ଯଥାସମ୍ଭବ ନିଜସ୍ୱ ବଟନ୍ ଟ୍ୟାପ୍ କରନ୍ତି | ସର୍ବାଧିକ ସ୍କୋର ଜିତେ |",
     "versusTextThumbWar": "ଥମ୍ ଯୁଦ୍ଧ |",
     "versusTextThumbWarInfo": "ହାତ ଲକ୍ କରନ୍ତୁ ଏବଂ ଅନ୍ୟ ଖେଳାଳିଙ୍କ ଆଙ୍ଗୁଠିକୁ ତିନି ସେକେଣ୍ଡ ପାଇଁ ପିନ୍ କରିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ |",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "ଛକି ଶୂନ",
     "versusTextTicTacToeInfo": "ମୋଡନ୍ତୁ | ଜିତିବା ପାଇଁ ତିନୋଟି ଧାଡି ପ୍ରସ୍ତୁତ କର |",
     "versusTextTrafficLight": "ଟ୍ରାଫିକ୍ ଲାଇଟ୍",
     "versusTextTrafficLightInfo":
@@ -33741,7 +33756,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_terrible_decisions_expert": "Oga for Terrible Decisions",
     "achievementTitle_truth_seeker": "Truth or Dare: Person Wey Dey Find Truth",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Drink Am Finish",
-    "achievementTitle_wombo_combo_champion": "Wombo Combo Champion",
+    "achievementTitle_wombo_combo_champion": "Wombo Combo Winner",
     "achievementTitle_wombo_combo_geek": "Wombo Combo Sabi Person",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rule Book",
     "add": "Add am",
@@ -33859,7 +33874,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextRevealCard": "Show card",
     "impostorTextRoleLimits":
       "Pretenders must be less than half of all players. Pretenders and secret players together must not pass half of all players.",
-    "impostorTextRoleValue": "Role: {role}",
+    "impostorTextRoleValue": "Your role: {role}",
     "impostorTextRoundNumber": "Round {round} don reach",
     "impostorTextSecretCard": "Your own secret card",
     "impostorTextSecretVoting": "Secret vote",
@@ -33906,12 +33921,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "redTeam": "Red team",
     "rewardShop_balance": "Wetin remain",
     "rewardShop_billiards": "Snooker ball",
-    "rewardShop_bowling": "Bowling pin",
+    "rewardShop_bowling": "Pin for bowling",
     "rewardShop_bunny": "Easter rabbit",
     "rewardShop_buy": "Buy am",
     "rewardShop_can": "Can of soft drink",
     "rewardShop_controller": "Game controller",
-    "rewardShop_dart": "Dart",
+    "rewardShop_dart": "Small dart arrow",
     "rewardShop_disco": "Disco ball",
     "rewardShop_fortuneWheel": "Wheel of luck",
     "rewardShop_gift": "Father Christmas",
@@ -33978,7 +33993,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Put una elbows for table wey strong, hold each other's hand, then try push the other person's hand down. Stop sharp-sharp if e pain.",
     "versusTextBetPrompt": "Who you think go win? Make una place una bets!",
     "versusTextBoardMatch": "---- and ---- go compete for ****",
-    "versusTextCard": "Card",
+    "versusTextCard": "Playing card",
     "versusTextCardMatch": "Cards wey match",
     "versusTextCardMatchCorrect": "You correct! +1",
     "versusTextCardMatchFalse": "You miss am! -1",
@@ -34036,7 +34051,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightWait": "WAIT FIRST",
     "versusTextLower": "E go lower",
     "versusTextMatched": "dem match",
-    "versusTextMemory": "Memory",
+    "versusTextMemory": "Remember di cards",
     "versusTextMemoryInfo": "Find cards wey match. If you find one pair, you go play again.",
     "versusTextObjectFlirtDuel": "Sweet-talk an object",
     "versusTextObjectFlirtDuelInfo":
@@ -34074,7 +34089,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       " e pain.",
     "versusTextRockPaper": "Stone, paper, scissors",
     "versusTextRockPaperInfo": "Count reach three, then both of una show stone, paper or scissors. Who win two out of three rounds win.",
-    "versusTextSpade": "spade",
+    "versusTextSpade": "spade for card",
     "versusTextSquatDuel": "Squat challenge",
     "versusTextSquatDuelInfo":
       "Both of una do as many squats as una fit control well for 20 seconds. Count only the ones wey una finish properly. Who do more win. Stop if e"
@@ -34655,7 +34670,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_truth_seeker": "حقیقت یا زړورتیا: د حقیقت غوښتونکي",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ښکته پورته",
     "achievementTitle_wombo_combo_champion": "Wombo Combo اتل",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_geek": "د وومبو کومبو ماهر",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo مقرره کتاب",
     "add": "اضافه کړه",
     "addNamesHint": "نومونه اضافه کړه",
@@ -35702,7 +35717,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "homeWidgetFirstLaunch": "Widgetta llamk’achinapaq app-ta huk kuti kichariy",
     "horseRaceProgressA11y": "{suit}: {total} etapamanta {position}",
     "impostorTextAllImpostorsFound": "¡Llapa llullakuq runakunam tarirurqaku!",
-    "impostorTextAtLeastThree": "At least 3 players are required.",
+    "impostorTextAtLeastThree": "Pisi kaptinpas kimsa pukllaqmi kanan.",
     "impostorTextBeginDiscussion": "Rimanakuyta qallariy",
     "impostorTextChooseElimination": "Pikunata chinkachinaykipaq akllay. Manan qan kikiykipaqqa votayta atiwaqchu.",
     "impostorTextConfirmVote": "Voto nisqa takyachiy",
@@ -35745,7 +35760,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextStartSecretVoting": "Pakallapi votacionta qallariy",
     "impostorTextTimeToGiveClues": "¡Tiempo pistakunata qunapaq!",
     "impostorTextUndercover": "Ukhupi",
-    "impostorTextUndercoverCounter": "Undercover (similar word)",
+    "impostorTextUndercoverCounter": "Pakasqa pukllaq (rikch'akuq simi)",
     "impostorTextUndercoverInfo": "Pakallapi pukllaqqa hukniray simita rikun, manataqmi yachanchu ima ruwanankutapas.",
     "impostorTextVoteAgain": "Hukmanta votay",
     "impostorTextVotesCount": "{count} votokuna",
@@ -35967,7 +35982,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTap": "TAKAY!",
     "versusTextTapRace": "Sprint nisqapi ñit’iy",
     "versusTextTapRaceInfo": "Iskaynin pukllaqkuna kikinkupaq botonkuta usqhaylla ñit’inku 10 segundos. Aswan hatun yupayniyuqmi atipan.",
-    "versusTextThumbWar": "Thumb war",
+    "versusTextThumbWar": "Mama ruk'anakunapa maqanakuynin",
     "versusTextThumbWarInfo": "Makikunata wichqay hinaspa huknin pukllaqpa hatun dedonta kimsa segundota clavayta kallpanchakuy.",
     "versusTextTicTacToe": "Tic-tac-toe nisqa",
     "versusTextTicTacToeInfo": "Turnopi t’aqanakuychis. Kimsa chiruta ruray atipanaykipaq.",
@@ -36307,7 +36322,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBoardMatch": "---- e ---- concurran in ****",
     "versusTextCard": "carta",
     "versusTextCardMatch": "Medemas chartas",
-    "versusTextCardMatchCorrect": "Correct! +1",
+    "versusTextCardMatchCorrect": "Andretg! +1",
     "versusTextCardMatchFalse": "Fallo! -1",
     "versusTextCardMatchInfo":
       "Guardai duas cartas durant 20 secundas. Han els la medema valur, tippai avant voss adversari. L'emprim tip correct porta 1 punct; in tip tar "
@@ -36319,7 +36334,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextClockPass": "Inditgescha il telefonin",
     "versusTextClockRunning": "Il temp è zuppà. Sa tegna uschè datiers da tschintg secundas sco pussaivel.",
     "versusTextClockStart": "far ir l'ura da stop",
-    "versusTextClockStop": "STOP!",
+    "versusTextClockStop": "FERMA!",
     "versusTextClockTarget": "Finamira: 5,000 s",
     "versusTextClover": "Kleeblatt",
     "versusTextCoin": "munaida",
@@ -36393,7 +36408,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       " datti fin 100 puncts. Il pli aut dumber da puncts gudogna.",
     "versusTextPrecisionLast": "Ultima emprova",
     "versusTextPrecisionPoints": "puncts",
-    "versusTextPrecisionStop": "STOP!",
+    "versusTextPrecisionStop": "FERMA!",
     "versusTextPrecisionTarget": "Stoppa il marker entamez",
     "versusTextPushUpDuel": "duel da giaschair",
     "versusTextPushUpDuelInfo":
@@ -36426,8 +36441,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Mussai omadus in curt saut da Twerk. La gruppa tscherna la represchentaziun la pli originala; la participaziun è facultativa.",
     "versusTextVersus": "Versus",
     "versusTextVs": "VS",
-    "versusTextWanted": "Wanted",
-    "versusTextWantedFind": "Find",
+    "versusTextWanted": "Tschertgà",
+    "versusTextWantedFind": "Chatta",
     "versusTextWantedInfo":
       "Chatta ils 3 maletgs da finamira tranter 35 maletgs en moviment en tes champ. Tgi che chatta l'emprim tut ils 3, gudogna. Suenter 20 secundas"
       " gudogna il pli aut dumber da puncts; en cas d'in pari èsi pari.",
@@ -36486,7 +36501,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementsTitle": "Realizări",
     "achievementsUnlocked": "Deblocat",
     "achievementTitle_countdown_100": "3, 2, 1...!: începător",
-    "achievementTitle_countdown_300": "3, 2, 1...!: Expert",
+    "achievementTitle_countdown_300": "3, 2, 1...!: Specialist",
     "achievementTitle_countdown_all": "3, 2, 1...!: Legendă",
     "achievementTitle_daredevil_100": "Adevăr sau Îndrăzneală: Curajosul",
     "achievementTitle_daredevil_all": "Adevăr sau îndrăzneală: Curajosul II",
@@ -36750,7 +36765,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Puneți coatele pe o masă stabilă, strângeți mâinile și încercați să coborâți mâna celuilalt jucător. Opriți imediat dacă vă doare.",
     "versusTextBetPrompt": "Cine crezi că va câștiga? Puneți pariurile!",
     "versusTextBoardMatch": "---- și ---- se înfruntă în ****",
-    "versusTextCard": "Card",
+    "versusTextCard": "Carte",
     "versusTextCardMatch": "Cărți de potrivire",
     "versusTextCardMatchCorrect": "Corect! +1",
     "versusTextCardMatchFalse": "Greșit! -1",
@@ -36807,7 +36822,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightFalseStart": "Început fals",
     "versusTextLightFinished": "Terminat",
     "versusTextLightNoReaction": "Nicio reacție",
-    "versusTextLightNow": "GO!",
+    "versusTextLightNow": "ACUM!",
     "versusTextLightPress": "ROBINET!",
     "versusTextLightWait": "Așteaptă",
     "versusTextLower": "Mai jos",
@@ -36827,7 +36842,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPerfectTimerInfo":
       "Fiecare jucător încearcă în secret să oprească un cronometru la exact 5.000 de secunde. Treceți telefonul între ture. Cel mai apropiat câștig"
       "ă.",
-    "versusTextPoker": "5-Card Draw Poker",
+    "versusTextPoker": "Poker cu schimb de cinci cărți",
     "versusTextPokerDraw": "Confirmați mâna",
     "versusTextPokerIntro":
       "Fiecare jucător primește cinci cărți și poate înlocui până la trei. Cea mai bună mână câștigă. Treceți telefonul între ture.",
@@ -36865,12 +36880,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Ambii jucători își ating propriul buton cât mai repede posibil timp de 10 secunde. Cel mai mare scor câștigă.",
     "versusTextThumbWar": "Războiul cu degetul mare",
     "versusTextThumbWarInfo": "Blocați mâinile și încercați să fixați degetul mare al celuilalt jucător timp de trei secunde.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "X și 0",
     "versusTextTicTacToeInfo": "Luați pe rând. Faceți o linie de trei pentru a câștiga.",
     "versusTextTrafficLight": "Semafor",
     "versusTextTrafficLightInfo":
       "Așteptați verde, apoi atingeți propriul buton. O atingere în timp ce roșu este un început fals și pierde. Cea mai rapidă reacție câștigă.",
-    "versusTextTurn": "Turn:",
+    "versusTextTurn": "Rândul:",
     "versusTextTwerkDuel": "duel twerk",
     "versusTextTwerkDuelInfo": "Ambii jucători execută un scurt dans twerk. Grupul votează cea mai originală interpretare; aderarea este opțională.",
     "versusTextVersus": "Versus",
@@ -37447,7 +37462,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_truth_seeker": "Ukuri cyangwa Gutinyuka: Ushakisha Ukuri",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Hasi Hejuru",
     "achievementTitle_wombo_combo_champion": "Wombo Combo Nyampinga",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_geek": "Inzobere muri Wombo Combo",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo Igitabo",
     "add": "Ongeramo",
     "addNamesHint": "Ongeramo amazina",
@@ -37698,7 +37713,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextClockStart": "Tangira igihe",
     "versusTextClockStop": "Hagarara!",
     "versusTextClockTarget": "Intego: 5.000 s",
-    "versusTextClover": "clover",
+    "versusTextClover": "ikibabi cya kloveli",
     "versusTextCoin": "igiceri",
     "versusTextCrown": "ikamba",
     "versusTextDanceDuel": "Intambara yo kubyina",
@@ -37707,7 +37722,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextDraw": "Shushanya!",
     "versusTextEmptyCell": "ubusa",
     "versusTextFaceDown": "reba hasi",
-    "versusTextFashionShow": "Catwalk duel",
+    "versusTextFashionShow": "Irushanwa ryo kwiyerekana ku rubyiniro",
     "versusTextFashionShowInfo": "Hinduranya ugenda inzira yawe yumwimerere. Buriwese afite amasegonda 20. Itsinda ritora catwalk nziza.",
     "versusTextFlexibilityDuel": "Guhindura duel",
     "versusTextFlexibilityDuelInfo":
@@ -37728,7 +37743,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherProgress": "Ubuhanuzi",
     "versusTextHigherReady": "Erekana ikarita yanjye",
     "versusTextHigherWrong": "Ntabwo ari byiza!",
-    "versusTextHighFive": "Reflex duel",
+    "versusTextHighFive": "Irushanwa ryo kwitwara vuba",
     "versusTextHighFiveInfo":
       "Rambura amaboko. Gerageza gukanda ukuboko k'undi mukinnyi mbere yuko bakuramo. Hindura inshingano nyuma yo kugerageza.",
     "versusTextJokeDuel": "Urwenya rubi duel",
@@ -37793,13 +37808,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Abakinnyi bombi bakanda buto yabo byihuse bishoboka kumasegonda 10. Amanota menshi aratsinda.",
     "versusTextThumbWar": "Intambara",
     "versusTextThumbWarInfo": "Funga amaboko hanyuma ugerageze gukubita igikumwe cy'undi mukinnyi amasegonda atatu.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Umukino wa X na O",
     "versusTextTicTacToeInfo": "Hinduranya. Kora umurongo wa batatu kugirango utsinde.",
     "versusTextTrafficLight": "Itara ry'umuhanda",
     "versusTextTrafficLightInfo":
       "Tegereza icyatsi, hanyuma ukande buto yawe. Kanda mugihe umutuku nintangiriro yibinyoma kandi iratsindwa. Igisubizo cyihuse kiratsinda.",
     "versusTextTurn": "Hindura:",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "Irushanwa ryo kubyina twerk",
     "versusTextTwerkDuelInfo": "Abakinnyi bombi bakora imbyino ngufi. Itsinda ritora imikorere yumwimerere; kwinjiramo birashoboka.",
     "versusTextVersus": "Ibinyuranye",
     "versusTextVs": "VS",
@@ -38169,7 +38184,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherProgress": "اڳڪٿي",
     "versusTextHigherReady": "منهنجو ڪارڊ ڏيکاريو",
     "versusTextHigherWrong": "بلڪل نه!",
-    "versusTextHighFive": "Reflex duel",
+    "versusTextHighFive": "تڪڙي ردعمل جو مقابلو",
     "versusTextHighFiveInfo":
       "پنهنجا هٿ ٻاهر ڪڍو. ڪوشش ڪريو ٻئي پليئر جي ھٿ کي ٽيپ ڪرڻ کان اڳ اھي ان کي ڇڪيندا آھن. هر ڪوشش کان پوء ڪردار تبديل ڪريو.",
     "versusTextJokeDuel": "خراب مذاق جو مقابلو",
@@ -38707,6 +38722,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "winsHidalgosToDistribute": <String, String>{"=1": "ပေႉ 1 ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ", "other": "ပေႉ {count} ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ"},
     "winsSipsToDistribute": <String, String>{"=1": "ပေႉ 1 ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ", "other": "ပေႉ {count} ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ"},
     "yoNuncaUpper": "ၵဝ်ၶႃႈဢမ်ႇယၢမ်ႈ...",
+    "rewardShop_bottleGame": "ၵဵမ်းပၼ်ႇတဝ်ႈၼမ်ႉ",
+    "rewardShop_features": "ႁၢင်ႊၽၢင်",
+    "rewardShop_playTime": "ၶၢဝ်းယၢမ်းလဵၼ်ႈ",
+    "rewardShop_reorderPlayers": "ၶိုၼ်းၶပ်ႉၽူႈလဵၼ်ႈ",
+    "rewardShop_statistics": "ၶေႃႈမုၼ်းတူဝ်ၼပ်ႉၵဵမ်း",
     "frikiQuestionPenalty": "ၽႂ်ဢမ်ႇဝူၼ်ႉဢွၵ်ႇ ဢမ်ႇၼၼ်လၢတ်ႈထပ်း ၵိၼ်ၼႂ်းၵွၵ်းႁႂ်ႈသဵင်ႈ"
   },
   "si": <String, Object>{
@@ -39198,7 +39218,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementsTitle": "Úspechy",
     "achievementsUnlocked": "Odomknuté",
     "achievementTitle_countdown_100": "3, 2, 1...!: Nováčik",
-    "achievementTitle_countdown_300": "3, 2, 1...!: Expert",
+    "achievementTitle_countdown_300": "3, 2, 1...!: Znalec",
     "achievementTitle_countdown_all": "3, 2, 1...!: Legenda",
     "achievementTitle_daredevil_100": "Pravda alebo výzva: odvážlivec",
     "achievementTitle_daredevil_all": "Pravda alebo výzva: odvážlivec II",
@@ -39397,7 +39417,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_dart": "Šípka",
     "rewardShop_disco": "Diskoguľa",
     "rewardShop_fortuneWheel": "Koleso šťastia",
-    "rewardShop_gift": "Santa Claus",
+    "rewardShop_gift": "Santa",
     "rewardShop_glass": "Prázdny pohár",
     "rewardShop_heel": "Topánka na vysokom podpätku",
     "rewardShop_horse": "Kôň",
@@ -39535,7 +39555,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPerfectTimer": "Perfektné stopky",
     "versusTextPerfectTimerInfo":
       "Každý hráč sa tajne pokúša zastaviť časovač presne na 5 000 sekundách. Podávajte telefón medzi zákrutami. Najbližší vyhráva.",
-    "versusTextPoker": "5-Card Draw Poker",
+    "versusTextPoker": "Poker s výmenou piatich kariet",
     "versusTextPokerDraw": "Potvrďte ruku",
     "versusTextPokerIntro": "Každý hráč dostane päť kariet a môže nahradiť až tri. Najlepšia ruka vyhráva. Podávajte telefón medzi zákrutami.",
     "versusTextPokerPass": "Odovzdajte telefón menovanému hráčovi. Iba oni by mali odhaliť svoju ruku.",
@@ -39553,7 +39573,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecisionPoints": "bodov",
     "versusTextPrecisionStop": "ZASTAV!",
     "versusTextPrecisionTarget": "Zastavte pohyblivú značku v strede",
-    "versusTextPushUpDuel": "Push-up duel",
+    "versusTextPushUpDuel": "Súboj v kľukoch",
     "versusTextPushUpDuelInfo":
       "Obaja urobia čo najviac kontrolovaných klikov za 20 sekúnd. Počítajte iba správne dokončené opakovania; vyhráva vyššie číslo. Zastavte, ak cí"
       "tite bolesť.",
@@ -40004,7 +40024,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPerfectTimer": "Popolna štoparica",
     "versusTextPerfectTimerInfo":
       "Vsak igralec na skrivaj poskuša ustaviti merilnik časa na točno 5.000 sekundah. Podajte telefon med obrati. Najbližji zmaga.",
-    "versusTextPoker": "5-Card Draw Poker",
+    "versusTextPoker": "Poker z menjavo petih kart",
     "versusTextPokerDraw": "Potrdi roko",
     "versusTextPokerIntro": "Vsak igralec dobi pet kart in jih lahko zamenja do tri. Zmaga najboljša kombinacija. Podajte telefon med obrati.",
     "versusTextPokerPass": "Podajte telefon imenovanemu igralcu. Samo oni naj razkrijejo svojo roko.",
@@ -40037,16 +40057,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextStaringInfo": "Poglejte se v oči. Kdor prvi pomežikne ali se smeje, izgubi.",
     "versusTextStart": "Začetek",
     "versusTextTap": "TAPNI!",
-    "versusTextTapRace": "Tap sprint",
+    "versusTextTapRace": "Tekma v tapkanju",
     "versusTextTapRaceInfo": "Oba igralca čim hitreje tapkata svoj gumb za 10 sekund. Zmaga najvišji rezultat.",
     "versusTextThumbWar": "Palčeva vojna",
     "versusTextThumbWarInfo": "Sklenite roke in poskušajte za tri sekunde pripeti palec drugega igralca.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Križci in krožci",
     "versusTextTicTacToeInfo": "Izmenjujte se. Naredite linijo treh, da zmagate.",
     "versusTextTrafficLight": "Semafor",
     "versusTextTrafficLightInfo":
       "Počakajte, da sveti zeleno, nato tapnite svoj gumb. Dotik med rdečim je napačen začetek in poraz. Zmaga najhitrejša reakcija.",
-    "versusTextTurn": "Turn:",
+    "versusTextTurn": "Na vrsti:",
     "versusTextTwerkDuel": "Twerk dvoboj",
     "versusTextTwerkDuelInfo": "Oba igralca izvedeta kratek twerk ples. Skupina glasuje za najbolj izvirno izvedbo; pridružitev ni obvezna.",
     "versusTextVersus": "Proti",
@@ -40150,7 +40170,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_truth_seeker": "Run mise Dhiirran: Run-doon",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Cab ilaa dhammaadka!",
     "achievementTitle_wombo_combo_champion": "Wombo Combo Horyaal",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_geek": "Khabiirka Wombo Combo",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo Buugga Xeerarka",
     "add": "Ku dar",
     "addNamesHint": "Ku dar magacyo",
@@ -40399,7 +40419,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextCardMatchRound": "Lammaane",
     "versusTextCardMatchTap": "KULAN!",
     "versusTextCardRank": "darajo",
-    "versusTextCell": "Square",
+    "versusTextCell": "Sanduuq",
     "versusTextClockPass": "U gudbi taleefanka",
     "versusTextClockRunning": "Waqtigu waa qarsoon yahay. Jooji sida ugu dhow ee suurtogalka ah ilaa shan ilbiriqsi.",
     "versusTextClockStart": "Bilow saacada",
@@ -40518,7 +40538,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Sug cagaar, ka dibna taabo badhankaada. Tuubada marka ay guduudan tahay waa bilow been ah oo waayi. Falcelinta ugu dhakhsaha badan ayaa guula"
       "ysata.",
     "versusTextTurn": "leexo:",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "Tartanka qoob-ka-ciyaarka twerk",
     "versusTextTwerkDuelInfo":
       "Labada ciyaaryahanba waxay sameeyaan qoob ka ciyaar gaaban oo twerk ah. Kooxdu waxay u codaysaa waxqabadka asalka ah; ku biiritaanku waa ikht"
       "iyaari.",
@@ -40960,7 +40980,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Të dy lojtarët prekin butonin e tyre sa më shpejt që të jetë e mundur për 10 sekonda. Rezultati më i lartë fiton.",
     "versusTextThumbWar": "Lufta e gishtit të madh",
     "versusTextThumbWarInfo": "Mbyllni duart dhe përpiquni të kapni gishtin e madh të lojtarit tjetër për tre sekonda.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "X dhe O",
     "versusTextTicTacToeInfo": "Merr me radhë. Bëni një rresht me tre për të fituar.",
     "versusTextTrafficLight": "Semafori",
     "versusTextTrafficLightInfo":
@@ -41851,7 +41871,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Oba igrača dodiruju svoje dugme što je brže moguće u trajanju od 10 sekundi. Najveći rezultat pobeđuje.",
     "versusTextThumbWar": "Thumb var",
     "versusTextThumbWarInfo": "Zaključajte ruke i pokušajte da zakačite palac drugog igrača na tri sekunde.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Iks-oks",
     "versusTextTicTacToeInfo": "Smenjujte se. Napravite red od tri da biste pobedili.",
     "versusTextTrafficLight": "Semafor",
     "versusTextTrafficLightInfo":
@@ -41929,7 +41949,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementsTitle": "Prestationer",
     "achievementsUnlocked": "Upplåst",
     "achievementTitle_countdown_100": "3, 2, 1...!: nybörjare",
-    "achievementTitle_countdown_300": "3, 2, 1...!: Expert",
+    "achievementTitle_countdown_300": "3, 2, 1...!: Nedräkningsmästare",
     "achievementTitle_countdown_all": "3, 2, 1...!: legend",
     "achievementTitle_daredevil_100": "Sanning eller konsekvens: våghals",
     "achievementTitle_daredevil_all": "Sanning eller konsekvens: våghals II",
@@ -42084,7 +42104,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextStartGame": "Starta spelet",
     "impostorTextStartSecretVoting": "Starta hemlig omröstning",
     "impostorTextTimeToGiveClues": "Dags att ge ledtrådar!",
-    "impostorTextUndercover": "Undercover",
+    "impostorTextUndercover": "Infiltratör",
     "impostorTextUndercoverCounter": "Undercover-spelare (liknande ord)",
     "impostorTextUndercoverInfo": "Den infiltrerade spelaren får se ett annat ord och vet inte vilken roll hen har.",
     "impostorTextVoteAgain": "Rösta igen",
@@ -42248,7 +42268,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextLightWait": "VÄNTA",
     "versusTextLower": "Lägre",
     "versusTextMatched": "matchat",
-    "versusTextMemory": "Memory",
+    "versusTextMemory": "Minnesspel",
     "versusTextMemoryInfo": "Hitta matchande par. Om du hittar ett par får du en tur till.",
     "versusTextObjectFlirtDuel": "Charmduell med föremål",
     "versusTextObjectFlirtDuelInfo":
@@ -42272,7 +42292,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPong": "Retro-Pong",
     "versusTextPongField": "Pong i porträttläge. Dra den övre eller nedre paddeln i sidled.",
     "versusTextPongInfo": "Varje spelare styr paddeln vid sin ände av mobilen. Först till 3 poäng vinner.",
-    "versusTextPrecision": "Precision",
+    "versusTextPrecision": "Pricksäkerhet",
     "versusTextPrecisionAttempt": "Försök",
     "versusTextPrecisionInfo":
       "Båda spelarna stoppar sin egen rörliga markör så nära mitten som möjligt. Ni har 3 försök var och totalt 15 sekunder. Varje försök ger upp ti"
@@ -42750,7 +42770,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Wachezaji wote wawili wanagonga kitufe chao wenyewe haraka iwezekanavyo kwa sekunde 10. Alama ya juu zaidi inashinda.",
     "versusTextThumbWar": "Vita vya kidole gumba",
     "versusTextThumbWarInfo": "Funga mikono na ujaribu kubandika kidole gumba cha mchezaji mwingine kwa sekunde tatu.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Mstari wa tatu",
     "versusTextTicTacToeInfo": "Chukua zamu. Fanya safu ya tatu kushinda.",
     "versusTextTrafficLight": "Taa ya trafiki",
     "versusTextTrafficLightInfo":
@@ -45076,7 +45096,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_truth_seeker": "Hakykat ýa-da batyrgaýlyk: Hakykaty gözleýän",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Aşakda",
     "achievementTitle_wombo_combo_champion": "Wombo Combo çempion",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_geek": "Wombo Combo bilermeni",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo Düzgünnama",
     "add": "Goş",
     "addNamesHint": "Atlary goş",
@@ -45336,7 +45356,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextDraw": "Çyzyň!",
     "versusTextEmptyCell": "boş",
     "versusTextFaceDown": "aşak",
-    "versusTextFashionShow": "Catwalk duel",
+    "versusTextFashionShow": "Podiumda ýöreýiş bäsleşigi",
     "versusTextFashionShowInfo":
       "Iň asyl uçuş-gonuş zolagyňyzy gezelenç ediň. Siziň her biriňizde 20 sekunt bar. Topar iň gowy catwalk üçin ses berýär.",
     "versusTextFlexibilityDuel": "Çeýeligi duel",
@@ -45400,7 +45420,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecisionPoints": "ballar",
     "versusTextPrecisionStop": "SAKLA!",
     "versusTextPrecisionTarget": "Hereket edýän markeri merkezde saklaň",
-    "versusTextPushUpDuel": "Push-up duel",
+    "versusTextPushUpDuel": "Ýere daýanyp itekleşme bäsleşigi",
     "versusTextPushUpDuelInfo":
       "Bularyň ikisi-de mümkin boldugyça 20 sekuntda gözegçilikde saklanýar. Diňe dogry gutaran gaýtalanmalary hasaplaň; has köp san ýeňýär. Agyry d"
       "uýsaňyz saklaň.",
@@ -45424,8 +45444,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTrafficLight": "Svetofor",
     "versusTextTrafficLightInfo":
       "Greenaşyl garaşyň, soňra öz düwmä basyň. Gyzyl reňkli kran ýalňyş başlangyç we ýitirilýär. Iň çalt reaksiýa ýeňýär.",
-    "versusTextTurn": "Turn:",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTurn": "Nobat:",
+    "versusTextTwerkDuel": "Twerk tans bäsleşigi",
     "versusTextTwerkDuelInfo": "Iki oýunçy hem gysga tans ýerine ýetirýärler. Topar iň asyl çykyş üçin ses berýär; goşulmak islege bagly däl.",
     "versusTextVersus": "Garşy",
     "versusTextVs": "VS",
@@ -46880,7 +46900,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_truth_seeker": "Haqiqat yoki jasorat: haqiqat izlovchi",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Pastdan yuqoriga",
     "achievementTitle_wombo_combo_champion": "Wombo Combo Chempion",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_geek": "Wombo Combo bilimdoni",
     "achievementTitle_wombo_combo_rulebook": "Wombo Combo Qoidalar kitobi",
     "add": "Qo‘shish",
     "addNamesHint": "Ismlarni qo‘sh",
@@ -47234,7 +47254,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Ikkala o'yinchi ham o'z tugmachalarini 10 soniya davomida iloji boricha tezroq bosadilar. Eng yuqori ball yutadi.",
     "versusTextThumbWar": "Bosh barmoq urushi",
     "versusTextThumbWarInfo": "Qo'llaringizni qulflang va boshqa o'yinchining bosh barmog'ini uch soniya ushlab turishga harakat qiling.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "X va nol",
     "versusTextTicTacToeInfo": "Navbatga boring. G'alaba qozonish uchun uchta chiziq hosil qiling.",
     "versusTextTrafficLight": "Svetofor",
     "versusTextTrafficLightInfo":
@@ -47683,7 +47703,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTapRaceInfo": "Cả hai người chơi chạm vào nút của mình càng nhanh càng tốt trong 10 giây. Điểm cao nhất sẽ thắng.",
     "versusTextThumbWar": "cuộc chiến ngón tay cái",
     "versusTextThumbWarInfo": "Khóa tay và cố gắng ghim ngón tay cái của người chơi khác trong ba giây.",
-    "versusTextTicTacToe": "Tic-tac-toe",
+    "versusTextTicTacToe": "Cờ ca rô",
     "versusTextTicTacToeInfo": "Thay phiên nhau. Thực hiện một dòng ba để giành chiến thắng.",
     "versusTextTrafficLight": "đèn giao thông",
     "versusTextTrafficLightInfo":
@@ -47782,7 +47802,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_truth_seeker": "Otitọ tabi Agbodo: Oluwadi otitọ",
     "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Mu tán!",
     "achievementTitle_wombo_combo_champion": "Wombo Combo asiwaju",
-    "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+    "achievementTitle_wombo_combo_geek": "Amọ̀ràn Wombo Combo",
     "achievementTitle_wombo_combo_rulebook": "Ìwé òfin Wombo Combo",
     "add": "Fi kún",
     "addNamesHint": "Fi orúkọ kún",
@@ -48033,7 +48053,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextClockStart": "Bẹrẹ aago",
     "versusTextClockStop": "DURO!",
     "versusTextClockTarget": "Àfojúsùn: 5.000 s",
-    "versusTextClover": "clover",
+    "versusTextClover": "ewé kílófà",
     "versusTextCoin": "owo",
     "versusTextCrown": "ade",
     "versusTextDanceDuel": "ogun ijó",
@@ -48042,7 +48062,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextDraw": "Fa!",
     "versusTextEmptyCell": "ofo",
     "versusTextFaceDown": "koju si isalẹ",
-    "versusTextFashionShow": "Catwalk duel",
+    "versusTextFashionShow": "Ìdíje rírìn lórí pèpéle aṣọ",
     "versusTextFashionShowInfo":
       "Ya awọn ọna nrin oju-ọna oju-ofurufu atilẹba rẹ julọ. O kọọkan ni to 20 aaya. Awọn ẹgbẹ dibo fun awọn ti o dara ju catwalk.",
     "versusTextFlexibilityDuel": "Mubahila ni irọrun",
@@ -48135,7 +48155,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextTrafficLightInfo":
       "Duro fun alawọ ewe, lẹhinna tẹ bọtini tirẹ ni kia kia. A tẹ ni kia kia nigba ti pupa ni a eke ibere ati ki o padanu. Awọn sare lenu AamiEye .",
     "versusTextTurn": "Yipada:",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "Ìdíje ijó twerk",
     "versusTextTwerkDuelInfo": "Mejeeji awọn ẹrọ orin ṣe kan kukuru twerk dance. Ẹgbẹ naa dibo fun iṣẹ atilẹba julọ julọ; didapọ mọ ni iyan.",
     "versusTextVersus": "Ni idakeji",
     "versusTextVs": "VS",
@@ -49022,6 +49042,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "winsHidalgosToDistribute": <String, String>{"=1": "NDAEJ 1 CENJ HAWJ BOUXWNQ", "other": "NDAEJ {count} CENJ HAWJ BOUXWNQ"},
     "winsSipsToDistribute": <String, String>{"=1": "NDAEJ 1 AMQ NOIX HAWJ BOUXWNQ", "other": "NDAEJ {count} AMQ NOIX HAWJ BOUXWNQ"},
     "yoNuncaUpper": "GOU MIJCAENGZ...",
+    "rewardShop_bottleGame": "Baenq bingz",
+    "rewardShop_features": "Gij yunghcawq",
+    "rewardShop_playTime": "Seizgan guh'angq",
+    "rewardShop_reorderPlayers": "Baiz gij bouxguh'angq moq",
+    "rewardShop_statistics": "Gyoepsuenq gij youxhi",
     "frikiQuestionPenalty": "Siengj mbouj ok roxnaeuz gangj doxdoengz, gwn liux boi"
   },
   "zh": <String, Object>{
@@ -50173,7 +50198,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextDraw": "Dweba!",
     "versusTextEmptyCell": "ayinalutho",
     "versusTextFaceDown": "ubuso bubheke phansi",
-    "versusTextFashionShow": "Catwalk duel",
+    "versusTextFashionShow": "Umncintiswano wokuhamba esiteji semfashini",
     "versusTextFashionShowInfo":
       "Shintshanani ngokuhamba umzila wakho wezindiza wokuqala. Ngamunye wenu unemizuzwana engama-20. Iqembu ivotela i-catwalk ehamba phambili.",
     "versusTextFlexibilityDuel": "I-duel evumelana nezimo",
@@ -50199,7 +50224,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHighFive": "I-Reflex duel",
     "versusTextHighFiveInfo":
       "Yelula izandla zakho. Zama ukuthinta isandla somunye umdlali ngaphambi kokuthi asikhiphe. Shintsha izindima ngemva komzamo ngamunye.",
-    "versusTextJokeDuel": "Bad joke duel",
+    "versusTextJokeDuel": "Umncintiswano wamahlaya amabi",
     "versusTextJokeDuelInfo":
       "Nishintshane ngokuxoxa amahlaya angasile ngaphandle kokuhleka. Umdlali wokuqala ukuhleka wehluliwe. Uma kungahleki, iqembu likhetha okuhlekis"
       "ayo.",
@@ -50247,14 +50272,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecisionPoints": "amaphuzu",
     "versusTextPrecisionStop": "YIMA!",
     "versusTextPrecisionTarget": "Misa umaka onyakazayo phakathi nendawo",
-    "versusTextPushUpDuel": "Push-up duel",
+    "versusTextPushUpDuel": "Umncintiswano wama-push-up",
     "versusTextPushUpDuelInfo":
       "Kokubili kwenza ama-push-ups alawulwayo amaningi ngangokunokwenzeka ngemizuzwana engama-20. Bala kuphela izimpinda eziqedwe kahle; the higher"
       " number wins. Stop if you feel pain.",
     "versusTextRockPaper": "Itshe, iphepha, isikelo",
     "versusTextRockPaperInfo": "Kokuthathu, kokubili kubonisa idwala, iphepha noma isikelo. Okungcono kakhulu kokuthathu.",
     "versusTextSpade": "ifosholo",
-    "versusTextSquatDuel": "Squat duel",
+    "versusTextSquatDuel": "Umncintiswano wama-squat",
     "versusTextSquatDuelInfo":
       "Bobabili benza ama-squats amaningi alawulwayo ngangokunokwenzeka ngemizuzwana engu-20. Bala kuphela ama-squats aqedwe kahle; the higher numbe"
       "r wins. Stop if you feel pain.",
@@ -50274,7 +50299,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Linda okuluhlaza, bese uthepha eyakho inkinobho. Ukuthepha ngenkathi kubomvu kuyisiqalo esingamanga futhi kuyalahleka. Ukusabela okushesha ka"
       "khulu kuyawina.",
     "versusTextTurn": "Vula:",
-    "versusTextTwerkDuel": "Twerk duel",
+    "versusTextTwerkDuel": "Umncintiswano womdanso we-twerk",
     "versusTextTwerkDuelInfo": "Bobabili abadlali benza umdanso we-twerk omfushane. Iqembu ivotela ukusebenza koqobo; ukujoyina kungokuzithandela.",
     "versusTextVersus": "Ngokuphambene",
     "versusTextVs": "VS",
@@ -50612,7 +50637,9 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "ᏆᎴᎷ ᎯᎩ",
     "versusTextBlackjackStand": "ᎯᏍᏆᎸᎢ",
-    "versusTextDiceRoll": "ᏗᎦᎵᏍᏓᏴᏗ ᎯᏂᎩ ᏗᎦᎳᏍᏗ"
+    "versusTextDiceRoll": "ᏗᎦᎵᏍᏓᏴᏗ ᎯᏂᎩ ᏗᎦᎳᏍᏗ",
+    "achievementDescription_generic_impostor_played": "ᎦᏰᎪᎩ ᏌᏊ ᎢᏳ ᎯᏁᏟᏴ.",
+    "achievementDescription_generic_versus_played": "VS ᏌᏊ ᎢᏳ ᎯᏁᏟᏴ."
   },
   "cs": <String, String>{
     "achievementDescription_christmas_list_switch": "O Vánocích přesuň hráče mezi seznamy hodných a zlobivých dětí.",
@@ -51626,7 +51653,11 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_generic_all_played": "Ur ureriosiek tugul.",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Nyor karat",
-    "versusTextBlackjackStand": "Tar"
+    "versusTextBlackjackStand": "Tar",
+    "achievementDescription_generic_impostor_played": "Ureren Chito ne ma mi ng’alek agenge.",
+    "achievementDescription_generic_versus_played": "Ureren VS agenge.",
+    "achievementEasterEgg": "Mayayat ab Pasaka ne ki uny",
+    "achievementTitle_generic_versus_played": "VS: Boryet netai"
   },
   "km": <String, String>{
     "achievementDescription_christmas_list_switch": "ផ្លាស់ប្ដូរអ្នកលេងរវាងបញ្ជីក្មេងល្អ និងក្មេងរពឹសរបស់សាន់តាក្នុងបុណ្យណូអែល។",

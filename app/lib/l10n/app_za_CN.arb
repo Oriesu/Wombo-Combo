@@ -578,5 +578,10 @@
     }
   },
   "winsSipsToDistribute": "{count, plural, =1{NDAEJ 1 AMQ NOIX HAWJ BOUXWNQ} other{NDAEJ {count} AMQ NOIX HAWJ BOUXWNQ}}",
-  "yoNuncaUpper": "GOU MIJCAENGZ..."
+  "yoNuncaUpper": "GOU MIJCAENGZ...",
+  "rewardShop_bottleGame": "Baenq bingz",
+  "rewardShop_features": "Gij yunghcawq",
+  "rewardShop_playTime": "Seizgan guh'angq",
+  "rewardShop_reorderPlayers": "Baiz gij bouxguh'angq moq",
+  "rewardShop_statistics": "Gyoepsuenq gij youxhi"
 }

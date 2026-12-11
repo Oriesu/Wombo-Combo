@@ -505,5 +505,7 @@
       }
     }
   },
-  "yoNuncaUpper": "Ꮭ ᎢᎸᎯᏳ... ᏱᏆᏛᏁᎸ"
+  "yoNuncaUpper": "Ꮭ ᎢᎸᎯᏳ... ᏱᏆᏛᏁᎸ",
+  "achievementDescription_generic_impostor_played": "ᎦᏰᎪᎩ ᏌᏊ ᎢᏳ ᎯᏁᏟᏴ.",
+  "achievementDescription_generic_versus_played": "VS ᏌᏊ ᎢᏳ ᎯᏁᏟᏴ."
 }

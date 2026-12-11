@@ -522,7 +522,7 @@
   "versusTextLightNoReaction": "ལན་འདེབས་མེད།",
   "versusTextLightNow": "འགྱོ!",
   "versusTextLightPress": "ཁབ་ཏོ!",
-  "versusTextLightWait": "WAIT",
+  "versusTextLightWait": "བསྒུག",
   "versusTextLower": "དམའ་བ།",
   "versusTextMatched": "མཐུན་སྒྲིག་འབད་ཡོདཔ།",
   "versusTextMemory": "དྲན་ཤེས།",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ང་གིས་ནམ་ཡང་..."
+  "yoNuncaUpper": "ང་གིས་ནམ་ཡང་...",
+  "rewardShop_bottleGame": "བུམ་པ་བསྒྱིར།",
+  "rewardShop_features": "ཁྱད་ཆོས།",
+  "rewardShop_playTime": "རྩེདམོ་གི་དུས་ཚོད།",
+  "rewardShop_reorderPlayers": "རྩེད་འགྲན་པ་ཚུ་ ལོག་རིམ་སྒྲིག་འབད།",
+  "rewardShop_statistics": "རྩེདམོ་གི་རྩིས་དཔྱད།"
 }

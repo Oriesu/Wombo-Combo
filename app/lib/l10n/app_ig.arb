@@ -92,7 +92,7 @@
   "achievementTitle_truth_seeker": "Eziokwu ma ọ bụ obi ike: Onye na-achọ eziokwu",
   "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: N'okpuru elu",
   "achievementTitle_wombo_combo_champion": "Wombo Combo onye mmeri",
-  "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
+  "achievementTitle_wombo_combo_geek": "Ọkachamara Wombo Combo",
   "achievementTitle_wombo_combo_rulebook": "Wombo Combo Akwụkwọ iwu",
   "add": "Tinye",
   "addNamesHint": "Tinye aha",
@@ -327,7 +327,7 @@
   "impostorTextUndercoverCounter": "N'okpuru mkpuchi (okwu yiri ya)",
   "impostorTextUndercoverInfo": "Onye egwu zoro ezo na-ahụ okwu dị iche ma ọ maghị ọrụ ha.",
   "impostorTextVoteAgain": "votu ọzọ",
-  "impostorTextVotesCount": "{count} votes",
+  "impostorTextVotesCount": "{count} votu",
   "@impostorTextVotesCount": {
     "placeholders": {
       "count": {
@@ -479,7 +479,7 @@
   "versusTextCardMatchRound": "Jikọọ",
   "versusTextCardMatchTap": "MKỌTA!",
   "versusTextCardRank": "ọkwa",
-  "versusTextCell": "Square",
+  "versusTextCell": "Igbe",
   "versusTextClockPass": "Nyefee ekwentị na",
   "versusTextClockRunning": "Oge ezoro ezo. Kwụsị nso dị ka o kwere mee ruo sekọnd ise.",
   "versusTextClockStart": "Malite ngụ oge",
@@ -555,8 +555,8 @@
   "versusTextPushUpDuelInfo": "Ha abụọ na-eme ọtụtụ ntugharị a na-achịkwa dị ka o kwere mee na 20 sekọnd. Gụọ naanị ugboro ole emechara nke ọma; ọnụ ọgụgụ dị elu na-emeri. Kwụsị ma ọ bụrụ na ị na-enwe mmetụta mgbu.",
   "versusTextRockPaper": "Nkume, akwụkwọ, mkpa",
   "versusTextRockPaperInfo": "Na atọ, ha abụọ na-egosi nkume, akwụkwọ ma ọ bụ mkpa. Nke kacha mma nke mmeri atọ.",
-  "versusTextSpade": "spade",
-  "versusTextSquatDuel": "Squat duel",
+  "versusTextSpade": "akara spade",
+  "versusTextSquatDuel": "Asọmpi mgbatị squat",
   "versusTextSquatDuelInfo": "Ha abụọ na-eme ọtụtụ squats a na-achịkwa dị ka o kwere mee na 20 sekọnd. Gụọ naanị squats emechara nke ọma; ọnụ ọgụgụ dị elu na-emeri. Kwụsị ma ọ bụrụ na ị na-enwe mmetụta mgbu.",
   "versusTextStaring": "Asọmpi ikiri",
   "versusTextStaringInfo": "Leenụ ibe unu n'anya. Onye mbụ gbupụrụ isi ma ọ bụ chịa ọchị na-efunahụ ya.",
