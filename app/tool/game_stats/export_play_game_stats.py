@@ -58,7 +58,7 @@ PROMPTS = {
 CELLS = {
     "rule": ("cellRuleTitle", "icons/ui_style.webp"),
     "challenge": PROMPTS["retos"],
-    "yoNunca": MODES["yoNunca"],
+    "yoNunca": ("gameYoNunca", "icons/ui_credit_card.webp"),
     "geek": ("cellGeekQuestionTitle", "icons/ui_center_focus_strong.webp"),
     "mostLikely": MODES["quienMasProbable"],
     "oneTwoThree": MODES["oneTwoThree"],
@@ -85,7 +85,7 @@ GROUPS = {
     "observation": (["memory", "wanted"], "icons/ui_center_focus_strong.webp"),
     "physical": (["thumbWar", "armWrestle", "squatDuel", "pushUpDuel", "flexibilityDuel", "floorRaceDuel"], "icons/ui_gps_fixed.webp"),
     "social": (["staring", "highFive", "jokeDuel", "paranormalStoryDuel", "objectFlirtDuel"], "icons/ui_extension.webp"),
-    "performance": (["danceDuel", "fashionShow", "twerkDuel"], "icons/ui_sports_esports.webp"),
+    "performance": (["danceDuel", "fashionShow", "twerkDuel"], "icons/ui_touch_app.webp"),
 }
 
 
@@ -103,7 +103,7 @@ class Stat:
     filter_property: str = ""
     filter_value: str = ""
     event: str = "gameActivity"
-    property: str = "increment"
+    property_name: str = "increment"
 
     @property
     def icon(self):
@@ -112,7 +112,7 @@ class Stat:
 
 def build_stats(exclude_unlock_only=False):
     stats = [
-        Stat("game_progress", "progress", "", "", "icons/ui_trending_up.webp", event="progressUpdate", property="currentProgress"),
+        Stat("game_progress", "progress", "", "", "icons/ui_trending_up.webp", event="progressUpdate", property_name="currentProgress"),
         Stat("time_total", "time", "total", "", "icons/ui_timer.webp", "mode", "total", "playTime", "durationSeconds"),
     ]
     for mode, (name, art) in MODES.items():
@@ -239,8 +239,6 @@ def write_csv(path, header, rows):
 def localized_table(locale, stats):
     localizer = Localizer(locale)
     data = {stat.id: localizer.labels(stat) for stat in stats}
-    # The primary game names remain localized; append a stable metric
-    # discriminator if translated category labels happen to be identical.
     # Fail on a collision rather than publishing an ambiguous stat.
     names = [title for title, _ in data.values()]
     if len(set(names)) != len(names):
@@ -255,9 +253,9 @@ def write_config(out, stats, default_locale, locales):
     for stat in stats:
         title, description = default[stat.id]
         if stat.kind == "progress":
-            progression.append([stat.id, stat.property, title, description, stat.icon, "INCREASING", ""])
+            progression.append([stat.id, stat.property_name, title, description, stat.icon, "INCREASING", ""])
         else:
-            repetitive.append([stat.id, stat.event, stat.property, "SUM", title, description,
+            repetitive.append([stat.id, stat.event, stat.property_name, "SUM", title, description,
                                stat.filter_property, "=", stat.filter_value, "false", "", "",
                                stat.icon, "INCREASING", ""])
     write_csv(out / "RepetitiveStatsConfig.csv", REPETITIVE_HEADER, repetitive)
@@ -362,7 +360,11 @@ def make_zip(out, stats, icons_dir=None):
                 raise ValueError(f"{target}: expected 512×512 PNG")
         if target.stat().st_size > 1_048_576:
             raise ValueError(f"{target}: exceeds 1 MiB")
-    entries = [out / name for name in ("RepetitiveStatsConfig.csv", "ProgressionStatConfig.csv", "StatLocalizations.csv")]
+    entries = [out / name for name in ("RepetitiveStatsConfig.csv", "ProgressionStatConfig.csv")]
+    localizations = out / "StatLocalizations.csv"
+    with localizations.open(encoding="utf-8", newline="") as file:
+        if sum(1 for _ in csv.reader(file)) > 1:
+            entries.append(localizations)
     entries.extend(icon_dir / stat.icon for stat in stats)
     if len(entries) > 53 or sum(path.stat().st_size for path in entries) > 10_000_000:
         raise ValueError("Play Console ZIP size/file limit exceeded")
