@@ -60,23 +60,24 @@ run_android() {
     actual="$(adb -s "$device" emu avd name | tr -d '\r')"
     [[ "${actual%%$'\n'*}" == "$avd" ]] || fail "AVD incorrecto en $device: $actual"
   fi
-  if "$clean"; then
-    printf 'Instalación limpia: se eliminarán los datos locales de %s en %s.\n' "$PACKAGE" "$device"
+  # Emulators start clean by default, as before, but release the old APK
+  # and its data before installation rather than clearing data afterwards.
+  if "$clean" || { [[ -n "$avd" ]] && ! "$keep_data"; }; then
+    printf 'Instalación limpia: se eliminarán la aplicación y sus datos locales de %s en %s.\n' "$PACKAGE" "$device"
     if adb -s "$device" shell pm path "$PACKAGE" | grep '^package:' >/dev/null; then
-      adb -s "$device" uninstall "$PACKAGE"
-    fi
-    if [[ -n "$avd" && "$platform" != android_legacy ]]; then
-      adb -s "$device" shell pm trim-caches 1G
+      adb -s "$device" uninstall "$PACKAGE" || fail "No se pudo desinstalar $PACKAGE en $device"
     fi
   fi
-  if [[ -n "$avd" && "$platform" == android_legacy ]]; then
-    adb -s "$device" shell pm trim-caches 2G
+  if [[ -n "$avd" ]]; then
+    printf 'Liberando espacio de caché en %s (objetivo: 2 GB libres).\n' "$device"
+    if ! adb -s "$device" shell pm trim-caches 2G; then
+      printf 'Aviso: no se pudo completar la limpieza de cachés en %s.\n' "$device" >&2
+    fi
+    adb -s "$device" shell df -h /data || true
   fi
-  adb -s "$device" install -r build/app/outputs/flutter-apk/app-debug.apk
-  if [[ -n "$avd" ]] && ! "$keep_data"; then
-    printf 'Reiniciando los datos locales de %s en %s.\n' "$PACKAGE" "$device"
-    actual="$(adb -s "$device" shell pm clear "$PACKAGE" | tr -d '\r')" || fail "No se pudieron borrar los datos de $PACKAGE en $device"
-    [[ "$actual" == Success ]] || fail "No se pudieron borrar los datos de $PACKAGE en $device: $actual"
+  if ! adb -s "$device" install -r build/app/outputs/flutter-apk/app-debug.apk; then
+    adb -s "$device" shell df -h /data || true
+    fail "No se pudo instalar el APK en $device"
   fi
   adb -s "$device" shell monkey -p "$PACKAGE" 1
 }
