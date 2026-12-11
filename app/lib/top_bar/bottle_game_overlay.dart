@@ -11,13 +11,12 @@ import '../common/event_theme.dart';
 import '../common/layout_metrics.dart';
 import '../common/screen_components.dart';
 import '../l10n/l10n.dart';
-import 'achievement_top_bar.dart';
 import 'audio/app_audio_controller.dart';
 
 Future<void> showBottleGameOverlay(BuildContext context) {
   if (!AchievementService.instance.owns(RewardShop.bottle)) return Future<void>.value();
   AppAudioController.instance.playTick();
-  return Navigator.of(context).push(gameScreenRoute((_) => const _BottleGameScreen(), context: context));
+  return showGameOverlay(context, pageBuilder: (context, _, __) => const _BottleGameOverlay());
 }
 
 class BottleGraphic extends StatelessWidget {
@@ -57,15 +56,15 @@ class _BottlePainter extends CustomPainter {
   bool shouldRepaint(_BottlePainter oldDelegate) => oldDelegate.color != color;
 }
 
-class _BottleGameScreen extends StatefulWidget {
-  const _BottleGameScreen();
+class _BottleGameOverlay extends StatefulWidget {
+  const _BottleGameOverlay();
 
   @override
-  State<_BottleGameScreen> createState() => _BottleGameScreenState();
+  State<_BottleGameOverlay> createState() => _BottleGameOverlayState();
 }
 
-class _BottleGameScreenState extends State<_BottleGameScreen>
-    with SingleTickerProviderStateMixin, GamePlayClock<_BottleGameScreen> {
+class _BottleGameOverlayState extends State<_BottleGameOverlay>
+    with SingleTickerProviderStateMixin, GamePlayClock<_BottleGameOverlay> {
   static const _turn = 2 * math.pi;
   static const _velocityWindow = Duration(milliseconds: 100);
   static const _releaseTimeout = Duration(milliseconds: 120);
@@ -145,7 +144,7 @@ class _BottleGameScreenState extends State<_BottleGameScreen>
     }
     _controller.value = _angle;
     _controller.animateWith(FrictionSimulation(
-      0.20, _angle, velocity,
+      0.28, _angle, velocity,
       tolerance: const Tolerance(distance: 0.001, velocity: 0.04)
     ));
   }
@@ -190,19 +189,49 @@ class _BottleGameScreenState extends State<_BottleGameScreen>
   @override
   Widget build(BuildContext context) {
     final title = context.l10n.shopText(RewardShop.bottle);
-    return GameScaffold(body: SafeArea(top: false, child: Column(children: [
-      AchievementTopBar(title: title, actions: [
-        Text(title, style: AppEventPalette.topBarTextStyle(context, LayoutMetrics.font(context, 20)))
-      ]),
-      Expanded(child: Center(child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 620),
-        child: Padding(padding: const EdgeInsets.all(12),
-          child: LayoutBuilder(builder: (context, constraints) {
-            final size = math.min(constraints.maxWidth, constraints.maxHeight);
-            return Center(child: _bottle(size));
-          })
+    final accent = AppEventPalette.overlayAccent(context);
+    return Material(
+      color: Colors.transparent,
+      child: SafeArea(
+        minimum: const EdgeInsets.all(16),
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 420),
+            child: Container(
+              decoration: gameOverlayDecoration(context),
+              padding: const EdgeInsets.all(12),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Row(children: [
+                    IconButton(
+                      tooltip: context.l10n.back,
+                      onPressed: () {
+                        AppAudioController.instance.playTick();
+                        Navigator.of(context).pop();
+                      },
+                      color: accent,
+                      icon: const BackButtonIcon(),
+                      constraints: AppAccessibility.tapTarget
+                    ),
+                    Expanded(child: Semantics(header: true, child: Text(
+                      title, textAlign: TextAlign.center,
+                      style: TextStyle(color: accent, fontSize: LayoutMetrics.font(context, 20),
+                        fontWeight: FontWeight.w600)
+                    ))),
+                    const SizedBox(width: 48)
+                  ]),
+                  const SizedBox(height: 8),
+                  Flexible(child: LayoutBuilder(builder: (context, constraints) {
+                    final size = math.min(constraints.maxWidth, constraints.maxHeight);
+                    return _bottle(size);
+                  }))
+                ]
+              )
+            )
+          )
         )
-      )))
-    ])));
+      )
+    );
   }
 }
