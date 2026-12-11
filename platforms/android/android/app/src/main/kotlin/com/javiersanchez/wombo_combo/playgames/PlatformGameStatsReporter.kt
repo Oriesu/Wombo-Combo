@@ -72,11 +72,13 @@ internal class PlatformGameStatsReporter(private val activity: Activity) {
             "gameActivity" -> {
                 val category = fields["category"] as? String ?: return null
                 val metric = fields["metric"] as? String ?: return null
+                val versusGroup = fields["versusGroup"] as? String ?: return null
                 val increment = (fields["increment"] as? Number)?.toLong() ?: return null
                 if (increment <= 0 || category !in setOf("prompt", "count", "cell", "versus")) return null
                 PlayerGameEvent.Builder("gameActivity")
                     .addProperty("category", category)
                     .addProperty("metric", metric)
+                    .addProperty("versusGroup", versusGroup)
                     .addProperty("increment", increment)
                     .build()
             }
