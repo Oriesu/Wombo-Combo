@@ -1,0 +1,8 @@
+Event Name,Property Name,Property Type
+playTime,mode,STRING
+playTime,durationSeconds,DOUBLE
+gameActivity,category,STRING
+gameActivity,metric,STRING
+gameActivity,versusGroup,STRING
+gameActivity,increment,INT64
+progressUpdate,currentProgress,INT64
