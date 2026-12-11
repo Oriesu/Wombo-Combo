@@ -600,5 +600,11 @@
       }
     }
   },
-  "yoNuncaUpper": "EU NUNCA"
+  "yoNuncaUpper": "EU NUNCA",
+  "rewardShop_reorderPlayers": "Cambiar a orde",
+  "rewardShop_statistics": "Estatísticas do xogo",
+  "rewardShop_bottleGame": "Xogo da botella",
+  "rewardShop_spinBottle": "Xirar a botella",
+  "rewardShop_playTime": "Tempo de xogo",
+  "rewardShop_features": "Funcionalidades"
 }

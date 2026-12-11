@@ -616,5 +616,11 @@
       }
     }
   },
-  "yoNuncaUpper": "NEVER HAVE I EVER"
+  "yoNuncaUpper": "NEVER HAVE I EVER",
+  "rewardShop_reorderPlayers": "Reorder players",
+  "rewardShop_statistics": "Game statistics",
+  "rewardShop_bottleGame": "Spin the bottle",
+  "rewardShop_spinBottle": "Spin bottle",
+  "rewardShop_playTime": "Play time",
+  "rewardShop_features": "Features"
 }

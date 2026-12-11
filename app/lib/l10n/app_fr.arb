@@ -600,5 +600,11 @@
       }
     }
   },
-  "yoNuncaUpper": "JE N'AI JAMAIS"
+  "yoNuncaUpper": "JE N'AI JAMAIS",
+  "rewardShop_reorderPlayers": "Changer l'ordre",
+  "rewardShop_statistics": "Statistiques du jeu",
+  "rewardShop_bottleGame": "Jeu de la bouteille",
+  "rewardShop_spinBottle": "Tourner la bouteille",
+  "rewardShop_playTime": "Temps de jeu",
+  "rewardShop_features": "Fonctionnalités"
 }

@@ -27,6 +27,8 @@ import 'languages/language_selector_overlay.dart';
 import 'bugs/bug_report_dialog.dart';
 import 'support.dart';
 import 'fortune_wheel/fortune_wheel_overlay.dart';
+import 'bottle_game_overlay.dart';
+import 'game_statistics_overlay.dart';
 import '../screens/games/games_screen.dart';
 import '../common/webp_icon.dart';
 
@@ -115,6 +117,8 @@ class AppTopBar extends StatelessWidget {
   Widget _buildBar(BuildContext context) {
     final players = context.watch<PlayersProvider>().players;
     final showWheel = players.length >= 2 && AchievementService.instance.owns(RewardShop.wheel);
+    final showBottle = players.length >= 2 && AchievementService.instance.owns(RewardShop.bottle);
+    final showStats = AchievementService.instance.owns(RewardShop.stats);
     final localeScope = AppLocaleScope.of(context);
     final languageCode = localeScope.activeLocale.languageCode.toUpperCase();
     final topInset = MediaQuery.paddingOf(context).top;
@@ -158,6 +162,13 @@ class AppTopBar extends StatelessWidget {
                         icon: WebpIcon('ui_sports_esports.webp', color: iconAccent)
                       ),
                       SizedBox(width: buttonGap),
+                      if (showBottle) ...[
+                        IconButton(key: const ValueKey('bottle-game-button'), tooltip: context.l10n.shopText(RewardShop.bottle),
+                          onPressed: () => showBottleGameOverlay(context, players: players), padding: EdgeInsets.zero,
+                          constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
+                          icon: BottleGraphic(size: scaledIconSize, color: iconAccent)),
+                        SizedBox(width: buttonGap)
+                      ],
                       if (showWheel) ...[
                         IconButton(
                           key: const ValueKey('fortune-wheel-button'),
@@ -169,7 +180,9 @@ class AppTopBar extends StatelessWidget {
                           constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
                           icon: WebpIcon('ui_dharmachakra.webp', color: iconAccent)
                         ),
-                        SizedBox(width: buttonGap),
+                        SizedBox(width: buttonGap)
+                      ],
+                      if (showBottle || showWheel) ...[
                         topBarSeparator(context),
                         SizedBox(width: buttonGap * 2)
                       ]
@@ -206,7 +219,7 @@ class AppTopBar extends StatelessWidget {
                           )..layout();
                           final languageTextWidth = languagePainter.width;
                           languagePainter.dispose();
-                          final regularButtons = 4 + (connectionController.hasConnection ? 1 : 0) + (consentManager.privacyOptionsRequired ? 1 : 0);
+                          final regularButtons = 4 + (showStats ? 1 : 0) + (connectionController.hasConnection ? 1 : 0) + (consentManager.privacyOptionsRequired ? 1 : 0);
                           final baseActionWidth = regularButtons * (controlSize + buttonGap) + 2 * languageInset + scaledIconSize + languageGap +
                             languageTextWidth + buttonGap;
                           // The outer Row has already laid out the leading controls.
@@ -224,6 +237,13 @@ class AppTopBar extends StatelessWidget {
                                 mainAxisSize: MainAxisSize.min,
                                 children: [
                                   // Share the horizontal scrollbar inset and alignment of the other icons.
+                                  if (showStats) ...[
+                                    IconButton(key: const ValueKey('game-statistics-button'), tooltip: context.l10n.shopText(RewardShop.stats),
+                                      onPressed: () => showGameStatisticsOverlay(context), padding: EdgeInsets.zero,
+                                      constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
+                                      icon: Icon(Icons.bar_chart, size: scaledIconSize, color: iconAccent)),
+                                    SizedBox(width: buttonGap)
+                                  ],
                                   AchievementsTrophyButton(size: controlSize, iconSize: scaledIconSize),
                                   SizedBox(width: buttonGap),
                                   if (connectionController.hasConnection) ...[

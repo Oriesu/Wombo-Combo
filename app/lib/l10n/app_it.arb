@@ -600,5 +600,11 @@
       }
     }
   },
-  "yoNuncaUpper": "NON HO MAI"
+  "yoNuncaUpper": "NON HO MAI",
+  "rewardShop_reorderPlayers": "Cambiare l'ordine",
+  "rewardShop_statistics": "Statistiche di gioco",
+  "rewardShop_bottleGame": "Gioco della bottiglia",
+  "rewardShop_spinBottle": "Gira la bottiglia",
+  "rewardShop_playTime": "Tempo di gioco",
+  "rewardShop_features": "Funzionalità"
 }

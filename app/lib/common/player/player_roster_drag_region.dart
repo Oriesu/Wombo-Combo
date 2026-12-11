@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../event_theme.dart';
+import '../../achievements/achievement_service.dart';
 import 'player_provider.dart';
 
 typedef _RosterDragData = ({Object owner, Object identity});
@@ -122,7 +123,7 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
     if (!horizontal && closest == widget.players.last && point.dy > closestRect.bottom) before = false;
     final from = widget.players.indexOf(_sourceName!);
     final index = widget.players.indexOf(closest) + (before ? 0 : 1);
-    final insertion = from < 0 || index == from || index == from + 1 ? null : (name: closest, before: before);
+    final insertion = !roster.canReorder || from < 0 || index == from || index == from + 1 ? null : (name: closest, before: before);
     final target = roster.identityOf(closest);
     final center = Rect.fromCenter(center: closestRect.center, width: closestRect.width * 0.6, height: closestRect.height * 0.9);
     final hover = target != null && center.contains(point) && roster.canLink(source, target) ? closest : null;
@@ -181,7 +182,11 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: AchievementService.instance, builder: (context, _) => _buildRegion(context)
+  );
+
+  Widget _buildRegion(BuildContext context) {
     final roster = context.watch<PlayersProvider>();
     final rtl = Directionality.of(context) == TextDirection.rtl;
     _itemKeys.removeWhere((name, _) => !widget.players.contains(name));
@@ -191,6 +196,10 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
     final items = <Widget>[];
     for (final name in widget.players) {
       final identity = roster.identityOf(name);
+      final canDrag = identity != null && (roster.canReorder || widget.players.any((other) {
+        final target = roster.identityOf(other);
+        return target != null && roster.canLink(identity, target);
+      }));
       final preview = linkTarget != null && (name == _linkTarget || name == _sourceName);
       final tag = widget.itemBuilder(context, name, preview, previewTone);
       final marker = _linkTarget == null && _insertion?.name == name;
@@ -203,7 +212,7 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
         child: Stack(
           clipBehavior: Clip.none,
           children: [
-            KeyedSubtree(key: itemKey, child: identity == null ? tag : LongPressDraggable<_RosterDragData>(
+            KeyedSubtree(key: itemKey, child: !canDrag || identity == null ? tag : LongPressDraggable<_RosterDragData>(
               data: (owner: _dragOwner, identity: identity),
               maxSimultaneousDrags: _source == null || identical(_source, identity) ? 1 : 0,
               hitTestBehavior: HitTestBehavior.opaque,

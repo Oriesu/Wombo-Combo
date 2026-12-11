@@ -600,5 +600,11 @@
       }
     }
   },
-  "yoNuncaUpper": "NIK INOIZ EZ"
+  "yoNuncaUpper": "NIK INOIZ EZ",
+  "rewardShop_reorderPlayers": "Ordena aldatu",
+  "rewardShop_statistics": "Jokoaren estatistikak",
+  "rewardShop_bottleGame": "Botilaren jokoa",
+  "rewardShop_spinBottle": "Botila biratu",
+  "rewardShop_playTime": "Joko-denbora",
+  "rewardShop_features": "Funtzioak"
 }

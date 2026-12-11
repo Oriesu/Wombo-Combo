@@ -5471,7 +5471,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bowling": "Bitlla de bitlles",
     "rewardShop_dart": "Dard",
     "rewardShop_billiards": "Bola de billar",
-    "frikiQuestionPenalty": "Qui no en sàpiga cap més o repeteixi s'acaba la copa"
+    "frikiQuestionPenalty": "Qui no en sàpiga cap més o repeteixi s'acaba la copa",
+    "rewardShop_reorderPlayers": "Canviar l'ordre",
+    "rewardShop_statistics": "Estadístiques del joc",
+    "rewardShop_bottleGame": "Joc de l'ampolla",
+    "rewardShop_spinBottle": "Girar l'ampolla",
+    "rewardShop_playTime": "Temps de joc",
+    "rewardShop_features": "Funcionalitats"
   },
   "chr": <String, Object>{
     "impostorTextEliminatedPlayer": "ᏗᎦᏓᎴᏒ ᏗᏁᏟᏴᏍᏗ",
@@ -8034,7 +8040,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bowling": "Bowlingpin",
     "rewardShop_dart": "Dartpfeil",
     "rewardShop_billiards": "Billardkugel",
-    "frikiQuestionPenalty": "Wer nichts mehr weiß oder etwas wiederholt, trinkt sein Glas leer"
+    "frikiQuestionPenalty": "Wer nichts mehr weiß oder etwas wiederholt, trinkt sein Glas leer",
+    "rewardShop_reorderPlayers": "Reihenfolge ändern",
+    "rewardShop_statistics": "Spielstatistiken",
+    "rewardShop_bottleGame": "Flaschendrehen",
+    "rewardShop_spinBottle": "Flasche drehen",
+    "rewardShop_playTime": "Spielzeit",
+    "rewardShop_features": "Funktionen"
   },
   "de_CH": <String, Object>{
     "addNamesUnlockModes": "Füge Spieler hinzu, um weitere Modi, Herausforderungen und Fragen freizuschalten",
@@ -9832,7 +9844,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceButton": "Button {n}",
     "christmasGoodTeam": "Good kids",
     "christmasNaughtyTeam": "Naughty kids",
-    "frikiQuestionPenalty": "Anyone who cannot think of one or repeats one finishes their drink"
+    "frikiQuestionPenalty": "Anyone who cannot think of one or repeats one finishes their drink",
+    "rewardShop_reorderPlayers": "Reorder players",
+    "rewardShop_statistics": "Game statistics",
+    "rewardShop_bottleGame": "Spin the bottle",
+    "rewardShop_spinBottle": "Spin bottle",
+    "rewardShop_playTime": "Play time",
+    "rewardShop_features": "Features"
   },
   "en_AU": <String, Object>{
     "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
@@ -10279,7 +10297,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_title": "Tienda de recompensas",
     "rewardShop_buy": "Comprar",
     "rewardShop_nextRefresh": "Se actualiza en {time}",
-    "rewardShop_manualIcons": "Elegir iconos de jugadores",
+    "rewardShop_manualIcons": "Seleccionar avatar",
     "rewardShop_fortuneWheel": "Ruleta de la Fortuna",
     "rewardShop_linkedPlayers": "Vincular jugadores",
     "rewardShop_balance": "Saldo",
@@ -10315,7 +10333,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "appearanceButton": "Botón {n}",
     "christmasGoodTeam": "Niños buenos",
     "christmasNaughtyTeam": "Niños malos",
-    "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el vaso"
+    "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el vaso",
+    "rewardShop_reorderPlayers": "Cambiar orden",
+    "rewardShop_statistics": "Estadísticas del juego",
+    "rewardShop_bottleGame": "Juego de la botella",
+    "rewardShop_spinBottle": "Girar botella",
+    "rewardShop_playTime": "Tiempo de juego",
+    "rewardShop_features": "Funcionalidades"
   },
   "es_AR": <String, Object>{
     "enterName": "Por favor, ingresá un nombre",
@@ -11278,7 +11302,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bowling": "Bolo-pina",
     "rewardShop_dart": "Dardoa",
     "rewardShop_billiards": "Billar-bola",
-    "frikiQuestionPenalty": "Erantzunik bururatzen ez zaionak edo erantzun bat errepikatzen duenak bere edaria amaitu behar du."
+    "frikiQuestionPenalty": "Erantzunik bururatzen ez zaionak edo erantzun bat errepikatzen duenak bere edaria amaitu behar du.",
+    "rewardShop_reorderPlayers": "Ordena aldatu",
+    "rewardShop_statistics": "Jokoaren estatistikak",
+    "rewardShop_bottleGame": "Botilaren jokoa",
+    "rewardShop_spinBottle": "Botila biratu",
+    "rewardShop_playTime": "Joko-denbora",
+    "rewardShop_features": "Funtzioak"
   },
   "fa": <String, Object>{
     "enterName": "لطفاً یک اسم وارد کن",
@@ -13501,7 +13531,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bowling": "Quille de bowling",
     "rewardShop_dart": "Fléchette",
     "rewardShop_billiards": "Boule de billard",
-    "frikiQuestionPenalty": "La personne qui sèche ou répète une réponse finit son verre"
+    "frikiQuestionPenalty": "La personne qui sèche ou répète une réponse finit son verre",
+    "rewardShop_reorderPlayers": "Changer l'ordre",
+    "rewardShop_statistics": "Statistiques du jeu",
+    "rewardShop_bottleGame": "Jeu de la bouteille",
+    "rewardShop_spinBottle": "Tourner la bouteille",
+    "rewardShop_playTime": "Temps de jeu",
+    "rewardShop_features": "Fonctionnalités"
   },
   "fr_CA": <String, Object>{
     "gameTruthDare": "Vérité ou Conséquence",
@@ -14880,7 +14916,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bowling": "Bolo",
     "rewardShop_dart": "Dardo",
     "rewardShop_billiards": "Bóla de billar",
-    "frikiQuestionPenalty": "Quen non saiba que dicir ou repita unha resposta remata a súa bebida."
+    "frikiQuestionPenalty": "Quen non saiba que dicir ou repita unha resposta remata a súa bebida.",
+    "rewardShop_reorderPlayers": "Cambiar a orde",
+    "rewardShop_statistics": "Estatísticas do xogo",
+    "rewardShop_bottleGame": "Xogo da botella",
+    "rewardShop_spinBottle": "Xirar a botella",
+    "rewardShop_playTime": "Tempo de xogo",
+    "rewardShop_features": "Funcionalidades"
   },
   "gn": <String, Object>{
     "enterName": "Emoinge ehai peteĩ téra",
@@ -21068,7 +21110,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bowling": "Birillo da bowling",
     "rewardShop_dart": "Freccetta",
     "rewardShop_billiards": "Palla da biliardo",
-    "frikiQuestionPenalty": "Chi non ne sa più o ripete una risposta finisce il bicchiere"
+    "frikiQuestionPenalty": "Chi non ne sa più o ripete una risposta finisce il bicchiere",
+    "rewardShop_reorderPlayers": "Cambiare l'ordine",
+    "rewardShop_statistics": "Statistiche di gioco",
+    "rewardShop_bottleGame": "Gioco della bottiglia",
+    "rewardShop_spinBottle": "Gira la bottiglia",
+    "rewardShop_playTime": "Tempo di gioco",
+    "rewardShop_features": "Funzionalità"
   },
   "ja": <String, Object>{
     "enterName": "名前を入力してください",
@@ -35164,7 +35212,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bowling": "Pino de bowling",
     "rewardShop_dart": "Dardo",
     "rewardShop_billiards": "Bola de bilhar",
-    "frikiQuestionPenalty": "Quem não souber ou repetir acaba o copo"
+    "frikiQuestionPenalty": "Quem não souber ou repetir acaba o copo",
+    "rewardShop_reorderPlayers": "Alterar ordem",
+    "rewardShop_statistics": "Estatísticas do jogo",
+    "rewardShop_bottleGame": "Jogo da garrafa",
+    "rewardShop_spinBottle": "Girar a garrafa",
+    "rewardShop_playTime": "Tempo de jogo",
+    "rewardShop_features": "Funcionalidades"
   },
   "pt_BR": <String, Object>{
     "enterName": "Por favor, insira um nome",

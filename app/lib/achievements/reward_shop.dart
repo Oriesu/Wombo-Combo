@@ -3,7 +3,8 @@ import 'dart:math';
 import '../common/event_theme.dart';
 
 abstract final class RewardShop {
-  static const manual = 'manualIcons', wheel = 'fortuneWheel', links = 'linkedPlayers';
+  static const reorder = 'reorderPlayers', manual = 'manualIcons', stats = 'statistics', bottle = 'bottleGame',
+    wheel = 'fortuneWheel', links = 'linkedPlayers';
   static const starters = ['ice', 'dart', 'soda', 'billiards', 'phone'];
   static const drinks = [
     'aguardiente', 'amaretto-sour', 'anis', 'cerveza-negra', 'champagne',
@@ -30,8 +31,11 @@ abstract final class RewardShop {
   static final seasonal = List<String>.unmodifiable(_eventImages.keys);
   static const legacyEggs = {'egg1', 'egg2', 'egg3', 'egg4', 'egg5', 'egg6', 'egg7'};
   static final images = List<String>.unmodifiable([...permanent, ...seasonal]);
-  static const mechanics = {manual: 100, wheel: 150, links: 200};
-  static const purchasableMechanics = {manual, wheel, links};
+  static const mechanics = {reorder: 0, manual: 50, stats: 100, bottle: 150, wheel: 200, links: 250};
+  static const purchasableMechanics = {reorder, manual, stats, bottle, wheel, links};
+
+  static bool hasFreeOffer(bool Function(String) owns, DateTime date) =>
+    [...purchasableMechanics, ...seasonal].any((id) => !owns(id) && price(id) == 0 && available(id, date));
   static int price(String id) {
     if (mechanics.containsKey(id)) return mechanics[id]!;
     if (starters.contains(id) || id == 'gift') return 0;

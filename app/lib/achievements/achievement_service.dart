@@ -66,6 +66,8 @@ class AchievementService extends ChangeNotifier {
     return purchases;
   }
   bool owns(String id) => RewardShop.starters.contains(id) || _shop.containsKey(id);
+  bool get hasFreeShopOffer => _initialized && RewardShop.hasFreeOffer(owns, DateTime.now());
+  Duration get totalPlayTime => Duration(milliseconds: _prefs == null ? 0 : _cloudStore.playMilliseconds);
   List<String> get ownedImages {
     final purchased = _shop;
     return RewardShop.images.where((id) => RewardShop.starters.contains(id) || purchased.containsKey(id)).toList();
@@ -207,7 +209,7 @@ class AchievementService extends ChangeNotifier {
     }
     final wallet = _wallet(AchievementSyncUpdate());
     final price = RewardShop.price(id);
-    if (wallet.points < price) return;
+    if (price > 0 && wallet.points < price) return;
     final next = _shop;
     next[id] = price;
     if (wallet.points >= 1000) next['richUnlocked'] = true;

@@ -5,6 +5,13 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wombo_combo_test_target/common/player/player_provider.dart';
 import 'package:wombo_combo_test_target/common/player/player_roster_drag_region.dart';
 
+class _ReorderEnabledRoster extends PlayersProvider {
+  _ReorderEnabledRoster({required super.initialPlayers});
+
+  @override
+  bool get canReorder => true;
+}
+
 class _LinkEnabledRoster extends PlayersProvider {
   _LinkEnabledRoster({required super.initialPlayers});
 
@@ -51,7 +58,7 @@ void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
 
   testWidgets('horizontal drag inserts between players, cancellation leaves order unchanged', (tester) async {
-    final roster = PlayersProvider(initialPlayers: ['A', 'B', 'C']);
+    final roster = _ReorderEnabledRoster(initialPlayers: ['A', 'B', 'C']);
     final controller = ScrollController();
     await tester.pumpWidget(_region(roster, controller));
     final c = tester.getRect(_tile('C'));
@@ -98,7 +105,7 @@ void main() {
 
   testWidgets('drag near the horizontal or vertical viewport edge scrolls', (tester) async {
     for (final axis in Axis.values) {
-      final roster = PlayersProvider(initialPlayers: List.generate(14, (index) => 'P$index'));
+      final roster = _ReorderEnabledRoster(initialPlayers: List.generate(14, (index) => 'P$index'));
       final controller = ScrollController();
       await tester.pumpWidget(_region(roster, controller, axis: axis));
       final viewport = tester.getRect(find.byKey(const ValueKey('viewport')));

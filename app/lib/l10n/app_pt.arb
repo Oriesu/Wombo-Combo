@@ -600,5 +600,11 @@
       }
     }
   },
-  "yoNuncaUpper": "EU NUNCA"
+  "yoNuncaUpper": "EU NUNCA",
+  "rewardShop_reorderPlayers": "Alterar ordem",
+  "rewardShop_statistics": "Estatísticas do jogo",
+  "rewardShop_bottleGame": "Jogo da garrafa",
+  "rewardShop_spinBottle": "Girar a garrafa",
+  "rewardShop_playTime": "Tempo de jogo",
+  "rewardShop_features": "Funcionalidades"
 }

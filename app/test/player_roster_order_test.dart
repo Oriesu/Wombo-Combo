@@ -3,12 +3,19 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wombo_combo_test_target/common/player/player_provider.dart';
 import 'package:wombo_combo_test_target/screens/impostor/impostor_logic.dart';
 
+class _ReorderEnabledRoster extends PlayersProvider {
+  _ReorderEnabledRoster({required super.initialPlayers});
+
+  @override
+  bool get canReorder => true;
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   test('moves to either end and between players without changing identity', () {
     SharedPreferences.setMockInitialValues({});
-    final roster = PlayersProvider(initialPlayers: ['A', 'B', 'C', 'D']);
+    final roster = _ReorderEnabledRoster(initialPlayers: ['A', 'B', 'C', 'D']);
     final a = roster.identityOf('A')!;
     final d = roster.identityOf('D')!;
     expect(roster.movePlayer(d, 0), isTrue);
@@ -23,6 +30,13 @@ void main() {
     expect(roster.movePlayer(a, 3), isFalse);
     expect(roster.movePlayer(Object(), 0), isFalse);
     expect(roster.movePlayer(a, -1), isFalse);
+    roster.dispose();
+  });
+
+  test('reordering is locked until the free feature is acquired', () {
+    final roster = PlayersProvider(initialPlayers: ['A', 'B']);
+    expect(roster.movePlayer(roster.identityOf('A')!, 2), isFalse);
+    expect(roster.players, ['A', 'B']);
     roster.dispose();
   });
 

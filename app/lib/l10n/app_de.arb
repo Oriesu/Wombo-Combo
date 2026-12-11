@@ -600,5 +600,11 @@
       }
     }
   },
-  "yoNuncaUpper": "ICH HAB NOCH NIE"
+  "yoNuncaUpper": "ICH HAB NOCH NIE",
+  "rewardShop_reorderPlayers": "Reihenfolge ändern",
+  "rewardShop_statistics": "Spielstatistiken",
+  "rewardShop_bottleGame": "Flaschendrehen",
+  "rewardShop_spinBottle": "Flasche drehen",
+  "rewardShop_playTime": "Spielzeit",
+  "rewardShop_features": "Funktionen"
 }

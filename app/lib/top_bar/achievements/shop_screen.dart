@@ -9,12 +9,14 @@ import '../../achievements/reward_shop.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
+import '../../common/notification_dot.dart';
 import '../../common/screen_components.dart';
 import '../../common/webp_icon.dart';
 import '../../common/player/avatar_image.dart';
 import '../../l10n/l10n.dart';
 import '../achievement_top_bar.dart';
-import 'shop_mechanic_preview.dart';
+import '../bottle_game_overlay.dart';
+import 'shop_feature_animation.dart';
 
 Future<void> openRewardShop(BuildContext context) => Navigator.of(context).push(gameScreenRoute((_) => const _ShopScreen(), context: context));
 
@@ -105,12 +107,6 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
 
   void _showOffer(String id, int? balance) {
     final mechanic = RewardShop.mechanics.containsKey(id);
-    final preview = switch (id) {
-      RewardShop.manual => 'assets/shop/manual_icons_preview.webp',
-      RewardShop.links => 'assets/shop/linked_players_preview.webp',
-      RewardShop.wheel => 'assets/shop/fortune_wheel_preview.webp',
-      _ => null
-    };
     final isAvailable = !mechanic || RewardShop.purchasableMechanics.contains(id);
     final price = RewardShop.price(id);
     final label = _label(id);
@@ -124,7 +120,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
           final ink = AppEventPalette.headingColor;
           final gap = LayoutMetrics.byWidth(context, 16);
           final previewSize = LayoutMetrics.byWidth(context, 160);
-          final animationHeight = math.min(LayoutMetrics.byWidth(context, 420), MediaQuery.sizeOf(context).height * 0.53);
+          final animationSize = math.min(LayoutMetrics.byWidth(context, 250), MediaQuery.sizeOf(context).height * 0.40);
           return Dialog(
             key: const ValueKey('shop-offer'),
             backgroundColor: Colors.transparent,
@@ -142,9 +138,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                       icon: Icon(Icons.close, color: ink), constraints: AppAccessibility.tapTarget)
                   ]),
                   SizedBox(height: gap),
-                  if (preview != null)
-                    ShopMechanicPreview(asset: preview, key: ValueKey('shop-preview-$id'),
-                      width: animationHeight * 276 / 520, height: animationHeight,
+                  if (mechanic)
+                    ShopFeatureAnimation(id: id, size: animationSize, key: ValueKey('shop-preview-$id'),
                       fallback: _symbol(context, id, previewSize))
                   else
                     Semantics(label: mechanic ? null : label, image: !mechanic, child: _symbol(context, id, previewSize)),
@@ -154,7 +149,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                     SizedBox(height: gap),
                     ElevatedButton(
                       key: const ValueKey('shop-buy'),
-                      onPressed: !isAvailable || purchasing || balance == null || balance < price ? null : () async {
+                      onPressed: !isAvailable || purchasing || (price > 0 && (balance == null || balance < price)) ? null : () async {
                         setDialogState(() { purchasing = true; purchaseFailed = false; });
                         try {
                           await service.purchase(id);
@@ -187,6 +182,9 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
   String _label(String id) => RewardShop.drinks.contains(id) ? id.replaceAll('-', ' ') : context.l10n.shopText(id);
 
   Widget _symbol(BuildContext context, String id, double size) => switch (id) {
+    RewardShop.reorder => Icon(Icons.swap_horiz, size: size, color: AppEventPalette.headingColor),
+    RewardShop.stats => Icon(Icons.bar_chart, size: size, color: AppEventPalette.headingColor),
+    RewardShop.bottle => BottleGraphic(size: size, color: AppEventPalette.headingColor),
     RewardShop.wheel => WebpIcon('ui_dharmachakra.webp', size: size, color: AppEventPalette.topBarIcon(context)),
     RewardShop.manual => Icon(Icons.face, size: size, color: AppEventPalette.headingColor),
     RewardShop.links => Icon(Icons.link, size: size, color: AppEventPalette.headingColor),
@@ -313,7 +311,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     final mechanic = RewardShop.mechanics.containsKey(id);
     final price = RewardShop.price(id);
     final owned = mechanic && service.owns(id);
-    final enabled = !owned && (!mechanic || RewardShop.purchasableMechanics.contains(id)) && balance != null && balance >= price;
+    final enabled = !owned && (!mechanic || RewardShop.purchasableMechanics.contains(id)) && (price == 0 || (balance != null && balance >= price));
+    final free = !service.owns(id) && price == 0 && RewardShop.available(id, DateTime.now());
     final label = _label(id);
     void onTap() => _showOffer(id, balance);
     final symbol = _symbol(context, id, width * (mechanic ? 0.35 : 0.66));
@@ -323,13 +322,16 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
       child: ExcludeSemantics(child: Material(color: Colors.transparent, child: InkWell(
         key: ValueKey('shop-$id'), onTap: onTap, borderRadius: radius,
         child: Column(children: [
-          _card(height, radius, padding, child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+          Stack(children: [
+            _card(height, radius, padding, child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
               symbol,
               if (mechanic) ...[
                 SizedBox(height: padding / 2),
                 Text(label, textAlign: TextAlign.center, style: _mechanicLabelStyle(context))
               ]
             ])),
+            if (free) Positioned(top: 0, left: 0, child: NotificationDotMarker(key: ValueKey('shop-free-$id-dot'), size: 10))
+          ]),
           if (!owned)
             Padding(padding: EdgeInsets.only(top: padding / 2),
               child: _price(context, price, enabled ? ink : AppAccessibility.readableText(context, ink.withValues(alpha: 0.65))))

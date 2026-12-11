@@ -409,7 +409,7 @@
   "rewardShop_impostor": "Impostor",
   "rewardShop_joker": "Joker",
   "rewardShop_linkedPlayers": "Vincular jugadores",
-  "rewardShop_manualIcons": "Elegir iconos de jugadores",
+  "rewardShop_manualIcons": "Seleccionar avatar",
   "rewardShop_nextRefresh": "Se actualiza en {time}",
   "rewardShop_phone": "Teléfono",
   "rewardShop_pumpkin": "Calabaza",
@@ -613,5 +613,11 @@
       }
     }
   },
-  "yoNuncaUpper": "YO NUNCA"
+  "yoNuncaUpper": "YO NUNCA",
+  "rewardShop_reorderPlayers": "Cambiar orden",
+  "rewardShop_statistics": "Estadísticas del juego",
+  "rewardShop_bottleGame": "Juego de la botella",
+  "rewardShop_spinBottle": "Girar botella",
+  "rewardShop_playTime": "Tiempo de juego",
+  "rewardShop_features": "Funcionalidades"
 }

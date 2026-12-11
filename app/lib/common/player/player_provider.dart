@@ -107,7 +107,10 @@ class PlayersProvider extends ChangeNotifier {
     }));
   }
 
+  bool get canReorder => AchievementService.instance.owns(RewardShop.reorder);
+
   bool movePlayer(Object identity, int insertionIndex) {
+    if (!canReorder) return false;
     final name = _identities.entries.where((entry) => identical(entry.value, identity)).firstOrNull?.key;
     if (name == null || insertionIndex < 0 || insertionIndex > _players.length) return false;
     final from = _players.indexOf(name);
