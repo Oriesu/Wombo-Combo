@@ -501,7 +501,10 @@ class WomboComboLogic extends ChangeNotifier {
   void _completePlayerMovement(int playerIndex, int position) {
     final positions = List<int>.from(_playerPositions);
     positions[playerIndex] = position;
-    GameStatistics.instance.cell(_boardConfig.firstWhere((cell) => cell.number == position).type.name);
+    final landedType = _boardConfig.firstWhere((cell) => cell.number == position).type;
+    if (landedType != BoardCellType.start && landedType != BoardCellType.end) {
+      GameStatistics.instance.cell(landedType.name);
+    }
     _playerPositions = List<int>.unmodifiable(positions);
     movingPlayerIndex = null;
     movementStartPosition = null;

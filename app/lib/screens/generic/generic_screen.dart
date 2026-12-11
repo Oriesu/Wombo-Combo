@@ -609,7 +609,9 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     final maxPromptHeight = metrics.maxPromptHeight;
     final teamChallenge = _activeTeamVersusChallenge;
     final promptParts = logic.playerPromptParts(VersusText.of(context));
-    final promptStyle = TextStyle(
+    final promptStyle = (Theme.of(context).textTheme.bodyMedium ?? const TextStyle()).copyWith(
+      inherit: false,
+      decoration: TextDecoration.none,
       fontSize: metrics.promptFontSize,
       fontWeight: FontWeight.w500,
       color: AppAccessibility.readableAccentText(context, _promptColor()),
@@ -638,8 +640,9 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
               if (promptParts == null)
                 easterDareText(Text(_displayPrompt(), style: promptStyle, textAlign: TextAlign.center))
               else
-                DefaultTextStyle.merge(style: promptStyle, child: Text.rich(
-                  PlayerName.promptSpan(context, promptParts, logic.players, metrics.promptFontSize, style: promptStyle), textAlign: TextAlign.center)),
+                Text.rich(
+                  PlayerName.promptSpan(context, promptParts, logic.players, metrics.promptFontSize, style: promptStyle),
+                  style: promptStyle, textAlign: TextAlign.center, softWrap: true),
               if (teamChallenge != null && teamChallenge.onPhone) ...[
                 SizedBox(height: maxPromptHeight * 0.055),
                 ElevatedButton(

@@ -50,7 +50,10 @@ class PlayerName extends StatelessWidget {
     List<String> players, double fontSize, {TextStyle? style}) {
     // WidgetSpan children are separate text widgets; the parent TextSpan's
     // style is not inherited across that boundary.
-    final promptStyle = DefaultTextStyle.of(context).style.merge(style).copyWith(fontSize: fontSize);
+    // The caller may be above the Scaffold's Material and inherit Flutter's
+    // diagnostic red/yellow text style. Resolve typography from the app theme.
+    final promptStyle = (Theme.of(context).textTheme.bodyMedium ?? const TextStyle())
+        .merge(style).copyWith(inherit: false, decoration: TextDecoration.none, fontSize: fontSize);
     return TextSpan(style: promptStyle, children: [
       for (final part in parts)
         if (part.isPlayer) span(context, part.text, players: players, fontSize: fontSize, style: promptStyle)

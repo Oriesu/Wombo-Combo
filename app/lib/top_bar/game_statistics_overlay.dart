@@ -136,7 +136,6 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
     ];
     final measured = times.fold<int>(0, (total, item) => total + (counts['time:${item.$1}'] ?? 0));
     final cells = <BoardCellType, String>{
-      BoardCellType.start: labels[15], BoardCellType.end: labels[16],
       BoardCellType.rule: l.cellRuleTitle, BoardCellType.challenge: l.cellChallengeTitle,
       BoardCellType.yoNunca: l.gameYoNunca, BoardCellType.geek: l.cellGeekQuestionTitle,
       BoardCellType.mostLikely: l.gameMostLikely, BoardCellType.oneTwoThree: l.game321Drink,
@@ -171,8 +170,8 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
         ])
       ]),
       _expandable(labels[6], [
-        for (final cell in BoardCellType.values)
-          _metric(cells[cell]!, '${counts['cell:${cell.name}'] ?? 0}')
+        for (final entry in cells.entries)
+          _metric(entry.value, '${counts['cell:${entry.key.name}'] ?? 0}')
       ])
     ]);
   }
