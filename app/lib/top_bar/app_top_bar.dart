@@ -306,8 +306,9 @@ class AppTopBar extends StatelessWidget {
 
   Widget _buildBar(BuildContext context) {
     final players = context.watch<PlayersProvider>().players;
-    final showWheel = players.length >= 2 && AchievementService.instance.owns(RewardShop.wheel);
-    final showBottle = players.length >= 2 && AchievementService.instance.owns(RewardShop.bottle);
+    final canPlay = players.length >= 2;
+    final showWheel = AchievementService.instance.owns(RewardShop.wheel);
+    final showBottle = AchievementService.instance.owns(RewardShop.bottle);
     final showStats = AchievementService.instance.owns(RewardShop.stats);
     final topInset = MediaQuery.paddingOf(context).top;
     final barWidth = LayoutMetrics.screenWidth(context);
@@ -349,21 +350,21 @@ class AppTopBar extends StatelessWidget {
                       SizedBox(width: buttonGap),
                       if (showBottle) ...[
                         IconButton(key: const ValueKey('bottle-game-button'), tooltip: context.l10n.shopText(RewardShop.bottle),
-                          onPressed: () => showBottleGameOverlay(context, players: players), padding: EdgeInsets.zero,
+                          onPressed: canPlay ? () => showBottleGameOverlay(context, players: players) : null, padding: EdgeInsets.zero,
                           constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
-                          icon: BottleGraphic(size: scaledIconSize, color: iconAccent)),
+                          icon: BottleGraphic(size: scaledIconSize, color: canPlay ? iconAccent : iconAccent.withValues(alpha: 0.4))),
                         SizedBox(width: buttonGap)
                       ],
                       if (showWheel) ...[
                         IconButton(
                           key: const ValueKey('fortune-wheel-button'),
                           tooltip: context.l10n.fortuneWheel,
-                          onPressed: () => showFortuneWheelOverlay(context, players: players),
+                          onPressed: canPlay ? () => showFortuneWheelOverlay(context, players: players) : null,
                           color: iconAccent,
                           iconSize: scaledIconSize,
                           padding: EdgeInsets.zero,
                           constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
-                          icon: WebpIcon('ui_dharmachakra.webp', color: iconAccent)
+                          icon: WebpIcon('ui_dharmachakra.webp', color: canPlay ? iconAccent : iconAccent.withValues(alpha: 0.4))
                         ),
                         SizedBox(width: buttonGap)
                       ],
