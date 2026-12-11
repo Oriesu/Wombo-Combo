@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ਮੈਂ ਕਦੇ ਵੀ... ਨਹੀਂ ਕੀਤਾ"
+  "yoNuncaUpper": "ਮੈਂ ਕਦੇ ਵੀ... ਨਹੀਂ ਕੀਤਾ",
+  "rewardShop_reorderPlayers": "ਖਿਡਾਰੀਆਂ ਦਾ ਕ੍ਰਮ ਬਦਲੋ",
+  "rewardShop_statistics": "ਖੇਡ ਦੇ ਅੰਕੜੇ",
+  "rewardShop_bottleGame": "ਬੋਤਲ ਘੁਮਾਓ",
+  "rewardShop_playTime": "ਖੇਡਣ ਦਾ ਸਮਾਂ",
+  "rewardShop_features": "ਸਹੂਲਤਾਂ"
 }

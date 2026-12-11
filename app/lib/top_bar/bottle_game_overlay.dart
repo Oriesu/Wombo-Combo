@@ -75,6 +75,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
   late final AnimationController _controller;
   final _samples = <(Duration, double)>[];
   double _angle = 0;
+  double _dragTravel = 0;
   double? _lastPointerAngle;
   int? _pointer;
 
@@ -108,6 +109,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
     if (_pointer != null) return;
     _controller.stop();
     _pointer = event.pointer;
+    _dragTravel = 0;
     _lastPointerAngle = _pointerAngle(event.localPosition, size);
     _samples.clear();
     _record(event.timeStamp);
@@ -124,6 +126,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
       return;
     }
     final delta = (next - previous + math.pi) % _turn - math.pi;
+    _dragTravel += delta.abs();
     setState(() => _angle += delta);
     _record(event.timeStamp);
   }
@@ -142,7 +145,11 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
     _samples.clear();
     // Bound accidental extreme velocities, while keeping the sign of the gesture.
     velocity = velocity.clamp(-35.0, 35.0).toDouble();
-    if (velocity.abs() >= 0.08) GameStatistics.instance.bottleSpin();
+    // Count meaningful completed drags even if the player releases slowly,
+    // while taps and cancelled gestures remain excluded.
+    if (_dragTravel >= 0.08 || velocity.abs() >= 0.08) {
+      GameStatistics.instance.bottleSpin();
+    }
     if (velocity.abs() < 0.08 || AppAccessibility.reduceMotion(context)) {
       _finish();
       return;

@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "SIJAWAHI..."
+  "yoNuncaUpper": "SIJAWAHI...",
+  "rewardShop_reorderPlayers": "Badili mpangilio wa wachezaji",
+  "rewardShop_statistics": "Takwimu za mchezo",
+  "rewardShop_bottleGame": "Zungusha chupa",
+  "rewardShop_playTime": "Muda wa kucheza",
+  "rewardShop_features": "Vipengele"
 }

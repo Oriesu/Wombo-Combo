@@ -483,7 +483,7 @@
   "versusTextClockPass": "Cuir an fón ar aghaidh chuig",
   "versusTextClockRunning": "Tá an t-am i bhfolach. Stop chomh gar agus is féidir le cúig soicind.",
   "versusTextClockStart": "Amadóir tosaithe",
-  "versusTextClockStop": "STOP!",
+  "versusTextClockStop": "STAD!",
   "versusTextClockTarget": "Sprioc: 5.000 s",
   "versusTextClover": "seamair",
   "versusTextCoin": "bonn airgid",
@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Críochnaithe",
   "versusTextLightNoReaction": "Gan imoibriú",
   "versusTextLightNow": "TÉIGH!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "TAPÁIL!",
   "versusTextLightWait": "FAN",
   "versusTextLower": "Íochtarach",
   "versusTextMatched": "comhoiriúnaithe",
@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Stopann an dá imreoir a marcóir gluaiseachta féin chomh gar don lár agus is féidir. Tá 3 iarracht an ceann agat agus 15 soicind san iomlán. Tuilleann gach iarracht suas le 100 pointe; Bhuaigh an líon is airde.",
   "versusTextPrecisionLast": "Iarracht dheireanach",
   "versusTextPrecisionPoints": "pointí",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "STAD!",
   "versusTextPrecisionTarget": "Stop an marcóir ag gluaiseacht ag an ionad",
   "versusTextPushUpDuel": "Duel bhrú-suas",
   "versusTextPushUpDuelInfo": "Déanann an bheirt an oiread brú-suas rialaithe agus is féidir i 20 soicind. Ná déan ach athrá atá críochnaithe i gceart a chomhaireamh; Bhuaigh an líon is airde. Stop má bhraitheann tú pian.",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Comórtas staring",
   "versusTextStaringInfo": "Féach ar a chéile i súile. An chéad a blink nó gáire cailleann.",
   "versusTextStart": "Tosaigh",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "TAPÁIL!",
   "versusTextTapRace": "Beartaíonn sprint",
   "versusTextTapRaceInfo": "Beartaíonn an dá imreoir a gcnaipe féin chomh tapa agus is féidir ar feadh 10 soicind. Bhuaigh an scór is airde.",
   "versusTextThumbWar": "Cogadh ordóg",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "NÍ DHEARNA MÉ RIAMH..."
+  "yoNuncaUpper": "NÍ DHEARNA MÉ RIAMH...",
+  "rewardShop_reorderPlayers": "Athraigh ord na n-imreoirí",
+  "rewardShop_statistics": "Staitisticí an chluiche",
+  "rewardShop_bottleGame": "Cas an buidéal",
+  "rewardShop_playTime": "Am imeartha",
+  "rewardShop_features": "Gnéithe"
 }

@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "আমি কখনও করিনি"
+  "yoNuncaUpper": "আমি কখনও করিনি",
+  "rewardShop_reorderPlayers": "খেলোয়াড়দের ক্রম বদলান",
+  "rewardShop_statistics": "খেলার পরিসংখ্যান",
+  "rewardShop_bottleGame": "বোতল ঘোরান",
+  "rewardShop_playTime": "খেলার সময়",
+  "rewardShop_features": "সুবিধাসমূহ"
 }

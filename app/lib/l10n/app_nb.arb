@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "JEG HAR ALDRI"
+  "yoNuncaUpper": "JEG HAR ALDRI",
+  "rewardShop_reorderPlayers": "Endre rekkefølgen på spillerne",
+  "rewardShop_statistics": "Spillstatistikk",
+  "rewardShop_bottleGame": "Snurr flasken",
+  "rewardShop_playTime": "Spilletid",
+  "rewardShop_features": "Funksjoner"
 }

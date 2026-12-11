@@ -484,11 +484,11 @@
   "versusTextClockRunning": "The time is hidden. Dừng lại càng gần năm giây càng tốt.",
   "versusTextClockStart": "Bắt đầu hẹn giờ",
   "versusTextClockStop": "DỪNG LẠI!",
-  "versusTextClockTarget": "Target: 5.000 s",
+  "versusTextClockTarget": "Mục tiêu: 5,000 giây",
   "versusTextClover": "cỏ ba lá",
   "versusTextCoin": "đồng xu",
   "versusTextCrown": "vương miện",
-  "versusTextDanceDuel": "Dance battle",
+  "versusTextDanceDuel": "Đấu nhảy",
   "versusTextDanceDuelInfo": "Cả hai nhảy trong 20 giây theo một bài hát hoặc nhịp điệu do nhóm chọn. Mọi người khác chọn người chiến thắng.",
   "versusTextDiamond": "kim cương",
   "versusTextDiceDuel": "Đấu xúc xắc",
@@ -507,7 +507,7 @@
   "versusTextHigher": "Cao hơn",
   "versusTextHigherContinue": "Thẻ tiếp theo",
   "versusTextHigherCorrect": "Đúng!",
-  "versusTextHigherLower": "Higher or lower",
+  "versusTextHigherLower": "Cao hơn hay thấp hơn",
   "versusTextHigherLowerInfo": "Thay phiên nhau sử dụng điện thoại. Mỗi người chơi dự đoán lá bài tiếp theo sẽ cao hơn hay thấp hơn năm lần. Ace is highest; dự đoán đúng nhất sẽ thắng.",
   "versusTextHigherPass": "Đưa điện thoại cho",
   "versusTextHigherProgress": "Dự đoán",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "TÔI CHƯA BAO GIỜ"
+  "yoNuncaUpper": "TÔI CHƯA BAO GIỜ",
+  "rewardShop_reorderPlayers": "Đổi thứ tự người chơi",
+  "rewardShop_statistics": "Thống kê trò chơi",
+  "rewardShop_bottleGame": "Xoay chai",
+  "rewardShop_playTime": "Thời gian chơi",
+  "rewardShop_features": "Tính năng"
 }

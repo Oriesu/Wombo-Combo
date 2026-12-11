@@ -483,7 +483,7 @@
   "versusTextClockPass": "Kaloni telefonin te",
   "versusTextClockRunning": "Koha është e fshehur. Ndaloni sa më afër që të jetë e mundur deri në pesë sekonda.",
   "versusTextClockStart": "Nis kohëmatësin",
-  "versusTextClockStop": "STOP!",
+  "versusTextClockStop": "NDALO!",
   "versusTextClockTarget": "Synimi: 5000 s",
   "versusTextClover": "tërfili",
   "versusTextCoin": "monedhë",
@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Përfunduar",
   "versusTextLightNoReaction": "Asnjë reagim",
   "versusTextLightNow": "SHKO!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "PREK!",
   "versusTextLightWait": "PRIT",
   "versusTextLower": "Më e ulët",
   "versusTextMatched": "përputhen",
@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Të dy lojtarët ndalojnë shenjën e tyre lëvizëse sa më afër qendrës që të jetë e mundur. Ju keni 3 përpjekje secila dhe 15 sekonda në total. Çdo përpjekje fiton deri në 100 pikë; fiton totali më i lartë.",
   "versusTextPrecisionLast": "Përpjekja e fundit",
   "versusTextPrecisionPoints": "pikë",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "NDALO!",
   "versusTextPrecisionTarget": "Ndaloni shënuesin lëvizës në qendër",
   "versusTextPushUpDuel": "Duel push-up",
   "versusTextPushUpDuelInfo": "Të dy bëjnë sa më shumë shtytje të kontrolluara në 20 sekonda. Numëroni vetëm përsëritjet e përfunduara siç duhet; numri më i madh fiton. Ndalo nëse ndjen dhimbje.",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Konkursi i ndezur",
   "versusTextStaringInfo": "Shikoni njëri-tjetrin në sy. I pari që mbyll sytë ose qesh humbet.",
   "versusTextStart": "Filloni",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "PREK!",
   "versusTextTapRace": "Prekni sprint",
   "versusTextTapRaceInfo": "Të dy lojtarët prekin butonin e tyre sa më shpejt që të jetë e mundur për 10 sekonda. Rezultati më i lartë fiton.",
   "versusTextThumbWar": "Lufta e gishtit të madh",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "UNË KURRË NUK..."
+  "yoNuncaUpper": "UNË KURRË NUK...",
+  "rewardShop_reorderPlayers": "Ndrysho radhën e lojtarëve",
+  "rewardShop_statistics": "Statistikat e lojës",
+  "rewardShop_bottleGame": "Rrotullo shishen",
+  "rewardShop_playTime": "Koha e lojës",
+  "rewardShop_features": "Funksionet"
 }

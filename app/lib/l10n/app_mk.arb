@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "НИКОГАШ НЕ СУМ..."
+  "yoNuncaUpper": "НИКОГАШ НЕ СУМ...",
+  "rewardShop_reorderPlayers": "Промени го редоследот на играчите",
+  "rewardShop_statistics": "Статистика на играта",
+  "rewardShop_bottleGame": "Заврти го шишето",
+  "rewardShop_playTime": "Време на играње",
+  "rewardShop_features": "Функции"
 }

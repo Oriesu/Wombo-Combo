@@ -482,7 +482,7 @@
   "versusTextCell": "Firkantet",
   "versusTextClockPass": "Send telefonen til",
   "versusTextClockRunning": "Tiden er skjult. Stop så tæt på fem sekunder som muligt.",
-  "versusTextClockStart": "Start timer",
+  "versusTextClockStart": "Start stopuret",
   "versusTextClockStop": "STOP!",
   "versusTextClockTarget": "Mål: 5.000 s",
   "versusTextClover": "kløver",
@@ -497,7 +497,7 @@
   "versusTextDraw": "Tegne!",
   "versusTextEmptyCell": "tom",
   "versusTextFaceDown": "forsiden nedad",
-  "versusTextFashionShow": "Catwalk duel",
+  "versusTextFashionShow": "Catwalkduel",
   "versusTextFashionShowInfo": "Gå på skift på din mest originale bane. I har hver op til 20 sekunder. Gruppen kårer den bedste catwalk.",
   "versusTextFlexibilityDuel": "Fleksibilitetsduel",
   "versusTextFlexibilityDuelInfo": "Stå med lige knæ og prøv at røre ved dine tæer. Den spiller, der når længere uden at bøje knæene, vinder. Tving ikke strækket.",
@@ -551,12 +551,12 @@
   "versusTextPrecisionPoints": "point",
   "versusTextPrecisionStop": "STOP!",
   "versusTextPrecisionTarget": "Stop den bevægelige markør i midten",
-  "versusTextPushUpDuel": "Push-up duel",
+  "versusTextPushUpDuel": "Duel i armbøjninger",
   "versusTextPushUpDuelInfo": "Begge laver så mange kontrollerede push-ups som muligt på 20 sekunder. Tæl kun korrekt gennemførte gentagelser; jo højere tal vinder. Stop, hvis du føler smerte.",
   "versusTextRockPaper": "Sten, papir, saks",
   "versusTextRockPaperInfo": "På tre viser begge sten, papir eller saks. Bedst af tre sejre.",
   "versusTextSpade": "spade",
-  "versusTextSquatDuel": "Squat duel",
+  "versusTextSquatDuel": "Duel i knæbøjninger",
   "versusTextSquatDuelInfo": "Begge laver så mange kontrollerede squats som muligt på 20 sekunder. Tæl kun korrekt gennemførte squats; jo højere tal vinder. Stop, hvis du føler smerte.",
   "versusTextStaring": "Stirrekonkurrence",
   "versusTextStaringInfo": "Se hinanden i øjnene. Den første, der blinker eller griner, taber.",
@@ -571,7 +571,7 @@
   "versusTextTrafficLight": "Trafiklys",
   "versusTextTrafficLightInfo": "Vent på grønt, og tryk derefter på din egen knap. Et tryk mens rødt er en falsk start og taber. Den hurtigste reaktion vinder.",
   "versusTextTurn": "Drej:",
-  "versusTextTwerkDuel": "Twerk duel",
+  "versusTextTwerkDuel": "Twerkduel",
   "versusTextTwerkDuelInfo": "Begge spillere udfører en kort twerk-dans. Gruppen stemmer på den mest originale forestilling; at deltage er valgfrit.",
   "versusTextVersus": "Versus",
   "versusTextVs": "VS",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "JEG HAR ALDRIG"
+  "yoNuncaUpper": "JEG HAR ALDRIG",
+  "rewardShop_reorderPlayers": "Skift spillernes rækkefølge",
+  "rewardShop_statistics": "Spilstatistik",
+  "rewardShop_bottleGame": "Drej flasken",
+  "rewardShop_playTime": "Spilletid",
+  "rewardShop_features": "Funktioner"
 }

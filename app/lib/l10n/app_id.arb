@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "AKU BELUM PERNAH"
+  "yoNuncaUpper": "AKU BELUM PERNAH",
+  "rewardShop_reorderPlayers": "Ubah urutan pemain",
+  "rewardShop_statistics": "Statistik permainan",
+  "rewardShop_bottleGame": "Putar botol",
+  "rewardShop_playTime": "Waktu bermain",
+  "rewardShop_features": "Fitur"
 }

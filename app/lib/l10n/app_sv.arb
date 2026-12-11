@@ -477,7 +477,7 @@
   "versusTextCardMatchFalse": "Fel! -1",
   "versusTextCardMatchInfo": "Titta på de två korten i 20 sekunder. När de visar samma valör trycker du på din knapp före motståndaren. Ett korrekt första tryck ger 1 poäng; att trycka när valörerna skiljer sig ger minus 1 poäng. Högst poäng vinner.",
   "versusTextCardMatchRound": "Par",
-  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchTap": "PAR!",
   "versusTextCardRank": "valör",
   "versusTextCell": "Ruta",
   "versusTextClockPass": "Skicka mobilen till",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "JAG HAR ALDRIG"
+  "yoNuncaUpper": "JAG HAR ALDRIG",
+  "rewardShop_reorderPlayers": "Ändra spelarnas ordning",
+  "rewardShop_statistics": "Spelstatistik",
+  "rewardShop_bottleGame": "Snurra flaskan",
+  "rewardShop_playTime": "Speltid",
+  "rewardShop_features": "Funktioner"
 }

@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "من هیچ‌وقت..."
+  "yoNuncaUpper": "من هیچ‌وقت...",
+  "rewardShop_reorderPlayers": "تغییر ترتیب بازیکنان",
+  "rewardShop_statistics": "آمار بازی",
+  "rewardShop_bottleGame": "چرخاندن بطری",
+  "rewardShop_playTime": "زمان بازی",
+  "rewardShop_features": "امکانات"
 }

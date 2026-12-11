@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ÉG HEF ALDREI"
+  "yoNuncaUpper": "ÉG HEF ALDREI",
+  "rewardShop_reorderPlayers": "Breyta röð leikmanna",
+  "rewardShop_statistics": "Leikjatölfræði",
+  "rewardShop_bottleGame": "Snúðu flöskunni",
+  "rewardShop_playTime": "Spilatími",
+  "rewardShop_features": "Eiginleikar"
 }

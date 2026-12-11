@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Дууслаа",
   "versusTextLightNoReaction": "Ямар ч хариу үйлдэл үзүүлэхгүй",
   "versusTextLightNow": "ЯВ!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "ТОВШ!",
   "versusTextLightWait": "ХҮЛЭЭ",
   "versusTextLower": "Доод",
   "versusTextMatched": "таарсан",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Харах тэмцээн",
   "versusTextStaringInfo": "Бие биенийхээ нүд рүү хар. Хамгийн түрүүнд нүдээ анивчих юм уу инээсэн нь ялагдана.",
   "versusTextStart": "Эхлэх",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "ТОВШ!",
   "versusTextTapRace": "Спринт дээр товш",
   "versusTextTapRaceInfo": "Хоёр тоглогч хоёулаа 10 секундын турш өөрийн товчлуурыг аль болох хурдан дарна. Хамгийн өндөр оноо авсан нь ялна.",
   "versusTextThumbWar": "Эрхий хурууны дайн",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "БИ ХЭЗЭЭ Ч..."
+  "yoNuncaUpper": "БИ ХЭЗЭЭ Ч...",
+  "rewardShop_reorderPlayers": "Тоглогчдын дарааллыг өөрчлөх",
+  "rewardShop_statistics": "Тоглоомын статистик",
+  "rewardShop_bottleGame": "Лонх эргүүлэх",
+  "rewardShop_playTime": "Тоглосон хугацаа",
+  "rewardShop_features": "Үйлдлүүд"
 }

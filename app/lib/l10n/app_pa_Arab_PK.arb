@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "میں کدے وی... نہیں کیتا"
+  "yoNuncaUpper": "میں کدے وی... نہیں کیتا",
+  "rewardShop_reorderPlayers": "کھڈاریاں دی ترتیب بدلو",
+  "rewardShop_statistics": "کھیڈ دے اعداد و شمار",
+  "rewardShop_bottleGame": "بوتل گھماؤ",
+  "rewardShop_playTime": "کھیڈن دا ویلا",
+  "rewardShop_features": "سہولتاں"
 }

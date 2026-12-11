@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "EG HAR ALDRI"
+  "yoNuncaUpper": "EG HAR ALDRI",
+  "rewardShop_reorderPlayers": "Endre rekkjefølgja på spelarane",
+  "rewardShop_statistics": "Spelstatistikk",
+  "rewardShop_bottleGame": "Snurr flaska",
+  "rewardShop_playTime": "Speletid",
+  "rewardShop_features": "Funksjonar"
 }

@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "میں نے کبھی نہیں..."
+  "yoNuncaUpper": "میں نے کبھی نہیں...",
+  "rewardShop_reorderPlayers": "کھلاڑیوں کی ترتیب بدلیں",
+  "rewardShop_statistics": "کھیل کے اعداد و شمار",
+  "rewardShop_bottleGame": "بوتل گھمائیں",
+  "rewardShop_playTime": "کھیلنے کا وقت",
+  "rewardShop_features": "خصوصیات"
 }

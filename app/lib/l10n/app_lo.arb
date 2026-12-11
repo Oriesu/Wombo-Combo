@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ຂ້ອຍບໍ່ເຄີຍ..."
+  "yoNuncaUpper": "ຂ້ອຍບໍ່ເຄີຍ...",
+  "rewardShop_reorderPlayers": "ປ່ຽນລຳດັບຜູ້ຫຼິ້ນ",
+  "rewardShop_statistics": "ສະຖິຕິເກມ",
+  "rewardShop_bottleGame": "ໝຸນຂວດ",
+  "rewardShop_playTime": "ເວລາຫຼິ້ນ",
+  "rewardShop_features": "ຟັງຊັນ"
 }

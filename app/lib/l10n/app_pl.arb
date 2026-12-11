@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "NIGDY PRZENIGDY"
+  "yoNuncaUpper": "NIGDY PRZENIGDY",
+  "rewardShop_reorderPlayers": "Zmień kolejność graczy",
+  "rewardShop_statistics": "Statystyki gry",
+  "rewardShop_bottleGame": "Zakręć butelką",
+  "rewardShop_playTime": "Czas gry",
+  "rewardShop_features": "Funkcje"
 }

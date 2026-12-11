@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ខ្ញុំមិនដែល..."
+  "yoNuncaUpper": "ខ្ញុំមិនដែល...",
+  "rewardShop_reorderPlayers": "ប្ដូរលំដាប់អ្នកលេង",
+  "rewardShop_statistics": "ស្ថិតិហ្គេម",
+  "rewardShop_bottleGame": "បង្វិលដប",
+  "rewardShop_playTime": "រយៈពេលលេង",
+  "rewardShop_features": "មុខងារ"
 }

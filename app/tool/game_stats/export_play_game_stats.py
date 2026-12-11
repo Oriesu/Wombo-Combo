@@ -160,6 +160,11 @@ class Localizer:
         self.locale = locale
         self.words = LABELS[base]
         self.arb = json.loads((ARB_DIR / f"app_{base}.arb").read_text(encoding="utf-8"))
+        # Respect regional wording when the game's corresponding ARB exists.
+        # Regional ARBs are partial overlays; missing keys inherit the base.
+        regional = ARB_DIR / f"app_{locale.replace('-', '_')}.arb"
+        if regional.is_file() and regional.name != f"app_{base}.arb":
+            self.arb.update(json.loads(regional.read_text(encoding="utf-8")))
         self.fallback = json.loads((ARB_DIR / "app_en.arb").read_text(encoding="utf-8"))
         self.missing = set()
 

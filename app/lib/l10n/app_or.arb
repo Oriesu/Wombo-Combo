@@ -521,7 +521,7 @@
   "versusTextLightFinished": "ସମାପ୍ତ",
   "versusTextLightNoReaction": "କ reaction ଣସି ପ୍ରତିକ୍ରିୟା ନାହିଁ |",
   "versusTextLightNow": "ଯାଅ!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "ଟ୍ୟାପ୍ କରନ୍ତୁ!",
   "versusTextLightWait": "ଅପେକ୍ଷା କର |",
   "versusTextLower": "ନିମ୍ନ",
   "versusTextMatched": "ମେଳ ହେଲା",
@@ -561,7 +561,7 @@
   "versusTextStaring": "ଷ୍ଟାର୍ ପ୍ରତିଯୋଗିତା |",
   "versusTextStaringInfo": "ପରସ୍ପରକୁ ଆଖିରେ ଦେଖ | ପ୍ରଥମେ ink ଲସି ଉଠିବା କିମ୍ବା ହସିବା |",
   "versusTextStart": "ଆରମ୍ଭ କରନ୍ତୁ |",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "ଟ୍ୟାପ୍ କରନ୍ତୁ!",
   "versusTextTapRace": "ସ୍ପ୍ରିଣ୍ଟ୍ ଟ୍ୟାପ୍ କରନ୍ତୁ |",
   "versusTextTapRaceInfo": "ଉଭୟ ଖେଳାଳି 10 ସେକେଣ୍ଡ ପାଇଁ ଯଥାସମ୍ଭବ ନିଜସ୍ୱ ବଟନ୍ ଟ୍ୟାପ୍ କରନ୍ତି | ସର୍ବାଧିକ ସ୍କୋର ଜିତେ |",
   "versusTextThumbWar": "ଥମ୍ ଯୁଦ୍ଧ |",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ମୁଁ କେବେ ବି... କରିନାହିଁ"
+  "yoNuncaUpper": "ମୁଁ କେବେ ବି... କରିନାହିଁ",
+  "rewardShop_reorderPlayers": "ଖେଳାଳିଙ୍କ କ୍ରମ ବଦଳାନ୍ତୁ",
+  "rewardShop_statistics": "ଖେଳର ପରିସଂଖ୍ୟାନ",
+  "rewardShop_bottleGame": "ବୋତଲ ଘୁରାନ୍ତୁ",
+  "rewardShop_playTime": "ଖେଳିବା ସମୟ",
+  "rewardShop_features": "ସୁବିଧାଗୁଡ଼ିକ"
 }

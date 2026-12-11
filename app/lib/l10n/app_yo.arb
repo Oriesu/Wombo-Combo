@@ -93,7 +93,7 @@
   "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Mu tán!",
   "achievementTitle_wombo_combo_champion": "Wombo Combo asiwaju",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rulebook",
+  "achievementTitle_wombo_combo_rulebook": "Ìwé òfin Wombo Combo",
   "add": "Fi kún",
   "addNamesHint": "Fi orúkọ kún",
   "addNamesUnlockModes": "Fi àwọn oṣere kún láti ṣí àwọn ipo eré, ìpèníjà àti ìbéèrè míì",
@@ -282,7 +282,7 @@
   "impostorTextMultipleRounds": "Awọn iyipo idibo pupọ",
   "impostorTextMultipleRoundsInfo": "Tun titi gbogbo awọn apanirun yoo rii tabi wọn dogba nọmba awọn oṣere miiran ti o ku.",
   "impostorTextNewGame": "Ere tuntun",
-  "impostorTextNextPlayer": "Next player",
+  "impostorTextNextPlayer": "Olùṣeré tó kàn",
   "impostorTextNextRound": "Nigbamii ti yika",
   "impostorTextPassTo": "Kọja si",
   "impostorTextPassVoter": "Ṣe ẹrọ naa si oludibo. Ko si elomiran yẹ ki o wo yiyan.",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "MI Ò TÍÌ ṢE RÍ"
+  "yoNuncaUpper": "MI Ò TÍÌ ṢE RÍ",
+  "rewardShop_reorderPlayers": "Yí ìtòlẹ́sẹẹsẹ àwọn olùṣeré padà",
+  "rewardShop_statistics": "Ìṣirò eré",
+  "rewardShop_bottleGame": "Yí ìgò náà",
+  "rewardShop_playTime": "Àkókò eré",
+  "rewardShop_features": "Àwọn àǹfààní"
 }

@@ -483,7 +483,7 @@
   "versusTextClockPass": "Pass telpon kanggo",
   "versusTextClockRunning": "Wektu didhelikake. Mungkasi sabisa-bisa nganti limang detik.",
   "versusTextClockStart": "Wiwiti timer",
-  "versusTextClockStop": "STOP!",
+  "versusTextClockStop": "MANDHEG!",
   "versusTextClockTarget": "Target: 5.000 s",
   "versusTextClover": "semanggi",
   "versusTextCoin": "duwit receh",
@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Rampung",
   "versusTextLightNoReaction": "Ora ana reaksi",
   "versusTextLightNow": "GO!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "TUTUL!",
   "versusTextLightWait": "NGENTENI",
   "versusTextLower": "Ngisor",
   "versusTextMatched": "dicocogake",
@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Loro-lorone pemain mungkasi panandha obah dhewe minangka cedhak karo tengah sabisa. Sampeyan duwe 3 usaha saben lan 15 detik total. Saben nyoba entuk nganti 100 poin; total menang paling dhuwur.",
   "versusTextPrecisionLast": "upaya pungkasan",
   "versusTextPrecisionPoints": "titik",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "MANDHEG!",
   "versusTextPrecisionTarget": "Mungkasi panandha obah ing tengah",
   "versusTextPushUpDuel": "Duel push-up",
   "versusTextPushUpDuelInfo": "Loro-lorone nindakake push-up sing bisa dikontrol sajrone 20 detik. Count mung repetitions rampung bener; nomer luwih menang. Mungkasi yen sampeyan ngrasakake lara.",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Lomba ngakak",
   "versusTextStaringInfo": "Delengen saben liyane ing mripat. Sing pisanan kedhip utawa ngguyu kalah.",
   "versusTextStart": "Miwiti",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "TUTUL!",
   "versusTextTapRace": "Tutul sprint",
   "versusTextTapRaceInfo": "Loro-lorone pemain nutul tombol dhewe kanthi cepet sajrone 10 detik. Skor paling dhuwur menang.",
   "versusTextThumbWar": "Perang jempol",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "AKU DURUNG TAU..."
+  "yoNuncaUpper": "AKU DURUNG TAU...",
+  "rewardShop_reorderPlayers": "Ganti urutan pemain",
+  "rewardShop_statistics": "Statistik dolanan",
+  "rewardShop_bottleGame": "Puter botol",
+  "rewardShop_playTime": "Wektu dolanan",
+  "rewardShop_features": "Fitur"
 }

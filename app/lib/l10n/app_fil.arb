@@ -477,7 +477,7 @@
   "versusTextCardMatchFalse": "Mali! -1",
   "versusTextCardMatchInfo": "Tingnan ang dalawang baraha sa loob ng 20 segundo. Kapag magkapareho ang halaga, pindutin ang iyong button bago ang kalaban. May 1 puntos ang unang tamang pagpindot at bawas 1 puntos kapag magkaiba ang mga halaga. Panalo ang may pinakamataas na puntos.",
   "versusTextCardMatchRound": "Magpares",
-  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchTap": "PARES!",
   "versusTextCardRank": "ranggo",
   "versusTextCell": "Kahon",
   "versusTextClockPass": "Ipasa ang telepono sa",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Paligsahan sa titigan",
   "versusTextStaringInfo": "Magtinginan sa mata. Talo ang unang kumurap o tumawa.",
   "versusTextStart": "Magsimula",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "PINDUTIN!",
   "versusTextTapRace": "I-tap ang sprint",
   "versusTextTapRaceInfo": "Sabay na pindutin nang paulit-ulit ang sariling button sa loob ng 10 segundo. Panalo ang may pinakamaraming pagpindot.",
   "versusTextThumbWar": "Digmaan sa hinlalaki",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "HINDI KO PA NAGAWA"
+  "yoNuncaUpper": "HINDI KO PA NAGAWA",
+  "rewardShop_reorderPlayers": "Baguhin ang ayos ng mga manlalaro",
+  "rewardShop_statistics": "Estadistika ng laro",
+  "rewardShop_bottleGame": "Paikutin ang bote",
+  "rewardShop_playTime": "Oras ng paglalaro",
+  "rewardShop_features": "Mga tampok"
 }

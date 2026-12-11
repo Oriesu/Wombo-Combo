@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "MENNYƐƐ DA"
+  "yoNuncaUpper": "MENNYƐƐ DA",
+  "rewardShop_reorderPlayers": "Sesã agofomma no nnidiso",
+  "rewardShop_statistics": "Agoru no ho akontaabu",
+  "rewardShop_bottleGame": "Dannan toa no",
+  "rewardShop_playTime": "Agoru bere",
+  "rewardShop_features": "Dwumadi ahorow"
 }

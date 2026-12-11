@@ -321,7 +321,7 @@
   "impostorTextShowCandidates": "उम्मीदवार दिखाएं",
   "impostorTextStartError": "खेल प्रारंभ नहीं हो सका. सेटिंग्स जांचें.",
   "impostorTextStartGame": "खेल प्रारंभ करें",
-  "impostorTextStartSecretVoting": "Start secret voting",
+  "impostorTextStartSecretVoting": "गुप्त मतदान शुरू करें",
   "impostorTextTimeToGiveClues": "सुराग देने का समय आ गया है!",
   "impostorTextUndercover": "गुप्त",
   "impostorTextUndercoverCounter": "गुप्त (समान शब्द)",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "मैंने कभी नहीं"
+  "yoNuncaUpper": "मैंने कभी नहीं",
+  "rewardShop_reorderPlayers": "खिलाड़ियों का क्रम बदलें",
+  "rewardShop_statistics": "खेल के आँकड़े",
+  "rewardShop_bottleGame": "बोतल घुमाएँ",
+  "rewardShop_playTime": "खेलने का समय",
+  "rewardShop_features": "सुविधाएँ"
 }

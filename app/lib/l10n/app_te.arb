@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "నేను ఎప్పుడూ... చేయలేదు"
+  "yoNuncaUpper": "నేను ఎప్పుడూ... చేయలేదు",
+  "rewardShop_reorderPlayers": "ఆటగాళ్ల క్రమాన్ని మార్చండి",
+  "rewardShop_statistics": "ఆట గణాంకాలు",
+  "rewardShop_bottleGame": "సీసాను తిప్పండి",
+  "rewardShop_playTime": "ఆడిన సమయం",
+  "rewardShop_features": "సదుపాయాలు"
 }

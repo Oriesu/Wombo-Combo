@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "ನಾನು ಎಂದಿಗೂ... ಮಾಡಿಲ್ಲ"
+  "yoNuncaUpper": "ನಾನು ಎಂದಿಗೂ... ಮಾಡಿಲ್ಲ",
+  "rewardShop_reorderPlayers": "ಆಟಗಾರರ ಕ್ರಮ ಬದಲಿಸಿ",
+  "rewardShop_statistics": "ಆಟದ ಅಂಕಿಅಂಶಗಳು",
+  "rewardShop_bottleGame": "ಬಾಟಲಿಯನ್ನು ತಿರುಗಿಸಿ",
+  "rewardShop_playTime": "ಆಟದ ಸಮಯ",
+  "rewardShop_features": "ಸೌಲಭ್ಯಗಳು"
 }

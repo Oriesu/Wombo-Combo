@@ -477,13 +477,13 @@
   "versusTextCardMatchFalse": "Negerai! -1",
   "versusTextCardMatchInfo": "Stebėkite dvi korteles 20 sekundžių. Kai abu rodo tą pačią reikšmę, bakstelėkite savo mygtuką prieš kitą žaidėją. Teisingas pirmasis bakstelėjimas uždirba 1 tašką; bakstelėjimas, kai vertės skiriasi, kainuoja 1 tašką. Laimi aukščiausias balas.",
   "versusTextCardMatchRound": "Suporuoti",
-  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchTap": "PORA!",
   "versusTextCardRank": "rangas",
   "versusTextCell": "Kvadratas",
   "versusTextClockPass": "Perduokite telefoną",
   "versusTextClockRunning": "Laikas paslėptas. Sustokite kuo arčiau penkių sekundžių.",
   "versusTextClockStart": "Pradėti laikmatį",
-  "versusTextClockStop": "STOP!",
+  "versusTextClockStop": "STABDYK!",
   "versusTextClockTarget": "Tikslas: 5 000 s",
   "versusTextClover": "dobilas",
   "versusTextCoin": "moneta",
@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Abu žaidėjai sustabdo savo judantį žymeklį kuo arčiau centro. Turite 3 bandymus ir iš viso 15 sekundžių. Kiekvienas bandymas uždirba iki 100 taškų; didžiausias bendras laimėjimas.",
   "versusTextPrecisionLast": "Paskutinis bandymas",
   "versusTextPrecisionPoints": "taškų",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "STABDYK!",
   "versusTextPrecisionTarget": "Sustabdykite judantį žymeklį centre",
   "versusTextPushUpDuel": "Atsispaudimų dvikova",
   "versusTextPushUpDuelInfo": "Abu atlieka kuo daugiau valdomų atsispaudimų per 20 sekundžių. Skaičiuokite tik tinkamai atliktus pakartojimus; didesnis skaičius laimi. Sustokite, jei jaučiate skausmą.",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "AŠ NIEKADA..."
+  "yoNuncaUpper": "AŠ NIEKADA...",
+  "rewardShop_reorderPlayers": "Keisti žaidėjų eilės tvarką",
+  "rewardShop_statistics": "Žaidimo statistika",
+  "rewardShop_bottleGame": "Sukti butelį",
+  "rewardShop_playTime": "Žaidimo laikas",
+  "rewardShop_features": "Funkcijos"
 }

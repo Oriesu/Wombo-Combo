@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Аяқталды",
   "versusTextLightNoReaction": "Реакция жоқ",
   "versusTextLightNow": "ЖЕТ!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "БАС!",
   "versusTextLightWait": "КҮТІҢІЗ",
   "versusTextLower": "Төмен",
   "versusTextMatched": "сәйкес келді",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Жұлдызша сайысы",
   "versusTextStaringInfo": "Бір-бірінің көздеріне қараңдар. Бірінші жыпылықтаған немесе күлген жеңіледі.",
   "versusTextStart": "Бастау",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "БАС!",
   "versusTextTapRace": "Спринтті түртіңіз",
   "versusTextTapRaceInfo": "Екі ойыншы да өз түймелерін 10 секунд бойы мүмкіндігінше жылдам түртеді. Ең жоғары ұпай жеңеді.",
   "versusTextThumbWar": "Бас бармақ соғысы",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "МЕН ЕШҚАШАН..."
+  "yoNuncaUpper": "МЕН ЕШҚАШАН...",
+  "rewardShop_reorderPlayers": "Ойыншылардың ретін өзгерту",
+  "rewardShop_statistics": "Ойын статистикасы",
+  "rewardShop_bottleGame": "Бөтелкені айналдыру",
+  "rewardShop_playTime": "Ойын уақыты",
+  "rewardShop_features": "Мүмкіндіктер"
 }

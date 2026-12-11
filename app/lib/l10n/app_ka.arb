@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "მე არასდროს..."
+  "yoNuncaUpper": "მე არასდროს...",
+  "rewardShop_reorderPlayers": "მოთამაშეების რიგის შეცვლა",
+  "rewardShop_statistics": "თამაშის სტატისტიკა",
+  "rewardShop_bottleGame": "დაატრიალე ბოთლი",
+  "rewardShop_playTime": "თამაშის დრო",
+  "rewardShop_features": "ფუნქციები"
 }

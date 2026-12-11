@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "BEN HİÇ"
+  "yoNuncaUpper": "BEN HİÇ",
+  "rewardShop_reorderPlayers": "Oyuncuları yeniden sırala",
+  "rewardShop_statistics": "Oyun istatistikleri",
+  "rewardShop_bottleGame": "Şişe çevirme",
+  "rewardShop_playTime": "Oyun süresi",
+  "rewardShop_features": "Özellikler"
 }

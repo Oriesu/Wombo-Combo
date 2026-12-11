@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "EG HAVI ONGANTÍÐ..."
+  "yoNuncaUpper": "EG HAVI ONGANTÍÐ...",
+  "rewardShop_reorderPlayers": "Broyt raðfylgjuna hjá spælarunum",
+  "rewardShop_statistics": "Spælhagtøl",
+  "rewardShop_bottleGame": "Snara fløskuni",
+  "rewardShop_playTime": "Spælitíð",
+  "rewardShop_features": "Møguleikar"
 }

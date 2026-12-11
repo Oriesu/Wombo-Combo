@@ -2,7 +2,7 @@
 
 ## Runtime
 
-GameStatistics remains the source of local activity counters. New persisted increments are forwarded through GameStatsReporter only when the existing achievements session has a verified Play Games player. The native bridge checks the same player again, without initiating sign-in. Total effective play time comes from AchievementService; percentage uses the same calculation as the local statistics screen. Bottle spins are recorded separately.
+GameStatistics remains the source of local activity counters. New persisted increments are forwarded through GameStatsReporter only when the existing achievements session has a verified Play Games player. The native bridge checks the same player again, without initiating sign-in. Total effective play time comes from AchievementService; percentage uses the same calculation as the local statistics screen. Bottle uses are recorded separately: one meaningful released drag or spin, not taps or cancelled gestures.
 
 There is no historical counter replay. A new accepted event is buffered and uploaded by the Google SDK. Do not retry an uncertain channel failure: the SDK may already have accepted that event. If authentication is absent, the SDK rejects an event, or the bridge fails before acceptance, activity is still stored locally; remote totals may be lower. No group statistics, player names or prompt contents are sent.
 
@@ -28,7 +28,7 @@ python3 -m pip install Pillow
 python3 app/tool/game_stats/export_play_game_stats.py --default-locale es-ES
 ```
 
-The output is in `build/play-game-stats/`. Use `--locales` to specify the actual translations already enabled in Play Games (for example `--locales es-ES en-US`). The generator covers 44 base languages plus Play Console regional variants. Existing game labels are read from ARBs; missing translations fall back to English with warnings. Review warnings, translations and generated icons before import.
+The output is in `build/play-game-stats/`. Use `--locales` to specify the actual translations already enabled in Play Games (for example `--locales es-ES en-US`). The generator covers 44 base languages plus Play Console regional variants. Existing game labels are read from the current ARBs, including regional overrides when available; missing translations fall back to English with warnings. The game's extra languages outside the Play Games supported list remain local-only. Review warnings, translations and generated icons before import.
 
 1. Open the game's Play Games Services settings in Play Console and locate Game Stats.
 2. Import `PlayerGameEvent.csv` in the event-schema section.

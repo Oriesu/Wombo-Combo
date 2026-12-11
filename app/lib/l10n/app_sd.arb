@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "مون ڪڏهن به... ناهي ڪيو"
+  "yoNuncaUpper": "مون ڪڏهن به... ناهي ڪيو",
+  "rewardShop_reorderPlayers": "رانديگرن جي ترتيب بدلايو",
+  "rewardShop_statistics": "راند جا انگ اکر",
+  "rewardShop_bottleGame": "بوتل ڦيرايو",
+  "rewardShop_playTime": "راند جو وقت",
+  "rewardShop_features": "خاصيتون"
 }

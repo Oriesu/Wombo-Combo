@@ -520,9 +520,9 @@
   "versusTextLightFalseStart": "Фальстарт",
   "versusTextLightFinished": "Готово",
   "versusTextLightNoReaction": "Жодної реакції",
-  "versusTextLightNow": "GO!",
-  "versusTextLightPress": "TAP!",
-  "versusTextLightWait": "WAIT",
+  "versusTextLightNow": "ПОЧИНАЙ!",
+  "versusTextLightPress": "НАТИСНИ!",
+  "versusTextLightWait": "ЧЕКАЙ",
   "versusTextLower": "Нижній",
   "versusTextMatched": "збігаються",
   "versusTextMemory": "Пам'ять",
@@ -561,14 +561,14 @@
   "versusTextStaring": "Змагання зірка",
   "versusTextStaringInfo": "Подивіться один одному в очі. Програє той, хто першим моргне чи засміється.",
   "versusTextStart": "Почніть",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "НАТИСНИ!",
   "versusTextTapRace": "Спринт дотиком",
   "versusTextTapRaceInfo": "Обидва гравці натискають власну кнопку якомога швидше протягом 10 секунд. The highest score wins.",
   "versusTextThumbWar": "Війна великого пальця",
   "versusTextThumbWarInfo": "З’єднайте руки в замок і спробуйте затиснути великий палець іншого гравця на три секунди.",
   "versusTextTicTacToe": "Хрестики-нулики",
   "versusTextTicTacToeInfo": "По черзі. Побудуйте лінію з трьох, щоб виграти.",
-  "versusTextTrafficLight": "Traffic light",
+  "versusTextTrafficLight": "Світлофор",
   "versusTextTrafficLightInfo": "Зачекайте зеленого, а потім торкніться власної кнопки. Натискання червоним означає фальстарт і програш. Перемагає найшвидша реакція.",
   "versusTextTurn": "поворот:",
   "versusTextTwerkDuel": "Тверк дуель",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "Я НІКОЛИ НЕ"
+  "yoNuncaUpper": "Я НІКОЛИ НЕ",
+  "rewardShop_reorderPlayers": "Змінити порядок гравців",
+  "rewardShop_statistics": "Статистика гри",
+  "rewardShop_bottleGame": "Крутити пляшку",
+  "rewardShop_playTime": "Час гри",
+  "rewardShop_features": "Функції"
 }

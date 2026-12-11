@@ -521,7 +521,7 @@
   "versusTextLightFinished": "Selesai",
   "versusTextLightNoReaction": "Tiada reaksi",
   "versusTextLightNow": "PERGI!",
-  "versusTextLightPress": "TAP!",
+  "versusTextLightPress": "KETIK!",
   "versusTextLightWait": "TUNGGU",
   "versusTextLower": "Lebih rendah",
   "versusTextMatched": "dipadankan",
@@ -561,7 +561,7 @@
   "versusTextStaring": "Pertandingan merenung",
   "versusTextStaringInfo": "Pandang mata satu sama lain. Yang pertama kejap atau ketawa kalah.",
   "versusTextStart": "Mulakan",
-  "versusTextTap": "TAP!",
+  "versusTextTap": "KETIK!",
   "versusTextTapRace": "Ketik pecut",
   "versusTextTapRaceInfo": "Kedua-dua pemain mengetik butang mereka sendiri secepat mungkin selama 10 saat. Skor tertinggi menang.",
   "versusTextThumbWar": "Perang ibu jari",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "AKU TAK PERNAH"
+  "yoNuncaUpper": "AKU TAK PERNAH",
+  "rewardShop_reorderPlayers": "Ubah susunan pemain",
+  "rewardShop_statistics": "Statistik permainan",
+  "rewardShop_bottleGame": "Putar botol",
+  "rewardShop_playTime": "Masa bermain",
+  "rewardShop_features": "Ciri-ciri"
 }

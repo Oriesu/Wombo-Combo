@@ -483,7 +483,7 @@
   "versusTextClockPass": "Dați telefonul către",
   "versusTextClockRunning": "Timpul este ascuns. Opriți-vă cât mai aproape de cinci secunde.",
   "versusTextClockStart": "Porniți cronometrul",
-  "versusTextClockStop": "STOP!",
+  "versusTextClockStop": "OPREȘTE!",
   "versusTextClockTarget": "țintă: 5.000 s",
   "versusTextClover": "trifoi",
   "versusTextCoin": "monedă",
@@ -549,7 +549,7 @@
   "versusTextPrecisionInfo": "Ambii jucători își opresc marcatorul în mișcare cât mai aproape de centru. Aveți 3 încercări fiecare și 15 secunde în total. Fiecare încercare câștigă până la 100 de puncte; cel mai mare total de victorii.",
   "versusTextPrecisionLast": "Ultima încercare",
   "versusTextPrecisionPoints": "puncte",
-  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionStop": "OPREȘTE!",
   "versusTextPrecisionTarget": "Opriți marcatorul în mișcare în centru",
   "versusTextPushUpDuel": "Duel de push-up",
   "versusTextPushUpDuelInfo": "Ambele fac cât mai multe flotări controlate în 20 de secunde. Numărați numai repetările completate corespunzător; numărul mai mare câștigă. Oprește-te dacă simți durere.",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "EU NICIODATĂ"
+  "yoNuncaUpper": "EU NICIODATĂ",
+  "rewardShop_reorderPlayers": "Schimbă ordinea jucătorilor",
+  "rewardShop_statistics": "Statistici de joc",
+  "rewardShop_bottleGame": "Învârte sticla",
+  "rewardShop_playTime": "Timp de joc",
+  "rewardShop_features": "Funcții"
 }

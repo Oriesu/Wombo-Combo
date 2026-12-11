@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "一度もしたことない"
+  "yoNuncaUpper": "一度もしたことない",
+  "rewardShop_reorderPlayers": "プレイヤーの順番を変更",
+  "rewardShop_statistics": "ゲーム統計",
+  "rewardShop_bottleGame": "ボトル回し",
+  "rewardShop_playTime": "プレイ時間",
+  "rewardShop_features": "機能"
 }

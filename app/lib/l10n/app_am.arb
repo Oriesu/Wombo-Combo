@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "እኔ ፈጽሞ አላውቅም"
+  "yoNuncaUpper": "እኔ ፈጽሞ አላውቅም",
+  "rewardShop_reorderPlayers": "የተጫዋቾችን ቅደም ተከተል ቀይር",
+  "rewardShop_statistics": "የጨዋታ ስታቲስቲክስ",
+  "rewardShop_bottleGame": "ጠርሙሱን አሽከርክር",
+  "rewardShop_playTime": "የጨዋታ ጊዜ",
+  "rewardShop_features": "ተግባራት"
 }

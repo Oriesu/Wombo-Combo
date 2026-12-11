@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "NIKDY JSEM"
+  "yoNuncaUpper": "NIKDY JSEM",
+  "rewardShop_reorderPlayers": "Změnit pořadí hráčů",
+  "rewardShop_statistics": "Statistiky hry",
+  "rewardShop_bottleGame": "Roztočit lahev",
+  "rewardShop_playTime": "Doba hraní",
+  "rewardShop_features": "Funkce"
 }

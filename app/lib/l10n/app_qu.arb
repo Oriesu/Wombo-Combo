@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "MANAM HAYK’AQPAS... RURARQANICHU"
+  "yoNuncaUpper": "MANAM HAYK’AQPAS... RURARQANICHU",
+  "rewardShop_reorderPlayers": "Pukllaqkunapa ñiqinta tikray",
+  "rewardShop_statistics": "Pukllaypa yupayninkuna",
+  "rewardShop_bottleGame": "Botellata muyuchiy",
+  "rewardShop_playTime": "Pukllana pacha",
+  "rewardShop_features": "Ruwanakuna"
 }

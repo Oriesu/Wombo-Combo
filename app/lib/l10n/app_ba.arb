@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "МИН БЕР ҠАСАН ДА... ЭШЛӘМӘНЕМ"
+  "yoNuncaUpper": "МИН БЕР ҠАСАН ДА... ЭШЛӘМӘНЕМ",
+  "rewardShop_reorderPlayers": "Уйынсыларҙың тәртибен үҙгәртеү",
+  "rewardShop_statistics": "Уйын статистикаһы",
+  "rewardShop_bottleGame": "Шешәне әйләндереү",
+  "rewardShop_playTime": "Уйын ваҡыты",
+  "rewardShop_features": "Мөмкинлектәр"
 }

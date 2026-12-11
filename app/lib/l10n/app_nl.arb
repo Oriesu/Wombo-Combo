@@ -477,7 +477,7 @@
   "versusTextCardMatchFalse": "Fout! -1",
   "versusTextCardMatchInfo": "Bekijk de twee kaarten gedurende 20 seconden. Zodra ze dezelfde waarde tonen, tik je sneller dan de ander op je knop. De eerste juiste tik levert 1 punt op; tikken als de waarden verschillen kost 1 punt. De hoogste score wint.",
   "versusTextCardMatchRound": "Paar",
-  "versusTextCardMatchTap": "MATCH!",
+  "versusTextCardMatchTap": "PAAR!",
   "versusTextCardRank": "kaartwaarde",
   "versusTextCell": "Vakje",
   "versusTextClockPass": "Geef de telefoon aan",
@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "IK HEB NOG NOOIT"
+  "yoNuncaUpper": "IK HEB NOG NOOIT",
+  "rewardShop_reorderPlayers": "Spelersvolgorde wijzigen",
+  "rewardShop_statistics": "Spelstatistieken",
+  "rewardShop_bottleGame": "Draai de fles",
+  "rewardShop_playTime": "Speeltijd",
+  "rewardShop_features": "Functies"
 }

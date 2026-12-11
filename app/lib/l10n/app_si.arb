@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "මම කවදාවත්..."
+  "yoNuncaUpper": "මම කවදාවත්...",
+  "rewardShop_reorderPlayers": "ක්‍රීඩකයන්ගේ අනුපිළිවෙළ වෙනස් කරන්න",
+  "rewardShop_statistics": "ක්‍රීඩා සංඛ්‍යාලේඛන",
+  "rewardShop_bottleGame": "බෝතලය කරකවන්න",
+  "rewardShop_playTime": "ක්‍රීඩා කළ කාලය",
+  "rewardShop_features": "විශේෂාංග"
 }

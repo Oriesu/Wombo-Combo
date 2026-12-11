@@ -599,5 +599,10 @@
       }
     }
   },
-  "yoNuncaUpper": "НИКАД НИСАМ"
+  "yoNuncaUpper": "НИКАД НИСАМ",
+  "rewardShop_reorderPlayers": "Промени редослед играча",
+  "rewardShop_statistics": "Статистика игре",
+  "rewardShop_bottleGame": "Заврти флашу",
+  "rewardShop_playTime": "Време играња",
+  "rewardShop_features": "Функције"
 }
