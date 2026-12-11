@@ -3,9 +3,11 @@ import '../achievements/achievement_service.dart';
 import '../achievements/achievement_catalog.dart';
 import '../achievements/reward_shop.dart';
 import 'first_visit_notices.dart';
+import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import '../common/screen_components.dart';
+import '../common/app_accessibility.dart';
 import '../common/layout_metrics.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -129,6 +131,63 @@ class AppTopBar extends StatelessWidget {
     }
   }
 
+  Future<void> _openActionsGrid(BuildContext context, BuildContext anchorContext, List<Widget Function(BuildContext)> cells) async {
+    final anchor = anchorContext.findRenderObject();
+    if (anchor is! RenderBox || !anchor.hasSize) return;
+    final bottomRight = anchor.localToGlobal(anchor.size.bottomRight(Offset.zero));
+    final media = MediaQuery.of(context);
+    AppAudioController.instance.playTick();
+    final selected = await showDialog<_TopBarAction>(
+      context: context,
+      barrierColor: Colors.transparent,
+      useRootNavigator: false,
+      builder: (dialogContext) => LayoutBuilder(builder: (dialogContext, constraints) {
+        const margin = 8.0;
+        const gap = 8.0;
+        final width = math.min(180.0, math.max(0.0, constraints.maxWidth - 2 * margin));
+        final right = (media.size.width - media.padding.right - bottomRight.dx)
+            .clamp(margin, math.max(margin, constraints.maxWidth - width - margin)).toDouble();
+        final top = (bottomRight.dy - media.padding.top + 4)
+            .clamp(margin, math.max(margin, constraints.maxHeight - 80)).toDouble();
+        return Align(
+          alignment: Alignment.topRight,
+          child: Padding(
+            padding: EdgeInsets.only(top: top, right: right, bottom: margin),
+            child: Material(
+              color: Colors.transparent,
+              child: Container(
+                key: const ValueKey('top-bar-actions-grid'),
+                width: width,
+                decoration: gameOverlayDecoration(dialogContext),
+                padding: const EdgeInsets.all(gap),
+                child: SingleChildScrollView(
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      for (var index = 0; index < cells.length; index += 2) ...[
+                        if (index > 0) const SizedBox(height: gap),
+                        if (index + 1 < cells.length)
+                          Row(children: [
+                            Expanded(child: cells[index](dialogContext)),
+                            const SizedBox(width: gap),
+                            Expanded(child: cells[index + 1](dialogContext))
+                          ])
+                        else
+                          cells[index](dialogContext)
+                      ]
+                    ]
+                  )
+                )
+              )
+            )
+          )
+        );
+      })
+    );
+    if (selected != null && context.mounted) await _selectAction(context, selected);
+  }
+
   Widget _actionsMenu(BuildContext context, {required bool showStats, required double controlSize, required double iconSize, required Color iconAccent}) {
     final notices = FirstVisitNotices.instance;
     final connection = AppConnectionController.instance;
@@ -145,58 +204,94 @@ class AppTopBar extends StatelessWidget {
           final achievementsPending = (snapshot.data?.hasPending ?? false) || AchievementService.instance.hasFreeShopOffer;
           final pending = achievementsPending || TopBarSection.values.any(notices.pending);
           final languageCode = AppLocaleScope.of(context).activeLocale.languageCode.toUpperCase();
-          final menuInk = Theme.of(context).colorScheme.onSurface;
-          final menuIconSize = iconSize.clamp(20.0, 32.0).toDouble();
-          Widget asset(String name, {bool enabled = true}) => WebpIcon(name, size: menuIconSize,
-            color: enabled ? menuInk : menuInk.withValues(alpha: 0.38));
-          PopupMenuItem<_TopBarAction> item(_TopBarAction action, String label, Widget icon, {bool hasNotice = false, bool enabled = true, String? dotKey}) =>
-            PopupMenuItem<_TopBarAction>(
-              key: ValueKey(action == _TopBarAction.statistics ? 'game-statistics-button' : 'top-bar-menu-${action.name}'),
-              value: action,
-              enabled: enabled,
-              child: Row(children: [
-                NotificationDot(size: menuIconSize, visible: hasNotice,
-                  dotKey: ValueKey(dotKey ?? '${action.name}-notice-dot'), child: icon),
-                const SizedBox(width: 12),
-                Expanded(child: Text(label))
-              ])
-            );
+          final menuIconSize = iconSize.clamp(22.0, 32.0).toDouble();
+
+          Widget Function(BuildContext) cell(_TopBarAction action, String label, String? asset, {bool hasNotice = false, bool enabled = true, String? dotKey, bool language = false}) =>
+            (dialogContext) {
+              final ink = AppEventPalette.overlayAccent(dialogContext);
+              final radius = BorderRadius.circular(12);
+              final activate = enabled ? () => Navigator.of(dialogContext).pop(action) : null;
+              final color = enabled ? ink : ink.withValues(alpha: 0.4);
+              final icon = NotificationDot(
+                size: menuIconSize, visible: hasNotice,
+                dotKey: ValueKey(dotKey ?? '${action.name}-notice-dot'),
+                child: asset == null ? Icon(Icons.bar_chart, size: menuIconSize, color: color)
+                  : WebpIcon(asset, size: menuIconSize, color: color)
+              );
+              return Semantics(
+                label: label, button: true, enabled: enabled, onTap: activate,
+                child: ExcludeSemantics(
+                  child: Tooltip(
+                    message: label,
+                    child: Material(
+                      color: Colors.transparent,
+                      child: Ink(
+                        decoration: gameGridCardDecoration(dialogContext, radius,
+                          highContrast: AppAccessibility.highContrast(dialogContext)),
+                        child: InkWell(
+                          key: ValueKey(action == _TopBarAction.statistics ? 'game-statistics-button' : 'top-bar-menu-${action.name}'),
+                          borderRadius: radius, onTap: activate,
+                          child: SizedBox(
+                            height: math.max(52.0, menuIconSize + 16),
+                            child: Center(
+                              child: Padding(
+                                padding: const EdgeInsets.symmetric(horizontal: 6),
+                                child: FittedBox(
+                                  fit: BoxFit.scaleDown,
+                                  child: language ? Row(mainAxisSize: MainAxisSize.min, children: [
+                                    icon,
+                                    const SizedBox(width: 5),
+                                    Text(languageCode, style: AppEventPalette.topBarTextStyle(dialogContext, LayoutMetrics.font(dialogContext, 20)))
+                                  ]) : icon
+                                )
+                              )
+                            )
+                          )
+                        )
+                      )
+                    )
+                  )
+                )
+              );
+            };
+
+          final cells = <Widget Function(BuildContext)>[
+            if (showStats)
+              cell(_TopBarAction.statistics, context.l10n.shopText(RewardShop.stats), null),
+            cell(_TopBarAction.achievements, context.l10n.achievementsTitle, 'ui_trophy.webp',
+              hasNotice: achievementsPending, dotKey: 'trophy-pending-dot'),
+            if (connection.hasConnection)
+              cell(_TopBarAction.bugReport, context.l10n.bugReportTitle, 'ui_bug.webp'),
+            if (consent.privacyOptionsRequired)
+              cell(_TopBarAction.privacy, context.l10n.privacyOptionsTooltip, 'ui_privacy_tip_outlined.webp'),
+            cell(_TopBarAction.support, context.l10n.supportProjectTooltip, 'ui_mug_hot.webp',
+              hasNotice: notices.pending(TopBarSection.support)),
+            cell(_TopBarAction.appearance, context.l10n.appearanceTitle, 'ui_palette_outlined.webp',
+              hasNotice: notices.pending(TopBarSection.appearance)),
+            cell(_TopBarAction.volume, context.l10n.volumeTooltip, _volumeIcon(volume.volume)),
+            cell(_TopBarAction.language, '${context.l10n.choose}: $languageCode', 'ui_public.webp',
+              hasNotice: notices.pending(TopBarSection.language), language: true),
+            if (usesWebGameLayout) ...[
+              cell(_TopBarAction.github, 'GitHub', 'ui_github.webp'),
+              cell(_TopBarAction.googlePlay, 'Google Play', 'ui_google_play.webp'),
+              cell(_TopBarAction.appStore, 'App Store', 'ui_app_store.webp', enabled: false)
+            ]
+          ];
+
           return SizedBox.square(
             dimension: controlSize,
-            child: PopupMenuButton<_TopBarAction>(
+            child: Builder(builder: (anchorContext) => IconButton(
               key: const ValueKey('top-bar-menu-button'),
               tooltip: MaterialLocalizations.of(context).showMenuTooltip,
               padding: EdgeInsets.zero,
               iconSize: iconSize,
-              position: PopupMenuPosition.under,
+              constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
               icon: NotificationDot(
                 size: iconSize, visible: pending, dotKey: const ValueKey('top-bar-menu-pending-dot'),
                 child: Icon(Icons.menu, size: iconSize, color: iconAccent)
               ),
-              onSelected: (action) => _selectAction(context, action),
-              itemBuilder: (context) => [
-                if (showStats)
-                  item(_TopBarAction.statistics, context.l10n.shopText(RewardShop.stats), Icon(Icons.bar_chart, size: menuIconSize, color: menuInk)),
-                item(_TopBarAction.achievements, context.l10n.achievementsTitle, asset('ui_trophy.webp'),
-                  hasNotice: achievementsPending, dotKey: 'trophy-pending-dot'),
-                if (connection.hasConnection)
-                  item(_TopBarAction.bugReport, context.l10n.bugReportTitle, asset('ui_bug.webp')),
-                if (consent.privacyOptionsRequired)
-                  item(_TopBarAction.privacy, context.l10n.privacyOptionsTooltip, asset('ui_privacy_tip_outlined.webp')),
-                item(_TopBarAction.support, context.l10n.supportProjectTooltip, asset('ui_mug_hot.webp'),
-                  hasNotice: notices.pending(TopBarSection.support)),
-                item(_TopBarAction.appearance, context.l10n.appearanceTitle, asset('ui_palette_outlined.webp'),
-                  hasNotice: notices.pending(TopBarSection.appearance)),
-                item(_TopBarAction.volume, context.l10n.volumeTooltip, asset(_volumeIcon(volume.volume))),
-                item(_TopBarAction.language, '${context.l10n.choose}: $languageCode', asset('ui_public.webp'),
-                  hasNotice: notices.pending(TopBarSection.language)),
-                if (usesWebGameLayout) ...[
-                  item(_TopBarAction.github, 'GitHub', asset('ui_github.webp')),
-                  item(_TopBarAction.googlePlay, 'Google Play', asset('ui_google_play.webp')),
-                  item(_TopBarAction.appStore, 'App Store', asset('ui_app_store.webp', enabled: false), enabled: false)
-                ]
-              ]
-            )
+              onPressed: () => _openActionsGrid(context, anchorContext, cells)
+            ))
           );
         }
       )
