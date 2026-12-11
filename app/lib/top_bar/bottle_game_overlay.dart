@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/physics.dart';
 
 import '../achievements/achievement_service.dart';
 import '../achievements/game_play_clock.dart';
@@ -11,13 +12,14 @@ import '../common/player/avatar_image.dart';
 import '../common/player/player_name.dart';
 import '../common/screen_components.dart';
 import '../l10n/l10n.dart';
+import 'achievement_top_bar.dart';
 import 'audio/app_audio_controller.dart';
 
 Future<void> showBottleGameOverlay(BuildContext context, {required List<String> players}) {
   if (players.length < 2 || !AchievementService.instance.owns(RewardShop.bottle)) return Future<void>.value();
   AppAudioController.instance.playTick();
   final participants = List<String>.unmodifiable(players);
-  return showGameOverlay(context, pageBuilder: (context, _, __) => _BottleGameOverlay(players: participants));
+  return Navigator.of(context).push(gameScreenRoute((_) => _BottleGameScreen(players: participants), context: context));
 }
 
 class BottleGraphic extends StatelessWidget {
@@ -57,50 +59,116 @@ class _BottlePainter extends CustomPainter {
   bool shouldRepaint(_BottlePainter oldDelegate) => oldDelegate.color != color;
 }
 
-class _BottleGameOverlay extends StatefulWidget {
-  const _BottleGameOverlay({required this.players});
+class _BottleGameScreen extends StatefulWidget {
+  const _BottleGameScreen({required this.players});
   final List<String> players;
 
   @override
-  State<_BottleGameOverlay> createState() => _BottleGameOverlayState();
+  State<_BottleGameScreen> createState() => _BottleGameScreenState();
 }
 
-class _BottleGameOverlayState extends State<_BottleGameOverlay> with SingleTickerProviderStateMixin, GamePlayClock<_BottleGameOverlay> {
-  final _random = math.Random();
+class _BottleGameScreenState extends State<_BottleGameScreen>
+    with SingleTickerProviderStateMixin, GamePlayClock<_BottleGameScreen> {
+  static const _turn = 2 * math.pi;
+  static const _velocityWindow = Duration(milliseconds: 100);
+  static const _releaseTimeout = Duration(milliseconds: 120);
   late final AnimationController _controller;
-  double _angle = 0, _start = 0, _end = 0;
-  int? _target, _selected;
+  final _samples = <(Duration, double)>[];
+  double _angle = 0;
+  double? _lastPointerAngle;
+  int? _pointer;
+  int? _selected;
 
   @override
   void initState() {
     super.initState();
-    _controller = AnimationController(vsync: this, duration: const Duration(milliseconds: 3500))
-      ..addListener(() => setState(() => _angle = _start + (_end - _start) * Curves.easeOutCubic.transform(_controller.value)))
+    _controller = AnimationController.unbounded(vsync: this)
+      ..addListener(() => setState(() => _angle = _controller.value))
       ..addStatusListener((status) {
-        if (status == AnimationStatus.completed) _finish();
+        if (status == AnimationStatus.completed && _pointer == null) _finish();
       });
   }
 
+  int _playerAt(double angle) =>
+      ((angle / _turn * widget.players.length).round() % widget.players.length);
+
   void _finish() {
-    setState(() { _angle = _end; _selected = _target; });
-    AppAudioController.instance.playTick();
+    setState(() {
+      _angle %= _turn;
+      _selected = _playerAt(_angle);
+    });
   }
 
-  void _spin() {
-    if (_controller.isAnimating) return;
-    final turn = 2 * math.pi;
-    final index = _random.nextInt(widget.players.length);
-    final targetAngle = index * turn / widget.players.length;
-    _target = index;
-    _start = _angle % turn;
-    _end = _start + 4 * turn + (targetAngle - _start + turn) % turn;
-    if (AppAccessibility.reduceMotion(context)) {
+  double? _pointerAngle(Offset position, double size) {
+    final vector = position - Offset(size / 2, size / 2);
+    // The direction at the pivot is undefined; crossing it must not fling.
+    if (vector.distance < math.max(12.0, size * 0.045)) return null;
+    return math.atan2(vector.dy, vector.dx);
+  }
+
+  void _record(Duration time) {
+    _samples.add((time, _angle));
+    while (_samples.length > 2 && time - _samples[1].$1 > _velocityWindow) {
+      _samples.removeAt(0);
+    }
+  }
+
+  void _down(PointerDownEvent event, double size) {
+    if (_pointer != null) return;
+    _controller.stop();
+    _pointer = event.pointer;
+    _lastPointerAngle = _pointerAngle(event.localPosition, size);
+    _samples.clear();
+    _record(event.timeStamp);
+    setState(() => _selected = null);
+  }
+
+  void _move(PointerMoveEvent event, double size) {
+    if (_pointer != event.pointer) return;
+    final next = _pointerAngle(event.localPosition, size);
+    final previous = _lastPointerAngle;
+    _lastPointerAngle = next;
+    if (next == null || previous == null) {
+      _samples.clear();
+      _record(event.timeStamp);
+      return;
+    }
+    final delta = (next - previous + math.pi) % _turn - math.pi;
+    setState(() => _angle += delta);
+    _record(event.timeStamp);
+  }
+
+  void _release(PointerUpEvent event) {
+    if (_pointer != event.pointer) return;
+    _pointer = null;
+    _lastPointerAngle = null;
+    var velocity = 0.0;
+    if (_samples.length >= 2 && event.timeStamp - _samples.last.$1 <= _releaseTimeout) {
+      final first = _samples.first;
+      final last = _samples.last;
+      final seconds = (last.$1 - first.$1).inMicroseconds / 1000000.0;
+      if (seconds > 0) velocity = (last.$2 - first.$2) / seconds;
+    }
+    _samples.clear();
+    // Bound accidental extreme velocities, while keeping the sign of the gesture.
+    velocity = velocity.clamp(-35.0, 35.0).toDouble();
+    if (velocity.abs() < 0.08 || AppAccessibility.reduceMotion(context)) {
       _finish();
       return;
     }
-    setState(() => _selected = null);
-    AppAudioController.instance.playTick();
-    _controller.forward(from: 0);
+    _controller.value = _angle;
+    _controller.animateWith(FrictionSimulation(
+      0.20, _angle, velocity,
+      tolerance: const Tolerance(distance: 0.001, velocity: 0.04)
+    ));
+  }
+
+  void _cancel(PointerCancelEvent event) {
+    if (_pointer != event.pointer) return;
+    _pointer = null;
+    _lastPointerAngle = null;
+    _samples.clear();
+    _finish();
   }
 
   @override
@@ -109,56 +177,72 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay> with SingleTicke
     super.dispose();
   }
 
+  Widget _wheel(double size) {
+    final ink = AppEventPalette.headingColor;
+    final accent = AppEventPalette.overlayAccent(context);
+    final count = widget.players.length;
+    final radius = size * 0.41;
+    final marker = math.min(size * 0.14, 2 * math.pi * radius / count * 0.8);
+    final highlighted = _selected ?? _playerAt(_angle);
+    return Listener(
+      key: const ValueKey('bottle-drag-area'),
+      behavior: HitTestBehavior.opaque,
+      onPointerDown: (event) => _down(event, size),
+      onPointerMove: (event) => _move(event, size),
+      onPointerUp: _release,
+      onPointerCancel: _cancel,
+      child: SizedBox.square(dimension: size, child: Stack(alignment: Alignment.center, children: [
+        DecoratedBox(
+          decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: ink.withValues(alpha: 0.3))),
+          child: SizedBox.square(dimension: size * 0.82)
+        ),
+        for (var index = 0; index < count; index++)
+          Positioned(left: size / 2 + math.sin(index * _turn / count) * radius - marker / 2,
+            top: size / 2 - math.cos(index * _turn / count) * radius - marker / 2,
+            child: Container(width: marker, height: marker, padding: EdgeInsets.all(marker * 0.12),
+              decoration: BoxDecoration(shape: BoxShape.circle,
+                color: highlighted == index ? accent.withValues(alpha: 0.32) : null,
+                border: Border.all(color: highlighted == index ? accent : ink.withValues(alpha: 0.25))),
+              child: count <= 12
+                ? avatarImage(AchievementService.instance.imageFor(widget.players[index], index), excludeFromSemantics: true)
+                : FittedBox(child: Text('${index + 1}', style: TextStyle(color: ink))))),
+        Transform.rotate(angle: _angle, child: IgnorePointer(
+          child: SizedBox.square(dimension: size * 0.65,
+            child: Image.asset('assets/icons/bottle_game.webp', fit: BoxFit.contain,
+              errorBuilder: (context, error, stackTrace) => BottleGraphic(size: size * 0.65, color: accent)))
+        ))
+      ]))
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final ink = AppEventPalette.headingColor;
     final accent = AppEventPalette.overlayAccent(context);
-    return Dialog(backgroundColor: Colors.transparent, child: Container(
-      constraints: const BoxConstraints(maxWidth: 420), decoration: gameOverlayDecoration(context),
-      child: SingleChildScrollView(padding: const EdgeInsets.all(16), child: Column(mainAxisSize: MainAxisSize.min, children: [
-        Row(children: [
-          Expanded(child: Text(context.l10n.shopText(RewardShop.bottle), textAlign: TextAlign.center,
-            style: TextStyle(color: ink, fontWeight: FontWeight.w700, fontSize: 20))),
-          IconButton(onPressed: () => Navigator.of(context).pop(), tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
-            icon: Icon(Icons.close, color: ink), constraints: AppAccessibility.tapTarget)
-        ]),
-        const SizedBox(height: 12),
-        LayoutBuilder(builder: (context, constraints) {
-          final size = math.min(300.0, constraints.maxWidth);
-          final count = widget.players.length;
-          final radius = size * 0.39;
-          final marker = math.min(size * 0.16, 2 * math.pi * radius / count * 0.8);
-          return SizedBox.square(dimension: size, child: Stack(alignment: Alignment.center, children: [
-            DecoratedBox(decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: ink.withValues(alpha: 0.3))),
-              child: SizedBox.square(dimension: size * 0.79)),
-            for (var index = 0; index < count; index++)
-              Positioned(left: size / 2 + math.sin(index * 2 * math.pi / count) * radius - marker / 2,
-                top: size / 2 - math.cos(index * 2 * math.pi / count) * radius - marker / 2,
-                child: Container(width: marker, height: marker, padding: EdgeInsets.all(marker * 0.12),
-                  decoration: BoxDecoration(shape: BoxShape.circle, color: _selected == index ? accent.withValues(alpha: 0.32) : null,
-                    border: Border.all(color: _selected == index ? accent : ink.withValues(alpha: 0.25))),
-                  child: count <= 12
-                    ? avatarImage(AchievementService.instance.imageFor(widget.players[index], index), excludeFromSemantics: true)
-                    : FittedBox(child: Text('${index + 1}', style: TextStyle(color: ink))))),
-            Transform.rotate(angle: _angle, child: BottleGraphic(size: size * 0.58, color: accent))
-          ]));
-        }),
-        const SizedBox(height: 12),
-        Wrap(alignment: WrapAlignment.center, spacing: 10, runSpacing: 4, children: [
-          for (var index = 0; index < widget.players.length; index++)
-            PlayerName(widget.players[index], players: widget.players, prefix: widget.players.length > 12 ? '${index + 1}. ' : '',
-              opensAvatarSelector: false, style: TextStyle(color: _selected == index ? accent : ink))
-        ]),
-        if (_selected != null) ...[
-          const SizedBox(height: 12),
-          Semantics(liveRegion: true, child: PlayerName(widget.players[_selected!], players: widget.players,
-            style: TextStyle(color: accent, fontSize: 22, fontWeight: FontWeight.w700)))
-        ],
-        const SizedBox(height: 16),
-        ElevatedButton(key: const ValueKey('bottle-spin'), onPressed: _controller.isAnimating ? null : _spin,
-          style: GameActionButton.actionStyle(context, minimumSize: const Size(120, 48)),
-          child: Text(context.l10n.shopText('spinBottle')))
-      ]))
-    ));
+    return GameScaffold(body: SafeArea(top: false, child: Column(children: [
+      AchievementTopBar(title: context.l10n.shopText(RewardShop.bottle), actions: const []),
+      Expanded(child: Center(child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: 620),
+        child: Padding(padding: const EdgeInsets.all(12), child: Column(children: [
+          Expanded(child: LayoutBuilder(builder: (context, constraints) {
+            final size = math.min(constraints.maxWidth, constraints.maxHeight);
+            return Center(child: _wheel(size));
+          })),
+          SizedBox(height: 52, child: Center(child: _selected == null ? const SizedBox.shrink()
+            : Semantics(liveRegion: true, child: PlayerName(widget.players[_selected!],
+                players: widget.players, opensAvatarSelector: false, maxLines: 1, overflow: TextOverflow.ellipsis,
+                style: TextStyle(color: accent, fontSize: 24, fontWeight: FontWeight.w700))))),
+          ConstrainedBox(
+            constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * 0.20),
+            child: SingleChildScrollView(child: Wrap(alignment: WrapAlignment.center, spacing: 10, runSpacing: 4, children: [
+              for (var index = 0; index < widget.players.length; index++)
+                PlayerName(widget.players[index], players: widget.players, opensAvatarSelector: false,
+                  prefix: widget.players.length > 12 ? '${index + 1}. ' : '',
+                  style: TextStyle(color: _selected == index ? accent : ink))
+            ]))
+          )
+        ]))
+      )))
+    ])));
   }
 }
