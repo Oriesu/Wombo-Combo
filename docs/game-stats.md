@@ -10,14 +10,14 @@ Modern Android uses the existing 22.1.0 SDK. Android Legacy retains its existing
 
 ## Console configuration
 
-The proposed 50 visible stats comprise:
+The proposed 43 visible stats comprise (seven slots remain available):
 
 - 1 overall progress percentage.
 - 16 play-time counters (total and 15 individual modes).
 - 6 prompt counters.
 - 7 game, generation and spin counters, including the bottle and fortune wheel.
 - 12 board cell counters (excluding start/end).
-- 8 Versus counters: total and seven groups (classic, cards, reaction, observation, physical, social, performance). All 29 individual identifiers are still sent.
+- 1 Versus match counter covering all 29 modes. Individual identifiers are still sent, and local per-mode statistics are unchanged. Versus generation and play time remain separate metrics.
 
 Three event types use stable names and properties. Time is summed in seconds; progress is an absolute percentage from 0 to 100. No competitive stats are enabled by default.
 

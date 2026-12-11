@@ -122,9 +122,9 @@ def build_stats(exclude_unlock_only=False):
         for key, (name, art) in mapping.items():
             stats.append(Stat(category + "_" + key, category, key, name, art, "metric", category + ":" + key))
     stats.append(Stat("versus_total", "versus", "total", "versusTextVersus", MODES["versus"][1], "category", "versus"))
-    for group, (_, art) in GROUPS.items():
-        stats.append(Stat("versus_" + group, "versus", group, "versusTextVersus", art, "versusGroup", group))
-    assert len(stats) == 50 and len({stat.id for stat in stats}) == 50
+    # Publish only the total number of Versus matches, not its subgroups.
+    assert len(stats) == 43 and len({stat.id for stat in stats}) == 43
+    assert [stat.id for stat in stats if stat.kind == "versus"] == ["versus_total"]
     if exclude_unlock_only:
         stats = [stat for stat in stats if stat.kind not in {"time", "count"} or stat.key not in {"bottle", "fortuneWheel"}]
     return stats
@@ -208,12 +208,7 @@ class Localizer:
             return title, clip(word("time") + " (s) · " + name, 500)
         if stat.kind == "versus":
             versus = self.name("versusTextVersus")
-            if stat.key == "total":
-                return clip(versus + " · " + word("games"), 50), clip(word("games") + " · " + versus + " · " + word("total"), 500)
-            title = versus + " · " + word(stat.key)
-            members = GROUPS[stat.key][0]
-            names = [self.name("versusText" + key[0].upper() + key[1:]) for key in members]
-            return clip(title, 50), clip(word("games") + " · " + title + ": " + ", ".join(names), 500)
+            return clip(versus + " · " + word("games"), 50), clip(word("games") + " · " + versus + " · " + word("total"), 500)
         name = self.name(stat.label_key)
         if stat.kind == "prompt":
             prefix = word("prompts")

@@ -46,8 +46,8 @@ abstract final class GameStatsReporter {
     'versus',
   };
 
-  /// Group all 29 modes to fit the 50 visible-stat limit. Their individual
-  /// identifiers are still sent unchanged for future configurations.
+  /// Preserve the event schema and all 29 individual identifiers for future
+  /// configurations. Google displays only the total Versus match count.
   static const versusGroups = <String, String>{
     'rockPaper': 'classic', 'oddsEvens': 'classic', 'ticTacToe': 'classic',
     'diceDuel': 'classic',
