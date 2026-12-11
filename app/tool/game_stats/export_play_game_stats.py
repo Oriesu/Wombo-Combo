@@ -7,6 +7,7 @@ import csv
 import json
 import re
 import shutil
+import sys
 import zipfile
 from dataclasses import dataclass
 from pathlib import Path
@@ -159,6 +160,8 @@ class Localizer:
         self.locale = locale
         self.words = LABELS[base]
         self.arb = json.loads((ARB_DIR / f"app_{base}.arb").read_text(encoding="utf-8"))
+        self.fallback = json.loads((ARB_DIR / "app_en.arb").read_text(encoding="utf-8"))
+        self.missing = set()
 
     def word(self, key):
         return self.words[key]
@@ -166,7 +169,13 @@ class Localizer:
     def name(self, key):
         value = self.arb.get(key)
         if not isinstance(value, str) or not value.strip() or "{" in value:
-            raise ValueError(f"Missing plain-text ARB translation: {self.locale} / {key}")
+            if key == "game321Drink":
+                value = re.split(r"[:：]", self.arb.get("achievementTitle_countdown_100", ""), maxsplit=1)[0].strip()
+            if not isinstance(value, str) or not value.strip() or "{" in value:
+                self.missing.add(key)
+                value = self.fallback.get(key)
+            if not isinstance(value, str) or not value.strip() or "{" in value:
+                raise ValueError(f"Missing plain-text ARB translation: {self.locale} / {key}")
         return " ".join(value.split())
 
     def mode_name(self, stat):
@@ -239,10 +248,22 @@ def write_csv(path, header, rows):
 def localized_table(locale, stats):
     localizer = Localizer(locale)
     data = {stat.id: localizer.labels(stat) for stat in stats}
-    # Fail on a collision rather than publishing an ambiguous stat.
-    names = [title for title, _ in data.values()]
-    if len(set(names)) != len(names):
-        raise ValueError(f"Duplicate localized titles in {locale}: {sorted({n for n in names if names.count(n) > 1})}")
+    if localizer.missing:
+        print(f"Review English fallbacks in {locale}: {sorted(localizer.missing)}", file=sys.stderr)
+    # Some existing ARBs translate distinct game modes to identical labels.
+    # Keep both definitions and report the collisions for manual review.
+    used = set()
+    for key, (title, description) in data.items():
+        original = title
+        suffix = 2
+        while title in used:
+            ending = f" ({suffix})"
+            title = clip(original, 50 - len(ending)) + ending
+            suffix += 1
+        if title != original:
+            print(f"Review duplicate title in {locale}: {key} / {original}", file=sys.stderr)
+        used.add(title)
+        data[key] = (title, description)
     return data
 
 
