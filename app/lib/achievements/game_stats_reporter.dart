@@ -2,17 +2,19 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
-import '../common/platform_configuration.dart';
+import '../common/platform_target.dart';
 import '../screens/versus/versus_challenge.dart';
 
 /// Game Stats is independent of rewards, cloud saves and the local dashboard.
 /// Only the already verified Play Games account may receive new activity.
 abstract final class GameStatsReporter {
   static const _channel = MethodChannel('com.javiersanchez.wombo_combo/play_games');
-  static bool get supported => !kIsWeb && usesAndroidTarget && !variantIconsInRoot;
+  static bool get supported => !kIsWeb && platformTarget == 'android';
 
   static String? _owner;
   static int? _lastProgress;
+  static int? _pendingProgress;
+  static bool _progressRunning = false;
   static int _sessionRevision = 0;
   static String? get owner => supported ? _owner : null;
 
@@ -20,6 +22,7 @@ abstract final class GameStatsReporter {
     if (!supported || playerId == _owner) return;
     _owner = playerId;
     _lastProgress = null;
+    _pendingProgress = null;
     _sessionRevision++;
   }
 
@@ -108,19 +111,28 @@ abstract final class GameStatsReporter {
   }
 
   static void progress(int percentage) {
-    final player = owner;
-    if (player == null) return;
-    final current = percentage.clamp(0, 100).toInt();
-    if (current == _lastProgress) return;
-    final revision = _sessionRevision;
-    _lastProgress = current;
-    unawaited(_send(player, [{
-      'eventName': 'progressUpdate', 'currentProgress': current,
-    }]).then((accepted) {
-      if (!accepted && revision == _sessionRevision && _lastProgress == current) {
-        _lastProgress = null;
+    if (owner == null) return;
+    _pendingProgress = percentage.clamp(0, 100).toInt();
+    if (!_progressRunning) unawaited(_drainProgress());
+  }
+
+  static Future<void> _drainProgress() async {
+    _progressRunning = true;
+    try {
+      while (_pendingProgress != null) {
+        final player = owner;
+        final current = _pendingProgress!;
+        _pendingProgress = null;
+        if (player == null || current == _lastProgress) continue;
+        final revision = _sessionRevision;
+        final accepted = await _send(player, [{
+          'eventName': 'progressUpdate', 'currentProgress': current,
+        }]);
+        if (accepted && revision == _sessionRevision) _lastProgress = current;
       }
-    }));
+    } finally {
+      _progressRunning = false;
+    }
   }
 
   static Future<bool> _send(String player, List<Map<String, Object>> events) async {
