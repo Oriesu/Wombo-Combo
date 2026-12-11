@@ -102,8 +102,7 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
     final completed = achievementEntries.where((item) => item.isComplete(rewards.progress)).length;
     final mechanics = RewardShop.mechanics.keys.where(service.owns).length;
     final images = service.ownedImages.length;
-    final total = achievementEntries.length + RewardShop.mechanics.length + RewardShop.images.length;
-    final fraction = (completed + mechanics + images) / total;
+    final fraction = service.gameProgressFraction(rewards.progress);
     return _section(labels[0], [
       Center(child: SizedBox.square(dimension: 104, child: Stack(alignment: Alignment.center, children: [
         SizedBox.expand(child: CircularProgressIndicator(value: fraction, strokeWidth: 9,
