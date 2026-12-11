@@ -58,10 +58,11 @@ internal class PlatformGameStatsReporter(private val activity: Activity) {
     }
 
     private fun event(row: Map<*, *>?): PlayerGameEvent? {
-        return when (row?.get("eventName")) {
+        val fields = row ?: return null
+        return when (fields["eventName"]) {
             "playTime" -> {
-                val mode = row["mode"] as? String ?: return null
-                val seconds = (row["durationSeconds"] as? Number)?.toDouble() ?: return null
+                val mode = fields["mode"] as? String ?: return null
+                val seconds = (fields["durationSeconds"] as? Number)?.toDouble() ?: return null
                 if (!seconds.isFinite() || seconds <= 0.0) return null
                 PlayerGameEvent.Builder("playTime")
                     .addProperty("mode", mode)
@@ -69,9 +70,9 @@ internal class PlatformGameStatsReporter(private val activity: Activity) {
                     .build()
             }
             "gameActivity" -> {
-                val category = row["category"] as? String ?: return null
-                val metric = row["metric"] as? String ?: return null
-                val increment = (row["increment"] as? Number)?.toLong() ?: return null
+                val category = fields["category"] as? String ?: return null
+                val metric = fields["metric"] as? String ?: return null
+                val increment = (fields["increment"] as? Number)?.toLong() ?: return null
                 if (increment <= 0 || category !in setOf("prompt", "count", "cell", "versus")) return null
                 PlayerGameEvent.Builder("gameActivity")
                     .addProperty("category", category)
@@ -80,7 +81,7 @@ internal class PlatformGameStatsReporter(private val activity: Activity) {
                     .build()
             }
             "progressUpdate" -> {
-                val progress = (row["currentProgress"] as? Number)?.toLong() ?: return null
+                val progress = (fields["currentProgress"] as? Number)?.toLong() ?: return null
                 if (progress !in 0L..100L) return null
                 PlayerGameEvent.Builder("progressUpdate")
                     .addProperty("currentProgress", progress)
