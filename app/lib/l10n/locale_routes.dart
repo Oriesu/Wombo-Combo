@@ -253,7 +253,6 @@ const Map<String, String> uiLocaleRoutes = <String, String>{
   'ba': 'ru',
   'be': 'ru',
   'bs': 'hr',
-  'chr': 'en',
   'cv': 'ru',
   'cy': 'en',
   'dsb': 'de',

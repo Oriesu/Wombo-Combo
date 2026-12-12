@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
 import 'package:wombo_combo_test_target/l10n/locale_resolution.dart';
 import 'package:wombo_combo_test_target/l10n/system_locale.dart';
 
@@ -17,5 +18,24 @@ void main() {
     expect(resolvePreferredLocales(requested, supported), const Locale('es'));
     expect(SystemLocaleResolver.resolve(requested, supported), resolvePreferredLocales(requested, supported));
     expect(resolvePreferredLocales(const [Locale('zz')], supported), const Locale('en'));
+  });
+
+  testWidgets('Cherokee and Kalenjin system locales display their translated game rules', (tester) async {
+    final english = AppLocalizations(const Locale('en')).versusText('armWrestleInfo');
+    for (final locale in const [Locale('kln', 'KE'), Locale('kln'), Locale('chr'), Locale('chr', 'US')]) {
+      final active = SystemLocaleResolver.resolve([locale], AppLocalizations.supportedLocales);
+      expect(active.languageCode, locale.languageCode, reason: locale.toLanguageTag());
+      expect(AppLocalizations.delegate.isSupported(active), isTrue, reason: active.toLanguageTag());
+      await tester.pumpWidget(WidgetsApp(
+        color: const Color(0xFF000000),
+        locale: active,
+        supportedLocales: AppLocalizations.supportedLocales,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        builder: (context, _) => Text(AppLocalizations.of(context)!.versusText('armWrestleInfo'))
+      ));
+      await tester.pumpAndSettle();
+      expect(find.text(AppLocalizations(active).versusText('armWrestleInfo')), findsOneWidget);
+      expect(find.text(english), findsNothing, reason: locale.toLanguageTag());
+    }
   });
 }

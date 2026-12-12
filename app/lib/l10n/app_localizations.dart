@@ -12,11 +12,7 @@ const Map<String, String> _languageAliases = <String, String>{
   'no': 'nb'
 };
 
-bool _isAppLanguageSupported(String languageCode) => appLocalizationData.containsKey(languageCode) ||
-    _languageAliases.containsKey(languageCode) ||
-    appLocalizationExtraLocaleTags.any(
-      (tag) => tag == languageCode || tag.startsWith('${languageCode}_')
-    );
+final Set<String> _supportedLanguageCodes = AppLocalizations.supportedLocales.map((locale) => locale.languageCode).toSet();
 
 class AppLocalizations {
   AppLocalizations(this.locale) : localeName = intl.Intl.canonicalizedLocale(_localeTag(locale));
@@ -558,7 +554,7 @@ class _AppMaterialLocalizationsDelegate extends LocalizationsDelegate<MaterialLo
   const _AppMaterialLocalizationsDelegate();
 
   @override
-  bool isSupported(Locale locale) => _isAppLanguageSupported(locale.languageCode);
+  bool isSupported(Locale locale) => _supportedLanguageCodes.contains(locale.languageCode);
 
   @override
   Future<MaterialLocalizations> load(Locale locale) => GlobalMaterialLocalizations.delegate.load(_materialLocaleFor(locale));
@@ -571,7 +567,7 @@ class _AppCupertinoLocalizationsDelegate extends LocalizationsDelegate<Cupertino
   const _AppCupertinoLocalizationsDelegate();
 
   @override
-  bool isSupported(Locale locale) => _isAppLanguageSupported(locale.languageCode);
+  bool isSupported(Locale locale) => _supportedLanguageCodes.contains(locale.languageCode);
 
   @override
   Future<CupertinoLocalizations> load(Locale locale) => GlobalCupertinoLocalizations.delegate.load(_cupertinoLocaleFor(locale));
@@ -584,7 +580,7 @@ class _AppWidgetsLocalizationsDelegate extends LocalizationsDelegate<WidgetsLoca
   const _AppWidgetsLocalizationsDelegate();
 
   @override
-  bool isSupported(Locale locale) => _isAppLanguageSupported(locale.languageCode);
+  bool isSupported(Locale locale) => _supportedLanguageCodes.contains(locale.languageCode);
 
   @override
   Future<WidgetsLocalizations> load(Locale locale) => GlobalWidgetsLocalizations.delegate.load(_widgetsLocaleFor(locale));
@@ -600,7 +596,7 @@ class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> 
   Future<AppLocalizations> load(Locale locale) => SynchronousFuture<AppLocalizations>(AppLocalizations(locale));
 
   @override
-  bool isSupported(Locale locale) => _isAppLanguageSupported(locale.languageCode);
+  bool isSupported(Locale locale) => _supportedLanguageCodes.contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;

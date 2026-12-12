@@ -316,7 +316,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 12),
                                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))
                               ),
-                              child: Text(context.l10n.versusText('close'), textAlign: TextAlign.center)
+                              child: Text(context.l10n.back, textAlign: TextAlign.center)
                             )
                           ),
                           const SizedBox(width: 10),

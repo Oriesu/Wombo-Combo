@@ -5868,7 +5868,92 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "yoNuncaUpper": "Ꮭ ᎢᎸᎯᏳ... ᏱᏆᏛᏁᎸ",
     "rewardShop_buy": "ᏣᏩᎯ",
     "rewardShop_gift": "ᏗᏍᏔᏲᎯ",
-    "rewardShop_playTime": "ᏗᏁᏟᏴᏍᏗ ᎢᏳᎪᏗ"
+    "rewardShop_playTime": "ᏗᏁᏟᏴᏍᏗ ᎢᏳᎪᏗ",
+    "achievementDescription_filthy_rich": "1,000 ᎬᏅᏅᎢ ᎢᏧᎳᎭ ᏣᏤᎵ ᎨᏎᏍᏗ.",
+    "achievementDescription_impostor_role_master": "ᎦᏰᎪᎩ ᏗᏁᎶᏗᏱ ᎾᏍᎩᏉ ᏌᏊ ᏗᏁᎶᏗᏍᎩ ᎠᏎ ᎠᎶᏍᎨᏍᏗ ᏦᎢ ᏧᏓᎴᏅᏓ ᎢᏳᏍᏗ: ᎤᏂᏙᎩ, ᎦᏰᎪᎩ, ᎠᎴ ᎤᏕᎵᏓ ᏗᏁᏟᏴᏍᏗ.",
+    "achievementDescription_minigame_explorer": "ᏧᏍᏗ ᏗᏁᎶᏗ ᏗᏑᏰᏍᏗᏱ ᏂᎦᏓ 13 ᏧᏍᏗ ᏗᏁᎶᏗ ᏔᏁᏓ.",
+    "achievementTitle_filthy_rich": "ᎤᏣᏘ ᎤᏪᎿᎢᏳ",
+    "achievementTitle_impostor_role_master": "ᏂᎦᏓ ᏗᎾᏁᎶᎲᏍᎩ ᎢᏳᏍᏗ ᎠᏏᎾᎭ",
+    "achievementTitle_minigame_explorer": "ᏧᏍᏗ ᏗᏁᎶᏗ ᏧᏲᎲᏍᎩ",
+    "bugReportAdditionalInfoHint": "ᎦᏙ ᏄᎵᏍᏔᏁ? ᎦᏙ ᏅᏓᎦᎵᏍᏔᏂ ᎮᎵᏍᎨ?",
+    "bugReportDiagnosticsNote": "ᎬᏙᏗ ᎤᏩᏌ ᎪᏪᎵᏍᎪ ᎤᏲ ᎧᏃᎮᏗᏱ ᎪᎯ ᎠᏰᏙᎳᏛᎢ ᎤᏤᎵ ᎠᎦᏛᏗᎢ ᎦᏟᏌᏅᎢ. ᏗᎾᏁᎶᎲᏍᎩ ᏚᎾᏙᎥ Ꮭ ᎾᎿ ᏱᏗᎪᏪᎳ.",
+    "bugReportSendFailedCopied": "ᎤᏲ ᎧᏃᎮᏗ Ꮭ ᏰᎵ ᏱᎠᏓᏅᏍᏗ. Ꮎ ᎧᏃᎮᏗ ᏗᏟᎶᏍᏔᏅᎯ ᎾᎿ ᏗᎬᎭᎸᏓ ᏗᏍᏆᏂᎪᏙᏗᏱ.",
+    "horseRaceProgressA11y": "{suit}, ᎾᎿ ᎦᏙᎬ {position}, ᏂᎦᏛ {total}",
+    "impostorTextChooseElimination": "ᎯᏯᏑᏯᎩ Ꮎ ᎠᏥᏄᎪᏩᏍᏗ. ᏨᏒ ᏣᏙᎥ Ꮭ ᏰᎵ ᏣᏑᏰᏍᏗ ᏱᎩ.",
+    "impostorTextDescribeWords": "ᎧᏁᎢᏍᏗ ᏄᏍᏛ ᎯᏃᎲᎳ. ᏞᏍᏗ ᎾᏍᎩ ᎧᏁᎢᏍᏗ ᏥᎯᏁᎩ. ᎭᏕᎶᎰᎯ ᎦᎪ ᎤᏩᎾᏙ ᎤᏤᎸᏍᎰ.",
+    "impostorTextImpostorCard": "ᏂᎯ ᎦᏰᎪᎩ. ᏞᏍᏗ ᎩᎶ ᎤᏙᎴᎰᏒᎩ!",
+    "impostorTextImpostorCounter": "ᎠᏂᏰᎪᎩ (ᎧᏁᎢᏍᏗ ᏄᏂᎲᎾ)",
+    "impostorTextImpostorsWin": "ᎠᏂᏰᎪᎩ ᎠᎴ ᎠᏂᏐ ᎠᏏ ᎠᎾᏁᎶᎲᏍᎩ ᎢᏗᎦᎢ ᎢᏯᏂᏛ, ᎠᎴ ᎠᏂᏰᎪᎩ ᎤᏟ ᎢᏯᏂᏛ.",
+    "impostorTextKeyWordsInfo": "ᎠᏂᏔᎵᎭ ᎤᏂᏙᎩ, ᏌᏊ ᎤᏩᏒ ᎤᎵᏍᎨᏗ ᎧᏃᎮᏛ ᏰᎵ. ᏂᎦᏓ ᏦᎢ ᎤᎵᏍᎨᏗ ᎧᏃᎮᏛ ᎠᎴ ᏩᎦᏲᏢ. ᎧᏁᎢᏍᏗ ᎠᏗᎦᎴᏴ: ᎾᏂᎥ ᏗᎾᏁᎶᎲᏍᎩ ᏌᏊᎭ ᏆᎾᏲᏍᏗ ᎠᏂᎩᏍᎪ.",
+    "impostorTextManualVotingInfo": "ᎢᏨᏒ ᎢᏣᏑᏯᎩ ᏄᏍᏛ ᎢᏣᏓᏑᏰᏍᏗ. ᎬᏙᏗ Ꮭ ᏴᏙᎪᏪᎵ ᎾᏍᎩ ᏕᏥᏑᏰᏒᎢ.",
+    "impostorTextMultipleRoundsInfo": "ᏏᏉ ᎢᏣᏓᏑᏰᏍᎨᏍᏗ ᎬᏂ ᎾᏂᎥ ᎠᏂᏰᎪᎩ ᏕᏥᏩᏛᎲᎭ, ᎠᎴ ᎠᏂᏰᎪᎩ ᎠᎴ ᎠᏂᏐ ᎠᏏ ᎠᎾᏁᎶᎲᏍᎩ ᎢᏗᎦᎢ ᎢᏯᏂᏛ ᏂᎨᏒᎭ.",
+    "impostorTextPassVoter": "ᎠᏂᎩᏍᎩ ᎯᎥᏏ Ꮎ ᎠᏓᏑᏰᏍᎩ. ᎤᏩᏒᏉ ᎤᎪᏩᏛᏗ ᎨᏎᏍᏗ ᎤᏑᏰᏒᎢ.",
+    "impostorTextRoleLimits": "ᎠᏂᏰᎪᎩ: ᏗᎾᏁᎶᎲᏍᎩ ᎠᏰᎵ ᎢᏴ ᏩᎦᏲᏢ. ᎠᏂᏰᎪᎩ ᎠᎴ ᎤᏕᎵᏓ ᏗᏁᏟᏴᏍᏗ ᎢᏧᎳ: ᏗᎾᏁᎶᎲᏍᎩ ᎠᏰᎵ ᎢᏴ ᎠᎴ ᏩᎦᏲᏢ.",
+    "impostorTextUndercoverCounter": "ᎤᏕᎵᏓ ᏗᏁᏟᏴᏍᏗ (ᎤᏠᏱᎨᎢᏍᏗ ᎧᏁᎢᏍᏗ)",
+    "impostorTextUndercoverInfo": "ᎤᏕᎵᏓ ᏗᏁᏟᏴᏍᏗ ᎤᏓᎴ ᎧᏁᎢᏍᏗ ᎠᎪᏩᏘᎭ. Ꮭ ᏳᏅᏔ ᎤᏕᎵᏓ ᏗᏁᏟᏴᏍᏗ ᎨᏒᎢ.",
+    "rewardShop_balance": "ᏣᏤᎵ ᎬᏅᏅᎢ",
+    "rewardShop_billiards": "ᏗᎦᏓᏲᏍᏗ ᏍᏆᏞᏍᏗ",
+    "rewardShop_bowling": "ᎠᎵᏐᏆᎴᏱᏍᏗ ᎠᏓ ᎠᎪᏅᎢ",
+    "rewardShop_can": "ᎪᎸᏍᏔᏅ ᏔᎷᎩᏍᎩ",
+    "rewardShop_controller": "ᏗᏁᎶᏗ ᎨᏘᏴᏍᏗ",
+    "rewardShop_dart": "ᏗᏲᏍᏙᏗ",
+    "rewardShop_disco": "ᎠᏓᎨᏗ ᏍᏆᏞᏍᏗ",
+    "rewardShop_glass": "ᎤᏏᏩ ᎫᎩ ᎠᏟᏍᏙᏗ",
+    "rewardShop_heel": "ᎢᎾ-ᎢᏗᎦᏘ ᎠᎳᏑᎶ",
+    "rewardShop_ice": "ᎤᏁᏍᏓᎳ ᏧᎾᏏᏯ ᏅᎩ",
+    "rewardShop_images": "ᏗᎾᏁᎶᎲᏍᎩ ᏚᏂᏤᎵ ᎠᎢᎧᏂ",
+    "rewardShop_joker": "ᎦᏪᏟᏍᎩ",
+    "rewardShop_linkedPlayers": "ᏗᎾᏁᎶᎲᏍᎩ ᎫᏓᎸᏙᏗ",
+    "rewardShop_manualIcons": "ᏗᎾᏁᎶᎲᏍᎩ ᏚᏂᏤᎵ ᎠᎢᎧᏂ ᏗᏑᏰᏍᏗ",
+    "rewardShop_nextRefresh": "{time} ᎤᎶᏐᏅ ᎢᏤ ᎨᏎᏍᏗ",
+    "rewardShop_soda": "ᎪᎸᏍᏔᏅ ᎫᎫ",
+    "rewardShop_title": "ᏗᏓᎪᎾᏙᏗ ᎠᏓᎾᏅ",
+    "supportOnlineProjects": "ᏰᎵᏉ ᏱᏍᎩᏍᏕᎳ ᏓᎩᎸᏫᏍᏓᏁᎲᎢ ᏂᎪᎯᎸ ᏓᏏᎳᏕᏫᏒ ᎨᏎᏍᏗ!",
+    "versusTextArmWrestleInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎠᎩᏳᏍᎨᏂ ᎤᎵᏂᎩᏓ ᎦᏍᎩᎶᎢ ᎦᎾᎥᏍᎦ. ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎤᏬᏰᏂ ᎠᏍᏓᏯ ᎯᏂᏯ, ᎡᎳᏗ ᏣᏐᏅᏍᏙᏗ ᎭᏁᎸᏓ. ᎢᏳᏃ ᏱᏤᎯᏍᏓᏁᎭ, ᎾᏞᎬᏊ ᎭᎴᏫᏍᏔ.",
+    "versusTextCardMatchInfo":
+      "20 ᏗᏎᏢ ᎢᎪᎯᏓ ᏔᎵ ᏗᏆᎾᏲᏍᏗ ᏘᎧᎾᎦ. ᎢᏳᏃ ᎢᏗᎦᎢ ᏱᎩ ᏧᎬᏩᎶᏗ, ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎠᏏ ᎤᏐᏅᏍᏔᏅᎾ ᏣᏤᎵ ᎠᏐᏅᏍᏙᏗ ᎭᏐᏅᏍᏓ. ᏚᏳᎪᏛ ᎢᎬᏱ ᎭᏐᏅᏍᏔᏅᏃ +1 ᎦᏅᏅᎢ. ᏧᏓᎴᎿᎢ ᎨᏒ ᎭᏐᏅᏍᏔᏅᏃ −1 ᎦᏅᏅᎢ. ᎤᏟ "
+      "ᎢᎦᎢ ᏗᎦᏅᏅᎢ ᏚᎲ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextDanceDuelInfo": "ᏴᏫ ᎠᎾᏑᏰᏍᎪ ᎧᏃᎩᏍᏗ ᎠᎴᏃ ᎧᏃᎩᏍᏗ ᎤᏃᏴᎬ. ᎠᏂᏔᎵ ᏗᎾᏁᎶᎲᏍᎩ ᎾᏍᎩ ᎠᎾᏍᏓᏩᏕᎬ ᎠᎾᎵᏍᎩᏍᎪ 20 ᏗᏎᏢ ᎢᎪᎯᏓ. ᏂᎦᏓ ᏐᎢ ᏴᏫ ᎠᎾᏑᏰᏍᎪ ᎦᎪ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextFashionShowInfo":
+      "ᏗᎾᏁᎶᎲᏍᎩ ᎠᎾᏓᏁᏟᏴᏍᎪᎢ. ᏐᎢ ᏴᏫ ᏗᏂᎦᏔᎲ ᏣᏩᏒ ᎢᏣᏓᏅᏖᎸ ᎤᏟ ᏄᏓᎴᎢ ᎮᏓ ᎠᏄᏬ ᏗᎦᏎᎮᏗᏱ. ᏌᏊᎭ 20 ᏗᏎᏢ ᎠᎴᏃ ᎦᏲᎵᎨ ᎢᎪᎯᏓ. ᏴᏫ ᎠᎾᏓᏑᏰᏍᎪ ᎦᎪ ᎤᏟ ᎣᏍᏓ ᎤᏪᏙᎸᎢ.",
+    "versusTextFlexibilityDuelInfo": "ᎭᎴᎲᎦ. ᏗᎦᏣᏃᏍᏓ ᏂᏕᏨᏁᏍᏗ ᏘᏂᎨᏂ, ᏕᎯᎾᏌᏛ ᏗᏣᏒᏂᏍᏗ ᎭᏁᎸᏓ. ᏗᎧᏂᎨᏂ ᏗᎦᏥᏃᏍᏓ ᏂᏚᏩᏁᎸ ᎤᏟ ᎤᏗᏗᏢ ᎤᏙᏯᏅᎯᏛ ᎠᏓᏠᏍᎪᎢ. ᏞᏍᏗ ᎤᎵᏂᎩᏗᏳ ᏱᏔᏓᏁᏍᏓ.",
+    "versusTextFloorRaceDuelInfo":
+      "ᎠᏂᏔᎵ ᏗᎾᏁᎶᎲᏍᎩ ᎤᏏᏩ ᎠᎴ ᏂᎦᎾᏰᎬᎾ ᎠᏲᏓᏌᎲᎢ ᎠᏂᎾᎠ. ᏘᏅᏍᎨᏂ ᎢᏧᎳᎭ ᏂᏕᏨᏁᏍᏗ, ᏘᏃᎨᏂᏃ ᏣᏰᎸ ᎢᏗᏢᏊ. ᎢᏧᎳᎭ ᎾᎥᏂ ᎠᏍᏓᏅᏅ ᎠᎾᏑᏰᏍᎪ, ᎾᎿ ᎠᎵᏍᏆᏗᏍᏗᏱ. ᎾᎿ ᏫᏣᎷᎯᏍᏗ ᎭᎵᏙᎩᏯ, ᏞᏍᏗ ᏱᎭᎴᏅ. ᎢᏳᏃ"
+      " ᎣᏍᏓ ᏂᏣᏓᏅᏖᎲᎾ ᏱᎩ, ᎭᎴᏫᏍᏔ.",
+    "versusTextHigherLowerInfo":
+      "ᏗᎳᏃᎮᏗ ᎢᏍᏗᎬᏔᏅ ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎭᏓᏁᎵᏴᏍᏓ. ᏐᎢ ᏆᎾᏲᏍᏗ ᎦᎸᎳᏗᏍᎪ ᎡᎳᏗᏍᎪ ᎨᏎᏍᏗ? ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ 5 ᎢᏳᏩᎦᏘ ᎠᏗᎭ ᏄᏍᏛ ᎤᏰᎸᏍᎬ. A ᏆᎾᏲᏍᏗ ᏂᎦᏓ ᎤᏟ ᎦᎸᎳᏗ ᎨᏐᎢ. ᎤᏟ ᎢᎦᎢ ᏚᏳᎪᏛ ᏄᏪᏒ ᎠᏓᏠᏍᎪᎢ"
+      ".",
+    "versusTextHighFiveInfo": "ᏦᏰᏂ ᎭᏙᏯᏅᎯᏓ. ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎤᏬᏰᏂ ᎠᏏ ᎤᎾᏌᎾᎩᏒᎾ ᎤᏟᏍᏓ ᏣᏒᏂᏍᏗ ᎭᏁᎸᏓ. ᏌᏊᎭ ᎢᏳᏩᎦᏘ ᎯᏁᎵᏔᏅᏃ, ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎿᏉ ᎠᏒᏂᏍᏗ ᎠᏁᎵᏗᎭ.",
+    "versusTextJokeDuelInfo": "ᏗᎾᏁᎶᎲᏍᎩ ᎠᎾᏓᏁᏟᏴᏍᎪ ᎤᏬᏥᏗ ᎦᏪᏢᏗ ᎠᏂᏃᎮᏍᎬ. ᏞᏍᏗ ᏱᏣᏰᏣᏍᎦ. ᎢᎬᏱ ᏱᏣᏰᏤ, ᏐᎢ ᎠᏓᏠᏍᎪᎢ. ᎢᏳᏃ ᎩᎶ ᎾᏰᏣᏍᎬᎾ ᏱᎩ, ᏴᏫ ᎤᏟ ᎤᏬᏥᏗ ᎦᏪᏢᏗ ᎠᎾᏑᏰᏍᎪᎢ.",
+    "versusTextObjectFlirtDuelInfo":
+      "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎪᎱᏍᏗ ᎬᏃᏓ ᏂᎨᏒᎾ ᎠᏑᏰᏍᎪ, ᎠᏨᏍᏙᏗ ᎠᎴᏃ ᎠᏍᎷᏗ ᎢᏳᏍᏗ. ᎤᏬᏥᏗ ᎣᏍᏓ ᎠᏓᏃᎮᏗ ᏣᏩᏒ ᎯᎪᏢᎦ. ᎾᏍᎩ ᎪᎱᏍᏗ ᎯᏬᏁᏓ. ᏴᏫ ᎠᎾᏓᏑᏰᏍᎪ ᎦᎪ ᎤᏟ ᎤᏬᏥᏗ ᏄᏛᏁᎸᎢ.",
+    "versusTextOddsEvensInfo":
+      "ᏌᏊ ᏗᏁᎶᎲᏍᎩ ᏧᏓᎴᎿᎢ ᏗᏎᏍᏗ ᎠᏑᏰᏍᎪ, ᏐᎢᏃ ᏧᏠᏱᎭ ᏗᏎᏍᏗ. ᏌᏉ ᎢᎦᎦᏛ ᏌᏊᎭ 0–5 ᏚᏩᏰᏌᏛ ᏓᏓᏎᎮᎰᎢ. ᏂᎦᏓ ᏘᏯᏎᎧ. Ꮎ ᎤᏑᏰᏒ ᏧᏓᎴᎿᎢᏍᎪ ᏧᏠᏱᎭᏍᎪ ᎾᏍᎩᏯ ᏄᎵᏍᏔᏅ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextParanormalStoryDuelInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎤᏤᎵ ᎤᏟ ᎠᏎᎩ ᎧᏃᎮᏗ ᎠᏃᎮᎰᎢ, ᏥᎩᎵ ᎢᏳᏍᏗ ᎠᎴᏃ ᎪᎱᏍᏗ ᎤᏍᏆᏂᎪᏗᏳ ᏄᎵᏍᏔᏅᎢ. ᏴᏫ ᎠᎾᏓᏑᏰᏍᎪ Ꮎ ᎧᏃᎮᏗ ᎤᏟ ᎤᏂᏍᏆᏂᎪᏒ.",
+    "versusTextPerfectTimerInfo":
+      "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎤᏕᎵᏓ ᎠᎴᏫᏍᏙᏗ ᎠᏁᎵᏗᎭ ᏗᏎᏢ ᏗᎦᏎᏍᎩ ᏚᏳᎪᏛ 5.000 ᏗᏎᏢ ᎨᏎᏍᏗᏱ. ᎯᏍᏆᏛᏃ ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᏗᎳᏃᎮᏗ ᎯᎥᏏ. 5.000 ᏗᏎᏢ ᎤᏟ ᎾᎥᏂ ᎤᎴᏫᏍᏔᏅ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextPongField": "ᎦᏙᎩ Pong. ᎦᎸᎳᏗ ᎠᎴᏃ ᎡᎳᏗ ᎠᏚᎯᏂᏓᏍᏗ ᎠᏍᎦᏂᏗᏢ ᎠᎴ ᎠᎦᏘᏏᏗᏢ ᏣᏰᏌᏛ ᎬᏗ ᎯᎲᎾ.",
+    "versusTextPongInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎤᏤᎵ ᎢᏗᏢ ᏗᎳᏃᎮᏗ ᎠᏍᏛᎢ ᎠᏚᎯᏂᏓᏍᏗ ᎠᎧᎲᎠ. ᎢᎬᏱ 3 ᎦᏅᏅᎢ ᎤᏅᏅᎢ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextPrecisionInfo":
+      "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎤᏤᎵ ᎧᏃᎮᏍᎩ ᎦᎶᎯᏍᏗᎭ ᎠᏰᏟ ᎤᏟ ᎾᎥᏂ ᎤᎴᏫᏍᏙᏗ ᎠᏁᎵᏗᎭ. ᏌᏊᎭ 3 ᎢᏳᏩᎦᏘ ᎠᏁᎵᏗᎭ. ᏂᎦᏓ 15 ᏗᏎᏢ. ᏌᏊᎭ ᎢᏳᏩᎦᏘ 100 ᎠᎴᏃ ᎦᏲᎵᎨ ᎬᏅᏅᎢ ᏰᎵ ᎤᎲᏍᏗ. ᏗᎦᏟᏌᏅᏃ ᎤᏟ ᎢᎦᎢ ᏚᎲ ᎠᏓᏠ"
+      "ᏍᎪᎢ.",
+    "versusTextPushUpDuelInfo": "ᎠᏂᏔᎵ ᏗᎾᏁᎶᎲᏍᎩ 20 ᏗᏎᏢ ᎢᎪᎯᏓ ᎥᏰᎸ ᎠᏌᎳᏙᏗ ᎢᎦᏘᎭᎢ ᏫᎾᏂᎬᎢᎦ ᏓᎾᏛᏁᎰᎢ. ᏚᏳᎪᏛ ᎠᏍᏆᏛᎯᏉ ᏘᏯᏎᎧ. ᎤᏟ ᎢᎦᎢ ᏄᏛᏁᎸ ᎠᏓᏠᏍᎪᎢ. ᎢᏳᏃ ᏱᏤᎯᏍᏓᏁᎭ, ᎭᎴᏫᏍᏔ.",
+    "versusTextRockPaperInfo": "ᎦᏎᎯᎲ 3 ᎢᎦᎢ ᏌᏉ ᎢᎦᎦᏛ ᎠᏂᏔᎵ ᎠᎾᏓᏎᎮᎰ ᏅᏯ, ᎪᏪᎵ ᎠᎴᏃ ᏗᎳᏍᏙᏯᏗ. 3 ᎢᏳᏩᎦᏘ ᏗᎾᏁᎶᎲᎢ, ᏔᎵ ᎢᏳᏩᎦᏘ ᎤᏓᏠᏒ ᎾᏍᎩ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextSquatDuelInfo": "ᎠᏂᏔᎵ ᏗᎾᏁᎶᎲᏍᎩ 20 ᏗᏎᏢ ᎢᎪᎯᏓ ᎢᎦᏘᎭᎢ ᏫᎾᏂᎬᎢᎦ ᏓᏂᏥᎷᏍᎪ ᎠᎴ ᏓᎾᎴᏂᏍᎪᎢ. ᏚᏳᎪᏛ ᎠᏍᏆᏛᎯᏉ ᏘᏯᏎᎧ. ᎤᏟ ᎢᎦᎢ ᏄᏛᏁᎸ ᎠᏓᏠᏍᎪᎢ. ᎢᏳᏃ ᏱᏤᎯᏍᏓᏁᎭ, ᎭᎴᏫᏍᏔ.",
+    "versusTextStaringInfo": "ᏌᏊᎭ ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᏗᎦᏙᎵ ᏓᎧᎾ. ᎢᎬᏱ ᎠᎬᏔᎾᏫᏍᎬ ᎠᎴᏃ ᎤᏰᏣᏍᎬ, ᏐᎢ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextTapRaceInfo": "ᎠᏂᏔᎵ ᏗᎾᏁᎶᎲᏍᎩ ᏌᏊᎭ ᎤᏤᎵ ᎠᏐᏅᏍᏙᏗ ᎠᏐᏅᏍᏗᎭ ᏄᏟᏍᏛ ᏰᎵ ᎢᏳᏛᏁᏗ, 10 ᏗᏎᏢ ᎢᎪᎯᏓ. ᎤᏟ ᎢᎦᎢ ᏗᎦᏅᏅᎢ ᏚᎲ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextThumbWarInfo": "ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎤᏬᏰᏂ ᎠᏍᏓᏯ ᎯᏂᏯ. ᎤᏩᏰᏌᏛ ᎡᏆ ᏣᏤᎵ ᎬᏗ ᎡᎳᏗ ᏣᎾᎯᏍᏙᏗ ᎭᏁᎸᏓ 3 ᏗᏎᏢ ᎢᎪᎯᏓ.",
+    "versusTextTicTacToeInfo": "ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎭᏓᏁᎵᏴᏍᏓ. ᎢᎬᏱ 3 ᏧᏤᎵ ᏗᎪᏪᎳᏅᎯ ᏌᏊ ᎤᏓᏅᏅᎢ ᏚᏁᏒ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextTrafficLightInfo": "ᎭᎦᏘ ᎢᏤᎢᏳᏍᏗ ᏂᎦᎵᏍᏗᏱ, ᎿᏉᏃ ᏣᏤᎵ ᎠᏐᏅᏍᏙᏗ ᎭᏐᏅᏍᏓ. ᎠᏏ ᎩᎦᎨ ᎭᏐᏅᏍᏔᏅᏃ, ᎤᏓᎷᎸ ᎭᎴᎾ ᎠᎴ ᏐᎢ ᎠᏓᏠᏍᎪᎢ. ᎢᏤᎢᏳᏍᏗ ᏄᎵᏍᏔᏅ ᎢᎬᏱ ᎤᏐᏅᏍᏔᏅ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextTwerkDuelInfo": "ᎠᏂᏔᎵ ᏗᎾᏁᎶᎲᏍᎩ ᎤᏍᏗ ᎢᎪᎯᏓ ᎠᎾᎵᏍᎩᏍᎪ, ᏗᏂᏆᎵ ᏗᏂᏖᎸᎲᏍᎬ. ᏴᏫ ᎠᎾᏓᏑᏰᏍᎪ ᎦᎪ ᎤᏟ ᏄᏓᎴᎢ ᎤᎵᏍᎩᏒ. ᏱᏣᏚᎵᏉ ᎭᎵᏍᎩ.",
+    "versusTextWantedInfo":
+      "ᏣᏤᎵ ᎢᏗᏢ 35 ᏗᏟᎶᏍᏔᏅ ᏕᎦᎶᎯᏍᏗᎭ. ᎾᎿ 3 ᏗᏟᎶᏍᏔᏅ Ꮎ ᎠᎢᎧᏂ ᏧᏠᏱ ᏘᏩᏔ. ᎢᎬᏱ ᏂᎦᏓ 3 ᏚᏩᏛᎲ ᎠᏓᏠᏍᎪᎢ. 20 ᏗᏎᏢ ᎤᏍᏆᏛᏃ, ᎤᏟ ᎢᎦᎢ ᏗᎦᏅᏅᎢ ᏚᎲ ᎠᏓᏠᏍᎪᎢ. ᎢᏳᏃ ᏧᏠᏱ ᏱᎩ ᏗᎦᏅᏅᎢ, ᎥᏝ ᎩᎶ Ꮿ"
+      "ᏓᏠᏍᎪᎢ.",
+    "rewardShop_reorderPlayers": "ᏗᎾᏁᎶᎲᏍᎩ ᏕᎦᏅᏃᏛᎢ ᎯᏁᏟᏴᎾ",
+    "rewardShop_statistics": "ᏗᏁᎶᏗ ᎢᎦ ᏄᎵᏍᏔᏅᏒ",
+    "rewardShop_bottleGame": "ᎫᎫ ᎯᏗᏆᎸᏕᏯᏍᏓ",
+    "rewardShop_features": "ᎠᎦᏎᏍᏙᏗ",
+    "frikiQuestionPenalty": "ᎢᏳᏃ Ꮭ ᏰᎵ ᏌᏊ ᏯᏅᏓᏓ, ᎠᎴ ᎩᎶ ᎦᏳᎳ ᎤᏪᏒ ᏔᎵᏁ ᏱᎯᏁᎦ, ᏣᏗᏔᏍᏗ ᏂᎦᎥ ᎭᏗᏔ"
   },
   "cs": <String, Object>{
     "achievementDescription_countdown_100": "Objevte 100 výzev k odpočítávání.",
@@ -23877,7 +23962,79 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_gift": "Santa Claus",
     "rewardShop_bowling": "Pinit ab bowling",
     "rewardShop_bottleGame": "Urerietab chupait",
-    "rewardShop_statistics": "Nambaisiekab ureriet"
+    "rewardShop_statistics": "Nambaisiekab ureriet",
+    "achievementDescription_impostor_role_master":
+      "En urerietab Chito ne ma mi ng'alek, boisien chito agenge kityo si ibelisye en boisiosiek somok tugul: chito ne tinye ng'alet, chito ne ma mi"
+      " ng'alek ak chito ne tinye ng'alet ne ma u agenge.",
+    "achievementDescription_minigame_explorer": "Ur ureriosiek che mengechen 13 tugul eng' ole kilewen ureriosiek che mengechen.",
+    "adultWarning": "Tinye app ni ng'alek che bo bik che echen ak ng'alek che bo maiwek. Bo bik che echen kityo.",
+    "bugReportAdditionalInfoHint": "Nee ne kiyaak? Nee ne kiibwaati ile yaakse?",
+    "bugReportDiagnosticsNote": "Tese app inegei en logoiyot ng'alek che bo boisietab skrin ne imi nguni. Ma tese kainaikab bik che uren.",
+    "bugReportSendFailedCopied": "Ma kimuch kiyok logoiyot. Kagimul logoiyot en ole kigonori tuguk che kimul.",
+    "changesSavedAutomatically": "Konori app inegei walutik",
+    "homeWidgetFirstLaunch": "Yat app konyil agenge si konam koboisyo wijeti",
+    "impostorTextDescribeWords": "Oaror ng'alek ago ma omwa ng'alechooto. Ocheng' chito ne yaei gei ko u chito ne ingen.",
+    "impostorTextKeyWordsInfo":
+      "Ma nyolu kosir ng'alet agenge ne nyolu en bik aeng' tugul che tinye boisiet “Chito ne tinye ng'alet”. Mat oiit bik che tinye ng'alet ne ma u "
+      "agenge. Ng'alek che nyolu ma sir somok en ureriet tugul. Kipchei ng'alek, ak nyoru chito tugul karat agenge kityo.",
+    "impostorTextRoleLimits":
+      "Bik che ma mi ng'alek ma nyolu koit kebebertap bik tugul che uren (½). Ye kiyume ichek ak bik che tinye ng'alek che ma u agenge, ma nyolu kos"
+      "ir kebebertap bik tugul che uren (½).",
+    "rewardShop_can": "Kopo nebo soda",
+    "rewardShop_controller": "Kit ne iboisien iur en konsol",
+    "rewardShop_dart": "Kipchabet ne mining' nebo ureriet",
+    "rewardShop_heel": "Kweyot ne toror en let",
+    "rewardShop_ice": "Kebebertab barabu ne u bogisit",
+    "rewardShop_linkedPlayers": "Yomo bik che uren",
+    "tapDiceToRoll": "Sapsap kete\nsi iwir",
+    "thoseWhoDidDrink": "Bik che kiya kiyoto anan che kiyachi kiyoto, koye! 🍻",
+    "versusTextArmWrestleInfo":
+      "Onde kutungwekab eunekwok en meset ne kim, onamgei eunek, ak chito tugul kotem koib eutab chito age ng'wony. Otelel en sainooto ye ogase ng'w"
+      "anindo.",
+    "versusTextCardMatchInfo":
+      "Ogeer karatak aeng' en sekondisiek 20. Ye kergei nambaisiekwak, sapsap kitutiet neng'ung' kotomo kosapsap chito age. Ne tai kosapsap ye kerge"
+      "i nyoru pointit 1. Ye isapsap ak ma kergei, kinemi pointit 1. Ne tinye pointisiek che chang' kosir che bo chito age ko ibelisyei.",
+    "versusTextFlexibilityDuelInfo":
+      "Otonon kochulak kutungoikab kelyekwok, ak otem otwa siokab kelyekwok. Chito ne it ol ne loo kosir chito age amaim kutungoikyik ko ibelisyei. "
+      "Mat obirjigei ochuul borto.",
+    "versusTextFloorRaceDuelInfo":
+      "Oru okwek aeng' en ng'wony ole mami kit ne keri oret anan ne imuch konyalilok. Oyum kelyekwok ak onde eunekwok en komoswekab borto. Olewen la"
+      "init ne negit ne oyan tuwai, ak olabat agoi yon amaong'et. Otelel ye ma ogasegei ko mie.",
+    "versusTextHigherLowerInfo":
+      "Ogonegei simet en urorosiek. Chito tugul kotokyi konyil 5 kole karat ne isibu ko bo baraak anan ng'wony kosir karat ne mi. As ko karat ne bo "
+      "baraak kosir tugul. Ne itokyi ko litit konyil che chang' kosir chito age ko ibelisyei.",
+    "versusTextHighFiveInfo": "Ochuul eunekwok. Tem isapsap eutab chito age kotomo konem eunnyi. Owal boisiosiek ye katar uroret age tugul.",
+    "versusTextJokeDuelInfo":
+      "Omwa ng'alek che ya che mile bik, agenge agenge, amaorori. Ye irori kotomo korori chito age, ibelisyei chito age. Ye ma rori chito en ichek a"
+      "eng', kolewen bik alak ng'alek che kimil bik kosir che alak.",
+    "versusTextObjectFlirtDuelInfo":
+      "Chito tugul kolosu kit ne ma sob, ko u tait anan kit ne kigonochi metit, en ng'alek che bo kabwatet ne lel ak che mile bik. Bik alak kogochi "
+      "kura chito ne kimil bik kosir bik alak.",
+    "versusTextOddsEvensInfo":
+      "Olewen witiri anan shufwa. En sait agenge, chito tugul kobor siok 0 agoi 5 en eunnyi. Otes nambaisiek aeng' ak ogeer ng'o ne ibelisyei.",
+    "versusTextPongField": "Pong en simet ne tonon. Mut paddle ne bo baraak anan ne bo ng'wony eng' komos agenge agoi komos age.",
+    "versusTextPrecisionInfo":
+      "Okwek aeng', chito tugul kotelel kaborunennyi ne wendi eng' ole negit ak kwen en ole imuch. Tinye chito tugul urorosiek 3, ak sait ne bo uror"
+      "osiek tugul ko sekondisiek 15. Imuch inyor agoi pointisiek 100 en uroret age tugul. Ne yum pointisiek che chang' kosir che bo chito age ko ib"
+      "elisyei.",
+    "versusTextPushUpDuelInfo":
+      "Okwek aeng', oya push-up che chang' en ole omuchi en sekondisiek 20, oribe ole omuti borto. Oiit che otar ko mie kityo. Ne tar che chang' kos"
+      "ir chito age ko ibelisyei. Otelel ye ogase ng'wanindo.",
+    "versusTextSquatDuelInfo":
+      "Okwek aeng', oya squat che chang' en ole omuchi en sekondisiek 20, oribe ole omuti borto. Oiit che otar ko mie kityo. Ne tar che chang' kosir"
+      " chito age ko ibelisyei. Otelel ye ogase ng'wanindo.",
+    "versusTextStaringInfo": "Ogeregei en konyek. Ye iker konyekuk en sait ne nwach anan irori kotomo koya chito age ko u noto, ibelisyei chito age.",
+    "versusTextTrafficLightInfo":
+      "Kany koik lait nyalil, yeityo isapsap kitutiet neng'ung'. Ne sapsap ko ta pirir ko nam en sait ne ma nyolu, ak ibelisyei chito age. Ne tai ko"
+      "sapsap ye nyalil ko ibelisyei.",
+    "versusTextTwerkDuelInfo":
+      "Omarar twerk okwek aeng' en sait ne nwach. Bik alak kogochi kura chito ne kimarar en oret ne lel kosir ne bo age. Ur ye imache kityo.",
+    "versusTextWantedInfo":
+      "Cheng' itondosiek 3 che kergei ak itondo ne kiboru, en itondosiek 35 che bendi en komosing'ung'. Ne tai konyor tugul 3 ko ibelisyei. Ye katar"
+      " sekondisiek 20, ne tinye pointisiek che chang' kosir che bo chito age ko ibelisyei. Ye kergei pointisiek, ko u agenge.",
+    "rewardShop_reorderPlayers": "Wal ng'o ne tayi ak ng'o ne isibu en bik che uren",
+    "rewardShop_features": "Tuguk che imuch iya",
+    "frikiQuestionPenalty": "Chito ne ma imuch kobwat ki agenge anan ne getyi ne kigimwa, koye kotar ne mi en kikombennyi."
   },
   "km": <String, Object>{
     "achievementDescription_countdown_100": "ស្វែងយល់ពីការរាប់ថយក្រោយចំនួន 100 ។",
@@ -50653,7 +50810,20 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_generic_versus_played": "VS ᏌᏊ ᎢᏳ ᎯᏁᏟᏴ.",
     "achievementTitle_impostor_all": "ᎦᏰᎪᎩ: ᎠᏂᎩᏍᏗ",
     "achievementTitle_generic_versus_played": "VS: ᎢᎬᏱᎢ ᎤᏙᏢᏒ",
-    "versusTextDiceDuel": "ᏗᎦᎵᏍᏓᏴᏗ ᎤᏙᏢᏒ"
+    "versusTextDiceDuel": "ᏗᎦᎵᏍᏓᏴᏗ ᎤᏙᏢᏒ",
+    "achievementDescription_christmas_list_switch": "ᏓᏂᏍᏓᏲᎯᎲᎢ ᏗᏍᏔᏲᎯ ᏚᏤᎵ ᏔᎵ ᏕᎦᏅᏅᏛ, «ᏗᏂᏲᏟ ᎣᏍᏓ» ᎠᎴ «ᏗᏂᏲᏟ ᎤᏲ». ᏌᏊ ᏗᏁᎶᏗᏍᎩ ᎤᏙᎥ ᏌᏊ ᏕᎦᏅᏅᏛ ᏂᏓᏳᏓᎴᏅ ᏐᎢ ᎢᏗᏢ ᎯᎲᎾ.",
+    "achievementDescription_easter_eggs": "ᏥᏌ ᏚᎴᎯᏌᏅ ᎾᎯᏳ ᏂᎦᏓ ᎦᎵᏉᎩ ᎤᏕᎵᏛ ᏧᏪᏥ ᏘᏩᏔ.",
+    "achievementDescription_halloween_jokers": "ᏔᎵ ᏗᏆᎾᏲᏍᏗ ᎤᎾᏓᏡᎬ ᎢᏧᎳ ᎾᏍᎩ ᏂᎦᏓ ᏅᎩ ᏓᎾᎵᎬᏚᎸᏍᎬ ᎦᏪᏟᏍᎩ ᏗᏆᎾᏲᏍᏗ ᎬᏂᎨᏒ ᏅᎦ.",
+    "achievementDescription_impostor_100": "ᎦᏰᎪᎩ ᏗᏁᎶᏗᏱ 100 ᏧᏓᎴᏅᏓ ᎧᏁᎢᏍᏗ ᏘᏩᏔ, ᎤᏂᏙᎩ ᏚᏂᏤᎵ.",
+    "achievementDescription_impostor_all": "ᎦᏰᎪᎩ ᏗᏁᎶᏗᏱ ᏂᎦᏓ ᎧᏁᎢᏍᏗ ᏘᏩᏔ, ᎤᏂᏙᎩ ᏚᏂᏤᎵ.",
+    "achievementEasterEgg": "ᏥᏌ ᏚᎴᎯᏌᏅ ᎤᏕᎵᏛ ᎤᏪᏥ",
+    "achievementTitle_christmas_list_switch": "ᏓᏂᏍᏓᏲᎯᎲᎢ: ᎤᏲ ᎠᎴ ᎣᏍᏓ?",
+    "achievementTitle_easter_eggs": "ᏥᏌ ᏚᎴᎯᏌᏅ: ᏧᏪᏥ ᏧᏲᎲᏍᎩ",
+    "achievementTitle_generic_impostor_played": "ᎦᏰᎪᎩ: ᎠᏥᎳᏫᏎᎸ",
+    "achievementTitle_halloween_jokers": "ᎡᎶᎯ ᎠᎵᏍᏆᏛᎭ ᏅᎩ ᎦᏪᏟᏍᎩ ᏗᏆᎾᏲᏍᏗ",
+    "achievementTitle_impostor_100": "ᎦᏰᎪᎩ: ᎤᎶᎾᏍᏙᏗ ᎠᏏᎾᎭ",
+    "versusTextBlackjackInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᏔᎵ ᏗᏆᎾᏲᏍᏗ ᏚᎭ. ᏏᏊ ᏆᎾᏲᏍᏗ ᎯᎩ ᎠᎴᏃ ᎭᎴᏫᏍᏔ. ᏗᏆᎾᏲᏍᏗ ᏗᎦᏟᏌᏅ ᎠᏎ 21 ᎠᎴᏃ ᎦᏲᎵᎨ ᎨᏎᏍᏗ. ᎾᎿ ᎤᏟ ᎢᎦᎢ ᏚᎲ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextDiceDuelInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᏌᏊ ᎪᎳ ᏗᏆᎾᏲᏍᏙᏗ ᎠᏌᏆᎴᎰᎢ. ᎤᏟ ᎢᎦᎢ ᎤᏅᏅᎢ ᎠᏓᏠᏍᎪᎢ. ᎢᏳᏃ ᏧᏠᏱ ᏱᎩ ᏗᏎᏍᏗ, ᎥᏝ ᎩᎶ ᏯᏓᏠᏍᎪᎢ."
   },
   "cs": <String, String>{
     "achievementDescription_christmas_list_switch": "O Vánocích přesuň hráče mezi seznamy hodných a zlobivých dětí.",
@@ -51672,7 +51842,25 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementDescription_generic_versus_played": "Ureren VS agenge.",
     "achievementEasterEgg": "Mayayat ab Pasaka ne ki uny",
     "achievementTitle_generic_versus_played": "VS: Boryet netai",
-    "achievementTitle_impostor_all": "Chito ne ma mi ng'alek: Ne bo ng'alek tugul"
+    "achievementTitle_impostor_all": "Chito ne ma mi ng'alek: Ne bo ng'alek tugul",
+    "achievementDescription_christmas_list_switch":
+      "En Krismasi, mut kainetab chito agenge eng' orodha agenge nebo Santa Claus agoi age, en orodha ne bo lakok che mie ak ne bo lakok che ya.",
+    "achievementDescription_easter_eggs": "En Pasaka, nyor mayainik 7 tugul che kiuny.",
+    "achievementDescription_halloween_jokers":
+      "Ng'any karatak angwan tugul che bo Joker en Halloween. Cheng' eng' ol aeng' tugul ole kiyumei karatak.",
+    "achievementDescription_impostor_100": "En urerietab Chito ne ma mi ng'alek, nyor ng'alek 100 che ter che bo boisiet “Chito ne tinye ng'alet”.",
+    "achievementDescription_impostor_all": "En urerietab Chito ne ma mi ng'alek, nyor ng'alek tugul che bo boisiet “Chito ne tinye ng'alet”.",
+    "achievementTitle_christmas_list_switch": "Krismasi: Lakok che ya anan che mie?",
+    "achievementTitle_easter_eggs": "Pasaka: Chito ne cheng' mayainik",
+    "achievementTitle_generic_impostor_played": "Chito ne ma mi ng'alek: Tos inye?",
+    "achievementTitle_halloween_jokers": "Joker angwan che bo letab ng'wony",
+    "achievementTitle_impostor_100": "Chito ne ma mi ng'alek: Chito ne ngen lembech",
+    "versusTextBlackjackInfo":
+      "Nyoru chito tugul karatak 2. Nyor karatak alak anan itar. Ne tinye pointisiek che chang' kosir che alak eng' che ma sir 21 ko ibelisyei.",
+    "versusTextDiceDuel": "Urerietab kete",
+    "versusTextDiceDuelInfo":
+      "Wir chito tugul kete agenge. Ne nyoru nambait ne wo kosir ne bo chito age ko ibelisyei. Ye kergei nambaisiek, ko u agenge.",
+    "versusTextDiceRoll": "Wir kete"
   },
   "km": <String, String>{
     "achievementDescription_christmas_list_switch": "ផ្លាស់ប្ដូរអ្នកលេងរវាងបញ្ជីក្មេងល្អ និងក្មេងរពឹសរបស់សាន់តាក្នុងបុណ្យណូអែល។",
