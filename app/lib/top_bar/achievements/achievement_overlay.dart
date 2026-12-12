@@ -97,6 +97,7 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
   int _artworkRevision = -1;
   bool _nativeUnavailable = false;
   bool _openingNative = false;
+  bool _refreshing = false;
 
   @override
   void initState() {
@@ -158,6 +159,29 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
     }
   }
 
+  Future<void> _refreshProgress() async {
+    if (_refreshing) return;
+    AppAudioController.instance.playTick();
+    setState(() {
+      _refreshing = true;
+      _artwork.retryFailed();
+    });
+    try {
+      final success = await AchievementService.instance.refreshRemoteAchievements();
+      if (!mounted) return;
+      AchievementService.instance.refreshRewards();
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+        content: Row(children: [
+          Icon(success ? Icons.check_circle_outline : Icons.error_outline),
+          const SizedBox(width: 8),
+          Expanded(child: Text(success ? context.l10n.achievementsRefreshProgress : context.l10n.achievementsLoadError))
+        ])
+      ));
+    } finally {
+      if (mounted) setState(() => _refreshing = false);
+    }
+  }
+
   Future<void> _authenticatePlatform() async {
     if (_openingNative) return;
     AppAudioController.instance.playTick();
@@ -204,13 +228,10 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
                     ),
                   IconButton(
                     tooltip: context.l10n.achievementsRefreshProgress,
-                    onPressed: () {
-                      AppAudioController.instance.playTick();
-                      setState(_artwork.retryFailed);
-                      AchievementService.instance.refreshRewards();
-                      AchievementService.instance.recoverOnReconnect();
-                    },
-                    icon: Icon(Icons.refresh, size: iconSize, color: headerColor),
+                    onPressed: _refreshing ? null : _refreshProgress,
+                    icon: _refreshing
+                      ? SizedBox(width: iconSize, height: iconSize, child: CircularProgressIndicator(strokeWidth: 2, color: headerColor))
+                      : Icon(Icons.refresh, size: iconSize, color: headerColor),
                     padding: EdgeInsets.zero,
                     constraints: BoxConstraints.tightFor(width: headerActionSize, height: headerActionSize)
                   ),

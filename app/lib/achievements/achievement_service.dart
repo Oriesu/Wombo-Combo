@@ -30,6 +30,7 @@ class AchievementService extends ChangeNotifier {
   final _remoteQueue = AchievementRemoteQueue();
   String? _artworkOwner;
   bool _sessionReady = false;
+  bool _lastAchievementRefreshSucceeded = false;
   int _artworkRevision = 0;
   bool _syncAgain = false;
   String? get artworkOwner => _artworkOwner;
@@ -460,6 +461,23 @@ class AchievementService extends ChangeNotifier {
     });
   }
 
+  /// Wait for a current attempt, then request a new owner-verified read.
+  Future<bool> refreshRemoteAchievements() async {
+    if (!AchievementBackend.startsRemoteSync) {
+      refreshRewards();
+      return true;
+    }
+    try {
+      final current = _syncInFlight;
+      if (current != null) await current;
+      await syncAll();
+      return _lastAchievementRefreshSucceeded;
+    } catch (error) {
+      debugPrint('[WCProgress] manual refresh failed: ${error.runtimeType}');
+      return false;
+    }
+  }
+
   Future<String?> _session({bool interactive = false, bool initial = false}) async {
     await _ensureInitialized();
     final session = await AchievementBackend.session(interactive: interactive, initial: initial);
@@ -467,6 +485,7 @@ class AchievementService extends ChangeNotifier {
     if (session == null) return null;
     final owner = session.playerId;
     if (owner == null || !_cloudStore.acceptsOwner(owner)) {
+      if (owner != null) debugPrint('[WCProgress] local progress belongs to another account');
       _remoteProgress.apply(const RemoteAchievementSnapshot(playerId: null));
       _artworkOwner = null;
       refreshRewards();
@@ -482,17 +501,16 @@ class AchievementService extends ChangeNotifier {
   }
 
   Future<void> _runSync() async {
+    _lastAchievementRefreshSucceeded = false;
     final initial = _initialSessionCheck;
     _initialSessionCheck = false;
     final owner = await _session(initial: initial);
-    if (owner == null) return;
-    ({String name, String data, String? previous})? save;
-    try {
-      save = await _restoreCloud(owner);
-    } catch (error) {
-      debugPrint('[WCProgress] cloud restore failed: $error');
+    if (owner == null) {
+      _scheduleRetry();
+      return;
     }
-    final remote = await AchievementBackend.loadRemoteProgress();
+    // Publish achievements before Saved Games reconciliation.
+    final remote = await AchievementBackend.loadRemoteProgress(owner: owner);
     if (remote != null && remote.playerId != owner) {
       _sessionReady = false;
       _artworkOwner = null;
@@ -517,10 +535,22 @@ class AchievementService extends ChangeNotifier {
     } else {
       _sessionReady = false;
     }
+    _lastAchievementRefreshSucceeded = remote?.progress != null && remote?.stale == false;
     refreshRewards();
-    var retry = false;
+
+    ({String name, String data, String? previous})? save;
+    try {
+      save = await _restoreCloud(owner);
+    } catch (error) {
+      debugPrint('[WCProgress] cloud restore failed: ${error.runtimeType}');
+    }
+    // Cloud restoration may have added local achievements since the first read.
+    final merged = _mutationQueue.then((_) async => _wallet(await _collectLocalProgress()).progress);
+    _mutationQueue = merged.then<void>((_) {}, onError: (Object _) {});
+    final mergedLocal = await merged;
+    var retry = save == null;
     if (remote != null && remote.progress != null && !remote.stale) {
-      if (!await AchievementBackend.sync(pendingAchievementUpdate(progress, remote.progress!), owner: owner)) {
+      if (!await AchievementBackend.sync(pendingAchievementUpdate(mergedLocal, remote.progress!), owner: owner)) {
         _achievementDirty = true;
         retry = true;
       }
@@ -536,15 +566,19 @@ class AchievementService extends ChangeNotifier {
       }
     }
     if (retry) {
-      _retryTimer ??= Timer(Duration(seconds: _retrySeconds), () {
-        _retryTimer = null;
-        if (_syncInFlight != null) _syncAgain = true;
-        recoverOnReconnect();
-      });
-      _retrySeconds = (_retrySeconds * 2).clamp(30, 300).toInt();
+      _scheduleRetry();
     } else {
       _retrySeconds = 30;
     }
+  }
+
+  void _scheduleRetry() {
+    _retryTimer ??= Timer(Duration(seconds: _retrySeconds), () {
+      _retryTimer = null;
+      if (_syncInFlight != null) _syncAgain = true;
+      recoverOnReconnect();
+    });
+    _retrySeconds = (_retrySeconds * 2).clamp(30, 300).toInt();
   }
 
   void _scheduleCloudSave() {
@@ -560,7 +594,7 @@ class AchievementService extends ChangeNotifier {
   }
 
   Future<({String name, String data, String? previous})?> _restoreCloud(String owner) async {
-    final snapshot = await AchievementBackend.loadCloudSaves();
+    final snapshot = await AchievementBackend.loadCloudSaves(owner: owner);
     if (snapshot == null || snapshot.owner != owner || !_cloudStore.acceptsOwner(owner)) return null;
     var incoming = CloudProgress();
     for (final file in snapshot.files) {
@@ -644,10 +678,12 @@ class AchievementService extends ChangeNotifier {
 
   Future<bool> tryOpenGooglePlayAchievements() async {
     if (!AchievementBackend.startsRemoteSync) return false;
-    final opened = await _remoteQueue.run(() async {
-      final owner = await _session();
-      return owner != null && await AchievementBackend.showAchievements(owner: owner);
-    });
+    final opened = AchievementBackend.independentNativePanel
+      ? await AchievementBackend.showAchievements()
+      : await _remoteQueue.run(() async {
+          final owner = await _session();
+          return owner != null && await AchievementBackend.showAchievements(owner: owner);
+        });
     if (opened) recoverOnReconnect();
     return opened;
   }

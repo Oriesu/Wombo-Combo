@@ -13,11 +13,17 @@ import com.google.android.gms.common.images.ImageManager
 import java.io.ByteArrayOutputStream
 import java.io.File
 import com.google.android.gms.games.PlayGames
+import com.google.android.gms.games.PlayersClient
+import com.google.android.gms.games.AchievementsClient
 import com.google.android.gms.games.achievement.Achievement
 import com.google.android.gms.tasks.Task
 import com.google.android.gms.tasks.Tasks
 import io.flutter.plugin.common.BinaryMessenger
 import io.flutter.plugin.common.MethodChannel
+
+// Do not log exception messages: they may contain account names or identifiers.
+internal fun playGamesFailure(error: Exception?): String =
+    "status=${(error as? ApiException)?.statusCode} type=${error?.javaClass?.simpleName ?: "none"}"
 
 class PlayGamesBridge(
     private val activity: Activity,
@@ -28,13 +34,15 @@ class PlayGamesBridge(
         PlayGamesConfiguration.CHANNEL,
     )
 
-    private val cloud = CloudProgressBridge(activity)
-    private val artwork = AchievementArtworkBridge(activity)
+    private val signInClient by lazy { PlayGames.getGamesSignInClient(activity) }
+    private val playersClient by lazy { PlayGames.getPlayersClient(activity) }
+    private val achievementsClient by lazy { PlayGames.getAchievementsClient(activity) }
+    private val snapshotsClient by lazy { PlayGames.getSnapshotsClient(activity) }
+    private val cloud by lazy { CloudProgressBridge(playersClient, snapshotsClient) }
+    private val artwork by lazy { AchievementArtworkBridge(activity, playersClient, achievementsClient) }
     private val sessionWaiters = mutableListOf<MethodChannel.Result>()
     private var sessionInteractive = false
     private var sessionInitial = false
-    private val signInClient = PlayGames.getGamesSignInClient(activity)
-    private val playersClient = PlayGames.getPlayersClient(activity)
     // Excluded from Android Auto Backup: a fresh installation starts a new policy.
     private val initialSignInMarker = File(activity.noBackupFilesDir, "wc-play-games-sign-in-v1")
     private var initialSignInHandled = initialSignInMarker.exists()
@@ -75,15 +83,15 @@ class PlayGamesBridge(
 
                 "syncAchievements" -> syncAchievements(call.arguments, result)
 
-                "loadAchievements" -> loadAchievements(result)
+                "loadAchievements" -> loadAchievements(call.argument<String>("playerId"), result)
 
                 "loadAchievementImage" -> artwork.load(call.arguments, result)
 
-                "loadCloudSaves" -> cloud.load(result)
+                "loadCloudSaves" -> cloud.load(call.argument<String>("playerId"), result)
 
                 "saveCloudProgress" -> cloud.save(call.arguments, result)
 
-                "showAchievements" -> showAchievements(call.argument<String>("playerId"), result)
+                "showAchievements" -> showAchievements(result)
 
                 else -> result.notImplemented()
             }
@@ -108,9 +116,9 @@ class PlayGamesBridge(
             sessionWaiters.clear()
             sessionInteractive = false
             sessionInitial = false
-            if (error != null) Log.w("WCProgress", "session failed status=${(error as? ApiException)?.statusCode}")
+            if (error != null) Log.w("WCProgress", "session failed ${playGamesFailure(error)}")
             for (waiter in waiters) {
-                if (error != null) waiter.error("session_failed", (error as? ApiException)?.statusCode?.toString(), null)
+                if (error != null) waiter.error("session_failed", playGamesFailure(error), null)
                 else waiter.success(value)
             }
         }
@@ -120,8 +128,10 @@ class PlayGamesBridge(
                 if (owner != null) {
                     Log.i("WCProgress", "session verified")
                     finish(mapOf("authenticated" to true, "playerId" to owner))
-                } else if (attempt < 6) {
-                    Handler(Looper.getMainLooper()).postDelayed({ identify(attempt + 1) }, 1000)
+                } else if ((sessionInitial || sessionInteractive) && attempt < 2) {
+                    val delay = if (attempt == 0) 2000L else 4000L
+                    Log.w("WCProgress", "player identity pending ${playGamesFailure(player.exception)}")
+                    Handler(Looper.getMainLooper()).postDelayed({ identify(attempt + 1) }, delay)
                 } else {
                     finish(null, player.exception ?: IllegalStateException("Player unavailable"))
                 }
@@ -178,9 +188,9 @@ class PlayGamesBridge(
             result.success(mapOf("authenticated" to false))
             return
         }
-        PlayGames.getPlayersClient(activity).currentPlayerId.addOnCompleteListener { player ->
+        playersClient.currentPlayerId.addOnCompleteListener { player ->
             if (!player.isSuccessful || player.result != owner) {
-                result.error("achievement_player_failed", (player.exception as? ApiException)?.statusCode?.toString(), null)
+                result.error("achievement_player_failed", playGamesFailure(player.exception), null)
             } else {
                 reportAchievements(unlockKeys, stepValues, result)
             }
@@ -192,7 +202,7 @@ class PlayGamesBridge(
         stepValues: Map<String, Int>,
         result: MethodChannel.Result
     ) {
-        val achievements = PlayGames.getAchievementsClient(activity)
+        val achievements = achievementsClient
         val missing = linkedSetOf<String>()
         val pending = mutableListOf<Pair<String, Task<*>>>()
 
@@ -217,7 +227,7 @@ class PlayGamesBridge(
 
         Tasks.whenAllComplete(pending.map { it.second }).addOnCompleteListener {
             for ((_, task) in pending.filter { !it.second.isSuccessful }) {
-                Log.w("WCProgress", "achievement write failed status=${(task.exception as? ApiException)?.statusCode}")
+                Log.w("WCProgress", "achievement write failed ${playGamesFailure(task.exception)}")
             }
             result.success(
                 mapOf(
@@ -230,87 +240,76 @@ class PlayGamesBridge(
         }
     }
 
-    private fun loadAchievements(result: MethodChannel.Result) {
-        val players = PlayGames.getPlayersClient(activity)
-            players.currentPlayerId.addOnCompleteListener player@{ playerTask ->
-                if (!playerTask.isSuccessful || playerTask.result.isNullOrBlank()) {
-                    Log.w("WCProgress", "achievement read identity failed status=${(playerTask.exception as? ApiException)?.statusCode}")
-                    result.error("achievement_player_failed", (playerTask.exception as? ApiException)?.statusCode?.toString(), null)
-                    return@player
-                }
-                val playerId = playerTask.result
-                val achievements = PlayGames.getAchievementsClient(activity)
-                val keys = PlayGamesConfiguration.achievementKeysById(activity)
-
-                fun load(forceReload: Boolean) {
-                    achievements.load(forceReload).addOnCompleteListener loaded@{ task ->
-                        val buffer = if (task.isSuccessful) task.result?.get() else null
-                        if (buffer == null && forceReload) {
-                            Log.w("WCProgress", "achievement refresh failed status=${(task.exception as? ApiException)?.statusCode}")
-                            load(false)
-                            return@loaded
-                        }
-                        val unlock = linkedSetOf<String>()
-                        val steps = linkedMapOf<String, Int>()
-                        if (buffer != null) {
-                            try {
-                                for (achievement in buffer) {
-                                    val key = keys[achievement.achievementId] ?: continue
-                                    if (achievement.state == Achievement.STATE_UNLOCKED) unlock.add(key)
-                                    if (achievement.type == Achievement.TYPE_INCREMENTAL) {
-                                        steps[key] = achievement.currentSteps.coerceAtLeast(0)
-                                    }
-                                }
-                            } finally {
-                                buffer.release()
-                            }
-                        }
-                        players.currentPlayerId.addOnCompleteListener { verified ->
-                            if (!verified.isSuccessful) {
-                                result.error("achievement_player_failed", (verified.exception as? ApiException)?.statusCode?.toString(), null)
-                            } else if (verified.result != playerId) {
-                                result.error("achievement_player_changed", null, null)
-                            } else if (buffer == null) {
-                                Log.w("WCProgress", "achievement read unavailable status=${(task.exception as? ApiException)?.statusCode}")
-                                result.success(mapOf("authenticated" to true, "playerId" to playerId))
-                            } else {
-                                Log.i("WCProgress", "achievements loaded unlocked=${unlock.size} incremental=${steps.size}")
-                                Log.i("WCProgress", "achievement snapshot stale=${!forceReload || task.result?.isStale == true}")
-                                result.success(mapOf(
-                                    "authenticated" to true,
-                                    "playerId" to playerId,
-                                    "unlock" to unlock.toList(),
-                                    "steps" to steps,
-                                    "stale" to (!forceReload || task.result?.isStale == true)
-                                ))
-                            }
-                        }
-                    }
-                }
-                load(true)
-            }
-    }
-
-    private fun showAchievements(owner: String?, result: MethodChannel.Result) {
-        if (owner == null) {
-            result.success(false)
+    private fun loadAchievements(owner: String?, result: MethodChannel.Result) {
+        if (owner.isNullOrBlank()) {
+            result.error("achievement_player_failed", "Missing verified session", null)
             return
         }
-        PlayGames.getPlayersClient(activity).currentPlayerId.addOnCompleteListener { player ->
-            if (!player.isSuccessful || player.result != owner) {
-                result.error("achievement_player_failed", (player.exception as? ApiException)?.statusCode?.toString(), null)
-                return@addOnCompleteListener
+        // The caller has verified the session. Verify the owner again before
+        // returning data, without another pre-read identity request.
+        achievementsClient.load(true).addOnCompleteListener loaded@{ task ->
+            val buffer = if (task.isSuccessful) task.result?.get() else null
+            if (buffer == null) {
+                Log.w("WCProgress", "achievement read failed ${playGamesFailure(task.exception)}")
+                result.error("achievement_read_failed", playGamesFailure(task.exception), null)
+                return@loaded
             }
-            PlayGames.getAchievementsClient(activity).achievementsIntent
-                .addOnSuccessListener { intent ->
+            val unlock = linkedSetOf<String>()
+            val steps = linkedMapOf<String, Int>()
+            val keys = PlayGamesConfiguration.achievementKeysById(activity)
+            val stale = task.result?.isStale == true
+            try {
+                for (achievement in buffer) {
+                    val key = keys[achievement.achievementId] ?: continue
+                    if (achievement.state == Achievement.STATE_UNLOCKED) unlock.add(key)
+                    if (achievement.type == Achievement.TYPE_INCREMENTAL) {
+                        steps[key] = achievement.currentSteps.coerceAtLeast(0)
+                    }
+                }
+            } catch (error: Exception) {
+                Log.w("WCProgress", "achievement decode failed ${playGamesFailure(error)}")
+                result.error("achievement_read_failed", playGamesFailure(error), null)
+                return@loaded
+            } finally {
+                buffer.release()
+            }
+            playersClient.currentPlayerId.addOnCompleteListener { verified ->
+                if (!verified.isSuccessful || verified.result.isNullOrBlank()) {
+                    Log.w("WCProgress", "achievement read identity failed ${playGamesFailure(verified.exception)}")
+                    result.error("achievement_player_failed", playGamesFailure(verified.exception), null)
+                } else if (verified.result != owner) {
+                    result.error("achievement_player_changed", null, null)
+                } else {
+                    Log.i("WCProgress", "achievements loaded unlocked=${unlock.size} incremental=${steps.size} stale=$stale")
+                    result.success(mapOf(
+                        "authenticated" to true,
+                        "playerId" to owner,
+                        "unlock" to unlock.toList(),
+                        "steps" to steps,
+                        "stale" to stale
+                    ))
+                }
+            }
+        }
+    }
+
+    private fun showAchievements(result: MethodChannel.Result) {
+        // The SDK owns the native panel's authentication. No local progress
+        // or cloud restore is involved.
+        achievementsClient.achievementsIntent
+            .addOnSuccessListener { intent ->
+                try {
                     activity.startActivityForResult(intent, ACHIEVEMENTS_REQUEST_CODE)
                     result.success(true)
+                } catch (error: Exception) {
+                    Log.w("WCProgress", "achievements UI launch failed ${playGamesFailure(error)}")
+                    result.error("achievements_ui_failed", playGamesFailure(error), null)
                 }
-                .addOnFailureListener { error ->
-                    Log.w("WCProgress", "achievements UI failed status=${(error as? ApiException)?.statusCode}")
-                    result.error("achievements_ui_failed", (error as? ApiException)?.statusCode?.toString(), null)
-                }
-        }
+            }
+            .addOnFailureListener { error ->
+                Log.w("WCProgress", "achievements UI failed ${playGamesFailure(error)}")
+                result.error("achievements_ui_failed", playGamesFailure(error), null)
+            }
     }
 
     companion object {
@@ -318,7 +317,11 @@ class PlayGamesBridge(
     }
 }
 
-private class AchievementArtworkBridge(private val activity: Activity) {
+private class AchievementArtworkBridge(
+  private val activity: Activity,
+  private val players: PlayersClient,
+  private val achievements: AchievementsClient,
+) {
   private data class Art(val unlocked: Uri?)
   private val handler = Handler(Looper.getMainLooper())
   private val listeners = mutableSetOf<ImageManager.OnImageLoadedListener>()
@@ -336,8 +339,7 @@ private class AchievementArtworkBridge(private val activity: Activity) {
       result.success(null)
       return
     }
-    val players = PlayGames.getPlayersClient(activity)
-      players.currentPlayerId.addOnCompleteListener player@{ player ->
+    players.currentPlayerId.addOnCompleteListener player@{ player ->
         val playerId = if (player.isSuccessful) player.result else null
         if (playerId.isNullOrBlank() || playerId != expectedOwner) {
           result.success(null)
@@ -349,7 +351,7 @@ private class AchievementArtworkBridge(private val activity: Activity) {
           (!cached.isComplete || cached.isSuccessful)) cached else {
           owner = playerId
           loadedAt = now
-          PlayGames.getAchievementsClient(activity).load(false).continueWith<Map<String, Art>> { loaded ->
+          achievements.load(false).continueWith<Map<String, Art>> { loaded ->
             val buffer = loaded.result?.get() ?: throw IllegalStateException("Achievement artwork unavailable")
             try {
               val values = linkedMapOf<String, Art>()
@@ -403,7 +405,7 @@ private class AchievementArtworkBridge(private val activity: Activity) {
               bitmap.recycle()
             }
           }.getOrNull()
-          PlayGames.getPlayersClient(activity).currentPlayerId.addOnCompleteListener { verified ->
+          players.currentPlayerId.addOnCompleteListener { verified ->
             result.success(if (verified.isSuccessful && verified.result == playerId) bytes else null)
           }
         }

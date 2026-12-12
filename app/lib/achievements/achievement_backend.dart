@@ -21,6 +21,7 @@ abstract final class AchievementBackend {
   static const _widgetEggKeys = {'truth_or_dare': 'easter_dare_found', 'team_challenges': 'easter_123_found'};
 
   static bool get startsRemoteSync => Platform.isAndroid || Platform.isIOS;
+  static bool get independentNativePanel => Platform.isAndroid;
 
   static void registerAuthenticationListener(void Function() onChanged) {
     if (!Platform.isIOS) return;
@@ -95,7 +96,7 @@ abstract final class AchievementBackend {
   }
 
   static Future<bool> showAchievements({String? owner}) async {
-    if (!startsRemoteSync || owner == null) return false;
+    if (!startsRemoteSync || (!independentNativePanel && owner == null)) return false;
     try {
       return await _channel.invokeMethod<bool>('showAchievements', {'playerId': owner}).timeout(_playGamesTimeout) ?? false;
     } on TimeoutException {
@@ -125,10 +126,10 @@ abstract final class AchievementBackend {
     return null;
   }
 
-  static Future<RemoteAchievementSnapshot?> loadRemoteProgress() async {
+  static Future<RemoteAchievementSnapshot?> loadRemoteProgress({String? owner}) async {
     if (!startsRemoteSync) return null;
     try {
-      final result = await _channel.invokeMapMethod<String, Object?>('loadAchievements').timeout(_playGamesTimeout);
+      final result = await _channel.invokeMapMethod<String, Object?>('loadAchievements', {'playerId': owner}).timeout(_playGamesTimeout);
       if (result == null) return null;
       return RemoteAchievementSnapshot.fromPlatform(Platform.isIOS ? gameCenterSnapshot(result) : result);
     } on TimeoutException {
@@ -143,10 +144,10 @@ abstract final class AchievementBackend {
     }
   }
 
-  static Future<CloudSaveSnapshot?> loadCloudSaves() async {
+  static Future<CloudSaveSnapshot?> loadCloudSaves({String? owner}) async {
     if (!startsRemoteSync) return null;
     try {
-      final result = await _channel.invokeMapMethod<String, Object?>('loadCloudSaves').timeout(const Duration(seconds: 25));
+      final result = await _channel.invokeMapMethod<String, Object?>('loadCloudSaves', {'playerId': owner}).timeout(const Duration(seconds: 25));
       return result == null ? null : CloudSaveSnapshot.fromPlatform(result);
     } on TimeoutException {
       debugPrint('[WCProgress] loadCloudSaves timed out');

@@ -1,22 +1,23 @@
 package com.javiersanchez.wombo_combo.playgames
 
-import android.app.Activity
 import android.util.Log
-import com.google.android.gms.common.api.ApiException
-import com.google.android.gms.games.PlayGames
+import com.google.android.gms.games.PlayersClient
 import com.google.android.gms.games.SnapshotsClient
 import com.google.android.gms.games.snapshot.Snapshot
 import com.google.android.gms.games.snapshot.SnapshotMetadataChange
 import io.flutter.plugin.common.MethodChannel
 
-internal class CloudProgressBridge(private val activity: Activity) {
+internal class CloudProgressBridge(
+    private val players: PlayersClient,
+    private val client: SnapshotsClient,
+) {
     private val prefix = "wc-progress-v1-"
     private val maxBytes = 2 * 1024 * 1024
     private var running = false
 
     private fun playerId(done: (String?) -> Unit) {
-        PlayGames.getPlayersClient(activity).currentPlayerId.addOnCompleteListener { player ->
-            if (!player.isSuccessful) Log.w("WCProgress", "cloud identity failed status=${(player.exception as? ApiException)?.statusCode}")
+        players.currentPlayerId.addOnCompleteListener { player ->
+            if (!player.isSuccessful) Log.w("WCProgress", "cloud identity failed ${playGamesFailure(player.exception)}")
             done(if (player.isSuccessful) player.result?.takeIf { it.isNotBlank() } else null)
         }
     }
@@ -37,22 +38,17 @@ internal class CloudProgressBridge(private val activity: Activity) {
         }
     }
 
-    fun load(result: MethodChannel.Result) {
-        if (running) {
+    fun load(owner: String?, result: MethodChannel.Result) {
+        if (running || owner.isNullOrBlank()) {
             result.success(null)
             return
         }
         running = true
-        playerId { owner ->
-            if (owner == null) {
-                complete(result, null)
-                return@playerId
-            }
-            val client = PlayGames.getSnapshotsClient(activity)
-            client.load(true).addOnCompleteListener loaded@{ task ->
+        // Verify the caller's session owner again before returning any data.
+        client.load(true).addOnCompleteListener loaded@{ task ->
                 val buffer = if (task.isSuccessful) task.result?.get() else null
                 if (buffer == null) {
-                    Log.w("WCProgress", "cloud load failed status=${(task.exception as? ApiException)?.statusCode}")
+                    Log.w("WCProgress", "cloud load failed ${playGamesFailure(task.exception)}")
                     complete(result, null)
                     return@loaded
                 }
@@ -98,7 +94,6 @@ internal class CloudProgressBridge(private val activity: Activity) {
                 }
                 readNext(0)
             }
-        }
     }
 
     fun save(raw: Any?, result: MethodChannel.Result) {
@@ -118,7 +113,6 @@ internal class CloudProgressBridge(private val activity: Activity) {
                 complete(result, false)
                 return@playerId
             }
-            val client = PlayGames.getSnapshotsClient(activity)
             client.open(name, previous == null, SnapshotsClient.RESOLUTION_POLICY_MANUAL).addOnCompleteListener opened@{ opened ->
                 val response = if (opened.isSuccessful) opened.result else null
                 if (response == null) {
@@ -167,6 +161,7 @@ internal class CloudProgressBridge(private val activity: Activity) {
                     } else {
                         val change = SnapshotMetadataChange.Builder().setDescription("Wombo Combo progress").build()
                         client.commitAndClose(snapshot, change).addOnCompleteListener { committed ->
+                            if (!committed.isSuccessful) Log.w("WCProgress", "cloud write failed ${playGamesFailure(committed.exception)}")
                             complete(result, committed.isSuccessful)
                         }
                     }
