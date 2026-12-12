@@ -4,14 +4,15 @@ import 'package:provider/provider.dart';
 import '../../achievements/achievement_service.dart';
 import '../../achievements/reward_shop.dart';
 import '../../l10n/l10n.dart';
-import '../../top_bar/achievements/shop_screen.dart';
 import '../event_theme.dart';
 import '../screen_components.dart';
 import 'avatar_image.dart';
 import 'player_provider.dart';
 
 Future<void> showPlayerAvatarSelector(BuildContext context, {required String name, required List<String> players}) {
-  if (!players.contains(name)) return Future<void>.value();
+  if (!AchievementService.instance.owns(RewardShop.manual) || !players.contains(name)) {
+    return Future<void>.value();
+  }
   final participants = List<String>.unmodifiable(players);
   return showGameOverlay(context, pageBuilder: (context, animation, secondaryAnimation) =>
       _PlayerAvatarSelector(players: participants, initialPlayer: name));
@@ -32,12 +33,18 @@ class PlayerAvatarTarget extends StatelessWidget {
 
     void open() => showPlayerAvatarSelector(context, name: name, players: roster);
 
-    return Semantics(label: name, button: true, excludeSemantics: true, onTap: open,
-      child: Material(type: MaterialType.transparency, child: InkWell(
-        borderRadius: LightButtonTone.borderRadius,
-        onTap: open,
-        child: child
-      ))
+    return ListenableBuilder(
+      listenable: AchievementService.instance,
+      builder: (context, _) {
+        if (!AchievementService.instance.owns(RewardShop.manual)) return child;
+        return Semantics(label: name, button: true, excludeSemantics: true, onTap: open,
+          child: Material(type: MaterialType.transparency, child: InkWell(
+            borderRadius: LightButtonTone.borderRadius,
+            onTap: open,
+            child: child
+          ))
+        );
+      }
     );
   }
 }
@@ -134,10 +141,7 @@ class _PlayerAvatarSelectorState extends State<_PlayerAvatarSelector> {
                   )
                 );
               }
-            )),
-            if (!canEdit)
-              TextButton(onPressed: () => openRewardShop(context), style: TextButton.styleFrom(foregroundColor: accent),
-                child: Text(context.l10n.shopText('title')))
+            ))
           ])
         )
       );

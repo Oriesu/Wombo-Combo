@@ -69,6 +69,8 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
   String get statisticsMode => 'bottle';
 
   static const _turn = 2 * math.pi;
+  static const _spinSensitivity = 2.0;
+  static const _maxSpinVelocity = 35.0 * _spinSensitivity;
   static const _velocityWindow = Duration(milliseconds: 100);
   static const _releaseTimeout = Duration(milliseconds: 120);
   late final AnimationController _controller;
@@ -136,11 +138,11 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
       final first = _samples.first;
       final last = _samples.last;
       final seconds = (last.$1 - first.$1).inMicroseconds / 1000000.0;
-      if (seconds > 0) velocity = (last.$2 - first.$2) / seconds;
+      if (seconds > 0) velocity = (last.$2 - first.$2) / seconds * _spinSensitivity;
     }
     _samples.clear();
     // Bound accidental extreme velocities, while keeping the sign of the gesture.
-    velocity = velocity.clamp(-35.0, 35.0).toDouble();
+    velocity = velocity.clamp(-_maxSpinVelocity, _maxSpinVelocity).toDouble();
     if (velocity.abs() < 0.08 || AppAccessibility.reduceMotion(context)) {
       _finish();
       return;

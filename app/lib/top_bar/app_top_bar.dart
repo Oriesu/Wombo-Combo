@@ -1,6 +1,5 @@
 import '../common/notification_dot.dart';
 import '../achievements/achievement_service.dart';
-import '../achievements/achievement_catalog.dart';
 import '../achievements/reward_shop.dart';
 import 'first_visit_notices.dart';
 import 'dart:math' as math;
@@ -33,7 +32,7 @@ import 'game_statistics_overlay.dart';
 import '../screens/games/games_screen.dart';
 import '../common/webp_icon.dart';
 
-enum _TopBarAction { statistics, achievements, bugReport, privacy, support, appearance, volume, language, github, googlePlay, appStore }
+enum _TopBarAction { statistics, bugReport, privacy, support, appearance, volume, language, github, googlePlay, appStore }
 
 class AppTopBar extends StatelessWidget {
   const AppTopBar({
@@ -95,9 +94,6 @@ class AppTopBar extends StatelessWidget {
     switch (action) {
       case _TopBarAction.statistics:
         showGameStatisticsOverlay(context);
-        return;
-      case _TopBarAction.achievements:
-        await openAchievements(context);
         return;
       case _TopBarAction.bugReport:
         _openBugReport(context);
@@ -198,11 +194,8 @@ class AppTopBar extends StatelessWidget {
         notices, AppEventThemeController.instance, volume,
         if (!usesWebGameLayout) ...[connection, consent]
       ]),
-      builder: (context, _) => FutureBuilder<AchievementRewards>(
-        future: AchievementService.instance.rewards,
-        builder: (context, snapshot) {
-          final achievementsPending = (snapshot.data?.hasPending ?? false) || AchievementService.instance.hasFreeShopOffer;
-          final pending = achievementsPending || TopBarSection.values.any(notices.pending);
+      builder: (context, _) {
+          final pending = TopBarSection.values.any(notices.pending);
           final languageCode = AppLocaleScope.of(context).activeLocale.languageCode.toUpperCase();
           final menuIconSize = iconSize.clamp(22.0, 32.0).toDouble();
 
@@ -258,8 +251,6 @@ class AppTopBar extends StatelessWidget {
           final cells = <Widget Function(BuildContext)>[
             if (showStats)
               cell(_TopBarAction.statistics, context.l10n.shopText(RewardShop.stats), null),
-            cell(_TopBarAction.achievements, context.l10n.achievementsTitle, 'ui_trophy.webp',
-              hasNotice: achievementsPending, dotKey: 'trophy-pending-dot'),
             if (connection.hasConnection)
               cell(_TopBarAction.bugReport, context.l10n.bugReportTitle, 'ui_bug.webp'),
             if (consent.privacyOptionsRequired)
@@ -293,8 +284,7 @@ class AppTopBar extends StatelessWidget {
               onPressed: () => _openActionsGrid(context, anchorContext, cells)
             ))
           );
-        }
-      )
+      }
     );
   }
 
@@ -346,6 +336,11 @@ class AppTopBar extends StatelessWidget {
                         padding: EdgeInsets.zero,
                         constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
                         icon: WebpIcon('ui_sports_esports.webp', color: iconAccent)
+                      ),
+                      SizedBox(width: buttonGap),
+                      AchievementsTrophyButton(
+                        key: const ValueKey('top-bar-achievements-button'),
+                        size: controlSize, iconSize: scaledIconSize
                       ),
                       SizedBox(width: buttonGap),
                       if (showBottle) ...[
