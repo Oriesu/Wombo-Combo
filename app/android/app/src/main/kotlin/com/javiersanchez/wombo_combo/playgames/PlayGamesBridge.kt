@@ -85,6 +85,8 @@ class PlayGamesBridge(
 
                 "loadAchievements" -> loadAchievements(call.argument<String>("playerId"), result)
 
+                "readCachedAchievementImage" -> artwork.readCached(call.arguments, result)
+
                 "loadAchievementImage" -> artwork.load(call.arguments, result)
 
                 "loadCloudSaves" -> cloud.load(call.argument<String>("playerId"), result)
@@ -323,11 +325,22 @@ private class AchievementArtworkBridge(
   private val achievements: AchievementsClient,
 ) {
   private data class Art(val unlocked: Uri?)
+  private val disk = AchievementArtworkDiskCache(activity.noBackupFilesDir)
   private val handler = Handler(Looper.getMainLooper())
   private val listeners = mutableSetOf<ImageManager.OnImageLoadedListener>()
   private var owner: String? = null
   private var loadedAt = 0L
   private var metadata: Task<Map<String, Art>>? = null
+
+  // Disk access is scoped to the locally bound player and does not require
+  // a network connection. Dart never requests it for locked achievements.
+  fun readCached(raw: Any?, result: MethodChannel.Result) {
+    val args = raw as? Map<*, *>
+    val key = args?.get("key") as? String
+    val owner = args?.get("playerId") as? String
+    val id = key?.let { PlayGamesConfiguration.achievementId(activity, it) }
+    result.success(if (owner.isNullOrBlank() || id == null) null else disk.read(owner, id))
+  }
 
   fun load(raw: Any?, result: MethodChannel.Result) {
     val args = raw as? Map<*, *>
@@ -343,6 +356,11 @@ private class AchievementArtworkBridge(
         val playerId = if (player.isSuccessful) player.result else null
         if (playerId.isNullOrBlank() || playerId != expectedOwner) {
           result.success(null)
+          return@player
+        }
+        val stored = disk.read(playerId, id)
+        if (stored != null) {
+          result.success(stored)
           return@player
         }
         val cached = metadata
@@ -375,12 +393,12 @@ private class AchievementArtworkBridge(
             result.success(null)
             return@images
           }
-          loadImage(uri, playerId, result)
+          loadImage(uri, playerId, id, result)
         }
       }
   }
 
-  private fun loadImage(uri: Uri, playerId: String, result: MethodChannel.Result) {
+  private fun loadImage(uri: Uri, playerId: String, id: String, result: MethodChannel.Result) {
     lateinit var listener: ImageManager.OnImageLoadedListener
     val timeout = Runnable {
       if (listeners.remove(listener)) result.success(null)
@@ -406,7 +424,9 @@ private class AchievementArtworkBridge(
             }
           }.getOrNull()
           players.currentPlayerId.addOnCompleteListener { verified ->
-            result.success(if (verified.isSuccessful && verified.result == playerId) bytes else null)
+            val valid = verified.isSuccessful && verified.result == playerId && owner == playerId
+            if (valid && bytes != null) disk.write(playerId, id, bytes)
+            result.success(if (valid) bytes else null)
           }
         }
       }

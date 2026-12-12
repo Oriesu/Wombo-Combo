@@ -22,6 +22,7 @@ abstract final class AchievementBackend {
 
   static bool get startsRemoteSync => Platform.isAndroid || Platform.isIOS;
   static bool get independentNativePanel => Platform.isAndroid;
+  static bool get persistentAchievementArtwork => Platform.isAndroid;
 
   static void registerAuthenticationListener(void Function() onChanged) {
     if (!Platform.isIOS) return;
@@ -107,6 +108,19 @@ abstract final class AchievementBackend {
       debugPrint('[WCProgress] showAchievements bridge unavailable');
     }
     return false;
+  }
+
+  static Future<Uint8List?> readCachedAchievementImage(String key, {required String owner}) async {
+    if (!persistentAchievementArtwork || owner.isEmpty) return null;
+    try {
+      final image = await _channel.invokeMethod<Uint8List>('readCachedAchievementImage', {
+        'key': key, 'playerId': owner
+      }).timeout(const Duration(seconds: 3));
+      return image == null || image.isEmpty || image.length > 512 * 1024 ? null : image;
+    } catch (error) {
+      debugPrint('[WCProgress] cached artwork: ${error.runtimeType}');
+      return null;
+    }
   }
 
   static Future<Uint8List?> loadAchievementImage(String key, bool unlocked, {String? owner}) async {

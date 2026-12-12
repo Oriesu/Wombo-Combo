@@ -497,6 +497,11 @@ class AchievementService extends ChangeNotifier {
       refreshRewards();
     }
     _sessionReady = true;
+    if (AchievementBackend.persistentAchievementArtwork && _prefs!.getString(cloudOwnerKey) == owner) {
+      _artworkOwner = owner;
+      _artworkRevision++;
+      refreshRewards();
+    }
     return owner;
   }
 
@@ -692,10 +697,19 @@ class AchievementService extends ChangeNotifier {
 
   Future<Uint8List?> loadAchievementArtwork(String key, bool unlocked, {bool Function()? active}) async {
     final owner = _artworkOwner;
-    if (!unlocked || owner == null || !_sessionReady) return null;
+    if (!unlocked || owner == null || active?.call() == false) return null;
+    if (AchievementBackend.persistentAchievementArtwork) {
+      // Only a previously verified and locally bound owner may read disk.
+      if (_prefs?.getString(cloudOwnerKey) != owner) return null;
+      final cached = await AchievementBackend.readCachedAchievementImage(key, owner: owner);
+      if (_artworkOwner != owner || active?.call() == false) return null;
+      if (cached != null) return cached;
+    }
+    if (!_sessionReady || _artworkOwner != owner) return null;
     return _remoteQueue.run(() async {
       if (!_sessionReady || _artworkOwner != owner || active?.call() == false) return null;
-      return AchievementBackend.loadAchievementImage(key, true, owner: owner);
+      final bytes = await AchievementBackend.loadAchievementImage(key, true, owner: owner);
+      return _artworkOwner == owner && active?.call() != false ? bytes : null;
     }, priority: false);
   }
 
@@ -761,6 +775,12 @@ class AchievementService extends ChangeNotifier {
       await _cloudStore.recoverPendingRestore();
     } catch (error) {
       debugPrint('Cloud restore pending retry: $error');
+    }
+    if (AchievementBackend.persistentAchievementArtwork) {
+      final bound = _prefs!.getString(cloudOwnerKey);
+      if (bound != null && bound.isNotEmpty) {
+        _artworkOwner = bound;
+      }
     }
     _initialized = true;
   }
