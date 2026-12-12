@@ -5,6 +5,19 @@ void main() {
   const j1 = PokerCard(4, 1);
   const j2 = PokerCard(4, 2);
 
+  test('rule examples are valid, distinct physical cards and ordered strongest first', () {
+    expect(pokerHandExamples.map((example) => example.category), [9, 8, 8, 7, 6, 5, 4, 3, 2, 1, 0]);
+    for (final example in pokerHandExamples) {
+      expect(example.cards.length, 5);
+      expect(example.cards.map((card) => (card.suit, card.value)).toSet().length, 5);
+      final score = evaluateSeasonalPokerHand(example.cards);
+      expect(score.first, example.category);
+      if (example.royal) expect(score[1], 14);
+    }
+    expect(pokerHandExamples.skip(1).expand((example) => example.cards).any((card) => card.isJoker), isFalse);
+    expect(evaluateSeasonalPokerHand(pokerHandExamples[2].cards)[1], 10);
+  });
+
   test('repoker outranks royal flush and uses highest rank for ties', () {
     final five = evaluateSeasonalPokerHand([
       const PokerCard(0, 1), const PokerCard(1, 1),

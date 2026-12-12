@@ -11,6 +11,28 @@ class PokerCard {
   int get rank => value == 1 ? 14 : value;
 }
 
+/// Examples are in descending order, matching the actual hand evaluator.
+class PokerHandExample {
+  const PokerHandExample(this.category, this.cards, {this.royal = false});
+  final int category;
+  final List<PokerCard> cards;
+  final bool royal;
+}
+
+const pokerHandExamples = <PokerHandExample>[
+  PokerHandExample(9, [PokerCard(0, 1), PokerCard(1, 1), PokerCard(2, 1), PokerCard(3, 1), PokerCard(4, 1)]),
+  PokerHandExample(8, [PokerCard(3, 1), PokerCard(3, 13), PokerCard(3, 12), PokerCard(3, 11), PokerCard(3, 10)], royal: true),
+  PokerHandExample(8, [PokerCard(0, 10), PokerCard(0, 9), PokerCard(0, 8), PokerCard(0, 7), PokerCard(0, 6)]),
+  PokerHandExample(7, [PokerCard(0, 12), PokerCard(3, 12), PokerCard(1, 12), PokerCard(2, 12), PokerCard(1, 5)]),
+  PokerHandExample(6, [PokerCard(1, 1), PokerCard(3, 1), PokerCard(0, 1), PokerCard(2, 7), PokerCard(1, 7)]),
+  PokerHandExample(5, [PokerCard(1, 1), PokerCard(1, 11), PokerCard(1, 8), PokerCard(1, 7), PokerCard(1, 5)]),
+  PokerHandExample(4, [PokerCard(0, 10), PokerCard(3, 9), PokerCard(1, 8), PokerCard(2, 7), PokerCard(3, 6)]),
+  PokerHandExample(3, [PokerCard(0, 12), PokerCard(3, 12), PokerCard(1, 12), PokerCard(3, 7), PokerCard(2, 6)]),
+  PokerHandExample(2, [PokerCard(0, 11), PokerCard(2, 11), PokerCard(1, 9), PokerCard(2, 9), PokerCard(1, 2)]),
+  PokerHandExample(1, [PokerCard(3, 12), PokerCard(0, 12), PokerCard(0, 6), PokerCard(2, 9), PokerCard(1, 2)]),
+  PokerHandExample(0, [PokerCard(0, 1), PokerCard(3, 12), PokerCard(3, 6), PokerCard(1, 5), PokerCard(2, 10)]),
+];
+
 int _compare(List<int> a, List<int> b) {
   for (var i = 0; i < a.length; i++) {
     final delta = a[i] - b[i];

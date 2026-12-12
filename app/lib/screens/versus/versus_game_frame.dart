@@ -48,6 +48,7 @@ class VersusGameFrame extends StatelessWidget {
     required this.content,
     this.contentBuilder,
     this.instructions,
+    this.instructionsContent,
     this.showBetPrompt = false,
     this.showTitle = true,
     this.showPlayers = true,
@@ -67,6 +68,7 @@ class VersusGameFrame extends StatelessWidget {
   /// Values include the app-wide 2.5% safety margin.
   final Widget Function(BuildContext context, Size available)? contentBuilder;
   final String? instructions;
+  final Widget? instructionsContent;
   final bool showBetPrompt;
   final bool showTitle;
   final bool showPlayers;
@@ -298,7 +300,7 @@ class VersusGameFrame extends StatelessWidget {
                               ),
                               padding: const EdgeInsets.symmetric(horizontal: 52, vertical: 14)
                             ),
-                            if (displayBetPrompt || (instructions?.isNotEmpty ?? false)) ...[
+                            if (displayBetPrompt || (instructions?.isNotEmpty ?? false) || instructionsContent != null) ...[
                               const SizedBox(height: 12),
                               panel(
                                 child: Column(
@@ -315,7 +317,8 @@ class VersusGameFrame extends StatelessWidget {
                                       Text(instructions!, textAlign: TextAlign.center, style: TextStyle(
                                           color: AppEventPalette.lightTextColor(Colors.white),
                                           fontSize: LayoutMetrics.font(context, 15),
-                                          height: 1.4))
+                                          height: 1.4)),
+                                    if (instructionsContent != null) instructionsContent!
                                   ]
                                 )
                               )

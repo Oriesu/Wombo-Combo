@@ -7,6 +7,7 @@ import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/seasonal_cards.dart';
+import '../../../l10n/poker_rules_labels.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
 import '../versus_game_frame.dart';
@@ -161,6 +162,66 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
     );
   }
 
+  Widget _rulesExamples(BuildContext context) {
+    final text = VersusText.of(context);
+    final labels = PokerRulesLabels.forLocale(text.localizations.locale);
+    final ink = AppEventPalette.lightTextColor(Colors.white);
+    final examples = pokerHandExamples.where((example) =>
+        example.category != 9 || AppEventPalette.isSeasonal);
+    final suits = [text.value('heart'), text.value('diamond'), text.value('clover'), text.value('spade')];
+    const ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
+
+    return Column(
+      key: const ValueKey('poker-hand-ranking'),
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const SizedBox(height: 16),
+        for (final example in examples)
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 5),
+            child: LayoutBuilder(builder: (context, constraints) {
+              final name = Text(labels.hand(example.category, royal: example.royal),
+                style: TextStyle(color: ink, fontWeight: FontWeight.w600,
+                  fontSize: LayoutMetrics.font(context, 13)));
+              final cards = Row(
+                textDirection: TextDirection.ltr,
+                children: [
+                  for (final card in example.cards)
+                    Expanded(child: Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 2),
+                      child: Semantics(
+                        image: true,
+                        label: card.isJoker ? seasonalJokerLabel(context)
+                          : '${ranks[card.value - 1]}, ${suits[card.suit]}',
+                        child: ExcludeSemantics(child: AspectRatio(
+                          aspectRatio: 0.70,
+                          child: ClipRRect(
+                            borderRadius: BorderRadius.circular(4),
+                            child: ColoredBox(color: Colors.white,
+                              child: _face(_Card(card.suit, card.value)))
+                          )
+                        ))
+                      )
+                    ))
+                ]
+              );
+              if (constraints.maxWidth < 270 || AppAccessibility.largeText(context)) {
+                return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  name, const SizedBox(height: 4),
+                  ConstrainedBox(constraints: const BoxConstraints(maxWidth: 240), child: cards)
+                ]);
+              }
+              return Row(children: [
+                Expanded(flex: 4, child: name),
+                const SizedBox(width: 8),
+                Expanded(flex: 6, child: cards)
+              ]);
+            })
+          )
+      ]
+    );
+  }
+
   Widget _hand(int player, {required bool hidden, bool selecting = false}) {
     final text = VersusText.of(context);
     final highContrast = AppAccessibility.highContrast(context);
@@ -262,6 +323,7 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
       onBack: widget.onBack,
       showBetPrompt: _phase == _Phase.intro,
       instructions: _phase == _Phase.intro ? text.value('pokerIntro') : null,
+      instructionsContent: _phase == _Phase.intro ? _rulesExamples(context) : null,
       start: _phase == _Phase.intro ? _begin : null,
       next: done ? widget.onNext : null,
       showContent: _phase != _Phase.intro,
@@ -290,7 +352,8 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
                         _hand(_turn, hidden: false, selecting: true),
                         const SizedBox(height: 14),
                         Text(text.value('pokerSelection'), textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white70))),
-                        _action(text.value('pokerDraw'), _drawCards)
+                        _action(_selected.isEmpty ? text.value('pokerDraw')
+                          : PokerRulesLabels.forLocale(text.localizations.locale).change, _drawCards)
                       ]
                     )
                   : Column(
