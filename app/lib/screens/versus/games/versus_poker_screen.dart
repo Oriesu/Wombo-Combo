@@ -197,8 +197,16 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
                           aspectRatio: 0.70,
                           child: ClipRRect(
                             borderRadius: BorderRadius.circular(4),
-                            child: ColoredBox(color: Colors.white,
-                              child: _face(_Card(card.suit, card.value)))
+                            child: ColorFiltered(
+                              colorFilter: ColorFilter.mode(
+                                example.isPrimaryCard(card)
+                                  ? Colors.transparent
+                                  : Colors.black.withValues(alpha: 0.55),
+                                BlendMode.srcATop
+                              ),
+                              child: ColoredBox(color: Colors.white,
+                                child: _face(_Card(card.suit, card.value)))
+                            )
                           )
                         ))
                       )

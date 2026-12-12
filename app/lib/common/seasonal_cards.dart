@@ -17,6 +17,22 @@ class PokerHandExample {
   final int category;
   final List<PokerCard> cards;
   final bool royal;
+
+  /// Emphasize the cards that form the example's primary combination.
+  /// The remaining cards still count as kickers when breaking ties.
+  bool isPrimaryCard(PokerCard card) {
+    switch (category) {
+      case 0:
+        return cards.every((other) => other.rank <= card.rank);
+      case 1:
+      case 2:
+      case 3:
+      case 7:
+        return cards.where((other) => other.rank == card.rank).length > 1;
+      default:
+        return true;
+    }
+  }
 }
 
 const pokerHandExamples = <PokerHandExample>[

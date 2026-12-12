@@ -18,6 +18,18 @@ void main() {
     expect(evaluateSeasonalPokerHand(pokerHandExamples[2].cards)[1], 10);
   });
 
+  test('rule examples emphasize only the cards in the primary combination', () {
+    const expected = [5, 5, 5, 4, 5, 5, 5, 3, 4, 2, 1];
+    for (var index = 0; index < pokerHandExamples.length; index++) {
+      final example = pokerHandExamples[index];
+      expect(example.cards.where(example.isPrimaryCard).length, expected[index]);
+      expect(example.cards.map(example.isPrimaryCard),
+        List<bool>.generate(5, (card) => card < expected[index]));
+    }
+    final highCard = pokerHandExamples.last;
+    expect(highCard.cards.singleWhere(highCard.isPrimaryCard).rank, 14);
+  });
+
   test('repoker outranks royal flush and uses highest rank for ties', () {
     final five = evaluateSeasonalPokerHand([
       const PokerCard(0, 1), const PokerCard(1, 1),
