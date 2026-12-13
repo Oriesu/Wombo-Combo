@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "ค้นพบทุกความท้าทายของทีม",
   "achievementDescription_terrible_decisions_expert": "ค้นพบทุกการตัดสินใจที่เลวร้าย",
   "achievementDescription_truth_seeker": "ค้นพบทุกความจริง",
-  "achievementDescription_wombo_combo_bottoms_up": "ค้นพบทุกเครื่องดื่ม",
   "achievementDescription_wombo_combo_champion": "จบเกม Wombo Combo",
   "achievementDescription_wombo_combo_geek": "ค้นพบทุกคำถามเกินบรรยาย",
-  "achievementDescription_wombo_combo_rulebook": "ค้นพบทุกกฎเกณฑ์",
   "achievementEasterEgg": "ไข่อีสเตอร์ที่ซ่อนอยู่",
   "achievementsCount": "ปลดล็อค {completed} จาก {total} แล้ว",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "แชมป์การท้าทายทีม",
   "achievementTitle_terrible_decisions_expert": "ผู้เชี่ยวชาญด้านการตัดสินใจที่แย่มาก",
   "achievementTitle_truth_seeker": "ความจริงหรือกล้า: ผู้แสวงหาความจริง",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: จากล่างขึ้นบน",
   "achievementTitle_wombo_combo_champion": "Wombo Combo แชมป์",
   "achievementTitle_wombo_combo_geek": "Wombo Combo กี๊ก",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo หนังสือกฎ",
   "add": "เพิ่ม",
   "addNamesHint": "เพิ่มชื่อ",
   "addNamesUnlockModes": "เพิ่มผู้เล่นเพื่อปลดล็อกโหมด ความท้าทาย และคำถามเพิ่มเติม",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "ทีมสีน้ำเงิน",
-  "boardModeNormal": "ปกติ",
-  "boardModeWithAlcohol": "มีแอลกอฮอล์",
   "bugReportAdditionalInfoHint": "เกิดอะไรขึ้น? คุณคาดว่าจะเกิดอะไรขึ้น?",
   "bugReportAdditionalInfoLabel": "ข้อมูลเพิ่มเติม",
   "bugReportCategoryFunctionality": "การทำงาน",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "กฎ",
   "changesSavedAutomatically": "บันทึกการเปลี่ยนแปลงอัตโนมัติ",
-  "cheers": "ชนแก้ว 🍻",
   "choose": "เลือก:",
   "christmasGoodTeam": "เด็กดี",
   "christmasNaughtyTeam": "เด็กดื้อ",
-  "communistRoundContent": "รอบคอมมิวนิสต์ ☭ ถ้าผู้เล่นคนหนึ่งต้องดื่ม ทุกคนต้องดื่ม",
-  "communistRoundTitle": "รอบคอมมิวนิสต์!",
   "congratulations": "ยินดีด้วย!",
   "continueButton": "ดำเนินการต่อ",
   "currentPlayers": "ผู้เล่นปัจจุบัน ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "ไพ่ทิ้ง",
   "drawCard": "จั่วไพ่",
-  "drinkActionTitle": "ดื่ม!",
-  "drinkForEachMissing": "ดื่มสำหรับทุกข้อที่ขาด",
-  "drinkingRules": "กติกาการดื่ม",
-  "drinksHidalgos": "{count, plural, =1{ดื่ม 1 แก้ว} other{ดื่ม {count} แก้ว}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{ดื่ม 1 อึก} other{ดื่ม {count} อึก}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "เครื่องดื่ม!",
   "duplicateName": "ชื่อนี้มีอยู่แล้ว",
   "empty": "ว่าง",
   "enterName": "กรุณาใส่ชื่อ",
-  "everyoneDrinks": "ทุกคนดื่ม!",
-  "everyoneFinishesDrink": "ทุกคนดื่มให้หมด!",
   "everyoneWins": "ทุกคนชนะ!",
   "firstPlayer": "ผู้เล่นคนแรก",
   "fortuneWheel": "วงล้อแห่งโชค",
-  "frikiQuestionPenalty": "ใครคิดไม่ออกหรือพูดซ้ำ ต้องดื่มให้หมดแก้ว",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "ข้อผิดพลาด: ไม่ได้กำหนดค่าบอร์ด",
   "gameDrinkRoulette": "รูเล็ต",
@@ -250,14 +217,6 @@
   "gameTruthDare": "จริงหรือท้า",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "ฉันไม่เคย",
-  "hidalgoCount": "{count, plural, =1{1 แก้ว} other{{count} แก้ว}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "เปิดแอปหนึ่งครั้งเพื่อเปิดใช้งานวิดเจ็ต",
   "horseRaceProgressA11y": "{suit}: ขั้นที่ {position} จากทั้งหมด {total}",
   "impostorTextAllImpostorsFound": "พบผู้แอบอ้างทั้งหมดแล้ว!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ผลการลงคะแนนเสียง",
   "impostorTextVotingTie": "เสมอ : ไม่มีใครตกรอบ",
   "lastPlayer": "ผู้เล่นคนสุดท้าย",
-  "losingTeamDrinks": "ทีมที่แพ้ต้องดื่ม",
   "managePlayers": "จัดการผู้เล่น",
   "managePlayersButton": "จัดการผู้เล่น",
   "manageTeam": "จัดการทีม",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "ทุกคนตอบ ฝ่ายที่เป็นส่วนน้อยดื่ม",
   "preferenceTitle": "คุณจะเลือกอะไร?",
   "previous": "ก่อนหน้า",
   "privacyOptionsTooltip": "ตัวเลือกความเป็นส่วนตัว",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "โหลที่ 2",
   "rouletteThirdDozen": "โหลที่ 3",
   "secondsRemaining": "วินาทีที่เหลือ",
-  "selectedPlayerDrinks": "ผู้เล่นที่ถูกเลือกต้องดื่ม",
-  "sipCount": "{count, plural, =1{1 อึก} other{{count} อึก}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ข้ามตัวจับเวลา",
   "spinRoulette": "หมุนรูเล็ต",
   "startRace": "เริ่มการแข่งขัน",
@@ -458,7 +406,6 @@
   "tapToSkip": "แตะเพื่อข้าม",
   "teams": "ทีม",
   "thanksForPlaying": "ขอบคุณที่เล่น Wombo Combo!",
-  "thoseWhoDidDrink": "คนที่เคยทำหรือเคยถูกทำแบบนั้นต้องดื่ม! 🍻",
   "timeUp": "หมดเวลา!",
   "truthTitle": "จริง",
   "truthUpper": "จริง",
@@ -583,22 +530,6 @@
   "wait": "รอ...",
   "webLoadGamesFailed": "ไม่สามารถโหลดเกมได้ ตรวจสอบการเชื่อมต่อของคุณ",
   "whatDoYouPreferUpper": "คุณจะเลือกอะไร?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ชนะ 1 แก้วเพื่อแจก} other{ชนะ {count} แก้วเพื่อแจก}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ชนะ 1 อึกเพื่อแจก} other{ชนะ {count} อึกเพื่อแจก}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ฉันไม่เคย",
   "rewardShop_reorderPlayers": "เปลี่ยนลำดับผู้เล่น",
   "rewardShop_statistics": "สถิติเกม",

@@ -1,14 +1,14 @@
 # UI localization
 
-The applications share 125 UI ARB catalogs (including regional and script variants), not 125 distinct languages. The 227 game-data JSON catalogs per application are separate cultural content blocks for adapting references in game prompts. Neither catalog count is a count of independent languages.
+The applications share 125 base UI ARB catalogs, including regional and script variants. Android, Android Legacy and Web also use 125 drinking-label supplements for those same locale identifiers. The 227 game-data JSON catalogs per application are separate cultural content blocks for adapting references in game prompts. Neither catalog count is a count of independent languages.
 
 ## Catalog architecture
 
-Interface translations use ARB catalogs and a single generated Dart data file, `app/lib/l10n/app_localizations_data.dart`. The canonical text source is `app/lib/l10n/app_*.arb`. All four applications share the canonical ARBs, generated data source and locale routes. The generated data includes drinking instructions, the Drinking rules switch, Shots result labels and the original board labels only on Android, Android Legacy and Web, as selected by the drinking-prompt source variant. System-locale and browser-specific behavior is maintained in the platform variants in the same directory.
+Interface translations use ARB catalogs and a single generated Dart data file, `app/lib/l10n/app_localizations_data.dart`. The shared text source is `app/lib/l10n/app_*.arb`. Platform-exclusive drinking instructions, the Drinking rules switch, Shots result labels and the original board labels and achievements live in `app/lib/l10n/non_ios/app_*.arb`. The generator combines each supplement with its matching locale and selects those values only for Android, Android Legacy and Web. iOS source preparation excludes the supplemental ARB files. System-locale and browser-specific behavior is maintained in the platform variants in the same directory.
 
 `AppLocalizations` resolves the effective value from the base and override maps in that file, taking regional inheritance and fallback priority into account. The Friki Questions penalty is a normal UI label named `frikiQuestionPenalty`. Its translation follows the active interface locale independently of the selected cultural content block. Regional UI ARBs inherit the base label unless an actual linguistic difference requires an override. Cultural catalog identifiers are not UI ARB locale identifiers. Never add locale-suffixed label keys. Locale order, base omissions, override keys and compatibility exceptions are defined in `scripts/localization/ui_localization_layout.json`. Metadata is stored once in the canonical ARBs.
 
-All interface labels, including Appearance and Christmas team names, belong in the same canonical ARB for each language or intentionally supported regional/script variant. Do not create separate UI ARBs or hand-maintained Dart translation tables for individual menus or label groups. Do not create ARBs for cultural content blocks; those identifiers belong exclusively to game-content JSON catalogs. Appearance and Christmas team names retain their established regional fallback aliases, with 114 direct translations and 11 canonical regional variants inheriting these labels. Additional locale tags can inherit a base-language translation or English.
+Appearance and Christmas team names belong in the shared ARB for each language or intentionally supported regional/script variant. The non-iOS drinking supplements are the platform-specific exception. Avoid other menu-specific ARBs and hand-maintained Dart translation tables. Do not create ARBs for cultural content blocks; those identifiers belong exclusively to game-content JSON catalogs. Appearance and Christmas team names retain their established regional fallback aliases, with 114 direct translations and 11 canonical regional variants inheriting these labels. Additional locale tags can inherit a base-language translation or English.
 
 Cherokee uses the `chr` catalog for both language-only and US device settings. Kalenjin uses `kln_KE` for both language-only and Kenyan settings. The two catalogs provide every interface message, including achievement descriptions, minigame rules and reward shop items. Their wording still needs native-speaker review.
 
@@ -16,7 +16,7 @@ Game prompts and Impostor vocabulary use separate JSON catalogs; see [Game local
 
 ## Editing interface translations
 
-Edit canonical shared ARB text and metadata, not generated Dart maps. From the repository root:
+Edit text and metadata in the shared ARB or its non-iOS supplement, then regenerate the Dart maps. From the repository root:
 
 ```sh
 dart scripts/localization/generate_ui_localizations.dart --apply
@@ -39,7 +39,7 @@ dart scripts/localization/audit_ui_localizations.dart > /tmp/wombo-ui-localizati
 dart scripts/localization/audit_ui_localizations.dart --strict
 ```
 
-The read-only auditor compares the common ARBs with the Dart values actually used by `AppLocalizations`, including overrides, inheritance and `count` plurals. It reports missing values, mismatched text, direct-map-only keys and locales without an ARB. Strict mode fails for unresolved ARB keys or differing effective values.
+The read-only auditor compares the shared ARBs and their supplements with the Dart values actually used by `AppLocalizations`, including overrides, inheritance and `count` plurals. It reports missing values, mismatched text, direct-map-only keys and locales without an ARB. Strict mode fails for unresolved ARB keys or differing effective values.
 
 Appearance and team-name translations are included in the generated maps and the ARB auditor; their regional fallback behavior must also be checked with the corresponding Flutter tests. Structural parity cannot certify idiomatic translations, grammar or cultural suitability.
 

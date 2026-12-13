@@ -1,0 +1,72 @@
+{
+  "@@locale": "ta",
+  "achievementDescription_wombo_combo_bottoms_up": "ஒவ்வொரு குடிப்பழக்கத்தையும் கண்டறியவும்.",
+  "achievementDescription_wombo_combo_rulebook": "ஒவ்வொரு விதியையும் கண்டறியவும்.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: பாட்டம்ஸ் அப்",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo விதிப்புத்தகம்",
+  "boardModeNormal": "சாதாரணம்",
+  "boardModeWithAlcohol": "மதுவுடன்",
+  "cellRuleTitle": "விதி",
+  "cheers": "சியர்ஸ் 🍻",
+  "communistRoundContent": "கம்யூனிஸ்ட் சுற்று ☭: ஒரு வீரர் குடிக்க வேண்டுமென்றால் அனைவரும் குடிக்க வேண்டும்",
+  "communistRoundTitle": "கம்யூனிஸ்ட் சுற்று!",
+  "drinkActionTitle": "முழுவதும் குடி!",
+  "drinkForEachMissing": "தவறிய ஒவ்வொன்றுக்கும் குடி",
+  "drinkingRules": "மது அருந்துவதற்கான விதிகள்",
+  "drinksHidalgos": "{count, plural, =1{1 கண்ணாடி குடி} other{{count} கண்ணாடிகள் குடி}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 மிடறு குடி} other{{count} மிடறுகள் குடி}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "குடி!",
+  "everyoneDrinks": "அனைவரும் குடிக்கட்டும்!",
+  "everyoneFinishesDrink": "அனைவரும் தங்கள் பானத்தை முடிக்கட்டும்!",
+  "frikiQuestionPenalty": "புதிதாக ஒன்றை சொல்ல முடியாவிட்டாலும் அல்லது மீண்டும் சொன்னாலும், தங்கள் கோப்பையை முழுவதும் குடிக்க வேண்டும்",
+  "hidalgoCount": "{count, plural, =1{1 கண்ணாடி} other{{count} கண்ணாடிகள்}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "தோற்ற அணி குடிக்கும்",
+  "preferenceExplanation": "அனைவரும் பதில் சொல்வார்கள்; குறைந்த எண்ணிக்கையினர் குடிப்பார்கள்",
+  "selectedPlayerDrinks": "தேர்ந்தெடுக்கப்பட்ட வீரர் குடிக்கட்டும்",
+  "sipCount": "{count, plural, =1{1 மிடறு} other{{count} மிடறுகள்}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "அதைச் செய்தவர்களும் அது தங்களுக்குச் செய்யப்பட்டவர்களும் குடிக்கட்டும்! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{பகிர 1 கண்ணாடி வெல்} other{பகிர {count} கண்ணாடிகள் வெல்}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{பகிர 1 மிடறு வெல்} other{பகிர {count} மிடறுகள் வெல்}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

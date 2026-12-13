@@ -1,0 +1,72 @@
+{
+  "@@locale": "nn",
+  "achievementDescription_wombo_combo_bottoms_up": "Oppdag alle drikkeutfordringane.",
+  "achievementDescription_wombo_combo_rulebook": "Oppdag alle reglane.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Skål!",
+  "achievementTitle_wombo_combo_rulebook": "Regelboka til Wombo Combo",
+  "boardModeNormal": "Vanleg",
+  "boardModeWithAlcohol": "Med alkohol",
+  "cellRuleTitle": "Regel",
+  "cheers": "Skål 🍻",
+  "communistRoundContent": "KOMMUNISTRUNDE ☭: viss éin spelar må drikke, drikk alle",
+  "communistRoundTitle": "KOMMUNISTRUNDE!",
+  "drinkActionTitle": "Drikk opp!",
+  "drinkForEachMissing": "Drikk for kvar du manglar",
+  "drinkingRules": "Drikkereglar",
+  "drinksHidalgos": "{count, plural, =1{DRIKK 1 GLAS} other{DRIKK {count} GLAS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{DRIKK 1 SLURK} other{DRIKK {count} SLURKAR}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Drikk!",
+  "everyoneDrinks": "Alle drikk!",
+  "everyoneFinishesDrink": "Alle drikk opp!",
+  "frikiQuestionPenalty": "Den som ikkje kjem på noko eller gjentek eit svar, drikk opp drikka si.",
+  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} glas}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Laget som taper, drikk",
+  "preferenceExplanation": "Alle svarar; mindretalet drikk",
+  "selectedPlayerDrinks": "Den valde spelaren drikk",
+  "sipCount": "{count, plural, =1{1 slurk} other{{count} slurkar}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Dei som HAR gjort det, drikk! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{VINN 1 GLAS Å DELE UT} other{VINN {count} GLAS Å DELE UT}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{VINN 1 SLURK Å DELE UT} other{VINN {count} SLURKAR Å DELE UT}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

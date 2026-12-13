@@ -1,0 +1,72 @@
+{
+  "@@locale": "tr",
+  "achievementDescription_wombo_combo_bottoms_up": "Her içme isteğini keşfedin.",
+  "achievementDescription_wombo_combo_rulebook": "Her kuralı keşfedin.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Alttan Yukarıya",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Kural Kitabı",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Alkollü",
+  "cellRuleTitle": "Kural",
+  "cheers": "Şerefe 🍻",
+  "communistRoundContent": "KOMÜNİST TUR ☭, bir oyuncunun içmesi gerekiyorsa herkes içer",
+  "communistRoundTitle": "KOMÜNİST TUR!",
+  "drinkActionTitle": "İç!",
+  "drinkForEachMissing": "Eksik kalan her biri için iç",
+  "drinkingRules": "İçki kuralları",
+  "drinksHidalgos": "{count, plural, =1{1 BARDAK İÇER} other{{count} BARDAK İÇER}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 YUDUM İÇER} other{{count} YUDUM İÇER}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "İçki!",
+  "everyoneDrinks": "Herkes içer!",
+  "everyoneFinishesDrink": "Herkes içkisini bitirir!",
+  "frikiQuestionPenalty": "Bulamayan ya da tekrar eden içkisini bitirir.",
+  "hidalgoCount": "{count, plural, =1{1 bardak} other{{count} bardak}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Kaybeden takım içer",
+  "preferenceExplanation": "Herkes cevaplar, azınlık içer",
+  "selectedPlayerDrinks": "Seçilen oyuncu içer",
+  "sipCount": "{count, plural, =1{1 yudum} other{{count} yudum}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Bunu yapanlar veya kendilerine yapılanlar içer! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{DAĞITMAK İÇİN 1 BARDAK KAZANIR} other{DAĞITMAK İÇİN {count} BARDAK KAZANIR}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{DAĞITMAK İÇİN 1 YUDUM KAZANIR} other{DAĞITMAK İÇİN {count} YUDUM KAZANIR}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

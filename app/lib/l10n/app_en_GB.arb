@@ -19,13 +19,9 @@
   "appearanceNormalOnly": "Applies to the normal interface; events retain their colours.",
   "appearanceRed": "Red",
   "appearanceTitle": "Appearance",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "With alcohol",
   "christmasGoodTeam": "Good children",
   "christmasNaughtyTeam": "Naughty children",
-  "drinkingRules": "Drinking rules",
   "everyoneWins": "Everyone wins!",
-  "losingTeamDrinks": "The losing team drinks",
   "manageTeam": "Manage team",
   "supportLicenses": "About Wombo Combo",
   "versusTextBoardMatch": "---- and ---- face off in ****"

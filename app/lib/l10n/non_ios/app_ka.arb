@@ -1,0 +1,72 @@
+{
+  "@@locale": "ka",
+  "achievementDescription_wombo_combo_bottoms_up": "აღმოაჩინეთ ყველა სასმელის მოთხოვნა.",
+  "achievementDescription_wombo_combo_rulebook": "აღმოაჩინეთ ყველა წესი.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ქვედა ზემოთ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo რეგლამენტი",
+  "boardModeNormal": "ჩვეულებრივი",
+  "boardModeWithAlcohol": "ალკოჰოლით",
+  "cellRuleTitle": "წესი",
+  "cheers": "გაგვიმარჯოს 🍻",
+  "communistRoundContent": "კომუნისტური რაუნდი ☭: თუ ერთ მოთამაშეს დალევა უწევს, ყველა სვამს",
+  "communistRoundTitle": "კომუნისტური რაუნდი!",
+  "drinkActionTitle": "დალიე!",
+  "drinkForEachMissing": "დალიე თითო გამოტოვებულზე",
+  "drinkingRules": "დალევის წესები",
+  "drinksHidalgos": "{count, plural, =1{დალიე 1 ჭიქა} other{დალიე {count} ჭიქა}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{დალიე 1 ყლუპი} other{დალიე {count} ყლუპი}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "დალიე!",
+  "everyoneDrinks": "ყველა სვამს!",
+  "everyoneFinishesDrink": "ყველა ბოლომდე სვამს თავის სასმელს!",
+  "frikiQuestionPenalty": "ვინც ვერ გაიხსენებს ან გაიმეორებს, თავის ალკოჰოლურ სასმელს ბოლომდე სვამს",
+  "hidalgoCount": "{count, plural, =1{1 ჭიქა} other{{count} ჭიქა}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "დამარცხებული გუნდი სვამს",
+  "preferenceExplanation": "ყველა პასუხობს, უმცირესობა სვამს",
+  "selectedPlayerDrinks": "არჩეული მოთამაშე სვამს",
+  "sipCount": "{count, plural, =1{1 ყლუპი} other{{count} ყლუპი}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ვინც ეს გააკეთა ან ვისაც ეს გაუკეთეს, სვამს! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{იგებ 1 ჭიქას გასაცემად} other{იგებ {count} ჭიქას გასაცემად}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{იგებ 1 ყლუპს გასაცემად} other{იგებ {count} ყლუპს გასაცემად}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

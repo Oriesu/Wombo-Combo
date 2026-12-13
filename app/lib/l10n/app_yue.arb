@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "發掘每個團隊挑戰。",
   "achievementDescription_terrible_decisions_expert": "發現每個可怕嘅決定。",
   "achievementDescription_truth_seeker": "發現每一個真相。",
-  "achievementDescription_wombo_combo_bottoms_up": "發掘每個飲酒提示。",
   "achievementDescription_wombo_combo_champion": "完成一場Wombo Combo嘅遊戲。",
   "achievementDescription_wombo_combo_geek": "發掘每個極客問題。",
-  "achievementDescription_wombo_combo_rulebook": "發掘每條規則。",
   "achievementEasterEgg": "收埋嘅復活節彩蛋",
   "achievementsCount": "{total}中嘅{completed}已經解鎖",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "團隊挑戰冠軍",
   "achievementTitle_terrible_decisions_expert": "可怕嘅決定專家",
   "achievementTitle_truth_seeker": "真定敢：真理尋求者",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo：由底向上",
   "achievementTitle_wombo_combo_champion": "Wombo Combo冠軍",
   "achievementTitle_wombo_combo_geek": "Wombo Combo極客",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo規則書",
   "add": "加入",
   "addNamesHint": "加入名",
   "addNamesUnlockModes": "加入玩家以解鎖更多模式、挑戰同問題",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "藍隊",
-  "boardModeNormal": "普通",
-  "boardModeWithAlcohol": "飲酒模式",
   "bugReportAdditionalInfoHint": "發生咗咩事？你預期會發生咩事？",
   "bugReportAdditionalInfoLabel": "附加資料",
   "bugReportCategoryFunctionality": "運作",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "規則",
   "changesSavedAutomatically": "變更會自動儲存",
-  "cheers": "飲杯 🍻",
   "choose": "揀：",
   "christmasGoodTeam": "乖細路",
   "christmasNaughtyTeam": "曳細路",
-  "communistRoundContent": "共產回合 ☭：如果一個玩家要飲，所有人都要飲",
-  "communistRoundTitle": "共產回合！",
   "congratulations": "恭喜！",
   "continueButton": "繼續",
   "currentPlayers": "目前玩家（{count}）",
@@ -211,35 +201,12 @@
   },
   "discards": "棄牌",
   "drawCard": "抽牌",
-  "drinkActionTitle": "飲晒佢！",
-  "drinkForEachMissing": "每漏一樣就飲一啖",
-  "drinkingRules": "飲酒規則",
-  "drinksHidalgos": "{count, plural, =1{飲 1 杯} other{飲 {count} 杯}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{飲 1 啖} other{飲 {count} 啖}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "飲！",
   "duplicateName": "呢個名已經存在",
   "empty": "空",
   "enterName": "請輸入名",
-  "everyoneDrinks": "個個都飲！",
-  "everyoneFinishesDrink": "個個飲晒自己杯嘢！",
   "everyoneWins": "個個都贏！",
   "firstPlayer": "第一位玩家",
   "fortuneWheel": "幸運輪盤",
-  "frikiQuestionPenalty": "諗唔到或者講重複嘅人飲晒自己杯酒",
   "game321Drink": "3、2、1...！",
   "gameBoardNotConfigured": "錯誤：板未設定",
   "gameDrinkRoulette": "輪盤",
@@ -250,14 +217,6 @@
   "gameTruthDare": "真心話大冒險",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "我從來都冇...",
-  "hidalgoCount": "{count, plural, =1{1 杯} other{{count} 杯}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "開一次 App 就可以啟用 Widget",
   "horseRaceProgressA11y": "{suit}：第{position}階段，共{total}階段",
   "impostorTextAllImpostorsFound": "所有騙子都搵到喇！",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "投票結果",
   "impostorTextVotingTie": "平手：冇人會被淘汰。",
   "lastPlayer": "最後一位玩家",
-  "losingTeamDrinks": "輸咗嗰隊要飲",
   "managePlayers": "管理玩家",
   "managePlayersButton": "管理玩家",
   "manageTeam": "管理隊伍",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "個個都答，少數嗰邊飲",
   "preferenceTitle": "你寧願揀邊樣？",
   "previous": "上一位",
   "privacyOptionsTooltip": "私隱選項",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "第 2 個十二數",
   "rouletteThirdDozen": "第 3 個十二數",
   "secondsRemaining": "秒剩低",
-  "selectedPlayerDrinks": "被揀中嘅玩家飲",
-  "sipCount": "{count, plural, =1{1 啖} other{{count} 啖}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "跳過計時",
   "spinRoulette": "轉輪盤",
   "startRace": "開始賽事",
@@ -458,7 +406,6 @@
   "tapToSkip": "撳一下跳過",
   "teams": "隊伍",
   "thanksForPlaying": "多謝你玩 Wombo Combo！",
-  "thoseWhoDidDrink": "做過或者畀人咁做過嘅人飲！🍻",
   "timeUp": "夠鐘！",
   "truthTitle": "真心話",
   "truthUpper": "真心話",
@@ -583,22 +530,6 @@
   "wait": "等陣...",
   "webLoadGamesFailed": "載入唔到遊戲。檢查你嘅連線。",
   "whatDoYouPreferUpper": "你寧願揀邊樣？",
-  "winsHidalgosToDistribute": "{count, plural, =1{贏 1 杯畀你派} other{贏 {count} 杯畀你派}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{贏 1 啖畀你派} other{贏 {count} 啖畀你派}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "我從來都冇...",
   "rewardShop_reorderPlayers": "調整玩家次序",
   "rewardShop_statistics": "遊戲統計",

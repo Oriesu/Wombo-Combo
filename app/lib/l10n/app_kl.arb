@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Team-imi unammilligassat tamarmik nassaariuk.",
   "achievementDescription_terrible_decisions_expert": "Aalajangernerit pissanganartut tamarmik nassaariuk.",
   "achievementDescription_truth_seeker": "Piviusoq tamaat nassaariuk.",
-  "achievementDescription_wombo_combo_bottoms_up": "Imigassartornissamut piumasaqaatit tamarmik nassaariuk.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo-mik spilleq naammassiuk.",
   "achievementDescription_wombo_combo_geek": "Geek-imik apeqqutit tamarmik nassaariuk.",
-  "achievementDescription_wombo_combo_rulebook": "Maleruagassat tamarmik nassaariuk.",
   "achievementEasterEgg": "Påskep mannia toqqorsimasoq",
   "achievementsCount": "{completed}-imik {total}-mik ammasumik",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Holdini unammilligassani pissartaq",
   "achievementTitle_terrible_decisions_expert": "Terrible Aalajangernerit pillugit immikkut ilisimasalik",
   "achievementTitle_truth_seeker": "Piviusoq imaluunniit Dare: Piviusumik ujaasisoq",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Allat Up",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Pissartanngorniuttoq",
   "achievementTitle_wombo_combo_geek": "Wombo Combo pillugu immikkut ilisimasalik",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Maleruagassaq",
   "add": "Ilannguk",
   "addNamesHint": "Atit ilanngukkit",
   "addNamesUnlockModes": "Pinnguartartunik ilanngussigit periutsit, unammilligassat apeqqutillu amerlanerit ammarniarlugit",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Holdi Tungujortoq",
-  "boardModeNormal": "Nalinginnaasoq",
-  "boardModeWithAlcohol": "Imigassalik",
   "bugReportAdditionalInfoHint": "Suna piva? Suna pisoqarnissaa naatsorsuutigiviuk?",
   "bugReportAdditionalInfoLabel": "Paasissutissat ilassutaasut",
   "bugReportCategoryFunctionality": "Atuuffik",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Malittarisassaq",
   "changesSavedAutomatically": "Allannguutit nammineerlutik toqqorneqartarput",
-  "cheers": "Kasuutta! 🍻",
   "choose": "Toqqaruk:",
   "christmasGoodTeam": "Meeqqat naalattut",
   "christmasNaughtyTeam": "Meeqqat naalanngitsut",
-  "communistRoundContent": "KOMMUNISTISK RUNDI ☭, pinnguartoq ataaseq imissappat tamarmik imissapput",
-  "communistRoundTitle": "KOMMUNISTISK RUNDI!",
   "congratulations": "Pilluarit!",
   "continueButton": "Ingerlaqqigit",
   "currentPlayers": "Pinnguartut Maanna ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Igitassat",
   "drawCard": "Kortimik tigusigit",
-  "drinkActionTitle": "Imerit!",
-  "drinkForEachMissing": "Ataaseq amigaatigigukku imerit",
-  "drinkingRules": "Imigassartornermut malittarisassat",
-  "drinksHidalgos": "{count, plural, =1{IMERFIK 1 NUNGULLUGU IMERUK} other{IMERFIIT {count} NUNGULLUGIT IMERUK}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{ATAASIARLUNI IMERIT} other{{count}-RIARLUNI IMERIT}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Imerit!",
   "duplicateName": "Ateq taanna pioreerpoq",
   "empty": "Imaanngilaq",
   "enterName": "Ateq allaguk",
-  "everyoneDrinks": "Tamarmik imissapput!",
-  "everyoneFinishesDrink": "Tamarmik imigassartik nungullugu imissavaat!",
   "everyoneWins": "Tamarmik ajugaapput!",
   "firstPlayer": "Pinnguartoq Siulleq",
   "fortuneWheel": "Iluatsitsinerup kaavitittagaa",
-  "frikiQuestionPenalty": "Taaguisinnaajunnaartoq imaluunniit uteqqittoq imigassani nungullugu imissaaq",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Kukkuneq: Board-i aaqqissuunneqanngilaq",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Ilumoortoq imaluunniit Unammilligassaq",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Suliarisimanngisaannarpunga...",
-  "hidalgoCount": "{count, plural, =1{imerfik 1} other{imerfiit {count}}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Widgeti atulersinniarlugu appi ataasiarlugu ammaruk",
   "horseRaceProgressA11y": "{suit}: immikkoortoq {position} / {total}",
   "impostorTextAllImpostorsFound": "Peqquserlussimasut tamarmik nassaarineqarput!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Qinersinermi inernerit",
   "impostorTextVotingTie": "Tie: kialluunniit eliminateqanngilaq.",
   "lastPlayer": "Pinnguartoq Kingulleq",
-  "losingTeamDrinks": "Holdi ajorsartoq imissaaq",
   "managePlayers": "Pinnguartut Aqutsukkit",
   "managePlayersButton": "Pinnguartut Aqutsukkit",
   "manageTeam": "Holdi aqullugu",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Tamarmik akissapput, ikinnerussuteqartut imissapput",
   "preferenceTitle": "Suna toqqassavit?",
   "previous": "Siuliani",
   "privacyOptionsTooltip": "Inuttut periarfissat",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "12-it aappaat",
   "rouletteThirdDozen": "12-it pingajuat",
   "secondsRemaining": "sekundit sinneruttut",
-  "selectedPlayerDrinks": "Pinnguartoq toqqagaq imissaaq",
-  "sipCount": "{count, plural, =1{imerneq 1} other{imernerit {count}}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Timeri qaangiinnaruk",
   "spinRoulette": "Roulette Kaavitiguk",
   "startRace": "Sukkaniunneq aallartiguk",
@@ -458,7 +406,6 @@
   "tapToSkip": "Qaangiinnarniarlugu tooruk",
   "teams": "Holdit",
   "thanksForPlaying": "Wombo Combo pinnguaqatigigassi qujanaq!",
-  "thoseWhoDidDrink": "Taamaaliorsimasut imaluunniit taamaaliorfigineqarsimasut imissapput! 🍻",
   "timeUp": "Piffissaq naavoq!",
   "truthTitle": "Ilumoortoq",
   "truthUpper": "ILUMOORTOQ",
@@ -583,22 +530,6 @@
   "wait": "Utaqqigit...",
   "webLoadGamesFailed": "Spillit ikkussinnaanngilai. Attaveqarnerit misissukkit.",
   "whatDoYouPreferUpper": "SUNA TOQQASSAVIT?",
-  "winsHidalgosToDistribute": "{count, plural, =1{IMERFIMMIK 1-MIK TUNNIUSSASSAMIK AJUGAAVOQ} other{IMERFINNIK {count}-NIK TUNNIUSSASSAMIK AJUGAAVOQ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{IMERNERMIK 1-MIK TUNNIUSSASSAMIK AJUGAAVOQ} other{IMERNERNIK {count}-NIK TUNNIUSSASSAMIK AJUGAAVOQ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "SULIARISIMANNGISAANNARPUNGA...",
   "rewardShop_reorderPlayers": "Spillertut tulleriinnerat allanngortiguk",
   "rewardShop_statistics": "Spillip kisitsisitigut paasissutissartai",

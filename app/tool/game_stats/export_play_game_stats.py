@@ -14,6 +14,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 APP = HERE.parent.parent
+sys.path.insert(0, str(APP.parent))
+from scripts.localization.arb_catalogs import load_non_ios_arb
+
 ARB_DIR = APP / "lib" / "l10n"
 ASSET_DIR = APP / "assets"
 LABELS = json.loads((HERE / "labels.json").read_text(encoding="utf-8"))
@@ -159,13 +162,13 @@ class Localizer:
             raise ValueError(f"Unsupported Play Console locale: {locale}")
         self.locale = locale
         self.words = LABELS[base]
-        self.arb = json.loads((ARB_DIR / f"app_{base}.arb").read_text(encoding="utf-8"))
+        self.arb = load_non_ios_arb(ARB_DIR / f"app_{base}.arb")
         # Respect regional wording when the game's corresponding ARB exists.
         # Regional ARBs are partial overlays; missing keys inherit the base.
         regional = ARB_DIR / f"app_{locale.replace('-', '_')}.arb"
         if regional.is_file() and regional.name != f"app_{base}.arb":
-            self.arb.update(json.loads(regional.read_text(encoding="utf-8")))
-        self.fallback = json.loads((ARB_DIR / "app_en.arb").read_text(encoding="utf-8"))
+            self.arb.update(load_non_ios_arb(regional))
+        self.fallback = load_non_ios_arb(ARB_DIR / "app_en.arb")
         self.missing = set()
 
     def word(self, key):

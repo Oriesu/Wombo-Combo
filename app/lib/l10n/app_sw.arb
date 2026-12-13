@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Gundua kila changamoto ya timu.",
   "achievementDescription_terrible_decisions_expert": "Gundua kila uamuzi mbaya.",
   "achievementDescription_truth_seeker": "Gundua kila ukweli.",
-  "achievementDescription_wombo_combo_bottoms_up": "Gundua kila ombi la kunywa.",
   "achievementDescription_wombo_combo_champion": "Maliza mchezo wa Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Gundua kila swali la geek.",
-  "achievementDescription_wombo_combo_rulebook": "Gundua kila sheria.",
   "achievementEasterEgg": "Yai la Pasaka lililofichwa",
   "achievementsCount": "{completed} kati ya {total} zimefunguliwa",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Timu Changamoto Bingwa",
   "achievementTitle_terrible_decisions_expert": "Mtaalam wa Maamuzi ya kutisha",
   "achievementTitle_truth_seeker": "Ukweli au Uthubutu: Mtafuta Ukweli",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bottoms Juu",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Bingwa",
   "achievementTitle_wombo_combo_geek": "Mtaalamu wa Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Kitabu cha Kanuni",
   "add": "Ongeza",
   "addNamesHint": "Ongeza majina",
   "addNamesUnlockModes": "Ongeza wachezaji ili kufungua hali zaidi, changamoto na maswali",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Timu ya bluu",
-  "boardModeNormal": "Kawaida",
-  "boardModeWithAlcohol": "Na pombe",
   "bugReportAdditionalInfoHint": "Nini kilitokea? Ulitarajia nini kitokee?",
   "bugReportAdditionalInfoLabel": "Taarifa za ziada",
   "bugReportCategoryFunctionality": "Utendaji",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Sheria",
   "changesSavedAutomatically": "Mabadiliko yanahifadhiwa kiotomatiki",
-  "cheers": "Afya 🍻",
   "choose": "Chagua:",
   "christmasGoodTeam": "Watoto wazuri",
   "christmasNaughtyTeam": "Watoto watundu",
-  "communistRoundContent": "RAUNDI YA KIKOMUNISTI ☭: mchezaji mmoja akitakiwa kunywa, wote wanakunywa",
-  "communistRoundTitle": "RAUNDI YA KIKOMUNISTI!",
   "congratulations": "Hongera!",
   "continueButton": "Endelea",
   "currentPlayers": "Wachezaji wa sasa ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Kadi zilizotupwa",
   "drawCard": "Chukua kadi",
-  "drinkActionTitle": "Kunywa yote!",
-  "drinkForEachMissing": "Kunywa kwa kila kimoja ulichokosa",
-  "drinkingRules": "Kanuni za kunywa pombe",
-  "drinksHidalgos": "{count, plural, =1{KUNYWA GLASI 1} other{KUNYWA GLASI {count}}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{KUNYWA FUNDA 1} other{KUNYWA MAFUNDA {count}}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Kunywa!",
   "duplicateName": "Jina hili tayari lipo",
   "empty": "Tupu",
   "enterName": "Tafadhali weka jina",
-  "everyoneDrinks": "Kila mtu anakunywa!",
-  "everyoneFinishesDrink": "Kila mtu anamaliza kinywaji chake!",
   "everyoneWins": "Kila mtu anashinda!",
   "firstPlayer": "Mchezaji wa kwanza",
   "fortuneWheel": "Gurudumu la Bahati",
-  "frikiQuestionPenalty": "Anayeshindwa kutaja mpya au akarudia, amalize kinywaji chake.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Hitilafu: Ubao haujasanidiwa",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Ukweli au changamoto",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Sijawahi...",
-  "hidalgoCount": "{count, plural, =1{glasi 1} other{glasi {count}}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Fungua programu mara moja ili kuwezesha wijeti",
   "horseRaceProgressA11y": "{suit}: hatua ya {position} kati ya {total}",
   "impostorTextAllImpostorsFound": "Walaghai wote walipatikana!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Matokeo ya kupiga kura",
   "impostorTextVotingTie": "Tie: hakuna mtu anayeondolewa.",
   "lastPlayer": "Mchezaji wa mwisho",
-  "losingTeamDrinks": "Timu iliyoshindwa inakunywa",
   "managePlayers": "Dhibiti wachezaji",
   "managePlayersButton": "Dhibiti wachezaji",
   "manageTeam": "Simamia timu",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Kila mtu anajibu, walio wachache wanakunywa",
   "preferenceTitle": "Ungechagua kipi?",
   "previous": "Iliyotangulia",
   "privacyOptionsTooltip": "Chaguzi za faragha",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Dazeni ya 2",
   "rouletteThirdDozen": "Dazeni ya 3",
   "secondsRemaining": "sekunde zimebaki",
-  "selectedPlayerDrinks": "Mchezaji aliyechaguliwa anakunywa",
-  "sipCount": "{count, plural, =1{mafunda 1} other{mafunda {count}}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Ruka kipima muda",
   "spinRoulette": "Zungusha roulette",
   "startRace": "Anza mbio",
@@ -458,7 +406,6 @@
   "tapToSkip": "Gusa ili kuruka",
   "teams": "Timu",
   "thanksForPlaying": "Asante kwa kucheza Wombo Combo!",
-  "thoseWhoDidDrink": "Wale waliofanya hivyo au waliofanyiwa hivyo wanakunywa! 🍻",
   "timeUp": "Muda umeisha!",
   "truthTitle": "Ukweli",
   "truthUpper": "UKWELI",
@@ -583,22 +530,6 @@
   "wait": "Subiri...",
   "webLoadGamesFailed": "Haikuweza kupakia michezo. Angalia muunganisho wako.",
   "whatDoYouPreferUpper": "UNGECHAGUA KIPI?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ANASHINDA GLASI 1 YA KUTOA} other{ANASHINDA GLASI {count} ZA KUTOA}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ANASHINDA FUNDA 1 LA KUTOA} other{ANASHINDA MAFUNDA {count} YA KUTOA}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "SIJAWAHI...",
   "rewardShop_reorderPlayers": "Badili mpangilio wa wachezaji",
   "rewardShop_statistics": "Takwimu za mchezo",

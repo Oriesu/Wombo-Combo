@@ -1,0 +1,72 @@
+{
+  "@@locale": "be",
+  "achievementDescription_wombo_combo_bottoms_up": "Адкрыйце для сябе кожную падказку аб напоі.",
+  "achievementDescription_wombo_combo_rulebook": "Адкрыйце для сябе кожнае правіла.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Знізу ўверх",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Правілы",
+  "boardModeNormal": "Звычайны",
+  "boardModeWithAlcohol": "З алкаголем",
+  "cellRuleTitle": "Правіла",
+  "cheers": "Будзьма 🍻",
+  "communistRoundContent": "КАМУНІСТЫЧНЫ РАЎНД ☭: калі піць павінен адзін, п’юць усе",
+  "communistRoundTitle": "КАМУНІСТЫЧНЫ РАЎНД!",
+  "drinkActionTitle": "Выпі!",
+  "drinkForEachMissing": "Пі за кожную неназваную",
+  "drinkingRules": "Правілы ўжывання алкаголю",
+  "drinksHidalgos": "{count, plural, one{ВЫПІ {count} ШКЛЯНКУ} few{ВЫПІ {count} ШКЛЯНКІ} many{ВЫПІ {count} ШКЛЯНАК} other{ВЫПІ {count} ШКЛЯНКІ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, one{ВЫПІ {count} ГЛЫТОК} few{ВЫПІ {count} ГЛЫТКІ} many{ВЫПІ {count} ГЛЫТКОЎ} other{ВЫПІ {count} ГЛЫТКА}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Пі!",
+  "everyoneDrinks": "П’юць усе!",
+  "everyoneFinishesDrink": "Усе дапіваюць свой напой!",
+  "frikiQuestionPenalty": "Хто не можа прыдумаць адказ або паўтараецца, дапівае свой напой.",
+  "hidalgoCount": "{count, plural, one{{count} шклянка} few{{count} шклянкі} many{{count} шклянак} other{{count} шклянкі}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Каманда, якая прайграла, п’е",
+  "preferenceExplanation": "Адказваюць усе, меншасць п’е",
+  "selectedPlayerDrinks": "Выбраны гулец п’е",
+  "sipCount": "{count, plural, one{{count} глыток} few{{count} глыткі} many{{count} глыткоў} other{{count} глытка}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Тыя, хто ГЭТА рабіў, п’юць! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, one{ВЫЙГРАЕ {count} ШКЛЯНКУ, КАБ РАЗДАЦЬ} few{ВЫЙГРАЕ {count} ШКЛЯНКІ, КАБ РАЗДАЦЬ} many{ВЫЙГРАЕ {count} ШКЛЯНАК, КАБ РАЗДАЦЬ} other{ВЫЙГРАЕ {count} ШКЛЯНКІ, КАБ РАЗДАЦЬ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, one{ВЫЙГРАЕ {count} ГЛЫТОК, КАБ РАЗДАЦЬ} few{ВЫЙГРАЕ {count} ГЛЫТКІ, КАБ РАЗДАЦЬ} many{ВЫЙГРАЕ {count} ГЛЫТКОЎ, КАБ РАЗДАЦЬ} other{ВЫЙГРАЕ {count} ГЛЫТКА, КАБ РАЗДАЦЬ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

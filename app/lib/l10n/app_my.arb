@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "အသင်းစိန်ခေါ်မှုတိုင်းကို ရှာဖွေပါ။",
   "achievementDescription_terrible_decisions_expert": "ကြောက်စရာကောင်းတဲ့ ဆုံးဖြတ်ချက်တိုင်းကို ရှာဖွေပါ။",
   "achievementDescription_truth_seeker": "အမှန်တရားတိုင်းကို ရှာဖွေပါ။",
-  "achievementDescription_wombo_combo_bottoms_up": "သောက်သုံးရန် အချက်တိုင်းကို ရှာဖွေပါ။",
   "achievementDescription_wombo_combo_champion": "Wombo Combo ဂိမ်းကို အပြီးသတ်ပါ။",
   "achievementDescription_wombo_combo_geek": "ထူးထူးခြားခြား မေးခွန်းတိုင်းကို ရှာဖွေပါ။",
-  "achievementDescription_wombo_combo_rulebook": "စည်းကမ်းတိုင်းကို ရှာဖွေပါ။",
   "achievementEasterEgg": "ဝှက်ထားသော အီစတာဥ",
   "achievementsCount": "{completed} ၏ {total} ကိုသော့ဖွင့်ထားသည်။",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "အဖွဲ့လိုက်စိန်ခေါ်မှု ချန်ပီယံ",
   "achievementTitle_terrible_decisions_expert": "ကြောက်မက်ဖွယ်ကောင်းသော ဆုံးဖြတ်ချက်များ ကျွမ်းကျင်သူ",
   "achievementTitle_truth_seeker": "အမှန်တရား သို့မဟုတ် ရဲရဲ- အမှန်တရားရှာဖွေသူ",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo- အောက်ထပ်",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ချန်ပီယံ",
   "achievementTitle_wombo_combo_geek": "Wombo Combo ဝါသနာရှင်",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo စည်းကမ်းစာအုပ်",
   "add": "ထည့်မည်",
   "addNamesHint": "အမည်များ ထည့်ပါ",
   "addNamesUnlockModes": "နောက်ထပ်ဂိမ်းမုဒ်များ၊ စိန်ခေါ်မှုများနှင့် မေးခွန်းများကို ဖွင့်ရန် ကစားသမားများ ထည့်ပါ",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "အပြာအသင်း",
-  "boardModeNormal": "ပုံမှန်",
-  "boardModeWithAlcohol": "အရက်ပါ",
   "bugReportAdditionalInfoHint": "ဘာဖြစ်ခဲ့သလဲ။ ဘာဖြစ်မယ်လို့ မျှော်လင့်ခဲ့သလဲ။",
   "bugReportAdditionalInfoLabel": "အပိုအချက်အလက်",
   "bugReportCategoryFunctionality": "လုပ်ဆောင်မှု",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "စည်းကမ်း",
   "changesSavedAutomatically": "ပြောင်းလဲမှုများကို အလိုအလျောက် သိမ်းသည်",
-  "cheers": "ချီးယားစ် 🍻",
   "choose": "ရွေးပါ:",
   "christmasGoodTeam": "ကလေးလိမ္မာများ",
   "christmasNaughtyTeam": "ကလေးဆိုးများ",
-  "communistRoundContent": "ကွန်မြူနစ် အလှည့် ☭: ကစားသမားတစ်ယောက် သောက်ရရင် အားလုံး သောက်",
-  "communistRoundTitle": "ကွန်မြူနစ် အလှည့်!",
   "congratulations": "ဂုဏ်ယူပါတယ်!",
   "continueButton": "ဆက်မည်",
   "currentPlayers": "လက်ရှိ ကစားသမားများ ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "ပစ်ထားသော ကတ်များ",
   "drawCard": "ကတ်ဆွဲမည်",
-  "drinkActionTitle": "အကုန်သောက်!",
-  "drinkForEachMissing": "မပြောနိုင်သမျှ တစ်ခုစီအတွက် သောက်",
-  "drinkingRules": "အရက်သောက်ခြင်း စည်းမျဉ်းများ",
-  "drinksHidalgos": "{count, plural, =1{1 ခွက် သောက်} other{{count} ခွက် သောက်}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 ငုံ သောက်} other{{count} ငုံ သောက်}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "သောက်!",
   "duplicateName": "ဒီအမည် ရှိပြီးသားပါ",
   "empty": "အလွတ်",
   "enterName": "အမည်တစ်ခု ထည့်ပါ",
-  "everyoneDrinks": "အားလုံး သောက်!",
-  "everyoneFinishesDrink": "အားလုံး ကိုယ့်အရက်ကို အကုန်သောက်!",
   "everyoneWins": "အားလုံးအနိုင်ရသည်!",
   "firstPlayer": "ပထမ ကစားသမား",
   "fortuneWheel": "ကံကောင်းခြင်းဘီး",
-  "frikiQuestionPenalty": "စဉ်းစားမရသူ ဒါမှမဟုတ် ထပ်ပြောမိသူ ကိုယ့်ခွက်ကိုကုန်အောင်သောက်။",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "အမှားအယွင်း- ဘုတ်အဖွဲ့ကို ပြင်ဆင်မထားပါ။",
   "gameDrinkRoulette": "ရူလက်",
@@ -250,14 +217,6 @@
   "gameTruthDare": "အမှန်တရား သို့မဟုတ် စိန်ခေါ်မှု",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "ကျွန်တော်/ကျွန်မ ဘယ်တော့မှ...",
-  "hidalgoCount": "{count, plural, =1{တစ်ခွက် 1} other{တစ်ခွက် {count}}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "ဝစ်ဂျက်ကို ဖွင့်ရန် အက်ပ်ကို တစ်ကြိမ် ဖွင့်ပါ",
   "horseRaceProgressA11y": "{suit}: အဆင့် {total} အနက် {position}",
   "impostorTextAllImpostorsFound": "အယောင်ဆောင်သူအားလုံးကို တွေ့ရှိခဲ့သည်။",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "မဲစာရင်း",
   "impostorTextVotingTie": "Tie: ဘယ်သူမှ မဖယ်ပေးဘူး။",
   "lastPlayer": "နောက်ဆုံး ကစားသမား",
-  "losingTeamDrinks": "ရှုံးတဲ့အသင်း သောက်ရမယ်",
   "managePlayers": "ကစားသမားများ စီမံမည်",
   "managePlayersButton": "ကစားသမားများ စီမံမည်",
   "manageTeam": "အသင်းကို စီမံရန်",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "အားလုံး ဖြေမယ်၊ လူနည်းစု သောက်",
   "preferenceTitle": "ဘယ်ဟာကို ရွေးမလဲ?",
   "previous": "ယခင်",
   "privacyOptionsTooltip": "ကိုယ်ရေးကိုယ်တာ ရွေးစရာများ",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "ဒုတိယ ၁၂ လုံး",
   "rouletteThirdDozen": "တတိယ ၁၂ လုံး",
   "secondsRemaining": "စက္ကန့် ကျန်",
-  "selectedPlayerDrinks": "ရွေးထားသော ကစားသမား သောက်",
-  "sipCount": "{count, plural, =1{တစ်ငုံ 1} other{တစ်ငုံ {count}}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "အချိန်မှတ် ကျော်မည်",
   "spinRoulette": "ရူလက် လှည့်မည်",
   "startRace": "ပြိုင်ပွဲ စမည်",
@@ -458,7 +406,6 @@
   "tapToSkip": "ကျော်ရန် နှိပ်ပါ",
   "teams": "အသင်းများ",
   "thanksForPlaying": "Wombo Combo ကစားပေးလို့ ကျေးဇူးတင်ပါတယ်!",
-  "thoseWhoDidDrink": "လုပ်ဖူးသူတွေရော ကိုယ့်အပေါ် လုပ်ခံဖူးသူတွေရော သောက်ရမယ်! 🍻",
   "timeUp": "အချိန်ကုန်ပြီ!",
   "truthTitle": "အမှန်တရား",
   "truthUpper": "အမှန်တရား",
@@ -583,22 +530,6 @@
   "wait": "စောင့်ပါ...",
   "webLoadGamesFailed": "ဂိမ်းများကို ဖွင့်၍မရပါ။ သင်၏ချိတ်ဆက်မှုကိုစစ်ဆေးပါ။",
   "whatDoYouPreferUpper": "ဘယ်ဟာကို ရွေးမလဲ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ပေးဖို့ 1 ခွက် နိုင်} other{ပေးဖို့ {count} ခွက် နိုင်}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ပေးဖို့ 1 ငုံ နိုင်} other{ပေးဖို့ {count} ငုံ နိုင်}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ကျွန်တော်/ကျွန်မ ဘယ်တော့မှ...",
   "rewardShop_reorderPlayers": "ကစားသူအစီအစဉ် ပြောင်းရန်",
   "rewardShop_statistics": "ဂိမ်းစာရင်းအင်း",

@@ -1,0 +1,72 @@
+{
+  "@@locale": "es",
+  "achievementDescription_wombo_combo_bottoms_up": "Descubre todas las frases de beber.",
+  "achievementDescription_wombo_combo_rulebook": "Descubre todas las reglas.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ¡salud!",
+  "achievementTitle_wombo_combo_rulebook": "Manual de Wombo Combo",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Con alcohol",
+  "cellRuleTitle": "Regla",
+  "cheers": "Salud 🍻",
+  "communistRoundContent": "RONDA COMUNISTA ☭, si a un jugador le toca beber, beben todos",
+  "communistRoundTitle": "¡RONDA COMUNISTA!",
+  "drinkActionTitle": "¡A beber!",
+  "drinkForEachMissing": "Bebe por cada una que te falte",
+  "drinkingRules": "Reglas de beber",
+  "drinksHidalgos": "{count, plural, =1{BEBE 1 COPA} other{BEBE {count} COPAS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{BEBE 1 TRAGO} other{BEBE {count} TRAGOS}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "¡Bebida!",
+  "everyoneDrinks": "¡Todos beben!",
+  "everyoneFinishesDrink": "¡Todos se acaban su copa!",
+  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el vaso",
+  "hidalgoCount": "{count, plural, =1{1 copa} other{{count} copas}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "El equipo perdedor bebe",
+  "preferenceExplanation": "Todos responden, la minoría bebe",
+  "selectedPlayerDrinks": "El elegido bebe",
+  "sipCount": "{count, plural, =1{1 trago} other{{count} tragos}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "¡Quienes lo hayan hecho o se lo hayan hecho beben! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{GANA 1 COPA PARA REPARTIR} other{GANA {count} COPAS PARA REPARTIR}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{GANA 1 TRAGO PARA REPARTIR} other{GANA {count} TRAGOS PARA REPARTIR}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

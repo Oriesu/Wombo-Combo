@@ -1,0 +1,72 @@
+{
+  "@@locale": "as",
+  "achievementDescription_wombo_combo_bottoms_up": "প্ৰতিটো মদ্যপানৰ প্ৰমপ্ট আৱিষ্কাৰ কৰক।",
+  "achievementDescription_wombo_combo_rulebook": "প্ৰতিটো নিয়ম আৱিষ্কাৰ কৰক।",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: তলৰ পৰা ওপৰলৈ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo নিয়মাৱলী",
+  "boardModeNormal": "সাধাৰণ",
+  "boardModeWithAlcohol": "মদৰ সৈতে",
+  "cellRuleTitle": "নিয়ম",
+  "cheers": "চিয়াৰ্ছ 🍻",
+  "communistRoundContent": "কমিউনিষ্ট ৰাউণ্ড ☭: এজন খেলুৱৈয়ে খাব লাগিলে সকলোৱে খায়",
+  "communistRoundTitle": "কমিউনিষ্ট ৰাউণ্ড!",
+  "drinkActionTitle": "শেষলৈকে খাওক!",
+  "drinkForEachMissing": "প্ৰতিটো বাদ পৰাৰ বাবে খাওক",
+  "drinkingRules": "সুৰাপানৰ নিয়ম",
+  "drinksHidalgos": "{count, plural, =1{১ গিলাচ খাওক} other{{count} গিলাচ খাওক}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{১ চুমুক খাওক} other{{count} চুমুক খাওক}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "খাওক!",
+  "everyoneDrinks": "সকলোৱে খাওক!",
+  "everyoneFinishesDrink": "সকলোৱে নিজৰ পানীয় শেষ কৰক!",
+  "frikiQuestionPenalty": "যিয়ে নতুন নাম ক'ব নোৱাৰে বা পুনৰায় কয়, নিজৰ গিলাচ শেষ কৰিব",
+  "hidalgoCount": "{count, plural, =1{১ গিলাচ} other{{count} গিলাচ}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "পৰাজিত দলটোৱে পান কৰে",
+  "preferenceExplanation": "সকলোৱে উত্তৰ দিয়ে; সংখ্যালঘু দলটোৱে খায়",
+  "selectedPlayerDrinks": "বাছনি কৰা খেলুৱৈয়ে খাওক",
+  "sipCount": "{count, plural, =1{১ চুমুক} other{{count} চুমুক}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "যিসকলে এইটো কৰিছে বা যিসকলৰ লগত এইটো কৰা হৈছে তেওঁলোকে খাওক! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{বিলাবলৈ ১ গিলাচ জিকক} other{বিলাবলৈ {count} গিলাচ জিকক}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{বিলাবলৈ ১ চুমুক জিকক} other{বিলাবলৈ {count} চুমুক জিকক}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Skopri kull sfida tat-tim.",
   "achievementDescription_terrible_decisions_expert": "Skopri kull deċiżjoni terribbli.",
   "achievementDescription_truth_seeker": "Skopri kull verità.",
-  "achievementDescription_wombo_combo_bottoms_up": "Skopri kull pront tax-xorb.",
   "achievementDescription_wombo_combo_champion": "Temm logħba Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Skopri kull mistoqsija geek.",
-  "achievementDescription_wombo_combo_rulebook": "Skopri kull regola.",
   "achievementEasterEgg": "Bajda tal-Għid moħbija",
   "achievementsCount": "{completed} ta' {total} jinfetaħ",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Rebbieħ tal-isfidi tat-tim",
   "achievementTitle_terrible_decisions_expert": "Espert tad-Deċiżjonijiet Terribbli",
   "achievementTitle_truth_seeker": "Verità jew Dare: Ifittex il-Verità",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Qlien 'l fuq",
   "achievementTitle_wombo_combo_champion": "Rebbieħ ta’ Wombo Combo",
   "achievementTitle_wombo_combo_geek": "Espert ta’ Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Ktieb tar-Regoli",
   "add": "Żid",
   "addNamesHint": "Żid ismijiet",
   "addNamesUnlockModes": "Żid plejers biex tiftaħ aktar modi, sfidi u mistoqsijiet",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Tim blu",
-  "boardModeNormal": "Normali",
-  "boardModeWithAlcohol": "Bl-alkoħol",
   "bugReportAdditionalInfoHint": "X'ġara? X'kont qed tistenna li jiġri?",
   "bugReportAdditionalInfoLabel": "Informazzjoni addizzjonali",
   "bugReportCategoryFunctionality": "Funzjonament",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regola",
   "changesSavedAutomatically": "Il-bidliet jiġu salvati awtomatikament",
-  "cheers": "Saħħa 🍻",
   "choose": "Agħżel:",
   "christmasGoodTeam": "Tfal bravi",
   "christmasNaughtyTeam": "Tfal imqarbin",
-  "communistRoundContent": "RAWND KOMUNISTA ☭: jekk plejer wieħed irid jixrob, jixrob kulħadd",
-  "communistRoundTitle": "RAWND KOMUNISTA!",
   "congratulations": "Prosit!",
   "continueButton": "Kompli",
   "currentPlayers": "Plejers attwali ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Karti mormija",
   "drawCard": "Iġbed karta",
-  "drinkActionTitle": "Ixrobha!",
-  "drinkForEachMissing": "Ixrob għal kull waħda li tonqos",
-  "drinkingRules": "Regoli tax-xorb",
-  "drinksHidalgos": "{count, plural, =1{IXROB TAZZA 1} other{IXROB {count} TAZZI}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{IXROB BELGĦA 1} other{IXROB {count} BELGĦAT}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Ixrob!",
   "duplicateName": "Dan l-isem diġà jeżisti",
   "empty": "Vojt",
   "enterName": "Jekk jogħġbok daħħal isem",
-  "everyoneDrinks": "Kulħadd jixrob!",
-  "everyoneFinishesDrink": "Kulħadd jispiċċa x-xarba tiegħu!",
   "everyoneWins": "Kulħadd jirbaħ!",
   "firstPlayer": "L-ewwel plejer",
   "fortuneWheel": "Rota tax-xorti",
-  "frikiQuestionPenalty": "Min jeħel jew jirrepeti jispiċċa t-tazza.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Żball: Bord mhux konfigurat",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Verità jew sfida",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Qatt ma...",
-  "hidalgoCount": "{count, plural, =1{tazza 1} other{{count} tazzi}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Iftaħ l-app darba biex tattiva l-widget",
   "horseRaceProgressA11y": "{suit}: stadju {position} minn {total}",
   "impostorTextAllImpostorsFound": "L-imposturi kollha nstabu!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Riżultati tal-votazzjoni",
   "impostorTextVotingTie": "Tie: ħadd ma jiġi eliminat.",
   "lastPlayer": "L-aħħar plejer",
-  "losingTeamDrinks": "It-tim li jitlef jixrob",
   "managePlayers": "Immaniġġja l-plejers",
   "managePlayersButton": "Immaniġġja l-plejers",
   "manageTeam": "Immaniġġja t-tim",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Kulħadd iwieġeb, il-minoranza tixrob",
   "preferenceTitle": "Xi tippreferi?",
   "previous": "Ta’ qabel",
   "privacyOptionsTooltip": "Għażliet ta' privatezza",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "It-tieni tużżana",
   "rouletteThirdDozen": "It-tielet tużżana",
   "secondsRemaining": "sekondi fadal",
-  "selectedPlayerDrinks": "Il-plejer magħżul jixrob",
-  "sipCount": "{count, plural, =1{belgħa 1} other{{count} belgħat}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Aqbeż it-tajmer",
   "spinRoulette": "Dawwar ir-roulette",
   "startRace": "Ibda t-tiġrija",
@@ -458,7 +406,6 @@
   "tapToSkip": "Mess biex taqbeż",
   "teams": "Timijiet",
   "thanksForPlaying": "Grazzi talli lgħabtu Wombo Combo!",
-  "thoseWhoDidDrink": "Dawk li għamluha jew li saritilhom jixorbu! 🍻",
   "timeUp": "Il-ħin spiċċa!",
   "truthTitle": "Verità",
   "truthUpper": "VERITÀ",
@@ -583,22 +530,6 @@
   "wait": "Stenna...",
   "webLoadGamesFailed": "Ma setgħetx tagħbija logħob. Iċċekkja l-konnessjoni tiegħek.",
   "whatDoYouPreferUpper": "XI TIPPREĊEDI?",
-  "winsHidalgosToDistribute": "{count, plural, =1{TIRBAĦ TAZZA 1 BIEX TAGĦTIHA} other{TIRBAĦ {count} TAZZI BIEX TAGĦTIHOM}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{TIRBAĦ BELGĦA 1 BIEX TAGĦTIHA} other{TIRBAĦ {count} BELGĦAT BIEX TAGĦTIHOM}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "QATT MA...",
   "rewardShop_reorderPlayers": "Ibdel l-ordni tal-plejers",
   "rewardShop_statistics": "Statistika tal-logħba",

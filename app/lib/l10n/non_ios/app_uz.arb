@@ -1,0 +1,72 @@
+{
+  "@@locale": "uz",
+  "achievementDescription_wombo_combo_bottoms_up": "Har bir ichimlik taklifini bilib oling.",
+  "achievementDescription_wombo_combo_rulebook": "Har bir qoidani bilib oling.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Pastdan yuqoriga",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Qoidalar kitobi",
+  "boardModeNormal": "Oddiy",
+  "boardModeWithAlcohol": "Alkogol bilan",
+  "cellRuleTitle": "Qoida",
+  "cheers": "Sog‘liq uchun 🍻",
+  "communistRoundContent": "KOMMUNISTIK RAUND ☭: bir o‘yinchi ichishi kerak bo‘lsa, hamma ichadi",
+  "communistRoundTitle": "KOMMUNISTIK RAUND!",
+  "drinkActionTitle": "Ichib yubor!",
+  "drinkForEachMissing": "Ayta olmagan har biri uchun ich",
+  "drinkingRules": "Spirtli ichimlik ichish qoidalari",
+  "drinksHidalgos": "{count, plural, =1{1 STAKAN ICH} other{{count} STAKAN ICH}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 QULTUM ICH} other{{count} QULTUM ICH}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ich!",
+  "everyoneDrinks": "Hamma ichadi!",
+  "everyoneFinishesDrink": "Hamma ichimligini tugatadi!",
+  "frikiQuestionPenalty": "Bilmay qolgan yoki takrorlagan o‘z ichimligini tugatadi",
+  "hidalgoCount": "{count, plural, =1{1 stakan} other{{count} stakan}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Yutqazgan jamoa ichadi",
+  "preferenceExplanation": "Hamma javob beradi, ozchilik ichadi",
+  "selectedPlayerDrinks": "Tanlangan o‘yinchi ichadi",
+  "sipCount": "{count, plural, =1{1 qultum} other{{count} qultum}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Buni qilganlar yoki boshidan o'tkazganlar ichadi! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{TARQATISH UCHUN 1 STAKAN YUTADI} other{TARQATISH UCHUN {count} STAKAN YUTADI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{TARQATISH UCHUN 1 QULTUM YUTADI} other{TARQATISH UCHUN {count} QULTUM YUTADI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -106,7 +106,8 @@ void main(List<String> args) {
     }
   }
   final pending = gen.planFiles(root, newArbs, newLayout, validate: true);
-  pending['${gen.projects.first}/lib/l10n/app_zh_Hant.arb'] = '${gen.encoder.convert(chinese)}\n';
+  final supplemental = {for (final entry in chinese.entries) if (entry.key == '@@locale' || gen.isDrinkingArbKey(entry.key)) entry.key: entry.value};
+  pending['${gen.projects.first}/lib/l10n/non_ios/app_zh_Hant.arb'] = '${gen.encoder.convert(supplemental)}\n';
   pending[gen.layoutPath] = '${gen.encoder.convert(newLayout)}\n';
   final apply = args.contains('--apply');
   final files = gen.applyFiles(root, pending, apply);

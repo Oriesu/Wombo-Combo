@@ -8,6 +8,8 @@ import sys
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+from scripts.localization.arb_catalogs import load_non_ios_arb
 KEY = 'frikiQuestionPenalty'
 PLATFORMS = {'ios': 22, 'non_ios': 23}
 
@@ -18,9 +20,9 @@ def read_json(path):
 
 def plan(root):
     folder = root / 'app/lib/l10n'
-    arbs = {p.stem[4:]: read_json(p) for p in folder.glob('app_*.arb')}
+    arbs = {p.stem[4:]: load_non_ios_arb(p) for p in folder.glob('app_*.arb')}
     for path in folder.rglob('*.arb'):
-        if path.parent != folder or not path.name.startswith('app_'):
+        if path.parent not in (folder, folder / 'non_ios') or not path.name.startswith('app_'):
             raise ValueError(f'{path}: noncanonical UI ARB')
     for locale, row in arbs.items():
         if any(key.startswith(KEY + '_') or key.startswith('@' + KEY + '_') for key in row):

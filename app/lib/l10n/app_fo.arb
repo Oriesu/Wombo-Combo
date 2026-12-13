@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Uppliv hvørja liðavbjóðing.",
   "achievementDescription_terrible_decisions_expert": "Uppdaga hvørja ógvusliga avgerð.",
   "achievementDescription_truth_seeker": "Uppdaga hvønn sannleika.",
-  "achievementDescription_wombo_combo_bottoms_up": "Uppliv hvørja drekkiboð.",
   "achievementDescription_wombo_combo_champion": "Klára eitt Wombo Combo spæl.",
   "achievementDescription_wombo_combo_geek": "Uppliv hvønn geek spurning.",
-  "achievementDescription_wombo_combo_rulebook": "Uppliv hvørja reglu.",
   "achievementEasterEgg": "Fjalt páskaegg",
   "achievementsCount": "{completed} av {total} ólæst",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Meistari í liðnum",
   "achievementTitle_terrible_decisions_expert": "Serfrøðingur í ógvusligum avgerðum",
   "achievementTitle_truth_seeker": "Sannleiki ella tora: Sannleikssøkjari",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Botnar Upp",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Meistari",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Nørdur",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Reglubók",
   "add": "Legg afturat",
   "addNamesHint": "Legg nøvn afturat",
   "addNamesUnlockModes": "Legg spælarar afturat fyri at lata fleiri spælihættir, avbjóðingar og spurningar upp",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Bláa Liðið",
-  "boardModeNormal": "Vanligt",
-  "boardModeWithAlcohol": "Við alkoholi",
   "bugReportAdditionalInfoHint": "Hvat hendi? Hvat væntaði tú fór at henda?",
   "bugReportAdditionalInfoLabel": "Eyka upplýsingar",
   "bugReportCategoryFunctionality": "Virkni",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regla",
   "changesSavedAutomatically": "Broytingar verða goymdar sjálvvirkandi",
-  "cheers": "Skál 🍻",
   "choose": "Vel:",
   "christmasGoodTeam": "Fitt børn",
   "christmasNaughtyTeam": "Óskikkilig børn",
-  "communistRoundContent": "KOMMUNISTISKT UMFAR ☭, skal ein spælari drekka, drekka øll",
-  "communistRoundTitle": "KOMMUNISTISKT UMFAR!",
   "congratulations": "Tillukku!",
   "continueButton": "Halt Fram",
   "currentPlayers": "Núverandi Spælarar ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Frákast",
   "drawCard": "Tak Eitt Kort",
-  "drinkActionTitle": "Drekk!",
-  "drinkForEachMissing": "Drekk fyri hvørt, tú ikki fært sagt",
-  "drinkingRules": "Drekkireglur",
-  "drinksHidalgos": "{count, plural, =1{DREKK 1 GLAS} other{DREKK {count} GLØS}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{DREKK 1 SOP} other{DREKK {count} SOPAR}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Drekk!",
   "duplicateName": "Hetta navnið er longu til",
   "empty": "Tómt",
   "enterName": "Skriva eitt navn",
-  "everyoneDrinks": "Øll drekka!",
-  "everyoneFinishesDrink": "Øll tøma glasið!",
   "everyoneWins": "Øll vinna!",
   "firstPlayer": "Fyrsti Spælari",
   "fortuneWheel": "Eydnuhjólið",
-  "frikiQuestionPenalty": "Tann, sum ikki kemur í tankar um fleiri ella endurtekur seg, tømir glasið",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Feilur: Borðið er ikki uppsett",
   "gameDrinkRoulette": "Rulett",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Sannleiki ella Avbjóðing",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Eg havi ongantíð...",
-  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} gløs}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Lat appina upp eina ferð fyri at virkja widgetið",
   "horseRaceProgressA11y": "{suit}: stig {position} av {total}",
   "impostorTextAllImpostorsFound": "Allir svikarar vórðu funnir!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Atkvøðuúrslit",
   "impostorTextVotingTie": "Javnleikur: eingin er úttikin.",
   "lastPlayer": "Síðsti Spælari",
-  "losingTeamDrinks": "Liðið, sum tapir, drekkur",
   "managePlayers": "Umsit Spælarar",
   "managePlayersButton": "Umsit Spælarar",
   "manageTeam": "Umsit lið",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Øll svara, minnihlutin drekkur",
   "preferenceTitle": "Hvat vildi tú heldur?",
   "previous": "Fyrri",
   "privacyOptionsTooltip": "Persónligur møguleikar",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. tólv",
   "rouletteThirdDozen": "3. tólv",
   "secondsRemaining": "sekund eftir",
-  "selectedPlayerDrinks": "Valdi spælarin drekkur",
-  "sipCount": "{count, plural, =1{1 sopur} other{{count} sopar}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Lop Tíðtakaran Um",
   "spinRoulette": "Snara Rulettuna",
   "startRace": "Byrja kappið",
@@ -458,7 +406,6 @@
   "tapToSkip": "Trýst fyri at leypa um",
   "teams": "Lið",
   "thanksForPlaying": "Takk fyri at tit spældu Wombo Combo!",
-  "thoseWhoDidDrink": "Tey, sum hava gjørt tað, ella sum hava upplivað, at tað varð gjørt við tey, drekka! 🍻",
   "timeUp": "Tíðin er farin!",
   "truthTitle": "Sannleiki",
   "truthUpper": "SANNLEIKI",
@@ -583,22 +530,6 @@
   "wait": "Bíða...",
   "webLoadGamesFailed": "Kundi ikki heinta spøl. Kanna títt samband.",
   "whatDoYouPreferUpper": "HVAT VILDI TÚ HELDUR?",
-  "winsHidalgosToDistribute": "{count, plural, =1{VINNUR 1 GLAS AT BÝTA ÚT} other{VINNUR {count} GLØS AT BÝTA ÚT}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{VINNUR 1 SOP AT BÝTA ÚT} other{VINNUR {count} SOPAR AT BÝTA ÚT}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "EG HAVI ONGANTÍÐ...",
   "rewardShop_reorderPlayers": "Broyt raðfylgjuna hjá spælarunum",
   "rewardShop_statistics": "Spælhagtøl",

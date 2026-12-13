@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "ഓരോ ടീം വെല്ലുവിളികളും കണ്ടെത്തുക.",
   "achievementDescription_terrible_decisions_expert": "എല്ലാ ഭയാനകമായ തീരുമാനങ്ങളും കണ്ടെത്തുക.",
   "achievementDescription_truth_seeker": "എല്ലാ സത്യങ്ങളും കണ്ടെത്തുക.",
-  "achievementDescription_wombo_combo_bottoms_up": "എല്ലാ മദ്യപാന നിർദ്ദേശങ്ങളും കണ്ടെത്തുക.",
   "achievementDescription_wombo_combo_champion": "ഒരു Wombo Combo ഗെയിം പൂർത്തിയാക്കുക.",
   "achievementDescription_wombo_combo_geek": "എല്ലാ ഗീക്ക് ചോദ്യങ്ങളും കണ്ടെത്തുക.",
-  "achievementDescription_wombo_combo_rulebook": "എല്ലാ നിയമങ്ങളും കണ്ടെത്തുക.",
   "achievementEasterEgg": "ഒളിപ്പിച്ച ഈസ്റ്റർ മുട്ട",
   "achievementsCount": "{completed} of {total} അൺലോക്ക് ചെയ്തു",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "ടീം ചലഞ്ച് ചാമ്പ്യൻ",
   "achievementTitle_terrible_decisions_expert": "ഭയങ്കര തീരുമാനങ്ങളുടെ വിദഗ്ധൻ",
   "achievementTitle_truth_seeker": "സത്യം അല്ലെങ്കിൽ ധൈര്യം: സത്യാന്വേഷകൻ",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ബോട്ടംസ് അപ്പ്",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ചാമ്പ്യൻ",
   "achievementTitle_wombo_combo_geek": "Wombo Combo ഗീക്ക്",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo റൂൾബുക്ക്",
   "add": "ചേർക്കുക",
   "addNamesHint": "പേരുകൾ ചേർക്കുക",
   "addNamesUnlockModes": "കൂടുതൽ ഗെയിം മോഡുകളും വെല്ലുവിളികളും ചോദ്യങ്ങളും തുറക്കാൻ കളിക്കാരെ ചേർക്കുക",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "നീല ടീം",
-  "boardModeNormal": "സാധാരണ",
-  "boardModeWithAlcohol": "മദ്യത്തോടൊപ്പം",
   "bugReportAdditionalInfoHint": "എന്താണ് സംഭവിച്ചത്? എന്താണ് സംഭവിക്കുമെന്ന് നിങ്ങൾ പ്രതീക്ഷിച്ചത്?",
   "bugReportAdditionalInfoLabel": "കൂടുതൽ വിവരങ്ങൾ",
   "bugReportCategoryFunctionality": "പ്രവർത്തനം",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "നിയമം",
   "changesSavedAutomatically": "മാറ്റങ്ങൾ സ്വയമേവ സേവ് ചെയ്യും",
-  "cheers": "ചിയേഴ്സ് 🍻",
   "choose": "തിരഞ്ഞെടുക്കുക:",
   "christmasGoodTeam": "നല്ല കുട്ടികൾ",
   "christmasNaughtyTeam": "കുസൃതി കുട്ടികൾ",
-  "communistRoundContent": "കമ്മ്യൂണിസ്റ്റ് റൗണ്ട് ☭: ഒരാൾ കുടിക്കണമെങ്കിൽ എല്ലാവരും കുടിക്കണം",
-  "communistRoundTitle": "കമ്മ്യൂണിസ്റ്റ് റൗണ്ട്!",
   "congratulations": "അഭിനന്ദനങ്ങൾ!",
   "continueButton": "തുടരുക",
   "currentPlayers": "നിലവിലെ കളിക്കാർ ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "ഉപേക്ഷിച്ച കാർഡുകൾ",
   "drawCard": "കാർഡ് എടുക്കുക",
-  "drinkActionTitle": "മുഴുവൻ കുടിക്കൂ!",
-  "drinkForEachMissing": "പറയാതെ പോയ ഓരോന്നിനും കുടിക്കൂ",
-  "drinkingRules": "മദ്യപാന നിയമങ്ങൾ",
-  "drinksHidalgos": "{count, plural, =1{1 ഗ്ലാസ് കുടിക്കൂ} other{{count} ഗ്ലാസ് കുടിക്കൂ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 സിപ്പ് കുടിക്കൂ} other{{count} സിപ്പ് കുടിക്കൂ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "കുടിക്കൂ!",
   "duplicateName": "ഈ പേര് ഇതിനകം നിലവിലുണ്ട്",
   "empty": "ശൂന്യം",
   "enterName": "ദയവായി ഒരു പേര് നൽകുക",
-  "everyoneDrinks": "എല്ലാവരും കുടിക്കൂ!",
-  "everyoneFinishesDrink": "എല്ലാവരും അവരുടെ പാനം തീർക്കൂ!",
   "everyoneWins": "എല്ലാവരും ജയിക്കുന്നു!",
   "firstPlayer": "ആദ്യ കളിക്കാരൻ",
   "fortuneWheel": "ഭാഗ്യചക്രം",
-  "frikiQuestionPenalty": "പുതിയത് പറയാനാകാത്തവരോ ആവർത്തിക്കുന്നവരോ സ്വന്തം ഗ്ലാസ് തീർക്കണം",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "പിശക്: ബോർഡ് ക്രമീകരിച്ചിട്ടില്ല",
   "gameDrinkRoulette": "റൂലെറ്റ്",
@@ -250,14 +217,6 @@
   "gameTruthDare": "സത്യമോ വെല്ലുവിളിയോ",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "ഞാൻ ഒരിക്കലും... ചെയ്തിട്ടില്ല",
-  "hidalgoCount": "{count, plural, =1{1 ഗ്ലാസ്} other{{count} ഗ്ലാസ്}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "വിജറ്റ് സജീവമാക്കാൻ ആപ്പ് ഒരിക്കൽ തുറക്കൂ",
   "horseRaceProgressA11y": "{suit}: ഘട്ടം {position}, ആകെ {total}",
   "impostorTextAllImpostorsFound": "എല്ലാ വഞ്ചകരെയും കണ്ടെത്തി!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "വോട്ടിംഗ് ഫലങ്ങൾ",
   "impostorTextVotingTie": "സമനില: ആരും ഒഴിവാക്കപ്പെട്ടിട്ടില്ല.",
   "lastPlayer": "അവസാന കളിക്കാരൻ",
-  "losingTeamDrinks": "തോറ്റ ടീം കുടിക്കും",
   "managePlayers": "കളിക്കാരെ നിയന്ത്രിക്കുക",
   "managePlayersButton": "കളിക്കാരെ നിയന്ത്രിക്കുക",
   "manageTeam": "ടീം നിയന്ത്രിക്കുക",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "എല്ലാവരും ഉത്തരം പറയുന്നു; ന്യൂനപക്ഷം കുടിക്കുന്നു",
   "preferenceTitle": "നിങ്ങൾ ഏത് തിരഞ്ഞെടുക്കും?",
   "previous": "മുമ്പത്തെ",
   "privacyOptionsTooltip": "സ്വകാര്യത ഓപ്ഷനുകൾ",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-ാം ഡസൻ",
   "rouletteThirdDozen": "3-ാം ഡസൻ",
   "secondsRemaining": "സെക്കൻഡ് ബാക്കി",
-  "selectedPlayerDrinks": "തിരഞ്ഞെടുത്ത കളിക്കാരൻ കുടിക്കൂ",
-  "sipCount": "{count, plural, =1{1 സിപ്പ്} other{{count} സിപ്പ്}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ടൈമർ ഒഴിവാക്കുക",
   "spinRoulette": "റൂലെറ്റ് കറക്കൂ",
   "startRace": "പന്തയം ആരംഭിക്കുക",
@@ -458,7 +406,6 @@
   "tapToSkip": "ഒഴിവാക്കാൻ ടാപ്പ് ചെയ്യൂ",
   "teams": "ടീമുകൾ",
   "thanksForPlaying": "Wombo Combo കളിച്ചതിന് നന്ദി!",
-  "thoseWhoDidDrink": "അത് ചെയ്തവരും അത് അനുഭവിച്ചവരും കുടിക്കൂ! 🍻",
   "timeUp": "സമയം കഴിഞ്ഞു!",
   "truthTitle": "സത്യം",
   "truthUpper": "സത്യം",
@@ -583,22 +530,6 @@
   "wait": "കാത്തിരിക്കൂ...",
   "webLoadGamesFailed": "ഗെയിമുകൾ ലോഡ് ചെയ്യാനായില്ല. നിങ്ങളുടെ കണക്ഷൻ പരിശോധിക്കുക.",
   "whatDoYouPreferUpper": "നിങ്ങൾ ഏത് തിരഞ്ഞെടുക്കും?",
-  "winsHidalgosToDistribute": "{count, plural, =1{നൽകാൻ 1 ഗ്ലാസ് നേടൂ} other{നൽകാൻ {count} ഗ്ലാസ് നേടൂ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{നൽകാൻ 1 സിപ്പ് നേടൂ} other{നൽകാൻ {count} സിപ്പ് നേടൂ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ഞാൻ ഒരിക്കലും... ചെയ്തിട്ടില്ല",
   "rewardShop_reorderPlayers": "കളിക്കാരുടെ ക്രമം മാറ്റുക",
   "rewardShop_statistics": "കളിയുടെ സ്ഥിതിവിവരക്കണക്കുകൾ",

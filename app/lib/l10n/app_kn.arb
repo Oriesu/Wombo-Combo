@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "ಪ್ರತಿ ತಂಡದ ಸವಾಲನ್ನು ಅನ್ವೇಷಿಸಿ.",
   "achievementDescription_terrible_decisions_expert": "ಪ್ರತಿ ಭಯಾನಕ ನಿರ್ಧಾರವನ್ನು ಅನ್ವೇಷಿಸಿ.",
   "achievementDescription_truth_seeker": "ಪ್ರತಿಯೊಂದು ಸತ್ಯವನ್ನು ಅನ್ವೇಷಿಸಿ.",
-  "achievementDescription_wombo_combo_bottoms_up": "ಪ್ರತಿ ಕುಡಿಯುವ ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಅನ್ವೇಷಿಸಿ.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo ಆಟವನ್ನು ಮುಗಿಸಿ.",
   "achievementDescription_wombo_combo_geek": "ಪ್ರತಿ ಗೀಕ್ ಪ್ರಶ್ನೆಯನ್ನು ಅನ್ವೇಷಿಸಿ.",
-  "achievementDescription_wombo_combo_rulebook": "ಪ್ರತಿಯೊಂದು ನಿಯಮವನ್ನು ಅನ್ವೇಷಿಸಿ.",
   "achievementEasterEgg": "ಅಡಗಿರುವ ಈಸ್ಟರ್ ಮೊಟ್ಟೆ",
   "achievementsCount": "{completed} ರಲ್ಲಿ {total} ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗಿದೆ",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "ಟೀಮ್ ಚಾಲೆಂಜ್ ಚಾಂಪಿಯನ್",
   "achievementTitle_terrible_decisions_expert": "ಭಯಾನಕ ನಿರ್ಧಾರಗಳ ತಜ್ಞ",
   "achievementTitle_truth_seeker": "ಸತ್ಯ ಅಥವಾ ಧೈರ್ಯ: ಸತ್ಯ ಅನ್ವೇಷಕ",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ಬಾಟಮ್ಸ್ ಅಪ್",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ಚಾಂಪಿಯನ್",
   "achievementTitle_wombo_combo_geek": "Wombo Combo ಗೀಕ್",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ನಿಯಮಪುಸ್ತಕ",
   "add": "ಸೇರಿಸಿ",
   "addNamesHint": "ಹೆಸರುಗಳನ್ನು ಸೇರಿಸಿ",
   "addNamesUnlockModes": "ಹೆಚ್ಚಿನ ಆಟದ ಮೋಡ್‌ಗಳು, ಸವಾಲುಗಳು ಮತ್ತು ಪ್ರಶ್ನೆಗಳನ್ನು ಅನ್ಲಾಕ್ ಮಾಡಲು ಆಟಗಾರರನ್ನು ಸೇರಿಸಿ",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "ನೀಲಿ ತಂಡ",
-  "boardModeNormal": "ಸಾಮಾನ್ಯ",
-  "boardModeWithAlcohol": "ಮದ್ಯದೊಂದಿಗೆ",
   "bugReportAdditionalInfoHint": "ಏನಾಯಿತು? ಏನಾಗಬೇಕೆಂದು ನೀವು ನಿರೀಕ್ಷಿಸಿದ್ದಿರಿ?",
   "bugReportAdditionalInfoLabel": "ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ",
   "bugReportCategoryFunctionality": "ಕಾರ್ಯವಿಧಾನ",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "ನಿಯಮ",
   "changesSavedAutomatically": "ಬದಲಾವಣೆಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಉಳಿಯುತ್ತವೆ",
-  "cheers": "ಚಿಯರ್ಸ್ 🍻",
   "choose": "ಆಯ್ಕೆಮಾಡಿ:",
   "christmasGoodTeam": "ಒಳ್ಳೆಯ ಮಕ್ಕಳು",
   "christmasNaughtyTeam": "ತುಂಟ ಮಕ್ಕಳು",
-  "communistRoundContent": "ಕಮ್ಯುನಿಸ್ಟ್ ರೌಂಡ್ ☭: ಒಬ್ಬ ಆಟಗಾರ ಕುಡಿಯಬೇಕಾದರೆ ಎಲ್ಲರೂ ಕುಡಿಯುತ್ತಾರೆ",
-  "communistRoundTitle": "ಕಮ್ಯುನಿಸ್ಟ್ ರೌಂಡ್!",
   "congratulations": "ಅಭಿನಂದನೆಗಳು!",
   "continueButton": "ಮುಂದುವರಿಸಿ",
   "currentPlayers": "ಪ್ರಸ್ತುತ ಆಟಗಾರರು ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "ಬಿಟ್ಟ ಕಾರ್ಡ್‌ಗಳು",
   "drawCard": "ಕಾರ್ಡ್ ಎಳೆಯಿರಿ",
-  "drinkActionTitle": "ಪೂರ್ತಿ ಕುಡಿ!",
-  "drinkForEachMissing": "ತಪ್ಪಿಸಿದ ಪ್ರತಿಯೊಂದಕ್ಕೂ ಕುಡಿ",
-  "drinkingRules": "ಮದ್ಯಪಾನದ ನಿಯಮಗಳು",
-  "drinksHidalgos": "{count, plural, =1{1 ಗ್ಲಾಸ್ ಕುಡಿ} other{{count} ಗ್ಲಾಸ್‌ಗಳನ್ನು ಕುಡಿ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 ಗುಟುಕು ಕುಡಿ} other{{count} ಗುಟುಕುಗಳನ್ನು ಕುಡಿ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "ಕುಡಿ!",
   "duplicateName": "ಈ ಹೆಸರು ಈಗಾಗಲೇ ಇದೆ",
   "empty": "ಖಾಲಿ",
   "enterName": "ದಯವಿಟ್ಟು ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
-  "everyoneDrinks": "ಎಲ್ಲರೂ ಕುಡಿಯಲಿ!",
-  "everyoneFinishesDrink": "ಎಲ್ಲರೂ ತಮ್ಮ ಪಾನೀಯವನ್ನು ಮುಗಿಸಲಿ!",
   "everyoneWins": "ಎಲ್ಲರೂ ಗೆಲ್ಲುತ್ತಾರೆ!",
   "firstPlayer": "ಮೊದಲ ಆಟಗಾರ",
   "fortuneWheel": "ಅದೃಷ್ಟದ ಚಕ್ರ",
-  "frikiQuestionPenalty": "ಹೊಸದು ಹೇಳಲಾಗದವರು ಅಥವಾ ಪುನರಾವರ್ತಿಸಿದವರು ತಮ್ಮ ಗ್ಲಾಸ್ ಮುಗಿಸಬೇಕು",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "ದೋಷ: ಬೋರ್ಡ್ ಅನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿಲ್ಲ",
   "gameDrinkRoulette": "ರೂಲೆಟ್",
@@ -250,14 +217,6 @@
   "gameTruthDare": "ಸತ್ಯ ಅಥವಾ ಸವಾಲು",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "ನಾನು ಎಂದಿಗೂ... ಮಾಡಿಲ್ಲ",
-  "hidalgoCount": "{count, plural, =1{1 ಗ್ಲಾಸ್} other{{count} ಗ್ಲಾಸ್‌ಗಳು}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "ವಿಜೆಟ್ ಸಕ್ರಿಯಗೊಳಿಸಲು ಆಪ್ ಅನ್ನು ಒಮ್ಮೆ ತೆರೆಯಿರಿ",
   "horseRaceProgressA11y": "{suit}: {total} ಹಂತಗಳಲ್ಲಿ {position}ನೇ ಹಂತ",
   "impostorTextAllImpostorsFound": "ಎಲ್ಲಾ ವಂಚಕರು ಕಂಡುಬಂದಿದ್ದಾರೆ!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ಮತದಾನದ ಫಲಿತಾಂಶಗಳು",
   "impostorTextVotingTie": "ಟೈ: ಯಾರೂ ಹೊರಹಾಕಲ್ಪಟ್ಟಿಲ್ಲ.",
   "lastPlayer": "ಕೊನೆಯ ಆಟಗಾರ",
-  "losingTeamDrinks": "ಸೋತ ತಂಡ ಕುಡಿಯುತ್ತದೆ",
   "managePlayers": "ಆಟಗಾರರನ್ನು ನಿರ್ವಹಿಸಿ",
   "managePlayersButton": "ಆಟಗಾರರನ್ನು ನಿರ್ವಹಿಸಿ",
   "manageTeam": "ತಂಡವನ್ನು ನಿರ್ವಹಿಸಿ",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "ಎಲ್ಲರೂ ಉತ್ತರಿಸುತ್ತಾರೆ; ಅಲ್ಪಸಂಖ್ಯಾತರು ಕುಡಿಯುತ್ತಾರೆ",
   "preferenceTitle": "ನೀವು ಯಾವುದನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತೀರಿ?",
   "previous": "ಹಿಂದಿನದು",
   "privacyOptionsTooltip": "ಗೌಪ್ಯತೆ ಆಯ್ಕೆಗಳು",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2ನೇ ಡಜನ್",
   "rouletteThirdDozen": "3ನೇ ಡಜನ್",
   "secondsRemaining": "ಸೆಕೆಂಡುಗಳು ಉಳಿದಿವೆ",
-  "selectedPlayerDrinks": "ಆಯ್ಕೆಯಾದ ಆಟಗಾರ ಕುಡಿಯಲಿ",
-  "sipCount": "{count, plural, =1{1 ಗುಟುಕು} other{{count} ಗುಟುಕುಗಳು}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ಟೈಮರ್ ಬಿಟ್ಟುಬಿಡಿ",
   "spinRoulette": "ರೂಲೆಟ್ ತಿರುಗಿಸಿ",
   "startRace": "ಓಟ ಆರಂಭಿಸಿ",
@@ -458,7 +406,6 @@
   "tapToSkip": "ಬಿಟ್ಟುಬಿಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ",
   "teams": "ತಂಡಗಳು",
   "thanksForPlaying": "Wombo Combo ಆಡಿದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು!",
-  "thoseWhoDidDrink": "ಅದನ್ನು ಮಾಡಿದವರು ಅಥವಾ ಅದನ್ನು ಅನುಭವಿಸಿದವರು ಕುಡಿಯಲಿ! 🍻",
   "timeUp": "ಸಮಯ ಮುಗಿದಿದೆ!",
   "truthTitle": "ಸತ್ಯ",
   "truthUpper": "ಸತ್ಯ",
@@ -583,22 +530,6 @@
   "wait": "ಕಾಯಿರಿ...",
   "webLoadGamesFailed": "ಆಟಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.",
   "whatDoYouPreferUpper": "ನೀವು ಯಾವುದನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತೀರಿ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ಹಂಚಲು 1 ಗ್ಲಾಸ್ ಗೆಲ್ಲಿ} other{ಹಂಚಲು {count} ಗ್ಲಾಸ್‌ಗಳನ್ನು ಗೆಲ್ಲಿ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ಹಂಚಲು 1 ಗುಟುಕು ಗೆಲ್ಲಿ} other{ಹಂಚಲು {count} ಗುಟುಕುಗಳನ್ನು ಗೆಲ್ಲಿ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ನಾನು ಎಂದಿಗೂ... ಮಾಡಿಲ್ಲ",
   "rewardShop_reorderPlayers": "ಆಟಗಾರರ ಕ್ರಮ ಬದಲಿಸಿ",
   "rewardShop_statistics": "ಆಟದ ಅಂಕಿಅಂಶಗಳು",

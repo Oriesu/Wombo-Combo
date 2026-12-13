@@ -1,0 +1,72 @@
+{
+  "@@locale": "km",
+  "achievementDescription_wombo_combo_bottoms_up": "ស្វែងយល់ពីរាល់ការជម្រុញការផឹក។",
+  "achievementDescription_wombo_combo_rulebook": "ស្វែងយល់ពីច្បាប់នីមួយៗ។",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo៖ បាតឡើង",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo សៀវភៅណែនាំ",
+  "boardModeNormal": "ធម្មតា",
+  "boardModeWithAlcohol": "ជាមួយគ្រឿងស្រវឹង",
+  "cellRuleTitle": "ច្បាប់",
+  "cheers": "ជល់កែវ 🍻",
+  "communistRoundContent": "ជុំកុម្មុយនិស្ត ☭៖ បើអ្នកលេងម្នាក់ត្រូវផឹក គ្រប់គ្នាត្រូវផឹក",
+  "communistRoundTitle": "ជុំកុម្មុយនិស្ត!",
+  "drinkActionTitle": "ផឹកឲ្យអស់!",
+  "drinkForEachMissing": "ផឹកមួយដងសម្រាប់រាល់យ៉ាងដែលខកខាន",
+  "drinkingRules": "ច្បាប់នៃការផឹកស្រា",
+  "drinksHidalgos": "{count, plural, =1{ផឹក 1 កែវ} other{ផឹក {count} កែវ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ផឹក 1 ក្រេប} other{ផឹក {count} ក្រេប}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ផឹក!",
+  "everyoneDrinks": "គ្រប់គ្នាផឹក!",
+  "everyoneFinishesDrink": "គ្រប់គ្នាផឹកឲ្យអស់!",
+  "frikiQuestionPenalty": "អ្នកណាគិតមិនចេញ ឬនិយាយឈ្មោះដដែល ត្រូវផឹកភេសជ្ជៈមានអាល់កុលរបស់ខ្លួនឲ្យអស់។",
+  "hidalgoCount": "{count, plural, =1{1 កែវ} other{{count} កែវ}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ក្រុមដែលចាញ់ត្រូវផឹក",
+  "preferenceExplanation": "គ្រប់គ្នាឆ្លើយ ក្រុមភាគតិចផឹក",
+  "selectedPlayerDrinks": "អ្នកលេងដែលបានជ្រើសត្រូវផឹក",
+  "sipCount": "{count, plural, =1{1 ក្រេប} other{{count} ក្រេប}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "អ្នកដែលធ្លាប់ធ្វើវា ឬត្រូវគេធ្វើដាក់ ត្រូវផឹក! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ឈ្នះ 1 កែវសម្រាប់ចែក} other{ឈ្នះ {count} កែវសម្រាប់ចែក}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ឈ្នះ 1 ក្រេបសម្រាប់ចែក} other{ឈ្នះ {count} ក្រេបសម្រាប់ចែក}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

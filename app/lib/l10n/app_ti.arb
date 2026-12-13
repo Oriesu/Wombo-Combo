@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "ነፍሲ ወከፍ ናይ ጋንታ ብድሆ ርኸቦ።",
   "achievementDescription_terrible_decisions_expert": "ነፍሲ ወከፍ ዘስካሕክሕ ውሳነ ርኸቦ።",
   "achievementDescription_truth_seeker": "ኩሉ ሓቂ ርኸቦ።",
-  "achievementDescription_wombo_combo_bottoms_up": "ነፍሲ ወከፍ ናይ መስተ ምልክት ርኸብ።",
   "achievementDescription_wombo_combo_champion": "Wombo Combo ዝብል ጸወታ ውድኡ።",
   "achievementDescription_wombo_combo_geek": "ነፍሲ ወከፍ ሕቶ ጂክ ርኸብዎ።",
-  "achievementDescription_wombo_combo_rulebook": "ነፍሲ ወከፍ ሕጊ ርኸቦ።",
   "achievementEasterEgg": "ዝተሓብአ እንቋቝሖ ፋሲካ",
   "achievementsCount": "{completed} ካብ {total} ተኸፊቱ",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "ሻምፕዮን ጋንታ ብድሆ",
   "achievementTitle_terrible_decisions_expert": "ዘስካሕክሕ ውሳነታት ክኢላ",
   "achievementTitle_truth_seeker": "ሓቂ ወይ ድፍረት፡ ደላዪ ሓቂ",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ታሕተዋይ ንላዕሊ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ሻምፕዮን",
   "achievementTitle_wombo_combo_geek": "Wombo Combo ጂክ",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo መጽሓፍ ሕጊ",
   "add": "ወስኽ",
   "addNamesHint": "ስማት ወስኽ",
   "addNamesUnlockModes": "ተወሳኺ ሞዳት፣ ብድሆታትን ሕቶታትን ንምኽፋት ተጻወትቲ ወስኹ",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "ሰማያዊ ጋንታ",
-  "boardModeNormal": "መደበኛ",
-  "boardModeWithAlcohol": "ምስ ኣልኮል",
   "bugReportAdditionalInfoHint": "እንታይ ኮይኑ? እንታይ ክኸውን ትጽቢት ጌርኩም?",
   "bugReportAdditionalInfoLabel": "ተወሳኺ ሓበሬታ",
   "bugReportCategoryFunctionality": "ኣሰራርሓ",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "ሕጊ",
   "changesSavedAutomatically": "ለውጥታት ብኣውቶማቲክ ይዕቀቡ",
-  "cheers": "ጥዕና 🍻",
   "choose": "ምረጽ:",
   "christmasGoodTeam": "ጽቡቓት ቆልዑ",
   "christmasNaughtyTeam": "ዘይእዘዙ ቆልዑ",
-  "communistRoundContent": "ኮሙኒስት ዙር ☭: ሓደ ተጻዋታይ ክሰቲ እንተለዎ፣ ኩሉ ይስተ",
-  "communistRoundTitle": "ኮሙኒስት ዙር!",
   "congratulations": "እንቋዕ ሓጎሰካ!",
   "continueButton": "ቀጽል",
   "currentPlayers": "ሕጂ ዘለዉ ተጻወትቲ ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "ዝተደርበዩ ካርድታት",
   "drawCard": "ካርድ ውሰድ",
-  "drinkActionTitle": "ስተ ወድእ!",
-  "drinkForEachMissing": "ንነፍሲ ወከፍ ዘይበልካዮ ስተ",
-  "drinkingRules": "ሕግታት ምስታይ መስተ",
-  "drinksHidalgos": "{count, plural, =1{1 ብርጭቆ ስተ} other{{count} ብርጭቆ ስተ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 ምጥጣይ ስተ} other{{count} ምጥጣይ ስተ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "ስተ!",
   "duplicateName": "እዚ ስም ድሮ ኣሎ",
   "empty": "ባዶ",
   "enterName": "በጃኹም ስም ኣእትዉ",
-  "everyoneDrinks": "ኩሉ ይስተ!",
-  "everyoneFinishesDrink": "ኩሉ መስተኡ ይውድእ!",
   "everyoneWins": "ኩሉ ይዕወት!",
   "firstPlayer": "ቀዳማይ ተጻዋታይ",
   "fortuneWheel": "መንኰራኵር ዕድል",
-  "frikiQuestionPenalty": "መልሲ ዝሰኣነ ወይ ዝደገመ መስተኡ ይወድእ",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "ጌጋ፡ ቦርድ ኣይተዋቕረን።",
   "gameDrinkRoulette": "ሩሌት",
@@ -250,14 +217,6 @@
   "gameTruthDare": "ሓቂ ወይ ብድሆ",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "ፈጺመ ኣይ...",
-  "hidalgoCount": "{count, plural, =1{1 ብርጭቆ} other{{count} ብርጭቆ}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "widget ንምንቃሕ እቲ app ሓንሳብ ክፈቶ",
   "horseRaceProgressA11y": "{suit}: ደረጃ {position} ካብ {total}",
   "impostorTextAllImpostorsFound": "ኩሎም መታለልቲ ተረኺቦም!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ውጽኢት ድምጺ ምሃብ",
   "impostorTextVotingTie": "ክራቫታ፡ ዝውገድ ሰብ የለን።",
   "lastPlayer": "መወዳእታ ተጻዋታይ",
-  "losingTeamDrinks": "ዝተሳዕረት ጋንታ ትሰቲ",
   "managePlayers": "ተጻወትቲ ኣመሓድር",
   "managePlayersButton": "ተጻወትቲ ኣመሓድር",
   "manageTeam": "ጋንታ ኣመሓድር",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "ኩሉ ይምልስ፤ ውሑዳት ይስተዩ",
   "preferenceTitle": "ኣየናይ ትመርጽ?",
   "previous": "ቀዳማይ",
   "privacyOptionsTooltip": "ናይ ብሕትውና ኣማራጺታት",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2ይ ደርዘን",
   "rouletteThirdDozen": "3ይ ደርዘን",
   "secondsRemaining": "ካልኢት ተሪፉ",
-  "selectedPlayerDrinks": "ዝተመርጸ ተጻዋታይ ይስተ",
-  "sipCount": "{count, plural, =1{1 ምጥጣይ} other{{count} ምጥጣይ}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ታይመር ዝለል",
   "spinRoulette": "ሩሌት ኣዙር",
   "startRace": "ውድድር ጀምር",
@@ -458,7 +406,6 @@
   "tapToSkip": "ንምዝላል ጠውቕ",
   "teams": "ጋንታታት",
   "thanksForPlaying": "Wombo Combo ስለ ዝተጻወትኩም የቐንየልና!",
-  "thoseWhoDidDrink": "እቶም ዝገበርዎ ወይ ኣብኦም ዝተገብረ ይስተዩ! 🍻",
   "timeUp": "ግዜ ወዲኡ!",
   "truthTitle": "ሓቂ",
   "truthUpper": "ሓቂ",
@@ -583,22 +530,6 @@
   "wait": "ተጸበ...",
   "webLoadGamesFailed": "ጸወታታት ክጽዕን ኣይከኣለን። ምትእስሳርካ መርምር።",
   "whatDoYouPreferUpper": "ኣየናይ ትመርጽ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{1 ብርጭቆ ንምዕዳል ይዕወት} other{{count} ብርጭቆ ንምዕዳል ይዕወት}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{1 ምጥጣይ ንምዕዳል ይዕወት} other{{count} ምጥጣይ ንምዕዳል ይዕወት}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ፈጺመ ኣይ...",
   "rewardShop_reorderPlayers": "ቅደም ተኸተል ተጻወትቲ ቀይር",
   "rewardShop_statistics": "ስታቲስቲክስ ጸወታ",

@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "ຄົ້ນພົບທຸກສິ່ງທ້າທາຍຂອງທີມ.",
   "achievementDescription_terrible_decisions_expert": "ຄົ້ນພົບທຸກໆການຕັດສິນໃຈທີ່ຂີ້ຮ້າຍ.",
   "achievementDescription_truth_seeker": "ຄົ້ນພົບຄວາມຈິງທຸກອັນ.",
-  "achievementDescription_wombo_combo_bottoms_up": "ຄົ້ນພົບທຸກໆການກະຕຸ້ນການດື່ມ.",
   "achievementDescription_wombo_combo_champion": "ຈົບເກມ Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "ຄົ້ນພົບທຸກຄໍາຖາມ geek.",
-  "achievementDescription_wombo_combo_rulebook": "ຄົ້ນພົບທຸກໆກົດລະບຽບ.",
   "achievementEasterEgg": "ໄຂ່ອີສເຕີທີ່ເຊື່ອງໄວ້",
   "achievementsCount": "{completed} ຂອງ {total} ປົດລັອກ",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "ແຊ້ມທີມ",
   "achievementTitle_terrible_decisions_expert": "ຜູ້ຊ່ຽວຊານດ້ານການຕັດສິນໃຈທີ່ຂີ້ຮ້າຍ",
   "achievementTitle_truth_seeker": "ຄວາມຈິງ ຫຼື ທ້າທາຍ: ຜູ້ຊອກຫາຄວາມຈິງ",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ລຸ່ມສຸດ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ແຊ້ມ",
   "achievementTitle_wombo_combo_geek": "ແຟນພັນແທ້ Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ປື້ມກົດລະບຽບ",
   "add": "ເພີ່ມ",
   "addNamesHint": "ເພີ່ມຊື່",
   "addNamesUnlockModes": "ເພີ່ມຜູ້ຫຼິ້ນເພື່ອປົດລັອກໂໝດ ຄຳທ້າທາຍ ແລະ ຄຳຖາມເພີ່ມເຕີມ",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "ທີມສີຟ້າ",
-  "boardModeNormal": "ປົກກະຕິ",
-  "boardModeWithAlcohol": "ມີເຫຼົ້າ",
   "bugReportAdditionalInfoHint": "ເກີດຫຍັງຂຶ້ນ? ທ່ານຄາດວ່າຈະເກີດຫຍັງ?",
   "bugReportAdditionalInfoLabel": "ຂໍ້ມູນເພີ່ມເຕີມ",
   "bugReportCategoryFunctionality": "ການເຮັດວຽກ",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "ກົດ",
   "changesSavedAutomatically": "ການປ່ຽນແປງຖືກບັນທຶກອັດຕະໂນມັດ",
-  "cheers": "ຊົນແກ້ວ 🍻",
   "choose": "ເລືອກ:",
   "christmasGoodTeam": "ເດັກດີ",
   "christmasNaughtyTeam": "ເດັກດື້",
-  "communistRoundContent": "ຮອບຄອມມູນິດ ☭: ຖ້າຜູ້ຫຼິ້ນຄົນໜຶ່ງຕ້ອງດື່ມ, ທຸກຄົນດື່ມ",
-  "communistRoundTitle": "ຮອບຄອມມູນິດ!",
   "congratulations": "ຍິນດີນຳ!",
   "continueButton": "ສືບຕໍ່",
   "currentPlayers": "ຜູ້ຫຼິ້ນປັດຈຸບັນ ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "ກອງຖິ້ມ",
   "drawCard": "ຈົກໄພ້",
-  "drinkActionTitle": "ດື່ມໃຫ້ໝົດ!",
-  "drinkForEachMissing": "ດື່ມສຳລັບທຸກຢ່າງທີ່ຂາດ",
-  "drinkingRules": "ກົດການດື່ມເຫຼົ້າ",
-  "drinksHidalgos": "{count, plural, =1{ດື່ມ 1 ແກ້ວ} other{ດື່ມ {count} ແກ້ວ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{ດື່ມ 1 ຈິບ} other{ດື່ມ {count} ຈິບ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "ດື່ມ!",
   "duplicateName": "ຊື່ນີ້ມີແລ້ວ",
   "empty": "ຫວ່າງ",
   "enterName": "ກະລຸນາໃສ່ຊື່",
-  "everyoneDrinks": "ທຸກຄົນດື່ມ!",
-  "everyoneFinishesDrink": "ທຸກຄົນດື່ມໃຫ້ໝົດ!",
   "everyoneWins": "ທຸກຄົນຊະນະ!",
   "firstPlayer": "ຜູ້ຫຼິ້ນຄົນທຳອິດ",
   "fortuneWheel": "ວົງລໍ້ໂຊກດີ",
-  "frikiQuestionPenalty": "ໃຜຄິດບໍ່ອອກ ຫຼືເວົ້າຊ້ຳ ຕ້ອງດື່ມເຫຼົ້າໃນແກ້ວໃຫ້ໝົດ.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "ຜິດພາດ: ກະດານບໍ່ໄດ້ຕັ້ງຄ່າ",
   "gameDrinkRoulette": "ຣູເລັດ",
@@ -250,14 +217,6 @@
   "gameTruthDare": "ຄວາມຈິງ ຫຼື ທ້າທາຍ",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "ຂ້ອຍບໍ່ເຄີຍ...",
-  "hidalgoCount": "{count, plural, =1{1 ແກ້ວ} other{{count} ແກ້ວ}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "ເປີດແອັບໜຶ່ງຄັ້ງເພື່ອເປີດໃຊ້ວິດເຈັດ",
   "horseRaceProgressA11y": "{suit}: ຂັ້ນທີ {position} ຈາກ {total}",
   "impostorTextAllImpostorsFound": "ພົບເຫັນຜູ້ປອມຕົວທັງໝົດ!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ຜົນການລົງຄະແນນສຽງ",
   "impostorTextVotingTie": "ຄະແນນສະເໝີ: ບໍ່ມີໃຜຖືກຄັດອອກ.",
   "lastPlayer": "ຜູ້ຫຼິ້ນຄົນສຸດທ້າຍ",
-  "losingTeamDrinks": "ທີມທີ່ແພ້ຕ້ອງດື່ມ",
   "managePlayers": "ຈັດການຜູ້ຫຼິ້ນ",
   "managePlayersButton": "ຈັດການຜູ້ຫຼິ້ນ",
   "manageTeam": "ຈັດການທີມ",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "ທຸກຄົນຕອບ, ຝ່າຍສ່ວນນ້ອຍດື່ມ",
   "preferenceTitle": "ເຈົ້າຈະເລືອກອັນໃດ?",
   "previous": "ກ່ອນໜ້າ",
   "privacyOptionsTooltip": "ຕົວເລືອກຄວາມເປັນສ່ວນຕົວ",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "ໂຫຼທີ 2",
   "rouletteThirdDozen": "ໂຫຼທີ 3",
   "secondsRemaining": "ວິນາທີທີ່ເຫຼືອ",
-  "selectedPlayerDrinks": "ຜູ້ຫຼິ້ນທີ່ເລືອກດື່ມ",
-  "sipCount": "{count, plural, =1{1 ຈິບ} other{{count} ຈິບ}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ຂ້າມໂມງ",
   "spinRoulette": "ໝຸນຣູເລັດ",
   "startRace": "ເລີ່ມແຂ່ງ",
@@ -458,7 +406,6 @@
   "tapToSkip": "ແຕະເພື່ອຂ້າມ",
   "teams": "ທີມ",
   "thanksForPlaying": "ຂອບໃຈທີ່ຫຼິ້ນ Wombo Combo!",
-  "thoseWhoDidDrink": "ຄົນທີ່ເຄີຍເຮັດ ຫຼື ເຄີຍຖືກຄົນອື່ນເຮັດໃສ່ ຕ້ອງດື່ມ! 🍻",
   "timeUp": "ໝົດເວລາ!",
   "truthTitle": "ຄວາມຈິງ",
   "truthUpper": "ຄວາມຈິງ",
@@ -583,22 +530,6 @@
   "wait": "ລໍຖ້າ...",
   "webLoadGamesFailed": "ບໍ່ສາມາດໂຫຼດເກມໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ຂອງທ່ານ.",
   "whatDoYouPreferUpper": "ເຈົ້າຈະເລືອກອັນໃດ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ຊະນະ 1 ແກ້ວເພື່ອແຈກ} other{ຊະນະ {count} ແກ້ວເພື່ອແຈກ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ຊະນະ 1 ຈິບເພື່ອແຈກ} other{ຊະນະ {count} ຈິບເພື່ອແຈກ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ຂ້ອຍບໍ່ເຄີຍ...",
   "rewardShop_reorderPlayers": "ປ່ຽນລຳດັບຜູ້ຫຼິ້ນ",
   "rewardShop_statistics": "ສະຖິຕິເກມ",

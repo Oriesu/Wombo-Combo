@@ -1,0 +1,72 @@
+{
+  "@@locale": "so",
+  "achievementDescription_wombo_combo_bottoms_up": "Soo ogow degdeg kasta oo cabitaan ah.",
+  "achievementDescription_wombo_combo_rulebook": "Soo ogow xeer kasta.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Cab ilaa dhammaadka!",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Buugga Xeerarka",
+  "boardModeNormal": "Caadi",
+  "boardModeWithAlcohol": "Khamri leh",
+  "cellRuleTitle": "Xeer",
+  "cheers": "Caafimaad 🍻",
+  "communistRoundContent": "WAREEGGA SHUUCIGA ☭: haddii hal ciyaartoy cabbo, qof walba ha cabo",
+  "communistRoundTitle": "WAREEGGA SHUUCIGA!",
+  "drinkActionTitle": "Cab dhammaan!",
+  "drinkForEachMissing": "Cab mid kasta oo kaa maqnaada",
+  "drinkingRules": "Xeerarka cabbidda khamriga",
+  "drinksHidalgos": "{count, plural, =1{CAB 1 KOOB} other{CAB {count} KOOB}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{CAB 1 KABASHO} other{CAB {count} KABASHO}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Cab!",
+  "everyoneDrinks": "Qof walba ha cabo!",
+  "everyoneFinishesDrink": "Qof walba ha dhammeeyo cabitaankiisa!",
+  "frikiQuestionPenalty": "Qofkii wax kale waaya ama wax hore loo sheegay ku celceliya, cabitaankiisa ha dhammeeyo",
+  "hidalgoCount": "{count, plural, =1{1 koob} other{{count} koob}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Kooxda laga adkaado way cabtaa",
+  "preferenceExplanation": "Qof walba ha jawaabo; kuwa yar ha cabbaan",
+  "selectedPlayerDrinks": "Ciyaartoyga la doortay ha cabo",
+  "sipCount": "{count, plural, =1{1 kabasho} other{{count} kabasho}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Kuwii sameeyay ama lagu sameeyay ha cabbaan! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{KU GUULAYSO 1 KOOB OO AAD BIXISO} other{KU GUULAYSO {count} KOOB OO AAD BIXISO}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{KU GUULAYSO 1 KABASHO OO AAD BIXISO} other{KU GUULAYSO {count} KABASHO OO AAD BIXISO}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

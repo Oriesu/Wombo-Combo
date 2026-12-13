@@ -207,6 +207,12 @@ Map<String, Map<String, Object?>> _loadArbFiles(Directory l10nDirectory) {
     final filenameLocale = match.group(1)!;
     final declaredLocale = decoded['@@locale'];
     final locale = _normalizeLocaleId(declaredLocale is String && declaredLocale.trim().isNotEmpty ? declaredLocale : filenameLocale);
+    final supplement = File(_join(l10nDirectory.path, 'non_ios', _basename(entity.path)));
+    if (supplement.existsSync()) {
+      final extra = jsonDecode(supplement.readAsStringSync()) as Map<String, dynamic>;
+      extra.remove('@@locale');
+      decoded.addAll(extra);
+    }
     result[locale] = decoded.cast<String, Object?>();
   }
 

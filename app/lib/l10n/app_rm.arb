@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Scuvra tut las sfidas d'equipa.",
   "achievementDescription_terrible_decisions_expert": "Scuvra tut las decisiuns terriblas.",
   "achievementDescription_truth_seeker": "Scuvra tut las dumondas da vardad.",
-  "achievementDescription_wombo_combo_bottoms_up": "Scuvra tut las sfidas da baiver.",
   "achievementDescription_wombo_combo_champion": "Terminescha ina partida da Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Scuvra tut las dumondas geek.",
-  "achievementDescription_wombo_combo_rulebook": "Scuvra tut las reglas.",
   "achievementEasterEgg": "Ov da Pasca zuppà",
   "achievementsCount": "{completed} da {total} sbloccadas",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Campiun da las sfidas d'equipa",
   "achievementTitle_terrible_decisions_expert": "Expert da decisiuns terriblas",
   "achievementTitle_truth_seeker": "Vardad u sfida: tschertgader da la vardad",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Sin il fund!",
   "achievementTitle_wombo_combo_champion": "Campiun da Wombo Combo",
   "achievementTitle_wombo_combo_geek": "Geek da Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Reglas da Wombo Combo",
   "add": "Agiuntar",
   "addNamesHint": "Agiuntar nums",
   "addNamesUnlockModes": "Agiunta giugaders per debloccar dapli modus, sfidas e dumondas",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Equipa blaua",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Cun alcohol",
   "bugReportAdditionalInfoHint": "Tge è capità? Tge avessas ti spetgà?",
   "bugReportAdditionalInfoLabel": "Infurmaziuns supplementaras",
   "bugReportCategoryFunctionality": "Funcziunalitad",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regla",
   "changesSavedAutomatically": "Las midadas vegnan memorisadas automaticamain",
-  "cheers": "Viva 🍻",
   "choose": "Tscherna:",
   "christmasGoodTeam": "Uffants bravs",
   "christmasNaughtyTeam": "Uffants malobedaivels",
-  "communistRoundContent": "RUNDA COMMUNISTA ☭: sch’in giugader sto baiver, baivan tuts",
-  "communistRoundTitle": "RUNDA COMMUNISTA!",
   "congratulations": "Gratulaziuns!",
   "continueButton": "Cuntinuar",
   "currentPlayers": "Giugaders actuals ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Cartas bittadas",
   "drawCard": "Trair ina carta",
-  "drinkActionTitle": "Baiva!",
-  "drinkForEachMissing": "Baiva per mintgina che manca",
-  "drinkingRules": "Reglas per baiver",
-  "drinksHidalgos": "{count, plural, =1{BAIVA 1 MAGIEL} other{BAIVA {count} MAGIELS}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{BAIVA 1 SCHLUC} other{BAIVA {count} SCHLUCS}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Baiva!",
   "duplicateName": "Quest num exista gia",
   "empty": "Vid",
   "enterName": "Endatescha per plaschair in num",
-  "everyoneDrinks": "Tuts baivan!",
-  "everyoneFinishesDrink": "Tuts fineschan lur bavronda!",
   "everyoneWins": "Tuts gudognan!",
   "firstPlayer": "Emprim giugader",
   "fortuneWheel": "roda da fortuna",
-  "frikiQuestionPenalty": "Tgi che na sa betg ina resposta u repeta ina, baiva a fin sia bavronda.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Errur: la tavla n'è betg configurada",
   "gameDrinkRoulette": "Ruletta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Vardad u sfida",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Jau n’hai mai...",
-  "hidalgoCount": "{count, plural, =1{1 magiel} other{{count} magiels}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Avra l’app ina giada per activar il widget",
   "horseRaceProgressA11y": "{suit}: stgalim {position} da {total}",
   "impostorTextAllImpostorsFound": "Tut ils cugliunaders èn vegnids chattads!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Resultat da la votaziun",
   "impostorTextVotingTie": "Pari: Nagin croda ora.",
   "lastPlayer": "Ultim giugader",
-  "losingTeamDrinks": "L’equipa che perda baiva",
   "managePlayers": "Administrar giugaders",
   "managePlayersButton": "Administrar giugaders",
   "manageTeam": "Administrar l’equipa",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Tuts respundan; la minoritad baiva",
   "preferenceTitle": "Tge prefieras?",
   "previous": "Precedent",
   "privacyOptionsTooltip": "Opziuns da protecziun da datas",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. dunsaina",
   "rouletteThirdDozen": "3. dunsaina",
   "secondsRemaining": "secundas restantas",
-  "selectedPlayerDrinks": "Il giugader tschernì baiva",
-  "sipCount": "{count, plural, =1{1 schluc} other{{count} schlucs}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Sursiglir il timer",
   "spinRoulette": "Girar la ruletta",
   "startRace": "Cumenzar la cursa",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tutga per sursiglir",
   "teams": "Equipas",
   "thanksForPlaying": "Grazia per avair giugà Wombo Combo!",
-  "thoseWhoDidDrink": "Tgi che HA fatg quai, baiva! 🍻",
   "timeUp": "Il temp è scadì!",
   "truthTitle": "Vardad",
   "truthUpper": "VARDAD",
@@ -583,22 +530,6 @@
   "wait": "Spetga...",
   "webLoadGamesFailed": "Ils gieus n'han betg pudì vegnir chargiads. Controlla tia connexiun.",
   "whatDoYouPreferUpper": "TGE PREFIERAS?",
-  "winsHidalgosToDistribute": "{count, plural, =1{GUDOGNA 1 MAGIEL DA REPARTIR} other{GUDOGNA {count} MAGIELS DA REPARTIR}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{GUDOGNA 1 SCHLUC DA REPARTIR} other{GUDOGNA {count} SCHLUCS DA REPARTIR}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "JAU N’HAI MAI...",
   "rewardShop_reorderPlayers": "Midar la successiun dals giugaders",
   "rewardShop_statistics": "Statistica dal gieu",

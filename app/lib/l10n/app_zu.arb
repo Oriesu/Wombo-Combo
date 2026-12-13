@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Zitholele yonke inselele yeqembu.",
   "achievementDescription_terrible_decisions_expert": "Zitholele zonke izinqumo ezimbi.",
   "achievementDescription_truth_seeker": "Thola wonke amaqiniso.",
-  "achievementDescription_wombo_combo_bottoms_up": "Zitholele zonke iziyalezo zokuphuza.",
   "achievementDescription_wombo_combo_champion": "Qedela umdlalo we-Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Thola yonke imibuzo ye-geek.",
-  "achievementDescription_wombo_combo_rulebook": "Zitholele yonke imithetho.",
   "achievementEasterEgg": "Iqanda lePhasika elifihliwe",
   "achievementsCount": "{completed} of {total} ivuliwe",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Umpetha wezinselele zeqembu",
   "achievementTitle_terrible_decisions_expert": "Isazi Sezinqumo Ezimbi",
   "achievementTitle_truth_seeker": "Iqiniso noma Isibindi: Umfuni Weqiniso",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Qeda isiphuzo!",
   "achievementTitle_wombo_combo_champion": "Umpetha we-Wombo Combo",
   "achievementTitle_wombo_combo_geek": "Isazi se-Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Incwadi yomthetho",
   "add": "Engeza",
   "addNamesHint": "Engeza amagama",
   "addNamesUnlockModes": "Engeza abadlali ukuze uvule ezinye izindlela zokudlala, izinselelo nemibuzo",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Iqembu eliluhlaza okwesibhakabhaka",
-  "boardModeNormal": "Okuvamile",
-  "boardModeWithAlcohol": "Ngotshwala",
   "bugReportAdditionalInfoHint": "Kwenzekeni? Ubulindele ukuthi kwenzekeni?",
   "bugReportAdditionalInfoLabel": "Ulwazi olwengeziwe",
   "bugReportCategoryFunctionality": "Ukusebenza",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Umthetho",
   "changesSavedAutomatically": "Izinguquko zigcinwa ngokuzenzakalela",
-  "cheers": "Impilo 🍻",
   "choose": "Khetha:",
   "christmasGoodTeam": "Izingane ezinhle",
   "christmasNaughtyTeam": "Izingane ezigangile",
-  "communistRoundContent": "UMZUNGEZO WAMAKHOMUNISTI ☭: uma umdlali oyedwa kufanele aphuze, wonke umuntu uyaphuza",
-  "communistRoundTitle": "UMZUNGEZO WAMAKHOMUNISTI!",
   "congratulations": "Siyakuhalalisela!",
   "continueButton": "Qhubeka",
   "currentPlayers": "Abadlali bamanje ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Amakhadi alahliwe",
   "drawCard": "Donsa ikhadi",
-  "drinkActionTitle": "Phuza uqede!",
-  "drinkForEachMissing": "Phuza ngakunye ongakushongo",
-  "drinkingRules": "Imithetho yokuphuza utshwala",
-  "drinksHidalgos": "{count, plural, =1{PHUZA INGILAZI 1} other{PHUZA IZINGILAZI {count}}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{PHUZA OKUNCANE 1} other{PHUZA OKUNCANE {count}}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Phuza!",
   "duplicateName": "Leli gama selikhona",
   "empty": "Akunalutho",
   "enterName": "Sicela ufake igama",
-  "everyoneDrinks": "Wonke umuntu uyaphuza!",
-  "everyoneFinishesDrink": "Wonke umuntu uqeda isiphuzo sakhe!",
   "everyoneWins": "Bonke bayawina!",
   "firstPlayer": "Umdlali wokuqala",
   "fortuneWheel": "Isondo lenhlanhla",
-  "frikiQuestionPenalty": "Ongakwazi ukuphendula noma ophinda impendulo uqeda isiphuzo sakhe",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Iphutha: Ibhodi ayilungiselelwe",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Iqiniso noma inselelo",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Angikaze ngi...",
-  "hidalgoCount": "{count, plural, =1{ingilazi 1} other{izingilazi {count}}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Vula uhlelo lokusebenza kanye ukuze uvule i-widget",
   "horseRaceProgressA11y": "{suit}: isigaba {position} kwezingu-{total}",
   "impostorTextAllImpostorsFound": "Kwatholakala bonke abakhohlisi!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Imiphumela yokuvota",
   "impostorTextVotingTie": "I-Thai: akekho osusiwe.",
   "lastPlayer": "Umdlali wokugcina",
-  "losingTeamDrinks": "Iqembu elihluliwe liyaphuza",
   "managePlayers": "Phatha abadlali",
   "managePlayersButton": "Phatha abadlali",
   "manageTeam": "Phatha iqembu",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Wonke umuntu uyaphendula; iqembu elincane liyaphuza",
   "preferenceTitle": "Yikuphi ongakhetha?",
   "previous": "Okwangaphambilini",
   "privacyOptionsTooltip": "Izinketho zobumfihlo",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Idazini 2",
   "rouletteThirdDozen": "Idazini 3",
   "secondsRemaining": "imizuzwana esele",
-  "selectedPlayerDrinks": "Umdlali okhethiwe uyaphuza",
-  "sipCount": "{count, plural, =1{ukuphuza okuncane 1} other{ukuphuza okuncane {count}}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Yeqa isibali sikhathi",
   "spinRoulette": "Zungezisa i-roulette",
   "startRace": "Qala umjaho",
@@ -458,7 +406,6 @@
   "tapToSkip": "Thepha ukuze weqe",
   "teams": "Amaqembu",
   "thanksForPlaying": "Siyabonga ngokudlala i-Wombo Combo!",
-  "thoseWhoDidDrink": "Labo abakwenzile noma abenzelwe khona bayaphuza! 🍻",
   "timeUp": "Isikhathi siphelile!",
   "truthTitle": "Iqiniso",
   "truthUpper": "IQINISO",
@@ -583,22 +530,6 @@
   "wait": "Linda...",
   "webLoadGamesFailed": "Ayikwazanga ukulayisha imidlalo. Hlola uxhumano lwakho.",
   "whatDoYouPreferUpper": "YIKUPHI ONGAKHETHA?",
-  "winsHidalgosToDistribute": "{count, plural, =1{WINA INGILAZI 1 UKUNIKA ABANYE} other{WINA IZINGILAZI {count} UKUNIKA ABANYE}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{WINA UKUPHUZA OKUNCANE 1 UKUNIKA ABANYE} other{WINA UKUPHUZA OKUNCANE {count} UKUNIKA ABANYE}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ANGIKAZE NGI...",
   "rewardShop_reorderPlayers": "Shintsha ukulandelana kwabadlali",
   "rewardShop_statistics": "Izibalo zomdlalo",

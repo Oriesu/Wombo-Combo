@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "აღმოაჩინეთ ყველა გუნდის გამოწვევა.",
   "achievementDescription_terrible_decisions_expert": "აღმოაჩინეთ ყველა საშინელი გადაწყვეტილება.",
   "achievementDescription_truth_seeker": "აღმოაჩინეთ ყველა სიმართლე.",
-  "achievementDescription_wombo_combo_bottoms_up": "აღმოაჩინეთ ყველა სასმელის მოთხოვნა.",
   "achievementDescription_wombo_combo_champion": "დაასრულეთ Wombo Combo თამაში.",
   "achievementDescription_wombo_combo_geek": "აღმოაჩინეთ ყველა გიკის შეკითხვა.",
-  "achievementDescription_wombo_combo_rulebook": "აღმოაჩინეთ ყველა წესი.",
   "achievementEasterEgg": "დამალული სააღდგომო კვერცხი",
   "achievementsCount": "{completed} {total}-დან განბლოკილია",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "გუნდური გამოწვევის ჩემპიონი",
   "achievementTitle_terrible_decisions_expert": "საშინელი გადაწყვეტილებების ექსპერტი",
   "achievementTitle_truth_seeker": "სიმართლე ან გაბედა: ჭეშმარიტების მაძიებელი",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ქვედა ზემოთ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ჩემპიონი",
   "achievementTitle_wombo_combo_geek": "Wombo Combo გეკ",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo რეგლამენტი",
   "add": "დამატება",
   "addNamesHint": "დაამატე სახელები",
   "addNamesUnlockModes": "დაამატე მოთამაშეები მეტი რეჟიმის, გამოწვევისა და კითხვის გასახსნელად",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "ლურჯი გუნდი",
-  "boardModeNormal": "ჩვეულებრივი",
-  "boardModeWithAlcohol": "ალკოჰოლით",
   "bugReportAdditionalInfoHint": "რა მოხდა? რას ელოდებოდით?",
   "bugReportAdditionalInfoLabel": "დამატებითი ინფორმაცია",
   "bugReportCategoryFunctionality": "ფუნქციონირება",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "წესი",
   "changesSavedAutomatically": "ცვლილებები ავტომატურად ინახება",
-  "cheers": "გაგვიმარჯოს 🍻",
   "choose": "აირჩიე:",
   "christmasGoodTeam": "კარგი ბავშვები",
   "christmasNaughtyTeam": "ცელქი ბავშვები",
-  "communistRoundContent": "კომუნისტური რაუნდი ☭: თუ ერთ მოთამაშეს დალევა უწევს, ყველა სვამს",
-  "communistRoundTitle": "კომუნისტური რაუნდი!",
   "congratulations": "გილოცავ!",
   "continueButton": "გაგრძელება",
   "currentPlayers": "მიმდინარე მოთამაშეები ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "გადაყრილი",
   "drawCard": "აიღე კარტი",
-  "drinkActionTitle": "დალიე!",
-  "drinkForEachMissing": "დალიე თითო გამოტოვებულზე",
-  "drinkingRules": "დალევის წესები",
-  "drinksHidalgos": "{count, plural, =1{დალიე 1 ჭიქა} other{დალიე {count} ჭიქა}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{დალიე 1 ყლუპი} other{დალიე {count} ყლუპი}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "დალიე!",
   "duplicateName": "ეს სახელი უკვე არსებობს",
   "empty": "ცარიელი",
   "enterName": "შეიყვანე სახელი",
-  "everyoneDrinks": "ყველა სვამს!",
-  "everyoneFinishesDrink": "ყველა ბოლომდე სვამს თავის სასმელს!",
   "everyoneWins": "ყველა იგებს!",
   "firstPlayer": "პირველი მოთამაშე",
   "fortuneWheel": "იღბლის ბორბალი",
-  "frikiQuestionPenalty": "ვინც ვერ გაიხსენებს ან გაიმეორებს, თავის ალკოჰოლურ სასმელს ბოლომდე სვამს",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "შეცდომა: დაფა არ არის კონფიგურირებული",
   "gameDrinkRoulette": "რულეტკა",
@@ -250,14 +217,6 @@
   "gameTruthDare": "სიმართლე თუ მოქმედება",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "მე არასდროს...",
-  "hidalgoCount": "{count, plural, =1{1 ჭიქა} other{{count} ჭიქა}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "ვიჯეტის გასააქტიურებლად აპი ერთხელ გახსენი",
   "horseRaceProgressA11y": "{suit}: ეტაპი {position} / {total}",
   "impostorTextAllImpostorsFound": "ყველა მატყუარა იპოვეს!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ხმის მიცემის შედეგები",
   "impostorTextVotingTie": "ჰალსტუხი: არავინ გამორიცხულია.",
   "lastPlayer": "ბოლო მოთამაშე",
-  "losingTeamDrinks": "დამარცხებული გუნდი სვამს",
   "managePlayers": "მოთამაშეების მართვა",
   "managePlayersButton": "მოთამაშეების მართვა",
   "manageTeam": "გუნდის მართვა",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "ყველა პასუხობს, უმცირესობა სვამს",
   "preferenceTitle": "რას აირჩევდი?",
   "previous": "წინა",
   "privacyOptionsTooltip": "კონფიდენციალურობის პარამეტრები",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "მე-2 თორმეტეული",
   "rouletteThirdDozen": "მე-3 თორმეტეული",
   "secondsRemaining": "წამი დარჩა",
-  "selectedPlayerDrinks": "არჩეული მოთამაშე სვამს",
-  "sipCount": "{count, plural, =1{1 ყლუპი} other{{count} ყლუპი}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ტაიმერის გამოტოვება",
   "spinRoulette": "დაატრიალე რულეტკა",
   "startRace": "დაიწყე რბოლა",
@@ -458,7 +406,6 @@
   "tapToSkip": "დააჭირე გამოსატოვებლად",
   "teams": "გუნდები",
   "thanksForPlaying": "მადლობა Wombo Combo-ს თამაშისთვის!",
-  "thoseWhoDidDrink": "ვინც ეს გააკეთა ან ვისაც ეს გაუკეთეს, სვამს! 🍻",
   "timeUp": "დრო ამოიწურა!",
   "truthTitle": "სიმართლე",
   "truthUpper": "სიმართლე",
@@ -583,22 +530,6 @@
   "wait": "მოიცადე...",
   "webLoadGamesFailed": "თამაშების ჩატვირთვა ვერ მოხერხდა. შეამოწმეთ თქვენი კავშირი.",
   "whatDoYouPreferUpper": "რას აირჩევდი?",
-  "winsHidalgosToDistribute": "{count, plural, =1{იგებ 1 ჭიქას გასაცემად} other{იგებ {count} ჭიქას გასაცემად}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{იგებ 1 ყლუპს გასაცემად} other{იგებ {count} ყლუპს გასაცემად}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "მე არასდროს...",
   "rewardShop_reorderPlayers": "მოთამაშეების რიგის შეცვლა",
   "rewardShop_statistics": "თამაშის სტატისტიკა",

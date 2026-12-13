@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Temui setiap cabaran pasukan.",
   "achievementDescription_terrible_decisions_expert": "Temui setiap keputusan yang mengerikan.",
   "achievementDescription_truth_seeker": "Temui setiap kebenaran.",
-  "achievementDescription_wombo_combo_bottoms_up": "Temui setiap gesaan minum.",
   "achievementDescription_wombo_combo_champion": "Selesaikan permainan Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Temui setiap soalan geek.",
-  "achievementDescription_wombo_combo_rulebook": "Temui setiap peraturan.",
   "achievementEasterEgg": "Telur Paskah tersembunyi",
   "achievementsCount": "{completed} daripada {total} dibuka kunci",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Juara Cabaran Pasukan",
   "achievementTitle_terrible_decisions_expert": "Pakar Keputusan Mengerikan",
   "achievementTitle_truth_seeker": "Kebenaran atau Berani: Pencari Kebenaran",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Minum sampai habis!",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Juara",
   "achievementTitle_wombo_combo_geek": "Peminat tegar Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Buku Peraturan",
   "add": "Tambah",
   "addNamesHint": "Tambah nama",
   "addNamesUnlockModes": "Tambah pemain untuk membuka lebih banyak mod, cabaran dan soalan",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Pasukan Biru",
-  "boardModeNormal": "Biasa",
-  "boardModeWithAlcohol": "Dengan alkohol",
   "bugReportAdditionalInfoHint": "Apa yang berlaku? Apa yang anda jangkakan akan berlaku?",
   "bugReportAdditionalInfoLabel": "Maklumat tambahan",
   "bugReportCategoryFunctionality": "Fungsi",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Peraturan",
   "changesSavedAutomatically": "Perubahan disimpan secara automatik",
-  "cheers": "Bersulang 🍻",
   "choose": "Pilih:",
   "christmasGoodTeam": "Budak baik",
   "christmasNaughtyTeam": "Budak nakal",
-  "communistRoundContent": "PUSINGAN KOMUNIS ☭, jika seorang pemain perlu minum, semua orang minum",
-  "communistRoundTitle": "PUSINGAN KOMUNIS!",
   "congratulations": "Tahniah!",
   "continueButton": "Teruskan",
   "currentPlayers": "Pemain Semasa ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Kad buangan",
   "drawCard": "Ambil Kad",
-  "drinkActionTitle": "Minum!",
-  "drinkForEachMissing": "Minum untuk setiap jawapan yang tertinggal",
-  "drinkingRules": "Peraturan minum alkohol",
-  "drinksHidalgos": "{count, plural, =1{MINUM 1 GELAS} other{MINUM {count} GELAS}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{MINUM 1 TEGUK} other{MINUM {count} TEGUK}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Minuman!",
   "duplicateName": "Nama ini sudah wujud",
   "empty": "Kosong",
   "enterName": "Sila masukkan nama",
-  "everyoneDrinks": "Semua orang minum!",
-  "everyoneFinishesDrink": "Semua orang menghabiskan minuman!",
   "everyoneWins": "Semua menang!",
   "firstPlayer": "Pemain Pertama",
   "fortuneWheel": "Roda Tuah",
-  "frikiQuestionPenalty": "Siapa yang tak dapat fikir jawapan lain atau ulang jawapan mesti habiskan minuman",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Ralat: Papan tidak dikonfigurasikan",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Benar atau Cabaran",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Aku Tak Pernah",
-  "hidalgoCount": "{count, plural, =1{1 gelas} other{{count} gelas}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Buka aplikasi sekali untuk mengaktifkan widget",
   "horseRaceProgressA11y": "{suit}: tahap {position} daripada {total}",
   "impostorTextAllImpostorsFound": "Semua penipu ditemui!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Keputusan undian",
   "impostorTextVotingTie": "Tie: tiada siapa yang tersingkir.",
   "lastPlayer": "Pemain Terakhir",
-  "losingTeamDrinks": "Pasukan yang kalah minum",
   "managePlayers": "Urus Pemain",
   "managePlayersButton": "Urus Pemain",
   "manageTeam": "Urus pasukan",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Semua orang menjawab, kumpulan minoriti minum",
   "preferenceTitle": "Mana yang anda pilih?",
   "previous": "Sebelumnya",
   "privacyOptionsTooltip": "Pilihan privasi",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Lusin 2",
   "rouletteThirdDozen": "Lusin 3",
   "secondsRemaining": "saat berbaki",
-  "selectedPlayerDrinks": "Pemain yang dipilih minum",
-  "sipCount": "{count, plural, =1{1 teguk} other{{count} teguk}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Langkau Pemasa",
   "spinRoulette": "Putar Roulet",
   "startRace": "Mulakan perlumbaan",
@@ -458,7 +406,6 @@
   "tapToSkip": "Ketik untuk langkau",
   "teams": "Pasukan",
   "thanksForPlaying": "Terima kasih kerana bermain Wombo Combo!",
-  "thoseWhoDidDrink": "Mereka yang pernah melakukannya atau pernah dikenakan perbuatan itu minum! 🍻",
   "timeUp": "Masa tamat!",
   "truthTitle": "Benar",
   "truthUpper": "BENAR",
@@ -583,22 +530,6 @@
   "wait": "Tunggu...",
   "webLoadGamesFailed": "Tidak dapat memuatkan permainan. Semak sambungan anda.",
   "whatDoYouPreferUpper": "MANA SATU KAU PILIH?",
-  "winsHidalgosToDistribute": "{count, plural, =1{MENANG 1 GELAS UNTUK DIBAHAGIKAN} other{MENANG {count} GELAS UNTUK DIBAHAGIKAN}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{MENANG 1 TEGUK UNTUK DIBAHAGIKAN} other{MENANG {count} TEGUK UNTUK DIBAHAGIKAN}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "AKU TAK PERNAH",
   "rewardShop_reorderPlayers": "Ubah susunan pemain",
   "rewardShop_statistics": "Statistik permainan",

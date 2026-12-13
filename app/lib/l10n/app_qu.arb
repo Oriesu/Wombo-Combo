@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Sapa equipo sasachakuymanta tariy.",
   "achievementDescription_terrible_decisions_expert": "Sapa manchay tanteayta tariy.",
   "achievementDescription_truth_seeker": "Tukuy cheqaq kaqta tariy.",
-  "achievementDescription_wombo_combo_bottoms_up": "Sapa upyanapaq tapukuyta tariy.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo pukllayta tukuchiy.",
   "achievementDescription_wombo_combo_geek": "Sapa geek tapukuyta tariy.",
-  "achievementDescription_wombo_combo_rulebook": "Sapa kamachikuykunata tariy.",
   "achievementEasterEgg": "Pascuapa pakasqa runtun",
   "achievementsCount": "{completed} de {total} mana wichqasqa",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Equipo Desafío Campeón",
   "achievementTitle_terrible_decisions_expert": "Manchay Decisiones Yachaysapa",
   "achievementTitle_truth_seeker": "Chiqap utaq Atrevimiento: Chiqap maskaq",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Uramanta Wichayman",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Kampeon",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Geek nisqa",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Kamachiy qillqa",
   "add": "Yapay",
   "addNamesHint": "Sutikunata yapay",
   "addNamesUnlockModes": "Aswan pukllaykunata, sasachakuykunata, tapuykunata kicharinapaq pukllaqkunata yapay",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Anqas equipo",
-  "boardModeNormal": "Sapa kuti",
-  "boardModeWithAlcohol": "Alcoholwan",
   "bugReportAdditionalInfoHint": "¿Imataq pasarqa? ¿Ima pasananta suyarqanki?",
   "bugReportAdditionalInfoLabel": "Yapamanta willakuy",
   "bugReportCategoryFunctionality": "Funcionalidad nisqa",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Kamachiy",
   "changesSavedAutomatically": "Tikraykuna kikillanmanta waqaychakun",
-  "cheers": "Kawsaypaq 🍻",
   "choose": "Akllay:",
   "christmasGoodTeam": "Allin wawakuna",
   "christmasNaughtyTeam": "Mana kasukuq wawakuna",
-  "communistRoundContent": "KOMUNISTA MUYUY ☭: huk pukllaq ukyanan kaptinqa, llapan ukyan",
-  "communistRoundTitle": "KOMUNISTA MUYUY!",
   "congratulations": "Kusikuy!",
   "continueButton": "Qatiy",
   "currentPlayers": "Kunan pukllaqkuna ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Wischusqa kartakuna",
   "drawCard": "Kartata hurquy",
-  "drinkActionTitle": "Tukuyta ukyay!",
-  "drinkForEachMissing": "Mana nisqayki sapa hukrayku ukyay",
-  "drinkingRules": "Ukyanapaq kamachiykuna",
-  "drinksHidalgos": "{count, plural, =1{1 QIRUTA UKYAY} other{{count} QIRUTA UKYAY}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 UPYAYCHATA UKYAY} other{{count} UPYAYCHATA UKYAY}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Ukyay!",
   "duplicateName": "Kay sutiqa ñam kachkanña",
   "empty": "Ch’usaq",
   "enterName": "Ama hina kaspa huk sutita qillqay",
-  "everyoneDrinks": "Llapan ukyachunku!",
-  "everyoneFinishesDrink": "Llapan ukyayninta tukuchin!",
   "everyoneWins": "Llapanmi atipanku!",
   "firstPlayer": "Ñawpaq pukllaq",
   "fortuneWheel": "Rueda de la Fortuna",
-  "frikiQuestionPenalty": "Mana musuq kutichiyta yuyariq utaq kutichiyta kutipaqqa upyananta tukuchun.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Pantasqa: Tablero mana ruwasqachu",
   "gameDrinkRoulette": "Ruleta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Chiqap utaq sasachakuy",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Manam hayk’aqpas... rurarqanichu",
-  "hidalgoCount": "{count, plural, =1{1 qiru} other{{count} qiru}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Widgetta llamk’achinapaq app-ta huk kuti kichariy",
   "horseRaceProgressA11y": "{suit}: {total} etapamanta {position}",
   "impostorTextAllImpostorsFound": "¡Llapa llullakuq runakunam tarirurqaku!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Votacionmanta ruwasqakuna",
   "impostorTextVotingTie": "Corbata: mana pipas chinkachisqachu.",
   "lastPlayer": "Qhipa pukllaq",
-  "losingTeamDrinks": "Atipachisqa equipo ukyan",
   "managePlayers": "Pukllaqkunata kamachiy",
   "managePlayersButton": "Pukllaqkunata kamachiy",
   "manageTeam": "Equipota kamachiy",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Llapan kutichin; aslla kaqkuna ukyan",
   "preferenceTitle": "Mayqinta akllanki?",
   "previous": "Ñawpaq",
   "privacyOptionsTooltip": "Sapanchasqa kananpaq akllanakuna",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2 kaq chunka iskay",
   "rouletteThirdDozen": "3 kaq chunka iskay",
   "secondsRemaining": "segundo puchun",
-  "selectedPlayerDrinks": "Akllasqa pukllaq ukyan",
-  "sipCount": "{count, plural, =1{1 upyaycha} other{{count} upyaycha}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Timer-ta pasay",
   "spinRoulette": "Ruletata muyuchiy",
   "startRace": "Kallpayta qallariy",
@@ -458,7 +406,6 @@
   "tapToSkip": "Pasaypaq ñit’iy",
   "teams": "Equipokuna",
   "thanksForPlaying": "Wombo Combo pukllasqaykichikmanta sulpayki!",
-  "thoseWhoDidDrink": "Chayta RURASQAKUNA ukyachunku! 🍻",
   "timeUp": "Pacha tukukun!",
   "truthTitle": "Chiqap",
   "truthUpper": "CHIQAP",
@@ -583,22 +530,6 @@
   "wait": "Suyay...",
   "webLoadGamesFailed": "Pukllaykunata mana kargayta atirqanchu. T’inkisqaykita qhaway.",
   "whatDoYouPreferUpper": "MAYQINTA AKLLANKI?",
-  "winsHidalgosToDistribute": "{count, plural, =1{RAQINAPAQ 1 QIRUTA ATIPAY} other{RAQINAPAQ {count} QIRUTA ATIPAY}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{RAQINAPAQ 1 UPYAYCHATA ATIPAY} other{RAQINAPAQ {count} UPYAYCHATA ATIPAY}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "MANAM HAYK’AQPAS... RURARQANICHU",
   "rewardShop_reorderPlayers": "Pukllaqkunapa ñiqinta tikray",
   "rewardShop_statistics": "Pukllaypa yupayninkuna",

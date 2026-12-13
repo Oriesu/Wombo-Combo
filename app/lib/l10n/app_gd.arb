@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Faigh a-mach a h-uile dùbhlan sgioba.",
   "achievementDescription_terrible_decisions_expert": "Faigh a-mach a h-uile co-dhùnadh uamhasach.",
   "achievementDescription_truth_seeker": "Faigh a-mach a h-uile fìrinn.",
-  "achievementDescription_wombo_combo_bottoms_up": "Faigh a-mach a h-uile deoch làidir.",
   "achievementDescription_wombo_combo_champion": "Cuir crìoch air geama Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Faigh a-mach a h-uile ceist geek.",
-  "achievementDescription_wombo_combo_rulebook": "Faigh a-mach a h-uile riaghailt.",
   "achievementEasterEgg": "Ugh Càisge falaichte",
   "achievementsCount": "{completed} de {total} gun fhosgladh",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Farpais Dùbhlan Sgioba",
   "achievementTitle_terrible_decisions_expert": "Eòlaiche Co-dhùnaidhean uamhasach",
   "achievementTitle_truth_seeker": "Fìrinn no dùbhlan: neach-sireadh na fìrinn",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bun os cionn",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Curaidh",
   "achievementTitle_wombo_combo_geek": "Eòlaiche Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Leabhar-riaghlaidh",
   "add": "Cuir ris",
   "addNamesHint": "Cuir ainmean ris",
   "addNamesUnlockModes": "Cuir cluicheadairean ris gus barrachd mhodhan, dhùbhlain is cheistean fhosgladh",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Sgioba gorm",
-  "boardModeNormal": "Àbhaisteach",
-  "boardModeWithAlcohol": "Le deoch-làidir",
   "bugReportAdditionalInfoHint": "Dè thachair? Dè bha thu an dùil a thachradh?",
   "bugReportAdditionalInfoLabel": "Fiosrachadh a bharrachd",
   "bugReportCategoryFunctionality": "Gnìomhachd",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Riaghailt",
   "changesSavedAutomatically": "Thèid atharrachaidhean a shàbhaladh gu fèin-obrachail",
-  "cheers": "Slàinte 🍻",
   "choose": "Tagh:",
   "christmasGoodTeam": "Clann mhath",
   "christmasNaughtyTeam": "Clann dhàna",
-  "communistRoundContent": "CUAIRT CHOMANNACH ☭: ma dh’fheumas aon chluicheadair òl, bidh a h-uile duine ag òl",
-  "communistRoundTitle": "CUAIRT CHOMANNACH!",
   "congratulations": "Meal do naidheachd!",
   "continueButton": "Lean air adhart",
   "currentPlayers": "Cluicheadairean làithreach ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Cairtean air an tilgeil",
   "drawCard": "Tarraing cairt",
-  "drinkActionTitle": "Òl suas!",
-  "drinkForEachMissing": "Òl airson gach fear a chailleas tu",
-  "drinkingRules": "Riaghailtean òil",
-  "drinksHidalgos": "{count, plural, =1{ÒL 1 GHLAINNE} other{ÒL {count} GLAINNE}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{ÒL 1 SHÙGH} other{ÒL {count} SÙGH}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Òl!",
   "duplicateName": "Tha an t-ainm seo ann mu thràth",
   "empty": "Falamh",
   "enterName": "Cuir a-steach ainm",
-  "everyoneDrinks": "Bidh a h-uile duine ag òl!",
-  "everyoneFinishesDrink": "Bidh a h-uile duine a’ crìochnachadh an deoch!",
   "everyoneWins": "Tha a h-uile duine a’ buannachadh!",
   "firstPlayer": "A’ chiad chluicheadair",
   "fortuneWheel": "Cuibhle an Fhortain",
-  "frikiQuestionPenalty": "Ge bith cò nach smaoinich air freagairt no a nì ath-aithris, crìochnaichidh e an deoch aige.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Mearachd: Chan eil am bòrd air a rèiteachadh",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Fìrinn no dùbhlan",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Cha do rinn mi riamh...",
-  "hidalgoCount": "{count, plural, =1{1 ghlainne} other{{count} glainne}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Fosgail an aplacaid aon turas gus am widget a chur an gnìomh",
   "horseRaceProgressA11y": "{suit}: ìre {position} de {total}",
   "impostorTextAllImpostorsFound": "Chaidh a h-uile neach-brathaidh a lorg!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Toraidhean bhòtaidh",
   "impostorTextVotingTie": "Ceangal: chan eil duine air a chuir às.",
   "lastPlayer": "An cluicheadair mu dheireadh",
-  "losingTeamDrinks": "Bidh an sgioba a chailleas ag òl",
   "managePlayers": "Stiùirich cluicheadairean",
   "managePlayersButton": "Stiùirich cluicheadairean",
   "manageTeam": "Stiùir an sgioba",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Freagraidh a h-uile duine; bidh a’ bheag-chuid ag òl",
   "preferenceTitle": "Dè b’ fheàrr leat?",
   "previous": "Roimhe",
   "privacyOptionsTooltip": "Roghainnean prìobhaideachd",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2na dusan",
   "rouletteThirdDozen": "3mh dusan",
   "secondsRemaining": "diogan air fhàgail",
-  "selectedPlayerDrinks": "Bidh an cluicheadair taghte ag òl",
-  "sipCount": "{count, plural, =1{1 shùgh} other{{count} sùgh}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Leum seachad air an timer",
   "spinRoulette": "Snìomh an roulette",
   "startRace": "Tòisich an rèis",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tap gus leum seachad",
   "teams": "Sgiobaidhean",
   "thanksForPlaying": "Tapadh leat airson Wombo Combo a chluich!",
-  "thoseWhoDidDrink": "Bidh an fheadhainn a RINN e ag òl! 🍻",
   "timeUp": "Tha an t-àm seachad!",
   "truthTitle": "Fìrinn",
   "truthUpper": "FÌRINN",
@@ -583,22 +530,6 @@
   "wait": "Fuirich...",
   "webLoadGamesFailed": "Cha b' urrainn dhuinn geamannan a luchdadh. Thoir sùil air a’ cheangal agad.",
   "whatDoYouPreferUpper": "DÈ B’ FHEÀRR LEAT?",
-  "winsHidalgosToDistribute": "{count, plural, =1{BUANNAICH 1 GHLAINNE RI THOIRT SEACHAD} other{BUANNAICH {count} GLAINNE RI THOIRT SEACHAD}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{BUANNAICH 1 SHÙGH RI THOIRT SEACHAD} other{BUANNAICH {count} SÙGH RI THOIRT SEACHAD}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "CHA DO RINN MI RIAMH...",
   "rewardShop_reorderPlayers": "Atharraich òrdugh nan cluicheadairean",
   "rewardShop_statistics": "Staitistig a’ gheama",

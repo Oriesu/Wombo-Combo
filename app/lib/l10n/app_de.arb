@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Entdecken Sie jede Teamherausforderung.",
   "achievementDescription_terrible_decisions_expert": "Entdecken Sie jede schreckliche Entscheidung.",
   "achievementDescription_truth_seeker": "Entdecken Sie jede Wahrheit.",
-  "achievementDescription_wombo_combo_bottoms_up": "Entdecken Sie jede Trinkaufforderung.",
   "achievementDescription_wombo_combo_champion": "Beende ein Wombo Combo-Spiel.",
   "achievementDescription_wombo_combo_geek": "Entdecken Sie jede Geek-Frage.",
-  "achievementDescription_wombo_combo_rulebook": "Entdecken Sie jede Regel.",
   "achievementEasterEgg": "Verstecktes Osterei",
   "achievementsCount": "{completed} von {total} Erfolgen freigeschaltet",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Meister der Teamherausforderungen",
   "achievementTitle_terrible_decisions_expert": "Experte für schreckliche Entscheidungen",
   "achievementTitle_truth_seeker": "Wahrheit oder Pflicht: Wahrheitssucher",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Von unten nach oben",
   "achievementTitle_wombo_combo_champion": "Wombo Combo-Meister",
   "achievementTitle_wombo_combo_geek": "Wombo Combo-Kenner",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regelwerk",
   "add": "Hinzufügen",
   "addNamesHint": "Namen hinzufügen",
   "addNamesUnlockModes": "Füge Spieler hinzu, um weitere Modi, Herausforderungen und Fragen freizuschalten",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Blaues Team",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Mit Alkohol",
   "bugReportAdditionalInfoHint": "Was ist passiert? Was hättest du erwartet?",
   "bugReportAdditionalInfoLabel": "Zusätzliche Informationen",
   "bugReportCategoryFunctionality": "Funktionalität",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regel",
   "changesSavedAutomatically": "Änderungen werden automatisch gespeichert",
-  "cheers": "Prost 🍻",
   "choose": "Wähle:",
   "christmasGoodTeam": "Brave Kinder",
   "christmasNaughtyTeam": "Unartige Kinder",
-  "communistRoundContent": "KOMMUNISTISCHE RUNDE ☭, wenn ein Spieler trinken muss, trinken alle",
-  "communistRoundTitle": "KOMMUNISTISCHE RUNDE!",
   "congratulations": "Glückwunsch!",
   "continueButton": "Weiter",
   "currentPlayers": "Aktuelle Spieler ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Ablage",
   "drawCard": "Karte ziehen",
-  "drinkActionTitle": "Trinken!",
-  "drinkForEachMissing": "Trink für jede fehlende Antwort",
-  "drinkingRules": "Trinkregeln",
-  "drinksHidalgos": "{count, plural, =1{TRINKT 1 GLAS} other{TRINKT {count} GLÄSER}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{TRINKT 1 SCHLUCK} other{TRINKT {count} SCHLÜCKE}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Getränk!",
   "duplicateName": "Dieser Name existiert bereits",
   "empty": "Leer",
   "enterName": "Bitte gib einen Namen ein",
-  "everyoneDrinks": "Alle trinken!",
-  "everyoneFinishesDrink": "Alle trinken ihr Glas aus!",
   "everyoneWins": "Alle gewinnen!",
   "firstPlayer": "Erster Spieler",
   "fortuneWheel": "Glücksrad",
-  "frikiQuestionPenalty": "Wer nichts mehr weiß oder etwas wiederholt, trinkt sein Glas leer",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Fehler: Karte nicht konfiguriert",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Wahrheit oder Pflicht",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ich hab noch nie",
-  "hidalgoCount": "{count, plural, =1{1 Glas} other{{count} Gläser}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Öffne die App einmal, um das Widget zu aktivieren",
   "horseRaceProgressA11y": "{suit}: Etappe {position} von {total}",
   "impostorTextAllImpostorsFound": "Alle Impostoren wurden gefunden!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Abstimmungsergebnis",
   "impostorTextVotingTie": "Unentschieden: Niemand scheidet aus.",
   "lastPlayer": "Letzter Spieler",
-  "losingTeamDrinks": "Das Verliererteam trinkt",
   "managePlayers": "Spieler verwalten",
   "managePlayersButton": "Spieler verwalten",
   "manageTeam": "Team verwalten",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Alle antworten, die Minderheit trinkt",
   "preferenceTitle": "Was würdest du eher wählen?",
   "previous": "Zurück",
   "privacyOptionsTooltip": "Datenschutzoptionen",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. Dutzend",
   "rouletteThirdDozen": "3. Dutzend",
   "secondsRemaining": "Sekunden verbleibend",
-  "selectedPlayerDrinks": "Der ausgewählte Spieler trinkt",
-  "sipCount": "{count, plural, =1{1 Schluck} other{{count} Schlücke}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Timer überspringen",
   "spinRoulette": "Roulette drehen",
   "startRace": "Rennen starten",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tippen zum Überspringen",
   "teams": "Teams",
   "thanksForPlaying": "Danke fürs Spielen von Wombo Combo!",
-  "thoseWhoDidDrink": "Wer es getan hat oder wem es angetan wurde, trinkt! 🍻",
   "timeUp": "Zeit abgelaufen!",
   "truthTitle": "Wahrheit",
   "truthUpper": "WAHRHEIT",
@@ -583,22 +530,6 @@
   "wait": "Warte...",
   "webLoadGamesFailed": "Spiele konnten nicht geladen werden. Überprüfen Sie Ihre Verbindung.",
   "whatDoYouPreferUpper": "WAS WÜRDEST DU EHER WÄHLEN?",
-  "winsHidalgosToDistribute": "{count, plural, =1{GEWINNT 1 GLAS ZUM VERTEILEN} other{GEWINNT {count} GLÄSER ZUM VERTEILEN}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{GEWINNT 1 SCHLUCK ZUM VERTEILEN} other{GEWINNT {count} SCHLÜCKE ZUM VERTEILEN}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ICH HAB NOCH NIE",
   "rewardShop_reorderPlayers": "Reihenfolge ändern",
   "rewardShop_statistics": "Spielstatistiken",

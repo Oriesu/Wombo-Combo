@@ -1,0 +1,72 @@
+{
+  "@@locale": "fil",
+  "achievementDescription_wombo_combo_bottoms_up": "Tuklasin ang bawat hamon sa pag-inom.",
+  "achievementDescription_wombo_combo_rulebook": "Tuklasin ang bawat panuntunan.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ubusan ng inumin",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo: Aklat ng mga tuntunin",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "May alak",
+  "cellRuleTitle": "Panuntunan",
+  "cheers": "Tagay 🍻",
+  "communistRoundContent": "KOMUNISTANG ROUND ☭ Kapag kailangang uminom ang isang manlalaro, iinom ang lahat.",
+  "communistRoundTitle": "KOMUNISTANG ROUND!",
+  "drinkActionTitle": "Inom!",
+  "drinkForEachMissing": "Uminom para sa bawat kulang",
+  "drinkingRules": "Mga tuntunin sa pag-inom",
+  "drinksHidalgos": "{count, plural, =1{UMINOM NG 1 BASO} other{UMINOM NG {count} BASO}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{UMINOM NG 1 LAGOK} other{UMINOM NG {count} LAGOK}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Inom!",
+  "everyoneDrinks": "Lahat iinom!",
+  "everyoneFinishesDrink": "Uubusin ng lahat ang kanilang inumin!",
+  "frikiQuestionPenalty": "Kapag walang maisip o may naulit, ubusin ang inumin",
+  "hidalgoCount": "{count, plural, =1{1 baso} other{{count} baso}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Iinom ang natalong koponan",
+  "preferenceExplanation": "Lahat sasagot, iinom ang nasa minorya",
+  "selectedPlayerDrinks": "Iinom ang napiling manlalaro",
+  "sipCount": "{count, plural, =1{1 lagok} other{{count} lagok}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Iinom ang sinumang nakagawa o nakaranas nito! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{PANALO NG 1 BASO NA IPAMIMIGAY} other{PANALO NG {count} BASO NA IPAMIMIGAY}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{PANALO NG 1 LAGOK NA IPAMIMIGAY} other{PANALO NG {count} LAGOK NA IPAMIMIGAY}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

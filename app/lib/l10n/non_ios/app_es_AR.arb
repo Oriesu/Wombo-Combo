@@ -1,0 +1,33 @@
+{
+  "@@locale": "es_AR",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Con alcohol",
+  "drinkForEachMissing": "Tomá por cada una que te falte",
+  "drinkingRules": "Reglas de beber",
+  "drinksHidalgos": "{count, plural, =1{TOMÁ 1 COPA} other{TOMÁ {count} COPAS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{TOMÁ 1 TRAGO} other{TOMÁ {count} TRAGOS}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago",
+  "losingTeamDrinks": "El equipo perdedor bebe",
+  "winsHidalgosToDistribute": "{count, plural, =1{GANÁ 1 COPA PARA REPARTIR} other{GANÁ {count} COPAS PARA REPARTIR}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

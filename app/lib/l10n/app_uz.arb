@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Har bir jamoaviy muammoni kashf eting.",
   "achievementDescription_terrible_decisions_expert": "Har qanday dahshatli qarorni bilib oling.",
   "achievementDescription_truth_seeker": "Har bir haqiqatni kashf qiling.",
-  "achievementDescription_wombo_combo_bottoms_up": "Har bir ichimlik taklifini bilib oling.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo oʻyinini tugating.",
   "achievementDescription_wombo_combo_geek": "Har bir geek savolini toping.",
-  "achievementDescription_wombo_combo_rulebook": "Har bir qoidani bilib oling.",
   "achievementEasterEgg": "Yashirilgan Pasxa tuxumi",
   "achievementsCount": "{total} raqamining {completed} raqami ochildi",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Jamoaviy sinovlar chempioni",
   "achievementTitle_terrible_decisions_expert": "Dahshatli qarorlar bo'yicha mutaxassis",
   "achievementTitle_truth_seeker": "Haqiqat yoki jasorat: haqiqat izlovchi",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Pastdan yuqoriga",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Chempion",
   "achievementTitle_wombo_combo_geek": "Wombo Combo bilimdoni",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Qoidalar kitobi",
   "add": "Qo‘shish",
   "addNamesHint": "Ismlarni qo‘sh",
   "addNamesUnlockModes": "Ko‘proq rejim, topshiriq va savollarni ochish uchun o‘yinchilar qo‘sh",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Ko‘k jamoa",
-  "boardModeNormal": "Oddiy",
-  "boardModeWithAlcohol": "Alkogol bilan",
   "bugReportAdditionalInfoHint": "Nima bo‘ldi? Nima bo‘lishini kutgandingiz?",
   "bugReportAdditionalInfoLabel": "Qo‘shimcha ma’lumot",
   "bugReportCategoryFunctionality": "Ishlash",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Qoida",
   "changesSavedAutomatically": "O‘zgarishlar avtomatik saqlanadi",
-  "cheers": "Sog‘liq uchun 🍻",
   "choose": "Tanla:",
   "christmasGoodTeam": "Odobli bolalar",
   "christmasNaughtyTeam": "Sho‘x bolalar",
-  "communistRoundContent": "KOMMUNISTIK RAUND ☭: bir o‘yinchi ichishi kerak bo‘lsa, hamma ichadi",
-  "communistRoundTitle": "KOMMUNISTIK RAUND!",
   "congratulations": "Tabriklaymiz!",
   "continueButton": "Davom etish",
   "currentPlayers": "Hozirgi o‘yinchilar ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Tashlangan kartalar",
   "drawCard": "Karta ol",
-  "drinkActionTitle": "Ichib yubor!",
-  "drinkForEachMissing": "Ayta olmagan har biri uchun ich",
-  "drinkingRules": "Spirtli ichimlik ichish qoidalari",
-  "drinksHidalgos": "{count, plural, =1{1 STAKAN ICH} other{{count} STAKAN ICH}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 QULTUM ICH} other{{count} QULTUM ICH}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Ich!",
   "duplicateName": "Bu ism allaqachon mavjud",
   "empty": "Bo‘sh",
   "enterName": "Iltimos, ism kiriting",
-  "everyoneDrinks": "Hamma ichadi!",
-  "everyoneFinishesDrink": "Hamma ichimligini tugatadi!",
   "everyoneWins": "Hamma g‘alaba qozonadi!",
   "firstPlayer": "Birinchi o‘yinchi",
   "fortuneWheel": "Omad g‘ildiragi",
-  "frikiQuestionPenalty": "Bilmay qolgan yoki takrorlagan o‘z ichimligini tugatadi",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Xato: Kengash sozlanmagan",
   "gameDrinkRoulette": "Ruletka",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Haqiqat yoki jur’at",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Men hech qachon...",
-  "hidalgoCount": "{count, plural, =1{1 stakan} other{{count} stakan}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Vidjetni faollashtirish uchun ilovani bir marta och",
   "horseRaceProgressA11y": "{suit}: bosqich {position}, jami {total}",
   "impostorTextAllImpostorsFound": "Barcha firibgarlar topildi!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Ovoz berish natijalari",
   "impostorTextVotingTie": "Galstuk: hech kim o'tkazib yuborilmaydi.",
   "lastPlayer": "Oxirgi o‘yinchi",
-  "losingTeamDrinks": "Yutqazgan jamoa ichadi",
   "managePlayers": "O‘yinchilarni boshqarish",
   "managePlayersButton": "O‘yinchilarni boshqarish",
   "manageTeam": "Jamoani boshqarish",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Hamma javob beradi, ozchilik ichadi",
   "preferenceTitle": "Qaysinisini tanlarding?",
   "previous": "Oldingi",
   "privacyOptionsTooltip": "Maxfiylik imkoniyatlari",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-o‘nlik",
   "rouletteThirdDozen": "3-o‘nlik",
   "secondsRemaining": "soniya qoldi",
-  "selectedPlayerDrinks": "Tanlangan o‘yinchi ichadi",
-  "sipCount": "{count, plural, =1{1 qultum} other{{count} qultum}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Taymerni o‘tkazib yuborish",
   "spinRoulette": "Ruletkani aylantir",
   "startRace": "Poygani boshlash",
@@ -458,7 +406,6 @@
   "tapToSkip": "O‘tkazib yuborish uchun bos",
   "teams": "Jamoalar",
   "thanksForPlaying": "Wombo Combo o‘ynaganingiz uchun rahmat!",
-  "thoseWhoDidDrink": "Buni qilganlar yoki boshidan o'tkazganlar ichadi! 🍻",
   "timeUp": "Vaqt tugadi!",
   "truthTitle": "Haqiqat",
   "truthUpper": "HAQIQAT",
@@ -583,22 +530,6 @@
   "wait": "Kut...",
   "webLoadGamesFailed": "Oʻyinlarni yuklab boʻlmadi. Ulanishingizni tekshiring.",
   "whatDoYouPreferUpper": "QAYSINISINI TANLARDING?",
-  "winsHidalgosToDistribute": "{count, plural, =1{TARQATISH UCHUN 1 STAKAN YUTADI} other{TARQATISH UCHUN {count} STAKAN YUTADI}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{TARQATISH UCHUN 1 QULTUM YUTADI} other{TARQATISH UCHUN {count} QULTUM YUTADI}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "MEN HECH QACHON...",
   "rewardShop_reorderPlayers": "O‘yinchilar tartibini o‘zgartirish",
   "rewardShop_statistics": "O‘yin statistikasi",

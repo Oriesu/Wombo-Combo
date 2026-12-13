@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 import 'audit_ui_localizations.dart' as audit;
+import 'generate_ui_localizations.dart' as gen;
 
 const existingKeys = <String>{
   'achievementDescription_generic_all_played',
@@ -66,6 +67,7 @@ void main(List<String> args) {
       final name = file.uri.pathSegments.last;
       return name.startsWith('app_') && name.endsWith('.arb');
     }).toList()..sort((a, b) => a.path.compareTo(b.path));
+    final mergedArbs = gen.loadArbs(root, entry.key);
     final changes = <Map<String, Object?>>[];
     final review = <Map<String, Object?>>[];
     final locales = <String>{};
@@ -75,12 +77,13 @@ void main(List<String> args) {
       final locale = name.substring(4, name.length - 4);
       locales.add(locale);
       final arb = (jsonDecode(file.readAsStringSync()) as Map).cast<String, Object?>();
-      final plan = planArb(locale, arb, entry.value.$1, entry.value.$2);
+      final plan = planArb(locale, mergedArbs[locale]!, entry.value.$1, entry.value.$2);
       changes.addAll(plan.changes);
       review.addAll(plan.review);
       if (plan.changes.isEmpty) continue;
       changedFiles++;
-      final encoded = '${const JsonEncoder.withIndent('  ').convert(plan.updated)}\n';
+      final updated = {...arb, for (final change in plan.changes) change['key'] as String: plan.updated[change['key']]};
+      final encoded = '${const JsonEncoder.withIndent('  ').convert(updated)}\n';
       pending.add((file, encoded));
     }
     report[entry.key] = {

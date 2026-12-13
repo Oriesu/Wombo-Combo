@@ -47,6 +47,8 @@ def source_files(platform, root=ROOT):
     files = file_map(source)
     if not files:
         raise ValueError("No canonical sources found")
+    if platform == "ios":
+        files = {name: path for name, path in files.items() if not name.startswith("l10n/non_ios/")}
     reserved = set()
     for logical, choices in variants.items():
         relative_path(logical)

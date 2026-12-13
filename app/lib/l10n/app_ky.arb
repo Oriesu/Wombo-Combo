@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Ар бир команда чакырыгын табыңыз.",
   "achievementDescription_terrible_decisions_expert": "Ар бир коркунучтуу чечимди табыңыз.",
   "achievementDescription_truth_seeker": "Ар бир чындыкты ач.",
-  "achievementDescription_wombo_combo_bottoms_up": "Ар бир ичимдикти табыңыз.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo оюнун бүтүрүңүз.",
   "achievementDescription_wombo_combo_geek": "Ар бир геек суроону табыңыз.",
-  "achievementDescription_wombo_combo_rulebook": "Ар бир эрежени табыңыз.",
   "achievementEasterEgg": "Жашырылган Пасха жумурткасы",
   "achievementsCount": "{total} ичинен {completed} кулпусу ачылган",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Командалык чакырыктардын чемпиону",
   "achievementTitle_terrible_decisions_expert": "Коркунучтуу чечимдер боюнча эксперт",
   "achievementTitle_truth_seeker": "Чындык же батыл: Чындык издөөчү",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ботtoms Up",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Чемпион",
   "achievementTitle_wombo_combo_geek": "Wombo Combo билерманы",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Эреже китеби",
   "add": "Кошуу",
   "addNamesHint": "Аттарды кошуңуз",
   "addNamesUnlockModes": "Көбүрөөк режимдерди, тапшырмаларды жана суроолорду ачуу үчүн оюнчуларды кошуңуз",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Көк команда",
-  "boardModeNormal": "Кадимки",
-  "boardModeWithAlcohol": "Алкоголь менен",
   "bugReportAdditionalInfoHint": "Эмне болду? Эмне болушун күткөн элеңиз?",
   "bugReportAdditionalInfoLabel": "Кошумча маалымат",
   "bugReportCategoryFunctionality": "Иштеши",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Эреже",
   "changesSavedAutomatically": "Өзгөрүүлөр автоматтык сакталат",
-  "cheers": "Ден соолукка 🍻",
   "choose": "Танда:",
   "christmasGoodTeam": "Жакшы балдар",
   "christmasNaughtyTeam": "Тентек балдар",
-  "communistRoundContent": "КОММУНИСТТИК РАУНД ☭: бир оюнчу ичиши керек болсо, баары ичет",
-  "communistRoundTitle": "КОММУНИСТТИК РАУНД!",
   "congratulations": "Куттуктайбыз!",
   "continueButton": "Улантуу",
   "currentPlayers": "Учурдагы оюнчулар ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Ташталган карталар",
   "drawCard": "Карта алуу",
-  "drinkActionTitle": "Ичип бүт!",
-  "drinkForEachMissing": "Ар бир айтылбай калган нерсе үчүн ич",
-  "drinkingRules": "Ичимдик ичүү эрежелери",
-  "drinksHidalgos": "{count, plural, =1{1 СТАКАН ИЧ} other{{count} СТАКАН ИЧ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 УУРТАМ ИЧ} other{{count} УУРТАМ ИЧ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Ич!",
   "duplicateName": "Бул ат мурунтан эле бар",
   "empty": "Бош",
   "enterName": "Сураныч, ат киргизиңиз",
-  "everyoneDrinks": "Баары ичсин!",
-  "everyoneFinishesDrink": "Баары суусундугун бүтүрөт!",
   "everyoneWins": "Баары жеңет!",
   "firstPlayer": "Биринчи оюнчу",
   "fortuneWheel": "Ийгилик дөңгөлөгү",
-  "frikiQuestionPenalty": "Билбей калган же кайталаган адам стаканын түгөтөт",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Ката: такта конфигурацияланган эмес",
   "gameDrinkRoulette": "Рулетка",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Чындык же чакырык",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Мен эч качан... кылган эмесмин",
-  "hidalgoCount": "{count, plural, =1{1 стакан} other{{count} стакан}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Виджетти иштетүү үчүн колдонмону бир жолу ачыңыз",
   "horseRaceProgressA11y": "{suit}: {total} этаптын {position}-этабы",
   "impostorTextAllImpostorsFound": "Бардык алдамчылар табылды!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Добуш берүүнүн жыйынтыктары",
   "impostorTextVotingTie": "Галстук: эч ким жок кылынбайт.",
   "lastPlayer": "Акыркы оюнчу",
-  "losingTeamDrinks": "Жеңилген команда ичет",
   "managePlayers": "Оюнчуларды башкаруу",
   "managePlayersButton": "Оюнчуларды башкаруу",
   "manageTeam": "Команданы башкаруу",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Баары жооп берет; азчылык ичет",
   "preferenceTitle": "Сен эмнени тандамаксың?",
   "previous": "Мурунку",
   "privacyOptionsTooltip": "Купуялык параметрлери",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-дюжина",
   "rouletteThirdDozen": "3-дюжина",
   "secondsRemaining": "секунд калды",
-  "selectedPlayerDrinks": "Тандалган оюнчу ичет",
-  "sipCount": "{count, plural, =1{1 ууртам} other{{count} ууртам}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Таймерди өткөрүп жиберүү",
   "spinRoulette": "Рулетканы айлантуу",
   "startRace": "Жарышты баштоо",
@@ -458,7 +406,6 @@
   "tapToSkip": "Өткөрүп жиберүү үчүн бас",
   "teams": "Командалар",
   "thanksForPlaying": "Wombo Combo ойногонуңуз үчүн рахмат!",
-  "thoseWhoDidDrink": "Муну кылгандар же башынан өткөргөндөр ичсин! 🍻",
   "timeUp": "Убакыт бүттү!",
   "truthTitle": "Чындык",
   "truthUpper": "ЧЫНДЫК",
@@ -583,22 +530,6 @@
   "wait": "Күт...",
   "webLoadGamesFailed": "Оюндар жүктөлгөн жок. Байланышыңызды текшериңиз.",
   "whatDoYouPreferUpper": "СЕН ЭМНЕНИ ТАНДАМАКСЫҢ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{БӨЛҮШТҮРҮҮГӨ 1 СТАКАН УТ} other{БӨЛҮШТҮРҮҮГӨ {count} СТАКАН УТ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{БӨЛҮШТҮРҮҮГӨ 1 УУРТАМ УТ} other{БӨЛҮШТҮРҮҮГӨ {count} УУРТАМ УТ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "МЕН ЭЧ КАЧАН... КЫЛГАН ЭМЕСМИН",
   "rewardShop_reorderPlayers": "Оюнчулардын иретин өзгөртүү",
   "rewardShop_statistics": "Оюндун статистикасы",

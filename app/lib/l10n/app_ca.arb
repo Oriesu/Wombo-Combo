@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Descobreix tots els reptes d'equip.",
   "achievementDescription_terrible_decisions_expert": "Descobriu cada decisió terrible.",
   "achievementDescription_truth_seeker": "Descobriu totes les veritats.",
-  "achievementDescription_wombo_combo_bottoms_up": "Descobriu cada indicació per beure.",
   "achievementDescription_wombo_combo_champion": "Acaba un joc Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Descobreix totes les preguntes friki.",
-  "achievementDescription_wombo_combo_rulebook": "Descobriu totes les regles.",
   "achievementEasterEgg": "Ou de Pasqua amagat",
   "achievementsCount": "{completed} de {total} desbloquejat",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Campió del repte per equips",
   "achievementTitle_terrible_decisions_expert": "Expert en decisions terribles",
   "achievementTitle_truth_seeker": "Veritat o repte: cercador de veritats",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Baix amunt",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Campió",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Friki",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Llibre de normes",
   "add": "Afegeix",
   "addNamesHint": "Afegeix noms",
   "addNamesUnlockModes": "Afegeix jugadors per desbloquejar més modes, reptes i preguntes",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Equip blau",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Amb alcohol",
   "bugReportAdditionalInfoHint": "Què ha passat? Què esperaves que passés?",
   "bugReportAdditionalInfoLabel": "Informació addicional",
   "bugReportCategoryFunctionality": "Funcionament",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regla",
   "changesSavedAutomatically": "Els canvis es desen automàticament",
-  "cheers": "Salut 🍻",
   "choose": "Tria:",
   "christmasGoodTeam": "Nens bons",
   "christmasNaughtyTeam": "Nens dolents",
-  "communistRoundContent": "RONDA COMUNISTA ☭: si un jugador ha de beure, beu tothom",
-  "communistRoundTitle": "RONDA COMUNISTA!",
   "congratulations": "Enhorabona!",
   "continueButton": "Continua",
   "currentPlayers": "Jugadors actuals ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Descarts",
   "drawCard": "Roba una carta",
-  "drinkActionTitle": "A beure!",
-  "drinkForEachMissing": "Beu per cada una que et falti",
-  "drinkingRules": "Regles de beure",
-  "drinksHidalgos": "{count, plural, =1{BEU 1 GOT} other{BEU {count} GOTS}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{BEU 1 GLOP} other{BEU {count} GLOPS}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Beu!",
   "duplicateName": "Aquest nom ja existeix",
   "empty": "Buit",
   "enterName": "Si us plau, introdueix un nom",
-  "everyoneDrinks": "Beu tothom!",
-  "everyoneFinishesDrink": "Tothom s’acaba la beguda!",
   "everyoneWins": "Tothom guanya!",
   "firstPlayer": "Primer jugador",
   "fortuneWheel": "Ruleta de la sort",
-  "frikiQuestionPenalty": "Qui no en sàpiga cap més o repeteixi s'acaba la copa",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Error: la placa no està configurada",
   "gameDrinkRoulette": "Ruleta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Veritat o repte",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Jo mai mai",
-  "hidalgoCount": "{count, plural, =1{1 got} other{{count} gots}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Obre l’app una vegada per activar el giny",
   "horseRaceProgressA11y": "{suit}: etapa {position} de {total}",
   "impostorTextAllImpostorsFound": "S'han descobert tots els impostors!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Resultats de la votació",
   "impostorTextVotingTie": "Empat: no s'elimina ningú.",
   "lastPlayer": "Últim jugador",
-  "losingTeamDrinks": "L’equip perdedor beu",
   "managePlayers": "Gestiona els jugadors",
   "managePlayersButton": "Gestiona els jugadors",
   "manageTeam": "Gestiona l’equip",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Respon tothom; la minoria beu",
   "preferenceTitle": "Què prefereixes?",
   "previous": "Anterior",
   "privacyOptionsTooltip": "Opcions de privadesa",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2a dotzena",
   "rouletteThirdDozen": "3a dotzena",
   "secondsRemaining": "segons restants",
-  "selectedPlayerDrinks": "El jugador seleccionat beu",
-  "sipCount": "{count, plural, =1{1 glop} other{{count} glops}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Salta el temporitzador",
   "spinRoulette": "Gira la ruleta",
   "startRace": "Comença la cursa",
@@ -458,7 +406,6 @@
   "tapToSkip": "Toca per saltar",
   "teams": "Equips",
   "thanksForPlaying": "Gràcies per jugar a Wombo Combo!",
-  "thoseWhoDidDrink": "Els que ho hagin fet o a qui els ho hagin fet beuen! 🍻",
   "timeUp": "S’ha acabat el temps!",
   "truthTitle": "Veritat",
   "truthUpper": "VERITAT",
@@ -583,22 +530,6 @@
   "wait": "Espera...",
   "webLoadGamesFailed": "No s'han pogut carregar els jocs. Comproveu la vostra connexió.",
   "whatDoYouPreferUpper": "QUÈ PREFEREIXES?",
-  "winsHidalgosToDistribute": "{count, plural, =1{GUANYA 1 GOT PER REPARTIR} other{GUANYA {count} GOTS PER REPARTIR}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{GUANYA 1 GLOP PER REPARTIR} other{GUANYA {count} GLOPS PER REPARTIR}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "JO MAI MAI",
   "rewardShop_reorderPlayers": "Canviar l'ordre",
   "rewardShop_statistics": "Estadístiques del joc",

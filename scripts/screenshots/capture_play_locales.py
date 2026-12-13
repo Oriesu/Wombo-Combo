@@ -15,6 +15,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from zipfile import BadZipFile, ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from scripts.localization.arb_catalogs import load_non_ios_arb
 from scripts.localization.play_locale_routes import STORE_LOCALE_TAGS, load_ui_routes, locale_candidates, routed_locale
 PACKAGE = 'com.javiersanchez.wombo_combo'
 RECEIVER = f'{PACKAGE}/.DebugLocaleReceiver'
@@ -157,7 +158,7 @@ class Labels:
     for stem in dict.fromkeys(stems):
       path = root / f'app_{stem}.arb'
       if path.exists():
-        self.values.update(json.loads(path.read_text(encoding='utf-8')))
+        self.values.update(load_non_ios_arb(path))
         loaded.append(stem)
     self.loaded_stems = tuple(loaded)
   def __getitem__(self, key):

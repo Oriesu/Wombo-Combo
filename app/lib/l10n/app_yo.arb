@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Ṣawari gbogbo ipenija ẹgbẹ.",
   "achievementDescription_terrible_decisions_expert": "Iwari gbogbo ẹru ipinnu.",
   "achievementDescription_truth_seeker": "Ṣawari gbogbo otitọ.",
-  "achievementDescription_wombo_combo_bottoms_up": "Iwari gbogbo mimu tọ.",
   "achievementDescription_wombo_combo_champion": "Pari a Wombo Combo game.",
   "achievementDescription_wombo_combo_geek": "Iwari gbogbo giigi ibeere.",
-  "achievementDescription_wombo_combo_rulebook": "Iwari gbogbo ofin.",
   "achievementEasterEgg": "Ẹyin Àjíǹde tí a fi pamọ́",
   "achievementsCount": "{completed} ti {total} ṣiṣi silẹ",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Asiwaju Ipenija Team",
   "achievementTitle_terrible_decisions_expert": "Ẹru Awọn ipinnu Amoye",
   "achievementTitle_truth_seeker": "Otitọ tabi Agbodo: Oluwadi otitọ",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Mu tán!",
   "achievementTitle_wombo_combo_champion": "Wombo Combo asiwaju",
   "achievementTitle_wombo_combo_geek": "Amọ̀ràn Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Ìwé òfin Wombo Combo",
   "add": "Fi kún",
   "addNamesHint": "Fi orúkọ kún",
   "addNamesUnlockModes": "Fi àwọn oṣere kún láti ṣí àwọn ipo eré, ìpèníjà àti ìbéèrè míì",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Ẹgbẹ́ búlúù",
-  "boardModeNormal": "Déédéé",
-  "boardModeWithAlcohol": "Pẹ̀lú ọtí",
   "bugReportAdditionalInfoHint": "Kí ló ṣẹlẹ̀? Kí ni o retí pé yóò ṣẹlẹ̀?",
   "bugReportAdditionalInfoLabel": "Àlàyé àfikún",
   "bugReportCategoryFunctionality": "Ìṣiṣẹ́",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Òfin",
   "changesSavedAutomatically": "Àwọn àyípadà máa ń pamọ́ laifọwọyi",
-  "cheers": "Ẹ kú ìlera 🍻",
   "choose": "Yàn:",
   "christmasGoodTeam": "Àwọn ọmọ rere",
   "christmasNaughtyTeam": "Àwọn ọmọ alágídí",
-  "communistRoundContent": "ÌYÍ KOMUNISTI ☭: bí oṣere kan bá ní láti mu, gbogbo ènìyàn mu",
-  "communistRoundTitle": "ÌYÍ KOMUNISTI!",
   "congratulations": "Ẹ kú oríire!",
   "continueButton": "Tẹ̀síwájú",
   "currentPlayers": "Àwọn oṣere lọwọlọwọ ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Káàdì tí a sọ nù",
   "drawCard": "Fa káàdì",
-  "drinkActionTitle": "Mu tán!",
-  "drinkForEachMissing": "Mu fún ọkọọkan tí o kò sọ",
-  "drinkingRules": "Àwọn òfin mímu ọtí",
-  "drinksHidalgos": "{count, plural, =1{MU AGO 1} other{MU AGO {count}}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{MU ÌMÚ KÉKERÉ 1} other{MU ÌMÚ KÉKERÉ {count}}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Mu!",
   "duplicateName": "Orúkọ yìí ti wà tẹ́lẹ̀",
   "empty": "Òfo",
   "enterName": "Jọ̀wọ́ tẹ orúkọ kan",
-  "everyoneDrinks": "Gbogbo ènìyàn mu!",
-  "everyoneFinishesDrink": "Gbogbo ènìyàn parí ohun mímu rẹ̀!",
   "everyoneWins": "Gbogbo ènìyàn ló ṣẹ́gun!",
   "firstPlayer": "Oṣere àkọ́kọ́",
   "fortuneWheel": "Kẹ̀kẹ́ oríire",
-  "frikiQuestionPenalty": "Ẹnikẹ́ni tí kò bá rí ọ̀kan sọ tàbí tó tún ọ̀kan sọ gbọ́dọ̀ mu ohun mímu rẹ tán",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Aṣiṣe: Igbimọ ko tunto",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Òtítọ́ tàbí ìpenija",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Mi ò tíì ṣe rí",
-  "hidalgoCount": "{count, plural, =1{ago 1} other{ago {count}}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Ṣí app lẹ́ẹ̀kan láti mú widget ṣiṣẹ́",
   "horseRaceProgressA11y": "{suit}: ìpele {position} nínú {total}",
   "impostorTextAllImpostorsFound": "Gbogbo àwọn afàwọ̀rajà ni wọ́n rí!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Awọn abajade idibo",
   "impostorTextVotingTie": "Tai: ko si ẹnikan ti a parẹ.",
   "lastPlayer": "Oṣere ìkẹyìn",
-  "losingTeamDrinks": "Ẹgbẹ́ tó pàdánù yóò mu",
   "managePlayers": "Ṣàkóso àwọn oṣere",
   "managePlayersButton": "Ṣàkóso àwọn oṣere",
   "manageTeam": "Ṣàkóso ẹgbẹ́",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Gbogbo ènìyàn dáhùn; ẹgbẹ́ kékeré mu",
   "preferenceTitle": "Èwo ni o yóò yàn?",
   "previous": "Tẹ́lẹ̀",
   "privacyOptionsTooltip": "Awọn aṣayan ipamọ",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Dọ́ṣìn 2",
   "rouletteThirdDozen": "Dọ́ṣìn 3",
   "secondsRemaining": "ìṣẹ́jú-aaya tó kù",
-  "selectedPlayerDrinks": "Oṣere tí a yàn mu",
-  "sipCount": "{count, plural, =1{ìmú kékeré 1} other{ìmú kékeré {count}}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Fo aago kọjá",
   "spinRoulette": "Yí roulette",
   "startRace": "Bẹ̀rẹ̀ ere-ije",
@@ -458,7 +406,6 @@
   "tapToSkip": "Fọwọ́ kan láti fo kọjá",
   "teams": "Àwọn ẹgbẹ́",
   "thanksForPlaying": "O ṣeun fún ṣíṣe Wombo Combo!",
-  "thoseWhoDidDrink": "Àwọn tí wọ́n ti ṣe é tàbí àwọn tí wọ́n ti ṣe é sí, kí wọ́n mu! 🍻",
   "timeUp": "Àkókò ti tán!",
   "truthTitle": "Òtítọ́",
   "truthUpper": "ÒTÍTỌ́",
@@ -583,22 +530,6 @@
   "wait": "Dúró...",
   "webLoadGamesFailed": "Ko le gbe awọn ere. Ṣayẹwo asopọ rẹ.",
   "whatDoYouPreferUpper": "ÈWO NI O YÓÒ YÀN?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ṢẸ́GUN AGO 1 LÁTI PÍN} other{ṢẸ́GUN AGO {count} LÁTI PÍN}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ṢẸ́GUN ÌMÚ KÉKERÉ 1 LÁTI PÍN} other{ṢẸ́GUN ÌMÚ KÉKERÉ {count} LÁTI PÍN}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "MI Ò TÍÌ ṢE RÍ",
   "rewardShop_reorderPlayers": "Yí ìtòlẹ́sẹẹsẹ àwọn olùṣeré padà",
   "rewardShop_statistics": "Ìṣirò eré",

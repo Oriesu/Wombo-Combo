@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Her takım mücadelesini keşfedin.",
   "achievementDescription_terrible_decisions_expert": "Her korkunç kararı keşfedin.",
   "achievementDescription_truth_seeker": "Her gerçeği keşfedin.",
-  "achievementDescription_wombo_combo_bottoms_up": "Her içme isteğini keşfedin.",
   "achievementDescription_wombo_combo_champion": "Bir Wombo Combo oyununu bitirin.",
   "achievementDescription_wombo_combo_geek": "Her inek sorusunu keşfedin.",
-  "achievementDescription_wombo_combo_rulebook": "Her kuralı keşfedin.",
   "achievementEasterEgg": "Saklı Paskalya yumurtası",
   "achievementsCount": "{total} başarının {completed} tanesi açıldı",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Takım Mücadelesi Şampiyonu",
   "achievementTitle_terrible_decisions_expert": "Korkunç Kararlar Uzmanı",
   "achievementTitle_truth_seeker": "Doğruluk mu Cesaret mi: Gerçeğin Arayıcısı",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Alttan Yukarıya",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Şampiyon",
   "achievementTitle_wombo_combo_geek": "Wombo Combo İnek",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Kural Kitabı",
   "add": "Ekle",
   "addNamesHint": "Ad ekle",
   "addNamesUnlockModes": "Daha fazla mod, görev ve sorunun kilidini açmak için oyuncu ekleyin",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Mavi Takım",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Alkollü",
   "bugReportAdditionalInfoHint": "Ne oldu? Ne olmasını bekliyordunuz?",
   "bugReportAdditionalInfoLabel": "Ek bilgi",
   "bugReportCategoryFunctionality": "İşleyiş",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Kural",
   "changesSavedAutomatically": "Değişiklikler otomatik olarak kaydedilir",
-  "cheers": "Şerefe 🍻",
   "choose": "Seç:",
   "christmasGoodTeam": "Uslu çocuklar",
   "christmasNaughtyTeam": "Yaramaz çocuklar",
-  "communistRoundContent": "KOMÜNİST TUR ☭, bir oyuncunun içmesi gerekiyorsa herkes içer",
-  "communistRoundTitle": "KOMÜNİST TUR!",
   "congratulations": "Tebrikler!",
   "continueButton": "Devam",
   "currentPlayers": "Mevcut Oyuncular ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Atılanlar",
   "drawCard": "Kart Çek",
-  "drinkActionTitle": "İç!",
-  "drinkForEachMissing": "Eksik kalan her biri için iç",
-  "drinkingRules": "İçki kuralları",
-  "drinksHidalgos": "{count, plural, =1{1 BARDAK İÇER} other{{count} BARDAK İÇER}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 YUDUM İÇER} other{{count} YUDUM İÇER}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "İçki!",
   "duplicateName": "Bu ad zaten mevcut",
   "empty": "Boş",
   "enterName": "Lütfen bir ad girin",
-  "everyoneDrinks": "Herkes içer!",
-  "everyoneFinishesDrink": "Herkes içkisini bitirir!",
   "everyoneWins": "Herkes kazanır!",
   "firstPlayer": "İlk Oyuncu",
   "fortuneWheel": "Şans Çarkı",
-  "frikiQuestionPenalty": "Bulamayan ya da tekrar eden içkisini bitirir.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Hata: Kart yapılandırılmamış",
   "gameDrinkRoulette": "Rulet",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Doğruluk mu Cesaret mi",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ben hiç",
-  "hidalgoCount": "{count, plural, =1{1 bardak} other{{count} bardak}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Widget'ı etkinleştirmek için uygulamayı bir kez aç",
   "horseRaceProgressA11y": "{suit}: toplam {total} etaptan {position}. etap",
   "impostorTextAllImpostorsFound": "Tüm sahtekarlar bulundu!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Oylama sonuçları",
   "impostorTextVotingTie": "Beraberlik: kimse elenmez.",
   "lastPlayer": "Son Oyuncu",
-  "losingTeamDrinks": "Kaybeden takım içer",
   "managePlayers": "Oyuncuları Yönet",
   "managePlayersButton": "Oyuncuları Yönet",
   "manageTeam": "Takımı yönet",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Herkes cevaplar, azınlık içer",
   "preferenceTitle": "Hangisini tercih edersin?",
   "previous": "Önceki",
   "privacyOptionsTooltip": "Gizlilik seçenekleri",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. düzine",
   "rouletteThirdDozen": "3. düzine",
   "secondsRemaining": "saniye kaldı",
-  "selectedPlayerDrinks": "Seçilen oyuncu içer",
-  "sipCount": "{count, plural, =1{1 yudum} other{{count} yudum}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Sayacı Atla",
   "spinRoulette": "Ruleti Çevir",
   "startRace": "Yarışı başlat",
@@ -458,7 +406,6 @@
   "tapToSkip": "Atlamak için dokun",
   "teams": "Takımlar",
   "thanksForPlaying": "Wombo Combo oynadığın için teşekkürler!",
-  "thoseWhoDidDrink": "Bunu yapanlar veya kendilerine yapılanlar içer! 🍻",
   "timeUp": "Süre doldu!",
   "truthTitle": "Doğruluk",
   "truthUpper": "DOĞRULUK",
@@ -583,22 +530,6 @@
   "wait": "Bekle...",
   "webLoadGamesFailed": "Oyunlar yüklenemedi. Bağlantınızı kontrol edin.",
   "whatDoYouPreferUpper": "HANGİSİNİ TERCİH EDERSİN?",
-  "winsHidalgosToDistribute": "{count, plural, =1{DAĞITMAK İÇİN 1 BARDAK KAZANIR} other{DAĞITMAK İÇİN {count} BARDAK KAZANIR}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{DAĞITMAK İÇİN 1 YUDUM KAZANIR} other{DAĞITMAK İÇİN {count} YUDUM KAZANIR}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "BEN HİÇ",
   "rewardShop_reorderPlayers": "Oyuncuları yeniden sırala",
   "rewardShop_statistics": "Oyun istatistikleri",

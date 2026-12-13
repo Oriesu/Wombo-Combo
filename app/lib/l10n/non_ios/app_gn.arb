@@ -1,0 +1,72 @@
+{
+  "@@locale": "gn",
+  "achievementDescription_wombo_combo_bottoms_up": "Edescubri opa mba’e ojey’úva.",
+  "achievementDescription_wombo_combo_rulebook": "Edescubri opaite regla.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Yvy gotyo Yvate gotyo",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Reglamento rehegua",
+  "boardModeNormal": "Jepivegua",
+  "boardModeWithAlcohol": "Alcohol reheve",
+  "cellRuleTitle": "Regla",
+  "cheers": "Tesãi rehe 🍻",
+  "communistRoundContent": "RONDA KOMUNISTA ☭: peteĩ ñembosaráihára hoy’uva’erãramo, opavave hoy’u",
+  "communistRoundTitle": "RONDA KOMUNISTA!",
+  "drinkActionTitle": "Hoy’upa!",
+  "drinkForEachMissing": "Hoy’u peteĩteĩ ndere’éiva rehe",
+  "drinkingRules": "Regla vevída je’urã",
+  "drinksHidalgos": "{count, plural, =1{HOY’U 1 VASO} other{HOY’U {count} VASO}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{HOY’U 1 TYKUERE} other{HOY’U {count} TYKUERE}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Hoy’u!",
+  "everyoneDrinks": "Opavave hoy’u!",
+  "everyoneFinishesDrink": "Opavave omohu’ã ho’úva!",
+  "frikiQuestionPenalty": "Pe ndojuhúiva mbohovái pyahu térã he’íva jey peteĩ mbohovái, tombopa hoy’úva.",
+  "hidalgoCount": "{count, plural, =1{1 vaso} other{{count} vaso}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Aty operdéva hoy’u",
+  "preferenceExplanation": "Opavave ombohovái, sa’ive oĩva hoy’u",
+  "selectedPlayerDrinks": "Ñembosaráihára ojeporavóva hoy’u",
+  "sipCount": "{count, plural, =1{1 tykuere} other{{count} tykuere}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Umi OJAPÓMAVA hoy’u! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{OGANA 1 VASO OME’Ẽ HAG̃UA} other{OGANA {count} VASO OME’Ẽ HAG̃UA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{OGANA 1 TYKUERE OME’Ẽ HAG̃UA} other{OGANA {count} TYKUERE OME’Ẽ HAG̃UA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

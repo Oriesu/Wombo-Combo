@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "ప్రతి జట్టు సవాలును కనుగొనండి.",
   "achievementDescription_terrible_decisions_expert": "ప్రతి భయంకరమైన నిర్ణయాన్ని కనుగొనండి.",
   "achievementDescription_truth_seeker": "ప్రతి సత్యాన్ని కనుగొనండి.",
-  "achievementDescription_wombo_combo_bottoms_up": "ప్రతి మద్యపాన ప్రాంప్ట్‌ను కనుగొనండి.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo గేమ్‌ను ముగించండి.",
   "achievementDescription_wombo_combo_geek": "ప్రతి గీక్ ప్రశ్నను కనుగొనండి.",
-  "achievementDescription_wombo_combo_rulebook": "ప్రతి నియమాన్ని కనుగొనండి.",
   "achievementEasterEgg": "దాచిన ఈస్టర్ గుడ్డు",
   "achievementsCount": "{completed} ఆఫ్ {total} అన్‌లాక్ చేయబడింది",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "టీమ్ ఛాలెంజ్ ఛాంపియన్",
   "achievementTitle_terrible_decisions_expert": "భయంకరమైన నిర్ణయాల నిపుణుడు",
   "achievementTitle_truth_seeker": "ట్రూత్ ఆర్ డేర్: ట్రూత్ సీకర్",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: బాటమ్స్ అప్",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ఛాంపియన్",
   "achievementTitle_wombo_combo_geek": "Wombo Combo గీక్",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo రూల్ బుక్",
   "add": "జోడించండి",
   "addNamesHint": "పేర్లు జోడించండి",
   "addNamesUnlockModes": "మరిన్ని గేమ్ మోడ్‌లు, సవాళ్లు మరియు ప్రశ్నలను అన్‌లాక్ చేయడానికి ఆటగాళ్లను జోడించండి",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "నీలి జట్టు",
-  "boardModeNormal": "సాధారణం",
-  "boardModeWithAlcohol": "మద్యంతో",
   "bugReportAdditionalInfoHint": "ఏం జరిగింది? ఏం జరగాలని మీరు ఆశించారు?",
   "bugReportAdditionalInfoLabel": "అదనపు సమాచారం",
   "bugReportCategoryFunctionality": "పనితీరు",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "నియమం",
   "changesSavedAutomatically": "మార్పులు స్వయంచాలకంగా సేవ్ అవుతాయి",
-  "cheers": "చీర్స్ 🍻",
   "choose": "ఎంచుకోండి:",
   "christmasGoodTeam": "మంచి పిల్లలు",
   "christmasNaughtyTeam": "అల్లరి పిల్లలు",
-  "communistRoundContent": "కమ్యూనిస్ట్ రౌండ్ ☭: ఒక ఆటగాడు తాగాల్సి వస్తే అందరూ తాగాలి",
-  "communistRoundTitle": "కమ్యూనిస్ట్ రౌండ్!",
   "congratulations": "అభినందనలు!",
   "continueButton": "కొనసాగించండి",
   "currentPlayers": "ప్రస్తుత ఆటగాళ్లు ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "విసిరిన కార్డులు",
   "drawCard": "కార్డు తీయండి",
-  "drinkActionTitle": "పూర్తిగా తాగు!",
-  "drinkForEachMissing": "మిస్ అయిన ప్రతి దానికి తాగండి",
-  "drinkingRules": "మద్యం తాగే నియమాలు",
-  "drinksHidalgos": "{count, plural, =1{1 గ్లాసు తాగు} other{{count} గ్లాసులు తాగు}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 గుటక తాగు} other{{count} గుటకలు తాగు}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "తాగు!",
   "duplicateName": "ఈ పేరు ఇప్పటికే ఉంది",
   "empty": "ఖాళీ",
   "enterName": "దయచేసి పేరు నమోదు చేయండి",
-  "everyoneDrinks": "అందరూ తాగాలి!",
-  "everyoneFinishesDrink": "అందరూ తమ పానీయం పూర్తి చేయాలి!",
   "everyoneWins": "అందరూ గెలుస్తారు!",
   "firstPlayer": "మొదటి ఆటగాడు",
   "fortuneWheel": "అదృష్ట చక్రం",
-  "frikiQuestionPenalty": "కొత్తది చెప్పలేకపోయినా లేదా మళ్లీ చెప్పినా, తమ గ్లాస్ మొత్తం తాగాలి",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "లోపం: బోర్డ్ కాన్ఫిగర్ చేయబడలేదు",
   "gameDrinkRoulette": "రౌలెట్",
@@ -250,14 +217,6 @@
   "gameTruthDare": "నిజమా సవాలా",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "నేను ఎప్పుడూ... చేయలేదు",
-  "hidalgoCount": "{count, plural, =1{1 గ్లాసు} other{{count} గ్లాసులు}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "విడ్జెట్‌ను సక్రియం చేయడానికి యాప్‌ను ఒకసారి తెరవండి",
   "horseRaceProgressA11y": "{suit}: దశ {position}, మొత్తం {total}",
   "impostorTextAllImpostorsFound": "మోసగాళ్లందరూ దొరికారు!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ఓటింగ్ ఫలితాలు",
   "impostorTextVotingTie": "టై: ఎవరూ తొలగించబడలేదు.",
   "lastPlayer": "చివరి ఆటగాడు",
-  "losingTeamDrinks": "ఓడిన జట్టు తాగుతుంది",
   "managePlayers": "ఆటగాళ్లను నిర్వహించండి",
   "managePlayersButton": "ఆటగాళ్లను నిర్వహించండి",
   "manageTeam": "జట్టును నిర్వహించండి",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "అందరూ సమాధానం చెబుతారు; తక్కువ మంది తాగుతారు",
   "preferenceTitle": "మీరు ఏది ఎంచుకుంటారు?",
   "previous": "మునుపటి",
   "privacyOptionsTooltip": "గోప్యతా ఎంపికలు",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2వ డజన్",
   "rouletteThirdDozen": "3వ డజన్",
   "secondsRemaining": "సెకన్లు మిగిలాయి",
-  "selectedPlayerDrinks": "ఎంచుకున్న ఆటగాడు తాగాలి",
-  "sipCount": "{count, plural, =1{1 గుటక} other{{count} గుటకలు}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "టైమర్ దాటవేయండి",
   "spinRoulette": "రూలెట్ తిప్పండి",
   "startRace": "పందెం ప్రారంభించండి",
@@ -458,7 +406,6 @@
   "tapToSkip": "దాటవేయడానికి ట్యాప్ చేయండి",
   "teams": "జట్లు",
   "thanksForPlaying": "Wombo Combo ఆడినందుకు ధన్యవాదాలు!",
-  "thoseWhoDidDrink": "అది చేసినవారు లేదా తమకు అది జరిగినవారు తాగాలి! 🍻",
   "timeUp": "సమయం ముగిసింది!",
   "truthTitle": "నిజం",
   "truthUpper": "నిజం",
@@ -583,22 +530,6 @@
   "wait": "వేచి ఉండండి...",
   "webLoadGamesFailed": "గేమ్‌లను లోడ్ చేయడం సాధ్యపడలేదు. మీ కనెక్షన్‌ని తనిఖీ చేయండి.",
   "whatDoYouPreferUpper": "మీరు ఏది ఎంచుకుంటారు?",
-  "winsHidalgosToDistribute": "{count, plural, =1{పంచడానికి 1 గ్లాసు గెలుచుకో} other{పంచడానికి {count} గ్లాసులు గెలుచుకో}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{పంచడానికి 1 గుటక గెలుచుకో} other{పంచడానికి {count} గుటకలు గెలుచుకో}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "నేను ఎప్పుడూ... చేయలేదు",
   "rewardShop_reorderPlayers": "ఆటగాళ్ల క్రమాన్ని మార్చండి",
   "rewardShop_statistics": "ఆట గణాంకాలు",

@@ -1,0 +1,72 @@
+{
+  "@@locale": "my",
+  "achievementDescription_wombo_combo_bottoms_up": "သောက်သုံးရန် အချက်တိုင်းကို ရှာဖွေပါ။",
+  "achievementDescription_wombo_combo_rulebook": "စည်းကမ်းတိုင်းကို ရှာဖွေပါ။",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo- အောက်ထပ်",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo စည်းကမ်းစာအုပ်",
+  "boardModeNormal": "ပုံမှန်",
+  "boardModeWithAlcohol": "အရက်ပါ",
+  "cellRuleTitle": "စည်းကမ်း",
+  "cheers": "ချီးယားစ် 🍻",
+  "communistRoundContent": "ကွန်မြူနစ် အလှည့် ☭: ကစားသမားတစ်ယောက် သောက်ရရင် အားလုံး သောက်",
+  "communistRoundTitle": "ကွန်မြူနစ် အလှည့်!",
+  "drinkActionTitle": "အကုန်သောက်!",
+  "drinkForEachMissing": "မပြောနိုင်သမျှ တစ်ခုစီအတွက် သောက်",
+  "drinkingRules": "အရက်သောက်ခြင်း စည်းမျဉ်းများ",
+  "drinksHidalgos": "{count, plural, =1{1 ခွက် သောက်} other{{count} ခွက် သောက်}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ငုံ သောက်} other{{count} ငုံ သောက်}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "သောက်!",
+  "everyoneDrinks": "အားလုံး သောက်!",
+  "everyoneFinishesDrink": "အားလုံး ကိုယ့်အရက်ကို အကုန်သောက်!",
+  "frikiQuestionPenalty": "စဉ်းစားမရသူ ဒါမှမဟုတ် ထပ်ပြောမိသူ ကိုယ့်ခွက်ကိုကုန်အောင်သောက်။",
+  "hidalgoCount": "{count, plural, =1{တစ်ခွက် 1} other{တစ်ခွက် {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ရှုံးတဲ့အသင်း သောက်ရမယ်",
+  "preferenceExplanation": "အားလုံး ဖြေမယ်၊ လူနည်းစု သောက်",
+  "selectedPlayerDrinks": "ရွေးထားသော ကစားသမား သောက်",
+  "sipCount": "{count, plural, =1{တစ်ငုံ 1} other{တစ်ငုံ {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "လုပ်ဖူးသူတွေရော ကိုယ့်အပေါ် လုပ်ခံဖူးသူတွေရော သောက်ရမယ်! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ပေးဖို့ 1 ခွက် နိုင်} other{ပေးဖို့ {count} ခွက် နိုင်}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ပေးဖို့ 1 ငုံ နိုင်} other{ပေးဖို့ {count} ငုံ နိုင်}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

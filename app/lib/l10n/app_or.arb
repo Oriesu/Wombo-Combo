@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "ପ୍ରତ୍ୟେକ ଦଳ ଚ୍ୟାଲେଞ୍ଜ ଆବିଷ୍କାର କରନ୍ତୁ |",
   "achievementDescription_terrible_decisions_expert": "ପ୍ରତ୍ୟେକ ଭୟଙ୍କର ନିଷ୍ପତ୍ତି ଆବିଷ୍କାର କରନ୍ତୁ |",
   "achievementDescription_truth_seeker": "ପ୍ରତ୍ୟେକ ସତ୍ୟ ଆବିଷ୍କାର କରନ୍ତୁ |",
-  "achievementDescription_wombo_combo_bottoms_up": "ପ୍ରତ୍ୟେକ ପାନୀୟ ପ୍ରମ୍ପ୍ଟ ଆବିଷ୍କାର କରନ୍ତୁ |",
   "achievementDescription_wombo_combo_champion": "ଏକ Wombo Combo ଖେଳ ସମାପ୍ତ କରନ୍ତୁ |",
   "achievementDescription_wombo_combo_geek": "ପ୍ରତ୍ୟେକ ଜିଓ ପ୍ରଶ୍ନ ଆବିଷ୍କାର କରନ୍ତୁ |",
-  "achievementDescription_wombo_combo_rulebook": "ପ୍ରତ୍ୟେକ ନିୟମ ଆବିଷ୍କାର କରନ୍ତୁ |",
   "achievementEasterEgg": "ଲୁଚାଇଥିବା ଇଷ୍ଟର ଅଣ୍ଡା",
   "achievementsCount": "{completed}/{total} · ସଫଳତା ଅନଲକ୍ ହୋଇଛି |",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "ଦଳ ଚ୍ୟାଲେଞ୍ଜ ଚାମ୍ପିଅନ୍ |",
   "achievementTitle_terrible_decisions_expert": "ଭୟଙ୍କର ନିଷ୍ପତ୍ତି ବିଶେଷଜ୍ଞ |",
   "achievementTitle_truth_seeker": "ସତ୍ୟ ବା ସାହସ: ସତ୍ୟ ସନ୍ଧାନକାରୀ |",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ତଳ ଉପର |",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ଚାମ୍ପିଅନ୍ |",
   "achievementTitle_wombo_combo_geek": "Wombo Combo ଜିଓ |",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ରୁଲବୁକ୍ |",
   "add": "ଯୋଗ କରନ୍ତୁ",
   "addNamesHint": "ନାମ ଯୋଗ କରନ୍ତୁ",
   "addNamesUnlockModes": "ଅଧିକ ଖେଳ ମୋଡ୍, ଚ୍ୟାଲେଞ୍ଜ ଓ ପ୍ରଶ୍ନ ଖୋଲିବାକୁ ଖେଳାଳି ଯୋଗ କରନ୍ତୁ",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "ନୀଳ ଦଳ",
-  "boardModeNormal": "ସାଧାରଣ",
-  "boardModeWithAlcohol": "ମଦ ସହିତ",
   "bugReportAdditionalInfoHint": "କଣ ଘଟିଲା? ଆପଣ କଣ ଘଟିବ ବୋଲି ଆଶା କରିଥିଲେ?",
   "bugReportAdditionalInfoLabel": "ଅତିରିକ୍ତ ସୂଚନା",
   "bugReportCategoryFunctionality": "କାର୍ଯ୍ୟପ୍ରଣାଳୀ",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "ନିୟମ",
   "changesSavedAutomatically": "ପରିବର୍ତ୍ତନ ସ୍ୱୟଂଚାଳିତ ଭାବେ ସେଭ୍ ହୁଏ",
-  "cheers": "ଚିଅର୍ସ 🍻",
   "choose": "ବାଛନ୍ତୁ:",
   "christmasGoodTeam": "ଭଲ ପିଲାମାନେ",
   "christmasNaughtyTeam": "ଦୁଷ୍ଟ ପିଲାମାନେ",
-  "communistRoundContent": "କମ୍ୟୁନିଷ୍ଟ ରାଉଣ୍ଡ ☭: ଜଣେ ଖେଳାଳି ପିଇବାକୁ ପଡ଼ିଲେ ସମସ୍ତେ ପିଅନ୍ତି",
-  "communistRoundTitle": "କମ୍ୟୁନିଷ୍ଟ ରାଉଣ୍ଡ!",
   "congratulations": "ଅଭିନନ୍ଦନ!",
   "continueButton": "ଜାରି ରଖନ୍ତୁ",
   "currentPlayers": "ବର୍ତ୍ତମାନର ଖେଳାଳି ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "ଫିଙ୍ଗା କାର୍ଡ",
   "drawCard": "କାର୍ଡ ଉଠାନ୍ତୁ",
-  "drinkActionTitle": "ସମ୍ପୂର୍ଣ୍ଣ ପିଅନ୍ତୁ!",
-  "drinkForEachMissing": "ପ୍ରତ୍ୟେକ ଛାଡ଼ିଦେଇଥିବା ପାଇଁ ପିଅନ୍ତୁ",
-  "drinkingRules": "ମଦ ପିଇବାର ନିୟମ",
-  "drinksHidalgos": "{count, plural, =1{1 ଗ୍ଲାସ୍ ପିଅନ୍ତୁ} other{{count} ଗ୍ଲାସ୍ ପିଅନ୍ତୁ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 ଚୁମୁକ ପିଅନ୍ତୁ} other{{count} ଚୁମୁକ ପିଅନ୍ତୁ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "ପିଅନ୍ତୁ!",
   "duplicateName": "ଏହି ନାମ ପୂର୍ବରୁ ଅଛି",
   "empty": "ଖାଲି",
   "enterName": "ଦୟାକରି ଗୋଟିଏ ନାମ ଲେଖନ୍ତୁ",
-  "everyoneDrinks": "ସମସ୍ତେ ପିଅନ୍ତୁ!",
-  "everyoneFinishesDrink": "ସମସ୍ତେ ନିଜ ପାନୀୟ ସେଷ କରନ୍ତୁ!",
   "everyoneWins": "ସମସ୍ତେ ଜିତନ୍ତି!",
   "firstPlayer": "ପ୍ରଥମ ଖେଳାଳି",
   "fortuneWheel": "ଭାଗ୍ୟ ଚକ୍ର",
-  "frikiQuestionPenalty": "ଯିଏ ନୂଆ ଗୋଟିଏ କହିପାରିବ ନାହିଁ କିମ୍ବା ପୁଣି କହିବ, ନିଜ ଗ୍ଲାସ ଶେଷ କରିବ",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "ତ୍ରୁଟି: ବୋର୍ଡ ବିନ୍ୟାସ ହୋଇନାହିଁ |",
   "gameDrinkRoulette": "ରୁଲେଟ୍",
@@ -250,14 +217,6 @@
   "gameTruthDare": "ସତ୍ୟ କି ସାହସ",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "ମୁଁ କେବେ ବି... କରିନାହିଁ",
-  "hidalgoCount": "{count, plural, =1{1 ଗ୍ଲାସ୍} other{{count} ଗ୍ଲାସ୍}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "ୱିଜେଟ୍ ସକ୍ରିୟ କରିବାକୁ ଆପ୍‌ଟି ଥରେ ଖୋଲନ୍ତୁ",
   "horseRaceProgressA11y": "{suit}: {total}ରୁ ପର୍ଯ୍ୟାୟ {position}",
   "impostorTextAllImpostorsFound": "ସମସ୍ତ ମିଥ୍ୟାବାଦୀ ମିଳିଲା!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ମତଦାନ ଫଳାଫଳ",
   "impostorTextVotingTie": "ବନ୍ଧନ: କାହାକୁ ବିଲୋପ କରାଯାଇ ନାହିଁ |",
   "lastPlayer": "ଶେଷ ଖେଳାଳି",
-  "losingTeamDrinks": "ହାରିଥିବା ଦଳ ପିଏ",
   "managePlayers": "ଖେଳାଳି ପରିଚାଳନା କରନ୍ତୁ",
   "managePlayersButton": "ଖେଳାଳି ପରିଚାଳନା କରନ୍ତୁ",
   "manageTeam": "ଦଳ ପରିଚାଳନା କରନ୍ତୁ",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "ସମସ୍ତେ ଉତ୍ତର ଦିଅନ୍ତି; ଅଳ୍ପସଂଖ୍ୟକ ପିଅନ୍ତି",
   "preferenceTitle": "ଆପଣ କେଉଁଟି ବାଛିବେ?",
   "previous": "ପୂର୍ବବର୍ତ୍ତୀ",
   "privacyOptionsTooltip": "ଗୋପନୀୟତା ବିକଳ୍ପଗୁଡିକ",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2ୟ ଡଜନ୍",
   "rouletteThirdDozen": "3ୟ ଡଜନ୍",
   "secondsRemaining": "ସେକେଣ୍ଡ ବାକି",
-  "selectedPlayerDrinks": "ବଛାଯାଇଥିବା ଖେଳାଳି ପିଅନ୍ତୁ",
-  "sipCount": "{count, plural, =1{1 ଚୁମୁକ} other{{count} ଚୁମୁକ}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ଟାଇମର୍ ଛାଡ଼ନ୍ତୁ",
   "spinRoulette": "ରୁଲେଟ୍ ଘୁରାନ୍ତୁ",
   "startRace": "ଦୌଡ଼ ଆରମ୍ଭ କରନ୍ତୁ",
@@ -458,7 +406,6 @@
   "tapToSkip": "ଛାଡ଼ିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ",
   "teams": "ଦଳଗୁଡ଼ିକ",
   "thanksForPlaying": "Wombo Combo ଖେଳିଥିବାରୁ ଧନ୍ୟବାଦ!",
-  "thoseWhoDidDrink": "ଯେଉଁମାନେ ଏହା କରିଛନ୍ତି କିମ୍ବା ଯାହାଙ୍କ ସହ ଏହା ହୋଇଛି ସେମାନେ ପିଅନ୍ତୁ! 🍻",
   "timeUp": "ସମୟ ସେଷ!",
   "truthTitle": "ସତ୍ୟ",
   "truthUpper": "ସତ୍ୟ",
@@ -583,22 +530,6 @@
   "wait": "ଅପେକ୍ଷା କରନ୍ତୁ...",
   "webLoadGamesFailed": "ଖେଳଗୁଡିକ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ | ଆପଣଙ୍କର ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ |",
   "whatDoYouPreferUpper": "ଆପଣ କେଉଁଟି ବାଛିବେ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ବାଣ୍ଟିବାକୁ 1 ଗ୍ଲାସ୍ ଜିତନ୍ତୁ} other{ବାଣ୍ଟିବାକୁ {count} ଗ୍ଲାସ୍ ଜିତନ୍ତୁ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ବାଣ୍ଟିବାକୁ 1 ଚୁମୁକ ଜିତନ୍ତୁ} other{ବାଣ୍ଟିବାକୁ {count} ଚୁମୁକ ଜିତନ୍ତୁ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ମୁଁ କେବେ ବି... କରିନାହିଁ",
   "rewardShop_reorderPlayers": "ଖେଳାଳିଙ୍କ କ୍ରମ ବଦଳାନ୍ତୁ",
   "rewardShop_statistics": "ଖେଳର ପରିସଂଖ୍ୟାନ",

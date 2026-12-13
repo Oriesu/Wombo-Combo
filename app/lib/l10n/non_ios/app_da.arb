@@ -1,0 +1,72 @@
+{
+  "@@locale": "da",
+  "achievementDescription_wombo_combo_bottoms_up": "Opdag hver drikkeopfordring.",
+  "achievementDescription_wombo_combo_rulebook": "Opdag alle regler.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bottom Up",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regelbog",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Med alkohol",
+  "cellRuleTitle": "Regel",
+  "cheers": "Skål 🍻",
+  "communistRoundContent": "KOMMUNISTISK RUNDE ☭, hvis én spiller skal drikke, drikker alle",
+  "communistRoundTitle": "KOMMUNISTISK RUNDE!",
+  "drinkActionTitle": "Drik!",
+  "drinkForEachMissing": "Drik for hvert manglende svar",
+  "drinkingRules": "Drikkeregler",
+  "drinksHidalgos": "{count, plural, =1{DRIKKER 1 GLAS} other{DRIKKER {count} GLAS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{DRIKKER 1 SLURK} other{DRIKKER {count} SLURKE}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Drik!",
+  "everyoneDrinks": "Alle drikker!",
+  "everyoneFinishesDrink": "Alle drikker ud!",
+  "frikiQuestionPenalty": "Den, der ikke kan komme på noget nyt eller gentager noget, bunder glasset",
+  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} glas}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Det tabende hold drikker",
+  "preferenceExplanation": "Alle svarer, mindretallet drikker",
+  "selectedPlayerDrinks": "Den valgte spiller drikker",
+  "sipCount": "{count, plural, =1{1 slurk} other{{count} slurke}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Dem, der har gjort det, eller som har fået det gjort mod sig, drikker! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{VINDER 1 GLAS TIL FORDELING} other{VINDER {count} GLAS TIL FORDELING}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{VINDER 1 SLURK TIL FORDELING} other{VINDER {count} SLURKE TIL FORDELING}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

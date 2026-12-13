@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Откријте го секој тимски предизвик.",
   "achievementDescription_terrible_decisions_expert": "Откријте ја секоја ужасна одлука.",
   "achievementDescription_truth_seeker": "Откријте ја секоја вистина.",
-  "achievementDescription_wombo_combo_bottoms_up": "Откријте го секое барање за пиење.",
   "achievementDescription_wombo_combo_champion": "Завршете ја играта Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Откријте го секое прашање за гик.",
-  "achievementDescription_wombo_combo_rulebook": "Откријте го секое правило.",
   "achievementEasterEgg": "Скриено велигденско јајце",
   "achievementsCount": "{completed} од {total} отклучени",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Шампион во тимски предизвик",
   "achievementTitle_terrible_decisions_expert": "Експерт за страшни одлуки",
   "achievementTitle_truth_seeker": "Вистина или смелост: Трагач на вистината",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: долу нагоре",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Шампион",
   "achievementTitle_wombo_combo_geek": "Познавач на Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Правилник",
   "add": "Додај",
   "addNamesHint": "Додај имиња",
   "addNamesUnlockModes": "Додај играчи за да отклучиш повеќе режими, предизвици и прашања",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Син тим",
-  "boardModeNormal": "Нормален",
-  "boardModeWithAlcohol": "Со алкохол",
   "bugReportAdditionalInfoHint": "Што се случи? Што очекувавте да се случи?",
   "bugReportAdditionalInfoLabel": "Дополнителни информации",
   "bugReportCategoryFunctionality": "Функционирање",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Правило",
   "changesSavedAutomatically": "Промените се зачувуваат автоматски",
-  "cheers": "На здравје 🍻",
   "choose": "Избери:",
   "christmasGoodTeam": "Добри деца",
   "christmasNaughtyTeam": "Палави деца",
-  "communistRoundContent": "КОМУНИСТИЧКА РУНДА ☭: ако еден играч треба да пие, пијат сите",
-  "communistRoundTitle": "КОМУНИСТИЧКА РУНДА!",
   "congratulations": "Честитки!",
   "continueButton": "Продолжи",
   "currentPlayers": "Тековни играчи ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Отфрлени карти",
   "drawCard": "Извлечи карта",
-  "drinkActionTitle": "Испиј!",
-  "drinkForEachMissing": "Пиј за секоја што ти недостига",
-  "drinkingRules": "Правила за пиење",
-  "drinksHidalgos": "{count, plural, one{ПИЈ {count} ЧАША} other{ПИЈ {count} ЧАШИ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, one{ПИЈ {count} ГОЛТКА} other{ПИЈ {count} ГОЛТКИ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Пиј!",
   "duplicateName": "Ова име веќе постои",
   "empty": "Празно",
   "enterName": "Внеси име",
-  "everyoneDrinks": "Сите пијат!",
-  "everyoneFinishesDrink": "Сите го допиваат пијалакот!",
   "everyoneWins": "Сите победуваат!",
   "firstPlayer": "Прв играч",
   "fortuneWheel": "Тркало на среќата",
-  "frikiQuestionPenalty": "Кој ќе заглави или повтори, ја пие чашата до крај.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Грешка: Плочката не е конфигурирана",
   "gameDrinkRoulette": "Рулет",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Вистина или предизвик",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Никогаш не сум...",
-  "hidalgoCount": "{count, plural, one{{count} чаша} other{{count} чаши}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Отвори ја апликацијата еднаш за да го активираш виџетот",
   "horseRaceProgressA11y": "{suit}: етапа {position} од {total}",
   "impostorTextAllImpostorsFound": "Пронајдени се сите измамници!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Резултати од гласањето",
   "impostorTextVotingTie": "Врска: никој не е елиминиран.",
   "lastPlayer": "Последен играч",
-  "losingTeamDrinks": "Тимот што загубил пие",
   "managePlayers": "Управувај со играчите",
   "managePlayersButton": "Управувај со играчите",
   "manageTeam": "Управувај со тимот",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Сите одговараат, малцинството пие",
   "preferenceTitle": "Што би избрал?",
   "previous": "Претходно",
   "privacyOptionsTooltip": "Опции за приватност",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-ра дузина",
   "rouletteThirdDozen": "3-та дузина",
   "secondsRemaining": "секунди преостануваат",
-  "selectedPlayerDrinks": "Избраниот играч пие",
-  "sipCount": "{count, plural, one{{count} голтка} other{{count} голтки}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Прескокни го тајмерот",
   "spinRoulette": "Заврти го рулетот",
   "startRace": "Започни ја трката",
@@ -458,7 +406,6 @@
   "tapToSkip": "Допрете за да прескокнете",
   "teams": "Тимови",
   "thanksForPlaying": "Фала што игравте Wombo Combo!",
-  "thoseWhoDidDrink": "Тие што го направиле тоа или на кои им го направиле, пијат! 🍻",
   "timeUp": "Времето истече!",
   "truthTitle": "Вистина",
   "truthUpper": "ВИСТИНА",
@@ -583,22 +530,6 @@
   "wait": "Почекај...",
   "webLoadGamesFailed": "Не може да се вчитаат игрите. Проверете ја вашата врска.",
   "whatDoYouPreferUpper": "ШТО БИ ИЗБРАЛ?",
-  "winsHidalgosToDistribute": "{count, plural, one{ДОБИВА {count} ЧАША ЗА ДА ЈА ДАДЕ} other{ДОБИВА {count} ЧАШИ ЗА ДА ГИ ДАДЕ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, one{ДОБИВА {count} ГОЛТКА ЗА ДА ЈА ДАДЕ} other{ДОБИВА {count} ГОЛТКИ ЗА ДА ГИ ДАДЕ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "НИКОГАШ НЕ СУМ...",
   "rewardShop_reorderPlayers": "Промени го редоследот на играчите",
   "rewardShop_statistics": "Статистика на играта",

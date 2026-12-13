@@ -1,0 +1,72 @@
+{
+  "@@locale": "ko",
+  "achievementDescription_wombo_combo_bottoms_up": "모든 음주 관련 메시지를 알아보세요.",
+  "achievementDescription_wombo_combo_rulebook": "모든 규칙을 찾아보세요.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: 상향식",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo 룰북",
+  "boardModeNormal": "일반",
+  "boardModeWithAlcohol": "음주 모드",
+  "cellRuleTitle": "규칙",
+  "cheers": "건배 🍻",
+  "communistRoundContent": "공산주의 라운드 ☭, 한 명이 마셔야 하면 모두가 마신다",
+  "communistRoundTitle": "공산주의 라운드!",
+  "drinkActionTitle": "마셔!",
+  "drinkForEachMissing": "못 말한 것마다 한 모금",
+  "drinkingRules": "음주 규칙",
+  "drinksHidalgos": "{count, plural, =1{1잔 마셔} other{{count}잔 마셔}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1모금 마셔} other{{count}모금 마셔}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "술!",
+  "everyoneDrinks": "모두 마셔!",
+  "everyoneFinishesDrink": "모두 잔을 비워!",
+  "frikiQuestionPenalty": "생각이 안 나거나 이미 나온 걸 말하면 자기 잔을 비워",
+  "hidalgoCount": "{count, plural, =1{1잔} other{{count}잔}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "진 팀이 마셔요",
+  "preferenceExplanation": "모두 답하고, 소수 쪽이 마셔",
+  "selectedPlayerDrinks": "선택된 플레이어가 마셔",
+  "sipCount": "{count, plural, =1{1모금} other{{count}모금}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "해봤거나 당해본 사람은 마셔! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{나눠줄 1잔 획득} other{나눠줄 {count}잔 획득}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{나눠줄 1모금 획득} other{나눠줄 {count}모금 획득}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

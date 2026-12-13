@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Әрбір командалық тапсырманы табыңыз.",
   "achievementDescription_terrible_decisions_expert": "Әрбір қорқынышты шешімді табыңыз.",
   "achievementDescription_truth_seeker": "Әрбір шындықты ашыңыз.",
-  "achievementDescription_wombo_combo_bottoms_up": "Әрбір ішімдікті табыңыз.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo ойынын аяқтаңыз.",
   "achievementDescription_wombo_combo_geek": "Әрбір гек сұрағын табыңыз.",
-  "achievementDescription_wombo_combo_rulebook": "Әрбір ережені табыңыз.",
   "achievementEasterEgg": "Жасырылған Пасха жұмыртқасы",
   "achievementsCount": "{total} ішінен {completed} құлпы ашылған",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Командалық сынақтар чемпионы",
   "achievementTitle_terrible_decisions_expert": "Қорқынышты шешімдер бойынша сарапшы",
   "achievementTitle_truth_seeker": "Шындық па, батылдық па: шындықты іздеуші",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Төменгі жағы жоғары",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Чемпион",
   "achievementTitle_wombo_combo_geek": "Wombo Combo білгірі",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Ереже кітапшасы",
   "add": "Қосу",
   "addNamesHint": "Аттарды қос",
   "addNamesUnlockModes": "Қосымша режимдер, тапсырмалар мен сұрақтарды ашу үшін ойыншыларды қос",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Көк команда",
-  "boardModeNormal": "Қалыпты",
-  "boardModeWithAlcohol": "Алкогольмен",
   "bugReportAdditionalInfoHint": "Не болды? Не болады деп күттіңіз?",
   "bugReportAdditionalInfoLabel": "Қосымша ақпарат",
   "bugReportCategoryFunctionality": "Жұмыс істеуі",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Ереже",
   "changesSavedAutomatically": "Өзгерістер автоматты түрде сақталады",
-  "cheers": "Денсаулыққа 🍻",
   "choose": "Таңда:",
   "christmasGoodTeam": "Тәртіпті балалар",
   "christmasNaughtyTeam": "Тентек балалар",
-  "communistRoundContent": "КОММУНИСТІК РАУНД ☭: бір ойыншы ішуі керек болса, барлығы ішеді",
-  "communistRoundTitle": "КОММУНИСТІК РАУНД!",
   "congratulations": "Құттықтаймыз!",
   "continueButton": "Жалғастыру",
   "currentPlayers": "Қазіргі ойыншылар ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Тасталған карталар",
   "drawCard": "Карта алу",
-  "drinkActionTitle": "Ішіп жібер!",
-  "drinkForEachMissing": "Айта алмаған әрқайсысы үшін іш",
-  "drinkingRules": "Ішімдік ішу ережелері",
-  "drinksHidalgos": "{count, plural, =1{1 СТАҚАН ІШ} other{{count} СТАҚАН ІШ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 ЖҰТЫМ ІШ} other{{count} ЖҰТЫМ ІШ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Іш!",
   "duplicateName": "Бұл ат бұрыннан бар",
   "empty": "Бос",
   "enterName": "Атты енгіз",
-  "everyoneDrinks": "Барлығы ішеді!",
-  "everyoneFinishesDrink": "Барлығы сусынын тауысады!",
   "everyoneWins": "Барлығы жеңеді!",
   "firstPlayer": "Бірінші ойыншы",
   "fortuneWheel": "Сәттілік дөңгелегі",
-  "frikiQuestionPenalty": "Білмей қалған немесе қайталаған адам өз сусынын тауысады",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Қате: тақта конфигурацияланбады",
   "gameDrinkRoulette": "Рулетка",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Шындық па, батылдық па",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Мен ешқашан...",
-  "hidalgoCount": "{count, plural, =1{1 стақан} other{{count} стақан}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Виджетті іске қосу үшін қолданбаны бір рет аш",
   "horseRaceProgressA11y": "{suit}: {total} кезеңнің {position}-кезеңі",
   "impostorTextAllImpostorsFound": "Барлық алаяқтар табылды!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Дауыс беру нәтижелері",
   "impostorTextVotingTie": "Галстук: ешкім жойылған жоқ.",
   "lastPlayer": "Соңғы ойыншы",
-  "losingTeamDrinks": "Жеңілген команда ішеді",
   "managePlayers": "Ойыншыларды басқару",
   "managePlayersButton": "Ойыншыларды басқару",
   "manageTeam": "Топты басқару",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Барлығы жауап береді, азшылық ішеді",
   "preferenceTitle": "Қайсысын таңдайсың?",
   "previous": "Алдыңғы",
   "privacyOptionsTooltip": "Құпиялық опциялары",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-ондық",
   "rouletteThirdDozen": "3-ондық",
   "secondsRemaining": "секунд қалды",
-  "selectedPlayerDrinks": "Таңдалған ойыншы ішеді",
-  "sipCount": "{count, plural, =1{1 жұтым} other{{count} жұтым}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Таймерді өткізіп жіберу",
   "spinRoulette": "Рулетканы айналдыру",
   "startRace": "Жарысты бастау",
@@ -458,7 +406,6 @@
   "tapToSkip": "Өткізу үшін түрт",
   "teams": "Командалар",
   "thanksForPlaying": "Wombo Combo ойнағандарыңызға рақмет!",
-  "thoseWhoDidDrink": "Мұны істегендер немесе басынан өткергендер ішеді! 🍻",
   "timeUp": "Уақыт бітті!",
   "truthTitle": "Шындық",
   "truthUpper": "ШЫНДЫҚ",
@@ -583,22 +530,6 @@
   "wait": "Күт...",
   "webLoadGamesFailed": "Ойындар жүктелмеді. Байланысты тексеріңіз.",
   "whatDoYouPreferUpper": "ҚАЙСЫСЫН ТАҢДАЙСЫҢ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ТАРАТУҒА 1 СТАҚАН ҰТАДЫ} other{ТАРАТУҒА {count} СТАҚАН ҰТАДЫ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ТАРАТУҒА 1 ЖҰТЫМ ҰТАДЫ} other{ТАРАТУҒА {count} ЖҰТЫМ ҰТАДЫ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "МЕН ЕШҚАШАН...",
   "rewardShop_reorderPlayers": "Ойыншылардың ретін өзгерту",
   "rewardShop_statistics": "Ойын статистикасы",

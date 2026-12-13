@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Temokake saben tantangan tim.",
   "achievementDescription_terrible_decisions_expert": "Temokake saben keputusan sing elek.",
   "achievementDescription_truth_seeker": "Temokake saben bebener.",
-  "achievementDescription_wombo_combo_bottoms_up": "Temokake saben pituduh ngombe.",
   "achievementDescription_wombo_combo_champion": "Rampung game Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Temokake saben pitakonan geek.",
-  "achievementDescription_wombo_combo_rulebook": "Temokake saben aturan.",
   "achievementEasterEgg": "Endhog Paskah sing didhelikake",
   "achievementsCount": "{completed} saka {total} ora dikunci",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Juara Tantangan Tim",
   "achievementTitle_terrible_decisions_expert": "Pakar keputusan sing nggegirisi",
   "achievementTitle_truth_seeker": "Bener utawa tantangan: wong sing nggoleki bebener",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ngisor munggah",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Juara",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Gek",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Buku Aturan",
   "add": "Tambah",
   "addNamesHint": "Tambah jeneng",
   "addNamesUnlockModes": "Tambah pemain kanggo mbukak luwih akeh mode, tantangan, lan pitakonan",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Tim biru",
-  "boardModeNormal": "Biasa",
-  "boardModeWithAlcohol": "Kanthi alkohol",
   "bugReportAdditionalInfoHint": "Apa sing kedadeyan? Apa sing dikarepake kedadeyan?",
   "bugReportAdditionalInfoLabel": "Informasi tambahan",
   "bugReportCategoryFunctionality": "Fungsionalitas",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Aturan",
   "changesSavedAutomatically": "Owah-owahan disimpen otomatis",
-  "cheers": "Sugeng 🍻",
   "choose": "Pilih:",
   "christmasGoodTeam": "Bocah apik",
   "christmasNaughtyTeam": "Bocah nakal",
-  "communistRoundContent": "RONDE KOMUNIS ☭: yen siji pemain kudu ngombe, kabeh wong ngombe",
-  "communistRoundTitle": "RONDE KOMUNIS!",
   "congratulations": "Sugeng!",
   "continueButton": "Terusake",
   "currentPlayers": "Pemain saiki ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Kertu dibuwang",
   "drawCard": "Jupuk kertu",
-  "drinkActionTitle": "Entèkna ombenmu!",
-  "drinkForEachMissing": "Ngombe kanggo saben sing ora kesebut",
-  "drinkingRules": "Aturan ngombé alkohol",
-  "drinksHidalgos": "{count, plural, =1{NGOMBE 1 GELAS} other{NGOMBE {count} GELAS}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{NGOMBE 1 SRUPUT} other{NGOMBE {count} SRUPUT}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Ngombe!",
   "duplicateName": "Jeneng iki wis ana",
   "empty": "Kosong",
   "enterName": "Mangga lebokna jeneng",
-  "everyoneDrinks": "Kabeh wong ngombe!",
-  "everyoneFinishesDrink": "Kabeh wong ngentekake ombene!",
   "everyoneWins": "Kabeh menang!",
   "firstPlayer": "Pemain pisanan",
   "fortuneWheel": "Roda rejeki",
-  "frikiQuestionPenalty": "Sapa sing ora bisa mikir wangsulan utawa mbaleni wangsulan, kudu ngentekake ombene.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Error: Papan ora dikonfigurasi",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Jujur utawa tantangan",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Aku durung tau...",
-  "hidalgoCount": "{count, plural, =1{1 gelas} other{{count} gelas}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Bukak aplikasi sapisan kanggo ngaktifake widget",
   "horseRaceProgressA11y": "{suit}: tahap {position} saka {total}",
   "impostorTextAllImpostorsFound": "Kabeh impostor ditemokake!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Hasil voting",
   "impostorTextVotingTie": "Tie: ora ana sing diilangi.",
   "lastPlayer": "Pemain pungkasan",
-  "losingTeamDrinks": "Tim sing kalah ngombe",
   "managePlayers": "Atur pemain",
   "managePlayersButton": "Atur pemain",
   "manageTeam": "Atur tim",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Kabeh wong mangsuli; kelompok sing luwih sithik ngombe",
   "preferenceTitle": "Kowe luwih milih endi?",
   "previous": "Sadurunge",
   "privacyOptionsTooltip": "Pilihan privasi",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Lusin 2",
   "rouletteThirdDozen": "Lusin 3",
   "secondsRemaining": "detik isih ana",
-  "selectedPlayerDrinks": "Pemain sing dipilih ngombe",
-  "sipCount": "{count, plural, =1{1 sruput} other{{count} sruput}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Liwati timer",
   "spinRoulette": "Puter roulette",
   "startRace": "Miwiti balapan",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tutul kanggo ngliwati",
   "teams": "Tim",
   "thanksForPlaying": "Matur nuwun wis main Wombo Combo!",
-  "thoseWhoDidDrink": "Sing WIS tau nindakake ngombe! 🍻",
   "timeUp": "Wektu entek!",
   "truthTitle": "Jujur",
   "truthUpper": "JUJUR",
@@ -583,22 +530,6 @@
   "wait": "Enteni...",
   "webLoadGamesFailed": "Ora bisa mbukak game. Priksa sambungan sampeyan.",
   "whatDoYouPreferUpper": "KOWE LUWIH MILIH ENDI?",
-  "winsHidalgosToDistribute": "{count, plural, =1{MENANG 1 GELAS KANGGO DIBAGI} other{MENANG {count} GELAS KANGGO DIBAGI}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{MENANG 1 SRUPUT KANGGO DIBAGI} other{MENANG {count} SRUPUT KANGGO DIBAGI}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "AKU DURUNG TAU...",
   "rewardShop_reorderPlayers": "Ganti urutan pemain",
   "rewardShop_statistics": "Statistik dolanan",

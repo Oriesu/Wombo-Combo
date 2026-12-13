@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Hər komanda problemini kəşf edin.",
   "achievementDescription_terrible_decisions_expert": "Hər dəhşətli qərarı kəşf edin.",
   "achievementDescription_truth_seeker": "Hər həqiqəti kəşf edin.",
-  "achievementDescription_wombo_combo_bottoms_up": "Hər içki təklifini kəşf edin.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo oyunu bitirin.",
   "achievementDescription_wombo_combo_geek": "Hər geek sualını kəşf edin.",
-  "achievementDescription_wombo_combo_rulebook": "Hər qaydanı kəşf edin.",
   "achievementEasterEgg": "Gizli Pasxa yumurtası",
   "achievementsCount": "{total}-dən {completed} kilidi açıldı",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Komanda çağırışlarının çempionu",
   "achievementTitle_terrible_decisions_expert": "Dəhşətli Qərarlar Mütəxəssisi",
   "achievementTitle_truth_seeker": "Həqiqət və ya cəsarət: Həqiqət axtaran",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Aşağıdan yuxarı",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Çempion",
   "achievementTitle_wombo_combo_geek": "Wombo Combo bilicisi",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Qayda kitabçası",
   "add": "Əlavə et",
   "addNamesHint": "Adları əlavə et",
   "addNamesUnlockModes": "Daha çox oyun rejimi, tapşırıq və sual açmaq üçün oyunçu əlavə et",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Mavi komanda",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Spirtli içki ilə",
   "bugReportAdditionalInfoHint": "Nə baş verdi? Nə baş verməsini gözləyirdiniz?",
   "bugReportAdditionalInfoLabel": "Əlavə məlumat",
   "bugReportCategoryFunctionality": "Funksionallıq",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Qayda",
   "changesSavedAutomatically": "Dəyişikliklər avtomatik yadda saxlanılır",
-  "cheers": "Sağlığa 🍻",
   "choose": "Seç:",
   "christmasGoodTeam": "Yaxşı uşaqlar",
   "christmasNaughtyTeam": "Dəcəl uşaqlar",
-  "communistRoundContent": "KOMMUNİST RAUND ☭: bir oyunçu içməlidirsə, hamı içir",
-  "communistRoundTitle": "KOMMUNİST RAUND!",
   "congratulations": "Təbriklər!",
   "continueButton": "Davam et",
   "currentPlayers": "Hazırkı oyunçular ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Atılan kartlar",
   "drawCard": "Kart çək",
-  "drinkActionTitle": "İç getsin!",
-  "drinkForEachMissing": "Çatışmayan hər biri üçün iç",
-  "drinkingRules": "İçki qaydaları",
-  "drinksHidalgos": "{count, plural, =1{1 STƏKAN İÇ} other{{count} STƏKAN İÇ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 QURTUM İÇ} other{{count} QURTUM İÇ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "İç!",
   "duplicateName": "Bu ad artıq mövcuddur",
   "empty": "Boş",
   "enterName": "Zəhmət olmasa, ad daxil et",
-  "everyoneDrinks": "Hamı içir!",
-  "everyoneFinishesDrink": "Hamı içkisini bitirir!",
   "everyoneWins": "Hamı qalib gəlir!",
   "firstPlayer": "Birinci oyunçu",
   "fortuneWheel": "Şans çarxı",
-  "frikiQuestionPenalty": "Heç nə tapa bilməyən və ya deyiləni təkrarlayan içkisini bitirir",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Xəta: lövhə konfiqurasiya olunmayıb",
   "gameDrinkRoulette": "Rulet",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Doğruluq, yoxsa cəsarət",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Mən heç vaxt...",
-  "hidalgoCount": "{count, plural, =1{1 stəkan} other{{count} stəkan}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Vidceti aktivləşdirmək üçün tətbiqi bir dəfə aç",
   "horseRaceProgressA11y": "{suit}: mərhələ {position}, cəmi {total}",
   "impostorTextAllImpostorsFound": "Bütün fırıldaqçılar tapıldı!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Səsvermənin nəticələri",
   "impostorTextVotingTie": "Qalstuk: heç kim kənarlaşdırılmayıb.",
   "lastPlayer": "Son oyunçu",
-  "losingTeamDrinks": "Uduzan komanda içir",
   "managePlayers": "Oyunçuları idarə et",
   "managePlayersButton": "Oyunçuları idarə et",
   "manageTeam": "Komandanı idarə et",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Hamı cavab verir, azlıq içir",
   "preferenceTitle": "Hansını seçərdin?",
   "previous": "Əvvəlki",
   "privacyOptionsTooltip": "Məxfilik seçimləri",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-ci onluq",
   "rouletteThirdDozen": "3-cü onluq",
   "secondsRemaining": "saniyə qalıb",
-  "selectedPlayerDrinks": "Seçilmiş oyunçu içir",
-  "sipCount": "{count, plural, =1{1 qurtum} other{{count} qurtum}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Taymeri keç",
   "spinRoulette": "Ruleti fırlat",
   "startRace": "Yarışı başlat",
@@ -458,7 +406,6 @@
   "tapToSkip": "Keçmək üçün toxun",
   "teams": "Komandalar",
   "thanksForPlaying": "Wombo Combo oynadığınız üçün sağ olun!",
-  "thoseWhoDidDrink": "Bunu etmiş və ya başına bu gəlmiş olanlar içir! 🍻",
   "timeUp": "Vaxt bitdi!",
   "truthTitle": "Doğruluq",
   "truthUpper": "DOĞRULUQ",
@@ -583,22 +530,6 @@
   "wait": "Gözlə...",
   "webLoadGamesFailed": "Oyunları yükləmək mümkün olmadı. Bağlantınızı yoxlayın.",
   "whatDoYouPreferUpper": "HANSINI SEÇƏRDİN?",
-  "winsHidalgosToDistribute": "{count, plural, =1{PAYLAMAQ ÜÇÜN 1 STƏKAN QAZANIR} other{PAYLAMAQ ÜÇÜN {count} STƏKAN QAZANIR}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{PAYLAMAQ ÜÇÜN 1 QURTUM QAZANIR} other{PAYLAMAQ ÜÇÜN {count} QURTUM QAZANIR}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "MƏN HEÇ VAXT...",
   "rewardShop_reorderPlayers": "Oyunçuların sırasını dəyiş",
   "rewardShop_statistics": "Oyun statistikası",

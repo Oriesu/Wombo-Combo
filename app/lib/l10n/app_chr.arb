@@ -24,10 +24,8 @@
   "achievementDescription_team_challenge_champion": "ᎾᏂᎥ ᏗᎦᏚᏩᏗ ᏗᎠᏓᏅᏖᏗ ᏗᎪᏩᏘ.",
   "achievementDescription_terrible_decisions_expert": "ᎾᏂᎥ ᎤᏲ ᏗᎫᏝᎢᏍᏗ ᏗᎪᏩᏘ.",
   "achievementDescription_truth_seeker": "ᎾᏂᎥ ᏚᏳᎪᏛ ᏗᎪᏩᏘ.",
-  "achievementDescription_wombo_combo_bottoms_up": "ᎾᏂᎥ ᎠᎦᏗ ᏗᎠᏓᏅᏖᏗ ᏗᎪᏩᏘ.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo ᎤᏁᏟᏴᏍᏗ ᎯᎵᏍᏆᏗ.",
   "achievementDescription_wombo_combo_geek": "ᎾᏂᎥ Geek ᎧᏃᎮᏗ ᏗᎪᏩᏘ.",
-  "achievementDescription_wombo_combo_rulebook": "ᎾᏂᎥ ᏗᏓᏁᎶᏗ ᏗᎪᏩᏘ.",
   "achievementsCount": "{completed} / {total} ᏓᏍᏚᎢ",
   "@achievementsCount": {
     "placeholders": {
@@ -69,10 +67,8 @@
   "achievementTitle_team_challenge_champion": "ᏗᎦᏚᏩᏗ ᏗᎠᏓᏅᏖᏗ ᎠᏓᏂᎸᏨ",
   "achievementTitle_terrible_decisions_expert": "ᎤᏲ ᏗᎫᏝᎢᏍᏗ ᎠᏂᏏᎾᏌᏅ",
   "achievementTitle_truth_seeker": "ᏚᏳᎪᏛ ᎠᎴ ᎠᏓᏅᏖᏗ: ᏚᏳᎪᏛ ᎤᏲᎲᏍᎩ",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ᎤᏂᎦᏗ ᏫᏂᎵᏍᏆᏗ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ᎠᏓᏂᎸᏨ",
   "achievementTitle_wombo_combo_geek": "Wombo Combo ᎠᏂᏏᎾᏌᏅ",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ᏗᎧᏃᎮᏗ ᏗᏓᏁᎶᏗ",
   "add": "ᎯᏐᏅ",
   "addNamesHint": "ᏗᏙᎥ ᎯᏐᏅ",
   "addNamesUnlockModes": "ᏗᏁᏟᏴᏍᏗ ᎯᏐᏅ ᎤᏟ ᏗᏁᏟᏴᏍᏗ, ᏗᎠᏓᏅᏖᏗ ᎠᎴ ᎧᏃᎮᏗ ᏣᏍᏚᎢ.",
@@ -134,8 +130,6 @@
     }
   },
   "blueTeam": "ᏌᎪᏂᎨ ᎦᏚᏩᏗ",
-  "boardModeNormal": "ᎤᏠᏱ",
-  "boardModeWithAlcohol": "ᎠᎦᏗ ᎠᎴ",
   "bugReportAdditionalInfoLabel": "ᎤᏟ ᎧᏃᎮᏗ",
   "bugReportCategoryFunctionality": "ᎤᏯᎾᏛᏁᏗ",
   "bugReportCategoryOther": "ᏅᏓᎴ",
@@ -157,14 +151,10 @@
       }
     }
   },
-  "cellRuleTitle": "ᎠᏓᏅᏖᏗ",
   "changesSavedAutomatically": "ᏗᎦᏁᏟᏴᏍᏗ ᎤᏩᏒ ᏗᎦᏍᏆᏂᎪᏗ",
-  "cheers": "ᎣᏏ ᎬᏩᏓᏅᏖᏗ 🍻",
   "choose": "ᎯᏝᏫ:",
   "christmasGoodTeam": "ᏗᏂᏲᏟ ᎣᏍᏓ",
   "christmasNaughtyTeam": "ᏗᏂᏲᏟ ᎤᏲ",
-  "communistRoundContent": "COMMUNIST ᎤᎾᏙᏢᏒ ☭: ᏌᏊ ᏗᏁᏟᏴᏍᏗ ᎤᎦᏗ ᏱᎩ, ᎾᏂᎥ ᎤᎾᎦᏗ",
-  "communistRoundTitle": "COMMUNIST ᎤᎾᏙᏢᏒ!",
   "congratulations": "ᎣᏍᏓ ᏂᏣᏛᏁᎸ!",
   "continueButton": "ᎯᏍᏆᏂᎪᏗ",
   "currentPlayers": "ᎪᎯ ᏗᏁᏟᏴᏍᏗ ({count})",
@@ -187,31 +177,9 @@
   },
   "discards": "ᏗᏆᎴᎷ ᏗᎦᏓᎴᏒ",
   "drawCard": "ᏆᎴᎷ ᎯᎩ",
-  "drinkActionTitle": "ᎯᎦᏗ ᎯᎵᏍᏆᏗ!",
-  "drinkForEachMissing": "ᏌᏊ ᎤᎷᏤᎸ ᎢᎦᎢ ᎯᎦᏗ",
-  "drinkingRules": "ᎠᎦᏗ ᏗᎧᎿᏩᏛᏍᏗ",
-  "drinksHidalgos": "{count, plural, =1{1 ᎤᎵᏍᏆᏗ ᎯᎦᏗ} other{{count} ᎤᎵᏍᏆᏗ ᎯᎦᏗ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 ᎠᎵᏍᏗ ᎯᎦᏗ} other{{count} ᎠᎵᏍᏗ ᎯᎦᏗ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "ᎯᎦᏗ!",
   "duplicateName": "ᎯᎠ ᏙᎥ ᎦᏳᎳ ᎠᏎᎭ",
   "empty": "ᎠᏰᎵ ᎾᏍᎩ",
   "enterName": "ᏙᏙ ᏣᏙᎥ ᎯᏴᎳ",
-  "everyoneDrinks": "ᎾᏂᎥ ᎤᎾᎦᏗ!",
-  "everyoneFinishesDrink": "ᎾᏂᎥ ᎤᎾᎵᏍᏆᏗᏍᎪ ᎤᎾᏗᏔᏍᏗ!",
   "everyoneWins": "ᎾᏂᎥ ᎤᏂᏓᏂᎸᏨ!",
   "firstPlayer": "ᎢᎬᏱ ᏗᏁᏟᏴᏍᏗ",
   "fortuneWheel": "ᏥᎬᏩᎶᏗ ᎷᎴᏗ",
@@ -225,14 +193,6 @@
   "gameTruthDare": "ᏚᏳᎪᏛ ᎠᎴ ᎠᏓᏅᏖᏗ",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ꮭ ᎢᎸᎯᏳ... ᏱᏆᏛᏁᎸ",
-  "hidalgoCount": "{count, plural, =1{1 ᎤᎵᏍᏆᏗ} other{{count} ᎤᎵᏍᏆᏗ}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Widget ᏗᎦᏂᏴᏗ ᎠᏓᏅᏙ ᏌᏊ ᎢᏳᏩᎫᏗ ᎯᏍᏚᎢ",
   "impostorTextAllImpostorsFound": "ᎾᏂᎥ ᎦᏰᎪᎩ ᏚᏂᎪᎲ!",
   "impostorTextAtLeastThree": "ᏦᎢ ᏗᏁᏟᏴᏍᏗ ᎯᏐᏅ",
@@ -294,7 +254,6 @@
   "impostorTextVotingResults": "ᎪᏪᎵ ᏧᏍᏗ ᎤᏓᎴᏅᏓ",
   "impostorTextVotingTie": "ᎤᏠᏱ ᎪᏪᎵ ᏧᏍᏗ: Ꮭ ᎩᎶ ᏱᏚᏂᏑᏰᎸ.",
   "lastPlayer": "ᎣᏂ ᏗᏁᏟᏴᏍᏗ",
-  "losingTeamDrinks": "ᎤᏠᏍᎦ ᎦᏚᏩᏗ ᎤᎾᎦᏗ",
   "managePlayers": "ᏗᏁᏟᏴᏍᏗ ᏗᏣᏁᎶᏗ",
   "managePlayersButton": "ᏗᏁᏟᏴᏍᏗ ᏗᏣᏁᎶᏗ",
   "manageTeam": "ᎦᏚᏩᏗ ᏗᏁᏟᏴᏍᏗ",
@@ -326,7 +285,6 @@
       }
     }
   },
-  "preferenceExplanation": "ᎾᏂᎥ ᎤᏂᏁᎩ; ᎤᏍᏗ ᎢᏯᏂᎢ ᎤᎾᎦᏗ",
   "preferenceTitle": "ᎦᏙ ᎤᏟ ᏱᏣᏚᎵ?",
   "previous": "ᎤᎶᏐᏅ",
   "privacyOptionsTooltip": "ᎤᏩᏒ ᏗᎧᏃᎮᏗ",
@@ -367,15 +325,6 @@
   "rouletteSecondDozen": "2 ᏔᎳᏚ",
   "rouletteThirdDozen": "3 ᏔᎳᏚ",
   "secondsRemaining": "ᎢᏯᏓᏅᏖᏗ ᎤᎷᏤᎸ",
-  "selectedPlayerDrinks": "ᎠᏑᏰᏍᏗ ᏗᏁᏟᏴᏍᏗ ᎤᎦᏗ",
-  "sipCount": "{count, plural, =1{1 ᎠᎵᏍᏗ} other{{count} ᎠᎵᏍᏗ}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ᏗᎧᏃᎩᏍᏗ ᎯᏍᏆᎸᎢ",
   "spinRoulette": "ᎷᎴᏗ ᎯᎾᏗ",
   "startRace": "ᎤᏙᏢᏒ ᎯᎴᏂᏓ",
@@ -393,7 +342,6 @@
   "tapToSkip": "ᎯᏂᎩ ᎯᏍᏆᎸᎢ",
   "teams": "ᏗᎦᏚᏩᏗ",
   "thanksForPlaying": "ᏩᏙ Wombo Combo ᏣᏁᏟᏴᏍᏔᏅ!",
-  "thoseWhoDidDrink": "ᎾᏍᎩ Ꮎ ᎤᎾᏛᏁᎸ ᎤᎾᎦᏗ! 🍻",
   "timeUp": "ᎢᏳᎪᏗ ᎠᎵᏍᏆᏗ!",
   "truthTitle": "ᏚᏳᎪᏛ",
   "truthUpper": "ᏚᏳᎪᏛ",
@@ -489,22 +437,6 @@
   "wait": "ᎭᎦᏘ...",
   "webLoadGamesFailed": "ᎤᏁᏟᏴᏍᏗ Ꮭ ᏰᎵ ᏱᎦᏂᏴᏗ. ᏣᏤᎵ ᎠᏍᎦᏯ ᎯᎪᎵᏯ.",
   "whatDoYouPreferUpper": "ᎦᏙ ᎤᏟ ᏱᏣᏚᎵ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{1 ᎤᎵᏍᏆᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ} other{{count} ᎤᎵᏍᏆᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{1 ᎠᎵᏍᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ} other{{count} ᎠᎵᏍᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "Ꮭ ᎢᎸᎯᏳ... ᏱᏆᏛᏁᎸ",
   "achievementDescription_generic_impostor_played": "ᎦᏰᎪᎩ ᏌᏊ ᎢᏳ ᎯᏁᏟᏴ.",
   "achievementDescription_generic_versus_played": "VS ᏌᏊ ᎢᏳ ᎯᏁᏟᏴ.",
@@ -534,7 +466,6 @@
   "bugReportAdditionalInfoHint": "ᎦᏙ ᏄᎵᏍᏔᏁ? ᎦᏙ ᏅᏓᎦᎵᏍᏔᏂ ᎮᎵᏍᎨ?",
   "bugReportDiagnosticsNote": "ᎬᏙᏗ ᎤᏩᏌ ᎪᏪᎵᏍᎪ ᎤᏲ ᎧᏃᎮᏗᏱ ᎪᎯ ᎠᏰᏙᎳᏛᎢ ᎤᏤᎵ ᎠᎦᏛᏗᎢ ᎦᏟᏌᏅᎢ. ᏗᎾᏁᎶᎲᏍᎩ ᏚᎾᏙᎥ Ꮭ ᎾᎿ ᏱᏗᎪᏪᎳ.",
   "bugReportSendFailedCopied": "ᎤᏲ ᎧᏃᎮᏗ Ꮭ ᏰᎵ ᏱᎠᏓᏅᏍᏗ. Ꮎ ᎧᏃᎮᏗ ᏗᏟᎶᏍᏔᏅᎯ ᎾᎿ ᏗᎬᎭᎸᏓ ᏗᏍᏆᏂᎪᏙᏗᏱ.",
-  "frikiQuestionPenalty": "ᎢᏳᏃ Ꮭ ᏰᎵ ᏌᏊ ᏯᏅᏓᏓ, ᎠᎴ ᎩᎶ ᎦᏳᎳ ᎤᏪᏒ ᏔᎵᏁ ᏱᎯᏁᎦ, ᏣᏗᏔᏍᏗ ᏂᎦᎥ ᎭᏗᏔ",
   "horseRaceProgressA11y": "{suit}, ᎾᎿ ᎦᏙᎬ {position}, ᏂᎦᏛ {total}",
   "@horseRaceProgressA11y": {
     "placeholders": {

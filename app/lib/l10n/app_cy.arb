@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Darganfyddwch bob her tîm.",
   "achievementDescription_terrible_decisions_expert": "Darganfyddwch bob penderfyniad ofnadwy.",
   "achievementDescription_truth_seeker": "Darganfod pob gwirionedd.",
-  "achievementDescription_wombo_combo_bottoms_up": "Darganfyddwch bob anogwr yfed.",
   "achievementDescription_wombo_combo_champion": "Gorffen gêm Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Darganfyddwch bob cwestiwn geek.",
-  "achievementDescription_wombo_combo_rulebook": "Darganfod pob rheol.",
   "achievementEasterEgg": "Wy Pasg cudd",
   "achievementsCount": "{completed} o {total} heb ei gloi",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Hyrwyddwr Her Tîm",
   "achievementTitle_terrible_decisions_expert": "Arbenigwr Penderfyniadau Ofnadwy",
   "achievementTitle_truth_seeker": "Gwirionedd neu Feiddi: Chwiliwr Gwirionedd",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Gwaelodion i Fyny",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Pencampwr",
   "achievementTitle_wombo_combo_geek": "Arbenigwr Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Llyfr Rheolau",
   "add": "Ychwanegu",
   "addNamesHint": "Ychwanegu enwau",
   "addNamesUnlockModes": "Ychwanegwch chwaraewyr i ddatgloi mwy o foddau, heriau a chwestiynau",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Tîm glas",
-  "boardModeNormal": "Arferol",
-  "boardModeWithAlcohol": "Gydag alcohol",
   "bugReportAdditionalInfoHint": "Beth ddigwyddodd? Beth oeddech chi'n disgwyl i ddigwydd?",
   "bugReportAdditionalInfoLabel": "Gwybodaeth ychwanegol",
   "bugReportCategoryFunctionality": "Ymarferoldeb",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Rheol",
   "changesSavedAutomatically": "Caiff newidiadau eu cadw’n awtomatig",
-  "cheers": "Iechyd da 🍻",
   "choose": "Dewiswch:",
   "christmasGoodTeam": "Plant da",
   "christmasNaughtyTeam": "Plant drwg",
-  "communistRoundContent": "ROWND GOMIWNYDDOL ☭: os oes rhaid i un chwaraewr yfed, mae pawb yn yfed",
-  "communistRoundTitle": "ROWND GOMIWNYDDOL!",
   "congratulations": "Llongyfarchiadau!",
   "continueButton": "Parhau",
   "currentPlayers": "Chwaraewyr presennol ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Cardiau wedi’u taflu",
   "drawCard": "Tynnu cerdyn",
-  "drinkActionTitle": "Yfwch lan!",
-  "drinkForEachMissing": "Yfwch am bob un rydych chi’n ei fethu",
-  "drinkingRules": "Rheolau yfed",
-  "drinksHidalgos": "{count, plural, =1{YFWCH 1 GWYDRAID} other{YFWCH {count} GWYDRAID}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{YFWCH 1 LLYMAID} other{YFWCH {count} LLYMAID}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Yfwch!",
   "duplicateName": "Mae’r enw hwn eisoes yn bodoli",
   "empty": "Gwag",
   "enterName": "Rhowch enw",
-  "everyoneDrinks": "Mae pawb yn yfed!",
-  "everyoneFinishesDrink": "Mae pawb yn gorffen eu diod!",
   "everyoneWins": "Mae pawb yn ennill!",
   "firstPlayer": "Chwaraewr cyntaf",
   "fortuneWheel": "Olwyn Ffortiwn",
-  "frikiQuestionPenalty": "Mae pwy bynnag na all feddwl am ateb neu sy’n ailadrodd un yn gorffen ei ddiod.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Gwall: Bwrdd heb ei ffurfweddu",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Gwir neu her",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Dw i erioed wedi...",
-  "hidalgoCount": "{count, plural, =1{1 gwydraid} other{{count} gwydraid}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Agorwch yr ap unwaith i actifadu’r teclyn",
   "horseRaceProgressA11y": "{suit}: cam {position} o {total}",
   "impostorTextAllImpostorsFound": "Daethpwyd o hyd i bob impostors!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Canlyniadau pleidleisio",
   "impostorTextVotingTie": "Clymu: does neb yn cael ei ddileu.",
   "lastPlayer": "Chwaraewr olaf",
-  "losingTeamDrinks": "Mae’r tîm sy’n colli yn yfed",
   "managePlayers": "Rheoli chwaraewyr",
   "managePlayersButton": "Rheoli chwaraewyr",
   "manageTeam": "Rheoli tîm",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Mae pawb yn ateb; mae’r lleiafrif yn yfed",
   "preferenceTitle": "Beth fyddai’n well gennych?",
   "previous": "Blaenorol",
   "privacyOptionsTooltip": "Opsiynau preifatrwydd",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2il ddwsin",
   "rouletteThirdDozen": "3ydd dwsin",
   "secondsRemaining": "eiliad ar ôl",
-  "selectedPlayerDrinks": "Mae’r chwaraewr a ddewiswyd yn yfed",
-  "sipCount": "{count, plural, =1{1 llymaid} other{{count} llymaid}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Hepgor yr amserydd",
   "spinRoulette": "Troelli’r roulette",
   "startRace": "Dechrau’r ras",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tapiwch i hepgor",
   "teams": "Timau",
   "thanksForPlaying": "Diolch am chwarae Wombo Combo!",
-  "thoseWhoDidDrink": "Mae’r rhai SYDD wedi’i wneud yn yfed! 🍻",
   "timeUp": "Mae’r amser ar ben!",
   "truthTitle": "Gwir",
   "truthUpper": "GWIR",
@@ -583,22 +530,6 @@
   "wait": "Arhoswch...",
   "webLoadGamesFailed": "Methu llwytho gemau. Gwiriwch eich cysylltiad.",
   "whatDoYouPreferUpper": "BETH FYDDAI’N WELL GENNYCH?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ENNILL 1 GWYDRAID I’W ROI} other{ENNILL {count} GWYDRAID I’W RHOI}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ENNILL 1 LLYMAID I’W ROI} other{ENNILL {count} LLYMAID I’W RHOI}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "DW I ERIOED WEDI...",
   "rewardShop_reorderPlayers": "Aildrefnu chwaraewyr",
   "rewardShop_statistics": "Ystadegau’r gêm",

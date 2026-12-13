@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Gano kowane ƙalubalen ƙungiya.",
   "achievementDescription_terrible_decisions_expert": "Gano kowane mugun yanke shawara.",
   "achievementDescription_truth_seeker": "Gano kowace gaskiya.",
-  "achievementDescription_wombo_combo_bottoms_up": "Gano kowane abin sha.",
   "achievementDescription_wombo_combo_champion": "Gama wasan Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Gano kowace tambaya ta gunki.",
-  "achievementDescription_wombo_combo_rulebook": "Gano kowace doka.",
   "achievementEasterEgg": "Ɓoyayyen ƙwan Ista",
   "achievementsCount": "{completed} na {total} a buɗe",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Gwarzon Kalubalen Ƙungiya",
   "achievementTitle_terrible_decisions_expert": "Mummunan Hukunce-hukuncen Kwararru",
   "achievementTitle_truth_seeker": "Gaskiya Ko Dare: Mai Neman Gaskiya",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Kasa Up",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Zakaran",
   "achievementTitle_wombo_combo_geek": "Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Littafin ƙa’idojin Wombo Combo",
   "add": "Ƙara",
   "addNamesHint": "Ƙara sunaye",
   "addNamesUnlockModes": "Ƙara ’yan wasa don buɗe ƙarin hanyoyin wasa, ƙalubale da tambayoyi",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Ƙungiyar shuɗi",
-  "boardModeNormal": "Na yau da kullum",
-  "boardModeWithAlcohol": "Da barasa",
   "bugReportAdditionalInfoHint": "Me ya faru? Me kake tsammanin zai faru?",
   "bugReportAdditionalInfoLabel": "Ƙarin bayani",
   "bugReportCategoryFunctionality": "Aiki",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Doka",
   "changesSavedAutomatically": "Ana ajiye canje-canje ta atomatik",
-  "cheers": "Barka 🍻",
   "choose": "Zaɓa:",
   "christmasGoodTeam": "Yara nagari",
   "christmasNaughtyTeam": "Yara masu fitina",
-  "communistRoundContent": "ZAGAYEN KWAMINIS ☭: idan ɗan wasa ɗaya zai sha, kowa ya sha",
-  "communistRoundTitle": "ZAGAYEN KWAMINIS!",
   "congratulations": "Taya murna!",
   "continueButton": "Ci gaba",
   "currentPlayers": "’Yan wasa yanzu ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Katunan da aka yar",
   "drawCard": "Ɗauki kati",
-  "drinkActionTitle": "Sha duka!",
-  "drinkForEachMissing": "Sha saboda duk wanda ka rasa",
-  "drinkingRules": "Ka’idojin shan giya",
-  "drinksHidalgos": "{count, plural, =1{SHA GILASHI 1} other{SHA GILASHI {count}}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{SHA KURƁA 1} other{SHA KURƁA {count}}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Sha!",
   "duplicateName": "Wannan sunan ya riga ya wanzu",
   "empty": "Babu komai",
   "enterName": "Da fatan shigar da suna",
-  "everyoneDrinks": "Kowa ya sha!",
-  "everyoneFinishesDrink": "Kowa ya ƙarasa abin shansa!",
   "everyoneWins": "Kowa ya yi nasara!",
   "firstPlayer": "Ɗan wasa na farko",
   "fortuneWheel": "Dabaran sa'a",
-  "frikiQuestionPenalty": "Wanda ya kasa ko ya maimaita ya ƙarasa abin shansa",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Kuskure: Ba a saita allo ba",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Gaskiya ko ƙalubale",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ban taɓa ba",
-  "hidalgoCount": "{count, plural, =1{gilashi 1} other{gilashi {count}}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Buɗe manhajar sau ɗaya don kunna widget",
   "horseRaceProgressA11y": "{suit}: mataki na {position} cikin {total}",
   "impostorTextAllImpostorsFound": "An samu duk masu ridda!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Sakamakon zabe",
   "impostorTextVotingTie": "Daure: Ba a kawar da kowa.",
   "lastPlayer": "Ɗan wasa na ƙarshe",
-  "losingTeamDrinks": "Ƙungiyar da ta sha kashi tana sha",
   "managePlayers": "Sarrafa ’yan wasa",
   "managePlayersButton": "Sarrafa ’yan wasa",
   "manageTeam": "Gudanar da ƙungiya",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Kowa ya amsa; ƙananan rukuni su sha",
   "preferenceTitle": "Wane ka fi so?",
   "previous": "Na baya",
   "privacyOptionsTooltip": "Zaɓuɓɓukan keɓantawa",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Dozin na 2",
   "rouletteThirdDozen": "Dozin na 3",
   "secondsRemaining": "daƙiƙa sun rage",
-  "selectedPlayerDrinks": "Ɗan wasan da aka zaɓa ya sha",
-  "sipCount": "{count, plural, =1{kurɓa 1} other{kurɓa {count}}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Tsallake agogo",
   "spinRoulette": "Juya roulette",
   "startRace": "Fara gasar",
@@ -458,7 +406,6 @@
   "tapToSkip": "Taɓa don tsallakewa",
   "teams": "Ƙungiyoyi",
   "thanksForPlaying": "Na gode da yin Wombo Combo!",
-  "thoseWhoDidDrink": "Waɗanda suka yi shi ko aka yi musu, su sha! 🍻",
   "timeUp": "Lokaci ya ƙare!",
   "truthTitle": "Gaskiya",
   "truthUpper": "GASKIYA",
@@ -583,22 +530,6 @@
   "wait": "Jira...",
   "webLoadGamesFailed": "An kasa loda wasanni. Duba haɗin ku.",
   "whatDoYouPreferUpper": "WANE KA FI SO?",
-  "winsHidalgosToDistribute": "{count, plural, =1{YA CI GILASHI 1 DON RABAWA} other{YA CI GILASHI {count} DON RABAWA}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{YA CI KURƁA 1 DON RABAWA} other{YA CI KURƁA {count} DON RABAWA}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "BAN TAƁA BA",
   "rewardShop_reorderPlayers": "Canja jerin ’yan wasa",
   "rewardShop_statistics": "Ƙididdigar wasa",

@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "ہر ٹیم دی چنوتی نوں کھوجو.",
   "achievementDescription_terrible_decisions_expert": "ہر بھآنک پھےسلے دی کھوج کرو.",
   "achievementDescription_truth_seeker": "ہر سچ دی کھوج کرو.",
-  "achievementDescription_wombo_combo_bottoms_up": "پین دے ہر پروںپٹ دی کھوج کرو۔",
   "achievementDescription_wombo_combo_champion": "اک Wombo Combo گیم نوں پورا کرو۔",
   "achievementDescription_wombo_combo_geek": "ہر گیک سوال دی کھوج کرو۔",
-  "achievementDescription_wombo_combo_rulebook": "ہر نیم دی کھوج کرو.",
   "achievementEasterEgg": "لکویا ہویا ایسٹر دا انڈا",
   "achievementsCount": "{total} وچوں {completed} انلوک کیتا گآ",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "ٹیم چےلےںج چےںپیان",
   "achievementTitle_terrible_decisions_expert": "بھآنک پھےسلے ماہر",
   "achievementTitle_truth_seeker": "سچ جاں ہمت: سچ دی کھوج کرن والا",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: بوٹمز اپ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo چےںپیان",
   "achievementTitle_wombo_combo_geek": "Wombo Combo گیک",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo رولبک",
   "add": "شامل کرو",
   "addNamesHint": "نام شامل کرو",
   "addNamesUnlockModes": "ہور گیم موڈز، چیلنج تے سوال کھولن لئی کھڈاری شامل کرو۔",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "نیلی ٹیم",
-  "boardModeNormal": "عام",
-  "boardModeWithAlcohol": "شراب نال",
   "bugReportAdditionalInfoHint": "کی ہواآ? تسیں کی ہون دی امید کیتی سی?",
   "bugReportAdditionalInfoLabel": "وادھو جانکاری",
   "bugReportCategoryFunctionality": "کارکردگی",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "نیم",
   "changesSavedAutomatically": "تبدیلیآں اپنے آپ سےو ہںدیآں ہن",
-  "cheers": "چیارز 🍻",
   "choose": "چنو:",
   "christmasGoodTeam": "چنگے بچے",
   "christmasNaughtyTeam": "شرارتی بچے",
-  "communistRoundContent": "کماونسٹ رااوںڈ ☭: جے اک کھڈاری نوں پینا پاے تاں ہر کوئی پیاے",
-  "communistRoundTitle": "کماونسٹ رااوںڈ!",
   "congratulations": "ودھاایآں!",
   "continueButton": "جاری رکھو",
   "currentPlayers": "موجودا کھڈاری ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "پھےںکے کارڈ",
   "drawCard": "کارڈ کھچو",
-  "drinkActionTitle": "پورا پیاو!",
-  "drinkForEachMissing": "ہر چھٹی چیز لئی پیاو",
-  "drinkingRules": "شراب پیݨ دے اصول",
-  "drinksHidalgos": "{count, plural, =1{1 گلاس پیاو} other{{count} گلاس پیاو}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 گھٹ پیاو} other{{count} گھٹ پیاو}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "پیاو!",
   "duplicateName": "اہ نام پہلاں ہی موجود ہے",
   "empty": "خالی",
   "enterName": "مہربانی کرکے ناں درج کرو",
-  "everyoneDrinks": "ہر کوئی پیاے!",
-  "everyoneFinishesDrink": "ہر کوئی آپنا پےا کھتم کرے!",
   "everyoneWins": "سارے جتدے نیں!",
   "firstPlayer": "پہلا کھڈاری",
   "fortuneWheel": "کسمت دا پہیآ",
-  "frikiQuestionPenalty": "جو نواں نہ دس سکے یا دہرا دیوے، اپنا گلاس ختم کرے",
   "game321Drink": "3، 2، 1...!",
   "gameBoardNotConfigured": "گلتی: بورڈ کوںپھگر نہیں کیتا گآ",
   "gameDrinkRoulette": "رولیٹ",
@@ -250,14 +217,6 @@
   "gameTruthDare": "سچ یا ہمت",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "میں کدے وی... نہیں کیتا",
-  "hidalgoCount": "{count, plural, =1{1 گلاس} other{{count} گلاس}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "وجٹ چالو کرن لئی اےپ اک وار کھولہو",
   "horseRaceProgressA11y": "{suit}: پڑاا {position}, کل {total}",
   "impostorTextAllImpostorsFound": "سارے دھوکھےباز لبھے گاے!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ووٹںگ نتیجے",
   "impostorTextVotingTie": "ٹاای: کوئی وی کھتم نہیں ہںدا۔",
   "lastPlayer": "آکھری کھڈاری",
-  "losingTeamDrinks": "ہارن والی ٹیم پیندی اے",
   "managePlayers": "کھڈاریاں نوں سںبھالو",
   "managePlayersButton": "کھڈاریاں نوں سںبھالو",
   "manageTeam": "ٹیم دا انتظام کرو",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "ہر کوئی جواب دںدا ہے; گھٹ گنتی والے پیںدے ہن",
   "preferenceTitle": "تسیں کی چنوگے?",
   "previous": "پچھلا",
   "privacyOptionsTooltip": "گوپنییتا وکلپ",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2جا درجن",
   "rouletteThirdDozen": "3جا درجن",
   "secondsRemaining": "سکںٹ باکی",
-  "selectedPlayerDrinks": "چنآ کھڈاری پیاے",
-  "sipCount": "{count, plural, =1{1 گھٹ} other{{count} گھٹ}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ٹاایمر چھڈو",
   "spinRoulette": "رولیٹ گھمااو",
   "startRace": "دوڑ شروع کرو",
@@ -458,7 +406,6 @@
   "tapToSkip": "چھڈن لئی ٹےپ کرو",
   "teams": "ٹیماں",
   "thanksForPlaying": "Wombo Combo کھےڈن لئی دھںنواد!",
-  "thoseWhoDidDrink": "جنہاں نے اہ کیتا ہے جاں جنہاں نال اہ کیتا گآ ہے اوہ پین! 🍻",
   "timeUp": "سماں کھتم!",
   "truthTitle": "سچ",
   "truthUpper": "سچ",
@@ -583,22 +530,6 @@
   "wait": "رکو...",
   "webLoadGamesFailed": "گےماں نوں لوڈ نہیں کیتا جا سکآ۔ اپنے کنےکشن دی جاںچ کرو۔",
   "whatDoYouPreferUpper": "تسیں کی چنوگے?",
-  "winsHidalgosToDistribute": "{count, plural, =1{وںڈن لئی 1 گلاس جتو} other{وںڈن لئی {count} گلاس جتو}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{وںڈن لئی 1 گھٹ جتو} other{وںڈن لئی {count} گھٹ جتو}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "میں کدے وی... نہیں کیتا",
   "rewardShop_reorderPlayers": "کھڈاریاں دی ترتیب بدلو",
   "rewardShop_statistics": "کھیڈ دے اعداد و شمار",

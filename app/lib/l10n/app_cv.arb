@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Кашни команда задачине уҫӑр.",
   "achievementDescription_terrible_decisions_expert": "Кашни хӑрушӑ йышӑнӑва уҫса парӑр.",
   "achievementDescription_truth_seeker": "Кашни чӑнлӑха уҫса парӑр.",
-  "achievementDescription_wombo_combo_bottoms_up": "Ӗҫмелли ҫинчен калакан кашни сӑмаха пӗлӗр.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo вӑййа вӗҫлӗр.",
   "achievementDescription_wombo_combo_geek": "Кашни ыйтӑва уҫӑр.",
-  "achievementDescription_wombo_combo_rulebook": "Кашни правилӑна уҫса парӑр.",
   "achievementEasterEgg": "Пытартнӑ Мӑнкун ҫӑмарти",
   "achievementsCount": "{completed} {total} уҫӑлнӑ",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Команда ӑмӑртӑвӗн чемпионӗ",
   "achievementTitle_terrible_decisions_expert": "Хӑрушӑ йышӑнусем тӑвакан эксперт",
   "achievementTitle_truth_seeker": "Чӑнлӑх е хӑюлӑх: Чӑнлӑх шыравҫи",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Аялтан ҫӳлелле",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Чемпион",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Гик",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo правилӑсем",
   "add": "Хуш",
   "addNamesHint": "Ятсем хуш",
   "addNamesUnlockModes": "Тата режимсене, чӗнӳсене тата ыйтусене уҫма вӑйӑҫсем хушӑр",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Кӑвак команда",
-  "boardModeNormal": "Яланхи",
-  "boardModeWithAlcohol": "Алкогольпе",
   "bugReportAdditionalInfoHint": "Мӗн пулчӗ? Мӗн пуласса кӗтнӗ эсӗ?",
   "bugReportAdditionalInfoLabel": "Хушма информаци",
   "bugReportCategoryFunctionality": "Функционаллӑх",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Правило",
   "changesSavedAutomatically": "Улшӑнусем автоматла сыхланаҫҫӗ",
-  "cheers": "Сывлӑхшӑн 🍻",
   "choose": "Суйла:",
   "christmasGoodTeam": "Лайӑх ачасем",
   "christmasNaughtyTeam": "Шухӑ ачасем",
-  "communistRoundContent": "КОММУНИСТЛА РАУНД ☭: пӗр вӑйӑҫ ӗҫмелле пулсан, пурте ӗҫеҫҫӗ",
-  "communistRoundTitle": "КОММУНИСТЛА РАУНД!",
   "congratulations": "Саламлатпӑр!",
   "continueButton": "Малалла",
   "currentPlayers": "Хальхи вӑйӑҫсем ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Пӑрахнӑ картӑсем",
   "drawCard": "Карта ил",
-  "drinkActionTitle": "Ӗҫсе пӗтер!",
-  "drinkForEachMissing": "Калама маннӑ кашни япала валли ӗҫ",
-  "drinkingRules": "Эрех ӗҫес йӗркесем",
-  "drinksHidalgos": "{count, plural, =1{1 СТАКАН ӖҪ} other{{count} СТАКАН ӖҪ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 СЫПӐМ ӖҪ} other{{count} СЫПӐМ ӖҪ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Ӗҫ!",
   "duplicateName": "Ку ят пур ӗнтӗ",
   "empty": "Пушӑ",
   "enterName": "Тархасшӑн, ят кӗртӗр",
-  "everyoneDrinks": "Пурте ӗҫеҫҫӗ!",
-  "everyoneFinishesDrink": "Пурте хӑйсен ӗҫмеллине пӗтереҫҫӗ!",
   "everyoneWins": "Пурте ҫӗнтереҫҫӗ!",
   "firstPlayer": "Пӗрремӗш вӑйӑҫ",
   "fortuneWheel": "Ӑнӑҫу урапи",
-  "frikiQuestionPenalty": "Ҫӗнӗ хурав тупайман е каланӑ хуравне каллех каланӑ ҫын хӑйӗн ӗҫмеллине ӗҫсе пӗтерет.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Йӑнӑш: Плата настройка туман",
   "gameDrinkRoulette": "Рулетка",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Тӗрӗслӗх е хӑюлӑх",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Эпӗ нихӑҫан та... туни ҫук",
-  "hidalgoCount": "{count, plural, =1{1 стакан} other{{count} стакан}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Виджета активлатма приложенине пӗрре уҫӑр",
   "horseRaceProgressA11y": "{suit}: {total} тапхӑртан {position}-мӗшӗ",
   "impostorTextAllImpostorsFound": "Пур ултавҫӑсене те тупнӑ!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Сасӑлав результачӗсем",
   "impostorTextVotingTie": "Галстук: никама та пӗтермеҫҫӗ.",
   "lastPlayer": "Юлашки вӑйӑҫ",
-  "losingTeamDrinks": "Ҫӗнтерӗлнӗ команда ӗҫет",
   "managePlayers": "Вӑйӑҫсене ертсе пыр",
   "managePlayersButton": "Вӑйӑҫсене ертсе пыр",
   "manageTeam": "Командӑна ерт",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Пурте хуравлаҫҫӗ; сахалраххисем ӗҫеҫҫӗ",
   "preferenceTitle": "Эсӗ мӗн суйлан?",
   "previous": "Малтанхи",
   "privacyOptionsTooltip": "Конфиденциаллӑх опцийӗсем",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-мӗш вунӑ иккӗ",
   "rouletteThirdDozen": "3-мӗш вунӑ иккӗ",
   "secondsRemaining": "секунд юлнӑ",
-  "selectedPlayerDrinks": "Суйланӑ вӑйӑҫ ӗҫет",
-  "sipCount": "{count, plural, =1{1 сыпӑм} other{{count} сыпӑм}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Таймер ҫине сик",
   "spinRoulette": "Рулеткана ҫавӑр",
   "startRace": "Чуптарӑва пуҫла",
@@ -458,7 +406,6 @@
   "tapToSkip": "Сиксе иртме пус",
   "teams": "Командӑсем",
   "thanksForPlaying": "Wombo Combo вӑйӑшӑн тав!",
-  "thoseWhoDidDrink": "Ун тунисем ӗҫеҫҫӗ! 🍻",
   "timeUp": "Вӑхӑт пӗтрӗ!",
   "truthTitle": "Тӗрӗслӗх",
   "truthUpper": "ТӖРӖСЛӖХ",
@@ -583,22 +530,6 @@
   "wait": "Кӗт...",
   "webLoadGamesFailed": "Вӑйӑсене ҫӗклеме май килмерӗ. Хӑвӑрӑн ҫыхӑнӑва тӗрӗслӗр.",
   "whatDoYouPreferUpper": "ЭСӖ МӖН СУЙЛАН?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ПАРМА 1 СТАКАН ҪӖНТЕР} other{ПАРМА {count} СТАКАН ҪӖНТЕР}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ПАРМА 1 СЫПӐМ ҪӖНТЕР} other{ПАРМА {count} СЫПӐМ ҪӖНТЕР}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ЭПӖ НИХӐҪАН ТА... ТУНИ ҪУК",
   "rewardShop_reorderPlayers": "Вăйăçăсен йĕркине улăштар",
   "rewardShop_statistics": "Вăйă статистики",

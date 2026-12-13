@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Menya ikibazo cyose cyamakipe.",
   "achievementDescription_terrible_decisions_expert": "Menya icyemezo cyose giteye ubwoba.",
   "achievementDescription_truth_seeker": "Menya ukuri kose.",
-  "achievementDescription_wombo_combo_bottoms_up": "Menya buri kibazo cyo kunywa.",
   "achievementDescription_wombo_combo_champion": "Kurangiza umukino Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Menya ikibazo cyose.",
-  "achievementDescription_wombo_combo_rulebook": "Menya amategeko yose.",
   "achievementEasterEgg": "Igi rya Pasika ryahishwe",
   "achievementsCount": "{completed} ya {total} idafunguwe",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Nyampinga Uhanganye",
   "achievementTitle_terrible_decisions_expert": "Impuguke ziteye ubwoba",
   "achievementTitle_truth_seeker": "Ukuri cyangwa Gutinyuka: Ushakisha Ukuri",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Hasi Hejuru",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Nyampinga",
   "achievementTitle_wombo_combo_geek": "Inzobere muri Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Igitabo",
   "add": "Ongeramo",
   "addNamesHint": "Ongeramo amazina",
   "addNamesUnlockModes": "Ongeramo abakinnyi kugira ngo ufungure ubundi buryo bw'imikino, imbogamizi n'ibibazo",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Ikipe y’ubururu",
-  "boardModeNormal": "Bisanzwe",
-  "boardModeWithAlcohol": "Hamwe n'inzoga",
   "bugReportAdditionalInfoHint": "Habaye iki? Wari witeze ko haba iki?",
   "bugReportAdditionalInfoLabel": "Andi makuru",
   "bugReportCategoryFunctionality": "Imikorere",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Itegeko",
   "changesSavedAutomatically": "Impinduka zibikwa mu buryo bwikora",
-  "cheers": "Ku buzima 🍻",
   "choose": "Hitamo:",
   "christmasGoodTeam": "Abana beza",
   "christmasNaughtyTeam": "Abana b’indakoreka",
-  "communistRoundContent": "ICYICIRO CYA GIKOMINISITI ☭: niba umukinnyi umwe agomba kunywa, bose baranywa",
-  "communistRoundTitle": "ICYICIRO CYA GIKOMINISITI!",
   "congratulations": "Turagushimiye!",
   "continueButton": "Komeza",
   "currentPlayers": "Abakinnyi bariho ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Amakarita yajugunywe",
   "drawCard": "Fata ikarita",
-  "drinkActionTitle": "Nywa!",
-  "drinkForEachMissing": "Nywa kuri buri kimwe utavuze",
-  "drinkingRules": "Amategeko yo kunywa inzoga",
-  "drinksHidalgos": "{count, plural, =1{NYWA IKIRAHURE 1} other{NYWA IBIRAHURE {count}}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{NYWA AGATAMA 1} other{NYWA UDUTAMA {count}}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Nywa!",
   "duplicateName": "Iri zina risanzwe rihari",
   "empty": "Kirimo ubusa",
   "enterName": "Andika izina",
-  "everyoneDrinks": "Bose baranywa!",
-  "everyoneFinishesDrink": "Bose barangiza icyo banywa!",
   "everyoneWins": "Bose baratsinda!",
   "firstPlayer": "Umukinnyi wa mbere",
   "fortuneWheel": "Uruziga rw'amahirwe",
-  "frikiQuestionPenalty": "Utabona ikindi cyangwa usubiramo icyavuzwe arangize icyo anywa",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Ikosa: Ubuyobozi ntabwo bwashyizweho",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Ukuri cyangwa ikigeragezo",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Nta na rimwe nigeze...",
-  "hidalgoCount": "{count, plural, =1{ikirahure 1} other{ibirahure {count}}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Fungura app rimwe kugira ngo utangize widget",
   "horseRaceProgressA11y": "{suit}: icyiciro cya {position} muri {total}",
   "impostorTextAllImpostorsFound": "Ababeshya bose barabonetse!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Ibisubizo by'itora",
   "impostorTextVotingTie": "Ikaruvati: ntamuntu ukurwaho.",
   "lastPlayer": "Umukinnyi wa nyuma",
-  "losingTeamDrinks": "Ikipe itsinzwe iranywa",
   "managePlayers": "Genzura abakinnyi",
   "managePlayersButton": "Genzura abakinnyi",
   "manageTeam": "Gucunga ikipe",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Bose barasubiza, bake baranywa",
   "preferenceTitle": "Wahitamo iki?",
   "previous": "Ibanjirije",
   "privacyOptionsTooltip": "Amahitamo yerekeye ubuzima bwite",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Itsinda rya 2 rya 12",
   "rouletteThirdDozen": "Itsinda rya 3 rya 12",
   "secondsRemaining": "amasegonda asigaye",
-  "selectedPlayerDrinks": "Umukinnyi watoranyijwe aranywa",
-  "sipCount": "{count, plural, =1{agatama 1} other{udutama {count}}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Simbuka igihe",
   "spinRoulette": "Zunguriza roulette",
   "startRace": "Tangira isiganwa",
@@ -458,7 +406,6 @@
   "tapToSkip": "Kanda kugira ngo usimbuke",
   "teams": "Amakipe",
   "thanksForPlaying": "Murakoze gukina Wombo Combo!",
-  "thoseWhoDidDrink": "Ababikoze cyangwa ababikorewe baranywa! 🍻",
   "timeUp": "Igihe kirarangiye!",
   "truthTitle": "Ukuri",
   "truthUpper": "UKURI",
@@ -583,22 +530,6 @@
   "wait": "Tegereza...",
   "webLoadGamesFailed": "Ntushobora gupakira imikino. Reba aho uhurira.",
   "whatDoYouPreferUpper": "WAHITAMO IKI?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ATSINDIRA IKIRAHURE 1 CYO GUTANGA} other{ATSINDIRA IBIRAHURE {count} BYO GUTANGA}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ATSINDIRA AGATAMA 1 KO GUTANGA} other{ATSINDIRA UDUTAMA {count} TWO GUTANGA}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "NTA NA RIMWE NIGEZE...",
   "rewardShop_reorderPlayers": "Hindura uko abakinnyi bakurikirana",
   "rewardShop_statistics": "Imibare y’umukino",

@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Dekouvri chak defi ekip.",
   "achievementDescription_terrible_decisions_expert": "Dekouvri tout desizyon terib.",
   "achievementDescription_truth_seeker": "Dekouvri tout verite.",
-  "achievementDescription_wombo_combo_bottoms_up": "Dekouvri chak èd memwa pou bwè.",
   "achievementDescription_wombo_combo_champion": "Fini yon jwèt Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Dekouvri chak kesyon geek.",
-  "achievementDescription_wombo_combo_rulebook": "Dekouvri chak règ.",
   "achievementEasterEgg": "Ze Pak kache",
   "achievementsCount": "{completed} nan {total} debloke",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Ekip defi chanpyon",
   "achievementTitle_terrible_decisions_expert": "Ekspè Desizyon Terib",
   "achievementTitle_truth_seeker": "Verite oswa Oze: Chèche verite",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bwè nèt!",
   "achievementTitle_wombo_combo_champion": "Wombo Combo chanpyon",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Jik",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Règleman",
   "add": "Ajoute",
   "addNamesHint": "Ajoute non",
   "addNamesUnlockModes": "Ajoute jwè pou debloke plis mòd, defi ak kesyon",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Ekip Ble",
-  "boardModeNormal": "Nòmal",
-  "boardModeWithAlcohol": "Ak alkòl",
   "bugReportAdditionalInfoHint": "Kisa ki te pase? Kisa ou te espere ki t ap pase?",
   "bugReportAdditionalInfoLabel": "Enfòmasyon anplis",
   "bugReportCategoryFunctionality": "Fonksyònman",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Règ",
   "changesSavedAutomatically": "Chanjman yo sove otomatikman",
-  "cheers": "Sante 🍻",
   "choose": "Chwazi:",
   "christmasGoodTeam": "Timoun saj",
   "christmasNaughtyTeam": "Timoun dezòd",
-  "communistRoundContent": "WONN KOMINIS ☭, si yon jwè dwe bwè, tout moun bwè",
-  "communistRoundTitle": "WONN KOMINIS!",
   "congratulations": "Felisitasyon!",
   "continueButton": "Kontinye",
   "currentPlayers": "Jwè Kounye a ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Kat jete",
   "drawCard": "Pran yon Kat",
-  "drinkActionTitle": "Bwè!",
-  "drinkForEachMissing": "Bwè pou chak sa ou pa jwenn",
-  "drinkingRules": "Règ pou bwè",
-  "drinksHidalgos": "{count, plural, =1{BWÈ 1 VÈ} other{BWÈ {count} VÈ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{BWÈ 1 GÒJE} other{BWÈ {count} GÒJE}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Bwè!",
   "duplicateName": "Non sa a deja egziste",
   "empty": "Vid",
   "enterName": "Tanpri antre yon non",
-  "everyoneDrinks": "Tout moun bwè!",
-  "everyoneFinishesDrink": "Tout moun fini bwason yo!",
   "everyoneWins": "Tout moun genyen!",
   "firstPlayer": "Premye Jwè",
   "fortuneWheel": "Wou chans",
-  "frikiQuestionPenalty": "Moun ki pa jwenn youn oswa ki repete yon repons fini bwason li",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Erè: Komisyon Konsèy pa configuré",
   "gameDrinkRoulette": "Woulèt",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Verite oswa Defi",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Mwen poko janm...",
-  "hidalgoCount": "{count, plural, =1{1 vè} other{{count} vè}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Louvri app la yon fwa pou aktive widget la",
   "horseRaceProgressA11y": "{suit}: etap {position} sou {total}",
   "impostorTextAllImpostorsFound": "Tout enpostè yo te jwenn!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Rezilta vòt yo",
   "impostorTextVotingTie": "Tie: pèsonn pa elimine.",
   "lastPlayer": "Dènye Jwè",
-  "losingTeamDrinks": "Ekip ki pèdi a bwè",
   "managePlayers": "Jere Jwè yo",
   "managePlayersButton": "Jere Jwè yo",
   "manageTeam": "Jere ekip la",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Tout moun reponn, minorite a bwè",
   "preferenceTitle": "Kisa ou ta prefere?",
   "previous": "Anvan",
   "privacyOptionsTooltip": "Opsyon konfidansyalite",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2yèm douzèn",
   "rouletteThirdDozen": "3yèm douzèn",
   "secondsRemaining": "segonn ki rete",
-  "selectedPlayerDrinks": "Jwè yo chwazi a bwè",
-  "sipCount": "{count, plural, =1{1 gòje} other{{count} gòje}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Sote Kwonomèt la",
   "spinRoulette": "Vire Woulèt la",
   "startRace": "Kòmanse kous la",
@@ -458,7 +406,6 @@
   "tapToSkip": "Peze pou sote",
   "teams": "Ekip",
   "thanksForPlaying": "Mèsi paske nou jwe Wombo Combo!",
-  "thoseWhoDidDrink": "Moun ki fè sa oswa ki te sibi sa yo bwè! 🍻",
   "timeUp": "Tan fini!",
   "truthTitle": "Verite",
   "truthUpper": "VERITE",
@@ -583,22 +530,6 @@
   "wait": "Tann...",
   "webLoadGamesFailed": "Pa t 'kapab chaje jwèt yo. Tcheke koneksyon ou.",
   "whatDoYouPreferUpper": "KISA OU TA PREFERE?",
-  "winsHidalgosToDistribute": "{count, plural, =1{GENYEN 1 VÈ POU BAY} other{GENYEN {count} VÈ POU BAY}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{GENYEN 1 GÒJE POU BAY} other{GENYEN {count} GÒJE POU BAY}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "MWEN POKO JANM...",
   "rewardShop_reorderPlayers": "Chanje lòd jwè yo",
   "rewardShop_statistics": "Estatistik jwèt la",

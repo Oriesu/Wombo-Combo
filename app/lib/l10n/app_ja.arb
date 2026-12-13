@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "チームのあらゆる課題を発見してください。",
   "achievementDescription_terrible_decisions_expert": "あらゆる恐ろしい決断を発見してください。",
   "achievementDescription_truth_seeker": "あらゆる真実を発見してください。",
-  "achievementDescription_wombo_combo_bottoms_up": "あらゆる飲酒のプロンプトを発見してください。",
   "achievementDescription_wombo_combo_champion": "Wombo Combo ゲームを終了します。",
   "achievementDescription_wombo_combo_geek": "オタク的な質問をすべて見つけてください。",
-  "achievementDescription_wombo_combo_rulebook": "あらゆるルールを発見してください。",
   "achievementEasterEgg": "隠されたイースターエッグ",
   "achievementsCount": "実績 {completed}/{total} 件を解除",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "チームチャレンジチャンピオン",
   "achievementTitle_terrible_decisions_expert": "ひどい決断の専門家",
   "achievementTitle_truth_seeker": "真実か挑戦か: 真実の探求者",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ボトムアップ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo チャンピオン",
   "achievementTitle_wombo_combo_geek": "Wombo Combo オタク",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ルールブック",
   "add": "追加",
   "addNamesHint": "名前を追加",
   "addNamesUnlockModes": "プレイヤーを追加して、さらに多くのモード、チャレンジ、質問をアンロックしよう",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "青チーム",
-  "boardModeNormal": "通常",
-  "boardModeWithAlcohol": "飲酒あり",
   "bugReportAdditionalInfoHint": "何が起きましたか？どうなることを期待していましたか？",
   "bugReportAdditionalInfoLabel": "追加情報",
   "bugReportCategoryFunctionality": "動作",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "ルール",
   "changesSavedAutomatically": "変更は自動保存されます",
-  "cheers": "乾杯 🍻",
   "choose": "選択：",
   "christmasGoodTeam": "いい子たち",
   "christmasNaughtyTeam": "悪い子たち",
-  "communistRoundContent": "共産主義ラウンド ☭、1人が飲むことになったら、全員が飲む",
-  "communistRoundTitle": "共産主義ラウンド！",
   "congratulations": "おめでとう！",
   "continueButton": "続ける",
   "currentPlayers": "現在のプレイヤー（{count}）",
@@ -211,35 +201,12 @@
   },
   "discards": "捨て札",
   "drawCard": "カードを引く",
-  "drinkActionTitle": "飲もう！",
-  "drinkForEachMissing": "言えなかった数だけ飲む",
-  "drinkingRules": "飲酒ルール",
-  "drinksHidalgos": "{count, plural, =1{1杯飲む} other{{count}杯飲む}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1口飲む} other{{count}口飲む}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "ドリンク！",
   "duplicateName": "この名前はすでに存在します",
   "empty": "空",
   "enterName": "名前を入力してください",
-  "everyoneDrinks": "全員飲む！",
-  "everyoneFinishesDrink": "全員グラスを飲み干す！",
   "everyoneWins": "全員勝ち！",
   "firstPlayer": "最初のプレイヤー",
   "fortuneWheel": "幸運のルーレット",
-  "frikiQuestionPenalty": "思いつかないか、既出を言った人は飲み干す",
   "game321Drink": "3、2、1…！",
   "gameBoardNotConfigured": "エラー: ボードが設定されていません",
   "gameDrinkRoulette": "ルーレット",
@@ -250,14 +217,6 @@
   "gameTruthDare": "真実か挑戦か",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "一度もしたことない",
-  "hidalgoCount": "{count, plural, =1{1杯} other{{count}杯}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "ウィジェットを有効にするには、アプリを一度開いてください",
   "horseRaceProgressA11y": "{suit}：全{total}段階中、{position}段階目",
   "impostorTextAllImpostorsFound": "すべてのインポスターを見つけました！",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "投票結果",
   "impostorTextVotingTie": "同票：誰も追放されません。",
   "lastPlayer": "最後のプレイヤー",
-  "losingTeamDrinks": "負けたチームが飲む",
   "managePlayers": "プレイヤー管理",
   "managePlayersButton": "プレイヤーを管理",
   "manageTeam": "チームを管理",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "全員回答し、少数派が飲む",
   "preferenceTitle": "どっちを選ぶ？",
   "previous": "前へ",
   "privacyOptionsTooltip": "プライバシーオプション",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "第2ダース",
   "rouletteThirdDozen": "第3ダース",
   "secondsRemaining": "秒残り",
-  "selectedPlayerDrinks": "選ばれたプレイヤーが飲む",
-  "sipCount": "{count, plural, =1{1口} other{{count}口}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "タイマーをスキップ",
   "spinRoulette": "ルーレットを回す",
   "startRace": "レース開始",
@@ -458,7 +406,6 @@
   "tapToSkip": "タップしてスキップ",
   "teams": "チーム",
   "thanksForPlaying": "Wombo Comboを遊んでくれてありがとう！",
-  "thoseWhoDidDrink": "やったことがある人も、されたことがある人も飲む！🍻",
   "timeUp": "時間切れ！",
   "truthTitle": "真実",
   "truthUpper": "真実",
@@ -583,22 +530,6 @@
   "wait": "待って…",
   "webLoadGamesFailed": "ゲームをロードできませんでした。接続を確認してください。",
   "whatDoYouPreferUpper": "どっちを選ぶ？",
-  "winsHidalgosToDistribute": "{count, plural, =1{配る1杯を獲得} other{配る{count}杯を獲得}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{配る1口を獲得} other{配る{count}口を獲得}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "一度もしたことない",
   "rewardShop_reorderPlayers": "プレイヤーの順番を変更",
   "rewardShop_statistics": "ゲーム統計",

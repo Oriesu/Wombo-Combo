@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Odkryj każde wyzwanie zespołowe.",
   "achievementDescription_terrible_decisions_expert": "Odkryj każdą okropną decyzję.",
   "achievementDescription_truth_seeker": "Odkryj każdą prawdę.",
-  "achievementDescription_wombo_combo_bottoms_up": "Odkryj wszystkie podpowiedzi związane z piciem.",
   "achievementDescription_wombo_combo_champion": "Ukończ grę Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Odkryj każde pytanie maniaka.",
-  "achievementDescription_wombo_combo_rulebook": "Odkryj każdą zasadę.",
   "achievementEasterEgg": "Ukryte jajko wielkanocne",
   "achievementsCount": "Odblokowano {completed} z {total}",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Mistrz wyzwań zespołowych",
   "achievementTitle_terrible_decisions_expert": "Ekspert od strasznych decyzji",
   "achievementTitle_truth_seeker": "Prawda czy wyzwanie: poszukiwacz prawdy",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Od dołu do góry",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Mistrz",
   "achievementTitle_wombo_combo_geek": "Znawca Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regulamin",
   "add": "Dodaj",
   "addNamesHint": "Dodaj imiona",
   "addNamesUnlockModes": "Dodaj graczy, aby odblokować więcej trybów, wyzwań i pytań",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Niebieska drużyna",
-  "boardModeNormal": "Normalny",
-  "boardModeWithAlcohol": "Z alkoholem",
   "bugReportAdditionalInfoHint": "Co się stało? Czego oczekiwałeś?",
   "bugReportAdditionalInfoLabel": "Dodatkowe informacje",
   "bugReportCategoryFunctionality": "Działanie",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Zasada",
   "changesSavedAutomatically": "Zmiany są zapisywane automatycznie",
-  "cheers": "Na zdrowie 🍻",
   "choose": "Wybierz:",
   "christmasGoodTeam": "Grzeczne dzieci",
   "christmasNaughtyTeam": "Niegrzeczne dzieci",
-  "communistRoundContent": "RUNDA KOMUNISTYCZNA ☭, jeśli jeden gracz musi pić, piją wszyscy",
-  "communistRoundTitle": "RUNDA KOMUNISTYCZNA!",
   "congratulations": "Gratulacje!",
   "continueButton": "Kontynuuj",
   "currentPlayers": "Aktualni gracze ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Odrzucone",
   "drawCard": "Dobierz kartę",
-  "drinkActionTitle": "Pijemy!",
-  "drinkForEachMissing": "Pij za każdą brakującą odpowiedź",
-  "drinkingRules": "Zasady picia alkoholu",
-  "drinksHidalgos": "{count, plural, =1{PIJE 1 SZKLANKĘ} few{PIJE {count} SZKLANKI} many{PIJE {count} SZKLANEK} other{PIJE {count} SZKLANKI}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{PIJE 1 ŁYK} few{PIJE {count} ŁYKI} many{PIJE {count} ŁYKÓW} other{PIJE {count} ŁYKU}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Napój!",
   "duplicateName": "To imię już istnieje",
   "empty": "Pusto",
   "enterName": "Wpisz imię",
-  "everyoneDrinks": "Wszyscy piją!",
-  "everyoneFinishesDrink": "Wszyscy dopijają swój napój!",
   "everyoneWins": "Wszyscy wygrywają!",
   "firstPlayer": "Pierwszy gracz",
   "fortuneWheel": "Koło fortuny",
-  "frikiQuestionPenalty": "Kto nie potrafi podać kolejnego albo się powtórzy, dopija swój napój",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Błąd: Karta nie została skonfigurowana",
   "gameDrinkRoulette": "Ruletka",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Prawda czy wyzwanie",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Nigdy przenigdy",
-  "hidalgoCount": "{count, plural, =1{1 szklanka} few{{count} szklanki} many{{count} szklanek} other{{count} szklanki}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Otwórz aplikację raz, aby aktywować widżet",
   "horseRaceProgressA11y": "{suit}: etap {position} z {total}",
   "impostorTextAllImpostorsFound": "Znaleziono wszystkich oszustów!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Wyniki głosowania",
   "impostorTextVotingTie": "Remis: nikt nie zostaje wyeliminowany.",
   "lastPlayer": "Ostatni gracz",
-  "losingTeamDrinks": "Przegrana drużyna pije",
   "managePlayers": "Zarządzanie graczami",
   "managePlayersButton": "Zarządzaj graczami",
   "manageTeam": "Zarządzaj drużyną",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Wszyscy odpowiadają, mniejszość pije",
   "preferenceTitle": "Co wolisz?",
   "previous": "Poprzedni",
   "privacyOptionsTooltip": "Opcje prywatności",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. tuzin",
   "rouletteThirdDozen": "3. tuzin",
   "secondsRemaining": "sekund pozostało",
-  "selectedPlayerDrinks": "Wybrany gracz pije",
-  "sipCount": "{count, plural, =1{1 łyk} few{{count} łyki} many{{count} łyków} other{{count} łyku}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Pomiń minutnik",
   "spinRoulette": "Zakręć ruletką",
   "startRace": "Rozpocznij wyścig",
@@ -458,7 +406,6 @@
   "tapToSkip": "Dotknij, aby pominąć",
   "teams": "Drużyny",
   "thanksForPlaying": "Dzięki za grę w Wombo Combo!",
-  "thoseWhoDidDrink": "Kto to zrobił lub komu to zrobiono, pije! 🍻",
   "timeUp": "Czas minął!",
   "truthTitle": "Prawda",
   "truthUpper": "PRAWDA",
@@ -583,22 +530,6 @@
   "wait": "Czekaj...",
   "webLoadGamesFailed": "Nie udało się załadować gier. Sprawdź swoje połączenie.",
   "whatDoYouPreferUpper": "CO WOLISZ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{WYGRYWA 1 SZKLANKĘ DO ROZDANIA} few{WYGRYWA {count} SZKLANKI DO ROZDANIA} many{WYGRYWA {count} SZKLANEK DO ROZDANIA} other{WYGRYWA {count} SZKLANKI DO ROZDANIA}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{WYGRYWA 1 ŁYK DO ROZDANIA} few{WYGRYWA {count} ŁYKI DO ROZDANIA} many{WYGRYWA {count} ŁYKÓW DO ROZDANIA} other{WYGRYWA {count} ŁYKU DO ROZDANIA}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "NIGDY PRZENIGDY",
   "rewardShop_reorderPlayers": "Zmień kolejność graczy",
   "rewardShop_statistics": "Statystyki gry",

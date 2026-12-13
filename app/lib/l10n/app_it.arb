@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Scopri ogni sfida di squadra.",
   "achievementDescription_terrible_decisions_expert": "Scopri ogni decisione terribile.",
   "achievementDescription_truth_seeker": "Scopri ogni verità.",
-  "achievementDescription_wombo_combo_bottoms_up": "Scopri ogni suggerimento per bere.",
   "achievementDescription_wombo_combo_champion": "Completa una partita Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Scopri ogni domanda geek.",
-  "achievementDescription_wombo_combo_rulebook": "Scopri ogni regola.",
   "achievementEasterEgg": "Uovo di Pasqua nascosto",
   "achievementsCount": "{completed} obiettivi sbloccati su {total}",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Campione della sfida a squadre",
   "achievementTitle_terrible_decisions_expert": "Esperto di decisioni terribili",
   "achievementTitle_truth_seeker": "Obbligo o verità: Cercatore della verità",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Dal basso verso l'alto",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Campione",
   "achievementTitle_wombo_combo_geek": "Appassionato di Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Regolamento di Wombo Combo",
   "add": "Aggiungi",
   "addNamesHint": "Aggiungi nomi",
   "addNamesUnlockModes": "Aggiungi giocatori per sbloccare altre modalità, sfide e domande",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Squadra Blu",
-  "boardModeNormal": "Normale",
-  "boardModeWithAlcohol": "Con alcol",
   "bugReportAdditionalInfoHint": "Cosa è successo? Cosa ti aspettavi che succedesse?",
   "bugReportAdditionalInfoLabel": "Informazioni aggiuntive",
   "bugReportCategoryFunctionality": "Funzionamento",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regola",
   "changesSavedAutomatically": "Le modifiche vengono salvate automaticamente",
-  "cheers": "Salute 🍻",
   "choose": "Scegli:",
   "christmasGoodTeam": "Bambini buoni",
   "christmasNaughtyTeam": "Bambini cattivi",
-  "communistRoundContent": "GIRO COMUNISTA ☭, se un giocatore deve bere, bevono tutti",
-  "communistRoundTitle": "GIRO COMUNISTA!",
   "congratulations": "Congratulazioni!",
   "continueButton": "Continua",
   "currentPlayers": "Giocatori Attuali ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Scarti",
   "drawCard": "Pesca Carta",
-  "drinkActionTitle": "Si beve!",
-  "drinkForEachMissing": "Bevi per ogni risposta mancante",
-  "drinkingRules": "Regole per bere",
-  "drinksHidalgos": "{count, plural, =1{BEVI 1 BICCHIERE} other{BEVI {count} BICCHIERI}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{BEVI 1 SORSO} other{BEVI {count} SORSI}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Bevanda!",
   "duplicateName": "Questo nome esiste già",
   "empty": "Vuoto",
   "enterName": "Inserisci un nome",
-  "everyoneDrinks": "Bevono tutti!",
-  "everyoneFinishesDrink": "Tutti finiscono il proprio bicchiere!",
   "everyoneWins": "Vincono tutti!",
   "firstPlayer": "Primo Giocatore",
   "fortuneWheel": "Ruota della fortuna",
-  "frikiQuestionPenalty": "Chi non ne sa più o ripete una risposta finisce il bicchiere",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Errore: scheda non configurata",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Obbligo o Verità",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Non ho mai",
-  "hidalgoCount": "{count, plural, =1{1 bicchiere} other{{count} bicchieri}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Apri l'app una volta per attivare il widget",
   "horseRaceProgressA11y": "{suit}: tappa {position} di {total}",
   "impostorTextAllImpostorsFound": "Tutti gli impostori sono stati scoperti!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Risultati della votazione",
   "impostorTextVotingTie": "Pareggio: nessuno viene eliminato.",
   "lastPlayer": "Ultimo Giocatore",
-  "losingTeamDrinks": "La squadra perdente beve",
   "managePlayers": "Gestione Giocatori",
   "managePlayersButton": "Gestisci Giocatori",
   "manageTeam": "Gestisci squadra",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Tutti rispondono, la minoranza beve",
   "preferenceTitle": "Cosa preferisci?",
   "previous": "Precedente",
   "privacyOptionsTooltip": "Opzioni sulla privacy",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2ª dozzina",
   "rouletteThirdDozen": "3ª dozzina",
   "secondsRemaining": "secondi rimanenti",
-  "selectedPlayerDrinks": "Il giocatore scelto beve",
-  "sipCount": "{count, plural, =1{1 sorso} other{{count} sorsi}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Salta il conto alla rovescia",
   "spinRoulette": "Gira Roulette",
   "startRace": "Inizia corsa",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tocca per saltare",
   "teams": "Squadre",
   "thanksForPlaying": "Grazie per aver giocato a Wombo Combo!",
-  "thoseWhoDidDrink": "Chi l'ha fatto o l'ha subìto beve! 🍻",
   "timeUp": "Tempo scaduto!",
   "truthTitle": "Verità",
   "truthUpper": "VERITÀ",
@@ -583,22 +530,6 @@
   "wait": "Aspetta...",
   "webLoadGamesFailed": "Impossibile caricare i giochi. Controlla la tua connessione.",
   "whatDoYouPreferUpper": "COSA PREFERISCI?",
-  "winsHidalgosToDistribute": "{count, plural, =1{VINCE 1 BICCHIERE DA DISTRIBUIRE} other{VINCE {count} BICCHIERI DA DISTRIBUIRE}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{VINCE 1 SORSO DA DISTRIBUIRE} other{VINCE {count} SORSI DA DISTRIBUIRE}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "NON HO MAI",
   "rewardShop_reorderPlayers": "Cambiare l'ordine",
   "rewardShop_statistics": "Statistiche di gioco",

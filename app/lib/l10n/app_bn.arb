@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "প্রতিটি দলের চ্যালেঞ্জ আবিষ্কার করুন.",
   "achievementDescription_terrible_decisions_expert": "প্রতিটি ভয়ানক সিদ্ধান্ত আবিষ্কার করুন.",
   "achievementDescription_truth_seeker": "প্রতিটি সত্য আবিষ্কার করুন।",
-  "achievementDescription_wombo_combo_bottoms_up": "প্রতিটি পানীয় প্রম্পট আবিষ্কার করুন.",
   "achievementDescription_wombo_combo_champion": "একটি Wombo Combo গেমটি শেষ করুন।",
   "achievementDescription_wombo_combo_geek": "প্রতিটি গীক প্রশ্ন আবিষ্কার করুন.",
-  "achievementDescription_wombo_combo_rulebook": "প্রতিটি নিয়ম আবিষ্কার করুন।",
   "achievementEasterEgg": "লুকানো ইস্টার ডিম",
   "achievementsCount": "{total} এর {completed} আনলক করা হয়েছে",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "টিম চ্যালেঞ্জ চ্যাম্পিয়ন",
   "achievementTitle_terrible_decisions_expert": "ভয়ানক সিদ্ধান্ত বিশেষজ্ঞ",
   "achievementTitle_truth_seeker": "সত্য বা সাহস: সত্য সন্ধানকারী",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: বটমস আপ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo চ্যাম্পিয়ন",
   "achievementTitle_wombo_combo_geek": "Wombo Combo গিক",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo রুলবুক",
   "add": "যোগ করুন",
   "addNamesHint": "নাম যোগ করুন",
   "addNamesUnlockModes": "আরও গেম মোড, চ্যালেঞ্জ ও প্রশ্ন আনলক করতে খেলোয়াড় যোগ করুন",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "নীল দল",
-  "boardModeNormal": "সাধারণ",
-  "boardModeWithAlcohol": "অ্যালকোহলসহ",
   "bugReportAdditionalInfoHint": "কি ঘটেছে? আপনি কী ঘটবে বলে আশা করেছিলেন?",
   "bugReportAdditionalInfoLabel": "অতিরিক্ত তথ্য",
   "bugReportCategoryFunctionality": "কার্যকারিতা",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "নিয়ম",
   "changesSavedAutomatically": "পরিবর্তন স্বয়ংক্রিয়ভাবে সংরক্ষিত হয়",
-  "cheers": "চিয়ার্স 🍻",
   "choose": "বেছে নাও:",
   "christmasGoodTeam": "ভালো বাচ্চারা",
   "christmasNaughtyTeam": "দুষ্টু বাচ্চারা",
-  "communistRoundContent": "কমিউনিস্ট রাউন্ড ☭, একজন খেলোয়াড়কে পান করতে হলে সবাই পান করবে",
-  "communistRoundTitle": "কমিউনিস্ট রাউন্ড!",
   "congratulations": "অভিনন্দন!",
   "continueButton": "চালিয়ে যান",
   "currentPlayers": "বর্তমান খেলোয়াড় ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "ফেলে দেওয়া কার্ড",
   "drawCard": "কার্ড তুলুন",
-  "drinkActionTitle": "পান করো!",
-  "drinkForEachMissing": "প্রতি না-বলা উত্তরের জন্য পান করো",
-  "drinkingRules": "মদ্যপানের নিয়ম",
-  "drinksHidalgos": "{count, plural, =1{১ গ্লাস পান করে} other{{count} গ্লাস পান করে}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{১ চুমুক পান করে} other{{count} চুমুক পান করে}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "পানীয়!",
   "duplicateName": "এই নামটি ইতিমধ্যেই আছে",
   "empty": "খালি",
   "enterName": "একটি নাম লিখুন",
-  "everyoneDrinks": "সবাই পান করবে!",
-  "everyoneFinishesDrink": "সবাই নিজের পানীয় শেষ করবে!",
   "everyoneWins": "সবাই জেতে!",
   "firstPlayer": "প্রথম খেলোয়াড়",
   "fortuneWheel": "ভাগ্যের চাকা",
-  "frikiQuestionPenalty": "যে আটকে যাবে বা রিপিট করবে, সে নিজের পানীয়টা শেষ করবে",
   "game321Drink": "৩, ২, ১...!",
   "gameBoardNotConfigured": "ত্রুটি: বোর্ড কনফিগার করা হয়নি",
   "gameDrinkRoulette": "রুলেট",
@@ -250,14 +217,6 @@
   "gameTruthDare": "সত্যি না সাহস",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "আমি কখনও করিনি",
-  "hidalgoCount": "{count, plural, =1{১ গ্লাস} other{{count} গ্লাস}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "উইজেটটি সক্রিয় করতে অ্যাপটি একবার খুলুন",
   "horseRaceProgressA11y": "{suit}: ধাপ {position}, মোট {total}",
   "impostorTextAllImpostorsFound": "সব প্রতারক পাওয়া গেল!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ভোটের ফলাফল",
   "impostorTextVotingTie": "টাই: কাউকে বাদ দেওয়া হয় না।",
   "lastPlayer": "শেষ খেলোয়াড়",
-  "losingTeamDrinks": "হেরে যাওয়া দলটি পান করে",
   "managePlayers": "খেলোয়াড় পরিচালনা",
   "managePlayersButton": "খেলোয়াড় পরিচালনা করুন",
   "manageTeam": "দল পরিচালনা করুন",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "সবাই উত্তর দেয়, সংখ্যালঘুরা পান করে",
   "preferenceTitle": "তুমি কোনটা পছন্দ করবে?",
   "previous": "আগের",
   "privacyOptionsTooltip": "গোপনীয়তার বিকল্প",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "২য় ডজন",
   "rouletteThirdDozen": "৩য় ডজন",
   "secondsRemaining": "সেকেন্ড বাকি",
-  "selectedPlayerDrinks": "নির্বাচিত খেলোয়াড় পান করবে",
-  "sipCount": "{count, plural, =1{১ চুমুক} other{{count} চুমুক}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "টাইমার এড়িয়ে যান",
   "spinRoulette": "রুলেট ঘোরান",
   "startRace": "দৌড় শুরু করুন",
@@ -458,7 +406,6 @@
   "tapToSkip": "এড়িয়ে যেতে ট্যাপ করুন",
   "teams": "দল",
   "thanksForPlaying": "Wombo Combo খেলার জন্য ধন্যবাদ!",
-  "thoseWhoDidDrink": "যারা এটি করেছে বা যাদের সঙ্গে এটি করা হয়েছে তারা পান করবে! 🍻",
   "timeUp": "সময় শেষ!",
   "truthTitle": "সত্য",
   "truthUpper": "সত্য",
@@ -583,22 +530,6 @@
   "wait": "অপেক্ষা করো...",
   "webLoadGamesFailed": "গেম লোড করা যায়নি। আপনার সংযোগ পরীক্ষা করুন.",
   "whatDoYouPreferUpper": "তুমি কোনটা পছন্দ করবে?",
-  "winsHidalgosToDistribute": "{count, plural, =1{বণ্টনের জন্য ১ গ্লাস জেতে} other{বণ্টনের জন্য {count} গ্লাস জেতে}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{বণ্টনের জন্য ১ চুমুক জেতে} other{বণ্টনের জন্য {count} চুমুক জেতে}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "আমি কখনও করিনি",
   "rewardShop_reorderPlayers": "খেলোয়াড়দের ক্রম বদলান",
   "rewardShop_statistics": "খেলার পরিসংখ্যান",

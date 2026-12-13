@@ -1,0 +1,72 @@
+{
+  "@@locale": "mn",
+  "achievementDescription_wombo_combo_bottoms_up": "Архи уух бүх цагийг олж мэдээрэй.",
+  "achievementDescription_wombo_combo_rulebook": "Дүрэм бүрийг олж мэд.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Доод дээшээ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Дүрмийн дэвтэр",
+  "boardModeNormal": "Энгийн",
+  "boardModeWithAlcohol": "Согтууруулах ундаатай",
+  "cellRuleTitle": "Дүрэм",
+  "cheers": "Тулгая 🍻",
+  "communistRoundContent": "КОММУНИСТ ҮЕ ☭: нэг тоглогч уух ёстой бол бүгд ууна",
+  "communistRoundTitle": "КОММУНИСТ ҮЕ!",
+  "drinkActionTitle": "Ууж дуусга!",
+  "drinkForEachMissing": "Хэлж чадаагүй зүйл бүрийн төлөө уу",
+  "drinkingRules": "Архи уух дүрэм",
+  "drinksHidalgos": "{count, plural, =1{1 ХУНДАГА УУ} other{{count} ХУНДАГА УУ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 БАЛГА УУ} other{{count} БАЛГА УУ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Уу!",
+  "everyoneDrinks": "Бүгд ууна!",
+  "everyoneFinishesDrink": "Бүгд ундаагаа дуустал ууна!",
+  "frikiQuestionPenalty": "Мэдэхгүй эсвэл давтсан хүн ундаагаа дуусгана",
+  "hidalgoCount": "{count, plural, =1{1 хундага} other{{count} хундага}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Хожигдсон баг ууна",
+  "preferenceExplanation": "Бүгд хариулна, цөөнх нь ууна",
+  "selectedPlayerDrinks": "Сонгогдсон тоглогч ууна",
+  "sipCount": "{count, plural, =1{1 балга} other{{count} балга}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Үүнийг хийсэн эсвэл өөрт нь ийм зүйл тохиолдсон хүмүүс ууна! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ТАРААХ 1 ХУНДАГА ХОЖЛОО} other{ТАРААХ {count} ХУНДАГА ХОЖЛОО}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ТАРААХ 1 БАЛГА ХОЖЛОО} other{ТАРААХ {count} БАЛГА ХОЖЛОО}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

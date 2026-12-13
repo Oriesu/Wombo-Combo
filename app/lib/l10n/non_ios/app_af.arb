@@ -1,0 +1,72 @@
+{
+  "@@locale": "af",
+  "achievementDescription_wombo_combo_bottoms_up": "Ontdek elke drankopdrag.",
+  "achievementDescription_wombo_combo_rulebook": "Ontdek elke reël.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Onderstebo",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Reëlboek",
+  "boardModeNormal": "Normaal",
+  "boardModeWithAlcohol": "Met alkohol",
+  "cellRuleTitle": "Reël",
+  "cheers": "Gesondheid 🍻",
+  "communistRoundContent": "KOMMUNISTIESE RONDE ☭: as een speler moet drink, drink almal",
+  "communistRoundTitle": "KOMMUNISTIESE RONDE!",
+  "drinkActionTitle": "Drink op!",
+  "drinkForEachMissing": "Drink vir elkeen wat jy mis",
+  "drinkingRules": "Drinkreëls",
+  "drinksHidalgos": "{count, plural, =1{DRINK 1 GLAS} other{DRINK {count} GLASE}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{DRINK 1 SLUK} other{DRINK {count} SLUKKE}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Drink nou!",
+  "everyoneDrinks": "Almal drink!",
+  "everyoneFinishesDrink": "Almal maak hul drankie klaar!",
+  "frikiQuestionPenalty": "Wie niks meer kan uitdink of iets herhaal nie, maak hul glas leeg",
+  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} glase}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Die verloorspan drink",
+  "preferenceExplanation": "Almal antwoord; die minderheid drink",
+  "selectedPlayerDrinks": "Die gekose speler drink",
+  "sipCount": "{count, plural, =1{1 sluk} other{{count} slukke}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Dié wat dit gedoen het of aan wie dit gedoen is, drink! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{WEN 1 GLAS OM UIT TE DEEL} other{WEN {count} GLASE OM UIT TE DEEL}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WEN 1 SLUK OM UIT TE DEEL} other{WEN {count} SLUKKE OM UIT TE DEEL}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

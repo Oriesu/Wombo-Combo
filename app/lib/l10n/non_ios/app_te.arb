@@ -1,0 +1,72 @@
+{
+  "@@locale": "te",
+  "achievementDescription_wombo_combo_bottoms_up": "ప్రతి మద్యపాన ప్రాంప్ట్‌ను కనుగొనండి.",
+  "achievementDescription_wombo_combo_rulebook": "ప్రతి నియమాన్ని కనుగొనండి.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: బాటమ్స్ అప్",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo రూల్ బుక్",
+  "boardModeNormal": "సాధారణం",
+  "boardModeWithAlcohol": "మద్యంతో",
+  "cellRuleTitle": "నియమం",
+  "cheers": "చీర్స్ 🍻",
+  "communistRoundContent": "కమ్యూనిస్ట్ రౌండ్ ☭: ఒక ఆటగాడు తాగాల్సి వస్తే అందరూ తాగాలి",
+  "communistRoundTitle": "కమ్యూనిస్ట్ రౌండ్!",
+  "drinkActionTitle": "పూర్తిగా తాగు!",
+  "drinkForEachMissing": "మిస్ అయిన ప్రతి దానికి తాగండి",
+  "drinkingRules": "మద్యం తాగే నియమాలు",
+  "drinksHidalgos": "{count, plural, =1{1 గ్లాసు తాగు} other{{count} గ్లాసులు తాగు}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 గుటక తాగు} other{{count} గుటకలు తాగు}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "తాగు!",
+  "everyoneDrinks": "అందరూ తాగాలి!",
+  "everyoneFinishesDrink": "అందరూ తమ పానీయం పూర్తి చేయాలి!",
+  "frikiQuestionPenalty": "కొత్తది చెప్పలేకపోయినా లేదా మళ్లీ చెప్పినా, తమ గ్లాస్ మొత్తం తాగాలి",
+  "hidalgoCount": "{count, plural, =1{1 గ్లాసు} other{{count} గ్లాసులు}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ఓడిన జట్టు తాగుతుంది",
+  "preferenceExplanation": "అందరూ సమాధానం చెబుతారు; తక్కువ మంది తాగుతారు",
+  "selectedPlayerDrinks": "ఎంచుకున్న ఆటగాడు తాగాలి",
+  "sipCount": "{count, plural, =1{1 గుటక} other{{count} గుటకలు}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "అది చేసినవారు లేదా తమకు అది జరిగినవారు తాగాలి! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{పంచడానికి 1 గ్లాసు గెలుచుకో} other{పంచడానికి {count} గ్లాసులు గెలుచుకో}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{పంచడానికి 1 గుటక గెలుచుకో} other{పంచడానికి {count} గుటకలు గెలుచుకో}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

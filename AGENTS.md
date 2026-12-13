@@ -32,7 +32,7 @@ Edit and stage canonical resources directly under `app/assets/`. The `wombo_comb
 
 ## UI localization
 
-Keep exactly one canonical `app_<locale>.arb` per translated language or intentionally supported regional/script variant in `app/lib/l10n/`. Put all UI labels in those catalogs, never in separate menu-specific ARBs or manually maintained Dart translation tables. Preserve existing regional fallbacks, placeholders and metadata. Generate derived Dart files with the existing UI localization generator.
+Keep exactly one canonical `app_<locale>.arb` per translated language or intentionally supported regional/script variant in `app/lib/l10n/`. Put shared UI labels in those catalogs and platform-exclusive drinking labels in the matching supplement under `app/lib/l10n/non_ios/`. Do not create other menu-specific ARBs or manually maintained Dart translation tables. Preserve existing regional fallbacks, placeholders and metadata. Generate derived Dart files with the existing UI localization generator.
 
 ## Documentation maintenance
 

@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Tutustu kaikkiin joukkueen haasteisiin.",
   "achievementDescription_terrible_decisions_expert": "Löydä jokainen kauhea päätös.",
   "achievementDescription_truth_seeker": "Löydä jokainen totuus.",
-  "achievementDescription_wombo_combo_bottoms_up": "Tutustu kaikkiin juomiskehotuksiin.",
   "achievementDescription_wombo_combo_champion": "Viimeistele Wombo Combo-peli.",
   "achievementDescription_wombo_combo_geek": "Tutustu kaikkiin nörttikysymyksiin.",
-  "achievementDescription_wombo_combo_rulebook": "Tutustu jokaiseen sääntöön.",
   "achievementEasterEgg": "Piilotettu pääsiäismuna",
   "achievementsCount": "{completed}/{total} lukitsematon",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Joukkuehaasteiden mestari",
   "achievementTitle_terrible_decisions_expert": "Kauheiden päätösten asiantuntija",
   "achievementTitle_truth_seeker": "Totuus vai tehtävä: totuuden etsijä",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Alhaalta ylöspäin",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Mestari",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Nörtti",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Sääntökirja",
   "add": "Lisää",
   "addNamesHint": "Lisää nimiä",
   "addNamesUnlockModes": "Lisää pelaajia avataksesi lisää pelitiloja, haasteita ja kysymyksiä",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Sininen joukkue",
-  "boardModeNormal": "Normaali",
-  "boardModeWithAlcohol": "Alkoholilla",
   "bugReportAdditionalInfoHint": "Mitä tapahtui? Mitä odotit tapahtuvan?",
   "bugReportAdditionalInfoLabel": "Lisätiedot",
   "bugReportCategoryFunctionality": "Toiminta",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Sääntö",
   "changesSavedAutomatically": "Muutokset tallennetaan automaattisesti",
-  "cheers": "Kippis 🍻",
   "choose": "Valitse:",
   "christmasGoodTeam": "Kiltit lapset",
   "christmasNaughtyTeam": "Tuhmat lapset",
-  "communistRoundContent": "KOMMUNISTIKIERROS ☭, jos yhden pelaajan pitää juoda, kaikki juovat",
-  "communistRoundTitle": "KOMMUNISTIKIERROS!",
   "congratulations": "Onnittelut!",
   "continueButton": "Jatka",
   "currentPlayers": "Nykyiset pelaajat ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Poistopakka",
   "drawCard": "Nosta kortti",
-  "drinkActionTitle": "Juo!",
-  "drinkForEachMissing": "Juo jokaisesta puuttuvasta vastauksesta",
-  "drinkingRules": "Juomissäännöt",
-  "drinksHidalgos": "{count, plural, =1{JUO 1 LASIN} other{JUO {count} LASIA}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{JUO 1 KULAUKSEN} other{JUO {count} KULAUSTA}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Juoma!",
   "duplicateName": "Tämä nimi on jo käytössä",
   "empty": "Tyhjä",
   "enterName": "Syötä nimi",
-  "everyoneDrinks": "Kaikki juovat!",
-  "everyoneFinishesDrink": "Kaikki juovat juomansa loppuun!",
   "everyoneWins": "Kaikki voittavat!",
   "firstPlayer": "Ensimmäinen pelaaja",
   "fortuneWheel": "Onnenpyörä",
-  "frikiQuestionPenalty": "Se, joka ei keksi uutta tai toistaa jo sanotun, tyhjentää lasinsa",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Virhe: Levyä ei ole määritetty",
   "gameDrinkRoulette": "Ruletti",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Totuus vai tehtävä",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "En ole koskaan",
-  "hidalgoCount": "{count, plural, =1{1 lasi} other{{count} lasia}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Avaa sovellus kerran aktivoidaksesi widgetin",
   "horseRaceProgressA11y": "{suit}: vaihe {position}, yhteensä {total}",
   "impostorTextAllImpostorsFound": "Kaikki huijarit löydettiin!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Äänestystulokset",
   "impostorTextVotingTie": "Tasapeli: ketään ei pudoteta.",
   "lastPlayer": "Viimeinen pelaaja",
-  "losingTeamDrinks": "Hävinnyt joukkue juo",
   "managePlayers": "Hallitse pelaajia",
   "managePlayersButton": "Hallitse pelaajia",
   "manageTeam": "Hallitse joukkuetta",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Kaikki vastaavat, vähemmistö juo",
   "preferenceTitle": "Kumman valitsisit?",
   "previous": "Edellinen",
   "privacyOptionsTooltip": "Tietosuojavaihtoehdot",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. tusina",
   "rouletteThirdDozen": "3. tusina",
   "secondsRemaining": "sekuntia jäljellä",
-  "selectedPlayerDrinks": "Valittu pelaaja juo",
-  "sipCount": "{count, plural, =1{1 kulaus} other{{count} kulausta}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Ohita ajastin",
   "spinRoulette": "Pyöräytä rulettia",
   "startRace": "Aloita kilpailu",
@@ -458,7 +406,6 @@
   "tapToSkip": "Napauta ohittaaksesi",
   "teams": "Joukkueet",
   "thanksForPlaying": "Kiitos, että pelasit Wombo Comboa!",
-  "thoseWhoDidDrink": "Ne, jotka ovat tehneet sen tai joille se on tehty, juovat! 🍻",
   "timeUp": "Aika loppui!",
   "truthTitle": "Totuus",
   "truthUpper": "TOTUUS",
@@ -583,22 +530,6 @@
   "wait": "Odota...",
   "webLoadGamesFailed": "Pelejä ei voitu ladata. Tarkista yhteys.",
   "whatDoYouPreferUpper": "KUMMAN VALITSISIT?",
-  "winsHidalgosToDistribute": "{count, plural, =1{VOITTAA 1 LASIN JAETTAVAKSI} other{VOITTAA {count} LASIA JAETTAVAKSI}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{VOITTAA 1 KULAUKSEN JAETTAVAKSI} other{VOITTAA {count} KULAUSTA JAETTAVAKSI}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "EN OLE KOSKAAN",
   "rewardShop_reorderPlayers": "Muuta pelaajien järjestystä",
   "rewardShop_statistics": "Pelitilastot",

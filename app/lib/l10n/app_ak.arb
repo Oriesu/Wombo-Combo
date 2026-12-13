@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Hu kuw biara asɛnnennen.",
   "achievementDescription_terrible_decisions_expert": "Hu gyinaesi biara a ɛyɛ hu.",
   "achievementDescription_truth_seeker": "Hu nokware biara.",
-  "achievementDescription_wombo_combo_bottoms_up": "Hu biribiara a ɛkanyan obi ma ɔnom nsa.",
   "achievementDescription_wombo_combo_champion": "Wie Wombo Combo agodie bi.",
   "achievementDescription_wombo_combo_geek": "Hu geek asɛmmisa biara.",
-  "achievementDescription_wombo_combo_rulebook": "Hu mmara biara.",
   "achievementEasterEgg": "Easter kosua a wɔde asie",
   "achievementsCount": "{completed} a ɛwɔ {total} a wɔabue",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Kuw nsɛnnennen mu nkonimdifo",
   "achievementTitle_terrible_decisions_expert": "Gyinaesi a Ɛyɛ Hu Ho Ɔbenfo",
   "achievementTitle_truth_seeker": "Nokware Anaasɛ Akokoduru: Nokware Hwehwɛfo",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Nsɛm a ɛwɔ ase hɔ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Ɔkannifoɔ",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Geek na ɔkyerɛwee",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Mmara Nhoma",
   "add": "Fa ka ho",
   "addNamesHint": "Fa din ka ho",
   "addNamesUnlockModes": "Fa agofomma ho na bue agodie akwan, nsɛnnennen ne nsɛmmisa foforo",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Kuw bruu",
-  "boardModeNormal": "Nea ɛtaa ba",
-  "boardModeWithAlcohol": "Ne nsa",
   "bugReportAdditionalInfoHint": "Dɛn na esii? Dɛn na wohwɛɛ kwan sɛ ɛbɛsi?",
   "bugReportAdditionalInfoLabel": "Nsɛm foforo",
   "bugReportCategoryFunctionality": "Sɛnea ɛyɛ adwuma",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Mmara",
   "changesSavedAutomatically": "Nsakrae no sie ne ho ankasa",
-  "cheers": "Yɛma mo aha 🍻",
   "choose": "Paw:",
   "christmasGoodTeam": "Mmofra pa",
   "christmasNaughtyTeam": "Mmofra asoɔden",
-  "communistRoundContent": "KOMUNIST ROUND ☭: sɛ agofoni baako nom a, obiara nom",
-  "communistRoundTitle": "KOMUNIST ROUND!",
   "congratulations": "Yɛma wo akwaaba!",
   "continueButton": "Toa so",
   "currentPlayers": "Agofomma a wɔwɔ hɔ ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Nkrataa a wɔato agu",
   "drawCard": "Yi krataa",
-  "drinkActionTitle": "Nom wie!",
-  "drinkForEachMissing": "Nom biara a woantumi anka ho",
-  "drinkingRules": "Nsa nom ho mmara",
-  "drinksHidalgos": "{count, plural, =1{NOM KURUWA 1} other{NOM KURUWA {count}}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{NOM KETEWA 1} other{NOM KETEWA {count}}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Nom!",
   "duplicateName": "Saa din yi wɔ hɔ dedaw",
   "empty": "Hwee nni mu",
   "enterName": "Yɛsrɛ wo, kyerɛw din bi",
-  "everyoneDrinks": "Obiara nom!",
-  "everyoneFinishesDrink": "Obiara wie ne nsa!",
   "everyoneWins": "Obiara di nkonim!",
   "firstPlayer": "Agofoni a odi kan",
   "fortuneWheel": "Nhyira roulette",
-  "frikiQuestionPenalty": "Obi a onnya bi nka anaa ɔsan ka nea wɔaka dedaw no nnom ne kuruwa no nyinaa",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Mfomso: Wɔanhyehyɛ Board no",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Nokware anaa akokoduru",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Mennyɛɛ da",
-  "hidalgoCount": "{count, plural, =1{kuruwa 1} other{kuruwa {count}}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Bue app no pɛn baako na widget no nyɛ adwuma",
   "horseRaceProgressA11y": "{suit}: ɔfa {position} wɔ {total} mu",
   "impostorTextAllImpostorsFound": "Wohuu atorofo nyinaa!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Nea efii abatow mu bae",
   "impostorTextVotingTie": "Tie: obiara nnyi mfi hɔ.",
   "lastPlayer": "Agofoni a ɔtwa to",
-  "losingTeamDrinks": "Kuw a edi nkogu no nom",
   "managePlayers": "Hwɛ agofomma so",
   "managePlayersButton": "Hwɛ agofomma so",
   "manageTeam": "Hwɛ kuw no so",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Obiara bua; kuw ketewa no nom",
   "preferenceTitle": "Deɛn na wopɛ?",
   "previous": "Nea atwam",
   "privacyOptionsTooltip": "Kokoam nsɛm a wobetumi apaw",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Dɔzen 2",
   "rouletteThirdDozen": "Dɔzen 3",
   "secondsRemaining": "sikani aka",
-  "selectedPlayerDrinks": "Agofoni a wɔapaw no nom",
-  "sipCount": "{count, plural, =1{nom ketewa 1} other{nom ketewa {count}}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Twa berekan no",
   "spinRoulette": "Dane roulette no",
   "startRace": "Fi mmirika no ase",
@@ -458,7 +406,6 @@
   "tapToSkip": "Mia na twa",
   "teams": "Akuw",
   "thanksForPlaying": "Yɛda wo ase sɛ wodii Wombo Combo!",
-  "thoseWhoDidDrink": "Wɔn a wɔayɛ no anaa wɔayɛ no wɔ wɔn so no nom! 🍻",
   "timeUp": "Bere no asa!",
   "truthTitle": "Nokware",
   "truthUpper": "NOKWARE",
@@ -583,22 +530,6 @@
   "wait": "Twɛn...",
   "webLoadGamesFailed": "Na entumi mfa agodie ahorow nhyɛ mu. Hwɛ wo nkitahodi no.",
   "whatDoYouPreferUpper": "DEƐN NA WOPƐ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{NYA KURUWA 1 MA WO MPAE MU} other{NYA KURUWA {count} MA WO MPAE MU}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{NYA NOM KETEWA 1 MA WO MPAE MU} other{NYA NOM KETEWA {count} MA WO MPAE MU}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "MENNYƐƐ DA",
   "rewardShop_reorderPlayers": "Sesã agofomma no nnidiso",
   "rewardShop_statistics": "Agoru no ho akontaabu",

@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "ஒவ்வொரு குழு சவாலையும் கண்டறியவும்.",
   "achievementDescription_terrible_decisions_expert": "ஒவ்வொரு பயங்கரமான முடிவையும் கண்டறியவும்.",
   "achievementDescription_truth_seeker": "ஒவ்வொரு உண்மையையும் கண்டறியவும்.",
-  "achievementDescription_wombo_combo_bottoms_up": "ஒவ்வொரு குடிப்பழக்கத்தையும் கண்டறியவும்.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo விளையாட்டை முடிக்கவும்.",
   "achievementDescription_wombo_combo_geek": "ஒவ்வொரு அழகற்ற கேள்வியையும் கண்டறியவும்.",
-  "achievementDescription_wombo_combo_rulebook": "ஒவ்வொரு விதியையும் கண்டறியவும்.",
   "achievementEasterEgg": "மறைக்கப்பட்ட ஈஸ்டர் முட்டை",
   "achievementsCount": "{completed} of {total} திறக்கப்பட்டது",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "டீம் சேலஞ்ச் சாம்பியன்",
   "achievementTitle_terrible_decisions_expert": "பயங்கரமான முடிவுகள் நிபுணர்",
   "achievementTitle_truth_seeker": "உண்மை அல்லது தைரியம்: உண்மை தேடுபவர்",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: பாட்டம்ஸ் அப்",
   "achievementTitle_wombo_combo_champion": "Wombo Combo சாம்பியன்",
   "achievementTitle_wombo_combo_geek": "Wombo Combo கீக்",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo விதிப்புத்தகம்",
   "add": "சேர்",
   "addNamesHint": "பெயர்களைச் சேர்",
   "addNamesUnlockModes": "மேலும் பல விளையாட்டு முறைகள், சவால்கள் மற்றும் கேள்விகளைத் திறக்க வீரர்களைச் சேர்க்கவும்",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "நீல அணி",
-  "boardModeNormal": "சாதாரணம்",
-  "boardModeWithAlcohol": "மதுவுடன்",
   "bugReportAdditionalInfoHint": "என்ன நடந்தது? என்ன நடக்கும் என்று எதிர்பார்த்தீர்கள்?",
   "bugReportAdditionalInfoLabel": "கூடுதல் தகவல்",
   "bugReportCategoryFunctionality": "செயல்பாடு",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "விதி",
   "changesSavedAutomatically": "மாற்றங்கள் தானாகச் சேமிக்கப்படும்",
-  "cheers": "சியர்ஸ் 🍻",
   "choose": "தேர்ந்தெடு:",
   "christmasGoodTeam": "நல்ல குழந்தைகள்",
   "christmasNaughtyTeam": "குறும்புக் குழந்தைகள்",
-  "communistRoundContent": "கம்யூனிஸ்ட் சுற்று ☭: ஒரு வீரர் குடிக்க வேண்டுமென்றால் அனைவரும் குடிக்க வேண்டும்",
-  "communistRoundTitle": "கம்யூனிஸ்ட் சுற்று!",
   "congratulations": "வாழ்த்துகள்!",
   "continueButton": "தொடர்",
   "currentPlayers": "தற்போதைய வீரர்கள் ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "தள்ளிய சீட்டுகள்",
   "drawCard": "சீட்டை எடு",
-  "drinkActionTitle": "முழுவதும் குடி!",
-  "drinkForEachMissing": "தவறிய ஒவ்வொன்றுக்கும் குடி",
-  "drinkingRules": "மது அருந்துவதற்கான விதிகள்",
-  "drinksHidalgos": "{count, plural, =1{1 கண்ணாடி குடி} other{{count} கண்ணாடிகள் குடி}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 மிடறு குடி} other{{count} மிடறுகள் குடி}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "குடி!",
   "duplicateName": "இந்தப் பெயர் ஏற்கனவே உள்ளது",
   "empty": "காலி",
   "enterName": "தயவுசெய்து ஒரு பெயரை உள்ளிடுங்கள்",
-  "everyoneDrinks": "அனைவரும் குடிக்கட்டும்!",
-  "everyoneFinishesDrink": "அனைவரும் தங்கள் பானத்தை முடிக்கட்டும்!",
   "everyoneWins": "அனைவரும் வெற்றி பெறுகிறார்கள்!",
   "firstPlayer": "முதல் வீரர்",
   "fortuneWheel": "அதிர்ஷ்டச் சக்கரம்",
-  "frikiQuestionPenalty": "புதிதாக ஒன்றை சொல்ல முடியாவிட்டாலும் அல்லது மீண்டும் சொன்னாலும், தங்கள் கோப்பையை முழுவதும் குடிக்க வேண்டும்",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "பிழை: பலகை உள்ளமைக்கப்படவில்லை",
   "gameDrinkRoulette": "ருலெட்",
@@ -250,14 +217,6 @@
   "gameTruthDare": "உண்மையா சவாலா",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "நான் ஒருபோதும்... செய்ததில்லை",
-  "hidalgoCount": "{count, plural, =1{1 கண்ணாடி} other{{count} கண்ணாடிகள்}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "விட்ஜெட்டைச் செயல்படுத்த செயலியை ஒருமுறைத் திறக்கவும்",
   "horseRaceProgressA11y": "{suit}: கட்டம் {position}, மொத்தம் {total}",
   "impostorTextAllImpostorsFound": "அனைத்து வஞ்சகர்களும் கண்டுபிடிக்கப்பட்டனர்!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "வாக்களிப்பு முடிவுகள்",
   "impostorTextVotingTie": "டை: யாரும் வெளியேற்றப்படவில்லை.",
   "lastPlayer": "கடைசி வீரர்",
-  "losingTeamDrinks": "தோற்ற அணி குடிக்கும்",
   "managePlayers": "வீரர்களை நிர்வகி",
   "managePlayersButton": "வீரர்களை நிர்வகி",
   "manageTeam": "அணியை நிர்வகி",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "அனைவரும் பதில் சொல்வார்கள்; குறைந்த எண்ணிக்கையினர் குடிப்பார்கள்",
   "preferenceTitle": "நீ எதைத் தேர்ந்தெடுப்பாய்?",
   "previous": "முந்தைய",
   "privacyOptionsTooltip": "தனியுரிமை விருப்பங்கள்",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2வது டஜன்",
   "rouletteThirdDozen": "3வது டஜன்",
   "secondsRemaining": "விநாடிகள் மீதம்",
-  "selectedPlayerDrinks": "தேர்ந்தெடுக்கப்பட்ட வீரர் குடிக்கட்டும்",
-  "sipCount": "{count, plural, =1{1 மிடறு} other{{count} மிடறுகள்}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "டைமரைத் தவிர்",
   "spinRoulette": "ருலெட்டைச் சுழற்று",
   "startRace": "பந்தயத்தைத் தொடங்கு",
@@ -458,7 +406,6 @@
   "tapToSkip": "தவிர்க்கத் தட்டு",
   "teams": "அணிகள்",
   "thanksForPlaying": "Wombo Combo விளையாடியதற்கு நன்றி!",
-  "thoseWhoDidDrink": "அதைச் செய்தவர்களும் அது தங்களுக்குச் செய்யப்பட்டவர்களும் குடிக்கட்டும்! 🍻",
   "timeUp": "நேரம் முடிந்தது!",
   "truthTitle": "உண்மை",
   "truthUpper": "உண்மை",
@@ -583,22 +530,6 @@
   "wait": "காத்திரு...",
   "webLoadGamesFailed": "கேம்களை ஏற்ற முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்க்கவும்.",
   "whatDoYouPreferUpper": "நீ எதைத் தேர்ந்தெடுப்பாய்?",
-  "winsHidalgosToDistribute": "{count, plural, =1{பகிர 1 கண்ணாடி வெல்} other{பகிர {count} கண்ணாடிகள் வெல்}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{பகிர 1 மிடறு வெல்} other{பகிர {count} மிடறுகள் வெல்}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "நான் ஒருபோதும்... செய்ததில்லை",
   "rewardShop_reorderPlayers": "வீரர்களின் வரிசையை மாற்றுக",
   "rewardShop_statistics": "விளையாட்டுப் புள்ளிவிவரங்கள்",

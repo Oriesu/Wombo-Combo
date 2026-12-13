@@ -1,0 +1,72 @@
+{
+  "@@locale": "qu",
+  "achievementDescription_wombo_combo_bottoms_up": "Sapa upyanapaq tapukuyta tariy.",
+  "achievementDescription_wombo_combo_rulebook": "Sapa kamachikuykunata tariy.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Uramanta Wichayman",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Kamachiy qillqa",
+  "boardModeNormal": "Sapa kuti",
+  "boardModeWithAlcohol": "Alcoholwan",
+  "cellRuleTitle": "Kamachiy",
+  "cheers": "Kawsaypaq 🍻",
+  "communistRoundContent": "KOMUNISTA MUYUY ☭: huk pukllaq ukyanan kaptinqa, llapan ukyan",
+  "communistRoundTitle": "KOMUNISTA MUYUY!",
+  "drinkActionTitle": "Tukuyta ukyay!",
+  "drinkForEachMissing": "Mana nisqayki sapa hukrayku ukyay",
+  "drinkingRules": "Ukyanapaq kamachiykuna",
+  "drinksHidalgos": "{count, plural, =1{1 QIRUTA UKYAY} other{{count} QIRUTA UKYAY}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 UPYAYCHATA UKYAY} other{{count} UPYAYCHATA UKYAY}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ukyay!",
+  "everyoneDrinks": "Llapan ukyachunku!",
+  "everyoneFinishesDrink": "Llapan ukyayninta tukuchin!",
+  "frikiQuestionPenalty": "Mana musuq kutichiyta yuyariq utaq kutichiyta kutipaqqa upyananta tukuchun.",
+  "hidalgoCount": "{count, plural, =1{1 qiru} other{{count} qiru}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Atipachisqa equipo ukyan",
+  "preferenceExplanation": "Llapan kutichin; aslla kaqkuna ukyan",
+  "selectedPlayerDrinks": "Akllasqa pukllaq ukyan",
+  "sipCount": "{count, plural, =1{1 upyaycha} other{{count} upyaycha}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Chayta RURASQAKUNA ukyachunku! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{RAQINAPAQ 1 QIRUTA ATIPAY} other{RAQINAPAQ {count} QIRUTA ATIPAY}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{RAQINAPAQ 1 UPYAYCHATA ATIPAY} other{RAQINAPAQ {count} UPYAYCHATA ATIPAY}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

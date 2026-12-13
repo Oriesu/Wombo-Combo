@@ -8,23 +8,17 @@ import 'generate_ui_localizations.dart' as gen;
 export 'ui_localization_source.dart';
 
 Map<String, Object> audit(Directory root, String project, Catalog base, Catalog overrides) {
-  final folder = Directory.fromUri(root.uri.resolve('$project/lib/l10n/'));
-  final files = folder.listSync().whereType<File>().where((file) {
-    final name = file.uri.pathSegments.last;
-    return name.startsWith('app_') && name.endsWith('.arb');
-  }).toList()..sort((a, b) => a.path.compareTo(b.path));
-  final locales = <String>{};
+  final arbs = gen.loadArbs(root, project);
+  final locales = arbs.keys.toSet();
   final missingRuntime = <String>[];
   final differences = <String>[];
   final overrideDifferences = <String>[];
   final runtimeOnly = <String>[];
   var checked = 0;
   var matches = 0;
-  for (final file in files) {
-    final name = file.uri.pathSegments.last;
-    final locale = name.substring(4, name.length - 4);
-    locales.add(locale);
-    final arb = (jsonDecode(file.readAsStringSync()) as Map).cast<String, Object?>();
+  for (final entry in arbs.entries) {
+    final locale = entry.key;
+    final arb = entry.value;
     final keys = arb.keys.where((key) => !key.startsWith('@')).toSet();
     for (final key in keys) {
       checked++;
@@ -43,7 +37,7 @@ Map<String, Object> audit(Directory root, String project, Catalog base, Catalog 
     runtimeOnly.addAll(direct.where((key) => !keys.contains(key)).map((key) => '$locale/$key'));
   }
   return {
-    'arbFiles': files.length,
+    'arbFiles': arbs.length,
     'checkedKeys': checked,
     'matchingKeys': matches,
     'missingRuntime': missingRuntime,
@@ -69,7 +63,6 @@ void main(List<String> args) {
     return;
   }
   final root = Directory.fromUri(Platform.script.resolve('../../'));
-  gen.loadArbs(root, 'app');
   final catalogs = loadCatalogs();
   final report = <String, Object>{};
   var differences = 0;
