@@ -114,13 +114,13 @@ Impostor draft review CSVs use `scripts/impostor_review/`. See [Game localizatio
 ## Screenshots, achievements and events
 
 ```sh
-python3 -m scripts.screenshots.capture_play_locales --help
-python3 -m scripts.screenshots.capturar_wombo_play --help
+./scripts/screenshots/capturar_wombo_play.py es_ES en_US fr_FR
+./scripts/screenshots/capturar_wombo_play.py --list-locales
 python3 -m scripts.achievements.verify_achievement_registry
 python3 -m scripts.events.import_eventos --help
 ```
 
-The capture locale list includes device tags for all Google Play store listing locales from `scripts/localization/play_locale_routes.py`. Achievement translation synchronization shares that mapping and the canonical UI routes. The roulette screenshot opens the points betting mode and captures the spin after placing a bet. Use a fresh output directory to regenerate older sets. Screenshot output directories named `capturas_play_predeterminada/` or `capturas_google_play/` and local `fichas_play.csv` files are ignored regardless of the working directory.
+Pass locales directly, separated by spaces or commas. Both underscores and hyphens are accepted. With no locale arguments, the script covers the complete locale list. Captures use canonical locale tags as output folder names. The capture locale list includes device tags for all Google Play store listing locales from `scripts/localization/play_locale_routes.py`. Achievement translation synchronization shares that mapping and the canonical UI routes. The roulette screenshot opens the points betting mode and captures the spin after placing a bet. Use a fresh output directory to regenerate older sets. Screenshot output directories named `capturas_play_predeterminada/` or `capturas_google_play/` and local `fichas_play.csv` files are ignored regardless of the working directory.
 
 
 ## Local Android and Web execution
