@@ -8,7 +8,7 @@ There is no historical counter replay. A new accepted event is buffered and uplo
 
 Modern Android uses the existing 22.1.0 SDK. Android Legacy retains its existing SDK and local stats to avoid changing its minimum Android version; iOS and web remain local. The shop's visibility rules remain unchanged.
 
-On iOS the local board panel includes only the eight landing types on the Normal board. Old counters for rule, finish drink, drink action and communist cells are excluded from that view. Android, Android Legacy and Web include the twelve landing types available across their two boards.
+On iOS the local board panel includes only the eight landing types on the Normal board. Stored counters for rule, finish drink, drink action and communist cells are removed when local statistics are loaded or updated on iOS. Android, Android Legacy and Web include the twelve landing types available across their two boards.
 
 ## Console configuration
 
