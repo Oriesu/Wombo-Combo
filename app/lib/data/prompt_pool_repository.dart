@@ -18,13 +18,11 @@ class PromptPoolRepository {
   static final PromptPoolRepository instance = PromptPoolRepository._();
 
   static const String storagePrefix = 'shared_prompt_pool_remaining_v3_';
-  static const String _teamsExpansionFlag = 'shared_prompt_pool_equipos_29_migrated';
-  static const String _teamsSortedFlag = 'shared_prompt_pool_equipos_29_alphabetical_migrated';
 
   final Map<String, List<int>> _remainingCache = <String, List<int>>{};
   final Random _random = Random();
 
-  String storageKey(String poolKey) => '$storagePrefix$poolKey';
+  String storageKey(String poolKey) => poolKey == PromptPoolKeys.equipos ? teamsRemainingKey : '$storagePrefix$poolKey';
 
   void invalidatePersistentCache() {
     _remainingCache.clear();
@@ -39,8 +37,7 @@ class PromptPoolRepository {
     if (length <= 0) return null;
 
     var remaining = await _loadRemaining(poolKey, length);
-    // Valar Drinkghulis is the last Equipos entry in every locale.
-    // Keep it pending until all other prompts in the round have been used.
+    // The Teams relay closes the cycle on every platform.
     List<int> selectableCandidates(List<int> pending) => pending.where((index) {
       if (poolKey == PromptPoolKeys.equipos &&
           index == length - 1 && pending.length > 1) {
@@ -85,76 +82,35 @@ class PromptPoolRepository {
       return normalized;
     }
 
-    final raw = await PlatformWidgetStore.getString(storageKey(poolKey));
-    if (raw == null) {
-      final fresh = _newRound(length);
-      _remainingCache[poolKey] = fresh;
-      await _persist(poolKey, fresh);
-      await _migrateTeamsAlphabetical(poolKey, length, fresh, hadSavedPool: false);
-      return fresh;
-    }
-
-    try {
-      final decoded = jsonDecode(raw);
-      if (decoded is List) {
-        final seen = <int>{};
-        final remaining = <int>[
-          for (final value in decoded.whereType<int>().map((index) => promptIndexFromStorage(poolKey, index)).whereType<int>())
-            if (value >= 0 && value < length && seen.add(value))
-              value
-        ];
-        await _migrateTeamsAlphabetical(poolKey, length, remaining, hadSavedPool: true);
-        _remainingCache[poolKey] = remaining;
-        return remaining;
+    var raw = await PlatformWidgetStore.getString(storageKey(poolKey));
+    final legacyTeams = raw == null && poolKey == PromptPoolKeys.equipos;
+    if (legacyTeams) raw = await PlatformWidgetStore.getString('$storagePrefix$poolKey');
+    List<int>? remaining;
+    if (raw != null) {
+      final Object? decoded;
+      try {
+        decoded = jsonDecode(raw);
+      } on FormatException {
+        return _startNewPool(poolKey, length);
       }
-    } catch (_) {}
-
-    final fresh = _newRound(length);
-    _remainingCache[poolKey] = fresh;
-    await _persist(poolKey, fresh);
-    await _migrateTeamsAlphabetical(poolKey, length, fresh, hadSavedPool: false);
-    return fresh;
+      if (decoded is List) {
+        final stored = legacyTeams
+            ? await upgradedTeamsPending(decoded.whereType<int>(), PlatformWidgetStore.getString)
+            : decoded.whereType<int>().toSet();
+        remaining = stored.map((id) => promptIndexFromStorage(poolKey, id)).whereType<int>().where((i) => i >= 0 && i < length).toList();
+      }
+    }
+    if (remaining == null) return _startNewPool(poolKey, length);
+    if (legacyTeams) await _persist(poolKey, remaining);
+    _remainingCache[poolKey] = remaining;
+    return remaining;
   }
 
-  /// Remap old persisted Equipos indices after inserting the two new
-  /// minigames alphabetically at 45 and 46. Keep each previously used prompt
-  /// used, each pending prompt pending, and avoid resetting the cycle.
-  Future<void> _migrateTeamsAlphabetical(
-    String poolKey,
-    int length,
-    List<int> remaining, {
-    required bool hadSavedPool
-  }) async {
-    if (poolKey != PromptPoolKeys.equipos ||
-        (length != 124 && length != 125)) {
-      return;
-    }
-    if (await PlatformWidgetStore.getString(_teamsSortedFlag) == '1') return;
-
-    if (hadSavedPool) {
-      final oldLength = length - 2;
-      final wasExpanded = await PlatformWidgetStore.getString(_teamsExpansionFlag) == '1' ||
-          remaining.any((index) => index >= oldLength);
-      final updated = <int>[];
-      for (final index in remaining) {
-        final shifted = wasExpanded && index >= oldLength
-            ? 45 + (index - oldLength)
-            : index >= 45 ? index + 2 : index;
-        if (shifted < length && !updated.contains(shifted)) {
-          updated.add(shifted);
-        }
-      }
-      // For installations that never saw the appended version, both new
-      // games start pending. Previously-played new games remain consumed.
-      if (!wasExpanded) {
-        updated.addAll(<int>[45, 46]);
-      }
-      remaining
-        ..clear()
-        ..addAll(updated);
-      await _persist(poolKey, remaining);
-    }
-    await PlatformWidgetStore.setString(_teamsSortedFlag, '1');
+  Future<List<int>> _startNewPool(String poolKey, int length) async {
+    final fresh = _newRound(length);
+    await _persist(poolKey, fresh);
+    _remainingCache[poolKey] = fresh;
+    return fresh;
   }
 
   List<int> _newRound(int length) {

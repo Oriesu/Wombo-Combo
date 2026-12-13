@@ -146,7 +146,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Wen met elk van die vier pakke.",
     "achievementDescription_horse_race_played": "Begin 'n perdewedren.",
     "achievementDescription_impostor_role_master": "Wen in Impostor met dieselfde speler as burger, bedrieër en infiltreerder.",
-    "achievementDescription_minigame_explorer": "Speel al 13 minispeletjies uit die galery.",
+    "achievementDescription_minigame_explorer": "Speel al 17 minispeletjies uit die galery.",
     "achievementDescription_most_likely_legend": "Ontdek elke mees waarskynlike opdrag.",
     "achievementDescription_never_100": "Ontdek 100 Ek het nog nooit-aanwysings.",
     "achievementDescription_never_300": "Ontdek 300 Ek het nog nooit-opdragte.",
@@ -407,6 +407,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Plaas jou elmboë op 'n stabiele tafel, hou hande vas en probeer om die ander speler se hand te laat sak. Stop dadelik as dit seermaak.",
     "versusTextBetPrompt": "Wie dink jy gaan wen? Plaas jou weddenskappe!",
+    "versusTextConnectFour": "Vier in ’n ry",
+    "versusTextConnectFourInfo": "Laat val ’n steen in ’n kolom. Vier in ’n ry, horisontaal, vertikaal of skuins, wen.",
+    "versusTextSlidingTicTacToe": "Kringetjies en kruisies met drie stene",
+    "versusTextSlidingTicTacToeInfo":
+      "Plaas elk drie stene en skuif dan elk tot vyf keer. Skuif een van jou stene na enige oop blokkie. Drie in ’n ry wen. Ná agt beurte elk is dit"
+      " gelykop.",
+    "versusTextSelectPiece": "Kies ’n steen",
+    "versusTextSelectDestination": "Kies ’n oop blokkie",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Drie kaarte elk, drie slae. Die hoogste troef wen, anders die hoogste kaart van die kleur wat gelei is. Die wenner lei volgende. Die joker kl"
+      "op alles. As albei gespeel word, wen die eerste.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Die meeste slae wen.",
+    "versusTextBriscaTrump": "Troef",
+    "versusTextBriscaShowHand": "Wys my kaarte",
+    "versusTextBriscaNextTrick": "Volgende slag",
+    "versusTextSecretSum": "Geheime som",
+    "versusTextSecretSumInfo":
+      "Elkeen kies in die geheim ’n getal van 1 tot 3 en raai die som van die twee getalle, van 2 tot 6. Die naaste raaiskoot wen. Ewe naby is gelyk"
+      "op.",
+    "versusTextSecretNumber": "Geheime getal",
+    "versusTextTotalGuess": "Raai die som",
+    "versusTextConfirmChoice": "Bevestig",
     "versusTextBoardMatch": "---- en ---- pak mekaar in ****",
     "versusTextCard": "Kaart",
     "versusTextCardMatch": "Bypassende kaarte",
@@ -621,7 +643,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Fa suit anan no mu biara di nkonim.",
     "achievementDescription_horse_race_played": "Fi ase tu mmirika apɔnkɔ.",
     "achievementDescription_impostor_role_master": "Wɔ Nsisifo mu, fa agodifo baako di nkonim sɛ ɔmanfo, nsisifo ne nea ɔwɔ sum ase.",
-    "achievementDescription_minigame_explorer": "Di agodie nketewa 13 a ɛwɔ agodie nketewa dan mu no nyinaa.",
+    "achievementDescription_minigame_explorer": "Di agodie nketewa 17 a ɛwɔ agodie nketewa dan mu no nyinaa.",
     "achievementDescription_most_likely_legend": "Hu Hena na ɛbɛyɛ sɛ...? nsɛm biara a wɔka kyerɛ.",
     "achievementDescription_never_100": "Discover 100 Me Nnyaa Da Da a ɛkanyan.",
     "achievementDescription_never_300": "Discover 300 Me Nnyaa Da Da a ɛkanyan.",
@@ -883,6 +905,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Fa wo nsateaa to pon a ɛyɛ den so, kyekyere wo nsa na bɔ mmɔden sɛ wobɛbrɛ agofomma foforo no nsa ase. Gyae ntɛm ara sɛ ɛyɛ yaw a.",
     "versusTextBetPrompt": "Wususuw sɛ hena na obedi nkonim? Fa wo kyakyatow to hɔ!",
+    "versusTextConnectFour": "Anan wɔ nsensanee mu",
+    "versusTextConnectFourInfo":
+      "Ma agoru ade bi ntɔ fam wɔ ɔfa bi mu. Sɛ wo nsa ka anan a ɛda nsensanee koro mu wɔ benkum-ne-nifa, soro-ne-fam anaa ntwemu a, woadi nkonim.",
+    "versusTextSlidingTicTacToe": "Abiɛsa wɔ nsensanee mu",
+    "versusTextSlidingTicTacToeInfo":
+      "Momfa agoru nneɛma abiɛsa nsi hɔ. Afei obiara betumi de ne de bi akɔ baabi foforo mpɛn anum. Yi wo de bi kɔ adaka a hwee nni mu. Abiɛsa a ɛda"
+      " nsensanee mu di nkonim. Sɛ obiara di agoru mpɛn awotwe na obiara nni nkonim a, mo ayɛ pɛ.",
+    "versusTextSelectPiece": "Paw agoru ade",
+    "versusTextSelectDestination": "Paw adaka a hwee nni mu",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Obiara nya kaad abiɛsa, na modi akansi abiɛsa. Trump kaad a ɛkorɔn sen biara na edi nkonim. Sɛ trump nni hɔ a, kaad a ɛkorɔn sen biara wɔ kaa"
+      "d a edi kan no kuw mu na edi nkonim. Nea odi nkonim no na ofi akansi a edi hɔ ase. Joker di kaad nyinaa so. Sɛ mo baanu de joker di a, nea ed"
+      "i kan na edi nkonim.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Nea odi akansi pii mu nkonim no na odi nkonim.",
+    "versusTextBriscaTrump": "Trump",
+    "versusTextBriscaShowHand": "Kyerɛ me kaad",
+    "versusTextBriscaNextTrick": "Akansi a edi hɔ",
+    "versusTextSecretSum": "Nkontaabu a ahintaw",
+    "versusTextSecretSumInfo":
+      "Obiara paw nɔma a ɛwɔ 1 ne 3 ntam wɔ kokoam. Obiara susu nɔma abien no nyinaa dodow a ɛwɔ 2 ne 6 ntam. Nea ne bu du ho paa na odi nkonim. Sɛ "
+      "ɛbɛn pɛ a, mo ayɛ pɛ.",
+    "versusTextSecretNumber": "Nɔma a ahintaw",
+    "versusTextTotalGuess": "Susu dodow no",
+    "versusTextConfirmChoice": "Si so dua",
     "versusTextBoardMatch": "---- ne ---- di akansie wɔ **** mu",
     "versusTextCard": "Kaad no",
     "versusTextCardMatch": "Kaad a ɛne ne ho hyia",
@@ -1100,7 +1146,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "በእያንዳንዱ አራት ልብሶች ያሸንፉ.",
     "achievementDescription_horse_race_played": "የፈረስ ውድድር ጀምር።",
     "achievementDescription_impostor_role_master": "በኢምፖስተር በአንድ ተጫዋች እንደ ዜጋ፣ አስመሳይ እና ሰርጎ ገብ አሸንፍ።",
-    "achievementDescription_minigame_explorer": "ሁሉንም 13 ትናንሽ ጨዋታዎች ከጨዋታ ማዕከሉ ተጫወት።",
+    "achievementDescription_minigame_explorer": "ሁሉንም 17 ትናንሽ ጨዋታዎች ከጨዋታ ማዕከሉ ተጫወት።",
     "achievementDescription_most_likely_legend": "ሁሉንም በጣም የሚቻሉ ጥያቄዎችን ያግኙ።",
     "achievementDescription_never_100": "አግኝ 100 በጭራሽ ጠይቄ አላውቅም።",
     "achievementDescription_never_300": "300 በፍፁም አላገኘሁም መጠይቆችን ያግኙ።",
@@ -1359,6 +1405,25 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "የክንድ ትግል",
     "versusTextArmWrestleInfo": "ክርኖችዎን በተረጋጋ ጠረጴዛ ላይ ያስቀምጡ ፣ እጆችዎን ያጨቡ እና የሌላውን ተጫዋች እጅ ዝቅ ለማድረግ ይሞክሩ። የሚጎዳ ከሆነ ወዲያውኑ ያቁሙ.",
     "versusTextBetPrompt": "ማን ያሸንፋል ብለው ያስባሉ? ውርርድዎን ያስቀምጡ!",
+    "versusTextConnectFour": "አራት በአንድ ረድፍ",
+    "versusTextConnectFourInfo": "አንድ የጨዋታ ቁራጭ በአምድ ውስጥ ጣል። አራት ቁራጮችን በአግድም፣ በቁመት ወይም በሰያፍ ያሰለፈ ያሸንፋል።",
+    "versusTextSlidingTicTacToe": "ሶስት ቁራጮች በአንድ ረድፍ",
+    "versusTextSlidingTicTacToeInfo":
+      "እያንዳንዳችሁ ሶስት ቁራጮች አስቀምጡ፣ ከዚያ እስከ አምስት ጊዜ አንቀሳቅሱ። አንዱን ቁራጭህን ወደ ማንኛውም ባዶ ሳጥን አንቀሳቅስ። ሶስት በአንድ ረድፍ ያሸንፋል። ከስምንት ተራ በኋላ አቻ ይሆናል።",
+    "versusTextSelectPiece": "ቁራጭ ምረጥ",
+    "versusTextSelectDestination": "ባዶ ሳጥን ምረጥ",
+    "versusTextBrisca": "ብሪስካ",
+    "versusTextBriscaInfo":
+      "እያንዳንዱ ሶስት ካርድ ይወስዳል፣ ሶስት ዙሮች ይጫወታሉ። ከፍተኛው ትራምፕ ያሸንፋል፣ ትራምፕ ከሌለ በመጀመሪያው የካርድ ዓይነት ከፍተኛው ያሸንፋል። አሸናፊው ቀጣዩን ዙር ይጀምራል። ጆከር ሁሉንም ያሸንፋል፣ ሁለት ጆከሮች "
+      "ሲወጡ የመጀመሪያው ያሸንፋል።\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ብዙ ዙር ያሸነፈው ያሸንፋል።",
+    "versusTextBriscaTrump": "ትራምፕ",
+    "versusTextBriscaShowHand": "ካርዶቼን አሳይ",
+    "versusTextBriscaNextTrick": "ቀጣይ ዙር",
+    "versusTextSecretSum": "ሚስጥራዊ ድምር",
+    "versusTextSecretSumInfo": "እያንዳንዱ በሚስጥር ከ1 እስከ 3 ቁጥር ይምረጥና የሁለቱን ቁጥሮች ድምር ከ2 እስከ 6 ይገምት። የቀረበው ግምት ያሸንፋል። ልዩነቱ እኩል ከሆነ አቻ ነው።",
+    "versusTextSecretNumber": "ሚስጥራዊ ቁጥር",
+    "versusTextTotalGuess": "ድምሩን ገምት",
+    "versusTextConfirmChoice": "አረጋግጥ",
     "versusTextBoardMatch": "---- እና ---- በ**** ይወዳደራሉ",
     "versusTextCard": "ካርድ",
     "versusTextCardMatch": "ተዛማጅ ካርዶች",
@@ -1556,7 +1621,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "الفوز بكل من الدعاوى الأربعة.",
     "achievementDescription_horse_race_played": "بدء سباق الخيل.",
     "achievementDescription_impostor_role_master": "فُز في لعبة المحتال باللاعب نفسه في أدوار المدني والمحتال والمتسلل.",
-    "achievementDescription_minigame_explorer": "العب الألعاب المصغرة الـ13 كلها من معرض الألعاب.",
+    "achievementDescription_minigame_explorer": "العب الألعاب المصغرة الـ17 كلها من معرض الألعاب.",
     "achievementDescription_most_likely_legend": "اكتشف كل المطالبة الأكثر احتمالا.",
     "achievementDescription_never_100": "اكتشف 100 مطالبة لم أواجهها من قبل.",
     "achievementDescription_never_300": "اكتشاف 300 لم يسبق لي أن طالبت من أي وقت مضى.",
@@ -1829,6 +1894,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "مصارعة الذراعين",
     "versusTextArmWrestleInfo": "ضع مرفقيك على طاولة مستقرة، وشبك يديك وحاول خفض يد اللاعب الآخر. توقف فورًا إذا كان الأمر مؤلمًا.",
     "versusTextBetPrompt": "من برأيك سيفوز؟ ضع رهاناتك!",
+    "versusTextConnectFour": "أربعة على التوالي",
+    "versusTextConnectFourInfo": "أسقط قطعة في عمود. يفوز من يصطف له أربع قطع أفقيًا أو عموديًا أو قطريًا.",
+    "versusTextSlidingTicTacToe": "إكس أو بثلاث قطع",
+    "versusTextSlidingTicTacToeInfo":
+      "يضع كل لاعب ثلاث قطع ثم ينقل قطعه في خمسة أدوار إضافية كحد أقصى. انقل إحدى قطعك إلى أي خانة فارغة. صفّ من ثلاث قطع يفوز. بعد ثمانية أدوار لكل"
+      " لاعب، تكون النتيجة تعادلًا.",
+    "versusTextSelectPiece": "اختر قطعة",
+    "versusTextSelectDestination": "اختر خانة فارغة",
+    "versusTextBrisca": "بريسكا",
+    "versusTextBriscaInfo":
+      "ثلاث بطاقات لكل لاعب وثلاث جولات. تفوز أعلى ورقة رابحة، وإلا فأعلى ورقة من نوع البطاقة الأولى. يبدأ الفائز الجولة التالية. الجوكر يهزم الجميع"
+      "، وإذا لعب كلاكما جوكرًا يفوز الأول.\n١ › ٣ › ١٢ › ١١ › ١٠ › ٧ › ٦ › ٥ › ٤ › ٢. يفوز من يكسب أكثر الجولات.",
+    "versusTextBriscaTrump": "النوع الرابح",
+    "versusTextBriscaShowHand": "اعرض بطاقاتي",
+    "versusTextBriscaNextTrick": "الجولة التالية",
+    "versusTextSecretSum": "المجموع السري",
+    "versusTextSecretSumInfo":
+      "يختار كل لاعب سرًا رقمًا من ١ إلى ٣ ويخمّن مجموع الرقمين من ٢ إلى ٦. يفوز أقرب تخمين. إذا تساوت المسافتان فالنتيجة تعادل.",
+    "versusTextSecretNumber": "الرقم السري",
+    "versusTextTotalGuess": "خمّن المجموع",
+    "versusTextConfirmChoice": "تأكيد",
     "versusTextBoardMatch": "يتنافس ---- و---- في ****",
     "versusTextCard": "بطاقة",
     "versusTextCardMatch": "بطاقات مطابقة",
@@ -2055,7 +2141,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "চাৰিটা চুটৰ প্ৰতিটোৰে সৈতে জয়ী হওক।",
     "achievementDescription_horse_race_played": "ঘোঁৰা দৌৰ আৰম্ভ কৰক।",
     "achievementDescription_impostor_role_master": "Impostor খেলত একেজন খেলুৱৈৰে সাধাৰণ নাগৰিক, ভণ্ড আৰু অনুপ্ৰৱেশকাৰী হিচাপে জিকক।",
-    "achievementDescription_minigame_explorer": "মিনি গেমৰ গেলেৰীৰ আটাইকেইটা ১৩টা মিনি গেম খেলক।",
+    "achievementDescription_minigame_explorer": "মিনি গেমৰ গেলেৰীৰ আটাইকেইটা ১৭টা মিনি গেম খেলক।",
     "achievementDescription_most_likely_legend": "«কোনে আটাইতকৈ সম্ভৱত...?» খেলৰ সকলো প্ৰশ্ন বিচাৰি উলিয়াওক।",
     "achievementDescription_never_100": "«মই কেতিয়াও... কৰা নাই» খেলৰ ১০০টা বাক্য বিচাৰি উলিয়াওক।",
     "achievementDescription_never_300": "«মই কেতিয়াও... কৰা নাই» খেলৰ ৩০০টা বাক্য বিচাৰি উলিয়াওক।",
@@ -2316,6 +2402,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "কঁকাল দুটা সুস্থিৰ টেবুল এখনত ৰাখক, হাত দুখন ধৰি ৰাখক আৰু আনজন খেলুৱৈৰ হাতখন তললৈ নমাই আনিবলৈ চেষ্টা কৰক। বিষ হ’লে লগে লগে বন্ধ কৰক।",
     "versusTextBetPrompt": "কোনে জয়ী হ’ব বুলি ভাবিছে? আপোনাৰ বাজি ৰাখক!",
+    "versusTextConnectFour": "এশাৰীত চাৰিটা",
+    "versusTextConnectFourInfo": "এটা গুটি এটা স্তম্ভত পেলোৱা। পথালিকৈ, থিয়কৈ বা তিৰ্যকভাৱে এশাৰীত চাৰিটা গুটি হ’লে জিকিবা।",
+    "versusTextSlidingTicTacToe": "তিনিটা গুটিৰ টিক-টেক-টো",
+    "versusTextSlidingTicTacToeInfo":
+      "প্ৰত্যেকে তিনিটা গুটি ৰাখা, তাৰ পিছত প্ৰত্যেকে সৰ্বাধিক পাঁচবাৰ গুটি লৰোৱা। নিজৰ গুটি যিকোনো খালী ঘৰলৈ নিব পাৰা। এশাৰীত তিনিটা হ’লে জয়। প্ৰত"
+      "্যেকৰ আঠটা পালৰ পিছতো নহ’লে ড্ৰ।",
+    "versusTextSelectPiece": "গুটি বাছা",
+    "versusTextSelectDestination": "খালী ঘৰ বাছা",
+    "versusTextBrisca": "ব্ৰিস্কা",
+    "versusTextBriscaInfo":
+      "প্ৰত্যেকে তিনিখন তাচ পায়, মুঠ তিনিটা দান। সৰ্বোচ্চ ট্ৰাম্পে জিকে। ট্ৰাম্প নাথাকিলে প্ৰথম তাচৰ চুটৰ সৰ্বোচ্চ তাচে জিকে। বিজয়ীয়ে পৰৱৰ্তী দান"
+      " আৰম্ভ কৰে। জোকাৰে সকলোকে হৰুৱায়। দুটা জোকাৰ হ’লে প্ৰথমটোৱে জিকে।\n১ › ৩ › ১২ › ১১ › ১০ › ৭ › ৬ › ৫ › ৪ › ২। বেছি দান জিকাজন বিজয়ী।",
+    "versusTextBriscaTrump": "ট্ৰাম্প",
+    "versusTextBriscaShowHand": "মোৰ তাচ দেখুওৱা",
+    "versusTextBriscaNextTrick": "পৰৱৰ্তী দান",
+    "versusTextSecretSum": "গোপন যোগফল",
+    "versusTextSecretSumInfo":
+      "প্ৰত্যেকে মনে মনে ১ৰ পৰা ৩লৈ এটা সংখ্যা বাছা আৰু দুটা সংখ্যাৰ যোগফল ২ৰ পৰা ৬ৰ ভিতৰত অনুমান কৰা। আটাইতকৈ ওচৰৰ অনুমান জিকে। একে দূৰত্ব হ’লে ড্ৰ"
+      "।",
+    "versusTextSecretNumber": "গোপন সংখ্যা",
+    "versusTextTotalGuess": "যোগফল অনুমান কৰা",
+    "versusTextConfirmChoice": "নিশ্চিত কৰা",
     "versusTextBoardMatch": "---- আৰু ---- এ ****-ত প্ৰতিযোগিতা কৰে",
     "versusTextCard": "কাৰ্ড",
     "versusTextCardMatch": "মেচিং কাৰ্ড",
@@ -2530,7 +2638,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Dörd kostyumun hər biri ilə qazanın.",
     "achievementDescription_horse_race_played": "At yarışına başlayın.",
     "achievementDescription_impostor_role_master": "İmpostor oyununda eyni oyunçu ilə mülki şəxs, saxtakar və sızmış agent kimi qalib gəl.",
-    "achievementDescription_minigame_explorer": "Qalereyadan bütün 13 mini oyunu oyna.",
+    "achievementDescription_minigame_explorer": "Qalereyadan bütün 17 mini oyunu oyna.",
     "achievementDescription_most_likely_legend": "Ən Çox Ehtimal edilən hər sorğunu kəşf edin.",
     "achievementDescription_never_100": "100 Heç vaxt heç vaxt istəmədiyimi kəşf edin.",
     "achievementDescription_never_300": "300-ü kəşf edin.",
@@ -2791,6 +2899,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Dirsəklərinizi sabit bir masaya qoyun, əllərinizi bağlayın və digər oyunçunun əlini aşağı salmağa çalışın. Əgər ağrıyırsa dərhal dayandırın.",
     "versusTextBetPrompt": "Sizcə kim qalib gələcək? Bahislərinizi qoyun!",
+    "versusTextConnectFour": "Dördü bir sırada",
+    "versusTextConnectFourInfo": "Fişi sütuna sal. Üfüqi, şaquli və ya diaqonal sırada dörd fiş düzən qalib gəlir.",
+    "versusTextSlidingTicTacToe": "Üç fişlə üçü bir sırada",
+    "versusTextSlidingTicTacToeInfo":
+      "Hərəniz üç fiş qoyun, sonra hərəniz ən çox beş gediş edin. Öz fişini istənilən boş xanaya keçir. Üçü bir sırada düzən qalibdir. Hərəyə səkkiz"
+      " gedişdən sonra heç-heçədir.",
+    "versusTextSelectPiece": "Fiş seç",
+    "versusTextSelectDestination": "Boş xana seç",
+    "versusTextBrisca": "Briska",
+    "versusTextBriscaInfo":
+      "Hərəyə üç kart, üç əl. Ən yüksək kozır udur. Kozır yoxdursa, ilk kartın rəngindən ən yüksək kart udur. Qalib sonrakı əli açır. Joker hamısını"
+      " udur, iki joker oynansa, birincisi udur.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Daha çox əl udan qalibdir.",
+    "versusTextBriscaTrump": "Kozır",
+    "versusTextBriscaShowHand": "Kartlarımı göstər",
+    "versusTextBriscaNextTrick": "Növbəti əl",
+    "versusTextSecretSum": "Gizli cəm",
+    "versusTextSecretSumInfo":
+      "Hər oyunçu gizlicə 1–3 arası ədəd seçir və iki ədədin 2–6 arası cəmini təxmin edir. Ən yaxın təxmin udur. Fərq eynidirsə, heç-heçədir.",
+    "versusTextSecretNumber": "Gizli ədəd",
+    "versusTextTotalGuess": "Cəmi təxmin et",
+    "versusTextConfirmChoice": "Təsdiqlə",
     "versusTextBoardMatch": "---- və ---- **** oyununda qarşılaşırlar",
     "versusTextCard": "Kart",
     "versusTextCardMatch": "Uyğun kartlar",
@@ -3003,7 +3132,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Дүрт костюмдың һәр береһе менән еңеп сығығыҙ.",
     "achievementDescription_horse_race_played": "Ат сабышы башлағыҙ.",
     "achievementDescription_impostor_role_master": "Алдаҡсы уйынында бер үк уйынсы менән тыныс уйынсы, алдаҡсы һәм йәшерен уйынсы ролдәрендә ең.",
-    "achievementDescription_minigame_explorer": "Мини-уйындар галереяһындағы 13 уйынды ла уйна.",
+    "achievementDescription_minigame_explorer": "Мини-уйындар галереяһындағы 17 уйынды ла уйна.",
     "achievementDescription_most_likely_legend": "Һәр Иң ихтимал өндәүҙе асығыҙ.",
     "achievementDescription_never_100": "Асып 100 Бер ҡасан да Мин Бер ҡасан да өндәүҙәр.",
     "achievementDescription_never_300": "Асып 300 Бер ҡасан да Мин Бер ҡасан да өндәүҙәр.",
@@ -3264,6 +3393,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Йоҙроҡтарҙы тотороҡло өҫтәлгә ҡуйып, ҡулдарҙы ҡыҫып, икенсе уйынсының ҡулын төшөрөргә тырышығыҙ. Ауыртһа, шунда уҡ туҡтатығыҙ.",
     "versusTextBetPrompt": "Кем еңер тип уйлайһығыҙ? Ставкаларығыҙҙы ҡуйығыҙ!",
+    "versusTextConnectFour": "Дүртәү бер рәттә",
+    "versusTextConnectFourInfo": "Фишканы бағанаға төшөр. Горизонталь, вертикаль йәки диагональ буйынса дүрт фишка теҙеүсе еңә.",
+    "versusTextSlidingTicTacToe": "Өс фишкалы крестик-нолик",
+    "versusTextSlidingTicTacToeInfo":
+      "Һәр кем өсәр фишка ҡуйһын, шунан бишкә тиклем күсерһен. Үҙ фишкаңды теләһә ниндәй буш шаҡмаҡҡа күсер. Бер рәттә өсәү еңә. Һәр кемдең һигеҙ йө"
+      "рөшөнән һуң — тигеҙ иҫәп.",
+    "versusTextSelectPiece": "Фишка һайла",
+    "versusTextSelectDestination": "Буш шаҡмаҡ һайла",
+    "versusTextBrisca": "Бриска",
+    "versusTextBriscaInfo":
+      "Һәр кемгә өс карта, өс уйын әйләнеше. Иң көслө козырь еңә, козырь булмаһа — тәүге мастың иң көслө картаһы. Еңеүсе киләһе әйләнеште башлай. Дж"
+      "окер бөтәһен дә еңә. Ике джокер булһа, беренсеһе еңә.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Күберәк әйләнеште еңгән уйынсы еңә.",
+    "versusTextBriscaTrump": "Козырь",
+    "versusTextBriscaShowHand": "Карталарымды күрһәт",
+    "versusTextBriscaNextTrick": "Киләһе әйләнеш",
+    "versusTextSecretSum": "Серле сумма",
+    "versusTextSecretSumInfo":
+      "Һәр кем йәшерен рәүештә 1-ҙән 3-кә тиклем һан һайлай һәм ике һандың суммаһын 2-нән 6-ға тиклем фаразлай. Иң яҡын фараз еңә. Айырма тигеҙ булһ"
+      "а, тигеҙ иҫәп.",
+    "versusTextSecretNumber": "Серле һан",
+    "versusTextTotalGuess": "Сумманы фаразла",
+    "versusTextConfirmChoice": "Раҫла",
     "versusTextBoardMatch": "---- һәм ---- **** уйынында ярышалар",
     "versusTextCard": "Карточка",
     "versusTextCardMatch": "Тап килгән карточкалар",
@@ -3476,7 +3627,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Перамагайце кожнай з чатырох масцей.",
     "achievementDescription_horse_race_played": "Пачаць скачкі.",
     "achievementDescription_impostor_role_master": "У «Самазванцы» перамажы адным гульцом у ролях мірнага жыхара, самазванца і шпіёна.",
-    "achievementDescription_minigame_explorer": "Згуляй ва ўсе 13 міні-гульняў з галерэі.",
+    "achievementDescription_minigame_explorer": "Згуляй ва ўсе 17 міні-гульняў з галерэі.",
     "achievementDescription_most_likely_legend": "Адкрыйце для сябе ўсе найбольш верагодныя падказкі.",
     "achievementDescription_never_100": "Адкрыйце для сябе 100 падказак Я ніколі не.",
     "achievementDescription_never_300": "Адкрыйце для сябе 300 падказак Я ніколі не.",
@@ -3743,6 +3894,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Пастаўце локці на ўстойлівы стол, сашчапіце рукі і паспрабуйце апусціць руку іншага гульца. Неадкладна спыніцеся, калі вам балюча.",
     "versusTextBetPrompt": "Як вы думаеце, хто пераможа? Рабіце стаўкі!",
+    "versusTextConnectFour": "Чатыры ў рад",
+    "versusTextConnectFourInfo": "Апусці фішку ў слупок. Выйграе той, хто складзе чатыры фішкі па гарызанталі, вертыкалі ці дыяганалі.",
+    "versusTextSlidingTicTacToe": "Крыжыкі-нулікі з трыма фішкамі",
+    "versusTextSlidingTicTacToeInfo":
+      "Пастаўце па тры фішкі, потым зрабіце да пяці хадоў кожны. Сваю фішку можна перасунуць у любую пустую клетку. Тры ў рад прыносяць перамогу. Па"
+      "сля васьмі хадоў кожнага — нічыя.",
+    "versusTextSelectPiece": "Выберы фішку",
+    "versusTextSelectDestination": "Выберы пустую клетку",
+    "versusTextBrisca": "Брыска",
+    "versusTextBriscaInfo":
+      "Па тры карты, тры ўзяткі. Выйграе найстарэйшы козыр, а без казыра — найстарэйшая карта масці першага ходу. Пераможца ходзіць першым далей. Дж"
+      "окер б’е ўсё. З двух джокераў перамагае першы.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Перамагае той, хто ўзяў больш узятак.",
+    "versusTextBriscaTrump": "Козыр",
+    "versusTextBriscaShowHand": "Паказаць мае карты",
+    "versusTextBriscaNextTrick": "Наступная ўзятка",
+    "versusTextSecretSum": "Сакрэтная сума",
+    "versusTextSecretSumInfo":
+      "Кожны таемна выбірае лік ад 1 да 3 і адгадвае суму абодвух лікаў ад 2 да 6. Хто бліжэй, той выйграў. Пры роўнай розніцы — нічыя.",
+    "versusTextSecretNumber": "Сакрэтны лік",
+    "versusTextTotalGuess": "Адгадай суму",
+    "versusTextConfirmChoice": "Пацвердзіць",
     "versusTextBoardMatch": "---- і ---- спаборнічаюць у ****",
     "versusTextCard": "Картка",
     "versusTextCardMatch": "Адпаведныя карты",
@@ -3977,7 +4149,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Спечелете с всяка от четирите бои.",
     "achievementDescription_horse_race_played": "Стартирайте конно надбягване.",
     "achievementDescription_impostor_role_master": "В „Самозванец“ спечели с един и същ играч като цивилен, самозванец и внедрен агент.",
-    "achievementDescription_minigame_explorer": "Играй всичките 13 миниигри от галерията.",
+    "achievementDescription_minigame_explorer": "Играй всичките 17 миниигри от галерията.",
     "achievementDescription_most_likely_legend": "Открийте всички въпроси от „Кой е най-вероятно да...?“.",
     "achievementDescription_never_100": "Открийте 100 твърдения от „Аз никога не съм“.",
     "achievementDescription_never_300": "Открийте 300 твърдения от „Аз никога не съм“.",
@@ -4241,6 +4413,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Поставете лактите си на стабилна маса, хванете се за ръце и се опитайте да свалите ръката на другия играч. Спрете веднага, ако почувствате бо"
       "лка.",
     "versusTextBetPrompt": "Кой мислите, че ще спечели? Залагайте!",
+    "versusTextConnectFour": "Четири в редица",
+    "versusTextConnectFourInfo": "Пусни пул в колона. Печелят четири в редица по хоризонтала, вертикала или диагонал.",
+    "versusTextSlidingTicTacToe": "Морски шах с три пула",
+    "versusTextSlidingTicTacToeInfo":
+      "Поставете по три пула и после местете до пет пъти всеки. Премести свой пул на което и да е празно поле. Три в редица печелят. След осем хода "
+      "на играч е равенство.",
+    "versusTextSelectPiece": "Избери пул",
+    "versusTextSelectDestination": "Избери празно поле",
+    "versusTextBrisca": "Бриска",
+    "versusTextBriscaInfo":
+      "По три карти, три взятки. Печели най-високият коз, иначе най-високата карта от първата боя. Победителят започва следващата взятка. Жокерът би"
+      "е всичко. При два жокера печели първият.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Печели играчът с повече взятки.",
+    "versusTextBriscaTrump": "Коз",
+    "versusTextBriscaShowHand": "Покажи картите ми",
+    "versusTextBriscaNextTrick": "Следваща взятка",
+    "versusTextSecretSum": "Тайна сума",
+    "versusTextSecretSumInfo":
+      "Всеки тайно избира число от 1 до 3 и отгатва сумата на двете числа от 2 до 6. Най-близкото предположение печели. При еднакво отклонение е рав"
+      "енство.",
+    "versusTextSecretNumber": "Тайно число",
+    "versusTextTotalGuess": "Отгатни сумата",
+    "versusTextConfirmChoice": "Потвърди",
     "versusTextBoardMatch": "---- и ---- се изправят един срещу друг в ****",
     "versusTextCard": "карта",
     "versusTextCardMatch": "Съвпадащи карти",
@@ -4459,7 +4653,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "চারটি স্যুটের প্রতিটির সাথে জিতে নিন।",
     "achievementDescription_horse_race_played": "একটি ঘোড়া দৌড় শুরু করুন।",
     "achievementDescription_impostor_role_master": "ইমপোস্টরে একই খেলোয়াড় হিসেবে সাধারণ নাগরিক, ছদ্মবেশী ও অনুপ্রবেশকারী ভূমিকায় জেতো।",
-    "achievementDescription_minigame_explorer": "গ্যালারি থেকে ১৩টি মিনিগেমই খেলো।",
+    "achievementDescription_minigame_explorer": "গ্যালারি থেকে ১৭টি মিনিগেমই খেলো।",
     "achievementDescription_most_likely_legend": "প্রতিটি সবচেয়ে সম্ভাবনাময় প্রম্পট আবিষ্কার করুন.",
     "achievementDescription_never_100": "আবিষ্কার করুন 100 নেভার হ্যাভ আই এভার প্রম্পট।",
     "achievementDescription_never_300": "আবিষ্কার করুন 300 নেভার হ্যাভ আই এভার প্রম্পট।",
@@ -4721,6 +4915,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "আপনার কনুই একটি স্থিতিশীল টেবিলের উপর রাখুন, হাত আঁকড়ে ধরুন এবং অন্য খেলোয়াড়ের হাত নিচু করার চেষ্টা করুন। ব্যথা হলে অবিলম্বে থামুন।",
     "versusTextBetPrompt": "কে জিতবে বলে মনে করেন? আপনার বাজি রাখুন!",
+    "versusTextConnectFour": "সারিতে চারটি",
+    "versusTextConnectFourInfo": "একটি ঘুঁটি কলামে ফেলো। আড়াআড়ি, লম্বালম্বি বা কোনাকুনি চারটি ঘুঁটি মেলালে জিতবে।",
+    "versusTextSlidingTicTacToe": "তিন ঘুঁটির টিক-ট্যাক-টো",
+    "versusTextSlidingTicTacToeInfo":
+      "প্রত্যেকে তিনটি ঘুঁটি বসাও, তারপর সর্বোচ্চ পাঁচবার সরাও। নিজের একটি ঘুঁটি যেকোনো খালি ঘরে সরানো যায়। সারিতে তিনটি হলে জয়। প্রত্যেকের আট চাল"
+      "েও না হলে ড্র।",
+    "versusTextSelectPiece": "ঘুঁটি বেছে নাও",
+    "versusTextSelectDestination": "খালি ঘর বেছে নাও",
+    "versusTextBrisca": "ব্রিস্কা",
+    "versusTextBriscaInfo":
+      "প্রত্যেকে তিনটি তাস পাবে, তিনটি দান হবে। সবচেয়ে বড় ট্রাম্প জেতে, ট্রাম্প না থাকলে প্রথম তাসের স্যুটের সবচেয়ে বড় তাস জেতে। বিজয়ী পরের দান"
+      " শুরু করে। জোকার সব তাসকে হারায়, দুটি জোকার হলে প্রথমটি জেতে।\n১ › ৩ › ১২ › ১১ › ১০ › ৭ › ৬ › ৫ › ৪ › ২। বেশি দান জিতলেই জয়।",
+    "versusTextBriscaTrump": "ট্রাম্প",
+    "versusTextBriscaShowHand": "আমার তাস দেখাও",
+    "versusTextBriscaNextTrick": "পরের দান",
+    "versusTextSecretSum": "গোপন যোগফল",
+    "versusTextSecretSumInfo":
+      "প্রত্যেকে গোপনে ১ থেকে ৩-এর মধ্যে একটি সংখ্যা বেছে নাও এবং দুই সংখ্যার যোগফল ২ থেকে ৬-এর মধ্যে অনুমান করো। সবচেয়ে কাছের অনুমান জেতে। সমান দূ"
+      "রত্বে ড্র।",
+    "versusTextSecretNumber": "গোপন সংখ্যা",
+    "versusTextTotalGuess": "যোগফল অনুমান করো",
+    "versusTextConfirmChoice": "নিশ্চিত করো",
     "versusTextBoardMatch": "---- ও ---- **** খেলায় মুখোমুখি হবে",
     "versusTextCard": "কার্ড",
     "versusTextCardMatch": "ম্যাচিং কার্ড",
@@ -4931,7 +5147,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Pobijedite sa svakom od četiri boje.",
     "achievementDescription_horse_race_played": "Započni konjsku trku.",
     "achievementDescription_impostor_role_master": "U igri Impostor pobijedi s istim igračem kao civil, varalica i infiltrator.",
-    "achievementDescription_minigame_explorer": "Odigraj svih 13 miniigara iz galerije miniigara.",
+    "achievementDescription_minigame_explorer": "Odigraj svih 17 miniigara iz galerije miniigara.",
     "achievementDescription_most_likely_legend": "Otkrijte sve tvrdnje u igri Tko će najvjerojatnije...?",
     "achievementDescription_never_100": "Discover 100 Nikada nisam ikada zatražio.",
     "achievementDescription_never_300": "Discover 300 Nikada nisam ikada zatražio.",
@@ -5192,6 +5408,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Postavite laktove na stabilan sto, spojite ruke i pokušajte spustiti ruku drugog igrača. Prestanite odmah ako vas boli.",
     "versusTextBetPrompt": "Šta mislite ko će pobijediti? Stavite svoje opklade!",
+    "versusTextConnectFour": "Četiri u nizu",
+    "versusTextConnectFourInfo": "Spusti žeton u kolonu. Četiri vodoravno, uspravno ili dijagonalno donose pobjedu.",
+    "versusTextSlidingTicTacToe": "Iks-oks s tri žetona",
+    "versusTextSlidingTicTacToeInfo":
+      "Postavite po tri žetona, pa odigrajte do pet pomjeranja po osobi. Pomjeri svoj žeton na bilo koje prazno polje. Tri u nizu pobjeđuju. Nakon o"
+      "sam poteza po igraču je neriješeno.",
+    "versusTextSelectPiece": "Odaberi žeton",
+    "versusTextSelectDestination": "Odaberi prazno polje",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Po tri karte i tri štiha. Pobjeđuje najjači adut, inače najjača karta u boji izlaza. Pobjednik otvara sljedeći štih. Džoker pobjeđuje sve. Ak"
+      "o se odigraju dva, pobjeđuje prvi.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Pobjeđuje onaj s više štihova.",
+    "versusTextBriscaTrump": "Adut",
+    "versusTextBriscaShowHand": "Pokaži moje karte",
+    "versusTextBriscaNextTrick": "Sljedeći štih",
+    "versusTextSecretSum": "Tajni zbir",
+    "versusTextSecretSumInfo":
+      "Svako tajno bira broj od 1 do 3 i pogađa zbir dva broja, od 2 do 6. Najbliži pokušaj pobjeđuje. Ista razlika znači neriješeno.",
+    "versusTextSecretNumber": "Tajni broj",
+    "versusTextTotalGuess": "Pogodi zbir",
+    "versusTextConfirmChoice": "Potvrdi",
     "versusTextBoardMatch": "---- i ---- se suočavaju u igri ****",
     "versusTextCard": "Karta",
     "versusTextCardMatch": "Odgovarajuće karte",
@@ -5413,7 +5650,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Guanya amb cadascun dels quatre patges.",
     "achievementDescription_horse_race_played": "Comença una cursa de cavalls.",
     "achievementDescription_impostor_role_master": "Guanya a Impostor amb el mateix jugador com a civil, impostor i infiltrat.",
-    "achievementDescription_minigame_explorer": "Juga als 13 minijocs des de la galeria de minijocs.",
+    "achievementDescription_minigame_explorer": "Juga als 17 minijocs des de la galeria de minijocs.",
     "achievementDescription_most_likely_legend": "Descobriu tots els missatges més probables.",
     "achievementDescription_never_100": "Descobreix 100 frases de Jo mai mai.",
     "achievementDescription_never_300": "Descobreix 300 frases de Jo mai mai.",
@@ -5674,6 +5911,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Pols",
     "versusTextArmWrestleInfo": "Recolzeu els colzes en una taula estable, agafeu-vos de la mà i intenteu abaixar la mà rival. Pareu si fa mal.",
     "versusTextBetPrompt": "Qui creieu que guanyarà? Feu les vostres apostes!",
+    "versusTextConnectFour": "4 en ratlla",
+    "versusTextConnectFourInfo": "Deixa caure una fitxa en una columna. Guanya qui n’alineï quatre en horitzontal, vertical o diagonal.",
+    "versusTextSlidingTicTacToe": "3 en ratlla amb tres fitxes",
+    "versusTextSlidingTicTacToeInfo":
+      "Col·loqueu tres fitxes cadascú i moveu-les durant un màxim de cinc torns més. Mou una fitxa teva a qualsevol casella buida. Tres en ratlla gu"
+      "anya. Després de vuit torns per jugador, empat.",
+    "versusTextSelectPiece": "Tria una fitxa",
+    "versusTextSelectDestination": "Tria una casella buida",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tres cartes per jugador, tres bases. Guanya el trumfo més alt o la carta més alta del pal de sortida. Qui guanya surt després. El comodí ho g"
+      "uanya tot. Si en surten dos, guanya el primer.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Guanya qui aconsegueixi més bases.",
+    "versusTextBriscaTrump": "Trumfo",
+    "versusTextBriscaShowHand": "Mostra’m la mà",
+    "versusTextBriscaNextTrick": "Base següent",
+    "versusTextSecretSum": "Suma secreta",
+    "versusTextSecretSumInfo":
+      "Trieu en secret un nombre de l’1 al 3 i endevineu la suma dels dos nombres, del 2 al 6. Guanya qui s’hi acosta més. A la mateixa distància, e"
+      "mpat.",
+    "versusTextSecretNumber": "Nombre secret",
+    "versusTextTotalGuess": "Endevina la suma",
+    "versusTextConfirmChoice": "Confirma",
     "versusTextBoardMatch": "---- i ---- s'enfronten a ****",
     "versusTextCard": "Carta",
     "versusTextCardMatch": "Cartes coincidents",
@@ -6183,7 +6442,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_playTime": "ᏗᏁᏟᏴᏍᏗ ᎢᏳᎪᏗ",
     "achievementDescription_filthy_rich": "1,000 ᎬᏅᏅᎢ ᎢᏧᎳᎭ ᏣᏤᎵ ᎨᏎᏍᏗ.",
     "achievementDescription_impostor_role_master": "ᎦᏰᎪᎩ ᏗᏁᎶᏗᏱ ᎾᏍᎩᏉ ᏌᏊ ᏗᏁᎶᏗᏍᎩ ᎠᏎ ᎠᎶᏍᎨᏍᏗ ᏦᎢ ᏧᏓᎴᏅᏓ ᎢᏳᏍᏗ: ᎤᏂᏙᎩ, ᎦᏰᎪᎩ, ᎠᎴ ᎤᏕᎵᏓ ᏗᏁᏟᏴᏍᏗ.",
-    "achievementDescription_minigame_explorer": "ᏧᏍᏗ ᏗᏁᎶᏗ ᏗᏑᏰᏍᏗᏱ ᏂᎦᏓ 13 ᏧᏍᏗ ᏗᏁᎶᏗ ᏔᏁᏓ.",
+    "achievementDescription_minigame_explorer": "ᏧᏍᏗ ᏗᏁᎶᏗ ᏗᏑᏰᏍᏗᏱ ᏂᎦᏓ 17 ᏧᏍᏗ ᏗᏁᎶᏗ ᏔᏁᏓ.",
     "achievementTitle_filthy_rich": "ᎤᏣᏘ ᎤᏪᎿᎢᏳ",
     "achievementTitle_impostor_role_master": "ᏂᎦᏓ ᏗᎾᏁᎶᎲᏍᎩ ᎢᏳᏍᏗ ᎠᏏᎾᎭ",
     "achievementTitle_minigame_explorer": "ᏧᏍᏗ ᏗᏁᎶᏗ ᏧᏲᎲᏍᎩ",
@@ -6222,6 +6481,25 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_title": "ᏗᏓᎪᎾᏙᏗ ᎠᏓᎾᏅ",
     "supportOnlineProjects": "ᏰᎵᏉ ᏱᏍᎩᏍᏕᎳ ᏓᎩᎸᏫᏍᏓᏁᎲᎢ ᏂᎪᎯᎸ ᏓᏏᎳᏕᏫᏒ ᎨᏎᏍᏗ!",
     "versusTextArmWrestleInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎠᎩᏳᏍᎨᏂ ᎤᎵᏂᎩᏓ ᎦᏍᎩᎶᎢ ᎦᎾᎥᏍᎦ. ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎤᏬᏰᏂ ᎠᏍᏓᏯ ᎯᏂᏯ, ᎡᎳᏗ ᏣᏐᏅᏍᏙᏗ ᎭᏁᎸᏓ. ᎢᏳᏃ ᏱᏤᎯᏍᏓᏁᎭ, ᎾᏞᎬᏊ ᎭᎴᏫᏍᏔ.",
+    "versusTextConnectFour": "4 ᏌᏊ ᎤᏓᏅᏅᎢ",
+    "versusTextSlidingTicTacToe": "X/O · 3 ᏗᎪᏪᎳᏅᎯ",
+    "versusTextSelectPiece": "ᏗᎪᏪᎳᏅᎯ ᎯᏝᏫ",
+    "versusTextSelectDestination": "ᎠᏰᎵ ᎦᏅᏅᎢ ᎯᏝᏫ",
+    "versusTextBrisca": "Brisca",
+    "versusTextConnectFourInfo": "ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎭᏓᏁᎵᏴᏍᏓ. ᏌᏊ ᏗᎪᏪᎳᏅᎯ ↓. ᎢᎬᏱ 4 ᏧᏤᎵ ᏗᎪᏪᎳᏅᎯ ᏌᏊ ᎤᏓᏅᏅᎢ ᏚᏁᏒ ᎠᏓᏠᏍᎪᎢ (↔ ↕ ↗ ↘).",
+    "versusTextSlidingTicTacToeInfo":
+      "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ: 1–3 ᎤᏟᎢ · 3 ᏗᎪᏪᎳᏅᎯ. 4–8 ᎤᏟᎢ · ᏣᏤᎵ ᏗᎪᏪᎳᏅᎯ ᎯᏝᏫ → ᎠᏰᎵ ᎦᏅᏅᎢ ᎯᏝᏫ. ᎢᎬᏱ 3 ᏧᏤᎵ ᏗᎪᏪᎳᏅᎯ ᏌᏊ ᎤᏓᏅᏅᎢ ᏚᏁᏒ ᎠᏓᏠᏍᎪᎢ. 8/8 → ᎤᏠᏱ!",
+    "versusTextBriscaTrump": "ᎤᏟ ᎦᎸᎳᏗ ᏗᏆᎴᎷ ᏣᏔᏅ",
+    "versusTextBriscaInfo":
+      "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ 3 ᏗᏆᎾᏲᏍᏗ ᏚᎭ. ᎦᏪᏟᏍᎩ › ᎤᏟ ᎦᎸᎳᏗ ᏗᏆᎴᎷ ᏣᏔᏅ › ᎢᎬᏱ ᏆᎴᎷ ᏣᏔᏅ. 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. 2 ᎦᏪᏟᏍᎩ → ᎢᎬᏱ ᎠᏓᏠᏍᎪᎢ. ᎤᏓᏠᏒ → ᎢᎬᏱ ᎤᏟ"
+      "Ꭲ. 3 ᎢᏳᏩᎦᏘ ᏗᎾᏁᎶᎲᎢ, ᏔᎵ ᎢᏳᏩᎦᏘ ᎤᏓᏠᏒ ᎾᏍᎩ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextSecretSumInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎤᏕᎵᏓ 1–3 ᎠᏑᏰᏍᎪ. ᏗᎦᏟᏌᏅ ᎯᏰᎵᏎᎭ (2–6). ᏂᎦᏓ ᏘᏯᏎᎧ. ᏗᎦᏟᏌᏅ ᎤᏟ ᎾᎥᏂ ᎤᏰᎸᏒ ᎠᏓᏠᏍᎪᎢ. ᎢᏳᏃ ᏧᏠᏱ ᎾᎥᏂ, ᎥᏝ ᎩᎶ ᏯᏓᏠᏍᎪᎢ.",
+    "versusTextConfirmChoice": "ᎦᎫᏍᏛᏗ",
+    "versusTextBriscaShowHand": "ᎠᎩ ᏗᏆᎴᎷ ᎯᎪᏩᏘ",
+    "versusTextBriscaNextTrick": "ᎤᎵᏍᏆᏗ ᎤᎾᏙᏢᏒ",
+    "versusTextSecretSum": "ᎤᏕᎵᏓ ᏗᎦᏟᏌᏅ",
+    "versusTextSecretNumber": "ᎤᏕᎵᏓ ᏗᏎᏍᏗ",
+    "versusTextTotalGuess": "ᏗᎦᏟᏌᏅ",
     "versusTextCardMatchInfo":
       "20 ᏗᏎᏢ ᎢᎪᎯᏓ ᏔᎵ ᏗᏆᎾᏲᏍᏗ ᏘᎧᎾᎦ. ᎢᏳᏃ ᎢᏗᎦᎢ ᏱᎩ ᏧᎬᏩᎶᏗ, ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎠᏏ ᎤᏐᏅᏍᏔᏅᎾ ᏣᏤᎵ ᎠᏐᏅᏍᏙᏗ ᎭᏐᏅᏍᏓ. ᏚᏳᎪᏛ ᎢᎬᏱ ᎭᏐᏅᏍᏔᏅᏃ +1 ᎦᏅᏅᎢ. ᏧᏓᎴᎿᎢ ᎨᏒ ᎭᏐᏅᏍᏔᏅᏃ −1 ᎦᏅᏅᎢ. ᎤᏟ "
       "ᎢᎦᎢ ᏗᎦᏅᏅᎢ ᏚᎲ ᎠᏓᏠᏍᎪᎢ.",
@@ -6336,7 +6614,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Vyhrajte s každou ze čtyř barev.",
     "achievementDescription_horse_race_played": "Začněte závodit na koních.",
     "achievementDescription_impostor_role_master": "Ve hře Podvodník vyhraj se stejným hráčem jako civilista, podvodník i infiltrátor.",
-    "achievementDescription_minigame_explorer": "Zahraj si všech 13 miniher z galerie.",
+    "achievementDescription_minigame_explorer": "Zahraj si všech 17 miniher z galerie.",
     "achievementDescription_most_likely_legend": "Objevte všechny nejpravděpodobnější výzvy.",
     "achievementDescription_never_100": "Objevte 100 výzev, které jsem nikdy neměl.",
     "achievementDescription_never_300": "Objevte 300 výzev Nikdy jsem nikdy.",
@@ -6598,6 +6876,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Položte lokty na stabilní stůl, sepněte ruce a pokuste se snížit ruku druhého hráče. Okamžitě přestaňte, pokud to bolí.",
     "versusTextBetPrompt": "Kdo podle vás vyhraje? Umístěte své sázky!",
+    "versusTextConnectFour": "Čtyři v řadě",
+    "versusTextConnectFourInfo": "Vhoď žeton do sloupce. Vyhrává řada čtyř vodorovně, svisle nebo šikmo.",
+    "versusTextSlidingTicTacToe": "Piškvorky se třemi žetony",
+    "versusTextSlidingTicTacToeInfo":
+      "Položte po třech žetonech, pak má každý až pět přesunů. Přesuň svůj žeton na libovolné volné pole. Tři v řadě vyhrávají. Po osmi tazích každé"
+      "ho je remíza.",
+    "versusTextSelectPiece": "Vyber žeton",
+    "versusTextSelectDestination": "Vyber volné pole",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Každý má tři karty, hrají se tři zdvihy. Vyhrává nejvyšší trumf, jinak nejvyšší karta vynesené barvy. Vítěz vynáší příště. Žolík přebíjí vše."
+      " Ze dvou žolíků vyhrává první.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Vyhrává nejvíc zdvihů.",
+    "versusTextBriscaTrump": "Trumf",
+    "versusTextBriscaShowHand": "Ukázat moje karty",
+    "versusTextBriscaNextTrick": "Další zdvih",
+    "versusTextSecretSum": "Tajný součet",
+    "versusTextSecretSumInfo":
+      "Každý tajně vybere číslo od 1 do 3 a odhadne součet obou čísel od 2 do 6. Vyhrává nejbližší odhad. Stejná odchylka znamená remízu.",
+    "versusTextSecretNumber": "Tajné číslo",
+    "versusTextTotalGuess": "Odhadni součet",
+    "versusTextConfirmChoice": "Potvrdit",
     "versusTextBoardMatch": "---- a ---- se utkají ve hře ****",
     "versusTextCard": "Karta",
     "versusTextCardMatch": "Odpovídající karty",
@@ -6820,7 +7119,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Тӑватӑ костюмран кашнинпех ҫӗнтерӗр.",
     "achievementDescription_horse_race_played": "Лаша чупӑвӗ пуҫла.",
     "achievementDescription_impostor_role_master": "Ултавҫӑ вылявӗнче пӗр выляканпа гражданин, ултавҫӑ тата вӑрттӑн вылякан пулса ҫӗнтер.",
-    "achievementDescription_minigame_explorer": "Пӗчӗк вылявсен галерейинчи 13 вылява пурне те выля.",
+    "achievementDescription_minigame_explorer": "Пӗчӗк вылявсен галерейинчи 17 вылява пурне те выля.",
     "achievementDescription_most_likely_legend": "Кашни чи шанчӑклӑ ыйтӑва уҫӑр.",
     "achievementDescription_never_100": "100 нихҫан та эпӗ нихҫан та пулман ыйтусене тупӑр.",
     "achievementDescription_never_300": "300 нихҫан та эпӗ нихҫан та пулман ыйтусене тупӑр.",
@@ -7081,6 +7380,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Чавсасене ҫирӗп сӗтел ҫине хурӑр, алӑсене тытӑр та тепӗр выляканӑн аллине антарма тӑрӑшӑр. Ыратсан ҫийӗнчех чарӑнӑр.",
     "versusTextBetPrompt": "Кам ҫӗнтерӗ тесе шутлатӑр? Ставкӑсем тӑвӑр!",
+    "versusTextConnectFour": "Kuatu na fila",
+    "versusTextConnectFourInfo": "Dexa un pisa kai na un koluna. Ken ki faze kuatu na fila na orizontal, na vertikal ô na diagonal ta ganha.",
+    "versusTextSlidingTicTacToe": "Três na fila ku três piskas",
+    "versusTextSlidingTicTacToeInfo":
+      "Kada un ta poi três piskas, dipôs ta muda ses piskas ti sinku bês. Muda un piskas di bo pa un kuadradu bazi. Três na fila ta ganha. Oitu joga"
+      "das pa kada un sen ganhador ta da impati.",
+    "versusTextSelectPiece": "Skodje un piskas",
+    "versusTextSelectDestination": "Skodje un kuadradu bazi",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Três karta pa kada un, três ronda. Trunfu mas forti ta ganha. Si ka ten trunfu, karta mas forti di naipi ki abri ta ganha. Ken ki ganha, ta k"
+      "umesa otu ronda. Joker ta ganha tudu. Si sai dos, primeru ta ganha.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ken ki ganha mas ronda ta ganh"
+      "a.",
+    "versusTextBriscaTrump": "Trunfu",
+    "versusTextBriscaShowHand": "Mostra nha kartas",
+    "versusTextBriscaNextTrick": "Próximu ronda",
+    "versusTextSecretSum": "Soma skondidu",
+    "versusTextSecretSumInfo":
+      "Kada un ta skodje na segredu un númeru di 1 a 3 i ta tenta adivinha soma di kes dos númeru, di 2 a 6. Ken ki txiga mas pertu ta ganha. Si dis"
+      "tánsia é igual, é impati.",
+    "versusTextSecretNumber": "Númeru skondidu",
+    "versusTextTotalGuess": "Adivinha soma",
+    "versusTextConfirmChoice": "Konfirma",
     "versusTextBoardMatch": "---- тата ---- **** вăйăра ăмăртса выляççĕ",
     "versusTextCard": "Карточка",
     "versusTextCardMatch": "Пӗр пек карточкӑсем",
@@ -7294,7 +7616,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Ennill gyda phob un o'r pedair siwt.",
     "achievementDescription_horse_race_played": "Dechrau ras geffylau.",
     "achievementDescription_impostor_role_master": "Yn Impostor, enilla fel sifiliad, twyllwr ac ymdreiddydd gyda’r un chwaraewr.",
-    "achievementDescription_minigame_explorer": "Chwaraea bob un o’r 13 gêm fach yn yr oriel gemau bach.",
+    "achievementDescription_minigame_explorer": "Chwaraea bob un o’r 17 gêm fach yn yr oriel gemau bach.",
     "achievementDescription_most_likely_legend": "Darganfyddwch bob anogwr Mwyaf Tebygol.",
     "achievementDescription_never_100": "Darganfyddwch 100 o anogwyr Nad ydw i Erioed.",
     "achievementDescription_never_300": "Darganfyddwch 300 o anogwyr Nad ydw i Erioed.",
@@ -7557,6 +7879,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Rhowch eich penelinoedd ar fwrdd sefydlog, claspiwch eich dwylo a cheisiwch ostwng llaw'r chwaraewr arall. Stopiwch ar unwaith os yw'n brifo.",
     "versusTextBetPrompt": "Pwy ydych chi'n meddwl fydd yn ennill? Rhowch eich betiau!",
+    "versusTextConnectFour": "Pedwar mewn rhes",
+    "versusTextConnectFourInfo": "Gollynga ddarn i golofn. Mae pedwar mewn rhes lorweddol, fertigol neu letraws yn ennill.",
+    "versusTextSlidingTicTacToe": "Croes a chylch â thri darn",
+    "versusTextSlidingTicTacToeInfo":
+      "Rhowch dri darn yr un, wedyn symudwch hyd at bum gwaith yr un. Symuda un o dy ddarnau i unrhyw sgwâr gwag. Mae tri mewn rhes yn ennill. Gêm g"
+      "yfartal ar ôl wyth tro yr un.",
+    "versusTextSelectPiece": "Dewis ddarn",
+    "versusTextSelectDestination": "Dewis sgwâr gwag",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tri cherdyn yr un, tri thric. Y trwmp uchaf sy’n ennill, neu gerdyn uchaf siwt y cerdyn cyntaf. Yr enillydd sy’n arwain nesaf. Mae’r jôcwr yn"
+      " curo popeth. Os defnyddir dau, y cyntaf sy’n ennill.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Y mwyaf o driciau sy’n ennill.",
+    "versusTextBriscaTrump": "Trwmp",
+    "versusTextBriscaShowHand": "Dangos fy nghardiau",
+    "versusTextBriscaNextTrick": "Y tric nesaf",
+    "versusTextSecretSum": "Swm cudd",
+    "versusTextSecretSumInfo":
+      "Mae pob un yn dewis rhif o 1 i 3 yn gyfrinachol ac yn dyfalu swm y ddau rif, o 2 i 6. Y dyfaliad agosaf sy’n ennill. Mae pellter cyfartal yn "
+      "gêm gyfartal.",
+    "versusTextSecretNumber": "Rhif cudd",
+    "versusTextTotalGuess": "Dyfalu’r swm",
+    "versusTextConfirmChoice": "Cadarnhau",
     "versusTextBoardMatch": "Mae ---- a ---- yn cystadlu yn ****",
     "versusTextCard": "Cerdyn",
     "versusTextCardMatch": "Cardiau paru",
@@ -7776,7 +8120,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Vind med hver af de fire kulører.",
     "achievementDescription_horse_race_played": "Start et hestevæddeløb.",
     "achievementDescription_impostor_role_master": "Vind i Impostor med samme spiller som civil, bedrager og infiltrator.",
-    "achievementDescription_minigame_explorer": "Spil alle 13 minispil fra galleriet.",
+    "achievementDescription_minigame_explorer": "Spil alle 17 minispil fra galleriet.",
     "achievementDescription_most_likely_legend": "Opdag alle de mest sandsynlige prompter.",
     "achievementDescription_never_100": "Opdag 100 udsagn i Jeg har aldrig.",
     "achievementDescription_never_300": "Opdag 300 udsagn i Jeg har aldrig.",
@@ -8036,6 +8380,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Placer dine albuer på et stabilt bord, spænd hænderne og prøv at sænke den anden spillers hånd. Stop med det samme, hvis det gør ondt.",
     "versusTextBetPrompt": "Hvem tror du vinder? Placer dine indsatser!",
+    "versusTextConnectFour": "Fire på stribe",
+    "versusTextConnectFourInfo": "Lad en brik falde ned i en kolonne. Fire på stribe vandret, lodret eller diagonalt vinder.",
+    "versusTextSlidingTicTacToe": "Kryds og bolle med tre brikker",
+    "versusTextSlidingTicTacToeInfo":
+      "Placér tre brikker hver, og flyt så en af dine brikker til et tomt felt op til fem gange hver. Tre på stribe vinder. Efter otte træk hver er "
+      "det uafgjort.",
+    "versusTextSelectPiece": "Vælg en brik",
+    "versusTextSelectDestination": "Vælg et tomt felt",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tre kort hver, tre stik. Højeste trumf vinder, ellers højeste kort i udspilsfarven. Vinderen spiller ud næste gang. Jokeren slår alt. Spilles"
+      " begge, vinder den første.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Flest stik vinder.",
+    "versusTextBriscaTrump": "Trumf",
+    "versusTextBriscaShowHand": "Vis mine kort",
+    "versusTextBriscaNextTrick": "Næste stik",
+    "versusTextSecretSum": "Hemmelig sum",
+    "versusTextSecretSumInfo":
+      "Vælg hver et hemmeligt tal fra 1 til 3, og gæt summen af de to tal, fra 2 til 6. Nærmeste gæt vinder. Lige tæt giver uafgjort.",
+    "versusTextSecretNumber": "Hemmeligt tal",
+    "versusTextTotalGuess": "Gæt summen",
+    "versusTextConfirmChoice": "Bekræft",
     "versusTextBoardMatch": "---- og ---- dyster i ****",
     "versusTextCard": "Kort",
     "versusTextCardMatch": "Matchende kort",
@@ -8249,7 +8614,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Gewinnen Sie mit jeder der vier Farben.",
     "achievementDescription_horse_race_played": "Starten Sie ein Pferderennen.",
     "achievementDescription_impostor_role_master": "Gewinne in Impostor mit demselben Spieler als Zivilist, Hochstapler und Undercover-Agent.",
-    "achievementDescription_minigame_explorer": "Spiele alle 13 Minispiele aus der Minispielgalerie.",
+    "achievementDescription_minigame_explorer": "Spiele alle 17 Minispiele aus der Minispielgalerie.",
     "achievementDescription_most_likely_legend": "Entdecken Sie jede höchstwahrscheinliche Eingabeaufforderung.",
     "achievementDescription_never_100": "Entdecken Sie 100 Aufforderungen, die ich noch nie gemacht habe.",
     "achievementDescription_never_300": "Entdecken Sie 300 „Ich habe noch nie“-Eingabeaufforderungen.",
@@ -8511,6 +8876,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Stützt die Ellbogen auf einen stabilen Tisch und drückt die Hand des anderen nach unten. Hört bei Schmerzen sofort auf.",
     "versusTextBetPrompt": "Wer wird gewinnen? Gebt eure Tipps ab!",
+    "versusTextConnectFour": "Vier in einer Reihe",
+    "versusTextConnectFourInfo": "Lass einen Stein in eine Spalte fallen. Vier waagerecht, senkrecht oder diagonal in einer Reihe gewinnen.",
+    "versusTextSlidingTicTacToe": "Drei in einer Reihe mit Zugphase",
+    "versusTextSlidingTicTacToeInfo":
+      "Setzt je drei Steine und zieht dann je bis zu fünfmal. Ziehe einen eigenen Stein auf ein beliebiges freies Feld. Drei in einer Reihe gewinnen"
+      ". Nach acht Zügen pro Person endet die Partie unentschieden.",
+    "versusTextSelectPiece": "Stein wählen",
+    "versusTextSelectDestination": "Freies Feld wählen",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Je drei Karten, drei Stiche. Der höchste Trumpf sticht, sonst die höchste Karte der ausgespielten Farbe. Wer sticht, spielt als Nächstes aus."
+      " Der Joker schlägt alles, bei zwei Jokern gewinnt der erste.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Die meisten Stiche gewinnen.",
+    "versusTextBriscaTrump": "Trumpf",
+    "versusTextBriscaShowHand": "Meine Karten zeigen",
+    "versusTextBriscaNextTrick": "Nächster Stich",
+    "versusTextSecretSum": "Geheime Summe",
+    "versusTextSecretSumInfo":
+      "Jede Person wählt geheim eine Zahl von 1 bis 3 und schätzt die Summe beider Zahlen von 2 bis 6. Die nähere Schätzung gewinnt. Bei gleichem Ab"
+      "stand ist es unentschieden.",
+    "versusTextSecretNumber": "Geheimzahl",
+    "versusTextTotalGuess": "Summe schätzen",
+    "versusTextConfirmChoice": "Bestätigen",
     "versusTextBoardMatch": "---- und ---- treten in **** gegeneinander an",
     "versusTextCard": "Karte",
     "versusTextCardMatch": "Gleiche Karten",
@@ -8736,7 +9123,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Dobyjśo z kuždeju ze styrich kartowych barwow.",
     "achievementDescription_horse_race_played": "Zachopśo kóńske wuběgi.",
     "achievementDescription_impostor_role_master": "Dobyjśo we Wobšudniku ako cywilist, wobšudnik a zakšyty grajaŕ z tym samskim grajarjom.",
-    "achievementDescription_minigame_explorer": "Grajśo wšykne 13 minigrajow z galerije minigrajow.",
+    "achievementDescription_minigame_explorer": "Grajśo wšykne 17 minigrajow z galerije minigrajow.",
     "achievementDescription_most_likely_legend": "Wótkryjśo wšykne pšašanja „Chto jo nejskerjej...?“.",
     "achievementDescription_never_100": "Wótkryjśo 100 pšašanjow „Njejsom hyšći nigda“.",
     "achievementDescription_never_300": "Wótkryjśo 300 pšašanjow „Njejsom hyšći nigda“.",
@@ -8997,6 +9384,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "rucne śišća",
     "versusTextArmWrestleInfo": "Zepěrajśo łokśa wó stabilne blido a tłocćo ruku drugego dołoj. Pśestańśo pśi bólosćach ned.",
     "versusTextBetPrompt": "Chto dobydnjo? Wótedajśo swóje pokazki!",
+    "versusTextConnectFour": "Styri w rěźe",
+    "versusTextConnectFourInfo": "Spušć figuru do słupa. Styrje wałnje, padorownje abo diagonalnje w rěźe dobywaju.",
+    "versusTextSlidingTicTacToe": "Kśicka a kółka z tśimi figurami",
+    "versusTextSlidingTicTacToeInfo":
+      "Stajśo kuždy tśi figury a pótom suńśo až pěś razow kuždy. Suń swóju figuru na kužde prozne pólo. Tśi w rěźe dobywaju. Pó wósym śěgach kuždego"
+      " jo njerozsuźone.",
+    "versusTextSelectPiece": "Wubjeŕ figuru",
+    "versusTextSelectDestination": "Wubjeŕ prozne pólo",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Kuždy ma tśi kórty, graju se tśi štychy. Nejwušy trup dobywa, howac nejwuša kórta prědneje barwy. Dobytkaŕ wugra pśiducy štych. Joker wšykno "
+      "pśebija. Pśi dwěma jokeroma dobywa prědny.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Nejwěcej štychow dobywa.",
+    "versusTextBriscaTrump": "Trup",
+    "versusTextBriscaShowHand": "Pokaž móje kórty",
+    "versusTextBriscaNextTrick": "Pśiducy štych",
+    "versusTextSecretSum": "Pótajmna suma",
+    "versusTextSecretSumInfo":
+      "Kuždy wubjerjo pótajmje licbu wót 1 do 3 a pśibližnje póstaji sumu wobeju licbow wót 2 do 6. Nejbliša licba dobywa. Pśi jadnakej dalokosći jo"
+      " njerozsuźone.",
+    "versusTextSecretNumber": "Pótajmna licba",
+    "versusTextTotalGuess": "Zgódaś sumu",
+    "versusTextConfirmChoice": "Wobkšuśiś",
     "versusTextBoardMatch": "---- a ---- w **** pśeśiwo sebje grajotej",
     "versusTextCard": "kórta",
     "versusTextCardMatch": "samske kórty",
@@ -9205,7 +9614,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "རྟ་རྒྱུག་འགོ་བཙུགས།",
     "achievementDescription_impostor_role_master":
       "རྫུས་མ་བཟོ་མིའི་རྩེད་མོ་ནང་རྩེད་མི་གཅིག་གིས་མི་སེར་དང་རྫུས་མ་བཟོ་མི་དེ་ལས་གསང་བའི་རྩེད་མི་སྦེ་རྒྱལ་ཁ་ཐོབ།",
-    "achievementDescription_minigame_explorer": "རྩེད་མོ་ཆུང་ཀུའི་གནས་སྡུད་ནང་གི་རྩེད་མོ་ 13 ཆ་མཉམ་རྩེད།",
+    "achievementDescription_minigame_explorer": "རྩེད་མོ་ཆུང་ཀུའི་གནས་སྡུད་ནང་གི་རྩེད་མོ་ 17 ཆ་མཉམ་རྩེད།",
     "achievementDescription_most_likely_legend": "མང་ཤོས་འབྱུང་སྲིད་པའི་བརྡ་སྟོན་རེ་རེ་བཞིན་འཚོལ་ཞིབ་འབད།",
     "achievementDescription_never_100": "Discover 100 ནམ་ཡང་ང་གིས་ནམ་ཡང་བརྡ་སྟོན།",
     "achievementDescription_never_300": "Discover 300 ནམ་ཡང་ ང་གིས་ ནམ་ཡང་ བརྡ་སྟོན་འབད་མ་ཚུགས།",
@@ -9470,6 +9879,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ཁྱོད་ཀྱི་གཞུ་དབྱིབས་ཚུ་ བརྟན་ཏོག་ཏོ་ཡོད་པའི་ ཐིག་ཁྲམ་གུ་བཀལ་ཏེ་ ལགཔ་བསྡམ་ཞིནམ་ལས་ གཞན་མི་རྩེད་འགྲན་པ་གི་ལགཔ་འདི་ མར་ཕབ་འབད་ནི་གི་དཔའ་བཅམ། གལ་"
       "སྲིད་ན་ཚ་བྱུང་པ་ཅིན་ དེ་འཕྲོ་ལས་བཀག་དགོ།",
     "versusTextBetPrompt": "ཁྱོད་ཀྱིས་ག་ལུ་རྒྱལ་ཁ་ཐོབ་འོང་ཟེར་མནོཝ་སྨོ? ཁྱོད་ཀྱི་བརྩོན་འགྲུས་བཙུགས།",
+    "versusTextConnectFour": "གྱལ་གཅིག་ནང་བཞི།",
+    "versusTextConnectFourInfo": "རྡོག་གཅིག་ཀེ་རིམ་ནང་བཀོ། ཐད་ཀར་ ཡར་མར་ ཡང་ན་ གསེག་ཐིག་ནང་རྡོག་བཞི་གྱལ་བསྒྲིགས་མི་རྒྱལ།",
+    "versusTextSlidingTicTacToe": "རྡོག་གསུམ་གྱི་རྩེདམོ།",
+    "versusTextSlidingTicTacToeInfo":
+      "རང་རང་གིས་རྡོག་གསུམ་གསུམ་བཞག དེ་ལས་ཐེངས་ལྔ་ཚུན་རང་གི་རྡོག་སྒྲོམ་སྟོངམ་གང་རུང་ནང་སྤོ། གྱལ་གཅིག་ནང་གསུམ་བསྒྲིགས་མི་རྒྱལ། རང་རང་གི་ཐེངས་བརྒྱད་ཚང"
+      "་པ་ཅིན་འདྲ་མཉམ་ཨིན།",
+    "versusTextSelectPiece": "རྡོག་གདམ།",
+    "versusTextSelectDestination": "སྒྲོམ་སྟོངམ་གདམ།",
+    "versusTextBrisca": "བྲིས་ཀ།",
+    "versusTextBriscaInfo":
+      "རེ་རེ་ལུ་ཤོག་བྱང་གསུམ་རེ། རྩེ་རིམ་གསུམ་ཨིན། ཤོག་བྱང་རྒྱལ་རིགས་ཀྱི་མཐོ་ཤོས་རྒྱལ། རྒྱལ་རིགས་མེད་པ་ཅིན་འགོ་བཙུགས་ཀྱི་རིགས་ནང་གི་མཐོ་ཤོས་རྒྱལ། རྒ"
+      "ྱལ་མི་གིས་ཤུལ་མམ་འགོ་བཙུགས། ཇོ་ཀར་གྱིས་ག་ར་ལས་རྒྱལ། གཉིས་ཐོན་པ་ཅིན་དང་པ་རྒྱལ།\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. རྩེ་རིམ་མང་ཤོས་རྒྱལ་"
+      "མི་གིས་རྒྱལ།",
+    "versusTextBriscaTrump": "རྒྱལ་རིགས།",
+    "versusTextBriscaShowHand": "ངེའི་ཤོག་བྱང་སྟོན།",
+    "versusTextBriscaNextTrick": "རྩེ་རིམ་ཤུལ་མམ།",
+    "versusTextSecretSum": "གསང་བའི་བསྡོམས།",
+    "versusTextSecretSumInfo":
+      "རེ་རེ་གིས་ 1 ལས་ 3 ཚུན་གྱི་ཨང་གསང་བར་གདམ། གཉིས་ཀྱི་བསྡོམས་ 2 ལས་ 6 ཚུན་ཚོད་དཔག ཉེ་ཤོས་རྒྱལ། ཁྱད་པར་འདྲ་བ་ཅིན་འདྲ་མཉམ་ཨིན།",
+    "versusTextSecretNumber": "གསང་བའི་ཨང་།",
+    "versusTextTotalGuess": "བསྡོམས་ཚོད་དཔག",
+    "versusTextConfirmChoice": "ངོས་ལེན།",
     "versusTextBoardMatch": "---- དང་ ---- གིས་ **** ནང་འགྲན་བསྡུར་འབདཝ་ཨིན།",
     "versusTextCard": "ཤོག་བྱང་།",
     "versusTextCardMatch": "མཐུན་སྒྲིག་ཤོག་བྱང་ཚུ།",
@@ -9694,7 +10125,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Κερδίστε με καθένα από τα τέσσερα κοστούμια.",
     "achievementDescription_horse_race_played": "Ξεκινήστε μια ιπποδρομία.",
     "achievementDescription_impostor_role_master": "Στον Απατεώνα, κέρδισε με τον ίδιο παίκτη ως πολίτης, απατεώνας και μυστικός πράκτορας.",
-    "achievementDescription_minigame_explorer": "Παίξε και τα 13 μίνι παιχνίδια από τη συλλογή.",
+    "achievementDescription_minigame_explorer": "Παίξε και τα 17 μίνι παιχνίδια από τη συλλογή.",
     "achievementDescription_most_likely_legend": "Ανακαλύψτε κάθε Πιθανότατο μήνυμα.",
     "achievementDescription_never_100": "Ανακαλύψτε 100 υποδείξεις Ποτέ δεν έχω.",
     "achievementDescription_never_300": "Ανακαλύψτε 300 υποδείξεις Ποτέ δεν έχω.",
@@ -9957,6 +10388,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Τοποθετήστε τους αγκώνες σας σε ένα σταθερό τραπέζι, σφίξτε τα χέρια και προσπαθήστε να χαμηλώσετε το χέρι του άλλου παίκτη. Σταματήστε αμέσω"
       "ς αν πονάει.",
     "versusTextBetPrompt": "Ποιος πιστεύετε ότι θα κερδίσει; Τοποθετήστε τα στοιχήματά σας!",
+    "versusTextConnectFour": "Τέσσερα στη σειρά",
+    "versusTextConnectFourInfo": "Ρίξε ένα πούλι σε μια στήλη. Κερδίζει όποιος βάλει τέσσερα στη σειρά οριζόντια, κάθετα ή διαγώνια.",
+    "versusTextSlidingTicTacToe": "Τρίλιζα με τρία πούλια",
+    "versusTextSlidingTicTacToeInfo":
+      "Τοποθετήστε από τρία πούλια και μετά κάντε έως πέντε μετακινήσεις ο καθένας. Μετακίνησε δικό σου πούλι σε οποιοδήποτε κενό τετράγωνο. Τρία στ"
+      "η σειρά κερδίζουν. Μετά από οκτώ κινήσεις ο καθένας το παιχνίδι λήγει ισόπαλο.",
+    "versusTextSelectPiece": "Διάλεξε πούλι",
+    "versusTextSelectDestination": "Διάλεξε κενό τετράγωνο",
+    "versusTextBrisca": "Μπρίσκα",
+    "versusTextBriscaInfo":
+      "Τρία φύλλα στον καθένα, τρεις μπάζες. Κερδίζει το μεγαλύτερο ατού ή, αν δεν υπάρχει, το μεγαλύτερο φύλλο του αρχικού χρώματος. Ο νικητής ανοί"
+      "γει την επόμενη μπάζα. Ο τζόκερ νικά τα πάντα. Από δύο τζόκερ, κερδίζει ο πρώτος.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Κερδίζουν οι περ"
+      "ισσότερες μπάζες.",
+    "versusTextBriscaTrump": "Ατού",
+    "versusTextBriscaShowHand": "Δείξε τα φύλλα μου",
+    "versusTextBriscaNextTrick": "Επόμενη μπάζα",
+    "versusTextSecretSum": "Μυστικό άθροισμα",
+    "versusTextSecretSumInfo":
+      "Ο καθένας διαλέγει κρυφά αριθμό από 1 έως 3 και μαντεύει το άθροισμα των δύο αριθμών, από 2 έως 6. Κερδίζει η πιο κοντινή πρόβλεψη. Ίδια απόκ"
+      "λιση σημαίνει ισοπαλία.",
+    "versusTextSecretNumber": "Μυστικός αριθμός",
+    "versusTextTotalGuess": "Μάντεψε το άθροισμα",
+    "versusTextConfirmChoice": "Επιβεβαίωση",
     "versusTextBoardMatch": "Ο/Η ---- και ο/η ---- αναμετρώνται στο ****",
     "versusTextCard": "Κάρτα",
     "versusTextCardMatch": "Κάρτες που ταιριάζουν",
@@ -10179,7 +10633,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Win with each of the four suits.",
     "achievementDescription_horse_race_played": "Start a horse race.",
     "achievementDescription_impostor_role_master": "In Impostor, win as a civilian, an impostor and an infiltrator with the same player.",
-    "achievementDescription_minigame_explorer": "Play all 13 minigames from the minigame gallery.",
+    "achievementDescription_minigame_explorer": "Play all 17 minigames from the minigame gallery.",
     "achievementDescription_most_likely_legend": "Discover every Most Likely prompt.",
     "achievementDescription_never_100": "Discover 100 Never Have I Ever prompts.",
     "achievementDescription_never_300": "Discover 300 Never Have I Ever prompts.",
@@ -10440,6 +10894,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Place your elbows on a stable table, clasp hands and try to lower the other player's hand. Stop immediately if it hurts.",
     "versusTextBetPrompt": "Who do you think will win? Place your bets!",
+    "versusTextConnectFour": "Four in a row",
+    "versusTextConnectFourInfo": "Drop a piece into a column. Make four in a row across, down or diagonally to win.",
+    "versusTextSlidingTicTacToe": "Sliding tic-tac-toe",
+    "versusTextSlidingTicTacToeInfo":
+      "Place three pieces each, then take up to five moves each. Move one of your pieces to any empty square. Three in a row wins. Otherwise it's a "
+      "draw after eight turns each.",
+    "versusTextSelectPiece": "Choose a piece",
+    "versusTextSelectDestination": "Choose an empty square",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Three cards each, three tricks. Highest trump wins, or highest card of the suit led. The winner leads next. Joker beats all. If both play one"
+      ", the first wins.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Most tricks wins.",
+    "versusTextBriscaTrump": "Trump",
+    "versusTextBriscaShowHand": "Show my hand",
+    "versusTextBriscaNextTrick": "Next trick",
+    "versusTextSecretSum": "Secret sum",
+    "versusTextSecretSumInfo":
+      "Each player secretly picks a number from 1 to 3 and guesses the sum of both picks from 2 to 6. The closest guess wins. An equal distance is a"
+      " draw.",
+    "versusTextSecretNumber": "Secret number",
+    "versusTextTotalGuess": "Guess the sum",
+    "versusTextConfirmChoice": "Confirm",
     "versusTextBoardMatch": "---- and ---- face off in ****",
     "versusTextCard": "Card",
     "versusTextCardMatch": "Matching cards",
@@ -10708,7 +11184,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Gana con cada uno de los cuatro palos.",
     "achievementDescription_horse_race_played": "Empieza una carrera de caballos.",
     "achievementDescription_impostor_role_master": "Gana en Impostor como civil, impostor e infiltrado con el mismo jugador.",
-    "achievementDescription_minigame_explorer": "Juega a los 13 minijuegos desde la galería de minijuegos.",
+    "achievementDescription_minigame_explorer": "Juega a los 17 minijuegos desde la galería de minijuegos.",
     "achievementDescription_most_likely_legend": "Descubre todas las frases de Quién es más probable.",
     "achievementDescription_never_100": "Descubre 100 frases de Yo nunca.",
     "achievementDescription_never_300": "Descubre 300 frases de Yo nunca.",
@@ -10968,6 +11444,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Pulso",
     "versusTextArmWrestleInfo": "Apoyad los codos en una mesa estable, agarraos de la mano e intentad bajar la mano rival. Parad si sentís dolor.",
     "versusTextBetPrompt": "¿Quién creéis que ganará? ¡Haced vuestras apuestas!",
+    "versusTextConnectFour": "4 en raya",
+    "versusTextConnectFourInfo": "Suelta una ficha en una columna. Gana quien alinee cuatro en horizontal, vertical o diagonal.",
+    "versusTextSlidingTicTacToe": "3 en raya con tres fichas",
+    "versusTextSlidingTicTacToeInfo":
+      "Colocad tres fichas cada uno y movedlas durante un máximo de cinco turnos más. Mueve una ficha tuya a cualquier hueco. Gana quien alinee tres"
+      ". Si nadie lo consigue tras ocho turnos por jugador, hay empate.",
+    "versusTextSelectPiece": "Elige una ficha",
+    "versusTextSelectDestination": "Elige un hueco",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tres cartas por jugador, tres bazas. Gana el triunfo más alto o la carta más alta del palo de salida. Quien gana sale después. El comodín gan"
+      "a a todo. Si salen dos, gana el primero.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Gana quien consiga más bazas.",
+    "versusTextBriscaTrump": "Triunfo",
+    "versusTextBriscaShowHand": "Ver mis cartas",
+    "versusTextBriscaNextTrick": "Siguiente baza",
+    "versusTextSecretSum": "Suma secreta",
+    "versusTextSecretSumInfo":
+      "Cada jugador elige en secreto un número del 1 al 3 y predice la suma de ambos números, del 2 al 6. Gana quien se acerque más. Si quedan igual"
+      " de cerca, hay empate.",
+    "versusTextSecretNumber": "Número secreto",
+    "versusTextTotalGuess": "Predice la suma",
+    "versusTextConfirmChoice": "Confirmar",
     "versusTextBoardMatch": "---- y ---- se enfrentan en ****",
     "versusTextCard": "Carta",
     "versusTextCardMatch": "Carta coincidente",
@@ -11288,7 +11786,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Võida iga nelja mastiga.",
     "achievementDescription_horse_race_played": "Alusta hobuste võidusõitu.",
     "achievementDescription_impostor_role_master": "Võida mängus Impostor sama mängijaga tsiviilisiku, petise ja salaagendina.",
-    "achievementDescription_minigame_explorer": "Mängi galeriist kõiki 13 minimängu.",
+    "achievementDescription_minigame_explorer": "Mängi galeriist kõiki 17 minimängu.",
     "achievementDescription_most_likely_legend": "Avastage kõik kõige tõenäolisemad juhised.",
     "achievementDescription_never_100": "Avastage 100 „Ma pole kunagi“ viipa.",
     "achievementDescription_never_300": "Avastage 300 Ma pole kunagi viipa.",
@@ -11550,6 +12048,26 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Asetage küünarnukid stabiilsele lauale, pange käed kinni ja proovige teise mängija käsi alla lasta. Lõpetage kohe, kui see valutab.",
     "versusTextBetPrompt": "Mis sa arvad, kes võidab? Tehke oma panused!",
+    "versusTextConnectFour": "Neli ritta",
+    "versusTextConnectFourInfo": "Kukuta nupp veergu. Võidab see, kes saab neli nuppu järjest rõhtsalt, püstiselt või diagonaalis.",
+    "versusTextSlidingTicTacToe": "Trips-traps-trull kolme nupuga",
+    "versusTextSlidingTicTacToeInfo":
+      "Pange kumbki kolm nuppu lauale ja tehke siis kumbki kuni viis liigutust. Liiguta oma nupp ükskõik millisele tühjale ruudule. Kolm järjest või"
+      "dab. Pärast kaheksat käiku mängija kohta on viik.",
+    "versusTextSelectPiece": "Vali nupp",
+    "versusTextSelectDestination": "Vali tühi ruut",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Kummalegi kolm kaarti, kolm tihi. Võidab suurim trump, trumbi puudumisel avamasti suurim kaart. Võitja käib järgmisena välja. Jokker võidab k"
+      "õik. Kahest jokkerist võidab esimene.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Võidab rohkem tihisid võtnu.",
+    "versusTextBriscaTrump": "Trump",
+    "versusTextBriscaShowHand": "Näita mu kaarte",
+    "versusTextBriscaNextTrick": "Järgmine tihi",
+    "versusTextSecretSum": "Salajane summa",
+    "versusTextSecretSumInfo": "Mõlemad valivad salaja arvu 1–3 ja arvavad nende summa 2–6. Võidab lähim pakkumine. Sama vahe korral on viik.",
+    "versusTextSecretNumber": "Salajane arv",
+    "versusTextTotalGuess": "Arva summa",
+    "versusTextConfirmChoice": "Kinnita",
     "versusTextBoardMatch": "---- ja ---- võistlevad mängus ****",
     "versusTextCard": "Kaart",
     "versusTextCardMatch": "Sobivad kaardid",
@@ -11763,7 +12281,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Irabazi lau paloetako bakoitzarekin.",
     "achievementDescription_horse_race_played": "Hasi zaldi lasterketa bat.",
     "achievementDescription_impostor_role_master": "Irabazi Inpostorean jokalari berarekin zibil, inpostore eta infiltratu gisa.",
-    "achievementDescription_minigame_explorer": "Jokatu 13 minijokoetan minijokoen galeriatik.",
+    "achievementDescription_minigame_explorer": "Jokatu 17 minijokoetan minijokoen galeriatik.",
     "achievementDescription_most_likely_legend": "Ezagutu itzazu ziurrenik gonbidapen guztiak.",
     "achievementDescription_never_100": "Ezagutu Nik inoiz ez jokoko 100 esaldi.",
     "achievementDescription_never_300": "Ezagutu Nik inoiz ez jokoko 300 esaldi.",
@@ -12024,6 +12542,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Jarri ukondoak mahai egonkor batean, lotu eskuak eta saiatu beste jokalariaren eskua jaisten. Gelditu berehala min egiten badu.",
     "versusTextBetPrompt": "Nork irabaziko duela uste duzu? Egin zure apustuak!",
+    "versusTextConnectFour": "Lau lerroan",
+    "versusTextConnectFourInfo": "Jaregin fitxa zutabe batean. Lerrokatu lau horizontalean, bertikalean edo diagonalean irabazteko.",
+    "versusTextSlidingTicTacToe": "Hiru lerroan, hiru fitxarekin",
+    "versusTextSlidingTicTacToeInfo":
+      "Jarri hiruna fitxa eta, ondoren, egin gehienez bosna mugimendu. Mugitu zure fitxa bat edozein lauki hutsetara. Hiru lerroan jartzen dituenak "
+      "irabazten du. Zortzi txanda bakoitzeko eta lerrorik ez badago, berdinketa.",
+    "versusTextSelectPiece": "Aukeratu fitxa bat",
+    "versusTextSelectDestination": "Aukeratu lauki huts bat",
+    "versusTextBrisca": "Briska",
+    "versusTextBriscaInfo":
+      "Hiruna karta, hiru esku. Karta nagusien paloko altuenak irabazten du; bestela, irteerako paloko altuenak. Irabazleak hurrengo eskua irekitzen"
+      " du. Komodinak denak garaitzen ditu; bi badira, lehenak irabazten du.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Esku gehien irabazten dituen"
+      "ak irabazten du partida.",
+    "versusTextBriscaTrump": "Palo nagusia",
+    "versusTextBriscaShowHand": "Erakutsi nire kartak",
+    "versusTextBriscaNextTrick": "Hurrengo eskua",
+    "versusTextSecretSum": "Batura sekretua",
+    "versusTextSecretSumInfo":
+      "Bakoitzak ezkutuan 1etik 3ra zenbaki bat aukeratzen du eta bien batura asmatzen saiatzen da, 2tik 6ra. Hurbilen dagoenak irabazten du; distan"
+      "tzia bera badute, berdinketa.",
+    "versusTextSecretNumber": "Zenbaki sekretua",
+    "versusTextTotalGuess": "Asmatu batura",
+    "versusTextConfirmChoice": "Berretsi",
     "versusTextBoardMatch": "---- eta ---- elkarren aurka lehiatuko dira **** jokoan",
     "versusTextCard": "Txartela",
     "versusTextCardMatch": "Bat datozen txartelak",
@@ -12239,7 +12780,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "با هر چهار کت و شلوار برنده شوید.",
     "achievementDescription_horse_race_played": "یک مسابقه اسب دوانی را شروع کنید.",
     "achievementDescription_impostor_role_master": "در بازی شیاد با یک بازیکن در هر سه نقش شهروند، شیاد و نفوذی برنده شو.",
-    "achievementDescription_minigame_explorer": "هر ۱۳ بازی کوچک را از گالری بازی‌ها انجام بده.",
+    "achievementDescription_minigame_explorer": "هر ۱۷ بازی کوچک را از گالری بازی‌ها انجام بده.",
     "achievementDescription_most_likely_legend": "هر درخواست محتمل را کشف کنید.",
     "achievementDescription_never_100": "کشف 100 درخواست هرگز هرگز.",
     "achievementDescription_never_300": "کشف 300 هرگز هرگز من هرگز.",
@@ -12500,6 +13041,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "آرنج های خود را روی یک میز ثابت قرار دهید، دست ها را ببندید و سعی کنید دست بازیکن دیگر را پایین بیاورید. در صورت درد فورا متوقف شوید.",
     "versusTextBetPrompt": "به نظر شما چه کسی برنده خواهد شد؟ شرط های خود را قرار دهید!",
+    "versusTextConnectFour": "چهارتایی",
+    "versusTextConnectFourInfo": "یک مهره در یکی از ستون‌ها بیندازید. با ردیف کردن چهار مهره به‌صورت افقی، عمودی یا مورب برنده شوید.",
+    "versusTextSlidingTicTacToe": "دوز با سه مهره",
+    "versusTextSlidingTicTacToeInfo":
+      "هر نفر سه مهره می‌گذارد و بعد حداکثر پنج بار یکی از مهره‌های خودش را به یک خانهٔ خالی می‌برد. سه مهره در یک خط برنده است. اگر پس از هشت نوبت "
+      "برای هر نفر کسی برنده نشود، بازی مساوی است.",
+    "versusTextSelectPiece": "یک مهره انتخاب کنید",
+    "versusTextSelectDestination": "یک خانهٔ خالی انتخاب کنید",
+    "versusTextBrisca": "بریسکا",
+    "versusTextBriscaInfo":
+      "هر نفر سه کارت دارد و سه دست بازی می‌شود. بالاترین کارتِ حکم برنده است؛ اگر حکم بازی نشود، بالاترین کارتِ خال اول می‌برد. برنده دست بعد را شر"
+      "وع می‌کند. جوکر از همه قوی‌تر است؛ اگر دو جوکر بازی شوند، اولی می‌برد.\n۱ › ۳ › ۱۲ › ۱۱ › ۱۰ › ۷ › ۶ › ۵ › ۴ › ۲. کسی که دست‌های بیشتری ببرد،"
+      " برنده است.",
+    "versusTextBriscaTrump": "خال حکم",
+    "versusTextBriscaShowHand": "نمایش کارت‌های من",
+    "versusTextBriscaNextTrick": "دست بعد",
+    "versusTextSecretSum": "جمع پنهانی",
+    "versusTextSecretSumInfo":
+      "هر نفر پنهانی عددی از ۱ تا ۳ انتخاب می‌کند و جمع دو عدد را از ۲ تا ۶ حدس می‌زند. نزدیک‌ترین حدس برنده است. فاصلهٔ برابر یعنی مساوی.",
+    "versusTextSecretNumber": "عدد پنهانی",
+    "versusTextTotalGuess": "جمع را حدس بزنید",
+    "versusTextConfirmChoice": "تأیید",
     "versusTextBoardMatch": "---- و ---- در **** با هم رقابت می‌کنند",
     "versusTextCard": "کارت",
     "versusTextCardMatch": "کارت های تطبیق",
@@ -12714,7 +13277,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Voita jokaisella neljästä maasta.",
     "achievementDescription_horse_race_played": "Aloita hevoskilpailu.",
     "achievementDescription_impostor_role_master": "Voita Impostorissa samalla pelaajalla siviilinä, huijarina ja soluttautujana.",
-    "achievementDescription_minigame_explorer": "Pelaa kaikkia 13 minipeliä minipeligalleriasta.",
+    "achievementDescription_minigame_explorer": "Pelaa kaikkia 17 minipeliä minipeligalleriasta.",
     "achievementDescription_most_likely_legend": "Tutustu kaikkiin todennäköisimpiin kehotteisiin.",
     "achievementDescription_never_100": "Löydä 100 En ole koskaan -kehotetta.",
     "achievementDescription_never_300": "Löydä 300 En ole koskaan -kehotetta.",
@@ -12976,6 +13539,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Käsipaini",
     "versusTextArmWrestleInfo": "Aseta kyynärpääsi vakaalle pöydälle, kiinnitä kädet ja yritä laskea toisen pelaajan kättä. Lopeta heti, jos sattuu.",
     "versusTextBetPrompt": "Kenen luulet voittavan? Aseta panoksesi!",
+    "versusTextConnectFour": "Neljä riviin",
+    "versusTextConnectFourInfo": "Pudota nappula sarakkeeseen. Neljä peräkkäin vaaka-, pysty- tai vinorivissä voittaa.",
+    "versusTextSlidingTicTacToe": "Ristinolla kolmella nappulalla",
+    "versusTextSlidingTicTacToeInfo":
+      "Asettakaa kolme nappulaa kumpikin ja siirtäkää sitten omaa nappulaa mihin tahansa tyhjään ruutuun enintään viisi kertaa. Kolmen suora voittaa"
+      ". Kahdeksan vuoron jälkeen peli päättyy tasan.",
+    "versusTextSelectPiece": "Valitse nappula",
+    "versusTextSelectDestination": "Valitse tyhjä ruutu",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Kolme korttia kummallekin, kolme tikkiä. Suurin valtti voittaa, muuten lähtömaan korkein kortti. Voittaja aloittaa seuraavan tikin. Jokeri vo"
+      "ittaa kaiken. Kahdesta jokerista ensimmäinen voittaa.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Eniten tikkejä voittaa.",
+    "versusTextBriscaTrump": "Valtti",
+    "versusTextBriscaShowHand": "Näytä korttini",
+    "versusTextBriscaNextTrick": "Seuraava tikki",
+    "versusTextSecretSum": "Salainen summa",
+    "versusTextSecretSumInfo":
+      "Valitkaa salaa luvut 1–3 ja arvatkaa niiden summa 2–6. Lähin arvaus voittaa. Yhtä lähellä olevat arvaukset päätyvät tasan.",
+    "versusTextSecretNumber": "Salainen luku",
+    "versusTextTotalGuess": "Arvaa summa",
+    "versusTextConfirmChoice": "Vahvista",
     "versusTextBoardMatch": "---- ja ---- ottavat yhteen pelissä ****",
     "versusTextCard": "kortti",
     "versusTextCardMatch": "Vastaavat kortit",
@@ -13190,7 +13774,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Manalo gamit ang bawat isa sa apat na simbolo ng baraha.",
     "achievementDescription_horse_race_played": "Magsimula ng karera ng kabayo.",
     "achievementDescription_impostor_role_master": "Manalo sa Impostor bilang sibilyan, impostor at infiltrator gamit ang iisang manlalaro.",
-    "achievementDescription_minigame_explorer": "Laruin ang lahat ng 13 minigame mula sa galeriya.",
+    "achievementDescription_minigame_explorer": "Laruin ang lahat ng 17 minigame mula sa galeriya.",
     "achievementDescription_most_likely_legend": "Tuklasin ang lahat ng tanong sa Sino ang pinakamalamang.",
     "achievementDescription_never_100": "Tuklasin ang 100 pahayag sa Hindi Ko Pa Nagawa.",
     "achievementDescription_never_300": "Tuklasin ang 300 pahayag sa Hindi Ko Pa Nagawa.",
@@ -13457,6 +14041,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Ilagay ang iyong mga siko sa isang matatag na mesa, hawakan ang mga kamay at subukang ibaba ang kamay ng ibang manlalaro. Itigil kaagad kung "
       "masakit.",
     "versusTextBetPrompt": "Sino sa tingin mo ang mananalo? Ilagay ang iyong mga taya!",
+    "versusTextConnectFour": "Apat na magkahanay",
+    "versusTextConnectFourInfo": "Ihulog ang piyesa sa isang hanay. Mananalo ang makapaghanay ng apat nang pahalang, patayo o pahilis.",
+    "versusTextSlidingTicTacToe": "Tic-tac-toe na may tatlong piyesa",
+    "versusTextSlidingTicTacToeInfo":
+      "Maglagay muna ng tig-tatlong piyesa, saka gumalaw nang hanggang limang beses bawat isa. Ilipat ang sarili mong piyesa sa alinmang bakanteng p"
+      "uwesto. Panalo ang tatlong magkahanay; tabla kung walang manalo matapos ang walong tira bawat isa.",
+    "versusTextSelectPiece": "Pumili ng piyesa",
+    "versusTextSelectDestination": "Pumili ng bakanteng puwesto",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tatlong baraha bawat manlalaro, tatlong pasada. Panalo ang pinakamataas na trump; kung walang trump, ang pinakamataas na baraha sa unang suit"
+      ". Ang nanalo ang unang titira sa susunod. Talo ng joker ang lahat; kapag dalawa ang joker, panalo ang nauna.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › "
+      "5 › 4 › 2. Panalo ang nakakuha ng pinakamaraming pasada.",
+    "versusTextBriscaTrump": "Trump",
+    "versusTextBriscaShowHand": "Ipakita ang mga baraha ko",
+    "versusTextBriscaNextTrick": "Susunod na pasada",
+    "versusTextSecretSum": "Lihim na suma",
+    "versusTextSecretSumInfo":
+      "Lihim na pumili ang bawat isa ng bilang mula 1 hanggang 3 at hulaan ang suma ng dalawang bilang mula 2 hanggang 6. Panalo ang pinakamalapit n"
+      "a hula. Tabla kung magkapareho ang agwat.",
+    "versusTextSecretNumber": "Lihim na bilang",
+    "versusTextTotalGuess": "Hulaan ang suma",
+    "versusTextConfirmChoice": "Kumpirmahin",
     "versusTextBoardMatch": "---- at ---- ay maghaharap sa ****",
     "versusTextCard": "Baraha",
     "versusTextCardMatch": "Pagtutugma ng baraha",
@@ -13680,7 +14287,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Vinn við hvørjari av teimum fýra draktunum.",
     "achievementDescription_horse_race_played": "Byrja kappríðing.",
     "achievementDescription_impostor_role_master": "Í Impostor, vinn sum sivilur, svikari og inntrongjari við sama spælara.",
-    "achievementDescription_minigame_explorer": "Spæl øll 13 smáspølini í smáspælsgallarínum.",
+    "achievementDescription_minigame_explorer": "Spæl øll 17 smáspølini í smáspælsgallarínum.",
     "achievementDescription_most_likely_legend": "Uppliv hvørja mest sannlíka boð.",
     "achievementDescription_never_100": "Uppliv 100 Ongantíð havi eg nakrantíð boð.",
     "achievementDescription_never_300": "Uppliv 300 Ongantíð havi eg nakrantíð boð.",
@@ -13941,6 +14548,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Set albogarnar á eitt støðugt borð, fest hendurnar saman og royn at lækka hondina á hinum spælaranum. Steðga beinanvegin, um tað ger ilt.",
     "versusTextBetPrompt": "Hvør heldur tú fer at vinna? Set tíni veddingar!",
+    "versusTextConnectFour": "Fýra á rað",
+    "versusTextConnectFourInfo": "Lat ein brikk detta niður í ein teig. Fýra á rað vatnrætt, loddrætt ella skák vinna.",
+    "versusTextSlidingTicTacToe": "Tríggir á rað við trimum brikkum",
+    "versusTextSlidingTicTacToeInfo":
+      "Setið tríggjar brikkar hvør og flytið síðani ein egnan brikk í ein tóman teig upp til fimm ferðir hvør. Tríggir á rað vinna. Er eingin vinnar"
+      "i eftir átta túrar hvør, er javnleikur.",
+    "versusTextSelectPiece": "Vel ein brikk",
+    "versusTextSelectDestination": "Vel ein tóman teig",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Trý kort í part, trý stikk. Hægsti trumfur vinnur; annars vinnur hægsta kortið í litinum, sum varð spældur fyrst. Vinnarin spælir út næstu fe"
+      "rð. Jokarin vinnur á øllum; verða tveir spældir, vinnur tann fyrri.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Tann, ið tekur flest stikk, vi"
+      "nnur.",
+    "versusTextBriscaTrump": "Trumfur",
+    "versusTextBriscaShowHand": "Vís míni kort",
+    "versusTextBriscaNextTrick": "Næsta stikk",
+    "versusTextSecretSum": "Loynilig summa",
+    "versusTextSecretSumInfo":
+      "Hvør velur í loyndum eitt tal frá 1 til 3 og giskar summuna av báðum tølunum frá 2 til 6. Næsta gitið vinnur. Er munurin tann sami, er javnle"
+      "ikur.",
+    "versusTextSecretNumber": "Loyniligt tal",
+    "versusTextTotalGuess": "Gita summuna",
+    "versusTextConfirmChoice": "Vátta",
     "versusTextBoardMatch": "---- og ---- kappast í ****",
     "versusTextCard": "Kort",
     "versusTextCardMatch": "Samsvarandi kort",
@@ -14156,7 +14786,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Gagnez avec chacune des quatre couleurs.",
     "achievementDescription_horse_race_played": "Commencez une course de chevaux.",
     "achievementDescription_impostor_role_master": "Dans Imposteur, gagne avec le même joueur dans les rôles de civil, d’imposteur et d’infiltré.",
-    "achievementDescription_minigame_explorer": "Joue aux 13 mini-jeux depuis la galerie.",
+    "achievementDescription_minigame_explorer": "Joue aux 17 mini-jeux depuis la galerie.",
     "achievementDescription_most_likely_legend": "Découvrez chaque invite la plus probable.",
     "achievementDescription_never_100": "Découvrez 100 phrases de Je n’ai jamais.",
     "achievementDescription_never_300": "Découvrez 300 phrases de Je n’ai jamais.",
@@ -14417,6 +15047,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Bras de fer",
     "versusTextArmWrestleInfo": "Posez les coudes sur une table stable et essayez d'abaisser la main adverse. Arrêtez si vous avez mal.",
     "versusTextBetPrompt": "Qui va gagner selon vous ? Faites vos pronostics !",
+    "versusTextConnectFour": "Quatre alignés",
+    "versusTextConnectFourInfo":
+      "Faites tomber un jeton dans une colonne. Alignez-en quatre à l’horizontale, à la verticale ou en diagonale pour gagner.",
+    "versusTextSlidingTicTacToe": "Morpion à trois pions",
+    "versusTextSlidingTicTacToeInfo":
+      "Posez trois pions chacun, puis jouez jusqu’à cinq déplacements chacun. Déplacez un de vos pions sur n’importe quelle case libre. Trois aligné"
+      "s gagnent. Après huit tours chacun, match nul.",
+    "versusTextSelectPiece": "Choisir un pion",
+    "versusTextSelectDestination": "Choisir une case libre",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Trois cartes chacun, trois plis. Le plus fort atout gagne, sinon la plus forte carte de la couleur demandée. Le gagnant entame le pli suivant"
+      ". Le joker bat tout. Si deux sont joués, le premier gagne.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Gagne qui remporte le plus de plis.",
+    "versusTextBriscaTrump": "Atout",
+    "versusTextBriscaShowHand": "Voir ma main",
+    "versusTextBriscaNextTrick": "Pli suivant",
+    "versusTextSecretSum": "Somme secrète",
+    "versusTextSecretSumInfo":
+      "Chacun choisit en secret un nombre de 1 à 3 et estime la somme des deux nombres, de 2 à 6. L’estimation la plus proche gagne. À écart égal, m"
+      "atch nul.",
+    "versusTextSecretNumber": "Nombre secret",
+    "versusTextTotalGuess": "Estimer la somme",
+    "versusTextConfirmChoice": "Confirmer",
     "versusTextBoardMatch": "---- et ---- s’affrontent dans ****",
     "versusTextCard": "Carte",
     "versusTextCardMatch": "Cartes identiques",
@@ -14655,7 +15308,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Tosaigh rás capall.",
     "achievementDescription_impostor_role_master":
       "Sa chluiche Impostor, buaigh mar shibhialtach, mar bhréagóir agus mar insíothlóir leis an imreoir céanna.",
-    "achievementDescription_minigame_explorer": "Imir na 13 mhionchluiche ar fad ó ghailearaí na mionchluichí.",
+    "achievementDescription_minigame_explorer": "Imir na 17 mhionchluiche ar fad ó ghailearaí na mionchluichí.",
     "achievementDescription_most_likely_legend": "Faigh amach gach leid is Dóchúla.",
     "achievementDescription_never_100": "Faigh amach 100 leid Ná An raibh Mé Riamh.",
     "achievementDescription_never_300": "Discover 300 leideanna Ná An raibh Mé Riamh.",
@@ -14918,6 +15571,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Cuir do uillinn ar bhord cobhsaí, clasp na lámha agus déan iarracht lámh an imreora eile a ísliú. Stop láithreach má ghortaíonn sé.",
     "versusTextBetPrompt": "Cé a gheobhaidh an bua, i do thuairim? Cuir do geallta!",
+    "versusTextConnectFour": "Ceithre cinn i líne",
+    "versusTextConnectFourInfo": "Scaoil píosa isteach i gcolún. Cuir ceithre phíosa i líne chothrománach, ingearach nó thrasnánach le buachan.",
+    "versusTextSlidingTicTacToe": "Cros agus ciorcal le trí phíosa",
+    "versusTextSlidingTicTacToeInfo":
+      "Cuirigí trí phíosa an duine síos. Ansin bog píosa de do chuid go cearnóg fholamh ar bith suas le cúig huaire. Buann trí phíosa i líne. Mura m"
+      "bíonn buaiteoir tar éis ocht seal an duine, bíonn comhscór ann.",
+    "versusTextSelectPiece": "Roghnaigh píosa",
+    "versusTextSelectDestination": "Roghnaigh cearnóg fholamh",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Trí chárta an duine agus trí chleas. Buann an triomp is airde; mura bhfuil triomp ann, buann an cárta is airde den tsraith a imríodh ar dtús."
+      " Tosaíonn buaiteoir an cleas dár gcionn. Sáraíonn an jócar gach cárta; má imrítear dhá cheann, buann an chéad cheann.\n1 › 3 › 12 › 11 › 10 ›"
+      " 7 › 6 › 5 › 4 › 2. Is ag an té a fhaigheann an líon is mó cleasanna a bhíonn an bua.",
+    "versusTextBriscaTrump": "Sraith na dtriomp",
+    "versusTextBriscaShowHand": "Taispeáin mo chártaí",
+    "versusTextBriscaNextTrick": "An chéad chleas eile",
+    "versusTextSecretSum": "Suim rúnda",
+    "versusTextSecretSumInfo":
+      "Roghnaíonn gach imreoir uimhir ó 1 go 3 faoi rún agus tugann buille faoi thuairim faoi shuim an dá uimhir, ó 2 go 6. Buann an buille tomhais "
+      "is gaire. Más ionann an fad uaidh, bíonn comhscór ann.",
+    "versusTextSecretNumber": "Uimhir rúnda",
+    "versusTextTotalGuess": "Tomhais an tsuim",
+    "versusTextConfirmChoice": "Deimhnigh",
     "versusTextBoardMatch": "Téann ---- agus ---- in iomaíocht in ****",
     "versusTextCard": "Cárta",
     "versusTextCardMatch": "Cártaí meaitseála",
@@ -15136,7 +15812,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Tòisich rèis each.",
     "achievementDescription_impostor_role_master":
       "Ann an Impostor, buannaich mar shìobhalta, mar mhealltair agus mar neach-ion-shìolaidh leis an aon chluicheadair.",
-    "achievementDescription_minigame_explorer": "Cluich na 13 meanbh-gheamannan uile bho ghailearaidh nam meanbh-gheamannan.",
+    "achievementDescription_minigame_explorer": "Cluich na 17 meanbh-gheamannan uile bho ghailearaidh nam meanbh-gheamannan.",
     "achievementDescription_most_likely_legend": "Faigh a-mach a h-uile puing as coltaiche.",
     "achievementDescription_never_100": "Faigh a-mach 100 molaidhean nach robh mi a-riamh.",
     "achievementDescription_never_300": "Faigh a-mach 300 molaidhean Cha robh mi a-riamh.",
@@ -15401,6 +16077,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Cuir na h-uilllean agad air bòrd seasmhach, cromag do làmhan agus feuch ri làmh a’ chluicheadair eile ìsleachadh. Stad sa bhad ma tha e air a"
       " ghoirteachadh.",
     "versusTextBetPrompt": "Cò tha nad bheachd-sa a bhuannaicheas? Cuir na geall agad!",
+    "versusTextConnectFour": "Ceithir ann an sreath",
+    "versusTextConnectFourInfo": "Leig pìos sìos ann an colbh. Buannaichidh ceithir ann an sreath gu còmhnard, gu dìreach no gu trastanach.",
+    "versusTextSlidingTicTacToe": "Croisean is cearcallan le trì pìosan",
+    "versusTextSlidingTicTacToeInfo":
+      "Cuiribh trì pìosan an duine sìos. An uairsin gluais aon phìos agad gu ceàrnag fhalamh sam bith suas ri còig tursan. Buannaichidh trì ann an s"
+      "reath. Mura buannaich duine às dèidh ochd cuairtean an duine, tha an geama co-ionnan.",
+    "versusTextSelectPiece": "Tagh pìos",
+    "versusTextSelectDestination": "Tagh ceàrnag fhalamh",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Trì cairtean an duine, trì cuairtean. Buannaichidh an tromp as àirde. Gun tromp, buannaichidh a’ chairt as àirde den t-seòrsa a chaidh a chlu"
+      "ich an toiseach. Tòisichidh am buannaiche an ath chuairt. Buailidh an siùcar a h-uile cairt; ma chluichear dhà, buannaichidh a’ chiad fhear."
+      "\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Buannaichidh an cluicheadair a gheibh na cuairtean as motha.",
+    "versusTextBriscaTrump": "Tromp",
+    "versusTextBriscaShowHand": "Seall mo chairtean",
+    "versusTextBriscaNextTrick": "An ath chuairt",
+    "versusTextSecretSum": "Suim dhìomhair",
+    "versusTextSecretSumInfo":
+      "Taghaidh gach cluicheadair àireamh o 1 gu 3 gu dìomhair agus tomhaisidh iad suim an dà àireimh, o 2 gu 6. Buannaichidh an tuairmse as fhaisge"
+      ". Ma tha iad a cheart cho faisg, tha an geama co-ionnan.",
+    "versusTextSecretNumber": "Àireamh dhìomhair",
+    "versusTextTotalGuess": "Tomhais an t-suim",
+    "versusTextConfirmChoice": "Dearbhaich",
     "versusTextBoardMatch": "Tha ---- agus ---- a' farpais ann an ****",
     "versusTextCard": "cairt",
     "versusTextCardMatch": "Cairtean co-ionnan",
@@ -15630,7 +16329,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Gaña con cada un dos catro traxes.",
     "achievementDescription_horse_race_played": "Comeza unha carreira de cabalos.",
     "achievementDescription_impostor_role_master": "Gaña en Impostor co mesmo xogador como civil, impostor e infiltrado.",
-    "achievementDescription_minigame_explorer": "Xoga aos 13 minixogos desde a galería.",
+    "achievementDescription_minigame_explorer": "Xoga aos 17 minixogos desde a galería.",
     "achievementDescription_most_likely_legend": "Descubra todos os avisos máis probables.",
     "achievementDescription_never_100": "Descubre 100 frases de Eu nunca.",
     "achievementDescription_never_300": "Descubre 300 frases de Eu nunca.",
@@ -15892,6 +16591,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Apoiade os cóbados nunha mesa estable, agarrádevos da man e tentade baixar a man da outra persoa. Parade de inmediato se sentides dor.",
     "versusTextBetPrompt": "Quen cres que vai gañar? Facede as vosas apostas!",
+    "versusTextConnectFour": "4 en raia",
+    "versusTextConnectFourInfo": "Deixa caer unha ficha nunha columna. Gaña quen aliñe catro en horizontal, vertical ou diagonal.",
+    "versusTextSlidingTicTacToe": "3 en raia con tres fichas",
+    "versusTextSlidingTicTacToeInfo":
+      "Colocade tres fichas cada un e despois facede ata cinco movementos cada un. Move unha ficha túa a calquera casa baleira. Tres en raia gaña. S"
+      "e pasan oito quendas por xogador, empate.",
+    "versusTextSelectPiece": "Escolle unha ficha",
+    "versusTextSelectDestination": "Escolle unha casa baleira",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tres cartas por xogador, tres bazas. Gaña o triunfo máis alto ou a carta máis alta do pau de saída. Quen gaña sae despois. O comodín gáñalles"
+      " a todas. Se saen dous, gaña o primeiro.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Gaña quen gañe máis bazas.",
+    "versusTextBriscaTrump": "Triunfo",
+    "versusTextBriscaShowHand": "Ver as miñas cartas",
+    "versusTextBriscaNextTrick": "Seguinte baza",
+    "versusTextSecretSum": "Suma secreta",
+    "versusTextSecretSumInfo":
+      "Cada xogador escolle en segredo un número do 1 ao 3 e estima a suma dos dous números, do 2 ao 6. Gaña quen máis se achegue. Á mesma distancia"
+      ", empate.",
+    "versusTextSecretNumber": "Número secreto",
+    "versusTextTotalGuess": "Estima a suma",
+    "versusTextConfirmChoice": "Confirmar",
     "versusTextBoardMatch": "---- e ---- enfróntanse en ****",
     "versusTextCard": "Carta",
     "versusTextCardMatch": "Cartas iguais",
@@ -16102,7 +16823,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Egana peteĩteĩ umi irundy traje reheve.",
     "achievementDescription_horse_race_played": "Eñepyrũ peteĩ karréra kavaju rehegua.",
     "achievementDescription_impostor_role_master": "Impostor-pe egana peteĩ ñembosaráiha reheve civil, impostor ha infiltrado ramo.",
-    "achievementDescription_minigame_explorer": "Eha'ã umi 13 minijuego oĩva galería-pe.",
+    "achievementDescription_minigame_explorer": "Eha'ã umi 17 minijuego oĩva galería-pe.",
     "achievementDescription_most_likely_legend": "Edescubri opaite ñe’ẽmondo Oiménevéva.",
     "achievementDescription_never_100": "Descubre 100 Araka'eve ndajapói mba'e'apopy.",
     "achievementDescription_never_300": "Descubre 300 Araka'eve ndajapói ñe'ẽmondo.",
@@ -16363,6 +17084,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Lucha de brazos rehegua",
     "versusTextArmWrestleInfo": "Emoĩ nde codo peteĩ mesa estable ári, eñapytĩ nde po ha eñeha’ã emboguejy ambue jugador po. Epyta pya’e hasýramo.",
     "versusTextBetPrompt": "Mávapa nde ere oganataha? ¡Emoĩ nde apuestakuéra!",
+    "versusTextConnectFour": "Irundy ojoapykuéri",
+    "versusTextConnectFourInfo":
+      "Emboguejy peteĩ ficha peteĩ columna-pe. Emohenda irundy ojoapykuéri, ykére, yvate guive yvy gotyo térã diagonal-pe regana hag̃ua.",
+    "versusTextSlidingTicTacToe": "Mbohapy ficha ojoapykuéri",
+    "versusTextSlidingTicTacToeInfo":
+      "Peteĩteĩ omoĩ mbohapy ficha ha upéi omomýi peteĩ ificha oimerã campo nandi-pe, po jey peve. Mbohapy ojoapykuéri ogana. Ocho turno rire peteĩt"
+      "eĩme ndaipóriramo oganáva, empate.",
+    "versusTextSelectPiece": "Eiporavo ficha",
+    "versusTextSelectDestination": "Eiporavo peteĩ campo nandi",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Peteĩteĩme mbohapy carta, mbohapy vuelta. Ogana triunfo tuichavéva. Ndaipóriramo triunfo, ogana carta tuichavéva palo osẽ ypy va’ekue rehegua"
+      ". Oganáva oñepyrũ vuelta oúva. Joker ogana opavave carta. Osẽramo mokõi, ogana peteĩha.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ogana upe "
+      "oganáva hetave vuelta.",
+    "versusTextBriscaTrump": "Palo triunfo",
+    "versusTextBriscaShowHand": "Ehechauka che carta-kuéra",
+    "versusTextBriscaNextTrick": "Vuelta oúva",
+    "versusTextSecretSum": "Suma ñemigua",
+    "versusTextSecretSumInfo":
+      "Peteĩteĩ oiporavo ñemiháme peteĩ número 1 guive 3 peve ha oadivina mokõi número suma 2 guive 6 peve. Ogana upe hi’aguĩvéva. Mokõivéva oĩramo "
+      "peteĩcha, empate.",
+    "versusTextSecretNumber": "Número ñemigua",
+    "versusTextTotalGuess": "Eadivina pe suma",
+    "versusTextConfirmChoice": "Emoneĩ",
     "versusTextBoardMatch": "---- ha ---- oñombohovái ****-pe",
     "versusTextCard": "Tarjeta",
     "versusTextCardMatch": "Tarjeta ojoajúva",
@@ -16581,7 +17326,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "ચાર પોશાકો દરેક સાથે જીતો.",
     "achievementDescription_horse_race_played": "ઘોડાની રેસ શરૂ કરો.",
     "achievementDescription_impostor_role_master": "ઇમ્પોસ્ટરમાં એક જ ખેલાડી તરીકે નાગરિક, ઢોંગી અને ઘૂસણખોરની ભૂમિકામાં જીતો.",
-    "achievementDescription_minigame_explorer": "ગૅલેરીમાંથી બધી ૧૩ મિનિગેમ રમો.",
+    "achievementDescription_minigame_explorer": "ગૅલેરીમાંથી બધી ૧૭ મિનિગેમ રમો.",
     "achievementDescription_most_likely_legend": "દરેક સૌથી વધુ સંભવિત પ્રોમ્પ્ટ શોધો.",
     "achievementDescription_never_100": "100 નેવર હેવ આઈ એવર પ્રોમ્પ્ટ શોધો.",
     "achievementDescription_never_300": "300 નેવર હેવ આઈ એવર પ્રોમ્પ્ટ શોધો.",
@@ -16842,6 +17587,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "તમારી કોણીને સ્થિર ટેબલ પર મૂકો, હાથને પકડો અને બીજા ખેલાડીના હાથને નીચે કરવાનો પ્રયાસ કરો. જો દુઃખ થાય તો તરત જ રોકો.",
     "versusTextBetPrompt": "તમને લાગે છે કે કોણ જીતશે? તમારા બેટ્સ મૂકો!",
+    "versusTextConnectFour": "હારબંધ ચાર",
+    "versusTextConnectFourInfo": "કોઈ કૉલમમાં સોગઠી નાખો. આડી, ઊભી કે ત્રાંસી હારમાં ચાર સોગઠી ગોઠવનાર જીતે છે.",
+    "versusTextSlidingTicTacToe": "ત્રણ સોગઠીનું ચોકડી-મીંડું",
+    "versusTextSlidingTicTacToeInfo":
+      "બંને પહેલાં ત્રણ-ત્રણ સોગઠી મૂકે, પછી પોતાની એક સોગઠી કોઈ ખાલી ખાનામાં વધુમાં વધુ પાંચ વાર ખસેડે. હારમાં ત્રણ ગોઠવનાર જીતે છે. દરેકની આઠ ચાલ "
+      "પછી પણ વિજેતા ન હોય તો રમત બરાબર.",
+    "versusTextSelectPiece": "સોગઠી પસંદ કરો",
+    "versusTextSelectDestination": "ખાલી ખાનું પસંદ કરો",
+    "versusTextBrisca": "બ્રિસ્કા",
+    "versusTextBriscaInfo":
+      "દરેકને ત્રણ પત્તાં, કુલ ત્રણ હાથ. સૌથી મોટો હુકમ જીતે; હુકમ ન હોય તો પ્રથમ પત્તાની જાતનો સૌથી મોટો પત્તો જીતે. જીતનાર આગળનો હાથ શરૂ કરે. જોકર"
+      " બધાં પત્તાંને હરાવે; બે જોકર પડ્યા હોય તો પહેલો જીતે.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. સૌથી વધુ હાથ જીતનાર વિજેતા.",
+    "versusTextBriscaTrump": "હુકમ",
+    "versusTextBriscaShowHand": "મારાં પત્તાં બતાવો",
+    "versusTextBriscaNextTrick": "આગળનો હાથ",
+    "versusTextSecretSum": "ગુપ્ત સરવાળો",
+    "versusTextSecretSumInfo":
+      "બંને ખાનગી રીતે 1 થી 3 વચ્ચેની સંખ્યા પસંદ કરે અને બંને સંખ્યાનો 2 થી 6 વચ્ચેનો સરવાળો ધારે. સૌથી નજીકનો અંદાજ જીતે. સમાન અંતર હોય તો બરાબરી.",
+    "versusTextSecretNumber": "ગુપ્ત સંખ્યા",
+    "versusTextTotalGuess": "સરવાળો ધારો",
+    "versusTextConfirmChoice": "પુષ્ટિ કરો",
     "versusTextBoardMatch": "---- અને ---- ****માં એકબીજા સામે રમશે",
     "versusTextCard": "કાર્ડ",
     "versusTextCardMatch": "મેચિંગ કાર્ડ્સ",
@@ -17052,7 +17818,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Yi nasara da kowane ɗayan kwat ɗin guda huɗu.",
     "achievementDescription_horse_race_played": "Fara tseren doki.",
     "achievementDescription_impostor_role_master": "A Impostor, yi nasara a matsayin farar hula, mai yaudara da mai kutse da ɗan wasa ɗaya.",
-    "achievementDescription_minigame_explorer": "Kunna duk ƙananan wasanni 13 da ke cikin kundin ƙananan wasanni.",
+    "achievementDescription_minigame_explorer": "Kunna duk ƙananan wasanni 17 da ke cikin kundin ƙananan wasanni.",
     "achievementDescription_most_likely_legend": "Gano duk abin da ya fi yiwuwa.",
     "achievementDescription_never_100": "Gano 100 Ban taɓa samun tsokaci ba.",
     "achievementDescription_never_300": "Gano 300 Ban taɓa samun tsokaci ba.",
@@ -17315,6 +18081,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Sanya gwiwar gwiwar ku akan tebur mai tsayayye, manne hannaye kuma kuyi ƙoƙarin rage hannun sauran ɗan wasan. Tsaya nan da nan idan ya yi zaf"
       "i.",
     "versusTextBetPrompt": "Wa kuke ganin zai yi nasara? Sanya faren ku!",
+    "versusTextConnectFour": "Huɗu a jere",
+    "versusTextConnectFourInfo": "Jefa dutse cikin ginshiƙi. Ka jera duwatsu huɗu a kwance, a tsaye ko a karkace don cin nasara.",
+    "versusTextSlidingTicTacToe": "Uku a jere da duwatsu uku",
+    "versusTextSlidingTicTacToeInfo":
+      "Kowa ya fara ajiye duwatsu uku, sannan ya iya matsar da nasa dutse ɗaya zuwa kowane gurbi har sau biyar. Uku a jere ya yi nasara. Bayan juyi "
+      "takwas kowane ɗan wasa, ana kunnen doki idan babu wanda ya yi nasara.",
+    "versusTextSelectPiece": "Zaɓi dutse",
+    "versusTextSelectDestination": "Zaɓi gurbi fanko",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Kati uku ga kowa, zagaye uku. Katin trump mafi ƙarfi ya yi nasara. Idan babu trump, katin mafi ƙarfi na rukunin katin farko ya yi nasara. Wan"
+      "da ya yi nasara ya fara zagaye na gaba. Joker ya fi duka; idan an buga biyu, na farko ya yi nasara.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2"
+      ". Wanda ya ci zagaye mafi yawa ya yi nasara.",
+    "versusTextBriscaTrump": "Rukunin trump",
+    "versusTextBriscaShowHand": "Nuna katunana",
+    "versusTextBriscaNextTrick": "Zagaye na gaba",
+    "versusTextSecretSum": "Jimillar sirri",
+    "versusTextSecretSumInfo":
+      "Kowa ya zaɓi lamba daga 1 zuwa 3 a ɓoye kuma ya yi hasashen jimillar lambobin biyu daga 2 zuwa 6. Hasashe mafi kusa ya yi nasara. Idan bamban"
+      "ci ɗaya ne, kunnen doki.",
+    "versusTextSecretNumber": "Lambar sirri",
+    "versusTextTotalGuess": "Yi hasashen jimilla",
+    "versusTextConfirmChoice": "Tabbatar",
     "versusTextBoardMatch": "---- da ---- za su fafata a ****",
     "versusTextCard": "Katin",
     "versusTextCardMatch": "Katunan daidaitawa",
@@ -17530,7 +18319,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "זכה בכל אחת מארבע החליפות.",
     "achievementDescription_horse_race_played": "התחל מרוץ סוסים.",
     "achievementDescription_impostor_role_master": "נצחו במשחק המתחזה עם אותו שחקן בתפקידי האזרח, המתחזה והסוכן הסמוי.",
-    "achievementDescription_minigame_explorer": "שחקו בכל 13 המיני־משחקים מתוך הגלריה.",
+    "achievementDescription_minigame_explorer": "שחקו בכל 17 המיני־משחקים מתוך הגלריה.",
     "achievementDescription_most_likely_legend": "גלה כל הנחיה סבירה ביותר.",
     "achievementDescription_never_100": "גלה את 100 ההנחיות של אף פעם לא.",
     "achievementDescription_never_300": "גלה את 300 ההנחיות של אף פעם לא.",
@@ -17789,6 +18578,26 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "מאבק בזרועות",
     "versusTextArmWrestleInfo": "הניחו את המרפקים על שולחן יציב, חבקו ידיים ונסו להוריד את היד של השחקן השני. עצור מיד אם זה כואב.",
     "versusTextBetPrompt": "מי לדעתכם ינצח? שים את ההימורים שלך!",
+    "versusTextConnectFour": "ארבעה בשורה",
+    "versusTextConnectFourInfo": "הפילו אסימון לעמודה. סדרו ארבעה בשורה אופקית, אנכית או אלכסונית כדי לנצח.",
+    "versusTextSlidingTicTacToe": "איקס עיגול עם שלושה אסימונים",
+    "versusTextSlidingTicTacToeInfo":
+      "כל שחקן מניח שלושה אסימונים ואז רשאי להזיז אסימון משלו למשבצת פנויה עד חמש פעמים. שלושה בשורה מנצחים. אם אין מנצח אחרי שמונה תורות לכל שחקן, "
+      "התוצאה היא תיקו.",
+    "versusTextSelectPiece": "בחרו אסימון",
+    "versusTextSelectDestination": "בחרו משבצת פנויה",
+    "versusTextBrisca": "בריסקה",
+    "versusTextBriscaInfo":
+      "שלושה קלפים לכל שחקן, שלוש לקיחות. השליט הגבוה ביותר זוכה. אם אין שליט, זוכה הקלף הגבוה ביותר בסדרה שנפתחה. הזוכה פותח את הלקיחה הבאה. הג׳וקר"
+      " גובר על כולם. אם שוחקו שני ג׳וקרים, הראשון זוכה.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. מי שזוכה ביותר לקיחות מנצח.",
+    "versusTextBriscaTrump": "סדרת שליט",
+    "versusTextBriscaShowHand": "הציגו את הקלפים שלי",
+    "versusTextBriscaNextTrick": "הלקיחה הבאה",
+    "versusTextSecretSum": "סכום סודי",
+    "versusTextSecretSumInfo": "כל שחקן בוחר בסתר מספר מ־1 עד 3 ומנחש את סכום שני המספרים, מ־2 עד 6. הניחוש הקרוב ביותר מנצח. מרחק שווה נותן תיקו.",
+    "versusTextSecretNumber": "מספר סודי",
+    "versusTextTotalGuess": "נחשו את הסכום",
+    "versusTextConfirmChoice": "אישור",
     "versusTextBoardMatch": "---- ו---- מתחרים זה בזה ב־****",
     "versusTextCard": "כרטיס",
     "versusTextCardMatch": "קלפים תואמים",
@@ -17995,7 +18804,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "चारों मुकाबलों में से प्रत्येक के साथ जीतें।",
     "achievementDescription_horse_race_played": "घुड़दौड़ शुरू करें.",
     "achievementDescription_impostor_role_master": "इम्पोस्टर में एक ही खिलाड़ी के रूप में नागरिक, ढोंगी और घुसपैठिए की भूमिकाओं में जीतें।",
-    "achievementDescription_minigame_explorer": "गैलरी से सभी 13 मिनीगेम खेलें।",
+    "achievementDescription_minigame_explorer": "गैलरी से सभी 17 मिनीगेम खेलें।",
     "achievementDescription_most_likely_legend": "प्रत्येक सर्वाधिक संभावित संकेत की खोज करें।",
     "achievementDescription_never_100": "100 नेवर हैव आई एवर प्रॉम्प्ट खोजें।",
     "achievementDescription_never_300": "300 नेवर हैव आई एवर प्रॉम्प्ट खोजें।",
@@ -18256,6 +19065,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "अपनी कोहनियों को एक स्थिर मेज पर रखें, हाथों को पकड़ लें और दूसरे खिलाड़ी का हाथ नीचे करने का प्रयास करें। अगर दर्द हो तो तुरंत रोकें।",
     "versusTextBetPrompt": "आपको क्या लगता है कौन जीतेगा? अपना दांव लगाएं!",
+    "versusTextConnectFour": "चार की कतार",
+    "versusTextConnectFourInfo": "किसी कॉलम में गोटी डालें। क्षैतिज, लंबवत या तिरछी कतार में चार गोटियाँ लगाने वाला जीतता है।",
+    "versusTextSlidingTicTacToe": "तीन गोटियों वाला टिक-टैक-टो",
+    "versusTextSlidingTicTacToeInfo":
+      "पहले दोनों तीन-तीन गोटियाँ रखें। फिर प्रत्येक खिलाड़ी अधिकतम पाँच बार अपनी एक गोटी किसी खाली खाने में ले जा सकता है। तीन की कतार बनाकर जीतें।"
+      " आठ-आठ चालों के बाद भी कोई न जीते तो बराबरी।",
+    "versusTextSelectPiece": "गोटी चुनें",
+    "versusTextSelectDestination": "खाली खाना चुनें",
+    "versusTextBrisca": "ब्रिस्का",
+    "versusTextBriscaInfo":
+      "हर खिलाड़ी को तीन पत्ते और खेल में तीन बाज़ियाँ। सबसे बड़ा तुरुप जीतता है; तुरुप न हो तो पहले खेले गए सूट का सबसे बड़ा पत्ता। जीतने वाला अगली"
+      " बाज़ी शुरू करता है। जोकर सबसे बड़ा है; दो जोकर हों तो पहले वाला जीतता है।\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2। सबसे ज़्यादा बाज़ियाँ ज"
+      "ीतने वाला विजेता है।",
+    "versusTextBriscaTrump": "तुरुप",
+    "versusTextBriscaShowHand": "मेरे पत्ते दिखाएँ",
+    "versusTextBriscaNextTrick": "अगली बाज़ी",
+    "versusTextSecretSum": "गुप्त जोड़",
+    "versusTextSecretSumInfo":
+      "दोनों गुप्त रूप से 1 से 3 तक एक संख्या चुनें और दोनों संख्याओं का जोड़ 2 से 6 के बीच अनुमान लगाएँ। सबसे नज़दीकी अनुमान जीतता है। समान दूरी पर"
+      " बराबरी।",
+    "versusTextSecretNumber": "गुप्त संख्या",
+    "versusTextTotalGuess": "जोड़ का अनुमान लगाएँ",
+    "versusTextConfirmChoice": "पुष्टि करें",
     "versusTextBoardMatch": "---- और ---- **** में आमने-सामने होंगे",
     "versusTextCard": "कार्ड",
     "versusTextCardMatch": "मिलान कार्ड",
@@ -18469,7 +19301,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Pobijedite sa svakom od četiri boje.",
     "achievementDescription_horse_race_played": "Započnite konjsku utrku.",
     "achievementDescription_impostor_role_master": "U igri Varalica pobijedi s istim igračem kao civil, varalica i infiltrator.",
-    "achievementDescription_minigame_explorer": "Odigraj svih 13 miniigara iz galerije.",
+    "achievementDescription_minigame_explorer": "Odigraj svih 17 miniigara iz galerije.",
     "achievementDescription_most_likely_legend": "Otkrijte svaki najvjerojatniji upit.",
     "achievementDescription_never_100": "Otkrijte 100 upita Nikad nisam.",
     "achievementDescription_never_300": "Otkrijte 300 upita Nikad nisam.",
@@ -18730,6 +19562,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Postavite laktove na stabilan stol, spojite ruke i pokušajte spustiti ruku drugog igrača. Odmah prestanite ako vas boli.",
     "versusTextBetPrompt": "Što mislite tko će pobijediti? Kladite se!",
+    "versusTextConnectFour": "Četiri u nizu",
+    "versusTextConnectFourInfo": "Spusti žeton u stupac. Za pobjedu složi četiri vodoravno, okomito ili dijagonalno.",
+    "versusTextSlidingTicTacToe": "Križić-kružić s tri žetona",
+    "versusTextSlidingTicTacToeInfo":
+      "Postavite po tri žetona, zatim svaki igrač može napraviti do pet pomaka. Pomakni svoj žeton na bilo koje prazno polje. Tri u nizu pobjeđuju. "
+      "Ako nakon osam poteza po igraču nema pobjednika, neriješeno je.",
+    "versusTextSelectPiece": "Odaberi žeton",
+    "versusTextSelectDestination": "Odaberi prazno polje",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Po tri karte i tri štihova. Pobjeđuje najjači adut, inače najjača karta početne boje. Osvajač štiha prvi igra u sljedećem. Džoker pobjeđuje s"
+      "vaku kartu; ako su odigrana dva, pobjeđuje prvi.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Pobjeđuje igrač s više štihova.",
+    "versusTextBriscaTrump": "Adut",
+    "versusTextBriscaShowHand": "Pokaži moje karte",
+    "versusTextBriscaNextTrick": "Sljedeći štih",
+    "versusTextSecretSum": "Tajni zbroj",
+    "versusTextSecretSumInfo":
+      "Svaki igrač potajno odabere broj od 1 do 3 i pogađa zbroj obaju brojeva od 2 do 6. Pobjeđuje najbliža procjena. Ako su jednako blizu, neriješ"
+      "eno je.",
+    "versusTextSecretNumber": "Tajni broj",
+    "versusTextTotalGuess": "Pogodi zbroj",
+    "versusTextConfirmChoice": "Potvrdi",
     "versusTextBoardMatch": "---- i ---- natječu se u igri ****",
     "versusTextCard": "kartica",
     "versusTextCardMatch": "Odgovarajuće karte",
@@ -18951,7 +19805,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Dobudźće z kóždej ze štyrjoch kartowych barbow.",
     "achievementDescription_horse_race_played": "Započńće kónske zawody.",
     "achievementDescription_impostor_role_master": "Dobudźće we Wobšudniku jako cywilist, wobšudnik a zakryty hrajer z samsnym hrajerjom.",
-    "achievementDescription_minigame_explorer": "Hrajće wšě 13 minihrow z galerije minihrow.",
+    "achievementDescription_minigame_explorer": "Hrajće wšě 17 minihrow z galerije minihrow.",
     "achievementDescription_most_likely_legend": "Wotkryjće wšě prašenja „Štó je najskerje...?“.",
     "achievementDescription_never_100": "Wotkryjće 100 prašenjow „Njejsym hišće ženje“.",
     "achievementDescription_never_300": "Wotkryjće 300 prašenjow „Njejsym hišće ženje“.",
@@ -19213,6 +20067,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Tłóčenje ruki",
     "versusTextArmWrestleInfo": "Zepěrajće łochće wo stabilne blido a stłóčće ruku druheho dele. Přestańće při bolosćach hnydom.",
     "versusTextBetPrompt": "Štó budźe dobyć? Wotedajće waše pokiwy!",
+    "versusTextConnectFour": "Štyri w rjedźe",
+    "versusTextConnectFourInfo": "Pušć kamjeń do stołpika. Štyri kamjenje w horicontej, wertikalnej abo diagonalnej rjedźe dobudu.",
+    "versusTextSlidingTicTacToe": "Tři w rjedźe z třomi kamjenjemi",
+    "versusTextSlidingTicTacToeInfo":
+      "Stajće po tři kamjenje, potom přesuńće swój kamjeń na někajke swobodne polo hač do pjeć króć. Tři w rjedźe dobudu. Po wosom ćahach za kóždeho"
+      " je njezdecydane, jeli nichtó njedobudźe.",
+    "versusTextSelectPiece": "Wubjer kamjeń",
+    "versusTextSelectDestination": "Wubjer swobodne polo",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Po tři karty, tři štychi. Najwyši atut dobudźe, hewak najwyša karta prěnjeje barby. Dobytkar započnje přichodny štych. Joker přewinja wšitke "
+      "karty. Jeli so dwaj jokeraj hrajetej, dobudźe prěni.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Štóž wjace štychow zdobudźe, dobudźe.",
+    "versusTextBriscaTrump": "Atut",
+    "versusTextBriscaShowHand": "Moje karty pokazać",
+    "versusTextBriscaNextTrick": "Přichodny štych",
+    "versusTextSecretSum": "Potajny zrězk",
+    "versusTextSecretSumInfo":
+      "Kóždy potajnje ličbu wot 1 do 3 wubjerje a zrězk wobeju ličbow wot 2 do 6 hóda. Najbliše hódanje dobudźe. Při samsnej wotchylnosći je njezdec"
+      "ydane.",
+    "versusTextSecretNumber": "Potajna ličba",
+    "versusTextTotalGuess": "Hódaj zrězk",
+    "versusTextConfirmChoice": "Wobkrućić",
     "versusTextBoardMatch": "---- a ---- stej so w **** napřećo",
     "versusTextCard": "Karta",
     "versusTextCardMatch": "Samsne karty",
@@ -19420,7 +20296,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Genyen ak chak nan kat kostim yo.",
     "achievementDescription_horse_race_played": "Kòmanse yon ras chwal.",
     "achievementDescription_impostor_role_master": "Nan Impostor, genyen kòm sivil, enpostè ak enfiltre ak menm jwè a.",
-    "achievementDescription_minigame_explorer": "Jwe tout 13 ti jwèt ki nan galri ti jwèt yo.",
+    "achievementDescription_minigame_explorer": "Jwe tout 17 ti jwèt ki nan galri ti jwèt yo.",
     "achievementDescription_most_likely_legend": "Dekouvri chak èd ki gen plis chans.",
     "achievementDescription_never_100": "Dekouvri 100 envit mwen pa janm.",
     "achievementDescription_never_300": "Dekouvri 300 envit mwen pa janm janm.",
@@ -19679,6 +20555,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Lit bra",
     "versusTextArmWrestleInfo": "Mete koud ou yo sou yon tab ki estab, agraf men epi eseye bese men lòt jwè a. Sispann imedyatman si li fè mal.",
     "versusTextBetPrompt": "Kiyès ou panse ki pral genyen? Mete parye ou!",
+    "versusTextConnectFour": "Kat youn dèyè lòt",
+    "versusTextConnectFourInfo": "Lage yon pyès nan yon kolòn. Mete kat pyès nan yon liy orizontal, vètikal oswa dyagonal pou w genyen.",
+    "versusTextSlidingTicTacToe": "Twa pyès an liy",
+    "versusTextSlidingTicTacToeInfo":
+      "Chak moun mete twa pyès epi ka deplase youn nan pyès pa l sou nenpòt kaz vid jiska senk fwa. Twa nan yon liy genyen. Si pèsonn pa genyen apre"
+      " uit tou pou chak moun, se egalite.",
+    "versusTextSelectPiece": "Chwazi yon pyès",
+    "versusTextSelectDestination": "Chwazi yon kaz vid",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Twa kat pou chak moun, twa pli. Pi gwo kat atou a genyen. Si pa gen atou, pi gwo kat nan menm seri ak premye kat la genyen. Gayan an kòmanse "
+      "pwochen pli a. Djokè bat tout kat. Si gen de djokè, premye a genyen.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Moun ki genyen plis pli a gen"
+      "yen jwèt la.",
+    "versusTextBriscaTrump": "Atou",
+    "versusTextBriscaShowHand": "Montre kat mwen yo",
+    "versusTextBriscaNextTrick": "Pwochen pli",
+    "versusTextSecretSum": "Sòm sekrè",
+    "versusTextSecretSumInfo":
+      "Chak moun chwazi yon nimewo ant 1 ak 3 an sekrè epi devine sòm de nimewo yo, ant 2 ak 6. Devine ki pi pre a genyen. Si diferans yo menm, se e"
+      "galite.",
+    "versusTextSecretNumber": "Nimewo sekrè",
+    "versusTextTotalGuess": "Devine sòm nan",
+    "versusTextConfirmChoice": "Konfime",
     "versusTextBoardMatch": "---- ak ---- ap fè konpetisyon nan ****",
     "versusTextCard": "Kat",
     "versusTextCardMatch": "Matche kat",
@@ -19884,7 +20783,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Nyerj mind a négy színnel.",
     "achievementDescription_horse_race_played": "Indíts el egy lóversenyt.",
     "achievementDescription_impostor_role_master": "Nyerj az Imposztorban ugyanazzal a játékossal civilként, imposztorként és beépített ügynökként.",
-    "achievementDescription_minigame_explorer": "Játssz mind a 13 minijátékkal a galériából.",
+    "achievementDescription_minigame_explorer": "Játssz mind a 17 minijátékkal a galériából.",
     "achievementDescription_most_likely_legend": "Fedezze fel az összes legvalószínűbb felszólítást.",
     "achievementDescription_never_100": "Fedezze fel a 100 Soha soha nem kérést.",
     "achievementDescription_never_300": "Fedezze fel a 300 Soha soha nem kérést.",
@@ -20145,6 +21044,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Helyezze a könyökét egy stabil asztalra, kulcsolja össze a kezét, és próbálja leengedni a másik játékos kezét. Azonnal hagyja abba, ha fáj.",
     "versusTextBetPrompt": "Szerinted ki fog nyerni? Tedd meg a fogadásokat!",
+    "versusTextConnectFour": "Négy egy sorban",
+    "versusTextConnectFourInfo": "Dobj egy korongot egy oszlopba. Vízszintesen, függőlegesen vagy átlósan négy egymás mellett nyer.",
+    "versusTextSlidingTicTacToe": "Amőba három koronggal",
+    "versusTextSlidingTicTacToeInfo":
+      "Tegyetek le három-három korongot, majd fejenként legfeljebb ötször lépjetek. Saját korongot bármely üres mezőre mozgathatsz. Három egy sorban"
+      " nyer. Fejenként nyolc kör után döntetlen.",
+    "versusTextSelectPiece": "Válassz korongot",
+    "versusTextSelectDestination": "Válassz üres mezőt",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Játékosonként három lap, három ütés. A legerősebb adu visz, adu nélkül a hívott szín legerősebb lapja. A győztes hív legközelebb. A joker min"
+      "dent visz. Két jokerből az első nyer.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. A legtöbb ütés nyer.",
+    "versusTextBriscaTrump": "Adu",
+    "versusTextBriscaShowHand": "Mutasd a lapjaimat",
+    "versusTextBriscaNextTrick": "Következő ütés",
+    "versusTextSecretSum": "Titkos összeg",
+    "versusTextSecretSumInfo":
+      "Mindketten titokban válasszatok egy számot 1 és 3 között, és becsüljétek meg a két szám összegét 2 és 6 között. A közelebbi tipp nyer. Azonos"
+      " eltérésnél döntetlen.",
+    "versusTextSecretNumber": "Titkos szám",
+    "versusTextTotalGuess": "Tippeld meg az összeget",
+    "versusTextConfirmChoice": "Megerősítés",
     "versusTextBoardMatch": "---- és ---- összecsapnak ebben a játékban: ****",
     "versusTextCard": "kártya",
     "versusTextCardMatch": "Egyező kártyák",
@@ -20365,7 +21286,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Հաղթեք չորս կոստյումներից յուրաքանչյուրով:",
     "achievementDescription_horse_race_played": "Սկսեք ձիարշավ:",
     "achievementDescription_impostor_role_master": "«Ինքնակոչ» խաղում նույն խաղացողով հաղթիր քաղաքացու, ինքնակոչի և ներթափանցողի դերերում։",
-    "achievementDescription_minigame_explorer": "Պատկերասրահից խաղա բոլոր 13 մինի խաղերը։",
+    "achievementDescription_minigame_explorer": "Պատկերասրահից խաղա բոլոր 17 մինի խաղերը։",
     "achievementDescription_most_likely_legend": "Բացահայտեք ամեն ամենայն հավանականությամբ հուշում:",
     "achievementDescription_never_100": "Բացահայտեք «Ես երբեք չեմ» խաղի 100 արտահայտություն։",
     "achievementDescription_never_300": "Բացահայտեք «Ես երբեք չեմ» խաղի 300 արտահայտություն։",
@@ -20627,6 +21548,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Ձեր արմունկները դրեք կայուն սեղանի վրա, սեղմեք ձեռքերը և փորձեք իջեցնել մյուս խաղացողի ձեռքը: Անմիջապես դադարեցրեք, եթե դա ցավում է:",
     "versusTextBetPrompt": "Ձեր կարծիքով ո՞վ կհաղթի: Տեղադրեք ձեր խաղադրույքները:",
+    "versusTextConnectFour": "Չորսը շարքով",
+    "versusTextConnectFourInfo": "Խաղաքարը գցիր սյունակի մեջ։ Հաղթելու համար չորս խաղաքար դիր հորիզոնական, ուղղահայաց կամ անկյունագծով։",
+    "versusTextSlidingTicTacToe": "Երեք խաղաքարով խաչիկ-զրոյիկ",
+    "versusTextSlidingTicTacToeInfo":
+      "Սկզբում յուրաքանչյուրդ երեք խաղաքար դրեք, ապա առավելագույնը հինգ անգամ տեղափոխեք ձեր խաղաքարերից մեկը ցանկացած դատարկ վանդակ։ Երեքը շարքով հա"
+      "ղթում է։ Յուրաքանչյուրի ութ քայլից հետո, եթե հաղթող չկա, ոչ-ոքի է։",
+    "versusTextSelectPiece": "Ընտրիր խաղաքարը",
+    "versusTextSelectDestination": "Ընտրիր դատարկ վանդակը",
+    "versusTextBrisca": "Բրիսկա",
+    "versusTextBriscaInfo":
+      "Յուրաքանչյուրին երեք քարտ, երեք վերցվածք։ Հաղթում է ամենաբարձր հաղթաթուղթը, իսկ դրա բացակայության դեպքում՝ առաջին քարտի տեսակի ամենաբարձր քար"
+      "տը։ Հաղթողը սկսում է հաջորդ վերցվածքը։ Ջոկերը հաղթում է բոլորին, իսկ եթե երկուսն են, հաղթում է առաջինը։\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4"
+      " › 2։ Հաղթում է ավելի շատ վերցվածք հավաքած խաղացողը։",
+    "versusTextBriscaTrump": "Հաղթաթուղթ",
+    "versusTextBriscaShowHand": "Ցույց տալ իմ քարտերը",
+    "versusTextBriscaNextTrick": "Հաջորդ վերցվածքը",
+    "versusTextSecretSum": "Գաղտնի գումար",
+    "versusTextSecretSumInfo":
+      "Յուրաքանչյուրը գաղտնի ընտրում է 1-ից 3 թիվ և գուշակում երկու թվերի գումարը՝ 2-ից 6։ Հաղթում է ամենամոտ գուշակությունը։ Հավասար տարբերության դ"
+      "եպքում՝ ոչ-ոքի։",
+    "versusTextSecretNumber": "Գաղտնի թիվ",
+    "versusTextTotalGuess": "Գուշակիր գումարը",
+    "versusTextConfirmChoice": "Հաստատել",
     "versusTextBoardMatch": "---- և ---- մրցում են **** խաղում",
     "versusTextCard": "Քարտ",
     "versusTextCardMatch": "Համապատասխան քարտեր",
@@ -20844,7 +21788,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Menangkan dengan masing-masing dari empat setelan.",
     "achievementDescription_horse_race_played": "Mulai pacuan kuda.",
     "achievementDescription_impostor_role_master": "Menangkan Impostor dengan pemain yang sama sebagai warga sipil, penipu, dan penyusup.",
-    "achievementDescription_minigame_explorer": "Mainkan semua 13 gim mini dari galeri.",
+    "achievementDescription_minigame_explorer": "Mainkan semua 17 gim mini dari galeri.",
     "achievementDescription_most_likely_legend": "Temukan setiap permintaan yang Paling Mungkin.",
     "achievementDescription_never_100": "Temukan 100 petunjuk yang Belum Pernah Saya Lakukan.",
     "achievementDescription_never_300": "Temukan 300 permintaan yang Belum Pernah Saya Lakukan.",
@@ -21105,6 +22049,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Letakkan siku Anda di atas meja yang stabil, genggam tangan Anda dan coba turunkan tangan pemain lain. Segera hentikan jika terasa sakit.",
     "versusTextBetPrompt": "Menurut Anda siapa yang akan menang? Pasang taruhan Anda!",
+    "versusTextConnectFour": "Empat sebaris",
+    "versusTextConnectFourInfo": "Jatuhkan keping ke dalam kolom. Susun empat keping mendatar, tegak, atau diagonal untuk menang.",
+    "versusTextSlidingTicTacToe": "Tic-tac-toe tiga keping",
+    "versusTextSlidingTicTacToeInfo":
+      "Setiap pemain meletakkan tiga keping, lalu mendapat hingga lima giliran memindahkan satu keping miliknya ke kotak kosong mana pun. Tiga sebar"
+      "is menang. Jika belum ada pemenang setelah delapan giliran per pemain, hasilnya seri.",
+    "versusTextSelectPiece": "Pilih keping",
+    "versusTextSelectDestination": "Pilih kotak kosong",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tiga kartu per pemain, tiga putaran. Kartu truf tertinggi menang. Jika tidak ada truf, kartu tertinggi dengan jenis kartu pembuka menang. Pem"
+      "enang membuka putaran berikutnya. Joker mengalahkan semua kartu. Jika dua joker dimainkan, yang pertama menang.\n1 › 3 › 12 › 11 › 10 › 7 › 6"
+      " › 5 › 4 › 2. Pemain yang memenangkan putaran terbanyak menang.",
+    "versusTextBriscaTrump": "Truf",
+    "versusTextBriscaShowHand": "Lihat kartu saya",
+    "versusTextBriscaNextTrick": "Putaran berikutnya",
+    "versusTextSecretSum": "Jumlah rahasia",
+    "versusTextSecretSumInfo":
+      "Setiap pemain diam-diam memilih angka 1–3 dan menebak jumlah kedua angka itu dari 2–6. Tebakan terdekat menang. Selisih yang sama berarti ser"
+      "i.",
+    "versusTextSecretNumber": "Angka rahasia",
+    "versusTextTotalGuess": "Tebak jumlahnya",
+    "versusTextConfirmChoice": "Konfirmasi",
     "versusTextBoardMatch": "---- dan ---- berhadapan dalam ****",
     "versusTextCard": "Kartu",
     "versusTextCardMatch": "Kartu yang cocok",
@@ -21324,7 +22291,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Malite ịgba ọsọ ịnyịnya.",
     "achievementDescription_impostor_role_master":
       "Na Impostor, merie dịka nwa amaala, onye na-eme ka ọ bụ onye ọzọ na onye zoro ezo site n'otu onye egwuregwu.",
-    "achievementDescription_minigame_explorer": "Gwuo obere egwuregwu 13 niile dị na ngalaba obere egwuregwu.",
+    "achievementDescription_minigame_explorer": "Gwuo obere egwuregwu 17 niile dị na ngalaba obere egwuregwu.",
     "achievementDescription_most_likely_legend": "Chọpụta ngwa ngwa ọ bụla enwere ike.",
     "achievementDescription_never_100": "Chọpụta 100 Ọ dịtụbeghị mgbe m kpaliri.",
     "achievementDescription_never_300": "Chọpụta 300 Ọ dịtụbeghị mgbe m kpaliri.",
@@ -21585,6 +22552,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Tinye ikpere gị n'elu tebụl kwụsiri ike, jide aka ma gbalịa iwetu aka onye ọkpụkpọ nke ọzọ. Kwụsị ozugbo ma ọ na-ewute ya.",
     "versusTextBetPrompt": "Kedu onye i chere ga-emeri? Tinye nzọ gị!",
+    "versusTextConnectFour": "Anọ n’ahịrị",
+    "versusTextConnectFourInfo":
+      "Tinye mkpụrụ egwuregwu n’otu kọlụm. Hazie anọ n’otu ahịrị kwụ ọtọ, tụgharịrị n’akụkụ ma ọ bụ si n’akụkụ gaa n’akụkụ iji merie.",
+    "versusTextSlidingTicTacToe": "Atọ n’ahịrị na mkpụrụ atọ",
+    "versusTextSlidingTicTacToeInfo":
+      "Onye ọ bụla bu ụzọ tinye mkpụrụ atọ, mechaa nwee ike ibugharị otu mkpụrụ nke ya n’oghere ọ bụla tọgbọrọ chakoo ugboro ise. Atọ n’ahịrị na-eme"
+      "ri. Ọ bụrụ na onye ọ bụla agbalaa ugboro asatọ ma onye mmeri adịghị, egwuregwu hà nhata.",
+    "versusTextSelectPiece": "Họrọ mkpụrụ",
+    "versusTextSelectDestination": "Họrọ oghere tọgbọrọ chakoo",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Kaadị atọ nye onye ọ bụla, agba atọ. Kaadị trump kacha elu na-emeri; ma ọ bụrụ na trump adịghị, kaadị kacha elu n’ụdị kaadị mbụ na-emeri. Ony"
+      "e meriri na-amalite agba ọzọ. Joker karịrị kaadị niile. Ọ bụrụ na e jiri joker abụọ, nke mbụ na-emeri.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 "
+      "› 2. Onye meriri agba karịa ibe ya bụ onye mmeri.",
+    "versusTextBriscaTrump": "Ụdị trump",
+    "versusTextBriscaShowHand": "Gosi kaadị m",
+    "versusTextBriscaNextTrick": "Agba ọzọ",
+    "versusTextSecretSum": "Ngụkọta nzuzo",
+    "versusTextSecretSumInfo":
+      "Onye ọ bụla na-ahọrọ nọmba site na 1 ruo 3 na nzuzo ma na-atụ ngụkọta nọmba abụọ ahụ site na 2 ruo 6. Atụmanya kacha nso na-emeri. Ọ bụrụ na "
+      "ọdịiche hà nhata, egwuregwu hà nhata.",
+    "versusTextSecretNumber": "Nọmba nzuzo",
+    "versusTextTotalGuess": "Tụọ ngụkọta",
+    "versusTextConfirmChoice": "Kwenye",
     "versusTextBoardMatch": "---- na ---- na-asọ mpi na ****",
     "versusTextCard": "Kaadị",
     "versusTextCardMatch": "Kaadị dakọtara",
@@ -21802,7 +22793,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Vinna með hverri af fjórum litunum.",
     "achievementDescription_horse_race_played": "Hefja hestamót.",
     "achievementDescription_impostor_role_master": "Sigraðu í Impostor með sama leikmanni sem borgari, svikari og flugumaður.",
-    "achievementDescription_minigame_explorer": "Spilaðu alla 13 smáleikina úr leikjasafninu.",
+    "achievementDescription_minigame_explorer": "Spilaðu alla 17 smáleikina úr leikjasafninu.",
     "achievementDescription_most_likely_legend": "Uppgötvaðu allar líklegar tilkynningar.",
     "achievementDescription_never_100": "Uppgötvaðu 100 fullyrðingar í Aldrei hef ég.",
     "achievementDescription_never_300": "Uppgötvaðu 300 fullyrðingar í Aldrei hef ég.",
@@ -22063,6 +23054,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Settu olnboga þína á stöðugt borð, taktu saman hendur og reyndu að lækka hönd hins leikmannsins. Hættu strax ef það er sárt.",
     "versusTextBetPrompt": "Hver heldurðu að vinni? Settu veðmál þín!",
+    "versusTextConnectFour": "Fjögur í röð",
+    "versusTextConnectFourInfo": "Slepptu kubbi í dálk. Fjögur í röð lárétt, lóðrétt eða á ská vinna.",
+    "versusTextSlidingTicTacToe": "Mylla með þremur kubbum",
+    "versusTextSlidingTicTacToeInfo":
+      "Setjið niður þrjá kubba hvort og færið svo eigin kubb á auðan reit allt að fimm sinnum hvort. Þrír í röð vinna. Eftir átta leiki hvort verður"
+      " jafntefli.",
+    "versusTextSelectPiece": "Veldu kubb",
+    "versusTextSelectDestination": "Veldu auðan reit",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Þrjú spil hvort, þrír slagir. Hæsta tromp vinnur, annars hæsta spil í útspilaðri sort. Sigurvegarinn spilar næst út. Jókerinn vinnur allt. Ef"
+      " báðir spila jóker vinnur sá fyrri.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Flestir slagir vinna.",
+    "versusTextBriscaTrump": "Tromp",
+    "versusTextBriscaShowHand": "Sjá spilin mín",
+    "versusTextBriscaNextTrick": "Næsti slagur",
+    "versusTextSecretSum": "Leynileg summa",
+    "versusTextSecretSumInfo":
+      "Veljið hvort leynilega tölu frá 1 til 3 og giskið á summu talnanna frá 2 til 6. Næsta ágiskun vinnur. Jöfn fjarlægð gefur jafntefli.",
+    "versusTextSecretNumber": "Leynileg tala",
+    "versusTextTotalGuess": "Giskaðu á summuna",
+    "versusTextConfirmChoice": "Staðfesta",
     "versusTextBoardMatch": "---- og ---- keppa í ****",
     "versusTextCard": "Kort",
     "versusTextCardMatch": "Samsvörun spil",
@@ -22276,7 +23288,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Vinci con ciascuno dei quattro semi.",
     "achievementDescription_horse_race_played": "Inizia una corsa di cavalli.",
     "achievementDescription_impostor_role_master": "In Impostore, vinci con lo stesso giocatore nei ruoli di civile, impostore e infiltrato.",
-    "achievementDescription_minigame_explorer": "Gioca a tutti e 13 i minigiochi dalla galleria.",
+    "achievementDescription_minigame_explorer": "Gioca a tutti e 17 i minigiochi dalla galleria.",
     "achievementDescription_most_likely_legend": "Scopri ogni suggerimento più probabile.",
     "achievementDescription_never_100": "Scopri 100 suggerimenti Non ho mai avuto.",
     "achievementDescription_never_300": "Scopri 300 suggerimenti Non ho mai avuto.",
@@ -22538,6 +23550,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Braccio di ferro",
     "versusTextArmWrestleInfo": "Appoggiate i gomiti su un tavolo stabile e provate ad abbassare la mano avversaria. Fermatevi se fa male.",
     "versusTextBetPrompt": "Chi pensate che vincerà? Fate le vostre scommesse!",
+    "versusTextConnectFour": "Quattro in fila",
+    "versusTextConnectFourInfo": "Fai cadere una pedina in una colonna. Vince chi ne allinea quattro in orizzontale, verticale o diagonale.",
+    "versusTextSlidingTicTacToe": "Tris con tre pedine",
+    "versusTextSlidingTicTacToeInfo":
+      "Posate tre pedine a testa, poi fate fino a cinque mosse a testa. Sposta una tua pedina in qualsiasi casella libera. Tre in fila vincono. Dopo"
+      " otto turni a testa è pareggio.",
+    "versusTextSelectPiece": "Scegli una pedina",
+    "versusTextSelectDestination": "Scegli una casella libera",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tre carte ciascuno, tre prese. Vince la briscola più alta, altrimenti la carta più alta del seme di uscita. Chi vince apre la presa successiv"
+      "a. Il jolly batte tutto. Se ne escono due, vince il primo.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Vince chi fa più prese.",
+    "versusTextBriscaTrump": "Briscola",
+    "versusTextBriscaShowHand": "Mostra le mie carte",
+    "versusTextBriscaNextTrick": "Prossima presa",
+    "versusTextSecretSum": "Somma segreta",
+    "versusTextSecretSumInfo":
+      "Ciascuno sceglie in segreto un numero da 1 a 3 e stima la somma dei due numeri, da 2 a 6. Vince la stima più vicina. A pari distanza è paregg"
+      "io.",
+    "versusTextSecretNumber": "Numero segreto",
+    "versusTextTotalGuess": "Stima la somma",
+    "versusTextConfirmChoice": "Conferma",
     "versusTextBoardMatch": "---- e ---- si sfidano a ****",
     "versusTextCard": "Carta",
     "versusTextCardMatch": "Carte uguali",
@@ -22743,7 +23777,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "4 つのスートのそれぞれで勝ちます。",
     "achievementDescription_horse_race_played": "競馬を開始します。",
     "achievementDescription_impostor_role_master": "インポスターで、同じプレイヤーが市民、インポスター、潜入者の各役職で勝利しよう。",
-    "achievementDescription_minigame_explorer": "ギャラリーから13種類すべてのミニゲームをプレイしよう。",
+    "achievementDescription_minigame_explorer": "ギャラリーから17種類すべてのミニゲームをプレイしよう。",
     "achievementDescription_most_likely_legend": "最も可能性の高いプロンプトをすべて見つけます。",
     "achievementDescription_never_100": "これまでに一度もなかった 100 のプロンプトを確認してください。",
     "achievementDescription_never_300": "300 件の「これまでにない」プロンプトを確認してください。",
@@ -23002,6 +24036,24 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "腕相撲",
     "versusTextArmWrestleInfo": "安定した机に肘を置き、手を組んで相手の手を倒そう。痛みを感じたらすぐにやめてください。",
     "versusTextBetPrompt": "どちらが勝つと思う？勝者を予想しよう！",
+    "versusTextConnectFour": "四目並べ",
+    "versusTextConnectFourInfo": "列を選んで駒を落とします。縦・横・斜めのいずれかに4つ並べた人の勝ちです。",
+    "versusTextSlidingTicTacToe": "3駒の三目並べ",
+    "versusTextSlidingTicTacToeInfo": "先に1人3個ずつ駒を置き、その後は1人5回まで自分の駒を空いているマスに移動できます。3個並べた人の勝ちです。1人8手ずつで決着がつかなければ引き分けです。",
+    "versusTextSelectPiece": "駒を選ぶ",
+    "versusTextSelectDestination": "空きマスを選ぶ",
+    "versusTextBrisca": "ブリスカ",
+    "versusTextBriscaInfo":
+      "手札は3枚ずつ、全3トリック。最も強い切り札が勝ち、切り札がなければ最初に出たスートの最も強い札が勝ちます。勝った人が次の先手です。ジョーカーは最強で、2枚出たら先に出した方が勝ちます。\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。より多くの"
+      "トリックを取った人の勝ちです。",
+    "versusTextBriscaTrump": "切り札",
+    "versusTextBriscaShowHand": "手札を見る",
+    "versusTextBriscaNextTrick": "次のトリック",
+    "versusTextSecretSum": "ひみつの合計",
+    "versusTextSecretSumInfo": "各自、1〜3の数字を内緒で選び、2人の数字の合計を2〜6から予想します。正解に近い方の勝ちで、差が同じなら引き分けです。",
+    "versusTextSecretNumber": "ひみつの数字",
+    "versusTextTotalGuess": "合計を予想する",
+    "versusTextConfirmChoice": "決定",
     "versusTextBoardMatch": "---- と ---- が **** で対決する",
     "versusTextCard": "カード",
     "versusTextCardMatch": "カード一致対決",
@@ -23189,7 +24241,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Miwiti balapan jaran.",
     "achievementDescription_impostor_role_master":
       "Ing Impostor, menang minangka warga biasa, wong sing nyamar, lan penyusup nganggo pemain sing padha.",
-    "achievementDescription_minigame_explorer": "Mainake kabeh 13 mini game saka galeri mini game.",
+    "achievementDescription_minigame_explorer": "Mainake kabeh 17 mini game saka galeri mini game.",
     "achievementDescription_most_likely_legend": "Temokake saben pituduh Paling Kemungkinan.",
     "achievementDescription_never_100": "Temokake 100 Nduwe aku tau njaluk.",
     "achievementDescription_never_300": "Temokake 300 Nduwe Aku tau njaluk.",
@@ -23450,6 +24502,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Selehake elbows ing meja stabil, clasp tangan lan nyoba kanggo murah tangan pemain liyane. Langsung mandheg yen lara.",
     "versusTextBetPrompt": "Sapa sing bakal menang? Selehake taruhan!",
+    "versusTextConnectFour": "Papat saurutan",
+    "versusTextConnectFourInfo": "Selehna pion ing salah siji kolom. Sing bisa nata papat pion mendatar, vertikal utawa miring dhisik menang.",
+    "versusTextSlidingTicTacToe": "Telung pion saurutan",
+    "versusTextSlidingTicTacToeInfo":
+      "Saben wong masang telung pion dhisik, banjur bisa mindhah salah siji pioné menyang kothak kosong nganti kaping lima. Telung pion saurutan men"
+      "ang. Yen ora ana sing menang sawisé wolung giliran saben wong, asilé seri.",
+    "versusTextSelectPiece": "Pilih pion",
+    "versusTextSelectDestination": "Pilih kothak kosong",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Saben wong entuk telung kertu kanggo telung babak. Kertu trump paling dhuwur menang. Yen ora ana trump, kertu paling dhuwur sing jinisé padha"
+      " karo kertu pambuka menang. Sing menang miwiti babak sabanjuré. Joker ngalahaké kabèh; yèn ana loro, sing metu dhisik menang.\n1 › 3 › 12 › 1"
+      "1 › 10 › 7 › 6 › 5 › 4 › 2. Sing menang babak paling akèh menang dolanan.",
+    "versusTextBriscaTrump": "Trump",
+    "versusTextBriscaShowHand": "Tuduhna kertuku",
+    "versusTextBriscaNextTrick": "Babak sabanjuré",
+    "versusTextSecretSum": "Gunggung rahasia",
+    "versusTextSecretSumInfo":
+      "Saben wong meneng-meneng milih angka 1 nganti 3 lan ngira gunggung angka loro, saka 2 nganti 6. Pangira sing paling cedhak menang. Yen padha "
+      "cethaké, asilé seri.",
+    "versusTextSecretNumber": "Angka rahasia",
+    "versusTextTotalGuess": "Tebak gunggungé",
+    "versusTextConfirmChoice": "Konfirmasi",
     "versusTextBoardMatch": "---- lan ---- tandhing ing ****",
     "versusTextCard": "kertu",
     "versusTextCardMatch": "kertu cocog",
@@ -23667,7 +24742,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "დაიწყეთ დოღი.",
     "achievementDescription_impostor_role_master":
       "თამაშში „თვითმარქვია“ ერთი და იმავე მოთამაშით მოიგე მოქალაქის, თვითმარქვიასა და შეგზავნილი აგენტის როლებში.",
-    "achievementDescription_minigame_explorer": "გალერეიდან ითამაშე ცამეტივე მინი თამაში.",
+    "achievementDescription_minigame_explorer": "გალერეიდან ითამაშე ჩვიდმეტივე მინი თამაში.",
     "achievementDescription_most_likely_legend": "აღმოაჩინეთ ყველა ყველაზე სავარაუდო მოთხოვნა.",
     "achievementDescription_never_100": "აღმოაჩინეთ 100 მე არასდროს... მოთხოვნა.",
     "achievementDescription_never_300": "აღმოაჩინეთ 300 მე არასდროს... მოთხოვნა.",
@@ -23928,6 +25003,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "მოათავსეთ იდაყვები სტაბილურ მაგიდაზე, მოხვიეთ ხელები და შეეცადეთ მეორე მოთამაშის ხელი დაწიოთ. დაუყოვნებლივ გააჩერეთ, თუ გტკივა.",
     "versusTextBetPrompt": "თქვენი აზრით ვინ გაიმარჯვებს? განათავსეთ თქვენი ფსონები!",
+    "versusTextConnectFour": "ოთხი ერთ ხაზზე",
+    "versusTextConnectFourInfo": "ჩააგდე ფიშკა სვეტში. გაიმარჯვებს ის, ვინც ოთხ ფიშკას ჰორიზონტალურად, ვერტიკალურად ან დიაგონალურად გაამწკრივებს.",
+    "versusTextSlidingTicTacToe": "სამი ფიშკით იქსიკი და ნოლიკი",
+    "versusTextSlidingTicTacToeInfo":
+      "ჯერ თითოეულმა დადეთ სამი ფიშკა. შემდეგ ხუთამდე სვლაზე ერთი საკუთარი ფიშკა ნებისმიერ თავისუფალ უჯრაში გადაიტანეთ. სამის გამწკრივება მოგებაა. თ"
+      "უ რვა სვლის შემდეგ გამარჯვებული არ არის, ფრეა.",
+    "versusTextSelectPiece": "აირჩიე ფიშკა",
+    "versusTextSelectDestination": "აირჩიე თავისუფალი უჯრა",
+    "versusTextBrisca": "ბრისკა",
+    "versusTextBriscaInfo":
+      "თითოეულს სამი ბარათი აქვს და თამაშდება სამი ხელი. იგებს უმაღლესი კოზირი, ან მისი არყოფნისას პირველი ბარათის მასტის უმაღლესი ბარათი. მოგებული "
+      "იწყებს შემდეგ ხელს. ჯოკერი ყველაფერს სჯობნის. თუ ორი ჯოკერი დაიდო, პირველი იგებს.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. იგებს ის, ვინც მ"
+      "ეტ ხელს მოიგებს.",
+    "versusTextBriscaTrump": "კოზირი",
+    "versusTextBriscaShowHand": "ჩემი ბარათების ჩვენება",
+    "versusTextBriscaNextTrick": "შემდეგი ხელი",
+    "versusTextSecretSum": "საიდუმლო ჯამი",
+    "versusTextSecretSumInfo":
+      "თითოეული მოთამაშე საიდუმლოდ ირჩევს რიცხვს 1-დან 3-მდე და გამოიცნობს ორივე რიცხვის ჯამს 2-დან 6-მდე. ყველაზე ახლო ვარაუდი იგებს. თანაბარი სხვა"
+      "ობისას ფრეა.",
+    "versusTextSecretNumber": "საიდუმლო რიცხვი",
+    "versusTextTotalGuess": "გამოიცანი ჯამი",
+    "versusTextConfirmChoice": "დადასტურება",
     "versusTextBoardMatch": "---- და ---- ერთმანეთს ეჯიბრებიან თამაშში ****",
     "versusTextCard": "ბარათი",
     "versusTextCardMatch": "შესატყვისი ბარათები",
@@ -24144,7 +25242,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Төрт костюмнің әрқайсысымен жеңіңіз.",
     "achievementDescription_horse_race_played": "Ат жарысын бастаңыз.",
     "achievementDescription_impostor_role_master": "Импосторда бір ойыншымен бейбіт тұрғын, алдамшы және жасырын агент болып жең.",
-    "achievementDescription_minigame_explorer": "Галереядағы 13 шағын ойынның бәрін ойна.",
+    "achievementDescription_minigame_explorer": "Галереядағы 17 шағын ойынның бәрін ойна.",
     "achievementDescription_most_likely_legend": "Ең ықтимал нұсқауды табыңыз.",
     "achievementDescription_never_100": "Мен ешқашан болмаған 100 нұсқауды ашыңыз.",
     "achievementDescription_never_300": "Мен ешқашан болмаған 300 нұсқауды ашыңыз.",
@@ -24405,6 +25503,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Шынтақтарыңызды тұрақты үстелге қойыңыз, қолдарыңызды қысыңыз және басқа ойыншының қолын түсіруге тырысыңыз. Ауырса дереу тоқтатыңыз.",
     "versusTextBetPrompt": "Кім жеңеді деп ойлайсыз? Ұтыс тігулеріңізді қойыңыз!",
+    "versusTextConnectFour": "Қатарынан төрт",
+    "versusTextConnectFourInfo": "Фишканы бағанға түсір. Көлденең, тік немесе қиғаш қатарға төрт фишканы бірінші қойған жеңеді.",
+    "versusTextSlidingTicTacToe": "Үш фишкалы крестик-нөлдік",
+    "versusTextSlidingTicTacToeInfo":
+      "Әр ойыншы алдымен үш фишка қояды, содан соң өзінің бір фишкасын кез келген бос ұяшыққа бес ретке дейін жылжытады. Қатарынан үшеу құраған жеңе"
+      "ді. Әркім сегіз жүріс жасап та жеңімпаз шықпаса, ойын тең аяқталады.",
+    "versusTextSelectPiece": "Фишканы таңда",
+    "versusTextSelectDestination": "Бос ұяшықты таңда",
+    "versusTextBrisca": "Бриска",
+    "versusTextBriscaInfo":
+      "Әркімде үш карта, барлығы үш айналым. Ең жоғары көзір жеңеді, көзір болмаса, бірінші картаның түсіндегі ең жоғары карта жеңеді. Жеңген ойыншы"
+      " келесі айналымды бастайды. Джокер бәрінен күшті. Екі джокер ойналса, біріншісі жеңеді.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Айналымды "
+      "көбірек ұтқан ойыншы жеңеді.",
+    "versusTextBriscaTrump": "Көзір",
+    "versusTextBriscaShowHand": "Карталарымды көрсету",
+    "versusTextBriscaNextTrick": "Келесі айналым",
+    "versusTextSecretSum": "Құпия қосынды",
+    "versusTextSecretSumInfo":
+      "Әркім 1-ден 3-ке дейінгі санды жасырын таңдап, екі санның қосындысын 2-ден 6-ға дейін болжайды. Ең жақын болжам жеңеді. Айырма бірдей болса, "
+      "тең ойын.",
+    "versusTextSecretNumber": "Құпия сан",
+    "versusTextTotalGuess": "Қосындыны болжа",
+    "versusTextConfirmChoice": "Растау",
     "versusTextBoardMatch": "---- мен ---- **** ойынында жарысады",
     "versusTextCard": "Карта",
     "versusTextCardMatch": "Сәйкестік карталар",
@@ -24620,7 +25741,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Hiistimik arpattarneq aallartissavat.",
     "achievementDescription_impostor_role_master":
       "Peqquserlunneq-mi pinnguaqat ataaseq atorlugu innuttaasoq, peqquserluttoq isertortumillu pinnguaqatitut ajugaagit.",
-    "achievementDescription_minigame_explorer": "Minispilit katersugaanni minispilit 13-it tamaasa pinnguaatikkit.",
+    "achievementDescription_minigame_explorer": "Minispilit katersugaanni minispilit 17-it tamaasa pinnguaatikkit.",
     "achievementDescription_most_likely_legend": "«Kina ilimanarnerpaava...?» pillugu piumasaqaatit tamarmik nassaariuk.",
     "achievementDescription_never_100": "Nassaariuk 100 Suliarisimanngisaannarpunga... piumasaqaatit.",
     "achievementDescription_never_300": "Nassaaruk 300 Suliarisimanngisaannarpunga... piumasaqaatit.",
@@ -24887,6 +26008,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Alkuit bordimut stabilimut inissigukkit, assatit ikkukkit aammalu sungiusaasuup allap assaa allanngortinniarlugu misiliigit. Annilaangappat i"
       "ngerlaannaq unitsiguk.",
     "versusTextBetPrompt": "Kikkut ajugaassanersut isumaqarpit? Bet-it inissigukkit!",
+    "versusTextConnectFour": "Sisamat sanileriit",
+    "versusTextConnectFourInfo": "Ujarak kolonnimut nakkartiguk. Sisamat sanileriit, quleriit imaluunniit uingasut inissikkukkit ajugaassaatit.",
+    "versusTextSlidingTicTacToe": "Pingasut sanileriit, ujarallit pingasut",
+    "versusTextSlidingTicTacToeInfo":
+      "Tamassi ujaqqat pingasut inississigit. Tamatuma kingorna nammineq ujaqqat ilaat inissamut inoqanngitsumut tallimariarluni tikillugu nuussinna"
+      "avat. Pingasut sanileriit ajugaapput. Tamassi arfineq-pingasoriarlusi pinnguaqqereerussi ajugaasoqanngippat naligiittoqarpoq.",
+    "versusTextSelectPiece": "Ujarak toqqaruk",
+    "versusTextSelectDestination": "Inissaq inoqanngitsoq toqqaruk",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tamassi kortit pingasut, kaaviiaanerit pingasut. Trumfi annerpaaq ajugaavoq. Trumfeqanngippat kortip siulliup qalipaataanik korti annerpaaq a"
+      "jugaavoq. Ajugaasoq tulliani aallartissaaq. Jokeri kortinit tamanit anneruvoq. Jokerit marluk atorneqarpata siulleq ajugaavoq.\n1 › 3 › 12 › "
+      "11 › 10 › 7 › 6 › 5 › 4 › 2. Kaaviiaanerni amerlanerpaani ajugaasoq ajugaavoq.",
+    "versusTextBriscaTrump": "Trumfi",
+    "versusTextBriscaShowHand": "Kortikka takukkit",
+    "versusTextBriscaNextTrick": "Kaaviiaaneq tulleq",
+    "versusTextSecretSum": "Katersat isertukkat",
+    "versusTextSecretSumInfo":
+      "Tamassi kisitsit 1-imiit 3-mut isertortumik toqqarsiuk, kisitsisillu marluk katillugit 2-miit 6-mut eqqoriarlugit. Eqqoriaaneq qaninnerpaaq a"
+      "jugaavoq. Assigiimmik qanippata naligiittoqarpoq.",
+    "versusTextSecretNumber": "Kisitsit isertugaq",
+    "versusTextTotalGuess": "Katinnerat eqqoriaruk",
+    "versusTextConfirmChoice": "Akueriuk",
     "versusTextBoardMatch": "---- aamma ---- ****-mi unammipput",
     "versusTextCard": "Korti",
     "versusTextCardMatch": "Kortit naleqquttut",
@@ -25466,7 +26610,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_impostor_role_master":
       "En urerietab Chito ne ma mi ng'alek, boisien chito agenge kityo si ibelisye en boisiosiek somok tugul: chito ne tinye ng'alet, chito ne ma mi"
       " ng'alek ak chito ne tinye ng'alet ne ma u agenge.",
-    "achievementDescription_minigame_explorer": "Ur ureriosiek che mengechen 13 tugul eng' ole kilewen ureriosiek che mengechen.",
+    "achievementDescription_minigame_explorer": "Ur ureriosiek che mengechen 17 tugul eng' ole kilewen ureriosiek che mengechen.",
     "adultWarning": "Tinye app ni ng'alek che bo bik che echen ak ng'alek che bo maiwek. Bo bik che echen kityo.",
     "bugReportAdditionalInfoHint": "Nee ne kiyaak? Nee ne kiibwaati ile yaakse?",
     "bugReportDiagnosticsNote": "Tese app inegei en logoiyot ng'alek che bo boisietab skrin ne imi nguni. Ma tese kainaikab bik che uren.",
@@ -25490,6 +26634,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Onde kutungwekab eunekwok en meset ne kim, onamgei eunek, ak chito tugul kotem koib eutab chito age ng'wony. Otelel en sainooto ye ogase ng'w"
       "anindo.",
+    "versusTextConnectFour": "Angwan eng’ lainit",
+    "versusTextConnectFourInfo":
+      "Ker ketit eng’ columnit agenge. Rwoch ketusiek angwan eng’ lainit ne sirindo, ne koet anan ne koet oret komosiet si inyor.",
+    "versusTextSlidingTicTacToe": "Somok eng’ lainit ak ketusiek somok",
+    "versusTextSlidingTicTacToeInfo":
+      "Itaach ketusiek somok chito tugul. Mi let ko imuch kowal ketit age ne bo inendet koet komosiet ne matinye tugul, mut. Ne rwoch somok eng’ lai"
+      "nit ko nyoru. Ye koit urorosiek sisiit chito tugul ak ma nyor chito, ko u agenge.",
+    "versusTextSelectPiece": "Wel ketit",
+    "versusTextSelectDestination": "Wel komosiet ne matinye ketit",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tinye chito tugul karatak somok, ak mi urorosiek somok. Karat ne bo trump ne wo ko nyoru; ye ma mi trump, ko nyoru karat ne wo en suitit ne b"
+      "o karat ne tai. Chito ne nyoru ko taune urorut ne isibu. Joker ko bo kimnat kosir karatak tugul; ye mi jokerisiek aeng’, ko nyoru ne tai.\n1 "
+      "› 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Chito ne nyoru urorosiek che chang’ ko ibelisyei.",
+    "versusTextBriscaTrump": "Suititab trump",
+    "versusTextBriscaShowHand": "Onet karatakab ane",
+    "versusTextBriscaNextTrick": "Urorut ne isibu",
+    "versusTextSecretSum": "Sumut ne mung’at",
+    "versusTextSecretSumInfo":
+      "Wel chito tugul nambait en mung’at en 1 agoi 3, ak ger sumut ne bo nambaisiek aeng’ eng’ 2 agoi 6. Chito ne lekite komie ko nyoru. Ye kergei "
+      "bororiet, ko u agenge.",
+    "versusTextSecretNumber": "Nambait ne mung’at",
+    "versusTextTotalGuess": "Ger sumut",
+    "versusTextConfirmChoice": "Itibit",
     "versusTextCardMatchInfo":
       "Ogeer karatak aeng' en sekondisiek 20. Ye kergei nambaisiekwak, sapsap kitutiet neng'ung' kotomo kosapsap chito age. Ne tai kosapsap ye kerge"
       "i nyoru pointit 1. Ye isapsap ak ma kergei, kinemi pointit 1. Ne tinye pointisiek che chang' kosir che bo chito age ko ibelisyei.",
@@ -25606,7 +26774,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "ឈ្នះជាមួយនឹងឈុតទាំងបួន។",
     "achievementDescription_horse_race_played": "ចាប់ផ្តើមការប្រណាំងសេះ។",
     "achievementDescription_impostor_role_master": "ក្នុងហ្គេមជនក្លែងបន្លំ ឈ្នះជាមួយអ្នកលេងដដែលក្នុងតួនាទីជាពលរដ្ឋ ជនក្លែងបន្លំ និងជនបង្កប់។",
-    "achievementDescription_minigame_explorer": "លេងហ្គេមខ្នាតតូចទាំង ១៣ ពីវិចិត្រសាល។",
+    "achievementDescription_minigame_explorer": "លេងហ្គេមខ្នាតតូចទាំង ១៧ ពីវិចិត្រសាល។",
     "achievementDescription_most_likely_legend": "ស្វែងរករាល់ការជម្រុញដែលទំនងបំផុត។",
     "achievementDescription_never_100": "ស្វែងយល់ 100 ខ្ញុំមិនដែលធ្លាប់សួរ។",
     "achievementDescription_never_300": "ស្វែងយល់ 300 មិនធ្លាប់មានដែលខ្ញុំសួរ។",
@@ -25866,6 +27034,26 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ចំបាប់ដៃ",
     "versusTextArmWrestleInfo": "ដាក់កែងដៃរបស់អ្នកនៅលើតុដែលមានស្ថេរភាព តោងដៃ ហើយព្យាយាមបន្ថយដៃអ្នកលេងផ្សេងទៀត។ ឈប់ភ្លាមៗប្រសិនបើវាឈឺ។",
     "versusTextBetPrompt": "តើអ្នកគិតថាអ្នកណានឹងឈ្នះ? ដាក់ការភ្នាល់របស់អ្នក!",
+    "versusTextConnectFour": "បួនជាប់គ្នា",
+    "versusTextConnectFourInfo": "ទម្លាក់កូនអុកក្នុងជួរឈរ។ តម្រៀបឱ្យបានបួនជាប់គ្នាតាមទិសផ្ដេក បញ្ឈរ ឬអង្កត់ទ្រូង ដើម្បីឈ្នះ។",
+    "versusTextSlidingTicTacToe": "បីជាប់គ្នាដោយប្រើកូនបី",
+    "versusTextSlidingTicTacToeInfo":
+      "ដាក់កូនម្នាក់បី រួចអាចរំកិលកូនរបស់ខ្លួនមួយទៅក្រឡាទំនេរណាមួយបានរហូតដល់ប្រាំដង។ តម្រៀបបីជាប់គ្នាដើម្បីឈ្នះ។ បើគ្មានអ្នកឈ្នះក្រោយពីលេងម្នាក់ប្រា"
+      "ំបីវេន គឺស្មើ។",
+    "versusTextSelectPiece": "ជ្រើសកូនអុក",
+    "versusTextSelectDestination": "ជ្រើសក្រឡាទំនេរ",
+    "versusTextBrisca": "ប្រ៊ីស្កា",
+    "versusTextBriscaInfo":
+      "ម្នាក់កាន់បៀបីសន្លឹក លេងបីជុំ។ បៀត្រាំខ្ពស់បំផុតឈ្នះ។ បើគ្មានត្រាំ បៀខ្ពស់បំផុតក្នុងប្រភេទបៀដែលចេញមុនឈ្នះ។ អ្នកឈ្នះចាប់ផ្ដើមជុំបន្ទាប់។ ជូកឺឈ"
+      "្នះគ្រប់សន្លឹក។ បើចេញពីរ សន្លឹកមុនឈ្នះ។\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2។ អ្នកឈ្នះច្រើនជុំជាង គឺជាអ្នកឈ្នះ។",
+    "versusTextBriscaTrump": "ប្រភេទបៀត្រាំ",
+    "versusTextBriscaShowHand": "បង្ហាញបៀរបស់ខ្ញុំ",
+    "versusTextBriscaNextTrick": "ជុំបន្ទាប់",
+    "versusTextSecretSum": "ផលបូកសម្ងាត់",
+    "versusTextSecretSumInfo": "ម្នាក់ៗជ្រើសលេខពី 1 ដល់ 3 ដោយសម្ងាត់ ហើយទាយផលបូកនៃលេខទាំងពីរ ពី 2 ដល់ 6។ អ្នកទាយជិតបំផុតឈ្នះ។ បើខុសគ្នាស្មើ គឺស្មើ។",
+    "versusTextSecretNumber": "លេខសម្ងាត់",
+    "versusTextTotalGuess": "ទាយផលបូក",
+    "versusTextConfirmChoice": "បញ្ជាក់",
     "versusTextBoardMatch": "---- និង ---- ប្រកួតគ្នាក្នុង ****",
     "versusTextCard": "កាត",
     "versusTextCardMatch": "សន្លឹកបៀដែលត្រូវគ្នា។",
@@ -26074,7 +27262,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "ಪ್ರತಿ ನಾಲ್ಕು ಸೂಟ್‌ಗಳೊಂದಿಗೆ ಗೆಲ್ಲಿರಿ.",
     "achievementDescription_horse_race_played": "ಕುದುರೆ ಓಟವನ್ನು ಪ್ರಾರಂಭಿಸಿ.",
     "achievementDescription_impostor_role_master": "ಇಂಪೋಸ್ಟರ್‌ನಲ್ಲಿ ಒಂದೇ ಆಟಗಾರನಾಗಿ ನಾಗರಿಕ, ವಂಚಕ ಮತ್ತು ಒಳನುಸುಳುಗಾರ ಪಾತ್ರಗಳಲ್ಲಿ ಗೆಲ್ಲಿ.",
-    "achievementDescription_minigame_explorer": "ಗ್ಯಾಲರಿಯಿಂದ ಎಲ್ಲಾ 13 ಮಿನಿಗೇಮ್‌ಗಳನ್ನು ಆಡಿ.",
+    "achievementDescription_minigame_explorer": "ಗ್ಯಾಲರಿಯಿಂದ ಎಲ್ಲಾ 17 ಮಿನಿಗೇಮ್‌ಗಳನ್ನು ಆಡಿ.",
     "achievementDescription_most_likely_legend": "ಪ್ರತಿಯೊಂದು ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಅನ್ವೇಷಿಸಿ.",
     "achievementDescription_never_100": "ಡಿಸ್ಕವರ್ 100 ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್ ಪ್ರಾಂಪ್ಟ್ಸ್.",
     "achievementDescription_never_300": "ಡಿಸ್ಕವರ್ 300 ನೆವರ್ ಹ್ಯಾವ್ ಐ ಎವರ್ ಪ್ರಾಂಪ್ಟ್ಸ್.",
@@ -26336,6 +27524,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ನಿಮ್ಮ ಮೊಣಕೈಗಳನ್ನು ಸ್ಥಿರವಾದ ಮೇಜಿನ ಮೇಲೆ ಇರಿಸಿ, ಕೈಗಳನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ ಮತ್ತು ಇತರ ಆಟಗಾರನ ಕೈಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ. ನೋಯುತ್ತಿದ್ದರೆ ತಕ್ಷಣ ನಿಲ್ಲ"
       "ಿಸಿ.",
     "versusTextBetPrompt": "ಯಾರು ಗೆಲ್ಲುತ್ತಾರೆ ಎಂದು ನೀವು ಭಾವಿಸುತ್ತೀರಿ? ನಿಮ್ಮ ಪಂತಗಳನ್ನು ಇರಿಸಿ!",
+    "versusTextConnectFour": "ಸಾಲಿನಲ್ಲಿ ನಾಲ್ಕು",
+    "versusTextConnectFourInfo": "ಒಂದು ಕಾಲಮ್‌ಗೆ ಕಾಯಿಯನ್ನು ಹಾಕಿ. ಅಡ್ಡವಾಗಿ, ಲಂಬವಾಗಿ ಅಥವಾ ಓರೆಯಾಗಿ ನಾಲ್ಕು ಕಾಯಿಗಳನ್ನು ಜೋಡಿಸಿದವರು ಗೆಲ್ಲುತ್ತಾರೆ.",
+    "versusTextSlidingTicTacToe": "ಮೂರು ಕಾಯಿಗಳ ಟಿಕ್-ಟಾಕ್-ಟೋ",
+    "versusTextSlidingTicTacToeInfo":
+      "ಮೊದಲು ತಲಾ ಮೂರು ಕಾಯಿಗಳನ್ನು ಇಡಿ. ನಂತರ ನಿಮ್ಮ ಒಂದು ಕಾಯಿಯನ್ನು ಯಾವುದೇ ಖಾಲಿ ಚೌಕಕ್ಕೆ ತಲಾ ಐದು ಬಾರಿ ತನಕ ಸರಿಸಬಹುದು. ಮೂರು ಕಾಯಿಗಳು ಸಾಲಾದರೆ ಗೆಲುವು. ತಲಾ ಎಂಟ"
+      "ು ಸರದಿಗಳ ನಂತರವೂ ಯಾರೂ ಗೆಲ್ಲದಿದ್ದರೆ ಸಮಬಲ.",
+    "versusTextSelectPiece": "ಕಾಯಿ ಆಯ್ಕೆಮಾಡಿ",
+    "versusTextSelectDestination": "ಖಾಲಿ ಚೌಕ ಆಯ್ಕೆಮಾಡಿ",
+    "versusTextBrisca": "ಬ್ರಿಸ್ಕಾ",
+    "versusTextBriscaInfo":
+      "ತಲಾ ಮೂರು ಎಲೆಗಳು, ಒಟ್ಟು ಮೂರು ಸುತ್ತುಗಳು. ಅತಿ ದೊಡ್ಡ ಟ್ರಂಪ್ ಗೆಲ್ಲುತ್ತದೆ. ಟ್ರಂಪ್ ಇಲ್ಲದಿದ್ದರೆ ಮೊದಲ ಎಲೆಯ ಸೂಟ್‌ನ ಅತಿ ದೊಡ್ಡ ಎಲೆ ಗೆಲ್ಲುತ್ತದೆ. ಗೆದ್ದವರು "
+      "ಮುಂದಿನ ಸುತ್ತು ಆರಂಭಿಸುತ್ತಾರೆ. ಜೋಕರ್ ಎಲ್ಲಾ ಎಲೆಗಳನ್ನು ಸೋಲಿಸುತ್ತದೆ; ಎರಡು ಜೋಕರ್ ಇದ್ದರೆ ಮೊದಲು ಹಾಕಿದ್ದು ಗೆಲ್ಲುತ್ತದೆ.\n1 › 3 › 12 › 11 › 10 › 7 › 6 ›"
+      " 5 › 4 › 2. ಹೆಚ್ಚು ಸುತ್ತು ಗೆದ್ದವರು ವಿಜೇತರು.",
+    "versusTextBriscaTrump": "ಟ್ರಂಪ್ ಸೂಟ್",
+    "versusTextBriscaShowHand": "ನನ್ನ ಎಲೆಗಳನ್ನು ತೋರಿಸಿ",
+    "versusTextBriscaNextTrick": "ಮುಂದಿನ ಸುತ್ತು",
+    "versusTextSecretSum": "ರಹಸ್ಯ ಮೊತ್ತ",
+    "versusTextSecretSumInfo":
+      "ಪ್ರತಿಯೊಬ್ಬರೂ 1 ರಿಂದ 3 ರವರೆಗಿನ ಸಂಖ್ಯೆಯನ್ನು ರಹಸ್ಯವಾಗಿ ಆಯ್ಕೆಮಾಡಿ, ಎರಡು ಸಂಖ್ಯೆಗಳ 2 ರಿಂದ 6 ರವರೆಗಿನ ಮೊತ್ತವನ್ನು ಊಹಿಸುತ್ತಾರೆ. ಹತ್ತಿರದ ಊಹೆ ಗೆಲ್ಲುತ್ತದೆ"
+      ". ವ್ಯತ್ಯಾಸ ಒಂದೇ ಆದರೆ ಸಮಬಲ.",
+    "versusTextSecretNumber": "ರಹಸ್ಯ ಸಂಖ್ಯೆ",
+    "versusTextTotalGuess": "ಮೊತ್ತ ಊಹಿಸಿ",
+    "versusTextConfirmChoice": "ಖಚಿತಪಡಿಸಿ",
     "versusTextBoardMatch": "---- ಮತ್ತು ---- **** ಆಟದಲ್ಲಿ ಮುಖಾಮುಖಿಯಾಗುತ್ತಾರೆ",
     "versusTextCard": "ಕಾರ್ಡ್",
     "versusTextCardMatch": "ಹೊಂದಾಣಿಕೆಯ ಕಾರ್ಡ್‌ಗಳು",
@@ -26555,7 +27766,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "4가지 슈트를 각각 획득하여 승리하세요.",
     "achievementDescription_horse_race_played": "경마를 시작하세요.",
     "achievementDescription_impostor_role_master": "임포스터에서 같은 플레이어로 시민, 임포스터, 잠입자 역할을 맡아 각각 승리하세요.",
-    "achievementDescription_minigame_explorer": "갤러리에서 미니게임 13종을 모두 플레이하세요.",
+    "achievementDescription_minigame_explorer": "갤러리에서 미니게임 17종을 모두 플레이하세요.",
     "achievementDescription_most_likely_legend": "가장 가능성이 높은 모든 메시지를 찾아보세요.",
     "achievementDescription_never_100": "100가지 절대 본 적 없는 메시지를 찾아보세요.",
     "achievementDescription_never_300": "«나는 한 번도»의 문장 300개를 발견하세요.",
@@ -26814,6 +28025,24 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "팔씨름",
     "versusTextArmWrestleInfo": "안정적인 탁자에 팔꿈치를 올리고 손을 맞잡은 뒤 상대의 손을 아래로 눌러 보세요. 통증이 느껴지면 즉시 멈추세요.",
     "versusTextBetPrompt": "누가 이길 것 같나요? 승자를 예상해 보세요!",
+    "versusTextConnectFour": "사목",
+    "versusTextConnectFourInfo": "기둥 하나를 골라 말을 떨어뜨리세요. 가로, 세로 또는 대각선으로 네 개를 먼저 잇는 사람이 이깁니다.",
+    "versusTextSlidingTicTacToe": "말 세 개 틱택토",
+    "versusTextSlidingTicTacToeInfo": "각자 말 세 개를 놓고, 이후 자기 말 하나를 빈칸으로 최대 다섯 번 옮깁니다. 세 개를 먼저 이으면 승리합니다. 각자 여덟 차례가 끝나도 승자가 없으면 무승부입니다.",
+    "versusTextSelectPiece": "말 선택",
+    "versusTextSelectDestination": "빈칸 선택",
+    "versusTextBrisca": "브리스카",
+    "versusTextBriscaInfo":
+      "각자 카드 세 장으로 세 판을 합니다. 가장 높은 으뜸패가 이기고, 없으면 첫 카드와 같은 무늬 중 가장 높은 카드가 이깁니다. 이긴 사람이 다음 판을 시작합니다. 조커가 가장 강하며 두 장이 나오면 먼저 낸 쪽이 이깁니다.\n1 › 3 › 12 › 1"
+      "1 › 10 › 7 › 6 › 5 › 4 › 2. 더 많은 판을 이긴 사람이 승리합니다.",
+    "versusTextBriscaTrump": "으뜸패 무늬",
+    "versusTextBriscaShowHand": "내 패 보기",
+    "versusTextBriscaNextTrick": "다음 판",
+    "versusTextSecretSum": "비밀 합계",
+    "versusTextSecretSumInfo": "각자 1부터 3까지 수를 몰래 하나 골라 두 수의 합을 2부터 6까지 중에서 맞힙니다. 실제 합에 더 가까운 사람이 이깁니다. 차이가 같으면 무승부입니다.",
+    "versusTextSecretNumber": "비밀 숫자",
+    "versusTextTotalGuess": "합계 맞히기",
+    "versusTextConfirmChoice": "확인",
     "versusTextBoardMatch": "----와 ----가 ****에서 대결합니다",
     "versusTextCard": "카드",
     "versusTextCardMatch": "같은 카드 찾기",
@@ -27000,7 +28229,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "चार सूटांतल्या दरेका सूटान जिखचें.",
     "achievementDescription_horse_race_played": "घोड्याची सर्त सुरू करची.",
     "achievementDescription_impostor_role_master": "फटींगपण करपी खेळांत एकाच खेळगड्या वांगडा सामान्य खेळगडो, फटींगपण करपी आनी गुप्तचर म्हूण जिखात.",
-    "achievementDescription_minigame_explorer": "ल्हान खेळांच्या गॅलरींतले सगळे 13 खेळ खेळात.",
+    "achievementDescription_minigame_explorer": "ल्हान खेळांच्या गॅलरींतले सगळे 17 खेळ खेळात.",
     "achievementDescription_most_likely_legend": "दरेक कोणाक सगळ्यांत चड शक्यता आसा की...? प्रॉम्प्ट सोदून काडात.",
     "achievementDescription_never_100": "100 नेव्हर हॅव आय एव्हर प्रॉम्प्ट सोदून काडात.",
     "achievementDescription_never_300": "300 नेव्हर हॅव आय एव्हर प्रॉम्प्ट सोदून काडात.",
@@ -27259,6 +28488,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "भुजांचो कुस्ती",
     "versusTextArmWrestleInfo": "स्थिर मेजाचेर कोंबयो दवरून हात जोडून दुसऱ्या खेळगड्याचो हात सकयल देंवोवपाचो यत्न करचो. दुखल्यार रोखडेंच थांबयात.",
     "versusTextBetPrompt": "कोण जिखतलो अशें तुमकां दिसता? तुमचे बाजी मारात!",
+    "versusTextConnectFour": "रांगेंत चार",
+    "versusTextConnectFourInfo": "एका स्तंभांत सोंगटी सोड. आडवी, उबी वा तिरकी चार सोंगट्यांची रांग करपी जिखता.",
+    "versusTextSlidingTicTacToe": "तीन सोंगट्यांचो टिक-टॅक-टो",
+    "versusTextSlidingTicTacToeInfo":
+      "दोगांनी पयलीं तीन-तीन सोंगट्यो दवरच्यो. मागीर आपल्या एका सोंगटेक खंयच्याय रिकाम्या चौकटींत पांच फावटी मेरेन हालोवचें. एक रांगेंत तीन सोंगट्यो"
+      " दवरपी जिखता. दरेकाच्या आठ चाली उपरांत कोणूच जिखूंक ना जाल्यार बरोबरी.",
+    "versusTextSelectPiece": "सोंगटी वेंच",
+    "versusTextSelectDestination": "रिकामी चौकट वेंच",
+    "versusTextBrisca": "ब्रिस्का",
+    "versusTextBriscaInfo":
+      "दरेकाक तीन पत्ते, तीन डाव. सगळ्यांत व्हड हुकूम जिखता. हुकूम ना जाल्यार पयल्या पत्त्याच्या जातीचो सगळ्यांत व्हड पत्तो जिखता. जिखपी फुडलो डाव स"
+      "ुरू करता. जोकर सगळ्यांक हारयता. दोन जोकर पडले जाल्यार पयलो जिखता.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. चड डाव जिखपी जिखता.",
+    "versusTextBriscaTrump": "हुकूम",
+    "versusTextBriscaShowHand": "म्हजे पत्ते दाखय",
+    "versusTextBriscaNextTrick": "फुडलो डाव",
+    "versusTextSecretSum": "गुपीत बेरीज",
+    "versusTextSecretSumInfo":
+      "दरेक गुपीतपणान 1 ते 3 मेरेन आंकडो वेंचता आनी दोन आंकड्यांची 2 ते 6 मेरेन बेरीज कितली ताचो अदमास लायता. सगळ्यांत लागींचो अदमास जिखता. सारको फर"
+      "क जाल्यार बरोबरी.",
+    "versusTextSecretNumber": "गुपीत आंकडो",
+    "versusTextTotalGuess": "बेरीज कितली ताचो अदमास लाय",
+    "versusTextConfirmChoice": "खात्री कर",
     "versusTextBoardMatch": "---- आनी ---- **** खेळांत एकामेकां आड खेळटात",
     "versusTextCard": "कार्ड",
     "versusTextCardMatch": "जुळपी कार्डां",
@@ -27472,7 +28723,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Төрт костюмдун ар бири менен утуңуз.",
     "achievementDescription_horse_race_played": "Ат чабыш баштоо.",
     "achievementDescription_impostor_role_master": "Импостордо бир эле оюнчу менен жаран, алдамчы жана жашыруун агент болуп жең.",
-    "achievementDescription_minigame_explorer": "Галереядан 13 чакан оюндун баарын ойно.",
+    "achievementDescription_minigame_explorer": "Галереядан 17 чакан оюндун баарын ойно.",
     "achievementDescription_most_likely_legend": "Мүмкүн болгон ар бир сунушту табыңыз.",
     "achievementDescription_never_100": "Мен эч качан болгон эмес 100 сунушту табыңыз.",
     "achievementDescription_never_300": "Мен эч качан болгон эмес 300 сунушту табыңыз.",
@@ -27734,6 +28985,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Чыканагыңызды стабилдүү үстөлдүн үстүнө коюп, колуңузду кармаңыз жана башка оюнчунун колун түшүрүүгө аракет кылыңыз. Эгер ооруса дароо токтот"
       "уңуз.",
     "versusTextBetPrompt": "Ким жеңет деп ойлойсуз? Коюмуңузду коюңуз!",
+    "versusTextConnectFour": "Катарынан төрт",
+    "versusTextConnectFourInfo": "Фишканы мамычага сал. Төрт фишканы туурасынан, тигинен же кыйгач катарга тизген оюнчу жеңет.",
+    "versusTextSlidingTicTacToe": "Үч фишкалуу крестик-нөл",
+    "versusTextSlidingTicTacToeInfo":
+      "Ар ким адегенде үч фишка коёт, андан соң өзүнүн бир фишкасын каалаган бош уячага беш жолуга чейин жылдырат. Үчөөнү катар тизген жеңет. Ар ким"
+      " сегиз жүрүш жасап, жеңүүчү чыкпаса, тең чыгат.",
+    "versusTextSelectPiece": "Фишканы танда",
+    "versusTextSelectDestination": "Бош уячаны танда",
+    "versusTextBrisca": "Бриска",
+    "versusTextBriscaInfo":
+      "Ар бир оюнчуга үч карта, үч айлампа. Эң чоң козыр жеңет; козыр жок болсо, биринчи картанын түрүндөгү эң чоң карта жеңет. Жеңген оюнчу кийинки"
+      " айлампаны баштайт. Жокер баарынан күчтүү; эки жокер түшсө, биринчи коюлганы жеңет.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Көп айлампа ут"
+      "кан оюнчу жеңет.",
+    "versusTextBriscaTrump": "Козыр",
+    "versusTextBriscaShowHand": "Карталарымды көрсөт",
+    "versusTextBriscaNextTrick": "Кийинки айлампа",
+    "versusTextSecretSum": "Жашыруун сумма",
+    "versusTextSecretSumInfo":
+      "Ар ким 1ден 3кө чейинки санды жашыруун тандайт жана эки сандын 2ден 6га чейинки суммасын болжойт. Эң жакын божомол жеңет. Айырмасы бирдей бол"
+      "со, тең чыгат.",
+    "versusTextSecretNumber": "Жашыруун сан",
+    "versusTextTotalGuess": "Сумманы болжолдо",
+    "versusTextConfirmChoice": "Ырастоо",
     "versusTextBoardMatch": "---- жана ---- **** оюнунда беттешет",
     "versusTextCard": "Карта",
     "versusTextCardMatch": "Дал келген карталар",
@@ -27948,7 +29222,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "ຊະນະກັບແຕ່ລະສີ່ຊຸດ.",
     "achievementDescription_horse_race_played": "ເລີ່ມການແຂ່ງຂັນມ້າ.",
     "achievementDescription_impostor_role_master": "ໃນເກມ Impostor ໃຫ້ຜູ້ຫຼິ້ນຄົນດຽວຊະນະໃນບົດບາດພົນລະເຮືອນ, ຜູ້ປອມຕົວ ແລະ ສາຍລັບ.",
-    "achievementDescription_minigame_explorer": "ຫຼິ້ນມິນິເກມທັງ 13 ເກມຈາກຄັງເກມ.",
+    "achievementDescription_minigame_explorer": "ຫຼິ້ນມິນິເກມທັງ 17 ເກມຈາກຄັງເກມ.",
     "achievementDescription_most_likely_legend": "ຄົ້ນພົບທຸກໆການກະຕຸ້ນເຕືອນທີ່ເປັນໄປໄດ້ທີ່ສຸດ.",
     "achievementDescription_never_100": "ຄົ້ນພົບ 100 ບໍ່ເຄີຍມີຂ້ອຍເຄີຍກະຕຸ້ນເຕືອນ.",
     "achievementDescription_never_300": "ຄົ້ນພົບ 300 ບໍ່ເຄີຍມີຂ້ອຍເຄີຍກະຕຸ້ນເຕືອນ.",
@@ -28208,6 +29482,25 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "wrestling ແຂນ",
     "versusTextArmWrestleInfo": "ເອົາສອກຂອງທ່ານວາງໄວ້ເທິງໂຕະທີ່ໝັ້ນຄົງ, ຈັບມືກັນໄວ້ ແລະພະຍາຍາມຫຼຸດມືຂອງຜູ້ນອື່ນ. ຢຸດທັນທີຖ້າມັນເຈັບປວດ.",
     "versusTextBetPrompt": "ເຈົ້າຄິດວ່າໃຜຈະຊະນະ? ວາງເດີມພັນຂອງທ່ານ!",
+    "versusTextConnectFour": "ສີ່ອັນລຽນກັນ",
+    "versusTextConnectFourInfo": "ປ່ອຍໝາກລົງໃນຖັນ. ລຽນໃຫ້ໄດ້ສີ່ອັນທາງນອນ, ທາງຕັ້ງ ຫຼື ທາງຂວາງເພື່ອຊະນະ.",
+    "versusTextSlidingTicTacToe": "ສາມອັນລຽນກັນດ້ວຍໝາກສາມອັນ",
+    "versusTextSlidingTicTacToeInfo":
+      "ວາງໝາກຄົນລະສາມອັນ ແລ້ວຍ້າຍໝາກຂອງຕົນໄປຊ່ອງຫວ່າງໃດກໍໄດ້ສູງສຸດຄົນລະຫ້າຄັ້ງ. ລຽນສາມອັນຊະນະ. ຖ້າບໍ່ມີຄົນຊະນະຫຼັງຈາກຄົນລະແປດຕາ ຖືວ່າສະເໝີ.",
+    "versusTextSelectPiece": "ເລືອກໝາກ",
+    "versusTextSelectDestination": "ເລືອກຊ່ອງຫວ່າງ",
+    "versusTextBrisca": "ບຣິສກາ",
+    "versusTextBriscaInfo":
+      "ໄພ້ຄົນລະສາມໃບ ແລະຫຼິ້ນສາມຕາ. ໄພ້ຕັດສູງສຸດຊະນະ; ຖ້າບໍ່ມີ ໄພ້ສູງສຸດທີ່ມີດອກດຽວກັບໃບທຳອິດຊະນະ. ຄົນຊະນະເລີ່ມຕາຕໍ່ໄປ. ໂຈກເກີຊະນະທຸກໃບ. ຖ້າຫຼິ້ນສອງ"
+      "ໃບ ໃບທຳອິດຊະນະ.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ຄົນທີ່ຊະນະຫຼາຍຕາກວ່າເປັນຜູ້ຊະນະ.",
+    "versusTextBriscaTrump": "ດອກໄພ້ຕັດ",
+    "versusTextBriscaShowHand": "ສະແດງໄພ້ຂອງຂ້ອຍ",
+    "versusTextBriscaNextTrick": "ຕາຕໍ່ໄປ",
+    "versusTextSecretSum": "ຜົນບວກລັບ",
+    "versusTextSecretSumInfo": "ແຕ່ລະຄົນເລືອກເລກ 1 ຫາ 3 ເປັນຄວາມລັບ ແລະທາຍຜົນບວກຂອງສອງເລກຈາກ 2 ຫາ 6. ຜູ້ທາຍໃກ້ທີ່ສຸດຊະນະ; ຖ້າຫ່າງເທົ່າກັນ ສະເໝີ.",
+    "versusTextSecretNumber": "ເລກລັບ",
+    "versusTextTotalGuess": "ທາຍຜົນບວກ",
+    "versusTextConfirmChoice": "ຢືນຢັນ",
     "versusTextBoardMatch": "---- ແລະ ---- ແຂ່ງກັນໃນ ****",
     "versusTextCard": "ບັດ",
     "versusTextCardMatch": "ບັດທີ່ກົງກັນ",
@@ -28417,7 +29710,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Pradėkite žirgų lenktynes.",
     "achievementDescription_impostor_role_master":
       "Žaidime „Apsišaukėlis“ su tuo pačiu žaidėju laimėk kaip civilis, apsišaukėlis ir infiltruotas agentas.",
-    "achievementDescription_minigame_explorer": "Galerijoje sužaisk visus 13 minižaidimų.",
+    "achievementDescription_minigame_explorer": "Galerijoje sužaisk visus 17 minižaidimų.",
     "achievementDescription_most_likely_legend": "Atraskite kiekvieną labiausiai tikėtiną raginimą.",
     "achievementDescription_never_100": "Atraskite 100 „Aš niekada...“ raginimų.",
     "achievementDescription_never_300": "Atraskite 300 „Aš niekada...“ raginimų.",
@@ -28679,6 +29972,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Padėkite alkūnes ant stabilaus stalo, suglauskite rankas ir pabandykite nuleisti kito žaidėjo ranką. Nedelsdami sustokite, jei skauda.",
     "versusTextBetPrompt": "Kaip manote, kas laimės? Atlikite statymus!",
+    "versusTextConnectFour": "Keturi iš eilės",
+    "versusTextConnectFourInfo": "Įmesk žetoną į stulpelį. Laimi tas, kuris pirmas sudeda keturis horizontaliai, vertikaliai arba įstrižai.",
+    "versusTextSlidingTicTacToe": "Kryžiukai ir nuliukai su trim žetonais",
+    "versusTextSlidingTicTacToeInfo":
+      "Kiekvienas padeda tris žetonus, tada gali iki penkių kartų perkelti savo žetoną į bet kurį laisvą langelį. Trys iš eilės laimi. Jei po aštuon"
+      "ių ėjimų kiekvienam nėra laimėtojo, lygiosios.",
+    "versusTextSelectPiece": "Pasirink žetoną",
+    "versusTextSelectDestination": "Pasirink laisvą langelį",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Po tris kortas, trys kirčiai. Laimi aukščiausias koziris, o jei jo nėra, aukščiausia pirmosios kortos rūšies korta. Laimėtojas pradeda kitą k"
+      "irtį. Džokeris nurungia visas kortas; jei jų du, laimi pirmas.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Laimi daugiau kirčių paėmęs žaidėja"
+      "s.",
+    "versusTextBriscaTrump": "Koziris",
+    "versusTextBriscaShowHand": "Rodyti mano kortas",
+    "versusTextBriscaNextTrick": "Kitas kirtis",
+    "versusTextSecretSum": "Slapta suma",
+    "versusTextSecretSumInfo":
+      "Abu slapta pasirenka skaičių nuo 1 iki 3 ir spėja abiejų skaičių sumą nuo 2 iki 6. Laimi artimiausias spėjimas. Jei nuokrypis vienodas, lygio"
+      "sios.",
+    "versusTextSecretNumber": "Slaptas skaičius",
+    "versusTextTotalGuess": "Spėk sumą",
+    "versusTextConfirmChoice": "Patvirtinti",
     "versusTextBoardMatch": "---- ir ---- varžosi žaidime ****",
     "versusTextCard": "Kort",
     "versusTextCardMatch": "Atitinkamos kortelės",
@@ -28905,7 +30221,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Sāciet zirgu skriešanās sacīkstes.",
     "achievementDescription_impostor_role_master":
       "Spēlē „Viltvārdis“ ar vienu un to pašu spēlētāju uzvari civiliedzīvotāja, viltvārža un slepenā aģenta lomā.",
-    "achievementDescription_minigame_explorer": "Izspēlē visas 13 minispēles no galerijas.",
+    "achievementDescription_minigame_explorer": "Izspēlē visas 17 minispēles no galerijas.",
     "achievementDescription_most_likely_legend": "Atklājiet katru visticamāko uzvedni.",
     "achievementDescription_never_100": "Atklājiet 100 nekad neesmu nekad uzvednes.",
     "achievementDescription_never_300": "Atklājiet 300 Nekad neesmu nekad uzvedņu.",
@@ -29167,6 +30483,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Novietojiet elkoņus uz stabila galda, salieciet rokas un mēģiniet nolaist otra spēlētāja roku. Nekavējoties pārtrauciet, ja tas sāp.",
     "versusTextBetPrompt": "Kurš tavuprāt uzvarēs? Izdari savas likmes!",
+    "versusTextConnectFour": "Četri rindā",
+    "versusTextConnectFourInfo": "Iemet kauliņu kolonnā. Uzvar tas, kurš pirmais saliek četrus horizontāli, vertikāli vai pa diagonāli.",
+    "versusTextSlidingTicTacToe": "Krustiņi un nullītes ar trim kauliņiem",
+    "versusTextSlidingTicTacToeInfo":
+      "Katrs novieto trīs kauliņus, pēc tam līdz piecām reizēm pārvieto savu kauliņu uz jebkuru tukšu lauciņu. Trīs rindā uzvar. Ja pēc astoņiem gāj"
+      "ieniem katram nav uzvarētāja, ir neizšķirts.",
+    "versusTextSelectPiece": "Izvēlies kauliņu",
+    "versusTextSelectDestination": "Izvēlies tukšu lauciņu",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Katram trīs kārtis, trīs stiķi. Uzvar augstākais trumpis, bet, ja tāda nav, augstākā pirmā masta kārts. Uzvarētājs sāk nākamo stiķi. Džokers "
+      "pārspēj visas kārtis. Ja izspēlē divus, uzvar pirmais.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Uzvar tas, kurš paņem vairāk stiķu.",
+    "versusTextBriscaTrump": "Trumpis",
+    "versusTextBriscaShowHand": "Rādīt manas kārtis",
+    "versusTextBriscaNextTrick": "Nākamais stiķis",
+    "versusTextSecretSum": "Slepenā summa",
+    "versusTextSecretSumInfo":
+      "Katrs slepeni izvēlas skaitli no 1 līdz 3 un min abu skaitļu summu no 2 līdz 6. Uzvar tuvākais minējums. Ja attālums ir vienāds, ir neizšķirt"
+      "s.",
+    "versusTextSecretNumber": "Slepenais skaitlis",
+    "versusTextTotalGuess": "Mini summu",
+    "versusTextConfirmChoice": "Apstiprināt",
     "versusTextBoardMatch": "---- un ---- sacenšas spēlē ****",
     "versusTextCard": "Kart",
     "versusTextCardMatch": "Atbilstošās kartes",
@@ -29381,7 +30719,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Победи со секој од четирите одела.",
     "achievementDescription_horse_race_played": "Започнете со коњска трка.",
     "achievementDescription_impostor_role_master": "Во „Измамник“ победи со истиот играч како цивил, измамник и таен агент.",
-    "achievementDescription_minigame_explorer": "Одиграј ги сите 13 миниигри од галеријата.",
+    "achievementDescription_minigame_explorer": "Одиграј ги сите 17 миниигри од галеријата.",
     "achievementDescription_most_likely_legend": "Откријте го секое најверојатно известување.",
     "achievementDescription_never_100": "Откријте 100 предупредувања за никогаш.",
     "achievementDescription_never_300": "Откријте 300 потсетници за никогаш.",
@@ -29642,6 +30980,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Ставете ги лактите на стабилна маса, спојте ги рацете и обидете се да ја спуштите раката на другиот играч. Веднаш прекинете ако ве боли.",
     "versusTextBetPrompt": "Кој мислите дека ќе победи? Ставете ги вашите облози!",
+    "versusTextConnectFour": "Четири во низа",
+    "versusTextConnectFourInfo": "Пушти жетон во колона. За победа нареди четири хоризонтално, вертикално или дијагонално.",
+    "versusTextSlidingTicTacToe": "Икс-точка со три жетони",
+    "versusTextSlidingTicTacToeInfo":
+      "Поставете по три жетони, а потоа секој има до пет преместувања. Премести свој жетон на кое било празно поле. Три во низа носат победа. Ако не"
+      "ма победник по осум потези по играч, нерешено е.",
+    "versusTextSelectPiece": "Избери жетон",
+    "versusTextSelectDestination": "Избери празно поле",
+    "versusTextBrisca": "Бриска",
+    "versusTextBriscaInfo":
+      "По три карти, три раце. Најсилниот адут победува; инаку, најсилната карта од почетниот знак. Победникот ја почнува следната рака. Џокерот поб"
+      "едува сè; ако се одиграат два, првиот победува.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Победува играчот со повеќе освоени раце.",
+    "versusTextBriscaTrump": "Адут",
+    "versusTextBriscaShowHand": "Покажи ги моите карти",
+    "versusTextBriscaNextTrick": "Следна рака",
+    "versusTextSecretSum": "Таен збир",
+    "versusTextSecretSumInfo":
+      "Секој тајно избира број од 1 до 3 и го погодува збирот на двата броја, од 2 до 6. Победува најблиското погодување. При еднакво растојание е н"
+      "ерешено.",
+    "versusTextSecretNumber": "Таен број",
+    "versusTextTotalGuess": "Погоди го збирот",
+    "versusTextConfirmChoice": "Потврди",
     "versusTextBoardMatch": "---- и ---- се натпреваруваат во ****",
     "versusTextCard": "Картичка",
     "versusTextCardMatch": "Карти за совпаѓање",
@@ -29856,7 +31216,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "ഒരു കുതിരപ്പന്തയം ആരംഭിക്കുക.",
     "achievementDescription_impostor_role_master":
       "ഇംപോസ്റ്ററിൽ ഒരേ കളിക്കാരനായി സാധാരണക്കാരൻ, ആൾമാറാട്ടക്കാരൻ, നുഴഞ്ഞുകയറ്റക്കാരൻ എന്നീ വേഷങ്ങളിൽ ജയിക്കുക.",
-    "achievementDescription_minigame_explorer": "ഗാലറിയിൽ നിന്ന് 13 മിനിഗെയിമുകളും കളിക്കുക.",
+    "achievementDescription_minigame_explorer": "ഗാലറിയിൽ നിന്ന് 17 മിനിഗെയിമുകളും കളിക്കുക.",
     "achievementDescription_most_likely_legend": "ഏറ്റവും സാധ്യതയുള്ള എല്ലാ നിർദ്ദേശങ്ങളും കണ്ടെത്തുക.",
     "achievementDescription_never_100": "100 കണ്ടുപിടിക്കുക, ഞാൻ എപ്പോഴെങ്കിലും ആവശ്യപ്പെടരുത്.",
     "achievementDescription_never_300": "കണ്ടെത്തുക 300 നെവർ ഹാവ് ഐ എവർ പ്രോംപ്റ്റുകൾ.",
@@ -30119,6 +31479,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "നിങ്ങളുടെ കൈമുട്ടുകൾ സ്ഥിരതയുള്ള മേശപ്പുറത്ത് വയ്ക്കുക, കൈകൾ മുറുകെ പിടിച്ച് മറ്റേ കളിക്കാരൻ്റെ കൈ താഴ്ത്താൻ ശ്രമിക്കുക. വേദനിച്ചാൽ ഉടൻ നിർത്"
       "തുക.",
     "versusTextBetPrompt": "ആരാണ് വിജയിക്കുമെന്ന് നിങ്ങൾ കരുതുന്നു? നിങ്ങളുടെ പന്തയങ്ങൾ സ്ഥാപിക്കുക!",
+    "versusTextConnectFour": "നാല് നിരയിൽ",
+    "versusTextConnectFourInfo": "ഒരു നിരയിലേക്ക് കരുനീക്കുക. തിരശ്ചീനമായോ ലംബമായോ ചരിഞ്ഞോ നാല് കരുക്കൾ നിരത്തുന്നയാൾ ജയിക്കും.",
+    "versusTextSlidingTicTacToe": "മൂന്ന് കരുക്കളുള്ള ടിക്-ടാക്-ടോ",
+    "versusTextSlidingTicTacToeInfo":
+      "ആദ്യം മൂന്നു വീതം കരുക്കൾ വയ്ക്കുക. തുടർന്ന് സ്വന്തം കരുവിലൊന്ന് ഒഴിഞ്ഞ കളത്തിലേക്ക് പരമാവധി അഞ്ചു തവണ നീക്കാം. മൂന്ന് നിരത്തിയാൽ ജയിക്കും. ഓ"
+      "രോരുത്തർക്കും എട്ട് ഊഴം കഴിഞ്ഞിട്ടും ജയമില്ലെങ്കിൽ സമനില.",
+    "versusTextSelectPiece": "ഒരു കരുവെടുക്കുക",
+    "versusTextSelectDestination": "ഒഴിഞ്ഞ കളം തിരഞ്ഞെടുക്കുക",
+    "versusTextBrisca": "ബ്രിസ്‌ക",
+    "versusTextBriscaInfo":
+      "ഓരോരുത്തർക്കും മൂന്നു കാർഡുകൾ, മൂന്നു റൗണ്ടുകൾ. ഏറ്റവും ഉയർന്ന ട്രംപ് ജയിക്കും. ട്രംപ് ഇല്ലെങ്കിൽ ആദ്യം ഇറക്കിയ ഇനത്തിലെ ഏറ്റവും ഉയർന്ന കാർഡ്"
+      " ജയിക്കും. ജയിച്ചയാൾ അടുത്ത റൗണ്ട് തുടങ്ങും. ജോക്കർ എല്ലാറ്റിനെയും തോൽപ്പിക്കും. രണ്ട് ജോക്കർ ഇറക്കിയാൽ ആദ്യം ഇറക്കിയത് ജയിക്കും.\n1 › 3 › 12"
+      " › 11 › 10 › 7 › 6 › 5 › 4 › 2. കൂടുതൽ റൗണ്ടുകൾ ജയിക്കുന്നയാൾ വിജയി.",
+    "versusTextBriscaTrump": "ട്രംപ്",
+    "versusTextBriscaShowHand": "എന്റെ കാർഡുകൾ കാണിക്കുക",
+    "versusTextBriscaNextTrick": "അടുത്ത റൗണ്ട്",
+    "versusTextSecretSum": "രഹസ്യ തുക",
+    "versusTextSecretSumInfo":
+      "ഓരോരുത്തരും 1 മുതൽ 3 വരെ ഒരു സംഖ്യ രഹസ്യമായി തിരഞ്ഞെടുത്ത് രണ്ടു സംഖ്യകളുടെ 2 മുതൽ 6 വരെയുള്ള തുക ഊഹിക്കുക. ഏറ്റവും അടുത്ത ഊഹം ജയിക്കും. ഒരേ "
+      "അകലമാണെങ്കിൽ സമനില.",
+    "versusTextSecretNumber": "രഹസ്യ സംഖ്യ",
+    "versusTextTotalGuess": "തുക ഊഹിക്കുക",
+    "versusTextConfirmChoice": "സ്ഥിരീകരിക്കുക",
     "versusTextBoardMatch": "---- ഉം ---- ഉം **** കളിയിൽ ഏറ്റുമുട്ടുന്നു",
     "versusTextCard": "കാർഡ്",
     "versusTextCardMatch": "പൊരുത്തപ്പെടുന്ന കാർഡുകൾ",
@@ -30340,7 +31723,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Дөрвөн костюм тус бүрээр ял.",
     "achievementDescription_horse_race_played": "Морин уралдааныг эхлүүл.",
     "achievementDescription_impostor_role_master": "Импосторт нэг тоглогчоор энгийн иргэн, хуурамч этгээд, нууц ажилтны дүр бүрээр ял.",
-    "achievementDescription_minigame_explorer": "Тоглоомын сангаас 13 бичил тоглоомыг бүгдийг нь тогло.",
+    "achievementDescription_minigame_explorer": "Тоглоомын сангаас 17 бичил тоглоомыг бүгдийг нь тогло.",
     "achievementDescription_most_likely_legend": "Хамгийн их магадлалтай сануулгыг олж мэдээрэй.",
     "achievementDescription_never_100": "Би хэзээ ч... 100 сануулгыг олж мэдээрэй.",
     "achievementDescription_never_300": "Би хэзээ ч... 300 сануулгыг олж мэдээрэй.",
@@ -30601,6 +31984,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Тохойгоо тогтвортой ширээн дээр тавиад гараа тэврээд нөгөө тоглогчийн гарыг доошлуулахыг хичээ. Өвдөж байвал шууд зогсоо.",
     "versusTextBetPrompt": "Хэн ялна гэж бодож байна? Бооцоо тавь!",
+    "versusTextConnectFour": "Дөрвийг эгнүүлэх",
+    "versusTextConnectFourInfo": "Дүрсээ нэг баганад унагаа. Дөрвийг хэвтээ, босоо эсвэл ташуу эгнүүлбэл хожно.",
+    "versusTextSlidingTicTacToe": "Гурван дүрстэй чагт ба дугуй",
+    "versusTextSlidingTicTacToeInfo":
+      "Тоглогч бүр гурав гурван дүрс тавина. Дараа нь өөрийн нэг дүрсийг дурын хоосон нүд рүү тав хүртэл удаа нүүлгэнэ. Гурвыг эгнүүлсэн нь хожно. Х"
+      "үн бүр найман нүүдэл хийгээд ялагчгүй бол тэнцэнэ.",
+    "versusTextSelectPiece": "Дүрс сонго",
+    "versusTextSelectDestination": "Хоосон нүд сонго",
+    "versusTextBrisca": "Бриска",
+    "versusTextBriscaInfo":
+      "Хүн бүр гурван хөзөртэй, гурван үе тоглоно. Хамгийн өндөр хөзрийн ноён төрөл хожно; байхгүй бол түрүүлж тавьсан хөзөртэй ижил төрлийн хамгийн"
+      " өндөр хөзөр хожно. Хожсон нь дараагийн үеийг эхэлнэ. Жокер бүх хөзрийг дийлнэ. Хоёр жокер тавибал эхнийх нь хожно.\n1 › 3 › 12 › 11 › 10 › 7"
+      " › 6 › 5 › 4 › 2. Олон үе хожсон нь ялна.",
+    "versusTextBriscaTrump": "Ноён төрөл",
+    "versusTextBriscaShowHand": "Хөзрөө харах",
+    "versusTextBriscaNextTrick": "Дараагийн үе",
+    "versusTextSecretSum": "Нууц нийлбэр",
+    "versusTextSecretSumInfo":
+      "Хүн бүр 1-ээс 3 хүртэлх тоог нууцаар сонгоод хоёр тооны нийлбэрийг 2-оос 6 хүртэл таана. Хамгийн ойр таасан нь хожно. Зөрөө нь адил бол тэнцэ"
+      "нэ.",
+    "versusTextSecretNumber": "Нууц тоо",
+    "versusTextTotalGuess": "Нийлбэрийг таа",
+    "versusTextConfirmChoice": "Батлах",
     "versusTextBoardMatch": "---- болон ---- **** тоглоомд өрсөлдөнө",
     "versusTextCard": "Карт",
     "versusTextCardMatch": "Тохирох картууд",
@@ -30815,7 +32221,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "प्रत्येक चार सूटसह जिंका.",
     "achievementDescription_horse_race_played": "घोड्यांची शर्यत सुरू करा.",
     "achievementDescription_impostor_role_master": "इम्पोस्टरमध्ये एकाच खेळाडूने नागरिक, तोतया आणि घुसखोर या तिन्ही भूमिकांत विजय मिळवा.",
-    "achievementDescription_minigame_explorer": "गॅलरीतून सर्व १३ मिनीगेम खेळा.",
+    "achievementDescription_minigame_explorer": "गॅलरीतून सर्व १७ मिनीगेम खेळा.",
     "achievementDescription_most_likely_legend": "प्रत्येक बहुधा प्रॉम्प्ट शोधा.",
     "achievementDescription_never_100": "100 नेव्हर हॅव आय एव्हर प्रॉम्प्ट शोधा.",
     "achievementDescription_never_300": "300 नेव्हर हॅव आय एव्हर प्रॉम्प्ट शोधा.",
@@ -31077,6 +32483,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "आपल्या कोपर एका स्थिर टेबलवर ठेवा, हात पकडा आणि इतर खेळाडूचा हात खाली करण्याचा प्रयत्न करा. दुखत असल्यास ताबडतोब थांबवा.",
     "versusTextBetPrompt": "कोण जिंकेल असे तुम्हाला वाटते? तुमची पैज लावा!",
+    "versusTextConnectFour": "एका ओळीत चार",
+    "versusTextConnectFourInfo": "एका स्तंभात सोंगटी टाका. आडव्या, उभ्या किंवा तिरक्या ओळीत चार सोंगट्या लावणारा जिंकतो.",
+    "versusTextSlidingTicTacToe": "तीन सोंगट्यांचे टिक-टॅक-टो",
+    "versusTextSlidingTicTacToeInfo":
+      "प्रत्येकाने आधी तीन सोंगट्या ठेवा. मग प्रत्येकी जास्तीत जास्त पाच वेळा स्वतःची एक सोंगटी कुठल्याही रिकाम्या चौकटीत हलवा. एका ओळीत तीन सोंगट्य"
+      "ा लावणारा जिंकतो. प्रत्येकी आठ चालींनंतरही विजेता नसेल तर बरोबरी.",
+    "versusTextSelectPiece": "सोंगटी निवडा",
+    "versusTextSelectDestination": "रिकामी चौकट निवडा",
+    "versusTextBrisca": "ब्रिस्का",
+    "versusTextBriscaInfo":
+      "प्रत्येकी तीन पत्ते, तीन डाव. सर्वांत मोठा हुकूम जिंकतो; हुकूम नसेल तर पहिल्या पत्त्याच्या प्रकारातला सर्वांत मोठा पत्ता जिंकतो. जिंकणारा पुढ"
+      "ील डाव सुरू करतो. जोकर सर्वांना हरवतो; दोन जोकर पडले तर पहिला जिंकतो.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. अधिक डाव जिंकणारा विजेता.",
+    "versusTextBriscaTrump": "हुकूम",
+    "versusTextBriscaShowHand": "माझे पत्ते दाखवा",
+    "versusTextBriscaNextTrick": "पुढील डाव",
+    "versusTextSecretSum": "गुप्त बेरीज",
+    "versusTextSecretSumInfo":
+      "दोघेही गुप्तपणे 1 ते 3 मधील एक संख्या निवडतात आणि दोन संख्यांची 2 ते 6 मधील बेरीज ओळखतात. सर्वांत जवळचा अंदाज जिंकतो. समान फरक असल्यास बरोबरी"
+      ".",
+    "versusTextSecretNumber": "गुप्त संख्या",
+    "versusTextTotalGuess": "बेरीज ओळखा",
+    "versusTextConfirmChoice": "निश्चित करा",
     "versusTextBoardMatch": "---- आणि ---- **** खेळात एकमेकांशी स्पर्धा करतील",
     "versusTextCard": "कार्ड",
     "versusTextCardMatch": "जुळणारी कार्डे",
@@ -31288,7 +32716,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Menang dengan setiap empat saman.",
     "achievementDescription_horse_race_played": "Mulakan perlumbaan kuda.",
     "achievementDescription_impostor_role_master": "Menang dalam Impostor dengan pemain yang sama sebagai orang awam, penyamar dan penyusup.",
-    "achievementDescription_minigame_explorer": "Main kesemua 13 permainan mini dari galeri.",
+    "achievementDescription_minigame_explorer": "Main kesemua 17 permainan mini dari galeri.",
     "achievementDescription_most_likely_legend": "Temui setiap gesaan Kemungkinan Besar.",
     "achievementDescription_never_100": "Temui 100 Tidak Pernah Saya Pernah menggesa.",
     "achievementDescription_never_300": "Temui 300 Tidak Pernah Saya Pernah menggesa.",
@@ -31549,6 +32977,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Letakkan siku anda di atas meja yang stabil, genggam tangan dan cuba turunkan tangan pemain lain. Hentikan segera jika ia menyakitkan.",
     "versusTextBetPrompt": "Siapa yang anda fikir akan menang? Letakkan pertaruhan anda!",
+    "versusTextConnectFour": "Empat sebaris",
+    "versusTextConnectFourInfo": "Jatuhkan buah ke dalam lajur. Susun empat buah secara mendatar, menegak atau menyerong untuk menang.",
+    "versusTextSlidingTicTacToe": "Tiga sebaris dengan tiga buah",
+    "versusTextSlidingTicTacToeInfo":
+      "Letakkan tiga buah seorang, kemudian alihkan satu buah sendiri ke mana-mana petak kosong sehingga lima kali seorang. Tiga sebaris menang. Jik"
+      "a tiada pemenang selepas lapan giliran seorang, keputusan seri.",
+    "versusTextSelectPiece": "Pilih buah",
+    "versusTextSelectDestination": "Pilih petak kosong",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tiga kad seorang, tiga pusingan. Kad truf tertinggi menang; jika tiada truf, kad tertinggi daripada jenis kad pembuka menang. Pemenang memula"
+      "kan pusingan seterusnya. Joker menewaskan semua kad. Jika dua joker dimainkan, yang pertama menang.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2"
+      ". Pemain yang memenangi paling banyak pusingan menang.",
+    "versusTextBriscaTrump": "Truf",
+    "versusTextBriscaShowHand": "Lihat kad saya",
+    "versusTextBriscaNextTrick": "Pusingan seterusnya",
+    "versusTextSecretSum": "Jumlah rahsia",
+    "versusTextSecretSumInfo":
+      "Setiap pemain memilih nombor 1 hingga 3 secara rahsia dan meneka jumlah kedua-duanya, dari 2 hingga 6. Tekaan terdekat menang. Jika perbezaan"
+      " sama, keputusan seri.",
+    "versusTextSecretNumber": "Nombor rahsia",
+    "versusTextTotalGuess": "Teka jumlahnya",
+    "versusTextConfirmChoice": "Sahkan",
     "versusTextBoardMatch": "---- dan ---- berentap dalam ****",
     "versusTextCard": "Kad",
     "versusTextCardMatch": "Kad yang sepadan",
@@ -31768,7 +33219,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Irbaħ b'kull waħda mill-erba' ilbiesi.",
     "achievementDescription_horse_race_played": "Ibda tiġrija taż-żwiemel.",
     "achievementDescription_impostor_role_master": "F’Impostor, irbaħ bħala ċivili, impostur u infiltrat bl-istess plejer.",
-    "achievementDescription_minigame_explorer": "Ilgħab it-13-il minilogħba kollha mill-gallerija tal-minilogħob.",
+    "achievementDescription_minigame_explorer": "Ilgħab it-17-il minilogħba kollha mill-gallerija tal-minilogħob.",
     "achievementDescription_most_likely_legend": "Skopri kull pront l-Aktar Probabbli.",
     "achievementDescription_never_100": "Skopri 100 Qatt Qatt Qatt iqajjem.",
     "achievementDescription_never_300": "Skopri 300 Qatt Qatt Qatt iqajjem.",
@@ -32029,6 +33480,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Poġġi l-minkbejn tiegħek fuq mejda stabbli, agħfas l-idejn u ipprova tbaxxi l-idejn tal-plejer l-ieħor. Waqqaf immedjatament jekk tweġġa'.",
     "versusTextBetPrompt": "Min taħseb li se jirbaħ? Poġġi l-imħatri tiegħek!",
+    "versusTextConnectFour": "Erbgħa wara xulxin",
+    "versusTextConnectFourInfo":
+      "Waqqa’ biċċa ġo kolonna. Jirbaħ min iqiegħed erba’ biċċiet wara xulxin orizzontalment, vertikalment jew djagonalment.",
+    "versusTextSlidingTicTacToe": "Tlieta b’biċċiet li jiċċaqilqu",
+    "versusTextSlidingTicTacToeInfo":
+      "Qiegħdu tliet biċċiet kull wieħed. Fil-ħames dawriet ta’ wara, mexxi biċċa tiegħek għal kwalunkwe kaxxa vojta. Tlieta wara xulxin jirbħu. Jek"
+      "k ma jkunx hemm rebbieħ wara tmien dawriet kull wieħed, ikun hemm draw.",
+    "versusTextSelectPiece": "Agħżel biċċa",
+    "versusTextSelectDestination": "Agħżel kaxxa vojta",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tliet karti kull wieħed, tliet idejn. Tirbaħ l-ogħla karta tat-trump, jew l-ogħla karta tal-istess kulur tal-ewwel waħda jekk ma jintlagħabx "
+      "trump. Ir-rebbieħ jibda l-id li jmiss. Il-joker jirbaħ fuq kull karta; jekk jintużaw tnejn, jirbaħ l-ewwel wieħed.\nMill-ogħla għall-inqas: 1"
+      " › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Jirbaħ min jieħu l-aktar idejn.",
+    "versusTextBriscaTrump": "Trump",
+    "versusTextBriscaShowHand": "Uri l-karti tiegħi",
+    "versusTextBriscaNextTrick": "L-id li jmiss",
+    "versusTextSecretSum": "Somma sigrieta",
+    "versusTextSecretSumInfo":
+      "Kull plejer jagħżel bil-moħbi numru minn 1 sa 3 u jaqta’ s-somma taż-żewġ numri, minn 2 sa 6. Jirbaħ l-eqreb. Jekk id-distanza tkun l-istess,"
+      " ikun hemm draw.",
+    "versusTextSecretNumber": "Numru sigriet",
+    "versusTextTotalGuess": "Aqta’ s-somma",
+    "versusTextConfirmChoice": "Ikkonferma",
     "versusTextBoardMatch": "---- u ---- jikkompetu kontra xulxin f’****",
     "versusTextCard": "Karta",
     "versusTextCardMatch": "Karti li jaqblu",
@@ -32246,7 +33721,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "မြင်းပြိုင်ပွဲစတင်ပါ။",
     "achievementDescription_impostor_role_master":
       "Impostor တွင် ကစားသမားတစ်ဦးတည်းဖြင့် အရပ်သား၊ အယောင်ဆောင်နှင့် သူလျှို အခန်းကဏ္ဍတိုင်းတွင် အနိုင်ရပါ။",
-    "achievementDescription_minigame_explorer": "ဂိမ်းပြခန်းမှ မီနီဂိမ်း ၁၃ မျိုးလုံးကို ကစားပါ။",
+    "achievementDescription_minigame_explorer": "ဂိမ်းပြခန်းမှ မီနီဂိမ်း ၁၇ မျိုးလုံးကို ကစားပါ။",
     "achievementDescription_most_likely_legend": "ဖြစ်နိုင်ခြေအရှိဆုံး အချက်တိုင်းကို ရှာဖွေပါ။",
     "achievementDescription_never_100": "ငါဘယ်တော့မှမတောင်းဆိုဖူးဘူး 100 ကိုရှာဖွေပါ။",
     "achievementDescription_never_300": "300 ငါဘယ်တော့မှသတိမပေးဖူးတာကိုရှာဖွေပါ။",
@@ -32509,6 +33984,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "သင့်တံတောင်ဆစ်များကို စားပွဲပေါ်တင်၍ လက်နှစ်ဖက်ကို ဆုပ်ကိုင်ကာ အခြားကစားသမား၏လက်ကို နှိမ့်ချရန် ကြိုးစားပါ။ နာကျင်ရင် ချက်ချင်းရပ်လိုက်ပါ။",
     "versusTextBetPrompt": "ဘယ်သူအနိုင်ရမယ်ထင်လဲ။ သင်၏အလောင်းအစားများကိုထည့်ပါ။",
+    "versusTextConnectFour": "လေးတန်းစီ",
+    "versusTextConnectFourInfo":
+      "တိုင်တစ်တိုင်ထဲကို အမှတ်ပြားတစ်ပြားချပါ။ အလျားလိုက်၊ ဒေါင်လိုက် သို့မဟုတ် ထောင့်ဖြတ် လေးပြားတန်းစီနိုင်သူ နိုင်သည်။",
+    "versusTextSlidingTicTacToe": "အမှတ်ပြားသုံးပြား တစ်တက်တိုး",
+    "versusTextSlidingTicTacToeInfo":
+      "တစ်ယောက်လျှင် သုံးပြားစီ အရင်တင်ပါ။ ပြီးလျှင် ကိုယ့်အပြားတစ်ပြားကို လွတ်နေသည့်ကွက်ဆီ ငါးကြိမ်အထိ ရွှေ့နိုင်သည်။ သုံးပြားတန်းစီသူ နိုင်သည်။ တစ"
+      "်ယောက် ရှစ်လှည့်ပြီး၍ မည်သူမျှ မနိုင်လျှင် သရေဖြစ်သည်။",
+    "versusTextSelectPiece": "အမှတ်ပြား ရွေးပါ",
+    "versusTextSelectDestination": "လွတ်နေသည့်ကွက် ရွေးပါ",
+    "versusTextBrisca": "ဘရစ်စကာ",
+    "versusTextBriscaInfo":
+      "တစ်ယောက် ဖဲသုံးချပ်ဖြင့် သုံးပွဲကစားသည်။ အမြင့်ဆုံး အသာဖဲနိုင်သည်။ အသာဖဲမပါလျှင် ပထမဖဲနှင့် အမျိုးတူ အမြင့်ဆုံးဖဲနိုင်သည်။ နိုင်သူက နောက်ပွဲက"
+      "ို စတင်သည်။ ဂျိုကာက အားလုံးကိုနိုင်သည်။ နှစ်ချပ်ထွက်လျှင် အရင်ထွက်သောဖဲနိုင်သည်။\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2။ ပွဲအများဆုံးနိုင်"
+      "သူ အနိုင်ရသည်။",
+    "versusTextBriscaTrump": "အသာဖဲအမျိုး",
+    "versusTextBriscaShowHand": "ကိုယ့်ဖဲများ ပြပါ",
+    "versusTextBriscaNextTrick": "နောက်ပွဲ",
+    "versusTextSecretSum": "လျှို့ဝှက်ပေါင်းလဒ်",
+    "versusTextSecretSumInfo":
+      "တစ်ယောက်စီ 1 မှ 3 အတွင်း ကိန်းတစ်ခုကို လျှို့ဝှက်ရွေးပြီး နှစ်ခု၏ပေါင်းလဒ်ကို 2 မှ 6 အတွင်း ခန့်မှန်းပါ။ အနီးစပ်ဆုံးသူ နိုင်ပြီး အကွာအဝေးတူလျ"
+      "ှင် သရေဖြစ်သည်။",
+    "versusTextSecretNumber": "လျှို့ဝှက်ကိန်း",
+    "versusTextTotalGuess": "ပေါင်းလဒ် ခန့်မှန်းပါ",
+    "versusTextConfirmChoice": "အတည်ပြုပါ",
     "versusTextBoardMatch": "---- နှင့် ---- တို့ **** တွင် ယှဉ်ပြိုင်ကြမည်",
     "versusTextCard": "ကတ်",
     "versusTextCardMatch": "ကိုက်ညီသောကတ်များ",
@@ -32729,7 +34228,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Vinn med hver av de fire fargene.",
     "achievementDescription_horse_race_played": "Start et hesteveddeløp.",
     "achievementDescription_impostor_role_master": "Vinn i Impostor med samme spiller som sivil, bedrager og infiltratør.",
-    "achievementDescription_minigame_explorer": "Spill alle de 13 minispillene fra galleriet.",
+    "achievementDescription_minigame_explorer": "Spill alle de 17 minispillene fra galleriet.",
     "achievementDescription_most_likely_legend": "Oppdag alle mest sannsynlige spørsmål.",
     "achievementDescription_never_100": "Oppdag 100 utsagn i Jeg har aldri.",
     "achievementDescription_never_300": "Oppdag 300 utsagn i Jeg har aldri.",
@@ -32991,6 +34490,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Sett albuene på et stødig bord, ta tak i hverandres hender og prøv å presse motstanderens hånd ned. Stopp straks hvis det gjør vondt.",
     "versusTextBetPrompt": "Hvem tror dere vinner? Plasser innsatsene deres!",
+    "versusTextConnectFour": "Fire på rad",
+    "versusTextConnectFourInfo": "Slipp en brikke i en kolonne. Fire på rad vannrett, loddrett eller diagonalt vinner.",
+    "versusTextSlidingTicTacToe": "Tre på rad med tre brikker",
+    "versusTextSlidingTicTacToeInfo":
+      "Legg ut tre brikker hver. Flytt så en av dine brikker til en ledig rute opptil fem ganger hver. Tre på rad vinner. Etter åtte trekk hver blir"
+      " det uavgjort.",
+    "versusTextSelectPiece": "Velg en brikke",
+    "versusTextSelectDestination": "Velg en ledig rute",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tre kort hver, tre stikk. Høyeste trumf vinner, ellers høyeste kort i utspilt farge. Vinneren spiller ut i neste stikk. Jokeren slår alt. Spi"
+      "lles to jokere, vinner den første.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Flest stikk vinner.",
+    "versusTextBriscaTrump": "Trumf",
+    "versusTextBriscaShowHand": "Vis kortene mine",
+    "versusTextBriscaNextTrick": "Neste stikk",
+    "versusTextSecretSum": "Hemmelig sum",
+    "versusTextSecretSumInfo":
+      "Velg hvert deres hemmelige tall fra 1 til 3 og gjett summen av begge tallene, fra 2 til 6. Nærmeste gjetning vinner. Like nær gir uavgjort.",
+    "versusTextSecretNumber": "Hemmelig tall",
+    "versusTextTotalGuess": "Gjett summen",
+    "versusTextConfirmChoice": "Bekreft",
     "versusTextBoardMatch": "---- og ---- møtes til duell i ****",
     "versusTextCard": "Kort",
     "versusTextCardMatch": "Like kort",
@@ -33204,7 +34724,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "प्रत्येक चार सूटको साथ जित्नुहोस्।",
     "achievementDescription_horse_race_played": "घोडा दौड सुरु गर्नुहोस्।",
     "achievementDescription_impostor_role_master": "इम्पोस्टरमा एउटै खेलाडीले नागरिक, ढोंगी र घुसपैठियाको भूमिकामा जित्नुहोस्।",
-    "achievementDescription_minigame_explorer": "ग्यालरीबाट सबै १३ मिनिगेम खेल्नुहोस्।",
+    "achievementDescription_minigame_explorer": "ग्यालरीबाट सबै १७ मिनिगेम खेल्नुहोस्।",
     "achievementDescription_most_likely_legend": "हरेक सम्भावित प्रम्प्ट पत्ता लगाउनुहोस्।",
     "achievementDescription_never_100": "«मैले कहिल्यै...» खेलका १०० कथनहरू पत्ता लगाउनुहोस्।",
     "achievementDescription_never_300": "«मैले कहिल्यै...» खेलका ३०० कथनहरू पत्ता लगाउनुहोस्।",
@@ -33465,6 +34985,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "आफ्नो कुहिनोलाई स्थिर टेबलमा राख्नुहोस्, हातहरू समात्नुहोस् र अर्को खेलाडीको हात तल राख्न प्रयास गर्नुहोस्। दुख्यो भने तुरुन्तै रोक्नुहोस्।",
     "versusTextBetPrompt": "कसले जित्ला जस्तो लाग्छ ? आफ्नो शर्त राख्नुहोस्!",
+    "versusTextConnectFour": "लहरमा चार",
+    "versusTextConnectFourInfo": "एउटा गोटी स्तम्भमा खसाल्नुहोस्। तेर्सो, ठाडो वा छड्के लहरमा चार गोटी मिलाए जितिन्छ।",
+    "versusTextSlidingTicTacToe": "तीन गोटीको टिक–ट्याक–टो",
+    "versusTextSlidingTicTacToeInfo":
+      "दुवैले तीन गोटी राख्नुहोस्, त्यसपछि पालैपालो बढीमा पाँच पटक सार्नुहोस्। आफ्नो एउटा गोटी जुनसुकै खाली कोठामा सार्नुहोस्। तीन गोटी लहरमा भए जित"
+      "िन्छ। दुवैको आठ चालपछि बराबरी हुन्छ।",
+    "versusTextSelectPiece": "गोटी छान्नुहोस्",
+    "versusTextSelectDestination": "खाली कोठा छान्नुहोस्",
+    "versusTextBrisca": "ब्रिस्का",
+    "versusTextBriscaInfo":
+      "दुवैलाई तीन तास र जम्मा तीन बाजी। सबैभन्दा ठूलो तुरुपले जित्छ, तुरुप नभए सुरुको रङको सबैभन्दा ठूलो तासले जित्छ। जित्नेले अर्को बाजी सुरु गर्छ"
+      "। जोकरले सबैलाई हराउँछ। दुई जोकर परे पहिलोले जित्छ।\n१ › ३ › १२ › ११ › १० › ७ › ६ › ५ › ४ › २। बढी बाजी जित्ने विजेता।",
+    "versusTextBriscaTrump": "तुरुप",
+    "versusTextBriscaShowHand": "मेरा तास देखाउनुहोस्",
+    "versusTextBriscaNextTrick": "अर्को बाजी",
+    "versusTextSecretSum": "गोप्य जोड",
+    "versusTextSecretSumInfo":
+      "दुवैले गोप्य रूपमा १ देखि ३ सम्मको एउटा सङ्ख्या छान्नुहोस् र दुवैको जोड २ देखि ६ सम्म अनुमान गर्नुहोस्। सबैभन्दा नजिकको अनुमानले जित्छ। उस्तै"
+      " फरकमा बराबरी हुन्छ।",
+    "versusTextSecretNumber": "गोप्य सङ्ख्या",
+    "versusTextTotalGuess": "जोड अनुमान गर्नुहोस्",
+    "versusTextConfirmChoice": "पक्का गर्नुहोस्",
     "versusTextBoardMatch": "---- र ---- **** खेलमा आमनेसामने हुन्छन्",
     "versusTextCard": "कार्ड",
     "versusTextCardMatch": "मिल्दो कार्डहरू",
@@ -33677,7 +35219,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Win met elk van de vier kleuren.",
     "achievementDescription_horse_race_played": "Begin een paardenrace.",
     "achievementDescription_impostor_role_master": "Win in Impostor met dezelfde speler als burger, bedrieger en infiltrant.",
-    "achievementDescription_minigame_explorer": "Speel alle 13 minigames vanuit de galerij.",
+    "achievementDescription_minigame_explorer": "Speel alle 17 minigames vanuit de galerij.",
     "achievementDescription_most_likely_legend": "Ontdek alle stellingen van Wie zou het meest waarschijnlijk...?",
     "achievementDescription_never_100": "Ontdek 100 stellingen van Ik heb nog nooit.",
     "achievementDescription_never_300": "Ontdek 300 stellingen van Ik heb nog nooit.",
@@ -33940,6 +35482,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Zet je ellebogen op een stevige tafel, pak elkaars hand vast en probeer de hand van de ander omlaag te drukken. Stop meteen als het pijn doet"
       ".",
     "versusTextBetPrompt": "Wie denken jullie dat er wint? Plaats je inzetten!",
+    "versusTextConnectFour": "Vier op een rij",
+    "versusTextConnectFourInfo": "Laat een steen in een kolom vallen. Maak vier op een rij, horizontaal, verticaal of diagonaal.",
+    "versusTextSlidingTicTacToe": "Boter-kaas-en-eieren met drie stenen",
+    "versusTextSlidingTicTacToeInfo":
+      "Plaats ieder drie stenen en verplaats daarna ieder maximaal vijf keer een eigen steen naar een vrij vak. Drie op een rij wint. Na acht beurte"
+      "n per speler is het gelijkspel.",
+    "versusTextSelectPiece": "Kies een steen",
+    "versusTextSelectDestination": "Kies een vrij vak",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Ieder drie kaarten, drie slagen. De hoogste troef wint, anders de hoogste kaart van de uitgekomen kleur. De winnaar komt daarna uit. Een joke"
+      "r verslaat alles. Bij twee jokers wint de eerste.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. De meeste slagen winnen.",
+    "versusTextBriscaTrump": "Troef",
+    "versusTextBriscaShowHand": "Toon mijn kaarten",
+    "versusTextBriscaNextTrick": "Volgende slag",
+    "versusTextSecretSum": "Geheime som",
+    "versusTextSecretSumInfo":
+      "Kies allebei stiekem een getal van 1 tot 3 en schat de som van beide getallen, van 2 tot 6. Wie het dichtstbij zit wint. Bij gelijke afstand "
+      "is het gelijkspel.",
+    "versusTextSecretNumber": "Geheim getal",
+    "versusTextTotalGuess": "Schat de som",
+    "versusTextConfirmChoice": "Bevestigen",
     "versusTextBoardMatch": "---- en ---- nemen het tegen elkaar op in ****",
     "versusTextCard": "Kaart",
     "versusTextCardMatch": "Kaartenmatch",
@@ -34164,7 +35728,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Vinn med kvar av dei fire kortfargane.",
     "achievementDescription_horse_race_played": "Start eit hesteløp.",
     "achievementDescription_impostor_role_master": "I Impostor, vinn som sivil, bedragar og infiltratør med den same spelaren.",
-    "achievementDescription_minigame_explorer": "Spel alle dei 13 minispela i minispelgalleriet.",
+    "achievementDescription_minigame_explorer": "Spel alle dei 17 minispela i minispelgalleriet.",
     "achievementDescription_most_likely_legend": "Oppdag alle spørsmåla om kven som er mest sannsynleg.",
     "achievementDescription_never_100": "Oppdag 100 «Eg har aldri»-påstandar.",
     "achievementDescription_never_300": "Oppdag 300 «Eg har aldri»-påstandar.",
@@ -34426,6 +35990,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Set olbogane på eit stødig bord, ta tak i kvarandres hender og prøv å pressa handa til motstandaren ned. Stopp straks dersom det gjer vondt.",
     "versusTextBetPrompt": "Kven trur de vinn? Plasser innsatsane deira!",
+    "versusTextConnectFour": "Fire på rad",
+    "versusTextConnectFourInfo": "Slepp ei brikke i ein kolonne. Fire på rad vassrett, loddrett eller diagonalt vinn.",
+    "versusTextSlidingTicTacToe": "Tre på rad med tre brikker",
+    "versusTextSlidingTicTacToeInfo":
+      "Legg ut tre brikker kvar. Flytt så ei av dine brikker til ei ledig rute opptil fem gonger kvar. Tre på rad vinn. Etter åtte trekk kvar blir d"
+      "et uavgjort.",
+    "versusTextSelectPiece": "Vel ei brikke",
+    "versusTextSelectDestination": "Vel ei ledig rute",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tre kort kvar, tre stikk. Høgaste trumf vinn, elles høgaste kort i utspelfargen. Vinnaren spelar ut i neste stikk. Jokeren slår alt. Om to bl"
+      "ir spela, vinn den første.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Flest stikk vinn.",
+    "versusTextBriscaTrump": "Trumf",
+    "versusTextBriscaShowHand": "Vis korta mine",
+    "versusTextBriscaNextTrick": "Neste stikk",
+    "versusTextSecretSum": "Hemmeleg sum",
+    "versusTextSecretSumInfo":
+      "Vel kvart dykkar hemmelege tal frå 1 til 3 og gjett summen av begge tala, frå 2 til 6. Næraste gissing vinn. Like nær gjev uavgjort.",
+    "versusTextSecretNumber": "Hemmeleg tal",
+    "versusTextTotalGuess": "Gjett summen",
+    "versusTextConfirmChoice": "Stadfest",
     "versusTextBoardMatch": "---- og ---- møtest til duell i ****",
     "versusTextCard": "Kort",
     "versusTextCardMatch": "Like kort",
@@ -34636,7 +36221,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "ଚାରୋଟି ସୁଟ୍ ମଧ୍ୟରୁ ପ୍ରତ୍ୟେକ ସହିତ ଜିତନ୍ତୁ |",
     "achievementDescription_horse_race_played": "ଘୋଡା ଦ race ଡ଼ ଆରମ୍ଭ କରନ୍ତୁ |",
     "achievementDescription_impostor_role_master": "Impostor ଖେଳରେ ସେହି ଏକ ଖେଳାଳିଙ୍କ ସହିତ ସାଧାରଣ ନାଗରିକ, ଛଦ୍ମବେଶୀ ଓ ଅନୁପ୍ରବେଶକାରୀ ଭାବେ ଜିତନ୍ତୁ।",
-    "achievementDescription_minigame_explorer": "ମିନିଗେମ୍ ଗ୍ୟାଲେରୀର ସମସ୍ତ ୧୩ଟି ମିନିଗେମ୍ ଖେଳନ୍ତୁ।",
+    "achievementDescription_minigame_explorer": "ମିନିଗେମ୍ ଗ୍ୟାଲେରୀର ସମସ୍ତ ୧୭ଟି ମିନିଗେମ୍ ଖେଳନ୍ତୁ।",
     "achievementDescription_most_likely_legend": "ପ୍ରତ୍ୟେକ ସମ୍ଭାବ୍ୟ ପ୍ରମ୍ପ୍ଟ ଆବିଷ୍କାର କରନ୍ତୁ |",
     "achievementDescription_never_100": "100 ଆବିଷ୍କାର କରନ୍ତୁ ମୁଁ କେବେବି ପଚାରି ନାହିଁ |",
     "achievementDescription_never_300": "300 ଆବିଷ୍କାର କରନ୍ତୁ ମୁଁ କେବେବି ପଚାରି ନାହିଁ |",
@@ -34898,6 +36483,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ତୁମର କୋଣକୁ ଏକ ସ୍ଥିର ଟେବୁଲ ଉପରେ ରଖ, ହାତ ବାନ୍ଧ ଏବଂ ଅନ୍ୟ ଖେଳାଳିଙ୍କ ହାତକୁ ତଳକୁ କରିବାକୁ ଚେଷ୍ଟା କର | ଯଦି ଏହା କଷ୍ଟ ଦିଏ ତୁରନ୍ତ ବନ୍ଦ କର |",
     "versusTextBetPrompt": "ଆପଣ ଭାବୁଥିବେ କିଏ ଜିତିବ? ତୁମର ବେଟ୍ ରଖ!",
+    "versusTextConnectFour": "ଧାଡ଼ିରେ ଚାରି",
+    "versusTextConnectFourInfo": "ଗୋଟିଏ ସ୍ତମ୍ଭରେ ଗୋଟି ପକାନ୍ତୁ। ଆଡ଼, ଲମ୍ବ କିମ୍ବା ତେରଛା ଧାଡ଼ିରେ ଚାରିଟି ଗୋଟି ରଖିଥିବା ଖେଳାଳି ଜିତିବେ।",
+    "versusTextSlidingTicTacToe": "ଚଳନ୍ତା ତିନି ଗୋଟି",
+    "versusTextSlidingTicTacToeInfo":
+      "ଜଣକୁ ତିନିଟି ଲେଖାଏଁ ଗୋଟି ରଖନ୍ତୁ। ପରର ପାଞ୍ଚଟି ଚାଲରେ ନିଜର ଗୋଟିଏ ଗୋଟି ଯେକୌଣସି ଖାଲି ଘରକୁ ନିଅନ୍ତୁ। ଧାଡ଼ିରେ ତିନିଟି ଗୋଟି ହେଲେ ଜିତିବେ। ଆଠଟି ଚାଲ ପରେ କେ"
+      "ହି ନ ଜିତିଲେ ଖେଳ ସମାନ।",
+    "versusTextSelectPiece": "ଗୋଟି ବାଛନ୍ତୁ",
+    "versusTextSelectDestination": "ଖାଲି ଘର ବାଛନ୍ତୁ",
+    "versusTextBrisca": "ବ୍ରିସ୍କା",
+    "versusTextBriscaInfo":
+      "ଜଣକୁ ତିନିଟି ତାସ, ମୋଟ ତିନି ପର୍ଯ୍ୟାୟ। ସବୁଠୁ ବଡ଼ ଟ୍ରମ୍ପ ଜିତେ। ଟ୍ରମ୍ପ ନ ଥିଲେ ପ୍ରଥମେ ପଡ଼ିଥିବା ପ୍ରକାରର ବଡ଼ ତାସ ଜିତେ। ବିଜେତା ପର ପର୍ଯ୍ୟାୟ ଆରମ୍ଭ କରନ୍ତ"
+      "ି। ଜୋକର ସବୁକୁ ହରାଏ; ଦୁଇଟି ଜୋକର ପଡ଼ିଲେ ପ୍ରଥମଟି ଜିତେ।\nବଡ଼ରୁ ସାନ: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2। ଅଧିକ ପର୍ଯ୍ୟାୟ ଜିତୁଥିବା ଖେଳାଳି ମ୍ୟାଚ"
+      "୍ ଜିତନ୍ତି।",
+    "versusTextBriscaTrump": "ଟ୍ରମ୍ପ",
+    "versusTextBriscaShowHand": "ମୋ ତାସ ଦେଖାନ୍ତୁ",
+    "versusTextBriscaNextTrick": "ପର ପର୍ଯ୍ୟାୟ",
+    "versusTextSecretSum": "ଗୁପ୍ତ ଯୋଗଫଳ",
+    "versusTextSecretSumInfo":
+      "ପ୍ରତ୍ୟେକେ ୧ ରୁ ୩ ମଧ୍ୟରୁ ଏକ ସଂଖ୍ୟା ଗୁପ୍ତରେ ବାଛନ୍ତୁ। ଦୁଇଟି ସଂଖ୍ୟାର ଯୋଗଫଳ ୨ ରୁ ୬ ମଧ୍ୟରୁ ଅନୁମାନ କରନ୍ତୁ। ସବୁଠୁ ନିକଟ ଅନୁମାନ ଜିତେ। ସମାନ ଦୂରତା ହେଲେ ଖ"
+      "େଳ ସମାନ।",
+    "versusTextSecretNumber": "ଗୁପ୍ତ ସଂଖ୍ୟା",
+    "versusTextTotalGuess": "ଯୋଗଫଳ ଅନୁମାନ କରନ୍ତୁ",
+    "versusTextConfirmChoice": "ନିଶ୍ଚିତ କରନ୍ତୁ",
     "versusTextBoardMatch": "---- ଏବଂ ---- **** ଖେଳରେ ପରସ୍ପର ସହ ପ୍ରତିଯୋଗିତା କରିବେ",
     "versusTextCard": "କାର୍ଡ |",
     "versusTextCardMatch": "ମେଳକ କାର୍ଡ |",
@@ -35110,7 +36718,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "ہر چار سوٹ نال جتو۔",
     "achievementDescription_horse_race_played": "گھوڑ دوڑ شروع کرو۔",
     "achievementDescription_impostor_role_master": "امپوسٹر وچ اکّو کھڈاری نال شہری، بہروپیے تے درانداز دے کرداراں وچ جتّو۔",
-    "achievementDescription_minigame_explorer": "گیلری توں ساریاں ۱۳ منی گیماں کھیڈو۔",
+    "achievementDescription_minigame_explorer": "گیلری توں ساریاں ۱۷ منی گیماں کھیڈو۔",
     "achievementDescription_most_likely_legend": "ہر سبھ توں ودھ سںبھاوت پروںپٹ دی کھوج کرو۔",
     "achievementDescription_never_100": "کھوجو 100 نےور ہےو آای اےور پروںپٹ.",
     "achievementDescription_never_300": "کھوجو 300 نےور ہےو آای اےور پروںپٹ.",
@@ -35370,6 +36978,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "آپنی کوہنی نوں اک ستھر مےز 'تے رکھو, ہتھاں نوں پھڑو اتے دوجے کھڈاری دے ہتھ نوں ہےٹھاں کرن دی کوشش کرو۔ جے اہ درد کردا ہے تاں ترںت روکو.",
     "versusTextBetPrompt": "تہاڈے خآل وچ کون جتےگا? آپنی سٹا لگااو!",
+    "versusTextConnectFour": "قطار وچ چار",
+    "versusTextConnectFourInfo": "اک کالم وچ گوٹی سٹو۔ جیہڑا کھڈاری پہلے چار گوٹیاں سیدھی، لمبی یا ترچھی قطار وچ جوڑدا اے اوہ جتدا اے۔",
+    "versusTextSlidingTicTacToe": "ہلدیاں تن گوٹیاں",
+    "versusTextSlidingTicTacToeInfo":
+      "دونوں کھڈاری تن تن گوٹیاں رکھو۔ فیر پنج واریاں تک اپنی اک گوٹی کسے وی خالی خانے وچ لے جاؤ۔ قطار وچ تن گوٹیاں بناؤن والا جتدا اے۔ اٹھ اٹھ واری"
+      "اں پچھوں وی کوئی نہ جتے تے مقابلہ برابر اے۔",
+    "versusTextSelectPiece": "اک گوٹی چنو",
+    "versusTextSelectDestination": "خالی خانہ چنو",
+    "versusTextBrisca": "برسکا",
+    "versusTextBriscaInfo":
+      "ہر کھڈاری نوں تن پتے، کل تن چالاں۔ سب توں وڈا ترپ جتدا اے۔ ترپ نہ ہووے تے پہلے پائے رنگ دا سب توں وڈا پتہ جتدا اے۔ جتن والا اگلی چال شروع کرد"
+      "ا اے۔ جوکر سب نوں ہراؤندا اے؛ دوویں جوکر پاؤن تے پہلا پایا جوکر جتدا اے۔\nوڈے توں چھوٹے تک: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2۔ ودھ چال"
+      "اں جتن والا کھیڈ جتدا اے۔",
+    "versusTextBriscaTrump": "ترپ",
+    "versusTextBriscaShowHand": "میرے پتے وکھاؤ",
+    "versusTextBriscaNextTrick": "اگلی چال",
+    "versusTextSecretSum": "لکواں جوڑ",
+    "versusTextSecretSumInfo":
+      "ہر کھڈاری 1 توں 3 تک اک عدد لک کے چندا اے تے دوویں عدداں دا جوڑ 2 توں 6 تک اندازے نال دسدا اے۔ سب توں نیڑے اندازہ جتدا اے۔ فرق برابر ہووے تے "
+      "مقابلہ برابر اے۔",
+    "versusTextSecretNumber": "لکواں عدد",
+    "versusTextTotalGuess": "جوڑ دا اندازہ لاؤ",
+    "versusTextConfirmChoice": "پکا کرو",
     "versusTextBoardMatch": "---- تے ---- **** وچ اک دوجے نال مقابلہ کرن گے",
     "versusTextCard": "کارڈ",
     "versusTextCardMatch": "مےچںگ کارڈ",
@@ -35581,7 +37212,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "ਹਰ ਚਾਰ ਸੂਟ ਨਾਲ ਜਿੱਤੋ।",
     "achievementDescription_horse_race_played": "ਘੋੜ ਦੌੜ ਸ਼ੁਰੂ ਕਰੋ।",
     "achievementDescription_impostor_role_master": "Impostor ਵਿੱਚ ਇੱਕੋ ਖਿਡਾਰੀ ਨਾਲ ਆਮ ਨਾਗਰਿਕ, ਧੋਖੇਬਾਜ਼ ਅਤੇ ਘੁਸਪੈਠੀਏ ਵਜੋਂ ਜਿੱਤੋ।",
-    "achievementDescription_minigame_explorer": "ਮਿੰਨੀ-ਗੇਮ ਗੈਲਰੀ ਦੀਆਂ ਸਾਰੀਆਂ 13 ਮਿੰਨੀ-ਗੇਮਾਂ ਖੇਡੋ।",
+    "achievementDescription_minigame_explorer": "ਮਿੰਨੀ-ਗੇਮ ਗੈਲਰੀ ਦੀਆਂ ਸਾਰੀਆਂ 17 ਮਿੰਨੀ-ਗੇਮਾਂ ਖੇਡੋ।",
     "achievementDescription_most_likely_legend": "ਹਰ ਸਭ ਤੋਂ ਵੱਧ ਸੰਭਾਵਿਤ ਪ੍ਰੋਂਪਟ ਦੀ ਖੋਜ ਕਰੋ।",
     "achievementDescription_never_100": "ਖੋਜੋ 100 ਨੇਵਰ ਹੈਵ ਆਈ ਏਵਰ ਪ੍ਰੋਂਪਟ.",
     "achievementDescription_never_300": "ਖੋਜੋ 300 ਨੇਵਰ ਹੈਵ ਆਈ ਏਵਰ ਪ੍ਰੋਂਪਟ.",
@@ -35841,6 +37472,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ਆਪਣੀ ਕੂਹਣੀ ਨੂੰ ਇੱਕ ਸਥਿਰ ਮੇਜ਼ 'ਤੇ ਰੱਖੋ, ਹੱਥਾਂ ਨੂੰ ਫੜੋ ਅਤੇ ਦੂਜੇ ਖਿਡਾਰੀ ਦੇ ਹੱਥ ਨੂੰ ਹੇਠਾਂ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ। ਜੇ ਇਹ ਦਰਦ ਕਰਦਾ ਹੈ ਤਾਂ ਤੁਰੰਤ ਰੋਕੋ.",
     "versusTextBetPrompt": "ਤੁਹਾਡੇ ਖ਼ਿਆਲ ਵਿਚ ਕੌਣ ਜਿੱਤੇਗਾ? ਆਪਣੀ ਸੱਟਾ ਲਗਾਓ!",
+    "versusTextConnectFour": "ਕਤਾਰ ਵਿੱਚ ਚਾਰ",
+    "versusTextConnectFourInfo": "ਇੱਕ ਕਾਲਮ ਵਿੱਚ ਗੋਟੀ ਸੁੱਟੋ। ਜਿਹੜਾ ਖਿਡਾਰੀ ਖਿਤਿਜੀ, ਲੰਬਕਾਰੀ ਜਾਂ ਤਿਰਛੀ ਕਤਾਰ ਵਿੱਚ ਪਹਿਲਾਂ ਚਾਰ ਗੋਟੀਆਂ ਜੋੜੇ, ਉਹ ਜਿੱਤਦਾ ਹੈ।",
+    "versusTextSlidingTicTacToe": "ਹਿਲਦੀਆਂ ਤਿੰਨ ਗੋਟੀਆਂ",
+    "versusTextSlidingTicTacToeInfo":
+      "ਦੋਵੇਂ ਖਿਡਾਰੀ ਤਿੰਨ-ਤਿੰਨ ਗੋਟੀਆਂ ਰੱਖੋ। ਫਿਰ ਪੰਜ ਵਾਰੀਆਂ ਤੱਕ ਆਪਣੀ ਇੱਕ ਗੋਟੀ ਕਿਸੇ ਵੀ ਖਾਲੀ ਖਾਨੇ ਵਿੱਚ ਲਿਜਾਓ। ਕਤਾਰ ਵਿੱਚ ਤਿੰਨ ਗੋਟੀਆਂ ਬਣਾਉਣ ਵਾਲਾ ਜਿੱਤਦਾ ਹੈ"
+      "। ਅੱਠ-ਅੱਠ ਵਾਰੀਆਂ ਮਗਰੋਂ ਵੀ ਕੋਈ ਨਾ ਜਿੱਤੇ ਤਾਂ ਮੁਕਾਬਲਾ ਬਰਾਬਰ ਹੈ।",
+    "versusTextSelectPiece": "ਇੱਕ ਗੋਟੀ ਚੁਣੋ",
+    "versusTextSelectDestination": "ਖਾਲੀ ਖਾਨਾ ਚੁਣੋ",
+    "versusTextBrisca": "ਬ੍ਰਿਸਕਾ",
+    "versusTextBriscaInfo":
+      "ਹਰੇਕ ਨੂੰ ਤਿੰਨ ਪੱਤੇ, ਕੁੱਲ ਤਿੰਨ ਚਾਲਾਂ। ਸਭ ਤੋਂ ਵੱਡਾ ਤੁਰ੍ਹਪ ਜਿੱਤਦਾ ਹੈ। ਤੁਰ੍ਹਪ ਨਾ ਹੋਵੇ ਤਾਂ ਪਹਿਲਾਂ ਪਾਏ ਰੰਗ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਪੱਤਾ ਜਿੱਤਦਾ ਹੈ। ਜੇਤੂ ਅਗਲੀ"
+      " ਚਾਲ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ। ਜੋਕਰ ਸਭ ਨੂੰ ਹਰਾਉਂਦਾ ਹੈ; ਦੋਵੇਂ ਜੋਕਰ ਪਾਉਣ ਤਾਂ ਪਹਿਲਾਂ ਪਾਇਆ ਜੋਕਰ ਜਿੱਤਦਾ ਹੈ।\nਵੱਡੇ ਤੋਂ ਛੋਟੇ ਤੱਕ: 1 › 3 › 12 › 11 › 10 › 7 › 6 "
+      "› 5 › 4 › 2। ਵੱਧ ਚਾਲਾਂ ਜਿੱਤਣ ਵਾਲਾ ਖੇਡ ਜਿੱਤਦਾ ਹੈ।",
+    "versusTextBriscaTrump": "ਤੁਰ੍ਹਪ",
+    "versusTextBriscaShowHand": "ਮੇਰੇ ਪੱਤੇ ਦਿਖਾਓ",
+    "versusTextBriscaNextTrick": "ਅਗਲੀ ਚਾਲ",
+    "versusTextSecretSum": "ਗੁਪਤ ਜੋੜ",
+    "versusTextSecretSumInfo":
+      "ਹਰੇਕ ਖਿਡਾਰੀ 1 ਤੋਂ 3 ਤੱਕ ਇੱਕ ਅੰਕ ਗੁਪਤ ਤੌਰ ’ਤੇ ਚੁਣਦਾ ਹੈ ਅਤੇ ਦੋਵੇਂ ਅੰਕਾਂ ਦਾ ਜੋੜ 2 ਤੋਂ 6 ਤੱਕ ਅਨੁਮਾਨ ਲਾਉਂਦਾ ਹੈ। ਸਭ ਤੋਂ ਨੇੜਲਾ ਅਨੁਮਾਨ ਜਿੱਤਦਾ ਹੈ। ਬਰਾ"
+      "ਬਰ ਫ਼ਰਕ ਹੋਵੇ ਤਾਂ ਮੁਕਾਬਲਾ ਬਰਾਬਰ ਹੈ।",
+    "versusTextSecretNumber": "ਗੁਪਤ ਅੰਕ",
+    "versusTextTotalGuess": "ਜੋੜ ਦਾ ਅਨੁਮਾਨ ਲਾਓ",
+    "versusTextConfirmChoice": "ਪੁਸ਼ਟੀ ਕਰੋ",
     "versusTextBoardMatch": "---- ਅਤੇ ---- **** ਵਿੱਚ ਇੱਕ ਦੂਜੇ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਨਗੇ",
     "versusTextCard": "ਕਾਰਡ",
     "versusTextCardMatch": "ਮੈਚਿੰਗ ਕਾਰਡ",
@@ -36052,7 +37706,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Win with all di four suits.",
     "achievementDescription_horse_race_played": "Start one horse race.",
     "achievementDescription_impostor_role_master": "For Impostor, use di same player win as civilian, impostor and infiltrator.",
-    "achievementDescription_minigame_explorer": "Play all di 13 mini-games wey dey di mini-game gallery.",
+    "achievementDescription_minigame_explorer": "Play all di 17 mini-games wey dey di mini-game gallery.",
     "achievementDescription_most_likely_legend": "See all di Who Fit Most Likely questions.",
     "achievementDescription_never_100": "See 100 I Never Ever questions.",
     "achievementDescription_never_300": "See 300 I Never Ever questions.",
@@ -36314,6 +37968,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Put una elbows for table wey strong, hold each other's hand, then try push the other person's hand down. Stop sharp-sharp if e pain.",
     "versusTextBetPrompt": "Who you think go win? Make una place una bets!",
+    "versusTextConnectFour": "Four for one line",
+    "versusTextConnectFourInfo": "Drop one piece for one column. The first person wey line up four pieces across, up or slant win.",
+    "versusTextSlidingTicTacToe": "Three pieces wey fit move",
+    "versusTextSlidingTicTacToeInfo":
+      "Each person put down three pieces. For another five turns each, move one of your pieces go any empty square. Three for line win. If nobody wi"
+      "n after eight turns each, na draw.",
+    "versusTextSelectPiece": "Choose one piece",
+    "versusTextSelectDestination": "Choose empty square",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Each person get three cards and una play three rounds. The highest trump win the round. If trump no dey, the highest card of the suit wey dem"
+      " play first win. Winner start the next round. Joker beat every card. If both play joker, the first one win.\nFrom highest go lowest: 1 › 3 › "
+      "12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Person wey win more rounds win the game.",
+    "versusTextBriscaTrump": "Trump suit",
+    "versusTextBriscaShowHand": "Show my cards",
+    "versusTextBriscaNextTrick": "Next round",
+    "versusTextSecretSum": "Secret total",
+    "versusTextSecretSumInfo":
+      "Each person secretly choose number from 1 to 3, then guess their total from 2 to 6. Person wey guess closest win. If the two guesses dey the "
+      "same distance from the total, na draw.",
+    "versusTextSecretNumber": "Secret number",
+    "versusTextTotalGuess": "Guess the total",
+    "versusTextConfirmChoice": "Confirm",
     "versusTextBoardMatch": "---- and ---- go compete for ****",
     "versusTextCard": "Playing card",
     "versusTextCardMatch": "Cards wey match",
@@ -36525,7 +38202,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Wygraj każdym z czterech kolorów.",
     "achievementDescription_horse_race_played": "Rozpocznij wyścigi konne.",
     "achievementDescription_impostor_role_master": "W grze Oszust wygraj tym samym graczem jako cywil, oszust i tajny agent.",
-    "achievementDescription_minigame_explorer": "Zagraj we wszystkie 13 minigier z galerii.",
+    "achievementDescription_minigame_explorer": "Zagraj we wszystkie 17 minigier z galerii.",
     "achievementDescription_most_likely_legend": "Odkryj każdy najbardziej prawdopodobny monit.",
     "achievementDescription_never_100": "Odkryj 100 podpowiedzi, których nigdy nie miałem.",
     "achievementDescription_never_300": "Odkryj 300 podpowiedzi Nigdy przenigdy.",
@@ -36792,6 +38469,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Połóż łokcie na stabilnym stole, spleć dłonie i spróbuj opuścić rękę drugiego gracza. Natychmiast przestań, jeśli boli.",
     "versusTextBetPrompt": "Jak myślisz, kto wygra? Obstawiaj swoje zakłady!",
+    "versusTextConnectFour": "Cztery w rzędzie",
+    "versusTextConnectFourInfo": "Wrzuć pionek do kolumny. Ułóż cztery w poziomie, pionie lub po skosie, aby wygrać.",
+    "versusTextSlidingTicTacToe": "Kółko i krzyżyk z trzema pionkami",
+    "versusTextSlidingTicTacToeInfo":
+      "Połóżcie po trzy pionki, potem wykonajcie po maksymalnie pięć ruchów. Przesuń własny pionek na dowolne puste pole. Trzy w rzędzie wygrywają. "
+      "Po ośmiu turach na osobę jest remis.",
+    "versusTextSelectPiece": "Wybierz pionek",
+    "versusTextSelectDestination": "Wybierz puste pole",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Po trzy karty, trzy lewy. Wygrywa najwyższy atut, a bez atutu najwyższa karta w kolorze wyjścia. Zwycięzca wychodzi do następnej lewy. Joker "
+      "bije wszystko. Z dwóch jokerów wygrywa pierwszy.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Wygrywa zdobywca większości lew.",
+    "versusTextBriscaTrump": "Atut",
+    "versusTextBriscaShowHand": "Pokaż moje karty",
+    "versusTextBriscaNextTrick": "Następna lewa",
+    "versusTextSecretSum": "Sekretna suma",
+    "versusTextSecretSumInfo":
+      "Każdy wybiera w tajemnicy liczbę od 1 do 3 i zgaduje sumę obu liczb od 2 do 6. Wygrywa najbliższa odpowiedź. Taka sama różnica oznacza remis.",
+    "versusTextSecretNumber": "Sekretna liczba",
+    "versusTextTotalGuess": "Zgadnij sumę",
+    "versusTextConfirmChoice": "Potwierdź",
     "versusTextBoardMatch": "---- i ---- zmierzą się w grze ****",
     "versusTextCard": "Karta",
     "versusTextCardMatch": "Pasujące karty",
@@ -37022,7 +38720,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "د هر څلورو سوټونو سره وګټئ.",
     "achievementDescription_horse_race_played": "د اسونو ریس پیل کړئ.",
     "achievementDescription_impostor_role_master": "په Impostor کې له یوه لوبغاړي سره د عادي وګړي، دروغجن او نفوذي په توګه بریالي شئ.",
-    "achievementDescription_minigame_explorer": "د وړو لوبو له ګالري څخه ټولې ۱۳ وړې لوبې وکړئ.",
+    "achievementDescription_minigame_explorer": "د وړو لوبو له ګالري څخه ټولې ۱۷ وړې لوبې وکړئ.",
     "achievementDescription_most_likely_legend": "هر خورا احتمالي پرامپټ ومومئ.",
     "achievementDescription_never_100": "کشف کړئ 100 هیڅکله ما هیڅکله نه هڅوي.",
     "achievementDescription_never_300": "کشف کړئ 300 هیڅکله ما هیڅکله نه هڅوي.",
@@ -37282,6 +38980,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "خپل کنډکونه په مستحکم میز کې ځای په ځای کړئ، لاسونه یې ونیسئ او د بل لوبغاړي لاس ښکته کولو هڅه وکړئ. که درد کوي سمدلاسه ودروئ.",
     "versusTextBetPrompt": "ستاسو په اند څوک به وګټي؟ خپل شرطونه ځای په ځای کړئ!",
+    "versusTextConnectFour": "څلور په یوه لیکه کې",
+    "versusTextConnectFourInfo": "یوه مهره په یوه ستون کې واچوئ. څوک چې په افقي، عمودي یا کږه لیکه کې څلور مهرې سره نښلوي، ګټي.",
+    "versusTextSlidingTicTacToe": "خوځنده درې مهرې",
+    "versusTextSlidingTicTacToeInfo":
+      "هر یو درې مهرې کېږدئ. په راتلونکو پنځو نوبتونو کې هر ځل خپله یوه مهره هرې تشې خانې ته یوسئ. په لیکه کې درې مهرې بریا ده. که له اتو اتو نوبتون"
+      "و وروسته څوک بریالی نه شي، لوبه مساوي ده.",
+    "versusTextSelectPiece": "یوه مهره وټاکئ",
+    "versusTextSelectDestination": "تشه خانه وټاکئ",
+    "versusTextBrisca": "بریسکا",
+    "versusTextBriscaInfo":
+      "هر لوبغاړی درې کارتونه لري، په ټوله کې درې دورې. تر ټولو لوړ حکم ګټي. که حکم نه وي، د لومړي کارت د ډول تر ټولو لوړ کارت ګټي. ګټونکی بله دوره "
+      "پیلوي. جوکر ټول کارتونه ماتوي؛ که دواړه جوکر واچوي، لومړی ګټي.\nله لوړ څخه تر ټیټ: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. څوک چې ډېرې دورې"
+      " وګټي، لوبه ګټي.",
+    "versusTextBriscaTrump": "حکم",
+    "versusTextBriscaShowHand": "زما کارتونه ښکاره کړئ",
+    "versusTextBriscaNextTrick": "بله دوره",
+    "versusTextSecretSum": "پټه مجموعه",
+    "versusTextSecretSumInfo":
+      "هر لوبغاړی له ۱ تر ۳ پورې یوه شمېره په پټه ټاکي او د دواړو شمیرو مجموعه له ۲ تر ۶ پورې اټکلوي. نږدې اټکل ګټي. که توپیر برابر وي، لوبه مساوي د"
+      "ه.",
+    "versusTextSecretNumber": "پټه شمېره",
+    "versusTextTotalGuess": "مجموعه اټکل کړئ",
+    "versusTextConfirmChoice": "تایید کړئ",
     "versusTextBoardMatch": "---- او ---- په **** کې له یو بل سره سیالي کوي",
     "versusTextCard": "کارت",
     "versusTextCardMatch": "د سمون کارتونه",
@@ -37491,7 +39212,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Ganhe com cada um dos quatro naipes.",
     "achievementDescription_horse_race_played": "Comece uma corrida de cavalos.",
     "achievementDescription_impostor_role_master": "Em Impostor, vence com o mesmo jogador como civil, impostor e infiltrado.",
-    "achievementDescription_minigame_explorer": "Joga aos 13 minijogos a partir da galeria.",
+    "achievementDescription_minigame_explorer": "Joga aos 17 minijogos a partir da galeria.",
     "achievementDescription_most_likely_legend": "Descobre todas as frases de Quem é mais provável?",
     "achievementDescription_never_100": "Descobre 100 frases de Eu Nunca.",
     "achievementDescription_never_300": "Descobre 300 frases de Eu Nunca.",
@@ -37752,6 +39473,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Queda de braço",
     "versusTextArmWrestleInfo": "Apoiem os cotovelos numa mesa estável e tentem baixar a mão adversária. Parem se houver dor.",
     "versusTextBetPrompt": "Quem acham que vai ganhar? Façam as vossas apostas!",
+    "versusTextConnectFour": "Quatro em linha",
+    "versusTextConnectFourInfo": "Deixe cair uma peça numa coluna. Alinhe quatro na horizontal, na vertical ou na diagonal para ganhar.",
+    "versusTextSlidingTicTacToe": "Jogo do galo com três peças",
+    "versusTextSlidingTicTacToeInfo":
+      "Coloquem três peças cada um e façam até cinco movimentos cada um. Mova uma peça sua para qualquer casa livre. Três em linha vencem. Ao fim de"
+      " oito turnos por jogador, há empate.",
+    "versusTextSelectPiece": "Escolha uma peça",
+    "versusTextSelectDestination": "Escolha uma casa livre",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Três cartas para cada jogador, três vazas. Ganha o trunfo mais alto ou a carta mais alta do naipe de saída. Quem ganha sai a seguir. O curing"
+      "a bate todas as cartas. Se saírem dois, ganha o primeiro.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ganha quem fizer mais vazas.",
+    "versusTextBriscaTrump": "Trunfo",
+    "versusTextBriscaShowHand": "Ver as minhas cartas",
+    "versusTextBriscaNextTrick": "Próxima vaza",
+    "versusTextSecretSum": "Soma secreta",
+    "versusTextSecretSumInfo":
+      "Cada jogador escolhe em segredo um número de 1 a 3 e arrisca a soma dos dois números, de 2 a 6. Ganha quem chegar mais perto. À mesma distânc"
+      "ia, há empate.",
+    "versusTextSecretNumber": "Número secreto",
+    "versusTextTotalGuess": "Adivinhe a soma",
+    "versusTextConfirmChoice": "Confirmar",
     "versusTextBoardMatch": "---- e ---- defrontam-se em ****",
     "versusTextCard": "Carta",
     "versusTextCardMatch": "Cartas iguais",
@@ -37940,7 +39683,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
   },
   "pt_BR": <String, Object>{
     "achievementDescription_impostor_role_master": "Em Impostor, vença com o mesmo jogador como civil, impostor e infiltrado.",
-    "achievementDescription_minigame_explorer": "Jogue os 13 minijogos pela galeria.",
+    "achievementDescription_minigame_explorer": "Jogue os 17 minijogos pela galeria.",
     "achievementTitle_impostor_role_master": "Mestre de todos os papéis",
     "achievementTitle_minigame_explorer": "Explorador de minijogos",
     "addNamesUnlockModes": "Adicione jogadores para desbloquear mais modos, desafios e perguntas",
@@ -38014,6 +39757,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "thanksForPlaying": "Obrigado por jogar Wombo Combo!",
     "versusTextBoardMatch": "---- e ---- se enfrentam em ****",
     "whatDoYouPreferUpper": "O QUE VOCÊ PREFERE?",
+    "versusTextConnectFour": "Quatro em linha",
+    "versusTextConnectFourInfo": "Solte uma peça em uma coluna. Ganha quem alinhar quatro na horizontal, na vertical ou na diagonal.",
+    "versusTextSlidingTicTacToe": "Jogo da velha com três peças",
+    "versusTextSlidingTicTacToeInfo":
+      "Coloquem três peças cada um e façam até cinco movimentos cada um. Mova uma peça sua para qualquer casa vazia. Três em linha vencem. Depois de"
+      " oito turnos por jogador, é empate.",
+    "versusTextSelectPiece": "Escolha uma peça",
+    "versusTextSelectDestination": "Escolha uma casa vazia",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Três cartas para cada jogador, três vazas. Ganha o trunfo mais alto ou a carta mais alta do naipe de saída. Quem ganha abre a próxima vaza. O"
+      " curinga vence todas as cartas. Se saírem dois, ganha o primeiro.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ganha quem fizer mais vazas.",
+    "versusTextBriscaTrump": "Trunfo",
+    "versusTextBriscaShowHand": "Ver minhas cartas",
+    "versusTextBriscaNextTrick": "Próxima vaza",
+    "versusTextSecretSum": "Soma secreta",
+    "versusTextSecretSumInfo":
+      "Cada jogador escolhe em segredo um número de 1 a 3 e tenta adivinhar a soma dos dois números, de 2 a 6. Ganha quem chegar mais perto. À mesma"
+      " distância, é empate.",
+    "versusTextSecretNumber": "Número secreto",
+    "versusTextTotalGuess": "Adivinhe a soma",
+    "versusTextConfirmChoice": "Confirmar",
     if (includesDrinkingPrompts)
       "boardModeNormal": "Normal",
     if (includesDrinkingPrompts)
@@ -38050,7 +39815,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Tawa trajekunamanta sapakamawan atipay.",
     "achievementDescription_horse_race_played": "Caballo carrerata qallariy.",
     "achievementDescription_impostor_role_master": "Engañaq pukllaypi kikin pukllaqwan civil, engañaq, pakasqa pukllaq kaspa atipay.",
-    "achievementDescription_minigame_explorer": "Galeríapi kaq 13 huch'uy pukllaykunata pukllay.",
+    "achievementDescription_minigame_explorer": "Galeríapi kaq 17 huch'uy pukllaykunata pukllay.",
     "achievementDescription_most_likely_legend": "Sapa Pita aswan atinman...? nisqa tapukuyta tariy.",
     "achievementDescription_never_100": "Descubre 100 Mana hayk'aqpas hayk'aqpas tapuykunata.",
     "achievementDescription_never_300": "Descubre 300 Mana hayk'aqpas hayk'aqpas tapuykunata.",
@@ -38311,6 +40076,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Codoykikunata huk takyasqa mesapi churay, makikunata hap’ispa huknin pukllaqpa makinta uraykachiyta kallpachakuy. Nanaptinqa chaylla sayay.",
     "versusTextBetPrompt": "¿Pitaq atipanqa nispa yuyanki? ¡Apuestas tus apuestas!",
+    "versusTextConnectFour": "Tawa sinrupi",
+    "versusTextConnectFourInfo": "Huk sayaq sinruman rumi fichata urmachiy. Tawa fichata kinray, sayaq utaq wichq'uy sinrupi churachiqmi atipan.",
+    "versusTextSlidingTicTacToe": "Kuyuchina kimsa fichakuna",
+    "versusTextSlidingTicTacToeInfo":
+      "Sapa pukllaq kimsata churachun. Qatiq pichqa muyuykunapi huk kikin ficha ch'usaq tawa kuchuman kuyuchiy. Kimsa fichata sinrupi churachiqmi at"
+      "ipan. Sapaq pusaq muyuypi mana pipas atiptinqa, kuska kanku.",
+    "versusTextSelectPiece": "Ficha akllay",
+    "versusTextSelectDestination": "Ch'usaq tawa kuchu akllay",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Sapa pukllaqpaq kimsa karta, kimsa muyuy. Hatun triunfo kartam atipan. Mana triunfo kaptinqa, qallariy kartapa layanmanta hatun karta atipan."
+      " Atipaq qatiq muyuyta qallarin. Joker llapanta atipan; iskay joker kaptinqa, ñawpaqta churakusqan atipan.\nHatunmanta huch'uykama: 1 › 3 › 12"
+      " › 11 › 10 › 7 › 6 › 5 › 4 › 2. Aswan achka muyuyta atipaqmi pukllayta atipan.",
+    "versusTextBriscaTrump": "Triunfo",
+    "versusTextBriscaShowHand": "Kartaykunata rikuchiy",
+    "versusTextBriscaNextTrick": "Qatiq muyuy",
+    "versusTextSecretSum": "Pakakunapa yapasqan",
+    "versusTextSecretSumInfo":
+      "Sapa pukllaq 1-manta 3-kama huk yupayta pakaspa akllan. Iskay yupaypa yapasqanta 2-manta 6-kama watuchiy. Aswan qayllapi tupaqmi atipan. Kiki"
+      "n karupi kaptinkuqa, kuska kanku.",
+    "versusTextSecretNumber": "Pakasqa yupay",
+    "versusTextTotalGuess": "Yapasqanta watuchiy",
+    "versusTextConfirmChoice": "Chiqaqchay",
     "versusTextBoardMatch": "---- hinallataq ---- **** pukllaypi atipanakunku",
     "versusTextCard": "Tarjeta",
     "versusTextCardMatch": "Tarjetakuna tupachiq",
@@ -38531,7 +40319,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Gudogna cun mintgina da las quatter colurs da cartas.",
     "achievementDescription_horse_race_played": "Cumenza ina cursa da chavals.",
     "achievementDescription_impostor_role_master": "Gudogna en Impostur cun il medem giugader sco civil, impostur ed agent infiltrà.",
-    "achievementDescription_minigame_explorer": "Gioga tut ils 13 minigieus da la galaria.",
+    "achievementDescription_minigame_explorer": "Gioga tut ils 17 minigieus da la galaria.",
     "achievementDescription_most_likely_legend": "Scuvra tut las dumondas da «Tgi è il pli probabel?».",
     "achievementDescription_never_100": "Scuvra 100 dumondas da «Jau n'hai mai».",
     "achievementDescription_never_300": "Scuvra 300 dumondas da «Jau n'hai mai».",
@@ -38793,6 +40581,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "strenschida dal bratsch",
     "versusTextArmWrestleInfo": "Pusai ils cumbels sin ina maisa stabila e smatgai il maun da l'auter engiu. Chalai immediat en cas da dolurs.",
     "versusTextBetPrompt": "Tgi vegn a gudagnar Dai giu voss tips!",
+    "versusTextConnectFour": "Quatter en ina retscha",
+    "versusTextConnectFourInfo":
+      "Lascha crudar ina petga en ina colonna. Tgi che metta l'emprim quatter petgas en ina retscha orizontala, verticala u diagonala gudogna.",
+    "versusTextSlidingTicTacToe": "Trais petgas moviblas",
+    "versusTextSlidingTicTacToeInfo":
+      "Metti mintgin trais petgas. En las proximas tschintg giadas sposta ina da tias petgas sin in champ liber. Trais en ina retscha gudognan. Sche"
+      " nagin gudogna suenter otg giadas per persuna, èsi pari.",
+    "versusTextSelectPiece": "Tscherna ina petga",
+    "versusTextSelectDestination": "Tscherna in champ liber",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Mintgin survegn trais chartas e gioga trais battidas. L'atout il pli aut gudogna, uschiglio la pli auta charta da la colur sortida. Tgi che g"
+      "udogna cumenza la proxima battida. Il joker batta tut; cun dus jokers gudogna l'emprim.\nDa la pli auta a la pli bassa: 1 › 3 › 12 › 11 › 10 "
+      "› 7 › 6 › 5 › 4 › 2. Tgi che gudogna las pli bleras battidas gudogna il gieu.",
+    "versusTextBriscaTrump": "Atout",
+    "versusTextBriscaShowHand": "Mussa mias chartas",
+    "versusTextBriscaNextTrick": "Proxima battida",
+    "versusTextSecretSum": "Summa secreta",
+    "versusTextSecretSumInfo":
+      "Mintgin tscherna en secret in dumber dad 1 fin 3 e stima la summa dals dus dumbers da 2 fin 6. La stimaziun la pli datiers gudogna. Tar ina d"
+      "istanza eguala èsi pari.",
+    "versusTextSecretNumber": "Dumber secret",
+    "versusTextTotalGuess": "Stima la summa",
+    "versusTextConfirmChoice": "Conferma",
     "versusTextBoardMatch": "---- e ---- concurran in ****",
     "versusTextCard": "carta",
     "versusTextCardMatch": "Medemas chartas",
@@ -39006,7 +40818,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Câștigă cu fiecare dintre cele patru costume.",
     "achievementDescription_horse_race_played": "Începe o cursă de cai.",
     "achievementDescription_impostor_role_master": "În Impostor, câștigă cu același jucător ca civil, impostor și infiltrat.",
-    "achievementDescription_minigame_explorer": "Joacă toate cele 13 minijocuri din galerie.",
+    "achievementDescription_minigame_explorer": "Joacă toate cele 17 minijocuri din galerie.",
     "achievementDescription_most_likely_legend": "Descoperă toate afirmațiile din jocul «Cine este cel mai probabil?».",
     "achievementDescription_never_100": "Descoperă 100 de afirmații din «Eu niciodată».",
     "achievementDescription_never_300": "Descoperă 300 de afirmații din «Eu niciodată».",
@@ -39268,6 +41080,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Puneți coatele pe o masă stabilă, strângeți mâinile și încercați să coborâți mâna celuilalt jucător. Opriți imediat dacă vă doare.",
     "versusTextBetPrompt": "Cine crezi că va câștiga? Puneți pariurile!",
+    "versusTextConnectFour": "Patru în linie",
+    "versusTextConnectFourInfo": "Lasă o piesă să cadă într-o coloană. Patru în linie orizontal, vertical sau diagonal câștigă.",
+    "versusTextSlidingTicTacToe": "X și 0 cu trei piese",
+    "versusTextSlidingTicTacToeInfo":
+      "Puneți câte trei piese, apoi mutați de cel mult cinci ori fiecare. Mută o piesă proprie în orice căsuță liberă. Trei în linie câștigă. După o"
+      "pt ture de jucător este egalitate.",
+    "versusTextSelectPiece": "Alege o piesă",
+    "versusTextSelectDestination": "Alege o căsuță liberă",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Câte trei cărți, trei levate. Câștigă atuul cel mai mare sau cartea cea mai mare din culoarea cerută. Câștigătorul începe levata următoare. J"
+      "okerul bate orice. Dintre doi jokeri câștigă primul.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Câștigă cine ia cele mai multe levate.",
+    "versusTextBriscaTrump": "Atu",
+    "versusTextBriscaShowHand": "Arată-mi cărțile",
+    "versusTextBriscaNextTrick": "Următoarea levată",
+    "versusTextSecretSum": "Suma secretă",
+    "versusTextSecretSumInfo":
+      "Fiecare alege în secret un număr de la 1 la 3 și ghicește suma celor două numere, de la 2 la 6. Câștigă estimarea cea mai apropiată. Diferenț"
+      "a egală înseamnă remiză.",
+    "versusTextSecretNumber": "Număr secret",
+    "versusTextTotalGuess": "Ghicește suma",
+    "versusTextConfirmChoice": "Confirmă",
     "versusTextBoardMatch": "---- și ---- se înfruntă în ****",
     "versusTextCard": "Carte",
     "versusTextCardMatch": "Cărți de potrivire",
@@ -39492,7 +41326,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Начните скачки.",
     "achievementDescription_impostor_role_master":
       "В «Самозванце» победи одним и тем же игроком в ролях мирного жителя, самозванца и тайного агента.",
-    "achievementDescription_minigame_explorer": "Сыграй во все 13 мини-игр из галереи.",
+    "achievementDescription_minigame_explorer": "Сыграй во все 17 мини-игр из галереи.",
     "achievementDescription_most_likely_legend": "Откройте для себя все наиболее вероятные подсказки.",
     "achievementDescription_never_100": "Откройте для себя 100 подсказок «Я никогда не был».",
     "achievementDescription_never_300": "Откройте для себя 300 подсказок «Я никогда не был».",
@@ -39760,6 +41594,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Поставьте локти на устойчивый стол, сцепите руки и попытайтесь опустить руку соперника. При боли немедленно остановитесь.",
     "versusTextBetPrompt": "Как думаете, кто победит? Делайте ставки!",
+    "versusTextConnectFour": "Четыре в ряд",
+    "versusTextConnectFourInfo": "Брось фишку в столбец. Побеждают четыре в ряд по горизонтали, вертикали или диагонали.",
+    "versusTextSlidingTicTacToe": "Крестики-нолики с тремя фишками",
+    "versusTextSlidingTicTacToeInfo":
+      "Поставьте по три фишки, затем сделайте до пяти ходов каждый. Перемести свою фишку на любую свободную клетку. Три в ряд приносят победу. После"
+      " восьми ходов каждого — ничья.",
+    "versusTextSelectPiece": "Выбери фишку",
+    "versusTextSelectDestination": "Выбери пустую клетку",
+    "versusTextBrisca": "Бриска",
+    "versusTextBriscaInfo":
+      "По три карты, три взятки. Побеждает старший козырь, иначе старшая карта масти первого хода. Победитель начинает следующую взятку. Джокер бьёт"
+      " всё. Из двух джокеров побеждает первый.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Побеждает взявший больше взяток.",
+    "versusTextBriscaTrump": "Козырь",
+    "versusTextBriscaShowHand": "Показать мои карты",
+    "versusTextBriscaNextTrick": "Следующая взятка",
+    "versusTextSecretSum": "Тайная сумма",
+    "versusTextSecretSumInfo":
+      "Каждый тайно выбирает число от 1 до 3 и угадывает сумму обоих чисел от 2 до 6. Побеждает ближайшая догадка. При равном отклонении — ничья.",
+    "versusTextSecretNumber": "Тайное число",
+    "versusTextTotalGuess": "Угадай сумму",
+    "versusTextConfirmChoice": "Подтвердить",
     "versusTextBoardMatch": "---- и ---- сразятся в игре ****",
     "versusTextCard": "Карта",
     "versusTextCardMatch": "Совпадение карт",
@@ -39995,7 +41850,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Tangira isiganwa ry'amafarashi.",
     "achievementDescription_impostor_role_master":
       "Muri Impostor, tsinda uri umuturage usanzwe, umwiyitirira undi n'uwinjiye rwihishwa ukoresheje umukinnyi umwe.",
-    "achievementDescription_minigame_explorer": "Kina imikino mito 13 yose iri mu cyegeranyo cy'imikino mito.",
+    "achievementDescription_minigame_explorer": "Kina imikino mito 17 yose iri mu cyegeranyo cy'imikino mito.",
     "achievementDescription_most_likely_legend": "Menya buri kintu gishoboka cyane.",
     "achievementDescription_never_100": "Menya 100 Ntabwo nigeze ngira ikibazo.",
     "achievementDescription_never_300": "Menya 300 Ntabwo nigeze ngira ikibazo.",
@@ -40256,6 +42111,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Shira inkokora yawe kumeza ihamye, fata amaboko hanyuma ugerageze kumanura ukuboko kwundi mukinnyi. Hagarara ako kanya niba bikubabaje.",
     "versusTextBetPrompt": "Utekereza ko ari nde uzatsinda? Shira inshuti zawe!",
+    "versusTextConnectFour": "Utune ku murongo",
+    "versusTextConnectFourInfo": "Shyira akabuye mu nkingi. Ushyize utubuye tune ku murongo ugororotse, uhagaze cyangwa uberamye ni we utsinda.",
+    "versusTextSlidingTicTacToe": "Utubuye dutatu twimuka",
+    "versusTextSlidingTicTacToeInfo":
+      "Buri mukinnyi ashyira utubuye dutatu. Mu nshuro eshanu zikurikira, yimurira akabuye ke mu mwanya uwo ari wo wose utarimo akabuye. Utubuye dut"
+      "atu ku murongo turatsinda. Iyo buri wese amaze gukina inshuro umunani nta watsinze, banganya.",
+    "versusTextSelectPiece": "Hitamo akabuye",
+    "versusTextSelectDestination": "Hitamo umwanya urimo ubusa",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Buri wese ahabwa amakarita atatu, hagakinwa ibyiciro bitatu. Ikarita ya trump iruta izindi ni yo itsinda. Iyo nta trump yakinnye, ikarita iru"
+      "ta izindi mu bwoko bw'iyatangiye ni yo itsinda. Uwatsinze atangira icyiciro gikurikira. Joker irusha amakarita yose imbaraga; iyo bombi bakin"
+      "nye joker, iya mbere ni yo itsinda.\nKuva ku ikomeye kugeza ku yoroheje: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Utsinda ibyiciro byinshi n"
+      "i we utsinda umukino.",
+    "versusTextBriscaTrump": "Ubwoko bwa trump",
+    "versusTextBriscaShowHand": "Erekana amakarita yanjye",
+    "versusTextBriscaNextTrick": "Icyiciro gikurikira",
+    "versusTextSecretSum": "Igiteranyo cy'ibanga",
+    "versusTextSecretSumInfo":
+      "Buri mukinnyi ahitamo mu ibanga umubare kuva kuri 1 kugeza kuri 3, agakeka igiteranyo cya ya mibare yombi, kuva kuri 2 kugeza kuri 6. Uwegere"
+      "ye igisubizo kurusha undi ni we utsinda. Iyo begeranye kimwe, banganya.",
+    "versusTextSecretNumber": "Umubare w'ibanga",
+    "versusTextTotalGuess": "Keka igiteranyo",
+    "versusTextConfirmChoice": "Emeza",
     "versusTextBoardMatch": "---- na ---- barushanwa mu mukino wa ****",
     "versusTextCard": "Ikarita",
     "versusTextCardMatch": "Guhuza amakarita",
@@ -40468,7 +42347,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "هر هڪ چار سوٽ سان کٽيو.",
     "achievementDescription_horse_race_played": "گھوڙي جي ڊوڙ شروع ڪريو.",
     "achievementDescription_impostor_role_master": "Impostor ۾ ساڳئي رانديگر سان عام شهري، ٻهروپيي ۽ ڳجهي طرح داخل ٿيل شخص طور کٽيو.",
-    "achievementDescription_minigame_explorer": "ننڍين راندين جي گيلري مان سڀ 13 ننڍيون رانديون کيڏيو.",
+    "achievementDescription_minigame_explorer": "ننڍين راندين جي گيلري مان سڀ 17 ننڍيون رانديون کيڏيو.",
     "achievementDescription_most_likely_legend": "دريافت ڪريو هر ممڪن طور تي تڪڙو.",
     "achievementDescription_never_100": "دريافت ڪريو 100 ڪڏهن به مون کي ڪڏهن به اشارو نه ڪيو.",
     "achievementDescription_never_300": "دريافت ڪريو 300 ڪڏهن به مون کي ڪڏهن به اشارو نه ڪيو.",
@@ -40728,6 +42607,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "پنهنجي ڪلهن کي هڪ مستحڪم ميز تي رکو، هٿن کي پڪڙيو ۽ ٻئي رانديگر جي هٿ کي هيٺ ڪرڻ جي ڪوشش ڪريو. فوري طور تي روڪيو جيڪڏهن اهو درد ٿئي ٿو.",
     "versusTextBetPrompt": "توهان سوچيو ڪير کٽندو؟ پنهنجو شرط رکو!",
+    "versusTextConnectFour": "قطار ۾ چار",
+    "versusTextConnectFourInfo": "هڪ ڪالم ۾ مهرُو وجهو. جيڪو آڏي، سڌي يا ترڇي قطار ۾ چار مهرا ملائي، سو کٽي ٿو.",
+    "versusTextSlidingTicTacToe": "هلندڙ ٽي مهرا",
+    "versusTextSlidingTicTacToeInfo":
+      "ٻئي ڄڻا ٽي ٽي مهرا رکو. پوءِ ايندڙ پنجن وارين ۾ پنهنجو هڪ مهرُو ڪنهن به خالي خاني ۾ کڻو. قطار ۾ ٽي مهرا کٽين ٿا. اٺ اٺ واريون پوريون ٿيڻ تي ڪ"
+      "و نه کٽي ته راند برابر آهي.",
+    "versusTextSelectPiece": "هڪ مهرُو چونڊيو",
+    "versusTextSelectDestination": "خالي خانو چونڊيو",
+    "versusTextBrisca": "برسڪا",
+    "versusTextBriscaInfo":
+      "هر هڪ کي ٽي تاش جا پتا، ڪل ٽي بازيون. سڀ کان وڏو ترپ کٽي ٿو. ترپ نه هجي ته پهرين وڌل رنگ جو وڏو پتو کٽي ٿو. کٽيندڙ ايندڙ بازي شروع ڪري ٿو. جو"
+      "ڪر سڀني پتن کي هارائي ٿو؛ ٻئي جوڪر وجهن ته پهريون کٽي ٿو.\nوڏي کان ننڍي تائين: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. وڌيڪ بازيون کٽيندڙ ر"
+      "اند کٽي ٿو.",
+    "versusTextBriscaTrump": "ترپ",
+    "versusTextBriscaShowHand": "منهنجا پتا ڏيکاريو",
+    "versusTextBriscaNextTrick": "ايندڙ بازي",
+    "versusTextSecretSum": "ڳجهو جوڙ",
+    "versusTextSecretSumInfo":
+      "هر رانديگر 1 کان 3 تائين هڪ انگ ڳجهو چونڊي ۽ ٻنهي انگن جي جوڙ جو 2 کان 6 تائين اندازو لڳائي. سڀ کان ويجهو اندازو کٽي ٿو. فرق ساڳيو هجي ته ران"
+      "د برابر آهي.",
+    "versusTextSecretNumber": "ڳجهو انگ",
+    "versusTextTotalGuess": "جوڙ جو اندازو لڳايو",
+    "versusTextConfirmChoice": "پڪ ڪريو",
     "versusTextBoardMatch": "---- ۽ ---- هڪ ٻئي سان **** ۾ مقابلو ڪندا",
     "versusTextCard": "ڪارڊ",
     "versusTextCardMatch": "ملندڙ ڪارڊ",
@@ -40937,7 +42839,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "တႄႇပၢင်ၶႄႉၶဵင်ႇမႃႉ။",
     "achievementDescription_impostor_role_master":
       "ၼႂ်းၽူႈယွၵ်ႇလႅၼ် ၸႂ်ႉၽူႈလဵၼ်ႈၵေႃႉလဵဝ် ဢွင်ႇပေႉပဵၼ်ၽူႈလဵၼ်ႈယူဝ်းယူဝ်း၊ ၽူႈယွၵ်ႇလႅၼ် လႄႈၽူႈလဵၼ်ႈလပ်ႉလွင်း။",
-    "achievementDescription_minigame_explorer": "လဵၼ်ႈဂိမ်းလဵၵ်ႉတင်း 13 ဢၼ် ၼႂ်းတီႈႁူမ်ႈဂိမ်းလဵၵ်ႉ။",
+    "achievementDescription_minigame_explorer": "လဵၼ်ႈဂိမ်းလဵၵ်ႉတင်း 17 ဢၼ် ၼႂ်းတီႈႁူမ်ႈဂိမ်းလဵၵ်ႉ။",
     "achievementDescription_most_likely_legend": "ၶူၼ်ႉႁႃ ၶေႃႈသင်ႇ ၽႂ်တေမီးတိုဝ်ႉတၢင်းလိူဝ်သေပိူၼ်ႈ...? ၵူႈဢၼ်။",
     "achievementDescription_never_100": "ၶူၼ်ႉႁႃ 100 ဢမ်ႇတွၼ်ႉမီး ၵဝ်ယၢမ်ႈ ၶေႃႈသင်ႇ။",
     "achievementDescription_never_300": "ၶူၼ်ႉႁႃ 300 ဢမ်ႇတွၼ်ႉမီး ၵဝ်ယၢမ်ႈ ၶေႃႈသင်ႇ။",
@@ -41200,6 +43102,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ဢဝ်ၶွၼ်ႉၸဝ်ႈၵဝ်ႇ တမ်းဝႆႉၼိူဝ်ၽိူၼ်ဢၼ်ၼိမ်သဝ်းသေ ၵမ်ႉမိုဝ်းၵၼ်သေ ၶတ်းၸႂ်ႁႂ်ႈမိုဝ်းၽူႈလဵၼ်ႈထႅင်ႈၵေႃႉၼိုင်ႈ လူင်း။ ပေႃးၸဵပ်းၼႆ ၵိုတ်းပႅတ်ႈၵမ်းလဵ"
       "ဝ်။",
     "versusTextBetPrompt": "ထၢင်ႇဝႃႈၽႂ်တေပေႉ၊ ဝၢင်းငိုၼ်းသူ!",
+    "versusTextConnectFour": "သီႇဢၼ်သိုပ်ႇၵၼ်",
+    "versusTextConnectFourInfo":
+      "ပွႆႇတူဝ်လဵၼ်ႈၼိုင်ႈဢၼ် လူင်းၼႂ်းထႅဝ်တင်ႈ။ ၽႂ်ႁဵတ်းလႆႈသီႇဢၼ်သိုပ်ႇၵၼ် ၼႂ်းသၢႆၼွၼ်း သၢႆတင်ႈ ဢမ်ႇၼၼ် သၢႆပဵင်း ဢွၼ်တၢင်း ၵေႃႉၼၼ်ႉဢွင်ႇပေႉ။",
+    "versusTextSlidingTicTacToe": "သၢမ်ဢၼ်ဢၼ်ၶၢႆႉလႆႈ",
+    "versusTextSlidingTicTacToeInfo":
+      "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ ဝၢင်းတူဝ်လဵၼ်ႈသၢမ်ဢၼ်။ ဝၢႆးၼၼ်ႉ ၶၢႆႉတူဝ်လဵၼ်ႈၸဝ်ႈၵဝ်ႇၼိုင်ႈဢၼ် ၵႂႃႇတီႈဝၢင်ႇၼႂ်းပိၼ်ႇႁႃႈပွၵ်ႈ။ သၢမ်ဢၼ်သိုပ်ႇၵၼ်ဢွင်ႇပေႉ။ ၵူႈၵေ"
+      "ႃႉလဵၼ်ႈပႅတ်ႇပွၵ်ႈယဝ်ႉ ဢမ်ႇမီးၽူႈပေႉၼႆ သမိူဝ်ၵၼ်။",
+    "versusTextSelectPiece": "လိူၵ်ႈတူဝ်လဵၼ်ႈ",
+    "versusTextSelectDestination": "လိူၵ်ႈတီႈဝၢင်ႇ",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "ၽူႈလဵၼ်ႈၵူႈၵေႃႉလႆႈၶႅပ်းဝႂ်သၢမ်ဝႂ်၊ လဵၼ်ႈသၢမ်ပွၵ်ႈ။ ၶႅပ်း trump သုင်သုတ်းဢွင်ႇပေႉ။ ပေႃးဢမ်ႇမီး trump ၸိုင် ၶႅပ်းသုင်သုတ်း ၼႂ်းမဵဝ်းၶႅပ်းဢၼ်ပွႆ"
+      "ႇဢွၼ်တၢင်း ဢွင်ႇပေႉ။ ၽူႈပေႉတႄႇပွၵ်ႈမႂ်ႇ။ Joker ပေႉၵူႈၶႅပ်း။ ပေႃးပွႆႇ Joker သွင်ဝႂ် ၶႅပ်းဢၼ်ပွႆႇဢွၼ်တၢင်းဢွင်ႇပေႉ။\nတႄႇသုင်ထိုင်တႅမ်ႇ: 1 › 3 ›"
+      " 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2။ ၽူႈပေႉၼမ်ပွၵ်ႈသုတ်း ဢွင်ႇပေႉပၢင်လဵၼ်ႈ။",
+    "versusTextBriscaTrump": "မဵဝ်း trump",
+    "versusTextBriscaShowHand": "ၼႄၶႅပ်းဝႂ်ၶႃႈ",
+    "versusTextBriscaNextTrick": "ပွၵ်ႈမႂ်ႇ",
+    "versusTextSecretSum": "မၢႆႁူမ်ႈလပ်ႉ",
+    "versusTextSecretSumInfo":
+      "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ လိူၵ်ႈမၢႆ 1 ထိုင် 3 လူၺ်ႈလပ်ႉ၊ ယဝ်ႉလၢမ်းၶၢတ်ႈမၢႆႁူမ်ႈသွင်မၢႆ 2 ထိုင် 6။ ၽူႈလၢမ်းၶၢတ်ႈၸမ်သုတ်း ဢွင်ႇပေႉ။ ပေႃးၸမ်မိူၼ်ၵၼ် သမိူဝ"
+      "်ၵၼ်။",
+    "versusTextSecretNumber": "မၢႆလပ်ႉ",
+    "versusTextTotalGuess": "လၢမ်းၶၢတ်ႈမၢႆႁူမ်ႈ",
+    "versusTextConfirmChoice": "ယိုၼ်ယၼ်",
     "versusTextBoardMatch": "---- လႄႈ ---- တေၶေႉၶဵင်ႇၵၼ်ၼႂ်း ****",
     "versusTextCard": "ၶႅပ်းဝႂ်",
     "versusTextCardMatch": "ၶႅပ်းဢၼ်ထုၵ်ႇၵၼ်",
@@ -41416,7 +43342,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "අශ්ව තරඟයක් ආරම්භ කරන්න.",
     "achievementDescription_impostor_role_master":
       "ඉම්පෝස්ටර්හි එකම ක්‍රීඩකයා ලෙස සිවිල් වැසියා, වංචාකරු සහ රහස් නියෝජිතයා යන භූමිකා තුනෙන්ම ජයගන්න.",
-    "achievementDescription_minigame_explorer": "ගැලරියෙන් කුඩා ක්‍රීඩා 13ම ක්‍රීඩා කරන්න.",
+    "achievementDescription_minigame_explorer": "ගැලරියෙන් කුඩා ක්‍රීඩා 17ම ක්‍රීඩා කරන්න.",
     "achievementDescription_most_likely_legend": "බොහෝ දුරට ඉඩ ඇති සෑම විමසුමක්ම සොයා ගන්න.",
     "achievementDescription_never_100": "«මම කවදාවත්...» ක්‍රීඩාවේ ප්‍රකාශ 100ක් සොයා ගන්න.",
     "achievementDescription_never_300": "«මම කවදාවත්» ක්‍රීඩාවේ ප්‍රකාශ 300ක් සොයා ගන්න.",
@@ -41679,6 +43605,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ඔබේ වැලමිට ස්ථාවර මේසයක් මත තබා, අත් අල්ලාගෙන අනෙක් ක්‍රීඩකයාගේ අත පහත් කිරීමට උත්සාහ කරන්න. එය රිදෙනවා නම් වහාම නවත්වන්න.",
     "versusTextBetPrompt": "ඔබ හිතන්නේ කවුරු දිනයිද? ඔබේ ඔට්ටු අල්ලන්න!",
+    "versusTextConnectFour": "පෙළට හතරක්",
+    "versusTextConnectFourInfo": "තීරුවකට ඉත්තෙක් දමන්න. තිරස්, සිරස් හෝ විකර්ණ පෙළකට ඉත්තන් හතරක් තබන කෙනා දිනයි.",
+    "versusTextSlidingTicTacToe": "ඉත්තන් මාරු කරන තුනේ ක්‍රීඩාව",
+    "versusTextSlidingTicTacToeInfo":
+      "දෙදෙනාම ඉත්තන් තුන බැගින් තබන්න. ඊළඟ වාර පහේදී තම ඉත්තෙක් හිස් කොටුවකට මාරු කරන්න. පෙළකට තුනක් තැබූ කෙනා දිනයි. එක් අයෙකුට වාර අට බැගින් ගියත"
+      "් දිනන්නෙකු නැත්නම් සමයි.",
+    "versusTextSelectPiece": "ඉත්තෙක් තෝරන්න",
+    "versusTextSelectDestination": "හිස් කොටුවක් තෝරන්න",
+    "versusTextBrisca": "බ්‍රිස්කා",
+    "versusTextBriscaInfo":
+      "එක් අයෙකුට කාඩ් තුනක්, වට තුනක්. ඉහළම තුරුම්පුව දිනයි. තුරුම්පු නැත්නම් මුලින් දැමූ වර්ගයේ ඉහළම කාඩ්පත දිනයි. වටය දිනූ කෙනා ඊළඟ වටය අරඹයි. ජෝ"
+      "කර් සියල්ල පරදවයි; දෙදෙනාම දැම්මොත් මුලින් දැමූ ජෝකර් දිනයි.\nඉහළ සිට පහළට: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. වැඩි වට ගණනක් දිනූ කෙනා"
+      " ජය ගනී.",
+    "versusTextBriscaTrump": "තුරුම්පුව",
+    "versusTextBriscaShowHand": "මගේ කාඩ් පෙන්වන්න",
+    "versusTextBriscaNextTrick": "ඊළඟ වටය",
+    "versusTextSecretSum": "රහස් එකතුව",
+    "versusTextSecretSumInfo":
+      "එක් අයෙකු බැගින් 1–3 අතර අංකයක් රහසින් තෝරන්න. අංක දෙකේ එකතුව 2–6 අතර අනුමාන කරන්න. ළඟම අනුමානය දිනයි. දෙකම එක සේ ළඟ නම් සමයි.",
+    "versusTextSecretNumber": "රහස් අංකය",
+    "versusTextTotalGuess": "එකතුව අනුමාන කරන්න",
+    "versusTextConfirmChoice": "තහවුරු කරන්න",
     "versusTextBoardMatch": "---- සහ ---- **** ක්‍රීඩාවේදී එකිනෙකාට එරෙහිව තරග කරති",
     "versusTextCard": "කාඩ්පත",
     "versusTextCardMatch": "ගැලපෙන කාඩ්පත්",
@@ -41893,7 +43841,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Vyhrajte s každou zo štyroch farieb.",
     "achievementDescription_horse_race_played": "Začnite konské preteky.",
     "achievementDescription_impostor_role_master": "V hre Podvodník vyhraj s tým istým hráčom ako civilista, podvodník aj infiltrátor.",
-    "achievementDescription_minigame_explorer": "Zahraj si všetkých 13 minihier z galérie.",
+    "achievementDescription_minigame_explorer": "Zahraj si všetkých 17 minihier z galérie.",
     "achievementDescription_most_likely_legend": "Objavte každú výzvu s najväčšou pravdepodobnosťou.",
     "achievementDescription_never_100": "Objavte 100 výziev, ktoré som ešte nikdy nemal.",
     "achievementDescription_never_300": "Objavte 300 výziev Nikdy som nikdy.",
@@ -42153,6 +44101,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Pretláčanie rukou",
     "versusTextArmWrestleInfo": "Položte lakte na stabilný stôl, spojte ruky a pokúste sa znížiť ruku druhého hráča. Okamžite zastavte, ak to bolí.",
     "versusTextBetPrompt": "Kto podľa vás vyhrá? Umiestnite svoje stávky!",
+    "versusTextConnectFour": "Štyri v rade",
+    "versusTextConnectFourInfo": "Vhoď žetón do stĺpca. Vyhrávajú štyri v rade vodorovne, zvislo alebo šikmo.",
+    "versusTextSlidingTicTacToe": "Piškvorky s tromi žetónmi",
+    "versusTextSlidingTicTacToeInfo":
+      "Položte po troch žetónoch, potom má každý najviac päť presunov. Presuň svoj žetón na ľubovoľné voľné pole. Tri v rade vyhrávajú. Po ôsmich ťa"
+      "hoch každého je remíza.",
+    "versusTextSelectPiece": "Vyber žetón",
+    "versusTextSelectDestination": "Vyber voľné pole",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Každý má tri karty, hrajú sa tri zdvihy. Vyhráva najvyšší tromf, inak najvyššia karta vynesenej farby. Víťaz vynáša ďalší zdvih. Žolík prebíj"
+      "a všetko. Z dvoch žolíkov vyhráva prvý.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Vyhráva najviac zdvihov.",
+    "versusTextBriscaTrump": "Tromf",
+    "versusTextBriscaShowHand": "Ukázať moje karty",
+    "versusTextBriscaNextTrick": "Ďalší zdvih",
+    "versusTextSecretSum": "Tajný súčet",
+    "versusTextSecretSumInfo":
+      "Každý tajne vyberie číslo od 1 do 3 a odhadne súčet oboch čísel od 2 do 6. Vyhráva najbližší odhad. Rovnaká odchýlka znamená remízu.",
+    "versusTextSecretNumber": "Tajné číslo",
+    "versusTextTotalGuess": "Odhadni súčet",
+    "versusTextConfirmChoice": "Potvrdiť",
     "versusTextBoardMatch": "---- a ---- sa stretnú v hre ****",
     "versusTextCard": "kard",
     "versusTextCardMatch": "Zodpovedajúce karty",
@@ -42375,7 +44344,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Zmagajte z vsako od štirih barv.",
     "achievementDescription_horse_race_played": "Začni konjsko dirko.",
     "achievementDescription_impostor_role_master": "V igri Slepar z istim igralcem zmagaj kot civilist, slepar in tajni agent.",
-    "achievementDescription_minigame_explorer": "Odigraj vseh 13 miniiger iz galerije.",
+    "achievementDescription_minigame_explorer": "Odigraj vseh 17 miniiger iz galerije.",
     "achievementDescription_most_likely_legend": "Odkrijte vsak najverjetnejši poziv.",
     "achievementDescription_never_100": "Odkrijte 100 pozivov Nikoli še nisem.",
     "achievementDescription_never_300": "Odkrijte 300 pozivov Nikoli še nisem.",
@@ -42641,6 +44610,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Komolce položite na stabilno mizo, sklenite dlani in poskusite spustiti roko drugega igralca. Takoj prenehajte, če boli.",
     "versusTextBetPrompt": "Kdo misliš, da bo zmagal? Stavite!",
+    "versusTextConnectFour": "Štiri v vrsto",
+    "versusTextConnectFourInfo": "Spusti žeton v stolpec. Zmaga tisti, ki prvi sestavi štiri v vrsto vodoravno, navpično ali poševno.",
+    "versusTextSlidingTicTacToe": "Premični križci in krožci",
+    "versusTextSlidingTicTacToeInfo":
+      "Vsak postavi tri žetone. V naslednjih največ petih potezah po en svoj žeton premakne na poljubno prazno polje. Tri v vrsto prinesejo zmago. Č"
+      "e po osmih potezah na igralca ni zmagovalca, je izid neodločen.",
+    "versusTextSelectPiece": "Izberi žeton",
+    "versusTextSelectDestination": "Izberi prazno polje",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Vsak dobi tri karte za tri vzetke. Vzetek pobere najvišji adut, sicer najvišja karta uvodne barve. Zmagovalec začne naslednji vzetek. Joker p"
+      "remaga vse karte; če sta odigrana dva, zmaga prvi.\nOd najvišje do najnižje: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Zmaga igralec z več vz"
+      "etki.",
+    "versusTextBriscaTrump": "Adut",
+    "versusTextBriscaShowHand": "Pokaži moje karte",
+    "versusTextBriscaNextTrick": "Naslednji vzetek",
+    "versusTextSecretSum": "Skrivna vsota",
+    "versusTextSecretSumInfo":
+      "Vsak na skrivaj izbere število od 1 do 3 in ugiba vsoto obeh števil od 2 do 6. Zmaga najbližji približek. Ob enaki razliki je izid neodločen.",
+    "versusTextSecretNumber": "Skrivno število",
+    "versusTextTotalGuess": "Ugani vsoto",
+    "versusTextConfirmChoice": "Potrdi",
     "versusTextBoardMatch": "---- in ---- se pomerita v igri ****",
     "versusTextCard": "kartica",
     "versusTextCardMatch": "Ujemanje kart",
@@ -42875,7 +44866,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Bilow tartanka faraska.",
     "achievementDescription_impostor_role_master":
       "Impostor gudaheeda, ku guulayso adigoo ah muwaadin caadi ah, is-yeelyeele iyo qof si qarsoodi ah u dhexgalay, isla ciyaaryahanka.",
-    "achievementDescription_minigame_explorer": "Ciyaar dhammaan 13-ka ciyaarood ee yaryar ee ku jira galalka ciyaaraha yaryar.",
+    "achievementDescription_minigame_explorer": "Ciyaar dhammaan 17-ka ciyaarood ee yaryar ee ku jira galalka ciyaaraha yaryar.",
     "achievementDescription_most_likely_legend": "Soo ogow degdeg kasta oo ay suurtogal tahay.",
     "achievementDescription_never_100": "Soo ogow 100 waligay ma aanan helin wax dareen ah.",
     "achievementDescription_never_300": "Soo ogow 300 waligay ma dhicin wax dareen ah.",
@@ -43140,6 +45131,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Suxuladaada saar miis degan, gacmaha isku qabso oo isku day inaad hoos u dhigto gacanta ciyaaryahanka kale. Isla markiiba jooji haddii ay ku "
       "xanuunayso.",
     "versusTextBetPrompt": "Yaad u malaynaysaa inuu guulaysan doono? Dhig sharadkaaga!",
+    "versusTextConnectFour": "Afar isku xiga",
+    "versusTextConnectFourInfo": "Xabbad ku rid tiir. Qofkii afar xabbadood isku xigsiiyo si siman, toosan ama dadab ah ayaa guuleysta.",
+    "versusTextSlidingTicTacToe": "Saddex xabbadood oo dhaqaaqa",
+    "versusTextSlidingTicTacToeInfo":
+      "Midkiinba ha dhigo saddex xabbadood. Shanta jeer ee xigta, xabbad kuu gaar ah u rar sanduuq kasta oo bannaan. Saddex isku xiga ayaa guuleysta"
+      ". Haddii midkiinba siddeed jeer ciyaaro oo cidina guulaysan weydo, waa barbaro.",
+    "versusTextSelectPiece": "Dooro xabbad",
+    "versusTextSelectDestination": "Dooro sanduuq bannaan",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Qofkiiba saddex kaar, saddex wareeg. Kaararka trump-ka kan ugu sarreeya ayaa guuleysta. Haddii trump la waayo, kan ugu sarreeya nooca kaarka "
+      "lagu bilaabay ayaa guuleysta. Guuleystaha ayaa bilaaba wareegga xiga. Joker-ku kaar kasta wuu ka awood badan yahay; haddii laba la ciyaaro, k"
+      "ii hore ayaa guuleysta.\nKala sarreynta: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Qofka wareegyada ugu badan badiya ayaa ciyaarta guuleysta.",
+    "versusTextBriscaTrump": "Nooca trump-ka",
+    "versusTextBriscaShowHand": "Tus kaararkayga",
+    "versusTextBriscaNextTrick": "Wareegga xiga",
+    "versusTextSecretSum": "Wadar qarsoon",
+    "versusTextSecretSumInfo":
+      "Qof kastaa si qarsoodi ah ha u doorto tiro 1 ilaa 3, ka dibna ha qiyaaso wadarta labada tiro, 2 ilaa 6. Qiyaasta ugu dhow ayaa guulaysata. Ha"
+      "ddii labada qiyaas isku si ugu dhow yihiin, waa barbaro.",
+    "versusTextSecretNumber": "Tiro qarsoon",
+    "versusTextTotalGuess": "Qiyaas wadarta",
+    "versusTextConfirmChoice": "Xaqiiji",
     "versusTextBoardMatch": "---- iyo ---- waxay ku tartamayaan ****",
     "versusTextCard": "Kaadhka",
     "versusTextCardMatch": "Kaararka ku habboon",
@@ -43365,7 +45379,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Fito me secilën nga katër kostumet.",
     "achievementDescription_horse_race_played": "Filloni një garë kuajsh.",
     "achievementDescription_impostor_role_master": "Në Impostor fito me të njëjtin lojtar si civil, mashtrues dhe i infiltruar.",
-    "achievementDescription_minigame_explorer": "Luaj të 13 minilojërat nga galeria.",
+    "achievementDescription_minigame_explorer": "Luaj të 17 minilojërat nga galeria.",
     "achievementDescription_most_likely_legend": "Zbuloni çdo kërkesë më të mundshme.",
     "achievementDescription_never_100": "Zbuloni 100 kërkesat e \"Unë kurrë nuk kam\".",
     "achievementDescription_never_300": "Zbuloni 300 kërkesat \"Unë kurrë nuk kam\".",
@@ -43626,6 +45640,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Vendosni bërrylat në një tavolinë të qëndrueshme, shtrëngoni duart dhe përpiquni të ulni dorën e lojtarit tjetër. Ndalo menjëherë nëse dhemb.",
     "versusTextBetPrompt": "Kush mendoni se do të fitojë? Vendosni bastet tuaja!",
+    "versusTextConnectFour": "Katër në rresht",
+    "versusTextConnectFourInfo": "Hidh një gur në një kolonë. Fiton ai që rreshton katër gurë horizontalisht, vertikalisht ose diagonalisht.",
+    "versusTextSlidingTicTacToe": "Treshe me lëvizje",
+    "versusTextSlidingTicTacToeInfo":
+      "Vendosni nga tre gurë. Në pesë radhët e tjera, lëvizni nga një gur tuajin në një kuti të lirë. Tre në rresht fitojnë. Pas tetë radhësh secili"
+      ", loja del barazim nëse nuk ka fitues.",
+    "versusTextSelectPiece": "Zgjidh një gur",
+    "versusTextSelectDestination": "Zgjidh një kuti të lirë",
+    "versusTextBrisca": "Briska",
+    "versusTextBriscaInfo":
+      "Nga tri letra për lojtar, tri duar. Fiton atuja më e lartë ose letra më e lartë e llojit të hedhur të parën. Fituesi hap dorën tjetër. Xholi "
+      "mund çdo letër; po dolën dy, fiton i pari.\nNga më e forta te më e dobëta: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Kush merr më shumë duar "
+      "fiton.",
+    "versusTextBriscaTrump": "Atu",
+    "versusTextBriscaShowHand": "Shfaq letrat e mia",
+    "versusTextBriscaNextTrick": "Dora tjetër",
+    "versusTextSecretSum": "Shuma e fshehtë",
+    "versusTextSecretSumInfo":
+      "Secili zgjedh fshehurazi një numër nga 1 deri në 3 dhe parashikon shumën e të dy numrave, nga 2 deri në 6. Fiton ai që i afrohet më shumë. Në"
+      "se largësia është e njëjtë, del barazim.",
+    "versusTextSecretNumber": "Numri i fshehtë",
+    "versusTextTotalGuess": "Gjej shumën",
+    "versusTextConfirmChoice": "Konfirmo",
     "versusTextBoardMatch": "---- dhe ---- përballen në ****",
     "versusTextCard": "Kartelë",
     "versusTextCardMatch": "Kartat që përputhen",
@@ -43841,7 +45878,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Победите са сваком од четири боје.",
     "achievementDescription_horse_race_played": "Започните коњску трку.",
     "achievementDescription_impostor_role_master": "У игри Уљез победи истим играчем као цивил, уљез и тајни агент.",
-    "achievementDescription_minigame_explorer": "Одиграј свих 13 мини-игара из галерије.",
+    "achievementDescription_minigame_explorer": "Одиграј свих 17 мини-игара из галерије.",
     "achievementDescription_most_likely_legend": "Откријте сваки највероватније упит.",
     "achievementDescription_never_100": "Дисцовер 100 Никада нисам икада затражио.",
     "achievementDescription_never_300": "Дисцовер 300 Никада нисам икада затражио.",
@@ -44102,6 +46139,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Поставите лактове на стабилан сто, спојите руке и покушајте да спустите руку другог играча. Престаните одмах ако боли.",
     "versusTextBetPrompt": "Шта мислите ко ће победити? Ставите своје опкладе!",
+    "versusTextConnectFour": "Четири у низу",
+    "versusTextConnectFourInfo": "Спусти жетон у колону. Побеђује онај ко први споји четири жетона водоравно, усправно или дијагонално.",
+    "versusTextSlidingTicTacToe": "Покретни икс-окс",
+    "versusTextSlidingTicTacToeInfo":
+      "Свако поставља по три жетона. У наредних највише пет потеза премести по један свој жетон на било које празно поље. Три у низу доносе победу. "
+      "Ако после осам потеза по играчу нема победника, нерешено је.",
+    "versusTextSelectPiece": "Изабери жетон",
+    "versusTextSelectDestination": "Изабери празно поље",
+    "versusTextBrisca": "Бриска",
+    "versusTextBriscaInfo":
+      "Свако добија три карте за три штиха. Најјачи адут узима штих, а без адута најјача карта боје прве карте. Победник почиње следећи штих. Џокер "
+      "побеђује све; ако падну два, побеђује први.\nОд најјаче до најслабије: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Побеђује онај са више штихов"
+      "а.",
+    "versusTextBriscaTrump": "Адут",
+    "versusTextBriscaShowHand": "Покажи моје карте",
+    "versusTextBriscaNextTrick": "Следећи штих",
+    "versusTextSecretSum": "Тајни збир",
+    "versusTextSecretSumInfo":
+      "Свако тајно бира број од 1 до 3 и погађа збир оба броја од 2 до 6. Побеђује најближи одговор. Ако су једнако удаљени, нерешено је.",
+    "versusTextSecretNumber": "Тајни број",
+    "versusTextTotalGuess": "Погоди збир",
+    "versusTextConfirmChoice": "Потврди",
     "versusTextBoardMatch": "---- и ---- се надмећу у игри ****",
     "versusTextCard": "Цард",
     "versusTextCardMatch": "Матцхинг цардс",
@@ -44575,6 +46634,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Postavite laktove na stabilan sto, spojite ruke i pokušajte da spustite ruku drugog igrača. Prestanite odmah ako boli.",
     "versusTextBetPrompt": "Šta mislite ko će pobediti? Stavite svoje opklade!",
+    "versusTextConnectFour": "Četiri u nizu",
+    "versusTextConnectFourInfo": "Spusti žeton u kolonu. Pobeđuje onaj ko prvi spoji četiri žetona vodoravno, uspravno ili dijagonalno.",
+    "versusTextSlidingTicTacToe": "Pokretni iks-oks",
+    "versusTextSlidingTicTacToeInfo":
+      "Svako postavlja po tri žetona. U narednih najviše pet poteza premesti po jedan svoj žeton na bilo koje prazno polje. Tri u nizu donose pobedu"
+      ". Ako posle osam poteza po igraču nema pobednika, nerešeno je.",
+    "versusTextSelectPiece": "Izaberi žeton",
+    "versusTextSelectDestination": "Izaberi prazno polje",
+    "versusTextBrisca": "Briska",
+    "versusTextBriscaInfo":
+      "Svako dobija tri karte za tri štiha. Najjači adut uzima štih, a bez aduta najjača karta boje prve karte. Pobednik počinje sledeći štih. Džoke"
+      "r pobeđuje sve; ako padnu dva, pobeđuje prvi.\nOd najjače do najslabije: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Pobeđuje onaj sa više štih"
+      "ova.",
+    "versusTextBriscaTrump": "Adut",
+    "versusTextBriscaShowHand": "Pokaži moje karte",
+    "versusTextBriscaNextTrick": "Sledeći štih",
+    "versusTextSecretSum": "Tajni zbir",
+    "versusTextSecretSumInfo":
+      "Svako tajno bira broj od 1 do 3 i pogađa zbir oba broja od 2 do 6. Pobeđuje najbliži odgovor. Ako su jednako udaljeni, nerešeno je.",
+    "versusTextSecretNumber": "Tajni broj",
+    "versusTextTotalGuess": "Pogodi zbir",
+    "versusTextConfirmChoice": "Potvrdi",
     "versusTextBoardMatch": "---- i ---- se nadmeću u igri ****",
     "versusTextCard": "Karta",
     "versusTextCardMatch": "Uparivanje karata",
@@ -44796,7 +46877,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Vinn med var och en av de fyra färgerna.",
     "achievementDescription_horse_race_played": "Starta en hästkapplöpning.",
     "achievementDescription_impostor_role_master": "Vinn i Impostor med samma spelare som civil, bedragare och infiltratör.",
-    "achievementDescription_minigame_explorer": "Spela alla 13 minispelen från galleriet.",
+    "achievementDescription_minigame_explorer": "Spela alla 17 minispelen från galleriet.",
     "achievementDescription_most_likely_legend": "Upptäck alla mest troliga meddelanden.",
     "achievementDescription_never_100": "Upptäck 100 påståenden i Jag har aldrig.",
     "achievementDescription_never_300": "Upptäck 300 påståenden i Jag har aldrig.",
@@ -45056,6 +47137,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Sätt armbågarna på ett stadigt bord, greppa varandras händer och försök trycka ned motståndarens hand. Sluta direkt om det gör ont.",
     "versusTextBetPrompt": "Vem tror ni vinner? Lägg era vad!",
+    "versusTextConnectFour": "Fyra i rad",
+    "versusTextConnectFourInfo": "Släpp en bricka i en kolumn. Fyra i rad vågrätt, lodrätt eller diagonalt vinner.",
+    "versusTextSlidingTicTacToe": "Tre i rad med tre brickor",
+    "versusTextSlidingTicTacToeInfo":
+      "Placera tre brickor var. Flytta sedan en egen bricka till valfri tom ruta upp till fem gånger var. Tre i rad vinner. Efter åtta drag var blir"
+      " det oavgjort.",
+    "versusTextSelectPiece": "Välj en bricka",
+    "versusTextSelectDestination": "Välj en tom ruta",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Tre kort var, tre stick. Högsta trumf vinner, annars högsta kort i utspelsfärgen. Vinnaren spelar ut nästa stick. Jokern slår allt. Spelas tv"
+      "å vinner den första.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Flest stick vinner.",
+    "versusTextBriscaTrump": "Trumf",
+    "versusTextBriscaShowHand": "Visa mina kort",
+    "versusTextBriscaNextTrick": "Nästa stick",
+    "versusTextSecretSum": "Hemlig summa",
+    "versusTextSecretSumInfo":
+      "Välj varsitt hemligt tal från 1 till 3 och gissa summan av båda talen, från 2 till 6. Närmaste gissning vinner. Lika nära ger oavgjort.",
+    "versusTextSecretNumber": "Hemligt tal",
+    "versusTextTotalGuess": "Gissa summan",
+    "versusTextConfirmChoice": "Bekräfta",
     "versusTextBoardMatch": "---- och ---- möts i ****",
     "versusTextCard": "Kort",
     "versusTextCardMatch": "Kortmatchning",
@@ -45265,7 +47367,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Shinda kwa kila moja ya suti nne.",
     "achievementDescription_horse_race_played": "Anza mbio za farasi.",
     "achievementDescription_impostor_role_master": "Katika Impostor, shinda kwa kutumia mchezaji yuleyule kama raia, tapeli na jasusi.",
-    "achievementDescription_minigame_explorer": "Cheza michezo yote 13 midogo kutoka kwenye matunzio.",
+    "achievementDescription_minigame_explorer": "Cheza michezo yote 17 midogo kutoka kwenye matunzio.",
     "achievementDescription_most_likely_legend": "Gundua kila swali linalowezekana zaidi.",
     "achievementDescription_never_100": "Gundua Vidokezo 100 Sijawahi Kuwahi.",
     "achievementDescription_never_300": "Gundua 300 Sijawahi Kuwahi Vishawishi.",
@@ -45526,6 +47628,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Weka viwiko vyako kwenye meza thabiti, funga mikono na ujaribu kupunguza mkono wa mchezaji mwingine. Acha mara moja ikiwa huumiza.",
     "versusTextBetPrompt": "Unadhani nani atashinda? Weka dau zako!",
+    "versusTextConnectFour": "Nne mfululizo",
+    "versusTextConnectFourInfo": "Dondosha kijiwe kwenye safu wima. Anayeweka vijiwe vinne mfululizo kwa mlalo, wima au mshazari hushinda.",
+    "versusTextSlidingTicTacToe": "Vitatu vinavyosogea",
+    "versusTextSlidingTicTacToeInfo":
+      "Kila mchezaji aweke vijiwe vitatu. Katika zamu tano zinazofuata, sogeza kijiwe chako kimoja hadi kisanduku chochote kilicho wazi. Vitatu mful"
+      "ulizo vinashinda. Baada ya zamu nane kila mmoja, mchezo ni sare kama hakuna mshindi.",
+    "versusTextSelectPiece": "Chagua kijiwe",
+    "versusTextSelectDestination": "Chagua kisanduku kilicho wazi",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Kila mmoja anapata kadi tatu; raundi ni tatu. Kadi ya tarumbeta iliyo juu zaidi inashinda, la sivyo kadi ya juu zaidi ya aina iliyochezwa kwa"
+      "nza inashinda. Mshindi anaanza raundi inayofuata. Joker hushinda kila kadi; zikichezwa mbili, ya kwanza inashinda.\nKutoka juu hadi chini: 1 "
+      "› 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Anayeshinda raundi nyingi zaidi hushinda mchezo.",
+    "versusTextBriscaTrump": "Aina ya tarumbeta",
+    "versusTextBriscaShowHand": "Onyesha kadi zangu",
+    "versusTextBriscaNextTrick": "Raundi inayofuata",
+    "versusTextSecretSum": "Jumla ya siri",
+    "versusTextSecretSumInfo":
+      "Kila mchezaji achague kwa siri namba 1 hadi 3 na akisie jumla ya namba hizo mbili, kati ya 2 na 6. Kadirio lililo karibu zaidi linashinda. Um"
+      "bali ukilingana, matokeo ni sare.",
+    "versusTextSecretNumber": "Namba ya siri",
+    "versusTextTotalGuess": "Kisia jumla",
+    "versusTextConfirmChoice": "Thibitisha",
     "versusTextBoardMatch": "---- na ---- wanashindana katika ****",
     "versusTextCard": "Kadi",
     "versusTextCardMatch": "Kadi zinazolingana",
@@ -45746,7 +47871,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "குதிரை பந்தயத்தைத் தொடங்குங்கள்.",
     "achievementDescription_impostor_role_master":
       "இம்போஸ்டரில் ஒரே வீரராகக் குடிமகன், போலி நபர், ஊடுருவலாளர் ஆகிய மூன்று பாத்திரங்களிலும் வெல்லுங்கள்.",
-    "achievementDescription_minigame_explorer": "கேலரியிலிருந்து 13 சிறு விளையாட்டுகளையும் விளையாடுங்கள்.",
+    "achievementDescription_minigame_explorer": "கேலரியிலிருந்து 17 சிறு விளையாட்டுகளையும் விளையாடுங்கள்.",
     "achievementDescription_most_likely_legend": "மிகவும் சாத்தியமான ஒவ்வொரு அறிவுறுத்தலையும் கண்டறியவும்.",
     "achievementDescription_never_100": "டிஸ்கவர் 100 நெவர் ஹேவ் ஐ எவர் ப்ராம்ட்ட்ஸ்.",
     "achievementDescription_never_300": "டிஸ்கவர் 300 நெவர் ஹேவ் ஐ எவர் ப்ராம்ட்ட்ஸ்.",
@@ -46009,6 +48134,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "உங்கள் முழங்கைகளை ஒரு நிலையான மேசையில் வைத்து, கைகளைப் பிடித்து மற்ற வீரரின் கையைக் குறைக்க முயற்சிக்கவும். வலித்தால் உடனே நிறுத்துங்கள்.",
     "versusTextBetPrompt": "யார் வெற்றி பெறுவார்கள் என்று நினைக்கிறீர்கள்? உங்கள் சவால்களை வைக்கவும்!",
+    "versusTextConnectFour": "வரிசையில் நான்கு",
+    "versusTextConnectFourInfo":
+      "ஒரு நெடுவரிசையில் காயைப் போடுங்கள். கிடையாகவோ செங்குத்தாகவோ குறுக்காகவோ நான்கு காய்களை முதலில் வரிசைப்படுத்துபவர் வெல்வார்.",
+    "versusTextSlidingTicTacToe": "நகரும் மூன்று காய்கள்",
+    "versusTextSlidingTicTacToeInfo":
+      "ஒவ்வொருவரும் மூன்று காய்களை வையுங்கள். அடுத்த ஐந்து முறை வரை, உங்கள் காய் ஒன்றை எந்தக் காலிக் கட்டத்திற்கும் நகர்த்துங்கள். வரிசையில் மூன்று "
+      "வந்தால் வெற்றி. இருவரும் எட்டு முறை ஆடியும் வெற்றி இல்லையெனில் சமநிலை.",
+    "versusTextSelectPiece": "ஒரு காயைத் தேர்ந்தெடுங்கள்",
+    "versusTextSelectDestination": "ஒரு காலிக் கட்டத்தைத் தேர்ந்தெடுங்கள்",
+    "versusTextBrisca": "பிரிஸ்கா",
+    "versusTextBriscaInfo":
+      "ஆளுக்கு மூன்று சீட்டுகள்; மொத்தம் மூன்று சுற்றுகள். உயர்ந்த துருப்புச் சீட்டு வெல்லும். துருப்பு இல்லாவிட்டால் முதலில் போட்ட வகையின் உயர்ந்த "
+      "சீட்டு வெல்லும். வென்றவர் அடுத்த சுற்றைத் தொடங்குவார். ஜோக்கர் எல்லாச் சீட்டுகளையும் வெல்லும்; இரண்டு ஜோக்கர்கள் வந்தால் முதலில் போட்டது வெல்"
+      "லும்.\nஉயர்ந்ததிலிருந்து குறைந்தது வரை: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. அதிகச் சுற்றுகளை வென்றவர் ஆட்டத்தை வெல்வார்.",
+    "versusTextBriscaTrump": "துருப்பு",
+    "versusTextBriscaShowHand": "என் சீட்டுகளைக் காட்டு",
+    "versusTextBriscaNextTrick": "அடுத்த சுற்று",
+    "versusTextSecretSum": "ரகசியக் கூட்டுத்தொகை",
+    "versusTextSecretSumInfo":
+      "ஒவ்வொருவரும் 1 முதல் 3 வரை ஓர் எண்ணை ரகசியமாகத் தேர்ந்தெடுத்து, இரண்டு எண்களின் கூட்டுத்தொகையை 2 முதல் 6 வரை ஊகிக்கவும். மிக நெருங்கிய ஊகம் வ"
+      "ெல்லும். இரண்டும் சம அளவு நெருக்கமாக இருந்தால் சமநிலை.",
+    "versusTextSecretNumber": "ரகசிய எண்",
+    "versusTextTotalGuess": "கூட்டுத்தொகையை ஊகி",
+    "versusTextConfirmChoice": "உறுதிசெய்",
     "versusTextBoardMatch": "---- மற்றும் ---- **** விளையாட்டில் மோதுகின்றனர்",
     "versusTextCard": "அட்டை",
     "versusTextCardMatch": "பொருந்தும் அட்டைகள்",
@@ -46234,7 +48383,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "ప్రతి నాలుగు సూట్‌లతో గెలవండి.",
     "achievementDescription_horse_race_played": "గుర్రపు పందెం ప్రారంభించండి.",
     "achievementDescription_impostor_role_master": "ఇంపోస్టర్‌లో ఒకే ఆటగాడితో పౌరుడు, మోసగాడు, చొరబాటుదారు పాత్రల్లో గెలవండి.",
-    "achievementDescription_minigame_explorer": "గ్యాలరీ నుంచి మొత్తం 13 మినీగేమ్‌లు ఆడండి.",
+    "achievementDescription_minigame_explorer": "గ్యాలరీ నుంచి మొత్తం 17 మినీగేమ్‌లు ఆడండి.",
     "achievementDescription_most_likely_legend": "ప్రతి అత్యంత సంభావ్య ప్రాంప్ట్‌ను కనుగొనండి.",
     "achievementDescription_never_100": "డిస్కవర్ 100 నెవర్ హావ్ ఐ ఎవర్ ప్రాంప్ట్.",
     "achievementDescription_never_300": "కనుగొనండి 300 నెవర్ హావ్ ఐ ఎవర్ ప్రాంప్ట్.",
@@ -46495,6 +48644,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "మీ మోచేతులను స్థిరమైన టేబుల్‌పై ఉంచండి, చేతులు పట్టుకుని, ఇతర ఆటగాడి చేతిని తగ్గించడానికి ప్రయత్నించండి. నొప్పిగా ఉంటే వెంటనే ఆపండి.",
     "versusTextBetPrompt": "ఎవరు గెలుస్తారని అనుకుంటున్నారు? మీ పందెం వేయండి!",
+    "versusTextConnectFour": "వరుసలో నాలుగు",
+    "versusTextConnectFourInfo": "ఒక నిలువు వరుసలో పావును వేయండి. అడ్డంగా, నిలువుగా లేదా వాలుగా నాలుగు పావులను వరుసలో పెట్టినవారు గెలుస్తారు.",
+    "versusTextSlidingTicTacToe": "కదిలే మూడు పావులు",
+    "versusTextSlidingTicTacToeInfo":
+      "ఒక్కొక్కరు మూడు పావులు పెట్టండి. తర్వాతి ఐదు వంతుల్లో మీ పావుల్లో ఒకదాన్ని ఏ ఖాళీ గడికైనా కదపండి. వరుసలో మూడు పావులు పెట్టినవారు గెలుస్తారు. "
+      "ఒక్కొక్కరికి ఎనిమిది వంతులు పూర్తయ్యాక విజేత లేకపోతే సమం.",
+    "versusTextSelectPiece": "ఒక పావును ఎంచుకోండి",
+    "versusTextSelectDestination": "ఖాళీ గడిని ఎంచుకోండి",
+    "versusTextBrisca": "బ్రిస్కా",
+    "versusTextBriscaInfo":
+      "ఒక్కొక్కరికి మూడు కార్డులు, మొత్తం మూడు రౌండ్లు. అత్యధిక ట్రంప్ కార్డు గెలుస్తుంది. ట్రంప్ లేకపోతే మొదట వేసిన సూట్‌లోని అత్యధిక కార్డు గెలుస్"
+      "తుంది. గెలిచినవారు తర్వాతి రౌండ్ మొదలుపెడతారు. జోకర్ అన్ని కార్డులకంటే పెద్దది. ఇద్దరూ జోకర్ వేస్తే మొదట వేసినది గెలుస్తుంది.\nపెద్దది నుంచి "
+      "చిన్నది వరకు: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ఎక్కువ రౌండ్లు గెలిచినవారు విజేత.",
+    "versusTextBriscaTrump": "ట్రంప్",
+    "versusTextBriscaShowHand": "నా కార్డులు చూపించు",
+    "versusTextBriscaNextTrick": "తర్వాతి రౌండ్",
+    "versusTextSecretSum": "రహస్య మొత్తం",
+    "versusTextSecretSumInfo":
+      "ఒక్కొక్కరు 1 నుంచి 3 వరకు ఒక సంఖ్యను రహస్యంగా ఎంచుకుని, రెండు సంఖ్యల మొత్తాన్ని 2 నుంచి 6 వరకు ఊహించండి. మొత్తానికి దగ్గరగా ఊహించినవారు గెలుస"
+      "్తారు. ఇద్దరి తేడా సమానమైతే సమం.",
+    "versusTextSecretNumber": "రహస్య సంఖ్య",
+    "versusTextTotalGuess": "మొత్తాన్ని ఊహించండి",
+    "versusTextConfirmChoice": "నిర్ధారించండి",
     "versusTextBoardMatch": "---- మరియు ---- **** ఆటలో తలపడతారు",
     "versusTextCard": "కార్డ్",
     "versusTextCardMatch": "సరిపోలే కార్డులు",
@@ -46712,7 +48884,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Бо ҳар як аз чаҳор костюм ғолиб шавед.",
     "achievementDescription_horse_race_played": "Мусобиқаи аспро оғоз кунед.",
     "achievementDescription_impostor_role_master": "Дар Impostor бо ҳамон як бозигар ҳамчун шаҳрванди одӣ, фиребгар ва нуфузкунанда ғолиб шавед.",
-    "achievementDescription_minigame_explorer": "Ҳамаи 13 бозии хурди галереяи бозиҳои хурдро бозӣ кунед.",
+    "achievementDescription_minigame_explorer": "Ҳамаи 17 бозии хурди галереяи бозиҳои хурдро бозӣ кунед.",
     "achievementDescription_most_likely_legend": "Ҳар як дархости эҳтимолиро кашф кунед.",
     "achievementDescription_never_100": "100-ро кашф кунед, ки ман ҳеҷ гоҳ дархост накардаам.",
     "achievementDescription_never_300": "300-ро кашф кунед, ки ман ҳеҷ гоҳ дархост накардаам.",
@@ -46975,6 +49147,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Оринҷҳои худро дар болои мизи устувор ҷойгир кунед, дастҳоро бандед ва кӯшиш кунед, ки дасти бозигари дигарро паст кунед. Агар дард кунад, фа"
       "вран бас кунед.",
     "versusTextBetPrompt": "Ба фикри шумо кӣ пирӯз мешавад? Шартгузориҳои худро ҷойгир кунед!",
+    "versusTextConnectFour": "Чорто дар як қатор",
+    "versusTextConnectFourInfo": "Мӯҳраро ба сутун партоед. Касе, ки аввал чор мӯҳраро ба таври уфуқӣ, амудӣ ё моил қатор мекунад, ғолиб мешавад.",
+    "versusTextSlidingTicTacToe": "Сегонаи ҳаракаткунанда",
+    "versusTextSlidingTicTacToeInfo":
+      "Ҳар кас се мӯҳра мегузорад. Дар панҷ навбати баъдӣ як мӯҳраи худро ба дилхоҳ хонаи холӣ кӯчонед. Се мӯҳра дар як қатор пирӯзӣ меорад. Агар па"
+      "с аз ҳашт навбати ҳар кас ғолиб набошад, натиҷа мусовӣ аст.",
+    "versusTextSelectPiece": "Мӯҳраеро интихоб кунед",
+    "versusTextSelectDestination": "Хонаи холиро интихоб кунед",
+    "versusTextBrisca": "Бриска",
+    "versusTextBriscaInfo":
+      "Ба ҳар кас се корт дода мешавад, се давр бозӣ мекунед. Козири калонтарин мебарад. Агар козир набошад, корти калонтарини навъи корти аввал меб"
+      "арад. Ғолиб даври навро оғоз мекунад. Ҷокер аз ҳама боло аст; агар ҳар ду ҷокер гузоранд, аввалинаш мебарад.\nАз калон то хурд: 1 › 3 › 12 › "
+      "11 › 10 › 7 › 6 › 5 › 4 › 2. Касе, ки даври бештар мебарад, ғолиби бозӣ аст.",
+    "versusTextBriscaTrump": "Козир",
+    "versusTextBriscaShowHand": "Кортҳои маро нишон деҳ",
+    "versusTextBriscaNextTrick": "Даври навбатӣ",
+    "versusTextSecretSum": "Ҷамъи пинҳонӣ",
+    "versusTextSecretSumInfo":
+      "Ҳар кас пинҳонӣ ададе аз 1 то 3 интихоб мекунад ва ҷамъи ду ададро аз 2 то 6 тахмин мезанад. Тахмини наздиктарин ғолиб аст. Агар фарқҳо бароб"
+      "ар бошанд, натиҷа мусовӣ аст.",
+    "versusTextSecretNumber": "Адади пинҳонӣ",
+    "versusTextTotalGuess": "Ҷамъро тахмин занед",
+    "versusTextConfirmChoice": "Тасдиқ кунед",
     "versusTextBoardMatch": "---- ва ---- дар бозии **** рақобат мекунанд",
     "versusTextCard": "Корт",
     "versusTextCardMatch": "Кортҳои мувофиқ",
@@ -47193,7 +49388,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "ชนะแต่ละชุดจากสี่ชุด",
     "achievementDescription_horse_race_played": "เริ่มการแข่งขันม้าหนึ่งครั้ง",
     "achievementDescription_impostor_role_master": "ชนะเกมอิมโพสเตอร์ด้วยผู้เล่นคนเดิมในบทบาทพลเมือง ตัวปลอม และสายลับ",
-    "achievementDescription_minigame_explorer": "เล่นมินิเกมทั้ง 13 เกมจากแกลเลอรี",
+    "achievementDescription_minigame_explorer": "เล่นมินิเกมทั้ง 17 เกมจากแกลเลอรี",
     "achievementDescription_most_likely_legend": "ค้นพบทุกข้อความแจ้งที่มีแนวโน้มมากที่สุด",
     "achievementDescription_never_100": "ค้นพบ 100 ฉันไม่เคยมีมาก่อน",
     "achievementDescription_never_300": "ค้นพบ 300 ฉันไม่เคยมีมาก่อน",
@@ -47452,6 +49647,26 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "มวยปล้ำแขน",
     "versusTextArmWrestleInfo": "วางข้อศอกของคุณบนโต๊ะที่มั่นคง ประสานมือแล้วพยายามลดมือของผู้เล่นอีกฝ่ายลง หยุดทันทีหากรู้สึกเจ็บ",
     "versusTextBetPrompt": "คุณคิดว่าใครจะชนะ? วางเดิมพันของคุณ!",
+    "versusTextConnectFour": "สี่ตัวเรียงกัน",
+    "versusTextConnectFourInfo": "หย่อนหมากลงในคอลัมน์ ใครเรียงหมากได้สี่ตัวในแนวนอน แนวตั้ง หรือแนวทแยงก่อนชนะ",
+    "versusTextSlidingTicTacToe": "สามตัวเรียงแบบย้ายหมาก",
+    "versusTextSlidingTicTacToeInfo":
+      "วางหมากคนละสามตัว จากนั้นในอีกห้าตาของแต่ละคน ให้ย้ายหมากของตนหนึ่งตัวไปช่องว่างใดก็ได้ เรียงสามตัวก่อนชนะ ถ้าเล่นครบคนละแปดตาแล้วยังไม่มีใคร"
+      "ชนะ ให้เสมอ",
+    "versusTextSelectPiece": "เลือกหมาก",
+    "versusTextSelectDestination": "เลือกช่องว่าง",
+    "versusTextBrisca": "บริสกา",
+    "versusTextBriscaInfo":
+      "คนละสามใบ เล่นสามรอบ ไพ่ทรัมป์สูงสุดชนะรอบ ถ้าไม่มีทรัมป์ให้ไพ่สูงสุดในดอกที่ออกก่อนชนะ ผู้ชนะออกไพ่ก่อนในรอบถัดไป โจ๊กเกอร์ชนะไพ่ทุกใบ ถ้าออ"
+      "กทั้งคู่ ใบที่ออกก่อนชนะ\nจากสูงไปต่ำ: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ใครชนะรอบมากกว่าชนะเกม",
+    "versusTextBriscaTrump": "ไพ่ทรัมป์",
+    "versusTextBriscaShowHand": "ดูไพ่ของฉัน",
+    "versusTextBriscaNextTrick": "รอบถัดไป",
+    "versusTextSecretSum": "ผลรวมลับ",
+    "versusTextSecretSumInfo": "แต่ละคนแอบเลือกเลข 1 ถึง 3 แล้วทายผลรวมของเลขทั้งสองตั้งแต่ 2 ถึง 6 คนที่ทายใกล้ที่สุดชนะ ถ้าคลาดเท่ากันให้เสมอ",
+    "versusTextSecretNumber": "เลขลับ",
+    "versusTextTotalGuess": "ทายผลรวม",
+    "versusTextConfirmChoice": "ยืนยัน",
     "versusTextBoardMatch": "---- และ ---- ดวลกันในเกม ****",
     "versusTextCard": "การ์ด",
     "versusTextCardMatch": "การ์ดที่ตรงกัน",
@@ -47657,7 +49872,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "ብነፍሲ ወከፍ ካብተን ኣርባዕተ ኮስትሞታት ተዓወተ።",
     "achievementDescription_horse_race_played": "ውድድር ፈረስ ጀምር።",
     "achievementDescription_impostor_role_master": "ኣብ መታለሊ ብሓደ ተጻዋታይ ከም ሲቪል፣ መታለሊን ሕቡእ ተጻዋታይን ተዓወት።",
-    "achievementDescription_minigame_explorer": "ኣብ ስእሊ መደርደሪ ንኣሽቱ ጸወታታት ዘለዉ 13 ጸወታታት ኩሎም ተጻወት።",
+    "achievementDescription_minigame_explorer": "ኣብ ስእሊ መደርደሪ ንኣሽቱ ጸወታታት ዘለዉ 17 ጸወታታት ኩሎም ተጻወት።",
     "achievementDescription_most_likely_legend": "ናይ «መን እዩ ዝያዳ ክ...?» ኩሎም ሕቶታት ርኸብ።",
     "achievementDescription_never_100": "100 ፈጺመ ኣይፈልጥን ዝብል ምልክታት ርኸብ።",
     "achievementDescription_never_300": "300 ፈጺመ ኣይፈልጥን ዝብል ምልክታት ርኸብ።",
@@ -47916,6 +50131,26 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ቅልስ ቅልጽም",
     "versusTextArmWrestleInfo": "ብርኪኻ ኣብ ርጉእ ጠረጴዛ ኣቐምጥ፡ ኣእዳውካ ጨቢጥካ ኢድ እቲ ካልእ ተጻዋታይ ከተውርድ ፈትን። እንተጎዲኡ ብቕልጡፍ ደው በል።",
     "versusTextBetPrompt": "መን ይዕወት ትብሉ? ውርርድካ ኣቐምጥ!",
+    "versusTextConnectFour": "ኣርባዕተ ኣብ መስመር",
+    "versusTextConnectFourInfo": "ሓደ ፍረ ኣብ ዓምዲ ኣውርድ። ኣርባዕተ ፍረታት ብጋድም፣ ብቐጥታ ወይ ብሰያፍ እቲ ቀዲሙ ዘሰለፈ ይዕወት።",
+    "versusTextSlidingTicTacToe": "ዝንቀሳቐሱ ሰለስተ ፍረታት",
+    "versusTextSlidingTicTacToeInfo":
+      "ነፍሲ ወከፍ ሰለስተ ፍረታት የቐምጥ። ኣብቲ ዝቕጽል ሓሙሽተ ተራታት ሓደ ናትካ ፍረ ናብ ዝኾነ ባዶ ስኴር ኣንቀሳቕስ። ሰለስተ ኣብ መስመር ኣሰሊፍካ ትዕወት። ነፍሲ ወከፍ ሸሞንተ ተራ ምስ ተጻወተ ዝዕወት እንተዘይሃልዩ፣ ማዕ"
+      "ረ እዩ።",
+    "versusTextSelectPiece": "ሓደ ፍረ ምረጽ",
+    "versusTextSelectDestination": "ባዶ ስኴር ምረጽ",
+    "versusTextBrisca": "ብሪስካ",
+    "versusTextBriscaInfo":
+      "ነፍሲ ወከፍ ሰለስተ ካርድ ይቕበል፣ ሰለስተ ዙር ይጻወቱ። እቲ ዝለዓለ ትራምፕ ይዕወት። ትራምፕ እንተዘይሃልዩ፣ ካብ ዓይነት ናይቲ ቀዳማይ ካርድ እቲ ዝለዓለ ይዕወት። ተዓዋታይ ዝቕጽል ዙር ይጅምር። ጆከር ኩሉ ካርድ ይስዕር"
+      "፤ ክልተ ምስ ወጹ ቀዳማይ ይዕወት።\nካብ ላዕሊ ናብ ታሕቲ፡ 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2። ዝበዝሐ ዙር ዝሰዓረ ይዕወት።",
+    "versusTextBriscaTrump": "ትራምፕ",
+    "versusTextBriscaShowHand": "ካርደይ ኣርኢ",
+    "versusTextBriscaNextTrick": "ዝቕጽል ዙር",
+    "versusTextSecretSum": "ምስጢራዊ ድምር",
+    "versusTextSecretSumInfo": "ነፍሲ ወከፍ ካብ 1 ክሳብ 3 ሓደ ቁጽሪ ብምስጢር ይመርጽ፣ ድምር ክልቲኡ ቁጽሪ ካብ 2 ክሳብ 6 ይግምት። ዝቐረበ ግምት ይዕወት። ርሕቀት ማዕረ እንተኾይኑ ጸወታ ማዕረ ይውዳእ።",
+    "versusTextSecretNumber": "ምስጢራዊ ቁጽሪ",
+    "versusTextTotalGuess": "ድምር ገምት",
+    "versusTextConfirmChoice": "ኣረጋግጽ",
     "versusTextBoardMatch": "---- ን ---- ን ኣብ **** ይወዳደሩ",
     "versusTextCard": "ካርድ",
     "versusTextCardMatch": "ምትእስሳር ካርድታት",
@@ -48113,7 +50348,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Dört kostýumyň her biri bilen ýeňiň.",
     "achievementDescription_horse_race_played": "At ýaryşyna başlaň.",
     "achievementDescription_impostor_role_master": "Impostor oýnunda şol bir oýunçy bilen raýat, aldawçy we aralaşan adam hökmünde ýeňiş gazan.",
-    "achievementDescription_minigame_explorer": "Kiçi oýunlar galereýasyndaky 13 kiçi oýnuň ählisini oýna.",
+    "achievementDescription_minigame_explorer": "Kiçi oýunlar galereýasyndaky 17 kiçi oýnuň ählisini oýna.",
     "achievementDescription_most_likely_legend": "Iň ähtimal haýyşlary tapyň.",
     "achievementDescription_never_100": "Hiç haçan soramadyk 100-i tapyň.",
     "achievementDescription_never_300": "Hiç haçan teklip etmedik 300-i tapyň.",
@@ -48374,6 +50609,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Tirsekleriňizi durnukly stoluň üstünde goýuň, elleriňizi gysyň we beýleki oýunçynyň elini aşak düşürmäge synanyşyň. Agyrýan bolsa derrew sakl"
       "aň.",
     "versusTextBetPrompt": "Siziň pikiriňizçe kim ýeňer? Jedelleriňizi ýerleşdiriň!",
+    "versusTextConnectFour": "Bir hatarda dört",
+    "versusTextConnectFourInfo": "Daşy sütüne goý. Ilki bolup keseligine, dikligine ýa-da gyýtaklaýyn dört daşy bir hatara düzen ýeňýär.",
+    "versusTextSlidingTicTacToe": "Süýşýän üç daş",
+    "versusTextSlidingTicTacToeInfo":
+      "Her kim üç daş goýýar. Indiki bäşe çenli nobatda öz daşyňy islendik boş öýjüge geçir. Hatarda üç daş düzen ýeňýär. Her kim sekiz nobat oýnand"
+      "an soň ýeňiji bolmasa, deňme-deň.",
+    "versusTextSelectPiece": "Daş saýla",
+    "versusTextSelectDestination": "Boş öýjük saýla",
+    "versusTextBrisca": "Briska",
+    "versusTextBriscaInfo":
+      "Her kişä üç karta berilýär, üç tapgyr oýnalýar. Iň uly kozyr ýeňýär. Kozyr bolmasa, ilkinji oýnalan kartyň görnüşindäki iň uly kart ýeňýär. Ý"
+      "eňiji indiki tapgyra başlaýar. Joker ähli karty ýeňýär; ikisi hem joker oýnasa, ilkinji joker ýeňýär.\nUlydan kiçä: 1 › 3 › 12 › 11 › 10 › 7 "
+      "› 6 › 5 › 4 › 2. Köp tapgyr ýeňen oýnuň ýeňijisi.",
+    "versusTextBriscaTrump": "Kozyr",
+    "versusTextBriscaShowHand": "Kartlarymy görkez",
+    "versusTextBriscaNextTrick": "Indiki tapgyr",
+    "versusTextSecretSum": "Gizlin jem",
+    "versusTextSecretSumInfo":
+      "Her kim 1 bilen 3 aralygynda gizlin san saýlaýar we iki sanyň 2 bilen 6 aralygyndaky jemini çaklaýar. Iň ýakyn çaklama ýeňýär. Aralyk deň bol"
+      "sa, deňme-deň.",
+    "versusTextSecretNumber": "Gizlin san",
+    "versusTextTotalGuess": "Jemi çakla",
+    "versusTextConfirmChoice": "Tassykla",
     "versusTextBoardMatch": "---- we ---- **** oýnunda bäsleşýärler",
     "versusTextCard": "Kart",
     "versusTextCardMatch": "Gabat gelýän kartoçkalar",
@@ -48583,7 +50841,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Dört takımın her biriyle kazanın.",
     "achievementDescription_horse_race_played": "Bir at yarışı başlatın.",
     "achievementDescription_impostor_role_master": "Sahtekâr oyununda aynı oyuncuyla sivil, sahtekâr ve sızmacı olarak kazan.",
-    "achievementDescription_minigame_explorer": "Galerideki 13 mini oyunun hepsini oyna.",
+    "achievementDescription_minigame_explorer": "Galerideki 17 mini oyunun hepsini oyna.",
     "achievementDescription_most_likely_legend": "Her Büyük Olasılık istemini keşfedin.",
     "achievementDescription_never_100": "100 Hiç Yapmadım istemini keşfedin.",
     "achievementDescription_never_300": "300 Hiç Yapmadım istemini keşfedin.",
@@ -48845,6 +51103,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Dirseklerinizi sabit bir masaya yerleştirin, ellerinizi sıkın ve diğer oyuncunun elini indirmeye çalışın. Acı verirse hemen durun.",
     "versusTextBetPrompt": "Sizce kim kazanacak? Bahislerinizi yapın!",
+    "versusTextConnectFour": "Dört bir sırada",
+    "versusTextConnectFourInfo": "Bir sütuna pul bırak. Yatay, dikey veya çapraz dört pulu sıralayan kazanır.",
+    "versusTextSlidingTicTacToe": "Hareketli üç taş",
+    "versusTextSlidingTicTacToeInfo":
+      "Kişi başı üç taş yerleştirin. Sonraki beş turunuzda bir taşınızı boş bir kareye taşıyın. Üç taşı sıralayan kazanır. Sekizer tur sonunda sıra "
+      "oluşmazsa oyun berabere biter.",
+    "versusTextSelectPiece": "Bir taş seç",
+    "versusTextSelectDestination": "Boş bir kare seç",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Kişi başı üç kart, üç el. En büyük koz, koz yoksa açılan renkten en büyük kart eli alır. Kazanan sonraki eli açar. Joker her kartı yener. İki"
+      " joker oynanırsa ilk oynanan kazanır.\nBüyükten küçüğe: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. En çok eli alan kazanır.",
+    "versusTextBriscaTrump": "Koz",
+    "versusTextBriscaShowHand": "Kartlarımı göster",
+    "versusTextBriscaNextTrick": "Sonraki el",
+    "versusTextSecretSum": "Gizli toplam",
+    "versusTextSecretSumInfo":
+      "Herkes gizlice 1–3 arasında bir sayı seçer ve iki sayının toplamını 2–6 arasında tahmin eder. En yakın tahmin kazanır. Eşit uzaklıkta sonuç b"
+      "eraberedir.",
+    "versusTextSecretNumber": "Gizli sayı",
+    "versusTextTotalGuess": "Toplamı tahmin et",
+    "versusTextConfirmChoice": "Onayla",
     "versusTextBoardMatch": "---- ve ---- **** oyununda karşı karşıya geliyor",
     "versusTextCard": "Kart",
     "versusTextCardMatch": "Eşleşen kartlar",
@@ -49056,7 +51336,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Перемагайте кожною з чотирьох мастей.",
     "achievementDescription_horse_race_played": "Розпочати перегони.",
     "achievementDescription_impostor_role_master": "У «Самозванці» переможи тим самим гравцем у ролях цивільного, самозванця й таємного агента.",
-    "achievementDescription_minigame_explorer": "Зіграй у всі 13 мініігор із галереї.",
+    "achievementDescription_minigame_explorer": "Зіграй у всі 17 мініігор із галереї.",
     "achievementDescription_most_likely_legend": "Відкрийте для себе кожну підказку.",
     "achievementDescription_never_100": "Відкрийте 100 тверджень гри «Я ніколи не».",
     "achievementDescription_never_300": "Відкрийте 300 тверджень гри «Я ніколи не».",
@@ -49323,6 +51603,28 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Поставте лікті на стійкий стіл, зчепіть руки і спробуйте опустити руку іншого гравця. Негайно зупиніться, якщо боляче.",
     "versusTextBetPrompt": "Як ви думаєте, хто переможе? Робіть ставки!",
+    "versusTextConnectFour": "Чотири в ряд",
+    "versusTextConnectFourInfo": "Опустіть фішку в стовпець. Перемагає той, хто зʼєднає чотири фішки по горизонталі, вертикалі або діагоналі.",
+    "versusTextSlidingTicTacToe": "Рухомі хрестики-нулики",
+    "versusTextSlidingTicTacToeInfo":
+      "Поставте по три фішки. У кожен із наступних пʼяти ходів пересувайте свою фішку в будь-яку вільну клітинку. Три в ряд приносять перемогу. Післ"
+      "я восьми ходів кожного без ряду оголошується нічия.",
+    "versusTextSelectPiece": "Виберіть фішку",
+    "versusTextSelectDestination": "Виберіть вільну клітинку",
+    "versusTextBrisca": "Бриска",
+    "versusTextBriscaInfo":
+      "Кожному по три карти, усього три взятки. Бере найстарший козир, а без козирів — найстарша карта масті першої карти. Переможець ходить першим "
+      "у наступній взятці. Джокер сильніший за будь-яку карту, а з двох джокерів бере перший.\nВід старшої до молодшої: 1 › 3 › 12 › 11 › 10 › 7 › 6"
+      " › 5 › 4 › 2. Перемагає той, хто взяв більше взяток.",
+    "versusTextBriscaTrump": "Козир",
+    "versusTextBriscaShowHand": "Показати мої карти",
+    "versusTextBriscaNextTrick": "Наступна взятка",
+    "versusTextSecretSum": "Таємна сума",
+    "versusTextSecretSumInfo":
+      "Кожен таємно вибирає число від 1 до 3 і вгадує суму обох чисел від 2 до 6. Перемагає найближчий здогад. За однакової різниці — нічия.",
+    "versusTextSecretNumber": "Таємне число",
+    "versusTextTotalGuess": "Вгадайте суму",
+    "versusTextConfirmChoice": "Підтвердити",
     "versusTextBoardMatch": "---- і ---- змагаються у грі ****",
     "versusTextCard": "картка",
     "versusTextCardMatch": "Відповідні картки",
@@ -49554,7 +51856,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "چار سوٹ میں سے ہر ایک کے ساتھ جیتو۔",
     "achievementDescription_horse_race_played": "گھوڑوں کی دوڑ شروع کریں۔",
     "achievementDescription_impostor_role_master": "امپوسٹر میں ایک ہی کھلاڑی کے ساتھ شہری، بہروپیے اور درانداز کے کرداروں میں جیتیں۔",
-    "achievementDescription_minigame_explorer": "گیلری سے تمام ۱۳ منی گیمز کھیلیں۔",
+    "achievementDescription_minigame_explorer": "گیلری سے تمام ۱۷ منی گیمز کھیلیں۔",
     "achievementDescription_most_likely_legend": "ہر ممکنہ فوری طور پر دریافت کریں۔",
     "achievementDescription_never_100": "دریافت کریں 100 کبھی بھی میں نے کبھی اشارہ نہیں کیا۔",
     "achievementDescription_never_300": "دریافت کریں 300 کبھی بھی میں نے کبھی اشارہ نہیں کیا۔",
@@ -49815,6 +52117,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "اپنی کہنیوں کو ایک مستحکم میز پر رکھیں، ہاتھ پکڑیں اور دوسرے کھلاڑی کا ہاتھ نیچے کرنے کی کوشش کریں۔ اگر درد ہوتا ہے تو فوراً رک جائیں۔",
     "versusTextBetPrompt": "آپ کے خیال میں کون جیتے گا؟ اپنی شرط لگائیں!",
+    "versusTextConnectFour": "قطار میں چار",
+    "versusTextConnectFourInfo": "ایک کالم میں مہرہ ڈالیں۔ افقی، عمودی یا ترچھی قطار میں چار مہرے جوڑنے والا جیتتا ہے۔",
+    "versusTextSlidingTicTacToe": "حرکت والے تین مہرے",
+    "versusTextSlidingTicTacToeInfo":
+      "ہر کھلاڑی تین مہرے رکھے۔ اگلی پانچ باریوں میں ہر بار اپنا ایک مہرہ کسی خالی خانے میں منتقل کریں۔ قطار میں تین مہرے جوڑنے والا جیتتا ہے۔ آٹھ آ"
+      "ٹھ باریوں کے بعد کوئی نہ جیتے تو مقابلہ برابر ہے۔",
+    "versusTextSelectPiece": "ایک مہرہ منتخب کریں",
+    "versusTextSelectDestination": "خالی خانہ منتخب کریں",
+    "versusTextBrisca": "بریسکا",
+    "versusTextBriscaInfo":
+      "ہر کھلاڑی کو تین پتے، کل تین بازیاں۔ سب سے بڑا ترپ جیتتا ہے۔ ترپ نہ ہو تو پہلے کھیلی گئی قسم کا سب سے بڑا پتہ جیتتا ہے۔ جیتنے والا اگلی بازی "
+      "شروع کرتا ہے۔ جوکر سب پتے ہراتا ہے؛ دونوں جوکر کھیلیں تو پہلے کھیلا گیا جوکر جیتتا ہے۔\nبڑے سے چھوٹے تک: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4"
+      " › 2۔ زیادہ بازیاں جیتنے والا کھیل جیتتا ہے۔",
+    "versusTextBriscaTrump": "ترپ",
+    "versusTextBriscaShowHand": "میرے پتے دکھائیں",
+    "versusTextBriscaNextTrick": "اگلی بازی",
+    "versusTextSecretSum": "خفیہ مجموعہ",
+    "versusTextSecretSumInfo":
+      "ہر کھلاڑی چھپ کر 1 سے 3 تک ایک عدد چنتا ہے اور دونوں اعداد کے مجموعے کا اندازہ 2 سے 6 تک لگاتا ہے۔ قریب ترین اندازہ جیتتا ہے۔ فرق برابر ہو تو"
+      " مقابلہ برابر ہے۔",
+    "versusTextSecretNumber": "خفیہ عدد",
+    "versusTextTotalGuess": "مجموعے کا اندازہ لگائیں",
+    "versusTextConfirmChoice": "تصدیق کریں",
     "versusTextBoardMatch": "---- اور ---- **** میں ایک دوسرے کا مقابلہ کریں گے",
     "versusTextCard": "کارڈ",
     "versusTextCardMatch": "میچنگ کارڈز",
@@ -50030,7 +52355,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Ot poygasini boshlang.",
     "achievementDescription_impostor_role_master":
       "Impostor o‘yinida bir xil o‘yinchi bilan fuqaro, soxtakor va yashirin agent sifatida g‘alaba qozon.",
-    "achievementDescription_minigame_explorer": "Mini-o‘yinlar galereyasidagi 13 ta mini-o‘yinning barchasini o‘yna.",
+    "achievementDescription_minigame_explorer": "Mini-o‘yinlar galereyasidagi 17 ta mini-o‘yinning barchasini o‘yna.",
     "achievementDescription_most_likely_legend": "Har bir \"Ehtimol\" taklifini toping.",
     "achievementDescription_never_100": "Men hech qachon ega bo'lmagan 100 ta taklifni kashf eting.",
     "achievementDescription_never_300": "Men hech qachon ega bo‘lmagan 300 ta taklifni kashf eting.",
@@ -50292,6 +52617,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Tirsaklaringizni barqaror stolga qo'ying, qo'llaringizni mahkam bog'lang va boshqa o'yinchining qo'lini tushirishga harakat qiling. Agar og'r"
       "iyotgan bo'lsa, darhol to'xtating.",
     "versusTextBetPrompt": "Sizningcha, kim g'alaba qozonadi? Tikishlaringizni joylashtiring!",
+    "versusTextConnectFour": "Qatorda to‘rtta",
+    "versusTextConnectFourInfo":
+      "Donani ustunga tashlang. Gorizontal, vertikal yoki diagonal yo‘nalishda birinchi bo‘lib to‘rtta donani tizgan o‘yinchi yutadi.",
+    "versusTextSlidingTicTacToe": "Siljiydigan uch dona",
+    "versusTextSlidingTicTacToeInfo":
+      "Har bir o‘yinchi uchtadan dona qo‘yadi. Keyingi beshtagacha yurishda o‘z donangizdan birini istalgan bo‘sh katakka suring. Qatorda uchta dona"
+      " tizgan o‘yinchi yutadi. Sakkiztadan yurishdan keyin g‘olib bo‘lmasa, durang.",
+    "versusTextSelectPiece": "Donani tanlang",
+    "versusTextSelectDestination": "Bo‘sh katakni tanlang",
+    "versusTextBrisca": "Briska",
+    "versusTextBriscaInfo":
+      "Har kimga uchta karta beriladi va uchta davra o‘ynaladi. Eng baland kozir oladi. Kozir bo‘lmasa, birinchi tashlangan turdagi eng baland karta"
+      " oladi. Yutgan o‘yinchi keyingi davrani boshlaydi. Joker hammasidan kuchli; ikki joker o‘ynalsa, birinchisi oladi.\nYuqoridan pastga: 1 › 3 ›"
+      " 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ko‘proq davra olgan o‘yinchi yutadi.",
+    "versusTextBriscaTrump": "Kozir",
+    "versusTextBriscaShowHand": "Kartalarimni ko‘rsat",
+    "versusTextBriscaNextTrick": "Keyingi davra",
+    "versusTextSecretSum": "Yashirin yig‘indi",
+    "versusTextSecretSumInfo":
+      "Har bir o‘yinchi 1 dan 3 gacha sonni yashirin tanlaydi va ikkala sonning yig‘indisini 2 dan 6 gacha taxmin qiladi. Eng yaqin taxmin yutadi. F"
+      "arq bir xil bo‘lsa, durang.",
+    "versusTextSecretNumber": "Yashirin son",
+    "versusTextTotalGuess": "Yig‘indini taxmin qiling",
+    "versusTextConfirmChoice": "Tasdiqlang",
     "versusTextBoardMatch": "---- va ---- **** o‘yinida bellashadi",
     "versusTextCard": "Karta",
     "versusTextCardMatch": "Mos kartalar",
@@ -50513,7 +52862,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Bắt đầu một cuộc đua ngựa.",
     "achievementDescription_impostor_role_master":
       "Trong Kẻ giả mạo, thắng bằng cùng một người chơi ở cả ba vai dân thường, kẻ giả mạo và người trà trộn.",
-    "achievementDescription_minigame_explorer": "Chơi đủ 13 trò chơi nhỏ từ thư viện.",
+    "achievementDescription_minigame_explorer": "Chơi đủ 17 trò chơi nhỏ từ thư viện.",
     "achievementDescription_most_likely_legend": "Khám phá mọi lời nhắc Có khả năng xảy ra nhất.",
     "achievementDescription_never_100": "Khám phá 100 lời nhắc Tôi Chưa Bao Giờ.",
     "achievementDescription_never_300": "Khám phá 300 lời nhắc Tôi Chưa Bao Giờ.",
@@ -50773,6 +53122,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Đặt khuỷu tay của bạn lên bàn ổn định, chắp tay và cố gắng hạ tay người chơi khác xuống. Dừng lại ngay lập tức nếu nó đau.",
     "versusTextBetPrompt": "Bạn nghĩ ai sẽ thắng? Đặt cược của bạn!",
+    "versusTextConnectFour": "Bốn quân thẳng hàng",
+    "versusTextConnectFourInfo": "Thả một quân vào một cột. Ai xếp được bốn quân liền nhau theo hàng ngang, dọc hoặc chéo sẽ thắng.",
+    "versusTextSlidingTicTacToe": "Cờ ba quân di chuyển",
+    "versusTextSlidingTicTacToeInfo":
+      "Mỗi người đặt ba quân. Trong tối đa năm lượt sau, mỗi lượt chuyển một quân của mình sang ô trống bất kỳ. Ai xếp được ba quân thẳng hàng sẽ th"
+      "ắng. Nếu mỗi người đã đi tám lượt mà chưa ai thắng thì hòa.",
+    "versusTextSelectPiece": "Chọn một quân",
+    "versusTextSelectDestination": "Chọn ô trống",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Mỗi người ba lá, chơi ba ván bài nhỏ. Lá chủ cao nhất thắng; nếu không có lá chủ, lá cao nhất cùng chất với lá đánh đầu sẽ thắng. Người thắng"
+      " đánh trước ở lượt sau. Joker thắng mọi lá; nếu cả hai đánh Joker, lá ra trước thắng.\nThứ tự từ cao xuống thấp: 1 › 3 › 12 › 11 › 10 › 7 › 6"
+      " › 5 › 4 › 2. Ai thắng nhiều lượt hơn sẽ thắng chung cuộc.",
+    "versusTextBriscaTrump": "Chất chủ",
+    "versusTextBriscaShowHand": "Xem bài của tôi",
+    "versusTextBriscaNextTrick": "Lượt bài tiếp theo",
+    "versusTextSecretSum": "Tổng bí mật",
+    "versusTextSecretSumInfo":
+      "Mỗi người bí mật chọn một số từ 1 đến 3 rồi đoán tổng hai số, từ 2 đến 6. Ai đoán gần nhất sẽ thắng. Nếu hai dự đoán cách tổng như nhau thì h"
+      "òa.",
+    "versusTextSecretNumber": "Số bí mật",
+    "versusTextTotalGuess": "Đoán tổng",
+    "versusTextConfirmChoice": "Xác nhận",
     "versusTextBoardMatch": "---- và ---- đối đầu trong ****",
     "versusTextCard": "Thẻ",
     "versusTextCardMatch": "Thẻ phù hợp",
@@ -50988,7 +53360,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Bẹrẹ a ẹṣin ije.",
     "achievementDescription_impostor_role_master":
       "Nínú Impostor, ṣẹ́gun gẹ́gẹ́ bí aráàlú, ẹlẹ́tàn àti ẹni tó wọlé ní ìkọ̀kọ̀ pẹ̀lú ẹrọ orin kan náà.",
-    "achievementDescription_minigame_explorer": "Ṣeré gbogbo eré kéékèèké 13 tó wà ní ibi àkójọpọ̀ eré kéékèèké.",
+    "achievementDescription_minigame_explorer": "Ṣeré gbogbo eré kéékèèké 17 tó wà ní ibi àkójọpọ̀ eré kéékèèké.",
     "achievementDescription_most_likely_legend": "Ṣawari gbogbo kiakia ti o ṣeeṣe julọ.",
     "achievementDescription_never_100": "Iwari 100 Ko Ni Mo Tii Tii Tii.",
     "achievementDescription_never_300": "Iwari 300 Ko Ni Mo Tii Tii lailai.",
@@ -51249,6 +53621,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Gbe awọn igbonwo rẹ sori tabili iduro, di ọwọ ki o gbiyanju lati sokale ọwọ ẹrọ orin miiran. Duro lẹsẹkẹsẹ ti o ba dun.",
     "versusTextBetPrompt": "Tani o ro pe yoo ṣẹgun? Gbe rẹ bets!",
+    "versusTextConnectFour": "Mẹ́rin ní ìlà",
+    "versusTextConnectFourInfo": "Ju ẹyọ kan sínú ọ̀wọ̀n. Ẹni tó bá kọ́kọ́ tò mẹ́rin sí ìlà petele, dúró tàbí onígun ló ṣẹ́gun.",
+    "versusTextSlidingTicTacToe": "Ẹyọ mẹ́ta tí ń rìn",
+    "versusTextSlidingTicTacToeInfo":
+      "Ẹnì kọ̀ọ̀kan gbé ẹyọ mẹ́ta kalẹ̀. Ní àyè márùn-ún tó tẹ̀ lé e, máa gbe ẹyọ tirẹ lọ sí àpótí òfo èyíkéyìí. Ẹyọ mẹ́ta ní ìlà ló ṣẹ́gun. Bí ẹnì "
+      "kọ̀ọ̀kan bá ti ṣeré lẹ́ẹ̀mẹ́jọ láìsí ẹni tó ṣẹ́gun, ìdọ́gba ni.",
+    "versusTextSelectPiece": "Yan ẹyọ kan",
+    "versusTextSelectDestination": "Yan àpótí òfo",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Káàdì mẹ́ta fún ẹnì kọ̀ọ̀kan, ìpele mẹ́ta. Káàdì tó ga jù nínú irú ààyò ló gba ìpele. Bí irú ààyò kò bá sí, káàdì tó ga jù nínú irú káàdì àkọ"
+      "́kọ́ ló gba á. Olùborí yóò bẹ̀rẹ̀ ìpele tó kàn. Joker borí gbogbo káàdì; bí wọ́n bá ta Joker méjì, àkọ́kọ́ ló ṣẹ́gun.\nLáti èyí tó ga jù dé è"
+      "yí tó kéré jù: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ẹni tó bá borí ìpele jù lọ ló ṣẹ́gun eré.",
+    "versusTextBriscaTrump": "Irú káàdì ààyò",
+    "versusTextBriscaShowHand": "Fi káàdì mi hàn",
+    "versusTextBriscaNextTrick": "Ìpele tó kàn",
+    "versusTextSecretSum": "Àpapọ̀ àṣírí",
+    "versusTextSecretSumInfo":
+      "Ẹnì kọ̀ọ̀kan yan nọ́ńbà kan láti 1 sí 3 ní àṣírí. Lẹ́yìn náà, ó fojú díwọ̀n àpapọ̀ àwọn nọ́ńbà méjèèjì láti 2 sí 6. Ẹni tó bá sún mọ́ àpapọ̀ "
+      "jù lọ ló ṣẹ́gun. Bí ìyàtọ̀ bá dọ́gba, ìdọ́gba ni.",
+    "versusTextSecretNumber": "Nọ́ńbà àṣírí",
+    "versusTextTotalGuess": "Fojú díwọ̀n àpapọ̀",
+    "versusTextConfirmChoice": "Fìdí múlẹ̀",
     "versusTextBoardMatch": "---- àti ---- ń díje nínú ****",
     "versusTextCard": "Kaadi",
     "versusTextCardMatch": "Awọn kaadi ibamu",
@@ -51462,7 +53857,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "用四套西裝每一套贏。",
     "achievementDescription_horse_race_played": "開始賽馬。",
     "achievementDescription_impostor_role_master": "玩冒牌者嗰陣，用同一個玩家分別扮平民、冒牌者同臥底贏一場。",
-    "achievementDescription_minigame_explorer": "喺遊戲庫玩齊13款小遊戲。",
+    "achievementDescription_minigame_explorer": "喺遊戲庫玩齊17款小遊戲。",
     "achievementDescription_most_likely_legend": "發掘每個最有可能嘅提示。",
     "achievementDescription_never_100": "發掘100個我從來都冇提示過。",
     "achievementDescription_never_300": "發現300個我從來都冇提示過。",
@@ -51721,6 +54116,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "臂摔跤",
     "versusTextArmWrestleInfo": "將你嘅手肘放喺一張穩定嘅枱上面，握住雙手，然後嘗試將對方嘅手放低。如果痛就即刻停。",
     "versusTextBetPrompt": "你覺得邊個會贏？下你嘅賭注！",
+    "versusTextConnectFour": "四子連線",
+    "versusTextConnectFourInfo": "揀一欄落棋。打橫、打直或者打斜最先連到四粒就贏。",
+    "versusTextSlidingTicTacToe": "移動三子棋",
+    "versusTextSlidingTicTacToeInfo": "每人先擺三粒棋，之後最多再行五步。每步將自己一粒棋搬去任何空格。先連到三粒就贏。每人行晒八步都冇人連到三粒就打和。",
+    "versusTextSelectPiece": "揀一粒棋",
+    "versusTextSelectDestination": "揀一個空格",
+    "versusTextBrisca": "布里斯卡",
+    "versusTextBriscaInfo":
+      "每人三張牌，打三墩。有王牌就最大嗰張贏，冇就由第一張牌嗰個花色入面最大嗰張贏。贏嗰個下一墩先出。鬼牌大過所有牌；兩個都出鬼牌就先出嗰個贏。\n牌由大到細係：1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。贏得最多墩嗰個勝出。",
+    "versusTextBriscaTrump": "王牌花色",
+    "versusTextBriscaShowHand": "睇我啲牌",
+    "versusTextBriscaNextTrick": "下一墩",
+    "versusTextSecretSum": "秘密加數",
+    "versusTextSecretSumInfo": "每人暗中揀一個 1 至 3 嘅數，再估兩個數加埋係幾多（2 至 6）。估得最近嗰個贏，一樣近就打和。",
+    "versusTextSecretNumber": "秘密數字",
+    "versusTextTotalGuess": "估總數",
+    "versusTextConfirmChoice": "確認",
     "versusTextBoardMatch": "---- 同 ---- 喺 **** 入面對決",
     "versusTextCard": "卡",
     "versusTextCardMatch": "配對卡片",
@@ -51910,7 +54322,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_played": "Daj doxsaiq max.",
     "achievementDescription_impostor_role_master":
       "Youq Boux gyajok, yungh bouxguh'angq cungj ndeu guh boux bingzciengz, boux gyajok caeuq boux maeuqboemz lij yingz.",
-    "achievementDescription_minigame_explorer": "Guh'angq daengz 13 aen youxhi iq youq galereih.",
+    "achievementDescription_minigame_explorer": "Guh'angq daengz 17 aen youxhi iq youq galereih.",
     "achievementDescription_most_likely_legend": "Yawj daengz gij cam «Byawz ceiq miz ganj?».",
     "achievementDescription_never_100": "Yawj 100 aen cam «Gou mijcaengz...».",
     "achievementDescription_never_300": "Yawj 300 aen cam «Gou mijcaengz...».",
@@ -52175,6 +54587,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Cuengq gennou youq gwnz daiz maenh, song boux doxgaem fwngz, sawq aeu fwngz bouxwnq roengz. Danghnaeuz get, dingz sikhaek.",
     "versusTextBetPrompt": "Byawz ndaej gvaq? Cuengq gij cawjduz!",
+    "versusTextConnectFour": "Seiq aen diuz ndeu",
+    "versusTextConnectFourInfo":
+      "Bangx aen geiz ndeu roengz giz cung. Boux lawz guh baenz seiq aen geiz diuz ndeu, vangz, doengq roxnaeuz cengz, boux de ndaej gvaq.",
+    "versusTextSlidingTicTacToe": "Geiz sam aen yiengz ndaej",
+    "versusTextSlidingTicTacToeInfo":
+      "Moix boux buek sam aen geiz. Haenx haj baez daezlaeng, moix baez yiengz aen geiz bonjfaenh ndeu bae guengh hoengq. Sam aen diuz ndeu ndaej gv"
+      "aq. Moix boux guh baenz bet baez, dangh mbouj miz boux ndaej gvaq, bingz.",
+    "versusTextSelectPiece": "Cienj aen geiz ndeu",
+    "versusTextSelectDestination": "Cienj guengh hoengq",
+    "versusTextBrisca": "Brisca",
+    "versusTextBriscaInfo":
+      "Moix boux ndaej sam cieng baiz, guh sam baez. Baiz trump ceiq sang ndaej gvaq. Dangh mbouj miz trump, baiz ceiq sang doengz cungj baiz gonq n"
+      "daej gvaq. Boux ndaej hainduj baezlaeng. Joker gvaq baiz cungj; dangh song boux ok Joker, boux ok gonq ndaej.\nDaej sang daengz daemq: 1 › 3 "
+      "› 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Boux ndaej ceiq lai baez, boux de ndaej gvaq.",
+    "versusTextBriscaTrump": "Cungj trump",
+    "versusTextBriscaShowHand": "Hawj raeuz yawj baiz bonjfaenh",
+    "versusTextBriscaNextTrick": "Baezlaeng",
+    "versusTextSecretSum": "Suenq daengz ndaemz",
+    "versusTextSecretSumInfo":
+      "Moix boux cienj gij soq ndeu daej 1 daengz 3 mbouj hawj bouxwnq rox, caengh suenq daengz song soq daej 2 daengz 6. Gij soq caengh ceiq gyaenh"
+      " ndaej gvaq. Dangh gyaenh doengz ndeu, bingz.",
+    "versusTextSecretNumber": "Gij soq ndaemz",
+    "versusTextTotalGuess": "Caengh suenq daengz",
+    "versusTextConfirmChoice": "Yinhngeih",
     "versusTextBoardMatch": "---- caeuq ---- beijsaeq youq ****",
     "versusTextCard": "Baiz",
     "versusTextCardMatch": "Gij baiz doengz",
@@ -52389,7 +54825,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "四种花色均获胜。",
     "achievementDescription_horse_race_played": "开始一场赛马。",
     "achievementDescription_impostor_role_master": "在冒牌者游戏中，用同一位玩家分别以平民、冒牌者和潜伏者的身份获胜。",
-    "achievementDescription_minigame_explorer": "从游戏库中游玩全部13款小游戏。",
+    "achievementDescription_minigame_explorer": "从游戏库中游玩全部17款小游戏。",
     "achievementDescription_most_likely_legend": "发现每一个最有可能的提示。",
     "achievementDescription_never_100": "发现 100 个我从未有过的提示。",
     "achievementDescription_never_300": "发现 300 条我从来没有过的提示。",
@@ -52648,6 +55084,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "掰手腕",
     "versusTextArmWrestleInfo": "把手肘放在稳固的桌子上，双手相握，尝试压下对方的手。如果感到疼痛，请立即停止。",
     "versusTextBetPrompt": "你觉得谁会赢？快来下注！",
+    "versusTextConnectFour": "四子连线",
+    "versusTextConnectFourInfo": "选择一列落子。横向、纵向或斜向最先连成四子的人获胜。",
+    "versusTextSlidingTicTacToe": "移动三子棋",
+    "versusTextSlidingTicTacToeInfo": "每人先放三枚棋子，然后最多再走五步。每步把自己的一枚棋子移到任一空格。先连成三子即获胜。双方各走八步后仍无人连成三子，则为平局。",
+    "versusTextSelectPiece": "选择一枚棋子",
+    "versusTextSelectDestination": "选择一个空格",
+    "versusTextBrisca": "布里斯卡",
+    "versusTextBriscaInfo":
+      "每人三张牌，共打三墩。最大的将牌赢墩；没有将牌时，首出花色中最大的牌赢。赢墩者下一墩先出。王牌大过所有牌；若双方都打出王牌，先出者赢。\n牌从大到小为：1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。赢墩较多者获胜。",
+    "versusTextBriscaTrump": "将牌",
+    "versusTextBriscaShowHand": "查看我的手牌",
+    "versusTextBriscaNextTrick": "下一墩",
+    "versusTextSecretSum": "秘密求和",
+    "versusTextSecretSumInfo": "每人暗选一个 1 至 3 的数字，再猜两数之和（2 至 6）。最接近正确和数的人获胜；差距相同则为平局。",
+    "versusTextSecretNumber": "秘密数字",
+    "versusTextTotalGuess": "猜总和",
+    "versusTextConfirmChoice": "确认",
     "versusTextBoardMatch": "---- 和 ---- 将在 **** 中展开对决",
     "versusTextCard": "卡牌",
     "versusTextCardMatch": "卡牌配对",
@@ -52834,7 +55287,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "四種花色獲勝。",
     "achievementDescription_horse_race_played": "開始一場賽馬。",
     "achievementDescription_impostor_role_master": "在冒牌者遊戲中，用同一位玩家分別以平民、冒牌者和潛伏者的身分獲勝。",
-    "achievementDescription_minigame_explorer": "從遊戲庫遊玩全部13款小遊戲。",
+    "achievementDescription_minigame_explorer": "從遊戲庫遊玩全部17款小遊戲。",
     "achievementDescription_most_likely_legend": "發現每一個最有可能的提示。",
     "achievementDescription_never_100": "發現 100 個我從未有過的提示。",
     "achievementDescription_never_300": "發現 300 個我從來沒有過的提示。",
@@ -53076,6 +55529,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "扳手腕",
     "versusTextArmWrestleInfo": "把手肘放在穩固的桌子上，雙手相握，嘗試壓下對方的手。如果感到疼痛，請立即停止。",
     "versusTextBetPrompt": "你覺得誰會贏？快來下注！",
+    "versusTextConnectFour": "四子連線",
+    "versusTextConnectFourInfo": "選擇一欄落子。橫向、縱向或斜向最先連成四子的人獲勝。",
+    "versusTextSlidingTicTacToe": "移動三子棋",
+    "versusTextSlidingTicTacToeInfo": "每人先放三枚棋子，然後最多再走五步。每步把自己的一枚棋子移至任一空格。先連成三子獲勝。雙方各走八步後仍無人連成三子，則為平手。",
+    "versusTextSelectPiece": "選擇一枚棋子",
+    "versusTextSelectDestination": "選擇一個空格",
+    "versusTextBrisca": "布里斯卡",
+    "versusTextBriscaInfo":
+      "每人三張牌，共打三墩。最大的將牌贏墩；沒有將牌時，首出花色中最大的牌贏。贏墩者下一墩先出。鬼牌大過所有牌；若雙方都打出鬼牌，先出者贏。\n牌從大到小為：1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。贏墩較多者獲勝。",
+    "versusTextBriscaTrump": "將牌",
+    "versusTextBriscaShowHand": "查看我的手牌",
+    "versusTextBriscaNextTrick": "下一墩",
+    "versusTextSecretSum": "秘密求和",
+    "versusTextSecretSumInfo": "每人暗選一個 1 至 3 的數字，再猜兩數之和（2 至 6）。最接近正確總和的人獲勝；差距相同則為平手。",
+    "versusTextSecretNumber": "秘密數字",
+    "versusTextTotalGuess": "猜總和",
+    "versusTextConfirmChoice": "確認",
     "versusTextBoardMatch": "---- 和 ---- 將在 **** 中展開對決",
     "versusTextCard": "卡",
     "versusTextCardMatch": "卡牌配對",
@@ -53260,7 +55730,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Wina ngesudi ngayinye kwamane.",
     "achievementDescription_horse_race_played": "Qala umjaho wamahhashi.",
     "achievementDescription_impostor_role_master": "Ku-Impostor, nqoba ngomdlali oyedwa njengesakhamuzi, umkhohlisi nenhloli.",
-    "achievementDescription_minigame_explorer": "Dlala yonke imidlalo emincane engu-13 egalari.",
+    "achievementDescription_minigame_explorer": "Dlala yonke imidlalo emincane engu-17 egalari.",
     "achievementDescription_most_likely_legend": "Thola konke okungenzeka kakhulu ukwaziswa.",
     "achievementDescription_never_100": "Zitholele 100 Angikaze Ngake Ngake ngatshelwa.",
     "achievementDescription_never_300": "Zitholele 300 Angikaze Ngake Ngake ngatshelwa.",
@@ -53523,6 +55993,29 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Beka izindololwane zakho phezu kwetafula elizinzile, hlanganisa izandla bese uzama ukwehlisa isandla somunye umdlali. Yeka ngokushesha uma ku"
       "buhlungu.",
     "versusTextBetPrompt": "Ucabanga ukuthi ubani ozowina? Beka ukubheja kwakho!",
+    "versusTextConnectFour": "Okune emgqeni",
+    "versusTextConnectFourInfo": "Dedela ucezu kukholomu. Owokuqala ukuhlanganisa izingcezu ezine zivundlile, zime mpo noma zitsheke uyawina.",
+    "versusTextSlidingTicTacToe": "Umdlalo wezingcezu ezintathu ezinyakazayo",
+    "versusTextSlidingTicTacToeInfo":
+      "Beka izingcezu ezintathu umuntu ngamunye. Emathubeni amahlanu alandelayo, hambisa ucezu lwakho luye kunoma yiliphi isikwele esingenalutho. Iz"
+      "ingcezu ezintathu emgqeni ziyawina. Uma sekuphele amathuba ayisishiyagalombili umuntu ngamunye kungekho owinile, kuyalingana.",
+    "versusTextSelectPiece": "Khetha ucezu",
+    "versusTextSelectDestination": "Khetha isikwele esingenalutho",
+    "versusTextBrisca": "I-Brisca",
+    "versusTextBriscaInfo":
+      "Umuntu ngamunye uthola amakhadi amathathu, kudlalwe imizuliswano emithathu. Ikhadi le-trump eliphezulu liyawina. Uma lingekho, kuwina eliphez"
+      "ulu lohlobo lwekhadi lokuqala. Ophumelele uqala umzuliswano olandelayo. I-joker idlula wonke; uma bedlala ama-joker amabili, elokuqala liyawi"
+      "na.\nKusuka kweliphezulu kuye kweliphansi: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ophumelele imizuliswano eminingi uyawina.",
+    "versusTextBriscaTrump": "Uhlobo lwe-trump",
+    "versusTextBriscaShowHand": "Bonisa amakhadi ami",
+    "versusTextBriscaNextTrick": "Umzuliswano olandelayo",
+    "versusTextSecretSum": "Isamba esiyimfihlo",
+    "versusTextSecretSumInfo":
+      "Umuntu ngamunye ukhetha inombolo eyimfihlo kusuka ku-1 kuya ku-3, bese eqagela isamba salezo zinombolo ezimbili, kusuka ku-2 kuya ku-6. Owuso"
+      "ndele kakhulu uyawina. Uma beqhelelene ngokufanayo, kuyalingana.",
+    "versusTextSecretNumber": "Inombolo eyimfihlo",
+    "versusTextTotalGuess": "Qagela isamba",
+    "versusTextConfirmChoice": "Qinisekisa",
     "versusTextBoardMatch": "---- no ---- bancintisana ku-****",
     "versusTextCard": "Ikhadi",
     "versusTextCardMatch": "Amakhadi afanayo",

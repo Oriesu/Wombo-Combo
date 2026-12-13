@@ -30,6 +30,9 @@ import 'games/versus_card_match_screen.dart';
 import 'games/versus_precision_screen.dart';
 import 'games/versus_blackjack_screen.dart';
 import 'games/versus_dice_duel_screen.dart';
+import 'games/versus_line_games_screen.dart';
+import 'games/versus_brisca_screen.dart';
+import 'games/versus_secret_sum_screen.dart';
 
 export 'versus_challenge.dart' show VersusChallenge;
 import 'versus_challenge.dart';
@@ -231,6 +234,14 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
         VersusChallenge.blackjack => VersusBlackjackScreen(
           players: duelists, onNext: _nextRound, onBack: _exit),
         VersusChallenge.diceDuel => VersusDiceDuelScreen(
+          players: duelists, onNext: _nextRound, onBack: _exit),
+        VersusChallenge.connectFour => VersusLineGamesScreen(
+          connectFour: true, players: duelists, onNext: _nextRound, onBack: _exit),
+        VersusChallenge.slidingTicTacToe => VersusLineGamesScreen(
+          connectFour: false, players: duelists, onNext: _nextRound, onBack: _exit),
+        VersusChallenge.brisca => VersusBriscaScreen(
+          players: duelists, onNext: _nextRound, onBack: _exit),
+        VersusChallenge.secretSum => VersusSecretSumScreen(
           players: duelists, onNext: _nextRound, onBack: _exit),
         _ => VersusPhysicalChallengeScreen(
           title: challenge.title(text),

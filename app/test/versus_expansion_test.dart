@@ -1,0 +1,88 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
+import 'package:wombo_combo_test_target/achievements/achievement_progress.dart';
+import 'package:wombo_combo_test_target/achievements/achievement_remote_progress.dart';
+import 'package:wombo_combo_test_target/achievements/cloud_progress.dart';
+import 'package:wombo_combo_test_target/data/prompt_pool_indices.dart';
+import 'package:wombo_combo_test_target/data/prompt_pool_keys.dart';
+import 'package:wombo_combo_test_target/screens/versus/games/versus_secret_sum_screen.dart';
+import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
+import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  test('the four new Teams slots preserve previous prompt and Versus IDs', () {
+    const pool = PromptPoolKeys.equipos;
+    expect(VersusChallenge.values.skip(29).map((game) => game.name), ['connectFour', 'slidingTicTacToe', 'brisca', 'secretSum']);
+    expect(VersusChallenge.values.where((game) => game.onPhone).length, achievementTargets[AchievementKeys.minigameExplorer]);
+    for (var id = 0; id < teamsPreviousLength + 4; id++) {
+      final index = promptIndexFromStorage(pool, id)!;
+      expect(promptIndexForStorage(pool, index), id);
+      if (id < teamsPreviousLength) expect(index, id < teamsNewGameStart ? id : id + 4);
+      else expect(index, teamsNewGameStart + id - teamsPreviousLength);
+    }
+  });
+
+  test('upgrading a saved Teams cycle keeps the finale and adds all four games once', () async {
+    final pending = await upgradedTeamsPending([0, teamsPreviousLength - 1, 0, -1], (_) async => '1');
+    expect(pending.map((id) => promptIndexFromStorage(PromptPoolKeys.equipos, id)).toSet(), {
+      0, teamsPreviousLength + 3, for (var i = 0; i < 4; i++) teamsNewGameStart + i
+    });
+  });
+
+  test('only pre-expansion gallery completions survive the change to 17', () async {
+    final old = CloudProgress(lists: {galleryGamesKey: originalGalleryGames}).toJson()..remove('gallerySize');
+    expect(CloudProgress.fromJson(old).legacyGalleryComplete, isTrue);
+    final current = CloudProgress(lists: {galleryGamesKey: originalGalleryGames});
+    expect(CloudProgress.fromJson(current.toJson()).legacyGalleryComplete, isFalse);
+    SharedPreferences.setMockInitialValues({galleryGamesKey: originalGalleryGames.take(12).toList()});
+    final prefs = await SharedPreferences.getInstance();
+    expect(await preserveGalleryCompletion(prefs), isFalse);
+    await prefs.setStringList(galleryGamesKey, originalGalleryGames.toList());
+    expect(await preserveGalleryCompletion(prefs), isFalse);
+    SharedPreferences.setMockInitialValues({galleryGamesKey: originalGalleryGames.toList()});
+    expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isTrue);
+  });
+
+  test('Play Games with 13 configured steps waits for the seventeenth game', () {
+    const key = AchievementKeys.minigameExplorer;
+    for (final total in [13, 17]) {
+      final remote = AchievementSyncUpdate(steps: {key: 12});
+      expect(pendingAchievementUpdate(AchievementSyncUpdate(steps: {key: 16}), remote, galleryTarget: total).steps[key], total == 13 ? null : 16);
+      expect(pendingAchievementUpdate(AchievementSyncUpdate(steps: {key: 17}), remote, galleryTarget: total).steps[key], total);
+    }
+  });
+
+  for (final (guessA, guessB, outcome) in [(4, 6, 'Ana wins!'), (2, 4, 'Bea wins!'), (3, 5, 'Draw!')]) {
+    testWidgets('Secret sum hides the first choices and resolves $outcome', (tester) async {
+      await tester.pumpWidget(MaterialApp(home: VersusBannerHost(child: VersusSecretSumScreen(
+        players: const ['Ana', 'Bea'], onBack: () {}, onNext: () {}
+      ))));
+      Future<void> tap(Finder finder) async {
+        await tester.ensureVisible(finder);
+        await tester.tap(finder);
+        await tester.pumpAndSettle();
+      }
+      final chips = find.byType(ChoiceChip);
+      await tap(find.text('Start'));
+      Future<void> choose(int number, int guess) async {
+        expect(chips, findsNWidgets(8));
+        expect(tester.widgetList<ChoiceChip>(chips).every((chip) => !chip.selected), isTrue);
+        await tap(chips.at(number - 1));
+        await tap(chips.at(guess + 1));
+        await tap(find.text('Confirm'));
+      }
+      await choose(1, guessA);
+      expect(chips, findsNothing);
+      expect(find.text('1'), findsNothing);
+      await tap(find.text('Start'));
+      await choose(3, guessB);
+      expect(find.text('1 + 3 = 4'), findsOneWidget);
+      expect(find.text(outcome, findRichText: true), findsWidgets);
+    });
+  }
+}

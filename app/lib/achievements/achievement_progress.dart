@@ -8,6 +8,21 @@ import 'achievement_catalog.dart';
 
 const String discoveredPrefix = 'achievement_discovered_v1_';
 const String remainingPrefix = 'shared_prompt_pool_remaining_v3_';
+const galleryGamesKey = 'achievement_gallery_games_v1';
+const legacyGalleryKey = 'achievement_gallery_completed_before_expansion';
+const originalGalleryGames = <String>{
+  'ticTacToe', 'pong', 'memory', 'poker', 'wanted', 'tapRace', 'trafficLight', 'perfectTimer', 'higherLower', 'cardMatch', 'precision', 'blackjack', 'diceDuel'
+};
+
+Future<bool> preserveGalleryCompletion(SharedPreferences prefs) async {
+  final saved = prefs.getBool(legacyGalleryKey);
+  if (saved != null) return saved;
+  final played = prefs.getStringList(galleryGamesKey)?.toSet() ?? {};
+  final earned = played.containsAll(originalGalleryGames);
+  if (!await prefs.setBool(legacyGalleryKey, earned)) throw StateError('Could not save gallery achievement migration');
+  return earned;
+}
+
 const String playedModesKey = 'achievement_played_generic_modes_v1';
 const String legacyExplorerKey = 'achievement_party_explorer_legacy_v2';
 const String explorerMigrationKey = 'achievement_party_explorer_legacy_v3';

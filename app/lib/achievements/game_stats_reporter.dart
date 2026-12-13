@@ -46,13 +46,13 @@ abstract final class GameStatsReporter {
     'versus',
   };
 
-  /// Preserve the event schema and all 29 individual identifiers for future
+  /// Preserve the event schema and all individual identifiers for future
   /// configurations. Google displays only the total Versus match count.
   static const versusGroups = <String, String>{
     'rockPaper': 'classic', 'oddsEvens': 'classic', 'ticTacToe': 'classic',
-    'diceDuel': 'classic',
+    'diceDuel': 'classic', 'connectFour': 'classic', 'slidingTicTacToe': 'classic', 'secretSum': 'classic',
     'poker': 'cards', 'higherLower': 'cards', 'cardMatch': 'cards',
-    'blackjack': 'cards',
+    'blackjack': 'cards', 'brisca': 'cards',
     'pong': 'reaction', 'tapRace': 'reaction', 'trafficLight': 'reaction',
     'perfectTimer': 'reaction', 'precision': 'reaction',
     'memory': 'observation', 'wanted': 'observation',

@@ -58,6 +58,9 @@ class GamesScreen extends StatelessWidget {
     VersusChallenge.precision => 'ui_gps_fixed.webp',
     VersusChallenge.blackjack => 'ui_credit_card.webp',
     VersusChallenge.diceDuel => 'ui_casino.webp',
+    VersusChallenge.connectFour || VersusChallenge.slidingTicTacToe => 'ui_grid_on.webp',
+    VersusChallenge.brisca => 'ui_style.webp',
+    VersusChallenge.secretSum => 'ui_casino.webp',
     _ => 'ui_sports_esports.webp'
   };
 

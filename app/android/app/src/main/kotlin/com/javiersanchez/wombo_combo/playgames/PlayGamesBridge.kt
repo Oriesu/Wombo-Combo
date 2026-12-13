@@ -261,6 +261,7 @@ class PlayGamesBridge(
             }
             val unlock = linkedSetOf<String>()
             val steps = linkedMapOf<String, Int>()
+            var galleryTarget: Int? = null
             val keys = PlayGamesConfiguration.achievementKeysById(activity)
             val stale = task.result?.isStale == true
             try {
@@ -269,6 +270,7 @@ class PlayGamesBridge(
                     if (achievement.state == Achievement.STATE_UNLOCKED) unlock.add(key)
                     if (achievement.type == Achievement.TYPE_INCREMENTAL) {
                         steps[key] = achievement.currentSteps.coerceAtLeast(0)
+                        if (key == "minigame_explorer") galleryTarget = achievement.totalSteps
                     }
                 }
             } catch (error: Exception) {
@@ -291,6 +293,7 @@ class PlayGamesBridge(
                         "playerId" to owner,
                         "unlock" to unlock.toList(),
                         "steps" to steps,
+                        "galleryTarget" to galleryTarget,
                         "stale" to stale
                     ))
                 }

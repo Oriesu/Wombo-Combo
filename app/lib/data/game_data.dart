@@ -123,15 +123,11 @@ class GameData {
       }
       final entries = value.cast<String>().toList(growable: true);
       if (key == 'equipos') {
-        // In legacy JSON the 27 identical **** prompts occupy 18..44.
-        // Insert Blackjack and dice duel at 45 and 46, in the same
-        // alphabetical location as es_ES, until the catalogs are migrated.
-        final templates = entries.where((entry) => entry.contains('****'));
-        if (templates.length == 27) {
-          final localizedPrompt = templates.first;
-          entries.insertAll(45, <String>[localizedPrompt, localizedPrompt]);
+        final markers = entries.where((entry) => entry.contains('****')).length;
+        if (markers == 27 || markers == 29) {
+          final last = entries.lastIndexWhere((entry) => entry.contains('****'));
+          entries.insertAll(last + 1, List.filled(33 - markers, entries[last]));
         }
-        // Catalogs with 29 placeholders are already in sync.
       }
       result[key] = List<String>.unmodifiable(entries);
     }

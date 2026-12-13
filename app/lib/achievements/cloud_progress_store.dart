@@ -90,6 +90,7 @@ class CloudProgressStore {
         ..removeWhere((index) => isRetiredPromptIndex(key, index));
     }
     return CloudProgress(
+      legacyGalleryComplete: await preserveGalleryCompletion(prefs),
       lists: {
         for (final key in cloudListKeys)
           if (prefs.containsKey(key))
@@ -114,6 +115,7 @@ class CloudProgressStore {
     if (raw != null) merged = merged.merge(CloudProgress.fromJson(jsonDecode(raw)));
     await _require(prefs.setString(_pendingRestoreKey, jsonEncode(merged.toJson())));
 
+    if (merged.legacyGalleryComplete) await _require(prefs.setBool(legacyGalleryKey, true));
     final remoteClaims = merged.lists[cloudRemoteClaimedKey];
     if (remoteClaims != null) await _require(prefs.setStringList(cloudRemoteClaimedKey, remoteClaims.toList()..sort()));
     for (final entry in merged.lists.entries) {

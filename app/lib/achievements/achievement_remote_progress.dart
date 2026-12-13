@@ -1,10 +1,11 @@
 import 'achievement_catalog.dart';
 
 class RemoteAchievementSnapshot {
-  const RemoteAchievementSnapshot({required this.playerId, this.progress, this.stale = false});
+  const RemoteAchievementSnapshot({required this.playerId, this.progress, this.galleryTarget, this.stale = false});
 
   final String? playerId;
   final AchievementSyncUpdate? progress;
+  final int? galleryTarget;
   final bool stale;
 
   static RemoteAchievementSnapshot? fromPlatform(Map<String, Object?> data) {
@@ -23,7 +24,8 @@ class RemoteAchievementSnapshot {
       final target = item.target;
       if (target != null && count is int && count > 0) progress.steps[item.key] = count.clamp(0, target).toInt();
     }
-    return RemoteAchievementSnapshot(playerId: playerId, progress: progress, stale: data['stale'] == true);
+    final target = data['galleryTarget'];
+    return RemoteAchievementSnapshot(playerId: playerId, progress: progress, galleryTarget: target is int && target > 0 ? target : null, stale: data['stale'] == true);
   }
 }
 
@@ -54,7 +56,7 @@ class RemoteAchievementProgress {
       AchievementSyncUpdate()..merge(local)..merge(_progress);
 }
 
-AchievementSyncUpdate pendingAchievementUpdate(AchievementSyncUpdate local, AchievementSyncUpdate remote) {
+AchievementSyncUpdate pendingAchievementUpdate(AchievementSyncUpdate local, AchievementSyncUpdate remote, {int? galleryTarget}) {
   final pending = AchievementSyncUpdate();
   for (final item in achievementEntries) {
     if (item.isComplete(remote)) continue;
@@ -63,10 +65,12 @@ AchievementSyncUpdate pendingAchievementUpdate(AchievementSyncUpdate local, Achi
       if (target == null) {
         pending.unlock.add(item.key);
       } else {
-        pending.steps[item.key] = target;
+        pending.steps[item.key] = item.key == AchievementKeys.minigameExplorer ? galleryTarget ?? target : target;
       }
     } else if (item.target != null && (local.steps[item.key] ?? 0) > (remote.steps[item.key] ?? 0)) {
-      pending.steps[item.key] = local.steps[item.key]!;
+      final count = local.steps[item.key]!;
+      final supported = item.key == AchievementKeys.minigameExplorer && galleryTarget != null ? count.clamp(0, galleryTarget - 1).toInt() : count;
+      if (supported > (remote.steps[item.key] ?? 0)) pending.steps[item.key] = supported;
     }
   }
   return pending;
