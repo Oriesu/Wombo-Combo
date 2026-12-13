@@ -19,7 +19,7 @@ The proposed 43 visible stats comprise (seven slots remain available):
 - 6 prompt counters.
 - 7 game, generation and spin counters, including the bottle and fortune wheel.
 - 12 board cell counters (excluding start/end).
-- 1 Versus match counter covering all 29 modes. Individual identifiers are still sent, and local per-mode statistics are unchanged. Versus generation and play time remain separate metrics.
+- 1 Versus match counter covering all 33 modes. Individual identifiers are still sent, and local per-mode statistics are unchanged. Versus generation and play time remain separate metrics.
 
 Three event types use stable names and properties. Time is summed in seconds; progress is an absolute percentage from 0 to 100. No competitive stats are enabled by default.
 

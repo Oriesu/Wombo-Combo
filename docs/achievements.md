@@ -49,7 +49,7 @@ Standard achievements unlock when their condition is met. Incremental achievemen
 | `halloween_jokers` | The Four Jokers of the Apocalypse | Reveal all four Halloween jokers from both decks. | Incremental (4) | 40 | 35 | 18 | `CgkIrrqRrvASEAIQIg` |
 | `christmas_list_switch` | Christmas: Naughty or Nice? | Move a player between Santa's nice and naughty lists during Christmas. | Standard | 25 | 10 | 5 | `CgkIrrqRrvASEAIQIw` |
 | `easter_eggs` | Easter: Egg Hunter | Find all seven hidden eggs during Easter. | Incremental (7) | 100 | 45 | 23 | `CgkIrrqRrvASEAIQJA` |
-| `minigame_explorer` | Minigame Explorer | Play all 13 gallery minigames. | Incremental (13) | 60 | 35 | 18 | `CgkIrrqRrvASEAIQJg` |
+| `minigame_explorer` | Minigame Explorer | Play all 17 gallery minigames. | Incremental (17) | 60 | 35 | 18 | `CgkIrrqRrvASEAIQJg` |
 | `impostor_role_master` | Master of All Roles | Win as a civilian, impostor and infiltrator with the same player. | Incremental (3) | 40 | 20 | 10 | `CgkIrrqRrvASEAIQJQ` |
 | `filthy_rich` | Filthy Rich | Hold 1,000 in-game points at once. | Standard | 500 | 100 | 50 | `CgkIrrqRrvASEAIQJw` |
 
@@ -98,6 +98,8 @@ The local achievement list requests official artwork only for visible, unlocked 
 Keep native achievement identifiers stable. Both Android variants now use the 38 IDs from Play Games project `648636816686`. Maintain matching keys and types across platforms, localization files and remote configuration. Supply distinct 512 × 512 achievement icons for Play Games and opaque 1024 × 1024 images for Game Center.
 
 ## Google Play Games rewards
+
+Players who completed the original 13 gallery games before updating keep Minigame Explorer, including an earned but unclaimed reward. New completions require all 17 distinct gallery games. While a Play Games configuration still has 13 steps, the client holds incomplete progress below its final step until all 17 are played.
 
 For the reward budget, consult [Google Play Games achievements](https://developer.android.com/games/pgs/achievements) and [achievement integration](https://developer.android.com/games/pgs/integrate-achievements). The table lists draft rewards totaling 2,000 points (200,000 XP). Launching a distinct game from the gallery advances Minigame Explorer. Master of All Roles uses the highest number of distinct winning roles for one local player name. A resolved vote credits surviving members of the winning side. Ties and games finished without a determined winner do not award a role.
 

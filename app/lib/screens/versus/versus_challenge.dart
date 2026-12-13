@@ -30,7 +30,11 @@ enum VersusChallenge {
   objectFlirtDuel,
   floorRaceDuel,
   blackjack,
-  diceDuel;
+  diceDuel,
+  connectFour,
+  slidingTicTacToe,
+  brisca,
+  secretSum;
 
   bool get onPhone => this == VersusChallenge.ticTacToe ||
       this == VersusChallenge.pong || this == VersusChallenge.memory ||
@@ -42,7 +46,11 @@ enum VersusChallenge {
       this == VersusChallenge.cardMatch ||
       this == VersusChallenge.precision ||
       this == VersusChallenge.blackjack ||
-      this == VersusChallenge.diceDuel;
+      this == VersusChallenge.diceDuel ||
+      this == VersusChallenge.connectFour ||
+      this == VersusChallenge.slidingTicTacToe ||
+      this == VersusChallenge.brisca ||
+      this == VersusChallenge.secretSum;
 
   String title(VersusText text) => text.value(switch (this) {
     VersusChallenge.rockPaper => 'rockPaper',
@@ -73,7 +81,11 @@ enum VersusChallenge {
     VersusChallenge.objectFlirtDuel => 'objectFlirtDuel',
     VersusChallenge.floorRaceDuel => 'floorRaceDuel',
     VersusChallenge.blackjack => 'blackjack',
-    VersusChallenge.diceDuel => 'diceDuel'
+    VersusChallenge.diceDuel => 'diceDuel',
+    VersusChallenge.connectFour => 'connectFour',
+    VersusChallenge.slidingTicTacToe => 'slidingTicTacToe',
+    VersusChallenge.brisca => 'brisca',
+    VersusChallenge.secretSum => 'secretSum'
   });
 
   String instructions(VersusText text) => text.value(switch (this) {
@@ -95,6 +107,10 @@ enum VersusChallenge {
     VersusChallenge.floorRaceDuel => 'floorRaceDuelInfo',
     VersusChallenge.blackjack => 'blackjackInfo',
     VersusChallenge.diceDuel => 'diceDuelInfo',
+    VersusChallenge.connectFour => 'connectFourInfo',
+    VersusChallenge.slidingTicTacToe => 'slidingTicTacToeInfo',
+    VersusChallenge.brisca => 'briscaInfo',
+    VersusChallenge.secretSum => 'secretSumInfo',
     _ => ''
   });
 }

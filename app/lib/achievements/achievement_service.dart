@@ -8,6 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../common/event_theme.dart';
 import '../common/platform_configuration.dart';
 import '../data/game_data.dart';
+import '../screens/versus/versus_challenge.dart';
 import '../data/prompt_pool_indices.dart';
 import 'achievement_backend.dart';
 import 'reward_shop.dart';
@@ -363,10 +364,10 @@ class AchievementService extends ChangeNotifier {
 
   Future<void> recordGalleryMinigame(String game) => _enqueue(() async {
     await _ensureInitialized();
-    const key = 'achievement_gallery_games_v1';
-    final games = _prefs!.getStringList(key)?.toSet() ?? <String>{};
+    if (!VersusChallenge.values.any((challenge) => challenge.onPhone && challenge.name == game)) return;
+    final games = _prefs!.getStringList(galleryGamesKey)?.toSet() ?? <String>{};
     if (games.add(game)) {
-      await _prefs!.setStringList(key, games.toList());
+      await _prefs!.setStringList(galleryGamesKey, games.toList());
       await _syncRemote(_crossModeProgress());
     }
   });
@@ -388,9 +389,11 @@ class AchievementService extends ChangeNotifier {
       final pair = (jsonDecode(record) as List).cast<String>();
       (roles[pair.first] ??= <String>{}).add(pair.last);
     }
-    final games = _prefs!.getStringList('achievement_gallery_games_v1') ?? const <String>[];
+    final played = _prefs!.getStringList(galleryGamesKey)?.toSet() ?? {};
+    final games = VersusChallenge.values.where((challenge) => challenge.onPhone && played.contains(challenge.name));
     return AchievementSyncUpdate(steps: {
-      if (games.isNotEmpty) AchievementKeys.minigameExplorer: games.toSet().length,
+      if (_prefs!.getBool(legacyGalleryKey) == true) AchievementKeys.minigameExplorer: achievementTargets[AchievementKeys.minigameExplorer]!
+      else if (games.isNotEmpty) AchievementKeys.minigameExplorer: games.length,
       if (roles.isNotEmpty) AchievementKeys.impostorRoleMaster: roles.values.map((won) => won.length).reduce((a, b) => a > b ? a : b)
     });
   }
@@ -595,7 +598,7 @@ class AchievementService extends ChangeNotifier {
     final mergedLocal = await merged;
     var retry = save == null;
     if (remote != null && remote.progress != null && !remote.stale) {
-      if (!await AchievementBackend.sync(pendingAchievementUpdate(mergedLocal, remote.progress!), owner: owner)) {
+      if (!await AchievementBackend.sync(pendingAchievementUpdate(mergedLocal, remote.progress!, galleryTarget: remote.galleryTarget), owner: owner)) {
         _achievementDirty = true;
         retry = true;
       }
@@ -783,10 +786,15 @@ class AchievementService extends ChangeNotifier {
       return _decodePoolIndices(poolKey, raw, length);
     }
 
-    final remainingRaw = await AchievementBackend.readPool(_prefs!, '$remainingPrefix$poolKey');
+    final teams = poolKey == AchievementPoolKeys.teams;
+    final current = teams ? await AchievementBackend.readPool(_prefs!, teamsRemainingKey) : null;
+    final remainingRaw = current ?? await AchievementBackend.readPool(_prefs!, '$remainingPrefix$poolKey');
     if (remainingRaw == null || (!usesWebGameLayout && remainingRaw.isEmpty)) return <int>{};
 
-    final remaining = _decodePoolIndices(poolKey, remainingRaw, length);
+    final remaining = teams && current == null
+        ? (await upgradedTeamsPending(decodeAchievementIndexSet(remainingRaw, teamsPreviousLength), (key) => AchievementBackend.readPool(_prefs!, key)))
+            .map((id) => promptIndexFromStorage(poolKey, id)!).toSet()
+        : _decodePoolIndices(poolKey, remainingRaw, length);
     final discovered = <int>{
       for (var index = 0; index < length; index++)
         if (!remaining.contains(index)) index
@@ -814,6 +822,7 @@ class AchievementService extends ChangeNotifier {
   Future<void> _ensureInitialized() async {
     if (_initialized) return;
     _prefs = await SharedPreferences.getInstance();
+    await preserveGalleryCompletion(_prefs!);
     if (_prefs!.containsKey('reward_linked_players')) await _prefs!.remove('reward_linked_players');
     try {
       await _cloudStore.recoverPendingRestore();

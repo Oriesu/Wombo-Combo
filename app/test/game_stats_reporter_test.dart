@@ -43,8 +43,8 @@ void main() {
     final events = GameStatsReporter.activityEvents({
       for (final mode in VersusChallenge.values) 'versus:${mode.name}': 1,
     });
-    expect(events, hasLength(29));
-    expect(events.map((event) => event['metric']).toSet(), hasLength(29));
+    expect(events, hasLength(33));
+    expect(events.map((event) => event['metric']).toSet(), hasLength(33));
     expect(events.map((event) => event['versusGroup']).toSet(), hasLength(7));
   });
 }

@@ -83,8 +83,8 @@ GAMES = {
     "bottle": MODES["bottle"],
 }
 GROUPS = {
-    "classic": (["rockPaper", "oddsEvens", "ticTacToe", "diceDuel"], "icons/ui_grid_on.webp"),
-    "cards": (["poker", "higherLower", "cardMatch", "blackjack"], "icons/ui_style.webp"),
+    "classic": (["rockPaper", "oddsEvens", "ticTacToe", "diceDuel", "connectFour", "slidingTicTacToe", "secretSum"], "icons/ui_grid_on.webp"),
+    "cards": (["poker", "higherLower", "cardMatch", "blackjack", "brisca"], "icons/ui_style.webp"),
     "reaction": (["pong", "tapRace", "trafficLight", "perfectTimer", "precision"], "icons/ui_traffic.webp"),
     "observation": (["memory", "wanted"], "icons/ui_center_focus_strong.webp"),
     "physical": (["thumbWar", "armWrestle", "squatDuel", "pushUpDuel", "flexibilityDuel", "floorRaceDuel"], "icons/ui_gps_fixed.webp"),
@@ -142,7 +142,7 @@ def validate_runtime_schema():
     match = re.search(r"\bversusGroups\s*=\s*<String, String>\{([^}]+)\}", source)
     actual = dict(re.findall(r"'([^']+)':\s*'([^']+)'", match[1])) if match else {}
     expected = {mode: group for group, (members, _) in GROUPS.items() for mode in members}
-    if actual != expected or len(expected) != 29:
+    if actual != expected or len(expected) != 33:
         raise ValueError("Versus grouping and Dart reporter differ")
     enum_source = (APP / "lib" / "screens" / "versus" / "versus_challenge.dart").read_text(encoding="utf-8")
     enum_body = re.search(r"enum VersusChallenge\s*\{([^;]+);", enum_source)

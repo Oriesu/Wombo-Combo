@@ -227,7 +227,7 @@ const achievementTargets = <String, int>{
   AchievementKeys.never500: 500,
   AchievementKeys.impostor100: 100,
   AchievementKeys.halloweenJokers: 4,
-  AchievementKeys.minigameExplorer: 13,
+  AchievementKeys.minigameExplorer: 17,
   AchievementKeys.impostorRoleMaster: 3,
   AchievementKeys.easterEggs: 7
 };

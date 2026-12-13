@@ -21,7 +21,7 @@ const cloudRouletteLedgerKey = 'achievement_roulette_ledger_v1';
 
 const cloudListKeys = <String>{
   playedModesKey, jokersKey, eggsKey, horseSuitsKey, cloudClaimedKey, cloudRemoteClaimedKey,
-  'achievement_gallery_games_v1', 'achievement_impostor_role_wins_v1', cloudRouletteLedgerKey
+  galleryGamesKey, 'achievement_impostor_role_wins_v1', cloudRouletteLedgerKey
 };
 const cloudFlagKeys = <String>{
   legacyExplorerKey, explorerMigrationKey, womboStartedKey, womboFinishedKey, roulettePlayedKey,
@@ -106,7 +106,7 @@ class CloudAvatarSelection {
 
 class CloudProgress {
   CloudProgress({
-    Map<String, Set<String>>? lists, Set<String>? flags, Map<String, int>? purchases, this.richUnlocked = false,
+    Map<String, Set<String>>? lists, Set<String>? flags, Map<String, int>? purchases, this.richUnlocked = false, this.legacyGalleryComplete = false,
     Map<String, int>? playLedger, Map<String, CloudAvatarSelection>? avatars, Map<String, Set<int>>? discoveries
   }) : lists = lists ?? {}, flags = flags ?? {}, purchases = purchases ?? {}, playLedger = playLedger ?? {},
        avatars = avatars ?? {}, discoveries = discoveries ?? {};
@@ -114,7 +114,7 @@ class CloudProgress {
   final Map<String, Set<String>> lists;
   final Set<String> flags;
   final Map<String, int> purchases, playLedger;
-  final bool richUnlocked;
+  final bool richUnlocked, legacyGalleryComplete;
   final Map<String, CloudAvatarSelection> avatars;
   final Map<String, Set<int>> discoveries;
 
@@ -157,7 +157,9 @@ class CloudProgress {
         discoveries.keys.any((key) => !AchievementPoolKeys.all.contains(key)) || map['richUnlocked'] is! bool) {
       throw const FormatException('Unsupported cloud progress field');
     }
-    return CloudProgress(lists: lists, flags: flags, purchases: purchases, richUnlocked: map['richUnlocked'] as bool,
+    final legacyGallery = map['legacyGalleryComplete'] == true ||
+        (map['gallerySize'] == null && (lists[galleryGamesKey]?.containsAll(originalGalleryGames) ?? false));
+    return CloudProgress(lists: lists, flags: flags, purchases: purchases, richUnlocked: map['richUnlocked'] as bool, legacyGalleryComplete: legacyGallery,
       playLedger: ledger, avatars: avatars, discoveries: discoveries);
   }
 
@@ -166,6 +168,8 @@ class CloudProgress {
     'flags': flags.toList()..sort(),
     'purchases': _sorted(purchases),
     'richUnlocked': richUnlocked,
+    'gallerySize': achievementTargets[AchievementKeys.minigameExplorer],
+    if (legacyGalleryComplete) 'legacyGalleryComplete': true,
     'playLedger': _sorted(playLedger),
     'avatars': _sorted(avatars.map((key, value) => MapEntry(key, value.toJson()))),
     'discoveries': _sorted(discoveries.map((key, value) => MapEntry(key, value.toList()..sort())))
@@ -184,7 +188,7 @@ class CloudProgress {
     if (remoteClaims != null) remoteClaims.removeAll(locallyClaimed);
 
     return CloudProgress(
-      lists: combinedLists, flags: {...flags, ...other.flags},
+      lists: combinedLists, flags: {...flags, ...other.flags}, legacyGalleryComplete: legacyGalleryComplete || other.legacyGalleryComplete,
       purchases: mergeCloudCounters(purchases, other.purchases), richUnlocked: richUnlocked || other.richUnlocked,
       playLedger: mergeCloudCounters(playLedger, other.playLedger),
       avatars: {

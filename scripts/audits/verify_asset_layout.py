@@ -137,10 +137,11 @@ def verify_team_catalog(path):
     if not isinstance(teams, list) or any(not isinstance(entry, str) for entry in teams):
         raise ValueError(f"{path}: equipos must be a list of strings")
     markers = [index for index, entry in enumerate(teams) if "****" in entry]
-    if len(markers) != 29:
-        raise ValueError(f"{path}: expected 29 Teams minigame entries, got {len(markers)}")
-    if markers[-1] - markers[0] != 28:
-        raise ValueError(f"{path}: Teams minigame entries must be consecutive")
+    if len(markers) != 33:
+        raise ValueError(f"{path}: expected 33 Teams minigame entries, got {len(markers)}")
+    first = 14 if path.parent.parent.name == "ios" else 18
+    if markers != list(range(first, first + 33)):
+        raise ValueError(f"{path}: Teams minigame entries must match the Spanish catalog positions")
 
 
 def main():
