@@ -212,6 +212,39 @@ class CaptureTests(unittest.TestCase):
             capture.yo_nunca()
         emu.screen.assert_not_called()
 
+    def test_roulette_selects_points_and_verifies_balance_before_capturing(self):
+        emu = Mock()
+        emu.point.return_value = (10, 20)
+        capture = capture_play.Capture(emu, {
+            'add': 'Añadir', 'versusTextDiamond': 'diamante', 'rewardShop_balance': 'Saldo',
+            'placeYourBets': 'Hagan sus apuestas', 'spinRoulette': 'Girar', 'continueButton': 'Continuar',
+        }, Path('/tmp'), 1)
+        capture.home = Mock(return_value=[{'class': 'android.widget.EditText'}])
+        capture.check_players = Mock()
+        capture.clear_players = Mock()
+        capture.game = Mock()
+        capture.back = Mock()
+
+        capture.roulette()
+
+        capture.check_players.assert_called_once_with(('TestAndReview',))
+        capture.clear_players.assert_called_once_with()
+        capture.game.assert_called_once_with('gameDrinkRoulette')
+        self.assertEqual(emu.method_calls, [
+            call.tap({'class': 'android.widget.EditText'}),
+            call.shell('input', 'text', 'TestAndReview'),
+            call.hide_keyboard(),
+            call.press('Añadir'),
+            call.press('diamante'),
+            call.control('Saldo:', prefix=True),
+            call.press('Hagan sus apuestas: 17,', prefix=True),
+            call.control('Girar'),
+            call.point(emu.control.return_value),
+            call.screen(Path('/tmp/08_ruleta.png'), 'input tap 10 20; sleep 1.000; '),
+            call.control('Continuar'),
+            call.press('Continuar'),
+        ])
+
     def test_run_captures_both_variants_and_resets_rules(self):
         emu = Mock()
         capture = capture_play.Capture(emu, {'add': 'Add', 'startRace': 'Start', 'drawCard': 'Draw'}, Path('/tmp'), 1)

@@ -120,7 +120,7 @@ python3 -m scripts.achievements.verify_achievement_registry
 python3 -m scripts.events.import_eventos --help
 ```
 
-The capture locale list includes device tags for all Google Play store listing locales from `scripts/localization/play_locale_routes.py`. Achievement translation synchronization shares that mapping and the canonical UI routes. Screenshot output directories named `capturas_play_predeterminada/` or `capturas_google_play/` and local `fichas_play.csv` files are ignored regardless of the working directory.
+The capture locale list includes device tags for all Google Play store listing locales from `scripts/localization/play_locale_routes.py`. Achievement translation synchronization shares that mapping and the canonical UI routes. The roulette screenshot opens the points betting mode and captures the spin after placing a bet. Use a fresh output directory to regenerate older sets. Screenshot output directories named `capturas_play_predeterminada/` or `capturas_google_play/` and local `fichas_play.csv` files are ignored regardless of the working directory.
 
 
 ## Local Android and Web execution
