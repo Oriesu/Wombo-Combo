@@ -6,6 +6,7 @@ import '../achievements/game_statistics.dart';
 import '../achievements/reward_shop.dart';
 import '../common/event_theme.dart';
 import '../common/layout_metrics.dart';
+import '../common/platform_configuration.dart';
 import '../common/screen_components.dart';
 import '../data/prompt_pool_keys.dart';
 import '../l10n/l10n.dart';
@@ -127,7 +128,7 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
       ('terriblesDecisiones', l.gameTerribleDecisions), ('verdadReto', l.gameTruthDare),
       ('oneTwoThree', l.game321Drink), ('equipos', l.teams),
       ('impostor', l.gameImpostor), ('horseRace', l.gameHorseRace),
-      ('roulette:shots', '${l.gameDrinkRoulette} · Shots'),
+      if (!usesIosTarget) ('roulette:shots', '${l.gameDrinkRoulette} · Shots'),
       ('roulette:diamonds', '${l.gameDrinkRoulette} · ${l.versusText('diamond')}'),
       ('roulette:forFun', '${l.gameDrinkRoulette} · For fun'),
       ('versus', l.versusText('versus')), ('womboCombo', l.gameWomboCombo),

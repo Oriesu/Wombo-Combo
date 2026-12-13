@@ -8,6 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../common/event_theme.dart';
 import '../common/platform_configuration.dart';
 import '../data/game_data.dart';
+import '../data/prompt_pool_indices.dart';
 import 'achievement_backend.dart';
 import 'reward_shop.dart';
 import 'achievement_catalog.dart';
@@ -311,7 +312,7 @@ class AchievementService extends ChangeNotifier {
       final discovered = await _readDiscovered(poolKey, length);
       if (!discovered.add(index)) return;
 
-      await AchievementBackend.writePool(_prefs!, '$discoveredPrefix$poolKey', jsonEncode(discovered.toList()..sort()));
+      await AchievementBackend.writePool(_prefs!, '$discoveredPrefix$poolKey', _encodedDiscovered(poolKey, discovered));
 
       if (!usesWebGameLayout) {
         await _syncRemote(AchievementRules.forPromptPool(poolKey: poolKey, discovered: discovered.length, total: length));
@@ -779,26 +780,30 @@ class AchievementService extends ChangeNotifier {
   Future<Set<int>> _readDiscovered(String poolKey, int length) async {
     final raw = await AchievementBackend.readPool(_prefs!, '$discoveredPrefix$poolKey');
     if (raw != null && (usesWebGameLayout || raw.isNotEmpty)) {
-      return _decodeIndexSet(raw, length);
+      return _decodePoolIndices(poolKey, raw, length);
     }
 
     final remainingRaw = await AchievementBackend.readPool(_prefs!, '$remainingPrefix$poolKey');
     if (remainingRaw == null || (!usesWebGameLayout && remainingRaw.isEmpty)) return <int>{};
 
-    final remaining = _decodeIndexSet(remainingRaw, length);
+    final remaining = _decodePoolIndices(poolKey, remainingRaw, length);
     final discovered = <int>{
       for (var index = 0; index < length; index++)
         if (!remaining.contains(index)) index
     };
 
     if (usesWebGameLayout || discovered.isNotEmpty) {
-      await AchievementBackend.writePool(_prefs!, '$discoveredPrefix$poolKey', jsonEncode(discovered.toList()..sort()));
+      await AchievementBackend.writePool(_prefs!, '$discoveredPrefix$poolKey', _encodedDiscovered(poolKey, discovered));
     }
 
     return discovered;
   }
 
-  Set<int> _decodeIndexSet(String raw, int length) => decodeAchievementIndexSet(raw, length);
+  Set<int> _decodePoolIndices(String poolKey, String raw, int length) => decodeAchievementIndexSet(raw, length + 1)
+    .map((index) => promptIndexFromStorage(poolKey, index)).whereType<int>().where((index) => index < length).toSet();
+
+  String _encodedDiscovered(String poolKey, Set<int> discovered) =>
+      jsonEncode(discovered.map((index) => promptIndexForStorage(poolKey, index)).toList()..sort());
 
   Map<String, int> _poolLengths() => achievementPoolLengths();
 

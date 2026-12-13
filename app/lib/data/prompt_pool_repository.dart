@@ -7,6 +7,7 @@ import '../common/platform_widget_store.dart';
 
 import '../achievements/achievement_service.dart';
 
+import 'prompt_pool_indices.dart';
 import 'prompt_pool_keys.dart';
 
 export 'prompt_pool_keys.dart';
@@ -98,8 +99,8 @@ class PromptPoolRepository {
       if (decoded is List) {
         final seen = <int>{};
         final remaining = <int>[
-          for (final value in decoded)
-            if (value is int && value >= 0 && value < length && seen.add(value))
+          for (final value in decoded.whereType<int>().map((index) => promptIndexFromStorage(poolKey, index)).whereType<int>())
+            if (value >= 0 && value < length && seen.add(value))
               value
         ];
         await _migrateTeamsAlphabetical(poolKey, length, remaining, hadSavedPool: true);
@@ -161,6 +162,7 @@ class PromptPoolRepository {
   }
 
   Future<void> _persist(String poolKey, List<int> remaining) async {
-    await PlatformWidgetStore.setString(storageKey(poolKey), jsonEncode(remaining));
+    final stored = remaining.map((index) => promptIndexForStorage(poolKey, index)).toList();
+    await PlatformWidgetStore.setString(storageKey(poolKey), jsonEncode(stored));
   }
 }

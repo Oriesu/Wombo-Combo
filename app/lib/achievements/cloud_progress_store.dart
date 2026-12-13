@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../data/prompt_pool_indices.dart';
 import 'achievement_backend.dart';
 import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
@@ -85,7 +86,8 @@ class CloudProgressStore {
     for (final key in AchievementPoolKeys.all) {
       final raw = await AchievementBackend.readPool(prefs, '$discoveredPrefix$key');
       if (raw == null) continue;
-      discoveries[key] = decodeAchievementIndexSet(raw, 9007199254740991);
+      discoveries[key] = decodeAchievementIndexSet(raw, 9007199254740991)
+        ..removeWhere((index) => isRetiredPromptIndex(key, index));
     }
     return CloudProgress(
       lists: {
@@ -131,6 +133,7 @@ class CloudProgressStore {
       final key = '$discoveredPrefix${entry.key}';
       final current = await AchievementBackend.readPool(prefs, key);
       final combined = {...entry.value, if (current != null) ...decodeAchievementIndexSet(current, 9007199254740991)};
+      combined.removeWhere((index) => isRetiredPromptIndex(entry.key, index));
       await AchievementBackend.writePool(prefs, key, jsonEncode(combined.toList()..sort()));
     }
     await AchievementBackend.mergeWidgetEggs(prefs);

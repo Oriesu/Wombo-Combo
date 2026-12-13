@@ -7,6 +7,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/common/app_assets.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
+import 'package:wombo_combo_test_target/data/prompt_pool_indices.dart';
+import 'package:wombo_combo_test_target/data/prompt_pool_keys.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
 import 'package:wombo_combo_test_target/screens/wombo_combo/wombo_combo_logic.dart';
 
@@ -52,6 +54,17 @@ void main() {
     addTearDown(logic.dispose);
     expect(logic.withAlcohol, !usesIosTarget);
     expect(logic.boardConfig.any((cell) => cell.type.name == 'drinkAction'), !usesIosTarget);
+  });
+
+  test('removing the iOS truth preserves the identity of stored indices', () async {
+    await GameData.loadForLocale(const Locale('es', 'ES'));
+    const key = PromptPoolKeys.verdades;
+    expect(promptIndexFromStorage(key, 174), 174);
+    expect(promptIndexFromStorage(key, 175), usesIosTarget ? null : 175);
+    expect(promptIndexFromStorage(key, 176), usesIosTarget ? 175 : 176);
+    expect(promptIndexForStorage(key, 175), usesIosTarget ? 176 : 175);
+    expect(promptIndexFromStorage(PromptPoolKeys.retos, 175), 175);
+    expect(GameData.verdades.length, usesIosTarget ? 180 : 183);
   });
 
   test('current dare catalogs preserve every entry in order', () async {

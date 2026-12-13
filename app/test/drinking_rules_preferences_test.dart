@@ -182,7 +182,8 @@ void main() {
       }
       if (usesIosTarget) {
         for (final key in [
-          'cellRuleTitle', 'everyoneFinishesDrink', 'drinkActionTitle', 'achievementTitle_wombo_combo_rulebook', 'frikiQuestionPenalty'
+          'cellRuleTitle', 'everyoneFinishesDrink', 'drinkActionTitle', 'achievementTitle_wombo_combo_rulebook', 'frikiQuestionPenalty',
+          'drinkingRules', 'losingTeamDrinks', 'drinkForEachMissing', 'sipCount'
         ]) {
           expect(labels?[key], isNull, reason: '$tag/$key');
           expect(gameLocalizationOverrides[tag]?[key], isNull, reason: '$tag/$key');
@@ -191,15 +192,16 @@ void main() {
     }
   });
 
-  test('a confirmed drinking rules preference survives initialization', () async {
-    SharedPreferences.setMockInitialValues({});
+  test('iOS ignores an enabled legacy drinking preference', () async {
+    SharedPreferences.setMockInitialValues({AppDrinkingRulesController.storageKey: true});
     final controller = AppDrinkingRulesController.instance;
     await controller.initialize();
+    expect(controller.enabled, !usesIosTarget);
     await controller.setEnabled(!usesIosTarget);
     await controller.initialize();
     expect(controller.enabled, !usesIosTarget);
     await controller.setEnabled(usesIosTarget);
     await controller.initialize();
-    expect(controller.enabled, usesIosTarget);
+    expect(controller.enabled, isFalse);
   });
 }

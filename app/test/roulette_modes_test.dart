@@ -1,11 +1,13 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/screens/ruleta/ruleta_logic.dart';
 import 'package:wombo_combo_test_target/achievements/cloud_progress.dart';
 
 void main() {
-  test('shots retain the original four denominations', () {
-    final logic = RuletaLogic(['Ana', 'Luis']);
-    expect(logic.valoresFichas, {'1': 1, '2': 2, '3': 3, 'hidalgo': 1});
+  test('only platforms with Shots can use its original chip denominations', () {
+    final logic = RuletaLogic(['Ana', 'Luis'], mode: RouletteMode.shots);
+    expect(logic.mode, usesIosTarget ? RouletteMode.forFun : RouletteMode.shots);
+    expect(logic.valoresFichas, usesIosTarget ? {'1': 1, '5': 5, '25': 25, '100': 100} : {'1': 1, '2': 2, '3': 3, 'hidalgo': 1});
     expect(logic.hasPlayers, isTrue);
   });
 
@@ -77,7 +79,7 @@ void main() {
 
   test('for fun and shots do not have a wallet limit', () {
     expect(RuletaLogic([], mode: RouletteMode.forFun).canAffordChip('100', 0), isTrue);
-    expect(RuletaLogic([]).canAffordChip('hidalgo', 0), isTrue);
+    expect(RuletaLogic([]).canAffordChip('hidalgo', 0), !usesIosTarget);
   });
 
   test('cloud merges count each signed roulette settlement exactly once', () {

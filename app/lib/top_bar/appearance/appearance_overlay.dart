@@ -6,6 +6,7 @@ import '../../common/app_accessibility.dart';
 import '../../common/horizontal_scroll_region.dart';
 import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
+import '../../common/platform_configuration.dart';
 import '../audio/app_audio_controller.dart';
 import '../dark_mode/app_dark_mode_controller.dart';
 import '../first_visit_notices.dart';
@@ -88,7 +89,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
         _events.applyPreferences(eventsEnabled: _draftEvents,
           lightColor: _interfaceDraft, darkColor: _darkDraft, buttonColors: _buttonDrafts),
         if (_dark.darkPreview.value != null) _dark.setEnabled(_dark.effectiveEnabled),
-        if (_drinkingRules.enabled != _draftDrinkingRules) _drinkingRules.setEnabled(_draftDrinkingRules)
+        if (!usesIosTarget && _drinkingRules.enabled != _draftDrinkingRules) _drinkingRules.setEnabled(_draftDrinkingRules)
       ]);
     } finally {
       if (mounted) setState(() => _saving = false);
@@ -228,7 +229,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                         _updateColorPreview();
                       }
                     ),
-                    compatibleSwitchTile(context: context,
+                    if (!usesIosTarget) compatibleSwitchTile(context: context,
                       contentPadding: EdgeInsets.zero,
                       title: Text(context.l10n.drinkingRules, style: TextStyle(color: titleColor)),
                       value: _draftDrinkingRules,

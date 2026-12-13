@@ -72,9 +72,11 @@ Future<RouletteMode?> showRouletteModeOverlay(BuildContext context) async {
                             child: Row(
                               crossAxisAlignment: CrossAxisAlignment.stretch,
                               children: [
-                                button(RouletteMode.shots, LightButtonTone.first,
-                                  const Text('Shots', textAlign: TextAlign.center)),
-                                const SizedBox(width: 12),
+                                if (!usesIosTarget) ...[
+                                  button(RouletteMode.shots, LightButtonTone.first,
+                                    const Text('Shots', textAlign: TextAlign.center)),
+                                  const SizedBox(width: 12)
+                                ],
                                 button(RouletteMode.diamonds, LightButtonTone.second,
                                   Opacity(
                                     opacity: enabled ? 1 : 0.35,
@@ -143,15 +145,17 @@ class _RouletteModeEntryState extends State<RouletteModeEntry> {
 class RuletaScreen extends StatefulWidget {
   final List<String> players;
   final RouletteMode mode;
-  const RuletaScreen({super.key, required this.players, this.mode = RouletteMode.shots});
+  const RuletaScreen({super.key, required this.players, this.mode = RouletteMode.defaultMode});
 
   @override
   RuletaScreenState createState() => RuletaScreenState();
 }
 
 class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScreen> {
+  RouletteMode get _mode => widget.mode.availableMode;
+
   @override
-  String get statisticsMode => 'roulette:${widget.mode.name}';
+  String get statisticsMode => 'roulette:${_mode.name}';
 
   static const String _rouletteCommonAsset = 'assets/ruletas/roulette_common.webp';
   static const List<String> _rouletteAssetsToPreload = <String>[
@@ -178,8 +182,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   @override
   void initState() {
     super.initState();
-    logic = RuletaLogic(widget.players, mode: widget.mode);
-    if (widget.mode == RouletteMode.diamonds) {
+    logic = RuletaLogic(widget.players, mode: _mode);
+    if (_mode == RouletteMode.diamonds) {
       AchievementService.instance.addListener(_onBalanceChanged);
       _onBalanceChanged();
     }
@@ -231,7 +235,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
 
   @override
   void dispose() {
-    if (widget.mode == RouletteMode.diamonds) {
+    if (_mode == RouletteMode.diamonds) {
       AchievementService.instance.removeListener(_onBalanceChanged);
     }
     AppAudioController.instance.stopRouletteTicks();
@@ -397,7 +401,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                         )
                       )
                     ],
-                    if (widget.mode == RouletteMode.diamonds)
+                    if (_mode == RouletteMode.diamonds)
                       Flexible(child: FittedBox(
                         fit: BoxFit.scaleDown,
                         child: Row(mainAxisSize: MainAxisSize.min, children: [
@@ -1083,7 +1087,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
 
   Widget _buildControles() {
     final canSpin = logic.todosHanApostado() && !logic.ruletaGirando &&
-        (widget.mode != RouletteMode.diamonds || (_balance ?? 0) >= logic.totalStake);
+        (_mode != RouletteMode.diamonds || (_balance ?? 0) >= logic.totalStake);
     final canPrevious = !logic.esPrimerJugador() && !logic.ruletaGirando;
     final canNext = logic.puedePasarSiguiente() && !logic.ruletaGirando;
 
@@ -1141,7 +1145,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
 
   Future<void> _girarRuleta() async {
     if (logic.ruletaGirando || !logic.todosHanApostado()) return;
-    if (widget.mode == RouletteMode.diamonds && logic.totalStake > (_balance ?? 0)) {
+    if (_mode == RouletteMode.diamonds && logic.totalStake > (_balance ?? 0)) {
       _showBalanceMessage();
       return;
     }
@@ -1153,7 +1157,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
       final resultado = logic.girarRuleta();
       numero = resultado['numero'] as int;
       color = resultado['color'] as String;
-      if (widget.mode == RouletteMode.diamonds) {
+      if (_mode == RouletteMode.diamonds) {
         final accepted = await AchievementService.instance.settleRouletteRound(
           roundId: newCloudId(), stake: logic.totalStake, net: logic.netForResult(numero, color));
         if (!mounted) return;
