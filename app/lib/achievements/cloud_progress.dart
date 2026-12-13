@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:math' as math;
 
 import '../common/drinking_prompts.dart';
+import '../data/prompt_pool_indices.dart';
 import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
 import 'reward_shop.dart';
@@ -150,7 +151,7 @@ class CloudProgress {
     }
     final discoveries = rawDiscoveries.map((key, value) {
       if (value is! List) throw const FormatException('Invalid discovery list');
-      return MapEntry(key, value.map(_count).toSet());
+      return MapEntry(key, value.map(_count).where((index) => !isRetiredPromptIndex(key, index)).toSet());
     });
     if (lists.keys.any((key) => !cloudListKeys.contains(key)) || flags.any((key) => !cloudFlagKeys.contains(key)) ||
         discoveries.keys.any((key) => !AchievementPoolKeys.all.contains(key)) || map['richUnlocked'] is! bool) {

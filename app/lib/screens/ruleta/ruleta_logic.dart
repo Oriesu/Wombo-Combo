@@ -1,9 +1,15 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import '../../common/platform_configuration.dart';
 import '../../l10n/app_localizations.dart';
 
-enum RouletteMode { shots, diamonds, forFun }
+enum RouletteMode {
+  shots, diamonds, forFun;
+
+  static const defaultMode = usesIosTarget ? forFun : shots;
+  RouletteMode get availableMode => usesIosTarget && this == shots ? forFun : this;
+}
 
 class Apuesta {
   String tipo;
@@ -44,8 +50,8 @@ class RuletaLogic {
       ? const {'1': 1, '5': 5, '25': 25, '100': 100}
       : const {'1': 1, '2': 2, '3': 3, 'hidalgo': 1};
 
-  RuletaLogic(List<String> players, {this.mode = RouletteMode.shots})
-      : players = List<String>.of(players) {
+  RuletaLogic(List<String> players, {RouletteMode mode = RouletteMode.defaultMode})
+      : mode = mode.availableMode, players = List<String>.of(players) {
     for (final player in this.players) {
       apuestas[player] = [];
     }

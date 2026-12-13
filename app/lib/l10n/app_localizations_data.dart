@@ -267,10 +267,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Trek ’n kaart",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Drink op!",
-    "drinkForEachMissing": "Drink vir elkeen wat jy mis",
-    "drinkingRules": "Drinkreëls",
-    "drinksHidalgos": <String, String>{"=1": "DRINK 1 GLAS", "other": "DRINK {count} GLASE"},
-    "drinksSips": <String, String>{"=1": "DRINK 1 SLUK", "other": "DRINK {count} SLUKKE"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Drink vir elkeen wat jy mis",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drinkreëls",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "DRINK 1 GLAS", "other": "DRINK {count} GLASE"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "DRINK 1 SLUK", "other": "DRINK {count} SLUKKE"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Drink nou!",
     "duplicateName": "Hierdie naam bestaan reeds",
@@ -293,7 +297,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Waarheid of Waag",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ek het nog nooit",
-    "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} glase"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} glase"},
     "homeWidgetFirstLaunch": "Maak die app een keer oop om die legstuk te aktiveer",
     "horseRaceProgressA11y": "{suit}: fase {position} van {total}",
     "impostorTextAllImpostorsFound": "Alle bedrieërs is gevind!",
@@ -348,7 +353,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Stemuitslae",
     "impostorTextVotingTie": "Das: niemand word uitgeskakel nie.",
     "lastPlayer": "Laaste speler",
-    "losingTeamDrinks": "Die verloorspan drink",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Die verloorspan drink",
     "managePlayers": "Bestuur spelers",
     "managePlayersButton": "Bestuur spelers",
     "manageTeam": "Bestuur span",
@@ -366,7 +372,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Spelers:",
     "playersReady": <String, String>{"=1": "1 speler gereed", "other": "{count} spelers gereed"},
     "playerWon": "{player} het die spel gewen",
-    "preferenceExplanation": "Almal antwoord; die minderheid drink",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Almal antwoord; die minderheid drink",
     "preferenceTitle": "Wat sou jy eerder doen?",
     "previous": "Vorige",
     "privacyOptionsTooltip": "Privaatheid opsies",
@@ -416,8 +423,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2de dosyn",
     "rouletteThirdDozen": "3de dosyn",
     "secondsRemaining": "sekondes oor",
-    "selectedPlayerDrinks": "Die gekose speler drink",
-    "sipCount": <String, String>{"=1": "1 sluk", "other": "{count} slukke"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Die gekose speler drink",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 sluk", "other": "{count} slukke"},
     "skipTimer": "Slaan tydhouer oor",
     "spinRoulette": "Draai die roulette",
     "startRace": "Begin wedren",
@@ -436,7 +445,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tik om oor te slaan",
     "teams": "Spanne",
     "thanksForPlaying": "Dankie dat julle Wombo Combo gespeel het!",
-    "thoseWhoDidDrink": "Dié wat dit gedoen het of aan wie dit gedoen is, drink! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Dié wat dit gedoen het of aan wie dit gedoen is, drink! 🍻",
     "timeUp": "Tyd is verby!",
     "truthTitle": "Waarheid",
     "truthUpper": "WAARHEID",
@@ -581,8 +591,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Wag...",
     "webLoadGamesFailed": "Kon nie speletjies laai nie. Gaan jou verbinding na.",
     "whatDoYouPreferUpper": "WAT SOU JY EERDER DOEN?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "WEN 1 GLAS OM UIT TE DEEL", "other": "WEN {count} GLASE OM UIT TE DEEL"},
-    "winsSipsToDistribute": <String, String>{"=1": "WEN 1 SLUK OM UIT TE DEEL", "other": "WEN {count} SLUKKE OM UIT TE DEEL"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "WEN 1 GLAS OM UIT TE DEEL", "other": "WEN {count} GLASE OM UIT TE DEEL"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "WEN 1 SLUK OM UIT TE DEEL", "other": "WEN {count} SLUKKE OM UIT TE DEEL"},
     "yoNuncaUpper": "EK HET NOG NOOIT",
     "rewardShop_reorderPlayers": "Verander die volgorde van spelers",
     "rewardShop_statistics": "Spelstatistiek",
@@ -730,10 +742,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Yi krataa",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Nom wie!",
-    "drinkForEachMissing": "Nom biara a woantumi anka ho",
-    "drinkingRules": "Nsa nom ho mmara",
-    "drinksHidalgos": <String, String>{"=1": "NOM KURUWA 1", "other": "NOM KURUWA {count}"},
-    "drinksSips": <String, String>{"=1": "NOM KETEWA 1", "other": "NOM KETEWA {count}"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Nom biara a woantumi anka ho",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Nsa nom ho mmara",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "NOM KURUWA 1", "other": "NOM KURUWA {count}"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "NOM KETEWA 1", "other": "NOM KETEWA {count}"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Nom!",
     "duplicateName": "Saa din yi wɔ hɔ dedaw",
@@ -756,7 +772,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Nokware anaa akokoduru",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Mennyɛɛ da",
-    "hidalgoCount": <String, String>{"=1": "kuruwa 1", "other": "kuruwa {count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "kuruwa 1", "other": "kuruwa {count}"},
     "homeWidgetFirstLaunch": "Bue app no pɛn baako na widget no nyɛ adwuma",
     "horseRaceProgressA11y": "{suit}: ɔfa {position} wɔ {total} mu",
     "impostorTextAllImpostorsFound": "Wohuu atorofo nyinaa!",
@@ -812,7 +829,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Nea efii abatow mu bae",
     "impostorTextVotingTie": "Tie: obiara nnyi mfi hɔ.",
     "lastPlayer": "Agofoni a ɔtwa to",
-    "losingTeamDrinks": "Kuw a edi nkogu no nom",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Kuw a edi nkogu no nom",
     "managePlayers": "Hwɛ agofomma so",
     "managePlayersButton": "Hwɛ agofomma so",
     "manageTeam": "Hwɛ kuw no so",
@@ -830,7 +848,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Agofomma:",
     "playersReady": <String, String>{"=1": "agofoni 1 ayɛ krado", "other": "agofomma {count} ayɛ krado"},
     "playerWon": "{player} adi agodie no nkonim",
-    "preferenceExplanation": "Obiara bua; kuw ketewa no nom",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Obiara bua; kuw ketewa no nom",
     "preferenceTitle": "Deɛn na wopɛ?",
     "previous": "Nea atwam",
     "privacyOptionsTooltip": "Kokoam nsɛm a wobetumi apaw",
@@ -880,8 +899,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Dɔzen 2",
     "rouletteThirdDozen": "Dɔzen 3",
     "secondsRemaining": "sikani aka",
-    "selectedPlayerDrinks": "Agofoni a wɔapaw no nom",
-    "sipCount": <String, String>{"=1": "nom ketewa 1", "other": "nom ketewa {count}"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Agofoni a wɔapaw no nom",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "nom ketewa 1", "other": "nom ketewa {count}"},
     "skipTimer": "Twa berekan no",
     "spinRoulette": "Dane roulette no",
     "startRace": "Fi mmirika no ase",
@@ -900,7 +921,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Mia na twa",
     "teams": "Akuw",
     "thanksForPlaying": "Yɛda wo ase sɛ wodii Wombo Combo!",
-    "thoseWhoDidDrink": "Wɔn a wɔayɛ no anaa wɔayɛ no wɔ wɔn so no nom! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Wɔn a wɔayɛ no anaa wɔayɛ no wɔ wɔn so no nom! 🍻",
     "timeUp": "Bere no asa!",
     "truthTitle": "Nokware",
     "truthUpper": "NOKWARE",
@@ -1048,8 +1070,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Twɛn...",
     "webLoadGamesFailed": "Na entumi mfa agodie ahorow nhyɛ mu. Hwɛ wo nkitahodi no.",
     "whatDoYouPreferUpper": "DEƐN NA WOPƐ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "NYA KURUWA 1 MA WO MPAE MU", "other": "NYA KURUWA {count} MA WO MPAE MU"},
-    "winsSipsToDistribute": <String, String>{"=1": "NYA NOM KETEWA 1 MA WO MPAE MU", "other": "NYA NOM KETEWA {count} MA WO MPAE MU"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "NYA KURUWA 1 MA WO MPAE MU", "other": "NYA KURUWA {count} MA WO MPAE MU"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "NYA NOM KETEWA 1 MA WO MPAE MU", "other": "NYA NOM KETEWA {count} MA WO MPAE MU"},
     "yoNuncaUpper": "MENNYƐƐ DA",
     "rewardShop_reorderPlayers": "Sesã agofomma no nnidiso",
     "rewardShop_statistics": "Agoru no ho akontaabu",
@@ -1197,10 +1221,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "ካርድ አውጣ",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "ጠጣ!",
-    "drinkForEachMissing": "ላልተናገርከው ለእያንዳንዱ ጠጣ",
-    "drinkingRules": "የመጠጥ ሕጎች",
-    "drinksHidalgos": <String, String>{"=1": "1 ብርጭቆ ጠጣ", "other": "{count} ብርጭቆዎች ጠጣ"},
-    "drinksSips": <String, String>{"=1": "1 ጉንጭ ጠጣ", "other": "{count} ጉንጮች ጠጣ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "ላልተናገርከው ለእያንዳንዱ ጠጣ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "የመጠጥ ሕጎች",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ብርጭቆ ጠጣ", "other": "{count} ብርጭቆዎች ጠጣ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ጉንጭ ጠጣ", "other": "{count} ጉንጮች ጠጣ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "ጠጣ!",
     "duplicateName": "ይህ ስም አስቀድሞ አለ",
@@ -1223,7 +1251,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "እውነት ወይስ ድፍረት",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "እኔ ፈጽሞ አላውቅም",
-    "hidalgoCount": <String, String>{"=1": "1 ብርጭቆ", "other": "{count} ብርጭቆዎች"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ብርጭቆ", "other": "{count} ብርጭቆዎች"},
     "homeWidgetFirstLaunch": "ዊጅቱን ለማንቃት መተግበሪያውን አንድ ጊዜ ክፈት",
     "horseRaceProgressA11y": "{suit}፦ ደረጃ {position} ከ {total}",
     "impostorTextAllImpostorsFound": "ሁሉም አስመሳዮች ተገኝተዋል!",
@@ -1277,7 +1306,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "የድምጽ አሰጣጥ ውጤቶች",
     "impostorTextVotingTie": "ማሰር፡ ማንም አይወገድም።",
     "lastPlayer": "የመጨረሻ ተጫዋች",
-    "losingTeamDrinks": "የተሸነፈው ቡድን ይጠጣል",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "የተሸነፈው ቡድን ይጠጣል",
     "managePlayers": "ተጫዋቾችን አስተዳድር",
     "managePlayersButton": "ተጫዋቾችን አስተዳድር",
     "manageTeam": "ቡድን አስተዳድር",
@@ -1295,7 +1325,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ተጫዋቾች:",
     "playersReady": <String, String>{"=1": "1 ተጫዋች ዝግጁ ነው", "other": "{count} ተጫዋቾች ዝግጁ ናቸው"},
     "playerWon": "{player} ጨዋታውን አሸንፏል",
-    "preferenceExplanation": "ሁሉም ይመልሳል፣ አናሳዎቹ ይጠጣሉ",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ሁሉም ይመልሳል፣ አናሳዎቹ ይጠጣሉ",
     "preferenceTitle": "የቱን ትመርጣለህ?",
     "previous": "ቀዳሚ",
     "privacyOptionsTooltip": "የግላዊነት አማራጮች",
@@ -1345,8 +1376,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2ኛ ደርዘን",
     "rouletteThirdDozen": "3ኛ ደርዘን",
     "secondsRemaining": "የቀሩ ሰከንዶች",
-    "selectedPlayerDrinks": "የተመረጠው ተጫዋች ይጠጣ",
-    "sipCount": <String, String>{"=1": "1 ጉንጭ", "other": "{count} ጉንጮች"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "የተመረጠው ተጫዋች ይጠጣ",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ጉንጭ", "other": "{count} ጉንጮች"},
     "skipTimer": "ሰዓት ቆጣሪውን ዝለል",
     "spinRoulette": "ሩሌቱን አሽከርክር",
     "startRace": "ውድድሩን ጀምር",
@@ -1365,7 +1398,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ለመዝለል ንካ",
     "teams": "ቡድኖች",
     "thanksForPlaying": "Wombo Combo ስለተጫወታችሁ እናመሰግናለን!",
-    "thoseWhoDidDrink": "ያደረጉት ወይም የተደረገባቸው ሰዎች ይጠጣሉ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "ያደረጉት ወይም የተደረገባቸው ሰዎች ይጠጣሉ! 🍻",
     "timeUp": "ጊዜው አልቋል!",
     "truthTitle": "እውነት",
     "truthUpper": "እውነት",
@@ -1492,8 +1526,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "ቆይ...",
     "webLoadGamesFailed": "ጨዋታዎችን መጫን አልተቻለም። ግንኙነትዎን ያረጋግጡ።",
     "whatDoYouPreferUpper": "የቱን ትመርጣለህ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ለመስጠት 1 ብርጭቆ አሸንፏል", "other": "ለመስጠት {count} ብርጭቆዎች አሸንፏል"},
-    "winsSipsToDistribute": <String, String>{"=1": "ለመስጠት 1 ጉንጭ አሸንፏል", "other": "ለመስጠት {count} ጉንጮች አሸንፏል"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ለመስጠት 1 ብርጭቆ አሸንፏል", "other": "ለመስጠት {count} ብርጭቆዎች አሸንፏል"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ለመስጠት 1 ጉንጭ አሸንፏል", "other": "ለመስጠት {count} ጉንጮች አሸንፏል"},
     "yoNuncaUpper": "እኔ ፈጽሞ አላውቅም",
     "rewardShop_reorderPlayers": "የተጫዋቾችን ቅደም ተከተል ቀይር",
     "rewardShop_statistics": "የጨዋታ ስታቲስቲክስ",
@@ -1648,21 +1684,24 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "اسحب بطاقة",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "اشرب!",
-    "drinkForEachMissing": "اشرب عن كل إجابة ناقصة",
-    "drinksHidalgos": <String, String>{
-      "=1": "يشرب كأسًا واحدًا",
-      "=2": "يشرب كأسين",
-      "few": "يشرب {count} كؤوس",
-      "many": "يشرب {count} كأسًا",
-      "other": "يشرب {count} كأس"
-    },
-    "drinksSips": <String, String>{
-      "=1": "يشرب رشفة واحدة",
-      "=2": "يشرب رشفتين",
-      "few": "يشرب {count} رشفات",
-      "many": "يشرب {count} رشفة",
-      "other": "يشرب {count} رشفة"
-    },
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "اشرب عن كل إجابة ناقصة",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{
+        "=1": "يشرب كأسًا واحدًا",
+        "=2": "يشرب كأسين",
+        "few": "يشرب {count} كؤوس",
+        "many": "يشرب {count} كأسًا",
+        "other": "يشرب {count} كأس"
+      },
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{
+        "=1": "يشرب رشفة واحدة",
+        "=2": "يشرب رشفتين",
+        "few": "يشرب {count} رشفات",
+        "many": "يشرب {count} رشفة",
+        "other": "يشرب {count} رشفة"
+      },
     if (includesDrinkingPrompts)
       "drinkTitle": "مشروب!",
     "duplicateName": "هذا الاسم موجود بالفعل",
@@ -1685,7 +1724,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "صراحة أم تحدي",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "لم أفعل أبدًا",
-    "hidalgoCount": <String, String>{"=1": "كأس واحد", "=2": "كأسان", "few": "{count} كؤوس", "many": "{count} كأسًا", "other": "{count} كأس"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "كأس واحد", "=2": "كأسان", "few": "{count} كؤوس", "many": "{count} كأسًا", "other": "{count} كأس"},
     "homeWidgetFirstLaunch": "افتح التطبيق مرة واحدة لتفعيل الويدجت",
     "horseRaceProgressA11y": "{suit}: المرحلة {position} من {total}",
     "impostorTextAllImpostorsFound": "تم العثور على جميع المحتالين!",
@@ -1740,7 +1780,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "نتائج التصويت",
     "impostorTextVotingTie": "التعادل: لا يتم القضاء على أحد.",
     "lastPlayer": "اللاعب الأخير",
-    "losingTeamDrinks": "الفريق الخاسر يشرب",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "الفريق الخاسر يشرب",
     "managePlayers": "إدارة اللاعبين",
     "managePlayersButton": "إدارة اللاعبين",
     "manageTeam": "إدارة الفريق",
@@ -1764,7 +1805,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "other": "{count} لاعب جاهز"
     },
     "playerWon": "فاز {player} باللعبة",
-    "preferenceExplanation": "الجميع يجيب، والأقلية تشرب",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "الجميع يجيب، والأقلية تشرب",
     "preferenceTitle": "ماذا تفضل؟",
     "previous": "السابق",
     "privacyOptionsTooltip": "خيارات الخصوصية",
@@ -1814,8 +1856,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "الدزينة الثانية",
     "rouletteThirdDozen": "الدزينة الثالثة",
     "secondsRemaining": "ثوانٍ متبقية",
-    "selectedPlayerDrinks": "اللاعب المختار يشرب",
-    "sipCount": <String, String>{"=1": "رشفة واحدة", "=2": "رشفتان", "few": "{count} رشفات", "many": "{count} رشفة", "other": "{count} رشفة"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "اللاعب المختار يشرب",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "رشفة واحدة", "=2": "رشفتان", "few": "{count} رشفات", "many": "{count} رشفة", "other": "{count} رشفة"},
     "skipTimer": "تخطي المؤقت",
     "spinRoulette": "تدوير الروليت",
     "startRace": "ابدأ السباق",
@@ -1834,7 +1878,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "اضغط للتخطي",
     "teams": "الفرق",
     "thanksForPlaying": "شكرًا للعب Wombo Combo!",
-    "thoseWhoDidDrink": "من سبق له فعل ذلك أو فُعل به يشرب! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "من سبق له فعل ذلك أو فُعل به يشرب! 🍻",
     "timeUp": "انتهى الوقت!",
     "truthTitle": "صراحة",
     "truthUpper": "صراحة",
@@ -1968,20 +2013,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "انتظر...",
     "webLoadGamesFailed": "لا يمكن تحميل الألعاب. تحقق من اتصالك.",
     "whatDoYouPreferUpper": "ماذا تفضل؟",
-    "winsHidalgosToDistribute": <String, String>{
-      "=1": "يفوز بكأس واحد ليوزعه",
-      "=2": "يفوز بكأسين ليوزعهما",
-      "few": "يفوز بـ{count} كؤوس ليوزعها",
-      "many": "يفوز بـ{count} كأسًا ليوزعها",
-      "other": "يفوز بـ{count} كأس ليوزعه"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "=1": "يفوز برشفة واحدة ليوزعها",
-      "=2": "يفوز برشفتين ليوزعهما",
-      "few": "يفوز بـ{count} رشفات ليوزعها",
-      "many": "يفوز بـ{count} رشفة ليوزعها",
-      "other": "يفوز بـ{count} رشفة ليوزعها"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "=1": "يفوز بكأس واحد ليوزعه",
+        "=2": "يفوز بكأسين ليوزعهما",
+        "few": "يفوز بـ{count} كؤوس ليوزعها",
+        "many": "يفوز بـ{count} كأسًا ليوزعها",
+        "other": "يفوز بـ{count} كأس ليوزعه"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "=1": "يفوز برشفة واحدة ليوزعها",
+        "=2": "يفوز برشفتين ليوزعهما",
+        "few": "يفوز بـ{count} رشفات ليوزعها",
+        "many": "يفوز بـ{count} رشفة ليوزعها",
+        "other": "يفوز بـ{count} رشفة ليوزعها"
+      },
     "yoNuncaUpper": "لم أفعل أبدًا",
     "rewardShop_reorderPlayers": "إعادة ترتيب اللاعبين",
     "rewardShop_statistics": "إحصائيات اللعبة",
@@ -2129,10 +2176,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "কাৰ্ড তোলক",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "শেষলৈকে খাওক!",
-    "drinkForEachMissing": "প্ৰতিটো বাদ পৰাৰ বাবে খাওক",
-    "drinkingRules": "সুৰাপানৰ নিয়ম",
-    "drinksHidalgos": <String, String>{"=1": "১ গিলাচ খাওক", "other": "{count} গিলাচ খাওক"},
-    "drinksSips": <String, String>{"=1": "১ চুমুক খাওক", "other": "{count} চুমুক খাওক"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "প্ৰতিটো বাদ পৰাৰ বাবে খাওক",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "সুৰাপানৰ নিয়ম",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "১ গিলাচ খাওক", "other": "{count} গিলাচ খাওক"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "১ চুমুক খাওক", "other": "{count} চুমুক খাওক"},
     if (includesDrinkingPrompts)
       "drinkTitle": "খাওক!",
     "duplicateName": "এই নামটো ইতিমধ্যে আছে",
@@ -2155,7 +2206,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "সত্য নে সাহস",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "মই কেতিয়াও... কৰা নাই",
-    "hidalgoCount": <String, String>{"=1": "১ গিলাচ", "other": "{count} গিলাচ"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "১ গিলাচ", "other": "{count} গিলাচ"},
     "homeWidgetFirstLaunch": "উইজেট সক্ৰিয় কৰিবলৈ এপটো এবাৰ খোলক",
     "horseRaceProgressA11y": "{suit}: {total}ৰ ভিতৰত {position} নম্বৰ পৰ্যায়",
     "impostorTextAllImpostorsFound": "সকলো ভণ্ড বিচাৰি পালে!",
@@ -2210,7 +2262,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ভোটদানৰ ফলাফল",
     "impostorTextVotingTie": "টাই: কাকো বাহিৰ কৰা নহয়।",
     "lastPlayer": "শেষ খেলুৱৈ",
-    "losingTeamDrinks": "পৰাজিত দলটোৱে পান কৰে",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "পৰাজিত দলটোৱে পান কৰে",
     "managePlayers": "খেলুৱৈ পৰিচালনা কৰক",
     "managePlayersButton": "খেলুৱৈ পৰিচালনা কৰক",
     "manageTeam": "দল পৰিচালনা কৰক",
@@ -2228,7 +2281,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "খেলুৱৈ:",
     "playersReady": <String, String>{"=1": "১ জন খেলুৱৈ সাজু", "other": "{count} জন খেলুৱৈ সাজু"},
     "playerWon": "{player} খেলখন জিকিছে",
-    "preferenceExplanation": "সকলোৱে উত্তৰ দিয়ে; সংখ্যালঘু দলটোৱে খায়",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "সকলোৱে উত্তৰ দিয়ে; সংখ্যালঘু দলটোৱে খায়",
     "preferenceTitle": "আপুনি কোনটো বাছিব?",
     "previous": "আগৰ",
     "privacyOptionsTooltip": "গোপনীয়তা বিকল্পসমূহ",
@@ -2278,8 +2332,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "২য় ডজন",
     "rouletteThirdDozen": "৩য় ডজন",
     "secondsRemaining": "ছেকেণ্ড বাকী",
-    "selectedPlayerDrinks": "বাছনি কৰা খেলুৱৈয়ে খাওক",
-    "sipCount": <String, String>{"=1": "১ চুমুক", "other": "{count} চুমুক"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "বাছনি কৰা খেলুৱৈয়ে খাওক",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "১ চুমুক", "other": "{count} চুমুক"},
     "skipTimer": "টাইমাৰ এৰি যাওক",
     "spinRoulette": "ৰুলেট ঘূৰাওক",
     "startRace": "দৌৰ আৰম্ভ কৰক",
@@ -2298,7 +2354,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "এৰি যাবলৈ টেপ কৰক",
     "teams": "দলসমূহ",
     "thanksForPlaying": "Wombo Combo খেলাৰ বাবে ধন্যবাদ!",
-    "thoseWhoDidDrink": "যিসকলে এইটো কৰিছে বা যিসকলৰ লগত এইটো কৰা হৈছে তেওঁলোকে খাওক! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "যিসকলে এইটো কৰিছে বা যিসকলৰ লগত এইটো কৰা হৈছে তেওঁলোকে খাওক! 🍻",
     "timeUp": "সময় শেষ!",
     "truthTitle": "সত্য",
     "truthUpper": "সত্য",
@@ -2443,8 +2500,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "অপেক্ষা কৰক...",
     "webLoadGamesFailed": "গেম লোড কৰিব পৰা নগ'ল। আপোনাৰ সংযোগ পৰীক্ষা কৰক।",
     "whatDoYouPreferUpper": "আপুনি কোনটো বাছিব?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "বিলাবলৈ ১ গিলাচ জিকক", "other": "বিলাবলৈ {count} গিলাচ জিকক"},
-    "winsSipsToDistribute": <String, String>{"=1": "বিলাবলৈ ১ চুমুক জিকক", "other": "বিলাবলৈ {count} চুমুক জিকক"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "বিলাবলৈ ১ গিলাচ জিকক", "other": "বিলাবলৈ {count} গিলাচ জিকক"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "বিলাবলৈ ১ চুমুক জিকক", "other": "বিলাবলৈ {count} চুমুক জিকক"},
     "yoNuncaUpper": "মই কেতিয়াও... কৰা নাই",
     "rewardShop_reorderPlayers": "খেলুৱৈৰ ক্ৰম সলনি কৰক",
     "rewardShop_statistics": "খেলৰ পৰিসংখ্যা",
@@ -2592,10 +2651,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Kart çək",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "İç getsin!",
-    "drinkForEachMissing": "Çatışmayan hər biri üçün iç",
-    "drinkingRules": "İçki qaydaları",
-    "drinksHidalgos": <String, String>{"=1": "1 STƏKAN İÇ", "other": "{count} STƏKAN İÇ"},
-    "drinksSips": <String, String>{"=1": "1 QURTUM İÇ", "other": "{count} QURTUM İÇ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Çatışmayan hər biri üçün iç",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "İçki qaydaları",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 STƏKAN İÇ", "other": "{count} STƏKAN İÇ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 QURTUM İÇ", "other": "{count} QURTUM İÇ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "İç!",
     "duplicateName": "Bu ad artıq mövcuddur",
@@ -2618,7 +2681,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Doğruluq, yoxsa cəsarət",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Mən heç vaxt...",
-    "hidalgoCount": <String, String>{"=1": "1 stəkan", "other": "{count} stəkan"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 stəkan", "other": "{count} stəkan"},
     "homeWidgetFirstLaunch": "Vidceti aktivləşdirmək üçün tətbiqi bir dəfə aç",
     "horseRaceProgressA11y": "{suit}: mərhələ {position}, cəmi {total}",
     "impostorTextAllImpostorsFound": "Bütün fırıldaqçılar tapıldı!",
@@ -2673,7 +2737,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Səsvermənin nəticələri",
     "impostorTextVotingTie": "Qalstuk: heç kim kənarlaşdırılmayıb.",
     "lastPlayer": "Son oyunçu",
-    "losingTeamDrinks": "Uduzan komanda içir",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Uduzan komanda içir",
     "managePlayers": "Oyunçuları idarə et",
     "managePlayersButton": "Oyunçuları idarə et",
     "manageTeam": "Komandanı idarə et",
@@ -2691,7 +2756,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Oyunçular:",
     "playersReady": <String, String>{"=1": "1 oyunçu hazırdır", "other": "{count} oyunçu hazırdır"},
     "playerWon": "{player} oyunu qazandı",
-    "preferenceExplanation": "Hamı cavab verir, azlıq içir",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Hamı cavab verir, azlıq içir",
     "preferenceTitle": "Hansını seçərdin?",
     "previous": "Əvvəlki",
     "privacyOptionsTooltip": "Məxfilik seçimləri",
@@ -2741,8 +2807,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-ci onluq",
     "rouletteThirdDozen": "3-cü onluq",
     "secondsRemaining": "saniyə qalıb",
-    "selectedPlayerDrinks": "Seçilmiş oyunçu içir",
-    "sipCount": <String, String>{"=1": "1 qurtum", "other": "{count} qurtum"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Seçilmiş oyunçu içir",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 qurtum", "other": "{count} qurtum"},
     "skipTimer": "Taymeri keç",
     "spinRoulette": "Ruleti fırlat",
     "startRace": "Yarışı başlat",
@@ -2761,7 +2829,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Keçmək üçün toxun",
     "teams": "Komandalar",
     "thanksForPlaying": "Wombo Combo oynadığınız üçün sağ olun!",
-    "thoseWhoDidDrink": "Bunu etmiş və ya başına bu gəlmiş olanlar içir! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Bunu etmiş və ya başına bu gəlmiş olanlar içir! 🍻",
     "timeUp": "Vaxt bitdi!",
     "truthTitle": "Doğruluq",
     "truthUpper": "DOĞRULUQ",
@@ -2904,8 +2973,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Gözlə...",
     "webLoadGamesFailed": "Oyunları yükləmək mümkün olmadı. Bağlantınızı yoxlayın.",
     "whatDoYouPreferUpper": "HANSINI SEÇƏRDİN?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "PAYLAMAQ ÜÇÜN 1 STƏKAN QAZANIR", "other": "PAYLAMAQ ÜÇÜN {count} STƏKAN QAZANIR"},
-    "winsSipsToDistribute": <String, String>{"=1": "PAYLAMAQ ÜÇÜN 1 QURTUM QAZANIR", "other": "PAYLAMAQ ÜÇÜN {count} QURTUM QAZANIR"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "PAYLAMAQ ÜÇÜN 1 STƏKAN QAZANIR", "other": "PAYLAMAQ ÜÇÜN {count} STƏKAN QAZANIR"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "PAYLAMAQ ÜÇÜN 1 QURTUM QAZANIR", "other": "PAYLAMAQ ÜÇÜN {count} QURTUM QAZANIR"},
     "yoNuncaUpper": "MƏN HEÇ VAXT...",
     "rewardShop_reorderPlayers": "Oyunçuların sırasını dəyiş",
     "rewardShop_statistics": "Oyun statistikası",
@@ -3053,10 +3124,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Карта алырға",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Эсеп бөтөр!",
-    "drinkForEachMissing": "Әйтелмәй ҡалған һәр береһе өсөн эс",
-    "drinkingRules": "Эсемлек эсеү ҡағиҙәләре",
-    "drinksHidalgos": <String, String>{"=1": "1 СТАКАН ЭС", "other": "{count} СТАКАН ЭС"},
-    "drinksSips": <String, String>{"=1": "1 ЙОТОМ ЭС", "other": "{count} ЙОТОМ ЭС"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Әйтелмәй ҡалған һәр береһе өсөн эс",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Эсемлек эсеү ҡағиҙәләре",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 СТАКАН ЭС", "other": "{count} СТАКАН ЭС"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ЙОТОМ ЭС", "other": "{count} ЙОТОМ ЭС"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Эс!",
     "duplicateName": "Был исем инде бар",
@@ -3079,7 +3154,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Дөрөҫлөк йәки батырлыҡ",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Мин бер ҡасан да... эшләмәнем",
-    "hidalgoCount": <String, String>{"=1": "1 стакан", "other": "{count} стакан"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 стакан", "other": "{count} стакан"},
     "homeWidgetFirstLaunch": "Виджетты әүҙемләштереү өсөн ҡушымтаны бер тапҡыр асығыҙ",
     "horseRaceProgressA11y": "{suit}: {total} этаптың {position}-сеһе",
     "impostorTextAllImpostorsFound": "Бөтә алдаҡсылар ҙа табылған!",
@@ -3134,7 +3210,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Тауыш биреү һөҙөмтәләре .",
     "impostorTextVotingTie": "Галстук: бер кем дә сығарылмай.",
     "lastPlayer": "Һуңғы уйынсы",
-    "losingTeamDrinks": "Еңелгән команда эсә",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Еңелгән команда эсә",
     "managePlayers": "Уйынсылар менән идара итеү",
     "managePlayersButton": "Уйынсылар менән идара итеү",
     "manageTeam": "Команда менән идара итеү",
@@ -3152,7 +3229,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Уйынсылар:",
     "playersReady": <String, String>{"=1": "1 уйынсы әҙер", "other": "{count} уйынсы әҙер"},
     "playerWon": "{player} уйынды еңде",
-    "preferenceExplanation": "Бөтәһе лә яуап бирә; аҙсылыҡ эсә",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Бөтәһе лә яуап бирә; аҙсылыҡ эсә",
     "preferenceTitle": "Һин нимәне һайлар инең?",
     "previous": "Алдағы",
     "privacyOptionsTooltip": "Йәшеренлек варианттары",
@@ -3202,8 +3280,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-се тиҫтә",
     "rouletteThirdDozen": "3-сө тиҫтә",
     "secondsRemaining": "секунд ҡалды",
-    "selectedPlayerDrinks": "Һайланған уйынсы эсә",
-    "sipCount": <String, String>{"=1": "1 йотом", "other": "{count} йотом"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Һайланған уйынсы эсә",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 йотом", "other": "{count} йотом"},
     "skipTimer": "Таймерҙы үткәреп ебәреү",
     "spinRoulette": "Рулетканы әйләндереү",
     "startRace": "Сабышты башларға",
@@ -3222,7 +3302,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Үткәреп ебәреү өсөн баҫ",
     "teams": "Командалар",
     "thanksForPlaying": "Wombo Combo уйнағанығыҙ өсөн рәхмәт!",
-    "thoseWhoDidDrink": "Быны ЭШЛӘГӘНДӘР эсә! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Быны ЭШЛӘГӘНДӘР эсә! 🍻",
     "timeUp": "Ваҡыт бөттө!",
     "truthTitle": "Дөрөҫлөк",
     "truthUpper": "ДӨРӨҪЛӨК",
@@ -3365,8 +3446,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Көт...",
     "webLoadGamesFailed": "Уйындарҙы тейәй алманы. Тоташыуығыҙҙы тикшерегеҙ.",
     "whatDoYouPreferUpper": "ҺИН НИМӘНЕ ҺАЙЛАР ИНЕҢ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "БИРЕҮ ӨСӨН 1 СТАКАН ОТ", "other": "БИРЕҮ ӨСӨН {count} СТАКАН ОТ"},
-    "winsSipsToDistribute": <String, String>{"=1": "БИРЕҮ ӨСӨН 1 ЙОТОМ ОТ", "other": "БИРЕҮ ӨСӨН {count} ЙОТОМ ОТ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "БИРЕҮ ӨСӨН 1 СТАКАН ОТ", "other": "БИРЕҮ ӨСӨН {count} СТАКАН ОТ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "БИРЕҮ ӨСӨН 1 ЙОТОМ ОТ", "other": "БИРЕҮ ӨСӨН {count} ЙОТОМ ОТ"},
     "yoNuncaUpper": "МИН БЕР ҠАСАН ДА... ЭШЛӘМӘНЕМ",
     "rewardShop_reorderPlayers": "Уйынсыларҙың тәртибен үҙгәртеү",
     "rewardShop_statistics": "Уйын статистикаһы",
@@ -3514,20 +3597,24 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Узяць карту",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Выпі!",
-    "drinkForEachMissing": "Пі за кожную неназваную",
-    "drinkingRules": "Правілы ўжывання алкаголю",
-    "drinksHidalgos": <String, String>{
-      "one": "ВЫПІ {count} ШКЛЯНКУ",
-      "few": "ВЫПІ {count} ШКЛЯНКІ",
-      "many": "ВЫПІ {count} ШКЛЯНАК",
-      "other": "ВЫПІ {count} ШКЛЯНКІ"
-    },
-    "drinksSips": <String, String>{
-      "one": "ВЫПІ {count} ГЛЫТОК",
-      "few": "ВЫПІ {count} ГЛЫТКІ",
-      "many": "ВЫПІ {count} ГЛЫТКОЎ",
-      "other": "ВЫПІ {count} ГЛЫТКА"
-    },
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Пі за кожную неназваную",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Правілы ўжывання алкаголю",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{
+        "one": "ВЫПІ {count} ШКЛЯНКУ",
+        "few": "ВЫПІ {count} ШКЛЯНКІ",
+        "many": "ВЫПІ {count} ШКЛЯНАК",
+        "other": "ВЫПІ {count} ШКЛЯНКІ"
+      },
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{
+        "one": "ВЫПІ {count} ГЛЫТОК",
+        "few": "ВЫПІ {count} ГЛЫТКІ",
+        "many": "ВЫПІ {count} ГЛЫТКОЎ",
+        "other": "ВЫПІ {count} ГЛЫТКА"
+      },
     if (includesDrinkingPrompts)
       "drinkTitle": "Пі!",
     "duplicateName": "Гэтае імя ўжо існуе",
@@ -3550,7 +3637,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Праўда або выклік",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Я ніколі не...",
-    "hidalgoCount": <String, String>{"one": "{count} шклянка", "few": "{count} шклянкі", "many": "{count} шклянак", "other": "{count} шклянкі"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} шклянка", "few": "{count} шклянкі", "many": "{count} шклянак", "other": "{count} шклянкі"},
     "homeWidgetFirstLaunch": "Адкрый праграму адзін раз, каб актываваць віджэт",
     "horseRaceProgressA11y": "{suit}: этап {position} з {total}",
     "impostorTextAllImpostorsFound": "Усе самазванцы знайшліся!",
@@ -3606,7 +3694,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Вынікі галасавання",
     "impostorTextVotingTie": "Нішто: ніхто не выбывае.",
     "lastPlayer": "Апошні гулец",
-    "losingTeamDrinks": "Каманда, якая прайграла, п’е",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Каманда, якая прайграла, п’е",
     "managePlayers": "Кіраванне гульцамі",
     "managePlayersButton": "Кіраванне гульцамі",
     "manageTeam": "Кіраваць камандай",
@@ -3629,7 +3718,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "other": "{count} гульца гатовыя"
     },
     "playerWon": "{player} перамог у гульні",
-    "preferenceExplanation": "Адказваюць усе, меншасць п’е",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Адказваюць усе, меншасць п’е",
     "preferenceTitle": "Што б ты выбраў?",
     "previous": "Папярэдні",
     "privacyOptionsTooltip": "Параметры прыватнасці",
@@ -3679,8 +3769,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-я тузіна",
     "rouletteThirdDozen": "3-я тузіна",
     "secondsRemaining": "секунд засталося",
-    "selectedPlayerDrinks": "Выбраны гулец п’е",
-    "sipCount": <String, String>{"one": "{count} глыток", "few": "{count} глыткі", "many": "{count} глыткоў", "other": "{count} глытка"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Выбраны гулец п’е",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} глыток", "few": "{count} глыткі", "many": "{count} глыткоў", "other": "{count} глытка"},
     "skipTimer": "Прапусціць таймер",
     "spinRoulette": "Круціць рулетку",
     "startRace": "Пачаць гонку",
@@ -3699,7 +3791,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Націсні, каб прапусціць",
     "teams": "Каманды",
     "thanksForPlaying": "Дзякуй, што гулялі ў Wombo Combo!",
-    "thoseWhoDidDrink": "Тыя, хто ГЭТА рабіў, п’юць! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Тыя, хто ГЭТА рабіў, п’юць! 🍻",
     "timeUp": "Час выйшаў!",
     "truthTitle": "Праўда",
     "truthUpper": "ПРАЎДА",
@@ -3844,18 +3937,20 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Пачакай...",
     "webLoadGamesFailed": "Не атрымалася загрузіць гульні. Праверце падключэнне.",
     "whatDoYouPreferUpper": "ШТО Б ТЫ ВЫБРАЎ?",
-    "winsHidalgosToDistribute": <String, String>{
-      "one": "ВЫЙГРАЕ {count} ШКЛЯНКУ, КАБ РАЗДАЦЬ",
-      "few": "ВЫЙГРАЕ {count} ШКЛЯНКІ, КАБ РАЗДАЦЬ",
-      "many": "ВЫЙГРАЕ {count} ШКЛЯНАК, КАБ РАЗДАЦЬ",
-      "other": "ВЫЙГРАЕ {count} ШКЛЯНКІ, КАБ РАЗДАЦЬ"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "one": "ВЫЙГРАЕ {count} ГЛЫТОК, КАБ РАЗДАЦЬ",
-      "few": "ВЫЙГРАЕ {count} ГЛЫТКІ, КАБ РАЗДАЦЬ",
-      "many": "ВЫЙГРАЕ {count} ГЛЫТКОЎ, КАБ РАЗДАЦЬ",
-      "other": "ВЫЙГРАЕ {count} ГЛЫТКА, КАБ РАЗДАЦЬ"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "one": "ВЫЙГРАЕ {count} ШКЛЯНКУ, КАБ РАЗДАЦЬ",
+        "few": "ВЫЙГРАЕ {count} ШКЛЯНКІ, КАБ РАЗДАЦЬ",
+        "many": "ВЫЙГРАЕ {count} ШКЛЯНАК, КАБ РАЗДАЦЬ",
+        "other": "ВЫЙГРАЕ {count} ШКЛЯНКІ, КАБ РАЗДАЦЬ"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "one": "ВЫЙГРАЕ {count} ГЛЫТОК, КАБ РАЗДАЦЬ",
+        "few": "ВЫЙГРАЕ {count} ГЛЫТКІ, КАБ РАЗДАЦЬ",
+        "many": "ВЫЙГРАЕ {count} ГЛЫТКОЎ, КАБ РАЗДАЦЬ",
+        "other": "ВЫЙГРАЕ {count} ГЛЫТКА, КАБ РАЗДАЦЬ"
+      },
     "yoNuncaUpper": "Я НІКОЛІ НЕ...",
     "rewardShop_reorderPlayers": "Змяніць парадак гульцоў",
     "rewardShop_statistics": "Статыстыка гульні",
@@ -4003,10 +4098,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Изтегли карта",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Пий!",
-    "drinkForEachMissing": "Пий за всеки липсващ отговор",
-    "drinkingRules": "Правила за пиене",
-    "drinksHidalgos": <String, String>{"=1": "ПИЕ 1 ЧАША", "other": "ПИЕ {count} ЧАШИ"},
-    "drinksSips": <String, String>{"=1": "ПИЕ 1 ГЛЪТКА", "other": "ПИЕ {count} ГЛЪТКИ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Пий за всеки липсващ отговор",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Правила за пиене",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "ПИЕ 1 ЧАША", "other": "ПИЕ {count} ЧАШИ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "ПИЕ 1 ГЛЪТКА", "other": "ПИЕ {count} ГЛЪТКИ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Напитка!",
     "duplicateName": "Това име вече съществува",
@@ -4029,7 +4128,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Истина или предизвикателство",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Аз никога не съм",
-    "hidalgoCount": <String, String>{"=1": "1 чаша", "other": "{count} чаши"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 чаша", "other": "{count} чаши"},
     "homeWidgetFirstLaunch": "Отвори приложението веднъж, за да активираш уиджета",
     "horseRaceProgressA11y": "{suit}: етап {position} от {total}",
     "impostorTextAllImpostorsFound": "Всички измамници са открити!",
@@ -4086,7 +4186,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Резултати от гласуването",
     "impostorTextVotingTie": "Равенство: никой не е елиминиран.",
     "lastPlayer": "Последен играч",
-    "losingTeamDrinks": "Загубилият отбор пие",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Загубилият отбор пие",
     "managePlayers": "Управление на играчите",
     "managePlayersButton": "Управлявай играчите",
     "manageTeam": "Управление на отбора",
@@ -4104,7 +4205,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Играчи:",
     "playersReady": <String, String>{"=1": "1 играч е готов", "other": "{count} играчи са готови"},
     "playerWon": "{player} спечели играта",
-    "preferenceExplanation": "Всички отговарят, малцинството пие",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Всички отговарят, малцинството пие",
     "preferenceTitle": "Какво предпочиташ?",
     "previous": "Предишен",
     "privacyOptionsTooltip": "Опции за поверителност",
@@ -4154,8 +4256,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-ра дузина",
     "rouletteThirdDozen": "3-та дузина",
     "secondsRemaining": "секунди остават",
-    "selectedPlayerDrinks": "Избраният играч пие",
-    "sipCount": <String, String>{"=1": "1 глътка", "other": "{count} глътки"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Избраният играч пие",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 глътка", "other": "{count} глътки"},
     "skipTimer": "Пропусни таймера",
     "spinRoulette": "Завърти рулетката",
     "startRace": "Старт на състезанието",
@@ -4174,7 +4278,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Докосни, за да пропуснеш",
     "teams": "Отбори",
     "thanksForPlaying": "Благодарим, че игра Wombo Combo!",
-    "thoseWhoDidDrink": "Който го е правил или на когото му се е случвало, пие! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Който го е правил или на когото му се е случвало, пие! 🍻",
     "timeUp": "Времето изтече!",
     "truthTitle": "Истина",
     "truthUpper": "ИСТИНА",
@@ -4324,8 +4429,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Изчакай...",
     "webLoadGamesFailed": "Игрите не можаха да се заредят. Проверете връзката си.",
     "whatDoYouPreferUpper": "КАКВО ПРЕДПОЧИТАШ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ПЕЧЕЛИ 1 ЧАША ЗА РАЗДАВАНЕ", "other": "ПЕЧЕЛИ {count} ЧАШИ ЗА РАЗДАВАНЕ"},
-    "winsSipsToDistribute": <String, String>{"=1": "ПЕЧЕЛИ 1 ГЛЪТКА ЗА РАЗДАВАНЕ", "other": "ПЕЧЕЛИ {count} ГЛЪТКИ ЗА РАЗДАВАНЕ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ПЕЧЕЛИ 1 ЧАША ЗА РАЗДАВАНЕ", "other": "ПЕЧЕЛИ {count} ЧАШИ ЗА РАЗДАВАНЕ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ПЕЧЕЛИ 1 ГЛЪТКА ЗА РАЗДАВАНЕ", "other": "ПЕЧЕЛИ {count} ГЛЪТКИ ЗА РАЗДАВАНЕ"},
     "yoNuncaUpper": "АЗ НИКОГА НЕ СЪМ",
     "rewardShop_reorderPlayers": "Пренареждане на играчите",
     "rewardShop_statistics": "Статистика на играта",
@@ -4473,9 +4580,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "কার্ড তুলুন",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "পান করো!",
-    "drinkForEachMissing": "প্রতি না-বলা উত্তরের জন্য পান করো",
-    "drinksHidalgos": <String, String>{"=1": "১ গ্লাস পান করে", "other": "{count} গ্লাস পান করে"},
-    "drinksSips": <String, String>{"=1": "১ চুমুক পান করে", "other": "{count} চুমুক পান করে"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "প্রতি না-বলা উত্তরের জন্য পান করো",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "১ গ্লাস পান করে", "other": "{count} গ্লাস পান করে"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "১ চুমুক পান করে", "other": "{count} চুমুক পান করে"},
     if (includesDrinkingPrompts)
       "drinkTitle": "পানীয়!",
     "duplicateName": "এই নামটি ইতিমধ্যেই আছে",
@@ -4498,7 +4608,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "সত্যি না সাহস",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "আমি কখনও করিনি",
-    "hidalgoCount": <String, String>{"=1": "১ গ্লাস", "other": "{count} গ্লাস"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "১ গ্লাস", "other": "{count} গ্লাস"},
     "homeWidgetFirstLaunch": "উইজেটটি সক্রিয় করতে অ্যাপটি একবার খুলুন",
     "horseRaceProgressA11y": "{suit}: ধাপ {position}, মোট {total}",
     "impostorTextAllImpostorsFound": "সব প্রতারক পাওয়া গেল!",
@@ -4554,7 +4665,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ভোটের ফলাফল",
     "impostorTextVotingTie": "টাই: কাউকে বাদ দেওয়া হয় না।",
     "lastPlayer": "শেষ খেলোয়াড়",
-    "losingTeamDrinks": "হেরে যাওয়া দলটি পান করে",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "হেরে যাওয়া দলটি পান করে",
     "managePlayers": "খেলোয়াড় পরিচালনা",
     "managePlayersButton": "খেলোয়াড় পরিচালনা করুন",
     "manageTeam": "দল পরিচালনা করুন",
@@ -4572,7 +4684,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "খেলোয়াড়:",
     "playersReady": <String, String>{"=1": "১ জন খেলোয়াড় প্রস্তুত", "other": "{count} জন খেলোয়াড় প্রস্তুত"},
     "playerWon": "{player} খেলাটি জিতেছে",
-    "preferenceExplanation": "সবাই উত্তর দেয়, সংখ্যালঘুরা পান করে",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "সবাই উত্তর দেয়, সংখ্যালঘুরা পান করে",
     "preferenceTitle": "তুমি কোনটা পছন্দ করবে?",
     "previous": "আগের",
     "privacyOptionsTooltip": "গোপনীয়তার বিকল্প",
@@ -4622,8 +4735,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "২য় ডজন",
     "rouletteThirdDozen": "৩য় ডজন",
     "secondsRemaining": "সেকেন্ড বাকি",
-    "selectedPlayerDrinks": "নির্বাচিত খেলোয়াড় পান করবে",
-    "sipCount": <String, String>{"=1": "১ চুমুক", "other": "{count} চুমুক"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "নির্বাচিত খেলোয়াড় পান করবে",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "১ চুমুক", "other": "{count} চুমুক"},
     "skipTimer": "টাইমার এড়িয়ে যান",
     "spinRoulette": "রুলেট ঘোরান",
     "startRace": "দৌড় শুরু করুন",
@@ -4642,7 +4757,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "এড়িয়ে যেতে ট্যাপ করুন",
     "teams": "দল",
     "thanksForPlaying": "Wombo Combo খেলার জন্য ধন্যবাদ!",
-    "thoseWhoDidDrink": "যারা এটি করেছে বা যাদের সঙ্গে এটি করা হয়েছে তারা পান করবে! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "যারা এটি করেছে বা যাদের সঙ্গে এটি করা হয়েছে তারা পান করবে! 🍻",
     "timeUp": "সময় শেষ!",
     "truthTitle": "সত্য",
     "truthUpper": "সত্য",
@@ -4785,8 +4901,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "অপেক্ষা করো...",
     "webLoadGamesFailed": "গেম লোড করা যায়নি। আপনার সংযোগ পরীক্ষা করুন.",
     "whatDoYouPreferUpper": "তুমি কোনটা পছন্দ করবে?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "বণ্টনের জন্য ১ গ্লাস জেতে", "other": "বণ্টনের জন্য {count} গ্লাস জেতে"},
-    "winsSipsToDistribute": <String, String>{"=1": "বণ্টনের জন্য ১ চুমুক জেতে", "other": "বণ্টনের জন্য {count} চুমুক জেতে"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "বণ্টনের জন্য ১ গ্লাস জেতে", "other": "বণ্টনের জন্য {count} গ্লাস জেতে"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "বণ্টনের জন্য ১ চুমুক জেতে", "other": "বণ্টনের জন্য {count} চুমুক জেতে"},
     "yoNuncaUpper": "আমি কখনও করিনি",
     "rewardShop_reorderPlayers": "খেলোয়াড়দের ক্রম বদলান",
     "rewardShop_statistics": "খেলার পরিসংখ্যান",
@@ -4934,10 +5052,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Izvuci kartu",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Pij!",
-    "drinkForEachMissing": "Pij za svaki propušteni odgovor",
-    "drinkingRules": "Pravila za piće",
-    "drinksHidalgos": <String, String>{"one": "PIJE {count} ČAŠU", "few": "PIJE {count} ČAŠE", "other": "PIJE {count} ČAŠA"},
-    "drinksSips": <String, String>{"one": "PIJE {count} GUTLJAJ", "few": "PIJE {count} GUTLJAJA", "other": "PIJE {count} GUTLJAJA"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Pij za svaki propušteni odgovor",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Pravila za piće",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"one": "PIJE {count} ČAŠU", "few": "PIJE {count} ČAŠE", "other": "PIJE {count} ČAŠA"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"one": "PIJE {count} GUTLJAJ", "few": "PIJE {count} GUTLJAJA", "other": "PIJE {count} GUTLJAJA"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Piće!",
     "duplicateName": "Ovo ime već postoji",
@@ -4960,7 +5082,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Istina ili izazov",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Nikad nisam",
-    "hidalgoCount": <String, String>{"one": "{count} čaša", "few": "{count} čaše", "other": "{count} čaša"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} čaša", "few": "{count} čaše", "other": "{count} čaša"},
     "homeWidgetFirstLaunch": "Otvori aplikaciju jednom da aktiviraš widget",
     "horseRaceProgressA11y": "{suit}: etapa {position} od {total}",
     "impostorTextAllImpostorsFound": "Svi prevaranti su pronađeni!",
@@ -5015,7 +5138,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Rezultati glasanja",
     "impostorTextVotingTie": "Nerešeno: niko nije eliminisan.",
     "lastPlayer": "Posljednji igrač",
-    "losingTeamDrinks": "Ekipa koja izgubi pije",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ekipa koja izgubi pije",
     "managePlayers": "Upravljanje igračima",
     "managePlayersButton": "Upravljaj igračima",
     "manageTeam": "Upravljaj ekipom",
@@ -5033,7 +5157,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Igrači:",
     "playersReady": <String, String>{"one": "{count} igrač spreman", "few": "{count} igrača spremna", "other": "{count} igrača spremno"},
     "playerWon": "{player} je pobijedio u igri",
-    "preferenceExplanation": "Svi odgovaraju, manjina pije",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Svi odgovaraju, manjina pije",
     "preferenceTitle": "Što bi radije?",
     "previous": "Prethodni",
     "privacyOptionsTooltip": "Opcije privatnosti",
@@ -5083,8 +5208,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tucet",
     "rouletteThirdDozen": "3. tucet",
     "secondsRemaining": "sekundi preostalo",
-    "selectedPlayerDrinks": "Izabrani igrač pije",
-    "sipCount": <String, String>{"one": "{count} gutljaj", "few": "{count} gutljaja", "other": "{count} gutljaja"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Izabrani igrač pije",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} gutljaj", "few": "{count} gutljaja", "other": "{count} gutljaja"},
     "skipTimer": "Preskoči mjerač",
     "spinRoulette": "Zavrti rulet",
     "startRace": "Pokreni utrku",
@@ -5103,7 +5230,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Dodirni za preskakanje",
     "teams": "Timovi",
     "thanksForPlaying": "Hvala što igraš Wombo Combo!",
-    "thoseWhoDidDrink": "Tko je TO već napravio, pije! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Tko je TO već napravio, pije! 🍻",
     "timeUp": "Vrijeme je isteklo!",
     "truthTitle": "Istina",
     "truthUpper": "ISTINA",
@@ -5247,16 +5375,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Čekaj...",
     "webLoadGamesFailed": "Nije moguće učitati igre. Provjerite svoju vezu.",
     "whatDoYouPreferUpper": "ŠTO BI RADIJE?",
-    "winsHidalgosToDistribute": <String, String>{
-      "one": "OSVAJA {count} ČAŠU ZA PODJELU",
-      "few": "OSVAJA {count} ČAŠE ZA PODJELU",
-      "other": "OSVAJA {count} ČAŠA ZA PODJELU"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "one": "OSVAJA {count} GUTLJAJ ZA PODJELU",
-      "few": "OSVAJA {count} GUTLJAJA ZA PODJELU",
-      "other": "OSVAJA {count} GUTLJAJA ZA PODJELU"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "one": "OSVAJA {count} ČAŠU ZA PODJELU",
+        "few": "OSVAJA {count} ČAŠE ZA PODJELU",
+        "other": "OSVAJA {count} ČAŠA ZA PODJELU"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "one": "OSVAJA {count} GUTLJAJ ZA PODJELU",
+        "few": "OSVAJA {count} GUTLJAJA ZA PODJELU",
+        "other": "OSVAJA {count} GUTLJAJA ZA PODJELU"
+      },
     "yoNuncaUpper": "NIKAD NISAM",
     "rewardShop_reorderPlayers": "Promijeni redoslijed igrača",
     "rewardShop_statistics": "Statistika igre",
@@ -5404,9 +5534,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Roba una carta",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "A beure!",
-    "drinkForEachMissing": "Beu per cada una que et falti",
-    "drinksHidalgos": <String, String>{"=1": "BEU 1 GOT", "other": "BEU {count} GOTS"},
-    "drinksSips": <String, String>{"=1": "BEU 1 GLOP", "other": "BEU {count} GLOPS"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Beu per cada una que et falti",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "BEU 1 GOT", "other": "BEU {count} GOTS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "BEU 1 GLOP", "other": "BEU {count} GLOPS"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Beu!",
     "duplicateName": "Aquest nom ja existeix",
@@ -5429,7 +5562,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Veritat o repte",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Jo mai mai",
-    "hidalgoCount": <String, String>{"=1": "1 got", "other": "{count} gots"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 got", "other": "{count} gots"},
     "homeWidgetFirstLaunch": "Obre l’app una vegada per activar el giny",
     "horseRaceProgressA11y": "{suit}: etapa {position} de {total}",
     "impostorTextAllImpostorsFound": "S'han descobert tots els impostors!",
@@ -5485,7 +5619,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Resultats de la votació",
     "impostorTextVotingTie": "Empat: no s'elimina ningú.",
     "lastPlayer": "Últim jugador",
-    "losingTeamDrinks": "L’equip perdedor beu",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "L’equip perdedor beu",
     "managePlayers": "Gestiona els jugadors",
     "managePlayersButton": "Gestiona els jugadors",
     "manageTeam": "Gestiona l’equip",
@@ -5503,7 +5638,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Jugadors:",
     "playersReady": <String, String>{"=1": "1 jugador preparat", "other": "{count} jugadors preparats"},
     "playerWon": "{player} ha guanyat la partida",
-    "preferenceExplanation": "Respon tothom; la minoria beu",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Respon tothom; la minoria beu",
     "preferenceTitle": "Què prefereixes?",
     "previous": "Anterior",
     "privacyOptionsTooltip": "Opcions de privadesa",
@@ -5553,8 +5689,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2a dotzena",
     "rouletteThirdDozen": "3a dotzena",
     "secondsRemaining": "segons restants",
-    "selectedPlayerDrinks": "El jugador seleccionat beu",
-    "sipCount": <String, String>{"=1": "1 glop", "other": "{count} glops"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "El jugador seleccionat beu",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 glop", "other": "{count} glops"},
     "skipTimer": "Salta el temporitzador",
     "spinRoulette": "Gira la ruleta",
     "startRace": "Comença la cursa",
@@ -5573,7 +5711,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Toca per saltar",
     "teams": "Equips",
     "thanksForPlaying": "Gràcies per jugar a Wombo Combo!",
-    "thoseWhoDidDrink": "Els que ho hagin fet o a qui els ho hagin fet beuen! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Els que ho hagin fet o a qui els ho hagin fet beuen! 🍻",
     "timeUp": "S’ha acabat el temps!",
     "truthTitle": "Veritat",
     "truthUpper": "VERITAT",
@@ -5707,8 +5846,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Espera...",
     "webLoadGamesFailed": "No s'han pogut carregar els jocs. Comproveu la vostra connexió.",
     "whatDoYouPreferUpper": "QUÈ PREFEREIXES?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "GUANYA 1 GOT PER REPARTIR", "other": "GUANYA {count} GOTS PER REPARTIR"},
-    "winsSipsToDistribute": <String, String>{"=1": "GUANYA 1 GLOP PER REPARTIR", "other": "GUANYA {count} GLOPS PER REPARTIR"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "GUANYA 1 GOT PER REPARTIR", "other": "GUANYA {count} GOTS PER REPARTIR"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "GUANYA 1 GLOP PER REPARTIR", "other": "GUANYA {count} GLOPS PER REPARTIR"},
     "yoNuncaUpper": "JO MAI MAI",
     "rewardShop_reorderPlayers": "Canviar l'ordre",
     "rewardShop_statistics": "Estadístiques del joc",
@@ -5847,10 +5988,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "ᏆᎴᎷ ᎯᎩ",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "ᎯᎦᏗ ᎯᎵᏍᏆᏗ!",
-    "drinkForEachMissing": "ᏌᏊ ᎤᎷᏤᎸ ᎢᎦᎢ ᎯᎦᏗ",
-    "drinkingRules": "ᎠᎦᏗ ᏗᎧᎿᏩᏛᏍᏗ",
-    "drinksHidalgos": <String, String>{"=1": "1 ᎤᎵᏍᏆᏗ ᎯᎦᏗ", "other": "{count} ᎤᎵᏍᏆᏗ ᎯᎦᏗ"},
-    "drinksSips": <String, String>{"=1": "1 ᎠᎵᏍᏗ ᎯᎦᏗ", "other": "{count} ᎠᎵᏍᏗ ᎯᎦᏗ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "ᏌᏊ ᎤᎷᏤᎸ ᎢᎦᎢ ᎯᎦᏗ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "ᎠᎦᏗ ᏗᎧᎿᏩᏛᏍᏗ",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ᎤᎵᏍᏆᏗ ᎯᎦᏗ", "other": "{count} ᎤᎵᏍᏆᏗ ᎯᎦᏗ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ᎠᎵᏍᏗ ᎯᎦᏗ", "other": "{count} ᎠᎵᏍᏗ ᎯᎦᏗ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "ᎯᎦᏗ!",
     "duplicateName": "ᎯᎠ ᏙᎥ ᎦᏳᎳ ᎠᏎᎭ",
@@ -5873,7 +6018,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "ᏚᏳᎪᏛ ᎠᎴ ᎠᏓᏅᏖᏗ",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ꮭ ᎢᎸᎯᏳ... ᏱᏆᏛᏁᎸ",
-    "hidalgoCount": <String, String>{"=1": "1 ᎤᎵᏍᏆᏗ", "other": "{count} ᎤᎵᏍᏆᏗ"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ᎤᎵᏍᏆᏗ", "other": "{count} ᎤᎵᏍᏆᏗ"},
     "homeWidgetFirstLaunch": "Widget ᏗᎦᏂᏴᏗ ᎠᏓᏅᏙ ᏌᏊ ᎢᏳᏩᎫᏗ ᎯᏍᏚᎢ",
     "impostorTextAllImpostorsFound": "ᎾᏂᎥ ᎦᏰᎪᎩ ᏚᏂᎪᎲ!",
     "impostorTextAtLeastThree": "ᏦᎢ ᏗᏁᏟᏴᏍᏗ ᎯᏐᏅ",
@@ -5914,7 +6060,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ᎪᏪᎵ ᏧᏍᏗ ᎤᏓᎴᏅᏓ",
     "impostorTextVotingTie": "ᎤᏠᏱ ᎪᏪᎵ ᏧᏍᏗ: Ꮭ ᎩᎶ ᏱᏚᏂᏑᏰᎸ.",
     "lastPlayer": "ᎣᏂ ᏗᏁᏟᏴᏍᏗ",
-    "losingTeamDrinks": "ᎤᏠᏍᎦ ᎦᏚᏩᏗ ᎤᎾᎦᏗ",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ᎤᏠᏍᎦ ᎦᏚᏩᏗ ᎤᎾᎦᏗ",
     "managePlayers": "ᏗᏁᏟᏴᏍᏗ ᏗᏣᏁᎶᏗ",
     "managePlayersButton": "ᏗᏁᏟᏴᏍᏗ ᏗᏣᏁᎶᏗ",
     "manageTeam": "ᎦᏚᏩᏗ ᏗᏁᏟᏴᏍᏗ",
@@ -5932,7 +6079,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ᏗᏁᏟᏴᏍᏗ:",
     "playersReady": <String, String>{"=1": "1 ᏗᏁᏟᏴᏍᏗ ᎤᎵᏍᏕᎸ", "other": "{count} ᏗᏁᏟᏴᏍᏗ ᎤᎾᎵᏍᏕᎸ"},
     "playerWon": "{player} ᎤᏓᏂᎸᏨ ᎾᏍᎩ ᎤᏁᏟᏴᏍᏗ",
-    "preferenceExplanation": "ᎾᏂᎥ ᎤᏂᏁᎩ; ᎤᏍᏗ ᎢᏯᏂᎢ ᎤᎾᎦᏗ",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ᎾᏂᎥ ᎤᏂᏁᎩ; ᎤᏍᏗ ᎢᏯᏂᎢ ᎤᎾᎦᏗ",
     "preferenceTitle": "ᎦᏙ ᎤᏟ ᏱᏣᏚᎵ?",
     "previous": "ᎤᎶᏐᏅ",
     "privacyOptionsTooltip": "ᎤᏩᏒ ᏗᎧᏃᎮᏗ",
@@ -5963,8 +6111,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2 ᏔᎳᏚ",
     "rouletteThirdDozen": "3 ᏔᎳᏚ",
     "secondsRemaining": "ᎢᏯᏓᏅᏖᏗ ᎤᎷᏤᎸ",
-    "selectedPlayerDrinks": "ᎠᏑᏰᏍᏗ ᏗᏁᏟᏴᏍᏗ ᎤᎦᏗ",
-    "sipCount": <String, String>{"=1": "1 ᎠᎵᏍᏗ", "other": "{count} ᎠᎵᏍᏗ"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "ᎠᏑᏰᏍᏗ ᏗᏁᏟᏴᏍᏗ ᎤᎦᏗ",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ᎠᎵᏍᏗ", "other": "{count} ᎠᎵᏍᏗ"},
     "skipTimer": "ᏗᎧᏃᎩᏍᏗ ᎯᏍᏆᎸᎢ",
     "spinRoulette": "ᎷᎴᏗ ᎯᎾᏗ",
     "startRace": "ᎤᏙᏢᏒ ᎯᎴᏂᏓ",
@@ -5982,7 +6132,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ᎯᏂᎩ ᎯᏍᏆᎸᎢ",
     "teams": "ᏗᎦᏚᏩᏗ",
     "thanksForPlaying": "ᏩᏙ Wombo Combo ᏣᏁᏟᏴᏍᏔᏅ!",
-    "thoseWhoDidDrink": "ᎾᏍᎩ Ꮎ ᎤᎾᏛᏁᎸ ᎤᎾᎦᏗ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "ᎾᏍᎩ Ꮎ ᎤᎾᏛᏁᎸ ᎤᎾᎦᏗ! 🍻",
     "timeUp": "ᎢᏳᎪᏗ ᎠᎵᏍᏆᏗ!",
     "truthTitle": "ᏚᏳᎪᏛ",
     "truthUpper": "ᏚᏳᎪᏛ",
@@ -6074,8 +6225,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "ᎭᎦᏘ...",
     "webLoadGamesFailed": "ᎤᏁᏟᏴᏍᏗ Ꮭ ᏰᎵ ᏱᎦᏂᏴᏗ. ᏣᏤᎵ ᎠᏍᎦᏯ ᎯᎪᎵᏯ.",
     "whatDoYouPreferUpper": "ᎦᏙ ᎤᏟ ᏱᏣᏚᎵ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "1 ᎤᎵᏍᏆᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ", "other": "{count} ᎤᎵᏍᏆᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ"},
-    "winsSipsToDistribute": <String, String>{"=1": "1 ᎠᎵᏍᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ", "other": "{count} ᎠᎵᏍᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "1 ᎤᎵᏍᏆᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ", "other": "{count} ᎤᎵᏍᏆᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "1 ᎠᎵᏍᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ", "other": "{count} ᎠᎵᏍᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ"},
     "yoNuncaUpper": "Ꮭ ᎢᎸᎯᏳ... ᏱᏆᏛᏁᎸ",
     "rewardShop_buy": "ᏣᏩᎯ",
     "rewardShop_gift": "ᏗᏍᏔᏲᎯ",
@@ -6304,10 +6457,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Líznout kartu",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Pijeme!",
-    "drinkForEachMissing": "Za každou chybějící odpověď se napij",
-    "drinkingRules": "Pravidla pití",
-    "drinksHidalgos": <String, String>{"=1": "PIJE 1 SKLENICI", "few": "PIJE {count} SKLENICE", "other": "PIJE {count} SKLENIC"},
-    "drinksSips": <String, String>{"=1": "PIJE 1 LOK", "few": "PIJE {count} LOKY", "other": "PIJE {count} LOKŮ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Za každou chybějící odpověď se napij",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Pravidla pití",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "PIJE 1 SKLENICI", "few": "PIJE {count} SKLENICE", "other": "PIJE {count} SKLENIC"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "PIJE 1 LOK", "few": "PIJE {count} LOKY", "other": "PIJE {count} LOKŮ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Pití!",
     "duplicateName": "Toto jméno již existuje",
@@ -6330,7 +6487,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Pravda, nebo úkol",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Nikdy jsem",
-    "hidalgoCount": <String, String>{"=1": "1 sklenice", "few": "{count} sklenice", "other": "{count} sklenic"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 sklenice", "few": "{count} sklenice", "other": "{count} sklenic"},
     "homeWidgetFirstLaunch": "Pro aktivaci widgetu otevři aplikaci jednou",
     "horseRaceProgressA11y": "{suit}: etapa {position} z {total}",
     "impostorTextAllImpostorsFound": "Všichni podvodníci byli nalezeni!",
@@ -6386,7 +6544,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Výsledky hlasování",
     "impostorTextVotingTie": "Kravata: nikdo není vyloučen.",
     "lastPlayer": "Poslední hráč",
-    "losingTeamDrinks": "Poražený tým pije",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Poražený tým pije",
     "managePlayers": "Správa hráčů",
     "managePlayersButton": "Spravovat hráče",
     "manageTeam": "Spravovat tým",
@@ -6404,7 +6563,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Hráči:",
     "playersReady": <String, String>{"=1": "1 hráč připraven", "few": "{count} hráči připraveni", "other": "{count} hráčů připraveno"},
     "playerWon": "{player} vyhrál hru",
-    "preferenceExplanation": "Všichni odpoví, menšina pije",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Všichni odpoví, menšina pije",
     "preferenceTitle": "Co bys raději?",
     "previous": "Předchozí",
     "privacyOptionsTooltip": "Možnosti ochrany osobních údajů",
@@ -6454,8 +6614,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tucet",
     "rouletteThirdDozen": "3. tucet",
     "secondsRemaining": "sekund zbývá",
-    "selectedPlayerDrinks": "Vybraný hráč pije",
-    "sipCount": <String, String>{"=1": "1 lok", "few": "{count} loky", "other": "{count} loků"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Vybraný hráč pije",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 lok", "few": "{count} loky", "other": "{count} loků"},
     "skipTimer": "Přeskočit časovač",
     "spinRoulette": "Roztočit ruletu",
     "startRace": "Spustit dostih",
@@ -6474,7 +6636,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Klepnutím přeskočit",
     "teams": "Týmy",
     "thanksForPlaying": "Díky, že hraješ Wombo Combo!",
-    "thoseWhoDidDrink": "Kdo to udělal nebo komu to někdo udělal, pije! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Kdo to udělal nebo komu to někdo udělal, pije! 🍻",
     "timeUp": "Čas vypršel!",
     "truthTitle": "Pravda",
     "truthUpper": "PRAVDA",
@@ -6619,16 +6782,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Počkej...",
     "webLoadGamesFailed": "Hry nelze načíst. Zkontrolujte připojení.",
     "whatDoYouPreferUpper": "CO BYS RADĚJI?",
-    "winsHidalgosToDistribute": <String, String>{
-      "=1": "VYHRÁVÁ 1 SKLENICI K ROZDÁNÍ",
-      "few": "VYHRÁVÁ {count} SKLENICE K ROZDÁNÍ",
-      "other": "VYHRÁVÁ {count} SKLENIC K ROZDÁNÍ"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "=1": "VYHRÁVÁ 1 LOK K ROZDÁNÍ",
-      "few": "VYHRÁVÁ {count} LOKY K ROZDÁNÍ",
-      "other": "VYHRÁVÁ {count} LOKŮ K ROZDÁNÍ"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "=1": "VYHRÁVÁ 1 SKLENICI K ROZDÁNÍ",
+        "few": "VYHRÁVÁ {count} SKLENICE K ROZDÁNÍ",
+        "other": "VYHRÁVÁ {count} SKLENIC K ROZDÁNÍ"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "=1": "VYHRÁVÁ 1 LOK K ROZDÁNÍ",
+        "few": "VYHRÁVÁ {count} LOKY K ROZDÁNÍ",
+        "other": "VYHRÁVÁ {count} LOKŮ K ROZDÁNÍ"
+      },
     "yoNuncaUpper": "NIKDY JSEM",
     "rewardShop_reorderPlayers": "Změnit pořadí hráčů",
     "rewardShop_statistics": "Statistiky hry",
@@ -6776,10 +6941,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Карта ил",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Ӗҫсе пӗтер!",
-    "drinkForEachMissing": "Калама маннӑ кашни япала валли ӗҫ",
-    "drinkingRules": "Эрех ӗҫес йӗркесем",
-    "drinksHidalgos": <String, String>{"=1": "1 СТАКАН ӖҪ", "other": "{count} СТАКАН ӖҪ"},
-    "drinksSips": <String, String>{"=1": "1 СЫПӐМ ӖҪ", "other": "{count} СЫПӐМ ӖҪ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Калама маннӑ кашни япала валли ӗҫ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Эрех ӗҫес йӗркесем",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 СТАКАН ӖҪ", "other": "{count} СТАКАН ӖҪ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 СЫПӐМ ӖҪ", "other": "{count} СЫПӐМ ӖҪ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Ӗҫ!",
     "duplicateName": "Ку ят пур ӗнтӗ",
@@ -6802,7 +6971,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Тӗрӗслӗх е хӑюлӑх",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Эпӗ нихӑҫан та... туни ҫук",
-    "hidalgoCount": <String, String>{"=1": "1 стакан", "other": "{count} стакан"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 стакан", "other": "{count} стакан"},
     "homeWidgetFirstLaunch": "Виджета активлатма приложенине пӗрре уҫӑр",
     "horseRaceProgressA11y": "{suit}: {total} тапхӑртан {position}-мӗшӗ",
     "impostorTextAllImpostorsFound": "Пур ултавҫӑсене те тупнӑ!",
@@ -6857,7 +7027,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Сасӑлав результачӗсем",
     "impostorTextVotingTie": "Галстук: никама та пӗтермеҫҫӗ.",
     "lastPlayer": "Юлашки вӑйӑҫ",
-    "losingTeamDrinks": "Ҫӗнтерӗлнӗ команда ӗҫет",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ҫӗнтерӗлнӗ команда ӗҫет",
     "managePlayers": "Вӑйӑҫсене ертсе пыр",
     "managePlayersButton": "Вӑйӑҫсене ертсе пыр",
     "manageTeam": "Командӑна ерт",
@@ -6875,7 +7046,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Вӑйӑҫсем:",
     "playersReady": <String, String>{"=1": "1 вӑйӑҫ хатӗр", "other": "{count} вӑйӑҫ хатӗр"},
     "playerWon": "{player} вӑйӑра ҫӗнтерчӗ",
-    "preferenceExplanation": "Пурте хуравлаҫҫӗ; сахалраххисем ӗҫеҫҫӗ",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Пурте хуравлаҫҫӗ; сахалраххисем ӗҫеҫҫӗ",
     "preferenceTitle": "Эсӗ мӗн суйлан?",
     "previous": "Малтанхи",
     "privacyOptionsTooltip": "Конфиденциаллӑх опцийӗсем",
@@ -6925,8 +7097,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-мӗш вунӑ иккӗ",
     "rouletteThirdDozen": "3-мӗш вунӑ иккӗ",
     "secondsRemaining": "секунд юлнӑ",
-    "selectedPlayerDrinks": "Суйланӑ вӑйӑҫ ӗҫет",
-    "sipCount": <String, String>{"=1": "1 сыпӑм", "other": "{count} сыпӑм"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Суйланӑ вӑйӑҫ ӗҫет",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 сыпӑм", "other": "{count} сыпӑм"},
     "skipTimer": "Таймер ҫине сик",
     "spinRoulette": "Рулеткана ҫавӑр",
     "startRace": "Чуптарӑва пуҫла",
@@ -6945,7 +7119,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Сиксе иртме пус",
     "teams": "Командӑсем",
     "thanksForPlaying": "Wombo Combo вӑйӑшӑн тав!",
-    "thoseWhoDidDrink": "Ун тунисем ӗҫеҫҫӗ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ун тунисем ӗҫеҫҫӗ! 🍻",
     "timeUp": "Вӑхӑт пӗтрӗ!",
     "truthTitle": "Тӗрӗслӗх",
     "truthUpper": "ТӖРӖСЛӖХ",
@@ -7089,8 +7264,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Кӗт...",
     "webLoadGamesFailed": "Вӑйӑсене ҫӗклеме май килмерӗ. Хӑвӑрӑн ҫыхӑнӑва тӗрӗслӗр.",
     "whatDoYouPreferUpper": "ЭСӖ МӖН СУЙЛАН?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ПАРМА 1 СТАКАН ҪӖНТЕР", "other": "ПАРМА {count} СТАКАН ҪӖНТЕР"},
-    "winsSipsToDistribute": <String, String>{"=1": "ПАРМА 1 СЫПӐМ ҪӖНТЕР", "other": "ПАРМА {count} СЫПӐМ ҪӖНТЕР"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ПАРМА 1 СТАКАН ҪӖНТЕР", "other": "ПАРМА {count} СТАКАН ҪӖНТЕР"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ПАРМА 1 СЫПӐМ ҪӖНТЕР", "other": "ПАРМА {count} СЫПӐМ ҪӖНТЕР"},
     "yoNuncaUpper": "ЭПӖ НИХӐҪАН ТА... ТУНИ ҪУК",
     "rewardShop_reorderPlayers": "Вăйăçăсен йĕркине улăштар",
     "rewardShop_statistics": "Вăйă статистики",
@@ -7238,10 +7415,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Tynnu cerdyn",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Yfwch lan!",
-    "drinkForEachMissing": "Yfwch am bob un rydych chi’n ei fethu",
-    "drinkingRules": "Rheolau yfed",
-    "drinksHidalgos": <String, String>{"=1": "YFWCH 1 GWYDRAID", "other": "YFWCH {count} GWYDRAID"},
-    "drinksSips": <String, String>{"=1": "YFWCH 1 LLYMAID", "other": "YFWCH {count} LLYMAID"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Yfwch am bob un rydych chi’n ei fethu",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Rheolau yfed",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "YFWCH 1 GWYDRAID", "other": "YFWCH {count} GWYDRAID"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "YFWCH 1 LLYMAID", "other": "YFWCH {count} LLYMAID"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Yfwch!",
     "duplicateName": "Mae’r enw hwn eisoes yn bodoli",
@@ -7264,7 +7445,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Gwir neu her",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Dw i erioed wedi...",
-    "hidalgoCount": <String, String>{"=1": "1 gwydraid", "other": "{count} gwydraid"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 gwydraid", "other": "{count} gwydraid"},
     "homeWidgetFirstLaunch": "Agorwch yr ap unwaith i actifadu’r teclyn",
     "horseRaceProgressA11y": "{suit}: cam {position} o {total}",
     "impostorTextAllImpostorsFound": "Daethpwyd o hyd i bob impostors!",
@@ -7321,7 +7503,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Canlyniadau pleidleisio",
     "impostorTextVotingTie": "Clymu: does neb yn cael ei ddileu.",
     "lastPlayer": "Chwaraewr olaf",
-    "losingTeamDrinks": "Mae’r tîm sy’n colli yn yfed",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Mae’r tîm sy’n colli yn yfed",
     "managePlayers": "Rheoli chwaraewyr",
     "managePlayersButton": "Rheoli chwaraewyr",
     "manageTeam": "Rheoli tîm",
@@ -7339,7 +7522,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Chwaraewyr:",
     "playersReady": <String, String>{"=1": "1 chwaraewr yn barod", "other": "{count} chwaraewr yn barod"},
     "playerWon": "Mae {player} wedi ennill y gêm",
-    "preferenceExplanation": "Mae pawb yn ateb; mae’r lleiafrif yn yfed",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Mae pawb yn ateb; mae’r lleiafrif yn yfed",
     "preferenceTitle": "Beth fyddai’n well gennych?",
     "previous": "Blaenorol",
     "privacyOptionsTooltip": "Opsiynau preifatrwydd",
@@ -7389,8 +7573,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2il ddwsin",
     "rouletteThirdDozen": "3ydd dwsin",
     "secondsRemaining": "eiliad ar ôl",
-    "selectedPlayerDrinks": "Mae’r chwaraewr a ddewiswyd yn yfed",
-    "sipCount": <String, String>{"=1": "1 llymaid", "other": "{count} llymaid"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Mae’r chwaraewr a ddewiswyd yn yfed",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 llymaid", "other": "{count} llymaid"},
     "skipTimer": "Hepgor yr amserydd",
     "spinRoulette": "Troelli’r roulette",
     "startRace": "Dechrau’r ras",
@@ -7409,7 +7595,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tapiwch i hepgor",
     "teams": "Timau",
     "thanksForPlaying": "Diolch am chwarae Wombo Combo!",
-    "thoseWhoDidDrink": "Mae’r rhai SYDD wedi’i wneud yn yfed! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Mae’r rhai SYDD wedi’i wneud yn yfed! 🍻",
     "timeUp": "Mae’r amser ar ben!",
     "truthTitle": "Gwir",
     "truthUpper": "GWIR",
@@ -7559,8 +7746,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Arhoswch...",
     "webLoadGamesFailed": "Methu llwytho gemau. Gwiriwch eich cysylltiad.",
     "whatDoYouPreferUpper": "BETH FYDDAI’N WELL GENNYCH?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ENNILL 1 GWYDRAID I’W ROI", "other": "ENNILL {count} GWYDRAID I’W RHOI"},
-    "winsSipsToDistribute": <String, String>{"=1": "ENNILL 1 LLYMAID I’W ROI", "other": "ENNILL {count} LLYMAID I’W RHOI"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ENNILL 1 GWYDRAID I’W ROI", "other": "ENNILL {count} GWYDRAID I’W RHOI"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ENNILL 1 LLYMAID I’W ROI", "other": "ENNILL {count} LLYMAID I’W RHOI"},
     "yoNuncaUpper": "DW I ERIOED WEDI...",
     "rewardShop_reorderPlayers": "Aildrefnu chwaraewyr",
     "rewardShop_statistics": "Ystadegau’r gêm",
@@ -7708,10 +7897,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Træk kort",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Drik!",
-    "drinkForEachMissing": "Drik for hvert manglende svar",
-    "drinkingRules": "Drikkeregler",
-    "drinksHidalgos": <String, String>{"=1": "DRIKKER 1 GLAS", "other": "DRIKKER {count} GLAS"},
-    "drinksSips": <String, String>{"=1": "DRIKKER 1 SLURK", "other": "DRIKKER {count} SLURKE"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Drik for hvert manglende svar",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drikkeregler",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "DRIKKER 1 GLAS", "other": "DRIKKER {count} GLAS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "DRIKKER 1 SLURK", "other": "DRIKKER {count} SLURKE"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Drik!",
     "duplicateName": "Dette navn findes allerede",
@@ -7734,7 +7927,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Sandhed eller konsekvens",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Jeg har aldrig",
-    "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} glas"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} glas"},
     "homeWidgetFirstLaunch": "Åbn appen én gang for at aktivere widgetten",
     "horseRaceProgressA11y": "{suit}: etape {position} af {total}",
     "impostorTextAllImpostorsFound": "Alle bedragere blev fundet!",
@@ -7788,7 +7982,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Afstemningsresultater",
     "impostorTextVotingTie": "Uafgjort: ingen er elimineret.",
     "lastPlayer": "Sidste spiller",
-    "losingTeamDrinks": "Det tabende hold drikker",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Det tabende hold drikker",
     "managePlayers": "Administrer spillere",
     "managePlayersButton": "Administrer spillere",
     "manageTeam": "Administrer hold",
@@ -7806,7 +8001,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Spillere:",
     "playersReady": <String, String>{"=1": "1 spiller klar", "other": "{count} spillere klar"},
     "playerWon": "{player} vandt spillet",
-    "preferenceExplanation": "Alle svarer, mindretallet drikker",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Alle svarer, mindretallet drikker",
     "preferenceTitle": "Hvad vil du helst?",
     "previous": "Forrige",
     "privacyOptionsTooltip": "Indstillinger for beskyttelse af personlige oplysninger",
@@ -7856,8 +8052,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. dusin",
     "rouletteThirdDozen": "3. dusin",
     "secondsRemaining": "sekunder tilbage",
-    "selectedPlayerDrinks": "Den valgte spiller drikker",
-    "sipCount": <String, String>{"=1": "1 slurk", "other": "{count} slurke"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Den valgte spiller drikker",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 slurk", "other": "{count} slurke"},
     "skipTimer": "Spring timer over",
     "spinRoulette": "Drej rouletten",
     "startRace": "Start løbet",
@@ -7876,7 +8074,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tryk for at springe over",
     "teams": "Hold",
     "thanksForPlaying": "Tak fordi du spillede Wombo Combo!",
-    "thoseWhoDidDrink": "Dem, der har gjort det, eller som har fået det gjort mod sig, drikker! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Dem, der har gjort det, eller som har fået det gjort mod sig, drikker! 🍻",
     "timeUp": "Tiden er gået!",
     "truthTitle": "Sandhed",
     "truthUpper": "SANDHED",
@@ -8020,8 +8219,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Vent...",
     "webLoadGamesFailed": "Kunne ikke indlæse spil. Tjek din forbindelse.",
     "whatDoYouPreferUpper": "HVAD VIL DU HELST?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "VINDER 1 GLAS TIL FORDELING", "other": "VINDER {count} GLAS TIL FORDELING"},
-    "winsSipsToDistribute": <String, String>{"=1": "VINDER 1 SLURK TIL FORDELING", "other": "VINDER {count} SLURKE TIL FORDELING"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "VINDER 1 GLAS TIL FORDELING", "other": "VINDER {count} GLAS TIL FORDELING"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "VINDER 1 SLURK TIL FORDELING", "other": "VINDER {count} SLURKE TIL FORDELING"},
     "yoNuncaUpper": "JEG HAR ALDRIG",
     "rewardShop_reorderPlayers": "Skift spillernes rækkefølge",
     "rewardShop_statistics": "Spilstatistik",
@@ -8169,9 +8370,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Karte ziehen",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Trinken!",
-    "drinkForEachMissing": "Trink für jede fehlende Antwort",
-    "drinksHidalgos": <String, String>{"=1": "TRINKT 1 GLAS", "other": "TRINKT {count} GLÄSER"},
-    "drinksSips": <String, String>{"=1": "TRINKT 1 SCHLUCK", "other": "TRINKT {count} SCHLÜCKE"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Trink für jede fehlende Antwort",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "TRINKT 1 GLAS", "other": "TRINKT {count} GLÄSER"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "TRINKT 1 SCHLUCK", "other": "TRINKT {count} SCHLÜCKE"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Getränk!",
     "duplicateName": "Dieser Name existiert bereits",
@@ -8194,7 +8398,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Wahrheit oder Pflicht",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ich hab noch nie",
-    "hidalgoCount": <String, String>{"=1": "1 Glas", "other": "{count} Gläser"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 Glas", "other": "{count} Gläser"},
     "homeWidgetFirstLaunch": "Öffne die App einmal, um das Widget zu aktivieren",
     "horseRaceProgressA11y": "{suit}: Etappe {position} von {total}",
     "impostorTextAllImpostorsFound": "Alle Impostoren wurden gefunden!",
@@ -8250,7 +8455,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Abstimmungsergebnis",
     "impostorTextVotingTie": "Unentschieden: Niemand scheidet aus.",
     "lastPlayer": "Letzter Spieler",
-    "losingTeamDrinks": "Das Verliererteam trinkt",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Das Verliererteam trinkt",
     "managePlayers": "Spieler verwalten",
     "managePlayersButton": "Spieler verwalten",
     "manageTeam": "Team verwalten",
@@ -8268,7 +8474,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Spieler:",
     "playersReady": <String, String>{"=1": "1 Spieler bereit", "other": "{count} Spieler bereit"},
     "playerWon": "{player} hat das Spiel gewonnen",
-    "preferenceExplanation": "Alle antworten, die Minderheit trinkt",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Alle antworten, die Minderheit trinkt",
     "preferenceTitle": "Was würdest du eher wählen?",
     "previous": "Zurück",
     "privacyOptionsTooltip": "Datenschutzoptionen",
@@ -8318,8 +8525,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. Dutzend",
     "rouletteThirdDozen": "3. Dutzend",
     "secondsRemaining": "Sekunden verbleibend",
-    "selectedPlayerDrinks": "Der ausgewählte Spieler trinkt",
-    "sipCount": <String, String>{"=1": "1 Schluck", "other": "{count} Schlücke"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Der ausgewählte Spieler trinkt",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 Schluck", "other": "{count} Schlücke"},
     "skipTimer": "Timer überspringen",
     "spinRoulette": "Roulette drehen",
     "startRace": "Rennen starten",
@@ -8338,7 +8547,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tippen zum Überspringen",
     "teams": "Teams",
     "thanksForPlaying": "Danke fürs Spielen von Wombo Combo!",
-    "thoseWhoDidDrink": "Wer es getan hat oder wem es angetan wurde, trinkt! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Wer es getan hat oder wem es angetan wurde, trinkt! 🍻",
     "timeUp": "Zeit abgelaufen!",
     "truthTitle": "Wahrheit",
     "truthUpper": "WAHRHEIT",
@@ -8478,8 +8688,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Warte...",
     "webLoadGamesFailed": "Spiele konnten nicht geladen werden. Überprüfen Sie Ihre Verbindung.",
     "whatDoYouPreferUpper": "WAS WÜRDEST DU EHER WÄHLEN?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "GEWINNT 1 GLAS ZUM VERTEILEN", "other": "GEWINNT {count} GLÄSER ZUM VERTEILEN"},
-    "winsSipsToDistribute": <String, String>{"=1": "GEWINNT 1 SCHLUCK ZUM VERTEILEN", "other": "GEWINNT {count} SCHLÜCKE ZUM VERTEILEN"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "GEWINNT 1 GLAS ZUM VERTEILEN", "other": "GEWINNT {count} GLÄSER ZUM VERTEILEN"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "GEWINNT 1 SCHLUCK ZUM VERTEILEN", "other": "GEWINNT {count} SCHLÜCKE ZUM VERTEILEN"},
     "yoNuncaUpper": "ICH HAB NOCH NIE",
     "rewardShop_reorderPlayers": "Reihenfolge ändern",
     "rewardShop_statistics": "Spielstatistiken",
@@ -8495,9 +8707,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "boardModeNormal": "Normal",
     if (includesDrinkingPrompts)
       "boardModeWithAlcohol": "Mit Alkohol",
-    "drinkingRules": "Trinkregeln",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Trinkregeln",
     "everyoneWins": "Alle gewinnen!",
-    "losingTeamDrinks": "Das Verliererteam trinkt",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Das Verliererteam trinkt",
     "supportLicenses": "Über Wombo Combo",
     "supportOnlineProjects": "Du kannst mir helfen, meine Projekte online zu halten!",
     "supportOtherProjects": "Andere Projekte",
@@ -8643,10 +8857,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Kórtu śěgnuś",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Wupij!",
-    "drinkForEachMissing": "Pij za kuždu felujucu",
-    "drinkingRules": "Pšawidła piśa",
-    "drinksHidalgos": <String, String>{"=1": "PIJ 1 GLAŽKU", "other": "PIJ {count} GLAŽKOW"},
-    "drinksSips": <String, String>{"=1": "PIJ 1 SRK", "other": "PIJ {count} SRKOW"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Pij za kuždu felujucu",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Pšawidła piśa",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "PIJ 1 GLAŽKU", "other": "PIJ {count} GLAŽKOW"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "PIJ 1 SRK", "other": "PIJ {count} SRKOW"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Pij!",
     "duplicateName": "Toś to mě južo eksistěrujo",
@@ -8669,7 +8887,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Pšawda abo nadawk",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Njejsom hyšći nigda...",
-    "hidalgoCount": <String, String>{"=1": "1 glažka", "other": "{count} glažkow"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 glažka", "other": "{count} glažkow"},
     "homeWidgetFirstLaunch": "Wócyń nałoženje raz, aby widget aktiwěrował",
     "horseRaceProgressA11y": "{suit}: etapa {position} z {total}",
     "impostorTextAllImpostorsFound": "Wšych wobšudnikow su namakali!",
@@ -8725,7 +8944,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "wuslědk wótgłosowanja",
     "impostorTextVotingTie": "Njerozsudnje: Nichten njewupadnjo.",
     "lastPlayer": "Slědny grajaŕ",
-    "losingTeamDrinks": "Pśegrałe mustwo pijo",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Pśegrałe mustwo pijo",
     "managePlayers": "Grajarje zastojaś",
     "managePlayersButton": "Grajarje zastojaś",
     "manageTeam": "Mustwo zastojaś",
@@ -8743,7 +8963,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Grajarje:",
     "playersReady": <String, String>{"=1": "1 grajaŕ gótowy", "other": "{count} grajarjow gótowych"},
     "playerWon": "{player} jo graśe dobył",
-    "preferenceExplanation": "Wšykne wótegranju; mjeńšyna pijo",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Wšykne wótegranju; mjeńšyna pijo",
     "preferenceTitle": "Co by radšej?",
     "previous": "Pjerwjejšny",
     "privacyOptionsTooltip": "Nastajenja priwatnosći",
@@ -8793,8 +9014,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tuzin",
     "rouletteThirdDozen": "3. tuzin",
     "secondsRemaining": "sekundow wušej",
-    "selectedPlayerDrinks": "Wubrany grajaŕ pijo",
-    "sipCount": <String, String>{"=1": "1 srk", "other": "{count} srkow"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Wubrany grajaŕ pijo",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 srk", "other": "{count} srkow"},
     "skipTimer": "Casoměr pśeskócyś",
     "spinRoulette": "Ruletu wjerśeś",
     "startRace": "Wuběg startowaś",
@@ -8813,7 +9036,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Pótikni za pśeskócenje",
     "teams": "Mustwa",
     "thanksForPlaying": "Źěkujomy se za graśe Wombo Combo!",
-    "thoseWhoDidDrink": "Tych, kótarež su to ZGÓTOWALI, piju! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Tych, kótarež su to ZGÓTOWALI, piju! 🍻",
     "timeUp": "Cas jo zajšeł!",
     "truthTitle": "Pšawda",
     "truthUpper": "PŠAWDA",
@@ -8950,8 +9174,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Cakaj...",
     "webLoadGamesFailed": "Graśa njedaju se zacytaś. Pśekontrolěruj swój zwisk.",
     "whatDoYouPreferUpper": "CO BY RADŠEJ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "DOBYWA 1 GLAŽKU K ROZDAWANJU", "other": "DOBYWA {count} GLAŽKOW K ROZDAWANJU"},
-    "winsSipsToDistribute": <String, String>{"=1": "DOBYWA 1 SRK K ROZDAWANJU", "other": "DOBYWA {count} SRKOW K ROZDAWANJU"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "DOBYWA 1 GLAŽKU K ROZDAWANJU", "other": "DOBYWA {count} GLAŽKOW K ROZDAWANJU"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "DOBYWA 1 SRK K ROZDAWANJU", "other": "DOBYWA {count} SRKOW K ROZDAWANJU"},
     "yoNuncaUpper": "NJEJSOM HYŠĆI NIGDA...",
     "rewardShop_reorderPlayers": "Pórěd grajarjow změniś",
     "rewardShop_statistics": "Statistika grona",
@@ -9100,10 +9326,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "ཤོག་བྱང་འཐེན",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "འཐུང་!",
-    "drinkForEachMissing": "མ་སླབ་མི་རེ་རེའི་དོན་ལུ་འཐུང་",
-    "drinkingRules": "ཆང་འཐུང་ནིའི་ལམ་ལུགས།",
-    "drinksHidalgos": <String, String>{"=1": "ཕོརཔ་1 འཐུང་", "other": "ཕོརཔ་{count} འཐུང་"},
-    "drinksSips": <String, String>{"=1": "ཁམ་1 འཐུང་", "other": "ཁམ་{count} འཐུང་"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "མ་སླབ་མི་རེ་རེའི་དོན་ལུ་འཐུང་",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "ཆང་འཐུང་ནིའི་ལམ་ལུགས།",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "ཕོརཔ་1 འཐུང་", "other": "ཕོརཔ་{count} འཐུང་"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "ཁམ་1 འཐུང་", "other": "ཁམ་{count} འཐུང་"},
     if (includesDrinkingPrompts)
       "drinkTitle": "འཐུང་!",
     "duplicateName": "མིང་འདི་ཧེ་མ་ལས་ཡོད།",
@@ -9126,7 +9356,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "བདེན་པ་ཡང་ན་དཔའ་བཅམ",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ང་གིས་ནམ་ཡང་...",
-    "hidalgoCount": <String, String>{"=1": "ཕོརཔ་1", "other": "ཕོརཔ་{count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "ཕོརཔ་1", "other": "ཕོརཔ་{count}"},
     "homeWidgetFirstLaunch": "ཝི་ཇེཊ་ལཱ་འབད་བཅུག་ནི་ལུ་ཨེཔ་ཐེངས་གཅིག་ཁ་ཕྱེ",
     "horseRaceProgressA11y": "{suit}: གོ་རིམ་ {total} ལས་ {position}",
     "impostorTextAllImpostorsFound": "མགོ་སྐོར་གཏོང་བ་ཆ་མཉམ་མཐོང་ཡོད།",
@@ -9184,7 +9415,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ཚོགས་རྒྱན་གྱི་གྲུབ་འབྲས།",
     "impostorTextVotingTie": "Tie: མི་གཅིག་ཡང་རྩ་མེད་བཏང་མེད།",
     "lastPlayer": "རྩེད་མི་མཇུག",
-    "losingTeamDrinks": "ཕམ་མི་སྡེ་ཚན་གྱིས་འཐུང་ནི།",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ཕམ་མི་སྡེ་ཚན་གྱིས་འཐུང་ནི།",
     "managePlayers": "རྩེད་མི་འཛིན་སྐྱོང་",
     "managePlayersButton": "རྩེད་མི་འཛིན་སྐྱོང་",
     "manageTeam": "སྡེ་ཚན་འཛིན་སྐྱོང་འཐབ།",
@@ -9202,7 +9434,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "རྩེད་མི:",
     "playersReady": <String, String>{"=1": "རྩེད་མི་1 གྲ་སྒྲིག་ཨིན", "other": "རྩེད་མི་{count} གྲ་སྒྲིག་ཨིན"},
     "playerWon": "{player} གིས་རྩེདམོ་རྒྱལ་ཡི",
-    "preferenceExplanation": "ག་ར་ལན་སླབ། ཉུང་ཤོས་ཚུ་འཐུང་",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ག་ར་ལན་སླབ། ཉུང་ཤོས་ཚུ་འཐུང་",
     "preferenceTitle": "ཁྱོད་ཀྱིས་ག་ཅི་གདམ?",
     "previous": "ཧེ་མ",
     "privacyOptionsTooltip": "སྒེར་དོན་གདམ་ཁ།",
@@ -9252,8 +9485,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "བཅུ་གཉིས་ཚན་2",
     "rouletteThirdDozen": "བཅུ་གཉིས་ཚན་3",
     "secondsRemaining": "སྐར་ཆ་ལྷག་ལུས",
-    "selectedPlayerDrinks": "གདམ་ཁ་རྐྱབ་མི་རྩེད་མི་འཐུང་",
-    "sipCount": <String, String>{"=1": "ཁམ་1", "other": "ཁམ་{count}"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "གདམ་ཁ་རྐྱབ་མི་རྩེད་མི་འཐུང་",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "ཁམ་1", "other": "ཁམ་{count}"},
     "skipTimer": "ཆུ་ཚོད་གོམ་འགྱོ",
     "spinRoulette": "རུ་ལེཊ་བསྒྱིར",
     "startRace": "རྒྱུག་འགྲན་འགོ་བཙུགས",
@@ -9272,7 +9507,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "གོམ་འགྱོ་ནིའི་དོན་ལུ་ཨེབ",
     "teams": "སྡེ་ཚན",
     "thanksForPlaying": "Wombo Combo རྩེ་མི་ལུ་བཀའ་དྲིན་ཆེ!",
-    "thoseWhoDidDrink": "དེ་འབད་མིའམ་རང་ལུ་དེ་འབད་མི་ཚུ་འཐུང་! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "དེ་འབད་མིའམ་རང་ལུ་དེ་འབད་མི་ཚུ་འཐུང་! 🍻",
     "timeUp": "དུས་ཚོད་རྫོགས་སོང་!",
     "truthTitle": "བདེན་པ",
     "truthUpper": "བདེན་པ",
@@ -9428,8 +9664,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "བསྒུག...",
     "webLoadGamesFailed": "རྩེདམོ་ཚུ་མངོན་གསལ་འབད་མ་ཚུགས། ཁྱོད་ཀྱི་མཐུད་ལམ་ཞིབ་དཔྱད་འབད།",
     "whatDoYouPreferUpper": "ཁྱོད་ཀྱིས་ག་ཅི་གདམ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "བྱིན་ནིའི་ཕོརཔ་1 ཐོབ", "other": "བྱིན་ནིའི་ཕོརཔ་{count} ཐོབ"},
-    "winsSipsToDistribute": <String, String>{"=1": "བྱིན་ནིའི་ཁམ་1 ཐོབ", "other": "བྱིན་ནིའི་ཁམ་{count} ཐོབ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "བྱིན་ནིའི་ཕོརཔ་1 ཐོབ", "other": "བྱིན་ནིའི་ཕོརཔ་{count} ཐོབ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "བྱིན་ནིའི་ཁམ་1 ཐོབ", "other": "བྱིན་ནིའི་ཁམ་{count} ཐོབ"},
     "yoNuncaUpper": "ང་གིས་ནམ་ཡང་...",
     "rewardShop_bottleGame": "བུམ་པ་བསྒྱིར།",
     "rewardShop_features": "ཁྱད་ཆོས།",
@@ -9578,10 +9816,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Τράβηξε κάρτα",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Πιες!",
-    "drinkForEachMissing": "Πιες για κάθε απάντηση που λείπει",
-    "drinkingRules": "Κανόνες ποτού",
-    "drinksHidalgos": <String, String>{"=1": "ΠΙΝΕΙ 1 ΠΟΤΗΡΙ", "other": "ΠΙΝΕΙ {count} ΠΟΤΗΡΙΑ"},
-    "drinksSips": <String, String>{"=1": "ΠΙΝΕΙ 1 ΓΟΥΛΙΑ", "other": "ΠΙΝΕΙ {count} ΓΟΥΛΙΕΣ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Πιες για κάθε απάντηση που λείπει",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Κανόνες ποτού",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "ΠΙΝΕΙ 1 ΠΟΤΗΡΙ", "other": "ΠΙΝΕΙ {count} ΠΟΤΗΡΙΑ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "ΠΙΝΕΙ 1 ΓΟΥΛΙΑ", "other": "ΠΙΝΕΙ {count} ΓΟΥΛΙΕΣ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Ποτό!",
     "duplicateName": "Αυτό το όνομα υπάρχει ήδη",
@@ -9604,7 +9846,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Αλήθεια ή Θάρρος",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ποτέ δεν έχω",
-    "hidalgoCount": <String, String>{"=1": "1 ποτήρι", "other": "{count} ποτήρια"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ποτήρι", "other": "{count} ποτήρια"},
     "homeWidgetFirstLaunch": "Άνοιξε την εφαρμογή μία φορά για να ενεργοποιήσεις το widget",
     "horseRaceProgressA11y": "{suit}: στάδιο {position} από {total}",
     "impostorTextAllImpostorsFound": "Βρέθηκαν όλοι οι απατεώνες!",
@@ -9659,7 +9902,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Αποτελέσματα ψηφοφορίας",
     "impostorTextVotingTie": "Ισοπαλία: κανείς δεν αποβάλλεται.",
     "lastPlayer": "Τελευταίος Παίκτης",
-    "losingTeamDrinks": "Η ομάδα που χάνει πίνει",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Η ομάδα που χάνει πίνει",
     "managePlayers": "Διαχείριση Παικτών",
     "managePlayersButton": "Διαχείριση Παικτών",
     "manageTeam": "Διαχείριση ομάδας",
@@ -9677,7 +9921,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Παίκτες:",
     "playersReady": <String, String>{"=1": "1 παίκτης έτοιμος", "other": "{count} παίκτες έτοιμοι"},
     "playerWon": "Ο/Η {player} κέρδισε το παιχνίδι",
-    "preferenceExplanation": "Όλοι απαντούν, η μειοψηφία πίνει",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Όλοι απαντούν, η μειοψηφία πίνει",
     "preferenceTitle": "Τι θα προτιμούσες;",
     "previous": "Προηγούμενος",
     "privacyOptionsTooltip": "Επιλογές απορρήτου",
@@ -9727,8 +9972,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2η δωδεκάδα",
     "rouletteThirdDozen": "3η δωδεκάδα",
     "secondsRemaining": "δευτερόλεπτα απομένουν",
-    "selectedPlayerDrinks": "Ο επιλεγμένος παίκτης πίνει",
-    "sipCount": <String, String>{"=1": "1 γουλιά", "other": "{count} γουλιές"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Ο επιλεγμένος παίκτης πίνει",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 γουλιά", "other": "{count} γουλιές"},
     "skipTimer": "Παράλειψη Χρονομέτρου",
     "spinRoulette": "Γύρισε τη Ρουλέτα",
     "startRace": "Έναρξη κούρσας",
@@ -9747,7 +9994,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Πάτησε για παράλειψη",
     "teams": "Ομάδες",
     "thanksForPlaying": "Ευχαριστούμε που έπαιξες Wombo Combo!",
-    "thoseWhoDidDrink": "Όσοι το έχουν κάνει ή τους το έχουν κάνει, πίνουν! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Όσοι το έχουν κάνει ή τους το έχουν κάνει, πίνουν! 🍻",
     "timeUp": "Τέλος χρόνου!",
     "truthTitle": "Αλήθεια",
     "truthUpper": "ΑΛΗΘΕΙΑ",
@@ -9901,8 +10149,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Περίμενε...",
     "webLoadGamesFailed": "Δεν ήταν δυνατή η φόρτωση των παιχνιδιών. Ελέγξτε τη σύνδεσή σας.",
     "whatDoYouPreferUpper": "ΤΙ ΘΑ ΠΡΟΤΙΜΟΥΣΕΣ;",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ΚΕΡΔΙΖΕΙ 1 ΠΟΤΗΡΙ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ", "other": "ΚΕΡΔΙΖΕΙ {count} ΠΟΤΗΡΙΑ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ"},
-    "winsSipsToDistribute": <String, String>{"=1": "ΚΕΡΔΙΖΕΙ 1 ΓΟΥΛΙΑ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ", "other": "ΚΕΡΔΙΖΕΙ {count} ΓΟΥΛΙΕΣ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ΚΕΡΔΙΖΕΙ 1 ΠΟΤΗΡΙ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ", "other": "ΚΕΡΔΙΖΕΙ {count} ΠΟΤΗΡΙΑ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ΚΕΡΔΙΖΕΙ 1 ΓΟΥΛΙΑ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ", "other": "ΚΕΡΔΙΖΕΙ {count} ΓΟΥΛΙΕΣ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ"},
     "yoNuncaUpper": "ΠΟΤΕ ΔΕΝ ΕΧΩ",
     "rewardShop_reorderPlayers": "Αλλαγή σειράς παικτών",
     "rewardShop_statistics": "Στατιστικά παιχνιδιού",
@@ -10050,10 +10300,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Draw Card",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Drink up!",
-    "drinkForEachMissing": "Drink for each one you miss",
-    "drinkingRules": "Drinking rules",
-    "drinksHidalgos": <String, String>{"=1": "DRINK 1 GLASS", "other": "DRINK {count} GLASSES"},
-    "drinksSips": <String, String>{"=1": "DRINK 1 SIP", "other": "DRINK {count} SIPS"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Drink for each one you miss",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drinking rules",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "DRINK 1 GLASS", "other": "DRINK {count} GLASSES"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "DRINK 1 SIP", "other": "DRINK {count} SIPS"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Drink!",
     "duplicateName": "This name already exists",
@@ -10076,7 +10330,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Truth or Dare",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Never Have I Ever",
-    "hidalgoCount": <String, String>{"=1": "1 glass", "other": "{count} glasses"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 glass", "other": "{count} glasses"},
     "homeWidgetFirstLaunch": "Open the app once to activate the widget",
     "horseRaceProgressA11y": "{suit}: stage {position} of {total}",
     "impostorTextAllImpostorsFound": "All impostors were found!",
@@ -10131,7 +10386,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Voting results",
     "impostorTextVotingTie": "Tie: nobody is eliminated.",
     "lastPlayer": "Last Player",
-    "losingTeamDrinks": "The losing team drinks",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "The losing team drinks",
     "managePlayers": "Manage Players",
     "managePlayersButton": "Manage Players",
     "manageTeam": "Manage team",
@@ -10149,7 +10405,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Players:",
     "playersReady": <String, String>{"=1": "1 player ready", "other": "{count} players ready"},
     "playerWon": "{player} has won the game",
-    "preferenceExplanation": "Everyone answers, the minority drinks",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Everyone answers, the minority drinks",
     "preferenceTitle": "Would you rather?",
     "previous": "Previous",
     "privacyOptionsTooltip": "Privacy options",
@@ -10199,8 +10456,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2nd Dozen",
     "rouletteThirdDozen": "3rd Dozen",
     "secondsRemaining": "seconds remaining",
-    "selectedPlayerDrinks": "The selected player drinks",
-    "sipCount": <String, String>{"=1": "1 sip", "other": "{count} sips"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "The selected player drinks",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 sip", "other": "{count} sips"},
     "skipTimer": "Skip Timer",
     "spinRoulette": "Spin Roulette",
     "startRace": "Start race",
@@ -10219,7 +10478,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tap to skip",
     "teams": "Teams",
     "thanksForPlaying": "Thanks for playing Wombo Combo!",
-    "thoseWhoDidDrink": "Those who have done it or had it done to them drink! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Those who have done it or had it done to them drink! 🍻",
     "timeUp": "Time's up!",
     "truthTitle": "Truth",
     "truthUpper": "TRUTH",
@@ -10361,8 +10621,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Wait...",
     "webLoadGamesFailed": "Could not load games. Check your connection.",
     "whatDoYouPreferUpper": "WOULD YOU RATHER?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "WINS 1 GLASS TO GIVE OUT", "other": "WINS {count} GLASSES TO GIVE OUT"},
-    "winsSipsToDistribute": <String, String>{"=1": "WINS 1 SIP TO GIVE OUT", "other": "WINS {count} SIPS TO GIVE OUT"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "WINS 1 GLASS TO GIVE OUT", "other": "WINS {count} GLASSES TO GIVE OUT"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "WINS 1 SIP TO GIVE OUT", "other": "WINS {count} SIPS TO GIVE OUT"},
     "yoNuncaUpper": "NEVER HAVE I EVER",
     "rewardShop_reorderPlayers": "Reorder players",
     "rewardShop_statistics": "Game statistics",
@@ -10378,9 +10640,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "boardModeNormal": "Normal",
     if (includesDrinkingPrompts)
       "boardModeWithAlcohol": "With alcohol",
-    "drinkingRules": "Drinking rules",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drinking rules",
     "everyoneWins": "Everyone wins!",
-    "losingTeamDrinks": "The losing team drinks",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "The losing team drinks",
     "supportLicenses": "About Wombo Combo",
     "versusTextBoardMatch": "---- and ---- face off in ****"
   },
@@ -10389,9 +10653,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "boardModeNormal": "Normal",
     if (includesDrinkingPrompts)
       "boardModeWithAlcohol": "With alcohol",
-    "drinkingRules": "Drinking rules",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drinking rules",
     "everyoneWins": "Everyone wins!",
-    "losingTeamDrinks": "The losing team drinks",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "The losing team drinks",
     "supportLicenses": "About Wombo Combo",
     "versusTextBoardMatch": "---- and ---- face off in ****",
     if (includesDrinkingPrompts)
@@ -10416,9 +10682,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "boardModeWithAlcohol": "With alcohol",
     "christmasGoodTeam": "Good children",
     "christmasNaughtyTeam": "Naughty children",
-    "drinkingRules": "Drinking rules",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drinking rules",
     "everyoneWins": "Everyone wins!",
-    "losingTeamDrinks": "The losing team drinks",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "The losing team drinks",
     "manageTeam": "Manage team",
     "supportLicenses": "About Wombo Combo",
     "versusTextBoardMatch": "---- and ---- face off in ****"
@@ -10561,10 +10829,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Sacar Carta",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "¡A beber!",
-    "drinkForEachMissing": "Bebe por cada una que te falte",
-    "drinkingRules": "Reglas de beber",
-    "drinksHidalgos": <String, String>{"=1": "BEBE 1 COPA", "other": "BEBE {count} COPAS"},
-    "drinksSips": <String, String>{"=1": "BEBE 1 TRAGO", "other": "BEBE {count} TRAGOS"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Bebe por cada una que te falte",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Reglas de beber",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "BEBE 1 COPA", "other": "BEBE {count} COPAS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "BEBE 1 TRAGO", "other": "BEBE {count} TRAGOS"},
     if (includesDrinkingPrompts)
       "drinkTitle": "¡Bebida!",
     "duplicateName": "Este nombre ya existe",
@@ -10587,7 +10859,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Verdad o Reto",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Yo Nunca",
-    "hidalgoCount": <String, String>{"=1": "1 copa", "other": "{count} copas"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 copa", "other": "{count} copas"},
     "homeWidgetFirstLaunch": "Abre la app una vez para activar el widget",
     "horseRaceProgressA11y": "{suit}: etapa {position} de {total}",
     "impostorTextAllImpostorsFound": "¡No quedan impostores!",
@@ -10642,7 +10915,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Resultado de la votación",
     "impostorTextVotingTie": "Empate: nadie queda eliminado.",
     "lastPlayer": "Último Jugador",
-    "losingTeamDrinks": "El equipo perdedor bebe",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "El equipo perdedor bebe",
     "managePlayers": "Gestión de Jugadores",
     "managePlayersButton": "Gestionar Jugadores",
     "manageTeam": "Gestionar equipo",
@@ -10660,7 +10934,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Jugadores:",
     "playersReady": <String, String>{"=1": "1 jugador listo", "other": "{count} jugadores listos"},
     "playerWon": "{player} ha ganado la partida",
-    "preferenceExplanation": "Todos responden, la minoría bebe",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Todos responden, la minoría bebe",
     "preferenceTitle": "¿Qué prefieres?",
     "previous": "Anterior",
     "privacyOptionsTooltip": "Opciones de privacidad",
@@ -10710,8 +10985,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2.ª docena",
     "rouletteThirdDozen": "3.ª docena",
     "secondsRemaining": "segundos restantes",
-    "selectedPlayerDrinks": "El elegido bebe",
-    "sipCount": <String, String>{"=1": "1 trago", "other": "{count} tragos"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "El elegido bebe",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 trago", "other": "{count} tragos"},
     "skipTimer": "Saltar temporizador",
     "spinRoulette": "Girar Ruleta",
     "startRace": "Empezar carrera",
@@ -10730,7 +11007,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Pulsar para omitir",
     "teams": "Equipos",
     "thanksForPlaying": "¡Gracias por jugar Wombo Combo!",
-    "thoseWhoDidDrink": "¡Quienes lo hayan hecho o se lo hayan hecho beben! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "¡Quienes lo hayan hecho o se lo hayan hecho beben! 🍻",
     "timeUp": "¡Se acabó el tiempo!",
     "truthTitle": "Verdad",
     "truthUpper": "VERDAD",
@@ -10871,8 +11149,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Espera...",
     "webLoadGamesFailed": "No se pudieron cargar los juegos. Comprueba tu conexión.",
     "whatDoYouPreferUpper": "¿QUÉ PREFIERES?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "GANA 1 COPA PARA REPARTIR", "other": "GANA {count} COPAS PARA REPARTIR"},
-    "winsSipsToDistribute": <String, String>{"=1": "GANA 1 TRAGO PARA REPARTIR", "other": "GANA {count} TRAGOS PARA REPARTIR"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "GANA 1 COPA PARA REPARTIR", "other": "GANA {count} COPAS PARA REPARTIR"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "GANA 1 TRAGO PARA REPARTIR", "other": "GANA {count} TRAGOS PARA REPARTIR"},
     "yoNuncaUpper": "YO NUNCA",
     "rewardShop_reorderPlayers": "Cambiar orden",
     "rewardShop_statistics": "Estadísticas del juego",
@@ -10889,21 +11169,27 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "boardModeWithAlcohol": "Con alcohol",
     "choose": "Elegí:",
-    "drinkForEachMissing": "Tomá por cada una que te falte",
-    "drinkingRules": "Reglas de beber",
-    "drinksHidalgos": <String, String>{"=1": "TOMÁ 1 COPA", "other": "TOMÁ {count} COPAS"},
-    "drinksSips": <String, String>{"=1": "TOMÁ 1 TRAGO", "other": "TOMÁ {count} TRAGOS"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Tomá por cada una que te falte",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Reglas de beber",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "TOMÁ 1 COPA", "other": "TOMÁ {count} COPAS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "TOMÁ 1 TRAGO", "other": "TOMÁ {count} TRAGOS"},
     "enterName": "Por favor, ingresá un nombre",
     "everyoneWins": "¡Todos ganan!",
     "game321Drink": "¡3, 2, 1...!",
     "homeWidgetFirstLaunch": "Abrí la app una vez para activar el widget",
-    "losingTeamDrinks": "El equipo perdedor bebe",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "El equipo perdedor bebe",
     "supportLicenses": "Sobre Wombo Combo",
     "tapAnywhereToContinue": "Tocá en cualquier lado para continuar",
     "tapDiceToRoll": "Tocá el dado\npara tirar",
     "tapToSkip": "Tocá para omitir",
     "versusTextBoardMatch": "---- y ---- se enfrentan en ****",
-    "winsHidalgosToDistribute": <String, String>{"=1": "GANÁ 1 COPA PARA REPARTIR", "other": "GANÁ {count} COPAS PARA REPARTIR"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "GANÁ 1 COPA PARA REPARTIR", "other": "GANÁ {count} COPAS PARA REPARTIR"},
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
@@ -10912,9 +11198,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "boardModeNormal": "Normal",
     if (includesDrinkingPrompts)
       "boardModeWithAlcohol": "Con alcohol",
-    "drinkingRules": "Reglas de beber",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Reglas de beber",
     "everyoneWins": "¡Todos ganan!",
-    "losingTeamDrinks": "El equipo perdedor bebe",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "El equipo perdedor bebe",
     "supportLicenses": "Sobre Wombo Combo",
     "versusTextBoardMatch": "---- y ---- se enfrentan en ****",
     if (includesDrinkingPrompts)
@@ -10925,9 +11213,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "boardModeNormal": "Normal",
     if (includesDrinkingPrompts)
       "boardModeWithAlcohol": "Con alcohol",
-    "drinkingRules": "Reglas de beber",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Reglas de beber",
     "everyoneWins": "¡Todos ganan!",
-    "losingTeamDrinks": "El equipo perdedor bebe",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "El equipo perdedor bebe",
     "supportLicenses": "Sobre Wombo Combo",
     "versusTextBoardMatch": "---- y ---- se enfrentan en ****"
   },
@@ -10938,9 +11228,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "boardModeNormal": "Normal",
     if (includesDrinkingPrompts)
       "boardModeWithAlcohol": "Con alcohol",
-    "drinkingRules": "Reglas de beber",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Reglas de beber",
     "everyoneWins": "¡Todos ganan!",
-    "losingTeamDrinks": "El equipo perdedor bebe",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "El equipo perdedor bebe",
     "supportLicenses": "Sobre Wombo Combo",
     "versusTextBoardMatch": "---- y ---- se enfrentan en ****",
     "webLoadGamesFailed": "No se han podido cargar los juegos. Comprueba tu conexión.",
@@ -10953,9 +11245,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "boardModeWithAlcohol": "Con alcohol",
     "deck": "Baraja",
-    "drinkingRules": "Reglas de beber",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Reglas de beber",
     "everyoneWins": "¡Todos ganan!",
-    "losingTeamDrinks": "El equipo perdedor bebe",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "El equipo perdedor bebe",
     "supportLicenses": "Sobre Wombo Combo",
     "versusTextBoardMatch": "---- y ---- se enfrentan en ****",
     "webLoadGamesFailed": "No se pudieron cargar los juegos. Revisa tu conexión.",
@@ -10967,9 +11261,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "boardModeNormal": "Normal",
     if (includesDrinkingPrompts)
       "boardModeWithAlcohol": "Con alcohol",
-    "drinkingRules": "Reglas de beber",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Reglas de beber",
     "everyoneWins": "¡Todos ganan!",
-    "losingTeamDrinks": "El equipo perdedor bebe",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "El equipo perdedor bebe",
     "supportLicenses": "Sobre Wombo Combo",
     "versusTextBoardMatch": "---- y ---- se enfrentan en ****",
     if (includesDrinkingPrompts)
@@ -11113,10 +11409,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Tõmba kaart",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Põhjani!",
-    "drinkForEachMissing": "Joo iga puuduva vastuse eest",
-    "drinkingRules": "Joomisreeglid",
-    "drinksHidalgos": <String, String>{"=1": "JOO 1 KLAAS", "other": "JOO {count} KLAASI"},
-    "drinksSips": <String, String>{"=1": "JOO 1 LONKS", "other": "JOO {count} LONKSU"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Joo iga puuduva vastuse eest",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Joomisreeglid",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "JOO 1 KLAAS", "other": "JOO {count} KLAASI"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "JOO 1 LONKS", "other": "JOO {count} LONKSU"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Joo!",
     "duplicateName": "See nimi on juba olemas",
@@ -11139,7 +11439,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Tõde või tegu",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ma pole kunagi...",
-    "hidalgoCount": <String, String>{"=1": "1 klaas", "other": "{count} klaasi"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 klaas", "other": "{count} klaasi"},
     "homeWidgetFirstLaunch": "Vidina aktiveerimiseks ava rakendus üks kord",
     "horseRaceProgressA11y": "{suit}: etapp {position}, kokku {total}",
     "impostorTextAllImpostorsFound": "Kõik petturid leiti üles!",
@@ -11195,7 +11496,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Hääletustulemused",
     "impostorTextVotingTie": "Viik: keegi ei lange välja.",
     "lastPlayer": "Viimane mängija",
-    "losingTeamDrinks": "Kaotanud võistkond joob",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Kaotanud võistkond joob",
     "managePlayers": "Halda mängijaid",
     "managePlayersButton": "Halda mängijaid",
     "manageTeam": "Halda meeskonda",
@@ -11213,7 +11515,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Mängijad:",
     "playersReady": <String, String>{"=1": "1 mängija valmis", "other": "{count} mängijat valmis"},
     "playerWon": "{player} võitis mängu",
-    "preferenceExplanation": "Kõik vastavad, vähemus joob",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Kõik vastavad, vähemus joob",
     "preferenceTitle": "Kumba sa eelistaksid?",
     "previous": "Eelmine",
     "privacyOptionsTooltip": "Privaatsusvalikud",
@@ -11263,8 +11566,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tosin",
     "rouletteThirdDozen": "3. tosin",
     "secondsRemaining": "sekundit jäänud",
-    "selectedPlayerDrinks": "Valitud mängija joob",
-    "sipCount": <String, String>{"=1": "1 lonks", "other": "{count} lonksu"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Valitud mängija joob",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 lonks", "other": "{count} lonksu"},
     "skipTimer": "Jäta taimer vahele",
     "spinRoulette": "Keeruta ruletti",
     "startRace": "Alusta võiduajamist",
@@ -11283,7 +11588,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Vahelejätmiseks puuduta",
     "teams": "Tiimid",
     "thanksForPlaying": "Aitäh, et mängisite Wombo Combot!",
-    "thoseWhoDidDrink": "Need, kes on seda teinud või kellele seda on tehtud, joovad! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Need, kes on seda teinud või kellele seda on tehtud, joovad! 🍻",
     "timeUp": "Aeg on läbi!",
     "truthTitle": "Tõde",
     "truthUpper": "TÕDE",
@@ -11427,8 +11733,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Oota...",
     "webLoadGamesFailed": "Mänge ei saanud laadida. Kontrollige ühendust.",
     "whatDoYouPreferUpper": "KUMBA SA EELISTAKSID?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "VÕIDAB 1 KLAASI JAGAMISEKS", "other": "VÕIDAB {count} KLAASI JAGAMISEKS"},
-    "winsSipsToDistribute": <String, String>{"=1": "VÕIDAB 1 LONKSU JAGAMISEKS", "other": "VÕIDAB {count} LONKSU JAGAMISEKS"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "VÕIDAB 1 KLAASI JAGAMISEKS", "other": "VÕIDAB {count} KLAASI JAGAMISEKS"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "VÕIDAB 1 LONKSU JAGAMISEKS", "other": "VÕIDAB {count} LONKSU JAGAMISEKS"},
     "yoNuncaUpper": "MA POLE KUNAGI...",
     "rewardShop_reorderPlayers": "Muuda mängijate järjekorda",
     "rewardShop_statistics": "Mängustatistika",
@@ -11576,9 +11884,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Atera karta",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Edatera!",
-    "drinkForEachMissing": "Edan falta zaizun bakoitzeko",
-    "drinksHidalgos": <String, String>{"=1": "EDAN EDALONTZI 1", "other": "EDAN {count} EDALONTZI"},
-    "drinksSips": <String, String>{"=1": "EDAN TRAGO 1", "other": "EDAN {count} TRAGO"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Edan falta zaizun bakoitzeko",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "EDAN EDALONTZI 1", "other": "EDAN {count} EDALONTZI"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "EDAN TRAGO 1", "other": "EDAN {count} TRAGO"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Edan!",
     "duplicateName": "Izen hori dagoeneko badago",
@@ -11601,7 +11912,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Egia ala erronka",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Nik inoiz ez",
-    "hidalgoCount": <String, String>{"=1": "edalontzi 1", "other": "{count} edalontzi"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "edalontzi 1", "other": "{count} edalontzi"},
     "homeWidgetFirstLaunch": "Ireki aplikazioa behin widgeta aktibatzeko",
     "horseRaceProgressA11y": "{suit}: {position}. etapa, guztira {total}",
     "impostorTextAllImpostorsFound": "Inposatzaile guztiak aurkitu ziren!",
@@ -11656,7 +11968,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Botoen emaitzak",
     "impostorTextVotingTie": "Berdinketa: inor ez da kanporatzen.",
     "lastPlayer": "Azken jokalaria",
-    "losingTeamDrinks": "Talde galtzaileak edaten du",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Talde galtzaileak edaten du",
     "managePlayers": "Kudeatu jokalariak",
     "managePlayersButton": "Kudeatu jokalariak",
     "manageTeam": "Taldea kudeatu",
@@ -11674,7 +11987,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Jokalariak:",
     "playersReady": <String, String>{"=1": "Jokalari 1 prest", "other": "{count} jokalari prest"},
     "playerWon": "{player}(e)k partida irabazi du",
-    "preferenceExplanation": "Denek erantzuten dute; gutxiengoak edaten du",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Denek erantzuten dute; gutxiengoak edaten du",
     "preferenceTitle": "Zer nahiago duzu?",
     "previous": "Aurrekoa",
     "privacyOptionsTooltip": "Pribatutasun aukerak",
@@ -11724,8 +12038,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. dozena",
     "rouletteThirdDozen": "3. dozena",
     "secondsRemaining": "segundo falta dira",
-    "selectedPlayerDrinks": "Hautatutako jokalariak edaten du",
-    "sipCount": <String, String>{"=1": "trago 1", "other": "{count} trago"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Hautatutako jokalariak edaten du",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "trago 1", "other": "{count} trago"},
     "skipTimer": "Saltatu tenporizadorea",
     "spinRoulette": "Biratu erruleta",
     "startRace": "Hasi lasterketa",
@@ -11744,7 +12060,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Ukitu saltatzeko",
     "teams": "Taldeak",
     "thanksForPlaying": "Eskerrik asko Wombo Combo-ra jokatzeagatik!",
-    "thoseWhoDidDrink": "Egin DUTENEK edaten dute! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Egin DUTENEK edaten dute! 🍻",
     "timeUp": "Denbora amaitu da!",
     "truthTitle": "Egia",
     "truthUpper": "EGIA",
@@ -11892,8 +12209,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Itxaron...",
     "webLoadGamesFailed": "Ezin izan dira jokoak kargatu. Egiaztatu zure konexioa.",
     "whatDoYouPreferUpper": "ZER NAHIAGO DUZU?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "EDALONTZI 1 IRABAZTEN DU BANATZEKO", "other": "{count} EDALONTZI IRABAZTEN DITU BANATZEKO"},
-    "winsSipsToDistribute": <String, String>{"=1": "TRAGO 1 IRABAZTEN DU BANATZEKO", "other": "{count} TRAGO IRABAZTEN DITU BANATZEKO"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "EDALONTZI 1 IRABAZTEN DU BANATZEKO", "other": "{count} EDALONTZI IRABAZTEN DITU BANATZEKO"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "TRAGO 1 IRABAZTEN DU BANATZEKO", "other": "{count} TRAGO IRABAZTEN DITU BANATZEKO"},
     "yoNuncaUpper": "NIK INOIZ EZ",
     "rewardShop_reorderPlayers": "Ordena aldatu",
     "rewardShop_statistics": "Jokoaren estatistikak",
@@ -12041,10 +12360,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "کارت بکش",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "بزن بالا!",
-    "drinkForEachMissing": "برای هر موردی که کم آوردی بنوش",
-    "drinkingRules": "قوانین نوشیدن الکل",
-    "drinksHidalgos": <String, String>{"=1": "۱ لیوان بنوش", "other": "{count} لیوان بنوش"},
-    "drinksSips": <String, String>{"=1": "۱ جرعه بنوش", "other": "{count} جرعه بنوش"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "برای هر موردی که کم آوردی بنوش",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "قوانین نوشیدن الکل",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "۱ لیوان بنوش", "other": "{count} لیوان بنوش"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "۱ جرعه بنوش", "other": "{count} جرعه بنوش"},
     if (includesDrinkingPrompts)
       "drinkTitle": "بنوش!",
     "duplicateName": "این اسم از قبل وجود دارد",
@@ -12067,7 +12390,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "حقیقت یا جرئت",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "من هیچ‌وقت...",
-    "hidalgoCount": <String, String>{"=1": "۱ لیوان", "other": "{count} لیوان"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "۱ لیوان", "other": "{count} لیوان"},
     "homeWidgetFirstLaunch": "برای فعال کردن ویجت، برنامه را یک بار باز کن",
     "horseRaceProgressA11y": "{suit}: مرحلهٔ {position} از {total}",
     "impostorTextAllImpostorsFound": "همه شیادها پیدا شدند!",
@@ -12122,7 +12446,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "نتایج رای گیری",
     "impostorTextVotingTie": "تساوی: هیچ کس حذف نمی شود.",
     "lastPlayer": "بازیکن آخر",
-    "losingTeamDrinks": "تیم بازنده می‌نوشد",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "تیم بازنده می‌نوشد",
     "managePlayers": "مدیریت بازیکن‌ها",
     "managePlayersButton": "مدیریت بازیکن‌ها",
     "manageTeam": "مدیریت تیم",
@@ -12140,7 +12465,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "بازیکن‌ها:",
     "playersReady": <String, String>{"=1": "۱ بازیکن آماده", "other": "{count} بازیکن آماده"},
     "playerWon": "{player} بازی را برد",
-    "preferenceExplanation": "همه جواب می‌دهند؛ اقلیت می‌نوشد",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "همه جواب می‌دهند؛ اقلیت می‌نوشد",
     "preferenceTitle": "کدوم رو ترجیح می‌دی؟",
     "previous": "قبلی",
     "privacyOptionsTooltip": "گزینه های حفظ حریم خصوصی",
@@ -12190,8 +12516,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "دوجین دوم",
     "rouletteThirdDozen": "دوجین سوم",
     "secondsRemaining": "ثانیه باقی مانده",
-    "selectedPlayerDrinks": "بازیکن انتخاب‌شده می‌نوشد",
-    "sipCount": <String, String>{"=1": "۱ جرعه", "other": "{count} جرعه"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "بازیکن انتخاب‌شده می‌نوشد",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "۱ جرعه", "other": "{count} جرعه"},
     "skipTimer": "رد کردن تایمر",
     "spinRoulette": "چرخاندن رولت",
     "startRace": "شروع مسابقه",
@@ -12210,7 +12538,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "برای رد کردن بزن",
     "teams": "تیم‌ها",
     "thanksForPlaying": "ممنون که Wombo Combo بازی کردید!",
-    "thoseWhoDidDrink": "کسانی که این کار را کرده‌اند یا این کار با آن‌ها شده است، می‌نوشند! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "کسانی که این کار را کرده‌اند یا این کار با آن‌ها شده است، می‌نوشند! 🍻",
     "timeUp": "وقت تموم شد!",
     "truthTitle": "حقیقت",
     "truthUpper": "حقیقت",
@@ -12355,8 +12684,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "صبر کن...",
     "webLoadGamesFailed": "بازی ها بارگیری نشد. اتصال خود را بررسی کنید.",
     "whatDoYouPreferUpper": "کدوم رو ترجیح می‌دی؟",
-    "winsHidalgosToDistribute": <String, String>{"=1": "۱ لیوان برای پخش کردن می‌بری", "other": "{count} لیوان برای پخش کردن می‌بری"},
-    "winsSipsToDistribute": <String, String>{"=1": "۱ جرعه برای پخش کردن می‌بری", "other": "{count} جرعه برای پخش کردن می‌بری"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "۱ لیوان برای پخش کردن می‌بری", "other": "{count} لیوان برای پخش کردن می‌بری"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "۱ جرعه برای پخش کردن می‌بری", "other": "{count} جرعه برای پخش کردن می‌بری"},
     "yoNuncaUpper": "من هیچ‌وقت...",
     "rewardShop_reorderPlayers": "تغییر ترتیب بازیکنان",
     "rewardShop_statistics": "آمار بازی",
@@ -12504,10 +12835,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Nosta kortti",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Juo!",
-    "drinkForEachMissing": "Juo jokaisesta puuttuvasta vastauksesta",
-    "drinkingRules": "Juomissäännöt",
-    "drinksHidalgos": <String, String>{"=1": "JUO 1 LASIN", "other": "JUO {count} LASIA"},
-    "drinksSips": <String, String>{"=1": "JUO 1 KULAUKSEN", "other": "JUO {count} KULAUSTA"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Juo jokaisesta puuttuvasta vastauksesta",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Juomissäännöt",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "JUO 1 LASIN", "other": "JUO {count} LASIA"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "JUO 1 KULAUKSEN", "other": "JUO {count} KULAUSTA"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Juoma!",
     "duplicateName": "Tämä nimi on jo käytössä",
@@ -12530,7 +12865,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Totuus vai tehtävä",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "En ole koskaan",
-    "hidalgoCount": <String, String>{"=1": "1 lasi", "other": "{count} lasia"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 lasi", "other": "{count} lasia"},
     "homeWidgetFirstLaunch": "Avaa sovellus kerran aktivoidaksesi widgetin",
     "horseRaceProgressA11y": "{suit}: vaihe {position}, yhteensä {total}",
     "impostorTextAllImpostorsFound": "Kaikki huijarit löydettiin!",
@@ -12587,7 +12923,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Äänestystulokset",
     "impostorTextVotingTie": "Tasapeli: ketään ei pudoteta.",
     "lastPlayer": "Viimeinen pelaaja",
-    "losingTeamDrinks": "Hävinnyt joukkue juo",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Hävinnyt joukkue juo",
     "managePlayers": "Hallitse pelaajia",
     "managePlayersButton": "Hallitse pelaajia",
     "manageTeam": "Hallitse joukkuetta",
@@ -12605,7 +12942,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Pelaajat:",
     "playersReady": <String, String>{"=1": "1 pelaaja valmis", "other": "{count} pelaajaa valmiina"},
     "playerWon": "{player} voitti pelin",
-    "preferenceExplanation": "Kaikki vastaavat, vähemmistö juo",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Kaikki vastaavat, vähemmistö juo",
     "preferenceTitle": "Kumman valitsisit?",
     "previous": "Edellinen",
     "privacyOptionsTooltip": "Tietosuojavaihtoehdot",
@@ -12655,8 +12993,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tusina",
     "rouletteThirdDozen": "3. tusina",
     "secondsRemaining": "sekuntia jäljellä",
-    "selectedPlayerDrinks": "Valittu pelaaja juo",
-    "sipCount": <String, String>{"=1": "1 kulaus", "other": "{count} kulausta"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Valittu pelaaja juo",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 kulaus", "other": "{count} kulausta"},
     "skipTimer": "Ohita ajastin",
     "spinRoulette": "Pyöräytä rulettia",
     "startRace": "Aloita kilpailu",
@@ -12675,7 +13015,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Napauta ohittaaksesi",
     "teams": "Joukkueet",
     "thanksForPlaying": "Kiitos, että pelasit Wombo Comboa!",
-    "thoseWhoDidDrink": "Ne, jotka ovat tehneet sen tai joille se on tehty, juovat! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ne, jotka ovat tehneet sen tai joille se on tehty, juovat! 🍻",
     "timeUp": "Aika loppui!",
     "truthTitle": "Totuus",
     "truthUpper": "TOTUUS",
@@ -12819,8 +13160,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Odota...",
     "webLoadGamesFailed": "Pelejä ei voitu ladata. Tarkista yhteys.",
     "whatDoYouPreferUpper": "KUMMAN VALITSISIT?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "VOITTAA 1 LASIN JAETTAVAKSI", "other": "VOITTAA {count} LASIA JAETTAVAKSI"},
-    "winsSipsToDistribute": <String, String>{"=1": "VOITTAA 1 KULAUKSEN JAETTAVAKSI", "other": "VOITTAA {count} KULAUSTA JAETTAVAKSI"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "VOITTAA 1 LASIN JAETTAVAKSI", "other": "VOITTAA {count} LASIA JAETTAVAKSI"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "VOITTAA 1 KULAUKSEN JAETTAVAKSI", "other": "VOITTAA {count} KULAUSTA JAETTAVAKSI"},
     "yoNuncaUpper": "EN OLE KOSKAAN",
     "rewardShop_reorderPlayers": "Muuta pelaajien järjestystä",
     "rewardShop_statistics": "Pelitilastot",
@@ -12969,10 +13312,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Bumunot ng baraha",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Inom!",
-    "drinkForEachMissing": "Uminom para sa bawat kulang",
-    "drinkingRules": "Mga tuntunin sa pag-inom",
-    "drinksHidalgos": <String, String>{"=1": "UMINOM NG 1 BASO", "other": "UMINOM NG {count} BASO"},
-    "drinksSips": <String, String>{"=1": "UMINOM NG 1 LAGOK", "other": "UMINOM NG {count} LAGOK"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Uminom para sa bawat kulang",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Mga tuntunin sa pag-inom",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "UMINOM NG 1 BASO", "other": "UMINOM NG {count} BASO"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "UMINOM NG 1 LAGOK", "other": "UMINOM NG {count} LAGOK"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Inom!",
     "duplicateName": "Mayroon nang ganitong pangalan",
@@ -12995,7 +13342,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Katotohanan o Hamon",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Hindi Ko Pa Nagawa",
-    "hidalgoCount": <String, String>{"=1": "1 baso", "other": "{count} baso"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 baso", "other": "{count} baso"},
     "homeWidgetFirstLaunch": "Buksan ang app nang isang beses para ma-activate ang widget",
     "horseRaceProgressA11y": "{suit}: yugto {position} sa {total}",
     "impostorTextAllImpostorsFound": "Lahat ng impostor ay natagpuan!",
@@ -13054,7 +13402,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Mga resulta ng pagboto",
     "impostorTextVotingTie": "Tabla: walang natanggal.",
     "lastPlayer": "Huling Manlalaro",
-    "losingTeamDrinks": "Iinom ang natalong koponan",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Iinom ang natalong koponan",
     "managePlayers": "Pamahalaan ang mga manlalaro",
     "managePlayersButton": "Pamahalaan ang mga manlalaro",
     "manageTeam": "Pamahalaan ang koponan",
@@ -13072,7 +13421,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Mga manlalaro:",
     "playersReady": <String, String>{"=1": "1 manlalaro ang handa", "other": "{count} manlalaro ang handa"},
     "playerWon": "Nanalo si {player} sa laro",
-    "preferenceExplanation": "Lahat sasagot, iinom ang nasa minorya",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Lahat sasagot, iinom ang nasa minorya",
     "preferenceTitle": "Alin ang mas gusto mo?",
     "previous": "Nakaraan",
     "privacyOptionsTooltip": "Mga opsyon sa privacy",
@@ -13122,8 +13472,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Ikalawang dosena",
     "rouletteThirdDozen": "Ikatlong dosena",
     "secondsRemaining": "segundo ang natitira",
-    "selectedPlayerDrinks": "Iinom ang napiling manlalaro",
-    "sipCount": <String, String>{"=1": "1 lagok", "other": "{count} lagok"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Iinom ang napiling manlalaro",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 lagok", "other": "{count} lagok"},
     "skipTimer": "Laktawan ang Timer",
     "spinRoulette": "Paikutin ang Roulette",
     "startRace": "Simulan ang karera",
@@ -13142,7 +13494,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "I-tap para laktawan",
     "teams": "Mga koponan",
     "thanksForPlaying": "Salamat sa paglalaro ng Wombo Combo!",
-    "thoseWhoDidDrink": "Iinom ang sinumang nakagawa o nakaranas nito! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Iinom ang sinumang nakagawa o nakaranas nito! 🍻",
     "timeUp": "Ubos na ang oras!",
     "truthTitle": "Katotohanan",
     "truthUpper": "KATOTOHANAN",
@@ -13297,8 +13650,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Sandali...",
     "webLoadGamesFailed": "Hindi ma-load ang mga laro. Suriin ang iyong koneksyon.",
     "whatDoYouPreferUpper": "ALIN ANG MAS GUSTO MO?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "PANALO NG 1 BASO NA IPAMIMIGAY", "other": "PANALO NG {count} BASO NA IPAMIMIGAY"},
-    "winsSipsToDistribute": <String, String>{"=1": "PANALO NG 1 LAGOK NA IPAMIMIGAY", "other": "PANALO NG {count} LAGOK NA IPAMIMIGAY"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "PANALO NG 1 BASO NA IPAMIMIGAY", "other": "PANALO NG {count} BASO NA IPAMIMIGAY"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "PANALO NG 1 LAGOK NA IPAMIMIGAY", "other": "PANALO NG {count} LAGOK NA IPAMIMIGAY"},
     "yoNuncaUpper": "HINDI KO PA NAGAWA",
     "rewardShop_reorderPlayers": "Baguhin ang ayos ng mga manlalaro",
     "rewardShop_statistics": "Estadistika ng laro",
@@ -13446,10 +13801,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Tak Eitt Kort",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Drekk!",
-    "drinkForEachMissing": "Drekk fyri hvørt, tú ikki fært sagt",
-    "drinkingRules": "Drekkireglur",
-    "drinksHidalgos": <String, String>{"=1": "DREKK 1 GLAS", "other": "DREKK {count} GLØS"},
-    "drinksSips": <String, String>{"=1": "DREKK 1 SOP", "other": "DREKK {count} SOPAR"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Drekk fyri hvørt, tú ikki fært sagt",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drekkireglur",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "DREKK 1 GLAS", "other": "DREKK {count} GLØS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "DREKK 1 SOP", "other": "DREKK {count} SOPAR"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Drekk!",
     "duplicateName": "Hetta navnið er longu til",
@@ -13472,7 +13831,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Sannleiki ella Avbjóðing",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Eg havi ongantíð...",
-    "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} gløs"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} gløs"},
     "homeWidgetFirstLaunch": "Lat appina upp eina ferð fyri at virkja widgetið",
     "horseRaceProgressA11y": "{suit}: stig {position} av {total}",
     "impostorTextAllImpostorsFound": "Allir svikarar vórðu funnir!",
@@ -13527,7 +13887,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Atkvøðuúrslit",
     "impostorTextVotingTie": "Javnleikur: eingin er úttikin.",
     "lastPlayer": "Síðsti Spælari",
-    "losingTeamDrinks": "Liðið, sum tapir, drekkur",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Liðið, sum tapir, drekkur",
     "managePlayers": "Umsit Spælarar",
     "managePlayersButton": "Umsit Spælarar",
     "manageTeam": "Umsit lið",
@@ -13545,7 +13906,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Spælarar:",
     "playersReady": <String, String>{"=1": "1 spælari klárur", "other": "{count} spælarar klárir"},
     "playerWon": "{player} hevur vunnið spælið",
-    "preferenceExplanation": "Øll svara, minnihlutin drekkur",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Øll svara, minnihlutin drekkur",
     "preferenceTitle": "Hvat vildi tú heldur?",
     "previous": "Fyrri",
     "privacyOptionsTooltip": "Persónligur møguleikar",
@@ -13595,8 +13957,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tólv",
     "rouletteThirdDozen": "3. tólv",
     "secondsRemaining": "sekund eftir",
-    "selectedPlayerDrinks": "Valdi spælarin drekkur",
-    "sipCount": <String, String>{"=1": "1 sopur", "other": "{count} sopar"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Valdi spælarin drekkur",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 sopur", "other": "{count} sopar"},
     "skipTimer": "Lop Tíðtakaran Um",
     "spinRoulette": "Snara Rulettuna",
     "startRace": "Byrja kappið",
@@ -13615,7 +13979,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Trýst fyri at leypa um",
     "teams": "Lið",
     "thanksForPlaying": "Takk fyri at tit spældu Wombo Combo!",
-    "thoseWhoDidDrink": "Tey, sum hava gjørt tað, ella sum hava upplivað, at tað varð gjørt við tey, drekka! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Tey, sum hava gjørt tað, ella sum hava upplivað, at tað varð gjørt við tey, drekka! 🍻",
     "timeUp": "Tíðin er farin!",
     "truthTitle": "Sannleiki",
     "truthUpper": "SANNLEIKI",
@@ -13761,8 +14126,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Bíða...",
     "webLoadGamesFailed": "Kundi ikki heinta spøl. Kanna títt samband.",
     "whatDoYouPreferUpper": "HVAT VILDI TÚ HELDUR?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "VINNUR 1 GLAS AT BÝTA ÚT", "other": "VINNUR {count} GLØS AT BÝTA ÚT"},
-    "winsSipsToDistribute": <String, String>{"=1": "VINNUR 1 SOP AT BÝTA ÚT", "other": "VINNUR {count} SOPAR AT BÝTA ÚT"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "VINNUR 1 GLAS AT BÝTA ÚT", "other": "VINNUR {count} GLØS AT BÝTA ÚT"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "VINNUR 1 SOP AT BÝTA ÚT", "other": "VINNUR {count} SOPAR AT BÝTA ÚT"},
     "yoNuncaUpper": "EG HAVI ONGANTÍÐ...",
     "rewardShop_reorderPlayers": "Broyt raðfylgjuna hjá spælarunum",
     "rewardShop_statistics": "Spælhagtøl",
@@ -13910,9 +14277,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Tirer une carte",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "À boire !",
-    "drinkForEachMissing": "Bois pour chaque réponse manquante",
-    "drinksHidalgos": <String, String>{"=1": "BOIS 1 VERRE", "other": "BOIS {count} VERRES"},
-    "drinksSips": <String, String>{"=1": "BOIS 1 GORGÉE", "other": "BOIS {count} GORGÉES"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Bois pour chaque réponse manquante",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "BOIS 1 VERRE", "other": "BOIS {count} VERRES"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "BOIS 1 GORGÉE", "other": "BOIS {count} GORGÉES"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Boisson !",
     "duplicateName": "Ce nom existe déjà",
@@ -13935,7 +14305,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Action ou Vérité",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Je n'ai jamais",
-    "hidalgoCount": <String, String>{"=1": "1 verre", "other": "{count} verres"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 verre", "other": "{count} verres"},
     "homeWidgetFirstLaunch": "Ouvre l’app une fois pour activer le widget",
     "horseRaceProgressA11y": "{suit} : étape {position} sur {total}",
     "impostorTextAllImpostorsFound": "Tous les imposteurs ont été découverts !",
@@ -13991,7 +14362,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Résultats du vote",
     "impostorTextVotingTie": "Égalité : personne n'est éliminé.",
     "lastPlayer": "Dernier joueur",
-    "losingTeamDrinks": "L’équipe perdante boit",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "L’équipe perdante boit",
     "managePlayers": "Gestion des joueurs",
     "managePlayersButton": "Gérer les joueurs",
     "manageTeam": "Gérer l’équipe",
@@ -14009,7 +14381,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Joueurs :",
     "playersReady": <String, String>{"=1": "1 joueur prêt", "other": "{count} joueurs prêts"},
     "playerWon": "{player} a gagné la partie",
-    "preferenceExplanation": "Tout le monde répond, la minorité boit",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Tout le monde répond, la minorité boit",
     "preferenceTitle": "Tu préfères quoi ?",
     "previous": "Précédent",
     "privacyOptionsTooltip": "Options de confidentialité",
@@ -14059,8 +14432,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2e douzaine",
     "rouletteThirdDozen": "3e douzaine",
     "secondsRemaining": "secondes restantes",
-    "selectedPlayerDrinks": "Le joueur choisi boit",
-    "sipCount": <String, String>{"=1": "1 gorgée", "other": "{count} gorgées"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Le joueur choisi boit",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 gorgée", "other": "{count} gorgées"},
     "skipTimer": "Passer le minuteur",
     "spinRoulette": "Lancer la roulette",
     "startRace": "Commencer la course",
@@ -14079,7 +14454,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Touche pour passer",
     "teams": "Équipes",
     "thanksForPlaying": "Merci d'avoir joué à Wombo Combo !",
-    "thoseWhoDidDrink": "Ceux qui l'ont fait ou à qui on l'a fait boivent ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ceux qui l'ont fait ou à qui on l'a fait boivent ! 🍻",
     "timeUp": "Temps écoulé !",
     "truthTitle": "Vérité",
     "truthUpper": "VÉRITÉ",
@@ -14217,8 +14593,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Attends...",
     "webLoadGamesFailed": "Impossible de charger les jeux. Vérifiez votre connexion.",
     "whatDoYouPreferUpper": "TU PRÉFÈRES QUOI ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "GAGNE 1 VERRE À DISTRIBUER", "other": "GAGNE {count} VERRES À DISTRIBUER"},
-    "winsSipsToDistribute": <String, String>{"=1": "GAGNE 1 GORGÉE À DISTRIBUER", "other": "GAGNE {count} GORGÉES À DISTRIBUER"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "GAGNE 1 VERRE À DISTRIBUER", "other": "GAGNE {count} VERRES À DISTRIBUER"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "GAGNE 1 GORGÉE À DISTRIBUER", "other": "GAGNE {count} GORGÉES À DISTRIBUER"},
     "yoNuncaUpper": "JE N'AI JAMAIS",
     "rewardShop_reorderPlayers": "Changer l'ordre",
     "rewardShop_statistics": "Statistiques du jeu",
@@ -14240,10 +14618,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "dareUpper": "CONSÉQUENCE",
     "deck": "Paquet",
     "drawCard": "Piger une carte",
-    "drinkingRules": "Règles de consommation d’alcool",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Règles de consommation d’alcool",
     "everyoneWins": "Tout le monde gagne !",
     "gameTruthDare": "Vérité ou Conséquence",
-    "losingTeamDrinks": "L’équipe perdante boit",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "L’équipe perdante boit",
     "nextPlayer": "Prochain joueur",
     "noBetsYet": "Aucun pari pour le moment",
     "raceAboutToStart": "La course est sur le point de commencer !",
@@ -14396,10 +14776,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Tarraing cárta",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Ól suas!",
-    "drinkForEachMissing": "Ól do gach ceann a chailleann tú",
-    "drinkingRules": "Rialacha óil",
-    "drinksHidalgos": <String, String>{"=1": "ÓL 1 GHLOINE", "other": "ÓL {count} GLOINE"},
-    "drinksSips": <String, String>{"=1": "ÓL 1 BHOLGAM", "other": "ÓL {count} BOLGAM"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Ól do gach ceann a chailleann tú",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Rialacha óil",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "ÓL 1 GHLOINE", "other": "ÓL {count} GLOINE"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "ÓL 1 BHOLGAM", "other": "ÓL {count} BOLGAM"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Ól!",
     "duplicateName": "Tá an t-ainm seo ann cheana",
@@ -14422,7 +14806,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Fírinne nó dúshlán",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ní dhearna mé riamh...",
-    "hidalgoCount": <String, String>{"=1": "1 ghloine", "other": "{count} gloine"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ghloine", "other": "{count} gloine"},
     "homeWidgetFirstLaunch": "Oscail an aip uair amháin chun an ghiuirléid a ghníomhachtú",
     "horseRaceProgressA11y": "{suit}: céim {position} as {total}",
     "impostorTextAllImpostorsFound": "Fuarthas gach impostors!",
@@ -14479,7 +14864,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Torthaí vótála",
     "impostorTextVotingTie": "Ceangail: níl aon duine a dhíchur.",
     "lastPlayer": "An t-imreoir deireanach",
-    "losingTeamDrinks": "Ólann an fhoireann a chailleann",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ólann an fhoireann a chailleann",
     "managePlayers": "Bainistigh imreoirí",
     "managePlayersButton": "Bainistigh imreoirí",
     "manageTeam": "Bainistigh foireann",
@@ -14497,7 +14883,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Imreoirí:",
     "playersReady": <String, String>{"=1": "1 imreoir réidh", "other": "{count} imreoir réidh"},
     "playerWon": "Tá an cluiche buaite ag {player}",
-    "preferenceExplanation": "Freagraíonn gach duine; ólann an mionlach",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Freagraíonn gach duine; ólann an mionlach",
     "preferenceTitle": "Cé acu ab fhearr leat?",
     "previous": "Roimhe seo",
     "privacyOptionsTooltip": "Roghanna príobháideachais",
@@ -14547,8 +14934,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2ú dosaen",
     "rouletteThirdDozen": "3ú dosaen",
     "secondsRemaining": "soicind fágtha",
-    "selectedPlayerDrinks": "Ólann an t-imreoir roghnaithe",
-    "sipCount": <String, String>{"=1": "1 bholgam", "other": "{count} bolgam"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Ólann an t-imreoir roghnaithe",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 bholgam", "other": "{count} bolgam"},
     "skipTimer": "Scipeáil an t-amadóir",
     "spinRoulette": "Cas an rúléad",
     "startRace": "Tosaigh an rás",
@@ -14567,7 +14956,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tapáil chun scipeáil",
     "teams": "Foirne",
     "thanksForPlaying": "Go raibh maith agat as Wombo Combo a imirt!",
-    "thoseWhoDidDrink": "Ólann na daoine a RINNE é! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ólann na daoine a RINNE é! 🍻",
     "timeUp": "Tá an t-am istigh!",
     "truthTitle": "Fírinne",
     "truthUpper": "FÍRINNE",
@@ -14715,8 +15105,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Fan...",
     "webLoadGamesFailed": "Níorbh fhéidir cluichí a lódáil. Seiceáil do cheangal.",
     "whatDoYouPreferUpper": "CÉ ACU AB FHEARR LEAT?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "BUAIGH 1 GHLOINE LE TABHAIRT AMACH", "other": "BUAIGH {count} GLOINE LE TABHAIRT AMACH"},
-    "winsSipsToDistribute": <String, String>{"=1": "BUAIGH 1 BHOLGAM LE TABHAIRT AMACH", "other": "BUAIGH {count} BOLGAM LE TABHAIRT AMACH"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "BUAIGH 1 GHLOINE LE TABHAIRT AMACH", "other": "BUAIGH {count} GLOINE LE TABHAIRT AMACH"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "BUAIGH 1 BHOLGAM LE TABHAIRT AMACH", "other": "BUAIGH {count} BOLGAM LE TABHAIRT AMACH"},
     "yoNuncaUpper": "NÍ DHEARNA MÉ RIAMH...",
     "rewardShop_reorderPlayers": "Athraigh ord na n-imreoirí",
     "rewardShop_statistics": "Staitisticí an chluiche",
@@ -14866,10 +15258,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Tarraing cairt",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Òl suas!",
-    "drinkForEachMissing": "Òl airson gach fear a chailleas tu",
-    "drinkingRules": "Riaghailtean òil",
-    "drinksHidalgos": <String, String>{"=1": "ÒL 1 GHLAINNE", "other": "ÒL {count} GLAINNE"},
-    "drinksSips": <String, String>{"=1": "ÒL 1 SHÙGH", "other": "ÒL {count} SÙGH"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Òl airson gach fear a chailleas tu",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Riaghailtean òil",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "ÒL 1 GHLAINNE", "other": "ÒL {count} GLAINNE"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "ÒL 1 SHÙGH", "other": "ÒL {count} SÙGH"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Òl!",
     "duplicateName": "Tha an t-ainm seo ann mu thràth",
@@ -14892,7 +15288,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Fìrinn no dùbhlan",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Cha do rinn mi riamh...",
-    "hidalgoCount": <String, String>{"=1": "1 ghlainne", "other": "{count} glainne"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ghlainne", "other": "{count} glainne"},
     "homeWidgetFirstLaunch": "Fosgail an aplacaid aon turas gus am widget a chur an gnìomh",
     "horseRaceProgressA11y": "{suit}: ìre {position} de {total}",
     "impostorTextAllImpostorsFound": "Chaidh a h-uile neach-brathaidh a lorg!",
@@ -14949,7 +15346,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Toraidhean bhòtaidh",
     "impostorTextVotingTie": "Ceangal: chan eil duine air a chuir às.",
     "lastPlayer": "An cluicheadair mu dheireadh",
-    "losingTeamDrinks": "Bidh an sgioba a chailleas ag òl",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Bidh an sgioba a chailleas ag òl",
     "managePlayers": "Stiùirich cluicheadairean",
     "managePlayersButton": "Stiùirich cluicheadairean",
     "manageTeam": "Stiùir an sgioba",
@@ -14967,7 +15365,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Cluicheadairean:",
     "playersReady": <String, String>{"=1": "1 chluicheadair deiseil", "other": "{count} cluicheadairean deiseil"},
     "playerWon": "Bhuannaich {player} an geama",
-    "preferenceExplanation": "Freagraidh a h-uile duine; bidh a’ bheag-chuid ag òl",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Freagraidh a h-uile duine; bidh a’ bheag-chuid ag òl",
     "preferenceTitle": "Dè b’ fheàrr leat?",
     "previous": "Roimhe",
     "privacyOptionsTooltip": "Roghainnean prìobhaideachd",
@@ -15017,8 +15416,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2na dusan",
     "rouletteThirdDozen": "3mh dusan",
     "secondsRemaining": "diogan air fhàgail",
-    "selectedPlayerDrinks": "Bidh an cluicheadair taghte ag òl",
-    "sipCount": <String, String>{"=1": "1 shùgh", "other": "{count} sùgh"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Bidh an cluicheadair taghte ag òl",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 shùgh", "other": "{count} sùgh"},
     "skipTimer": "Leum seachad air an timer",
     "spinRoulette": "Snìomh an roulette",
     "startRace": "Tòisich an rèis",
@@ -15037,7 +15438,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tap gus leum seachad",
     "teams": "Sgiobaidhean",
     "thanksForPlaying": "Tapadh leat airson Wombo Combo a chluich!",
-    "thoseWhoDidDrink": "Bidh an fheadhainn a RINN e ag òl! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Bidh an fheadhainn a RINN e ag òl! 🍻",
     "timeUp": "Tha an t-àm seachad!",
     "truthTitle": "Fìrinn",
     "truthUpper": "FÌRINN",
@@ -15195,11 +15597,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Fuirich...",
     "webLoadGamesFailed": "Cha b' urrainn dhuinn geamannan a luchdadh. Thoir sùil air a’ cheangal agad.",
     "whatDoYouPreferUpper": "DÈ B’ FHEÀRR LEAT?",
-    "winsHidalgosToDistribute": <String, String>{
-      "=1": "BUANNAICH 1 GHLAINNE RI THOIRT SEACHAD",
-      "other": "BUANNAICH {count} GLAINNE RI THOIRT SEACHAD"
-    },
-    "winsSipsToDistribute": <String, String>{"=1": "BUANNAICH 1 SHÙGH RI THOIRT SEACHAD", "other": "BUANNAICH {count} SÙGH RI THOIRT SEACHAD"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "=1": "BUANNAICH 1 GHLAINNE RI THOIRT SEACHAD",
+        "other": "BUANNAICH {count} GLAINNE RI THOIRT SEACHAD"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "BUANNAICH 1 SHÙGH RI THOIRT SEACHAD", "other": "BUANNAICH {count} SÙGH RI THOIRT SEACHAD"},
     "yoNuncaUpper": "CHA DO RINN MI RIAMH...",
     "rewardShop_reorderPlayers": "Atharraich òrdugh nan cluicheadairean",
     "rewardShop_statistics": "Staitistig a’ gheama",
@@ -15347,9 +15751,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Sacar carta",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "A beber!",
-    "drinkForEachMissing": "Bebe por cada unha que che falte",
-    "drinksHidalgos": <String, String>{"=1": "BEBE 1 VASO", "other": "BEBE {count} VASOS"},
-    "drinksSips": <String, String>{"=1": "BEBE 1 GROLO", "other": "BEBE {count} GROLOS"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Bebe por cada unha que che falte",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "BEBE 1 VASO", "other": "BEBE {count} VASOS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "BEBE 1 GROLO", "other": "BEBE {count} GROLOS"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Bebe!",
     "duplicateName": "Este nome xa existe",
@@ -15372,7 +15779,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Verdade ou reto",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Eu nunca",
-    "hidalgoCount": <String, String>{"=1": "1 vaso", "other": "{count} vasos"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 vaso", "other": "{count} vasos"},
     "homeWidgetFirstLaunch": "Abre a aplicación unha vez para activar o widget",
     "horseRaceProgressA11y": "{suit}: etapa {position} de {total}",
     "impostorTextAllImpostorsFound": "Descubríronse todos os impostores!",
@@ -15428,7 +15836,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Resultados da votación",
     "impostorTextVotingTie": "Empate: non se elimina a ninguén.",
     "lastPlayer": "Último xogador",
-    "losingTeamDrinks": "O equipo perdedor bebe",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "O equipo perdedor bebe",
     "managePlayers": "Xestionar xogadores",
     "managePlayersButton": "Xestionar xogadores",
     "manageTeam": "Xestionar equipo",
@@ -15446,7 +15855,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Xogadores:",
     "playersReady": <String, String>{"=1": "1 xogador preparado", "other": "{count} xogadores preparados"},
     "playerWon": "{player} gañou a partida",
-    "preferenceExplanation": "Responde todo o mundo; bebe a minoría",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Responde todo o mundo; bebe a minoría",
     "preferenceTitle": "Que prefires?",
     "previous": "Anterior",
     "privacyOptionsTooltip": "Opcións de privacidade",
@@ -15496,8 +15906,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2.ª ducia",
     "rouletteThirdDozen": "3.ª ducia",
     "secondsRemaining": "segundos restantes",
-    "selectedPlayerDrinks": "Bebe o xogador seleccionado",
-    "sipCount": <String, String>{"=1": "1 grolo", "other": "{count} grolos"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Bebe o xogador seleccionado",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 grolo", "other": "{count} grolos"},
     "skipTimer": "Saltar temporizador",
     "spinRoulette": "Xirar a ruleta",
     "startRace": "Comezar carreira",
@@ -15516,7 +15928,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Toca para saltar",
     "teams": "Equipos",
     "thanksForPlaying": "Grazas por xogar a Wombo Combo!",
-    "thoseWhoDidDrink": "Quen SI o fixese, bebe! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Quen SI o fixese, bebe! 🍻",
     "timeUp": "Acabouse o tempo!",
     "truthTitle": "Verdade",
     "truthUpper": "VERDADE",
@@ -15659,8 +16072,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Agarda...",
     "webLoadGamesFailed": "Non se puideron cargar os xogos. Comproba a túa conexión.",
     "whatDoYouPreferUpper": "QUE PREFIRES?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "GAÑA 1 VASO PARA REPARTIR", "other": "GAÑA {count} VASOS PARA REPARTIR"},
-    "winsSipsToDistribute": <String, String>{"=1": "GAÑA 1 GROLO PARA REPARTIR", "other": "GAÑA {count} GROLOS PARA REPARTIR"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "GAÑA 1 VASO PARA REPARTIR", "other": "GAÑA {count} VASOS PARA REPARTIR"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "GAÑA 1 GROLO PARA REPARTIR", "other": "GAÑA {count} GROLOS PARA REPARTIR"},
     "yoNuncaUpper": "EU NUNCA",
     "rewardShop_reorderPlayers": "Cambiar a orde",
     "rewardShop_statistics": "Estatísticas do xogo",
@@ -15808,10 +16223,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Eguenohẽ kuatia",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Hoy’upa!",
-    "drinkForEachMissing": "Hoy’u peteĩteĩ ndere’éiva rehe",
-    "drinkingRules": "Regla vevída je’urã",
-    "drinksHidalgos": <String, String>{"=1": "HOY’U 1 VASO", "other": "HOY’U {count} VASO"},
-    "drinksSips": <String, String>{"=1": "HOY’U 1 TYKUERE", "other": "HOY’U {count} TYKUERE"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Hoy’u peteĩteĩ ndere’éiva rehe",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Regla vevída je’urã",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "HOY’U 1 VASO", "other": "HOY’U {count} VASO"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "HOY’U 1 TYKUERE", "other": "HOY’U {count} TYKUERE"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Hoy’u!",
     "duplicateName": "Ko téra oĩma",
@@ -15834,7 +16253,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Añete térã desafío",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Che araka’eve...",
-    "hidalgoCount": <String, String>{"=1": "1 vaso", "other": "{count} vaso"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 vaso", "other": "{count} vaso"},
     "homeWidgetFirstLaunch": "Eipe’a app peteĩ jey emomba’apo hag̃ua widget",
     "horseRaceProgressA11y": "{suit}: etapa {position} de {total}",
     "impostorTextAllImpostorsFound": "¡Opavave impostor ojejuhu!",
@@ -15890,7 +16310,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Umi resultado votación rehegua",
     "impostorTextVotingTie": "Corbata: avave noñemboykéi.",
     "lastPlayer": "Ñembosaráihára paha",
-    "losingTeamDrinks": "Aty operdéva hoy’u",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Aty operdéva hoy’u",
     "managePlayers": "Eñangareko ñembosaráihárare",
     "managePlayersButton": "Eñangareko ñembosaráihárare",
     "manageTeam": "Emoakã aty",
@@ -15908,7 +16329,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Ñembosaráihára:",
     "playersReady": <String, String>{"=1": "1 ñembosaráihára oĩma", "other": "{count} ñembosaráihára oĩma"},
     "playerWon": "{player} ogana ñembosarái",
-    "preferenceExplanation": "Opavave ombohovái, sa’ive oĩva hoy’u",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Opavave ombohovái, sa’ive oĩva hoy’u",
     "preferenceTitle": "Mba’épa reiporavóne?",
     "previous": "Mboyvegua",
     "privacyOptionsTooltip": "Umi opción privacidad rehegua",
@@ -15958,8 +16380,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2ª docena",
     "rouletteThirdDozen": "3ª docena",
     "secondsRemaining": "segundo hembýva",
-    "selectedPlayerDrinks": "Ñembosaráihára ojeporavóva hoy’u",
-    "sipCount": <String, String>{"=1": "1 tykuere", "other": "{count} tykuere"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Ñembosaráihára ojeporavóva hoy’u",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 tykuere", "other": "{count} tykuere"},
     "skipTimer": "Ehasa aravo",
     "spinRoulette": "Embojere ruleta",
     "startRace": "Eñepyrũ ñani",
@@ -15978,7 +16402,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Epoko ehasa hag̃ua",
     "teams": "Atykuéra",
     "thanksForPlaying": "Aguyje peñembosarái haguére Wombo Combo!",
-    "thoseWhoDidDrink": "Umi OJAPÓMAVA hoy’u! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Umi OJAPÓMAVA hoy’u! 🍻",
     "timeUp": "Opa aravo!",
     "truthTitle": "Añete",
     "truthUpper": "AÑETE",
@@ -16126,8 +16551,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Eha’arõ...",
     "webLoadGamesFailed": "Ndaikatúi okargávo ñembosarái. Ehecháke ne joaju.",
     "whatDoYouPreferUpper": "MBA’ÉPA REIPORAVÓNE?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "OGANA 1 VASO OME’Ẽ HAG̃UA", "other": "OGANA {count} VASO OME’Ẽ HAG̃UA"},
-    "winsSipsToDistribute": <String, String>{"=1": "OGANA 1 TYKUERE OME’Ẽ HAG̃UA", "other": "OGANA {count} TYKUERE OME’Ẽ HAG̃UA"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "OGANA 1 VASO OME’Ẽ HAG̃UA", "other": "OGANA {count} VASO OME’Ẽ HAG̃UA"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "OGANA 1 TYKUERE OME’Ẽ HAG̃UA", "other": "OGANA {count} TYKUERE OME’Ẽ HAG̃UA"},
     "yoNuncaUpper": "CHE ARAKA’EVE...",
     "rewardShop_bottleGame": "Embojere pe votélla",
     "rewardShop_features": "Mba’e ikatúva rejapo",
@@ -16275,10 +16702,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "કાર્ડ ખેંચો",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "પૂરું પીવો!",
-    "drinkForEachMissing": "દરેક ચૂકી ગયેલી વસ્તુ માટે પીવો",
-    "drinkingRules": "દારૂ પીવાના નિયમો",
-    "drinksHidalgos": <String, String>{"=1": "1 ગ્લાસ પીવો", "other": "{count} ગ્લાસ પીવો"},
-    "drinksSips": <String, String>{"=1": "1 ઘૂંટ પીવો", "other": "{count} ઘૂંટ પીવો"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "દરેક ચૂકી ગયેલી વસ્તુ માટે પીવો",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "દારૂ પીવાના નિયમો",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ગ્લાસ પીવો", "other": "{count} ગ્લાસ પીવો"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ઘૂંટ પીવો", "other": "{count} ઘૂંટ પીવો"},
     if (includesDrinkingPrompts)
       "drinkTitle": "પીવો!",
     "duplicateName": "આ નામ પહેલેથી જ છે",
@@ -16301,7 +16732,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "સત્ય કે પડકાર",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "મેં ક્યારેય નથી...",
-    "hidalgoCount": <String, String>{"=1": "1 ગ્લાસ", "other": "{count} ગ્લાસ"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ગ્લાસ", "other": "{count} ગ્લાસ"},
     "homeWidgetFirstLaunch": "વિજેટ સક્રિય કરવા એપ એક વાર ખોલો",
     "horseRaceProgressA11y": "{suit}: {total} માંથી તબક્કો {position}",
     "impostorTextAllImpostorsFound": "બધા ઢોંગી મળી આવ્યા!",
@@ -16356,7 +16788,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "મતદાન પરિણામો",
     "impostorTextVotingTie": "ટાઇ: કોઈને દૂર કરવામાં આવતું નથી.",
     "lastPlayer": "છેલ્લો ખેલાડી",
-    "losingTeamDrinks": "હારેલી ટીમ પીવે છે",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "હારેલી ટીમ પીવે છે",
     "managePlayers": "ખેલાડીઓ સંચાલિત કરો",
     "managePlayersButton": "ખેલાડીઓ સંચાલિત કરો",
     "manageTeam": "ટીમનું સંચાલન કરો",
@@ -16374,7 +16807,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ખેલાડીઓ:",
     "playersReady": <String, String>{"=1": "1 ખેલાડી તૈયાર", "other": "{count} ખેલાડીઓ તૈયાર"},
     "playerWon": "{player} રમત જીતી ગયો",
-    "preferenceExplanation": "દરેક જવાબ આપે; ઓછા લોકો પીવે",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "દરેક જવાબ આપે; ઓછા લોકો પીવે",
     "preferenceTitle": "તમે શું પસંદ કરશો?",
     "previous": "પહેલાનું",
     "privacyOptionsTooltip": "ગોપનીયતા વિકલ્પો",
@@ -16424,8 +16858,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2જું ડઝન",
     "rouletteThirdDozen": "3જું ડઝન",
     "secondsRemaining": "સેકન્ડ બાકી",
-    "selectedPlayerDrinks": "પસંદ કરેલો ખેલાડી પીવે",
-    "sipCount": <String, String>{"=1": "1 ઘૂંટ", "other": "{count} ઘૂંટ"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "પસંદ કરેલો ખેલાડી પીવે",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ઘૂંટ", "other": "{count} ઘૂંટ"},
     "skipTimer": "ટાઈમર છોડો",
     "spinRoulette": "રૂલેટ ફેરવો",
     "startRace": "રેસ શરૂ કરો",
@@ -16444,7 +16880,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "છોડવા ટેપ કરો",
     "teams": "ટીમો",
     "thanksForPlaying": "Wombo Combo રમવા બદલ આભાર!",
-    "thoseWhoDidDrink": "જેમણે તે કર્યું છે અથવા જેમની સાથે તે કરવામાં આવ્યું છે તેઓ પીવે! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "જેમણે તે કર્યું છે અથવા જેમની સાથે તે કરવામાં આવ્યું છે તેઓ પીવે! 🍻",
     "timeUp": "સમય પૂરો!",
     "truthTitle": "સત્ય",
     "truthUpper": "સત્ય",
@@ -16585,8 +17022,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "રાહ જુઓ...",
     "webLoadGamesFailed": "રમતો લોડ કરી શકાઈ નથી. તમારું કનેક્શન તપાસો.",
     "whatDoYouPreferUpper": "તમે શું પસંદ કરશો?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "વહેંચવા 1 ગ્લાસ જીતો", "other": "વહેંચવા {count} ગ્લાસ જીતો"},
-    "winsSipsToDistribute": <String, String>{"=1": "વહેંચવા 1 ઘૂંટ જીતો", "other": "વહેંચવા {count} ઘૂંટ જીતો"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "વહેંચવા 1 ગ્લાસ જીતો", "other": "વહેંચવા {count} ગ્લાસ જીતો"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "વહેંચવા 1 ઘૂંટ જીતો", "other": "વહેંચવા {count} ઘૂંટ જીતો"},
     "yoNuncaUpper": "મેં ક્યારેય નથી...",
     "rewardShop_reorderPlayers": "ખેલાડીઓનો ક્રમ બદલો",
     "rewardShop_statistics": "રમતના આંકડા",
@@ -16734,10 +17173,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Ɗauki kati",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Sha duka!",
-    "drinkForEachMissing": "Sha saboda duk wanda ka rasa",
-    "drinkingRules": "Ka’idojin shan giya",
-    "drinksHidalgos": <String, String>{"=1": "SHA GILASHI 1", "other": "SHA GILASHI {count}"},
-    "drinksSips": <String, String>{"=1": "SHA KURƁA 1", "other": "SHA KURƁA {count}"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Sha saboda duk wanda ka rasa",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Ka’idojin shan giya",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "SHA GILASHI 1", "other": "SHA GILASHI {count}"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "SHA KURƁA 1", "other": "SHA KURƁA {count}"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Sha!",
     "duplicateName": "Wannan sunan ya riga ya wanzu",
@@ -16760,7 +17203,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Gaskiya ko ƙalubale",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ban taɓa ba",
-    "hidalgoCount": <String, String>{"=1": "gilashi 1", "other": "gilashi {count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "gilashi 1", "other": "gilashi {count}"},
     "homeWidgetFirstLaunch": "Buɗe manhajar sau ɗaya don kunna widget",
     "horseRaceProgressA11y": "{suit}: mataki na {position} cikin {total}",
     "impostorTextAllImpostorsFound": "An samu duk masu ridda!",
@@ -16816,7 +17260,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Sakamakon zabe",
     "impostorTextVotingTie": "Daure: Ba a kawar da kowa.",
     "lastPlayer": "Ɗan wasa na ƙarshe",
-    "losingTeamDrinks": "Ƙungiyar da ta sha kashi tana sha",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ƙungiyar da ta sha kashi tana sha",
     "managePlayers": "Sarrafa ’yan wasa",
     "managePlayersButton": "Sarrafa ’yan wasa",
     "manageTeam": "Gudanar da ƙungiya",
@@ -16834,7 +17279,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "’Yan wasa:",
     "playersReady": <String, String>{"=1": "ɗan wasa 1 a shirye", "other": "’yan wasa {count} a shirye"},
     "playerWon": "{player} ya ci wasan",
-    "preferenceExplanation": "Kowa ya amsa; ƙananan rukuni su sha",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Kowa ya amsa; ƙananan rukuni su sha",
     "preferenceTitle": "Wane ka fi so?",
     "previous": "Na baya",
     "privacyOptionsTooltip": "Zaɓuɓɓukan keɓantawa",
@@ -16884,8 +17330,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Dozin na 2",
     "rouletteThirdDozen": "Dozin na 3",
     "secondsRemaining": "daƙiƙa sun rage",
-    "selectedPlayerDrinks": "Ɗan wasan da aka zaɓa ya sha",
-    "sipCount": <String, String>{"=1": "kurɓa 1", "other": "kurɓa {count}"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Ɗan wasan da aka zaɓa ya sha",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "kurɓa 1", "other": "kurɓa {count}"},
     "skipTimer": "Tsallake agogo",
     "spinRoulette": "Juya roulette",
     "startRace": "Fara gasar",
@@ -16904,7 +17352,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Taɓa don tsallakewa",
     "teams": "Ƙungiyoyi",
     "thanksForPlaying": "Na gode da yin Wombo Combo!",
-    "thoseWhoDidDrink": "Waɗanda suka yi shi ko aka yi musu, su sha! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Waɗanda suka yi shi ko aka yi musu, su sha! 🍻",
     "timeUp": "Lokaci ya ƙare!",
     "truthTitle": "Gaskiya",
     "truthUpper": "GASKIYA",
@@ -17051,8 +17500,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Jira...",
     "webLoadGamesFailed": "An kasa loda wasanni. Duba haɗin ku.",
     "whatDoYouPreferUpper": "WANE KA FI SO?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "YA CI GILASHI 1 DON RABAWA", "other": "YA CI GILASHI {count} DON RABAWA"},
-    "winsSipsToDistribute": <String, String>{"=1": "YA CI KURƁA 1 DON RABAWA", "other": "YA CI KURƁA {count} DON RABAWA"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "YA CI GILASHI 1 DON RABAWA", "other": "YA CI GILASHI {count} DON RABAWA"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "YA CI KURƁA 1 DON RABAWA", "other": "YA CI KURƁA {count} DON RABAWA"},
     "yoNuncaUpper": "BAN TAƁA BA",
     "rewardShop_reorderPlayers": "Canja jerin ’yan wasa",
     "rewardShop_statistics": "Ƙididdigar wasa",
@@ -17200,10 +17651,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "שלוף קלף",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "שותים!",
-    "drinkForEachMissing": "שתה על כל תשובה חסרה",
-    "drinkingRules": "כללי השתייה",
-    "drinksHidalgos": <String, String>{"=1": "שותה כוס אחת", "=2": "שותה שתי כוסות", "other": "שותה {count} כוסות"},
-    "drinksSips": <String, String>{"=1": "שותה לגימה אחת", "=2": "שותה שתי לגימות", "other": "שותה {count} לגימות"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "שתה על כל תשובה חסרה",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "כללי השתייה",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "שותה כוס אחת", "=2": "שותה שתי כוסות", "other": "שותה {count} כוסות"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "שותה לגימה אחת", "=2": "שותה שתי לגימות", "other": "שותה {count} לגימות"},
     if (includesDrinkingPrompts)
       "drinkTitle": "משקה!",
     "duplicateName": "השם הזה כבר קיים",
@@ -17226,7 +17681,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "אמת או חובה",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "אף פעם לא",
-    "hidalgoCount": <String, String>{"=1": "כוס אחת", "=2": "שתי כוסות", "other": "{count} כוסות"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "כוס אחת", "=2": "שתי כוסות", "other": "{count} כוסות"},
     "homeWidgetFirstLaunch": "פתחו את האפליקציה פעם אחת כדי להפעיל את הווידג׳ט",
     "horseRaceProgressA11y": "{suit}: שלב {position} מתוך {total}",
     "impostorTextAllImpostorsFound": "כל המתחזים נמצאו!",
@@ -17280,7 +17736,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "תוצאות ההצבעה",
     "impostorTextVotingTie": "עניבה: אף אחד לא מחוסל.",
     "lastPlayer": "השחקן האחרון",
-    "losingTeamDrinks": "הקבוצה המפסידה שותה",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "הקבוצה המפסידה שותה",
     "managePlayers": "ניהול שחקנים",
     "managePlayersButton": "נהל שחקנים",
     "manageTeam": "ניהול קבוצה",
@@ -17298,7 +17755,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "שחקנים:",
     "playersReady": <String, String>{"=1": "שחקן אחד מוכן", "=2": "שני שחקנים מוכנים", "other": "{count} שחקנים מוכנים"},
     "playerWon": "{player} ניצח במשחק",
-    "preferenceExplanation": "כולם עונים, המיעוט שותה",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "כולם עונים, המיעוט שותה",
     "preferenceTitle": "מה היית מעדיף?",
     "previous": "הקודם",
     "privacyOptionsTooltip": "אפשרויות פרטיות",
@@ -17348,8 +17806,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "תריסר שני",
     "rouletteThirdDozen": "תריסר שלישי",
     "secondsRemaining": "שניות נותרו",
-    "selectedPlayerDrinks": "השחקן שנבחר שותה",
-    "sipCount": <String, String>{"=1": "לגימה אחת", "=2": "שתי לגימות", "other": "{count} לגימות"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "השחקן שנבחר שותה",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "לגימה אחת", "=2": "שתי לגימות", "other": "{count} לגימות"},
     "skipTimer": "דלג על הטיימר",
     "spinRoulette": "סובב את הרולטה",
     "startRace": "התחל מרוץ",
@@ -17368,7 +17828,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "הקש כדי לדלג",
     "teams": "קבוצות",
     "thanksForPlaying": "תודה ששיחקת Wombo Combo!",
-    "thoseWhoDidDrink": "מי שעשה את זה או שעשו לו את זה שותה! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "מי שעשה את זה או שעשו לו את זה שותה! 🍻",
     "timeUp": "הזמן נגמר!",
     "truthTitle": "אמת",
     "truthUpper": "אמת",
@@ -17496,16 +17957,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "חכה...",
     "webLoadGamesFailed": "לא ניתן לטעון משחקים. בדוק את החיבור שלך.",
     "whatDoYouPreferUpper": "מה היית מעדיף?",
-    "winsHidalgosToDistribute": <String, String>{
-      "=1": "זוכה בכוס אחת לחלוקה",
-      "=2": "זוכה בשתי כוסות לחלוקה",
-      "other": "זוכה ב-{count} כוסות לחלוקה"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "=1": "זוכה בלגימה אחת לחלוקה",
-      "=2": "זוכה בשתי לגימות לחלוקה",
-      "other": "זוכה ב-{count} לגימות לחלוקה"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "=1": "זוכה בכוס אחת לחלוקה",
+        "=2": "זוכה בשתי כוסות לחלוקה",
+        "other": "זוכה ב-{count} כוסות לחלוקה"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "=1": "זוכה בלגימה אחת לחלוקה",
+        "=2": "זוכה בשתי לגימות לחלוקה",
+        "other": "זוכה ב-{count} לגימות לחלוקה"
+      },
     "yoNuncaUpper": "אף פעם לא",
     "rewardShop_reorderPlayers": "שינוי סדר השחקנים",
     "rewardShop_statistics": "סטטיסטיקת משחק",
@@ -17653,9 +18116,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "पत्ता निकालें",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "पियो!",
-    "drinkForEachMissing": "हर छूटी चीज़ पर पियो",
-    "drinksHidalgos": <String, String>{"=1": "1 गिलास पीता है", "other": "{count} गिलास पीता है"},
-    "drinksSips": <String, String>{"=1": "1 घूँट पीता है", "other": "{count} घूँट पीता है"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "हर छूटी चीज़ पर पियो",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 गिलास पीता है", "other": "{count} गिलास पीता है"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 घूँट पीता है", "other": "{count} घूँट पीता है"},
     if (includesDrinkingPrompts)
       "drinkTitle": "पेय!",
     "duplicateName": "यह नाम पहले से मौजूद है",
@@ -17678,7 +18144,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "सच या चुनौती",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "मैंने कभी नहीं",
-    "hidalgoCount": <String, String>{"=1": "1 गिलास", "other": "{count} गिलास"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 गिलास", "other": "{count} गिलास"},
     "homeWidgetFirstLaunch": "विजेट सक्रिय करने के लिए ऐप एक बार खोलें",
     "horseRaceProgressA11y": "{suit}: चरण {position}, कुल {total}",
     "impostorTextAllImpostorsFound": "सभी धोखेबाज पाए गए!",
@@ -17733,7 +18200,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "मतदान के नतीजे",
     "impostorTextVotingTie": "टाई: किसी को भी हटाया नहीं गया है।",
     "lastPlayer": "आखिरी खिलाड़ी",
-    "losingTeamDrinks": "हारने वाली टीम पीती है",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "हारने वाली टीम पीती है",
     "managePlayers": "खिलाड़ियों का प्रबंधन",
     "managePlayersButton": "खिलाड़ियों को प्रबंधित करें",
     "manageTeam": "टीम प्रबंधित करें",
@@ -17751,7 +18219,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "खिलाड़ी:",
     "playersReady": <String, String>{"=1": "1 खिलाड़ी तैयार", "other": "{count} खिलाड़ी तैयार"},
     "playerWon": "{player} ने खेल जीत लिया",
-    "preferenceExplanation": "सब जवाब देते हैं, अल्पमत पीता है",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "सब जवाब देते हैं, अल्पमत पीता है",
     "preferenceTitle": "तुम क्या पसंद करोगे?",
     "previous": "पिछला",
     "privacyOptionsTooltip": "गोपनीयता विकल्प",
@@ -17801,8 +18270,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "दूसरा दर्जन",
     "rouletteThirdDozen": "तीसरा दर्जन",
     "secondsRemaining": "सेकंड बाकी",
-    "selectedPlayerDrinks": "चुना गया खिलाड़ी पीता है",
-    "sipCount": <String, String>{"=1": "1 घूँट", "other": "{count} घूँट"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "चुना गया खिलाड़ी पीता है",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 घूँट", "other": "{count} घूँट"},
     "skipTimer": "टाइमर छोड़ें",
     "spinRoulette": "रूलेट घुमाएँ",
     "startRace": "दौड़ शुरू करें",
@@ -17821,7 +18292,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "छोड़ने के लिए टैप करें",
     "teams": "टीमें",
     "thanksForPlaying": "Wombo Combo खेलने के लिए धन्यवाद!",
-    "thoseWhoDidDrink": "जिन्होंने यह किया है या जिनके साथ यह किया गया है, वे पिएँ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "जिन्होंने यह किया है या जिनके साथ यह किया गया है, वे पिएँ! 🍻",
     "timeUp": "समय समाप्त!",
     "truthTitle": "सच",
     "truthUpper": "सच",
@@ -17967,8 +18439,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "रुको...",
     "webLoadGamesFailed": "गेम लोड नहीं हो सके. अपना कनेक्शन जांचें.",
     "whatDoYouPreferUpper": "तुम क्या पसंद करोगे?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "बाँटने के लिए 1 गिलास जीतता है", "other": "बाँटने के लिए {count} गिलास जीतता है"},
-    "winsSipsToDistribute": <String, String>{"=1": "बाँटने के लिए 1 घूँट जीतता है", "other": "बाँटने के लिए {count} घूँट जीतता है"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "बाँटने के लिए 1 गिलास जीतता है", "other": "बाँटने के लिए {count} गिलास जीतता है"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "बाँटने के लिए 1 घूँट जीतता है", "other": "बाँटने के लिए {count} घूँट जीतता है"},
     "yoNuncaUpper": "मैंने कभी नहीं",
     "rewardShop_reorderPlayers": "खिलाड़ियों का क्रम बदलें",
     "rewardShop_statistics": "खेल के आँकड़े",
@@ -18116,10 +18590,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Izvuci kartu",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Pij!",
-    "drinkForEachMissing": "Pij za svaki propušteni odgovor",
-    "drinkingRules": "Pravila za piće",
-    "drinksHidalgos": <String, String>{"one": "PIJE {count} ČAŠU", "few": "PIJE {count} ČAŠE", "other": "PIJE {count} ČAŠA"},
-    "drinksSips": <String, String>{"one": "PIJE {count} GUTLJAJ", "few": "PIJE {count} GUTLJAJA", "other": "PIJE {count} GUTLJAJA"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Pij za svaki propušteni odgovor",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Pravila za piće",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"one": "PIJE {count} ČAŠU", "few": "PIJE {count} ČAŠE", "other": "PIJE {count} ČAŠA"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"one": "PIJE {count} GUTLJAJ", "few": "PIJE {count} GUTLJAJA", "other": "PIJE {count} GUTLJAJA"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Piće!",
     "duplicateName": "Ovo ime već postoji",
@@ -18142,7 +18620,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Istina ili izazov",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Nikad nisam",
-    "hidalgoCount": <String, String>{"one": "{count} čaša", "few": "{count} čaše", "other": "{count} čaša"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} čaša", "few": "{count} čaše", "other": "{count} čaša"},
     "homeWidgetFirstLaunch": "Otvori aplikaciju jednom da aktiviraš widget",
     "horseRaceProgressA11y": "{suit}: etapa {position} od {total}",
     "impostorTextAllImpostorsFound": "Pronađeni su svi varalice!",
@@ -18197,7 +18676,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Rezultati glasovanja",
     "impostorTextVotingTie": "Izjednačenje: nitko nije eliminiran.",
     "lastPlayer": "Posljednji igrač",
-    "losingTeamDrinks": "Ekipa koja izgubi pije",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ekipa koja izgubi pije",
     "managePlayers": "Upravljanje igračima",
     "managePlayersButton": "Upravljaj igračima",
     "manageTeam": "Upravljaj ekipom",
@@ -18215,7 +18695,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Igrači:",
     "playersReady": <String, String>{"one": "{count} igrač spreman", "few": "{count} igrača spremna", "other": "{count} igrača spremno"},
     "playerWon": "{player} je pobijedio u igri",
-    "preferenceExplanation": "Svi odgovaraju, manjina pije",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Svi odgovaraju, manjina pije",
     "preferenceTitle": "Što bi radije?",
     "previous": "Prethodni",
     "privacyOptionsTooltip": "Mogućnosti privatnosti",
@@ -18265,8 +18746,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tucet",
     "rouletteThirdDozen": "3. tucet",
     "secondsRemaining": "sekundi preostalo",
-    "selectedPlayerDrinks": "Odabrani igrač pije",
-    "sipCount": <String, String>{"one": "{count} gutljaj", "few": "{count} gutljaja", "other": "{count} gutljaja"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Odabrani igrač pije",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} gutljaj", "few": "{count} gutljaja", "other": "{count} gutljaja"},
     "skipTimer": "Preskoči mjerač",
     "spinRoulette": "Zavrti rulet",
     "startRace": "Pokreni utrku",
@@ -18285,7 +18768,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Dodirni za preskakanje",
     "teams": "Timovi",
     "thanksForPlaying": "Hvala što igraš Wombo Combo!",
-    "thoseWhoDidDrink": "Tko je to napravio ili je njemu to netko napravio, pije! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Tko je to napravio ili je njemu to netko napravio, pije! 🍻",
     "timeUp": "Vrijeme je isteklo!",
     "truthTitle": "Istina",
     "truthUpper": "ISTINA",
@@ -18429,16 +18913,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Čekaj...",
     "webLoadGamesFailed": "Nije moguće učitati igre. Provjerite vezu.",
     "whatDoYouPreferUpper": "ŠTO BI RADIJE?",
-    "winsHidalgosToDistribute": <String, String>{
-      "one": "OSVAJA {count} ČAŠU ZA PODJELU",
-      "few": "OSVAJA {count} ČAŠE ZA PODJELU",
-      "other": "OSVAJA {count} ČAŠA ZA PODJELU"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "one": "OSVAJA {count} GUTLJAJ ZA PODJELU",
-      "few": "OSVAJA {count} GUTLJAJA ZA PODJELU",
-      "other": "OSVAJA {count} GUTLJAJA ZA PODJELU"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "one": "OSVAJA {count} ČAŠU ZA PODJELU",
+        "few": "OSVAJA {count} ČAŠE ZA PODJELU",
+        "other": "OSVAJA {count} ČAŠA ZA PODJELU"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "one": "OSVAJA {count} GUTLJAJ ZA PODJELU",
+        "few": "OSVAJA {count} GUTLJAJA ZA PODJELU",
+        "other": "OSVAJA {count} GUTLJAJA ZA PODJELU"
+      },
     "yoNuncaUpper": "NIKAD NISAM",
     "rewardShop_reorderPlayers": "Promijeni redoslijed igrača",
     "rewardShop_statistics": "Statistika igre",
@@ -18586,10 +19072,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Kartu ćahnyć",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Wupij!",
-    "drinkForEachMissing": "Pij za kóždu falowacu",
-    "drinkingRules": "Prawidła pića",
-    "drinksHidalgos": <String, String>{"=1": "PIJ 1 ŠKLEŃCU", "other": "PIJ {count} ŠKLEŃCOW"},
-    "drinksSips": <String, String>{"=1": "PIJ 1 SRK", "other": "PIJ {count} SRKOW"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Pij za kóždu falowacu",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Prawidła pića",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "PIJ 1 ŠKLEŃCU", "other": "PIJ {count} ŠKLEŃCOW"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "PIJ 1 SRK", "other": "PIJ {count} SRKOW"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Pij!",
     "duplicateName": "Tute mjeno hižo eksistuje",
@@ -18612,7 +19102,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Prawda abo nadawk",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Njejsym hišće ženje...",
-    "hidalgoCount": <String, String>{"=1": "1 škleńca", "other": "{count} škleńcow"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 škleńca", "other": "{count} škleńcow"},
     "homeWidgetFirstLaunch": "Wočiń nałožbu jónu, zo by widget aktiwizował",
     "horseRaceProgressA11y": "{suit}: etapa {position} z {total}",
     "impostorTextAllImpostorsFound": "Wšitcy wobšudnicy buchu namakani!",
@@ -18669,7 +19160,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Wuslědk wothłosowanja",
     "impostorTextVotingTie": "Njerozsudne: Nichtó njewoteńdźe.",
     "lastPlayer": "Posledni hrajer",
-    "losingTeamDrinks": "Prohrate mustwo pije",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Prohrate mustwo pije",
     "managePlayers": "Hrajerjow zrjadować",
     "managePlayersButton": "Hrajerjow zrjadować",
     "manageTeam": "Mustwo zrjadować",
@@ -18687,7 +19179,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Hrajerjo:",
     "playersReady": <String, String>{"=1": "1 hrajer hotowy", "other": "{count} hrajerjow hotowych"},
     "playerWon": "{player} je hru dobył",
-    "preferenceExplanation": "Wšitcy wotmołwja; mjeńšina pije",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Wšitcy wotmołwja; mjeńšina pije",
     "preferenceTitle": "Što by radšo?",
     "previous": "Předchadny",
     "privacyOptionsTooltip": "Nastajenja priwatnosće",
@@ -18737,8 +19230,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tucet",
     "rouletteThirdDozen": "3. tucet",
     "secondsRemaining": "sekundow zwostanje",
-    "selectedPlayerDrinks": "Wubrany hrajer pije",
-    "sipCount": <String, String>{"=1": "1 srk", "other": "{count} srkow"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Wubrany hrajer pije",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 srk", "other": "{count} srkow"},
     "skipTimer": "Časoměr přeskočić",
     "spinRoulette": "Ruletu wjerćeć",
     "startRace": "Zawody započeć",
@@ -18757,7 +19252,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Podótkni so za přeskočenje",
     "teams": "Mustwa",
     "thanksForPlaying": "Dźakujemy so za hranje Wombo Combo!",
-    "thoseWhoDidDrink": "Ci, kotřiž su to ČINILI, pija! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ci, kotřiž su to ČINILI, pija! 🍻",
     "timeUp": "Čas je nimo!",
     "truthTitle": "Prawda",
     "truthUpper": "PRAWDA",
@@ -18894,8 +19390,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Čakaj...",
     "webLoadGamesFailed": "Hry njedadźa so začitać. Přepruwuj swój zwisk.",
     "whatDoYouPreferUpper": "ŠTO BY RADŠO?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "DOBUDŹE 1 ŠKLEŃCU K ROZDAWANJU", "other": "DOBUDŹE {count} ŠKLEŃCOW K ROZDAWANJU"},
-    "winsSipsToDistribute": <String, String>{"=1": "DOBUDŹE 1 SRK K ROZDAWANJU", "other": "DOBUDŹE {count} SRKOW K ROZDAWANJU"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "DOBUDŹE 1 ŠKLEŃCU K ROZDAWANJU", "other": "DOBUDŹE {count} ŠKLEŃCOW K ROZDAWANJU"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "DOBUDŹE 1 SRK K ROZDAWANJU", "other": "DOBUDŹE {count} SRKOW K ROZDAWANJU"},
     "yoNuncaUpper": "NJEJSYM HIŠĆE ŽENJE...",
     "rewardShop_reorderPlayers": "Porjad hrarjow změnić",
     "rewardShop_statistics": "Hrajna statistika",
@@ -19043,10 +19541,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Pran yon Kat",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Bwè!",
-    "drinkForEachMissing": "Bwè pou chak sa ou pa jwenn",
-    "drinkingRules": "Règ pou bwè",
-    "drinksHidalgos": <String, String>{"=1": "BWÈ 1 VÈ", "other": "BWÈ {count} VÈ"},
-    "drinksSips": <String, String>{"=1": "BWÈ 1 GÒJE", "other": "BWÈ {count} GÒJE"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Bwè pou chak sa ou pa jwenn",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Règ pou bwè",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "BWÈ 1 VÈ", "other": "BWÈ {count} VÈ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "BWÈ 1 GÒJE", "other": "BWÈ {count} GÒJE"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Bwè!",
     "duplicateName": "Non sa a deja egziste",
@@ -19069,7 +19571,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Verite oswa Defi",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Mwen poko janm...",
-    "hidalgoCount": <String, String>{"=1": "1 vè", "other": "{count} vè"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 vè", "other": "{count} vè"},
     "homeWidgetFirstLaunch": "Louvri app la yon fwa pou aktive widget la",
     "horseRaceProgressA11y": "{suit}: etap {position} sou {total}",
     "impostorTextAllImpostorsFound": "Tout enpostè yo te jwenn!",
@@ -19123,7 +19626,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Rezilta vòt yo",
     "impostorTextVotingTie": "Tie: pèsonn pa elimine.",
     "lastPlayer": "Dènye Jwè",
-    "losingTeamDrinks": "Ekip ki pèdi a bwè",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ekip ki pèdi a bwè",
     "managePlayers": "Jere Jwè yo",
     "managePlayersButton": "Jere Jwè yo",
     "manageTeam": "Jere ekip la",
@@ -19141,7 +19645,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Jwè:",
     "playersReady": <String, String>{"=1": "1 jwè pare", "other": "{count} jwè pare"},
     "playerWon": "{player} genyen jwèt la",
-    "preferenceExplanation": "Tout moun reponn, minorite a bwè",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Tout moun reponn, minorite a bwè",
     "preferenceTitle": "Kisa ou ta prefere?",
     "previous": "Anvan",
     "privacyOptionsTooltip": "Opsyon konfidansyalite",
@@ -19191,8 +19696,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2yèm douzèn",
     "rouletteThirdDozen": "3yèm douzèn",
     "secondsRemaining": "segonn ki rete",
-    "selectedPlayerDrinks": "Jwè yo chwazi a bwè",
-    "sipCount": <String, String>{"=1": "1 gòje", "other": "{count} gòje"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Jwè yo chwazi a bwè",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 gòje", "other": "{count} gòje"},
     "skipTimer": "Sote Kwonomèt la",
     "spinRoulette": "Vire Woulèt la",
     "startRace": "Kòmanse kous la",
@@ -19211,7 +19718,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Peze pou sote",
     "teams": "Ekip",
     "thanksForPlaying": "Mèsi paske nou jwe Wombo Combo!",
-    "thoseWhoDidDrink": "Moun ki fè sa oswa ki te sibi sa yo bwè! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Moun ki fè sa oswa ki te sibi sa yo bwè! 🍻",
     "timeUp": "Tan fini!",
     "truthTitle": "Verite",
     "truthUpper": "VERITE",
@@ -19346,8 +19854,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Tann...",
     "webLoadGamesFailed": "Pa t 'kapab chaje jwèt yo. Tcheke koneksyon ou.",
     "whatDoYouPreferUpper": "KISA OU TA PREFERE?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "GENYEN 1 VÈ POU BAY", "other": "GENYEN {count} VÈ POU BAY"},
-    "winsSipsToDistribute": <String, String>{"=1": "GENYEN 1 GÒJE POU BAY", "other": "GENYEN {count} GÒJE POU BAY"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "GENYEN 1 VÈ POU BAY", "other": "GENYEN {count} VÈ POU BAY"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "GENYEN 1 GÒJE POU BAY", "other": "GENYEN {count} GÒJE POU BAY"},
     "yoNuncaUpper": "MWEN POKO JANM...",
     "rewardShop_reorderPlayers": "Chanje lòd jwè yo",
     "rewardShop_statistics": "Estatistik jwèt la",
@@ -19495,10 +20005,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Lap húzása",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Ivás!",
-    "drinkForEachMissing": "Igyál minden kimaradt válaszért",
-    "drinkingRules": "Ivási szabályok",
-    "drinksHidalgos": <String, String>{"=1": "1 POHARAT ISZIK", "other": "{count} POHARAT ISZIK"},
-    "drinksSips": <String, String>{"=1": "1 KORTYOT ISZIK", "other": "{count} KORTYOT ISZIK"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Igyál minden kimaradt válaszért",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Ivási szabályok",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 POHARAT ISZIK", "other": "{count} POHARAT ISZIK"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 KORTYOT ISZIK", "other": "{count} KORTYOT ISZIK"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Ital!",
     "duplicateName": "Ez a név már létezik",
@@ -19521,7 +20035,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Felelsz vagy mersz",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Én még soha",
-    "hidalgoCount": <String, String>{"=1": "1 pohár", "other": "{count} pohár"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 pohár", "other": "{count} pohár"},
     "homeWidgetFirstLaunch": "Nyisd meg egyszer az appot a widget aktiválásához",
     "horseRaceProgressA11y": "{suit}: {position}. szakasz, összesen {total}",
     "impostorTextAllImpostorsFound": "Minden csalót megtaláltak!",
@@ -19576,7 +20091,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Szavazási eredmények",
     "impostorTextVotingTie": "Döntetlen: senki sem esik ki.",
     "lastPlayer": "Utolsó játékos",
-    "losingTeamDrinks": "A vesztes csapat iszik",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "A vesztes csapat iszik",
     "managePlayers": "Játékosok kezelése",
     "managePlayersButton": "Játékosok kezelése",
     "manageTeam": "Csapat kezelése",
@@ -19594,7 +20110,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Játékosok:",
     "playersReady": <String, String>{"=1": "1 játékos kész", "other": "{count} játékos kész"},
     "playerWon": "{player} megnyerte a játékot",
-    "preferenceExplanation": "Mindenki válaszol, a kisebbség iszik",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Mindenki válaszol, a kisebbség iszik",
     "preferenceTitle": "Melyiket választanád?",
     "previous": "Előző",
     "privacyOptionsTooltip": "Adatvédelmi lehetőségek",
@@ -19644,8 +20161,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tucat",
     "rouletteThirdDozen": "3. tucat",
     "secondsRemaining": "másodperc van hátra",
-    "selectedPlayerDrinks": "A kiválasztott játékos iszik",
-    "sipCount": <String, String>{"=1": "1 korty", "other": "{count} korty"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "A kiválasztott játékos iszik",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 korty", "other": "{count} korty"},
     "skipTimer": "Időzítő kihagyása",
     "spinRoulette": "Rulett megpörgetése",
     "startRace": "Verseny indítása",
@@ -19664,7 +20183,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Koppints a kihagyáshoz",
     "teams": "Csapatok",
     "thanksForPlaying": "Köszönjük, hogy a Wombo Combo-val játszottál!",
-    "thoseWhoDidDrink": "Aki megtette, vagy akivel megtették, iszik! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Aki megtette, vagy akivel megtették, iszik! 🍻",
     "timeUp": "Lejárt az idő!",
     "truthTitle": "Felelsz",
     "truthUpper": "FELELSZ",
@@ -19815,8 +20335,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Várj...",
     "webLoadGamesFailed": "Nem sikerült betölteni a játékokat. Ellenőrizze a kapcsolatot.",
     "whatDoYouPreferUpper": "MELYIKET VÁLASZTANÁD?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "1 POHARAT NYER KIOSZTÁSRA", "other": "{count} POHARAT NYER KIOSZTÁSRA"},
-    "winsSipsToDistribute": <String, String>{"=1": "1 KORTYOT NYER KIOSZTÁSRA", "other": "{count} KORTYOT NYER KIOSZTÁSRA"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "1 POHARAT NYER KIOSZTÁSRA", "other": "{count} POHARAT NYER KIOSZTÁSRA"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "1 KORTYOT NYER KIOSZTÁSRA", "other": "{count} KORTYOT NYER KIOSZTÁSRA"},
     "yoNuncaUpper": "ÉN MÉG SOHA",
     "rewardShop_reorderPlayers": "Játékosok sorrendjének módosítása",
     "rewardShop_statistics": "Játékstatisztikák",
@@ -19964,10 +20486,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Քարտ քաշել",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Խմի՛ր",
-    "drinkForEachMissing": "Ամեն չասածի համար խմիր",
-    "drinkingRules": "Խմելու կանոններ",
-    "drinksHidalgos": <String, String>{"=1": "ԽՄԻՐ 1 ԲԱԺԱԿ", "other": "ԽՄԻՐ {count} ԲԱԺԱԿ"},
-    "drinksSips": <String, String>{"=1": "ԽՄԻՐ 1 ԿՈՒՄ", "other": "ԽՄԻՐ {count} ԿՈՒՄ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Ամեն չասածի համար խմիր",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Խմելու կանոններ",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "ԽՄԻՐ 1 ԲԱԺԱԿ", "other": "ԽՄԻՐ {count} ԲԱԺԱԿ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "ԽՄԻՐ 1 ԿՈՒՄ", "other": "ԽՄԻՐ {count} ԿՈՒՄ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Խմի՛ր",
     "duplicateName": "Այս անունն արդեն կա",
@@ -19990,7 +20516,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Ճշմարտություն թե համարձակություն",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ես երբեք չեմ...",
-    "hidalgoCount": <String, String>{"=1": "1 բաժակ", "other": "{count} բաժակ"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 բաժակ", "other": "{count} բաժակ"},
     "homeWidgetFirstLaunch": "Բացիր հավելվածը մեկ անգամ՝ վիջեթը ակտիվացնելու համար",
     "horseRaceProgressA11y": "{suit}՝ {position}-րդ փուլը {total}-ից",
     "impostorTextAllImpostorsFound": "Բոլոր խաբեբաները գտնվեցին.",
@@ -20046,7 +20573,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Քվեարկության արդյունքները",
     "impostorTextVotingTie": "Ոչ ոք չի վերացվում.",
     "lastPlayer": "Վերջին խաղացող",
-    "losingTeamDrinks": "Պարտված թիմը խմում է",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Պարտված թիմը խմում է",
     "managePlayers": "Կառավարել խաղացողներին",
     "managePlayersButton": "Կառավարել խաղացողներին",
     "manageTeam": "Կառավարել թիմը",
@@ -20064,7 +20592,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Խաղացողներ՝",
     "playersReady": <String, String>{"=1": "1 խաղացող պատրաստ է", "other": "{count} խաղացող պատրաստ են"},
     "playerWon": "{player}-ը հաղթել է խաղը",
-    "preferenceExplanation": "Բոլորը պատասխանում են, փոքրամասնությունը խմում է",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Բոլորը պատասխանում են, փոքրամասնությունը խմում է",
     "preferenceTitle": "Ո՞րը կընտրեիր",
     "previous": "Նախորդ",
     "privacyOptionsTooltip": "Գաղտնիության ընտրանքներ",
@@ -20114,8 +20643,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-րդ տասներկյակ",
     "rouletteThirdDozen": "3-րդ տասներկյակ",
     "secondsRemaining": "վայրկյան մնաց",
-    "selectedPlayerDrinks": "Ընտրված խաղացողը խմում է",
-    "sipCount": <String, String>{"=1": "1 կում", "other": "{count} կում"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Ընտրված խաղացողը խմում է",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 կում", "other": "{count} կում"},
     "skipTimer": "Բաց թողնել ժամանակաչափը",
     "spinRoulette": "Պտտել ռուլետկան",
     "startRace": "Սկսել մրցավազքը",
@@ -20134,7 +20665,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Հպիր՝ բաց թողնելու համար",
     "teams": "Թիմեր",
     "thanksForPlaying": "Շնորհակալություն Wombo Combo խաղալու համար",
-    "thoseWhoDidDrink": "Ովքեր դա արել են կամ ում նկատմամբ դա արել են՝ խմում են! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ովքեր դա արել են կամ ում նկատմամբ դա արել են՝ խմում են! 🍻",
     "timeUp": "Ժամանակը վերջացավ",
     "truthTitle": "Ճշմարտություն",
     "truthUpper": "ՃՇՄԱՐՏՈՒԹՅՈՒՆ",
@@ -20282,8 +20814,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Սպասիր...",
     "webLoadGamesFailed": "Չհաջողվեց բեռնել խաղերը: Ստուգեք ձեր կապը:",
     "whatDoYouPreferUpper": "Ո՞ՐԸ ԿԸՆՏՐԵԻՐ",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ՇԱՀՈՒՄ ԵՍ 1 ԲԱԺԱԿ՝ ՏԱԼՈՒ ՀԱՄԱՐ", "other": "ՇԱՀՈՒՄ ԵՍ {count} ԲԱԺԱԿ՝ ՏԱԼՈՒ ՀԱՄԱՐ"},
-    "winsSipsToDistribute": <String, String>{"=1": "ՇԱՀՈՒՄ ԵՍ 1 ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ", "other": "ՇԱՀՈՒՄ ԵՍ {count} ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ՇԱՀՈՒՄ ԵՍ 1 ԲԱԺԱԿ՝ ՏԱԼՈՒ ՀԱՄԱՐ", "other": "ՇԱՀՈՒՄ ԵՍ {count} ԲԱԺԱԿ՝ ՏԱԼՈՒ ՀԱՄԱՐ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ՇԱՀՈՒՄ ԵՍ 1 ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ", "other": "ՇԱՀՈՒՄ ԵՍ {count} ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ"},
     "yoNuncaUpper": "ԵՍ ԵՐԲԵՔ ՉԵՄ...",
     "rewardShop_reorderPlayers": "Փոխել խաղացողների հերթականությունը",
     "rewardShop_statistics": "Խաղի վիճակագրություն",
@@ -20431,9 +20965,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Ambil Kartu",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Minum!",
-    "drinkForEachMissing": "Minum untuk setiap jawaban yang kurang",
-    "drinksHidalgos": <String, String>{"=1": "MINUM 1 GELAS", "other": "MINUM {count} GELAS"},
-    "drinksSips": <String, String>{"=1": "MINUM 1 TEGUK", "other": "MINUM {count} TEGUK"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Minum untuk setiap jawaban yang kurang",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "MINUM 1 GELAS", "other": "MINUM {count} GELAS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "MINUM 1 TEGUK", "other": "MINUM {count} TEGUK"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Minum!",
     "duplicateName": "Nama ini sudah ada",
@@ -20456,7 +20993,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Jujur atau Tantangan",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Aku Belum Pernah",
-    "hidalgoCount": <String, String>{"=1": "1 gelas", "other": "{count} gelas"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 gelas", "other": "{count} gelas"},
     "homeWidgetFirstLaunch": "Buka aplikasi sekali untuk mengaktifkan widget",
     "horseRaceProgressA11y": "{suit}: tahap {position} dari {total}",
     "impostorTextAllImpostorsFound": "Semua penipu ditemukan!",
@@ -20511,7 +21049,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Hasil pemungutan suara",
     "impostorTextVotingTie": "Dasi: tidak ada yang tersingkir.",
     "lastPlayer": "Pemain Terakhir",
-    "losingTeamDrinks": "Tim yang kalah minum",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Tim yang kalah minum",
     "managePlayers": "Kelola Pemain",
     "managePlayersButton": "Kelola Pemain",
     "manageTeam": "Kelola tim",
@@ -20529,7 +21068,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Pemain:",
     "playersReady": <String, String>{"=1": "1 pemain siap", "other": "{count} pemain siap"},
     "playerWon": "{player} memenangkan permainan",
-    "preferenceExplanation": "Semua menjawab, kelompok minoritas minum",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Semua menjawab, kelompok minoritas minum",
     "preferenceTitle": "Mana yang kamu pilih?",
     "previous": "Sebelumnya",
     "privacyOptionsTooltip": "Opsi privasi",
@@ -20579,8 +21119,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Lusin 2",
     "rouletteThirdDozen": "Lusin 3",
     "secondsRemaining": "detik tersisa",
-    "selectedPlayerDrinks": "Pemain yang dipilih minum",
-    "sipCount": <String, String>{"=1": "1 teguk", "other": "{count} teguk"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Pemain yang dipilih minum",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 teguk", "other": "{count} teguk"},
     "skipTimer": "Lewati Timer",
     "spinRoulette": "Putar Roulette",
     "startRace": "Mulai balapan",
@@ -20599,7 +21141,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Ketuk untuk melewati",
     "teams": "Tim",
     "thanksForPlaying": "Terima kasih sudah bermain Wombo Combo!",
-    "thoseWhoDidDrink": "Yang pernah melakukannya atau mengalaminya dari orang lain minum! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Yang pernah melakukannya atau mengalaminya dari orang lain minum! 🍻",
     "timeUp": "Waktu habis!",
     "truthTitle": "Jujur",
     "truthUpper": "JUJUR",
@@ -20750,8 +21293,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Tunggu...",
     "webLoadGamesFailed": "Tidak dapat memuat game. Periksa koneksi Anda.",
     "whatDoYouPreferUpper": "MANA YANG KAMU PILIH?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "MENANG 1 GELAS UNTUK DIBAGIKAN", "other": "MENANG {count} GELAS UNTUK DIBAGIKAN"},
-    "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 TEGUK UNTUK DIBAGIKAN", "other": "MENANG {count} TEGUK UNTUK DIBAGIKAN"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "MENANG 1 GELAS UNTUK DIBAGIKAN", "other": "MENANG {count} GELAS UNTUK DIBAGIKAN"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 TEGUK UNTUK DIBAGIKAN", "other": "MENANG {count} TEGUK UNTUK DIBAGIKAN"},
     "yoNuncaUpper": "AKU BELUM PERNAH",
     "rewardShop_reorderPlayers": "Ubah urutan pemain",
     "rewardShop_statistics": "Statistik permainan",
@@ -20900,10 +21445,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Were kaadị",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Ṅụọ ya!",
-    "drinkForEachMissing": "Ṅụọ maka nke ọ bụla ị hapụrụ",
-    "drinkingRules": "Iwu ịṅụ mmanya",
-    "drinksHidalgos": <String, String>{"=1": "ṄỤỌ IKO 1", "other": "ṄỤỌ IKO {count}"},
-    "drinksSips": <String, String>{"=1": "ṄỤỌ ỌṄỤṄỤ NTA 1", "other": "ṄỤỌ ỌṄỤṄỤ NTA {count}"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Ṅụọ maka nke ọ bụla ị hapụrụ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Iwu ịṅụ mmanya",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "ṄỤỌ IKO 1", "other": "ṄỤỌ IKO {count}"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "ṄỤỌ ỌṄỤṄỤ NTA 1", "other": "ṄỤỌ ỌṄỤṄỤ NTA {count}"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Ṅụọ!",
     "duplicateName": "Aha a adịlarị",
@@ -20926,7 +21475,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Eziokwu ma ọ bụ ịma aka",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ọ dịghị mgbe m...",
-    "hidalgoCount": <String, String>{"=1": "iko 1", "other": "iko {count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "iko 1", "other": "iko {count}"},
     "homeWidgetFirstLaunch": "Mepee ngwa ahụ otu ugboro iji rụọ ọrụ widget",
     "horseRaceProgressA11y": "{suit}: agba {position} n'ime {total}",
     "impostorTextAllImpostorsFound": "Ahụrụ ndị aghụghọ niile!",
@@ -20981,7 +21531,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Nsonaazụ ịtụ vootu",
     "impostorTextVotingTie": "Tie: Ọ dịghị onye a na-ewepụ.",
     "lastPlayer": "Onye egwuregwu ikpeazụ",
-    "losingTeamDrinks": "Ndị otu meriri emeri na-aṅụ mmanya",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ndị otu meriri emeri na-aṅụ mmanya",
     "managePlayers": "Jikwaa ndị egwuregwu",
     "managePlayersButton": "Jikwaa ndị egwuregwu",
     "manageTeam": "Jikwaa otu",
@@ -20999,7 +21550,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Ndị egwuregwu:",
     "playersReady": <String, String>{"=1": "onye egwuregwu 1 dị njikere", "other": "ndị egwuregwu {count} dị njikere"},
     "playerWon": "{player} emeriela egwuregwu ahụ",
-    "preferenceExplanation": "Onye ọ bụla zaa; ndị pere mpe ṅụọ",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Onye ọ bụla zaa; ndị pere mpe ṅụọ",
     "preferenceTitle": "Kedu nke ị ga-ahọrọ?",
     "previous": "Nke gara aga",
     "privacyOptionsTooltip": "Nhọrọ nzuzo",
@@ -21049,8 +21601,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Dozen nke 2",
     "rouletteThirdDozen": "Dozen nke 3",
     "secondsRemaining": "sekọnd fọdụrụ",
-    "selectedPlayerDrinks": "Onye egwuregwu ahọpụtara ṅụọ",
-    "sipCount": <String, String>{"=1": "otu ọṅụṅụ nta", "other": "ọṅụṅụ nta {count}"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Onye egwuregwu ahọpụtara ṅụọ",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "otu ọṅụṅụ nta", "other": "ọṅụṅụ nta {count}"},
     "skipTimer": "Gafee ngụ oge",
     "spinRoulette": "Tụgharịa roulette",
     "startRace": "Malite ọsọ",
@@ -21069,7 +21623,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Pịa iji gafee",
     "teams": "Otu",
     "thanksForPlaying": "Daalụ maka igwu Wombo Combo!",
-    "thoseWhoDidDrink": "Ndị mere ya ma ọ bụ ndị e mere ya ṅụọ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ndị mere ya ma ọ bụ ndị e mere ya ṅụọ! 🍻",
     "timeUp": "Oge agwụla!",
     "truthTitle": "Eziokwu",
     "truthUpper": "EZIOKWU",
@@ -21217,8 +21772,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Chere...",
     "webLoadGamesFailed": "Enweghị ike ibunye egwuregwu. Lelee njikọ gị.",
     "whatDoYouPreferUpper": "KEDU NKE Ị GA-AHỌRỌ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "MERIE IKO 1 IJI KESA", "other": "MERIE IKO {count} IJI KESA"},
-    "winsSipsToDistribute": <String, String>{"=1": "MERIE ỌṄỤṄỤ NTA 1 IJI KESA", "other": "MERIE ỌṄỤṄỤ NTA {count} IJI KESA"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "MERIE IKO 1 IJI KESA", "other": "MERIE IKO {count} IJI KESA"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "MERIE ỌṄỤṄỤ NTA 1 IJI KESA", "other": "MERIE ỌṄỤṄỤ NTA {count} IJI KESA"},
     "yoNuncaUpper": "Ọ DỊGHỊ MGBE M...",
     "rewardShop_reorderPlayers": "Hazigharịa usoro ndị egwuregwu",
     "rewardShop_statistics": "Ọnụọgụ egwuregwu",
@@ -21366,10 +21923,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Draga spil",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Drekktu!",
-    "drinkForEachMissing": "Drekktu fyrir hvert svar sem vantar",
-    "drinkingRules": "Drykkjureglur",
-    "drinksHidalgos": <String, String>{"one": "DREKKUR {count} GLAS", "other": "DREKKUR {count} GLÖS"},
-    "drinksSips": <String, String>{"one": "DREKKUR {count} SOPA", "other": "DREKKUR {count} SOPA"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Drekktu fyrir hvert svar sem vantar",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drykkjureglur",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"one": "DREKKUR {count} GLAS", "other": "DREKKUR {count} GLÖS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"one": "DREKKUR {count} SOPA", "other": "DREKKUR {count} SOPA"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Drykkur!",
     "duplicateName": "Þetta nafn er þegar til",
@@ -21392,7 +21953,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Sannleikur eða áskorun",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ég hef aldrei",
-    "hidalgoCount": <String, String>{"one": "{count} glas", "other": "{count} glös"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} glas", "other": "{count} glös"},
     "homeWidgetFirstLaunch": "Opnaðu appið einu sinni til að virkja græjuna",
     "horseRaceProgressA11y": "{suit}: áfangi {position} af {total}",
     "impostorTextAllImpostorsFound": "Allir svikarar fundust!",
@@ -21447,7 +22009,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Niðurstöður atkvæðagreiðslu",
     "impostorTextVotingTie": "Jafntefli: enginn er felldur.",
     "lastPlayer": "Síðasti leikmaður",
-    "losingTeamDrinks": "Liðið sem tapar drekkur",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Liðið sem tapar drekkur",
     "managePlayers": "Stjórna leikmönnum",
     "managePlayersButton": "Stjórna leikmönnum",
     "manageTeam": "Stjórna liði",
@@ -21465,7 +22028,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Leikmenn:",
     "playersReady": <String, String>{"one": "{count} leikmaður tilbúinn", "other": "{count} leikmenn tilbúnir"},
     "playerWon": "{player} vann leikinn",
-    "preferenceExplanation": "Allir svara, minnihlutinn drekkur",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Allir svara, minnihlutinn drekkur",
     "preferenceTitle": "Hvort myndir þú frekar?",
     "previous": "Fyrri",
     "privacyOptionsTooltip": "Friðhelgisvalkostir",
@@ -21515,8 +22079,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tylft",
     "rouletteThirdDozen": "3. tylft",
     "secondsRemaining": "sekúndur eftir",
-    "selectedPlayerDrinks": "Valdi leikmaðurinn drekkur",
-    "sipCount": <String, String>{"one": "{count} sopi", "other": "{count} sopar"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Valdi leikmaðurinn drekkur",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} sopi", "other": "{count} sopar"},
     "skipTimer": "Sleppa tímamæli",
     "spinRoulette": "Snúa rúllettu",
     "startRace": "Hefja keppni",
@@ -21535,7 +22101,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Pikkaðu til að sleppa",
     "teams": "Lið",
     "thanksForPlaying": "Takk fyrir að spila Wombo Combo!",
-    "thoseWhoDidDrink": "Þeir sem hafa gert það eða upplifað að það hafi verið gert við þá drekka! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Þeir sem hafa gert það eða upplifað að það hafi verið gert við þá drekka! 🍻",
     "timeUp": "Tíminn er búinn!",
     "truthTitle": "Sannleikur",
     "truthUpper": "SANNLEIKUR",
@@ -21679,8 +22246,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Bíddu...",
     "webLoadGamesFailed": "Gat ekki hlaðið leikjum. Athugaðu tenginguna þína.",
     "whatDoYouPreferUpper": "HVORT MYNDIR ÞÚ FREKAR?",
-    "winsHidalgosToDistribute": <String, String>{"one": "VINNUR {count} GLAS TIL AÐ DREIFA", "other": "VINNUR {count} GLÖS TIL AÐ DREIFA"},
-    "winsSipsToDistribute": <String, String>{"one": "VINNUR {count} SOPA TIL AÐ DREIFA", "other": "VINNUR {count} SOPA TIL AÐ DREIFA"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"one": "VINNUR {count} GLAS TIL AÐ DREIFA", "other": "VINNUR {count} GLÖS TIL AÐ DREIFA"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"one": "VINNUR {count} SOPA TIL AÐ DREIFA", "other": "VINNUR {count} SOPA TIL AÐ DREIFA"},
     "yoNuncaUpper": "ÉG HEF ALDREI",
     "rewardShop_reorderPlayers": "Breyta röð leikmanna",
     "rewardShop_statistics": "Leikjatölfræði",
@@ -21828,9 +22397,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Pesca Carta",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Si beve!",
-    "drinkForEachMissing": "Bevi per ogni risposta mancante",
-    "drinksHidalgos": <String, String>{"=1": "BEVI 1 BICCHIERE", "other": "BEVI {count} BICCHIERI"},
-    "drinksSips": <String, String>{"=1": "BEVI 1 SORSO", "other": "BEVI {count} SORSI"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Bevi per ogni risposta mancante",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "BEVI 1 BICCHIERE", "other": "BEVI {count} BICCHIERI"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "BEVI 1 SORSO", "other": "BEVI {count} SORSI"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Bevanda!",
     "duplicateName": "Questo nome esiste già",
@@ -21853,7 +22425,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Obbligo o Verità",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Non ho mai",
-    "hidalgoCount": <String, String>{"=1": "1 bicchiere", "other": "{count} bicchieri"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 bicchiere", "other": "{count} bicchieri"},
     "homeWidgetFirstLaunch": "Apri l'app una volta per attivare il widget",
     "horseRaceProgressA11y": "{suit}: tappa {position} di {total}",
     "impostorTextAllImpostorsFound": "Tutti gli impostori sono stati scoperti!",
@@ -21910,7 +22483,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Risultati della votazione",
     "impostorTextVotingTie": "Pareggio: nessuno viene eliminato.",
     "lastPlayer": "Ultimo Giocatore",
-    "losingTeamDrinks": "La squadra perdente beve",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "La squadra perdente beve",
     "managePlayers": "Gestione Giocatori",
     "managePlayersButton": "Gestisci Giocatori",
     "manageTeam": "Gestisci squadra",
@@ -21928,7 +22502,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Giocatori:",
     "playersReady": <String, String>{"=1": "1 giocatore pronto", "other": "{count} giocatori pronti"},
     "playerWon": "{player} ha vinto la partita",
-    "preferenceExplanation": "Tutti rispondono, la minoranza beve",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Tutti rispondono, la minoranza beve",
     "preferenceTitle": "Cosa preferisci?",
     "previous": "Precedente",
     "privacyOptionsTooltip": "Opzioni sulla privacy",
@@ -21978,8 +22553,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2ª dozzina",
     "rouletteThirdDozen": "3ª dozzina",
     "secondsRemaining": "secondi rimanenti",
-    "selectedPlayerDrinks": "Il giocatore scelto beve",
-    "sipCount": <String, String>{"=1": "1 sorso", "other": "{count} sorsi"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Il giocatore scelto beve",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 sorso", "other": "{count} sorsi"},
     "skipTimer": "Salta il conto alla rovescia",
     "spinRoulette": "Gira Roulette",
     "startRace": "Inizia corsa",
@@ -21998,7 +22575,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tocca per saltare",
     "teams": "Squadre",
     "thanksForPlaying": "Grazie per aver giocato a Wombo Combo!",
-    "thoseWhoDidDrink": "Chi l'ha fatto o l'ha subìto beve! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Chi l'ha fatto o l'ha subìto beve! 🍻",
     "timeUp": "Tempo scaduto!",
     "truthTitle": "Verità",
     "truthUpper": "VERITÀ",
@@ -22135,8 +22713,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Aspetta...",
     "webLoadGamesFailed": "Impossibile caricare i giochi. Controlla la tua connessione.",
     "whatDoYouPreferUpper": "COSA PREFERISCI?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "VINCE 1 BICCHIERE DA DISTRIBUIRE", "other": "VINCE {count} BICCHIERI DA DISTRIBUIRE"},
-    "winsSipsToDistribute": <String, String>{"=1": "VINCE 1 SORSO DA DISTRIBUIRE", "other": "VINCE {count} SORSI DA DISTRIBUIRE"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "VINCE 1 BICCHIERE DA DISTRIBUIRE", "other": "VINCE {count} BICCHIERI DA DISTRIBUIRE"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "VINCE 1 SORSO DA DISTRIBUIRE", "other": "VINCE {count} SORSI DA DISTRIBUIRE"},
     "yoNuncaUpper": "NON HO MAI",
     "rewardShop_reorderPlayers": "Cambiare l'ordine",
     "rewardShop_statistics": "Statistiche di gioco",
@@ -22284,9 +22864,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "カードを引く",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "飲もう！",
-    "drinkForEachMissing": "言えなかった数だけ飲む",
-    "drinksHidalgos": <String, String>{"=1": "1杯飲む", "other": "{count}杯飲む"},
-    "drinksSips": <String, String>{"=1": "1口飲む", "other": "{count}口飲む"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "言えなかった数だけ飲む",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1杯飲む", "other": "{count}杯飲む"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1口飲む", "other": "{count}口飲む"},
     if (includesDrinkingPrompts)
       "drinkTitle": "ドリンク！",
     "duplicateName": "この名前はすでに存在します",
@@ -22309,7 +22892,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "真実か挑戦か",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "一度もしたことない",
-    "hidalgoCount": <String, String>{"=1": "1杯", "other": "{count}杯"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1杯", "other": "{count}杯"},
     "homeWidgetFirstLaunch": "ウィジェットを有効にするには、アプリを一度開いてください",
     "horseRaceProgressA11y": "{suit}：全{total}段階中、{position}段階目",
     "impostorTextAllImpostorsFound": "すべてのインポスターを見つけました！",
@@ -22363,7 +22947,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "投票結果",
     "impostorTextVotingTie": "同票：誰も追放されません。",
     "lastPlayer": "最後のプレイヤー",
-    "losingTeamDrinks": "負けたチームが飲む",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "負けたチームが飲む",
     "managePlayers": "プレイヤー管理",
     "managePlayersButton": "プレイヤーを管理",
     "manageTeam": "チームを管理",
@@ -22381,7 +22966,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "プレイヤー：",
     "playersReady": <String, String>{"=1": "1人準備完了", "other": "{count}人準備完了"},
     "playerWon": "{player}がゲームに勝ちました",
-    "preferenceExplanation": "全員回答し、少数派が飲む",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "全員回答し、少数派が飲む",
     "preferenceTitle": "どっちを選ぶ？",
     "previous": "前へ",
     "privacyOptionsTooltip": "プライバシーオプション",
@@ -22431,8 +23017,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "第2ダース",
     "rouletteThirdDozen": "第3ダース",
     "secondsRemaining": "秒残り",
-    "selectedPlayerDrinks": "選ばれたプレイヤーが飲む",
-    "sipCount": <String, String>{"=1": "1口", "other": "{count}口"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "選ばれたプレイヤーが飲む",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1口", "other": "{count}口"},
     "skipTimer": "タイマーをスキップ",
     "spinRoulette": "ルーレットを回す",
     "startRace": "レース開始",
@@ -22451,7 +23039,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "タップしてスキップ",
     "teams": "チーム",
     "thanksForPlaying": "Wombo Comboを遊んでくれてありがとう！",
-    "thoseWhoDidDrink": "やったことがある人も、されたことがある人も飲む！🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "やったことがある人も、されたことがある人も飲む！🍻",
     "timeUp": "時間切れ！",
     "truthTitle": "真実",
     "truthUpper": "真実",
@@ -22569,8 +23158,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "待って…",
     "webLoadGamesFailed": "ゲームをロードできませんでした。接続を確認してください。",
     "whatDoYouPreferUpper": "どっちを選ぶ？",
-    "winsHidalgosToDistribute": <String, String>{"=1": "配る1杯を獲得", "other": "配る{count}杯を獲得"},
-    "winsSipsToDistribute": <String, String>{"=1": "配る1口を獲得", "other": "配る{count}口を獲得"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "配る1杯を獲得", "other": "配る{count}杯を獲得"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "配る1口を獲得", "other": "配る{count}口を獲得"},
     "yoNuncaUpper": "一度もしたことない",
     "rewardShop_reorderPlayers": "プレイヤーの順番を変更",
     "rewardShop_statistics": "ゲーム統計",
@@ -22719,10 +23310,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Jupuk kertu",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Entèkna ombenmu!",
-    "drinkForEachMissing": "Ngombe kanggo saben sing ora kesebut",
-    "drinkingRules": "Aturan ngombé alkohol",
-    "drinksHidalgos": <String, String>{"=1": "NGOMBE 1 GELAS", "other": "NGOMBE {count} GELAS"},
-    "drinksSips": <String, String>{"=1": "NGOMBE 1 SRUPUT", "other": "NGOMBE {count} SRUPUT"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Ngombe kanggo saben sing ora kesebut",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Aturan ngombé alkohol",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "NGOMBE 1 GELAS", "other": "NGOMBE {count} GELAS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "NGOMBE 1 SRUPUT", "other": "NGOMBE {count} SRUPUT"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Ngombe!",
     "duplicateName": "Jeneng iki wis ana",
@@ -22745,7 +23340,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Jujur utawa tantangan",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Aku durung tau...",
-    "hidalgoCount": <String, String>{"=1": "1 gelas", "other": "{count} gelas"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 gelas", "other": "{count} gelas"},
     "homeWidgetFirstLaunch": "Bukak aplikasi sapisan kanggo ngaktifake widget",
     "horseRaceProgressA11y": "{suit}: tahap {position} saka {total}",
     "impostorTextAllImpostorsFound": "Kabeh impostor ditemokake!",
@@ -22800,7 +23396,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Hasil voting",
     "impostorTextVotingTie": "Tie: ora ana sing diilangi.",
     "lastPlayer": "Pemain pungkasan",
-    "losingTeamDrinks": "Tim sing kalah ngombe",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Tim sing kalah ngombe",
     "managePlayers": "Atur pemain",
     "managePlayersButton": "Atur pemain",
     "manageTeam": "Atur tim",
@@ -22818,7 +23415,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Pemain:",
     "playersReady": <String, String>{"=1": "1 pemain siap", "other": "{count} pemain siap"},
     "playerWon": "{player} menang game iki",
-    "preferenceExplanation": "Kabeh wong mangsuli; kelompok sing luwih sithik ngombe",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Kabeh wong mangsuli; kelompok sing luwih sithik ngombe",
     "preferenceTitle": "Kowe luwih milih endi?",
     "previous": "Sadurunge",
     "privacyOptionsTooltip": "Pilihan privasi",
@@ -22868,8 +23466,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Lusin 2",
     "rouletteThirdDozen": "Lusin 3",
     "secondsRemaining": "detik isih ana",
-    "selectedPlayerDrinks": "Pemain sing dipilih ngombe",
-    "sipCount": <String, String>{"=1": "1 sruput", "other": "{count} sruput"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Pemain sing dipilih ngombe",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 sruput", "other": "{count} sruput"},
     "skipTimer": "Liwati timer",
     "spinRoulette": "Puter roulette",
     "startRace": "Miwiti balapan",
@@ -22888,7 +23488,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tutul kanggo ngliwati",
     "teams": "Tim",
     "thanksForPlaying": "Matur nuwun wis main Wombo Combo!",
-    "thoseWhoDidDrink": "Sing WIS tau nindakake ngombe! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Sing WIS tau nindakake ngombe! 🍻",
     "timeUp": "Wektu entek!",
     "truthTitle": "Jujur",
     "truthUpper": "JUJUR",
@@ -23035,8 +23636,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Enteni...",
     "webLoadGamesFailed": "Ora bisa mbukak game. Priksa sambungan sampeyan.",
     "whatDoYouPreferUpper": "KOWE LUWIH MILIH ENDI?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "MENANG 1 GELAS KANGGO DIBAGI", "other": "MENANG {count} GELAS KANGGO DIBAGI"},
-    "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 SRUPUT KANGGO DIBAGI", "other": "MENANG {count} SRUPUT KANGGO DIBAGI"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "MENANG 1 GELAS KANGGO DIBAGI", "other": "MENANG {count} GELAS KANGGO DIBAGI"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 SRUPUT KANGGO DIBAGI", "other": "MENANG {count} SRUPUT KANGGO DIBAGI"},
     "yoNuncaUpper": "AKU DURUNG TAU...",
     "rewardShop_reorderPlayers": "Ganti urutan pemain",
     "rewardShop_statistics": "Statistik dolanan",
@@ -23185,10 +23788,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "აიღე კარტი",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "დალიე!",
-    "drinkForEachMissing": "დალიე თითო გამოტოვებულზე",
-    "drinkingRules": "დალევის წესები",
-    "drinksHidalgos": <String, String>{"=1": "დალიე 1 ჭიქა", "other": "დალიე {count} ჭიქა"},
-    "drinksSips": <String, String>{"=1": "დალიე 1 ყლუპი", "other": "დალიე {count} ყლუპი"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "დალიე თითო გამოტოვებულზე",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "დალევის წესები",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "დალიე 1 ჭიქა", "other": "დალიე {count} ჭიქა"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "დალიე 1 ყლუპი", "other": "დალიე {count} ყლუპი"},
     if (includesDrinkingPrompts)
       "drinkTitle": "დალიე!",
     "duplicateName": "ეს სახელი უკვე არსებობს",
@@ -23211,7 +23818,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "სიმართლე თუ მოქმედება",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "მე არასდროს...",
-    "hidalgoCount": <String, String>{"=1": "1 ჭიქა", "other": "{count} ჭიქა"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ჭიქა", "other": "{count} ჭიქა"},
     "homeWidgetFirstLaunch": "ვიჯეტის გასააქტიურებლად აპი ერთხელ გახსენი",
     "horseRaceProgressA11y": "{suit}: ეტაპი {position} / {total}",
     "impostorTextAllImpostorsFound": "ყველა მატყუარა იპოვეს!",
@@ -23266,7 +23874,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ხმის მიცემის შედეგები",
     "impostorTextVotingTie": "ჰალსტუხი: არავინ გამორიცხულია.",
     "lastPlayer": "ბოლო მოთამაშე",
-    "losingTeamDrinks": "დამარცხებული გუნდი სვამს",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "დამარცხებული გუნდი სვამს",
     "managePlayers": "მოთამაშეების მართვა",
     "managePlayersButton": "მოთამაშეების მართვა",
     "manageTeam": "გუნდის მართვა",
@@ -23284,7 +23893,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "მოთამაშეები:",
     "playersReady": <String, String>{"=1": "1 მოთამაშე მზადაა", "other": "{count} მოთამაშე მზადაა"},
     "playerWon": "{player}-მა მოიგო თამაში",
-    "preferenceExplanation": "ყველა პასუხობს, უმცირესობა სვამს",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ყველა პასუხობს, უმცირესობა სვამს",
     "preferenceTitle": "რას აირჩევდი?",
     "previous": "წინა",
     "privacyOptionsTooltip": "კონფიდენციალურობის პარამეტრები",
@@ -23334,8 +23944,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "მე-2 თორმეტეული",
     "rouletteThirdDozen": "მე-3 თორმეტეული",
     "secondsRemaining": "წამი დარჩა",
-    "selectedPlayerDrinks": "არჩეული მოთამაშე სვამს",
-    "sipCount": <String, String>{"=1": "1 ყლუპი", "other": "{count} ყლუპი"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "არჩეული მოთამაშე სვამს",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ყლუპი", "other": "{count} ყლუპი"},
     "skipTimer": "ტაიმერის გამოტოვება",
     "spinRoulette": "დაატრიალე რულეტკა",
     "startRace": "დაიწყე რბოლა",
@@ -23354,7 +23966,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "დააჭირე გამოსატოვებლად",
     "teams": "გუნდები",
     "thanksForPlaying": "მადლობა Wombo Combo-ს თამაშისთვის!",
-    "thoseWhoDidDrink": "ვინც ეს გააკეთა ან ვისაც ეს გაუკეთეს, სვამს! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "ვინც ეს გააკეთა ან ვისაც ეს გაუკეთეს, სვამს! 🍻",
     "timeUp": "დრო ამოიწურა!",
     "truthTitle": "სიმართლე",
     "truthUpper": "სიმართლე",
@@ -23501,8 +24114,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "მოიცადე...",
     "webLoadGamesFailed": "თამაშების ჩატვირთვა ვერ მოხერხდა. შეამოწმეთ თქვენი კავშირი.",
     "whatDoYouPreferUpper": "რას აირჩევდი?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "იგებ 1 ჭიქას გასაცემად", "other": "იგებ {count} ჭიქას გასაცემად"},
-    "winsSipsToDistribute": <String, String>{"=1": "იგებ 1 ყლუპს გასაცემად", "other": "იგებ {count} ყლუპს გასაცემად"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "იგებ 1 ჭიქას გასაცემად", "other": "იგებ {count} ჭიქას გასაცემად"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "იგებ 1 ყლუპს გასაცემად", "other": "იგებ {count} ყლუპს გასაცემად"},
     "yoNuncaUpper": "მე არასდროს...",
     "rewardShop_reorderPlayers": "მოთამაშეების რიგის შეცვლა",
     "rewardShop_statistics": "თამაშის სტატისტიკა",
@@ -23650,10 +24265,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Карта алу",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Ішіп жібер!",
-    "drinkForEachMissing": "Айта алмаған әрқайсысы үшін іш",
-    "drinkingRules": "Ішімдік ішу ережелері",
-    "drinksHidalgos": <String, String>{"=1": "1 СТАҚАН ІШ", "other": "{count} СТАҚАН ІШ"},
-    "drinksSips": <String, String>{"=1": "1 ЖҰТЫМ ІШ", "other": "{count} ЖҰТЫМ ІШ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Айта алмаған әрқайсысы үшін іш",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Ішімдік ішу ережелері",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 СТАҚАН ІШ", "other": "{count} СТАҚАН ІШ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ЖҰТЫМ ІШ", "other": "{count} ЖҰТЫМ ІШ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Іш!",
     "duplicateName": "Бұл ат бұрыннан бар",
@@ -23676,7 +24295,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Шындық па, батылдық па",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Мен ешқашан...",
-    "hidalgoCount": <String, String>{"=1": "1 стақан", "other": "{count} стақан"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 стақан", "other": "{count} стақан"},
     "homeWidgetFirstLaunch": "Виджетті іске қосу үшін қолданбаны бір рет аш",
     "horseRaceProgressA11y": "{suit}: {total} кезеңнің {position}-кезеңі",
     "impostorTextAllImpostorsFound": "Барлық алаяқтар табылды!",
@@ -23731,7 +24351,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Дауыс беру нәтижелері",
     "impostorTextVotingTie": "Галстук: ешкім жойылған жоқ.",
     "lastPlayer": "Соңғы ойыншы",
-    "losingTeamDrinks": "Жеңілген команда ішеді",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Жеңілген команда ішеді",
     "managePlayers": "Ойыншыларды басқару",
     "managePlayersButton": "Ойыншыларды басқару",
     "manageTeam": "Топты басқару",
@@ -23749,7 +24370,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Ойыншылар:",
     "playersReady": <String, String>{"=1": "1 ойыншы дайын", "other": "{count} ойыншы дайын"},
     "playerWon": "{player} ойында жеңді",
-    "preferenceExplanation": "Барлығы жауап береді, азшылық ішеді",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Барлығы жауап береді, азшылық ішеді",
     "preferenceTitle": "Қайсысын таңдайсың?",
     "previous": "Алдыңғы",
     "privacyOptionsTooltip": "Құпиялық опциялары",
@@ -23799,8 +24421,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-ондық",
     "rouletteThirdDozen": "3-ондық",
     "secondsRemaining": "секунд қалды",
-    "selectedPlayerDrinks": "Таңдалған ойыншы ішеді",
-    "sipCount": <String, String>{"=1": "1 жұтым", "other": "{count} жұтым"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Таңдалған ойыншы ішеді",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 жұтым", "other": "{count} жұтым"},
     "skipTimer": "Таймерді өткізіп жіберу",
     "spinRoulette": "Рулетканы айналдыру",
     "startRace": "Жарысты бастау",
@@ -23819,7 +24443,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Өткізу үшін түрт",
     "teams": "Командалар",
     "thanksForPlaying": "Wombo Combo ойнағандарыңызға рақмет!",
-    "thoseWhoDidDrink": "Мұны істегендер немесе басынан өткергендер ішеді! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Мұны істегендер немесе басынан өткергендер ішеді! 🍻",
     "timeUp": "Уақыт бітті!",
     "truthTitle": "Шындық",
     "truthUpper": "ШЫНДЫҚ",
@@ -23964,8 +24589,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Күт...",
     "webLoadGamesFailed": "Ойындар жүктелмеді. Байланысты тексеріңіз.",
     "whatDoYouPreferUpper": "ҚАЙСЫСЫН ТАҢДАЙСЫҢ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ТАРАТУҒА 1 СТАҚАН ҰТАДЫ", "other": "ТАРАТУҒА {count} СТАҚАН ҰТАДЫ"},
-    "winsSipsToDistribute": <String, String>{"=1": "ТАРАТУҒА 1 ЖҰТЫМ ҰТАДЫ", "other": "ТАРАТУҒА {count} ЖҰТЫМ ҰТАДЫ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ТАРАТУҒА 1 СТАҚАН ҰТАДЫ", "other": "ТАРАТУҒА {count} СТАҚАН ҰТАДЫ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ТАРАТУҒА 1 ЖҰТЫМ ҰТАДЫ", "other": "ТАРАТУҒА {count} ЖҰТЫМ ҰТАДЫ"},
     "yoNuncaUpper": "МЕН ЕШҚАШАН...",
     "rewardShop_reorderPlayers": "Ойыншылардың ретін өзгерту",
     "rewardShop_statistics": "Ойын статистикасы",
@@ -24115,10 +24742,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Kortimik tigusigit",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Imerit!",
-    "drinkForEachMissing": "Ataaseq amigaatigigukku imerit",
-    "drinkingRules": "Imigassartornermut malittarisassat",
-    "drinksHidalgos": <String, String>{"=1": "IMERFIK 1 NUNGULLUGU IMERUK", "other": "IMERFIIT {count} NUNGULLUGIT IMERUK"},
-    "drinksSips": <String, String>{"=1": "ATAASIARLUNI IMERIT", "other": "{count}-RIARLUNI IMERIT"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Ataaseq amigaatigigukku imerit",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Imigassartornermut malittarisassat",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "IMERFIK 1 NUNGULLUGU IMERUK", "other": "IMERFIIT {count} NUNGULLUGIT IMERUK"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "ATAASIARLUNI IMERIT", "other": "{count}-RIARLUNI IMERIT"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Imerit!",
     "duplicateName": "Ateq taanna pioreerpoq",
@@ -24141,7 +24772,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Ilumoortoq imaluunniit Unammilligassaq",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Suliarisimanngisaannarpunga...",
-    "hidalgoCount": <String, String>{"=1": "imerfik 1", "other": "imerfiit {count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "imerfik 1", "other": "imerfiit {count}"},
     "homeWidgetFirstLaunch": "Widgeti atulersinniarlugu appi ataasiarlugu ammaruk",
     "horseRaceProgressA11y": "{suit}: immikkoortoq {position} / {total}",
     "impostorTextAllImpostorsFound": "Peqquserlussimasut tamarmik nassaarineqarput!",
@@ -24200,7 +24832,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Qinersinermi inernerit",
     "impostorTextVotingTie": "Tie: kialluunniit eliminateqanngilaq.",
     "lastPlayer": "Pinnguartoq Kingulleq",
-    "losingTeamDrinks": "Holdi ajorsartoq imissaaq",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Holdi ajorsartoq imissaaq",
     "managePlayers": "Pinnguartut Aqutsukkit",
     "managePlayersButton": "Pinnguartut Aqutsukkit",
     "manageTeam": "Holdi aqullugu",
@@ -24218,7 +24851,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Pinnguartut:",
     "playersReady": <String, String>{"=1": "pinnguartoq 1 piareerpoq", "other": "pinnguartut {count} piareerput"},
     "playerWon": "{player} pinnguaammi ajugaavoq",
-    "preferenceExplanation": "Tamarmik akissapput, ikinnerussuteqartut imissapput",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Tamarmik akissapput, ikinnerussuteqartut imissapput",
     "preferenceTitle": "Suna toqqassavit?",
     "previous": "Siuliani",
     "privacyOptionsTooltip": "Inuttut periarfissat",
@@ -24268,8 +24902,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "12-it aappaat",
     "rouletteThirdDozen": "12-it pingajuat",
     "secondsRemaining": "sekundit sinneruttut",
-    "selectedPlayerDrinks": "Pinnguartoq toqqagaq imissaaq",
-    "sipCount": <String, String>{"=1": "imerneq 1", "other": "imernerit {count}"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Pinnguartoq toqqagaq imissaaq",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "imerneq 1", "other": "imernerit {count}"},
     "skipTimer": "Timeri qaangiinnaruk",
     "spinRoulette": "Roulette Kaavitiguk",
     "startRace": "Sukkaniunneq aallartiguk",
@@ -24288,7 +24924,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Qaangiinnarniarlugu tooruk",
     "teams": "Holdit",
     "thanksForPlaying": "Wombo Combo pinnguaqatigigassi qujanaq!",
-    "thoseWhoDidDrink": "Taamaaliorsimasut imaluunniit taamaaliorfigineqarsimasut imissapput! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Taamaaliorsimasut imaluunniit taamaaliorfigineqarsimasut imissapput! 🍻",
     "timeUp": "Piffissaq naavoq!",
     "truthTitle": "Ilumoortoq",
     "truthUpper": "ILUMOORTOQ",
@@ -24449,14 +25086,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Utaqqigit...",
     "webLoadGamesFailed": "Spillit ikkussinnaanngilai. Attaveqarnerit misissukkit.",
     "whatDoYouPreferUpper": "SUNA TOQQASSAVIT?",
-    "winsHidalgosToDistribute": <String, String>{
-      "=1": "IMERFIMMIK 1-MIK TUNNIUSSASSAMIK AJUGAAVOQ",
-      "other": "IMERFINNIK {count}-NIK TUNNIUSSASSAMIK AJUGAAVOQ"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "=1": "IMERNERMIK 1-MIK TUNNIUSSASSAMIK AJUGAAVOQ",
-      "other": "IMERNERNIK {count}-NIK TUNNIUSSASSAMIK AJUGAAVOQ"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "=1": "IMERFIMMIK 1-MIK TUNNIUSSASSAMIK AJUGAAVOQ",
+        "other": "IMERFINNIK {count}-NIK TUNNIUSSASSAMIK AJUGAAVOQ"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "=1": "IMERNERMIK 1-MIK TUNNIUSSASSAMIK AJUGAAVOQ",
+        "other": "IMERNERNIK {count}-NIK TUNNIUSSASSAMIK AJUGAAVOQ"
+      },
     "yoNuncaUpper": "SULIARISIMANNGISAANNARPUNGA...",
     "rewardShop_reorderPlayers": "Spillertut tulleriinnerat allanngortiguk",
     "rewardShop_statistics": "Spillip kisitsisitigut paasissutissartai",
@@ -24593,10 +25232,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Nyor karat",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Yee!",
-    "drinkForEachMissing": "Yee en tuguk tugul che ma ki nyor.",
-    "drinkingRules": "Ng’alekab yee",
-    "drinksHidalgos": <String, String>{"=1": "Yee kikombet agenge", "other": "Yee kikombok {count}"},
-    "drinksSips": <String, String>{"=1": "Yee funda agenge", "other": "Yee mafunda {count}"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Yee en tuguk tugul che ma ki nyor.",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Ng’alekab yee",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "Yee kikombet agenge", "other": "Yee kikombok {count}"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "Yee funda agenge", "other": "Yee mafunda {count}"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Yee!",
     "duplicateName": "Kainet ni ko mi.",
@@ -24619,7 +25262,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Imanet ak Tetut",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Matinye...",
-    "hidalgoCount": <String, String>{"=1": "kikombet agenge", "other": "kikombok {count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "kikombet agenge", "other": "kikombok {count}"},
     "horseRaceProgressA11y": "{suit}: {position} en {total}",
     "impostorTextAllImpostorsFound": "Kiginyor bik tugul che ma mi ng'alek!",
     "impostorTextAtLeastThree": "Nyolu pich somok",
@@ -24670,7 +25314,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Ng'alekab kura",
     "impostorTextVotingTie": "Kura che u agenge: ma mi chito ne kilewen.",
     "lastPlayer": "Chito ne bo let",
-    "losingTeamDrinks": "Tibisiet ne kibiir yee",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Tibisiet ne kibiir yee",
     "managePlayers": "Chob pich",
     "managePlayersButton": "Chob pich",
     "manageTeam": "Chob tibit",
@@ -24688,7 +25333,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Pich:",
     "playersReady": <String, String>{"=1": "Chito agenge ne kichob", "other": "{count} pich che kichob"},
     "playerWon": "{player} nyoru ureriet!",
-    "preferenceExplanation": "Bik tugul kong'alal; bik che ma u chang' oye.",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Bik tugul kong'alal; bik che ma u chang' oye.",
     "preferenceTitle": "Ne ne imoche?",
     "previous": "Ne bo tai",
     "privacyOptionsTooltip": "Tugukab kalyetab inye",
@@ -24726,8 +25372,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "13–24",
     "rouletteThirdDozen": "25–36",
     "secondsRemaining": "Sekondisiek che mi",
-    "selectedPlayerDrinks": "Chito ne kilewen yee",
-    "sipCount": <String, String>{"=1": "1 funda", "other": "{count} mafunda"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Chito ne kilewen yee",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 funda", "other": "{count} mafunda"},
     "skipTimer": "Tar sait",
     "spinRoulette": "Nam Roulette",
     "startRace": "Nam urerietab farasi",
@@ -24847,8 +25495,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Kany...",
     "webLoadGamesFailed": "Ma kimuch kinyoru ureriosiek. Geer lieng'it.",
     "whatDoYouPreferUpper": "NE NE IMOCHE?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "Nyor kikombet agenge si igon", "other": "Nyor kikombok {count} si igon"},
-    "winsSipsToDistribute": <String, String>{"=1": "Nyor funda agenge si igon", "other": "Nyor mafunda {count} si igon"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "Nyor kikombet agenge si igon", "other": "Nyor kikombok {count} si igon"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "Nyor funda agenge si igon", "other": "Nyor mafunda {count} si igon"},
     "yoNuncaUpper": "MATINYE...",
     "achievementTitle_filthy_rich": "Mogoriot mising",
     "rewardShop_billiards": "Mpiret ab biliadi",
@@ -24887,7 +25537,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_ice": "Kebebertab barabu ne u bogisit",
     "rewardShop_linkedPlayers": "Yomo bik che uren",
     "tapDiceToRoll": "Sapsap kete\nsi iwir",
-    "thoseWhoDidDrink": "Bik che kiya kiyoto anan che kiyachi kiyoto, koye! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Bik che kiya kiyoto anan che kiyachi kiyoto, koye! 🍻",
     "versusTextArmWrestleInfo":
       "Onde kutungwekab eunekwok en meset ne kim, onamgei eunek, ak chito tugul kotem koib eutab chito age ng'wony. Otelel en sainooto ye ogase ng'w"
       "anindo.",
@@ -25076,10 +25727,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "ទាញកាត",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "ផឹកឲ្យអស់!",
-    "drinkForEachMissing": "ផឹកមួយដងសម្រាប់រាល់យ៉ាងដែលខកខាន",
-    "drinkingRules": "ច្បាប់នៃការផឹកស្រា",
-    "drinksHidalgos": <String, String>{"=1": "ផឹក 1 កែវ", "other": "ផឹក {count} កែវ"},
-    "drinksSips": <String, String>{"=1": "ផឹក 1 ក្រេប", "other": "ផឹក {count} ក្រេប"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "ផឹកមួយដងសម្រាប់រាល់យ៉ាងដែលខកខាន",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "ច្បាប់នៃការផឹកស្រា",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "ផឹក 1 កែវ", "other": "ផឹក {count} កែវ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "ផឹក 1 ក្រេប", "other": "ផឹក {count} ក្រេប"},
     if (includesDrinkingPrompts)
       "drinkTitle": "ផឹក!",
     "duplicateName": "ឈ្មោះនេះមានរួចហើយ",
@@ -25102,7 +25757,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "សំណួរពិត ឬ ការប្រកួតប្រជែង",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ខ្ញុំមិនដែល...",
-    "hidalgoCount": <String, String>{"=1": "1 កែវ", "other": "{count} កែវ"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 កែវ", "other": "{count} កែវ"},
     "homeWidgetFirstLaunch": "បើកកម្មវិធីម្តង ដើម្បីធ្វើឲ្យវីដជិតដំណើរការ",
     "horseRaceProgressA11y": "{suit}៖ ដំណាក់កាលទី {position} ក្នុងចំណោម {total}",
     "impostorTextAllImpostorsFound": "រកឃើញអ្នកក្លែងបន្លំទាំងអស់!",
@@ -25157,7 +25813,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "លទ្ធផលបោះឆ្នោត",
     "impostorTextVotingTie": "Tie: គ្មាននរណាម្នាក់ត្រូវបានលុបចោលទេ។",
     "lastPlayer": "អ្នកលេងចុងក្រោយ",
-    "losingTeamDrinks": "ក្រុមដែលចាញ់ត្រូវផឹក",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ក្រុមដែលចាញ់ត្រូវផឹក",
     "managePlayers": "គ្រប់គ្រងអ្នកលេង",
     "managePlayersButton": "គ្រប់គ្រងអ្នកលេង",
     "manageTeam": "គ្រប់គ្រងក្រុម",
@@ -25175,7 +25832,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "អ្នកលេង៖",
     "playersReady": <String, String>{"=1": "អ្នកលេង 1 នាក់រួចរាល់", "other": "អ្នកលេង {count} នាក់រួចរាល់"},
     "playerWon": "{player} បានឈ្នះហ្គេម",
-    "preferenceExplanation": "គ្រប់គ្នាឆ្លើយ ក្រុមភាគតិចផឹក",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "គ្រប់គ្នាឆ្លើយ ក្រុមភាគតិចផឹក",
     "preferenceTitle": "តើអ្នកចង់ជ្រើសមួយណា?",
     "previous": "មុន",
     "privacyOptionsTooltip": "ជម្រើសឯកជនភាព",
@@ -25225,8 +25883,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "ដប់ពីរទី 2",
     "rouletteThirdDozen": "ដប់ពីរទី 3",
     "secondsRemaining": "វិនាទីនៅសល់",
-    "selectedPlayerDrinks": "អ្នកលេងដែលបានជ្រើសត្រូវផឹក",
-    "sipCount": <String, String>{"=1": "1 ក្រេប", "other": "{count} ក្រេប"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "អ្នកលេងដែលបានជ្រើសត្រូវផឹក",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ក្រេប", "other": "{count} ក្រេប"},
     "skipTimer": "រំលងម៉ោង",
     "spinRoulette": "បង្វិលរ៉ូឡែត",
     "startRace": "ចាប់ផ្តើមប្រណាំង",
@@ -25245,7 +25905,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ចុចដើម្បីរំលង",
     "teams": "ក្រុម",
     "thanksForPlaying": "អរគុណដែលបានលេង Wombo Combo!",
-    "thoseWhoDidDrink": "អ្នកដែលធ្លាប់ធ្វើវា ឬត្រូវគេធ្វើដាក់ ត្រូវផឹក! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "អ្នកដែលធ្លាប់ធ្វើវា ឬត្រូវគេធ្វើដាក់ ត្រូវផឹក! 🍻",
     "timeUp": "អស់ពេលហើយ!",
     "truthTitle": "សំណួរពិត",
     "truthUpper": "សំណួរពិត",
@@ -25383,8 +26044,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "រង់ចាំ...",
     "webLoadGamesFailed": "មិនអាចផ្ទុកហ្គេមបានទេ។ ពិនិត្យការតភ្ជាប់របស់អ្នក។",
     "whatDoYouPreferUpper": "តើអ្នកចង់ជ្រើសមួយណា?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ឈ្នះ 1 កែវសម្រាប់ចែក", "other": "ឈ្នះ {count} កែវសម្រាប់ចែក"},
-    "winsSipsToDistribute": <String, String>{"=1": "ឈ្នះ 1 ក្រេបសម្រាប់ចែក", "other": "ឈ្នះ {count} ក្រេបសម្រាប់ចែក"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ឈ្នះ 1 កែវសម្រាប់ចែក", "other": "ឈ្នះ {count} កែវសម្រាប់ចែក"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ឈ្នះ 1 ក្រេបសម្រាប់ចែក", "other": "ឈ្នះ {count} ក្រេបសម្រាប់ចែក"},
     "yoNuncaUpper": "ខ្ញុំមិនដែល...",
     "rewardShop_reorderPlayers": "ប្ដូរលំដាប់អ្នកលេង",
     "rewardShop_statistics": "ស្ថិតិហ្គេម",
@@ -25532,10 +26195,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "ಕಾರ್ಡ್ ಎಳೆಯಿರಿ",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "ಪೂರ್ತಿ ಕುಡಿ!",
-    "drinkForEachMissing": "ತಪ್ಪಿಸಿದ ಪ್ರತಿಯೊಂದಕ್ಕೂ ಕುಡಿ",
-    "drinkingRules": "ಮದ್ಯಪಾನದ ನಿಯಮಗಳು",
-    "drinksHidalgos": <String, String>{"=1": "1 ಗ್ಲಾಸ್ ಕುಡಿ", "other": "{count} ಗ್ಲಾಸ್‌ಗಳನ್ನು ಕುಡಿ"},
-    "drinksSips": <String, String>{"=1": "1 ಗುಟುಕು ಕುಡಿ", "other": "{count} ಗುಟುಕುಗಳನ್ನು ಕುಡಿ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "ತಪ್ಪಿಸಿದ ಪ್ರತಿಯೊಂದಕ್ಕೂ ಕುಡಿ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "ಮದ್ಯಪಾನದ ನಿಯಮಗಳು",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ಗ್ಲಾಸ್ ಕುಡಿ", "other": "{count} ಗ್ಲಾಸ್‌ಗಳನ್ನು ಕುಡಿ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ಗುಟುಕು ಕುಡಿ", "other": "{count} ಗುಟುಕುಗಳನ್ನು ಕುಡಿ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "ಕುಡಿ!",
     "duplicateName": "ಈ ಹೆಸರು ಈಗಾಗಲೇ ಇದೆ",
@@ -25558,7 +26225,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "ಸತ್ಯ ಅಥವಾ ಸವಾಲು",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ನಾನು ಎಂದಿಗೂ... ಮಾಡಿಲ್ಲ",
-    "hidalgoCount": <String, String>{"=1": "1 ಗ್ಲಾಸ್", "other": "{count} ಗ್ಲಾಸ್‌ಗಳು"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ಗ್ಲಾಸ್", "other": "{count} ಗ್ಲಾಸ್‌ಗಳು"},
     "homeWidgetFirstLaunch": "ವಿಜೆಟ್ ಸಕ್ರಿಯಗೊಳಿಸಲು ಆಪ್ ಅನ್ನು ಒಮ್ಮೆ ತೆರೆಯಿರಿ",
     "horseRaceProgressA11y": "{suit}: {total} ಹಂತಗಳಲ್ಲಿ {position}ನೇ ಹಂತ",
     "impostorTextAllImpostorsFound": "ಎಲ್ಲಾ ವಂಚಕರು ಕಂಡುಬಂದಿದ್ದಾರೆ!",
@@ -25613,7 +26281,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ಮತದಾನದ ಫಲಿತಾಂಶಗಳು",
     "impostorTextVotingTie": "ಟೈ: ಯಾರೂ ಹೊರಹಾಕಲ್ಪಟ್ಟಿಲ್ಲ.",
     "lastPlayer": "ಕೊನೆಯ ಆಟಗಾರ",
-    "losingTeamDrinks": "ಸೋತ ತಂಡ ಕುಡಿಯುತ್ತದೆ",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ಸೋತ ತಂಡ ಕುಡಿಯುತ್ತದೆ",
     "managePlayers": "ಆಟಗಾರರನ್ನು ನಿರ್ವಹಿಸಿ",
     "managePlayersButton": "ಆಟಗಾರರನ್ನು ನಿರ್ವಹಿಸಿ",
     "manageTeam": "ತಂಡವನ್ನು ನಿರ್ವಹಿಸಿ",
@@ -25631,7 +26300,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ಆಟಗಾರರು:",
     "playersReady": <String, String>{"=1": "1 ಆಟಗಾರ ಸಿದ್ಧ", "other": "{count} ಆಟಗಾರರು ಸಿದ್ಧ"},
     "playerWon": "{player} ಆಟವನ್ನು ಗೆದ್ದಿದ್ದಾರೆ",
-    "preferenceExplanation": "ಎಲ್ಲರೂ ಉತ್ತರಿಸುತ್ತಾರೆ; ಅಲ್ಪಸಂಖ್ಯಾತರು ಕುಡಿಯುತ್ತಾರೆ",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ಎಲ್ಲರೂ ಉತ್ತರಿಸುತ್ತಾರೆ; ಅಲ್ಪಸಂಖ್ಯಾತರು ಕುಡಿಯುತ್ತಾರೆ",
     "preferenceTitle": "ನೀವು ಯಾವುದನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತೀರಿ?",
     "previous": "ಹಿಂದಿನದು",
     "privacyOptionsTooltip": "ಗೌಪ್ಯತೆ ಆಯ್ಕೆಗಳು",
@@ -25681,8 +26351,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2ನೇ ಡಜನ್",
     "rouletteThirdDozen": "3ನೇ ಡಜನ್",
     "secondsRemaining": "ಸೆಕೆಂಡುಗಳು ಉಳಿದಿವೆ",
-    "selectedPlayerDrinks": "ಆಯ್ಕೆಯಾದ ಆಟಗಾರ ಕುಡಿಯಲಿ",
-    "sipCount": <String, String>{"=1": "1 ಗುಟುಕು", "other": "{count} ಗುಟುಕುಗಳು"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "ಆಯ್ಕೆಯಾದ ಆಟಗಾರ ಕುಡಿಯಲಿ",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ಗುಟುಕು", "other": "{count} ಗುಟುಕುಗಳು"},
     "skipTimer": "ಟೈಮರ್ ಬಿಟ್ಟುಬಿಡಿ",
     "spinRoulette": "ರೂಲೆಟ್ ತಿರುಗಿಸಿ",
     "startRace": "ಓಟ ಆರಂಭಿಸಿ",
@@ -25701,7 +26373,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ಬಿಟ್ಟುಬಿಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ",
     "teams": "ತಂಡಗಳು",
     "thanksForPlaying": "Wombo Combo ಆಡಿದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು!",
-    "thoseWhoDidDrink": "ಅದನ್ನು ಮಾಡಿದವರು ಅಥವಾ ಅದನ್ನು ಅನುಭವಿಸಿದವರು ಕುಡಿಯಲಿ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "ಅದನ್ನು ಮಾಡಿದವರು ಅಥವಾ ಅದನ್ನು ಅನುಭವಿಸಿದವರು ಕುಡಿಯಲಿ! 🍻",
     "timeUp": "ಸಮಯ ಮುಗಿದಿದೆ!",
     "truthTitle": "ಸತ್ಯ",
     "truthUpper": "ಸತ್ಯ",
@@ -25852,8 +26525,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "ಕಾಯಿರಿ...",
     "webLoadGamesFailed": "ಆಟಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.",
     "whatDoYouPreferUpper": "ನೀವು ಯಾವುದನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತೀರಿ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ಹಂಚಲು 1 ಗ್ಲಾಸ್ ಗೆಲ್ಲಿ", "other": "ಹಂಚಲು {count} ಗ್ಲಾಸ್‌ಗಳನ್ನು ಗೆಲ್ಲಿ"},
-    "winsSipsToDistribute": <String, String>{"=1": "ಹಂಚಲು 1 ಗುಟುಕು ಗೆಲ್ಲಿ", "other": "ಹಂಚಲು {count} ಗುಟುಕುಗಳನ್ನು ಗೆಲ್ಲಿ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ಹಂಚಲು 1 ಗ್ಲಾಸ್ ಗೆಲ್ಲಿ", "other": "ಹಂಚಲು {count} ಗ್ಲಾಸ್‌ಗಳನ್ನು ಗೆಲ್ಲಿ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ಹಂಚಲು 1 ಗುಟುಕು ಗೆಲ್ಲಿ", "other": "ಹಂಚಲು {count} ಗುಟುಕುಗಳನ್ನು ಗೆಲ್ಲಿ"},
     "yoNuncaUpper": "ನಾನು ಎಂದಿಗೂ... ಮಾಡಿಲ್ಲ",
     "rewardShop_reorderPlayers": "ಆಟಗಾರರ ಕ್ರಮ ಬದಲಿಸಿ",
     "rewardShop_statistics": "ಆಟದ ಅಂಕಿಅಂಶಗಳು",
@@ -26001,9 +26676,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "카드 뽑기",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "마셔!",
-    "drinkForEachMissing": "못 말한 것마다 한 모금",
-    "drinksHidalgos": <String, String>{"=1": "1잔 마셔", "other": "{count}잔 마셔"},
-    "drinksSips": <String, String>{"=1": "1모금 마셔", "other": "{count}모금 마셔"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "못 말한 것마다 한 모금",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1잔 마셔", "other": "{count}잔 마셔"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1모금 마셔", "other": "{count}모금 마셔"},
     if (includesDrinkingPrompts)
       "drinkTitle": "술!",
     "duplicateName": "이미 존재하는 이름입니다",
@@ -26026,7 +26704,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "진실 혹은 도전",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "나는 한 번도",
-    "hidalgoCount": <String, String>{"=1": "1잔", "other": "{count}잔"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1잔", "other": "{count}잔"},
     "homeWidgetFirstLaunch": "위젯을 활성화하려면 앱을 한 번 열어 주세요",
     "horseRaceProgressA11y": "{suit}: 전체 {total}단계 중 {position}단계",
     "impostorTextAllImpostorsFound": "모든 임포스터를 찾았습니다!",
@@ -26080,7 +26759,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "투표 결과",
     "impostorTextVotingTie": "동점: 아무도 탈락하지 않습니다.",
     "lastPlayer": "마지막 플레이어",
-    "losingTeamDrinks": "진 팀이 마셔요",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "진 팀이 마셔요",
     "managePlayers": "플레이어 관리",
     "managePlayersButton": "플레이어 관리",
     "manageTeam": "팀 관리",
@@ -26098,7 +26778,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "플레이어:",
     "playersReady": <String, String>{"=1": "플레이어 1명 준비됨", "other": "플레이어 {count}명 준비됨"},
     "playerWon": "{player} 승리!",
-    "preferenceExplanation": "모두 답하고, 소수 쪽이 마셔",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "모두 답하고, 소수 쪽이 마셔",
     "preferenceTitle": "차라리 뭘 할래?",
     "previous": "이전",
     "privacyOptionsTooltip": "개인정보 보호 옵션",
@@ -26148,8 +26829,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2번 더즌",
     "rouletteThirdDozen": "3번 더즌",
     "secondsRemaining": "초 남음",
-    "selectedPlayerDrinks": "선택된 플레이어가 마셔",
-    "sipCount": <String, String>{"=1": "1모금", "other": "{count}모금"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "선택된 플레이어가 마셔",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1모금", "other": "{count}모금"},
     "skipTimer": "타이머 건너뛰기",
     "spinRoulette": "룰렛 돌리기",
     "startRace": "경주 시작",
@@ -26168,7 +26851,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "탭해서 건너뛰기",
     "teams": "팀",
     "thanksForPlaying": "Wombo Combo를 플레이해 주셔서 감사합니다!",
-    "thoseWhoDidDrink": "해봤거나 당해본 사람은 마셔! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "해봤거나 당해본 사람은 마셔! 🍻",
     "timeUp": "시간 종료!",
     "truthTitle": "진실",
     "truthUpper": "진실",
@@ -26286,8 +26970,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "잠시만요...",
     "webLoadGamesFailed": "게임을 로드할 수 없습니다. 연결을 확인하세요.",
     "whatDoYouPreferUpper": "차라리 뭘 할래?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "나눠줄 1잔 획득", "other": "나눠줄 {count}잔 획득"},
-    "winsSipsToDistribute": <String, String>{"=1": "나눠줄 1모금 획득", "other": "나눠줄 {count}모금 획득"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "나눠줄 1잔 획득", "other": "나눠줄 {count}잔 획득"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "나눠줄 1모금 획득", "other": "나눠줄 {count}모금 획득"},
     "yoNuncaUpper": "나는 한 번도",
     "rewardShop_reorderPlayers": "플레이어 순서 변경",
     "rewardShop_statistics": "게임 통계",
@@ -26435,10 +27121,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "पत्तो काडात",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "सगळें पिये!",
-    "drinkForEachMissing": "दर एक चुकिल्ल्या गजाली खातीर पिये",
-    "drinkingRules": "सोरो पियेवपाचे नेम",
-    "drinksHidalgos": <String, String>{"=1": "1 ग्लास पिये", "other": "{count} ग्लास पिये"},
-    "drinksSips": <String, String>{"=1": "1 घोट पिये", "other": "{count} घोट पिये"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "दर एक चुकिल्ल्या गजाली खातीर पिये",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "सोरो पियेवपाचे नेम",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ग्लास पिये", "other": "{count} ग्लास पिये"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 घोट पिये", "other": "{count} घोट पिये"},
     if (includesDrinkingPrompts)
       "drinkTitle": "पिये!",
     "duplicateName": "हें नांव पयलींच आसा",
@@ -26461,7 +27151,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "सत्य वा आव्हान",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "हांव केन्नाच... केलें ना",
-    "hidalgoCount": <String, String>{"=1": "1 ग्लास", "other": "{count} ग्लास"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ग्लास", "other": "{count} ग्लास"},
     "homeWidgetFirstLaunch": "विजेट चालू करपाक अॅप एक फावट उगडात",
     "horseRaceProgressA11y": "{suit}: {total} पांवड्यांपैकीं {position}",
     "impostorTextAllImpostorsFound": "सगळे फटींग मेळ्ळे!",
@@ -26515,7 +27206,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "मतदानाचे निकाल",
     "impostorTextVotingTie": "टाय: कोणूच काडून उडयना.",
     "lastPlayer": "निमाणो खेळगडो",
-    "losingTeamDrinks": "हारिल्लो पंगड पिये",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "हारिल्लो पंगड पिये",
     "managePlayers": "खेळगडे सांबाळात",
     "managePlayersButton": "खेळगडे सांबाळात",
     "manageTeam": "पंगड वेवस्थापन करात",
@@ -26533,7 +27225,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "खेळगडे:",
     "playersReady": <String, String>{"=1": "1 खेळगडो तयार", "other": "{count} खेळगडे तयार"},
     "playerWon": "{player} खेळ जिखला",
-    "preferenceExplanation": "सगळे जाप दितात; उणें लोक पितात",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "सगळे जाप दितात; उणें लोक पितात",
     "preferenceTitle": "तुमी कितें निवडटले?",
     "previous": "फाटलो",
     "privacyOptionsTooltip": "गुप्तताय पर्याय",
@@ -26583,8 +27276,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2रो डझन",
     "rouletteThirdDozen": "3रो डझन",
     "secondsRemaining": "सेकंद उरल्यात",
-    "selectedPlayerDrinks": "निवडिल्लो खेळगडो पिये",
-    "sipCount": <String, String>{"=1": "1 घोट", "other": "{count} घोट"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "निवडिल्लो खेळगडो पिये",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 घोट", "other": "{count} घोट"},
     "skipTimer": "टायमर सोडात",
     "spinRoulette": "रूलेट घुंवडयात",
     "startRace": "शर्यत सुरू करात",
@@ -26603,7 +27298,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "सोडपाक टॅप करात",
     "teams": "पंगड",
     "thanksForPlaying": "Wombo Combo खेळल्या खातीर देव बरें करूं!",
-    "thoseWhoDidDrink": "ज्यांनी तें केलां वा ज्यांचेर तें केलां गेलां ते पियेत! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "ज्यांनी तें केलां वा ज्यांचेर तें केलां गेलां ते पियेत! 🍻",
     "timeUp": "वेळ सोंपली!",
     "truthTitle": "सत्य",
     "truthUpper": "सत्य",
@@ -26746,8 +27442,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "रावात...",
     "webLoadGamesFailed": "खेळ लोड करूंक शकले नात. तुमचें जोडणी तपासात.",
     "whatDoYouPreferUpper": "तुमी कितें निवडटले?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "वाटपाक 1 ग्लास जिखात", "other": "वाटपाक {count} ग्लास जिखात"},
-    "winsSipsToDistribute": <String, String>{"=1": "वाटपाक 1 घोट जिखात", "other": "वाटपाक {count} घोट जिखात"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "वाटपाक 1 ग्लास जिखात", "other": "वाटपाक {count} ग्लास जिखात"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "वाटपाक 1 घोट जिखात", "other": "वाटपाक {count} घोट जिखात"},
     "yoNuncaUpper": "हांव केन्नाच... केलें ना",
     "rewardShop_reorderPlayers": "खेळगड्यांचो क्रम बदलात",
     "rewardShop_statistics": "खेळाची आंकडेवारी",
@@ -26895,10 +27593,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Карта алуу",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Ичип бүт!",
-    "drinkForEachMissing": "Ар бир айтылбай калган нерсе үчүн ич",
-    "drinkingRules": "Ичимдик ичүү эрежелери",
-    "drinksHidalgos": <String, String>{"=1": "1 СТАКАН ИЧ", "other": "{count} СТАКАН ИЧ"},
-    "drinksSips": <String, String>{"=1": "1 УУРТАМ ИЧ", "other": "{count} УУРТАМ ИЧ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Ар бир айтылбай калган нерсе үчүн ич",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Ичимдик ичүү эрежелери",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 СТАКАН ИЧ", "other": "{count} СТАКАН ИЧ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 УУРТАМ ИЧ", "other": "{count} УУРТАМ ИЧ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Ич!",
     "duplicateName": "Бул ат мурунтан эле бар",
@@ -26921,7 +27623,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Чындык же чакырык",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Мен эч качан... кылган эмесмин",
-    "hidalgoCount": <String, String>{"=1": "1 стакан", "other": "{count} стакан"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 стакан", "other": "{count} стакан"},
     "homeWidgetFirstLaunch": "Виджетти иштетүү үчүн колдонмону бир жолу ачыңыз",
     "horseRaceProgressA11y": "{suit}: {total} этаптын {position}-этабы",
     "impostorTextAllImpostorsFound": "Бардык алдамчылар табылды!",
@@ -26976,7 +27679,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Добуш берүүнүн жыйынтыктары",
     "impostorTextVotingTie": "Галстук: эч ким жок кылынбайт.",
     "lastPlayer": "Акыркы оюнчу",
-    "losingTeamDrinks": "Жеңилген команда ичет",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Жеңилген команда ичет",
     "managePlayers": "Оюнчуларды башкаруу",
     "managePlayersButton": "Оюнчуларды башкаруу",
     "manageTeam": "Команданы башкаруу",
@@ -26994,7 +27698,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Оюнчулар:",
     "playersReady": <String, String>{"=1": "1 оюнчу даяр", "other": "{count} оюнчу даяр"},
     "playerWon": "{player} оюнду утту",
-    "preferenceExplanation": "Баары жооп берет; азчылык ичет",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Баары жооп берет; азчылык ичет",
     "preferenceTitle": "Сен эмнени тандамаксың?",
     "previous": "Мурунку",
     "privacyOptionsTooltip": "Купуялык параметрлери",
@@ -27044,8 +27749,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-дюжина",
     "rouletteThirdDozen": "3-дюжина",
     "secondsRemaining": "секунд калды",
-    "selectedPlayerDrinks": "Тандалган оюнчу ичет",
-    "sipCount": <String, String>{"=1": "1 ууртам", "other": "{count} ууртам"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Тандалган оюнчу ичет",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ууртам", "other": "{count} ууртам"},
     "skipTimer": "Таймерди өткөрүп жиберүү",
     "spinRoulette": "Рулетканы айлантуу",
     "startRace": "Жарышты баштоо",
@@ -27064,7 +27771,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Өткөрүп жиберүү үчүн бас",
     "teams": "Командалар",
     "thanksForPlaying": "Wombo Combo ойногонуңуз үчүн рахмат!",
-    "thoseWhoDidDrink": "Муну кылгандар же башынан өткөргөндөр ичсин! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Муну кылгандар же башынан өткөргөндөр ичсин! 🍻",
     "timeUp": "Убакыт бүттү!",
     "truthTitle": "Чындык",
     "truthUpper": "ЧЫНДЫК",
@@ -27210,8 +27918,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Күт...",
     "webLoadGamesFailed": "Оюндар жүктөлгөн жок. Байланышыңызды текшериңиз.",
     "whatDoYouPreferUpper": "СЕН ЭМНЕНИ ТАНДАМАКСЫҢ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "БӨЛҮШТҮРҮҮГӨ 1 СТАКАН УТ", "other": "БӨЛҮШТҮРҮҮГӨ {count} СТАКАН УТ"},
-    "winsSipsToDistribute": <String, String>{"=1": "БӨЛҮШТҮРҮҮГӨ 1 УУРТАМ УТ", "other": "БӨЛҮШТҮРҮҮГӨ {count} УУРТАМ УТ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "БӨЛҮШТҮРҮҮГӨ 1 СТАКАН УТ", "other": "БӨЛҮШТҮРҮҮГӨ {count} СТАКАН УТ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "БӨЛҮШТҮРҮҮГӨ 1 УУРТАМ УТ", "other": "БӨЛҮШТҮРҮҮГӨ {count} УУРТАМ УТ"},
     "yoNuncaUpper": "МЕН ЭЧ КАЧАН... КЫЛГАН ЭМЕСМИН",
     "rewardShop_reorderPlayers": "Оюнчулардын иретин өзгөртүү",
     "rewardShop_statistics": "Оюндун статистикасы",
@@ -27359,10 +28069,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "ຈົກໄພ້",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "ດື່ມໃຫ້ໝົດ!",
-    "drinkForEachMissing": "ດື່ມສຳລັບທຸກຢ່າງທີ່ຂາດ",
-    "drinkingRules": "ກົດການດື່ມເຫຼົ້າ",
-    "drinksHidalgos": <String, String>{"=1": "ດື່ມ 1 ແກ້ວ", "other": "ດື່ມ {count} ແກ້ວ"},
-    "drinksSips": <String, String>{"=1": "ດື່ມ 1 ຈິບ", "other": "ດື່ມ {count} ຈິບ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "ດື່ມສຳລັບທຸກຢ່າງທີ່ຂາດ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "ກົດການດື່ມເຫຼົ້າ",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "ດື່ມ 1 ແກ້ວ", "other": "ດື່ມ {count} ແກ້ວ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "ດື່ມ 1 ຈິບ", "other": "ດື່ມ {count} ຈິບ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "ດື່ມ!",
     "duplicateName": "ຊື່ນີ້ມີແລ້ວ",
@@ -27385,7 +28099,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "ຄວາມຈິງ ຫຼື ທ້າທາຍ",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ຂ້ອຍບໍ່ເຄີຍ...",
-    "hidalgoCount": <String, String>{"=1": "1 ແກ້ວ", "other": "{count} ແກ້ວ"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ແກ້ວ", "other": "{count} ແກ້ວ"},
     "homeWidgetFirstLaunch": "ເປີດແອັບໜຶ່ງຄັ້ງເພື່ອເປີດໃຊ້ວິດເຈັດ",
     "horseRaceProgressA11y": "{suit}: ຂັ້ນທີ {position} ຈາກ {total}",
     "impostorTextAllImpostorsFound": "ພົບເຫັນຜູ້ປອມຕົວທັງໝົດ!",
@@ -27440,7 +28155,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ຜົນການລົງຄະແນນສຽງ",
     "impostorTextVotingTie": "ຄະແນນສະເໝີ: ບໍ່ມີໃຜຖືກຄັດອອກ.",
     "lastPlayer": "ຜູ້ຫຼິ້ນຄົນສຸດທ້າຍ",
-    "losingTeamDrinks": "ທີມທີ່ແພ້ຕ້ອງດື່ມ",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ທີມທີ່ແພ້ຕ້ອງດື່ມ",
     "managePlayers": "ຈັດການຜູ້ຫຼິ້ນ",
     "managePlayersButton": "ຈັດການຜູ້ຫຼິ້ນ",
     "manageTeam": "ຈັດການທີມ",
@@ -27458,7 +28174,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ຜູ້ຫຼິ້ນ:",
     "playersReady": <String, String>{"=1": "ຜູ້ຫຼິ້ນ 1 ຄົນພ້ອມ", "other": "ຜູ້ຫຼິ້ນ {count} ຄົນພ້ອມ"},
     "playerWon": "{player} ຊະນະເກມແລ້ວ",
-    "preferenceExplanation": "ທຸກຄົນຕອບ, ຝ່າຍສ່ວນນ້ອຍດື່ມ",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ທຸກຄົນຕອບ, ຝ່າຍສ່ວນນ້ອຍດື່ມ",
     "preferenceTitle": "ເຈົ້າຈະເລືອກອັນໃດ?",
     "previous": "ກ່ອນໜ້າ",
     "privacyOptionsTooltip": "ຕົວເລືອກຄວາມເປັນສ່ວນຕົວ",
@@ -27508,8 +28225,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "ໂຫຼທີ 2",
     "rouletteThirdDozen": "ໂຫຼທີ 3",
     "secondsRemaining": "ວິນາທີທີ່ເຫຼືອ",
-    "selectedPlayerDrinks": "ຜູ້ຫຼິ້ນທີ່ເລືອກດື່ມ",
-    "sipCount": <String, String>{"=1": "1 ຈິບ", "other": "{count} ຈິບ"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "ຜູ້ຫຼິ້ນທີ່ເລືອກດື່ມ",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ຈິບ", "other": "{count} ຈິບ"},
     "skipTimer": "ຂ້າມໂມງ",
     "spinRoulette": "ໝຸນຣູເລັດ",
     "startRace": "ເລີ່ມແຂ່ງ",
@@ -27528,7 +28247,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ແຕະເພື່ອຂ້າມ",
     "teams": "ທີມ",
     "thanksForPlaying": "ຂອບໃຈທີ່ຫຼິ້ນ Wombo Combo!",
-    "thoseWhoDidDrink": "ຄົນທີ່ເຄີຍເຮັດ ຫຼື ເຄີຍຖືກຄົນອື່ນເຮັດໃສ່ ຕ້ອງດື່ມ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "ຄົນທີ່ເຄີຍເຮັດ ຫຼື ເຄີຍຖືກຄົນອື່ນເຮັດໃສ່ ຕ້ອງດື່ມ! 🍻",
     "timeUp": "ໝົດເວລາ!",
     "truthTitle": "ຄວາມຈິງ",
     "truthUpper": "ຄວາມຈິງ",
@@ -27666,8 +28386,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "ລໍຖ້າ...",
     "webLoadGamesFailed": "ບໍ່ສາມາດໂຫຼດເກມໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ຂອງທ່ານ.",
     "whatDoYouPreferUpper": "ເຈົ້າຈະເລືອກອັນໃດ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ຊະນະ 1 ແກ້ວເພື່ອແຈກ", "other": "ຊະນະ {count} ແກ້ວເພື່ອແຈກ"},
-    "winsSipsToDistribute": <String, String>{"=1": "ຊະນະ 1 ຈິບເພື່ອແຈກ", "other": "ຊະນະ {count} ຈິບເພື່ອແຈກ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ຊະນະ 1 ແກ້ວເພື່ອແຈກ", "other": "ຊະນະ {count} ແກ້ວເພື່ອແຈກ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ຊະນະ 1 ຈິບເພື່ອແຈກ", "other": "ຊະນະ {count} ຈິບເພື່ອແຈກ"},
     "yoNuncaUpper": "ຂ້ອຍບໍ່ເຄີຍ...",
     "rewardShop_reorderPlayers": "ປ່ຽນລຳດັບຜູ້ຫຼິ້ນ",
     "rewardShop_statistics": "ສະຖິຕິເກມ",
@@ -27816,10 +28538,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Traukti kortą",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Išgerk!",
-    "drinkForEachMissing": "Gerk už kiekvieną nepasakytą",
-    "drinkingRules": "Gėrimo taisyklės",
-    "drinksHidalgos": <String, String>{"one": "GERK {count} STIKLINĘ", "few": "GERK {count} STIKLINES", "other": "GERK {count} STIKLINIŲ"},
-    "drinksSips": <String, String>{"one": "GERK {count} GURKŠNĮ", "few": "GERK {count} GURKŠNIUS", "other": "GERK {count} GURKŠNIŲ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Gerk už kiekvieną nepasakytą",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Gėrimo taisyklės",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"one": "GERK {count} STIKLINĘ", "few": "GERK {count} STIKLINES", "other": "GERK {count} STIKLINIŲ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"one": "GERK {count} GURKŠNĮ", "few": "GERK {count} GURKŠNIUS", "other": "GERK {count} GURKŠNIŲ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Gerk!",
     "duplicateName": "Toks vardas jau yra",
@@ -27842,7 +28568,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Tiesa ar iššūkis",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Aš niekada...",
-    "hidalgoCount": <String, String>{"one": "{count} stiklinė", "few": "{count} stiklinės", "other": "{count} stiklinių"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} stiklinė", "few": "{count} stiklinės", "other": "{count} stiklinių"},
     "homeWidgetFirstLaunch": "Atidaryk programėlę vieną kartą, kad suaktyvintum valdiklį",
     "horseRaceProgressA11y": "{suit}: etapas {position} iš {total}",
     "impostorTextAllImpostorsFound": "Visi apsimetėliai buvo rasti!",
@@ -27898,7 +28625,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Balsavimo rezultatai",
     "impostorTextVotingTie": "Kaklaraištis: niekas nėra pašalintas.",
     "lastPlayer": "Paskutinis žaidėjas",
-    "losingTeamDrinks": "Pralaimėjusi komanda geria",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Pralaimėjusi komanda geria",
     "managePlayers": "Tvarkyti žaidėjus",
     "managePlayersButton": "Tvarkyti žaidėjus",
     "manageTeam": "Tvarkyti komandą",
@@ -27916,7 +28644,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Žaidėjai:",
     "playersReady": <String, String>{"one": "{count} žaidėjas pasiruošęs", "few": "{count} žaidėjai pasiruošę", "other": "{count} žaidėjų pasiruošę"},
     "playerWon": "{player} laimėjo žaidimą",
-    "preferenceExplanation": "Atsako visi, mažuma geria",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Atsako visi, mažuma geria",
     "preferenceTitle": "Ką rinktumeisi?",
     "previous": "Ankstesnis",
     "privacyOptionsTooltip": "Privatumo parinktys",
@@ -27966,8 +28695,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-a tuzinas",
     "rouletteThirdDozen": "3-ia tuzinas",
     "secondsRemaining": "sekundžių liko",
-    "selectedPlayerDrinks": "Pasirinktas žaidėjas geria",
-    "sipCount": <String, String>{"one": "{count} gurkšnis", "few": "{count} gurkšniai", "other": "{count} gurkšnių"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Pasirinktas žaidėjas geria",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} gurkšnis", "few": "{count} gurkšniai", "other": "{count} gurkšnių"},
     "skipTimer": "Praleisti laikmatį",
     "spinRoulette": "Sukti ruletę",
     "startRace": "Pradėti lenktynes",
@@ -27986,7 +28717,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Paliesk, kad praleistum",
     "teams": "Komandos",
     "thanksForPlaying": "Ačiū, kad žaidėte Wombo Combo!",
-    "thoseWhoDidDrink": "Tie, kurie tai darė arba kuriems tai buvo padaryta, geria! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Tie, kurie tai darė arba kuriems tai buvo padaryta, geria! 🍻",
     "timeUp": "Laikas baigėsi!",
     "truthTitle": "Tiesa",
     "truthUpper": "TIESA",
@@ -28134,16 +28866,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Palauk...",
     "webLoadGamesFailed": "Nepavyko įkelti žaidimų. Patikrinkite ryšį.",
     "whatDoYouPreferUpper": "KĄ RINKTUMEISI?",
-    "winsHidalgosToDistribute": <String, String>{
-      "one": "LAIMI {count} STIKLINĘ, KURIĄ GALI ATIDUOTI",
-      "few": "LAIMI {count} STIKLINES, KURIAS GALI ATIDUOTI",
-      "other": "LAIMI {count} STIKLINIŲ, KURIAS GALI ATIDUOTI"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "one": "LAIMI {count} GURKŠNĮ, KURĮ GALI ATIDUOTI",
-      "few": "LAIMI {count} GURKŠNIUS, KURIUOS GALI ATIDUOTI",
-      "other": "LAIMI {count} GURKŠNIŲ, KURIUOS GALI ATIDUOTI"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "one": "LAIMI {count} STIKLINĘ, KURIĄ GALI ATIDUOTI",
+        "few": "LAIMI {count} STIKLINES, KURIAS GALI ATIDUOTI",
+        "other": "LAIMI {count} STIKLINIŲ, KURIAS GALI ATIDUOTI"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "one": "LAIMI {count} GURKŠNĮ, KURĮ GALI ATIDUOTI",
+        "few": "LAIMI {count} GURKŠNIUS, KURIUOS GALI ATIDUOTI",
+        "other": "LAIMI {count} GURKŠNIŲ, KURIUOS GALI ATIDUOTI"
+      },
     "yoNuncaUpper": "AŠ NIEKADA...",
     "rewardShop_reorderPlayers": "Keisti žaidėjų eilės tvarką",
     "rewardShop_statistics": "Žaidimo statistika",
@@ -28292,10 +29026,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Vilkt kārti",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Izdzer!",
-    "drinkForEachMissing": "Dzer par katru nenosaukto",
-    "drinkingRules": "Dzeršanas noteikumi",
-    "drinksHidalgos": <String, String>{"one": "DZER {count} GLĀZI", "other": "DZER {count} GLĀZES"},
-    "drinksSips": <String, String>{"one": "DZER {count} MALKU", "other": "DZER {count} MALKUS"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Dzer par katru nenosaukto",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Dzeršanas noteikumi",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"one": "DZER {count} GLĀZI", "other": "DZER {count} GLĀZES"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"one": "DZER {count} MALKU", "other": "DZER {count} MALKUS"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Dzer!",
     "duplicateName": "Šāds vārds jau pastāv",
@@ -28318,7 +29056,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Patiesība vai izaicinājums",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Es nekad neesmu...",
-    "hidalgoCount": <String, String>{"one": "{count} glāze", "other": "{count} glāzes"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} glāze", "other": "{count} glāzes"},
     "homeWidgetFirstLaunch": "Atver lietotni vienu reizi, lai aktivizētu logrīku",
     "horseRaceProgressA11y": "{suit}: posms {position} no {total}",
     "impostorTextAllImpostorsFound": "Visi viltnieki tika atrasti!",
@@ -28374,7 +29113,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Balsošanas rezultāti",
     "impostorTextVotingTie": "Kaklasaite: neviens netiek izslēgts.",
     "lastPlayer": "Pēdējais spēlētājs",
-    "losingTeamDrinks": "Zaudējusī komanda dzer",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Zaudējusī komanda dzer",
     "managePlayers": "Pārvaldīt spēlētājus",
     "managePlayersButton": "Pārvaldīt spēlētājus",
     "manageTeam": "Pārvaldīt komandu",
@@ -28392,7 +29132,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Spēlētāji:",
     "playersReady": <String, String>{"one": "{count} spēlētājs gatavs", "other": "{count} spēlētāji gatavi"},
     "playerWon": "{player} uzvarēja spēlē",
-    "preferenceExplanation": "Atbild visi, mazākums dzer",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Atbild visi, mazākums dzer",
     "preferenceTitle": "Ko tu izvēlētos?",
     "previous": "Iepriekšējais",
     "privacyOptionsTooltip": "Privātuma iespējas",
@@ -28442,8 +29183,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. ducis",
     "rouletteThirdDozen": "3. ducis",
     "secondsRemaining": "sekundes atlikušas",
-    "selectedPlayerDrinks": "Izvēlētais spēlētājs dzer",
-    "sipCount": <String, String>{"one": "{count} malks", "other": "{count} malki"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Izvēlētais spēlētājs dzer",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} malks", "other": "{count} malki"},
     "skipTimer": "Izlaist taimeri",
     "spinRoulette": "Griezt ruleti",
     "startRace": "Sākt sacīkstes",
@@ -28462,7 +29205,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Pieskaries, lai izlaistu",
     "teams": "Komandas",
     "thanksForPlaying": "Paldies, ka spēlējāt Wombo Combo!",
-    "thoseWhoDidDrink": "Tie, kuri to ir darījuši vai kuriem tas ir nodarīts, dzer! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Tie, kuri to ir darījuši vai kuriem tas ir nodarīts, dzer! 🍻",
     "timeUp": "Laiks beidzies!",
     "truthTitle": "Patiesība",
     "truthUpper": "PATIESĪBA",
@@ -28607,8 +29351,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Pagaidi...",
     "webLoadGamesFailed": "Nevarēja ielādēt spēles. Pārbaudiet savienojumu.",
     "whatDoYouPreferUpper": "KO TU IZVĒLĒTOS?",
-    "winsHidalgosToDistribute": <String, String>{"one": "LAIMĒ {count} GLĀZI, KO ATDOT", "other": "LAIMĒ {count} GLĀZES, KO ATDOT"},
-    "winsSipsToDistribute": <String, String>{"one": "LAIMĒ {count} MALKU, KO ATDOT", "other": "LAIMĒ {count} MALKUS, KO ATDOT"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"one": "LAIMĒ {count} GLĀZI, KO ATDOT", "other": "LAIMĒ {count} GLĀZES, KO ATDOT"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"one": "LAIMĒ {count} MALKU, KO ATDOT", "other": "LAIMĒ {count} MALKUS, KO ATDOT"},
     "yoNuncaUpper": "ES NEKAD NEESMU...",
     "rewardShop_reorderPlayers": "Mainīt spēlētāju secību",
     "rewardShop_statistics": "Spēles statistika",
@@ -28756,10 +29502,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Извлечи карта",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Испиј!",
-    "drinkForEachMissing": "Пиј за секоја што ти недостига",
-    "drinkingRules": "Правила за пиење",
-    "drinksHidalgos": <String, String>{"one": "ПИЈ {count} ЧАША", "other": "ПИЈ {count} ЧАШИ"},
-    "drinksSips": <String, String>{"one": "ПИЈ {count} ГОЛТКА", "other": "ПИЈ {count} ГОЛТКИ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Пиј за секоја што ти недостига",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Правила за пиење",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"one": "ПИЈ {count} ЧАША", "other": "ПИЈ {count} ЧАШИ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"one": "ПИЈ {count} ГОЛТКА", "other": "ПИЈ {count} ГОЛТКИ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Пиј!",
     "duplicateName": "Ова име веќе постои",
@@ -28782,7 +29532,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Вистина или предизвик",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Никогаш не сум...",
-    "hidalgoCount": <String, String>{"one": "{count} чаша", "other": "{count} чаши"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} чаша", "other": "{count} чаши"},
     "homeWidgetFirstLaunch": "Отвори ја апликацијата еднаш за да го активираш виџетот",
     "horseRaceProgressA11y": "{suit}: етапа {position} од {total}",
     "impostorTextAllImpostorsFound": "Пронајдени се сите измамници!",
@@ -28837,7 +29588,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Резултати од гласањето",
     "impostorTextVotingTie": "Врска: никој не е елиминиран.",
     "lastPlayer": "Последен играч",
-    "losingTeamDrinks": "Тимот што загубил пие",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Тимот што загубил пие",
     "managePlayers": "Управувај со играчите",
     "managePlayersButton": "Управувај со играчите",
     "manageTeam": "Управувај со тимот",
@@ -28855,7 +29607,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Играчи:",
     "playersReady": <String, String>{"one": "{count} играч е подготвен", "other": "{count} играчи се подготвени"},
     "playerWon": "{player} ја победи играта",
-    "preferenceExplanation": "Сите одговараат, малцинството пие",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Сите одговараат, малцинството пие",
     "preferenceTitle": "Што би избрал?",
     "previous": "Претходно",
     "privacyOptionsTooltip": "Опции за приватност",
@@ -28905,8 +29658,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-ра дузина",
     "rouletteThirdDozen": "3-та дузина",
     "secondsRemaining": "секунди преостануваат",
-    "selectedPlayerDrinks": "Избраниот играч пие",
-    "sipCount": <String, String>{"one": "{count} голтка", "other": "{count} голтки"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Избраниот играч пие",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} голтка", "other": "{count} голтки"},
     "skipTimer": "Прескокни го тајмерот",
     "spinRoulette": "Заврти го рулетот",
     "startRace": "Започни ја трката",
@@ -28925,7 +29680,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Допрете за да прескокнете",
     "teams": "Тимови",
     "thanksForPlaying": "Фала што игравте Wombo Combo!",
-    "thoseWhoDidDrink": "Тие што го направиле тоа или на кои им го направиле, пијат! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Тие што го направиле тоа или на кои им го направиле, пијат! 🍻",
     "timeUp": "Времето истече!",
     "truthTitle": "Вистина",
     "truthUpper": "ВИСТИНА",
@@ -29069,8 +29825,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Почекај...",
     "webLoadGamesFailed": "Не може да се вчитаат игрите. Проверете ја вашата врска.",
     "whatDoYouPreferUpper": "ШТО БИ ИЗБРАЛ?",
-    "winsHidalgosToDistribute": <String, String>{"one": "ДОБИВА {count} ЧАША ЗА ДА ЈА ДАДЕ", "other": "ДОБИВА {count} ЧАШИ ЗА ДА ГИ ДАДЕ"},
-    "winsSipsToDistribute": <String, String>{"one": "ДОБИВА {count} ГОЛТКА ЗА ДА ЈА ДАДЕ", "other": "ДОБИВА {count} ГОЛТКИ ЗА ДА ГИ ДАДЕ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"one": "ДОБИВА {count} ЧАША ЗА ДА ЈА ДАДЕ", "other": "ДОБИВА {count} ЧАШИ ЗА ДА ГИ ДАДЕ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"one": "ДОБИВА {count} ГОЛТКА ЗА ДА ЈА ДАДЕ", "other": "ДОБИВА {count} ГОЛТКИ ЗА ДА ГИ ДАДЕ"},
     "yoNuncaUpper": "НИКОГАШ НЕ СУМ...",
     "rewardShop_reorderPlayers": "Промени го редоследот на играчите",
     "rewardShop_statistics": "Статистика на играта",
@@ -29219,10 +29977,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "കാർഡ് എടുക്കുക",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "മുഴുവൻ കുടിക്കൂ!",
-    "drinkForEachMissing": "പറയാതെ പോയ ഓരോന്നിനും കുടിക്കൂ",
-    "drinkingRules": "മദ്യപാന നിയമങ്ങൾ",
-    "drinksHidalgos": <String, String>{"=1": "1 ഗ്ലാസ് കുടിക്കൂ", "other": "{count} ഗ്ലാസ് കുടിക്കൂ"},
-    "drinksSips": <String, String>{"=1": "1 സിപ്പ് കുടിക്കൂ", "other": "{count} സിപ്പ് കുടിക്കൂ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "പറയാതെ പോയ ഓരോന്നിനും കുടിക്കൂ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "മദ്യപാന നിയമങ്ങൾ",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ഗ്ലാസ് കുടിക്കൂ", "other": "{count} ഗ്ലാസ് കുടിക്കൂ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 സിപ്പ് കുടിക്കൂ", "other": "{count} സിപ്പ് കുടിക്കൂ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "കുടിക്കൂ!",
     "duplicateName": "ഈ പേര് ഇതിനകം നിലവിലുണ്ട്",
@@ -29245,7 +30007,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "സത്യമോ വെല്ലുവിളിയോ",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ഞാൻ ഒരിക്കലും... ചെയ്തിട്ടില്ല",
-    "hidalgoCount": <String, String>{"=1": "1 ഗ്ലാസ്", "other": "{count} ഗ്ലാസ്"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ഗ്ലാസ്", "other": "{count} ഗ്ലാസ്"},
     "homeWidgetFirstLaunch": "വിജറ്റ് സജീവമാക്കാൻ ആപ്പ് ഒരിക്കൽ തുറക്കൂ",
     "horseRaceProgressA11y": "{suit}: ഘട്ടം {position}, ആകെ {total}",
     "impostorTextAllImpostorsFound": "എല്ലാ വഞ്ചകരെയും കണ്ടെത്തി!",
@@ -29301,7 +30064,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "വോട്ടിംഗ് ഫലങ്ങൾ",
     "impostorTextVotingTie": "സമനില: ആരും ഒഴിവാക്കപ്പെട്ടിട്ടില്ല.",
     "lastPlayer": "അവസാന കളിക്കാരൻ",
-    "losingTeamDrinks": "തോറ്റ ടീം കുടിക്കും",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "തോറ്റ ടീം കുടിക്കും",
     "managePlayers": "കളിക്കാരെ നിയന്ത്രിക്കുക",
     "managePlayersButton": "കളിക്കാരെ നിയന്ത്രിക്കുക",
     "manageTeam": "ടീം നിയന്ത്രിക്കുക",
@@ -29319,7 +30083,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "കളിക്കാർ:",
     "playersReady": <String, String>{"=1": "1 കളിക്കാരൻ തയ്യാറാണ്", "other": "{count} കളിക്കാർ തയ്യാറാണ്"},
     "playerWon": "{player} ഗെയിം ജയിച്ചു",
-    "preferenceExplanation": "എല്ലാവരും ഉത്തരം പറയുന്നു; ന്യൂനപക്ഷം കുടിക്കുന്നു",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "എല്ലാവരും ഉത്തരം പറയുന്നു; ന്യൂനപക്ഷം കുടിക്കുന്നു",
     "preferenceTitle": "നിങ്ങൾ ഏത് തിരഞ്ഞെടുക്കും?",
     "previous": "മുമ്പത്തെ",
     "privacyOptionsTooltip": "സ്വകാര്യത ഓപ്ഷനുകൾ",
@@ -29369,8 +30134,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-ാം ഡസൻ",
     "rouletteThirdDozen": "3-ാം ഡസൻ",
     "secondsRemaining": "സെക്കൻഡ് ബാക്കി",
-    "selectedPlayerDrinks": "തിരഞ്ഞെടുത്ത കളിക്കാരൻ കുടിക്കൂ",
-    "sipCount": <String, String>{"=1": "1 സിപ്പ്", "other": "{count} സിപ്പ്"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "തിരഞ്ഞെടുത്ത കളിക്കാരൻ കുടിക്കൂ",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 സിപ്പ്", "other": "{count} സിപ്പ്"},
     "skipTimer": "ടൈമർ ഒഴിവാക്കുക",
     "spinRoulette": "റൂലെറ്റ് കറക്കൂ",
     "startRace": "പന്തയം ആരംഭിക്കുക",
@@ -29389,7 +30156,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ഒഴിവാക്കാൻ ടാപ്പ് ചെയ്യൂ",
     "teams": "ടീമുകൾ",
     "thanksForPlaying": "Wombo Combo കളിച്ചതിന് നന്ദി!",
-    "thoseWhoDidDrink": "അത് ചെയ്തവരും അത് അനുഭവിച്ചവരും കുടിക്കൂ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "അത് ചെയ്തവരും അത് അനുഭവിച്ചവരും കുടിക്കൂ! 🍻",
     "timeUp": "സമയം കഴിഞ്ഞു!",
     "truthTitle": "സത്യം",
     "truthUpper": "സത്യം",
@@ -29542,8 +30310,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "കാത്തിരിക്കൂ...",
     "webLoadGamesFailed": "ഗെയിമുകൾ ലോഡ് ചെയ്യാനായില്ല. നിങ്ങളുടെ കണക്ഷൻ പരിശോധിക്കുക.",
     "whatDoYouPreferUpper": "നിങ്ങൾ ഏത് തിരഞ്ഞെടുക്കും?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "നൽകാൻ 1 ഗ്ലാസ് നേടൂ", "other": "നൽകാൻ {count} ഗ്ലാസ് നേടൂ"},
-    "winsSipsToDistribute": <String, String>{"=1": "നൽകാൻ 1 സിപ്പ് നേടൂ", "other": "നൽകാൻ {count} സിപ്പ് നേടൂ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "നൽകാൻ 1 ഗ്ലാസ് നേടൂ", "other": "നൽകാൻ {count} ഗ്ലാസ് നേടൂ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "നൽകാൻ 1 സിപ്പ് നേടൂ", "other": "നൽകാൻ {count} സിപ്പ് നേടൂ"},
     "yoNuncaUpper": "ഞാൻ ഒരിക്കലും... ചെയ്തിട്ടില്ല",
     "rewardShop_reorderPlayers": "കളിക്കാരുടെ ക്രമം മാറ്റുക",
     "rewardShop_statistics": "കളിയുടെ സ്ഥിതിവിവരക്കണക്കുകൾ",
@@ -29691,10 +30461,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Хөзөр татах",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Ууж дуусга!",
-    "drinkForEachMissing": "Хэлж чадаагүй зүйл бүрийн төлөө уу",
-    "drinkingRules": "Архи уух дүрэм",
-    "drinksHidalgos": <String, String>{"=1": "1 ХУНДАГА УУ", "other": "{count} ХУНДАГА УУ"},
-    "drinksSips": <String, String>{"=1": "1 БАЛГА УУ", "other": "{count} БАЛГА УУ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Хэлж чадаагүй зүйл бүрийн төлөө уу",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Архи уух дүрэм",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ХУНДАГА УУ", "other": "{count} ХУНДАГА УУ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 БАЛГА УУ", "other": "{count} БАЛГА УУ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Уу!",
     "duplicateName": "Энэ нэр аль хэдийн байна",
@@ -29717,7 +30491,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Үнэн үү, зориг уу",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Би хэзээ ч...",
-    "hidalgoCount": <String, String>{"=1": "1 хундага", "other": "{count} хундага"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 хундага", "other": "{count} хундага"},
     "homeWidgetFirstLaunch": "Виджетийг идэвхжүүлэхийн тулд аппыг нэг удаа нээ",
     "horseRaceProgressA11y": "{suit}: {total} үеийн {position}-р үе",
     "impostorTextAllImpostorsFound": "Бүх луйварчид олдлоо!",
@@ -29772,7 +30547,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Санал хураалтын дүн",
     "impostorTextVotingTie": "Зангиа: хэн ч хасагдаагүй.",
     "lastPlayer": "Сүүлийн тоглогч",
-    "losingTeamDrinks": "Хожигдсон баг ууна",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Хожигдсон баг ууна",
     "managePlayers": "Тоглогчдыг удирдах",
     "managePlayersButton": "Тоглогчдыг удирдах",
     "manageTeam": "Баг удирдах",
@@ -29790,7 +30566,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Тоглогчид:",
     "playersReady": <String, String>{"=1": "1 тоглогч бэлэн", "other": "{count} тоглогч бэлэн"},
     "playerWon": "{player} тоглоомд яллаа",
-    "preferenceExplanation": "Бүгд хариулна, цөөнх нь ууна",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Бүгд хариулна, цөөнх нь ууна",
     "preferenceTitle": "Алийг нь сонгох вэ?",
     "previous": "Өмнөх",
     "privacyOptionsTooltip": "Нууцлалын сонголтууд",
@@ -29840,8 +30617,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-р арван хоёр",
     "rouletteThirdDozen": "3-р арван хоёр",
     "secondsRemaining": "секунд үлдлээ",
-    "selectedPlayerDrinks": "Сонгогдсон тоглогч ууна",
-    "sipCount": <String, String>{"=1": "1 балга", "other": "{count} балга"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Сонгогдсон тоглогч ууна",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 балга", "other": "{count} балга"},
     "skipTimer": "Цаг алгасах",
     "spinRoulette": "Рулет эргүүлэх",
     "startRace": "Уралдаан эхлүүлэх",
@@ -29860,7 +30639,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Алгасахын тулд товш",
     "teams": "Багууд",
     "thanksForPlaying": "Wombo Combo тоглосонд баярлалаа!",
-    "thoseWhoDidDrink": "Үүнийг хийсэн эсвэл өөрт нь ийм зүйл тохиолдсон хүмүүс ууна! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Үүнийг хийсэн эсвэл өөрт нь ийм зүйл тохиолдсон хүмүүс ууна! 🍻",
     "timeUp": "Цаг дууслаа!",
     "truthTitle": "Үнэн",
     "truthUpper": "ҮНЭН",
@@ -30005,8 +30785,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Хүлээгээрэй...",
     "webLoadGamesFailed": "Тоглоомыг ачаалж чадсангүй. Холболтоо шалгана уу.",
     "whatDoYouPreferUpper": "АЛИЙГ НЬ СОНГОХ ВЭ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ТАРААХ 1 ХУНДАГА ХОЖЛОО", "other": "ТАРААХ {count} ХУНДАГА ХОЖЛОО"},
-    "winsSipsToDistribute": <String, String>{"=1": "ТАРААХ 1 БАЛГА ХОЖЛОО", "other": "ТАРААХ {count} БАЛГА ХОЖЛОО"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ТАРААХ 1 ХУНДАГА ХОЖЛОО", "other": "ТАРААХ {count} ХУНДАГА ХОЖЛОО"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ТАРААХ 1 БАЛГА ХОЖЛОО", "other": "ТАРААХ {count} БАЛГА ХОЖЛОО"},
     "yoNuncaUpper": "БИ ХЭЗЭЭ Ч...",
     "rewardShop_reorderPlayers": "Тоглогчдын дарааллыг өөрчлөх",
     "rewardShop_statistics": "Тоглоомын статистик",
@@ -30154,10 +30936,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "पत्ता काढा",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "पूर्ण प्या!",
-    "drinkForEachMissing": "प्रत्येक चुकलेल्या गोष्टीसाठी प्या",
-    "drinkingRules": "मद्यपानाचे नियम",
-    "drinksHidalgos": <String, String>{"=1": "1 ग्लास प्या", "other": "{count} ग्लास प्या"},
-    "drinksSips": <String, String>{"=1": "1 घोट प्या", "other": "{count} घोट प्या"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "प्रत्येक चुकलेल्या गोष्टीसाठी प्या",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "मद्यपानाचे नियम",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ग्लास प्या", "other": "{count} ग्लास प्या"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 घोट प्या", "other": "{count} घोट प्या"},
     if (includesDrinkingPrompts)
       "drinkTitle": "प्या!",
     "duplicateName": "हे नाव आधीच अस्तित्वात आहे",
@@ -30180,7 +30966,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "सत्य की धाडस",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "मी कधीच... केले नाही",
-    "hidalgoCount": <String, String>{"=1": "1 ग्लास", "other": "{count} ग्लास"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ग्लास", "other": "{count} ग्लास"},
     "homeWidgetFirstLaunch": "विजेट सक्रिय करण्यासाठी अॅप एकदा उघडा",
     "horseRaceProgressA11y": "{suit}: टप्पा {position}, एकूण {total}",
     "impostorTextAllImpostorsFound": "सर्व ढोंगी सापडले!",
@@ -30236,7 +31023,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "मतदानाचे निकाल",
     "impostorTextVotingTie": "टाय: कोणालाही काढून टाकले जात नाही.",
     "lastPlayer": "शेवटचा खेळाडू",
-    "losingTeamDrinks": "हरलेला संघ पितो",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "हरलेला संघ पितो",
     "managePlayers": "खेळाडू व्यवस्थापित करा",
     "managePlayersButton": "खेळाडू व्यवस्थापित करा",
     "manageTeam": "संघ व्यवस्थापित करा",
@@ -30254,7 +31042,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "खेळाडू:",
     "playersReady": <String, String>{"=1": "1 खेळाडू तयार", "other": "{count} खेळाडू तयार"},
     "playerWon": "{player} ने गेम जिंकला",
-    "preferenceExplanation": "सर्वजण उत्तर देतात; अल्पसंख्याक पितात",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "सर्वजण उत्तर देतात; अल्पसंख्याक पितात",
     "preferenceTitle": "तुम्ही काय निवडाल?",
     "previous": "मागील",
     "privacyOptionsTooltip": "गोपनीयता पर्याय",
@@ -30304,8 +31093,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "दुसरा डझन",
     "rouletteThirdDozen": "तिसरा डझन",
     "secondsRemaining": "सेकंद बाकी",
-    "selectedPlayerDrinks": "निवडलेला खेळाडू पितो",
-    "sipCount": <String, String>{"=1": "1 घोट", "other": "{count} घोट"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "निवडलेला खेळाडू पितो",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 घोट", "other": "{count} घोट"},
     "skipTimer": "टायमर वगळा",
     "spinRoulette": "रूलेट फिरवा",
     "startRace": "शर्यत सुरू करा",
@@ -30324,7 +31115,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "वगळण्यासाठी टॅप करा",
     "teams": "संघ",
     "thanksForPlaying": "Wombo Combo खेळल्याबद्दल धन्यवाद!",
-    "thoseWhoDidDrink": "ज्यांनी हे केले आहे किंवा ज्यांच्याबाबतीत हे झाले आहे त्यांनी प्यावे! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "ज्यांनी हे केले आहे किंवा ज्यांच्याबाबतीत हे झाले आहे त्यांनी प्यावे! 🍻",
     "timeUp": "वेळ संपली!",
     "truthTitle": "सत्य",
     "truthUpper": "सत्य",
@@ -30466,8 +31258,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "थांबा...",
     "webLoadGamesFailed": "गेम लोड करू शकलो नाही. तुमचे कनेक्शन तपासा.",
     "whatDoYouPreferUpper": "तुम्ही काय निवडाल?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "वाटण्यासाठी 1 ग्लास जिंका", "other": "वाटण्यासाठी {count} ग्लास जिंका"},
-    "winsSipsToDistribute": <String, String>{"=1": "वाटण्यासाठी 1 घोट जिंका", "other": "वाटण्यासाठी {count} घोट जिंका"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "वाटण्यासाठी 1 ग्लास जिंका", "other": "वाटण्यासाठी {count} ग्लास जिंका"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "वाटण्यासाठी 1 घोट जिंका", "other": "वाटण्यासाठी {count} घोट जिंका"},
     "yoNuncaUpper": "मी कधीच... केले नाही",
     "rewardShop_reorderPlayers": "खेळाडूंचा क्रम बदला",
     "rewardShop_statistics": "खेळाची आकडेवारी",
@@ -30615,10 +31409,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Ambil Kad",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Minum!",
-    "drinkForEachMissing": "Minum untuk setiap jawapan yang tertinggal",
-    "drinkingRules": "Peraturan minum alkohol",
-    "drinksHidalgos": <String, String>{"=1": "MINUM 1 GELAS", "other": "MINUM {count} GELAS"},
-    "drinksSips": <String, String>{"=1": "MINUM 1 TEGUK", "other": "MINUM {count} TEGUK"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Minum untuk setiap jawapan yang tertinggal",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Peraturan minum alkohol",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "MINUM 1 GELAS", "other": "MINUM {count} GELAS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "MINUM 1 TEGUK", "other": "MINUM {count} TEGUK"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Minuman!",
     "duplicateName": "Nama ini sudah wujud",
@@ -30641,7 +31439,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Benar atau Cabaran",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Aku Tak Pernah",
-    "hidalgoCount": <String, String>{"=1": "1 gelas", "other": "{count} gelas"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 gelas", "other": "{count} gelas"},
     "homeWidgetFirstLaunch": "Buka aplikasi sekali untuk mengaktifkan widget",
     "horseRaceProgressA11y": "{suit}: tahap {position} daripada {total}",
     "impostorTextAllImpostorsFound": "Semua penipu ditemui!",
@@ -30696,7 +31495,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Keputusan undian",
     "impostorTextVotingTie": "Tie: tiada siapa yang tersingkir.",
     "lastPlayer": "Pemain Terakhir",
-    "losingTeamDrinks": "Pasukan yang kalah minum",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Pasukan yang kalah minum",
     "managePlayers": "Urus Pemain",
     "managePlayersButton": "Urus Pemain",
     "manageTeam": "Urus pasukan",
@@ -30714,7 +31514,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Pemain:",
     "playersReady": <String, String>{"=1": "1 pemain bersedia", "other": "{count} pemain bersedia"},
     "playerWon": "{player} memenangi permainan",
-    "preferenceExplanation": "Semua orang menjawab, kumpulan minoriti minum",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Semua orang menjawab, kumpulan minoriti minum",
     "preferenceTitle": "Mana yang anda pilih?",
     "previous": "Sebelumnya",
     "privacyOptionsTooltip": "Pilihan privasi",
@@ -30764,8 +31565,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Lusin 2",
     "rouletteThirdDozen": "Lusin 3",
     "secondsRemaining": "saat berbaki",
-    "selectedPlayerDrinks": "Pemain yang dipilih minum",
-    "sipCount": <String, String>{"=1": "1 teguk", "other": "{count} teguk"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Pemain yang dipilih minum",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 teguk", "other": "{count} teguk"},
     "skipTimer": "Langkau Pemasa",
     "spinRoulette": "Putar Roulet",
     "startRace": "Mulakan perlumbaan",
@@ -30784,7 +31587,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Ketik untuk langkau",
     "teams": "Pasukan",
     "thanksForPlaying": "Terima kasih kerana bermain Wombo Combo!",
-    "thoseWhoDidDrink": "Mereka yang pernah melakukannya atau pernah dikenakan perbuatan itu minum! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Mereka yang pernah melakukannya atau pernah dikenakan perbuatan itu minum! 🍻",
     "timeUp": "Masa tamat!",
     "truthTitle": "Benar",
     "truthUpper": "BENAR",
@@ -30934,8 +31738,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Tunggu...",
     "webLoadGamesFailed": "Tidak dapat memuatkan permainan. Semak sambungan anda.",
     "whatDoYouPreferUpper": "MANA SATU KAU PILIH?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "MENANG 1 GELAS UNTUK DIBAHAGIKAN", "other": "MENANG {count} GELAS UNTUK DIBAHAGIKAN"},
-    "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 TEGUK UNTUK DIBAHAGIKAN", "other": "MENANG {count} TEGUK UNTUK DIBAHAGIKAN"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "MENANG 1 GELAS UNTUK DIBAHAGIKAN", "other": "MENANG {count} GELAS UNTUK DIBAHAGIKAN"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 TEGUK UNTUK DIBAHAGIKAN", "other": "MENANG {count} TEGUK UNTUK DIBAHAGIKAN"},
     "yoNuncaUpper": "AKU TAK PERNAH",
     "rewardShop_reorderPlayers": "Ubah susunan pemain",
     "rewardShop_statistics": "Statistik permainan",
@@ -31083,10 +31889,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Iġbed karta",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Ixrobha!",
-    "drinkForEachMissing": "Ixrob għal kull waħda li tonqos",
-    "drinkingRules": "Regoli tax-xorb",
-    "drinksHidalgos": <String, String>{"=1": "IXROB TAZZA 1", "other": "IXROB {count} TAZZI"},
-    "drinksSips": <String, String>{"=1": "IXROB BELGĦA 1", "other": "IXROB {count} BELGĦAT"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Ixrob għal kull waħda li tonqos",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Regoli tax-xorb",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "IXROB TAZZA 1", "other": "IXROB {count} TAZZI"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "IXROB BELGĦA 1", "other": "IXROB {count} BELGĦAT"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Ixrob!",
     "duplicateName": "Dan l-isem diġà jeżisti",
@@ -31109,7 +31919,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Verità jew sfida",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Qatt ma...",
-    "hidalgoCount": <String, String>{"=1": "tazza 1", "other": "{count} tazzi"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "tazza 1", "other": "{count} tazzi"},
     "homeWidgetFirstLaunch": "Iftaħ l-app darba biex tattiva l-widget",
     "horseRaceProgressA11y": "{suit}: stadju {position} minn {total}",
     "impostorTextAllImpostorsFound": "L-imposturi kollha nstabu!",
@@ -31164,7 +31975,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Riżultati tal-votazzjoni",
     "impostorTextVotingTie": "Tie: ħadd ma jiġi eliminat.",
     "lastPlayer": "L-aħħar plejer",
-    "losingTeamDrinks": "It-tim li jitlef jixrob",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "It-tim li jitlef jixrob",
     "managePlayers": "Immaniġġja l-plejers",
     "managePlayersButton": "Immaniġġja l-plejers",
     "manageTeam": "Immaniġġja t-tim",
@@ -31182,7 +31994,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Plejers:",
     "playersReady": <String, String>{"=1": "Plejer 1 lest", "other": "{count} plejers lesti"},
     "playerWon": "{player} rebaħ il-logħba",
-    "preferenceExplanation": "Kulħadd iwieġeb, il-minoranza tixrob",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Kulħadd iwieġeb, il-minoranza tixrob",
     "preferenceTitle": "Xi tippreferi?",
     "previous": "Ta’ qabel",
     "privacyOptionsTooltip": "Għażliet ta' privatezza",
@@ -31232,8 +32045,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "It-tieni tużżana",
     "rouletteThirdDozen": "It-tielet tużżana",
     "secondsRemaining": "sekondi fadal",
-    "selectedPlayerDrinks": "Il-plejer magħżul jixrob",
-    "sipCount": <String, String>{"=1": "belgħa 1", "other": "{count} belgħat"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Il-plejer magħżul jixrob",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "belgħa 1", "other": "{count} belgħat"},
     "skipTimer": "Aqbeż it-tajmer",
     "spinRoulette": "Dawwar ir-roulette",
     "startRace": "Ibda t-tiġrija",
@@ -31252,7 +32067,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Mess biex taqbeż",
     "teams": "Timijiet",
     "thanksForPlaying": "Grazzi talli lgħabtu Wombo Combo!",
-    "thoseWhoDidDrink": "Dawk li għamluha jew li saritilhom jixorbu! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Dawk li għamluha jew li saritilhom jixorbu! 🍻",
     "timeUp": "Il-ħin spiċċa!",
     "truthTitle": "Verità",
     "truthUpper": "VERITÀ",
@@ -31399,8 +32215,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Stenna...",
     "webLoadGamesFailed": "Ma setgħetx tagħbija logħob. Iċċekkja l-konnessjoni tiegħek.",
     "whatDoYouPreferUpper": "XI TIPPREĊEDI?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "TIRBAĦ TAZZA 1 BIEX TAGĦTIHA", "other": "TIRBAĦ {count} TAZZI BIEX TAGĦTIHOM"},
-    "winsSipsToDistribute": <String, String>{"=1": "TIRBAĦ BELGĦA 1 BIEX TAGĦTIHA", "other": "TIRBAĦ {count} BELGĦAT BIEX TAGĦTIHOM"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "TIRBAĦ TAZZA 1 BIEX TAGĦTIHA", "other": "TIRBAĦ {count} TAZZI BIEX TAGĦTIHOM"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "TIRBAĦ BELGĦA 1 BIEX TAGĦTIHA", "other": "TIRBAĦ {count} BELGĦAT BIEX TAGĦTIHOM"},
     "yoNuncaUpper": "QATT MA...",
     "rewardShop_reorderPlayers": "Ibdel l-ordni tal-plejers",
     "rewardShop_statistics": "Statistika tal-logħba",
@@ -31549,10 +32367,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "ကတ်ဆွဲမည်",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "အကုန်သောက်!",
-    "drinkForEachMissing": "မပြောနိုင်သမျှ တစ်ခုစီအတွက် သောက်",
-    "drinkingRules": "အရက်သောက်ခြင်း စည်းမျဉ်းများ",
-    "drinksHidalgos": <String, String>{"=1": "1 ခွက် သောက်", "other": "{count} ခွက် သောက်"},
-    "drinksSips": <String, String>{"=1": "1 ငုံ သောက်", "other": "{count} ငုံ သောက်"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "မပြောနိုင်သမျှ တစ်ခုစီအတွက် သောက်",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "အရက်သောက်ခြင်း စည်းမျဉ်းများ",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ခွက် သောက်", "other": "{count} ခွက် သောက်"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ငုံ သောက်", "other": "{count} ငုံ သောက်"},
     if (includesDrinkingPrompts)
       "drinkTitle": "သောက်!",
     "duplicateName": "ဒီအမည် ရှိပြီးသားပါ",
@@ -31575,7 +32397,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "အမှန်တရား သို့မဟုတ် စိန်ခေါ်မှု",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ကျွန်တော်/ကျွန်မ ဘယ်တော့မှ...",
-    "hidalgoCount": <String, String>{"=1": "တစ်ခွက် 1", "other": "တစ်ခွက် {count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "တစ်ခွက် 1", "other": "တစ်ခွက် {count}"},
     "homeWidgetFirstLaunch": "ဝစ်ဂျက်ကို ဖွင့်ရန် အက်ပ်ကို တစ်ကြိမ် ဖွင့်ပါ",
     "horseRaceProgressA11y": "{suit}: အဆင့် {total} အနက် {position}",
     "impostorTextAllImpostorsFound": "အယောင်ဆောင်သူအားလုံးကို တွေ့ရှိခဲ့သည်။",
@@ -31632,7 +32455,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "မဲစာရင်း",
     "impostorTextVotingTie": "Tie: ဘယ်သူမှ မဖယ်ပေးဘူး။",
     "lastPlayer": "နောက်ဆုံး ကစားသမား",
-    "losingTeamDrinks": "ရှုံးတဲ့အသင်း သောက်ရမယ်",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ရှုံးတဲ့အသင်း သောက်ရမယ်",
     "managePlayers": "ကစားသမားများ စီမံမည်",
     "managePlayersButton": "ကစားသမားများ စီမံမည်",
     "manageTeam": "အသင်းကို စီမံရန်",
@@ -31650,7 +32474,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ကစားသမားများ:",
     "playersReady": <String, String>{"=1": "ကစားသမား 1 ယောက် အသင့်", "other": "ကစားသမား {count} ယောက် အသင့်"},
     "playerWon": "{player} က ဂိမ်းကို နိုင်သွားပြီ",
-    "preferenceExplanation": "အားလုံး ဖြေမယ်၊ လူနည်းစု သောက်",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "အားလုံး ဖြေမယ်၊ လူနည်းစု သောက်",
     "preferenceTitle": "ဘယ်ဟာကို ရွေးမလဲ?",
     "previous": "ယခင်",
     "privacyOptionsTooltip": "ကိုယ်ရေးကိုယ်တာ ရွေးစရာများ",
@@ -31700,8 +32525,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "ဒုတိယ ၁၂ လုံး",
     "rouletteThirdDozen": "တတိယ ၁၂ လုံး",
     "secondsRemaining": "စက္ကန့် ကျန်",
-    "selectedPlayerDrinks": "ရွေးထားသော ကစားသမား သောက်",
-    "sipCount": <String, String>{"=1": "တစ်ငုံ 1", "other": "တစ်ငုံ {count}"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "ရွေးထားသော ကစားသမား သောက်",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "တစ်ငုံ 1", "other": "တစ်ငုံ {count}"},
     "skipTimer": "အချိန်မှတ် ကျော်မည်",
     "spinRoulette": "ရူလက် လှည့်မည်",
     "startRace": "ပြိုင်ပွဲ စမည်",
@@ -31720,7 +32547,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ကျော်ရန် နှိပ်ပါ",
     "teams": "အသင်းများ",
     "thanksForPlaying": "Wombo Combo ကစားပေးလို့ ကျေးဇူးတင်ပါတယ်!",
-    "thoseWhoDidDrink": "လုပ်ဖူးသူတွေရော ကိုယ့်အပေါ် လုပ်ခံဖူးသူတွေရော သောက်ရမယ်! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "လုပ်ဖူးသူတွေရော ကိုယ့်အပေါ် လုပ်ခံဖူးသူတွေရော သောက်ရမယ်! 🍻",
     "timeUp": "အချိန်ကုန်ပြီ!",
     "truthTitle": "အမှန်တရား",
     "truthUpper": "အမှန်တရား",
@@ -31871,8 +32699,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "စောင့်ပါ...",
     "webLoadGamesFailed": "ဂိမ်းများကို ဖွင့်၍မရပါ။ သင်၏ချိတ်ဆက်မှုကိုစစ်ဆေးပါ။",
     "whatDoYouPreferUpper": "ဘယ်ဟာကို ရွေးမလဲ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ပေးဖို့ 1 ခွက် နိုင်", "other": "ပေးဖို့ {count} ခွက် နိုင်"},
-    "winsSipsToDistribute": <String, String>{"=1": "ပေးဖို့ 1 ငုံ နိုင်", "other": "ပေးဖို့ {count} ငုံ နိုင်"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ပေးဖို့ 1 ခွက် နိုင်", "other": "ပေးဖို့ {count} ခွက် နိုင်"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ပေးဖို့ 1 ငုံ နိုင်", "other": "ပေးဖို့ {count} ငုံ နိုင်"},
     "yoNuncaUpper": "ကျွန်တော်/ကျွန်မ ဘယ်တော့မှ...",
     "rewardShop_reorderPlayers": "ကစားသူအစီအစဉ် ပြောင်းရန်",
     "rewardShop_statistics": "ဂိမ်းစာရင်းအင်း",
@@ -32020,10 +32850,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Trekk kort",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Drikk!",
-    "drinkForEachMissing": "Drikk for hvert manglende svar",
-    "drinkingRules": "Drikkeregler",
-    "drinksHidalgos": <String, String>{"=1": "DRIKKER 1 GLASS", "other": "DRIKKER {count} GLASS"},
-    "drinksSips": <String, String>{"=1": "DRIKKER 1 SLURK", "other": "DRIKKER {count} SLURKER"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Drikk for hvert manglende svar",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drikkeregler",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "DRIKKER 1 GLASS", "other": "DRIKKER {count} GLASS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "DRIKKER 1 SLURK", "other": "DRIKKER {count} SLURKER"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Drikke!",
     "duplicateName": "Dette navnet finnes allerede",
@@ -32046,7 +32880,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Nødt eller sannhet",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Jeg har aldri",
-    "hidalgoCount": <String, String>{"=1": "1 glass", "other": "{count} glass"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 glass", "other": "{count} glass"},
     "homeWidgetFirstLaunch": "Åpne appen én gang for å aktivere widgeten",
     "horseRaceProgressA11y": "{suit}: etappe {position} av {total}",
     "impostorTextAllImpostorsFound": "Alle bedragerne er funnet!",
@@ -32102,7 +32937,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Resultat av avstemningen",
     "impostorTextVotingTie": "Uavgjort: ingen blir eliminert.",
     "lastPlayer": "Siste spiller",
-    "losingTeamDrinks": "Laget som taper, drikker",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Laget som taper, drikker",
     "managePlayers": "Administrer spillere",
     "managePlayersButton": "Administrer spillere",
     "manageTeam": "Administrer lag",
@@ -32120,7 +32956,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Spillere:",
     "playersReady": <String, String>{"=1": "1 spiller klar", "other": "{count} spillere klare"},
     "playerWon": "{player} vant spillet",
-    "preferenceExplanation": "Alle svarer, mindretallet drikker",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Alle svarer, mindretallet drikker",
     "preferenceTitle": "Hva ville du helst valgt?",
     "previous": "Forrige",
     "privacyOptionsTooltip": "Personvernalternativer",
@@ -32170,8 +33007,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. dusin",
     "rouletteThirdDozen": "3. dusin",
     "secondsRemaining": "sekunder igjen",
-    "selectedPlayerDrinks": "Den valgte spilleren drikker",
-    "sipCount": <String, String>{"=1": "1 slurk", "other": "{count} slurker"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Den valgte spilleren drikker",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 slurk", "other": "{count} slurker"},
     "skipTimer": "Hopp over timer",
     "spinRoulette": "Spinn ruletten",
     "startRace": "Start løpet",
@@ -32190,7 +33029,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Trykk for å hoppe over",
     "teams": "Lag",
     "thanksForPlaying": "Takk for at du spilte Wombo Combo!",
-    "thoseWhoDidDrink": "De som har gjort det, eller som har fått det gjort mot seg, drikker! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "De som har gjort det, eller som har fått det gjort mot seg, drikker! 🍻",
     "timeUp": "Tiden er ute!",
     "truthTitle": "Sannhet",
     "truthUpper": "SANNHET",
@@ -32334,8 +33174,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Vent...",
     "webLoadGamesFailed": "Kunne ikke laste inn spill. Sjekk tilkoblingen din.",
     "whatDoYouPreferUpper": "HVA VILLE DU HELST VALGT?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "VINNER 1 GLASS Å DELE UT", "other": "VINNER {count} GLASS Å DELE UT"},
-    "winsSipsToDistribute": <String, String>{"=1": "VINNER 1 SLURK Å DELE UT", "other": "VINNER {count} SLURKER Å DELE UT"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "VINNER 1 GLASS Å DELE UT", "other": "VINNER {count} GLASS Å DELE UT"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "VINNER 1 SLURK Å DELE UT", "other": "VINNER {count} SLURKER Å DELE UT"},
     "yoNuncaUpper": "JEG HAR ALDRI",
     "rewardShop_reorderPlayers": "Endre rekkefølgen på spillerne",
     "rewardShop_statistics": "Spillstatistikk",
@@ -32483,10 +33325,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "कार्ड तान्नुहोस्",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "पिउ!",
-    "drinkForEachMissing": "छुटेको प्रत्येक कुराका लागि पिउ",
-    "drinkingRules": "मदिरा पिउने नियमहरू",
-    "drinksHidalgos": <String, String>{"=1": "१ गिलास पिउ", "other": "{count} गिलास पिउ"},
-    "drinksSips": <String, String>{"=1": "१ घुट्को पिउ", "other": "{count} घुट्को पिउ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "छुटेको प्रत्येक कुराका लागि पिउ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "मदिरा पिउने नियमहरू",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "१ गिलास पिउ", "other": "{count} गिलास पिउ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "१ घुट्को पिउ", "other": "{count} घुट्को पिउ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "पिउ!",
     "duplicateName": "यो नाम पहिले नै छ",
@@ -32509,7 +33355,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "सत्य वा चुनौती",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "मैले कहिल्यै...",
-    "hidalgoCount": <String, String>{"=1": "१ गिलास", "other": "{count} गिलास"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "१ गिलास", "other": "{count} गिलास"},
     "homeWidgetFirstLaunch": "विजेट सक्रिय गर्न एप एक पटक खोल्नुहोस्",
     "horseRaceProgressA11y": "{suit}: चरण {position}, जम्मा {total}",
     "impostorTextAllImpostorsFound": "सबै ठगहरू फेला परे!",
@@ -32564,7 +33411,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "भोटिङ परिणाम",
     "impostorTextVotingTie": "टाई: कोही पनि हटाइएको छैन।",
     "lastPlayer": "अन्तिम खेलाडी",
-    "losingTeamDrinks": "हार्ने टोलीले पिउँछ",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "हार्ने टोलीले पिउँछ",
     "managePlayers": "खेलाडी व्यवस्थापन",
     "managePlayersButton": "खेलाडी व्यवस्थापन",
     "manageTeam": "टोली व्यवस्थापन गर्नुहोस्",
@@ -32582,7 +33430,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "खेलाडीहरू:",
     "playersReady": <String, String>{"=1": "१ खेलाडी तयार", "other": "{count} खेलाडी तयार"},
     "playerWon": "{player} ले गेम जित्यो",
-    "preferenceExplanation": "सबैले जवाफ दिन्छन्, अल्पमतले पिउँछ",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "सबैले जवाफ दिन्छन्, अल्पमतले पिउँछ",
     "preferenceTitle": "तिमी कुन रोज्छौ?",
     "previous": "अघिल्लो",
     "privacyOptionsTooltip": "गोपनीयता विकल्प",
@@ -32632,8 +33481,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "दोस्रो दर्जन",
     "rouletteThirdDozen": "तेस्रो दर्जन",
     "secondsRemaining": "सेकेन्ड बाँकी",
-    "selectedPlayerDrinks": "छानिएको खेलाडीले पिउँछ",
-    "sipCount": <String, String>{"=1": "१ घुट्को", "other": "{count} घुट्को"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "छानिएको खेलाडीले पिउँछ",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "१ घुट्को", "other": "{count} घुट्को"},
     "skipTimer": "टाइमर छोड्नुहोस्",
     "spinRoulette": "रुलेट घुमाउनुहोस्",
     "startRace": "दौड सुरु गर्नुहोस्",
@@ -32652,7 +33503,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "छोड्न थिच",
     "teams": "टोलीहरू",
     "thanksForPlaying": "Wombo Combo खेलेकोमा धन्यवाद!",
-    "thoseWhoDidDrink": "जसले यो गरेका छन् वा जसमाथि यो गरिएको छ, उनीहरूले पिउनुपर्छ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "जसले यो गरेका छन् वा जसमाथि यो गरिएको छ, उनीहरूले पिउनुपर्छ! 🍻",
     "timeUp": "समय सकियो!",
     "truthTitle": "सत्य",
     "truthUpper": "सत्य",
@@ -32795,8 +33647,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "पर्ख...",
     "webLoadGamesFailed": "खेलहरू लोड गर्न सकिएन। आफ्नो जडान जाँच गर्नुहोस्।",
     "whatDoYouPreferUpper": "तिमी कुन रोज्छौ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "बाँड्न १ गिलास जित्यौ", "other": "बाँड्न {count} गिलास जित्यौ"},
-    "winsSipsToDistribute": <String, String>{"=1": "बाँड्न १ घुट्को जित्यौ", "other": "बाँड्न {count} घुट्को जित्यौ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "बाँड्न १ गिलास जित्यौ", "other": "बाँड्न {count} गिलास जित्यौ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "बाँड्न १ घुट्को जित्यौ", "other": "बाँड्न {count} घुट्को जित्यौ"},
     "yoNuncaUpper": "मैले कहिल्यै...",
     "rewardShop_reorderPlayers": "खेलाडीहरूको क्रम बदल्नुहोस्",
     "rewardShop_statistics": "खेलको तथ्याङ्क",
@@ -32944,9 +33798,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Kaart Trekken",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Drinken!",
-    "drinkForEachMissing": "Drink voor elk ontbrekend antwoord",
-    "drinksHidalgos": <String, String>{"=1": "DRINK 1 GLAS", "other": "DRINK {count} GLAZEN"},
-    "drinksSips": <String, String>{"=1": "DRINK 1 SLOK", "other": "DRINK {count} SLOKKEN"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Drink voor elk ontbrekend antwoord",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "DRINK 1 GLAS", "other": "DRINK {count} GLAZEN"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "DRINK 1 SLOK", "other": "DRINK {count} SLOKKEN"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Drankje!",
     "duplicateName": "Deze naam bestaat al",
@@ -32969,7 +33826,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Waarheid of uitdaging",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ik heb nog nooit",
-    "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} glazen"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} glazen"},
     "homeWidgetFirstLaunch": "Open de app één keer om de widget te activeren",
     "horseRaceProgressA11y": "{suit}: etappe {position} van {total}",
     "impostorTextAllImpostorsFound": "Alle bedriegers zijn gevonden!",
@@ -33025,7 +33883,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Stemuitslag",
     "impostorTextVotingTie": "Gelijkspel: niemand wordt uitgeschakeld.",
     "lastPlayer": "Laatste Speler",
-    "losingTeamDrinks": "Het verliezende team drinkt",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Het verliezende team drinkt",
     "managePlayers": "Spelers Beheren",
     "managePlayersButton": "Spelers Beheren",
     "manageTeam": "Team beheren",
@@ -33043,7 +33902,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Spelers:",
     "playersReady": <String, String>{"=1": "1 speler klaar", "other": "{count} spelers klaar"},
     "playerWon": "{player} heeft het spel gewonnen",
-    "preferenceExplanation": "Iedereen antwoordt, de minderheid drinkt",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Iedereen antwoordt, de minderheid drinkt",
     "preferenceTitle": "Wat heb je liever?",
     "previous": "Vorige",
     "privacyOptionsTooltip": "Privacy-opties",
@@ -33093,8 +33953,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2e dozijn",
     "rouletteThirdDozen": "3e dozijn",
     "secondsRemaining": "seconden resterend",
-    "selectedPlayerDrinks": "De gekozen speler drinkt",
-    "sipCount": <String, String>{"=1": "1 slok", "other": "{count} slokken"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "De gekozen speler drinkt",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 slok", "other": "{count} slokken"},
     "skipTimer": "Timer Overslaan",
     "spinRoulette": "Roulette Draaien",
     "startRace": "Race starten",
@@ -33113,7 +33975,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tik om over te slaan",
     "teams": "Teams",
     "thanksForPlaying": "Bedankt voor het spelen van Wombo Combo!",
-    "thoseWhoDidDrink": "Wie het heeft gedaan of bij wie het is gedaan, drinkt! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Wie het heeft gedaan of bij wie het is gedaan, drinkt! 🍻",
     "timeUp": "Tijd is om!",
     "truthTitle": "Waarheid",
     "truthUpper": "WAARHEID",
@@ -33257,8 +34120,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Wacht...",
     "webLoadGamesFailed": "Kan games niet laden. Controleer uw verbinding.",
     "whatDoYouPreferUpper": "WAT HEB JE LIEVER?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "WINT 1 GLAS OM UIT TE DELEN", "other": "WINT {count} GLAZEN OM UIT TE DELEN"},
-    "winsSipsToDistribute": <String, String>{"=1": "WINT 1 SLOK OM UIT TE DELEN", "other": "WINT {count} SLOKKEN OM UIT TE DELEN"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "WINT 1 GLAS OM UIT TE DELEN", "other": "WINT {count} GLAZEN OM UIT TE DELEN"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "WINT 1 SLOK OM UIT TE DELEN", "other": "WINT {count} SLOKKEN OM UIT TE DELEN"},
     "yoNuncaUpper": "IK HEB NOG NOOIT",
     "rewardShop_reorderPlayers": "Spelersvolgorde wijzigen",
     "rewardShop_statistics": "Spelstatistieken",
@@ -33274,9 +34139,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "boardModeNormal": "Normaal",
     if (includesDrinkingPrompts)
       "boardModeWithAlcohol": "Met alcohol",
-    "drinkingRules": "Drinkregels",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drinkregels",
     "everyoneWins": "Iedereen wint!",
-    "losingTeamDrinks": "Het verliezende team drinkt",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Het verliezende team drinkt",
     "supportLicenses": "Over Wombo Combo",
     "versusTextBoardMatch": "---- en ---- nemen het tegen elkaar op in ****"
   },
@@ -33418,10 +34285,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Trekk kort",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Drikk opp!",
-    "drinkForEachMissing": "Drikk for kvar du manglar",
-    "drinkingRules": "Drikkereglar",
-    "drinksHidalgos": <String, String>{"=1": "DRIKK 1 GLAS", "other": "DRIKK {count} GLAS"},
-    "drinksSips": <String, String>{"=1": "DRIKK 1 SLURK", "other": "DRIKK {count} SLURKAR"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Drikk for kvar du manglar",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drikkereglar",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "DRIKK 1 GLAS", "other": "DRIKK {count} GLAS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "DRIKK 1 SLURK", "other": "DRIKK {count} SLURKAR"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Drikk!",
     "duplicateName": "Dette namnet finst allereie",
@@ -33444,7 +34315,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Sanning eller konsekvens",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Eg har aldri",
-    "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} glas"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} glas"},
     "homeWidgetFirstLaunch": "Opne appen éin gong for å aktivere widgeten",
     "horseRaceProgressA11y": "{suit}: etappe {position} av {total}",
     "impostorTextAllImpostorsFound": "Alle bedragarane er funne!",
@@ -33500,7 +34372,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Resultat av avstemminga",
     "impostorTextVotingTie": "Uavgjort: ingen blir eliminerte.",
     "lastPlayer": "Siste spelar",
-    "losingTeamDrinks": "Laget som taper, drikk",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Laget som taper, drikk",
     "managePlayers": "Administrer spelarar",
     "managePlayersButton": "Administrer spelarar",
     "manageTeam": "Administrer lag",
@@ -33518,7 +34391,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Spelarar:",
     "playersReady": <String, String>{"=1": "1 spelar klar", "other": "{count} spelarar klare"},
     "playerWon": "{player} har vunne spelet",
-    "preferenceExplanation": "Alle svarar; mindretalet drikk",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Alle svarar; mindretalet drikk",
     "preferenceTitle": "Kva vil du helst?",
     "previous": "Førre",
     "privacyOptionsTooltip": "Personvernval",
@@ -33568,8 +34442,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. dusin",
     "rouletteThirdDozen": "3. dusin",
     "secondsRemaining": "sekund att",
-    "selectedPlayerDrinks": "Den valde spelaren drikk",
-    "sipCount": <String, String>{"=1": "1 slurk", "other": "{count} slurkar"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Den valde spelaren drikk",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 slurk", "other": "{count} slurkar"},
     "skipTimer": "Hopp over tidtakaren",
     "spinRoulette": "Spinn ruletten",
     "startRace": "Start løpet",
@@ -33588,7 +34464,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Trykk for å hoppe over",
     "teams": "Lag",
     "thanksForPlaying": "Takk for at du spelte Wombo Combo!",
-    "thoseWhoDidDrink": "Dei som HAR gjort det, drikk! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Dei som HAR gjort det, drikk! 🍻",
     "timeUp": "Tida er ute!",
     "truthTitle": "Sanning",
     "truthUpper": "SANNING",
@@ -33729,8 +34606,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Vent...",
     "webLoadGamesFailed": "Kunne ikkje laste spela. Kontroller tilkoplinga di.",
     "whatDoYouPreferUpper": "KVA VIL DU HELST?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "VINN 1 GLAS Å DELE UT", "other": "VINN {count} GLAS Å DELE UT"},
-    "winsSipsToDistribute": <String, String>{"=1": "VINN 1 SLURK Å DELE UT", "other": "VINN {count} SLURKAR Å DELE UT"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "VINN 1 GLAS Å DELE UT", "other": "VINN {count} GLAS Å DELE UT"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "VINN 1 SLURK Å DELE UT", "other": "VINN {count} SLURKAR Å DELE UT"},
     "yoNuncaUpper": "EG HAR ALDRI",
     "rewardShop_reorderPlayers": "Endre rekkjefølgja på spelarane",
     "rewardShop_statistics": "Spelstatistikk",
@@ -33878,10 +34757,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "କାର୍ଡ ଉଠାନ୍ତୁ",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "ସମ୍ପୂର୍ଣ୍ଣ ପିଅନ୍ତୁ!",
-    "drinkForEachMissing": "ପ୍ରତ୍ୟେକ ଛାଡ଼ିଦେଇଥିବା ପାଇଁ ପିଅନ୍ତୁ",
-    "drinkingRules": "ମଦ ପିଇବାର ନିୟମ",
-    "drinksHidalgos": <String, String>{"=1": "1 ଗ୍ଲାସ୍ ପିଅନ୍ତୁ", "other": "{count} ଗ୍ଲାସ୍ ପିଅନ୍ତୁ"},
-    "drinksSips": <String, String>{"=1": "1 ଚୁମୁକ ପିଅନ୍ତୁ", "other": "{count} ଚୁମୁକ ପିଅନ୍ତୁ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "ପ୍ରତ୍ୟେକ ଛାଡ଼ିଦେଇଥିବା ପାଇଁ ପିଅନ୍ତୁ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "ମଦ ପିଇବାର ନିୟମ",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ଗ୍ଲାସ୍ ପିଅନ୍ତୁ", "other": "{count} ଗ୍ଲାସ୍ ପିଅନ୍ତୁ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ଚୁମୁକ ପିଅନ୍ତୁ", "other": "{count} ଚୁମୁକ ପିଅନ୍ତୁ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "ପିଅନ୍ତୁ!",
     "duplicateName": "ଏହି ନାମ ପୂର୍ବରୁ ଅଛି",
@@ -33904,7 +34787,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "ସତ୍ୟ କି ସାହସ",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ମୁଁ କେବେ ବି... କରିନାହିଁ",
-    "hidalgoCount": <String, String>{"=1": "1 ଗ୍ଲାସ୍", "other": "{count} ଗ୍ଲାସ୍"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ଗ୍ଲାସ୍", "other": "{count} ଗ୍ଲାସ୍"},
     "homeWidgetFirstLaunch": "ୱିଜେଟ୍ ସକ୍ରିୟ କରିବାକୁ ଆପ୍‌ଟି ଥରେ ଖୋଲନ୍ତୁ",
     "horseRaceProgressA11y": "{suit}: {total}ରୁ ପର୍ଯ୍ୟାୟ {position}",
     "impostorTextAllImpostorsFound": "ସମସ୍ତ ମିଥ୍ୟାବାଦୀ ମିଳିଲା!",
@@ -33960,7 +34844,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ମତଦାନ ଫଳାଫଳ",
     "impostorTextVotingTie": "ବନ୍ଧନ: କାହାକୁ ବିଲୋପ କରାଯାଇ ନାହିଁ |",
     "lastPlayer": "ଶେଷ ଖେଳାଳି",
-    "losingTeamDrinks": "ହାରିଥିବା ଦଳ ପିଏ",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ହାରିଥିବା ଦଳ ପିଏ",
     "managePlayers": "ଖେଳାଳି ପରିଚାଳନା କରନ୍ତୁ",
     "managePlayersButton": "ଖେଳାଳି ପରିଚାଳନା କରନ୍ତୁ",
     "manageTeam": "ଦଳ ପରିଚାଳନା କରନ୍ତୁ",
@@ -33978,7 +34863,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ଖେଳାଳି:",
     "playersReady": <String, String>{"=1": "1 ଖେଳାଳି ପ୍ରସ୍ତୁତ", "other": "{count} ଖେଳାଳି ପ୍ରସ୍ତୁତ"},
     "playerWon": "{player} ଗେମ୍ ଜିତିଛନ୍ତି",
-    "preferenceExplanation": "ସମସ୍ତେ ଉତ୍ତର ଦିଅନ୍ତି; ଅଳ୍ପସଂଖ୍ୟକ ପିଅନ୍ତି",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ସମସ୍ତେ ଉତ୍ତର ଦିଅନ୍ତି; ଅଳ୍ପସଂଖ୍ୟକ ପିଅନ୍ତି",
     "preferenceTitle": "ଆପଣ କେଉଁଟି ବାଛିବେ?",
     "previous": "ପୂର୍ବବର୍ତ୍ତୀ",
     "privacyOptionsTooltip": "ଗୋପନୀୟତା ବିକଳ୍ପଗୁଡିକ",
@@ -34028,8 +34914,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2ୟ ଡଜନ୍",
     "rouletteThirdDozen": "3ୟ ଡଜନ୍",
     "secondsRemaining": "ସେକେଣ୍ଡ ବାକି",
-    "selectedPlayerDrinks": "ବଛାଯାଇଥିବା ଖେଳାଳି ପିଅନ୍ତୁ",
-    "sipCount": <String, String>{"=1": "1 ଚୁମୁକ", "other": "{count} ଚୁମୁକ"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "ବଛାଯାଇଥିବା ଖେଳାଳି ପିଅନ୍ତୁ",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ଚୁମୁକ", "other": "{count} ଚୁମୁକ"},
     "skipTimer": "ଟାଇମର୍ ଛାଡ଼ନ୍ତୁ",
     "spinRoulette": "ରୁଲେଟ୍ ଘୁରାନ୍ତୁ",
     "startRace": "ଦୌଡ଼ ଆରମ୍ଭ କରନ୍ତୁ",
@@ -34048,7 +34936,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ଛାଡ଼ିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ",
     "teams": "ଦଳଗୁଡ଼ିକ",
     "thanksForPlaying": "Wombo Combo ଖେଳିଥିବାରୁ ଧନ୍ୟବାଦ!",
-    "thoseWhoDidDrink": "ଯେଉଁମାନେ ଏହା କରିଛନ୍ତି କିମ୍ବା ଯାହାଙ୍କ ସହ ଏହା ହୋଇଛି ସେମାନେ ପିଅନ୍ତୁ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "ଯେଉଁମାନେ ଏହା କରିଛନ୍ତି କିମ୍ବା ଯାହାଙ୍କ ସହ ଏହା ହୋଇଛି ସେମାନେ ପିଅନ୍ତୁ! 🍻",
     "timeUp": "ସମୟ ସେଷ!",
     "truthTitle": "ସତ୍ୟ",
     "truthUpper": "ସତ୍ୟ",
@@ -34191,8 +35080,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "ଅପେକ୍ଷା କରନ୍ତୁ...",
     "webLoadGamesFailed": "ଖେଳଗୁଡିକ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ | ଆପଣଙ୍କର ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ |",
     "whatDoYouPreferUpper": "ଆପଣ କେଉଁଟି ବାଛିବେ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ବାଣ୍ଟିବାକୁ 1 ଗ୍ଲାସ୍ ଜିତନ୍ତୁ", "other": "ବାଣ୍ଟିବାକୁ {count} ଗ୍ଲାସ୍ ଜିତନ୍ତୁ"},
-    "winsSipsToDistribute": <String, String>{"=1": "ବାଣ୍ଟିବାକୁ 1 ଚୁମୁକ ଜିତନ୍ତୁ", "other": "ବାଣ୍ଟିବାକୁ {count} ଚୁମୁକ ଜିତନ୍ତୁ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ବାଣ୍ଟିବାକୁ 1 ଗ୍ଲାସ୍ ଜିତନ୍ତୁ", "other": "ବାଣ୍ଟିବାକୁ {count} ଗ୍ଲାସ୍ ଜିତନ୍ତୁ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ବାଣ୍ଟିବାକୁ 1 ଚୁମୁକ ଜିତନ୍ତୁ", "other": "ବାଣ୍ଟିବାକୁ {count} ଚୁମୁକ ଜିତନ୍ତୁ"},
     "yoNuncaUpper": "ମୁଁ କେବେ ବି... କରିନାହିଁ",
     "rewardShop_reorderPlayers": "ଖେଳାଳିଙ୍କ କ୍ରମ ବଦଳାନ୍ତୁ",
     "rewardShop_statistics": "ଖେଳର ପରିସଂଖ୍ୟାନ",
@@ -34340,10 +35231,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "کارڈ کھچو",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "پورا پیاو!",
-    "drinkForEachMissing": "ہر چھٹی چیز لئی پیاو",
-    "drinkingRules": "شراب پیݨ دے اصول",
-    "drinksHidalgos": <String, String>{"=1": "1 گلاس پیاو", "other": "{count} گلاس پیاو"},
-    "drinksSips": <String, String>{"=1": "1 گھٹ پیاو", "other": "{count} گھٹ پیاو"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "ہر چھٹی چیز لئی پیاو",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "شراب پیݨ دے اصول",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 گلاس پیاو", "other": "{count} گلاس پیاو"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 گھٹ پیاو", "other": "{count} گھٹ پیاو"},
     if (includesDrinkingPrompts)
       "drinkTitle": "پیاو!",
     "duplicateName": "اہ نام پہلاں ہی موجود ہے",
@@ -34366,7 +35261,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "سچ یا ہمت",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "میں کدے وی... نہیں کیتا",
-    "hidalgoCount": <String, String>{"=1": "1 گلاس", "other": "{count} گلاس"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 گلاس", "other": "{count} گلاس"},
     "homeWidgetFirstLaunch": "وجٹ چالو کرن لئی اےپ اک وار کھولہو",
     "horseRaceProgressA11y": "{suit}: پڑاا {position}, کل {total}",
     "impostorTextAllImpostorsFound": "سارے دھوکھےباز لبھے گاے!",
@@ -34420,7 +35316,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ووٹںگ نتیجے",
     "impostorTextVotingTie": "ٹاای: کوئی وی کھتم نہیں ہںدا۔",
     "lastPlayer": "آکھری کھڈاری",
-    "losingTeamDrinks": "ہارن والی ٹیم پیندی اے",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ہارن والی ٹیم پیندی اے",
     "managePlayers": "کھڈاریاں نوں سںبھالو",
     "managePlayersButton": "کھڈاریاں نوں سںبھالو",
     "manageTeam": "ٹیم دا انتظام کرو",
@@ -34438,7 +35335,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "کھڈاری:",
     "playersReady": <String, String>{"=1": "1 کھڈاری تآر", "other": "{count} کھڈاری تآر"},
     "playerWon": "{player} نے گیم جتی",
-    "preferenceExplanation": "ہر کوئی جواب دںدا ہے; گھٹ گنتی والے پیںدے ہن",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ہر کوئی جواب دںدا ہے; گھٹ گنتی والے پیںدے ہن",
     "preferenceTitle": "تسیں کی چنوگے?",
     "previous": "پچھلا",
     "privacyOptionsTooltip": "گوپنییتا وکلپ",
@@ -34488,8 +35386,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2جا درجن",
     "rouletteThirdDozen": "3جا درجن",
     "secondsRemaining": "سکںٹ باکی",
-    "selectedPlayerDrinks": "چنآ کھڈاری پیاے",
-    "sipCount": <String, String>{"=1": "1 گھٹ", "other": "{count} گھٹ"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "چنآ کھڈاری پیاے",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 گھٹ", "other": "{count} گھٹ"},
     "skipTimer": "ٹاایمر چھڈو",
     "spinRoulette": "رولیٹ گھمااو",
     "startRace": "دوڑ شروع کرو",
@@ -34508,7 +35408,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "چھڈن لئی ٹےپ کرو",
     "teams": "ٹیماں",
     "thanksForPlaying": "Wombo Combo کھےڈن لئی دھںنواد!",
-    "thoseWhoDidDrink": "جنہاں نے اہ کیتا ہے جاں جنہاں نال اہ کیتا گآ ہے اوہ پین! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "جنہاں نے اہ کیتا ہے جاں جنہاں نال اہ کیتا گآ ہے اوہ پین! 🍻",
     "timeUp": "سماں کھتم!",
     "truthTitle": "سچ",
     "truthUpper": "سچ",
@@ -34650,8 +35551,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "رکو...",
     "webLoadGamesFailed": "گےماں نوں لوڈ نہیں کیتا جا سکآ۔ اپنے کنےکشن دی جاںچ کرو۔",
     "whatDoYouPreferUpper": "تسیں کی چنوگے?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "وںڈن لئی 1 گلاس جتو", "other": "وںڈن لئی {count} گلاس جتو"},
-    "winsSipsToDistribute": <String, String>{"=1": "وںڈن لئی 1 گھٹ جتو", "other": "وںڈن لئی {count} گھٹ جتو"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "وںڈن لئی 1 گلاس جتو", "other": "وںڈن لئی {count} گلاس جتو"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "وںڈن لئی 1 گھٹ جتو", "other": "وںڈن لئی {count} گھٹ جتو"},
     "yoNuncaUpper": "میں کدے وی... نہیں کیتا",
     "rewardShop_reorderPlayers": "کھڈاریاں دی ترتیب بدلو",
     "rewardShop_statistics": "کھیڈ دے اعداد و شمار",
@@ -34799,10 +35702,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "ਕਾਰਡ ਖਿੱਚੋ",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "ਪੂਰਾ ਪੀਓ!",
-    "drinkForEachMissing": "ਹਰ ਛੁੱਟੀ ਚੀਜ਼ ਲਈ ਪੀਓ",
-    "drinkingRules": "ਸ਼ਰਾਬ ਪੀਣ ਦੇ ਨਿਯਮ",
-    "drinksHidalgos": <String, String>{"=1": "1 ਗਲਾਸ ਪੀਓ", "other": "{count} ਗਲਾਸ ਪੀਓ"},
-    "drinksSips": <String, String>{"=1": "1 ਘੁੱਟ ਪੀਓ", "other": "{count} ਘੁੱਟ ਪੀਓ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "ਹਰ ਛੁੱਟੀ ਚੀਜ਼ ਲਈ ਪੀਓ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "ਸ਼ਰਾਬ ਪੀਣ ਦੇ ਨਿਯਮ",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ਗਲਾਸ ਪੀਓ", "other": "{count} ਗਲਾਸ ਪੀਓ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ਘੁੱਟ ਪੀਓ", "other": "{count} ਘੁੱਟ ਪੀਓ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "ਪੀਓ!",
     "duplicateName": "ਇਹ ਨਾਮ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ",
@@ -34825,7 +35732,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "ਸੱਚ ਜਾਂ ਹਿੰਮਤ",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ਮੈਂ ਕਦੇ ਵੀ... ਨਹੀਂ ਕੀਤਾ",
-    "hidalgoCount": <String, String>{"=1": "1 ਗਲਾਸ", "other": "{count} ਗਲਾਸ"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ਗਲਾਸ", "other": "{count} ਗਲਾਸ"},
     "homeWidgetFirstLaunch": "ਵਿਜਟ ਚਾਲੂ ਕਰਨ ਲਈ ਐਪ ਇੱਕ ਵਾਰ ਖੋਲ੍ਹੋ",
     "horseRaceProgressA11y": "{suit}: ਪੜਾਅ {position}, ਕੁੱਲ {total}",
     "impostorTextAllImpostorsFound": "ਸਾਰੇ ਧੋਖੇਬਾਜ਼ ਲੱਭੇ ਗਏ!",
@@ -34879,7 +35787,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ਵੋਟਿੰਗ ਨਤੀਜੇ",
     "impostorTextVotingTie": "ਟਾਈ: ਕੋਈ ਵੀ ਖਤਮ ਨਹੀਂ ਹੁੰਦਾ।",
     "lastPlayer": "ਆਖਰੀ ਖਿਡਾਰੀ",
-    "losingTeamDrinks": "ਹਾਰਨ ਵਾਲੀ ਟੀਮ ਪੀਂਦੀ ਹੈ",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ਹਾਰਨ ਵਾਲੀ ਟੀਮ ਪੀਂਦੀ ਹੈ",
     "managePlayers": "ਖਿਡਾਰੀਆਂ ਨੂੰ ਸੰਭਾਲੋ",
     "managePlayersButton": "ਖਿਡਾਰੀਆਂ ਨੂੰ ਸੰਭਾਲੋ",
     "manageTeam": "ਟੀਮ ਦਾ ਪ੍ਰਬੰਧ ਕਰੋ",
@@ -34897,7 +35806,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ਖਿਡਾਰੀ:",
     "playersReady": <String, String>{"=1": "1 ਖਿਡਾਰੀ ਤਿਆਰ", "other": "{count} ਖਿਡਾਰੀ ਤਿਆਰ"},
     "playerWon": "{player} ਨੇ ਗੇਮ ਜਿੱਤੀ",
-    "preferenceExplanation": "ਹਰ ਕੋਈ ਜਵਾਬ ਦਿੰਦਾ ਹੈ; ਘੱਟ ਗਿਣਤੀ ਵਾਲੇ ਪੀਂਦੇ ਹਨ",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ਹਰ ਕੋਈ ਜਵਾਬ ਦਿੰਦਾ ਹੈ; ਘੱਟ ਗਿਣਤੀ ਵਾਲੇ ਪੀਂਦੇ ਹਨ",
     "preferenceTitle": "ਤੁਸੀਂ ਕੀ ਚੁਣੋਗੇ?",
     "previous": "ਪਿਛਲਾ",
     "privacyOptionsTooltip": "ਗੋਪਨੀਯਤਾ ਵਿਕਲਪ",
@@ -34947,8 +35857,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2ਜਾ ਦਰਜਨ",
     "rouletteThirdDozen": "3ਜਾ ਦਰਜਨ",
     "secondsRemaining": "ਸਕਿੰਟ ਬਾਕੀ",
-    "selectedPlayerDrinks": "ਚੁਣਿਆ ਖਿਡਾਰੀ ਪੀਏ",
-    "sipCount": <String, String>{"=1": "1 ਘੁੱਟ", "other": "{count} ਘੁੱਟ"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "ਚੁਣਿਆ ਖਿਡਾਰੀ ਪੀਏ",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ਘੁੱਟ", "other": "{count} ਘੁੱਟ"},
     "skipTimer": "ਟਾਈਮਰ ਛੱਡੋ",
     "spinRoulette": "ਰੂਲੇਟ ਘੁਮਾਓ",
     "startRace": "ਦੌੜ ਸ਼ੁਰੂ ਕਰੋ",
@@ -34967,7 +35879,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ਛੱਡਣ ਲਈ ਟੈਪ ਕਰੋ",
     "teams": "ਟੀਮਾਂ",
     "thanksForPlaying": "Wombo Combo ਖੇਡਣ ਲਈ ਧੰਨਵਾਦ!",
-    "thoseWhoDidDrink": "ਜਿਨ੍ਹਾਂ ਨੇ ਇਹ ਕੀਤਾ ਹੈ ਜਾਂ ਜਿਨ੍ਹਾਂ ਨਾਲ ਇਹ ਕੀਤਾ ਗਿਆ ਹੈ ਉਹ ਪੀਣ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "ਜਿਨ੍ਹਾਂ ਨੇ ਇਹ ਕੀਤਾ ਹੈ ਜਾਂ ਜਿਨ੍ਹਾਂ ਨਾਲ ਇਹ ਕੀਤਾ ਗਿਆ ਹੈ ਉਹ ਪੀਣ! 🍻",
     "timeUp": "ਸਮਾਂ ਖਤਮ!",
     "truthTitle": "ਸੱਚ",
     "truthUpper": "ਸੱਚ",
@@ -35109,8 +36022,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "ਰੁਕੋ...",
     "webLoadGamesFailed": "ਗੇਮਾਂ ਨੂੰ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਆਪਣੇ ਕਨੈਕਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰੋ।",
     "whatDoYouPreferUpper": "ਤੁਸੀਂ ਕੀ ਚੁਣੋਗੇ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ਵੰਡਣ ਲਈ 1 ਗਲਾਸ ਜਿੱਤੋ", "other": "ਵੰਡਣ ਲਈ {count} ਗਲਾਸ ਜਿੱਤੋ"},
-    "winsSipsToDistribute": <String, String>{"=1": "ਵੰਡਣ ਲਈ 1 ਘੁੱਟ ਜਿੱਤੋ", "other": "ਵੰਡਣ ਲਈ {count} ਘੁੱਟ ਜਿੱਤੋ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ਵੰਡਣ ਲਈ 1 ਗਲਾਸ ਜਿੱਤੋ", "other": "ਵੰਡਣ ਲਈ {count} ਗਲਾਸ ਜਿੱਤੋ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ਵੰਡਣ ਲਈ 1 ਘੁੱਟ ਜਿੱਤੋ", "other": "ਵੰਡਣ ਲਈ {count} ਘੁੱਟ ਜਿੱਤੋ"},
     "yoNuncaUpper": "ਮੈਂ ਕਦੇ ਵੀ... ਨਹੀਂ ਕੀਤਾ",
     "rewardShop_reorderPlayers": "ਖਿਡਾਰੀਆਂ ਦਾ ਕ੍ਰਮ ਬਦਲੋ",
     "rewardShop_statistics": "ਖੇਡ ਦੇ ਅੰਕੜੇ",
@@ -35258,10 +36173,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Pick card",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Drink am!",
-    "drinkForEachMissing": "Drink for every one wey you miss",
-    "drinkingRules": "Rules for how to drink",
-    "drinksHidalgos": <String, String>{"=1": "DRINK ONE GLASS", "other": "DRINK {count} GLASS"},
-    "drinksSips": <String, String>{"=1": "TAKE ONE SIP", "other": "TAKE {count} SIP"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Drink for every one wey you miss",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Rules for how to drink",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "DRINK ONE GLASS", "other": "DRINK {count} GLASS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "TAKE ONE SIP", "other": "TAKE {count} SIP"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Drink am!",
     "duplicateName": "Dis name don already dey",
@@ -35284,7 +36203,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Talk True or Take Dare",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "I never ever",
-    "hidalgoCount": <String, String>{"=1": "One glass", "other": "{count} glass"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "One glass", "other": "{count} glass"},
     "homeWidgetFirstLaunch": "Open di app one time to activate di widget",
     "horseRaceProgressA11y": "{suit}: stage {position} out of {total}",
     "impostorTextAllImpostorsFound": "Una don find all the pretenders!",
@@ -35340,7 +36260,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Voting result",
     "impostorTextVotingTie": "Na draw: nobody go comot.",
     "lastPlayer": "Last player",
-    "losingTeamDrinks": "Di team wey lose go drink",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Di team wey lose go drink",
     "managePlayers": "Manage players",
     "managePlayersButton": "Manage players",
     "manageTeam": "Arrange your team",
@@ -35358,7 +36279,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "People wey dey play:",
     "playersReady": <String, String>{"=1": "One player don ready", "other": "{count} players don ready"},
     "playerWon": "{player} don win di game",
-    "preferenceExplanation": "Everybody answer; di minority drink",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Everybody answer; di minority drink",
     "preferenceTitle": "Which one you go rather?",
     "previous": "Go back one",
     "privacyOptionsTooltip": "Privacy choices",
@@ -35408,8 +36330,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2nd dozen",
     "rouletteThirdDozen": "3rd dozen",
     "secondsRemaining": "seconds remain",
-    "selectedPlayerDrinks": "Di player wey dem choose drink",
-    "sipCount": <String, String>{"=1": "One sip", "other": "{count} sip"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Di player wey dem choose drink",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "One sip", "other": "{count} sip"},
     "skipTimer": "Skip timer",
     "spinRoulette": "Spin roulette",
     "startRace": "Make race start",
@@ -35428,7 +36352,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Press here to skip am",
     "teams": "Groups",
     "thanksForPlaying": "Thank you as you play Wombo Combo!",
-    "thoseWhoDidDrink": "People wey don do am or wey person don do am to, make dem drink! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "People wey don do am or wey person don do am to, make dem drink! 🍻",
     "timeUp": "Time don finish!",
     "truthTitle": "Talk true",
     "truthUpper": "TALK TRUE",
@@ -35570,8 +36495,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Wait small...",
     "webLoadGamesFailed": "E no fit load di games. Check your network.",
     "whatDoYouPreferUpper": "WHICH ONE YOU GO RATHER?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "WIN 1 GLASS TO GIVE PERSON", "other": "WIN {count} GLASSES TO GIVE PEOPLE"},
-    "winsSipsToDistribute": <String, String>{"=1": "WIN 1 SIP TO GIVE PERSON", "other": "WIN {count} SIPS TO GIVE PEOPLE"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "WIN 1 GLASS TO GIVE PERSON", "other": "WIN {count} GLASSES TO GIVE PEOPLE"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "WIN 1 SIP TO GIVE PERSON", "other": "WIN {count} SIPS TO GIVE PEOPLE"},
     "yoNuncaUpper": "I NEVER EVER",
     "rewardShop_reorderPlayers": "Change how players line up",
     "rewardShop_statistics": "Game record",
@@ -35719,14 +36646,17 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Dobierz kartę",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Pijemy!",
-    "drinkForEachMissing": "Pij za każdą brakującą odpowiedź",
-    "drinksHidalgos": <String, String>{
-      "=1": "PIJE 1 SZKLANKĘ",
-      "few": "PIJE {count} SZKLANKI",
-      "many": "PIJE {count} SZKLANEK",
-      "other": "PIJE {count} SZKLANKI"
-    },
-    "drinksSips": <String, String>{"=1": "PIJE 1 ŁYK", "few": "PIJE {count} ŁYKI", "many": "PIJE {count} ŁYKÓW", "other": "PIJE {count} ŁYKU"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Pij za każdą brakującą odpowiedź",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{
+        "=1": "PIJE 1 SZKLANKĘ",
+        "few": "PIJE {count} SZKLANKI",
+        "many": "PIJE {count} SZKLANEK",
+        "other": "PIJE {count} SZKLANKI"
+      },
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "PIJE 1 ŁYK", "few": "PIJE {count} ŁYKI", "many": "PIJE {count} ŁYKÓW", "other": "PIJE {count} ŁYKU"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Napój!",
     "duplicateName": "To imię już istnieje",
@@ -35749,7 +36679,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Prawda czy wyzwanie",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Nigdy przenigdy",
-    "hidalgoCount": <String, String>{"=1": "1 szklanka", "few": "{count} szklanki", "many": "{count} szklanek", "other": "{count} szklanki"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 szklanka", "few": "{count} szklanki", "many": "{count} szklanek", "other": "{count} szklanki"},
     "homeWidgetFirstLaunch": "Otwórz aplikację raz, aby aktywować widżet",
     "horseRaceProgressA11y": "{suit}: etap {position} z {total}",
     "impostorTextAllImpostorsFound": "Znaleziono wszystkich oszustów!",
@@ -35805,7 +36736,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Wyniki głosowania",
     "impostorTextVotingTie": "Remis: nikt nie zostaje wyeliminowany.",
     "lastPlayer": "Ostatni gracz",
-    "losingTeamDrinks": "Przegrana drużyna pije",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Przegrana drużyna pije",
     "managePlayers": "Zarządzanie graczami",
     "managePlayersButton": "Zarządzaj graczami",
     "manageTeam": "Zarządzaj drużyną",
@@ -35828,7 +36760,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "other": "{count} gracza gotowego"
     },
     "playerWon": "{player} wygrał grę",
-    "preferenceExplanation": "Wszyscy odpowiadają, mniejszość pije",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Wszyscy odpowiadają, mniejszość pije",
     "preferenceTitle": "Co wolisz?",
     "previous": "Poprzedni",
     "privacyOptionsTooltip": "Opcje prywatności",
@@ -35878,8 +36811,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tuzin",
     "rouletteThirdDozen": "3. tuzin",
     "secondsRemaining": "sekund pozostało",
-    "selectedPlayerDrinks": "Wybrany gracz pije",
-    "sipCount": <String, String>{"=1": "1 łyk", "few": "{count} łyki", "many": "{count} łyków", "other": "{count} łyku"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Wybrany gracz pije",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 łyk", "few": "{count} łyki", "many": "{count} łyków", "other": "{count} łyku"},
     "skipTimer": "Pomiń minutnik",
     "spinRoulette": "Zakręć ruletką",
     "startRace": "Rozpocznij wyścig",
@@ -35898,7 +36833,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Dotknij, aby pominąć",
     "teams": "Drużyny",
     "thanksForPlaying": "Dzięki za grę w Wombo Combo!",
-    "thoseWhoDidDrink": "Kto to zrobił lub komu to zrobiono, pije! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Kto to zrobił lub komu to zrobiono, pije! 🍻",
     "timeUp": "Czas minął!",
     "truthTitle": "Prawda",
     "truthUpper": "PRAWDA",
@@ -36046,18 +36982,20 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Czekaj...",
     "webLoadGamesFailed": "Nie udało się załadować gier. Sprawdź swoje połączenie.",
     "whatDoYouPreferUpper": "CO WOLISZ?",
-    "winsHidalgosToDistribute": <String, String>{
-      "=1": "WYGRYWA 1 SZKLANKĘ DO ROZDANIA",
-      "few": "WYGRYWA {count} SZKLANKI DO ROZDANIA",
-      "many": "WYGRYWA {count} SZKLANEK DO ROZDANIA",
-      "other": "WYGRYWA {count} SZKLANKI DO ROZDANIA"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "=1": "WYGRYWA 1 ŁYK DO ROZDANIA",
-      "few": "WYGRYWA {count} ŁYKI DO ROZDANIA",
-      "many": "WYGRYWA {count} ŁYKÓW DO ROZDANIA",
-      "other": "WYGRYWA {count} ŁYKU DO ROZDANIA"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "=1": "WYGRYWA 1 SZKLANKĘ DO ROZDANIA",
+        "few": "WYGRYWA {count} SZKLANKI DO ROZDANIA",
+        "many": "WYGRYWA {count} SZKLANEK DO ROZDANIA",
+        "other": "WYGRYWA {count} SZKLANKI DO ROZDANIA"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "=1": "WYGRYWA 1 ŁYK DO ROZDANIA",
+        "few": "WYGRYWA {count} ŁYKI DO ROZDANIA",
+        "many": "WYGRYWA {count} ŁYKÓW DO ROZDANIA",
+        "other": "WYGRYWA {count} ŁYKU DO ROZDANIA"
+      },
     "yoNuncaUpper": "NIGDY PRZENIGDY",
     "rewardShop_reorderPlayers": "Zmień kolejność graczy",
     "rewardShop_statistics": "Statystyki gry",
@@ -36205,10 +37143,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "کارت واخله",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "پورته یې کړه!",
-    "drinkForEachMissing": "د هر پاتې شوي لپاره وڅښه",
-    "drinkingRules": "د شرابو څښلو اصول",
-    "drinksHidalgos": <String, String>{"=1": "۱ ګیلاس وڅښه", "other": "{count} ګیلاسونه وڅښه"},
-    "drinksSips": <String, String>{"=1": "۱ غوړپ وڅښه", "other": "{count} غوړپونه وڅښه"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "د هر پاتې شوي لپاره وڅښه",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "د شرابو څښلو اصول",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "۱ ګیلاس وڅښه", "other": "{count} ګیلاسونه وڅښه"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "۱ غوړپ وڅښه", "other": "{count} غوړپونه وڅښه"},
     if (includesDrinkingPrompts)
       "drinkTitle": "وڅښه!",
     "duplicateName": "دا نوم لا دمخه شته",
@@ -36231,7 +37173,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "رښتیا که جرئت",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ما هېڅکله...",
-    "hidalgoCount": <String, String>{"=1": "۱ ګیلاس", "other": "{count} ګیلاسونه"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "۱ ګیلاس", "other": "{count} ګیلاسونه"},
     "homeWidgetFirstLaunch": "د ویجټ د فعالولو لپاره اپ یو ځل پرانیزه",
     "horseRaceProgressA11y": "{suit}: له {total} څخه {position} پړاو",
     "impostorTextAllImpostorsFound": "ټول جعلکاران وموندل شول!",
@@ -36285,7 +37228,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "د رای ورکولو پایلې",
     "impostorTextVotingTie": "ټای: هیڅوک له منځه نه ځي.",
     "lastPlayer": "وروستی لوبغاړی",
-    "losingTeamDrinks": "بایلونکې لوبډله څښي",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "بایلونکې لوبډله څښي",
     "managePlayers": "لوبغاړي اداره کړه",
     "managePlayersButton": "لوبغاړي اداره کړه",
     "manageTeam": "ډله اداره کړئ",
@@ -36303,7 +37247,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "لوبغاړي:",
     "playersReady": <String, String>{"=1": "۱ لوبغاړی چمتو دی", "other": "{count} لوبغاړي چمتو دي"},
     "playerWon": "{player} لوبه وګټله",
-    "preferenceExplanation": "ټول ځواب ورکوي، لږکي څښي",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ټول ځواب ورکوي، لږکي څښي",
     "preferenceTitle": "کوم یو غوره کوې؟",
     "previous": "مخکینی",
     "privacyOptionsTooltip": "د محرمیت اختیارونه",
@@ -36353,8 +37298,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "دوهمه درجن",
     "rouletteThirdDozen": "درېیمه درجن",
     "secondsRemaining": "ثانیې پاتې",
-    "selectedPlayerDrinks": "ټاکل شوی لوبغاړی څښي",
-    "sipCount": <String, String>{"=1": "۱ غوړپ", "other": "{count} غوړپونه"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "ټاکل شوی لوبغاړی څښي",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "۱ غوړپ", "other": "{count} غوړپونه"},
     "skipTimer": "ټایمر پرېږده",
     "spinRoulette": "رولیټ وڅرخوه",
     "startRace": "ځغلونه پیل کړه",
@@ -36373,7 +37320,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "د پرېښودو لپاره ټک ووهه",
     "teams": "ډلې",
     "thanksForPlaying": "د Wombo Combo د لوبولو مننه!",
-    "thoseWhoDidDrink": "چا چې دا کار کړی وي یا ورسره دا کار شوی وي، هغوی دې وڅښي! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "چا چې دا کار کړی وي یا ورسره دا کار شوی وي، هغوی دې وڅښي! 🍻",
     "timeUp": "وخت ختم شو!",
     "truthTitle": "رښتیا",
     "truthUpper": "رښتیا",
@@ -36513,8 +37461,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "صبر وکړه...",
     "webLoadGamesFailed": "لوبې نشي پورته کولی. خپل پیوستون چیک کړئ.",
     "whatDoYouPreferUpper": "کوم یو غوره کوې؟",
-    "winsHidalgosToDistribute": <String, String>{"=1": "د ورکولو لپاره ۱ ګیلاس ګټي", "other": "د ورکولو لپاره {count} ګیلاسونه ګټي"},
-    "winsSipsToDistribute": <String, String>{"=1": "د ورکولو لپاره ۱ غوړپ ګټي", "other": "د ورکولو لپاره {count} غوړپونه ګټي"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "د ورکولو لپاره ۱ ګیلاس ګټي", "other": "د ورکولو لپاره {count} ګیلاسونه ګټي"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "د ورکولو لپاره ۱ غوړپ ګټي", "other": "د ورکولو لپاره {count} غوړپونه ګټي"},
     "yoNuncaUpper": "ما هېڅکله...",
     "rewardShop_reorderPlayers": "د لوبغاړو ترتیب بدل کړئ",
     "rewardShop_statistics": "د لوبې شمېرې",
@@ -36662,9 +37612,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Tirar Carta",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "A beber!",
-    "drinkForEachMissing": "Bebe por cada uma que faltar",
-    "drinksHidalgos": <String, String>{"=1": "BEBE 1 COPO", "other": "BEBE {count} COPOS"},
-    "drinksSips": <String, String>{"=1": "BEBE 1 GOLE", "other": "BEBE {count} GOLES"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Bebe por cada uma que faltar",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "BEBE 1 COPO", "other": "BEBE {count} COPOS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "BEBE 1 GOLE", "other": "BEBE {count} GOLES"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Bebida!",
     "duplicateName": "Este nome já existe",
@@ -36687,7 +37640,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Verdade ou Desafio",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Eu Nunca",
-    "hidalgoCount": <String, String>{"=1": "1 copo", "other": "{count} copos"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 copo", "other": "{count} copos"},
     "homeWidgetFirstLaunch": "Abre a app uma vez para ativar o widget",
     "horseRaceProgressA11y": "{suit}: etapa {position} de {total}",
     "impostorTextAllImpostorsFound": "Todos os impostores foram descobertos!",
@@ -36743,7 +37697,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Resultados da votação",
     "impostorTextVotingTie": "Empate: ninguém é eliminado.",
     "lastPlayer": "Último Jogador",
-    "losingTeamDrinks": "A equipa que perde bebe",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "A equipa que perde bebe",
     "managePlayers": "Gestão de Jogadores",
     "managePlayersButton": "Gerir Jogadores",
     "manageTeam": "Gerir equipa",
@@ -36761,7 +37716,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Jogadores:",
     "playersReady": <String, String>{"=1": "1 jogador pronto", "other": "{count} jogadores prontos"},
     "playerWon": "{player} ganhou o jogo",
-    "preferenceExplanation": "Todos respondem, a minoria bebe",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Todos respondem, a minoria bebe",
     "preferenceTitle": "O que preferes?",
     "previous": "Anterior",
     "privacyOptionsTooltip": "Opções de privacidade",
@@ -36811,8 +37767,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2.ª dúzia",
     "rouletteThirdDozen": "3.ª dúzia",
     "secondsRemaining": "segundos restantes",
-    "selectedPlayerDrinks": "O jogador escolhido bebe",
-    "sipCount": <String, String>{"=1": "1 gole", "other": "{count} goles"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "O jogador escolhido bebe",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 gole", "other": "{count} goles"},
     "skipTimer": "Saltar Temporizador",
     "spinRoulette": "Girar Roleta",
     "startRace": "Começar corrida",
@@ -36831,7 +37789,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Toca para saltar",
     "teams": "Equipas",
     "thanksForPlaying": "Obrigado por jogares Wombo Combo!",
-    "thoseWhoDidDrink": "Quem já o fez ou a quem já o fizeram bebe! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Quem já o fez ou a quem já o fizeram bebe! 🍻",
     "timeUp": "O tempo acabou!",
     "truthTitle": "Verdade",
     "truthUpper": "VERDADE",
@@ -36966,8 +37925,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Espera...",
     "webLoadGamesFailed": "Não foi possível carregar os jogos. Verifique sua conexão.",
     "whatDoYouPreferUpper": "O QUE PREFERES?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "GANHA 1 COPO PARA DISTRIBUIR", "other": "GANHA {count} COPOS PARA DISTRIBUIR"},
-    "winsSipsToDistribute": <String, String>{"=1": "GANHA 1 GOLE PARA DISTRIBUIR", "other": "GANHA {count} GOLES PARA DISTRIBUIR"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "GANHA 1 COPO PARA DISTRIBUIR", "other": "GANHA {count} COPOS PARA DISTRIBUIR"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "GANHA 1 GOLE PARA DISTRIBUIR", "other": "GANHA {count} GOLES PARA DISTRIBUIR"},
     "yoNuncaUpper": "EU NUNCA",
     "rewardShop_reorderPlayers": "Alterar ordem",
     "rewardShop_statistics": "Estatísticas do jogo",
@@ -37006,8 +37967,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasNaughtyTeam": "Crianças travessas",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Hora de beber!",
-    "drinkForEachMissing": "Beba por cada uma que faltar",
-    "drinkingRules": "Regras de consumo de álcool",
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Beba por cada uma que faltar",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Regras de consumo de álcool",
     "enterName": "Por favor, insira um nome",
     if (includesDrinkingPrompts)
       "everyoneFinishesDrink": "Todos terminam a bebida!",
@@ -37033,7 +37996,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextStartError": "Não foi possível iniciar o jogo. Confira as configurações.",
     "impostorTextStartGame": "Iniciar jogo",
     "impostorTextVoteAgain": "Votar de novo",
-    "losingTeamDrinks": "O time que perde bebe",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "O time que perde bebe",
     "managePlayers": "Gerenciar Jogadores",
     "managePlayersButton": "Gerenciar Jogadores",
     "manageTeam": "Gerenciar equipe",
@@ -37062,7 +38026,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Toque para pular",
     "teams": "Times",
     "thanksForPlaying": "Obrigado por jogar Wombo Combo!",
-    "thoseWhoDidDrink": "Quem já fez isso ou passou por isso bebe! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Quem já fez isso ou passou por isso bebe! 🍻",
     "versusTextBoardMatch": "---- e ---- se enfrentam em ****",
     "whatDoYouPreferUpper": "O QUE VOCÊ PREFERE?",
     if (includesDrinkingPrompts)
@@ -37206,10 +38171,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Kartata hurquy",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Tukuyta ukyay!",
-    "drinkForEachMissing": "Mana nisqayki sapa hukrayku ukyay",
-    "drinkingRules": "Ukyanapaq kamachiykuna",
-    "drinksHidalgos": <String, String>{"=1": "1 QIRUTA UKYAY", "other": "{count} QIRUTA UKYAY"},
-    "drinksSips": <String, String>{"=1": "1 UPYAYCHATA UKYAY", "other": "{count} UPYAYCHATA UKYAY"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Mana nisqayki sapa hukrayku ukyay",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Ukyanapaq kamachiykuna",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 QIRUTA UKYAY", "other": "{count} QIRUTA UKYAY"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 UPYAYCHATA UKYAY", "other": "{count} UPYAYCHATA UKYAY"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Ukyay!",
     "duplicateName": "Kay sutiqa ñam kachkanña",
@@ -37232,7 +38201,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Chiqap utaq sasachakuy",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Manam hayk’aqpas... rurarqanichu",
-    "hidalgoCount": <String, String>{"=1": "1 qiru", "other": "{count} qiru"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 qiru", "other": "{count} qiru"},
     "homeWidgetFirstLaunch": "Widgetta llamk’achinapaq app-ta huk kuti kichariy",
     "horseRaceProgressA11y": "{suit}: {total} etapamanta {position}",
     "impostorTextAllImpostorsFound": "¡Llapa llullakuq runakunam tarirurqaku!",
@@ -37287,7 +38257,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Votacionmanta ruwasqakuna",
     "impostorTextVotingTie": "Corbata: mana pipas chinkachisqachu.",
     "lastPlayer": "Qhipa pukllaq",
-    "losingTeamDrinks": "Atipachisqa equipo ukyan",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Atipachisqa equipo ukyan",
     "managePlayers": "Pukllaqkunata kamachiy",
     "managePlayersButton": "Pukllaqkunata kamachiy",
     "manageTeam": "Equipota kamachiy",
@@ -37305,7 +38276,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Pukllaqkuna:",
     "playersReady": <String, String>{"=1": "1 pukllaq listo", "other": "{count} pukllaqkuna listo"},
     "playerWon": "{player} pukllayta atiparqan",
-    "preferenceExplanation": "Llapan kutichin; aslla kaqkuna ukyan",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Llapan kutichin; aslla kaqkuna ukyan",
     "preferenceTitle": "Mayqinta akllanki?",
     "previous": "Ñawpaq",
     "privacyOptionsTooltip": "Sapanchasqa kananpaq akllanakuna",
@@ -37355,8 +38327,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2 kaq chunka iskay",
     "rouletteThirdDozen": "3 kaq chunka iskay",
     "secondsRemaining": "segundo puchun",
-    "selectedPlayerDrinks": "Akllasqa pukllaq ukyan",
-    "sipCount": <String, String>{"=1": "1 upyaycha", "other": "{count} upyaycha"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Akllasqa pukllaq ukyan",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 upyaycha", "other": "{count} upyaycha"},
     "skipTimer": "Timer-ta pasay",
     "spinRoulette": "Ruletata muyuchiy",
     "startRace": "Kallpayta qallariy",
@@ -37375,7 +38349,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Pasaypaq ñit’iy",
     "teams": "Equipokuna",
     "thanksForPlaying": "Wombo Combo pukllasqaykichikmanta sulpayki!",
-    "thoseWhoDidDrink": "Chayta RURASQAKUNA ukyachunku! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Chayta RURASQAKUNA ukyachunku! 🍻",
     "timeUp": "Pacha tukukun!",
     "truthTitle": "Chiqap",
     "truthUpper": "CHIQAP",
@@ -37526,8 +38501,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Suyay...",
     "webLoadGamesFailed": "Pukllaykunata mana kargayta atirqanchu. T’inkisqaykita qhaway.",
     "whatDoYouPreferUpper": "MAYQINTA AKLLANKI?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "RAQINAPAQ 1 QIRUTA ATIPAY", "other": "RAQINAPAQ {count} QIRUTA ATIPAY"},
-    "winsSipsToDistribute": <String, String>{"=1": "RAQINAPAQ 1 UPYAYCHATA ATIPAY", "other": "RAQINAPAQ {count} UPYAYCHATA ATIPAY"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "RAQINAPAQ 1 QIRUTA ATIPAY", "other": "RAQINAPAQ {count} QIRUTA ATIPAY"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "RAQINAPAQ 1 UPYAYCHATA ATIPAY", "other": "RAQINAPAQ {count} UPYAYCHATA ATIPAY"},
     "yoNuncaUpper": "MANAM HAYK’AQPAS... RURARQANICHU",
     "rewardShop_reorderPlayers": "Pukllaqkunapa ñiqinta tikray",
     "rewardShop_statistics": "Pukllaypa yupayninkuna",
@@ -37675,10 +38652,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Trair ina carta",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Baiva!",
-    "drinkForEachMissing": "Baiva per mintgina che manca",
-    "drinkingRules": "Reglas per baiver",
-    "drinksHidalgos": <String, String>{"=1": "BAIVA 1 MAGIEL", "other": "BAIVA {count} MAGIELS"},
-    "drinksSips": <String, String>{"=1": "BAIVA 1 SCHLUC", "other": "BAIVA {count} SCHLUCS"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Baiva per mintgina che manca",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Reglas per baiver",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "BAIVA 1 MAGIEL", "other": "BAIVA {count} MAGIELS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "BAIVA 1 SCHLUC", "other": "BAIVA {count} SCHLUCS"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Baiva!",
     "duplicateName": "Quest num exista gia",
@@ -37701,7 +38682,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Vardad u sfida",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Jau n’hai mai...",
-    "hidalgoCount": <String, String>{"=1": "1 magiel", "other": "{count} magiels"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 magiel", "other": "{count} magiels"},
     "homeWidgetFirstLaunch": "Avra l’app ina giada per activar il widget",
     "horseRaceProgressA11y": "{suit}: stgalim {position} da {total}",
     "impostorTextAllImpostorsFound": "Tut ils cugliunaders èn vegnids chattads!",
@@ -37758,7 +38740,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Resultat da la votaziun",
     "impostorTextVotingTie": "Pari: Nagin croda ora.",
     "lastPlayer": "Ultim giugader",
-    "losingTeamDrinks": "L’equipa che perda baiva",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "L’equipa che perda baiva",
     "managePlayers": "Administrar giugaders",
     "managePlayersButton": "Administrar giugaders",
     "manageTeam": "Administrar l’equipa",
@@ -37776,7 +38759,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Giugaders:",
     "playersReady": <String, String>{"=1": "1 giugader pront", "other": "{count} giugaders pronts"},
     "playerWon": "{player} ha gudagnà il gieu",
-    "preferenceExplanation": "Tuts respundan; la minoritad baiva",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Tuts respundan; la minoritad baiva",
     "preferenceTitle": "Tge prefieras?",
     "previous": "Precedent",
     "privacyOptionsTooltip": "Opziuns da protecziun da datas",
@@ -37826,8 +38810,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. dunsaina",
     "rouletteThirdDozen": "3. dunsaina",
     "secondsRemaining": "secundas restantas",
-    "selectedPlayerDrinks": "Il giugader tschernì baiva",
-    "sipCount": <String, String>{"=1": "1 schluc", "other": "{count} schlucs"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Il giugader tschernì baiva",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 schluc", "other": "{count} schlucs"},
     "skipTimer": "Sursiglir il timer",
     "spinRoulette": "Girar la ruletta",
     "startRace": "Cumenzar la cursa",
@@ -37846,7 +38832,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tutga per sursiglir",
     "teams": "Equipas",
     "thanksForPlaying": "Grazia per avair giugà Wombo Combo!",
-    "thoseWhoDidDrink": "Tgi che HA fatg quai, baiva! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Tgi che HA fatg quai, baiva! 🍻",
     "timeUp": "Il temp è scadì!",
     "truthTitle": "Vardad",
     "truthUpper": "VARDAD",
@@ -37989,8 +38976,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Spetga...",
     "webLoadGamesFailed": "Ils gieus n'han betg pudì vegnir chargiads. Controlla tia connexiun.",
     "whatDoYouPreferUpper": "TGE PREFIERAS?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "GUDOGNA 1 MAGIEL DA REPARTIR", "other": "GUDOGNA {count} MAGIELS DA REPARTIR"},
-    "winsSipsToDistribute": <String, String>{"=1": "GUDOGNA 1 SCHLUC DA REPARTIR", "other": "GUDOGNA {count} SCHLUCS DA REPARTIR"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "GUDOGNA 1 MAGIEL DA REPARTIR", "other": "GUDOGNA {count} MAGIELS DA REPARTIR"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "GUDOGNA 1 SCHLUC DA REPARTIR", "other": "GUDOGNA {count} SCHLUCS DA REPARTIR"},
     "yoNuncaUpper": "JAU N’HAI MAI...",
     "rewardShop_reorderPlayers": "Midar la successiun dals giugaders",
     "rewardShop_statistics": "Statistica dal gieu",
@@ -38138,10 +39127,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Trage o carte",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "La băut!",
-    "drinkForEachMissing": "Bea pentru fiecare răspuns lipsă",
-    "drinkingRules": "Reguli de băut",
-    "drinksHidalgos": <String, String>{"=1": "BEA 1 PAHAR", "few": "BEA {count} PAHARE", "other": "BEA {count} DE PAHARE"},
-    "drinksSips": <String, String>{"=1": "BEA 1 ÎNGHIȚITURĂ", "few": "BEA {count} ÎNGHIȚITURI", "other": "BEA {count} DE ÎNGHIȚITURI"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Bea pentru fiecare răspuns lipsă",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Reguli de băut",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "BEA 1 PAHAR", "few": "BEA {count} PAHARE", "other": "BEA {count} DE PAHARE"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "BEA 1 ÎNGHIȚITURĂ", "few": "BEA {count} ÎNGHIȚITURI", "other": "BEA {count} DE ÎNGHIȚITURI"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Băutură!",
     "duplicateName": "Acest nume există deja",
@@ -38164,7 +39157,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Adevăr sau provocare",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Eu niciodată",
-    "hidalgoCount": <String, String>{"=1": "1 pahar", "few": "{count} pahare", "other": "{count} de pahare"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 pahar", "few": "{count} pahare", "other": "{count} de pahare"},
     "homeWidgetFirstLaunch": "Deschide aplicația o dată pentru a activa widgetul",
     "horseRaceProgressA11y": "{suit}: etapa {position} din {total}",
     "impostorTextAllImpostorsFound": "Toți impostorii au fost găsiți!",
@@ -38220,7 +39214,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Rezultatele votului",
     "impostorTextVotingTie": "Cravată: nimeni nu este eliminat.",
     "lastPlayer": "Ultimul jucător",
-    "losingTeamDrinks": "Echipa care pierde bea",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Echipa care pierde bea",
     "managePlayers": "Gestionare jucători",
     "managePlayersButton": "Gestionează jucătorii",
     "manageTeam": "Gestionează echipa",
@@ -38238,7 +39233,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Jucători:",
     "playersReady": <String, String>{"=1": "1 jucător pregătit", "few": "{count} jucători pregătiți", "other": "{count} de jucători pregătiți"},
     "playerWon": "{player} a câștigat jocul",
-    "preferenceExplanation": "Toată lumea răspunde, minoritatea bea",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Toată lumea răspunde, minoritatea bea",
     "preferenceTitle": "Ce ai prefera?",
     "previous": "Anterior",
     "privacyOptionsTooltip": "Opțiuni de confidențialitate",
@@ -38288,8 +39284,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "A doua duzină",
     "rouletteThirdDozen": "A treia duzină",
     "secondsRemaining": "secunde rămase",
-    "selectedPlayerDrinks": "Jucătorul ales bea",
-    "sipCount": <String, String>{"=1": "1 înghițitură", "few": "{count} înghițituri", "other": "{count} de înghițituri"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Jucătorul ales bea",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 înghițitură", "few": "{count} înghițituri", "other": "{count} de înghițituri"},
     "skipTimer": "Sari peste cronometru",
     "spinRoulette": "Învârte ruleta",
     "startRace": "Începe cursa",
@@ -38308,7 +39306,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Atinge pentru a sări",
     "teams": "Echipe",
     "thanksForPlaying": "Mulțumim că ai jucat Wombo Combo!",
-    "thoseWhoDidDrink": "Cei care au făcut-o sau cărora li s-a făcut beau! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Cei care au făcut-o sau cărora li s-a făcut beau! 🍻",
     "timeUp": "Timpul a expirat!",
     "truthTitle": "Adevăr",
     "truthUpper": "ADEVĂR",
@@ -38454,16 +39453,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Așteaptă...",
     "webLoadGamesFailed": "Jocurile nu au putut fi încărcate. Verificați-vă conexiunea.",
     "whatDoYouPreferUpper": "CE AI PREFERA?",
-    "winsHidalgosToDistribute": <String, String>{
-      "=1": "CÂȘTIGĂ 1 PAHAR DE ÎMPĂRȚIT",
-      "few": "CÂȘTIGĂ {count} PAHARE DE ÎMPĂRȚIT",
-      "other": "CÂȘTIGĂ {count} DE PAHARE DE ÎMPĂRȚIT"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "=1": "CÂȘTIGĂ 1 ÎNGHIȚITURĂ DE ÎMPĂRȚIT",
-      "few": "CÂȘTIGĂ {count} ÎNGHIȚITURI DE ÎMPĂRȚIT",
-      "other": "CÂȘTIGĂ {count} DE ÎNGHIȚITURI DE ÎMPĂRȚIT"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "=1": "CÂȘTIGĂ 1 PAHAR DE ÎMPĂRȚIT",
+        "few": "CÂȘTIGĂ {count} PAHARE DE ÎMPĂRȚIT",
+        "other": "CÂȘTIGĂ {count} DE PAHARE DE ÎMPĂRȚIT"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "=1": "CÂȘTIGĂ 1 ÎNGHIȚITURĂ DE ÎMPĂRȚIT",
+        "few": "CÂȘTIGĂ {count} ÎNGHIȚITURI DE ÎMPĂRȚIT",
+        "other": "CÂȘTIGĂ {count} DE ÎNGHIȚITURI DE ÎMPĂRȚIT"
+      },
     "yoNuncaUpper": "EU NICIODATĂ",
     "rewardShop_reorderPlayers": "Schimbă ordinea jucătorilor",
     "rewardShop_statistics": "Statistici de joc",
@@ -38612,19 +39613,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Взять карту",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Пьём!",
-    "drinkForEachMissing": "Пей за каждый пропущенный ответ",
-    "drinksHidalgos": <String, String>{
-      "one": "ПЬЁТ {count} БОКАЛ",
-      "few": "ПЬЁТ {count} БОКАЛА",
-      "many": "ПЬЁТ {count} БОКАЛОВ",
-      "other": "ПЬЁТ {count} БОКАЛА"
-    },
-    "drinksSips": <String, String>{
-      "one": "ПЬЁТ {count} ГЛОТОК",
-      "few": "ПЬЁТ {count} ГЛОТКА",
-      "many": "ПЬЁТ {count} ГЛОТКОВ",
-      "other": "ПЬЁТ {count} ГЛОТКА"
-    },
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Пей за каждый пропущенный ответ",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{
+        "one": "ПЬЁТ {count} БОКАЛ",
+        "few": "ПЬЁТ {count} БОКАЛА",
+        "many": "ПЬЁТ {count} БОКАЛОВ",
+        "other": "ПЬЁТ {count} БОКАЛА"
+      },
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{
+        "one": "ПЬЁТ {count} ГЛОТОК",
+        "few": "ПЬЁТ {count} ГЛОТКА",
+        "many": "ПЬЁТ {count} ГЛОТКОВ",
+        "other": "ПЬЁТ {count} ГЛОТКА"
+      },
     if (includesDrinkingPrompts)
       "drinkTitle": "Выпивка!",
     "duplicateName": "Это имя уже существует",
@@ -38647,7 +39651,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Правда или действие",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Я никогда не",
-    "hidalgoCount": <String, String>{"one": "{count} бокал", "few": "{count} бокала", "many": "{count} бокалов", "other": "{count} бокала"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} бокал", "few": "{count} бокала", "many": "{count} бокалов", "other": "{count} бокала"},
     "homeWidgetFirstLaunch": "Открой приложение один раз, чтобы активировать виджет",
     "horseRaceProgressA11y": "{suit}: этап {position} из {total}",
     "impostorTextAllImpostorsFound": "Все самозванцы найдены!",
@@ -38704,7 +39709,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Результаты голосования",
     "impostorTextVotingTie": "Ничья: никто не выбывает.",
     "lastPlayer": "Последний игрок",
-    "losingTeamDrinks": "Проигравшая команда пьёт",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Проигравшая команда пьёт",
     "managePlayers": "Управление игроками",
     "managePlayersButton": "Управлять игроками",
     "manageTeam": "Управление командой",
@@ -38727,7 +39733,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "other": "{count} игрока готовы"
     },
     "playerWon": "{player} выиграл игру",
-    "preferenceExplanation": "Отвечают все, меньшинство пьёт",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Отвечают все, меньшинство пьёт",
     "preferenceTitle": "Что ты выберешь?",
     "previous": "Предыдущий",
     "privacyOptionsTooltip": "Параметры конфиденциальности",
@@ -38777,8 +39784,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-я дюжина",
     "rouletteThirdDozen": "3-я дюжина",
     "secondsRemaining": "секунд осталось",
-    "selectedPlayerDrinks": "Выбранный игрок пьёт",
-    "sipCount": <String, String>{"one": "{count} глоток", "few": "{count} глотка", "many": "{count} глотков", "other": "{count} глотка"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Выбранный игрок пьёт",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} глоток", "few": "{count} глотка", "many": "{count} глотков", "other": "{count} глотка"},
     "skipTimer": "Пропустить таймер",
     "spinRoulette": "Крутить рулетку",
     "startRace": "Начать скачку",
@@ -38797,7 +39806,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Нажми, чтобы пропустить",
     "teams": "Команды",
     "thanksForPlaying": "Спасибо за игру в Wombo Combo!",
-    "thoseWhoDidDrink": "Кто это делал или с кем это делали — пьёт! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Кто это делал или с кем это делали — пьёт! 🍻",
     "timeUp": "Время вышло!",
     "truthTitle": "Правда",
     "truthUpper": "ПРАВДА",
@@ -38944,18 +39954,20 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Подожди...",
     "webLoadGamesFailed": "Не удалось загрузить игры. Проверьте свое соединение.",
     "whatDoYouPreferUpper": "ЧТО ТЫ ВЫБЕРЕШЬ?",
-    "winsHidalgosToDistribute": <String, String>{
-      "one": "ПОЛУЧАЕТ {count} БОКАЛ ДЛЯ РАСПРЕДЕЛЕНИЯ",
-      "few": "ПОЛУЧАЕТ {count} БОКАЛА ДЛЯ РАСПРЕДЕЛЕНИЯ",
-      "many": "ПОЛУЧАЕТ {count} БОКАЛОВ ДЛЯ РАСПРЕДЕЛЕНИЯ",
-      "other": "ПОЛУЧАЕТ {count} БОКАЛА ДЛЯ РАСПРЕДЕЛЕНИЯ"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "one": "ПОЛУЧАЕТ {count} ГЛОТОК ДЛЯ РАСПРЕДЕЛЕНИЯ",
-      "few": "ПОЛУЧАЕТ {count} ГЛОТКА ДЛЯ РАСПРЕДЕЛЕНИЯ",
-      "many": "ПОЛУЧАЕТ {count} ГЛОТКОВ ДЛЯ РАСПРЕДЕЛЕНИЯ",
-      "other": "ПОЛУЧАЕТ {count} ГЛОТКА ДЛЯ РАСПРЕДЕЛЕНИЯ"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "one": "ПОЛУЧАЕТ {count} БОКАЛ ДЛЯ РАСПРЕДЕЛЕНИЯ",
+        "few": "ПОЛУЧАЕТ {count} БОКАЛА ДЛЯ РАСПРЕДЕЛЕНИЯ",
+        "many": "ПОЛУЧАЕТ {count} БОКАЛОВ ДЛЯ РАСПРЕДЕЛЕНИЯ",
+        "other": "ПОЛУЧАЕТ {count} БОКАЛА ДЛЯ РАСПРЕДЕЛЕНИЯ"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "one": "ПОЛУЧАЕТ {count} ГЛОТОК ДЛЯ РАСПРЕДЕЛЕНИЯ",
+        "few": "ПОЛУЧАЕТ {count} ГЛОТКА ДЛЯ РАСПРЕДЕЛЕНИЯ",
+        "many": "ПОЛУЧАЕТ {count} ГЛОТКОВ ДЛЯ РАСПРЕДЕЛЕНИЯ",
+        "other": "ПОЛУЧАЕТ {count} ГЛОТКА ДЛЯ РАСПРЕДЕЛЕНИЯ"
+      },
     "yoNuncaUpper": "Я НИКОГДА НЕ",
     "rewardShop_reorderPlayers": "Изменить порядок игроков",
     "rewardShop_statistics": "Статистика игры",
@@ -39104,10 +40116,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Fata ikarita",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Nywa!",
-    "drinkForEachMissing": "Nywa kuri buri kimwe utavuze",
-    "drinkingRules": "Amategeko yo kunywa inzoga",
-    "drinksHidalgos": <String, String>{"=1": "NYWA IKIRAHURE 1", "other": "NYWA IBIRAHURE {count}"},
-    "drinksSips": <String, String>{"=1": "NYWA AGATAMA 1", "other": "NYWA UDUTAMA {count}"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Nywa kuri buri kimwe utavuze",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Amategeko yo kunywa inzoga",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "NYWA IKIRAHURE 1", "other": "NYWA IBIRAHURE {count}"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "NYWA AGATAMA 1", "other": "NYWA UDUTAMA {count}"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Nywa!",
     "duplicateName": "Iri zina risanzwe rihari",
@@ -39130,7 +40146,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Ukuri cyangwa ikigeragezo",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Nta na rimwe nigeze...",
-    "hidalgoCount": <String, String>{"=1": "ikirahure 1", "other": "ibirahure {count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "ikirahure 1", "other": "ibirahure {count}"},
     "homeWidgetFirstLaunch": "Fungura app rimwe kugira ngo utangize widget",
     "horseRaceProgressA11y": "{suit}: icyiciro cya {position} muri {total}",
     "impostorTextAllImpostorsFound": "Ababeshya bose barabonetse!",
@@ -39185,7 +40202,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Ibisubizo by'itora",
     "impostorTextVotingTie": "Ikaruvati: ntamuntu ukurwaho.",
     "lastPlayer": "Umukinnyi wa nyuma",
-    "losingTeamDrinks": "Ikipe itsinzwe iranywa",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ikipe itsinzwe iranywa",
     "managePlayers": "Genzura abakinnyi",
     "managePlayersButton": "Genzura abakinnyi",
     "manageTeam": "Gucunga ikipe",
@@ -39203,7 +40221,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Abakinnyi:",
     "playersReady": <String, String>{"=1": "umukinnyi 1 yiteguye", "other": "abakinnyi {count} biteguye"},
     "playerWon": "{player} yatsinze umukino",
-    "preferenceExplanation": "Bose barasubiza, bake baranywa",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Bose barasubiza, bake baranywa",
     "preferenceTitle": "Wahitamo iki?",
     "previous": "Ibanjirije",
     "privacyOptionsTooltip": "Amahitamo yerekeye ubuzima bwite",
@@ -39253,8 +40272,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Itsinda rya 2 rya 12",
     "rouletteThirdDozen": "Itsinda rya 3 rya 12",
     "secondsRemaining": "amasegonda asigaye",
-    "selectedPlayerDrinks": "Umukinnyi watoranyijwe aranywa",
-    "sipCount": <String, String>{"=1": "agatama 1", "other": "udutama {count}"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Umukinnyi watoranyijwe aranywa",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "agatama 1", "other": "udutama {count}"},
     "skipTimer": "Simbuka igihe",
     "spinRoulette": "Zunguriza roulette",
     "startRace": "Tangira isiganwa",
@@ -39273,7 +40294,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Kanda kugira ngo usimbuke",
     "teams": "Amakipe",
     "thanksForPlaying": "Murakoze gukina Wombo Combo!",
-    "thoseWhoDidDrink": "Ababikoze cyangwa ababikorewe baranywa! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ababikoze cyangwa ababikorewe baranywa! 🍻",
     "timeUp": "Igihe kirarangiye!",
     "truthTitle": "Ukuri",
     "truthUpper": "UKURI",
@@ -39416,8 +40438,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Tegereza...",
     "webLoadGamesFailed": "Ntushobora gupakira imikino. Reba aho uhurira.",
     "whatDoYouPreferUpper": "WAHITAMO IKI?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ATSINDIRA IKIRAHURE 1 CYO GUTANGA", "other": "ATSINDIRA IBIRAHURE {count} BYO GUTANGA"},
-    "winsSipsToDistribute": <String, String>{"=1": "ATSINDIRA AGATAMA 1 KO GUTANGA", "other": "ATSINDIRA UDUTAMA {count} TWO GUTANGA"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ATSINDIRA IKIRAHURE 1 CYO GUTANGA", "other": "ATSINDIRA IBIRAHURE {count} BYO GUTANGA"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ATSINDIRA AGATAMA 1 KO GUTANGA", "other": "ATSINDIRA UDUTAMA {count} TWO GUTANGA"},
     "yoNuncaUpper": "NTA NA RIMWE NIGEZE...",
     "rewardShop_reorderPlayers": "Hindura uko abakinnyi bakurikirana",
     "rewardShop_statistics": "Imibare y’umukino",
@@ -39565,10 +40589,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "ڪارڊ ڪڍو",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "سڄو پيئو!",
-    "drinkForEachMissing": "هر رهجي ويل شيءِ لاءِ پيئو",
-    "drinkingRules": "شراب پيئڻ جا قاعدا",
-    "drinksHidalgos": <String, String>{"=1": "1 گلاس پيئو", "other": "{count} گلاس پيئو"},
-    "drinksSips": <String, String>{"=1": "1 ڍڪ پيئو", "other": "{count} ڍڪ پيئو"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "هر رهجي ويل شيءِ لاءِ پيئو",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "شراب پيئڻ جا قاعدا",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 گلاس پيئو", "other": "{count} گلاس پيئو"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ڍڪ پيئو", "other": "{count} ڍڪ پيئو"},
     if (includesDrinkingPrompts)
       "drinkTitle": "پيئو!",
     "duplicateName": "هي نالو اڳ ۾ موجود آهي",
@@ -39591,7 +40619,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "سچ يا همت",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "مون ڪڏهن به... ناهي ڪيو",
-    "hidalgoCount": <String, String>{"=1": "1 گلاس", "other": "{count} گلاس"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 گلاس", "other": "{count} گلاس"},
     "homeWidgetFirstLaunch": "وِجيٽ چالو ڪرڻ لاءِ ايپ هڪ ڀيرو کوليو",
     "horseRaceProgressA11y": "{suit}: {total} مان مرحلو {position}",
     "impostorTextAllImpostorsFound": "سڀ ڪوڙا مليا!",
@@ -39645,7 +40674,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ووٽنگ جا نتيجا",
     "impostorTextVotingTie": "ٽائي: ڪو به ختم نه ڪيو ويو آهي.",
     "lastPlayer": "آخري رانديگر",
-    "losingTeamDrinks": "هارائيندڙ ٽيم پيئي ٿي",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "هارائيندڙ ٽيم پيئي ٿي",
     "managePlayers": "رانديگر سنڀاليو",
     "managePlayersButton": "رانديگر سنڀاليو",
     "manageTeam": "ٽيم سنڀاليو",
@@ -39663,7 +40693,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "رانديگر:",
     "playersReady": <String, String>{"=1": "1 رانديگر تيار", "other": "{count} رانديگر تيار"},
     "playerWon": "{player} راند کٽي ورتي",
-    "preferenceExplanation": "سڀ جواب ڏين؛ گهٽ تعداد وارا پيئن",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "سڀ جواب ڏين؛ گهٽ تعداد وارا پيئن",
     "preferenceTitle": "توهان ڪهڙو چونڊيندا؟",
     "previous": "اڳيون",
     "privacyOptionsTooltip": "رازداري جا اختيار",
@@ -39713,8 +40744,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "ٻيو درجن",
     "rouletteThirdDozen": "ٽيون درجن",
     "secondsRemaining": "سيڪنڊ باقي",
-    "selectedPlayerDrinks": "چونڊيل رانديگر پيئي",
-    "sipCount": <String, String>{"=1": "1 ڍڪ", "other": "{count} ڍڪ"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "چونڊيل رانديگر پيئي",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ڍڪ", "other": "{count} ڍڪ"},
     "skipTimer": "ٽائمر ڇڏايو",
     "spinRoulette": "روليٽ ڦيرايو",
     "startRace": "ڊوڙ شروع ڪريو",
@@ -39733,7 +40766,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ڇڏڻ لاءِ ٽيپ ڪريو",
     "teams": "ٽيمون",
     "thanksForPlaying": "Wombo Combo کيڏڻ لاءِ مهرباني!",
-    "thoseWhoDidDrink": "جن اهو ڪيو آهي يا جن سان اهو ڪيو ويو آهي، اهي پيئن! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "جن اهو ڪيو آهي يا جن سان اهو ڪيو ويو آهي، اهي پيئن! 🍻",
     "timeUp": "وقت ختم!",
     "truthTitle": "سچ",
     "truthUpper": "سچ",
@@ -39872,8 +40906,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "انتظار ڪريو...",
     "webLoadGamesFailed": "رانديون لوڊ نه ٿي سگھيون. پنھنجي ڪنيڪشن چيڪ ڪريو.",
     "whatDoYouPreferUpper": "توهان ڪهڙو چونڊيندا؟",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ورهاڻ لاءِ 1 گلاس کٽو", "other": "ورهاڻ لاءِ {count} گلاس کٽو"},
-    "winsSipsToDistribute": <String, String>{"=1": "ورهاڻ لاءِ 1 ڍڪ کٽو", "other": "ورهاڻ لاءِ {count} ڍڪ کٽو"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ورهاڻ لاءِ 1 گلاس کٽو", "other": "ورهاڻ لاءِ {count} گلاس کٽو"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ورهاڻ لاءِ 1 ڍڪ کٽو", "other": "ورهاڻ لاءِ {count} ڍڪ کٽو"},
     "yoNuncaUpper": "مون ڪڏهن به... ناهي ڪيو",
     "rewardShop_reorderPlayers": "رانديگرن جي ترتيب بدلايو",
     "rewardShop_statistics": "راند جا انگ اکر",
@@ -40022,10 +41058,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "ယူႇၶႅပ်း",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "သူပ်းႁႂ်ႈသုတ်း!",
-    "drinkForEachMissing": "သူပ်းတွၼ်ႈတႃႇၵူႈလွင်ႈတီႈလုတ်ႈ",
-    "drinkingRules": "ပၵ်းပိူင်လွင်ႈၵိၼ်လဝ်ႈ",
-    "drinksHidalgos": <String, String>{"=1": "သူပ်း 1 ၵွၵ်း", "other": "သူပ်း {count} ၵွၵ်း"},
-    "drinksSips": <String, String>{"=1": "သူပ်း 1 ဢိုၵ်ႉ", "other": "သူပ်း {count} ဢိုၵ်ႉ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "သူပ်းတွၼ်ႈတႃႇၵူႈလွင်ႈတီႈလုတ်ႈ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "ပၵ်းပိူင်လွင်ႈၵိၼ်လဝ်ႈ",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "သူပ်း 1 ၵွၵ်း", "other": "သူပ်း {count} ၵွၵ်း"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "သူပ်း 1 ဢိုၵ်ႉ", "other": "သူပ်း {count} ဢိုၵ်ႉ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "သူပ်း!",
     "duplicateName": "ၸိုဝ်ႈၼႆႉမီးယဝ်ႉ",
@@ -40048,7 +41088,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "တႄႉတႄႉ ဢမ်ႇၼၼ် တႃႉတၢႆ",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ၵဝ်ၶႃႈဢမ်ႇယၢမ်ႈ...",
-    "hidalgoCount": <String, String>{"=1": "1 ၵွၵ်း", "other": "{count} ၵွၵ်း"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ၵွၵ်း", "other": "{count} ၵွၵ်း"},
     "homeWidgetFirstLaunch": "ပိုတ်ႇဢႅပ်ႉၼိုင်ႈပွၵ်ႈ တႃႇႁႂ်ႈ widget ႁဵတ်းၵၢၼ်",
     "horseRaceProgressA11y": "{suit}: ၶၵ်ႉတွၼ်ႈ {position} ၼႂ်း {total}",
     "impostorTextAllImpostorsFound": "ၵူၼ်းလႅၼ်ၵူၼ်း လႆႈႁၼ်မူတ်းယဝ်ႉ!",
@@ -40104,7 +41145,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ၽွၼ်းၵၢၼ်တွတ်ႈၶႅပ်းၵၢင်ၸႂ်",
     "impostorTextVotingTie": "တီး- ဢမ်ႇမီးၽႂ်ထုၵ်ႇထွၼ်ဢွၵ်ႇ။",
     "lastPlayer": "ၽူႈလဵၼ်ႈၵေႃႉလိုၼ်း",
-    "losingTeamDrinks": "ၸုမ်းဢၼ်သုမ်းၼၼ်ႉ တေလႆႈသူပ်း",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ၸုမ်းဢၼ်သုမ်းၼၼ်ႉ တေလႆႈသူပ်း",
     "managePlayers": "ၵုမ်းၵမ်ၽူႈလဵၼ်ႈ",
     "managePlayersButton": "ၵုမ်းၵမ်ၽူႈလဵၼ်ႈ",
     "manageTeam": "ၸတ်းၵၢၼ်ၸုမ်း",
@@ -40122,7 +41164,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ၽူႈလဵၼ်ႈ:",
     "playersReady": <String, String>{"=1": "ၽူႈလဵၼ်ႈ 1 ၵေႃႉ တႅင်ႈတူဝ်ႈ", "other": "ၽူႈလဵၼ်ႈ {count} ၵေႃႉ တႅင်ႈတူဝ်ႈ"},
     "playerWon": "{player} ပေႉၵဵမ်းယဝ်ႉ",
-    "preferenceExplanation": "ၵူႈၵေႃႉတွပ်ႇ; ၸုမ်းဢေႇသူပ်း",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ၵူႈၵေႃႉတွပ်ႇ; ၸုမ်းဢေႇသူပ်း",
     "preferenceTitle": "သူတေလိုလၢႆးလႂ်?",
     "previous": "ပူၼ်ႉမႃး",
     "privacyOptionsTooltip": "တၢင်းလိူၵ်ႈလွင်ႈသုၼ်ႇတူဝ်",
@@ -40172,8 +41215,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "12 ၸုမ်း 2",
     "rouletteThirdDozen": "12 ၸုမ်း 3",
     "secondsRemaining": "ဝိၼႃႇတီႇၵိုတ်း",
-    "selectedPlayerDrinks": "ၽူႈလဵၼ်ႈတီႈလိူၵ်ႈ သူပ်း",
-    "sipCount": <String, String>{"=1": "1 ဢိုၵ်ႉ", "other": "{count} ဢိုၵ်ႉ"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "ၽူႈလဵၼ်ႈတီႈလိူၵ်ႈ သူပ်း",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ဢိုၵ်ႉ", "other": "{count} ဢိုၵ်ႉ"},
     "skipTimer": "ၶၢမ်ႈတႆႇမႃႇ",
     "spinRoulette": "ပၼ်ရူဝ်ႇလႅတ်ႉမုၼ်း",
     "startRace": "တႄႇပၢင်ၶႄႉ",
@@ -40192,7 +41237,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ၼဵၵ်းတႃႇၶၢမ်ႈ",
     "teams": "ၸုမ်း",
     "thanksForPlaying": "ယိၼ်းၸူမ်းတီႈလဵၼ်ႈ Wombo Combo!",
-    "thoseWhoDidDrink": "ၽူႈတီႈယၢမ်ႈႁဵတ်းမၼ်း ဢမ်ႇၼၼ် ၽူႈတီႈၶၢမ်ႇႁဵတ်းမၼ်း သူပ်း! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "ၽူႈတီႈယၢမ်ႈႁဵတ်းမၼ်း ဢမ်ႇၼၼ် ၽူႈတီႈၶၢမ်ႇႁဵတ်းမၼ်း သူပ်း! 🍻",
     "timeUp": "ၶၢဝ်းယၢမ်းသုတ်းယဝ်ႉ!",
     "truthTitle": "တႄႉတႄႉ",
     "truthUpper": "တႄႉတႄႉ",
@@ -40339,8 +41385,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "ပႂ်ႉ...",
     "webLoadGamesFailed": "ဢမ်ႇၸၢင်ႈ load ၵဵမ်းလႆႈ။ တူၺ်းလွင်ႈၵပ်းသိုပ်ႇၸဝ်ႈၵဝ်ႇ။",
     "whatDoYouPreferUpper": "သူတေလိုလၢႆးလႂ်?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ပေႉ 1 ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ", "other": "ပေႉ {count} ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ"},
-    "winsSipsToDistribute": <String, String>{"=1": "ပေႉ 1 ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ", "other": "ပေႉ {count} ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ပေႉ 1 ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ", "other": "ပေႉ {count} ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ပေႉ 1 ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ", "other": "ပေႉ {count} ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ"},
     "yoNuncaUpper": "ၵဝ်ၶႃႈဢမ်ႇယၢမ်ႈ...",
     "rewardShop_bottleGame": "ၵဵမ်းပၼ်ႇတဝ်ႈၼမ်ႉ",
     "rewardShop_features": "ႁၢင်ႊၽၢင်",
@@ -40489,10 +41537,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "කාඩ් එකක් අදින්න",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "බොන්න!",
-    "drinkForEachMissing": "මඟහැරුණු එකකට එක බොන්න",
-    "drinkingRules": "මත්පැන් පානය කිරීමේ නීති",
-    "drinksHidalgos": <String, String>{"=1": "වීදුරුවක් 1 බොන්න", "other": "වීදුරු {count} බොන්න"},
-    "drinksSips": <String, String>{"=1": "උගුරක් 1 බොන්න", "other": "උගුරු {count} බොන්න"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "මඟහැරුණු එකකට එක බොන්න",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "මත්පැන් පානය කිරීමේ නීති",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "වීදුරුවක් 1 බොන්න", "other": "වීදුරු {count} බොන්න"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "උගුරක් 1 බොන්න", "other": "උගුරු {count} බොන්න"},
     if (includesDrinkingPrompts)
       "drinkTitle": "බොන්න!",
     "duplicateName": "මෙම නම දැනටමත් තිබේ",
@@ -40515,7 +41567,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "සත්‍යය හෝ අභියෝගය",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "මම කවදාවත්...",
-    "hidalgoCount": <String, String>{"=1": "වීදුරුවක් 1", "other": "වීදුරු {count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "වීදුරුවක් 1", "other": "වීදුරු {count}"},
     "homeWidgetFirstLaunch": "විජට් එක සක්‍රීය කිරීමට යෙදුම එක් වරක් විවෘත කරන්න",
     "horseRaceProgressA11y": "{suit}: අදියර {total} න් {position}",
     "impostorTextAllImpostorsFound": "සියලුම වංචාකරුවන් සොයාගත්තා!",
@@ -40572,7 +41625,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ඡන්ද ප්රතිඵල",
     "impostorTextVotingTie": "ටයි: කිසිවෙකු ඉවත් නොකෙරේ.",
     "lastPlayer": "අවසාන ක්‍රීඩකයා",
-    "losingTeamDrinks": "පරාජිත කණ්ඩායම බොනවා",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "පරාජිත කණ්ඩායම බොනවා",
     "managePlayers": "ක්‍රීඩකයන් කළමනාකරණය",
     "managePlayersButton": "ක්‍රීඩකයන් කළමනාකරණය",
     "manageTeam": "කණ්ඩායම කළමනාකරණය කරන්න",
@@ -40590,7 +41644,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ක්‍රීඩකයන්:",
     "playersReady": <String, String>{"=1": "ක්‍රීඩකයෙක් සූදානම්", "other": "ක්‍රීඩකයන් {count} සූදානම්"},
     "playerWon": "{player} ක්‍රීඩාව දිනුවා",
-    "preferenceExplanation": "හැමෝම පිළිතුරු දෙයි, අඩු පිරිස බොන්න",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "හැමෝම පිළිතුරු දෙයි, අඩු පිරිස බොන්න",
     "preferenceTitle": "ඔයා කැමති මොකටද?",
     "previous": "පෙර",
     "privacyOptionsTooltip": "රහස්‍යතා විකල්ප",
@@ -40640,8 +41695,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "දෙවන දුසිම",
     "rouletteThirdDozen": "තුන්වන දුසිම",
     "secondsRemaining": "තත්පර ඉතිරි",
-    "selectedPlayerDrinks": "තෝරාගත් ක්‍රීඩකයා බොන්න",
-    "sipCount": <String, String>{"=1": "උගුරක් 1", "other": "උගුරු {count}"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "තෝරාගත් ක්‍රීඩකයා බොන්න",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "උගුරක් 1", "other": "උගුරු {count}"},
     "skipTimer": "ටයිමරය මඟහරින්න",
     "spinRoulette": "රූලට් කරකවන්න",
     "startRace": "තරඟය අරඹන්න",
@@ -40660,7 +41717,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "මඟහැරීමට තට්ටු කරන්න",
     "teams": "කණ්ඩායම්",
     "thanksForPlaying": "Wombo Combo ක්‍රීඩා කළාට ස්තූතියි!",
-    "thoseWhoDidDrink": "ඒක කරපු අය හෝ තමන්ට ඒක කරලා තියෙන අය බොන්න! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "ඒක කරපු අය හෝ තමන්ට ඒක කරලා තියෙන අය බොන්න! 🍻",
     "timeUp": "වෙලාව ඉවරයි!",
     "truthTitle": "සත්‍යය",
     "truthUpper": "සත්‍යය",
@@ -40805,8 +41863,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "ඉන්න...",
     "webLoadGamesFailed": "ක්‍රීඩා පූරණය කළ නොහැකි විය. ඔබගේ සම්බන්ධතාවය පරීක්ෂා කරන්න.",
     "whatDoYouPreferUpper": "ඔයා කැමති මොකටද?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "බෙදන්න වීදුරුවක් 1 දිනයි", "other": "බෙදන්න වීදුරු {count} දිනයි"},
-    "winsSipsToDistribute": <String, String>{"=1": "බෙදන්න උගුරක් 1 දිනයි", "other": "බෙදන්න උගුරු {count} දිනයි"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "බෙදන්න වීදුරුවක් 1 දිනයි", "other": "බෙදන්න වීදුරු {count} දිනයි"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "බෙදන්න උගුරක් 1 දිනයි", "other": "බෙදන්න උගුරු {count} දිනයි"},
     "yoNuncaUpper": "මම කවදාවත්...",
     "rewardShop_reorderPlayers": "ක්‍රීඩකයන්ගේ අනුපිළිවෙළ වෙනස් කරන්න",
     "rewardShop_statistics": "ක්‍රීඩා සංඛ්‍යාලේඛන",
@@ -40954,10 +42014,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Potiahnuť kartu",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Pijeme!",
-    "drinkForEachMissing": "Pi za každú chýbajúcu odpoveď",
-    "drinkingRules": "Pravidlá pitia",
-    "drinksHidalgos": <String, String>{"=1": "PIJE 1 POHÁR", "few": "PIJE {count} POHÁRE", "other": "PIJE {count} POHÁROV"},
-    "drinksSips": <String, String>{"=1": "PIJE 1 DÚŠOK", "few": "PIJE {count} DÚŠKY", "other": "PIJE {count} DÚŠKOV"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Pi za každú chýbajúcu odpoveď",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Pravidlá pitia",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "PIJE 1 POHÁR", "few": "PIJE {count} POHÁRE", "other": "PIJE {count} POHÁROV"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "PIJE 1 DÚŠOK", "few": "PIJE {count} DÚŠKY", "other": "PIJE {count} DÚŠKOV"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Nápoj!",
     "duplicateName": "Toto meno už existuje",
@@ -40980,7 +42044,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Pravda alebo výzva",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Nikdy som",
-    "hidalgoCount": <String, String>{"=1": "1 pohár", "few": "{count} poháre", "other": "{count} pohárov"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 pohár", "few": "{count} poháre", "other": "{count} pohárov"},
     "homeWidgetFirstLaunch": "Otvor aplikáciu raz, aby sa widget aktivoval",
     "horseRaceProgressA11y": "{suit}: etapa {position} z {total}",
     "impostorTextAllImpostorsFound": "Všetci podvodníci sa našli!",
@@ -41035,7 +42100,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Výsledky hlasovania",
     "impostorTextVotingTie": "Kravata: nikto nie je vylúčený.",
     "lastPlayer": "Posledný hráč",
-    "losingTeamDrinks": "Porazený tím pije",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Porazený tím pije",
     "managePlayers": "Správa hráčov",
     "managePlayersButton": "Spravovať hráčov",
     "manageTeam": "Spravovať tím",
@@ -41053,7 +42119,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Hráči:",
     "playersReady": <String, String>{"=1": "1 hráč pripravený", "few": "{count} hráči pripravení", "other": "{count} hráčov pripravených"},
     "playerWon": "{player} vyhral hru",
-    "preferenceExplanation": "Všetci odpovedia, menšina pije",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Všetci odpovedia, menšina pije",
     "preferenceTitle": "Čo by si radšej?",
     "previous": "Predchádzajúci",
     "privacyOptionsTooltip": "Možnosti ochrany osobných údajov",
@@ -41103,8 +42170,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tucet",
     "rouletteThirdDozen": "3. tucet",
     "secondsRemaining": "sekúnd zostáva",
-    "selectedPlayerDrinks": "Vybraný hráč pije",
-    "sipCount": <String, String>{"=1": "1 dúšok", "few": "{count} dúšky", "other": "{count} dúškov"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Vybraný hráč pije",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 dúšok", "few": "{count} dúšky", "other": "{count} dúškov"},
     "skipTimer": "Preskočiť časovač",
     "spinRoulette": "Roztočiť ruletu",
     "startRace": "Spustiť dostih",
@@ -41123,7 +42192,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Ťukni a preskoč",
     "teams": "Tímy",
     "thanksForPlaying": "Vďaka, že hráš Wombo Combo!",
-    "thoseWhoDidDrink": "Kto to urobil alebo komu to niekto urobil, pije! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Kto to urobil alebo komu to niekto urobil, pije! 🍻",
     "timeUp": "Čas vypršal!",
     "truthTitle": "Pravda",
     "truthUpper": "PRAVDA",
@@ -41267,16 +42337,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Počkaj...",
     "webLoadGamesFailed": "Hry sa nepodarilo načítať. Skontrolujte pripojenie.",
     "whatDoYouPreferUpper": "ČO BY SI RADŠEJ?",
-    "winsHidalgosToDistribute": <String, String>{
-      "=1": "VYHRÁVA 1 POHÁR NA ROZDANIE",
-      "few": "VYHRÁVA {count} POHÁRE NA ROZDANIE",
-      "other": "VYHRÁVA {count} POHÁROV NA ROZDANIE"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "=1": "VYHRÁVA 1 DÚŠOK NA ROZDANIE",
-      "few": "VYHRÁVA {count} DÚŠKY NA ROZDANIE",
-      "other": "VYHRÁVA {count} DÚŠKOV NA ROZDANIE"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "=1": "VYHRÁVA 1 POHÁR NA ROZDANIE",
+        "few": "VYHRÁVA {count} POHÁRE NA ROZDANIE",
+        "other": "VYHRÁVA {count} POHÁROV NA ROZDANIE"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "=1": "VYHRÁVA 1 DÚŠOK NA ROZDANIE",
+        "few": "VYHRÁVA {count} DÚŠKY NA ROZDANIE",
+        "other": "VYHRÁVA {count} DÚŠKOV NA ROZDANIE"
+      },
     "yoNuncaUpper": "NIKDY SOM",
     "rewardShop_reorderPlayers": "Zmeniť poradie hráčov",
     "rewardShop_statistics": "Štatistiky hry",
@@ -41424,20 +42496,24 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Vleci karto",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Pij!",
-    "drinkForEachMissing": "Pij za vsak manjkajoči odgovor",
-    "drinkingRules": "Pravila pitja",
-    "drinksHidalgos": <String, String>{
-      "one": "PIJE {count} KOZAREC",
-      "two": "PIJE {count} KOZARCA",
-      "few": "PIJE {count} KOZARCE",
-      "other": "PIJE {count} KOZARCEV"
-    },
-    "drinksSips": <String, String>{
-      "one": "PIJE {count} POŽIREK",
-      "two": "PIJE {count} POŽIRKA",
-      "few": "PIJE {count} POŽIRKE",
-      "other": "PIJE {count} POŽIRKOV"
-    },
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Pij za vsak manjkajoči odgovor",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Pravila pitja",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{
+        "one": "PIJE {count} KOZAREC",
+        "two": "PIJE {count} KOZARCA",
+        "few": "PIJE {count} KOZARCE",
+        "other": "PIJE {count} KOZARCEV"
+      },
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{
+        "one": "PIJE {count} POŽIREK",
+        "two": "PIJE {count} POŽIRKA",
+        "few": "PIJE {count} POŽIRKE",
+        "other": "PIJE {count} POŽIRKOV"
+      },
     if (includesDrinkingPrompts)
       "drinkTitle": "Pijača!",
     "duplicateName": "To ime že obstaja",
@@ -41460,7 +42536,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Resnica ali izziv",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Nikoli še nisem",
-    "hidalgoCount": <String, String>{"one": "{count} kozarec", "two": "{count} kozarca", "few": "{count} kozarci", "other": "{count} kozarcev"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} kozarec", "two": "{count} kozarca", "few": "{count} kozarci", "other": "{count} kozarcev"},
     "homeWidgetFirstLaunch": "Odpri aplikacijo enkrat, da aktiviraš gradnik",
     "horseRaceProgressA11y": "{suit}: etapa {position} od {total}",
     "impostorTextAllImpostorsFound": "Vsi sleparji so bili najdeni!",
@@ -41515,7 +42592,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Rezultati glasovanja",
     "impostorTextVotingTie": "Izenačenje: nihče ni izločen.",
     "lastPlayer": "Zadnji igralec",
-    "losingTeamDrinks": "Ekipa, ki izgubi, pije",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ekipa, ki izgubi, pije",
     "managePlayers": "Upravljanje igralcev",
     "managePlayersButton": "Upravljaj igralce",
     "manageTeam": "Upravljaj ekipo",
@@ -41538,7 +42616,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "other": "{count} igralcev pripravljenih"
     },
     "playerWon": "{player} je zmagal igro",
-    "preferenceExplanation": "Vsi odgovorijo, manjšina pije",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Vsi odgovorijo, manjšina pije",
     "preferenceTitle": "Kaj bi raje?",
     "previous": "Prejšnji",
     "privacyOptionsTooltip": "Možnosti zasebnosti",
@@ -41588,8 +42667,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. ducat",
     "rouletteThirdDozen": "3. ducat",
     "secondsRemaining": "preostalih sekund",
-    "selectedPlayerDrinks": "Izbrani igralec pije",
-    "sipCount": <String, String>{"one": "{count} požirek", "two": "{count} požirka", "few": "{count} požirki", "other": "{count} požirkov"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Izbrani igralec pije",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} požirek", "two": "{count} požirka", "few": "{count} požirki", "other": "{count} požirkov"},
     "skipTimer": "Preskoči časovnik",
     "spinRoulette": "Zavrti ruleto",
     "startRace": "Začni dirko",
@@ -41608,7 +42689,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tapni za preskok",
     "teams": "Ekipe",
     "thanksForPlaying": "Hvala, ker igraš Wombo Combo!",
-    "thoseWhoDidDrink": "Kdor je to naredil ali so to naredili njemu, pije! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Kdor je to naredil ali so to naredili njemu, pije! 🍻",
     "timeUp": "Čas je potekel!",
     "truthTitle": "Resnica",
     "truthUpper": "RESNICA",
@@ -41752,18 +42834,20 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Počakaj...",
     "webLoadGamesFailed": "Iger ni bilo mogoče naložiti. Preverite povezavo.",
     "whatDoYouPreferUpper": "KAJ BI RAJE?",
-    "winsHidalgosToDistribute": <String, String>{
-      "one": "OSVOJI {count} KOZAREC ZA RAZDELITEV",
-      "two": "OSVOJI {count} KOZARCA ZA RAZDELITEV",
-      "few": "OSVOJI {count} KOZARCE ZA RAZDELITEV",
-      "other": "OSVOJI {count} KOZARCEV ZA RAZDELITEV"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "one": "OSVOJI {count} POŽIREK ZA RAZDELITEV",
-      "two": "OSVOJI {count} POŽIRKA ZA RAZDELITEV",
-      "few": "OSVOJI {count} POŽIRKE ZA RAZDELITEV",
-      "other": "OSVOJI {count} POŽIRKOV ZA RAZDELITEV"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "one": "OSVOJI {count} KOZAREC ZA RAZDELITEV",
+        "two": "OSVOJI {count} KOZARCA ZA RAZDELITEV",
+        "few": "OSVOJI {count} KOZARCE ZA RAZDELITEV",
+        "other": "OSVOJI {count} KOZARCEV ZA RAZDELITEV"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "one": "OSVOJI {count} POŽIREK ZA RAZDELITEV",
+        "two": "OSVOJI {count} POŽIRKA ZA RAZDELITEV",
+        "few": "OSVOJI {count} POŽIRKE ZA RAZDELITEV",
+        "other": "OSVOJI {count} POŽIRKOV ZA RAZDELITEV"
+      },
     "yoNuncaUpper": "NIKOLI ŠE NISEM",
     "rewardShop_reorderPlayers": "Spremeni vrstni red igralcev",
     "rewardShop_statistics": "Statistika igre",
@@ -41912,10 +42996,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Soo qaado kaar",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Cab dhammaan!",
-    "drinkForEachMissing": "Cab mid kasta oo kaa maqnaada",
-    "drinkingRules": "Xeerarka cabbidda khamriga",
-    "drinksHidalgos": <String, String>{"=1": "CAB 1 KOOB", "other": "CAB {count} KOOB"},
-    "drinksSips": <String, String>{"=1": "CAB 1 KABASHO", "other": "CAB {count} KABASHO"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Cab mid kasta oo kaa maqnaada",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Xeerarka cabbidda khamriga",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "CAB 1 KOOB", "other": "CAB {count} KOOB"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "CAB 1 KABASHO", "other": "CAB {count} KABASHO"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Cab!",
     "duplicateName": "Magacan hore ayuu u jiraa",
@@ -41938,7 +43026,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Run mise dhiirranaan",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Weligay ma...",
-    "hidalgoCount": <String, String>{"=1": "1 koob", "other": "{count} koob"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 koob", "other": "{count} koob"},
     "homeWidgetFirstLaunch": "Fur app-ka hal mar si aad widget-ka u hawlgeliso",
     "horseRaceProgressA11y": "{suit}: marxaladda {position} ee {total}",
     "impostorTextAllImpostorsFound": "Dhammaan been-abuurayaashii waa la helay!",
@@ -41996,7 +43085,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Natiijooyinka cod bixinta",
     "impostorTextVotingTie": "Tie: qofna lama tirtirin.",
     "lastPlayer": "Ciyaartoyga ugu dambeeya",
-    "losingTeamDrinks": "Kooxda laga adkaado way cabtaa",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Kooxda laga adkaado way cabtaa",
     "managePlayers": "Maamul ciyaartoyda",
     "managePlayersButton": "Maamul ciyaartoyda",
     "manageTeam": "Maamul kooxda",
@@ -42014,7 +43104,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Ciyaartoyda:",
     "playersReady": <String, String>{"=1": "1 ciyaartoy diyaar ah", "other": "{count} ciyaartoy diyaar ah"},
     "playerWon": "{player} ayaa ciyaarta guulaystay",
-    "preferenceExplanation": "Qof walba ha jawaabo; kuwa yar ha cabbaan",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Qof walba ha jawaabo; kuwa yar ha cabbaan",
     "preferenceTitle": "Kee baad dooran lahayd?",
     "previous": "Kii hore",
     "privacyOptionsTooltip": "Doorashooyinka gaarka ah",
@@ -42064,8 +43155,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Darsinka 2aad",
     "rouletteThirdDozen": "Darsinka 3aad",
     "secondsRemaining": "ilbidhiqsi ayaa hadhay",
-    "selectedPlayerDrinks": "Ciyaartoyga la doortay ha cabo",
-    "sipCount": <String, String>{"=1": "1 kabasho", "other": "{count} kabasho"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Ciyaartoyga la doortay ha cabo",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 kabasho", "other": "{count} kabasho"},
     "skipTimer": "Ka bood saacadda",
     "spinRoulette": "Wareeji roulette",
     "startRace": "Bilow tartanka",
@@ -42084,7 +43177,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Taabo si aad uga boodo",
     "teams": "Kooxo",
     "thanksForPlaying": "Waad ku mahadsan tahay ciyaarista Wombo Combo!",
-    "thoseWhoDidDrink": "Kuwii sameeyay ama lagu sameeyay ha cabbaan! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Kuwii sameeyay ama lagu sameeyay ha cabbaan! 🍻",
     "timeUp": "Wakhtigu wuu dhammaaday!",
     "truthTitle": "Run",
     "truthUpper": "RUN",
@@ -42241,8 +43335,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Sug...",
     "webLoadGamesFailed": "Waa la shubi waayay ciyaaraha Hubi xidhiidhkaaga",
     "whatDoYouPreferUpper": "KEE BAAD DOORAN LAHAYD?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "KU GUULAYSO 1 KOOB OO AAD BIXISO", "other": "KU GUULAYSO {count} KOOB OO AAD BIXISO"},
-    "winsSipsToDistribute": <String, String>{"=1": "KU GUULAYSO 1 KABASHO OO AAD BIXISO", "other": "KU GUULAYSO {count} KABASHO OO AAD BIXISO"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "KU GUULAYSO 1 KOOB OO AAD BIXISO", "other": "KU GUULAYSO {count} KOOB OO AAD BIXISO"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "KU GUULAYSO 1 KABASHO OO AAD BIXISO", "other": "KU GUULAYSO {count} KABASHO OO AAD BIXISO"},
     "yoNuncaUpper": "WELIGAY MA...",
     "rewardShop_reorderPlayers": "Beddel kala horraynta ciyaartoyda",
     "rewardShop_statistics": "Tirakoobka ciyaarta",
@@ -42390,10 +43486,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Tërhiq një letër",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Pije!",
-    "drinkForEachMissing": "Pi për secilën që të mungon",
-    "drinkingRules": "Rregullat e pirjes",
-    "drinksHidalgos": <String, String>{"=1": "PI 1 GOTË", "other": "PI {count} GOTA"},
-    "drinksSips": <String, String>{"=1": "PI 1 GLLËNJKË", "other": "PI {count} GLLËNJKA"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Pi për secilën që të mungon",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Rregullat e pirjes",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "PI 1 GOTË", "other": "PI {count} GOTA"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "PI 1 GLLËNJKË", "other": "PI {count} GLLËNJKA"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Pi!",
     "duplicateName": "Ky emër ekziston tashmë",
@@ -42416,7 +43516,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "E vërtetë apo sfidë",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Unë kurrë nuk...",
-    "hidalgoCount": <String, String>{"=1": "1 gotë", "other": "{count} gota"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 gotë", "other": "{count} gota"},
     "homeWidgetFirstLaunch": "Hape aplikacionin një herë për të aktivizuar widget-in",
     "horseRaceProgressA11y": "{suit}: etapa {position} nga {total}",
     "impostorTextAllImpostorsFound": "Të gjithë mashtruesit u gjetën!",
@@ -42471,7 +43572,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Rezultatet e votimit",
     "impostorTextVotingTie": "Kravatë: askush nuk eliminohet.",
     "lastPlayer": "Lojtari i fundit",
-    "losingTeamDrinks": "Ekipi humbës pi",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ekipi humbës pi",
     "managePlayers": "Menaxho lojtarët",
     "managePlayersButton": "Menaxho lojtarët",
     "manageTeam": "Menaxho ekipin",
@@ -42489,7 +43591,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Lojtarët:",
     "playersReady": <String, String>{"=1": "1 lojtar gati", "other": "{count} lojtarë gati"},
     "playerWon": "{player} fitoi lojën",
-    "preferenceExplanation": "Përgjigjen të gjithë, pakica pi",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Përgjigjen të gjithë, pakica pi",
     "preferenceTitle": "Cilën do të zgjidhje?",
     "previous": "I mëparshmi",
     "privacyOptionsTooltip": "Opsionet e privatësisë",
@@ -42539,8 +43642,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Dhjetëshja e dytë",
     "rouletteThirdDozen": "Dhjetëshja e tretë",
     "secondsRemaining": "sekonda të mbetura",
-    "selectedPlayerDrinks": "Lojtari i zgjedhur pi",
-    "sipCount": <String, String>{"=1": "1 gllënjkë", "other": "{count} gllënjka"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Lojtari i zgjedhur pi",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 gllënjkë", "other": "{count} gllënjka"},
     "skipTimer": "Kalo kohëmatësin",
     "spinRoulette": "Rrotullo ruletën",
     "startRace": "Fillo garën",
@@ -42559,7 +43664,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Prek për ta kaluar",
     "teams": "Ekipet",
     "thanksForPlaying": "Faleminderit që luajtët Wombo Combo!",
-    "thoseWhoDidDrink": "Ata që e kanë bërë ose ua kanë bërë të tjerët, pinë! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ata që e kanë bërë ose ua kanë bërë të tjerët, pinë! 🍻",
     "timeUp": "Koha mbaroi!",
     "truthTitle": "E vërtetë",
     "truthUpper": "E VËRTETË",
@@ -42705,8 +43811,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Prit...",
     "webLoadGamesFailed": "Lojërat nuk mund të ngarkoheshin. Kontrolloni lidhjen tuaj.",
     "whatDoYouPreferUpper": "CILËN DO TË ZGJIDHJE?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "FITON 1 GOTË PËR TA SHPËRNDARË", "other": "FITON {count} GOTA PËR T’I SHPËRNDARË"},
-    "winsSipsToDistribute": <String, String>{"=1": "FITON 1 GLLËNJKË PËR TA SHPËRNDARË", "other": "FITON {count} GLLËNJKA PËR T’I SHPËRNDARË"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "FITON 1 GOTË PËR TA SHPËRNDARË", "other": "FITON {count} GOTA PËR T’I SHPËRNDARË"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "FITON 1 GLLËNJKË PËR TA SHPËRNDARË", "other": "FITON {count} GLLËNJKA PËR T’I SHPËRNDARË"},
     "yoNuncaUpper": "UNË KURRË NUK...",
     "rewardShop_reorderPlayers": "Ndrysho radhën e lojtarëve",
     "rewardShop_statistics": "Statistikat e lojës",
@@ -42854,10 +43962,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Извуци карту",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Пиј!",
-    "drinkForEachMissing": "Пиј за сваки пропуштени одговор",
-    "drinkingRules": "Правила пијења",
-    "drinksHidalgos": <String, String>{"one": "ПИЈЕ {count} ЧАШУ", "few": "ПИЈЕ {count} ЧАШЕ", "other": "ПИЈЕ {count} ЧАША"},
-    "drinksSips": <String, String>{"one": "ПИЈЕ {count} ГУТЉАЈ", "few": "ПИЈЕ {count} ГУТЉАЈА", "other": "ПИЈЕ {count} ГУТЉАЈА"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Пиј за сваки пропуштени одговор",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Правила пијења",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"one": "ПИЈЕ {count} ЧАШУ", "few": "ПИЈЕ {count} ЧАШЕ", "other": "ПИЈЕ {count} ЧАША"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"one": "ПИЈЕ {count} ГУТЉАЈ", "few": "ПИЈЕ {count} ГУТЉАЈА", "other": "ПИЈЕ {count} ГУТЉАЈА"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Пиће!",
     "duplicateName": "Ово име већ постоји",
@@ -42880,7 +43992,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Истина или изазов",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Никад нисам",
-    "hidalgoCount": <String, String>{"one": "{count} чаша", "few": "{count} чаше", "other": "{count} чаша"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} чаша", "few": "{count} чаше", "other": "{count} чаша"},
     "homeWidgetFirstLaunch": "Отвори апликацију једном да активираш виџет",
     "horseRaceProgressA11y": "{suit}: етапа {position} од {total}",
     "impostorTextAllImpostorsFound": "Сви преваранти су пронађени!",
@@ -42935,7 +44048,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Резултати гласања",
     "impostorTextVotingTie": "Нерешено: нико није елиминисан.",
     "lastPlayer": "Последњи играч",
-    "losingTeamDrinks": "Екипа која изгуби пије",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Екипа која изгуби пије",
     "managePlayers": "Управљање играчима",
     "managePlayersButton": "Управљај играчима",
     "manageTeam": "Управљај тимом",
@@ -42953,7 +44067,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Играчи:",
     "playersReady": <String, String>{"one": "{count} играч спреман", "few": "{count} играча спремна", "other": "{count} играча спремно"},
     "playerWon": "{player} је победио у игри",
-    "preferenceExplanation": "Сви одговарају, мањина пије",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Сви одговарају, мањина пије",
     "preferenceTitle": "Шта би радије?",
     "previous": "Претходни",
     "privacyOptionsTooltip": "Опције приватности",
@@ -43003,8 +44118,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. туце",
     "rouletteThirdDozen": "3. туце",
     "secondsRemaining": "секунди преостало",
-    "selectedPlayerDrinks": "Изабрани играч пије",
-    "sipCount": <String, String>{"one": "{count} гутљај", "few": "{count} гутљаја", "other": "{count} гутљаја"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Изабрани играч пије",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} гутљај", "few": "{count} гутљаја", "other": "{count} гутљаја"},
     "skipTimer": "Прескочи тајмер",
     "spinRoulette": "Заврти рулет",
     "startRace": "Покрени трку",
@@ -43023,7 +44140,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Додирни за прескакање",
     "teams": "Тимови",
     "thanksForPlaying": "Хвала што играш Wombo Combo!",
-    "thoseWhoDidDrink": "Ко је то урадио или коме су то урадили, пије! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ко је то урадио или коме су то урадили, пије! 🍻",
     "timeUp": "Време је истекло!",
     "truthTitle": "Истина",
     "truthUpper": "ИСТИНА",
@@ -43166,16 +44284,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Сачекај...",
     "webLoadGamesFailed": "Није могуће учитати игре. Проверите своју везу.",
     "whatDoYouPreferUpper": "ШТА БИ РАДИЈЕ?",
-    "winsHidalgosToDistribute": <String, String>{
-      "one": "ОСВАЈА {count} ЧАШУ ЗА ПОДЕЛУ",
-      "few": "ОСВАЈА {count} ЧАШЕ ЗА ПОДЕЛУ",
-      "other": "ОСВАЈА {count} ЧАША ЗА ПОДЕЛУ"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "one": "ОСВАЈА {count} ГУТЉАЈ ЗА ПОДЕЛУ",
-      "few": "ОСВАЈА {count} ГУТЉАЈА ЗА ПОДЕЛУ",
-      "other": "ОСВАЈА {count} ГУТЉАЈА ЗА ПОДЕЛУ"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "one": "ОСВАЈА {count} ЧАШУ ЗА ПОДЕЛУ",
+        "few": "ОСВАЈА {count} ЧАШЕ ЗА ПОДЕЛУ",
+        "other": "ОСВАЈА {count} ЧАША ЗА ПОДЕЛУ"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "one": "ОСВАЈА {count} ГУТЉАЈ ЗА ПОДЕЛУ",
+        "few": "ОСВАЈА {count} ГУТЉАЈА ЗА ПОДЕЛУ",
+        "other": "ОСВАЈА {count} ГУТЉАЈА ЗА ПОДЕЛУ"
+      },
     "yoNuncaUpper": "НИКАД НИСАМ",
     "rewardShop_reorderPlayers": "Промени редослед играча",
     "rewardShop_statistics": "Статистика игре",
@@ -43316,10 +44436,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Izvuci kartu",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Pij!",
-    "drinkForEachMissing": "Pij za svaki propušteni odgovor",
-    "drinkingRules": "Pravila pijenja",
-    "drinksHidalgos": <String, String>{"one": "PIJE {count} ČAŠU", "few": "PIJE {count} ČAŠE", "other": "PIJE {count} ČAŠA"},
-    "drinksSips": <String, String>{"one": "PIJE {count} GUTLJAJ", "few": "PIJE {count} GUTLJAJA", "other": "PIJE {count} GUTLJAJA"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Pij za svaki propušteni odgovor",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Pravila pijenja",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"one": "PIJE {count} ČAŠU", "few": "PIJE {count} ČAŠE", "other": "PIJE {count} ČAŠA"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"one": "PIJE {count} GUTLJAJ", "few": "PIJE {count} GUTLJAJA", "other": "PIJE {count} GUTLJAJA"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Piće!",
     "duplicateName": "Ovo ime već postoji",
@@ -43341,7 +44465,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTerribleDecisions": "Užasne odluke",
     "gameTruthDare": "Istina ili izazov",
     "gameYoNunca": "Nikad nisam",
-    "hidalgoCount": <String, String>{"one": "{count} čaša", "few": "{count} čaše", "other": "{count} čaša"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} čaša", "few": "{count} čaše", "other": "{count} čaša"},
     "homeWidgetFirstLaunch": "Otvori aplikaciju jednom da aktiviraš vidžet",
     "horseRaceProgressA11y": "{suit}: etapa {position} od {total}",
     "impostorTextAllImpostorsFound": "Svi prevaranti su pronađeni!",
@@ -43396,7 +44521,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Rezultati glasanja",
     "impostorTextVotingTie": "Nerešeno: niko nije eliminisan.",
     "lastPlayer": "Poslednji igrač",
-    "losingTeamDrinks": "Ekipa koja izgubi pije",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ekipa koja izgubi pije",
     "managePlayers": "Upravljanje igračima",
     "managePlayersButton": "Upravljaj igračima",
     "manageTeam": "Upravljaj timom",
@@ -43414,7 +44540,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Igrači:",
     "playersReady": <String, String>{"one": "{count} igrač spreman", "few": "{count} igrača spremna", "other": "{count} igrača spremno"},
     "playerWon": "{player} je pobedio u igri",
-    "preferenceExplanation": "Svi odgovaraju, manjina pije",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Svi odgovaraju, manjina pije",
     "preferenceTitle": "Šta bi radije?",
     "previous": "Prethodni",
     "privacyOptionsTooltip": "Opcije privatnosti",
@@ -43464,8 +44591,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. tuce",
     "rouletteThirdDozen": "3. tuce",
     "secondsRemaining": "sekundi preostalo",
-    "selectedPlayerDrinks": "Izabrani igrač pije",
-    "sipCount": <String, String>{"one": "{count} gutljaj", "few": "{count} gutljaja", "other": "{count} gutljaja"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Izabrani igrač pije",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} gutljaj", "few": "{count} gutljaja", "other": "{count} gutljaja"},
     "skipTimer": "Preskoči tajmer",
     "spinRoulette": "Zavrti rulet",
     "startRace": "Pokreni trku",
@@ -43484,7 +44613,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Dodirni za preskakanje",
     "teams": "Timovi",
     "thanksForPlaying": "Hvala što igraš Wombo Combo!",
-    "thoseWhoDidDrink": "Ko je to uradio ili kome su to uradili, pije! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ko je to uradio ili kome su to uradili, pije! 🍻",
     "timeUp": "Vreme je isteklo!",
     "truthTitle": "Istina",
     "truthUpper": "ISTINA",
@@ -43628,16 +44758,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Sačekaj...",
     "webLoadGamesFailed": "Nije moguće učitati igre. Proverite svoju vezu.",
     "whatDoYouPreferUpper": "ŠTA BI RADIJE?",
-    "winsHidalgosToDistribute": <String, String>{
-      "one": "OSVAJA {count} ČAŠU ZA PODELU",
-      "few": "OSVAJA {count} ČAŠE ZA PODELU",
-      "other": "OSVAJA {count} ČAŠA ZA PODELU"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "one": "OSVAJA {count} GUTLJAJ ZA PODELU",
-      "few": "OSVAJA {count} GUTLJAJA ZA PODELU",
-      "other": "OSVAJA {count} GUTLJAJA ZA PODELU"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "one": "OSVAJA {count} ČAŠU ZA PODELU",
+        "few": "OSVAJA {count} ČAŠE ZA PODELU",
+        "other": "OSVAJA {count} ČAŠA ZA PODELU"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "one": "OSVAJA {count} GUTLJAJ ZA PODELU",
+        "few": "OSVAJA {count} GUTLJAJA ZA PODELU",
+        "other": "OSVAJA {count} GUTLJAJA ZA PODELU"
+      },
     "yoNuncaUpper": "NIKAD NISAM",
     "rewardShop_reorderPlayers": "Promeni redosled igrača",
     "rewardShop_statistics": "Statistika igre",
@@ -43785,10 +44917,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Dra kort",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Drick!",
-    "drinkForEachMissing": "Drick för varje svar som saknas",
-    "drinkingRules": "Dryckesregler",
-    "drinksHidalgos": <String, String>{"=1": "DRICKER 1 GLAS", "other": "DRICKER {count} GLAS"},
-    "drinksSips": <String, String>{"=1": "DRICKER 1 KLUNK", "other": "DRICKER {count} KLUNKAR"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Drick för varje svar som saknas",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Dryckesregler",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "DRICKER 1 GLAS", "other": "DRICKER {count} GLAS"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "DRICKER 1 KLUNK", "other": "DRICKER {count} KLUNKAR"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Dryck!",
     "duplicateName": "Det här namnet finns redan",
@@ -43811,7 +44947,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Sanning eller konsekvens",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Jag har aldrig",
-    "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} glas"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 glas", "other": "{count} glas"},
     "homeWidgetFirstLaunch": "Öppna appen en gång för att aktivera widgeten",
     "horseRaceProgressA11y": "{suit}: etapp {position} av {total}",
     "impostorTextAllImpostorsFound": "Alla bedragare har hittats!",
@@ -43865,7 +45002,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Röstresultat",
     "impostorTextVotingTie": "Oavgjort: ingen blir utröstad.",
     "lastPlayer": "Sista spelaren",
-    "losingTeamDrinks": "Det förlorande laget dricker",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Det förlorande laget dricker",
     "managePlayers": "Hantera spelare",
     "managePlayersButton": "Hantera spelare",
     "manageTeam": "Hantera lag",
@@ -43883,7 +45021,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Spelare:",
     "playersReady": <String, String>{"=1": "1 spelare redo", "other": "{count} spelare redo"},
     "playerWon": "{player} vann spelet",
-    "preferenceExplanation": "Alla svarar, minoriteten dricker",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Alla svarar, minoriteten dricker",
     "preferenceTitle": "Vad skulle du helst välja?",
     "previous": "Föregående",
     "privacyOptionsTooltip": "Sekretessalternativ",
@@ -43933,8 +45072,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2:a dussinet",
     "rouletteThirdDozen": "3:e dussinet",
     "secondsRemaining": "sekunder kvar",
-    "selectedPlayerDrinks": "Den valda spelaren dricker",
-    "sipCount": <String, String>{"=1": "1 klunk", "other": "{count} klunkar"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Den valda spelaren dricker",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 klunk", "other": "{count} klunkar"},
     "skipTimer": "Hoppa över timer",
     "spinRoulette": "Snurra rouletten",
     "startRace": "Starta loppet",
@@ -43953,7 +45094,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Tryck för att hoppa över",
     "teams": "Lag",
     "thanksForPlaying": "Tack för att du spelade Wombo Combo!",
-    "thoseWhoDidDrink": "De som har gjort det eller fått det gjort mot sig dricker! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "De som har gjort det eller fått det gjort mot sig dricker! 🍻",
     "timeUp": "Tiden är ute!",
     "truthTitle": "Sanning",
     "truthUpper": "SANNING",
@@ -44093,8 +45235,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Vänta...",
     "webLoadGamesFailed": "Det gick inte att ladda spel. Kontrollera din anslutning.",
     "whatDoYouPreferUpper": "VAD SKULLE DU HELST VÄLJA?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "VINNER 1 GLAS ATT DELA UT", "other": "VINNER {count} GLAS ATT DELA UT"},
-    "winsSipsToDistribute": <String, String>{"=1": "VINNER 1 KLUNK ATT DELA UT", "other": "VINNER {count} KLUNKAR ATT DELA UT"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "VINNER 1 GLAS ATT DELA UT", "other": "VINNER {count} GLAS ATT DELA UT"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "VINNER 1 KLUNK ATT DELA UT", "other": "VINNER {count} KLUNKAR ATT DELA UT"},
     "yoNuncaUpper": "JAG HAR ALDRIG",
     "rewardShop_reorderPlayers": "Ändra spelarnas ordning",
     "rewardShop_statistics": "Spelstatistik",
@@ -44242,10 +45386,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Chukua kadi",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Kunywa yote!",
-    "drinkForEachMissing": "Kunywa kwa kila kimoja ulichokosa",
-    "drinkingRules": "Kanuni za kunywa pombe",
-    "drinksHidalgos": <String, String>{"=1": "KUNYWA GLASI 1", "other": "KUNYWA GLASI {count}"},
-    "drinksSips": <String, String>{"=1": "KUNYWA FUNDA 1", "other": "KUNYWA MAFUNDA {count}"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Kunywa kwa kila kimoja ulichokosa",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Kanuni za kunywa pombe",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "KUNYWA GLASI 1", "other": "KUNYWA GLASI {count}"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "KUNYWA FUNDA 1", "other": "KUNYWA MAFUNDA {count}"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Kunywa!",
     "duplicateName": "Jina hili tayari lipo",
@@ -44268,7 +45416,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Ukweli au changamoto",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Sijawahi...",
-    "hidalgoCount": <String, String>{"=1": "glasi 1", "other": "glasi {count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "glasi 1", "other": "glasi {count}"},
     "homeWidgetFirstLaunch": "Fungua programu mara moja ili kuwezesha wijeti",
     "horseRaceProgressA11y": "{suit}: hatua ya {position} kati ya {total}",
     "impostorTextAllImpostorsFound": "Walaghai wote walipatikana!",
@@ -44323,7 +45472,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Matokeo ya kupiga kura",
     "impostorTextVotingTie": "Tie: hakuna mtu anayeondolewa.",
     "lastPlayer": "Mchezaji wa mwisho",
-    "losingTeamDrinks": "Timu iliyoshindwa inakunywa",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Timu iliyoshindwa inakunywa",
     "managePlayers": "Dhibiti wachezaji",
     "managePlayersButton": "Dhibiti wachezaji",
     "manageTeam": "Simamia timu",
@@ -44341,7 +45491,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Wachezaji:",
     "playersReady": <String, String>{"=1": "mchezaji 1 yuko tayari", "other": "wachezaji {count} wako tayari"},
     "playerWon": "{player} ameshinda mchezo",
-    "preferenceExplanation": "Kila mtu anajibu, walio wachache wanakunywa",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Kila mtu anajibu, walio wachache wanakunywa",
     "preferenceTitle": "Ungechagua kipi?",
     "previous": "Iliyotangulia",
     "privacyOptionsTooltip": "Chaguzi za faragha",
@@ -44391,8 +45542,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Dazeni ya 2",
     "rouletteThirdDozen": "Dazeni ya 3",
     "secondsRemaining": "sekunde zimebaki",
-    "selectedPlayerDrinks": "Mchezaji aliyechaguliwa anakunywa",
-    "sipCount": <String, String>{"=1": "mafunda 1", "other": "mafunda {count}"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Mchezaji aliyechaguliwa anakunywa",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "mafunda 1", "other": "mafunda {count}"},
     "skipTimer": "Ruka kipima muda",
     "spinRoulette": "Zungusha roulette",
     "startRace": "Anza mbio",
@@ -44411,7 +45564,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Gusa ili kuruka",
     "teams": "Timu",
     "thanksForPlaying": "Asante kwa kucheza Wombo Combo!",
-    "thoseWhoDidDrink": "Wale waliofanya hivyo au waliofanyiwa hivyo wanakunywa! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Wale waliofanya hivyo au waliofanyiwa hivyo wanakunywa! 🍻",
     "timeUp": "Muda umeisha!",
     "truthTitle": "Ukweli",
     "truthUpper": "UKWELI",
@@ -44561,8 +45715,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Subiri...",
     "webLoadGamesFailed": "Haikuweza kupakia michezo. Angalia muunganisho wako.",
     "whatDoYouPreferUpper": "UNGECHAGUA KIPI?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ANASHINDA GLASI 1 YA KUTOA", "other": "ANASHINDA GLASI {count} ZA KUTOA"},
-    "winsSipsToDistribute": <String, String>{"=1": "ANASHINDA FUNDA 1 LA KUTOA", "other": "ANASHINDA MAFUNDA {count} YA KUTOA"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ANASHINDA GLASI 1 YA KUTOA", "other": "ANASHINDA GLASI {count} ZA KUTOA"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ANASHINDA FUNDA 1 LA KUTOA", "other": "ANASHINDA MAFUNDA {count} YA KUTOA"},
     "yoNuncaUpper": "SIJAWAHI...",
     "rewardShop_reorderPlayers": "Badili mpangilio wa wachezaji",
     "rewardShop_statistics": "Takwimu za mchezo",
@@ -44711,10 +45867,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "சீட்டை எடு",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "முழுவதும் குடி!",
-    "drinkForEachMissing": "தவறிய ஒவ்வொன்றுக்கும் குடி",
-    "drinkingRules": "மது அருந்துவதற்கான விதிகள்",
-    "drinksHidalgos": <String, String>{"=1": "1 கண்ணாடி குடி", "other": "{count} கண்ணாடிகள் குடி"},
-    "drinksSips": <String, String>{"=1": "1 மிடறு குடி", "other": "{count} மிடறுகள் குடி"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "தவறிய ஒவ்வொன்றுக்கும் குடி",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "மது அருந்துவதற்கான விதிகள்",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 கண்ணாடி குடி", "other": "{count} கண்ணாடிகள் குடி"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 மிடறு குடி", "other": "{count} மிடறுகள் குடி"},
     if (includesDrinkingPrompts)
       "drinkTitle": "குடி!",
     "duplicateName": "இந்தப் பெயர் ஏற்கனவே உள்ளது",
@@ -44737,7 +45897,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "உண்மையா சவாலா",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "நான் ஒருபோதும்... செய்ததில்லை",
-    "hidalgoCount": <String, String>{"=1": "1 கண்ணாடி", "other": "{count} கண்ணாடிகள்"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 கண்ணாடி", "other": "{count} கண்ணாடிகள்"},
     "homeWidgetFirstLaunch": "விட்ஜெட்டைச் செயல்படுத்த செயலியை ஒருமுறைத் திறக்கவும்",
     "horseRaceProgressA11y": "{suit}: கட்டம் {position}, மொத்தம் {total}",
     "impostorTextAllImpostorsFound": "அனைத்து வஞ்சகர்களும் கண்டுபிடிக்கப்பட்டனர்!",
@@ -44794,7 +45955,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "வாக்களிப்பு முடிவுகள்",
     "impostorTextVotingTie": "டை: யாரும் வெளியேற்றப்படவில்லை.",
     "lastPlayer": "கடைசி வீரர்",
-    "losingTeamDrinks": "தோற்ற அணி குடிக்கும்",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "தோற்ற அணி குடிக்கும்",
     "managePlayers": "வீரர்களை நிர்வகி",
     "managePlayersButton": "வீரர்களை நிர்வகி",
     "manageTeam": "அணியை நிர்வகி",
@@ -44812,7 +45974,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "வீரர்கள்:",
     "playersReady": <String, String>{"=1": "1 வீரர் தயாராக உள்ளார்", "other": "{count} வீரர்கள் தயாராக உள்ளனர்"},
     "playerWon": "{player} விளையாட்டில் வென்றார்",
-    "preferenceExplanation": "அனைவரும் பதில் சொல்வார்கள்; குறைந்த எண்ணிக்கையினர் குடிப்பார்கள்",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "அனைவரும் பதில் சொல்வார்கள்; குறைந்த எண்ணிக்கையினர் குடிப்பார்கள்",
     "preferenceTitle": "நீ எதைத் தேர்ந்தெடுப்பாய்?",
     "previous": "முந்தைய",
     "privacyOptionsTooltip": "தனியுரிமை விருப்பங்கள்",
@@ -44862,8 +46025,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2வது டஜன்",
     "rouletteThirdDozen": "3வது டஜன்",
     "secondsRemaining": "விநாடிகள் மீதம்",
-    "selectedPlayerDrinks": "தேர்ந்தெடுக்கப்பட்ட வீரர் குடிக்கட்டும்",
-    "sipCount": <String, String>{"=1": "1 மிடறு", "other": "{count} மிடறுகள்"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "தேர்ந்தெடுக்கப்பட்ட வீரர் குடிக்கட்டும்",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 மிடறு", "other": "{count} மிடறுகள்"},
     "skipTimer": "டைமரைத் தவிர்",
     "spinRoulette": "ருலெட்டைச் சுழற்று",
     "startRace": "பந்தயத்தைத் தொடங்கு",
@@ -44882,7 +46047,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "தவிர்க்கத் தட்டு",
     "teams": "அணிகள்",
     "thanksForPlaying": "Wombo Combo விளையாடியதற்கு நன்றி!",
-    "thoseWhoDidDrink": "அதைச் செய்தவர்களும் அது தங்களுக்குச் செய்யப்பட்டவர்களும் குடிக்கட்டும்! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "அதைச் செய்தவர்களும் அது தங்களுக்குச் செய்யப்பட்டவர்களும் குடிக்கட்டும்! 🍻",
     "timeUp": "நேரம் முடிந்தது!",
     "truthTitle": "உண்மை",
     "truthUpper": "உண்மை",
@@ -45038,8 +46204,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "காத்திரு...",
     "webLoadGamesFailed": "கேம்களை ஏற்ற முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்க்கவும்.",
     "whatDoYouPreferUpper": "நீ எதைத் தேர்ந்தெடுப்பாய்?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "பகிர 1 கண்ணாடி வெல்", "other": "பகிர {count} கண்ணாடிகள் வெல்"},
-    "winsSipsToDistribute": <String, String>{"=1": "பகிர 1 மிடறு வெல்", "other": "பகிர {count} மிடறுகள் வெல்"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "பகிர 1 கண்ணாடி வெல்", "other": "பகிர {count} கண்ணாடிகள் வெல்"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "பகிர 1 மிடறு வெல்", "other": "பகிர {count} மிடறுகள் வெல்"},
     "yoNuncaUpper": "நான் ஒருபோதும்... செய்ததில்லை",
     "rewardShop_reorderPlayers": "வீரர்களின் வரிசையை மாற்றுக",
     "rewardShop_statistics": "விளையாட்டுப் புள்ளிவிவரங்கள்",
@@ -45187,10 +46355,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "కార్డు తీయండి",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "పూర్తిగా తాగు!",
-    "drinkForEachMissing": "మిస్ అయిన ప్రతి దానికి తాగండి",
-    "drinkingRules": "మద్యం తాగే నియమాలు",
-    "drinksHidalgos": <String, String>{"=1": "1 గ్లాసు తాగు", "other": "{count} గ్లాసులు తాగు"},
-    "drinksSips": <String, String>{"=1": "1 గుటక తాగు", "other": "{count} గుటకలు తాగు"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "మిస్ అయిన ప్రతి దానికి తాగండి",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "మద్యం తాగే నియమాలు",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 గ్లాసు తాగు", "other": "{count} గ్లాసులు తాగు"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 గుటక తాగు", "other": "{count} గుటకలు తాగు"},
     if (includesDrinkingPrompts)
       "drinkTitle": "తాగు!",
     "duplicateName": "ఈ పేరు ఇప్పటికే ఉంది",
@@ -45213,7 +46385,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "నిజమా సవాలా",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "నేను ఎప్పుడూ... చేయలేదు",
-    "hidalgoCount": <String, String>{"=1": "1 గ్లాసు", "other": "{count} గ్లాసులు"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 గ్లాసు", "other": "{count} గ్లాసులు"},
     "homeWidgetFirstLaunch": "విడ్జెట్‌ను సక్రియం చేయడానికి యాప్‌ను ఒకసారి తెరవండి",
     "horseRaceProgressA11y": "{suit}: దశ {position}, మొత్తం {total}",
     "impostorTextAllImpostorsFound": "మోసగాళ్లందరూ దొరికారు!",
@@ -45268,7 +46441,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ఓటింగ్ ఫలితాలు",
     "impostorTextVotingTie": "టై: ఎవరూ తొలగించబడలేదు.",
     "lastPlayer": "చివరి ఆటగాడు",
-    "losingTeamDrinks": "ఓడిన జట్టు తాగుతుంది",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ఓడిన జట్టు తాగుతుంది",
     "managePlayers": "ఆటగాళ్లను నిర్వహించండి",
     "managePlayersButton": "ఆటగాళ్లను నిర్వహించండి",
     "manageTeam": "జట్టును నిర్వహించండి",
@@ -45286,7 +46460,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ఆటగాళ్లు:",
     "playersReady": <String, String>{"=1": "1 ఆటగాడు సిద్ధం", "other": "{count} ఆటగాళ్లు సిద్ధం"},
     "playerWon": "{player} గేమ్ గెలిచారు",
-    "preferenceExplanation": "అందరూ సమాధానం చెబుతారు; తక్కువ మంది తాగుతారు",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "అందరూ సమాధానం చెబుతారు; తక్కువ మంది తాగుతారు",
     "preferenceTitle": "మీరు ఏది ఎంచుకుంటారు?",
     "previous": "మునుపటి",
     "privacyOptionsTooltip": "గోప్యతా ఎంపికలు",
@@ -45336,8 +46511,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2వ డజన్",
     "rouletteThirdDozen": "3వ డజన్",
     "secondsRemaining": "సెకన్లు మిగిలాయి",
-    "selectedPlayerDrinks": "ఎంచుకున్న ఆటగాడు తాగాలి",
-    "sipCount": <String, String>{"=1": "1 గుటక", "other": "{count} గుటకలు"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "ఎంచుకున్న ఆటగాడు తాగాలి",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 గుటక", "other": "{count} గుటకలు"},
     "skipTimer": "టైమర్ దాటవేయండి",
     "spinRoulette": "రూలెట్ తిప్పండి",
     "startRace": "పందెం ప్రారంభించండి",
@@ -45356,7 +46533,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "దాటవేయడానికి ట్యాప్ చేయండి",
     "teams": "జట్లు",
     "thanksForPlaying": "Wombo Combo ఆడినందుకు ధన్యవాదాలు!",
-    "thoseWhoDidDrink": "అది చేసినవారు లేదా తమకు అది జరిగినవారు తాగాలి! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "అది చేసినవారు లేదా తమకు అది జరిగినవారు తాగాలి! 🍻",
     "timeUp": "సమయం ముగిసింది!",
     "truthTitle": "నిజం",
     "truthUpper": "నిజం",
@@ -45504,8 +46682,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "వేచి ఉండండి...",
     "webLoadGamesFailed": "గేమ్‌లను లోడ్ చేయడం సాధ్యపడలేదు. మీ కనెక్షన్‌ని తనిఖీ చేయండి.",
     "whatDoYouPreferUpper": "మీరు ఏది ఎంచుకుంటారు?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "పంచడానికి 1 గ్లాసు గెలుచుకో", "other": "పంచడానికి {count} గ్లాసులు గెలుచుకో"},
-    "winsSipsToDistribute": <String, String>{"=1": "పంచడానికి 1 గుటక గెలుచుకో", "other": "పంచడానికి {count} గుటకలు గెలుచుకో"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "పంచడానికి 1 గ్లాసు గెలుచుకో", "other": "పంచడానికి {count} గ్లాసులు గెలుచుకో"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "పంచడానికి 1 గుటక గెలుచుకో", "other": "పంచడానికి {count} గుటకలు గెలుచుకో"},
     "yoNuncaUpper": "నేను ఎప్పుడూ... చేయలేదు",
     "rewardShop_reorderPlayers": "ఆటగాళ్ల క్రమాన్ని మార్చండి",
     "rewardShop_statistics": "ఆట గణాంకాలు",
@@ -45653,10 +46833,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Корт кашидан",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "То охир нӯш!",
-    "drinkForEachMissing": "Барои ҳар чизи нагуфтаат бинӯш",
-    "drinkingRules": "Қоидаҳои нӯшидани машрубот",
-    "drinksHidalgos": <String, String>{"=1": "1 ИСТАКОН НӮШ", "other": "{count} ИСТАКОН НӮШ"},
-    "drinksSips": <String, String>{"=1": "1 ҚУЛТ НӮШ", "other": "{count} ҚУЛТ НӮШ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Барои ҳар чизи нагуфтаат бинӯш",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Қоидаҳои нӯшидани машрубот",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ИСТАКОН НӮШ", "other": "{count} ИСТАКОН НӮШ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ҚУЛТ НӮШ", "other": "{count} ҚУЛТ НӮШ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Нӯш!",
     "duplicateName": "Ин ном аллакай вуҷуд дорад",
@@ -45679,7 +46863,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Ростӣ ё ҷуръат",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ман ҳеҷ гоҳ...",
-    "hidalgoCount": <String, String>{"=1": "1 истакон", "other": "{count} истакон"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 истакон", "other": "{count} истакон"},
     "homeWidgetFirstLaunch": "Барномаро як бор кушо, то виджет фаъол шавад",
     "horseRaceProgressA11y": "{suit}: марҳилаи {position} аз {total}",
     "impostorTextAllImpostorsFound": "Ҳама фиребгарон пайдо шуданд!",
@@ -45735,7 +46920,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Натичахои овоздихй",
     "impostorTextVotingTie": "Галстук: ҳеҷ кас нест карда нашудааст.",
     "lastPlayer": "Бозингари охир",
-    "losingTeamDrinks": "Дастаи мағлуб менӯшад",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Дастаи мағлуб менӯшад",
     "managePlayers": "Идораи бозингарон",
     "managePlayersButton": "Идораи бозингарон",
     "manageTeam": "Идоракунии даста",
@@ -45753,7 +46939,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Бозингарон:",
     "playersReady": <String, String>{"=1": "1 бозингар омода аст", "other": "{count} бозингар омодаанд"},
     "playerWon": "{player} бозиро бурд",
-    "preferenceExplanation": "Ҳама ҷавоб медиҳанд, ақаллият менӯшад",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Ҳама ҷавоб медиҳанд, ақаллият менӯшад",
     "preferenceTitle": "Кадомашро интихоб мекунӣ?",
     "previous": "Қаблӣ",
     "privacyOptionsTooltip": "Имкониятҳои махфият",
@@ -45803,8 +46990,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Даҳгонаи 2",
     "rouletteThirdDozen": "Даҳгонаи 3",
     "secondsRemaining": "сония мондааст",
-    "selectedPlayerDrinks": "Бозингари интихобшуда менӯшад",
-    "sipCount": <String, String>{"=1": "1 қулт", "other": "{count} қулт"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Бозингари интихобшуда менӯшад",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 қулт", "other": "{count} қулт"},
     "skipTimer": "Вақтсанҷро гузар",
     "spinRoulette": "Рулеткаро гардон",
     "startRace": "Пойгаро оғоз кунед",
@@ -45823,7 +47012,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Барои гузар пахш кун",
     "teams": "Дастаҳо",
     "thanksForPlaying": "Ташаккур барои бозии Wombo Combo!",
-    "thoseWhoDidDrink": "Онҳое, ки ин корро кардаанд ё нисбаташон анҷом дода шудааст, менӯшанд! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Онҳое, ки ин корро кардаанд ё нисбаташон анҷом дода шудааст, менӯшанд! 🍻",
     "timeUp": "Вақт тамом!",
     "truthTitle": "Ростӣ",
     "truthUpper": "РОСТӢ",
@@ -45973,8 +47163,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Интизор шав...",
     "webLoadGamesFailed": "Бозиҳо бор карда нашуд. Пайвастагии худро санҷед.",
     "whatDoYouPreferUpper": "КАДОМАШРО ИНТИХОБ МЕКУНӢ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "1 ИСТАКОН БАРОИ ТАҚСИМ БУРДӢ", "other": "{count} ИСТАКОН БАРОИ ТАҚСИМ БУРДӢ"},
-    "winsSipsToDistribute": <String, String>{"=1": "1 ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ", "other": "{count} ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "1 ИСТАКОН БАРОИ ТАҚСИМ БУРДӢ", "other": "{count} ИСТАКОН БАРОИ ТАҚСИМ БУРДӢ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "1 ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ", "other": "{count} ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ"},
     "yoNuncaUpper": "МАН ҲЕҶ ГОҲ...",
     "rewardShop_reorderPlayers": "Тартиби бозигаронро иваз кунед",
     "rewardShop_statistics": "Омори бозӣ",
@@ -46122,10 +47314,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "จั่วไพ่",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "ดื่ม!",
-    "drinkForEachMissing": "ดื่มสำหรับทุกข้อที่ขาด",
-    "drinkingRules": "กติกาการดื่ม",
-    "drinksHidalgos": <String, String>{"=1": "ดื่ม 1 แก้ว", "other": "ดื่ม {count} แก้ว"},
-    "drinksSips": <String, String>{"=1": "ดื่ม 1 อึก", "other": "ดื่ม {count} อึก"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "ดื่มสำหรับทุกข้อที่ขาด",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "กติกาการดื่ม",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "ดื่ม 1 แก้ว", "other": "ดื่ม {count} แก้ว"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "ดื่ม 1 อึก", "other": "ดื่ม {count} อึก"},
     if (includesDrinkingPrompts)
       "drinkTitle": "เครื่องดื่ม!",
     "duplicateName": "ชื่อนี้มีอยู่แล้ว",
@@ -46148,7 +47344,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "จริงหรือท้า",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ฉันไม่เคย",
-    "hidalgoCount": <String, String>{"=1": "1 แก้ว", "other": "{count} แก้ว"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 แก้ว", "other": "{count} แก้ว"},
     "homeWidgetFirstLaunch": "เปิดแอปหนึ่งครั้งเพื่อเปิดใช้งานวิดเจ็ต",
     "horseRaceProgressA11y": "{suit}: ขั้นที่ {position} จากทั้งหมด {total}",
     "impostorTextAllImpostorsFound": "พบผู้แอบอ้างทั้งหมดแล้ว!",
@@ -46202,7 +47399,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ผลการลงคะแนนเสียง",
     "impostorTextVotingTie": "เสมอ : ไม่มีใครตกรอบ",
     "lastPlayer": "ผู้เล่นคนสุดท้าย",
-    "losingTeamDrinks": "ทีมที่แพ้ต้องดื่ม",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ทีมที่แพ้ต้องดื่ม",
     "managePlayers": "จัดการผู้เล่น",
     "managePlayersButton": "จัดการผู้เล่น",
     "manageTeam": "จัดการทีม",
@@ -46220,7 +47418,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ผู้เล่น:",
     "playersReady": <String, String>{"=1": "ผู้เล่น 1 คนพร้อม", "other": "ผู้เล่น {count} คนพร้อม"},
     "playerWon": "{player} ชนะเกม",
-    "preferenceExplanation": "ทุกคนตอบ ฝ่ายที่เป็นส่วนน้อยดื่ม",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ทุกคนตอบ ฝ่ายที่เป็นส่วนน้อยดื่ม",
     "preferenceTitle": "คุณจะเลือกอะไร?",
     "previous": "ก่อนหน้า",
     "privacyOptionsTooltip": "ตัวเลือกความเป็นส่วนตัว",
@@ -46270,8 +47469,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "โหลที่ 2",
     "rouletteThirdDozen": "โหลที่ 3",
     "secondsRemaining": "วินาทีที่เหลือ",
-    "selectedPlayerDrinks": "ผู้เล่นที่ถูกเลือกต้องดื่ม",
-    "sipCount": <String, String>{"=1": "1 อึก", "other": "{count} อึก"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "ผู้เล่นที่ถูกเลือกต้องดื่ม",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 อึก", "other": "{count} อึก"},
     "skipTimer": "ข้ามตัวจับเวลา",
     "spinRoulette": "หมุนรูเล็ต",
     "startRace": "เริ่มการแข่งขัน",
@@ -46290,7 +47491,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "แตะเพื่อข้าม",
     "teams": "ทีม",
     "thanksForPlaying": "ขอบคุณที่เล่น Wombo Combo!",
-    "thoseWhoDidDrink": "คนที่เคยทำหรือเคยถูกทำแบบนั้นต้องดื่ม! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "คนที่เคยทำหรือเคยถูกทำแบบนั้นต้องดื่ม! 🍻",
     "timeUp": "หมดเวลา!",
     "truthTitle": "จริง",
     "truthUpper": "จริง",
@@ -46425,8 +47627,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "รอ...",
     "webLoadGamesFailed": "ไม่สามารถโหลดเกมได้ ตรวจสอบการเชื่อมต่อของคุณ",
     "whatDoYouPreferUpper": "คุณจะเลือกอะไร?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ชนะ 1 แก้วเพื่อแจก", "other": "ชนะ {count} แก้วเพื่อแจก"},
-    "winsSipsToDistribute": <String, String>{"=1": "ชนะ 1 อึกเพื่อแจก", "other": "ชนะ {count} อึกเพื่อแจก"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ชนะ 1 แก้วเพื่อแจก", "other": "ชนะ {count} แก้วเพื่อแจก"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ชนะ 1 อึกเพื่อแจก", "other": "ชนะ {count} อึกเพื่อแจก"},
     "yoNuncaUpper": "ฉันไม่เคย",
     "rewardShop_reorderPlayers": "เปลี่ยนลำดับผู้เล่น",
     "rewardShop_statistics": "สถิติเกม",
@@ -46574,10 +47778,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "ካርድ ውሰድ",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "ስተ ወድእ!",
-    "drinkForEachMissing": "ንነፍሲ ወከፍ ዘይበልካዮ ስተ",
-    "drinkingRules": "ሕግታት ምስታይ መስተ",
-    "drinksHidalgos": <String, String>{"=1": "1 ብርጭቆ ስተ", "other": "{count} ብርጭቆ ስተ"},
-    "drinksSips": <String, String>{"=1": "1 ምጥጣይ ስተ", "other": "{count} ምጥጣይ ስተ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "ንነፍሲ ወከፍ ዘይበልካዮ ስተ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "ሕግታት ምስታይ መስተ",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 ብርጭቆ ስተ", "other": "{count} ብርጭቆ ስተ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 ምጥጣይ ስተ", "other": "{count} ምጥጣይ ስተ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "ስተ!",
     "duplicateName": "እዚ ስም ድሮ ኣሎ",
@@ -46600,7 +47808,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "ሓቂ ወይ ብድሆ",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "ፈጺመ ኣይ...",
-    "hidalgoCount": <String, String>{"=1": "1 ብርጭቆ", "other": "{count} ብርጭቆ"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ብርጭቆ", "other": "{count} ብርጭቆ"},
     "homeWidgetFirstLaunch": "widget ንምንቃሕ እቲ app ሓንሳብ ክፈቶ",
     "horseRaceProgressA11y": "{suit}: ደረጃ {position} ካብ {total}",
     "impostorTextAllImpostorsFound": "ኩሎም መታለልቲ ተረኺቦም!",
@@ -46654,7 +47863,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ውጽኢት ድምጺ ምሃብ",
     "impostorTextVotingTie": "ክራቫታ፡ ዝውገድ ሰብ የለን።",
     "lastPlayer": "መወዳእታ ተጻዋታይ",
-    "losingTeamDrinks": "ዝተሳዕረት ጋንታ ትሰቲ",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ዝተሳዕረት ጋንታ ትሰቲ",
     "managePlayers": "ተጻወትቲ ኣመሓድር",
     "managePlayersButton": "ተጻወትቲ ኣመሓድር",
     "manageTeam": "ጋንታ ኣመሓድር",
@@ -46672,7 +47882,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "ተጻወትቲ:",
     "playersReady": <String, String>{"=1": "1 ተጻዋታይ ድሉው", "other": "{count} ተጻወትቲ ድሉዋት"},
     "playerWon": "{player} እቲ ጸወታ ተዓዊቱ",
-    "preferenceExplanation": "ኩሉ ይምልስ፤ ውሑዳት ይስተዩ",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "ኩሉ ይምልስ፤ ውሑዳት ይስተዩ",
     "preferenceTitle": "ኣየናይ ትመርጽ?",
     "previous": "ቀዳማይ",
     "privacyOptionsTooltip": "ናይ ብሕትውና ኣማራጺታት",
@@ -46722,8 +47933,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2ይ ደርዘን",
     "rouletteThirdDozen": "3ይ ደርዘን",
     "secondsRemaining": "ካልኢት ተሪፉ",
-    "selectedPlayerDrinks": "ዝተመርጸ ተጻዋታይ ይስተ",
-    "sipCount": <String, String>{"=1": "1 ምጥጣይ", "other": "{count} ምጥጣይ"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "ዝተመርጸ ተጻዋታይ ይስተ",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ምጥጣይ", "other": "{count} ምጥጣይ"},
     "skipTimer": "ታይመር ዝለል",
     "spinRoulette": "ሩሌት ኣዙር",
     "startRace": "ውድድር ጀምር",
@@ -46742,7 +47955,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "ንምዝላል ጠውቕ",
     "teams": "ጋንታታት",
     "thanksForPlaying": "Wombo Combo ስለ ዝተጻወትኩም የቐንየልና!",
-    "thoseWhoDidDrink": "እቶም ዝገበርዎ ወይ ኣብኦም ዝተገብረ ይስተዩ! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "እቶም ዝገበርዎ ወይ ኣብኦም ዝተገብረ ይስተዩ! 🍻",
     "timeUp": "ግዜ ወዲኡ!",
     "truthTitle": "ሓቂ",
     "truthUpper": "ሓቂ",
@@ -46869,8 +48083,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "ተጸበ...",
     "webLoadGamesFailed": "ጸወታታት ክጽዕን ኣይከኣለን። ምትእስሳርካ መርምር።",
     "whatDoYouPreferUpper": "ኣየናይ ትመርጽ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "1 ብርጭቆ ንምዕዳል ይዕወት", "other": "{count} ብርጭቆ ንምዕዳል ይዕወት"},
-    "winsSipsToDistribute": <String, String>{"=1": "1 ምጥጣይ ንምዕዳል ይዕወት", "other": "{count} ምጥጣይ ንምዕዳል ይዕወት"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "1 ብርጭቆ ንምዕዳል ይዕወት", "other": "{count} ብርጭቆ ንምዕዳል ይዕወት"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "1 ምጥጣይ ንምዕዳል ይዕወት", "other": "{count} ምጥጣይ ንምዕዳል ይዕወት"},
     "yoNuncaUpper": "ፈጺመ ኣይ...",
     "rewardShop_reorderPlayers": "ቅደም ተኸተል ተጻወትቲ ቀይር",
     "rewardShop_statistics": "ስታቲስቲክስ ጸወታ",
@@ -47018,10 +48234,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Kart çek",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Içiber!",
-    "drinkForEachMissing": "Aýdyp bilmändiginiň her biri üçin iç",
-    "drinkingRules": "Spirtli içgi içmegiň düzgünleri",
-    "drinksHidalgos": <String, String>{"=1": "1 STAKAN IÇ", "other": "{count} STAKAN IÇ"},
-    "drinksSips": <String, String>{"=1": "1 OWURT IÇ", "other": "{count} OWURT IÇ"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Aýdyp bilmändiginiň her biri üçin iç",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Spirtli içgi içmegiň düzgünleri",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 STAKAN IÇ", "other": "{count} STAKAN IÇ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 OWURT IÇ", "other": "{count} OWURT IÇ"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Iç!",
     "duplicateName": "Bu at eýýäm bar",
@@ -47044,7 +48264,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Hakykat ýa-da batyrgaýlyk",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Men hiç haçan...",
-    "hidalgoCount": <String, String>{"=1": "1 stakan", "other": "{count} stakan"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 stakan", "other": "{count} stakan"},
     "homeWidgetFirstLaunch": "Widjeti işjeňleşdirmek üçin programmany bir gezek aç",
     "horseRaceProgressA11y": "{suit}: {total} tapgyryň {position}-nji tapgyry",
     "impostorTextAllImpostorsFound": "Aldawçylaryň hemmesi tapyldy!",
@@ -47098,7 +48319,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Ses berişligiň netijeleri",
     "impostorTextVotingTie": "Galstuk: hiç kim ýok edilmeýär.",
     "lastPlayer": "Soňky oýunçy",
-    "losingTeamDrinks": "Utulan topar içýär",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Utulan topar içýär",
     "managePlayers": "Oýunçylary dolandyr",
     "managePlayersButton": "Oýunçylary dolandyr",
     "manageTeam": "Topary dolandyrmak",
@@ -47116,7 +48338,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Oýunçylar:",
     "playersReady": <String, String>{"=1": "1 oýunçy taýýar", "other": "{count} oýunçy taýýar"},
     "playerWon": "{player} oýny utdy",
-    "preferenceExplanation": "Hemmesi jogap berýär, azlyk içýär",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Hemmesi jogap berýär, azlyk içýär",
     "preferenceTitle": "Haýsysyny saýlardyň?",
     "previous": "Öňki",
     "privacyOptionsTooltip": "Gizlinlik opsiýalary",
@@ -47166,8 +48389,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-nji onlarça",
     "rouletteThirdDozen": "3-nji onlarça",
     "secondsRemaining": "sekunt galdy",
-    "selectedPlayerDrinks": "Saýlanan oýunçy içýär",
-    "sipCount": <String, String>{"=1": "1 owurt", "other": "{count} owurt"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Saýlanan oýunçy içýär",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 owurt", "other": "{count} owurt"},
     "skipTimer": "Taýmeri geç",
     "spinRoulette": "Ruletkany aýla",
     "startRace": "Çapyşygy başlat",
@@ -47186,7 +48411,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Geçmek üçin deg",
     "teams": "Toparlar",
     "thanksForPlaying": "Wombo Combo oýnanyňyz üçin sag boluň!",
-    "thoseWhoDidDrink": "Muny edenler ýa-da özlerine şeýle edilenler içýär! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Muny edenler ýa-da özlerine şeýle edilenler içýär! 🍻",
     "timeUp": "Wagt gutardy!",
     "truthTitle": "Hakykat",
     "truthUpper": "HAKYKAT",
@@ -47327,8 +48553,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Garaş...",
     "webLoadGamesFailed": "Oýun ýükläp bolmady Baglanyşygyňyzy barlaň.",
     "whatDoYouPreferUpper": "HAÝSYSYNY SAÝLARDYŇ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "PAÝLAMAK ÜÇIN 1 STAKAN UTÝAR", "other": "PAÝLAMAK ÜÇIN {count} STAKAN UTÝAR"},
-    "winsSipsToDistribute": <String, String>{"=1": "PAÝLAMAK ÜÇIN 1 OWURT UTÝAR", "other": "PAÝLAMAK ÜÇIN {count} OWURT UTÝAR"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "PAÝLAMAK ÜÇIN 1 STAKAN UTÝAR", "other": "PAÝLAMAK ÜÇIN {count} STAKAN UTÝAR"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "PAÝLAMAK ÜÇIN 1 OWURT UTÝAR", "other": "PAÝLAMAK ÜÇIN {count} OWURT UTÝAR"},
     "yoNuncaUpper": "MEN HIÇ HAÇAN...",
     "rewardShop_reorderPlayers": "Oýunçylaryň tertibini üýtget",
     "rewardShop_statistics": "Oýun statistikasy",
@@ -47476,9 +48704,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Kart Çek",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "İç!",
-    "drinkForEachMissing": "Eksik kalan her biri için iç",
-    "drinksHidalgos": <String, String>{"=1": "1 BARDAK İÇER", "other": "{count} BARDAK İÇER"},
-    "drinksSips": <String, String>{"=1": "1 YUDUM İÇER", "other": "{count} YUDUM İÇER"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Eksik kalan her biri için iç",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 BARDAK İÇER", "other": "{count} BARDAK İÇER"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 YUDUM İÇER", "other": "{count} YUDUM İÇER"},
     if (includesDrinkingPrompts)
       "drinkTitle": "İçki!",
     "duplicateName": "Bu ad zaten mevcut",
@@ -47501,7 +48732,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Doğruluk mu Cesaret mi",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Ben hiç",
-    "hidalgoCount": <String, String>{"=1": "1 bardak", "other": "{count} bardak"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 bardak", "other": "{count} bardak"},
     "homeWidgetFirstLaunch": "Widget'ı etkinleştirmek için uygulamayı bir kez aç",
     "horseRaceProgressA11y": "{suit}: toplam {total} etaptan {position}. etap",
     "impostorTextAllImpostorsFound": "Tüm sahtekarlar bulundu!",
@@ -47557,7 +48789,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Oylama sonuçları",
     "impostorTextVotingTie": "Beraberlik: kimse elenmez.",
     "lastPlayer": "Son Oyuncu",
-    "losingTeamDrinks": "Kaybeden takım içer",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Kaybeden takım içer",
     "managePlayers": "Oyuncuları Yönet",
     "managePlayersButton": "Oyuncuları Yönet",
     "manageTeam": "Takımı yönet",
@@ -47575,7 +48808,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Oyuncular:",
     "playersReady": <String, String>{"=1": "1 oyuncu hazır", "other": "{count} oyuncu hazır"},
     "playerWon": "{player} oyunu kazandı",
-    "preferenceExplanation": "Herkes cevaplar, azınlık içer",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Herkes cevaplar, azınlık içer",
     "preferenceTitle": "Hangisini tercih edersin?",
     "previous": "Önceki",
     "privacyOptionsTooltip": "Gizlilik seçenekleri",
@@ -47625,8 +48859,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2. düzine",
     "rouletteThirdDozen": "3. düzine",
     "secondsRemaining": "saniye kaldı",
-    "selectedPlayerDrinks": "Seçilen oyuncu içer",
-    "sipCount": <String, String>{"=1": "1 yudum", "other": "{count} yudum"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Seçilen oyuncu içer",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 yudum", "other": "{count} yudum"},
     "skipTimer": "Sayacı Atla",
     "spinRoulette": "Ruleti Çevir",
     "startRace": "Yarışı başlat",
@@ -47645,7 +48881,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Atlamak için dokun",
     "teams": "Takımlar",
     "thanksForPlaying": "Wombo Combo oynadığın için teşekkürler!",
-    "thoseWhoDidDrink": "Bunu yapanlar veya kendilerine yapılanlar içer! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Bunu yapanlar veya kendilerine yapılanlar içer! 🍻",
     "timeUp": "Süre doldu!",
     "truthTitle": "Doğruluk",
     "truthUpper": "DOĞRULUK",
@@ -47789,8 +49026,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Bekle...",
     "webLoadGamesFailed": "Oyunlar yüklenemedi. Bağlantınızı kontrol edin.",
     "whatDoYouPreferUpper": "HANGİSİNİ TERCİH EDERSİN?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "DAĞITMAK İÇİN 1 BARDAK KAZANIR", "other": "DAĞITMAK İÇİN {count} BARDAK KAZANIR"},
-    "winsSipsToDistribute": <String, String>{"=1": "DAĞITMAK İÇİN 1 YUDUM KAZANIR", "other": "DAĞITMAK İÇİN {count} YUDUM KAZANIR"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "DAĞITMAK İÇİN 1 BARDAK KAZANIR", "other": "DAĞITMAK İÇİN {count} BARDAK KAZANIR"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "DAĞITMAK İÇİN 1 YUDUM KAZANIR", "other": "DAĞITMAK İÇİN {count} YUDUM KAZANIR"},
     "yoNuncaUpper": "BEN HİÇ",
     "rewardShop_reorderPlayers": "Oyuncuları yeniden sırala",
     "rewardShop_statistics": "Oyun istatistikleri",
@@ -47938,19 +49177,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Взяти карту",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "П'ємо!",
-    "drinkForEachMissing": "Пий за кожну пропущену відповідь",
-    "drinksHidalgos": <String, String>{
-      "one": "П'Є {count} КЕЛИХ",
-      "few": "П'Є {count} КЕЛИХИ",
-      "many": "П'Є {count} КЕЛИХІВ",
-      "other": "П'Є {count} КЕЛИХА"
-    },
-    "drinksSips": <String, String>{
-      "one": "П'Є {count} КОВТОК",
-      "few": "П'Є {count} КОВТКИ",
-      "many": "П'Є {count} КОВТКІВ",
-      "other": "П'Є {count} КОВТКА"
-    },
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Пий за кожну пропущену відповідь",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{
+        "one": "П'Є {count} КЕЛИХ",
+        "few": "П'Є {count} КЕЛИХИ",
+        "many": "П'Є {count} КЕЛИХІВ",
+        "other": "П'Є {count} КЕЛИХА"
+      },
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{
+        "one": "П'Є {count} КОВТОК",
+        "few": "П'Є {count} КОВТКИ",
+        "many": "П'Є {count} КОВТКІВ",
+        "other": "П'Є {count} КОВТКА"
+      },
     if (includesDrinkingPrompts)
       "drinkTitle": "Напій!",
     "duplicateName": "Це ім'я вже існує",
@@ -47973,7 +49215,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Правда або дія",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Я ніколи не",
-    "hidalgoCount": <String, String>{"one": "{count} келих", "few": "{count} келихи", "many": "{count} келихів", "other": "{count} келиха"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"one": "{count} келих", "few": "{count} келихи", "many": "{count} келихів", "other": "{count} келиха"},
     "homeWidgetFirstLaunch": "Відкрий застосунок один раз, щоб активувати віджет",
     "horseRaceProgressA11y": "{suit}: етап {position} з {total}",
     "impostorTextAllImpostorsFound": "Усіх самозванців знайшли!",
@@ -48029,7 +49272,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Результати голосування",
     "impostorTextVotingTie": "Нічия: ніхто не вибуває.",
     "lastPlayer": "Останній гравець",
-    "losingTeamDrinks": "Команда, яка програла, п’є",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Команда, яка програла, п’є",
     "managePlayers": "Керування гравцями",
     "managePlayersButton": "Керувати гравцями",
     "manageTeam": "Керування командою",
@@ -48052,7 +49296,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "other": "{count} гравця готові"
     },
     "playerWon": "{player} виграв гру",
-    "preferenceExplanation": "Відповідають усі, меншість п'є",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Відповідають усі, меншість п'є",
     "preferenceTitle": "Що ти обереш?",
     "previous": "Попередній",
     "privacyOptionsTooltip": "Параметри конфіденційності",
@@ -48102,8 +49347,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-га дюжина",
     "rouletteThirdDozen": "3-тя дюжина",
     "secondsRemaining": "секунд залишилось",
-    "selectedPlayerDrinks": "Обраний гравець п'є",
-    "sipCount": <String, String>{"one": "{count} ковток", "few": "{count} ковтки", "many": "{count} ковтків", "other": "{count} ковтка"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Обраний гравець п'є",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"one": "{count} ковток", "few": "{count} ковтки", "many": "{count} ковтків", "other": "{count} ковтка"},
     "skipTimer": "Пропустити таймер",
     "spinRoulette": "Крутити рулетку",
     "startRace": "Почати перегони",
@@ -48122,7 +49369,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Натисни, щоб пропустити",
     "teams": "Команди",
     "thanksForPlaying": "Дякуємо за гру у Wombo Combo!",
-    "thoseWhoDidDrink": "Хто це робив або кому це робили — п'є! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Хто це робив або кому це робили — п'є! 🍻",
     "timeUp": "Час вийшов!",
     "truthTitle": "Правда",
     "truthUpper": "ПРАВДА",
@@ -48266,18 +49514,20 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Зачекай...",
     "webLoadGamesFailed": "Не вдалося завантажити ігри. Перевірте підключення.",
     "whatDoYouPreferUpper": "ЩО ТИ ОБЕРЕШ?",
-    "winsHidalgosToDistribute": <String, String>{
-      "one": "ОТРИМУЄ {count} КЕЛИХ ДЛЯ РОЗПОДІЛУ",
-      "few": "ОТРИМУЄ {count} КЕЛИХИ ДЛЯ РОЗПОДІЛУ",
-      "many": "ОТРИМУЄ {count} КЕЛИХІВ ДЛЯ РОЗПОДІЛУ",
-      "other": "ОТРИМУЄ {count} КЕЛИХА ДЛЯ РОЗПОДІЛУ"
-    },
-    "winsSipsToDistribute": <String, String>{
-      "one": "ОТРИМУЄ {count} КОВТОК ДЛЯ РОЗПОДІЛУ",
-      "few": "ОТРИМУЄ {count} КОВТКИ ДЛЯ РОЗПОДІЛУ",
-      "many": "ОТРИМУЄ {count} КОВТКІВ ДЛЯ РОЗПОДІЛУ",
-      "other": "ОТРИМУЄ {count} КОВТКА ДЛЯ РОЗПОДІЛУ"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{
+        "one": "ОТРИМУЄ {count} КЕЛИХ ДЛЯ РОЗПОДІЛУ",
+        "few": "ОТРИМУЄ {count} КЕЛИХИ ДЛЯ РОЗПОДІЛУ",
+        "many": "ОТРИМУЄ {count} КЕЛИХІВ ДЛЯ РОЗПОДІЛУ",
+        "other": "ОТРИМУЄ {count} КЕЛИХА ДЛЯ РОЗПОДІЛУ"
+      },
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "one": "ОТРИМУЄ {count} КОВТОК ДЛЯ РОЗПОДІЛУ",
+        "few": "ОТРИМУЄ {count} КОВТКИ ДЛЯ РОЗПОДІЛУ",
+        "many": "ОТРИМУЄ {count} КОВТКІВ ДЛЯ РОЗПОДІЛУ",
+        "other": "ОТРИМУЄ {count} КОВТКА ДЛЯ РОЗПОДІЛУ"
+      },
     "yoNuncaUpper": "Я НІКОЛИ НЕ",
     "rewardShop_reorderPlayers": "Змінити порядок гравців",
     "rewardShop_statistics": "Статистика гри",
@@ -48425,10 +49675,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "کارڈ نکالیں",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "پی جاؤ!",
-    "drinkForEachMissing": "ہر چھوٹی ہوئی چیز پر پیو",
-    "drinkingRules": "شراب پینے کے اصول",
-    "drinksHidalgos": <String, String>{"=1": "1 گلاس پیو", "other": "{count} گلاس پیو"},
-    "drinksSips": <String, String>{"=1": "1 گھونٹ پیو", "other": "{count} گھونٹ پیو"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "ہر چھوٹی ہوئی چیز پر پیو",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "شراب پینے کے اصول",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 گلاس پیو", "other": "{count} گلاس پیو"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 گھونٹ پیو", "other": "{count} گھونٹ پیو"},
     if (includesDrinkingPrompts)
       "drinkTitle": "پیو!",
     "duplicateName": "یہ نام پہلے سے موجود ہے",
@@ -48451,7 +49705,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "سچ یا چیلنج",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "میں نے کبھی نہیں...",
-    "hidalgoCount": <String, String>{"=1": "1 گلاس", "other": "{count} گلاس"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 گلاس", "other": "{count} گلاس"},
     "homeWidgetFirstLaunch": "ویجٹ فعال کرنے کے لیے ایپ ایک بار کھولیں",
     "horseRaceProgressA11y": "{suit}: مرحلہ {position}، کل {total}",
     "impostorTextAllImpostorsFound": "تمام دھوکے باز مل گئے!",
@@ -48506,7 +49761,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "ووٹنگ کے نتائج",
     "impostorTextVotingTie": "ٹائی: کسی کو ختم نہیں کیا جاتا ہے۔",
     "lastPlayer": "آخری کھلاڑی",
-    "losingTeamDrinks": "ہارنے والی ٹیم پیتی ہے",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "ہارنے والی ٹیم پیتی ہے",
     "managePlayers": "کھلاڑیوں کا انتظام",
     "managePlayersButton": "کھلاڑیوں کا انتظام",
     "manageTeam": "ٹیم کا انتظام کریں",
@@ -48524,7 +49780,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "کھلاڑی:",
     "playersReady": <String, String>{"=1": "1 کھلاڑی تیار", "other": "{count} کھلاڑی تیار"},
     "playerWon": "{player} گیم جیت گیا",
-    "preferenceExplanation": "سب جواب دیں، اقلیت پئے گی",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "سب جواب دیں، اقلیت پئے گی",
     "preferenceTitle": "آپ کیا پسند کریں گے؟",
     "previous": "پچھلا",
     "privacyOptionsTooltip": "رازداری کے اختیارات",
@@ -48574,8 +49831,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "دوسرا درجن",
     "rouletteThirdDozen": "تیسرا درجن",
     "secondsRemaining": "سیکنڈ باقی",
-    "selectedPlayerDrinks": "منتخب کھلاڑی پئے",
-    "sipCount": <String, String>{"=1": "1 گھونٹ", "other": "{count} گھونٹ"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "منتخب کھلاڑی پئے",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 گھونٹ", "other": "{count} گھونٹ"},
     "skipTimer": "ٹائمر چھوڑ دیں",
     "spinRoulette": "رولیٹ گھمائیں",
     "startRace": "دوڑ شروع کریں",
@@ -48594,7 +49853,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "چھوڑنے کے لیے چھوئیں",
     "teams": "ٹیمیں",
     "thanksForPlaying": "Wombo Combo کھیلنے کا شکریہ!",
-    "thoseWhoDidDrink": "جنہوں نے یہ کیا ہے یا جن کے ساتھ یہ کیا گیا ہے، وہ پئیں! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "جنہوں نے یہ کیا ہے یا جن کے ساتھ یہ کیا گیا ہے، وہ پئیں! 🍻",
     "timeUp": "وقت ختم!",
     "truthTitle": "سچ",
     "truthUpper": "سچ",
@@ -48739,8 +49999,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "انتظار کریں...",
     "webLoadGamesFailed": "گیمز لوڈ نہیں ہو سکے۔ اپنا کنکشن چیک کریں۔",
     "whatDoYouPreferUpper": "آپ کیا پسند کریں گے؟",
-    "winsHidalgosToDistribute": <String, String>{"=1": "بانٹنے کے لیے 1 گلاس جیتا", "other": "بانٹنے کے لیے {count} گلاس جیتے"},
-    "winsSipsToDistribute": <String, String>{"=1": "بانٹنے کے لیے 1 گھونٹ جیتا", "other": "بانٹنے کے لیے {count} گھونٹ جیتے"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "بانٹنے کے لیے 1 گلاس جیتا", "other": "بانٹنے کے لیے {count} گلاس جیتے"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "بانٹنے کے لیے 1 گھونٹ جیتا", "other": "بانٹنے کے لیے {count} گھونٹ جیتے"},
     "yoNuncaUpper": "میں نے کبھی نہیں...",
     "rewardShop_reorderPlayers": "کھلاڑیوں کی ترتیب بدلیں",
     "rewardShop_statistics": "کھیل کے اعداد و شمار",
@@ -48889,10 +50151,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Karta ol",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Ichib yubor!",
-    "drinkForEachMissing": "Ayta olmagan har biri uchun ich",
-    "drinkingRules": "Spirtli ichimlik ichish qoidalari",
-    "drinksHidalgos": <String, String>{"=1": "1 STAKAN ICH", "other": "{count} STAKAN ICH"},
-    "drinksSips": <String, String>{"=1": "1 QULTUM ICH", "other": "{count} QULTUM ICH"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Ayta olmagan har biri uchun ich",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Spirtli ichimlik ichish qoidalari",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "1 STAKAN ICH", "other": "{count} STAKAN ICH"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "1 QULTUM ICH", "other": "{count} QULTUM ICH"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Ich!",
     "duplicateName": "Bu ism allaqachon mavjud",
@@ -48915,7 +50181,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Haqiqat yoki jur’at",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Men hech qachon...",
-    "hidalgoCount": <String, String>{"=1": "1 stakan", "other": "{count} stakan"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 stakan", "other": "{count} stakan"},
     "homeWidgetFirstLaunch": "Vidjetni faollashtirish uchun ilovani bir marta och",
     "horseRaceProgressA11y": "{suit}: bosqich {position}, jami {total}",
     "impostorTextAllImpostorsFound": "Barcha firibgarlar topildi!",
@@ -48970,7 +50237,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Ovoz berish natijalari",
     "impostorTextVotingTie": "Galstuk: hech kim o'tkazib yuborilmaydi.",
     "lastPlayer": "Oxirgi o‘yinchi",
-    "losingTeamDrinks": "Yutqazgan jamoa ichadi",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Yutqazgan jamoa ichadi",
     "managePlayers": "O‘yinchilarni boshqarish",
     "managePlayersButton": "O‘yinchilarni boshqarish",
     "manageTeam": "Jamoani boshqarish",
@@ -48988,7 +50256,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "O‘yinchilar:",
     "playersReady": <String, String>{"=1": "1 o‘yinchi tayyor", "other": "{count} o‘yinchi tayyor"},
     "playerWon": "{player} o‘yinda yutdi",
-    "preferenceExplanation": "Hamma javob beradi, ozchilik ichadi",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Hamma javob beradi, ozchilik ichadi",
     "preferenceTitle": "Qaysinisini tanlarding?",
     "previous": "Oldingi",
     "privacyOptionsTooltip": "Maxfiylik imkoniyatlari",
@@ -49038,8 +50307,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "2-o‘nlik",
     "rouletteThirdDozen": "3-o‘nlik",
     "secondsRemaining": "soniya qoldi",
-    "selectedPlayerDrinks": "Tanlangan o‘yinchi ichadi",
-    "sipCount": <String, String>{"=1": "1 qultum", "other": "{count} qultum"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Tanlangan o‘yinchi ichadi",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 qultum", "other": "{count} qultum"},
     "skipTimer": "Taymerni o‘tkazib yuborish",
     "spinRoulette": "Ruletkani aylantir",
     "startRace": "Poygani boshlash",
@@ -49058,7 +50329,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "O‘tkazib yuborish uchun bos",
     "teams": "Jamoalar",
     "thanksForPlaying": "Wombo Combo o‘ynaganingiz uchun rahmat!",
-    "thoseWhoDidDrink": "Buni qilganlar yoki boshidan o'tkazganlar ichadi! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Buni qilganlar yoki boshidan o'tkazganlar ichadi! 🍻",
     "timeUp": "Vaqt tugadi!",
     "truthTitle": "Haqiqat",
     "truthUpper": "HAQIQAT",
@@ -49210,8 +50482,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Kut...",
     "webLoadGamesFailed": "Oʻyinlarni yuklab boʻlmadi. Ulanishingizni tekshiring.",
     "whatDoYouPreferUpper": "QAYSINISINI TANLARDING?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "TARQATISH UCHUN 1 STAKAN YUTADI", "other": "TARQATISH UCHUN {count} STAKAN YUTADI"},
-    "winsSipsToDistribute": <String, String>{"=1": "TARQATISH UCHUN 1 QULTUM YUTADI", "other": "TARQATISH UCHUN {count} QULTUM YUTADI"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "TARQATISH UCHUN 1 STAKAN YUTADI", "other": "TARQATISH UCHUN {count} STAKAN YUTADI"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "TARQATISH UCHUN 1 QULTUM YUTADI", "other": "TARQATISH UCHUN {count} QULTUM YUTADI"},
     "yoNuncaUpper": "MEN HECH QACHON...",
     "rewardShop_reorderPlayers": "O‘yinchilar tartibini o‘zgartirish",
     "rewardShop_statistics": "O‘yin statistikasi",
@@ -49360,10 +50634,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Rút bài",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Uống!",
-    "drinkForEachMissing": "Uống cho mỗi câu còn thiếu",
-    "drinkingRules": "Luật uống rượu",
-    "drinksHidalgos": <String, String>{"=1": "UỐNG 1 LY", "other": "UỐNG {count} LY"},
-    "drinksSips": <String, String>{"=1": "UỐNG 1 NGỤM", "other": "UỐNG {count} NGỤM"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Uống cho mỗi câu còn thiếu",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Luật uống rượu",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "UỐNG 1 LY", "other": "UỐNG {count} LY"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "UỐNG 1 NGỤM", "other": "UỐNG {count} NGỤM"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Đồ uống!",
     "duplicateName": "Tên này đã tồn tại",
@@ -49386,7 +50664,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Thật hay Thách",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Tôi chưa bao giờ",
-    "hidalgoCount": <String, String>{"=1": "1 ly", "other": "{count} ly"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 ly", "other": "{count} ly"},
     "homeWidgetFirstLaunch": "Mở ứng dụng một lần để kích hoạt tiện ích",
     "horseRaceProgressA11y": "{suit}: chặng {position} trên tổng số {total}",
     "impostorTextAllImpostorsFound": "Tất cả những kẻ mạo danh đã được tìm thấy!",
@@ -49440,7 +50719,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Kết quả bình chọn",
     "impostorTextVotingTie": "Hòa: không ai bị loại.",
     "lastPlayer": "Người chơi cuối cùng",
-    "losingTeamDrinks": "Đội thua uống",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Đội thua uống",
     "managePlayers": "Quản lý người chơi",
     "managePlayersButton": "Quản lý người chơi",
     "manageTeam": "Quản lý đội",
@@ -49458,7 +50738,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Người chơi:",
     "playersReady": <String, String>{"=1": "1 người chơi sẵn sàng", "other": "{count} người chơi sẵn sàng"},
     "playerWon": "{player} đã thắng trò chơi",
-    "preferenceExplanation": "Mọi người trả lời, phe thiểu số uống",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Mọi người trả lời, phe thiểu số uống",
     "preferenceTitle": "Bạn thích cái nào hơn?",
     "previous": "Trước",
     "privacyOptionsTooltip": "Tùy chọn quyền riêng tư",
@@ -49508,8 +50789,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Tá 2",
     "rouletteThirdDozen": "Tá 3",
     "secondsRemaining": "giây còn lại",
-    "selectedPlayerDrinks": "Người chơi được chọn uống",
-    "sipCount": <String, String>{"=1": "1 ngụm", "other": "{count} ngụm"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Người chơi được chọn uống",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 ngụm", "other": "{count} ngụm"},
     "skipTimer": "Bỏ qua hẹn giờ",
     "spinRoulette": "Quay Roulette",
     "startRace": "Bắt đầu cuộc đua",
@@ -49528,7 +50811,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Chạm để bỏ qua",
     "teams": "Đội",
     "thanksForPlaying": "Cảm ơn bạn đã chơi Wombo Combo!",
-    "thoseWhoDidDrink": "Ai đã làm hoặc từng bị người khác làm điều đó với mình thì uống! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Ai đã làm hoặc từng bị người khác làm điều đó với mình thì uống! 🍻",
     "timeUp": "Hết giờ!",
     "truthTitle": "Thật",
     "truthUpper": "THẬT",
@@ -49673,8 +50957,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Chờ...",
     "webLoadGamesFailed": "Không thể tải trò chơi. Kiểm tra kết nối của bạn.",
     "whatDoYouPreferUpper": "BẠN THÍCH CÁI NÀO HƠN?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "THẮNG 1 LY ĐỂ CHIA", "other": "THẮNG {count} LY ĐỂ CHIA"},
-    "winsSipsToDistribute": <String, String>{"=1": "THẮNG 1 NGỤM ĐỂ CHIA", "other": "THẮNG {count} NGỤM ĐỂ CHIA"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "THẮNG 1 LY ĐỂ CHIA", "other": "THẮNG {count} LY ĐỂ CHIA"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "THẮNG 1 NGỤM ĐỂ CHIA", "other": "THẮNG {count} NGỤM ĐỂ CHIA"},
     "yoNuncaUpper": "TÔI CHƯA BAO GIỜ",
     "rewardShop_reorderPlayers": "Đổi thứ tự người chơi",
     "rewardShop_statistics": "Thống kê trò chơi",
@@ -49823,10 +51109,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Fa káàdì",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Mu tán!",
-    "drinkForEachMissing": "Mu fún ọkọọkan tí o kò sọ",
-    "drinkingRules": "Àwọn òfin mímu ọtí",
-    "drinksHidalgos": <String, String>{"=1": "MU AGO 1", "other": "MU AGO {count}"},
-    "drinksSips": <String, String>{"=1": "MU ÌMÚ KÉKERÉ 1", "other": "MU ÌMÚ KÉKERÉ {count}"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Mu fún ọkọọkan tí o kò sọ",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Àwọn òfin mímu ọtí",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "MU AGO 1", "other": "MU AGO {count}"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "MU ÌMÚ KÉKERÉ 1", "other": "MU ÌMÚ KÉKERÉ {count}"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Mu!",
     "duplicateName": "Orúkọ yìí ti wà tẹ́lẹ̀",
@@ -49849,7 +51139,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Òtítọ́ tàbí ìpenija",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Mi ò tíì ṣe rí",
-    "hidalgoCount": <String, String>{"=1": "ago 1", "other": "ago {count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "ago 1", "other": "ago {count}"},
     "homeWidgetFirstLaunch": "Ṣí app lẹ́ẹ̀kan láti mú widget ṣiṣẹ́",
     "horseRaceProgressA11y": "{suit}: ìpele {position} nínú {total}",
     "impostorTextAllImpostorsFound": "Gbogbo àwọn afàwọ̀rajà ni wọ́n rí!",
@@ -49904,7 +51195,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Awọn abajade idibo",
     "impostorTextVotingTie": "Tai: ko si ẹnikan ti a parẹ.",
     "lastPlayer": "Oṣere ìkẹyìn",
-    "losingTeamDrinks": "Ẹgbẹ́ tó pàdánù yóò mu",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Ẹgbẹ́ tó pàdánù yóò mu",
     "managePlayers": "Ṣàkóso àwọn oṣere",
     "managePlayersButton": "Ṣàkóso àwọn oṣere",
     "manageTeam": "Ṣàkóso ẹgbẹ́",
@@ -49922,7 +51214,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Àwọn oṣere:",
     "playersReady": <String, String>{"=1": "oṣere 1 ti ṣetán", "other": "àwọn oṣere {count} ti ṣetán"},
     "playerWon": "{player} ti ṣẹ́gun ere náà",
-    "preferenceExplanation": "Gbogbo ènìyàn dáhùn; ẹgbẹ́ kékeré mu",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Gbogbo ènìyàn dáhùn; ẹgbẹ́ kékeré mu",
     "preferenceTitle": "Èwo ni o yóò yàn?",
     "previous": "Tẹ́lẹ̀",
     "privacyOptionsTooltip": "Awọn aṣayan ipamọ",
@@ -49972,8 +51265,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Dọ́ṣìn 2",
     "rouletteThirdDozen": "Dọ́ṣìn 3",
     "secondsRemaining": "ìṣẹ́jú-aaya tó kù",
-    "selectedPlayerDrinks": "Oṣere tí a yàn mu",
-    "sipCount": <String, String>{"=1": "ìmú kékeré 1", "other": "ìmú kékeré {count}"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Oṣere tí a yàn mu",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "ìmú kékeré 1", "other": "ìmú kékeré {count}"},
     "skipTimer": "Fo aago kọjá",
     "spinRoulette": "Yí roulette",
     "startRace": "Bẹ̀rẹ̀ ere-ije",
@@ -49992,7 +51287,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Fọwọ́ kan láti fo kọjá",
     "teams": "Àwọn ẹgbẹ́",
     "thanksForPlaying": "O ṣeun fún ṣíṣe Wombo Combo!",
-    "thoseWhoDidDrink": "Àwọn tí wọ́n ti ṣe é tàbí àwọn tí wọ́n ti ṣe é sí, kí wọ́n mu! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Àwọn tí wọ́n ti ṣe é tàbí àwọn tí wọ́n ti ṣe é sí, kí wọ́n mu! 🍻",
     "timeUp": "Àkókò ti tán!",
     "truthTitle": "Òtítọ́",
     "truthUpper": "ÒTÍTỌ́",
@@ -50136,8 +51432,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Dúró...",
     "webLoadGamesFailed": "Ko le gbe awọn ere. Ṣayẹwo asopọ rẹ.",
     "whatDoYouPreferUpper": "ÈWO NI O YÓÒ YÀN?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "ṢẸ́GUN AGO 1 LÁTI PÍN", "other": "ṢẸ́GUN AGO {count} LÁTI PÍN"},
-    "winsSipsToDistribute": <String, String>{"=1": "ṢẸ́GUN ÌMÚ KÉKERÉ 1 LÁTI PÍN", "other": "ṢẸ́GUN ÌMÚ KÉKERÉ {count} LÁTI PÍN"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "ṢẸ́GUN AGO 1 LÁTI PÍN", "other": "ṢẸ́GUN AGO {count} LÁTI PÍN"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "ṢẸ́GUN ÌMÚ KÉKERÉ 1 LÁTI PÍN", "other": "ṢẸ́GUN ÌMÚ KÉKERÉ {count} LÁTI PÍN"},
     "yoNuncaUpper": "MI Ò TÍÌ ṢE RÍ",
     "rewardShop_reorderPlayers": "Yí ìtòlẹ́sẹẹsẹ àwọn olùṣeré padà",
     "rewardShop_statistics": "Ìṣirò eré",
@@ -50285,10 +51583,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "抽牌",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "飲晒佢！",
-    "drinkForEachMissing": "每漏一樣就飲一啖",
-    "drinkingRules": "飲酒規則",
-    "drinksHidalgos": <String, String>{"=1": "飲 1 杯", "other": "飲 {count} 杯"},
-    "drinksSips": <String, String>{"=1": "飲 1 啖", "other": "飲 {count} 啖"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "每漏一樣就飲一啖",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "飲酒規則",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "飲 1 杯", "other": "飲 {count} 杯"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "飲 1 啖", "other": "飲 {count} 啖"},
     if (includesDrinkingPrompts)
       "drinkTitle": "飲！",
     "duplicateName": "呢個名已經存在",
@@ -50311,7 +51613,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "真心話大冒險",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "我從來都冇...",
-    "hidalgoCount": <String, String>{"=1": "1 杯", "other": "{count} 杯"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 杯", "other": "{count} 杯"},
     "homeWidgetFirstLaunch": "開一次 App 就可以啟用 Widget",
     "horseRaceProgressA11y": "{suit}：第{position}階段，共{total}階段",
     "impostorTextAllImpostorsFound": "所有騙子都搵到喇！",
@@ -50365,7 +51668,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "投票結果",
     "impostorTextVotingTie": "平手：冇人會被淘汰。",
     "lastPlayer": "最後一位玩家",
-    "losingTeamDrinks": "輸咗嗰隊要飲",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "輸咗嗰隊要飲",
     "managePlayers": "管理玩家",
     "managePlayersButton": "管理玩家",
     "manageTeam": "管理隊伍",
@@ -50383,7 +51687,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "玩家：",
     "playersReady": <String, String>{"=1": "1 位玩家準備好", "other": "{count} 位玩家準備好"},
     "playerWon": "{player} 贏咗場遊戲",
-    "preferenceExplanation": "個個都答，少數嗰邊飲",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "個個都答，少數嗰邊飲",
     "preferenceTitle": "你寧願揀邊樣？",
     "previous": "上一位",
     "privacyOptionsTooltip": "私隱選項",
@@ -50433,8 +51738,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "第 2 個十二數",
     "rouletteThirdDozen": "第 3 個十二數",
     "secondsRemaining": "秒剩低",
-    "selectedPlayerDrinks": "被揀中嘅玩家飲",
-    "sipCount": <String, String>{"=1": "1 啖", "other": "{count} 啖"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "被揀中嘅玩家飲",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 啖", "other": "{count} 啖"},
     "skipTimer": "跳過計時",
     "spinRoulette": "轉輪盤",
     "startRace": "開始賽事",
@@ -50453,7 +51760,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "撳一下跳過",
     "teams": "隊伍",
     "thanksForPlaying": "多謝你玩 Wombo Combo！",
-    "thoseWhoDidDrink": "做過或者畀人咁做過嘅人飲！🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "做過或者畀人咁做過嘅人飲！🍻",
     "timeUp": "夠鐘！",
     "truthTitle": "真心話",
     "truthUpper": "真心話",
@@ -50571,8 +51879,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "等陣...",
     "webLoadGamesFailed": "載入唔到遊戲。檢查你嘅連線。",
     "whatDoYouPreferUpper": "你寧願揀邊樣？",
-    "winsHidalgosToDistribute": <String, String>{"=1": "贏 1 杯畀你派", "other": "贏 {count} 杯畀你派"},
-    "winsSipsToDistribute": <String, String>{"=1": "贏 1 啖畀你派", "other": "贏 {count} 啖畀你派"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "贏 1 杯畀你派", "other": "贏 {count} 杯畀你派"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "贏 1 啖畀你派", "other": "贏 {count} 啖畀你派"},
     "yoNuncaUpper": "我從來都冇...",
     "rewardShop_reorderPlayers": "調整玩家次序",
     "rewardShop_statistics": "遊戲統計",
@@ -50721,10 +52031,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Aeu baiz",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Gwn laeuj!",
-    "drinkForEachMissing": "Moix aen loek, gwn laeuj baez ndeu.",
-    "drinkingRules": "Gvejdingh gwn laeuj",
-    "drinksHidalgos": <String, String>{"=1": "GWN 1 CENJ", "other": "GWN {count} CENJ"},
-    "drinksSips": <String, String>{"=1": "GWN 1 AMQ NOIX", "other": "GWN {count} AMQ NOIX"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Moix aen loek, gwn laeuj baez ndeu.",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Gvejdingh gwn laeuj",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "GWN 1 CENJ", "other": "GWN {count} CENJ"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "GWN 1 AMQ NOIX", "other": "GWN {count} AMQ NOIX"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Gwn laeuj!",
     "duplicateName": "Aen mingz neix gaenq miz",
@@ -50747,7 +52061,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Vahsaed roxnaeuz Doxsaiq",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Gou mijcaengz...",
-    "hidalgoCount": <String, String>{"=1": "1 cenj", "other": "{count} cenj"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1 cenj", "other": "{count} cenj"},
     "homeWidgetFirstLaunch": "Hai Wombo Combo baez ndeu, cij ndaej yungh widget.",
     "horseRaceProgressA11y": "{suit}: dangq {position} / {total}",
     "impostorTextAllImpostorsFound": "Ra ndaej gij boux gyajok daengz lo!",
@@ -50806,7 +52121,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Gij soq douzbiuq",
     "impostorTextVotingTie": "Bingzgvaq: mbouj miz boux deng cawzok.",
     "lastPlayer": "Bouxguh'angq cimhlaeng",
-    "losingTeamDrinks": "Duivuj su gwn laeuj",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Duivuj su gwn laeuj",
     "managePlayers": "Guenjleix gij bouxguh'angq",
     "managePlayersButton": "Guenjleix gij bouxguh'angq",
     "manageTeam": "Gvanjlij duivuj",
@@ -50824,7 +52140,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Gij bouxguh'angq:",
     "playersReady": <String, String>{"=1": "1 bouxguh'angq gaenq caepcawq", "other": "{count} bouxguh'angq gaenq caepcawq"},
     "playerWon": "{player} ndaej gvaq guh'angq",
-    "preferenceExplanation": "Gij bouxguh'angq bouxboux hoizdap; gij boux ceiq noix gwn laeuj.",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Gij bouxguh'angq bouxboux hoizdap; gij boux ceiq noix gwn laeuj.",
     "preferenceTitle": "Mwngz ceiq siengj genj gaenq lawz?",
     "previous": "Baezgonq",
     "privacyOptionsTooltip": "Gij senjcanj baujdoh swsaen",
@@ -50874,8 +52191,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "13–24",
     "rouletteThirdDozen": "25–36",
     "secondsRemaining": "Gij miux lij miz",
-    "selectedPlayerDrinks": "Bouxguh'angq deng senj gwn laeuj",
-    "sipCount": <String, String>{"=1": "1 amq noix", "other": "{count} amq noix"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Bouxguh'angq deng senj gwn laeuj",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1 amq noix", "other": "{count} amq noix"},
     "skipTimer": "Gvaq dinghseiz",
     "spinRoulette": "Baenq ruleta",
     "startRace": "Hainduj doxsaiq max",
@@ -50894,7 +52213,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Diemj daeuj gvaq",
     "teams": "Duivuj",
     "thanksForPlaying": "Gyo'mbaiq mwngz guh'angq Wombo Combo!",
-    "thoseWhoDidDrink": "Gij boux gaenq guh roxnaeuz deng vunz guh hawj bonjfaenh, gwn laeuj! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Gij boux gaenq guh roxnaeuz deng vunz guh hawj bonjfaenh, gwn laeuj! 🍻",
     "timeUp": "Seizgan liux lo!",
     "truthTitle": "Vahsaed",
     "truthUpper": "VAHSAED",
@@ -51039,8 +52359,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Caj...",
     "webLoadGamesFailed": "Mbouj ndaej dawz gij guh'angq daeuj. Cingj yawj lienzvangj.",
     "whatDoYouPreferUpper": "MWNGZ CEIQ SIENGJ GENJ GAENQ LAWZ?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "NDAEJ 1 CENJ HAWJ BOUXWNQ", "other": "NDAEJ {count} CENJ HAWJ BOUXWNQ"},
-    "winsSipsToDistribute": <String, String>{"=1": "NDAEJ 1 AMQ NOIX HAWJ BOUXWNQ", "other": "NDAEJ {count} AMQ NOIX HAWJ BOUXWNQ"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "NDAEJ 1 CENJ HAWJ BOUXWNQ", "other": "NDAEJ {count} CENJ HAWJ BOUXWNQ"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "NDAEJ 1 AMQ NOIX HAWJ BOUXWNQ", "other": "NDAEJ {count} AMQ NOIX HAWJ BOUXWNQ"},
     "yoNuncaUpper": "GOU MIJCAENGZ...",
     "rewardShop_bottleGame": "Baenq bingz",
     "rewardShop_features": "Gij yunghcawq",
@@ -51188,9 +52510,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "抽牌",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "开喝！",
-    "drinkForEachMissing": "每少一个就喝一口",
-    "drinksHidalgos": <String, String>{"=1": "喝1杯", "other": "喝{count}杯"},
-    "drinksSips": <String, String>{"=1": "喝1口", "other": "喝{count}口"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "每少一个就喝一口",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "喝1杯", "other": "喝{count}杯"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "喝1口", "other": "喝{count}口"},
     if (includesDrinkingPrompts)
       "drinkTitle": "喝酒！",
     "duplicateName": "该姓名已存在",
@@ -51213,7 +52538,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "真心话大冒险",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "我从来没有",
-    "hidalgoCount": <String, String>{"=1": "1杯", "other": "{count}杯"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1杯", "other": "{count}杯"},
     "homeWidgetFirstLaunch": "打开一次应用以启用小组件",
     "horseRaceProgressA11y": "{suit}：第{position}阶段，共{total}阶段",
     "impostorTextAllImpostorsFound": "所有冒充者都被找出来了！",
@@ -51267,7 +52593,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "投票结果",
     "impostorTextVotingTie": "票数相同：无人被淘汰。",
     "lastPlayer": "最后一位玩家",
-    "losingTeamDrinks": "输掉的队伍喝酒",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "输掉的队伍喝酒",
     "managePlayers": "管理玩家",
     "managePlayersButton": "管理玩家",
     "manageTeam": "管理队伍",
@@ -51285,7 +52612,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "玩家：",
     "playersReady": <String, String>{"=1": "1名玩家已准备", "other": "{count}名玩家已准备"},
     "playerWon": "{player}赢得了游戏",
-    "preferenceExplanation": "所有人回答，少数派喝",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "所有人回答，少数派喝",
     "preferenceTitle": "你更喜欢哪个？",
     "previous": "上一位",
     "privacyOptionsTooltip": "隐私选项",
@@ -51335,8 +52663,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "第二组12个数字",
     "rouletteThirdDozen": "第三组12个数字",
     "secondsRemaining": "剩余秒数",
-    "selectedPlayerDrinks": "被选中的玩家喝",
-    "sipCount": <String, String>{"=1": "1口", "other": "{count}口"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "被选中的玩家喝",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1口", "other": "{count}口"},
     "skipTimer": "跳过计时",
     "spinRoulette": "旋转轮盘",
     "startRace": "开始比赛",
@@ -51355,7 +52685,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "点击跳过",
     "teams": "队伍",
     "thanksForPlaying": "感谢游玩 Wombo Combo！",
-    "thoseWhoDidDrink": "做过这件事或被别人这样对待过的人喝！🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "做过这件事或被别人这样对待过的人喝！🍻",
     "timeUp": "时间到！",
     "truthTitle": "真心话",
     "truthUpper": "真心话",
@@ -51473,8 +52804,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "请稍候……",
     "webLoadGamesFailed": "无法加载游戏。检查您的连接。",
     "whatDoYouPreferUpper": "你更喜欢哪个？",
-    "winsHidalgosToDistribute": <String, String>{"=1": "赢得1杯，可分配", "other": "赢得{count}杯，可分配"},
-    "winsSipsToDistribute": <String, String>{"=1": "赢得1口，可分配", "other": "赢得{count}口，可分配"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "赢得1杯，可分配", "other": "赢得{count}杯，可分配"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "赢得1口，可分配", "other": "赢得{count}口，可分配"},
     "yoNuncaUpper": "我从来没有",
     "rewardShop_reorderPlayers": "调整玩家顺序",
     "rewardShop_statistics": "游戏统计",
@@ -51618,9 +52951,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "抽卡",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "開喝！",
-    "drinkForEachMissing": "每少一個就喝一口",
-    "drinksHidalgos": <String, String>{"=1": "喝1杯", "other": "喝{count}杯"},
-    "drinksSips": <String, String>{"=1": "喝1口", "other": "喝{count}口"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "每少一個就喝一口",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "喝1杯", "other": "喝{count}杯"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "喝1口", "other": "喝{count}口"},
     if (includesDrinkingPrompts)
       "drinkTitle": "喝！",
     "duplicateName": "此姓名已存在",
@@ -51640,7 +52976,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTerribleDecisions": "艱難抉擇",
     "gameTruthDare": "真心話大冒險",
     "gameYoNunca": "我從來沒有",
-    "hidalgoCount": <String, String>{"=1": "1杯", "other": "{count}杯"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "1杯", "other": "{count}杯"},
     "homeWidgetFirstLaunch": "開啟應用程式一次即可啟用小工具",
     "horseRaceProgressA11y": "{suit}：第{position}階段，共{total}階段",
     "impostorTextAllImpostorsFound": "所有冒充者都被找出來了！",
@@ -51690,7 +53027,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "投票結果",
     "impostorTextVotingTie": "票數相同：無人被淘汰。",
     "lastPlayer": "最後一位玩家",
-    "losingTeamDrinks": "輸掉的隊伍喝酒",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "輸掉的隊伍喝酒",
     "manageTeam": "管理隊伍",
     "mostLikelyUpper": "誰最有可能？",
     "myBets": "我的賭注：",
@@ -51704,7 +53042,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playerNameHint": "球員姓名",
     "playersReady": <String, String>{"=1": "1名玩家已準備好", "other": "{count}名玩家已準備好"},
     "playerWon": "{player}贏得了遊戲",
-    "preferenceExplanation": "所有人回答，少數派喝",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "所有人回答，少數派喝",
     "preferenceTitle": "你更喜歡哪個？",
     "previous": "上一頁",
     "privacyOptionsTooltip": "隱私權選項",
@@ -51752,8 +53091,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "第二組12個數字",
     "rouletteThirdDozen": "第三組12個數字",
     "secondsRemaining": "剩餘秒數",
-    "selectedPlayerDrinks": "被選中的玩家喝",
-    "sipCount": <String, String>{"=1": "1口", "other": "{count}口"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "被選中的玩家喝",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "1口", "other": "{count}口"},
     "skipTimer": "跳過計時",
     "spinRoulette": "旋轉輪盤",
     "startRace": "開始比賽",
@@ -51772,7 +53113,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "點擊跳過",
     "teams": "隊伍",
     "thanksForPlaying": "感謝遊玩 Wombo Combo！",
-    "thoseWhoDidDrink": "做過這件事或被別人這樣對待過的人喝！🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "做過這件事或被別人這樣對待過的人喝！🍻",
     "timeUp": "時間到！",
     "truthTitle": "真心話",
     "truthUpper": "真心話",
@@ -51888,8 +53230,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "請稍候……",
     "webLoadGamesFailed": "無法載入遊戲。檢查您的連線。",
     "whatDoYouPreferUpper": "你更喜歡哪個？",
-    "winsHidalgosToDistribute": <String, String>{"=1": "贏得1杯，可分配", "other": "贏得{count}杯，可分配"},
-    "winsSipsToDistribute": <String, String>{"=1": "贏得1口，可分配", "other": "贏得{count}口，可分配"},
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "贏得1杯，可分配", "other": "贏得{count}杯，可分配"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{"=1": "贏得1口，可分配", "other": "贏得{count}口，可分配"},
     "yoNuncaUpper": "我從來沒有",
     "rewardShop_reorderPlayers": "調整玩家順序",
     "rewardShop_statistics": "遊戲統計",
@@ -52037,10 +53381,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "drawCard": "Donsa ikhadi",
     if (includesDrinkingPrompts)
       "drinkActionTitle": "Phuza uqede!",
-    "drinkForEachMissing": "Phuza ngakunye ongakushongo",
-    "drinkingRules": "Imithetho yokuphuza utshwala",
-    "drinksHidalgos": <String, String>{"=1": "PHUZA INGILAZI 1", "other": "PHUZA IZINGILAZI {count}"},
-    "drinksSips": <String, String>{"=1": "PHUZA OKUNCANE 1", "other": "PHUZA OKUNCANE {count}"},
+    if (includesDrinkingPrompts)
+      "drinkForEachMissing": "Phuza ngakunye ongakushongo",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Imithetho yokuphuza utshwala",
+    if (includesDrinkingPrompts)
+      "drinksHidalgos": <String, String>{"=1": "PHUZA INGILAZI 1", "other": "PHUZA IZINGILAZI {count}"},
+    if (includesDrinkingPrompts)
+      "drinksSips": <String, String>{"=1": "PHUZA OKUNCANE 1", "other": "PHUZA OKUNCANE {count}"},
     if (includesDrinkingPrompts)
       "drinkTitle": "Phuza!",
     "duplicateName": "Leli gama selikhona",
@@ -52063,7 +53411,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameTruthDare": "Iqiniso noma inselelo",
     "gameWomboCombo": "Wombo Combo",
     "gameYoNunca": "Angikaze ngi...",
-    "hidalgoCount": <String, String>{"=1": "ingilazi 1", "other": "izingilazi {count}"},
+    if (includesDrinkingPrompts)
+      "hidalgoCount": <String, String>{"=1": "ingilazi 1", "other": "izingilazi {count}"},
     "homeWidgetFirstLaunch": "Vula uhlelo lokusebenza kanye ukuze uvule i-widget",
     "horseRaceProgressA11y": "{suit}: isigaba {position} kwezingu-{total}",
     "impostorTextAllImpostorsFound": "Kwatholakala bonke abakhohlisi!",
@@ -52119,7 +53468,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "impostorTextVotingResults": "Imiphumela yokuvota",
     "impostorTextVotingTie": "I-Thai: akekho osusiwe.",
     "lastPlayer": "Umdlali wokugcina",
-    "losingTeamDrinks": "Iqembu elihluliwe liyaphuza",
+    if (includesDrinkingPrompts)
+      "losingTeamDrinks": "Iqembu elihluliwe liyaphuza",
     "managePlayers": "Phatha abadlali",
     "managePlayersButton": "Phatha abadlali",
     "manageTeam": "Phatha iqembu",
@@ -52137,7 +53487,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "playersLabel": "Abadlali:",
     "playersReady": <String, String>{"=1": "umdlali 1 ulungile", "other": "abadlali {count} balungile"},
     "playerWon": "{player} uwine umdlalo",
-    "preferenceExplanation": "Wonke umuntu uyaphendula; iqembu elincane liyaphuza",
+    if (includesDrinkingPrompts)
+      "preferenceExplanation": "Wonke umuntu uyaphendula; iqembu elincane liyaphuza",
     "preferenceTitle": "Yikuphi ongakhetha?",
     "previous": "Okwangaphambilini",
     "privacyOptionsTooltip": "Izinketho zobumfihlo",
@@ -52187,8 +53538,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteSecondDozen": "Idazini 2",
     "rouletteThirdDozen": "Idazini 3",
     "secondsRemaining": "imizuzwana esele",
-    "selectedPlayerDrinks": "Umdlali okhethiwe uyaphuza",
-    "sipCount": <String, String>{"=1": "ukuphuza okuncane 1", "other": "ukuphuza okuncane {count}"},
+    if (includesDrinkingPrompts)
+      "selectedPlayerDrinks": "Umdlali okhethiwe uyaphuza",
+    if (includesDrinkingPrompts)
+      "sipCount": <String, String>{"=1": "ukuphuza okuncane 1", "other": "ukuphuza okuncane {count}"},
     "skipTimer": "Yeqa isibali sikhathi",
     "spinRoulette": "Zungezisa i-roulette",
     "startRace": "Qala umjaho",
@@ -52207,7 +53560,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "tapToSkip": "Thepha ukuze weqe",
     "teams": "Amaqembu",
     "thanksForPlaying": "Siyabonga ngokudlala i-Wombo Combo!",
-    "thoseWhoDidDrink": "Labo abakwenzile noma abenzelwe khona bayaphuza! 🍻",
+    if (includesDrinkingPrompts)
+      "thoseWhoDidDrink": "Labo abakwenzile noma abenzelwe khona bayaphuza! 🍻",
     "timeUp": "Isikhathi siphelile!",
     "truthTitle": "Iqiniso",
     "truthUpper": "IQINISO",
@@ -52359,11 +53713,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "wait": "Linda...",
     "webLoadGamesFailed": "Ayikwazanga ukulayisha imidlalo. Hlola uxhumano lwakho.",
     "whatDoYouPreferUpper": "YIKUPHI ONGAKHETHA?",
-    "winsHidalgosToDistribute": <String, String>{"=1": "WINA INGILAZI 1 UKUNIKA ABANYE", "other": "WINA IZINGILAZI {count} UKUNIKA ABANYE"},
-    "winsSipsToDistribute": <String, String>{
-      "=1": "WINA UKUPHUZA OKUNCANE 1 UKUNIKA ABANYE",
-      "other": "WINA UKUPHUZA OKUNCANE {count} UKUNIKA ABANYE"
-    },
+    if (includesDrinkingPrompts)
+      "winsHidalgosToDistribute": <String, String>{"=1": "WINA INGILAZI 1 UKUNIKA ABANYE", "other": "WINA IZINGILAZI {count} UKUNIKA ABANYE"},
+    if (includesDrinkingPrompts)
+      "winsSipsToDistribute": <String, String>{
+        "=1": "WINA UKUPHUZA OKUNCANE 1 UKUNIKA ABANYE",
+        "other": "WINA UKUPHUZA OKUNCANE {count} UKUNIKA ABANYE"
+      },
     "yoNuncaUpper": "ANGIKAZE NGI...",
     "rewardShop_reorderPlayers": "Shintsha ukulandelana kwabadlali",
     "rewardShop_statistics": "Izibalo zomdlalo",
@@ -52468,7 +53824,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "جوكرات نهاية العالم الأربعة",
     "achievementTitle_impostor_100": "المحتال: سيد الخداع",
     "achievementTitle_impostor_all": "المحتال: الأسطورة",
-    "drinkingRules": "قواعد شرب الكحول",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "قواعد شرب الكحول",
     "versusTextBlackjack": "بلاك جاك",
     "versusTextBlackjackHit": "اسحب ورقة",
     "versusTextBlackjackInfo": "يحصل كل لاعب على ورقتين. يمكنه سحب المزيد أو التوقف. يفوز صاحب أعلى مجموع لا يتجاوز 21.",
@@ -52619,7 +53976,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "মহাপ্রলয়ের চার জোকার",
     "achievementTitle_impostor_100": "ছদ্মবেশী: প্রতারণার ওস্তাদ",
     "achievementTitle_impostor_all": "ছদ্মবেশী: কিংবদন্তি",
-    "drinkingRules": "মদ্যপানের নিয়ম",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "মদ্যপানের নিয়ম",
     "versusTextBlackjack": "ব্ল্যাকজ্যাক",
     "versusTextBlackjackHit": "তাস নিন",
     "versusTextBlackjackInfo": "প্রত্যেক খেলোয়াড় দুটি তাস পায়। আরও তাস নিন অথবা থামুন। ২১ অতিক্রম না করে সর্বোচ্চ মোট পয়েন্ট যার, সে জেতে।",
@@ -52670,7 +54028,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "Els quatre comodins de l'Apocalipsi",
     "achievementTitle_impostor_100": "Impostor: Mestre de l'engany",
     "achievementTitle_impostor_all": "Impostor: Llegenda",
-    "drinkingRules": "Regles de beure",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Regles de beure",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Demanar carta",
     "versusTextBlackjackInfo": "Cada jugador rep dues cartes. Pot demanar-ne més o plantar-se. Guanya la puntuació més alta sense superar 21.",
@@ -52822,7 +54181,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "Die vier Joker der Apokalypse",
     "achievementTitle_impostor_100": "Impostor: Meister der Täuschung",
     "achievementTitle_impostor_all": "Impostor: Legende",
-    "drinkingRules": "Trinkregeln",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Trinkregeln",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Karte ziehen",
     "versusTextBlackjackInfo": "Jeder Spieler erhält zwei Karten. Ziehe weitere Karten oder bleibe stehen. Die höchste Summe bis 21 gewinnt.",
@@ -53000,7 +54360,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "Apokalipsiko lau komodinak",
     "achievementTitle_impostor_100": "Inpostorea: Engainuaren maisua",
     "achievementTitle_impostor_all": "Inpostorea: Kondaira",
-    "drinkingRules": "Edateko arauak",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Edateko arauak",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Eskatu karta",
     "versusTextBlackjackInfo":
@@ -53130,7 +54491,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "Les quatre jokers de l'Apocalypse",
     "achievementTitle_impostor_100": "Imposteur : Maître de la tromperie",
     "achievementTitle_impostor_all": "Imposteur : Légende",
-    "drinkingRules": "Règles de consommation d’alcool",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Règles de consommation d’alcool",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Tirer une carte",
     "versusTextBlackjackInfo": "Chaque joueur reçoit deux cartes. Vous pouvez tirer ou rester. Le total le plus élevé sans dépasser 21 gagne.",
@@ -53209,7 +54571,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "Os catro comodíns da Apocalipse",
     "achievementTitle_impostor_100": "Impostor: Mestre do engano",
     "achievementTitle_impostor_all": "Impostor: Lenda",
-    "drinkingRules": "Regras de beber",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Regras de beber",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Pedir carta",
     "versusTextBlackjackInfo": "Cada xogador recibe dúas cartas. Pode pedir máis ou plantarse. Gaña a puntuación máis alta sen superar 21.",
@@ -53336,7 +54699,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "प्रलय के चार जोकर",
     "achievementTitle_impostor_100": "बहरूपिया: छल का माहिर",
     "achievementTitle_impostor_all": "बहरूपिया: दिग्गज",
-    "drinkingRules": "शराब पीने के नियम",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "शराब पीने के नियम",
     "versusTextBlackjack": "ब्लैकजैक",
     "versusTextBlackjackHit": "पत्ता लें",
     "versusTextBlackjackInfo": "हर खिलाड़ी को दो पत्ते मिलते हैं। और पत्ते लें या रुकें। 21 से ऊपर गए बिना सबसे अधिक अंक वाला जीतता है।",
@@ -53493,7 +54857,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "Empat joker kiamat",
     "achievementTitle_impostor_100": "Penyusup: Ahli tipu daya",
     "achievementTitle_impostor_all": "Penyusup: Legenda",
-    "drinkingRules": "Aturan minum alkohol",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Aturan minum alkohol",
     "impostorTextPassTo": "Berikan kepada",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Ambil kartu",
@@ -53571,7 +54936,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "I quattro jolly dell'Apocalisse",
     "achievementTitle_impostor_100": "Impostore: Maestro dell'inganno",
     "achievementTitle_impostor_all": "Impostore: Leggenda",
-    "drinkingRules": "Regole per bere",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Regole per bere",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Chiedi carta",
     "versusTextBlackjackInfo": "Ogni giocatore riceve due carte. Può chiedere altre carte o fermarsi. Vince il punteggio più alto senza superare 21.",
@@ -53597,7 +54963,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "黙示録の4枚のジョーカー",
     "achievementTitle_impostor_100": "インポスター：欺きの達人",
     "achievementTitle_impostor_all": "インポスター：伝説",
-    "drinkingRules": "飲酒ルール",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "飲酒ルール",
     "versusTextBlackjack": "ブラックジャック",
     "versusTextBlackjackHit": "カードを引く",
     "versusTextBlackjackInfo": "各プレイヤーに2枚のカードを配ります。カードを引くか、そこで止めます。21を超えずに合計が最も高い人が勝ちです。",
@@ -53809,7 +55176,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "묵시록의 네 조커",
     "achievementTitle_impostor_100": "임포스터: 속임수의 달인",
     "achievementTitle_impostor_all": "임포스터: 전설",
-    "drinkingRules": "음주 규칙",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "음주 규칙",
     "versusTextBlackjack": "블랙잭",
     "versusTextBlackjackHit": "카드 뽑기",
     "versusTextBlackjackInfo": "각 플레이어는 카드 두 장을 받습니다. 카드를 더 뽑거나 멈추세요. 21을 넘지 않고 합계가 가장 높은 사람이 이깁니다.",
@@ -54198,7 +55566,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "De vier jokers van de Apocalyps",
     "achievementTitle_impostor_100": "Bedrieger: Meester van misleiding",
     "achievementTitle_impostor_all": "Bedrieger: Legende",
-    "drinkingRules": "Drinkregels",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Drinkregels",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Kaart trekken",
     "versusTextBlackjackInfo": "Elke speler krijgt twee kaarten. Neem extra kaarten of pas. De hoogste score van maximaal 21 wint.",
@@ -54349,7 +55718,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "Cztery jokery Apokalipsy",
     "achievementTitle_impostor_100": "Oszust: Mistrz podstępu",
     "achievementTitle_impostor_all": "Oszust: Legenda",
-    "drinkingRules": "Zasady picia alkoholu",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Zasady picia alkoholu",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Dobierz kartę",
     "versusTextBlackjackInfo": "Każdy gracz dostaje dwie karty. Dobieraj karty lub spasuj. Wygrywa najwyższy wynik nieprzekraczający 21.",
@@ -54400,7 +55770,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "Os quatro jokers do Apocalipse",
     "achievementTitle_impostor_100": "Impostor: Mestre do engano",
     "achievementTitle_impostor_all": "Impostor: Lenda",
-    "drinkingRules": "Regras de consumo de álcool",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Regras de consumo de álcool",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Pedir carta",
     "versusTextBlackjackInfo": "Cada jogador recebe duas cartas. Pode pedir mais ou parar. Ganha a maior pontuação sem ultrapassar 21.",
@@ -54523,7 +55894,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "Четыре джокера Апокалипсиса",
     "achievementTitle_impostor_100": "Самозванец: Мастер обмана",
     "achievementTitle_impostor_all": "Самозванец: Легенда",
-    "drinkingRules": "Правила употребления алкоголя",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Правила употребления алкоголя",
     "versusTextBlackjack": "Блэкджек",
     "versusTextBlackjackHit": "Взять карту",
     "versusTextBlackjackInfo":
@@ -55012,7 +56384,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "Mahşerin dört jokeri",
     "achievementTitle_impostor_100": "Sahtekar: Aldatma ustası",
     "achievementTitle_impostor_all": "Sahtekar: Efsane",
-    "drinkingRules": "İçki kuralları",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "İçki kuralları",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Kart çek",
     "versusTextBlackjackInfo": "Her oyuncu iki kart alır. Daha fazla kart çekebilir veya durabilir. 21'i aşmadan en yüksek toplamı yapan kazanır.",
@@ -55038,7 +56411,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "Чотири джокери Апокаліпсису",
     "achievementTitle_impostor_100": "Самозванець: Майстер обману",
     "achievementTitle_impostor_all": "Самозванець: Легенда",
-    "drinkingRules": "Правила вживання алкоголю",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "Правила вживання алкоголю",
     "versusTextBlackjack": "Блекджек",
     "versusTextBlackjackHit": "Взяти карту",
     "versusTextBlackjackInfo": "Кожен гравець отримує дві карти. Можна взяти ще карту або зупинитися. Перемагає найбільша сума, що не перевищує 21.",
@@ -55216,7 +56590,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "天启四张鬼牌",
     "achievementTitle_impostor_100": "卧底：欺骗大师",
     "achievementTitle_impostor_all": "卧底：传奇",
-    "drinkingRules": "饮酒规则",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "饮酒规则",
     "versusTextBlackjack": "二十一点",
     "versusTextBlackjackHit": "要牌",
     "versusTextBlackjackInfo": "每位玩家获得两张牌，可以继续要牌或停牌。点数不超过21且最高者获胜。",
@@ -55242,7 +56617,8 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "achievementTitle_halloween_jokers": "天啟四張鬼牌",
     "achievementTitle_impostor_100": "臥底：欺騙大師",
     "achievementTitle_impostor_all": "臥底：傳奇",
-    "drinkingRules": "飲酒規則",
+    if (includesDrinkingPrompts)
+      "drinkingRules": "飲酒規則",
     "versusTextBlackjack": "二十一點",
     "versusTextBlackjackHit": "要牌",
     "versusTextBlackjackInfo": "每位玩家獲得兩張牌，可以繼續要牌或停牌。點數不超過21且最高者獲勝。",

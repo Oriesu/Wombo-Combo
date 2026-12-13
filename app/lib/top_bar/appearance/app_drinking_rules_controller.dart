@@ -16,6 +16,7 @@ class AppDrinkingRulesController extends ChangeNotifier {
 
   Future<void> initialize() async {
     _enabled = defaultEnabled;
+    if (usesIosTarget) return;
     try {
       final prefs = await SharedPreferences.getInstance();
       _enabled = prefs.getBool(storageKey) ?? defaultEnabled;
@@ -23,6 +24,7 @@ class AppDrinkingRulesController extends ChangeNotifier {
   }
 
   Future<void> setEnabled(bool enabled) async {
+    if (usesIosTarget) return;
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool(storageKey, enabled);
     if (_enabled == enabled) return;

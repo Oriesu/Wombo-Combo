@@ -310,7 +310,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.yoNunca:
         title = _l10n.gameYoNunca;
-      explanation = _l10n.thoseWhoDidDrink;
+      explanation = withAlcohol ? _l10n.thoseWhoDidDrink : '';
       break;
       case BoardCellType.geek:
         title = _l10n.cellGeekQuestionTitle;
@@ -318,7 +318,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.mostLikely:
         title = _l10n.gameMostLikely;
-      explanation = _l10n.selectedPlayerDrinks;
+      explanation = withAlcohol ? _l10n.selectedPlayerDrinks : '';
       break;
       case BoardCellType.truth:
         title = _l10n.truthTitle;
@@ -335,7 +335,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.preference:
         title = _l10n.preferenceTitle;
-      explanation = _l10n.preferenceExplanation;
+      explanation = withAlcohol ? _l10n.preferenceExplanation : '';
       break;
       case BoardCellType.communist:
         content = _l10n.communistRoundContent;
@@ -582,8 +582,9 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.yoNunca:
         content = await _getPrompt(PromptPoolKeys.yoNuncaFrases, GameData.yoNuncaFrases);
-      showDiceOverlayContent(title: _l10n.gameYoNunca, content: content, explanation: _l10n.thoseWhoDidDrink, playerName: currentPlayer);
-      break;
+        showDiceOverlayContent(title: _l10n.gameYoNunca, content: content,
+          explanation: withAlcohol ? _l10n.thoseWhoDidDrink : '', playerName: currentPlayer);
+        break;
       case BoardCellType.geek:
         content = await _getPrompt(PromptPoolKeys.frikiQuestions, GameData.frikiQuestions);
         showDiceOverlayContent(title: _l10n.cellGeekQuestionTitle, content: content,
@@ -591,8 +592,9 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.mostLikely:
         content = await _getPrompt(PromptPoolKeys.quienMasProbableFrases, GameData.quienMasProbableFrases);
-      showDiceOverlayContent(title: _l10n.gameMostLikely, content: content, explanation: _l10n.selectedPlayerDrinks, playerName: currentPlayer);
-      break;
+        showDiceOverlayContent(title: _l10n.gameMostLikely, content: content,
+          explanation: withAlcohol ? _l10n.selectedPlayerDrinks : '', playerName: currentPlayer);
+        break;
       case BoardCellType.oneTwoThree:
         content = await _getPrompt(PromptPoolKeys.challenges123, GameData.challenges123);
       show123Timer(content);
@@ -618,8 +620,9 @@ class WomboComboLogic extends ChangeNotifier {
         break;
       case BoardCellType.preference:
         content = await _getPrompt(PromptPoolKeys.preferencias, GameData.preferencias);
-      showDiceOverlayContent(title: _l10n.preferenceTitle, content: content, explanation: _l10n.preferenceExplanation, playerName: currentPlayer);
-      break;
+        showDiceOverlayContent(title: _l10n.preferenceTitle, content: content,
+          explanation: withAlcohol ? _l10n.preferenceExplanation : '', playerName: currentPlayer);
+        break;
       case BoardCellType.communist:
         content = _l10n.communistRoundContent;
       showDiceOverlayContent(title: _l10n.communistRoundTitle, content: content, explanation: _l10n.everyoneDrinks, playerName: currentPlayer);
