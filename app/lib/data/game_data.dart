@@ -3,6 +3,7 @@ import 'dart:ui' show Locale, PlatformDispatcher;
 import 'package:flutter/foundation.dart' show FlutterError;
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../common/drinking_prompts.dart';
 import '../common/app_assets.dart';
 import '../l10n/locale_routes.dart';
 
@@ -18,7 +19,7 @@ class GameData {
     await loadForLocale(locale ?? PlatformDispatcher.instance.locale);
   }
 
-  static List<String> get rules => _list('rules');
+  static List<String> get rules => includesDrinkingPrompts ? _list('rules') : const <String>[];
   static List<String> get frikiQuestions => _list('frikiQuestions');
   static List<String> get challenges123 => _list('challenges123');
   static List<String> get quienMasProbableFrases => _list('quienMasProbableFrases');
@@ -26,7 +27,7 @@ class GameData {
   static List<String> get verdades => _list('verdades');
   static List<String> get retos => _list('retos');
   static List<String> get equipos => _list('equipos');
-  static List<String> get beber => _list('beber');
+  static List<String> get beber => includesDrinkingPrompts ? _list('beber') : const <String>[];
   static List<String> get yoNuncaFrases => _list('yoNuncaFrases');
   static List<String>? get impostorComunes => _data?['impostorComunes'];
   static List<String>? get impostorSimilares => _data?['impostorSimilares'];
@@ -92,7 +93,7 @@ class GameData {
     final normalized = Map<String, dynamic>.of(decoded);
 
     const requiredKeys = <String>{
-      'rules',
+      if (includesDrinkingPrompts) 'rules',
       'frikiQuestions',
       'challenges123',
       'quienMasProbableFrases',
@@ -100,7 +101,7 @@ class GameData {
       'verdades',
       'retos',
       'equipos',
-      'beber',
+      if (includesDrinkingPrompts) 'beber',
       'yoNuncaFrases'
     };
 

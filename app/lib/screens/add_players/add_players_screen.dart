@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 import '../../common/layout_metrics.dart';
+import '../../common/drinking_prompts.dart';
 import '../../common/platform_configuration.dart';
 import '../../data/game_data.dart';
 import '../../l10n/app_locale_scope.dart';
@@ -257,7 +258,11 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
         _startGameWithTransition(const SimplePromptScreen(game: SimplePromptGame.yoNunca));
       break;
       case 'wombo-combo':
-        unawaited(_chooseBoard(players));
+        if (includesDrinkingPrompts) {
+          unawaited(_chooseBoard(players));
+        } else {
+          _startGameWithTransition(WomboComboScreen(players: List<String>.of(players), withAlcohol: false));
+        }
       break;
       case 'impostor':
         _startGameWithTransition(ImpostorScreen(players: List<String>.of(players)));

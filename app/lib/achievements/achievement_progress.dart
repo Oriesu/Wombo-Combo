@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../common/drinking_prompts.dart';
 import '../data/game_data.dart';
 import 'achievement_catalog.dart';
 
@@ -71,7 +72,7 @@ Set<int> decodeAchievementIndexSet(String raw, int length) {
 }
 
 Map<String, int> achievementPoolLengths() => <String, int>{
-  AchievementPoolKeys.rules: GameData.rules.length,
+  if (includesDrinkingPrompts) AchievementPoolKeys.rules: GameData.rules.length,
   AchievementPoolKeys.frikiQuestions: GameData.frikiQuestions.length,
   AchievementPoolKeys.challenges123: GameData.challenges123.length,
   AchievementPoolKeys.mostLikely:
@@ -80,7 +81,7 @@ Map<String, int> achievementPoolLengths() => <String, int>{
   AchievementPoolKeys.truths: GameData.verdades.length,
   AchievementPoolKeys.dares: GameData.retos.length,
   AchievementPoolKeys.teams: GameData.equipos.length,
-  AchievementPoolKeys.drinkingPhrases: GameData.beber.length,
+  if (includesDrinkingPrompts) AchievementPoolKeys.drinkingPhrases: GameData.beber.length,
   AchievementPoolKeys.impostorPairs: AchievementPoolKeys.impostorWordCount,
   AchievementPoolKeys.neverHaveIEver: GameData.yoNuncaFrases.length
 };

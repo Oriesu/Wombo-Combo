@@ -7,6 +7,7 @@ import 'package:flutter/foundation.dart';
 import '../../common/screen_components.dart';
 
 import '../../top_bar/audio/app_audio_controller.dart';
+import '../../common/drinking_prompts.dart';
 import '../../data/game_data.dart';
 import '../../data/prompt_pool_repository.dart';
 import '../../achievements/achievement_service.dart';
@@ -147,8 +148,8 @@ class WomboComboLogic extends ChangeNotifier {
   WomboComboLogic({
     required List<String> players,
     required AppLocalizations l10n,
-    this.withAlcohol = true
-  }) : _l10n = l10n {
+    bool withAlcohol = true
+  }) : withAlcohol = includesDrinkingPrompts && withAlcohol, _l10n = l10n {
     _boardConfig = _createInitialBoardConfig();
     _players = List<String>.unmodifiable(players);
     _contentLocale = GameData.loadedLocale;
@@ -229,7 +230,7 @@ class WomboComboLogic extends ChangeNotifier {
   List<String>? _sourceForPool(String poolKey) {
     switch (poolKey) {
       case PromptPoolKeys.rules:
-        return GameData.rules;
+        return withAlcohol ? GameData.rules : null;
       case PromptPoolKeys.retos:
         return GameData.retos;
       case PromptPoolKeys.yoNuncaFrases:
@@ -243,7 +244,7 @@ class WomboComboLogic extends ChangeNotifier {
       case PromptPoolKeys.verdades:
         return GameData.verdades;
       case PromptPoolKeys.beber:
-        return GameData.beber;
+        return withAlcohol ? GameData.beber : null;
       case PromptPoolKeys.preferencias:
         return GameData.preferencias;
     }
@@ -313,7 +314,7 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.geek:
         title = _l10n.cellGeekQuestionTitle;
-      explanation = _l10n.frikiQuestionPenalty;
+      explanation = withAlcohol ? _l10n.frikiQuestionPenalty : '';
       break;
       case BoardCellType.mostLikely:
         title = _l10n.gameMostLikely;
@@ -566,9 +567,15 @@ class WomboComboLogic extends ChangeNotifier {
           content: _renderActiveSelection() ?? '', playerName: currentPlayer);
         break;
       case BoardCellType.rule:
-        content = await _getPrompt(PromptPoolKeys.rules, GameData.rules);
-      showDiceOverlayContent(title: _l10n.cellRuleTitle, content: content, playerName: currentPlayer);
-      break;
+        final rules = GameData.rules;
+        if (rules.isEmpty) {
+          _activeCellType = null;
+          _activeSelection = null;
+          return;
+        }
+        content = await _getPrompt(PromptPoolKeys.rules, rules);
+        showDiceOverlayContent(title: _l10n.cellRuleTitle, content: content, playerName: currentPlayer);
+        break;
       case BoardCellType.challenge:
         content = await _getPrompt(PromptPoolKeys.retos, GameData.retos);
       showDiceOverlayContent(title: _l10n.cellChallengeTitle, content: content, playerName: currentPlayer);
@@ -579,7 +586,8 @@ class WomboComboLogic extends ChangeNotifier {
       break;
       case BoardCellType.geek:
         content = await _getPrompt(PromptPoolKeys.frikiQuestions, GameData.frikiQuestions);
-      showDiceOverlayContent(title: _l10n.cellGeekQuestionTitle, content: content, explanation: _l10n.frikiQuestionPenalty, playerName: currentPlayer);
+        showDiceOverlayContent(title: _l10n.cellGeekQuestionTitle, content: content,
+          explanation: withAlcohol ? _l10n.frikiQuestionPenalty : '', playerName: currentPlayer);
       break;
       case BoardCellType.mostLikely:
         content = await _getPrompt(PromptPoolKeys.quienMasProbableFrases, GameData.quienMasProbableFrases);
@@ -599,9 +607,15 @@ class WomboComboLogic extends ChangeNotifier {
       _transformCell(position);
       break;
       case BoardCellType.drinkAction:
-        content = await _getPrompt(PromptPoolKeys.beber, GameData.beber);
-      showDiceOverlayContent(title: _l10n.drinkActionTitle, content: content, explanation: _l10n.cheers, playerName: currentPlayer);
-      break;
+        final prompts = GameData.beber;
+        if (prompts.isEmpty) {
+          _activeCellType = null;
+          _activeSelection = null;
+          return;
+        }
+        content = await _getPrompt(PromptPoolKeys.beber, prompts);
+        showDiceOverlayContent(title: _l10n.drinkActionTitle, content: content, explanation: _l10n.cheers, playerName: currentPlayer);
+        break;
       case BoardCellType.preference:
         content = await _getPrompt(PromptPoolKeys.preferencias, GameData.preferencias);
       showDiceOverlayContent(title: _l10n.preferenceTitle, content: content, explanation: _l10n.preferenceExplanation, playerName: currentPlayer);

@@ -95,7 +95,7 @@ class AchievementService extends ChangeNotifier {
     final spent = shop.values.whereType<int>().fold(0, (a,b) => a+b);
     final hours = _cloudStore.playMilliseconds ~/ Duration.millisecondsPerHour;
     final remoteClaims = _prefs!.getStringList(_remoteClaimedKey)?.toSet() ?? <String>{};
-    progress.unlock.addAll(claimed.difference(remoteClaims));
+    progress.unlock.addAll(activeAchievementClaims(claimed).difference(remoteClaims));
     final reviewPoints = _prefs!.getBool(_reviewCreditKey) == true ? _reviewCredit : 0;
     final roulettePoints = rouletteLedgerAdjustment(_prefs!.getStringList(cloudRouletteLedgerKey) ?? const <String>[]);
     final result = AchievementRewards(progress, claimed, adjustment: hours * 10 + reviewPoints - spent + roulettePoints);

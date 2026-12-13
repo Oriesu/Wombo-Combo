@@ -1,11 +1,35 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_progress.dart';
 import 'package:wombo_combo_test_target/achievements/cloud_progress.dart';
 
 void main() {
+  test('legacy drinking progress is ignored on iOS while the rest of the save remains usable', () {
+    const retired = AchievementKeys.womboComboBottomsUp;
+    const drinking = AchievementPoolKeys.drinkingPhrases;
+    const rulebook = AchievementKeys.womboComboRulebook;
+    const rules = AchievementPoolKeys.rules;
+    const kept = AchievementKeys.horseRacePlayed;
+    final old = CloudProgress(
+      lists: {cloudClaimedKey: {retired, rulebook, kept}, cloudRemoteClaimedKey: {retired}},
+      discoveries: {drinking: {0, 87}, rules: {0, 32}, AchievementPoolKeys.dares: {4, 12}},
+      purchases: {'bunny': 30}
+    );
+    final restored = CloudProgress.decode(old.encode('player'), 'player')!;
+    expect(restored.discoveries[AchievementPoolKeys.dares], {4, 12});
+    expect(restored.discoveries[drinking], usesIosTarget ? null : {0, 87});
+    expect(restored.discoveries[rules], usesIosTarget ? null : {0, 32});
+    expect(restored.lists[cloudRemoteClaimedKey], usesIosTarget ? isEmpty : {retired});
+    expect(restored.lists[cloudClaimedKey], usesIosTarget ? {kept} : {retired, rulebook, kept});
+    expect(restored.purchases, old.purchases);
+    expect(AchievementRewards(AchievementSyncUpdate(), {retired, rulebook, kept}).points, usesIosTarget ? 10 : 150);
+    final update = AchievementRules.forPromptPool(poolKey: drinking, discovered: 88, total: 88);
+    expect(update.unlock.contains(retired), !usesIosTarget);
+  });
+
   test('merging repeated saves is idempotent and preserves distinct progress and purchases', () {
     final a = CloudProgress(
       lists: {cloudClaimedKey: {AchievementKeys.never100}, playedModesKey: {'impostor'}},

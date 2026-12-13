@@ -7,7 +7,7 @@ import sys
 
 from scripts.achievements.game_center_images import image_records, existing_image, state
 from scripts.achievements.sync_game_center import (
-  Apple, BUNDLE_ID, BUDGET, MAX_POINTS, LOCALES, GOOGLE_POINTS, get_detail, newest_version, versions_for,
+  Apple, BUNDLE_ID, BUDGET, MAX_POINTS, LOCALES, GOOGLE_POINTS, RETIRED_ACHIEVEMENTS, get_detail, newest_version, versions_for,
   title_size, description_size, TITLE_LIMIT, DESCRIPTION_LIMIT
 )
 
@@ -65,9 +65,11 @@ def main():
         issue("app", "No build selected")
 
     records = api.list(f"/v1/gameCenterDetails/{detail}/gameCenterAchievementsV2", {"limit": 200})
-    keys = [a["attributes"]["vendorIdentifier"] for a in records]
-    if set(keys) != set(GOOGLE_POINTS) or len(keys) != len(set(keys)):
-      issue("catalog", f"Missing: {sorted(set(GOOGLE_POINTS) - set(keys))}; extra: {sorted(set(keys) - set(GOOGLE_POINTS))}")
+    keys = [a["attributes"]["vendorIdentifier"] for a in records
+            if a["attributes"]["vendorIdentifier"] not in RETIRED_ACHIEVEMENTS or not a["attributes"].get("archived")]
+    expected = set(GOOGLE_POINTS) - RETIRED_ACHIEVEMENTS
+    if set(keys) != expected or len(keys) != len(set(keys)):
+      issue("catalog", f"Missing: {sorted(expected - set(keys))}; extra: {sorted(set(keys) - expected)}")
     total = sum(a["attributes"].get("points", 0) for a in records if not a["attributes"].get("archived"))
     report["points"] = total
     if total > BUDGET:
@@ -77,6 +79,10 @@ def main():
     for record in records:
       attrs = record["attributes"]
       key = attrs["vendorIdentifier"]
+      if key in RETIRED_ACHIEVEMENTS:
+        if not attrs.get("archived"):
+          issue(key, "Archive or remove this achievement in App Store Connect")
+        continue
       version = newest_version(versions_for(api, record))
       entry = {"key": key, "attributes": attrs, "version": version, "localizations": []}
       report["achievements"].append(entry)

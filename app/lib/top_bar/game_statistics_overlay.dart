@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../common/drinking_prompts.dart';
 import '../achievements/achievement_catalog.dart';
 import '../achievements/achievement_service.dart';
 import '../achievements/game_statistics.dart';
@@ -136,12 +137,16 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
     ];
     final measured = times.fold<int>(0, (total, item) => total + (counts['time:${item.$1}'] ?? 0));
     final cells = <BoardCellType, String>{
-      BoardCellType.rule: l.cellRuleTitle, BoardCellType.challenge: l.cellChallengeTitle,
+      if (includesDrinkingPrompts) BoardCellType.rule: l.cellRuleTitle,
+      BoardCellType.challenge: l.cellChallengeTitle,
       BoardCellType.yoNunca: l.gameYoNunca, BoardCellType.geek: l.cellGeekQuestionTitle,
       BoardCellType.mostLikely: l.gameMostLikely, BoardCellType.oneTwoThree: l.game321Drink,
-      BoardCellType.truth: l.truthTitle, BoardCellType.finishDrink: l.drinkTitle,
-      BoardCellType.drinkAction: l.drinkActionTitle, BoardCellType.preference: l.preferenceTitle,
-      BoardCellType.communist: l.communistRoundTitle, BoardCellType.versus: l.versusText('versus')
+      BoardCellType.truth: l.truthTitle,
+      if (includesDrinkingPrompts) BoardCellType.finishDrink: l.drinkTitle,
+      if (includesDrinkingPrompts) BoardCellType.drinkAction: l.drinkActionTitle,
+      BoardCellType.preference: l.preferenceTitle,
+      if (includesDrinkingPrompts) BoardCellType.communist: l.communistRoundTitle,
+      BoardCellType.versus: l.versusText('versus')
     };
     return _section(labels[1], [
       _expandable(labels[2], [

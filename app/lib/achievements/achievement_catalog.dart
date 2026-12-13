@@ -1,3 +1,4 @@
+import '../common/drinking_prompts.dart';
 import '../data/prompt_pool_keys.dart';
 
 abstract final class AchievementKeys {
@@ -56,7 +57,7 @@ abstract final class AchievementPoolKeys {
   static const int impostorWordCount = PromptPoolKeys.impostorWordCount;
 
   static const List<String> all = <String>[
-    rules,
+    if (includesDrinkingPrompts) rules,
     frikiQuestions,
     challenges123,
     mostLikely,
@@ -64,7 +65,7 @@ abstract final class AchievementPoolKeys {
     truths,
     dares,
     teams,
-    drinkingPhrases,
+    if (includesDrinkingPrompts) drinkingPhrases,
     neverHaveIEver,
     impostorPairs
   ];
@@ -150,7 +151,7 @@ class AchievementRules {
 
     switch (poolKey) {
       case AchievementPoolKeys.rules:
-        unlockWhenComplete(AchievementKeys.womboComboRulebook);
+        if (includesDrinkingPrompts) unlockWhenComplete(AchievementKeys.womboComboRulebook);
         break;
       case AchievementPoolKeys.teams:
         unlockWhenComplete(AchievementKeys.teamChallengeChampion);
@@ -168,7 +169,7 @@ class AchievementRules {
         unlockWhenComplete(AchievementKeys.mostLikelyLegend);
         break;
       case AchievementPoolKeys.drinkingPhrases:
-        unlockWhenComplete(AchievementKeys.womboComboBottomsUp);
+        if (includesDrinkingPrompts) unlockWhenComplete(AchievementKeys.womboComboBottomsUp);
         break;
       case AchievementPoolKeys.dares:
         setIncremental(AchievementKeys.daredevil100);
@@ -267,13 +268,13 @@ class AchievementRewards {
 }
 
 const List<AchievementEntry> achievementEntries = [
-  AchievementEntry(AchievementKeys.womboComboRulebook),
+  if (includesDrinkingPrompts) AchievementEntry(AchievementKeys.womboComboRulebook),
   AchievementEntry(AchievementKeys.teamChallengeChampion),
   AchievementEntry(AchievementKeys.terribleDecisionsExpert),
   AchievementEntry(AchievementKeys.truthSeeker),
   AchievementEntry(AchievementKeys.womboComboGeek),
   AchievementEntry(AchievementKeys.mostLikelyLegend),
-  AchievementEntry(AchievementKeys.womboComboBottomsUp),
+  if (includesDrinkingPrompts) AchievementEntry(AchievementKeys.womboComboBottomsUp),
   AchievementEntry(AchievementKeys.womboComboChampion),
   AchievementEntry(AchievementKeys.roulettePlaceYourBets),
   AchievementEntry(AchievementKeys.rouletteMasterOfGambling),
