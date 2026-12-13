@@ -197,7 +197,9 @@ class PublicInfoScreen extends StatelessWidget {
       ]),
     _section(theme, 'Google Play Games',
       'If you use Play Games on Android, the service may synchronise achievement progress and unlocks with your Google account. Progress is '
-      'also stored locally. Google manages its account and service data under its privacy policy. You can manage your profile, delete Play '
+      'also stored locally. On Android with a verified Play Games account, the app may also send new gameplay counters, effective play time '
+      'and overall completion percentage to Google Play Games. These statistics exclude player names, group activity and the text of questions '
+      'and challenges. Google manages its account and service data under its privacy policy. You can manage your profile, delete Play '
       'Games data or stop using synchronisation. Clearing local data does not necessarily remove achievements already synchronised.', [
         _link('Manage Play Games data', 'https://support.google.com/googleplay/answer/9130646'),
         _link('Google Privacy Policy', 'https://policies.google.com/privacy')

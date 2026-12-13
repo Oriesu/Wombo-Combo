@@ -97,6 +97,19 @@ void main() {
     expect(normal.showDrinkingRules, isFalse);
   });
 
+  test('board statistics include only landings on boards available on the platform', () {
+    final locale = AppLocalizations(const Locale('en'));
+    final normal = WomboComboLogic(players: const ['Ana', 'Bea'], l10n: locale, withAlcohol: false);
+    final original = WomboComboLogic(players: const ['Ana', 'Bea'], l10n: locale);
+    addTearDown(normal.dispose);
+    addTearDown(original.dispose);
+
+    final playable = {...normal.boardConfig.map((cell) => cell.type), ...original.boardConfig.map((cell) => cell.type)}
+      ..removeAll({BoardCellType.start, BoardCellType.end});
+    expect(WomboComboLogic.statisticsCellTypes, playable);
+    expect(playable, hasLength(usesIosTarget ? 8 : 12));
+  });
+
   test('Versus board prompt binds both players and the localized minigame', () {
     const selection = PromptSelection(poolKey: 'womboComboVersusChallenges', index: 2,
       playerBindings: ['Ana', 'Bea'], versusChallenge: VersusChallenge.ticTacToe);
