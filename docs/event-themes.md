@@ -2,13 +2,13 @@
 
 ## Preferences
 
-The palette button in the top bar opens a dedicated appearance settings screen in all applications.
+Open the menu at the right of the top bar and select Appearance. The trophy at the far left opens Achievements, followed by Minigames and the unlocked Bottle Game or Fortune Wheel controls.
 
 | Preference | Behavior |
 | --- | --- |
 | Event interface | Enabled by default; selects the applicable calendar event |
 | Dark interface | Unified dark/high-contrast appearance, controlled manually or by system high-contrast changes |
-| Drinking rules | Disabled by default on iOS; enabled by default on other targets; controls the shared drinking-penalty labels in compatible standalone modes; the Fortune Wheel always uses the neutral Everyone wins outcome and each board variant retains its own rules |
+| Drinking rules | Available and enabled by default on Android, Android Legacy and Web. Controls the shared drinking-penalty labels in compatible standalone modes. Each board variant has its own rules. The Fortune Wheel uses the neutral “Everyone wins!” outcome. |
 | Light interface color | Opaque six-digit RGB color, including pure black and pure white; applies to the normal light palette |
 | Button 1 and Button 2 | Independent normal-light RGB action colors, initially `#00CCFF` and `#FF00CC`. Select a button to edit it with the RGB sliders. In normal dark mode both use opaque black fills and the readable generic dark RGB for text, icons and borders. Seasonal palettes retain their own styling. |
 

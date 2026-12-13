@@ -63,6 +63,10 @@ Screen readers may speak secret words or hands when they are revealed. Headphone
 | --- | --- | --- |
 | Memory | Numbered cards, spoken symbols and states, live announcements | Card traversal and pair announcements |
 | Tic-tac-toe | Numbered cells, empty/owner states and discrete play action | Sequential navigation and result announcements |
+| Four in a Row | Labeled columns with cell states and one drop action per column | Board orientation and announcements |
+| Three-piece Tic-tac-toe | Labeled squares, ownership and selection state, separate prompts for choosing a piece and its destination | Movement phase and selected-piece feedback |
+| Brisca | Labeled cards and explicit hand reveal between turns | Hand privacy, suit recognition and trick results |
+| Secret Sum | Labeled numeric choices and a handoff screen that hides the first player's selections | Selection feedback and disclosure after both players confirm |
 | Poker | Card labels, selected state and face-down status | Hand privacy and player handoff |
 | Blackjack | Card labels, hand announcements and reduced animation | Totals and result announcements |
 | Higher or Lower | Card labels, score announcements and reduced animation | Predictions and turn changes |

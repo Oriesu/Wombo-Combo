@@ -362,16 +362,6 @@ Replace placeholders with real values. Manual dispatch does not change the track
 
 An `altool` success means Apple accepted the upload, not that processing, beta review, export-compliance questions or tester distribution are complete. Check the build in [TestFlight](https://appstoreconnect.apple.com/) before distributing it or submitting it for App Review. Neither the workflow nor the release script submits an app for App Review or explicitly assigns tester groups; existing App Store Connect distribution settings can still apply.
 
-#### Verified remote release evidence (2026-12-01)
-
-| Run | Result |
-| --- | --- |
-| [46712549113](https://github.com/Oriesu/Wombo-Combo/actions/runs/46712549113) | Initial signing failure: certificate did not match the provisioning profile. |
-| [46716052250](https://github.com/Oriesu/Wombo-Combo/actions/runs/46716052250) | Signed 3.0.4+90 successfully using Xcode/SDK 27.1 after replacing the mismatched profile. |
-| [46723827976](https://github.com/Oriesu/Wombo-Combo/actions/runs/46723827976) | Signed 3.0.5+92 and uploaded successfully to App Store Connect from the separate upload job. |
-
-For the third run, the checked-out source was `4133c10686c2da36361f96042f1694ddc3ff339f`. The logs confirm Xcode/SDK 27.1, 522 declared locales, correct orientations, zero failed structural notice checks, a verified signed IPA and a successful digest comparison in the upload job. IPA SHA-256: `bdd0eda5808bbb00db72703431d9df5f1404e8b36d3b014f9870cfaa257f9a50`. Apple reported `UPLOAD SUCCEEDED with no errors`; the maintainer observed the build processing in TestFlight. Final processing and tester availability were not independently verified. At the time of this documentation update, the rolling GitHub Release still contains iOS 3.0.4+90; it was not replaced by this TestFlight-only run.
-
 ### Artifacts and Git
 
 Artifacts are copied to `releases/` in the repository root:

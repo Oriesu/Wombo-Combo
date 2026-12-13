@@ -23,30 +23,11 @@ This register identifies third-party and public-domain resources, their applicab
 
 ## Publication boundary
 
-Redistribution clearance applies to source trees, Git history, release artifacts and native derivatives. Keep purchase receipts and private correspondence outside the public repository. The maintainer confirms that the current tree contains no Flaticon-derived images. Historical builds and Git objects may still contain them and must be cleared or removed before redistribution. See the historical register below.
+Redistribution clearance applies to source trees, Git history, release artifacts and native derivatives. Keep purchase receipts and private correspondence outside the public repository. Check the applicable licenses and attribution for the specific source tree or binary being redistributed.
 
 ## Player avatar source register
 
 The maintainer supplied 17 additional WebP player avatars, including the pumpkin, Santa and the Easter bunny. They are packaged in the shared players directory.
-
-### Historical source register (replaced artwork)
-
-The ten former Flaticon-derived avatars below have source items and author identities confirmed by the maintainer. The table records the previous artwork only, not the current images. Earlier Git revisions, backups and previously built binaries may still contain these resources; the former artwork retains its third-party licensing conditions and is not material licensed under Wombo Combo's no-sale terms.
-
-| File (in `app/assets/players/`) | Original item | Author |
-| --- | --- | --- |
-| `aguardiente.webp` | [aguardiente_1938830](https://www.flaticon.com/free-icon/aguardiente_1938830) | [Magnific](https://www.flaticon.com/authors/magnific) |
-| `limoncello.webp` | [limoncello_2858487](https://www.flaticon.com/free-icon/limoncello_2858487) | [Magnific](https://www.flaticon.com/authors/magnific) |
-| `orujo.webp` | [orujo_2816860](https://www.flaticon.com/free-icon/orujo_2816860) | [Magnific](https://www.flaticon.com/authors/magnific) |
-| `rum.webp` | [rum_920524](https://www.flaticon.com/free-icon/rum_920524) | [Magnific](https://www.flaticon.com/authors/magnific) |
-| `wine-bottle.webp` | [wine-bottle_763031](https://www.flaticon.com/free-icon/wine-bottle_763031) | [Magnific](https://www.flaticon.com/authors/magnific) |
-| `vodka.webp` | [vodka_920522](https://www.flaticon.com/free-icon/vodka_920522) | [Magnific](https://www.flaticon.com/authors/magnific) |
-| `gin-tonic.webp` | [gin-tonic_920536](https://www.flaticon.com/free-icon/gin-tonic_920536) | [Magnific](https://www.flaticon.com/authors/magnific) |
-| `sangria.webp` | [sangria_920558](https://www.flaticon.com/free-icon/sangria_920558) | [Magnific](https://www.flaticon.com/authors/magnific) |
-| `champagne.webp` | [champagne_1425518](https://www.flaticon.com/free-icon/champagne_1425518) | [Nikita Golubev](https://www.flaticon.com/authors/nikita-golubev) |
-| `amaretto-sour.webp` | [amaretto-sour_15350101](https://www.flaticon.com/free-icon/amaretto-sour_15350101) | [Aranagraphics](https://www.flaticon.com/authors/aranagraphics) |
-
-The [free-license certificate](https://www.flaticon.com/license/license.pdf) and [terms](https://www.flaticon.com/legal/) require author and platform attribution for free downloads; the certificate specifies a combined credit. The historical source register retains the identified authors and links to their profiles. This does not establish that the presentation satisfies the free license. Verify the original download licenses (including any Premium exemption) and required attribution for any historical builds or other affected artwork before redistribution. The license also restricts offering downloadable resources or derivatives; the replacement of the current files does not clear earlier revisions or release binaries. No remaining current Flaticon-derived resources have been reported by the maintainer.
 
 ## Fonts and dependency notices
 
