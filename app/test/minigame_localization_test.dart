@@ -1,0 +1,29 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
+
+void main() {
+  test('every ARB locale displays the translated gallery and four game labels', () {
+    final catalogs = <String, Map<String, dynamic>>{};
+    for (final file in Directory('../../app/lib/l10n').listSync().whereType<File>()) {
+      final match = RegExp(r'^app_(.+)\.arb$').firstMatch(file.uri.pathSegments.last);
+      if (match != null) catalogs[match[1]!] = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
+    }
+    expect(catalogs, hasLength(125));
+    const keys = [
+      'connectFour', 'connectFourInfo', 'slidingTicTacToe', 'slidingTicTacToeInfo', 'selectPiece', 'selectDestination',
+      'brisca', 'briscaInfo', 'briscaTrump', 'briscaShowHand', 'briscaNextTrick', 'secretSum', 'secretSumInfo', 'secretNumber', 'totalGuess', 'confirmChoice'
+    ];
+    for (final tag in catalogs.keys) {
+      final locale = AppLocalizations.supportedLocales.firstWhere((locale) => locale.toLanguageTag().replaceAll('-', '_') == tag);
+      final text = AppLocalizations(locale);
+      final expected = {...?catalogs[locale.languageCode], ...catalogs[tag]!};
+      expect(text.minigamesTitle, expected['minigamesTitle'], reason: tag);
+      for (final key in keys) {
+        expect(text.versusText(key), expected['versusText${key[0].toUpperCase()}${key.substring(1)}'], reason: '$tag/$key');
+      }
+    }
+  });
+}

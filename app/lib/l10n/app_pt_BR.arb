@@ -103,7 +103,7 @@
   "versusTextSelectPiece": "Escolha uma peça",
   "versusTextSelectDestination": "Escolha uma casa vazia",
   "versusTextBrisca": "Brisca",
-  "versusTextBriscaInfo": "Três cartas para cada jogador, três vazas. Ganha o trunfo mais alto ou a carta mais alta do naipe de saída. Quem ganha abre a próxima vaza. O curinga vence todas as cartas. Se saírem dois, ganha o primeiro.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ganha quem fizer mais vazas.",
+  "versusTextBriscaInfo": "Três cartas para cada jogador, três vazas. Ganha o trunfo mais alto ou a carta mais alta do naipe de saída. Quem ganha abre a próxima vaza.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ganha quem fizer mais vazas.",
   "versusTextBriscaTrump": "Trunfo",
   "versusTextBriscaShowHand": "Ver minhas cartas",
   "versusTextBriscaNextTrick": "Próxima vaza",

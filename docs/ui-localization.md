@@ -12,6 +12,8 @@ Appearance and Christmas team names belong in the shared ARB for each language o
 
 Cherokee uses the `chr` catalog for both language-only and US device settings. Kalenjin uses `kln_KE` for both language-only and Kenyan settings. The two catalogs provide every interface message, including achievement descriptions, minigame rules and reward shop items. Their wording still needs native-speaker review.
 
+The minigame gallery heading and its top-bar tooltip share the same ARB label. Regional variants inherit the heading from their parent language when the wording matches.
+
 Game prompts and Impostor vocabulary use separate JSON catalogs; see [Game localization](game-localization.md).
 
 ## Editing interface translations
