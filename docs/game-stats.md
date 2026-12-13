@@ -2,13 +2,13 @@
 
 ## Runtime
 
-GameStatistics remains the source of local activity counters. New persisted increments are forwarded through GameStatsReporter only when the existing achievements session has a verified Play Games player. The native bridge checks the same player again, without initiating sign-in. Total effective play time comes from AchievementService; percentage uses the same calculation as the local statistics screen. Bottle uses are recorded separately: one meaningful released drag or spin, not taps or cancelled gestures.
+GameStatistics is the source of local activity counters. New persisted increments are forwarded through GameStatsReporter only when the existing achievements session has a verified Play Games player. The native bridge checks the same player again, without initiating sign-in. Total effective play time comes from AchievementService; percentage uses the same calculation as the local statistics screen. Bottle uses are recorded separately: one meaningful released drag or spin, not taps or cancelled gestures.
 
-There is no historical counter replay. A new accepted event is buffered and uploaded by the Google SDK. Do not retry an uncertain channel failure: the SDK may already have accepted that event. If authentication is absent, the SDK rejects an event, or the bridge fails before acceptance, activity is still stored locally; remote totals may be lower. No group statistics, player names or prompt contents are sent.
+The Google SDK buffers and uploads accepted events for new activity. Do not retry an uncertain channel failure: the SDK may already have accepted that event. If authentication is absent, the SDK rejects an event, or the bridge fails before acceptance, activity is still stored locally; remote totals may be lower. No group statistics, player names or prompt contents are sent.
 
-Modern Android uses the existing 22.1.0 SDK. Android Legacy retains its existing SDK and local stats to avoid changing its minimum Android version; iOS and web remain local. The shop's visibility rules remain unchanged.
+Modern Android integrates Game Stats through Play Games Services 22.1.0. Android Legacy, iOS and Web keep statistics local. The statistics screen is available after unlocking it in the reward shop.
 
-On iOS the local board panel includes only the eight landing types on the Normal board. Stored counters for rule, finish drink, drink action and communist cells are removed when local statistics are loaded or updated on iOS. Android, Android Legacy and Web include the twelve landing types available across their two boards.
+On iOS the local board panel includes only the eight landing types on the Normal board. Android, Android Legacy and Web include the twelve landing types available across their two boards.
 
 ## Console configuration
 

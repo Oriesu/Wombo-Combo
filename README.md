@@ -17,11 +17,11 @@ The current Android, iOS and Web projects use the modern Flutter toolchain; the 
 
 ## Game modes
 
-Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. A separate gallery opens interactive Versus minigames directly. See [Game modes and rules](docs/game-modes.md).
+Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. Versus offers 33 challenges, including 17 interactive games available directly from the Minigames gallery. iOS opens the Normal board and offers Roulette for fun or with in-game points. Android, Android Legacy and Web also offer the With alcohol board and Shots roulette. See [Game modes and rules](docs/game-modes.md).
 
 ## Progression and native services
 
-All four applications share 38 localized achievements, gameplay-earned points, unlockable avatars and mechanics, and seasonal discoveries. Android and Android Legacy integrate Google Play Games achievements and Saved Games; compatible signed iOS builds integrate Apple Game Center achievements and iCloud Documents through GameKit. Native achievement lists and official achievement artwork are available through the corresponding service when configured. Local progress remains available offline; Web is local-only. Cloud saves are account-specific and do not transfer between Google and Apple. Store approval, service configuration and physical-device verification remain separate from source implementation.
+The apps use gameplay-earned points to unlock avatars and features, with seasonal discoveries and localized achievements. The catalog contains 36 achievements on iOS and 38 on the other platforms. Android and Android Legacy integrate Google Play Games achievements and Saved Games; compatible signed iOS builds integrate Apple Game Center achievements and iCloud Documents through GameKit. Native achievement lists and official achievement artwork are available through the corresponding service when configured. Local progress remains available offline; Web is local-only. Cloud saves are account-specific and do not transfer between Google and Apple. Store approval, service configuration and physical-device verification remain separate from source implementation.
 
 ## Documentation
 
