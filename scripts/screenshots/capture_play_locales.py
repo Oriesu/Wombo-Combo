@@ -36,12 +36,6 @@ km-KH kk-KZ ky-KG lo-LA lv-LV lt-LT mk-MK ms-MY ml-IN mr-IN mn-MN nl-NL ne-NP nb
 fa-IR fa-AE fa-FA pl-PL pt-BR pt-PT pa-PK rm-CH ro-RO ru-RU sr-RS sw-TZ sv-SE th-TH ta-IN te-IN tr-TR uk-UA ur-PK vi-VN zu-ZA
 '''.split()
 PLAY_LOCALES = list(dict.fromkeys([*PLAY_LOCALES, *STORE_LOCALE_TAGS.values()]))
-GALLERY_TITLES = {
-  'es': 'Minijuegos', 'en': 'Minigames', 'ca': 'Minijocs', 'gl': 'Minixogos', 'fr': 'Mini-jeux', 'de': 'Minispiele',
-  'it': 'Minigiochi', 'pt': 'Minijogos', 'nl': 'Minigames', 'ru': 'Мини-игры', 'ar': 'ألعاب مصغرة', 'zh': '小游戏',
-  'ja': 'ミニゲーム', 'ko': '미니게임'
-}
-
 def normalize(text):
   return ' '.join(''.join(c for c in unicodedata.normalize('NFKC', text) if unicodedata.category(c) != 'Cf').split())
 
@@ -529,8 +523,19 @@ class Capture:
       shutil.copy2(candidates[impostor_index], self.directory / '02_impostor.png')
     self.back()
   def roulette(self):
+    review_player = 'TestAndReview'
+    field = next(node for node in self.home() if node.get('class') == 'android.widget.EditText')
+    self.emu.tap(field)
+    self.emu.shell('input', 'text', review_player)
+    self.emu.hide_keyboard()
+    self.emu.press(self.labels['add'])
+    self.check_players((review_player,))
+    self.clear_players()
+
     self.game('gameDrinkRoulette')
-    self.emu.press(f"{self.labels['placeYourBets']}: 0", prefix=True)
+    self.emu.press(self.labels['versusTextDiamond'])
+    self.emu.control(f"{self.labels['rewardShop_balance']}:", prefix=True)
+    self.emu.press(f"{self.labels['placeYourBets']}: 17,", prefix=True)
     spin = self.emu.control(self.labels['spinRoulette'])
     x, y = self.emu.point(spin)
     self.emu.screen(self.directory / '08_ruleta.png', f'input tap {x} {y}; sleep {self.spin_delay:.3f}; ')
@@ -539,7 +544,7 @@ class Capture:
     self.back()
   def pong(self):
     nodes = self.home()
-    gallery = GALLERY_TITLES.get(self.labels.language, self.labels['versusTextVersus'])
+    gallery = self.labels['minigamesTitle']
     toolbar = sorted((n for n in nodes if self.emu.point(n)), key=lambda n: self.emu.point(n)[1])
     icon = self.emu.find(toolbar, gallery, enabled=True)
     if icon is None:
