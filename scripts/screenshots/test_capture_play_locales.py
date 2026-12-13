@@ -63,6 +63,15 @@ class CaptureTests(unittest.TestCase):
         self.assertEqual(old, current)
         self.assertEqual(current.decode().splitlines(), capture_play.PLAY_LOCALES)
 
+    def test_locale_list_accepts_catalog_tags_and_existing_options(self):
+        for arguments in (
+            ['es_ES', 'en_US,fr-fr', 'es-ES', 'zh_hant_tw'],
+            ['--locale', 'es_ES', 'en_US,fr-fr', '--locale', 'es-ES', 'zh_hant_tw'],
+        ):
+            with self.subTest(arguments=arguments):
+                result = subprocess.check_output([sys.executable, str(SCRIPT), '--list-locales', *arguments], text=True)
+                self.assertEqual(result.splitlines(), ['es-ES', 'en-US', 'fr-FR', 'zh-Hant-TW'])
+
     def capture(self, frames):
         emulator = FakeEmulator(frames)
         labels = {

@@ -19,7 +19,7 @@ from scripts.localization.arb_catalogs import load_non_ios_arb
 from scripts.localization.play_locale_routes import STORE_LOCALE_TAGS, load_ui_routes, locale_candidates, routed_locale
 PACKAGE = 'com.javiersanchez.wombo_combo'
 RECEIVER = f'{PACKAGE}/.DebugLocaleReceiver'
-DEFAULT_APP = Path.home() / 'Development/wombo_combo/platforms/android'
+DEFAULT_APP = Path(__file__).resolve().parents[2] / 'platforms/android'
 ADB_HOME = Path(os.environ.get('ANDROID_HOME', Path.home() / 'Android/Sdk')) / 'platform-tools/adb'
 PNG = b'\x89PNG\r\n\x1a\n'
 CAPTURE_SIZE = (1179, 2556)  # ancho, alto
@@ -663,26 +663,42 @@ def find_sources(output, routes, candidates):
 
 def main():
   parser = argparse.ArgumentParser(
-    description='Captura diez pantallas PNG de 1179 × 2556 por ficha, según las rutas reales de la app.',
+    description='Captura diez pantallas por idioma. Ejemplo: %(prog)s es_ES en_US fr_FR.',
     epilog='El script ajusta Reglas de beber automáticamente y captura ambas variantes de Yo Nunca y Wombo Combo. '
            'Usa una carpeta --out nueva o aparta las capturas antiguas si pertenecen a otra versión.')
+  parser.add_argument('locales', nargs='*', metavar='LOCALE', help='Idiomas separados por espacios o comas. Sin lista, captura todos.')
   parser.add_argument('--app', type=Path, default=DEFAULT_APP, help='Directorio del proyecto Flutter Android')
   parser.add_argument('--adb', default=shutil.which('adb') or str(ADB_HOME))
   parser.add_argument('--device', default='emulator-5554')
   parser.add_argument('--out', type=Path, default=Path('capturas_play_predeterminada'))
   parser.add_argument('--completed-zip', type=Path, help='Opcional: restaura las capturas completas del ZIP sin sobreescribir las existentes')
-  parser.add_argument('--locale', action='append', help='Limita la ejecución a esta ficha. Puede repetirse.')
+  parser.add_argument('--locale', action='extend', nargs='+', help='Alternativa a la lista directa de idiomas. Puede repetirse.')
   parser.add_argument('--list-locales', action='store_true')
   parser.add_argument('--solo-plan', action='store_true', help='Muestra las rutas y las acciones sin acceder al emulador ni modificar archivos')
   parser.add_argument('--locale-wait', type=float, default=2.0, help='Espera tras cambiar de idioma (por defecto: 2 s)')
   parser.add_argument('--roulette-delay', type=float, help='Segundos entre el toque en Girar y la captura')
   args = parser.parse_args()
-  locales = list(dict.fromkeys(args.locale or PLAY_LOCALES))
+  requested = [*args.locales, *(args.locale or [])]
+  locales = []
+  for group in requested or PLAY_LOCALES:
+    for value in re.split(r'[,\s]+', group.strip()):
+      tag = value.replace('_', '-')
+      if not re.fullmatch(r'[A-Za-z]{2,3}(?:-[A-Za-z0-9]{2,8}){0,2}', tag):
+        parser.error(f'Idioma no válido: {value!r}. Prueba es_ES, es-MX o zh-Hant-TW.')
+      language, *parts = tag.split('-')
+      canonical = [language.lower()]
+      for part in parts:
+        if len(part) == 4 and part.isalpha():
+          canonical.append(part.title())
+        elif len(part) == 2:
+          canonical.append(part.upper())
+        else:
+          canonical.append(part)
+      locales.append('-'.join(canonical))
+  locales = list(dict.fromkeys(locales))
   if args.list_locales:
     print('\n'.join(locales))
     return 0
-  if any(not re.fullmatch(r'[a-z]{2,3}(?:-[A-Za-z0-9]{2,8}){0,2}', tag) for tag in locales):
-    parser.error('Usa locales BCP 47 como es-MX o zh-Hant-TW')
   if not args.device.startswith('emulator-'):
     parser.error('El dispositivo debe ser un emulador')
   if not (args.app.parent.parent / 'app/lib/l10n/app_en.arb').is_file():
