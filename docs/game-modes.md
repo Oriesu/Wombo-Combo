@@ -63,6 +63,8 @@ The challenge enum contains 29 challenges, 13 interactive and 16 external. Keep 
 
 Wanted draws the target and decoys for both players from the five starting avatars and any avatars already acquired when the round starts.
 
+In Perfect Timer, players take turns stopping a hidden stopwatch in secret as close to five seconds as possible. They pass the phone between turns, and the player closest to the target wins. In High five, both players hold out their hands. Each has three attempts to touch the other player’s hand before it is pulled away. They switch roles after each attempt.
+
 The direct minigames gallery (games/games_screen.dart) opens interactive games using generic localized player names without drawing from the random Versus pool. Verify navigation and progress separately. External challenges depend on participants; respect consent and physical limitations.
 
 ## Events, progression and testing

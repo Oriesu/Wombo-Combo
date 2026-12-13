@@ -480,7 +480,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Nie heeltemal nie!",
     "versusTextHighFive": "Refleks tweestryd",
     "versusTextHighFiveInfo":
-      "Hou jou hande uit. Probeer om die ander speler se hand te tik voordat hulle dit wegtrek. Verander rolle na elke poging.",
+      "Steek julle hande uit. Elkeen kry drie pogings om die ander speler se hand aan te raak voordat dié dit wegtrek. Ruil rolle ná elke poging.",
     "versusTextJokeDuel": "Slegte grap tweegeveg",
     "versusTextJokeDuelInfo":
       "Maak beurte om simpel grappies te vertel sonder om te lag. Die eerste speler wat lag, verloor. As nie een van hulle lag nie, kies die groep d"
@@ -506,7 +506,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Elke speler deel hul vreemdste paranormale of geheimsinnige storie. Die groep stem vir die indrukwekkendste storie.",
     "versusTextPerfectTimer": "Perfekte stophorlosie",
     "versusTextPerfectTimerInfo":
-      "Elke speler probeer in die geheim 'n timer op presies 5 000 sekondes stop. Gee die foon tussen draaie deur. Die naaste wen.",
+      "Elke speler moet in die geheim ’n versteekte stophorlosie so na as moontlik aan 5,000 sekondes stop. Gee die foon ná elke beurt aan. Die spel"
+      "er naaste aan die teiken wen.",
     "versusTextPoker": "5-kaart trek poker",
     "versusTextPokerDraw": "Bevestig hand",
     "versusTextPokerIntro": "Elke speler kry vyf kaarte en kan tot drie vervang. Die beste hand wen. Gee die foon tussen draaie deur.",
@@ -928,7 +929,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Fa me kaad no kyerɛ",
     "versusTextHigherWrong": "Ɛnyɛ saa koraa!",
     "versusTextHighFive": "Reflex duel a wɔde di dwuma",
-    "versusTextHighFiveInfo": "Teɛ wo nsa. Bɔ mmɔden sɛ wobɛbɔ ɔfoforo no nsa ansa na wɔatwe akɔ. Sesa dwumadi ahorow wɔ mmɔden biara akyi.",
+    "versusTextHighFiveInfo":
+      "Monteɛ mo nsa. Obiara wɔ mmɔdenbɔ abiɛsa a ɔde bɛka ne yɔnko nsa ansa na watwe ne nsa. Monsesa mo dwuma bere biara a moabɔ mmɔden awie.",
     "versusTextJokeDuel": "Aseresɛm bɔne duel",
     "versusTextJokeDuelInfo":
       "Mondannan mo ho ka aseresɛm a ɛyɛ nkwaseasɛm a monserew. Obi a odi kan a ɔserew no di nkogu. Sɛ wɔn mu biara nserew a, kuw no paw nea ɛyɛ ser"
@@ -953,8 +955,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Obiara a ɔbɔ bɔɔl no ka wɔn paranormal anaa ahintasɛm asɛm a ɛyɛ nwonwa sen biara. Kuw no tow aba ma asɛm a ɛyɛ nwonwa sen biara no.",
     "versusTextPerfectTimer": "Stopwatch a ɛyɛ pɛ",
     "versusTextPerfectTimerInfo":
-      "Obiara a ɔbɔ mmɔden wɔ kokoam sɛ obegyae bere kyerɛwtohɔ bi wɔ sikɔne 5.000 pɛpɛɛpɛ mu. Fa telefon no fa dannan ntam. Nea ɔbɛn no paa na odi "
-      "nkonim.",
+      "Agodifo biara bɔ mmɔden wɔ kokoam sɛ obegyina berekan afiri a wɔde asie no wɔ sikɔne 5.000 ho pɛɛ. Momfa telefon no mma mo ho mo ho wɔ mo ber"
+      "e so. Nea ɔbɛn bere no paa no na odi nkonim.",
     "versusTextPoker": "5-Kaad a Wɔde Twe Poker",
     "versusTextPokerDraw": "Si nsa si so dua",
     "versusTextPokerIntro":
@@ -1369,7 +1371,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "ካርዴን አሳይ",
     "versusTextHigherWrong": "በትክክል አይደለም!",
     "versusTextHighFive": "የፈጣን ምላሽ ውድድር",
-    "versusTextHighFiveInfo": "እጆችዎን ያዙ. ከመጎተትዎ በፊት የሌላውን ተጫዋች እጅ ለመንካት ይሞክሩ። ከእያንዳንዱ ሙከራ በኋላ ሚናዎችን ይቀይሩ።",
+    "versusTextHighFiveInfo": "እጆቻችሁን ዘርጉ። እያንዳንዳችሁ ተጋጣሚያችሁ እጁን ከመሳቡ በፊት ለመንካት ሦስት ሙከራዎች አሏችሁ። ከእያንዳንዱ ሙከራ በኋላ ሚናችሁን ተቀያየሩ።",
     "versusTextJokeDuel": "መጥፎ የቀልድ ድብድብ",
     "versusTextJokeDuelInfo": "ተራ በተራ ሳትሳቁ የሞኝ ቀልዶችን ተናገር። የመጀመሪያው የሚስቅ ተጫዋች ይሸነፋል። ሁለቱም ካልሳቁ ቡድኑ በጣም አስቂኝውን ይመርጣል።",
     "versusTextLightFalseStart": "የውሸት ጅምር",
@@ -1389,7 +1391,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Paranormal ታሪኮች",
     "versusTextParanormalStoryDuelInfo": "እያንዳንዱ ተጫዋች በጣም የሚገርመውን ፓራኖርማል ወይም ሚስጥራዊ ታሪኩን ያካፍላል። ቡድኑ በጣም አስደናቂ የሆነውን ታሪክ ይመርጣል።",
     "versusTextPerfectTimer": "ፍጹም የሩጫ ሰዓት",
-    "versusTextPerfectTimerInfo": "እያንዳንዱ ተጫዋች ሰዓት ቆጣሪን በትክክል በ5,000 ሰከንድ ለማቆም በድብቅ ይሞክራል። ስልኩን በመጠምዘዣ መካከል ያስተላልፉ። የቅርብ ያሸንፋል።",
+    "versusTextPerfectTimerInfo":
+      "እያንዳንዱ ተጫዋች የተደበቀውን ሰዓት ቆጣሪ በሚስጥር ለ5.000 ሰከንድ በተቻለ መጠን አቅርቦ ማቆም አለበት። ከእያንዳንዱ ተራ በኋላ ስልኩን አስተላልፉ። ከግቡ በጣም የቀረበው ያሸንፋል።",
     "versusTextPoker": "5-የካርድ ስዕል ቁማር",
     "versusTextPokerDraw": "እጅን ያረጋግጡ",
     "versusTextPokerIntro": "እያንዳንዱ ተጫዋች አምስት ካርዶችን ያገኛል እና እስከ ሶስት ሊተካ ይችላል. ምርጥ እጅ ያሸንፋል። ስልኩን በመጠምዘዣ መካከል ያስተላልፉ።",
@@ -1825,7 +1828,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "أظهر بطاقتي",
     "versusTextHigherWrong": "ليس تماما!",
     "versusTextHighFive": "مبارزة منعكسة",
-    "versusTextHighFiveInfo": "امد يديك. حاول النقر على يد اللاعب الآخر قبل أن يسحبها بعيدًا. تبديل الأدوار بعد كل محاولة.",
+    "versusTextHighFiveInfo": "مدّوا أيديكم. لكل لاعب ثلاث محاولات للمس يد خصمه قبل أن يسحبها. تبادلوا الأدوار بعد كل محاولة.",
     "versusTextJokeDuel": "مبارزة نكتة سيئة",
     "versusTextJokeDuelInfo": "يتناوبون في إلقاء النكات السخيفة دون الضحك. أول لاعب يضحك يخسر. إذا لم يضحك أي منهما، تختار المجموعة الأكثر تسلية.",
     "versusTextLightFalseStart": "بداية خاطئة",
@@ -1845,7 +1848,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "قصص خوارق",
     "versusTextParanormalStoryDuelInfo": "يشارك كل لاعب أغرب قصته الخارقة أو الغامضة. تصوت المجموعة للقصة الأكثر إثارة للإعجاب.",
     "versusTextPerfectTimer": "ساعة توقيت مثالية",
-    "versusTextPerfectTimerInfo": "يحاول كل لاعب سرًا إيقاف المؤقت عند 5.000 ثانية بالضبط. مرر الهاتف بين المنعطفات. الأقرب يفوز.",
+    "versusTextPerfectTimerInfo":
+      "على كل لاعب أن يوقف سرًا ساعة إيقاف مخفية عند وقت أقرب ما يكون إلى 5٫000 ثوانٍ. مرّروا الهاتف بعد كل دور. يفوز من يقترب أكثر من الوقت المطلوب"
+      ".",
     "versusTextPoker": "5-بطاقة سحب البوكر",
     "versusTextPokerDraw": "تأكيد اليد",
     "versusTextPokerIntro": "يحصل كل لاعب على خمس بطاقات ويمكنه استبدال ما يصل إلى ثلاثة. أفضل يد تفوز. مرر الهاتف بين المنعطفات.",
@@ -2276,7 +2281,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "একেবাৰে নহয়!",
     "versusTextHighFive": "ৰিফ্লেক্স ডুৱেল",
     "versusTextHighFiveInfo":
-      "হাত দুখন আগবঢ়াই দিয়ক। তেওঁলোকে আঁতৰাই নিয়াৰ আগতে আনজন খেলুৱৈৰ হাতখন টেপ কৰিবলৈ চেষ্টা কৰক। প্ৰতিটো প্ৰচেষ্টাৰ পিছত ভূমিকা সলনি কৰক।",
+      "হাত দুখন আগবঢ়াই দিয়ক। প্ৰতিজনে বিপক্ষৰ খেলুৱৈয়ে হাতখন আঁতৰোৱাৰ আগতে সেইখন চুবলৈ তিনিটাকৈ সুযোগ পাব। প্ৰতিটো চেষ্টাৰ পিছত ভূমিকা সলনি কৰক।",
     "versusTextJokeDuel": "বেয়া কৌতুক ডুৱেল",
     "versusTextJokeDuelInfo":
       "পাল পাতি হাঁহি নোযোৱাকৈ বোকা কৌতুক কওক। প্ৰথম হাঁহি থকা খেলুৱৈজন হেৰুৱাই পেলায়। যদি দুয়োটাৰে কোনোৱেই হাঁহি নাথাকে, তেন্তে গোটটোৱে আটাইতকৈ ধ"
@@ -2302,7 +2307,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "প্ৰতিজন খেলুৱৈয়ে নিজৰ আটাইতকৈ অদ্ভুত পেৰানাৰ্মেল বা ৰহস্যময় কাহিনী শ্বেয়াৰ কৰে। গোটটোৱে আটাইতকৈ আকৰ্ষণীয় কাহিনীটোক ভোট দিয়ে।",
     "versusTextPerfectTimer": "নিখুঁত ষ্টপৱাচ",
     "versusTextPerfectTimerInfo":
-      "প্ৰতিজন খেলুৱৈয়ে গোপনে এটা টাইমাৰক হুবহু 5.000 ছেকেণ্ডত ৰখাবলৈ চেষ্টা কৰে। পালৰ মাজত ফোনটো পাছ কৰক। আটাইতকৈ ওচৰৰ জয়ী হয়।",
+      "প্ৰতিজন খেলুৱৈয়ে গোপনে লুকুৱাই ৰখা ষ্টপৱাচটো 5.000 ছেকেণ্ডৰ যিমান পাৰি ওচৰত ৰখাব লাগিব। প্ৰতিটো পালৰ পিছত ফোনটো আগবঢ়াই দিয়ক। সময়ৰ আটাইতকৈ"
+      " ওচৰ পোৱাজন জিকিব।",
     "versusTextPoker": "5-কাৰ্ড ড্ৰ' পকাৰ",
     "versusTextPokerDraw": "হাত নিশ্চিত কৰক",
     "versusTextPokerIntro": "প্ৰতিজন খেলুৱৈয়ে পাঁচখন কাৰ্ড পায় আৰু তিনিখনলৈকে সলনি কৰিব পাৰে। শ্ৰেষ্ঠ হাতখনে জয়ী হয়। পালৰ মাজত ফোনটো পাছ কৰক।",
@@ -2723,7 +2729,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Kartımı göstər",
     "versusTextHigherWrong": "Tam yox!",
     "versusTextHighFive": "Refleks dueli",
-    "versusTextHighFiveInfo": "Əllərinizi uzadın. Digər oyunçunun əlini çəkməzdən əvvəl ona toxunmağa çalışın. Hər cəhddən sonra rolları dəyişin.",
+    "versusTextHighFiveInfo":
+      "Əllərinizi uzadın. Hər oyunçunun rəqibi əlini çəkməzdən əvvəl ona toxunmaq üçün üç cəhdi var. Hər cəhddən sonra rolları dəyişin.",
     "versusTextJokeDuel": "Pis zarafat dueli",
     "versusTextJokeDuelInfo": "Gülmədən növbə ilə axmaq zarafatlar söyləyin. İlk gülən oyunçu itirir. Heç biri gülmürsə, qrup ən gülməlisini seçir.",
     "versusTextLightFalseStart": "Yanlış başlanğıc",
@@ -2746,7 +2753,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "Hər bir oyunçu ən qəribə paranormal və ya sirli hekayəsini paylaşır. Qrup ən təsirli hekayəyə səs verir.",
     "versusTextPerfectTimer": "Mükəmməl saniyəölçən",
     "versusTextPerfectTimerInfo":
-      "Hər bir oyunçu gizli olaraq taymeri tam 5.000 saniyədə dayandırmağa çalışır. Döngələr arasında telefonu keçin. Ən yaxın olan qalib gəlir.",
+      "Hər oyunçu gizli saniyəölçəni vaxtı göstərmədən 5,000 saniyəyə mümkün qədər yaxın dayandırmalıdır. Hər növbədən sonra telefonu ötürün. Hədəfə"
+      " ən yaxın olan qalib gəlir.",
     "versusTextPoker": "5-Kart Draw Poker",
     "versusTextPokerDraw": "Əlini təsdiqləyin",
     "versusTextPokerIntro":
@@ -3167,7 +3175,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Бөтөнләй түгел!",
     "versusTextHighFive": "Рефлекслы дуэль",
     "versusTextHighFiveInfo":
-      "Ҡулдарығыҙҙы һуҙығыҙ. Тырышып ҡарағыҙ, икенсе уйынсы ҡулына ҡағып’улар уны тартып алыу алдынан. Һәр тырышлыҡтан һуң ролдәрҙе алмаштырыу.",
+      "Ҡулдарығыҙҙы һуҙығыҙ. Һәр кемдең, дәғүәсе ҡулын тартып алғансы, уға ҡағылыу өсөн өс мөмкинлеге бар. Һәр ынтылыштан һуң ролдәрҙе алмаштырығыҙ.",
     "versusTextJokeDuel": "Насар шаяртыу дуэль",
     "versusTextJokeDuelInfo":
       "Сиратлап көлмәй генә ахмаҡ шаяртыуҙар һөйләгеҙ. Беренсе булып көлгән уйынсы отола. Әгәр ҙә икеһе лә көлмәһә, төркөм иң шаянын һайлай.",
@@ -3192,7 +3200,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Һәр уйынсы үҙенең иң сәйер паранормаль йәки серле тарихы менән уртаҡлаша. Төркөм иң тәьҫирле хикәйә өсөн тауыш бирә.",
     "versusTextPerfectTimer": "Идеаль секундомер",
     "versusTextPerfectTimerInfo":
-      "Һәр уйынсы йәшерен рәүештә таймерҙы теүәл 5.000 секундта туҡтатырға тырыша. Телефонды сират араһында үткәрегеҙ. Иң яҡыны еңә.",
+      "Һәр уйынсы йәшерен секундомерҙы 5,000 секундҡа мөмкин тиклем яҡын туҡтатырға тейеш. Һәр сираттан һуң телефонды икенсе уйынсыға бирегеҙ. Маҡса"
+      "тҡа иң яҡын булғаны еңә.",
     "versusTextPoker": "5-карталы низағ покер",
     "versusTextPokerDraw": "Ҡулды раҫлау",
     "versusTextPokerIntro": "Һәр уйынсыға биш карта бирелә һәм өскә тиклем алмаштыра ала. Иң яҡшы ҡул еңә. Телефонды сират араһында үткәрегеҙ.",
@@ -3629,7 +3638,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Не зусім!",
     "versusTextHighFive": "Рэфлекторная дуэль",
     "versusTextHighFiveInfo":
-      "Працягніце рукі. Паспрабуйце дакрануцца да рукі іншага гульца, перш чым ён адцягне яе. Мяняйцеся ролямі пасля кожнай спробы.",
+      "Выцягніце рукі. У кожнага ёсць тры спробы дакрануцца да рукі суперніка, пакуль той яе не адняў. Мяняйцеся ролямі пасля кожнай спробы.",
     "versusTextJokeDuel": "Дрэнны жарт паядынак",
     "versusTextJokeDuelInfo":
       "Па чарзе расказвайце дурныя анекдоты, не смеючыся. Гулец, які першым засмяецца, прайграе. Калі ніхто не смяецца, група выбірае самага смешнаг"
@@ -3655,7 +3664,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Кожны гулец дзеліцца сваёй дзіўнай паранармальнай або таямнічай гісторыяй. Група галасуе за самую ўражлівую гісторыю.",
     "versusTextPerfectTimer": "Ідэальны секундамер",
     "versusTextPerfectTimerInfo":
-      "Кожны гулец таемна спрабуе спыніць таймер роўна на 5000 секунд. Перадайце тэлефон паміж чаргамі. Перамагае бліжэйшы.",
+      "Кожны гулец мусіць употай спыніць схаваны секундамер як мага бліжэй да 5,000 секунды. Перадавайце тэлефон пасля кожнага ходу. Перамагае той, "
+      "хто наблізіцца найбольш.",
     "versusTextPoker": "5-карткавы дро-покер",
     "versusTextPokerDraw": "Пацвердзіце руку",
     "versusTextPokerIntro": "Кожны гулец атрымлівае пяць карт і можа замяніць да трох. Перамагае лепшая рука. Перадайце тэлефон паміж чаргамі.",
@@ -4089,7 +4099,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Не съвсем!",
     "versusTextHighFive": "Рефлексен дуел",
     "versusTextHighFiveInfo":
-      "Протегнете ръцете си. Опитайте се да докоснете ръката на другия играч, преди той да я отдръпне. Сменяйте ролите след всеки опит.",
+      "Протегнете ръце. Всеки има три опита да докосне ръката на противника, преди той да я отдръпне. Сменяйте ролите след всеки опит.",
     "versusTextJokeDuel": "Дуел с лоши шеги",
     "versusTextJokeDuelInfo":
       "Редувайте се да разказвате глупави вицове, без да се смеете. Първият играч, който се смее, губи. Ако никой не се смее, групата избира най-сме"
@@ -4116,8 +4126,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Всеки играч споделя своята най-странна паранормална или мистериозна история. Групата гласува за най-впечатляващата история.",
     "versusTextPerfectTimer": "Точен хронометър",
     "versusTextPerfectTimerInfo":
-      "Всеки играч тайно се опитва да спре хронометъра точно на 5,000 секунди. Предавайте телефона след всеки ход. Печели този, който е най-близо до"
-      " целта.",
+      "Всеки играч трябва тайно да спре скрит хронометър възможно най-близо до 5,000 секунди. Предавайте телефона след всеки ход. Печели този, който"
+      " е най-близо до целта.",
     "versusTextPoker": "Покер с пет карти",
     "versusTextPokerDraw": "Потвърдете ръката",
     "versusTextPokerIntro":
@@ -4541,7 +4551,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "পুরোপুরি না!",
     "versusTextHighFive": "রিফ্লেক্স ডুয়েল",
     "versusTextHighFiveInfo":
-      "হাত বাড়িয়ে দাও। অন্য খেলোয়াড়ের হাতটি টেনে নেওয়ার আগে তার হাতে ট্যাপ করার চেষ্টা করুন। প্রতিটি প্রচেষ্টার পরে ভূমিকা পরিবর্তন করুন।",
+      "হাত বাড়িয়ে দিন। প্রতিপক্ষ হাত সরিয়ে নেওয়ার আগে তার হাত ছুঁতে প্রত্যেকে তিনবার চেষ্টা করতে পারবে। প্রতি চেষ্টার পর ভূমিকা বদলান।",
     "versusTextJokeDuel": "বাজে জোক ডুয়েল",
     "versusTextJokeDuelInfo":
       "না হেসে নির্বোধ কৌতুক বলার পালা নিন. হাসতে হাসতে প্রথম খেলোয়াড় হেরে যায়। যদি কেউই না হাসে, গ্রুপটি সবচেয়ে মজার বেছে নেয়।",
@@ -4566,7 +4576,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "প্রতিটি খেলোয়াড় তাদের অদ্ভুত প্যারানরমাল বা রহস্যময় গল্প শেয়ার করে। গ্রুপ সবচেয়ে চিত্তাকর্ষক গল্প জন্য ভোট.",
     "versusTextPerfectTimer": "নিখুঁত স্টপওয়াচ",
     "versusTextPerfectTimerInfo":
-      "প্রতিটি খেলোয়াড় গোপনে ঠিক 5.000 সেকেন্ডে একটি টাইমার থামানোর চেষ্টা করে। বাঁক মধ্যে ফোন পাস. সবচেয়ে কাছের জিতেছে।",
+      "প্রত্যেক খেলোয়াড়কে গোপনে একটি লুকানো স্টপওয়াচ 5.000 সেকেন্ডের যতটা সম্ভব কাছাকাছি থামাতে হবে। প্রতি পালার পর ফোনটি হাতবদল করুন। যে সবচেয়ে"
+      " কাছাকাছি থামাতে পারবে, সে জিতবে।",
     "versusTextPoker": "5-কার্ড ড্র পোকার",
     "versusTextPokerDraw": "হাত নিশ্চিত করুন",
     "versusTextPokerIntro": "প্রতিটি খেলোয়াড় পাঁচটি কার্ড পায় এবং তিনটি পর্যন্ত প্রতিস্থাপন করতে পারে। সেরা হাত জিতেছে। বাঁক মধ্যে ফোন পাস.",
@@ -4986,7 +4997,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ne baš!",
     "versusTextHighFive": "Refleksni duel",
     "versusTextHighFiveInfo":
-      "Ispruži ruke. Pokušajte dodirnuti ruku drugog igrača prije nego što je povuče. Zamijenite uloge nakon svakog pokušaja.",
+      "Ispružite ruke. Svako ima tri pokušaja da dodirne protivnikovu ruku prije nego što je povuče. Zamijenite uloge poslije svakog pokušaja.",
     "versusTextJokeDuel": "Loša šala duel",
     "versusTextJokeDuelInfo":
       "Naizmjence pričajte glupe viceve bez smijeha. Prvi igrač koji se nasmije gubi. Ako se nijedan ne smije, grupa bira najsmješnijeg.",
@@ -5011,7 +5022,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Svaki igrač dijeli svoju najčudniju paranormalnu ili misterioznu priču. Grupa glasa za najimpresivniju priču.",
     "versusTextPerfectTimer": "Savršena štoperica",
     "versusTextPerfectTimerInfo":
-      "Svaki igrač potajno pokušava zaustaviti tajmer na tačno 5.000 sekundi. Prebacite telefon između okreta. Najbliži pobjeđuje.",
+      "Svaki igrač mora potajno zaustaviti skriveni štoper što bliže vremenu od 5,000 sekundi. Nakon svakog poteza predajte telefon drugom igraču. P"
+      "objeđuje onaj ko je najbliži cilju.",
     "versusTextPoker": "Poker s izvlačenjem pet karata",
     "versusTextPokerDraw": "Potvrdite ruku",
     "versusTextPokerIntro": "Svaki igrač dobiva pet karata i može zamijeniti do tri. Najbolja ruka pobjeđuje. Prebacite telefon između okreta.",
@@ -5433,7 +5445,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Veure la meva carta",
     "versusTextHigherWrong": "No és correcte!",
     "versusTextHighFive": "Duel de reflexos",
-    "versusTextHighFiveInfo": "Intenteu tocar la mà rival abans que la retiri. Intercanvieu els papers.",
+    "versusTextHighFiveInfo":
+      "Esteneu les mans. Cadascú té tres intents per tocar la mà del rival abans que la retiri. Intercanvieu els papers després de cada intent.",
     "versusTextJokeDuel": "Duel d'acudits dolents",
     "versusTextJokeDuelInfo": "Expliqueu acudits dolents per torns sense riure. Perd qui rigui primer. Si ningú riu, el grup tria el més divertit.",
     "versusTextLightFalseStart": "Sortida falsa",
@@ -5454,7 +5467,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo":
       "Cadascú explica la seva experiència paranormal o història misteriosa més sorprenent. El grup tria la millor.",
     "versusTextPerfectTimer": "Cronòmetre perfecte",
-    "versusTextPerfectTimerInfo": "Cada jugador ha d'aturar el cronòmetre tan a prop com pugui de 5,000 segons. Passeu el mòbil entre torns.",
+    "versusTextPerfectTimerInfo":
+      "Cada jugador ha d’aturar en secret un cronòmetre ocult tan a prop com pugui de 5,000 segons. Passeu-vos el mòbil entre torns. Guanya qui més "
+      "s’hi acosta.",
     "versusTextPoker": "Pòquer de cinc cartes",
     "versusTextPokerDraw": "Confirmar mà",
     "versusTextPokerIntro": "Cadascú rep cinc cartes. Canvieu-ne fins a tres en secret. Guanya la millor mà.",
@@ -5923,15 +5938,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherLowerInfo":
       "ᏗᎳᏃᎮᏗ ᎢᏍᏗᎬᏔᏅ ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎭᏓᏁᎵᏴᏍᏓ. ᏐᎢ ᏆᎾᏲᏍᏗ ᎦᎸᎳᏗᏍᎪ ᎡᎳᏗᏍᎪ ᎨᏎᏍᏗ? ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ 5 ᎢᏳᏩᎦᏘ ᎠᏗᎭ ᏄᏍᏛ ᎤᏰᎸᏍᎬ. A ᏆᎾᏲᏍᏗ ᏂᎦᏓ ᎤᏟ ᎦᎸᎳᏗ ᎨᏐᎢ. ᎤᏟ ᎢᎦᎢ ᏚᏳᎪᏛ ᏄᏪᏒ ᎠᏓᏠᏍᎪᎢ"
       ".",
-    "versusTextHighFiveInfo": "ᏦᏰᏂ ᎭᏙᏯᏅᎯᏓ. ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎤᏬᏰᏂ ᎠᏏ ᎤᎾᏌᎾᎩᏒᎾ ᎤᏟᏍᏓ ᏣᏒᏂᏍᏗ ᎭᏁᎸᏓ. ᏌᏊᎭ ᎢᏳᏩᎦᏘ ᎯᏁᎵᏔᏅᏃ, ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎿᏉ ᎠᏒᏂᏍᏗ ᎠᏁᎵᏗᎭ.",
+    "versusTextHighFiveInfo": "ᏦᏰᏂ ᎭᏙᏯᏅᎯᏓ. ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᏦᎢ ᎢᏳᏩᎦᏘ ᎠᏁᎵᏗᎭ ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎤᏬᏰᏂ ᎠᏒᏂᏍᏗ ᎠᏏ ᎤᎾᏌᎾᎩᏒᎾ. ᏌᏊᎭ ᎢᏳᏩᎦᏘ ᎯᏁᎵᏔᏅᏃ, ᏐᎢ ᏗᏁᎶᎲᏍᎩ Ꮏᎉ ᎠᏒᏂᏍᏗ ᎠᏁᎵᏗᎭ.",
     "versusTextJokeDuelInfo": "ᏗᎾᏁᎶᎲᏍᎩ ᎠᎾᏓᏁᏟᏴᏍᎪ ᎤᏬᏥᏗ ᎦᏪᏢᏗ ᎠᏂᏃᎮᏍᎬ. ᏞᏍᏗ ᏱᏣᏰᏣᏍᎦ. ᎢᎬᏱ ᏱᏣᏰᏤ, ᏐᎢ ᎠᏓᏠᏍᎪᎢ. ᎢᏳᏃ ᎩᎶ ᎾᏰᏣᏍᎬᎾ ᏱᎩ, ᏴᏫ ᎤᏟ ᎤᏬᏥᏗ ᎦᏪᏢᏗ ᎠᎾᏑᏰᏍᎪᎢ.",
     "versusTextObjectFlirtDuelInfo":
       "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎪᎱᏍᏗ ᎬᏃᏓ ᏂᎨᏒᎾ ᎠᏑᏰᏍᎪ, ᎠᏨᏍᏙᏗ ᎠᎴᏃ ᎠᏍᎷᏗ ᎢᏳᏍᏗ. ᎤᏬᏥᏗ ᎣᏍᏓ ᎠᏓᏃᎮᏗ ᏣᏩᏒ ᎯᎪᏢᎦ. ᎾᏍᎩ ᎪᎱᏍᏗ ᎯᏬᏁᏓ. ᏴᏫ ᎠᎾᏓᏑᏰᏍᎪ ᎦᎪ ᎤᏟ ᎤᏬᏥᏗ ᏄᏛᏁᎸᎢ.",
     "versusTextOddsEvensInfo":
       "ᏌᏊ ᏗᏁᎶᎲᏍᎩ ᏧᏓᎴᎿᎢ ᏗᏎᏍᏗ ᎠᏑᏰᏍᎪ, ᏐᎢᏃ ᏧᏠᏱᎭ ᏗᏎᏍᏗ. ᏌᏉ ᎢᎦᎦᏛ ᏌᏊᎭ 0–5 ᏚᏩᏰᏌᏛ ᏓᏓᏎᎮᎰᎢ. ᏂᎦᏓ ᏘᏯᏎᎧ. Ꮎ ᎤᏑᏰᏒ ᏧᏓᎴᎿᎢᏍᎪ ᏧᏠᏱᎭᏍᎪ ᎾᏍᎩᏯ ᏄᎵᏍᏔᏅ ᎠᏓᏠᏍᎪᎢ.",
     "versusTextParanormalStoryDuelInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎤᏤᎵ ᎤᏟ ᎠᏎᎩ ᎧᏃᎮᏗ ᎠᏃᎮᎰᎢ, ᏥᎩᎵ ᎢᏳᏍᏗ ᎠᎴᏃ ᎪᎱᏍᏗ ᎤᏍᏆᏂᎪᏗᏳ ᏄᎵᏍᏔᏅᎢ. ᏴᏫ ᎠᎾᏓᏑᏰᏍᎪ Ꮎ ᎧᏃᎮᏗ ᎤᏟ ᎤᏂᏍᏆᏂᎪᏒ.",
-    "versusTextPerfectTimerInfo":
-      "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎤᏕᎵᏓ ᎠᎴᏫᏍᏙᏗ ᎠᏁᎵᏗᎭ ᏗᏎᏢ ᏗᎦᏎᏍᎩ ᏚᏳᎪᏛ 5.000 ᏗᏎᏢ ᎨᏎᏍᏗᏱ. ᎯᏍᏆᏛᏃ ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᏗᎳᏃᎮᏗ ᎯᎥᏏ. 5.000 ᏗᏎᏢ ᎤᏟ ᎾᎥᏂ ᎤᎴᏫᏍᏔᏅ ᎠᏓᏠᏍᎪᎢ.",
+    "versusTextPerfectTimerInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎤᏕᎵᏓ ᎠᎴᏫᏍᏙᏗ ᎠᏁᎵᏗᎭ ᏂᎬᎾᏛ ᏗᎦᏎᏍᎩ 5.000 ᏗᏎᏢ ᎾᎥᏂ. ᎯᏍᏆᏛᏃ ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᏗᎳᏃᎮᏗ ᎯᎥᏏ. 5.000 ᏗᏎᏢ ᎤᏟ ᎾᎥᏂ ᎤᎴᏫᏍᏔᏅ ᎠᏓᏠᏍᎪᎢ.",
     "versusTextPongField": "ᎦᏙᎩ Pong. ᎦᎸᎳᏗ ᎠᎴᏃ ᎡᎳᏗ ᎠᏚᎯᏂᏓᏍᏗ ᎠᏍᎦᏂᏗᏢ ᎠᎴ ᎠᎦᏘᏏᏗᏢ ᏣᏰᏌᏛ ᎬᏗ ᎯᎲᎾ.",
     "versusTextPongInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎤᏤᎵ ᎢᏗᏢ ᏗᎳᏃᎮᏗ ᎠᏍᏛᎢ ᎠᏚᎯᏂᏓᏍᏗ ᎠᎧᎲᎠ. ᎢᎬᏱ 3 ᎦᏅᏅᎢ ᎤᏅᏅᎢ ᎠᏓᏠᏍᎪᎢ.",
     "versusTextPrecisionInfo":
@@ -6308,7 +6322,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Ukaž moji kartu",
     "versusTextHigherWrong": "Ne tak docela!",
     "versusTextHighFive": "Reflexní souboj",
-    "versusTextHighFiveInfo": "Natáhněte ruce. Zkuste klepnout na ruku druhého hráče, než ji odtáhne. Po každém pokusu si vyměňte role.",
+    "versusTextHighFiveInfo":
+      "Natáhněte ruce. Každý má tři pokusy dotknout se soupeřovy ruky, než ji soupeř odtáhne. Po každém pokusu si vyměňte role.",
     "versusTextJokeDuel": "Souboj špatných vtipů",
     "versusTextJokeDuelInfo":
       "Střídejte se ve vyprávění hloupých vtipů bez smíchu. První hráč, který se zasměje, prohrává. Pokud se ani jeden nesměje, skupina vybere toho "
@@ -6333,7 +6348,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Každý hráč sdílí svůj nejpodivnější paranormální nebo tajemný příběh. Skupina hlasuje pro nejpůsobivější příběh.",
     "versusTextPerfectTimer": "Perfektní stopky",
     "versusTextPerfectTimerInfo":
-      "Každý hráč se tajně snaží zastavit časovač přesně na 5 000 sekund. Předejte telefon mezi zatáčkami. Vyhrává nejbližší.",
+      "Každý hráč musí tajně zastavit skryté stopky co nejblíže času 5,000 sekundy. Po každém tahu si předejte telefon. Vyhrává ten, kdo se nejvíc p"
+      "řiblíží.",
     "versusTextPoker": "Poker s výměnou pěti karet",
     "versusTextPokerDraw": "Potvrďte ruku",
     "versusTextPokerIntro": "Každý hráč dostane pět karet a může vyměnit až tři. Nejlepší kombinace vyhrává. Předejte telefon mezi zatáčkami.",
@@ -6761,7 +6777,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Манӑн карточкӑна кӑтарт",
     "versusTextHigherWrong": "Ҫук!",
     "versusTextHighFive": "Рефлекслӑ дуэль",
-    "versusTextHighFiveInfo": "Аллусене тӑс. Тепӗр выляканӑн аллине туртса кӑлариччен шаккаса пӑхӑр. Кашни хӑтлану хыҫҫӑн рольсене улӑштарӑр.",
+    "versusTextHighFiveInfo":
+      "Аллӑра тӑсӑр. Кашнин те хирӗҫ вылякан аллине туртса илес умӗн ун аллине тивме виҫӗ хӑтлану пур. Кашни хӑтлану хыҫҫӑн рольсене улӑштарӑр.",
     "versusTextJokeDuel": "Начар шӳт дуэль",
     "versusTextJokeDuelInfo":
       "Черетпе кулмасӑр ухмахла шӳтсем каласа парӑр. Чи малтан кулакан вылякан выляса ярать. Иккӗшӗ те кулмасан, ушкӑн чи кулӑшлине суйласа илет.",
@@ -6786,7 +6803,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Кашни вылякан хӑйӗн чи тӗлӗнмелле паранормаллӑ е вӑрттӑн историйӗпе паллаштарать. Ушкӑн чи витӗмлӗ историшӗн сасӑлать.",
     "versusTextPerfectTimer": "Питӗ лайӑх секундомер",
     "versusTextPerfectTimerInfo":
-      "Кашни вылякан вӑрттӑн таймера шӑпах 5 пин ҫеккунтра чарма тӑрӑшать. Ҫаврӑнусем хушшинче телефона ҫавӑрса илӗр. Чи ҫывӑххи ҫӗнтерет.",
+      "Кашни вылякан курӑнман секундомера вӑрттӑн 5,000 секундӑна чи ҫывӑх вӑхӑтра чармалла. Кашни ҫаврӑну хыҫҫӑн телефона тепӗр вылякана парӑр. Чи "
+      "ҫывӑххи ҫӗнтерет.",
     "versusTextPoker": "5-картлӑ покер",
     "versusTextPokerDraw": "Ҫирӗплет алӑпа",
     "versusTextPokerIntro":
@@ -7210,7 +7228,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Dangoswch fy ngherdyn",
     "versusTextHigherWrong": "Ddim yn hollol!",
     "versusTextHighFive": "Duel atgyrch",
-    "versusTextHighFiveInfo": "Daliwch eich dwylo allan. Ceisiwch dapio llaw'r chwaraewr arall cyn ei dynnu i ffwrdd. Newid rolau ar ôl pob ymgais.",
+    "versusTextHighFiveInfo":
+      "Estynnwch eich dwylo. Mae gan bob un dri chynnig i gyffwrdd â llaw’r chwaraewr arall cyn iddyn nhw ei thynnu’n ôl. Newidiwch rolau ar ôl pob "
+      "cynnig.",
     "versusTextJokeDuel": "Duel jôc drwg",
     "versusTextJokeDuelInfo":
       "Cymerwch eich tro yn dweud jôcs gwirion heb chwerthin. Mae'r chwaraewr cyntaf i chwerthin yn colli. Os nad yw’r naill na’r llall yn chwerthin"
@@ -7237,7 +7257,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Mae pob chwaraewr yn rhannu ei stori ryfedd neu baranormal rhyfeddaf. Mae'r grŵp yn pleidleisio am y stori fwyaf trawiadol.",
     "versusTextPerfectTimer": "Stopwats perffaith",
     "versusTextPerfectTimerInfo":
-      "Mae pob chwaraewr yn gyfrinachol yn ceisio atal amserydd ar union 5.000 eiliad. Pasiwch y ffôn rhwng troadau. Yr agosaf sy'n ennill.",
+      "Rhaid i bob chwaraewr stopio stopwats cudd yn y dirgel mor agos â phosibl at 5.000 eiliad. Pasiwch y ffôn rhwng troeon. Y chwaraewr sydd agos"
+      "af sy’n ennill.",
     "versusTextPoker": "Poker Tynnu 5-Cerdyn",
     "versusTextPokerDraw": "Cadarnhau llaw",
     "versusTextPokerIntro":
@@ -7657,7 +7678,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ikke helt!",
     "versusTextHighFive": "Refleksduel",
     "versusTextHighFiveInfo":
-      "Hold hænderne frem. Prøv at trykke på den anden spillers hånd, før de trækker den væk. Skift roller efter hvert forsøg.",
+      "Ræk hænderne frem. I har hver tre forsøg på at røre den andens hånd, inden den trækkes væk. Byt roller efter hvert forsøg.",
     "versusTextJokeDuel": "Dårlig vittighedsduel",
     "versusTextJokeDuelInfo":
       "Skift til at fortælle dumme vittigheder uden at grine. Den første spiller, der griner, taber. Hvis ingen af ​​griner, vælger gruppen den sjov"
@@ -7683,7 +7704,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Hver spiller deler deres mærkeligste paranormale eller mystiske historie. Gruppen stemmer på den mest imponerende historie.",
     "versusTextPerfectTimer": "Perfekt stopur",
     "versusTextPerfectTimerInfo":
-      "Hver spiller forsøger i al hemmelighed at stoppe en timer på præcis 5.000 sekunder. Send telefonen mellem svingene. Den nærmeste vinder.",
+      "Hver spiller skal i hemmelighed stoppe et skjult stopur så tæt på 5,000 sekunder som muligt. Giv telefonen videre efter hver tur. Den, der ko"
+      "mmer tættest på, vinder.",
     "versusTextPoker": "Femkortspoker med bytning",
     "versusTextPokerDraw": "Bekræft hånd",
     "versusTextPokerIntro": "Hver spiller får fem kort og kan erstatte op til tre. Den bedste hånd vinder. Send telefonen mellem svingene.",
@@ -8100,7 +8122,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Meine Karte zeigen",
     "versusTextHigherWrong": "Leider falsch!",
     "versusTextHighFive": "Reaktionsduell",
-    "versusTextHighFiveInfo": "Versucht, die Hand des anderen zu berühren, bevor sie weggezogen wird. Tauscht die Rollen.",
+    "versusTextHighFiveInfo":
+      "Streckt die Hände aus. Jeder hat drei Versuche, die Hand des anderen zu berühren, bevor sie weggezogen wird. Tauscht nach jedem Versuch die R"
+      "ollen.",
     "versusTextJokeDuel": "Schlechte-Witze-Duell",
     "versusTextJokeDuelInfo":
       "Erzählt abwechselnd schlechte Witze, ohne zu lachen. Wer zuerst lacht, verliert. Lacht niemand, wählt die Gruppe den lustigsten Witz.",
@@ -8123,7 +8147,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo":
       "Beide erzählen ihre ungewöhnlichste paranormale oder geheimnisvolle Geschichte. Die Gruppe wählt die beeindruckendste.",
     "versusTextPerfectTimer": "Perfekte Stoppuhr",
-    "versusTextPerfectTimerInfo": "Jeder versucht, die unsichtbare Stoppuhr möglichst genau bei 5,000 Sekunden anzuhalten. Reicht das Handy weiter.",
+    "versusTextPerfectTimerInfo":
+      "Jeder Spieler muss heimlich eine verdeckte Stoppuhr so nah wie möglich bei 5,000 Sekunden anhalten. Gebt das Handy nach jedem Zug weiter. Wer"
+      " dem Ziel am nächsten kommt, gewinnt.",
     "versusTextPoker": "Fünf-Karten-Poker",
     "versusTextPokerDraw": "Hand bestätigen",
     "versusTextPokerIntro": "Jeder erhält fünf Karten und darf bis zu drei tauschen. Die beste Hand gewinnt.",
@@ -8551,7 +8577,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Mója kórta pokazaś",
     "versusTextHigherWrong": "Bóžko wopaki!",
     "versusTextHighFive": "duel reakcije",
-    "versusTextHighFiveInfo": "Wopytajśo ruku drugego dotyknuś, nježli až se wuśěgnjo. Wuměńśo role.",
+    "versusTextHighFiveInfo":
+      "Wuśěgniśo ruce. Kuždy ma tśi wopyty, aby se ruki drugego dotknuł, nježli až ju wuśěgnjo. Pó kuždem wopyśe wuměńśo role.",
     "versusTextJokeDuel": "Duel wótlěka",
     "versusTextJokeDuelInfo":
       "Wulicujśo se wótměnjajuce špatne žorty, mimo až buźoš se smjaś. Chtož se ako prědny smějo, zgubijo. Njesmjejo se nichten, wuzwólijo kupka nej"
@@ -8574,7 +8601,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo":
       "Wobej wulicujotej swóje nejwšednjejše paralelne abo pótajmne tšojeńko. Kupka wuzwólijo nejwěcej spomóžnjejšu.",
     "versusTextPerfectTimer": "perfektny stopowy zeger",
-    "versusTextPerfectTimerInfo": "Kuždy wopytajo, njewidobny stopowy zeger pó móžnosći dokradnje pla 5,000 sekundow zaźaržaś. Dosega handy dalej.",
+    "versusTextPerfectTimerInfo":
+      "Kuždy grajaŕ dej pótajmje njewidobny stopowy zeger tak blisko ako móžno pla 5,000 sekundach zaźaržaś. Dosegaśo handy pó kuždem śěgu dalej. Wi"
+      "njo ten, až jo ceło nejbližej.",
     "versusTextPoker": "Poker pěś kórtow",
     "versusTextPokerDraw": "ruku wobtwarźiś",
     "versusTextPokerIntro": "Kuždy dostanjo pěś kórtkow a smějo až do tśich měniś. Nejžlěpša ruka dobydnjo.",
@@ -9002,7 +9031,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "དེ་སྦེ་མེན།",
     "versusTextHighFive": "རི་ཕེལེགསི་ཌུའེལ་",
     "versusTextHighFiveInfo":
-      "ལག་པ་བརྐྱངས་ཏེ། གཞན་རྩེད་འགྲན་པ་གི་ལགཔ་འདི་ འཐེན་མ་བཏང་པའི་ཧེ་མ་ ཨེབ་ནིའི་དཔའ་བཅམ། དཔའ་བཅམ་རེ་རེ་གི་ཤུལ་ལས་ འགན་ཁུར་ཚུ་སོར་བསྒྱུར་འབད།",
+      "ལགཔ་བརྐྱངས། གཞན་གྱིས་ལགཔ་མ་འཐེན་པའི་ཧེ་མ་ ལགཔ་གུ་འཛུན་ནི་ལུ་ མི་རེ་རེ་ལུ་ཚར་གསུམ་འབད་ནི་ཡོད། ཚར་རེ་རེའི་ཤུལ་ལས་འགན་ཁུར་སོར།",
     "versusTextJokeDuel": "ངན་པའི་དགོད་བྲོའི་འགྲན་བསྡུར།",
     "versusTextJokeDuelInfo":
       "གད་མོ་མ་གད་པར་ དགོད་བྲོ་ཆོ་མེད་ཚུ་ སྐོར་རྒྱབ་འབད། གད་མོ་ཤོར་མི་རྩེད་འགྲན་པ་འགོ་དང་པ་འདི་ཕམ་འོང་། གལ་སྲིད་ གཉིས་ཆ་ར་གིས་ གད་མོ་མ་ཤོར་པ་ཅིན་ སྡ"
@@ -9031,7 +9060,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ོགས་རྒྱན་བཙུགསཔ་ཨིན།",
     "versusTextPerfectTimer": "ཆུ་ཚོད་བཀག་ཆས་ཡང་དག་པ།",
     "versusTextPerfectTimerInfo":
-      "རྩེད་འགྲན་པ་རེ་རེ་གིས་ གསང་བའི་ཐོག་ལས་ སྐར་ཆ་5.000 ལུ་ དུས་ཚོད་བཀག་ཐབས་འབདཝ་ཨིན། སྐོར་གྱི་བར་ན་ཁ་པར་བཏང་། ཉེ་ཤོས་འདི་རྒྱལ་ཁ་ཐོབ།",
+      "རྩེད་འགྲན་པ་རེ་རེ་གིས་ སྦ་བཞག་མི་དུས་ཚོད་འཇལ་ཆས་འདི་ གསང་བའི་ཐོག་ལས་ སྐར་ཆ་5.000 ལུ་ག་དེ་ཉེ་ཉེ་སྦེ་བཀག་དགོ། རང་གི་སྐོར་ཚར་ཞིནམ་ལས་ཁ་པར་སྤྲོད།"
+      " ཉེ་ཤོས་འདི་རྒྱལ་ཁ་ཐོབ།",
     "versusTextPoker": "5-ཤོག་བྱང་འབྲི་བའི་པོ་ཀར།",
     "versusTextPokerDraw": "ལགཔ་ངེས་གཏན་བཟོ།",
     "versusTextPokerIntro":
@@ -9460,7 +9490,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Όχι ακριβώς!",
     "versusTextHighFive": "Αντανακλαστική μονομαχία",
     "versusTextHighFiveInfo":
-      "Τεντώστε τα χέρια σας. Προσπαθήστε να χτυπήσετε το χέρι του άλλου παίκτη πριν το τραβήξει μακριά. Αλλάξτε ρόλους μετά από κάθε προσπάθεια.",
+      "Απλώστε τα χέρια σας. Ο καθένας έχει τρεις προσπάθειες να αγγίξει το χέρι του αντιπάλου πριν το τραβήξει. Αλλάζετε ρόλους μετά από κάθε προσπ"
+      "άθεια.",
     "versusTextJokeDuel": "Κακό αστείο μονομαχία",
     "versusTextJokeDuelInfo":
       "Πείτε με τη σειρά σας ανόητα αστεία χωρίς να γελάτε. Ο πρώτος παίκτης που γελάει χάνει. Αν κανένας δεν γελάει, η ομάδα επιλέγει το πιο αστείο"
@@ -9487,8 +9518,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Κάθε παίκτης μοιράζεται την πιο παράξενη παραφυσική ή μυστηριώδη ιστορία του. Η ομάδα ψηφίζει την πιο εντυπωσιακή ιστορία.",
     "versusTextPerfectTimer": "Τέλειο χρονόμετρο",
     "versusTextPerfectTimerInfo":
-      "Κάθε παίκτης προσπαθεί κρυφά να σταματήσει ένα χρονόμετρο ακριβώς στα 5.000 δευτερόλεπτα. Περάστε το τηλέφωνο ανάμεσα στις στροφές. Ο πιο κον"
-      "τινός κερδίζει.",
+      "Κάθε παίκτης πρέπει να σταματήσει κρυφά ένα κρυμμένο χρονόμετρο όσο πιο κοντά γίνεται στα 5,000 δευτερόλεπτα. Δώστε το κινητό στον επόμενο με"
+      "τά από κάθε γύρο. Κερδίζει όποιος πλησιάσει περισσότερο.",
     "versusTextPoker": "Πόκερ 5-Card Draw",
     "versusTextPokerDraw": "Επιβεβαιώστε το χέρι",
     "versusTextPokerIntro":
@@ -9913,7 +9944,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Show my card",
     "versusTextHigherWrong": "Not quite!",
     "versusTextHighFive": "Reflex duel",
-    "versusTextHighFiveInfo": "Hold out your hands. Try to tap the other player’s hand before they pull it away. Switch roles after each attempt.",
+    "versusTextHighFiveInfo":
+      "Hold out your hands. Each player has three tries to touch the other player’s hand before they pull it away. Switch roles after each attempt.",
     "versusTextJokeDuel": "Bad joke duel",
     "versusTextJokeDuelInfo":
       "Take turns telling silly jokes without laughing. The first player to laugh loses. If neither laughs, the group chooses the funniest.",
@@ -9938,7 +9970,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Each player shares their strangest paranormal or mysterious story. The group votes for the most impressive story.",
     "versusTextPerfectTimer": "Perfect stopwatch",
     "versusTextPerfectTimerInfo":
-      "Each player secretly tries to stop a timer at exactly 5.000 seconds. Pass the phone between turns. The closest wins.",
+      "Each player must secretly stop a hidden stopwatch as close to 5.000 seconds as possible. Pass the phone between turns. The closest wins.",
     "versusTextPoker": "5-Card Draw Poker",
     "versusTextPokerDraw": "Confirm hand",
     "versusTextPokerIntro": "Each player gets five cards and can replace up to three. The best hand wins. Pass the phone between turns.",
@@ -10399,7 +10431,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Ver mi carta",
     "versusTextHigherWrong": "¡Fallaste!",
     "versusTextHighFive": "Duelo de reflejos",
-    "versusTextHighFiveInfo": "Extended las manos. Intentad tocar la mano rival antes de que la retire. Cambiad los papeles tras cada intento.",
+    "versusTextHighFiveInfo":
+      "Extended las manos. Cada uno tiene tres intentos para tocar la mano rival antes de que la retire. Cambiad los papeles tras cada intento.",
     "versusTextJokeDuel": "Duelo de chistes malos",
     "versusTextJokeDuelInfo":
       "Contad chistes malos por turnos sin reíros. Pierde quien se ría primero. Si nadie se ríe, el grupo elige el chiste más gracioso.",
@@ -10423,8 +10456,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Cada jugador cuenta su experiencia paranormal o historia misteriosa más impactante. El grupo elige la mejor.",
     "versusTextPerfectTimer": "Cronómetro perfecto",
     "versusTextPerfectTimerInfo":
-      "Cada jugador debe detener en secreto el cronómetro lo más cerca posible de 5,000 segundos. Pasad el móvil entre turnos. Gana quien más se ace"
-      "rque.",
+      "Cada jugador debe detener en secreto un cronómetro oculto lo más cerca posible de 5,000 segundos. Pasad el móvil entre turnos. Gana quien más"
+      " se acerque.",
     "versusTextPoker": "Póker de cinco cartas",
     "versusTextPokerDraw": "Confirmar mano",
     "versusTextPokerIntro": "Cada jugador recibe cinco cartas y puede cambiar hasta tres. Gana la mejor mano. Pasad el móvil entre turnos.",
@@ -10921,7 +10954,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Mitte päris!",
     "versusTextHighFive": "Refleksduell",
     "versusTextHighFiveInfo":
-      "Sirutage käed välja. Proovige puudutada teise mängija kätt, enne kui ta selle ära tõmbab. Vahetage rolle pärast iga katset.",
+      "Sirutage käed välja. Mõlemal on kolm katset puudutada vastase kätt, enne kui ta selle ära tõmbab. Vahetage pärast iga katset rolle.",
     "versusTextJokeDuel": "Halva nalja duell",
     "versusTextJokeDuelInfo":
       "Rääkige kordamööda rumalaid nalju ilma naermata. Esimene mängija, kes naerab, kaotab. Kui kumbki ei naera, valib rühm kõige naljakama.",
@@ -10945,7 +10978,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo":
       "Iga mängija jagab oma kummalisemat paranormaalset või salapärasemat lugu. Rühm hääletab kõige muljetavaldavama loo poolt.",
     "versusTextPerfectTimer": "Ideaalne stopper",
-    "versusTextPerfectTimerInfo": "Iga mängija püüab salaja peatada taimerit täpselt 5000 sekundil. Andke telefon pöörete vahel edasi. Lähim võidab.",
+    "versusTextPerfectTimerInfo":
+      "Iga mängija peab salaja peatama varjatud stopperi võimalikult täpselt 5,000 sekundi juures. Andke telefon pärast iga käiku edasi. Võidab see,"
+      " kes jõuab sihtajale kõige lähemale.",
     "versusTextPoker": "5-Card Draw pokker",
     "versusTextPokerDraw": "Kinnitage käsi",
     "versusTextPokerIntro": "Iga mängija saab viis kaarti ja saab asendada kuni kolm. Parim käsi võidab. Andke telefon pöörete vahel edasi.",
@@ -11366,7 +11401,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ez guztiz!",
     "versusTextHighFive": "Duelu erreflexua",
     "versusTextHighFiveInfo":
-      "Eutsi eskuak. Saiatu beste jokalariaren eskua kolpatzen hark kendu aurretik. Aldatu rolak saiakera bakoitzaren ondoren.",
+      "Luzatu eskuak. Bakoitzak hiru saiakera ditu aurkariaren eskua ukitzeko, hark kendu aurretik. Aldatu rolak saiakera bakoitzaren ondoren.",
     "versusTextJokeDuel": "Txantxako duelua",
     "versusTextJokeDuelInfo":
       "Txandaka txandaka txantxak kontatzeko barre egin gabe. Barre egiten duen lehen jokalariak galtzen du. Biak barre egiten ez badu, taldeak dibe"
@@ -11393,7 +11428,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Jokalari bakoitzak bere istorio paranormal edo misteriotsuena partekatzen du. Taldeak istoriorik ikusgarrienaren alde bozkatzen du.",
     "versusTextPerfectTimer": "Kronometro perfektua",
     "versusTextPerfectTimerInfo":
-      "Jokalari bakoitza ezkutuan saiatzen da tenporizadorea gelditzen 5.000 segundotan. Pasatu telefonoa txanda artean. Gertuenak irabazten du.",
+      "Jokalari bakoitzak ezkutuko kronometroa isilpean gelditu behar du, 5,000 segundotik ahalik eta hurbilen. Pasatu mugikorra txandaz txanda. Geh"
+      "ien hurbiltzen denak irabaziko du.",
     "versusTextPoker": "Bost kartako pokerra",
     "versusTextPokerDraw": "Berretsi eskua",
     "versusTextPokerIntro":
@@ -11816,7 +11852,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "نه کاملا!",
     "versusTextHighFive": "دوئل رفلکس",
     "versusTextHighFiveInfo":
-      "دست هایت را دراز کن سعی کنید قبل از اینکه بازیکن دیگر آن را دور کند، به دست او ضربه بزنید. بعد از هر تلاش نقش ها را عوض کنید.",
+      "دست‌هایتان را دراز کنید. هر نفر سه فرصت دارد تا پیش از اینکه حریف دستش را عقب بکشد، آن را لمس کند. پس از هر تلاش نقش‌ها را عوض کنید.",
     "versusTextJokeDuel": "دوئل شوخی بد",
     "versusTextJokeDuelInfo":
       "بدون خنده به نوبت جوک های احمقانه بگویید. اولین بازیکنی که می خندد می بازد. اگر هیچ کدام نخندند، گروه خنده دارترین را انتخاب می کند.",
@@ -11841,7 +11877,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "هر بازیکن عجیب ترین داستان ماوراء الطبیعه یا مرموز خود را به اشتراک می گذارد. این گروه به تاثیرگذارترین داستان رای می دهد.",
     "versusTextPerfectTimer": "کرونومتر عالی",
     "versusTextPerfectTimerInfo":
-      "هر بازیکن مخفیانه سعی می کند تایمر را دقیقاً در 5000 ثانیه متوقف کند. تلفن را بین نوبت ها رد کنید. نزدیکترین برنده است.",
+      "هر بازیکن باید در خفا زمان‌سنج پنهان را تا جای ممکن نزدیک به ۵٫۰۰۰ ثانیه متوقف کند. بعد از هر نوبت گوشی را به نفر بعد بدهید. هرکس نزدیک‌تر با"
+      "شد برنده است.",
     "versusTextPoker": "پوکر 5 کارتی",
     "versusTextPokerDraw": "تایید دست",
     "versusTextPokerIntro":
@@ -12263,7 +12300,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ei aivan!",
     "versusTextHighFive": "Refleksi kaksintaistelu",
     "versusTextHighFiveInfo":
-      "Ojenna kätesi. Yritä napauttaa toisen pelaajan kättä ennen kuin hän vetää sen pois. Vaihda rooleja jokaisen yrityksen jälkeen.",
+      "Ojentakaa kätenne. Kummallakin on kolme yritystä koskettaa vastustajan kättä ennen kuin tämä vetää sen pois. Vaihtakaa rooleja jokaisen yrity"
+      "ksen jälkeen.",
     "versusTextJokeDuel": "Huono vitsi kaksintaistelu",
     "versusTextJokeDuelInfo":
       "Kerro vuorotellen typeriä vitsejä nauramatta. Ensimmäinen pelaaja, joka nauraa, häviää. Jos kumpikaan ei naura, ryhmä valitsee hauskimman.",
@@ -12288,7 +12326,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Jokainen pelaaja kertoo oudoimman paranormaalin tai salaperäisen tarinansa. Ryhmä äänestää vaikuttavimman tarinan.",
     "versusTextPerfectTimer": "Täydellinen sekuntikello",
     "versusTextPerfectTimerInfo":
-      "Jokainen pelaaja yrittää salaa pysäyttää ajastimen täsmälleen 5 000 sekuntiin. Ohita puhelin kierrosten välillä. Lähin voittaa.",
+      "Jokaisen pelaajan on pysäytettävä piilotettu sekuntikello salaa mahdollisimman lähelle aikaa 5,000 sekuntia. Antakaa puhelin vuoron jälkeen s"
+      "euraavalle. Lähimmäksi päässyt voittaa.",
     "versusTextPoker": "5 Card Draw -pokeri",
     "versusTextPokerDraw": "Vahvista käsi",
     "versusTextPokerIntro": "Jokainen pelaaja saa viisi korttia ja voi vaihtaa enintään kolme. Paras käsi voittaa. Ohita puhelin kierrosten välillä.",
@@ -12716,8 +12755,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Hindi tama!",
     "versusTextHighFive": "Paligsahan sa reaksiyon",
     "versusTextHighFiveInfo":
-      "Iunat ang iyong mga kamay. Subukang tapikin ang kamay ng ibang manlalaro bago nila ito hilahin. Lumipat ng mga tungkulin pagkatapos ng bawat "
-      "pagsubok.",
+      "Iunat ang mga kamay ninyo. Bawat isa ay may tatlong pagkakataong hawakan ang kamay ng kalaban bago niya ito bawiin. Magpalit ng papel pagkata"
+      "pos ng bawat pagtatangka.",
     "versusTextJokeDuel": "Paligsahan sa corny na biro",
     "versusTextJokeDuelInfo":
       "Magsalitan sa pagsasabi ng mga corny na biro nang hindi tumatawa. Talo ang unang tumawa. Kung walang tumawa, ang grupo ang pipili ng pinakana"
@@ -12746,8 +12785,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "kuwento.",
     "versusTextPerfectTimer": "Perpektong stopwatch",
     "versusTextPerfectTimerInfo":
-      "Lihim na susubukang ihinto ng bawat manlalaro ang timer sa eksaktong 5.000 segundo. Ipasa ang telepono sa bawat turno. Panalo ang pinakamalap"
-      "it.",
+      "Kailangang palihim na ihinto ng bawat manlalaro ang nakatagong stopwatch nang pinakamalapit sa 5.000 segundo. Ipasa ang telepono pagkatapos n"
+      "g bawat tira. Panalo ang pinakamalapit sa takdang oras.",
     "versusTextPoker": "Poker na may palitang limang baraha",
     "versusTextPokerDraw": "Kumpirmahin ang kamay",
     "versusTextPokerIntro":
@@ -13172,7 +13211,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ikki heilt!",
     "versusTextHighFive": "Refleks tvídystur",
     "versusTextHighFiveInfo":
-      "Rætt hendurnar út. Royn at banka á hondina á hinum spælaranum, áðrenn hann dregur hana burtur. Skift leiklutir eftir hvørja roynd.",
+      "Rættið hendurnar fram. Hvør hevur tríggjar royndir at nema við hondina hjá mótspælaranum, áðrenn hann tekur hana til sín. Skiftið leiklut eft"
+      "ir hvørja roynd.",
     "versusTextJokeDuel": "Ringur brandur tvídystur",
     "versusTextJokeDuelInfo":
       "Skiftist um at siga ørkymlandi skemt uttan at flenna. Fyrsti leikarin, sum flennir, tapir. Um hvørgin flennir, velur bólkurin tað stuttligast"
@@ -13198,7 +13238,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Hvør leikari deilir sína undarligastu paranormalu ella gátuføru søgu. Bólkurin atkvøður fyri tí mest hugtakandi søguni.",
     "versusTextPerfectTimer": "Fullkomið stoppur",
     "versusTextPerfectTimerInfo":
-      "Hvør leikari roynir í loyndum at steðga einum tíðarætlan við júst 5.000 sekundum. Set telefonina fram millum vendingar. Tann nærmasti vinnur.",
+      "Hvør spælari skal í loyndum steðga einum fjaldum steðguri so nær 5,000 sekundum sum gjørligt. Gevið næsta spælara telefonina eftir hvønn túr."
+      " Tann, ið kemur næst málinum, vinnur.",
     "versusTextPoker": "5-kort lutakast talv",
     "versusTextPokerDraw": "Vátta hondina",
     "versusTextPokerIntro": "Hvør leikari fær fimm kort og kann skifta upp til trý út. Besta hondin vinnur. Set telefonina fram millum vendingar.",
@@ -13614,7 +13655,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Voir ma carte",
     "versusTextHigherWrong": "Raté !",
     "versusTextHighFive": "Duel de réflexes",
-    "versusTextHighFiveInfo": "Essayez de toucher la main adverse avant qu’elle ne se retire. Inversez les rôles.",
+    "versusTextHighFiveInfo":
+      "Tendez les mains. Chacun a trois essais pour toucher la main de l’adversaire avant qu’il la retire. Inversez les rôles après chaque essai.",
     "versusTextJokeDuel": "Duel de mauvaises blagues",
     "versusTextJokeDuelInfo":
       "Racontez de mauvaises blagues chacun à votre tour sans rire. Le premier qui rit perd. Si personne ne rit, le groupe choisit la plus drôle.",
@@ -13637,7 +13679,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "Chacun raconte son histoire la plus mystérieuse ou paranormale. Le groupe choisit la plus impressionnante.",
     "versusTextPerfectTimer": "Chronomètre parfait",
     "versusTextPerfectTimerInfo":
-      "Chaque joueur doit arrêter le chronomètre au plus près de 5,000 secondes sans voir le temps. Passez le téléphone entre les tours.",
+      "Chaque joueur doit arrêter en secret un chronomètre masqué le plus près possible de 5,000 secondes. Passez-vous le téléphone entre les tours."
+      " Le joueur qui s’en approche le plus gagne.",
     "versusTextPoker": "Poker à cinq cartes",
     "versusTextPokerDraw": "Confirmer la main",
     "versusTextPokerIntro": "Chacun reçoit cinq cartes et peut en échanger trois. La meilleure main gagne.",
@@ -14089,7 +14132,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ní leor!",
     "versusTextHighFive": "Cluiche Reflex duel",
     "versusTextHighFiveInfo":
-      "Coinnigh amach do lámha. Déan iarracht lámh an imreora eile a thapáil sula mbainfidh siad é. Athraigh róil tar éis gach iarracht.",
+      "Sínigí bhur lámha amach. Tá trí iarracht ag gach duine lámh an imreora eile a bhualadh go héadrom sula dtarraingíonn sé siar í. Malartaígí ró"
+      "il tar éis gach iarrachta.",
     "versusTextJokeDuel": "Duel joke dona",
     "versusTextJokeDuelInfo":
       "Tóg sealaíocht ag insint scéalta grinn amaideach gan gáire. Cailleann an chéad imreoir le gáire. Mura ndéanann ceachtar acu gáire, roghnaíonn"
@@ -14114,7 +14158,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Roinneann gach imreoir a scéal paranormal nó mistéireach is aisteach. Vótálann an grúpa don scéal is suntasaí.",
     "versusTextPerfectTimer": "Stopuaireadóir foirfe",
     "versusTextPerfectTimerInfo":
-      "Déanann gach imreoir iarracht rúnda lasc ama a stopadh ag 5.000 soicind go díreach. Cuir an fón idir casadh. Bhuaigh an gaire.",
+      "Caithfidh gach imreoir stopuaireadóir folaithe a stopadh faoi rún chomh gar agus is féidir do 5.000 soicind. Tabhair an fón ar aghaidh tar éi"
+      "s gach babhta. Buann an té is gaire don sprioc.",
     "versusTextPoker": "Poker Tarraing 5-Chárta",
     "versusTextPokerDraw": "Deimhnigh lámh",
     "versusTextPokerIntro":
@@ -14545,8 +14590,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Chan eil buileach!",
     "versusTextHighFive": "Geama reflex duel",
     "versusTextHighFiveInfo":
-      "Cùm a-mach do làmhan. Feuch ri tapadh air làmh a’ chluicheadair eile mus tarraing iad air falbh e. Atharraich dreuchdan às deidh gach oidhirp"
-      ".",
+      "Sìnibh ur làmhan a-mach. Tha trì oidhirpean aig gach duine làmh an neach eile a bheantainn mus tarraing iad air ais i. Atharraichibh dreuchda"
+      "n às dèidh gach oidhirp.",
     "versusTextJokeDuel": "Duel droch fealla-dhà",
     "versusTextJokeDuelInfo":
       "Gabh turas mu seach ag innse fealla-dhà gòrach gun a bhith a’ gàireachdainn. Bidh a 'chiad chluicheadair a' gàireachdainn a 'call. Mura dèan "
@@ -14574,8 +14619,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "dhtiche.",
     "versusTextPerfectTimer": "Stopwatch foirfe",
     "versusTextPerfectTimerInfo":
-      "Bidh gach cluicheadair gu dìomhair a’ feuchainn ri stad a chuir air timer aig dìreach 5.000 diogan. Cuir seachad am fòn eadar tionndadh. Bidh"
-      " an fheadhainn as fhaisge a 'buannachadh.",
+      "Feumaidh gach cluicheadair stad a chur air stad-uaireadair falaichte ann an dìomhaireachd, cho faisg ’s a ghabhas air 5.000 diogan. Thoiribh "
+      "am fòn seachad eadar gach turas. Buannaichidh am fear as fhaisge air an targaid.",
     "versusTextPoker": "Poker tarraing 5-cairt",
     "versusTextPokerDraw": "Dearbhaich làmh",
     "versusTextPokerIntro":
@@ -15004,7 +15049,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Fallaches!",
     "versusTextHighFive": "Duelo de reflexos",
     "versusTextHighFiveInfo":
-      "Estendede as mans. Tenta tocar a man da outra persoa antes de que a retire. Cambiade de papel despois de cada intento.",
+      "Estendede as mans. Cada persoa ten tres intentos para tocar a man da outra antes de que a retire. Cambiade de papel despois de cada intento.",
     "versusTextJokeDuel": "Duelo de chistes malos",
     "versusTextJokeDuelInfo":
       "Contade chistes parvos por quendas sen rir. Quen ría primeiro perde. Se ninguén ri, o grupo escolle o chiste máis gracioso.",
@@ -15029,7 +15074,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Cada persoa conta a súa historia paranormal ou misteriosa máis estraña. O grupo vota pola máis impresionante.",
     "versusTextPerfectTimer": "Cronómetro perfecto",
     "versusTextPerfectTimerInfo":
-      "Cada persoa tenta deter o cronómetro en segredo xusto aos 5,000 segundos. Pasade o móbil de quenda en quenda. Gaña quen máis se achegue.",
+      "Cada persoa debe deter en segredo un cronómetro oculto o máis preto posible dos 5,000 segundos. Pasade o móbil de quenda en quenda. Gaña quen"
+      " máis se achegue.",
     "versusTextPoker": "Póker de cinco cartas con descarte",
     "versusTextPokerDraw": "Confirmar a man",
     "versusTextPokerIntro": "Cada persoa recibe cinco cartas e pode cambiar ata tres. Gaña a mellor man. Pasade o móbil de quenda en quenda.",
@@ -15449,7 +15495,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Ehechauka che tarjeta",
     "versusTextHigherWrong": "¡Ndaha’éi ningo hekopete!",
     "versusTextHighFive": "Duelo reflejo rehegua",
-    "versusTextHighFiveInfo": "Eipyso nde po. Eñeha’ã embota ambue jugador po oipe’a mboyve hikuái. Embohasa umi rol peteĩteĩ ñeha’ã rire.",
+    "versusTextHighFiveInfo":
+      "Peipyso pende po. Peteĩteĩ oguereko mbohapy ñeha’ã opoko hag̃ua ambue ñembosaráihára póre oipe’a mboyve. Pemyengovia tembiapo peteĩteĩ ñeha’ã"
+      " rire.",
     "versusTextJokeDuel": "Duelo de broma vai",
     "versusTextJokeDuelInfo":
       "Peñeturna pemombeʼu hag̃ua umi broma tavy pepukaʼỹre. Pe primer jugador opukava’ekue operde. Ni peteĩva ndopukavýiramo, pe grúpo oiporavo pe "
@@ -15476,8 +15524,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Káda jugador okomparti hembiasakue paranormal térã misterioso iñextrañovéva. Ko grupo ovota tembiasa impresionantevéva rehe.",
     "versusTextPerfectTimer": "Cronómetro perfecto",
     "versusTextPerfectTimerInfo":
-      "Káda jugador oñeha’ã ñemiháme ojoko peteĩ temporizador exactamente 5.000 segundo-pe. Embohasa pe teléfono umi giro mbytépe. Pe hi’aguĩvéva og"
-      "ana.",
+      "Káda ñembosaráihára omombytava’erã ñemiháme pe aravoha ojehecha’ỹva 5.000 segúndogui hi’aguĩve hag̃ua. Pembohasa pumbyry opa rire peteĩteĩ it"
+      "úrno. Pe hi’aguĩvéva ogana.",
     "versusTextPoker": "5-Tarjeta Empate Poker rehegua",
     "versusTextPokerDraw": "Omoañete po",
     "versusTextPokerIntro":
@@ -15898,7 +15946,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "તદ્દન નથી!",
     "versusTextHighFive": "રીફ્લેક્સ દ્વંદ્વયુદ્ધ",
     "versusTextHighFiveInfo":
-      "તમારા હાથ બહાર રાખો. બીજા ખેલાડીના હાથને તેઓ ખેંચે તે પહેલાં તેને ટેપ કરવાનો પ્રયાસ કરો. દરેક પ્રયાસ પછી ભૂમિકાઓ બદલો.",
+      "હાથ લંબાવો. દરેકને સામેનો ખેલાડી હાથ ખેંચી લે તે પહેલાં તેનો હાથ અડવા માટે ત્રણ પ્રયત્ન મળે છે. દરેક પ્રયત્ન પછી ભૂમિકા બદલો.",
     "versusTextJokeDuel": "ખરાબ મજાક દ્વંદ્વયુદ્ધ",
     "versusTextJokeDuelInfo":
       "હસ્યા વિના મૂર્ખ જોક્સ કહેતા વળાંક લો. હસનાર પ્રથમ ખેલાડી હારી જાય છે. જો બંનેમાંથી કોઈ હસતું નથી, તો જૂથ સૌથી મનોરંજક પસંદ કરે છે.",
@@ -15922,7 +15970,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "દરેક ખેલાડી તેમની વિચિત્ર પેરાનોર્મલ અથવા રહસ્યમય વાર્તા શેર કરે છે. જૂથ સૌથી પ્રભાવશાળી વાર્તા માટે મત આપે છે.",
     "versusTextPerfectTimer": "પરફેક્ટ સ્ટોપવોચ",
     "versusTextPerfectTimerInfo":
-      "દરેક ખેલાડી ગુપ્ત રીતે બરાબર 5.000 સેકન્ડમાં ટાઈમર રોકવાનો પ્રયાસ કરે છે. ફોનને વળાંક વચ્ચે પસાર કરો. સૌથી નજીકની જીત.",
+      "દરેક ખેલાડીએ છુપાવેલી સ્ટોપવૉચને ગુપ્ત રીતે 5.000 સેકન્ડની શક્ય તેટલી નજીક અટકાવવી. દરેક વારા પછી ફોન આગળ આપો. લક્ષ્યની સૌથી નજીક પહોંચનાર જી"
+      "તે છે.",
     "versusTextPoker": "5-કાર્ડ ડ્રો પોકર",
     "versusTextPokerDraw": "હાથની પુષ્ટિ કરો",
     "versusTextPokerIntro": "દરેક ખેલાડીને પાંચ કાર્ડ મળે છે અને તે ત્રણ સુધી બદલી શકે છે. શ્રેષ્ઠ હાથ જીતે છે. ફોનને વળાંક વચ્ચે પસાર કરો.",
@@ -16344,7 +16393,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Nuna katina",
     "versusTextHigherWrong": "Ba sosai ba!",
     "versusTextHighFive": "Duel reflex",
-    "versusTextHighFiveInfo": "Rike hannuwanku. Yi ƙoƙarin taɓa hannun ɗayan ɗan wasan kafin su cire shi. Canja matsayi bayan kowane ƙoƙari.",
+    "versusTextHighFiveInfo":
+      "Miƙa hannuwanku. Kowa yana da damar gwadawa sau uku ya taɓa hannun abokin hamayyarsa kafin ya janye shi. Ku musanya matsayin ku bayan kowane "
+      "ƙoƙari.",
     "versusTextJokeDuel": "Mugun wargi duel",
     "versusTextJokeDuelInfo":
       "Juyowa yayi yana ba da dariya ba tare da dariya ba. Dan wasan da ya fara dariya ya rasa. Idan babu dariya, ƙungiyar ta zaɓi mafi ban dariya.",
@@ -16368,8 +16419,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "Kowane ɗan wasa yana ba da labarin ban mamaki ko ban mamaki. Ƙungiyar ta zaɓi labarin mafi ban sha'awa.",
     "versusTextPerfectTimer": "Cikakken agogon gudu",
     "versusTextPerfectTimerInfo":
-      "Kowane ɗan wasa yana ƙoƙarin tsayar da mai ƙidayar lokaci a asirce a cikin daƙiƙa 5.000 daidai. Wuce wayar tsakanin juyi. Mafi kusa yayi nasa"
-      "ra.",
+      "Kowane ɗan wasa zai tsayar da agogon awo da aka ɓoye a asirce, kusa da daƙiƙa 5.000 gwargwadon iko. A miƙa waya bayan kowace dama. Wanda ya f"
+      "i kusantar lokacin shi ne ya yi nasara.",
     "versusTextPoker": "5-Katin Zana Poker",
     "versusTextPokerDraw": "Tabbatar da hannu",
     "versusTextPokerIntro":
@@ -16784,7 +16835,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "תראה את הכרטיס שלי",
     "versusTextHigherWrong": "לֹא בְּדִיוּק!",
     "versusTextHighFive": "דו קרב רפלקס",
-    "versusTextHighFiveInfo": "הושט את ידיך. נסה להקיש על היד של השחקן השני לפני שהם מושכים אותה. החלף תפקידים לאחר כל ניסיון.",
+    "versusTextHighFiveInfo": "הושיטו את הידיים. לכל אחד יש שלושה ניסיונות לגעת ביד של היריב לפני שהוא מושך אותה. החליפו תפקידים אחרי כל ניסיון.",
     "versusTextJokeDuel": "דו קרב בדיחה גרועה",
     "versusTextJokeDuelInfo": "תחליפו לספר בדיחות מטופשות בלי לצחוק. השחקן הראשון שצוחק מפסיד. אם אף אחד לא צוחק, הקבוצה בוחרת את המצחיק ביותר.",
     "versusTextLightFalseStart": "התחלה כוזבת",
@@ -16804,7 +16855,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "סיפורים על נורמליים",
     "versusTextParanormalStoryDuelInfo": "כל שחקן חולק את הסיפור העל-נורמלי או המסתורי המוזר ביותר שלו. בקבוצה מצביעים לסיפור המרשים ביותר.",
     "versusTextPerfectTimer": "שעון עצר מושלם",
-    "versusTextPerfectTimerInfo": "כל שחקן מנסה בחשאי לעצור טיימר ב-5,000 שניות בדיוק. העבר את הטלפון בין פניות. הקרוב ביותר מנצח.",
+    "versusTextPerfectTimerInfo":
+      "כל שחקן צריך לעצור בחשאי שעון עצר מוסתר קרוב ככל האפשר ל־5.000 שניות. העבירו את הטלפון בין התורות. מי שמתקרב הכי הרבה מנצח.",
     "versusTextPoker": "פוקר משיכת 5 קלפים",
     "versusTextPokerDraw": "אשר את היד",
     "versusTextPokerIntro": "כל שחקן מקבל חמישה קלפים ויכול להחליף עד שלושה. היד הטובה ביותר מנצחת. העבר את הטלפון בין פניות.",
@@ -17228,7 +17280,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "काफी नहीं!",
     "versusTextHighFive": "पलटा द्वंद्वयुद्ध",
     "versusTextHighFiveInfo":
-      "अपने हाथ फैलाओ. दूसरे खिलाड़ी के हाथ को खींचने से पहले उसे थपथपाने का प्रयास करें। प्रत्येक प्रयास के बाद भूमिकाएँ बदलें।",
+      "अपने हाथ आगे बढ़ाएँ। हर खिलाड़ी को प्रतिद्वंद्वी का हाथ उसके हटाने से पहले छूने के तीन मौके मिलते हैं। हर कोशिश के बाद भूमिकाएँ बदलें।",
     "versusTextJokeDuel": "बुरा मजाक द्वंद्व",
     "versusTextJokeDuelInfo":
       "बारी-बारी से बिना हँसे मूर्खतापूर्ण चुटकुले सुनाएँ। सबसे पहले हंसने वाला खिलाड़ी हार जाता है। यदि कोई भी हँसता नहीं है, तो समूह सबसे मज़ेदार "
@@ -17253,7 +17305,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "प्रत्येक खिलाड़ी अपनी सबसे अजीब असाधारण या रहस्यमय कहानी साझा करता है। समूह सबसे प्रभावशाली कहानी के लिए वोट करता है।",
     "versusTextPerfectTimer": "उत्तम स्टॉपवॉच",
     "versusTextPerfectTimerInfo":
-      "प्रत्येक खिलाड़ी गुप्त रूप से एक टाइमर को ठीक 5,000 सेकंड पर रोकने का प्रयास करता है। फ़ोन को घुमावों के बीच पास करें. निकटतम जीतता है.",
+      "हर खिलाड़ी को छिपी हुई स्टॉपवॉच गुप्त रूप से 5.000 सेकंड के जितना करीब हो सके रोकनी है। हर बारी के बाद फ़ोन अगले खिलाड़ी को दें। लक्ष्य के सब"
+      "से करीब पहुँचने वाला जीतता है।",
     "versusTextPoker": "5-कार्ड ड्रा पोकर",
     "versusTextPokerDraw": "हाथ की पुष्टि करें",
     "versusTextPokerIntro":
@@ -17676,7 +17729,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ne sasvim!",
     "versusTextHighFive": "Refleksni dvoboj",
     "versusTextHighFiveInfo":
-      "Ispruži ruke. Pokušajte dodirnuti ruku drugog igrača prije nego što je povuku. Zamijenite uloge nakon svakog pokušaja.",
+      "Ispružite ruke. Svatko ima tri pokušaja da dodirne protivnikovu ruku prije nego što je povuče. Zamijenite uloge nakon svakog pokušaja.",
     "versusTextJokeDuel": "Dvoboj loše šale",
     "versusTextJokeDuelInfo":
       "Naizmjenično pričajte glupe viceve bez smijanja. Igrač koji se prvi nasmije gubi. Ako se nitko ne smije, grupa bira najsmješnijeg.",
@@ -17701,7 +17754,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Svaki igrač dijeli svoju najčudniju paranormalnu ili misterioznu priču. Grupa glasa za najdojmljiviju priču.",
     "versusTextPerfectTimer": "Savršena štoperica",
     "versusTextPerfectTimerInfo":
-      "Svaki igrač potajno pokušava zaustaviti mjerač vremena na točno 5.000 sekundi. Provucite telefon između redova. Najbliži pobjeđuje.",
+      "Svaki igrač mora potajno zaustaviti skrivenu štopericu što bliže vremenu od 5,000 sekundi. Nakon svakog poteza predajte mobitel drugom igraču"
+      ". Pobjeđuje onaj tko je najbliže cilju.",
     "versusTextPoker": "5-Card Draw poker",
     "versusTextPokerDraw": "Potvrdi ruku",
     "versusTextPokerIntro": "Svaki igrač dobiva pet karata i može zamijeniti do tri. Najbolja ruka pobjeđuje. Provucite telefon između redova.",
@@ -18126,7 +18180,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Moju kartu pokazać",
     "versusTextHigherWrong": "Bohužel wopak!",
     "versusTextHighFive": "Reakciski duel",
-    "versusTextHighFiveInfo": "Spytajće, so ruki druheho dótknyć, prjedy hač so preč sćehnje. Wuměńće róle.",
+    "versusTextHighFiveInfo":
+      "Wupřestrějće ruce. Kóždy ma tři pospyty, so ruki přećiwnika dótknyć, prjedy hač ju ćehnje wróćo. Wuměńće sej po kóždym pospyće róle.",
     "versusTextJokeDuel": "Špatny a žortny duel",
     "versusTextJokeDuelInfo":
       "Powědajće wotměnjejo špatne žorty, bjez toho zo byšće so smjeli. Štóž so najprjedy směje, přěhraje. Njesměje so nichtó, woli skupina najlóštn"
@@ -18148,7 +18203,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Paranormalne stawizny",
     "versusTextParanormalStoryDuelInfo": "Wobaj powědataj swoje najnjewšědniše paranormalne abo potajne stawizny. Skupina woli najbóle jimacu.",
     "versusTextPerfectTimer": "Perfektny stopowanski časnik",
-    "versusTextPerfectTimerInfo": "Kóždy spyta, njewidźomny stopowanski časnik po móžnosći dokładnje při 5,000 sekundach zadźeržeć. Saha handy dale.",
+    "versusTextPerfectTimerInfo":
+      "Kóždy hrajk ma potajkim schowany stopowanski časnik tak blisko kaž móžno pola 5,000 sekundach zastajić. Podajće po kóždym ćahu handy dale. Do"
+      "bywa tón, kiž je cilej najbliže.",
     "versusTextPoker": "Pjeć-kartowy poker",
     "versusTextPokerDraw": "Ruku wobkrućić",
     "versusTextPokerIntro": "Kóždy dóstanje pjeć kartkow a smě hač do tři wuměnić. Najlěpša ruka dobudźe.",
@@ -18563,7 +18620,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Montre kat mwen an",
     "versusTextHigherWrong": "Pa byen!",
     "versusTextHighFive": "Reflex lut",
-    "versusTextHighFiveInfo": "Lonje men ou. Eseye tape men lòt jwè a anvan yo retire l. Chanje wòl apre chak tantativ.",
+    "versusTextHighFiveInfo": "Lonje men nou. Chak moun gen twa tantativ pou touche men advèsè a anvan li rale l. Chanje wòl apre chak tantativ.",
     "versusTextJokeDuel": "Move duel blag",
     "versusTextJokeDuelInfo": "Tounen vin di blag enbesil san ri. Premye jwè ki ri pèdi. Si ni ri, gwoup la chwazi pi komik.",
     "versusTextLightFalseStart": "Fo kòmanse",
@@ -18585,7 +18642,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "Chak jwè pataje istwa paranormal oswa misterye ki pi etranj yo. Gwoup la vote pou istwa ki pi enpresyonan.",
     "versusTextPerfectTimer": "Chronomèt pafè",
     "versusTextPerfectTimerInfo":
-      "Chak jwè an kachèt eseye sispann yon revèy nan egzakteman 5.000 segonn. Pase telefòn nan ant vire. Ki pi pre a genyen.",
+      "Chak jwè dwe kanpe yon kwonomèt kache an kachèt, pi pre 5.000 segonn li kapab. Pase telefòn nan apre chak tou. Moun ki pi pre tan an genyen.",
     "versusTextPoker": "5-Kat Trase pokè",
     "versusTextPokerDraw": "Konfime men",
     "versusTextPokerIntro": "Chak jwè jwenn senk kat epi yo ka ranplase jiska twa. Pi bon men an genyen. Pase telefòn nan ant vire.",
@@ -19007,7 +19064,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Nem egészen!",
     "versusTextHighFive": "Reflex párbaj",
     "versusTextHighFiveInfo":
-      "Nyújtsa ki a kezét. Próbáld megütögetni a másik játékos kezét, mielőtt elhúzná. Minden próbálkozás után váltson szerepet.",
+      "Nyújtsátok ki a kezeteket. Mindenkinek három próbálkozása van megérinteni a másik kezét, mielőtt elhúzza. Minden próbálkozás után cseréljetek"
+      " szerepet.",
     "versusTextJokeDuel": "Rossz vicc párbaj",
     "versusTextJokeDuelInfo":
       "Mondjon ostoba vicceket felváltva nevetés nélkül. Az első játékos, aki nevet, veszít. Ha egyikük sem nevet, a csoport a legviccesebbet válasz"
@@ -19034,8 +19092,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Minden játékos megosztja a legfurcsább paranormális vagy titokzatos történetét. A csoport a leglenyűgözőbb történetre szavaz.",
     "versusTextPerfectTimer": "Tökéletes stopper",
     "versusTextPerfectTimerInfo":
-      "Minden játékos titokban megpróbálja leállítani az időzítőt pontosan 5000 másodpercnél. Adja át a telefont a fordulatok között. A legközelebbi"
-      " nyer.",
+      "Minden játékosnak titokban a lehető legközelebb kell megállítania a rejtett stoppert az 5,000 másodperchez. Minden kör után adjátok tovább a "
+      "telefont. Az nyer, aki a legközelebb kerül a célidőhöz.",
     "versusTextPoker": "Ötlapos cserélős póker",
     "versusTextPokerDraw": "Erősítse meg a kezét",
     "versusTextPokerIntro":
@@ -19459,7 +19517,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Ցույց տուր իմ քարտը",
     "versusTextHigherWrong": "Ոչ այնքան!",
     "versusTextHighFive": "Ռեֆլեքսային մենամարտ",
-    "versusTextHighFiveInfo": "Ձեռքերդ մեկնիր։ Փորձեք դիպչել մյուս խաղացողի ձեռքին, նախքան նրանք քաշեն այն: Փոխեք դերերը յուրաքանչյուր փորձից հետո:",
+    "versusTextHighFiveInfo":
+      "Մեկնեք ձեր ձեռքերը։ Յուրաքանչյուրն ունի երեք փորձ՝ դիպչելու մրցակցի ձեռքին, նախքան նա այն հետ կքաշի։ Ամեն փորձից հետո փոխվեք դերերով։",
     "versusTextJokeDuel": "Վատ կատակի մենամարտ",
     "versusTextJokeDuelInfo":
       "Հերթով պատմեք հիմար կատակներ՝ առանց ծիծաղելու: Առաջինը ծիծաղող խաղացողը պարտվում է: Եթե ​​ոչ մեկը չի ծիծաղում, ապա խումբն ընտրում է ամենազվար"
@@ -19486,7 +19545,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ն։",
     "versusTextPerfectTimer": "Կատարյալ վայրկյանաչափ",
     "versusTextPerfectTimerInfo":
-      "Յուրաքանչյուր խաղացող գաղտնի փորձում է կանգնեցնել ժամանակաչափը ուղիղ 5000 վայրկյանում: Անցեք հեռախոսը շրջադարձերի միջև: Ամենամոտը հաղթում է.",
+      "Յուրաքանչյուր խաղացող պետք է գաղտնի կանգնեցնի թաքնված վայրկենաչափը 5,000 վայրկյանին հնարավորինս մոտ։ Ամեն հերթից հետո հեռախոսը փոխանցեք հաջոր"
+      "դ խաղացողին։ Հաղթում է նա, ով ամենից շատ է մոտենում նպատակային ժամանակին։",
     "versusTextPoker": "5-Քարտի խաղարկություն պոկեր",
     "versusTextPokerDraw": "Հաստատեք ձեռքը",
     "versusTextPokerIntro":
@@ -19910,7 +19970,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Kurang tepat!",
     "versusTextHighFive": "Duel refleks",
     "versusTextHighFiveInfo":
-      "Ulurkan tanganmu. Cobalah untuk mengetuk tangan pemain lain sebelum mereka menariknya. Ganti peran setelah setiap upaya.",
+      "Ulurkan tangan kalian. Masing-masing punya tiga kesempatan untuk menyentuh tangan lawan sebelum ditarik. Bertukar peran setelah setiap percob"
+      "aan.",
     "versusTextJokeDuel": "Duel lelucon yang buruk",
     "versusTextJokeDuelInfo":
       "Bergiliran menceritakan lelucon konyol tanpa tertawa. Pemain pertama yang tertawa kalah. Jika tidak ada yang tertawa, kelompok memilih yang p"
@@ -19937,7 +19998,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Setiap pemain membagikan kisah paranormal atau misterius mereka yang paling aneh. Kelompok tersebut memilih cerita yang paling mengesankan.",
     "versusTextPerfectTimer": "Stopwatch yang sempurna",
     "versusTextPerfectTimerInfo":
-      "Setiap pemain diam-diam mencoba menghentikan pengatur waktu tepat 5.000 detik. Lewatkan telepon di antara belokan. Kemenangan terdekat.",
+      "Setiap pemain harus diam-diam menghentikan stopwatch tersembunyi sedekat mungkin dengan 5,000 detik. Berikan ponsel kepada pemain berikutnya "
+      "setiap berganti giliran. Pemain yang paling mendekati waktu target menang.",
     "versusTextPoker": "Poker Penarikan 5 Kartu",
     "versusTextPokerDraw": "Konfirmasikan tangan",
     "versusTextPokerIntro":
@@ -20360,7 +20422,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Gosi kaadị m",
     "versusTextHigherWrong": "Ọ bụghị nke ukwuu!",
     "versusTextHighFive": "Duel reflex",
-    "versusTextHighFiveInfo": "Setịpụ aka gị. Gbalịa ịpị aka onye ọkpụkpọ nke ọzọ tupu ha ebupụ ya. Gbanwee ọrụ mgbe mbọ ọ bụla gasịrị.",
+    "versusTextHighFiveInfo":
+      "Setịpụnụ aka unu. Onye ọ bụla nwere ohere atọ imetụ aka onye nke ọzọ tupu o wepụ ya. Gbanweenụ ọrụ mgbe mbọ ọ bụla gasịrị.",
     "versusTextJokeDuel": "Duel njakịrị ọjọọ",
     "versusTextJokeDuelInfo":
       "Tụgharịa n'otu n'otu na-akọ njakịrị nzuzu na-achịghị ọchị. Onye ọkpụkpọ mbụ na-achị ọchị efunahụ ya. Ọ bụrụ na ọ bụghị na-achị ọchị, otu ahụ "
@@ -20387,7 +20450,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Onye ọ bụla na-egwu egwu na-ekerịta akụkọ dị omimi ma ọ bụ ihe omimi ha kachasị njọ. Otu a na-atụ vootu maka akụkọ kacha adọrọ mmasị.",
     "versusTextPerfectTimer": "Oge elekere zuru oke",
     "versusTextPerfectTimerInfo":
-      "Onye ọkpụkpọ ọ bụla na-anwa na nzuzo ịkwụsị oge n'otu nkeji nkeji 5.000. Nyefee ekwentị n'etiti ntụgharị. Ndị kacha nso na-enweta mmeri.",
+      "Onye egwuregwu ọ bụla ga-akwụsị elekere nkwụsị e zoro ezo na nzuzo, nso dị ka o kwere mee na sekọnd 5.000. Nyefeenụ ekwentị mgbe oge onye ọ b"
+      "ụla gwụrụ. Onye kacha nso n’oge ahụ na-emeri.",
     "versusTextPoker": "5-Kaadị eserese Poker",
     "versusTextPokerDraw": "Kwenye aka",
     "versusTextPokerIntro":
@@ -20809,7 +20873,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ekki alveg!",
     "versusTextHighFive": "Reflex einvígi",
     "versusTextHighFiveInfo":
-      "Réttu út hendurnar. Reyndu að slá í hönd hins leikmannsins áður en þeir draga hana í burtu. Skiptu um hlutverk eftir hverja tilraun.",
+      "Réttið út hendurnar. Hvort ykkar fær þrjár tilraunir til að snerta hönd mótherjans áður en hann kippir henni undan. Skiptið um hlutverk eftir"
+      " hverja tilraun.",
     "versusTextJokeDuel": "Slæmt brandaraeinvígi",
     "versusTextJokeDuelInfo":
       "Skiptist á að segja kjánalega brandara án þess að hlæja. Fyrsti leikmaðurinn sem hlær tapar. Ef hvorugur hlær velur hópurinn þann skemmtilega"
@@ -20834,7 +20899,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Hver leikmaður deilir sinni undarlegu paranormal eða dularfullu sögu. Hópurinn greiðir atkvæði um áhrifamestu söguna.",
     "versusTextPerfectTimer": "Fullkomin skeiðklukka",
     "versusTextPerfectTimerInfo":
-      "Hver leikmaður reynir í leyni að stöðva tímamæli á nákvæmlega 5.000 sekúndum. Farðu með símann á milli beygja. Sá sem er næst vinnur.",
+      "Hver leikmaður þarf að stöðva falda skeiðklukku í laumi eins nálægt 5,000 sekúndum og hægt er. Réttið næsta leikmanni símann eftir hverja umf"
+      "erð. Sá sem kemst næst markinu vinnur.",
     "versusTextPoker": "5 Card Draw Póker",
     "versusTextPokerDraw": "Staðfestu hönd",
     "versusTextPokerIntro": "Hver leikmaður fær fimm spil og getur skipt út að þremur spilum. Besta höndin vinnur. Farðu með símann á milli beygja.",
@@ -21250,7 +21316,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Mostra la mia carta",
     "versusTextHigherWrong": "Sbagliato!",
     "versusTextHighFive": "Duello di riflessi",
-    "versusTextHighFiveInfo": "Provate a toccare la mano avversaria prima che venga ritirata. Scambiatevi i ruoli.",
+    "versusTextHighFiveInfo":
+      "Tendete le mani. Ognuno ha tre tentativi per toccare la mano dell’avversario prima che la ritiri. Scambiatevi i ruoli dopo ogni tentativo.",
     "versusTextJokeDuel": "Sfida di barzellette brutte",
     "versusTextJokeDuelInfo":
       "Raccontate a turno barzellette brutte senza ridere. Il primo che ride perde. Se nessuno ride, il gruppo sceglie la più divertente.",
@@ -21273,7 +21340,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "Ognuno racconta la propria storia più misteriosa o paranormale. Il gruppo sceglie quella più sorprendente.",
     "versusTextPerfectTimer": "Cronometro perfetto",
     "versusTextPerfectTimerInfo":
-      "Ogni giocatore deve fermare il cronometro il più vicino possibile a 5,000 secondi senza vedere il tempo. Passatevi il telefono.",
+      "Ogni giocatore deve fermare in segreto un cronometro nascosto il più vicino possibile a 5,000 secondi. Passatevi il telefono tra un turno e l"
+      "’altro. Vince chi si avvicina di più.",
     "versusTextPoker": "Poker a cinque carte",
     "versusTextPokerDraw": "Conferma mano",
     "versusTextPokerIntro": "Ogni giocatore riceve cinque carte e ne può cambiare tre. Vince la mano migliore.",
@@ -21681,7 +21749,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "自分のカードを見る",
     "versusTextHigherWrong": "残念！",
     "versusTextHighFive": "反射神経対決",
-    "versusTextHighFiveInfo": "両手を前に出そう。相手が手を引く前にタッチできるか挑戦！1回ごとに攻守を交代します。",
+    "versusTextHighFiveInfo": "両手を前に出します。相手が手を引く前にタッチするチャンスは1人3回です。1回ごとに攻守を交代します。",
     "versusTextJokeDuel": "ダジャレ対決",
     "versusTextJokeDuelInfo": "交互にくだらないジョークを言い、笑わずに耐えよう。先に笑った人の負け。2人とも笑わなければ、グループが一番面白かった人を選びます。",
     "versusTextLightFalseStart": "フライング",
@@ -21701,7 +21769,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "心霊体験対決",
     "versusTextParanormalStoryDuelInfo": "それぞれ、とびきり不思議な体験や心霊体験を語ろう。グループがより印象的だった話に投票します。",
     "versusTextPerfectTimer": "ぴったりストップウォッチ",
-    "versusTextPerfectTimerInfo": "順番にスマホを渡し、画面に表示されないタイマーをちょうど5.000秒で止めよう。5秒に最も近い人の勝ち。",
+    "versusTextPerfectTimerInfo": "各プレイヤーは、表示されないストップウォッチを5.000秒にできるだけ近いところでこっそり止めます。自分の番が終わったらスマホを次の人に渡します。目標の時間に最も近い人の勝ちです。",
     "versusTextPoker": "5枚ドローポーカー",
     "versusTextPokerDraw": "手札を確定",
     "versusTextPokerIntro": "各プレイヤーに5枚のカードが配られ、最大3枚まで交換できます。最も強い役の人が勝ち。手番ごとにスマホを渡してください。",
@@ -22114,7 +22182,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Tampilake kertuku",
     "versusTextHigherWrong": "Ora cukup!",
     "versusTextHighFive": "Duel refleks",
-    "versusTextHighFiveInfo": "Tancepake tanganmu. Coba tutul tangane pemain liyane sadurunge ditarik. Ganti peran sawise saben nyoba.",
+    "versusTextHighFiveInfo":
+      "Ulurna tanganmu. Saben pemain nduwe telung kesempatan kanggo ndemek tangane lawan sadurunge ditarik. Ijolan peran saben rampung nyoba.",
     "versusTextJokeDuel": "Duel guyon ala",
     "versusTextJokeDuelInfo":
       "Gilir-gilir guyonan konyol tanpa ngguyu. Pamuter pisanan sing ngguyu kalah. Yen ora ngguyu, grup milih sing paling lucu.",
@@ -22140,7 +22209,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Saben pemain nuduhake crita paranormal utawa misterius sing paling aneh. Klompok kasebut milih crita sing paling nyengsemake.",
     "versusTextPerfectTimer": "Stopwatch sampurna",
     "versusTextPerfectTimerInfo":
-      "Saben pemain meneng-menengan nyoba kanggo mungkasi timer ing persis 5.000 detik. Pass telpon antarane giliran. Sing paling cedhak menang.",
+      "Saben pemain kudu mandhegake stopwatch sing didhelikake kanthi meneng-menengan, sacedhake wektu 5,000 detik. Wenehake HP menyang pemain saban"
+      "jure sawise giliranmu. Sing paling cedhak karo wektu target menang.",
     "versusTextPoker": "5-Card Draw poker",
     "versusTextPokerDraw": "Konfirmasi tangan",
     "versusTextPokerIntro":
@@ -22563,7 +22633,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "არა მთლად!",
     "versusTextHighFive": "რეფლექსური დუელი",
     "versusTextHighFiveInfo":
-      "გაშალე ხელები. სცადეთ დააჭიროთ მეორე მოთამაშის ხელს, სანამ ის არ გაიყვანს მას. შეცვალეთ როლები ყოველი მცდელობის შემდეგ.",
+      "გაიწოდეთ ხელები. თითოეულს სამი ცდა აქვს, რომ მოწინააღმდეგის ხელს შეეხოს, სანამ ის ხელს გასწევს. ყოველი ცდის შემდეგ როლები გაცვალეთ.",
     "versusTextJokeDuel": "ცუდი ხუმრობის დუელი",
     "versusTextJokeDuelInfo":
       "მორიგეობით თქვით სულელური ხუმრობები სიცილის გარეშე. პირველი მოთამაშე, ვინც იცინის, კარგავს. თუ არც ერთი არ იცინის, ჯგუფი ირჩევს ყველაზე მხიარ"
@@ -22590,7 +22660,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "თითოეული მოთამაშე იზიარებს თავის უცნაურ პარანორმალურ ან იდუმალ ისტორიას. ჯგუფი ხმას აძლევს ყველაზე შთამბეჭდავ ისტორიას.",
     "versusTextPerfectTimer": "იდეალური წამზომი",
     "versusTextPerfectTimerInfo":
-      "თითოეული მოთამაშე ფარულად ცდილობს შეაჩეროს ტაიმერი ზუსტად 5000 წამში. გადაიტანეთ ტელეფონი მოხვევებს შორის. უახლოესი იმარჯვებს.",
+      "თითოეულმა მოთამაშემ ფარულად უნდა გააჩეროს დამალული წამზომი 5,000 წამთან რაც შეიძლება ახლოს. ყოველი სვლის შემდეგ ტელეფონი შემდეგ მოთამაშეს გად"
+      "აეცით. იმარჯვებს ის, ვინც სამიზნე დროს ყველაზე მეტად მიუახლოვდება.",
     "versusTextPoker": "5-კარტიანი პოკერი",
     "versusTextPokerDraw": "დაადასტურეთ ხელი",
     "versusTextPokerIntro":
@@ -23011,7 +23082,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Мүлдем емес!",
     "versusTextHighFive": "Рефлекстік дуэль",
     "versusTextHighFiveInfo":
-      "Қолдарыңызды созыңыз. Басқа ойыншының қолын тартып алмас бұрын оны түртіп көріңіз. Әр әрекеттен кейін рөлдерді ауыстырыңыз.",
+      "Қолдарыңызды созыңыздар. Әр ойыншыға қарсыласы қолын тартып алғанша, оның қолына тиюге үш мүмкіндік беріледі. Әр әрекеттен кейін рөлдерді ауы"
+      "стырыңыздар.",
     "versusTextJokeDuel": "Жаман әзіл дуэлі",
     "versusTextJokeDuelInfo":
       "Take turns telling silly jokes without laughing. The first player to laugh loses. Екеуі де күлмесе, топ ең көңілдісін таңдайды.",
@@ -23036,7 +23108,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Әрбір ойыншы өзінің ең оғаш паранормальды немесе жұмбақ оқиғасымен бөліседі. The group votes for the most impressive story.",
     "versusTextPerfectTimer": "Керемет секундомер",
     "versusTextPerfectTimerInfo":
-      "Әрбір ойыншы жасырын түрде таймерді дәл 5000 секундта тоқтатуға тырысады. Телефонды бұрылыстар арасында өткізіңіз. Ең жақыны жеңеді.",
+      "Әр ойыншы жасырын секундомерді 5,000 секундқа барынша жақын уақытта құпия түрде тоқтатуы керек. Әр кезектен кейін телефонды келесі ойыншыға б"
+      "еріңіздер. Мақсатты уақытқа ең жақын ойыншы жеңеді.",
     "versusTextPoker": "5 картаны тарту покері",
     "versusTextPokerDraw": "Қолды растау",
     "versusTextPokerIntro":
@@ -23467,8 +23540,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Taamaanngilaq!",
     "versusTextHighFive": "Refleks-duel",
     "versusTextHighFiveInfo":
-      "Aqqanillit tigujuk. Misilittakkit allap sungiusaasuata assaanik tappiffiginiarlugu, taakku aallarunneqannginneranni. Misilitsinnerit ataasiak"
-      "kaat kingorna rollerinik allanngortitsisarneq.",
+      "Assasi isaassigit. Tamassi pingasoriarlusi misiliisinnaavusi unammillertip assaa attussallugu, assani tunuartinnginnerani. Misiliinerit tamaa"
+      "sa paarlaattaritsi.",
     "versusTextJokeDuel": "Ajortumik pissanganartumik duel",
     "versusTextJokeDuelInfo":
       "Oqaluttuarisaarneq sianiitsorpalaartoq qinngasaarineq ajorlugu. Timersortoq siulleq qinngasaartoq ajugaavoq. Arlaannaalluunniit qinngasaarpat"
@@ -23497,8 +23570,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "erpaaq qinersisarpaa.",
     "versusTextPerfectTimer": "Stopur perfekt",
     "versusTextPerfectTimerInfo":
-      "Arsaattartut ataasiakkaat isertortumik timer-imik eqqortumik 5.000 sekundinik unitsitsiniarsaripput. Telefoni snur-it akornanni passeruk. Qan"
-      "innerpaaq ajugaavoq.",
+      "Pinnguaqataasoq kinaluunniit sekundilersuut takuneqarsinnaanngitsoq isertortumik 5,000 sekundinut sapinngisamik qanittumi unitsissavaa. Tulli"
+      "nnguuttumut telefoni tunniussiuk. Piffissamut qaninnerpaaq ajugaavoq.",
     "versusTextPoker": "5-Kort-imik unammineq Poker",
     "versusTextPokerDraw": "Uppernarsaruk hånd",
     "versusTextPokerIntro":
@@ -23906,7 +23979,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "Chito tugul kong'alal ng'alekab tuguk che ma kigen. Bik alak kolewen ng'alek che mie.",
     "versusTextPerfectTimer": "Sait ne mie",
     "versusTextPerfectTimerInfo":
-      "Chito tugul kochob tar sait en 5.000 s ne ma ki geer. Gon simoit en chito ne isibu. Chito ne konyo 5.000 s ne mie nyoru.",
+      "Chito tugul kochob tar sait ne ma ki geer en ung’ot ne konyo 5.000 s ne mie. Gon simoit en chito ne isibu. Chito ne konyo 5.000 s ne mie nyor"
+      "u.",
     "versusTextPoker": "Poker nebo karatak mut",
     "versusTextPokerDraw": "Yan karatak",
     "versusTextPokerIntro": "Chito tugul kotinye karatak mut ak imuch kowal somok. Karatak che mie nyoru. Gon simoit en chito ne isibu.",
@@ -24003,7 +24077,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherLowerInfo":
       "Ogonegei simet en urorosiek. Chito tugul kotokyi konyil 5 kole karat ne isibu ko bo baraak anan ng'wony kosir karat ne mi. As ko karat ne bo "
       "baraak kosir tugul. Ne itokyi ko litit konyil che chang' kosir chito age ko ibelisyei.",
-    "versusTextHighFiveInfo": "Ochuul eunekwok. Tem isapsap eutab chito age kotomo konem eunnyi. Owal boisiosiek ye katar uroret age tugul.",
+    "versusTextHighFiveInfo":
+      "Ochuul eunekwok. Chito tugul tinye uroret somok isapsap eutab chito age kotomo konem eunnyi. Owal boisiosiek ye katar uroret age tugul.",
     "versusTextJokeDuelInfo":
       "Omwa ng'alek che ya che mile bik, agenge agenge, amaorori. Ye irori kotomo korori chito age, ibelisyei chito age. Ye ma rori chito en ichek a"
       "eng', kolewen bik alak ng'alek che kimil bik kosir che alak.",
@@ -24385,7 +24460,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "បង្ហាញកាតរបស់ខ្ញុំ",
     "versusTextHigherWrong": "មិន​មែន​ទេ!",
     "versusTextHighFive": "ការតស៊ូឆ្លុះបញ្ចាំង",
-    "versusTextHighFiveInfo": "កាន់ដៃរបស់អ្នក។ ព្យាយាមប៉ះដៃអ្នកលេងផ្សេងទៀត មុនពេលពួកគេទាញវាចេញ។ ប្តូរតួនាទីបន្ទាប់ពីការព្យាយាមនីមួយៗ។",
+    "versusTextHighFiveInfo": "លាតដៃរបស់អ្នក។ ម្នាក់ៗមានឱកាសបីដងដើម្បីប៉ះដៃគូប្រកួតមុនពេលគូប្រកួតដកដៃចេញ។ ប្ដូរតួនាទីបន្ទាប់ពីការសាកល្បងម្តងៗ។",
     "versusTextJokeDuel": "រឿងកំប្លែងអាក្រក់",
     "versusTextJokeDuelInfo": "ប្តូរវេននិយាយរឿងកំប្លែងបែបឆ្កួតៗដោយមិនសើច។ អ្នកលេងដំបូងដែលសើចចាញ់។ បើមិនសើចទេ ក្រុមជ្រើសរើសរឿងកំប្លែងបំផុត។",
     "versusTextLightFalseStart": "ការចាប់ផ្តើមមិនពិត",
@@ -24407,7 +24482,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo":
       "អ្នកលេងម្នាក់ៗចែករំលែករឿងរ៉ាវចម្លែកៗ ឬអាថ៌កំបាំងបំផុតរបស់ពួកគេ។ ក្រុមបោះឆ្នោតឱ្យរឿងដែលគួរឱ្យចាប់អារម្មណ៍បំផុត។",
     "versusTextPerfectTimer": "នាឡិកាបញ្ឈប់ល្អឥតខ្ចោះ",
-    "versusTextPerfectTimerInfo": "អ្នកលេងម្នាក់ៗព្យាយាមបញ្ឈប់កម្មវិធីកំណត់ម៉ោងយ៉ាងសម្ងាត់ត្រឹម 5.000 វិនាទី។ ហុចទូរស័ព្ទនៅចន្លោះវេន។ ជិតបំផុតឈ្នះ។",
+    "versusTextPerfectTimerInfo":
+      "អ្នកលេងម្នាក់ៗត្រូវបញ្ឈប់នាឡិកាចាប់ពេលដែលលាក់ទុកដោយសម្ងាត់ ឱ្យជិត 5.000 វិនាទីតាមដែលអាចធ្វើបាន។ ហុចទូរសព្ទទៅអ្នកបន្ទាប់ក្រោយចប់វេននីមួយៗ។ អ្ន"
+      "កដែលបានជិតពេលគោលដៅបំផុតជាអ្នកឈ្នះ។",
     "versusTextPoker": "5- ការចាប់ឆ្នោតបៀ Poker",
     "versusTextPokerDraw": "បញ្ជាក់ដៃ",
     "versusTextPokerIntro": "អ្នកលេងម្នាក់ៗទទួលបានប្រាំសន្លឹក ហើយអាចជំនួសបានរហូតដល់បីសន្លឹក។ ដៃល្អបំផុតឈ្នះ។ ហុចទូរស័ព្ទនៅចន្លោះវេន។",
@@ -24831,7 +24908,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "ಸಾಕಷ್ಟು ಅಲ್ಲ!",
     "versusTextHighFive": "ಪ್ರತಿಫಲಿತ ದ್ವಂದ್ವಯುದ್ಧ",
     "versusTextHighFiveInfo":
-      "ನಿಮ್ಮ ಕೈಗಳನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ. ಇತರ ಆಟಗಾರರು ಅದನ್ನು ಎಳೆಯುವ ಮೊದಲು ಅವರ ಕೈಯನ್ನು ಟ್ಯಾಪ್ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ. ಪ್ರತಿ ಪ್ರಯತ್ನದ ನಂತರ ಪಾತ್ರಗಳನ್ನು ಬದಲಾಯಿಸಿ.",
+      "ಕೈಗಳನ್ನು ಚಾಚಿ. ಎದುರಾಳಿ ಕೈಯನ್ನು ಹಿಂದಕ್ಕೆ ಎಳೆಯುವ ಮುನ್ನ ಅದನ್ನು ಮುಟ್ಟಲು ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ಮೂರು ಅವಕಾಶಗಳಿವೆ. ಪ್ರತಿ ಪ್ರಯತ್ನದ ನಂತರ ಪಾತ್ರಗಳನ್ನು ಬದಲಿಸಿ.",
     "versusTextJokeDuel": "ಕೆಟ್ಟ ಜೋಕ್ ದ್ವಂದ್ವಯುದ್ಧ",
     "versusTextJokeDuelInfo":
       "ನಗದೆ ಸಿಲ್ಲಿ ಜೋಕ್‌ಗಳನ್ನು ಹೇಳುವ ಸರದಿಯನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ. ನಗುವ ಮೊದಲ ಆಟಗಾರ ಸೋಲುತ್ತಾನೆ. ಇಬ್ಬರೂ ನಗದಿದ್ದರೆ, ಗುಂಪು ತಮಾಷೆಯನ್ನು ಆರಿಸಿಕೊಳ್ಳುತ್ತದೆ.",
@@ -24856,8 +24933,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ಪ್ರತಿಯೊಬ್ಬ ಆಟಗಾರನು ತನ್ನ ವಿಚಿತ್ರವಾದ ಅಧಿಸಾಮಾನ್ಯ ಅಥವಾ ನಿಗೂಢ ಕಥೆಯನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತಾನೆ. ಗುಂಪು ಅತ್ಯಂತ ಪ್ರಭಾವಶಾಲಿ ಕಥೆಗೆ ಮತ ಹಾಕುತ್ತದೆ.",
     "versusTextPerfectTimer": "ಪರಿಪೂರ್ಣ ಸ್ಟಾಪ್‌ವಾಚ್",
     "versusTextPerfectTimerInfo":
-      "ಪ್ರತಿ ಆಟಗಾರನು ನಿಖರವಾಗಿ 5.000 ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಟೈಮರ್ ಅನ್ನು ನಿಲ್ಲಿಸಲು ರಹಸ್ಯವಾಗಿ ಪ್ರಯತ್ನಿಸುತ್ತಾನೆ. ತಿರುವುಗಳ ನಡುವೆ ಫೋನ್ ಅನ್ನು ರವಾನಿಸಿ. ಹತ್ತಿರದ ಗೆಲುವ"
-      "ುಗಳು.",
+      "ಪ್ರತಿ ಆಟಗಾರನು ಮರೆಯಾಗಿರುವ ಸ್ಟಾಪ್‌ವಾಚ್ ಅನ್ನು ರಹಸ್ಯವಾಗಿ 5.000 ಸೆಕೆಂಡುಗಳಿಗೆ ಸಾಧ್ಯವಾದಷ್ಟು ಸಮೀಪದಲ್ಲಿ ನಿಲ್ಲಿಸಬೇಕು. ಪ್ರತಿ ಸರದಿಯ ನಂತರ ಫೋನ್ ಅನ್ನು ಮುಂದಿ"
+      "ನ ಆಟಗಾರನಿಗೆ ಕೊಡಿ. ಗುರಿಗೆ ಅತಿ ಸಮೀಪ ಬಂದವರು ಗೆಲ್ಲುತ್ತಾರೆ.",
     "versusTextPoker": "5-ಕಾರ್ಡ್ ಡ್ರಾ ಪೋಕರ್",
     "versusTextPokerDraw": "ಕೈಯನ್ನು ದೃಢೀಕರಿಸಿ",
     "versusTextPokerIntro":
@@ -25269,7 +25346,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "내 카드 보기",
     "versusTextHigherWrong": "아쉽네요!",
     "versusTextHighFive": "반사 신경 대결",
-    "versusTextHighFiveInfo": "손을 앞으로 내밀고 상대가 손을 빼기 전에 손등을 치세요. 시도할 때마다 역할을 바꿉니다.",
+    "versusTextHighFiveInfo": "손을 내미세요. 상대가 손을 빼기 전에 그 손을 터치할 기회가 각자 세 번씩 있습니다. 시도할 때마다 역할을 바꾸세요.",
     "versusTextJokeDuel": "썰렁한 농담 대결",
     "versusTextJokeDuelInfo": "번갈아 우스운 농담을 하되 웃지 마세요. 먼저 웃는 사람이 집니다. 아무도 웃지 않으면 그룹이 가장 웃긴 농담을 고릅니다.",
     "versusTextLightFalseStart": "부정 출발",
@@ -25289,7 +25366,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "초자연 현상 이야기",
     "versusTextParanormalStoryDuelInfo": "각자 가장 신기한 초자연적 경험이나 미스터리 이야기를 들려주세요. 그룹이 가장 인상적인 이야기를 투표로 뽑습니다.",
     "versusTextPerfectTimer": "정확한 초시계",
-    "versusTextPerfectTimerInfo": "각자 비밀리에 타이머를 정확히 5.000초에 멈춰 보세요. 차례마다 휴대전화를 넘겨줍니다. 목표 시간에 가장 가까운 사람이 승리합니다.",
+    "versusTextPerfectTimerInfo": "각자 보이지 않는 초시계를 몰래 5.000초에 최대한 가깝게 멈추세요. 차례가 끝나면 휴대폰을 다음 사람에게 넘기세요. 목표 시간에 가장 가까운 사람이 이깁니다.",
     "versusTextPoker": "5장 드로 포커",
     "versusTextPokerDraw": "패 확정",
     "versusTextPokerIntro": "각자 카드 5장을 받고 최대 3장을 교체할 수 있습니다. 가장 높은 족보가 승리합니다. 차례마다 휴대전화를 넘겨주세요.",
@@ -25699,7 +25776,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "एकदम न्हय!",
     "versusTextHighFive": "रिफ्लेक्स द्वंद्वयुध्द",
     "versusTextHighFiveInfo":
-      "हात फुडें करात. दुसऱ्या खेळगड्याच्या हाताक तांणी ओडून घेवचे पयलीं ताका टॅप करपाचो यत्न करचो. दर एका यत्न उपरांत भुमिका बदलप.",
+      "हात फुडें करात. प्रतिस्पर्धी हात फाटीं घेचे पयलीं ताच्या हाताक हात लावपाक दरेकाक तीन प्रयत्न मेळटात. दर प्रयत्ना उपरांत भूमिका बदलात.",
     "versusTextJokeDuel": "वायट विनोद द्वंद्वयुध्द",
     "versusTextJokeDuelInfo":
       "हांसनासतना वळेरेन मूर्खपणाचीं विनोदां सांगप. हांसपी पयलो खेळगडो हारता. दोगांय मदीं हांसप ना जाल्यार पंगड सगळ्यांत मजेशीर निवडटा.",
@@ -25723,7 +25800,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "दरेक खेळगडो आपली सगळ्यांत विचित्र परासामान्य वा गूढ कथा सांगता. सगळ्यांत प्रभावी काणयेक हो पंगड मतदान करता.",
     "versusTextPerfectTimer": "परिपूर्ण स्टॉपवॉच",
     "versusTextPerfectTimerInfo":
-      "दरेक खेळगडो गुप्तपणान एक टाइमर सारको 5.000 सेकंदांचेर थांबवपाचो यत्न करता. वळीं मदीं फोन पास करचो. सगळ्यांत लागींचो जैतिवंत जाता.",
+      "दर खेळगड्यान लिपयल्लें स्टॉपवॉच गुपीतपणान 5.000 सेकंदांक शक्य तितलें लागीं थांबोवचें. दर पाळी उपरांत फोन फुडल्या खेळगड्याक दिवचो. लक्ष्य वेळे"
+      "क सगळ्यांत लागीं पावपी जिखता.",
     "versusTextPoker": "5-कार्ड ड्रॉ पोकर",
     "versusTextPokerDraw": "हाताची खात्री करात",
     "versusTextPokerIntro":
@@ -26145,7 +26223,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Анча эмес!",
     "versusTextHighFive": "Рефлекстик дуэл",
     "versusTextHighFiveInfo":
-      "Колуңду сун. Башка оюнчунун колун тартып алардан мурун аны таптаганга аракет кылыңыз. Ар бир аракеттен кийин ролдорду алмаштырыңыз.",
+      "Колуңарды сунгула. Ар бир оюнчунун атаандашы колун тартып алганга чейин анын колуна тийүүгө үч аракети бар. Ар бир аракеттен кийин ролдорду а"
+      "лмаштыргыла.",
     "versusTextJokeDuel": "Жаман тамаша дуэл",
     "versusTextJokeDuelInfo":
       "Кезектешип күлбөй келесоо тамашаларды айткыла. Биринчи күлгөн оюнчу утулуп калат. Экөө тең күлбөсө, топ эң күлкүлүүсүн тандайт.",
@@ -26170,7 +26249,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Ар бир оюнчу өзүнүн эң таң калыштуу паранормалдуу же сырдуу окуясы менен бөлүшөт. Топ эң таасирдүү окуяга добуш берет.",
     "versusTextPerfectTimer": "Perfect секундомер",
     "versusTextPerfectTimerInfo":
-      "Ар бир оюнчу жашыруун түрдө таймерди 5000 секундада токтотууга аракет кылат. Бурулуштардын ортосунда телефонду өткөрүңүз. Эң жакыны жеңет.",
+      "Ар бир оюнчу жашыруун секундомерди 5,000 секундга мүмкүн болушунча жакын токтотушу керек. Ар бир кезектен кийин телефонду кийинки оюнчуга бер"
+      "гиле. Максатка эң жакын келген оюнчу жеңет.",
     "versusTextPoker": "5-карталуу покер",
     "versusTextPokerDraw": "Колду ырастоо",
     "versusTextPokerIntro":
@@ -26588,7 +26668,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "ສະແດງບັດຂອງຂ້ອຍ",
     "versusTextHigherWrong": "ບໍ່ຂ້ອນຂ້າງ!",
     "versusTextHighFive": "ດວຍສະທ້ອນ",
-    "versusTextHighFiveInfo": "ຖືມືຂອງເຈົ້າອອກ. ພະຍາຍາມແຕະມືຂອງຜູ້ນອື່ນກ່ອນທີ່ພວກເຂົາຈະດຶງມັນອອກໄປ. ປ່ຽນບົດບາດຫຼັງຈາກຄວາມພະຍາຍາມແຕ່ລະຄັ້ງ.",
+    "versusTextHighFiveInfo": "ຍື່ນມືອອກມາ. ແຕ່ລະຄົນມີສາມໂອກາດແຕະມືຄູ່ແຂ່ງກ່ອນທີ່ອີກຝ່າຍຈະຊັກມືກັບ. ສະຫຼັບບົດບາດຫຼັງການລອງແຕ່ລະຄັ້ງ.",
     "versusTextJokeDuel": "duel ຕະຫລົກບໍ່ດີ",
     "versusTextJokeDuelInfo": "ຫັນປ່ຽນເລື່ອງຕະຫລົກໂງ່ໆໂດຍບໍ່ຕ້ອງຫົວ. ຜູ້ນທໍາອິດທີ່ຫົວເລາະສູນເສຍ. ຖ້າບໍ່ຫົວເລາະ, ກຸ່ມເລືອກທີ່ມ່ວນທີ່ສຸດ.",
     "versusTextLightFalseStart": "ການເລີ່ມຕົ້ນທີ່ບໍ່ຖືກຕ້ອງ",
@@ -26610,7 +26690,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo":
       "ຜູ້ນແຕ່ລະຄົນແບ່ງປັນເລື່ອງແປກປະຫລາດຫຼືຄວາມລຶກລັບຂອງເຂົາເຈົ້າ. ກຸ່ມລົງຄະແນນສຽງສໍາລັບເລື່ອງທີ່ຫນ້າປະທັບໃຈທີ່ສຸດ.",
     "versusTextPerfectTimer": "ໂມງຈັບເວລາທີ່ສົມບູນແບບ",
-    "versusTextPerfectTimerInfo": "ຜູ້ຫຼິ້ນແຕ່ລະຄົນພະຍາຍາມຢຸດເຄື່ອງຈັບເວລາຢ່າງລັບໆຢູ່ທີ່ 5,000 ວິນາທີ. ຜ່ານໂທລະສັບລະຫວ່າງລ້ຽວ. ຊະນະທີ່ໃກ້ທີ່ສຸດ.",
+    "versusTextPerfectTimerInfo":
+      "ຜູ້ຫຼິ້ນແຕ່ລະຄົນຕ້ອງຢຸດໂມງຈັບເວລາທີ່ເຊື່ອງໄວ້ຢ່າງລັບໆ ໃຫ້ໃກ້ 5.000 ວິນາທີທີ່ສຸດ. ສົ່ງໂທລະສັບໃຫ້ຄົນຕໍ່ໄປເມື່ອຈົບຮອບຂອງຕົນ. ຄົນທີ່ໃກ້ເວລາເປົ້າໝ"
+      "າຍທີ່ສຸດຊະນະ.",
     "versusTextPoker": "5-ບັດແຕ້ມ Poker",
     "versusTextPokerDraw": "ຢືນຢັນມື",
     "versusTextPokerIntro": "ຜູ້ນແຕ່ລະຄົນໄດ້ຮັບຫ້າບັດແລະສາມາດທົດແທນໄດ້ເຖິງສາມ. ມືທີ່ດີທີ່ສຸດຊະນະ. ຜ່ານໂທລະສັບລະຫວ່າງລ້ຽວ.",
@@ -27033,7 +27115,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ne visai!",
     "versusTextHighFive": "Refleksinė dvikova",
     "versusTextHighFiveInfo":
-      "Ištiesk rankas. Pabandykite bakstelėti kito žaidėjo ranką, kol jis ją atitraukia. Keiskite vaidmenis po kiekvieno bandymo.",
+      "Ištieskite rankas. Kiekvienas turi tris bandymus paliesti varžovo ranką, kol šis jos neatitraukė. Po kiekvieno bandymo apsikeiskite vaidmenim"
+      "is.",
     "versusTextJokeDuel": "Blogų pokštų dvikova",
     "versusTextJokeDuelInfo":
       "Pakaitomis pasakokite kvailus anekdotus, nesijuokdami. Pirmasis juokęsis žaidėjas pralaimi. Jei nei vienas nesijuokia, grupė išrenka juokingi"
@@ -27059,7 +27142,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Kiekvienas žaidėjas dalijasi savo keisčiausia paranormalia ar paslaptinga istorija. Grupė balsuoja už įspūdingiausią istoriją.",
     "versusTextPerfectTimer": "Tobulas chronometras",
     "versusTextPerfectTimerInfo":
-      "Kiekvienas žaidėjas slapta bando sustabdyti laikmatį lygiai 5000 sekundžių. Perduokite telefoną tarp posūkių. Laimi artimiausias.",
+      "Kiekvienas žaidėjas turi slapta sustabdyti paslėptą chronometrą kuo arčiau 5,000 sekundės. Po kiekvieno ėjimo perduokite telefoną kitam žaidė"
+      "jui. Laimi tas, kuris labiausiai priartėja prie tikslo.",
     "versusTextPoker": "5-Card Draw pokeris",
     "versusTextPokerDraw": "Patvirtinti ranką",
     "versusTextPokerIntro":
@@ -27491,7 +27575,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ne gluži!",
     "versusTextHighFive": "Refleksu duelis",
     "versusTextHighFiveInfo":
-      "Izstiepiet rokas. Mēģiniet pieskarties otra spēlētāja rokai, pirms viņš to atrauj. Pēc katra mēģinājuma mainiet lomas.",
+      "Izstiepiet rokas. Katram ir trīs mēģinājumi pieskarties pretinieka rokai, pirms viņš to atrauj. Pēc katra mēģinājuma mainieties lomām.",
     "versusTextJokeDuel": "Slikto joku duelis",
     "versusTextJokeDuelInfo":
       "Stāstiet pārmaiņus muļķīgus jokus, nesmejoties. Spēlētājs, kurš pirmais smejas, zaudē. Ja neviens nesmejas, grupa izvēlas smieklīgāko.",
@@ -27517,7 +27601,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Katrs spēlētājs dalās ar savu dīvaināko paranormālo vai noslēpumaino stāstu. Grupa balso par iespaidīgāko stāstu.",
     "versusTextPerfectTimer": "Perfekts hronometrs",
     "versusTextPerfectTimerInfo":
-      "Katrs spēlētājs slepus mēģina apturēt taimeri tieši pie 5000 sekundēm. Nododiet tālruni starp pagriezieniem. Uzvar tuvākais.",
+      "Katram spēlētājam slepus jāaptur paslēpts hronometrs pēc iespējas tuvāk 5,000 sekundēm. Pēc katra gājiena padodiet tālruni nākamajam spēlētāj"
+      "am. Uzvar tas, kurš ir vistuvāk mērķim.",
     "versusTextPoker": "5 Card Draw pokers",
     "versusTextPokerDraw": "Apstipriniet roku",
     "versusTextPokerIntro":
@@ -27939,7 +28024,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Не баш!",
     "versusTextHighFive": "Рефлексен дуел",
     "versusTextHighFiveInfo":
-      "Подигнете ги рацете. Обидете се да ја допрете раката на другиот играч пред да ја повлече. Променете ги улогите по секој обид.",
+      "Испружете ги рацете. Секој има три обиди да ја допре раката на противникот пред да ја повлече. Менувајте ги улогите по секој обид.",
     "versusTextJokeDuel": "Лоша шега дуел",
     "versusTextJokeDuelInfo":
       "Наизменично кажувајте глупави шеги без да се смеете. Првиот играч што се смее губи. Ако ниту еден не се смее, групата го избира најсмешното.",
@@ -27964,7 +28049,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Секој играч ја споделува својата најчудна паранормална или мистериозна приказна. Групата гласа за најимпресивната приказна.",
     "versusTextPerfectTimer": "Совршена стоперка",
     "versusTextPerfectTimerInfo":
-      "Секој играч тајно се обидува да го запре тајмерот на точно 5.000 секунди. Поминете го телефонот помеѓу свиоците. Победува најблискиот.",
+      "Секој играч треба тајно да ја запре скриената штоперица што е можно поблиску до 5,000 секунди. Подавајте го телефонот по секој потег. Победув"
+      "а оној што е најблиску до целта.",
     "versusTextPoker": "Покер со 5 карти",
     "versusTextPokerDraw": "Потврдете ја раката",
     "versusTextPokerIntro": "Секој играч добива пет карти и може да замени до три. Најдобрата рака победува. Поминете го телефонот помеѓу свиоците.",
@@ -28390,7 +28476,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "തീരെ അല്ല!",
     "versusTextHighFive": "റിഫ്ലെക്സ് ഡ്യുവൽ",
     "versusTextHighFiveInfo":
-      "നിങ്ങളുടെ കൈകൾ പിടിക്കുക. മറ്റേ കളിക്കാരൻ്റെ കൈ വലിക്കുന്നതിന് മുമ്പ് തപ്പാൻ ശ്രമിക്കുക. ഓരോ ശ്രമത്തിനും ശേഷം റോളുകൾ മാറ്റുക.",
+      "കൈകൾ നീട്ടുക. എതിരാളി കൈ പിൻവലിക്കുന്നതിനുമുമ്പ് അതിൽ തൊടാൻ ഓരോരുത്തർക്കും മൂന്ന് അവസരമുണ്ട്. ഓരോ ശ്രമത്തിനുശേഷവും വേഷങ്ങൾ മാറുക.",
     "versusTextJokeDuel": "മോശം തമാശ ദ്വന്ദ്വയുദ്ധം",
     "versusTextJokeDuelInfo":
       "ചിരിക്കാതെ മണ്ടത്തരങ്ങൾ മാറിമാറി പറയുക. ആദ്യം ചിരിച്ച കളിക്കാരൻ തോൽക്കുന്നു. രണ്ടുപേരും ചിരിച്ചില്ലെങ്കിൽ, ഗ്രൂപ്പ് ഏറ്റവും രസകരമായത് തിരഞ്ഞെ"
@@ -28417,7 +28503,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ഓരോ കളിക്കാരനും അവരുടെ വിചിത്രമായ അസാധാരണമായ അല്ലെങ്കിൽ നിഗൂഢമായ കഥ പങ്കിടുന്നു. ഏറ്റവും ശ്രദ്ധേയമായ കഥയ്‌ക്കായി ഗ്രൂപ്പ് വോട്ട് ചെയ്യുന്നു.",
     "versusTextPerfectTimer": "മികച്ച സ്റ്റോപ്പ് വാച്ച്",
     "versusTextPerfectTimerInfo":
-      "ഓരോ കളിക്കാരനും കൃത്യമായി 5.000 സെക്കൻഡിൽ ഒരു ടൈമർ നിർത്താൻ രഹസ്യമായി ശ്രമിക്കുന്നു. വളവുകൾക്കിടയിൽ ഫോൺ കൈമാറുക. ഏറ്റവും അടുത്ത വിജയങ്ങൾ.",
+      "ഓരോ കളിക്കാരനും മറച്ചുവെച്ച സ്റ്റോപ്പ്‌വാച്ച് രഹസ്യമായി 5.000 സെക്കൻഡിനോട് കഴിയുന്നത്ര അടുത്ത് നിർത്തണം. ഓരോ ഊഴത്തിനും ശേഷം ഫോൺ അടുത്തയാൾക്ക്"
+      " കൊടുക്കുക. ലക്ഷ്യസമയത്തോട് ഏറ്റവും അടുത്തെത്തുന്നയാൾ ജയിക്കും.",
     "versusTextPoker": "5-കാർഡ് ഡ്രോ പോക്കർ",
     "versusTextPokerDraw": "കൈ സ്ഥിരീകരിക്കുക",
     "versusTextPokerIntro":
@@ -28841,7 +28928,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Миний картыг үзүүл",
     "versusTextHigherWrong": "Тийм биш!",
     "versusTextHighFive": "Рефлексийн дуэл",
-    "versusTextHighFiveInfo": "Гараа сунга. Нөгөө тоглогчийн гарыг татахаас нь өмнө товшиж үзээрэй. Оролдлого бүрийн дараа дүрээ солих.",
+    "versusTextHighFiveInfo":
+      "Гараа сунгаарай. Хүн бүр өрсөлдөгчөө гараа татахаас өмнө гарт нь хүрэх гурван оролдлоготой. Оролдлого бүрийн дараа үүргээ солиорой.",
     "versusTextJokeDuel": "Муу онигоо дуэл",
     "versusTextJokeDuelInfo":
       "Инээлгүй ээлжлэн тэнэг онигоо ярь. Хамгийн түрүүнд инээсэн тоглогч ялагдана. Аль аль нь инээхгүй бол баг хамгийн хөгжилтэйг нь сонгоно.",
@@ -28866,7 +28954,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Тоглогч бүр хамгийн хачирхалтай гаж үзэгдэл эсвэл нууцлаг түүхээ хуваалцдаг. Бүлэг хамгийн сэтгэл хөдөлгөм түүхийг сонгоход санал өгдөг.",
     "versusTextPerfectTimer": "Төгс секунд хэмжигч",
     "versusTextPerfectTimerInfo":
-      "Тоглогч бүр таймерыг яг 5000 секундэд нууцаар зогсоохыг оролддог. Эргэлтийн хооронд утсаа дамжуулаарай. Хамгийн ойр байгаа нь ялна.",
+      "Тоглогч бүр далд секундомерыг 5,000 секундэд аль болох ойрхон нууцаар зогсооно. Ээлж дуусах бүрд утсаа дараагийн тоглогчид дамжуулаарай. Зори"
+      "лтот хугацаанд хамгийн ойртсон нь ялна.",
     "versusTextPoker": "5 карттай покер",
     "versusTextPokerDraw": "Гараа баталгаажуулна уу",
     "versusTextPokerIntro": "Тоглогч бүр таван карт авах ба гурвыг нь сольж болно. Хамгийн сайн гар ялна. Эргэлтийн хооронд утсаа дамжуулаарай.",
@@ -29287,7 +29376,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "अगदीच नाही!",
     "versusTextHighFive": "रिफ्लेक्स द्वंद्वयुद्ध",
     "versusTextHighFiveInfo":
-      "हात बाहेर धरा. दुसऱ्या खेळाडूने हात काढण्यापूर्वी त्याच्या हातावर टॅप करण्याचा प्रयत्न करा. प्रत्येक प्रयत्नानंतर भूमिका बदला.",
+      "हात पुढे करा. प्रतिस्पर्ध्याने हात मागे घेण्याआधी त्याच्या हाताला स्पर्श करण्यासाठी प्रत्येकाला तीन संधी आहेत. प्रत्येक प्रयत्नानंतर भूमिका ब"
+      "दला.",
     "versusTextJokeDuel": "वाईट विनोद द्वंद्वयुद्ध",
     "versusTextJokeDuelInfo": "न हसता मूर्ख विनोद सांगा. हसणारा पहिला खेळाडू हरतो. जर दोघेही हसले नाहीत, तर गट सर्वात मजेदार निवडतो.",
     "versusTextLightFalseStart": "खोटी सुरुवात",
@@ -29309,7 +29399,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo":
       "प्रत्येक खेळाडू त्यांची सर्वात विचित्र अलौकिक किंवा रहस्यमय कथा सामायिक करतो. गट सर्वात प्रभावी कथेसाठी मत देतो.",
     "versusTextPerfectTimer": "परिपूर्ण स्टॉपवॉच",
-    "versusTextPerfectTimerInfo": "प्रत्येक खेळाडू गुप्तपणे 5.000 सेकंदात टायमर थांबवण्याचा प्रयत्न करतो. वळण दरम्यान फोन पास. सर्वात जवळचा विजय.",
+    "versusTextPerfectTimerInfo":
+      "प्रत्येक खेळाडूने लपवलेले स्टॉपवॉच गुपचूप 5.000 सेकंदांच्या शक्य तितक्या जवळ थांबवायचे आहे. प्रत्येक खेळीनंतर फोन पुढच्या खेळाडूला द्या. लक्ष"
+      "्यवेळेच्या सर्वात जवळ पोहोचणारा जिंकतो.",
     "versusTextPoker": "5-कार्ड ड्रॉ पोकर",
     "versusTextPokerDraw": "हाताची पुष्टी करा",
     "versusTextPokerIntro": "प्रत्येक खेळाडूला पाच कार्ड मिळतात आणि ते तीन पर्यंत बदलू शकतात. सर्वोत्तम हात जिंकतो. वळण दरम्यान फोन पास.",
@@ -29732,7 +29824,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Tidak cukup!",
     "versusTextHighFive": "Pertarungan refleks",
     "versusTextHighFiveInfo":
-      "hulurkan tangan anda. Cuba ketuk tangan pemain lain sebelum mereka menariknya. Tukar peranan selepas setiap percubaan.",
+      "Hulurkan tangan. Setiap pemain ada tiga percubaan untuk menyentuh tangan lawan sebelum lawan menariknya. Bertukar peranan selepas setiap perc"
+      "ubaan.",
     "versusTextJokeDuel": "Pertarungan lawak buruk",
     "versusTextJokeDuelInfo":
       "Bergilir-gilir bergurau jenaka tanpa ketawa. Pemain pertama yang ketawa kalah. Jika kedua-duanya tidak ketawa, kumpulan itu memilih yang pali"
@@ -29759,7 +29852,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Setiap pemain berkongsi cerita paranormal atau misteri mereka yang paling pelik. Kumpulan mengundi untuk cerita yang paling mengagumkan.",
     "versusTextPerfectTimer": "Jam randik yang sempurna",
     "versusTextPerfectTimerInfo":
-      "Setiap pemain secara rahsia cuba menghentikan pemasa tepat pada 5.000 saat. Hantar telefon antara selekoh. Yang terdekat menang.",
+      "Setiap pemain perlu menghentikan jam randik tersembunyi secara rahsia sedekat mungkin dengan 5.000 saat. Serahkan telefon kepada pemain seter"
+      "usnya selepas setiap giliran. Pemain yang paling hampir dengan masa sasaran menang.",
     "versusTextPoker": "Poker Cabutan 5 Kad",
     "versusTextPokerDraw": "Confirm tangan",
     "versusTextPokerIntro":
@@ -30181,7 +30275,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Uri l-karta tiegħi",
     "versusTextHigherWrong": "Mhux pjuttost!",
     "versusTextHighFive": "Dwel rifless",
-    "versusTextHighFiveInfo": "Żomm idejk. Ipprova tektek l-idejn tal-plejer l-ieħor qabel ma jiġbduha. Aqleb ir-rwoli wara kull tentattiv.",
+    "versusTextHighFiveInfo":
+      "Medd idejk ’il quddiem. Kull plejer għandu tliet tentattivi biex imiss id il-plejer l-ieħor qabel ma dan jiġbidha lura. Ibiddlu r-rwoli wara "
+      "kull tentattiv.",
     "versusTextJokeDuel": "Dwell taċ-ċajta ħażina",
     "versusTextJokeDuelInfo":
       "Jieħdu dawra tgħid ċajt iblah mingħajr tidħaq. L-ewwel plejer li jidħaq jitlef. Jekk la jidħak, il-grupp jagħżel l-aktar umoristiċi.",
@@ -30206,7 +30302,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Kull plejer jaqsam l-aktar istorja paranormali jew misterjuża tiegħu. Il-grupp jivvota għall-aktar storja impressjonanti.",
     "versusTextPerfectTimer": "Istopwatch perfett",
     "versusTextPerfectTimerInfo":
-      "Kull plejer jipprova bil-moħbi jwaqqaf tajmer eżattament f'5.000 sekonda. Għaddi t-telefon bejn id-dawriet. L-eqreb jirbaħ.",
+      "Kull plejer irid iwaqqaf bil-moħbi kronometru moħbi kemm jista’ jkun qrib il-5.000 sekondi. Għaddu t-telefown lill-plejer li jmiss wara kull "
+      "dawra. Jirbaħ min jiġi l-eqreb tal-ħin immirat.",
     "versusTextPoker": "Poker b’ħames karti li jistgħu jinbidlu",
     "versusTextPokerDraw": "Ikkonferma l-idejn",
     "versusTextPokerIntro":
@@ -30632,7 +30729,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "မတော်ဘူး!",
     "versusTextHighFive": "တုံ့ပြန်မှုတိုက်ပွဲ",
     "versusTextHighFiveInfo":
-      "သင့်လက်ကို ကိုင်ထားပါ။ မဆွဲထုတ်မီ အခြားကစားသမား၏လက်ကို နှိပ်ကြည့်ပါ။ ကြိုးစားမှုတိုင်းပြီးနောက် အခန်းကဏ္ဍများပြောင်းပါ။",
+      "လက်တွေ ဆန့်ထုတ်ပါ။ တစ်ယောက်စီမှာ ပြိုင်ဘက်က လက်မရုပ်ခင် သူ့လက်ကို ထိဖို့ ကြိုးစားခွင့် သုံးကြိမ်စီ ရှိသည်။ တစ်ကြိမ်ပြီးတိုင်း အခန်းကဏ္ဍ ပြောင"
+      "်းပါ။",
     "versusTextJokeDuel": "အမိုက်စား ဟာသ",
     "versusTextJokeDuelInfo":
       "ရယ်မောခြင်းမရှိဘဲ ရီစရာပြက်လုံးများကို အလှည့်ကျပြောပါ။ ရယ်ရတဲ့ ပထမဆုံးကစားသမားက ရှုံးတယ်။ မရယ်ရရင် အုပ်စုက ရယ်စရာအကောင်းဆုံးကို ရွေးတယ်။",
@@ -30659,8 +30757,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ကစားသမားတိုင်းသည် ၎င်းတို့၏ အထူးဆန်းဆုံးသော လျှို့ဝှက်ဆန်းကြယ်သော ဇာတ်လမ်းကို မျှဝေကြသည်။ အထင်ကြီးလောက်စရာ ဇာတ်လမ်းအတွက် အုပ်စုက မဲပေးတယ်။",
     "versusTextPerfectTimer": "ပြီးပြည့်စုံသော အချိန်မှတ်နာရီ",
     "versusTextPerfectTimerInfo":
-      "ကစားသမားတစ်ဦးစီသည် စက္ကန့် 5,000 တွင် timer ကို တိတ်တဆိတ် ရပ်တန့်ရန် ကြိုးစားသည်။ အလှည့်အပြောင်းကြားတွင် ဖုန်းကိုဖြတ်ပါ။ အနီးစပ်ဆုံးအနိုင်ရသည"
-      "်။",
+      "ကစားသူတိုင်း ဝှက်ထားသော အချိန်မှတ်နာရီကို 5.000 စက္ကန့်နှင့် အနီးဆုံးဖြစ်အောင် တိတ်တဆိတ် ရပ်ရမည်။ တစ်လှည့်ပြီးတိုင်း ဖုန်းကို နောက်တစ်ယောက်ထံ"
+      " လွှဲပေးပါ။ သတ်မှတ်ချိန်နှင့် အနီးဆုံးသူ နိုင်သည်။",
     "versusTextPoker": "ဖဲ ၅ ချပ်လဲ ပိုကာ",
     "versusTextPokerDraw": "လက်ကိုအတည်ပြုပါ။",
     "versusTextPokerIntro":
@@ -31084,7 +31182,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Vis kortet mitt",
     "versusTextHigherWrong": "Ikke helt!",
     "versusTextHighFive": "Reaksjonsduell",
-    "versusTextHighFiveInfo": "Hold hendene frem. Prøv å berøre motstanderens hånd før den trekkes unna. Bytt roller etter hvert forsøk.",
+    "versusTextHighFiveInfo":
+      "Hold hendene fram. Hver spiller har tre forsøk på å berøre motstanderens hånd før den trekkes unna. Bytt roller etter hvert forsøk.",
     "versusTextJokeDuel": "Dårlig-vits-duell",
     "versusTextJokeDuelInfo": "Fortell tullete vitser etter tur uten å le. Den første som ler, taper. Hvis ingen ler, velger gruppen den morsomste.",
     "versusTextLightFalseStart": "Tyvstart",
@@ -31108,8 +31207,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Hver spiller forteller sin merkeligste paranormale eller mystiske historie. Gruppen stemmer frem den mest imponerende.",
     "versusTextPerfectTimer": "Perfekt stoppeklokke",
     "versusTextPerfectTimerInfo":
-      "Hver spiller prøver å stoppe en skjult tidtaker på nøyaktig 5,000 sekunder. Send telefonen videre mellom turene. Den som kommer nærmest, vinn"
-      "er.",
+      "Hver spiller skal i hemmelighet stoppe en skjult stoppeklokke så nær 5,000 sekunder som mulig. Send mobilen videre etter hver tur. Den som ko"
+      "mmer nærmest, vinner.",
     "versusTextPoker": "Femkorts drawpoker",
     "versusTextPokerDraw": "Bekreft hånden",
     "versusTextPokerIntro":
@@ -31530,8 +31629,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "एकदम होइन!",
     "versusTextHighFive": "रिफ्लेक्स द्वंद्वयुद्ध",
     "versusTextHighFiveInfo":
-      "आफ्नो हात बाहिर समात्नुहोस्। अर्को खेलाडीको हात ट्याप गर्न प्रयास गर्नुहोस् तिनीहरूले यसलाई तान्नु अघि। प्रत्येक प्रयास पछि भूमिकाहरू स्विच ग"
-      "र्नुहोस्।",
+      "हात अगाडि बढाउनुहोस्। विपक्षीले हात तान्नुअघि त्यसलाई छुन प्रत्येकलाई तीन मौका मिल्छ। हरेक प्रयासपछि भूमिका साट्नुहोस्।",
     "versusTextJokeDuel": "खराब मजाक द्वन्द्व",
     "versusTextJokeDuelInfo":
       "हाँसो नराखी मूर्ख चुटकुले सुनाउँदै पालैपालो लिनुहोस्। हाँस्ने पहिलो खेलाडी हारे। यदि दुवै हँस्दैन भने, समूहले सबैभन्दा रमाइलो रोज्छ।",
@@ -31556,7 +31654,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "प्रत्येक खेलाडीले आफ्नो अनौठो असाधारण वा रहस्यमय कथा साझा गर्दछ। समूहले सबैभन्दा प्रभावशाली कथाको लागि मतदान गर्दछ।",
     "versusTextPerfectTimer": "उत्तम स्टपवाच",
     "versusTextPerfectTimerInfo":
-      "प्रत्येक खेलाडीले गोप्य रूपमा 5.000 सेकेन्डमा टाइमर रोक्न प्रयास गर्दछ। मोडहरू बीच फोन पास गर्नुहोस्। निकटतम जित्छ।",
+      "हरेक खेलाडीले लुकाइएको स्टपवाचलाई गोप्य रूपमा 5.000 सेकेन्डको सकेसम्म नजिक रोक्नुपर्छ। हरेक पालोपछि फोन अर्को खेलाडीलाई दिनुहोस्। लक्ष्य समयक"
+      "ो सबैभन्दा नजिक पुग्नेले जित्छ।",
     "versusTextPoker": "5-कार्ड ड्र पोकर",
     "versusTextPokerDraw": "हात पुष्टि गर्नुहोस्",
     "versusTextPokerIntro": "प्रत्येक खेलाडीले पाँच कार्ड पाउँछ र तीन सम्म बदल्न सक्छ। उत्कृष्ट हातले जित्छ। मोडहरू बीच फोन पास गर्नुहोस्।",
@@ -31978,7 +32077,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Helaas!",
     "versusTextHighFive": "Reactieduel",
     "versusTextHighFiveInfo":
-      "Houd je handen uitgestrekt. Probeer de hand van de ander aan te tikken voordat die wordt teruggetrokken. Wissel na elke poging van rol.",
+      "Steek je handen uit. Ieder heeft drie pogingen om de hand van de ander aan te tikken voordat die hem wegtrekt. Wissel na elke poging van rol.",
     "versusTextJokeDuel": "Flauwe-moppenduel",
     "versusTextJokeDuelInfo":
       "Vertel om de beurt flauwe moppen zonder te lachen. Wie als eerste lacht, verliest. Als niemand lacht, kiest de groep de grappigste mop.",
@@ -32002,8 +32101,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Iedere speler vertelt zijn of haar vreemdste paranormale of mysterieuze verhaal. De groep kiest het indrukwekkendste verhaal.",
     "versusTextPerfectTimer": "Perfecte stopwatch",
     "versusTextPerfectTimerInfo":
-      "Iedere speler probeert in het geheim de timer op precies 5,000 seconden te stoppen. Geef de telefoon door tussen de beurten. Wie het dichtst "
-      "bij de tijd zit, wint.",
+      "Elke speler moet in het geheim een verborgen stopwatch zo dicht mogelijk bij 5,000 seconden stilzetten. Geef de telefoon na elke beurt door. "
+      "Wie het dichtst bij de doeltijd komt, wint.",
     "versusTextPoker": "5-card draw poker",
     "versusTextPokerDraw": "Hand bevestigen",
     "versusTextPokerIntro":
@@ -32432,7 +32531,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Vis kortet mitt",
     "versusTextHigherWrong": "Ikkje heilt!",
     "versusTextHighFive": "Reaksjonsduell",
-    "versusTextHighFiveInfo": "Hald hendene fram. Prøv å berøra handa til motstandaren før ho blir trekt unna. Byt rollar etter kvart forsøk.",
+    "versusTextHighFiveInfo":
+      "Hald hendene fram. Kvar spelar har tre forsøk på å ta på handa til motspelaren før ho blir trekt unna. Byt roller etter kvart forsøk.",
     "versusTextJokeDuel": "Dårleg-vits-duell",
     "versusTextJokeDuelInfo": "Fortel tullete vitsar etter tur utan å le. Den første som ler, taper. Om ingen ler, vel gruppa den morosamaste.",
     "versusTextLightFalseStart": "Tjuvstart",
@@ -32456,7 +32556,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Kvar spelar fortel sin merkelegaste paranormale eller mystiske historie. Gruppa stemmer fram den mest imponerande.",
     "versusTextPerfectTimer": "Perfekt stoppeklokke",
     "versusTextPerfectTimerInfo":
-      "Kvar spelar prøver å stoppa ein skjult tidtakar på nøyaktig 5,000 sekund. Send telefonen vidare mellom turane. Den som kjem nærast, vinn.",
+      "Kvar spelar skal i løynd stoppe ei skjult stoppeklokke så nær 5,000 sekund som mogleg. Send mobilen vidare etter kvar tur. Den som kjem næras"
+      "t, vinn.",
     "versusTextPoker": "Femkorts drawpoker",
     "versusTextPokerDraw": "Stadfest handa",
     "versusTextPokerIntro": "Kvar spelar får fem kort og kan byta ut opptil tre. Den beste pokerhanda vinn. Send telefonen vidare mellom turane.",
@@ -32877,7 +32978,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "ମୋ କାର୍ଡ ଦେଖାନ୍ତୁ |",
     "versusTextHigherWrong": "ସମ୍ପୂର୍ଣ୍ଣ ନୁହେଁ!",
     "versusTextHighFive": "ରେଫ୍ଲେକ୍ସ ଡୁଏଲ୍ |",
-    "versusTextHighFiveInfo": "ତୁମର ହାତ ଧରି ରଖ | ଅନ୍ୟ ଖେଳାଳିଙ୍କ ହାତ ଟାଣିବା ପୂର୍ବରୁ ଚେଷ୍ଟା କରନ୍ତୁ | ପ୍ରତ୍ୟେକ ଚେଷ୍ଟା ପରେ ଭୂମିକା ପରିବର୍ତ୍ତନ କରନ୍ତୁ |",
+    "versusTextHighFiveInfo":
+      "ହାତ ଆଗକୁ ବଢ଼ାନ୍ତୁ। ପ୍ରତିପକ୍ଷ ହାତ ଟାଣିନେବା ପୂର୍ବରୁ ତାଙ୍କ ହାତ ଛୁଇଁବାକୁ ପ୍ରତ୍ୟେକଙ୍କୁ ତିନୋଟି ସୁଯୋଗ ମିଳିବ। ପ୍ରତି ଚେଷ୍ଟା ପରେ ଭୂମିକା ବଦଳାନ୍ତୁ।",
     "versusTextJokeDuel": "ଖରାପ ଥଟ୍ଟା ଡୁଏଲ୍ |",
     "versusTextJokeDuelInfo": "ହସ ନକରି ନିର୍ବୋଧ ଥଟ୍ଟା କହିବା ପାଇଁ ଘେରିଯାଅ | ହସିଥିବା ପ୍ରଥମ ଖେଳାଳି ହାରିଯାଏ | ଯଦି ନା ହସନ୍ତି, ଗୋଷ୍ଠୀ ମଜାଳିଆ ଚୟନ କରନ୍ତି |",
     "versusTextLightFalseStart": "ମିଥ୍ୟା ଆରମ୍ଭ",
@@ -32901,7 +33003,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ପ୍ରତ୍ୟେକ ଖେଳାଳୀ ସେମାନଙ୍କର ଅଦ୍ଭୁତ ପରମାନନ୍ଦ ବା ରହସ୍ୟମୟ କାହାଣୀ ଅଂଶୀଦାର କରନ୍ତି | ସବୁଠାରୁ ପ୍ରଭାବଶାଳୀ କାହାଣୀ ପାଇଁ ଗୋଷ୍ଠୀ ଭୋଟ୍ ଦିଏ |",
     "versusTextPerfectTimer": "ପରଫେକ୍ଟ ଷ୍ଟପୱାଚ୍ |",
     "versusTextPerfectTimerInfo":
-      "ପ୍ରତ୍ୟେକ ଖେଳାଳୀ ଗୁପ୍ତ ଭାବରେ ଏକ 5.000 ସେକେଣ୍ଡରେ ଏକ ଟାଇମର୍ ବନ୍ଦ କରିବାକୁ ଚେଷ୍ଟା କରନ୍ତି | ଫୋନ୍ ଟର୍ନ୍ ମଧ୍ୟରେ ପାସ୍ କରନ୍ତୁ | ନିକଟତମ ବିଜୟ |",
+      "ପ୍ରତ୍ୟେକ ଖେଳାଳି ଲୁଚାଇ ରଖାଯାଇଥିବା ଷ୍ଟପୱାଚ୍‌କୁ ଗୁପ୍ତରେ 5.000 ସେକେଣ୍ଡର ଯଥାସମ୍ଭବ ନିକଟରେ ଅଟକାଇବେ। ପ୍ରତି ପାଳି ପରେ ଫୋନ୍‌ଟି ପରବର୍ତ୍ତୀ ଖେଳାଳିଙ୍କୁ ଦିଅନ"
+      "୍ତୁ। ଲକ୍ଷ୍ୟ ସମୟର ସବୁଠୁ ନିକଟରେ ଥିବା ଖେଳାଳି ଜିତିବେ।",
     "versusTextPoker": "5-କାର୍ଡ ଡ୍ର ପୋକର୍ |",
     "versusTextPokerDraw": "ହାତ ନିଶ୍ଚିତ କରନ୍ତୁ |",
     "versusTextPokerIntro":
@@ -33321,8 +33424,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "مےرا کارڈ دکھااو",
     "versusTextHigherWrong": "بلکل نہیں!",
     "versusTextHighFive": "رپھلےکس ڈال",
-    "versusTextHighFiveInfo":
-      "اپنے ہتھ باہر رکھو. دوجے کھڈاری دے ہتھ نوں کھچن توں پہلاں اس نوں ٹےپ کرن دی کوشش کرو۔ ہر کوشش توں بااد بھومکاواں بدلو۔",
+    "versusTextHighFiveInfo": "ہتھ اگے کرو۔ ہر کھڈاری کول دوجے دا ہتھ پچھے کھچن توں پہلاں اوہنوں چھون دے تن موقعے نیں۔ ہر کوشش پچھوں کم بدلو۔",
     "versusTextJokeDuel": "ماڑا مزاک دولا",
     "versusTextJokeDuelInfo":
       "بناں ہسے مورکھ چٹکلے سنااو۔ ہسن والا پہلا کھڈاری ہار جاںدا ہے۔ جےکر کوئی ہسدا نہیں ہے, تاں سموہ سبھ توں مزےدار چندا ہے۔",
@@ -33346,7 +33448,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ہرےک کھڈاری آپنی اجیب الوکک جاں رہسمای کہانی ساںجھی کردا ہے۔ سموہ سبھ توں پربھاوشالی کہانی لئی ووٹ کردا ہے۔",
     "versusTextPerfectTimer": "سںپورن سٹوپواچ",
     "versusTextPerfectTimerInfo":
-      "ہر کھڈاری گپت تور 'تے 5.000 سکںٹاں 'تے ٹاایمر نوں روکن دی کوشش کردا ہے۔ موڑاں وچکار فون پاس کرو۔ سبھ توں نزدیکی جتدا ہے۔",
+      "ہر کھڈاری نے لُکی ہوئی سٹاپ واچ نوں چپ چاپ 5.000 سیکنڈ دے جنا نیڑے ہو سکے روکنا اے۔ ہر واری پچھوں فون اگلے کھڈاری نوں دیو۔ جیہڑا نشانے دے سبھ"
+      " توں نیڑے آوے اوہ جتدا اے۔",
     "versusTextPoker": "5-کارڈ ڈراا پوکر",
     "versusTextPokerDraw": "ہتھ دی پشٹی کرو",
     "versusTextPokerIntro": "ہرےک کھڈاری نوں پںج کارڈ ملدے ہن اتے تںن تک بدل سکدے ہن۔ سبھ توں ودھیآ ہتھ جتدا ہے۔ موڑاں وچکار فون پاس کرو۔",
@@ -33766,7 +33869,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "ਬਿਲਕੁਲ ਨਹੀਂ!",
     "versusTextHighFive": "ਰਿਫਲੈਕਸ ਡੁਅਲ",
     "versusTextHighFiveInfo":
-      "ਆਪਣੇ ਹੱਥ ਬਾਹਰ ਰੱਖੋ. ਦੂਜੇ ਖਿਡਾਰੀ ਦੇ ਹੱਥ ਨੂੰ ਖਿੱਚਣ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਨੂੰ ਟੈਪ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ। ਹਰ ਕੋਸ਼ਿਸ਼ ਤੋਂ ਬਾਅਦ ਭੂਮਿਕਾਵਾਂ ਬਦਲੋ।",
+      "ਹੱਥ ਅੱਗੇ ਕਰੋ। ਹਰ ਖਿਡਾਰੀ ਨੂੰ ਵਿਰੋਧੀ ਦਾ ਹੱਥ ਪਿੱਛੇ ਖਿੱਚਣ ਤੋਂ ਪਹਿਲਾਂ ਛੂਹਣ ਦੇ ਤਿੰਨ ਮੌਕੇ ਮਿਲਦੇ ਹਨ। ਹਰ ਕੋਸ਼ਿਸ਼ ਤੋਂ ਬਾਅਦ ਭੂਮਿਕਾਵਾਂ ਬਦਲੋ।",
     "versusTextJokeDuel": "ਮਾੜਾ ਮਜ਼ਾਕ ਦੁਵੱਲਾ",
     "versusTextJokeDuelInfo":
       "ਬਿਨਾਂ ਹੱਸੇ ਮੂਰਖ ਚੁਟਕਲੇ ਸੁਣਾਓ। ਹੱਸਣ ਵਾਲਾ ਪਹਿਲਾ ਖਿਡਾਰੀ ਹਾਰ ਜਾਂਦਾ ਹੈ। ਜੇਕਰ ਕੋਈ ਹੱਸਦਾ ਨਹੀਂ ਹੈ, ਤਾਂ ਸਮੂਹ ਸਭ ਤੋਂ ਮਜ਼ੇਦਾਰ ਚੁਣਦਾ ਹੈ।",
@@ -33789,7 +33892,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "ਹਰੇਕ ਖਿਡਾਰੀ ਆਪਣੀ ਅਜੀਬ ਅਲੌਕਿਕ ਜਾਂ ਰਹੱਸਮਈ ਕਹਾਣੀ ਸਾਂਝੀ ਕਰਦਾ ਹੈ। ਸਮੂਹ ਸਭ ਤੋਂ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਕਹਾਣੀ ਲਈ ਵੋਟ ਕਰਦਾ ਹੈ।",
     "versusTextPerfectTimer": "ਸੰਪੂਰਣ ਸਟੌਪਵਾਚ",
     "versusTextPerfectTimerInfo":
-      "ਹਰ ਖਿਡਾਰੀ ਗੁਪਤ ਤੌਰ 'ਤੇ 5.000 ਸਕਿੰਟਾਂ 'ਤੇ ਟਾਈਮਰ ਨੂੰ ਰੋਕਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦਾ ਹੈ। ਮੋੜਾਂ ਵਿਚਕਾਰ ਫ਼ੋਨ ਪਾਸ ਕਰੋ। ਸਭ ਤੋਂ ਨਜ਼ਦੀਕੀ ਜਿੱਤਦਾ ਹੈ।",
+      "ਹਰ ਖਿਡਾਰੀ ਨੇ ਲੁਕੀ ਹੋਈ ਸਟੌਪਵਾਚ ਨੂੰ ਗੁਪਤ ਤੌਰ ’ਤੇ 5.000 ਸਕਿੰਟਾਂ ਦੇ ਜਿੰਨਾ ਨੇੜੇ ਹੋ ਸਕੇ ਰੋਕਣਾ ਹੈ। ਹਰ ਵਾਰੀ ਤੋਂ ਬਾਅਦ ਫ਼ੋਨ ਅਗਲੇ ਖਿਡਾਰੀ ਨੂੰ ਦਿਓ। ਨਿਸ਼ਾਨ"
+      "ੇ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਪਹੁੰਚਣ ਵਾਲਾ ਜਿੱਤਦਾ ਹੈ।",
     "versusTextPoker": "5-ਕਾਰਡ ਡਰਾਅ ਪੋਕਰ",
     "versusTextPokerDraw": "ਹੱਥ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
     "versusTextPokerIntro": "ਹਰੇਕ ਖਿਡਾਰੀ ਨੂੰ ਪੰਜ ਕਾਰਡ ਮਿਲਦੇ ਹਨ ਅਤੇ ਤਿੰਨ ਤੱਕ ਬਦਲ ਸਕਦੇ ਹਨ। ਸਭ ਤੋਂ ਵਧੀਆ ਹੱਥ ਜਿੱਤਦਾ ਹੈ। ਮੋੜਾਂ ਵਿਚਕਾਰ ਫ਼ੋਨ ਪਾਸ ਕਰੋ।",
@@ -34208,7 +34312,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Show me my card",
     "versusTextHigherWrong": "You miss am!",
     "versusTextHighFive": "Who quick pass?",
-    "versusTextHighFiveInfo": "Stretch una hands out. Try touch the other person's hand before dem pull am away. Change roles after each try.",
+    "versusTextHighFiveInfo":
+      "Stretch una hands out. Each person get three chances to touch di other person hand before dem pull am back. Change roles after every try.",
     "versusTextJokeDuel": "Dry joke challenge",
     "versusTextJokeDuelInfo": "Take turns tell silly jokes without laughing. Who first laugh lose. If nobody laugh, the group choose who funny pass.",
     "versusTextLightFalseStart": "You start too early",
@@ -34231,7 +34336,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Each person tell their strangest story about something mysterious or supernatural. The group vote for the story wey impress dem pass.",
     "versusTextPerfectTimer": "Stopwatch challenge",
     "versusTextPerfectTimerInfo":
-      "Each person secretly try stop the timer exactly for 5.000 seconds. Pass the phone after your turn. Who near the time pass win.",
+      "Each player must stop hidden stopwatch for secret as close to 5.000 seconds as dem fit. Pass di phone after each turn. Na who come closest to"
+      " di time win.",
     "versusTextPoker": "Five-card poker",
     "versusTextPokerDraw": "Confirm my cards",
     "versusTextPokerIntro":
@@ -34662,7 +34768,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Pokaż moją kartę",
     "versusTextHigherWrong": "Nie całkiem!",
     "versusTextHighFive": "Pojedynek na refleks",
-    "versusTextHighFiveInfo": "Wyciągnij ręce. Spróbuj dotknąć ręki drugiego gracza, zanim ją odciągnie. Po każdej próbie zamieniaj się rolami.",
+    "versusTextHighFiveInfo":
+      "Wyciągnijcie ręce. Każdy ma trzy próby dotknięcia ręki przeciwnika, zanim ten ją cofnie. Po każdej próbie zamieńcie się rolami.",
     "versusTextJokeDuel": "Pojedynek na kiepski żart",
     "versusTextJokeDuelInfo":
       "Na zmianę opowiadaj głupie dowcipy, nie śmiejąc się. Pierwszy gracz, który się zaśmieje, przegrywa. Jeśli żadne z nich się nie śmieje, grupa "
@@ -34689,7 +34796,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Każdy gracz dzieli się swoją najdziwniejszą paranormalną lub tajemniczą historią. Grupa głosuje na najbardziej imponującą historię.",
     "versusTextPerfectTimer": "Idealny stoper",
     "versusTextPerfectTimerInfo":
-      "Każdy gracz w tajemnicy próbuje zatrzymać timer na dokładnie 5000 sekundach. Podaj telefon pomiędzy zakrętami. Wygrywa najbliższy.",
+      "Każdy gracz musi w tajemnicy zatrzymać ukryty stoper jak najbliżej 5,000 sekundy. Po każdej kolejce przekażcie telefon kolejnej osobie. Wygry"
+      "wa ten, kto będzie najbliżej celu.",
     "versusTextPoker": "5-kartowy poker dobierany",
     "versusTextPokerDraw": "Potwierdź rękę",
     "versusTextPokerIntro":
@@ -35119,7 +35227,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "زما کارت وښایاست",
     "versusTextHigherWrong": "کافي نه!",
     "versusTextHighFive": "انعکاس دوه اړخیزه",
-    "versusTextHighFiveInfo": "خپل لاسونه پورته کړئ. هڅه وکړئ د بل لوبغاړي لاس ټیک کړئ مخکې لدې چې دوی یې وباسي. د هرې هڅې وروسته رول بدل کړئ.",
+    "versusTextHighFiveInfo":
+      "لاسونه وغځوئ. هر لوبغاړی درې هڅې لري چې د سیال لاس ته د هغه له راکشولو مخکې لاس وروړي. له هرې هڅې وروسته رولونه بدل کړئ.",
     "versusTextJokeDuel": "بد ټوکه دوه اړخیزه",
     "versusTextJokeDuelInfo":
       "په وار وار سره له خندا پرته احمقانه ټوکې ووایئ. د خندا لومړنی لوبغاړی له لاسه ورکړ. که نه خندل، ډله تر ټولو خوندور غوره کوي.",
@@ -35142,7 +35251,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "هر لوبغاړی خپله عجیبه غیر معمولي یا پراسرار کیسه شریکوي. ډله ترټولو اغیزمنه کیسه ته رایه ورکوي.",
     "versusTextPerfectTimer": "کامل سټاپ واچ",
     "versusTextPerfectTimerInfo":
-      "هر لوبغاړی په پټه توګه هڅه کوي په دقیقه توګه په 5.000 ثانیو کې ټایمر ودروي. تلیفون د بارونو ترمینځ تیر کړئ. تر ټولو نږدې وګټي.",
+      "هر لوبغاړی باید پټ وخت‌سنج په پټه د ۵٫۰۰۰ ثانیو تر ټولو نږدې وخت کې ودروي. له هر وار وروسته تلیفون بل لوبغاړي ته ورکړئ. څوک چې ټاکلي وخت ته ت"
+      "ر ټولو نږدې شي، ګټونکی دی.",
     "versusTextPoker": "5-کارډ ډرا پوکر",
     "versusTextPokerDraw": "لاس تایید کړئ",
     "versusTextPokerIntro": "هر لوبغاړی پنځه کارتونه ترلاسه کوي او کولی شي تر دریو پورې ځای ونیسي. غوره لاس به وګټي. تلیفون د بارونو ترمینځ تیر کړئ.",
@@ -35555,7 +35665,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Ver a minha carta",
     "versusTextHigherWrong": "Errado!",
     "versusTextHighFive": "Duelo de reflexos",
-    "versusTextHighFiveInfo": "Tentem tocar na mão do adversário antes de ele a retirar. Troquem de papéis.",
+    "versusTextHighFiveInfo":
+      "Estendam as mãos. Cada jogador tem três tentativas para tocar na mão do adversário antes de este a retirar. Troquem de papéis após cada tenta"
+      "tiva.",
     "versusTextJokeDuel": "Duelo de piadas secas",
     "versusTextJokeDuelInfo": "Contem piadas secas à vez sem rir. Quem se rir primeiro perde. Se ninguém rir, o grupo escolhe a mais engraçada.",
     "versusTextLightFalseStart": "Falsa partida",
@@ -35577,7 +35689,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "Cada jogador conta a sua história mais misteriosa ou paranormal. O grupo escolhe a mais impressionante.",
     "versusTextPerfectTimer": "Cronómetro perfeito",
     "versusTextPerfectTimerInfo":
-      "Cada jogador tenta parar o cronómetro o mais perto possível dos 5,000 segundos sem ver o tempo. Passem o telemóvel entre turnos.",
+      "Cada jogador deve parar em segredo um cronómetro oculto o mais perto possível dos 5,000 segundos. Passem o telemóvel entre jogadas. Ganha que"
+      "m mais se aproximar.",
     "versusTextPoker": "Póquer de cinco cartas",
     "versusTextPokerDraw": "Confirmar mão",
     "versusTextPokerIntro": "Cada jogador recebe cinco cartas e pode trocar até três. Ganha a melhor mão.",
@@ -36084,7 +36197,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "¡Manan allintachu!",
     "versusTextHighFive": "Duelo reflejo nisqa",
     "versusTextHighFiveInfo":
-      "Makiykikunata haywariy. Huk pukllaqpa makinta manaraq aysachkaptinku takayta kallpanchakuy. Sapa kallpachakuy qhipaman ruwaykunata tikray.",
+      "Makiykichikta haywariychik. Sapa pukllaq kimsa kutita kallpanchakun huk pukllaqpa makinta llaminapaq, manaraq makinta aysachkaptin. Sapa kall"
+      "pachakuy qhipapi ruwaykunata tikraychik.",
     "versusTextJokeDuel": "Mana allin chiste duelo",
     "versusTextJokeDuelInfo":
       "Turnopi mana asikuspalla sonso asichikuykunata willanakuychik. Ñawpaq kaq asikuq pukllaqmi chinkachin. Mana mayqinpas asikuptinqa, qutuqa asw"
@@ -36111,8 +36225,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Sapa pukllaqmi aswan mana riqsisqa paranormal utaq misterioso willakuyninkuta willakun. Chay qutuqa aswan admirakuypaq willakuypaqmi votanku.",
     "versusTextPerfectTimer": "Cronómetro perfecto nisqa",
     "versusTextPerfectTimerInfo":
-      "Sapa pukllaqmi pakallapi huk pacha yupayta 5.000 segundos nisqapi sayachiyta munan. Telefonota turnokuna chawpipi pasay. Aswan qaylla kaqmi a"
-      "tipan.",
+      "Sapa pukllaq pakallapi pakasqa pacha yupayta 5.000 segundos nisqaman aswan qayllapi sayachinan. Sapa turno tukukuptin telefonota huk pukllaqm"
+      "an quy. Aswan qayllaman chayaqmi atipan.",
     "versusTextPoker": "5-Tarjeta Dibujo Poker",
     "versusTextPokerDraw": "Maki takyachiy",
     "versusTextPokerIntro":
@@ -36535,7 +36649,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Mussar mia charta",
     "versusTextHigherWrong": "Deplorablamain fallà!",
     "versusTextHighFive": "Reaktionsduell",
-    "versusTextHighFiveInfo": "Emprova da tutgar il maun da l'auter avant ch'el vegn tratg davent. Baratta las rollas.",
+    "versusTextHighFiveInfo":
+      "Stendai ils mauns. Mintgin ha trais emprovas da tutgar il maun da l’adversari avant che quel al retiria. Midai las rollas suenter mintga empr"
+      "ova.",
     "versusTextJokeDuel": "duel da nauschas sgnoccas",
     "versusTextJokeDuelInfo":
       "Raquintai alternantamain nauschas sgnoccas senza rir. Tgi che ri sco emprim, perda. Nagin na ri, tscherna la gruppa la sgnocca la pli legra.",
@@ -36559,7 +36675,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Omadus raquintan lur istorgia la pli nunusitada paranormala u misteriusa. La gruppa tscherna la plü impreschiunanta.",
     "versusTextPerfectTimer": "Ura da stop perfetga",
     "versusTextPerfectTimerInfo":
-      "Mintgin emprova da tegnair l'ura da stop invisibla uschè exact sco pussaivel tar 5000 secundas. Dai vinavant il telefonin.",
+      "Mintga giugader sto fermar en secret ina ura da stop invisibla uschè datiers sco pussaivel da 5,000 secundas. Dai vinavant il telefonin suent"
+      "er mintga turn. I gudogna quel che vegn il pli datiers.",
     "versusTextPoker": "Poker da tschintg cartas",
     "versusTextPokerDraw": "confermar il maun",
     "versusTextPokerIntro": "Mintgin survegn tschintg cartas ed astga barattar fin a trais. Il meglier maun gudogna.",
@@ -36983,7 +37100,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Nu chiar!",
     "versusTextHighFive": "Duel reflex",
     "versusTextHighFiveInfo":
-      "Întinde-ți mâinile. Încercați să atingeți mâna celuilalt jucător înainte ca acesta să o retragă. Schimbați rolurile după fiecare încercare.",
+      "Întindeți mâinile. Fiecare are trei încercări să atingă mâna adversarului înainte ca acesta să o retragă. Schimbați rolurile după fiecare înc"
+      "ercare.",
     "versusTextJokeDuel": "Duel de glumă proastă",
     "versusTextJokeDuelInfo":
       "Spuneți pe rând glume prostești fără să râzi. Primul jucător care râde pierde. Dacă niciunul nu râde, grupul îl alege pe cel mai amuzant.",
@@ -37008,8 +37126,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Fiecare jucător împărtășește cea mai ciudată poveste paranormală sau misterioasă a sa. Grupul votează pentru cea mai impresionantă poveste.",
     "versusTextPerfectTimer": "Cronometru perfect",
     "versusTextPerfectTimerInfo":
-      "Fiecare jucător încearcă în secret să oprească un cronometru la exact 5.000 de secunde. Treceți telefonul între ture. Cel mai apropiat câștig"
-      "ă.",
+      "Fiecare jucător trebuie să oprească în secret un cronometru ascuns cât mai aproape de 5,000 secunde. Dați telefonul mai departe după fiecare "
+      "tură. Câștigă cel care se apropie cel mai mult.",
     "versusTextPoker": "Poker cu schimb de cinci cărți",
     "versusTextPokerDraw": "Confirmați mâna",
     "versusTextPokerIntro":
@@ -37455,7 +37573,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Показать мою карту",
     "versusTextHigherWrong": "Неверно!",
     "versusTextHighFive": "Дуэль на реакцию",
-    "versusTextHighFiveInfo": "Вытяните руки. Попробуйте коснуться руки соперника, пока он её не убрал. После каждой попытки меняйтесь ролями.",
+    "versusTextHighFiveInfo":
+      "Вытяните руки. У каждого есть три попытки коснуться руки соперника, пока тот её не отдёрнул. Меняйтесь ролями после каждой попытки.",
     "versusTextJokeDuel": "Дуэль плохих шуток",
     "versusTextJokeDuelInfo":
       "По очереди рассказывайте глупые шутки, стараясь не засмеяться. Кто первым засмеётся, тот проиграл. Если никто не засмеётся, компания выберет "
@@ -37481,7 +37600,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Каждый рассказывает свою самую необычную паранормальную или загадочную историю. Компания голосует за наиболее впечатляющую.",
     "versusTextPerfectTimer": "Идеальный секундомер",
     "versusTextPerfectTimerInfo":
-      "По очереди попытайтесь остановить скрытый таймер ровно на 5,000 секунды. Передавайте телефон. Кто ближе к цели, тот и победил.",
+      "Каждый игрок должен тайно остановить скрытый секундомер как можно ближе к отметке 5,000 секунды. Передавайте телефон после каждого хода. Побе"
+      "ждает тот, кто окажется ближе всего к цели.",
     "versusTextPoker": "Покер с обменом пяти карт",
     "versusTextPokerDraw": "Подтвердить карты",
     "versusTextPokerIntro":
@@ -37913,7 +38033,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ntabwo ari byiza!",
     "versusTextHighFive": "Irushanwa ryo kwitwara vuba",
     "versusTextHighFiveInfo":
-      "Rambura amaboko. Gerageza gukanda ukuboko k'undi mukinnyi mbere yuko bakuramo. Hindura inshingano nyuma yo kugerageza.",
+      "Murambure amaboko. Buri wese afite amahirwe atatu yo gukora ku kuboko k’uwo bahanganye mbere y’uko agukuraho. Muhinduranye inshingano nyuma y"
+      "a buri gerageza.",
     "versusTextJokeDuel": "Urwenya rubi duel",
     "versusTextJokeDuelInfo":
       "Hinduranya kuvuga urwenya rwubusa udasetse. Umukinnyi wambere useka aratsindwa. Niba ntanumwe useka, itsinda rihitamo urwenya.",
@@ -37937,7 +38058,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "Buri mukinnyi asangira inkuru zabo zidasanzwe cyangwa zidasanzwe. Itsinda ritora inkuru ishimishije cyane.",
     "versusTextPerfectTimer": "Isaha yo guhagarara neza",
     "versusTextPerfectTimerInfo":
-      "Buri mukinnyi agerageza guhagarika rwihishwa kumasegonda 5.000. Hisha terefone hagati yumurongo. Intsinzi ya hafi iratsinda.",
+      "Buri mukinnyi agomba guhagarika rwihishwa isaha ihishe ibara igihe ku masegonda yegereye 5,000 uko bishoboka. Muhe undi mukinnyi telefoni nyu"
+      "ma ya buri kanya ko gukina. Uwegereye igihe cyagenwe kurusha abandi ni we utsinda.",
     "versusTextPoker": "5-Gushushanya Ikarita",
     "versusTextPokerDraw": "Emeza ukuboko",
     "versusTextPokerIntro":
@@ -38354,7 +38476,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "بلڪل نه!",
     "versusTextHighFive": "تڪڙي ردعمل جو مقابلو",
     "versusTextHighFiveInfo":
-      "پنهنجا هٿ ٻاهر ڪڍو. ڪوشش ڪريو ٻئي پليئر جي ھٿ کي ٽيپ ڪرڻ کان اڳ اھي ان کي ڇڪيندا آھن. هر ڪوشش کان پوء ڪردار تبديل ڪريو.",
+      "پنهنجا هٿ اڳتي وڌايو. هر رانديگر کي مخالف جي هٿ کي ڇهڻ جا ٽي موقعا آهن، ان کان اڳ جو هو هٿ پوئتي ڪري. هر ڪوشش کان پوءِ ڪردار مٽايو.",
     "versusTextJokeDuel": "خراب مذاق جو مقابلو",
     "versusTextJokeDuelInfo":
       "کلڻ کان سواءِ بيوقوف مذاق ٻڌائيندي موڙ وٺو. ھلڻ لاءِ پھريون رانديگر گم ٿي ويو. جيڪڏهن نه کلندي، گروپ سڀ کان وڌيڪ مذاق چونڊيندو آهي.",
@@ -38377,7 +38499,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo":
       "هر رانديگر پنهنجي عجيب غير معمولي يا پراسرار ڪهاڻي شيئر ڪري ٿو. گروپ سڀ کان وڌيڪ متاثر ڪندڙ ڪهاڻي لاء ووٽ ڏئي ٿو.",
     "versusTextPerfectTimer": "ڀرپور اسٽاپ واچ",
-    "versusTextPerfectTimerInfo": "هر پليئر ڳجهي طور تي 5.000 سيڪنڊن تي ٽائمر کي روڪڻ جي ڪوشش ڪندو آهي. موڙ جي وچ ۾ فون پاس ڪريو. ويجھو فتح.",
+    "versusTextPerfectTimerInfo":
+      "هر رانديگر کي لڪايل اسٽاپ واچ ڳجهي طرح 5.000 سيڪنڊن جي جيترو ٿي سگهي اوترو ويجهو روڪڻي آهي. هر واري کان پوءِ فون ايندڙ رانديگر کي ڏيو. جيڪو م"
+      "قرر وقت جي سڀ کان ويجهو ٿيندو سو کٽندو.",
     "versusTextPoker": "5-ڪارڊ ڊرا پوکر",
     "versusTextPokerDraw": "هٿ جي تصديق ڪريو",
     "versusTextPokerIntro": "هر پليئر کي پنج ڪارڊ ملندا آهن ۽ ٽي کي تبديل ڪري سگهن ٿا. بهترين هٿ کٽي ٿو. موڙ جي وچ ۾ فون پاس ڪريو.",
@@ -38801,7 +38925,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "ဢမ်ႇၸႂ်ႈတႄႉတႄႉ!",
     "versusTextHighFive": "ပၢင်တိုၵ်းၶိုၼ်း",
     "versusTextHighFiveInfo":
-      "ယိုတ်ႈမိုဝ်းဢွၵ်ႇ၊ ၶတ်းၸႂ် တဵၵ်းမိုဝ်း ၽူႈလဵၼ်ႈတၢင်ႇၵေႃႉ ၵွၼ်ႇၶဝ်ပႆႇၸၼ်ဢွၵ်ႇ။ လႅၵ်ႈလၢႆႈပုၼ်ႈၽွၼ်း ဝၢႆးသေ ၶတ်းၸႂ်ၵူႈပွၵ်ႈ။",
+      "ယိုတ်ႈမိုဝ်းဢွၵ်ႇ။ ၵူႈၵေႃႉမီးသၢမ်ၵမ်း တႃႇတိူဝ်ႉမိုဝ်းၵေႃႉၶႅင်ႇ ၵွၼ်ႇမၼ်းၸၼ်မိုဝ်းၶိုၼ်း။ လႅၵ်ႈပုၼ်ႈၵၼ် ဝၢႆးသေၶတ်းၸႂ်ၵူႈၵမ်း။",
     "versusTextJokeDuel": "ပၢင်တိုၵ်း လွင်ႈလဵၼ်ႈၸိူင်းဢမ်ႇလီ",
     "versusTextJokeDuelInfo":
       "လႅၵ်ႈလၢႆႈလၢတ်ႈၵႂၢမ်းလဵၼ်ႈ ဢၼ်ဢမ်ႇႁွင်ႉႁႆႈ။ ၽူႈလဵၼ်ႈဢၼ်ႁွင်ႉဢွၼ်တၢင်းသုတ်းၼၼ်ႉ သုမ်း။ သင်ဝႃႈ ဢမ်ႇႁွင်ႉႁႆႈၼႆ ၸုမ်းၶဝ်လိူၵ်ႈဢဝ် ဢၼ်လီမူၼ်ႈသိူဝ်း"
@@ -38827,8 +38951,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ ၽၢၵ်ႇတွၼ်ႈပၼ် ပိုၼ်းဢၼ်လၢၵ်ႇလၢႆး ဢမ်ႇၼၼ် ဢၼ်လပ်ႉလွင်း ဢၼ်လၢၵ်ႇလၢႆးသေပိူၼ်ႈ။ ၸုမ်းပၼ်သဵင် တႃႇၸိူင်းဢၼ်လီထၢင်ႇထိူမ်လိူဝ်ပိူၼ်ႈ။",
     "versusTextPerfectTimer": "ၶၢဝ်းယၢမ်းၵိုတ်းဢၼ်တဵမ်ထူၼ်ႈ",
     "versusTextPerfectTimerInfo":
-      "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ လပ်ႉလွင်းၶတ်းၸႂ် ၵိုတ်းယိုတ်း ၶၢဝ်းယၢမ်း ဢၼ်မီး 5.000 ၸူဝ်ႈမူင်း တႅတ်ႈတေႃးၼၼ်ႉယဝ်ႉ။ ပူၼ်ႉၾူၼ်း ၼႂ်းၵႄႈ ဝၢႆႇ။ ဢၼ်ၸမ်သုတ်းၼၼ်ႉ "
-      "ပေႉ။",
+      "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ တေလႆႈၵိုတ်းၶိူင်ႈၼပ်ႉၶၢဝ်ႈယၢမ်းဢၼ်သိူင်ႇဝႆႉ လူၺ်ႈလပ်ႉလွင်း ႁႂ်ႈၸမ် 5.000 ဝိၼႃႇထီႇ တီႈသုတ်း။ ဝၢႆးသေထိုင်ပုၼ်ႈၵူႈၵမ်း ပၼ်ၾူၼ်းတ"
+      "ေႃႇၵေႃႉထတ်းၵၼ်။ ၵေႃႉဢၼ်ၸမ်သုတ်းၼၼ်ႉပေႉ။",
     "versusTextPoker": "5-ဝႂ်ၸၼ်ပဝ်ႇၵႃႇ",
     "versusTextPokerDraw": "မၵ်းမၼ်ႈမိုဝ်း",
     "versusTextPokerIntro": "ၽူႈလဵၼ်ႈၼိုင်ႈၵေႃႉ လႆႈဝႂ် 5 ဝႂ်သေ ၸၢင်ႈတႅၼ်းလႆႈ 3 ဝႂ်။ မိုဝ်းဢၼ်လီသုတ်း ဢွင်ႇပေႉ။ ပူၼ်ႉၾူၼ်း ၼႂ်းၵႄႈ ဝၢႆႇ။",
@@ -39252,7 +39376,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "සම්පූර්ණයෙන්ම නොවේ!",
     "versusTextHighFive": "Reflex ද්වන්ධ සටන",
     "versusTextHighFiveInfo":
-      "ඔබේ දෑත් දිගු කරන්න. අනෙක් ක්‍රීඩකයාගේ අත ඉවතට ඇද දැමීමට පෙර තට්ටු කිරීමට උත්සාහ කරන්න. එක් එක් උත්සාහයෙන් පසු භූමිකාවන් මාරු කරන්න.",
+      "දෑත් ඉදිරියට දිගු කරන්න. ප්‍රතිවාදියා අත ඉවතට ගැනීමට පෙර එය ස්පර්ශ කිරීමට එක් අයෙකුට අවස්ථා තුනක් ඇත. එක් එක් උත්සාහයෙන් පසු භූමිකා මාරු කරන්"
+      "න.",
     "versusTextJokeDuel": "නරක විහිළු ද්වන්ධ සටන",
     "versusTextJokeDuelInfo":
       "හිනා නොවී මාරුවෙන් මාරුවට මෝඩ විහිළු කියනවා. සිනාසෙන පළමු ක්‍රීඩකයා පරාජය වේ. දෙදෙනාම සිනාසෙන්නේ නැත්නම්, කණ්ඩායම වඩාත් විනෝදජනක දේ තෝරා ගනී.",
@@ -39277,7 +39402,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "සෑම ක්‍රීඩකයෙක්ම ඔවුන්ගේ අමුතුම අද්භූත හෝ අද්භූත කතාව බෙදා ගනී. කණ්ඩායම වඩාත් ආකර්ෂණීය කතාව සඳහා ඡන්දය දෙයි.",
     "versusTextPerfectTimer": "පරිපූර්ණ නැවතුම් ඔරලෝසුව",
     "versusTextPerfectTimerInfo":
-      "සෑම ක්‍රීඩකයෙක්ම රහසිගතව තත්පර 5.000 ට ටයිමරයක් නැවැත්වීමට උත්සාහ කරයි. හැරීම් අතර දුරකථනය යවන්න. සමීපතමයා ජය ගනී.",
+      "සෑම ක්‍රීඩකයෙකුම සඟවා ඇති විරාම ඔරලෝසුව තත්පර 5.000ට හැකි තරම් ආසන්නව රහසේ නැවැත්විය යුතුය. එක් එක් වාරයෙන් පසු දුරකථනය ඊළඟ ක්‍රීඩකයාට දෙන්න."
+      " ඉලක්ක කාලයට වඩාත් ළං වූ ක්‍රීඩකයා ජය ගනී.",
     "versusTextPoker": "5-කාඩ් ඩ්‍රෝ පෝකර්",
     "versusTextPokerDraw": "අත තහවුරු කරන්න",
     "versusTextPokerIntro": "සෑම ක්‍රීඩකයෙකුටම කාඩ්පත් පහක් ලැබෙන අතර තුනක් දක්වා ප්‍රතිස්ථාපනය කළ හැක. හොඳම අත දිනයි. හැරීම් අතර දුරකථනය යවන්න.",
@@ -39697,7 +39823,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Ukáž moju kartu",
     "versusTextHigherWrong": "Nie tak celkom!",
     "versusTextHighFive": "Reflexný súboj",
-    "versusTextHighFiveInfo": "Natiahnite ruky. Skúste poklepať po ruke druhého hráča skôr, ako ju odtiahne. Po každom pokuse si vymeňte roly.",
+    "versusTextHighFiveInfo":
+      "Natiahnite ruky. Každý má tri pokusy dotknúť sa súperovej ruky, kým ju súper neodtiahne. Po každom pokuse si vymeňte roly.",
     "versusTextJokeDuel": "Súboj zlého vtipu",
     "versusTextJokeDuelInfo":
       "Striedajte sa v rozprávaní hlúpych vtipov bez smiechu. Prvý hráč, ktorý sa smeje, prehráva. Ak sa ani jeden nesmeje, skupina si vyberie toho "
@@ -39722,7 +39849,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Každý hráč zdieľa svoj najpodivnejší paranormálny alebo tajomný príbeh. Skupina hlasuje za najpôsobivejší príbeh.",
     "versusTextPerfectTimer": "Perfektné stopky",
     "versusTextPerfectTimerInfo":
-      "Každý hráč sa tajne pokúša zastaviť časovač presne na 5 000 sekundách. Podávajte telefón medzi zákrutami. Najbližší vyhráva.",
+      "Každý hráč musí potajomky zastaviť skryté stopky čo najbližšie k času 5,000 sekundy. Po každom ťahu podajte telefón ďalej. Vyhráva ten, kto s"
+      "a k cieľu priblíži najviac.",
     "versusTextPoker": "Poker s výmenou piatich kariet",
     "versusTextPokerDraw": "Potvrďte ruku",
     "versusTextPokerIntro": "Každý hráč dostane päť kariet a môže nahradiť až tri. Najlepšia ruka vyhráva. Podávajte telefón medzi zákrutami.",
@@ -40165,7 +40293,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Pokaži mojo kartico",
     "versusTextHigherWrong": "Ne povsem!",
     "versusTextHighFive": "Refleksni dvoboj",
-    "versusTextHighFiveInfo": "Iztegnite roke. Poskusite udariti po roki drugega igralca, preden jo umakne. Po vsakem poskusu zamenjajte vloge.",
+    "versusTextHighFiveInfo":
+      "Iztegnite roke. Vsak ima tri poskuse, da se dotakne nasprotnikove roke, preden jo ta umakne. Po vsakem poskusu zamenjajte vlogi.",
     "versusTextJokeDuel": "Dvoboj slabe šale",
     "versusTextJokeDuelInfo":
       "Izmenično pripovedujte neumne šale, ne da bi se smejali. Igralec, ki se prvi smeje, izgubi. Če se nobeden ne smeje, skupina izbere najbolj sm"
@@ -40191,7 +40320,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Vsak igralec deli svojo najbolj čudno paranormalno ali skrivnostno zgodbo. Skupina glasuje za najbolj impresivno zgodbo.",
     "versusTextPerfectTimer": "Popolna štoparica",
     "versusTextPerfectTimerInfo":
-      "Vsak igralec na skrivaj poskuša ustaviti merilnik časa na točno 5.000 sekundah. Podajte telefon med obrati. Najbližji zmaga.",
+      "Vsak igralec mora na skrivaj ustaviti skrito štoparico čim bližje času 5,000 sekunde. Po vsaki potezi podajte telefon naslednjemu igralcu. Zm"
+      "aga tisti, ki se najbolj približa cilju.",
     "versusTextPoker": "Poker z menjavo petih kart",
     "versusTextPokerDraw": "Potrdi roko",
     "versusTextPokerIntro": "Vsak igralec dobi pet kart in jih lahko zamenja do tri. Zmaga najboljša kombinacija. Podajte telefon med obrati.",
@@ -40628,7 +40758,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Ma ahan!",
     "versusTextHighFive": "Dib-u-celinta laba-geesoodka",
     "versusTextHighFiveInfo":
-      "Gacmaha u taag Isku day inaad taabato gacanta ciyaaryahanka kale ka hor inta aysan ka bixin. Bedel doorarka isku day kasta ka dib.",
+      "Gacmaha soo fidiya. Qof walba wuxuu haystaa saddex isku day oo uu ku taabto gacanta qofka kale ka hor inta aanu dib u jiidin. Doorka is weyda"
+      "arsada isku day kasta ka dib.",
     "versusTextJokeDuel": "Dul kaftan xun",
     "versusTextJokeDuelInfo":
       "Ku celceli kaftan doqonnimo ah adigoon qoslin. Laacibka ugu horreeya ee qosliya waa laga badiyay. Haddii midkoodna uusan qoslin, kooxdu waxay"
@@ -40656,8 +40787,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ugu cajiibsan.",
     "versusTextPerfectTimer": "Saacadda joogsiga saxda ah",
     "versusTextPerfectTimerInfo":
-      "Ciyaaryahan kastaa wuxuu isku dayaa inuu si qarsoodi ah u joojiyo saacadda 5.000 oo ilbiriqsi. Taleefanka u gudbi inta u dhaxaysa leexashada "
-      "Kuwa ugu dhow ayaa guuleysta.",
+      "Ciyaaryahan kastaa waa inuu si qarsoodi ah u joojiyaa saacad qarsoon sida ugu dhow ee suurtagalka ah 5.000 ilbiriqsi. Taleefanka u gudbi ciya"
+      "aryahanka xiga marka wareeggaagu dhammaado. Qofka wakhtiga bartilmaameedka ugu dhowaada ayaa guulaysta.",
     "versusTextPoker": "5-Kaarka Sawirka Turubka",
     "versusTextPokerDraw": "Xaqiiji gacanta",
     "versusTextPokerIntro":
@@ -41085,7 +41216,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Jo mjaft!",
     "versusTextHighFive": "Duel refleks",
     "versusTextHighFiveInfo":
-      "Ngrini duart tuaja. Përpiquni të prekni dorën e lojtarit tjetër përpara se ta tërheqin atë. Ndërroni rolet pas çdo përpjekjeje.",
+      "Zgjatini duart. Secili ka tri përpjekje për t’ia prekur dorën kundërshtarit para se ai ta tërheqë. Ndërroni rolet pas çdo përpjekjeje.",
     "versusTextJokeDuel": "Duel shaka e keqe",
     "versusTextJokeDuelInfo": "Thoni me radhë shaka pa qeshur. Lojtari i parë që qesh humbet. Nëse asnjëri nuk qesh, grupi zgjedh më qesharakën.",
     "versusTextLightFalseStart": "Fillimi i rremë",
@@ -41110,7 +41241,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Secili lojtar ndan historinë e tij më të çuditshme paranormale ose misterioze. Grupi voton për historinë më mbresëlënëse.",
     "versusTextPerfectTimer": "Kronometër perfekt",
     "versusTextPerfectTimerInfo":
-      "Çdo lojtar përpiqet fshehurazi të ndalojë një kohëmatës në saktësisht 5.000 sekonda. Kaloni telefonin midis kthesave. Më i afërti fiton.",
+      "Çdo lojtar duhet ta ndalë fshehurazi kronometrin e fshehur sa më afër 5,000 sekondave. Kalojani telefonin lojtarit tjetër pas çdo radhe. Fito"
+      "n ai që i afrohet më shumë kohës së synuar.",
     "versusTextPoker": "Poker 5-Draw Card",
     "versusTextPokerDraw": "Konfirmo dorën",
     "versusTextPokerIntro": "Çdo lojtar merr pesë letra dhe mund të zëvendësojë deri në tre. Dora më e mirë fiton. Kaloni telefonin midis kthesave.",
@@ -41531,7 +41663,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Покажи моју картицу",
     "versusTextHigherWrong": "Не баш!",
     "versusTextHighFive": "Рефлексни дуел",
-    "versusTextHighFiveInfo": "Испружи руке. Покушајте да додирнете руку другог играча пре него што је повуче. Замените улоге након сваког покушаја.",
+    "versusTextHighFiveInfo":
+      "Испружите руке. Свако има три покушаја да додирне противникову руку пре него што је противник повуче. Замените улоге после сваког покушаја.",
     "versusTextJokeDuel": "Дуел лоше шале",
     "versusTextJokeDuelInfo":
       "Наизменично причајте глупе вицеве ​​без смеха. Први играч који се смеје губи. Ако се ниједан не смеје, група бира најсмешнијег.",
@@ -41556,7 +41689,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Сваки играч дели своју најчуднију паранормалну или мистериозну причу. Група гласа за најупечатљивију причу.",
     "versusTextPerfectTimer": "Савршена штоперица",
     "versusTextPerfectTimerInfo":
-      "Сваки играч тајно покушава да заустави тајмер на тачно 5.000 секунди. Пребаците телефон између окрета. Најближи побеђује.",
+      "Сваки играч треба кришом да заустави скривену штоперицу што ближе времену од 5,000 секунди. После сваког потеза предајте телефон другом играч"
+      "у. Побеђује онај ко је најближи циљу.",
     "versusTextPoker": "Покер са 5 карата",
     "versusTextPokerDraw": "Потврдите руку",
     "versusTextPokerIntro": "Сваки играч добија пет карата и може заменити до три. Најбоља рука побеђује. Пребаците телефон између окрета.",
@@ -41976,7 +42110,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Pokaži moju karticu",
     "versusTextHigherWrong": "Ne baš!",
     "versusTextHighFive": "Refleksni duel",
-    "versusTextHighFiveInfo": "Ispruži ruke. Pokušajte da dodirnete ruku drugog igrača pre nego što je povuče. Zamenite uloge nakon svakog pokušaja.",
+    "versusTextHighFiveInfo":
+      "Ispružite ruke. Svako ima tri pokušaja da dodirne protivnikovu ruku pre nego što je protivnik povuče. Zamenite uloge posle svakog pokušaja.",
     "versusTextJokeDuel": "Duel loše šale",
     "versusTextJokeDuelInfo":
       "Naizmenično pričajte glupe viceve ​​bez smeha. Prvi igrač koji se smeje gubi. Ako se nijedan ne smeje, grupa bira najsmešnijeg.",
@@ -42001,7 +42136,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Svaki igrač deli svoju najčudniju paranormalnu ili misterioznu priču. Grupa glasa za najupečatljiviju priču.",
     "versusTextPerfectTimer": "Savršena štoperica",
     "versusTextPerfectTimerInfo":
-      "Svaki igrač tajno pokušava da zaustavi tajmer na tačno 5.000 sekundi. Prebacite telefon između okreta. Najbliži pobeđuje.",
+      "Svaki igrač treba krišom da zaustavi skrivenu štopericu što bliže vremenu od 5,000 sekundi. Posle svakog poteza predajte telefon drugom igrač"
+      "u. Pobeđuje onaj ko je najbliži cilju.",
     "versusTextPoker": "Poker sa 5 karata",
     "versusTextPokerDraw": "Potvrdite ruku",
     "versusTextPokerIntro": "Svaki igrač dobija pet karata i može zameniti do tri. Najbolja ruka pobeđuje. Prebacite telefon između okreta.",
@@ -42424,7 +42560,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Visa mitt kort",
     "versusTextHigherWrong": "Inte riktigt!",
     "versusTextHighFive": "Reaktionsduell",
-    "versusTextHighFiveInfo": "Sträck fram händerna. Försök nudda motståndarens hand innan den dras undan. Byt roller efter varje försök.",
+    "versusTextHighFiveInfo":
+      "Sträck fram händerna. Var och en har tre försök att nudda motståndarens hand innan den dras undan. Byt roller efter varje försök.",
     "versusTextJokeDuel": "Dåliga skämt-duell",
     "versusTextJokeDuelInfo":
       "Turas om att dra fåniga skämt utan att skratta. Den som skrattar först förlorar. Om ingen skrattar väljer gruppen det roligaste skämtet.",
@@ -42449,8 +42586,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Varje spelare berättar sin märkligaste paranormala eller mystiska historia. Gruppen röstar på den mest imponerande berättelsen.",
     "versusTextPerfectTimer": "Perfekt stoppur",
     "versusTextPerfectTimerInfo":
-      "Varje spelare försöker i hemlighet stoppa en timer på exakt 5,000 sekunder. Skicka vidare mobilen mellan turerna. Den som kommer närmast vinn"
-      "er.",
+      "Varje spelare ska i hemlighet stoppa ett dolt stoppur så nära 5,000 sekunder som möjligt. Skicka vidare mobilen efter varje tur. Den som komm"
+      "er närmast vinner.",
     "versusTextPoker": "Femkortspoker",
     "versusTextPokerDraw": "Bekräfta handen",
     "versusTextPokerIntro": "Varje spelare får fem kort och får byta upp till tre. Den bästa handen vinner. Skicka vidare mobilen mellan turerna.",
@@ -42872,7 +43009,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Sio kabisa!",
     "versusTextHighFive": "Duwa ya Reflex",
     "versusTextHighFiveInfo":
-      "Nyoosha mikono yako. Jaribu kugonga mkono wa mchezaji mwingine kabla ya kuuondoa. Badilisha majukumu baada ya kila jaribio.",
+      "Nyoosheni mikono yenu. Kila mmoja ana majaribio matatu ya kugusa mkono wa mpinzani kabla hajauvuta. Badilishaneni majukumu baada ya kila jari"
+      "bio.",
     "versusTextJokeDuel": "Duwa mbaya ya utani",
     "versusTextJokeDuelInfo":
       "Chukua zamu ya kusema utani wa kipumbavu bila kucheka. Mchezaji wa kwanza kucheka hupoteza. Ikiwa hakuna mtu anayecheka, kikundi huchagua cha"
@@ -42899,7 +43037,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Kila mchezaji anashiriki hadithi yake ya ajabu ya ajabu au ya ajabu. Kikundi kinapigia kura hadithi ya kuvutia zaidi.",
     "versusTextPerfectTimer": "Stopwatch kamili",
     "versusTextPerfectTimerInfo":
-      "Kila mchezaji anajaribu kwa siri kusimamisha kipima muda kwa sekunde 5,000 haswa. Pitisha simu kati ya zamu. Mafanikio ya karibu zaidi.",
+      "Kila mchezaji anapaswa kusimamisha kwa siri saa iliyofichwa ya kupimia muda karibu iwezekanavyo na sekunde 5.000. Pitisheni simu kwa mchezaji"
+      " anayefuata baada ya kila zamu. Anayekaribia muda uliolengwa zaidi ndiye mshindi.",
     "versusTextPoker": "5-Kadi Chora Poker",
     "versusTextPokerDraw": "Thibitisha mkono",
     "versusTextPokerIntro":
@@ -43328,7 +43467,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "முற்றிலும் இல்லை!",
     "versusTextHighFive": "அனிச்சை சண்டை",
     "versusTextHighFiveInfo":
-      "உங்கள் கைகளை நீட்டவும். மற்ற வீரரின் கையை அவர்கள் இழுக்கும் முன் தட்ட முயற்சிக்கவும். ஒவ்வொரு முயற்சிக்கும் பிறகு பாத்திரங்களை மாற்றவும்.",
+      "கைகளை நீட்டுங்கள். எதிராளர் கையைப் பின்னால் இழுக்கும் முன் அதைத் தொட ஒவ்வொருவருக்கும் மூன்று வாய்ப்புகள் உண்டு. ஒவ்வொரு முயற்சிக்குப் பிறகும்"
+      " பொறுப்புகளை மாற்றிக்கொள்ளுங்கள்.",
     "versusTextJokeDuel": "மோசமான ஜோக் சண்டை",
     "versusTextJokeDuelInfo":
       "சிரிக்காமல் வேடிக்கையான நகைச்சுவைகளை மாறி மாறிச் சொல்லுங்கள். முதலில் சிரிக்கும் வீரர் தோற்றார். இருவரும் சிரிக்கவில்லை என்றால், குழு வேடிக்க"
@@ -43357,8 +43497,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ு.",
     "versusTextPerfectTimer": "சரியான ஸ்டாப்வாட்ச்",
     "versusTextPerfectTimerInfo":
-      "ஒவ்வொரு வீரரும் ஒரு டைமரை சரியாக 5.000 வினாடிகளில் ரகசியமாக நிறுத்த முயற்சிக்கிறார்கள். திருப்பங்களுக்கு இடையில் தொலைபேசியை அனுப்பவும். நெருங"
-      "்கிய வெற்றி.",
+      "ஒவ்வொரு வீரரும் மறைக்கப்பட்ட நிறுத்துக்கடிகாரத்தை 5.000 விநாடிகளுக்கு முடிந்தவரை அருகில் ரகசியமாக நிறுத்த வேண்டும். ஒவ்வொரு முறைக்குப் பிறகும"
+      "் அடுத்த வீரரிடம் கைப்பேசியைக் கொடுங்கள். இலக்கு நேரத்தை மிகவும் நெருங்குபவர் வெல்வார்.",
     "versusTextPoker": "5-அட்டை டிரா போக்கர்",
     "versusTextPokerDraw": "கையை உறுதிப்படுத்தவும்",
     "versusTextPokerIntro":
@@ -43783,7 +43923,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "పూర్తిగా లేదు!",
     "versusTextHighFive": "రిఫ్లెక్స్ బాకీలు",
     "versusTextHighFiveInfo":
-      "మీ చేతులు పట్టుకోండి. ఇతర ఆటగాడి చేతిని తీసివేసే ముందు నొక్కడానికి ప్రయత్నించండి. ప్రతి ప్రయత్నం తర్వాత పాత్రలను మార్చండి.",
+      "చేతులు చాచండి. ప్రత్యర్థి తన చేతిని వెనక్కి తీసుకునేలోపు దాన్ని తాకడానికి ఒక్కొక్కరికీ మూడు ప్రయత్నాలు ఉంటాయి. ప్రతి ప్రయత్నం తర్వాత పాత్రలు "
+      "మార్చుకోండి.",
     "versusTextJokeDuel": "చెడు జోక్ బాకీలు",
     "versusTextJokeDuelInfo":
       "నవ్వకుండా వెర్రి జోకులు చెప్పండి. నవ్విన మొదటి ఆటగాడు ఓడిపోతాడు. ఇద్దరూ నవ్వకపోతే, సమూహం హాస్యాస్పదమైనదాన్ని ఎంచుకుంటుంది.",
@@ -43809,7 +43950,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ప్రతి ఆటగాడు వారి అసాధారణమైన అసాధారణమైన లేదా రహస్యమైన కథనాన్ని పంచుకుంటాడు. అత్యంత ఆకర్షణీయమైన కథనానికి సమూహం ఓటు వేసింది.",
     "versusTextPerfectTimer": "పర్ఫెక్ట్ స్టాప్‌వాచ్",
     "versusTextPerfectTimerInfo":
-      "ప్రతి క్రీడాకారుడు రహస్యంగా టైమర్‌ను సరిగ్గా 5.000 సెకన్లలో ఆపడానికి ప్రయత్నిస్తాడు. మలుపుల మధ్య ఫోన్‌ను పాస్ చేయండి. సమీప విజయాలు.",
+      "ప్రతి ఆటగాడు కనిపించని స్టాప్‌వాచ్‌ను రహస్యంగా 5.000 సెకన్లకు వీలైనంత దగ్గరగా ఆపాలి. ప్రతి వంతు తర్వాత ఫోన్‌ను తర్వాతి ఆటగాడికి ఇవ్వండి. లక్ష"
+      "్య సమయానికి అత్యంత దగ్గరగా వచ్చినవారు గెలుస్తారు.",
     "versusTextPoker": "5-కార్డ్ డ్రా పోకర్",
     "versusTextPokerDraw": "చేతిని నిర్ధారించండి",
     "versusTextPokerIntro":
@@ -44235,8 +44377,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "На комилан!",
     "versusTextHighFive": "Дуэли рефлекси",
     "versusTextHighFiveInfo":
-      "Дастҳои худро дароз кунед. Кӯшиш кунед, ки дасти бозигари дигарро пеш аз он ки онро кашанд, ламс кунед. Пас аз ҳар як кӯшиш нақшҳоро иваз кун"
-      "ед.",
+      "Дастҳоятонро дароз кунед. Ҳар кас се кӯшиш дорад, ки пеш аз ақиб кашидани дасти ҳариф ба он даст расонад. Пас аз ҳар кӯшиш нақшҳоро иваз куне"
+      "д.",
     "versusTextJokeDuel": "Дуэли шӯхӣ",
     "versusTextJokeDuelInfo":
       "Бо навбат шӯхиҳои бемаънӣ нагуфта, нахандед. Бозингари аввалине, ки хандид, мағлуб мешавад. Агар ҳарду наханданд, гурӯҳ хандовартаринро интих"
@@ -44262,8 +44404,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Ҳар як бозигар достони аҷибтарин ё пурасрорро нақл мекунад. Гурӯҳ барои ҳикояи таъсирбахштарин овоз медиҳад.",
     "versusTextPerfectTimer": "Сониясанҷи комил",
     "versusTextPerfectTimerInfo":
-      "Ҳар як бозигар пинҳонӣ мекӯшад, ки таймерро дар дақиқаи 5.000 сония қатъ кунад. Телефонро дар байни гардишҳо гузаронед. Наздиктарин ғолиб меш"
-      "авад.",
+      "Ҳар бозигар бояд сониясанҷи пинҳонро пинҳонӣ ба қадри имкон наздик ба 5,000 сония боздорад. Пас аз ҳар навбат телефонро ба бозигари дигар диҳ"
+      "ед. Касе, ки ба вақти ҳадаф наздиктар аст, ғолиб мешавад.",
     "versusTextPoker": "5-Карти ҷалби покер",
     "versusTextPokerDraw": "Дастро тасдиқ кунед",
     "versusTextPokerIntro":
@@ -44678,7 +44820,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "แสดงบัตรของฉัน",
     "versusTextHigherWrong": "ยังไม่เท่าไหร่!",
     "versusTextHighFive": "การต่อสู้แบบสะท้อนกลับ",
-    "versusTextHighFiveInfo": "ยื่นมือออกมา พยายามแตะมือของผู้เล่นอีกฝ่ายก่อนที่พวกเขาจะดึงมือออกไป สลับบทบาทหลังจากพยายามแต่ละครั้ง",
+    "versusTextHighFiveInfo": "ยื่นมือออกมา แต่ละคนมีโอกาสสามครั้งที่จะแตะมือคู่แข่งก่อนที่อีกฝ่ายจะชักมือกลับ สลับบทบาทหลังการลองแต่ละครั้ง",
     "versusTextJokeDuel": "การต่อสู้ตลกที่ไม่ดี",
     "versusTextJokeDuelInfo": "ผลัดกันเล่าเรื่องตลกไร้สาระโดยไม่หัวเราะ ผู้เล่นคนแรกที่หัวเราะจะแพ้ ถ้าไม่หัวเราะ กลุ่มจะเลือกคนที่สนุกที่สุด",
     "versusTextLightFalseStart": "เริ่มผิด",
@@ -44700,7 +44842,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo":
       "ผู้เล่นแต่ละคนจะแบ่งปันเรื่องราวอาถรรพณ์หรือเรื่องราวลึกลับที่แปลกประหลาดที่สุดของตน กลุ่มโหวตเรื่องที่ประทับใจที่สุด",
     "versusTextPerfectTimer": "นาฬิกาจับเวลาที่สมบูรณ์แบบ",
-    "versusTextPerfectTimerInfo": "ผู้เล่นแต่ละคนพยายามหยุดจับเวลาอย่างลับๆ ที่ 5,000 วินาทีพอดี ส่งโทรศัพท์ระหว่างเทิร์น ชัยชนะที่ใกล้เคียงที่สุด",
+    "versusTextPerfectTimerInfo":
+      "ผู้เล่นแต่ละคนต้องแอบหยุดนาฬิกาจับเวลาที่ซ่อนไว้ให้ใกล้ 5.000 วินาทีที่สุด ส่งโทรศัพท์ให้ผู้เล่นคนถัดไปเมื่อจบตา คนที่ทำเวลาได้ใกล้ที่สุดเป็น"
+      "ผู้ชนะ",
     "versusTextPoker": "โป๊กเกอร์จั่วไพ่ 5 ใบ",
     "versusTextPokerDraw": "ยืนยันยกมือ.",
     "versusTextPokerIntro": "ผู้เล่นแต่ละคนจะได้รับไพ่ห้าใบและสามารถแทนที่ได้สูงสุดสามใบ มือที่ดีที่สุดจะชนะ ส่งโทรศัพท์ระหว่างเทิร์น",
@@ -45112,7 +45256,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "ካርደይ ኣርእየኒ።",
     "versusTextHigherWrong": "ምሉእ ብምሉእ ኣይኮነን!",
     "versusTextHighFive": "ሪፍለክስ ድውል",
-    "versusTextHighFiveInfo": "ኣእዳውካ ዘርጊሕካ። ቅድሚ ምስሓቦም ኢድ ናይ’ቲ ካልእ ተጻዋታይ ክትጥውቖ ፈትን። ድሕሪ ነፍሲ ወከፍ ፈተነ ተራታት ምቕያር።",
+    "versusTextHighFiveInfo": "ኣእዳውኩም ዘርግሑ። ነፍሲ ወከፍኩም ተጻዋታይ መወዳድርቱ ኢዱ ቅድሚ ምስሓቡ ንምትንካፍ ሰለስተ ዕድላት ኣለዉዎ። ድሕሪ ነፍሲ ወከፍ ፈተነ ተራኹም ተቐያየሩ።",
     "versusTextJokeDuel": "ሕማቕ ዋዛ ድውል",
     "versusTextJokeDuelInfo": "በብተራ ከይሰሓቕኩም ዕሽነት ዝመልኦ ዋዛታት ምዝራብ። ቀዳማይ ዝስሕቕ ተጻዋታይ ይስዓር። ክልቲኦም እንተዘይሰሓቑ፡ እታ ጉጅለ ነቲ ዝስሕቕ ትመርጽ።",
     "versusTextLightFalseStart": "ናይ ሓሶት ጅማሮ",
@@ -45132,7 +45276,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "ፓራኖርማል ዛንታታት",
     "versusTextParanormalStoryDuelInfo": "ነፍሲ ወከፍ ተጻዋታይ ዝገርም ፓራኖርማል ወይ ምስጢራዊ ታሪኹ የካፍል። እቲ ጉጅለ ነቲ ኣዝዩ ዝድነቕ ዛንታ ድምጺ ይህብ።",
     "versusTextPerfectTimer": "ፍጹም ስቶፕ ሰዓት",
-    "versusTextPerfectTimerInfo": "ነፍሲ ወከፍ ተጻዋታይ ብሕቡእ ንሓደ ታይመር ልክዕ ኣብ 5.000 ካልኢት ደው ከብሎ ይፍትን። ኣብ መንጎ መጠወሪታት ቴለፎን ኣሕልፋ። እቲ ዝቐረበ ይዕወት።",
+    "versusTextPerfectTimerInfo":
+      "ነፍሲ ወከፍ ተጻዋታይ ነታ ዝተሓብአት መቑጸሪት ግዜ ብምስጢር ናብ 5.000 ካልኢት ብዝከኣል መጠን ኣቕሪቡ ደው ከብላ ኣለዎ። ድሕሪ ነፍሲ ወከፍ ተራ ስልኪ ናብ ቀጻሊ ተጻዋታይ ኣመሓላልፉ። እቲ ዝቐረበ ይዕወት።",
     "versusTextPoker": "5-ካርድ ድራው ፖከር",
     "versusTextPokerDraw": "ኢድ ኣረጋግጽ",
     "versusTextPokerIntro": "ነፍሲ ወከፍ ተጻዋታይ ሓሙሽተ ካርድታት ይረክብ፡ ክሳብ ሰለስተ ድማ ክቕይር ይኽእል። እታ ዝበለጸት ኢድ እያ ትዕወት። ኣብ መንጎ መጠወሪታት ቴለፎን ኣሕልፋ።",
@@ -45547,7 +45692,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Kartamy görkez",
     "versusTextHigherWrong": "Düşnükli däl!",
     "versusTextHighFive": "Refleks duel",
-    "versusTextHighFiveInfo": "Elleriňizi uzadyň. Beýleki oýunçynyň elini çekmezden ozal degmäge synanyşyň. Her synanyşykdan soň rollary çalşyň.",
+    "versusTextHighFiveInfo":
+      "Elleriňizi uzadyň. Her oýunçynyň garşydaşy elini çekmänkä onuň eline degmek üçin üç synanyşygy bar. Her synanyşykdan soň rollary çalşyň.",
     "versusTextJokeDuel": "Erbet degişme duel",
     "versusTextJokeDuelInfo": "Gülmän, manysyz degişmeler aýdyp beriň. Ilkinji gülen oýunçy ýeňilýär. Ikisem gülmese, topar iň gülkünçini saýlaýar.",
     "versusTextLightFalseStart": "Nädogry başlangyç",
@@ -45569,7 +45715,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "Her bir oýunçy iň geň paranormal ýa-da syrly hekaýany paýlaşýar. Topar iň täsirli hekaýa üçin ses berýär.",
     "versusTextPerfectTimer": "Ajaýyp sekundomer",
     "versusTextPerfectTimerInfo":
-      "Her bir oýunçy taýmerini takmynan 5.000 sekuntda saklamaga synanyşýar. Telefony öwrümleriň arasynda geçiriň. Iň ýakyn ýeňiş gazandy.",
+      "Her oýunçy gizlenen sekundomeri 5,000 sekunda mümkin boldugyça ýakyn wagtda gizlinlikde saklamaly. Her gezeginden soň telefony indiki oýunça "
+      "beriň. Maksada iň ýakyn gelen ýeňýär.",
     "versusTextPoker": "5 kartoçka çyzmak pokeri",
     "versusTextPokerDraw": "Eliňizi tassyklaň",
     "versusTextPokerIntro": "Her bir oýunçy bäş kartoçka alýar we üçe çenli çalşyp biler. Iň gowy eli ýeňýär. Telefony öwrümleriň arasynda geçiriň.",
@@ -45990,7 +46137,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Kartımı göster",
     "versusTextHigherWrong": "Pek değil!",
     "versusTextHighFive": "Refleks düellosu",
-    "versusTextHighFiveInfo": "Ellerinizi uzatın. Diğer oyuncunun elini çekmeden önce ona dokunmaya çalışın. Her denemeden sonra rolleri değiştirin.",
+    "versusTextHighFiveInfo":
+      "Ellerinizi uzatın. Her oyuncunun, rakibi elini çekmeden önce eline dokunmak için üç deneme hakkı var. Her denemeden sonra rolleri değiştirin.",
     "versusTextJokeDuel": "Kötü şaka düellosu",
     "versusTextJokeDuelInfo": "Sırayla gülmeden aptalca şakalar yapın. İlk gülen oyuncu kaybeder. İkisi de gülmezse grup en komik olanı seçer.",
     "versusTextLightFalseStart": "Yanlış başlangıç",
@@ -46013,7 +46161,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "Her oyuncu en tuhaf paranormal veya gizemli hikayesini paylaşıyor. Grup en etkileyici hikayeye oy verir.",
     "versusTextPerfectTimer": "Mükemmel kronometre",
     "versusTextPerfectTimerInfo":
-      "Her oyuncu gizlice bir zamanlayıcıyı tam olarak 5.000 saniyede durdurmaya çalışır. Telefonu dönüşler arasında geçirin. En yakın olan kazanır.",
+      "Her oyuncu gizli kronometreyi 5,000 saniyeye olabildiğince yakın bir anda gizlice durdurmalı. Her sıradan sonra telefonu diğer oyuncuya verin"
+      ". Hedef süreye en çok yaklaşan kazanır.",
     "versusTextPoker": "5 Kartlı Poker",
     "versusTextPokerDraw": "Elinizi onaylayın",
     "versusTextPokerIntro":
@@ -46450,7 +46599,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Не зовсім!",
     "versusTextHighFive": "Рефлекторна дуель",
     "versusTextHighFiveInfo":
-      "Простягни руки. Спробуйте торкнутися руки іншого гравця, перш ніж він відтягне її. Міняйтеся ролями після кожної спроби.",
+      "Простягніть руки. Кожен має три спроби торкнутися руки суперника, перш ніж той її відсмикне. Міняйтеся ролями після кожної спроби.",
     "versusTextJokeDuel": "Поганий жарт дуель",
     "versusTextJokeDuelInfo":
       "По черзі розповідайте дурні жарти, не сміючись. Програє той гравець, який засміється першим. Якщо жоден не сміється, група обирає найсмішнішо"
@@ -46475,7 +46624,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Кожен гравець ділиться своєю найдивнішою паранормальною або таємничою історією. Група голосує за найбільш вражаючу історію.",
     "versusTextPerfectTimer": "Ідеальний секундомір",
     "versusTextPerfectTimerInfo":
-      "Кожен гравець таємно намагається зупинити таймер рівно на 5000 секунд. Передавайте телефон між чергами. Перемагає найближчий.",
+      "Кожен гравець має потай зупинити прихований секундомір якомога ближче до позначки 5,000 секунди. Передавайте телефон після кожного ходу. Пере"
+      "магає той, хто найбільше наблизиться до цілі.",
     "versusTextPoker": "5-картковий дро-покер",
     "versusTextPokerDraw": "Підтвердити руку",
     "versusTextPokerIntro": "Кожен гравець отримує п'ять карток і може замінити до трьох. Перемагає найкраща рука. Передавайте телефон між чергами.",
@@ -46905,7 +47055,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "میرا کارڈ دکھائیں۔",
     "versusTextHigherWrong": "بالکل نہیں!",
     "versusTextHighFive": "اضطراری دوندویودق",
-    "versusTextHighFiveInfo": "اپنے ہاتھ پکڑو۔ دوسرے کھلاڑی کے ہاتھ کو ہٹانے سے پہلے اسے تھپتھپانے کی کوشش کریں۔ ہر کوشش کے بعد کردار تبدیل کریں۔",
+    "versusTextHighFiveInfo":
+      "ہاتھ آگے بڑھائیں۔ ہر کھلاڑی کے پاس مخالف کا ہاتھ پیچھے کھینچنے سے پہلے اسے چھونے کے تین موقعے ہیں۔ ہر کوشش کے بعد کردار بدلیں۔",
     "versusTextJokeDuel": "برا مذاق دوندویودق",
     "versusTextJokeDuelInfo":
       "باری باری ہنسے بغیر احمقانہ لطیفے سنائیں۔ ہنسنے والا پہلا کھلاڑی ہار جاتا ہے۔ اگر دونوں میں سے کوئی بھی نہیں ہنستا ہے، تو گروپ سب سے مزے دار "
@@ -46931,7 +47082,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ہر کھلاڑی اپنی عجیب و غریب غیر معمولی یا پراسرار کہانی شیئر کرتا ہے۔ گروپ سب سے زیادہ متاثر کن کہانی کو ووٹ دیتا ہے۔",
     "versusTextPerfectTimer": "کامل اسٹاپ واچ",
     "versusTextPerfectTimerInfo":
-      "ہر کھلاڑی خفیہ طور پر ٹائمر کو بالکل 5.000 سیکنڈ پر روکنے کی کوشش کرتا ہے۔ موڑ کے درمیان فون پاس کریں۔ قریب ترین جیت۔",
+      "ہر کھلاڑی کو چھپی ہوئی اسٹاپ واچ چپکے سے 5.000 سیکنڈ کے جتنا ممکن ہو قریب روکنی ہے۔ ہر باری کے بعد فون اگلے کھلاڑی کو دیں۔ جو مقررہ وقت کے سب"
+      " سے قریب پہنچے، وہ جیتے گا۔",
     "versusTextPoker": "5-کارڈ ڈرا پوکر",
     "versusTextPokerDraw": "ہاتھ کی تصدیق کریں۔",
     "versusTextPokerIntro": "ہر کھلاڑی کو پانچ کارڈ ملتے ہیں اور وہ تین تک بدل سکتے ہیں۔ بہترین ہاتھ جیتتا ہے۔ موڑ کے درمیان فون پاس کریں۔",
@@ -47356,7 +47508,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "To'liq emas!",
     "versusTextHighFive": "Refleks dueli",
     "versusTextHighFiveInfo":
-      "Qo'llaringizni uzating. Boshqa o'yinchining qo'lini tortib olishdan oldin unga tegib ko'ring. Har bir urinishdan keyin rollarni almashtiring.",
+      "Qo‘llaringizni uzating. Har bir o‘yinchida raqib qo‘lini tortib olishidan oldin unga tegish uchun uchta urinish bor. Har urinishdan keyin rol"
+      "larni almashtiring.",
     "versusTextJokeDuel": "Yomon hazil dueli",
     "versusTextJokeDuelInfo":
       "Navbat bilan kulmasdan bema'ni hazillarni ayting. Birinchi kulgan o'yinchi yutqazadi. Ikkalasi ham kulmasa, guruh eng kulgilini tanlaydi.",
@@ -47381,8 +47534,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Har bir o'yinchi o'zining eng g'alati paranormal yoki sirli hikoyasini baham ko'radi. Guruh eng ta'sirli hikoyaga ovoz beradi.",
     "versusTextPerfectTimer": "Mukammal sekundomer",
     "versusTextPerfectTimerInfo":
-      "Har bir o'yinchi yashirincha taymerni 5000 soniyada to'xtatishga harakat qiladi. Telefonni burilishlar orasida o'tkazing. Eng yaqin g'alaba q"
-      "ozonadi.",
+      "Har bir o‘yinchi yashirin sekundomerni 5,000 soniyaga imkon qadar yaqin vaqtda sir saqlagan holda to‘xtatishi kerak. Har navbatdan keyin tele"
+      "fonni keyingi o‘yinchiga bering. Belgilangan vaqtga eng yaqin kelgan yutadi.",
     "versusTextPoker": "5-karta Draw Poker",
     "versusTextPokerDraw": "Qo'lni tasdiqlang",
     "versusTextPokerIntro":
@@ -47805,7 +47958,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Cho tôi xem thẻ của tôi",
     "versusTextHigherWrong": "Không hẳn!",
     "versusTextHighFive": "Trận đấu phản xạ",
-    "versusTextHighFiveInfo": "Đưa tay ra. Cố gắng chạm vào tay người chơi khác trước khi họ rút tay ra. Chuyển đổi vai trò sau mỗi lần thử.",
+    "versusTextHighFiveInfo": "Đưa tay ra. Mỗi người có ba lần thử chạm vào tay đối thủ trước khi họ rụt tay lại. Đổi vai sau mỗi lần thử.",
     "versusTextJokeDuel": "Trận đấu dở tệ",
     "versusTextJokeDuelInfo":
       "Lần lượt kể những câu chuyện cười ngớ ngẩn mà không cười. Người chơi đầu tiên cười sẽ thua. Nếu cả hai đều không cười thì nhóm sẽ chọn người "
@@ -47832,7 +47985,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Mỗi người chơi chia sẻ câu chuyện huyền bí hoặc bí ẩn kỳ lạ nhất của họ. Nhóm bình chọn câu chuyện ấn tượng nhất.",
     "versusTextPerfectTimer": "Đồng hồ bấm giờ hoàn hảo",
     "versusTextPerfectTimerInfo":
-      "Mỗi người chơi bí mật cố gắng dừng đồng hồ ở đúng 5.000 giây. Chuyển điện thoại giữa các lượt. Chiến thắng gần nhất.",
+      "Mỗi người chơi phải bí mật dừng đồng hồ bấm giờ bị ẩn ở thời điểm gần 5,000 giây nhất có thể. Chuyền điện thoại cho người tiếp theo sau mỗi l"
+      "ượt. Ai gần mốc thời gian nhất sẽ thắng.",
     "versusTextPoker": "Xì phé rút 5 lá",
     "versusTextPokerDraw": "Xác nhận tay",
     "versusTextPokerIntro":
@@ -48254,7 +48408,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Ṣe afihan kaadi mi",
     "versusTextHigherWrong": "Ko oyimbo!",
     "versusTextHighFive": "Mubahila Reflex",
-    "versusTextHighFiveInfo": "Gbe ọwọ rẹ jade. Gbiyanju lati tẹ ọwọ ẹrọ orin miiran ki wọn to fa kuro. Yipada awọn ipa lẹhin igbiyanju kọọkan.",
+    "versusTextHighFiveInfo":
+      "Ẹ na ọwọ́ yín síwájú. Ẹni kọ̀ọ̀kan ní àǹfààní mẹ́ta láti fọwọ́ kan ọwọ́ alátakò kí ó tó fà á sẹ́yìn. Ẹ pààrọ̀ ipa lẹ́yìn ìgbìyànjú kọ̀ọ̀kan.",
     "versusTextJokeDuel": "Duel awada buburu",
     "versusTextJokeDuelInfo":
       "Ya awọn akoko sisọ awọn awada aṣiwere laisi rẹrin. Ni igba akọkọ ti player lati rerin npadanu. Ti o ba ti bẹni rẹrin, awọn ẹgbẹ yan awọn funn"
@@ -48278,7 +48433,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo": "Ẹrọ orin kọọkan pin woran wọn ajeji tabi itan aramada. Ẹgbẹ naa dibo fun itan iyalẹnu julọ.",
     "versusTextPerfectTimer": "Aago iṣẹju-aaya pipe",
     "versusTextPerfectTimerInfo":
-      "Ẹrọ orin kọọkan n gbiyanju ni ikoko lati da aago duro ni deede 5.000 awọn aaya. Ṣe foonu naa laarin awọn iyipada. Awọn sunmọ bori.",
+      "Ẹni kọ̀ọ̀kan gbọ́dọ̀ dá aago ìdíwọ̀n tí a fi pamọ́ dúró ní ìkọ̀kọ̀ ní àkókò tó sún mọ́ ìṣẹ́jú-àáyá 5.000 bí ó ti lè ṣeé ṣe. Ẹ fi fóònù fún ẹn"
+      "i tó kàn lẹ́yìn ìgbà kọ̀ọ̀kan. Ẹni tó sún mọ́ àkókò náà jù ló borí.",
     "versusTextPoker": "5-Kaadi Fa poka",
     "versusTextPokerDraw": "Jẹrisi ọwọ",
     "versusTextPokerIntro":
@@ -48688,7 +48844,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "出示我張卡",
     "versusTextHigherWrong": "唔係幾！",
     "versusTextHighFive": "反射對決",
-    "versusTextHighFiveInfo": "伸出你雙手。喺對方玩家拉開之前，試下撳一下對方嘅手。每次嘗試之後切換角色。",
+    "versusTextHighFiveInfo": "伸出雙手。每人有三次機會喺對手縮手之前掂到佢隻手。每試完一次就交換攻守。",
     "versusTextJokeDuel": "壞笑話對決",
     "versusTextJokeDuelInfo": "輪流講啲傻笑話唔笑。第一個笑嘅玩家輸咗。如果兩個都唔笑，嗰組就會揀最搞笑嘅。",
     "versusTextLightFalseStart": "假開始",
@@ -48708,7 +48864,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "超自然故事",
     "versusTextParanormalStoryDuelInfo": "每個玩家都會分享佢哋最奇怪嘅超自然或神秘故事。呢個群組投票選出最令人印象深刻嘅故事。",
     "versusTextPerfectTimer": "完美嘅秒針",
-    "versusTextPerfectTimerInfo": "每個玩家都會偷偷地嘗試喺正確嘅5.000秒停止計時器。喺轉彎之間傳電話。最接近嘅人贏。",
+    "versusTextPerfectTimerInfo": "每個玩家要暗中撳停隱藏嘅計時器，盡量接近 5.000 秒。每次輪完就將手機畀下一位。最接近目標時間嗰個贏。",
     "versusTextPoker": "5 張抽牌扑克",
     "versusTextPokerDraw": "確認手",
     "versusTextPokerIntro": "每個玩家得到五張牌，最多可以換三張。最好嘅牌贏。喺轉彎之間傳電話。",
@@ -49124,7 +49280,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "Yawj baiz gou",
     "versusTextHigherWrong": "Mbouj deng!",
     "versusTextHighFive": "Doxsaiq diemj fwngz",
-    "versusTextHighFiveInfo": "Song boux deuj fwngz ok. Caemh diemj fwngz bouxwnq gonq de daemh fwngz dauq. Moix baez vuenh giek.",
+    "versusTextHighFiveInfo":
+      "Deuj fwngz ok. Moix boux miz sam baez cij diemj fwngz boux doiq souj gonq de daemh fwngz dauq. Moix baez liux vuenh giek.",
     "versusTextJokeDuel": "Doxsaiq vahriu",
     "versusTextJokeDuelInfo":
       "Song boux lunzlauz gangj vahriu, mbouj ndaej riu. Boux lawz riu daeuz, boux de su. Danghnaeuz song boux mbouj riu, gyoengq bouxwnq senj boux "
@@ -49148,7 +49305,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuelInfo":
       "Moix boux gangj gojgaeqfangz roxnaeuz gojgaeq gizguaiq bonjfaenh. Gyoengq bouxwnq douzbiuq senj gojgaeq ceiq hawj vunz geiq.",
     "versusTextPerfectTimer": "Dinghseiz cinj",
-    "versusTextPerfectTimerInfo": "Moix boux cangz seizgan, dingz youq 5.000 miux. Hawj denva bae boux baezlaeng. Boux ceiq gaenh ndaej gvaq.",
+    "versusTextPerfectTimerInfo":
+      "Moix boux aeu dingz cangz seizgan roengq daih, youq 5.000 miux gaenh ceiq. Moix baez liux, hawj denva boux baezlaeng. Boux ceiq gaenh seizgan"
+      " ndei ndaej gvaq.",
     "versusTextPoker": "Poker 5 baiz",
     "versusTextPokerDraw": "Dinghcinj gij baiz",
     "versusTextPokerIntro":
@@ -49557,7 +49716,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "查看我的卡牌",
     "versusTextHigherWrong": "没猜中！",
     "versusTextHighFive": "反应对决",
-    "versusTextHighFiveInfo": "伸出双手，在对方缩回手之前拍到对方的手。每次尝试后交换角色。",
+    "versusTextHighFiveInfo": "伸出双手。每人有三次机会，在对手缩手前碰到对方的手。每次尝试后交换攻守。",
     "versusTextJokeDuel": "冷笑话对决",
     "versusTextJokeDuelInfo": "轮流讲冷笑话，尽量不要笑。先笑的人输。如果都没笑，由其他人选出最好笑的笑话。",
     "versusTextLightFalseStart": "抢跑",
@@ -49577,7 +49736,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "灵异故事对决",
     "versusTextParanormalStoryDuelInfo": "双方各讲一个最奇怪的灵异或神秘故事。其他人投票选出最精彩的故事。",
     "versusTextPerfectTimer": "精准秒表",
-    "versusTextPerfectTimerInfo": "每人轮流尝试在恰好 5.000 秒时停止计时器。计时结果保密，轮流传递手机。最接近目标者获胜。",
+    "versusTextPerfectTimerInfo": "每位玩家都要悄悄停下隐藏的秒表，尽量接近 5.000 秒。每回合结束后把手机交给下一位。最接近目标时间的人获胜。",
     "versusTextPoker": "五张换牌扑克",
     "versusTextPokerDraw": "确认手牌",
     "versusTextPokerIntro": "每人获得五张牌，最多可换掉三张。牌型最大者获胜。轮到下一位时请传递手机。",
@@ -49958,7 +50117,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherReady": "檢視我的卡牌",
     "versusTextHigherWrong": "沒猜中！",
     "versusTextHighFive": "反應對決",
-    "versusTextHighFiveInfo": "伸出雙手，在對方縮回手之前拍到對方的手。每次嘗試後交換角色。",
+    "versusTextHighFiveInfo": "伸出雙手。每人有三次機會，在對手縮手前碰到對方的手。每次嘗試後交換攻守。",
     "versusTextJokeDuel": "冷笑話對決",
     "versusTextJokeDuelInfo": "輪流講冷笑話，儘量不要笑。先笑的人輸。如果都沒笑，由其他人選出最好笑的笑話。",
     "versusTextLightFalseStart": "搶跑",
@@ -49977,7 +50136,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "靈異故事對決",
     "versusTextParanormalStoryDuelInfo": "雙方各講一個最奇怪的靈異或神秘故事。其他人投票選出最精彩的故事。",
     "versusTextPerfectTimer": "精準秒錶",
-    "versusTextPerfectTimerInfo": "每人輪流嘗試在恰好 5.000 秒時停止計時器。計時結果保密，輪流傳遞手機。最接近目標者獲勝。",
+    "versusTextPerfectTimerInfo": "每位玩家都要悄悄停下隱藏的碼錶，盡量接近 5.000 秒。每回合結束後把手機交給下一位。最接近目標時間的人獲勝。",
     "versusTextPoker": "五張換牌撲克",
     "versusTextPokerDraw": "確認手牌",
     "versusTextPokerIntro": "每人獲得五張牌，最多可換掉三張。牌型最大者獲勝。輪到下一位時請傳遞手機。",
@@ -50391,7 +50550,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextHigherWrong": "Hhayi impela!",
     "versusTextHighFive": "I-Reflex duel",
     "versusTextHighFiveInfo":
-      "Yelula izandla zakho. Zama ukuthinta isandla somunye umdlali ngaphambi kokuthi asikhiphe. Shintsha izindima ngemva komzamo ngamunye.",
+      "Yelulani izandla zenu. Umdlali ngamunye unamathuba amathathu okuthinta isandla sembangi ngaphambi kokuba isihoxise. Shintshanani ngezindima n"
+      "gemva komzamo ngamunye.",
     "versusTextJokeDuel": "Umncintiswano wamahlaya amabi",
     "versusTextJokeDuelInfo":
       "Nishintshane ngokuxoxa amahlaya angasile ngaphandle kokuhleka. Umdlali wokuqala ukuhleka wehluliwe. Uma kungahleki, iqembu likhetha okuhlekis"
@@ -50418,8 +50578,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Umdlali ngamunye wabelana ngendaba yakhe exakile noma eyimfihlakalo. Iqembu ivotela indaba ehlaba umxhwele kakhulu.",
     "versusTextPerfectTimer": "Isitophuwashi esiphelele",
     "versusTextPerfectTimerInfo":
-      "Umdlali ngamunye uzama ngokuyimfihlo ukumisa isibali sikhathi ngamasekhondi angu-5,000 ncamashi. Dlulisa ifoni phakathi kokushintshana. Osedu"
-      "zane uyawina.",
+      "Umdlali ngamunye kufanele amise ngasese iwashi lokukala isikhathi elifihliwe eduze kwemizuzwana engu-5,000 ngangokunokwenzeka. Dlulisela ifon"
+      "i kumdlali olandelayo ngemva kwethuba ngalinye. Osondela kakhulu esikhathini esiqondiwe uyawina.",
     "versusTextPoker": "5-Amakhadi Dweba Poker",
     "versusTextPokerDraw": "Qinisekisa isandla",
     "versusTextPokerIntro":
