@@ -185,13 +185,31 @@ class CaptureTests(unittest.TestCase):
             'appearanceTitle': 'Apariencia', 'drinkingRules': 'Reglas de beber',
             'appearanceApply': 'Aplicar',
         }, Path('/tmp'), 1)
-        capture.home = Mock()
+        capture.open_top_bar_menu = Mock()
         capture.back = Mock()
         capture.set_drinking_rules(True)
         emu.tap.assert_called_once_with(switch)
         self.assertEqual(emu.press.call_args_list, [call('Apariencia'), call('Aplicar')])
         emu.control.assert_called_once_with('Aplicar')
         capture.back.assert_called_once_with()
+
+    def test_top_bar_menu_is_the_rightmost_button_aligned_with_the_trophy(self):
+        def button(label, bounds):
+            control = node(label)
+            control.attrib.update({'class': 'android.widget.Button', 'bounds': bounds, 'clickable': 'true', 'enabled': 'true'})
+            return control
+
+        trophy = button('Logros', '[52,152][146,246]')
+        gallery = button('Minijuegos', '[157,152][251,246]')
+        menu = button('Mostrar menú', '[934,162][1028,257]')
+        add = button('Agregar', '[1000,333][1080,465]')
+        emu = capture_play.Emulator('adb', 'emulator-5554')
+        emu.width, emu.height = 1080, 2400
+        emu.tap = Mock()
+        capture = capture_play.Capture(emu, {'achievementsTitle': 'Logros'}, Path('/tmp'), 1)
+        capture.home = Mock(return_value=[trophy, gallery, add, menu])
+        capture.open_top_bar_menu()
+        emu.tap.assert_called_once_with(menu)
 
     def test_drinking_rules_already_correct_does_not_toggle(self):
         emu = Mock()
@@ -201,12 +219,13 @@ class CaptureTests(unittest.TestCase):
         capture = capture_play.Capture(emu, {
             'appearanceTitle': 'Apariencia', 'drinkingRules': 'Reglas de beber',
         }, Path('/tmp'), 1)
-        capture.home = Mock()
+        capture.open_top_bar_menu = Mock()
         capture.back = Mock()
         capture.set_drinking_rules(False)
         emu.tap.assert_not_called()
         emu.press.assert_called_once_with('Apariencia')
         capture.back.assert_called_once_with()
+        capture.open_top_bar_menu.assert_called_once_with()
 
     def test_yo_nunca_rejects_visible_label_in_neutral_capture(self):
         emu = Mock()

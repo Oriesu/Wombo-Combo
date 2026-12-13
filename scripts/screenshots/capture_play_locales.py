@@ -415,8 +415,24 @@ class Capture:
           and label in self.emu.words(node) and self.emu.point(node)):
         return node
     return None
+  def open_top_bar_menu(self):
+    nodes = self.home()
+    trophy = self.emu.find(nodes, self.labels['achievementsTitle'], enabled=True)
+    if trophy is None:
+      raise RuntimeError('No apareció Logros en la barra superior')
+    _, top, right, bottom = map(int, re.findall(r'-?\d+', trophy.get('bounds', '')))
+    controls = []
+    for node in nodes:
+      if node.get('class') != 'android.widget.Button' or node.get('enabled') != 'true' or node.get('clickable') != 'true':
+        continue
+      point = self.emu.point(node)
+      if point and point[0] > right and top <= point[1] < bottom:
+        controls.append((point[0], node))
+    if not controls:
+      raise RuntimeError('No apareció el botón del menú a la derecha de la barra superior')
+    self.emu.tap(max(controls, key=lambda control: control[0])[1])
   def set_drinking_rules(self, enabled):
-    self.home()
+    self.open_top_bar_menu()
     self.emu.press(self.labels['appearanceTitle'])
     control = self.emu.await_nodes(self.drinking_switch, repr(self.labels['drinkingRules']))
     expected = str(enabled).lower()
