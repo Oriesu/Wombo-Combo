@@ -327,7 +327,13 @@ class AppTopBar extends StatelessWidget {
                 padding: const EdgeInsets.only(bottom: 8),
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
+                  textDirection: TextDirection.ltr,
                   children: [
+                      AchievementsTrophyButton(
+                        key: const ValueKey('top-bar-achievements-button'),
+                        size: controlSize, iconSize: scaledIconSize
+                      ),
+                      SizedBox(width: buttonGap),
                       IconButton(
                         tooltip: GamesScreen.titleFor(context),
                         onPressed: () => _openGamesScreen(context),
@@ -336,11 +342,6 @@ class AppTopBar extends StatelessWidget {
                         padding: EdgeInsets.zero,
                         constraints: BoxConstraints.tightFor(width: controlSize, height: controlSize),
                         icon: WebpIcon('ui_sports_esports.webp', color: iconAccent)
-                      ),
-                      SizedBox(width: buttonGap),
-                      AchievementsTrophyButton(
-                        key: const ValueKey('top-bar-achievements-button'),
-                        size: controlSize, iconSize: scaledIconSize
                       ),
                       SizedBox(width: buttonGap),
                       if (showBottle) ...[
