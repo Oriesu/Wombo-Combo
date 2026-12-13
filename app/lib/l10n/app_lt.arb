@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Atraskite kiekvieną komandos iššūkį.",
   "achievementDescription_terrible_decisions_expert": "Atraskite kiekvieną baisų sprendimą.",
   "achievementDescription_truth_seeker": "Atraskite kiekvieną tiesą.",
-  "achievementDescription_wombo_combo_bottoms_up": "Atraskite kiekvieną raginimą gerti.",
   "achievementDescription_wombo_combo_champion": "Užbaikite Wombo Combo žaidimą.",
   "achievementDescription_wombo_combo_geek": "Atraskite kiekvieną „geek“ klausimą.",
-  "achievementDescription_wombo_combo_rulebook": "Atraskite kiekvieną taisyklę.",
   "achievementEasterEgg": "Paslėptas velykinis kiaušinis",
   "achievementsCount": "{completed} iš {total} atrakintas",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Komandos iššūkio čempionas",
   "achievementTitle_terrible_decisions_expert": "Baisių sprendimų ekspertas",
   "achievementTitle_truth_seeker": "Tiesa ar drąsa: tiesos ieškotojas",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: iš apačios į viršų",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Čempionas",
   "achievementTitle_wombo_combo_geek": "Wombo Combo žinovas",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Taisyklės",
   "add": "Pridėti",
   "addNamesHint": "Pridėk vardus",
   "addNamesUnlockModes": "Pridėk žaidėjų, kad atrakintum daugiau režimų, iššūkių ir klausimų",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Mėlyna komanda",
-  "boardModeNormal": "Įprastas",
-  "boardModeWithAlcohol": "Su alkoholiu",
   "bugReportAdditionalInfoHint": "Kas nutiko? Ko tikėjotės?",
   "bugReportAdditionalInfoLabel": "Papildoma informacija",
   "bugReportCategoryFunctionality": "Veikimas",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Taisyklė",
   "changesSavedAutomatically": "Pakeitimai išsaugomi automatiškai",
-  "cheers": "Į sveikatą 🍻",
   "choose": "Rinkis:",
   "christmasGoodTeam": "Geri vaikai",
   "christmasNaughtyTeam": "Išdykę vaikai",
-  "communistRoundContent": "KOMUNISTINIS RAUNDAS ☭: jei gerti turi vienas žaidėjas, geria visi",
-  "communistRoundTitle": "KOMUNISTINIS RAUNDAS!",
   "congratulations": "Sveikiname!",
   "continueButton": "Tęsti",
   "currentPlayers": "Dabartiniai žaidėjai ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Išmestos kortos",
   "drawCard": "Traukti kortą",
-  "drinkActionTitle": "Išgerk!",
-  "drinkForEachMissing": "Gerk už kiekvieną nepasakytą",
-  "drinkingRules": "Gėrimo taisyklės",
-  "drinksHidalgos": "{count, plural, one{GERK {count} STIKLINĘ} few{GERK {count} STIKLINES} other{GERK {count} STIKLINIŲ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, one{GERK {count} GURKŠNĮ} few{GERK {count} GURKŠNIUS} other{GERK {count} GURKŠNIŲ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Gerk!",
   "duplicateName": "Toks vardas jau yra",
   "empty": "Tuščia",
   "enterName": "Įvesk vardą",
-  "everyoneDrinks": "Visi geria!",
-  "everyoneFinishesDrink": "Visi pabaigia savo gėrimą!",
   "everyoneWins": "Visi laimi!",
   "firstPlayer": "Pirmas žaidėjas",
   "fortuneWheel": "Laimės ratas",
-  "frikiQuestionPenalty": "Kas nebesugalvoja arba pakartoja, išgeria visą savo gėrimą.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Klaida: plokštė nesukonfigūruota",
   "gameDrinkRoulette": "Ruletė",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Tiesa ar iššūkis",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Aš niekada...",
-  "hidalgoCount": "{count, plural, one{{count} stiklinė} few{{count} stiklinės} other{{count} stiklinių}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Atidaryk programėlę vieną kartą, kad suaktyvintum valdiklį",
   "horseRaceProgressA11y": "{suit}: etapas {position} iš {total}",
   "impostorTextAllImpostorsFound": "Visi apsimetėliai buvo rasti!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Balsavimo rezultatai",
   "impostorTextVotingTie": "Kaklaraištis: niekas nėra pašalintas.",
   "lastPlayer": "Paskutinis žaidėjas",
-  "losingTeamDrinks": "Pralaimėjusi komanda geria",
   "managePlayers": "Tvarkyti žaidėjus",
   "managePlayersButton": "Tvarkyti žaidėjus",
   "manageTeam": "Tvarkyti komandą",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Atsako visi, mažuma geria",
   "preferenceTitle": "Ką rinktumeisi?",
   "previous": "Ankstesnis",
   "privacyOptionsTooltip": "Privatumo parinktys",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-a tuzinas",
   "rouletteThirdDozen": "3-ia tuzinas",
   "secondsRemaining": "sekundžių liko",
-  "selectedPlayerDrinks": "Pasirinktas žaidėjas geria",
-  "sipCount": "{count, plural, one{{count} gurkšnis} few{{count} gurkšniai} other{{count} gurkšnių}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Praleisti laikmatį",
   "spinRoulette": "Sukti ruletę",
   "startRace": "Pradėti lenktynes",
@@ -458,7 +406,6 @@
   "tapToSkip": "Paliesk, kad praleistum",
   "teams": "Komandos",
   "thanksForPlaying": "Ačiū, kad žaidėte Wombo Combo!",
-  "thoseWhoDidDrink": "Tie, kurie tai darė arba kuriems tai buvo padaryta, geria! 🍻",
   "timeUp": "Laikas baigėsi!",
   "truthTitle": "Tiesa",
   "truthUpper": "TIESA",
@@ -583,22 +530,6 @@
   "wait": "Palauk...",
   "webLoadGamesFailed": "Nepavyko įkelti žaidimų. Patikrinkite ryšį.",
   "whatDoYouPreferUpper": "KĄ RINKTUMEISI?",
-  "winsHidalgosToDistribute": "{count, plural, one{LAIMI {count} STIKLINĘ, KURIĄ GALI ATIDUOTI} few{LAIMI {count} STIKLINES, KURIAS GALI ATIDUOTI} other{LAIMI {count} STIKLINIŲ, KURIAS GALI ATIDUOTI}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, one{LAIMI {count} GURKŠNĮ, KURĮ GALI ATIDUOTI} few{LAIMI {count} GURKŠNIUS, KURIUOS GALI ATIDUOTI} other{LAIMI {count} GURKŠNIŲ, KURIUOS GALI ATIDUOTI}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "AŠ NIEKADA...",
   "rewardShop_reorderPlayers": "Keisti žaidėjų eilės tvarką",
   "rewardShop_statistics": "Žaidimo statistika",

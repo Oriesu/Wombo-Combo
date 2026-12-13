@@ -1,0 +1,72 @@
+{
+  "@@locale": "mk",
+  "achievementDescription_wombo_combo_bottoms_up": "Откријте го секое барање за пиење.",
+  "achievementDescription_wombo_combo_rulebook": "Откријте го секое правило.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: долу нагоре",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Правилник",
+  "boardModeNormal": "Нормален",
+  "boardModeWithAlcohol": "Со алкохол",
+  "cellRuleTitle": "Правило",
+  "cheers": "На здравје 🍻",
+  "communistRoundContent": "КОМУНИСТИЧКА РУНДА ☭: ако еден играч треба да пие, пијат сите",
+  "communistRoundTitle": "КОМУНИСТИЧКА РУНДА!",
+  "drinkActionTitle": "Испиј!",
+  "drinkForEachMissing": "Пиј за секоја што ти недостига",
+  "drinkingRules": "Правила за пиење",
+  "drinksHidalgos": "{count, plural, one{ПИЈ {count} ЧАША} other{ПИЈ {count} ЧАШИ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, one{ПИЈ {count} ГОЛТКА} other{ПИЈ {count} ГОЛТКИ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Пиј!",
+  "everyoneDrinks": "Сите пијат!",
+  "everyoneFinishesDrink": "Сите го допиваат пијалакот!",
+  "frikiQuestionPenalty": "Кој ќе заглави или повтори, ја пие чашата до крај.",
+  "hidalgoCount": "{count, plural, one{{count} чаша} other{{count} чаши}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Тимот што загубил пие",
+  "preferenceExplanation": "Сите одговараат, малцинството пие",
+  "selectedPlayerDrinks": "Избраниот играч пие",
+  "sipCount": "{count, plural, one{{count} голтка} other{{count} голтки}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Тие што го направиле тоа или на кои им го направиле, пијат! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, one{ДОБИВА {count} ЧАША ЗА ДА ЈА ДАДЕ} other{ДОБИВА {count} ЧАШИ ЗА ДА ГИ ДАДЕ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, one{ДОБИВА {count} ГОЛТКА ЗА ДА ЈА ДАДЕ} other{ДОБИВА {count} ГОЛТКИ ЗА ДА ГИ ДАДЕ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

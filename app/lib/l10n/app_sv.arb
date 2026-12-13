@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Upptäck varje lagutmaning.",
   "achievementDescription_terrible_decisions_expert": "Upptäck varje hemskt beslut.",
   "achievementDescription_truth_seeker": "Upptäck varje sanning.",
-  "achievementDescription_wombo_combo_bottoms_up": "Upptäck varje dricksuppmaning.",
   "achievementDescription_wombo_combo_champion": "Avsluta ett Wombo Combo-spel.",
   "achievementDescription_wombo_combo_geek": "Upptäck varje nördfråga.",
-  "achievementDescription_wombo_combo_rulebook": "Upptäck varje regel.",
   "achievementEasterEgg": "Gömt påskägg",
   "achievementsCount": "{completed} av {total} prestationer upplåsta",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Mästare i lagutmaningar",
   "achievementTitle_terrible_decisions_expert": "Fruktansvärda beslutsexpert",
   "achievementTitle_truth_seeker": "Sanning eller konsekvens: sanningssökare",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: skål!",
   "achievementTitle_wombo_combo_champion": "Wombo Combo-mästare",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Nörd",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regelbok",
   "add": "Lägg till",
   "addNamesHint": "Lägg till namn",
   "addNamesUnlockModes": "Lägg till spelare för att låsa upp fler lägen, utmaningar och frågor",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Blått lag",
-  "boardModeNormal": "Normalt",
-  "boardModeWithAlcohol": "Med alkohol",
   "bugReportAdditionalInfoHint": "Vad hände? Vad förväntade du dig skulle hända?",
   "bugReportAdditionalInfoLabel": "Ytterligare information",
   "bugReportCategoryFunctionality": "Funktion",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regel",
   "changesSavedAutomatically": "Ändringar sparas automatiskt",
-  "cheers": "Skål 🍻",
   "choose": "Välj:",
   "christmasGoodTeam": "Snälla barn",
   "christmasNaughtyTeam": "Busiga barn",
-  "communistRoundContent": "KOMMUNISTISK RUNDA ☭, om en spelare måste dricka, dricker alla",
-  "communistRoundTitle": "KOMMUNISTISK RUNDA!",
   "congratulations": "Grattis!",
   "continueButton": "Fortsätt",
   "currentPlayers": "Aktuella spelare ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Kasserade kort",
   "drawCard": "Dra kort",
-  "drinkActionTitle": "Drick!",
-  "drinkForEachMissing": "Drick för varje svar som saknas",
-  "drinkingRules": "Dryckesregler",
-  "drinksHidalgos": "{count, plural, =1{DRICKER 1 GLAS} other{DRICKER {count} GLAS}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{DRICKER 1 KLUNK} other{DRICKER {count} KLUNKAR}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Dryck!",
   "duplicateName": "Det här namnet finns redan",
   "empty": "Tomt",
   "enterName": "Ange ett namn",
-  "everyoneDrinks": "Alla dricker!",
-  "everyoneFinishesDrink": "Alla dricker upp!",
   "everyoneWins": "Alla vinner!",
   "firstPlayer": "Första spelaren",
   "fortuneWheel": "Lyckohjul",
-  "frikiQuestionPenalty": "Den som inte kommer på något eller upprepar ett sveper glaset",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Fel: Kortet är inte konfigurerat",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Sanning eller konsekvens",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Jag har aldrig",
-  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} glas}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Öppna appen en gång för att aktivera widgeten",
   "horseRaceProgressA11y": "{suit}: etapp {position} av {total}",
   "impostorTextAllImpostorsFound": "Alla bedragare har hittats!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Röstresultat",
   "impostorTextVotingTie": "Oavgjort: ingen blir utröstad.",
   "lastPlayer": "Sista spelaren",
-  "losingTeamDrinks": "Det förlorande laget dricker",
   "managePlayers": "Hantera spelare",
   "managePlayersButton": "Hantera spelare",
   "manageTeam": "Hantera lag",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Alla svarar, minoriteten dricker",
   "preferenceTitle": "Vad skulle du helst välja?",
   "previous": "Föregående",
   "privacyOptionsTooltip": "Sekretessalternativ",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2:a dussinet",
   "rouletteThirdDozen": "3:e dussinet",
   "secondsRemaining": "sekunder kvar",
-  "selectedPlayerDrinks": "Den valda spelaren dricker",
-  "sipCount": "{count, plural, =1{1 klunk} other{{count} klunkar}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Hoppa över timer",
   "spinRoulette": "Snurra rouletten",
   "startRace": "Starta loppet",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tryck för att hoppa över",
   "teams": "Lag",
   "thanksForPlaying": "Tack för att du spelade Wombo Combo!",
-  "thoseWhoDidDrink": "De som har gjort det eller fått det gjort mot sig dricker! 🍻",
   "timeUp": "Tiden är ute!",
   "truthTitle": "Sanning",
   "truthUpper": "SANNING",
@@ -583,22 +530,6 @@
   "wait": "Vänta...",
   "webLoadGamesFailed": "Det gick inte att ladda spel. Kontrollera din anslutning.",
   "whatDoYouPreferUpper": "VAD SKULLE DU HELST VÄLJA?",
-  "winsHidalgosToDistribute": "{count, plural, =1{VINNER 1 GLAS ATT DELA UT} other{VINNER {count} GLAS ATT DELA UT}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{VINNER 1 KLUNK ATT DELA UT} other{VINNER {count} KLUNKAR ATT DELA UT}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "JAG HAR ALDRIG",
   "rewardShop_reorderPlayers": "Ändra spelarnas ordning",
   "rewardShop_statistics": "Spelstatistik",

@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Yawj daengz gij doxsaiq doih.",
   "achievementDescription_terrible_decisions_expert": "Yawj daengz gij senjdingh mbouj ndei.",
   "achievementDescription_truth_seeker": "Yawj daengz gij vahsaed.",
-  "achievementDescription_wombo_combo_bottoms_up": "Yawj daengz gij cam gwn laeuj.",
   "achievementDescription_wombo_combo_champion": "Haet liux aen guh'angq Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Yawj daengz gij cam geek.",
-  "achievementDescription_wombo_combo_rulebook": "Yawj daengz gij gvejdingh.",
   "achievementEasterEgg": "Aen daeg Fuzhoz Ciet daengz",
   "achievementsCount": "Gaenq hai {completed} / {total}",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Gvanhgven doih doxsaiq",
   "achievementTitle_terrible_decisions_expert": "Boux cingh gij senjdingh mbouj ndei",
   "achievementTitle_truth_seeker": "Vahsaed roxnaeuz Doxsaiq: Boux ra vahsaed",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Gwn laeuj liux",
   "achievementTitle_wombo_combo_champion": "Gvanhgven Wombo Combo",
   "achievementTitle_wombo_combo_geek": "Wombo Combo: Boux geek",
-  "achievementTitle_wombo_combo_rulebook": "Saw gvejdingh Wombo Combo",
   "add": "Dem",
   "addNamesHint": "Gyaj gij mingz",
   "addNamesUnlockModes": "Gyaj bouxguh'angq daeuj hai gij yiengh guh'angq, doxsaiq caeuq cam lai ndeu.",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Duivuj lamz",
-  "boardModeNormal": "Bingzciengz",
-  "boardModeWithAlcohol": "Miz laeuj",
   "bugReportAdditionalInfoHint": "Miz maz saeh? Mwngz siengj miz maz saeh?",
   "bugReportAdditionalInfoLabel": "Siusik lai ndeu",
   "bugReportCategoryFunctionality": "Gunghnengz app",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Gvejdingh",
   "changesSavedAutomatically": "Gij gaijdoengh gaenq baujlouz gag.",
-  "cheers": "Gwn laeuj! 🍻",
   "choose": "Genj:",
   "christmasGoodTeam": "Lwgnyingz ndei",
   "christmasNaughtyTeam": "Lwgnyingz mbouj dingq vah",
-  "communistRoundContent": "BAEZ GUNGCANJ ☭, danghnaeuz bouxguh'angq ndeu yaek gwn laeuj, bouxboux gwn laeuj.",
-  "communistRoundTitle": "BAEZ GUNGCANJ!",
   "congratulations": "Goeng'hij!",
   "continueButton": "Swnj",
   "currentPlayers": "Gij bouxguh'angq ({count})",
@@ -211,28 +201,12 @@
   },
   "discards": "Gij baiz cawzok",
   "drawCard": "Aeu baiz",
-  "drinkActionTitle": "Gwn laeuj!",
-  "drinkForEachMissing": "Moix aen loek, gwn laeuj baez ndeu.",
-  "drinkingRules": "Gvejdingh gwn laeuj",
-  "drinksHidalgos": "{count, plural, =1{GWN 1 CENJ} other{GWN {count} CENJ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{GWN 1 AMQ NOIX} other{GWN {count} AMQ NOIX}}",
-  "drinkTitle": "Gwn laeuj!",
   "duplicateName": "Aen mingz neix gaenq miz",
   "empty": "Hoengq",
   "enterName": "Cingj gyaj mingz",
-  "everyoneDrinks": "Bouxboux cungj gwn laeuj!",
-  "everyoneFinishesDrink": "Bouxboux cungj gwn laeuj liux!",
   "everyoneWins": "Bouxboux cungj ndaej!",
   "firstPlayer": "Bouxguh'angq daeuzdaeuz",
   "fortuneWheel": "Aen ruleta ciengzloek",
-  "frikiQuestionPenalty": "Siengj mbouj ok roxnaeuz gangj doxdoengz, gwn liux boi",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Loek: Mbouj gaenq cingjhoj daiz guh'angq",
   "gameDrinkRoulette": "Ruleta",
@@ -243,14 +217,6 @@
   "gameTruthDare": "Vahsaed roxnaeuz Doxsaiq",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Gou mijcaengz...",
-  "hidalgoCount": "{count, plural, =1{1 cenj} other{{count} cenj}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Hai Wombo Combo baez ndeu, cij ndaej yungh widget.",
   "horseRaceProgressA11y": "{suit}: dangq {position} / {total}",
   "impostorTextAllImpostorsFound": "Ra ndaej gij boux gyajok daengz lo!",
@@ -332,7 +298,6 @@
   "impostorTextVotingResults": "Gij soq douzbiuq",
   "impostorTextVotingTie": "Bingzgvaq: mbouj miz boux deng cawzok.",
   "lastPlayer": "Bouxguh'angq cimhlaeng",
-  "losingTeamDrinks": "Duivuj su gwn laeuj",
   "managePlayers": "Guenjleix gij bouxguh'angq",
   "managePlayersButton": "Guenjleix gij bouxguh'angq",
   "manageTeam": "Gvanjlij duivuj",
@@ -364,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Gij bouxguh'angq bouxboux hoizdap; gij boux ceiq noix gwn laeuj.",
   "preferenceTitle": "Mwngz ceiq siengj genj gaenq lawz?",
   "previous": "Baezgonq",
   "privacyOptionsTooltip": "Gij senjcanj baujdoh swsaen",
@@ -424,8 +388,6 @@
   "rouletteSecondDozen": "13–24",
   "rouletteThirdDozen": "25–36",
   "secondsRemaining": "Gij miux lij miz",
-  "selectedPlayerDrinks": "Bouxguh'angq deng senj gwn laeuj",
-  "sipCount": "{count, plural, =1{1 amq noix} other{{count} amq noix}}",
   "skipTimer": "Gvaq dinghseiz",
   "spinRoulette": "Baenq ruleta",
   "startRace": "Hainduj doxsaiq max",
@@ -444,7 +406,6 @@
   "tapToSkip": "Diemj daeuj gvaq",
   "teams": "Duivuj",
   "thanksForPlaying": "Gyo'mbaiq mwngz guh'angq Wombo Combo!",
-  "thoseWhoDidDrink": "Gij boux gaenq guh roxnaeuz deng vunz guh hawj bonjfaenh, gwn laeuj! 🍻",
   "timeUp": "Seizgan liux lo!",
   "truthTitle": "Vahsaed",
   "truthUpper": "VAHSAED",
@@ -569,15 +530,6 @@
   "wait": "Caj...",
   "webLoadGamesFailed": "Mbouj ndaej dawz gij guh'angq daeuj. Cingj yawj lienzvangj.",
   "whatDoYouPreferUpper": "MWNGZ CEIQ SIENGJ GENJ GAENQ LAWZ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{NDAEJ 1 CENJ HAWJ BOUXWNQ} other{NDAEJ {count} CENJ HAWJ BOUXWNQ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{NDAEJ 1 AMQ NOIX HAWJ BOUXWNQ} other{NDAEJ {count} AMQ NOIX HAWJ BOUXWNQ}}",
   "yoNuncaUpper": "GOU MIJCAENGZ...",
   "rewardShop_bottleGame": "Baenq bingz",
   "rewardShop_features": "Gij yunghcawq",

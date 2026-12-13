@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Адкрыйце для сябе ўсе камандныя задачы.",
   "achievementDescription_terrible_decisions_expert": "Адкрыйце для сябе кожнае жудаснае рашэнне.",
   "achievementDescription_truth_seeker": "Адкрыйце для сябе кожную праўду.",
-  "achievementDescription_wombo_combo_bottoms_up": "Адкрыйце для сябе кожную падказку аб напоі.",
   "achievementDescription_wombo_combo_champion": "Скончыць гульню Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Адкрыйце для сябе ўсе пытанні вылюдкаў.",
-  "achievementDescription_wombo_combo_rulebook": "Адкрыйце для сябе кожнае правіла.",
   "achievementEasterEgg": "Схаванае велікоднае яйка",
   "achievementsCount": "{completed} з {total} разблакаваны",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Чэмпіён каманднага выкліку",
   "achievementTitle_terrible_decisions_expert": "Эксперт па жудасных рашэннях",
   "achievementTitle_truth_seeker": "Праўда ці справа: шукальнік праўды",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Знізу ўверх",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Чэмпіён",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Вырадак",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Правілы",
   "add": "Дадаць",
   "addNamesHint": "Дадаць імёны",
   "addNamesUnlockModes": "Дадайце гульцоў, каб адкрыць больш рэжымаў, выпрабаванняў і пытанняў",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Сіняя каманда",
-  "boardModeNormal": "Звычайны",
-  "boardModeWithAlcohol": "З алкаголем",
   "bugReportAdditionalInfoHint": "што здарылася Што вы чакалі?",
   "bugReportAdditionalInfoLabel": "Дадатковая інфармацыя",
   "bugReportCategoryFunctionality": "Функцыянальнасць",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Правіла",
   "changesSavedAutomatically": "Змены захоўваюцца аўтаматычна",
-  "cheers": "Будзьма 🍻",
   "choose": "Выберы:",
   "christmasGoodTeam": "Паслухмяныя дзеці",
   "christmasNaughtyTeam": "Непаслухмяныя дзеці",
-  "communistRoundContent": "КАМУНІСТЫЧНЫ РАЎНД ☭: калі піць павінен адзін, п’юць усе",
-  "communistRoundTitle": "КАМУНІСТЫЧНЫ РАЎНД!",
   "congratulations": "Віншуем!",
   "continueButton": "Працягнуць",
   "currentPlayers": "Бягучыя гульцы ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Скід",
   "drawCard": "Узяць карту",
-  "drinkActionTitle": "Выпі!",
-  "drinkForEachMissing": "Пі за кожную неназваную",
-  "drinkingRules": "Правілы ўжывання алкаголю",
-  "drinksHidalgos": "{count, plural, one{ВЫПІ {count} ШКЛЯНКУ} few{ВЫПІ {count} ШКЛЯНКІ} many{ВЫПІ {count} ШКЛЯНАК} other{ВЫПІ {count} ШКЛЯНКІ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, one{ВЫПІ {count} ГЛЫТОК} few{ВЫПІ {count} ГЛЫТКІ} many{ВЫПІ {count} ГЛЫТКОЎ} other{ВЫПІ {count} ГЛЫТКА}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Пі!",
   "duplicateName": "Гэтае імя ўжо існуе",
   "empty": "Пуста",
   "enterName": "Калі ласка, увядзі імя",
-  "everyoneDrinks": "П’юць усе!",
-  "everyoneFinishesDrink": "Усе дапіваюць свой напой!",
   "everyoneWins": "Усе перамагаюць!",
   "firstPlayer": "Першы гулец",
   "fortuneWheel": "Кола фартуны",
-  "frikiQuestionPenalty": "Хто не можа прыдумаць адказ або паўтараецца, дапівае свой напой.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Памылка: дошка не настроена",
   "gameDrinkRoulette": "Рулетка",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Праўда або выклік",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Я ніколі не...",
-  "hidalgoCount": "{count, plural, one{{count} шклянка} few{{count} шклянкі} many{{count} шклянак} other{{count} шклянкі}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Адкрый праграму адзін раз, каб актываваць віджэт",
   "horseRaceProgressA11y": "{suit}: этап {position} з {total}",
   "impostorTextAllImpostorsFound": "Усе самазванцы знайшліся!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Вынікі галасавання",
   "impostorTextVotingTie": "Нішто: ніхто не выбывае.",
   "lastPlayer": "Апошні гулец",
-  "losingTeamDrinks": "Каманда, якая прайграла, п’е",
   "managePlayers": "Кіраванне гульцамі",
   "managePlayersButton": "Кіраванне гульцамі",
   "manageTeam": "Кіраваць камандай",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Адказваюць усе, меншасць п’е",
   "preferenceTitle": "Што б ты выбраў?",
   "previous": "Папярэдні",
   "privacyOptionsTooltip": "Параметры прыватнасці",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-я тузіна",
   "rouletteThirdDozen": "3-я тузіна",
   "secondsRemaining": "секунд засталося",
-  "selectedPlayerDrinks": "Выбраны гулец п’е",
-  "sipCount": "{count, plural, one{{count} глыток} few{{count} глыткі} many{{count} глыткоў} other{{count} глытка}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Прапусціць таймер",
   "spinRoulette": "Круціць рулетку",
   "startRace": "Пачаць гонку",
@@ -458,7 +406,6 @@
   "tapToSkip": "Націсні, каб прапусціць",
   "teams": "Каманды",
   "thanksForPlaying": "Дзякуй, што гулялі ў Wombo Combo!",
-  "thoseWhoDidDrink": "Тыя, хто ГЭТА рабіў, п’юць! 🍻",
   "timeUp": "Час выйшаў!",
   "truthTitle": "Праўда",
   "truthUpper": "ПРАЎДА",
@@ -583,22 +530,6 @@
   "wait": "Пачакай...",
   "webLoadGamesFailed": "Не атрымалася загрузіць гульні. Праверце падключэнне.",
   "whatDoYouPreferUpper": "ШТО Б ТЫ ВЫБРАЎ?",
-  "winsHidalgosToDistribute": "{count, plural, one{ВЫЙГРАЕ {count} ШКЛЯНКУ, КАБ РАЗДАЦЬ} few{ВЫЙГРАЕ {count} ШКЛЯНКІ, КАБ РАЗДАЦЬ} many{ВЫЙГРАЕ {count} ШКЛЯНАК, КАБ РАЗДАЦЬ} other{ВЫЙГРАЕ {count} ШКЛЯНКІ, КАБ РАЗДАЦЬ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, one{ВЫЙГРАЕ {count} ГЛЫТОК, КАБ РАЗДАЦЬ} few{ВЫЙГРАЕ {count} ГЛЫТКІ, КАБ РАЗДАЦЬ} many{ВЫЙГРАЕ {count} ГЛЫТКОЎ, КАБ РАЗДАЦЬ} other{ВЫЙГРАЕ {count} ГЛЫТКА, КАБ РАЗДАЦЬ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "Я НІКОЛІ НЕ...",
   "rewardShop_reorderPlayers": "Змяніць парадак гульцоў",
   "rewardShop_statistics": "Статыстыка гульні",

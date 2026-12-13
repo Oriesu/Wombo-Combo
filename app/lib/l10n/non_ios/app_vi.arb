@@ -1,0 +1,72 @@
+{
+  "@@locale": "vi",
+  "achievementDescription_wombo_combo_bottoms_up": "Khám phá mọi lời nhắc uống rượu.",
+  "achievementDescription_wombo_combo_rulebook": "Khám phá mọi quy tắc.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Đáy lên",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Sách nội quy",
+  "boardModeNormal": "Thông thường",
+  "boardModeWithAlcohol": "Có đồ uống có cồn",
+  "cellRuleTitle": "Luật",
+  "cheers": "Cạn ly 🍻",
+  "communistRoundContent": "VÒNG CỘNG SẢN ☭, nếu một người chơi phải uống thì tất cả cùng uống",
+  "communistRoundTitle": "VÒNG CỘNG SẢN!",
+  "drinkActionTitle": "Uống!",
+  "drinkForEachMissing": "Uống cho mỗi câu còn thiếu",
+  "drinkingRules": "Luật uống rượu",
+  "drinksHidalgos": "{count, plural, =1{UỐNG 1 LY} other{UỐNG {count} LY}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{UỐNG 1 NGỤM} other{UỐNG {count} NGỤM}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Đồ uống!",
+  "everyoneDrinks": "Mọi người uống!",
+  "everyoneFinishesDrink": "Mọi người uống hết đồ uống!",
+  "frikiQuestionPenalty": "Ai không nghĩ ra hoặc nói trùng thì phải uống cạn ly",
+  "hidalgoCount": "{count, plural, =1{1 ly} other{{count} ly}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Đội thua uống",
+  "preferenceExplanation": "Mọi người trả lời, phe thiểu số uống",
+  "selectedPlayerDrinks": "Người chơi được chọn uống",
+  "sipCount": "{count, plural, =1{1 ngụm} other{{count} ngụm}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ai đã làm hoặc từng bị người khác làm điều đó với mình thì uống! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{THẮNG 1 LY ĐỂ CHIA} other{THẮNG {count} LY ĐỂ CHIA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{THẮNG 1 NGỤM ĐỂ CHIA} other{THẮNG {count} NGỤM ĐỂ CHIA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

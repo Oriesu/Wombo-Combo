@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Descoperiți fiecare provocare de echipă.",
   "achievementDescription_terrible_decisions_expert": "Descoperă fiecare decizie teribilă.",
   "achievementDescription_truth_seeker": "Descoperă fiecare adevăr.",
-  "achievementDescription_wombo_combo_bottoms_up": "Descoperiți fiecare sugestie de băut.",
   "achievementDescription_wombo_combo_champion": "Terminați un joc Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Descoperă fiecare întrebare pentru tocilar.",
-  "achievementDescription_wombo_combo_rulebook": "Descoperă fiecare regulă.",
   "achievementEasterEgg": "Ou de Paște ascuns",
   "achievementsCount": "{completed} din {total} deblocat",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Campion la Provocarea echipei",
   "achievementTitle_terrible_decisions_expert": "Expert în decizii groaznice",
   "achievementTitle_truth_seeker": "Adevăr sau îndrăzneală: Căutător de adevăr",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: De jos în sus",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Campion",
   "achievementTitle_wombo_combo_geek": "Pasionat de Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regulament",
   "add": "Adaugă",
   "addNamesHint": "Adaugă nume",
   "addNamesUnlockModes": "Adaugă jucători pentru a debloca mai multe moduri, provocări și întrebări",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Echipa albastră",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Cu alcool",
   "bugReportAdditionalInfoHint": "Ce s-a întâmplat? Ce te așteptai să se întâmple?",
   "bugReportAdditionalInfoLabel": "Informații suplimentare",
   "bugReportCategoryFunctionality": "Funcționare",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regulă",
   "changesSavedAutomatically": "Modificările se salvează automat",
-  "cheers": "Noroc 🍻",
   "choose": "Alege:",
   "christmasGoodTeam": "Copii cuminți",
   "christmasNaughtyTeam": "Copii neastâmpărați",
-  "communistRoundContent": "RUNDA COMUNISTĂ ☭, dacă un jucător trebuie să bea, beau toți",
-  "communistRoundTitle": "RUNDA COMUNISTĂ!",
   "congratulations": "Felicitări!",
   "continueButton": "Continuă",
   "currentPlayers": "Jucători actuali ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Cărți aruncate",
   "drawCard": "Trage o carte",
-  "drinkActionTitle": "La băut!",
-  "drinkForEachMissing": "Bea pentru fiecare răspuns lipsă",
-  "drinkingRules": "Reguli de băut",
-  "drinksHidalgos": "{count, plural, =1{BEA 1 PAHAR} few{BEA {count} PAHARE} other{BEA {count} DE PAHARE}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{BEA 1 ÎNGHIȚITURĂ} few{BEA {count} ÎNGHIȚITURI} other{BEA {count} DE ÎNGHIȚITURI}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Băutură!",
   "duplicateName": "Acest nume există deja",
   "empty": "Gol",
   "enterName": "Introdu un nume",
-  "everyoneDrinks": "Toată lumea bea!",
-  "everyoneFinishesDrink": "Toată lumea își termină băutura!",
   "everyoneWins": "Toată lumea câștigă!",
   "firstPlayer": "Primul jucător",
   "fortuneWheel": "Roata norocului",
-  "frikiQuestionPenalty": "Cine nu mai știe sau repetă ceva își golește paharul",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Eroare: placa nu este configurată",
   "gameDrinkRoulette": "Ruletă",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Adevăr sau provocare",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Eu niciodată",
-  "hidalgoCount": "{count, plural, =1{1 pahar} few{{count} pahare} other{{count} de pahare}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Deschide aplicația o dată pentru a activa widgetul",
   "horseRaceProgressA11y": "{suit}: etapa {position} din {total}",
   "impostorTextAllImpostorsFound": "Toți impostorii au fost găsiți!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Rezultatele votului",
   "impostorTextVotingTie": "Cravată: nimeni nu este eliminat.",
   "lastPlayer": "Ultimul jucător",
-  "losingTeamDrinks": "Echipa care pierde bea",
   "managePlayers": "Gestionare jucători",
   "managePlayersButton": "Gestionează jucătorii",
   "manageTeam": "Gestionează echipa",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Toată lumea răspunde, minoritatea bea",
   "preferenceTitle": "Ce ai prefera?",
   "previous": "Anterior",
   "privacyOptionsTooltip": "Opțiuni de confidențialitate",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "A doua duzină",
   "rouletteThirdDozen": "A treia duzină",
   "secondsRemaining": "secunde rămase",
-  "selectedPlayerDrinks": "Jucătorul ales bea",
-  "sipCount": "{count, plural, =1{1 înghițitură} few{{count} înghițituri} other{{count} de înghițituri}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Sari peste cronometru",
   "spinRoulette": "Învârte ruleta",
   "startRace": "Începe cursa",
@@ -458,7 +406,6 @@
   "tapToSkip": "Atinge pentru a sări",
   "teams": "Echipe",
   "thanksForPlaying": "Mulțumim că ai jucat Wombo Combo!",
-  "thoseWhoDidDrink": "Cei care au făcut-o sau cărora li s-a făcut beau! 🍻",
   "timeUp": "Timpul a expirat!",
   "truthTitle": "Adevăr",
   "truthUpper": "ADEVĂR",
@@ -583,22 +530,6 @@
   "wait": "Așteaptă...",
   "webLoadGamesFailed": "Jocurile nu au putut fi încărcate. Verificați-vă conexiunea.",
   "whatDoYouPreferUpper": "CE AI PREFERA?",
-  "winsHidalgosToDistribute": "{count, plural, =1{CÂȘTIGĂ 1 PAHAR DE ÎMPĂRȚIT} few{CÂȘTIGĂ {count} PAHARE DE ÎMPĂRȚIT} other{CÂȘTIGĂ {count} DE PAHARE DE ÎMPĂRȚIT}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{CÂȘTIGĂ 1 ÎNGHIȚITURĂ DE ÎMPĂRȚIT} few{CÂȘTIGĂ {count} ÎNGHIȚITURI DE ÎMPĂRȚIT} other{CÂȘTIGĂ {count} DE ÎNGHIȚITURI DE ÎMPĂRȚIT}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "EU NICIODATĂ",
   "rewardShop_reorderPlayers": "Schimbă ordinea jucătorilor",
   "rewardShop_statistics": "Statistici de joc",

@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Ontdek elke spanuitdaging.",
   "achievementDescription_terrible_decisions_expert": "Ontdek elke verskriklike besluit.",
   "achievementDescription_truth_seeker": "Ontdek elke waarheid.",
-  "achievementDescription_wombo_combo_bottoms_up": "Ontdek elke drankopdrag.",
   "achievementDescription_wombo_combo_champion": "Voltooi 'n Wombo Combo-speletjie.",
   "achievementDescription_wombo_combo_geek": "Ontdek elke geek-vraag.",
-  "achievementDescription_wombo_combo_rulebook": "Ontdek elke reël.",
   "achievementEasterEgg": "Versteekte paaseier",
   "achievementsCount": "{completed} van {total} ontsluit",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Spanuitdaagkampioen",
   "achievementTitle_terrible_decisions_expert": "Verskriklike besluite deskundige",
   "achievementTitle_truth_seeker": "Waarheid of Durf: Waarheidsoeker",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Onderstebo",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Kampioen",
   "achievementTitle_wombo_combo_geek": "Wombo Combo-kenner",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Reëlboek",
   "add": "Voeg by",
   "addNamesHint": "Voeg name by",
   "addNamesUnlockModes": "Voeg spelers by om meer spelmodusse, uitdagings en vrae te ontsluit",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Blou span",
-  "boardModeNormal": "Normaal",
-  "boardModeWithAlcohol": "Met alkohol",
   "bugReportAdditionalInfoHint": "Wat het gebeur? Wat het jy verwag sou gebeur?",
   "bugReportAdditionalInfoLabel": "Bykomende inligting",
   "bugReportCategoryFunctionality": "Funksionaliteit",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Reël",
   "changesSavedAutomatically": "Veranderings word outomaties gestoor",
-  "cheers": "Gesondheid 🍻",
   "choose": "Kies:",
   "christmasGoodTeam": "Soet kinders",
   "christmasNaughtyTeam": "Stout kinders",
-  "communistRoundContent": "KOMMUNISTIESE RONDE ☭: as een speler moet drink, drink almal",
-  "communistRoundTitle": "KOMMUNISTIESE RONDE!",
   "congratulations": "Baie geluk!",
   "continueButton": "Gaan voort",
   "currentPlayers": "Huidige spelers ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Afgooikaartjies",
   "drawCard": "Trek ’n kaart",
-  "drinkActionTitle": "Drink op!",
-  "drinkForEachMissing": "Drink vir elkeen wat jy mis",
-  "drinkingRules": "Drinkreëls",
-  "drinksHidalgos": "{count, plural, =1{DRINK 1 GLAS} other{DRINK {count} GLASE}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{DRINK 1 SLUK} other{DRINK {count} SLUKKE}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Drink nou!",
   "duplicateName": "Hierdie naam bestaan reeds",
   "empty": "Leeg",
   "enterName": "Voer asseblief ’n naam in",
-  "everyoneDrinks": "Almal drink!",
-  "everyoneFinishesDrink": "Almal maak hul drankie klaar!",
   "everyoneWins": "Almal wen!",
   "firstPlayer": "Eerste speler",
   "fortuneWheel": "Gelukswiel",
-  "frikiQuestionPenalty": "Wie niks meer kan uitdink of iets herhaal nie, maak hul glas leeg",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Fout: Bord nie gekonfigureer nie",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Waarheid of Waag",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ek het nog nooit",
-  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} glase}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Maak die app een keer oop om die legstuk te aktiveer",
   "horseRaceProgressA11y": "{suit}: fase {position} van {total}",
   "impostorTextAllImpostorsFound": "Alle bedrieërs is gevind!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Stemuitslae",
   "impostorTextVotingTie": "Das: niemand word uitgeskakel nie.",
   "lastPlayer": "Laaste speler",
-  "losingTeamDrinks": "Die verloorspan drink",
   "managePlayers": "Bestuur spelers",
   "managePlayersButton": "Bestuur spelers",
   "manageTeam": "Bestuur span",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Almal antwoord; die minderheid drink",
   "preferenceTitle": "Wat sou jy eerder doen?",
   "previous": "Vorige",
   "privacyOptionsTooltip": "Privaatheid opsies",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2de dosyn",
   "rouletteThirdDozen": "3de dosyn",
   "secondsRemaining": "sekondes oor",
-  "selectedPlayerDrinks": "Die gekose speler drink",
-  "sipCount": "{count, plural, =1{1 sluk} other{{count} slukke}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Slaan tydhouer oor",
   "spinRoulette": "Draai die roulette",
   "startRace": "Begin wedren",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tik om oor te slaan",
   "teams": "Spanne",
   "thanksForPlaying": "Dankie dat julle Wombo Combo gespeel het!",
-  "thoseWhoDidDrink": "Dié wat dit gedoen het of aan wie dit gedoen is, drink! 🍻",
   "timeUp": "Tyd is verby!",
   "truthTitle": "Waarheid",
   "truthUpper": "WAARHEID",
@@ -583,22 +530,6 @@
   "wait": "Wag...",
   "webLoadGamesFailed": "Kon nie speletjies laai nie. Gaan jou verbinding na.",
   "whatDoYouPreferUpper": "WAT SOU JY EERDER DOEN?",
-  "winsHidalgosToDistribute": "{count, plural, =1{WEN 1 GLAS OM UIT TE DEEL} other{WEN {count} GLASE OM UIT TE DEEL}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{WEN 1 SLUK OM UIT TE DEEL} other{WEN {count} SLUKKE OM UIT TE DEEL}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "EK HET NOG NOOIT",
   "rewardShop_reorderPlayers": "Verander die volgorde van spelers",
   "rewardShop_statistics": "Spelstatistiek",

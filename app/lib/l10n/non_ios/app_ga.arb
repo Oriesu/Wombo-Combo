@@ -1,0 +1,72 @@
+{
+  "@@locale": "ga",
+  "achievementDescription_wombo_combo_bottoms_up": "Faigh amach gach leid óil.",
+  "achievementDescription_wombo_combo_rulebook": "Faigh amach gach riail.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bunús Aníos",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Leabhar Rialacha",
+  "boardModeNormal": "Gnáth",
+  "boardModeWithAlcohol": "Le halcól",
+  "cellRuleTitle": "Riail",
+  "cheers": "Sláinte 🍻",
+  "communistRoundContent": "BABHTA CUMANNACH ☭: má bhíonn ar imreoir amháin ól, ólann gach duine",
+  "communistRoundTitle": "BABHTA CUMANNACH!",
+  "drinkActionTitle": "Ól suas!",
+  "drinkForEachMissing": "Ól do gach ceann a chailleann tú",
+  "drinkingRules": "Rialacha óil",
+  "drinksHidalgos": "{count, plural, =1{ÓL 1 GHLOINE} other{ÓL {count} GLOINE}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ÓL 1 BHOLGAM} other{ÓL {count} BOLGAM}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ól!",
+  "everyoneDrinks": "Ólann gach duine!",
+  "everyoneFinishesDrink": "Críochnaíonn gach duine a ndeoch!",
+  "frikiQuestionPenalty": "An té nach féidir leis freagra a thabhairt nó a dhéanann freagra a athrá, ólann sé a dheoch go deireadh.",
+  "hidalgoCount": "{count, plural, =1{1 ghloine} other{{count} gloine}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Ólann an fhoireann a chailleann",
+  "preferenceExplanation": "Freagraíonn gach duine; ólann an mionlach",
+  "selectedPlayerDrinks": "Ólann an t-imreoir roghnaithe",
+  "sipCount": "{count, plural, =1{1 bholgam} other{{count} bolgam}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ólann na daoine a RINNE é! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{BUAIGH 1 GHLOINE LE TABHAIRT AMACH} other{BUAIGH {count} GLOINE LE TABHAIRT AMACH}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{BUAIGH 1 BHOLGAM LE TABHAIRT AMACH} other{BUAIGH {count} BOLGAM LE TABHAIRT AMACH}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "@@locale": "kk",
+  "achievementDescription_wombo_combo_bottoms_up": "Әрбір ішімдікті табыңыз.",
+  "achievementDescription_wombo_combo_rulebook": "Әрбір ережені табыңыз.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Төменгі жағы жоғары",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Ереже кітапшасы",
+  "boardModeNormal": "Қалыпты",
+  "boardModeWithAlcohol": "Алкогольмен",
+  "cellRuleTitle": "Ереже",
+  "cheers": "Денсаулыққа 🍻",
+  "communistRoundContent": "КОММУНИСТІК РАУНД ☭: бір ойыншы ішуі керек болса, барлығы ішеді",
+  "communistRoundTitle": "КОММУНИСТІК РАУНД!",
+  "drinkActionTitle": "Ішіп жібер!",
+  "drinkForEachMissing": "Айта алмаған әрқайсысы үшін іш",
+  "drinkingRules": "Ішімдік ішу ережелері",
+  "drinksHidalgos": "{count, plural, =1{1 СТАҚАН ІШ} other{{count} СТАҚАН ІШ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ЖҰТЫМ ІШ} other{{count} ЖҰТЫМ ІШ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Іш!",
+  "everyoneDrinks": "Барлығы ішеді!",
+  "everyoneFinishesDrink": "Барлығы сусынын тауысады!",
+  "frikiQuestionPenalty": "Білмей қалған немесе қайталаған адам өз сусынын тауысады",
+  "hidalgoCount": "{count, plural, =1{1 стақан} other{{count} стақан}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Жеңілген команда ішеді",
+  "preferenceExplanation": "Барлығы жауап береді, азшылық ішеді",
+  "selectedPlayerDrinks": "Таңдалған ойыншы ішеді",
+  "sipCount": "{count, plural, =1{1 жұтым} other{{count} жұтым}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Мұны істегендер немесе басынан өткергендер ішеді! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ТАРАТУҒА 1 СТАҚАН ҰТАДЫ} other{ТАРАТУҒА {count} СТАҚАН ҰТАДЫ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ТАРАТУҒА 1 ЖҰТЫМ ҰТАДЫ} other{ТАРАТУҒА {count} ЖҰТЫМ ҰТАДЫ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

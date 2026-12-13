@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Uppgötvaðu hverja liðsáskorun.",
   "achievementDescription_terrible_decisions_expert": "Uppgötvaðu allar hræðilegar ákvarðanir.",
   "achievementDescription_truth_seeker": "Uppgötvaðu allan sannleikann.",
-  "achievementDescription_wombo_combo_bottoms_up": "Uppgötvaðu hverja drykkjuboð.",
   "achievementDescription_wombo_combo_champion": "Ljúktu við Wombo Combo leik.",
   "achievementDescription_wombo_combo_geek": "Uppgötvaðu hverja nördaspurningu.",
-  "achievementDescription_wombo_combo_rulebook": "Uppgötvaðu allar reglur.",
   "achievementEasterEgg": "Falið páskaegg",
   "achievementsCount": "{completed} af {total} ólæst",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Meistari liðsáskorana",
   "achievementTitle_terrible_decisions_expert": "Sérfræðingur í hræðilegum ákvörðunum",
   "achievementTitle_truth_seeker": "Sannleikur eða áskorun: sannleiksleitandi",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Botn upp",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Meistari",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Nörd",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Reglubók",
   "add": "Bæta við",
   "addNamesHint": "Bæta við nöfnum",
   "addNamesUnlockModes": "Bættu við leikmönnum til að opna fleiri leikham, áskoranir og spurningar",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Blátt lið",
-  "boardModeNormal": "Venjulegt",
-  "boardModeWithAlcohol": "Með áfengi",
   "bugReportAdditionalInfoHint": "Hvað gerðist? Hvað bjóst þú við að myndi gerast?",
   "bugReportAdditionalInfoLabel": "Viðbótarupplýsingar",
   "bugReportCategoryFunctionality": "Virkni",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regla",
   "changesSavedAutomatically": "Breytingar vistast sjálfkrafa",
-  "cheers": "Skál 🍻",
   "choose": "Veldu:",
   "christmasGoodTeam": "Góð börn",
   "christmasNaughtyTeam": "Óþekk börn",
-  "communistRoundContent": "KOMMÚNISTAUMFERÐ ☭, ef einn leikmaður þarf að drekka, drekka allir",
-  "communistRoundTitle": "KOMMÚNISTAUMFERÐ!",
   "congratulations": "Til hamingju!",
   "continueButton": "Halda áfram",
   "currentPlayers": "Núverandi leikmenn ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Frákast",
   "drawCard": "Draga spil",
-  "drinkActionTitle": "Drekktu!",
-  "drinkForEachMissing": "Drekktu fyrir hvert svar sem vantar",
-  "drinkingRules": "Drykkjureglur",
-  "drinksHidalgos": "{count, plural, one{DREKKUR {count} GLAS} other{DREKKUR {count} GLÖS}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, one{DREKKUR {count} SOPA} other{DREKKUR {count} SOPA}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Drykkur!",
   "duplicateName": "Þetta nafn er þegar til",
   "empty": "Tómt",
   "enterName": "Sláðu inn nafn",
-  "everyoneDrinks": "Allir drekka!",
-  "everyoneFinishesDrink": "Allir klára drykkinn sinn!",
   "everyoneWins": "Allir vinna!",
   "firstPlayer": "Fyrsti leikmaður",
   "fortuneWheel": "Lukkuhjól",
-  "frikiQuestionPenalty": "Sá sem festist eða endurtekur sig klárar áfengisdrykkinn sinn",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Villa: Borð ekki stillt",
   "gameDrinkRoulette": "Rúlletta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Sannleikur eða áskorun",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ég hef aldrei",
-  "hidalgoCount": "{count, plural, one{{count} glas} other{{count} glös}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Opnaðu appið einu sinni til að virkja græjuna",
   "horseRaceProgressA11y": "{suit}: áfangi {position} af {total}",
   "impostorTextAllImpostorsFound": "Allir svikarar fundust!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Niðurstöður atkvæðagreiðslu",
   "impostorTextVotingTie": "Jafntefli: enginn er felldur.",
   "lastPlayer": "Síðasti leikmaður",
-  "losingTeamDrinks": "Liðið sem tapar drekkur",
   "managePlayers": "Stjórna leikmönnum",
   "managePlayersButton": "Stjórna leikmönnum",
   "manageTeam": "Stjórna liði",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Allir svara, minnihlutinn drekkur",
   "preferenceTitle": "Hvort myndir þú frekar?",
   "previous": "Fyrri",
   "privacyOptionsTooltip": "Friðhelgisvalkostir",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. tylft",
   "rouletteThirdDozen": "3. tylft",
   "secondsRemaining": "sekúndur eftir",
-  "selectedPlayerDrinks": "Valdi leikmaðurinn drekkur",
-  "sipCount": "{count, plural, one{{count} sopi} other{{count} sopar}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Sleppa tímamæli",
   "spinRoulette": "Snúa rúllettu",
   "startRace": "Hefja keppni",
@@ -458,7 +406,6 @@
   "tapToSkip": "Pikkaðu til að sleppa",
   "teams": "Lið",
   "thanksForPlaying": "Takk fyrir að spila Wombo Combo!",
-  "thoseWhoDidDrink": "Þeir sem hafa gert það eða upplifað að það hafi verið gert við þá drekka! 🍻",
   "timeUp": "Tíminn er búinn!",
   "truthTitle": "Sannleikur",
   "truthUpper": "SANNLEIKUR",
@@ -583,22 +530,6 @@
   "wait": "Bíddu...",
   "webLoadGamesFailed": "Gat ekki hlaðið leikjum. Athugaðu tenginguna þína.",
   "whatDoYouPreferUpper": "HVORT MYNDIR ÞÚ FREKAR?",
-  "winsHidalgosToDistribute": "{count, plural, one{VINNUR {count} GLAS TIL AÐ DREIFA} other{VINNUR {count} GLÖS TIL AÐ DREIFA}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, one{VINNUR {count} SOPA TIL AÐ DREIFA} other{VINNUR {count} SOPA TIL AÐ DREIFA}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ÉG HEF ALDREI",
   "rewardShop_reorderPlayers": "Breyta röð leikmanna",
   "rewardShop_statistics": "Leikjatölfræði",

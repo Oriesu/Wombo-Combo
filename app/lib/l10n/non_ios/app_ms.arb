@@ -1,0 +1,72 @@
+{
+  "@@locale": "ms",
+  "achievementDescription_wombo_combo_bottoms_up": "Temui setiap gesaan minum.",
+  "achievementDescription_wombo_combo_rulebook": "Temui setiap peraturan.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Minum sampai habis!",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Buku Peraturan",
+  "boardModeNormal": "Biasa",
+  "boardModeWithAlcohol": "Dengan alkohol",
+  "cellRuleTitle": "Peraturan",
+  "cheers": "Bersulang 🍻",
+  "communistRoundContent": "PUSINGAN KOMUNIS ☭, jika seorang pemain perlu minum, semua orang minum",
+  "communistRoundTitle": "PUSINGAN KOMUNIS!",
+  "drinkActionTitle": "Minum!",
+  "drinkForEachMissing": "Minum untuk setiap jawapan yang tertinggal",
+  "drinkingRules": "Peraturan minum alkohol",
+  "drinksHidalgos": "{count, plural, =1{MINUM 1 GELAS} other{MINUM {count} GELAS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{MINUM 1 TEGUK} other{MINUM {count} TEGUK}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Minuman!",
+  "everyoneDrinks": "Semua orang minum!",
+  "everyoneFinishesDrink": "Semua orang menghabiskan minuman!",
+  "frikiQuestionPenalty": "Siapa yang tak dapat fikir jawapan lain atau ulang jawapan mesti habiskan minuman",
+  "hidalgoCount": "{count, plural, =1{1 gelas} other{{count} gelas}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Pasukan yang kalah minum",
+  "preferenceExplanation": "Semua orang menjawab, kumpulan minoriti minum",
+  "selectedPlayerDrinks": "Pemain yang dipilih minum",
+  "sipCount": "{count, plural, =1{1 teguk} other{{count} teguk}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Mereka yang pernah melakukannya atau pernah dikenakan perbuatan itu minum! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{MENANG 1 GELAS UNTUK DIBAHAGIKAN} other{MENANG {count} GELAS UNTUK DIBAHAGIKAN}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{MENANG 1 TEGUK UNTUK DIBAHAGIKAN} other{MENANG {count} TEGUK UNTUK DIBAHAGIKAN}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

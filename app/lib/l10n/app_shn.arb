@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "ၶူၼ်ႉႁႃ လွင်ႈၶဵင်ႇတႃႉၸုမ်းၵူႈၸုမ်း။",
   "achievementDescription_terrible_decisions_expert": "ၶူၼ်ႉႁႃ ၶေႃႈတႅပ်းတတ်း ဢၼ်လီၵူဝ်ၵူႈဢၼ်။",
   "achievementDescription_truth_seeker": "ၶူၼ်ႉႁႃလွင်ႈမၢၼ်ႇမႅၼ်ႈၵူႈလွင်ႈလွင်ႈ။",
-  "achievementDescription_wombo_combo_bottoms_up": "ၶူၼ်ႉႁႃ ၶေႃႈသင်ႇၵိၼ်ၵူႈဢၼ်။",
   "achievementDescription_wombo_combo_champion": "ယဝ်ႉတူဝ်ႈ ၵဵမ်း Wombo Combo ဢၼ်ၼိုင်ႈ။",
   "achievementDescription_wombo_combo_geek": "ၶူၼ်ႉႁႃၶေႃႈထၢမ် geek ၵူႈဢၼ်။",
-  "achievementDescription_wombo_combo_rulebook": "ၶူၼ်ႉႁႃပၵ်းပိူင်ၵူႈဢၼ်။",
   "achievementEasterEgg": "ၶႆႇ Easter ဢၼ်သိူင်ႇဝႆႉ",
   "achievementsCount": "{completed} ၶွင် {total} ပိုတ်ႇဝႆႉ",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "ၸုမ်းၶဵင်ႇတႃႉ ၽူႈၵတ်ႉၶႅၼ်ႇ",
   "achievementTitle_terrible_decisions_expert": "ၽူႈလူင်ႉလႅၼ်ႇ လွင်ႈတႅပ်းတတ်း ဢၼ်လီၵူဝ်",
   "achievementTitle_truth_seeker": "လွင်ႈမၢၼ်ႇမႅၼ်ႈ ဢမ်ႇၼၼ် ႁတ်းႁၢၼ် - ၽူႈႁႃလွင်ႈမၢၼ်ႇမႅၼ်ႈ",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: တႂ်ႈၶိုၼ်ႈ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ၶျႅမ်ႇပီႇယၼ်ႇ",
   "achievementTitle_wombo_combo_geek": "Wombo Combo ၵိၵ်ႉ",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ပပ်ႉပၵ်းပိူင်",
   "add": "ထႅမ်",
   "addNamesHint": "ထႅမ်ၸိုဝ်ႈ",
   "addNamesUnlockModes": "ထႅမ်ၽူႈလဵၼ်ႈ တႃႇပိုတ်ႇပိူင်ၵဵမ်း ၶေႃႈတႃႉတၢႆႇ လႄႈ ၶေႃႈထၢမ် ထႅင်ႈ",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "ၸုမ်းသီၼမ်ႉငိုၼ်း",
-  "boardModeNormal": "ပိူင်ပဵၼ်",
-  "boardModeWithAlcohol": "တင်းလဝ်ႈ",
   "bugReportAdditionalInfoHint": "မီးသင်ပဵၼ်ၵႂႃႇ? သူၸဝ်ႈမုင်ႈမွင်းဝႃႈတေမီးသင်ပဵၼ်?",
   "bugReportAdditionalInfoLabel": "ၶေႃႈမုၼ်းထႅမ်",
   "bugReportCategoryFunctionality": "ၵၢၼ်ႁဵတ်းၵၢၼ်",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "ၵฎ",
   "changesSavedAutomatically": "လွင်ႈလႅၵ်ႈလၢႆႈတေသိမ်းဢေႃႈတူဝ်ႇမႅတ်ႉ",
-  "cheers": "မႂ်ႇသုင် 🍻",
   "choose": "လိူၵ်ႈ:",
   "christmasGoodTeam": "လုၵ်ႈဢွၼ်ႇလီ",
   "christmasNaughtyTeam": "လုၵ်ႈဢွၼ်ႇဢမ်ႇထွမ်ႇၵႂၢမ်း",
-  "communistRoundContent": "ပွၵ်ႈၶွမ်ႇမိဝ်ႇၼိတ်ႉ ☭: ပေႃးၽူႈလဵၼ်ႈ 1 ၵေႃႉတေလႆႈသူပ်း ၵူႈၵေႃႉသူပ်း",
-  "communistRoundTitle": "ပွၵ်ႈၶွမ်ႇမိဝ်ႇၼိတ်ႉ!",
   "congratulations": "ယိၼ်းၸူမ်း!",
   "continueButton": "သိုပ်ႇ",
   "currentPlayers": "ၽူႈလဵၼ်ႈယၢမ်းလဵဝ် ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "ၶႅပ်းတီႈပွႆႇပႅတ်ႈ",
   "drawCard": "ယူႇၶႅပ်း",
-  "drinkActionTitle": "သူပ်းႁႂ်ႈသုတ်း!",
-  "drinkForEachMissing": "သူပ်းတွၼ်ႈတႃႇၵူႈလွင်ႈတီႈလုတ်ႈ",
-  "drinkingRules": "ပၵ်းပိူင်လွင်ႈၵိၼ်လဝ်ႈ",
-  "drinksHidalgos": "{count, plural, =1{သူပ်း 1 ၵွၵ်း} other{သူပ်း {count} ၵွၵ်း}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{သူပ်း 1 ဢိုၵ်ႉ} other{သူပ်း {count} ဢိုၵ်ႉ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "သူပ်း!",
   "duplicateName": "ၸိုဝ်ႈၼႆႉမီးယဝ်ႉ",
   "empty": "ပဝ်ႇ",
   "enterName": "ၶႅၼ်းတေႃႈသႂ်ႇၸိုဝ်ႈ",
-  "everyoneDrinks": "ၵူႈၵေႃႉသူပ်း!",
-  "everyoneFinishesDrink": "ၵူႈၵေႃႉသူပ်းၼမ်ႉတူဝ်ၵဝ်ႇႁႂ်ႈသုတ်း!",
   "everyoneWins": "ၵူႈၵေႃႉဢွင်ႇပေႉ!",
   "firstPlayer": "ၽူႈလဵၼ်ႈၵေႃႉဢွၼ်တၢင်း",
   "fortuneWheel": "ၵွင်ႇၶွင်ၵၢမ်ႇလီ",
-  "frikiQuestionPenalty": "ၽႂ်ဢမ်ႇဝူၼ်ႉဢွၵ်ႇ ဢမ်ႇၼၼ်လၢတ်ႈထပ်း ၵိၼ်ၼႂ်းၵွၵ်းႁႂ်ႈသဵင်ႈ",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "ၽိတ်းပိူင်ႈ: ဢမ်ႇလႆႈၶပ်ႉၶိုင် Board",
   "gameDrinkRoulette": "ရူဝ်ႇလႅတ်ႉ",
@@ -250,14 +217,6 @@
   "gameTruthDare": "တႄႉတႄႉ ဢမ်ႇၼၼ် တႃႉတၢႆ",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "ၵဝ်ၶႃႈဢမ်ႇယၢမ်ႈ...",
-  "hidalgoCount": "{count, plural, =1{1 ၵွၵ်း} other{{count} ၵွၵ်း}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "ပိုတ်ႇဢႅပ်ႉၼိုင်ႈပွၵ်ႈ တႃႇႁႂ်ႈ widget ႁဵတ်းၵၢၼ်",
   "horseRaceProgressA11y": "{suit}: ၶၵ်ႉတွၼ်ႈ {position} ၼႂ်း {total}",
   "impostorTextAllImpostorsFound": "ၵူၼ်းလႅၼ်ၵူၼ်း လႆႈႁၼ်မူတ်းယဝ်ႉ!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ၽွၼ်းၵၢၼ်တွတ်ႈၶႅပ်းၵၢင်ၸႂ်",
   "impostorTextVotingTie": "တီး- ဢမ်ႇမီးၽႂ်ထုၵ်ႇထွၼ်ဢွၵ်ႇ။",
   "lastPlayer": "ၽူႈလဵၼ်ႈၵေႃႉလိုၼ်း",
-  "losingTeamDrinks": "ၸုမ်းဢၼ်သုမ်းၼၼ်ႉ တေလႆႈသူပ်း",
   "managePlayers": "ၵုမ်းၵမ်ၽူႈလဵၼ်ႈ",
   "managePlayersButton": "ၵုမ်းၵမ်ၽူႈလဵၼ်ႈ",
   "manageTeam": "ၸတ်းၵၢၼ်ၸုမ်း",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "ၵူႈၵေႃႉတွပ်ႇ; ၸုမ်းဢေႇသူပ်း",
   "preferenceTitle": "သူတေလိုလၢႆးလႂ်?",
   "previous": "ပူၼ်ႉမႃး",
   "privacyOptionsTooltip": "တၢင်းလိူၵ်ႈလွင်ႈသုၼ်ႇတူဝ်",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "12 ၸုမ်း 2",
   "rouletteThirdDozen": "12 ၸုမ်း 3",
   "secondsRemaining": "ဝိၼႃႇတီႇၵိုတ်း",
-  "selectedPlayerDrinks": "ၽူႈလဵၼ်ႈတီႈလိူၵ်ႈ သူပ်း",
-  "sipCount": "{count, plural, =1{1 ဢိုၵ်ႉ} other{{count} ဢိုၵ်ႉ}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ၶၢမ်ႈတႆႇမႃႇ",
   "spinRoulette": "ပၼ်ရူဝ်ႇလႅတ်ႉမုၼ်း",
   "startRace": "တႄႇပၢင်ၶႄႉ",
@@ -458,7 +406,6 @@
   "tapToSkip": "ၼဵၵ်းတႃႇၶၢမ်ႈ",
   "teams": "ၸုမ်း",
   "thanksForPlaying": "ယိၼ်းၸူမ်းတီႈလဵၼ်ႈ Wombo Combo!",
-  "thoseWhoDidDrink": "ၽူႈတီႈယၢမ်ႈႁဵတ်းမၼ်း ဢမ်ႇၼၼ် ၽူႈတီႈၶၢမ်ႇႁဵတ်းမၼ်း သူပ်း! 🍻",
   "timeUp": "ၶၢဝ်းယၢမ်းသုတ်းယဝ်ႉ!",
   "truthTitle": "တႄႉတႄႉ",
   "truthUpper": "တႄႉတႄႉ",
@@ -583,22 +530,6 @@
   "wait": "ပႂ်ႉ...",
   "webLoadGamesFailed": "ဢမ်ႇၸၢင်ႈ load ၵဵမ်းလႆႈ။ တူၺ်းလွင်ႈၵပ်းသိုပ်ႇၸဝ်ႈၵဝ်ႇ။",
   "whatDoYouPreferUpper": "သူတေလိုလၢႆးလႂ်?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ပေႉ 1 ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ} other{ပေႉ {count} ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ပေႉ 1 ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ} other{ပေႉ {count} ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ၵဝ်ၶႃႈဢမ်ႇယၢမ်ႈ...",
   "rewardShop_bottleGame": "ၵဵမ်းပၼ်ႇတဝ်ႈၼမ်ႉ",
   "rewardShop_features": "ႁၢင်ႊၽၢင်",

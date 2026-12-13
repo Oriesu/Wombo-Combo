@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Откройте для себя все командные испытания.",
   "achievementDescription_terrible_decisions_expert": "Откройте для себя каждое ужасное решение.",
   "achievementDescription_truth_seeker": "Откройте для себя каждую истину.",
-  "achievementDescription_wombo_combo_bottoms_up": "Откройте для себя все подсказки о питье.",
   "achievementDescription_wombo_combo_champion": "Завершите игру Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Откройте для себя каждый вопрос компьютерщика.",
-  "achievementDescription_wombo_combo_rulebook": "Откройте для себя каждое правило.",
   "achievementEasterEgg": "Спрятанное пасхальное яйцо",
   "achievementsCount": "Разблокировано {completed} из {total}",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Чемпион командного испытания",
   "achievementTitle_terrible_decisions_expert": "Эксперт по ужасным решениям",
   "achievementTitle_truth_seeker": "Правда или действие: Искатель истины",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Снизу вверх",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Чемпион",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Компьютерщик",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Книга правил",
   "add": "Добавить",
   "addNamesHint": "Добавить имена",
   "addNamesUnlockModes": "Добавьте игроков, чтобы открыть больше режимов, заданий и вопросов",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Синяя команда",
-  "boardModeNormal": "Обычный",
-  "boardModeWithAlcohol": "С алкоголем",
   "bugReportAdditionalInfoHint": "Что произошло? Что вы ожидали?",
   "bugReportAdditionalInfoLabel": "Дополнительная информация",
   "bugReportCategoryFunctionality": "Работа приложения",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Правило",
   "changesSavedAutomatically": "Изменения сохраняются автоматически",
-  "cheers": "За здоровье 🍻",
   "choose": "Выбери:",
   "christmasGoodTeam": "Хорошие дети",
   "christmasNaughtyTeam": "Непослушные дети",
-  "communistRoundContent": "КОММУНИСТИЧЕСКИЙ РАУНД ☭, если одному игроку нужно выпить, пьют все",
-  "communistRoundTitle": "КОММУНИСТИЧЕСКИЙ РАУНД!",
   "congratulations": "Поздравляем!",
   "continueButton": "Продолжить",
   "currentPlayers": "Текущие игроки ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Сброс",
   "drawCard": "Взять карту",
-  "drinkActionTitle": "Пьём!",
-  "drinkForEachMissing": "Пей за каждый пропущенный ответ",
-  "drinkingRules": "Правила употребления алкоголя",
-  "drinksHidalgos": "{count, plural, one{ПЬЁТ {count} БОКАЛ} few{ПЬЁТ {count} БОКАЛА} many{ПЬЁТ {count} БОКАЛОВ} other{ПЬЁТ {count} БОКАЛА}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, one{ПЬЁТ {count} ГЛОТОК} few{ПЬЁТ {count} ГЛОТКА} many{ПЬЁТ {count} ГЛОТКОВ} other{ПЬЁТ {count} ГЛОТКА}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Выпивка!",
   "duplicateName": "Это имя уже существует",
   "empty": "Пусто",
   "enterName": "Введите имя",
-  "everyoneDrinks": "Пьют все!",
-  "everyoneFinishesDrink": "Все допивают свой напиток!",
   "everyoneWins": "Все выигрывают!",
   "firstPlayer": "Первый игрок",
   "fortuneWheel": "Колесо фортуны",
-  "frikiQuestionPenalty": "Кто не сможет продолжить или повторится, допивает до дна",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Ошибка: плата не настроена",
   "gameDrinkRoulette": "Рулетка",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Правда или действие",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Я никогда не",
-  "hidalgoCount": "{count, plural, one{{count} бокал} few{{count} бокала} many{{count} бокалов} other{{count} бокала}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Открой приложение один раз, чтобы активировать виджет",
   "horseRaceProgressA11y": "{suit}: этап {position} из {total}",
   "impostorTextAllImpostorsFound": "Все самозванцы найдены!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Результаты голосования",
   "impostorTextVotingTie": "Ничья: никто не выбывает.",
   "lastPlayer": "Последний игрок",
-  "losingTeamDrinks": "Проигравшая команда пьёт",
   "managePlayers": "Управление игроками",
   "managePlayersButton": "Управлять игроками",
   "manageTeam": "Управление командой",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Отвечают все, меньшинство пьёт",
   "preferenceTitle": "Что ты выберешь?",
   "previous": "Предыдущий",
   "privacyOptionsTooltip": "Параметры конфиденциальности",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-я дюжина",
   "rouletteThirdDozen": "3-я дюжина",
   "secondsRemaining": "секунд осталось",
-  "selectedPlayerDrinks": "Выбранный игрок пьёт",
-  "sipCount": "{count, plural, one{{count} глоток} few{{count} глотка} many{{count} глотков} other{{count} глотка}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Пропустить таймер",
   "spinRoulette": "Крутить рулетку",
   "startRace": "Начать скачку",
@@ -458,7 +406,6 @@
   "tapToSkip": "Нажми, чтобы пропустить",
   "teams": "Команды",
   "thanksForPlaying": "Спасибо за игру в Wombo Combo!",
-  "thoseWhoDidDrink": "Кто это делал или с кем это делали — пьёт! 🍻",
   "timeUp": "Время вышло!",
   "truthTitle": "Правда",
   "truthUpper": "ПРАВДА",
@@ -583,22 +530,6 @@
   "wait": "Подожди...",
   "webLoadGamesFailed": "Не удалось загрузить игры. Проверьте свое соединение.",
   "whatDoYouPreferUpper": "ЧТО ТЫ ВЫБЕРЕШЬ?",
-  "winsHidalgosToDistribute": "{count, plural, one{ПОЛУЧАЕТ {count} БОКАЛ ДЛЯ РАСПРЕДЕЛЕНИЯ} few{ПОЛУЧАЕТ {count} БОКАЛА ДЛЯ РАСПРЕДЕЛЕНИЯ} many{ПОЛУЧАЕТ {count} БОКАЛОВ ДЛЯ РАСПРЕДЕЛЕНИЯ} other{ПОЛУЧАЕТ {count} БОКАЛА ДЛЯ РАСПРЕДЕЛЕНИЯ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, one{ПОЛУЧАЕТ {count} ГЛОТОК ДЛЯ РАСПРЕДЕЛЕНИЯ} few{ПОЛУЧАЕТ {count} ГЛОТКА ДЛЯ РАСПРЕДЕЛЕНИЯ} many{ПОЛУЧАЕТ {count} ГЛОТКОВ ДЛЯ РАСПРЕДЕЛЕНИЯ} other{ПОЛУЧАЕТ {count} ГЛОТКА ДЛЯ РАСПРЕДЕЛЕНИЯ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "Я НИКОГДА НЕ",
   "rewardShop_reorderPlayers": "Изменить порядок игроков",
   "rewardShop_statistics": "Статистика игры",

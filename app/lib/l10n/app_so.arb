@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Soo ogow tartan koox kasta",
   "achievementDescription_terrible_decisions_expert": "Soo ogow go'aan kasta oo xun.",
   "achievementDescription_truth_seeker": "Ogow run kasta.",
-  "achievementDescription_wombo_combo_bottoms_up": "Soo ogow degdeg kasta oo cabitaan ah.",
   "achievementDescription_wombo_combo_champion": "dhame ciyaarta Wombo Combo",
   "achievementDescription_wombo_combo_geek": "Soo ogow su'aal kasta oo geek ah.",
-  "achievementDescription_wombo_combo_rulebook": "Soo ogow xeer kasta.",
   "achievementEasterEgg": "Ukun Ista oo qarsoon",
   "achievementsCount": "{completed} ee {total} la furay",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Champion-ka Kooxda",
   "achievementTitle_terrible_decisions_expert": "Khabiir Go'aamo Xun",
   "achievementTitle_truth_seeker": "Run mise Dhiirran: Run-doon",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Cab ilaa dhammaadka!",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Horyaal",
   "achievementTitle_wombo_combo_geek": "Khabiirka Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Buugga Xeerarka",
   "add": "Ku dar",
   "addNamesHint": "Ku dar magacyo",
   "addNamesUnlockModes": "Ku dar ciyaartoy si aad u furto habab badan, caqabado iyo su'aalo",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Kooxda buluugga",
-  "boardModeNormal": "Caadi",
-  "boardModeWithAlcohol": "Khamri leh",
   "bugReportAdditionalInfoHint": "Maxaa dhacay? Maxaad filaysay inuu dhaco?",
   "bugReportAdditionalInfoLabel": "Macluumaad dheeraad ah",
   "bugReportCategoryFunctionality": "Shaqeynta",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Xeer",
   "changesSavedAutomatically": "Isbeddellada si toos ah ayaa loo kaydiyaa",
-  "cheers": "Caafimaad 🍻",
   "choose": "Dooro:",
   "christmasGoodTeam": "Carruur fiican",
   "christmasNaughtyTeam": "Carruur madax adag",
-  "communistRoundContent": "WAREEGGA SHUUCIGA ☭: haddii hal ciyaartoy cabbo, qof walba ha cabo",
-  "communistRoundTitle": "WAREEGGA SHUUCIGA!",
   "congratulations": "Hambalyo!",
   "continueButton": "Sii wad",
   "currentPlayers": "Ciyaartoyda hadda ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Kaararka la tuuray",
   "drawCard": "Soo qaado kaar",
-  "drinkActionTitle": "Cab dhammaan!",
-  "drinkForEachMissing": "Cab mid kasta oo kaa maqnaada",
-  "drinkingRules": "Xeerarka cabbidda khamriga",
-  "drinksHidalgos": "{count, plural, =1{CAB 1 KOOB} other{CAB {count} KOOB}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{CAB 1 KABASHO} other{CAB {count} KABASHO}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Cab!",
   "duplicateName": "Magacan hore ayuu u jiraa",
   "empty": "Madhan",
   "enterName": "Fadlan geli magac",
-  "everyoneDrinks": "Qof walba ha cabo!",
-  "everyoneFinishesDrink": "Qof walba ha dhammeeyo cabitaankiisa!",
   "everyoneWins": "Qof walba wuu guuleystaa!",
   "firstPlayer": "Ciyaartoyga koowaad",
   "fortuneWheel": "Giraangirta nasiibka",
-  "frikiQuestionPenalty": "Qofkii wax kale waaya ama wax hore loo sheegay ku celceliya, cabitaankiisa ha dhammeeyo",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Khalad: Guddidu ma habaysan",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Run mise dhiirranaan",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Weligay ma...",
-  "hidalgoCount": "{count, plural, =1{1 koob} other{{count} koob}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Fur app-ka hal mar si aad widget-ka u hawlgeliso",
   "horseRaceProgressA11y": "{suit}: marxaladda {position} ee {total}",
   "impostorTextAllImpostorsFound": "Dhammaan been-abuurayaashii waa la helay!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Natiijooyinka cod bixinta",
   "impostorTextVotingTie": "Tie: qofna lama tirtirin.",
   "lastPlayer": "Ciyaartoyga ugu dambeeya",
-  "losingTeamDrinks": "Kooxda laga adkaado way cabtaa",
   "managePlayers": "Maamul ciyaartoyda",
   "managePlayersButton": "Maamul ciyaartoyda",
   "manageTeam": "Maamul kooxda",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Qof walba ha jawaabo; kuwa yar ha cabbaan",
   "preferenceTitle": "Kee baad dooran lahayd?",
   "previous": "Kii hore",
   "privacyOptionsTooltip": "Doorashooyinka gaarka ah",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Darsinka 2aad",
   "rouletteThirdDozen": "Darsinka 3aad",
   "secondsRemaining": "ilbidhiqsi ayaa hadhay",
-  "selectedPlayerDrinks": "Ciyaartoyga la doortay ha cabo",
-  "sipCount": "{count, plural, =1{1 kabasho} other{{count} kabasho}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Ka bood saacadda",
   "spinRoulette": "Wareeji roulette",
   "startRace": "Bilow tartanka",
@@ -458,7 +406,6 @@
   "tapToSkip": "Taabo si aad uga boodo",
   "teams": "Kooxo",
   "thanksForPlaying": "Waad ku mahadsan tahay ciyaarista Wombo Combo!",
-  "thoseWhoDidDrink": "Kuwii sameeyay ama lagu sameeyay ha cabbaan! 🍻",
   "timeUp": "Wakhtigu wuu dhammaaday!",
   "truthTitle": "Run",
   "truthUpper": "RUN",
@@ -583,22 +530,6 @@
   "wait": "Sug...",
   "webLoadGamesFailed": "Waa la shubi waayay ciyaaraha Hubi xidhiidhkaaga",
   "whatDoYouPreferUpper": "KEE BAAD DOORAN LAHAYD?",
-  "winsHidalgosToDistribute": "{count, plural, =1{KU GUULAYSO 1 KOOB OO AAD BIXISO} other{KU GUULAYSO {count} KOOB OO AAD BIXISO}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{KU GUULAYSO 1 KABASHO OO AAD BIXISO} other{KU GUULAYSO {count} KABASHO OO AAD BIXISO}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "WELIGAY MA...",
   "rewardShop_reorderPlayers": "Beddel kala horraynta ciyaartoyda",
   "rewardShop_statistics": "Tirakoobka ciyaarta",

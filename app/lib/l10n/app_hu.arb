@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Fedezze fel az összes csapat kihívását.",
   "achievementDescription_terrible_decisions_expert": "Fedezzen fel minden szörnyű döntést.",
   "achievementDescription_truth_seeker": "Fedezzen fel minden igazságot.",
-  "achievementDescription_wombo_combo_bottoms_up": "Fedezzen fel minden ivásra vonatkozó javaslatot.",
   "achievementDescription_wombo_combo_champion": "Fejezz be egy Wombo Combo-es játékot.",
   "achievementDescription_wombo_combo_geek": "Fedezze fel minden geek kérdést.",
-  "achievementDescription_wombo_combo_rulebook": "Fedezzen fel minden szabályt.",
   "achievementEasterEgg": "Elrejtett húsvéti tojás",
   "achievementsCount": "{completed}/{total} feloldva",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "A csapatkihívások bajnoka",
   "achievementTitle_terrible_decisions_expert": "Szörnyű döntések szakértője",
   "achievementTitle_truth_seeker": "Felelsz vagy mersz: igazságkereső",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Alulról felfelé",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Bajnok",
   "achievementTitle_wombo_combo_geek": "Wombo Combo-rajongó",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Szabálykönyv",
   "add": "Hozzáadás",
   "addNamesHint": "Nevek hozzáadása",
   "addNamesUnlockModes": "Adj hozzá játékosokat további játékmódok, kihívások és kérdések feloldásához",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Kék csapat",
-  "boardModeNormal": "Normál",
-  "boardModeWithAlcohol": "Alkohollal",
   "bugReportAdditionalInfoHint": "Mi történt? Minek kellett volna történnie?",
   "bugReportAdditionalInfoLabel": "További információ",
   "bugReportCategoryFunctionality": "Működés",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Szabály",
   "changesSavedAutomatically": "A módosítások automatikusan mentésre kerülnek",
-  "cheers": "Egészségedre 🍻",
   "choose": "Válassz:",
   "christmasGoodTeam": "Jó gyerekek",
   "christmasNaughtyTeam": "Rossz gyerekek",
-  "communistRoundContent": "KOMMUNISTA KÖR ☭, ha egy játékosnak innia kell, mindenki iszik",
-  "communistRoundTitle": "KOMMUNISTA KÖR!",
   "congratulations": "Gratulálunk!",
   "continueButton": "Folytatás",
   "currentPlayers": "Jelenlegi játékosok ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Dobott lapok",
   "drawCard": "Lap húzása",
-  "drinkActionTitle": "Ivás!",
-  "drinkForEachMissing": "Igyál minden kimaradt válaszért",
-  "drinkingRules": "Ivási szabályok",
-  "drinksHidalgos": "{count, plural, =1{1 POHARAT ISZIK} other{{count} POHARAT ISZIK}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 KORTYOT ISZIK} other{{count} KORTYOT ISZIK}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Ital!",
   "duplicateName": "Ez a név már létezik",
   "empty": "Üres",
   "enterName": "Adj meg egy nevet",
-  "everyoneDrinks": "Mindenki iszik!",
-  "everyoneFinishesDrink": "Mindenki kiissza az italát!",
   "everyoneWins": "Mindenki nyer!",
   "firstPlayer": "Első játékos",
   "fortuneWheel": "Szerencsekerék",
-  "frikiQuestionPenalty": "Aki nem tud újat vagy ismétel, kiissza az italát",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Hiba: A tábla nincs konfigurálva",
   "gameDrinkRoulette": "Rulett",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Felelsz vagy mersz",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Én még soha",
-  "hidalgoCount": "{count, plural, =1{1 pohár} other{{count} pohár}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Nyisd meg egyszer az appot a widget aktiválásához",
   "horseRaceProgressA11y": "{suit}: {position}. szakasz, összesen {total}",
   "impostorTextAllImpostorsFound": "Minden csalót megtaláltak!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Szavazási eredmények",
   "impostorTextVotingTie": "Döntetlen: senki sem esik ki.",
   "lastPlayer": "Utolsó játékos",
-  "losingTeamDrinks": "A vesztes csapat iszik",
   "managePlayers": "Játékosok kezelése",
   "managePlayersButton": "Játékosok kezelése",
   "manageTeam": "Csapat kezelése",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Mindenki válaszol, a kisebbség iszik",
   "preferenceTitle": "Melyiket választanád?",
   "previous": "Előző",
   "privacyOptionsTooltip": "Adatvédelmi lehetőségek",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. tucat",
   "rouletteThirdDozen": "3. tucat",
   "secondsRemaining": "másodperc van hátra",
-  "selectedPlayerDrinks": "A kiválasztott játékos iszik",
-  "sipCount": "{count, plural, =1{1 korty} other{{count} korty}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Időzítő kihagyása",
   "spinRoulette": "Rulett megpörgetése",
   "startRace": "Verseny indítása",
@@ -458,7 +406,6 @@
   "tapToSkip": "Koppints a kihagyáshoz",
   "teams": "Csapatok",
   "thanksForPlaying": "Köszönjük, hogy a Wombo Combo-val játszottál!",
-  "thoseWhoDidDrink": "Aki megtette, vagy akivel megtették, iszik! 🍻",
   "timeUp": "Lejárt az idő!",
   "truthTitle": "Felelsz",
   "truthUpper": "FELELSZ",
@@ -583,22 +530,6 @@
   "wait": "Várj...",
   "webLoadGamesFailed": "Nem sikerült betölteni a játékokat. Ellenőrizze a kapcsolatot.",
   "whatDoYouPreferUpper": "MELYIKET VÁLASZTANÁD?",
-  "winsHidalgosToDistribute": "{count, plural, =1{1 POHARAT NYER KIOSZTÁSRA} other{{count} POHARAT NYER KIOSZTÁSRA}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{1 KORTYOT NYER KIOSZTÁSRA} other{{count} KORTYOT NYER KIOSZTÁSRA}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ÉN MÉG SOHA",
   "rewardShop_reorderPlayers": "Játékosok sorrendjének módosítása",
   "rewardShop_statistics": "Játékstatisztikák",

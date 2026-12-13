@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Descubre todos los desafíos por equipos.",
   "achievementDescription_terrible_decisions_expert": "Descubre todas las decisiones terribles.",
   "achievementDescription_truth_seeker": "Descubre todas las verdades.",
-  "achievementDescription_wombo_combo_bottoms_up": "Descubre todas las frases de beber.",
   "achievementDescription_wombo_combo_champion": "Termina una partida de Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Descubre todas las preguntas frikis.",
-  "achievementDescription_wombo_combo_rulebook": "Descubre todas las reglas.",
   "achievementEasterEgg": "Huevo de Pascua escondido",
   "achievementsCount": "{completed} de {total} desbloqueados",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Campeón de desafíos por equipos",
   "achievementTitle_terrible_decisions_expert": "Experto en decisiones terribles",
   "achievementTitle_truth_seeker": "Verdad o reto: buscador de verdades",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ¡salud!",
   "achievementTitle_wombo_combo_champion": "Campeón de Wombo Combo",
   "achievementTitle_wombo_combo_geek": "Friki de Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Manual de Wombo Combo",
   "add": "Agregar",
   "addNamesHint": "Agregar nombres",
   "addNamesUnlockModes": "Agrega jugadores para desbloquear más modos, retos y preguntas",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Equipo Azul",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Con alcohol",
   "bugReportAdditionalInfoHint": "¿Qué ha ocurrido? ¿Qué esperabas que pasase?",
   "bugReportAdditionalInfoLabel": "Información adicional",
   "bugReportCategoryFunctionality": "Funcionamiento",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regla",
   "changesSavedAutomatically": "Los cambios se guardan automáticamente",
-  "cheers": "Salud 🍻",
   "choose": "Elige:",
   "christmasGoodTeam": "Niños buenos",
   "christmasNaughtyTeam": "Niños malos",
-  "communistRoundContent": "RONDA COMUNISTA ☭, si a un jugador le toca beber, beben todos",
-  "communistRoundTitle": "¡RONDA COMUNISTA!",
   "congratulations": "¡Felicidades!",
   "continueButton": "Continuar",
   "currentPlayers": "Jugadores Actuales ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Descartes",
   "drawCard": "Sacar Carta",
-  "drinkActionTitle": "¡A beber!",
-  "drinkForEachMissing": "Bebe por cada una que te falte",
-  "drinkingRules": "Reglas de beber",
-  "drinksHidalgos": "{count, plural, =1{BEBE 1 COPA} other{BEBE {count} COPAS}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{BEBE 1 TRAGO} other{BEBE {count} TRAGOS}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "¡Bebida!",
   "duplicateName": "Este nombre ya existe",
   "empty": "Vacío",
   "enterName": "Por favor, ingresa un nombre",
-  "everyoneDrinks": "¡Todos beben!",
-  "everyoneFinishesDrink": "¡Todos se acaban su copa!",
   "everyoneWins": "¡Todos ganan!",
   "firstPlayer": "Primer Jugador",
   "fortuneWheel": "Ruleta de la suerte",
-  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el vaso",
   "game321Drink": "¡3, 2, 1...!",
   "gameBoardNotConfigured": "Error: Tablero no configurado",
   "gameDrinkRoulette": "Ruleta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Verdad o Reto",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Yo Nunca",
-  "hidalgoCount": "{count, plural, =1{1 copa} other{{count} copas}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Abre la app una vez para activar el widget",
   "horseRaceProgressA11y": "{suit}: etapa {position} de {total}",
   "@horseRaceProgressA11y": {
@@ -352,7 +311,6 @@
   "impostorTextVotingResults": "Resultado de la votación",
   "impostorTextVotingTie": "Empate: nadie queda eliminado.",
   "lastPlayer": "Último Jugador",
-  "losingTeamDrinks": "El equipo perdedor bebe",
   "managePlayers": "Gestión de Jugadores",
   "managePlayersButton": "Gestionar Jugadores",
   "manageTeam": "Gestionar equipo",
@@ -384,7 +342,6 @@
       }
     }
   },
-  "preferenceExplanation": "Todos responden, la minoría bebe",
   "preferenceTitle": "¿Qué prefieres?",
   "previous": "Anterior",
   "privacyOptionsTooltip": "Opciones de privacidad",
@@ -444,15 +401,6 @@
   "rouletteSecondDozen": "2.ª docena",
   "rouletteThirdDozen": "3.ª docena",
   "secondsRemaining": "segundos restantes",
-  "selectedPlayerDrinks": "El elegido bebe",
-  "sipCount": "{count, plural, =1{1 trago} other{{count} tragos}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Saltar temporizador",
   "spinRoulette": "Girar Ruleta",
   "startRace": "Empezar carrera",
@@ -471,7 +419,6 @@
   "tapToSkip": "Pulsar para omitir",
   "teams": "Equipos",
   "thanksForPlaying": "¡Gracias por jugar Wombo Combo!",
-  "thoseWhoDidDrink": "¡Quienes lo hayan hecho o se lo hayan hecho beben! 🍻",
   "timeUp": "¡Se acabó el tiempo!",
   "truthTitle": "Verdad",
   "truthUpper": "VERDAD",
@@ -596,22 +543,6 @@
   "wait": "Espera...",
   "webLoadGamesFailed": "No se pudieron cargar los juegos. Comprueba tu conexión.",
   "whatDoYouPreferUpper": "¿QUÉ PREFIERES?",
-  "winsHidalgosToDistribute": "{count, plural, =1{GANA 1 COPA PARA REPARTIR} other{GANA {count} COPAS PARA REPARTIR}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{GANA 1 TRAGO PARA REPARTIR} other{GANA {count} TRAGOS PARA REPARTIR}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "YO NUNCA",
   "rewardShop_reorderPlayers": "Cambiar orden",
   "rewardShop_statistics": "Estadísticas del juego",

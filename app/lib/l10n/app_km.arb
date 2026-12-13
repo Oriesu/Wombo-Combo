@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "ស្វែងយល់ពីបញ្ហាប្រឈមរបស់ក្រុមនីមួយៗ។",
   "achievementDescription_terrible_decisions_expert": "ស្វែងរករាល់ការសម្រេចចិត្តដ៏គួរឱ្យភ័យខ្លាច។",
   "achievementDescription_truth_seeker": "ស្វែងរកការពិតទាំងអស់។",
-  "achievementDescription_wombo_combo_bottoms_up": "ស្វែងយល់ពីរាល់ការជម្រុញការផឹក។",
   "achievementDescription_wombo_combo_champion": "បញ្ចប់ហ្គេម Wombo Combo ។",
   "achievementDescription_wombo_combo_geek": "ស្វែងយល់ពីរាល់សំណួរដែលគួរឱ្យចាប់អារម្មណ៍។",
-  "achievementDescription_wombo_combo_rulebook": "ស្វែងយល់ពីច្បាប់នីមួយៗ។",
   "achievementEasterEgg": "ស៊ុតអ៊ីស្ទើរដែលលាក់",
   "achievementsCount": "{completed} នៃ {total} បានដោះសោ",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "ជើងឯកការប្រកួតប្រជែងក្រុម",
   "achievementTitle_terrible_decisions_expert": "អ្នកជំនាញការសម្រេចចិត្តដ៏គួរឱ្យភ័យខ្លាច",
   "achievementTitle_truth_seeker": "សំណួរពិត ឬ ការប្រកួតប្រជែង: អ្នកស្វែងរកការពិត",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo៖ បាតឡើង",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ជើងឯក",
   "achievementTitle_wombo_combo_geek": "អ្នកជំនាញ Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo សៀវភៅណែនាំ",
   "add": "បន្ថែម",
   "addNamesHint": "បន្ថែមឈ្មោះ",
   "addNamesUnlockModes": "បន្ថែមអ្នកលេង ដើម្បីបើករបៀបលេង ការប្រកួតប្រជែង និងសំណួរបន្ថែម",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "ក្រុមខៀវ",
-  "boardModeNormal": "ធម្មតា",
-  "boardModeWithAlcohol": "ជាមួយគ្រឿងស្រវឹង",
   "bugReportAdditionalInfoHint": "តើមានអ្វីកើតឡើង? តើអ្នករំពឹងថានឹងមានអ្វីកើតឡើង?",
   "bugReportAdditionalInfoLabel": "ព័ត៌មានបន្ថែម",
   "bugReportCategoryFunctionality": "មុខងារ",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "ច្បាប់",
   "changesSavedAutomatically": "ការផ្លាស់ប្តូរត្រូវបានរក្សាទុកដោយស្វ័យប្រវត្តិ",
-  "cheers": "ជល់កែវ 🍻",
   "choose": "ជ្រើស៖",
   "christmasGoodTeam": "ក្មេងល្អ",
   "christmasNaughtyTeam": "ក្មេងខិល",
-  "communistRoundContent": "ជុំកុម្មុយនិស្ត ☭៖ បើអ្នកលេងម្នាក់ត្រូវផឹក គ្រប់គ្នាត្រូវផឹក",
-  "communistRoundTitle": "ជុំកុម្មុយនិស្ត!",
   "congratulations": "អបអរសាទរ!",
   "continueButton": "បន្ត",
   "currentPlayers": "អ្នកលេងបច្ចុប្បន្ន ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "សន្លឹកបោះចោល",
   "drawCard": "ទាញកាត",
-  "drinkActionTitle": "ផឹកឲ្យអស់!",
-  "drinkForEachMissing": "ផឹកមួយដងសម្រាប់រាល់យ៉ាងដែលខកខាន",
-  "drinkingRules": "ច្បាប់នៃការផឹកស្រា",
-  "drinksHidalgos": "{count, plural, =1{ផឹក 1 កែវ} other{ផឹក {count} កែវ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{ផឹក 1 ក្រេប} other{ផឹក {count} ក្រេប}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "ផឹក!",
   "duplicateName": "ឈ្មោះនេះមានរួចហើយ",
   "empty": "ទទេ",
   "enterName": "សូមបញ្ចូលឈ្មោះ",
-  "everyoneDrinks": "គ្រប់គ្នាផឹក!",
-  "everyoneFinishesDrink": "គ្រប់គ្នាផឹកឲ្យអស់!",
   "everyoneWins": "គ្រប់គ្នាឈ្នះ!",
   "firstPlayer": "អ្នកលេងទីមួយ",
   "fortuneWheel": "កង់សំណាង",
-  "frikiQuestionPenalty": "អ្នកណាគិតមិនចេញ ឬនិយាយឈ្មោះដដែល ត្រូវផឹកភេសជ្ជៈមានអាល់កុលរបស់ខ្លួនឲ្យអស់។",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "កំហុស៖ បន្ទះមិនត្រូវបានកំណត់រចនាសម្ព័ន្ធទេ។",
   "gameDrinkRoulette": "រ៉ូឡែត",
@@ -250,14 +217,6 @@
   "gameTruthDare": "សំណួរពិត ឬ ការប្រកួតប្រជែង",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "ខ្ញុំមិនដែល...",
-  "hidalgoCount": "{count, plural, =1{1 កែវ} other{{count} កែវ}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "បើកកម្មវិធីម្តង ដើម្បីធ្វើឲ្យវីដជិតដំណើរការ",
   "horseRaceProgressA11y": "{suit}៖ ដំណាក់កាលទី {position} ក្នុងចំណោម {total}",
   "impostorTextAllImpostorsFound": "រកឃើញអ្នកក្លែងបន្លំទាំងអស់!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "លទ្ធផលបោះឆ្នោត",
   "impostorTextVotingTie": "Tie: គ្មាននរណាម្នាក់ត្រូវបានលុបចោលទេ។",
   "lastPlayer": "អ្នកលេងចុងក្រោយ",
-  "losingTeamDrinks": "ក្រុមដែលចាញ់ត្រូវផឹក",
   "managePlayers": "គ្រប់គ្រងអ្នកលេង",
   "managePlayersButton": "គ្រប់គ្រងអ្នកលេង",
   "manageTeam": "គ្រប់គ្រងក្រុម",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "គ្រប់គ្នាឆ្លើយ ក្រុមភាគតិចផឹក",
   "preferenceTitle": "តើអ្នកចង់ជ្រើសមួយណា?",
   "previous": "មុន",
   "privacyOptionsTooltip": "ជម្រើសឯកជនភាព",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "ដប់ពីរទី 2",
   "rouletteThirdDozen": "ដប់ពីរទី 3",
   "secondsRemaining": "វិនាទីនៅសល់",
-  "selectedPlayerDrinks": "អ្នកលេងដែលបានជ្រើសត្រូវផឹក",
-  "sipCount": "{count, plural, =1{1 ក្រេប} other{{count} ក្រេប}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "រំលងម៉ោង",
   "spinRoulette": "បង្វិលរ៉ូឡែត",
   "startRace": "ចាប់ផ្តើមប្រណាំង",
@@ -458,7 +406,6 @@
   "tapToSkip": "ចុចដើម្បីរំលង",
   "teams": "ក្រុម",
   "thanksForPlaying": "អរគុណដែលបានលេង Wombo Combo!",
-  "thoseWhoDidDrink": "អ្នកដែលធ្លាប់ធ្វើវា ឬត្រូវគេធ្វើដាក់ ត្រូវផឹក! 🍻",
   "timeUp": "អស់ពេលហើយ!",
   "truthTitle": "សំណួរពិត",
   "truthUpper": "សំណួរពិត",
@@ -583,22 +530,6 @@
   "wait": "រង់ចាំ...",
   "webLoadGamesFailed": "មិនអាចផ្ទុកហ្គេមបានទេ។ ពិនិត្យការតភ្ជាប់របស់អ្នក។",
   "whatDoYouPreferUpper": "តើអ្នកចង់ជ្រើសមួយណា?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ឈ្នះ 1 កែវសម្រាប់ចែក} other{ឈ្នះ {count} កែវសម្រាប់ចែក}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ឈ្នះ 1 ក្រេបសម្រាប់ចែក} other{ឈ្នះ {count} ក្រេបសម្រាប់ចែក}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ខ្ញុំមិនដែល...",
   "rewardShop_reorderPlayers": "ប្ដូរលំដាប់អ្នកលេង",
   "rewardShop_statistics": "ស្ថិតិហ្គេម",

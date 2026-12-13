@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Ezagutu talde-erronka guztiak.",
   "achievementDescription_terrible_decisions_expert": "Ezagutu erabaki ikaragarri guztiak.",
   "achievementDescription_truth_seeker": "Ezagutu egia guztiak.",
-  "achievementDescription_wombo_combo_bottoms_up": "Ezagutu edateko esaldi guztiak.",
   "achievementDescription_wombo_combo_champion": "Amaitu Wombo Combo joko bat.",
   "achievementDescription_wombo_combo_geek": "Ezagutu geek galdera guztiak.",
-  "achievementDescription_wombo_combo_rulebook": "Ezagutu arau guztiak.",
   "achievementEasterEgg": "Ezkutatutako Pazko arrautza",
   "achievementsCount": "{completed} edo {total} desblokeatua",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Talde Erronkako Txapelduna",
   "achievementTitle_terrible_decisions_expert": "Erabaki ikaragarriak aditua",
   "achievementTitle_truth_seeker": "Egia ala erronka: egiaren bilatzailea",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: topa!",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Txapelduna",
   "achievementTitle_wombo_combo_geek": "Wombo Combo zale amorratua",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Arau-liburua",
   "add": "Gehitu",
   "addNamesHint": "Gehitu izenak",
   "addNamesUnlockModes": "Gehitu jokalariak modu, erronka eta galdera gehiago desblokeatzeko",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Talde urdina",
-  "boardModeNormal": "Arrunta",
-  "boardModeWithAlcohol": "Alkoholarekin",
   "bugReportAdditionalInfoHint": "Zer gertatu da? Zer espero zenuen gertatzea?",
   "bugReportAdditionalInfoLabel": "Informazio gehigarria",
   "bugReportCategoryFunctionality": "Funtzionalitatea",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Araua",
   "changesSavedAutomatically": "Aldaketak automatikoki gordetzen dira",
-  "cheers": "Topa 🍻",
   "choose": "Aukeratu:",
   "christmasGoodTeam": "Haur zintzoak",
   "christmasNaughtyTeam": "Haur bihurriak",
-  "communistRoundContent": "TXANDA KOMUNISTA ☭: jokalari batek edan behar badu, denek edaten dute",
-  "communistRoundTitle": "TXANDA KOMUNISTA!",
   "congratulations": "Zorionak!",
   "continueButton": "Jarraitu",
   "currentPlayers": "Uneko jokalariak ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Baztertutakoak",
   "drawCard": "Atera karta",
-  "drinkActionTitle": "Edatera!",
-  "drinkForEachMissing": "Edan falta zaizun bakoitzeko",
-  "drinkingRules": "Edateko arauak",
-  "drinksHidalgos": "{count, plural, =1{EDAN EDALONTZI 1} other{EDAN {count} EDALONTZI}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{EDAN TRAGO 1} other{EDAN {count} TRAGO}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Edan!",
   "duplicateName": "Izen hori dagoeneko badago",
   "empty": "Hutsik",
   "enterName": "Idatzi izen bat, mesedez",
-  "everyoneDrinks": "Denek edaten dute!",
-  "everyoneFinishesDrink": "Denek bukatzen dute edaria!",
   "everyoneWins": "Denek irabazten dute!",
   "firstPlayer": "Lehen jokalaria",
   "fortuneWheel": "Zoriaren Gurpila",
-  "frikiQuestionPenalty": "Erantzunik bururatzen ez zaionak edo erantzun bat errepikatzen duenak bere edaria amaitu behar du.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Errorea: taula ez dago konfiguratuta",
   "gameDrinkRoulette": "Erruleta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Egia ala erronka",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Nik inoiz ez",
-  "hidalgoCount": "{count, plural, =1{edalontzi 1} other{{count} edalontzi}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Ireki aplikazioa behin widgeta aktibatzeko",
   "horseRaceProgressA11y": "{suit}: {position}. etapa, guztira {total}",
   "impostorTextAllImpostorsFound": "Inposatzaile guztiak aurkitu ziren!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Botoen emaitzak",
   "impostorTextVotingTie": "Berdinketa: inor ez da kanporatzen.",
   "lastPlayer": "Azken jokalaria",
-  "losingTeamDrinks": "Talde galtzaileak edaten du",
   "managePlayers": "Kudeatu jokalariak",
   "managePlayersButton": "Kudeatu jokalariak",
   "manageTeam": "Taldea kudeatu",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Denek erantzuten dute; gutxiengoak edaten du",
   "preferenceTitle": "Zer nahiago duzu?",
   "previous": "Aurrekoa",
   "privacyOptionsTooltip": "Pribatutasun aukerak",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. dozena",
   "rouletteThirdDozen": "3. dozena",
   "secondsRemaining": "segundo falta dira",
-  "selectedPlayerDrinks": "Hautatutako jokalariak edaten du",
-  "sipCount": "{count, plural, =1{trago 1} other{{count} trago}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Saltatu tenporizadorea",
   "spinRoulette": "Biratu erruleta",
   "startRace": "Hasi lasterketa",
@@ -458,7 +406,6 @@
   "tapToSkip": "Ukitu saltatzeko",
   "teams": "Taldeak",
   "thanksForPlaying": "Eskerrik asko Wombo Combo-ra jokatzeagatik!",
-  "thoseWhoDidDrink": "Egin DUTENEK edaten dute! 🍻",
   "timeUp": "Denbora amaitu da!",
   "truthTitle": "Egia",
   "truthUpper": "EGIA",
@@ -583,22 +530,6 @@
   "wait": "Itxaron...",
   "webLoadGamesFailed": "Ezin izan dira jokoak kargatu. Egiaztatu zure konexioa.",
   "whatDoYouPreferUpper": "ZER NAHIAGO DUZU?",
-  "winsHidalgosToDistribute": "{count, plural, =1{EDALONTZI 1 IRABAZTEN DU BANATZEKO} other{{count} EDALONTZI IRABAZTEN DITU BANATZEKO}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{TRAGO 1 IRABAZTEN DU BANATZEKO} other{{count} TRAGO IRABAZTEN DITU BANATZEKO}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "NIK INOIZ EZ",
   "rewardShop_reorderPlayers": "Ordena aldatu",
   "rewardShop_statistics": "Jokoaren estatistikak",

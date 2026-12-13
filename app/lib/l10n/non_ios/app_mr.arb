@@ -1,0 +1,72 @@
+{
+  "@@locale": "mr",
+  "achievementDescription_wombo_combo_bottoms_up": "पिण्याचे प्रत्येक प्रॉम्प्ट शोधा.",
+  "achievementDescription_wombo_combo_rulebook": "प्रत्येक नियम शोधा.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: तळाशी वर",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo नियम पुस्तिका",
+  "boardModeNormal": "सामान्य",
+  "boardModeWithAlcohol": "मद्याबरोबर",
+  "cellRuleTitle": "नियम",
+  "cheers": "चिअर्स 🍻",
+  "communistRoundContent": "कम्युनिस्ट फेरी ☭: एका खेळाडूला प्यावे लागले तर सर्वजण पितात",
+  "communistRoundTitle": "कम्युनिस्ट फेरी!",
+  "drinkActionTitle": "पूर्ण प्या!",
+  "drinkForEachMissing": "प्रत्येक चुकलेल्या गोष्टीसाठी प्या",
+  "drinkingRules": "मद्यपानाचे नियम",
+  "drinksHidalgos": "{count, plural, =1{1 ग्लास प्या} other{{count} ग्लास प्या}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 घोट प्या} other{{count} घोट प्या}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "प्या!",
+  "everyoneDrinks": "सर्वजण प्या!",
+  "everyoneFinishesDrink": "सर्वजण आपले पेय संपवतात!",
+  "frikiQuestionPenalty": "जो नवं सांगू शकणार नाही किंवा रिपीट करेल, त्याने आपला ग्लास संपवायचा",
+  "hidalgoCount": "{count, plural, =1{1 ग्लास} other{{count} ग्लास}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "हरलेला संघ पितो",
+  "preferenceExplanation": "सर्वजण उत्तर देतात; अल्पसंख्याक पितात",
+  "selectedPlayerDrinks": "निवडलेला खेळाडू पितो",
+  "sipCount": "{count, plural, =1{1 घोट} other{{count} घोट}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ज्यांनी हे केले आहे किंवा ज्यांच्याबाबतीत हे झाले आहे त्यांनी प्यावे! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{वाटण्यासाठी 1 ग्लास जिंका} other{वाटण्यासाठी {count} ग्लास जिंका}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{वाटण्यासाठी 1 घोट जिंका} other{वाटण्यासाठी {count} घोट जिंका}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

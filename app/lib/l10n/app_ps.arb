@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "د هر ټیم ننګونه ومومئ.",
   "achievementDescription_terrible_decisions_expert": "هره ناوړه پریکړه کشف کړئ.",
   "achievementDescription_truth_seeker": "هر حقیقت کشف کړئ.",
-  "achievementDescription_wombo_combo_bottoms_up": "د څښاک هر وړاندیز ومومئ.",
   "achievementDescription_wombo_combo_champion": "د Wombo Combo لوبه پای ته ورسوي.",
   "achievementDescription_wombo_combo_geek": "هره ګیک پوښتنه ومومئ.",
-  "achievementDescription_wombo_combo_rulebook": "هر قاعده کشف کړئ.",
   "achievementEasterEgg": "پټه د ایسټر هګۍ",
   "achievementsCount": "د {total} څخه {completed} خلاص شوی",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "د ټیم چیلنج اتل",
   "achievementTitle_terrible_decisions_expert": "د سختو پریکړو ماهر",
   "achievementTitle_truth_seeker": "حقیقت یا زړورتیا: د حقیقت غوښتونکي",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ښکته پورته",
   "achievementTitle_wombo_combo_champion": "Wombo Combo اتل",
   "achievementTitle_wombo_combo_geek": "د وومبو کومبو ماهر",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo مقرره کتاب",
   "add": "اضافه کړه",
   "addNamesHint": "نومونه اضافه کړه",
   "addNamesUnlockModes": "د نورو لوبې حالتونو، ننګونو او پوښتنو خلاصولو لپاره لوبغاړي اضافه کړه",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "آبي ډله",
-  "boardModeNormal": "عادي",
-  "boardModeWithAlcohol": "له الکولو سره",
   "bugReportAdditionalInfoHint": "څه وشول؟ تاسو څه تمه لرله چې وشي؟",
   "bugReportAdditionalInfoLabel": "اضافي معلومات",
   "bugReportCategoryFunctionality": "فعالیت",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "قاعده",
   "changesSavedAutomatically": "بدلونونه په اوتومات ډول خوندي کېږي",
-  "cheers": "ستاسې په روغتیا 🍻",
   "choose": "غوره کړه:",
   "christmasGoodTeam": "ښه ماشومان",
   "christmasNaughtyTeam": "شوخ ماشومان",
-  "communistRoundContent": "کمونیستي پړاو ☭: که یو لوبغاړی باید وڅښي، ټول څښي",
-  "communistRoundTitle": "کمونیستي پړاو!",
   "congratulations": "مبارک!",
   "continueButton": "دوام",
   "currentPlayers": "اوسني لوبغاړي ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "غورځول شوي کارتونه",
   "drawCard": "کارت واخله",
-  "drinkActionTitle": "پورته یې کړه!",
-  "drinkForEachMissing": "د هر پاتې شوي لپاره وڅښه",
-  "drinkingRules": "د شرابو څښلو اصول",
-  "drinksHidalgos": "{count, plural, =1{۱ ګیلاس وڅښه} other{{count} ګیلاسونه وڅښه}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{۱ غوړپ وڅښه} other{{count} غوړپونه وڅښه}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "وڅښه!",
   "duplicateName": "دا نوم لا دمخه شته",
   "empty": "تش",
   "enterName": "مهرباني وکړه یو نوم ولیکه",
-  "everyoneDrinks": "ټول څښي!",
-  "everyoneFinishesDrink": "ټول خپل څښاک ختموي!",
   "everyoneWins": "ټول ګټي!",
   "firstPlayer": "لومړی لوبغاړی",
   "fortuneWheel": "د بخت څرخ",
-  "frikiQuestionPenalty": "څوک چې ونه پوهېږي یا تکرار وکړي، خپل ګیلاس دې خلاص کړي",
   "game321Drink": "۳، ۲، ۱...!",
   "gameBoardNotConfigured": "تېروتنه: بورډ نه دی ترتیب شوی",
   "gameDrinkRoulette": "رولیټ",
@@ -250,14 +217,6 @@
   "gameTruthDare": "رښتیا که جرئت",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "ما هېڅکله...",
-  "hidalgoCount": "{count, plural, =1{۱ ګیلاس} other{{count} ګیلاسونه}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "د ویجټ د فعالولو لپاره اپ یو ځل پرانیزه",
   "horseRaceProgressA11y": "{suit}: له {total} څخه {position} پړاو",
   "impostorTextAllImpostorsFound": "ټول جعلکاران وموندل شول!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "د رای ورکولو پایلې",
   "impostorTextVotingTie": "ټای: هیڅوک له منځه نه ځي.",
   "lastPlayer": "وروستی لوبغاړی",
-  "losingTeamDrinks": "بایلونکې لوبډله څښي",
   "managePlayers": "لوبغاړي اداره کړه",
   "managePlayersButton": "لوبغاړي اداره کړه",
   "manageTeam": "ډله اداره کړئ",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "ټول ځواب ورکوي، لږکي څښي",
   "preferenceTitle": "کوم یو غوره کوې؟",
   "previous": "مخکینی",
   "privacyOptionsTooltip": "د محرمیت اختیارونه",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "دوهمه درجن",
   "rouletteThirdDozen": "درېیمه درجن",
   "secondsRemaining": "ثانیې پاتې",
-  "selectedPlayerDrinks": "ټاکل شوی لوبغاړی څښي",
-  "sipCount": "{count, plural, =1{۱ غوړپ} other{{count} غوړپونه}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ټایمر پرېږده",
   "spinRoulette": "رولیټ وڅرخوه",
   "startRace": "ځغلونه پیل کړه",
@@ -458,7 +406,6 @@
   "tapToSkip": "د پرېښودو لپاره ټک ووهه",
   "teams": "ډلې",
   "thanksForPlaying": "د Wombo Combo د لوبولو مننه!",
-  "thoseWhoDidDrink": "چا چې دا کار کړی وي یا ورسره دا کار شوی وي، هغوی دې وڅښي! 🍻",
   "timeUp": "وخت ختم شو!",
   "truthTitle": "رښتیا",
   "truthUpper": "رښتیا",
@@ -583,22 +530,6 @@
   "wait": "صبر وکړه...",
   "webLoadGamesFailed": "لوبې نشي پورته کولی. خپل پیوستون چیک کړئ.",
   "whatDoYouPreferUpper": "کوم یو غوره کوې؟",
-  "winsHidalgosToDistribute": "{count, plural, =1{د ورکولو لپاره ۱ ګیلاس ګټي} other{د ورکولو لپاره {count} ګیلاسونه ګټي}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{د ورکولو لپاره ۱ غوړپ ګټي} other{د ورکولو لپاره {count} غوړپونه ګټي}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ما هېڅکله...",
   "rewardShop_reorderPlayers": "د لوبغاړو ترتیب بدل کړئ",
   "rewardShop_statistics": "د لوبې شمېرې",

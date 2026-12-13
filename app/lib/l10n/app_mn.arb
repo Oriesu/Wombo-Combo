@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Багийн сорилт бүрийг олж мэдээрэй.",
   "achievementDescription_terrible_decisions_expert": "Аймшигтай шийдвэр бүрийг олж мэд.",
   "achievementDescription_truth_seeker": "Бүх үнэнийг олж мэд.",
-  "achievementDescription_wombo_combo_bottoms_up": "Архи уух бүх цагийг олж мэдээрэй.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo тоглоомыг дуусга.",
   "achievementDescription_wombo_combo_geek": "Геекийн асуулт бүрийг олж мэдээрэй.",
-  "achievementDescription_wombo_combo_rulebook": "Дүрэм бүрийг олж мэд.",
   "achievementEasterEgg": "Нуугдсан баярын өндөг",
   "achievementsCount": "{total}-ын {completed} түгжээгүй",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Багийн сорилтын аварга",
   "achievementTitle_terrible_decisions_expert": "Аймшигтай шийдвэрийн мэргэжилтэн",
   "achievementTitle_truth_seeker": "Үнэн эсвэл зориг: Үнэнийг эрэлхийлэгч",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Доод дээшээ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Аварга",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Геек",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Дүрмийн дэвтэр",
   "add": "Нэмэх",
   "addNamesHint": "Нэр нэмэх",
   "addNamesUnlockModes": "Илүү олон горим, сорилт, асуултыг нээхийн тулд тоглогчид нэм",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Цэнхэр баг",
-  "boardModeNormal": "Энгийн",
-  "boardModeWithAlcohol": "Согтууруулах ундаатай",
   "bugReportAdditionalInfoHint": "Юу болсон бэ? Та юу болно гэж хүлээж байсан бэ?",
   "bugReportAdditionalInfoLabel": "Нэмэлт мэдээлэл",
   "bugReportCategoryFunctionality": "Ажиллагаа",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Дүрэм",
   "changesSavedAutomatically": "Өөрчлөлт автоматаар хадгалагдана",
-  "cheers": "Тулгая 🍻",
   "choose": "Сонго:",
   "christmasGoodTeam": "Сайн хүүхдүүд",
   "christmasNaughtyTeam": "Дэггүй хүүхдүүд",
-  "communistRoundContent": "КОММУНИСТ ҮЕ ☭: нэг тоглогч уух ёстой бол бүгд ууна",
-  "communistRoundTitle": "КОММУНИСТ ҮЕ!",
   "congratulations": "Баяр хүргэе!",
   "continueButton": "Үргэлжлүүлэх",
   "currentPlayers": "Одоогийн тоглогчид ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Хаясан хөзөр",
   "drawCard": "Хөзөр татах",
-  "drinkActionTitle": "Ууж дуусга!",
-  "drinkForEachMissing": "Хэлж чадаагүй зүйл бүрийн төлөө уу",
-  "drinkingRules": "Архи уух дүрэм",
-  "drinksHidalgos": "{count, plural, =1{1 ХУНДАГА УУ} other{{count} ХУНДАГА УУ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 БАЛГА УУ} other{{count} БАЛГА УУ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Уу!",
   "duplicateName": "Энэ нэр аль хэдийн байна",
   "empty": "Хоосон",
   "enterName": "Нэр оруулна уу",
-  "everyoneDrinks": "Бүгд ууна!",
-  "everyoneFinishesDrink": "Бүгд ундаагаа дуустал ууна!",
   "everyoneWins": "Бүгд хожно!",
   "firstPlayer": "Эхний тоглогч",
   "fortuneWheel": "Азын хүрд",
-  "frikiQuestionPenalty": "Мэдэхгүй эсвэл давтсан хүн ундаагаа дуусгана",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Алдаа: Самбарыг тохируулаагүй байна",
   "gameDrinkRoulette": "Рулет",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Үнэн үү, зориг уу",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Би хэзээ ч...",
-  "hidalgoCount": "{count, plural, =1{1 хундага} other{{count} хундага}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Виджетийг идэвхжүүлэхийн тулд аппыг нэг удаа нээ",
   "horseRaceProgressA11y": "{suit}: {total} үеийн {position}-р үе",
   "impostorTextAllImpostorsFound": "Бүх луйварчид олдлоо!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Санал хураалтын дүн",
   "impostorTextVotingTie": "Зангиа: хэн ч хасагдаагүй.",
   "lastPlayer": "Сүүлийн тоглогч",
-  "losingTeamDrinks": "Хожигдсон баг ууна",
   "managePlayers": "Тоглогчдыг удирдах",
   "managePlayersButton": "Тоглогчдыг удирдах",
   "manageTeam": "Баг удирдах",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Бүгд хариулна, цөөнх нь ууна",
   "preferenceTitle": "Алийг нь сонгох вэ?",
   "previous": "Өмнөх",
   "privacyOptionsTooltip": "Нууцлалын сонголтууд",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-р арван хоёр",
   "rouletteThirdDozen": "3-р арван хоёр",
   "secondsRemaining": "секунд үлдлээ",
-  "selectedPlayerDrinks": "Сонгогдсон тоглогч ууна",
-  "sipCount": "{count, plural, =1{1 балга} other{{count} балга}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Цаг алгасах",
   "spinRoulette": "Рулет эргүүлэх",
   "startRace": "Уралдаан эхлүүлэх",
@@ -458,7 +406,6 @@
   "tapToSkip": "Алгасахын тулд товш",
   "teams": "Багууд",
   "thanksForPlaying": "Wombo Combo тоглосонд баярлалаа!",
-  "thoseWhoDidDrink": "Үүнийг хийсэн эсвэл өөрт нь ийм зүйл тохиолдсон хүмүүс ууна! 🍻",
   "timeUp": "Цаг дууслаа!",
   "truthTitle": "Үнэн",
   "truthUpper": "ҮНЭН",
@@ -583,22 +530,6 @@
   "wait": "Хүлээгээрэй...",
   "webLoadGamesFailed": "Тоглоомыг ачаалж чадсангүй. Холболтоо шалгана уу.",
   "whatDoYouPreferUpper": "АЛИЙГ НЬ СОНГОХ ВЭ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ТАРААХ 1 ХУНДАГА ХОЖЛОО} other{ТАРААХ {count} ХУНДАГА ХОЖЛОО}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ТАРААХ 1 БАЛГА ХОЖЛОО} other{ТАРААХ {count} БАЛГА ХОЖЛОО}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "БИ ХЭЗЭЭ Ч...",
   "rewardShop_reorderPlayers": "Тоглогчдын дарааллыг өөрчлөх",
   "rewardShop_statistics": "Тоглоомын статистик",

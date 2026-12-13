@@ -1,0 +1,72 @@
+{
+  "@@locale": "ne",
+  "achievementDescription_wombo_combo_bottoms_up": "प्रत्येक पेय प्रम्प्ट पत्ता लगाउनुहोस्।",
+  "achievementDescription_wombo_combo_rulebook": "प्रत्येक नियम पत्ता लगाउनुहोस्।",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: बटम्स माथि",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo नियम पुस्तिका",
+  "boardModeNormal": "सामान्य",
+  "boardModeWithAlcohol": "मदिरासहित",
+  "cellRuleTitle": "नियम",
+  "cheers": "चियर्स 🍻",
+  "communistRoundContent": "कम्युनिस्ट राउन्ड ☭: एक खेलाडीले पिउनुपरे सबैले पिउँछन्",
+  "communistRoundTitle": "कम्युनिस्ट राउन्ड!",
+  "drinkActionTitle": "पिउ!",
+  "drinkForEachMissing": "छुटेको प्रत्येक कुराका लागि पिउ",
+  "drinkingRules": "मदिरा पिउने नियमहरू",
+  "drinksHidalgos": "{count, plural, =1{१ गिलास पिउ} other{{count} गिलास पिउ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{१ घुट्को पिउ} other{{count} घुट्को पिउ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "पिउ!",
+  "everyoneDrinks": "सबैले पिउँछन्!",
+  "everyoneFinishesDrink": "सबैले आफ्नो पेय सकाउँछन्!",
+  "frikiQuestionPenalty": "केही भन्न नसके वा दोहोर्‍याए आफ्नो गिलास सकाऊ",
+  "hidalgoCount": "{count, plural, =1{१ गिलास} other{{count} गिलास}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "हार्ने टोलीले पिउँछ",
+  "preferenceExplanation": "सबैले जवाफ दिन्छन्, अल्पमतले पिउँछ",
+  "selectedPlayerDrinks": "छानिएको खेलाडीले पिउँछ",
+  "sipCount": "{count, plural, =1{१ घुट्को} other{{count} घुट्को}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "जसले यो गरेका छन् वा जसमाथि यो गरिएको छ, उनीहरूले पिउनुपर्छ! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{बाँड्न १ गिलास जित्यौ} other{बाँड्न {count} गिलास जित्यौ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{बाँड्न १ घुट्को जित्यौ} other{बाँड्न {count} घुट्को जित्यौ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

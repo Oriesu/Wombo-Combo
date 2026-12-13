@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Faigh amach gach dúshlán foirne.",
   "achievementDescription_terrible_decisions_expert": "Faigh amach gach cinneadh uafásach.",
   "achievementDescription_truth_seeker": "Faigh amach gach fhírinne.",
-  "achievementDescription_wombo_combo_bottoms_up": "Faigh amach gach leid óil.",
   "achievementDescription_wombo_combo_champion": "Críochnaigh cluiche Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Faigh amach gach ceist geek.",
-  "achievementDescription_wombo_combo_rulebook": "Faigh amach gach riail.",
   "achievementEasterEgg": "Ubh Chásca i bhfolach",
   "achievementsCount": "{completed} de {total} díghlasáilte",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Curadh Dúshlán Foirne",
   "achievementTitle_terrible_decisions_expert": "Saineolaí Cinntí Uafásach",
   "achievementTitle_truth_seeker": "Fírinne nó Dare: Iarrthóir na Fírinne",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bunús Aníos",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Seaimpín",
   "achievementTitle_wombo_combo_geek": "Saineolaí Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Leabhar Rialacha",
   "add": "Cuir leis",
   "addNamesHint": "Cuir ainmneacha leis",
   "addNamesUnlockModes": "Cuir imreoirí leis chun níos mó módanna, dúshlán agus ceisteanna a dhíghlasáil",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Foireann ghorm",
-  "boardModeNormal": "Gnáth",
-  "boardModeWithAlcohol": "Le halcól",
   "bugReportAdditionalInfoHint": "Cad a tharla? Cad a raibh tú ag súil a tharlódh?",
   "bugReportAdditionalInfoLabel": "Eolas breise",
   "bugReportCategoryFunctionality": "Feidhmiúlacht",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Riail",
   "changesSavedAutomatically": "Sábháiltear athruithe go huathoibríoch",
-  "cheers": "Sláinte 🍻",
   "choose": "Roghnaigh:",
   "christmasGoodTeam": "Páistí maithe",
   "christmasNaughtyTeam": "Páistí dána",
-  "communistRoundContent": "BABHTA CUMANNACH ☭: má bhíonn ar imreoir amháin ól, ólann gach duine",
-  "communistRoundTitle": "BABHTA CUMANNACH!",
   "congratulations": "Comhghairdeas!",
   "continueButton": "Lean ar aghaidh",
   "currentPlayers": "Imreoirí reatha ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Cártaí caite",
   "drawCard": "Tarraing cárta",
-  "drinkActionTitle": "Ól suas!",
-  "drinkForEachMissing": "Ól do gach ceann a chailleann tú",
-  "drinkingRules": "Rialacha óil",
-  "drinksHidalgos": "{count, plural, =1{ÓL 1 GHLOINE} other{ÓL {count} GLOINE}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{ÓL 1 BHOLGAM} other{ÓL {count} BOLGAM}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Ól!",
   "duplicateName": "Tá an t-ainm seo ann cheana",
   "empty": "Folamh",
   "enterName": "Cuir ainm isteach, le do thoil",
-  "everyoneDrinks": "Ólann gach duine!",
-  "everyoneFinishesDrink": "Críochnaíonn gach duine a ndeoch!",
   "everyoneWins": "Bíonn an bua ag gach duine!",
   "firstPlayer": "An chéad imreoir",
   "fortuneWheel": "Roth Fortune",
-  "frikiQuestionPenalty": "An té nach féidir leis freagra a thabhairt nó a dhéanann freagra a athrá, ólann sé a dheoch go deireadh.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Earráid: Níl an bord cumraithe",
   "gameDrinkRoulette": "Rúléad",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Fírinne nó dúshlán",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ní dhearna mé riamh...",
-  "hidalgoCount": "{count, plural, =1{1 ghloine} other{{count} gloine}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Oscail an aip uair amháin chun an ghiuirléid a ghníomhachtú",
   "horseRaceProgressA11y": "{suit}: céim {position} as {total}",
   "impostorTextAllImpostorsFound": "Fuarthas gach impostors!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Torthaí vótála",
   "impostorTextVotingTie": "Ceangail: níl aon duine a dhíchur.",
   "lastPlayer": "An t-imreoir deireanach",
-  "losingTeamDrinks": "Ólann an fhoireann a chailleann",
   "managePlayers": "Bainistigh imreoirí",
   "managePlayersButton": "Bainistigh imreoirí",
   "manageTeam": "Bainistigh foireann",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Freagraíonn gach duine; ólann an mionlach",
   "preferenceTitle": "Cé acu ab fhearr leat?",
   "previous": "Roimhe seo",
   "privacyOptionsTooltip": "Roghanna príobháideachais",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2ú dosaen",
   "rouletteThirdDozen": "3ú dosaen",
   "secondsRemaining": "soicind fágtha",
-  "selectedPlayerDrinks": "Ólann an t-imreoir roghnaithe",
-  "sipCount": "{count, plural, =1{1 bholgam} other{{count} bolgam}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Scipeáil an t-amadóir",
   "spinRoulette": "Cas an rúléad",
   "startRace": "Tosaigh an rás",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tapáil chun scipeáil",
   "teams": "Foirne",
   "thanksForPlaying": "Go raibh maith agat as Wombo Combo a imirt!",
-  "thoseWhoDidDrink": "Ólann na daoine a RINNE é! 🍻",
   "timeUp": "Tá an t-am istigh!",
   "truthTitle": "Fírinne",
   "truthUpper": "FÍRINNE",
@@ -583,22 +530,6 @@
   "wait": "Fan...",
   "webLoadGamesFailed": "Níorbh fhéidir cluichí a lódáil. Seiceáil do cheangal.",
   "whatDoYouPreferUpper": "CÉ ACU AB FHEARR LEAT?",
-  "winsHidalgosToDistribute": "{count, plural, =1{BUAIGH 1 GHLOINE LE TABHAIRT AMACH} other{BUAIGH {count} GLOINE LE TABHAIRT AMACH}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{BUAIGH 1 BHOLGAM LE TABHAIRT AMACH} other{BUAIGH {count} BOLGAM LE TABHAIRT AMACH}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "NÍ DHEARNA MÉ RIAMH...",
   "rewardShop_reorderPlayers": "Athraigh ord na n-imreoirí",
   "rewardShop_statistics": "Staitisticí an chluiche",

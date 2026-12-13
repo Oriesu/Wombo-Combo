@@ -1,0 +1,72 @@
+{
+  "@@locale": "hu",
+  "achievementDescription_wombo_combo_bottoms_up": "Fedezzen fel minden ivásra vonatkozó javaslatot.",
+  "achievementDescription_wombo_combo_rulebook": "Fedezzen fel minden szabályt.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Alulról felfelé",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Szabálykönyv",
+  "boardModeNormal": "Normál",
+  "boardModeWithAlcohol": "Alkohollal",
+  "cellRuleTitle": "Szabály",
+  "cheers": "Egészségedre 🍻",
+  "communistRoundContent": "KOMMUNISTA KÖR ☭, ha egy játékosnak innia kell, mindenki iszik",
+  "communistRoundTitle": "KOMMUNISTA KÖR!",
+  "drinkActionTitle": "Ivás!",
+  "drinkForEachMissing": "Igyál minden kimaradt válaszért",
+  "drinkingRules": "Ivási szabályok",
+  "drinksHidalgos": "{count, plural, =1{1 POHARAT ISZIK} other{{count} POHARAT ISZIK}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 KORTYOT ISZIK} other{{count} KORTYOT ISZIK}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ital!",
+  "everyoneDrinks": "Mindenki iszik!",
+  "everyoneFinishesDrink": "Mindenki kiissza az italát!",
+  "frikiQuestionPenalty": "Aki nem tud újat vagy ismétel, kiissza az italát",
+  "hidalgoCount": "{count, plural, =1{1 pohár} other{{count} pohár}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "A vesztes csapat iszik",
+  "preferenceExplanation": "Mindenki válaszol, a kisebbség iszik",
+  "selectedPlayerDrinks": "A kiválasztott játékos iszik",
+  "sipCount": "{count, plural, =1{1 korty} other{{count} korty}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Aki megtette, vagy akivel megtették, iszik! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{1 POHARAT NYER KIOSZTÁSRA} other{{count} POHARAT NYER KIOSZTÁSRA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{1 KORTYOT NYER KIOSZTÁSRA} other{{count} KORTYOT NYER KIOSZTÁSRA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

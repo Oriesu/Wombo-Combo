@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "모든 팀 과제를 찾아보세요.",
   "achievementDescription_terrible_decisions_expert": "모든 끔찍한 결정을 발견하십시오.",
   "achievementDescription_truth_seeker": "모든 진실을 발견하세요.",
-  "achievementDescription_wombo_combo_bottoms_up": "모든 음주 관련 메시지를 알아보세요.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo 게임을 완료하세요.",
   "achievementDescription_wombo_combo_geek": "모든 괴짜 질문을 찾아보세요.",
-  "achievementDescription_wombo_combo_rulebook": "모든 규칙을 찾아보세요.",
   "achievementEasterEgg": "숨겨진 부활절 달걀",
   "achievementsCount": "{total}개 중 {completed}개 업적 잠금 해제",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "팀 챌린지 챔피언",
   "achievementTitle_terrible_decisions_expert": "끔찍한 결정 전문가",
   "achievementTitle_truth_seeker": "진실 혹은 도전: 진실 추구자",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: 상향식",
   "achievementTitle_wombo_combo_champion": "Wombo Combo 챔피언",
   "achievementTitle_wombo_combo_geek": "Wombo Combo 괴짜",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo 룰북",
   "add": "추가",
   "addNamesHint": "이름 추가",
   "addNamesUnlockModes": "플레이어를 추가하여 더 많은 모드, 도전 과제 및 질문을 잠금 해제하세요",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "파란 팀",
-  "boardModeNormal": "일반",
-  "boardModeWithAlcohol": "음주 모드",
   "bugReportAdditionalInfoHint": "무슨 일이 있었나요? 어떻게 되기를 기대했나요?",
   "bugReportAdditionalInfoLabel": "추가 정보",
   "bugReportCategoryFunctionality": "기능",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "규칙",
   "changesSavedAutomatically": "변경 사항은 자동 저장됩니다",
-  "cheers": "건배 🍻",
   "choose": "골라:",
   "christmasGoodTeam": "착한 아이들",
   "christmasNaughtyTeam": "말썽꾸러기 아이들",
-  "communistRoundContent": "공산주의 라운드 ☭, 한 명이 마셔야 하면 모두가 마신다",
-  "communistRoundTitle": "공산주의 라운드!",
   "congratulations": "축하해!",
   "continueButton": "계속",
   "currentPlayers": "현재 플레이어 ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "버린 카드",
   "drawCard": "카드 뽑기",
-  "drinkActionTitle": "마셔!",
-  "drinkForEachMissing": "못 말한 것마다 한 모금",
-  "drinkingRules": "음주 규칙",
-  "drinksHidalgos": "{count, plural, =1{1잔 마셔} other{{count}잔 마셔}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1모금 마셔} other{{count}모금 마셔}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "술!",
   "duplicateName": "이미 존재하는 이름입니다",
   "empty": "비어 있음",
   "enterName": "이름을 입력하세요",
-  "everyoneDrinks": "모두 마셔!",
-  "everyoneFinishesDrink": "모두 잔을 비워!",
   "everyoneWins": "모두 승리!",
   "firstPlayer": "첫 번째 플레이어",
   "fortuneWheel": "행운의 룰렛",
-  "frikiQuestionPenalty": "생각이 안 나거나 이미 나온 걸 말하면 자기 잔을 비워",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "오류: 보드가 구성되지 않았습니다.",
   "gameDrinkRoulette": "룰렛",
@@ -250,14 +217,6 @@
   "gameTruthDare": "진실 혹은 도전",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "나는 한 번도",
-  "hidalgoCount": "{count, plural, =1{1잔} other{{count}잔}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "위젯을 활성화하려면 앱을 한 번 열어 주세요",
   "horseRaceProgressA11y": "{suit}: 전체 {total}단계 중 {position}단계",
   "impostorTextAllImpostorsFound": "모든 임포스터를 찾았습니다!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "투표 결과",
   "impostorTextVotingTie": "동점: 아무도 탈락하지 않습니다.",
   "lastPlayer": "마지막 플레이어",
-  "losingTeamDrinks": "진 팀이 마셔요",
   "managePlayers": "플레이어 관리",
   "managePlayersButton": "플레이어 관리",
   "manageTeam": "팀 관리",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "모두 답하고, 소수 쪽이 마셔",
   "preferenceTitle": "차라리 뭘 할래?",
   "previous": "이전",
   "privacyOptionsTooltip": "개인정보 보호 옵션",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2번 더즌",
   "rouletteThirdDozen": "3번 더즌",
   "secondsRemaining": "초 남음",
-  "selectedPlayerDrinks": "선택된 플레이어가 마셔",
-  "sipCount": "{count, plural, =1{1모금} other{{count}모금}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "타이머 건너뛰기",
   "spinRoulette": "룰렛 돌리기",
   "startRace": "경주 시작",
@@ -458,7 +406,6 @@
   "tapToSkip": "탭해서 건너뛰기",
   "teams": "팀",
   "thanksForPlaying": "Wombo Combo를 플레이해 주셔서 감사합니다!",
-  "thoseWhoDidDrink": "해봤거나 당해본 사람은 마셔! 🍻",
   "timeUp": "시간 종료!",
   "truthTitle": "진실",
   "truthUpper": "진실",
@@ -583,22 +530,6 @@
   "wait": "잠시만요...",
   "webLoadGamesFailed": "게임을 로드할 수 없습니다. 연결을 확인하세요.",
   "whatDoYouPreferUpper": "차라리 뭘 할래?",
-  "winsHidalgosToDistribute": "{count, plural, =1{나눠줄 1잔 획득} other{나눠줄 {count}잔 획득}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{나눠줄 1모금 획득} other{나눠줄 {count}모금 획득}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "나는 한 번도",
   "rewardShop_reorderPlayers": "플레이어 순서 변경",
   "rewardShop_statistics": "게임 통계",

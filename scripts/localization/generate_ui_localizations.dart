@@ -30,30 +30,49 @@ bool sameValue(Object? a, Object? b) {
   return a == b;
 }
 
-Arbs loadArbs(Directory root, String project) {
-  final folder = Directory.fromUri(root.uri.resolve('$project/lib/l10n/'));
-  final entries = folder.listSync();
-  for (final directory in entries.whereType<Directory>()) {
-    if (directory.listSync(recursive: true, followLinks: false).whereType<File>().any((file) => file.path.endsWith('.arb'))) {
-      throw StateError('Noncanonical nested ARB directory: ${directory.path}');
-    }
-  }
-  final files = entries.whereType<File>().where((file) => file.path.endsWith('.arb')).toList()
+bool isDrinkingArbKey(String key) => drinkingLocalizationKeys.contains(key.startsWith('@') ? key.substring(1) : key);
+
+Arbs _loadArbDirectory(Directory folder, {required bool drinking}) {
+  final files = folder.listSync().whereType<File>().where((file) => file.path.endsWith('.arb')).toList()
       ..sort((a, b) => a.path.compareTo(b.path));
   final result = <String, Map<String, Object?>>{};
   for (final file in files) {
     final name = file.uri.pathSegments.last;
-    if (!RegExp(r'^app_.+\.arb$').hasMatch(name)) throw StateError('Noncanonical ARB: $project/$name');
+    if (!RegExp(r'^app_.+\.arb$').hasMatch(name)) throw StateError('Noncanonical ARB: ${file.path}');
     final locale = name.substring(4, name.length - 4);
     final row = (jsonDecode(file.readAsStringSync()) as Map).cast<String, Object?>();
     final declared = row['@@locale'];
-    if (declared is String && declared.replaceAll('-', '_') != locale) throw StateError('Locale mismatch: $project/$name');
+    if (declared is String && declared.replaceAll('-', '_') != locale) throw StateError('Locale mismatch: ${file.path}');
     if (row.keys.any((key) => key.startsWith('${frikiPenaltyKey}_') || key.startsWith('@${frikiPenaltyKey}_'))) {
-      throw StateError('Locale-suffixed Friki Questions key in $name');
+      throw StateError('Locale-suffixed Friki Questions key in ${file.path}');
+    }
+    for (final key in row.keys.where((key) => key != '@@locale')) {
+      if (isDrinkingArbKey(key) != drinking) throw StateError('Misplaced UI label $key in ${file.path}');
     }
     result[locale] = row;
   }
+  return result;
+}
+
+Arbs loadArbs(Directory root, String project) {
+  final folder = Directory.fromUri(root.uri.resolve('$project/lib/l10n/'));
+  final drinkingFolder = Directory.fromUri(folder.uri.resolve('non_ios/'));
+  final entries = folder.listSync();
+  for (final directory in entries.whereType<Directory>()) {
+    final nested = directory.listSync(recursive: true, followLinks: false).whereType<File>().where((file) => file.path.endsWith('.arb'));
+    if (nested.any((file) => file.parent.uri != drinkingFolder.uri || directory.uri != drinkingFolder.uri)) {
+      throw StateError('Noncanonical nested ARB directory: ${directory.path}');
+    }
+  }
+  final result = _loadArbDirectory(folder, drinking: false);
   if (!result.containsKey('en')) throw StateError('Missing English ARB: $project');
+  if (drinkingFolder.existsSync()) {
+    for (final supplement in _loadArbDirectory(drinkingFolder, drinking: true).entries) {
+      final common = result[supplement.key];
+      if (common == null) throw StateError('Drinking rules ARB has no shared locale: ${supplement.key}');
+      common.addEntries(supplement.value.entries.where((entry) => entry.key != '@@locale'));
+    }
+  }
   return result;
 }
 

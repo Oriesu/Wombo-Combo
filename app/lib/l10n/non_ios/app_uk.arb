@@ -1,0 +1,72 @@
+{
+  "@@locale": "uk",
+  "achievementDescription_wombo_combo_bottoms_up": "Відкрийте для себе кожну підказку щодо випивки.",
+  "achievementDescription_wombo_combo_rulebook": "Відкрийте кожне правило.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Знизу вгору",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Правила",
+  "boardModeNormal": "Звичайний",
+  "boardModeWithAlcohol": "З алкоголем",
+  "cellRuleTitle": "Правило",
+  "cheers": "Будьмо 🍻",
+  "communistRoundContent": "КОМУНІСТИЧНИЙ РАУНД ☭, якщо один гравець має випити, п'ють усі",
+  "communistRoundTitle": "КОМУНІСТИЧНИЙ РАУНД!",
+  "drinkActionTitle": "П'ємо!",
+  "drinkForEachMissing": "Пий за кожну пропущену відповідь",
+  "drinkingRules": "Правила вживання алкоголю",
+  "drinksHidalgos": "{count, plural, one{П'Є {count} КЕЛИХ} few{П'Є {count} КЕЛИХИ} many{П'Є {count} КЕЛИХІВ} other{П'Є {count} КЕЛИХА}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, one{П'Є {count} КОВТОК} few{П'Є {count} КОВТКИ} many{П'Є {count} КОВТКІВ} other{П'Є {count} КОВТКА}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Напій!",
+  "everyoneDrinks": "П'ють усі!",
+  "everyoneFinishesDrink": "Усі допивають свій напій!",
+  "frikiQuestionPenalty": "Хто не зможе відповісти або повториться, допиває до дна",
+  "hidalgoCount": "{count, plural, one{{count} келих} few{{count} келихи} many{{count} келихів} other{{count} келиха}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Команда, яка програла, п’є",
+  "preferenceExplanation": "Відповідають усі, меншість п'є",
+  "selectedPlayerDrinks": "Обраний гравець п'є",
+  "sipCount": "{count, plural, one{{count} ковток} few{{count} ковтки} many{{count} ковтків} other{{count} ковтка}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Хто це робив або кому це робили — п'є! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, one{ОТРИМУЄ {count} КЕЛИХ ДЛЯ РОЗПОДІЛУ} few{ОТРИМУЄ {count} КЕЛИХИ ДЛЯ РОЗПОДІЛУ} many{ОТРИМУЄ {count} КЕЛИХІВ ДЛЯ РОЗПОДІЛУ} other{ОТРИМУЄ {count} КЕЛИХА ДЛЯ РОЗПОДІЛУ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, one{ОТРИМУЄ {count} КОВТОК ДЛЯ РОЗПОДІЛУ} few{ОТРИМУЄ {count} КОВТКИ ДЛЯ РОЗПОДІЛУ} many{ОТРИМУЄ {count} КОВТКІВ ДЛЯ РОЗПОДІЛУ} other{ОТРИМУЄ {count} КОВТКА ДЛЯ РОЗПОДІЛУ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

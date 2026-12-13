@@ -1,0 +1,72 @@
+{
+  "@@locale": "zu",
+  "achievementDescription_wombo_combo_bottoms_up": "Zitholele zonke iziyalezo zokuphuza.",
+  "achievementDescription_wombo_combo_rulebook": "Zitholele yonke imithetho.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Qeda isiphuzo!",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Incwadi yomthetho",
+  "boardModeNormal": "Okuvamile",
+  "boardModeWithAlcohol": "Ngotshwala",
+  "cellRuleTitle": "Umthetho",
+  "cheers": "Impilo 🍻",
+  "communistRoundContent": "UMZUNGEZO WAMAKHOMUNISTI ☭: uma umdlali oyedwa kufanele aphuze, wonke umuntu uyaphuza",
+  "communistRoundTitle": "UMZUNGEZO WAMAKHOMUNISTI!",
+  "drinkActionTitle": "Phuza uqede!",
+  "drinkForEachMissing": "Phuza ngakunye ongakushongo",
+  "drinkingRules": "Imithetho yokuphuza utshwala",
+  "drinksHidalgos": "{count, plural, =1{PHUZA INGILAZI 1} other{PHUZA IZINGILAZI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{PHUZA OKUNCANE 1} other{PHUZA OKUNCANE {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Phuza!",
+  "everyoneDrinks": "Wonke umuntu uyaphuza!",
+  "everyoneFinishesDrink": "Wonke umuntu uqeda isiphuzo sakhe!",
+  "frikiQuestionPenalty": "Ongakwazi ukuphendula noma ophinda impendulo uqeda isiphuzo sakhe",
+  "hidalgoCount": "{count, plural, =1{ingilazi 1} other{izingilazi {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Iqembu elihluliwe liyaphuza",
+  "preferenceExplanation": "Wonke umuntu uyaphendula; iqembu elincane liyaphuza",
+  "selectedPlayerDrinks": "Umdlali okhethiwe uyaphuza",
+  "sipCount": "{count, plural, =1{ukuphuza okuncane 1} other{ukuphuza okuncane {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Labo abakwenzile noma abenzelwe khona bayaphuza! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{WINA INGILAZI 1 UKUNIKA ABANYE} other{WINA IZINGILAZI {count} UKUNIKA ABANYE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WINA UKUPHUZA OKUNCANE 1 UKUNIKA ABANYE} other{WINA UKUPHUZA OKUNCANE {count} UKUNIKA ABANYE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

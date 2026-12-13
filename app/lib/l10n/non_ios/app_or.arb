@@ -1,0 +1,72 @@
+{
+  "@@locale": "or",
+  "achievementDescription_wombo_combo_bottoms_up": "ପ୍ରତ୍ୟେକ ପାନୀୟ ପ୍ରମ୍ପ୍ଟ ଆବିଷ୍କାର କରନ୍ତୁ |",
+  "achievementDescription_wombo_combo_rulebook": "ପ୍ରତ୍ୟେକ ନିୟମ ଆବିଷ୍କାର କରନ୍ତୁ |",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ତଳ ଉପର |",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ରୁଲବୁକ୍ |",
+  "boardModeNormal": "ସାଧାରଣ",
+  "boardModeWithAlcohol": "ମଦ ସହିତ",
+  "cellRuleTitle": "ନିୟମ",
+  "cheers": "ଚିଅର୍ସ 🍻",
+  "communistRoundContent": "କମ୍ୟୁନିଷ୍ଟ ରାଉଣ୍ଡ ☭: ଜଣେ ଖେଳାଳି ପିଇବାକୁ ପଡ଼ିଲେ ସମସ୍ତେ ପିଅନ୍ତି",
+  "communistRoundTitle": "କମ୍ୟୁନିଷ୍ଟ ରାଉଣ୍ଡ!",
+  "drinkActionTitle": "ସମ୍ପୂର୍ଣ୍ଣ ପିଅନ୍ତୁ!",
+  "drinkForEachMissing": "ପ୍ରତ୍ୟେକ ଛାଡ଼ିଦେଇଥିବା ପାଇଁ ପିଅନ୍ତୁ",
+  "drinkingRules": "ମଦ ପିଇବାର ନିୟମ",
+  "drinksHidalgos": "{count, plural, =1{1 ଗ୍ଲାସ୍ ପିଅନ୍ତୁ} other{{count} ଗ୍ଲାସ୍ ପିଅନ୍ତୁ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ଚୁମୁକ ପିଅନ୍ତୁ} other{{count} ଚୁମୁକ ପିଅନ୍ତୁ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ପିଅନ୍ତୁ!",
+  "everyoneDrinks": "ସମସ୍ତେ ପିଅନ୍ତୁ!",
+  "everyoneFinishesDrink": "ସମସ୍ତେ ନିଜ ପାନୀୟ ସେଷ କରନ୍ତୁ!",
+  "frikiQuestionPenalty": "ଯିଏ ନୂଆ ଗୋଟିଏ କହିପାରିବ ନାହିଁ କିମ୍ବା ପୁଣି କହିବ, ନିଜ ଗ୍ଲାସ ଶେଷ କରିବ",
+  "hidalgoCount": "{count, plural, =1{1 ଗ୍ଲାସ୍} other{{count} ଗ୍ଲାସ୍}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ହାରିଥିବା ଦଳ ପିଏ",
+  "preferenceExplanation": "ସମସ୍ତେ ଉତ୍ତର ଦିଅନ୍ତି; ଅଳ୍ପସଂଖ୍ୟକ ପିଅନ୍ତି",
+  "selectedPlayerDrinks": "ବଛାଯାଇଥିବା ଖେଳାଳି ପିଅନ୍ତୁ",
+  "sipCount": "{count, plural, =1{1 ଚୁମୁକ} other{{count} ଚୁମୁକ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ଯେଉଁମାନେ ଏହା କରିଛନ୍ତି କିମ୍ବା ଯାହାଙ୍କ ସହ ଏହା ହୋଇଛି ସେମାନେ ପିଅନ୍ତୁ! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ବାଣ୍ଟିବାକୁ 1 ଗ୍ଲାସ୍ ଜିତନ୍ତୁ} other{ବାଣ୍ଟିବାକୁ {count} ଗ୍ଲାସ୍ ଜିତନ୍ତୁ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ବାଣ୍ଟିବାକୁ 1 ଚୁମୁକ ଜିତନ୍ତୁ} other{ବାଣ୍ଟିବାକୁ {count} ଚୁମୁକ ଜିତନ୍ତୁ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

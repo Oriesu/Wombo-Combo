@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Tuklasin ang bawat hamon ng koponan.",
   "achievementDescription_terrible_decisions_expert": "Tuklasin ang bawat kahila-hilakbot na desisyon.",
   "achievementDescription_truth_seeker": "Tuklasin ang bawat katotohanan.",
-  "achievementDescription_wombo_combo_bottoms_up": "Tuklasin ang bawat hamon sa pag-inom.",
   "achievementDescription_wombo_combo_champion": "Tapusin ang isang Wombo Combo na laro.",
   "achievementDescription_wombo_combo_geek": "Tuklasin ang bawat tanong na pang-trivia.",
-  "achievementDescription_wombo_combo_rulebook": "Tuklasin ang bawat panuntunan.",
   "achievementEasterEgg": "Nakatagong itlog ng Pasko ng Pagkabuhay",
   "achievementsCount": "{completed} sa {total} ang na-unlock",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Kampeon sa mga hamon ng koponan",
   "achievementTitle_terrible_decisions_expert": "Eksperto sa Kakila-kilabot na mga Desisyon",
   "achievementTitle_truth_seeker": "Katotohanan o Hamon: Tagahanap ng Katotohanan",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ubusan ng inumin",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Kampeon",
   "achievementTitle_wombo_combo_geek": "Wombo Combo: Mahilig sa trivia",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo: Aklat ng mga tuntunin",
   "add": "Idagdag",
   "addNamesHint": "Magdagdag ng pangalan",
   "addNamesUnlockModes": "Magdagdag ng mga manlalaro para ma-unlock ang iba pang mga laro, hamon at tanong.",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Asul na koponan",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "May alak",
   "bugReportAdditionalInfoHint": "Ano ang nangyari? Ano ang inaasahan mong mangyari?",
   "bugReportAdditionalInfoLabel": "Karagdagang impormasyon",
   "bugReportCategoryFunctionality": "Pag-andar",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Panuntunan",
   "changesSavedAutomatically": "Awtomatikong sine-save ang mga pagbabago",
-  "cheers": "Tagay 🍻",
   "choose": "Pumili:",
   "christmasGoodTeam": "Mababait na bata",
   "christmasNaughtyTeam": "Makukulit na bata",
-  "communistRoundContent": "KOMUNISTANG ROUND ☭ Kapag kailangang uminom ang isang manlalaro, iinom ang lahat.",
-  "communistRoundTitle": "KOMUNISTANG ROUND!",
   "congratulations": "Binabati kita!",
   "continueButton": "Magpatuloy",
   "currentPlayers": "Mga kasalukuyang manlalaro ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Mga itinapong baraha",
   "drawCard": "Bumunot ng baraha",
-  "drinkActionTitle": "Inom!",
-  "drinkForEachMissing": "Uminom para sa bawat kulang",
-  "drinkingRules": "Mga tuntunin sa pag-inom",
-  "drinksHidalgos": "{count, plural, =1{UMINOM NG 1 BASO} other{UMINOM NG {count} BASO}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{UMINOM NG 1 LAGOK} other{UMINOM NG {count} LAGOK}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Inom!",
   "duplicateName": "Mayroon nang ganitong pangalan",
   "empty": "Walang laman",
   "enterName": "Maglagay ng pangalan",
-  "everyoneDrinks": "Lahat iinom!",
-  "everyoneFinishesDrink": "Uubusin ng lahat ang kanilang inumin!",
   "everyoneWins": "Panalo ang lahat!",
   "firstPlayer": "Unang Manlalaro",
   "fortuneWheel": "Gulong ng Suwerte",
-  "frikiQuestionPenalty": "Kapag walang maisip o may naulit, ubusin ang inumin",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Error: Hindi na-configure ang board",
   "gameDrinkRoulette": "Ruleta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Katotohanan o Hamon",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Hindi Ko Pa Nagawa",
-  "hidalgoCount": "{count, plural, =1{1 baso} other{{count} baso}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Buksan ang app nang isang beses para ma-activate ang widget",
   "horseRaceProgressA11y": "{suit}: yugto {position} sa {total}",
   "impostorTextAllImpostorsFound": "Lahat ng impostor ay natagpuan!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Mga resulta ng pagboto",
   "impostorTextVotingTie": "Tabla: walang natanggal.",
   "lastPlayer": "Huling Manlalaro",
-  "losingTeamDrinks": "Iinom ang natalong koponan",
   "managePlayers": "Pamahalaan ang mga manlalaro",
   "managePlayersButton": "Pamahalaan ang mga manlalaro",
   "manageTeam": "Pamahalaan ang koponan",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Lahat sasagot, iinom ang nasa minorya",
   "preferenceTitle": "Alin ang mas gusto mo?",
   "previous": "Nakaraan",
   "privacyOptionsTooltip": "Mga opsyon sa privacy",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Ikalawang dosena",
   "rouletteThirdDozen": "Ikatlong dosena",
   "secondsRemaining": "segundo ang natitira",
-  "selectedPlayerDrinks": "Iinom ang napiling manlalaro",
-  "sipCount": "{count, plural, =1{1 lagok} other{{count} lagok}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Laktawan ang Timer",
   "spinRoulette": "Paikutin ang Roulette",
   "startRace": "Simulan ang karera",
@@ -458,7 +406,6 @@
   "tapToSkip": "I-tap para laktawan",
   "teams": "Mga koponan",
   "thanksForPlaying": "Salamat sa paglalaro ng Wombo Combo!",
-  "thoseWhoDidDrink": "Iinom ang sinumang nakagawa o nakaranas nito! 🍻",
   "timeUp": "Ubos na ang oras!",
   "truthTitle": "Katotohanan",
   "truthUpper": "KATOTOHANAN",
@@ -583,22 +530,6 @@
   "wait": "Sandali...",
   "webLoadGamesFailed": "Hindi ma-load ang mga laro. Suriin ang iyong koneksyon.",
   "whatDoYouPreferUpper": "ALIN ANG MAS GUSTO MO?",
-  "winsHidalgosToDistribute": "{count, plural, =1{PANALO NG 1 BASO NA IPAMIMIGAY} other{PANALO NG {count} BASO NA IPAMIMIGAY}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{PANALO NG 1 LAGOK NA IPAMIMIGAY} other{PANALO NG {count} LAGOK NA IPAMIMIGAY}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "HINDI KO PA NAGAWA",
   "rewardShop_reorderPlayers": "Baguhin ang ayos ng mga manlalaro",
   "rewardShop_statistics": "Estadistika ng laro",

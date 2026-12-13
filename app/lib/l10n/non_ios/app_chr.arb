@@ -1,0 +1,72 @@
+{
+  "@@locale": "chr",
+  "achievementDescription_wombo_combo_bottoms_up": "ᎾᏂᎥ ᎠᎦᏗ ᏗᎠᏓᏅᏖᏗ ᏗᎪᏩᏘ.",
+  "achievementDescription_wombo_combo_rulebook": "ᎾᏂᎥ ᏗᏓᏁᎶᏗ ᏗᎪᏩᏘ.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ᎤᏂᎦᏗ ᏫᏂᎵᏍᏆᏗ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ᏗᎧᏃᎮᏗ ᏗᏓᏁᎶᏗ",
+  "boardModeNormal": "ᎤᏠᏱ",
+  "boardModeWithAlcohol": "ᎠᎦᏗ ᎠᎴ",
+  "cellRuleTitle": "ᎠᏓᏅᏖᏗ",
+  "cheers": "ᎣᏏ ᎬᏩᏓᏅᏖᏗ 🍻",
+  "communistRoundContent": "COMMUNIST ᎤᎾᏙᏢᏒ ☭: ᏌᏊ ᏗᏁᏟᏴᏍᏗ ᎤᎦᏗ ᏱᎩ, ᎾᏂᎥ ᎤᎾᎦᏗ",
+  "communistRoundTitle": "COMMUNIST ᎤᎾᏙᏢᏒ!",
+  "drinkActionTitle": "ᎯᎦᏗ ᎯᎵᏍᏆᏗ!",
+  "drinkForEachMissing": "ᏌᏊ ᎤᎷᏤᎸ ᎢᎦᎢ ᎯᎦᏗ",
+  "drinkingRules": "ᎠᎦᏗ ᏗᎧᎿᏩᏛᏍᏗ",
+  "drinksHidalgos": "{count, plural, =1{1 ᎤᎵᏍᏆᏗ ᎯᎦᏗ} other{{count} ᎤᎵᏍᏆᏗ ᎯᎦᏗ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ᎠᎵᏍᏗ ᎯᎦᏗ} other{{count} ᎠᎵᏍᏗ ᎯᎦᏗ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ᎯᎦᏗ!",
+  "everyoneDrinks": "ᎾᏂᎥ ᎤᎾᎦᏗ!",
+  "everyoneFinishesDrink": "ᎾᏂᎥ ᎤᎾᎵᏍᏆᏗᏍᎪ ᎤᎾᏗᏔᏍᏗ!",
+  "hidalgoCount": "{count, plural, =1{1 ᎤᎵᏍᏆᏗ} other{{count} ᎤᎵᏍᏆᏗ}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ᎤᏠᏍᎦ ᎦᏚᏩᏗ ᎤᎾᎦᏗ",
+  "preferenceExplanation": "ᎾᏂᎥ ᎤᏂᏁᎩ; ᎤᏍᏗ ᎢᏯᏂᎢ ᎤᎾᎦᏗ",
+  "selectedPlayerDrinks": "ᎠᏑᏰᏍᏗ ᏗᏁᏟᏴᏍᏗ ᎤᎦᏗ",
+  "sipCount": "{count, plural, =1{1 ᎠᎵᏍᏗ} other{{count} ᎠᎵᏍᏗ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ᎾᏍᎩ Ꮎ ᎤᎾᏛᏁᎸ ᎤᎾᎦᏗ! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{1 ᎤᎵᏍᏆᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ} other{{count} ᎤᎵᏍᏆᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{1 ᎠᎵᏍᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ} other{{count} ᎠᎵᏍᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "frikiQuestionPenalty": "ᎢᏳᏃ Ꮭ ᏰᎵ ᏌᏊ ᏯᏅᏓᏓ, ᎠᎴ ᎩᎶ ᎦᏳᎳ ᎤᏪᏒ ᏔᎵᏁ ᏱᎯᏁᎦ, ᏣᏗᏔᏍᏗ ᏂᎦᎥ ᎭᏗᏔ"
+}

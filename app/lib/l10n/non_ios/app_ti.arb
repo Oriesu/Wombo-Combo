@@ -1,0 +1,72 @@
+{
+  "@@locale": "ti",
+  "achievementDescription_wombo_combo_bottoms_up": "ነፍሲ ወከፍ ናይ መስተ ምልክት ርኸብ።",
+  "achievementDescription_wombo_combo_rulebook": "ነፍሲ ወከፍ ሕጊ ርኸቦ።",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ታሕተዋይ ንላዕሊ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo መጽሓፍ ሕጊ",
+  "boardModeNormal": "መደበኛ",
+  "boardModeWithAlcohol": "ምስ ኣልኮል",
+  "cellRuleTitle": "ሕጊ",
+  "cheers": "ጥዕና 🍻",
+  "communistRoundContent": "ኮሙኒስት ዙር ☭: ሓደ ተጻዋታይ ክሰቲ እንተለዎ፣ ኩሉ ይስተ",
+  "communistRoundTitle": "ኮሙኒስት ዙር!",
+  "drinkActionTitle": "ስተ ወድእ!",
+  "drinkForEachMissing": "ንነፍሲ ወከፍ ዘይበልካዮ ስተ",
+  "drinkingRules": "ሕግታት ምስታይ መስተ",
+  "drinksHidalgos": "{count, plural, =1{1 ብርጭቆ ስተ} other{{count} ብርጭቆ ስተ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ምጥጣይ ስተ} other{{count} ምጥጣይ ስተ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ስተ!",
+  "everyoneDrinks": "ኩሉ ይስተ!",
+  "everyoneFinishesDrink": "ኩሉ መስተኡ ይውድእ!",
+  "frikiQuestionPenalty": "መልሲ ዝሰኣነ ወይ ዝደገመ መስተኡ ይወድእ",
+  "hidalgoCount": "{count, plural, =1{1 ብርጭቆ} other{{count} ብርጭቆ}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ዝተሳዕረት ጋንታ ትሰቲ",
+  "preferenceExplanation": "ኩሉ ይምልስ፤ ውሑዳት ይስተዩ",
+  "selectedPlayerDrinks": "ዝተመርጸ ተጻዋታይ ይስተ",
+  "sipCount": "{count, plural, =1{1 ምጥጣይ} other{{count} ምጥጣይ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "እቶም ዝገበርዎ ወይ ኣብኦም ዝተገብረ ይስተዩ! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{1 ብርጭቆ ንምዕዳል ይዕወት} other{{count} ብርጭቆ ንምዕዳል ይዕወት}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{1 ምጥጣይ ንምዕዳል ይዕወት} other{{count} ምጥጣይ ንምዕዳል ይዕወት}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

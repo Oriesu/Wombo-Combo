@@ -1,0 +1,72 @@
+{
+  "@@locale": "eu",
+  "achievementDescription_wombo_combo_bottoms_up": "Ezagutu edateko esaldi guztiak.",
+  "achievementDescription_wombo_combo_rulebook": "Ezagutu arau guztiak.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: topa!",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Arau-liburua",
+  "boardModeNormal": "Arrunta",
+  "boardModeWithAlcohol": "Alkoholarekin",
+  "cellRuleTitle": "Araua",
+  "cheers": "Topa 🍻",
+  "communistRoundContent": "TXANDA KOMUNISTA ☭: jokalari batek edan behar badu, denek edaten dute",
+  "communistRoundTitle": "TXANDA KOMUNISTA!",
+  "drinkActionTitle": "Edatera!",
+  "drinkForEachMissing": "Edan falta zaizun bakoitzeko",
+  "drinkingRules": "Edateko arauak",
+  "drinksHidalgos": "{count, plural, =1{EDAN EDALONTZI 1} other{EDAN {count} EDALONTZI}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{EDAN TRAGO 1} other{EDAN {count} TRAGO}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Edan!",
+  "everyoneDrinks": "Denek edaten dute!",
+  "everyoneFinishesDrink": "Denek bukatzen dute edaria!",
+  "frikiQuestionPenalty": "Erantzunik bururatzen ez zaionak edo erantzun bat errepikatzen duenak bere edaria amaitu behar du.",
+  "hidalgoCount": "{count, plural, =1{edalontzi 1} other{{count} edalontzi}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Talde galtzaileak edaten du",
+  "preferenceExplanation": "Denek erantzuten dute; gutxiengoak edaten du",
+  "selectedPlayerDrinks": "Hautatutako jokalariak edaten du",
+  "sipCount": "{count, plural, =1{trago 1} other{{count} trago}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Egin DUTENEK edaten dute! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{EDALONTZI 1 IRABAZTEN DU BANATZEKO} other{{count} EDALONTZI IRABAZTEN DITU BANATZEKO}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{TRAGO 1 IRABAZTEN DU BANATZEKO} other{{count} TRAGO IRABAZTEN DITU BANATZEKO}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

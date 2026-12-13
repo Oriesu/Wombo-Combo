@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Avastage iga meeskonna väljakutse.",
   "achievementDescription_terrible_decisions_expert": "Avastage iga kohutav otsus.",
   "achievementDescription_truth_seeker": "Avastage iga tõde.",
-  "achievementDescription_wombo_combo_bottoms_up": "Avastage iga joogisoovi.",
   "achievementDescription_wombo_combo_champion": "Lõpetage Wombo Combo mäng.",
   "achievementDescription_wombo_combo_geek": "Avastage iga nörttiküsimus.",
-  "achievementDescription_wombo_combo_rulebook": "Avastage iga reegel.",
   "achievementEasterEgg": "Peidetud lihavõttemuna",
   "achievementsCount": "{completed} / {total} lukustamata",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Meeskondliku väljakutse meister",
   "achievementTitle_terrible_decisions_expert": "Kohutavate otsuste ekspert",
   "achievementTitle_truth_seeker": "Tõde või julge: tõeotsija",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: alt üles",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Tšempion",
   "achievementTitle_wombo_combo_geek": "Wombo Combo asjatundja",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Reegliraamat",
   "add": "Lisa",
   "addNamesHint": "Lisa nimed",
   "addNamesUnlockModes": "Lisa mängijaid, et avada rohkem mängurežiime, väljakutseid ja küsimusi",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Sinine tiim",
-  "boardModeNormal": "Tavaline",
-  "boardModeWithAlcohol": "Alkoholiga",
   "bugReportAdditionalInfoHint": "Mis juhtus? Mida ootasid, et juhtuks?",
   "bugReportAdditionalInfoLabel": "Lisateave",
   "bugReportCategoryFunctionality": "Funktsionaalsus",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Reegel",
   "changesSavedAutomatically": "Muudatused salvestatakse automaatselt",
-  "cheers": "Terviseks 🍻",
   "choose": "Vali:",
   "christmasGoodTeam": "Head lapsed",
   "christmasNaughtyTeam": "Pahad lapsed",
-  "communistRoundContent": "KOMMUNISTLIK RING ☭: kui üks mängija peab jooma, joovad kõik",
-  "communistRoundTitle": "KOMMUNISTLIK RING!",
   "congratulations": "Palju õnne!",
   "continueButton": "Jätka",
   "currentPlayers": "Praegused mängijad ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Mahavisatud kaardid",
   "drawCard": "Tõmba kaart",
-  "drinkActionTitle": "Põhjani!",
-  "drinkForEachMissing": "Joo iga puuduva vastuse eest",
-  "drinkingRules": "Joomisreeglid",
-  "drinksHidalgos": "{count, plural, =1{JOO 1 KLAAS} other{JOO {count} KLAASI}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{JOO 1 LONKS} other{JOO {count} LONKSU}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Joo!",
   "duplicateName": "See nimi on juba olemas",
   "empty": "Tühi",
   "enterName": "Palun sisesta nimi",
-  "everyoneDrinks": "Kõik joovad!",
-  "everyoneFinishesDrink": "Kõik joovad oma joogi lõpuni!",
   "everyoneWins": "Kõik võidavad!",
   "firstPlayer": "Esimene mängija",
   "fortuneWheel": "Õnneratas",
-  "frikiQuestionPenalty": "Kes ei oska jätkata või kordab, joob oma joogi lõpuni",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Viga: tahvel pole konfigureeritud",
   "gameDrinkRoulette": "Rulett",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Tõde või tegu",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ma pole kunagi...",
-  "hidalgoCount": "{count, plural, =1{1 klaas} other{{count} klaasi}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Vidina aktiveerimiseks ava rakendus üks kord",
   "horseRaceProgressA11y": "{suit}: etapp {position}, kokku {total}",
   "impostorTextAllImpostorsFound": "Kõik petturid leiti üles!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Hääletustulemused",
   "impostorTextVotingTie": "Viik: keegi ei lange välja.",
   "lastPlayer": "Viimane mängija",
-  "losingTeamDrinks": "Kaotanud võistkond joob",
   "managePlayers": "Halda mängijaid",
   "managePlayersButton": "Halda mängijaid",
   "manageTeam": "Halda meeskonda",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Kõik vastavad, vähemus joob",
   "preferenceTitle": "Kumba sa eelistaksid?",
   "previous": "Eelmine",
   "privacyOptionsTooltip": "Privaatsusvalikud",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. tosin",
   "rouletteThirdDozen": "3. tosin",
   "secondsRemaining": "sekundit jäänud",
-  "selectedPlayerDrinks": "Valitud mängija joob",
-  "sipCount": "{count, plural, =1{1 lonks} other{{count} lonksu}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Jäta taimer vahele",
   "spinRoulette": "Keeruta ruletti",
   "startRace": "Alusta võiduajamist",
@@ -458,7 +406,6 @@
   "tapToSkip": "Vahelejätmiseks puuduta",
   "teams": "Tiimid",
   "thanksForPlaying": "Aitäh, et mängisite Wombo Combot!",
-  "thoseWhoDidDrink": "Need, kes on seda teinud või kellele seda on tehtud, joovad! 🍻",
   "timeUp": "Aeg on läbi!",
   "truthTitle": "Tõde",
   "truthUpper": "TÕDE",
@@ -583,22 +530,6 @@
   "wait": "Oota...",
   "webLoadGamesFailed": "Mänge ei saanud laadida. Kontrollige ühendust.",
   "whatDoYouPreferUpper": "KUMBA SA EELISTAKSID?",
-  "winsHidalgosToDistribute": "{count, plural, =1{VÕIDAB 1 KLAASI JAGAMISEKS} other{VÕIDAB {count} KLAASI JAGAMISEKS}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{VÕIDAB 1 LONKSU JAGAMISEKS} other{VÕIDAB {count} LONKSU JAGAMISEKS}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "MA POLE KUNAGI...",
   "rewardShop_reorderPlayers": "Muuda mängijate järjekorda",
   "rewardShop_statistics": "Mängustatistika",

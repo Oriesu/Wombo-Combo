@@ -8,6 +8,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
+from scripts.localization.arb_catalogs import load_non_ios_arb
 from scripts.localization.play_locale_routes import STORE_LOCALE_TAGS, device_tag, load_ui_routes, locale_candidates, routed_locale
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -52,7 +53,7 @@ def catalog_for(locale, catalogs=CATALOGS, routes=None):
     for candidate in reversed(list(dict.fromkeys(candidates))):
         path = catalogs / f"app_{candidate}.arb"
         if path.is_file():
-            data.update(json.loads(path.read_text(encoding="utf-8")))
+            data.update(load_non_ios_arb(path))
             loaded.append(candidate)
     if not loaded:
         raise ValueError(f"No ARB catalog for {locale} ({tag})")

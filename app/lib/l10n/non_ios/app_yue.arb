@@ -1,0 +1,72 @@
+{
+  "@@locale": "yue",
+  "achievementDescription_wombo_combo_bottoms_up": "發掘每個飲酒提示。",
+  "achievementDescription_wombo_combo_rulebook": "發掘每條規則。",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo：由底向上",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo規則書",
+  "boardModeNormal": "普通",
+  "boardModeWithAlcohol": "飲酒模式",
+  "cellRuleTitle": "規則",
+  "cheers": "飲杯 🍻",
+  "communistRoundContent": "共產回合 ☭：如果一個玩家要飲，所有人都要飲",
+  "communistRoundTitle": "共產回合！",
+  "drinkActionTitle": "飲晒佢！",
+  "drinkForEachMissing": "每漏一樣就飲一啖",
+  "drinkingRules": "飲酒規則",
+  "drinksHidalgos": "{count, plural, =1{飲 1 杯} other{飲 {count} 杯}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{飲 1 啖} other{飲 {count} 啖}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "飲！",
+  "everyoneDrinks": "個個都飲！",
+  "everyoneFinishesDrink": "個個飲晒自己杯嘢！",
+  "frikiQuestionPenalty": "諗唔到或者講重複嘅人飲晒自己杯酒",
+  "hidalgoCount": "{count, plural, =1{1 杯} other{{count} 杯}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "輸咗嗰隊要飲",
+  "preferenceExplanation": "個個都答，少數嗰邊飲",
+  "selectedPlayerDrinks": "被揀中嘅玩家飲",
+  "sipCount": "{count, plural, =1{1 啖} other{{count} 啖}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "做過或者畀人咁做過嘅人飲！🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{贏 1 杯畀你派} other{贏 {count} 杯畀你派}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{贏 1 啖畀你派} other{贏 {count} 啖畀你派}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

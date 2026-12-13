@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "እያንዳንዱን የቡድን ፈተና ያግኙ።",
   "achievementDescription_terrible_decisions_expert": "እያንዳንዱን አስከፊ ውሳኔ ያግኙ።",
   "achievementDescription_truth_seeker": "እያንዳንዱን እውነት እወቅ።",
-  "achievementDescription_wombo_combo_bottoms_up": "እያንዳንዱን የመጠጫ ጥያቄ ያግኙ።",
   "achievementDescription_wombo_combo_champion": "Wombo Combo ጨዋታ ጨርስ።",
   "achievementDescription_wombo_combo_geek": "እያንዳንዱን የጊክ ጥያቄ ያግኙ።",
-  "achievementDescription_wombo_combo_rulebook": "እያንዳንዱን ደንብ ያግኙ።",
   "achievementEasterEgg": "የተደበቀ የፋሲካ እንቁላል",
   "achievementsCount": "{completed} ከ {total} ተከፍቷል።",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "የቡድን ውድድር ሻምፒዮን",
   "achievementTitle_terrible_decisions_expert": "አስፈሪ ውሳኔዎች ባለሙያ",
   "achievementTitle_truth_seeker": "እውነት ወይስ ድፍረት፡ እውነት ፈላጊ",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ከታች ወደ ላይ",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ሻምፒዮን",
   "achievementTitle_wombo_combo_geek": "Wombo Combo ጌክ",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ደንብ መጽሐፍ",
   "add": "ጨምር",
   "addNamesHint": "ስሞችን ጨምር",
   "addNamesUnlockModes": "ተጨማሪ የጨዋታ ሁኔታዎችን፣ ፈተናዎችን እና ጥያቄዎችን ለመክፈት ተጫዋቾችን ጨምር",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "ሰማያዊ ቡድን",
-  "boardModeNormal": "መደበኛ",
-  "boardModeWithAlcohol": "ከአልኮል ጋር",
   "bugReportAdditionalInfoHint": "ምን ተከሰተ? ምን እንዲከሰት ጠብቀው ነበር?",
   "bugReportAdditionalInfoLabel": "ተጨማሪ መረጃ",
   "bugReportCategoryFunctionality": "አሰራር",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "ህግ",
   "changesSavedAutomatically": "ለውጦች በራስ-ሰር ይቀመጣሉ",
-  "cheers": "ቺርስ 🍻",
   "choose": "ምረጥ:",
   "christmasGoodTeam": "ጥሩ ልጆች",
   "christmasNaughtyTeam": "ተንኮለኛ ልጆች",
-  "communistRoundContent": "የኮሚኒስት ዙር ☭፣ አንድ ተጫዋች መጠጣት ካለበት ሁሉም ይጠጣሉ",
-  "communistRoundTitle": "የኮሚኒስት ዙር!",
   "congratulations": "እንኳን ደስ አለህ!",
   "continueButton": "ቀጥል",
   "currentPlayers": "አሁን ያሉ ተጫዋቾች ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "የተጣሉ",
   "drawCard": "ካርድ አውጣ",
-  "drinkActionTitle": "ጠጣ!",
-  "drinkForEachMissing": "ላልተናገርከው ለእያንዳንዱ ጠጣ",
-  "drinkingRules": "የመጠጥ ሕጎች",
-  "drinksHidalgos": "{count, plural, =1{1 ብርጭቆ ጠጣ} other{{count} ብርጭቆዎች ጠጣ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 ጉንጭ ጠጣ} other{{count} ጉንጮች ጠጣ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "ጠጣ!",
   "duplicateName": "ይህ ስም አስቀድሞ አለ",
   "empty": "ባዶ",
   "enterName": "እባክዎ ስም ያስገቡ",
-  "everyoneDrinks": "ሁሉም ይጠጣል!",
-  "everyoneFinishesDrink": "ሁሉም መጠጡን ይጨርስ!",
   "everyoneWins": "ሁሉም ያሸንፋሉ!",
   "firstPlayer": "የመጀመሪያ ተጫዋች",
   "fortuneWheel": "የእድል መንኮራኩር",
-  "frikiQuestionPenalty": "አዲስ ያልተናገረ ወይም የደገመ ብርጭቆውን ይጨርስ",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "ስህተት፡ ቦርዱ አልተዋቀረም።",
   "gameDrinkRoulette": "ሩሌት",
@@ -250,14 +217,6 @@
   "gameTruthDare": "እውነት ወይስ ድፍረት",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "እኔ ፈጽሞ አላውቅም",
-  "hidalgoCount": "{count, plural, =1{1 ብርጭቆ} other{{count} ብርጭቆዎች}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "ዊጅቱን ለማንቃት መተግበሪያውን አንድ ጊዜ ክፈት",
   "horseRaceProgressA11y": "{suit}፦ ደረጃ {position} ከ {total}",
   "impostorTextAllImpostorsFound": "ሁሉም አስመሳዮች ተገኝተዋል!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "የድምጽ አሰጣጥ ውጤቶች",
   "impostorTextVotingTie": "ማሰር፡ ማንም አይወገድም።",
   "lastPlayer": "የመጨረሻ ተጫዋች",
-  "losingTeamDrinks": "የተሸነፈው ቡድን ይጠጣል",
   "managePlayers": "ተጫዋቾችን አስተዳድር",
   "managePlayersButton": "ተጫዋቾችን አስተዳድር",
   "manageTeam": "ቡድን አስተዳድር",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "ሁሉም ይመልሳል፣ አናሳዎቹ ይጠጣሉ",
   "preferenceTitle": "የቱን ትመርጣለህ?",
   "previous": "ቀዳሚ",
   "privacyOptionsTooltip": "የግላዊነት አማራጮች",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2ኛ ደርዘን",
   "rouletteThirdDozen": "3ኛ ደርዘን",
   "secondsRemaining": "የቀሩ ሰከንዶች",
-  "selectedPlayerDrinks": "የተመረጠው ተጫዋች ይጠጣ",
-  "sipCount": "{count, plural, =1{1 ጉንጭ} other{{count} ጉንጮች}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ሰዓት ቆጣሪውን ዝለል",
   "spinRoulette": "ሩሌቱን አሽከርክር",
   "startRace": "ውድድሩን ጀምር",
@@ -458,7 +406,6 @@
   "tapToSkip": "ለመዝለል ንካ",
   "teams": "ቡድኖች",
   "thanksForPlaying": "Wombo Combo ስለተጫወታችሁ እናመሰግናለን!",
-  "thoseWhoDidDrink": "ያደረጉት ወይም የተደረገባቸው ሰዎች ይጠጣሉ! 🍻",
   "timeUp": "ጊዜው አልቋል!",
   "truthTitle": "እውነት",
   "truthUpper": "እውነት",
@@ -583,22 +530,6 @@
   "wait": "ቆይ...",
   "webLoadGamesFailed": "ጨዋታዎችን መጫን አልተቻለም። ግንኙነትዎን ያረጋግጡ።",
   "whatDoYouPreferUpper": "የቱን ትመርጣለህ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ለመስጠት 1 ብርጭቆ አሸንፏል} other{ለመስጠት {count} ብርጭቆዎች አሸንፏል}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ለመስጠት 1 ጉንጭ አሸንፏል} other{ለመስጠት {count} ጉንጮች አሸንፏል}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "እኔ ፈጽሞ አላውቅም",
   "rewardShop_reorderPlayers": "የተጫዋቾችን ቅደም ተከተል ቀይር",
   "rewardShop_statistics": "የጨዋታ ስታቲስቲክስ",

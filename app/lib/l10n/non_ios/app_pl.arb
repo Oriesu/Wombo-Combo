@@ -1,0 +1,72 @@
+{
+  "@@locale": "pl",
+  "achievementDescription_wombo_combo_bottoms_up": "Odkryj wszystkie podpowiedzi związane z piciem.",
+  "achievementDescription_wombo_combo_rulebook": "Odkryj każdą zasadę.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Od dołu do góry",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regulamin",
+  "boardModeNormal": "Normalny",
+  "boardModeWithAlcohol": "Z alkoholem",
+  "cellRuleTitle": "Zasada",
+  "cheers": "Na zdrowie 🍻",
+  "communistRoundContent": "RUNDA KOMUNISTYCZNA ☭, jeśli jeden gracz musi pić, piją wszyscy",
+  "communistRoundTitle": "RUNDA KOMUNISTYCZNA!",
+  "drinkActionTitle": "Pijemy!",
+  "drinkForEachMissing": "Pij za każdą brakującą odpowiedź",
+  "drinkingRules": "Zasady picia alkoholu",
+  "drinksHidalgos": "{count, plural, =1{PIJE 1 SZKLANKĘ} few{PIJE {count} SZKLANKI} many{PIJE {count} SZKLANEK} other{PIJE {count} SZKLANKI}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{PIJE 1 ŁYK} few{PIJE {count} ŁYKI} many{PIJE {count} ŁYKÓW} other{PIJE {count} ŁYKU}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Napój!",
+  "everyoneDrinks": "Wszyscy piją!",
+  "everyoneFinishesDrink": "Wszyscy dopijają swój napój!",
+  "frikiQuestionPenalty": "Kto nie potrafi podać kolejnego albo się powtórzy, dopija swój napój",
+  "hidalgoCount": "{count, plural, =1{1 szklanka} few{{count} szklanki} many{{count} szklanek} other{{count} szklanki}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Przegrana drużyna pije",
+  "preferenceExplanation": "Wszyscy odpowiadają, mniejszość pije",
+  "selectedPlayerDrinks": "Wybrany gracz pije",
+  "sipCount": "{count, plural, =1{1 łyk} few{{count} łyki} many{{count} łyków} other{{count} łyku}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Kto to zrobił lub komu to zrobiono, pije! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{WYGRYWA 1 SZKLANKĘ DO ROZDANIA} few{WYGRYWA {count} SZKLANKI DO ROZDANIA} many{WYGRYWA {count} SZKLANEK DO ROZDANIA} other{WYGRYWA {count} SZKLANKI DO ROZDANIA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WYGRYWA 1 ŁYK DO ROZDANIA} few{WYGRYWA {count} ŁYKI DO ROZDANIA} many{WYGRYWA {count} ŁYKÓW DO ROZDANIA} other{WYGRYWA {count} ŁYKU DO ROZDANIA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

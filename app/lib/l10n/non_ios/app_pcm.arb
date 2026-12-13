@@ -1,0 +1,72 @@
+{
+  "@@locale": "pcm",
+  "achievementDescription_wombo_combo_bottoms_up": "See all di drinking tasks.",
+  "achievementDescription_wombo_combo_rulebook": "See all di rules.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Drink Am Finish",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rule Book",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "With drink wey get alcohol",
+  "cellRuleTitle": "Wetin you must do",
+  "cheers": "Make we raise glass 🍻",
+  "communistRoundContent": "COMMUNIST ROUND ☭: if one player must drink, everybody drink",
+  "communistRoundTitle": "NA EVERYBODY ROUND!",
+  "drinkActionTitle": "Drink am!",
+  "drinkForEachMissing": "Drink for every one wey you miss",
+  "drinkingRules": "Rules for how to drink",
+  "drinksHidalgos": "{count, plural, =1{DRINK ONE GLASS} other{DRINK {count} GLASS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{TAKE ONE SIP} other{TAKE {count} SIP}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Drink am!",
+  "everyoneDrinks": "Everybody drink!",
+  "everyoneFinishesDrink": "Everybody finish dia drink!",
+  "frikiQuestionPenalty": "Anybody wey no fit think of another one, or repeat one, finish im drink",
+  "hidalgoCount": "{count, plural, =1{One glass} other{{count} glass}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Di team wey lose go drink",
+  "preferenceExplanation": "Everybody answer; di minority drink",
+  "selectedPlayerDrinks": "Di player wey dem choose drink",
+  "sipCount": "{count, plural, =1{One sip} other{{count} sip}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "People wey don do am or wey person don do am to, make dem drink! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{WIN 1 GLASS TO GIVE PERSON} other{WIN {count} GLASSES TO GIVE PEOPLE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WIN 1 SIP TO GIVE PERSON} other{WIN {count} SIPS TO GIVE PEOPLE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

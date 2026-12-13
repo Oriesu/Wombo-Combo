@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Chọpụta ihe ịma aka otu ọ bụla.",
   "achievementDescription_terrible_decisions_expert": "Chọpụta mkpebi dị egwu ọ bụla.",
   "achievementDescription_truth_seeker": "Chọpụta eziokwu ọ bụla.",
-  "achievementDescription_wombo_combo_bottoms_up": "Chọpụta ngwa ngwa mmanya ọ bụla.",
   "achievementDescription_wombo_combo_champion": "Mechaa egwuregwu Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Chọpụta ajụjụ geek ọ bụla.",
-  "achievementDescription_wombo_combo_rulebook": "Chọpụta iwu ọ bụla.",
   "achievementEasterEgg": "Akwa Ista ezoro ezo",
   "achievementsCount": "{completed} nke {total} akpọchiri",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Onye mmeri otu egwuregwu",
   "achievementTitle_terrible_decisions_expert": "Ọkachamara mkpebi dị egwu",
   "achievementTitle_truth_seeker": "Eziokwu ma ọ bụ obi ike: Onye na-achọ eziokwu",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: N'okpuru elu",
   "achievementTitle_wombo_combo_champion": "Wombo Combo onye mmeri",
   "achievementTitle_wombo_combo_geek": "Ọkachamara Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Akwụkwọ iwu",
   "add": "Tinye",
   "addNamesHint": "Tinye aha",
   "addNamesUnlockModes": "Tinye ndị egwuregwu ka ị mepee ụdị egwuregwu, ihe ịma aka na ajụjụ ndị ọzọ",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Otu anụnụ anụnụ",
-  "boardModeNormal": "Nkịtị",
-  "boardModeWithAlcohol": "Ya na mmanya",
   "bugReportAdditionalInfoHint": "Gịnị mere? Gịnị ka ị tụrụ anya na ọ ga-eme?",
   "bugReportAdditionalInfoLabel": "Ozi mgbakwunye",
   "bugReportCategoryFunctionality": "Ọrụ",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Iwu",
   "changesSavedAutomatically": "A na-echekwa mgbanwe na-akpaghị aka",
-  "cheers": "Daalụ 🍻",
   "choose": "Họrọ:",
   "christmasGoodTeam": "Ụmụaka ọma",
   "christmasNaughtyTeam": "Ụmụaka na-eme isi ike",
-  "communistRoundContent": "AGBA KOMUNIST ☭: ọ bụrụ na otu onye ga-aṅụ, onye ọ bụla ṅụọ",
-  "communistRoundTitle": "AGBA KOMUNIST!",
   "congratulations": "Ekele!",
   "continueButton": "Gaa n’ihu",
   "currentPlayers": "Ndị egwuregwu ugbu a ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Kaadị atụfuru",
   "drawCard": "Were kaadị",
-  "drinkActionTitle": "Ṅụọ ya!",
-  "drinkForEachMissing": "Ṅụọ maka nke ọ bụla ị hapụrụ",
-  "drinkingRules": "Iwu ịṅụ mmanya",
-  "drinksHidalgos": "{count, plural, =1{ṄỤỌ IKO 1} other{ṄỤỌ IKO {count}}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{ṄỤỌ ỌṄỤṄỤ NTA 1} other{ṄỤỌ ỌṄỤṄỤ NTA {count}}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Ṅụọ!",
   "duplicateName": "Aha a adịlarị",
   "empty": "Efughị ihe",
   "enterName": "Biko tinye aha",
-  "everyoneDrinks": "Onye ọ bụla ṅụọ!",
-  "everyoneFinishesDrink": "Onye ọ bụla mechaa ihe ọṅụṅụ ya!",
   "everyoneWins": "Onye ọ bụla meriri!",
   "firstPlayer": "Onye egwuregwu mbụ",
   "fortuneWheel": "Roulette nke chioma",
-  "frikiQuestionPenalty": "Onye enweghị ihe ọzọ ọ ga-ekwu ma ọ bụ kwughachi ihe e kwuru ga-emechaa drink ya niile",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Njehie: Ahazighị bọọdụ",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Eziokwu ma ọ bụ ịma aka",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ọ dịghị mgbe m...",
-  "hidalgoCount": "{count, plural, =1{iko 1} other{iko {count}}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Mepee ngwa ahụ otu ugboro iji rụọ ọrụ widget",
   "horseRaceProgressA11y": "{suit}: agba {position} n'ime {total}",
   "impostorTextAllImpostorsFound": "Ahụrụ ndị aghụghọ niile!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Nsonaazụ ịtụ vootu",
   "impostorTextVotingTie": "Tie: Ọ dịghị onye a na-ewepụ.",
   "lastPlayer": "Onye egwuregwu ikpeazụ",
-  "losingTeamDrinks": "Ndị otu meriri emeri na-aṅụ mmanya",
   "managePlayers": "Jikwaa ndị egwuregwu",
   "managePlayersButton": "Jikwaa ndị egwuregwu",
   "manageTeam": "Jikwaa otu",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Onye ọ bụla zaa; ndị pere mpe ṅụọ",
   "preferenceTitle": "Kedu nke ị ga-ahọrọ?",
   "previous": "Nke gara aga",
   "privacyOptionsTooltip": "Nhọrọ nzuzo",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Dozen nke 2",
   "rouletteThirdDozen": "Dozen nke 3",
   "secondsRemaining": "sekọnd fọdụrụ",
-  "selectedPlayerDrinks": "Onye egwuregwu ahọpụtara ṅụọ",
-  "sipCount": "{count, plural, =1{otu ọṅụṅụ nta} other{ọṅụṅụ nta {count}}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Gafee ngụ oge",
   "spinRoulette": "Tụgharịa roulette",
   "startRace": "Malite ọsọ",
@@ -458,7 +406,6 @@
   "tapToSkip": "Pịa iji gafee",
   "teams": "Otu",
   "thanksForPlaying": "Daalụ maka igwu Wombo Combo!",
-  "thoseWhoDidDrink": "Ndị mere ya ma ọ bụ ndị e mere ya ṅụọ! 🍻",
   "timeUp": "Oge agwụla!",
   "truthTitle": "Eziokwu",
   "truthUpper": "EZIOKWU",
@@ -583,22 +530,6 @@
   "wait": "Chere...",
   "webLoadGamesFailed": "Enweghị ike ibunye egwuregwu. Lelee njikọ gị.",
   "whatDoYouPreferUpper": "KEDU NKE Ị GA-AHỌRỌ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{MERIE IKO 1 IJI KESA} other{MERIE IKO {count} IJI KESA}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{MERIE ỌṄỤṄỤ NTA 1 IJI KESA} other{MERIE ỌṄỤṄỤ NTA {count} IJI KESA}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "Ọ DỊGHỊ MGBE M...",
   "rewardShop_reorderPlayers": "Hazigharịa usoro ndị egwuregwu",
   "rewardShop_statistics": "Ọnụọgụ egwuregwu",

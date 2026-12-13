@@ -1,0 +1,72 @@
+{
+  "@@locale": "ig",
+  "achievementDescription_wombo_combo_bottoms_up": "Chọpụta ngwa ngwa mmanya ọ bụla.",
+  "achievementDescription_wombo_combo_rulebook": "Chọpụta iwu ọ bụla.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: N'okpuru elu",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Akwụkwọ iwu",
+  "boardModeNormal": "Nkịtị",
+  "boardModeWithAlcohol": "Ya na mmanya",
+  "cellRuleTitle": "Iwu",
+  "cheers": "Daalụ 🍻",
+  "communistRoundContent": "AGBA KOMUNIST ☭: ọ bụrụ na otu onye ga-aṅụ, onye ọ bụla ṅụọ",
+  "communistRoundTitle": "AGBA KOMUNIST!",
+  "drinkActionTitle": "Ṅụọ ya!",
+  "drinkForEachMissing": "Ṅụọ maka nke ọ bụla ị hapụrụ",
+  "drinkingRules": "Iwu ịṅụ mmanya",
+  "drinksHidalgos": "{count, plural, =1{ṄỤỌ IKO 1} other{ṄỤỌ IKO {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ṄỤỌ ỌṄỤṄỤ NTA 1} other{ṄỤỌ ỌṄỤṄỤ NTA {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ṅụọ!",
+  "everyoneDrinks": "Onye ọ bụla ṅụọ!",
+  "everyoneFinishesDrink": "Onye ọ bụla mechaa ihe ọṅụṅụ ya!",
+  "frikiQuestionPenalty": "Onye enweghị ihe ọzọ ọ ga-ekwu ma ọ bụ kwughachi ihe e kwuru ga-emechaa drink ya niile",
+  "hidalgoCount": "{count, plural, =1{iko 1} other{iko {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Ndị otu meriri emeri na-aṅụ mmanya",
+  "preferenceExplanation": "Onye ọ bụla zaa; ndị pere mpe ṅụọ",
+  "selectedPlayerDrinks": "Onye egwuregwu ahọpụtara ṅụọ",
+  "sipCount": "{count, plural, =1{otu ọṅụṅụ nta} other{ọṅụṅụ nta {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ndị mere ya ma ọ bụ ndị e mere ya ṅụọ! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{MERIE IKO 1 IJI KESA} other{MERIE IKO {count} IJI KESA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{MERIE ỌṄỤṄỤ NTA 1 IJI KESA} other{MERIE ỌṄỤṄỤ NTA {count} IJI KESA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "دريافت ڪريو هر ٽيم چئلينج.",
   "achievementDescription_terrible_decisions_expert": "هر خوفناڪ فيصلي کي دريافت ڪريو.",
   "achievementDescription_truth_seeker": "هر حقيقت کي دريافت ڪريو.",
-  "achievementDescription_wombo_combo_bottoms_up": "هر پيئڻ جي تڪليف کي دريافت ڪريو.",
   "achievementDescription_wombo_combo_champion": "هڪ Wombo Combo راند ختم ڪريو.",
   "achievementDescription_wombo_combo_geek": "دريافت ڪريو هر geek سوال.",
-  "achievementDescription_wombo_combo_rulebook": "هر قاعدي کي دريافت ڪريو.",
   "achievementEasterEgg": "لڪايل ايسٽر جو آنو",
   "achievementsCount": "{total} مان {completed} ان لاڪ ڪيو ويو",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "ٽيم چيلنج چيمپيئن",
   "achievementTitle_terrible_decisions_expert": "خوفناڪ فيصلا ماهر",
   "achievementTitle_truth_seeker": "سچائي يا جرئت: سچائي ڳوليندڙ",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: هيٺيون مٿي",
   "achievementTitle_wombo_combo_champion": "Wombo Combo چيمپيئن",
   "achievementTitle_wombo_combo_geek": "Wombo Combo جيڪ",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ضابطو ڪتاب",
   "add": "شامل ڪريو",
   "addNamesHint": "نالا شامل ڪريو",
   "addNamesUnlockModes": "وڌيڪ راند جا موڊ، چئلينج ۽ سوال کولڻ لاءِ رانديگر شامل ڪريو",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "نيري ٽيم",
-  "boardModeNormal": "عام",
-  "boardModeWithAlcohol": "شراب سان",
   "bugReportAdditionalInfoHint": "ڇا ٿيو؟ توهان ڇا ٿيڻ جي اميد ڪئي هئي؟",
   "bugReportAdditionalInfoLabel": "وڌيڪ ڄاڻ",
   "bugReportCategoryFunctionality": "ڪارڪردگي",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "قاعدو",
   "changesSavedAutomatically": "تبديليون پاڻمرادو محفوظ ٿين ٿيون",
-  "cheers": "چيئرز 🍻",
   "choose": "چونڊيو:",
   "christmasGoodTeam": "سٺا ٻار",
   "christmasNaughtyTeam": "شرارتي ٻار",
-  "communistRoundContent": "ڪميونسٽ رائونڊ ☭: جيڪڏهن هڪ رانديگر کي پيئڻو پوي ته سڀ پيئن",
-  "communistRoundTitle": "ڪميونسٽ رائونڊ!",
   "congratulations": "مبارڪون!",
   "continueButton": "جاري رکو",
   "currentPlayers": "موجوده رانديگر ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "اڇلايل ڪارڊ",
   "drawCard": "ڪارڊ ڪڍو",
-  "drinkActionTitle": "سڄو پيئو!",
-  "drinkForEachMissing": "هر رهجي ويل شيءِ لاءِ پيئو",
-  "drinkingRules": "شراب پيئڻ جا قاعدا",
-  "drinksHidalgos": "{count, plural, =1{1 گلاس پيئو} other{{count} گلاس پيئو}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 ڍڪ پيئو} other{{count} ڍڪ پيئو}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "پيئو!",
   "duplicateName": "هي نالو اڳ ۾ موجود آهي",
   "empty": "خالي",
   "enterName": "مهرباني ڪري نالو داخل ڪريو",
-  "everyoneDrinks": "سڀ پيئن!",
-  "everyoneFinishesDrink": "سڀ پنهنجو مشروب ختم ڪن!",
   "everyoneWins": "سڀ کٽن ٿا!",
   "firstPlayer": "پهريون رانديگر",
   "fortuneWheel": "قسمت جو ڦيٿو",
-  "frikiQuestionPenalty": "جنهن کي نئون جواب نه سُجهي يا جواب ورجائي، پنهنجو ڊرنڪ ختم ڪري",
   "game321Drink": "3، 2، 1...!",
   "gameBoardNotConfigured": "غلطي: بورڊ ترتيب نه ڏنو ويو",
   "gameDrinkRoulette": "روليٽي",
@@ -250,14 +217,6 @@
   "gameTruthDare": "سچ يا همت",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "مون ڪڏهن به... ناهي ڪيو",
-  "hidalgoCount": "{count, plural, =1{1 گلاس} other{{count} گلاس}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "وِجيٽ چالو ڪرڻ لاءِ ايپ هڪ ڀيرو کوليو",
   "horseRaceProgressA11y": "{suit}: {total} مان مرحلو {position}",
   "impostorTextAllImpostorsFound": "سڀ ڪوڙا مليا!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ووٽنگ جا نتيجا",
   "impostorTextVotingTie": "ٽائي: ڪو به ختم نه ڪيو ويو آهي.",
   "lastPlayer": "آخري رانديگر",
-  "losingTeamDrinks": "هارائيندڙ ٽيم پيئي ٿي",
   "managePlayers": "رانديگر سنڀاليو",
   "managePlayersButton": "رانديگر سنڀاليو",
   "manageTeam": "ٽيم سنڀاليو",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "سڀ جواب ڏين؛ گهٽ تعداد وارا پيئن",
   "preferenceTitle": "توهان ڪهڙو چونڊيندا؟",
   "previous": "اڳيون",
   "privacyOptionsTooltip": "رازداري جا اختيار",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "ٻيو درجن",
   "rouletteThirdDozen": "ٽيون درجن",
   "secondsRemaining": "سيڪنڊ باقي",
-  "selectedPlayerDrinks": "چونڊيل رانديگر پيئي",
-  "sipCount": "{count, plural, =1{1 ڍڪ} other{{count} ڍڪ}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ٽائمر ڇڏايو",
   "spinRoulette": "روليٽ ڦيرايو",
   "startRace": "ڊوڙ شروع ڪريو",
@@ -458,7 +406,6 @@
   "tapToSkip": "ڇڏڻ لاءِ ٽيپ ڪريو",
   "teams": "ٽيمون",
   "thanksForPlaying": "Wombo Combo کيڏڻ لاءِ مهرباني!",
-  "thoseWhoDidDrink": "جن اهو ڪيو آهي يا جن سان اهو ڪيو ويو آهي، اهي پيئن! 🍻",
   "timeUp": "وقت ختم!",
   "truthTitle": "سچ",
   "truthUpper": "سچ",
@@ -583,22 +530,6 @@
   "wait": "انتظار ڪريو...",
   "webLoadGamesFailed": "رانديون لوڊ نه ٿي سگھيون. پنھنجي ڪنيڪشن چيڪ ڪريو.",
   "whatDoYouPreferUpper": "توهان ڪهڙو چونڊيندا؟",
-  "winsHidalgosToDistribute": "{count, plural, =1{ورهاڻ لاءِ 1 گلاس کٽو} other{ورهاڻ لاءِ {count} گلاس کٽو}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ورهاڻ لاءِ 1 ڍڪ کٽو} other{ورهاڻ لاءِ {count} ڍڪ کٽو}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "مون ڪڏهن به... ناهي ڪيو",
   "rewardShop_reorderPlayers": "رانديگرن جي ترتيب بدلايو",
   "rewardShop_statistics": "راند جا انگ اکر",

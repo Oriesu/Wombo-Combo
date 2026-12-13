@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Odkrijte vsak ekipni izziv.",
   "achievementDescription_terrible_decisions_expert": "Odkrijte vsako grozno odločitev.",
   "achievementDescription_truth_seeker": "Odkrijte vsako resnico.",
-  "achievementDescription_wombo_combo_bottoms_up": "Odkrijte vsak poziv za pitje.",
   "achievementDescription_wombo_combo_champion": "Dokončajte igro Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Odkrijte vsako geek vprašanje.",
-  "achievementDescription_wombo_combo_rulebook": "Odkrijte vsako pravilo.",
   "achievementEasterEgg": "Skrito velikonočno jajce",
   "achievementsCount": "{completed} od {total} odklenjen",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Prvak ekipnega izziva",
   "achievementTitle_terrible_decisions_expert": "Strokovnjak za strašne odločitve",
   "achievementTitle_truth_seeker": "Resnica ali izziv: Iskalec resnice",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: na zdravje!",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Prvak",
   "achievementTitle_wombo_combo_geek": "Poznavalec Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Pravilnik",
   "add": "Dodaj",
   "addNamesHint": "Dodaj imena",
   "addNamesUnlockModes": "Dodajte igralce, da odklenete več načinov igre, izzivov in vprašanj",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Modra ekipa",
-  "boardModeNormal": "Običajno",
-  "boardModeWithAlcohol": "Z alkoholom",
   "bugReportAdditionalInfoHint": "Kaj se je zgodilo? Kaj ste pričakovali?",
   "bugReportAdditionalInfoLabel": "Dodatne informacije",
   "bugReportCategoryFunctionality": "Delovanje",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Pravilo",
   "changesSavedAutomatically": "Spremembe se shranjujejo samodejno",
-  "cheers": "Na zdravje 🍻",
   "choose": "Izberi:",
   "christmasGoodTeam": "Pridni otroci",
   "christmasNaughtyTeam": "Poredni otroci",
-  "communistRoundContent": "KOMUNISTIČNI KROG ☭, če mora en igralec piti, pijejo vsi",
-  "communistRoundTitle": "KOMUNISTIČNI KROG!",
   "congratulations": "Čestitke!",
   "continueButton": "Nadaljuj",
   "currentPlayers": "Trenutni igralci ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Odvržene karte",
   "drawCard": "Vleci karto",
-  "drinkActionTitle": "Pij!",
-  "drinkForEachMissing": "Pij za vsak manjkajoči odgovor",
-  "drinkingRules": "Pravila pitja",
-  "drinksHidalgos": "{count, plural, one{PIJE {count} KOZAREC} two{PIJE {count} KOZARCA} few{PIJE {count} KOZARCE} other{PIJE {count} KOZARCEV}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, one{PIJE {count} POŽIREK} two{PIJE {count} POŽIRKA} few{PIJE {count} POŽIRKE} other{PIJE {count} POŽIRKOV}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Pijača!",
   "duplicateName": "To ime že obstaja",
   "empty": "Prazno",
   "enterName": "Vnesite ime",
-  "everyoneDrinks": "Vsi pijejo!",
-  "everyoneFinishesDrink": "Vsi dokončajo svojo pijačo!",
   "everyoneWins": "Vsi zmagajo!",
   "firstPlayer": "Prvi igralec",
   "fortuneWheel": "Kolo sreče",
-  "frikiQuestionPenalty": "Kdor se ne spomni novega odgovora ali ponovi že povedano, izprazni kozarec",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Napaka: plošča ni konfigurirana",
   "gameDrinkRoulette": "Ruleta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Resnica ali izziv",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Nikoli še nisem",
-  "hidalgoCount": "{count, plural, one{{count} kozarec} two{{count} kozarca} few{{count} kozarci} other{{count} kozarcev}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Odpri aplikacijo enkrat, da aktiviraš gradnik",
   "horseRaceProgressA11y": "{suit}: etapa {position} od {total}",
   "impostorTextAllImpostorsFound": "Vsi sleparji so bili najdeni!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Rezultati glasovanja",
   "impostorTextVotingTie": "Izenačenje: nihče ni izločen.",
   "lastPlayer": "Zadnji igralec",
-  "losingTeamDrinks": "Ekipa, ki izgubi, pije",
   "managePlayers": "Upravljanje igralcev",
   "managePlayersButton": "Upravljaj igralce",
   "manageTeam": "Upravljaj ekipo",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Vsi odgovorijo, manjšina pije",
   "preferenceTitle": "Kaj bi raje?",
   "previous": "Prejšnji",
   "privacyOptionsTooltip": "Možnosti zasebnosti",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. ducat",
   "rouletteThirdDozen": "3. ducat",
   "secondsRemaining": "preostalih sekund",
-  "selectedPlayerDrinks": "Izbrani igralec pije",
-  "sipCount": "{count, plural, one{{count} požirek} two{{count} požirka} few{{count} požirki} other{{count} požirkov}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Preskoči časovnik",
   "spinRoulette": "Zavrti ruleto",
   "startRace": "Začni dirko",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tapni za preskok",
   "teams": "Ekipe",
   "thanksForPlaying": "Hvala, ker igraš Wombo Combo!",
-  "thoseWhoDidDrink": "Kdor je to naredil ali so to naredili njemu, pije! 🍻",
   "timeUp": "Čas je potekel!",
   "truthTitle": "Resnica",
   "truthUpper": "RESNICA",
@@ -583,22 +530,6 @@
   "wait": "Počakaj...",
   "webLoadGamesFailed": "Iger ni bilo mogoče naložiti. Preverite povezavo.",
   "whatDoYouPreferUpper": "KAJ BI RAJE?",
-  "winsHidalgosToDistribute": "{count, plural, one{OSVOJI {count} KOZAREC ZA RAZDELITEV} two{OSVOJI {count} KOZARCA ZA RAZDELITEV} few{OSVOJI {count} KOZARCE ZA RAZDELITEV} other{OSVOJI {count} KOZARCEV ZA RAZDELITEV}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, one{OSVOJI {count} POŽIREK ZA RAZDELITEV} two{OSVOJI {count} POŽIRKA ZA RAZDELITEV} few{OSVOJI {count} POŽIRKE ZA RAZDELITEV} other{OSVOJI {count} POŽIRKOV ZA RAZDELITEV}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "NIKOLI ŠE NISEM",
   "rewardShop_reorderPlayers": "Spremeni vrstni red igralcev",
   "rewardShop_statistics": "Statistika igre",

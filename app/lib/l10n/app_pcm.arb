@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "See all di team challenges.",
   "achievementDescription_terrible_decisions_expert": "See all di terrible decisions.",
   "achievementDescription_truth_seeker": "See all di truth questions.",
-  "achievementDescription_wombo_combo_bottoms_up": "See all di drinking tasks.",
   "achievementDescription_wombo_combo_champion": "Finish one Wombo Combo game.",
   "achievementDescription_wombo_combo_geek": "See all di geek questions.",
-  "achievementDescription_wombo_combo_rulebook": "See all di rules.",
   "achievementEasterEgg": "Easter egg wey dem hide",
   "achievementsCount": "{completed} out of {total} don open",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Oga for Team Challenges",
   "achievementTitle_terrible_decisions_expert": "Oga for Terrible Decisions",
   "achievementTitle_truth_seeker": "Truth or Dare: Person Wey Dey Find Truth",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Drink Am Finish",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Winner",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Sabi Person",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rule Book",
   "add": "Add am",
   "addNamesHint": "Put names here",
   "addNamesUnlockModes": "Add players make more game modes, challenges and questions open",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Blue team",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "With drink wey get alcohol",
   "bugReportAdditionalInfoHint": "Wetin happen? Wetin you expect make happen?",
   "bugReportAdditionalInfoLabel": "More information",
   "bugReportCategoryFunctionality": "How e dey work",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Wetin you must do",
   "changesSavedAutomatically": "Changes dey save by themselves",
-  "cheers": "Make we raise glass 🍻",
   "choose": "Pick one:",
   "christmasGoodTeam": "Good pikin dem",
   "christmasNaughtyTeam": "Stubborn pikin dem",
-  "communistRoundContent": "COMMUNIST ROUND ☭: if one player must drink, everybody drink",
-  "communistRoundTitle": "NA EVERYBODY ROUND!",
   "congratulations": "Congrats!",
   "continueButton": "Go on",
   "currentPlayers": "Players now ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Cards wey dem throw",
   "drawCard": "Pick card",
-  "drinkActionTitle": "Drink am!",
-  "drinkForEachMissing": "Drink for every one wey you miss",
-  "drinkingRules": "Rules for how to drink",
-  "drinksHidalgos": "{count, plural, =1{DRINK ONE GLASS} other{DRINK {count} GLASS}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{TAKE ONE SIP} other{TAKE {count} SIP}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Drink am!",
   "duplicateName": "Dis name don already dey",
   "empty": "E empty",
   "enterName": "Abeg put name",
-  "everyoneDrinks": "Everybody drink!",
-  "everyoneFinishesDrink": "Everybody finish dia drink!",
   "everyoneWins": "Everybody win!",
   "firstPlayer": "First player",
   "fortuneWheel": "Luck Wheel",
-  "frikiQuestionPenalty": "Anybody wey no fit think of another one, or repeat one, finish im drink",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Error: Dem never set up di board",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Talk True or Take Dare",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "I never ever",
-  "hidalgoCount": "{count, plural, =1{One glass} other{{count} glass}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Open di app one time to activate di widget",
   "horseRaceProgressA11y": "{suit}: stage {position} out of {total}",
   "impostorTextAllImpostorsFound": "Una don find all the pretenders!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Voting result",
   "impostorTextVotingTie": "Na draw: nobody go comot.",
   "lastPlayer": "Last player",
-  "losingTeamDrinks": "Di team wey lose go drink",
   "managePlayers": "Manage players",
   "managePlayersButton": "Manage players",
   "manageTeam": "Arrange your team",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Everybody answer; di minority drink",
   "preferenceTitle": "Which one you go rather?",
   "previous": "Go back one",
   "privacyOptionsTooltip": "Privacy choices",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2nd dozen",
   "rouletteThirdDozen": "3rd dozen",
   "secondsRemaining": "seconds remain",
-  "selectedPlayerDrinks": "Di player wey dem choose drink",
-  "sipCount": "{count, plural, =1{One sip} other{{count} sip}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Skip timer",
   "spinRoulette": "Spin roulette",
   "startRace": "Make race start",
@@ -458,7 +406,6 @@
   "tapToSkip": "Press here to skip am",
   "teams": "Groups",
   "thanksForPlaying": "Thank you as you play Wombo Combo!",
-  "thoseWhoDidDrink": "People wey don do am or wey person don do am to, make dem drink! 🍻",
   "timeUp": "Time don finish!",
   "truthTitle": "Talk true",
   "truthUpper": "TALK TRUE",
@@ -583,22 +530,6 @@
   "wait": "Wait small...",
   "webLoadGamesFailed": "E no fit load di games. Check your network.",
   "whatDoYouPreferUpper": "WHICH ONE YOU GO RATHER?",
-  "winsHidalgosToDistribute": "{count, plural, =1{WIN 1 GLASS TO GIVE PERSON} other{WIN {count} GLASSES TO GIVE PEOPLE}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{WIN 1 SIP TO GIVE PERSON} other{WIN {count} SIPS TO GIVE PEOPLE}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "I NEVER EVER",
   "rewardShop_reorderPlayers": "Change how players line up",
   "rewardShop_statistics": "Game record",

@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "اكتشاف كل التحدي الفريق.",
   "achievementDescription_terrible_decisions_expert": "اكتشاف كل قرار رهيب.",
   "achievementDescription_truth_seeker": "اكتشاف كل الحقيقة.",
-  "achievementDescription_wombo_combo_bottoms_up": "اكتشاف كل موجه الشرب.",
   "achievementDescription_wombo_combo_champion": "أنهي لعبة Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "اكتشاف كل سؤال المهوس.",
-  "achievementDescription_wombo_combo_rulebook": "اكتشف كل قاعدة.",
   "achievementEasterEgg": "بيضة فصح مخفية",
   "achievementsCount": "تم فتح {completed} من أصل {total} إنجازًا",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "بطل تحدي الفريق",
   "achievementTitle_terrible_decisions_expert": "خبير القرارات الرهيبة",
   "achievementTitle_truth_seeker": "الحقيقة أو الجرأة: الباحث عن الحقيقة",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo : من الأسفل إلى الأعلى",
   "achievementTitle_wombo_combo_champion": "Wombo Combo بطل",
   "achievementTitle_wombo_combo_geek": "Wombo Combo المهوس",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo كتاب القواعد",
   "add": "إضافة",
   "addNamesHint": "إضافة أسماء",
   "addNamesUnlockModes": "أضف لاعبين لفتح المزيد من أوضاع اللعب والتحديات والأسئلة",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "الفريق الأزرق",
-  "boardModeNormal": "عادي",
-  "boardModeWithAlcohol": "مع الكحول",
   "bugReportAdditionalInfoHint": "ماذا حدث؟ ماذا كنت تتوقع أن يحدث؟",
   "bugReportAdditionalInfoLabel": "معلومات إضافية",
   "bugReportCategoryFunctionality": "الوظائف",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "قاعدة",
   "changesSavedAutomatically": "يتم حفظ التغييرات تلقائيًا",
-  "cheers": "في صحتكم 🍻",
   "choose": "اختر:",
   "christmasGoodTeam": "الأطفال الطيبون",
   "christmasNaughtyTeam": "الأطفال المشاغبون",
-  "communistRoundContent": "جولة شيوعية ☭، إذا كان على لاعب أن يشرب، يشرب الجميع",
-  "communistRoundTitle": "جولة شيوعية!",
   "congratulations": "تهانينا!",
   "continueButton": "متابعة",
   "currentPlayers": "اللاعبون الحاليون ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "الأوراق المستبعدة",
   "drawCard": "اسحب بطاقة",
-  "drinkActionTitle": "اشرب!",
-  "drinkForEachMissing": "اشرب عن كل إجابة ناقصة",
-  "drinkingRules": "قواعد شرب الكحول",
-  "drinksHidalgos": "{count, plural, =1{يشرب كأسًا واحدًا} =2{يشرب كأسين} few{يشرب {count} كؤوس} many{يشرب {count} كأسًا} other{يشرب {count} كأس}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{يشرب رشفة واحدة} =2{يشرب رشفتين} few{يشرب {count} رشفات} many{يشرب {count} رشفة} other{يشرب {count} رشفة}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "مشروب!",
   "duplicateName": "هذا الاسم موجود بالفعل",
   "empty": "فارغ",
   "enterName": "يرجى إدخال اسم",
-  "everyoneDrinks": "الجميع يشرب!",
-  "everyoneFinishesDrink": "الجميع ينهي مشروبه!",
   "everyoneWins": "الجميع يفوز!",
   "firstPlayer": "اللاعب الأول",
   "fortuneWheel": "عجلة الحظ",
-  "frikiQuestionPenalty": "من لا يجد إجابة جديدة أو يكرر إجابة سابقة يُنهي مشروبه.",
   "game321Drink": "3، 2، 1...!",
   "gameBoardNotConfigured": "خطأ: لم يتم تكوين اللوحة",
   "gameDrinkRoulette": "الروليت",
@@ -250,14 +217,6 @@
   "gameTruthDare": "صراحة أم تحدي",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "لم أفعل أبدًا",
-  "hidalgoCount": "{count, plural, =1{كأس واحد} =2{كأسان} few{{count} كؤوس} many{{count} كأسًا} other{{count} كأس}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "افتح التطبيق مرة واحدة لتفعيل الويدجت",
   "horseRaceProgressA11y": "{suit}: المرحلة {position} من {total}",
   "impostorTextAllImpostorsFound": "تم العثور على جميع المحتالين!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "نتائج التصويت",
   "impostorTextVotingTie": "التعادل: لا يتم القضاء على أحد.",
   "lastPlayer": "اللاعب الأخير",
-  "losingTeamDrinks": "الفريق الخاسر يشرب",
   "managePlayers": "إدارة اللاعبين",
   "managePlayersButton": "إدارة اللاعبين",
   "manageTeam": "إدارة الفريق",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "الجميع يجيب، والأقلية تشرب",
   "preferenceTitle": "ماذا تفضل؟",
   "previous": "السابق",
   "privacyOptionsTooltip": "خيارات الخصوصية",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "الدزينة الثانية",
   "rouletteThirdDozen": "الدزينة الثالثة",
   "secondsRemaining": "ثوانٍ متبقية",
-  "selectedPlayerDrinks": "اللاعب المختار يشرب",
-  "sipCount": "{count, plural, =1{رشفة واحدة} =2{رشفتان} few{{count} رشفات} many{{count} رشفة} other{{count} رشفة}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "تخطي المؤقت",
   "spinRoulette": "تدوير الروليت",
   "startRace": "ابدأ السباق",
@@ -458,7 +406,6 @@
   "tapToSkip": "اضغط للتخطي",
   "teams": "الفرق",
   "thanksForPlaying": "شكرًا للعب Wombo Combo!",
-  "thoseWhoDidDrink": "من سبق له فعل ذلك أو فُعل به يشرب! 🍻",
   "timeUp": "انتهى الوقت!",
   "truthTitle": "صراحة",
   "truthUpper": "صراحة",
@@ -583,22 +530,6 @@
   "wait": "انتظر...",
   "webLoadGamesFailed": "لا يمكن تحميل الألعاب. تحقق من اتصالك.",
   "whatDoYouPreferUpper": "ماذا تفضل؟",
-  "winsHidalgosToDistribute": "{count, plural, =1{يفوز بكأس واحد ليوزعه} =2{يفوز بكأسين ليوزعهما} few{يفوز بـ{count} كؤوس ليوزعها} many{يفوز بـ{count} كأسًا ليوزعها} other{يفوز بـ{count} كأس ليوزعه}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{يفوز برشفة واحدة ليوزعها} =2{يفوز برشفتين ليوزعهما} few{يفوز بـ{count} رشفات ليوزعها} many{يفوز بـ{count} رشفة ليوزعها} other{يفوز بـ{count} رشفة ليوزعها}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "لم أفعل أبدًا",
   "rewardShop_reorderPlayers": "إعادة ترتيب اللاعبين",
   "rewardShop_statistics": "إحصائيات اللعبة",

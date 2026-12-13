@@ -1,0 +1,72 @@
+{
+  "@@locale": "sr",
+  "achievementDescription_wombo_combo_bottoms_up": "Откријте сваки упит за пиће.",
+  "achievementDescription_wombo_combo_rulebook": "Откријте свако правило.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Боттомс Уп",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Правилник",
+  "boardModeNormal": "Нормално",
+  "boardModeWithAlcohol": "Са алкохолом",
+  "cellRuleTitle": "Правило",
+  "cheers": "Живели 🍻",
+  "communistRoundContent": "КОМУНИСТИЧКА РУНДА ☭, ако један играч мора да пије, пију сви",
+  "communistRoundTitle": "КОМУНИСТИЧКА РУНДА!",
+  "drinkActionTitle": "Пиј!",
+  "drinkForEachMissing": "Пиј за сваки пропуштени одговор",
+  "drinkingRules": "Правила пијења",
+  "drinksHidalgos": "{count, plural, one{ПИЈЕ {count} ЧАШУ} few{ПИЈЕ {count} ЧАШЕ} other{ПИЈЕ {count} ЧАША}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, one{ПИЈЕ {count} ГУТЉАЈ} few{ПИЈЕ {count} ГУТЉАЈА} other{ПИЈЕ {count} ГУТЉАЈА}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Пиће!",
+  "everyoneDrinks": "Сви пију!",
+  "everyoneFinishesDrink": "Сви допијају своје пиће!",
+  "frikiQuestionPenalty": "Ко не зна даље или понови нешто, испија чашу",
+  "hidalgoCount": "{count, plural, one{{count} чаша} few{{count} чаше} other{{count} чаша}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Екипа која изгуби пије",
+  "preferenceExplanation": "Сви одговарају, мањина пије",
+  "selectedPlayerDrinks": "Изабрани играч пије",
+  "sipCount": "{count, plural, one{{count} гутљај} few{{count} гутљаја} other{{count} гутљаја}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ко је то урадио или коме су то урадили, пије! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, one{ОСВАЈА {count} ЧАШУ ЗА ПОДЕЛУ} few{ОСВАЈА {count} ЧАШЕ ЗА ПОДЕЛУ} other{ОСВАЈА {count} ЧАША ЗА ПОДЕЛУ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, one{ОСВАЈА {count} ГУТЉАЈ ЗА ПОДЕЛУ} few{ОСВАЈА {count} ГУТЉАЈА ЗА ПОДЕЛУ} other{ОСВАЈА {count} ГУТЉАЈА ЗА ПОДЕЛУ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

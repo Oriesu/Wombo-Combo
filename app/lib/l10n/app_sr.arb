@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Откријте сваки тимски изазов.",
   "achievementDescription_terrible_decisions_expert": "Откријте сваку страшну одлуку.",
   "achievementDescription_truth_seeker": "Откријте сваку истину.",
-  "achievementDescription_wombo_combo_bottoms_up": "Откријте сваки упит за пиће.",
   "achievementDescription_wombo_combo_champion": "Завршите игру Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Откријте свако штреберско питање.",
-  "achievementDescription_wombo_combo_rulebook": "Откријте свако правило.",
   "achievementEasterEgg": "Скривено ускршње јаје",
   "achievementsCount": "{completed} од {total} откључано",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Шампион тимског изазова",
   "achievementTitle_terrible_decisions_expert": "Експерт за страшне одлуке",
   "achievementTitle_truth_seeker": "Истина или изазов: Трагач за истином",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Боттомс Уп",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Цхампион",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Геек",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Правилник",
   "add": "Додај",
   "addNamesHint": "Додај имена",
   "addNamesUnlockModes": "Додајте играче да откључате више режима, изазова и питања",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Плави тим",
-  "boardModeNormal": "Нормално",
-  "boardModeWithAlcohol": "Са алкохолом",
   "bugReportAdditionalInfoHint": "Шта се догодило? Шта сте очекивали?",
   "bugReportAdditionalInfoLabel": "Додатне информације",
   "bugReportCategoryFunctionality": "Функционисање",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Правило",
   "changesSavedAutomatically": "Промене се аутоматски чувају",
-  "cheers": "Живели 🍻",
   "choose": "Изабери:",
   "christmasGoodTeam": "Добра деца",
   "christmasNaughtyTeam": "Несташна деца",
-  "communistRoundContent": "КОМУНИСТИЧКА РУНДА ☭, ако један играч мора да пије, пију сви",
-  "communistRoundTitle": "КОМУНИСТИЧКА РУНДА!",
   "congratulations": "Честитамо!",
   "continueButton": "Настави",
   "currentPlayers": "Тренутни играчи ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Одбачене карте",
   "drawCard": "Извуци карту",
-  "drinkActionTitle": "Пиј!",
-  "drinkForEachMissing": "Пиј за сваки пропуштени одговор",
-  "drinkingRules": "Правила пијења",
-  "drinksHidalgos": "{count, plural, one{ПИЈЕ {count} ЧАШУ} few{ПИЈЕ {count} ЧАШЕ} other{ПИЈЕ {count} ЧАША}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, one{ПИЈЕ {count} ГУТЉАЈ} few{ПИЈЕ {count} ГУТЉАЈА} other{ПИЈЕ {count} ГУТЉАЈА}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Пиће!",
   "duplicateName": "Ово име већ постоји",
   "empty": "Празно",
   "enterName": "Унесите име",
-  "everyoneDrinks": "Сви пију!",
-  "everyoneFinishesDrink": "Сви допијају своје пиће!",
   "everyoneWins": "Сви побеђују!",
   "firstPlayer": "Први играч",
   "fortuneWheel": "Точак среће",
-  "frikiQuestionPenalty": "Ко не зна даље или понови нешто, испија чашу",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Грешка: плоча није конфигурисана",
   "gameDrinkRoulette": "Рулетка",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Истина или изазов",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Никад нисам",
-  "hidalgoCount": "{count, plural, one{{count} чаша} few{{count} чаше} other{{count} чаша}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Отвори апликацију једном да активираш виџет",
   "horseRaceProgressA11y": "{suit}: етапа {position} од {total}",
   "impostorTextAllImpostorsFound": "Сви преваранти су пронађени!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Резултати гласања",
   "impostorTextVotingTie": "Нерешено: нико није елиминисан.",
   "lastPlayer": "Последњи играч",
-  "losingTeamDrinks": "Екипа која изгуби пије",
   "managePlayers": "Управљање играчима",
   "managePlayersButton": "Управљај играчима",
   "manageTeam": "Управљај тимом",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Сви одговарају, мањина пије",
   "preferenceTitle": "Шта би радије?",
   "previous": "Претходни",
   "privacyOptionsTooltip": "Опције приватности",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. туце",
   "rouletteThirdDozen": "3. туце",
   "secondsRemaining": "секунди преостало",
-  "selectedPlayerDrinks": "Изабрани играч пије",
-  "sipCount": "{count, plural, one{{count} гутљај} few{{count} гутљаја} other{{count} гутљаја}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Прескочи тајмер",
   "spinRoulette": "Заврти рулет",
   "startRace": "Покрени трку",
@@ -458,7 +406,6 @@
   "tapToSkip": "Додирни за прескакање",
   "teams": "Тимови",
   "thanksForPlaying": "Хвала што играш Wombo Combo!",
-  "thoseWhoDidDrink": "Ко је то урадио или коме су то урадили, пије! 🍻",
   "timeUp": "Време је истекло!",
   "truthTitle": "Истина",
   "truthUpper": "ИСТИНА",
@@ -583,22 +530,6 @@
   "wait": "Сачекај...",
   "webLoadGamesFailed": "Није могуће учитати игре. Проверите своју везу.",
   "whatDoYouPreferUpper": "ШТА БИ РАДИЈЕ?",
-  "winsHidalgosToDistribute": "{count, plural, one{ОСВАЈА {count} ЧАШУ ЗА ПОДЕЛУ} few{ОСВАЈА {count} ЧАШЕ ЗА ПОДЕЛУ} other{ОСВАЈА {count} ЧАША ЗА ПОДЕЛУ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, one{ОСВАЈА {count} ГУТЉАЈ ЗА ПОДЕЛУ} few{ОСВАЈА {count} ГУТЉАЈА ЗА ПОДЕЛУ} other{ОСВАЈА {count} ГУТЉАЈА ЗА ПОДЕЛУ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "НИКАД НИСАМ",
   "rewardShop_reorderPlayers": "Промени редослед играча",
   "rewardShop_statistics": "Статистика игре",

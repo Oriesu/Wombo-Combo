@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Objavte každú tímovú výzvu.",
   "achievementDescription_terrible_decisions_expert": "Objavte každé hrozné rozhodnutie.",
   "achievementDescription_truth_seeker": "Objavte každú pravdu.",
-  "achievementDescription_wombo_combo_bottoms_up": "Objavte každú výzvu na pitie.",
   "achievementDescription_wombo_combo_champion": "Dokončite hru Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Objavte každú geek otázku.",
-  "achievementDescription_wombo_combo_rulebook": "Objavte každé pravidlo.",
   "achievementEasterEgg": "Ukryté veľkonočné vajíčko",
   "achievementsCount": "{completed} z {total} odomknuté",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Šampión tímových výziev",
   "achievementTitle_terrible_decisions_expert": "Expert na hrozné rozhodnutia",
   "achievementTitle_truth_seeker": "Pravda alebo výzva: hľadač pravdy",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Dno hore",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Šampión",
   "achievementTitle_wombo_combo_geek": "Nadšenec do Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Pravidlá",
   "add": "Pridať",
   "addNamesHint": "Pridať mená",
   "addNamesUnlockModes": "Pridajte hráčov a odomknite ďalšie režimy, výzvy a otázky",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Modrý tím",
-  "boardModeNormal": "Normálny",
-  "boardModeWithAlcohol": "S alkoholom",
   "bugReportAdditionalInfoHint": "Čo sa stalo? Čo ste očakávali?",
   "bugReportAdditionalInfoLabel": "Ďalšie informácie",
   "bugReportCategoryFunctionality": "Funkčnosť",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Pravidlo",
   "changesSavedAutomatically": "Zmeny sa ukladajú automaticky",
-  "cheers": "Na zdravie 🍻",
   "choose": "Vyber:",
   "christmasGoodTeam": "Poslušné deti",
   "christmasNaughtyTeam": "Neposlušné deti",
-  "communistRoundContent": "KOMUNISTICKÉ KOLO ☭, ak má jeden hráč piť, pijú všetci",
-  "communistRoundTitle": "KOMUNISTICKÉ KOLO!",
   "congratulations": "Gratulujeme!",
   "continueButton": "Pokračovať",
   "currentPlayers": "Aktuálni hráči ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Odhodené",
   "drawCard": "Potiahnuť kartu",
-  "drinkActionTitle": "Pijeme!",
-  "drinkForEachMissing": "Pi za každú chýbajúcu odpoveď",
-  "drinkingRules": "Pravidlá pitia",
-  "drinksHidalgos": "{count, plural, =1{PIJE 1 POHÁR} few{PIJE {count} POHÁRE} other{PIJE {count} POHÁROV}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{PIJE 1 DÚŠOK} few{PIJE {count} DÚŠKY} other{PIJE {count} DÚŠKOV}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Nápoj!",
   "duplicateName": "Toto meno už existuje",
   "empty": "Prázdne",
   "enterName": "Zadajte meno",
-  "everyoneDrinks": "Všetci pijú!",
-  "everyoneFinishesDrink": "Všetci dopijú svoj nápoj!",
   "everyoneWins": "Všetci vyhrávajú!",
   "firstPlayer": "Prvý hráč",
   "fortuneWheel": "Koleso šťastia",
-  "frikiQuestionPenalty": "Kto si nespomenie na nič nové alebo niečo zopakuje, vypije pohár do dna",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Chyba: Doska nie je nakonfigurovaná",
   "gameDrinkRoulette": "Ruleta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Pravda alebo výzva",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Nikdy som",
-  "hidalgoCount": "{count, plural, =1{1 pohár} few{{count} poháre} other{{count} pohárov}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Otvor aplikáciu raz, aby sa widget aktivoval",
   "horseRaceProgressA11y": "{suit}: etapa {position} z {total}",
   "impostorTextAllImpostorsFound": "Všetci podvodníci sa našli!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Výsledky hlasovania",
   "impostorTextVotingTie": "Kravata: nikto nie je vylúčený.",
   "lastPlayer": "Posledný hráč",
-  "losingTeamDrinks": "Porazený tím pije",
   "managePlayers": "Správa hráčov",
   "managePlayersButton": "Spravovať hráčov",
   "manageTeam": "Spravovať tím",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Všetci odpovedia, menšina pije",
   "preferenceTitle": "Čo by si radšej?",
   "previous": "Predchádzajúci",
   "privacyOptionsTooltip": "Možnosti ochrany osobných údajov",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. tucet",
   "rouletteThirdDozen": "3. tucet",
   "secondsRemaining": "sekúnd zostáva",
-  "selectedPlayerDrinks": "Vybraný hráč pije",
-  "sipCount": "{count, plural, =1{1 dúšok} few{{count} dúšky} other{{count} dúškov}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Preskočiť časovač",
   "spinRoulette": "Roztočiť ruletu",
   "startRace": "Spustiť dostih",
@@ -458,7 +406,6 @@
   "tapToSkip": "Ťukni a preskoč",
   "teams": "Tímy",
   "thanksForPlaying": "Vďaka, že hráš Wombo Combo!",
-  "thoseWhoDidDrink": "Kto to urobil alebo komu to niekto urobil, pije! 🍻",
   "timeUp": "Čas vypršal!",
   "truthTitle": "Pravda",
   "truthUpper": "PRAVDA",
@@ -583,22 +530,6 @@
   "wait": "Počkaj...",
   "webLoadGamesFailed": "Hry sa nepodarilo načítať. Skontrolujte pripojenie.",
   "whatDoYouPreferUpper": "ČO BY SI RADŠEJ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{VYHRÁVA 1 POHÁR NA ROZDANIE} few{VYHRÁVA {count} POHÁRE NA ROZDANIE} other{VYHRÁVA {count} POHÁROV NA ROZDANIE}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{VYHRÁVA 1 DÚŠOK NA ROZDANIE} few{VYHRÁVA {count} DÚŠKY NA ROZDANIE} other{VYHRÁVA {count} DÚŠKOV NA ROZDANIE}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "NIKDY SOM",
   "rewardShop_reorderPlayers": "Zmeniť poradie hráčov",
   "rewardShop_statistics": "Štatistiky hry",

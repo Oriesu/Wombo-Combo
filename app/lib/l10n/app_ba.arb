@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Һәр команда һынауын асыу.",
   "achievementDescription_terrible_decisions_expert": "Һәр ҡот осҡос ҡарарҙы асып ҡарағыҙ.",
   "achievementDescription_truth_seeker": "Һәр хәҡиҡәтте асығыҙ.",
-  "achievementDescription_wombo_combo_bottoms_up": "Һәр эскән өндәүҙе асып.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo уйынын тамамлағыҙ.",
   "achievementDescription_wombo_combo_geek": "Һәр гик һорауын асып.",
-  "achievementDescription_wombo_combo_rulebook": "Һәр ҡағиҙәне асығыҙ.",
   "achievementEasterEgg": "Йәшерелгән Пасха йомортҡаһы",
   "achievementsCount": "{completed} {total} блокировкаһыҙ",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Команда чемпионы",
   "achievementTitle_terrible_decisions_expert": "Ҡот осҡос ҡарарҙар эксперты",
   "achievementTitle_truth_seeker": "Дөрөҫлөк йәки ҡыйыулыҡ: Дөрөҫлөк эҙләүсе",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Төптән өҫкә",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Чемпион",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Гик",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Ҡағиҙәләр китабы",
   "add": "Өҫтәү",
   "addNamesHint": "Исемдәр өҫтәү",
   "addNamesUnlockModes": "Күберәк режим, һынау һәм һорауҙар асыу өсөн уйынсылар өҫтәгеҙ",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Күк команда",
-  "boardModeNormal": "Ғәҙәти",
-  "boardModeWithAlcohol": "Алкоголь менән",
   "bugReportAdditionalInfoHint": "Нимә булды? Нимә булыр тип көткәйнегеҙ?",
   "bugReportAdditionalInfoLabel": "Өҫтәмә мәғлүмәт",
   "bugReportCategoryFunctionality": "Функциональ",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Ҡағиҙә",
   "changesSavedAutomatically": "Үҙгәрештәр автоматик һаҡлана",
-  "cheers": "Һаулыҡҡа 🍻",
   "choose": "Һайла:",
   "christmasGoodTeam": "Яҡшы балалар",
   "christmasNaughtyTeam": "Шаян балалар",
-  "communistRoundContent": "КОММУНИСТИК РАУНД ☭: бер уйынсы эсергә тейеш булһа, бөтәһе лә эсә",
-  "communistRoundTitle": "КОММУНИСТИК РАУНД!",
   "congratulations": "Ҡотлайбыҙ!",
   "continueButton": "Дауам итеү",
   "currentPlayers": "Хәҙерге уйынсылар ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Ташланған карталар",
   "drawCard": "Карта алырға",
-  "drinkActionTitle": "Эсеп бөтөр!",
-  "drinkForEachMissing": "Әйтелмәй ҡалған һәр береһе өсөн эс",
-  "drinkingRules": "Эсемлек эсеү ҡағиҙәләре",
-  "drinksHidalgos": "{count, plural, =1{1 СТАКАН ЭС} other{{count} СТАКАН ЭС}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 ЙОТОМ ЭС} other{{count} ЙОТОМ ЭС}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Эс!",
   "duplicateName": "Был исем инде бар",
   "empty": "Буш",
   "enterName": "Зинһар, исем индерегеҙ",
-  "everyoneDrinks": "Бөтәһе лә эсә!",
-  "everyoneFinishesDrink": "Бөтәһе лә эсемлеген бөтөрә!",
   "everyoneWins": "Бөтәһе лә еңә!",
   "firstPlayer": "Беренсе уйынсы",
   "fortuneWheel": "Фортуна тәгәрмәсе",
-  "frikiQuestionPenalty": "Яуап таба алмаған йәки ҡабатлаған кеше үҙ эсемлеген эсеп бөтөрә.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Хата: плата конфигурацияланмаған",
   "gameDrinkRoulette": "Рулетка",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Дөрөҫлөк йәки батырлыҡ",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Мин бер ҡасан да... эшләмәнем",
-  "hidalgoCount": "{count, plural, =1{1 стакан} other{{count} стакан}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Виджетты әүҙемләштереү өсөн ҡушымтаны бер тапҡыр асығыҙ",
   "horseRaceProgressA11y": "{suit}: {total} этаптың {position}-сеһе",
   "impostorTextAllImpostorsFound": "Бөтә алдаҡсылар ҙа табылған!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Тауыш биреү һөҙөмтәләре .",
   "impostorTextVotingTie": "Галстук: бер кем дә сығарылмай.",
   "lastPlayer": "Һуңғы уйынсы",
-  "losingTeamDrinks": "Еңелгән команда эсә",
   "managePlayers": "Уйынсылар менән идара итеү",
   "managePlayersButton": "Уйынсылар менән идара итеү",
   "manageTeam": "Команда менән идара итеү",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Бөтәһе лә яуап бирә; аҙсылыҡ эсә",
   "preferenceTitle": "Һин нимәне һайлар инең?",
   "previous": "Алдағы",
   "privacyOptionsTooltip": "Йәшеренлек варианттары",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-се тиҫтә",
   "rouletteThirdDozen": "3-сө тиҫтә",
   "secondsRemaining": "секунд ҡалды",
-  "selectedPlayerDrinks": "Һайланған уйынсы эсә",
-  "sipCount": "{count, plural, =1{1 йотом} other{{count} йотом}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Таймерҙы үткәреп ебәреү",
   "spinRoulette": "Рулетканы әйләндереү",
   "startRace": "Сабышты башларға",
@@ -458,7 +406,6 @@
   "tapToSkip": "Үткәреп ебәреү өсөн баҫ",
   "teams": "Командалар",
   "thanksForPlaying": "Wombo Combo уйнағанығыҙ өсөн рәхмәт!",
-  "thoseWhoDidDrink": "Быны ЭШЛӘГӘНДӘР эсә! 🍻",
   "timeUp": "Ваҡыт бөттө!",
   "truthTitle": "Дөрөҫлөк",
   "truthUpper": "ДӨРӨҪЛӨК",
@@ -583,22 +530,6 @@
   "wait": "Көт...",
   "webLoadGamesFailed": "Уйындарҙы тейәй алманы. Тоташыуығыҙҙы тикшерегеҙ.",
   "whatDoYouPreferUpper": "ҺИН НИМӘНЕ ҺАЙЛАР ИНЕҢ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{БИРЕҮ ӨСӨН 1 СТАКАН ОТ} other{БИРЕҮ ӨСӨН {count} СТАКАН ОТ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{БИРЕҮ ӨСӨН 1 ЙОТОМ ОТ} other{БИРЕҮ ӨСӨН {count} ЙОТОМ ОТ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "МИН БЕР ҠАСАН ДА... ЭШЛӘМӘНЕМ",
   "rewardShop_reorderPlayers": "Уйынсыларҙың тәртибен үҙгәртеү",
   "rewardShop_statistics": "Уйын статистикаһы",

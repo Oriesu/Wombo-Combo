@@ -1,0 +1,72 @@
+{
+  "@@locale": "tg",
+  "achievementDescription_wombo_combo_bottoms_up": "Ҳар як пешниҳоди нӯшокиро кашф кунед.",
+  "achievementDescription_wombo_combo_rulebook": "Ҳар як қоидаро кашф кунед.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Поён боло",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Китоби Қоида",
+  "boardModeNormal": "Муқаррарӣ",
+  "boardModeWithAlcohol": "Бо машрубот",
+  "cellRuleTitle": "Қоида",
+  "cheers": "Саломатӣ 🍻",
+  "communistRoundContent": "ДАВРИ КОММУНИСТӢ ☭: агар як бозингар бояд бинӯшад, ҳама менӯшанд",
+  "communistRoundTitle": "ДАВРИ КОММУНИСТӢ!",
+  "drinkActionTitle": "То охир нӯш!",
+  "drinkForEachMissing": "Барои ҳар чизи нагуфтаат бинӯш",
+  "drinkingRules": "Қоидаҳои нӯшидани машрубот",
+  "drinksHidalgos": "{count, plural, =1{1 ИСТАКОН НӮШ} other{{count} ИСТАКОН НӮШ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ҚУЛТ НӮШ} other{{count} ҚУЛТ НӮШ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Нӯш!",
+  "everyoneDrinks": "Ҳама менӯшанд!",
+  "everyoneFinishesDrink": "Ҳама нӯшокиашонро тамом мекунанд!",
+  "frikiQuestionPenalty": "Касе, ки дигар чизе ба ёдаш наояд ё ҷавобро такрор кунад, нӯшокиашро то охир менӯшад",
+  "hidalgoCount": "{count, plural, =1{1 истакон} other{{count} истакон}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Дастаи мағлуб менӯшад",
+  "preferenceExplanation": "Ҳама ҷавоб медиҳанд, ақаллият менӯшад",
+  "selectedPlayerDrinks": "Бозингари интихобшуда менӯшад",
+  "sipCount": "{count, plural, =1{1 қулт} other{{count} қулт}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Онҳое, ки ин корро кардаанд ё нисбаташон анҷом дода шудааст, менӯшанд! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{1 ИСТАКОН БАРОИ ТАҚСИМ БУРДӢ} other{{count} ИСТАКОН БАРОИ ТАҚСИМ БУРДӢ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{1 ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ} other{{count} ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

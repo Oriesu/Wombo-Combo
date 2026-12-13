@@ -1,0 +1,72 @@
+{
+  "@@locale": "el",
+  "achievementDescription_wombo_combo_bottoms_up": "Ανακαλύψτε κάθε προτροπή για κατανάλωση.",
+  "achievementDescription_wombo_combo_rulebook": "Ανακαλύψτε κάθε κανόνα.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Κάτω επάνω",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Κανονισμός",
+  "boardModeNormal": "Κανονικό",
+  "boardModeWithAlcohol": "Με αλκοόλ",
+  "cellRuleTitle": "Κανόνας",
+  "cheers": "Στην υγειά μας 🍻",
+  "communistRoundContent": "ΚΟΜΜΟΥΝΙΣΤΙΚΟΣ ΓΥΡΟΣ ☭, αν ένας παίκτης πρέπει να πιει, πίνουν όλοι",
+  "communistRoundTitle": "ΚΟΜΜΟΥΝΙΣΤΙΚΟΣ ΓΥΡΟΣ!",
+  "drinkActionTitle": "Πιες!",
+  "drinkForEachMissing": "Πιες για κάθε απάντηση που λείπει",
+  "drinkingRules": "Κανόνες ποτού",
+  "drinksHidalgos": "{count, plural, =1{ΠΙΝΕΙ 1 ΠΟΤΗΡΙ} other{ΠΙΝΕΙ {count} ΠΟΤΗΡΙΑ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ΠΙΝΕΙ 1 ΓΟΥΛΙΑ} other{ΠΙΝΕΙ {count} ΓΟΥΛΙΕΣ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ποτό!",
+  "everyoneDrinks": "Όλοι πίνουν!",
+  "everyoneFinishesDrink": "Όλοι τελειώνουν το ποτό τους!",
+  "frikiQuestionPenalty": "Όποιος δεν βρίσκει απάντηση ή επαναλαμβάνει, τελειώνει το ποτό του",
+  "hidalgoCount": "{count, plural, =1{1 ποτήρι} other{{count} ποτήρια}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Η ομάδα που χάνει πίνει",
+  "preferenceExplanation": "Όλοι απαντούν, η μειοψηφία πίνει",
+  "selectedPlayerDrinks": "Ο επιλεγμένος παίκτης πίνει",
+  "sipCount": "{count, plural, =1{1 γουλιά} other{{count} γουλιές}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Όσοι το έχουν κάνει ή τους το έχουν κάνει, πίνουν! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ΚΕΡΔΙΖΕΙ 1 ΠΟΤΗΡΙ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ} other{ΚΕΡΔΙΖΕΙ {count} ΠΟΤΗΡΙΑ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ΚΕΡΔΙΖΕΙ 1 ΓΟΥΛΙΑ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ} other{ΚΕΡΔΙΖΕΙ {count} ΓΟΥΛΙΕΣ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

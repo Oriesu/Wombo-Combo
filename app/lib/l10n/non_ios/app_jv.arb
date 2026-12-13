@@ -1,0 +1,72 @@
+{
+  "@@locale": "jv",
+  "achievementDescription_wombo_combo_bottoms_up": "Temokake saben pituduh ngombe.",
+  "achievementDescription_wombo_combo_rulebook": "Temokake saben aturan.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ngisor munggah",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Buku Aturan",
+  "boardModeNormal": "Biasa",
+  "boardModeWithAlcohol": "Kanthi alkohol",
+  "cellRuleTitle": "Aturan",
+  "cheers": "Sugeng 🍻",
+  "communistRoundContent": "RONDE KOMUNIS ☭: yen siji pemain kudu ngombe, kabeh wong ngombe",
+  "communistRoundTitle": "RONDE KOMUNIS!",
+  "drinkActionTitle": "Entèkna ombenmu!",
+  "drinkForEachMissing": "Ngombe kanggo saben sing ora kesebut",
+  "drinkingRules": "Aturan ngombé alkohol",
+  "drinksHidalgos": "{count, plural, =1{NGOMBE 1 GELAS} other{NGOMBE {count} GELAS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NGOMBE 1 SRUPUT} other{NGOMBE {count} SRUPUT}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ngombe!",
+  "everyoneDrinks": "Kabeh wong ngombe!",
+  "everyoneFinishesDrink": "Kabeh wong ngentekake ombene!",
+  "frikiQuestionPenalty": "Sapa sing ora bisa mikir wangsulan utawa mbaleni wangsulan, kudu ngentekake ombene.",
+  "hidalgoCount": "{count, plural, =1{1 gelas} other{{count} gelas}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Tim sing kalah ngombe",
+  "preferenceExplanation": "Kabeh wong mangsuli; kelompok sing luwih sithik ngombe",
+  "selectedPlayerDrinks": "Pemain sing dipilih ngombe",
+  "sipCount": "{count, plural, =1{1 sruput} other{{count} sruput}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Sing WIS tau nindakake ngombe! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{MENANG 1 GELAS KANGGO DIBAGI} other{MENANG {count} GELAS KANGGO DIBAGI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{MENANG 1 SRUPUT KANGGO DIBAGI} other{MENANG {count} SRUPUT KANGGO DIBAGI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

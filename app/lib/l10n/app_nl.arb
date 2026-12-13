@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Ontdek elke teamuitdaging.",
   "achievementDescription_terrible_decisions_expert": "Ontdek elke vreselijke beslissing.",
   "achievementDescription_truth_seeker": "Ontdek elke waarheid.",
-  "achievementDescription_wombo_combo_bottoms_up": "Ontdek elke drinkprompt.",
   "achievementDescription_wombo_combo_champion": "Voltooi een spel Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Ontdek elke nerdvraag.",
-  "achievementDescription_wombo_combo_rulebook": "Ontdek elke regel.",
   "achievementEasterEgg": "Verborgen paasei",
   "achievementsCount": "{completed} van {total} prestaties ontgrendeld",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Kampioen teamuitdaging",
   "achievementTitle_terrible_decisions_expert": "Vreselijke beslissingen-expert",
   "achievementTitle_truth_seeker": "Waarheid of durf: waarheidszoeker",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Van onderop",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Kampioen",
   "achievementTitle_wombo_combo_geek": "Wombo Combo-kenner",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regelboek",
   "add": "Toevoegen",
   "addNamesHint": "Namen toevoegen",
   "addNamesUnlockModes": "Voeg spelers toe om meer spelmodi, uitdagingen en vragen te ontgrendelen",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Blauw Team",
-  "boardModeNormal": "Normaal",
-  "boardModeWithAlcohol": "Met alcohol",
   "bugReportAdditionalInfoHint": "Wat is er gebeurd? Wat had je verwacht dat er zou gebeuren?",
   "bugReportAdditionalInfoLabel": "Aanvullende informatie",
   "bugReportCategoryFunctionality": "Werking",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regel",
   "changesSavedAutomatically": "Wijzigingen worden automatisch opgeslagen",
-  "cheers": "Proost 🍻",
   "choose": "Kies:",
   "christmasGoodTeam": "Brave kinderen",
   "christmasNaughtyTeam": "Stoute kinderen",
-  "communistRoundContent": "COMMUNISTISCHE RONDE ☭, als één speler moet drinken, drinkt iedereen",
-  "communistRoundTitle": "COMMUNISTISCHE RONDE!",
   "congratulations": "Gefeliciteerd!",
   "continueButton": "Doorgaan",
   "currentPlayers": "Huidige Spelers ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Aflegstapel",
   "drawCard": "Kaart Trekken",
-  "drinkActionTitle": "Drinken!",
-  "drinkForEachMissing": "Drink voor elk ontbrekend antwoord",
-  "drinkingRules": "Drinkregels",
-  "drinksHidalgos": "{count, plural, =1{DRINK 1 GLAS} other{DRINK {count} GLAZEN}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{DRINK 1 SLOK} other{DRINK {count} SLOKKEN}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Drankje!",
   "duplicateName": "Deze naam bestaat al",
   "empty": "Leeg",
   "enterName": "Voer een naam in",
-  "everyoneDrinks": "Iedereen drinkt!",
-  "everyoneFinishesDrink": "Iedereen drinkt zijn glas leeg!",
   "everyoneWins": "Iedereen wint!",
   "firstPlayer": "Eerste Speler",
   "fortuneWheel": "Rad van Fortuin",
-  "frikiQuestionPenalty": "Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Fout: Kaart niet geconfigureerd",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Waarheid of uitdaging",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ik heb nog nooit",
-  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} glazen}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Open de app één keer om de widget te activeren",
   "horseRaceProgressA11y": "{suit}: etappe {position} van {total}",
   "impostorTextAllImpostorsFound": "Alle bedriegers zijn gevonden!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Stemuitslag",
   "impostorTextVotingTie": "Gelijkspel: niemand wordt uitgeschakeld.",
   "lastPlayer": "Laatste Speler",
-  "losingTeamDrinks": "Het verliezende team drinkt",
   "managePlayers": "Spelers Beheren",
   "managePlayersButton": "Spelers Beheren",
   "manageTeam": "Team beheren",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Iedereen antwoordt, de minderheid drinkt",
   "preferenceTitle": "Wat heb je liever?",
   "previous": "Vorige",
   "privacyOptionsTooltip": "Privacy-opties",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2e dozijn",
   "rouletteThirdDozen": "3e dozijn",
   "secondsRemaining": "seconden resterend",
-  "selectedPlayerDrinks": "De gekozen speler drinkt",
-  "sipCount": "{count, plural, =1{1 slok} other{{count} slokken}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Timer Overslaan",
   "spinRoulette": "Roulette Draaien",
   "startRace": "Race starten",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tik om over te slaan",
   "teams": "Teams",
   "thanksForPlaying": "Bedankt voor het spelen van Wombo Combo!",
-  "thoseWhoDidDrink": "Wie het heeft gedaan of bij wie het is gedaan, drinkt! 🍻",
   "timeUp": "Tijd is om!",
   "truthTitle": "Waarheid",
   "truthUpper": "WAARHEID",
@@ -583,22 +530,6 @@
   "wait": "Wacht...",
   "webLoadGamesFailed": "Kan games niet laden. Controleer uw verbinding.",
   "whatDoYouPreferUpper": "WAT HEB JE LIEVER?",
-  "winsHidalgosToDistribute": "{count, plural, =1{WINT 1 GLAS OM UIT TE DELEN} other{WINT {count} GLAZEN OM UIT TE DELEN}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{WINT 1 SLOK OM UIT TE DELEN} other{WINT {count} SLOKKEN OM UIT TE DELEN}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "IK HEB NOG NOOIT",
   "rewardShop_reorderPlayers": "Spelersvolgorde wijzigen",
   "rewardShop_statistics": "Spelstatistieken",

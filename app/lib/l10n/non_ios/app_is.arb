@@ -1,0 +1,72 @@
+{
+  "@@locale": "is",
+  "achievementDescription_wombo_combo_bottoms_up": "Uppgötvaðu hverja drykkjuboð.",
+  "achievementDescription_wombo_combo_rulebook": "Uppgötvaðu allar reglur.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Botn upp",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Reglubók",
+  "boardModeNormal": "Venjulegt",
+  "boardModeWithAlcohol": "Með áfengi",
+  "cellRuleTitle": "Regla",
+  "cheers": "Skál 🍻",
+  "communistRoundContent": "KOMMÚNISTAUMFERÐ ☭, ef einn leikmaður þarf að drekka, drekka allir",
+  "communistRoundTitle": "KOMMÚNISTAUMFERÐ!",
+  "drinkActionTitle": "Drekktu!",
+  "drinkForEachMissing": "Drekktu fyrir hvert svar sem vantar",
+  "drinkingRules": "Drykkjureglur",
+  "drinksHidalgos": "{count, plural, one{DREKKUR {count} GLAS} other{DREKKUR {count} GLÖS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, one{DREKKUR {count} SOPA} other{DREKKUR {count} SOPA}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Drykkur!",
+  "everyoneDrinks": "Allir drekka!",
+  "everyoneFinishesDrink": "Allir klára drykkinn sinn!",
+  "frikiQuestionPenalty": "Sá sem festist eða endurtekur sig klárar áfengisdrykkinn sinn",
+  "hidalgoCount": "{count, plural, one{{count} glas} other{{count} glös}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Liðið sem tapar drekkur",
+  "preferenceExplanation": "Allir svara, minnihlutinn drekkur",
+  "selectedPlayerDrinks": "Valdi leikmaðurinn drekkur",
+  "sipCount": "{count, plural, one{{count} sopi} other{{count} sopar}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Þeir sem hafa gert það eða upplifað að það hafi verið gert við þá drekka! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, one{VINNUR {count} GLAS TIL AÐ DREIFA} other{VINNUR {count} GLÖS TIL AÐ DREIFA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, one{VINNUR {count} SOPA TIL AÐ DREIFA} other{VINNUR {count} SOPA TIL AÐ DREIFA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

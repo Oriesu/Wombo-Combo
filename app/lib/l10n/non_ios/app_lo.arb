@@ -1,0 +1,72 @@
+{
+  "@@locale": "lo",
+  "achievementDescription_wombo_combo_bottoms_up": "ຄົ້ນພົບທຸກໆການກະຕຸ້ນການດື່ມ.",
+  "achievementDescription_wombo_combo_rulebook": "ຄົ້ນພົບທຸກໆກົດລະບຽບ.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ລຸ່ມສຸດ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ປື້ມກົດລະບຽບ",
+  "boardModeNormal": "ປົກກະຕິ",
+  "boardModeWithAlcohol": "ມີເຫຼົ້າ",
+  "cellRuleTitle": "ກົດ",
+  "cheers": "ຊົນແກ້ວ 🍻",
+  "communistRoundContent": "ຮອບຄອມມູນິດ ☭: ຖ້າຜູ້ຫຼິ້ນຄົນໜຶ່ງຕ້ອງດື່ມ, ທຸກຄົນດື່ມ",
+  "communistRoundTitle": "ຮອບຄອມມູນິດ!",
+  "drinkActionTitle": "ດື່ມໃຫ້ໝົດ!",
+  "drinkForEachMissing": "ດື່ມສຳລັບທຸກຢ່າງທີ່ຂາດ",
+  "drinkingRules": "ກົດການດື່ມເຫຼົ້າ",
+  "drinksHidalgos": "{count, plural, =1{ດື່ມ 1 ແກ້ວ} other{ດື່ມ {count} ແກ້ວ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ດື່ມ 1 ຈິບ} other{ດື່ມ {count} ຈິບ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ດື່ມ!",
+  "everyoneDrinks": "ທຸກຄົນດື່ມ!",
+  "everyoneFinishesDrink": "ທຸກຄົນດື່ມໃຫ້ໝົດ!",
+  "frikiQuestionPenalty": "ໃຜຄິດບໍ່ອອກ ຫຼືເວົ້າຊ້ຳ ຕ້ອງດື່ມເຫຼົ້າໃນແກ້ວໃຫ້ໝົດ.",
+  "hidalgoCount": "{count, plural, =1{1 ແກ້ວ} other{{count} ແກ້ວ}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ທີມທີ່ແພ້ຕ້ອງດື່ມ",
+  "preferenceExplanation": "ທຸກຄົນຕອບ, ຝ່າຍສ່ວນນ້ອຍດື່ມ",
+  "selectedPlayerDrinks": "ຜູ້ຫຼິ້ນທີ່ເລືອກດື່ມ",
+  "sipCount": "{count, plural, =1{1 ຈິບ} other{{count} ຈິບ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ຄົນທີ່ເຄີຍເຮັດ ຫຼື ເຄີຍຖືກຄົນອື່ນເຮັດໃສ່ ຕ້ອງດື່ມ! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ຊະນະ 1 ແກ້ວເພື່ອແຈກ} other{ຊະນະ {count} ແກ້ວເພື່ອແຈກ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ຊະນະ 1 ຈິບເພື່ອແຈກ} other{ຊະນະ {count} ຈິບເພື່ອແຈກ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

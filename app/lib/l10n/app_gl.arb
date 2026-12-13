@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Descubre todos os desafíos do equipo.",
   "achievementDescription_terrible_decisions_expert": "Descubre cada decisión terrible.",
   "achievementDescription_truth_seeker": "Descubre todas as verdades.",
-  "achievementDescription_wombo_combo_bottoms_up": "Descubra cada indicación para beber.",
   "achievementDescription_wombo_combo_champion": "Remata un xogo Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Descubra todas as preguntas de friki.",
-  "achievementDescription_wombo_combo_rulebook": "Descubra todas as regras.",
   "achievementEasterEgg": "Ovo de Pascua agochado",
   "achievementsCount": "{completed} de {total} desbloqueado",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Campión do desafío por equipos",
   "achievementTitle_terrible_decisions_expert": "Terrible experto en decisións",
   "achievementTitle_truth_seeker": "Verdade ou reto: buscador de verdades",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Abaixo Arriba",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Campión",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Friki",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Normativa",
   "add": "Engadir",
   "addNamesHint": "Engadir nomes",
   "addNamesUnlockModes": "Engade xogadores para desbloquear máis modos, retos e preguntas",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Equipo azul",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Con alcohol",
   "bugReportAdditionalInfoHint": "Que pasou? Que esperabas que pasase?",
   "bugReportAdditionalInfoLabel": "Información adicional",
   "bugReportCategoryFunctionality": "Funcionamento",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regra",
   "changesSavedAutomatically": "Os cambios gárdanse automaticamente",
-  "cheers": "Saúde 🍻",
   "choose": "Escolle:",
   "christmasGoodTeam": "Nenos bos",
   "christmasNaughtyTeam": "Nenos malos",
-  "communistRoundContent": "RONDA COMUNISTA ☭: se un xogador ten que beber, bebe todo o mundo",
-  "communistRoundTitle": "RONDA COMUNISTA!",
   "congratulations": "Parabéns!",
   "continueButton": "Continuar",
   "currentPlayers": "Xogadores actuais ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Descartes",
   "drawCard": "Sacar carta",
-  "drinkActionTitle": "A beber!",
-  "drinkForEachMissing": "Bebe por cada unha que che falte",
-  "drinkingRules": "Regras de beber",
-  "drinksHidalgos": "{count, plural, =1{BEBE 1 VASO} other{BEBE {count} VASOS}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{BEBE 1 GROLO} other{BEBE {count} GROLOS}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Bebe!",
   "duplicateName": "Este nome xa existe",
   "empty": "Baleiro",
   "enterName": "Introduce un nome, por favor",
-  "everyoneDrinks": "Bebe todo o mundo!",
-  "everyoneFinishesDrink": "Todo o mundo remata a súa bebida!",
   "everyoneWins": "Todo o mundo gaña!",
   "firstPlayer": "Primeiro xogador",
   "fortuneWheel": "Roda da fortuna",
-  "frikiQuestionPenalty": "Quen non saiba que dicir ou repita unha resposta remata a súa bebida.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Erro: a placa non está configurada",
   "gameDrinkRoulette": "Ruleta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Verdade ou reto",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Eu nunca",
-  "hidalgoCount": "{count, plural, =1{1 vaso} other{{count} vasos}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Abre a aplicación unha vez para activar o widget",
   "horseRaceProgressA11y": "{suit}: etapa {position} de {total}",
   "impostorTextAllImpostorsFound": "Descubríronse todos os impostores!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Resultados da votación",
   "impostorTextVotingTie": "Empate: non se elimina a ninguén.",
   "lastPlayer": "Último xogador",
-  "losingTeamDrinks": "O equipo perdedor bebe",
   "managePlayers": "Xestionar xogadores",
   "managePlayersButton": "Xestionar xogadores",
   "manageTeam": "Xestionar equipo",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Responde todo o mundo; bebe a minoría",
   "preferenceTitle": "Que prefires?",
   "previous": "Anterior",
   "privacyOptionsTooltip": "Opcións de privacidade",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2.ª ducia",
   "rouletteThirdDozen": "3.ª ducia",
   "secondsRemaining": "segundos restantes",
-  "selectedPlayerDrinks": "Bebe o xogador seleccionado",
-  "sipCount": "{count, plural, =1{1 grolo} other{{count} grolos}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Saltar temporizador",
   "spinRoulette": "Xirar a ruleta",
   "startRace": "Comezar carreira",
@@ -458,7 +406,6 @@
   "tapToSkip": "Toca para saltar",
   "teams": "Equipos",
   "thanksForPlaying": "Grazas por xogar a Wombo Combo!",
-  "thoseWhoDidDrink": "Quen SI o fixese, bebe! 🍻",
   "timeUp": "Acabouse o tempo!",
   "truthTitle": "Verdade",
   "truthUpper": "VERDADE",
@@ -583,22 +530,6 @@
   "wait": "Agarda...",
   "webLoadGamesFailed": "Non se puideron cargar os xogos. Comproba a túa conexión.",
   "whatDoYouPreferUpper": "QUE PREFIRES?",
-  "winsHidalgosToDistribute": "{count, plural, =1{GAÑA 1 VASO PARA REPARTIR} other{GAÑA {count} VASOS PARA REPARTIR}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{GAÑA 1 GROLO PARA REPARTIR} other{GAÑA {count} GROLOS PARA REPARTIR}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "EU NUNCA",
   "rewardShop_reorderPlayers": "Cambiar a orde",
   "rewardShop_statistics": "Estatísticas do xogo",

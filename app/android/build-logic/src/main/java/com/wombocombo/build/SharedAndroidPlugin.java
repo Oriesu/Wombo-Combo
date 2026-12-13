@@ -36,7 +36,7 @@ public class SharedAndroidPlugin implements Plugin<Project> {
             task.getRoutesGeneratorFile().set(new File(commonDir, "tool/generate_native_locale_routes.dart"));
             task.getEasterWordsFile().set(new File(commonDir, "lib/common/easter_dare_words.dart"));
             task.getHalloweenWallpaperFile().set(new File(commonDir, "assets/eventos/halloween/fondo.webp"));
-            task.getArbFiles().from(project.fileTree(new File(commonDir, "lib/l10n"), files -> files.include("app_*.arb")));
+            task.getArbFiles().from(project.fileTree(new File(commonDir, "lib/l10n"), files -> files.include("app_*.arb", "non_ios/app_*.arb")));
             task.getOutputDirectory().set(project.getLayout().getBuildDirectory().dir("generated/homeWidgetRes"));
         });
     }

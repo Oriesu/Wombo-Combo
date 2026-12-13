@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Zbuloni çdo sfidë ekipore.",
   "achievementDescription_terrible_decisions_expert": "Zbuloni çdo vendim të tmerrshëm.",
   "achievementDescription_truth_seeker": "Zbuloni çdo të vërtetë.",
-  "achievementDescription_wombo_combo_bottoms_up": "Zbuloni çdo kërkesë për pije.",
   "achievementDescription_wombo_combo_champion": "Përfundoni një lojë Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Zbuloni çdo pyetje geek.",
-  "achievementDescription_wombo_combo_rulebook": "Zbuloni çdo rregull.",
   "achievementEasterEgg": "Vezë e fshehur e Pashkëve",
   "achievementsCount": "{completed} nga {total} të shkyçura",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Kampioni i sfidës së ekipit",
   "achievementTitle_terrible_decisions_expert": "Ekspert i vendimeve të tmerrshme",
   "achievementTitle_truth_seeker": "E vërteta ose guximi: Kërkuesi i së vërtetës",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Nga poshtë lart",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Kampion",
   "achievementTitle_wombo_combo_geek": "Eksperti i Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rregullore",
   "add": "Shto",
   "addNamesHint": "Shto emra",
   "addNamesUnlockModes": "Shto lojtarë për të zhbllokuar më shumë mënyra loje, sfida dhe pyetje",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Ekipi blu",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Me alkool",
   "bugReportAdditionalInfoHint": "Çfarë ndodhi? Çfarë prisje të ndodhte?",
   "bugReportAdditionalInfoLabel": "Informacion shtesë",
   "bugReportCategoryFunctionality": "Funksionim",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Rregull",
   "changesSavedAutomatically": "Ndryshimet ruhen automatikisht",
-  "cheers": "Gëzuar 🍻",
   "choose": "Zgjidh:",
   "christmasGoodTeam": "Fëmijët e mirë",
   "christmasNaughtyTeam": "Fëmijët e prapë",
-  "communistRoundContent": "RAUNDI KOMUNIST ☭: nëse një lojtar duhet të pijë, pinë të gjithë",
-  "communistRoundTitle": "RAUNDI KOMUNIST!",
   "congratulations": "Urime!",
   "continueButton": "Vazhdo",
   "currentPlayers": "Lojtarët aktualë ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Kartat e hedhura",
   "drawCard": "Tërhiq një letër",
-  "drinkActionTitle": "Pije!",
-  "drinkForEachMissing": "Pi për secilën që të mungon",
-  "drinkingRules": "Rregullat e pirjes",
-  "drinksHidalgos": "{count, plural, =1{PI 1 GOTË} other{PI {count} GOTA}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{PI 1 GLLËNJKË} other{PI {count} GLLËNJKA}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Pi!",
   "duplicateName": "Ky emër ekziston tashmë",
   "empty": "Bosh",
   "enterName": "Të lutem, shkruaj një emër",
-  "everyoneDrinks": "Të gjithë pinë!",
-  "everyoneFinishesDrink": "Të gjithë e mbarojnë pijen!",
   "everyoneWins": "Të gjithë fitojnë!",
   "firstPlayer": "Lojtari i parë",
   "fortuneWheel": "Rrota e fatit",
-  "frikiQuestionPenalty": "Kush ngec ose përsërit, mbaron gotën.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Gabim: Bordi nuk është konfiguruar",
   "gameDrinkRoulette": "Ruletë",
@@ -250,14 +217,6 @@
   "gameTruthDare": "E vërtetë apo sfidë",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Unë kurrë nuk...",
-  "hidalgoCount": "{count, plural, =1{1 gotë} other{{count} gota}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Hape aplikacionin një herë për të aktivizuar widget-in",
   "horseRaceProgressA11y": "{suit}: etapa {position} nga {total}",
   "impostorTextAllImpostorsFound": "Të gjithë mashtruesit u gjetën!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Rezultatet e votimit",
   "impostorTextVotingTie": "Kravatë: askush nuk eliminohet.",
   "lastPlayer": "Lojtari i fundit",
-  "losingTeamDrinks": "Ekipi humbës pi",
   "managePlayers": "Menaxho lojtarët",
   "managePlayersButton": "Menaxho lojtarët",
   "manageTeam": "Menaxho ekipin",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Përgjigjen të gjithë, pakica pi",
   "preferenceTitle": "Cilën do të zgjidhje?",
   "previous": "I mëparshmi",
   "privacyOptionsTooltip": "Opsionet e privatësisë",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Dhjetëshja e dytë",
   "rouletteThirdDozen": "Dhjetëshja e tretë",
   "secondsRemaining": "sekonda të mbetura",
-  "selectedPlayerDrinks": "Lojtari i zgjedhur pi",
-  "sipCount": "{count, plural, =1{1 gllënjkë} other{{count} gllënjka}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Kalo kohëmatësin",
   "spinRoulette": "Rrotullo ruletën",
   "startRace": "Fillo garën",
@@ -458,7 +406,6 @@
   "tapToSkip": "Prek për ta kaluar",
   "teams": "Ekipet",
   "thanksForPlaying": "Faleminderit që luajtët Wombo Combo!",
-  "thoseWhoDidDrink": "Ata që e kanë bërë ose ua kanë bërë të tjerët, pinë! 🍻",
   "timeUp": "Koha mbaroi!",
   "truthTitle": "E vërtetë",
   "truthUpper": "E VËRTETË",
@@ -583,22 +530,6 @@
   "wait": "Prit...",
   "webLoadGamesFailed": "Lojërat nuk mund të ngarkoheshin. Kontrolloni lidhjen tuaj.",
   "whatDoYouPreferUpper": "CILËN DO TË ZGJIDHJE?",
-  "winsHidalgosToDistribute": "{count, plural, =1{FITON 1 GOTË PËR TA SHPËRNDARË} other{FITON {count} GOTA PËR T’I SHPËRNDARË}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{FITON 1 GLLËNJKË PËR TA SHPËRNDARË} other{FITON {count} GLLËNJKA PËR T’I SHPËRNDARË}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "UNË KURRË NUK...",
   "rewardShop_reorderPlayers": "Ndrysho radhën e lojtarëve",
   "rewardShop_statistics": "Statistikat e lojës",

@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Ҳар як мушкилоти дастаро кашф кунед.",
   "achievementDescription_terrible_decisions_expert": "Ҳар як қарори даҳшатнокро кашф кунед.",
   "achievementDescription_truth_seeker": "Ҳар як ҳақиқатро кашф кунед.",
-  "achievementDescription_wombo_combo_bottoms_up": "Ҳар як пешниҳоди нӯшокиро кашф кунед.",
   "achievementDescription_wombo_combo_champion": "Бозии Wombo Combo-ро анҷом диҳед.",
   "achievementDescription_wombo_combo_geek": "Ҳар як саволи геикро кашф кунед.",
-  "achievementDescription_wombo_combo_rulebook": "Ҳар як қоидаро кашф кунед.",
   "achievementEasterEgg": "Тухми пинҳонии Пасха",
   "achievementsCount": "{completed} аз {total} кушода шуд",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Чемпиони даъвати даста",
   "achievementTitle_terrible_decisions_expert": "Коршиноси қарорҳои даҳшатнок",
   "achievementTitle_truth_seeker": "Ҳақиқат ё ҷуръат: Ҷустуҷӯи ҳақиқат",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Поён боло",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Чемпион",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Гек",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Китоби Қоида",
   "add": "Илова",
   "addNamesHint": "Номҳо илова кунед",
   "addNamesUnlockModes": "Барои кушодани реҷаҳо, чолишҳо ва саволҳои бештар бозингарон илова кунед",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Дастаи кабуд",
-  "boardModeNormal": "Муқаррарӣ",
-  "boardModeWithAlcohol": "Бо машрубот",
   "bugReportAdditionalInfoHint": "Чӣ рӯй дод? Шумо чӣ интизор будед?",
   "bugReportAdditionalInfoLabel": "Маълумоти иловагӣ",
   "bugReportCategoryFunctionality": "Фаъолият",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Қоида",
   "changesSavedAutomatically": "Тағйирот худкор сабт мешаванд",
-  "cheers": "Саломатӣ 🍻",
   "choose": "Интихоб кун:",
   "christmasGoodTeam": "Кӯдакони хуб",
   "christmasNaughtyTeam": "Кӯдакони шӯх",
-  "communistRoundContent": "ДАВРИ КОММУНИСТӢ ☭: агар як бозингар бояд бинӯшад, ҳама менӯшанд",
-  "communistRoundTitle": "ДАВРИ КОММУНИСТӢ!",
   "congratulations": "Табрик!",
   "continueButton": "Идома",
   "currentPlayers": "Бозингарони ҷорӣ ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Кортҳои партофта",
   "drawCard": "Корт кашидан",
-  "drinkActionTitle": "То охир нӯш!",
-  "drinkForEachMissing": "Барои ҳар чизи нагуфтаат бинӯш",
-  "drinkingRules": "Қоидаҳои нӯшидани машрубот",
-  "drinksHidalgos": "{count, plural, =1{1 ИСТАКОН НӮШ} other{{count} ИСТАКОН НӮШ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{1 ҚУЛТ НӮШ} other{{count} ҚУЛТ НӮШ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Нӯш!",
   "duplicateName": "Ин ном аллакай вуҷуд дорад",
   "empty": "Холӣ",
   "enterName": "Номро ворид кунед",
-  "everyoneDrinks": "Ҳама менӯшанд!",
-  "everyoneFinishesDrink": "Ҳама нӯшокиашонро тамом мекунанд!",
   "everyoneWins": "Ҳама ғолиб мешаванд!",
   "firstPlayer": "Бозингари аввал",
   "fortuneWheel": "Чархи бахт",
-  "frikiQuestionPenalty": "Касе, ки дигар чизе ба ёдаш наояд ё ҷавобро такрор кунад, нӯшокиашро то охир менӯшад",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Хатогӣ: Раёсат танзим карда нашудааст",
   "gameDrinkRoulette": "Рулетка",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Ростӣ ё ҷуръат",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ман ҳеҷ гоҳ...",
-  "hidalgoCount": "{count, plural, =1{1 истакон} other{{count} истакон}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Барномаро як бор кушо, то виджет фаъол шавад",
   "horseRaceProgressA11y": "{suit}: марҳилаи {position} аз {total}",
   "impostorTextAllImpostorsFound": "Ҳама фиребгарон пайдо шуданд!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Натичахои овоздихй",
   "impostorTextVotingTie": "Галстук: ҳеҷ кас нест карда нашудааст.",
   "lastPlayer": "Бозингари охир",
-  "losingTeamDrinks": "Дастаи мағлуб менӯшад",
   "managePlayers": "Идораи бозингарон",
   "managePlayersButton": "Идораи бозингарон",
   "manageTeam": "Идоракунии даста",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Ҳама ҷавоб медиҳанд, ақаллият менӯшад",
   "preferenceTitle": "Кадомашро интихоб мекунӣ?",
   "previous": "Қаблӣ",
   "privacyOptionsTooltip": "Имкониятҳои махфият",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Даҳгонаи 2",
   "rouletteThirdDozen": "Даҳгонаи 3",
   "secondsRemaining": "сония мондааст",
-  "selectedPlayerDrinks": "Бозингари интихобшуда менӯшад",
-  "sipCount": "{count, plural, =1{1 қулт} other{{count} қулт}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Вақтсанҷро гузар",
   "spinRoulette": "Рулеткаро гардон",
   "startRace": "Пойгаро оғоз кунед",
@@ -458,7 +406,6 @@
   "tapToSkip": "Барои гузар пахш кун",
   "teams": "Дастаҳо",
   "thanksForPlaying": "Ташаккур барои бозии Wombo Combo!",
-  "thoseWhoDidDrink": "Онҳое, ки ин корро кардаанд ё нисбаташон анҷом дода шудааст, менӯшанд! 🍻",
   "timeUp": "Вақт тамом!",
   "truthTitle": "Ростӣ",
   "truthUpper": "РОСТӢ",
@@ -583,22 +530,6 @@
   "wait": "Интизор шав...",
   "webLoadGamesFailed": "Бозиҳо бор карда нашуд. Пайвастагии худро санҷед.",
   "whatDoYouPreferUpper": "КАДОМАШРО ИНТИХОБ МЕКУНӢ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{1 ИСТАКОН БАРОИ ТАҚСИМ БУРДӢ} other{{count} ИСТАКОН БАРОИ ТАҚСИМ БУРДӢ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{1 ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ} other{{count} ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "МАН ҲЕҶ ГОҲ...",
   "rewardShop_reorderPlayers": "Тартиби бозигаронро иваз кунед",
   "rewardShop_statistics": "Омори бозӣ",

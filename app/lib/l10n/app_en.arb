@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Discover every team challenge.",
   "achievementDescription_terrible_decisions_expert": "Discover every terrible decision.",
   "achievementDescription_truth_seeker": "Discover every truth.",
-  "achievementDescription_wombo_combo_bottoms_up": "Discover every drinking prompt.",
   "achievementDescription_wombo_combo_champion": "Finish a Wombo Combo game.",
   "achievementDescription_wombo_combo_geek": "Discover every geek question.",
-  "achievementDescription_wombo_combo_rulebook": "Discover every rule.",
   "achievementEasterEgg": "Hidden Easter egg",
   "achievementsCount": "{completed} of {total} unlocked",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Team Challenge Champion",
   "achievementTitle_terrible_decisions_expert": "Terrible Decisions Expert",
   "achievementTitle_truth_seeker": "Truth or Dare: Truth Seeker",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bottoms Up",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Champion",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Geek",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rulebook",
   "add": "Add",
   "addNamesHint": "Add names",
   "addNamesUnlockModes": "Add players to unlock more modes, challenges, and questions",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Blue Team",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "With alcohol",
   "bugReportAdditionalInfoHint": "What happened? What did you expect to happen?",
   "bugReportAdditionalInfoLabel": "Additional information",
   "bugReportCategoryFunctionality": "Functionality",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Rule",
   "changesSavedAutomatically": "Changes are saved automatically",
-  "cheers": "Cheers 🍻",
   "choose": "Choose:",
   "christmasGoodTeam": "Good kids",
   "christmasNaughtyTeam": "Naughty kids",
-  "communistRoundContent": "COMMUNIST ROUND ☭, if one player has to drink, everyone drinks",
-  "communistRoundTitle": "COMMUNIST ROUND!",
   "congratulations": "Congratulations!",
   "continueButton": "Continue",
   "currentPlayers": "Current Players ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Discards",
   "drawCard": "Draw Card",
-  "drinkActionTitle": "Drink up!",
-  "drinkForEachMissing": "Drink for each one you miss",
-  "drinkingRules": "Drinking rules",
-  "drinksHidalgos": "{count, plural, =1{DRINK 1 GLASS} other{DRINK {count} GLASSES}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{DRINK 1 SIP} other{DRINK {count} SIPS}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Drink!",
   "duplicateName": "This name already exists",
   "empty": "Empty",
   "enterName": "Please enter a name",
-  "everyoneDrinks": "Everyone drinks!",
-  "everyoneFinishesDrink": "Everyone finishes their drink!",
   "everyoneWins": "Everyone wins!",
   "firstPlayer": "First Player",
   "fortuneWheel": "Fortune Wheel",
-  "frikiQuestionPenalty": "Anyone who cannot think of one or repeats one finishes their drink",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Error: Board not configured",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Truth or Dare",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Never Have I Ever",
-  "hidalgoCount": "{count, plural, =1{1 glass} other{{count} glasses}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Open the app once to activate the widget",
   "horseRaceProgressA11y": "{suit}: stage {position} of {total}",
   "@horseRaceProgressA11y": {
@@ -355,7 +314,6 @@
   "impostorTextVotingResults": "Voting results",
   "impostorTextVotingTie": "Tie: nobody is eliminated.",
   "lastPlayer": "Last Player",
-  "losingTeamDrinks": "The losing team drinks",
   "managePlayers": "Manage Players",
   "managePlayersButton": "Manage Players",
   "manageTeam": "Manage team",
@@ -387,7 +345,6 @@
       }
     }
   },
-  "preferenceExplanation": "Everyone answers, the minority drinks",
   "preferenceTitle": "Would you rather?",
   "previous": "Previous",
   "privacyOptionsTooltip": "Privacy options",
@@ -447,15 +404,6 @@
   "rouletteSecondDozen": "2nd Dozen",
   "rouletteThirdDozen": "3rd Dozen",
   "secondsRemaining": "seconds remaining",
-  "selectedPlayerDrinks": "The selected player drinks",
-  "sipCount": "{count, plural, =1{1 sip} other{{count} sips}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Skip Timer",
   "spinRoulette": "Spin Roulette",
   "startRace": "Start race",
@@ -474,7 +422,6 @@
   "tapToSkip": "Tap to skip",
   "teams": "Teams",
   "thanksForPlaying": "Thanks for playing Wombo Combo!",
-  "thoseWhoDidDrink": "Those who have done it or had it done to them drink! 🍻",
   "timeUp": "Time's up!",
   "truthTitle": "Truth",
   "truthUpper": "TRUTH",
@@ -599,22 +546,6 @@
   "wait": "Wait...",
   "webLoadGamesFailed": "Could not load games. Check your connection.",
   "whatDoYouPreferUpper": "WOULD YOU RATHER?",
-  "winsHidalgosToDistribute": "{count, plural, =1{WINS 1 GLASS TO GIVE OUT} other{WINS {count} GLASSES TO GIVE OUT}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{WINS 1 SIP TO GIVE OUT} other{WINS {count} SIPS TO GIVE OUT}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "NEVER HAVE I EVER",
   "rewardShop_reorderPlayers": "Reorder players",
   "rewardShop_statistics": "Game statistics",

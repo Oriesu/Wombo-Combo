@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "සෑම කණ්ඩායම් අභියෝගයක්ම සොයා ගන්න.",
   "achievementDescription_terrible_decisions_expert": "සෑම භයානක තීරණයක්ම සොයා ගන්න.",
   "achievementDescription_truth_seeker": "සෑම සත්‍යයක්ම සොයා ගන්න.",
-  "achievementDescription_wombo_combo_bottoms_up": "සෑම බීම ප්‍රමාදයක්ම සොයා ගන්න.",
   "achievementDescription_wombo_combo_champion": "Wombo Combo ක්‍රීඩාවක් අවසන් කරන්න.",
   "achievementDescription_wombo_combo_geek": "සෑම ගීක් ප්‍රශ්නයක්ම සොයා ගන්න.",
-  "achievementDescription_wombo_combo_rulebook": "සෑම රීතියක්ම සොයා ගන්න.",
   "achievementEasterEgg": "සැඟවුණු පාස්කු බිත්තරය",
   "achievementsCount": "{completed} හි {total} අගුලු හරින ලදී",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "කණ්ඩායම් අභියෝග ශූරයා",
   "achievementTitle_terrible_decisions_expert": "භයානක තීරණ විශේෂඥ",
   "achievementTitle_truth_seeker": "සත්‍ය හෝ නිර්භීත: සත්‍ය සොයන්නා",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: බීලා ඉවර කරමු!",
   "achievementTitle_wombo_combo_champion": "Wombo Combo ශූරයා",
   "achievementTitle_wombo_combo_geek": "Wombo Combo ගීක්",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo නීති පොත",
   "add": "එක් කරන්න",
   "addNamesHint": "නම් එක් කරන්න",
   "addNamesUnlockModes": "තවත් ක්‍රීඩා මාදිලි, අභියෝග සහ ප්‍රශ්න විවෘත කිරීමට ක්‍රීඩකයන් එක් කරන්න",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "නිල් කණ්ඩායම",
-  "boardModeNormal": "සාමාන්‍ය",
-  "boardModeWithAlcohol": "මත්පැන් සමඟ",
   "bugReportAdditionalInfoHint": "මොකක්ද සිදු වුණේ? ඔබ බලාපොරොත්තු වූයේ කුමක්ද?",
   "bugReportAdditionalInfoLabel": "අමතර තොරතුරු",
   "bugReportCategoryFunctionality": "ක්‍රියාකාරීත්වය",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "නීතිය",
   "changesSavedAutomatically": "වෙනස්කම් ස්වයංක්‍රීයව සුරැකේ",
-  "cheers": "චියර්ස් 🍻",
   "choose": "තෝරන්න:",
   "christmasGoodTeam": "හොඳ ළමයි",
   "christmasNaughtyTeam": "දඟ ළමයි",
-  "communistRoundContent": "කොමියුනිස්ට් වටය ☭: එක් ක්‍රීඩකයෙක් බොන්න ඕන නම් හැමෝම බොන්න",
-  "communistRoundTitle": "කොමියුනිස්ට් වටය!",
   "congratulations": "සුබ පැතුම්!",
   "continueButton": "දිගටම",
   "currentPlayers": "වත්මන් ක්‍රීඩකයන් ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "ඉවතලූ කාඩ්",
   "drawCard": "කාඩ් එකක් අදින්න",
-  "drinkActionTitle": "බොන්න!",
-  "drinkForEachMissing": "මඟහැරුණු එකකට එක බොන්න",
-  "drinkingRules": "මත්පැන් පානය කිරීමේ නීති",
-  "drinksHidalgos": "{count, plural, =1{වීදුරුවක් 1 බොන්න} other{වීදුරු {count} බොන්න}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{උගුරක් 1 බොන්න} other{උගුරු {count} බොන්න}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "බොන්න!",
   "duplicateName": "මෙම නම දැනටමත් තිබේ",
   "empty": "හිස්",
   "enterName": "කරුණාකර නමක් ඇතුළත් කරන්න",
-  "everyoneDrinks": "හැමෝම බොන්න!",
-  "everyoneFinishesDrink": "හැමෝම තමන්ගේ බීම ඉවර කරන්න!",
   "everyoneWins": "හැමෝම දිනනවා!",
   "firstPlayer": "පළමු ක්‍රීඩකයා",
   "fortuneWheel": "වාසනා චක්‍රය",
-  "frikiQuestionPenalty": "අලුත් එකක් කියන්න බැරි වුණොත් හෝ නැවත කිව්වොත් තමන්ගේ වීදුරුව ඉවර කරන්න",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "දෝෂය: පුවරුව වින්‍යාස කර නැත",
   "gameDrinkRoulette": "රූලට්",
@@ -250,14 +217,6 @@
   "gameTruthDare": "සත්‍යය හෝ අභියෝගය",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "මම කවදාවත්...",
-  "hidalgoCount": "{count, plural, =1{වීදුරුවක් 1} other{වීදුරු {count}}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "විජට් එක සක්‍රීය කිරීමට යෙදුම එක් වරක් විවෘත කරන්න",
   "horseRaceProgressA11y": "{suit}: අදියර {total} න් {position}",
   "impostorTextAllImpostorsFound": "සියලුම වංචාකරුවන් සොයාගත්තා!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "ඡන්ද ප්රතිඵල",
   "impostorTextVotingTie": "ටයි: කිසිවෙකු ඉවත් නොකෙරේ.",
   "lastPlayer": "අවසාන ක්‍රීඩකයා",
-  "losingTeamDrinks": "පරාජිත කණ්ඩායම බොනවා",
   "managePlayers": "ක්‍රීඩකයන් කළමනාකරණය",
   "managePlayersButton": "ක්‍රීඩකයන් කළමනාකරණය",
   "manageTeam": "කණ්ඩායම කළමනාකරණය කරන්න",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "හැමෝම පිළිතුරු දෙයි, අඩු පිරිස බොන්න",
   "preferenceTitle": "ඔයා කැමති මොකටද?",
   "previous": "පෙර",
   "privacyOptionsTooltip": "රහස්‍යතා විකල්ප",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "දෙවන දුසිම",
   "rouletteThirdDozen": "තුන්වන දුසිම",
   "secondsRemaining": "තත්පර ඉතිරි",
-  "selectedPlayerDrinks": "තෝරාගත් ක්‍රීඩකයා බොන්න",
-  "sipCount": "{count, plural, =1{උගුරක් 1} other{උගුරු {count}}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "ටයිමරය මඟහරින්න",
   "spinRoulette": "රූලට් කරකවන්න",
   "startRace": "තරඟය අරඹන්න",
@@ -458,7 +406,6 @@
   "tapToSkip": "මඟහැරීමට තට්ටු කරන්න",
   "teams": "කණ්ඩායම්",
   "thanksForPlaying": "Wombo Combo ක්‍රීඩා කළාට ස්තූතියි!",
-  "thoseWhoDidDrink": "ඒක කරපු අය හෝ තමන්ට ඒක කරලා තියෙන අය බොන්න! 🍻",
   "timeUp": "වෙලාව ඉවරයි!",
   "truthTitle": "සත්‍යය",
   "truthUpper": "සත්‍යය",
@@ -583,22 +530,6 @@
   "wait": "ඉන්න...",
   "webLoadGamesFailed": "ක්‍රීඩා පූරණය කළ නොහැකි විය. ඔබගේ සම්බන්ධතාවය පරීක්ෂා කරන්න.",
   "whatDoYouPreferUpper": "ඔයා කැමති මොකටද?",
-  "winsHidalgosToDistribute": "{count, plural, =1{බෙදන්න වීදුරුවක් 1 දිනයි} other{බෙදන්න වීදුරු {count} දිනයි}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{බෙදන්න උගුරක් 1 දිනයි} other{බෙදන්න උගුරු {count} දිනයි}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "මම කවදාවත්...",
   "rewardShop_reorderPlayers": "ක්‍රීඩකයන්ගේ අනුපිළිවෙළ වෙනස් කරන්න",
   "rewardShop_statistics": "ක්‍රීඩා සංඛ්‍යාලේඛන",

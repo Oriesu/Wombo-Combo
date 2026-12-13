@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Wotkryjće wšě mustwowe nadawki.",
   "achievementDescription_terrible_decisions_expert": "Wotkryjće wšě hrozne rozsudy.",
   "achievementDescription_truth_seeker": "Wotkryjće wšě prašenja k prawdźe.",
-  "achievementDescription_wombo_combo_bottoms_up": "Wotkryjće wšě nadawki k pitju.",
   "achievementDescription_wombo_combo_champion": "Dokónčće hru Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Wotkryjće wšě geekowe prašenja.",
-  "achievementDescription_wombo_combo_rulebook": "Wotkryjće wšě prawidła.",
   "achievementEasterEgg": "Schowane jutrowne jejo",
   "achievementsCount": "Wotamknjene: {completed}/{total}",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Měšter mustwowych nadawkow",
   "achievementTitle_terrible_decisions_expert": "Ekspert hroznych rozsudow",
   "achievementTitle_truth_seeker": "Prawda abo nadawk: pytar prawdy",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Do dna!",
   "achievementTitle_wombo_combo_champion": "Šampion Wombo Combo",
   "achievementTitle_wombo_combo_geek": "Geek Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Prawidła Wombo Combo",
   "add": "Přidać",
   "addNamesHint": "Mjena přidać",
   "addNamesUnlockModes": "Přidajće hrajerjow, zo byšće dalše modusy, wužadanja a prašenja wotamknyli",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Módre mustwo",
-  "boardModeNormal": "Normalny",
-  "boardModeWithAlcohol": "Z alkoholom",
   "bugReportAdditionalInfoHint": "Što je so stało? Što by ty wočakował?",
   "bugReportAdditionalInfoLabel": "Přidatne informacije",
   "bugReportCategoryFunctionality": "Funkcionalita",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Prawidło",
   "changesSavedAutomatically": "Změny so awtomatisce składuja",
-  "cheers": "Na strowotu 🍻",
   "choose": "Wubjer:",
   "christmasGoodTeam": "Posłusne dźěći",
   "christmasNaughtyTeam": "Njeposłusne dźěći",
-  "communistRoundContent": "KOMUNISTISKA RUNDA ☭: jeli jedyn hrajer dyrbi pić, pija wšitcy",
-  "communistRoundTitle": "KOMUNISTISKA RUNDA!",
   "congratulations": "Gratulacija!",
   "continueButton": "Dale",
   "currentPlayers": "Aktualni hrajerjo ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Wotpołožene karty",
   "drawCard": "Kartu ćahnyć",
-  "drinkActionTitle": "Wupij!",
-  "drinkForEachMissing": "Pij za kóždu falowacu",
-  "drinkingRules": "Prawidła pića",
-  "drinksHidalgos": "{count, plural, =1{PIJ 1 ŠKLEŃCU} other{PIJ {count} ŠKLEŃCOW}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{PIJ 1 SRK} other{PIJ {count} SRKOW}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Pij!",
   "duplicateName": "Tute mjeno hižo eksistuje",
   "empty": "Prózdne",
   "enterName": "Prošu zapodajće mjeno",
-  "everyoneDrinks": "Wšitcy pija!",
-  "everyoneFinishesDrink": "Wšitcy dopija swoju piće!",
   "everyoneWins": "Wšitcy dobywaja!",
   "firstPlayer": "Prěni hrajer",
   "fortuneWheel": "Koło zboža",
-  "frikiQuestionPenalty": "Štóž njewě wotmołwu abo wospjetuje hižo prajene, wupije swój napoj.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Zmylk: Hranska deska njeje konfigurowana",
   "gameDrinkRoulette": "Ruleta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Prawda abo nadawk",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Njejsym hišće ženje...",
-  "hidalgoCount": "{count, plural, =1{1 škleńca} other{{count} škleńcow}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Wočiń nałožbu jónu, zo by widget aktiwizował",
   "horseRaceProgressA11y": "{suit}: etapa {position} z {total}",
   "impostorTextAllImpostorsFound": "Wšitcy wobšudnicy buchu namakani!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Wuslědk wothłosowanja",
   "impostorTextVotingTie": "Njerozsudne: Nichtó njewoteńdźe.",
   "lastPlayer": "Posledni hrajer",
-  "losingTeamDrinks": "Prohrate mustwo pije",
   "managePlayers": "Hrajerjow zrjadować",
   "managePlayersButton": "Hrajerjow zrjadować",
   "manageTeam": "Mustwo zrjadować",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Wšitcy wotmołwja; mjeńšina pije",
   "preferenceTitle": "Što by radšo?",
   "previous": "Předchadny",
   "privacyOptionsTooltip": "Nastajenja priwatnosće",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. tucet",
   "rouletteThirdDozen": "3. tucet",
   "secondsRemaining": "sekundow zwostanje",
-  "selectedPlayerDrinks": "Wubrany hrajer pije",
-  "sipCount": "{count, plural, =1{1 srk} other{{count} srkow}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Časoměr přeskočić",
   "spinRoulette": "Ruletu wjerćeć",
   "startRace": "Zawody započeć",
@@ -458,7 +406,6 @@
   "tapToSkip": "Podótkni so za přeskočenje",
   "teams": "Mustwa",
   "thanksForPlaying": "Dźakujemy so za hranje Wombo Combo!",
-  "thoseWhoDidDrink": "Ci, kotřiž su to ČINILI, pija! 🍻",
   "timeUp": "Čas je nimo!",
   "truthTitle": "Prawda",
   "truthUpper": "PRAWDA",
@@ -583,22 +530,6 @@
   "wait": "Čakaj...",
   "webLoadGamesFailed": "Hry njedadźa so začitać. Přepruwuj swój zwisk.",
   "whatDoYouPreferUpper": "ŠTO BY RADŠO?",
-  "winsHidalgosToDistribute": "{count, plural, =1{DOBUDŹE 1 ŠKLEŃCU K ROZDAWANJU} other{DOBUDŹE {count} ŠKLEŃCOW K ROZDAWANJU}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{DOBUDŹE 1 SRK K ROZDAWANJU} other{DOBUDŹE {count} SRKOW K ROZDAWANJU}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "NJEJSYM HIŠĆE ŽENJE...",
   "rewardShop_reorderPlayers": "Porjad hrarjow změnić",
   "rewardShop_statistics": "Hrajna statistika",

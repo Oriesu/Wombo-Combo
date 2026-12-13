@@ -1,0 +1,72 @@
+{
+  "@@locale": "fi",
+  "achievementDescription_wombo_combo_bottoms_up": "Tutustu kaikkiin juomiskehotuksiin.",
+  "achievementDescription_wombo_combo_rulebook": "Tutustu jokaiseen sääntöön.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Alhaalta ylöspäin",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Sääntökirja",
+  "boardModeNormal": "Normaali",
+  "boardModeWithAlcohol": "Alkoholilla",
+  "cellRuleTitle": "Sääntö",
+  "cheers": "Kippis 🍻",
+  "communistRoundContent": "KOMMUNISTIKIERROS ☭, jos yhden pelaajan pitää juoda, kaikki juovat",
+  "communistRoundTitle": "KOMMUNISTIKIERROS!",
+  "drinkActionTitle": "Juo!",
+  "drinkForEachMissing": "Juo jokaisesta puuttuvasta vastauksesta",
+  "drinkingRules": "Juomissäännöt",
+  "drinksHidalgos": "{count, plural, =1{JUO 1 LASIN} other{JUO {count} LASIA}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{JUO 1 KULAUKSEN} other{JUO {count} KULAUSTA}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Juoma!",
+  "everyoneDrinks": "Kaikki juovat!",
+  "everyoneFinishesDrink": "Kaikki juovat juomansa loppuun!",
+  "frikiQuestionPenalty": "Se, joka ei keksi uutta tai toistaa jo sanotun, tyhjentää lasinsa",
+  "hidalgoCount": "{count, plural, =1{1 lasi} other{{count} lasia}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Hävinnyt joukkue juo",
+  "preferenceExplanation": "Kaikki vastaavat, vähemmistö juo",
+  "selectedPlayerDrinks": "Valittu pelaaja juo",
+  "sipCount": "{count, plural, =1{1 kulaus} other{{count} kulausta}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ne, jotka ovat tehneet sen tai joille se on tehty, juovat! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{VOITTAA 1 LASIN JAETTAVAKSI} other{VOITTAA {count} LASIA JAETTAVAKSI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{VOITTAA 1 KULAUKSEN JAETTAVAKSI} other{VOITTAA {count} KULAUSTA JAETTAVAKSI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

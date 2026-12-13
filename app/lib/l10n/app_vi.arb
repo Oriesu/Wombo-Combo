@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Khám phá mọi thử thách của đội.",
   "achievementDescription_terrible_decisions_expert": "Khám phá mọi quyết định khủng khiếp.",
   "achievementDescription_truth_seeker": "Khám phá mọi sự thật.",
-  "achievementDescription_wombo_combo_bottoms_up": "Khám phá mọi lời nhắc uống rượu.",
   "achievementDescription_wombo_combo_champion": "Kết thúc trò chơi Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Khám phá mọi câu hỏi đam mê.",
-  "achievementDescription_wombo_combo_rulebook": "Khám phá mọi quy tắc.",
   "achievementEasterEgg": "Trứng Phục sinh được giấu",
   "achievementsCount": "{completed} trên {total} đã được mở khóa",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Nhà vô địch thử thách đồng đội",
   "achievementTitle_terrible_decisions_expert": "Chuyên gia quyết định khủng khiếp",
   "achievementTitle_truth_seeker": "Sự thật hay Dám: Người tìm kiếm sự thật",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Đáy lên",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Vô địch",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Người đam mê",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Sách nội quy",
   "add": "Thêm",
   "addNamesHint": "Thêm tên",
   "addNamesUnlockModes": "Thêm người chơi để mở khóa thêm chế độ, thử thách và câu hỏi",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Đội Xanh",
-  "boardModeNormal": "Thông thường",
-  "boardModeWithAlcohol": "Có đồ uống có cồn",
   "bugReportAdditionalInfoHint": "Điều gì đã xảy ra? Bạn mong đợi điều gì xảy ra?",
   "bugReportAdditionalInfoLabel": "Thông tin bổ sung",
   "bugReportCategoryFunctionality": "Chức năng",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Luật",
   "changesSavedAutomatically": "Thay đổi được lưu tự động",
-  "cheers": "Cạn ly 🍻",
   "choose": "Chọn:",
   "christmasGoodTeam": "Trẻ ngoan",
   "christmasNaughtyTeam": "Trẻ hư",
-  "communistRoundContent": "VÒNG CỘNG SẢN ☭, nếu một người chơi phải uống thì tất cả cùng uống",
-  "communistRoundTitle": "VÒNG CỘNG SẢN!",
   "congratulations": "Chúc mừng!",
   "continueButton": "Tiếp tục",
   "currentPlayers": "Người chơi hiện tại ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Bài bỏ",
   "drawCard": "Rút bài",
-  "drinkActionTitle": "Uống!",
-  "drinkForEachMissing": "Uống cho mỗi câu còn thiếu",
-  "drinkingRules": "Luật uống rượu",
-  "drinksHidalgos": "{count, plural, =1{UỐNG 1 LY} other{UỐNG {count} LY}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{UỐNG 1 NGỤM} other{UỐNG {count} NGỤM}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Đồ uống!",
   "duplicateName": "Tên này đã tồn tại",
   "empty": "Trống",
   "enterName": "Vui lòng nhập tên",
-  "everyoneDrinks": "Mọi người uống!",
-  "everyoneFinishesDrink": "Mọi người uống hết đồ uống!",
   "everyoneWins": "Mọi người đều thắng!",
   "firstPlayer": "Người chơi đầu tiên",
   "fortuneWheel": "Vòng quay may mắn",
-  "frikiQuestionPenalty": "Ai không nghĩ ra hoặc nói trùng thì phải uống cạn ly",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Lỗi: Board chưa được cấu hình",
   "gameDrinkRoulette": "Vòng quay roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Thật hay Thách",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Tôi chưa bao giờ",
-  "hidalgoCount": "{count, plural, =1{1 ly} other{{count} ly}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Mở ứng dụng một lần để kích hoạt tiện ích",
   "horseRaceProgressA11y": "{suit}: chặng {position} trên tổng số {total}",
   "impostorTextAllImpostorsFound": "Tất cả những kẻ mạo danh đã được tìm thấy!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Kết quả bình chọn",
   "impostorTextVotingTie": "Hòa: không ai bị loại.",
   "lastPlayer": "Người chơi cuối cùng",
-  "losingTeamDrinks": "Đội thua uống",
   "managePlayers": "Quản lý người chơi",
   "managePlayersButton": "Quản lý người chơi",
   "manageTeam": "Quản lý đội",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Mọi người trả lời, phe thiểu số uống",
   "preferenceTitle": "Bạn thích cái nào hơn?",
   "previous": "Trước",
   "privacyOptionsTooltip": "Tùy chọn quyền riêng tư",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "Tá 2",
   "rouletteThirdDozen": "Tá 3",
   "secondsRemaining": "giây còn lại",
-  "selectedPlayerDrinks": "Người chơi được chọn uống",
-  "sipCount": "{count, plural, =1{1 ngụm} other{{count} ngụm}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Bỏ qua hẹn giờ",
   "spinRoulette": "Quay Roulette",
   "startRace": "Bắt đầu cuộc đua",
@@ -458,7 +406,6 @@
   "tapToSkip": "Chạm để bỏ qua",
   "teams": "Đội",
   "thanksForPlaying": "Cảm ơn bạn đã chơi Wombo Combo!",
-  "thoseWhoDidDrink": "Ai đã làm hoặc từng bị người khác làm điều đó với mình thì uống! 🍻",
   "timeUp": "Hết giờ!",
   "truthTitle": "Thật",
   "truthUpper": "THẬT",
@@ -583,22 +530,6 @@
   "wait": "Chờ...",
   "webLoadGamesFailed": "Không thể tải trò chơi. Kiểm tra kết nối của bạn.",
   "whatDoYouPreferUpper": "BẠN THÍCH CÁI NÀO HƠN?",
-  "winsHidalgosToDistribute": "{count, plural, =1{THẮNG 1 LY ĐỂ CHIA} other{THẮNG {count} LY ĐỂ CHIA}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{THẮNG 1 NGỤM ĐỂ CHIA} other{THẮNG {count} NGỤM ĐỂ CHIA}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "TÔI CHƯA BAO GIỜ",
   "rewardShop_reorderPlayers": "Đổi thứ tự người chơi",
   "rewardShop_statistics": "Thống kê trò chơi",

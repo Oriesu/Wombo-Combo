@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Oplev hver teamudfordring.",
   "achievementDescription_terrible_decisions_expert": "Opdag enhver forfærdelig beslutning.",
   "achievementDescription_truth_seeker": "Opdag enhver sandhed.",
-  "achievementDescription_wombo_combo_bottoms_up": "Opdag hver drikkeopfordring.",
   "achievementDescription_wombo_combo_champion": "Afslut et Wombo Combo spil.",
   "achievementDescription_wombo_combo_geek": "Opdag hvert et nørdspørgsmål.",
-  "achievementDescription_wombo_combo_rulebook": "Opdag alle regler.",
   "achievementEasterEgg": "Gemt påskeæg",
   "achievementsCount": "{completed} af {total} oplåst",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Mester i holdudfordringer",
   "achievementTitle_terrible_decisions_expert": "Ekspert i frygtelige beslutninger",
   "achievementTitle_truth_seeker": "Sandhed eller konsekvens: sandhedssøger",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bottom Up",
   "achievementTitle_wombo_combo_champion": "Wombo Combo-mester",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Nørd",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regelbog",
   "add": "Tilføj",
   "addNamesHint": "Tilføj navne",
   "addNamesUnlockModes": "Tilføj spillere for at låse op for flere spiltilstande, udfordringer og spørgsmål",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Blåt hold",
-  "boardModeNormal": "Normal",
-  "boardModeWithAlcohol": "Med alkohol",
   "bugReportAdditionalInfoHint": "Hvad skete der? Hvad forventede du ville ske?",
   "bugReportAdditionalInfoLabel": "Yderligere oplysninger",
   "bugReportCategoryFunctionality": "Funktionalitet",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regel",
   "changesSavedAutomatically": "Ændringer gemmes automatisk",
-  "cheers": "Skål 🍻",
   "choose": "Vælg:",
   "christmasGoodTeam": "Artige børn",
   "christmasNaughtyTeam": "Uartige børn",
-  "communistRoundContent": "KOMMUNISTISK RUNDE ☭, hvis én spiller skal drikke, drikker alle",
-  "communistRoundTitle": "KOMMUNISTISK RUNDE!",
   "congratulations": "Tillykke!",
   "continueButton": "Fortsæt",
   "currentPlayers": "Aktuelle spillere ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Kasserede kort",
   "drawCard": "Træk kort",
-  "drinkActionTitle": "Drik!",
-  "drinkForEachMissing": "Drik for hvert manglende svar",
-  "drinkingRules": "Drikkeregler",
-  "drinksHidalgos": "{count, plural, =1{DRIKKER 1 GLAS} other{DRIKKER {count} GLAS}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{DRIKKER 1 SLURK} other{DRIKKER {count} SLURKE}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Drik!",
   "duplicateName": "Dette navn findes allerede",
   "empty": "Tom",
   "enterName": "Indtast et navn",
-  "everyoneDrinks": "Alle drikker!",
-  "everyoneFinishesDrink": "Alle drikker ud!",
   "everyoneWins": "Alle vinder!",
   "firstPlayer": "Første spiller",
   "fortuneWheel": "Lykkehjulet",
-  "frikiQuestionPenalty": "Den, der ikke kan komme på noget nyt eller gentager noget, bunder glasset",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Fejl: Board ikke konfigureret",
   "gameDrinkRoulette": "Roulette",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Sandhed eller konsekvens",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Jeg har aldrig",
-  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} glas}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Åbn appen én gang for at aktivere widgetten",
   "horseRaceProgressA11y": "{suit}: etape {position} af {total}",
   "impostorTextAllImpostorsFound": "Alle bedragere blev fundet!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Afstemningsresultater",
   "impostorTextVotingTie": "Uafgjort: ingen er elimineret.",
   "lastPlayer": "Sidste spiller",
-  "losingTeamDrinks": "Det tabende hold drikker",
   "managePlayers": "Administrer spillere",
   "managePlayersButton": "Administrer spillere",
   "manageTeam": "Administrer hold",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Alle svarer, mindretallet drikker",
   "preferenceTitle": "Hvad vil du helst?",
   "previous": "Forrige",
   "privacyOptionsTooltip": "Indstillinger for beskyttelse af personlige oplysninger",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. dusin",
   "rouletteThirdDozen": "3. dusin",
   "secondsRemaining": "sekunder tilbage",
-  "selectedPlayerDrinks": "Den valgte spiller drikker",
-  "sipCount": "{count, plural, =1{1 slurk} other{{count} slurke}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Spring timer over",
   "spinRoulette": "Drej rouletten",
   "startRace": "Start løbet",
@@ -458,7 +406,6 @@
   "tapToSkip": "Tryk for at springe over",
   "teams": "Hold",
   "thanksForPlaying": "Tak fordi du spillede Wombo Combo!",
-  "thoseWhoDidDrink": "Dem, der har gjort det, eller som har fået det gjort mod sig, drikker! 🍻",
   "timeUp": "Tiden er gået!",
   "truthTitle": "Sandhed",
   "truthUpper": "SANDHED",
@@ -583,22 +530,6 @@
   "wait": "Vent...",
   "webLoadGamesFailed": "Kunne ikke indlæse spil. Tjek din forbindelse.",
   "whatDoYouPreferUpper": "HVAD VIL DU HELST?",
-  "winsHidalgosToDistribute": "{count, plural, =1{VINDER 1 GLAS TIL FORDELING} other{VINDER {count} GLAS TIL FORDELING}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{VINDER 1 SLURK TIL FORDELING} other{VINDER {count} SLURKE TIL FORDELING}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "JEG HAR ALDRIG",
   "rewardShop_reorderPlayers": "Skift spillernes rækkefølge",
   "rewardShop_statistics": "Spilstatistik",

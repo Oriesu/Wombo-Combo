@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "هر چالش تیمی را کشف کنید.",
   "achievementDescription_terrible_decisions_expert": "هر تصمیم وحشتناکی را کشف کنید.",
   "achievementDescription_truth_seeker": "هر حقیقتی را کشف کنید.",
-  "achievementDescription_wombo_combo_bottoms_up": "هر دستور نوشیدن را کشف کنید.",
   "achievementDescription_wombo_combo_champion": "یک بازی Wombo Combo را تمام کنید.",
   "achievementDescription_wombo_combo_geek": "هر سوال گیک را کشف کنید.",
-  "achievementDescription_wombo_combo_rulebook": "هر قانون را کشف کنید.",
   "achievementEasterEgg": "تخم‌مرغ پنهان عید پاک",
   "achievementsCount": "{completed} از {total} قفل شده است",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "قهرمان چالش تیمی",
   "achievementTitle_terrible_decisions_expert": "کارشناس تصمیمات وحشتناک",
   "achievementTitle_truth_seeker": "حقیقت یا جرات: حقیقت جو",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: پایین به بالا",
   "achievementTitle_wombo_combo_champion": "Wombo Combo قهرمان",
   "achievementTitle_wombo_combo_geek": "Wombo Combo گیک",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo آیین نامه",
   "add": "اضافه کن",
   "addNamesHint": "اسم‌ها را اضافه کن",
   "addNamesUnlockModes": "برای باز کردن حالت‌ها، چالش‌ها و پرسش‌های بیشتر، بازیکن اضافه کن",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "تیم آبی",
-  "boardModeNormal": "عادی",
-  "boardModeWithAlcohol": "با الکل",
   "bugReportAdditionalInfoHint": "چه اتفاقی افتاد؟ انتظار داشتید چه اتفاقی بیفتد؟",
   "bugReportAdditionalInfoLabel": "اطلاعات تکمیلی",
   "bugReportCategoryFunctionality": "عملکرد",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "قانون",
   "changesSavedAutomatically": "تغییرات خودکار ذخیره می‌شوند",
-  "cheers": "به سلامتی 🍻",
   "choose": "انتخاب کن:",
   "christmasGoodTeam": "بچه‌های خوب",
   "christmasNaughtyTeam": "بچه‌های شیطان",
-  "communistRoundContent": "دور کمونیستی ☭: اگر یک بازیکن باید بنوشد، همه می‌نوشند",
-  "communistRoundTitle": "دور کمونیستی!",
   "congratulations": "تبریک!",
   "continueButton": "ادامه",
   "currentPlayers": "بازیکن‌های فعلی ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "کارت‌های دورریخته",
   "drawCard": "کارت بکش",
-  "drinkActionTitle": "بزن بالا!",
-  "drinkForEachMissing": "برای هر موردی که کم آوردی بنوش",
-  "drinkingRules": "قوانین نوشیدن الکل",
-  "drinksHidalgos": "{count, plural, =1{۱ لیوان بنوش} other{{count} لیوان بنوش}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{۱ جرعه بنوش} other{{count} جرعه بنوش}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "بنوش!",
   "duplicateName": "این اسم از قبل وجود دارد",
   "empty": "خالی",
   "enterName": "لطفاً یک اسم وارد کن",
-  "everyoneDrinks": "همه می‌نوشند!",
-  "everyoneFinishesDrink": "همه نوشیدنی‌شان را تمام می‌کنند!",
   "everyoneWins": "همه برنده می‌شوند!",
   "firstPlayer": "بازیکن اول",
   "fortuneWheel": "چرخ شانس",
-  "frikiQuestionPenalty": "هرکی چیزی یادش نیاد یا تکراری بگه، لیوان مشروبش رو تموم می‌کنه",
   "game321Drink": "۳، ۲، ۱...!",
   "gameBoardNotConfigured": "خطا: برد پیکربندی نشده است",
   "gameDrinkRoulette": "رولت",
@@ -250,14 +217,6 @@
   "gameTruthDare": "حقیقت یا جرئت",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "من هیچ‌وقت...",
-  "hidalgoCount": "{count, plural, =1{۱ لیوان} other{{count} لیوان}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "برای فعال کردن ویجت، برنامه را یک بار باز کن",
   "horseRaceProgressA11y": "{suit}: مرحلهٔ {position} از {total}",
   "impostorTextAllImpostorsFound": "همه شیادها پیدا شدند!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "نتایج رای گیری",
   "impostorTextVotingTie": "تساوی: هیچ کس حذف نمی شود.",
   "lastPlayer": "بازیکن آخر",
-  "losingTeamDrinks": "تیم بازنده می‌نوشد",
   "managePlayers": "مدیریت بازیکن‌ها",
   "managePlayersButton": "مدیریت بازیکن‌ها",
   "manageTeam": "مدیریت تیم",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "همه جواب می‌دهند؛ اقلیت می‌نوشد",
   "preferenceTitle": "کدوم رو ترجیح می‌دی؟",
   "previous": "قبلی",
   "privacyOptionsTooltip": "گزینه های حفظ حریم خصوصی",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "دوجین دوم",
   "rouletteThirdDozen": "دوجین سوم",
   "secondsRemaining": "ثانیه باقی مانده",
-  "selectedPlayerDrinks": "بازیکن انتخاب‌شده می‌نوشد",
-  "sipCount": "{count, plural, =1{۱ جرعه} other{{count} جرعه}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "رد کردن تایمر",
   "spinRoulette": "چرخاندن رولت",
   "startRace": "شروع مسابقه",
@@ -458,7 +406,6 @@
   "tapToSkip": "برای رد کردن بزن",
   "teams": "تیم‌ها",
   "thanksForPlaying": "ممنون که Wombo Combo بازی کردید!",
-  "thoseWhoDidDrink": "کسانی که این کار را کرده‌اند یا این کار با آن‌ها شده است، می‌نوشند! 🍻",
   "timeUp": "وقت تموم شد!",
   "truthTitle": "حقیقت",
   "truthUpper": "حقیقت",
@@ -583,22 +530,6 @@
   "wait": "صبر کن...",
   "webLoadGamesFailed": "بازی ها بارگیری نشد. اتصال خود را بررسی کنید.",
   "whatDoYouPreferUpper": "کدوم رو ترجیح می‌دی؟",
-  "winsHidalgosToDistribute": "{count, plural, =1{۱ لیوان برای پخش کردن می‌بری} other{{count} لیوان برای پخش کردن می‌بری}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{۱ جرعه برای پخش کردن می‌بری} other{{count} جرعه برای پخش کردن می‌بری}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "من هیچ‌وقت...",
   "rewardShop_reorderPlayers": "تغییر ترتیب بازیکنان",
   "rewardShop_statistics": "آمار بازی",

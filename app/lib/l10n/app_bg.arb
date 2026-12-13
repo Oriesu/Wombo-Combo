@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Открийте всяко отборно предизвикателство.",
   "achievementDescription_terrible_decisions_expert": "Открийте всяко ужасно решение.",
   "achievementDescription_truth_seeker": "Открийте всяка истина.",
-  "achievementDescription_wombo_combo_bottoms_up": "Открийте всички предизвикателства с пиене.",
   "achievementDescription_wombo_combo_champion": "Завършете игра Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Открийте всички въпроси за любители на науката и технологиите.",
-  "achievementDescription_wombo_combo_rulebook": "Открийте всяко правило.",
   "achievementEasterEgg": "Скрито великденско яйце",
   "achievementsCount": "Отключени: {completed} от {total}",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Шампион на отборното предизвикателство",
   "achievementTitle_terrible_decisions_expert": "Експерт по ужасни решения",
   "achievementTitle_truth_seeker": "Истина или предизвикателство: Търсач на истината",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Наздраве!",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Шампион",
   "achievementTitle_wombo_combo_geek": "Експерт по Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Правилник на Wombo Combo",
   "add": "Добави",
   "addNamesHint": "Добавяне на имена",
   "addNamesUnlockModes": "Добавете играчи, за да отключите още режими, предизвикателства и въпроси.",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Син отбор",
-  "boardModeNormal": "Нормален",
-  "boardModeWithAlcohol": "С алкохол",
   "bugReportAdditionalInfoHint": "Какво се случи? Какво очаквахте да се случи?",
   "bugReportAdditionalInfoLabel": "Допълнителна информация",
   "bugReportCategoryFunctionality": "Функционалност",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Правило",
   "changesSavedAutomatically": "Промените се запазват автоматично",
-  "cheers": "Наздраве 🍻",
   "choose": "Избери:",
   "christmasGoodTeam": "Послушни деца",
   "christmasNaughtyTeam": "Непослушни деца",
-  "communistRoundContent": "КОМУНИСТИЧЕСКИ РУНД ☭ Ако един играч трябва да пие, пият всички.",
-  "communistRoundTitle": "КОМУНИСТИЧЕСКИ РУНД!",
   "congratulations": "Поздравления!",
   "continueButton": "Продължи",
   "currentPlayers": "Текущи играчи ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Изхвърлени карти",
   "drawCard": "Изтегли карта",
-  "drinkActionTitle": "Пий!",
-  "drinkForEachMissing": "Пий за всеки липсващ отговор",
-  "drinkingRules": "Правила за пиене",
-  "drinksHidalgos": "{count, plural, =1{ПИЕ 1 ЧАША} other{ПИЕ {count} ЧАШИ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{ПИЕ 1 ГЛЪТКА} other{ПИЕ {count} ГЛЪТКИ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Напитка!",
   "duplicateName": "Това име вече съществува",
   "empty": "Празно",
   "enterName": "Въведете име",
-  "everyoneDrinks": "Всички пият!",
-  "everyoneFinishesDrink": "Всички допиват напитката си!",
   "everyoneWins": "Всички печелят!",
   "firstPlayer": "Първи играч",
   "fortuneWheel": "Колелото на късмета",
-  "frikiQuestionPenalty": "Който не се сети или повтори, си допива питието",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Грешка: игралното поле не е настроено",
   "gameDrinkRoulette": "Рулетка",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Истина или предизвикателство",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Аз никога не съм",
-  "hidalgoCount": "{count, plural, =1{1 чаша} other{{count} чаши}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Отвори приложението веднъж, за да активираш уиджета",
   "horseRaceProgressA11y": "{suit}: етап {position} от {total}",
   "impostorTextAllImpostorsFound": "Всички измамници са открити!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Резултати от гласуването",
   "impostorTextVotingTie": "Равенство: никой не е елиминиран.",
   "lastPlayer": "Последен играч",
-  "losingTeamDrinks": "Загубилият отбор пие",
   "managePlayers": "Управление на играчите",
   "managePlayersButton": "Управлявай играчите",
   "manageTeam": "Управление на отбора",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Всички отговарят, малцинството пие",
   "preferenceTitle": "Какво предпочиташ?",
   "previous": "Предишен",
   "privacyOptionsTooltip": "Опции за поверителност",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-ра дузина",
   "rouletteThirdDozen": "3-та дузина",
   "secondsRemaining": "секунди остават",
-  "selectedPlayerDrinks": "Избраният играч пие",
-  "sipCount": "{count, plural, =1{1 глътка} other{{count} глътки}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Пропусни таймера",
   "spinRoulette": "Завърти рулетката",
   "startRace": "Старт на състезанието",
@@ -458,7 +406,6 @@
   "tapToSkip": "Докосни, за да пропуснеш",
   "teams": "Отбори",
   "thanksForPlaying": "Благодарим, че игра Wombo Combo!",
-  "thoseWhoDidDrink": "Който го е правил или на когото му се е случвало, пие! 🍻",
   "timeUp": "Времето изтече!",
   "truthTitle": "Истина",
   "truthUpper": "ИСТИНА",
@@ -583,22 +530,6 @@
   "wait": "Изчакай...",
   "webLoadGamesFailed": "Игрите не можаха да се заредят. Проверете връзката си.",
   "whatDoYouPreferUpper": "КАКВО ПРЕДПОЧИТАШ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{ПЕЧЕЛИ 1 ЧАША ЗА РАЗДАВАНЕ} other{ПЕЧЕЛИ {count} ЧАШИ ЗА РАЗДАВАНЕ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ПЕЧЕЛИ 1 ГЛЪТКА ЗА РАЗДАВАНЕ} other{ПЕЧЕЛИ {count} ГЛЪТКИ ЗА РАЗДАВАНЕ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "АЗ НИКОГА НЕ СЪМ",
   "rewardShop_reorderPlayers": "Пренареждане на играчите",
   "rewardShop_statistics": "Статистика на играта",

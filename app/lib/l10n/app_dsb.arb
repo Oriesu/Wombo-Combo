@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Wótkryjśo wšykne mustwowe nadawki.",
   "achievementDescription_terrible_decisions_expert": "Wótkryjśo wšykne groźne rozsudy.",
   "achievementDescription_truth_seeker": "Wótkryjśo wšykne pšašanja wó pšawźe.",
-  "achievementDescription_wombo_combo_bottoms_up": "Wótkryjśo wšykne nadawki k piśu.",
   "achievementDescription_wombo_combo_champion": "Dokóńcćo graśe Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Wótkryjśo wšykne geekowe pšašanja.",
-  "achievementDescription_wombo_combo_rulebook": "Wótkryjśo wšykne pšawidła.",
   "achievementEasterEgg": "Schowane jatšowne jajo",
   "achievementsCount": "Wótwórjone: {completed}/{total}",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Měšter mustwowych nadawkow",
   "achievementTitle_terrible_decisions_expert": "Ekspert groźnych rozsudow",
   "achievementTitle_truth_seeker": "Pšawda abo nadawk: pytar pšawdy",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Do dna!",
   "achievementTitle_wombo_combo_champion": "Šampion Wombo Combo",
   "achievementTitle_wombo_combo_geek": "Geek Wombo Combo",
-  "achievementTitle_wombo_combo_rulebook": "Pšawidła Wombo Combo",
   "add": "Pśidaś",
   "addNamesHint": "Mjenja pśidaś",
   "addNamesUnlockModes": "Pśidajśo grajarjow, aby dalšne modusy, wupominanja a pšašanja wótwórili",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Módre mustwo",
-  "boardModeNormal": "Normalny",
-  "boardModeWithAlcohol": "Z alkoholom",
   "bugReportAdditionalInfoHint": "Co jo se stało? Co sy ty wócakowała?",
   "bugReportAdditionalInfoLabel": "pśidatne informacije",
   "bugReportCategoryFunctionality": "funkcionalnosć",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Pšawidło",
   "changesSavedAutomatically": "Změny se awtomatiski składuju",
-  "cheers": "Na strowje 🍻",
   "choose": "Wubjeŕ:",
   "christmasGoodTeam": "Pósłušne źiśi",
   "christmasNaughtyTeam": "Njepósłušne źiśi",
-  "communistRoundContent": "KOMUNISTISKA RUNDA ☭: jolic jadyn grajaŕ musy piś, piju wšykne",
-  "communistRoundTitle": "KOMUNISTISKA RUNDA!",
   "congratulations": "Glukužycenje!",
   "continueButton": "Dalej",
   "currentPlayers": "Aktualne grajarje ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Wótpołožone kórty",
   "drawCard": "Kórtu śěgnuś",
-  "drinkActionTitle": "Wupij!",
-  "drinkForEachMissing": "Pij za kuždu felujucu",
-  "drinkingRules": "Pšawidła piśa",
-  "drinksHidalgos": "{count, plural, =1{PIJ 1 GLAŽKU} other{PIJ {count} GLAŽKOW}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{PIJ 1 SRK} other{PIJ {count} SRKOW}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Pij!",
   "duplicateName": "Toś to mě južo eksistěrujo",
   "empty": "Prozne",
   "enterName": "Pšosym zapódajśo mě",
-  "everyoneDrinks": "Wšykne piju!",
-  "everyoneFinishesDrink": "Wšykne dopiju swóju piśe!",
   "everyoneWins": "Wšykne dobywaju!",
   "firstPlayer": "Prědny grajaŕ",
   "fortuneWheel": "kólaso gluki",
-  "frikiQuestionPenalty": "Chtož njewě wótegrono abo jo wóspjetujo, wupijo swój napój.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Zmólka: grajowe pólo njejo konfigurěrowane",
   "gameDrinkRoulette": "Ruleta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Pšawda abo nadawk",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Njejsom hyšći nigda...",
-  "hidalgoCount": "{count, plural, =1{1 glažka} other{{count} glažkow}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Wócyń nałoženje raz, aby widget aktiwěrował",
   "horseRaceProgressA11y": "{suit}: etapa {position} z {total}",
   "impostorTextAllImpostorsFound": "Wšych wobšudnikow su namakali!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "wuslědk wótgłosowanja",
   "impostorTextVotingTie": "Njerozsudnje: Nichten njewupadnjo.",
   "lastPlayer": "Slědny grajaŕ",
-  "losingTeamDrinks": "Pśegrałe mustwo pijo",
   "managePlayers": "Grajarje zastojaś",
   "managePlayersButton": "Grajarje zastojaś",
   "manageTeam": "Mustwo zastojaś",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Wšykne wótegranju; mjeńšyna pijo",
   "preferenceTitle": "Co by radšej?",
   "previous": "Pjerwjejšny",
   "privacyOptionsTooltip": "Nastajenja priwatnosći",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2. tuzin",
   "rouletteThirdDozen": "3. tuzin",
   "secondsRemaining": "sekundow wušej",
-  "selectedPlayerDrinks": "Wubrany grajaŕ pijo",
-  "sipCount": "{count, plural, =1{1 srk} other{{count} srkow}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Casoměr pśeskócyś",
   "spinRoulette": "Ruletu wjerśeś",
   "startRace": "Wuběg startowaś",
@@ -458,7 +406,6 @@
   "tapToSkip": "Pótikni za pśeskócenje",
   "teams": "Mustwa",
   "thanksForPlaying": "Źěkujomy se za graśe Wombo Combo!",
-  "thoseWhoDidDrink": "Tych, kótarež su to ZGÓTOWALI, piju! 🍻",
   "timeUp": "Cas jo zajšeł!",
   "truthTitle": "Pšawda",
   "truthUpper": "PŠAWDA",
@@ -583,22 +530,6 @@
   "wait": "Cakaj...",
   "webLoadGamesFailed": "Graśa njedaju se zacytaś. Pśekontrolěruj swój zwisk.",
   "whatDoYouPreferUpper": "CO BY RADŠEJ?",
-  "winsHidalgosToDistribute": "{count, plural, =1{DOBYWA 1 GLAŽKU K ROZDAWANJU} other{DOBYWA {count} GLAŽKOW K ROZDAWANJU}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{DOBYWA 1 SRK K ROZDAWANJU} other{DOBYWA {count} SRKOW K ROZDAWANJU}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "NJEJSOM HYŠĆI NIGDA...",
   "rewardShop_reorderPlayers": "Pórěd grajarjow změniś",
   "rewardShop_statistics": "Statistika grona",

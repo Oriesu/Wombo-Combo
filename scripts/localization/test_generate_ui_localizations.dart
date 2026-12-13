@@ -145,6 +145,21 @@ void main() {
       thematicRejected = true;
     }
     require(thematicRejected, 'Thematic ARB was accepted');
+    File.fromUri(folder.uri.resolve('appearance_en.arb')).deleteSync();
+    final supplements = Directory.fromUri(folder.uri.resolve('non_ios/'))..createSync();
+    final english = File.fromUri(supplements.uri.resolve('app_en.arb'));
+    english.writeAsStringSync('{"@@locale":"en","drinkingRules":"Drinking rules","@drinkingRules":{"description":"Switch label"}}');
+    final merged = gen.loadArbs(root, 'app')['en']!;
+    require(merged['caption'] == 'English' && merged['drinkingRules'] == 'Drinking rules' && merged.containsKey('@drinkingRules'),
+      'Drinking translations and metadata were not merged with their locale');
+    english.writeAsStringSync('{"@@locale":"en","caption":"Wrong"}');
+    var misplacedRejected = false;
+    try {
+      gen.loadArbs(root, 'app');
+    } on StateError {
+      misplacedRejected = true;
+    }
+    require(misplacedRejected, 'A shared label was accepted in the drinking supplement');
   } finally {
     root.deleteSync(recursive: true);
   }

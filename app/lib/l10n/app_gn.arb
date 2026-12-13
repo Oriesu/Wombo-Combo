@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Pedescubri opa desafío equipo rehegua.",
   "achievementDescription_terrible_decisions_expert": "Pedescubri opa decisión vaiete.",
   "achievementDescription_truth_seeker": "Edescubri opa añetegua.",
-  "achievementDescription_wombo_combo_bottoms_up": "Edescubri opa mba’e ojey’úva.",
   "achievementDescription_wombo_combo_champion": "Omohu'ã peteĩ ñembosarái Wombo Combo.",
   "achievementDescription_wombo_combo_geek": "Edescubri opa porandu geek rehegua.",
-  "achievementDescription_wombo_combo_rulebook": "Edescubri opaite regla.",
   "achievementEasterEgg": "Pascua rupi'a oñeñomíva",
   "achievementsCount": "{completed} de {total} ojedesblokea",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Campeón Desafío Equipo rehegua",
   "achievementTitle_terrible_decisions_expert": "Decisiones vaiete rehegua Experto",
   "achievementTitle_truth_seeker": "Añetegua térã Atrevimiento: Añetegua Buscador",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Yvy gotyo Yvate gotyo",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Campeón rehegua",
   "achievementTitle_wombo_combo_geek": "Wombo Combo Geek rehegua",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Reglamento rehegua",
   "add": "Emoĩ",
   "addNamesHint": "Emoĩ téra",
   "addNamesUnlockModes": "Emoĩ ñembosaráihára eipe'a hag̃ua hetave juego modo, desafío ha porandu",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Aty hovy",
-  "boardModeNormal": "Jepivegua",
-  "boardModeWithAlcohol": "Alcohol reheve",
   "bugReportAdditionalInfoHint": "Mbaʼépa oiko? ¿Mbaʼépa rehaʼarõ raʼe oiko?",
   "bugReportAdditionalInfoLabel": "Marandu ambuéva",
   "bugReportCategoryFunctionality": "Funcionalidad rehegua",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Regla",
   "changesSavedAutomatically": "Umi ñemoambue oñeñongatu ijeheguiete",
-  "cheers": "Tesãi rehe 🍻",
   "choose": "Eiporavo:",
   "christmasGoodTeam": "Mitã porã",
   "christmasNaughtyTeam": "Mitã akãhatã",
-  "communistRoundContent": "RONDA KOMUNISTA ☭: peteĩ ñembosaráihára hoy’uva’erãramo, opavave hoy’u",
-  "communistRoundTitle": "RONDA KOMUNISTA!",
   "congratulations": "Vy’apavẽ!",
   "continueButton": "Eku’e",
   "currentPlayers": "Ñembosaráihára ko’ág̃agua ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Kuatia oñemombóva",
   "drawCard": "Eguenohẽ kuatia",
-  "drinkActionTitle": "Hoy’upa!",
-  "drinkForEachMissing": "Hoy’u peteĩteĩ ndere’éiva rehe",
-  "drinkingRules": "Regla vevída je’urã",
-  "drinksHidalgos": "{count, plural, =1{HOY’U 1 VASO} other{HOY’U {count} VASO}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{HOY’U 1 TYKUERE} other{HOY’U {count} TYKUERE}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Hoy’u!",
   "duplicateName": "Ko téra oĩma",
   "empty": "Nandi",
   "enterName": "Emoinge ehai peteĩ téra",
-  "everyoneDrinks": "Opavave hoy’u!",
-  "everyoneFinishesDrink": "Opavave omohu’ã ho’úva!",
   "everyoneWins": "Opavave ogana!",
   "firstPlayer": "Ñembosaráihára peteĩha",
   "fortuneWheel": "Rueda de la Fortuna rehegua",
-  "frikiQuestionPenalty": "Pe ndojuhúiva mbohovái pyahu térã he’íva jey peteĩ mbohovái, tombopa hoy’úva.",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Jejavy: Tablero noñemohendaporãi",
   "gameDrinkRoulette": "Ruleta",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Añete térã desafío",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Che araka’eve...",
-  "hidalgoCount": "{count, plural, =1{1 vaso} other{{count} vaso}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Eipe’a app peteĩ jey emomba’apo hag̃ua widget",
   "horseRaceProgressA11y": "{suit}: etapa {position} de {total}",
   "impostorTextAllImpostorsFound": "¡Opavave impostor ojejuhu!",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Umi resultado votación rehegua",
   "impostorTextVotingTie": "Corbata: avave noñemboykéi.",
   "lastPlayer": "Ñembosaráihára paha",
-  "losingTeamDrinks": "Aty operdéva hoy’u",
   "managePlayers": "Eñangareko ñembosaráihárare",
   "managePlayersButton": "Eñangareko ñembosaráihárare",
   "manageTeam": "Emoakã aty",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Opavave ombohovái, sa’ive oĩva hoy’u",
   "preferenceTitle": "Mba’épa reiporavóne?",
   "previous": "Mboyvegua",
   "privacyOptionsTooltip": "Umi opción privacidad rehegua",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2ª docena",
   "rouletteThirdDozen": "3ª docena",
   "secondsRemaining": "segundo hembýva",
-  "selectedPlayerDrinks": "Ñembosaráihára ojeporavóva hoy’u",
-  "sipCount": "{count, plural, =1{1 tykuere} other{{count} tykuere}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Ehasa aravo",
   "spinRoulette": "Embojere ruleta",
   "startRace": "Eñepyrũ ñani",
@@ -458,7 +406,6 @@
   "tapToSkip": "Epoko ehasa hag̃ua",
   "teams": "Atykuéra",
   "thanksForPlaying": "Aguyje peñembosarái haguére Wombo Combo!",
-  "thoseWhoDidDrink": "Umi OJAPÓMAVA hoy’u! 🍻",
   "timeUp": "Opa aravo!",
   "truthTitle": "Añete",
   "truthUpper": "AÑETE",
@@ -583,22 +530,6 @@
   "wait": "Eha’arõ...",
   "webLoadGamesFailed": "Ndaikatúi okargávo ñembosarái. Ehecháke ne joaju.",
   "whatDoYouPreferUpper": "MBA’ÉPA REIPORAVÓNE?",
-  "winsHidalgosToDistribute": "{count, plural, =1{OGANA 1 VASO OME’Ẽ HAG̃UA} other{OGANA {count} VASO OME’Ẽ HAG̃UA}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{OGANA 1 TYKUERE OME’Ẽ HAG̃UA} other{OGANA {count} TYKUERE OME’Ẽ HAG̃UA}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "CHE ARAKA’EVE...",
   "rewardShop_bottleGame": "Embojere pe votélla",
   "rewardShop_features": "Mba’e ikatúva rejapo",

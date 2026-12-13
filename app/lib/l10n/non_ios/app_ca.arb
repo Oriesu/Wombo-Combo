@@ -1,0 +1,72 @@
+{
+  "@@locale": "ca",
+  "achievementDescription_wombo_combo_bottoms_up": "Descobriu cada indicació per beure.",
+  "achievementDescription_wombo_combo_rulebook": "Descobriu totes les regles.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Baix amunt",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Llibre de normes",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Amb alcohol",
+  "cellRuleTitle": "Regla",
+  "cheers": "Salut 🍻",
+  "communistRoundContent": "RONDA COMUNISTA ☭: si un jugador ha de beure, beu tothom",
+  "communistRoundTitle": "RONDA COMUNISTA!",
+  "drinkActionTitle": "A beure!",
+  "drinkForEachMissing": "Beu per cada una que et falti",
+  "drinkingRules": "Regles de beure",
+  "drinksHidalgos": "{count, plural, =1{BEU 1 GOT} other{BEU {count} GOTS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{BEU 1 GLOP} other{BEU {count} GLOPS}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Beu!",
+  "everyoneDrinks": "Beu tothom!",
+  "everyoneFinishesDrink": "Tothom s’acaba la beguda!",
+  "frikiQuestionPenalty": "Qui no en sàpiga cap més o repeteixi s'acaba la copa",
+  "hidalgoCount": "{count, plural, =1{1 got} other{{count} gots}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "L’equip perdedor beu",
+  "preferenceExplanation": "Respon tothom; la minoria beu",
+  "selectedPlayerDrinks": "El jugador seleccionat beu",
+  "sipCount": "{count, plural, =1{1 glop} other{{count} glops}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Els que ho hagin fet o a qui els ho hagin fet beuen! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{GUANYA 1 GOT PER REPARTIR} other{GUANYA {count} GOTS PER REPARTIR}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{GUANYA 1 GLOP PER REPARTIR} other{GUANYA {count} GLOPS PER REPARTIR}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

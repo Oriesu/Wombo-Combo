@@ -34,10 +34,8 @@
   "achievementDescription_team_challenge_champion": "Բացահայտեք յուրաքանչյուր թիմային մարտահրավեր:",
   "achievementDescription_terrible_decisions_expert": "Բացահայտեք յուրաքանչյուր սարսափելի որոշումը:",
   "achievementDescription_truth_seeker": "Բացահայտեք յուրաքանչյուր ճշմարտություն:",
-  "achievementDescription_wombo_combo_bottoms_up": "Բացահայտեք խմելու յուրաքանչյուր հուշում:",
   "achievementDescription_wombo_combo_champion": "Ավարտեք Wombo Combo խաղը:",
   "achievementDescription_wombo_combo_geek": "Բացահայտեք գեյքի յուրաքանչյուր հարց:",
-  "achievementDescription_wombo_combo_rulebook": "Բացահայտեք յուրաքանչյուր կանոն:",
   "achievementEasterEgg": "Թաքնված զատկական ձու",
   "achievementsCount": "{completed}-ը {total}-ից ապակողպված է",
   "@achievementsCount": {
@@ -90,10 +88,8 @@
   "achievementTitle_team_challenge_champion": "Թիմային մարտահրավերների չեմպիոն",
   "achievementTitle_terrible_decisions_expert": "Սարսափելի որոշումների փորձագետ",
   "achievementTitle_truth_seeker": "Ճշմարտություն կամ համարձակություն: Ճշմարտության որոնող",
-  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo. Ներքևից վեր",
   "achievementTitle_wombo_combo_champion": "Wombo Combo Չեմպիոն",
   "achievementTitle_wombo_combo_geek": "Wombo Combo-ի գիտակ",
-  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Կանոնագիրք",
   "add": "Ավելացնել",
   "addNamesHint": "Ավելացրու անուններ",
   "addNamesUnlockModes": "Ավելացրու խաղացողներ՝ ավելի շատ խաղային ռեժիմներ, մարտահրավերներ ու հարցեր բացելու համար",
@@ -155,8 +151,6 @@
     }
   },
   "blueTeam": "Կապույտ թիմ",
-  "boardModeNormal": "Սովորական",
-  "boardModeWithAlcohol": "Ալկոհոլով",
   "bugReportAdditionalInfoHint": "Ի՞նչ տեղի ունեցավ։ Ի՞նչ էիք սպասում, որ տեղի ունենա։",
   "bugReportAdditionalInfoLabel": "Լրացուցիչ տեղեկություն",
   "bugReportCategoryFunctionality": "Գործառույթ",
@@ -181,14 +175,10 @@
       }
     }
   },
-  "cellRuleTitle": "Կանոն",
   "changesSavedAutomatically": "Փոփոխությունները պահվում են ավտոմատ",
-  "cheers": "Կենաց 🍻",
   "choose": "Ընտրիր՝",
   "christmasGoodTeam": "Լավ երեխաներ",
   "christmasNaughtyTeam": "Չարաճճի երեխաներ",
-  "communistRoundContent": "ԿՈՄՈՒՆԻՍՏԱԿԱՆ ՌԱՈՒՆԴ ☭․ եթե մեկ խաղացող պետք է խմի, բոլորը խմում են",
-  "communistRoundTitle": "ԿՈՄՈՒՆԻՍՏԱԿԱՆ ՌԱՈՒՆԴ",
   "congratulations": "Շնորհավոր",
   "continueButton": "Շարունակել",
   "currentPlayers": "Ընթացիկ խաղացողներ ({count})",
@@ -211,35 +201,12 @@
   },
   "discards": "Դուրս նետվածներ",
   "drawCard": "Քարտ քաշել",
-  "drinkActionTitle": "Խմի՛ր",
-  "drinkForEachMissing": "Ամեն չասածի համար խմիր",
-  "drinkingRules": "Խմելու կանոններ",
-  "drinksHidalgos": "{count, plural, =1{ԽՄԻՐ 1 ԲԱԺԱԿ} other{ԽՄԻՐ {count} ԲԱԺԱԿ}}",
-  "@drinksHidalgos": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinksSips": "{count, plural, =1{ԽՄԻՐ 1 ԿՈՒՄ} other{ԽՄԻՐ {count} ԿՈՒՄ}}",
-  "@drinksSips": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "drinkTitle": "Խմի՛ր",
   "duplicateName": "Այս անունն արդեն կա",
   "empty": "Դատարկ",
   "enterName": "Մուտքագրիր անուն",
-  "everyoneDrinks": "Բոլորը խմում են",
-  "everyoneFinishesDrink": "Բոլորը վերջացնում են իրենց խմիչքը",
   "everyoneWins": "Բոլորը հաղթում են!",
   "firstPlayer": "Առաջին խաղացող",
   "fortuneWheel": "Բախտի անիվ",
-  "frikiQuestionPenalty": "Չիմացողը կամ կրկնողը վերջացնում է իր խմիչքը",
   "game321Drink": "3, 2, 1...!",
   "gameBoardNotConfigured": "Սխալ. տախտակը կազմաձևված չէ",
   "gameDrinkRoulette": "Ռուլետկա",
@@ -250,14 +217,6 @@
   "gameTruthDare": "Ճշմարտություն թե համարձակություն",
   "gameWomboCombo": "Wombo Combo",
   "gameYoNunca": "Ես երբեք չեմ...",
-  "hidalgoCount": "{count, plural, =1{1 բաժակ} other{{count} բաժակ}}",
-  "@hidalgoCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeWidgetFirstLaunch": "Բացիր հավելվածը մեկ անգամ՝ վիջեթը ակտիվացնելու համար",
   "horseRaceProgressA11y": "{suit}՝ {position}-րդ փուլը {total}-ից",
   "impostorTextAllImpostorsFound": "Բոլոր խաբեբաները գտնվեցին.",
@@ -339,7 +298,6 @@
   "impostorTextVotingResults": "Քվեարկության արդյունքները",
   "impostorTextVotingTie": "Ոչ ոք չի վերացվում.",
   "lastPlayer": "Վերջին խաղացող",
-  "losingTeamDrinks": "Պարտված թիմը խմում է",
   "managePlayers": "Կառավարել խաղացողներին",
   "managePlayersButton": "Կառավարել խաղացողներին",
   "manageTeam": "Կառավարել թիմը",
@@ -371,7 +329,6 @@
       }
     }
   },
-  "preferenceExplanation": "Բոլորը պատասխանում են, փոքրամասնությունը խմում է",
   "preferenceTitle": "Ո՞րը կընտրեիր",
   "previous": "Նախորդ",
   "privacyOptionsTooltip": "Գաղտնիության ընտրանքներ",
@@ -431,15 +388,6 @@
   "rouletteSecondDozen": "2-րդ տասներկյակ",
   "rouletteThirdDozen": "3-րդ տասներկյակ",
   "secondsRemaining": "վայրկյան մնաց",
-  "selectedPlayerDrinks": "Ընտրված խաղացողը խմում է",
-  "sipCount": "{count, plural, =1{1 կում} other{{count} կում}}",
-  "@sipCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "skipTimer": "Բաց թողնել ժամանակաչափը",
   "spinRoulette": "Պտտել ռուլետկան",
   "startRace": "Սկսել մրցավազքը",
@@ -458,7 +406,6 @@
   "tapToSkip": "Հպիր՝ բաց թողնելու համար",
   "teams": "Թիմեր",
   "thanksForPlaying": "Շնորհակալություն Wombo Combo խաղալու համար",
-  "thoseWhoDidDrink": "Ովքեր դա արել են կամ ում նկատմամբ դա արել են՝ խմում են! 🍻",
   "timeUp": "Ժամանակը վերջացավ",
   "truthTitle": "Ճշմարտություն",
   "truthUpper": "ՃՇՄԱՐՏՈՒԹՅՈՒՆ",
@@ -583,22 +530,6 @@
   "wait": "Սպասիր...",
   "webLoadGamesFailed": "Չհաջողվեց բեռնել խաղերը: Ստուգեք ձեր կապը:",
   "whatDoYouPreferUpper": "Ո՞ՐԸ ԿԸՆՏՐԵԻՐ",
-  "winsHidalgosToDistribute": "{count, plural, =1{ՇԱՀՈՒՄ ԵՍ 1 ԲԱԺԱԿ՝ ՏԱԼՈՒ ՀԱՄԱՐ} other{ՇԱՀՈՒՄ ԵՍ {count} ԲԱԺԱԿ՝ ՏԱԼՈՒ ՀԱՄԱՐ}}",
-  "@winsHidalgosToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "winsSipsToDistribute": "{count, plural, =1{ՇԱՀՈՒՄ ԵՍ 1 ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ} other{ՇԱՀՈՒՄ ԵՍ {count} ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ}}",
-  "@winsSipsToDistribute": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "yoNuncaUpper": "ԵՍ ԵՐԲԵՔ ՉԵՄ...",
   "rewardShop_reorderPlayers": "Փոխել խաղացողների հերթականությունը",
   "rewardShop_statistics": "Խաղի վիճակագրություն",

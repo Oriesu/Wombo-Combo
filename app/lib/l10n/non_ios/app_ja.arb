@@ -1,0 +1,72 @@
+{
+  "@@locale": "ja",
+  "achievementDescription_wombo_combo_bottoms_up": "あらゆる飲酒のプロンプトを発見してください。",
+  "achievementDescription_wombo_combo_rulebook": "あらゆるルールを発見してください。",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ボトムアップ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ルールブック",
+  "boardModeNormal": "通常",
+  "boardModeWithAlcohol": "飲酒あり",
+  "cellRuleTitle": "ルール",
+  "cheers": "乾杯 🍻",
+  "communistRoundContent": "共産主義ラウンド ☭、1人が飲むことになったら、全員が飲む",
+  "communistRoundTitle": "共産主義ラウンド！",
+  "drinkActionTitle": "飲もう！",
+  "drinkForEachMissing": "言えなかった数だけ飲む",
+  "drinkingRules": "飲酒ルール",
+  "drinksHidalgos": "{count, plural, =1{1杯飲む} other{{count}杯飲む}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1口飲む} other{{count}口飲む}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ドリンク！",
+  "everyoneDrinks": "全員飲む！",
+  "everyoneFinishesDrink": "全員グラスを飲み干す！",
+  "frikiQuestionPenalty": "思いつかないか、既出を言った人は飲み干す",
+  "hidalgoCount": "{count, plural, =1{1杯} other{{count}杯}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "負けたチームが飲む",
+  "preferenceExplanation": "全員回答し、少数派が飲む",
+  "selectedPlayerDrinks": "選ばれたプレイヤーが飲む",
+  "sipCount": "{count, plural, =1{1口} other{{count}口}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "やったことがある人も、されたことがある人も飲む！🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{配る1杯を獲得} other{配る{count}杯を獲得}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{配る1口を獲得} other{配る{count}口を獲得}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}
