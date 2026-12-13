@@ -3,7 +3,6 @@ import 'achievement_catalog.dart';
 
 bool isAchievementVisible(AchievementEntry item, AchievementSyncUpdate progress, DateTime date) {
   if (item.isComplete(progress)) return true;
-  date = AppEventThemeController.instance.seasonalDate(date);
   return switch (item.key) {
     AchievementKeys.halloweenJokers => AppEventThemeController.isHalloweenDate(date),
     AchievementKeys.christmasListSwitch => AppEventThemeController.isChristmasDate(date),

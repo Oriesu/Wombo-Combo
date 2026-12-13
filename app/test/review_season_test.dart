@@ -9,43 +9,44 @@ import 'package:wombo_combo_test_target/common/player/player_provider.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final controller = AppEventThemeController.instance;
-  tearDown(() => controller.setReviewTheme(null));
 
   test('former seasonal review names do not override the calendar', () {
     SharedPreferences.setMockInitialValues({});
     final actual = controller.seasonalTheme;
-    final players = PlayersProvider(initialPlayers: ['XReview', 'EasterReview', 'SpookyReview']);
+    const names = ['XReview', 'EasterReview', 'SpookyReview'];
+    final players = PlayersProvider(initialPlayers: [...names]);
     expect(controller.seasonalTheme, actual);
-    players.removePlayer('SpookyReview');
-    expect(controller.seasonalTheme, actual);
+    for (final name in names) {
+      expect(PlayersProvider.isReviewPlayerName(name), isFalse);
+      players.removePlayer(name);
+      expect(controller.seasonalTheme, actual);
+      players.addPlayer(name);
+      expect(controller.seasonalTheme, actual);
+    }
     players.dispose();
   });
 
-  test('preview switches shop and achievement eligibility without moving the clock', () {
-    final actual = DateTime(2026, 6, 15, 12);
+  test('seasonal shop and achievements follow the supplied calendar date', () {
     final owned = RewardShop.starters.toSet();
-    final initial = ShopSelection.draw(actual, owned);
     final progress = AchievementSyncUpdate();
-    const events = {
-      AppEventTheme.christmas: ('gift', AchievementKeys.christmasListSwitch),
-      AppEventTheme.easter: ('bunny', AchievementKeys.easterEggs),
-      AppEventTheme.halloween: ('pumpkin', AchievementKeys.halloweenJokers)
+    final events = {
+      AppEventTheme.christmas: (DateTime(2026, 12, 25, 12), 'gift', AchievementKeys.christmasListSwitch),
+      AppEventTheme.easter: (AppEventThemeController.easterSunday(2026), 'bunny', AchievementKeys.easterEggs),
+      AppEventTheme.halloween: (DateTime(2026, 10, 31, 12), 'pumpkin', AchievementKeys.halloweenJokers)
     };
-    expect(initial.event, isNull);
+    final normalDate = DateTime(2026, 6, 15, 12);
+    expect(ShopSelection.draw(normalDate, owned).event, isNull);
+    expect(AppEventThemeController.eventForDate(normalDate), AppEventTheme.normal);
     for (final entry in events.entries) {
-      controller.setReviewTheme(entry.key);
-      expect(controller.selected, entry.key);
-      final selection = initial.at(actual, owned);
-      expect(selection.event, entry.value.$1);
-      expect(selection.startsAt, initial.startsAt);
-      expect(selection.expiresAt, initial.expiresAt);
+      final (date, image, achievement) = entry.value;
+      expect(AppEventThemeController.eventForDate(date), entry.key);
+      expect(ShopSelection.draw(date, owned).event, image);
+      expect(RewardShop.available(image, normalDate), isFalse);
+      expect(isAchievementVisible(AchievementEntry(achievement), progress, normalDate), isFalse);
       for (final other in events.entries) {
-        expect(isAchievementVisible(AchievementEntry(other.value.$2), progress, actual), other.key == entry.key);
+        expect(RewardShop.available(other.value.$2, date), other.key == entry.key);
+        expect(isAchievementVisible(AchievementEntry(other.value.$3), progress, date), other.key == entry.key);
       }
     }
-    controller.setReviewTheme(null);
-    expect(controller.seasonalDate(actual), actual);
-    expect(initial.at(actual, owned).event, isNull);
-    expect(AppEventThemeController.eventForDate(actual), AppEventTheme.normal);
   });
 }

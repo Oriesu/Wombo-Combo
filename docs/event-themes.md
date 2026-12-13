@@ -22,7 +22,7 @@ The screen uses native switches, labeled RGB sliders and swatches, a horizontall
 
 ## Calendar
 
-Calendar windows use the device's local date and include both endpoints.
+Calendar windows use the device's local date and include both endpoints. Player names cannot override the calendar or change seasonal shop and achievement eligibility.
 
 | Event | Dates | Features |
 | --- | --- | --- |
