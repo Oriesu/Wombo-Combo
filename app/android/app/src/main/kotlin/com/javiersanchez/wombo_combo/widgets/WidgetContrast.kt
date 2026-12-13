@@ -35,7 +35,7 @@ internal object WidgetContrast {
         return when {
             (month == Calendar.OCTOBER && day >= 21) ||
                 (month == Calendar.NOVEMBER && day <= 4) -> "halloween"
-            month == Calendar.DECEMBER && day >= 19 -> "christmas"
+            month == Calendar.DECEMBER && day >= 10 -> "christmas"
             isEasterDate(calendar) -> "easter"
             else -> "normal"
         }

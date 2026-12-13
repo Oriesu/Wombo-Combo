@@ -9,7 +9,7 @@ void main() {
   test('Halloween and Christmas windows include both boundary dates', () {
     for (final year in [2026, 2027, 2028]) {
       for (final day in [DateTime(year, 10, 20, 23, 59), DateTime(year, 11, 5),
-          DateTime(year, 12, 18, 23, 59), DateTime(year + 1, 1, 1)]) {
+          DateTime(year, 12, 9, 23, 59), DateTime(year + 1, 1, 1)]) {
         expect(AppEventThemeController.eventForDate(day), AppEventTheme.normal);
       }
       for (var day = DateTime(year, 10, 21); day.isBefore(DateTime(year, 11, 5));
@@ -17,7 +17,7 @@ void main() {
         expect(AppEventThemeController.eventForDate(day), AppEventTheme.halloween);
         expect(AppEventThemeController.eventForDate(day, eventsEnabled: false), AppEventTheme.normal);
       }
-      for (var day = DateTime(year, 12, 19); day.year == year;
+      for (var day = DateTime(year, 12, 10); day.year == year;
           day = DateTime(day.year, day.month, day.day + 1)) {
         expect(AppEventThemeController.eventForDate(day), AppEventTheme.christmas);
         expect(AppEventThemeController.eventForDate(day, eventsEnabled: false), AppEventTheme.normal);

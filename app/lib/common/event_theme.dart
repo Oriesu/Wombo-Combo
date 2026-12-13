@@ -144,7 +144,7 @@ class AppEventThemeController extends ChangeNotifier {
       (date.month == 11 && date.day <= 4);
 
   static bool isChristmasDate(DateTime date) =>
-      date.month == 12 && date.day >= 19;
+      date.month == 12 && date.day >= 10;
 
   // Gregorian Easter Sunday (Meeus/Jones/Butcher computus).
   static DateTime easterSunday(int year) {

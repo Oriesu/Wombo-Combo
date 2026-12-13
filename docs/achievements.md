@@ -65,7 +65,7 @@ The local screen sorts visible achievements by completion first, then descending
 
 ### Seasonal achievements
 
-Incomplete seasonal achievements appear in the local list only within their respective calendar windows (Halloween: October 21–November 4; Christmas: December 19–31; Easter: ten days before Easter Sunday through three days after). Completed seasonal achievements remain visible all year. The displayed count and progress bar use the visible entries only; hidden partial progress is retained. Visibility follows calendar dates regardless of the event interface preference, while earning the achievements still requires the corresponding event conditions.
+Incomplete seasonal achievements appear in the local list only within their respective calendar windows (Halloween: October 21–November 4; Christmas: December 10–31; Easter: ten days before Easter Sunday through three days after). Completed seasonal achievements remain visible all year. The displayed count and progress bar use the visible entries only; hidden partial progress is retained. Visibility follows calendar dates regardless of the event interface preference, while earning the achievements still requires the corresponding event conditions.
 
 Halloween records the four distinct jokers at reveal time: two in the Spanish deck and two in the poker deck. Merely including a joker in a shuffled deck does not count. The effective Halloween theme must be active.
 
