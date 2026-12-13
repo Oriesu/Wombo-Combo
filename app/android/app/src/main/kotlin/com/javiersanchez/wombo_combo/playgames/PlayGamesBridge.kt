@@ -40,6 +40,7 @@ class PlayGamesBridge(
     private val snapshotsClient by lazy { PlayGames.getSnapshotsClient(activity) }
     private val cloud by lazy { CloudProgressBridge(playersClient, snapshotsClient) }
     private val artwork by lazy { AchievementArtworkBridge(activity, playersClient, achievementsClient) }
+    private val gameStats by lazy { PlatformGameStatsReporter(activity) }
     private val sessionWaiters = mutableListOf<MethodChannel.Result>()
     private var sessionInteractive = false
     private var sessionInitial = false
@@ -80,6 +81,8 @@ class PlayGamesBridge(
                     call.argument<Boolean>("initial") == true,
                     result
                 )
+
+                "recordGameStats" -> gameStats.record(call.arguments, result)
 
                 "syncAchievements" -> syncAchievements(call.arguments, result)
 

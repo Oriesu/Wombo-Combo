@@ -503,7 +503,7 @@ class WomboComboLogic extends ChangeNotifier {
     final positions = List<int>.from(_playerPositions);
     positions[playerIndex] = position;
     final landedType = _boardConfig.firstWhere((cell) => cell.number == position).type;
-    if (landedType != BoardCellType.start && landedType != BoardCellType.end) {
+    if (_countsAsBoardLanding(landedType)) {
       GameStatistics.instance.cell(landedType.name);
     }
     _playerPositions = List<int>.unmodifiable(positions);
@@ -654,12 +654,21 @@ class WomboComboLogic extends ChangeNotifier {
     _ => _transformedCell(position)
   };
 
-  List<BoardCell> _createInitialBoardConfig() {
-    if (withAlcohol) return _initialBoardConfig;
-    return List<BoardCell>.unmodifiable(
-      _initialBoardConfig.map((cell) => _normalReplacement(cell.number) ?? cell)
-    );
-  }
+  static final _normalBoardConfig = List<BoardCell>.unmodifiable(
+    _initialBoardConfig.map((cell) => _normalReplacement(cell.number) ?? cell)
+  );
+
+  static final statisticsCellTypes = Set<BoardCellType>.unmodifiable({
+    for (final cell in _normalBoardConfig)
+      if (_countsAsBoardLanding(cell.type)) cell.type,
+    if (includesDrinkingPrompts)
+      for (final cell in _initialBoardConfig)
+        if (_countsAsBoardLanding(cell.type)) cell.type
+  });
+
+  static bool _countsAsBoardLanding(BoardCellType type) => type != BoardCellType.start && type != BoardCellType.end;
+
+  List<BoardCell> _createInitialBoardConfig() => withAlcohol ? _initialBoardConfig : _normalBoardConfig;
 
   void _transformCell(int position) {
     final index = _boardConfig.indexWhere((cell) => cell.number == position);

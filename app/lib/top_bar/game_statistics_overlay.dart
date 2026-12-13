@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-import '../common/drinking_prompts.dart';
 import '../achievements/achievement_catalog.dart';
 import '../achievements/achievement_service.dart';
 import '../achievements/game_statistics.dart';
@@ -13,6 +12,7 @@ import '../l10n/l10n.dart';
 import '../screens/versus/versus_challenge.dart';
 import '../screens/versus/versus_text.dart';
 import '../screens/wombo_combo/game_board.dart';
+import '../screens/wombo_combo/wombo_combo_logic.dart';
 import 'achievement_top_bar.dart';
 import 'audio/app_audio_controller.dart';
 
@@ -103,8 +103,7 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
     final completed = achievementEntries.where((item) => item.isComplete(rewards.progress)).length;
     final mechanics = RewardShop.mechanics.keys.where(service.owns).length;
     final images = service.ownedImages.length;
-    final total = achievementEntries.length + RewardShop.mechanics.length + RewardShop.images.length;
-    final fraction = (completed + mechanics + images) / total;
+    final fraction = service.gameProgressFraction(rewards.progress);
     return _section(labels[0], [
       Center(child: SizedBox.square(dimension: 104, child: Stack(alignment: Alignment.center, children: [
         SizedBox.expand(child: CircularProgressIndicator(value: fraction, strokeWidth: 9,
@@ -136,17 +135,19 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
       if (service.owns(RewardShop.wheel)) ('fortuneWheel', l.shopText(RewardShop.wheel))
     ];
     final measured = times.fold<int>(0, (total, item) => total + (counts['time:${item.$1}'] ?? 0));
-    final cells = <BoardCellType, String>{
-      if (includesDrinkingPrompts) BoardCellType.rule: l.cellRuleTitle,
-      BoardCellType.challenge: l.cellChallengeTitle,
-      BoardCellType.yoNunca: l.gameYoNunca, BoardCellType.geek: l.cellGeekQuestionTitle,
-      BoardCellType.mostLikely: l.gameMostLikely, BoardCellType.oneTwoThree: l.game321Drink,
-      BoardCellType.truth: l.truthTitle,
-      if (includesDrinkingPrompts) BoardCellType.finishDrink: l.drinkTitle,
-      if (includesDrinkingPrompts) BoardCellType.drinkAction: l.drinkActionTitle,
-      BoardCellType.preference: l.preferenceTitle,
-      if (includesDrinkingPrompts) BoardCellType.communist: l.communistRoundTitle,
-      BoardCellType.versus: l.versusText('versus')
+    final cellLabels = <BoardCellType, String Function()>{
+      BoardCellType.rule: () => l.cellRuleTitle,
+      BoardCellType.challenge: () => l.cellChallengeTitle,
+      BoardCellType.yoNunca: () => l.gameYoNunca,
+      BoardCellType.geek: () => l.cellGeekQuestionTitle,
+      BoardCellType.mostLikely: () => l.gameMostLikely,
+      BoardCellType.oneTwoThree: () => l.game321Drink,
+      BoardCellType.truth: () => l.truthTitle,
+      BoardCellType.finishDrink: () => l.drinkTitle,
+      BoardCellType.drinkAction: () => l.drinkActionTitle,
+      BoardCellType.preference: () => l.preferenceTitle,
+      BoardCellType.communist: () => l.communistRoundTitle,
+      BoardCellType.versus: () => l.versusText('versus')
     };
     return _section(labels[1], [
       _expandable(labels[2], [
@@ -167,6 +168,7 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
           ('count:impostor', l.gameImpostor), ('count:horseRace', l.gameHorseRace),
           ('count:roulette', '${l.gameDrinkRoulette} · ${labels[17]}'),
           ('count:versusGeneration', labels[12]), ('count:womboCombo', l.gameWomboCombo),
+          if (service.owns(RewardShop.bottle)) ('count:bottle', '${l.shopText(RewardShop.bottle)} · ${labels[17]}'),
           if (service.owns(RewardShop.wheel)) ('count:fortuneWheel', '${l.shopText(RewardShop.wheel)} · ${labels[17]}')
         ]),
         _expandable(labels[13], [
@@ -175,8 +177,9 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
         ])
       ]),
       _expandable(labels[6], [
-        for (final entry in cells.entries)
-          _metric(entry.value, '${counts['cell:${entry.key.name}'] ?? 0}')
+        for (final entry in cellLabels.entries)
+          if (WomboComboLogic.statisticsCellTypes.contains(entry.key))
+            _metric(entry.value(), '${counts['cell:${entry.key.name}'] ?? 0}')
       ])
     ]);
   }
