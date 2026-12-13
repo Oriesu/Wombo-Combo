@@ -1,7 +1,7 @@
 import unittest
 
 from scripts.achievements.sync_game_center import (
-  ACHIEVEMENTS, VERSIONS, LOCALIZATIONS, GOOGLE_POINTS, LOCALES, allocate_points, achievement_payload,
+  ACHIEVEMENTS, VERSIONS, LOCALIZATIONS, GOOGLE_POINTS, LOCALES, RETIRED_ACHIEVEMENTS, allocate_points, achievement_payload,
   localization_payload, desired_catalog, build_plan, fit_title, fit_text, title_size, description_size, unique_title
 )
 
@@ -24,7 +24,8 @@ class GameCenterTest(unittest.TestCase):
 
   def test_catalog_matches_localization_source(self):
     catalog = desired_catalog()
-    self.assertEqual(len(catalog), 38)
+    self.assertEqual(set(catalog), set(GOOGLE_POINTS) - RETIRED_ACHIEVEMENTS)
+    self.assertEqual(sum(item["points"] for item in catalog.values()), 957)
     self.assertEqual(len(LOCALES), 50)
     for item in catalog.values():
       self.assertEqual(set(item["localizations"]), set(LOCALES))
@@ -61,6 +62,21 @@ class GameCenterTest(unittest.TestCase):
         return [{"id": "foreign", "attributes": {"vendorIdentifier": "external"}}]
     with self.assertRaisesRegex(RuntimeError, "Unexpected remote"):
       build_plan(Foreign(), "detail", {"test_key": {}})
+
+
+  def test_retired_remote_achievement_requires_manual_archival_then_is_ignored(self):
+    class Remote:
+      def __init__(self, key, archived):
+        self.key = key
+        self.archived = archived
+
+      def list(self, path, params=None):
+        return [{"id": "retired", "attributes": {"vendorIdentifier": self.key, "archived": self.archived}}]
+
+    for key in RETIRED_ACHIEVEMENTS:
+      with self.assertRaisesRegex(RuntimeError, "archive or remove"):
+        build_plan(Remote(key, False), "detail", {})
+      self.assertEqual(build_plan(Remote(key, True), "detail", {}), [])
 
 
 if __name__ == "__main__":

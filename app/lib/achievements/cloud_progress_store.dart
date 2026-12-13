@@ -88,7 +88,13 @@ class CloudProgressStore {
       discoveries[key] = decodeAchievementIndexSet(raw, 9007199254740991);
     }
     return CloudProgress(
-      lists: {for (final key in cloudListKeys) if (prefs.containsKey(key)) key: (prefs.getStringList(key) ?? []).toSet()},
+      lists: {
+        for (final key in cloudListKeys)
+          if (prefs.containsKey(key))
+            key: key == cloudClaimedKey || key == cloudRemoteClaimedKey
+              ? activeAchievementClaims((prefs.getStringList(key) ?? []).toSet())
+              : (prefs.getStringList(key) ?? []).toSet()
+      },
       flags: {for (final key in cloudFlagKeys) if (prefs.getBool(key) == true) key},
       purchases: CloudProgress.canonicalPurchases(rawShop), richUnlocked: rawShop['richUnlocked'] == true,
       playLedger: playLedger, avatars: avatars, discoveries: discoveries

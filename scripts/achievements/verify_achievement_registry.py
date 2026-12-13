@@ -38,8 +38,16 @@ def main():
             catalog.split("abstract final class AchievementPoolKeys")[0]
         ))
         present = [definitions[key] for key in re.findall(r"AchievementEntry\(AchievementKeys\.(\w+)\)", catalog)]
-        assert len(present) == len(set(present)) == len(expected), platform
-        assert set(present) == expected, (platform, set(present) ^ expected)
+        flag = sources["common/drinking_prompts.dart"].read_text(encoding="utf-8").strip()
+        includes_drinking = flag == "const bool includesDrinkingPrompts = true;"
+        assert flag == f"const bool includesDrinkingPrompts = {str(platform != 'ios').lower()};", platform
+        conditional = re.findall(r"if \(includesDrinkingPrompts\) AchievementEntry\(AchievementKeys\.(\w+)\)", catalog)
+        assert conditional == ["womboComboRulebook", "womboComboBottomsUp"], platform
+        gated = {definitions[key] for key in conditional}
+        active = present if includes_drinking else [key for key in present if key not in gated]
+        wanted = expected if includes_drinking else expected - gated
+        assert len(active) == len(set(active)) == len(wanted), platform
+        assert set(active) == wanted, (platform, set(active) ^ wanted)
         assert len(definitions) == len(expected) and set(definitions.values()) == expected, platform
 
         overlay = sources["top_bar/achievements/achievement_overlay.dart"]
@@ -59,7 +67,7 @@ def main():
             source = file.read_text(encoding="utf-8")
             assert "AchievementsTrophyButton" not in source, file
             assert "top_bar/achievements/achievement_overlay.dart" not in source, file
-        print(f"{platform}: {len(present)} achievement keys match Google Play")
+        print(f"{platform}: {len(active)} achievement keys match the platform registry")
 
     return 0
 

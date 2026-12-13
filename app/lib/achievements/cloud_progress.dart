@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:math' as math;
 
+import '../common/drinking_prompts.dart';
 import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
 import 'reward_shop.dart';
@@ -25,6 +26,13 @@ const cloudFlagKeys = <String>{
   legacyExplorerKey, explorerMigrationKey, womboStartedKey, womboFinishedKey, roulettePlayedKey,
   rouletteZeroWinKey, horseRacePlayedKey, christmasSwitchKey, 'achievement_review_credit_v1'
 };
+
+Set<String> activeAchievementClaims(Set<String> claims) {
+  if (!includesDrinkingPrompts) {
+    claims.removeAll({AchievementKeys.womboComboBottomsUp, AchievementKeys.womboComboRulebook});
+  }
+  return claims;
+}
 
 /// Round IDs are immutable; cloud list union makes repeated restores idempotent.
 int rouletteLedgerAdjustment(Iterable<String> entries) {
@@ -127,11 +135,20 @@ class CloudProgress {
   factory CloudProgress.fromJson(Object? raw) {
     final map = _map(raw);
     final lists = _map(map['lists']).map((key, value) => MapEntry(key, _strings(value)));
+    for (final key in [cloudClaimedKey, cloudRemoteClaimedKey]) {
+      final claims = lists[key];
+      if (claims != null) activeAchievementClaims(claims);
+    }
     final flags = _strings(map['flags']);
     final purchases = canonicalPurchases(_map(map['purchases']));
     final ledger = _map(map['playLedger']).map((key, value) => MapEntry(key, _count(value)));
     final avatars = _map(map['avatars']).map((key, value) => MapEntry(key, CloudAvatarSelection.fromJson(value)));
-    final discoveries = _map(map['discoveries']).map((key, value) {
+    final rawDiscoveries = _map(map['discoveries']);
+    if (!includesDrinkingPrompts) {
+      rawDiscoveries.remove(AchievementPoolKeys.drinkingPhrases);
+      rawDiscoveries.remove(AchievementPoolKeys.rules);
+    }
+    final discoveries = rawDiscoveries.map((key, value) {
       if (value is! List) throw const FormatException('Invalid discovery list');
       return MapEntry(key, value.map(_count).toSet());
     });

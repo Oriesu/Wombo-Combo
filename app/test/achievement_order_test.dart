@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_visibility.dart';
 
@@ -27,7 +28,7 @@ void main() {
       AchievementKeys.never300,
       AchievementKeys.never500
     ]);
-    expect(keys[6], AchievementKeys.womboComboRulebook);
+    expect(keys[6], usesIosTarget ? AchievementKeys.teamChallengeChampion : AchievementKeys.womboComboRulebook);
     expect(keys.length, achievementEntries.length);
     expect(keys.toSet().length, achievementEntries.length);
   });

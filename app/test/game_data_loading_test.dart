@@ -8,6 +8,7 @@ import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/common/app_assets.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
+import 'package:wombo_combo_test_target/screens/wombo_combo/wombo_combo_logic.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -15,7 +16,7 @@ void main() {
   test('geek questions expose a separate localized penalty', () async {
     await GameData.loadForLocale(const Locale('es', 'ES'));
     final l10n = AppLocalizations(const Locale('es', 'ES'));
-    expect(l10n.frikiQuestionPenalty, 'El que no sepa o repita se acaba el cubata');
+    if (!usesIosTarget) expect(l10n.frikiQuestionPenalty, 'El que no sepa o repita se acaba el cubata');
     final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_ES.json'));
     expect((jsonDecode(raw) as Map<String, dynamic>).containsKey('frikiQuestionPenalty'), isFalse);
     expect(GameData.frikiQuestions.first, 'Por turnos, nombrad animes');
@@ -29,11 +30,28 @@ void main() {
     final esEs = AppLocalizations(const Locale('es', 'ES'));
     final esCo = AppLocalizations(const Locale('es', 'CO'));
     final en = AppLocalizations(const Locale('en'));
+    if (usesIosTarget) return;
     expect(esCo.frikiQuestionPenalty, es.frikiQuestionPenalty);
     expect(esEs.frikiQuestionPenalty, 'El que no sepa o repita se acaba el cubata');
     expect(en.frikiQuestionPenalty, 'Anyone who cannot think of one or repeats one finishes their drink');
     await GameData.loadForLocale(const Locale('en'));
     expect(esEs.frikiQuestionPenalty, 'El que no sepa o repita se acaba el cubata');
+  });
+
+  test('the board and drinking catalog follow the selected platform', () async {
+    final locale = const Locale('es', 'ES');
+    final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_ES.json'));
+    final catalog = jsonDecode(raw) as Map<String, dynamic>;
+    expect(catalog.containsKey('beber'), !usesIosTarget);
+    expect(catalog.containsKey('rules'), !usesIosTarget);
+    await GameData.loadForLocale(locale);
+    expect(GameData.beber.length, usesIosTarget ? 0 : 88);
+    expect(GameData.rules.length, usesIosTarget ? 0 : 33);
+
+    final logic = WomboComboLogic(players: ['A', 'B'], l10n: AppLocalizations(locale));
+    addTearDown(logic.dispose);
+    expect(logic.withAlcohol, !usesIosTarget);
+    expect(logic.boardConfig.any((cell) => cell.type.name == 'drinkAction'), !usesIosTarget);
   });
 
   test('current dare catalogs preserve every entry in order', () async {

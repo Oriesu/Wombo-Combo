@@ -17,6 +17,12 @@
     "ios": "common/ad_banner.dart",
     "web": "common/ad_banner.dart"
   },
+  "common/drinking_prompts.dart": {
+    "android": "common/drinking_prompts.dart",
+    "android_legacy": "common/drinking_prompts.dart",
+    "ios": "common/drinking_prompts_ios.dart",
+    "web": "common/drinking_prompts.dart"
+  },
   "common/home_widget_controller.dart": {
     "android": "common/home_widget_controller.dart",
     "android_legacy": "common/home_widget_controller.dart",

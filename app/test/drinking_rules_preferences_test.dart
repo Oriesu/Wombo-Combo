@@ -45,9 +45,9 @@ void main() {
     final normal = WomboComboLogic(players: const ['Ana', 'Bea'], l10n: l10n, withAlcohol: false);
     addTearDown(original.dispose);
     addTearDown(normal.dispose);
-    expect(original.withAlcohol, isTrue);
+    expect(original.withAlcohol, !usesIosTarget);
     expect(normal.withAlcohol, isFalse);
-    expect(original.showDrinkingRules, isTrue);
+    expect(original.showDrinkingRules, !usesIosTarget);
     expect(normal.showDrinkingRules, isFalse);
     const replacements = <int, BoardCellType>{
       2: BoardCellType.mostLikely,
@@ -80,18 +80,20 @@ void main() {
     }
 
     expectNormalBoard();
-    expect(original.boardConfig.where((cell) => cell.type == BoardCellType.communist)
-      .map((cell) => cell.number), unorderedEquals([2, 62]));
-    expect(original.boardConfig.where((cell) => cell.type == BoardCellType.finishDrink)
-      .map((cell) => cell.number), unorderedEquals([45, 79]));
-    expect(original.boardConfig.firstWhere((cell) => cell.number == 7).type, BoardCellType.rule);
-    expect(original.boardConfig.where((cell) => cell.type == BoardCellType.drinkAction)
-      .map((cell) => cell.number), unorderedEquals([19, 33, 44, 69]));
+    if (!usesIosTarget) {
+      expect(original.boardConfig.where((cell) => cell.type == BoardCellType.communist)
+        .map((cell) => cell.number), unorderedEquals([2, 62]));
+      expect(original.boardConfig.where((cell) => cell.type == BoardCellType.finishDrink)
+        .map((cell) => cell.number), unorderedEquals([45, 79]));
+      expect(original.boardConfig.firstWhere((cell) => cell.number == 7).type, BoardCellType.rule);
+      expect(original.boardConfig.where((cell) => cell.type == BoardCellType.drinkAction)
+        .map((cell) => cell.number), unorderedEquals([19, 33, 44, 69]));
+    }
     normal.restartGame();
     original.restartGame();
     expectNormalBoard();
     await controller.setEnabled(true);
-    expect(original.showDrinkingRules, isTrue);
+    expect(original.showDrinkingRules, !usesIosTarget);
     expect(normal.showDrinkingRules, isFalse);
   });
 
@@ -110,8 +112,8 @@ void main() {
     }
   });
 
-  testWidgets('321 can be dismissed before starting or after timeout in both boards', (tester) async {
-    for (final withAlcohol in [true, false]) {
+  testWidgets('321 can be dismissed before starting or after timeout on the available boards', (tester) async {
+    for (final withAlcohol in [if (!usesIosTarget) true, false]) {
       final logic = WomboComboLogic(players: const ['Ana', 'Bea'],
         l10n: AppLocalizations(const Locale('en')), withAlcohol: withAlcohol);
       logic.show123Timer('Prompt');
@@ -136,10 +138,11 @@ void main() {
   test('board and wheel labels have English and Spanish translations', () {
     final en = AppLocalizations(const Locale('en'));
     final es = AppLocalizations(const Locale('es'));
-    expect([en.boardModeNormal, en.boardModeWithAlcohol, en.everyoneWins],
-      ['Normal', 'With alcohol', 'Everyone wins!']);
-    expect([es.boardModeNormal, es.boardModeWithAlcohol, es.everyoneWins],
-      ['Normal', 'Con alcohol', '¡Todos ganan!']);
+    expect([en.everyoneWins, es.everyoneWins], ['Everyone wins!', '¡Todos ganan!']);
+    if (!usesIosTarget) {
+      expect([en.boardModeNormal, en.boardModeWithAlcohol], ['Normal', 'With alcohol']);
+      expect([es.boardModeNormal, es.boardModeWithAlcohol], ['Normal', 'Con alcohol']);
+    }
   });
 
   test('every canonical UI locale defines a complete Versus board prompt', () {
@@ -156,12 +159,21 @@ void main() {
       '---- and ---- face off in ****');
   });
 
-  test('every canonical UI locale defines the three board and wheel labels', () {
+  test('every UI locale has only the board and wheel labels used by its platform', () {
     for (final tag in appLocalizationLocaleTags) {
       final labels = appLocalizationData[tag];
-      for (final key in ['boardModeNormal', 'boardModeWithAlcohol', 'everyoneWins']) {
-        expect(labels?[key], isA<String>().having((value) => value.trim(), 'non-empty', isNotEmpty),
+      expect(labels?['everyoneWins'], isA<String>().having((value) => value.trim(), 'non-empty', isNotEmpty), reason: tag);
+      for (final key in ['boardModeNormal', 'boardModeWithAlcohol']) {
+        expect(labels?[key], usesIosTarget ? isNull : isA<String>().having((value) => value.trim(), 'non-empty', isNotEmpty),
           reason: '$tag/$key');
+      }
+      if (usesIosTarget) {
+        for (final key in [
+          'cellRuleTitle', 'everyoneFinishesDrink', 'drinkActionTitle', 'achievementTitle_wombo_combo_rulebook', 'frikiQuestionPenalty'
+        ]) {
+          expect(labels?[key], isNull, reason: '$tag/$key');
+          expect(gameLocalizationOverrides[tag]?[key], isNull, reason: '$tag/$key');
+        }
       }
     }
   });

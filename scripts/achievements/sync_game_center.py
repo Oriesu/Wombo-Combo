@@ -17,6 +17,7 @@ LOCALIZATIONS = "gameCenterAchievementLocalizations"
 DRAFT = "PREPARE_FOR_SUBMISSION"
 BUDGET = 1000
 MAX_POINTS = 100
+RETIRED_ACHIEVEMENTS = {"wombo_combo_bottoms_up", "wombo_combo_rulebook"}
 TITLE_LIMIT = 30
 DESCRIPTION_LIMIT = 200
 GOOGLE_POINTS = {
@@ -143,6 +144,8 @@ def desired_catalog():
   catalog = {}
   points = allocate_points(GOOGLE_POINTS)
   for key in keys:
+    if key in RETIRED_ACHIEVEMENTS:
+      continue
     catalog[key] = {"points": points[key], "localizations": {}}
 
   for apple_locale, google_locale in LOCALES.items():
@@ -321,7 +324,10 @@ def changed_fields(current, expected):
 
 def build_plan(api, detail, desired):
   remote = index_by(api.list(f"/v1/gameCenterDetails/{detail}/gameCenterAchievementsV2", {"limit": 200}), "vendorIdentifier")
-  foreign = set(remote) - set(desired)
+  for key in sorted(RETIRED_ACHIEVEMENTS & remote.keys()):
+    if not remote[key]["attributes"].get("archived"):
+      raise RuntimeError(f"{key}: archive or remove it in App Store Connect before syncing")
+  foreign = set(remote) - set(desired) - RETIRED_ACHIEVEMENTS
   if foreign:
     raise RuntimeError(f"Unexpected remote achievements; no changes made: {', '.join(sorted(foreign))}")
   plan = []

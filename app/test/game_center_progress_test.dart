@@ -1,9 +1,17 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_remote_progress.dart';
 import 'package:wombo_combo_test_target/achievements/game_center_progress.dart';
 
 void main() {
+  test('a legacy Bottoms Up result follows the platform catalog on read and report', () {
+    const retired = AchievementKeys.womboComboBottomsUp;
+    expect(gameCenterPercentages(AchievementSyncUpdate(unlock: {retired})).containsKey(retired), !usesIosTarget);
+    final snapshot = gameCenterSnapshot({'percent': {retired: 100, AchievementKeys.horseRacePlayed: 100}});
+    expect(snapshot['unlock'], usesIosTarget ? [AchievementKeys.horseRacePlayed] : [retired, AchievementKeys.horseRacePlayed]);
+  });
+
   test('Game Center percentages round trip every incremental step', () {
     for (final item in achievementEntries.where((item) => item.target != null)) {
       for (var count = 1; count <= item.target!; count++) {

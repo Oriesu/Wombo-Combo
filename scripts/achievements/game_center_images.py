@@ -5,7 +5,7 @@ from pathlib import Path
 import time
 from urllib.parse import urlparse
 
-from scripts.achievements.sync_game_center import Apple, DRAFT, LOCALIZATIONS, newest_version, relationship, versions_for
+from scripts.achievements.sync_game_center import Apple, DRAFT, LOCALIZATIONS, RETIRED_ACHIEVEMENTS, newest_version, relationship, versions_for
 
 IMAGES = "gameCenterAchievementImages"
 IMAGE_DIR = Path(__file__).with_name("images")
@@ -75,14 +75,14 @@ def prepare_image(path):
 
 
 def load_images(keys, directory=IMAGE_DIR):
-  if set(FILES) != keys:
+  if set(FILES) - RETIRED_ACHIEVEMENTS != keys:
     raise ValueError("Achievement image mapping differs from the registry")
   actual = {p.name for p in directory.glob("*.png")}
   missing = set(FILES.values()) - actual
   extra = actual - set(FILES.values())
   if missing or extra:
     raise ValueError(f"Incorrect image inventory in {directory}: missing {sorted(missing)}, unexpected {sorted(extra)}")
-  return {key: prepare_image(directory / filename) for key, filename in FILES.items()}
+  return {key: prepare_image(directory / filename) for key, filename in FILES.items() if key in keys}
 
 
 def image_name(key, data):

@@ -1,12 +1,15 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_keys.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
 
 void main() {
   test('Achievement catalog has unique keys and valid incremental targets', () {
     final keys = achievementEntries.map((entry) => entry.key).toSet();
-    expect(achievementEntries.length, 38);
-    expect(keys.length, 38);
+    expect(achievementEntries.length, usesIosTarget ? 36 : 38);
+    expect(keys.length, achievementEntries.length);
+    expect(keys.contains(AchievementKeys.womboComboBottomsUp), !usesIosTarget);
+    expect(keys.contains(AchievementKeys.womboComboRulebook), !usesIosTarget);
     expect(achievementTargets.length, 11);
     expect(keys.containsAll(achievementTargets.keys), isTrue);
     for (final entry in achievementEntries) {
