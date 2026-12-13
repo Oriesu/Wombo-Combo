@@ -23,26 +23,7 @@ class GamesScreen extends StatelessWidget {
       .where((challenge) => challenge.onPhone)
       .toList(growable: false);
 
-  /// Keep the catalog title usable without adding a new key to every ARB.
-  /// Other languages inherit their existing translated Versus label.
-  static String titleFor(BuildContext context) => switch (
-      Localizations.localeOf(context).languageCode) {
-    'es' => 'Minijuegos',
-    'en' => 'Minigames',
-    'ca' => 'Minijocs',
-    'gl' => 'Minixogos',
-    'fr' => 'Mini-jeux',
-    'de' => 'Minispiele',
-    'it' => 'Minigiochi',
-    'pt' => 'Minijogos',
-    'nl' => 'Minigames',
-    'ru' => 'Мини-игры',
-    'ar' => 'ألعاب مصغرة',
-    'zh' => '小游戏',
-    'ja' => 'ミニゲーム',
-    'ko' => '미니게임',
-    _ => VersusText.of(context).value('versus')
-  };
+  static String titleFor(BuildContext context) => context.l10n.minigamesTitle;
 
   static String _iconFor(VersusChallenge game) => switch (game) {
     VersusChallenge.ticTacToe => 'ui_grid_on.webp',

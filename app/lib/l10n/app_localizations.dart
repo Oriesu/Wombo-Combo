@@ -260,6 +260,7 @@ class AppLocalizations {
       _firstLocalized<String>(_regionalFallbackKeys, (localeKey) => appLocalizationData[localeKey]?[key] as String?) ??
           appLocalizationData['en']![key] as String;
 
+  String get minigamesTitle => _regionalText('minigamesTitle');
   String get manageTeam => _regionalText('manageTeam');
   String get appearanceTitle => _regionalText('appearanceTitle');
   String get appearanceEventInterface => _regionalText('appearanceEventInterface');

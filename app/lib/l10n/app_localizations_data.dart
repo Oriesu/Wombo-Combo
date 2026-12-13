@@ -407,6 +407,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Plaas jou elmboë op 'n stabiele tafel, hou hande vas en probeer om die ander speler se hand te laat sak. Stop dadelik as dit seermaak.",
     "versusTextBetPrompt": "Wie dink jy gaan wen? Plaas jou weddenskappe!",
+    "minigamesTitle": "Minispeletjies",
     "versusTextConnectFour": "Vier in ’n ry",
     "versusTextConnectFourInfo": "Laat val ’n steen in ’n kolom. Vier in ’n ry, horisontaal, vertikaal of skuins, wen.",
     "versusTextSlidingTicTacToe": "Kringetjies en kruisies met drie stene",
@@ -417,8 +418,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Kies ’n oop blokkie",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Drie kaarte elk, drie slae. Die hoogste troef wen, anders die hoogste kaart van die kleur wat gelei is. Die wenner lei volgende. Die joker kl"
-      "op alles. As albei gespeel word, wen die eerste.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Die meeste slae wen.",
+      "Drie kaarte elk, drie slae. Die hoogste troef wen, anders die hoogste kaart van die kleur wat gelei is. Die wenner lei volgende.\n1 › 3 › 12 "
+      "› 11 › 10 › 7 › 6 › 5 › 4 › 2. Die meeste slae wen.",
     "versusTextBriscaTrump": "Troef",
     "versusTextBriscaShowHand": "Wys my kaarte",
     "versusTextBriscaNextTrick": "Volgende slag",
@@ -905,6 +906,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Fa wo nsateaa to pon a ɛyɛ den so, kyekyere wo nsa na bɔ mmɔden sɛ wobɛbrɛ agofomma foforo no nsa ase. Gyae ntɛm ara sɛ ɛyɛ yaw a.",
     "versusTextBetPrompt": "Wususuw sɛ hena na obedi nkonim? Fa wo kyakyatow to hɔ!",
+    "minigamesTitle": "Agodie nketewa",
     "versusTextConnectFour": "Anan wɔ nsensanee mu",
     "versusTextConnectFourInfo":
       "Ma agoru ade bi ntɔ fam wɔ ɔfa bi mu. Sɛ wo nsa ka anan a ɛda nsensanee koro mu wɔ benkum-ne-nifa, soro-ne-fam anaa ntwemu a, woadi nkonim.",
@@ -917,8 +919,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Obiara nya kaad abiɛsa, na modi akansi abiɛsa. Trump kaad a ɛkorɔn sen biara na edi nkonim. Sɛ trump nni hɔ a, kaad a ɛkorɔn sen biara wɔ kaa"
-      "d a edi kan no kuw mu na edi nkonim. Nea odi nkonim no na ofi akansi a edi hɔ ase. Joker di kaad nyinaa so. Sɛ mo baanu de joker di a, nea ed"
-      "i kan na edi nkonim.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Nea odi akansi pii mu nkonim no na odi nkonim.",
+      "d a edi kan no kuw mu na edi nkonim. Nea odi nkonim no na ofi akansi a edi hɔ ase.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Nea odi akansi "
+      "pii mu nkonim no na odi nkonim.",
     "versusTextBriscaTrump": "Trump",
     "versusTextBriscaShowHand": "Kyerɛ me kaad",
     "versusTextBriscaNextTrick": "Akansi a edi hɔ",
@@ -1405,6 +1407,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "የክንድ ትግል",
     "versusTextArmWrestleInfo": "ክርኖችዎን በተረጋጋ ጠረጴዛ ላይ ያስቀምጡ ፣ እጆችዎን ያጨቡ እና የሌላውን ተጫዋች እጅ ዝቅ ለማድረግ ይሞክሩ። የሚጎዳ ከሆነ ወዲያውኑ ያቁሙ.",
     "versusTextBetPrompt": "ማን ያሸንፋል ብለው ያስባሉ? ውርርድዎን ያስቀምጡ!",
+    "minigamesTitle": "ትናንሽ ጨዋታዎች",
     "versusTextConnectFour": "አራት በአንድ ረድፍ",
     "versusTextConnectFourInfo": "አንድ የጨዋታ ቁራጭ በአምድ ውስጥ ጣል። አራት ቁራጮችን በአግድም፣ በቁመት ወይም በሰያፍ ያሰለፈ ያሸንፋል።",
     "versusTextSlidingTicTacToe": "ሶስት ቁራጮች በአንድ ረድፍ",
@@ -1414,8 +1417,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "ባዶ ሳጥን ምረጥ",
     "versusTextBrisca": "ብሪስካ",
     "versusTextBriscaInfo":
-      "እያንዳንዱ ሶስት ካርድ ይወስዳል፣ ሶስት ዙሮች ይጫወታሉ። ከፍተኛው ትራምፕ ያሸንፋል፣ ትራምፕ ከሌለ በመጀመሪያው የካርድ ዓይነት ከፍተኛው ያሸንፋል። አሸናፊው ቀጣዩን ዙር ይጀምራል። ጆከር ሁሉንም ያሸንፋል፣ ሁለት ጆከሮች "
-      "ሲወጡ የመጀመሪያው ያሸንፋል።\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ብዙ ዙር ያሸነፈው ያሸንፋል።",
+      "እያንዳንዱ ሶስት ካርድ ይወስዳል፣ ሶስት ዙሮች ይጫወታሉ። ከፍተኛው ትራምፕ ያሸንፋል፣ ትራምፕ ከሌለ በመጀመሪያው የካርድ ዓይነት ከፍተኛው ያሸንፋል። አሸናፊው ቀጣዩን ዙር ይጀምራል።\n1 › 3 › 12 › 11 › 10 › 7"
+      " › 6 › 5 › 4 › 2. ብዙ ዙር ያሸነፈው ያሸንፋል።",
     "versusTextBriscaTrump": "ትራምፕ",
     "versusTextBriscaShowHand": "ካርዶቼን አሳይ",
     "versusTextBriscaNextTrick": "ቀጣይ ዙር",
@@ -1894,6 +1897,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "مصارعة الذراعين",
     "versusTextArmWrestleInfo": "ضع مرفقيك على طاولة مستقرة، وشبك يديك وحاول خفض يد اللاعب الآخر. توقف فورًا إذا كان الأمر مؤلمًا.",
     "versusTextBetPrompt": "من برأيك سيفوز؟ ضع رهاناتك!",
+    "minigamesTitle": "ألعاب مصغرة",
     "versusTextConnectFour": "أربعة على التوالي",
     "versusTextConnectFourInfo": "أسقط قطعة في عمود. يفوز من يصطف له أربع قطع أفقيًا أو عموديًا أو قطريًا.",
     "versusTextSlidingTicTacToe": "إكس أو بثلاث قطع",
@@ -1904,8 +1908,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "اختر خانة فارغة",
     "versusTextBrisca": "بريسكا",
     "versusTextBriscaInfo":
-      "ثلاث بطاقات لكل لاعب وثلاث جولات. تفوز أعلى ورقة رابحة، وإلا فأعلى ورقة من نوع البطاقة الأولى. يبدأ الفائز الجولة التالية. الجوكر يهزم الجميع"
-      "، وإذا لعب كلاكما جوكرًا يفوز الأول.\n١ › ٣ › ١٢ › ١١ › ١٠ › ٧ › ٦ › ٥ › ٤ › ٢. يفوز من يكسب أكثر الجولات.",
+      "ثلاث بطاقات لكل لاعب وثلاث جولات. تفوز أعلى ورقة رابحة، وإلا فأعلى ورقة من نوع البطاقة الأولى. يبدأ الفائز الجولة التالية.\n١ › ٣ › ١٢ › ١١ ›"
+      " ١٠ › ٧ › ٦ › ٥ › ٤ › ٢. يفوز من يكسب أكثر الجولات.",
     "versusTextBriscaTrump": "النوع الرابح",
     "versusTextBriscaShowHand": "اعرض بطاقاتي",
     "versusTextBriscaNextTrick": "الجولة التالية",
@@ -2402,6 +2406,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "কঁকাল দুটা সুস্থিৰ টেবুল এখনত ৰাখক, হাত দুখন ধৰি ৰাখক আৰু আনজন খেলুৱৈৰ হাতখন তললৈ নমাই আনিবলৈ চেষ্টা কৰক। বিষ হ’লে লগে লগে বন্ধ কৰক।",
     "versusTextBetPrompt": "কোনে জয়ী হ’ব বুলি ভাবিছে? আপোনাৰ বাজি ৰাখক!",
+    "minigamesTitle": "মিনি গেম",
     "versusTextConnectFour": "এশাৰীত চাৰিটা",
     "versusTextConnectFourInfo": "এটা গুটি এটা স্তম্ভত পেলোৱা। পথালিকৈ, থিয়কৈ বা তিৰ্যকভাৱে এশাৰীত চাৰিটা গুটি হ’লে জিকিবা।",
     "versusTextSlidingTicTacToe": "তিনিটা গুটিৰ টিক-টেক-টো",
@@ -2413,7 +2418,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ব্ৰিস্কা",
     "versusTextBriscaInfo":
       "প্ৰত্যেকে তিনিখন তাচ পায়, মুঠ তিনিটা দান। সৰ্বোচ্চ ট্ৰাম্পে জিকে। ট্ৰাম্প নাথাকিলে প্ৰথম তাচৰ চুটৰ সৰ্বোচ্চ তাচে জিকে। বিজয়ীয়ে পৰৱৰ্তী দান"
-      " আৰম্ভ কৰে। জোকাৰে সকলোকে হৰুৱায়। দুটা জোকাৰ হ’লে প্ৰথমটোৱে জিকে।\n১ › ৩ › ১২ › ১১ › ১০ › ৭ › ৬ › ৫ › ৪ › ২। বেছি দান জিকাজন বিজয়ী।",
+      " আৰম্ভ কৰে।\n১ › ৩ › ১২ › ১১ › ১০ › ৭ › ৬ › ৫ › ৪ › ২। বেছি দান জিকাজন বিজয়ী।",
     "versusTextBriscaTrump": "ট্ৰাম্প",
     "versusTextBriscaShowHand": "মোৰ তাচ দেখুওৱা",
     "versusTextBriscaNextTrick": "পৰৱৰ্তী দান",
@@ -2899,6 +2904,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Dirsəklərinizi sabit bir masaya qoyun, əllərinizi bağlayın və digər oyunçunun əlini aşağı salmağa çalışın. Əgər ağrıyırsa dərhal dayandırın.",
     "versusTextBetPrompt": "Sizcə kim qalib gələcək? Bahislərinizi qoyun!",
+    "minigamesTitle": "Mini oyunlar",
     "versusTextConnectFour": "Dördü bir sırada",
     "versusTextConnectFourInfo": "Fişi sütuna sal. Üfüqi, şaquli və ya diaqonal sırada dörd fiş düzən qalib gəlir.",
     "versusTextSlidingTicTacToe": "Üç fişlə üçü bir sırada",
@@ -2909,8 +2915,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Boş xana seç",
     "versusTextBrisca": "Briska",
     "versusTextBriscaInfo":
-      "Hərəyə üç kart, üç əl. Ən yüksək kozır udur. Kozır yoxdursa, ilk kartın rəngindən ən yüksək kart udur. Qalib sonrakı əli açır. Joker hamısını"
-      " udur, iki joker oynansa, birincisi udur.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Daha çox əl udan qalibdir.",
+      "Hərəyə üç kart, üç əl. Ən yüksək kozır udur. Kozır yoxdursa, ilk kartın rəngindən ən yüksək kart udur. Qalib sonrakı əli açır.\n1 › 3 › 12 › "
+      "11 › 10 › 7 › 6 › 5 › 4 › 2. Daha çox əl udan qalibdir.",
     "versusTextBriscaTrump": "Kozır",
     "versusTextBriscaShowHand": "Kartlarımı göstər",
     "versusTextBriscaNextTrick": "Növbəti əl",
@@ -3393,6 +3399,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Йоҙроҡтарҙы тотороҡло өҫтәлгә ҡуйып, ҡулдарҙы ҡыҫып, икенсе уйынсының ҡулын төшөрөргә тырышығыҙ. Ауыртһа, шунда уҡ туҡтатығыҙ.",
     "versusTextBetPrompt": "Кем еңер тип уйлайһығыҙ? Ставкаларығыҙҙы ҡуйығыҙ!",
+    "minigamesTitle": "Мини-уйындар",
     "versusTextConnectFour": "Дүртәү бер рәттә",
     "versusTextConnectFourInfo": "Фишканы бағанаға төшөр. Горизонталь, вертикаль йәки диагональ буйынса дүрт фишка теҙеүсе еңә.",
     "versusTextSlidingTicTacToe": "Өс фишкалы крестик-нолик",
@@ -3403,8 +3410,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Буш шаҡмаҡ һайла",
     "versusTextBrisca": "Бриска",
     "versusTextBriscaInfo":
-      "Һәр кемгә өс карта, өс уйын әйләнеше. Иң көслө козырь еңә, козырь булмаһа — тәүге мастың иң көслө картаһы. Еңеүсе киләһе әйләнеште башлай. Дж"
-      "окер бөтәһен дә еңә. Ике джокер булһа, беренсеһе еңә.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Күберәк әйләнеште еңгән уйынсы еңә.",
+      "Һәр кемгә өс карта, өс уйын әйләнеше. Иң көслө козырь еңә, козырь булмаһа — тәүге мастың иң көслө картаһы. Еңеүсе киләһе әйләнеште башлай.\n1"
+      " › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Күберәк әйләнеште еңгән уйынсы еңә.",
     "versusTextBriscaTrump": "Козырь",
     "versusTextBriscaShowHand": "Карталарымды күрһәт",
     "versusTextBriscaNextTrick": "Киләһе әйләнеш",
@@ -3894,6 +3901,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Пастаўце локці на ўстойлівы стол, сашчапіце рукі і паспрабуйце апусціць руку іншага гульца. Неадкладна спыніцеся, калі вам балюча.",
     "versusTextBetPrompt": "Як вы думаеце, хто пераможа? Рабіце стаўкі!",
+    "minigamesTitle": "Міні-гульні",
     "versusTextConnectFour": "Чатыры ў рад",
     "versusTextConnectFourInfo": "Апусці фішку ў слупок. Выйграе той, хто складзе чатыры фішкі па гарызанталі, вертыкалі ці дыяганалі.",
     "versusTextSlidingTicTacToe": "Крыжыкі-нулікі з трыма фішкамі",
@@ -3904,8 +3912,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Выберы пустую клетку",
     "versusTextBrisca": "Брыска",
     "versusTextBriscaInfo":
-      "Па тры карты, тры ўзяткі. Выйграе найстарэйшы козыр, а без казыра — найстарэйшая карта масці першага ходу. Пераможца ходзіць першым далей. Дж"
-      "окер б’е ўсё. З двух джокераў перамагае першы.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Перамагае той, хто ўзяў больш узятак.",
+      "Па тры карты, тры ўзяткі. Выйграе найстарэйшы козыр, а без казыра — найстарэйшая карта масці першага ходу. Пераможца ходзіць першым далей.\n1"
+      " › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Перамагае той, хто ўзяў больш узятак.",
     "versusTextBriscaTrump": "Козыр",
     "versusTextBriscaShowHand": "Паказаць мае карты",
     "versusTextBriscaNextTrick": "Наступная ўзятка",
@@ -4413,6 +4421,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Поставете лактите си на стабилна маса, хванете се за ръце и се опитайте да свалите ръката на другия играч. Спрете веднага, ако почувствате бо"
       "лка.",
     "versusTextBetPrompt": "Кой мислите, че ще спечели? Залагайте!",
+    "minigamesTitle": "Миниигри",
     "versusTextConnectFour": "Четири в редица",
     "versusTextConnectFourInfo": "Пусни пул в колона. Печелят четири в редица по хоризонтала, вертикала или диагонал.",
     "versusTextSlidingTicTacToe": "Морски шах с три пула",
@@ -4423,8 +4432,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Избери празно поле",
     "versusTextBrisca": "Бриска",
     "versusTextBriscaInfo":
-      "По три карти, три взятки. Печели най-високият коз, иначе най-високата карта от първата боя. Победителят започва следващата взятка. Жокерът би"
-      "е всичко. При два жокера печели първият.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Печели играчът с повече взятки.",
+      "По три карти, три взятки. Печели най-високият коз, иначе най-високата карта от първата боя. Победителят започва следващата взятка.\n1 › 3 › 1"
+      "2 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Печели играчът с повече взятки.",
     "versusTextBriscaTrump": "Коз",
     "versusTextBriscaShowHand": "Покажи картите ми",
     "versusTextBriscaNextTrick": "Следваща взятка",
@@ -4915,6 +4924,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "আপনার কনুই একটি স্থিতিশীল টেবিলের উপর রাখুন, হাত আঁকড়ে ধরুন এবং অন্য খেলোয়াড়ের হাত নিচু করার চেষ্টা করুন। ব্যথা হলে অবিলম্বে থামুন।",
     "versusTextBetPrompt": "কে জিতবে বলে মনে করেন? আপনার বাজি রাখুন!",
+    "minigamesTitle": "মিনিগেম",
     "versusTextConnectFour": "সারিতে চারটি",
     "versusTextConnectFourInfo": "একটি ঘুঁটি কলামে ফেলো। আড়াআড়ি, লম্বালম্বি বা কোনাকুনি চারটি ঘুঁটি মেলালে জিতবে।",
     "versusTextSlidingTicTacToe": "তিন ঘুঁটির টিক-ট্যাক-টো",
@@ -4926,7 +4936,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ব্রিস্কা",
     "versusTextBriscaInfo":
       "প্রত্যেকে তিনটি তাস পাবে, তিনটি দান হবে। সবচেয়ে বড় ট্রাম্প জেতে, ট্রাম্প না থাকলে প্রথম তাসের স্যুটের সবচেয়ে বড় তাস জেতে। বিজয়ী পরের দান"
-      " শুরু করে। জোকার সব তাসকে হারায়, দুটি জোকার হলে প্রথমটি জেতে।\n১ › ৩ › ১২ › ১১ › ১০ › ৭ › ৬ › ৫ › ৪ › ২। বেশি দান জিতলেই জয়।",
+      " শুরু করে।\n১ › ৩ › ১২ › ১১ › ১০ › ৭ › ৬ › ৫ › ৪ › ২। বেশি দান জিতলেই জয়।",
     "versusTextBriscaTrump": "ট্রাম্প",
     "versusTextBriscaShowHand": "আমার তাস দেখাও",
     "versusTextBriscaNextTrick": "পরের দান",
@@ -5408,6 +5418,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Postavite laktove na stabilan sto, spojite ruke i pokušajte spustiti ruku drugog igrača. Prestanite odmah ako vas boli.",
     "versusTextBetPrompt": "Šta mislite ko će pobijediti? Stavite svoje opklade!",
+    "minigamesTitle": "Miniigre",
     "versusTextConnectFour": "Četiri u nizu",
     "versusTextConnectFourInfo": "Spusti žeton u kolonu. Četiri vodoravno, uspravno ili dijagonalno donose pobjedu.",
     "versusTextSlidingTicTacToe": "Iks-oks s tri žetona",
@@ -5418,8 +5429,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Odaberi prazno polje",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Po tri karte i tri štiha. Pobjeđuje najjači adut, inače najjača karta u boji izlaza. Pobjednik otvara sljedeći štih. Džoker pobjeđuje sve. Ak"
-      "o se odigraju dva, pobjeđuje prvi.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Pobjeđuje onaj s više štihova.",
+      "Po tri karte i tri štiha. Pobjeđuje najjači adut, inače najjača karta u boji izlaza. Pobjednik otvara sljedeći štih.\n1 › 3 › 12 › 11 › 10 › "
+      "7 › 6 › 5 › 4 › 2. Pobjeđuje onaj s više štihova.",
     "versusTextBriscaTrump": "Adut",
     "versusTextBriscaShowHand": "Pokaži moje karte",
     "versusTextBriscaNextTrick": "Sljedeći štih",
@@ -5911,6 +5922,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Pols",
     "versusTextArmWrestleInfo": "Recolzeu els colzes en una taula estable, agafeu-vos de la mà i intenteu abaixar la mà rival. Pareu si fa mal.",
     "versusTextBetPrompt": "Qui creieu que guanyarà? Feu les vostres apostes!",
+    "minigamesTitle": "Minijocs",
     "versusTextConnectFour": "4 en ratlla",
     "versusTextConnectFourInfo": "Deixa caure una fitxa en una columna. Guanya qui n’alineï quatre en horitzontal, vertical o diagonal.",
     "versusTextSlidingTicTacToe": "3 en ratlla amb tres fitxes",
@@ -5921,8 +5933,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Tria una casella buida",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Tres cartes per jugador, tres bases. Guanya el trumfo més alt o la carta més alta del pal de sortida. Qui guanya surt després. El comodí ho g"
-      "uanya tot. Si en surten dos, guanya el primer.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Guanya qui aconsegueixi més bases.",
+      "Tres cartes per jugador, tres bases. Guanya el trumfo més alt o la carta més alta del pal de sortida. Qui guanya surt després.\n1 › 3 › 12 › "
+      "11 › 10 › 7 › 6 › 5 › 4 › 2. Guanya qui aconsegueixi més bases.",
     "versusTextBriscaTrump": "Trumfo",
     "versusTextBriscaShowHand": "Mostra’m la mà",
     "versusTextBriscaNextTrick": "Base següent",
@@ -6481,6 +6493,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_title": "ᏗᏓᎪᎾᏙᏗ ᎠᏓᎾᏅ",
     "supportOnlineProjects": "ᏰᎵᏉ ᏱᏍᎩᏍᏕᎳ ᏓᎩᎸᏫᏍᏓᏁᎲᎢ ᏂᎪᎯᎸ ᏓᏏᎳᏕᏫᏒ ᎨᏎᏍᏗ!",
     "versusTextArmWrestleInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎠᎩᏳᏍᎨᏂ ᎤᎵᏂᎩᏓ ᎦᏍᎩᎶᎢ ᎦᎾᎥᏍᎦ. ᏐᎢ ᏗᏁᎶᎲᏍᎩ ᎤᏬᏰᏂ ᎠᏍᏓᏯ ᎯᏂᏯ, ᎡᎳᏗ ᏣᏐᏅᏍᏙᏗ ᎭᏁᎸᏓ. ᎢᏳᏃ ᏱᏤᎯᏍᏓᏁᎭ, ᎾᏞᎬᏊ ᎭᎴᏫᏍᏔ.",
+    "minigamesTitle": "ᏧᏍᏗ ᏗᏁᎶᏗ",
     "versusTextConnectFour": "4 ᏌᏊ ᎤᏓᏅᏅᎢ",
     "versusTextSlidingTicTacToe": "X/O · 3 ᏗᎪᏪᎳᏅᎯ",
     "versusTextSelectPiece": "ᏗᎪᏪᎳᏅᎯ ᎯᏝᏫ",
@@ -6491,8 +6504,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ: 1–3 ᎤᏟᎢ · 3 ᏗᎪᏪᎳᏅᎯ. 4–8 ᎤᏟᎢ · ᏣᏤᎵ ᏗᎪᏪᎳᏅᎯ ᎯᏝᏫ → ᎠᏰᎵ ᎦᏅᏅᎢ ᎯᏝᏫ. ᎢᎬᏱ 3 ᏧᏤᎵ ᏗᎪᏪᎳᏅᎯ ᏌᏊ ᎤᏓᏅᏅᎢ ᏚᏁᏒ ᎠᏓᏠᏍᎪᎢ. 8/8 → ᎤᏠᏱ!",
     "versusTextBriscaTrump": "ᎤᏟ ᎦᎸᎳᏗ ᏗᏆᎴᎷ ᏣᏔᏅ",
     "versusTextBriscaInfo":
-      "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ 3 ᏗᏆᎾᏲᏍᏗ ᏚᎭ. ᎦᏪᏟᏍᎩ › ᎤᏟ ᎦᎸᎳᏗ ᏗᏆᎴᎷ ᏣᏔᏅ › ᎢᎬᏱ ᏆᎴᎷ ᏣᏔᏅ. 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. 2 ᎦᏪᏟᏍᎩ → ᎢᎬᏱ ᎠᏓᏠᏍᎪᎢ. ᎤᏓᏠᏒ → ᎢᎬᏱ ᎤᏟ"
-      "Ꭲ. 3 ᎢᏳᏩᎦᏘ ᏗᎾᏁᎶᎲᎢ, ᏔᎵ ᎢᏳᏩᎦᏘ ᎤᏓᏠᏒ ᎾᏍᎩ ᎠᏓᏠᏍᎪᎢ.",
+      "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ 3 ᏗᏆᎾᏲᏍᏗ ᏚᎭ. ᎤᏟ ᎦᎸᎳᏗ ᏗᏆᎴᎷ ᏣᏔᏅ › ᎢᎬᏱ ᏆᎴᎷ ᏣᏔᏅ. 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ᎤᏓᏠᏒ → ᎢᎬᏱ ᎤᏟᎢ. 3 ᎢᏳᏩᎦᏘ ᏗᎾᏁᎶᎲᎢ, ᏔᎵ ᎢᏳᏩᎦᏘ ᎤᏓ"
+      "ᏠᏒ ᎾᏍᎩ ᎠᏓᏠᏍᎪᎢ.",
     "versusTextSecretSumInfo": "ᏌᏊᎭ ᏗᏁᎶᎲᏍᎩ ᎤᏕᎵᏓ 1–3 ᎠᏑᏰᏍᎪ. ᏗᎦᏟᏌᏅ ᎯᏰᎵᏎᎭ (2–6). ᏂᎦᏓ ᏘᏯᏎᎧ. ᏗᎦᏟᏌᏅ ᎤᏟ ᎾᎥᏂ ᎤᏰᎸᏒ ᎠᏓᏠᏍᎪᎢ. ᎢᏳᏃ ᏧᏠᏱ ᎾᎥᏂ, ᎥᏝ ᎩᎶ ᏯᏓᏠᏍᎪᎢ.",
     "versusTextConfirmChoice": "ᎦᎫᏍᏛᏗ",
     "versusTextBriscaShowHand": "ᎠᎩ ᏗᏆᎴᎷ ᎯᎪᏩᏘ",
@@ -6876,6 +6889,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Položte lokty na stabilní stůl, sepněte ruce a pokuste se snížit ruku druhého hráče. Okamžitě přestaňte, pokud to bolí.",
     "versusTextBetPrompt": "Kdo podle vás vyhraje? Umístěte své sázky!",
+    "minigamesTitle": "Minihry",
     "versusTextConnectFour": "Čtyři v řadě",
     "versusTextConnectFourInfo": "Vhoď žeton do sloupce. Vyhrává řada čtyř vodorovně, svisle nebo šikmo.",
     "versusTextSlidingTicTacToe": "Piškvorky se třemi žetony",
@@ -6886,8 +6900,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Vyber volné pole",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Každý má tři karty, hrají se tři zdvihy. Vyhrává nejvyšší trumf, jinak nejvyšší karta vynesené barvy. Vítěz vynáší příště. Žolík přebíjí vše."
-      " Ze dvou žolíků vyhrává první.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Vyhrává nejvíc zdvihů.",
+      "Každý má tři karty, hrají se tři zdvihy. Vyhrává nejvyšší trumf, jinak nejvyšší karta vynesené barvy. Vítěz vynáší příště.\n1 › 3 › 12 › 11 ›"
+      " 10 › 7 › 6 › 5 › 4 › 2. Vyhrává nejvíc zdvihů.",
     "versusTextBriscaTrump": "Trumf",
     "versusTextBriscaShowHand": "Ukázat moje karty",
     "versusTextBriscaNextTrick": "Další zdvih",
@@ -7380,29 +7394,30 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Чавсасене ҫирӗп сӗтел ҫине хурӑр, алӑсене тытӑр та тепӗр выляканӑн аллине антарма тӑрӑшӑр. Ыратсан ҫийӗнчех чарӑнӑр.",
     "versusTextBetPrompt": "Кам ҫӗнтерӗ тесе шутлатӑр? Ставкӑсем тӑвӑр!",
-    "versusTextConnectFour": "Kuatu na fila",
-    "versusTextConnectFourInfo": "Dexa un pisa kai na un koluna. Ken ki faze kuatu na fila na orizontal, na vertikal ô na diagonal ta ganha.",
-    "versusTextSlidingTicTacToe": "Três na fila ku três piskas",
+    "minigamesTitle": "Пӗчӗк вылявсем",
+    "versusTextConnectFour": "Пӗр йӗрте тӑватӑ",
+    "versusTextConnectFourInfo": "Фишкӑна юпана ятӑр. Фишкӑсене тавра, ҫӳлелле е диагональпе пӗр йӗрте тӑваттӑн вырнаҫтарсан ҫӗнтеретӗр.",
+    "versusTextSlidingTicTacToe": "Виҫӗ фишкӑпа пӗр йӗрте виҫҫӗн",
     "versusTextSlidingTicTacToeInfo":
-      "Kada un ta poi três piskas, dipôs ta muda ses piskas ti sinku bês. Muda un piskas di bo pa un kuadradu bazi. Três na fila ta ganha. Oitu joga"
-      "das pa kada un sen ganhador ta da impati.",
-    "versusTextSelectPiece": "Skodje un piskas",
-    "versusTextSelectDestination": "Skodje un kuadradu bazi",
-    "versusTextBrisca": "Brisca",
+      "Кашни вылякан виҫӗ фишка хурать. Унтан пилӗк черет хушши хӑвӑр пӗр фишкӑна пушӑ клеткӑна куҫарӑр. Пӗр йӗрте виҫӗ фишка пулсан ҫӗнтеретӗр. Каш"
+      "ни сакӑр черет вылясан та никам ҫӗнтермен пулсан, тан.",
+    "versusTextSelectPiece": "Фишка суйлӑр",
+    "versusTextSelectDestination": "Пушӑ клетка суйлӑр",
+    "versusTextBrisca": "Бриска",
     "versusTextBriscaInfo":
-      "Três karta pa kada un, três ronda. Trunfu mas forti ta ganha. Si ka ten trunfu, karta mas forti di naipi ki abri ta ganha. Ken ki ganha, ta k"
-      "umesa otu ronda. Joker ta ganha tudu. Si sai dos, primeru ta ganha.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ken ki ganha mas ronda ta ganh"
-      "a.",
-    "versusTextBriscaTrump": "Trunfu",
-    "versusTextBriscaShowHand": "Mostra nha kartas",
-    "versusTextBriscaNextTrick": "Próximu ronda",
-    "versusTextSecretSum": "Soma skondidu",
+      "Кашни вылякан виҫӗ карт илет. Виҫӗ ҫаврӑну. Чи пысӑк козырь ҫӗнтерет. Козырь ҫук пулсан, пӗрремӗш карт мастин чи пысӑк карти ҫӗнтерет. Ҫӗнтер"
+      "нӗ вылякан тепӗр ҫаврӑнава пуҫлать.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Кашни ҫаврӑнура пӗр ҫӗнтерӳ. Виҫҫӗнчен иккӗшне ҫӗнтерни ҫӗнтер"
+      "ет.",
+    "versusTextBriscaTrump": "Козырь",
+    "versusTextBriscaShowHand": "Манӑн карттӑсене уҫса парӑр",
+    "versusTextBriscaNextTrick": "Тепӗр ҫаврӑну",
+    "versusTextSecretSum": "Вӑрттӑн сумма",
     "versusTextSecretSumInfo":
-      "Kada un ta skodje na segredu un númeru di 1 a 3 i ta tenta adivinha soma di kes dos númeru, di 2 a 6. Ken ki txiga mas pertu ta ganha. Si dis"
-      "tánsia é igual, é impati.",
-    "versusTextSecretNumber": "Númeru skondidu",
-    "versusTextTotalGuess": "Adivinha soma",
-    "versusTextConfirmChoice": "Konfirma",
+      "Кашни вылякан 1–3 хушшинчи хисепе вӑрттӑн суйлать. Икӗ хисепӗн суммине малтанах калӑр (2–6). Суммӑна ҫывӑхрах калани ҫӗнтерет. Хушӑ пӗрешкел "
+      "пулсан, тан.",
+    "versusTextSecretNumber": "Вӑрттӑн хисеп",
+    "versusTextTotalGuess": "Суммине калӑр",
+    "versusTextConfirmChoice": "Ҫирӗплетӗр",
     "versusTextBoardMatch": "---- тата ---- **** вăйăра ăмăртса выляççĕ",
     "versusTextCard": "Карточка",
     "versusTextCardMatch": "Пӗр пек карточкӑсем",
@@ -7879,6 +7894,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Rhowch eich penelinoedd ar fwrdd sefydlog, claspiwch eich dwylo a cheisiwch ostwng llaw'r chwaraewr arall. Stopiwch ar unwaith os yw'n brifo.",
     "versusTextBetPrompt": "Pwy ydych chi'n meddwl fydd yn ennill? Rhowch eich betiau!",
+    "minigamesTitle": "Gemau bach",
     "versusTextConnectFour": "Pedwar mewn rhes",
     "versusTextConnectFourInfo": "Gollynga ddarn i golofn. Mae pedwar mewn rhes lorweddol, fertigol neu letraws yn ennill.",
     "versusTextSlidingTicTacToe": "Croes a chylch â thri darn",
@@ -7889,8 +7905,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Dewis sgwâr gwag",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Tri cherdyn yr un, tri thric. Y trwmp uchaf sy’n ennill, neu gerdyn uchaf siwt y cerdyn cyntaf. Yr enillydd sy’n arwain nesaf. Mae’r jôcwr yn"
-      " curo popeth. Os defnyddir dau, y cyntaf sy’n ennill.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Y mwyaf o driciau sy’n ennill.",
+      "Tri cherdyn yr un, tri thric. Y trwmp uchaf sy’n ennill, neu gerdyn uchaf siwt y cerdyn cyntaf. Yr enillydd sy’n arwain nesaf.\n1 › 3 › 12 › "
+      "11 › 10 › 7 › 6 › 5 › 4 › 2. Y mwyaf o driciau sy’n ennill.",
     "versusTextBriscaTrump": "Trwmp",
     "versusTextBriscaShowHand": "Dangos fy nghardiau",
     "versusTextBriscaNextTrick": "Y tric nesaf",
@@ -8380,6 +8396,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Placer dine albuer på et stabilt bord, spænd hænderne og prøv at sænke den anden spillers hånd. Stop med det samme, hvis det gør ondt.",
     "versusTextBetPrompt": "Hvem tror du vinder? Placer dine indsatser!",
+    "minigamesTitle": "Minispil",
     "versusTextConnectFour": "Fire på stribe",
     "versusTextConnectFourInfo": "Lad en brik falde ned i en kolonne. Fire på stribe vandret, lodret eller diagonalt vinder.",
     "versusTextSlidingTicTacToe": "Kryds og bolle med tre brikker",
@@ -8390,8 +8407,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Vælg et tomt felt",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Tre kort hver, tre stik. Højeste trumf vinder, ellers højeste kort i udspilsfarven. Vinderen spiller ud næste gang. Jokeren slår alt. Spilles"
-      " begge, vinder den første.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Flest stik vinder.",
+      "Tre kort hver, tre stik. Højeste trumf vinder, ellers højeste kort i udspilsfarven. Vinderen spiller ud næste gang.\n1 › 3 › 12 › 11 › 10 › 7"
+      " › 6 › 5 › 4 › 2. Flest stik vinder.",
     "versusTextBriscaTrump": "Trumf",
     "versusTextBriscaShowHand": "Vis mine kort",
     "versusTextBriscaNextTrick": "Næste stik",
@@ -8876,6 +8893,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Stützt die Ellbogen auf einen stabilen Tisch und drückt die Hand des anderen nach unten. Hört bei Schmerzen sofort auf.",
     "versusTextBetPrompt": "Wer wird gewinnen? Gebt eure Tipps ab!",
+    "minigamesTitle": "Minispiele",
     "versusTextConnectFour": "Vier in einer Reihe",
     "versusTextConnectFourInfo": "Lass einen Stein in eine Spalte fallen. Vier waagerecht, senkrecht oder diagonal in einer Reihe gewinnen.",
     "versusTextSlidingTicTacToe": "Drei in einer Reihe mit Zugphase",
@@ -8887,7 +8905,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Je drei Karten, drei Stiche. Der höchste Trumpf sticht, sonst die höchste Karte der ausgespielten Farbe. Wer sticht, spielt als Nächstes aus."
-      " Der Joker schlägt alles, bei zwei Jokern gewinnt der erste.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Die meisten Stiche gewinnen.",
+      "\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Die meisten Stiche gewinnen.",
     "versusTextBriscaTrump": "Trumpf",
     "versusTextBriscaShowHand": "Meine Karten zeigen",
     "versusTextBriscaNextTrick": "Nächster Stich",
@@ -9384,6 +9402,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "rucne śišća",
     "versusTextArmWrestleInfo": "Zepěrajśo łokśa wó stabilne blido a tłocćo ruku drugego dołoj. Pśestańśo pśi bólosćach ned.",
     "versusTextBetPrompt": "Chto dobydnjo? Wótedajśo swóje pokazki!",
+    "minigamesTitle": "Minigry",
     "versusTextConnectFour": "Styri w rěźe",
     "versusTextConnectFourInfo": "Spušć figuru do słupa. Styrje wałnje, padorownje abo diagonalnje w rěźe dobywaju.",
     "versusTextSlidingTicTacToe": "Kśicka a kółka z tśimi figurami",
@@ -9394,8 +9413,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Wubjeŕ prozne pólo",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Kuždy ma tśi kórty, graju se tśi štychy. Nejwušy trup dobywa, howac nejwuša kórta prědneje barwy. Dobytkaŕ wugra pśiducy štych. Joker wšykno "
-      "pśebija. Pśi dwěma jokeroma dobywa prědny.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Nejwěcej štychow dobywa.",
+      "Kuždy ma tśi kórty, graju se tśi štychy. Nejwušy trup dobywa, howac nejwuša kórta prědneje barwy. Dobytkaŕ wugra pśiducy štych.\n1 › 3 › 12 ›"
+      " 11 › 10 › 7 › 6 › 5 › 4 › 2. Nejwěcej štychow dobywa.",
     "versusTextBriscaTrump": "Trup",
     "versusTextBriscaShowHand": "Pokaž móje kórty",
     "versusTextBriscaNextTrick": "Pśiducy štych",
@@ -9879,6 +9898,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ཁྱོད་ཀྱི་གཞུ་དབྱིབས་ཚུ་ བརྟན་ཏོག་ཏོ་ཡོད་པའི་ ཐིག་ཁྲམ་གུ་བཀལ་ཏེ་ ལགཔ་བསྡམ་ཞིནམ་ལས་ གཞན་མི་རྩེད་འགྲན་པ་གི་ལགཔ་འདི་ མར་ཕབ་འབད་ནི་གི་དཔའ་བཅམ། གལ་"
       "སྲིད་ན་ཚ་བྱུང་པ་ཅིན་ དེ་འཕྲོ་ལས་བཀག་དགོ།",
     "versusTextBetPrompt": "ཁྱོད་ཀྱིས་ག་ལུ་རྒྱལ་ཁ་ཐོབ་འོང་ཟེར་མནོཝ་སྨོ? ཁྱོད་ཀྱི་བརྩོན་འགྲུས་བཙུགས།",
+    "minigamesTitle": "རྩེད་མོ་ཆུང་ཀུ།",
     "versusTextConnectFour": "གྱལ་གཅིག་ནང་བཞི།",
     "versusTextConnectFourInfo": "རྡོག་གཅིག་ཀེ་རིམ་ནང་བཀོ། ཐད་ཀར་ ཡར་མར་ ཡང་ན་ གསེག་ཐིག་ནང་རྡོག་བཞི་གྱལ་བསྒྲིགས་མི་རྒྱལ།",
     "versusTextSlidingTicTacToe": "རྡོག་གསུམ་གྱི་རྩེདམོ།",
@@ -9890,8 +9910,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "བྲིས་ཀ།",
     "versusTextBriscaInfo":
       "རེ་རེ་ལུ་ཤོག་བྱང་གསུམ་རེ། རྩེ་རིམ་གསུམ་ཨིན། ཤོག་བྱང་རྒྱལ་རིགས་ཀྱི་མཐོ་ཤོས་རྒྱལ། རྒྱལ་རིགས་མེད་པ་ཅིན་འགོ་བཙུགས་ཀྱི་རིགས་ནང་གི་མཐོ་ཤོས་རྒྱལ། རྒ"
-      "ྱལ་མི་གིས་ཤུལ་མམ་འགོ་བཙུགས། ཇོ་ཀར་གྱིས་ག་ར་ལས་རྒྱལ། གཉིས་ཐོན་པ་ཅིན་དང་པ་རྒྱལ།\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. རྩེ་རིམ་མང་ཤོས་རྒྱལ་"
-      "མི་གིས་རྒྱལ།",
+      "ྱལ་མི་གིས་ཤུལ་མམ་འགོ་བཙུགས།\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. རྩེ་རིམ་མང་ཤོས་རྒྱལ་མི་གིས་རྒྱལ།",
     "versusTextBriscaTrump": "རྒྱལ་རིགས།",
     "versusTextBriscaShowHand": "ངེའི་ཤོག་བྱང་སྟོན།",
     "versusTextBriscaNextTrick": "རྩེ་རིམ་ཤུལ་མམ།",
@@ -10388,6 +10407,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Τοποθετήστε τους αγκώνες σας σε ένα σταθερό τραπέζι, σφίξτε τα χέρια και προσπαθήστε να χαμηλώσετε το χέρι του άλλου παίκτη. Σταματήστε αμέσω"
       "ς αν πονάει.",
     "versusTextBetPrompt": "Ποιος πιστεύετε ότι θα κερδίσει; Τοποθετήστε τα στοιχήματά σας!",
+    "minigamesTitle": "Μίνι παιχνίδια",
     "versusTextConnectFour": "Τέσσερα στη σειρά",
     "versusTextConnectFourInfo": "Ρίξε ένα πούλι σε μια στήλη. Κερδίζει όποιος βάλει τέσσερα στη σειρά οριζόντια, κάθετα ή διαγώνια.",
     "versusTextSlidingTicTacToe": "Τρίλιζα με τρία πούλια",
@@ -10399,8 +10419,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Μπρίσκα",
     "versusTextBriscaInfo":
       "Τρία φύλλα στον καθένα, τρεις μπάζες. Κερδίζει το μεγαλύτερο ατού ή, αν δεν υπάρχει, το μεγαλύτερο φύλλο του αρχικού χρώματος. Ο νικητής ανοί"
-      "γει την επόμενη μπάζα. Ο τζόκερ νικά τα πάντα. Από δύο τζόκερ, κερδίζει ο πρώτος.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Κερδίζουν οι περ"
-      "ισσότερες μπάζες.",
+      "γει την επόμενη μπάζα.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Κερδίζουν οι περισσότερες μπάζες.",
     "versusTextBriscaTrump": "Ατού",
     "versusTextBriscaShowHand": "Δείξε τα φύλλα μου",
     "versusTextBriscaNextTrick": "Επόμενη μπάζα",
@@ -10894,6 +10913,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Place your elbows on a stable table, clasp hands and try to lower the other player's hand. Stop immediately if it hurts.",
     "versusTextBetPrompt": "Who do you think will win? Place your bets!",
+    "minigamesTitle": "Minigames",
     "versusTextConnectFour": "Four in a row",
     "versusTextConnectFourInfo": "Drop a piece into a column. Make four in a row across, down or diagonally to win.",
     "versusTextSlidingTicTacToe": "Sliding tic-tac-toe",
@@ -10904,8 +10924,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Choose an empty square",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Three cards each, three tricks. Highest trump wins, or highest card of the suit led. The winner leads next. Joker beats all. If both play one"
-      ", the first wins.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Most tricks wins.",
+      "Three cards each, three tricks. Highest trump wins, or highest card of the suit led. The winner leads next.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5"
+      " › 4 › 2. Most tricks wins.",
     "versusTextBriscaTrump": "Trump",
     "versusTextBriscaShowHand": "Show my hand",
     "versusTextBriscaNextTrick": "Next trick",
@@ -11444,6 +11464,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Pulso",
     "versusTextArmWrestleInfo": "Apoyad los codos en una mesa estable, agarraos de la mano e intentad bajar la mano rival. Parad si sentís dolor.",
     "versusTextBetPrompt": "¿Quién creéis que ganará? ¡Haced vuestras apuestas!",
+    "minigamesTitle": "Minijuegos",
     "versusTextConnectFour": "4 en raya",
     "versusTextConnectFourInfo": "Suelta una ficha en una columna. Gana quien alinee cuatro en horizontal, vertical o diagonal.",
     "versusTextSlidingTicTacToe": "3 en raya con tres fichas",
@@ -11454,8 +11475,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Elige un hueco",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Tres cartas por jugador, tres bazas. Gana el triunfo más alto o la carta más alta del palo de salida. Quien gana sale después. El comodín gan"
-      "a a todo. Si salen dos, gana el primero.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Gana quien consiga más bazas.",
+      "Tres cartas por jugador, tres bazas. Gana el triunfo más alto o la carta más alta del palo de salida. Quien gana sale después.\n1 › 3 › 12 › "
+      "11 › 10 › 7 › 6 › 5 › 4 › 2. Gana quien consiga más bazas.",
     "versusTextBriscaTrump": "Triunfo",
     "versusTextBriscaShowHand": "Ver mis cartas",
     "versusTextBriscaNextTrick": "Siguiente baza",
@@ -12048,6 +12069,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Asetage küünarnukid stabiilsele lauale, pange käed kinni ja proovige teise mängija käsi alla lasta. Lõpetage kohe, kui see valutab.",
     "versusTextBetPrompt": "Mis sa arvad, kes võidab? Tehke oma panused!",
+    "minigamesTitle": "Minimängud",
     "versusTextConnectFour": "Neli ritta",
     "versusTextConnectFourInfo": "Kukuta nupp veergu. Võidab see, kes saab neli nuppu järjest rõhtsalt, püstiselt või diagonaalis.",
     "versusTextSlidingTicTacToe": "Trips-traps-trull kolme nupuga",
@@ -12058,8 +12080,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Vali tühi ruut",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Kummalegi kolm kaarti, kolm tihi. Võidab suurim trump, trumbi puudumisel avamasti suurim kaart. Võitja käib järgmisena välja. Jokker võidab k"
-      "õik. Kahest jokkerist võidab esimene.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Võidab rohkem tihisid võtnu.",
+      "Kummalegi kolm kaarti, kolm tihi. Võidab suurim trump, trumbi puudumisel avamasti suurim kaart. Võitja käib järgmisena välja.\n1 › 3 › 12 › 1"
+      "1 › 10 › 7 › 6 › 5 › 4 › 2. Võidab rohkem tihisid võtnu.",
     "versusTextBriscaTrump": "Trump",
     "versusTextBriscaShowHand": "Näita mu kaarte",
     "versusTextBriscaNextTrick": "Järgmine tihi",
@@ -12542,6 +12564,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Jarri ukondoak mahai egonkor batean, lotu eskuak eta saiatu beste jokalariaren eskua jaisten. Gelditu berehala min egiten badu.",
     "versusTextBetPrompt": "Nork irabaziko duela uste duzu? Egin zure apustuak!",
+    "minigamesTitle": "Minijokoak",
     "versusTextConnectFour": "Lau lerroan",
     "versusTextConnectFourInfo": "Jaregin fitxa zutabe batean. Lerrokatu lau horizontalean, bertikalean edo diagonalean irabazteko.",
     "versusTextSlidingTicTacToe": "Hiru lerroan, hiru fitxarekin",
@@ -12553,8 +12576,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Briska",
     "versusTextBriscaInfo":
       "Hiruna karta, hiru esku. Karta nagusien paloko altuenak irabazten du; bestela, irteerako paloko altuenak. Irabazleak hurrengo eskua irekitzen"
-      " du. Komodinak denak garaitzen ditu; bi badira, lehenak irabazten du.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Esku gehien irabazten dituen"
-      "ak irabazten du partida.",
+      " du.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Esku gehien irabazten dituenak irabazten du partida.",
     "versusTextBriscaTrump": "Palo nagusia",
     "versusTextBriscaShowHand": "Erakutsi nire kartak",
     "versusTextBriscaNextTrick": "Hurrengo eskua",
@@ -13041,6 +13063,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "آرنج های خود را روی یک میز ثابت قرار دهید، دست ها را ببندید و سعی کنید دست بازیکن دیگر را پایین بیاورید. در صورت درد فورا متوقف شوید.",
     "versusTextBetPrompt": "به نظر شما چه کسی برنده خواهد شد؟ شرط های خود را قرار دهید!",
+    "minigamesTitle": "بازی‌های کوچک",
     "versusTextConnectFour": "چهارتایی",
     "versusTextConnectFourInfo": "یک مهره در یکی از ستون‌ها بیندازید. با ردیف کردن چهار مهره به‌صورت افقی، عمودی یا مورب برنده شوید.",
     "versusTextSlidingTicTacToe": "دوز با سه مهره",
@@ -13052,8 +13075,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "بریسکا",
     "versusTextBriscaInfo":
       "هر نفر سه کارت دارد و سه دست بازی می‌شود. بالاترین کارتِ حکم برنده است؛ اگر حکم بازی نشود، بالاترین کارتِ خال اول می‌برد. برنده دست بعد را شر"
-      "وع می‌کند. جوکر از همه قوی‌تر است؛ اگر دو جوکر بازی شوند، اولی می‌برد.\n۱ › ۳ › ۱۲ › ۱۱ › ۱۰ › ۷ › ۶ › ۵ › ۴ › ۲. کسی که دست‌های بیشتری ببرد،"
-      " برنده است.",
+      "وع می‌کند.\n۱ › ۳ › ۱۲ › ۱۱ › ۱۰ › ۷ › ۶ › ۵ › ۴ › ۲. کسی که دست‌های بیشتری ببرد، برنده است.",
     "versusTextBriscaTrump": "خال حکم",
     "versusTextBriscaShowHand": "نمایش کارت‌های من",
     "versusTextBriscaNextTrick": "دست بعد",
@@ -13539,6 +13561,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Käsipaini",
     "versusTextArmWrestleInfo": "Aseta kyynärpääsi vakaalle pöydälle, kiinnitä kädet ja yritä laskea toisen pelaajan kättä. Lopeta heti, jos sattuu.",
     "versusTextBetPrompt": "Kenen luulet voittavan? Aseta panoksesi!",
+    "minigamesTitle": "Minipelit",
     "versusTextConnectFour": "Neljä riviin",
     "versusTextConnectFourInfo": "Pudota nappula sarakkeeseen. Neljä peräkkäin vaaka-, pysty- tai vinorivissä voittaa.",
     "versusTextSlidingTicTacToe": "Ristinolla kolmella nappulalla",
@@ -13549,8 +13572,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Valitse tyhjä ruutu",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Kolme korttia kummallekin, kolme tikkiä. Suurin valtti voittaa, muuten lähtömaan korkein kortti. Voittaja aloittaa seuraavan tikin. Jokeri vo"
-      "ittaa kaiken. Kahdesta jokerista ensimmäinen voittaa.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Eniten tikkejä voittaa.",
+      "Kolme korttia kummallekin, kolme tikkiä. Suurin valtti voittaa, muuten lähtömaan korkein kortti. Voittaja aloittaa seuraavan tikin.\n1 › 3 › "
+      "12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Eniten tikkejä voittaa.",
     "versusTextBriscaTrump": "Valtti",
     "versusTextBriscaShowHand": "Näytä korttini",
     "versusTextBriscaNextTrick": "Seuraava tikki",
@@ -14041,6 +14064,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Ilagay ang iyong mga siko sa isang matatag na mesa, hawakan ang mga kamay at subukang ibaba ang kamay ng ibang manlalaro. Itigil kaagad kung "
       "masakit.",
     "versusTextBetPrompt": "Sino sa tingin mo ang mananalo? Ilagay ang iyong mga taya!",
+    "minigamesTitle": "Mga minigame",
     "versusTextConnectFour": "Apat na magkahanay",
     "versusTextConnectFourInfo": "Ihulog ang piyesa sa isang hanay. Mananalo ang makapaghanay ng apat nang pahalang, patayo o pahilis.",
     "versusTextSlidingTicTacToe": "Tic-tac-toe na may tatlong piyesa",
@@ -14052,8 +14076,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Tatlong baraha bawat manlalaro, tatlong pasada. Panalo ang pinakamataas na trump; kung walang trump, ang pinakamataas na baraha sa unang suit"
-      ". Ang nanalo ang unang titira sa susunod. Talo ng joker ang lahat; kapag dalawa ang joker, panalo ang nauna.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › "
-      "5 › 4 › 2. Panalo ang nakakuha ng pinakamaraming pasada.",
+      ". Ang nanalo ang unang titira sa susunod.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Panalo ang nakakuha ng pinakamaraming pasada.",
     "versusTextBriscaTrump": "Trump",
     "versusTextBriscaShowHand": "Ipakita ang mga baraha ko",
     "versusTextBriscaNextTrick": "Susunod na pasada",
@@ -14548,6 +14571,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Set albogarnar á eitt støðugt borð, fest hendurnar saman og royn at lækka hondina á hinum spælaranum. Steðga beinanvegin, um tað ger ilt.",
     "versusTextBetPrompt": "Hvør heldur tú fer at vinna? Set tíni veddingar!",
+    "minigamesTitle": "Smáspøl",
     "versusTextConnectFour": "Fýra á rað",
     "versusTextConnectFourInfo": "Lat ein brikk detta niður í ein teig. Fýra á rað vatnrætt, loddrætt ella skák vinna.",
     "versusTextSlidingTicTacToe": "Tríggir á rað við trimum brikkum",
@@ -14559,8 +14583,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Trý kort í part, trý stikk. Hægsti trumfur vinnur; annars vinnur hægsta kortið í litinum, sum varð spældur fyrst. Vinnarin spælir út næstu fe"
-      "rð. Jokarin vinnur á øllum; verða tveir spældir, vinnur tann fyrri.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Tann, ið tekur flest stikk, vi"
-      "nnur.",
+      "rð.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Tann, ið tekur flest stikk, vinnur.",
     "versusTextBriscaTrump": "Trumfur",
     "versusTextBriscaShowHand": "Vís míni kort",
     "versusTextBriscaNextTrick": "Næsta stikk",
@@ -15047,6 +15070,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Bras de fer",
     "versusTextArmWrestleInfo": "Posez les coudes sur une table stable et essayez d'abaisser la main adverse. Arrêtez si vous avez mal.",
     "versusTextBetPrompt": "Qui va gagner selon vous ? Faites vos pronostics !",
+    "minigamesTitle": "Mini-jeux",
     "versusTextConnectFour": "Quatre alignés",
     "versusTextConnectFourInfo":
       "Faites tomber un jeton dans une colonne. Alignez-en quatre à l’horizontale, à la verticale ou en diagonale pour gagner.",
@@ -15059,7 +15083,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Trois cartes chacun, trois plis. Le plus fort atout gagne, sinon la plus forte carte de la couleur demandée. Le gagnant entame le pli suivant"
-      ". Le joker bat tout. Si deux sont joués, le premier gagne.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Gagne qui remporte le plus de plis.",
+      ".\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Gagne qui remporte le plus de plis.",
     "versusTextBriscaTrump": "Atout",
     "versusTextBriscaShowHand": "Voir ma main",
     "versusTextBriscaNextTrick": "Pli suivant",
@@ -15571,6 +15595,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Cuir do uillinn ar bhord cobhsaí, clasp na lámha agus déan iarracht lámh an imreora eile a ísliú. Stop láithreach má ghortaíonn sé.",
     "versusTextBetPrompt": "Cé a gheobhaidh an bua, i do thuairim? Cuir do geallta!",
+    "minigamesTitle": "Mionchluichí",
     "versusTextConnectFour": "Ceithre cinn i líne",
     "versusTextConnectFourInfo": "Scaoil píosa isteach i gcolún. Cuir ceithre phíosa i líne chothrománach, ingearach nó thrasnánach le buachan.",
     "versusTextSlidingTicTacToe": "Cros agus ciorcal le trí phíosa",
@@ -15582,8 +15607,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Trí chárta an duine agus trí chleas. Buann an triomp is airde; mura bhfuil triomp ann, buann an cárta is airde den tsraith a imríodh ar dtús."
-      " Tosaíonn buaiteoir an cleas dár gcionn. Sáraíonn an jócar gach cárta; má imrítear dhá cheann, buann an chéad cheann.\n1 › 3 › 12 › 11 › 10 ›"
-      " 7 › 6 › 5 › 4 › 2. Is ag an té a fhaigheann an líon is mó cleasanna a bhíonn an bua.",
+      " Tosaíonn buaiteoir an cleas dár gcionn.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Is ag an té a fhaigheann an líon is mó cleasanna a bhíonn"
+      " an bua.",
     "versusTextBriscaTrump": "Sraith na dtriomp",
     "versusTextBriscaShowHand": "Taispeáin mo chártaí",
     "versusTextBriscaNextTrick": "An chéad chleas eile",
@@ -16077,6 +16102,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Cuir na h-uilllean agad air bòrd seasmhach, cromag do làmhan agus feuch ri làmh a’ chluicheadair eile ìsleachadh. Stad sa bhad ma tha e air a"
       " ghoirteachadh.",
     "versusTextBetPrompt": "Cò tha nad bheachd-sa a bhuannaicheas? Cuir na geall agad!",
+    "minigamesTitle": "Meanbh-gheamannan",
     "versusTextConnectFour": "Ceithir ann an sreath",
     "versusTextConnectFourInfo": "Leig pìos sìos ann an colbh. Buannaichidh ceithir ann an sreath gu còmhnard, gu dìreach no gu trastanach.",
     "versusTextSlidingTicTacToe": "Croisean is cearcallan le trì pìosan",
@@ -16088,8 +16114,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Trì cairtean an duine, trì cuairtean. Buannaichidh an tromp as àirde. Gun tromp, buannaichidh a’ chairt as àirde den t-seòrsa a chaidh a chlu"
-      "ich an toiseach. Tòisichidh am buannaiche an ath chuairt. Buailidh an siùcar a h-uile cairt; ma chluichear dhà, buannaichidh a’ chiad fhear."
-      "\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Buannaichidh an cluicheadair a gheibh na cuairtean as motha.",
+      "ich an toiseach. Tòisichidh am buannaiche an ath chuairt.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Buannaichidh an cluicheadair a gheibh na"
+      " cuairtean as motha.",
     "versusTextBriscaTrump": "Tromp",
     "versusTextBriscaShowHand": "Seall mo chairtean",
     "versusTextBriscaNextTrick": "An ath chuairt",
@@ -16591,6 +16617,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Apoiade os cóbados nunha mesa estable, agarrádevos da man e tentade baixar a man da outra persoa. Parade de inmediato se sentides dor.",
     "versusTextBetPrompt": "Quen cres que vai gañar? Facede as vosas apostas!",
+    "minigamesTitle": "Minixogos",
     "versusTextConnectFour": "4 en raia",
     "versusTextConnectFourInfo": "Deixa caer unha ficha nunha columna. Gaña quen aliñe catro en horizontal, vertical ou diagonal.",
     "versusTextSlidingTicTacToe": "3 en raia con tres fichas",
@@ -16601,8 +16628,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Escolle unha casa baleira",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Tres cartas por xogador, tres bazas. Gaña o triunfo máis alto ou a carta máis alta do pau de saída. Quen gaña sae despois. O comodín gáñalles"
-      " a todas. Se saen dous, gaña o primeiro.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Gaña quen gañe máis bazas.",
+      "Tres cartas por xogador, tres bazas. Gaña o triunfo máis alto ou a carta máis alta do pau de saída. Quen gaña sae despois.\n1 › 3 › 12 › 11 ›"
+      " 10 › 7 › 6 › 5 › 4 › 2. Gaña quen gañe máis bazas.",
     "versusTextBriscaTrump": "Triunfo",
     "versusTextBriscaShowHand": "Ver as miñas cartas",
     "versusTextBriscaNextTrick": "Seguinte baza",
@@ -17084,6 +17111,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Lucha de brazos rehegua",
     "versusTextArmWrestleInfo": "Emoĩ nde codo peteĩ mesa estable ári, eñapytĩ nde po ha eñeha’ã emboguejy ambue jugador po. Epyta pya’e hasýramo.",
     "versusTextBetPrompt": "Mávapa nde ere oganataha? ¡Emoĩ nde apuestakuéra!",
+    "minigamesTitle": "Ñembosarái mbykymi",
     "versusTextConnectFour": "Irundy ojoapykuéri",
     "versusTextConnectFourInfo":
       "Emboguejy peteĩ ficha peteĩ columna-pe. Emohenda irundy ojoapykuéri, ykére, yvate guive yvy gotyo térã diagonal-pe regana hag̃ua.",
@@ -17096,8 +17124,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Peteĩteĩme mbohapy carta, mbohapy vuelta. Ogana triunfo tuichavéva. Ndaipóriramo triunfo, ogana carta tuichavéva palo osẽ ypy va’ekue rehegua"
-      ". Oganáva oñepyrũ vuelta oúva. Joker ogana opavave carta. Osẽramo mokõi, ogana peteĩha.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ogana upe "
-      "oganáva hetave vuelta.",
+      ". Oganáva oñepyrũ vuelta oúva.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ogana upe oganáva hetave vuelta.",
     "versusTextBriscaTrump": "Palo triunfo",
     "versusTextBriscaShowHand": "Ehechauka che carta-kuéra",
     "versusTextBriscaNextTrick": "Vuelta oúva",
@@ -17587,6 +17614,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "તમારી કોણીને સ્થિર ટેબલ પર મૂકો, હાથને પકડો અને બીજા ખેલાડીના હાથને નીચે કરવાનો પ્રયાસ કરો. જો દુઃખ થાય તો તરત જ રોકો.",
     "versusTextBetPrompt": "તમને લાગે છે કે કોણ જીતશે? તમારા બેટ્સ મૂકો!",
+    "minigamesTitle": "મિનિગેમ",
     "versusTextConnectFour": "હારબંધ ચાર",
     "versusTextConnectFourInfo": "કોઈ કૉલમમાં સોગઠી નાખો. આડી, ઊભી કે ત્રાંસી હારમાં ચાર સોગઠી ગોઠવનાર જીતે છે.",
     "versusTextSlidingTicTacToe": "ત્રણ સોગઠીનું ચોકડી-મીંડું",
@@ -17597,8 +17625,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "ખાલી ખાનું પસંદ કરો",
     "versusTextBrisca": "બ્રિસ્કા",
     "versusTextBriscaInfo":
-      "દરેકને ત્રણ પત્તાં, કુલ ત્રણ હાથ. સૌથી મોટો હુકમ જીતે; હુકમ ન હોય તો પ્રથમ પત્તાની જાતનો સૌથી મોટો પત્તો જીતે. જીતનાર આગળનો હાથ શરૂ કરે. જોકર"
-      " બધાં પત્તાંને હરાવે; બે જોકર પડ્યા હોય તો પહેલો જીતે.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. સૌથી વધુ હાથ જીતનાર વિજેતા.",
+      "દરેકને ત્રણ પત્તાં, કુલ ત્રણ હાથ. સૌથી મોટો હુકમ જીતે; હુકમ ન હોય તો પ્રથમ પત્તાની જાતનો સૌથી મોટો પત્તો જીતે. જીતનાર આગળનો હાથ શરૂ કરે.\n1 ›"
+      " 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. સૌથી વધુ હાથ જીતનાર વિજેતા.",
     "versusTextBriscaTrump": "હુકમ",
     "versusTextBriscaShowHand": "મારાં પત્તાં બતાવો",
     "versusTextBriscaNextTrick": "આગળનો હાથ",
@@ -18081,6 +18109,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Sanya gwiwar gwiwar ku akan tebur mai tsayayye, manne hannaye kuma kuyi ƙoƙarin rage hannun sauran ɗan wasan. Tsaya nan da nan idan ya yi zaf"
       "i.",
     "versusTextBetPrompt": "Wa kuke ganin zai yi nasara? Sanya faren ku!",
+    "minigamesTitle": "Ƙananan wasanni",
     "versusTextConnectFour": "Huɗu a jere",
     "versusTextConnectFourInfo": "Jefa dutse cikin ginshiƙi. Ka jera duwatsu huɗu a kwance, a tsaye ko a karkace don cin nasara.",
     "versusTextSlidingTicTacToe": "Uku a jere da duwatsu uku",
@@ -18092,8 +18121,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Kati uku ga kowa, zagaye uku. Katin trump mafi ƙarfi ya yi nasara. Idan babu trump, katin mafi ƙarfi na rukunin katin farko ya yi nasara. Wan"
-      "da ya yi nasara ya fara zagaye na gaba. Joker ya fi duka; idan an buga biyu, na farko ya yi nasara.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2"
-      ". Wanda ya ci zagaye mafi yawa ya yi nasara.",
+      "da ya yi nasara ya fara zagaye na gaba.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Wanda ya ci zagaye mafi yawa ya yi nasara.",
     "versusTextBriscaTrump": "Rukunin trump",
     "versusTextBriscaShowHand": "Nuna katunana",
     "versusTextBriscaNextTrick": "Zagaye na gaba",
@@ -18578,6 +18606,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "מאבק בזרועות",
     "versusTextArmWrestleInfo": "הניחו את המרפקים על שולחן יציב, חבקו ידיים ונסו להוריד את היד של השחקן השני. עצור מיד אם זה כואב.",
     "versusTextBetPrompt": "מי לדעתכם ינצח? שים את ההימורים שלך!",
+    "minigamesTitle": "מיני־משחקים",
     "versusTextConnectFour": "ארבעה בשורה",
     "versusTextConnectFourInfo": "הפילו אסימון לעמודה. סדרו ארבעה בשורה אופקית, אנכית או אלכסונית כדי לנצח.",
     "versusTextSlidingTicTacToe": "איקס עיגול עם שלושה אסימונים",
@@ -18588,8 +18617,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "בחרו משבצת פנויה",
     "versusTextBrisca": "בריסקה",
     "versusTextBriscaInfo":
-      "שלושה קלפים לכל שחקן, שלוש לקיחות. השליט הגבוה ביותר זוכה. אם אין שליט, זוכה הקלף הגבוה ביותר בסדרה שנפתחה. הזוכה פותח את הלקיחה הבאה. הג׳וקר"
-      " גובר על כולם. אם שוחקו שני ג׳וקרים, הראשון זוכה.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. מי שזוכה ביותר לקיחות מנצח.",
+      "שלושה קלפים לכל שחקן, שלוש לקיחות. השליט הגבוה ביותר זוכה. אם אין שליט, זוכה הקלף הגבוה ביותר בסדרה שנפתחה. הזוכה פותח את הלקיחה הבאה.\n1 › 3"
+      " › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. מי שזוכה ביותר לקיחות מנצח.",
     "versusTextBriscaTrump": "סדרת שליט",
     "versusTextBriscaShowHand": "הציגו את הקלפים שלי",
     "versusTextBriscaNextTrick": "הלקיחה הבאה",
@@ -19065,6 +19094,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "अपनी कोहनियों को एक स्थिर मेज पर रखें, हाथों को पकड़ लें और दूसरे खिलाड़ी का हाथ नीचे करने का प्रयास करें। अगर दर्द हो तो तुरंत रोकें।",
     "versusTextBetPrompt": "आपको क्या लगता है कौन जीतेगा? अपना दांव लगाएं!",
+    "minigamesTitle": "मिनीगेम",
     "versusTextConnectFour": "चार की कतार",
     "versusTextConnectFourInfo": "किसी कॉलम में गोटी डालें। क्षैतिज, लंबवत या तिरछी कतार में चार गोटियाँ लगाने वाला जीतता है।",
     "versusTextSlidingTicTacToe": "तीन गोटियों वाला टिक-टैक-टो",
@@ -19076,8 +19106,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ब्रिस्का",
     "versusTextBriscaInfo":
       "हर खिलाड़ी को तीन पत्ते और खेल में तीन बाज़ियाँ। सबसे बड़ा तुरुप जीतता है; तुरुप न हो तो पहले खेले गए सूट का सबसे बड़ा पत्ता। जीतने वाला अगली"
-      " बाज़ी शुरू करता है। जोकर सबसे बड़ा है; दो जोकर हों तो पहले वाला जीतता है।\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2। सबसे ज़्यादा बाज़ियाँ ज"
-      "ीतने वाला विजेता है।",
+      " बाज़ी शुरू करता है।\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2। सबसे ज़्यादा बाज़ियाँ जीतने वाला विजेता है।",
     "versusTextBriscaTrump": "तुरुप",
     "versusTextBriscaShowHand": "मेरे पत्ते दिखाएँ",
     "versusTextBriscaNextTrick": "अगली बाज़ी",
@@ -19562,6 +19591,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Postavite laktove na stabilan stol, spojite ruke i pokušajte spustiti ruku drugog igrača. Odmah prestanite ako vas boli.",
     "versusTextBetPrompt": "Što mislite tko će pobijediti? Kladite se!",
+    "minigamesTitle": "Miniigre",
     "versusTextConnectFour": "Četiri u nizu",
     "versusTextConnectFourInfo": "Spusti žeton u stupac. Za pobjedu složi četiri vodoravno, okomito ili dijagonalno.",
     "versusTextSlidingTicTacToe": "Križić-kružić s tri žetona",
@@ -19572,8 +19602,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Odaberi prazno polje",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Po tri karte i tri štihova. Pobjeđuje najjači adut, inače najjača karta početne boje. Osvajač štiha prvi igra u sljedećem. Džoker pobjeđuje s"
-      "vaku kartu; ako su odigrana dva, pobjeđuje prvi.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Pobjeđuje igrač s više štihova.",
+      "Po tri karte i tri štihova. Pobjeđuje najjači adut, inače najjača karta početne boje. Osvajač štiha prvi igra u sljedećem.\n1 › 3 › 12 › 11 ›"
+      " 10 › 7 › 6 › 5 › 4 › 2. Pobjeđuje igrač s više štihova.",
     "versusTextBriscaTrump": "Adut",
     "versusTextBriscaShowHand": "Pokaži moje karte",
     "versusTextBriscaNextTrick": "Sljedeći štih",
@@ -20067,6 +20097,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Tłóčenje ruki",
     "versusTextArmWrestleInfo": "Zepěrajće łochće wo stabilne blido a stłóčće ruku druheho dele. Přestańće při bolosćach hnydom.",
     "versusTextBetPrompt": "Štó budźe dobyć? Wotedajće waše pokiwy!",
+    "minigamesTitle": "Minihry",
     "versusTextConnectFour": "Štyri w rjedźe",
     "versusTextConnectFourInfo": "Pušć kamjeń do stołpika. Štyri kamjenje w horicontej, wertikalnej abo diagonalnej rjedźe dobudu.",
     "versusTextSlidingTicTacToe": "Tři w rjedźe z třomi kamjenjemi",
@@ -20077,8 +20108,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Wubjer swobodne polo",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Po tři karty, tři štychi. Najwyši atut dobudźe, hewak najwyša karta prěnjeje barby. Dobytkar započnje přichodny štych. Joker přewinja wšitke "
-      "karty. Jeli so dwaj jokeraj hrajetej, dobudźe prěni.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Štóž wjace štychow zdobudźe, dobudźe.",
+      "Po tři karty, tři štychi. Najwyši atut dobudźe, hewak najwyša karta prěnjeje barby. Dobytkar započnje přichodny štych.\n1 › 3 › 12 › 11 › 10 "
+      "› 7 › 6 › 5 › 4 › 2. Štóž wjace štychow zdobudźe, dobudźe.",
     "versusTextBriscaTrump": "Atut",
     "versusTextBriscaShowHand": "Moje karty pokazać",
     "versusTextBriscaNextTrick": "Přichodny štych",
@@ -20555,6 +20586,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Lit bra",
     "versusTextArmWrestleInfo": "Mete koud ou yo sou yon tab ki estab, agraf men epi eseye bese men lòt jwè a. Sispann imedyatman si li fè mal.",
     "versusTextBetPrompt": "Kiyès ou panse ki pral genyen? Mete parye ou!",
+    "minigamesTitle": "Ti jwèt",
     "versusTextConnectFour": "Kat youn dèyè lòt",
     "versusTextConnectFourInfo": "Lage yon pyès nan yon kolòn. Mete kat pyès nan yon liy orizontal, vètikal oswa dyagonal pou w genyen.",
     "versusTextSlidingTicTacToe": "Twa pyès an liy",
@@ -20566,8 +20598,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Twa kat pou chak moun, twa pli. Pi gwo kat atou a genyen. Si pa gen atou, pi gwo kat nan menm seri ak premye kat la genyen. Gayan an kòmanse "
-      "pwochen pli a. Djokè bat tout kat. Si gen de djokè, premye a genyen.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Moun ki genyen plis pli a gen"
-      "yen jwèt la.",
+      "pwochen pli a.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Moun ki genyen plis pli a genyen jwèt la.",
     "versusTextBriscaTrump": "Atou",
     "versusTextBriscaShowHand": "Montre kat mwen yo",
     "versusTextBriscaNextTrick": "Pwochen pli",
@@ -21044,6 +21075,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Helyezze a könyökét egy stabil asztalra, kulcsolja össze a kezét, és próbálja leengedni a másik játékos kezét. Azonnal hagyja abba, ha fáj.",
     "versusTextBetPrompt": "Szerinted ki fog nyerni? Tedd meg a fogadásokat!",
+    "minigamesTitle": "Minijátékok",
     "versusTextConnectFour": "Négy egy sorban",
     "versusTextConnectFourInfo": "Dobj egy korongot egy oszlopba. Vízszintesen, függőlegesen vagy átlósan négy egymás mellett nyer.",
     "versusTextSlidingTicTacToe": "Amőba három koronggal",
@@ -21054,8 +21086,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Válassz üres mezőt",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Játékosonként három lap, három ütés. A legerősebb adu visz, adu nélkül a hívott szín legerősebb lapja. A győztes hív legközelebb. A joker min"
-      "dent visz. Két jokerből az első nyer.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. A legtöbb ütés nyer.",
+      "Játékosonként három lap, három ütés. A legerősebb adu visz, adu nélkül a hívott szín legerősebb lapja. A győztes hív legközelebb.\n1 › 3 › 12"
+      " › 11 › 10 › 7 › 6 › 5 › 4 › 2. A legtöbb ütés nyer.",
     "versusTextBriscaTrump": "Adu",
     "versusTextBriscaShowHand": "Mutasd a lapjaimat",
     "versusTextBriscaNextTrick": "Következő ütés",
@@ -21548,6 +21580,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Ձեր արմունկները դրեք կայուն սեղանի վրա, սեղմեք ձեռքերը և փորձեք իջեցնել մյուս խաղացողի ձեռքը: Անմիջապես դադարեցրեք, եթե դա ցավում է:",
     "versusTextBetPrompt": "Ձեր կարծիքով ո՞վ կհաղթի: Տեղադրեք ձեր խաղադրույքները:",
+    "minigamesTitle": "Մինի խաղեր",
     "versusTextConnectFour": "Չորսը շարքով",
     "versusTextConnectFourInfo": "Խաղաքարը գցիր սյունակի մեջ։ Հաղթելու համար չորս խաղաքար դիր հորիզոնական, ուղղահայաց կամ անկյունագծով։",
     "versusTextSlidingTicTacToe": "Երեք խաղաքարով խաչիկ-զրոյիկ",
@@ -21559,8 +21592,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Բրիսկա",
     "versusTextBriscaInfo":
       "Յուրաքանչյուրին երեք քարտ, երեք վերցվածք։ Հաղթում է ամենաբարձր հաղթաթուղթը, իսկ դրա բացակայության դեպքում՝ առաջին քարտի տեսակի ամենաբարձր քար"
-      "տը։ Հաղթողը սկսում է հաջորդ վերցվածքը։ Ջոկերը հաղթում է բոլորին, իսկ եթե երկուսն են, հաղթում է առաջինը։\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4"
-      " › 2։ Հաղթում է ավելի շատ վերցվածք հավաքած խաղացողը։",
+      "տը։ Հաղթողը սկսում է հաջորդ վերցվածքը։\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2։ Հաղթում է ավելի շատ վերցվածք հավաքած խաղացողը։",
     "versusTextBriscaTrump": "Հաղթաթուղթ",
     "versusTextBriscaShowHand": "Ցույց տալ իմ քարտերը",
     "versusTextBriscaNextTrick": "Հաջորդ վերցվածքը",
@@ -22049,6 +22081,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Letakkan siku Anda di atas meja yang stabil, genggam tangan Anda dan coba turunkan tangan pemain lain. Segera hentikan jika terasa sakit.",
     "versusTextBetPrompt": "Menurut Anda siapa yang akan menang? Pasang taruhan Anda!",
+    "minigamesTitle": "Gim mini",
     "versusTextConnectFour": "Empat sebaris",
     "versusTextConnectFourInfo": "Jatuhkan keping ke dalam kolom. Susun empat keping mendatar, tegak, atau diagonal untuk menang.",
     "versusTextSlidingTicTacToe": "Tic-tac-toe tiga keping",
@@ -22060,8 +22093,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Tiga kartu per pemain, tiga putaran. Kartu truf tertinggi menang. Jika tidak ada truf, kartu tertinggi dengan jenis kartu pembuka menang. Pem"
-      "enang membuka putaran berikutnya. Joker mengalahkan semua kartu. Jika dua joker dimainkan, yang pertama menang.\n1 › 3 › 12 › 11 › 10 › 7 › 6"
-      " › 5 › 4 › 2. Pemain yang memenangkan putaran terbanyak menang.",
+      "enang membuka putaran berikutnya.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Pemain yang memenangkan putaran terbanyak menang.",
     "versusTextBriscaTrump": "Truf",
     "versusTextBriscaShowHand": "Lihat kartu saya",
     "versusTextBriscaNextTrick": "Putaran berikutnya",
@@ -22552,6 +22584,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Tinye ikpere gị n'elu tebụl kwụsiri ike, jide aka ma gbalịa iwetu aka onye ọkpụkpọ nke ọzọ. Kwụsị ozugbo ma ọ na-ewute ya.",
     "versusTextBetPrompt": "Kedu onye i chere ga-emeri? Tinye nzọ gị!",
+    "minigamesTitle": "Obere egwuregwu",
     "versusTextConnectFour": "Anọ n’ahịrị",
     "versusTextConnectFourInfo":
       "Tinye mkpụrụ egwuregwu n’otu kọlụm. Hazie anọ n’otu ahịrị kwụ ọtọ, tụgharịrị n’akụkụ ma ọ bụ si n’akụkụ gaa n’akụkụ iji merie.",
@@ -22564,8 +22597,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Kaadị atọ nye onye ọ bụla, agba atọ. Kaadị trump kacha elu na-emeri; ma ọ bụrụ na trump adịghị, kaadị kacha elu n’ụdị kaadị mbụ na-emeri. Ony"
-      "e meriri na-amalite agba ọzọ. Joker karịrị kaadị niile. Ọ bụrụ na e jiri joker abụọ, nke mbụ na-emeri.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 "
-      "› 2. Onye meriri agba karịa ibe ya bụ onye mmeri.",
+      "e meriri na-amalite agba ọzọ.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Onye meriri agba karịa ibe ya bụ onye mmeri.",
     "versusTextBriscaTrump": "Ụdị trump",
     "versusTextBriscaShowHand": "Gosi kaadị m",
     "versusTextBriscaNextTrick": "Agba ọzọ",
@@ -23054,6 +23086,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Settu olnboga þína á stöðugt borð, taktu saman hendur og reyndu að lækka hönd hins leikmannsins. Hættu strax ef það er sárt.",
     "versusTextBetPrompt": "Hver heldurðu að vinni? Settu veðmál þín!",
+    "minigamesTitle": "Smáleikir",
     "versusTextConnectFour": "Fjögur í röð",
     "versusTextConnectFourInfo": "Slepptu kubbi í dálk. Fjögur í röð lárétt, lóðrétt eða á ská vinna.",
     "versusTextSlidingTicTacToe": "Mylla með þremur kubbum",
@@ -23064,8 +23097,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Veldu auðan reit",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Þrjú spil hvort, þrír slagir. Hæsta tromp vinnur, annars hæsta spil í útspilaðri sort. Sigurvegarinn spilar næst út. Jókerinn vinnur allt. Ef"
-      " báðir spila jóker vinnur sá fyrri.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Flestir slagir vinna.",
+      "Þrjú spil hvort, þrír slagir. Hæsta tromp vinnur, annars hæsta spil í útspilaðri sort. Sigurvegarinn spilar næst út.\n1 › 3 › 12 › 11 › 10 › "
+      "7 › 6 › 5 › 4 › 2. Flestir slagir vinna.",
     "versusTextBriscaTrump": "Tromp",
     "versusTextBriscaShowHand": "Sjá spilin mín",
     "versusTextBriscaNextTrick": "Næsti slagur",
@@ -23550,6 +23583,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Braccio di ferro",
     "versusTextArmWrestleInfo": "Appoggiate i gomiti su un tavolo stabile e provate ad abbassare la mano avversaria. Fermatevi se fa male.",
     "versusTextBetPrompt": "Chi pensate che vincerà? Fate le vostre scommesse!",
+    "minigamesTitle": "Minigiochi",
     "versusTextConnectFour": "Quattro in fila",
     "versusTextConnectFourInfo": "Fai cadere una pedina in una colonna. Vince chi ne allinea quattro in orizzontale, verticale o diagonale.",
     "versusTextSlidingTicTacToe": "Tris con tre pedine",
@@ -23561,7 +23595,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Tre carte ciascuno, tre prese. Vince la briscola più alta, altrimenti la carta più alta del seme di uscita. Chi vince apre la presa successiv"
-      "a. Il jolly batte tutto. Se ne escono due, vince il primo.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Vince chi fa più prese.",
+      "a.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Vince chi fa più prese.",
     "versusTextBriscaTrump": "Briscola",
     "versusTextBriscaShowHand": "Mostra le mie carte",
     "versusTextBriscaNextTrick": "Prossima presa",
@@ -24036,6 +24070,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "腕相撲",
     "versusTextArmWrestleInfo": "安定した机に肘を置き、手を組んで相手の手を倒そう。痛みを感じたらすぐにやめてください。",
     "versusTextBetPrompt": "どちらが勝つと思う？勝者を予想しよう！",
+    "minigamesTitle": "ミニゲーム",
     "versusTextConnectFour": "四目並べ",
     "versusTextConnectFourInfo": "列を選んで駒を落とします。縦・横・斜めのいずれかに4つ並べた人の勝ちです。",
     "versusTextSlidingTicTacToe": "3駒の三目並べ",
@@ -24044,8 +24079,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "空きマスを選ぶ",
     "versusTextBrisca": "ブリスカ",
     "versusTextBriscaInfo":
-      "手札は3枚ずつ、全3トリック。最も強い切り札が勝ち、切り札がなければ最初に出たスートの最も強い札が勝ちます。勝った人が次の先手です。ジョーカーは最強で、2枚出たら先に出した方が勝ちます。\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。より多くの"
-      "トリックを取った人の勝ちです。",
+      "手札は3枚ずつ、全3トリック。最も強い切り札が勝ち、切り札がなければ最初に出たスートの最も強い札が勝ちます。勝った人が次の先手です。\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。より多くのトリックを取った人の勝ちです。",
     "versusTextBriscaTrump": "切り札",
     "versusTextBriscaShowHand": "手札を見る",
     "versusTextBriscaNextTrick": "次のトリック",
@@ -24502,6 +24536,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Selehake elbows ing meja stabil, clasp tangan lan nyoba kanggo murah tangan pemain liyane. Langsung mandheg yen lara.",
     "versusTextBetPrompt": "Sapa sing bakal menang? Selehake taruhan!",
+    "minigamesTitle": "Mini game",
     "versusTextConnectFour": "Papat saurutan",
     "versusTextConnectFourInfo": "Selehna pion ing salah siji kolom. Sing bisa nata papat pion mendatar, vertikal utawa miring dhisik menang.",
     "versusTextSlidingTicTacToe": "Telung pion saurutan",
@@ -24513,8 +24548,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Saben wong entuk telung kertu kanggo telung babak. Kertu trump paling dhuwur menang. Yen ora ana trump, kertu paling dhuwur sing jinisé padha"
-      " karo kertu pambuka menang. Sing menang miwiti babak sabanjuré. Joker ngalahaké kabèh; yèn ana loro, sing metu dhisik menang.\n1 › 3 › 12 › 1"
-      "1 › 10 › 7 › 6 › 5 › 4 › 2. Sing menang babak paling akèh menang dolanan.",
+      " karo kertu pambuka menang. Sing menang miwiti babak sabanjuré.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Sing menang babak paling akèh mena"
+      "ng dolanan.",
     "versusTextBriscaTrump": "Trump",
     "versusTextBriscaShowHand": "Tuduhna kertuku",
     "versusTextBriscaNextTrick": "Babak sabanjuré",
@@ -25003,6 +25038,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "მოათავსეთ იდაყვები სტაბილურ მაგიდაზე, მოხვიეთ ხელები და შეეცადეთ მეორე მოთამაშის ხელი დაწიოთ. დაუყოვნებლივ გააჩერეთ, თუ გტკივა.",
     "versusTextBetPrompt": "თქვენი აზრით ვინ გაიმარჯვებს? განათავსეთ თქვენი ფსონები!",
+    "minigamesTitle": "მინი თამაშები",
     "versusTextConnectFour": "ოთხი ერთ ხაზზე",
     "versusTextConnectFourInfo": "ჩააგდე ფიშკა სვეტში. გაიმარჯვებს ის, ვინც ოთხ ფიშკას ჰორიზონტალურად, ვერტიკალურად ან დიაგონალურად გაამწკრივებს.",
     "versusTextSlidingTicTacToe": "სამი ფიშკით იქსიკი და ნოლიკი",
@@ -25014,8 +25050,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ბრისკა",
     "versusTextBriscaInfo":
       "თითოეულს სამი ბარათი აქვს და თამაშდება სამი ხელი. იგებს უმაღლესი კოზირი, ან მისი არყოფნისას პირველი ბარათის მასტის უმაღლესი ბარათი. მოგებული "
-      "იწყებს შემდეგ ხელს. ჯოკერი ყველაფერს სჯობნის. თუ ორი ჯოკერი დაიდო, პირველი იგებს.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. იგებს ის, ვინც მ"
-      "ეტ ხელს მოიგებს.",
+      "იწყებს შემდეგ ხელს.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. იგებს ის, ვინც მეტ ხელს მოიგებს.",
     "versusTextBriscaTrump": "კოზირი",
     "versusTextBriscaShowHand": "ჩემი ბარათების ჩვენება",
     "versusTextBriscaNextTrick": "შემდეგი ხელი",
@@ -25503,6 +25538,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Шынтақтарыңызды тұрақты үстелге қойыңыз, қолдарыңызды қысыңыз және басқа ойыншының қолын түсіруге тырысыңыз. Ауырса дереу тоқтатыңыз.",
     "versusTextBetPrompt": "Кім жеңеді деп ойлайсыз? Ұтыс тігулеріңізді қойыңыз!",
+    "minigamesTitle": "Шағын ойындар",
     "versusTextConnectFour": "Қатарынан төрт",
     "versusTextConnectFourInfo": "Фишканы бағанға түсір. Көлденең, тік немесе қиғаш қатарға төрт фишканы бірінші қойған жеңеді.",
     "versusTextSlidingTicTacToe": "Үш фишкалы крестик-нөлдік",
@@ -25514,8 +25550,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Бриска",
     "versusTextBriscaInfo":
       "Әркімде үш карта, барлығы үш айналым. Ең жоғары көзір жеңеді, көзір болмаса, бірінші картаның түсіндегі ең жоғары карта жеңеді. Жеңген ойыншы"
-      " келесі айналымды бастайды. Джокер бәрінен күшті. Екі джокер ойналса, біріншісі жеңеді.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Айналымды "
-      "көбірек ұтқан ойыншы жеңеді.",
+      " келесі айналымды бастайды.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Айналымды көбірек ұтқан ойыншы жеңеді.",
     "versusTextBriscaTrump": "Көзір",
     "versusTextBriscaShowHand": "Карталарымды көрсету",
     "versusTextBriscaNextTrick": "Келесі айналым",
@@ -26008,6 +26043,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Alkuit bordimut stabilimut inissigukkit, assatit ikkukkit aammalu sungiusaasuup allap assaa allanngortinniarlugu misiliigit. Annilaangappat i"
       "ngerlaannaq unitsiguk.",
     "versusTextBetPrompt": "Kikkut ajugaassanersut isumaqarpit? Bet-it inissigukkit!",
+    "minigamesTitle": "Minispilit",
     "versusTextConnectFour": "Sisamat sanileriit",
     "versusTextConnectFourInfo": "Ujarak kolonnimut nakkartiguk. Sisamat sanileriit, quleriit imaluunniit uingasut inissikkukkit ajugaassaatit.",
     "versusTextSlidingTicTacToe": "Pingasut sanileriit, ujarallit pingasut",
@@ -26019,8 +26055,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Tamassi kortit pingasut, kaaviiaanerit pingasut. Trumfi annerpaaq ajugaavoq. Trumfeqanngippat kortip siulliup qalipaataanik korti annerpaaq a"
-      "jugaavoq. Ajugaasoq tulliani aallartissaaq. Jokeri kortinit tamanit anneruvoq. Jokerit marluk atorneqarpata siulleq ajugaavoq.\n1 › 3 › 12 › "
-      "11 › 10 › 7 › 6 › 5 › 4 › 2. Kaaviiaanerni amerlanerpaani ajugaasoq ajugaavoq.",
+      "jugaavoq. Ajugaasoq tulliani aallartissaaq.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Kaaviiaanerni amerlanerpaani ajugaasoq ajugaavoq.",
     "versusTextBriscaTrump": "Trumfi",
     "versusTextBriscaShowHand": "Kortikka takukkit",
     "versusTextBriscaNextTrick": "Kaaviiaaneq tulleq",
@@ -26634,6 +26669,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Onde kutungwekab eunekwok en meset ne kim, onamgei eunek, ak chito tugul kotem koib eutab chito age ng'wony. Otelel en sainooto ye ogase ng'w"
       "anindo.",
+    "minigamesTitle": "Ureriosiek che mengechen",
     "versusTextConnectFour": "Angwan eng’ lainit",
     "versusTextConnectFourInfo":
       "Ker ketit eng’ columnit agenge. Rwoch ketusiek angwan eng’ lainit ne sirindo, ne koet anan ne koet oret komosiet si inyor.",
@@ -26646,8 +26682,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Tinye chito tugul karatak somok, ak mi urorosiek somok. Karat ne bo trump ne wo ko nyoru; ye ma mi trump, ko nyoru karat ne wo en suitit ne b"
-      "o karat ne tai. Chito ne nyoru ko taune urorut ne isibu. Joker ko bo kimnat kosir karatak tugul; ye mi jokerisiek aeng’, ko nyoru ne tai.\n1 "
-      "› 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Chito ne nyoru urorosiek che chang’ ko ibelisyei.",
+      "o karat ne tai. Chito ne nyoru ko taune urorut ne isibu.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Chito ne nyoru urorosiek che chang’ ko ib"
+      "elisyei.",
     "versusTextBriscaTrump": "Suititab trump",
     "versusTextBriscaShowHand": "Onet karatakab ane",
     "versusTextBriscaNextTrick": "Urorut ne isibu",
@@ -27034,6 +27070,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ចំបាប់ដៃ",
     "versusTextArmWrestleInfo": "ដាក់កែងដៃរបស់អ្នកនៅលើតុដែលមានស្ថេរភាព តោងដៃ ហើយព្យាយាមបន្ថយដៃអ្នកលេងផ្សេងទៀត។ ឈប់ភ្លាមៗប្រសិនបើវាឈឺ។",
     "versusTextBetPrompt": "តើអ្នកគិតថាអ្នកណានឹងឈ្នះ? ដាក់ការភ្នាល់របស់អ្នក!",
+    "minigamesTitle": "ហ្គេមខ្នាតតូច",
     "versusTextConnectFour": "បួនជាប់គ្នា",
     "versusTextConnectFourInfo": "ទម្លាក់កូនអុកក្នុងជួរឈរ។ តម្រៀបឱ្យបានបួនជាប់គ្នាតាមទិសផ្ដេក បញ្ឈរ ឬអង្កត់ទ្រូង ដើម្បីឈ្នះ។",
     "versusTextSlidingTicTacToe": "បីជាប់គ្នាដោយប្រើកូនបី",
@@ -27044,8 +27081,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "ជ្រើសក្រឡាទំនេរ",
     "versusTextBrisca": "ប្រ៊ីស្កា",
     "versusTextBriscaInfo":
-      "ម្នាក់កាន់បៀបីសន្លឹក លេងបីជុំ។ បៀត្រាំខ្ពស់បំផុតឈ្នះ។ បើគ្មានត្រាំ បៀខ្ពស់បំផុតក្នុងប្រភេទបៀដែលចេញមុនឈ្នះ។ អ្នកឈ្នះចាប់ផ្ដើមជុំបន្ទាប់។ ជូកឺឈ"
-      "្នះគ្រប់សន្លឹក។ បើចេញពីរ សន្លឹកមុនឈ្នះ។\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2។ អ្នកឈ្នះច្រើនជុំជាង គឺជាអ្នកឈ្នះ។",
+      "ម្នាក់កាន់បៀបីសន្លឹក លេងបីជុំ។ បៀត្រាំខ្ពស់បំផុតឈ្នះ។ បើគ្មានត្រាំ បៀខ្ពស់បំផុតក្នុងប្រភេទបៀដែលចេញមុនឈ្នះ។ អ្នកឈ្នះចាប់ផ្ដើមជុំបន្ទាប់។\n1 › "
+      "3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2។ អ្នកឈ្នះច្រើនជុំជាង គឺជាអ្នកឈ្នះ។",
     "versusTextBriscaTrump": "ប្រភេទបៀត្រាំ",
     "versusTextBriscaShowHand": "បង្ហាញបៀរបស់ខ្ញុំ",
     "versusTextBriscaNextTrick": "ជុំបន្ទាប់",
@@ -27524,6 +27561,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ನಿಮ್ಮ ಮೊಣಕೈಗಳನ್ನು ಸ್ಥಿರವಾದ ಮೇಜಿನ ಮೇಲೆ ಇರಿಸಿ, ಕೈಗಳನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ ಮತ್ತು ಇತರ ಆಟಗಾರನ ಕೈಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ. ನೋಯುತ್ತಿದ್ದರೆ ತಕ್ಷಣ ನಿಲ್ಲ"
       "ಿಸಿ.",
     "versusTextBetPrompt": "ಯಾರು ಗೆಲ್ಲುತ್ತಾರೆ ಎಂದು ನೀವು ಭಾವಿಸುತ್ತೀರಿ? ನಿಮ್ಮ ಪಂತಗಳನ್ನು ಇರಿಸಿ!",
+    "minigamesTitle": "ಮಿನಿಗೇಮ್‌ಗಳು",
     "versusTextConnectFour": "ಸಾಲಿನಲ್ಲಿ ನಾಲ್ಕು",
     "versusTextConnectFourInfo": "ಒಂದು ಕಾಲಮ್‌ಗೆ ಕಾಯಿಯನ್ನು ಹಾಕಿ. ಅಡ್ಡವಾಗಿ, ಲಂಬವಾಗಿ ಅಥವಾ ಓರೆಯಾಗಿ ನಾಲ್ಕು ಕಾಯಿಗಳನ್ನು ಜೋಡಿಸಿದವರು ಗೆಲ್ಲುತ್ತಾರೆ.",
     "versusTextSlidingTicTacToe": "ಮೂರು ಕಾಯಿಗಳ ಟಿಕ್-ಟಾಕ್-ಟೋ",
@@ -27535,8 +27573,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ಬ್ರಿಸ್ಕಾ",
     "versusTextBriscaInfo":
       "ತಲಾ ಮೂರು ಎಲೆಗಳು, ಒಟ್ಟು ಮೂರು ಸುತ್ತುಗಳು. ಅತಿ ದೊಡ್ಡ ಟ್ರಂಪ್ ಗೆಲ್ಲುತ್ತದೆ. ಟ್ರಂಪ್ ಇಲ್ಲದಿದ್ದರೆ ಮೊದಲ ಎಲೆಯ ಸೂಟ್‌ನ ಅತಿ ದೊಡ್ಡ ಎಲೆ ಗೆಲ್ಲುತ್ತದೆ. ಗೆದ್ದವರು "
-      "ಮುಂದಿನ ಸುತ್ತು ಆರಂಭಿಸುತ್ತಾರೆ. ಜೋಕರ್ ಎಲ್ಲಾ ಎಲೆಗಳನ್ನು ಸೋಲಿಸುತ್ತದೆ; ಎರಡು ಜೋಕರ್ ಇದ್ದರೆ ಮೊದಲು ಹಾಕಿದ್ದು ಗೆಲ್ಲುತ್ತದೆ.\n1 › 3 › 12 › 11 › 10 › 7 › 6 ›"
-      " 5 › 4 › 2. ಹೆಚ್ಚು ಸುತ್ತು ಗೆದ್ದವರು ವಿಜೇತರು.",
+      "ಮುಂದಿನ ಸುತ್ತು ಆರಂಭಿಸುತ್ತಾರೆ.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ಹೆಚ್ಚು ಸುತ್ತು ಗೆದ್ದವರು ವಿಜೇತರು.",
     "versusTextBriscaTrump": "ಟ್ರಂಪ್ ಸೂಟ್",
     "versusTextBriscaShowHand": "ನನ್ನ ಎಲೆಗಳನ್ನು ತೋರಿಸಿ",
     "versusTextBriscaNextTrick": "ಮುಂದಿನ ಸುತ್ತು",
@@ -28025,6 +28062,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "팔씨름",
     "versusTextArmWrestleInfo": "안정적인 탁자에 팔꿈치를 올리고 손을 맞잡은 뒤 상대의 손을 아래로 눌러 보세요. 통증이 느껴지면 즉시 멈추세요.",
     "versusTextBetPrompt": "누가 이길 것 같나요? 승자를 예상해 보세요!",
+    "minigamesTitle": "미니게임",
     "versusTextConnectFour": "사목",
     "versusTextConnectFourInfo": "기둥 하나를 골라 말을 떨어뜨리세요. 가로, 세로 또는 대각선으로 네 개를 먼저 잇는 사람이 이깁니다.",
     "versusTextSlidingTicTacToe": "말 세 개 틱택토",
@@ -28033,8 +28071,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "빈칸 선택",
     "versusTextBrisca": "브리스카",
     "versusTextBriscaInfo":
-      "각자 카드 세 장으로 세 판을 합니다. 가장 높은 으뜸패가 이기고, 없으면 첫 카드와 같은 무늬 중 가장 높은 카드가 이깁니다. 이긴 사람이 다음 판을 시작합니다. 조커가 가장 강하며 두 장이 나오면 먼저 낸 쪽이 이깁니다.\n1 › 3 › 12 › 1"
-      "1 › 10 › 7 › 6 › 5 › 4 › 2. 더 많은 판을 이긴 사람이 승리합니다.",
+      "각자 카드 세 장으로 세 판을 합니다. 가장 높은 으뜸패가 이기고, 없으면 첫 카드와 같은 무늬 중 가장 높은 카드가 이깁니다. 이긴 사람이 다음 판을 시작합니다.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. 더 많은 판"
+      "을 이긴 사람이 승리합니다.",
     "versusTextBriscaTrump": "으뜸패 무늬",
     "versusTextBriscaShowHand": "내 패 보기",
     "versusTextBriscaNextTrick": "다음 판",
@@ -28488,6 +28526,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "भुजांचो कुस्ती",
     "versusTextArmWrestleInfo": "स्थिर मेजाचेर कोंबयो दवरून हात जोडून दुसऱ्या खेळगड्याचो हात सकयल देंवोवपाचो यत्न करचो. दुखल्यार रोखडेंच थांबयात.",
     "versusTextBetPrompt": "कोण जिखतलो अशें तुमकां दिसता? तुमचे बाजी मारात!",
+    "minigamesTitle": "ल्हान खेळ",
     "versusTextConnectFour": "रांगेंत चार",
     "versusTextConnectFourInfo": "एका स्तंभांत सोंगटी सोड. आडवी, उबी वा तिरकी चार सोंगट्यांची रांग करपी जिखता.",
     "versusTextSlidingTicTacToe": "तीन सोंगट्यांचो टिक-टॅक-टो",
@@ -28499,7 +28538,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ब्रिस्का",
     "versusTextBriscaInfo":
       "दरेकाक तीन पत्ते, तीन डाव. सगळ्यांत व्हड हुकूम जिखता. हुकूम ना जाल्यार पयल्या पत्त्याच्या जातीचो सगळ्यांत व्हड पत्तो जिखता. जिखपी फुडलो डाव स"
-      "ुरू करता. जोकर सगळ्यांक हारयता. दोन जोकर पडले जाल्यार पयलो जिखता.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. चड डाव जिखपी जिखता.",
+      "ुरू करता.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. चड डाव जिखपी जिखता.",
     "versusTextBriscaTrump": "हुकूम",
     "versusTextBriscaShowHand": "म्हजे पत्ते दाखय",
     "versusTextBriscaNextTrick": "फुडलो डाव",
@@ -28985,6 +29024,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Чыканагыңызды стабилдүү үстөлдүн үстүнө коюп, колуңузду кармаңыз жана башка оюнчунун колун түшүрүүгө аракет кылыңыз. Эгер ооруса дароо токтот"
       "уңуз.",
     "versusTextBetPrompt": "Ким жеңет деп ойлойсуз? Коюмуңузду коюңуз!",
+    "minigamesTitle": "Чакан оюндар",
     "versusTextConnectFour": "Катарынан төрт",
     "versusTextConnectFourInfo": "Фишканы мамычага сал. Төрт фишканы туурасынан, тигинен же кыйгач катарга тизген оюнчу жеңет.",
     "versusTextSlidingTicTacToe": "Үч фишкалуу крестик-нөл",
@@ -28996,8 +29036,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Бриска",
     "versusTextBriscaInfo":
       "Ар бир оюнчуга үч карта, үч айлампа. Эң чоң козыр жеңет; козыр жок болсо, биринчи картанын түрүндөгү эң чоң карта жеңет. Жеңген оюнчу кийинки"
-      " айлампаны баштайт. Жокер баарынан күчтүү; эки жокер түшсө, биринчи коюлганы жеңет.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Көп айлампа ут"
-      "кан оюнчу жеңет.",
+      " айлампаны баштайт.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Көп айлампа уткан оюнчу жеңет.",
     "versusTextBriscaTrump": "Козыр",
     "versusTextBriscaShowHand": "Карталарымды көрсөт",
     "versusTextBriscaNextTrick": "Кийинки айлампа",
@@ -29482,6 +29521,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "wrestling ແຂນ",
     "versusTextArmWrestleInfo": "ເອົາສອກຂອງທ່ານວາງໄວ້ເທິງໂຕະທີ່ໝັ້ນຄົງ, ຈັບມືກັນໄວ້ ແລະພະຍາຍາມຫຼຸດມືຂອງຜູ້ນອື່ນ. ຢຸດທັນທີຖ້າມັນເຈັບປວດ.",
     "versusTextBetPrompt": "ເຈົ້າຄິດວ່າໃຜຈະຊະນະ? ວາງເດີມພັນຂອງທ່ານ!",
+    "minigamesTitle": "ມິນິເກມ",
     "versusTextConnectFour": "ສີ່ອັນລຽນກັນ",
     "versusTextConnectFourInfo": "ປ່ອຍໝາກລົງໃນຖັນ. ລຽນໃຫ້ໄດ້ສີ່ອັນທາງນອນ, ທາງຕັ້ງ ຫຼື ທາງຂວາງເພື່ອຊະນະ.",
     "versusTextSlidingTicTacToe": "ສາມອັນລຽນກັນດ້ວຍໝາກສາມອັນ",
@@ -29491,8 +29531,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "ເລືອກຊ່ອງຫວ່າງ",
     "versusTextBrisca": "ບຣິສກາ",
     "versusTextBriscaInfo":
-      "ໄພ້ຄົນລະສາມໃບ ແລະຫຼິ້ນສາມຕາ. ໄພ້ຕັດສູງສຸດຊະນະ; ຖ້າບໍ່ມີ ໄພ້ສູງສຸດທີ່ມີດອກດຽວກັບໃບທຳອິດຊະນະ. ຄົນຊະນະເລີ່ມຕາຕໍ່ໄປ. ໂຈກເກີຊະນະທຸກໃບ. ຖ້າຫຼິ້ນສອງ"
-      "ໃບ ໃບທຳອິດຊະນະ.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ຄົນທີ່ຊະນະຫຼາຍຕາກວ່າເປັນຜູ້ຊະນະ.",
+      "ໄພ້ຄົນລະສາມໃບ ແລະຫຼິ້ນສາມຕາ. ໄພ້ຕັດສູງສຸດຊະນະ; ຖ້າບໍ່ມີ ໄພ້ສູງສຸດທີ່ມີດອກດຽວກັບໃບທຳອິດຊະນະ. ຄົນຊະນະເລີ່ມຕາຕໍ່ໄປ.\n1 › 3 › 12 › 11 › 10 › 7 › "
+      "6 › 5 › 4 › 2. ຄົນທີ່ຊະນະຫຼາຍຕາກວ່າເປັນຜູ້ຊະນະ.",
     "versusTextBriscaTrump": "ດອກໄພ້ຕັດ",
     "versusTextBriscaShowHand": "ສະແດງໄພ້ຂອງຂ້ອຍ",
     "versusTextBriscaNextTrick": "ຕາຕໍ່ໄປ",
@@ -29972,6 +30012,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Padėkite alkūnes ant stabilaus stalo, suglauskite rankas ir pabandykite nuleisti kito žaidėjo ranką. Nedelsdami sustokite, jei skauda.",
     "versusTextBetPrompt": "Kaip manote, kas laimės? Atlikite statymus!",
+    "minigamesTitle": "Minižaidimai",
     "versusTextConnectFour": "Keturi iš eilės",
     "versusTextConnectFourInfo": "Įmesk žetoną į stulpelį. Laimi tas, kuris pirmas sudeda keturis horizontaliai, vertikaliai arba įstrižai.",
     "versusTextSlidingTicTacToe": "Kryžiukai ir nuliukai su trim žetonais",
@@ -29983,8 +30024,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Po tris kortas, trys kirčiai. Laimi aukščiausias koziris, o jei jo nėra, aukščiausia pirmosios kortos rūšies korta. Laimėtojas pradeda kitą k"
-      "irtį. Džokeris nurungia visas kortas; jei jų du, laimi pirmas.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Laimi daugiau kirčių paėmęs žaidėja"
-      "s.",
+      "irtį.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Laimi daugiau kirčių paėmęs žaidėjas.",
     "versusTextBriscaTrump": "Koziris",
     "versusTextBriscaShowHand": "Rodyti mano kortas",
     "versusTextBriscaNextTrick": "Kitas kirtis",
@@ -30483,6 +30523,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Novietojiet elkoņus uz stabila galda, salieciet rokas un mēģiniet nolaist otra spēlētāja roku. Nekavējoties pārtrauciet, ja tas sāp.",
     "versusTextBetPrompt": "Kurš tavuprāt uzvarēs? Izdari savas likmes!",
+    "minigamesTitle": "Minispēles",
     "versusTextConnectFour": "Četri rindā",
     "versusTextConnectFourInfo": "Iemet kauliņu kolonnā. Uzvar tas, kurš pirmais saliek četrus horizontāli, vertikāli vai pa diagonāli.",
     "versusTextSlidingTicTacToe": "Krustiņi un nullītes ar trim kauliņiem",
@@ -30493,8 +30534,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Izvēlies tukšu lauciņu",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Katram trīs kārtis, trīs stiķi. Uzvar augstākais trumpis, bet, ja tāda nav, augstākā pirmā masta kārts. Uzvarētājs sāk nākamo stiķi. Džokers "
-      "pārspēj visas kārtis. Ja izspēlē divus, uzvar pirmais.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Uzvar tas, kurš paņem vairāk stiķu.",
+      "Katram trīs kārtis, trīs stiķi. Uzvar augstākais trumpis, bet, ja tāda nav, augstākā pirmā masta kārts. Uzvarētājs sāk nākamo stiķi.\n1 › 3 ›"
+      " 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Uzvar tas, kurš paņem vairāk stiķu.",
     "versusTextBriscaTrump": "Trumpis",
     "versusTextBriscaShowHand": "Rādīt manas kārtis",
     "versusTextBriscaNextTrick": "Nākamais stiķis",
@@ -30980,6 +31021,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Ставете ги лактите на стабилна маса, спојте ги рацете и обидете се да ја спуштите раката на другиот играч. Веднаш прекинете ако ве боли.",
     "versusTextBetPrompt": "Кој мислите дека ќе победи? Ставете ги вашите облози!",
+    "minigamesTitle": "Миниигри",
     "versusTextConnectFour": "Четири во низа",
     "versusTextConnectFourInfo": "Пушти жетон во колона. За победа нареди четири хоризонтално, вертикално или дијагонално.",
     "versusTextSlidingTicTacToe": "Икс-точка со три жетони",
@@ -30990,8 +31032,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Избери празно поле",
     "versusTextBrisca": "Бриска",
     "versusTextBriscaInfo":
-      "По три карти, три раце. Најсилниот адут победува; инаку, најсилната карта од почетниот знак. Победникот ја почнува следната рака. Џокерот поб"
-      "едува сè; ако се одиграат два, првиот победува.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Победува играчот со повеќе освоени раце.",
+      "По три карти, три раце. Најсилниот адут победува; инаку, најсилната карта од почетниот знак. Победникот ја почнува следната рака.\n1 › 3 › 12"
+      " › 11 › 10 › 7 › 6 › 5 › 4 › 2. Победува играчот со повеќе освоени раце.",
     "versusTextBriscaTrump": "Адут",
     "versusTextBriscaShowHand": "Покажи ги моите карти",
     "versusTextBriscaNextTrick": "Следна рака",
@@ -31479,6 +31521,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "നിങ്ങളുടെ കൈമുട്ടുകൾ സ്ഥിരതയുള്ള മേശപ്പുറത്ത് വയ്ക്കുക, കൈകൾ മുറുകെ പിടിച്ച് മറ്റേ കളിക്കാരൻ്റെ കൈ താഴ്ത്താൻ ശ്രമിക്കുക. വേദനിച്ചാൽ ഉടൻ നിർത്"
       "തുക.",
     "versusTextBetPrompt": "ആരാണ് വിജയിക്കുമെന്ന് നിങ്ങൾ കരുതുന്നു? നിങ്ങളുടെ പന്തയങ്ങൾ സ്ഥാപിക്കുക!",
+    "minigamesTitle": "മിനിഗെയിമുകൾ",
     "versusTextConnectFour": "നാല് നിരയിൽ",
     "versusTextConnectFourInfo": "ഒരു നിരയിലേക്ക് കരുനീക്കുക. തിരശ്ചീനമായോ ലംബമായോ ചരിഞ്ഞോ നാല് കരുക്കൾ നിരത്തുന്നയാൾ ജയിക്കും.",
     "versusTextSlidingTicTacToe": "മൂന്ന് കരുക്കളുള്ള ടിക്-ടാക്-ടോ",
@@ -31490,8 +31533,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ബ്രിസ്‌ക",
     "versusTextBriscaInfo":
       "ഓരോരുത്തർക്കും മൂന്നു കാർഡുകൾ, മൂന്നു റൗണ്ടുകൾ. ഏറ്റവും ഉയർന്ന ട്രംപ് ജയിക്കും. ട്രംപ് ഇല്ലെങ്കിൽ ആദ്യം ഇറക്കിയ ഇനത്തിലെ ഏറ്റവും ഉയർന്ന കാർഡ്"
-      " ജയിക്കും. ജയിച്ചയാൾ അടുത്ത റൗണ്ട് തുടങ്ങും. ജോക്കർ എല്ലാറ്റിനെയും തോൽപ്പിക്കും. രണ്ട് ജോക്കർ ഇറക്കിയാൽ ആദ്യം ഇറക്കിയത് ജയിക്കും.\n1 › 3 › 12"
-      " › 11 › 10 › 7 › 6 › 5 › 4 › 2. കൂടുതൽ റൗണ്ടുകൾ ജയിക്കുന്നയാൾ വിജയി.",
+      " ജയിക്കും. ജയിച്ചയാൾ അടുത്ത റൗണ്ട് തുടങ്ങും.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. കൂടുതൽ റൗണ്ടുകൾ ജയിക്കുന്നയാൾ വിജയി.",
     "versusTextBriscaTrump": "ട്രംപ്",
     "versusTextBriscaShowHand": "എന്റെ കാർഡുകൾ കാണിക്കുക",
     "versusTextBriscaNextTrick": "അടുത്ത റൗണ്ട്",
@@ -31984,6 +32026,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Тохойгоо тогтвортой ширээн дээр тавиад гараа тэврээд нөгөө тоглогчийн гарыг доошлуулахыг хичээ. Өвдөж байвал шууд зогсоо.",
     "versusTextBetPrompt": "Хэн ялна гэж бодож байна? Бооцоо тавь!",
+    "minigamesTitle": "Бичил тоглоомууд",
     "versusTextConnectFour": "Дөрвийг эгнүүлэх",
     "versusTextConnectFourInfo": "Дүрсээ нэг баганад унагаа. Дөрвийг хэвтээ, босоо эсвэл ташуу эгнүүлбэл хожно.",
     "versusTextSlidingTicTacToe": "Гурван дүрстэй чагт ба дугуй",
@@ -31995,8 +32038,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Бриска",
     "versusTextBriscaInfo":
       "Хүн бүр гурван хөзөртэй, гурван үе тоглоно. Хамгийн өндөр хөзрийн ноён төрөл хожно; байхгүй бол түрүүлж тавьсан хөзөртэй ижил төрлийн хамгийн"
-      " өндөр хөзөр хожно. Хожсон нь дараагийн үеийг эхэлнэ. Жокер бүх хөзрийг дийлнэ. Хоёр жокер тавибал эхнийх нь хожно.\n1 › 3 › 12 › 11 › 10 › 7"
-      " › 6 › 5 › 4 › 2. Олон үе хожсон нь ялна.",
+      " өндөр хөзөр хожно. Хожсон нь дараагийн үеийг эхэлнэ.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Олон үе хожсон нь ялна.",
     "versusTextBriscaTrump": "Ноён төрөл",
     "versusTextBriscaShowHand": "Хөзрөө харах",
     "versusTextBriscaNextTrick": "Дараагийн үе",
@@ -32483,6 +32525,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "आपल्या कोपर एका स्थिर टेबलवर ठेवा, हात पकडा आणि इतर खेळाडूचा हात खाली करण्याचा प्रयत्न करा. दुखत असल्यास ताबडतोब थांबवा.",
     "versusTextBetPrompt": "कोण जिंकेल असे तुम्हाला वाटते? तुमची पैज लावा!",
+    "minigamesTitle": "मिनीगेम",
     "versusTextConnectFour": "एका ओळीत चार",
     "versusTextConnectFourInfo": "एका स्तंभात सोंगटी टाका. आडव्या, उभ्या किंवा तिरक्या ओळीत चार सोंगट्या लावणारा जिंकतो.",
     "versusTextSlidingTicTacToe": "तीन सोंगट्यांचे टिक-टॅक-टो",
@@ -32494,7 +32537,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ब्रिस्का",
     "versusTextBriscaInfo":
       "प्रत्येकी तीन पत्ते, तीन डाव. सर्वांत मोठा हुकूम जिंकतो; हुकूम नसेल तर पहिल्या पत्त्याच्या प्रकारातला सर्वांत मोठा पत्ता जिंकतो. जिंकणारा पुढ"
-      "ील डाव सुरू करतो. जोकर सर्वांना हरवतो; दोन जोकर पडले तर पहिला जिंकतो.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. अधिक डाव जिंकणारा विजेता.",
+      "ील डाव सुरू करतो.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. अधिक डाव जिंकणारा विजेता.",
     "versusTextBriscaTrump": "हुकूम",
     "versusTextBriscaShowHand": "माझे पत्ते दाखवा",
     "versusTextBriscaNextTrick": "पुढील डाव",
@@ -32977,6 +33020,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Letakkan siku anda di atas meja yang stabil, genggam tangan dan cuba turunkan tangan pemain lain. Hentikan segera jika ia menyakitkan.",
     "versusTextBetPrompt": "Siapa yang anda fikir akan menang? Letakkan pertaruhan anda!",
+    "minigamesTitle": "Permainan mini",
     "versusTextConnectFour": "Empat sebaris",
     "versusTextConnectFourInfo": "Jatuhkan buah ke dalam lajur. Susun empat buah secara mendatar, menegak atau menyerong untuk menang.",
     "versusTextSlidingTicTacToe": "Tiga sebaris dengan tiga buah",
@@ -32988,8 +33032,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Tiga kad seorang, tiga pusingan. Kad truf tertinggi menang; jika tiada truf, kad tertinggi daripada jenis kad pembuka menang. Pemenang memula"
-      "kan pusingan seterusnya. Joker menewaskan semua kad. Jika dua joker dimainkan, yang pertama menang.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2"
-      ". Pemain yang memenangi paling banyak pusingan menang.",
+      "kan pusingan seterusnya.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Pemain yang memenangi paling banyak pusingan menang.",
     "versusTextBriscaTrump": "Truf",
     "versusTextBriscaShowHand": "Lihat kad saya",
     "versusTextBriscaNextTrick": "Pusingan seterusnya",
@@ -33480,6 +33523,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Poġġi l-minkbejn tiegħek fuq mejda stabbli, agħfas l-idejn u ipprova tbaxxi l-idejn tal-plejer l-ieħor. Waqqaf immedjatament jekk tweġġa'.",
     "versusTextBetPrompt": "Min taħseb li se jirbaħ? Poġġi l-imħatri tiegħek!",
+    "minigamesTitle": "Minilogħob",
     "versusTextConnectFour": "Erbgħa wara xulxin",
     "versusTextConnectFourInfo":
       "Waqqa’ biċċa ġo kolonna. Jirbaħ min iqiegħed erba’ biċċiet wara xulxin orizzontalment, vertikalment jew djagonalment.",
@@ -33492,8 +33536,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Tliet karti kull wieħed, tliet idejn. Tirbaħ l-ogħla karta tat-trump, jew l-ogħla karta tal-istess kulur tal-ewwel waħda jekk ma jintlagħabx "
-      "trump. Ir-rebbieħ jibda l-id li jmiss. Il-joker jirbaħ fuq kull karta; jekk jintużaw tnejn, jirbaħ l-ewwel wieħed.\nMill-ogħla għall-inqas: 1"
-      " › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Jirbaħ min jieħu l-aktar idejn.",
+      "trump. Ir-rebbieħ jibda l-id li jmiss.\nMill-ogħla għall-inqas: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Jirbaħ min jieħu l-aktar idejn.",
     "versusTextBriscaTrump": "Trump",
     "versusTextBriscaShowHand": "Uri l-karti tiegħi",
     "versusTextBriscaNextTrick": "L-id li jmiss",
@@ -33984,6 +34027,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "သင့်တံတောင်ဆစ်များကို စားပွဲပေါ်တင်၍ လက်နှစ်ဖက်ကို ဆုပ်ကိုင်ကာ အခြားကစားသမား၏လက်ကို နှိမ့်ချရန် ကြိုးစားပါ။ နာကျင်ရင် ချက်ချင်းရပ်လိုက်ပါ။",
     "versusTextBetPrompt": "ဘယ်သူအနိုင်ရမယ်ထင်လဲ။ သင်၏အလောင်းအစားများကိုထည့်ပါ။",
+    "minigamesTitle": "မီနီဂိမ်းများ",
     "versusTextConnectFour": "လေးတန်းစီ",
     "versusTextConnectFourInfo":
       "တိုင်တစ်တိုင်ထဲကို အမှတ်ပြားတစ်ပြားချပါ။ အလျားလိုက်၊ ဒေါင်လိုက် သို့မဟုတ် ထောင့်ဖြတ် လေးပြားတန်းစီနိုင်သူ နိုင်သည်။",
@@ -33996,8 +34040,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ဘရစ်စကာ",
     "versusTextBriscaInfo":
       "တစ်ယောက် ဖဲသုံးချပ်ဖြင့် သုံးပွဲကစားသည်။ အမြင့်ဆုံး အသာဖဲနိုင်သည်။ အသာဖဲမပါလျှင် ပထမဖဲနှင့် အမျိုးတူ အမြင့်ဆုံးဖဲနိုင်သည်။ နိုင်သူက နောက်ပွဲက"
-      "ို စတင်သည်။ ဂျိုကာက အားလုံးကိုနိုင်သည်။ နှစ်ချပ်ထွက်လျှင် အရင်ထွက်သောဖဲနိုင်သည်။\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2။ ပွဲအများဆုံးနိုင်"
-      "သူ အနိုင်ရသည်။",
+      "ို စတင်သည်။\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2။ ပွဲအများဆုံးနိုင်သူ အနိုင်ရသည်။",
     "versusTextBriscaTrump": "အသာဖဲအမျိုး",
     "versusTextBriscaShowHand": "ကိုယ့်ဖဲများ ပြပါ",
     "versusTextBriscaNextTrick": "နောက်ပွဲ",
@@ -34490,6 +34533,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Sett albuene på et stødig bord, ta tak i hverandres hender og prøv å presse motstanderens hånd ned. Stopp straks hvis det gjør vondt.",
     "versusTextBetPrompt": "Hvem tror dere vinner? Plasser innsatsene deres!",
+    "minigamesTitle": "Minispill",
     "versusTextConnectFour": "Fire på rad",
     "versusTextConnectFourInfo": "Slipp en brikke i en kolonne. Fire på rad vannrett, loddrett eller diagonalt vinner.",
     "versusTextSlidingTicTacToe": "Tre på rad med tre brikker",
@@ -34500,8 +34544,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Velg en ledig rute",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Tre kort hver, tre stikk. Høyeste trumf vinner, ellers høyeste kort i utspilt farge. Vinneren spiller ut i neste stikk. Jokeren slår alt. Spi"
-      "lles to jokere, vinner den første.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Flest stikk vinner.",
+      "Tre kort hver, tre stikk. Høyeste trumf vinner, ellers høyeste kort i utspilt farge. Vinneren spiller ut i neste stikk.\n1 › 3 › 12 › 11 › 10"
+      " › 7 › 6 › 5 › 4 › 2. Flest stikk vinner.",
     "versusTextBriscaTrump": "Trumf",
     "versusTextBriscaShowHand": "Vis kortene mine",
     "versusTextBriscaNextTrick": "Neste stikk",
@@ -34985,6 +35029,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "आफ्नो कुहिनोलाई स्थिर टेबलमा राख्नुहोस्, हातहरू समात्नुहोस् र अर्को खेलाडीको हात तल राख्न प्रयास गर्नुहोस्। दुख्यो भने तुरुन्तै रोक्नुहोस्।",
     "versusTextBetPrompt": "कसले जित्ला जस्तो लाग्छ ? आफ्नो शर्त राख्नुहोस्!",
+    "minigamesTitle": "मिनिगेमहरू",
     "versusTextConnectFour": "लहरमा चार",
     "versusTextConnectFourInfo": "एउटा गोटी स्तम्भमा खसाल्नुहोस्। तेर्सो, ठाडो वा छड्के लहरमा चार गोटी मिलाए जितिन्छ।",
     "versusTextSlidingTicTacToe": "तीन गोटीको टिक–ट्याक–टो",
@@ -34996,7 +35041,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ब्रिस्का",
     "versusTextBriscaInfo":
       "दुवैलाई तीन तास र जम्मा तीन बाजी। सबैभन्दा ठूलो तुरुपले जित्छ, तुरुप नभए सुरुको रङको सबैभन्दा ठूलो तासले जित्छ। जित्नेले अर्को बाजी सुरु गर्छ"
-      "। जोकरले सबैलाई हराउँछ। दुई जोकर परे पहिलोले जित्छ।\n१ › ३ › १२ › ११ › १० › ७ › ६ › ५ › ४ › २। बढी बाजी जित्ने विजेता।",
+      "।\n१ › ३ › १२ › ११ › १० › ७ › ६ › ५ › ४ › २। बढी बाजी जित्ने विजेता।",
     "versusTextBriscaTrump": "तुरुप",
     "versusTextBriscaShowHand": "मेरा तास देखाउनुहोस्",
     "versusTextBriscaNextTrick": "अर्को बाजी",
@@ -35482,6 +35527,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Zet je ellebogen op een stevige tafel, pak elkaars hand vast en probeer de hand van de ander omlaag te drukken. Stop meteen als het pijn doet"
       ".",
     "versusTextBetPrompt": "Wie denken jullie dat er wint? Plaats je inzetten!",
+    "minigamesTitle": "Minigames",
     "versusTextConnectFour": "Vier op een rij",
     "versusTextConnectFourInfo": "Laat een steen in een kolom vallen. Maak vier op een rij, horizontaal, verticaal of diagonaal.",
     "versusTextSlidingTicTacToe": "Boter-kaas-en-eieren met drie stenen",
@@ -35492,8 +35538,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Kies een vrij vak",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Ieder drie kaarten, drie slagen. De hoogste troef wint, anders de hoogste kaart van de uitgekomen kleur. De winnaar komt daarna uit. Een joke"
-      "r verslaat alles. Bij twee jokers wint de eerste.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. De meeste slagen winnen.",
+      "Ieder drie kaarten, drie slagen. De hoogste troef wint, anders de hoogste kaart van de uitgekomen kleur. De winnaar komt daarna uit.\n1 › 3 ›"
+      " 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. De meeste slagen winnen.",
     "versusTextBriscaTrump": "Troef",
     "versusTextBriscaShowHand": "Toon mijn kaarten",
     "versusTextBriscaNextTrick": "Volgende slag",
@@ -35990,6 +36036,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Set olbogane på eit stødig bord, ta tak i kvarandres hender og prøv å pressa handa til motstandaren ned. Stopp straks dersom det gjer vondt.",
     "versusTextBetPrompt": "Kven trur de vinn? Plasser innsatsane deira!",
+    "minigamesTitle": "Minispel",
     "versusTextConnectFour": "Fire på rad",
     "versusTextConnectFourInfo": "Slepp ei brikke i ein kolonne. Fire på rad vassrett, loddrett eller diagonalt vinn.",
     "versusTextSlidingTicTacToe": "Tre på rad med tre brikker",
@@ -36000,8 +36047,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Vel ei ledig rute",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Tre kort kvar, tre stikk. Høgaste trumf vinn, elles høgaste kort i utspelfargen. Vinnaren spelar ut i neste stikk. Jokeren slår alt. Om to bl"
-      "ir spela, vinn den første.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Flest stikk vinn.",
+      "Tre kort kvar, tre stikk. Høgaste trumf vinn, elles høgaste kort i utspelfargen. Vinnaren spelar ut i neste stikk.\n1 › 3 › 12 › 11 › 10 › 7 "
+      "› 6 › 5 › 4 › 2. Flest stikk vinn.",
     "versusTextBriscaTrump": "Trumf",
     "versusTextBriscaShowHand": "Vis korta mine",
     "versusTextBriscaNextTrick": "Neste stikk",
@@ -36483,6 +36530,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ତୁମର କୋଣକୁ ଏକ ସ୍ଥିର ଟେବୁଲ ଉପରେ ରଖ, ହାତ ବାନ୍ଧ ଏବଂ ଅନ୍ୟ ଖେଳାଳିଙ୍କ ହାତକୁ ତଳକୁ କରିବାକୁ ଚେଷ୍ଟା କର | ଯଦି ଏହା କଷ୍ଟ ଦିଏ ତୁରନ୍ତ ବନ୍ଦ କର |",
     "versusTextBetPrompt": "ଆପଣ ଭାବୁଥିବେ କିଏ ଜିତିବ? ତୁମର ବେଟ୍ ରଖ!",
+    "minigamesTitle": "ମିନିଗେମ୍",
     "versusTextConnectFour": "ଧାଡ଼ିରେ ଚାରି",
     "versusTextConnectFourInfo": "ଗୋଟିଏ ସ୍ତମ୍ଭରେ ଗୋଟି ପକାନ୍ତୁ। ଆଡ଼, ଲମ୍ବ କିମ୍ବା ତେରଛା ଧାଡ଼ିରେ ଚାରିଟି ଗୋଟି ରଖିଥିବା ଖେଳାଳି ଜିତିବେ।",
     "versusTextSlidingTicTacToe": "ଚଳନ୍ତା ତିନି ଗୋଟି",
@@ -36494,8 +36542,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ବ୍ରିସ୍କା",
     "versusTextBriscaInfo":
       "ଜଣକୁ ତିନିଟି ତାସ, ମୋଟ ତିନି ପର୍ଯ୍ୟାୟ। ସବୁଠୁ ବଡ଼ ଟ୍ରମ୍ପ ଜିତେ। ଟ୍ରମ୍ପ ନ ଥିଲେ ପ୍ରଥମେ ପଡ଼ିଥିବା ପ୍ରକାରର ବଡ଼ ତାସ ଜିତେ। ବିଜେତା ପର ପର୍ଯ୍ୟାୟ ଆରମ୍ଭ କରନ୍ତ"
-      "ି। ଜୋକର ସବୁକୁ ହରାଏ; ଦୁଇଟି ଜୋକର ପଡ଼ିଲେ ପ୍ରଥମଟି ଜିତେ।\nବଡ଼ରୁ ସାନ: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2। ଅଧିକ ପର୍ଯ୍ୟାୟ ଜିତୁଥିବା ଖେଳାଳି ମ୍ୟାଚ"
-      "୍ ଜିତନ୍ତି।",
+      "ି।\nବଡ଼ରୁ ସାନ: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2। ଅଧିକ ପର୍ଯ୍ୟାୟ ଜିତୁଥିବା ଖେଳାଳି ମ୍ୟାଚ୍ ଜିତନ୍ତି।",
     "versusTextBriscaTrump": "ଟ୍ରମ୍ପ",
     "versusTextBriscaShowHand": "ମୋ ତାସ ଦେଖାନ୍ତୁ",
     "versusTextBriscaNextTrick": "ପର ପର୍ଯ୍ୟାୟ",
@@ -36978,6 +37025,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "آپنی کوہنی نوں اک ستھر مےز 'تے رکھو, ہتھاں نوں پھڑو اتے دوجے کھڈاری دے ہتھ نوں ہےٹھاں کرن دی کوشش کرو۔ جے اہ درد کردا ہے تاں ترںت روکو.",
     "versusTextBetPrompt": "تہاڈے خآل وچ کون جتےگا? آپنی سٹا لگااو!",
+    "minigamesTitle": "منی گیماں",
     "versusTextConnectFour": "قطار وچ چار",
     "versusTextConnectFourInfo": "اک کالم وچ گوٹی سٹو۔ جیہڑا کھڈاری پہلے چار گوٹیاں سیدھی، لمبی یا ترچھی قطار وچ جوڑدا اے اوہ جتدا اے۔",
     "versusTextSlidingTicTacToe": "ہلدیاں تن گوٹیاں",
@@ -36989,8 +37037,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "برسکا",
     "versusTextBriscaInfo":
       "ہر کھڈاری نوں تن پتے، کل تن چالاں۔ سب توں وڈا ترپ جتدا اے۔ ترپ نہ ہووے تے پہلے پائے رنگ دا سب توں وڈا پتہ جتدا اے۔ جتن والا اگلی چال شروع کرد"
-      "ا اے۔ جوکر سب نوں ہراؤندا اے؛ دوویں جوکر پاؤن تے پہلا پایا جوکر جتدا اے۔\nوڈے توں چھوٹے تک: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2۔ ودھ چال"
-      "اں جتن والا کھیڈ جتدا اے۔",
+      "ا اے۔\nوڈے توں چھوٹے تک: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2۔ ودھ چالاں جتن والا کھیڈ جتدا اے۔",
     "versusTextBriscaTrump": "ترپ",
     "versusTextBriscaShowHand": "میرے پتے وکھاؤ",
     "versusTextBriscaNextTrick": "اگلی چال",
@@ -37472,6 +37519,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ਆਪਣੀ ਕੂਹਣੀ ਨੂੰ ਇੱਕ ਸਥਿਰ ਮੇਜ਼ 'ਤੇ ਰੱਖੋ, ਹੱਥਾਂ ਨੂੰ ਫੜੋ ਅਤੇ ਦੂਜੇ ਖਿਡਾਰੀ ਦੇ ਹੱਥ ਨੂੰ ਹੇਠਾਂ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ। ਜੇ ਇਹ ਦਰਦ ਕਰਦਾ ਹੈ ਤਾਂ ਤੁਰੰਤ ਰੋਕੋ.",
     "versusTextBetPrompt": "ਤੁਹਾਡੇ ਖ਼ਿਆਲ ਵਿਚ ਕੌਣ ਜਿੱਤੇਗਾ? ਆਪਣੀ ਸੱਟਾ ਲਗਾਓ!",
+    "minigamesTitle": "ਮਿੰਨੀ-ਗੇਮਾਂ",
     "versusTextConnectFour": "ਕਤਾਰ ਵਿੱਚ ਚਾਰ",
     "versusTextConnectFourInfo": "ਇੱਕ ਕਾਲਮ ਵਿੱਚ ਗੋਟੀ ਸੁੱਟੋ। ਜਿਹੜਾ ਖਿਡਾਰੀ ਖਿਤਿਜੀ, ਲੰਬਕਾਰੀ ਜਾਂ ਤਿਰਛੀ ਕਤਾਰ ਵਿੱਚ ਪਹਿਲਾਂ ਚਾਰ ਗੋਟੀਆਂ ਜੋੜੇ, ਉਹ ਜਿੱਤਦਾ ਹੈ।",
     "versusTextSlidingTicTacToe": "ਹਿਲਦੀਆਂ ਤਿੰਨ ਗੋਟੀਆਂ",
@@ -37483,8 +37531,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "ਬ੍ਰਿਸਕਾ",
     "versusTextBriscaInfo":
       "ਹਰੇਕ ਨੂੰ ਤਿੰਨ ਪੱਤੇ, ਕੁੱਲ ਤਿੰਨ ਚਾਲਾਂ। ਸਭ ਤੋਂ ਵੱਡਾ ਤੁਰ੍ਹਪ ਜਿੱਤਦਾ ਹੈ। ਤੁਰ੍ਹਪ ਨਾ ਹੋਵੇ ਤਾਂ ਪਹਿਲਾਂ ਪਾਏ ਰੰਗ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਪੱਤਾ ਜਿੱਤਦਾ ਹੈ। ਜੇਤੂ ਅਗਲੀ"
-      " ਚਾਲ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ। ਜੋਕਰ ਸਭ ਨੂੰ ਹਰਾਉਂਦਾ ਹੈ; ਦੋਵੇਂ ਜੋਕਰ ਪਾਉਣ ਤਾਂ ਪਹਿਲਾਂ ਪਾਇਆ ਜੋਕਰ ਜਿੱਤਦਾ ਹੈ।\nਵੱਡੇ ਤੋਂ ਛੋਟੇ ਤੱਕ: 1 › 3 › 12 › 11 › 10 › 7 › 6 "
-      "› 5 › 4 › 2। ਵੱਧ ਚਾਲਾਂ ਜਿੱਤਣ ਵਾਲਾ ਖੇਡ ਜਿੱਤਦਾ ਹੈ।",
+      " ਚਾਲ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ।\nਵੱਡੇ ਤੋਂ ਛੋਟੇ ਤੱਕ: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2। ਵੱਧ ਚਾਲਾਂ ਜਿੱਤਣ ਵਾਲਾ ਖੇਡ ਜਿੱਤਦਾ ਹੈ।",
     "versusTextBriscaTrump": "ਤੁਰ੍ਹਪ",
     "versusTextBriscaShowHand": "ਮੇਰੇ ਪੱਤੇ ਦਿਖਾਓ",
     "versusTextBriscaNextTrick": "ਅਗਲੀ ਚਾਲ",
@@ -37968,6 +38015,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Put una elbows for table wey strong, hold each other's hand, then try push the other person's hand down. Stop sharp-sharp if e pain.",
     "versusTextBetPrompt": "Who you think go win? Make una place una bets!",
+    "minigamesTitle": "Mini-games",
     "versusTextConnectFour": "Four for one line",
     "versusTextConnectFourInfo": "Drop one piece for one column. The first person wey line up four pieces across, up or slant win.",
     "versusTextSlidingTicTacToe": "Three pieces wey fit move",
@@ -37979,8 +38027,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Each person get three cards and una play three rounds. The highest trump win the round. If trump no dey, the highest card of the suit wey dem"
-      " play first win. Winner start the next round. Joker beat every card. If both play joker, the first one win.\nFrom highest go lowest: 1 › 3 › "
-      "12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Person wey win more rounds win the game.",
+      " play first win. Winner start the next round.\nFrom highest go lowest: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Person wey win more rounds w"
+      "in the game.",
     "versusTextBriscaTrump": "Trump suit",
     "versusTextBriscaShowHand": "Show my cards",
     "versusTextBriscaNextTrick": "Next round",
@@ -38469,6 +38517,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Połóż łokcie na stabilnym stole, spleć dłonie i spróbuj opuścić rękę drugiego gracza. Natychmiast przestań, jeśli boli.",
     "versusTextBetPrompt": "Jak myślisz, kto wygra? Obstawiaj swoje zakłady!",
+    "minigamesTitle": "Minigry",
     "versusTextConnectFour": "Cztery w rzędzie",
     "versusTextConnectFourInfo": "Wrzuć pionek do kolumny. Ułóż cztery w poziomie, pionie lub po skosie, aby wygrać.",
     "versusTextSlidingTicTacToe": "Kółko i krzyżyk z trzema pionkami",
@@ -38479,8 +38528,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Wybierz puste pole",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Po trzy karty, trzy lewy. Wygrywa najwyższy atut, a bez atutu najwyższa karta w kolorze wyjścia. Zwycięzca wychodzi do następnej lewy. Joker "
-      "bije wszystko. Z dwóch jokerów wygrywa pierwszy.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Wygrywa zdobywca większości lew.",
+      "Po trzy karty, trzy lewy. Wygrywa najwyższy atut, a bez atutu najwyższa karta w kolorze wyjścia. Zwycięzca wychodzi do następnej lewy.\n1 › 3"
+      " › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Wygrywa zdobywca większości lew.",
     "versusTextBriscaTrump": "Atut",
     "versusTextBriscaShowHand": "Pokaż moje karty",
     "versusTextBriscaNextTrick": "Następna lewa",
@@ -38980,6 +39029,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "خپل کنډکونه په مستحکم میز کې ځای په ځای کړئ، لاسونه یې ونیسئ او د بل لوبغاړي لاس ښکته کولو هڅه وکړئ. که درد کوي سمدلاسه ودروئ.",
     "versusTextBetPrompt": "ستاسو په اند څوک به وګټي؟ خپل شرطونه ځای په ځای کړئ!",
+    "minigamesTitle": "وړې لوبې",
     "versusTextConnectFour": "څلور په یوه لیکه کې",
     "versusTextConnectFourInfo": "یوه مهره په یوه ستون کې واچوئ. څوک چې په افقي، عمودي یا کږه لیکه کې څلور مهرې سره نښلوي، ګټي.",
     "versusTextSlidingTicTacToe": "خوځنده درې مهرې",
@@ -38991,8 +39041,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "بریسکا",
     "versusTextBriscaInfo":
       "هر لوبغاړی درې کارتونه لري، په ټوله کې درې دورې. تر ټولو لوړ حکم ګټي. که حکم نه وي، د لومړي کارت د ډول تر ټولو لوړ کارت ګټي. ګټونکی بله دوره "
-      "پیلوي. جوکر ټول کارتونه ماتوي؛ که دواړه جوکر واچوي، لومړی ګټي.\nله لوړ څخه تر ټیټ: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. څوک چې ډېرې دورې"
-      " وګټي، لوبه ګټي.",
+      "پیلوي.\nله لوړ څخه تر ټیټ: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. څوک چې ډېرې دورې وګټي، لوبه ګټي.",
     "versusTextBriscaTrump": "حکم",
     "versusTextBriscaShowHand": "زما کارتونه ښکاره کړئ",
     "versusTextBriscaNextTrick": "بله دوره",
@@ -39473,6 +39522,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Queda de braço",
     "versusTextArmWrestleInfo": "Apoiem os cotovelos numa mesa estável e tentem baixar a mão adversária. Parem se houver dor.",
     "versusTextBetPrompt": "Quem acham que vai ganhar? Façam as vossas apostas!",
+    "minigamesTitle": "Minijogos",
     "versusTextConnectFour": "Quatro em linha",
     "versusTextConnectFourInfo": "Deixe cair uma peça numa coluna. Alinhe quatro na horizontal, na vertical ou na diagonal para ganhar.",
     "versusTextSlidingTicTacToe": "Jogo do galo com três peças",
@@ -39483,8 +39533,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Escolha uma casa livre",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Três cartas para cada jogador, três vazas. Ganha o trunfo mais alto ou a carta mais alta do naipe de saída. Quem ganha sai a seguir. O curing"
-      "a bate todas as cartas. Se saírem dois, ganha o primeiro.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ganha quem fizer mais vazas.",
+      "Três cartas para cada jogador, três vazas. Ganha o trunfo mais alto ou a carta mais alta do naipe de saída. Quem ganha sai a seguir.\n1 › 3 ›"
+      " 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ganha quem fizer mais vazas.",
     "versusTextBriscaTrump": "Trunfo",
     "versusTextBriscaShowHand": "Ver as minhas cartas",
     "versusTextBriscaNextTrick": "Próxima vaza",
@@ -39767,8 +39817,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Escolha uma casa vazia",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Três cartas para cada jogador, três vazas. Ganha o trunfo mais alto ou a carta mais alta do naipe de saída. Quem ganha abre a próxima vaza. O"
-      " curinga vence todas as cartas. Se saírem dois, ganha o primeiro.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ganha quem fizer mais vazas.",
+      "Três cartas para cada jogador, três vazas. Ganha o trunfo mais alto ou a carta mais alta do naipe de saída. Quem ganha abre a próxima vaza.\n"
+      "1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ganha quem fizer mais vazas.",
     "versusTextBriscaTrump": "Trunfo",
     "versusTextBriscaShowHand": "Ver minhas cartas",
     "versusTextBriscaNextTrick": "Próxima vaza",
@@ -40076,6 +40126,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Codoykikunata huk takyasqa mesapi churay, makikunata hap’ispa huknin pukllaqpa makinta uraykachiyta kallpachakuy. Nanaptinqa chaylla sayay.",
     "versusTextBetPrompt": "¿Pitaq atipanqa nispa yuyanki? ¡Apuestas tus apuestas!",
+    "minigamesTitle": "Huch'uy pukllaykuna",
     "versusTextConnectFour": "Tawa sinrupi",
     "versusTextConnectFourInfo": "Huk sayaq sinruman rumi fichata urmachiy. Tawa fichata kinray, sayaq utaq wichq'uy sinrupi churachiqmi atipan.",
     "versusTextSlidingTicTacToe": "Kuyuchina kimsa fichakuna",
@@ -40087,8 +40138,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Sapa pukllaqpaq kimsa karta, kimsa muyuy. Hatun triunfo kartam atipan. Mana triunfo kaptinqa, qallariy kartapa layanmanta hatun karta atipan."
-      " Atipaq qatiq muyuyta qallarin. Joker llapanta atipan; iskay joker kaptinqa, ñawpaqta churakusqan atipan.\nHatunmanta huch'uykama: 1 › 3 › 12"
-      " › 11 › 10 › 7 › 6 › 5 › 4 › 2. Aswan achka muyuyta atipaqmi pukllayta atipan.",
+      " Atipaq qatiq muyuyta qallarin.\nHatunmanta huch'uykama: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Aswan achka muyuyta atipaqmi pukllayta ati"
+      "pan.",
     "versusTextBriscaTrump": "Triunfo",
     "versusTextBriscaShowHand": "Kartaykunata rikuchiy",
     "versusTextBriscaNextTrick": "Qatiq muyuy",
@@ -40581,6 +40632,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "strenschida dal bratsch",
     "versusTextArmWrestleInfo": "Pusai ils cumbels sin ina maisa stabila e smatgai il maun da l'auter engiu. Chalai immediat en cas da dolurs.",
     "versusTextBetPrompt": "Tgi vegn a gudagnar Dai giu voss tips!",
+    "minigamesTitle": "Minigieus",
     "versusTextConnectFour": "Quatter en ina retscha",
     "versusTextConnectFourInfo":
       "Lascha crudar ina petga en ina colonna. Tgi che metta l'emprim quatter petgas en ina retscha orizontala, verticala u diagonala gudogna.",
@@ -40593,8 +40645,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Mintgin survegn trais chartas e gioga trais battidas. L'atout il pli aut gudogna, uschiglio la pli auta charta da la colur sortida. Tgi che g"
-      "udogna cumenza la proxima battida. Il joker batta tut; cun dus jokers gudogna l'emprim.\nDa la pli auta a la pli bassa: 1 › 3 › 12 › 11 › 10 "
-      "› 7 › 6 › 5 › 4 › 2. Tgi che gudogna las pli bleras battidas gudogna il gieu.",
+      "udogna cumenza la proxima battida.\nDa la pli auta a la pli bassa: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Tgi che gudogna las pli bleras b"
+      "attidas gudogna il gieu.",
     "versusTextBriscaTrump": "Atout",
     "versusTextBriscaShowHand": "Mussa mias chartas",
     "versusTextBriscaNextTrick": "Proxima battida",
@@ -41080,6 +41132,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Puneți coatele pe o masă stabilă, strângeți mâinile și încercați să coborâți mâna celuilalt jucător. Opriți imediat dacă vă doare.",
     "versusTextBetPrompt": "Cine crezi că va câștiga? Puneți pariurile!",
+    "minigamesTitle": "Minijocuri",
     "versusTextConnectFour": "Patru în linie",
     "versusTextConnectFourInfo": "Lasă o piesă să cadă într-o coloană. Patru în linie orizontal, vertical sau diagonal câștigă.",
     "versusTextSlidingTicTacToe": "X și 0 cu trei piese",
@@ -41090,8 +41143,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Alege o căsuță liberă",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Câte trei cărți, trei levate. Câștigă atuul cel mai mare sau cartea cea mai mare din culoarea cerută. Câștigătorul începe levata următoare. J"
-      "okerul bate orice. Dintre doi jokeri câștigă primul.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Câștigă cine ia cele mai multe levate.",
+      "Câte trei cărți, trei levate. Câștigă atuul cel mai mare sau cartea cea mai mare din culoarea cerută. Câștigătorul începe levata următoare.\n"
+      "1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Câștigă cine ia cele mai multe levate.",
     "versusTextBriscaTrump": "Atu",
     "versusTextBriscaShowHand": "Arată-mi cărțile",
     "versusTextBriscaNextTrick": "Următoarea levată",
@@ -41594,6 +41647,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Поставьте локти на устойчивый стол, сцепите руки и попытайтесь опустить руку соперника. При боли немедленно остановитесь.",
     "versusTextBetPrompt": "Как думаете, кто победит? Делайте ставки!",
+    "minigamesTitle": "Мини-игры",
     "versusTextConnectFour": "Четыре в ряд",
     "versusTextConnectFourInfo": "Брось фишку в столбец. Побеждают четыре в ряд по горизонтали, вертикали или диагонали.",
     "versusTextSlidingTicTacToe": "Крестики-нолики с тремя фишками",
@@ -41604,8 +41658,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Выбери пустую клетку",
     "versusTextBrisca": "Бриска",
     "versusTextBriscaInfo":
-      "По три карты, три взятки. Побеждает старший козырь, иначе старшая карта масти первого хода. Победитель начинает следующую взятку. Джокер бьёт"
-      " всё. Из двух джокеров побеждает первый.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Побеждает взявший больше взяток.",
+      "По три карты, три взятки. Побеждает старший козырь, иначе старшая карта масти первого хода. Победитель начинает следующую взятку.\n1 › 3 › 12"
+      " › 11 › 10 › 7 › 6 › 5 › 4 › 2. Побеждает взявший больше взяток.",
     "versusTextBriscaTrump": "Козырь",
     "versusTextBriscaShowHand": "Показать мои карты",
     "versusTextBriscaNextTrick": "Следующая взятка",
@@ -42111,6 +42165,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Shira inkokora yawe kumeza ihamye, fata amaboko hanyuma ugerageze kumanura ukuboko kwundi mukinnyi. Hagarara ako kanya niba bikubabaje.",
     "versusTextBetPrompt": "Utekereza ko ari nde uzatsinda? Shira inshuti zawe!",
+    "minigamesTitle": "Imikino mito",
     "versusTextConnectFour": "Utune ku murongo",
     "versusTextConnectFourInfo": "Shyira akabuye mu nkingi. Ushyize utubuye tune ku murongo ugororotse, uhagaze cyangwa uberamye ni we utsinda.",
     "versusTextSlidingTicTacToe": "Utubuye dutatu twimuka",
@@ -42122,9 +42177,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Buri wese ahabwa amakarita atatu, hagakinwa ibyiciro bitatu. Ikarita ya trump iruta izindi ni yo itsinda. Iyo nta trump yakinnye, ikarita iru"
-      "ta izindi mu bwoko bw'iyatangiye ni yo itsinda. Uwatsinze atangira icyiciro gikurikira. Joker irusha amakarita yose imbaraga; iyo bombi bakin"
-      "nye joker, iya mbere ni yo itsinda.\nKuva ku ikomeye kugeza ku yoroheje: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Utsinda ibyiciro byinshi n"
-      "i we utsinda umukino.",
+      "ta izindi mu bwoko bw'iyatangiye ni yo itsinda. Uwatsinze atangira icyiciro gikurikira.\nKuva ku ikomeye kugeza ku yoroheje: 1 › 3 › 12 › 11 "
+      "› 10 › 7 › 6 › 5 › 4 › 2. Utsinda ibyiciro byinshi ni we utsinda umukino.",
     "versusTextBriscaTrump": "Ubwoko bwa trump",
     "versusTextBriscaShowHand": "Erekana amakarita yanjye",
     "versusTextBriscaNextTrick": "Icyiciro gikurikira",
@@ -42607,6 +42661,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "پنهنجي ڪلهن کي هڪ مستحڪم ميز تي رکو، هٿن کي پڪڙيو ۽ ٻئي رانديگر جي هٿ کي هيٺ ڪرڻ جي ڪوشش ڪريو. فوري طور تي روڪيو جيڪڏهن اهو درد ٿئي ٿو.",
     "versusTextBetPrompt": "توهان سوچيو ڪير کٽندو؟ پنهنجو شرط رکو!",
+    "minigamesTitle": "ننڍيون رانديون",
     "versusTextConnectFour": "قطار ۾ چار",
     "versusTextConnectFourInfo": "هڪ ڪالم ۾ مهرُو وجهو. جيڪو آڏي، سڌي يا ترڇي قطار ۾ چار مهرا ملائي، سو کٽي ٿو.",
     "versusTextSlidingTicTacToe": "هلندڙ ٽي مهرا",
@@ -42617,9 +42672,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "خالي خانو چونڊيو",
     "versusTextBrisca": "برسڪا",
     "versusTextBriscaInfo":
-      "هر هڪ کي ٽي تاش جا پتا، ڪل ٽي بازيون. سڀ کان وڏو ترپ کٽي ٿو. ترپ نه هجي ته پهرين وڌل رنگ جو وڏو پتو کٽي ٿو. کٽيندڙ ايندڙ بازي شروع ڪري ٿو. جو"
-      "ڪر سڀني پتن کي هارائي ٿو؛ ٻئي جوڪر وجهن ته پهريون کٽي ٿو.\nوڏي کان ننڍي تائين: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. وڌيڪ بازيون کٽيندڙ ر"
-      "اند کٽي ٿو.",
+      "هر هڪ کي ٽي تاش جا پتا، ڪل ٽي بازيون. سڀ کان وڏو ترپ کٽي ٿو. ترپ نه هجي ته پهرين وڌل رنگ جو وڏو پتو کٽي ٿو. کٽيندڙ ايندڙ بازي شروع ڪري ٿو.\nو"
+      "ڏي کان ننڍي تائين: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. وڌيڪ بازيون کٽيندڙ راند کٽي ٿو.",
     "versusTextBriscaTrump": "ترپ",
     "versusTextBriscaShowHand": "منهنجا پتا ڏيکاريو",
     "versusTextBriscaNextTrick": "ايندڙ بازي",
@@ -43102,6 +43156,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ဢဝ်ၶွၼ်ႉၸဝ်ႈၵဝ်ႇ တမ်းဝႆႉၼိူဝ်ၽိူၼ်ဢၼ်ၼိမ်သဝ်းသေ ၵမ်ႉမိုဝ်းၵၼ်သေ ၶတ်းၸႂ်ႁႂ်ႈမိုဝ်းၽူႈလဵၼ်ႈထႅင်ႈၵေႃႉၼိုင်ႈ လူင်း။ ပေႃးၸဵပ်းၼႆ ၵိုတ်းပႅတ်ႈၵမ်းလဵ"
       "ဝ်။",
     "versusTextBetPrompt": "ထၢင်ႇဝႃႈၽႂ်တေပေႉ၊ ဝၢင်းငိုၼ်းသူ!",
+    "minigamesTitle": "ဂိမ်းလဵၵ်ႉ",
     "versusTextConnectFour": "သီႇဢၼ်သိုပ်ႇၵၼ်",
     "versusTextConnectFourInfo":
       "ပွႆႇတူဝ်လဵၼ်ႈၼိုင်ႈဢၼ် လူင်းၼႂ်းထႅဝ်တင်ႈ။ ၽႂ်ႁဵတ်းလႆႈသီႇဢၼ်သိုပ်ႇၵၼ် ၼႂ်းသၢႆၼွၼ်း သၢႆတင်ႈ ဢမ်ႇၼၼ် သၢႆပဵင်း ဢွၼ်တၢင်း ၵေႃႉၼၼ်ႉဢွင်ႇပေႉ။",
@@ -43114,8 +43169,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "ၽူႈလဵၼ်ႈၵူႈၵေႃႉလႆႈၶႅပ်းဝႂ်သၢမ်ဝႂ်၊ လဵၼ်ႈသၢမ်ပွၵ်ႈ။ ၶႅပ်း trump သုင်သုတ်းဢွင်ႇပေႉ။ ပေႃးဢမ်ႇမီး trump ၸိုင် ၶႅပ်းသုင်သုတ်း ၼႂ်းမဵဝ်းၶႅပ်းဢၼ်ပွႆ"
-      "ႇဢွၼ်တၢင်း ဢွင်ႇပေႉ။ ၽူႈပေႉတႄႇပွၵ်ႈမႂ်ႇ။ Joker ပေႉၵူႈၶႅပ်း။ ပေႃးပွႆႇ Joker သွင်ဝႂ် ၶႅပ်းဢၼ်ပွႆႇဢွၼ်တၢင်းဢွင်ႇပေႉ။\nတႄႇသုင်ထိုင်တႅမ်ႇ: 1 › 3 ›"
-      " 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2။ ၽူႈပေႉၼမ်ပွၵ်ႈသုတ်း ဢွင်ႇပေႉပၢင်လဵၼ်ႈ။",
+      "ႇဢွၼ်တၢင်း ဢွင်ႇပေႉ။ ၽူႈပေႉတႄႇပွၵ်ႈမႂ်ႇ။\nတႄႇသုင်ထိုင်တႅမ်ႇ: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2။ ၽူႈပေႉၼမ်ပွၵ်ႈသုတ်း ဢွင်ႇပေႉပၢင်လဵၼ်ႈ။",
     "versusTextBriscaTrump": "မဵဝ်း trump",
     "versusTextBriscaShowHand": "ၼႄၶႅပ်းဝႂ်ၶႃႈ",
     "versusTextBriscaNextTrick": "ပွၵ်ႈမႂ်ႇ",
@@ -43605,6 +43659,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ඔබේ වැලමිට ස්ථාවර මේසයක් මත තබා, අත් අල්ලාගෙන අනෙක් ක්‍රීඩකයාගේ අත පහත් කිරීමට උත්සාහ කරන්න. එය රිදෙනවා නම් වහාම නවත්වන්න.",
     "versusTextBetPrompt": "ඔබ හිතන්නේ කවුරු දිනයිද? ඔබේ ඔට්ටු අල්ලන්න!",
+    "minigamesTitle": "කුඩා ක්‍රීඩා",
     "versusTextConnectFour": "පෙළට හතරක්",
     "versusTextConnectFourInfo": "තීරුවකට ඉත්තෙක් දමන්න. තිරස්, සිරස් හෝ විකර්ණ පෙළකට ඉත්තන් හතරක් තබන කෙනා දිනයි.",
     "versusTextSlidingTicTacToe": "ඉත්තන් මාරු කරන තුනේ ක්‍රීඩාව",
@@ -43615,9 +43670,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "හිස් කොටුවක් තෝරන්න",
     "versusTextBrisca": "බ්‍රිස්කා",
     "versusTextBriscaInfo":
-      "එක් අයෙකුට කාඩ් තුනක්, වට තුනක්. ඉහළම තුරුම්පුව දිනයි. තුරුම්පු නැත්නම් මුලින් දැමූ වර්ගයේ ඉහළම කාඩ්පත දිනයි. වටය දිනූ කෙනා ඊළඟ වටය අරඹයි. ජෝ"
-      "කර් සියල්ල පරදවයි; දෙදෙනාම දැම්මොත් මුලින් දැමූ ජෝකර් දිනයි.\nඉහළ සිට පහළට: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. වැඩි වට ගණනක් දිනූ කෙනා"
-      " ජය ගනී.",
+      "එක් අයෙකුට කාඩ් තුනක්, වට තුනක්. ඉහළම තුරුම්පුව දිනයි. තුරුම්පු නැත්නම් මුලින් දැමූ වර්ගයේ ඉහළම කාඩ්පත දිනයි. වටය දිනූ කෙනා ඊළඟ වටය අරඹයි.\nඉ"
+      "හළ සිට පහළට: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. වැඩි වට ගණනක් දිනූ කෙනා ජය ගනී.",
     "versusTextBriscaTrump": "තුරුම්පුව",
     "versusTextBriscaShowHand": "මගේ කාඩ් පෙන්වන්න",
     "versusTextBriscaNextTrick": "ඊළඟ වටය",
@@ -44101,6 +44155,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Pretláčanie rukou",
     "versusTextArmWrestleInfo": "Položte lakte na stabilný stôl, spojte ruky a pokúste sa znížiť ruku druhého hráča. Okamžite zastavte, ak to bolí.",
     "versusTextBetPrompt": "Kto podľa vás vyhrá? Umiestnite svoje stávky!",
+    "minigamesTitle": "Minihry",
     "versusTextConnectFour": "Štyri v rade",
     "versusTextConnectFourInfo": "Vhoď žetón do stĺpca. Vyhrávajú štyri v rade vodorovne, zvislo alebo šikmo.",
     "versusTextSlidingTicTacToe": "Piškvorky s tromi žetónmi",
@@ -44111,8 +44166,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Vyber voľné pole",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Každý má tri karty, hrajú sa tri zdvihy. Vyhráva najvyšší tromf, inak najvyššia karta vynesenej farby. Víťaz vynáša ďalší zdvih. Žolík prebíj"
-      "a všetko. Z dvoch žolíkov vyhráva prvý.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Vyhráva najviac zdvihov.",
+      "Každý má tri karty, hrajú sa tri zdvihy. Vyhráva najvyšší tromf, inak najvyššia karta vynesenej farby. Víťaz vynáša ďalší zdvih.\n1 › 3 › 12 "
+      "› 11 › 10 › 7 › 6 › 5 › 4 › 2. Vyhráva najviac zdvihov.",
     "versusTextBriscaTrump": "Tromf",
     "versusTextBriscaShowHand": "Ukázať moje karty",
     "versusTextBriscaNextTrick": "Ďalší zdvih",
@@ -44610,6 +44665,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Komolce položite na stabilno mizo, sklenite dlani in poskusite spustiti roko drugega igralca. Takoj prenehajte, če boli.",
     "versusTextBetPrompt": "Kdo misliš, da bo zmagal? Stavite!",
+    "minigamesTitle": "Miniigre",
     "versusTextConnectFour": "Štiri v vrsto",
     "versusTextConnectFourInfo": "Spusti žeton v stolpec. Zmaga tisti, ki prvi sestavi štiri v vrsto vodoravno, navpično ali poševno.",
     "versusTextSlidingTicTacToe": "Premični križci in krožci",
@@ -44620,9 +44676,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Izberi prazno polje",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Vsak dobi tri karte za tri vzetke. Vzetek pobere najvišji adut, sicer najvišja karta uvodne barve. Zmagovalec začne naslednji vzetek. Joker p"
-      "remaga vse karte; če sta odigrana dva, zmaga prvi.\nOd najvišje do najnižje: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Zmaga igralec z več vz"
-      "etki.",
+      "Vsak dobi tri karte za tri vzetke. Vzetek pobere najvišji adut, sicer najvišja karta uvodne barve. Zmagovalec začne naslednji vzetek.\nOd naj"
+      "višje do najnižje: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Zmaga igralec z več vzetki.",
     "versusTextBriscaTrump": "Adut",
     "versusTextBriscaShowHand": "Pokaži moje karte",
     "versusTextBriscaNextTrick": "Naslednji vzetek",
@@ -45131,6 +45186,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Suxuladaada saar miis degan, gacmaha isku qabso oo isku day inaad hoos u dhigto gacanta ciyaaryahanka kale. Isla markiiba jooji haddii ay ku "
       "xanuunayso.",
     "versusTextBetPrompt": "Yaad u malaynaysaa inuu guulaysan doono? Dhig sharadkaaga!",
+    "minigamesTitle": "Ciyaaro yaryar",
     "versusTextConnectFour": "Afar isku xiga",
     "versusTextConnectFourInfo": "Xabbad ku rid tiir. Qofkii afar xabbadood isku xigsiiyo si siman, toosan ama dadab ah ayaa guuleysta.",
     "versusTextSlidingTicTacToe": "Saddex xabbadood oo dhaqaaqa",
@@ -45142,8 +45198,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Qofkiiba saddex kaar, saddex wareeg. Kaararka trump-ka kan ugu sarreeya ayaa guuleysta. Haddii trump la waayo, kan ugu sarreeya nooca kaarka "
-      "lagu bilaabay ayaa guuleysta. Guuleystaha ayaa bilaaba wareegga xiga. Joker-ku kaar kasta wuu ka awood badan yahay; haddii laba la ciyaaro, k"
-      "ii hore ayaa guuleysta.\nKala sarreynta: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Qofka wareegyada ugu badan badiya ayaa ciyaarta guuleysta.",
+      "lagu bilaabay ayaa guuleysta. Guuleystaha ayaa bilaaba wareegga xiga.\nKala sarreynta: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Qofka wareeg"
+      "yada ugu badan badiya ayaa ciyaarta guuleysta.",
     "versusTextBriscaTrump": "Nooca trump-ka",
     "versusTextBriscaShowHand": "Tus kaararkayga",
     "versusTextBriscaNextTrick": "Wareegga xiga",
@@ -45640,6 +45696,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Vendosni bërrylat në një tavolinë të qëndrueshme, shtrëngoni duart dhe përpiquni të ulni dorën e lojtarit tjetër. Ndalo menjëherë nëse dhemb.",
     "versusTextBetPrompt": "Kush mendoni se do të fitojë? Vendosni bastet tuaja!",
+    "minigamesTitle": "Minilojëra",
     "versusTextConnectFour": "Katër në rresht",
     "versusTextConnectFourInfo": "Hidh një gur në një kolonë. Fiton ai që rreshton katër gurë horizontalisht, vertikalisht ose diagonalisht.",
     "versusTextSlidingTicTacToe": "Treshe me lëvizje",
@@ -45650,9 +45707,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Zgjidh një kuti të lirë",
     "versusTextBrisca": "Briska",
     "versusTextBriscaInfo":
-      "Nga tri letra për lojtar, tri duar. Fiton atuja më e lartë ose letra më e lartë e llojit të hedhur të parën. Fituesi hap dorën tjetër. Xholi "
-      "mund çdo letër; po dolën dy, fiton i pari.\nNga më e forta te më e dobëta: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Kush merr më shumë duar "
-      "fiton.",
+      "Nga tri letra për lojtar, tri duar. Fiton atuja më e lartë ose letra më e lartë e llojit të hedhur të parën. Fituesi hap dorën tjetër.\nNga m"
+      "ë e forta te më e dobëta: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Kush merr më shumë duar fiton.",
     "versusTextBriscaTrump": "Atu",
     "versusTextBriscaShowHand": "Shfaq letrat e mia",
     "versusTextBriscaNextTrick": "Dora tjetër",
@@ -46139,6 +46195,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Поставите лактове на стабилан сто, спојите руке и покушајте да спустите руку другог играча. Престаните одмах ако боли.",
     "versusTextBetPrompt": "Шта мислите ко ће победити? Ставите своје опкладе!",
+    "minigamesTitle": "Мини-игре",
     "versusTextConnectFour": "Четири у низу",
     "versusTextConnectFourInfo": "Спусти жетон у колону. Побеђује онај ко први споји четири жетона водоравно, усправно или дијагонално.",
     "versusTextSlidingTicTacToe": "Покретни икс-окс",
@@ -46149,9 +46206,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Изабери празно поље",
     "versusTextBrisca": "Бриска",
     "versusTextBriscaInfo":
-      "Свако добија три карте за три штиха. Најјачи адут узима штих, а без адута најјача карта боје прве карте. Победник почиње следећи штих. Џокер "
-      "побеђује све; ако падну два, побеђује први.\nОд најјаче до најслабије: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Побеђује онај са више штихов"
-      "а.",
+      "Свако добија три карте за три штиха. Најјачи адут узима штих, а без адута најјача карта боје прве карте. Победник почиње следећи штих.\nОд на"
+      "јјаче до најслабије: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Побеђује онај са више штихова.",
     "versusTextBriscaTrump": "Адут",
     "versusTextBriscaShowHand": "Покажи моје карте",
     "versusTextBriscaNextTrick": "Следећи штих",
@@ -46381,6 +46437,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementDescription_horse_race_four_suits": "Pobedite sa svakom od četiri boje.",
     "achievementDescription_horse_race_played": "Započnite konjsku trku.",
     "achievementDescription_most_likely_legend": "Otkrijte svaki najverovatnije upit.",
+    "achievementDescription_minigame_explorer": "Odigraj svih 17 mini-igara iz galerije.",
     "achievementDescription_never_100": "Discover 100 Nikada nisam ikada zatražio.",
     "achievementDescription_never_300": "Discover 300 Nikada nisam ikada zatražio.",
     "achievementDescription_never_500": "Discover 500 Nikada nisam ikada zatražio.",
@@ -46414,6 +46471,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "achievementTitle_horse_race_four_suits": "Trka konja: četiri odela",
     "achievementTitle_horse_race_played": "Trka konja: Startna linija",
     "achievementTitle_most_likely_legend": "Najverovatnije Legenda",
+    "achievementTitle_minigame_explorer": "Istraživač mini-igara",
     "achievementTitle_never_100": "Nikada nisam: početnik",
     "achievementTitle_never_300": "Nikada nisam: Redovno",
     "achievementTitle_never_500": "Nikada nisam: Stručnjak",
@@ -46634,6 +46692,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Postavite laktove na stabilan sto, spojite ruke i pokušajte da spustite ruku drugog igrača. Prestanite odmah ako boli.",
     "versusTextBetPrompt": "Šta mislite ko će pobediti? Stavite svoje opklade!",
+    "minigamesTitle": "Mini-igre",
     "versusTextConnectFour": "Četiri u nizu",
     "versusTextConnectFourInfo": "Spusti žeton u kolonu. Pobeđuje onaj ko prvi spoji četiri žetona vodoravno, uspravno ili dijagonalno.",
     "versusTextSlidingTicTacToe": "Pokretni iks-oks",
@@ -46644,9 +46703,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Izaberi prazno polje",
     "versusTextBrisca": "Briska",
     "versusTextBriscaInfo":
-      "Svako dobija tri karte za tri štiha. Najjači adut uzima štih, a bez aduta najjača karta boje prve karte. Pobednik počinje sledeći štih. Džoke"
-      "r pobeđuje sve; ako padnu dva, pobeđuje prvi.\nOd najjače do najslabije: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Pobeđuje onaj sa više štih"
-      "ova.",
+      "Svako dobija tri karte za tri štiha. Najjači adut uzima štih, a bez aduta najjača karta boje prve karte. Pobednik počinje sledeći štih.\nOd n"
+      "ajjače do najslabije: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Pobeđuje onaj sa više štihova.",
     "versusTextBriscaTrump": "Adut",
     "versusTextBriscaShowHand": "Pokaži moje karte",
     "versusTextBriscaNextTrick": "Sledeći štih",
@@ -47137,6 +47195,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Sätt armbågarna på ett stadigt bord, greppa varandras händer och försök trycka ned motståndarens hand. Sluta direkt om det gör ont.",
     "versusTextBetPrompt": "Vem tror ni vinner? Lägg era vad!",
+    "minigamesTitle": "Minispel",
     "versusTextConnectFour": "Fyra i rad",
     "versusTextConnectFourInfo": "Släpp en bricka i en kolumn. Fyra i rad vågrätt, lodrätt eller diagonalt vinner.",
     "versusTextSlidingTicTacToe": "Tre i rad med tre brickor",
@@ -47147,8 +47206,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Välj en tom ruta",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Tre kort var, tre stick. Högsta trumf vinner, annars högsta kort i utspelsfärgen. Vinnaren spelar ut nästa stick. Jokern slår allt. Spelas tv"
-      "å vinner den första.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Flest stick vinner.",
+      "Tre kort var, tre stick. Högsta trumf vinner, annars högsta kort i utspelsfärgen. Vinnaren spelar ut nästa stick.\n1 › 3 › 12 › 11 › 10 › 7 ›"
+      " 6 › 5 › 4 › 2. Flest stick vinner.",
     "versusTextBriscaTrump": "Trumf",
     "versusTextBriscaShowHand": "Visa mina kort",
     "versusTextBriscaNextTrick": "Nästa stick",
@@ -47628,6 +47687,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Weka viwiko vyako kwenye meza thabiti, funga mikono na ujaribu kupunguza mkono wa mchezaji mwingine. Acha mara moja ikiwa huumiza.",
     "versusTextBetPrompt": "Unadhani nani atashinda? Weka dau zako!",
+    "minigamesTitle": "Michezo midogo",
     "versusTextConnectFour": "Nne mfululizo",
     "versusTextConnectFourInfo": "Dondosha kijiwe kwenye safu wima. Anayeweka vijiwe vinne mfululizo kwa mlalo, wima au mshazari hushinda.",
     "versusTextSlidingTicTacToe": "Vitatu vinavyosogea",
@@ -47639,8 +47699,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Kila mmoja anapata kadi tatu; raundi ni tatu. Kadi ya tarumbeta iliyo juu zaidi inashinda, la sivyo kadi ya juu zaidi ya aina iliyochezwa kwa"
-      "nza inashinda. Mshindi anaanza raundi inayofuata. Joker hushinda kila kadi; zikichezwa mbili, ya kwanza inashinda.\nKutoka juu hadi chini: 1 "
-      "› 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Anayeshinda raundi nyingi zaidi hushinda mchezo.",
+      "nza inashinda. Mshindi anaanza raundi inayofuata.\nKutoka juu hadi chini: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Anayeshinda raundi nyingi"
+      " zaidi hushinda mchezo.",
     "versusTextBriscaTrump": "Aina ya tarumbeta",
     "versusTextBriscaShowHand": "Onyesha kadi zangu",
     "versusTextBriscaNextTrick": "Raundi inayofuata",
@@ -48134,6 +48194,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "உங்கள் முழங்கைகளை ஒரு நிலையான மேசையில் வைத்து, கைகளைப் பிடித்து மற்ற வீரரின் கையைக் குறைக்க முயற்சிக்கவும். வலித்தால் உடனே நிறுத்துங்கள்.",
     "versusTextBetPrompt": "யார் வெற்றி பெறுவார்கள் என்று நினைக்கிறீர்கள்? உங்கள் சவால்களை வைக்கவும்!",
+    "minigamesTitle": "சிறு விளையாட்டுகள்",
     "versusTextConnectFour": "வரிசையில் நான்கு",
     "versusTextConnectFourInfo":
       "ஒரு நெடுவரிசையில் காயைப் போடுங்கள். கிடையாகவோ செங்குத்தாகவோ குறுக்காகவோ நான்கு காய்களை முதலில் வரிசைப்படுத்துபவர் வெல்வார்.",
@@ -48146,8 +48207,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "பிரிஸ்கா",
     "versusTextBriscaInfo":
       "ஆளுக்கு மூன்று சீட்டுகள்; மொத்தம் மூன்று சுற்றுகள். உயர்ந்த துருப்புச் சீட்டு வெல்லும். துருப்பு இல்லாவிட்டால் முதலில் போட்ட வகையின் உயர்ந்த "
-      "சீட்டு வெல்லும். வென்றவர் அடுத்த சுற்றைத் தொடங்குவார். ஜோக்கர் எல்லாச் சீட்டுகளையும் வெல்லும்; இரண்டு ஜோக்கர்கள் வந்தால் முதலில் போட்டது வெல்"
-      "லும்.\nஉயர்ந்ததிலிருந்து குறைந்தது வரை: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. அதிகச் சுற்றுகளை வென்றவர் ஆட்டத்தை வெல்வார்.",
+      "சீட்டு வெல்லும். வென்றவர் அடுத்த சுற்றைத் தொடங்குவார்.\nஉயர்ந்ததிலிருந்து குறைந்தது வரை: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. அதிகச் சுற"
+      "்றுகளை வென்றவர் ஆட்டத்தை வெல்வார்.",
     "versusTextBriscaTrump": "துருப்பு",
     "versusTextBriscaShowHand": "என் சீட்டுகளைக் காட்டு",
     "versusTextBriscaNextTrick": "அடுத்த சுற்று",
@@ -48644,6 +48705,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "మీ మోచేతులను స్థిరమైన టేబుల్‌పై ఉంచండి, చేతులు పట్టుకుని, ఇతర ఆటగాడి చేతిని తగ్గించడానికి ప్రయత్నించండి. నొప్పిగా ఉంటే వెంటనే ఆపండి.",
     "versusTextBetPrompt": "ఎవరు గెలుస్తారని అనుకుంటున్నారు? మీ పందెం వేయండి!",
+    "minigamesTitle": "మినీగేమ్‌లు",
     "versusTextConnectFour": "వరుసలో నాలుగు",
     "versusTextConnectFourInfo": "ఒక నిలువు వరుసలో పావును వేయండి. అడ్డంగా, నిలువుగా లేదా వాలుగా నాలుగు పావులను వరుసలో పెట్టినవారు గెలుస్తారు.",
     "versusTextSlidingTicTacToe": "కదిలే మూడు పావులు",
@@ -48655,8 +48717,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "బ్రిస్కా",
     "versusTextBriscaInfo":
       "ఒక్కొక్కరికి మూడు కార్డులు, మొత్తం మూడు రౌండ్లు. అత్యధిక ట్రంప్ కార్డు గెలుస్తుంది. ట్రంప్ లేకపోతే మొదట వేసిన సూట్‌లోని అత్యధిక కార్డు గెలుస్"
-      "తుంది. గెలిచినవారు తర్వాతి రౌండ్ మొదలుపెడతారు. జోకర్ అన్ని కార్డులకంటే పెద్దది. ఇద్దరూ జోకర్ వేస్తే మొదట వేసినది గెలుస్తుంది.\nపెద్దది నుంచి "
-      "చిన్నది వరకు: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ఎక్కువ రౌండ్లు గెలిచినవారు విజేత.",
+      "తుంది. గెలిచినవారు తర్వాతి రౌండ్ మొదలుపెడతారు.\nపెద్దది నుంచి చిన్నది వరకు: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ఎక్కువ రౌండ్లు గెలిచినవ"
+      "ారు విజేత.",
     "versusTextBriscaTrump": "ట్రంప్",
     "versusTextBriscaShowHand": "నా కార్డులు చూపించు",
     "versusTextBriscaNextTrick": "తర్వాతి రౌండ్",
@@ -49147,6 +49209,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Оринҷҳои худро дар болои мизи устувор ҷойгир кунед, дастҳоро бандед ва кӯшиш кунед, ки дасти бозигари дигарро паст кунед. Агар дард кунад, фа"
       "вран бас кунед.",
     "versusTextBetPrompt": "Ба фикри шумо кӣ пирӯз мешавад? Шартгузориҳои худро ҷойгир кунед!",
+    "minigamesTitle": "Бозиҳои хурд",
     "versusTextConnectFour": "Чорто дар як қатор",
     "versusTextConnectFourInfo": "Мӯҳраро ба сутун партоед. Касе, ки аввал чор мӯҳраро ба таври уфуқӣ, амудӣ ё моил қатор мекунад, ғолиб мешавад.",
     "versusTextSlidingTicTacToe": "Сегонаи ҳаракаткунанда",
@@ -49158,8 +49221,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Бриска",
     "versusTextBriscaInfo":
       "Ба ҳар кас се корт дода мешавад, се давр бозӣ мекунед. Козири калонтарин мебарад. Агар козир набошад, корти калонтарини навъи корти аввал меб"
-      "арад. Ғолиб даври навро оғоз мекунад. Ҷокер аз ҳама боло аст; агар ҳар ду ҷокер гузоранд, аввалинаш мебарад.\nАз калон то хурд: 1 › 3 › 12 › "
-      "11 › 10 › 7 › 6 › 5 › 4 › 2. Касе, ки даври бештар мебарад, ғолиби бозӣ аст.",
+      "арад. Ғолиб даври навро оғоз мекунад.\nАз калон то хурд: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Касе, ки даври бештар мебарад, ғолиби бозӣ"
+      " аст.",
     "versusTextBriscaTrump": "Козир",
     "versusTextBriscaShowHand": "Кортҳои маро нишон деҳ",
     "versusTextBriscaNextTrick": "Даври навбатӣ",
@@ -49647,6 +49710,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "มวยปล้ำแขน",
     "versusTextArmWrestleInfo": "วางข้อศอกของคุณบนโต๊ะที่มั่นคง ประสานมือแล้วพยายามลดมือของผู้เล่นอีกฝ่ายลง หยุดทันทีหากรู้สึกเจ็บ",
     "versusTextBetPrompt": "คุณคิดว่าใครจะชนะ? วางเดิมพันของคุณ!",
+    "minigamesTitle": "มินิเกม",
     "versusTextConnectFour": "สี่ตัวเรียงกัน",
     "versusTextConnectFourInfo": "หย่อนหมากลงในคอลัมน์ ใครเรียงหมากได้สี่ตัวในแนวนอน แนวตั้ง หรือแนวทแยงก่อนชนะ",
     "versusTextSlidingTicTacToe": "สามตัวเรียงแบบย้ายหมาก",
@@ -49657,8 +49721,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "เลือกช่องว่าง",
     "versusTextBrisca": "บริสกา",
     "versusTextBriscaInfo":
-      "คนละสามใบ เล่นสามรอบ ไพ่ทรัมป์สูงสุดชนะรอบ ถ้าไม่มีทรัมป์ให้ไพ่สูงสุดในดอกที่ออกก่อนชนะ ผู้ชนะออกไพ่ก่อนในรอบถัดไป โจ๊กเกอร์ชนะไพ่ทุกใบ ถ้าออ"
-      "กทั้งคู่ ใบที่ออกก่อนชนะ\nจากสูงไปต่ำ: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ใครชนะรอบมากกว่าชนะเกม",
+      "คนละสามใบ เล่นสามรอบ ไพ่ทรัมป์สูงสุดชนะรอบ ถ้าไม่มีทรัมป์ให้ไพ่สูงสุดในดอกที่ออกก่อนชนะ ผู้ชนะออกไพ่ก่อนในรอบถัดไป\nจากสูงไปต่ำ: 1 › 3 › 12 ›"
+      " 11 › 10 › 7 › 6 › 5 › 4 › 2. ใครชนะรอบมากกว่าชนะเกม",
     "versusTextBriscaTrump": "ไพ่ทรัมป์",
     "versusTextBriscaShowHand": "ดูไพ่ของฉัน",
     "versusTextBriscaNextTrick": "รอบถัดไป",
@@ -50131,6 +50195,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ቅልስ ቅልጽም",
     "versusTextArmWrestleInfo": "ብርኪኻ ኣብ ርጉእ ጠረጴዛ ኣቐምጥ፡ ኣእዳውካ ጨቢጥካ ኢድ እቲ ካልእ ተጻዋታይ ከተውርድ ፈትን። እንተጎዲኡ ብቕልጡፍ ደው በል።",
     "versusTextBetPrompt": "መን ይዕወት ትብሉ? ውርርድካ ኣቐምጥ!",
+    "minigamesTitle": "ንኣሽቱ ጸወታታት",
     "versusTextConnectFour": "ኣርባዕተ ኣብ መስመር",
     "versusTextConnectFourInfo": "ሓደ ፍረ ኣብ ዓምዲ ኣውርድ። ኣርባዕተ ፍረታት ብጋድም፣ ብቐጥታ ወይ ብሰያፍ እቲ ቀዲሙ ዘሰለፈ ይዕወት።",
     "versusTextSlidingTicTacToe": "ዝንቀሳቐሱ ሰለስተ ፍረታት",
@@ -50141,8 +50206,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "ባዶ ስኴር ምረጽ",
     "versusTextBrisca": "ብሪስካ",
     "versusTextBriscaInfo":
-      "ነፍሲ ወከፍ ሰለስተ ካርድ ይቕበል፣ ሰለስተ ዙር ይጻወቱ። እቲ ዝለዓለ ትራምፕ ይዕወት። ትራምፕ እንተዘይሃልዩ፣ ካብ ዓይነት ናይቲ ቀዳማይ ካርድ እቲ ዝለዓለ ይዕወት። ተዓዋታይ ዝቕጽል ዙር ይጅምር። ጆከር ኩሉ ካርድ ይስዕር"
-      "፤ ክልተ ምስ ወጹ ቀዳማይ ይዕወት።\nካብ ላዕሊ ናብ ታሕቲ፡ 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2። ዝበዝሐ ዙር ዝሰዓረ ይዕወት።",
+      "ነፍሲ ወከፍ ሰለስተ ካርድ ይቕበል፣ ሰለስተ ዙር ይጻወቱ። እቲ ዝለዓለ ትራምፕ ይዕወት። ትራምፕ እንተዘይሃልዩ፣ ካብ ዓይነት ናይቲ ቀዳማይ ካርድ እቲ ዝለዓለ ይዕወት። ተዓዋታይ ዝቕጽል ዙር ይጅምር።\nካብ ላዕሊ ናብ ታሕቲ፡"
+      " 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2። ዝበዝሐ ዙር ዝሰዓረ ይዕወት።",
     "versusTextBriscaTrump": "ትራምፕ",
     "versusTextBriscaShowHand": "ካርደይ ኣርኢ",
     "versusTextBriscaNextTrick": "ዝቕጽል ዙር",
@@ -50609,6 +50674,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Tirsekleriňizi durnukly stoluň üstünde goýuň, elleriňizi gysyň we beýleki oýunçynyň elini aşak düşürmäge synanyşyň. Agyrýan bolsa derrew sakl"
       "aň.",
     "versusTextBetPrompt": "Siziň pikiriňizçe kim ýeňer? Jedelleriňizi ýerleşdiriň!",
+    "minigamesTitle": "Kiçi oýunlar",
     "versusTextConnectFour": "Bir hatarda dört",
     "versusTextConnectFourInfo": "Daşy sütüne goý. Ilki bolup keseligine, dikligine ýa-da gyýtaklaýyn dört daşy bir hatara düzen ýeňýär.",
     "versusTextSlidingTicTacToe": "Süýşýän üç daş",
@@ -50620,8 +50686,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Briska",
     "versusTextBriscaInfo":
       "Her kişä üç karta berilýär, üç tapgyr oýnalýar. Iň uly kozyr ýeňýär. Kozyr bolmasa, ilkinji oýnalan kartyň görnüşindäki iň uly kart ýeňýär. Ý"
-      "eňiji indiki tapgyra başlaýar. Joker ähli karty ýeňýär; ikisi hem joker oýnasa, ilkinji joker ýeňýär.\nUlydan kiçä: 1 › 3 › 12 › 11 › 10 › 7 "
-      "› 6 › 5 › 4 › 2. Köp tapgyr ýeňen oýnuň ýeňijisi.",
+      "eňiji indiki tapgyra başlaýar.\nUlydan kiçä: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Köp tapgyr ýeňen oýnuň ýeňijisi.",
     "versusTextBriscaTrump": "Kozyr",
     "versusTextBriscaShowHand": "Kartlarymy görkez",
     "versusTextBriscaNextTrick": "Indiki tapgyr",
@@ -51103,6 +51168,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Dirseklerinizi sabit bir masaya yerleştirin, ellerinizi sıkın ve diğer oyuncunun elini indirmeye çalışın. Acı verirse hemen durun.",
     "versusTextBetPrompt": "Sizce kim kazanacak? Bahislerinizi yapın!",
+    "minigamesTitle": "Mini oyunlar",
     "versusTextConnectFour": "Dört bir sırada",
     "versusTextConnectFourInfo": "Bir sütuna pul bırak. Yatay, dikey veya çapraz dört pulu sıralayan kazanır.",
     "versusTextSlidingTicTacToe": "Hareketli üç taş",
@@ -51113,8 +51179,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectDestination": "Boş bir kare seç",
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
-      "Kişi başı üç kart, üç el. En büyük koz, koz yoksa açılan renkten en büyük kart eli alır. Kazanan sonraki eli açar. Joker her kartı yener. İki"
-      " joker oynanırsa ilk oynanan kazanır.\nBüyükten küçüğe: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. En çok eli alan kazanır.",
+      "Kişi başı üç kart, üç el. En büyük koz, koz yoksa açılan renkten en büyük kart eli alır. Kazanan sonraki eli açar.\nBüyükten küçüğe: 1 › 3 › "
+      "12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. En çok eli alan kazanır.",
     "versusTextBriscaTrump": "Koz",
     "versusTextBriscaShowHand": "Kartlarımı göster",
     "versusTextBriscaNextTrick": "Sonraki el",
@@ -51603,6 +51669,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Поставте лікті на стійкий стіл, зчепіть руки і спробуйте опустити руку іншого гравця. Негайно зупиніться, якщо боляче.",
     "versusTextBetPrompt": "Як ви думаєте, хто переможе? Робіть ставки!",
+    "minigamesTitle": "Мініігри",
     "versusTextConnectFour": "Чотири в ряд",
     "versusTextConnectFourInfo": "Опустіть фішку в стовпець. Перемагає той, хто зʼєднає чотири фішки по горизонталі, вертикалі або діагоналі.",
     "versusTextSlidingTicTacToe": "Рухомі хрестики-нулики",
@@ -51614,8 +51681,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Бриска",
     "versusTextBriscaInfo":
       "Кожному по три карти, усього три взятки. Бере найстарший козир, а без козирів — найстарша карта масті першої карти. Переможець ходить першим "
-      "у наступній взятці. Джокер сильніший за будь-яку карту, а з двох джокерів бере перший.\nВід старшої до молодшої: 1 › 3 › 12 › 11 › 10 › 7 › 6"
-      " › 5 › 4 › 2. Перемагає той, хто взяв більше взяток.",
+      "у наступній взятці.\nВід старшої до молодшої: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Перемагає той, хто взяв більше взяток.",
     "versusTextBriscaTrump": "Козир",
     "versusTextBriscaShowHand": "Показати мої карти",
     "versusTextBriscaNextTrick": "Наступна взятка",
@@ -52117,6 +52183,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "اپنی کہنیوں کو ایک مستحکم میز پر رکھیں، ہاتھ پکڑیں اور دوسرے کھلاڑی کا ہاتھ نیچے کرنے کی کوشش کریں۔ اگر درد ہوتا ہے تو فوراً رک جائیں۔",
     "versusTextBetPrompt": "آپ کے خیال میں کون جیتے گا؟ اپنی شرط لگائیں!",
+    "minigamesTitle": "منی گیمز",
     "versusTextConnectFour": "قطار میں چار",
     "versusTextConnectFourInfo": "ایک کالم میں مہرہ ڈالیں۔ افقی، عمودی یا ترچھی قطار میں چار مہرے جوڑنے والا جیتتا ہے۔",
     "versusTextSlidingTicTacToe": "حرکت والے تین مہرے",
@@ -52128,8 +52195,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "بریسکا",
     "versusTextBriscaInfo":
       "ہر کھلاڑی کو تین پتے، کل تین بازیاں۔ سب سے بڑا ترپ جیتتا ہے۔ ترپ نہ ہو تو پہلے کھیلی گئی قسم کا سب سے بڑا پتہ جیتتا ہے۔ جیتنے والا اگلی بازی "
-      "شروع کرتا ہے۔ جوکر سب پتے ہراتا ہے؛ دونوں جوکر کھیلیں تو پہلے کھیلا گیا جوکر جیتتا ہے۔\nبڑے سے چھوٹے تک: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4"
-      " › 2۔ زیادہ بازیاں جیتنے والا کھیل جیتتا ہے۔",
+      "شروع کرتا ہے۔\nبڑے سے چھوٹے تک: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2۔ زیادہ بازیاں جیتنے والا کھیل جیتتا ہے۔",
     "versusTextBriscaTrump": "ترپ",
     "versusTextBriscaShowHand": "میرے پتے دکھائیں",
     "versusTextBriscaNextTrick": "اگلی بازی",
@@ -52617,6 +52683,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Tirsaklaringizni barqaror stolga qo'ying, qo'llaringizni mahkam bog'lang va boshqa o'yinchining qo'lini tushirishga harakat qiling. Agar og'r"
       "iyotgan bo'lsa, darhol to'xtating.",
     "versusTextBetPrompt": "Sizningcha, kim g'alaba qozonadi? Tikishlaringizni joylashtiring!",
+    "minigamesTitle": "Mini-o‘yinlar",
     "versusTextConnectFour": "Qatorda to‘rtta",
     "versusTextConnectFourInfo":
       "Donani ustunga tashlang. Gorizontal, vertikal yoki diagonal yo‘nalishda birinchi bo‘lib to‘rtta donani tizgan o‘yinchi yutadi.",
@@ -52629,8 +52696,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Briska",
     "versusTextBriscaInfo":
       "Har kimga uchta karta beriladi va uchta davra o‘ynaladi. Eng baland kozir oladi. Kozir bo‘lmasa, birinchi tashlangan turdagi eng baland karta"
-      " oladi. Yutgan o‘yinchi keyingi davrani boshlaydi. Joker hammasidan kuchli; ikki joker o‘ynalsa, birinchisi oladi.\nYuqoridan pastga: 1 › 3 ›"
-      " 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ko‘proq davra olgan o‘yinchi yutadi.",
+      " oladi. Yutgan o‘yinchi keyingi davrani boshlaydi.\nYuqoridan pastga: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ko‘proq davra olgan o‘yinchi "
+      "yutadi.",
     "versusTextBriscaTrump": "Kozir",
     "versusTextBriscaShowHand": "Kartalarimni ko‘rsat",
     "versusTextBriscaNextTrick": "Keyingi davra",
@@ -53122,6 +53189,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Đặt khuỷu tay của bạn lên bàn ổn định, chắp tay và cố gắng hạ tay người chơi khác xuống. Dừng lại ngay lập tức nếu nó đau.",
     "versusTextBetPrompt": "Bạn nghĩ ai sẽ thắng? Đặt cược của bạn!",
+    "minigamesTitle": "Trò chơi nhỏ",
     "versusTextConnectFour": "Bốn quân thẳng hàng",
     "versusTextConnectFourInfo": "Thả một quân vào một cột. Ai xếp được bốn quân liền nhau theo hàng ngang, dọc hoặc chéo sẽ thắng.",
     "versusTextSlidingTicTacToe": "Cờ ba quân di chuyển",
@@ -53133,8 +53201,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Mỗi người ba lá, chơi ba ván bài nhỏ. Lá chủ cao nhất thắng; nếu không có lá chủ, lá cao nhất cùng chất với lá đánh đầu sẽ thắng. Người thắng"
-      " đánh trước ở lượt sau. Joker thắng mọi lá; nếu cả hai đánh Joker, lá ra trước thắng.\nThứ tự từ cao xuống thấp: 1 › 3 › 12 › 11 › 10 › 7 › 6"
-      " › 5 › 4 › 2. Ai thắng nhiều lượt hơn sẽ thắng chung cuộc.",
+      " đánh trước ở lượt sau.\nThứ tự từ cao xuống thấp: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ai thắng nhiều lượt hơn sẽ thắng chung cuộc.",
     "versusTextBriscaTrump": "Chất chủ",
     "versusTextBriscaShowHand": "Xem bài của tôi",
     "versusTextBriscaNextTrick": "Lượt bài tiếp theo",
@@ -53621,6 +53688,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Gbe awọn igbonwo rẹ sori tabili iduro, di ọwọ ki o gbiyanju lati sokale ọwọ ẹrọ orin miiran. Duro lẹsẹkẹsẹ ti o ba dun.",
     "versusTextBetPrompt": "Tani o ro pe yoo ṣẹgun? Gbe rẹ bets!",
+    "minigamesTitle": "Eré kéékèèké",
     "versusTextConnectFour": "Mẹ́rin ní ìlà",
     "versusTextConnectFourInfo": "Ju ẹyọ kan sínú ọ̀wọ̀n. Ẹni tó bá kọ́kọ́ tò mẹ́rin sí ìlà petele, dúró tàbí onígun ló ṣẹ́gun.",
     "versusTextSlidingTicTacToe": "Ẹyọ mẹ́ta tí ń rìn",
@@ -53632,8 +53700,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Káàdì mẹ́ta fún ẹnì kọ̀ọ̀kan, ìpele mẹ́ta. Káàdì tó ga jù nínú irú ààyò ló gba ìpele. Bí irú ààyò kò bá sí, káàdì tó ga jù nínú irú káàdì àkọ"
-      "́kọ́ ló gba á. Olùborí yóò bẹ̀rẹ̀ ìpele tó kàn. Joker borí gbogbo káàdì; bí wọ́n bá ta Joker méjì, àkọ́kọ́ ló ṣẹ́gun.\nLáti èyí tó ga jù dé è"
-      "yí tó kéré jù: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ẹni tó bá borí ìpele jù lọ ló ṣẹ́gun eré.",
+      "́kọ́ ló gba á. Olùborí yóò bẹ̀rẹ̀ ìpele tó kàn.\nLáti èyí tó ga jù dé èyí tó kéré jù: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ẹni tó bá bor"
+      "í ìpele jù lọ ló ṣẹ́gun eré.",
     "versusTextBriscaTrump": "Irú káàdì ààyò",
     "versusTextBriscaShowHand": "Fi káàdì mi hàn",
     "versusTextBriscaNextTrick": "Ìpele tó kàn",
@@ -54116,6 +54184,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "臂摔跤",
     "versusTextArmWrestleInfo": "將你嘅手肘放喺一張穩定嘅枱上面，握住雙手，然後嘗試將對方嘅手放低。如果痛就即刻停。",
     "versusTextBetPrompt": "你覺得邊個會贏？下你嘅賭注！",
+    "minigamesTitle": "小遊戲",
     "versusTextConnectFour": "四子連線",
     "versusTextConnectFourInfo": "揀一欄落棋。打橫、打直或者打斜最先連到四粒就贏。",
     "versusTextSlidingTicTacToe": "移動三子棋",
@@ -54123,8 +54192,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectPiece": "揀一粒棋",
     "versusTextSelectDestination": "揀一個空格",
     "versusTextBrisca": "布里斯卡",
-    "versusTextBriscaInfo":
-      "每人三張牌，打三墩。有王牌就最大嗰張贏，冇就由第一張牌嗰個花色入面最大嗰張贏。贏嗰個下一墩先出。鬼牌大過所有牌；兩個都出鬼牌就先出嗰個贏。\n牌由大到細係：1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。贏得最多墩嗰個勝出。",
+    "versusTextBriscaInfo": "每人三張牌，打三墩。有王牌就最大嗰張贏，冇就由第一張牌嗰個花色入面最大嗰張贏。贏嗰個下一墩先出。\n牌由大到細係：1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。贏得最多墩嗰個勝出。",
     "versusTextBriscaTrump": "王牌花色",
     "versusTextBriscaShowHand": "睇我啲牌",
     "versusTextBriscaNextTrick": "下一墩",
@@ -54587,6 +54655,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Cuengq gennou youq gwnz daiz maenh, song boux doxgaem fwngz, sawq aeu fwngz bouxwnq roengz. Danghnaeuz get, dingz sikhaek.",
     "versusTextBetPrompt": "Byawz ndaej gvaq? Cuengq gij cawjduz!",
+    "minigamesTitle": "Youxhi iq",
     "versusTextConnectFour": "Seiq aen diuz ndeu",
     "versusTextConnectFourInfo":
       "Bangx aen geiz ndeu roengz giz cung. Boux lawz guh baenz seiq aen geiz diuz ndeu, vangz, doengq roxnaeuz cengz, boux de ndaej gvaq.",
@@ -54599,8 +54668,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "Brisca",
     "versusTextBriscaInfo":
       "Moix boux ndaej sam cieng baiz, guh sam baez. Baiz trump ceiq sang ndaej gvaq. Dangh mbouj miz trump, baiz ceiq sang doengz cungj baiz gonq n"
-      "daej gvaq. Boux ndaej hainduj baezlaeng. Joker gvaq baiz cungj; dangh song boux ok Joker, boux ok gonq ndaej.\nDaej sang daengz daemq: 1 › 3 "
-      "› 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Boux ndaej ceiq lai baez, boux de ndaej gvaq.",
+      "daej gvaq. Boux ndaej hainduj baezlaeng.\nDaej sang daengz daemq: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Boux ndaej ceiq lai baez, boux de"
+      " ndaej gvaq.",
     "versusTextBriscaTrump": "Cungj trump",
     "versusTextBriscaShowHand": "Hawj raeuz yawj baiz bonjfaenh",
     "versusTextBriscaNextTrick": "Baezlaeng",
@@ -55084,6 +55153,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "掰手腕",
     "versusTextArmWrestleInfo": "把手肘放在稳固的桌子上，双手相握，尝试压下对方的手。如果感到疼痛，请立即停止。",
     "versusTextBetPrompt": "你觉得谁会赢？快来下注！",
+    "minigamesTitle": "小游戏",
     "versusTextConnectFour": "四子连线",
     "versusTextConnectFourInfo": "选择一列落子。横向、纵向或斜向最先连成四子的人获胜。",
     "versusTextSlidingTicTacToe": "移动三子棋",
@@ -55091,8 +55161,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectPiece": "选择一枚棋子",
     "versusTextSelectDestination": "选择一个空格",
     "versusTextBrisca": "布里斯卡",
-    "versusTextBriscaInfo":
-      "每人三张牌，共打三墩。最大的将牌赢墩；没有将牌时，首出花色中最大的牌赢。赢墩者下一墩先出。王牌大过所有牌；若双方都打出王牌，先出者赢。\n牌从大到小为：1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。赢墩较多者获胜。",
+    "versusTextBriscaInfo": "每人三张牌，共打三墩。最大的将牌赢墩；没有将牌时，首出花色中最大的牌赢。赢墩者下一墩先出。\n牌从大到小为：1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。赢墩较多者获胜。",
     "versusTextBriscaTrump": "将牌",
     "versusTextBriscaShowHand": "查看我的手牌",
     "versusTextBriscaNextTrick": "下一墩",
@@ -55529,6 +55598,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "扳手腕",
     "versusTextArmWrestleInfo": "把手肘放在穩固的桌子上，雙手相握，嘗試壓下對方的手。如果感到疼痛，請立即停止。",
     "versusTextBetPrompt": "你覺得誰會贏？快來下注！",
+    "minigamesTitle": "小遊戲",
     "versusTextConnectFour": "四子連線",
     "versusTextConnectFourInfo": "選擇一欄落子。橫向、縱向或斜向最先連成四子的人獲勝。",
     "versusTextSlidingTicTacToe": "移動三子棋",
@@ -55536,8 +55606,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextSelectPiece": "選擇一枚棋子",
     "versusTextSelectDestination": "選擇一個空格",
     "versusTextBrisca": "布里斯卡",
-    "versusTextBriscaInfo":
-      "每人三張牌，共打三墩。最大的將牌贏墩；沒有將牌時，首出花色中最大的牌贏。贏墩者下一墩先出。鬼牌大過所有牌；若雙方都打出鬼牌，先出者贏。\n牌從大到小為：1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。贏墩較多者獲勝。",
+    "versusTextBriscaInfo": "每人三張牌，共打三墩。最大的將牌贏墩；沒有將牌時，首出花色中最大的牌贏。贏墩者下一墩先出。\n牌從大到小為：1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。贏墩較多者獲勝。",
     "versusTextBriscaTrump": "將牌",
     "versusTextBriscaShowHand": "查看我的手牌",
     "versusTextBriscaNextTrick": "下一墩",
@@ -55993,6 +56062,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Beka izindololwane zakho phezu kwetafula elizinzile, hlanganisa izandla bese uzama ukwehlisa isandla somunye umdlali. Yeka ngokushesha uma ku"
       "buhlungu.",
     "versusTextBetPrompt": "Ucabanga ukuthi ubani ozowina? Beka ukubheja kwakho!",
+    "minigamesTitle": "Imidlalo emincane",
     "versusTextConnectFour": "Okune emgqeni",
     "versusTextConnectFourInfo": "Dedela ucezu kukholomu. Owokuqala ukuhlanganisa izingcezu ezine zivundlile, zime mpo noma zitsheke uyawina.",
     "versusTextSlidingTicTacToe": "Umdlalo wezingcezu ezintathu ezinyakazayo",
@@ -56004,8 +56074,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBrisca": "I-Brisca",
     "versusTextBriscaInfo":
       "Umuntu ngamunye uthola amakhadi amathathu, kudlalwe imizuliswano emithathu. Ikhadi le-trump eliphezulu liyawina. Uma lingekho, kuwina eliphez"
-      "ulu lohlobo lwekhadi lokuqala. Ophumelele uqala umzuliswano olandelayo. I-joker idlula wonke; uma bedlala ama-joker amabili, elokuqala liyawi"
-      "na.\nKusuka kweliphezulu kuye kweliphansi: 1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ophumelele imizuliswano eminingi uyawina.",
+      "ulu lohlobo lwekhadi lokuqala. Ophumelele uqala umzuliswano olandelayo.\nKusuka kweliphezulu kuye kweliphansi: 1 › 3 › 12 › 11 › 10 › 7 › 6 ›"
+      " 5 › 4 › 2. Ophumelele imizuliswano eminingi uyawina.",
     "versusTextBriscaTrump": "Uhlobo lwe-trump",
     "versusTextBriscaShowHand": "Bonisa amakhadi ami",
     "versusTextBriscaNextTrick": "Umzuliswano olandelayo",

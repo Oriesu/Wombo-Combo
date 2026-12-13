@@ -57,7 +57,7 @@ class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
   };
 
   Widget _card(BuildContext context, Carta card, double height, {VoidCallback? onTap}) {
-    final label = card.isJoker ? context.l10n.shopText('joker') : '${card.value}, ${_suit(context, card.suit)}';
+    final label = card.isJoker ? '${VersusText.of(context).value('card')} ★${card.value}' : '${card.value}, ${_suit(context, card.suit)}';
     final face = SizedBox(
       height: height,
       child: AspectRatio(
