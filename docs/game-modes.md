@@ -1,6 +1,6 @@
 # Game modes and rules
 
-Wombo Combo is a shared-device party game. Manage players and select a mode on the initial screen. The grid pairs Impostor with Truth or Dare, Never Have I Ever with Most Likely, 3, 2, 1...! with Team Challenges, Horse Race with Terrible Decisions, and Versus with Drinking Roulette. Wombo Combo occupies the final full-width row. On iOS it opens the Normal board directly. Android, Android Legacy and Web offer a selector for Normal and With alcohol. With alcohol preserves the original board layout and rules. Normal uses a separate layout that replaces rule, collective drinking, finish-drink and drink-action cells with social prompts, challenges and interactive Versus gameplay. The implementation in each application's lib/screens/ is authoritative for detailed rules.
+Wombo Combo is a shared-device party game. Manage players and select a mode on the initial screen. The grid pairs Impostor with Truth or Dare, Never Have I Ever with Most Likely, 3, 2, 1...! with Team Challenges, Horse Race with Terrible Decisions, and Versus with Roulette. Wombo Combo occupies the final full-width row. On iOS it opens the Normal board directly. Android, Android Legacy and Web offer a selector for Normal and With alcohol. With alcohol preserves the original board layout and rules. Normal uses a separate layout that replaces rule, collective drinking, finish-drink and drink-action cells with social prompts, challenges and interactive Versus gameplay. The implementation in each application's lib/screens/ is authoritative for detailed rules.
 
 Registered player names display their assigned avatars in the player and team managers, Roulette roster and results, Fortune Wheel sectors and results, turn and handoff indicators, and Versus. Names drawn into catalog prompts also display their respective avatars. Roulette wraps its roster to the available screen width and indicates betting activity with color.
 
@@ -37,7 +37,7 @@ With alcohol shows a localized penalty alongside geek questions. Normal presents
 
 Team Challenges divides the roster into two teams. Rounds use group challenges or representative duels. Each catalog has 33 representative duel entries in the same game order. The iOS animal-charades relay uses three animals per team and repeats with new words to decide a tie. Some low-resource catalogs contain provisional wording and need fluent-speaker review. See [Game localization](game-localization.md).
 
-Roulette's For fun option uses its own in-game points. Points betting uses the shared reward balance and allows players to pass their turn. Both variants use numeric chips, and the points option requires a positive balance. Shots uses the drink-themed mode on the platforms that offer it.
+Roulette's For fun option uses points without changing the reward balance. The points-betting option uses the shared reward balance, requires a positive balance to enter, and allows players to pass their turn. Both variants use chips worth 1, 5, 25 and 100. Bets in points-betting mode cannot exceed the available shared balance. Shots uses the drink-themed mode on the platforms that offer it. Roulette also supports play without a registered group.
 
 ## Impostor
 
@@ -69,7 +69,7 @@ Versus offers 33 challenges. The 17 interactive games are also available directl
 | Brisca | Floor race duel |
 | Secret sum | |
 
-Four in a row uses a seven-column, six-row board. Drop a piece into a column to connect four horizontally, vertically or diagonally. In three-piece tic-tac-toe, each player places three pieces, then has five turns to move one of their pieces to any empty square. Three in a line wins immediately. A full board in Four in a row or eight turns per player in three-piece tic-tac-toe ends in a draw if neither player has won.
+Classic tic-tac-toe, three-piece tic-tac-toe and Four in a Row use the same face-down tile surface and border tokens as Memory, while retaining their X/O marks and rules. Four in a row uses a seven-column, six-row board. Drop a piece into a column to connect four horizontally, vertically or diagonally. In three-piece tic-tac-toe, each player places three pieces, then has five turns to move one of their pieces to any empty square. Three in a line wins immediately. A full board in Four in a row or eight turns per player in three-piece tic-tac-toe ends in a draw if neither player has won.
 
 Brisca deals three cards per player from the event-appropriate Spanish deck. The highest trump wins the trick, or the highest card of the suit led if there is no trump. A joker beats other cards. If both players use jokers, the first wins. Each trick winner leads the next trick, and the player with the most of the three tricks wins. In Secret sum, each player privately chooses a number from 1 to 3 and predicts the sum, from 2 to 6. The closest prediction wins, with a draw for equal distances.
 
@@ -78,6 +78,14 @@ Wanted draws the target and decoys for both players from the five starting avata
 In Perfect Timer, players take turns stopping a hidden stopwatch in secret as close to five seconds as possible. They pass the phone between turns, and the player closest to the target wins. In High five, both players hold out their hands. Each has three attempts to touch the other player’s hand before it is pulled away. They switch roles after each attempt.
 
 The direct minigames gallery (games/games_screen.dart) opens interactive games using generic localized player names without drawing from the random Versus pool. Verify navigation and progress separately. External challenges depend on participants; respect consent and physical limitations.
+
+## Additional shop features and statistics
+
+The trophy opens Achievements and the reward shop. Unlocking Reorder players enables drag-based roster ordering. Choosing an avatar enables manual selection from owned images; automatically assigned avatars are retained when players move or leave the roster. Link players enables pairs in the roster that can influence eligible player draws. These features are described in [Achievements](achievements.md).
+
+Spin the Bottle is available from the top bar after unlocking it and does not require registered players. Drag and release the bottle to rotate it in either direction, or use the Start button to spin without a drag. The Fortune Wheel is also visible after unlocking it, but needs at least two players to spin.
+
+The statistics dashboard is opened through the top-bar actions menu once unlocked. It displays overall progression, play time, prompt counts, games and spins, individual Versus counts, board landing types and group activity. Recording does not depend on the dashboard being unlocked. Start and finish spaces are excluded, and iOS displays only Normal-board landing types. See [Game Stats](game-stats.md).
 
 ## Events, progression and testing
 

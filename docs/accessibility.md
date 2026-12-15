@@ -4,7 +4,7 @@ Wombo Combo provides accessibility adaptations across Android, Android Legacy, i
 
 ## Appearance and contrast
 
-Open the palette button in the top bar to configure seasonal interfaces, dark/high-contrast appearance and the normal light interface color.
+Open the menu at the right of the top bar and select Appearance to configure seasonal interfaces, dark/high-contrast appearance and normal light and dark colors.
 
 Dark mode and high contrast are a single application appearance. At first launch, the application follows the system high-contrast setting, not the system dark theme. A user can change the same appearance manually in the palette overlay. The latest confirmed manual change or actual system high-contrast change wins.
 
@@ -12,7 +12,7 @@ Apply saves the selection. Closing the overlay, using back navigation or tapping
 
 On startup and resume, the application compares the current system contrast with its last observed value. If unchanged, the saved appearance is retained; if different, the new system value takes precedence. Intermediate changes while the application is closed cannot be detected if the final system value is unchanged. The availability of this signal depends on Flutter and the operating system or browser.
 
-Dark seasonal palettes are identical regardless of the activation source. Android home widgets follow the last synchronized confirmed state. The normal light color picker accepts opaque RGB colors except pure black and pure white. Darker derived tones support white-text legibility, but this does not establish a minimum contrast ratio for every component or custom color.
+Dark seasonal palettes are identical regardless of the activation source. Android home widgets follow the last synchronized confirmed state. The normal light color picker accepts opaque RGB colors, including pure black and pure white. Darker derived tones support white-text legibility, but this does not establish a minimum contrast ratio for every component or custom color.
 
 See [Appearance and event themes](event-themes.md) for settings, palettes and seasonal behavior.
 
@@ -36,7 +36,7 @@ The table defines verification targets rather than certified compatibility. Olde
 
 The application checks `MediaQuery.disableAnimationsOf` and the platform's `reduceMotion` signal. Compatible screens remove or shorten transitions and waits, or adjust game movement. The Halloween decorative spider animation is suppressed and does not intercept input or accessibility focus.
 
-Wombo Combo, Horse Race, Roulette and several Versus games adapt dice rolls, card reveals or movement. Motion required by game mechanics may remain. Reduced motion does not guarantee a completely static experience.
+Wombo Combo, Horse Race, Roulette, Spin the Bottle and several Versus games adapt dice rolls, card reveals or movement. The reward shop's six recorded tutorials are replaced by static icons when reduced motion is enabled; the recordings are excluded from semantic navigation. Motion required by game mechanics may remain. Reduced motion does not guarantee a completely static experience.
 
 Application audio volume is adjustable. Sound effects complement visual information; they are not a complete audio description of the game. Verify essential information with sound muted.
 
@@ -46,7 +46,7 @@ The adaptations below describe implemented features. Verify their actual behavio
 
 | Mode | Adaptations | Limitations and verification |
 | --- | --- | --- |
-| Player selection and management | Labeled controls and players, responsive layout | Focus, long names and keyboard editing |
+| Player selection and management | Labeled controls and players, responsive layout, screen-reader custom actions for reordering and linking, and labeled removal | Focus, custom-action discoverability, long names and keyboard editing |
 | Prompt and challenge modes | Live prompt announcements, adaptive text and reduced transitions | Timers, turn changes and long prompts |
 | Team Challenges | Localized team presentation and player-management controls | Drag-and-drop alternatives and team-change announcements |
 | Wombo Combo | Board-cell and dice semantics, roll announcements and reduced motion | Nonvisual board navigation and turn changes |
@@ -54,6 +54,10 @@ The adaptations below describe implemented features. Verify their actual behavio
 | Roulette | Number and color labels for bets, chip selection, bet removal and animation skipping | Full betting-table navigation and result announcements |
 | Impostor | Secret-card reveal/hide action, revealed word and selectable voting candidates | Privacy of spoken information and player handoff |
 | Achievements | Labeled controls and local progress display | Progress announcements and native Play Games and Game Center screens |
+| Reward shop and avatars | Labeled offers, ownership/selection states, responsive shop grid and reduced-motion preview fallback; enlarged avatar grid at large text sizes | In-app equivalent text for recordings, avatar navigation and roster gestures; written instructions are on Support |
+| Game statistics | Scrollable dashboard with expandable sections, combined metric labels and values, and stacked metrics at large text sizes or narrow widths | Long player names, progress indicators and runtime announcements |
+| Spin the Bottle | Themed overlay, Start button as an alternative to circular dragging, and reduced-motion handling | Nonvisual orientation/result feedback and assistive-technology activation need verification |
+| Fortune Wheel | Labeled spin action, result region and reduced-motion behavior | Sector and result announcements, long player names |
 
 Screen readers may speak secret words or hands when they are revealed. Headphones or an appropriate volume can help preserve privacy during shared-device games. Acoustic privacy is not guaranteed.
 
@@ -63,10 +67,10 @@ Screen readers may speak secret words or hands when they are revealed. Headphone
 | --- | --- | --- |
 | Memory | Numbered cards, spoken symbols and states, live announcements | Card traversal and pair announcements |
 | Tic-tac-toe | Numbered cells, empty/owner states and discrete play action | Sequential navigation and result announcements |
-| Four in a Row | Labeled columns with cell states and one drop action per column | Board orientation and announcements |
-| Three-piece Tic-tac-toe | Labeled squares, ownership and selection state, separate prompts for choosing a piece and its destination | Movement phase and selected-piece feedback |
+| Four in a Row | Stable column labels with cell states and one drop action per column; shared Memory tile styling and horizontal scrolling on narrow screens | Board orientation, focus and announcements |
+| Three-piece Tic-tac-toe | Labeled squares, ownership and selection state, live prompts for choosing a piece and its destination, shared Memory tile styling | Movement phase and selected-piece feedback |
 | Brisca | Labeled cards and explicit hand reveal between turns | Hand privacy, suit recognition and trick results |
-| Secret Sum | Labeled numeric choices and a handoff screen that hides the first player's selections | Selection feedback and disclosure after both players confirm |
+| Secret Sum | Themed numeric buttons with selection semantics and minimum touch constraints; handoff hides the first player's selections | Selection feedback and disclosure after both players confirm |
 | Poker | Card labels, selected state and face-down status | Hand privacy and player handoff |
 | Blackjack | Card labels, hand announcements and reduced animation | Totals and result announcements |
 | Higher or Lower | Card labels, score announcements and reduced animation | Predictions and turn changes |
@@ -99,10 +103,11 @@ Paths are canonical and relative to `app/`. Each application receives its select
 | `lib/app.dart` | Preference observation and effective MediaQuery configuration |
 | `lib/l10n/locale_typography.dart` | Locale-specific text scaling |
 | `lib/screens/versus/games/` | Game-specific accessibility adaptations |
+| `lib/screens/versus/games/versus_tile_style.dart` | Shared face-down tile surface, borders, selection styling and readable mark colors |
 
 `AccessibleTapTarget` exposes a button role, label, enabled state, optional selection and value, and semantic action. It excludes child semantics to prevent duplicates. It must accompany equivalent touch interaction; it does not automatically implement keyboard focus or keyboard events.
 
-`AppAccessibility.largeText` detects large text when a base size of 14 scales to at least 21 logical units. `AppAccessibility.readableAccentText` lightens accents in dark themes. These are presentation heuristics, not WCAG contrast measurements.
+`AppAccessibility.largeText` detects large text when a base size of 14 scales to at least 21 logical units. `AppAccessibility.readableAccentText` lightens accents in dark themes. These are presentation heuristics, not WCAG contrast measurements. The shared Versus tile style selects text colors using a 4.5:1 contrast threshold and a black/white fallback. This addresses marks on the tile, not a complete contrast audit of the screen.
 
 The appearance controller stores a confirmed boolean and an optional preview. Effective MediaQuery high contrast follows the effective dark state. The last system contrast value is retained only to detect actual system changes.
 
@@ -123,7 +128,7 @@ Use [WCAG 2.2](https://www.w3.org/TR/WCAG22/) as a design and evaluation referen
 
 ## Verification
 
-Run strict Flutter analysis and tests in all four applications using the SDKs and commands in [Development and maintenance tools](scripts.md). Appearance, localization, team transfer, seasonal poker and resource-loading tests cover relevant logic, but automated tests do not replace runtime accessibility evaluation.
+Run strict Flutter analysis and tests in all four applications using the SDKs and commands in [Development and maintenance tools](scripts.md). Appearance, localization, team transfer, seasonal poker, shared tile contrast, Secret Sum and resource-loading tests cover relevant logic, but automated tests do not replace runtime accessibility evaluation.
 
 Record the application version, platform, OS or browser version, device, assistive technology, result and evidence for each applicable test.
 
@@ -150,7 +155,7 @@ Include small and large displays, long names, a right-to-left locale, a locale w
 
 The [public accessibility page](https://wombocombo.netlify.app/accesibilidad) summarizes available adaptations, known barriers, verification limitations and ways to report accessibility problems. It does not assert WCAG conformance. The web app accepts `/accesibilidad` and `/accesibilidad/`.
 
-Credits, Privacy and Accessibility reuse the web app theme and text scaling. The screens expose headings to assistive technology, mark their content as English and support text selection. Verify keyboard navigation, screen-reader headings and readability with enlarged text on all three pages, including direct entry and navigation between them.
+About, Support, Credits, Privacy and Accessibility reuse the web app theme and text scaling. The screens expose headings to assistive technology, mark their content as English and support text selection. Verify keyboard navigation, screen-reader headings and readability with enlarged text on all five pages, including direct entry and navigation between them.
 
 ## Reporting accessibility barriers
 
@@ -160,6 +165,6 @@ Use the in-app bug-report form when accessible, or another available support cha
 
 The minigames gallery opens the interactive Versus games without drawing from its random challenge pool and uses localized generic player labels. Verify both entry paths, return navigation, focus, text scaling, timing, secret information and reduced motion on each platform. Shared screens do not establish independent gallery accessibility. See [Game modes](game-modes.md).
 
-In the normal light appearance, Button 1 and Button 2 have independent RGB settings. Their defaults are cyan (`#00CCFF`) and pink (`#FF00CC`). Select either button below the RGB sliders to edit it, then use Apply to save. Select the active button again to edit the interface color. Button text switches between black and white for contrast.
+In the normal light appearance, Button 1 and Button 2 have independent RGB settings. Their defaults are cyan (`#00CCFF`) and pink (`#FF00CC`). Select either button below the RGB sliders to edit it, then use Apply to save. Select the active button again to edit the interface color. Normal light buttons use white text and icons; verify contrast with custom colors.
 
-On a fresh installation, Support, Appearance and Language each display a red dot until that section is first opened. Each visit is remembered across launches.
+On a fresh installation, Support, Appearance and Language each display a red dot until that section is first opened. The top-bar menu indicates pending notices; the trophy and shop also indicate unclaimed free offers. Each visit is remembered across launches.

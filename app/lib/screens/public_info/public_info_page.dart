@@ -110,10 +110,23 @@ class PublicInfoScreen extends StatelessWidget {
       'The game is intended for adults aged 18 or older; some activities contain references to alcohol or suggestive themes. '
       'Participation in any challenge is voluntary.'),
     _section(theme, 'Platforms and features',
-      'Wombo Combo is available for Android (including Android Legacy) and Web, with an iOS version in development. '
-      'Game availability and features may vary by platform. The app includes customizable appearance, language and sound settings, '
-      'achievements and seasonal content. The modern Android version may display advertising; the other versions do not.', [
+      'Wombo Combo has Android, Android Legacy, Web and iOS editions. Store availability depends on the platform and release status. '
+      'The app includes customizable appearance, language and sound settings, achievements and seasonal content. '
+      'The modern Android version may display advertising; the other editions do not.', [
         _link('Play in your browser', '/')
+      ]),
+    _section(theme, 'Games and minigames',
+      'Play the Wombo Combo board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, '
+      'Team Challenges, Horse Race, Roulette, Impostor and Versus. Versus contains 33 challenges, with 17 interactive games '
+      'also available directly in the Minigames gallery, including Four in a Row, three-piece tic-tac-toe, Brisca and Secret Sum. '
+      'The iOS edition uses the Normal board and offers Roulette for fun or with the reward balance. '
+      'Android, Android Legacy and Web additionally offer the With alcohol board and Shots roulette.'),
+    _section(theme, 'Progress and rewards',
+      'Earn points through play and achievements. The reward shop offers rotating avatars and six permanent features, with recorded '
+      'tutorials for each feature. Local activity is recorded even before the statistics dashboard is unlocked. '
+      'Native account services and their availability depend on the platform and configuration; browser progress is local.', [
+        _link('Game modes and rules', 'https://github.com/Oriesu/Wombo-Combo/blob/main/docs/game-modes.md'),
+        _link('Achievements and shop', 'https://github.com/Oriesu/Wombo-Combo/blob/main/docs/achievements.md')
       ]),
     _section(theme, 'Developer',
       'Wombo Combo is developed and maintained by Javier Sánchez Martínez (Oriesu). '
@@ -145,6 +158,31 @@ class PublicInfoScreen extends StatelessWidget {
       'Make sure you are using the latest available version. Try closing and reopening the app or refreshing the web page. '
       'If a problem persists, report it with the details above. Avoid clearing app or browser data unless you are willing to lose '
       'locally stored preferences and progress.'),
+    _section(theme, 'Using the reward shop',
+      'Open the trophy at the left of the top bar, then the shop. The six permanent features use gameplay-earned points. '
+      'Unlock Reorder players (0 points), Choose an avatar (50), Game statistics (100), Spin the Bottle (150), '
+      'Fortune Wheel (200) or Link players (250) to enable the corresponding feature.'),
+    _section(theme, 'Reorder players and select avatars',
+      'In the player list, press and hold a player tag and drag it to the desired position, or use the available screen-reader '
+      'reorder actions. To change an avatar after unlocking '
+      'manual selection, tap a registered player name or picture and choose an owned avatar.'),
+    _section(theme, 'Game statistics',
+      'After unlocking statistics, open the menu at the right of the top bar and choose Game statistics. Expand the sections '
+      'for overall progress, game activity and group activity. Counters are recorded locally even before unlocking the dashboard.'),
+    _section(theme, 'Spin the Bottle and Fortune Wheel',
+      'Open the corresponding icon in the top bar after unlocking it. Drag and release the bottle or use Start to spin it; no registered '
+      'players are required. The Fortune Wheel needs at least two registered players: open it and use its spin button.'),
+    _section(theme, 'Link players',
+      'After unlocking player linking, press and hold a player tag, drag it over another player, pause briefly and release '
+      'to link the pair. Repeat on the same pair to unlink them. Screen-reader custom actions also allow linking eligible players. '
+      'Each player can have one partner.'),
+    _section(theme, 'Account services',
+      'Local progress is available without signing in. On Android or Android Legacy, open Achievements to access the separate '
+      'Play Games controls. If the native list fails to open, use the explicit sign-in option when offered. Avoid repeated '
+      'reinstallation or clearing data as a first troubleshooting step. Native account configuration and connectivity may affect '
+      'synchronization. Modern Android Game Stats reporting is separate from the local statistics dashboard.', [
+        _link('Game Stats guide', 'https://github.com/Oriesu/Wombo-Combo/blob/main/docs/game-stats.md')
+      ]),
     _section(theme, 'Privacy and accessibility',
       'For privacy requests, consult the privacy policy and contact the controller by email. For accessibility barriers, '
       'include the assistive technology or accessibility settings you use and the affected screen or interaction.', [
@@ -155,15 +193,17 @@ class PublicInfoScreen extends StatelessWidget {
   ];
 
   static List<Widget> _privacy(TextTheme theme) => [
-    Text('Last updated: 1 December 2026', style: theme.bodyMedium),
+    Text('Last updated: 15 December 2026', style: theme.bodyMedium),
     _section(theme, 'Controller, scope and age',
       'Javier Sánchez Martínez (Oriesu) is the controller of personal data received for Wombo Combo. This policy covers Android (including '
       'Legacy), iOS and Web. The game is intended for adults aged 18 or older who have reached the legal age of majority in their '
       'jurisdiction. It contains references to alcohol and suggestive themes. Personal data from children is not intentionally collected. If '
       'you believe a child submitted personal data, contact the controller so the report can be located and appropriate action taken.'),
     _section(theme, 'Local data and game operation',
-      'Player names or nicknames, preferences such as language, appearance and sound, game progress and achievements are stored on your '
-      'device or browser to operate the game. Android widgets share relevant local data with the app. Your operating system may back up app '
+      'Player names or nicknames, preferences such as language, appearance and sound, game progress, achievements, avatar preferences '
+      'and gameplay statistics are stored on your device or browser to operate the game. Local statistics may include game and prompt '
+      'counts, play time, group size and the names or nicknames entered for group activity, even if the statistics dashboard has not been '
+      'unlocked. Android widgets share relevant local data with the app. Your operating system may back up app '
       'data and restore it after reinstallation. You can use nicknames and clear app or site data in your device or browser settings; '
       'backups and progress synchronised with external services are managed separately. Local game data is not automatically sent to the '
       'developer during ordinary gameplay, but some of it may be included in a report you choose to submit.'),
@@ -197,11 +237,22 @@ class PublicInfoScreen extends StatelessWidget {
       ]),
     _section(theme, 'Google Play Games',
       'If you use Play Games on Android, the service may synchronise achievement progress and unlocks with your Google account. Progress is '
-      'also stored locally. On Android with a verified Play Games account, the app may also send new gameplay counters, effective play time '
-      'and overall completion percentage to Google Play Games. These statistics exclude player names, group activity and the text of questions '
+      'also stored locally. On modern Android with a verified Play Games account, the app may also send new gameplay counters, effective '
+      'play time and overall completion percentage to Google Play Games. Android Legacy, iOS and Web keep these activity statistics local. '
+      'These statistics exclude player names, group activity and the text of questions '
       'and challenges. Google manages its account and service data under its privacy policy. You can manage your profile, delete Play '
       'Games data or stop using synchronisation. Clearing local data does not necessarily remove achievements already synchronised.', [
         _link('Manage Play Games data', 'https://support.google.com/googleplay/answer/9130646'),
+        _link('Google Privacy Policy', 'https://policies.google.com/privacy')
+      ]),
+    _section(theme, 'Apple Game Center and iCloud',
+      'When the corresponding capabilities are enabled in the signed iOS build and you use Apple\'s services, Game Center may synchronise '
+      'achievements with your Apple account. The separate iCloud Documents saved-game integration may synchronise progress, claimed '
+      'rewards, purchases, recorded play time and manual avatar selections associated with entered player names. Play Games Saved Games '
+      'on Android and Android Legacy may synchronise the corresponding progress records with the verified Google account. These saved '
+      'games do not include the active roster, active game or local group-activity counters. The providers manage their account and '
+      'service data under their own privacy policies. Clearing local app data does not necessarily remove synchronised records.', [
+        _link('Apple Privacy Policy', 'https://www.apple.com/legal/privacy/'),
         _link('Google Privacy Policy', 'https://policies.google.com/privacy')
       ]),
     _section(theme, 'Web fonts',
@@ -211,7 +262,8 @@ class PublicInfoScreen extends StatelessWidget {
       ]),
     _section(theme, 'Providers and recipients',
       'Supabase provides report receipt and storage infrastructure; Netlify hosts the website; Google provides the advertising, Play '
-      'Games and web font delivery services described above. Infrastructure providers may process connection-related technical information such as IP addresses '
+      'Games and web font delivery services described above, and Apple provides the optional Game Center and iCloud services. '
+      'Infrastructure providers may process connection-related technical information such as IP addresses '
       'and service logs to operate and protect their services. External links are governed by the relevant services\' own policies. '
       'International transfers must comply with applicable data protection safeguards; you may ask the controller for further information '
       'about providers and transfers.', [
@@ -247,9 +299,19 @@ class PublicInfoScreen extends StatelessWidget {
       'Selected games announce prompts, card states, scores or results. '
       'Compatibility with TalkBack, VoiceOver, voice control, web screen readers and keyboard navigation varies by platform and game. '
       'Complete runtime testing with these technologies is still required.'),
+    _section(theme, 'Games, statistics and shop tutorials',
+      'Memory announces card states and revealed pairs. The line games expose cell or column actions, Brisca labels its cards, '
+      'and Secret Sum provides labeled numeric choices and a private handoff between players. The line-game cells and face-down '
+      'Memory cards share their surface styling. Statistics adapt their metric layout at larger text sizes. Roster reordering and '
+      'linking expose screen-reader custom actions, and the bottle has a non-drag spin button. Recorded shop tutorials '
+      'are replaced with static icons when reduced motion is enabled. Written directions for the six shop features are available '
+      'on the Support page; these directions do not replace equivalent accessible controls in the games.', [
+        _link('Shop feature instructions', PublicInfoPage.support.path)
+      ]),
     _section(theme, 'Known barriers',
       'Timed, reflex, visual-search, precision and simultaneous-interaction games may lack equivalent nonvisual, untimed or '
-      'single-switch alternatives. Drag-and-drop, spatial board navigation and gestures may also present barriers. '
+      'single-switch alternatives. Roster custom actions, spatial board navigation and the bottle outcome still require testing with '
+      'assistive technology. Nonvisual feedback about the bottle orientation is not guaranteed. '
       'Screen readers may speak secret words or cards after they are revealed. '
       'Physical and social challenges may require abilities beyond the interface.'),
     _section(theme, 'Evaluation',
@@ -311,6 +373,11 @@ class PublicInfoScreen extends StatelessWidget {
       'selected families are bundled and available through the Software licenses (Flutter) button above.', [
         _link('Google Fonts', 'https://fonts.google.com/'),
         _link('SIL Open Font License', 'https://openfontlicense.org/')
+      ]),
+    _section(theme, 'Shop tutorial recordings',
+      'The six reward-shop tutorials are edited recordings of the Wombo Combo interface. Existing third-party artwork, icons '
+      'and other materials visible in these recordings retain their applicable rights and license terms.', [
+        _link('Media provenance and license register', 'https://github.com/Oriesu/Wombo-Combo/blob/main/docs/asset-licenses.md')
       ]),
     _section(theme, 'Remaining project materials',
       'Except for third-party and public-domain materials subject to separate terms, the remaining original Wombo Combo materials are held by Oriesu '

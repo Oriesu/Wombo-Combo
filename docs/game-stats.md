@@ -1,8 +1,12 @@
-# Google Play Games: Game Stats
+# Local statistics and Google Play Games: Game Stats
+
+## Local dashboard
+
+Activity is recorded on all four targets independently of the shop unlock. The dashboard costs 100 gameplay-earned points and opens from the right-hand top-bar menu. It has three sections: Game progress (achievements, purchased features and images, and overall completion); How much have I played? (effective time, prompts, matches and spins, per-Versus counts, board landings); and My group (average group size and a ranking of names used in recorded sessions). Locked Bottle and Fortune Wheel metrics are hidden until their respective unlocks. Start and finish spaces are not counted. Local group data and per-mode counters are stored in the application's preferences; new activity counters start when their tracking is introduced rather than reconstructing historical activity.
 
 ## Runtime
 
-GameStatistics is the source of local activity counters. New persisted increments are forwarded through GameStatsReporter only when the existing achievements session has a verified Play Games player. The native bridge checks the same player again, without initiating sign-in. Total effective play time comes from AchievementService; percentage uses the same calculation as the local statistics screen. Bottle uses are recorded separately: one meaningful released drag or spin, not taps or cancelled gestures.
+GameStatistics is the source of local activity counters. New persisted increments are forwarded through GameStatsReporter only when the existing achievements session has a verified Play Games player. The native bridge checks the same player again, without initiating sign-in. Total effective play time comes from AchievementService; percentage uses the same calculation as the local statistics screen. Bottle uses are recorded separately: one meaningful released drag or activation of the Start button, not incidental taps or cancelled gestures.
 
 The Google SDK buffers and uploads accepted events for new activity. Do not retry an uncertain channel failure: the SDK may already have accepted that event. If authentication is absent, the SDK rejects an event, or the bridge fails before acceptance, activity is still stored locally; remote totals may be lower. No group statistics, player names or prompt contents are sent.
 
