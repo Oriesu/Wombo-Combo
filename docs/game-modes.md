@@ -69,7 +69,7 @@ Versus offers 33 challenges. The 17 interactive games are also available directl
 | Brisca | Floor race duel |
 | Secret sum | |
 
-Four in a row uses a seven-column, six-row board. Drop a piece into a column to connect four horizontally, vertically or diagonally. In three-piece tic-tac-toe, each player places three pieces, then has five turns to move one of their pieces to any empty square. Three in a line wins immediately. A full board in Four in a row or eight turns per player in three-piece tic-tac-toe ends in a draw if neither player has won.
+Classic tic-tac-toe, three-piece tic-tac-toe and Four in a Row use the same face-down tile surface and border tokens as Memory, while retaining their X/O marks and rules. Four in a row uses a seven-column, six-row board. Drop a piece into a column to connect four horizontally, vertically or diagonally. In three-piece tic-tac-toe, each player places three pieces, then has five turns to move one of their pieces to any empty square. Three in a line wins immediately. A full board in Four in a row or eight turns per player in three-piece tic-tac-toe ends in a draw if neither player has won.
 
 Brisca deals three cards per player from the event-appropriate Spanish deck. The highest trump wins the trick, or the highest card of the suit led if there is no trump. A joker beats other cards. If both players use jokers, the first wins. Each trick winner leads the next trick, and the player with the most of the three tricks wins. In Secret sum, each player privately chooses a number from 1 to 3 and predicts the sum, from 2 to 6. The closest prediction wins, with a draw for equal distances.
 
@@ -83,7 +83,7 @@ The direct minigames gallery (games/games_screen.dart) opens interactive games u
 
 The trophy opens Achievements and the reward shop. Unlocking Reorder players enables drag-based roster ordering. Choosing an avatar enables manual selection from owned images; automatically assigned avatars are retained when players move or leave the roster. Link players enables pairs in the roster that can influence eligible player draws. These features are described in [Achievements](achievements.md).
 
-Spin the Bottle is available from the top bar after unlocking it and does not require registered players. Drag and release the bottle to rotate it in either direction. The Fortune Wheel is also visible after unlocking it, but needs at least two players to spin.
+Spin the Bottle is available from the top bar after unlocking it and does not require registered players. Drag and release the bottle to rotate it in either direction, or use the Start button to spin without a drag. The Fortune Wheel is also visible after unlocking it, but needs at least two players to spin.
 
 The statistics dashboard is opened through the top-bar actions menu once unlocked. It displays overall progression, play time, prompt counts, games and spins, individual Versus counts, board landing types and group activity. Recording does not depend on the dashboard being unlocked. Start and finish spaces are excluded, and iOS displays only Normal-board landing types. See [Game Stats](game-stats.md).
 

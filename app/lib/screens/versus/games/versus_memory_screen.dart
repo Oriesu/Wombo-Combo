@@ -2,11 +2,12 @@ import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../../../common/player/player_name.dart';
-import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
+import '../../../common/app_accessibility.dart';
 import '../../../common/layout_metrics.dart';
 import '../versus_game_frame.dart';
 import '../versus_text.dart';
+import 'versus_tile_style.dart';
 import '../../../common/webp_icon.dart';
 
 class VersusMemoryScreen extends StatefulWidget {
@@ -94,7 +95,6 @@ class _VersusMemoryScreenState extends State<VersusMemoryScreen> {
   @override
   Widget build(BuildContext context) {
     final text = VersusText.of(context);
-    final highContrast = AppAccessibility.highContrast(context);
     final finished = _matched.length == 12;
     final result = !finished ? null
         : _scores[0] == _scores[1] ? text.value('draw')
@@ -164,15 +164,11 @@ class _VersusMemoryScreenState extends State<VersusMemoryScreen> {
                                 ? text.value(_symbols[symbol])
                                 : text.value('faceDown')}${matched ? ', ${text.value('matched')}' : ''}',
                         child: Material(
-                          color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                              ? (visible ? AppEventPalette.festiveNeutral : AppEventPalette.primary(context))
-                              : (visible ? Colors.white
-                                  : highContrast ? Colors.black : const Color(0xFF48305C)),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(10),
-                            side: BorderSide(color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                                ? AppEventPalette.festiveNeutral : (highContrast ? AppEventPalette.uiWhite : Colors.white38), width: 1.5)
-                          ),
+                          color: visible
+                              ? (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+                                  ? AppEventPalette.festiveNeutral : Colors.white)
+                              : VersusTileStyle.faceDownColor(context),
+                          shape: VersusTileStyle.shape(context),
                           clipBehavior: Clip.antiAlias,
                           child: InkWell(
                             onTap: visible || _locked || finished
@@ -195,7 +191,8 @@ class _VersusMemoryScreenState extends State<VersusMemoryScreen> {
                                       child: WebpIcon(
                                         'ui_help_outline.webp',
                                         size: 30,
-                                        color: Colors.white)
+                                        color: VersusTileStyle.readableOn(
+                                          VersusTileStyle.faceDownColor(context), AppEventPalette.uiWhite))
                                     )
                                   )
                           )

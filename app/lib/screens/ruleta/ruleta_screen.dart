@@ -643,7 +643,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
     ];
 
     const spacing = 1.0;
-    final accessible = !usesWebGameLayout && AppAccessibility.largeText(context);
+    final accessible = AppAccessibility.largeText(context) || MediaQuery.accessibleNavigationOf(context);
     final rowHeight = accessible ? math.max(48.0, (height - spacing * 11) / 12) : math.max(1.0, (height - spacing * 11) / 12);
 
     return Container(
@@ -682,19 +682,25 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
       color == Colors.black ? context.l10n.rouletteBlack : context.l10n.rouletteGreen;
     final colors = isNumber ? _getGradientColors(color!) : color == Colors.red ? const [Color(0xFFD32F2F), Color(0xFFB71C1C)] :
         color == Colors.black ? const [Color(0xFF212121), Color(0xFF000000)] : const [Color(0xFF4CAF50), Color(0xFF2E7D32)];
-    void onTap() => _handleApuesta(tipo);
+    final enabled = _chipEnabled(logic.fichaSeleccionada);
+    final VoidCallback? onTap = enabled ? () => _handleApuesta(tipo) : null;
+    final highContrast = AppAccessibility.highContrast(context);
+    final description = isNumber ? '$texto, $colorName' : logic.getTextoApuesta(tipo, context.l10n);
 
     return Semantics(
       button: true,
-      label: isNumber ? '${context.l10n.placeYourBets}: $texto, $colorName' : '${context.l10n.placeYourBets}: $texto',
+      enabled: enabled,
+      label: '${context.l10n.placeYourBets}: $description',
       onTap: onTap,
       child: ExcludeSemantics(
         child: GestureDetector(
           onTap: onTap,
           child: Container(
             decoration: BoxDecoration(
-              gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: colors),
-              border: Border.all(color: Colors.white.withValues(alpha: isNumber ? 0.2 : 0.3))
+              gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter,
+                colors: highContrast ? [colors.last, colors.last] : colors),
+              border: Border.all(color: highContrast ? Colors.white
+                : Colors.white.withValues(alpha: isNumber ? 0.2 : 0.3), width: highContrast ? 1.5 : 1)
             ),
             child: Center(
               child: Padding(
@@ -768,7 +774,8 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
     ];
 
     const spacing = 1.0;
-    final rowHeight = math.max(1.0, (height - spacing * 3) / 4);
+    final accessible = AppAccessibility.largeText(context) || MediaQuery.accessibleNavigationOf(context);
+    final rowHeight = math.max(accessible ? AppAccessibility.minimumTouchSize : 1.0, (height - spacing * 3) / 4);
 
     return Container(
       height: height,
@@ -780,7 +787,7 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
         border: AppEventPalette.usesFestiveSurfaces ? Border.all(color: AppEventPalette.festiveNeutral, width: 2) : null
       ),
       child: GridView.builder(
-        physics: const NeverScrollableScrollPhysics(),
+        physics: accessible ? const AlwaysScrollableScrollPhysics() : const NeverScrollableScrollPhysics(),
         padding: EdgeInsets.zero,
         gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
           crossAxisCount: 3,
@@ -803,12 +810,13 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
     final fichas = logic.valoresFichas.keys.toList();
 
     const spacing = 2.0;
-    final rowHeight = math.max(1.0, (height - spacing) / 2);
+    final accessible = AppAccessibility.largeText(context) || MediaQuery.accessibleNavigationOf(context);
+    final rowHeight = math.max(accessible ? AppAccessibility.minimumTouchSize : 1.0, (height - spacing) / 2);
 
     return SizedBox(
       height: height,
       child: GridView.builder(
-        physics: const NeverScrollableScrollPhysics(),
+        physics: accessible ? const AlwaysScrollableScrollPhysics() : const NeverScrollableScrollPhysics(),
         padding: EdgeInsets.zero,
         gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
           crossAxisCount: 2,
@@ -833,7 +841,10 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
             button: true,
             enabled: enabled,
             selected: isSelected,
-            label: ficha,
+            label: logic.usesPoints
+                ? '$ficha ${context.l10n.versusText(_mode == RouletteMode.diamonds ? 'diamond' : 'precisionPoints')}'
+                : ficha == 'hidalgo' ? context.l10n.hidalgoCount(1)
+                  : context.l10n.sipCount(logic.valoresFichas[ficha]!),
             onTap: enabled ? selectChip : null,
             child: ExcludeSemantics(
               child: GestureDetector(
@@ -845,8 +856,9 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
                         border: isSelected ? Border.all(
-                          color: AppEventPalette.isSeasonal ? AppEventPalette.primary(context) : const Color(0xFFFF00CC),
-                          width: 2) : null
+                          color: AppAccessibility.highContrast(context) ? Colors.white
+                            : AppEventPalette.isSeasonal ? AppEventPalette.primary(context) : AppEventPalette.normalAccent(const Color(0xFFFF00CC)),
+                          width: AppAccessibility.highContrast(context) ? 3 : 2) : null
                       ),
                       child: Stack(
                         fit: StackFit.expand,
@@ -915,15 +927,18 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
   }
 
   Widget _buildFilaCero(double height) {
+    final enabled = _chipEnabled(logic.fichaSeleccionada);
+    final VoidCallback? onTap = enabled ? () => _handleApuesta('0') : null;
     return SizedBox(
       height: height,
       child: Semantics(
         button: true,
+        enabled: enabled,
         label: '${context.l10n.placeYourBets}: 0, ${context.l10n.rouletteGreen}',
-        onTap: () => _handleApuesta('0'),
+        onTap: onTap,
         child: ExcludeSemantics(
           child: GestureDetector(
-            onTap: () => _handleApuesta('0'),
+            onTap: onTap,
             child: Container(
               decoration: BoxDecoration(
                 gradient: const LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFF2E7D32),

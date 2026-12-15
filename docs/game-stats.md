@@ -6,7 +6,7 @@ Activity is recorded on all four targets independently of the shop unlock. The d
 
 ## Runtime
 
-GameStatistics is the source of local activity counters. New persisted increments are forwarded through GameStatsReporter only when the existing achievements session has a verified Play Games player. The native bridge checks the same player again, without initiating sign-in. Total effective play time comes from AchievementService; percentage uses the same calculation as the local statistics screen. Bottle uses are recorded separately: one meaningful released drag or spin, not taps or cancelled gestures.
+GameStatistics is the source of local activity counters. New persisted increments are forwarded through GameStatsReporter only when the existing achievements session has a verified Play Games player. The native bridge checks the same player again, without initiating sign-in. Total effective play time comes from AchievementService; percentage uses the same calculation as the local statistics screen. Bottle uses are recorded separately: one meaningful released drag or activation of the Start button, not incidental taps or cancelled gestures.
 
 The Google SDK buffers and uploads accepted events for new activity. Do not retry an uncertain channel failure: the SDK may already have accepted that event. If authentication is absent, the SDK rejects an event, or the bridge fails before acceptance, activity is still stored locally; remote totals may be lower. No group statistics, player names or prompt contents are sent.
 

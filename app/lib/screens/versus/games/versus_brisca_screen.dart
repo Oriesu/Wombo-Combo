@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../../../achievements/achievement_service.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
+import '../../../common/layout_metrics.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/screen_components.dart';
 import '../../../l10n/l10n.dart';
@@ -74,7 +75,9 @@ class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
       label: label, onTap: onTap,
       child: Material(
         color: Colors.transparent,
-        child: InkWell(onTap: onTap, borderRadius: BorderRadius.circular(6), child: face)
+        child: InkWell(onTap: onTap, borderRadius: BorderRadius.circular(6),
+          child: ConstrainedBox(constraints: AppAccessibility.tapTarget,
+            child: Center(widthFactor: 1, heightFactor: 1, child: face)))
       )
     );
   }
@@ -115,7 +118,8 @@ class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
     final canReveal = !_handVisible && _match.trickWinner == null;
     final hand = showHand ? _match.hand(_match.turn) : const <Carta>[];
     final score = _match.scores;
-    final playerStyle = TextStyle(color: ink, fontWeight: FontWeight.w700);
+    final playerStyle = TextStyle(color: ink, fontWeight: FontWeight.w700,
+      fontSize: LayoutMetrics.font(context, 16));
 
     return Column(
       mainAxisSize: MainAxisSize.min,
@@ -161,7 +165,7 @@ class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
             const SizedBox(height: 8)
           ],
           GameActionButton(
-            style: GameActionButton.actionStyle(context),
+            style: GameActionButton.versusStyle(context, player: _match.turn),
             onPressed: pendingNext ? _nextTrick : () => setState(() => _handVisible = true),
             child: Text(text.value(pendingNext ? 'briscaNextTrick' : 'briscaShowHand'), textAlign: TextAlign.center)
           )

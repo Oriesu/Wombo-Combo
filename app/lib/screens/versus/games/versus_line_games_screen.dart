@@ -8,6 +8,7 @@ import '../../../common/layout_metrics.dart';
 import '../versus_game_frame.dart';
 import '../versus_text.dart';
 import 'versus_line_game.dart';
+import 'versus_tile_style.dart';
 
 class VersusLineGamesScreen extends StatefulWidget {
   const VersusLineGamesScreen({
@@ -68,47 +69,60 @@ class _VersusLineGamesScreenState extends State<VersusLineGamesScreen> {
 
   Widget _board(BuildContext context, VersusText text, Size available) {
     final columns = _game.columns;
-    final maxWidth = math.min(available.width, widget.connectFour ? 490.0 : 375.0);
+    final maxWidth = math.max(
+      AppAccessibility.minimumTouchSize * columns,
+      math.min(available.width, widget.connectFour ? 490.0 : 375.0)
+    );
     final tileSize = maxWidth / columns;
-    final highContrast = AppAccessibility.highContrast(context);
     final turnMark = _marks[_game.currentPlayer];
 
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
         if (!_game.isOver) ...[
-          ExcludeSemantics(child: Text(turnMark, style: _markStyle(context, _game.currentPlayer, 22))),
+          ExcludeSemantics(child: Text(turnMark, style: TextStyle(
+            fontWeight: FontWeight.w800, fontSize: LayoutMetrics.font(context, 22),
+            color: AppEventPalette.lightTextColor(Colors.white)
+          ))),
           if (_game.isMoving)
-            Text(text.value(_selected == null ? 'selectPiece' : 'selectDestination'),
-              textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white))),
+            Semantics(liveRegion: true, child: Text(
+              text.value(_selected == null ? 'selectPiece' : 'selectDestination'),
+              textAlign: TextAlign.center, style: TextStyle(
+                fontSize: LayoutMetrics.font(context, 15),
+                color: AppEventPalette.lightTextColor(Colors.white)
+              )
+            )),
           const SizedBox(height: 8)
         ],
         Directionality(
           textDirection: TextDirection.ltr,
-          child: SizedBox(
+          child: SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
+            child: SizedBox(
             width: maxWidth,
             child: widget.connectFour
                 ? Row(children: [
                     for (var column = 0; column < columns; column++)
-                      Expanded(child: _column(context, text, column, tileSize, highContrast))
+                      Expanded(child: _column(context, text, column, tileSize))
                   ])
                 : Column(children: [
                     for (var row = 0; row < _game.rows; row++)
                       Row(children: [
                         for (var column = 0; column < columns; column++)
-                          Expanded(child: _square(context, text, row * columns + column, tileSize, highContrast))
+                          Expanded(child: _square(context, text, row * columns + column, tileSize))
                       ])
                   ])
+            )
           )
         )
       ]
     );
   }
 
-  Widget _column(BuildContext context, VersusText text, int column, double size, bool highContrast) {
+  Widget _column(BuildContext context, VersusText text, int column, double size) {
     final position = _game.dropPosition(column);
-    final topIndex = column;
-    final label = '${text.value('cell')} ${(position ?? topIndex) + 1}';
+    // Keep the action's position stable as the column fills.
+    final label = '${text.value('cell')} ${column + 1}';
     final status = [
       for (var row = 0; row < _game.rows; row++)
         _cellDescription(text, row * _game.columns + column)
@@ -127,14 +141,14 @@ class _VersusLineGamesScreenState extends State<VersusLineGamesScreen> {
           onTap: onTap,
           child: Column(children: [
             for (var row = 0; row < _game.rows; row++)
-              _tile(context, row * _game.columns + column, size, highContrast)
+              _tile(context, row * _game.columns + column, size)
           ])
         )
       )
     );
   }
 
-  Widget _square(BuildContext context, VersusText text, int index, double size, bool highContrast) {
+  Widget _square(BuildContext context, VersusText text, int index, double size) {
     final owner = _game.ownerAt(index);
     final selectable = !_game.isOver && (_game.isMoving
         ? owner == _game.currentPlayer || (owner == null && _selected != null)
@@ -148,7 +162,7 @@ class _VersusLineGamesScreenState extends State<VersusLineGamesScreen> {
       selected: _selected == index,
       child: Material(
         color: Colors.transparent,
-        child: InkWell(onTap: onTap, child: _tile(context, index, size, highContrast))
+        child: InkWell(onTap: onTap, child: _tile(context, index, size))
       )
     );
   }
@@ -162,28 +176,26 @@ class _VersusLineGamesScreenState extends State<VersusLineGamesScreen> {
   TextStyle _markStyle(BuildContext context, int owner, double size) => TextStyle(
     fontSize: size,
     fontWeight: FontWeight.w800,
-    color: AppAccessibility.readableAccentText(context, owner == 0 ? const Color(0xFF9BE6FF) : const Color(0xFFFFA9DA))
+    color: VersusTileStyle.markColor(context, owner)
   );
 
-  Widget _tile(BuildContext context, int index, double size, bool highContrast) {
+  Widget _tile(BuildContext context, int index, double size) {
     final owner = _game.ownerAt(index);
     final selected = _selected == index;
-    final selectedInk = AppAccessibility.readableAccentText(context, const Color(0xFFFFD26F));
     return SizedBox(
       height: size,
       child: Padding(
         padding: EdgeInsets.all(size * 0.045),
         child: Ink(
-          decoration: BoxDecoration(
-            color: highContrast ? Colors.black : AppEventPalette.neutralInk(const Color(0xFF382349)),
-            borderRadius: BorderRadius.circular(widget.connectFour ? size / 2 : 8),
-            border: Border.all(
-              color: selected ? selectedInk : highContrast ? AppEventPalette.uiWhite : AppEventPalette.neutralInk(Colors.white38),
-              width: selected ? 3 : 1
-            )
+          decoration: ShapeDecoration(
+            color: VersusTileStyle.faceDownColor(context),
+            shape: VersusTileStyle.shape(context,
+              radius: widget.connectFour ? size / 2 : 10,
+              selected: selected)
           ),
           child: owner == null ? null : Center(
             child: FittedBox(
+              fit: BoxFit.scaleDown,
               child: Text(_marks[owner], style: _markStyle(context, owner, math.min(size * 0.62, LayoutMetrics.font(context, 42))))
             )
           )

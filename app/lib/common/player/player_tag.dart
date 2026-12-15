@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart' show kDebugMode;
 import '../platform_configuration.dart';
 import '../layout_metrics.dart';
 import '../event_theme.dart';
+import '../app_accessibility.dart';
 
 import '../../top_bar/audio/app_audio_controller.dart';
 
@@ -30,7 +31,7 @@ class PlayerTag extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final remove = onRemove;
-    final duration = !managedDrag || MediaQuery.disableAnimationsOf(context) ? Duration.zero : const Duration(milliseconds: 150);
+    final duration = !managedDrag || AppAccessibility.reduceMotion(context) ? Duration.zero : const Duration(milliseconds: 150);
     return PlayerLinkTag(name: playerName, managedDrag: managedDrag, previewActive: previewActive, previewTone: previewTone,
       builder: (linkedBackground, linkedForeground) => AnimatedContainer(
       duration: duration,
@@ -98,7 +99,14 @@ class PlayerTag extends StatelessWidget {
                 )
               )
             else
-              GestureDetector(
+              Semantics(
+                label: '${MaterialLocalizations.of(context).deleteButtonTooltip}: $playerName',
+                button: true,
+                onTap: () {
+                  AppAudioController.instance.playTick();
+                  remove();
+                },
+                child: ExcludeSemantics(child: GestureDetector(
                 onTap: () {
                   AppAudioController.instance.playTick();
                   remove();
@@ -124,7 +132,7 @@ class PlayerTag extends StatelessWidget {
                         : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF6B6B)))
                   )
                 )
-              )
+              )))
           ]
         ]
       )

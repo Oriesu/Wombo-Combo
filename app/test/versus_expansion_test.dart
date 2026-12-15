@@ -6,6 +6,7 @@ import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_progress.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_remote_progress.dart';
 import 'package:wombo_combo_test_target/achievements/cloud_progress.dart';
+import 'package:wombo_combo_test_target/common/app_accessibility.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_indices.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_keys.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_secret_sum_screen.dart';
@@ -67,11 +68,13 @@ void main() {
         await tester.tap(finder);
         await tester.pumpAndSettle();
       }
-      final chips = find.byType(ChoiceChip);
+      final chips = find.byWidgetPredicate((widget) =>
+        widget is AccessibleTapTarget && widget.key is ValueKey<String> &&
+        (widget.key as ValueKey<String>).value.startsWith('secret-choice-'));
       await tap(find.text('Start'));
       Future<void> choose(int number, int guess) async {
         expect(chips, findsNWidgets(8));
-        expect(tester.widgetList<ChoiceChip>(chips).every((chip) => !chip.selected), isTrue);
+        expect(tester.widgetList<AccessibleTapTarget>(chips).every((chip) => chip.selected != true), isTrue);
         await tap(chips.at(number - 1));
         await tap(chips.at(guess + 1));
         await tap(find.text('Confirm'));

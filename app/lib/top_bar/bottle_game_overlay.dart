@@ -163,6 +163,25 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
     ));
   }
 
+  // A single activation provides the same game result for players who
+  // cannot perform a circular drag (screen readers, switch and keyboard).
+  void _spinWithoutDrag() {
+    if (_pointer != null) return;
+    _controller.stop();
+    final random = math.Random();
+    GameStatistics.instance.bottleSpin();
+    if (AppAccessibility.reduceMotion(context)) {
+      setState(() => _angle = random.nextDouble() * _turn);
+      return;
+    }
+    final velocity = (random.nextBool() ? 1.0 : -1.0) * (18 + random.nextDouble() * 18);
+    _controller.value = _angle;
+    _controller.animateWith(FrictionSimulation(
+      0.28, _angle, velocity,
+      tolerance: const Tolerance(distance: 0.001, velocity: 0.04)
+    ));
+  }
+
   void _cancel(PointerCancelEvent event) {
     if (_pointer != event.pointer) return;
     _pointer = null;
@@ -238,8 +257,14 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
                   const SizedBox(height: 8),
                   Flexible(child: LayoutBuilder(builder: (context, constraints) {
                     final size = math.min(constraints.maxWidth, constraints.maxHeight);
-                    return _bottle(size);
-                  }))
+                    return ExcludeSemantics(child: _bottle(size));
+                  })),
+                  const SizedBox(height: 8),
+                  GameActionButton(
+                    onPressed: _spinWithoutDrag,
+                    style: GameActionButton.actionStyle(context, minimumSize: const Size(48, 48)),
+                    child: Text(context.l10n.versusText('start'), textAlign: TextAlign.center)
+                  )
                 ]
               )
             )

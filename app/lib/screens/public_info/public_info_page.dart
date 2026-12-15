@@ -163,17 +163,19 @@ class PublicInfoScreen extends StatelessWidget {
       'Unlock Reorder players (0 points), Choose an avatar (50), Game statistics (100), Spin the Bottle (150), '
       'Fortune Wheel (200) or Link players (250) to enable the corresponding feature.'),
     _section(theme, 'Reorder players and select avatars',
-      'In the player list, press and hold a player tag and drag it to the desired position. To change an avatar after unlocking '
+      'In the player list, press and hold a player tag and drag it to the desired position, or use the available screen-reader '
+      'reorder actions. To change an avatar after unlocking '
       'manual selection, tap a registered player name or picture and choose an owned avatar.'),
     _section(theme, 'Game statistics',
       'After unlocking statistics, open the menu at the right of the top bar and choose Game statistics. Expand the sections '
       'for overall progress, game activity and group activity. Counters are recorded locally even before unlocking the dashboard.'),
     _section(theme, 'Spin the Bottle and Fortune Wheel',
-      'Open the corresponding icon in the top bar after unlocking it. Drag and release the bottle to spin it; no registered '
+      'Open the corresponding icon in the top bar after unlocking it. Drag and release the bottle or use Start to spin it; no registered '
       'players are required. The Fortune Wheel needs at least two registered players: open it and use its spin button.'),
     _section(theme, 'Link players',
       'After unlocking player linking, press and hold a player tag, drag it over another player, pause briefly and release '
-      'to link the pair. Repeat on the same pair to unlink them. Each player can have one partner.'),
+      'to link the pair. Repeat on the same pair to unlink them. Screen-reader custom actions also allow linking eligible players. '
+      'Each player can have one partner.'),
     _section(theme, 'Account services',
       'Local progress is available without signing in. On Android or Android Legacy, open Achievements to access the separate '
       'Play Games controls. If the native list fails to open, use the explicit sign-in option when offered. Avoid repeated '
@@ -299,15 +301,17 @@ class PublicInfoScreen extends StatelessWidget {
       'Complete runtime testing with these technologies is still required.'),
     _section(theme, 'Games, statistics and shop tutorials',
       'Memory announces card states and revealed pairs. The line games expose cell or column actions, Brisca labels its cards, '
-      'and Secret Sum provides a private handoff between players. Statistics use scrollable sections. Recorded shop tutorials '
+      'and Secret Sum provides labeled numeric choices and a private handoff between players. The line-game cells and face-down '
+      'Memory cards share their surface styling. Statistics adapt their metric layout at larger text sizes. Roster reordering and '
+      'linking expose screen-reader custom actions, and the bottle has a non-drag spin button. Recorded shop tutorials '
       'are replaced with static icons when reduced motion is enabled. Written directions for the six shop features are available '
       'on the Support page; these directions do not replace equivalent accessible controls in the games.', [
         _link('Shop feature instructions', PublicInfoPage.support.path)
       ]),
     _section(theme, 'Known barriers',
       'Timed, reflex, visual-search, precision and simultaneous-interaction games may lack equivalent nonvisual, untimed or '
-      'single-switch alternatives. Drag-and-drop roster management, spatial board navigation and the bottle-spinning gesture '
-      'may also present barriers. '
+      'single-switch alternatives. Roster custom actions, spatial board navigation and the bottle outcome still require testing with '
+      'assistive technology. Nonvisual feedback about the bottle orientation is not guaranteed. '
       'Screen readers may speak secret words or cards after they are revealed. '
       'Physical and social challenges may require abilities beyond the interface.'),
     _section(theme, 'Evaluation',

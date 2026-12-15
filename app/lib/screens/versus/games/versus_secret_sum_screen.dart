@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
 
 import '../../../common/event_theme.dart';
+import '../../../common/app_accessibility.dart';
+import '../../../common/layout_metrics.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/screen_components.dart';
 import '../versus_game_frame.dart';
 import '../versus_text.dart';
+import 'versus_tile_style.dart';
 
 class VersusSecretSumScreen extends StatefulWidget {
   const VersusSecretSumScreen({super.key, required this.players, required this.onNext, required this.onBack});
@@ -40,15 +43,35 @@ class _SecretSumState extends State<VersusSecretSumScreen> {
     return difference == 0 ? text.value('draw') : text.winner(widget.players[difference < 0 ? 0 : 1]);
   }
 
-  Widget _picker(String label, int first, int last, int? selected, ValueChanged<int> choose) => Column(
-    children: [
-      Text(label, textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white))),
-      Wrap(alignment: WrapAlignment.center, spacing: 6, children: [
+  Widget _picker(String label, int first, int last, int? selected, ValueChanged<int> choose) {
+    final fill = VersusTileStyle.faceDownColor(context);
+    final ink = VersusTileStyle.readableOn(fill, AppEventPalette.uiWhite);
+    return Column(children: [
+      Semantics(header: true, child: Text(label, textAlign: TextAlign.center,
+        style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white),
+          fontSize: LayoutMetrics.font(context, 16)))),
+      Wrap(alignment: WrapAlignment.center, spacing: 6, runSpacing: 6, children: [
         for (var value = first; value <= last; value++)
-          ChoiceChip(label: Text('$value'), selected: selected == value, onSelected: (_) => choose(value))
+          AccessibleTapTarget(
+            key: ValueKey('secret-choice-$label-$value'),
+            label: '$label: $value', selected: selected == value,
+            onTap: () => choose(value),
+            child: ConstrainedBox(
+              constraints: AppAccessibility.tapTarget,
+              child: Material(
+                color: fill, shape: VersusTileStyle.shape(context, selected: selected == value),
+                clipBehavior: Clip.antiAlias,
+                child: InkWell(onTap: () => choose(value),
+                  child: Padding(padding: const EdgeInsets.all(12),
+                    child: Text('$value', textAlign: TextAlign.center,
+                      style: TextStyle(color: ink, fontWeight: FontWeight.w700,
+                        fontSize: LayoutMetrics.font(context, 16)))))
+              )
+            )
+          )
       ])
-    ]
-  );
+    ]);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -56,7 +79,7 @@ class _SecretSumState extends State<VersusSecretSumScreen> {
     final intro = _stage == _Stage.intro;
     final finished = _stage == _Stage.finished;
     final sum = finished ? _choices.first.number + _choices.last.number : 0;
-    final style = TextStyle(color: AppEventPalette.lightTextColor(Colors.white), fontSize: 18);
+    final style = TextStyle(color: AppEventPalette.lightTextColor(Colors.white), fontSize: LayoutMetrics.font(context, 18));
     return VersusGameFrame(
       title: text.value('secretSum'), players: widget.players, onBack: widget.onBack,
       showTitle: intro, showPlayers: intro, showBetPrompt: intro, showContent: !intro,
@@ -68,15 +91,17 @@ class _SecretSumState extends State<VersusSecretSumScreen> {
         if (_stage == _Stage.handoff) ...[
           PlayerName(widget.players.last, prefix: '${text.value('higherPass')} ', textAlign: TextAlign.center, style: style),
           const SizedBox(height: 12),
-          ElevatedButton(onPressed: () => setState(() => _stage = _Stage.choosing), child: Text(text.value('start')))
+          GameActionButton(onPressed: () => setState(() => _stage = _Stage.choosing),
+            style: GameActionButton.versusStyle(context, player: _choices.length),
+            child: Text(text.value('start'), textAlign: TextAlign.center))
         ] else if (_stage == _Stage.choosing) ...[
           _picker(text.value('secretNumber'), 1, 3, _number, (n) => setState(() => _number = n)),
           const SizedBox(height: 12),
           _picker(text.value('totalGuess'), 2, 6, _guess, (n) => setState(() => _guess = n)),
           const SizedBox(height: 12),
-          ElevatedButton(
+          GameActionButton(
             onPressed: _number != null && _guess != null ? _confirm : null,
-            style: GameActionButton.actionStyle(context, tone: LightButtonTone.forPlayer(_choices.length)),
+            style: GameActionButton.versusStyle(context, player: _choices.length),
             child: Text(text.value('confirmChoice'))
           )
         ] else if (finished) ...[

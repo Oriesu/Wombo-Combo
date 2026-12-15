@@ -5,6 +5,7 @@ import '../achievements/achievement_service.dart';
 import '../achievements/game_statistics.dart';
 import '../achievements/reward_shop.dart';
 import '../common/event_theme.dart';
+import '../common/app_accessibility.dart';
 import '../common/layout_metrics.dart';
 import '../common/platform_configuration.dart';
 import '../common/screen_components.dart';
@@ -57,21 +58,34 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
   Widget _metric(String label, String value, {double? fraction}) {
     final ink = AppEventPalette.headingColor;
     final accent = AppEventPalette.overlayAccent(context);
-    return Padding(padding: const EdgeInsets.symmetric(vertical: 7), child: Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Row(children: [
-          Expanded(child: Text(label, style: TextStyle(color: ink))),
-          const SizedBox(width: 10),
-          Text(value, style: TextStyle(color: ink, fontWeight: FontWeight.w700))
-        ]),
-        if (fraction != null) ...[
-          const SizedBox(height: 5),
-          LinearProgressIndicator(value: fraction.clamp(0.0, 1.0).toDouble(),
-            color: accent, backgroundColor: ink.withValues(alpha: 0.18), minHeight: 6,
-            borderRadius: BorderRadius.circular(4))
-        ]
-      ]
-    ));
+    final labelStyle = TextStyle(color: ink, fontSize: LayoutMetrics.font(context, 15));
+    final valueStyle = labelStyle.copyWith(fontWeight: FontWeight.w700);
+    final labelWidget = Text(label, style: labelStyle);
+    final valueWidget = Text(value, style: valueStyle);
+    return Semantics(container: true, label: '$label: $value',
+      child: ExcludeSemantics(child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 7), child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            LayoutBuilder(builder: (context, constraints) =>
+              AppAccessibility.largeText(context) || constraints.maxWidth < 220
+                  ? Column(crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [labelWidget, valueWidget])
+                  : Row(children: [
+                      Expanded(child: labelWidget),
+                      const SizedBox(width: 10),
+                      Flexible(child: Align(alignment: AlignmentDirectional.centerEnd,
+                        child: valueWidget))
+                    ])),
+            if (fraction != null) ...[
+              const SizedBox(height: 5),
+              LinearProgressIndicator(value: fraction.clamp(0.0, 1.0).toDouble(),
+                color: accent, backgroundColor: ink.withValues(alpha: 0.18), minHeight: 6,
+                borderRadius: BorderRadius.circular(4))
+            ]
+          ]
+        )
+      ))
+    );
   }
 
   Widget _section(String title, List<Widget> children, {bool expanded = true}) => Padding(
@@ -90,7 +104,7 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
       childrenPadding: const EdgeInsets.fromLTRB(4, 0, 4, 8),
       textColor: ink, collapsedTextColor: ink, iconColor: ink, collapsedIconColor: ink,
       title: Semantics(header: true, child: Text(title,
-        style: TextStyle(fontWeight: FontWeight.w700, fontSize: section ? 19 : 16))),
+        style: TextStyle(fontWeight: FontWeight.w700, fontSize: LayoutMetrics.font(context, section ? 19 : 16)))),
       children: children
     );
   }
@@ -106,13 +120,19 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
     final images = service.ownedImages.length;
     final fraction = service.gameProgressFraction(rewards.progress);
     return _section(labels[0], [
-      Center(child: SizedBox.square(dimension: 104, child: Stack(alignment: Alignment.center, children: [
-        SizedBox.expand(child: CircularProgressIndicator(value: fraction, strokeWidth: 9,
-          color: AppEventPalette.overlayAccent(context),
-          backgroundColor: AppEventPalette.headingColor.withValues(alpha: 0.15))),
-        Text('${(fraction * 100).round()}%', style: TextStyle(color: AppEventPalette.headingColor,
-          fontSize: 24, fontWeight: FontWeight.w800))
-      ]))),
+      Center(child: Semantics(
+        label: labels[0], value: '${(fraction * 100).round()}%',
+        child: ExcludeSemantics(child: SizedBox.square(dimension: 104,
+          child: Stack(alignment: Alignment.center, children: [
+            SizedBox.expand(child: CircularProgressIndicator(value: fraction, strokeWidth: 9,
+              color: AppEventPalette.overlayAccent(context),
+              backgroundColor: AppEventPalette.headingColor.withValues(alpha: 0.15))),
+            Padding(padding: const EdgeInsets.all(14), child: FittedBox(fit: BoxFit.scaleDown,
+              child: Text('${(fraction * 100).round()}%', style: TextStyle(color: AppEventPalette.headingColor,
+                fontSize: LayoutMetrics.font(context, 24), fontWeight: FontWeight.w800))))
+          ])
+        ))
+      )),
       const SizedBox(height: 12),
       _metric(context.l10n.achievementsTitle, '$completed / ${achievementEntries.length}', fraction: completed / achievementEntries.length),
       _metric(context.l10n.shopText('features'), '$mechanics / ${RewardShop.mechanics.length}', fraction: mechanics / RewardShop.mechanics.length),
@@ -230,7 +250,7 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
                 else const Center(child: CircularProgressIndicator()),
                 _activity(counts),
                 _group(counts),
-                Text(labels[14], textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.headingColor, fontSize: 12))
+                Text(labels[14], textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.headingColor, fontSize: LayoutMetrics.font(context, 12)))
               ]);
             })
           );
