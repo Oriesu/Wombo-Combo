@@ -76,7 +76,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
   static const _releaseTimeout = Duration(milliseconds: 120);
   late final AnimationController _controller;
   final _samples = <(Duration, double)>[];
-  double _angle = 0;
+  final _angle = ValueNotifier<double>(0);
   double _dragTravel = 0;
   double? _lastPointerAngle;
   int? _pointer;
@@ -85,13 +85,13 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
   void initState() {
     super.initState();
     _controller = AnimationController.unbounded(vsync: this)
-      ..addListener(() => setState(() => _angle = _controller.value))
+      ..addListener(() => _angle.value = _controller.value)
       ..addStatusListener((status) {
         if (status == AnimationStatus.completed && _pointer == null) _finish();
       });
   }
 
-  void _finish() => setState(() => _angle %= _turn);
+  void _finish() => _angle.value %= _turn;
 
   double? _pointerAngle(Offset position, double size) {
     final vector = position - Offset(size / 2, size / 2);
@@ -101,7 +101,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
   }
 
   void _record(Duration time) {
-    _samples.add((time, _angle));
+    _samples.add((time, _angle.value));
     while (_samples.length > 2 && time - _samples[1].$1 > _velocityWindow) {
       _samples.removeAt(0);
     }
@@ -129,7 +129,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
     }
     final delta = (next - previous + math.pi) % _turn - math.pi;
     _dragTravel += delta.abs();
-    setState(() => _angle += delta);
+    _angle.value += delta;
     _record(event.timeStamp);
   }
 
@@ -156,11 +156,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
       _finish();
       return;
     }
-    _controller.value = _angle;
-    _controller.animateWith(FrictionSimulation(
-      0.28, _angle, velocity,
-      tolerance: const Tolerance(distance: 0.001, velocity: 0.04)
-    ));
+    _animateSpin(velocity);
   }
 
   // A single activation provides the same game result for players who
@@ -171,14 +167,18 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
     final random = math.Random();
     GameStatistics.instance.bottleSpin();
     if (AppAccessibility.reduceMotion(context)) {
-      setState(() => _angle = random.nextDouble() * _turn);
+      _angle.value = random.nextDouble() * _turn;
       return;
     }
     final velocity = (random.nextBool() ? 1.0 : -1.0) * (18 + random.nextDouble() * 18);
-    _controller.value = _angle;
+    _animateSpin(velocity);
+  }
+
+  void _animateSpin(double velocity) {
+    final start = _angle.value;
+    _controller.value = start;
     _controller.animateWith(FrictionSimulation(
-      0.28, _angle, velocity,
-      tolerance: const Tolerance(distance: 0.001, velocity: 0.04)
+      0.28, start, velocity, tolerance: const Tolerance(distance: 0.001, velocity: 0.04)
     ));
   }
 
@@ -193,6 +193,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
   @override
   void dispose() {
     _controller.dispose();
+    _angle.dispose();
     super.dispose();
   }
 
@@ -207,13 +208,14 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
       onPointerCancel: _cancel,
       child: SizedBox.square(
         dimension: size,
-        child: Center(child: Transform.rotate(
-          angle: _angle,
-          child: IgnorePointer(child: SizedBox.square(
+        child: Center(child: ValueListenableBuilder<double>(
+          valueListenable: _angle,
+          builder: (context, angle, child) => Transform.rotate(angle: angle, child: child),
+          child: IgnorePointer(child: RepaintBoundary(child: SizedBox.square(
             dimension: size * 0.88,
             child: Image.asset('assets/icons/bottle_game.webp', fit: BoxFit.contain,
               errorBuilder: (context, error, stackTrace) => BottleGraphic(size: size * 0.88, color: accent))
-          ))
+          )))
         ))
       )
     );
