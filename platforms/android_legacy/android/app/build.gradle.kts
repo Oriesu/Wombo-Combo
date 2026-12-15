@@ -41,8 +41,8 @@ android {
         minSdk = flutter.minSdkVersion
         maxSdk = 23
         targetSdk = 36
-        versionCode = 101
-        versionName = "3.1.7"
+        versionCode = 103
+        versionName = "3.1.9"
     }
 
     signingConfigs {
