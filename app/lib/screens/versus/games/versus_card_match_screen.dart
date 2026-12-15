@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import '../../../common/player/player_name.dart';
 
 import '../../../common/app_accessibility.dart';
+import '../../../common/app_assets.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/seasonal_cards.dart';
@@ -234,6 +235,7 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
           borderRadius: BorderRadius.circular(7),
           child: Image.asset(
             card.assetPath,
+            cacheHeight: assetDecodeExtent(width / 0.714, MediaQuery.devicePixelRatioOf(context)),
             fit: BoxFit.contain,
             filterQuality: FilterQuality.high,
             excludeFromSemantics: true,
