@@ -83,12 +83,12 @@ void main() {
     ))));
     await tester.ensureVisible(find.text('Start'));
     await tester.tap(find.text('Start'));
-    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 16));
     for (final player in [0, 1]) {
       final button = find.byKey(ValueKey('tap-race-player-$player'));
       await tester.ensureVisible(button);
       await tester.tap(button);
-      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 16));
       expect(tester.getSize(button).height, greaterThanOrEqualTo(48));
     }
     await tester.pumpWidget(const SizedBox.shrink());

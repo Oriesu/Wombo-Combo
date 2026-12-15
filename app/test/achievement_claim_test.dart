@@ -310,7 +310,18 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.byIcon(Icons.arrow_back));
     await tester.pumpAndSettle();
-    expect(find.byKey(const ValueKey('trophy-pending-dot')), findsNothing);
+    final trophyDot = find.byKey(const ValueKey('trophy-pending-dot'));
+    if (RewardShop.available('gift', DateTime.now()) && !service.owns('gift')) {
+      expect(trophyDot, findsOneWidget);
+      expect(service.hasFreeShopOffer, isTrue);
+      final balance = (await service.rewards).points;
+      await service.purchase('gift');
+      await tester.pumpAndSettle();
+      expect(service.owns('gift'), isTrue);
+      expect((await service.rewards).points, balance);
+    }
+    expect(service.hasFreeShopOffer, isFalse);
+    expect(trophyDot, findsNothing);
     final anaTag = find.byKey(const ValueKey('link-player-Ana'));
     final beaTag = find.byKey(const ValueKey('link-player-Bea'));
     Future<void> dragPlayer(Finder source, Finder target) async {
