@@ -2,7 +2,7 @@ import unittest
 
 from scripts.achievements.sync_game_center import (
   ACHIEVEMENTS, VERSIONS, LOCALIZATIONS, GOOGLE_POINTS, LOCALES, RETIRED_ACHIEVEMENTS, allocate_points, achievement_payload,
-  localization_payload, desired_catalog, build_plan, fit_title, fit_text, title_size, description_size, unique_title
+  localization_payload, desired_catalog, build_plan, apply_plan, fit_title, fit_text, title_size, description_size, unique_title
 )
 
 
@@ -77,6 +77,71 @@ class GameCenterTest(unittest.TestCase):
       with self.assertRaisesRegex(RuntimeError, "archive or remove"):
         build_plan(Remote(key, False), "detail", {})
       self.assertEqual(build_plan(Remote(key, True), "detail", {}), [])
+
+  def test_completion_texts_accept_withdrawn_versions_and_recheck_before_writing(self):
+    key = "minigame_explorer"
+    desired = {key: {"points": 18, "localizations": {"es-ES": {
+      "name": "Canonical title", "beforeEarnedDescription": "Juega a todos los minijuegos.",
+      "afterEarnedDescription": "Juega a todos los minijuegos."
+    }}}}
+
+    class Remote:
+      def __init__(self, state):
+        self.state = state
+        self.writes = []
+        self.achievement = {"id": "achievement", "attributes": {"vendorIdentifier": key,
+          "referenceName": key, "points": 18, "repeatable": False, "showBeforeEarned": True}}
+      def list(self, path, params=None):
+        if path.endswith("/gameCenterAchievementsV2"):
+          return [self.achievement]
+        if path.endswith("/versions"):
+          return [{"id": "version", "attributes": {"version": 1, "state": self.state}}]
+        if path.endswith("/localizations"):
+          return [{"id": "localization", "attributes": {"locale": "es-ES", "name": "Existing title",
+            "beforeEarnedDescription": "Old description", "afterEarnedDescription": "Old description"}}]
+        raise AssertionError(path)
+      def get(self, path):
+        return self.achievement
+      def patch(self, path, data):
+        self.writes.append((path, data))
+      def post(self, path, data):
+        raise AssertionError("Unexpected creation")
+
+    for state in ("PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED"):
+      api = Remote(state)
+      plan = build_plan(api, "detail", desired, completion_only=True)
+      self.assertEqual(len(plan), 1)
+      self.assertEqual(api.writes, [])
+      apply_plan(api, "detail", desired, plan)
+      self.assertEqual(api.writes, [(f"/v2/{LOCALIZATIONS}/localization", {"data": {
+        "type": LOCALIZATIONS, "id": "localization", "attributes": {
+          "beforeEarnedDescription": "Juega a todos los minijuegos.",
+          "afterEarnedDescription": "Juega a todos los minijuegos."
+        }
+      }})])
+    for state in ("WAITING_FOR_REVIEW", "IN_REVIEW", "APPROVED", "UNKNOWN"):
+      api = Remote(state)
+      with self.assertRaisesRegex(RuntimeError, state):
+        build_plan(api, "detail", desired, completion_only=True)
+      self.assertEqual(api.writes, [])
+      api.state = "DEVELOPER_REJECTED"
+      plan = build_plan(api, "detail", desired, completion_only=True)
+      api.state = state
+      with self.assertRaisesRegex(RuntimeError, state):
+        apply_plan(api, "detail", desired, plan)
+      self.assertEqual(api.writes, [])
+
+  def test_withdrawn_version_does_not_relax_achievement_property_protection(self):
+    key = "minigame_explorer"
+    class Remote:
+      def list(self, path, params=None):
+        if path.endswith("/gameCenterAchievementsV2"):
+          return [{"id": "achievement", "attributes": {"vendorIdentifier": key, "points": 18}}]
+        if path.endswith("/versions"):
+          return [{"id": "version", "attributes": {"version": 1, "state": "DEVELOPER_REJECTED"}}]
+        return []
+    with self.assertRaisesRegex(RuntimeError, "properties requires manual review"):
+      build_plan(Remote(), "detail", {key: {"points": 19, "localizations": {}}})
 
 
 if __name__ == "__main__":

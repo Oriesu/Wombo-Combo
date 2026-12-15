@@ -15,6 +15,7 @@ ACHIEVEMENTS = "gameCenterAchievements"
 VERSIONS = "gameCenterAchievementVersions"
 LOCALIZATIONS = "gameCenterAchievementLocalizations"
 DRAFT = "PREPARE_FOR_SUBMISSION"
+EDITABLE_TEXT_STATES = {DRAFT, "DEVELOPER_REJECTED"}
 BUDGET = 1000
 MAX_POINTS = 100
 RETIRED_ACHIEVEMENTS = {"wombo_combo_bottoms_up", "wombo_combo_rulebook"}
@@ -360,8 +361,9 @@ def build_plan(api, detail, desired, completion_only=False):
     editable = version is not None and version["attributes"]["state"] == DRAFT
     if fields and (not editable or any(v["attributes"]["state"] != DRAFT for v in versions)):
       raise RuntimeError(f"{key}: changing existing non-draft achievement properties requires manual review")
-    if texts and version is not None and not editable:
-      raise RuntimeError(f"{key}: create an editable draft version in App Store Connect before updating texts")
+    if texts and version is not None and version["attributes"]["state"] not in EDITABLE_TEXT_STATES:
+      raise RuntimeError(f"{key}: create an editable draft version in App Store Connect before updating texts "
+                         f"(current state: {version['attributes']['state']})")
     if fields or texts or version is None:
       plan.append((key, "update", existing, version, fields, texts))
     else:
@@ -399,8 +401,8 @@ def apply_plan(api, detail, desired, plan):
       version = api.post(f"/v2/{VERSIONS}", {
         "data": {"type": VERSIONS, "relationships": {"achievement": relationship(ACHIEVEMENTS, existing["id"])}}
       })
-    if version["attributes"]["state"] != DRAFT:
-      raise RuntimeError(f"{key}: version no longer editable")
+    if version["attributes"]["state"] not in EDITABLE_TEXT_STATES:
+      raise RuntimeError(f"{key}: version no longer editable (current state: {version['attributes']['state']})")
     current = localizations_for(api, version)
     for locale, values in texts.items():
       record = current.get(locale)
