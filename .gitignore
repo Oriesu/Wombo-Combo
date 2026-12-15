@@ -149,3 +149,17 @@ key.properties
 
 # Kotlin local caches
 .kotlin/
+
+# Obsolete pre-refactor Flutter projects
+/wombo_combo_ios/
+
+# Generated iOS and Xcode files (including legacy project layouts)
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Runner/GeneratedPluginRegistrant.h
+**/ios/Runner/GeneratedPluginRegistrant.m
+xcuserdata/
