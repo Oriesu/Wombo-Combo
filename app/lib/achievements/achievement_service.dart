@@ -81,8 +81,30 @@ class AchievementService extends ChangeNotifier {
     final icons = ownedImages;
     final saved = _prefs?.getString('avatar:$name');
     final chosen = RewardShop.legacyEggs.contains(saved) ? 'bunny' : saved;
-    return RewardShop.image(chosen != null && icons.contains(chosen) ? chosen : icons[index % icons.length]);
+    final automatic = _prefs?.getString('avatar_default:$name');
+    final fallback = automatic != null && icons.contains(automatic) ? automatic : icons[index % icons.length];
+    return RewardShop.image(chosen != null && icons.contains(chosen) ? chosen : fallback);
   }
+
+  /// Keep automatic avatars with their players when roster indices change.
+  /// Manual choices retain precedence and are still managed by cloud progress.
+  void rememberDefaultPlayerAvatars(List<String> players) {
+    final prefs = _prefs;
+    if (prefs == null) return;
+    final icons = ownedImages;
+    for (var index = 0; index < players.length; index++) {
+      final key = 'avatar_default:${players[index]}';
+      if (icons.contains(prefs.getString(key))) continue;
+      // SharedPreferences updates its in-memory cache before persisting, so
+      // listeners of the reordered roster immediately see the same avatars.
+      unawaited(prefs.setString(key, icons[index % icons.length]).then<void>((saved) {
+        if (!saved) debugPrint('Automatic player avatar could not be saved');
+      }).catchError((Object error) {
+        debugPrint('Automatic player avatar could not be saved: ${error.runtimeType}');
+      }));
+    }
+  }
+
   Future<void> selectIcon(String player, String id) => _enqueue(() async {
     await _ensureInitialized();
     if (!owns(RewardShop.manual) || !ownedImages.contains(id)) return;
