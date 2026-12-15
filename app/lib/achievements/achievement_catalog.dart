@@ -1,5 +1,6 @@
 import '../common/drinking_prompts.dart';
 import '../data/prompt_pool_keys.dart';
+import '../data/main_game_mode.dart';
 import '../screens/versus/versus_challenge.dart';
 
 abstract final class AchievementKeys {
@@ -84,14 +85,14 @@ enum GenericAchievementMode {
 
 extension GenericAchievementModeKey on GenericAchievementMode {
   String get storageKey => switch (this) {
-    GenericAchievementMode.neverHaveIEver => 'never_have_i_ever',
-    GenericAchievementMode.mostLikely => 'most_likely',
-    GenericAchievementMode.terribleDecisions => 'terrible_decisions',
-    GenericAchievementMode.truthOrDare => 'truth_or_dare',
-    GenericAchievementMode.oneTwoThree => 'one_two_three',
-    GenericAchievementMode.teamChallenges => 'team_challenges',
-    GenericAchievementMode.impostor => 'impostor',
-    GenericAchievementMode.versus => 'versus'
+    GenericAchievementMode.neverHaveIEver => MainGameMode.neverHaveIEver.storageKey,
+    GenericAchievementMode.mostLikely => MainGameMode.mostLikely.storageKey,
+    GenericAchievementMode.terribleDecisions => MainGameMode.terribleDecisions.storageKey,
+    GenericAchievementMode.truthOrDare => MainGameMode.truthOrDare.storageKey,
+    GenericAchievementMode.oneTwoThree => MainGameMode.oneTwoThree.storageKey,
+    GenericAchievementMode.teamChallenges => MainGameMode.teamChallenges.storageKey,
+    GenericAchievementMode.impostor => MainGameMode.impostor.storageKey,
+    GenericAchievementMode.versus => MainGameMode.versus.storageKey
   };
 
   String get achievementKey => switch (this) {
@@ -209,8 +210,13 @@ class AchievementRules {
       }
     }
 
-    if (legacyExplorerUnlocked || (womboPlayed && roulettePlayed && horseRacePlayed &&
-        GenericAchievementMode.values.every((mode) => playedModes.contains(mode.storageKey)))) {
+    final played = <String>{
+      ...playedModes,
+      if (womboPlayed) MainGameMode.womboCombo.storageKey,
+      if (roulettePlayed) MainGameMode.roulette.storageKey,
+      if (horseRacePlayed) MainGameMode.horseRace.storageKey
+    };
+    if (legacyExplorerUnlocked || MainGameMode.values.every((mode) => played.contains(mode.storageKey))) {
       update.unlock.add(AchievementKeys.genericAllPlayed);
     }
 

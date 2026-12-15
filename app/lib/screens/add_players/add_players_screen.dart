@@ -6,6 +6,7 @@ import '../../common/layout_metrics.dart';
 import '../../common/drinking_prompts.dart';
 import '../../common/platform_configuration.dart';
 import '../../data/game_data.dart';
+import '../../data/main_game_mode.dart';
 import '../../l10n/app_locale_scope.dart';
 import '../../common/horizontal_scroll_region.dart';
 import '../../common/app_accessibility.dart';
@@ -248,47 +249,47 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
     }
   }
 
-  void startGame(String gameType, PlayersProvider playersProvider) {
+  void startGame(MainGameMode gameType, PlayersProvider playersProvider) {
     if (!_consentManager.gameInteractionAllowed) return;
 
     final players = playersProvider.players;
 
     switch (gameType) {
-      case 'yo-nunca':
+      case MainGameMode.neverHaveIEver:
         _startGameWithTransition(const SimplePromptScreen(game: SimplePromptGame.yoNunca));
       break;
-      case 'wombo-combo':
+      case MainGameMode.womboCombo:
         if (includesDrinkingPrompts) {
           unawaited(_chooseBoard(players));
         } else {
           _startGameWithTransition(WomboComboScreen(players: List<String>.of(players), withAlcohol: false));
         }
       break;
-      case 'impostor':
+      case MainGameMode.impostor:
         _startGameWithTransition(ImpostorScreen(players: List<String>.of(players)));
       break;
-      case 'quien-mas-probable':
+      case MainGameMode.mostLikely:
         _startGameWithTransition(const SimplePromptScreen(game: SimplePromptGame.quienMasProbable));
       break;
-      case 'verdad-reto':
+      case MainGameMode.truthOrDare:
         _startGameWithTransition(SimplePromptScreen(game: SimplePromptGame.verdadReto, players: players));
       break;
-      case 'ruleta':
+      case MainGameMode.roulette:
         unawaited(_chooseRoulette(players));
       break;
-      case 'terribles-decisiones':
+      case MainGameMode.terribleDecisions:
         _startGameWithTransition(const SimplePromptScreen(game: SimplePromptGame.terriblesDecisiones));
       break;
-      case '123':
+      case MainGameMode.oneTwoThree:
         _startGameWithTransition(SimplePromptScreen(game: SimplePromptGame.oneTwoThree, players: players));
       break;
-      case 'versus':
+      case MainGameMode.versus:
         _startGameWithTransition(VersusScreen(players: List<String>.of(players)));
       break;
-      case 'equipos':
+      case MainGameMode.teamChallenges:
         _startGameWithTransition(SimplePromptScreen(game: SimplePromptGame.equipos, players: players));
       break;
-      case 'caballos':
+      case MainGameMode.horseRace:
         _startGameWithTransition(CaballosScreen(players: players));
       break;
     }
@@ -344,7 +345,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
     required String iconPath,
     required String name,
     required bool enabled,
-    required String gameType,
+    required MainGameMode gameType,
     required PlayersProvider playersProvider
   }) {
     final panelWidth = LayoutMetrics.screenWidth(context) * (1 - 2 * LayoutMetrics.outerGutter);
@@ -426,29 +427,29 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
       // Keep the original per-card proportions across six rows.
       // Scroll the page instead of squeezing cards into the visible viewport.
       final originalHeight = LayoutMetrics.gridHeight(viewportWidth, screenHeight, textScale);
-      final gamesHeight = originalHeight * 1.2;
+      final gamesHeight = originalHeight * ((MainGameMode.values.length - 1 + 1) ~/ 2 + 1) / 5;
       final gap = viewportWidth * LayoutMetrics.cardGap;
       final inset = viewportWidth * LayoutMetrics.gridInset;
 
-      final games = [
-        ('impostor', context.l10n.gameImpostor, 'impostor'),
-        ('truth_or_dare_icon', context.l10n.gameTruthDare, 'verdad-reto'),
-        ('no_way', context.l10n.gameYoNunca, 'yo-nunca'),
-        ('thinking', context.l10n.gameMostLikely, 'quien-mas-probable'),
-        ('123_icon', context.l10n.game321Drink, '123'),
-        ('teams_vs_icon', context.l10n.teams, 'equipos'),
-        ('horse_race_icon', context.l10n.gameHorseRace, 'caballos'),
-        ('ballot_box', context.l10n.gameTerribleDecisions, 'terribles-decisiones'),
-        ('versus', context.l10n.versusText('versus'), 'versus'),
-        ('casino-roulette', context.l10n.gameDrinkRoulette, 'ruleta'),
-        ('spiral', context.l10n.gameWomboCombo, 'wombo-combo')
-      ];
+      final games = MainGameMode.values.where((mode) => mode != MainGameMode.womboCombo).toList();
+      String name(MainGameMode mode) => switch (mode) {
+        MainGameMode.impostor => context.l10n.gameImpostor,
+        MainGameMode.truthOrDare => context.l10n.gameTruthDare,
+        MainGameMode.neverHaveIEver => context.l10n.gameYoNunca,
+        MainGameMode.mostLikely => context.l10n.gameMostLikely,
+        MainGameMode.oneTwoThree => context.l10n.game321Drink,
+        MainGameMode.teamChallenges => context.l10n.teams,
+        MainGameMode.horseRace => context.l10n.gameHorseRace,
+        MainGameMode.terribleDecisions => context.l10n.gameTerribleDecisions,
+        MainGameMode.versus => context.l10n.versusText('versus'),
+        MainGameMode.roulette => context.l10n.gameDrinkRoulette,
+        MainGameMode.womboCombo => context.l10n.gameWomboCombo
+      };
 
-      Widget card(int index) {
-        final (icon, name, type) = games[index];
-        return _buildGameModeCard(iconPath: 'assets/icons/$icon.webp', name: name,
-          enabled: type != 'wombo-combo' || playersProvider.players.length >= 2,
-          gameType: type, playersProvider: playersProvider);
+      Widget card(MainGameMode mode) {
+        return _buildGameModeCard(iconPath: 'assets/icons/${mode.icon}.webp', name: name(mode),
+          enabled: mode != MainGameMode.womboCombo || playersProvider.players.length >= 2,
+          gameType: mode, playersProvider: playersProvider);
       }
 
       Widget twoGameRow(Widget left, Widget right) {
@@ -466,11 +467,14 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
           radius: viewportWidth * (18 / 372),
           child: Column(
             children: [
-              for (var index = 0; index < games.length - 1; index += 2) ...[
-                twoGameRow(card(index), card(index + 1)),
+              for (var index = 0; index < games.length; index += 2) ...[
+                if (index + 1 < games.length)
+                  twoGameRow(card(games[index]), card(games[index + 1]))
+                else
+                  Expanded(child: SizedBox(width: double.infinity, child: card(games[index]))),
                 SizedBox(height: LayoutMetrics.screenH(context, 10))
               ],
-              Expanded(child: SizedBox(width: double.infinity, child: card(games.length - 1))),
+              Expanded(child: SizedBox(width: double.infinity, child: card(MainGameMode.womboCombo))),
               SizedBox(height: LayoutMetrics.screenH(context, 12)),
               Text(
                 context.l10n.adultWarning,

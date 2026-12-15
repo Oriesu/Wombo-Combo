@@ -17,6 +17,31 @@ CATALOGS = ROOT / "app/lib/l10n"
 API = "https://www.googleapis.com/games/v1configuration"
 SCOPE = "https://www.googleapis.com/auth/androidpublisher"
 FIELDS = {"name": ("achievementTitle_", 100), "description": ("achievementDescription_", 500)}
+COMPLETION_KEYS = {
+    "wombo_combo_rulebook", "team_challenge_champion", "terrible_decisions_expert",
+    "truth_seeker", "wombo_combo_geek", "most_likely_legend", "wombo_combo_bottoms_up",
+    "daredevil_all", "countdown_all", "never_all", "impostor_all",
+    "generic_all_played", "minigame_explorer",
+}
+
+
+def check_completion_descriptions():
+    """Validate direct ARB entries; regional variants inherit their parent."""
+    checked = 0
+    for folder in (CATALOGS, CATALOGS / "non_ios"):
+        for path in folder.glob("app_*.arb"):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            for key in COMPLETION_KEYS - {"countdown_all"}:
+                field = "achievementDescription_" + key
+                if field not in data:
+                    continue
+                value = data[field]
+                if not isinstance(value, str) or any(char.isdecimal() for char in value):
+                    raise ValueError(f"{path}: numeric catalog completion description: {field}")
+                checked += 1
+    # Countdown is excluded because its game name contains the digits 3, 2, 1.
+    print(f"Checked {checked} direct catalog-completion descriptions")
+
 
 
 def registry():
@@ -152,7 +177,7 @@ def validate_local_translations(keys, locales):
     return values
 
 
-def update_payload(config, values):
+def update_payload(config, values, description_only=False):
     payload = deepcopy(config)
     payload.pop("published", None)
     draft = deepcopy(draft_of(config))
@@ -167,6 +192,8 @@ def update_payload(config, values):
         for locale, fields in values.items():
             value = fields[field]
             previous = by_locale.get(locale)
+            if description_only and field == "name" and previous is not None:
+                continue
             if previous is None:
                 entries.append({"kind": "gamesConfiguration#localizedString", "locale": locale, "value": value})
                 changed.add(locale)
@@ -250,9 +277,12 @@ def main():
     parser.add_argument("--show-values", action="store_true", help="Print expected, draft and published texts for every selected locale")
     parser.add_argument("--restore-backup", type=Path, help="Restore only names and descriptions from an explicit local backup")
     parser.add_argument("--apply", action="store_true", help="Write changes as drafts; never publishes the game")
+    parser.add_argument("--completion-only", action="store_true", help="Synchronize descriptions of catalog-completion achievements only; preserve existing names")
     args = parser.parse_args()
-    if args.restore_backup and (args.locales or args.show_values or args.check_local):
+    if args.restore_backup and (args.locales or args.show_values or args.check_local or args.completion_only):
         parser.error("--restore-backup cannot be combined with --locales, --show-values or --check-local")
+    if not args.restore_backup:
+        check_completion_descriptions()
     if args.check_local:
         if args.apply or args.show_values:
             parser.error("--check-local cannot be combined with --apply or --show-values")
@@ -299,10 +329,12 @@ def main():
             values = validate_local_translations(ids, locales)
 
             def prepare(config, key):
-                return update_payload(config, values[key])
+                return update_payload(config, values[key], description_only=args.completion_only)
 
         plan = []
         for key, achievement_id in ids.items():
+            if args.completion_only and key not in COMPLETION_KEYS:
+                continue
             config = remote[achievement_id]
             payload, changed = prepare(config, key)
             if args.show_values:

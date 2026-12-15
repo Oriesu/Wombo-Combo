@@ -7,7 +7,7 @@ import unicodedata
 import time
 from urllib.parse import urlparse
 
-from scripts.achievements.sync_translations import ROOT, catalog_for, registry
+from scripts.achievements.sync_translations import ROOT, catalog_for, registry, COMPLETION_KEYS, check_completion_descriptions
 
 API = "https://api.appstoreconnect.apple.com"
 BUNDLE_ID = "com.javiersanchez.womboCombo"
@@ -322,7 +322,7 @@ def changed_fields(current, expected):
   return {key: value for key, value in expected.items() if current.get(key) != value}
 
 
-def build_plan(api, detail, desired):
+def build_plan(api, detail, desired, completion_only=False):
   remote = index_by(api.list(f"/v1/gameCenterDetails/{detail}/gameCenterAchievementsV2", {"limit": 200}), "vendorIdentifier")
   for key in sorted(RETIRED_ACHIEVEMENTS & remote.keys()):
     if not remote[key]["attributes"].get("archived"):
@@ -332,8 +332,12 @@ def build_plan(api, detail, desired):
     raise RuntimeError(f"Unexpected remote achievements; no changes made: {', '.join(sorted(foreign))}")
   plan = []
   for key, item in desired.items():
+    if completion_only and key not in COMPLETION_KEYS:
+      continue
     existing = remote.get(key)
     if existing is None:
+      if completion_only:
+        raise RuntimeError(f"{key}: missing remote achievement; use the full setup workflow first")
       plan.append((key, "create", None, None, {}, item["localizations"]))
       continue
 
@@ -342,12 +346,17 @@ def build_plan(api, detail, desired):
       raise RuntimeError(f"{key}: archived achievement needs manual review")
     versions = versions_for(api, existing)
     version = newest_version(versions)
-    fields = changed_fields(attributes, attributes_for(key, item))
+    fields = {} if completion_only else changed_fields(attributes, attributes_for(key, item))
     remote_texts = localizations_for(api, version)
-    texts = {
-      locale: fields for locale, fields in item["localizations"].items()
-      if locale not in remote_texts or changed_fields(remote_texts[locale]["attributes"], fields)
-    }
+    texts = {}
+    for locale, values in item["localizations"].items():
+      if locale not in remote_texts:
+        texts[locale] = values
+      else:
+        expected = {k: v for k, v in values.items() if not completion_only or k != "name"}
+        changes = changed_fields(remote_texts[locale]["attributes"], expected)
+        if changes:
+          texts[locale] = changes
     editable = version is not None and version["attributes"]["state"] == DRAFT
     if fields and (not editable or any(v["attributes"]["state"] != DRAFT for v in versions)):
       raise RuntimeError(f"{key}: changing existing non-draft achievement properties requires manual review")
@@ -412,12 +421,16 @@ def main():
   mode.add_argument("--check-local", action="store_true")
   mode.add_argument("--apply", action="store_true")
   parser.add_argument("--images", action="store_true", help="Include achievement images from scripts/achievements/images")
+  parser.add_argument("--completion-only", action="store_true", help="Synchronize catalog-completion descriptions only; preserve existing names and properties")
   parser.add_argument("--images-only", action="store_true", help="Do not create or update any achievement text")
   parser.add_argument("--image-workers", type=int, default=4, choices=range(1, 9), help="Independent achievement upload workers")
   parser.add_argument("--max-images", type=int, default=0, help="Limit new image uploads per execution; zero means unlimited")
   args = parser.parse_args()
   if args.images_only:
     args.images = True
+  if args.completion_only and args.images:
+    parser.error('--completion-only cannot be combined with image synchronization')
+  check_completion_descriptions()
   desired = desired_catalog()
   if args.max_images < 0 or (args.max_images and not args.images):
     parser.error("--max-images requires --images and a nonnegative limit")
@@ -436,13 +449,13 @@ def main():
   if args.images_only:
     print("Images only: no achievement or localization text writes.", flush=True)
   else:
-    plan = build_plan(api, detail, desired)
+    plan = build_plan(api, detail, desired, completion_only=args.completion_only)
     for key, operation, _, _, fields, texts in plan:
       print(f"{operation}: {key}; changed properties {fields}; {len(texts)} localizations")
     print(f"{len(plan)} achievements require changes")
     if args.apply:
       apply_plan(api, detail, desired, plan)
-      if plan and build_plan(api, detail, desired):
+      if plan and build_plan(api, detail, desired, completion_only=args.completion_only):
         raise RuntimeError("Remote verification found pending changes; rerun")
       print("Remote points and localizations verified. No submission or publication requested.")
     else:

@@ -25,7 +25,7 @@ The top bar exposes purchased features. Statistics are available in the actions 
 
 ## Catalog
 
-Standard achievements unlock when their condition is met. Incremental achievements track distinct progress up to their target. Internal keys are stable identifiers; titles and descriptions are localized.
+Standard achievements unlock when their condition is met. Incremental achievements track distinct progress up to their target. Internal keys are stable identifiers; titles and descriptions are localized. Catalog completion uses the effective playable prompt, vocabulary and mode registries. Completed catalog achievements are persisted independently of reward claims and merged through the optional `completedCatalogs` cloud-save field, so future expansions do not revoke earned achievements. Keep descriptions count-independent; fixed numeric milestone achievements retain their explicit targets.
 
 | Key | English title | Requirement | Type | In-game points | Play points | Game Center points | Play Games ID |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ Standard achievements unlock when their condition is met. Incremental achievemen
 | `halloween_jokers` | The Four Jokers of the Apocalypse | Reveal all four Halloween jokers from both decks. | Incremental (4) | 40 | 35 | 18 | `CgkIrrqRrvASEAIQIg` |
 | `christmas_list_switch` | Christmas: Naughty or Nice? | Move a player between Santa's nice and naughty lists during Christmas. | Standard | 25 | 10 | 5 | `CgkIrrqRrvASEAIQIw` |
 | `easter_eggs` | Easter: Egg Hunter | Find all seven hidden eggs during Easter. | Incremental (7) | 100 | 45 | 23 | `CgkIrrqRrvASEAIQJA` |
-| `minigame_explorer` | Minigame Explorer | Play all 17 gallery minigames. | Incremental (17) | 60 | 35 | 18 | `CgkIrrqRrvASEAIQJg` |
+| `minigame_explorer` | Minigame Explorer | Play every minigame in the gallery. | Incremental (dynamic) | 60 | 35 | 18 | `CgkIrrqRrvASEAIQJg` |
 | `impostor_role_master` | Master of All Roles | Win as a civilian, impostor and infiltrator with the same player. | Incremental (3) | 40 | 20 | 10 | `CgkIrrqRrvASEAIQJQ` |
 | `filthy_rich` | Filthy Rich | Hold 1,000 in-game points at once. | Standard | 500 | 100 | 50 | `CgkIrrqRrvASEAIQJw` |
 
@@ -74,7 +74,7 @@ The local screen sorts visible achievements by completion first, then descending
 
 - Prompt achievements count distinct semantic indices within their corresponding prompt pools. Repeated prompts do not increase discovery progress.
 - Impostor counts the civilian word from each of the 300 distinct pairs, not the infiltrator word. The first successful setup records participation.
-- Party Mode Explorer requires participation in all eleven main modes: Wombo Combo, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. Wombo Combo counts from the first dice roll (or a previous finish); Horse Race counts from starting a race and Roulette from play. The direct minigame gallery is not a separate main mode.
+- Party Mode Explorer requires participation in every main mode in the same registry used by the home screen: Wombo Combo, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. Wombo Combo counts from the first dice roll (or a previous finish); Horse Race counts from starting a race and Roulette from play. The direct minigame gallery is not a separate main mode.
 - Versus participation is recorded when a round is generated, including rounds launched from Teams.
 - Wombo Combo Champion requires completing a game. Roulette tracks participation and winning a bet on zero. Horse Race tracks starting a race and winning with each Spanish-deck suit.
 
@@ -113,7 +113,7 @@ Keep native achievement identifiers stable. Both Android variants use the 38 IDs
 
 ## Google Play Games rewards
 
-For the reward budget, consult [Google Play Games achievements](https://developer.android.com/games/pgs/achievements) and [achievement integration](https://developer.android.com/games/pgs/integrate-achievements). The table lists draft rewards totaling 2,000 points (200,000 XP). Minigame Explorer requires opening all 17 distinct games through the gallery. The client keeps incomplete progress below the final step of the configured Play Games achievement. Master of All Roles uses the highest number of distinct winning roles for one local player name. A resolved vote credits surviving members of the winning side. Ties and games finished without a determined winner do not award a role.
+For the reward budget, consult [Google Play Games achievements](https://developer.android.com/games/pgs/achievements) and [achievement integration](https://developer.android.com/games/pgs/integrate-achievements). The table lists draft rewards totaling 2,000 points (200,000 XP). Minigame Explorer requires opening every distinct playable game through the gallery. The local target comes from the playable Versus registry, not the Play Games step count. Google progress is scaled to the current remote step total, and incomplete local progress cannot reach the last step. Game Center receives the actual local completion percentage. Partial remote gallery progress is not treated as discovered game identities. Master of All Roles uses the highest number of distinct winning roles for one local player name. A resolved vote credits surviving members of the winning side. Ties and games finished without a determined winner do not award a role.
 
 Achievement icons are assigned manually in Play Console before publishing the drafts.
 
@@ -196,3 +196,18 @@ Device verification: install an authorized signed build, confirm initial authent
 ### Persistent Android achievement artwork
 
 Unlocked Google achievement artwork is cached under Android's private no-backup directory, keyed by a SHA-256 digest of the verified player ID and the configured Google achievement ID. The cache has no automatic expiry, and atomic writes and bounded PNG validation prevent incomplete or damaged files from blocking a retry. The in-memory screen cache still deduplicates loads, but closing the screen or restarting the process does not remove stored images. A disk hit for the locally bound owner bypasses the remote queue, identity checks and network requests; a miss can download only through the existing authenticated artwork path with post-download owner verification. Explicit sign-out or a detected account mismatch clears the active artwork owner, not the disk files. Previously bound local progress can display cached art during temporary unavailability, but this cache does not restore remote-only achievement progress on an offline cold start. Clearing application data or uninstalling removes the files. Game Center and web retain their existing artwork behavior. No image bytes are included in Saved Games or Android Auto Backup. To verify, unlock an achievement, open its image, close and reopen the screen, restart the app, and test with a temporary network failure. Confirm that a cache hit generates no new Google artwork request and that a missing or invalid file can be downloaded again.
+
+### Synchronize count-independent completion descriptions
+
+Use the canonical ARBs for both services. Regional translations retain their established inheritance. Validate locally, regenerate the UI data, preview remote changes, then explicitly apply to drafts:
+
+```bash
+dart scripts/localization/generate_ui_localizations.dart --apply
+dart scripts/localization/generate_ui_localizations.dart --check
+python3 -m scripts.achievements.sync_translations --check-local
+python3 -m scripts.achievements.sync_game_center --check-local
+python3 -m scripts.achievements.sync_translations --completion-only --credentials /path/to/service-account.json
+python3 -m scripts.achievements.sync_translations --completion-only --credentials /path/to/service-account.json --apply
+```
+
+The completion-only commands preserve existing identifiers, point values, achievement types and configured Google steps. Existing localized names are preserved; missing localizations receive the canonical name. Preview the Game Center workflow from the canonical main branch before using its apply option. It uses the protected `ios-upload` environment and updates editable draft localizations only. Neither script submits nor publishes store changes. Never commit service-account credentials or App Store Connect private keys.
