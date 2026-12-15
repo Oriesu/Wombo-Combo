@@ -25,6 +25,7 @@ String appAssetKey(String logicalPath) {
 }
 
 int? assetDecodeExtent(double logicalExtent, double devicePixelRatio) {
+  if (logicalExtent <= 0 || devicePixelRatio <= 0) return null;
   final pixels = logicalExtent * devicePixelRatio;
   if (!pixels.isFinite || pixels <= 0 || pixels > 2048) return null;
   var bucket = 32;

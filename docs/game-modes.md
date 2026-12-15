@@ -81,7 +81,7 @@ The direct minigames gallery (games/games_screen.dart) opens interactive games u
 
 Pong updates its board painter independently of the score and game frame. Wanted updates moving targets without rebuilding the complete screen, and Precision isolates marker motion from the score and controls. Card Match schedules its clock at second boundaries while preserving the separately timed card reveals and score checks. Tap Race updates the affected player's counter and the timer independently until the result is determined. These implementations retain the existing game rules and reduced-motion behavior; runtime performance and interaction should be verified on each target.
 
-Wombo Combo's board uses state selection and a separate animated moving marker. Board icons, Horse Race cards, Card Match cards and the moving Wanted icons request decode sizes rounded up to reusable physical-pixel buckets for their display size, without changing source assets, themed asset resolution or card proportions. Actual memory and image quality should be checked on the target device.
+Wombo Combo's board uses state selection and a separate animated moving marker. Board icons, fixed-size square avatars, Horse Race cards, Card Match cards and the moving Wanted icons request decode sizes rounded up to reusable physical-pixel buckets for their display size, without changing source assets, themed asset resolution or card proportions. Actual memory and image quality should be checked on the target device.
 
 ## Additional shop features and statistics
 

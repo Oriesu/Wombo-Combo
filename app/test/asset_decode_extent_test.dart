@@ -13,6 +13,7 @@ void main() {
 
   test('invalid or very large image sizes leave decoding unconstrained', () {
     expect(assetDecodeExtent(0, 2), isNull);
+    expect(assetDecodeExtent(-10, -2), isNull);
     expect(assetDecodeExtent(double.infinity, 2), isNull);
     expect(assetDecodeExtent(40, double.nan), isNull);
     expect(assetDecodeExtent(1500, 2), isNull);
