@@ -23,7 +23,7 @@ executable="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$app/Info.
 [[ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$app/Info.plist")" == "$version" ]]
 [[ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$app/Info.plist")" == "$build" ]]
 xcrun vtool -show-build "$app/$executable" | grep -Eq 'platform[[:space:]]+IOSSIMULATOR'
-xcrun lipo -verify_arch "$(uname -m)" "$app/$executable"
+xcrun lipo "$app/$executable" -verify_arch "$(uname -m)"
 
 mkdir -p "$(dirname "$output")"
 temp="$(mktemp -d "$(dirname "$output")/.simulator.XXXXXX")"
