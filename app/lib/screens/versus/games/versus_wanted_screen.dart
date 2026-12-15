@@ -44,6 +44,7 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
   final _random = math.Random();
   final _points = <int>[0, 0];
   final _targets = <List<_MovingTarget>>[<_MovingTarget>[], <_MovingTarget>[]];
+  final _motion = ValueNotifier<int>(0);
   Timer? _motionTimer;
   Timer? _clockTimer;
   bool _started = false;
@@ -56,6 +57,7 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
   void dispose() {
     _motionTimer?.cancel();
     _clockTimer?.cancel();
+    _motion.dispose();
     super.dispose();
   }
 
@@ -111,30 +113,29 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
       if (!mounted || _finished || AppAccessibility.reduceMotion(context)) {
         return;
       }
-      setState(() {
-        for (final field in _targets) {
-          for (final icon in field) {
-            if (icon.found) continue;
-            icon.x += icon.vx;
-            icon.y += icon.vy;
-            if (icon.x < 0.07) {
-              icon.x = 0.07;
-              icon.vx = icon.vx.abs();
-            } else if (icon.x > 0.93) {
-              icon.x = 0.93;
-              icon.vx = -icon.vx.abs();
-            }
-            if (icon.y < 0.12) {
-              icon.y = 0.12;
-              icon.vy = icon.vy.abs();
-            } else if (icon.y > 0.88) {
-              icon.y = 0.88;
-              icon.vy = -icon.vy.abs();
-            }
-            icon.angle += icon.spin;
+      for (final field in _targets) {
+        for (final icon in field) {
+          if (icon.found) continue;
+          icon.x += icon.vx;
+          icon.y += icon.vy;
+          if (icon.x < 0.07) {
+            icon.x = 0.07;
+            icon.vx = icon.vx.abs();
+          } else if (icon.x > 0.93) {
+            icon.x = 0.93;
+            icon.vx = -icon.vx.abs();
           }
+          if (icon.y < 0.12) {
+            icon.y = 0.12;
+            icon.vy = icon.vy.abs();
+          } else if (icon.y > 0.88) {
+            icon.y = 0.88;
+            icon.vy = -icon.vy.abs();
+          }
+          icon.angle += icon.spin;
         }
-      });
+      }
+      _motion.value++;
     });
     _clockTimer = GameTimer.start(
       duration: const Duration(seconds: _duration),
@@ -184,6 +185,7 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
               final inset = iconSize * 0.24;
               final maxLeft = math.max(inset, field.maxWidth - iconSize - inset);
               final maxTop = math.max(inset, field.maxHeight - iconSize - inset);
+              final eggIndex = player == 0 ? _targets[player].indexWhere((item) => item.asset != _targetIndex) : -1;
               return DecoratedBox(
               decoration: BoxDecoration(
                 color: highContrast ? Colors.black : const Color(0xFF201435),
@@ -197,33 +199,26 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
                   clipBehavior: Clip.hardEdge,
                   children: [
                     for (var index = 0; index < _targets[player].length; index++)
-                      if (!_targets[player][index].found) Positioned(
+                      if (!_targets[player][index].found) ValueListenableBuilder<int>(
                         key: ValueKey<String>('wanted_${player}_$index'),
-                        left: (_targets[player][index].x * field.maxWidth -
-                            iconSize / 2).clamp(inset, maxLeft).toDouble(),
-                        top: (_targets[player][index].y * field.maxHeight -
-                            iconSize / 2).clamp(inset, maxTop).toDouble(),
-                        width: iconSize,
-                        height: iconSize,
-                        // A moving, time-limited visual target cannot be
-                        // reliably located by a screen reader or voice.
-                        // Retain direct touch gameplay without misleading
-                        // TalkBack/VoiceOver focus targets.
-                        child: ExcludeSemantics(
-                          child: InkWell(
-                            onTap: () => _tap(player, index),
-                            child: Transform.rotate(
-                              angle: reduceMotion ? 0 : _targets[player][index].angle,
-                              child: player == 0 && index == _targets[player].indexWhere((item) => item.asset != _targetIndex)
-                                ? EasterReplacement(2, size: iconSize, onTap: () => _tap(player, index),
-                                    original: Image.asset(_assets[_targets[player][index].asset], width: iconSize, height: iconSize))
-                                : Image.asset(
-                                _assets[_targets[player][index].asset],
-                                width: iconSize, height: iconSize,
-                                fit: BoxFit.contain)
-                            )
-                          )
-                        )
+                        valueListenable: _motion,
+                        child: index == eggIndex
+                            ? EasterReplacement(2, size: iconSize, onTap: () => _tap(player, index),
+                                original: Image.asset(_assets[_targets[player][index].asset], width: iconSize, height: iconSize))
+                            : Image.asset(_assets[_targets[player][index].asset], width: iconSize, height: iconSize, fit: BoxFit.contain),
+                        builder: (context, _, child) {
+                          final icon = _targets[player][index];
+                          return Positioned(
+                            left: (icon.x * field.maxWidth - iconSize / 2).clamp(inset, maxLeft).toDouble(),
+                            top: (icon.y * field.maxHeight - iconSize / 2).clamp(inset, maxTop).toDouble(),
+                            width: iconSize,
+                            height: iconSize,
+                            child: ExcludeSemantics(child: InkWell(
+                              onTap: () => _tap(player, index),
+                              child: Transform.rotate(angle: reduceMotion ? 0 : icon.angle, child: child)
+                            ))
+                          );
+                        }
                       )
                   ]
                 )

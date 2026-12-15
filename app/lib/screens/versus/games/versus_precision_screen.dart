@@ -42,6 +42,7 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
   final List<int?> _lastAccuracy = <int?>[null, null];
   final List<double> _phaseOffset = <double>[0.0, 0.83];
 
+  final _motion = ValueNotifier<int>(0);
   Timer? _ticker;
   bool _started = false;
   bool _finished = false;
@@ -51,6 +52,7 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
   void dispose() {
     _ticker?.cancel();
     _clock.stop();
+    _motion.dispose();
     super.dispose();
   }
 
@@ -63,10 +65,14 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
     _ticker = Timer.periodic(const Duration(milliseconds: 32), (_) {
       if (!mounted || _finished) return;
       final time = _clock.elapsedMilliseconds;
-      setState(() {
-        _remainingSeconds = math.max(0, (_durationMs - time + 999) ~/ 1000);
-        if (time >= _durationMs) _finish();
-      });
+      final remaining = math.max(0, (_durationMs - time + 999) ~/ 1000);
+      if (remaining != _remainingSeconds || time >= _durationMs) {
+        setState(() {
+          _remainingSeconds = remaining;
+          if (time >= _durationMs) _finish();
+        });
+      }
+      _motion.value = time;
     });
   }
 
@@ -144,7 +150,6 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
         : LightButtonTone.forPlayer(player).foreground(context, Colors.white);
     final playable = !_finished &&
         _attempts[player] < _attemptsPerPlayer;
-    final progress = _position(player, reduceMotion);
 
     return Column(
       mainAxisSize: MainAxisSize.min,
@@ -188,9 +193,6 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
               final w = bounds.maxWidth;
               final markerWidth = math.max(3.0, w * 0.025);
               final targetWidth = w * 0.075;
-              final markerLeft = (progress * (w - markerWidth))
-                  .clamp(0.0, math.max(0.0, w - markerWidth))
-                  .toDouble();
               return Semantics(
                 label: text.value('precisionTarget'),
                 child: Container(
@@ -225,11 +227,19 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
                           child: const ColoredBox(color: Colors.white)
                         ),
                         Positioned(
-                          left: markerLeft,
+                          left: 0,
                           top: 0,
                           bottom: 0,
                           width: markerWidth,
-                          child: ColoredBox(color: markerColor)
+                          child: ValueListenableBuilder<int>(
+                            valueListenable: _motion,
+                            child: ColoredBox(color: markerColor),
+                            builder: (context, _, child) {
+                              final left = (_position(player, reduceMotion) * (w - markerWidth))
+                                  .clamp(0.0, math.max(0.0, w - markerWidth)).toDouble();
+                              return Transform.translate(offset: Offset(left, 0), child: child);
+                            }
+                          )
                         )
                       ]
                     )
