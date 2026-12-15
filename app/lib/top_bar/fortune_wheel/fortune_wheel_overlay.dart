@@ -198,7 +198,8 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                       builder: (context, constraints) {
                         final diameter = constraints.maxWidth * LayoutMetrics.wheelDiameterFraction;
                         final painter = _FortuneWheelPainter(layout: _layout, highContrast: highContrast,
-                          borderColor: AppEventPalette.overlayAccent(context));
+                          borderColor: AppEventPalette.overlayAccent(context),
+                          hubColor: AppEventPalette.normalTone(const Color(0xFF24003D), 0.30));
                         return Center(
                           child: SizedBox(
                             width: diameter,
@@ -354,12 +355,13 @@ class _FortuneWheelPainter extends CustomPainter {
   const _FortuneWheelPainter({
     required this.layout,
     required this.highContrast,
-    required this.borderColor
+    required this.borderColor,
+    required this.hubColor
   });
 
   final FortuneWheelLayout layout;
   final bool highContrast;
-  final Color borderColor;
+  final Color borderColor, hubColor;
 
   static const List<Color> _playerColors = [
     Color(0xFF1565C0),
@@ -401,11 +403,11 @@ class _FortuneWheelPainter extends CustomPainter {
     }
 
     canvas.drawCircle(center, radius, border);
-    canvas.drawCircle(center, radius * 0.075, Paint()..color = AppEventPalette.normalTone(const Color(0xFF24003D), 0.30));
+    canvas.drawCircle(center, radius * 0.075, Paint()..color = hubColor);
     canvas.drawCircle(center, radius * 0.075, border);
   }
 
   @override
   bool shouldRepaint(covariant _FortuneWheelPainter oldDelegate) => layout != oldDelegate.layout ||
-      highContrast != oldDelegate.highContrast || borderColor != oldDelegate.borderColor;
+      highContrast != oldDelegate.highContrast || borderColor != oldDelegate.borderColor || hubColor != oldDelegate.hubColor;
 }

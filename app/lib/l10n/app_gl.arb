@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Estatísticas do xogo",
   "rewardShop_bottleGame": "Xogo da botella",
   "rewardShop_playTime": "Tempo de xogo",
-  "rewardShop_features": "Funcionalidades"
+  "rewardShop_features": "Funcionalidades",
+  "gameStats_progress": "Progreso do xogo",
+  "gameStats_activity": "Canto xoguei?",
+  "gameStats_time": "Tempo",
+  "gameStats_totalTime": "Tempo total",
+  "gameStats_prompts": "Prompts",
+  "gameStats_gamesAndSpins": "Partidas e tiradas",
+  "gameStats_boardSpaces": "Casas do taboleiro",
+  "gameStats_group": "O meu grupo",
+  "gameStats_groupSize": "Tamaño do grupo",
+  "gameStats_groupPlayers": "Con quen xogas?",
+  "gameStats_averagePlayers": "Media de xogadores",
+  "gameStats_noData": "Aínda non hai datos",
+  "gameStats_versusDraws": "Xeracións de Versus",
+  "gameStats_versusMatches": "Partidas por modo de Versus",
+  "gameStats_trackingNotice": "Os novos contadores rexístranse desde esta actualización.",
+  "gameStats_spins": "Tiradas",
+  "rouletteModeForFun": "Por diversión"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Statistiche di gioco",
   "rewardShop_bottleGame": "Gioco della bottiglia",
   "rewardShop_playTime": "Tempo di gioco",
-  "rewardShop_features": "Funzionalità"
+  "rewardShop_features": "Funzionalità",
+  "gameStats_progress": "Progressi di gioco",
+  "gameStats_activity": "Quanto ho giocato?",
+  "gameStats_time": "Tempo",
+  "gameStats_totalTime": "Tempo totale",
+  "gameStats_prompts": "Domande e sfide",
+  "gameStats_gamesAndSpins": "Partite e giri",
+  "gameStats_boardSpaces": "Caselle del tabellone",
+  "gameStats_group": "Il mio gruppo",
+  "gameStats_groupSize": "Dimensione del gruppo",
+  "gameStats_groupPlayers": "Con chi giochi?",
+  "gameStats_averagePlayers": "Giocatori in media",
+  "gameStats_noData": "Nessun dato ancora",
+  "gameStats_versusDraws": "Generazioni di Versus",
+  "gameStats_versusMatches": "Partite per modalità Versus",
+  "gameStats_trackingNotice": "I nuovi contatori vengono registrati da questo aggiornamento.",
+  "gameStats_spins": "Giri",
+  "rouletteModeForFun": "Per divertimento"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Estadístiques del joc",
   "rewardShop_bottleGame": "Joc de l'ampolla",
   "rewardShop_playTime": "Temps de joc",
-  "rewardShop_features": "Funcionalitats"
+  "rewardShop_features": "Funcionalitats",
+  "gameStats_progress": "Progrés del joc",
+  "gameStats_activity": "Quant he jugat?",
+  "gameStats_time": "Temps",
+  "gameStats_totalTime": "Temps total",
+  "gameStats_prompts": "Prompts",
+  "gameStats_gamesAndSpins": "Partides i tirades",
+  "gameStats_boardSpaces": "Caselles del tauler",
+  "gameStats_group": "El meu grup",
+  "gameStats_groupSize": "Mida del grup",
+  "gameStats_groupPlayers": "Amb qui jugues?",
+  "gameStats_averagePlayers": "Mitjana de jugadors",
+  "gameStats_noData": "Encara no hi ha dades",
+  "gameStats_versusDraws": "Generacions de Versus",
+  "gameStats_versusMatches": "Partides per mode de Versus",
+  "gameStats_trackingNotice": "Els nous comptadors es registren a partir d’aquesta actualització.",
+  "gameStats_spins": "Tirades",
+  "rouletteModeForFun": "Per diversió"
 }
