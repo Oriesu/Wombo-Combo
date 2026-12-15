@@ -152,6 +152,35 @@ finalize_release() {
   publish_platform "$platform"
 }
 
+# Record a local build without changing main, its index or the remote.
+# The versioned tree is kept in a local-only ref for --publish-only.
+record_local_build() (
+  local platform="$1"
+  shift
+  local temp tree commit parent
+  cd "$ROOT"
+  git diff --cached --quiet || fail 'Hay cambios preparados en el índice de Git'
+  git diff --check -- "$@"
+  parent="$(git rev-parse HEAD)"
+  commit="$parent"
+  if ! git diff --quiet -- "$@"; then
+    temp="$(mktemp -d)"
+    trap 'rm -rf -- "$temp"' EXIT
+    export GIT_INDEX_FILE="$temp/index"
+    git read-tree "$parent"
+    git add -- "$@"
+    tree="$(git write-tree)"
+    commit="$(git commit-tree "$tree" -p "$parent" -m "Release $NEW_VERSION+$NEW_CODE")"
+    unset GIT_INDEX_FILE
+  fi
+  # Restore only validated version changes; refuse unrelated tracked edits.
+  python3 "$ROOT/scripts/release/recover_versions.py" || fail 'Hay cambios de compilación versionados pendientes'
+  git update-ref "refs/wombo-builds/$platform" "$commit"
+  release_receipt record "$platform" --source-commit "$commit" >/dev/null
+  printf 'Compilación local verificada; no se ha publicado en GitHub.\n'
+  printf 'Para publicar estos mismos binarios: %s %s %s --publish-only\n' "$0" "$NEW_VERSION" "$NEW_CODE"
+)
+
 publish_existing_release() {
   local platform="$1"
   if [[ -n "$REQUESTED_SOURCE_COMMIT" ]]; then
