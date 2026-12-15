@@ -7,8 +7,9 @@ import unittest
 import zipfile
 from contextlib import redirect_stdout
 from pathlib import Path
+from unittest.mock import patch
 
-from app.tool.ios.ci_signing import BUNDLE_ID, prepare, verify
+from app.tool.ios.ci_signing import BUNDLE_ID, GAME_CENTER, prepare, verify, verify_game_center_app
 
 
 class SigningTests(unittest.TestCase):
@@ -27,7 +28,8 @@ class SigningTests(unittest.TestCase):
       "Entitlements": {
         "application-identifier": f"{self.team}.{BUNDLE_ID}",
         "com.apple.developer.team-identifier": self.team,
-        "get-task-allow": False
+        "get-task-allow": False,
+        GAME_CENTER: True
       },
       "DeveloperCertificates": [self.certificate]
     }
@@ -60,6 +62,32 @@ class SigningTests(unittest.TestCase):
     self.assertEqual(options["provisioningProfiles"], {BUNDLE_ID: self.uuid})
     self.assertEqual(options["signingCertificate"], self.identity)
     self.assertFalse(options["manageAppVersionAndBuildNumber"])
+
+  def test_missing_game_center_profile(self):
+    for value in (None, False, "true"):
+      with self.subTest(value=value):
+        self.profile["Entitlements"][GAME_CENTER] = value
+        if value is None:
+          del self.profile["Entitlements"][GAME_CENTER]
+        with self.assertRaisesRegex(ValueError, "com.apple.developer.game-center"):
+          self.prepare_profile()
+
+  def test_signed_game_center(self):
+    app = self.directory / "Runner.app"
+    app.mkdir()
+    self.info["WomboGameCenterEnabled"] = True
+    (app / "Info.plist").write_bytes(plistlib.dumps(self.info))
+    profile = plistlib.dumps(self.profile)
+    signed = plistlib.dumps({GAME_CENTER: True})
+    with patch("app.tool.ios.ci_signing.subprocess.check_output", side_effect=[profile, signed]):
+      verify_game_center_app(app)
+    with patch("app.tool.ios.ci_signing.subprocess.check_output", side_effect=[profile, plistlib.dumps({})]):
+      with self.assertRaisesRegex(ValueError, "Signed application"):
+        verify_game_center_app(app)
+    self.info["WomboGameCenterEnabled"] = False
+    (app / "Info.plist").write_bytes(plistlib.dumps(self.info))
+    with self.assertRaisesRegex(ValueError, "disabled in Info.plist"):
+      verify_game_center_app(app)
 
   def test_expired_profile(self):
     self.profile["ExpirationDate"] -= datetime.timedelta(days=2)

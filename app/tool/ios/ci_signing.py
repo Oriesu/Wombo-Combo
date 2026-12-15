@@ -4,10 +4,18 @@ import datetime
 import hashlib
 import plistlib
 import re
+import subprocess
+import tempfile
 import zipfile
 from pathlib import Path
 
 BUNDLE_ID = "com.javiersanchez.womboCombo"
+GAME_CENTER = "com.apple.developer.game-center"
+
+
+def require_game_center(entitlements, source):
+  if entitlements.get(GAME_CENTER) is not True:
+    raise ValueError(f"{source} lacks {GAME_CENTER}=true; enable Game Center on the App ID and regenerate the distribution profile")
 
 
 def prepare(directory):
@@ -34,6 +42,7 @@ def prepare(directory):
     or profile.get("ProvisionsAllDevices")
   ):
     raise ValueError("An explicit App Store distribution profile for Wombo Combo is required")
+  require_game_center(entitlements, "Distribution provisioning profile")
   certificates = {hashlib.sha1(cert).hexdigest().upper() for cert in profile.get("DeveloperCertificates", [])}
   identities = set(re.findall(
     r'\b([0-9A-Fa-f]{40})\s+"Apple Distribution:', (directory / "identities.txt").read_text()
@@ -76,6 +85,26 @@ def verify(path, version, build):
   print(f"Verified {BUNDLE_ID} {version}+{build}, SDK {info['DTSDKName']}")
 
 
+def verify_game_center_app(app):
+  info = plistlib.loads((app / "Info.plist").read_bytes())
+  if info.get("WomboGameCenterEnabled") is not True:
+    raise ValueError("Exported app has Game Center disabled in Info.plist")
+  profile = subprocess.check_output(["security", "cms", "-D", "-i", str(app / "embedded.mobileprovision")])
+  require_game_center(plistlib.loads(profile).get("Entitlements", {}), "Embedded provisioning profile")
+  signed = subprocess.check_output(["codesign", "-d", "--entitlements", ":-", str(app)])
+  require_game_center(plistlib.loads(signed), "Signed application")
+  print("Verified Game Center in signed application and embedded profile")
+
+
+def verify_game_center(path):
+  with tempfile.TemporaryDirectory(prefix="wombo-ipa-") as directory:
+    subprocess.run(["ditto", "-x", "-k", str(path.resolve()), directory], check=True)
+    apps = list((Path(directory) / "Payload").glob("*.app"))
+    if len(apps) != 1:
+      raise ValueError("Expected one exported application")
+    verify_game_center_app(apps[0])
+
+
 def main():
   parser = argparse.ArgumentParser()
   commands = parser.add_subparsers(dest="command", required=True)
@@ -85,11 +114,19 @@ def main():
   check.add_argument("path", type=Path)
   check.add_argument("version")
   check.add_argument("build")
+  entitlement = commands.add_parser("verify-game-center")
+  entitlement.add_argument("path", type=Path)
+  signed_app = commands.add_parser("verify-game-center-app")
+  signed_app.add_argument("path", type=Path)
   args = parser.parse_args()
   if args.command == "prepare":
     prepare(args.directory)
-  else:
+  elif args.command == "verify":
     verify(args.path, args.version, args.build)
+  elif args.command == "verify-game-center":
+    verify_game_center(args.path)
+  else:
+    verify_game_center_app(args.path)
 
 
 if __name__ == "__main__":

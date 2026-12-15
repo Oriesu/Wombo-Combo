@@ -90,5 +90,6 @@ ditto -x -k "${ipas[0]}" "$temp/exported"
 apps=("$temp/exported/Payload/"*.app)
 [[ "${#apps[@]}" == 1 ]]
 codesign --verify --deep --strict "${apps[0]}"
+python3 "$ROOT/app/tool/ios/ci_signing.py" verify-game-center-app "${apps[0]}"
 mkdir -p "$RUNNER_TEMP/wombo-output"
 cp "${ipas[0]}" "$RUNNER_TEMP/wombo-output/ios.ipa"

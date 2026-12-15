@@ -45,10 +45,8 @@ if [[ ! -d ios/Runner.xcodeproj || ! -f ios/Runner/Info.plist ]]; then
 fi
 if [[ "${WOMBO_CLOUD_SAVE:-0}" == 1 ]]; then
   python3 ../../app/tool/ios/install_game_center.py --enable-cloud
-elif [[ "${WOMBO_GAME_CENTER:-0}" == 1 ]]; then
-  python3 ../../app/tool/ios/install_game_center.py --enable
 else
-  python3 ../../app/tool/ios/install_game_center.py
+  python3 ../../app/tool/ios/install_game_center.py --enable
 fi
 python3 ../../app/tool/ios/install_native_notices.py
 python3 ../../app/tool/ios/sync_ios_localizations.py --install-hook
@@ -81,6 +79,7 @@ for artifact in build/ios/ipa/*.ipa; do
 done
 [[ ${#fresh[@]} -eq 1 ]] || fail 'No se encontró exactamente una IPA recién generada'
 python3 ../../app/tool/ios/sync_ios_localizations.py --verify-ipa "${fresh[0]}"
+python3 ../../app/tool/ios/ci_signing.py verify-game-center "${fresh[0]}"
 python3 "$ROOT/scripts/audits/verify_release_notices.py" --ipa-file "${fresh[0]}"
 copy_artifact "${fresh[0]}" ios.ipa
 FLUTTER_BIN="$SDK" bash "$ROOT/app/tool/ios/build_simulator.sh" "$NEW_VERSION" "$NEW_CODE" "$OUT/ios-simulator.zip"

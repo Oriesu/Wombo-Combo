@@ -18,7 +18,11 @@ private final class WomboGameCenterBridge: NSObject, GKGameCenterControllerDeleg
     }
 
     private var enabled: Bool {
-        Bundle.main.object(forInfoDictionaryKey: "WomboGameCenterEnabled") as? Bool == true
+#if targetEnvironment(simulator)
+        return false
+#else
+        return Bundle.main.object(forInfoDictionaryKey: "WomboGameCenterEnabled") as? Bool == true
+#endif
     }
 
     init(messenger: FlutterBinaryMessenger) {

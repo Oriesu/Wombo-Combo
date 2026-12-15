@@ -226,13 +226,13 @@ Choose capabilities explicitly when building locally:
 ```sh
 # Local progress only
 ./scripts/release/ios.sh VERSION CODE
-# Game Center achievements, without cloud saves
-WOMBO_GAME_CENTER=1 ./scripts/release/ios.sh VERSION CODE
+# Game Center achievements, enabled by default
+./scripts/release/ios.sh VERSION CODE
 # Game Center and iCloud Documents
 WOMBO_CLOUD_SAVE=1 ./scripts/release/ios.sh VERSION CODE
 ```
 
-Use a new build number for a new upload. Enable the corresponding capabilities on the explicit App ID in Apple Developer, select the iCloud container `iCloud.com.javiersanchez.womboCombo`, regenerate the distribution provisioning profile and install it on the Mac. Local builds do not read GitHub signing secrets. For CI, update `IOS_PROFILE_BASE64` in `ios-signing` separately. The capability flags above apply to the local path; remote builds select capabilities from the decoded signing profile.
+Use a new build number for a new upload. Enable the corresponding capabilities on the explicit App ID in Apple Developer, select the iCloud container `iCloud.com.javiersanchez.womboCombo`, regenerate the distribution provisioning profile and install it on the Mac. Local builds do not read GitHub signing secrets. For CI, update `IOS_PROFILE_BASE64` in `ios-signing` separately. Game Center is required for local and remote distribution builds; both verify the entitlement in the signed app and embedded profile. The cloud-save flag applies to local signing; remote builds select cloud support from the decoded profile. Simulator builds do not authenticate with Game Center.
 
 Inspect a downloaded provisioning profile on Ubuntu before installing it:
 
