@@ -200,6 +200,7 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
                               onPointerUp: (event) => _pointerOwner.remove(event.pointer),
                               onPointerCancel: (event) => _pointerOwner.remove(event.pointer),
                               child: RepaintBoundary(child: CustomPaint(
+                                key: const ValueKey('pong-field-paint'),
                                 painter: _PongPortraitPainter(position: _position, highContrast: highContrast),
                                 child: const SizedBox.expand()
                               ))

@@ -115,6 +115,14 @@ void main() {
         await tester.pump(const Duration(milliseconds: 16));
       }
       expect(controller.offset, greaterThan(0));
+      await drag.moveTo(viewport.center);
+      await tester.pump();
+      final stationaryOffset = controller.offset;
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(controller.offset, stationaryOffset);
+      await drag.moveTo(axis == Axis.horizontal ? Offset(viewport.right - 5, viewport.center.dy) : Offset(viewport.center.dx, viewport.bottom - 5));
+      await tester.pump(const Duration(milliseconds: 64));
+      expect(controller.offset, greaterThan(stationaryOffset));
       await drag.cancel();
       await tester.pumpAndSettle();
       expect(roster.players.first, 'P0');

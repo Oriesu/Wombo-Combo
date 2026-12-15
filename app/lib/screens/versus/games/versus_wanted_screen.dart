@@ -166,7 +166,7 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
     });
   }
 
-  Widget _field(int player, VersusText text, double height) {
+  Widget _field(int player, double height) {
     final reduceMotion = AppAccessibility.reduceMotion(context);
     final highContrast = AppAccessibility.highContrast(context);
     return Column(
@@ -360,9 +360,9 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
                   )
                 ),
                 SizedBox(height: firstGap),
-                _field(0, text, fieldHeight),
+                _field(0, fieldHeight),
                 SizedBox(height: secondGap),
-                _field(1, text, fieldHeight)
+                _field(1, fieldHeight)
               ]
             )
           );
