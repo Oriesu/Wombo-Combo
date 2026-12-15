@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_service.dart';
+import 'package:wombo_combo_test_target/achievements/reward_shop.dart';
 import 'package:wombo_combo_test_target/common/player/player_provider.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 
@@ -35,7 +36,8 @@ void main() {
     final wallet = await service.rewards;
     expect(wallet.points, 1000);
     expect(wallet.progress.unlock, contains(AchievementKeys.filthyRich));
-    final offer = (await service.shopSelection()).images.first;
+    final offer = (await service.shopSelection()).imageSlots(service.owns).whereType<String>()
+        .firstWhere((id) => RewardShop.price(id) == 15);
     await service.purchase(offer);
     await (await SharedPreferences.getInstance()).reload();
     players.addPlayer(name);

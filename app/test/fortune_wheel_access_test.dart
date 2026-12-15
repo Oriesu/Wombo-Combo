@@ -78,7 +78,8 @@ void main() {
     debugPrint('[WCWheelTest] remove second player');
     roster.removePlayer('Bea');
     await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 5));
-    expect(wheel, findsNothing);
+    expect(wheel, findsOneWidget);
+    expect(tester.widget<IconButton>(wheel).onPressed, isNull);
     debugPrint('[WCWheelTest] completed');
   }, timeout: Timeout(const Duration(seconds: 45)));
 }

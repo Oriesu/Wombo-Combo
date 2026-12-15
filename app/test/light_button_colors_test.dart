@@ -7,6 +7,13 @@ import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/top_bar/appearance/appearance_overlay.dart';
 import 'package:wombo_combo_test_target/top_bar/dark_mode/app_dark_mode_controller.dart';
 
+DateTime _seasonalDate(AppEventTheme event) => switch (event) {
+  AppEventTheme.normal => DateTime(2026, 8, 1),
+  AppEventTheme.christmas => DateTime(2026, 12, 25),
+  AppEventTheme.halloween => DateTime(2026, 10, 31),
+  AppEventTheme.easter => DateTime(2026, 4, 5)
+};
+
 void main() {
   testWidgets('light button RGB edits stay independent until Apply and persist across reopening', (tester) async {
     SharedPreferences.setMockInitialValues({});
@@ -110,11 +117,11 @@ void main() {
     await tester.pumpAndSettle();
     addTearDown(() {
       controller.cancelAppearancePreview();
-      controller.setReviewTheme(null);
+      controller.setCalendarDateForTesting(null);
     });
     controller.previewEventsEnabled(true);
     for (final event in [AppEventTheme.christmas, AppEventTheme.halloween, AppEventTheme.easter]) {
-      controller.setReviewTheme(event);
+      controller.setCalendarDateForTesting(_seasonalDate(event));
       await tester.pumpAndSettle();
       expect(find.byType(Slider), findsNothing, reason: event.name);
       expect(targetFor(null), findsNothing);

@@ -24,7 +24,7 @@ class ShopPreviewWebp {
     final end = data.getUint32(4, Endian.little) + 8;
     if (end > bytes.length || end < 12) throw const FormatException('Invalid RIFF length');
     int? width, height;
-    var background = const ui.Color(0);
+    var background = const ui.Color(0x00000000);
     final frames = <_WebpFrame>[];
     for (var offset = 12; offset + 8 <= end;) {
       final type = tag(offset);

@@ -53,7 +53,9 @@ String newCloudId() {
   return List.generate(16, (_) => random.nextInt(256).toRadixString(16).padLeft(2, '0')).join();
 }
 
-Map<String, T> _sorted<T>(Map<String, T> map) => {for (final key in map.keys.toList()..sort()) key: map[key]!};
+Map<String, T> _sorted<T>(Map<String, T> map) => {
+  for (final entry in map.entries.toList()..sort((a, b) => a.key.compareTo(b.key))) entry.key: entry.value
+};
 
 Map<String, Object?> _map(Object? raw) {
   if (raw is! Map || raw.keys.any((key) => key is! String)) throw const FormatException('Invalid cloud progress map');

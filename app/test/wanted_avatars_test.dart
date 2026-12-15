@@ -8,6 +8,9 @@ import 'package:wombo_combo_test_target/screens/versus/games/versus_wanted_scree
 import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
 import 'package:wombo_combo_test_target/screens/versus/versus_text.dart';
 
+ImageProvider _originalImage(ImageProvider provider) =>
+    provider is ResizeImage ? _originalImage(provider.imageProvider) : provider;
+
 void main() {
   testWidgets('Wanted uses only available avatars in the clue and both fields', (tester) async {
     SharedPreferences.setMockInitialValues({'achievement_purchases_v1': '{"gift":0}'});
@@ -24,7 +27,7 @@ void main() {
     expect(RewardShop.price('glass'), 15);
     expect(RewardShop.price('wine-bottle'), 15);
     final allowed = [...RewardShop.starters, 'gift'].map(RewardShop.image).toSet();
-    final avatars = tester.widgetList<Image>(find.byType(Image)).map((image) => image.image)
+    final avatars = tester.widgetList<Image>(find.byType(Image)).map((image) => _originalImage(image.image))
         .whereType<AssetImage>().map((asset) => asset.assetName).where((path) => path.startsWith('assets/players/')).toList();
     expect(avatars, hasLength(71));
     expect(avatars, everyElement(isIn(allowed)));
@@ -32,7 +35,7 @@ void main() {
       final field = [for (var index = 0; index < 35; index++)
         tester.widget<Image>(find.descendant(of: find.byKey(ValueKey('wanted_${player}_$index')), matching: find.byType(Image)))
       ];
-      expect(field.where((image) => (image.image as AssetImage).assetName == avatars.first), hasLength(3));
+      expect(field.where((image) => (_originalImage(image.image) as AssetImage).assetName == avatars.first), hasLength(3));
     }
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pump(const Duration(seconds: 4));

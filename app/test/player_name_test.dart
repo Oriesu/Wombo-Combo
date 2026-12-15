@@ -14,6 +14,9 @@ import 'package:wombo_combo_test_target/common/player/player_name.dart';
 import 'package:wombo_combo_test_target/common/player/player_provider.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_logic.dart';
 
+ImageProvider _originalImage(ImageProvider provider) =>
+    provider is ResizeImage ? _originalImage(provider.imageProvider) : provider;
+
 void main() {
   test('only bound catalog names are marked as players when rendering a prompt', () {
     const selection = PromptSelection(poolKey: 'teams', index: 0, playerBindings: ['Bea', 'Jo----'], numberBindings: [4]);
@@ -40,7 +43,7 @@ void main() {
     ));
     final namedImage = find.descendant(of: find.byKey(named), matching: find.byType(Image));
     final image = tester.widget<Image>(namedImage);
-    expect((image.image as AssetImage).assetName, RewardShop.image(RewardShop.starters[1]));
+    expect((_originalImage(image.image) as AssetImage).assetName, RewardShop.image(RewardShop.starters[1]));
     expect(image.width, 18);
     expect(image.excludeFromSemantics, isTrue);
     expect(find.descendant(of: find.byKey(anonymous), matching: find.byType(Image)), findsNothing);

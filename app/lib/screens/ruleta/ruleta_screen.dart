@@ -1377,10 +1377,12 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
         )
       )
     );
-    if (mounted) setState(() {
-      logic.reiniciarParaSiguienteRonda();
-      logic.ensureAffordableSelection(_balance);
-    });
+    if (mounted) {
+      setState(() {
+        logic.reiniciarParaSiguienteRonda();
+        logic.ensureAffordableSelection(_balance);
+      });
+    }
   }
 }
 
