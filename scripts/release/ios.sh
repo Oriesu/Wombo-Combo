@@ -84,4 +84,8 @@ python3 ../../app/tool/ios/sync_ios_localizations.py --verify-ipa "${fresh[0]}"
 python3 "$ROOT/scripts/audits/verify_release_notices.py" --ipa-file "${fresh[0]}"
 copy_artifact "${fresh[0]}" ios.ipa
 FLUTTER_BIN="$SDK" bash "$ROOT/app/tool/ios/build_simulator.sh" "$NEW_VERSION" "$NEW_CODE" "$OUT/ios-simulator.zip"
-finalize_release ios platforms/ios/pubspec.yaml
+if "$PUBLISH_RELEASE"; then
+  finalize_release ios platforms/ios/pubspec.yaml
+else
+  record_local_build ios platforms/ios/pubspec.yaml
+fi
