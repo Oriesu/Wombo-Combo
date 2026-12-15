@@ -71,4 +71,28 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('Tap Race controls fit narrow screens with larger text', (tester) async {
+    tester.view.physicalSize = const Size(320, 680);
+    tester.view.devicePixelRatio = 1;
+    tester.platformDispatcher.textScaleFactorTestValue = 2;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    await tester.pumpWidget(MaterialApp(home: VersusBannerHost(child: VersusTapRaceScreen(
+      players: const ['Ana', 'Beatriz'], onBack: () {}, onNext: () {}
+    ))));
+    await tester.ensureVisible(find.text('Start'));
+    await tester.tap(find.text('Start'));
+    await tester.pump();
+    for (final player in [0, 1]) {
+      final button = find.byKey(ValueKey('tap-race-player-$player'));
+      await tester.ensureVisible(button);
+      await tester.tap(button);
+      await tester.pump();
+      expect(tester.getSize(button).height, greaterThanOrEqualTo(48));
+    }
+    await tester.pumpWidget(const SizedBox.shrink());
+    expect(tester.takeException(), isNull);
+  });
+
 }

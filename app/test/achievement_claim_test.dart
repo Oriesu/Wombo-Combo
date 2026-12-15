@@ -22,6 +22,9 @@ import 'package:wombo_combo_test_target/top_bar/achievement_top_bar.dart';
 import 'package:wombo_combo_test_target/top_bar/achievements/achievement_overlay.dart';
 import 'package:wombo_combo_test_target/top_bar/fortune_wheel/fortune_wheel_overlay.dart';
 
+ImageProvider _originalImage(ImageProvider provider) =>
+    provider is ResizeImage ? _originalImage(provider.imageProvider) : provider;
+
 void main() {
   test('the reward schedule respects difficulty and places pending rewards first', () {
     final points = achievementEntries.where((item) => item.key != AchievementKeys.filthyRich).map((item) => item.reward);
@@ -257,7 +260,7 @@ void main() {
     for (final (index, player) in ['Ana', 'Bea'].indexed) {
       final label = find.byWidgetPredicate((widget) => widget is PlayerName && widget.name == player);
       final image = tester.widget<Image>(find.descendant(of: label, matching: find.byType(Image)));
-      expect((image.image as AssetImage).assetName, service.imageFor(player, index));
+      expect((_originalImage(image.image) as AssetImage).assetName, service.imageFor(player, index));
     }
     await tester.tap(find.byIcon(Icons.close));
     await tester.pumpAndSettle();
@@ -465,7 +468,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(selector, findsNothing);
     final updatedAvatar = tester.widget<Image>(find.descendant(of: entry, matching: find.byType(Image)));
-    expect((updatedAvatar.image as AssetImage).assetName, RewardShop.image('dart'));
+    expect((_originalImage(updatedAvatar.image) as AssetImage).assetName, RewardShop.image('dart'));
     await prefs.setString('achievement_purchases_v1', '{"egg1":30,"egg7":30}');
     await prefs.setString('avatar:Ana', 'egg7');
     service.refreshRewards();
