@@ -174,7 +174,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
       setState(() => _angle = random.nextDouble() * _turn);
       return;
     }
-    final velocity = (random.nextBool() ? 1 : -1) * (18 + random.nextDouble() * 18);
+    final velocity = (random.nextBool() ? 1.0 : -1.0) * (18 + random.nextDouble() * 18);
     _controller.value = _angle;
     _controller.animateWith(FrictionSimulation(
       0.28, _angle, velocity,

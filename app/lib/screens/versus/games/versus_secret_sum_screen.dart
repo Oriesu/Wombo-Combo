@@ -53,6 +53,7 @@ class _SecretSumState extends State<VersusSecretSumScreen> {
       Wrap(alignment: WrapAlignment.center, spacing: 6, runSpacing: 6, children: [
         for (var value = first; value <= last; value++)
           AccessibleTapTarget(
+            key: ValueKey('secret-choice-$label-$value'),
             label: '$label: $value', selected: selected == value,
             onTap: () => choose(value),
             child: ConstrainedBox(

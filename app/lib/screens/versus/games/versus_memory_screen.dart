@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/event_theme.dart';
+import '../../../common/app_accessibility.dart';
 import '../../../common/layout_metrics.dart';
 import '../versus_game_frame.dart';
 import '../versus_text.dart';
