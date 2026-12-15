@@ -2,10 +2,14 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/semantics.dart' show CustomSemanticsAction;
 import 'package:provider/provider.dart';
 
 import '../event_theme.dart';
 import '../../achievements/achievement_service.dart';
+import '../../achievements/reward_shop.dart';
+import '../../l10n/l10n.dart';
+import '../../top_bar/audio/app_audio_controller.dart';
 import 'player_provider.dart';
 
 typedef _RosterDragData = ({Object owner, Object identity});
@@ -201,7 +205,49 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
         return target != null && roster.canLink(identity, target);
       }));
       final preview = linkTarget != null && (name == _linkTarget || name == _sourceName);
-      final tag = widget.itemBuilder(context, name, preview, previewTone);
+      final visualTag = widget.itemBuilder(context, name, preview, previewTone);
+      // Provide equivalent actions for screen readers without requiring a
+      // long press, an insertion gesture or hovering over another player.
+      final actions = <CustomSemanticsAction, VoidCallback>{};
+      if (identity != null && _source == null) {
+        final index = roster.players.indexOf(name);
+        final l = context.l10n;
+        if (roster.canReorder && index >= 0) {
+          void move(int insertionIndex) {
+            if (roster.movePlayer(identity, insertionIndex)) {
+              AppAudioController.instance.playTick();
+              widget.onCommitted?.call();
+            }
+          }
+          if (index > 0) {
+            actions[CustomSemanticsAction(label: '${l.shopText(RewardShop.reorder)}: ${l.previous}')]
+                = () => move(index - 1);
+          }
+          if (index < roster.players.length - 1) {
+            actions[CustomSemanticsAction(label: '${l.shopText(RewardShop.reorder)}: ${l.next}')]
+                = () => move(index + 2);
+          }
+        }
+        for (final other in widget.players) {
+          final target = roster.identityOf(other);
+          if (target == null || !roster.canLink(identity, target)) continue;
+          actions[CustomSemanticsAction(label: '${l.shopText(RewardShop.links)}: $other')] = () {
+            if (!roster.canLink(identity, target)) return;
+            AppAudioController.instance.playTick();
+            roster.toggleLink(identity, target);
+            widget.onCommitted?.call();
+          };
+        }
+      }
+      final partner = roster.linkedPartnerOf(name);
+      final tag = actions.isEmpty ? visualTag : Semantics(
+        container: true,
+        explicitChildNodes: true,
+        label: name,
+        value: partner == null ? null : '${context.l10n.shopText(RewardShop.links)}: $partner',
+        customSemanticsActions: actions,
+        child: visualTag
+      );
       final marker = _linkTarget == null && _insertion?.name == name;
       final left = marker && (_insertion!.before != rtl);
       final itemKey = _itemKeys.putIfAbsent(name, () => GlobalKey());
