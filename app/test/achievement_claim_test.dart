@@ -22,6 +22,9 @@ import 'package:wombo_combo_test_target/top_bar/achievement_top_bar.dart';
 import 'package:wombo_combo_test_target/top_bar/achievements/achievement_overlay.dart';
 import 'package:wombo_combo_test_target/top_bar/fortune_wheel/fortune_wheel_overlay.dart';
 
+ImageProvider _originalImage(ImageProvider provider) =>
+    provider is ResizeImage ? _originalImage(provider.imageProvider) : provider;
+
 void main() {
   test('the reward schedule respects difficulty and places pending rewards first', () {
     final points = achievementEntries.where((item) => item.key != AchievementKeys.filthyRich).map((item) => item.reward);
@@ -55,28 +58,28 @@ void main() {
 
   test('shop rotation keeps offers until the next 24 hour boundary including seasonal changes', () {
     final owned = {RewardShop.permanent.last};
-    final initial = ShopSelection.draw(DateTime(2026, 12, 18, 12), owned);
+    final initial = ShopSelection.draw(DateTime(2026, 12, 9, 12), owned);
     expect(initial.images.toSet(), hasLength(6));
     expect(initial.images, everyElement(predicate<String>((id) =>
       RewardShop.permanent.contains(id) && !RewardShop.starters.contains(id) && !owned.contains(id))));
     expect(initial.event, isNull);
     final persisted = ShopSelection.fromJson(initial.toJson());
-    expect(persisted.at(DateTime(2026, 12, 19, 11, 59), owned).images, initial.images);
+    expect(persisted.at(DateTime(2026, 12, 10, 11, 59), owned).images, initial.images);
     final legacy = ShopSelection.fromJson(ShopSelection(initial.startsAt, initial.images.take(5).toList(), null).toJson());
-    final migrated = legacy.at(DateTime(2026, 12, 18, 13), owned);
+    final migrated = legacy.at(DateTime(2026, 12, 9, 13), owned);
     expect(migrated.startsAt, legacy.startsAt);
     expect(migrated.images.take(5), legacy.images);
     expect(migrated.images.toSet(), hasLength(6));
-    final firstEventOffer = persisted.at(DateTime(2026, 12, 19, 11, 59), owned);
+    final firstEventOffer = persisted.at(DateTime(2026, 12, 10, 11, 59), owned);
     expect(firstEventOffer.imageSlots(owned.contains), ['gift', ...initial.images.skip(1)]);
     final purchased = {...owned, initial.images[1], 'gift'};
-    expect(firstEventOffer.at(DateTime(2026, 12, 19, 11, 59), purchased).imageSlots(purchased.contains),
+    expect(firstEventOffer.at(DateTime(2026, 12, 10, 11, 59), purchased).imageSlots(purchased.contains),
       [null, null, ...initial.images.skip(2)]);
     final nextRotation = firstEventOffer.at(firstEventOffer.expiresAt, purchased);
     expect(nextRotation.startsAt, firstEventOffer.expiresAt);
     expect(nextRotation.event, isNull);
     expect(nextRotation.imageSlots(purchased.contains), everyElement(isNotNull));
-    final holiday = persisted.at(DateTime(2026, 12, 19, 12), owned);
+    final holiday = persisted.at(DateTime(2026, 12, 10, 12), owned);
     expect(holiday.event, 'gift');
     final lastDay = holiday.at(DateTime(2027, 1, 1, 11), owned);
     expect(lastDay.event, isNull);
@@ -136,7 +139,8 @@ void main() {
     expect((await service.rewards).points, 70);
     await service.recordPlayTime(const Duration(hours: 92, minutes: 1));
     expect((await service.rewards).points, 1000);
-    final offer = (await service.shopSelection()).images.first;
+    final offer = (await service.shopSelection()).imageSlots(service.owns).whereType<String>()
+        .firstWhere((id) => RewardShop.price(id) == 15);
     await Future.wait([service.purchase(offer), service.purchase(offer)]);
     expect((await service.rewards).points, 985);
     await service.claim(achievementEntries.last);
@@ -256,7 +260,7 @@ void main() {
     for (final (index, player) in ['Ana', 'Bea'].indexed) {
       final label = find.byWidgetPredicate((widget) => widget is PlayerName && widget.name == player);
       final image = tester.widget<Image>(find.descendant(of: label, matching: find.byType(Image)));
-      expect((image.image as AssetImage).assetName, service.imageFor(player, index));
+      expect((_originalImage(image.image) as AssetImage).assetName, service.imageFor(player, index));
     }
     await tester.tap(find.byIcon(Icons.close));
     await tester.pumpAndSettle();
@@ -464,7 +468,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(selector, findsNothing);
     final updatedAvatar = tester.widget<Image>(find.descendant(of: entry, matching: find.byType(Image)));
-    expect((updatedAvatar.image as AssetImage).assetName, RewardShop.image('dart'));
+    expect((_originalImage(updatedAvatar.image) as AssetImage).assetName, RewardShop.image('dart'));
     await prefs.setString('achievement_purchases_v1', '{"egg1":30,"egg7":30}');
     await prefs.setString('avatar:Ana', 'egg7');
     service.refreshRewards();

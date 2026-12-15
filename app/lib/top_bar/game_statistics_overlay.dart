@@ -223,8 +223,10 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
       Expanded(child: Center(child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 500),
         child: FutureBuilder<void>(future: _loaded, builder: (context, loaded) {
-          if (loaded.hasError) return Center(child: Text(context.l10n.achievementsLoadError,
-            style: TextStyle(color: AppEventPalette.headingColor)));
+          if (loaded.hasError) {
+            return Center(child: Text(context.l10n.achievementsLoadError,
+              style: TextStyle(color: AppEventPalette.headingColor)));
+          }
           if (loaded.connectionState != ConnectionState.done) return const Center(child: CircularProgressIndicator());
           return ListenableBuilder(
             listenable: Listenable.merge([service, GameStatistics.instance]),

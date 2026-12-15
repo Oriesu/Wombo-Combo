@@ -46,7 +46,7 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     final controller = AppEventThemeController.instance;
     await controller.applyPreferences(eventsEnabled: true);
-    controller.setReviewTheme(AppEventTheme.easter);
+    controller.setCalendarDateForTesting(DateTime(2026, 4, 5));
     try {
       expect(controller.canCollectEasterEgg('one_two_three'), isTrue);
       controller.previewEventsEnabled(false);
@@ -59,10 +59,10 @@ void main() {
       await controller.applyPreferences(eventsEnabled: false);
       expect(controller.selected, AppEventTheme.normal);
       expect(controller.canCollectEasterEgg('one_two_three'), isTrue);
-      controller.setReviewTheme(AppEventTheme.halloween);
+      controller.setCalendarDateForTesting(DateTime(2026, 10, 31));
       expect(controller.canCollectEasterEgg('one_two_three'), isFalse);
     } finally {
-      controller.setReviewTheme(null);
+      controller.setCalendarDateForTesting(null);
       controller.cancelEventsPreview();
       await controller.applyPreferences(eventsEnabled: true);
     }
@@ -143,12 +143,12 @@ void main() {
       final prefs = await SharedPreferences.getInstance();
       expect(prefs.getInt(AppEventThemeController.darkColorKey), accent.toARGB32());
       controller.previewEventsEnabled(true);
-      controller.setReviewTheme(AppEventTheme.halloween);
+      controller.setCalendarDateForTesting(DateTime(2026, 10, 31));
       expect(AppEventPalette.uiWhite, Colors.white);
       expect(AppEventPalette.headingColor, isNot(accent));
     } finally {
       controller.cancelAppearancePreview();
-      controller.setReviewTheme(null);
+      controller.setCalendarDateForTesting(null);
       dark.cancelDarkModePreview();
       await controller.applyPreferences(eventsEnabled: true, darkColor: Colors.white);
     }

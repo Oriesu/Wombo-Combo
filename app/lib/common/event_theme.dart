@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
-import 'package:flutter/foundation.dart' show ValueListenable;
+import 'package:flutter/foundation.dart' show ValueListenable, visibleForTesting;
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../top_bar/dark_mode/app_dark_mode_controller.dart';
@@ -79,6 +79,22 @@ class AppEventThemeController extends ChangeNotifier {
   final ValueNotifier<Color?> _darkColorPreview = ValueNotifier<Color?>(null);
   final ValueNotifier<bool?> _eventsPreview = ValueNotifier<bool?>(null);
   AppEventTheme _calendarTheme = AppEventTheme.normal;
+  DateTime? _testCalendarDate;
+
+  @visibleForTesting
+  void setCalendarDateForTesting(DateTime? date) {
+    _testCalendarDate = date;
+    _updateCalendarTheme();
+  }
+
+  AppEventTheme _currentCalendarTheme() => eventForDate(_testCalendarDate ?? DateTime.now());
+
+  void _updateCalendarTheme() {
+    final next = _currentCalendarTheme();
+    if (_calendarTheme == next) return;
+    _calendarTheme = next;
+    notifyListeners();
+  }
   final Map<AppEventTheme, AssetBundle> _bundles = {};
   Timer? _dateTimer;
   Future<void> _saveQueue = Future<void>.value();
@@ -203,11 +219,7 @@ class AppEventThemeController extends ChangeNotifier {
   void refreshDate() {
     _dateTimer?.cancel();
     final now = DateTime.now();
-    final next = eventForDate(now);
-    if (_calendarTheme != next) {
-      _calendarTheme = next;
-      notifyListeners();
-    }
+    _updateCalendarTheme();
     final midnight = DateTime(now.year, now.month, now.day + 1);
     _dateTimer = Timer(midnight.difference(now), refreshDate);
   }
@@ -224,7 +236,7 @@ class AppEventThemeController extends ChangeNotifier {
       _eventsEnabled = eventsEnabled;
       _lightColor = nextColor;
       _darkColor = nextDark;
-      _calendarTheme = eventForDate(DateTime.now());
+      _calendarTheme = _currentCalendarTheme();
       notifyListeners();
       _persist();
     }

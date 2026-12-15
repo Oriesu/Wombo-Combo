@@ -149,9 +149,11 @@ class _AchievementsScreenState extends State<_AchievementsScreen> {
     });
     try {
       final opened = await openNativeAchievements();
-      if (mounted) setState(() {
-        _nativeUnavailable = !opened;
-      });
+      if (mounted) {
+        setState(() {
+          _nativeUnavailable = !opened;
+        });
+      }
     } catch (_) {
       if (mounted) setState(() => _nativeUnavailable = true);
     } finally {

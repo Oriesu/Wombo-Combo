@@ -5,13 +5,20 @@ import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/top_bar/dark_mode/app_dark_mode_controller.dart';
 
+DateTime _seasonalDate(AppEventTheme event) => switch (event) {
+  AppEventTheme.normal => DateTime(2026, 8, 1),
+  AppEventTheme.christmas => DateTime(2026, 12, 25),
+  AppEventTheme.halloween => DateTime(2026, 10, 31),
+  AppEventTheme.easter => DateTime(2026, 4, 5)
+};
+
 void main() {
   testWidgets('shared action styles preserve both tones and seasonal disabled states', (tester) async {
     final events = AppEventThemeController.instance;
     final dark = AppDarkModeController.instance;
     addTearDown(() {
       events.cancelAppearancePreview();
-      events.setReviewTheme(null);
+      events.setCalendarDateForTesting(null);
       dark.cancelDarkModePreview();
     });
     late BuildContext context;
@@ -30,7 +37,7 @@ void main() {
 
     events.previewEventsEnabled(true);
     for (final season in [AppEventTheme.halloween, AppEventTheme.christmas, AppEventTheme.easter]) {
-      events.setReviewTheme(season);
+      events.setCalendarDateForTesting(_seasonalDate(season));
       for (final isDark in [false, true]) {
         dark.previewDarkMode(isDark);
         final style = GameActionButton.navigationStyle(context, tone: LightButtonTone.second,
@@ -58,12 +65,12 @@ void main() {
     final dark = AppDarkModeController.instance;
     addTearDown(() {
       events.cancelAppearancePreview();
-      events.setReviewTheme(null);
+      events.setCalendarDateForTesting(null);
       dark.cancelDarkModePreview();
     });
     events.previewEventsEnabled(true);
     for (final event in AppEventTheme.values) {
-      events.setReviewTheme(event);
+      events.setCalendarDateForTesting(_seasonalDate(event));
       for (final isDark in [false, true]) {
         dark.previewDarkMode(isDark);
         final theme = AppEventPalette.forMode(event, dark: isDark);

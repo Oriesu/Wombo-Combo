@@ -68,11 +68,13 @@ class GameStatistics extends ChangeNotifier {
   static Map<String, int> _decode(String? raw) {
     try {
       final data = jsonDecode(raw ?? '{}');
-      if (data is Map) return {
-        for (final entry in data.entries)
-          if (entry.key is String && entry.value is int && entry.value >= 0)
-            entry.key as String: entry.value as int
-      };
+      if (data is Map) {
+        return {
+          for (final entry in data.entries)
+            if (entry.key is String && entry.value is int && entry.value >= 0)
+              entry.key as String: entry.value as int
+        };
+      }
     } catch (_) {}
     return {};
   }

@@ -323,7 +323,7 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
     return KeyedSubtree(key: _viewportKey, child: DragTarget<_RosterDragData>(
       onWillAcceptWithDetails: (details) => identical(details.data.owner, _dragOwner),
       onAcceptWithDetails: (details) => _finish(details.data.identity, commit: true),
-      builder: (context, _, __) => widget.layoutBuilder(context, items)
+      builder: (context, candidates, rejected) => widget.layoutBuilder(context, items)
     ));
   }
 }

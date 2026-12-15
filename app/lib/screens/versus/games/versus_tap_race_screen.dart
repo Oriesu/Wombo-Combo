@@ -86,43 +86,47 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
               normalBorder: Colors.white.withValues(alpha: 0.35), radius: 16,
               padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6), minimumSize: const Size(0, 48), elevation: 0),
             child: ExcludeSemantics(
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  PlayerName(
-                    widget.players[player],
-                    maxLines: 2,
-                    textAlign: TextAlign.center,
-                    overflow: TextOverflow.ellipsis,
-                    style: TextStyle(
-                      color: AppEventPalette.christmasDarkStyled
-                        ? (_finished ? AppEventPalette.christmasDisabledOnRed : AppEventPalette.actionText(context))
-                        : (AppEventPalette.isEaster ? playerForeground : AppEventPalette.lightTextColor(Colors.white)),
-                      fontSize: LayoutMetrics.font(context, 17),
-                      fontWeight: FontWeight.w700)
-                  ),
-                  const SizedBox(height: 6),
-                  Text(
-                    score.toString(),
-                    style: TextStyle(
-                      color: AppEventPalette.christmasDarkStyled
-                        ? (_finished ? AppEventPalette.christmasDisabledOnRed : AppEventPalette.actionText(context))
-                        : (AppEventPalette.isEaster ? playerForeground : AppEventPalette.lightTextColor(Colors.white)),
-                      fontSize: LayoutMetrics.font(context, 48),
-                      fontWeight: FontWeight.w900)
-                  ),
-                  const SizedBox(height: 4),
-                  Text(
-                    text.value('tap'),
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      color: AppEventPalette.christmasDarkStyled
-                        ? (_finished ? AppEventPalette.christmasDisabledOnRed : AppEventPalette.actionText(context))
-                        : (AppEventPalette.isEaster ? playerForeground : AppEventPalette.lightTextColor(Colors.white)),
-                      fontSize: LayoutMetrics.font(context, 16),
-                      fontWeight: FontWeight.w700)
-                  )
-                ]
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    PlayerName(
+                      widget.players[player],
+                      maxLines: 2,
+                      textAlign: TextAlign.center,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        color: AppEventPalette.christmasDarkStyled
+                          ? (_finished ? AppEventPalette.christmasDisabledOnRed : AppEventPalette.actionText(context))
+                          : (AppEventPalette.isEaster ? playerForeground : AppEventPalette.lightTextColor(Colors.white)),
+                        fontSize: LayoutMetrics.font(context, 17),
+                        fontWeight: FontWeight.w700)
+                    ),
+                    const SizedBox(height: 6),
+                    Text(
+                      score.toString(),
+                      style: TextStyle(
+                        color: AppEventPalette.christmasDarkStyled
+                          ? (_finished ? AppEventPalette.christmasDisabledOnRed : AppEventPalette.actionText(context))
+                          : (AppEventPalette.isEaster ? playerForeground : AppEventPalette.lightTextColor(Colors.white)),
+                        fontSize: LayoutMetrics.font(context, 48),
+                        fontWeight: FontWeight.w900)
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      text.value('tap'),
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        color: AppEventPalette.christmasDarkStyled
+                          ? (_finished ? AppEventPalette.christmasDisabledOnRed : AppEventPalette.actionText(context))
+                          : (AppEventPalette.isEaster ? playerForeground : AppEventPalette.lightTextColor(Colors.white)),
+                        fontSize: LayoutMetrics.font(context, 16),
+                        fontWeight: FontWeight.w700)
+                    )
+                  ]
+                )
               )
             )
           )

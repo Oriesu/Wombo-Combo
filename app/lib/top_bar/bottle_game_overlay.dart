@@ -17,7 +17,7 @@ import 'audio/app_audio_controller.dart';
 Future<void> showBottleGameOverlay(BuildContext context) {
   if (!AchievementService.instance.owns(RewardShop.bottle)) return Future<void>.value();
   AppAudioController.instance.playTick();
-  return showGameOverlay(context, pageBuilder: (context, _, __) => const _BottleGameOverlay());
+  return showGameOverlay(context, pageBuilder: (context, animation, secondaryAnimation) => const _BottleGameOverlay());
 }
 
 class BottleGraphic extends StatelessWidget {
