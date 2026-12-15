@@ -100,7 +100,6 @@ Paths are canonical and relative to `app/`. The build-time source selector mater
 | `lib/achievements/achievement_service.dart` | Shared local progress, deduplication and synchronization orchestration |
 | `lib/achievements/achievement_backend.dart` | Native storage, Game Center, Play Games and cloud transport; `achievement_backend_web.dart` provides the Web backend |
 | `lib/achievements/achievement_progress.dart` | Shared persisted progress and migration helpers |
-| `lib/achievements/achievement_routing.dart` | Shared routing of achievement events |
 | `lib/achievements/achievement_visibility.dart` | Seasonal visibility and progress-based ordering |
 | `lib/top_bar/achievements/achievement_overlay.dart` | Localized trophy control and progress display |
 | `lib/common/easter_egg.dart` | Easter collectible placement and interaction |

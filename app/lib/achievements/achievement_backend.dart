@@ -1,6 +1,5 @@
 import 'dart:async' show TimeoutException;
 import 'dart:io' show Platform;
-import 'dart:typed_data' show Uint8List;
 
 import 'package:flutter/foundation.dart' show debugPrint;
 import 'package:flutter/services.dart';

@@ -485,17 +485,16 @@ class _AchievementTile extends StatelessWidget {
 }
 
 class _RewardIcon extends StatelessWidget {
-  const _RewardIcon({required this.size, this.pending = false, this.trophy = false, this.color});
+  const _RewardIcon({required this.size, this.pending = false, this.trophy = false});
 
   final double size;
   final bool pending;
   final bool trophy;
-  final Color? color;
 
   @override
   Widget build(BuildContext context) => NotificationDot(
     size: size, visible: pending, dotKey: ValueKey(trophy ? 'trophy-pending-dot' : 'reward-pending-dot'),
-    child: trophy ? WebpIcon('ui_trophy.webp', size: size, color: color ?? AppEventPalette.topBarIcon(context))
+    child: trophy ? WebpIcon('ui_trophy.webp', size: size, color: AppEventPalette.topBarIcon(context))
         : Image.asset('assets/memory/diamond.webp', width: size, height: size, excludeFromSemantics: true)
   );
 }

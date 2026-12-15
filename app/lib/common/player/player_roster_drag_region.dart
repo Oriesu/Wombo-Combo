@@ -281,7 +281,7 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
         child: Stack(
           clipBehavior: Clip.none,
           children: [
-            KeyedSubtree(key: itemKey, child: !canDrag || identity == null ? tag : LongPressDraggable<_RosterDragData>(
+            KeyedSubtree(key: itemKey, child: !canDrag ? tag : LongPressDraggable<_RosterDragData>(
               data: (owner: _dragOwner, identity: identity),
               maxSimultaneousDrags: _source == null || identical(_source, identity) ? 1 : 0,
               hitTestBehavior: HitTestBehavior.opaque,
