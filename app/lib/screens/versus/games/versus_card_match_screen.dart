@@ -357,7 +357,8 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
                 Expanded(
                   child: ValueListenableBuilder<int>(
                     valueListenable: _seconds,
-                    builder: (context, seconds, _) => GameTimerDisplay(seconds: seconds, durationSeconds: _durationMs / 1000, compact: true)
+                    builder: (context, seconds, _) => GameTimerDisplay(
+                      seconds: seconds, durationSeconds: _durationMs / 1000, compact: true)
                   )
                 )
               ]
