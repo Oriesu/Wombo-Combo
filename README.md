@@ -17,11 +17,11 @@ The current Android, iOS and Web projects use the modern Flutter toolchain; the 
 
 ## Game modes
 
-Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. Versus offers 33 challenges, including 17 interactive games available directly from the Minigames gallery. iOS opens the Normal board and offers Roulette for fun or with in-game points. Android, Android Legacy and Web also offer the With alcohol board and Shots roulette. See [Game modes and rules](docs/game-modes.md).
+Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. Versus offers 33 challenges, including 17 interactive games available directly from the Minigames gallery. The interactive catalog includes Four in a Row, three-piece tic-tac-toe, Brisca and Secret Sum. iOS opens the Normal board and offers Roulette for fun or with points from the shared reward balance. Android, Android Legacy and Web also offer the With alcohol board and Shots roulette. See [Game modes and rules](docs/game-modes.md).
 
 ## Progression and native services
 
-The apps use gameplay-earned points to unlock avatars and features, with seasonal discoveries and localized achievements. The catalog contains 36 achievements on iOS and 38 on the other platforms. Android and Android Legacy integrate Google Play Games achievements and Saved Games; compatible signed iOS builds integrate Apple Game Center achievements and iCloud Documents through GameKit. Native achievement lists and official achievement artwork are available through the corresponding service when configured. Local progress remains available offline; Web is local-only. Cloud saves are account-specific and do not transfer between Google and Apple. Store approval, service configuration and physical-device verification remain separate from source implementation.
+The apps use gameplay-earned points to unlock avatars and features, with seasonal discoveries and localized achievements. The catalog contains 36 achievements on iOS and 38 on the other platforms. The reward shop offers six permanent features (player reordering, avatar selection, statistics, Spin the Bottle, Fortune Wheel and player linking), each with a recorded tutorial, and rotating avatar offers. Local statistics record gameplay even before the dashboard is unlocked. Android and Android Legacy integrate Google Play Games achievements and Saved Games; compatible signed iOS builds integrate Apple Game Center achievements and iCloud Documents through GameKit. Native achievement lists and official achievement artwork are available through the corresponding service when configured. Local progress remains available offline; Web is local-only. Modern Android can also report new gameplay counters, effective play time and completion percentage through the verified Play Games session. Android Legacy, iOS and Web keep these activity counters local. See [Game Stats](docs/game-stats.md) for the reporting boundary and external console configuration. Cloud saves are account-specific and do not transfer between Google and Apple. Store approval, service configuration and physical-device verification remain separate from source implementation.
 
 ## Documentation
 
@@ -35,6 +35,7 @@ The apps use gameplay-earned points to unlock avatars and features, with seasona
 | Accessibility and assistive technology | [Accessibility](docs/accessibility.md) |
 | Appearance, calendar events, seasonal resources and rules | [Appearance and event themes](docs/event-themes.md) |
 | Achievement catalog, rewards, Game Center, Play Games and cloud saves | [Achievements](docs/achievements.md) |
+| Local statistics and Google Play Game Stats | [Game Stats](docs/game-stats.md) |
 | Interface translations and generation | [UI localization](docs/ui-localization.md) |
 | Game translations, vocabulary and linguistic review | [Game localization](docs/game-localization.md) |
 | Local execution, auditing and release builds | [Development and maintenance tools](docs/scripts.md) |

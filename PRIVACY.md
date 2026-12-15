@@ -1,6 +1,6 @@
 # Wombo Combo Privacy Policy
 
-Last updated: 1 December 2026.
+Last updated: 15 December 2026.
 
 [Wombo Combo privacy policy](https://wombocombo.netlify.app/privacidad/).
 
@@ -10,7 +10,7 @@ Javier Sánchez Martínez (Oriesu) is the controller of personal data received f
 
 ## Local data and game operation
 
-Player names or nicknames, preferences such as language, appearance and sound, game progress and achievements are stored on your device or browser to operate the game. Android widgets share relevant local data with the app. Your operating system may back up app data and restore it after reinstallation. You can use nicknames and clear app or site data in your device or browser settings; backups and progress synchronised with external services are managed separately. Local game data is not automatically sent to the developer during ordinary gameplay, but some of it may be included in a report you choose to submit.
+Player names or nicknames, preferences such as language, appearance and sound, game progress, achievements, avatar preferences and gameplay statistics are stored on your device or browser to operate the game. Local statistics may include game and prompt counts, play time, group size and the names or nicknames entered for group activity, even if the statistics dashboard has not been unlocked. Android widgets share relevant local data with the app. Your operating system may back up app data and restore it after reinstallation. You can use nicknames and clear app or site data in your device or browser settings; backups and progress synchronised with external services are managed separately. Local game data is not automatically sent to the developer during ordinary gameplay, but some of it may be included in a report you choose to submit.
 
 ## Optional reports and contact
 
@@ -30,9 +30,16 @@ Advertising is available only in the modern Android app, which integrates Google
 
 ## Google Play Games
 
-If you use Play Games on Android, the service may synchronise achievement progress and unlocks with your Google account. Progress is also stored locally. On Android with a verified Play Games account, the app may also send new gameplay counters, effective play time and overall completion percentage to Google Play Games. These statistics exclude player names, group activity and the text of questions and challenges. Google manages its account and service data under its privacy policy. You can manage your profile, delete Play Games data or stop using synchronisation. Clearing local data does not necessarily remove achievements already synchronised.
+If you use Play Games on Android, the service may synchronise achievement progress and unlocks with your Google account. Progress is also stored locally. On modern Android with a verified Play Games account, the app may also send new gameplay counters, effective play time and overall completion percentage to Google Play Games. Android Legacy, iOS and Web keep these activity statistics local. These statistics exclude player names, group activity and the text of questions and challenges. Google manages its account and service data under its privacy policy. You can manage your profile, delete Play Games data or stop using synchronisation. Clearing local data does not necessarily remove achievements already synchronised.
 
 - [Manage Play Games data](https://support.google.com/googleplay/answer/9130646)
+- [Google Privacy Policy](https://policies.google.com/privacy)
+
+## Apple Game Center and iCloud
+
+When the corresponding capabilities are enabled in the signed iOS build and you use Apple's services, Game Center may synchronise achievements with your Apple account. The separate iCloud Documents saved-game integration may synchronise progress, claimed rewards, purchases, recorded play time and manual avatar selections associated with entered player names. Play Games Saved Games on Android and Android Legacy may synchronise the corresponding progress records with the verified Google account. These saved games do not include the active roster, active game or local group-activity counters. The providers manage their account and service data under their own privacy policies. Clearing local app data does not necessarily remove synchronised records.
+
+- [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
 - [Google Privacy Policy](https://policies.google.com/privacy)
 
 ## Web fonts
@@ -44,7 +51,7 @@ The web application uses Google Fonts to load Noto typefaces when needed for lan
 
 ## Providers and recipients
 
-Supabase provides report receipt and storage infrastructure; Netlify hosts the website; Google provides the advertising, Play Games and web font delivery services described above. Infrastructure providers may process connection-related technical information such as IP addresses and service logs to operate and protect their services. External links are governed by the relevant services' own policies. International transfers must comply with applicable data protection safeguards; you may ask the controller for further information about providers and transfers.
+Supabase provides report receipt and storage infrastructure; Netlify hosts the website; Google provides the advertising, Play Games and web font delivery services described above, and Apple provides the optional Game Center and iCloud services. Infrastructure providers may process connection-related technical information such as IP addresses and service logs to operate and protect their services. External links are governed by the relevant services' own policies. International transfers must comply with applicable data protection safeguards; you may ask the controller for further information about providers and transfers.
 
 - [Supabase Privacy Policy](https://supabase.com/privacy)
 - [Netlify Privacy Policy](https://www.netlify.com/privacy/)

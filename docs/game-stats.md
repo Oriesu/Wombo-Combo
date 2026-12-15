@@ -1,4 +1,8 @@
-# Google Play Games: Game Stats
+# Local statistics and Google Play Games: Game Stats
+
+## Local dashboard
+
+Activity is recorded on all four targets independently of the shop unlock. The dashboard costs 100 gameplay-earned points and opens from the right-hand top-bar menu. It has three sections: Game progress (achievements, purchased features and images, and overall completion); How much have I played? (effective time, prompts, matches and spins, per-Versus counts, board landings); and My group (average group size and a ranking of names used in recorded sessions). Locked Bottle and Fortune Wheel metrics are hidden until their respective unlocks. Start and finish spaces are not counted. Local group data and per-mode counters are stored in the application's preferences; new activity counters start when their tracking is introduced rather than reconstructing historical activity.
 
 ## Runtime
 
