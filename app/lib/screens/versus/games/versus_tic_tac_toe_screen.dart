@@ -1,10 +1,10 @@
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../../../common/app_accessibility.dart';
-import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
 import '../versus_game_frame.dart';
 import '../versus_text.dart';
+import 'versus_tile_style.dart';
 
 class VersusTicTacToeScreen extends StatefulWidget {
   const VersusTicTacToeScreen({
@@ -49,7 +49,6 @@ class _VersusTicTacToeScreenState extends State<VersusTicTacToeScreen> {
   @override
   Widget build(BuildContext context) {
     final text = VersusText.of(context);
-    final highContrast = AppAccessibility.highContrast(context);
     final finished = _winner != null;
     final result = _winner == -1
         ? text.value('draw')
@@ -70,10 +69,14 @@ class _VersusTicTacToeScreenState extends State<VersusTicTacToeScreen> {
       content: const SizedBox.shrink(),
       contentBuilder: (ctx, available) {
         // Nine truly square cells; the panel's height follows the grid.
-        final boardWidth = math.min(
+        final desiredWidth = math.min(
           LayoutMetrics.containerWidth(available.width, 0.91),
           LayoutMetrics.containerHeight(available.height, 0.82)
         );
+        // The parent scrolls vertically, so a short viewport must not shrink
+        // the actionable cells below the standard touch target.
+        final boardWidth = math.min(available.width,
+          math.max(desiredWidth, AppAccessibility.minimumTouchSize * 3 / 0.972));
         final spacing = boardWidth * 0.014;
         return Padding(
           padding: EdgeInsets.symmetric(
@@ -98,7 +101,6 @@ class _VersusTicTacToeScreenState extends State<VersusTicTacToeScreen> {
                               context,
                               text,
                               row * 3 + column,
-                              highContrast: highContrast,
                               finished: finished
                             )
                           )
@@ -118,7 +120,6 @@ class _VersusTicTacToeScreenState extends State<VersusTicTacToeScreen> {
     BuildContext context,
     VersusText text,
     int index, {
-    required bool highContrast,
     required bool finished
   }) {
     final owner = _cells[index];
@@ -127,18 +128,13 @@ class _VersusTicTacToeScreenState extends State<VersusTicTacToeScreen> {
       onTap: owner == null && !finished ? () => _play(index) : null,
       label: '${text.value('cell')} ${index + 1}, ${owner == null
               ? text.value('emptyCell')
-              : widget.players[owner]}',
+              : '${widget.players[owner]} (${owner == 0 ? 'X' : 'O'})'}',
       child: Material(
-        color: highContrast ? Colors.black : const Color(0xFF382349),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(8),
-          side: BorderSide(
-            color: highContrast ? AppEventPalette.uiWhite : Colors.white38
-          )
-        ),
+        color: VersusTileStyle.faceDownColor(context),
+        shape: VersusTileStyle.shape(context),
+        clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: owner == null && !finished ? () => _play(index) : null,
-          borderRadius: BorderRadius.circular(8),
           child: Center(
             child: ExcludeSemantics(
               child: FittedBox(
@@ -146,14 +142,9 @@ class _VersusTicTacToeScreenState extends State<VersusTicTacToeScreen> {
                 child: Text(
                   owner == null ? '' : owner == 0 ? 'X' : 'O',
                   style: TextStyle(
-                    fontSize: 40,
+                    fontSize: LayoutMetrics.font(context, 40),
                     fontWeight: FontWeight.w800,
-                    color: AppAccessibility.readableAccentText(
-                      context,
-                      owner == 0
-                          ? const Color(0xFF9BE6FF)
-                          : const Color(0xFFFFA9DA)
-                    )
+                    color: VersusTileStyle.markColor(context, owner ?? 0)
                   )
                 )
               )
