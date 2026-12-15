@@ -116,6 +116,7 @@ class PlayersProvider extends ChangeNotifier {
     final from = _players.indexOf(name);
     final to = insertionIndex > from ? insertionIndex - 1 : insertionIndex;
     if (from == to) return false;
+    AchievementService.instance.rememberDefaultPlayerAvatars(_players);
     _players.removeAt(from);
     _players.insert(to, name);
     _notifyAndSync();
@@ -133,6 +134,7 @@ class PlayersProvider extends ChangeNotifier {
   void removePlayer(String name) {
     final identity = _identities.remove(name);
     if (identity == null) return;
+    AchievementService.instance.rememberDefaultPlayerAvatars(_players);
     _players.remove(name);
     _links.remove(_linkFor(identity));
     _notifyAndSync();
