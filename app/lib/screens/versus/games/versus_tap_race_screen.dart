@@ -79,6 +79,7 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
           width: double.infinity,
           height: buttonHeight,
           child: ElevatedButton(
+            key: ValueKey('tap-race-player-$player'),
             onPressed: _finished ? null : () => _tap(player),
             style: GameActionButton.playerStyle(context, fill: color, foreground: playerForeground,
               enabled: !_finished, highContrast: highContrast, disabledAlpha: 0.65,

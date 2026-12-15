@@ -12,6 +12,7 @@ import '../screens/versus/versus_challenge.dart';
 import '../data/prompt_pool_indices.dart';
 import 'achievement_backend.dart';
 import 'reward_shop.dart';
+import 'shop_inventory.dart';
 import 'achievement_catalog.dart';
 import 'achievement_progress.dart';
 import 'achievement_remote_queue.dart';
@@ -62,23 +63,15 @@ class AchievementService extends ChangeNotifier {
   static const _reviewCreditKey = 'achievement_review_credit_v1';
   static const _reviewCredit = 1000;
   CloudProgressStore get _cloudStore => CloudProgressStore(_prefs!);
-  Map<String, dynamic> get _shop {
-    final purchases = jsonDecode(_prefs?.getString(_shopKey) ?? '{}') as Map<String, dynamic>;
-    for (final id in RewardShop.legacyEggs) {
-      final paid = purchases.remove(id);
-      if (paid is int) purchases['bunny'] = (purchases['bunny'] as int? ?? 0) + paid;
-    }
-    return purchases;
-  }
-  bool owns(String id) => RewardShop.starters.contains(id) || _shop.containsKey(id);
+  final _inventoryCache = ShopInventoryCache();
+  ShopInventory get _inventory => _inventoryCache.read(_prefs?.getString(_shopKey) ?? '{}');
+  Map<String, dynamic> get _shop => _inventory.purchases;
+  bool owns(String id) => RewardShop.starters.contains(id) || _inventory.owns(id);
   bool get hasFreeShopOffer => _initialized && RewardShop.hasFreeOffer(owns, DateTime.now());
   Duration get totalPlayTime => Duration(milliseconds: _prefs == null ? 0 : _cloudStore.playMilliseconds);
-  List<String> get ownedImages {
-    final purchased = _shop;
-    return RewardShop.images.where((id) => RewardShop.starters.contains(id) || purchased.containsKey(id)).toList();
-  }
+  List<String> get ownedImages => List.of(_inventory.images);
   String imageFor(String name, int index) {
-    final icons = ownedImages;
+    final icons = _inventory.images;
     final saved = _prefs?.getString('avatar:$name');
     final chosen = RewardShop.legacyEggs.contains(saved) ? 'bunny' : saved;
     final automatic = _prefs?.getString('avatar_default:$name');
@@ -91,7 +84,7 @@ class AchievementService extends ChangeNotifier {
   void rememberDefaultPlayerAvatars(List<String> players) {
     final prefs = _prefs;
     if (prefs == null) return;
-    final icons = ownedImages;
+    final icons = _inventory.images;
     for (var index = 0; index < players.length; index++) {
       final key = 'avatar_default:${players[index]}';
       if (icons.contains(prefs.getString(key))) continue;
@@ -107,7 +100,7 @@ class AchievementService extends ChangeNotifier {
 
   Future<void> selectIcon(String player, String id) => _enqueue(() async {
     await _ensureInitialized();
-    if (!owns(RewardShop.manual) || !ownedImages.contains(id)) return;
+    if (!owns(RewardShop.manual) || !_inventory.images.contains(id)) return;
     try {
       await _cloudStore.selectAvatar(player, id);
     } catch (_) {
@@ -241,7 +234,7 @@ class AchievementService extends ChangeNotifier {
     final wallet = _wallet(AchievementSyncUpdate());
     final price = RewardShop.price(id);
     if (price > 0 && wallet.points < price) return;
-    final next = _shop;
+    final next = Map<String, dynamic>.of(_shop);
     next[id] = price;
     if (wallet.points >= 1000) next['richUnlocked'] = true;
     try {
@@ -256,7 +249,7 @@ class AchievementService extends ChangeNotifier {
     final completed = achievementEntries.where((item) => item.isComplete(progress)).length;
     final mechanics = RewardShop.mechanics.keys.where(owns).length;
     final total = achievementEntries.length + RewardShop.mechanics.length + RewardShop.images.length;
-    return total == 0 ? 0.0 : (completed + mechanics + ownedImages.length) / total;
+    return total == 0 ? 0.0 : (completed + mechanics + _inventory.images.length) / total;
   }
 
   void _scheduleGameStatsProgress() {

@@ -59,8 +59,7 @@ void main() {
     await tester.pump();
     final frame = find.byType(VersusGameFrame);
     final original = tester.widget<VersusGameFrame>(frame);
-    final buttons = find.descendant(of: frame, matching: find.byType(ElevatedButton));
-    final first = find.ancestor(of: find.text('Ana', findRichText: true), matching: buttons);
+    final first = find.byKey(const ValueKey('tap-race-player-0'));
     expect(first, findsOneWidget);
     await tester.tap(first);
     await tester.pump();
