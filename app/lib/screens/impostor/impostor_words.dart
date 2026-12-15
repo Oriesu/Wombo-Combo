@@ -1,7 +1,4 @@
-import 'dart:convert';
 import 'dart:ui' show Locale;
-import 'package:flutter/services.dart' show rootBundle;
-import '../../common/app_assets.dart';
 import '../../data/game_data.dart';
 import '../../data/prompt_pool_repository.dart';
 
@@ -23,23 +20,14 @@ abstract final class ImpostorWords {
     if (_cache.containsKey(catalog)) return;
     await _loading.putIfAbsent(catalog, () async {
       try {
-        var common = GameData.impostorComunes;
-        var similar = GameData.impostorSimilares;
-        if (common == null || similar == null) {
-          // Do not pretend English words are a translation.
-          final raw = await rootBundle.loadString(
-            appAssetKey('assets/i18n/game_data_en_world.json')
-          );
-          final fallback = jsonDecode(raw) as Map<String, dynamic>;
-          common = (fallback['impostorComunes'] as List).cast<String>();
-          similar = (fallback['impostorSimilares'] as List).cast<String>();
-        }
-        if (common.length != PromptPoolKeys.impostorWordCount || similar.length != PromptPoolKeys.impostorWordCount) {
-          throw const FormatException('Impostor needs ${PromptPoolKeys.impostorWordCount} words per list.');
+        final common = GameData.impostorComunes;
+        final similar = GameData.impostorSimilares;
+        if (common == null || similar == null || common.isEmpty || common.length != similar.length) {
+          throw const FormatException('Impostor needs nonempty, equally sized word lists.');
         }
         final unique = <String>{};
         final pairs = <ImpostorWordPair>[];
-        for (var i = 0; i < PromptPoolKeys.impostorWordCount; i++) {
+        for (var i = 0; i < common.length; i++) {
           final first = common[i].trim();
           final second = similar[i].trim();
           if (first.isEmpty || second.isEmpty ||
@@ -60,7 +48,7 @@ abstract final class ImpostorWords {
   static const String _poolKey = PromptPoolKeys.impostorPairs;
 
   /// Reserve distinct pairs and persist their pending indices between games.
-  /// The repository refills the 300-item pool only when exhausted.
+  /// The repository refills the active word pool only when exhausted.
   static Future<List<ImpostorWordPair>> drawPairs(
     Locale locale,
     int count

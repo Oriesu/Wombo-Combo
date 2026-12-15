@@ -10,17 +10,39 @@ const String discoveredPrefix = 'achievement_discovered_v1_';
 const String remainingPrefix = 'shared_prompt_pool_remaining_v3_';
 const galleryGamesKey = 'achievement_gallery_games_v1';
 const legacyGalleryKey = 'achievement_gallery_completed_before_expansion';
+const completedCatalogsKey = 'achievement_completed_catalogs_v1';
 const originalGalleryGames = <String>{
   'ticTacToe', 'pong', 'memory', 'poker', 'wanted', 'tapRace', 'trafficLight', 'perfectTimer', 'higherLower', 'cardMatch', 'precision', 'blackjack', 'diceDuel'
 };
 
 Future<bool> preserveGalleryCompletion(SharedPreferences prefs) async {
   final saved = prefs.getBool(legacyGalleryKey);
-  if (saved != null) return saved;
-  final played = prefs.getStringList(galleryGamesKey)?.toSet() ?? {};
-  final earned = played.containsAll(originalGalleryGames);
-  if (!await prefs.setBool(legacyGalleryKey, earned)) throw StateError('Could not save gallery achievement migration');
+  if (saved == true) return true;
+  final played = prefs.getStringList(galleryGamesKey)?.toSet() ?? <String>{};
+  final earned = (saved == null && played.containsAll(originalGalleryGames)) ||
+      (galleryAchievementGames.isNotEmpty && played.containsAll(galleryAchievementGames));
+  if (saved != earned && !await prefs.setBool(legacyGalleryKey, earned)) {
+    throw StateError('Could not save gallery achievement migration');
+  }
   return earned;
+}
+
+/// Preserve earned completions even if a future version extends a catalog.
+Set<String> completedCatalogAchievements(SharedPreferences prefs) =>
+    (prefs.getStringList(completedCatalogsKey)?.toSet() ?? <String>{})
+      .intersection(catalogCompletionAchievementKeys)
+      .intersection(achievementEntries.map((item) => item.key).toSet());
+
+Future<void> preserveCatalogAchievements(SharedPreferences prefs, AchievementSyncUpdate update) async {
+  final saved = completedCatalogAchievements(prefs);
+  final earned = achievementEntries.where((item) =>
+      catalogCompletionAchievementKeys.contains(item.key) && item.isComplete(update)).map((item) => item.key);
+  final before = saved.length;
+  saved.addAll(earned);
+  if (saved.length != before && !await prefs.setStringList(completedCatalogsKey, saved.toList()..sort())) {
+    throw StateError('Could not persist catalog achievements');
+  }
+  update.unlock.addAll(saved);
 }
 
 const String playedModesKey = 'achievement_played_generic_modes_v1';
@@ -97,6 +119,6 @@ Map<String, int> achievementPoolLengths() => <String, int>{
   AchievementPoolKeys.dares: GameData.retos.length,
   AchievementPoolKeys.teams: GameData.equipos.length,
   if (includesDrinkingPrompts) AchievementPoolKeys.drinkingPhrases: GameData.beber.length,
-  AchievementPoolKeys.impostorPairs: AchievementPoolKeys.impostorWordCount,
+  AchievementPoolKeys.impostorPairs: GameData.impostorComunes?.length ?? 0,
   AchievementPoolKeys.neverHaveIEver: GameData.yoNuncaFrases.length
 };

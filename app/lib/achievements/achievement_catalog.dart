@@ -1,5 +1,6 @@
 import '../common/drinking_prompts.dart';
 import '../data/prompt_pool_keys.dart';
+import '../screens/versus/versus_challenge.dart';
 
 abstract final class AchievementKeys {
   static const String womboComboRulebook = 'wombo_combo_rulebook';
@@ -54,7 +55,6 @@ abstract final class AchievementPoolKeys {
   static const String drinkingPhrases = PromptPoolKeys.beber;
   static const String neverHaveIEver = PromptPoolKeys.yoNuncaFrases;
   static const String impostorPairs = PromptPoolKeys.impostorPairs;
-  static const int impostorWordCount = PromptPoolKeys.impostorWordCount;
 
   static const List<String> all = <String>[
     if (includesDrinkingPrompts) rules,
@@ -218,7 +218,22 @@ class AchievementRules {
   }
 }
 
-const achievementTargets = <String, int>{
+/// The same catalog drives the gallery, discovery tracking and the target.
+final galleryAchievementGames = Set<String>.unmodifiable(
+  VersusChallenge.values.where((game) => game.onPhone).map((game) => game.name)
+);
+
+/// Only achievements defined as completing a content catalog are latched.
+const catalogCompletionAchievementKeys = <String>{
+  AchievementKeys.womboComboRulebook, AchievementKeys.teamChallengeChampion,
+  AchievementKeys.terribleDecisionsExpert, AchievementKeys.truthSeeker,
+  AchievementKeys.womboComboGeek, AchievementKeys.mostLikelyLegend,
+  AchievementKeys.womboComboBottomsUp, AchievementKeys.daredevilAll,
+  AchievementKeys.countdownAll, AchievementKeys.neverAll, AchievementKeys.impostorAll,
+  AchievementKeys.genericAllPlayed, AchievementKeys.minigameExplorer
+};
+
+final achievementTargets = Map<String, int>.unmodifiable({
   AchievementKeys.daredevil100: 100,
   AchievementKeys.countdown100: 100,
   AchievementKeys.countdown300: 300,
@@ -227,10 +242,10 @@ const achievementTargets = <String, int>{
   AchievementKeys.never500: 500,
   AchievementKeys.impostor100: 100,
   AchievementKeys.halloweenJokers: 4,
-  AchievementKeys.minigameExplorer: 17,
+  AchievementKeys.minigameExplorer: galleryAchievementGames.length,
   AchievementKeys.impostorRoleMaster: 3,
   AchievementKeys.easterEggs: 7
-};
+});
 
 class AchievementEntry {
   const AchievementEntry(this.key);
