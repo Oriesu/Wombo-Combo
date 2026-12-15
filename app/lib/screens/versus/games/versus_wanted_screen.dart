@@ -7,6 +7,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
+import '../../../common/app_assets.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/layout_metrics.dart';
 import '../versus_game_frame.dart';
@@ -182,6 +183,7 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
                 LayoutMetrics.containerHeight(field.maxHeight, 1 / 5.7));
               // Keep the rotated artwork inside the field, with a margin
               // larger than the extra radius of a 45-degree rotation.
+              final decodeWidth = assetDecodeExtent(iconSize, MediaQuery.devicePixelRatioOf(context));
               final inset = iconSize * 0.24;
               final maxLeft = math.max(inset, field.maxWidth - iconSize - inset);
               final maxTop = math.max(inset, field.maxHeight - iconSize - inset);
@@ -204,8 +206,10 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
                         valueListenable: _motion,
                         child: index == eggIndex
                             ? EasterReplacement(2, size: iconSize, onTap: () => _tap(player, index),
-                                original: Image.asset(_assets[_targets[player][index].asset], width: iconSize, height: iconSize))
-                            : Image.asset(_assets[_targets[player][index].asset], width: iconSize, height: iconSize, fit: BoxFit.contain),
+                                original: Image.asset(_assets[_targets[player][index].asset], width: iconSize, height: iconSize,
+                                  cacheWidth: decodeWidth))
+                            : Image.asset(_assets[_targets[player][index].asset], width: iconSize, height: iconSize,
+                                cacheWidth: decodeWidth, fit: BoxFit.contain),
                         builder: (context, _, child) {
                           final icon = _targets[player][index];
                           return Positioned(

@@ -212,6 +212,8 @@ class GameBoard extends StatelessWidget {
             BoardCellType.communist => l10n.communistRoundTitle
           });
           final description = cellDescription.isEmpty ? '' : ', $cellDescription';
+          final visiblePlayers = movingPlayerIndex != null && playersHere.contains(movingPlayerIndex)
+              ? playersHere.where((p) => p != movingPlayerIndex).toList() : playersHere;
           rowCells.add(
             Semantics(
               label: '${l10n.cellNumber(cellNumber)}$description$playersDescription',
@@ -252,7 +254,7 @@ class GameBoard extends StatelessWidget {
                             )
                           )
                         ),
-                          ..._getPlayerMarkers(movingPlayerIndex == null ? playersHere : playersHere.where((p) => p != movingPlayerIndex).toList(), cellWidth)
+                        ..._getPlayerMarkers(visiblePlayers, cellWidth)
                       ]
                     )
                   )
