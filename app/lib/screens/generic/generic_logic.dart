@@ -243,7 +243,6 @@ class PromptGameLogic {
   bool get showContent => _showContent;
   bool get restoredState => _restoredState;
   String? get currentSourceKey => _currentSourceKey;
-  PromptSelection? get currentSelection => _currentSelection;
   int get currentPlayerIndex => _currentPlayerIndex;
   List<String> get teamBlue => List<String>.unmodifiable(_teamBlue);
   List<String> get teamRed => List<String>.unmodifiable(_teamRed);
@@ -336,13 +335,6 @@ class PromptGameLogic {
   void nextPlayer() {
     if (players.isEmpty) return;
     _currentPlayerIndex = (_currentPlayerIndex + 1) % players.length;
-    _saveSnapshot();
-    onPlayerChanged?.call(currentPlayer);
-  }
-
-  void shufflePlayers() {
-    players.shuffle();
-    _currentPlayerIndex = 0;
     _saveSnapshot();
     onPlayerChanged?.call(currentPlayer);
   }

@@ -306,8 +306,6 @@ String? _routeFor(
     return routes[language];
   }
 
-String routeLanguageCode(String route) => route.split('_').first.toLowerCase();
-
 String? _normalizeScript(String? scriptCode) {
   final value = scriptCode?.trim();
   if (value == null || value.isEmpty) return null;

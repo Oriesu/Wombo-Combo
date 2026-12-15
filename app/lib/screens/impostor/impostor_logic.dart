@@ -196,8 +196,6 @@ class ImpostorGame {
     return player.role == ImpostorRole.infiltrator ? pair.similar : pair.common;
   }
 
-  Map<String, String> get ballots => Map<String, String>.unmodifiable(_ballots);
-
   bool get allVoted => activePlayers.isNotEmpty &&
       activePlayers.every((player) => _ballots.containsKey(player.name));
 

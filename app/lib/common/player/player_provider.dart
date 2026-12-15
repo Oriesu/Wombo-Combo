@@ -144,18 +144,8 @@ class PlayersProvider extends ChangeNotifier {
     if (index >= 0 && index < _players.length) removePlayer(_players[index]);
   }
 
-  void clearPlayers() {
-    if (_players.isEmpty) return;
-    _players.clear();
-    _identities.clear();
-    _links.clear();
-    _notifyAndSync();
-  }
-
   void _notifyAndSync() {
     notifyListeners();
     unawaited(PlayersStorage.savePlayers(List<String>.of(_players)));
   }
-
-  bool get hasEnoughPlayers => _players.length >= 2;
 }

@@ -152,12 +152,6 @@ class GameScaffold extends StatelessWidget {
   final Widget? bottomNavigationBar;
   final Color backgroundColor;
 
-  static BoxDecoration get backgroundDecoration => BoxDecoration(
-    gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight,
-      colors: <Color>[AppEventPalette.normalTone(const Color(0xFF1a0033), 0.28),
-        AppEventPalette.normalTone(const Color(0xFF330033), 0.40)])
-  );
-
   static Decoration decorationFor(BuildContext context) {
     // Subscribe to the effective app theme, including unsaved RGB previews.
     Theme.of(context);

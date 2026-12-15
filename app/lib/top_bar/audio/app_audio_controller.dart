@@ -83,12 +83,6 @@ class AppAudioController {
 
   Future<void> _playNativeTick(double volume) => _tickBackend.play(volume);
 
-  void playCardFlip() {
-    final volume = _volume;
-    if (volume <= 0) return;
-    unawaited(_playCardFlip(volume));
-  }
-
   /// Lead time for a clock-driven card reveal. Muted audio needs no lead.
   Duration get cardFlipMidpointLead {
     if (_volume <= 0) return Duration.zero;

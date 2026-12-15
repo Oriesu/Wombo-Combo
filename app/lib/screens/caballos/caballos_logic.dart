@@ -9,7 +9,6 @@ class CaballosLogic {
   final List<bool> _flippedStages = [];
 
   int get deckCount => _deck.length;
-  int get flippedCount => _flippedStages.where((flipped) => flipped).length;
   List<Carta> get trackCards => _trackCards;
   Map<String, Horse> get horses => _horses;
   List<bool> get flippedStages => _flippedStages;

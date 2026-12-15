@@ -79,17 +79,6 @@ class GameHomeWidgets {
     }
   }
 
-  static Future<void> refreshYoNunca({int? widgetId}) => _refreshProvider(yoNuncaProvider);
-
-  static Future<void> refreshQuienMasProbable({int? widgetId}) => _refreshProvider(quienMasProbableProvider);
-
-  static Future<void> refreshTerriblesDecisiones({int? widgetId}) => _refreshProvider(terriblesDecisionesProvider);
-
-  static Future<void> _refreshProvider(String provider) async {
-    if (!_isAvailable) return;
-    await _safe(() => HomeWidget.updateWidget(qualifiedAndroidName: provider));
-  }
-
   static Future<void> _syncLocalizedWidgetStrings() async {
     final activeLocale = await SystemLocaleResolver.getActiveLocale();
     final localized = _localizedAppText(firstLaunchArbKey, activeLocale);

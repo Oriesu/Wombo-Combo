@@ -34,7 +34,6 @@ class GenericLayoutMetrics {
 
   double get headerPadding => contentWidth * 0.055;
   double get promptOuterPadding => contentWidth * 0.038;
-  double get promptInnerPadding => contentWidth * 0.069;
 
   double get headerTitleFontSize => (contentWidth * 0.087).clamp(22.0, 32.0).toDouble() * safety;
 
