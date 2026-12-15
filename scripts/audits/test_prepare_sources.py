@@ -93,7 +93,12 @@ class RepositorySourceTests(unittest.TestCase):
     def test_selected_sources_resolve(self):
         for platform in PLATFORMS:
             sources = source_files(platform)
-            self.assertEqual(sum(name.endswith(".arb") for name in sources), 125)
+            catalogs = {Path(name) for name in sources if name.endswith(".arb")}
+            shared = {path.name for path in catalogs if path.parent == Path("l10n")}
+            supplements = {path.name for path in catalogs if path.parent == Path("l10n/non_ios")}
+            self.assertEqual(len(shared), 125)
+            self.assertEqual(supplements, set() if platform == "ios" else shared)
+            self.assertEqual(len(catalogs), len(shared) + len(supplements))
             validate_imports(platform, sources)
 
 
