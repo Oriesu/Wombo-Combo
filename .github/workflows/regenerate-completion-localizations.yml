@@ -1,0 +1,53 @@
+name: Regenerate catalog localization data for migration
+
+on:
+  push:
+    branches:
+      - fix/dynamic-completion-achievements
+    paths:
+      - '.github/workflows/regenerate-completion-localizations.yml'
+      - 'app/lib/l10n/app_*.arb'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regenerate-completion-localizations
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    if: github.repository == 'Oriesu/Wombo-Combo' && github.ref == 'refs/heads/fix/dynamic-completion-achievements'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Checkout migration branch
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Install pinned Flutter
+        run: |
+          sdk="$RUNNER_TEMP/flutter"
+          git clone --depth 1 --branch 3.47.7 https://github.com/flutter/flutter.git "$sdk"
+          [[ "$(git -C "$sdk" rev-parse HEAD)" == abaf9c523780a608bd46686fd5e53740a07077f8 ]]
+          echo "$sdk/bin" >> "$GITHUB_PATH"
+          "$sdk/bin/flutter" --version
+      - name: Regenerate and validate
+        run: |
+          dart scripts/localization/generate_ui_localizations.dart --apply
+          dart scripts/localization/generate_ui_localizations.dart --check
+          python3 -m scripts.achievements.sync_translations --check-local
+          python3 -m scripts.achievements.sync_game_center --check-local
+          python3 -m unittest scripts.achievements.test_sync_translations scripts.achievements.test_sync_game_center
+          python3 -m scripts.achievements.verify_achievement_registry
+      - name: Commit only the generated Dart file to the migration branch
+        run: |
+          path=app/lib/l10n/app_localizations_data.dart
+          git add "$path"
+          if ! git diff --cached --quiet -- "$path"; then
+            [[ "$(git diff --cached --name-only)" == "$path" ]]
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Regenerate canonical UI localization data'
+            git push origin HEAD:refs/heads/fix/dynamic-completion-achievements
+          fi
+      - name: Run achievement regressions
+        run: |
+          python3 app/test/run.py android -- --plain-name 'catalog'
+          python3 app/test/run.py android -- --plain-name 'gallery synchronization'
