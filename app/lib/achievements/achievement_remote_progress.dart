@@ -1,7 +1,9 @@
 import 'achievement_catalog.dart';
 
 class RemoteAchievementSnapshot {
-  const RemoteAchievementSnapshot({required this.playerId, this.progress, this.galleryTarget, this.gallerySteps, this.stale = false});
+  const RemoteAchievementSnapshot({
+    required this.playerId, this.progress, this.galleryTarget, this.gallerySteps, this.stale = false
+  });
 
   final String? playerId;
   final AchievementSyncUpdate? progress;
@@ -73,7 +75,9 @@ class RemoteAchievementProgress {
   }
 }
 
-AchievementSyncUpdate pendingAchievementUpdate(AchievementSyncUpdate local, AchievementSyncUpdate remote, {int? galleryTarget, int? gallerySteps}) {
+AchievementSyncUpdate pendingAchievementUpdate(AchievementSyncUpdate local, AchievementSyncUpdate remote, {
+  int? galleryTarget, int? gallerySteps
+}) {
   final pending = AchievementSyncUpdate();
   for (final item in achievementEntries) {
     if (item.key == AchievementKeys.minigameExplorer && galleryTarget != null) {

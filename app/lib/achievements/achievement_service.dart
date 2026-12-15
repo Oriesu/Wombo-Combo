@@ -614,7 +614,9 @@ class AchievementService extends ChangeNotifier {
     final mergedLocal = await merged;
     var retry = save == null;
     if (remote != null && remote.progress != null && !remote.stale) {
-      if (!await AchievementBackend.sync(pendingAchievementUpdate(mergedLocal, remote.progress!, galleryTarget: remote.galleryTarget, gallerySteps: remote.gallerySteps), owner: owner)) {
+      final pending = pendingAchievementUpdate(mergedLocal, remote.progress!,
+        galleryTarget: remote.galleryTarget, gallerySteps: remote.gallerySteps);
+      if (!await AchievementBackend.sync(pending, owner: owner)) {
         _achievementDirty = true;
         retry = true;
       }

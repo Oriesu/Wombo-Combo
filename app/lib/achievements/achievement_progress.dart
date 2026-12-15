@@ -14,13 +14,23 @@ const completedCatalogsKey = 'achievement_completed_catalogs_v1';
 const originalGalleryGames = <String>{
   'ticTacToe', 'pong', 'memory', 'poker', 'wanted', 'tapRace', 'trafficLight', 'perfectTimer', 'higherLower', 'cardMatch', 'precision', 'blackjack', 'diceDuel'
 };
+// Historical migration identities, not the current gallery target.
+const expandedLegacyGalleryGames = <String>{
+  ...originalGalleryGames, 'connectFour', 'slidingTicTacToe', 'brisca', 'secretSum'
+};
+const galleryCatalogMigrationKey = 'achievement_gallery_catalog_migrated_v1';
 
 Future<bool> preserveGalleryCompletion(SharedPreferences prefs) async {
   final saved = prefs.getBool(legacyGalleryKey);
   if (saved == true) return true;
   final played = prefs.getStringList(galleryGamesKey)?.toSet() ?? <String>{};
+  final migrated = prefs.getBool(galleryCatalogMigrationKey) == true;
   final earned = (saved == null && played.containsAll(originalGalleryGames)) ||
+      (!migrated && played.containsAll(expandedLegacyGalleryGames)) ||
       (galleryAchievementGames.isNotEmpty && played.containsAll(galleryAchievementGames));
+  if (!migrated && !await prefs.setBool(galleryCatalogMigrationKey, true)) {
+    throw StateError('Could not save gallery catalog migration');
+  }
   if (saved != earned && !await prefs.setBool(legacyGalleryKey, earned)) {
     throw StateError('Could not save gallery achievement migration');
   }

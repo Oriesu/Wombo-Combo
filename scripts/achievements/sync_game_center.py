@@ -356,7 +356,7 @@ def build_plan(api, detail, desired, completion_only=False):
         expected = {k: v for k, v in values.items() if not completion_only or k != "name"}
         changes = changed_fields(remote_texts[locale]["attributes"], expected)
         if changes:
-          texts[locale] = changes
+          texts[locale] = changes if completion_only else values
     editable = version is not None and version["attributes"]["state"] == DRAFT
     if fields and (not editable or any(v["attributes"]["state"] != DRAFT for v in versions)):
       raise RuntimeError(f"{key}: changing existing non-draft achievement properties requires manual review")

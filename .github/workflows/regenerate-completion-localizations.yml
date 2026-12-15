@@ -4,9 +4,6 @@ on:
   push:
     branches:
       - fix/dynamic-completion-achievements
-    paths:
-      - '.github/workflows/regenerate-completion-localizations.yml'
-      - 'app/lib/l10n/app_*.arb'
 
 permissions:
   contents: write
@@ -51,3 +48,5 @@ jobs:
         run: |
           python3 app/test/run.py android -- --plain-name 'catalog'
           python3 app/test/run.py android -- --plain-name 'gallery synchronization'
+          python3 app/test/run.py android -- --plain-name 'Play Games uses the configured scale'
+          python3 app/test/run.py android -- --plain-name 'Impostor achievements and the game share'

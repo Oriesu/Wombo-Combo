@@ -59,8 +59,8 @@ def main():
         topbar = sources["top_bar/app_top_bar.dart"].read_text(encoding="utf-8")
         assert "achievements/achievement_overlay.dart" in topbar, platform
         assert topbar.count("AchievementsTrophyButton(") == 1, platform
-        assert topbar.count("HorizontalScrollRegion(") == 1, platform
-        assert topbar.index("HorizontalScrollRegion(") < topbar.index("AchievementsTrophyButton("), platform
+        assert "top-bar-achievements-button" in topbar, platform
+        assert topbar.index("AchievementsTrophyButton(") < topbar.index("tooltip: GamesScreen.titleFor(context)"), platform
         for logical, file in sources.items():
             if not (logical.startswith("screens/") and logical.endswith(".dart")):
                 continue
