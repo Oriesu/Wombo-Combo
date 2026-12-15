@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../../achievements/achievement_service.dart';
 import '../../common/layout_metrics.dart';
+import '../../common/app_assets.dart';
 import '../../common/event_theme.dart';
 import '../../l10n/l10n.dart';
 
@@ -91,11 +92,12 @@ class GameBoard extends StatelessWidget {
     }
   }
 
-  Widget _buildContent(BoardCell cell, double cellSize) {
+  Widget _buildContent(BoardCell cell, double cellSize, double devicePixelRatio) {
     final content = cell.content;
     if (content.startsWith('assets/')) {
       final size = cellSize * 0.6 * (cell.type == BoardCellType.oneTwoThree ? LayoutMetrics.safety : 0.975);
-      return Image.asset(content, width: size, height: size, fit: BoxFit.contain, excludeFromSemantics: true);
+      return Image.asset(content, width: size, height: size, fit: BoxFit.contain, excludeFromSemantics: true,
+        cacheWidth: assetDecodeExtent(size, devicePixelRatio));
     }
     return Text(content, style: TextStyle(fontSize: cellSize * 0.35 * LayoutMetrics.safety,
       color: AppEventPalette.isLightEasterBlue(_getCellColor(cell.type)) ? AppEventPalette.easterPink : null));
@@ -166,7 +168,14 @@ class GameBoard extends StatelessWidget {
   }
 
   List<Widget> _buildBoardRows(BuildContext context, double cellWidth, double cellHeight, Map<int, List<int>> playersByCell) {
-    List<Widget> rows = [];
+    final rows = <Widget>[];
+    final descriptions = <BoardCellType, String>{};
+    final l10n = context.l10n;
+    final devicePixelRatio = MediaQuery.devicePixelRatioOf(context);
+    final numberInset = MediaQuery.sizeOf(context).height / 804;
+    final numberBorderColor = AppEventPalette.christmasDarkStyled
+        ? AppEventPalette.lightChristmasGreen : AppEventPalette.festiveNeutral.withValues(alpha: 0.3);
+    const edgeBorder = BorderSide(color: Colors.black45, width: 0.5);
 
     for (int row = 0; row < 8; row++) {
       List<Widget> rowCells = [];
@@ -177,60 +186,37 @@ class GameBoard extends StatelessWidget {
           final cell = boardConfig[index];
           final cellNumber = cell.number;
 
-          final bool isTransitionTop = cellNumber == 11 || cellNumber == 21 || cellNumber == 31 ||
-            cellNumber == 41 || cellNumber == 51 || cellNumber == 61 || cellNumber == 71;
-
-          final bool isTransitionBottom = cellNumber == 10 || cellNumber == 20 || cellNumber == 30 ||
-            cellNumber == 40 || cellNumber == 50 || cellNumber == 60 || cellNumber == 70;
-
-          final bool isFirstRow = row == 0;
-          final bool isLastRow = row == 7;
-          final bool isFirstCol = col == 0;
-
-          BorderSide topBorder = BorderSide.none;
-          BorderSide bottomBorder = BorderSide.none;
-          BorderSide leftBorder = BorderSide.none;
-          const BorderSide rightBorder = BorderSide(color: Colors.black45, width: 0.5);
-
-          if (isFirstRow) {
-            topBorder = const BorderSide(color: Colors.black45, width: 0.5);
-          } else if (isTransitionTop) {
-            topBorder = const BorderSide(color: Colors.black45, width: 0.5);
-          }
-
-          if (isLastRow) {
-            bottomBorder = const BorderSide(color: Colors.black45, width: 0.5);
-          } else if (isTransitionBottom) {
-            bottomBorder = const BorderSide(color: Colors.black45, width: 0.5);
-          }
-
-          if (isFirstCol) {
-            leftBorder = const BorderSide(color: Colors.black45, width: 0.5);
-          }
+          final isTransitionTop = cellNumber > 1 && cellNumber < 80 && cellNumber % 10 == 1;
+          final isTransitionBottom = cellNumber > 0 && cellNumber < 80 && cellNumber % 10 == 0;
+          final topBorder = row == 0 || isTransitionTop ? edgeBorder : BorderSide.none;
+          final bottomBorder = row == 7 || isTransitionBottom ? edgeBorder : BorderSide.none;
+          final leftBorder = col == 0 ? edgeBorder : BorderSide.none;
 
           final playersHere = playersByCell[cellNumber] ?? const <int>[];
-          final playersDescription = playersHere.isEmpty ? '' : ', ${context.l10n.playersLabel}: '
+          final playersDescription = playersHere.isEmpty ? '' : ', ${l10n.playersLabel}: '
           '${playersHere.map((p) => p + 1).join(', ')}';
-          final cellDescription = switch (cell.type) {
+          final cellDescription = descriptions.putIfAbsent(cell.type, () => switch (cell.type) {
             BoardCellType.start => '',
             BoardCellType.end => '',
-            BoardCellType.rule => context.l10n.cellRuleTitle,
-            BoardCellType.versus => context.l10n.versusText('versus'),
-            BoardCellType.challenge => context.l10n.cellChallengeTitle,
-            BoardCellType.yoNunca => context.l10n.gameYoNunca,
-            BoardCellType.geek => context.l10n.cellGeekQuestionTitle,
-            BoardCellType.mostLikely => context.l10n.gameMostLikely,
-            BoardCellType.oneTwoThree => context.l10n.game321Drink,
-            BoardCellType.truth => context.l10n.truthTitle,
-            BoardCellType.finishDrink => context.l10n.everyoneFinishesDrink,
-            BoardCellType.drinkAction => context.l10n.drinkActionTitle,
-            BoardCellType.preference => context.l10n.preferenceTitle,
-            BoardCellType.communist => context.l10n.communistRoundTitle
-          };
+            BoardCellType.rule => l10n.cellRuleTitle,
+            BoardCellType.versus => l10n.versusText('versus'),
+            BoardCellType.challenge => l10n.cellChallengeTitle,
+            BoardCellType.yoNunca => l10n.gameYoNunca,
+            BoardCellType.geek => l10n.cellGeekQuestionTitle,
+            BoardCellType.mostLikely => l10n.gameMostLikely,
+            BoardCellType.oneTwoThree => l10n.game321Drink,
+            BoardCellType.truth => l10n.truthTitle,
+            BoardCellType.finishDrink => l10n.everyoneFinishesDrink,
+            BoardCellType.drinkAction => l10n.drinkActionTitle,
+            BoardCellType.preference => l10n.preferenceTitle,
+            BoardCellType.communist => l10n.communistRoundTitle
+          });
           final description = cellDescription.isEmpty ? '' : ', $cellDescription';
+          final visiblePlayers = movingPlayerIndex != null && playersHere.contains(movingPlayerIndex)
+              ? playersHere.where((p) => p != movingPlayerIndex).toList() : playersHere;
           rowCells.add(
             Semantics(
-              label: '${context.l10n.cellNumber(cellNumber)}$description$playersDescription',
+              label: '${l10n.cellNumber(cellNumber)}$description$playersDescription',
               child: ExcludeSemantics(
                 child: SizedBox(
                   width: cellWidth,
@@ -238,22 +224,21 @@ class GameBoard extends StatelessWidget {
                   child: Container(
                     decoration: BoxDecoration(
                       color: _getCellColor(cell.type).withValues(alpha: 0.9),
-                      border: Border(top: topBorder, bottom: bottomBorder, left: leftBorder, right: rightBorder)
+                      border: Border(top: topBorder, bottom: bottomBorder, left: leftBorder, right: edgeBorder)
                     ),
                     child: Stack(
                       children: [
-                        Center(child: _buildContent(cell, cellWidth)),
+                        Center(child: _buildContent(cell, cellWidth, devicePixelRatio)),
 
                         Positioned(
-                          top: MediaQuery.sizeOf(context).height * (1 / 804),
+                          top: numberInset,
                           left: cellWidth * (1 / 38),
                           child: Container(
-                            padding: EdgeInsets.symmetric(horizontal: cellWidth * (3 / 38), vertical: MediaQuery.sizeOf(context).height * (1 / 804)),
+                            padding: EdgeInsets.symmetric(horizontal: cellWidth * (3 / 38), vertical: numberInset),
                             decoration: BoxDecoration(
                               color: Colors.black.withValues(alpha: 0.35),
                               borderRadius: BorderRadius.circular(3),
-                              border: Border.all(color: AppEventPalette.christmasDarkStyled
-                                    ? AppEventPalette.lightChristmasGreen : AppEventPalette.festiveNeutral.withValues(alpha: 0.3), width: 0.5)
+                              border: Border.all(color: numberBorderColor, width: 0.5)
                             ),
                             child: Text(
                               cell.number.toString(),
@@ -269,7 +254,7 @@ class GameBoard extends StatelessWidget {
                             )
                           )
                         ),
-                          ..._getPlayerMarkers((playersByCell[cellNumber] ?? const <int>[]).where((p) => p != movingPlayerIndex).toList(), cellWidth)
+                        ..._getPlayerMarkers(visiblePlayers, cellWidth)
                       ]
                     )
                   )

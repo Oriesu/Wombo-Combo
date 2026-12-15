@@ -4,6 +4,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import '../../common/layout_metrics.dart';
+import '../../common/app_assets.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
@@ -330,8 +331,11 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
     );
   }
 
+  Widget _cardArtwork(String path, double height) => Image.asset(path, fit: BoxFit.contain,
+    cacheHeight: assetDecodeExtent(height, MediaQuery.devicePixelRatioOf(context)));
+
   Widget _cardFace(Carta card, double height) {
-    final face = Image.asset(card.imagePath, fit: BoxFit.contain);
+    final face = _cardArtwork(card.imagePath, height);
     if (card.suit != 'oros' || card.value != '1') return face;
     return EasterReplacement(4, original: face, size: height);
   }
@@ -352,7 +356,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
         ),
         child: ClipRRect(
           borderRadius: BorderRadius.circular(8),
-          child: isFlipped ? _cardFace(carta, cardHeight) : Image.asset('assets/barajaEsp/Reverso.webp', fit: BoxFit.contain)
+          child: isFlipped ? _cardFace(carta, cardHeight) : _cardArtwork('assets/barajaEsp/Reverso.webp', cardHeight)
         )
       )
     );
@@ -428,7 +432,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
             BoxShadow(color: Colors.black.withValues(alpha: 0.4), blurRadius: 6, offset: const Offset(0, 3))
           ]
         ),
-        child: ClipRRect(borderRadius: BorderRadius.circular(8), child: Image.asset(horse.card.imagePath, fit: BoxFit.contain))
+        child: ClipRRect(borderRadius: BorderRadius.circular(8), child: _cardArtwork(horse.card.imagePath, horseHeight))
       )
     );
   }
@@ -495,30 +499,32 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
           width: cardWidth,
           height: cardHeight,
           child: logic.discardPile.isNotEmpty ? _cardFace(logic.discardPile.last, cardHeight)
-              : Container(
-                decoration: BoxDecoration(
-                  color: Colors.white.withValues(alpha: 0.05),
-                  borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: AppEventPalette.neutralInk(Colors.white30))
-                ),
-                child: Center(
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text(
-                      context.l10n.empty,
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        color: AppEventPalette.lightTextColor(Colors.white54),
-                        fontSize: LayoutMetrics.font(context, 11)
-                      )
-                    )
-                  )
-                )
-              )
+              : _emptyCard()
         )
       ]
     );
   }
+
+  Widget _emptyCard() => Container(
+    decoration: BoxDecoration(
+      color: Colors.white.withValues(alpha: 0.05),
+      borderRadius: BorderRadius.circular(8),
+      border: Border.all(color: AppEventPalette.neutralInk(Colors.white30))
+    ),
+    child: Center(
+      child: FittedBox(
+        fit: BoxFit.scaleDown,
+        child: Text(
+          context.l10n.empty,
+          textAlign: TextAlign.center,
+          style: TextStyle(
+            color: AppEventPalette.lightTextColor(Colors.white54),
+            fontSize: LayoutMetrics.font(context, 11)
+          )
+        )
+      )
+    )
+  );
 
   Widget _buildBetMessage(double cardHeight) {
     return ConstrainedBox(
@@ -571,26 +577,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
             SizedBox(
               width: cardWidth,
               height: cardHeight,
-              child: logic.deckCount > 0 ? Image.asset('assets/barajaEsp/Reverso.webp', fit: BoxFit.contain) : Container(
-                decoration: BoxDecoration(
-                  color: Colors.white.withValues(alpha: 0.05),
-                  borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: AppEventPalette.neutralInk(Colors.white30))
-                ),
-                child: Center(
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text(
-                      context.l10n.empty,
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        color: AppEventPalette.lightTextColor(Colors.white54),
-                        fontSize: LayoutMetrics.font(context, 11)
-                      )
-                    )
-                  )
-                )
-              )
+              child: logic.deckCount > 0 ? _cardArtwork('assets/barajaEsp/Reverso.webp', cardHeight) : _emptyCard()
             ),
             const SizedBox(height: 2),
             Text(
@@ -774,7 +761,7 @@ class CaballosScreenState extends State<CaballosScreen> with GamePlayClock<Cabal
                                         ]
                                       ),
                                       clipBehavior: Clip.antiAlias,
-                                      child: Image.asset(horses[index].card.imagePath, fit: BoxFit.contain)
+                                      child: _cardArtwork(horses[index].card.imagePath, cardHeight)
                                     ),
                                     SizedBox(height: metrics.gap(7)),
                                     FittedBox(

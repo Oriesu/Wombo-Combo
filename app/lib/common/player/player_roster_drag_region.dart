@@ -53,7 +53,7 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
   void _start(Object identity, String name) {
     if (_source != null) return;
     _hoverTimer?.cancel();
-    _scrollTimer?.cancel();
+    _stopAutoScroll();
     setState(() {
       _source = identity;
       _sourceName = name;
@@ -62,30 +62,49 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
       _hover = null;
       _linkTarget = null;
     });
-    _scrollTimer = Timer.periodic(_scrollInterval, (_) => _scroll());
   }
 
-  void _scroll() {
+  ({ScrollPosition position, double next})? _scrollDestination() {
     final point = _pointer;
+    if (!mounted || point == null || !widget.controller.hasClients) return null;
     final viewport = _bounds(_viewportKey);
-    if (!mounted || point == null || viewport == null || !viewport.contains(point) || !widget.controller.hasClients) return;
+    if (viewport == null || !viewport.contains(point)) return null;
     final position = widget.controller.position;
-    if (!position.hasContentDimensions) return;
+    if (!position.hasContentDimensions) return null;
     final horizontal = widget.axis == Axis.horizontal;
     final coordinate = horizontal ? point.dx : point.dy;
     final start = horizontal ? viewport.left : viewport.top;
     final end = horizontal ? viewport.right : viewport.bottom;
     final edge = math.min(36.0, (end - start) / 3);
-    if (edge <= 0) return;
+    if (edge <= 0) return null;
     final leading = (1 - (coordinate - start) / edge).clamp(0.0, 1.0);
     final trailing = (1 - (end - coordinate) / edge).clamp(0.0, 1.0);
     final reversed = position.axisDirection == AxisDirection.left || position.axisDirection == AxisDirection.up;
     final delta = (trailing - leading) * 12 * (reversed ? -1 : 1);
     final next = (position.pixels + delta).clamp(position.minScrollExtent, position.maxScrollExtent).toDouble();
-    if (next == position.pixels) return;
-    position.jumpTo(next);
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted && _source != null) _updateTarget();
+    return next == position.pixels ? null : (position: position, next: next);
+  }
+
+  void _stopAutoScroll() {
+    _scrollTimer?.cancel();
+    _scrollTimer = null;
+  }
+
+  void _updateAutoScroll() {
+    if (_scrollDestination() == null) {
+      _stopAutoScroll();
+      return;
+    }
+    _scrollTimer ??= Timer.periodic(_scrollInterval, (_) {
+      final destination = _scrollDestination();
+      if (destination == null) {
+        _stopAutoScroll();
+        return;
+      }
+      destination.position.jumpTo(destination.next);
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && _source != null) _updateTarget();
+      });
     });
   }
 
@@ -103,8 +122,9 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
     final roster = context.read<PlayersProvider>();
     String? closest;
     Rect? closestRect;
+    var closestIndex = -1;
     var bestDistance = double.infinity;
-    for (final name in widget.players) {
+    for (final (index, name) in widget.players.indexed) {
       final key = _itemKeys[name];
       final rect = key == null ? null : _bounds(key);
       if (rect == null || !rect.overlaps(viewport)) continue;
@@ -115,6 +135,8 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
         bestDistance = distance;
         closest = name;
         closestRect = rect;
+        closestIndex = index;
+        if (distance == 0) break;
       }
     }
     if (closest == null || closestRect == null) {
@@ -126,7 +148,7 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
     if (!horizontal && closest == widget.players.first && point.dy < closestRect.top) before = true;
     if (!horizontal && closest == widget.players.last && point.dy > closestRect.bottom) before = false;
     final from = widget.players.indexOf(_sourceName!);
-    final index = widget.players.indexOf(closest) + (before ? 0 : 1);
+    final index = closestIndex + (before ? 0 : 1);
     final insertion = !roster.canReorder || from < 0 || index == from || index == from + 1 ? null : (name: closest, before: before);
     final target = roster.identityOf(closest);
     final center = Rect.fromCenter(center: closestRect.center, width: closestRect.width * 0.6, height: closestRect.height * 0.9);
@@ -158,7 +180,7 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
     final insertion = _insertion;
     final roster = context.read<PlayersProvider>();
     _hoverTimer?.cancel();
-    _scrollTimer?.cancel();
+    _stopAutoScroll();
     setState(() {
       _source = null;
       _sourceName = null;
@@ -181,7 +203,7 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
   @override
   void dispose() {
     _hoverTimer?.cancel();
-    _scrollTimer?.cancel();
+    _stopAutoScroll();
     super.dispose();
   }
 
@@ -193,7 +215,8 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
   Widget _buildRegion(BuildContext context) {
     final roster = context.watch<PlayersProvider>();
     final rtl = Directionality.of(context) == TextDirection.rtl;
-    _itemKeys.removeWhere((name, _) => !widget.players.contains(name));
+    final activeNames = widget.players.toSet();
+    _itemKeys.removeWhere((name, _) => !activeNames.contains(name));
     final linkTarget = _linkTarget == null ? null : roster.identityOf(_linkTarget!);
     final previewTone = _source == null || linkTarget == null ? null : roster.previewLinkTone(_source!, linkTarget);
 
@@ -271,6 +294,7 @@ class _PlayerRosterDragRegionState extends State<PlayerRosterDragRegion> {
                 if (!identical(_source, identity)) return;
                 _pointer = details.globalPosition;
                 _updateTarget();
+                _updateAutoScroll();
               },
               onDragEnd: (_) => _finish(identity, commit: false),
               feedback: Builder(builder: (_) => Material(type: MaterialType.transparency,

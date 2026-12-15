@@ -28,15 +28,19 @@ class VersusTapRaceScreen extends StatefulWidget {
 class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
   static const int _duration = 10;
 
-  final List<int> _scores = <int>[0, 0];
+  final _scores = List.generate(2, (_) => ValueNotifier<int>(0));
+  final _seconds = ValueNotifier<int>(_duration);
   Timer? _timer;
-  int _seconds = _duration;
   bool _started = false;
   bool _finished = false;
 
   @override
   void dispose() {
     _timer?.cancel();
+    _seconds.dispose();
+    for (final score in _scores) {
+      score.dispose();
+    }
     super.dispose();
   }
 
@@ -47,33 +51,35 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
       duration: const Duration(seconds: _duration),
       onTick: (remaining) {
         if (!mounted || _finished) return;
-        setState(() {
-          _seconds = remaining.inSeconds;
-          if (_seconds == 0) _finished = true;
-        });
+        _seconds.value = remaining.inSeconds;
+        if (_seconds.value == 0) setState(() => _finished = true);
       }
     );
   }
 
   void _tap(int player) {
     if (!_started || _finished) return;
-    setState(() {
-      _scores[player]++;
-    });
+    _scores[player].value++;
   }
 
-  Widget _playerButton(BuildContext context, int player, VersusText text, double buttonHeight) {
+  Widget _playerButton(int player, VersusText text, double buttonHeight) => ValueListenableBuilder<int>(
+    valueListenable: _scores[player],
+    builder: (context, score, _) => _buildPlayerButton(context, player, text, buttonHeight, score)
+  );
+
+  Widget _buildPlayerButton(BuildContext context, int player, VersusText text, double buttonHeight, int score) {
     final highContrast = AppAccessibility.highContrast(context);
     final color = GamePlayerPalette.background(context, player);
     final playerForeground = GamePlayerPalette.foreground(context, player);
     return Semantics(
         button: true,
         enabled: !_finished,
-        label: '${widget.players[player]}, ${text.value('tap')}, ${_scores[player]}',
+        label: '${widget.players[player]}, ${text.value('tap')}, $score',
         child: SizedBox(
           width: double.infinity,
           height: buttonHeight,
           child: ElevatedButton(
+            key: ValueKey('tap-race-player-$player'),
             onPressed: _finished ? null : () => _tap(player),
             style: GameActionButton.playerStyle(context, fill: color, foreground: playerForeground,
               enabled: !_finished, highContrast: highContrast, disabledAlpha: 0.65,
@@ -97,7 +103,7 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
                   ),
                   const SizedBox(height: 6),
                   Text(
-                    _scores[player].toString(),
+                    score.toString(),
                     style: TextStyle(
                       color: AppEventPalette.christmasDarkStyled
                         ? (_finished ? AppEventPalette.christmasDisabledOnRed : AppEventPalette.actionText(context))
@@ -128,8 +134,8 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
   Widget build(BuildContext context) {
     final text = VersusText.of(context);
     final int? winner = !_finished ? null
-        : _scores[0] == _scores[1] ? -1
-        : _scores[0] > _scores[1] ? 0 : 1;
+        : _scores[0].value == _scores[1].value ? -1
+        : _scores[0].value > _scores[1].value ? 0 : 1;
     final result = winner == null ? null
         : winner == -1 ? text.value('draw')
         : text.winner(widget.players[winner]);
@@ -154,11 +160,14 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            _playerButton(context, 0, text, buttonHeight),
+            _playerButton(0, text, buttonHeight),
             const SizedBox(height: 10),
-            Center(child: GameTimerDisplay(seconds: _seconds, durationSeconds: _duration, compact: true)),
+            Center(child: ValueListenableBuilder<int>(
+              valueListenable: _seconds,
+              builder: (context, seconds, _) => GameTimerDisplay(seconds: seconds, durationSeconds: _duration, compact: true)
+            )),
             const SizedBox(height: 10),
-            _playerButton(context, 1, text, buttonHeight)
+            _playerButton(1, text, buttonHeight)
           ]
         );
       }

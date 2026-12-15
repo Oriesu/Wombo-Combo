@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import '../../../common/player/player_name.dart';
 
 import '../../../common/app_accessibility.dart';
+import '../../../common/app_assets.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/seasonal_cards.dart';
@@ -67,7 +68,7 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
   Timer? _timer;
   Timer? _pairTimer;
   bool _starting = false;
-  int _seconds = 20;
+  final _seconds = ValueNotifier<int>(_durationMs ~/ 1000);
   int _round = 0;
   bool _started = false;
   bool _finished = false;
@@ -98,6 +99,7 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
     _timer?.cancel();
     _pairTimer?.cancel();
     _stopwatch.stop();
+    _seconds.dispose();
     super.dispose();
   }
 
@@ -117,8 +119,18 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
       _started = true;
     });
     _recordVisibleJokers();
-    _timer = Timer.periodic(const Duration(milliseconds: 40), (_) => _tick());
+    _scheduleClockTick();
     _scheduleNextPair();
+  }
+
+  void _scheduleClockTick() {
+    if (!mounted || !_started || _finished) return;
+    final elapsed = _stopwatch.elapsedMilliseconds;
+    final delay = math.max(0, math.min(_durationMs - elapsed, 1000 - elapsed % 1000));
+    _timer = Timer(Duration(milliseconds: delay), () {
+      _tick();
+      _scheduleClockTick();
+    });
   }
 
   void _tick() {
@@ -128,16 +140,12 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
       _timer?.cancel();
       _pairTimer?.cancel();
       _stopwatch.stop();
-      setState(() {
-        _seconds = 0;
-        _finished = true;
-      });
+      _seconds.value = 0;
+      setState(() => _finished = true);
       return;
     }
     final nextSeconds = (_durationMs - elapsed + 999) ~/ 1000;
-    if (nextSeconds != _seconds) {
-      setState(() => _seconds = nextSeconds);
-    }
+    _seconds.value = nextSeconds;
   }
 
   void _scheduleNextPair() {
@@ -227,6 +235,7 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
           borderRadius: BorderRadius.circular(7),
           child: Image.asset(
             card.assetPath,
+            cacheHeight: assetDecodeExtent(width / 0.714, MediaQuery.devicePixelRatioOf(context)),
             fit: BoxFit.contain,
             filterQuality: FilterQuality.high,
             excludeFromSemantics: true,
@@ -348,7 +357,11 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
                     )
                   ),
                 Expanded(
-                  child: GameTimerDisplay(seconds: _seconds, durationSeconds: _durationMs / 1000, compact: true)
+                  child: ValueListenableBuilder<int>(
+                    valueListenable: _seconds,
+                    builder: (context, seconds, _) => GameTimerDisplay(
+                      seconds: seconds, durationSeconds: _durationMs / 1000, compact: true)
+                  )
                 )
               ]
             ),

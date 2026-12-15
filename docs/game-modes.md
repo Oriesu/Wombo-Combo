@@ -79,6 +79,10 @@ In Perfect Timer, players take turns stopping a hidden stopwatch in secret as cl
 
 The direct minigames gallery (games/games_screen.dart) opens interactive games using generic localized player names without drawing from the random Versus pool. Verify navigation and progress separately. External challenges depend on participants; respect consent and physical limitations.
 
+Pong updates its board painter independently of the score and game frame. Wanted updates moving targets without rebuilding the complete screen, and Precision isolates marker motion from the score and controls. Card Match schedules its clock at second boundaries while preserving the separately timed card reveals and score checks. Tap Race updates the affected player's counter and the timer independently until the result is determined. These implementations retain the existing game rules and reduced-motion behavior; runtime performance and interaction should be verified on each target.
+
+Wombo Combo's board uses state selection and a separate animated moving marker. Board icons, fixed-size square avatars, Horse Race cards, Card Match cards and the moving Wanted icons request decode sizes rounded up to reusable physical-pixel buckets for their display size, without changing source assets, themed asset resolution or card proportions. Actual memory and image quality should be checked on the target device.
+
 ## Additional shop features and statistics
 
 The trophy opens Achievements and the reward shop. Unlocking Reorder players enables drag-based roster ordering. Choosing an avatar enables manual selection from owned images; automatically assigned avatars are retained when players move or leave the roster. Link players enables pairs in the roster that can influence eligible player draws. These features are described in [Achievements](achievements.md).

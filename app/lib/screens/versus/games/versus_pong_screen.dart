@@ -21,6 +21,8 @@ class VersusPongScreen extends StatefulWidget {
   State<VersusPongScreen> createState() => _VersusPongScreenState();
 }
 
+typedef _PongPosition = ({double ballX, double ballY, double top, double bottom});
+
 class _VersusPongScreenState extends State<VersusPongScreen> {
   final math.Random _random = math.Random();
   final List<int> _scores = <int>[0, 0];
@@ -36,6 +38,9 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
   double _vy = 0.010;
   double _top = 0.5;
   double _bottom = 0.5;
+  final _position = ValueNotifier<_PongPosition>((ballX: 0.5, ballY: 0.5, top: 0.5, bottom: 0.5));
+
+  void _publishPosition() => _position.value = (ballX: _ballX, ballY: _ballY, top: _top, bottom: _bottom);
 
   @override
   void didChangeDependencies() {
@@ -47,6 +52,7 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
   void dispose() {
     _timer?.cancel();
     _pointerOwner.clear();
+    _position.dispose();
     super.dispose();
   }
 
@@ -66,51 +72,52 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
 
   void _tick() {
     if (!mounted || !_started || _winner != null) return;
-    setState(() {
-      _ticks++;
-      // Speed rises gradually within each rally and restarts after a point.
-      final factor = _reducedMotion
-          ? math.min(1.25, 1.0 + _ticks / 3500.0)
-          : math.min(1.8, 1.0 + _ticks / 2200.0);
-      _ballX += _vx * factor;
-      _ballY += _vy * factor;
-      if (_ballX < 0.025) {
-        _ballX = 0.025;
-        _vx = _vx.abs();
-      } else if (_ballX > 0.975) {
-        _ballX = 0.975;
-        _vx = -_vx.abs();
-      }
+    final previousScore = _scores[0] + _scores[1];
+    _ticks++;
+    // Speed rises gradually within each rally and restarts after a point.
+    final factor = _reducedMotion
+        ? math.min(1.25, 1.0 + _ticks / 3500.0)
+        : math.min(1.8, 1.0 + _ticks / 2200.0);
+    _ballX += _vx * factor;
+    _ballY += _vy * factor;
+    if (_ballX < 0.025) {
+      _ballX = 0.025;
+      _vx = _vx.abs();
+    } else if (_ballX > 0.975) {
+      _ballX = 0.975;
+      _vx = -_vx.abs();
+    }
 
-      if (_ballY <= 0.06 && _vy < 0 &&
-          (_ballX - _top).abs() <= 0.18 * 0.66) {
-        _ballY = 0.06;
-        _vy = math.min(_vy.abs() * 1.018, 0.014);
-        _vx = (_vx + (_ballX - _top) * 0.013)
-            .clamp(-0.009, 0.009).toDouble();
-      }
-      if (_ballY >= 0.94 && _vy > 0 &&
-          (_ballX - _bottom).abs() <= 0.18 * 0.66) {
-        _ballY = 0.94;
-        _vy = -math.min(_vy.abs() * 1.018, 0.014);
-        _vx = (_vx + (_ballX - _bottom) * 0.013)
-            .clamp(-0.009, 0.009).toDouble();
-      }
+    if (_ballY <= 0.06 && _vy < 0 &&
+        (_ballX - _top).abs() <= 0.18 * 0.66) {
+      _ballY = 0.06;
+      _vy = math.min(_vy.abs() * 1.018, 0.014);
+      _vx = (_vx + (_ballX - _top) * 0.013)
+          .clamp(-0.009, 0.009).toDouble();
+    }
+    if (_ballY >= 0.94 && _vy > 0 &&
+        (_ballX - _bottom).abs() <= 0.18 * 0.66) {
+      _ballY = 0.94;
+      _vy = -math.min(_vy.abs() * 1.018, 0.014);
+      _vx = (_vx + (_ballX - _bottom) * 0.013)
+          .clamp(-0.009, 0.009).toDouble();
+    }
 
-      if (_ballY < 0) {
-        // Top player misses; bottom player scores.
-        _scores[1]++;
-        if (_scores[1] < 3) _serve(-1);
-      } else if (_ballY > 1) {
-        // Bottom player misses; top player scores.
-        _scores[0]++;
-        if (_scores[0] < 3) _serve(1);
-      }
-      if (_scores[0] >= 3 || _scores[1] >= 3) {
-        _winner = _scores[0] > _scores[1] ? 0 : 1;
-        _timer?.cancel();
-      }
-    });
+    if (_ballY < 0) {
+      // Top player misses; bottom player scores.
+      _scores[1]++;
+      if (_scores[1] < 3) _serve(-1);
+    } else if (_ballY > 1) {
+      // Bottom player misses; top player scores.
+      _scores[0]++;
+      if (_scores[0] < 3) _serve(1);
+    }
+    if (_scores[0] >= 3 || _scores[1] >= 3) {
+      _winner = _scores[0] > _scores[1] ? 0 : 1;
+      _timer?.cancel();
+    }
+    _publishPosition();
+    if (previousScore != _scores[0] + _scores[1]) setState(() {});
   }
 
   void _movePointer(PointerEvent event, Size field, {required bool isStart}) {
@@ -124,13 +131,12 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
     if (owner == null) return;
     final position = (event.localPosition.dx / field.width)
         .clamp(0.12, 0.88).toDouble();
-    setState(() {
-      if (owner == 0) {
-        _top = position;
-      } else {
-        _bottom = position;
-      }
-    });
+    if (owner == 0) {
+      _top = position;
+    } else {
+      _bottom = position;
+    }
+    _publishPosition();
   }
 
   @override
@@ -193,13 +199,11 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
                                 event, constraints.biggest, isStart: false),
                               onPointerUp: (event) => _pointerOwner.remove(event.pointer),
                               onPointerCancel: (event) => _pointerOwner.remove(event.pointer),
-                              child: CustomPaint(
-                                painter: _PongPortraitPainter(
-                                  ballX: _ballX, ballY: _ballY,
-                                  top: _top, bottom: _bottom,
-                                  highContrast: highContrast),
+                              child: RepaintBoundary(child: CustomPaint(
+                                key: const ValueKey('pong-field-paint'),
+                                painter: _PongPortraitPainter(position: _position, highContrast: highContrast),
                                 child: const SizedBox.expand()
-                              )
+                              ))
                             )
                           )
                         )
@@ -224,15 +228,14 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
 }
 
 class _PongPortraitPainter extends CustomPainter {
-  const _PongPortraitPainter({
-    required this.ballX, required this.ballY,
-    required this.top, required this.bottom, required this.highContrast
-  });
-  final double ballX, ballY, top, bottom;
+  _PongPortraitPainter({required this.position, required this.highContrast}) : super(repaint: position);
+
+  final ValueNotifier<_PongPosition> position;
   final bool highContrast;
 
   @override
   void paint(Canvas canvas, Size size) {
+    final (:ballX, :ballY, :top, :bottom) = position.value;
     final w = size.width;
     final h = size.height;
     canvas.drawRRect(
@@ -271,7 +274,5 @@ class _PongPortraitPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(covariant _PongPortraitPainter old) => ballX != old.ballX || ballY != old.ballY ||
-      top != old.top || bottom != old.bottom ||
-      highContrast != old.highContrast;
+  bool shouldRepaint(covariant _PongPortraitPainter old) => position != old.position || highContrast != old.highContrast;
 }

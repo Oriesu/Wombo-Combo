@@ -23,3 +23,14 @@ String appAssetKey(String logicalPath) {
   }
   return 'packages/wombo_combo_assets/$path';
 }
+
+int? assetDecodeExtent(double logicalExtent, double devicePixelRatio) {
+  if (logicalExtent <= 0 || devicePixelRatio <= 0) return null;
+  final pixels = logicalExtent * devicePixelRatio;
+  if (!pixels.isFinite || pixels <= 0 || pixels > 2048) return null;
+  var bucket = 32;
+  while (bucket < pixels) {
+    bucket *= 2;
+  }
+  return bucket;
+}
