@@ -10,5 +10,4 @@ abstract final class PromptPoolKeys {
   static const String beber = 'beber';
   static const String yoNuncaFrases = 'yoNuncaFrases';
   static const String impostorPairs = 'impostorPairs';
-  static const int impostorWordCount = 300;
 }

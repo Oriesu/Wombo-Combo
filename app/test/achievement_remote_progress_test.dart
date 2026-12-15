@@ -17,6 +17,26 @@ void main() {
     expect(pending.steps, {AchievementKeys.never100: 75, AchievementKeys.never300: 300});
   });
 
+  test('gallery synchronization scales to the remote target without inventing local discoveries', () {
+    const key = AchievementKeys.minigameExplorer;
+    final total = galleryAchievementGames.length;
+    final partial = AchievementSyncUpdate(steps: {key: total - 1});
+    final snapshot = RemoteAchievementSnapshot.fromPlatform({
+      'authenticated': true, 'playerId': 'account',
+      'unlock': [], 'steps': {key: 6}, 'galleryTarget': 10
+    })!;
+    final state = RemoteAchievementProgress()..apply(snapshot);
+    expect(state.combinedWith(AchievementSyncUpdate()).steps.containsKey(key), isFalse);
+    expect(pendingAchievementUpdate(partial, snapshot.progress!, galleryTarget: 10, gallerySteps: 6).steps[key], (total - 1) * 10 ~/ total);
+    final complete = AchievementSyncUpdate(steps: {key: total});
+    expect(pendingAchievementUpdate(complete, snapshot.progress!, galleryTarget: 10, gallerySteps: 6).steps[key], 10);
+    final malformed = RemoteAchievementSnapshot.fromPlatform({
+      'authenticated': true, 'playerId': 'account',
+      'unlock': [], 'steps': {key: 10}, 'galleryTarget': 10
+    })!;
+    expect(AchievementEntry(key).isComplete(malformed.progress!), isFalse);
+  });
+
   test('remote progress combines by maximum steps and union without mutating local records', () {
     final local = AchievementSyncUpdate(unlock: {AchievementKeys.horseRacePlayed}, steps: {AchievementKeys.never100: 20});
     final remote = RemoteAchievementProgress();

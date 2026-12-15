@@ -26,6 +26,19 @@ void main() {
     expect(snapshot.steps[AchievementKeys.impostorRoleMaster], 3);
   });
 
+  test('earned catalog completions survive later larger catalogs without claiming rewards', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    final earned = AchievementRules.forPromptPool(poolKey: AchievementPoolKeys.truths, discovered: 5, total: 5);
+    await preserveCatalogAchievements(prefs, earned);
+    final expanded = AchievementRules.forPromptPool(poolKey: AchievementPoolKeys.truths, discovered: 5, total: 7);
+    expect(expanded.unlock, isEmpty);
+    await preserveCatalogAchievements(prefs, expanded);
+    expect(expanded.unlock, contains(AchievementKeys.truthSeeker));
+    expect(prefs.getStringList(completedCatalogsKey), contains(AchievementKeys.truthSeeker));
+    expect(prefs.containsKey('achievement_claimed_rewards_v1'), isFalse);
+  });
+
   test('discovery indices reject invalid and duplicate entries', () {
     expect(decodeAchievementIndexSet('[0,1,1,-1,5,"2"]', 5), {0, 1});
     expect(decodeAchievementIndexSet('invalid', 5), isEmpty);

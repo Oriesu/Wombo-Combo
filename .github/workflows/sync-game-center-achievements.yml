@@ -1,0 +1,50 @@
+name: Synchronize Game Center completion descriptions
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: Update editable achievement descriptions (false previews only)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-achievement-metadata
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'Oriesu/Wombo-Combo' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: ios-upload
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+
+      - name: Validate the canonical catalogs
+        run: |
+          python3 -m scripts.achievements.sync_translations --check-local
+          python3 -m scripts.achievements.sync_game_center --check-local
+          python3 -m unittest scripts.achievements.test_sync_translations scripts.achievements.test_sync_game_center
+
+      - name: Install API dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/achievement-api"
+          "$RUNNER_TEMP/achievement-api/bin/python" -m pip install 'PyJWT[crypto]==2.10.1' 'requests==2.32.5'
+
+      - name: Preview or apply Game Center descriptions
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          APPLY_CHANGES: ${{ inputs.apply }}
+        run: |
+          args=(--completion-only)
+          if [[ "$APPLY_CHANGES" == "true" ]]; then args+=(--apply); fi
+          "$RUNNER_TEMP/achievement-api/bin/python" -m scripts.achievements.sync_game_center "${args[@]}"

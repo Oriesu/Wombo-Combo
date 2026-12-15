@@ -7,6 +7,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/common/app_assets.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
+import 'package:wombo_combo_test_target/achievements/achievement_progress.dart';
+import 'package:wombo_combo_test_target/screens/impostor/impostor_words.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_indices.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_keys.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
@@ -65,6 +67,16 @@ void main() {
     expect(promptIndexForStorage(key, 175), usesIosTarget ? 176 : 175);
     expect(promptIndexFromStorage(PromptPoolKeys.retos, 175), 175);
     expect(GameData.verdades.length, usesIosTarget ? 180 : 183);
+  });
+
+  test('Impostor achievements and the game share the effective vocabulary', () async {
+    for (final locale in [const Locale('en'), const Locale('es', 'ES'), const Locale('chr')]) {
+      await GameData.loadForLocale(locale);
+      await ImpostorWords.ensureLoaded(locale);
+      final words = ImpostorWords.forLocale(locale);
+      expect(words, isNotEmpty);
+      expect(achievementPoolLengths()[PromptPoolKeys.impostorPairs], words.length);
+    }
   });
 
   test('current dare catalogs preserve every entry in order', () async {

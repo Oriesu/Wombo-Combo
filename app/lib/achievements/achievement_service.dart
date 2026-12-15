@@ -7,7 +7,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../common/event_theme.dart';
 import '../common/platform_configuration.dart';
 import '../data/game_data.dart';
-import '../screens/versus/versus_challenge.dart';
 import '../data/prompt_pool_indices.dart';
 import 'achievement_backend.dart';
 import 'reward_shop.dart';
@@ -329,9 +328,9 @@ class AchievementService extends ChangeNotifier {
 
       await AchievementBackend.writePool(_prefs!, '$discoveredPrefix$poolKey', _encodedDiscovered(poolKey, discovered));
 
-      if (!usesWebGameLayout) {
-        await _syncRemote(AchievementRules.forPromptPool(poolKey: poolKey, discovered: discovered.length, total: length));
-      }
+      final update = AchievementRules.forPromptPool(poolKey: poolKey, discovered: discovered.length, total: length);
+      await preserveCatalogAchievements(_prefs!, update);
+      if (!usesWebGameLayout) await _syncRemote(update);
     });
   }
 
@@ -378,11 +377,14 @@ class AchievementService extends ChangeNotifier {
 
   Future<void> recordGalleryMinigame(String game) => _enqueue(() async {
     await _ensureInitialized();
-    if (!VersusChallenge.values.any((challenge) => challenge.onPhone && challenge.name == game)) return;
+    if (!galleryAchievementGames.contains(game)) return;
     final games = _prefs!.getStringList(galleryGamesKey)?.toSet() ?? <String>{};
     if (games.add(game)) {
       await _prefs!.setStringList(galleryGamesKey, games.toList());
-      await _syncRemote(_crossModeProgress());
+      await preserveGalleryCompletion(_prefs!);
+      final update = _crossModeProgress();
+      await preserveCatalogAchievements(_prefs!, update);
+      await _syncRemote(update);
     }
   });
 
@@ -403,8 +405,8 @@ class AchievementService extends ChangeNotifier {
       final pair = (jsonDecode(record) as List).cast<String>();
       (roles[pair.first] ??= <String>{}).add(pair.last);
     }
-    final played = _prefs!.getStringList(galleryGamesKey)?.toSet() ?? {};
-    final games = VersusChallenge.values.where((challenge) => challenge.onPhone && played.contains(challenge.name));
+    final played = _prefs!.getStringList(galleryGamesKey)?.toSet() ?? <String>{};
+    final games = galleryAchievementGames.intersection(played);
     return AchievementSyncUpdate(steps: {
       if (_prefs!.getBool(legacyGalleryKey) == true) AchievementKeys.minigameExplorer: achievementTargets[AchievementKeys.minigameExplorer]!
       else if (games.isNotEmpty) AchievementKeys.minigameExplorer: games.length,
@@ -612,7 +614,9 @@ class AchievementService extends ChangeNotifier {
     final mergedLocal = await merged;
     var retry = save == null;
     if (remote != null && remote.progress != null && !remote.stale) {
-      if (!await AchievementBackend.sync(pendingAchievementUpdate(mergedLocal, remote.progress!, galleryTarget: remote.galleryTarget), owner: owner)) {
+      final pending = pendingAchievementUpdate(mergedLocal, remote.progress!,
+        galleryTarget: remote.galleryTarget, gallerySteps: remote.gallerySteps);
+      if (!await AchievementBackend.sync(pending, owner: owner)) {
         _achievementDirty = true;
         retry = true;
       }
@@ -727,6 +731,7 @@ class AchievementService extends ChangeNotifier {
       update.unlock.add(AchievementKeys.horseRaceFourSuits);
     }
     update.merge(_seasonalProgress());
+    await preserveCatalogAchievements(prefs, update);
     return update;
   }
 

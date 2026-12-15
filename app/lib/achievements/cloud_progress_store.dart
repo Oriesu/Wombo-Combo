@@ -91,6 +91,7 @@ class CloudProgressStore {
     }
     return CloudProgress(
       legacyGalleryComplete: await preserveGalleryCompletion(prefs),
+      completedCatalogs: completedCatalogAchievements(prefs),
       lists: {
         for (final key in cloudListKeys)
           if (prefs.containsKey(key))
@@ -116,6 +117,8 @@ class CloudProgressStore {
     await _require(prefs.setString(_pendingRestoreKey, jsonEncode(merged.toJson())));
 
     if (merged.legacyGalleryComplete) await _require(prefs.setBool(legacyGalleryKey, true));
+    final completed = merged.completedCatalogs.intersection(achievementEntries.map((item) => item.key).toSet());
+    if (completed.isNotEmpty) await _require(prefs.setStringList(completedCatalogsKey, completed.toList()..sort()));
     final remoteClaims = merged.lists[cloudRemoteClaimedKey];
     if (remoteClaims != null) await _require(prefs.setStringList(cloudRemoteClaimedKey, remoteClaims.toList()..sort()));
     for (final entry in merged.lists.entries) {

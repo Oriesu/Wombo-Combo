@@ -49,12 +49,17 @@ void main() {
     expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isTrue);
   });
 
-  test('Play Games with 13 configured steps waits for the seventeenth game', () {
+  test('Play Games uses the configured scale and waits for every gallery game', () {
     const key = AchievementKeys.minigameExplorer;
-    for (final total in [13, 17]) {
-      final remote = AchievementSyncUpdate(steps: {key: 12});
-      expect(pendingAchievementUpdate(AchievementSyncUpdate(steps: {key: 16}), remote, galleryTarget: total).steps[key], total == 13 ? null : 16);
-      expect(pendingAchievementUpdate(AchievementSyncUpdate(steps: {key: 17}), remote, galleryTarget: total).steps[key], total);
+    final localTarget = galleryAchievementGames.length;
+    for (final total in [13, 17, 100]) {
+      final remote = AchievementSyncUpdate();
+      final partial = AchievementSyncUpdate(steps: {key: localTarget - 1});
+      final expected = (localTarget - 1) * total ~/ localTarget;
+      expect(pendingAchievementUpdate(partial, remote, galleryTarget: total, gallerySteps: 0).steps[key], expected);
+      final full = AchievementSyncUpdate(steps: {key: localTarget});
+      expect(pendingAchievementUpdate(full, remote, galleryTarget: total, gallerySteps: 0).steps[key], total);
+      expect(pendingAchievementUpdate(partial, remote, galleryTarget: total, gallerySteps: expected).steps[key], isNull);
     }
   });
 

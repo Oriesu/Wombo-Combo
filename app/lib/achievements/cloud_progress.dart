@@ -109,14 +109,16 @@ class CloudAvatarSelection {
 class CloudProgress {
   CloudProgress({
     Map<String, Set<String>>? lists, Set<String>? flags, Map<String, int>? purchases, this.richUnlocked = false, this.legacyGalleryComplete = false,
+    Set<String>? completedCatalogs,
     Map<String, int>? playLedger, Map<String, CloudAvatarSelection>? avatars, Map<String, Set<int>>? discoveries
   }) : lists = lists ?? {}, flags = flags ?? {}, purchases = purchases ?? {}, playLedger = playLedger ?? {},
-       avatars = avatars ?? {}, discoveries = discoveries ?? {};
+       avatars = avatars ?? {}, discoveries = discoveries ?? {}, completedCatalogs = completedCatalogs ?? {};
 
   final Map<String, Set<String>> lists;
   final Set<String> flags;
   final Map<String, int> purchases, playLedger;
   final bool richUnlocked, legacyGalleryComplete;
+  final Set<String> completedCatalogs;
   final Map<String, CloudAvatarSelection> avatars;
   final Map<String, Set<int>> discoveries;
 
@@ -160,9 +162,13 @@ class CloudProgress {
       throw const FormatException('Unsupported cloud progress field');
     }
     final legacyGallery = map['legacyGalleryComplete'] == true ||
-        (map['gallerySize'] == null && (lists[galleryGamesKey]?.containsAll(originalGalleryGames) ?? false));
+        (map['gallerySize'] == null && (lists[galleryGamesKey]?.containsAll(originalGalleryGames) ?? false)) ||
+        (map['gallerySize'] == expandedLegacyGalleryGames.length &&
+          (lists[galleryGamesKey]?.containsAll(expandedLegacyGalleryGames) ?? false));
     return CloudProgress(lists: lists, flags: flags, purchases: purchases, richUnlocked: map['richUnlocked'] as bool, legacyGalleryComplete: legacyGallery,
-      playLedger: ledger, avatars: avatars, discoveries: discoveries);
+      playLedger: ledger, avatars: avatars, discoveries: discoveries,
+      completedCatalogs: map['completedCatalogs'] == null ? <String>{} :
+          _strings(map['completedCatalogs']).intersection(catalogCompletionAchievementKeys));
   }
 
   Map<String, Object?> toJson() => {
@@ -172,6 +178,7 @@ class CloudProgress {
     'richUnlocked': richUnlocked,
     'gallerySize': achievementTargets[AchievementKeys.minigameExplorer],
     if (legacyGalleryComplete) 'legacyGalleryComplete': true,
+    if (completedCatalogs.isNotEmpty) 'completedCatalogs': completedCatalogs.toList()..sort(),
     'playLedger': _sorted(playLedger),
     'avatars': _sorted(avatars.map((key, value) => MapEntry(key, value.toJson()))),
     'discoveries': _sorted(discoveries.map((key, value) => MapEntry(key, value.toList()..sort())))
@@ -192,6 +199,7 @@ class CloudProgress {
     return CloudProgress(
       lists: combinedLists, flags: {...flags, ...other.flags}, legacyGalleryComplete: legacyGalleryComplete || other.legacyGalleryComplete,
       purchases: mergeCloudCounters(purchases, other.purchases), richUnlocked: richUnlocked || other.richUnlocked,
+      completedCatalogs: {...completedCatalogs, ...other.completedCatalogs},
       playLedger: mergeCloudCounters(playLedger, other.playLedger),
       avatars: {
         ...avatars,

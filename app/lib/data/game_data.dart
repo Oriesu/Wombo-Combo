@@ -60,7 +60,21 @@ class GameData {
           throw const FormatException('game_data.json debe contener un objeto JSON en la raíz.');
         }
 
-        _data = _validateAndFreeze(decoded);
+        final data = _validateAndFreeze(decoded);
+        // Resolve the actual vocabulary before publishing the loaded catalog.
+        // Achievement progress and the game must use the same fallback.
+        if (!data.containsKey('impostorComunes')) {
+          final rawFallback = await rootBundle.loadString(
+            appAssetKey('assets/i18n/game_data_en_world.json')
+          );
+          final fallback = _validateAndFreeze(jsonDecode(rawFallback) as Map<String, dynamic>);
+          for (final key in ['impostorComunes', 'impostorSimilares']) {
+            final words = fallback[key];
+            if (words == null) throw FormatException('Missing fallback Impostor list "$key".');
+            data[key] = words;
+          }
+        }
+        _data = Map<String, List<String>>.unmodifiable(data);
         _loadedLocale = code;
         return;
       } on FlutterError catch (error) {
@@ -137,14 +151,17 @@ class GameData {
     if (impostorKeys.any(normalized.containsKey)) {
       for (final key in impostorKeys) {
         final value = normalized[key];
-        if (value is! List || value.length != 300 ||
+        if (value is! List || value.isEmpty ||
             value.any((item) => item is! String)) {
           throw FormatException('Invalid or missing Impostor list "$key".');
         }
         result[key] = List<String>.unmodifiable(value.cast<String>());
       }
+      if (result[impostorKeys.first]!.length != result[impostorKeys.last]!.length) {
+        throw const FormatException('Impostor lists must have equal lengths.');
+      }
     }
 
-    return Map<String, List<String>>.unmodifiable(result);
+    return result;
   }
 }
