@@ -552,5 +552,22 @@
   "rewardShop_features": "ཁྱད་ཆོས།",
   "rewardShop_playTime": "རྩེདམོ་གི་དུས་ཚོད།",
   "rewardShop_reorderPlayers": "རྩེད་འགྲན་པ་ཚུ་ ལོག་རིམ་སྒྲིག་འབད།",
-  "rewardShop_statistics": "རྩེདམོ་གི་རྩིས་དཔྱད།"
+  "rewardShop_statistics": "རྩེདམོ་གི་རྩིས་དཔྱད།",
+  "gameStats_progress": "རྩེདམོ་གི་ཡར་འཕེལ།",
+  "gameStats_activity": "ང་གིས་ག་དེམ་ཅིག་རྩེ་ཡི?",
+  "gameStats_time": "དུས་ཚོད།",
+  "gameStats_totalTime": "དུས་ཚོད་བསྡོམས།",
+  "gameStats_prompts": "དྲི་བ་དང་གདོང་ལེན།",
+  "gameStats_gamesAndSpins": "རྩེདམོ་དང་བསྒྱིར་ཐེངས།",
+  "gameStats_boardSpaces": "རྩེད་གཞོང་གི་སྒྲོམ་ཆུང་།",
+  "gameStats_group": "ངེ་གི་སྡེ་ཚན།",
+  "gameStats_groupSize": "སྡེ་ཚན་གྱི་ཚད།",
+  "gameStats_groupPlayers": "ཁྱོད་ག་དང་གཅིག་ཁར་རྩེཝ་སྨོ?",
+  "gameStats_averagePlayers": "རྩེད་འགྲན་པའི་གྲངས་ཆ་སྙོམས།",
+  "gameStats_noData": "ད་ལྟོ་གནས་སྡུད་མེད།",
+  "gameStats_versusDraws": "Versus རྒྱན་ཤོག་འཐུ་ཐེངས།",
+  "gameStats_versusMatches": "Versus ཐབས་ལམ་རེའི་རྩེདམོ།",
+  "gameStats_trackingNotice": "གྱངས་ཁ་བརྐྱབ་མི་གསརཔ་ཚུ་གིས་དུས་མཐུན་འདི་ལས་ཐོ་བཀོད་འབདཝ་ཨིན།",
+  "gameStats_spins": "བསྒྱིར་ཐེངས།",
+  "rouletteModeForFun": "སྤྲོ་བའི་དོན་ལུ།"
 }

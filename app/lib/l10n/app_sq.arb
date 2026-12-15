@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Statistikat e lojës",
   "rewardShop_bottleGame": "Rrotullo shishen",
   "rewardShop_playTime": "Koha e lojës",
-  "rewardShop_features": "Funksionet"
+  "rewardShop_features": "Funksionet",
+  "gameStats_progress": "Ecuria e lojës",
+  "gameStats_activity": "Sa kam luajtur?",
+  "gameStats_time": "Koha",
+  "gameStats_totalTime": "Koha gjithsej",
+  "gameStats_prompts": "Pyetje dhe sfida",
+  "gameStats_gamesAndSpins": "Lojëra dhe rrotullime",
+  "gameStats_boardSpaces": "Kutizat në tabelë",
+  "gameStats_group": "Grupi im",
+  "gameStats_groupSize": "Madhësia e grupit",
+  "gameStats_groupPlayers": "Me kë luan?",
+  "gameStats_averagePlayers": "Numri mesatar i lojtarëve",
+  "gameStats_noData": "Ende pa të dhëna",
+  "gameStats_versusDraws": "Hedhjet e shortit në Versus",
+  "gameStats_versusMatches": "Lojërat sipas mënyrës Versus",
+  "gameStats_trackingNotice": "Numëruesit e rinj regjistrojnë të dhëna nga ky përditësim e tutje.",
+  "gameStats_spins": "Rrotullime",
+  "rouletteModeForFun": "Për argëtim"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Статистика игры",
   "rewardShop_bottleGame": "Бутылочка",
   "rewardShop_playTime": "Время игры",
-  "rewardShop_features": "Функции"
+  "rewardShop_features": "Функции",
+  "gameStats_progress": "Прогресс в игре",
+  "gameStats_activity": "Сколько я играл?",
+  "gameStats_time": "Время",
+  "gameStats_totalTime": "Общее время",
+  "gameStats_prompts": "Вопросы и задания",
+  "gameStats_gamesAndSpins": "Игры и вращения",
+  "gameStats_boardSpaces": "Клетки на поле",
+  "gameStats_group": "Моя группа",
+  "gameStats_groupSize": "Размер группы",
+  "gameStats_groupPlayers": "С кем ты играешь?",
+  "gameStats_averagePlayers": "Среднее число игроков",
+  "gameStats_noData": "Пока нет данных",
+  "gameStats_versusDraws": "Жеребьёвки Versus",
+  "gameStats_versusMatches": "Игры по режимам Versus",
+  "gameStats_trackingNotice": "Новые счётчики ведут учёт с этого обновления.",
+  "gameStats_spins": "Вращения",
+  "rouletteModeForFun": "Для развлечения"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "ఆట గణాంకాలు",
   "rewardShop_bottleGame": "సీసాను తిప్పండి",
   "rewardShop_playTime": "ఆడిన సమయం",
-  "rewardShop_features": "సదుపాయాలు"
+  "rewardShop_features": "సదుపాయాలు",
+  "gameStats_progress": "ఆట పురోగతి",
+  "gameStats_activity": "నేను ఎంత ఆడాను?",
+  "gameStats_time": "సమయం",
+  "gameStats_totalTime": "మొత్తం సమయం",
+  "gameStats_prompts": "ప్రశ్నలు, సవాళ్లు",
+  "gameStats_gamesAndSpins": "ఆటలు, స్పిన్‌లు",
+  "gameStats_boardSpaces": "బోర్డుపై గడులు",
+  "gameStats_group": "నా బృందం",
+  "gameStats_groupSize": "బృందం పరిమాణం",
+  "gameStats_groupPlayers": "మీరు ఎవరితో ఆడతారు?",
+  "gameStats_averagePlayers": "ఆటగాళ్ల సగటు సంఖ్య",
+  "gameStats_noData": "ఇంకా డేటా లేదు",
+  "gameStats_versusDraws": "Versus డ్రాలు",
+  "gameStats_versusMatches": "Versus మోడ్ వారీగా ఆటలు",
+  "gameStats_trackingNotice": "కొత్త కౌంటర్లు ఈ అప్‌డేట్ నుంచి డేటాను నమోదు చేస్తాయి.",
+  "gameStats_spins": "స్పిన్‌లు",
+  "rouletteModeForFun": "సరదా కోసం"
 }

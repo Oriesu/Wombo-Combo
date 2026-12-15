@@ -552,5 +552,22 @@
   "rewardShop_statistics": "ක්‍රීඩා සංඛ්‍යාලේඛන",
   "rewardShop_bottleGame": "බෝතලය කරකවන්න",
   "rewardShop_playTime": "ක්‍රීඩා කළ කාලය",
-  "rewardShop_features": "විශේෂාංග"
+  "rewardShop_features": "විශේෂාංග",
+  "gameStats_progress": "ක්‍රීඩාවේ ප්‍රගතිය",
+  "gameStats_activity": "මම කොපමණ ක්‍රීඩා කළාද?",
+  "gameStats_time": "කාලය",
+  "gameStats_totalTime": "මුළු කාලය",
+  "gameStats_prompts": "ප්‍රශ්න සහ අභියෝග",
+  "gameStats_gamesAndSpins": "ක්‍රීඩා සහ කැරකුම්",
+  "gameStats_boardSpaces": "පුවරුවේ කොටු",
+  "gameStats_group": "මගේ කණ්ඩායම",
+  "gameStats_groupSize": "කණ්ඩායමේ ප්‍රමාණය",
+  "gameStats_groupPlayers": "ඔබ ක්‍රීඩා කරන්නේ කා සමඟද?",
+  "gameStats_averagePlayers": "සාමාන්‍ය ක්‍රීඩක සංඛ්‍යාව",
+  "gameStats_noData": "තවම දත්ත නැත",
+  "gameStats_versusDraws": "Versus කුසපත් ඇදීම්",
+  "gameStats_versusMatches": "Versus මාදිලිය අනුව ක්‍රීඩා",
+  "gameStats_trackingNotice": "නව ගණක මෙම යාවත්කාලීනයේ සිට දත්ත සටහන් කරයි.",
+  "gameStats_spins": "කැරකුම්",
+  "rouletteModeForFun": "විනෝදයට"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Ystadegau’r gêm",
   "rewardShop_bottleGame": "Troelli’r botel",
   "rewardShop_playTime": "Amser chwarae",
-  "rewardShop_features": "Nodweddion"
+  "rewardShop_features": "Nodweddion",
+  "gameStats_progress": "Cynnydd yn y gêm",
+  "gameStats_activity": "Faint ydw i wedi chwarae?",
+  "gameStats_time": "Amser",
+  "gameStats_totalTime": "Cyfanswm yr amser",
+  "gameStats_prompts": "Cwestiynau a heriau",
+  "gameStats_gamesAndSpins": "Gemau a throelliadau",
+  "gameStats_boardSpaces": "Sgwariau ar y bwrdd",
+  "gameStats_group": "Fy ngrŵp",
+  "gameStats_groupSize": "Maint y grŵp",
+  "gameStats_groupPlayers": "Gyda phwy wyt ti’n chwarae?",
+  "gameStats_averagePlayers": "Nifer cyfartalog y chwaraewyr",
+  "gameStats_noData": "Dim data eto",
+  "gameStats_versusDraws": "Dewisiadau ar hap Versus",
+  "gameStats_versusMatches": "Gemau yn ôl modd Versus",
+  "gameStats_trackingNotice": "Mae’r cyfrifwyr newydd yn cofnodi data o’r diweddariad hwn ymlaen.",
+  "gameStats_spins": "Troelliadau",
+  "rouletteModeForFun": "Er hwyl"
 }

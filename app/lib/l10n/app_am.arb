@@ -552,5 +552,22 @@
   "rewardShop_statistics": "የጨዋታ ስታቲስቲክስ",
   "rewardShop_bottleGame": "ጠርሙሱን አሽከርክር",
   "rewardShop_playTime": "የጨዋታ ጊዜ",
-  "rewardShop_features": "ተግባራት"
+  "rewardShop_features": "ተግባራት",
+  "gameStats_progress": "የጨዋታ ሂደት",
+  "gameStats_activity": "ምን ያህል ተጫወትኩ?",
+  "gameStats_time": "ጊዜ",
+  "gameStats_totalTime": "ጠቅላላ ጊዜ",
+  "gameStats_prompts": "ጥያቄዎችና ፈተናዎች",
+  "gameStats_gamesAndSpins": "ጨዋታዎችና ማሽከርከሮች",
+  "gameStats_boardSpaces": "የሰሌዳ ሳጥኖች",
+  "gameStats_group": "ቡድኔ",
+  "gameStats_groupSize": "የቡድን መጠን",
+  "gameStats_groupPlayers": "ከማን ጋር ትጫወታለህ?",
+  "gameStats_averagePlayers": "አማካይ የተጫዋቾች ብዛት",
+  "gameStats_noData": "ገና ውሂብ የለም",
+  "gameStats_versusDraws": "የVersus ዕጣዎች",
+  "gameStats_versusMatches": "ጨዋታዎች በVersus ሁነታ",
+  "gameStats_trackingNotice": "አዲሶቹ ቆጣሪዎች ከዚህ ዝማኔ ጀምሮ ይመዘግባሉ።",
+  "gameStats_spins": "ማሽከርከሮች",
+  "rouletteModeForFun": "ለመዝናናት"
 }

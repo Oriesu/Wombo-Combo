@@ -572,6 +572,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Draai die bottel",
     "rewardShop_playTime": "Speeltyd",
     "rewardShop_features": "Funksies",
+    "gameStats_progress": "Spelvordering",
+    "gameStats_activity": "Hoeveel het ek gespeel?",
+    "gameStats_time": "Tyd",
+    "gameStats_totalTime": "Totale tyd",
+    "gameStats_prompts": "Vrae en uitdagings",
+    "gameStats_gamesAndSpins": "Speletjies en draaie",
+    "gameStats_boardSpaces": "Bordblokkies",
+    "gameStats_group": "My groep",
+    "gameStats_groupSize": "Groepgrootte",
+    "gameStats_groupPlayers": "Saam met wie speel jy?",
+    "gameStats_averagePlayers": "Gemiddelde aantal spelers",
+    "gameStats_noData": "Nog geen data nie",
+    "gameStats_versusDraws": "Versus-trekkings",
+    "gameStats_versusMatches": "Speletjies per Versus-modus",
+    "gameStats_trackingNotice": "Nuwe tellers word vanaf hierdie opdatering aangeteken.",
+    "gameStats_spins": "Draaie",
+    "rouletteModeForFun": "Vir die pret",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ontdek elke drankopdrag.",
     if (includesDrinkingPrompts)
@@ -624,6 +641,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "WEN 1 GLAS OM UIT TE DEEL", "other": "WEN {count} GLASE OM UIT TE DEEL"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "WEN 1 SLUK OM UIT TE DEEL", "other": "WEN {count} SLUKKE OM UIT TE DEEL"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Sopies",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wie niks meer kan uitdink of iets herhaal nie, maak hul glas leeg"
   },
@@ -1076,6 +1095,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Dannan toa no",
     "rewardShop_playTime": "Agoru bere",
     "rewardShop_features": "Dwumadi ahorow",
+    "gameStats_progress": "Agodie no nkɔso",
+    "gameStats_activity": "Madi agoru ahe?",
+    "gameStats_time": "Bere",
+    "gameStats_totalTime": "Bere nyinaa",
+    "gameStats_prompts": "Nsɛmmisa ne nsɛnnennen",
+    "gameStats_gamesAndSpins": "Agodie ne ntwiri",
+    "gameStats_boardSpaces": "Ntokuru a ɛwɔ pon no so",
+    "gameStats_group": "Me kuw",
+    "gameStats_groupSize": "Kuw no kɛse",
+    "gameStats_groupPlayers": "Wo ne hena na edi agoru?",
+    "gameStats_averagePlayers": "Agofomma dodow nkyekyɛmu",
+    "gameStats_noData": "Nsɛm biara nni hɔ mprempren",
+    "gameStats_versusDraws": "Versus ntontobɔ",
+    "gameStats_versusMatches": "Agodie sɛnea Versus kwan no te",
+    "gameStats_trackingNotice": "Mfiri foforo a ɛkan no fi nsakrae yi so hyɛ ase kyerɛw nsɛm.",
+    "gameStats_spins": "Ntwiri",
+    "rouletteModeForFun": "Anigyede nti",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Hu biribiara a ɛkanyan obi ma ɔnom nsa.",
     if (includesDrinkingPrompts)
@@ -1128,6 +1164,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "NYA KURUWA 1 MA WO MPAE MU", "other": "NYA KURUWA {count} MA WO MPAE MU"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "NYA NOM KETEWA 1 MA WO MPAE MU", "other": "NYA NOM KETEWA {count} MA WO MPAE MU"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Nsa nkuruwa nketewa",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Obi a onnya bi nka anaa ɔsan ka nea wɔaka dedaw no nnom ne kuruwa no nyinaa"
   },
@@ -1552,6 +1590,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "ጠርሙሱን አሽከርክር",
     "rewardShop_playTime": "የጨዋታ ጊዜ",
     "rewardShop_features": "ተግባራት",
+    "gameStats_progress": "የጨዋታ ሂደት",
+    "gameStats_activity": "ምን ያህል ተጫወትኩ?",
+    "gameStats_time": "ጊዜ",
+    "gameStats_totalTime": "ጠቅላላ ጊዜ",
+    "gameStats_prompts": "ጥያቄዎችና ፈተናዎች",
+    "gameStats_gamesAndSpins": "ጨዋታዎችና ማሽከርከሮች",
+    "gameStats_boardSpaces": "የሰሌዳ ሳጥኖች",
+    "gameStats_group": "ቡድኔ",
+    "gameStats_groupSize": "የቡድን መጠን",
+    "gameStats_groupPlayers": "ከማን ጋር ትጫወታለህ?",
+    "gameStats_averagePlayers": "አማካይ የተጫዋቾች ብዛት",
+    "gameStats_noData": "ገና ውሂብ የለም",
+    "gameStats_versusDraws": "የVersus ዕጣዎች",
+    "gameStats_versusMatches": "ጨዋታዎች በVersus ሁነታ",
+    "gameStats_trackingNotice": "አዲሶቹ ቆጣሪዎች ከዚህ ዝማኔ ጀምሮ ይመዘግባሉ።",
+    "gameStats_spins": "ማሽከርከሮች",
+    "rouletteModeForFun": "ለመዝናናት",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "እያንዳንዱን የመጠጫ ጥያቄ ያግኙ።",
     if (includesDrinkingPrompts)
@@ -1604,6 +1659,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ለመስጠት 1 ብርጭቆ አሸንፏል", "other": "ለመስጠት {count} ብርጭቆዎች አሸንፏል"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ለመስጠት 1 ጉንጭ አሸንፏል", "other": "ለመስጠት {count} ጉንጮች አሸንፏል"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ትናንሽ የመጠጥ ብርጭቆዎች",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "አዲስ ያልተናገረ ወይም የደገመ ብርጭቆውን ይጨርስ"
   },
@@ -2051,6 +2108,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "تدوير الزجاجة",
     "rewardShop_playTime": "وقت اللعب",
     "rewardShop_features": "الميزات",
+    "gameStats_progress": "تقدم اللعبة",
+    "gameStats_activity": "كم لعبت؟",
+    "gameStats_time": "الوقت",
+    "gameStats_totalTime": "الوقت الإجمالي",
+    "gameStats_prompts": "الأسئلة والتحديات",
+    "gameStats_gamesAndSpins": "الألعاب والدورات",
+    "gameStats_boardSpaces": "خانات اللوحة",
+    "gameStats_group": "مجموعتي",
+    "gameStats_groupSize": "حجم المجموعة",
+    "gameStats_groupPlayers": "مع من تلعب؟",
+    "gameStats_averagePlayers": "متوسط عدد اللاعبين",
+    "gameStats_noData": "لا توجد بيانات بعد",
+    "gameStats_versusDraws": "سحوبات Versus",
+    "gameStats_versusMatches": "المباريات حسب وضع Versus",
+    "gameStats_trackingNotice": "تبدأ العدادات الجديدة بتسجيل البيانات من هذا التحديث فصاعدًا.",
+    "gameStats_spins": "الدورات",
+    "rouletteModeForFun": "للمتعة",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "اكتشاف كل موجه الشرب.",
     if (includesDrinkingPrompts)
@@ -2125,6 +2199,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "many": "يفوز بـ{count} رشفة ليوزعها",
         "other": "يفوز بـ{count} رشفة ليوزعها"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "كؤوس صغيرة",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "من لا يجد إجابة جديدة أو يكرر إجابة سابقة يُنهي مشروبه."
   },
@@ -2571,6 +2647,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "বটল ঘূৰাওক",
     "rewardShop_playTime": "খেলাৰ সময়",
     "rewardShop_features": "সুবিধাসমূহ",
+    "gameStats_progress": "খেলৰ অগ্ৰগতি",
+    "gameStats_activity": "মই কিমান খেলিলোঁ?",
+    "gameStats_time": "সময়",
+    "gameStats_totalTime": "মুঠ সময়",
+    "gameStats_prompts": "প্ৰশ্ন আৰু প্ৰত্যাহ্বান",
+    "gameStats_gamesAndSpins": "খেল আৰু ঘূৰণ",
+    "gameStats_boardSpaces": "ব’ৰ্ডৰ ঘৰবোৰ",
+    "gameStats_group": "মোৰ দল",
+    "gameStats_groupSize": "দলৰ আকাৰ",
+    "gameStats_groupPlayers": "তুমি কাৰ লগত খেলা?",
+    "gameStats_averagePlayers": "খেলুৱৈৰ গড় সংখ্যা",
+    "gameStats_noData": "এতিয়াও তথ্য নাই",
+    "gameStats_versusDraws": "Versus লটাৰী",
+    "gameStats_versusMatches": "Versus মোড অনুসৰি খেল",
+    "gameStats_trackingNotice": "নতুন কাউণ্টাৰবোৰে এই আপডেটৰ পৰা তথ্য লিপিবদ্ধ কৰে।",
+    "gameStats_spins": "ঘূৰণ",
+    "rouletteModeForFun": "ধেমালিৰ বাবে",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "প্ৰতিটো মদ্যপানৰ প্ৰমপ্ট আৱিষ্কাৰ কৰক।",
     if (includesDrinkingPrompts)
@@ -2623,6 +2716,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "বিলাবলৈ ১ গিলাচ জিকক", "other": "বিলাবলৈ {count} গিলাচ জিকক"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "বিলাবলৈ ১ চুমুক জিকক", "other": "বিলাবলৈ {count} চুমুক জিকক"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "শ্বট",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "যিয়ে নতুন নাম ক'ব নোৱাৰে বা পুনৰায় কয়, নিজৰ গিলাচ শেষ কৰিব"
   },
@@ -3066,6 +3161,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Şüşəni fırlat",
     "rewardShop_playTime": "Oyun vaxtı",
     "rewardShop_features": "Funksiyalar",
+    "gameStats_progress": "Oyunda irəliləyiş",
+    "gameStats_activity": "Nə qədər oynamışam?",
+    "gameStats_time": "Vaxt",
+    "gameStats_totalTime": "Ümumi vaxt",
+    "gameStats_prompts": "Suallar və tapşırıqlar",
+    "gameStats_gamesAndSpins": "Oyunlar və fırlatmalar",
+    "gameStats_boardSpaces": "Lövhədəki xanalar",
+    "gameStats_group": "Qrupum",
+    "gameStats_groupSize": "Qrupun ölçüsü",
+    "gameStats_groupPlayers": "Kiminlə oynayırsan?",
+    "gameStats_averagePlayers": "Orta oyunçu sayı",
+    "gameStats_noData": "Hələ məlumat yoxdur",
+    "gameStats_versusDraws": "Versus püşkatmaları",
+    "gameStats_versusMatches": "Versus rejiminə görə oyunlar",
+    "gameStats_trackingNotice": "Yeni sayğaclar bu yeniləmədən etibarən məlumatları qeyd edir.",
+    "gameStats_spins": "Fırlatmalar",
+    "rouletteModeForFun": "Əyləncə üçün",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Hər içki təklifini kəşf edin.",
     if (includesDrinkingPrompts)
@@ -3118,6 +3230,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "PAYLAMAQ ÜÇÜN 1 STƏKAN QAZANIR", "other": "PAYLAMAQ ÜÇÜN {count} STƏKAN QAZANIR"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "PAYLAMAQ ÜÇÜN 1 QURTUM QAZANIR", "other": "PAYLAMAQ ÜÇÜN {count} QURTUM QAZANIR"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Qədəhlər",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Heç nə tapa bilməyən və ya deyiləni təkrarlayan içkisini bitirir"
   },
@@ -3562,6 +3676,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Шешәне әйләндереү",
     "rewardShop_playTime": "Уйын ваҡыты",
     "rewardShop_features": "Мөмкинлектәр",
+    "gameStats_progress": "Уйын барышы",
+    "gameStats_activity": "Күпме уйнаным?",
+    "gameStats_time": "Ваҡыт",
+    "gameStats_totalTime": "Дөйөм ваҡыт",
+    "gameStats_prompts": "Һорауҙар һәм биремдәр",
+    "gameStats_gamesAndSpins": "Уйындар һәм әйләндереүҙәр",
+    "gameStats_boardSpaces": "Таҡталағы шаҡмаҡтар",
+    "gameStats_group": "Минең төркөмөм",
+    "gameStats_groupSize": "Төркөм ҙурлығы",
+    "gameStats_groupPlayers": "Кем менән уйнайһың?",
+    "gameStats_averagePlayers": "Уйынсыларҙың уртаса һаны",
+    "gameStats_noData": "Әлегә мәғлүмәт юҡ",
+    "gameStats_versusDraws": "Versus йәрәбәләре",
+    "gameStats_versusMatches": "Versus режимы буйынса уйындар",
+    "gameStats_trackingNotice": "Яңы иҫәпләгестәр ошо яңыртыуҙан башлап мәғлүмәтте теркәй.",
+    "gameStats_spins": "Әйләндереүҙәр",
+    "rouletteModeForFun": "Күңел асыу өсөн",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Һәр эскән өндәүҙе асып.",
     if (includesDrinkingPrompts)
@@ -3614,6 +3745,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "БИРЕҮ ӨСӨН 1 СТАКАН ОТ", "other": "БИРЕҮ ӨСӨН {count} СТАКАН ОТ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "БИРЕҮ ӨСӨН 1 ЙОТОМ ОТ", "other": "БИРЕҮ ӨСӨН {count} ЙОТОМ ОТ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Рюмкалар",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Яуап таба алмаған йәки ҡабатлаған кеше үҙ эсемлеген эсеп бөтөрә."
   },
@@ -4065,6 +4198,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Круціць бутэльку",
     "rewardShop_playTime": "Час гульні",
     "rewardShop_features": "Функцыі",
+    "gameStats_progress": "Прагрэс у гульні",
+    "gameStats_activity": "Колькі я гуляў?",
+    "gameStats_time": "Час",
+    "gameStats_totalTime": "Агульны час",
+    "gameStats_prompts": "Пытанні і заданні",
+    "gameStats_gamesAndSpins": "Гульні і кручэнні",
+    "gameStats_boardSpaces": "Клеткі на полі",
+    "gameStats_group": "Мая група",
+    "gameStats_groupSize": "Памер групы",
+    "gameStats_groupPlayers": "З кім ты гуляеш?",
+    "gameStats_averagePlayers": "Сярэдняя колькасць гульцоў",
+    "gameStats_noData": "Пакуль няма даных",
+    "gameStats_versusDraws": "Жараб’ёўкі Versus",
+    "gameStats_versusMatches": "Гульні па рэжымах Versus",
+    "gameStats_trackingNotice": "Новыя лічыльнікі працуюць з гэтага абнаўлення.",
+    "gameStats_spins": "Кручэнні",
+    "rouletteModeForFun": "Дзеля забавы",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Адкрыйце для сябе кожную падказку аб напоі.",
     if (includesDrinkingPrompts)
@@ -4137,6 +4287,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "many": "ВЫЙГРАЕ {count} ГЛЫТКОЎ, КАБ РАЗДАЦЬ",
         "other": "ВЫЙГРАЕ {count} ГЛЫТКА, КАБ РАЗДАЦЬ"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Чаркі",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Хто не можа прыдумаць адказ або паўтараецца, дапівае свой напой."
   },
@@ -4590,6 +4742,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Завърти бутилката",
     "rewardShop_playTime": "Време за игра",
     "rewardShop_features": "Функции",
+    "gameStats_progress": "Напредък в играта",
+    "gameStats_activity": "Колко съм играл?",
+    "gameStats_time": "Време",
+    "gameStats_totalTime": "Общо време",
+    "gameStats_prompts": "Въпроси и предизвикателства",
+    "gameStats_gamesAndSpins": "Игри и завъртания",
+    "gameStats_boardSpaces": "Полета на дъската",
+    "gameStats_group": "Моята група",
+    "gameStats_groupSize": "Размер на групата",
+    "gameStats_groupPlayers": "С кого играеш?",
+    "gameStats_averagePlayers": "Среден брой играчи",
+    "gameStats_noData": "Все още няма данни",
+    "gameStats_versusDraws": "Тегления във Versus",
+    "gameStats_versusMatches": "Игри по режим във Versus",
+    "gameStats_trackingNotice": "Новите броячи отчитат данни от тази актуализация нататък.",
+    "gameStats_spins": "Завъртания",
+    "rouletteModeForFun": "За забавление",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Открийте всички предизвикателства с пиене.",
     if (includesDrinkingPrompts)
@@ -4642,6 +4811,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ПЕЧЕЛИ 1 ЧАША ЗА РАЗДАВАНЕ", "other": "ПЕЧЕЛИ {count} ЧАШИ ЗА РАЗДАВАНЕ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ПЕЧЕЛИ 1 ГЛЪТКА ЗА РАЗДАВАНЕ", "other": "ПЕЧЕЛИ {count} ГЛЪТКИ ЗА РАЗДАВАНЕ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Шотове",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Който не се сети или повтори, си допива питието"
   },
@@ -5087,6 +5258,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "বোতল ঘোরান",
     "rewardShop_playTime": "খেলার সময়",
     "rewardShop_features": "সুবিধাসমূহ",
+    "gameStats_progress": "খেলার অগ্রগতি",
+    "gameStats_activity": "আমি কতটা খেলেছি?",
+    "gameStats_time": "সময়",
+    "gameStats_totalTime": "মোট সময়",
+    "gameStats_prompts": "প্রশ্ন ও চ্যালেঞ্জ",
+    "gameStats_gamesAndSpins": "খেলা ও স্পিন",
+    "gameStats_boardSpaces": "বোর্ডের ঘর",
+    "gameStats_group": "আমার দল",
+    "gameStats_groupSize": "দলের আকার",
+    "gameStats_groupPlayers": "কার সঙ্গে খেলো?",
+    "gameStats_averagePlayers": "খেলোয়াড়ের গড় সংখ্যা",
+    "gameStats_noData": "এখনও কোনো তথ্য নেই",
+    "gameStats_versusDraws": "Versus লটারি",
+    "gameStats_versusMatches": "Versus মোড অনুযায়ী খেলা",
+    "gameStats_trackingNotice": "নতুন কাউন্টারগুলো এই আপডেট থেকে তথ্য রেকর্ড করে।",
+    "gameStats_spins": "স্পিন",
+    "rouletteModeForFun": "মজার জন্য",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "প্রতিটি পানীয় প্রম্পট আবিষ্কার করুন.",
     if (includesDrinkingPrompts)
@@ -5137,6 +5325,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "বণ্টনের জন্য ১ গ্লাস জেতে", "other": "বণ্টনের জন্য {count} গ্লাস জেতে"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "বণ্টনের জন্য ১ চুমুক জেতে", "other": "বণ্টনের জন্য {count} চুমুক জেতে"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "শট",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "যে আটকে যাবে বা রিপিট করবে, সে নিজের পানীয়টা শেষ করবে"
   },
@@ -5581,6 +5771,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Zavrti bocu",
     "rewardShop_playTime": "Vrijeme igranja",
     "rewardShop_features": "Funkcije",
+    "gameStats_progress": "Napredak u igri",
+    "gameStats_activity": "Koliko sam igrao?",
+    "gameStats_time": "Vrijeme",
+    "gameStats_totalTime": "Ukupno vrijeme",
+    "gameStats_prompts": "Pitanja i izazovi",
+    "gameStats_gamesAndSpins": "Igre i okretanja",
+    "gameStats_boardSpaces": "Polja na ploči",
+    "gameStats_group": "Moja grupa",
+    "gameStats_groupSize": "Veličina grupe",
+    "gameStats_groupPlayers": "S kim igraš?",
+    "gameStats_averagePlayers": "Prosječan broj igrača",
+    "gameStats_noData": "Još nema podataka",
+    "gameStats_versusDraws": "Izvlačenja za Versus",
+    "gameStats_versusMatches": "Igre po režimu Versus",
+    "gameStats_trackingNotice": "Novi brojači bilježe podatke od ovog ažuriranja.",
+    "gameStats_spins": "Okretanja",
+    "rouletteModeForFun": "Za zabavu",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Otkrijte svaki upit za piće.",
     if (includesDrinkingPrompts)
@@ -5641,6 +5848,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "few": "OSVAJA {count} GUTLJAJA ZA PODJELU",
         "other": "OSVAJA {count} GUTLJAJA ZA PODJELU"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Čašice",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ko se ne može sjetiti odgovora ili ponovi već rečeno, ispija svoje piće."
   },
@@ -6077,6 +6286,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Joc de l'ampolla",
     "rewardShop_playTime": "Temps de joc",
     "rewardShop_features": "Funcionalitats",
+    "gameStats_progress": "Progrés del joc",
+    "gameStats_activity": "Quant he jugat?",
+    "gameStats_time": "Temps",
+    "gameStats_totalTime": "Temps total",
+    "gameStats_prompts": "Prompts",
+    "gameStats_gamesAndSpins": "Partides i tirades",
+    "gameStats_boardSpaces": "Caselles del tauler",
+    "gameStats_group": "El meu grup",
+    "gameStats_groupSize": "Mida del grup",
+    "gameStats_groupPlayers": "Amb qui jugues?",
+    "gameStats_averagePlayers": "Mitjana de jugadors",
+    "gameStats_noData": "Encara no hi ha dades",
+    "gameStats_versusDraws": "Generacions de Versus",
+    "gameStats_versusMatches": "Partides per mode de Versus",
+    "gameStats_trackingNotice": "Els nous comptadors es registren a partir d’aquesta actualització.",
+    "gameStats_spins": "Tirades",
+    "rouletteModeForFun": "Per diversió",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descobriu cada indicació per beure.",
     if (includesDrinkingPrompts)
@@ -6127,6 +6353,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "GUANYA 1 GOT PER REPARTIR", "other": "GUANYA {count} GOTS PER REPARTIR"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "GUANYA 1 GLOP PER REPARTIR", "other": "GUANYA {count} GLOPS PER REPARTIR"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Xarrups",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Qui no en sàpiga cap més o repeteixi s'acaba la copa"
   },
@@ -6555,6 +6783,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_statistics": "ᏗᏁᎶᏗ ᎢᎦ ᏄᎵᏍᏔᏅᏒ",
     "rewardShop_bottleGame": "ᎫᎫ ᎯᏗᏆᎸᏕᏯᏍᏓ",
     "rewardShop_features": "ᎠᎦᏎᏍᏙᏗ",
+    "gameStats_progress": "ᏗᏁᏟᏴᏍᏗ ᎠᎯᎸᏍᏗ",
+    "gameStats_activity": "ᎢᎳᎪ ᎠᎩᏁᏟᏴᏍᏔᏅᎢ?",
+    "gameStats_time": "ᎢᏳᎪᏗ",
+    "gameStats_totalTime": "ᏂᎦᏛ ᎢᏳᎪᏗ",
+    "gameStats_prompts": "ᎧᏃᎮᏗ ᎠᎴ ᏗᎠᏓᏅᏖᏗ",
+    "gameStats_gamesAndSpins": "ᏗᏁᏟᏴᏍᏗ ᎠᎴ ᏗᏆᎸᏕᏯᏍᏗ",
+    "gameStats_boardSpaces": "ᎤᎾᏁᏟᏴᏍᏗ ᏗᎦᏅᏅᎢ",
+    "gameStats_group": "ᎠᏆᏤᎵ ᎦᏚᏩᏗ",
+    "gameStats_groupSize": "ᎦᏚᏩᏗ ᎢᎦᎢ",
+    "gameStats_groupPlayers": "ᎦᎪ ᎢᏣᏁᏟᏴᏍᎦ?",
+    "gameStats_averagePlayers": "ᎠᏰᎵ ᏗᏁᏟᏴᏍᏗ ᎢᎦᎢ",
+    "gameStats_noData": "Ꮟ ᎥᏝ ᎧᏃᎮᏗ ᏱᎩ",
+    "gameStats_versusDraws": "Versus ᏗᏑᏰᏍᏗ",
+    "gameStats_versusMatches": "Versus ᎢᏳᏍᏗ ᏗᏁᏟᏴᏍᏗ",
+    "gameStats_trackingNotice": "ᎢᏤ ᏗᎪᏪᎵᏍᎩ ᎯᎠ ᎢᏤ ᎨᏒ ᎠᎴᏅᏗ ᎠᏂᎪᏪᎳᏍᎦ.",
+    "gameStats_spins": "ᏗᏆᎸᏕᏯᏍᏗ",
+    "rouletteModeForFun": "ᎤᎵᎮᎵᏍᏗ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ᎾᏂᎥ ᎠᎦᏗ ᏗᎠᏓᏅᏖᏗ ᏗᎪᏩᏘ.",
     if (includesDrinkingPrompts)
@@ -6607,6 +6852,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "1 ᎤᎵᏍᏆᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ", "other": "{count} ᎤᎵᏍᏆᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "1 ᎠᎵᏍᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ", "other": "{count} ᎠᎵᏍᏗ ᎯᏓᏂᎸ ᏗᏍᎩᏓᏍᏗ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ᎩᎦᎨ ᎠᎹ ᎤᏍᏗ",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ᎢᏳᏃ Ꮭ ᏰᎵ ᏌᏊ ᏯᏅᏓᏓ, ᎠᎴ ᎩᎶ ᎦᏳᎳ ᎤᏪᏒ ᏔᎵᏁ ᏱᎯᏁᎦ, ᏣᏗᏔᏍᏗ ᏂᎦᎥ ᎭᏗᏔ"
   },
@@ -7053,6 +7300,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Roztočit lahev",
     "rewardShop_playTime": "Doba hraní",
     "rewardShop_features": "Funkce",
+    "gameStats_progress": "Postup ve hře",
+    "gameStats_activity": "Kolik mám odehráno?",
+    "gameStats_time": "Čas",
+    "gameStats_totalTime": "Celkový čas",
+    "gameStats_prompts": "Otázky a výzvy",
+    "gameStats_gamesAndSpins": "Hry a zatočení",
+    "gameStats_boardSpaces": "Políčka na desce",
+    "gameStats_group": "Moje skupina",
+    "gameStats_groupSize": "Velikost skupiny",
+    "gameStats_groupPlayers": "S kým hraješ?",
+    "gameStats_averagePlayers": "Průměrný počet hráčů",
+    "gameStats_noData": "Zatím žádná data",
+    "gameStats_versusDraws": "Losování Versus",
+    "gameStats_versusMatches": "Hry podle režimu Versus",
+    "gameStats_trackingNotice": "Nová počítadla zaznamenávají údaje od této aktualizace.",
+    "gameStats_spins": "Zatočení",
+    "rouletteModeForFun": "Pro zábavu",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Objevte každou výzvu k pití.",
     if (includesDrinkingPrompts)
@@ -7113,6 +7377,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "few": "VYHRÁVÁ {count} LOKY K ROZDÁNÍ",
         "other": "VYHRÁVÁ {count} LOKŮ K ROZDÁNÍ"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Panáky",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kdo si nevzpomene na nic nového nebo něco zopakuje, vypije sklenici do dna"
   },
@@ -7559,6 +7825,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Путылкăна çавăр",
     "rewardShop_playTime": "Вăйă вăхăчĕ",
     "rewardShop_features": "Функцисем",
+    "gameStats_progress": "Вӑйӑ юхӑмӗ",
+    "gameStats_activity": "Эпӗ мӗн чухлӗ вылянӑ?",
+    "gameStats_time": "Вӑхӑт",
+    "gameStats_totalTime": "Пӗтӗм вӑхӑт",
+    "gameStats_prompts": "Ыйтусемпе ӗҫсем",
+    "gameStats_gamesAndSpins": "Вӑйӑсемпе ҫавӑрӑнусем",
+    "gameStats_boardSpaces": "Хӑма ҫинчи квадратсем",
+    "gameStats_group": "Манӑн ушкӑн",
+    "gameStats_groupSize": "Ушкӑн пысӑкӑшӗ",
+    "gameStats_groupPlayers": "Кампа вылятӑн?",
+    "gameStats_averagePlayers": "Вӑйӑҫсен вӑтам хисепӗ",
+    "gameStats_noData": "Халӗ даннӑйсем ҫук",
+    "gameStats_versusDraws": "Versus шӑпа ярни",
+    "gameStats_versusMatches": "Versus режимӗ тӑрӑх вӑйӑсем",
+    "gameStats_trackingNotice": "Ҫӗнӗ шутлакансем ҫак ҫӗнетӳрен пуҫласа даннӑйсене ҫыраҫҫӗ.",
+    "gameStats_spins": "Ҫавӑрӑнусем",
+    "rouletteModeForFun": "Савӑнма",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ӗҫмелли ҫинчен калакан кашни сӑмаха пӗлӗр.",
     if (includesDrinkingPrompts)
@@ -7611,6 +7894,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ПАРМА 1 СТАКАН ҪӖНТЕР", "other": "ПАРМА {count} СТАКАН ҪӖНТЕР"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ПАРМА 1 СЫПӐМ ҪӖНТЕР", "other": "ПАРМА {count} СЫПӐМ ҪӖНТЕР"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Черккесем",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ҫӗнӗ хурав тупайман е каланӑ хуравне каллех каланӑ ҫын хӑйӗн ӗҫмеллине ӗҫсе пӗтерет."
   },
@@ -8064,6 +8349,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Troelli’r botel",
     "rewardShop_playTime": "Amser chwarae",
     "rewardShop_features": "Nodweddion",
+    "gameStats_progress": "Cynnydd yn y gêm",
+    "gameStats_activity": "Faint ydw i wedi chwarae?",
+    "gameStats_time": "Amser",
+    "gameStats_totalTime": "Cyfanswm yr amser",
+    "gameStats_prompts": "Cwestiynau a heriau",
+    "gameStats_gamesAndSpins": "Gemau a throelliadau",
+    "gameStats_boardSpaces": "Sgwariau ar y bwrdd",
+    "gameStats_group": "Fy ngrŵp",
+    "gameStats_groupSize": "Maint y grŵp",
+    "gameStats_groupPlayers": "Gyda phwy wyt ti’n chwarae?",
+    "gameStats_averagePlayers": "Nifer cyfartalog y chwaraewyr",
+    "gameStats_noData": "Dim data eto",
+    "gameStats_versusDraws": "Dewisiadau ar hap Versus",
+    "gameStats_versusMatches": "Gemau yn ôl modd Versus",
+    "gameStats_trackingNotice": "Mae’r cyfrifwyr newydd yn cofnodi data o’r diweddariad hwn ymlaen.",
+    "gameStats_spins": "Troelliadau",
+    "rouletteModeForFun": "Er hwyl",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Darganfyddwch bob anogwr yfed.",
     if (includesDrinkingPrompts)
@@ -8116,6 +8418,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ENNILL 1 GWYDRAID I’W ROI", "other": "ENNILL {count} GWYDRAID I’W RHOI"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ENNILL 1 LLYMAID I’W ROI", "other": "ENNILL {count} LLYMAID I’W RHOI"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Siotiau",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Mae pwy bynnag na all feddwl am ateb neu sy’n ailadrodd un yn gorffen ei ddiod."
   },
@@ -8559,6 +8863,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Drej flasken",
     "rewardShop_playTime": "Spilletid",
     "rewardShop_features": "Funktioner",
+    "gameStats_progress": "Spilfremskridt",
+    "gameStats_activity": "Hvor meget har jeg spillet?",
+    "gameStats_time": "Tid",
+    "gameStats_totalTime": "Samlet tid",
+    "gameStats_prompts": "Spørgsmål og udfordringer",
+    "gameStats_gamesAndSpins": "Spil og drej",
+    "gameStats_boardSpaces": "Felter på brættet",
+    "gameStats_group": "Min gruppe",
+    "gameStats_groupSize": "Gruppestørrelse",
+    "gameStats_groupPlayers": "Hvem spiller du med?",
+    "gameStats_averagePlayers": "Gennemsnitligt antal spillere",
+    "gameStats_noData": "Ingen data endnu",
+    "gameStats_versusDraws": "Versus-lodtrækninger",
+    "gameStats_versusMatches": "Spil pr. Versus-tilstand",
+    "gameStats_trackingNotice": "Nye tællere registreres fra denne opdatering.",
+    "gameStats_spins": "Drej",
+    "rouletteModeForFun": "For sjov",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Opdag hver drikkeopfordring.",
     if (includesDrinkingPrompts)
@@ -8611,6 +8932,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "VINDER 1 GLAS TIL FORDELING", "other": "VINDER {count} GLAS TIL FORDELING"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "VINDER 1 SLURK TIL FORDELING", "other": "VINDER {count} SLURKE TIL FORDELING"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Den, der ikke kan komme på noget nyt eller gentager noget, bunder glasset"
   },
@@ -9053,6 +9376,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Flaschendrehen",
     "rewardShop_playTime": "Spielzeit",
     "rewardShop_features": "Funktionen",
+    "gameStats_progress": "Spielfortschritt",
+    "gameStats_activity": "Wie viel habe ich gespielt?",
+    "gameStats_time": "Zeit",
+    "gameStats_totalTime": "Gesamtzeit",
+    "gameStats_prompts": "Fragen und Aufgaben",
+    "gameStats_gamesAndSpins": "Spiele und Drehungen",
+    "gameStats_boardSpaces": "Spielfelder",
+    "gameStats_group": "Meine Gruppe",
+    "gameStats_groupSize": "Gruppengröße",
+    "gameStats_groupPlayers": "Mit wem spielst du?",
+    "gameStats_averagePlayers": "Durchschnittliche Spielerzahl",
+    "gameStats_noData": "Noch keine Daten",
+    "gameStats_versusDraws": "Versus-Auslosungen",
+    "gameStats_versusMatches": "Spiele je Versus-Modus",
+    "gameStats_trackingNotice": "Neue Zähler werden ab diesem Update erfasst.",
+    "gameStats_spins": "Drehungen",
+    "rouletteModeForFun": "Zum Spaß",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Entdecken Sie jede Trinkaufforderung.",
     if (includesDrinkingPrompts)
@@ -9103,6 +9443,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "GEWINNT 1 GLAS ZUM VERTEILEN", "other": "GEWINNT {count} GLÄSER ZUM VERTEILEN"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "GEWINNT 1 SCHLUCK ZUM VERTEILEN", "other": "GEWINNT {count} SCHLÜCKE ZUM VERTEILEN"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wer nichts mehr weiß oder etwas wiederholt, trinkt sein Glas leer"
   },
@@ -9560,6 +9902,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Flašku wjerśeś",
     "rewardShop_playTime": "Cas granja",
     "rewardShop_features": "Funkcije",
+    "gameStats_progress": "Póstup w grě",
+    "gameStats_activity": "Wjele som grał?",
+    "gameStats_time": "Cas",
+    "gameStats_totalTime": "Cełkowny cas",
+    "gameStats_prompts": "Pšašanja a wužadanja",
+    "gameStats_gamesAndSpins": "Gry a zawjerśenja",
+    "gameStats_boardSpaces": "Póla na grajnej desce",
+    "gameStats_group": "Mója kupka",
+    "gameStats_groupSize": "Wjelikosć kupki",
+    "gameStats_groupPlayers": "Z kim grajoš?",
+    "gameStats_averagePlayers": "Pśerězna licba graczow",
+    "gameStats_noData": "Hyšći žedne daty",
+    "gameStats_versusDraws": "Losowanja Versus",
+    "gameStats_versusMatches": "Gry pó modusu Versus",
+    "gameStats_trackingNotice": "Nowe licaki registrěruju daty wót toś teje aktualizacije.",
+    "gameStats_spins": "Zawjerśenja",
+    "rouletteModeForFun": "Za zabawu",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Wótkryjśo wšykne nadawki k piśu.",
     if (includesDrinkingPrompts)
@@ -9612,6 +9971,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "DOBYWA 1 GLAŽKU K ROZDAWANJU", "other": "DOBYWA {count} GLAŽKOW K ROZDAWANJU"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "DOBYWA 1 SRK K ROZDAWANJU", "other": "DOBYWA {count} SRKOW K ROZDAWANJU"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Škleńcki",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Chtož njewě wótegrono abo jo wóspjetujo, wupijo swój napój."
   },
@@ -10072,6 +10433,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_playTime": "རྩེདམོ་གི་དུས་ཚོད།",
     "rewardShop_reorderPlayers": "རྩེད་འགྲན་པ་ཚུ་ ལོག་རིམ་སྒྲིག་འབད།",
     "rewardShop_statistics": "རྩེདམོ་གི་རྩིས་དཔྱད།",
+    "gameStats_progress": "རྩེདམོ་གི་ཡར་འཕེལ།",
+    "gameStats_activity": "ང་གིས་ག་དེམ་ཅིག་རྩེ་ཡི?",
+    "gameStats_time": "དུས་ཚོད།",
+    "gameStats_totalTime": "དུས་ཚོད་བསྡོམས།",
+    "gameStats_prompts": "དྲི་བ་དང་གདོང་ལེན།",
+    "gameStats_gamesAndSpins": "རྩེདམོ་དང་བསྒྱིར་ཐེངས།",
+    "gameStats_boardSpaces": "རྩེད་གཞོང་གི་སྒྲོམ་ཆུང་།",
+    "gameStats_group": "ངེ་གི་སྡེ་ཚན།",
+    "gameStats_groupSize": "སྡེ་ཚན་གྱི་ཚད།",
+    "gameStats_groupPlayers": "ཁྱོད་ག་དང་གཅིག་ཁར་རྩེཝ་སྨོ?",
+    "gameStats_averagePlayers": "རྩེད་འགྲན་པའི་གྲངས་ཆ་སྙོམས།",
+    "gameStats_noData": "ད་ལྟོ་གནས་སྡུད་མེད།",
+    "gameStats_versusDraws": "Versus རྒྱན་ཤོག་འཐུ་ཐེངས།",
+    "gameStats_versusMatches": "Versus ཐབས་ལམ་རེའི་རྩེདམོ།",
+    "gameStats_trackingNotice": "གྱངས་ཁ་བརྐྱབ་མི་གསརཔ་ཚུ་གིས་དུས་མཐུན་འདི་ལས་ཐོ་བཀོད་འབདཝ་ཨིན།",
+    "gameStats_spins": "བསྒྱིར་ཐེངས།",
+    "rouletteModeForFun": "སྤྲོ་བའི་དོན་ལུ།",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "འཐུང་ཆུའི་བརྡ་སྟོན་རེ་རེ་བཞིན་འཚོལ་ཞིབ་འབད།",
     if (includesDrinkingPrompts)
@@ -10124,6 +10502,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "བྱིན་ནིའི་ཕོརཔ་1 ཐོབ", "other": "བྱིན་ནིའི་ཕོརཔ་{count} ཐོབ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "བྱིན་ནིའི་ཁམ་1 ཐོབ", "other": "བྱིན་ནིའི་ཁམ་{count} ཐོབ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ཆང་ཕོར་ཆུང་ཀུ།",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "མ་དྲན་པའམ་ལོག་སླབ་མི་གིས་རང་གི་འཐུང་ཆས་ཚར་རྫོགས་འཐུང།"
   },
@@ -10580,6 +10960,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Γύρισε το μπουκάλι",
     "rewardShop_playTime": "Χρόνος παιχνιδιού",
     "rewardShop_features": "Λειτουργίες",
+    "gameStats_progress": "Πρόοδος παιχνιδιού",
+    "gameStats_activity": "Πόσο έχω παίξει;",
+    "gameStats_time": "Χρόνος",
+    "gameStats_totalTime": "Συνολικός χρόνος",
+    "gameStats_prompts": "Ερωτήσεις και προκλήσεις",
+    "gameStats_gamesAndSpins": "Παρτίδες και περιστροφές",
+    "gameStats_boardSpaces": "Θέσεις στο ταμπλό",
+    "gameStats_group": "Η ομάδα μου",
+    "gameStats_groupSize": "Μέγεθος ομάδας",
+    "gameStats_groupPlayers": "Με ποιον παίζεις;",
+    "gameStats_averagePlayers": "Μέσος αριθμός παικτών",
+    "gameStats_noData": "Δεν υπάρχουν ακόμα δεδομένα",
+    "gameStats_versusDraws": "Κληρώσεις Versus",
+    "gameStats_versusMatches": "Παρτίδες ανά λειτουργία Versus",
+    "gameStats_trackingNotice": "Οι νέοι μετρητές καταγράφουν δεδομένα από αυτή την ενημέρωση και μετά.",
+    "gameStats_spins": "Περιστροφές",
+    "rouletteModeForFun": "Για πλάκα",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ανακαλύψτε κάθε προτροπή για κατανάλωση.",
     if (includesDrinkingPrompts)
@@ -10632,6 +11029,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ΚΕΡΔΙΖΕΙ 1 ΠΟΤΗΡΙ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ", "other": "ΚΕΡΔΙΖΕΙ {count} ΠΟΤΗΡΙΑ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ΚΕΡΔΙΖΕΙ 1 ΓΟΥΛΙΑ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ", "other": "ΚΕΡΔΙΖΕΙ {count} ΓΟΥΛΙΕΣ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Σφηνάκια",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Όποιος δεν βρίσκει απάντηση ή επαναλαμβάνει, τελειώνει το ποτό του"
   },
@@ -11075,6 +11474,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Spin the bottle",
     "rewardShop_playTime": "Play time",
     "rewardShop_features": "Features",
+    "gameStats_progress": "Game progress",
+    "gameStats_activity": "How much have I played?",
+    "gameStats_time": "Time",
+    "gameStats_totalTime": "Total time",
+    "gameStats_prompts": "Prompts",
+    "gameStats_gamesAndSpins": "Games and spins",
+    "gameStats_boardSpaces": "Board spaces",
+    "gameStats_group": "My group",
+    "gameStats_groupSize": "Group size",
+    "gameStats_groupPlayers": "Who do you play with?",
+    "gameStats_averagePlayers": "Average players",
+    "gameStats_noData": "No data yet",
+    "gameStats_versusDraws": "Versus draws",
+    "gameStats_versusMatches": "Games by Versus mode",
+    "gameStats_trackingNotice": "New counters are recorded from this update onwards.",
+    "gameStats_spins": "Spins",
+    "rouletteModeForFun": "For fun",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Discover every drinking prompt.",
     if (includesDrinkingPrompts)
@@ -11127,6 +11543,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "WINS 1 GLASS TO GIVE OUT", "other": "WINS {count} GLASSES TO GIVE OUT"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "WINS 1 SIP TO GIVE OUT", "other": "WINS {count} SIPS TO GIVE OUT"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anyone who cannot think of one or repeats one finishes their drink"
   },
@@ -11626,6 +12044,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Juego de la botella",
     "rewardShop_playTime": "Tiempo de juego",
     "rewardShop_features": "Funcionalidades",
+    "gameStats_progress": "Progreso del juego",
+    "gameStats_activity": "¿Cuánto he jugado?",
+    "gameStats_time": "Tiempo",
+    "gameStats_totalTime": "Tiempo total",
+    "gameStats_prompts": "Prompts",
+    "gameStats_gamesAndSpins": "Partidas y tiradas",
+    "gameStats_boardSpaces": "Casillas del tablero",
+    "gameStats_group": "Mi grupo",
+    "gameStats_groupSize": "Tamaño del grupo",
+    "gameStats_groupPlayers": "¿Con quién juegas?",
+    "gameStats_averagePlayers": "Jugadores de media",
+    "gameStats_noData": "Sin datos todavía",
+    "gameStats_versusDraws": "Generaciones de Versus",
+    "gameStats_versusMatches": "Partidas por modo de Versus",
+    "gameStats_trackingNotice": "Los nuevos contadores se registran desde esta actualización.",
+    "gameStats_spins": "Tiradas",
+    "rouletteModeForFun": "Por diversión",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descubre todas las frases de beber.",
     if (includesDrinkingPrompts)
@@ -11678,6 +12113,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "GANA 1 COPA PARA REPARTIR", "other": "GANA {count} COPAS PARA REPARTIR"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "GANA 1 TRAGO PARA REPARTIR", "other": "GANA {count} TRAGOS PARA REPARTIR"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Chupitos",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el vaso"
   },
@@ -12231,6 +12668,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Keeruta pudelit",
     "rewardShop_playTime": "Mänguaeg",
     "rewardShop_features": "Funktsioonid",
+    "gameStats_progress": "Mängu edenemine",
+    "gameStats_activity": "Kui palju olen mänginud?",
+    "gameStats_time": "Aeg",
+    "gameStats_totalTime": "Koguaeg",
+    "gameStats_prompts": "Küsimused ja väljakutsed",
+    "gameStats_gamesAndSpins": "Mängud ja keerutused",
+    "gameStats_boardSpaces": "Mängulaua ruudud",
+    "gameStats_group": "Minu rühm",
+    "gameStats_groupSize": "Rühma suurus",
+    "gameStats_groupPlayers": "Kellega sa mängid?",
+    "gameStats_averagePlayers": "Keskmine mängijate arv",
+    "gameStats_noData": "Andmeid veel pole",
+    "gameStats_versusDraws": "Versus-loosimised",
+    "gameStats_versusMatches": "Mängud Versuse režiimi järgi",
+    "gameStats_trackingNotice": "Uute loendurite näite salvestatakse alates sellest uuendusest.",
+    "gameStats_spins": "Keerutused",
+    "rouletteModeForFun": "Lõbu pärast",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Avastage iga joogisoovi.",
     if (includesDrinkingPrompts)
@@ -12283,6 +12737,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "VÕIDAB 1 KLAASI JAGAMISEKS", "other": "VÕIDAB {count} KLAASI JAGAMISEKS"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "VÕIDAB 1 LONKSU JAGAMISEKS", "other": "VÕIDAB {count} LONKSU JAGAMISEKS"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Pitsid",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kes ei oska jätkata või kordab, joob oma joogi lõpuni"
   },
@@ -12732,6 +13188,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Botilaren jokoa",
     "rewardShop_playTime": "Joko-denbora",
     "rewardShop_features": "Funtzioak",
+    "gameStats_progress": "Jokoaren aurrerapena",
+    "gameStats_activity": "Zenbat jokatu dut?",
+    "gameStats_time": "Denbora",
+    "gameStats_totalTime": "Denbora guztira",
+    "gameStats_prompts": "Galderak eta erronkak",
+    "gameStats_gamesAndSpins": "Partidak eta biraketak",
+    "gameStats_boardSpaces": "Taulako laukiak",
+    "gameStats_group": "Nire taldea",
+    "gameStats_groupSize": "Taldearen tamaina",
+    "gameStats_groupPlayers": "Norekin jokatzen duzu?",
+    "gameStats_averagePlayers": "Batez besteko jokalariak",
+    "gameStats_noData": "Oraindik ez dago daturik",
+    "gameStats_versusDraws": "Versus sorrerak",
+    "gameStats_versusMatches": "Versus modu bakoitzeko partidak",
+    "gameStats_trackingNotice": "Kontagailu berriak eguneratze honetatik aurrera erregistratzen dira.",
+    "gameStats_spins": "Biraketak",
+    "rouletteModeForFun": "Dibertitzeko",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ezagutu edateko esaldi guztiak.",
     if (includesDrinkingPrompts)
@@ -12782,6 +13255,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "EDALONTZI 1 IRABAZTEN DU BANATZEKO", "other": "{count} EDALONTZI IRABAZTEN DITU BANATZEKO"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "TRAGO 1 IRABAZTEN DU BANATZEKO", "other": "{count} TRAGO IRABAZTEN DITU BANATZEKO"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Txupitoak",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Erantzunik bururatzen ez zaionak edo erantzun bat errepikatzen duenak bere edaria amaitu behar du."
   },
@@ -13227,6 +13702,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "چرخاندن بطری",
     "rewardShop_playTime": "زمان بازی",
     "rewardShop_features": "امکانات",
+    "gameStats_progress": "پیشرفت بازی",
+    "gameStats_activity": "چقدر بازی کرده‌ام؟",
+    "gameStats_time": "زمان",
+    "gameStats_totalTime": "زمان کل",
+    "gameStats_prompts": "پرسش‌ها و چالش‌ها",
+    "gameStats_gamesAndSpins": "بازی‌ها و چرخش‌ها",
+    "gameStats_boardSpaces": "خانه‌های صفحهٔ بازی",
+    "gameStats_group": "گروه من",
+    "gameStats_groupSize": "اندازهٔ گروه",
+    "gameStats_groupPlayers": "با چه کسی بازی می‌کنی؟",
+    "gameStats_averagePlayers": "میانگین تعداد بازیکنان",
+    "gameStats_noData": "هنوز داده‌ای نیست",
+    "gameStats_versusDraws": "قرعه‌کشی‌های Versus",
+    "gameStats_versusMatches": "بازی‌ها به تفکیک حالت Versus",
+    "gameStats_trackingNotice": "شمارنده‌های جدید از این به‌روزرسانی به بعد داده‌ها را ثبت می‌کنند.",
+    "gameStats_spins": "چرخش‌ها",
+    "rouletteModeForFun": "برای سرگرمی",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "هر دستور نوشیدن را کشف کنید.",
     if (includesDrinkingPrompts)
@@ -13279,6 +13771,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "۱ لیوان برای پخش کردن می‌بری", "other": "{count} لیوان برای پخش کردن می‌بری"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "۱ جرعه برای پخش کردن می‌بری", "other": "{count} جرعه برای پخش کردن می‌بری"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "شات‌ها",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "هرکی چیزی یادش نیاد یا تکراری بگه، لیوان مشروبش رو تموم می‌کنه"
   },
@@ -13725,6 +14219,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Pyöritä pulloa",
     "rewardShop_playTime": "Peliaika",
     "rewardShop_features": "Ominaisuudet",
+    "gameStats_progress": "Pelin edistyminen",
+    "gameStats_activity": "Kuinka paljon olen pelannut?",
+    "gameStats_time": "Aika",
+    "gameStats_totalTime": "Kokonaisaika",
+    "gameStats_prompts": "Kysymykset ja haasteet",
+    "gameStats_gamesAndSpins": "Pelit ja pyöräytykset",
+    "gameStats_boardSpaces": "Pelilaudan ruudut",
+    "gameStats_group": "Oma ryhmä",
+    "gameStats_groupSize": "Ryhmän koko",
+    "gameStats_groupPlayers": "Kenen kanssa pelaat?",
+    "gameStats_averagePlayers": "Pelaajia keskimäärin",
+    "gameStats_noData": "Ei vielä tietoja",
+    "gameStats_versusDraws": "Versus-arvonnat",
+    "gameStats_versusMatches": "Pelit Versus-pelitiloittain",
+    "gameStats_trackingNotice": "Uusia laskureita seurataan tästä päivityksestä alkaen.",
+    "gameStats_spins": "Pyöräytykset",
+    "rouletteModeForFun": "Huvin vuoksi",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Tutustu kaikkiin juomiskehotuksiin.",
     if (includesDrinkingPrompts)
@@ -13777,6 +14288,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "VOITTAA 1 LASIN JAETTAVAKSI", "other": "VOITTAA {count} LASIA JAETTAVAKSI"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "VOITTAA 1 KULAUKSEN JAETTAVAKSI", "other": "VOITTAA {count} KULAUSTA JAETTAVAKSI"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shotit",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Se, joka ei keksi uutta tai toistaa jo sanotun, tyhjentää lasinsa"
   },
@@ -14238,6 +14751,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Paikutin ang bote",
     "rewardShop_playTime": "Oras ng paglalaro",
     "rewardShop_features": "Mga tampok",
+    "gameStats_progress": "Progreso sa laro",
+    "gameStats_activity": "Gaano na karami ang nalaro ko?",
+    "gameStats_time": "Oras",
+    "gameStats_totalTime": "Kabuuang oras",
+    "gameStats_prompts": "Mga tanong at hamon",
+    "gameStats_gamesAndSpins": "Mga laro at ikot",
+    "gameStats_boardSpaces": "Mga kahon sa pisara ng laro",
+    "gameStats_group": "Grupo ko",
+    "gameStats_groupSize": "Laki ng grupo",
+    "gameStats_groupPlayers": "Sino ang kalaro mo?",
+    "gameStats_averagePlayers": "Karaniwang bilang ng manlalaro",
+    "gameStats_noData": "Wala pang datos",
+    "gameStats_versusDraws": "Mga bunutan sa Versus",
+    "gameStats_versusMatches": "Mga laro ayon sa mode ng Versus",
+    "gameStats_trackingNotice": "Mula sa update na ito magsisimulang magtala ang mga bagong counter.",
+    "gameStats_spins": "Mga ikot",
+    "rouletteModeForFun": "Para sa saya",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Tuklasin ang bawat hamon sa pag-inom.",
     if (includesDrinkingPrompts)
@@ -14290,6 +14820,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "PANALO NG 1 BASO NA IPAMIMIGAY", "other": "PANALO NG {count} BASO NA IPAMIMIGAY"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "PANALO NG 1 LAGOK NA IPAMIMIGAY", "other": "PANALO NG {count} LAGOK NA IPAMIMIGAY"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Mga tagay",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kapag walang maisip o may naulit, ubusin ang inumin"
   },
@@ -14737,6 +15269,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Snara fløskuni",
     "rewardShop_playTime": "Spælitíð",
     "rewardShop_features": "Møguleikar",
+    "gameStats_progress": "Framgongd í spælinum",
+    "gameStats_activity": "Hvussu nógv havi eg spælt?",
+    "gameStats_time": "Tíð",
+    "gameStats_totalTime": "Tíð til samans",
+    "gameStats_prompts": "Spurningar og avbjóðingar",
+    "gameStats_gamesAndSpins": "Spøl og snaringar",
+    "gameStats_boardSpaces": "Teigar á borðinum",
+    "gameStats_group": "Mín bólkur",
+    "gameStats_groupSize": "Stødd á bólki",
+    "gameStats_groupPlayers": "Hvørjum spælir tú við?",
+    "gameStats_averagePlayers": "Miðaltal av spælarum",
+    "gameStats_noData": "Enn eingi dátur",
+    "gameStats_versusDraws": "Versus-lutakøst",
+    "gameStats_versusMatches": "Spøl eftir Versus-spælihátti",
+    "gameStats_trackingNotice": "Nýggir teljarar verða skrásettir frá hesi dagføringini.",
+    "gameStats_spins": "Snaringar",
+    "rouletteModeForFun": "Til stuttleika",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Uppliv hvørja drekkiboð.",
     if (includesDrinkingPrompts)
@@ -14789,6 +15338,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "VINNUR 1 GLAS AT BÝTA ÚT", "other": "VINNUR {count} GLØS AT BÝTA ÚT"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "VINNUR 1 SOP AT BÝTA ÚT", "other": "VINNUR {count} SOPAR AT BÝTA ÚT"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Sjussar",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Tann, sum ikki kemur í tankar um fleiri ella endurtekur seg, tømir glasið"
   },
@@ -15230,6 +15781,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Jeu de la bouteille",
     "rewardShop_playTime": "Temps de jeu",
     "rewardShop_features": "Fonctionnalités",
+    "gameStats_progress": "Progression du jeu",
+    "gameStats_activity": "Combien ai-je joué ?",
+    "gameStats_time": "Temps",
+    "gameStats_totalTime": "Temps total",
+    "gameStats_prompts": "Questions et défis",
+    "gameStats_gamesAndSpins": "Parties et tours",
+    "gameStats_boardSpaces": "Cases du plateau",
+    "gameStats_group": "Mon groupe",
+    "gameStats_groupSize": "Taille du groupe",
+    "gameStats_groupPlayers": "Avec qui joues-tu ?",
+    "gameStats_averagePlayers": "Joueurs en moyenne",
+    "gameStats_noData": "Pas encore de données",
+    "gameStats_versusDraws": "Tirages de Versus",
+    "gameStats_versusMatches": "Parties par mode Versus",
+    "gameStats_trackingNotice": "Les nouveaux compteurs sont enregistrés à partir de cette mise à jour.",
+    "gameStats_spins": "Tours",
+    "rouletteModeForFun": "Pour le plaisir",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Découvrez chaque invite à boire.",
     if (includesDrinkingPrompts)
@@ -15280,6 +15848,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "GAGNE 1 VERRE À DISTRIBUER", "other": "GAGNE {count} VERRES À DISTRIBUER"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "GAGNE 1 GORGÉE À DISTRIBUER", "other": "GAGNE {count} GORGÉES À DISTRIBUER"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "La personne qui sèche ou répète une réponse finit son verre"
   },
@@ -15764,6 +16334,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Cas an buidéal",
     "rewardShop_playTime": "Am imeartha",
     "rewardShop_features": "Gnéithe",
+    "gameStats_progress": "Dul chun cinn sa chluiche",
+    "gameStats_activity": "Cé mhéad atá imeartha agam?",
+    "gameStats_time": "Am",
+    "gameStats_totalTime": "Am iomlán",
+    "gameStats_prompts": "Ceisteanna agus dúshláin",
+    "gameStats_gamesAndSpins": "Cluichí agus casadh",
+    "gameStats_boardSpaces": "Cearnóga ar an gclár",
+    "gameStats_group": "Mo ghrúpa",
+    "gameStats_groupSize": "Méid an ghrúpa",
+    "gameStats_groupPlayers": "Cé leis a n-imríonn tú?",
+    "gameStats_averagePlayers": "Meánlíon imreoirí",
+    "gameStats_noData": "Níl aon sonraí fós ann",
+    "gameStats_versusDraws": "Crannchuir Versus",
+    "gameStats_versusMatches": "Cluichí de réir mód Versus",
+    "gameStats_trackingNotice": "Taifeadann na háiritheoirí nua sonraí ón nuashonrú seo ar aghaidh.",
+    "gameStats_spins": "Casadh",
+    "rouletteModeForFun": "Mar spraoi",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Faigh amach gach leid óil.",
     if (includesDrinkingPrompts)
@@ -15816,6 +16403,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "BUAIGH 1 GHLOINE LE TABHAIRT AMACH", "other": "BUAIGH {count} GLOINE LE TABHAIRT AMACH"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "BUAIGH 1 BHOLGAM LE TABHAIRT AMACH", "other": "BUAIGH {count} BOLGAM LE TABHAIRT AMACH"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Steallóga",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "An té nach féidir leis freagra a thabhairt nó a dhéanann freagra a athrá, ólann sé a dheoch go deireadh."
   },
@@ -16280,6 +16869,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Cuir am botal a’ dol mun cuairt",
     "rewardShop_playTime": "Ùine cluiche",
     "rewardShop_features": "Feartan",
+    "gameStats_progress": "Adhartas sa gheama",
+    "gameStats_activity": "Dè na chluich mi?",
+    "gameStats_time": "Ùine",
+    "gameStats_totalTime": "Ùine iomlan",
+    "gameStats_prompts": "Ceistean is dùbhlain",
+    "gameStats_gamesAndSpins": "Geamannan is cuairtean",
+    "gameStats_boardSpaces": "Ceàrnagan air a’ bhòrd",
+    "gameStats_group": "Mo bhuidheann",
+    "gameStats_groupSize": "Meud a’ bhuidhinn",
+    "gameStats_groupPlayers": "Cò leis a bhios tu a’ cluich?",
+    "gameStats_averagePlayers": "Àireamh chuibheasach de chluicheadairean",
+    "gameStats_noData": "Chan eil dàta ann fhathast",
+    "gameStats_versusDraws": "Tarraingean Versus",
+    "gameStats_versusMatches": "Geamannan a rèir modh Versus",
+    "gameStats_trackingNotice": "Clàraidh na cunntairean ùra dàta bhon ùrachadh seo a-mach.",
+    "gameStats_spins": "Cuairtean",
+    "rouletteModeForFun": "Airson spòrs",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Faigh a-mach a h-uile deoch làidir.",
     if (includesDrinkingPrompts)
@@ -16335,6 +16941,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "BUANNAICH 1 SHÙGH RI THOIRT SEACHAD", "other": "BUANNAICH {count} SÙGH RI THOIRT SEACHAD"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Dramaichean",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ge bith cò nach smaoinich air freagairt no a nì ath-aithris, crìochnaichidh e an deoch aige."
   },
@@ -16780,6 +17388,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Xogo da botella",
     "rewardShop_playTime": "Tempo de xogo",
     "rewardShop_features": "Funcionalidades",
+    "gameStats_progress": "Progreso do xogo",
+    "gameStats_activity": "Canto xoguei?",
+    "gameStats_time": "Tempo",
+    "gameStats_totalTime": "Tempo total",
+    "gameStats_prompts": "Prompts",
+    "gameStats_gamesAndSpins": "Partidas e tiradas",
+    "gameStats_boardSpaces": "Casas do taboleiro",
+    "gameStats_group": "O meu grupo",
+    "gameStats_groupSize": "Tamaño do grupo",
+    "gameStats_groupPlayers": "Con quen xogas?",
+    "gameStats_averagePlayers": "Media de xogadores",
+    "gameStats_noData": "Aínda non hai datos",
+    "gameStats_versusDraws": "Xeracións de Versus",
+    "gameStats_versusMatches": "Partidas por modo de Versus",
+    "gameStats_trackingNotice": "Os novos contadores rexístranse desde esta actualización.",
+    "gameStats_spins": "Tiradas",
+    "rouletteModeForFun": "Por diversión",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descubra cada indicación para beber.",
     if (includesDrinkingPrompts)
@@ -16830,6 +17455,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "GAÑA 1 VASO PARA REPARTIR", "other": "GAÑA {count} VASOS PARA REPARTIR"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "GAÑA 1 GROLO PARA REPARTIR", "other": "GAÑA {count} GROLOS PARA REPARTIR"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Chupitos",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quen non saiba que dicir ou repita unha resposta remata a súa bebida."
   },
@@ -17281,6 +17908,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_playTime": "Aravo ñembosarái rehegua",
     "rewardShop_reorderPlayers": "Emohenda jey umi oñembosaráivape",
     "rewardShop_statistics": "Estadística ñembosarái rehegua",
+    "gameStats_progress": "Ñembosarái ñemotenonde",
+    "gameStats_activity": "Mboypa añembosarái raʼe?",
+    "gameStats_time": "Aravo",
+    "gameStats_totalTime": "Aravo tuichakue",
+    "gameStats_prompts": "Porandu ha tembiaporã",
+    "gameStats_gamesAndSpins": "Ñembosarái ha jere",
+    "gameStats_boardSpaces": "Tablero renda kuéra",
+    "gameStats_group": "Che aty",
+    "gameStats_groupSize": "Aty tuichakue",
+    "gameStats_groupPlayers": "Máva ndive reñembosarái?",
+    "gameStats_averagePlayers": "Ñembosaráihára papapy mbytegua",
+    "gameStats_noData": "Ndaipóri gueteri marandu",
+    "gameStats_versusDraws": "Versus poʼa jeitýva",
+    "gameStats_versusMatches": "Ñembosarái Versus reko rupive",
+    "gameStats_trackingNotice": "Papaha pyahu oñepyrũ oñongatu marandu ko ñembopyahu guive.",
+    "gameStats_spins": "Jere",
+    "rouletteModeForFun": "Vyʼarã",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Edescubri opa mba’e ojey’úva.",
     if (includesDrinkingPrompts)
@@ -17333,6 +17977,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "OGANA 1 VASO OME’Ẽ HAG̃UA", "other": "OGANA {count} VASO OME’Ẽ HAG̃UA"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "OGANA 1 TYKUERE OME’Ẽ HAG̃UA", "other": "OGANA {count} TYKUERE OME’Ẽ HAG̃UA"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Káña ryru michĩ",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Pe ndojuhúiva mbohovái pyahu térã he’íva jey peteĩ mbohovái, tombopa hoy’úva."
   },
@@ -17774,6 +18420,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "બોટલ ફેરવો",
     "rewardShop_playTime": "રમતનો સમય",
     "rewardShop_features": "સુવિધાઓ",
+    "gameStats_progress": "રમતની પ્રગતિ",
+    "gameStats_activity": "હું કેટલું રમ્યો છું?",
+    "gameStats_time": "સમય",
+    "gameStats_totalTime": "કુલ સમય",
+    "gameStats_prompts": "પ્રશ્નો અને પડકારો",
+    "gameStats_gamesAndSpins": "રમતો અને ફેરા",
+    "gameStats_boardSpaces": "બોર્ડનાં ખાનાં",
+    "gameStats_group": "મારું જૂથ",
+    "gameStats_groupSize": "જૂથનું કદ",
+    "gameStats_groupPlayers": "તમે કોની સાથે રમો છો?",
+    "gameStats_averagePlayers": "ખેલાડીઓની સરેરાશ સંખ્યા",
+    "gameStats_noData": "હજી કોઈ ડેટા નથી",
+    "gameStats_versusDraws": "Versusની ચિઠ્ઠીઓ",
+    "gameStats_versusMatches": "Versus મોડ પ્રમાણે રમતો",
+    "gameStats_trackingNotice": "નવા કાઉન્ટર આ અપડેટથી ડેટા નોંધે છે.",
+    "gameStats_spins": "ફેરા",
+    "rouletteModeForFun": "મજા માટે",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "દરેક પીવાના પ્રોમ્પ્ટ શોધો.",
     if (includesDrinkingPrompts)
@@ -17826,6 +18489,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "વહેંચવા 1 ગ્લાસ જીતો", "other": "વહેંચવા {count} ગ્લાસ જીતો"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "વહેંચવા 1 ઘૂંટ જીતો", "other": "વહેંચવા {count} ઘૂંટ જીતો"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "શૉટ્સ",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "જે નવું નામ ન કહી શકે કે દોહરાવે, પોતાનો ગ્લાસ પૂરો કરે"
   },
@@ -18275,6 +18940,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Juya kwalba",
     "rewardShop_playTime": "Lokacin wasa",
     "rewardShop_features": "Fasaloli",
+    "gameStats_progress": "Ci gaban wasa",
+    "gameStats_activity": "Nawa na yi wasa?",
+    "gameStats_time": "Lokaci",
+    "gameStats_totalTime": "Jimillar lokaci",
+    "gameStats_prompts": "Tambayoyi da ƙalubale",
+    "gameStats_gamesAndSpins": "Wasanni da juyawa",
+    "gameStats_boardSpaces": "Murabba’ai a kan allo",
+    "gameStats_group": "Rukunina",
+    "gameStats_groupSize": "Girman rukuni",
+    "gameStats_groupPlayers": "Da wa kake wasa?",
+    "gameStats_averagePlayers": "Matsakaicin adadin ’yan wasa",
+    "gameStats_noData": "Babu bayanai tukuna",
+    "gameStats_versusDraws": "Ƙuri’un Versus",
+    "gameStats_versusMatches": "Wasanni bisa yanayin Versus",
+    "gameStats_trackingNotice": "Sabbin na’urorin ƙidaya suna fara rubuta bayanai daga wannan sabuntawa.",
+    "gameStats_spins": "Juyawa",
+    "rouletteModeForFun": "Don nishaɗi",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Gano kowane abin sha.",
     if (includesDrinkingPrompts)
@@ -18327,6 +19009,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "YA CI GILASHI 1 DON RABAWA", "other": "YA CI GILASHI {count} DON RABAWA"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "YA CI KURƁA 1 DON RABAWA", "other": "YA CI KURƁA {count} DON RABAWA"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Ƙananan kofunan giya",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wanda ya kasa ko ya maimaita ya ƙarasa abin shansa"
   },
@@ -18753,6 +19437,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "סיבוב הבקבוק",
     "rewardShop_playTime": "זמן משחק",
     "rewardShop_features": "תכונות",
+    "gameStats_progress": "התקדמות במשחק",
+    "gameStats_activity": "כמה שיחקתי?",
+    "gameStats_time": "זמן",
+    "gameStats_totalTime": "זמן כולל",
+    "gameStats_prompts": "שאלות ואתגרים",
+    "gameStats_gamesAndSpins": "משחקים וסיבובים",
+    "gameStats_boardSpaces": "משבצות בלוח",
+    "gameStats_group": "הקבוצה שלי",
+    "gameStats_groupSize": "גודל הקבוצה",
+    "gameStats_groupPlayers": "עם מי משחקים?",
+    "gameStats_averagePlayers": "מספר שחקנים ממוצע",
+    "gameStats_noData": "עדיין אין נתונים",
+    "gameStats_versusDraws": "הגרלות Versus",
+    "gameStats_versusMatches": "משחקים לפי מצב Versus",
+    "gameStats_trackingNotice": "המונים החדשים מתחילים לתעד נתונים מעדכון זה.",
+    "gameStats_spins": "סיבובים",
+    "rouletteModeForFun": "בשביל הכיף",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "גלה כל הנחיה לשתייה.",
     if (includesDrinkingPrompts)
@@ -18813,6 +19514,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "=2": "זוכה בשתי לגימות לחלוקה",
         "other": "זוכה ב-{count} לגימות לחלוקה"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "שוטים",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "מי שנתקע או חוזר על תשובה שכבר נאמרה — מסיים את הכוס"
   },
@@ -19260,6 +19963,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "बोतल घुमाएँ",
     "rewardShop_playTime": "खेलने का समय",
     "rewardShop_features": "सुविधाएँ",
+    "gameStats_progress": "खेल की प्रगति",
+    "gameStats_activity": "मैंने कितना खेला है?",
+    "gameStats_time": "समय",
+    "gameStats_totalTime": "कुल समय",
+    "gameStats_prompts": "सवाल और चुनौतियाँ",
+    "gameStats_gamesAndSpins": "खेल और स्पिन",
+    "gameStats_boardSpaces": "बोर्ड के खाने",
+    "gameStats_group": "मेरा समूह",
+    "gameStats_groupSize": "समूह का आकार",
+    "gameStats_groupPlayers": "आप किसके साथ खेलते हैं?",
+    "gameStats_averagePlayers": "खिलाड़ियों की औसत संख्या",
+    "gameStats_noData": "अभी कोई डेटा नहीं है",
+    "gameStats_versusDraws": "Versus के ड्रॉ",
+    "gameStats_versusMatches": "Versus मोड के अनुसार खेल",
+    "gameStats_trackingNotice": "नए काउंटर इस अपडेट से डेटा दर्ज करना शुरू करते हैं।",
+    "gameStats_spins": "स्पिन",
+    "rouletteModeForFun": "मज़े के लिए",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीने के हर संकेत का पता लगाएं।",
     if (includesDrinkingPrompts)
@@ -19310,6 +20030,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "बाँटने के लिए 1 गिलास जीतता है", "other": "बाँटने के लिए {count} गिलास जीतता है"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "बाँटने के लिए 1 घूँट जीतता है", "other": "बाँटने के लिए {count} घूँट जीतता है"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "शॉट्स",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जो नया जवाब न दे पाए या दोहरा दे, अपना गिलास खत्म करे"
   },
@@ -19755,6 +20477,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Zavrti bocu",
     "rewardShop_playTime": "Vrijeme igranja",
     "rewardShop_features": "Značajke",
+    "gameStats_progress": "Napredak u igri",
+    "gameStats_activity": "Koliko sam igrao?",
+    "gameStats_time": "Vrijeme",
+    "gameStats_totalTime": "Ukupno vrijeme",
+    "gameStats_prompts": "Pitanja i izazovi",
+    "gameStats_gamesAndSpins": "Igre i vrtnje",
+    "gameStats_boardSpaces": "Polja na ploči",
+    "gameStats_group": "Moja grupa",
+    "gameStats_groupSize": "Veličina grupe",
+    "gameStats_groupPlayers": "S kim igraš?",
+    "gameStats_averagePlayers": "Prosječan broj igrača",
+    "gameStats_noData": "Još nema podataka",
+    "gameStats_versusDraws": "Izvlačenja za Versus",
+    "gameStats_versusMatches": "Igre po načinu igre Versus",
+    "gameStats_trackingNotice": "Novi brojači bilježe podatke od ovog ažuriranja.",
+    "gameStats_spins": "Vrtnje",
+    "rouletteModeForFun": "Za zabavu",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Otkrijte svaki upit za piće.",
     if (includesDrinkingPrompts)
@@ -19815,6 +20554,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "few": "OSVAJA {count} GUTLJAJA ZA PODJELU",
         "other": "OSVAJA {count} GUTLJAJA ZA PODJELU"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Čašice",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Tko ne zna dalje ili ponovi nešto, ispija čašu"
   },
@@ -20255,6 +20996,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Blešu wjerćeć",
     "rewardShop_playTime": "Hrajny čas",
     "rewardShop_features": "Funkcije",
+    "gameStats_progress": "Postup w hrě",
+    "gameStats_activity": "Kelko sym hrał?",
+    "gameStats_time": "Čas",
+    "gameStats_totalTime": "Cyłkowny čas",
+    "gameStats_prompts": "Prašenja a wužadanja",
+    "gameStats_gamesAndSpins": "Hry a zawjerćenja",
+    "gameStats_boardSpaces": "Pola na hracej desce",
+    "gameStats_group": "Moja skupina",
+    "gameStats_groupSize": "Wulkosć skupiny",
+    "gameStats_groupPlayers": "Z kim hraješ?",
+    "gameStats_averagePlayers": "Přerězna ličba hrajerjow",
+    "gameStats_noData": "Hišće žane daty",
+    "gameStats_versusDraws": "Losowanja Versus",
+    "gameStats_versusMatches": "Hry po modusu Versus",
+    "gameStats_trackingNotice": "Nowe ličaki registruja daty wot tuteje aktualizacije.",
+    "gameStats_spins": "Zawjerćenja",
+    "rouletteModeForFun": "Za zabawu",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Wotkryjće wšě nadawki k pitju.",
     if (includesDrinkingPrompts)
@@ -20307,6 +21065,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "DOBUDŹE 1 ŠKLEŃCU K ROZDAWANJU", "other": "DOBUDŹE {count} ŠKLEŃCOW K ROZDAWANJU"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "DOBUDŹE 1 SRK K ROZDAWANJU", "other": "DOBUDŹE {count} SRKOW K ROZDAWANJU"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Škleńčki",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Štóž njewě wotmołwu abo wospjetuje hižo prajene, wupije swój napoj."
   },
@@ -20742,6 +21502,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Vire boutèy la",
     "rewardShop_playTime": "Tan jwèt",
     "rewardShop_features": "Fonksyon",
+    "gameStats_progress": "Pwogrè nan jwèt la",
+    "gameStats_activity": "Konbyen mwen jwe?",
+    "gameStats_time": "Tan",
+    "gameStats_totalTime": "Tan total",
+    "gameStats_prompts": "Kesyon ak defi",
+    "gameStats_gamesAndSpins": "Pati ak tou",
+    "gameStats_boardSpaces": "Kaz sou tablo a",
+    "gameStats_group": "Gwoup mwen",
+    "gameStats_groupSize": "Gwosè gwoup la",
+    "gameStats_groupPlayers": "Ak kiyès ou jwe?",
+    "gameStats_averagePlayers": "Kantite jwè an mwayèn",
+    "gameStats_noData": "Pa gen done ankò",
+    "gameStats_versusDraws": "Tiraj Versus",
+    "gameStats_versusMatches": "Pati selon mòd Versus",
+    "gameStats_trackingNotice": "Nouvo kontè yo kòmanse anrejistre done depi mizajou sa a.",
+    "gameStats_spins": "Tou",
+    "rouletteModeForFun": "Pou plezi",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Dekouvri chak èd memwa pou bwè.",
     if (includesDrinkingPrompts)
@@ -20794,6 +21571,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "GENYEN 1 VÈ POU BAY", "other": "GENYEN {count} VÈ POU BAY"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "GENYEN 1 GÒJE POU BAY", "other": "GENYEN {count} GÒJE POU BAY"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Ti vè alkòl",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Moun ki pa jwenn youn oswa ki repete yon repons fini bwason li"
   },
@@ -21246,6 +22025,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Üvegpörgetés",
     "rewardShop_playTime": "Játékidő",
     "rewardShop_features": "Funkciók",
+    "gameStats_progress": "Előrehaladás a játékban",
+    "gameStats_activity": "Mennyit játszottam?",
+    "gameStats_time": "Idő",
+    "gameStats_totalTime": "Összes idő",
+    "gameStats_prompts": "Kérdések és kihívások",
+    "gameStats_gamesAndSpins": "Játékok és pörgetések",
+    "gameStats_boardSpaces": "Táblamezők",
+    "gameStats_group": "A csoportom",
+    "gameStats_groupSize": "Csoportméret",
+    "gameStats_groupPlayers": "Kivel játszol?",
+    "gameStats_averagePlayers": "Átlagos játékosszám",
+    "gameStats_noData": "Még nincs adat",
+    "gameStats_versusDraws": "Versus-sorsolások",
+    "gameStats_versusMatches": "Játékok Versus-módonként",
+    "gameStats_trackingNotice": "Az új számlálók ettől a frissítéstől kezdve rögzítik az adatokat.",
+    "gameStats_spins": "Pörgetések",
+    "rouletteModeForFun": "Szórakozásból",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Fedezzen fel minden ivásra vonatkozó javaslatot.",
     if (includesDrinkingPrompts)
@@ -21298,6 +22094,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "1 POHARAT NYER KIOSZTÁSRA", "other": "{count} POHARAT NYER KIOSZTÁSRA"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "1 KORTYOT NYER KIOSZTÁSRA", "other": "{count} KORTYOT NYER KIOSZTÁSRA"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Felesek",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Aki nem tud újat vagy ismétel, kiissza az italát"
   },
@@ -21748,6 +22546,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Պտտել շիշը",
     "rewardShop_playTime": "Խաղի ժամանակը",
     "rewardShop_features": "Գործառույթներ",
+    "gameStats_progress": "Խաղի առաջընթացը",
+    "gameStats_activity": "Որքա՞ն եմ խաղացել",
+    "gameStats_time": "Ժամանակ",
+    "gameStats_totalTime": "Ընդհանուր ժամանակ",
+    "gameStats_prompts": "Հարցեր և առաջադրանքներ",
+    "gameStats_gamesAndSpins": "Խաղեր և պտույտներ",
+    "gameStats_boardSpaces": "Խաղատախտակի վանդակներ",
+    "gameStats_group": "Իմ խումբը",
+    "gameStats_groupSize": "Խմբի չափը",
+    "gameStats_groupPlayers": "Ո՞ւմ հետ ես խաղում",
+    "gameStats_averagePlayers": "Խաղացողների միջին թիվը",
+    "gameStats_noData": "Դեռ տվյալներ չկան",
+    "gameStats_versusDraws": "Versus-ի վիճակահանություններ",
+    "gameStats_versusMatches": "Խաղեր ըստ Versus-ի ռեժիմի",
+    "gameStats_trackingNotice": "Նոր հաշվիչները տվյալներ են գրանցում այս թարմացումից սկսած։",
+    "gameStats_spins": "Պտույտներ",
+    "rouletteModeForFun": "Զվարճանքի համար",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Բացահայտեք խմելու յուրաքանչյուր հուշում:",
     if (includesDrinkingPrompts)
@@ -21800,6 +22615,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ՇԱՀՈՒՄ ԵՍ 1 ԲԱԺԱԿ՝ ՏԱԼՈՒ ՀԱՄԱՐ", "other": "ՇԱՀՈՒՄ ԵՍ {count} ԲԱԺԱԿ՝ ՏԱԼՈՒ ՀԱՄԱՐ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ՇԱՀՈՒՄ ԵՍ 1 ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ", "other": "ՇԱՀՈՒՄ ԵՍ {count} ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Բաժակներ",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Չիմացողը կամ կրկնողը վերջացնում է իր խմիչքը"
   },
@@ -22252,6 +23069,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Putar botol",
     "rewardShop_playTime": "Waktu bermain",
     "rewardShop_features": "Fitur",
+    "gameStats_progress": "Progres permainan",
+    "gameStats_activity": "Seberapa banyak aku sudah bermain?",
+    "gameStats_time": "Waktu",
+    "gameStats_totalTime": "Total waktu",
+    "gameStats_prompts": "Pertanyaan dan tantangan",
+    "gameStats_gamesAndSpins": "Permainan dan putaran",
+    "gameStats_boardSpaces": "Petak papan permainan",
+    "gameStats_group": "Grupku",
+    "gameStats_groupSize": "Ukuran grup",
+    "gameStats_groupPlayers": "Kamu bermain dengan siapa?",
+    "gameStats_averagePlayers": "Rata-rata jumlah pemain",
+    "gameStats_noData": "Belum ada data",
+    "gameStats_versusDraws": "Undian Versus",
+    "gameStats_versusMatches": "Permainan per mode Versus",
+    "gameStats_trackingNotice": "Penghitung baru mulai mencatat data sejak pembaruan ini.",
+    "gameStats_spins": "Putaran",
+    "rouletteModeForFun": "Untuk bersenang-senang",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Temukan setiap perintah minum.",
     if (includesDrinkingPrompts)
@@ -22302,6 +23136,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "MENANG 1 GELAS UNTUK DIBAGIKAN", "other": "MENANG {count} GELAS UNTUK DIBAGIKAN"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 TEGUK UNTUK DIBAGIKAN", "other": "MENANG {count} TEGUK UNTUK DIBAGIKAN"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Sloki",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Yang nggak kepikiran atau mengulang jawaban harus menghabiskan minumannya"
   },
@@ -22753,6 +23589,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Tụgharịa karama ahụ",
     "rewardShop_playTime": "Oge egwuregwu",
     "rewardShop_features": "Atụmatụ",
+    "gameStats_progress": "Ọganihu egwuregwu",
+    "gameStats_activity": "Egwuru m egwuregwu ole?",
+    "gameStats_time": "Oge",
+    "gameStats_totalTime": "Ngụkọta oge",
+    "gameStats_prompts": "Ajụjụ na ihe ịma aka",
+    "gameStats_gamesAndSpins": "Egwuregwu na ntụgharị",
+    "gameStats_boardSpaces": "Oghere dị na bọọdụ",
+    "gameStats_group": "Otu m",
+    "gameStats_groupSize": "Ọnụọgụ ndị otu",
+    "gameStats_groupPlayers": "Ònye ka gị na ya na-egwu egwu?",
+    "gameStats_averagePlayers": "Nkezi ọnụọgụ ndị egwuregwu",
+    "gameStats_noData": "Enwebeghị data",
+    "gameStats_versusDraws": "Ntụtụ aka Versus",
+    "gameStats_versusMatches": "Egwuregwu dịka ụdị Versus si dị",
+    "gameStats_trackingNotice": "Ihe ngụ ọhụrụ na-amalite idekọ data site na mmelite a.",
+    "gameStats_spins": "Ntụgharị",
+    "rouletteModeForFun": "Maka ntụrụndụ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Chọpụta ngwa ngwa mmanya ọ bụla.",
     if (includesDrinkingPrompts)
@@ -22805,6 +23658,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "MERIE IKO 1 IJI KESA", "other": "MERIE IKO {count} IJI KESA"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "MERIE ỌṄỤṄỤ NTA 1 IJI KESA", "other": "MERIE ỌṄỤṄỤ NTA {count} IJI KESA"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Obere iko mmanya",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Onye enweghị ihe ọzọ ọ ga-ekwu ma ọ bụ kwughachi ihe e kwuru ga-emechaa drink ya niile"
   },
@@ -23249,6 +24104,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Snúðu flöskunni",
     "rewardShop_playTime": "Spilatími",
     "rewardShop_features": "Eiginleikar",
+    "gameStats_progress": "Framvinda leiks",
+    "gameStats_activity": "Hvað hef ég spilað mikið?",
+    "gameStats_time": "Tími",
+    "gameStats_totalTime": "Heildartími",
+    "gameStats_prompts": "Spurningar og áskoranir",
+    "gameStats_gamesAndSpins": "Leikir og snúningar",
+    "gameStats_boardSpaces": "Reitir á spilaborði",
+    "gameStats_group": "Hópurinn minn",
+    "gameStats_groupSize": "Stærð hóps",
+    "gameStats_groupPlayers": "Með hverjum spilarðu?",
+    "gameStats_averagePlayers": "Meðalfjöldi leikmanna",
+    "gameStats_noData": "Engin gögn enn",
+    "gameStats_versusDraws": "Versus-útdrættir",
+    "gameStats_versusMatches": "Leikir eftir Versus-leikham",
+    "gameStats_trackingNotice": "Nýir teljarar eru skráðir frá og með þessari uppfærslu.",
+    "gameStats_spins": "Snúningar",
+    "rouletteModeForFun": "Til gamans",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Uppgötvaðu hverja drykkjuboð.",
     if (includesDrinkingPrompts)
@@ -23301,6 +24173,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"one": "VINNUR {count} GLAS TIL AÐ DREIFA", "other": "VINNUR {count} GLÖS TIL AÐ DREIFA"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"one": "VINNUR {count} SOPA TIL AÐ DREIFA", "other": "VINNUR {count} SOPA TIL AÐ DREIFA"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Skot",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Sá sem festist eða endurtekur sig klárar áfengisdrykkinn sinn"
   },
@@ -23741,6 +24615,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Gioco della bottiglia",
     "rewardShop_playTime": "Tempo di gioco",
     "rewardShop_features": "Funzionalità",
+    "gameStats_progress": "Progressi di gioco",
+    "gameStats_activity": "Quanto ho giocato?",
+    "gameStats_time": "Tempo",
+    "gameStats_totalTime": "Tempo totale",
+    "gameStats_prompts": "Domande e sfide",
+    "gameStats_gamesAndSpins": "Partite e giri",
+    "gameStats_boardSpaces": "Caselle del tabellone",
+    "gameStats_group": "Il mio gruppo",
+    "gameStats_groupSize": "Dimensione del gruppo",
+    "gameStats_groupPlayers": "Con chi giochi?",
+    "gameStats_averagePlayers": "Giocatori in media",
+    "gameStats_noData": "Nessun dato ancora",
+    "gameStats_versusDraws": "Generazioni di Versus",
+    "gameStats_versusMatches": "Partite per modalità Versus",
+    "gameStats_trackingNotice": "I nuovi contatori vengono registrati da questo aggiornamento.",
+    "gameStats_spins": "Giri",
+    "rouletteModeForFun": "Per divertimento",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Scopri ogni suggerimento per bere.",
     if (includesDrinkingPrompts)
@@ -23791,6 +24682,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "VINCE 1 BICCHIERE DA DISTRIBUIRE", "other": "VINCE {count} BICCHIERI DA DISTRIBUIRE"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "VINCE 1 SORSO DA DISTRIBUIRE", "other": "VINCE {count} SORSI DA DISTRIBUIRE"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Chi non ne sa più o ripete una risposta finisce il bicchiere"
   },
@@ -24204,6 +25097,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "ボトル回し",
     "rewardShop_playTime": "プレイ時間",
     "rewardShop_features": "機能",
+    "gameStats_progress": "ゲームの進行状況",
+    "gameStats_activity": "どれくらい遊んだ？",
+    "gameStats_time": "時間",
+    "gameStats_totalTime": "合計時間",
+    "gameStats_prompts": "質問とチャレンジ",
+    "gameStats_gamesAndSpins": "プレイ回数とスピン数",
+    "gameStats_boardSpaces": "ボードのマス",
+    "gameStats_group": "自分のグループ",
+    "gameStats_groupSize": "グループの人数",
+    "gameStats_groupPlayers": "誰と遊んでいる？",
+    "gameStats_averagePlayers": "平均プレイヤー数",
+    "gameStats_noData": "まだデータがありません",
+    "gameStats_versusDraws": "Versusの抽選回数",
+    "gameStats_versusMatches": "Versusのモード別プレイ回数",
+    "gameStats_trackingNotice": "新しい項目は今回のアップデートから記録されます。",
+    "gameStats_spins": "スピン数",
+    "rouletteModeForFun": "お楽しみ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "あらゆる飲酒のプロンプトを発見してください。",
     if (includesDrinkingPrompts)
@@ -24254,6 +25164,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "配る1杯を獲得", "other": "配る{count}杯を獲得"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "配る1口を獲得", "other": "配る{count}口を獲得"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ショット",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "思いつかないか、既出を言った人は飲み干す"
   },
@@ -24704,6 +25616,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Puter botol",
     "rewardShop_playTime": "Wektu dolanan",
     "rewardShop_features": "Fitur",
+    "gameStats_progress": "Kemajuan dolanan",
+    "gameStats_activity": "Aku wis dolanan sepira kerepe?",
+    "gameStats_time": "Wektu",
+    "gameStats_totalTime": "Gunggung wektu",
+    "gameStats_prompts": "Pitakon lan tantangan",
+    "gameStats_gamesAndSpins": "Dolanan lan puteran",
+    "gameStats_boardSpaces": "Kothak ing papan dolanan",
+    "gameStats_group": "Klompokku",
+    "gameStats_groupSize": "Gedhene klompok",
+    "gameStats_groupPlayers": "Kowe dolanan karo sapa?",
+    "gameStats_averagePlayers": "Rata-rata cacah pemain",
+    "gameStats_noData": "Durung ana data",
+    "gameStats_versusDraws": "Undhian Versus",
+    "gameStats_versusMatches": "Dolanan saben mode Versus",
+    "gameStats_trackingNotice": "Pangétung anyar wiwit nyathet data saka nganyari iki.",
+    "gameStats_spins": "Puteran",
+    "rouletteModeForFun": "Kanggo seneng-seneng",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Temokake saben pituduh ngombe.",
     if (includesDrinkingPrompts)
@@ -24756,6 +25685,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "MENANG 1 GELAS KANGGO DIBAGI", "other": "MENANG {count} GELAS KANGGO DIBAGI"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 SRUPUT KANGGO DIBAGI", "other": "MENANG {count} SRUPUT KANGGO DIBAGI"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Sloki",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Sapa sing ora bisa mikir wangsulan utawa mbaleni wangsulan, kudu ngentekake ombene."
   },
@@ -25205,6 +26136,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "დაატრიალე ბოთლი",
     "rewardShop_playTime": "თამაშის დრო",
     "rewardShop_features": "ფუნქციები",
+    "gameStats_progress": "თამაშის პროგრესი",
+    "gameStats_activity": "რამდენი ვითამაშე?",
+    "gameStats_time": "დრო",
+    "gameStats_totalTime": "სრული დრო",
+    "gameStats_prompts": "კითხვები და დავალებები",
+    "gameStats_gamesAndSpins": "თამაშები და დატრიალებები",
+    "gameStats_boardSpaces": "დაფის უჯრები",
+    "gameStats_group": "ჩემი ჯგუფი",
+    "gameStats_groupSize": "ჯგუფის ზომა",
+    "gameStats_groupPlayers": "ვისთან ერთად თამაშობ?",
+    "gameStats_averagePlayers": "მოთამაშეთა საშუალო რაოდენობა",
+    "gameStats_noData": "მონაცემები ჯერ არ არის",
+    "gameStats_versusDraws": "Versus-ის წილისყრები",
+    "gameStats_versusMatches": "თამაშები Versus-ის რეჟიმების მიხედვით",
+    "gameStats_trackingNotice": "ახალი მთვლელები მონაცემებს ამ განახლებიდან აღრიცხავს.",
+    "gameStats_spins": "დატრიალებები",
+    "rouletteModeForFun": "გასართობად",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "აღმოაჩინეთ ყველა სასმელის მოთხოვნა.",
     if (includesDrinkingPrompts)
@@ -25257,6 +26205,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "იგებ 1 ჭიქას გასაცემად", "other": "იგებ {count} ჭიქას გასაცემად"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "იგებ 1 ყლუპს გასაცემად", "other": "იგებ {count} ყლუპს გასაცემად"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "შოტები",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ვინც ვერ გაიხსენებს ან გაიმეორებს, თავის ალკოჰოლურ სასმელს ბოლომდე სვამს"
   },
@@ -25703,6 +26653,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Бөтелкені айналдыру",
     "rewardShop_playTime": "Ойын уақыты",
     "rewardShop_features": "Мүмкіндіктер",
+    "gameStats_progress": "Ойын барысы",
+    "gameStats_activity": "Қанша ойнадым?",
+    "gameStats_time": "Уақыт",
+    "gameStats_totalTime": "Жалпы уақыт",
+    "gameStats_prompts": "Сұрақтар мен тапсырмалар",
+    "gameStats_gamesAndSpins": "Ойындар мен айналдырулар",
+    "gameStats_boardSpaces": "Тақта ұяшықтары",
+    "gameStats_group": "Менің тобым",
+    "gameStats_groupSize": "Топтағы адам саны",
+    "gameStats_groupPlayers": "Кіммен ойнайсың?",
+    "gameStats_averagePlayers": "Ойыншылардың орташа саны",
+    "gameStats_noData": "Әзірге дерек жоқ",
+    "gameStats_versusDraws": "Versus жеребелері",
+    "gameStats_versusMatches": "Versus режимі бойынша ойындар",
+    "gameStats_trackingNotice": "Жаңа санауыштар осы жаңартудан бастап деректерді тіркейді.",
+    "gameStats_spins": "Айналдырулар",
+    "rouletteModeForFun": "Көңіл көтеру үшін",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Әрбір ішімдікті табыңыз.",
     if (includesDrinkingPrompts)
@@ -25755,6 +26722,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ТАРАТУҒА 1 СТАҚАН ҰТАДЫ", "other": "ТАРАТУҒА {count} СТАҚАН ҰТАДЫ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ТАРАТУҒА 1 ЖҰТЫМ ҰТАДЫ", "other": "ТАРАТУҒА {count} ЖҰТЫМ ҰТАДЫ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Рюмкалар",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Білмей қалған немесе қайталаған адам өз сусынын тауысады"
   },
@@ -26223,6 +27192,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Puiaasaq kaavitiguk",
     "rewardShop_playTime": "Spillernerup sivisussusia",
     "rewardShop_features": "Atuuffiit",
+    "gameStats_progress": "Pinnguarnerup ingerlanera",
+    "gameStats_activity": "Qanoq annertutigisumik pinnguarpunga?",
+    "gameStats_time": "Piffissaq",
+    "gameStats_totalTime": "Piffissaq katillugu",
+    "gameStats_prompts": "Apeqqutit unammilligassallu",
+    "gameStats_gamesAndSpins": "Pinnguarnerit kaavititsinerillu",
+    "gameStats_boardSpaces": "Pinnguaatip kipparissui",
+    "gameStats_group": "Eqimattakka",
+    "gameStats_groupSize": "Eqimattap angissusaa",
+    "gameStats_groupPlayers": "Kina pinnguaqatigisarpiuk?",
+    "gameStats_averagePlayers": "Pinnguartut agguaqatigiissillugit",
+    "gameStats_noData": "Suli paasissutissaqanngilaq",
+    "gameStats_versusDraws": "Versus-imi makitsinerit",
+    "gameStats_versusMatches": "Versus-imi pinnguaatsit malillugit pinnguarnerit",
+    "gameStats_trackingNotice": "Kisitsissutit nutaat nutarterinermit matumannga nalunaarsuillutik aallartipput.",
+    "gameStats_spins": "Kaavititsinerit",
+    "rouletteModeForFun": "Nuannisarnissamut",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Imigassartornissamut piumasaqaatit tamarmik nassaariuk.",
     if (includesDrinkingPrompts)
@@ -26281,6 +27267,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "=1": "IMERNERMIK 1-MIK TUNNIUSSASSAMIK AJUGAAVOQ",
         "other": "IMERNERNIK {count}-NIK TUNNIUSSASSAMIK AJUGAAVOQ"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Immiartuaqqat",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Taaguisinnaajunnaartoq imaluunniit uteqqittoq imigassani nungullugu imissaaq"
   },
@@ -26738,6 +27726,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       " sekondisiek 20, ne tinye pointisiek che chang' kosir che bo chito age ko ibelisyei. Ye kergei pointisiek, ko u agenge.",
     "rewardShop_reorderPlayers": "Wal ng'o ne tayi ak ng'o ne isibu en bik che uren",
     "rewardShop_features": "Tuguk che imuch iya",
+    "gameStats_progress": "Taietab ureriet",
+    "gameStats_activity": "Kaurer nee kararan?",
+    "gameStats_time": "Kasarta",
+    "gameStats_totalTime": "Kasarta tugul",
+    "gameStats_prompts": "Tebutiet ak temutik",
+    "gameStats_gamesAndSpins": "Urerisiek ak kayaitosiek",
+    "gameStats_boardSpaces": "Mraba chebo bodit",
+    "gameStats_group": "Tibinyun",
+    "gameStats_groupSize": "Eitiondab tibit",
+    "gameStats_groupPlayers": "Iurere ak ngʼo?",
+    "gameStats_averagePlayers": "Pich chebo kwenut",
+    "gameStats_noData": "Mami ngʼal tugul agoi nguni",
+    "gameStats_versusDraws": "Kesubetab Versus",
+    "gameStats_versusMatches": "Urerisiek eng ortinwekab Versus",
+    "gameStats_trackingNotice": "Koitoe kaigaiik che leel kigire ngʼalek kongʼete walet ni.",
+    "gameStats_spins": "Kayaitosiek",
+    "rouletteModeForFun": "Ongibo boiboyet",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ogeere ng'alekab ketugul tugul.",
     if (includesDrinkingPrompts)
@@ -26790,6 +27795,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "Nyor funda agenge si igon", "other": "Nyor mafunda {count} si igon"},
     if (includesDrinkingPrompts)
       "thoseWhoDidDrink": "Bik che kiya kiyoto anan che kiyachi kiyoto, koye! 🍻",
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Kombesiek che mengechen",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Chito ne ma imuch kobwat ki agenge anan ne getyi ne kigimwa, koye kotar ne mi en kikombennyi."
   },
@@ -27227,6 +28234,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "បង្វិលដប",
     "rewardShop_playTime": "រយៈពេលលេង",
     "rewardShop_features": "មុខងារ",
+    "gameStats_progress": "វឌ្ឍនភាពហ្គេម",
+    "gameStats_activity": "ខ្ញុំលេងបានប៉ុន្មានហើយ?",
+    "gameStats_time": "ពេលវេលា",
+    "gameStats_totalTime": "ពេលវេលាសរុប",
+    "gameStats_prompts": "សំណួរ និងការប្រកួតប្រជែង",
+    "gameStats_gamesAndSpins": "ហ្គេម និងការបង្វិល",
+    "gameStats_boardSpaces": "ក្រឡាលើក្តារ",
+    "gameStats_group": "ក្រុមរបស់ខ្ញុំ",
+    "gameStats_groupSize": "ទំហំក្រុម",
+    "gameStats_groupPlayers": "អ្នកលេងជាមួយអ្នកណា?",
+    "gameStats_averagePlayers": "ចំនួនអ្នកលេងជាមធ្យម",
+    "gameStats_noData": "មិនទាន់មានទិន្នន័យ",
+    "gameStats_versusDraws": "ការចាប់ឆ្នោត Versus",
+    "gameStats_versusMatches": "ហ្គេមតាមរបៀប Versus",
+    "gameStats_trackingNotice": "ឧបករណ៍រាប់ថ្មីចាប់ផ្តើមកត់ត្រាពីការអាប់ដេតនេះ។",
+    "gameStats_spins": "ការបង្វិល",
+    "rouletteModeForFun": "ដើម្បីកម្សាន្ត",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ស្វែងយល់ពីរាល់ការជម្រុញការផឹក។",
     if (includesDrinkingPrompts)
@@ -27279,6 +28303,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ឈ្នះ 1 កែវសម្រាប់ចែក", "other": "ឈ្នះ {count} កែវសម្រាប់ចែក"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ឈ្នះ 1 ក្រេបសម្រាប់ចែក", "other": "ឈ្នះ {count} ក្រេបសម្រាប់ចែក"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ស្រាមួយកែវតូច",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "អ្នកណាគិតមិនចេញ ឬនិយាយឈ្មោះដដែល ត្រូវផឹកភេសជ្ជៈមានអាល់កុលរបស់ខ្លួនឲ្យអស់។"
   },
@@ -27731,6 +28757,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "ಬಾಟಲಿಯನ್ನು ತಿರುಗಿಸಿ",
     "rewardShop_playTime": "ಆಟದ ಸಮಯ",
     "rewardShop_features": "ಸೌಲಭ್ಯಗಳು",
+    "gameStats_progress": "ಆಟದ ಪ್ರಗತಿ",
+    "gameStats_activity": "ನಾನು ಎಷ್ಟು ಆಡಿದ್ದೇನೆ?",
+    "gameStats_time": "ಸಮಯ",
+    "gameStats_totalTime": "ಒಟ್ಟು ಸಮಯ",
+    "gameStats_prompts": "ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಸವಾಲುಗಳು",
+    "gameStats_gamesAndSpins": "ಆಟಗಳು ಮತ್ತು ಸುತ್ತುಗಳು",
+    "gameStats_boardSpaces": "ಮಣೆಯ ಮೇಲಿನ ಚೌಕಗಳು",
+    "gameStats_group": "ನನ್ನ ಗುಂಪು",
+    "gameStats_groupSize": "ಗುಂಪಿನ ಗಾತ್ರ",
+    "gameStats_groupPlayers": "ನೀವು ಯಾರೊಂದಿಗೆ ಆಡುತ್ತೀರಿ?",
+    "gameStats_averagePlayers": "ಆಟಗಾರರ ಸರಾಸರಿ ಸಂಖ್ಯೆ",
+    "gameStats_noData": "ಇನ್ನೂ ಡೇಟಾ ಇಲ್ಲ",
+    "gameStats_versusDraws": "Versus ಚೀಟಿ ಎತ್ತುವಿಕೆ",
+    "gameStats_versusMatches": "Versus ಮೋಡ್ ಪ್ರಕಾರ ಆಟಗಳು",
+    "gameStats_trackingNotice": "ಹೊಸ ಕೌಂಟರ್‌ಗಳು ಈ ಅಪ್‌ಡೇಟ್‌ನಿಂದ ಡೇಟಾ ದಾಖಲಿಸುತ್ತವೆ.",
+    "gameStats_spins": "ಸುತ್ತುಗಳು",
+    "rouletteModeForFun": "ಮೋಜಿಗಾಗಿ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ಪ್ರತಿ ಕುಡಿಯುವ ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಅನ್ವೇಷಿಸಿ.",
     if (includesDrinkingPrompts)
@@ -27783,6 +28826,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ಹಂಚಲು 1 ಗ್ಲಾಸ್ ಗೆಲ್ಲಿ", "other": "ಹಂಚಲು {count} ಗ್ಲಾಸ್‌ಗಳನ್ನು ಗೆಲ್ಲಿ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ಹಂಚಲು 1 ಗುಟುಕು ಗೆಲ್ಲಿ", "other": "ಹಂಚಲು {count} ಗುಟುಕುಗಳನ್ನು ಗೆಲ್ಲಿ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ಶಾಟ್‌ಗಳು",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ಹೊಸದು ಹೇಳಲಾಗದವರು ಅಥವಾ ಪುನರಾವರ್ತಿಸಿದವರು ತಮ್ಮ ಗ್ಲಾಸ್ ಮುಗಿಸಬೇಕು"
   },
@@ -28197,6 +29242,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "병 돌리기",
     "rewardShop_playTime": "플레이 시간",
     "rewardShop_features": "기능",
+    "gameStats_progress": "게임 진행 상황",
+    "gameStats_activity": "얼마나 플레이했나요?",
+    "gameStats_time": "시간",
+    "gameStats_totalTime": "총 시간",
+    "gameStats_prompts": "질문과 도전 과제",
+    "gameStats_gamesAndSpins": "게임 및 회전 횟수",
+    "gameStats_boardSpaces": "게임판 칸",
+    "gameStats_group": "내 그룹",
+    "gameStats_groupSize": "그룹 인원",
+    "gameStats_groupPlayers": "누구와 함께 플레이하나요?",
+    "gameStats_averagePlayers": "평균 플레이어 수",
+    "gameStats_noData": "아직 데이터가 없습니다",
+    "gameStats_versusDraws": "Versus 추첨 횟수",
+    "gameStats_versusMatches": "Versus 모드별 게임 횟수",
+    "gameStats_trackingNotice": "새 항목은 이번 업데이트부터 기록됩니다.",
+    "gameStats_spins": "회전 횟수",
+    "rouletteModeForFun": "재미로 하기",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "모든 음주 관련 메시지를 알아보세요.",
     if (includesDrinkingPrompts)
@@ -28247,6 +29309,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "나눠줄 1잔 획득", "other": "나눠줄 {count}잔 획득"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "나눠줄 1모금 획득", "other": "나눠줄 {count}모금 획득"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "샷",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "생각이 안 나거나 이미 나온 걸 말하면 자기 잔을 비워"
   },
@@ -28690,6 +29754,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "बाटली घुंवडात",
     "rewardShop_playTime": "खेळपाचो वेळ",
     "rewardShop_features": "सुविधा",
+    "gameStats_progress": "खेळाची प्रगती",
+    "gameStats_activity": "हांव कितलो खेळ्ळों?",
+    "gameStats_time": "वेळ",
+    "gameStats_totalTime": "एकूण वेळ",
+    "gameStats_prompts": "प्रस्न आनी आव्हानां",
+    "gameStats_gamesAndSpins": "खेळ आनी भोंवडी",
+    "gameStats_boardSpaces": "पटावयलीं घरां",
+    "gameStats_group": "म्हजो गट",
+    "gameStats_groupSize": "गटाचो आकार",
+    "gameStats_groupPlayers": "तूं कोणा वांगडा खेळटा?",
+    "gameStats_averagePlayers": "खेळगड्यांची सरासरी संख्या",
+    "gameStats_noData": "अजून डेटा ना",
+    "gameStats_versusDraws": "Versus सोडती",
+    "gameStats_versusMatches": "Versus प्रकारा प्रमाण खेळ",
+    "gameStats_trackingNotice": "नवे काउंटर ह्या अपडेटासावन नोंद दवरतात.",
+    "gameStats_spins": "भोंवडी",
+    "rouletteModeForFun": "मजे खातीर",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "दरेक पिवपाचो संकेत सोदून काडात.",
     if (includesDrinkingPrompts)
@@ -28742,6 +29823,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "वाटपाक 1 ग्लास जिखात", "other": "वाटपाक {count} ग्लास जिखात"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "वाटपाक 1 घोट जिखात", "other": "वाटपाक {count} घोट जिखात"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "शॉट्स",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जो नवें उत्तर दिवंक शकना वा repeat करता, ताणें आपलो ग्लास सोंपोवचो"
   },
@@ -29189,6 +30272,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Бөтөлкөнү айлантуу",
     "rewardShop_playTime": "Оюн убактысы",
     "rewardShop_features": "Мүмкүнчүлүктөр",
+    "gameStats_progress": "Оюндун жүрүшү",
+    "gameStats_activity": "Канча ойнодум?",
+    "gameStats_time": "Убакыт",
+    "gameStats_totalTime": "Жалпы убакыт",
+    "gameStats_prompts": "Суроолор жана тапшырмалар",
+    "gameStats_gamesAndSpins": "Оюндар жана айлантуулар",
+    "gameStats_boardSpaces": "Тактадагы уячалар",
+    "gameStats_group": "Менин тобум",
+    "gameStats_groupSize": "Топтун көлөмү",
+    "gameStats_groupPlayers": "Ким менен ойнойсуң?",
+    "gameStats_averagePlayers": "Оюнчулардын орточо саны",
+    "gameStats_noData": "Азырынча маалымат жок",
+    "gameStats_versusDraws": "Versus чүчүкулактары",
+    "gameStats_versusMatches": "Versus режими боюнча оюндар",
+    "gameStats_trackingNotice": "Жаңы эсептегичтер ушул жаңыртуудан баштап маалыматтарды жазат.",
+    "gameStats_spins": "Айлантуулар",
+    "rouletteModeForFun": "Көңүл ачуу үчүн",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ар бир ичимдикти табыңыз.",
     if (includesDrinkingPrompts)
@@ -29241,6 +30341,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "БӨЛҮШТҮРҮҮГӨ 1 СТАКАН УТ", "other": "БӨЛҮШТҮРҮҮГӨ {count} СТАКАН УТ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "БӨЛҮШТҮРҮҮГӨ 1 УУРТАМ УТ", "other": "БӨЛҮШТҮРҮҮГӨ {count} УУРТАМ УТ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Рюмкалар",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Билбей калган же кайталаган адам стаканын түгөтөт"
   },
@@ -29677,6 +30779,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "ໝຸນຂວດ",
     "rewardShop_playTime": "ເວລາຫຼິ້ນ",
     "rewardShop_features": "ຟັງຊັນ",
+    "gameStats_progress": "ຄວາມຄືບໜ້າຂອງເກມ",
+    "gameStats_activity": "ຂ້ອຍຫຼິ້ນໄປຫຼາຍປານໃດແລ້ວ?",
+    "gameStats_time": "ເວລາ",
+    "gameStats_totalTime": "ເວລາທັງໝົດ",
+    "gameStats_prompts": "ຄຳຖາມ ແລະ ຄຳທ້າ",
+    "gameStats_gamesAndSpins": "ເກມ ແລະ ຮອບໝຸນ",
+    "gameStats_boardSpaces": "ຊ່ອງເທິງກະດານ",
+    "gameStats_group": "ກຸ່ມຂອງຂ້ອຍ",
+    "gameStats_groupSize": "ຂະໜາດກຸ່ມ",
+    "gameStats_groupPlayers": "ເຈົ້າຫຼິ້ນກັບໃຜ?",
+    "gameStats_averagePlayers": "ຈຳນວນຜູ້ຫຼິ້ນສະເລ່ຍ",
+    "gameStats_noData": "ຍັງບໍ່ມີຂໍ້ມູນ",
+    "gameStats_versusDraws": "ການສຸ່ມ Versus",
+    "gameStats_versusMatches": "ເກມຕາມໂໝດ Versus",
+    "gameStats_trackingNotice": "ຕົວນັບໃໝ່ເລີ່ມບັນທຶກຈາກການອັບເດດນີ້.",
+    "gameStats_spins": "ຮອບໝຸນ",
+    "rouletteModeForFun": "ເພື່ອຄວາມມ່ວນ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ຄົ້ນພົບທຸກໆການກະຕຸ້ນການດື່ມ.",
     if (includesDrinkingPrompts)
@@ -29729,6 +30848,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ຊະນະ 1 ແກ້ວເພື່ອແຈກ", "other": "ຊະນະ {count} ແກ້ວເພື່ອແຈກ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ຊະນະ 1 ຈິບເພື່ອແຈກ", "other": "ຊະນະ {count} ຈິບເພື່ອແຈກ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ເຫຼົ້າຈອກນ້ອຍ",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ໃຜຄິດບໍ່ອອກ ຫຼືເວົ້າຊ້ຳ ຕ້ອງດື່ມເຫຼົ້າໃນແກ້ວໃຫ້ໝົດ."
   },
@@ -30180,6 +31301,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Sukti butelį",
     "rewardShop_playTime": "Žaidimo laikas",
     "rewardShop_features": "Funkcijos",
+    "gameStats_progress": "Žaidimo eiga",
+    "gameStats_activity": "Kiek žaidžiau?",
+    "gameStats_time": "Laikas",
+    "gameStats_totalTime": "Bendras laikas",
+    "gameStats_prompts": "Klausimai ir iššūkiai",
+    "gameStats_gamesAndSpins": "Žaidimai ir sukimai",
+    "gameStats_boardSpaces": "Lentos langeliai",
+    "gameStats_group": "Mano grupė",
+    "gameStats_groupSize": "Grupės dydis",
+    "gameStats_groupPlayers": "Su kuo žaidi?",
+    "gameStats_averagePlayers": "Vidutinis žaidėjų skaičius",
+    "gameStats_noData": "Duomenų dar nėra",
+    "gameStats_versusDraws": "Versus burtų traukimai",
+    "gameStats_versusMatches": "Žaidimai pagal Versus režimą",
+    "gameStats_trackingNotice": "Naujų skaitiklių rodmenys įrašomi nuo šio atnaujinimo.",
+    "gameStats_spins": "Sukimai",
+    "rouletteModeForFun": "Pramogai",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Atraskite kiekvieną raginimą gerti.",
     if (includesDrinkingPrompts)
@@ -30240,6 +31378,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "few": "LAIMI {count} GURKŠNIUS, KURIUOS GALI ATIDUOTI",
         "other": "LAIMI {count} GURKŠNIŲ, KURIUOS GALI ATIDUOTI"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Taurelės",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kas nebesugalvoja arba pakartoja, išgeria visą savo gėrimą."
   },
@@ -30688,6 +31828,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Griezt pudeli",
     "rewardShop_playTime": "Spēlēšanas laiks",
     "rewardShop_features": "Funkcijas",
+    "gameStats_progress": "Spēles gaita",
+    "gameStats_activity": "Cik daudz esmu spēlējis?",
+    "gameStats_time": "Laiks",
+    "gameStats_totalTime": "Kopējais laiks",
+    "gameStats_prompts": "Jautājumi un izaicinājumi",
+    "gameStats_gamesAndSpins": "Spēles un griezieni",
+    "gameStats_boardSpaces": "Spēles galdiņa lauciņi",
+    "gameStats_group": "Mana grupa",
+    "gameStats_groupSize": "Grupas lielums",
+    "gameStats_groupPlayers": "Ar ko tu spēlē?",
+    "gameStats_averagePlayers": "Vidējais spēlētāju skaits",
+    "gameStats_noData": "Vēl nav datu",
+    "gameStats_versusDraws": "Versus izlozes",
+    "gameStats_versusMatches": "Spēles pēc Versus režīma",
+    "gameStats_trackingNotice": "Jauno skaitītāju rādījumi tiek reģistrēti no šī atjauninājuma.",
+    "gameStats_spins": "Griezieni",
+    "rouletteModeForFun": "Izklaidei",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Atklājiet katru dzeršanas aicinājumu.",
     if (includesDrinkingPrompts)
@@ -30740,6 +31897,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"one": "LAIMĒ {count} GLĀZI, KO ATDOT", "other": "LAIMĒ {count} GLĀZES, KO ATDOT"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"one": "LAIMĒ {count} MALKU, KO ATDOT", "other": "LAIMĒ {count} MALKUS, KO ATDOT"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Šoti",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kurš nevar nosaukt jaunu vai atkārtojas, izdzer savu dzērienu līdz galam."
   },
@@ -31185,6 +32344,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Заврти го шишето",
     "rewardShop_playTime": "Време на играње",
     "rewardShop_features": "Функции",
+    "gameStats_progress": "Напредок во играта",
+    "gameStats_activity": "Колку имам играно?",
+    "gameStats_time": "Време",
+    "gameStats_totalTime": "Вкупно време",
+    "gameStats_prompts": "Прашања и предизвици",
+    "gameStats_gamesAndSpins": "Игри и вртења",
+    "gameStats_boardSpaces": "Полиња на таблата",
+    "gameStats_group": "Мојата група",
+    "gameStats_groupSize": "Големина на групата",
+    "gameStats_groupPlayers": "Со кого играш?",
+    "gameStats_averagePlayers": "Просечен број играчи",
+    "gameStats_noData": "Сè уште нема податоци",
+    "gameStats_versusDraws": "Извлекувања во Versus",
+    "gameStats_versusMatches": "Игри по режим на Versus",
+    "gameStats_trackingNotice": "Новите бројачи бележат податоци од ова ажурирање.",
+    "gameStats_spins": "Вртења",
+    "rouletteModeForFun": "За забава",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Откријте го секое барање за пиење.",
     if (includesDrinkingPrompts)
@@ -31237,6 +32413,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"one": "ДОБИВА {count} ЧАША ЗА ДА ЈА ДАДЕ", "other": "ДОБИВА {count} ЧАШИ ЗА ДА ГИ ДАДЕ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"one": "ДОБИВА {count} ГОЛТКА ЗА ДА ЈА ДАДЕ", "other": "ДОБИВА {count} ГОЛТКИ ЗА ДА ГИ ДАДЕ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Чашки",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Кој ќе заглави или повтори, ја пие чашата до крај."
   },
@@ -31693,6 +32871,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "കുപ്പി കറക്കുക",
     "rewardShop_playTime": "കളിച്ച സമയം",
     "rewardShop_features": "സൗകര്യങ്ങൾ",
+    "gameStats_progress": "കളിയിലെ പുരോഗതി",
+    "gameStats_activity": "ഞാൻ എത്ര കളിച്ചു?",
+    "gameStats_time": "സമയം",
+    "gameStats_totalTime": "ആകെ സമയം",
+    "gameStats_prompts": "ചോദ്യങ്ങളും വെല്ലുവിളികളും",
+    "gameStats_gamesAndSpins": "കളികളും കറക്കങ്ങളും",
+    "gameStats_boardSpaces": "ബോർഡിലെ കളങ്ങൾ",
+    "gameStats_group": "എന്റെ കൂട്ടം",
+    "gameStats_groupSize": "കൂട്ടത്തിലെ അംഗസംഖ്യ",
+    "gameStats_groupPlayers": "ആരോടൊപ്പമാണ് കളിക്കുന്നത്?",
+    "gameStats_averagePlayers": "കളിക്കാരുടെ ശരാശരി എണ്ണം",
+    "gameStats_noData": "ഇതുവരെ വിവരങ്ങളില്ല",
+    "gameStats_versusDraws": "Versus നറുക്കെടുപ്പുകൾ",
+    "gameStats_versusMatches": "Versus മോഡ് അനുസരിച്ചുള്ള കളികൾ",
+    "gameStats_trackingNotice": "പുതിയ കൗണ്ടറുകൾ ഈ അപ്‌ഡേറ്റ് മുതൽ വിവരങ്ങൾ രേഖപ്പെടുത്തും.",
+    "gameStats_spins": "കറക്കങ്ങൾ",
+    "rouletteModeForFun": "വിനോദത്തിന്",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "എല്ലാ മദ്യപാന നിർദ്ദേശങ്ങളും കണ്ടെത്തുക.",
     if (includesDrinkingPrompts)
@@ -31745,6 +32940,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "നൽകാൻ 1 ഗ്ലാസ് നേടൂ", "other": "നൽകാൻ {count} ഗ്ലാസ് നേടൂ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "നൽകാൻ 1 സിപ്പ് നേടൂ", "other": "നൽകാൻ {count} സിപ്പ് നേടൂ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ഷോട്ടുകൾ",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "പുതിയത് പറയാനാകാത്തവരോ ആവർത്തിക്കുന്നവരോ സ്വന്തം ഗ്ലാസ് തീർക്കണം"
   },
@@ -32191,6 +33388,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Лонх эргүүлэх",
     "rewardShop_playTime": "Тоглосон хугацаа",
     "rewardShop_features": "Үйлдлүүд",
+    "gameStats_progress": "Тоглоомын явц",
+    "gameStats_activity": "Би хэр их тоглосон бэ?",
+    "gameStats_time": "Хугацаа",
+    "gameStats_totalTime": "Нийт хугацаа",
+    "gameStats_prompts": "Асуулт ба сорилт",
+    "gameStats_gamesAndSpins": "Тоглолт ба эргэлт",
+    "gameStats_boardSpaces": "Хөлгийн нүднүүд",
+    "gameStats_group": "Миний бүлэг",
+    "gameStats_groupSize": "Бүлгийн хэмжээ",
+    "gameStats_groupPlayers": "Хэнтэй тоглодог вэ?",
+    "gameStats_averagePlayers": "Тоглогчдын дундаж тоо",
+    "gameStats_noData": "Мэдээлэл хараахан алга",
+    "gameStats_versusDraws": "Versus сугалаа",
+    "gameStats_versusMatches": "Versus горим тус бүрийн тоглолт",
+    "gameStats_trackingNotice": "Шинэ тоолуурууд энэ шинэчлэлтээс эхлэн бүртгэнэ.",
+    "gameStats_spins": "Эргэлт",
+    "rouletteModeForFun": "Зугаацах",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Архи уух бүх цагийг олж мэдээрэй.",
     if (includesDrinkingPrompts)
@@ -32243,6 +33457,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ТАРААХ 1 ХУНДАГА ХОЖЛОО", "other": "ТАРААХ {count} ХУНДАГА ХОЖЛОО"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ТАРААХ 1 БАЛГА ХОЖЛОО", "other": "ТАРААХ {count} БАЛГА ХОЖЛОО"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Хундага",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Мэдэхгүй эсвэл давтсан хүн ундаагаа дуусгана"
   },
@@ -32687,6 +33903,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "बाटली फिरवा",
     "rewardShop_playTime": "खेळण्याचा वेळ",
     "rewardShop_features": "सुविधा",
+    "gameStats_progress": "खेळाची प्रगती",
+    "gameStats_activity": "मी किती खेळलो आहे?",
+    "gameStats_time": "वेळ",
+    "gameStats_totalTime": "एकूण वेळ",
+    "gameStats_prompts": "प्रश्न आणि आव्हाने",
+    "gameStats_gamesAndSpins": "खेळ आणि फिरक्या",
+    "gameStats_boardSpaces": "पटावरील घरे",
+    "gameStats_group": "माझा गट",
+    "gameStats_groupSize": "गटाचा आकार",
+    "gameStats_groupPlayers": "तुम्ही कोणासोबत खेळता?",
+    "gameStats_averagePlayers": "खेळाडूंची सरासरी संख्या",
+    "gameStats_noData": "अजून डेटा नाही",
+    "gameStats_versusDraws": "Versus सोडती",
+    "gameStats_versusMatches": "Versus प्रकारानुसार खेळ",
+    "gameStats_trackingNotice": "नवीन काउंटर या अपडेटपासून नोंद ठेवतात.",
+    "gameStats_spins": "फिरक्या",
+    "rouletteModeForFun": "मजेसाठी",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पिण्याचे प्रत्येक प्रॉम्प्ट शोधा.",
     if (includesDrinkingPrompts)
@@ -32739,6 +33972,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "वाटण्यासाठी 1 ग्लास जिंका", "other": "वाटण्यासाठी {count} ग्लास जिंका"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "वाटण्यासाठी 1 घोट जिंका", "other": "वाटण्यासाठी {count} घोट जिंका"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "शॉट्स",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जो नवं सांगू शकणार नाही किंवा रिपीट करेल, त्याने आपला ग्लास संपवायचा"
   },
@@ -33190,6 +34425,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Putar botol",
     "rewardShop_playTime": "Masa bermain",
     "rewardShop_features": "Ciri-ciri",
+    "gameStats_progress": "Kemajuan permainan",
+    "gameStats_activity": "Berapa banyak saya sudah bermain?",
+    "gameStats_time": "Masa",
+    "gameStats_totalTime": "Jumlah masa",
+    "gameStats_prompts": "Soalan dan cabaran",
+    "gameStats_gamesAndSpins": "Permainan dan putaran",
+    "gameStats_boardSpaces": "Petak papan permainan",
+    "gameStats_group": "Kumpulan saya",
+    "gameStats_groupSize": "Saiz kumpulan",
+    "gameStats_groupPlayers": "Anda bermain dengan siapa?",
+    "gameStats_averagePlayers": "Purata bilangan pemain",
+    "gameStats_noData": "Belum ada data",
+    "gameStats_versusDraws": "Cabutan Versus",
+    "gameStats_versusMatches": "Permainan mengikut mod Versus",
+    "gameStats_trackingNotice": "Kaunter baharu mula merekod data sejak kemas kini ini.",
+    "gameStats_spins": "Putaran",
+    "rouletteModeForFun": "Suka-suka",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Temui setiap gesaan minum.",
     if (includesDrinkingPrompts)
@@ -33242,6 +34494,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "MENANG 1 GELAS UNTUK DIBAHAGIKAN", "other": "MENANG {count} GELAS UNTUK DIBAHAGIKAN"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 TEGUK UNTUK DIBAHAGIKAN", "other": "MENANG {count} TEGUK UNTUK DIBAHAGIKAN"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Teguk arak",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Siapa yang tak dapat fikir jawapan lain atau ulang jawapan mesti habiskan minuman"
   },
@@ -33691,6 +34945,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Dawwar il-flixkun",
     "rewardShop_playTime": "Ħin tal-logħob",
     "rewardShop_features": "Funzjonijiet",
+    "gameStats_progress": "Progress tal-logħba",
+    "gameStats_activity": "Kemm lgħabt?",
+    "gameStats_time": "Ħin",
+    "gameStats_totalTime": "Ħin totali",
+    "gameStats_prompts": "Mistoqsijiet u sfidi",
+    "gameStats_gamesAndSpins": "Logħob u dawriet",
+    "gameStats_boardSpaces": "Kaxxi fuq il-bord",
+    "gameStats_group": "Il-grupp tiegħi",
+    "gameStats_groupSize": "Daqs tal-grupp",
+    "gameStats_groupPlayers": "Ma’ min tilgħab?",
+    "gameStats_averagePlayers": "Għadd medju ta’ plejers",
+    "gameStats_noData": "Għad m’hemmx data",
+    "gameStats_versusDraws": "Tlugħ bix-xorti ta’ Versus",
+    "gameStats_versusMatches": "Logħob skont il-modalità Versus",
+    "gameStats_trackingNotice": "Il-counters il-ġodda jirreġistraw id-data minn dan l-aġġornament ’il quddiem.",
+    "gameStats_spins": "Dawriet",
+    "rouletteModeForFun": "Għall-gost",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Skopri kull pront tax-xorb.",
     if (includesDrinkingPrompts)
@@ -33743,6 +35014,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "TIRBAĦ TAZZA 1 BIEX TAGĦTIHA", "other": "TIRBAĦ {count} TAZZI BIEX TAGĦTIHOM"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "TIRBAĦ BELGĦA 1 BIEX TAGĦTIHA", "other": "TIRBAĦ {count} BELGĦAT BIEX TAGĦTIHOM"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Min jeħel jew jirrepeti jispiċċa t-tazza."
   },
@@ -34199,6 +35472,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "ပုလင်းလှည့်ရန်",
     "rewardShop_playTime": "ကစားချိန်",
     "rewardShop_features": "လုပ်ဆောင်ချက်များ",
+    "gameStats_progress": "ဂိမ်းတိုးတက်မှု",
+    "gameStats_activity": "ဘယ်လောက်ကစားပြီးပြီလဲ။",
+    "gameStats_time": "အချိန်",
+    "gameStats_totalTime": "စုစုပေါင်းအချိန်",
+    "gameStats_prompts": "မေးခွန်းများနှင့် စိန်ခေါ်မှုများ",
+    "gameStats_gamesAndSpins": "ဂိမ်းများနှင့် လှည့်ကြိမ်များ",
+    "gameStats_boardSpaces": "ဘုတ်ပေါ်ရှိအကွက်များ",
+    "gameStats_group": "ကျွန်ုပ်၏အဖွဲ့",
+    "gameStats_groupSize": "အဖွဲ့ဝင်ဦးရေ",
+    "gameStats_groupPlayers": "ဘယ်သူနဲ့ ကစားလဲ။",
+    "gameStats_averagePlayers": "ပျမ်းမျှကစားသမားဦးရေ",
+    "gameStats_noData": "ဒေတာမရှိသေးပါ",
+    "gameStats_versusDraws": "Versus မဲနှိုက်မှုများ",
+    "gameStats_versusMatches": "Versus မုဒ်အလိုက် ဂိမ်းများ",
+    "gameStats_trackingNotice": "ယခုအပ်ဒိတ်မှစ၍ ကောင်တာအသစ်များက မှတ်တမ်းတင်ပါမည်။",
+    "gameStats_spins": "လှည့်ကြိမ်များ",
+    "rouletteModeForFun": "အပျော်ကစားရန်",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "သောက်သုံးရန် အချက်တိုင်းကို ရှာဖွေပါ။",
     if (includesDrinkingPrompts)
@@ -34251,6 +35541,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ပေးဖို့ 1 ခွက် နိုင်", "other": "ပေးဖို့ {count} ခွက် နိုင်"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ပေးဖို့ 1 ငုံ နိုင်", "other": "ပေးဖို့ {count} ငုံ နိုင်"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "အရက်တစ်ခွက်စာ",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "စဉ်းစားမရသူ ဒါမှမဟုတ် ထပ်ပြောမိသူ ကိုယ့်ခွက်ကိုကုန်အောင်သောက်။"
   },
@@ -34696,6 +35988,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Snurr flasken",
     "rewardShop_playTime": "Spilletid",
     "rewardShop_features": "Funksjoner",
+    "gameStats_progress": "Spillfremdrift",
+    "gameStats_activity": "Hvor mye har jeg spilt?",
+    "gameStats_time": "Tid",
+    "gameStats_totalTime": "Total tid",
+    "gameStats_prompts": "Spørsmål og utfordringer",
+    "gameStats_gamesAndSpins": "Spill og spinn",
+    "gameStats_boardSpaces": "Felt på brettet",
+    "gameStats_group": "Gruppen min",
+    "gameStats_groupSize": "Gruppestørrelse",
+    "gameStats_groupPlayers": "Hvem spiller du med?",
+    "gameStats_averagePlayers": "Gjennomsnittlig antall spillere",
+    "gameStats_noData": "Ingen data ennå",
+    "gameStats_versusDraws": "Versus-trekninger",
+    "gameStats_versusMatches": "Spill per Versus-modus",
+    "gameStats_trackingNotice": "Nye tellere registreres fra denne oppdateringen.",
+    "gameStats_spins": "Spinn",
+    "rouletteModeForFun": "For moro skyld",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Oppdag hver drikking.",
     if (includesDrinkingPrompts)
@@ -34748,6 +36057,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "VINNER 1 GLASS Å DELE UT", "other": "VINNER {count} GLASS Å DELE UT"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "VINNER 1 SLURK Å DELE UT", "other": "VINNER {count} SLURKER Å DELE UT"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Den som ikke kommer på noe nytt eller gjentar noe som allerede er sagt, tømmer glasset"
   },
@@ -35192,6 +36503,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "बोतल घुमाउनुहोस्",
     "rewardShop_playTime": "खेल्ने समय",
     "rewardShop_features": "सुविधाहरू",
+    "gameStats_progress": "खेलको प्रगति",
+    "gameStats_activity": "मैले कति खेलेँ?",
+    "gameStats_time": "समय",
+    "gameStats_totalTime": "कुल समय",
+    "gameStats_prompts": "प्रश्न र चुनौतीहरू",
+    "gameStats_gamesAndSpins": "खेल र घुमाइ",
+    "gameStats_boardSpaces": "बोर्डका कोठाहरू",
+    "gameStats_group": "मेरो समूह",
+    "gameStats_groupSize": "समूहको आकार",
+    "gameStats_groupPlayers": "तपाईं कोसँग खेल्नुहुन्छ?",
+    "gameStats_averagePlayers": "खेलाडीहरूको औसत सङ्ख्या",
+    "gameStats_noData": "अझै डेटा छैन",
+    "gameStats_versusDraws": "Versus गोलाप्रथा",
+    "gameStats_versusMatches": "Versus मोडअनुसार खेलहरू",
+    "gameStats_trackingNotice": "नयाँ काउन्टरहरूले यो अपडेटदेखि डेटा रेकर्ड गर्छन्।",
+    "gameStats_spins": "घुमाइ",
+    "rouletteModeForFun": "रमाइलोका लागि",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "प्रत्येक पेय प्रम्प्ट पत्ता लगाउनुहोस्।",
     if (includesDrinkingPrompts)
@@ -35244,6 +36572,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "बाँड्न १ गिलास जित्यौ", "other": "बाँड्न {count} गिलास जित्यौ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "बाँड्न १ घुट्को जित्यौ", "other": "बाँड्न {count} घुट्को जित्यौ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "सटहरू",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "केही भन्न नसके वा दोहोर्‍याए आफ्नो गिलास सकाऊ"
   },
@@ -35690,6 +37020,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Draai de fles",
     "rewardShop_playTime": "Speeltijd",
     "rewardShop_features": "Functies",
+    "gameStats_progress": "Spelvoortgang",
+    "gameStats_activity": "Hoeveel heb ik gespeeld?",
+    "gameStats_time": "Tijd",
+    "gameStats_totalTime": "Totale tijd",
+    "gameStats_prompts": "Vragen en opdrachten",
+    "gameStats_gamesAndSpins": "Spellen en draaien",
+    "gameStats_boardSpaces": "Vakjes op het bord",
+    "gameStats_group": "Mijn groep",
+    "gameStats_groupSize": "Groepsgrootte",
+    "gameStats_groupPlayers": "Met wie speel je?",
+    "gameStats_averagePlayers": "Gemiddeld aantal spelers",
+    "gameStats_noData": "Nog geen gegevens",
+    "gameStats_versusDraws": "Versus-lotingen",
+    "gameStats_versusMatches": "Spellen per Versus-modus",
+    "gameStats_trackingNotice": "Nieuwe tellers worden vanaf deze update bijgehouden.",
+    "gameStats_spins": "Draaien",
+    "rouletteModeForFun": "Voor de lol",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ontdek elke drinkprompt.",
     if (includesDrinkingPrompts)
@@ -35740,6 +37087,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "WINT 1 GLAS OM UIT TE DELEN", "other": "WINT {count} GLAZEN OM UIT TE DELEN"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "WINT 1 SLOK OM UIT TE DELEN", "other": "WINT {count} SLOKKEN OM UIT TE DELEN"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shotjes",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg"
   },
@@ -36196,6 +37545,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Snurr flaska",
     "rewardShop_playTime": "Speletid",
     "rewardShop_features": "Funksjonar",
+    "gameStats_progress": "Framgang i spelet",
+    "gameStats_activity": "Kor mykje har eg spelt?",
+    "gameStats_time": "Tid",
+    "gameStats_totalTime": "Samla tid",
+    "gameStats_prompts": "Spørsmål og utfordringar",
+    "gameStats_gamesAndSpins": "Spel og spinn",
+    "gameStats_boardSpaces": "Felt på brettet",
+    "gameStats_group": "Gruppa mi",
+    "gameStats_groupSize": "Gruppestorleik",
+    "gameStats_groupPlayers": "Kven spelar du med?",
+    "gameStats_averagePlayers": "Gjennomsnittleg tal på spelarar",
+    "gameStats_noData": "Ingen data enno",
+    "gameStats_versusDraws": "Versus-trekkingar",
+    "gameStats_versusMatches": "Spel per Versus-modus",
+    "gameStats_trackingNotice": "Nye teljarar blir registrerte frå denne oppdateringa.",
+    "gameStats_spins": "Spinn",
+    "rouletteModeForFun": "For moro skuld",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Oppdag alle drikkeutfordringane.",
     if (includesDrinkingPrompts)
@@ -36248,6 +37614,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "VINN 1 GLAS Å DELE UT", "other": "VINN {count} GLAS Å DELE UT"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "VINN 1 SLURK Å DELE UT", "other": "VINN {count} SLURKAR Å DELE UT"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Den som ikkje kjem på noko eller gjentek eit svar, drikk opp drikka si."
   },
@@ -36693,6 +38061,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "ବୋତଲ ଘୁରାନ୍ତୁ",
     "rewardShop_playTime": "ଖେଳିବା ସମୟ",
     "rewardShop_features": "ସୁବିଧାଗୁଡ଼ିକ",
+    "gameStats_progress": "ଖେଳର ଅଗ୍ରଗତି",
+    "gameStats_activity": "ମୁଁ କେତେ ଖେଳିଛି?",
+    "gameStats_time": "ସମୟ",
+    "gameStats_totalTime": "ମୋଟ ସମୟ",
+    "gameStats_prompts": "ପ୍ରଶ୍ନ ଓ ଆହ୍ୱାନ",
+    "gameStats_gamesAndSpins": "ଖେଳ ଓ ଘୂର୍ଣ୍ଣନ",
+    "gameStats_boardSpaces": "ବୋର୍ଡର ଘରଗୁଡ଼ିକ",
+    "gameStats_group": "ମୋ ଦଳ",
+    "gameStats_groupSize": "ଦଳର ଆକାର",
+    "gameStats_groupPlayers": "ଆପଣ କାହା ସହ ଖେଳନ୍ତି?",
+    "gameStats_averagePlayers": "ଖେଳାଳିଙ୍କ ହାରାହାରି ସଂଖ୍ୟା",
+    "gameStats_noData": "ଏପର୍ଯ୍ୟନ୍ତ ତଥ୍ୟ ନାହିଁ",
+    "gameStats_versusDraws": "Versus ଲଟେରି",
+    "gameStats_versusMatches": "Versus ମୋଡ୍ ଅନୁସାରେ ଖେଳ",
+    "gameStats_trackingNotice": "ନୂଆ କାଉଣ୍ଟର ଏହି ଅପଡେଟ୍‌ରୁ ତଥ୍ୟ ରେକର୍ଡ କରେ।",
+    "gameStats_spins": "ଘୂର୍ଣ୍ଣନ",
+    "rouletteModeForFun": "ମଜା ପାଇଁ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ପ୍ରତ୍ୟେକ ପାନୀୟ ପ୍ରମ୍ପ୍ଟ ଆବିଷ୍କାର କରନ୍ତୁ |",
     if (includesDrinkingPrompts)
@@ -36745,6 +38130,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ବାଣ୍ଟିବାକୁ 1 ଗ୍ଲାସ୍ ଜିତନ୍ତୁ", "other": "ବାଣ୍ଟିବାକୁ {count} ଗ୍ଲାସ୍ ଜିତନ୍ତୁ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ବାଣ୍ଟିବାକୁ 1 ଚୁମୁକ ଜିତନ୍ତୁ", "other": "ବାଣ୍ଟିବାକୁ {count} ଚୁମୁକ ଜିତନ୍ତୁ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ଶଟ୍",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ଯିଏ ନୂଆ ଗୋଟିଏ କହିପାରିବ ନାହିଁ କିମ୍ବା ପୁଣି କହିବ, ନିଜ ଗ୍ଲାସ ଶେଷ କରିବ"
   },
@@ -37187,6 +38574,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "بوتل گھماؤ",
     "rewardShop_playTime": "کھیڈن دا ویلا",
     "rewardShop_features": "سہولتاں",
+    "gameStats_progress": "کھیڈ دی پیش رفت",
+    "gameStats_activity": "میں کِنّا کھیڈیا اے؟",
+    "gameStats_time": "ویلا",
+    "gameStats_totalTime": "کُل ویلا",
+    "gameStats_prompts": "سوال تے چیلنج",
+    "gameStats_gamesAndSpins": "کھیڈاں تے گھماؤ",
+    "gameStats_boardSpaces": "بورڈ دے خانے",
+    "gameStats_group": "میرا گروپ",
+    "gameStats_groupSize": "گروپ دا سائز",
+    "gameStats_groupPlayers": "تُسی کِہدے نال کھیڈدے او؟",
+    "gameStats_averagePlayers": "کھڈاریاں دی اوسط گنتی",
+    "gameStats_noData": "ہالے کوئی ڈیٹا نئیں",
+    "gameStats_versusDraws": "Versus دیاں قرعہ اندازیاں",
+    "gameStats_versusMatches": "Versus دے موڈ مطابق کھیڈاں",
+    "gameStats_trackingNotice": "نویں کاؤنٹر ایس اپ ڈیٹ توں ڈیٹا درج کرنا شروع کردے نیں۔",
+    "gameStats_spins": "گھماؤ",
+    "rouletteModeForFun": "مزے لئی",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "پین دے ہر پروںپٹ دی کھوج کرو۔",
     if (includesDrinkingPrompts)
@@ -37239,6 +38643,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "وںڈن لئی 1 گلاس جتو", "other": "وںڈن لئی {count} گلاس جتو"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "وںڈن لئی 1 گھٹ جتو", "other": "وںڈن لئی {count} گھٹ جتو"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "شاٹس",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "جو نواں نہ دس سکے یا دہرا دیوے، اپنا گلاس ختم کرے"
   },
@@ -37681,6 +39087,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "ਬੋਤਲ ਘੁਮਾਓ",
     "rewardShop_playTime": "ਖੇਡਣ ਦਾ ਸਮਾਂ",
     "rewardShop_features": "ਸਹੂਲਤਾਂ",
+    "gameStats_progress": "ਖੇਡ ਦੀ ਤਰੱਕੀ",
+    "gameStats_activity": "ਮੈਂ ਕਿੰਨਾ ਖੇਡਿਆ ਹੈ?",
+    "gameStats_time": "ਸਮਾਂ",
+    "gameStats_totalTime": "ਕੁੱਲ ਸਮਾਂ",
+    "gameStats_prompts": "ਸਵਾਲ ਅਤੇ ਚੁਣੌਤੀਆਂ",
+    "gameStats_gamesAndSpins": "ਖੇਡਾਂ ਅਤੇ ਘੁੰਮਣੀਆਂ",
+    "gameStats_boardSpaces": "ਬੋਰਡ ਦੇ ਖਾਨੇ",
+    "gameStats_group": "ਮੇਰਾ ਸਮੂਹ",
+    "gameStats_groupSize": "ਸਮੂਹ ਦਾ ਆਕਾਰ",
+    "gameStats_groupPlayers": "ਤੁਸੀਂ ਕਿਸ ਨਾਲ ਖੇਡਦੇ ਹੋ?",
+    "gameStats_averagePlayers": "ਖਿਡਾਰੀਆਂ ਦੀ ਔਸਤ ਗਿਣਤੀ",
+    "gameStats_noData": "ਹਾਲੇ ਕੋਈ ਡਾਟਾ ਨਹੀਂ",
+    "gameStats_versusDraws": "Versus ਦੀਆਂ ਪਰਚੀਆਂ",
+    "gameStats_versusMatches": "Versus ਮੋਡ ਮੁਤਾਬਕ ਖੇਡਾਂ",
+    "gameStats_trackingNotice": "ਨਵੇਂ ਕਾਊਂਟਰ ਇਸ ਅੱਪਡੇਟ ਤੋਂ ਡਾਟਾ ਦਰਜ ਕਰਦੇ ਹਨ।",
+    "gameStats_spins": "ਘੁੰਮਣੀਆਂ",
+    "rouletteModeForFun": "ਮਜ਼ੇ ਲਈ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ਪੀਣ ਦੇ ਹਰ ਪ੍ਰੋਂਪਟ ਦੀ ਖੋਜ ਕਰੋ।",
     if (includesDrinkingPrompts)
@@ -37733,6 +39156,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ਵੰਡਣ ਲਈ 1 ਗਲਾਸ ਜਿੱਤੋ", "other": "ਵੰਡਣ ਲਈ {count} ਗਲਾਸ ਜਿੱਤੋ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ਵੰਡਣ ਲਈ 1 ਘੁੱਟ ਜਿੱਤੋ", "other": "ਵੰਡਣ ਲਈ {count} ਘੁੱਟ ਜਿੱਤੋ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ਸ਼ਾਟ",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ਜੋ ਨਵਾਂ ਨਾ ਦੱਸ ਸਕੇ ਜਾਂ ਦੁਹਰਾ ਦੇਵੇ, ਆਪਣਾ ਗਲਾਸ ਖਤਮ ਕਰੇ"
   },
@@ -38178,6 +39603,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Turn di bottle",
     "rewardShop_playTime": "Time wey una play",
     "rewardShop_features": "Wetin you fit unlock",
+    "gameStats_progress": "How di game dey go",
+    "gameStats_activity": "How much I don play?",
+    "gameStats_time": "Time",
+    "gameStats_totalTime": "All di time",
+    "gameStats_prompts": "Questions and challenges dem",
+    "gameStats_gamesAndSpins": "Games and spins dem",
+    "gameStats_boardSpaces": "Boxes for di board",
+    "gameStats_group": "My group",
+    "gameStats_groupSize": "How big di group be",
+    "gameStats_groupPlayers": "Who you dey play with?",
+    "gameStats_averagePlayers": "Average number of people wey dey play",
+    "gameStats_noData": "Data never dey",
+    "gameStats_versusDraws": "Versus draws dem",
+    "gameStats_versusMatches": "Games for each Versus mode",
+    "gameStats_trackingNotice": "Di new counters go start to dey record from dis update.",
+    "gameStats_spins": "Spins dem",
+    "rouletteModeForFun": "Na for fun",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "See all di drinking tasks.",
     if (includesDrinkingPrompts)
@@ -38230,6 +39672,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "WIN 1 GLASS TO GIVE PERSON", "other": "WIN {count} GLASSES TO GIVE PEOPLE"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "WIN 1 SIP TO GIVE PERSON", "other": "WIN {count} SIPS TO GIVE PEOPLE"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anybody wey no fit think of another one, or repeat one, finish im drink"
   },
@@ -38684,6 +40128,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Zakręć butelką",
     "rewardShop_playTime": "Czas gry",
     "rewardShop_features": "Funkcje",
+    "gameStats_progress": "Postępy w grze",
+    "gameStats_activity": "Ile czasu spędzam na grze?",
+    "gameStats_time": "Czas",
+    "gameStats_totalTime": "Łączny czas",
+    "gameStats_prompts": "Pytania i wyzwania",
+    "gameStats_gamesAndSpins": "Gry i zakręcenia",
+    "gameStats_boardSpaces": "Pola na planszy",
+    "gameStats_group": "Moja grupa",
+    "gameStats_groupSize": "Wielkość grupy",
+    "gameStats_groupPlayers": "Z kim grasz?",
+    "gameStats_averagePlayers": "Średnia liczba graczy",
+    "gameStats_noData": "Brak danych",
+    "gameStats_versusDraws": "Losowania Versus",
+    "gameStats_versusMatches": "Gry według trybu Versus",
+    "gameStats_trackingNotice": "Nowe liczniki działają od tej aktualizacji.",
+    "gameStats_spins": "Zakręcenia",
+    "rouletteModeForFun": "Dla zabawy",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Odkryj wszystkie podpowiedzi związane z piciem.",
     if (includesDrinkingPrompts)
@@ -38749,6 +40210,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "many": "WYGRYWA {count} ŁYKÓW DO ROZDANIA",
         "other": "WYGRYWA {count} ŁYKU DO ROZDANIA"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Kieliszki",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kto nie potrafi podać kolejnego albo się powtórzy, dopija swój napój"
   },
@@ -39189,6 +40652,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "بوتل وڅرخوئ",
     "rewardShop_playTime": "د لوبې وخت",
     "rewardShop_features": "ځانګړنې",
+    "gameStats_progress": "د لوبې پرمختګ",
+    "gameStats_activity": "ما څومره لوبه کړې؟",
+    "gameStats_time": "وخت",
+    "gameStats_totalTime": "ټول وخت",
+    "gameStats_prompts": "پوښتنې او ننګونې",
+    "gameStats_gamesAndSpins": "لوبې او څرخونه",
+    "gameStats_boardSpaces": "د تختې خانې",
+    "gameStats_group": "زما ډله",
+    "gameStats_groupSize": "د ډلې اندازه",
+    "gameStats_groupPlayers": "له چا سره لوبې کوې؟",
+    "gameStats_averagePlayers": "د لوبغاړو منځنی شمېر",
+    "gameStats_noData": "تر اوسه معلومات نشته",
+    "gameStats_versusDraws": "د Versus پچې اچونې",
+    "gameStats_versusMatches": "د Versus د بڼې له مخې لوبې",
+    "gameStats_trackingNotice": "نوي شمېرونکي له دې اوسمهالولو څخه معلومات ثبتوي.",
+    "gameStats_spins": "څرخونه",
+    "rouletteModeForFun": "د ساتېرۍ لپاره",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "د څښاک هر وړاندیز ومومئ.",
     if (includesDrinkingPrompts)
@@ -39241,6 +40721,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "د ورکولو لپاره ۱ ګیلاس ګټي", "other": "د ورکولو لپاره {count} ګیلاسونه ګټي"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "د ورکولو لپاره ۱ غوړپ ګټي", "other": "د ورکولو لپاره {count} غوړپونه ګټي"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "کوچني جامونه",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "څوک چې ونه پوهېږي یا تکرار وکړي، خپل ګیلاس دې خلاص کړي"
   },
@@ -39678,6 +41160,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Jogo da garrafa",
     "rewardShop_playTime": "Tempo de jogo",
     "rewardShop_features": "Funcionalidades",
+    "gameStats_progress": "Progresso do jogo",
+    "gameStats_activity": "Quanto joguei?",
+    "gameStats_time": "Tempo",
+    "gameStats_totalTime": "Tempo total",
+    "gameStats_prompts": "Perguntas e desafios",
+    "gameStats_gamesAndSpins": "Partidas e giros",
+    "gameStats_boardSpaces": "Casas do tabuleiro",
+    "gameStats_group": "O meu grupo",
+    "gameStats_groupSize": "Tamanho do grupo",
+    "gameStats_groupPlayers": "Com quem jogas?",
+    "gameStats_averagePlayers": "Média de jogadores",
+    "gameStats_noData": "Ainda sem dados",
+    "gameStats_versusDraws": "Gerações de Versus",
+    "gameStats_versusMatches": "Partidas por modo de Versus",
+    "gameStats_trackingNotice": "Os novos contadores são registados a partir desta atualização.",
+    "gameStats_spins": "Giros",
+    "rouletteModeForFun": "Por diversão",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descubra todas as instruções para beber.",
     if (includesDrinkingPrompts)
@@ -39728,6 +41227,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "GANHA 1 COPO PARA DISTRIBUIR", "other": "GANHA {count} COPOS PARA DISTRIBUIR"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "GANHA 1 GOLE PARA DISTRIBUIR", "other": "GANHA {count} GOLES PARA DISTRIBUIR"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quem não souber ou repetir acaba o copo"
   },
@@ -40298,6 +41799,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Botellata muyuchiy",
     "rewardShop_playTime": "Pukllana pacha",
     "rewardShop_features": "Ruwanakuna",
+    "gameStats_progress": "Pukllaypa ñawpaqman riynin",
+    "gameStats_activity": "Haykhatam pukllarqani?",
+    "gameStats_time": "Pacha",
+    "gameStats_totalTime": "Llapan pacha",
+    "gameStats_prompts": "Tapukuykuna hinaspa atipanakuykuna",
+    "gameStats_gamesAndSpins": "Pukllaykuna hinaspa muyuykuna",
+    "gameStats_boardSpaces": "Tablapi tawa kʼuchukuna",
+    "gameStats_group": "Huñuymi",
+    "gameStats_groupSize": "Huñupa sayaynin",
+    "gameStats_groupPlayers": "Piwantaq pukllanki?",
+    "gameStats_averagePlayers": "Pukllaqkunapa chawpi yupaynin",
+    "gameStats_noData": "Manaraq willakuy kanchu",
+    "gameStats_versusDraws": "Versus sortiyukuna",
+    "gameStats_versusMatches": "Versus nisqapa sapa rikchʼayninpi pukllaykuna",
+    "gameStats_trackingNotice": "Musuq yupaqkuna kay musuqyachiymantapacha qillqanku.",
+    "gameStats_spins": "Muyuykuna",
+    "rouletteModeForFun": "Kusikunaypaq",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Sapa upyanapaq tapukuyta tariy.",
     if (includesDrinkingPrompts)
@@ -40350,6 +41868,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "RAQINAPAQ 1 QIRUTA ATIPAY", "other": "RAQINAPAQ {count} QIRUTA ATIPAY"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "RAQINAPAQ 1 UPYAYCHATA ATIPAY", "other": "RAQINAPAQ {count} UPYAYCHATA ATIPAY"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Uchuy vasokuna",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Mana musuq kutichiyta yuyariq utaq kutichiyta kutipaqqa upyananta tukuchun."
   },
@@ -40798,6 +42318,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Far girar la buttiglia",
     "rewardShop_playTime": "Temp da gieu",
     "rewardShop_features": "Funcziuns",
+    "gameStats_progress": "Progress dal gieu",
+    "gameStats_activity": "Quant hai jau dà giug?",
+    "gameStats_time": "Temp",
+    "gameStats_totalTime": "Temp total",
+    "gameStats_prompts": "Dumondas e sfidas",
+    "gameStats_gamesAndSpins": "Partidas e rotaziuns",
+    "gameStats_boardSpaces": "Champs sin la tavla",
+    "gameStats_group": "Mia gruppa",
+    "gameStats_groupSize": "Grondezza da la gruppa",
+    "gameStats_groupPlayers": "Cun tgi giogas ti?",
+    "gameStats_averagePlayers": "Dumber mesaun da giugaders",
+    "gameStats_noData": "Anc naginas datas",
+    "gameStats_versusDraws": "Tratgas da la sort Versus",
+    "gameStats_versusMatches": "Partidas tenor modus Versus",
+    "gameStats_trackingNotice": "Ils novs dumbraders registreschan las datas a partir da questa actualisaziun.",
+    "gameStats_spins": "Rotaziuns",
+    "rouletteModeForFun": "Per divertiment",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Scuvra tut las sfidas da baiver.",
     if (includesDrinkingPrompts)
@@ -40850,6 +42387,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "GUDOGNA 1 MAGIEL DA REPARTIR", "other": "GUDOGNA {count} MAGIELS DA REPARTIR"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "GUDOGNA 1 SCHLUC DA REPARTIR", "other": "GUDOGNA {count} SCHLUCS DA REPARTIR"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Magiels pitschens",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Tgi che na sa betg ina resposta u repeta ina, baiva a fin sia bavronda."
   },
@@ -41298,6 +42837,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Învârte sticla",
     "rewardShop_playTime": "Timp de joc",
     "rewardShop_features": "Funcții",
+    "gameStats_progress": "Progres în joc",
+    "gameStats_activity": "Cât am jucat?",
+    "gameStats_time": "Timp",
+    "gameStats_totalTime": "Timp total",
+    "gameStats_prompts": "Întrebări și provocări",
+    "gameStats_gamesAndSpins": "Partide și rotiri",
+    "gameStats_boardSpaces": "Căsuțe pe tablă",
+    "gameStats_group": "Grupul meu",
+    "gameStats_groupSize": "Mărimea grupului",
+    "gameStats_groupPlayers": "Cu cine joci?",
+    "gameStats_averagePlayers": "Număr mediu de jucători",
+    "gameStats_noData": "Încă nu există date",
+    "gameStats_versusDraws": "Trageri la sorți Versus",
+    "gameStats_versusMatches": "Partide după modul Versus",
+    "gameStats_trackingNotice": "Noile contoare înregistrează date începând cu această actualizare.",
+    "gameStats_spins": "Rotiri",
+    "rouletteModeForFun": "De distracție",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descoperiți fiecare sugestie de băut.",
     if (includesDrinkingPrompts)
@@ -41358,6 +42914,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "few": "CÂȘTIGĂ {count} ÎNGHIȚITURI DE ÎMPĂRȚIT",
         "other": "CÂȘTIGĂ {count} DE ÎNGHIȚITURI DE ÎMPĂRȚIT"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shoturi",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Cine nu mai știe sau repetă ceva își golește paharul"
   },
@@ -41813,6 +43371,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Бутылочка",
     "rewardShop_playTime": "Время игры",
     "rewardShop_features": "Функции",
+    "gameStats_progress": "Прогресс в игре",
+    "gameStats_activity": "Сколько я играл?",
+    "gameStats_time": "Время",
+    "gameStats_totalTime": "Общее время",
+    "gameStats_prompts": "Вопросы и задания",
+    "gameStats_gamesAndSpins": "Игры и вращения",
+    "gameStats_boardSpaces": "Клетки на поле",
+    "gameStats_group": "Моя группа",
+    "gameStats_groupSize": "Размер группы",
+    "gameStats_groupPlayers": "С кем ты играешь?",
+    "gameStats_averagePlayers": "Среднее число игроков",
+    "gameStats_noData": "Пока нет данных",
+    "gameStats_versusDraws": "Жеребьёвки Versus",
+    "gameStats_versusMatches": "Игры по режимам Versus",
+    "gameStats_trackingNotice": "Новые счётчики ведут учёт с этого обновления.",
+    "gameStats_spins": "Вращения",
+    "rouletteModeForFun": "Для развлечения",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Откройте для себя все подсказки о питье.",
     if (includesDrinkingPrompts)
@@ -41883,6 +43458,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "many": "ПОЛУЧАЕТ {count} ГЛОТКОВ ДЛЯ РАСПРЕДЕЛЕНИЯ",
         "other": "ПОЛУЧАЕТ {count} ГЛОТКА ДЛЯ РАСПРЕДЕЛЕНИЯ"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Шоты",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Кто не сможет продолжить или повторится, допивает до дна"
   },
@@ -42329,6 +43906,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Zengurutsa icupa",
     "rewardShop_playTime": "Igihe cyo gukina",
     "rewardShop_features": "Ibiranga umukino",
+    "gameStats_progress": "Aho umukino ugeze",
+    "gameStats_activity": "Nakinnye bingana iki?",
+    "gameStats_time": "Igihe",
+    "gameStats_totalTime": "Igihe cyose",
+    "gameStats_prompts": "Ibibazo n’imbogamizi",
+    "gameStats_gamesAndSpins": "Imikino no kuzungurutsa",
+    "gameStats_boardSpaces": "Utuzu two ku kibaho",
+    "gameStats_group": "Itsinda ryanjye",
+    "gameStats_groupSize": "Ingano y’itsinda",
+    "gameStats_groupPlayers": "Ukina na nde?",
+    "gameStats_averagePlayers": "Impuzandengo y’abakinnyi",
+    "gameStats_noData": "Nta makuru arimo",
+    "gameStats_versusDraws": "Tombola za Versus",
+    "gameStats_versusMatches": "Imikino kuri buri buryo bwa Versus",
+    "gameStats_trackingNotice": "Mubazi nshya zitangira kubika amakuru guhera kuri iri vugurura.",
+    "gameStats_spins": "Kuzungurutsa",
+    "rouletteModeForFun": "Kwinezeza",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Menya buri kibazo cyo kunywa.",
     if (includesDrinkingPrompts)
@@ -42381,6 +43975,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ATSINDIRA IKIRAHURE 1 CYO GUTANGA", "other": "ATSINDIRA IBIRAHURE {count} BYO GUTANGA"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ATSINDIRA AGATAMA 1 KO GUTANGA", "other": "ATSINDIRA UDUTAMA {count} TWO GUTANGA"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Uturahuri tw’inzoga",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Utabona ikindi cyangwa usubiramo icyavuzwe arangize icyo anywa"
   },
@@ -42820,6 +44416,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "بوتل ڦيرايو",
     "rewardShop_playTime": "راند جو وقت",
     "rewardShop_features": "خاصيتون",
+    "gameStats_progress": "راند جي اڳڀرائي",
+    "gameStats_activity": "مون ڪيترو کيڏيو آهي؟",
+    "gameStats_time": "وقت",
+    "gameStats_totalTime": "ڪل وقت",
+    "gameStats_prompts": "سوال ۽ چئلينج",
+    "gameStats_gamesAndSpins": "رانديون ۽ ڦيرا",
+    "gameStats_boardSpaces": "بورڊ جا خانا",
+    "gameStats_group": "منهنجو گروپ",
+    "gameStats_groupSize": "گروپ جي ماپ",
+    "gameStats_groupPlayers": "توهان ڪنهن سان کيڏو ٿا؟",
+    "gameStats_averagePlayers": "رانديگرن جو سراسري انگ",
+    "gameStats_noData": "اڃا ڪا ڊيٽا ناهي",
+    "gameStats_versusDraws": "Versus جون قرعه اندازيون",
+    "gameStats_versusMatches": "Versus جي موڊ موجب رانديون",
+    "gameStats_trackingNotice": "نوان ڳڻپيندڙ هن اپڊيٽ کان ڊيٽا درج ڪندا.",
+    "gameStats_spins": "ڦيرا",
+    "rouletteModeForFun": "وندر لاءِ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "هر پيئڻ جي تڪليف کي دريافت ڪريو.",
     if (includesDrinkingPrompts)
@@ -42872,6 +44485,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ورهاڻ لاءِ 1 گلاس کٽو", "other": "ورهاڻ لاءِ {count} گلاس کٽو"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ورهاڻ لاءِ 1 ڍڪ کٽو", "other": "ورهاڻ لاءِ {count} ڍڪ کٽو"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "شاٽس",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "جنهن کي نئون جواب نه سُجهي يا جواب ورجائي، پنهنجو ڊرنڪ ختم ڪري"
   },
@@ -43323,6 +44938,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_playTime": "ၶၢဝ်းယၢမ်းလဵၼ်ႈ",
     "rewardShop_reorderPlayers": "ၶိုၼ်းၶပ်ႉၽူႈလဵၼ်ႈ",
     "rewardShop_statistics": "ၶေႃႈမုၼ်းတူဝ်ၼပ်ႉၵဵမ်း",
+    "gameStats_progress": "လွင်ႈၶိုၼ်ႈယႂ်ႇၵဵမ်း",
+    "gameStats_activity": "ၵဝ်လဵၼ်ႈမႃးၵႃႈႁိုဝ်ယဝ်ႉ?",
+    "gameStats_time": "ၶၢဝ်းယၢမ်း",
+    "gameStats_totalTime": "ၶၢဝ်းယၢမ်းတင်းမူတ်း",
+    "gameStats_prompts": "ၶေႃႈထၢမ်လႄႈ လွင်ႈၶဵင်ႇတႃႉ",
+    "gameStats_gamesAndSpins": "ၵဵမ်းလႄႈ ပွၵ်ႈပၼ်ႇ",
+    "gameStats_boardSpaces": "လွၵ်းၼိူဝ်ပႅၼ်ႈ",
+    "gameStats_group": "ၸုမ်းၵဝ်",
+    "gameStats_groupSize": "တၢင်းယႂ်ႇၸုမ်း",
+    "gameStats_groupPlayers": "သူလဵၼ်ႈၸွမ်းၽႂ်?",
+    "gameStats_averagePlayers": "တူဝ်ၼပ်ႉၽူႈလဵၼ်ႈတၢၼ်ႇပၢၼ်ႇ",
+    "gameStats_noData": "ပႆႇမီးၶေႃႈမုၼ်း",
+    "gameStats_versusDraws": "လွင်ႈၸၼ်သလၢၵ်ႈ Versus",
+    "gameStats_versusMatches": "ၵဵမ်းၸွမ်းပိူင် Versus",
+    "gameStats_trackingNotice": "တူဝ်ၼပ်ႉမႂ်ႇတႄႇမၢႆတွင်းတီႈၵၢၼ်မႄးမႂ်ႇၼႆႉ။",
+    "gameStats_spins": "ပွၵ်ႈပၼ်ႇ",
+    "rouletteModeForFun": "တႃႇမူၼ်ႈသိူဝ်း",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ၶူၼ်ႉႁႃ ၶေႃႈသင်ႇၵိၼ်ၵူႈဢၼ်။",
     if (includesDrinkingPrompts)
@@ -43375,6 +45007,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ပေႉ 1 ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ", "other": "ပေႉ {count} ၵွၵ်း တႃႇပၼ်ပိူၼ်ႈ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ပေႉ 1 ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ", "other": "ပေႉ {count} ဢိုၵ်ႉ တႃႇပၼ်ပိူၼ်ႈ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "လဝ်ႈၵွၵ်းလဵၵ်ႉ",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ၽႂ်ဢမ်ႇဝူၼ်ႉဢွၵ်ႇ ဢမ်ႇၼၼ်လၢတ်ႈထပ်း ၵိၼ်ၼႂ်းၵွၵ်းႁႂ်ႈသဵင်ႈ"
   },
@@ -43823,6 +45457,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "බෝතලය කරකවන්න",
     "rewardShop_playTime": "ක්‍රීඩා කළ කාලය",
     "rewardShop_features": "විශේෂාංග",
+    "gameStats_progress": "ක්‍රීඩාවේ ප්‍රගතිය",
+    "gameStats_activity": "මම කොපමණ ක්‍රීඩා කළාද?",
+    "gameStats_time": "කාලය",
+    "gameStats_totalTime": "මුළු කාලය",
+    "gameStats_prompts": "ප්‍රශ්න සහ අභියෝග",
+    "gameStats_gamesAndSpins": "ක්‍රීඩා සහ කැරකුම්",
+    "gameStats_boardSpaces": "පුවරුවේ කොටු",
+    "gameStats_group": "මගේ කණ්ඩායම",
+    "gameStats_groupSize": "කණ්ඩායමේ ප්‍රමාණය",
+    "gameStats_groupPlayers": "ඔබ ක්‍රීඩා කරන්නේ කා සමඟද?",
+    "gameStats_averagePlayers": "සාමාන්‍ය ක්‍රීඩක සංඛ්‍යාව",
+    "gameStats_noData": "තවම දත්ත නැත",
+    "gameStats_versusDraws": "Versus කුසපත් ඇදීම්",
+    "gameStats_versusMatches": "Versus මාදිලිය අනුව ක්‍රීඩා",
+    "gameStats_trackingNotice": "නව ගණක මෙම යාවත්කාලීනයේ සිට දත්ත සටහන් කරයි.",
+    "gameStats_spins": "කැරකුම්",
+    "rouletteModeForFun": "විනෝදයට",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "සෑම බීම ප්‍රමාදයක්ම සොයා ගන්න.",
     if (includesDrinkingPrompts)
@@ -43875,6 +45526,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "බෙදන්න වීදුරුවක් 1 දිනයි", "other": "බෙදන්න වීදුරු {count} දිනයි"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "බෙදන්න උගුරක් 1 දිනයි", "other": "බෙදන්න උගුරු {count} දිනයි"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ෂොට්",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "අලුත් එකක් කියන්න බැරි වුණොත් හෝ නැවත කිව්වොත් තමන්ගේ වීදුරුව ඉවර කරන්න"
   },
@@ -44319,6 +45972,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Roztočiť fľašu",
     "rewardShop_playTime": "Čas hrania",
     "rewardShop_features": "Funkcie",
+    "gameStats_progress": "Postup v hre",
+    "gameStats_activity": "Koľko mám odohrané?",
+    "gameStats_time": "Čas",
+    "gameStats_totalTime": "Celkový čas",
+    "gameStats_prompts": "Otázky a výzvy",
+    "gameStats_gamesAndSpins": "Hry a zatočenia",
+    "gameStats_boardSpaces": "Políčka na doske",
+    "gameStats_group": "Moja skupina",
+    "gameStats_groupSize": "Veľkosť skupiny",
+    "gameStats_groupPlayers": "S kým hráš?",
+    "gameStats_averagePlayers": "Priemerný počet hráčov",
+    "gameStats_noData": "Zatiaľ žiadne údaje",
+    "gameStats_versusDraws": "Žrebovania Versus",
+    "gameStats_versusMatches": "Hry podľa režimu Versus",
+    "gameStats_trackingNotice": "Nové počítadlá zaznamenávajú údaje od tejto aktualizácie.",
+    "gameStats_spins": "Zatočenia",
+    "rouletteModeForFun": "Pre zábavu",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Objavte každú výzvu na pitie.",
     if (includesDrinkingPrompts)
@@ -44379,6 +46049,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "few": "VYHRÁVA {count} DÚŠKY NA ROZDANIE",
         "other": "VYHRÁVA {count} DÚŠKOV NA ROZDANIE"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Poldecáky",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kto si nespomenie na nič nové alebo niečo zopakuje, vypije pohár do dna"
   },
@@ -44828,6 +46500,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Zavrti steklenico",
     "rewardShop_playTime": "Čas igranja",
     "rewardShop_features": "Funkcije",
+    "gameStats_progress": "Napredek v igri",
+    "gameStats_activity": "Koliko sem igral?",
+    "gameStats_time": "Čas",
+    "gameStats_totalTime": "Skupni čas",
+    "gameStats_prompts": "Vprašanja in izzivi",
+    "gameStats_gamesAndSpins": "Igre in vrtljaji",
+    "gameStats_boardSpaces": "Polja na plošči",
+    "gameStats_group": "Moja skupina",
+    "gameStats_groupSize": "Velikost skupine",
+    "gameStats_groupPlayers": "S kom igraš?",
+    "gameStats_averagePlayers": "Povprečno število igralcev",
+    "gameStats_noData": "Še ni podatkov",
+    "gameStats_versusDraws": "Žrebanja Versus",
+    "gameStats_versusMatches": "Igre po načinu Versus",
+    "gameStats_trackingNotice": "Novi števci beležijo podatke od te posodobitve dalje.",
+    "gameStats_spins": "Vrtljaji",
+    "rouletteModeForFun": "Za zabavo",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Odkrijte vsak poziv za pitje.",
     if (includesDrinkingPrompts)
@@ -44900,6 +46589,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "few": "OSVOJI {count} POŽIRKE ZA RAZDELITEV",
         "other": "OSVOJI {count} POŽIRKOV ZA RAZDELITEV"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Šilca",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kdor se ne spomni novega odgovora ali ponovi že povedano, izprazni kozarec"
   },
@@ -45363,6 +47054,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Wareeji dhalada",
     "rewardShop_playTime": "Waqtiga ciyaarta",
     "rewardShop_features": "Astaamaha",
+    "gameStats_progress": "Horumarka ciyaarta",
+    "gameStats_activity": "Intee baan ciyaaray?",
+    "gameStats_time": "Waqtiga",
+    "gameStats_totalTime": "Wadarta waqtiga",
+    "gameStats_prompts": "Su’aalo iyo caqabado",
+    "gameStats_gamesAndSpins": "Ciyaaro iyo wareejinno",
+    "gameStats_boardSpaces": "Godadka looxa",
+    "gameStats_group": "Kooxdayda",
+    "gameStats_groupSize": "Tirada kooxda",
+    "gameStats_groupPlayers": "Yaad la ciyaartaa?",
+    "gameStats_averagePlayers": "Celceliska tirada ciyaartoyda",
+    "gameStats_noData": "Weli xog ma jirto",
+    "gameStats_versusDraws": "Bakhtiyaa-nasiibka Versus",
+    "gameStats_versusMatches": "Ciyaaraha hab kasta oo Versus ah",
+    "gameStats_trackingNotice": "Tiriyeyaasha cusub waxay bilaabaan diiwaangelinta xogta laga bilaabo cusboonaysiintan.",
+    "gameStats_spins": "Wareejinno",
+    "rouletteModeForFun": "Madadaalo",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Soo ogow degdeg kasta oo cabitaan ah.",
     if (includesDrinkingPrompts)
@@ -45415,6 +47123,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "KU GUULAYSO 1 KOOB OO AAD BIXISO", "other": "KU GUULAYSO {count} KOOB OO AAD BIXISO"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "KU GUULAYSO 1 KABASHO OO AAD BIXISO", "other": "KU GUULAYSO {count} KABASHO OO AAD BIXISO"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Koobab yaryar",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Qofkii wax kale waaya ama wax hore loo sheegay ku celceliya, cabitaankiisa ha dhammeeyo"
   },
@@ -45862,6 +47572,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Rrotullo shishen",
     "rewardShop_playTime": "Koha e lojës",
     "rewardShop_features": "Funksionet",
+    "gameStats_progress": "Ecuria e lojës",
+    "gameStats_activity": "Sa kam luajtur?",
+    "gameStats_time": "Koha",
+    "gameStats_totalTime": "Koha gjithsej",
+    "gameStats_prompts": "Pyetje dhe sfida",
+    "gameStats_gamesAndSpins": "Lojëra dhe rrotullime",
+    "gameStats_boardSpaces": "Kutizat në tabelë",
+    "gameStats_group": "Grupi im",
+    "gameStats_groupSize": "Madhësia e grupit",
+    "gameStats_groupPlayers": "Me kë luan?",
+    "gameStats_averagePlayers": "Numri mesatar i lojtarëve",
+    "gameStats_noData": "Ende pa të dhëna",
+    "gameStats_versusDraws": "Hedhjet e shortit në Versus",
+    "gameStats_versusMatches": "Lojërat sipas mënyrës Versus",
+    "gameStats_trackingNotice": "Numëruesit e rinj regjistrojnë të dhëna nga ky përditësim e tutje.",
+    "gameStats_spins": "Rrotullime",
+    "rouletteModeForFun": "Për argëtim",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Zbuloni çdo kërkesë për pije.",
     if (includesDrinkingPrompts)
@@ -45914,6 +47641,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "FITON 1 GOTË PËR TA SHPËRNDARË", "other": "FITON {count} GOTA PËR T’I SHPËRNDARË"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "FITON 1 GLLËNJKË PËR TA SHPËRNDARË", "other": "FITON {count} GLLËNJKA PËR T’I SHPËRNDARË"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Gota të vogla",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kush ngec ose përsërit, mbaron gotën."
   },
@@ -46357,6 +48086,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Заврти флашу",
     "rewardShop_playTime": "Време играња",
     "rewardShop_features": "Функције",
+    "gameStats_progress": "Напредак у игри",
+    "gameStats_activity": "Колико сам играо?",
+    "gameStats_time": "Време",
+    "gameStats_totalTime": "Укупно време",
+    "gameStats_prompts": "Питања и изазови",
+    "gameStats_gamesAndSpins": "Игре и окретања",
+    "gameStats_boardSpaces": "Поља на табли",
+    "gameStats_group": "Моја група",
+    "gameStats_groupSize": "Величина групе",
+    "gameStats_groupPlayers": "С ким играш?",
+    "gameStats_averagePlayers": "Просечан број играча",
+    "gameStats_noData": "Још нема података",
+    "gameStats_versusDraws": "Извлачења за Versus",
+    "gameStats_versusMatches": "Игре по режиму Versus",
+    "gameStats_trackingNotice": "Нови бројачи бележе податке од овог ажурирања.",
+    "gameStats_spins": "Окретања",
+    "rouletteModeForFun": "За забаву",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Откријте сваки упит за пиће.",
     if (includesDrinkingPrompts)
@@ -46417,6 +48163,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "few": "ОСВАЈА {count} ГУТЉАЈА ЗА ПОДЕЛУ",
         "other": "ОСВАЈА {count} ГУТЉАЈА ЗА ПОДЕЛУ"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Чашице",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ко не зна даље или понови нешто, испија чашу"
   },
@@ -46855,6 +48603,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Zavrti flašu",
     "rewardShop_playTime": "Vreme igranja",
     "rewardShop_features": "Funkcije",
+    "gameStats_progress": "Napredak u igri",
+    "gameStats_activity": "Koliko sam igrao?",
+    "gameStats_time": "Vreme",
+    "gameStats_totalTime": "Ukupno vreme",
+    "gameStats_prompts": "Pitanja i izazovi",
+    "gameStats_gamesAndSpins": "Igre i okretanja",
+    "gameStats_boardSpaces": "Polja na tabli",
+    "gameStats_group": "Moja grupa",
+    "gameStats_groupSize": "Veličina grupe",
+    "gameStats_groupPlayers": "S kim igraš?",
+    "gameStats_averagePlayers": "Prosečan broj igrača",
+    "gameStats_noData": "Još nema podataka",
+    "gameStats_versusDraws": "Izvlačenja za Versus",
+    "gameStats_versusMatches": "Igre po režimu Versus",
+    "gameStats_trackingNotice": "Novi brojači beleže podatke od ovog ažuriranja.",
+    "gameStats_spins": "Okretanja",
+    "rouletteModeForFun": "Za zabavu",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Otkrijte svaki upit za piće.",
     if (includesDrinkingPrompts)
@@ -46915,6 +48680,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "few": "OSVAJA {count} GUTLJAJA ZA PODELU",
         "other": "OSVAJA {count} GUTLJAJA ZA PODELU"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Čašice",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ko ne zna dalje ili ponovi nešto, ispija čašu"
   },
@@ -47354,6 +49121,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Snurra flaskan",
     "rewardShop_playTime": "Speltid",
     "rewardShop_features": "Funktioner",
+    "gameStats_progress": "Spelframsteg",
+    "gameStats_activity": "Hur mycket har jag spelat?",
+    "gameStats_time": "Tid",
+    "gameStats_totalTime": "Total tid",
+    "gameStats_prompts": "Frågor och utmaningar",
+    "gameStats_gamesAndSpins": "Spel och snurr",
+    "gameStats_boardSpaces": "Rutor på spelplanen",
+    "gameStats_group": "Min grupp",
+    "gameStats_groupSize": "Gruppstorlek",
+    "gameStats_groupPlayers": "Vem spelar du med?",
+    "gameStats_averagePlayers": "Genomsnittligt antal spelare",
+    "gameStats_noData": "Inga data än",
+    "gameStats_versusDraws": "Versus-lottningar",
+    "gameStats_versusMatches": "Spel per Versus-läge",
+    "gameStats_trackingNotice": "Nya räknare registreras från och med den här uppdateringen.",
+    "gameStats_spins": "Snurr",
+    "rouletteModeForFun": "På skoj",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Upptäck varje dricksuppmaning.",
     if (includesDrinkingPrompts)
@@ -47406,6 +49190,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "VINNER 1 GLAS ATT DELA UT", "other": "VINNER {count} GLAS ATT DELA UT"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "VINNER 1 KLUNK ATT DELA UT", "other": "VINNER {count} KLUNKAR ATT DELA UT"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Den som inte kommer på något eller upprepar ett sveper glaset"
   },
@@ -47858,6 +49644,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Zungusha chupa",
     "rewardShop_playTime": "Muda wa kucheza",
     "rewardShop_features": "Vipengele",
+    "gameStats_progress": "Maendeleo ya mchezo",
+    "gameStats_activity": "Nimecheza kiasi gani?",
+    "gameStats_time": "Muda",
+    "gameStats_totalTime": "Jumla ya muda",
+    "gameStats_prompts": "Maswali na changamoto",
+    "gameStats_gamesAndSpins": "Michezo na mizunguko",
+    "gameStats_boardSpaces": "Visanduku vya ubao",
+    "gameStats_group": "Kikundi changu",
+    "gameStats_groupSize": "Ukubwa wa kikundi",
+    "gameStats_groupPlayers": "Unacheza na nani?",
+    "gameStats_averagePlayers": "Wastani wa idadi ya wachezaji",
+    "gameStats_noData": "Bado hakuna data",
+    "gameStats_versusDraws": "Droo za Versus",
+    "gameStats_versusMatches": "Michezo kwa kila hali ya Versus",
+    "gameStats_trackingNotice": "Vihesabu vipya vinaanza kurekodi data kuanzia sasisho hili.",
+    "gameStats_spins": "Mizunguko",
+    "rouletteModeForFun": "Kwa burudani",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Gundua kila ombi la kunywa.",
     if (includesDrinkingPrompts)
@@ -47910,6 +49713,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ANASHINDA GLASI 1 YA KUTOA", "other": "ANASHINDA GLASI {count} ZA KUTOA"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ANASHINDA FUNDA 1 LA KUTOA", "other": "ANASHINDA MAFUNDA {count} YA KUTOA"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Glasi ndogo za pombe",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anayeshindwa kutaja mpya au akarudia, amalize kinywaji chake."
   },
@@ -48372,6 +50177,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "பாட்டிலைச் சுழற்றுக",
     "rewardShop_playTime": "விளையாடிய நேரம்",
     "rewardShop_features": "அம்சங்கள்",
+    "gameStats_progress": "விளையாட்டு முன்னேற்றம்",
+    "gameStats_activity": "நான் எவ்வளவு விளையாடினேன்?",
+    "gameStats_time": "நேரம்",
+    "gameStats_totalTime": "மொத்த நேரம்",
+    "gameStats_prompts": "கேள்விகளும் சவால்களும்",
+    "gameStats_gamesAndSpins": "விளையாட்டுகளும் சுழற்சிகளும்",
+    "gameStats_boardSpaces": "பலகையின் கட்டங்கள்",
+    "gameStats_group": "என் குழு",
+    "gameStats_groupSize": "குழுவின் அளவு",
+    "gameStats_groupPlayers": "யாருடன் விளையாடுகிறீர்கள்?",
+    "gameStats_averagePlayers": "சராசரி வீரர் எண்ணிக்கை",
+    "gameStats_noData": "இன்னும் தரவு இல்லை",
+    "gameStats_versusDraws": "Versus குலுக்கல்கள்",
+    "gameStats_versusMatches": "Versus முறைப்படி விளையாட்டுகள்",
+    "gameStats_trackingNotice": "புதிய எண்ணிகள் இந்தப் புதுப்பிப்பிலிருந்து தரவைப் பதிவு செய்கின்றன.",
+    "gameStats_spins": "சுழற்சிகள்",
+    "rouletteModeForFun": "பொழுதுபோக்காக",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ஒவ்வொரு குடிப்பழக்கத்தையும் கண்டறியவும்.",
     if (includesDrinkingPrompts)
@@ -48424,6 +50246,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "பகிர 1 கண்ணாடி வெல்", "other": "பகிர {count} கண்ணாடிகள் வெல்"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "பகிர 1 மிடறு வெல்", "other": "பகிர {count} மிடறுகள் வெல்"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ஷாட்கள்",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "புதிதாக ஒன்றை சொல்ல முடியாவிட்டாலும் அல்லது மீண்டும் சொன்னாலும், தங்கள் கோப்பையை முழுவதும் குடிக்க வேண்டும்"
   },
@@ -48874,6 +50698,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "సీసాను తిప్పండి",
     "rewardShop_playTime": "ఆడిన సమయం",
     "rewardShop_features": "సదుపాయాలు",
+    "gameStats_progress": "ఆట పురోగతి",
+    "gameStats_activity": "నేను ఎంత ఆడాను?",
+    "gameStats_time": "సమయం",
+    "gameStats_totalTime": "మొత్తం సమయం",
+    "gameStats_prompts": "ప్రశ్నలు, సవాళ్లు",
+    "gameStats_gamesAndSpins": "ఆటలు, స్పిన్‌లు",
+    "gameStats_boardSpaces": "బోర్డుపై గడులు",
+    "gameStats_group": "నా బృందం",
+    "gameStats_groupSize": "బృందం పరిమాణం",
+    "gameStats_groupPlayers": "మీరు ఎవరితో ఆడతారు?",
+    "gameStats_averagePlayers": "ఆటగాళ్ల సగటు సంఖ్య",
+    "gameStats_noData": "ఇంకా డేటా లేదు",
+    "gameStats_versusDraws": "Versus డ్రాలు",
+    "gameStats_versusMatches": "Versus మోడ్ వారీగా ఆటలు",
+    "gameStats_trackingNotice": "కొత్త కౌంటర్లు ఈ అప్‌డేట్ నుంచి డేటాను నమోదు చేస్తాయి.",
+    "gameStats_spins": "స్పిన్‌లు",
+    "rouletteModeForFun": "సరదా కోసం",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ప్రతి మద్యపాన ప్రాంప్ట్‌ను కనుగొనండి.",
     if (includesDrinkingPrompts)
@@ -48926,6 +50767,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "పంచడానికి 1 గ్లాసు గెలుచుకో", "other": "పంచడానికి {count} గ్లాసులు గెలుచుకో"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "పంచడానికి 1 గుటక గెలుచుకో", "other": "పంచడానికి {count} గుటకలు గెలుచుకో"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "షాట్లు",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "కొత్తది చెప్పలేకపోయినా లేదా మళ్లీ చెప్పినా, తమ గ్లాస్ మొత్తం తాగాలి"
   },
@@ -49379,6 +51222,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Шишаро чархонед",
     "rewardShop_playTime": "Вақти бозӣ",
     "rewardShop_features": "Имконот",
+    "gameStats_progress": "Пешрафти бозӣ",
+    "gameStats_activity": "Чӣ қадар бозӣ кардам?",
+    "gameStats_time": "Вақт",
+    "gameStats_totalTime": "Вақти умумӣ",
+    "gameStats_prompts": "Саволҳо ва супоришҳо",
+    "gameStats_gamesAndSpins": "Бозиҳо ва чархишҳо",
+    "gameStats_boardSpaces": "Хонаҳои тахта",
+    "gameStats_group": "Гурӯҳи ман",
+    "gameStats_groupSize": "Андозаи гурӯҳ",
+    "gameStats_groupPlayers": "Бо кӣ бозӣ мекунӣ?",
+    "gameStats_averagePlayers": "Шумораи миёнаи бозигарон",
+    "gameStats_noData": "Ҳоло маълумот нест",
+    "gameStats_versusDraws": "Қуръакашиҳои Versus",
+    "gameStats_versusMatches": "Бозиҳо аз рӯи реҷаи Versus",
+    "gameStats_trackingNotice": "Ҳисобкунакҳои нав аз ин навсозӣ маълумотро сабт мекунанд.",
+    "gameStats_spins": "Чархишҳо",
+    "rouletteModeForFun": "Барои фароғат",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ҳар як пешниҳоди нӯшокиро кашф кунед.",
     if (includesDrinkingPrompts)
@@ -49431,6 +51291,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "1 ИСТАКОН БАРОИ ТАҚСИМ БУРДӢ", "other": "{count} ИСТАКОН БАРОИ ТАҚСИМ БУРДӢ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "1 ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ", "other": "{count} ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Қадаҳҳо",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Касе, ки дигар чизе ба ёдаш наояд ё ҷавобро такрор кунад, нӯшокиашро то охир менӯшад"
   },
@@ -49864,6 +51726,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "หมุนขวด",
     "rewardShop_playTime": "เวลาเล่น",
     "rewardShop_features": "ฟีเจอร์",
+    "gameStats_progress": "ความคืบหน้าของเกม",
+    "gameStats_activity": "ฉันเล่นไปเท่าไหร่แล้ว?",
+    "gameStats_time": "เวลา",
+    "gameStats_totalTime": "เวลารวม",
+    "gameStats_prompts": "คำถามและคำท้า",
+    "gameStats_gamesAndSpins": "เกมและการหมุน",
+    "gameStats_boardSpaces": "ช่องบนกระดาน",
+    "gameStats_group": "กลุ่มของฉัน",
+    "gameStats_groupSize": "ขนาดกลุ่ม",
+    "gameStats_groupPlayers": "คุณเล่นกับใคร?",
+    "gameStats_averagePlayers": "จำนวนผู้เล่นเฉลี่ย",
+    "gameStats_noData": "ยังไม่มีข้อมูล",
+    "gameStats_versusDraws": "จำนวนครั้งที่สุ่ม Versus",
+    "gameStats_versusMatches": "จำนวนเกมแยกตามโหมด Versus",
+    "gameStats_trackingNotice": "ตัวนับใหม่เริ่มบันทึกข้อมูลตั้งแต่การอัปเดตนี้",
+    "gameStats_spins": "จำนวนครั้งที่หมุน",
+    "rouletteModeForFun": "เล่นสนุก ๆ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ค้นพบทุกเครื่องดื่ม",
     if (includesDrinkingPrompts)
@@ -49916,6 +51795,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ชนะ 1 แก้วเพื่อแจก", "other": "ชนะ {count} แก้วเพื่อแจก"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ชนะ 1 อึกเพื่อแจก", "other": "ชนะ {count} อึกเพื่อแจก"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ช็อต",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ใครคิดไม่ออกหรือพูดซ้ำ ต้องดื่มให้หมดแก้ว"
   },
@@ -50341,6 +52222,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "ጠርሙዝ ኣዙር",
     "rewardShop_playTime": "ግዜ ጸወታ",
     "rewardShop_features": "ተግባራት",
+    "gameStats_progress": "ምዕባለ ጸወታ",
+    "gameStats_activity": "ክንደይ ተጻዊተ?",
+    "gameStats_time": "ግዜ",
+    "gameStats_totalTime": "ጠቕላላ ግዜ",
+    "gameStats_prompts": "ሕቶታትን ብድሆታትን",
+    "gameStats_gamesAndSpins": "ጸወታታትን ምዝዋራትን",
+    "gameStats_boardSpaces": "ሳጹናት ሰሌዳ",
+    "gameStats_group": "ጉጅለይ",
+    "gameStats_groupSize": "ዓቐን ጉጅለ",
+    "gameStats_groupPlayers": "ምስ መን ትጻወት?",
+    "gameStats_averagePlayers": "ማእከላይ ብዝሒ ተጻወትቲ",
+    "gameStats_noData": "ገና ሓበሬታ የለን",
+    "gameStats_versusDraws": "ዕጫታት Versus",
+    "gameStats_versusMatches": "ጸወታታት ብዓይነት Versus",
+    "gameStats_trackingNotice": "እቶም ሓደስቲ ቆጸርቲ ካብዚ ምሕዳስ ጀሚሮም ይምዝግቡ።",
+    "gameStats_spins": "ምዝዋራት",
+    "rouletteModeForFun": "ንመዘናግዒ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ነፍሲ ወከፍ ናይ መስተ ምልክት ርኸብ።",
     if (includesDrinkingPrompts)
@@ -50393,6 +52291,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "1 ብርጭቆ ንምዕዳል ይዕወት", "other": "{count} ብርጭቆ ንምዕዳል ይዕወት"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "1 ምጥጣይ ንምዕዳል ይዕወት", "other": "{count} ምጥጣይ ንምዕዳል ይዕወት"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "ንኣሽቱ ብርጭቆታት",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "መልሲ ዝሰኣነ ወይ ዝደገመ መስተኡ ይወድእ"
   },
@@ -50834,6 +52734,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Çüýşäni aýla",
     "rewardShop_playTime": "Oýun wagty",
     "rewardShop_features": "Aýratynlyklar",
+    "gameStats_progress": "Oýnuň gidişi",
+    "gameStats_activity": "Näçe oýnadym?",
+    "gameStats_time": "Wagt",
+    "gameStats_totalTime": "Umumy wagt",
+    "gameStats_prompts": "Soraglar we ýumuşlar",
+    "gameStats_gamesAndSpins": "Oýunlar we aýlawlar",
+    "gameStats_boardSpaces": "Tagtadaky öýjükler",
+    "gameStats_group": "Toparym",
+    "gameStats_groupSize": "Toparyň ululygy",
+    "gameStats_groupPlayers": "Kim bilen oýnaýarsyň?",
+    "gameStats_averagePlayers": "Oýunçylaryň ortaça sany",
+    "gameStats_noData": "Entek maglumat ýok",
+    "gameStats_versusDraws": "Versus bijeleri",
+    "gameStats_versusMatches": "Versus tertibi boýunça oýunlar",
+    "gameStats_trackingNotice": "Täze hasaplaýjylar şu täzelenmeden başlap maglumatlary ýazga alýar.",
+    "gameStats_spins": "Aýlawlar",
+    "rouletteModeForFun": "Güýmenje üçin",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Her içgi islegini öwreniň.",
     if (includesDrinkingPrompts)
@@ -50886,6 +52803,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "PAÝLAMAK ÜÇIN 1 STAKAN UTÝAR", "other": "PAÝLAMAK ÜÇIN {count} STAKAN UTÝAR"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "PAÝLAMAK ÜÇIN 1 OWURT UTÝAR", "other": "PAÝLAMAK ÜÇIN {count} OWURT UTÝAR"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Bulgarçalar",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Bilmedik ýa-da gaýtalap aýdan adam stakanyny gutarsyn"
   },
@@ -51332,6 +53251,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Şişe çevirme",
     "rewardShop_playTime": "Oyun süresi",
     "rewardShop_features": "Özellikler",
+    "gameStats_progress": "Oyun ilerlemesi",
+    "gameStats_activity": "Ne kadar oynadım?",
+    "gameStats_time": "Süre",
+    "gameStats_totalTime": "Toplam süre",
+    "gameStats_prompts": "Sorular ve görevler",
+    "gameStats_gamesAndSpins": "Oyunlar ve çevirmeler",
+    "gameStats_boardSpaces": "Tahtadaki kareler",
+    "gameStats_group": "Grubum",
+    "gameStats_groupSize": "Grup büyüklüğü",
+    "gameStats_groupPlayers": "Kiminle oynuyorsun?",
+    "gameStats_averagePlayers": "Ortalama oyuncu sayısı",
+    "gameStats_noData": "Henüz veri yok",
+    "gameStats_versusDraws": "Versus kuraları",
+    "gameStats_versusMatches": "Versus moduna göre oyunlar",
+    "gameStats_trackingNotice": "Yeni sayaçlar bu güncellemeden itibaren veri kaydeder.",
+    "gameStats_spins": "Çevirmeler",
+    "rouletteModeForFun": "Eğlencesine",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Her içme isteğini keşfedin.",
     if (includesDrinkingPrompts)
@@ -51382,6 +53318,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "DAĞITMAK İÇİN 1 BARDAK KAZANIR", "other": "DAĞITMAK İÇİN {count} BARDAK KAZANIR"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "DAĞITMAK İÇİN 1 YUDUM KAZANIR", "other": "DAĞITMAK İÇİN {count} YUDUM KAZANIR"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Shotlar",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Bulamayan ya da tekrar eden içkisini bitirir."
   },
@@ -51832,6 +53770,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Крутити пляшку",
     "rewardShop_playTime": "Час гри",
     "rewardShop_features": "Функції",
+    "gameStats_progress": "Прогрес у грі",
+    "gameStats_activity": "Скільки я грав?",
+    "gameStats_time": "Час",
+    "gameStats_totalTime": "Загальний час",
+    "gameStats_prompts": "Запитання та завдання",
+    "gameStats_gamesAndSpins": "Ігри й обертання",
+    "gameStats_boardSpaces": "Клітинки на полі",
+    "gameStats_group": "Моя група",
+    "gameStats_groupSize": "Розмір групи",
+    "gameStats_groupPlayers": "З ким ти граєш?",
+    "gameStats_averagePlayers": "Середня кількість гравців",
+    "gameStats_noData": "Даних ще немає",
+    "gameStats_versusDraws": "Жеребкування Versus",
+    "gameStats_versusMatches": "Ігри за режимами Versus",
+    "gameStats_trackingNotice": "Нові лічильники ведуть облік із цього оновлення.",
+    "gameStats_spins": "Обертання",
+    "rouletteModeForFun": "Для розваги",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Відкрийте для себе кожну підказку щодо випивки.",
     if (includesDrinkingPrompts)
@@ -51902,6 +53857,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "many": "ОТРИМУЄ {count} КОВТКІВ ДЛЯ РОЗПОДІЛУ",
         "other": "ОТРИМУЄ {count} КОВТКА ДЛЯ РОЗПОДІЛУ"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Шоти",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Хто не зможе відповісти або повториться, допиває до дна"
   },
@@ -52348,6 +54305,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "بوتل گھمائیں",
     "rewardShop_playTime": "کھیلنے کا وقت",
     "rewardShop_features": "خصوصیات",
+    "gameStats_progress": "کھیل کی پیش رفت",
+    "gameStats_activity": "میں نے کتنا کھیلا ہے؟",
+    "gameStats_time": "وقت",
+    "gameStats_totalTime": "کل وقت",
+    "gameStats_prompts": "سوالات اور چیلنجز",
+    "gameStats_gamesAndSpins": "کھیل اور گھماؤ",
+    "gameStats_boardSpaces": "بورڈ کے خانے",
+    "gameStats_group": "میرا گروپ",
+    "gameStats_groupSize": "گروپ کا سائز",
+    "gameStats_groupPlayers": "آپ کس کے ساتھ کھیلتے ہیں؟",
+    "gameStats_averagePlayers": "کھلاڑیوں کی اوسط تعداد",
+    "gameStats_noData": "ابھی کوئی ڈیٹا نہیں",
+    "gameStats_versusDraws": "Versus کی قرعہ اندازیاں",
+    "gameStats_versusMatches": "Versus کے موڈ کے مطابق کھیل",
+    "gameStats_trackingNotice": "نئے کاؤنٹر اس اپ ڈیٹ سے ڈیٹا ریکارڈ کرنا شروع کرتے ہیں۔",
+    "gameStats_spins": "گھماؤ",
+    "rouletteModeForFun": "تفریح کے لیے",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ہر پینے کا اشارہ دریافت کریں۔",
     if (includesDrinkingPrompts)
@@ -52400,6 +54374,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "بانٹنے کے لیے 1 گلاس جیتا", "other": "بانٹنے کے لیے {count} گلاس جیتے"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "بانٹنے کے لیے 1 گھونٹ جیتا", "other": "بانٹنے کے لیے {count} گھونٹ جیتے"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "شاٹس",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "جسے کچھ نہ سوجھے یا بات دہرائے، اپنا ڈرنک ختم کرے"
   },
@@ -52856,6 +54832,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Shishani aylantirish",
     "rewardShop_playTime": "O‘yin vaqti",
     "rewardShop_features": "Funksiyalar",
+    "gameStats_progress": "O‘yin jarayoni",
+    "gameStats_activity": "Qancha o‘ynadim?",
+    "gameStats_time": "Vaqt",
+    "gameStats_totalTime": "Umumiy vaqt",
+    "gameStats_prompts": "Savollar va topshiriqlar",
+    "gameStats_gamesAndSpins": "O‘yinlar va aylantirishlar",
+    "gameStats_boardSpaces": "Taxtadagi kataklar",
+    "gameStats_group": "Guruhim",
+    "gameStats_groupSize": "Guruh kattaligi",
+    "gameStats_groupPlayers": "Kim bilan o‘ynaysan?",
+    "gameStats_averagePlayers": "O‘yinchilarning o‘rtacha soni",
+    "gameStats_noData": "Hali ma’lumot yo‘q",
+    "gameStats_versusDraws": "Versus qur’alari",
+    "gameStats_versusMatches": "Versus rejimi bo‘yicha o‘yinlar",
+    "gameStats_trackingNotice": "Yangi hisoblagichlar ushbu yangilanishdan boshlab ma’lumotlarni qayd etadi.",
+    "gameStats_spins": "Aylantirishlar",
+    "rouletteModeForFun": "Ko‘ngil uchun",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Har bir ichimlik taklifini bilib oling.",
     if (includesDrinkingPrompts)
@@ -52908,6 +54901,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "TARQATISH UCHUN 1 STAKAN YUTADI", "other": "TARQATISH UCHUN {count} STAKAN YUTADI"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "TARQATISH UCHUN 1 QULTUM YUTADI", "other": "TARQATISH UCHUN {count} QULTUM YUTADI"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Qadahlar",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Bilmay qolgan yoki takrorlagan o‘z ichimligini tugatadi"
   },
@@ -53354,6 +55349,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Xoay chai",
     "rewardShop_playTime": "Thời gian chơi",
     "rewardShop_features": "Tính năng",
+    "gameStats_progress": "Tiến độ trò chơi",
+    "gameStats_activity": "Tôi đã chơi bao nhiêu?",
+    "gameStats_time": "Thời gian",
+    "gameStats_totalTime": "Tổng thời gian",
+    "gameStats_prompts": "Câu hỏi và thử thách",
+    "gameStats_gamesAndSpins": "Ván chơi và lượt quay",
+    "gameStats_boardSpaces": "Ô trên bàn cờ",
+    "gameStats_group": "Nhóm của tôi",
+    "gameStats_groupSize": "Số người trong nhóm",
+    "gameStats_groupPlayers": "Bạn chơi cùng ai?",
+    "gameStats_averagePlayers": "Số người chơi trung bình",
+    "gameStats_noData": "Chưa có dữ liệu",
+    "gameStats_versusDraws": "Lượt bốc thăm Versus",
+    "gameStats_versusMatches": "Số ván theo chế độ Versus",
+    "gameStats_trackingNotice": "Các bộ đếm mới bắt đầu ghi dữ liệu từ bản cập nhật này.",
+    "gameStats_spins": "Lượt quay",
+    "rouletteModeForFun": "Chơi cho vui",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Khám phá mọi lời nhắc uống rượu.",
     if (includesDrinkingPrompts)
@@ -53406,6 +55418,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "THẮNG 1 LY ĐỂ CHIA", "other": "THẮNG {count} LY ĐỂ CHIA"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "THẮNG 1 NGỤM ĐỂ CHIA", "other": "THẮNG {count} NGỤM ĐỂ CHIA"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Ly rượu nhỏ",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ai không nghĩ ra hoặc nói trùng thì phải uống cạn ly"
   },
@@ -53853,6 +55867,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Yí ìgò náà",
     "rewardShop_playTime": "Àkókò eré",
     "rewardShop_features": "Àwọn àǹfààní",
+    "gameStats_progress": "Ìlọsíwájú eré",
+    "gameStats_activity": "Mo ti ṣeré tó báwo?",
+    "gameStats_time": "Àkókò",
+    "gameStats_totalTime": "Àpapọ̀ àkókò",
+    "gameStats_prompts": "Àwọn ìbéèrè àti ìpèníjà",
+    "gameStats_gamesAndSpins": "Àwọn eré àti ìyípo",
+    "gameStats_boardSpaces": "Àwọn ààyè lórí pátákó",
+    "gameStats_group": "Ẹgbẹ́ mi",
+    "gameStats_groupSize": "Iye ọmọ ẹgbẹ́",
+    "gameStats_groupPlayers": "Ta ni o máa ń bá ṣeré?",
+    "gameStats_averagePlayers": "Àpapọ̀ àárín iye àwọn eléré",
+    "gameStats_noData": "Kò tíì sí dátà",
+    "gameStats_versusDraws": "Yíyan ní kèké Versus",
+    "gameStats_versusMatches": "Eré fún irú Versus kọ̀ọ̀kan",
+    "gameStats_trackingNotice": "Àwọn ẹ̀rọ ìkà tuntun bẹ̀rẹ̀ sí í kọ dátà sílẹ̀ láti ìmúdójúìwọ̀n yìí.",
+    "gameStats_spins": "Àwọn ìyípo",
+    "rouletteModeForFun": "Fún ìgbádùn",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Iwari gbogbo mimu tọ.",
     if (includesDrinkingPrompts)
@@ -53905,6 +55936,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "ṢẸ́GUN AGO 1 LÁTI PÍN", "other": "ṢẸ́GUN AGO {count} LÁTI PÍN"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "ṢẸ́GUN ÌMÚ KÉKERÉ 1 LÁTI PÍN", "other": "ṢẸ́GUN ÌMÚ KÉKERÉ {count} LÁTI PÍN"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Àwọn ife ọtí kéékèèké",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ẹnikẹ́ni tí kò bá rí ọ̀kan sọ tàbí tó tún ọ̀kan sọ gbọ́dọ̀ mu ohun mímu rẹ tán"
   },
@@ -54317,6 +56350,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "轉樽",
     "rewardShop_playTime": "遊玩時間",
     "rewardShop_features": "功能",
+    "gameStats_progress": "遊戲進度",
+    "gameStats_activity": "我玩咗幾多？",
+    "gameStats_time": "時間",
+    "gameStats_totalTime": "總時間",
+    "gameStats_prompts": "問題同挑戰",
+    "gameStats_gamesAndSpins": "遊戲局數同轉盤次數",
+    "gameStats_boardSpaces": "棋盤格仔",
+    "gameStats_group": "我嘅小組",
+    "gameStats_groupSize": "小組人數",
+    "gameStats_groupPlayers": "你同邊個玩？",
+    "gameStats_averagePlayers": "平均玩家人數",
+    "gameStats_noData": "暫時未有資料",
+    "gameStats_versusDraws": "Versus 抽選次數",
+    "gameStats_versusMatches": "各個 Versus 模式嘅局數",
+    "gameStats_trackingNotice": "新計數器由今次更新開始記錄。",
+    "gameStats_spins": "轉盤次數",
+    "rouletteModeForFun": "玩吓啫",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "發掘每個飲酒提示。",
     if (includesDrinkingPrompts)
@@ -54369,6 +56419,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "贏 1 杯畀你派", "other": "贏 {count} 杯畀你派"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "贏 1 啖畀你派", "other": "贏 {count} 啖畀你派"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "一口酒",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "諗唔到或者講重複嘅人飲晒自己杯酒"
   },
@@ -54822,6 +56874,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_playTime": "Seizgan guh'angq",
     "rewardShop_reorderPlayers": "Baiz gij bouxguh'angq moq",
     "rewardShop_statistics": "Gyoepsuenq gij youxhi",
+    "gameStats_progress": "Gij cingqdoz guh'angq",
+    "gameStats_activity": "Gou guh'angq geijlai lo?",
+    "gameStats_time": "Seizgan",
+    "gameStats_totalTime": "Seizgan cungj",
+    "gameStats_prompts": "Vwndiz caeuq dauqdoengh",
+    "gameStats_gamesAndSpins": "Gij guh'angq caeuq baenq",
+    "gameStats_boardSpaces": "Gij guengh daiz guh'angq",
+    "gameStats_group": "Duivuj gou",
+    "gameStats_groupSize": "Duivuj miz geij boux",
+    "gameStats_groupPlayers": "Mwngz caeuq byawz guh'angq?",
+    "gameStats_averagePlayers": "Bouxguh'angq bingzginh",
+    "gameStats_noData": "Caengz miz sojgiq",
+    "gameStats_versusDraws": "Gij senj Versus",
+    "gameStats_versusMatches": "Gij guh'angq ciuq fuengsik Versus",
+    "gameStats_trackingNotice": "Gij gih soq moq daj mbat gaijmoq neix haij sij roengz.",
+    "gameStats_spins": "Baenq",
+    "rouletteModeForFun": "Guh'angq gaenh",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Yawj daengz gij cam gwn laeuj.",
     if (includesDrinkingPrompts)
@@ -54874,6 +56943,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "NDAEJ 1 CENJ HAWJ BOUXWNQ", "other": "NDAEJ {count} CENJ HAWJ BOUXWNQ"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "NDAEJ 1 AMQ NOIX HAWJ BOUXWNQ", "other": "NDAEJ {count} AMQ NOIX HAWJ BOUXWNQ"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Laeuj boi iq",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Siengj mbouj ok roxnaeuz gangj doxdoengz, gwn liux boi"
   },
@@ -55286,6 +57357,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "转瓶子",
     "rewardShop_playTime": "游戏时长",
     "rewardShop_features": "功能",
+    "gameStats_progress": "游戏进度",
+    "gameStats_activity": "我玩了多少？",
+    "gameStats_time": "时间",
+    "gameStats_totalTime": "总时长",
+    "gameStats_prompts": "问题与挑战",
+    "gameStats_gamesAndSpins": "游戏局数和转动次数",
+    "gameStats_boardSpaces": "棋盘格子",
+    "gameStats_group": "我的小组",
+    "gameStats_groupSize": "小组人数",
+    "gameStats_groupPlayers": "你和谁一起玩？",
+    "gameStats_averagePlayers": "平均玩家人数",
+    "gameStats_noData": "暂无数据",
+    "gameStats_versusDraws": "Versus 抽选次数",
+    "gameStats_versusMatches": "各 Versus 模式的游戏局数",
+    "gameStats_trackingNotice": "新增的计数器从本次更新起开始记录。",
+    "gameStats_spins": "转动次数",
+    "rouletteModeForFun": "娱乐模式",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "发现每一个饮酒提示。",
     if (includesDrinkingPrompts)
@@ -55336,6 +57424,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "赢得1杯，可分配", "other": "赢得{count}杯，可分配"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "赢得1口，可分配", "other": "赢得{count}口，可分配"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "小杯酒",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "想不到或重复的人把自己的酒喝完"
   },
@@ -55729,6 +57819,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "轉瓶子",
     "rewardShop_playTime": "遊玩時間",
     "rewardShop_features": "功能",
+    "gameStats_progress": "遊戲進度",
+    "gameStats_activity": "我玩了多少？",
+    "gameStats_time": "時間",
+    "gameStats_totalTime": "總時長",
+    "gameStats_prompts": "問題與挑戰",
+    "gameStats_gamesAndSpins": "遊戲局數和轉動次數",
+    "gameStats_boardSpaces": "棋盤格子",
+    "gameStats_group": "我的小組",
+    "gameStats_groupSize": "小組人數",
+    "gameStats_groupPlayers": "你和誰一起玩？",
+    "gameStats_averagePlayers": "平均玩家人數",
+    "gameStats_noData": "尚無資料",
+    "gameStats_versusDraws": "Versus 抽選次數",
+    "gameStats_versusMatches": "各 Versus 模式的遊戲局數",
+    "gameStats_trackingNotice": "新增的計數器從本次更新起開始記錄。",
+    "gameStats_spins": "轉動次數",
+    "rouletteModeForFun": "娛樂模式",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "發現每一個飲酒提示。",
     if (includesDrinkingPrompts)
@@ -55779,6 +57886,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "贏得1杯，可分配", "other": "贏得{count}杯，可分配"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "贏得1口，可分配", "other": "贏得{count}口，可分配"},
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "小杯酒",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "想不到或講重複的人把自己的酒喝完"
   },
@@ -56234,6 +58343,23 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rewardShop_bottleGame": "Jikelezisa ibhodlela",
     "rewardShop_playTime": "Isikhathi sokudlala",
     "rewardShop_features": "Izici",
+    "gameStats_progress": "Inqubekela phambili yomdlalo",
+    "gameStats_activity": "Sengidlale kangakanani?",
+    "gameStats_time": "Isikhathi",
+    "gameStats_totalTime": "Isikhathi sonke",
+    "gameStats_prompts": "Imibuzo nezinselele",
+    "gameStats_gamesAndSpins": "Imidlalo nokuphendukisa",
+    "gameStats_boardSpaces": "Izikwele ebhodini",
+    "gameStats_group": "Iqembu lami",
+    "gameStats_groupSize": "Usayizi weqembu",
+    "gameStats_groupPlayers": "Udlala nobani?",
+    "gameStats_averagePlayers": "Isilinganiso senani labadlali",
+    "gameStats_noData": "Ayikho idatha okwamanje",
+    "gameStats_versusDraws": "Ukutonyulwa kwe-Versus",
+    "gameStats_versusMatches": "Imidlalo ngokwemodi ye-Versus",
+    "gameStats_trackingNotice": "Izibali ezintsha ziqala ukurekhoda idatha kulesi sibuyekezo.",
+    "gameStats_spins": "Ukuphendukisa",
+    "rouletteModeForFun": "Ukuzijabulisa",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Zitholele zonke iziyalezo zokuphuza.",
     if (includesDrinkingPrompts)
@@ -56289,6 +58415,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
         "=1": "WINA UKUPHUZA OKUNCANE 1 UKUNIKA ABANYE",
         "other": "WINA UKUPHUZA OKUNCANE {count} UKUNIKA ABANYE"
       },
+    if (includesDrinkingPrompts)
+      "rouletteModeShots": "Amashothi",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ongakwazi ukuphendula noma ophinda impendulo uqeda isiphuzo sakhe"
   }

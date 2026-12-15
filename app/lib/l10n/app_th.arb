@@ -552,5 +552,22 @@
   "rewardShop_statistics": "สถิติเกม",
   "rewardShop_bottleGame": "หมุนขวด",
   "rewardShop_playTime": "เวลาเล่น",
-  "rewardShop_features": "ฟีเจอร์"
+  "rewardShop_features": "ฟีเจอร์",
+  "gameStats_progress": "ความคืบหน้าของเกม",
+  "gameStats_activity": "ฉันเล่นไปเท่าไหร่แล้ว?",
+  "gameStats_time": "เวลา",
+  "gameStats_totalTime": "เวลารวม",
+  "gameStats_prompts": "คำถามและคำท้า",
+  "gameStats_gamesAndSpins": "เกมและการหมุน",
+  "gameStats_boardSpaces": "ช่องบนกระดาน",
+  "gameStats_group": "กลุ่มของฉัน",
+  "gameStats_groupSize": "ขนาดกลุ่ม",
+  "gameStats_groupPlayers": "คุณเล่นกับใคร?",
+  "gameStats_averagePlayers": "จำนวนผู้เล่นเฉลี่ย",
+  "gameStats_noData": "ยังไม่มีข้อมูล",
+  "gameStats_versusDraws": "จำนวนครั้งที่สุ่ม Versus",
+  "gameStats_versusMatches": "จำนวนเกมแยกตามโหมด Versus",
+  "gameStats_trackingNotice": "ตัวนับใหม่เริ่มบันทึกข้อมูลตั้งแต่การอัปเดตนี้",
+  "gameStats_spins": "จำนวนครั้งที่หมุน",
+  "rouletteModeForFun": "เล่นสนุก ๆ"
 }

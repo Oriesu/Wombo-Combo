@@ -552,5 +552,22 @@
   "rewardShop_features": "Mba’e ikatúva rejapo",
   "rewardShop_playTime": "Aravo ñembosarái rehegua",
   "rewardShop_reorderPlayers": "Emohenda jey umi oñembosaráivape",
-  "rewardShop_statistics": "Estadística ñembosarái rehegua"
+  "rewardShop_statistics": "Estadística ñembosarái rehegua",
+  "gameStats_progress": "Ñembosarái ñemotenonde",
+  "gameStats_activity": "Mboypa añembosarái raʼe?",
+  "gameStats_time": "Aravo",
+  "gameStats_totalTime": "Aravo tuichakue",
+  "gameStats_prompts": "Porandu ha tembiaporã",
+  "gameStats_gamesAndSpins": "Ñembosarái ha jere",
+  "gameStats_boardSpaces": "Tablero renda kuéra",
+  "gameStats_group": "Che aty",
+  "gameStats_groupSize": "Aty tuichakue",
+  "gameStats_groupPlayers": "Máva ndive reñembosarái?",
+  "gameStats_averagePlayers": "Ñembosaráihára papapy mbytegua",
+  "gameStats_noData": "Ndaipóri gueteri marandu",
+  "gameStats_versusDraws": "Versus poʼa jeitýva",
+  "gameStats_versusMatches": "Ñembosarái Versus reko rupive",
+  "gameStats_trackingNotice": "Papaha pyahu oñepyrũ oñongatu marandu ko ñembopyahu guive.",
+  "gameStats_spins": "Jere",
+  "rouletteModeForFun": "Vyʼarã"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Thống kê trò chơi",
   "rewardShop_bottleGame": "Xoay chai",
   "rewardShop_playTime": "Thời gian chơi",
-  "rewardShop_features": "Tính năng"
+  "rewardShop_features": "Tính năng",
+  "gameStats_progress": "Tiến độ trò chơi",
+  "gameStats_activity": "Tôi đã chơi bao nhiêu?",
+  "gameStats_time": "Thời gian",
+  "gameStats_totalTime": "Tổng thời gian",
+  "gameStats_prompts": "Câu hỏi và thử thách",
+  "gameStats_gamesAndSpins": "Ván chơi và lượt quay",
+  "gameStats_boardSpaces": "Ô trên bàn cờ",
+  "gameStats_group": "Nhóm của tôi",
+  "gameStats_groupSize": "Số người trong nhóm",
+  "gameStats_groupPlayers": "Bạn chơi cùng ai?",
+  "gameStats_averagePlayers": "Số người chơi trung bình",
+  "gameStats_noData": "Chưa có dữ liệu",
+  "gameStats_versusDraws": "Lượt bốc thăm Versus",
+  "gameStats_versusMatches": "Số ván theo chế độ Versus",
+  "gameStats_trackingNotice": "Các bộ đếm mới bắt đầu ghi dữ liệu từ bản cập nhật này.",
+  "gameStats_spins": "Lượt quay",
+  "rouletteModeForFun": "Chơi cho vui"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Statistica dal gieu",
   "rewardShop_bottleGame": "Far girar la buttiglia",
   "rewardShop_playTime": "Temp da gieu",
-  "rewardShop_features": "Funcziuns"
+  "rewardShop_features": "Funcziuns",
+  "gameStats_progress": "Progress dal gieu",
+  "gameStats_activity": "Quant hai jau dà giug?",
+  "gameStats_time": "Temp",
+  "gameStats_totalTime": "Temp total",
+  "gameStats_prompts": "Dumondas e sfidas",
+  "gameStats_gamesAndSpins": "Partidas e rotaziuns",
+  "gameStats_boardSpaces": "Champs sin la tavla",
+  "gameStats_group": "Mia gruppa",
+  "gameStats_groupSize": "Grondezza da la gruppa",
+  "gameStats_groupPlayers": "Cun tgi giogas ti?",
+  "gameStats_averagePlayers": "Dumber mesaun da giugaders",
+  "gameStats_noData": "Anc naginas datas",
+  "gameStats_versusDraws": "Tratgas da la sort Versus",
+  "gameStats_versusMatches": "Partidas tenor modus Versus",
+  "gameStats_trackingNotice": "Ils novs dumbraders registreschan las datas a partir da questa actualisaziun.",
+  "gameStats_spins": "Rotaziuns",
+  "rouletteModeForFun": "Per divertiment"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Leikjatölfræði",
   "rewardShop_bottleGame": "Snúðu flöskunni",
   "rewardShop_playTime": "Spilatími",
-  "rewardShop_features": "Eiginleikar"
+  "rewardShop_features": "Eiginleikar",
+  "gameStats_progress": "Framvinda leiks",
+  "gameStats_activity": "Hvað hef ég spilað mikið?",
+  "gameStats_time": "Tími",
+  "gameStats_totalTime": "Heildartími",
+  "gameStats_prompts": "Spurningar og áskoranir",
+  "gameStats_gamesAndSpins": "Leikir og snúningar",
+  "gameStats_boardSpaces": "Reitir á spilaborði",
+  "gameStats_group": "Hópurinn minn",
+  "gameStats_groupSize": "Stærð hóps",
+  "gameStats_groupPlayers": "Með hverjum spilarðu?",
+  "gameStats_averagePlayers": "Meðalfjöldi leikmanna",
+  "gameStats_noData": "Engin gögn enn",
+  "gameStats_versusDraws": "Versus-útdrættir",
+  "gameStats_versusMatches": "Leikir eftir Versus-leikham",
+  "gameStats_trackingNotice": "Nýir teljarar eru skráðir frá og með þessari uppfærslu.",
+  "gameStats_spins": "Snúningar",
+  "rouletteModeForFun": "Til gamans"
 }

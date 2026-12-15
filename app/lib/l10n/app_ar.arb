@@ -552,5 +552,22 @@
   "rewardShop_statistics": "إحصائيات اللعبة",
   "rewardShop_bottleGame": "تدوير الزجاجة",
   "rewardShop_playTime": "وقت اللعب",
-  "rewardShop_features": "الميزات"
+  "rewardShop_features": "الميزات",
+  "gameStats_progress": "تقدم اللعبة",
+  "gameStats_activity": "كم لعبت؟",
+  "gameStats_time": "الوقت",
+  "gameStats_totalTime": "الوقت الإجمالي",
+  "gameStats_prompts": "الأسئلة والتحديات",
+  "gameStats_gamesAndSpins": "الألعاب والدورات",
+  "gameStats_boardSpaces": "خانات اللوحة",
+  "gameStats_group": "مجموعتي",
+  "gameStats_groupSize": "حجم المجموعة",
+  "gameStats_groupPlayers": "مع من تلعب؟",
+  "gameStats_averagePlayers": "متوسط عدد اللاعبين",
+  "gameStats_noData": "لا توجد بيانات بعد",
+  "gameStats_versusDraws": "سحوبات Versus",
+  "gameStats_versusMatches": "المباريات حسب وضع Versus",
+  "gameStats_trackingNotice": "تبدأ العدادات الجديدة بتسجيل البيانات من هذا التحديث فصاعدًا.",
+  "gameStats_spins": "الدورات",
+  "rouletteModeForFun": "للمتعة"
 }

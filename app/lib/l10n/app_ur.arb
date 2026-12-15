@@ -552,5 +552,22 @@
   "rewardShop_statistics": "کھیل کے اعداد و شمار",
   "rewardShop_bottleGame": "بوتل گھمائیں",
   "rewardShop_playTime": "کھیلنے کا وقت",
-  "rewardShop_features": "خصوصیات"
+  "rewardShop_features": "خصوصیات",
+  "gameStats_progress": "کھیل کی پیش رفت",
+  "gameStats_activity": "میں نے کتنا کھیلا ہے؟",
+  "gameStats_time": "وقت",
+  "gameStats_totalTime": "کل وقت",
+  "gameStats_prompts": "سوالات اور چیلنجز",
+  "gameStats_gamesAndSpins": "کھیل اور گھماؤ",
+  "gameStats_boardSpaces": "بورڈ کے خانے",
+  "gameStats_group": "میرا گروپ",
+  "gameStats_groupSize": "گروپ کا سائز",
+  "gameStats_groupPlayers": "آپ کس کے ساتھ کھیلتے ہیں؟",
+  "gameStats_averagePlayers": "کھلاڑیوں کی اوسط تعداد",
+  "gameStats_noData": "ابھی کوئی ڈیٹا نہیں",
+  "gameStats_versusDraws": "Versus کی قرعہ اندازیاں",
+  "gameStats_versusMatches": "Versus کے موڈ کے مطابق کھیل",
+  "gameStats_trackingNotice": "نئے کاؤنٹر اس اپ ڈیٹ سے ڈیٹا ریکارڈ کرنا شروع کرتے ہیں۔",
+  "gameStats_spins": "گھماؤ",
+  "rouletteModeForFun": "تفریح کے لیے"
 }

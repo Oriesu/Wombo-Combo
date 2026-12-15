@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Статистика гри",
   "rewardShop_bottleGame": "Крутити пляшку",
   "rewardShop_playTime": "Час гри",
-  "rewardShop_features": "Функції"
+  "rewardShop_features": "Функції",
+  "gameStats_progress": "Прогрес у грі",
+  "gameStats_activity": "Скільки я грав?",
+  "gameStats_time": "Час",
+  "gameStats_totalTime": "Загальний час",
+  "gameStats_prompts": "Запитання та завдання",
+  "gameStats_gamesAndSpins": "Ігри й обертання",
+  "gameStats_boardSpaces": "Клітинки на полі",
+  "gameStats_group": "Моя група",
+  "gameStats_groupSize": "Розмір групи",
+  "gameStats_groupPlayers": "З ким ти граєш?",
+  "gameStats_averagePlayers": "Середня кількість гравців",
+  "gameStats_noData": "Даних ще немає",
+  "gameStats_versusDraws": "Жеребкування Versus",
+  "gameStats_versusMatches": "Ігри за режимами Versus",
+  "gameStats_trackingNotice": "Нові лічильники ведуть облік із цього оновлення.",
+  "gameStats_spins": "Обертання",
+  "rouletteModeForFun": "Для розваги"
 }

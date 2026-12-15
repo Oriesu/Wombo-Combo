@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Statistiky hry",
   "rewardShop_bottleGame": "Roztočit lahev",
   "rewardShop_playTime": "Doba hraní",
-  "rewardShop_features": "Funkce"
+  "rewardShop_features": "Funkce",
+  "gameStats_progress": "Postup ve hře",
+  "gameStats_activity": "Kolik mám odehráno?",
+  "gameStats_time": "Čas",
+  "gameStats_totalTime": "Celkový čas",
+  "gameStats_prompts": "Otázky a výzvy",
+  "gameStats_gamesAndSpins": "Hry a zatočení",
+  "gameStats_boardSpaces": "Políčka na desce",
+  "gameStats_group": "Moje skupina",
+  "gameStats_groupSize": "Velikost skupiny",
+  "gameStats_groupPlayers": "S kým hraješ?",
+  "gameStats_averagePlayers": "Průměrný počet hráčů",
+  "gameStats_noData": "Zatím žádná data",
+  "gameStats_versusDraws": "Losování Versus",
+  "gameStats_versusMatches": "Hry podle režimu Versus",
+  "gameStats_trackingNotice": "Nová počítadla zaznamenávají údaje od této aktualizace.",
+  "gameStats_spins": "Zatočení",
+  "rouletteModeForFun": "Pro zábavu"
 }

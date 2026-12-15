@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Оюндун статистикасы",
   "rewardShop_bottleGame": "Бөтөлкөнү айлантуу",
   "rewardShop_playTime": "Оюн убактысы",
-  "rewardShop_features": "Мүмкүнчүлүктөр"
+  "rewardShop_features": "Мүмкүнчүлүктөр",
+  "gameStats_progress": "Оюндун жүрүшү",
+  "gameStats_activity": "Канча ойнодум?",
+  "gameStats_time": "Убакыт",
+  "gameStats_totalTime": "Жалпы убакыт",
+  "gameStats_prompts": "Суроолор жана тапшырмалар",
+  "gameStats_gamesAndSpins": "Оюндар жана айлантуулар",
+  "gameStats_boardSpaces": "Тактадагы уячалар",
+  "gameStats_group": "Менин тобум",
+  "gameStats_groupSize": "Топтун көлөмү",
+  "gameStats_groupPlayers": "Ким менен ойнойсуң?",
+  "gameStats_averagePlayers": "Оюнчулардын орточо саны",
+  "gameStats_noData": "Азырынча маалымат жок",
+  "gameStats_versusDraws": "Versus чүчүкулактары",
+  "gameStats_versusMatches": "Versus режими боюнча оюндар",
+  "gameStats_trackingNotice": "Жаңы эсептегичтер ушул жаңыртуудан баштап маалыматтарды жазат.",
+  "gameStats_spins": "Айлантуулар",
+  "rouletteModeForFun": "Көңүл ачуу үчүн"
 }

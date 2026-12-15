@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Spælhagtøl",
   "rewardShop_bottleGame": "Snara fløskuni",
   "rewardShop_playTime": "Spælitíð",
-  "rewardShop_features": "Møguleikar"
+  "rewardShop_features": "Møguleikar",
+  "gameStats_progress": "Framgongd í spælinum",
+  "gameStats_activity": "Hvussu nógv havi eg spælt?",
+  "gameStats_time": "Tíð",
+  "gameStats_totalTime": "Tíð til samans",
+  "gameStats_prompts": "Spurningar og avbjóðingar",
+  "gameStats_gamesAndSpins": "Spøl og snaringar",
+  "gameStats_boardSpaces": "Teigar á borðinum",
+  "gameStats_group": "Mín bólkur",
+  "gameStats_groupSize": "Stødd á bólki",
+  "gameStats_groupPlayers": "Hvørjum spælir tú við?",
+  "gameStats_averagePlayers": "Miðaltal av spælarum",
+  "gameStats_noData": "Enn eingi dátur",
+  "gameStats_versusDraws": "Versus-lutakøst",
+  "gameStats_versusMatches": "Spøl eftir Versus-spælihátti",
+  "gameStats_trackingNotice": "Nýggir teljarar verða skrásettir frá hesi dagføringini.",
+  "gameStats_spins": "Snaringar",
+  "rouletteModeForFun": "Til stuttleika"
 }

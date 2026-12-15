@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Imibare y’umukino",
   "rewardShop_bottleGame": "Zengurutsa icupa",
   "rewardShop_playTime": "Igihe cyo gukina",
-  "rewardShop_features": "Ibiranga umukino"
+  "rewardShop_features": "Ibiranga umukino",
+  "gameStats_progress": "Aho umukino ugeze",
+  "gameStats_activity": "Nakinnye bingana iki?",
+  "gameStats_time": "Igihe",
+  "gameStats_totalTime": "Igihe cyose",
+  "gameStats_prompts": "Ibibazo n’imbogamizi",
+  "gameStats_gamesAndSpins": "Imikino no kuzungurutsa",
+  "gameStats_boardSpaces": "Utuzu two ku kibaho",
+  "gameStats_group": "Itsinda ryanjye",
+  "gameStats_groupSize": "Ingano y’itsinda",
+  "gameStats_groupPlayers": "Ukina na nde?",
+  "gameStats_averagePlayers": "Impuzandengo y’abakinnyi",
+  "gameStats_noData": "Nta makuru arimo",
+  "gameStats_versusDraws": "Tombola za Versus",
+  "gameStats_versusMatches": "Imikino kuri buri buryo bwa Versus",
+  "gameStats_trackingNotice": "Mubazi nshya zitangira kubika amakuru guhera kuri iri vugurura.",
+  "gameStats_spins": "Kuzungurutsa",
+  "rouletteModeForFun": "Kwinezeza"
 }

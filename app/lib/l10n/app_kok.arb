@@ -552,5 +552,22 @@
   "rewardShop_statistics": "खेळाची आंकडेवारी",
   "rewardShop_bottleGame": "बाटली घुंवडात",
   "rewardShop_playTime": "खेळपाचो वेळ",
-  "rewardShop_features": "सुविधा"
+  "rewardShop_features": "सुविधा",
+  "gameStats_progress": "खेळाची प्रगती",
+  "gameStats_activity": "हांव कितलो खेळ्ळों?",
+  "gameStats_time": "वेळ",
+  "gameStats_totalTime": "एकूण वेळ",
+  "gameStats_prompts": "प्रस्न आनी आव्हानां",
+  "gameStats_gamesAndSpins": "खेळ आनी भोंवडी",
+  "gameStats_boardSpaces": "पटावयलीं घरां",
+  "gameStats_group": "म्हजो गट",
+  "gameStats_groupSize": "गटाचो आकार",
+  "gameStats_groupPlayers": "तूं कोणा वांगडा खेळटा?",
+  "gameStats_averagePlayers": "खेळगड्यांची सरासरी संख्या",
+  "gameStats_noData": "अजून डेटा ना",
+  "gameStats_versusDraws": "Versus सोडती",
+  "gameStats_versusMatches": "Versus प्रकारा प्रमाण खेळ",
+  "gameStats_trackingNotice": "नवे काउंटर ह्या अपडेटासावन नोंद दवरतात.",
+  "gameStats_spins": "भोंवडी",
+  "rouletteModeForFun": "मजे खातीर"
 }

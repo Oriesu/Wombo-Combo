@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Estatistik jwèt la",
   "rewardShop_bottleGame": "Vire boutèy la",
   "rewardShop_playTime": "Tan jwèt",
-  "rewardShop_features": "Fonksyon"
+  "rewardShop_features": "Fonksyon",
+  "gameStats_progress": "Pwogrè nan jwèt la",
+  "gameStats_activity": "Konbyen mwen jwe?",
+  "gameStats_time": "Tan",
+  "gameStats_totalTime": "Tan total",
+  "gameStats_prompts": "Kesyon ak defi",
+  "gameStats_gamesAndSpins": "Pati ak tou",
+  "gameStats_boardSpaces": "Kaz sou tablo a",
+  "gameStats_group": "Gwoup mwen",
+  "gameStats_groupSize": "Gwosè gwoup la",
+  "gameStats_groupPlayers": "Ak kiyès ou jwe?",
+  "gameStats_averagePlayers": "Kantite jwè an mwayèn",
+  "gameStats_noData": "Pa gen done ankò",
+  "gameStats_versusDraws": "Tiraj Versus",
+  "gameStats_versusMatches": "Pati selon mòd Versus",
+  "gameStats_trackingNotice": "Nouvo kontè yo kòmanse anrejistre done depi mizajou sa a.",
+  "gameStats_spins": "Tou",
+  "rouletteModeForFun": "Pou plezi"
 }

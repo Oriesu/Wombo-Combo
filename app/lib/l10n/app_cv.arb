@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Вăйă статистики",
   "rewardShop_bottleGame": "Путылкăна çавăр",
   "rewardShop_playTime": "Вăйă вăхăчĕ",
-  "rewardShop_features": "Функцисем"
+  "rewardShop_features": "Функцисем",
+  "gameStats_progress": "Вӑйӑ юхӑмӗ",
+  "gameStats_activity": "Эпӗ мӗн чухлӗ вылянӑ?",
+  "gameStats_time": "Вӑхӑт",
+  "gameStats_totalTime": "Пӗтӗм вӑхӑт",
+  "gameStats_prompts": "Ыйтусемпе ӗҫсем",
+  "gameStats_gamesAndSpins": "Вӑйӑсемпе ҫавӑрӑнусем",
+  "gameStats_boardSpaces": "Хӑма ҫинчи квадратсем",
+  "gameStats_group": "Манӑн ушкӑн",
+  "gameStats_groupSize": "Ушкӑн пысӑкӑшӗ",
+  "gameStats_groupPlayers": "Кампа вылятӑн?",
+  "gameStats_averagePlayers": "Вӑйӑҫсен вӑтам хисепӗ",
+  "gameStats_noData": "Халӗ даннӑйсем ҫук",
+  "gameStats_versusDraws": "Versus шӑпа ярни",
+  "gameStats_versusMatches": "Versus режимӗ тӑрӑх вӑйӑсем",
+  "gameStats_trackingNotice": "Ҫӗнӗ шутлакансем ҫак ҫӗнетӳрен пуҫласа даннӑйсене ҫыраҫҫӗ.",
+  "gameStats_spins": "Ҫавӑрӑнусем",
+  "rouletteModeForFun": "Савӑнма"
 }

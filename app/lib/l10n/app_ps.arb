@@ -552,5 +552,22 @@
   "rewardShop_statistics": "د لوبې شمېرې",
   "rewardShop_bottleGame": "بوتل وڅرخوئ",
   "rewardShop_playTime": "د لوبې وخت",
-  "rewardShop_features": "ځانګړنې"
+  "rewardShop_features": "ځانګړنې",
+  "gameStats_progress": "د لوبې پرمختګ",
+  "gameStats_activity": "ما څومره لوبه کړې؟",
+  "gameStats_time": "وخت",
+  "gameStats_totalTime": "ټول وخت",
+  "gameStats_prompts": "پوښتنې او ننګونې",
+  "gameStats_gamesAndSpins": "لوبې او څرخونه",
+  "gameStats_boardSpaces": "د تختې خانې",
+  "gameStats_group": "زما ډله",
+  "gameStats_groupSize": "د ډلې اندازه",
+  "gameStats_groupPlayers": "له چا سره لوبې کوې؟",
+  "gameStats_averagePlayers": "د لوبغاړو منځنی شمېر",
+  "gameStats_noData": "تر اوسه معلومات نشته",
+  "gameStats_versusDraws": "د Versus پچې اچونې",
+  "gameStats_versusMatches": "د Versus د بڼې له مخې لوبې",
+  "gameStats_trackingNotice": "نوي شمېرونکي له دې اوسمهالولو څخه معلومات ثبتوي.",
+  "gameStats_spins": "څرخونه",
+  "rouletteModeForFun": "د ساتېرۍ لپاره"
 }

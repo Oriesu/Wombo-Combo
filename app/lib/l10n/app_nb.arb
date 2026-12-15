@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Spillstatistikk",
   "rewardShop_bottleGame": "Snurr flasken",
   "rewardShop_playTime": "Spilletid",
-  "rewardShop_features": "Funksjoner"
+  "rewardShop_features": "Funksjoner",
+  "gameStats_progress": "Spillfremdrift",
+  "gameStats_activity": "Hvor mye har jeg spilt?",
+  "gameStats_time": "Tid",
+  "gameStats_totalTime": "Total tid",
+  "gameStats_prompts": "Spørsmål og utfordringer",
+  "gameStats_gamesAndSpins": "Spill og spinn",
+  "gameStats_boardSpaces": "Felt på brettet",
+  "gameStats_group": "Gruppen min",
+  "gameStats_groupSize": "Gruppestørrelse",
+  "gameStats_groupPlayers": "Hvem spiller du med?",
+  "gameStats_averagePlayers": "Gjennomsnittlig antall spillere",
+  "gameStats_noData": "Ingen data ennå",
+  "gameStats_versusDraws": "Versus-trekninger",
+  "gameStats_versusMatches": "Spill per Versus-modus",
+  "gameStats_trackingNotice": "Nye tellere registreres fra denne oppdateringen.",
+  "gameStats_spins": "Spinn",
+  "rouletteModeForFun": "For moro skyld"
 }

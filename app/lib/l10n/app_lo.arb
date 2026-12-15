@@ -552,5 +552,22 @@
   "rewardShop_statistics": "ສະຖິຕິເກມ",
   "rewardShop_bottleGame": "ໝຸນຂວດ",
   "rewardShop_playTime": "ເວລາຫຼິ້ນ",
-  "rewardShop_features": "ຟັງຊັນ"
+  "rewardShop_features": "ຟັງຊັນ",
+  "gameStats_progress": "ຄວາມຄືບໜ້າຂອງເກມ",
+  "gameStats_activity": "ຂ້ອຍຫຼິ້ນໄປຫຼາຍປານໃດແລ້ວ?",
+  "gameStats_time": "ເວລາ",
+  "gameStats_totalTime": "ເວລາທັງໝົດ",
+  "gameStats_prompts": "ຄຳຖາມ ແລະ ຄຳທ້າ",
+  "gameStats_gamesAndSpins": "ເກມ ແລະ ຮອບໝຸນ",
+  "gameStats_boardSpaces": "ຊ່ອງເທິງກະດານ",
+  "gameStats_group": "ກຸ່ມຂອງຂ້ອຍ",
+  "gameStats_groupSize": "ຂະໜາດກຸ່ມ",
+  "gameStats_groupPlayers": "ເຈົ້າຫຼິ້ນກັບໃຜ?",
+  "gameStats_averagePlayers": "ຈຳນວນຜູ້ຫຼິ້ນສະເລ່ຍ",
+  "gameStats_noData": "ຍັງບໍ່ມີຂໍ້ມູນ",
+  "gameStats_versusDraws": "ການສຸ່ມ Versus",
+  "gameStats_versusMatches": "ເກມຕາມໂໝດ Versus",
+  "gameStats_trackingNotice": "ຕົວນັບໃໝ່ເລີ່ມບັນທຶກຈາກການອັບເດດນີ້.",
+  "gameStats_spins": "ຮອບໝຸນ",
+  "rouletteModeForFun": "ເພື່ອຄວາມມ່ວນ"
 }

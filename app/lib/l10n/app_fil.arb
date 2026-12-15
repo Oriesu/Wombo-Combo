@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Estadistika ng laro",
   "rewardShop_bottleGame": "Paikutin ang bote",
   "rewardShop_playTime": "Oras ng paglalaro",
-  "rewardShop_features": "Mga tampok"
+  "rewardShop_features": "Mga tampok",
+  "gameStats_progress": "Progreso sa laro",
+  "gameStats_activity": "Gaano na karami ang nalaro ko?",
+  "gameStats_time": "Oras",
+  "gameStats_totalTime": "Kabuuang oras",
+  "gameStats_prompts": "Mga tanong at hamon",
+  "gameStats_gamesAndSpins": "Mga laro at ikot",
+  "gameStats_boardSpaces": "Mga kahon sa pisara ng laro",
+  "gameStats_group": "Grupo ko",
+  "gameStats_groupSize": "Laki ng grupo",
+  "gameStats_groupPlayers": "Sino ang kalaro mo?",
+  "gameStats_averagePlayers": "Karaniwang bilang ng manlalaro",
+  "gameStats_noData": "Wala pang datos",
+  "gameStats_versusDraws": "Mga bunutan sa Versus",
+  "gameStats_versusMatches": "Mga laro ayon sa mode ng Versus",
+  "gameStats_trackingNotice": "Mula sa update na ito magsisimulang magtala ang mga bagong counter.",
+  "gameStats_spins": "Mga ikot",
+  "rouletteModeForFun": "Para sa saya"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Oyun istatistikleri",
   "rewardShop_bottleGame": "Şişe çevirme",
   "rewardShop_playTime": "Oyun süresi",
-  "rewardShop_features": "Özellikler"
+  "rewardShop_features": "Özellikler",
+  "gameStats_progress": "Oyun ilerlemesi",
+  "gameStats_activity": "Ne kadar oynadım?",
+  "gameStats_time": "Süre",
+  "gameStats_totalTime": "Toplam süre",
+  "gameStats_prompts": "Sorular ve görevler",
+  "gameStats_gamesAndSpins": "Oyunlar ve çevirmeler",
+  "gameStats_boardSpaces": "Tahtadaki kareler",
+  "gameStats_group": "Grubum",
+  "gameStats_groupSize": "Grup büyüklüğü",
+  "gameStats_groupPlayers": "Kiminle oynuyorsun?",
+  "gameStats_averagePlayers": "Ortalama oyuncu sayısı",
+  "gameStats_noData": "Henüz veri yok",
+  "gameStats_versusDraws": "Versus kuraları",
+  "gameStats_versusMatches": "Versus moduna göre oyunlar",
+  "gameStats_trackingNotice": "Yeni sayaçlar bu güncellemeden itibaren veri kaydeder.",
+  "gameStats_spins": "Çevirmeler",
+  "rouletteModeForFun": "Eğlencesine"
 }

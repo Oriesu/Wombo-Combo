@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Spelstatistiek",
   "rewardShop_bottleGame": "Draai die bottel",
   "rewardShop_playTime": "Speeltyd",
-  "rewardShop_features": "Funksies"
+  "rewardShop_features": "Funksies",
+  "gameStats_progress": "Spelvordering",
+  "gameStats_activity": "Hoeveel het ek gespeel?",
+  "gameStats_time": "Tyd",
+  "gameStats_totalTime": "Totale tyd",
+  "gameStats_prompts": "Vrae en uitdagings",
+  "gameStats_gamesAndSpins": "Speletjies en draaie",
+  "gameStats_boardSpaces": "Bordblokkies",
+  "gameStats_group": "My groep",
+  "gameStats_groupSize": "Groepgrootte",
+  "gameStats_groupPlayers": "Saam met wie speel jy?",
+  "gameStats_averagePlayers": "Gemiddelde aantal spelers",
+  "gameStats_noData": "Nog geen data nie",
+  "gameStats_versusDraws": "Versus-trekkings",
+  "gameStats_versusMatches": "Speletjies per Versus-modus",
+  "gameStats_trackingNotice": "Nuwe tellers word vanaf hierdie opdatering aangeteken.",
+  "gameStats_spins": "Draaie",
+  "rouletteModeForFun": "Vir die pret"
 }

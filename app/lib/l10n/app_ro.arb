@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Statistici de joc",
   "rewardShop_bottleGame": "Învârte sticla",
   "rewardShop_playTime": "Timp de joc",
-  "rewardShop_features": "Funcții"
+  "rewardShop_features": "Funcții",
+  "gameStats_progress": "Progres în joc",
+  "gameStats_activity": "Cât am jucat?",
+  "gameStats_time": "Timp",
+  "gameStats_totalTime": "Timp total",
+  "gameStats_prompts": "Întrebări și provocări",
+  "gameStats_gamesAndSpins": "Partide și rotiri",
+  "gameStats_boardSpaces": "Căsuțe pe tablă",
+  "gameStats_group": "Grupul meu",
+  "gameStats_groupSize": "Mărimea grupului",
+  "gameStats_groupPlayers": "Cu cine joci?",
+  "gameStats_averagePlayers": "Număr mediu de jucători",
+  "gameStats_noData": "Încă nu există date",
+  "gameStats_versusDraws": "Trageri la sorți Versus",
+  "gameStats_versusMatches": "Partide după modul Versus",
+  "gameStats_trackingNotice": "Noile contoare înregistrează date începând cu această actualizare.",
+  "gameStats_spins": "Rotiri",
+  "rouletteModeForFun": "De distracție"
 }

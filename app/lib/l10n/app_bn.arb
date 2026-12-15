@@ -552,5 +552,22 @@
   "rewardShop_statistics": "খেলার পরিসংখ্যান",
   "rewardShop_bottleGame": "বোতল ঘোরান",
   "rewardShop_playTime": "খেলার সময়",
-  "rewardShop_features": "সুবিধাসমূহ"
+  "rewardShop_features": "সুবিধাসমূহ",
+  "gameStats_progress": "খেলার অগ্রগতি",
+  "gameStats_activity": "আমি কতটা খেলেছি?",
+  "gameStats_time": "সময়",
+  "gameStats_totalTime": "মোট সময়",
+  "gameStats_prompts": "প্রশ্ন ও চ্যালেঞ্জ",
+  "gameStats_gamesAndSpins": "খেলা ও স্পিন",
+  "gameStats_boardSpaces": "বোর্ডের ঘর",
+  "gameStats_group": "আমার দল",
+  "gameStats_groupSize": "দলের আকার",
+  "gameStats_groupPlayers": "কার সঙ্গে খেলো?",
+  "gameStats_averagePlayers": "খেলোয়াড়ের গড় সংখ্যা",
+  "gameStats_noData": "এখনও কোনো তথ্য নেই",
+  "gameStats_versusDraws": "Versus লটারি",
+  "gameStats_versusMatches": "Versus মোড অনুযায়ী খেলা",
+  "gameStats_trackingNotice": "নতুন কাউন্টারগুলো এই আপডেট থেকে তথ্য রেকর্ড করে।",
+  "gameStats_spins": "স্পিন",
+  "rouletteModeForFun": "মজার জন্য"
 }

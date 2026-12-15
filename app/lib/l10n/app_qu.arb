@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Pukllaypa yupayninkuna",
   "rewardShop_bottleGame": "Botellata muyuchiy",
   "rewardShop_playTime": "Pukllana pacha",
-  "rewardShop_features": "Ruwanakuna"
+  "rewardShop_features": "Ruwanakuna",
+  "gameStats_progress": "Pukllaypa ñawpaqman riynin",
+  "gameStats_activity": "Haykhatam pukllarqani?",
+  "gameStats_time": "Pacha",
+  "gameStats_totalTime": "Llapan pacha",
+  "gameStats_prompts": "Tapukuykuna hinaspa atipanakuykuna",
+  "gameStats_gamesAndSpins": "Pukllaykuna hinaspa muyuykuna",
+  "gameStats_boardSpaces": "Tablapi tawa kʼuchukuna",
+  "gameStats_group": "Huñuymi",
+  "gameStats_groupSize": "Huñupa sayaynin",
+  "gameStats_groupPlayers": "Piwantaq pukllanki?",
+  "gameStats_averagePlayers": "Pukllaqkunapa chawpi yupaynin",
+  "gameStats_noData": "Manaraq willakuy kanchu",
+  "gameStats_versusDraws": "Versus sortiyukuna",
+  "gameStats_versusMatches": "Versus nisqapa sapa rikchʼayninpi pukllaykuna",
+  "gameStats_trackingNotice": "Musuq yupaqkuna kay musuqyachiymantapacha qillqanku.",
+  "gameStats_spins": "Muyuykuna",
+  "rouletteModeForFun": "Kusikunaypaq"
 }

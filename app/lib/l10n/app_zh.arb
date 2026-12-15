@@ -552,5 +552,22 @@
   "rewardShop_statistics": "游戏统计",
   "rewardShop_bottleGame": "转瓶子",
   "rewardShop_playTime": "游戏时长",
-  "rewardShop_features": "功能"
+  "rewardShop_features": "功能",
+  "gameStats_progress": "游戏进度",
+  "gameStats_activity": "我玩了多少？",
+  "gameStats_time": "时间",
+  "gameStats_totalTime": "总时长",
+  "gameStats_prompts": "问题与挑战",
+  "gameStats_gamesAndSpins": "游戏局数和转动次数",
+  "gameStats_boardSpaces": "棋盘格子",
+  "gameStats_group": "我的小组",
+  "gameStats_groupSize": "小组人数",
+  "gameStats_groupPlayers": "你和谁一起玩？",
+  "gameStats_averagePlayers": "平均玩家人数",
+  "gameStats_noData": "暂无数据",
+  "gameStats_versusDraws": "Versus 抽选次数",
+  "gameStats_versusMatches": "各 Versus 模式的游戏局数",
+  "gameStats_trackingNotice": "新增的计数器从本次更新起开始记录。",
+  "gameStats_spins": "转动次数",
+  "rouletteModeForFun": "娱乐模式"
 }

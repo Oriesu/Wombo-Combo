@@ -552,5 +552,22 @@
   "rewardShop_statistics": "খেলৰ পৰিসংখ্যা",
   "rewardShop_bottleGame": "বটল ঘূৰাওক",
   "rewardShop_playTime": "খেলাৰ সময়",
-  "rewardShop_features": "সুবিধাসমূহ"
+  "rewardShop_features": "সুবিধাসমূহ",
+  "gameStats_progress": "খেলৰ অগ্ৰগতি",
+  "gameStats_activity": "মই কিমান খেলিলোঁ?",
+  "gameStats_time": "সময়",
+  "gameStats_totalTime": "মুঠ সময়",
+  "gameStats_prompts": "প্ৰশ্ন আৰু প্ৰত্যাহ্বান",
+  "gameStats_gamesAndSpins": "খেল আৰু ঘূৰণ",
+  "gameStats_boardSpaces": "ব’ৰ্ডৰ ঘৰবোৰ",
+  "gameStats_group": "মোৰ দল",
+  "gameStats_groupSize": "দলৰ আকাৰ",
+  "gameStats_groupPlayers": "তুমি কাৰ লগত খেলা?",
+  "gameStats_averagePlayers": "খেলুৱৈৰ গড় সংখ্যা",
+  "gameStats_noData": "এতিয়াও তথ্য নাই",
+  "gameStats_versusDraws": "Versus লটাৰী",
+  "gameStats_versusMatches": "Versus মোড অনুসৰি খেল",
+  "gameStats_trackingNotice": "নতুন কাউণ্টাৰবোৰে এই আপডেটৰ পৰা তথ্য লিপিবদ্ধ কৰে।",
+  "gameStats_spins": "ঘূৰণ",
+  "rouletteModeForFun": "ধেমালিৰ বাবে"
 }

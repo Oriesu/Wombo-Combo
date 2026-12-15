@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Statystyki gry",
   "rewardShop_bottleGame": "Zakręć butelką",
   "rewardShop_playTime": "Czas gry",
-  "rewardShop_features": "Funkcje"
+  "rewardShop_features": "Funkcje",
+  "gameStats_progress": "Postępy w grze",
+  "gameStats_activity": "Ile czasu spędzam na grze?",
+  "gameStats_time": "Czas",
+  "gameStats_totalTime": "Łączny czas",
+  "gameStats_prompts": "Pytania i wyzwania",
+  "gameStats_gamesAndSpins": "Gry i zakręcenia",
+  "gameStats_boardSpaces": "Pola na planszy",
+  "gameStats_group": "Moja grupa",
+  "gameStats_groupSize": "Wielkość grupy",
+  "gameStats_groupPlayers": "Z kim grasz?",
+  "gameStats_averagePlayers": "Średnia liczba graczy",
+  "gameStats_noData": "Brak danych",
+  "gameStats_versusDraws": "Losowania Versus",
+  "gameStats_versusMatches": "Gry według trybu Versus",
+  "gameStats_trackingNotice": "Nowe liczniki działają od tej aktualizacji.",
+  "gameStats_spins": "Zakręcenia",
+  "rouletteModeForFun": "Dla zabawy"
 }

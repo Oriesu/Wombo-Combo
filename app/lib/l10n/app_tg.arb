@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Омори бозӣ",
   "rewardShop_bottleGame": "Шишаро чархонед",
   "rewardShop_playTime": "Вақти бозӣ",
-  "rewardShop_features": "Имконот"
+  "rewardShop_features": "Имконот",
+  "gameStats_progress": "Пешрафти бозӣ",
+  "gameStats_activity": "Чӣ қадар бозӣ кардам?",
+  "gameStats_time": "Вақт",
+  "gameStats_totalTime": "Вақти умумӣ",
+  "gameStats_prompts": "Саволҳо ва супоришҳо",
+  "gameStats_gamesAndSpins": "Бозиҳо ва чархишҳо",
+  "gameStats_boardSpaces": "Хонаҳои тахта",
+  "gameStats_group": "Гурӯҳи ман",
+  "gameStats_groupSize": "Андозаи гурӯҳ",
+  "gameStats_groupPlayers": "Бо кӣ бозӣ мекунӣ?",
+  "gameStats_averagePlayers": "Шумораи миёнаи бозигарон",
+  "gameStats_noData": "Ҳоло маълумот нест",
+  "gameStats_versusDraws": "Қуръакашиҳои Versus",
+  "gameStats_versusMatches": "Бозиҳо аз рӯи реҷаи Versus",
+  "gameStats_trackingNotice": "Ҳисобкунакҳои нав аз ин навсозӣ маълумотро сабт мекунанд.",
+  "gameStats_spins": "Чархишҳо",
+  "rouletteModeForFun": "Барои фароғат"
 }

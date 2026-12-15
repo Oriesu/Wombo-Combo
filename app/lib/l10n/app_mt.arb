@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Statistika tal-logħba",
   "rewardShop_bottleGame": "Dawwar il-flixkun",
   "rewardShop_playTime": "Ħin tal-logħob",
-  "rewardShop_features": "Funzjonijiet"
+  "rewardShop_features": "Funzjonijiet",
+  "gameStats_progress": "Progress tal-logħba",
+  "gameStats_activity": "Kemm lgħabt?",
+  "gameStats_time": "Ħin",
+  "gameStats_totalTime": "Ħin totali",
+  "gameStats_prompts": "Mistoqsijiet u sfidi",
+  "gameStats_gamesAndSpins": "Logħob u dawriet",
+  "gameStats_boardSpaces": "Kaxxi fuq il-bord",
+  "gameStats_group": "Il-grupp tiegħi",
+  "gameStats_groupSize": "Daqs tal-grupp",
+  "gameStats_groupPlayers": "Ma’ min tilgħab?",
+  "gameStats_averagePlayers": "Għadd medju ta’ plejers",
+  "gameStats_noData": "Għad m’hemmx data",
+  "gameStats_versusDraws": "Tlugħ bix-xorti ta’ Versus",
+  "gameStats_versusMatches": "Logħob skont il-modalità Versus",
+  "gameStats_trackingNotice": "Il-counters il-ġodda jirreġistraw id-data minn dan l-aġġornament ’il quddiem.",
+  "gameStats_spins": "Dawriet",
+  "rouletteModeForFun": "Għall-gost"
 }

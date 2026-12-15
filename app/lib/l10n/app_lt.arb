@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Žaidimo statistika",
   "rewardShop_bottleGame": "Sukti butelį",
   "rewardShop_playTime": "Žaidimo laikas",
-  "rewardShop_features": "Funkcijos"
+  "rewardShop_features": "Funkcijos",
+  "gameStats_progress": "Žaidimo eiga",
+  "gameStats_activity": "Kiek žaidžiau?",
+  "gameStats_time": "Laikas",
+  "gameStats_totalTime": "Bendras laikas",
+  "gameStats_prompts": "Klausimai ir iššūkiai",
+  "gameStats_gamesAndSpins": "Žaidimai ir sukimai",
+  "gameStats_boardSpaces": "Lentos langeliai",
+  "gameStats_group": "Mano grupė",
+  "gameStats_groupSize": "Grupės dydis",
+  "gameStats_groupPlayers": "Su kuo žaidi?",
+  "gameStats_averagePlayers": "Vidutinis žaidėjų skaičius",
+  "gameStats_noData": "Duomenų dar nėra",
+  "gameStats_versusDraws": "Versus burtų traukimai",
+  "gameStats_versusMatches": "Žaidimai pagal Versus režimą",
+  "gameStats_trackingNotice": "Naujų skaitiklių rodmenys įrašomi nuo šio atnaujinimo.",
+  "gameStats_spins": "Sukimai",
+  "rouletteModeForFun": "Pramogai"
 }

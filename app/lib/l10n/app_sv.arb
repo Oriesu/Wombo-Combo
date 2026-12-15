@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Spelstatistik",
   "rewardShop_bottleGame": "Snurra flaskan",
   "rewardShop_playTime": "Speltid",
-  "rewardShop_features": "Funktioner"
+  "rewardShop_features": "Funktioner",
+  "gameStats_progress": "Spelframsteg",
+  "gameStats_activity": "Hur mycket har jag spelat?",
+  "gameStats_time": "Tid",
+  "gameStats_totalTime": "Total tid",
+  "gameStats_prompts": "Frågor och utmaningar",
+  "gameStats_gamesAndSpins": "Spel och snurr",
+  "gameStats_boardSpaces": "Rutor på spelplanen",
+  "gameStats_group": "Min grupp",
+  "gameStats_groupSize": "Gruppstorlek",
+  "gameStats_groupPlayers": "Vem spelar du med?",
+  "gameStats_averagePlayers": "Genomsnittligt antal spelare",
+  "gameStats_noData": "Inga data än",
+  "gameStats_versusDraws": "Versus-lottningar",
+  "gameStats_versusMatches": "Spel per Versus-läge",
+  "gameStats_trackingNotice": "Nya räknare registreras från och med den här uppdateringen.",
+  "gameStats_spins": "Snurr",
+  "rouletteModeForFun": "På skoj"
 }

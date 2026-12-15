@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Hrajna statistika",
   "rewardShop_bottleGame": "Blešu wjerćeć",
   "rewardShop_playTime": "Hrajny čas",
-  "rewardShop_features": "Funkcije"
+  "rewardShop_features": "Funkcije",
+  "gameStats_progress": "Postup w hrě",
+  "gameStats_activity": "Kelko sym hrał?",
+  "gameStats_time": "Čas",
+  "gameStats_totalTime": "Cyłkowny čas",
+  "gameStats_prompts": "Prašenja a wužadanja",
+  "gameStats_gamesAndSpins": "Hry a zawjerćenja",
+  "gameStats_boardSpaces": "Pola na hracej desce",
+  "gameStats_group": "Moja skupina",
+  "gameStats_groupSize": "Wulkosć skupiny",
+  "gameStats_groupPlayers": "Z kim hraješ?",
+  "gameStats_averagePlayers": "Přerězna ličba hrajerjow",
+  "gameStats_noData": "Hišće žane daty",
+  "gameStats_versusDraws": "Losowanja Versus",
+  "gameStats_versusMatches": "Hry po modusu Versus",
+  "gameStats_trackingNotice": "Nowe ličaki registruja daty wot tuteje aktualizacije.",
+  "gameStats_spins": "Zawjerćenja",
+  "rouletteModeForFun": "Za zabawu"
 }

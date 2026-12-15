@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Статистика игре",
   "rewardShop_bottleGame": "Заврти флашу",
   "rewardShop_playTime": "Време играња",
-  "rewardShop_features": "Функције"
+  "rewardShop_features": "Функције",
+  "gameStats_progress": "Напредак у игри",
+  "gameStats_activity": "Колико сам играо?",
+  "gameStats_time": "Време",
+  "gameStats_totalTime": "Укупно време",
+  "gameStats_prompts": "Питања и изазови",
+  "gameStats_gamesAndSpins": "Игре и окретања",
+  "gameStats_boardSpaces": "Поља на табли",
+  "gameStats_group": "Моја група",
+  "gameStats_groupSize": "Величина групе",
+  "gameStats_groupPlayers": "С ким играш?",
+  "gameStats_averagePlayers": "Просечан број играча",
+  "gameStats_noData": "Још нема података",
+  "gameStats_versusDraws": "Извлачења за Versus",
+  "gameStats_versusMatches": "Игре по режиму Versus",
+  "gameStats_trackingNotice": "Нови бројачи бележе податке од овог ажурирања.",
+  "gameStats_spins": "Окретања",
+  "rouletteModeForFun": "За забаву"
 }

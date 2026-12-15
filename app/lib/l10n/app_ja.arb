@@ -552,5 +552,22 @@
   "rewardShop_statistics": "ゲーム統計",
   "rewardShop_bottleGame": "ボトル回し",
   "rewardShop_playTime": "プレイ時間",
-  "rewardShop_features": "機能"
+  "rewardShop_features": "機能",
+  "gameStats_progress": "ゲームの進行状況",
+  "gameStats_activity": "どれくらい遊んだ？",
+  "gameStats_time": "時間",
+  "gameStats_totalTime": "合計時間",
+  "gameStats_prompts": "質問とチャレンジ",
+  "gameStats_gamesAndSpins": "プレイ回数とスピン数",
+  "gameStats_boardSpaces": "ボードのマス",
+  "gameStats_group": "自分のグループ",
+  "gameStats_groupSize": "グループの人数",
+  "gameStats_groupPlayers": "誰と遊んでいる？",
+  "gameStats_averagePlayers": "平均プレイヤー数",
+  "gameStats_noData": "まだデータがありません",
+  "gameStats_versusDraws": "Versusの抽選回数",
+  "gameStats_versusMatches": "Versusのモード別プレイ回数",
+  "gameStats_trackingNotice": "新しい項目は今回のアップデートから記録されます。",
+  "gameStats_spins": "スピン数",
+  "rouletteModeForFun": "お楽しみ"
 }

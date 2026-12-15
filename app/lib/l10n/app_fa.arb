@@ -552,5 +552,22 @@
   "rewardShop_statistics": "آمار بازی",
   "rewardShop_bottleGame": "چرخاندن بطری",
   "rewardShop_playTime": "زمان بازی",
-  "rewardShop_features": "امکانات"
+  "rewardShop_features": "امکانات",
+  "gameStats_progress": "پیشرفت بازی",
+  "gameStats_activity": "چقدر بازی کرده‌ام؟",
+  "gameStats_time": "زمان",
+  "gameStats_totalTime": "زمان کل",
+  "gameStats_prompts": "پرسش‌ها و چالش‌ها",
+  "gameStats_gamesAndSpins": "بازی‌ها و چرخش‌ها",
+  "gameStats_boardSpaces": "خانه‌های صفحهٔ بازی",
+  "gameStats_group": "گروه من",
+  "gameStats_groupSize": "اندازهٔ گروه",
+  "gameStats_groupPlayers": "با چه کسی بازی می‌کنی؟",
+  "gameStats_averagePlayers": "میانگین تعداد بازیکنان",
+  "gameStats_noData": "هنوز داده‌ای نیست",
+  "gameStats_versusDraws": "قرعه‌کشی‌های Versus",
+  "gameStats_versusMatches": "بازی‌ها به تفکیک حالت Versus",
+  "gameStats_trackingNotice": "شمارنده‌های جدید از این به‌روزرسانی به بعد داده‌ها را ثبت می‌کنند.",
+  "gameStats_spins": "چرخش‌ها",
+  "rouletteModeForFun": "برای سرگرمی"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "遊戲統計",
   "rewardShop_bottleGame": "轉樽",
   "rewardShop_playTime": "遊玩時間",
-  "rewardShop_features": "功能"
+  "rewardShop_features": "功能",
+  "gameStats_progress": "遊戲進度",
+  "gameStats_activity": "我玩咗幾多？",
+  "gameStats_time": "時間",
+  "gameStats_totalTime": "總時間",
+  "gameStats_prompts": "問題同挑戰",
+  "gameStats_gamesAndSpins": "遊戲局數同轉盤次數",
+  "gameStats_boardSpaces": "棋盤格仔",
+  "gameStats_group": "我嘅小組",
+  "gameStats_groupSize": "小組人數",
+  "gameStats_groupPlayers": "你同邊個玩？",
+  "gameStats_averagePlayers": "平均玩家人數",
+  "gameStats_noData": "暫時未有資料",
+  "gameStats_versusDraws": "Versus 抽選次數",
+  "gameStats_versusMatches": "各個 Versus 模式嘅局數",
+  "gameStats_trackingNotice": "新計數器由今次更新開始記錄。",
+  "gameStats_spins": "轉盤次數",
+  "rouletteModeForFun": "玩吓啫"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Spillip kisitsisitigut paasissutissartai",
   "rewardShop_bottleGame": "Puiaasaq kaavitiguk",
   "rewardShop_playTime": "Spillernerup sivisussusia",
-  "rewardShop_features": "Atuuffiit"
+  "rewardShop_features": "Atuuffiit",
+  "gameStats_progress": "Pinnguarnerup ingerlanera",
+  "gameStats_activity": "Qanoq annertutigisumik pinnguarpunga?",
+  "gameStats_time": "Piffissaq",
+  "gameStats_totalTime": "Piffissaq katillugu",
+  "gameStats_prompts": "Apeqqutit unammilligassallu",
+  "gameStats_gamesAndSpins": "Pinnguarnerit kaavititsinerillu",
+  "gameStats_boardSpaces": "Pinnguaatip kipparissui",
+  "gameStats_group": "Eqimattakka",
+  "gameStats_groupSize": "Eqimattap angissusaa",
+  "gameStats_groupPlayers": "Kina pinnguaqatigisarpiuk?",
+  "gameStats_averagePlayers": "Pinnguartut agguaqatigiissillugit",
+  "gameStats_noData": "Suli paasissutissaqanngilaq",
+  "gameStats_versusDraws": "Versus-imi makitsinerit",
+  "gameStats_versusMatches": "Versus-imi pinnguaatsit malillugit pinnguarnerit",
+  "gameStats_trackingNotice": "Kisitsissutit nutaat nutarterinermit matumannga nalunaarsuillutik aallartipput.",
+  "gameStats_spins": "Kaavititsinerit",
+  "rouletteModeForFun": "Nuannisarnissamut"
 }

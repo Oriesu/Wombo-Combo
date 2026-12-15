@@ -552,5 +552,22 @@
   "rewardShop_statistics": "ಆಟದ ಅಂಕಿಅಂಶಗಳು",
   "rewardShop_bottleGame": "ಬಾಟಲಿಯನ್ನು ತಿರುಗಿಸಿ",
   "rewardShop_playTime": "ಆಟದ ಸಮಯ",
-  "rewardShop_features": "ಸೌಲಭ್ಯಗಳು"
+  "rewardShop_features": "ಸೌಲಭ್ಯಗಳು",
+  "gameStats_progress": "ಆಟದ ಪ್ರಗತಿ",
+  "gameStats_activity": "ನಾನು ಎಷ್ಟು ಆಡಿದ್ದೇನೆ?",
+  "gameStats_time": "ಸಮಯ",
+  "gameStats_totalTime": "ಒಟ್ಟು ಸಮಯ",
+  "gameStats_prompts": "ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಸವಾಲುಗಳು",
+  "gameStats_gamesAndSpins": "ಆಟಗಳು ಮತ್ತು ಸುತ್ತುಗಳು",
+  "gameStats_boardSpaces": "ಮಣೆಯ ಮೇಲಿನ ಚೌಕಗಳು",
+  "gameStats_group": "ನನ್ನ ಗುಂಪು",
+  "gameStats_groupSize": "ಗುಂಪಿನ ಗಾತ್ರ",
+  "gameStats_groupPlayers": "ನೀವು ಯಾರೊಂದಿಗೆ ಆಡುತ್ತೀರಿ?",
+  "gameStats_averagePlayers": "ಆಟಗಾರರ ಸರಾಸರಿ ಸಂಖ್ಯೆ",
+  "gameStats_noData": "ಇನ್ನೂ ಡೇಟಾ ಇಲ್ಲ",
+  "gameStats_versusDraws": "Versus ಚೀಟಿ ಎತ್ತುವಿಕೆ",
+  "gameStats_versusMatches": "Versus ಮೋಡ್ ಪ್ರಕಾರ ಆಟಗಳು",
+  "gameStats_trackingNotice": "ಹೊಸ ಕೌಂಟರ್‌ಗಳು ಈ ಅಪ್‌ಡೇಟ್‌ನಿಂದ ಡೇಟಾ ದಾಖಲಿಸುತ್ತವೆ.",
+  "gameStats_spins": "ಸುತ್ತುಗಳು",
+  "rouletteModeForFun": "ಮೋಜಿಗಾಗಿ"
 }

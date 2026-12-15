@@ -552,5 +552,22 @@
   "rewardShop_statistics": "게임 통계",
   "rewardShop_bottleGame": "병 돌리기",
   "rewardShop_playTime": "플레이 시간",
-  "rewardShop_features": "기능"
+  "rewardShop_features": "기능",
+  "gameStats_progress": "게임 진행 상황",
+  "gameStats_activity": "얼마나 플레이했나요?",
+  "gameStats_time": "시간",
+  "gameStats_totalTime": "총 시간",
+  "gameStats_prompts": "질문과 도전 과제",
+  "gameStats_gamesAndSpins": "게임 및 회전 횟수",
+  "gameStats_boardSpaces": "게임판 칸",
+  "gameStats_group": "내 그룹",
+  "gameStats_groupSize": "그룹 인원",
+  "gameStats_groupPlayers": "누구와 함께 플레이하나요?",
+  "gameStats_averagePlayers": "평균 플레이어 수",
+  "gameStats_noData": "아직 데이터가 없습니다",
+  "gameStats_versusDraws": "Versus 추첨 횟수",
+  "gameStats_versusMatches": "Versus 모드별 게임 횟수",
+  "gameStats_trackingNotice": "새 항목은 이번 업데이트부터 기록됩니다.",
+  "gameStats_spins": "회전 횟수",
+  "rouletteModeForFun": "재미로 하기"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Statistika grona",
   "rewardShop_bottleGame": "Flašku wjerśeś",
   "rewardShop_playTime": "Cas granja",
-  "rewardShop_features": "Funkcije"
+  "rewardShop_features": "Funkcije",
+  "gameStats_progress": "Póstup w grě",
+  "gameStats_activity": "Wjele som grał?",
+  "gameStats_time": "Cas",
+  "gameStats_totalTime": "Cełkowny cas",
+  "gameStats_prompts": "Pšašanja a wužadanja",
+  "gameStats_gamesAndSpins": "Gry a zawjerśenja",
+  "gameStats_boardSpaces": "Póla na grajnej desce",
+  "gameStats_group": "Mója kupka",
+  "gameStats_groupSize": "Wjelikosć kupki",
+  "gameStats_groupPlayers": "Z kim grajoš?",
+  "gameStats_averagePlayers": "Pśerězna licba graczow",
+  "gameStats_noData": "Hyšći žedne daty",
+  "gameStats_versusDraws": "Losowanja Versus",
+  "gameStats_versusMatches": "Gry pó modusu Versus",
+  "gameStats_trackingNotice": "Nowe licaki registrěruju daty wót toś teje aktualizacije.",
+  "gameStats_spins": "Zawjerśenja",
+  "rouletteModeForFun": "Za zabawu"
 }

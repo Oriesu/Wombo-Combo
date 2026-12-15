@@ -552,5 +552,22 @@
   "rewardShop_features": "ႁၢင်ႊၽၢင်",
   "rewardShop_playTime": "ၶၢဝ်းယၢမ်းလဵၼ်ႈ",
   "rewardShop_reorderPlayers": "ၶိုၼ်းၶပ်ႉၽူႈလဵၼ်ႈ",
-  "rewardShop_statistics": "ၶေႃႈမုၼ်းတူဝ်ၼပ်ႉၵဵမ်း"
+  "rewardShop_statistics": "ၶေႃႈမုၼ်းတူဝ်ၼပ်ႉၵဵမ်း",
+  "gameStats_progress": "လွင်ႈၶိုၼ်ႈယႂ်ႇၵဵမ်း",
+  "gameStats_activity": "ၵဝ်လဵၼ်ႈမႃးၵႃႈႁိုဝ်ယဝ်ႉ?",
+  "gameStats_time": "ၶၢဝ်းယၢမ်း",
+  "gameStats_totalTime": "ၶၢဝ်းယၢမ်းတင်းမူတ်း",
+  "gameStats_prompts": "ၶေႃႈထၢမ်လႄႈ လွင်ႈၶဵင်ႇတႃႉ",
+  "gameStats_gamesAndSpins": "ၵဵမ်းလႄႈ ပွၵ်ႈပၼ်ႇ",
+  "gameStats_boardSpaces": "လွၵ်းၼိူဝ်ပႅၼ်ႈ",
+  "gameStats_group": "ၸုမ်းၵဝ်",
+  "gameStats_groupSize": "တၢင်းယႂ်ႇၸုမ်း",
+  "gameStats_groupPlayers": "သူလဵၼ်ႈၸွမ်းၽႂ်?",
+  "gameStats_averagePlayers": "တူဝ်ၼပ်ႉၽူႈလဵၼ်ႈတၢၼ်ႇပၢၼ်ႇ",
+  "gameStats_noData": "ပႆႇမီးၶေႃႈမုၼ်း",
+  "gameStats_versusDraws": "လွင်ႈၸၼ်သလၢၵ်ႈ Versus",
+  "gameStats_versusMatches": "ၵဵမ်းၸွမ်းပိူင် Versus",
+  "gameStats_trackingNotice": "တူဝ်ၼပ်ႉမႂ်ႇတႄႇမၢႆတွင်းတီႈၵၢၼ်မႄးမႂ်ႇၼႆႉ။",
+  "gameStats_spins": "ပွၵ်ႈပၼ်ႇ",
+  "rouletteModeForFun": "တႃႇမူၼ်ႈသိူဝ်း"
 }

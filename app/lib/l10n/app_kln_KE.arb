@@ -538,5 +538,22 @@
   "versusTextTwerkDuelInfo": "Omarar twerk okwek aeng' en sait ne nwach. Bik alak kogochi kura chito ne kimarar en oret ne lel kosir ne bo age. Ur ye imache kityo.",
   "versusTextWantedInfo": "Cheng' itondosiek 3 che kergei ak itondo ne kiboru, en itondosiek 35 che bendi en komosing'ung'. Ne tai konyor tugul 3 ko ibelisyei. Ye katar sekondisiek 20, ne tinye pointisiek che chang' kosir che bo chito age ko ibelisyei. Ye kergei pointisiek, ko u agenge.",
   "rewardShop_reorderPlayers": "Wal ng'o ne tayi ak ng'o ne isibu en bik che uren",
-  "rewardShop_features": "Tuguk che imuch iya"
+  "rewardShop_features": "Tuguk che imuch iya",
+  "gameStats_progress": "Taietab ureriet",
+  "gameStats_activity": "Kaurer nee kararan?",
+  "gameStats_time": "Kasarta",
+  "gameStats_totalTime": "Kasarta tugul",
+  "gameStats_prompts": "Tebutiet ak temutik",
+  "gameStats_gamesAndSpins": "Urerisiek ak kayaitosiek",
+  "gameStats_boardSpaces": "Mraba chebo bodit",
+  "gameStats_group": "Tibinyun",
+  "gameStats_groupSize": "Eitiondab tibit",
+  "gameStats_groupPlayers": "Iurere ak ngʼo?",
+  "gameStats_averagePlayers": "Pich chebo kwenut",
+  "gameStats_noData": "Mami ngʼal tugul agoi nguni",
+  "gameStats_versusDraws": "Kesubetab Versus",
+  "gameStats_versusMatches": "Urerisiek eng ortinwekab Versus",
+  "gameStats_trackingNotice": "Koitoe kaigaiik che leel kigire ngʼalek kongʼete walet ni.",
+  "gameStats_spins": "Kayaitosiek",
+  "rouletteModeForFun": "Ongibo boiboyet"
 }

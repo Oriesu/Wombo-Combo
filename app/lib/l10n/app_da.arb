@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Spilstatistik",
   "rewardShop_bottleGame": "Drej flasken",
   "rewardShop_playTime": "Spilletid",
-  "rewardShop_features": "Funktioner"
+  "rewardShop_features": "Funktioner",
+  "gameStats_progress": "Spilfremskridt",
+  "gameStats_activity": "Hvor meget har jeg spillet?",
+  "gameStats_time": "Tid",
+  "gameStats_totalTime": "Samlet tid",
+  "gameStats_prompts": "Spørgsmål og udfordringer",
+  "gameStats_gamesAndSpins": "Spil og drej",
+  "gameStats_boardSpaces": "Felter på brættet",
+  "gameStats_group": "Min gruppe",
+  "gameStats_groupSize": "Gruppestørrelse",
+  "gameStats_groupPlayers": "Hvem spiller du med?",
+  "gameStats_averagePlayers": "Gennemsnitligt antal spillere",
+  "gameStats_noData": "Ingen data endnu",
+  "gameStats_versusDraws": "Versus-lodtrækninger",
+  "gameStats_versusMatches": "Spil pr. Versus-tilstand",
+  "gameStats_trackingNotice": "Nye tællere registreres fra denne opdatering.",
+  "gameStats_spins": "Drej",
+  "rouletteModeForFun": "For sjov"
 }
