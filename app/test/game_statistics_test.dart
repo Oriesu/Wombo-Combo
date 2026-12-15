@@ -30,5 +30,24 @@ void main() {
     if (!usesIosTarget) expected['cell:rule'] = 3;
     expect(statistics.counts, expected);
     expect(jsonDecode(prefs.getString(key)!), expected);
+
+    final snapshot = statistics.counts;
+    expect(identical(statistics.counts, snapshot), isTrue);
+    expect(() => snapshot['cell:truth'] = 99, throwsUnsupportedError);
+    statistics.cell('truth');
+    statistics.cell('truth');
+    statistics.group(['Ana', 'Ana', 'Bea']);
+    await statistics.load();
+    expect(snapshot['cell:truth'], 7);
+    expect(statistics.counts['cell:truth'], 9);
+    expect(statistics.counts['group:sessions'], 1);
+    expect(statistics.counts['group:players'], 2);
+    expect(statistics.counts['player:Ana'], 1);
+    expect(statistics.counts, jsonDecode(prefs.getString(key)!));
+
+    await prefs.setString(key, jsonEncode({'cell:truth': 20}));
+    statistics.cell('truth');
+    await statistics.load();
+    expect(statistics.counts, {'cell:truth': 21});
   });
 }

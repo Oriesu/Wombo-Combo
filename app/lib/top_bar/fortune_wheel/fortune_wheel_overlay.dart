@@ -51,7 +51,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
   late final AnimationController _spinController;
   final math.Random _random = math.Random();
 
-  double _rotation = -FortuneWheelLayout.everyoneSweep / 2;
+  final _rotation = ValueNotifier<double>(-FortuneWheelLayout.everyoneSweep / 2);
   double _startRotation = 0;
   double _endRotation = 0;
   int? _selectedIndex;
@@ -72,6 +72,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
   @override
   void dispose() {
     _spinController.dispose();
+    _rotation.dispose();
     super.dispose();
   }
 
@@ -88,7 +89,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
     GameStatistics.instance.game('fortuneWheel', widget.players);
     final index = _layout.sectorIndexAt(_endRotation);
     setState(() {
-      _rotation = _endRotation;
+      _rotation.value = _endRotation;
       _eggResult = _layout.sectors[index].isEgg;
       _selectedIndex = _eggResult ? null : index;
       if (_eggResult) _layout = FortuneWheelLayout(widget.players);
@@ -101,9 +102,9 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
 
     _eggResult = false;
     final selectedAngle = _random.nextDouble() * FortuneWheelLayout.fullTurn;
-    _startRotation = FortuneWheelLayout.normalize(_rotation);
+    _startRotation = FortuneWheelLayout.normalize(_rotation.value);
     _endRotation = _layout.endRotation(current: _startRotation, selectedAngle: selectedAngle, completeTurns: 4 + _random.nextInt(2));
-    _rotation = _startRotation;
+    _rotation.value = _startRotation;
 
     if (AppAccessibility.reduceMotion(context)) {
       AppAudioController.instance.playTick();
@@ -119,10 +120,10 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
     final progress = Curves.easeInOutCubic.transform(_spinController.value);
     final newRotation = _startRotation + (_endRotation - _startRotation) * progress;
 
-    if (_layout.boundariesCrossed(_rotation, newRotation) > 0) {
+    if (_layout.boundariesCrossed(_rotation.value, newRotation) > 0) {
       AppAudioController.instance.playTick();
     }
-    setState(() => _rotation = newRotation);
+    _rotation.value = newRotation;
   }
 
   void _onSpinStatus(AnimationStatus status) {
@@ -196,8 +197,9 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                     LayoutBuilder(
                       builder: (context, constraints) {
                         final diameter = constraints.maxWidth * LayoutMetrics.wheelDiameterFraction;
-                        final painter = _FortuneWheelPainter(layout: _layout, rotation: _rotation, highContrast: highContrast,
-                          borderColor: AppEventPalette.overlayAccent(context));
+                        final painter = _FortuneWheelPainter(layout: _layout, highContrast: highContrast,
+                          borderColor: AppEventPalette.overlayAccent(context),
+                          hubColor: AppEventPalette.normalTone(const Color(0xFF24003D), 0.30));
                         return Center(
                           child: SizedBox(
                             width: diameter,
@@ -210,16 +212,17 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
                                   child: Semantics(
                                     label: context.l10n.fortuneWheel,
                                     value: result,
-                                    child: CustomPaint(
-                                      size: Size.square(diameter),
-                                      painter: painter,
-                                      child: SizedBox.square(
-                                        dimension: diameter,
-                                        child: Stack(alignment: Alignment.center, children: [
-                                          for (final (index, sector) in _layout.sectors.indexed)
-                                            _sectorLabel(context, sector, painter._sectorColor(index), diameter, everyoneLabel)
-                                        ])
-                                      )
+                                    child: SizedBox.square(
+                                      dimension: diameter,
+                                      child: Stack(alignment: Alignment.center, children: [
+                                        Positioned.fill(child: ValueListenableBuilder<double>(
+                                          valueListenable: _rotation,
+                                          builder: (context, angle, child) => Transform.rotate(angle: angle, child: child),
+                                          child: RepaintBoundary(child: CustomPaint(painter: painter))
+                                        )),
+                                        for (final (index, sector) in _layout.sectors.indexed)
+                                          _sectorLabel(context, sector, painter._sectorColor(index), diameter, everyoneLabel)
+                                      ])
                                     )
                                   )
                                 ),
@@ -313,15 +316,22 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
 
   Widget _sectorLabel(BuildContext context, FortuneWheelSector sector, Color fill, double diameter, String everyoneLabel) {
     final radius = diameter / 2 - 3;
-    final angle = _rotation - math.pi / 2 + sector.start + sector.sweep / 2;
-    final offset = Offset.fromDirection(angle, radius * 0.61);
+    final baseAngle = -math.pi / 2 + sector.start + sector.sweep / 2;
+    Widget position(Widget child, {bool rotateText = true}) => ValueListenableBuilder<double>(
+      valueListenable: _rotation,
+      child: child,
+      builder: (context, rotation, child) {
+        final angle = rotation + baseAngle;
+        var textAngle = angle + math.pi / 2;
+        if (math.cos(textAngle) < 0) textAngle += math.pi;
+        return Transform.translate(offset: Offset.fromDirection(angle, radius * 0.61),
+          child: rotateText ? Transform.rotate(angle: textAngle, child: child) : child);
+      }
+    );
     if (sector.isEgg) {
-      return Transform.translate(offset: offset, child: Image.asset('assets/eventos/pascua/huevo7.webp',
-        width: diameter * 0.10, excludeFromSemantics: true));
+      return position(Image.asset('assets/eventos/pascua/huevo7.webp',
+        width: diameter * 0.10, excludeFromSemantics: true), rotateText: false);
     }
-
-    var textAngle = angle + math.pi / 2;
-    if (math.cos(textAngle) < 0) textAngle += math.pi;
     final labelWidth = math.min(radius * 1.10, radius * math.max(0.14, 0.75 * sector.sweep));
     final style = TextStyle(
       color: AppEventPalette.isLightEasterBlue(fill) ? AppEventPalette.easterPink : AppEventPalette.lightTextColor(Colors.white),
@@ -331,29 +341,27 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
       shadows: const [Shadow(color: Colors.black54, blurRadius: 3)]
     );
     final player = sector.player;
-    return Transform.translate(offset: offset, child: Transform.rotate(angle: textAngle,
-      child: SizedBox(width: labelWidth, height: radius * 0.35, child: FittedBox(fit: BoxFit.scaleDown,
+    return position(SizedBox(width: labelWidth, height: radius * 0.35, child: FittedBox(fit: BoxFit.scaleDown,
         child: SizedBox(width: labelWidth, child: player == null
             ? Text(everyoneLabel, style: style, textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis)
             : PlayerName(player, players: widget.players, style: style, textAlign: TextAlign.center,
                 maxLines: 2, overflow: TextOverflow.ellipsis))
       ))
-    ));
+    );
   }
 }
 
 class _FortuneWheelPainter extends CustomPainter {
   const _FortuneWheelPainter({
     required this.layout,
-    required this.rotation,
     required this.highContrast,
-    required this.borderColor
+    required this.borderColor,
+    required this.hubColor
   });
 
   final FortuneWheelLayout layout;
-  final double rotation;
   final bool highContrast;
-  final Color borderColor;
+  final Color borderColor, hubColor;
 
   static const List<Color> _playerColors = [
     Color(0xFF1565C0),
@@ -384,7 +392,7 @@ class _FortuneWheelPainter extends CustomPainter {
 
     for (var i = 0; i < layout.sectors.length; i++) {
       final sector = layout.sectors[i];
-      final startAngle = -math.pi / 2 + sector.start + rotation;
+      final startAngle = -math.pi / 2 + sector.start;
       final path = Path()
         ..moveTo(center.dx, center.dy)
         ..arcTo(circle, startAngle, sector.sweep, false)
@@ -395,12 +403,11 @@ class _FortuneWheelPainter extends CustomPainter {
     }
 
     canvas.drawCircle(center, radius, border);
-    canvas.drawCircle(center, radius * 0.075, Paint()..color = AppEventPalette.normalTone(const Color(0xFF24003D), 0.30));
+    canvas.drawCircle(center, radius * 0.075, Paint()..color = hubColor);
     canvas.drawCircle(center, radius * 0.075, border);
   }
 
   @override
-  bool shouldRepaint(covariant _FortuneWheelPainter oldDelegate) => rotation != oldDelegate.rotation ||
-      layout != oldDelegate.layout ||
-      highContrast != oldDelegate.highContrast || borderColor != oldDelegate.borderColor;
+  bool shouldRepaint(covariant _FortuneWheelPainter oldDelegate) => layout != oldDelegate.layout ||
+      highContrast != oldDelegate.highContrast || borderColor != oldDelegate.borderColor || hubColor != oldDelegate.hubColor;
 }

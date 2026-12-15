@@ -552,5 +552,22 @@
   "rewardShop_statistics": "ስታቲስቲክስ ጸወታ",
   "rewardShop_bottleGame": "ጠርሙዝ ኣዙር",
   "rewardShop_playTime": "ግዜ ጸወታ",
-  "rewardShop_features": "ተግባራት"
+  "rewardShop_features": "ተግባራት",
+  "gameStats_progress": "ምዕባለ ጸወታ",
+  "gameStats_activity": "ክንደይ ተጻዊተ?",
+  "gameStats_time": "ግዜ",
+  "gameStats_totalTime": "ጠቕላላ ግዜ",
+  "gameStats_prompts": "ሕቶታትን ብድሆታትን",
+  "gameStats_gamesAndSpins": "ጸወታታትን ምዝዋራትን",
+  "gameStats_boardSpaces": "ሳጹናት ሰሌዳ",
+  "gameStats_group": "ጉጅለይ",
+  "gameStats_groupSize": "ዓቐን ጉጅለ",
+  "gameStats_groupPlayers": "ምስ መን ትጻወት?",
+  "gameStats_averagePlayers": "ማእከላይ ብዝሒ ተጻወትቲ",
+  "gameStats_noData": "ገና ሓበሬታ የለን",
+  "gameStats_versusDraws": "ዕጫታት Versus",
+  "gameStats_versusMatches": "ጸወታታት ብዓይነት Versus",
+  "gameStats_trackingNotice": "እቶም ሓደስቲ ቆጸርቲ ካብዚ ምሕዳስ ጀሚሮም ይምዝግቡ።",
+  "gameStats_spins": "ምዝዋራት",
+  "rouletteModeForFun": "ንመዘናግዒ"
 }

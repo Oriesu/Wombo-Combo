@@ -552,5 +552,22 @@
   "rewardShop_features": "Gij yunghcawq",
   "rewardShop_playTime": "Seizgan guh'angq",
   "rewardShop_reorderPlayers": "Baiz gij bouxguh'angq moq",
-  "rewardShop_statistics": "Gyoepsuenq gij youxhi"
+  "rewardShop_statistics": "Gyoepsuenq gij youxhi",
+  "gameStats_progress": "Gij cingqdoz guh'angq",
+  "gameStats_activity": "Gou guh'angq geijlai lo?",
+  "gameStats_time": "Seizgan",
+  "gameStats_totalTime": "Seizgan cungj",
+  "gameStats_prompts": "Vwndiz caeuq dauqdoengh",
+  "gameStats_gamesAndSpins": "Gij guh'angq caeuq baenq",
+  "gameStats_boardSpaces": "Gij guengh daiz guh'angq",
+  "gameStats_group": "Duivuj gou",
+  "gameStats_groupSize": "Duivuj miz geij boux",
+  "gameStats_groupPlayers": "Mwngz caeuq byawz guh'angq?",
+  "gameStats_averagePlayers": "Bouxguh'angq bingzginh",
+  "gameStats_noData": "Caengz miz sojgiq",
+  "gameStats_versusDraws": "Gij senj Versus",
+  "gameStats_versusMatches": "Gij guh'angq ciuq fuengsik Versus",
+  "gameStats_trackingNotice": "Gij gih soq moq daj mbat gaijmoq neix haij sij roengz.",
+  "gameStats_spins": "Baenq",
+  "rouletteModeForFun": "Guh'angq gaenh"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Jokoaren estatistikak",
   "rewardShop_bottleGame": "Botilaren jokoa",
   "rewardShop_playTime": "Joko-denbora",
-  "rewardShop_features": "Funtzioak"
+  "rewardShop_features": "Funtzioak",
+  "gameStats_progress": "Jokoaren aurrerapena",
+  "gameStats_activity": "Zenbat jokatu dut?",
+  "gameStats_time": "Denbora",
+  "gameStats_totalTime": "Denbora guztira",
+  "gameStats_prompts": "Galderak eta erronkak",
+  "gameStats_gamesAndSpins": "Partidak eta biraketak",
+  "gameStats_boardSpaces": "Taulako laukiak",
+  "gameStats_group": "Nire taldea",
+  "gameStats_groupSize": "Taldearen tamaina",
+  "gameStats_groupPlayers": "Norekin jokatzen duzu?",
+  "gameStats_averagePlayers": "Batez besteko jokalariak",
+  "gameStats_noData": "Oraindik ez dago daturik",
+  "gameStats_versusDraws": "Versus sorrerak",
+  "gameStats_versusMatches": "Versus modu bakoitzeko partidak",
+  "gameStats_trackingNotice": "Kontagailu berriak eguneratze honetatik aurrera erregistratzen dira.",
+  "gameStats_spins": "Biraketak",
+  "rouletteModeForFun": "Dibertitzeko"
 }

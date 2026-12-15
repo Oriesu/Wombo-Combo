@@ -552,5 +552,22 @@
   "rewardShop_statistics": "ဂိမ်းစာရင်းအင်း",
   "rewardShop_bottleGame": "ပုလင်းလှည့်ရန်",
   "rewardShop_playTime": "ကစားချိန်",
-  "rewardShop_features": "လုပ်ဆောင်ချက်များ"
+  "rewardShop_features": "လုပ်ဆောင်ချက်များ",
+  "gameStats_progress": "ဂိမ်းတိုးတက်မှု",
+  "gameStats_activity": "ဘယ်လောက်ကစားပြီးပြီလဲ။",
+  "gameStats_time": "အချိန်",
+  "gameStats_totalTime": "စုစုပေါင်းအချိန်",
+  "gameStats_prompts": "မေးခွန်းများနှင့် စိန်ခေါ်မှုများ",
+  "gameStats_gamesAndSpins": "ဂိမ်းများနှင့် လှည့်ကြိမ်များ",
+  "gameStats_boardSpaces": "ဘုတ်ပေါ်ရှိအကွက်များ",
+  "gameStats_group": "ကျွန်ုပ်၏အဖွဲ့",
+  "gameStats_groupSize": "အဖွဲ့ဝင်ဦးရေ",
+  "gameStats_groupPlayers": "ဘယ်သူနဲ့ ကစားလဲ။",
+  "gameStats_averagePlayers": "ပျမ်းမျှကစားသမားဦးရေ",
+  "gameStats_noData": "ဒေတာမရှိသေးပါ",
+  "gameStats_versusDraws": "Versus မဲနှိုက်မှုများ",
+  "gameStats_versusMatches": "Versus မုဒ်အလိုက် ဂိမ်းများ",
+  "gameStats_trackingNotice": "ယခုအပ်ဒိတ်မှစ၍ ကောင်တာအသစ်များက မှတ်တမ်းတင်ပါမည်။",
+  "gameStats_spins": "လှည့်ကြိမ်များ",
+  "rouletteModeForFun": "အပျော်ကစားရန်"
 }

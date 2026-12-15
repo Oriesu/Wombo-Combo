@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Staitisticí an chluiche",
   "rewardShop_bottleGame": "Cas an buidéal",
   "rewardShop_playTime": "Am imeartha",
-  "rewardShop_features": "Gnéithe"
+  "rewardShop_features": "Gnéithe",
+  "gameStats_progress": "Dul chun cinn sa chluiche",
+  "gameStats_activity": "Cé mhéad atá imeartha agam?",
+  "gameStats_time": "Am",
+  "gameStats_totalTime": "Am iomlán",
+  "gameStats_prompts": "Ceisteanna agus dúshláin",
+  "gameStats_gamesAndSpins": "Cluichí agus casadh",
+  "gameStats_boardSpaces": "Cearnóga ar an gclár",
+  "gameStats_group": "Mo ghrúpa",
+  "gameStats_groupSize": "Méid an ghrúpa",
+  "gameStats_groupPlayers": "Cé leis a n-imríonn tú?",
+  "gameStats_averagePlayers": "Meánlíon imreoirí",
+  "gameStats_noData": "Níl aon sonraí fós ann",
+  "gameStats_versusDraws": "Crannchuir Versus",
+  "gameStats_versusMatches": "Cluichí de réir mód Versus",
+  "gameStats_trackingNotice": "Taifeadann na háiritheoirí nua sonraí ón nuashonrú seo ar aghaidh.",
+  "gameStats_spins": "Casadh",
+  "rouletteModeForFun": "Mar spraoi"
 }

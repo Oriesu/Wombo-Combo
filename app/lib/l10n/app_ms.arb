@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Statistik permainan",
   "rewardShop_bottleGame": "Putar botol",
   "rewardShop_playTime": "Masa bermain",
-  "rewardShop_features": "Ciri-ciri"
+  "rewardShop_features": "Ciri-ciri",
+  "gameStats_progress": "Kemajuan permainan",
+  "gameStats_activity": "Berapa banyak saya sudah bermain?",
+  "gameStats_time": "Masa",
+  "gameStats_totalTime": "Jumlah masa",
+  "gameStats_prompts": "Soalan dan cabaran",
+  "gameStats_gamesAndSpins": "Permainan dan putaran",
+  "gameStats_boardSpaces": "Petak papan permainan",
+  "gameStats_group": "Kumpulan saya",
+  "gameStats_groupSize": "Saiz kumpulan",
+  "gameStats_groupPlayers": "Anda bermain dengan siapa?",
+  "gameStats_averagePlayers": "Purata bilangan pemain",
+  "gameStats_noData": "Belum ada data",
+  "gameStats_versusDraws": "Cabutan Versus",
+  "gameStats_versusMatches": "Permainan mengikut mod Versus",
+  "gameStats_trackingNotice": "Kaunter baharu mula merekod data sejak kemas kini ini.",
+  "gameStats_spins": "Putaran",
+  "rouletteModeForFun": "Suka-suka"
 }

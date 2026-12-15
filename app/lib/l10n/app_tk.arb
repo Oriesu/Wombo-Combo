@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Oýun statistikasy",
   "rewardShop_bottleGame": "Çüýşäni aýla",
   "rewardShop_playTime": "Oýun wagty",
-  "rewardShop_features": "Aýratynlyklar"
+  "rewardShop_features": "Aýratynlyklar",
+  "gameStats_progress": "Oýnuň gidişi",
+  "gameStats_activity": "Näçe oýnadym?",
+  "gameStats_time": "Wagt",
+  "gameStats_totalTime": "Umumy wagt",
+  "gameStats_prompts": "Soraglar we ýumuşlar",
+  "gameStats_gamesAndSpins": "Oýunlar we aýlawlar",
+  "gameStats_boardSpaces": "Tagtadaky öýjükler",
+  "gameStats_group": "Toparym",
+  "gameStats_groupSize": "Toparyň ululygy",
+  "gameStats_groupPlayers": "Kim bilen oýnaýarsyň?",
+  "gameStats_averagePlayers": "Oýunçylaryň ortaça sany",
+  "gameStats_noData": "Entek maglumat ýok",
+  "gameStats_versusDraws": "Versus bijeleri",
+  "gameStats_versusMatches": "Versus tertibi boýunça oýunlar",
+  "gameStats_trackingNotice": "Täze hasaplaýjylar şu täzelenmeden başlap maglumatlary ýazga alýar.",
+  "gameStats_spins": "Aýlawlar",
+  "rouletteModeForFun": "Güýmenje üçin"
 }

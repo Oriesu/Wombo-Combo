@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Tirakoobka ciyaarta",
   "rewardShop_bottleGame": "Wareeji dhalada",
   "rewardShop_playTime": "Waqtiga ciyaarta",
-  "rewardShop_features": "Astaamaha"
+  "rewardShop_features": "Astaamaha",
+  "gameStats_progress": "Horumarka ciyaarta",
+  "gameStats_activity": "Intee baan ciyaaray?",
+  "gameStats_time": "Waqtiga",
+  "gameStats_totalTime": "Wadarta waqtiga",
+  "gameStats_prompts": "Su’aalo iyo caqabado",
+  "gameStats_gamesAndSpins": "Ciyaaro iyo wareejinno",
+  "gameStats_boardSpaces": "Godadka looxa",
+  "gameStats_group": "Kooxdayda",
+  "gameStats_groupSize": "Tirada kooxda",
+  "gameStats_groupPlayers": "Yaad la ciyaartaa?",
+  "gameStats_averagePlayers": "Celceliska tirada ciyaartoyda",
+  "gameStats_noData": "Weli xog ma jirto",
+  "gameStats_versusDraws": "Bakhtiyaa-nasiibka Versus",
+  "gameStats_versusMatches": "Ciyaaraha hab kasta oo Versus ah",
+  "gameStats_trackingNotice": "Tiriyeyaasha cusub waxay bilaabaan diiwaangelinta xogta laga bilaabo cusboonaysiintan.",
+  "gameStats_spins": "Wareejinno",
+  "rouletteModeForFun": "Madadaalo"
 }

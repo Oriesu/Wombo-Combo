@@ -552,5 +552,22 @@
   "rewardShop_statistics": "കളിയുടെ സ്ഥിതിവിവരക്കണക്കുകൾ",
   "rewardShop_bottleGame": "കുപ്പി കറക്കുക",
   "rewardShop_playTime": "കളിച്ച സമയം",
-  "rewardShop_features": "സൗകര്യങ്ങൾ"
+  "rewardShop_features": "സൗകര്യങ്ങൾ",
+  "gameStats_progress": "കളിയിലെ പുരോഗതി",
+  "gameStats_activity": "ഞാൻ എത്ര കളിച്ചു?",
+  "gameStats_time": "സമയം",
+  "gameStats_totalTime": "ആകെ സമയം",
+  "gameStats_prompts": "ചോദ്യങ്ങളും വെല്ലുവിളികളും",
+  "gameStats_gamesAndSpins": "കളികളും കറക്കങ്ങളും",
+  "gameStats_boardSpaces": "ബോർഡിലെ കളങ്ങൾ",
+  "gameStats_group": "എന്റെ കൂട്ടം",
+  "gameStats_groupSize": "കൂട്ടത്തിലെ അംഗസംഖ്യ",
+  "gameStats_groupPlayers": "ആരോടൊപ്പമാണ് കളിക്കുന്നത്?",
+  "gameStats_averagePlayers": "കളിക്കാരുടെ ശരാശരി എണ്ണം",
+  "gameStats_noData": "ഇതുവരെ വിവരങ്ങളില്ല",
+  "gameStats_versusDraws": "Versus നറുക്കെടുപ്പുകൾ",
+  "gameStats_versusMatches": "Versus മോഡ് അനുസരിച്ചുള്ള കളികൾ",
+  "gameStats_trackingNotice": "പുതിയ കൗണ്ടറുകൾ ഈ അപ്‌ഡേറ്റ് മുതൽ വിവരങ്ങൾ രേഖപ്പെടുത്തും.",
+  "gameStats_spins": "കറക്കങ്ങൾ",
+  "rouletteModeForFun": "വിനോദത്തിന്"
 }

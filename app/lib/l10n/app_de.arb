@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Spielstatistiken",
   "rewardShop_bottleGame": "Flaschendrehen",
   "rewardShop_playTime": "Spielzeit",
-  "rewardShop_features": "Funktionen"
+  "rewardShop_features": "Funktionen",
+  "gameStats_progress": "Spielfortschritt",
+  "gameStats_activity": "Wie viel habe ich gespielt?",
+  "gameStats_time": "Zeit",
+  "gameStats_totalTime": "Gesamtzeit",
+  "gameStats_prompts": "Fragen und Aufgaben",
+  "gameStats_gamesAndSpins": "Spiele und Drehungen",
+  "gameStats_boardSpaces": "Spielfelder",
+  "gameStats_group": "Meine Gruppe",
+  "gameStats_groupSize": "Gruppengröße",
+  "gameStats_groupPlayers": "Mit wem spielst du?",
+  "gameStats_averagePlayers": "Durchschnittliche Spielerzahl",
+  "gameStats_noData": "Noch keine Daten",
+  "gameStats_versusDraws": "Versus-Auslosungen",
+  "gameStats_versusMatches": "Spiele je Versus-Modus",
+  "gameStats_trackingNotice": "Neue Zähler werden ab diesem Update erfasst.",
+  "gameStats_spins": "Drehungen",
+  "rouletteModeForFun": "Zum Spaß"
 }

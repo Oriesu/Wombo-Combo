@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Game record",
   "rewardShop_bottleGame": "Turn di bottle",
   "rewardShop_playTime": "Time wey una play",
-  "rewardShop_features": "Wetin you fit unlock"
+  "rewardShop_features": "Wetin you fit unlock",
+  "gameStats_progress": "How di game dey go",
+  "gameStats_activity": "How much I don play?",
+  "gameStats_time": "Time",
+  "gameStats_totalTime": "All di time",
+  "gameStats_prompts": "Questions and challenges dem",
+  "gameStats_gamesAndSpins": "Games and spins dem",
+  "gameStats_boardSpaces": "Boxes for di board",
+  "gameStats_group": "My group",
+  "gameStats_groupSize": "How big di group be",
+  "gameStats_groupPlayers": "Who you dey play with?",
+  "gameStats_averagePlayers": "Average number of people wey dey play",
+  "gameStats_noData": "Data never dey",
+  "gameStats_versusDraws": "Versus draws dem",
+  "gameStats_versusMatches": "Games for each Versus mode",
+  "gameStats_trackingNotice": "Di new counters go start to dey record from dis update.",
+  "gameStats_spins": "Spins dem",
+  "rouletteModeForFun": "Na for fun"
 }

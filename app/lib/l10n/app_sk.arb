@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Štatistiky hry",
   "rewardShop_bottleGame": "Roztočiť fľašu",
   "rewardShop_playTime": "Čas hrania",
-  "rewardShop_features": "Funkcie"
+  "rewardShop_features": "Funkcie",
+  "gameStats_progress": "Postup v hre",
+  "gameStats_activity": "Koľko mám odohrané?",
+  "gameStats_time": "Čas",
+  "gameStats_totalTime": "Celkový čas",
+  "gameStats_prompts": "Otázky a výzvy",
+  "gameStats_gamesAndSpins": "Hry a zatočenia",
+  "gameStats_boardSpaces": "Políčka na doske",
+  "gameStats_group": "Moja skupina",
+  "gameStats_groupSize": "Veľkosť skupiny",
+  "gameStats_groupPlayers": "S kým hráš?",
+  "gameStats_averagePlayers": "Priemerný počet hráčov",
+  "gameStats_noData": "Zatiaľ žiadne údaje",
+  "gameStats_versusDraws": "Žrebovania Versus",
+  "gameStats_versusMatches": "Hry podľa režimu Versus",
+  "gameStats_trackingNotice": "Nové počítadlá zaznamenávajú údaje od tejto aktualizácie.",
+  "gameStats_spins": "Zatočenia",
+  "rouletteModeForFun": "Pre zábavu"
 }

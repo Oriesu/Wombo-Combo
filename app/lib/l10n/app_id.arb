@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Statistik permainan",
   "rewardShop_bottleGame": "Putar botol",
   "rewardShop_playTime": "Waktu bermain",
-  "rewardShop_features": "Fitur"
+  "rewardShop_features": "Fitur",
+  "gameStats_progress": "Progres permainan",
+  "gameStats_activity": "Seberapa banyak aku sudah bermain?",
+  "gameStats_time": "Waktu",
+  "gameStats_totalTime": "Total waktu",
+  "gameStats_prompts": "Pertanyaan dan tantangan",
+  "gameStats_gamesAndSpins": "Permainan dan putaran",
+  "gameStats_boardSpaces": "Petak papan permainan",
+  "gameStats_group": "Grupku",
+  "gameStats_groupSize": "Ukuran grup",
+  "gameStats_groupPlayers": "Kamu bermain dengan siapa?",
+  "gameStats_averagePlayers": "Rata-rata jumlah pemain",
+  "gameStats_noData": "Belum ada data",
+  "gameStats_versusDraws": "Undian Versus",
+  "gameStats_versusMatches": "Permainan per mode Versus",
+  "gameStats_trackingNotice": "Penghitung baru mulai mencatat data sejak pembaruan ini.",
+  "gameStats_spins": "Putaran",
+  "rouletteModeForFun": "Untuk bersenang-senang"
 }

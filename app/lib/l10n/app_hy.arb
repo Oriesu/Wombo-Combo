@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Խաղի վիճակագրություն",
   "rewardShop_bottleGame": "Պտտել շիշը",
   "rewardShop_playTime": "Խաղի ժամանակը",
-  "rewardShop_features": "Գործառույթներ"
+  "rewardShop_features": "Գործառույթներ",
+  "gameStats_progress": "Խաղի առաջընթացը",
+  "gameStats_activity": "Որքա՞ն եմ խաղացել",
+  "gameStats_time": "Ժամանակ",
+  "gameStats_totalTime": "Ընդհանուր ժամանակ",
+  "gameStats_prompts": "Հարցեր և առաջադրանքներ",
+  "gameStats_gamesAndSpins": "Խաղեր և պտույտներ",
+  "gameStats_boardSpaces": "Խաղատախտակի վանդակներ",
+  "gameStats_group": "Իմ խումբը",
+  "gameStats_groupSize": "Խմբի չափը",
+  "gameStats_groupPlayers": "Ո՞ւմ հետ ես խաղում",
+  "gameStats_averagePlayers": "Խաղացողների միջին թիվը",
+  "gameStats_noData": "Դեռ տվյալներ չկան",
+  "gameStats_versusDraws": "Versus-ի վիճակահանություններ",
+  "gameStats_versusMatches": "Խաղեր ըստ Versus-ի ռեժիմի",
+  "gameStats_trackingNotice": "Նոր հաշվիչները տվյալներ են գրանցում այս թարմացումից սկսած։",
+  "gameStats_spins": "Պտույտներ",
+  "rouletteModeForFun": "Զվարճանքի համար"
 }

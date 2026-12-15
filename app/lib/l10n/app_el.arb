@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Στατιστικά παιχνιδιού",
   "rewardShop_bottleGame": "Γύρισε το μπουκάλι",
   "rewardShop_playTime": "Χρόνος παιχνιδιού",
-  "rewardShop_features": "Λειτουργίες"
+  "rewardShop_features": "Λειτουργίες",
+  "gameStats_progress": "Πρόοδος παιχνιδιού",
+  "gameStats_activity": "Πόσο έχω παίξει;",
+  "gameStats_time": "Χρόνος",
+  "gameStats_totalTime": "Συνολικός χρόνος",
+  "gameStats_prompts": "Ερωτήσεις και προκλήσεις",
+  "gameStats_gamesAndSpins": "Παρτίδες και περιστροφές",
+  "gameStats_boardSpaces": "Θέσεις στο ταμπλό",
+  "gameStats_group": "Η ομάδα μου",
+  "gameStats_groupSize": "Μέγεθος ομάδας",
+  "gameStats_groupPlayers": "Με ποιον παίζεις;",
+  "gameStats_averagePlayers": "Μέσος αριθμός παικτών",
+  "gameStats_noData": "Δεν υπάρχουν ακόμα δεδομένα",
+  "gameStats_versusDraws": "Κληρώσεις Versus",
+  "gameStats_versusMatches": "Παρτίδες ανά λειτουργία Versus",
+  "gameStats_trackingNotice": "Οι νέοι μετρητές καταγράφουν δεδομένα από αυτή την ενημέρωση και μετά.",
+  "gameStats_spins": "Περιστροφές",
+  "rouletteModeForFun": "Για πλάκα"
 }

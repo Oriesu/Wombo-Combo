@@ -68,5 +68,6 @@
         "type": "int"
       }
     }
-  }
+  },
+  "rouletteModeShots": "كؤوس صغيرة"
 }

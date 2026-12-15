@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Тоглоомын статистик",
   "rewardShop_bottleGame": "Лонх эргүүлэх",
   "rewardShop_playTime": "Тоглосон хугацаа",
-  "rewardShop_features": "Үйлдлүүд"
+  "rewardShop_features": "Үйлдлүүд",
+  "gameStats_progress": "Тоглоомын явц",
+  "gameStats_activity": "Би хэр их тоглосон бэ?",
+  "gameStats_time": "Хугацаа",
+  "gameStats_totalTime": "Нийт хугацаа",
+  "gameStats_prompts": "Асуулт ба сорилт",
+  "gameStats_gamesAndSpins": "Тоглолт ба эргэлт",
+  "gameStats_boardSpaces": "Хөлгийн нүднүүд",
+  "gameStats_group": "Миний бүлэг",
+  "gameStats_groupSize": "Бүлгийн хэмжээ",
+  "gameStats_groupPlayers": "Хэнтэй тоглодог вэ?",
+  "gameStats_averagePlayers": "Тоглогчдын дундаж тоо",
+  "gameStats_noData": "Мэдээлэл хараахан алга",
+  "gameStats_versusDraws": "Versus сугалаа",
+  "gameStats_versusMatches": "Versus горим тус бүрийн тоглолт",
+  "gameStats_trackingNotice": "Шинэ тоолуурууд энэ шинэчлэлтээс эхлэн бүртгэнэ.",
+  "gameStats_spins": "Эргэлт",
+  "rouletteModeForFun": "Зугаацах"
 }

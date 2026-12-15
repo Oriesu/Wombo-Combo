@@ -74,7 +74,7 @@ Future<RouletteMode?> showRouletteModeOverlay(BuildContext context) async {
                               children: [
                                 if (!usesIosTarget) ...[
                                   button(RouletteMode.shots, LightButtonTone.first,
-                                    const Text('Shots', textAlign: TextAlign.center)),
+                                    Text(dialogContext.l10n.rouletteModeShots, textAlign: TextAlign.center)),
                                   const SizedBox(width: 12)
                                 ],
                                 button(RouletteMode.diamonds, LightButtonTone.second,
@@ -85,7 +85,7 @@ Future<RouletteMode?> showRouletteModeOverlay(BuildContext context) async {
                                   ), enabled: enabled),
                                 const SizedBox(width: 12),
                                 button(RouletteMode.forFun, LightButtonTone.first,
-                                  const Text('For fun', textAlign: TextAlign.center))
+                                  Text(dialogContext.l10n.rouletteModeForFun, textAlign: TextAlign.center))
                               ]
                             )
                           );

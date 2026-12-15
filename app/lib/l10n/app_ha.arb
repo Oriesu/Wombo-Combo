@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Ƙididdigar wasa",
   "rewardShop_bottleGame": "Juya kwalba",
   "rewardShop_playTime": "Lokacin wasa",
-  "rewardShop_features": "Fasaloli"
+  "rewardShop_features": "Fasaloli",
+  "gameStats_progress": "Ci gaban wasa",
+  "gameStats_activity": "Nawa na yi wasa?",
+  "gameStats_time": "Lokaci",
+  "gameStats_totalTime": "Jimillar lokaci",
+  "gameStats_prompts": "Tambayoyi da ƙalubale",
+  "gameStats_gamesAndSpins": "Wasanni da juyawa",
+  "gameStats_boardSpaces": "Murabba’ai a kan allo",
+  "gameStats_group": "Rukunina",
+  "gameStats_groupSize": "Girman rukuni",
+  "gameStats_groupPlayers": "Da wa kake wasa?",
+  "gameStats_averagePlayers": "Matsakaicin adadin ’yan wasa",
+  "gameStats_noData": "Babu bayanai tukuna",
+  "gameStats_versusDraws": "Ƙuri’un Versus",
+  "gameStats_versusMatches": "Wasanni bisa yanayin Versus",
+  "gameStats_trackingNotice": "Sabbin na’urorin ƙidaya suna fara rubuta bayanai daga wannan sabuntawa.",
+  "gameStats_spins": "Juyawa",
+  "rouletteModeForFun": "Don nishaɗi"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Takwimu za mchezo",
   "rewardShop_bottleGame": "Zungusha chupa",
   "rewardShop_playTime": "Muda wa kucheza",
-  "rewardShop_features": "Vipengele"
+  "rewardShop_features": "Vipengele",
+  "gameStats_progress": "Maendeleo ya mchezo",
+  "gameStats_activity": "Nimecheza kiasi gani?",
+  "gameStats_time": "Muda",
+  "gameStats_totalTime": "Jumla ya muda",
+  "gameStats_prompts": "Maswali na changamoto",
+  "gameStats_gamesAndSpins": "Michezo na mizunguko",
+  "gameStats_boardSpaces": "Visanduku vya ubao",
+  "gameStats_group": "Kikundi changu",
+  "gameStats_groupSize": "Ukubwa wa kikundi",
+  "gameStats_groupPlayers": "Unacheza na nani?",
+  "gameStats_averagePlayers": "Wastani wa idadi ya wachezaji",
+  "gameStats_noData": "Bado hakuna data",
+  "gameStats_versusDraws": "Droo za Versus",
+  "gameStats_versusMatches": "Michezo kwa kila hali ya Versus",
+  "gameStats_trackingNotice": "Vihesabu vipya vinaanza kurekodi data kuanzia sasisho hili.",
+  "gameStats_spins": "Mizunguko",
+  "rouletteModeForFun": "Kwa burudani"
 }

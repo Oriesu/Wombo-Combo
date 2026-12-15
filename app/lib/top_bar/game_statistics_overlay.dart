@@ -33,21 +33,7 @@ class _GameStatisticsScreen extends StatefulWidget {
 class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
   late final Future<void> _loaded = GameStatistics.instance.load();
 
-  // Existing game names use the normal localization system. New section
-  // labels have translations for the supported primary languages.
-  static const _labels = <String, List<String>>{
-    'es': ['Progreso del juego', '¿Cuánto he jugado?', 'Tiempo', 'Tiempo total', 'Prompts', 'Partidas y tiradas', 'Casillas del tablero', 'Mi grupo', 'Tamaño del grupo', '¿Con quién juegas?', 'Jugadores de media', 'Sin datos todavía', 'Generaciones de Versus', 'Partidas por modo de Versus', 'Los nuevos contadores se registran desde esta actualización.', 'Inicio', 'Meta', 'Tiradas', 'Partidas'],
-    'en': ['Game progress', 'How much have I played?', 'Time', 'Total time', 'Prompts', 'Games and spins', 'Board spaces', 'My group', 'Group size', 'Who do you play with?', 'Average players', 'No data yet', 'Versus draws', 'Games by Versus mode', 'New counters are recorded from this update onwards.', 'Start', 'Finish', 'Spins', 'Games'],
-    'ca': ['Progrés del joc', 'Quant he jugat?', 'Temps', 'Temps total', 'Prompts', 'Partides i tirades', 'Caselles del tauler', 'El meu grup', 'Mida del grup', 'Amb qui jugues?', 'Mitjana de jugadors', 'Encara no hi ha dades', 'Generacions de Versus', 'Partides per mode de Versus', 'Els nous comptadors es registren a partir d’aquesta actualització.', 'Inici', 'Meta', 'Tirades', 'Partides'],
-    'gl': ['Progreso do xogo', 'Canto xoguei?', 'Tempo', 'Tempo total', 'Prompts', 'Partidas e tiradas', 'Casas do taboleiro', 'O meu grupo', 'Tamaño do grupo', 'Con quen xogas?', 'Media de xogadores', 'Aínda non hai datos', 'Xeracións de Versus', 'Partidas por modo de Versus', 'Os novos contadores rexístranse desde esta actualización.', 'Inicio', 'Meta', 'Tiradas', 'Partidas'],
-    'eu': ['Jokoaren aurrerapena', 'Zenbat jokatu dut?', 'Denbora', 'Denbora guztira', 'Galderak eta erronkak', 'Partidak eta biraketak', 'Taulako laukiak', 'Nire taldea', 'Taldearen tamaina', 'Norekin jokatzen duzu?', 'Batez besteko jokalariak', 'Oraindik ez dago daturik', 'Versus sorrerak', 'Versus modu bakoitzeko partidak', 'Kontagailu berriak eguneratze honetatik aurrera erregistratzen dira.', 'Hasiera', 'Helmuga', 'Biraketak', 'Partidak'],
-    'fr': ['Progression du jeu', 'Combien ai-je joué ?', 'Temps', 'Temps total', 'Questions et défis', 'Parties et tours', 'Cases du plateau', 'Mon groupe', 'Taille du groupe', 'Avec qui joues-tu ?', 'Joueurs en moyenne', 'Pas encore de données', 'Tirages de Versus', 'Parties par mode Versus', 'Les nouveaux compteurs sont enregistrés à partir de cette mise à jour.', 'Départ', 'Arrivée', 'Tours', 'Parties'],
-    'de': ['Spielfortschritt', 'Wie viel habe ich gespielt?', 'Zeit', 'Gesamtzeit', 'Fragen und Aufgaben', 'Spiele und Drehungen', 'Spielfelder', 'Meine Gruppe', 'Gruppengröße', 'Mit wem spielst du?', 'Durchschnittliche Spielerzahl', 'Noch keine Daten', 'Versus-Auslosungen', 'Spiele je Versus-Modus', 'Neue Zähler werden ab diesem Update erfasst.', 'Start', 'Ziel', 'Drehungen', 'Spiele'],
-    'it': ['Progressi di gioco', 'Quanto ho giocato?', 'Tempo', 'Tempo totale', 'Domande e sfide', 'Partite e giri', 'Caselle del tabellone', 'Il mio gruppo', 'Dimensione del gruppo', 'Con chi giochi?', 'Giocatori in media', 'Nessun dato ancora', 'Generazioni di Versus', 'Partite per modalità Versus', 'I nuovi contatori vengono registrati da questo aggiornamento.', 'Inizio', 'Arrivo', 'Giri', 'Partite'],
-    'pt': ['Progresso do jogo', 'Quanto joguei?', 'Tempo', 'Tempo total', 'Perguntas e desafios', 'Partidas e giros', 'Casas do tabuleiro', 'O meu grupo', 'Tamanho do grupo', 'Com quem jogas?', 'Média de jogadores', 'Ainda sem dados', 'Gerações de Versus', 'Partidas por modo de Versus', 'Os novos contadores são registados a partir desta atualização.', 'Início', 'Meta', 'Giros', 'Partidas']
-  };
-
-  List<String> get labels => _labels[Localizations.localeOf(context).languageCode] ?? _labels['en']!;
+  String _label(String key) => context.l10n.gameStatsText(key);
 
   String _duration(int milliseconds) {
     final time = Duration(milliseconds: milliseconds);
@@ -119,9 +105,9 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
     final mechanics = RewardShop.mechanics.keys.where(service.owns).length;
     final images = service.ownedImages.length;
     final fraction = service.gameProgressFraction(rewards.progress);
-    return _section(labels[0], [
+    return _section(_label('progress'), [
       Center(child: Semantics(
-        label: labels[0], value: '${(fraction * 100).round()}%',
+        label: _label('progress'), value: '${(fraction * 100).round()}%',
         child: ExcludeSemantics(child: SizedBox.square(dimension: 104,
           child: Stack(alignment: Alignment.center, children: [
             SizedBox.expand(child: CircularProgressIndicator(value: fraction, strokeWidth: 9,
@@ -148,9 +134,9 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
       ('terriblesDecisiones', l.gameTerribleDecisions), ('verdadReto', l.gameTruthDare),
       ('oneTwoThree', l.game321Drink), ('equipos', l.teams),
       ('impostor', l.gameImpostor), ('horseRace', l.gameHorseRace),
-      if (!usesIosTarget) ('roulette:shots', '${l.gameDrinkRoulette} · Shots'),
+      if (!usesIosTarget) ('roulette:shots', '${l.gameDrinkRoulette} · ${l.rouletteModeShots}'),
       ('roulette:diamonds', '${l.gameDrinkRoulette} · ${l.versusText('diamond')}'),
-      ('roulette:forFun', '${l.gameDrinkRoulette} · For fun'),
+      ('roulette:forFun', '${l.gameDrinkRoulette} · ${l.rouletteModeForFun}'),
       ('versus', l.versusText('versus')), ('womboCombo', l.gameWomboCombo),
       if (service.owns(RewardShop.bottle)) ('bottle', l.shopText(RewardShop.bottle)),
       if (service.owns(RewardShop.wheel)) ('fortuneWheel', l.shopText(RewardShop.wheel))
@@ -170,13 +156,13 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
       BoardCellType.communist: () => l.communistRoundTitle,
       BoardCellType.versus: () => l.versusText('versus')
     };
-    return _section(labels[1], [
-      _expandable(labels[2], [
-        _metric(labels[3], _duration(service.totalPlayTime.inMilliseconds)),
+    return _section(_label('activity'), [
+      _expandable(_label('time'), [
+        _metric(_label('totalTime'), _duration(service.totalPlayTime.inMilliseconds)),
         for (final (key, name) in times) _metric(name, _duration(counts['time:$key'] ?? 0),
           fraction: measured == 0 ? 0.0 : (counts['time:$key'] ?? 0) / measured)
       ], expanded: true),
-      _expandable(labels[4], _rows(counts, [
+      _expandable(_label('prompts'), _rows(counts, [
         ('prompt:${PromptPoolKeys.verdades}', l.truthTitle),
         ('prompt:${PromptPoolKeys.retos}', l.cellChallengeTitle),
         ('prompt:${PromptPoolKeys.yoNuncaFrases}', l.gameYoNunca),
@@ -184,20 +170,20 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
         ('prompt:${PromptPoolKeys.equipos}', l.teams),
         ('prompt:${PromptPoolKeys.challenges123}', l.game321Drink)
       ])),
-      _expandable(labels[5], [
+      _expandable(_label('gamesAndSpins'), [
         ..._rows(counts, [
           ('count:impostor', l.gameImpostor), ('count:horseRace', l.gameHorseRace),
-          ('count:roulette', '${l.gameDrinkRoulette} · ${labels[17]}'),
-          ('count:versusGeneration', labels[12]), ('count:womboCombo', l.gameWomboCombo),
-          if (service.owns(RewardShop.bottle)) ('count:bottle', '${l.shopText(RewardShop.bottle)} · ${labels[17]}'),
-          if (service.owns(RewardShop.wheel)) ('count:fortuneWheel', '${l.shopText(RewardShop.wheel)} · ${labels[17]}')
+          ('count:roulette', '${l.gameDrinkRoulette} · ${_label('spins')}'),
+          ('count:versusGeneration', _label('versusDraws')), ('count:womboCombo', l.gameWomboCombo),
+          if (service.owns(RewardShop.bottle)) ('count:bottle', '${l.shopText(RewardShop.bottle)} · ${_label('spins')}'),
+          if (service.owns(RewardShop.wheel)) ('count:fortuneWheel', '${l.shopText(RewardShop.wheel)} · ${_label('spins')}')
         ]),
-        _expandable(labels[13], [
+        _expandable(_label('versusMatches'), [
           for (final challenge in VersusChallenge.values)
             _metric(challenge.title(VersusText.of(context)), '${counts['versus:${challenge.name}'] ?? 0}')
         ])
       ]),
-      _expandable(labels[6], [
+      _expandable(_label('boardSpaces'), [
         for (final entry in cellLabels.entries)
           if (WomboComboLogic.statisticsCellTypes.contains(entry.key))
             _metric(entry.value(), '${counts['cell:${entry.key.name}'] ?? 0}')
@@ -213,12 +199,12 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
           final order = b.value.compareTo(a.value);
           return order != 0 ? order : a.key.compareTo(b.key);
         });
-    return _section(labels[7], [
-      _expandable(labels[8], [
-        _metric(labels[10], sessions == 0 ? '—' : (total / sessions).toStringAsFixed(1))
+    return _section(_label('group'), [
+      _expandable(_label('groupSize'), [
+        _metric(_label('averagePlayers'), sessions == 0 ? '—' : (total / sessions).toStringAsFixed(1))
       ], expanded: true),
-      _expandable(labels[9], [
-        if (ranked.isEmpty) Text(labels[11], style: TextStyle(color: AppEventPalette.headingColor)),
+      _expandable(_label('groupPlayers'), [
+        if (ranked.isEmpty) Text(_label('noData'), style: TextStyle(color: AppEventPalette.headingColor)),
         for (final (index, entry) in ranked.indexed)
           _metric('${index + 1}. ${entry.key.substring(7)}', '${entry.value}',
             fraction: entry.value / ranked.first.value)
@@ -250,7 +236,7 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
                 else const Center(child: CircularProgressIndicator()),
                 _activity(counts),
                 _group(counts),
-                Text(labels[14], textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.headingColor, fontSize: LayoutMetrics.font(context, 12)))
+                Text(_label('trackingNotice'), textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.headingColor, fontSize: LayoutMetrics.font(context, 12)))
               ]);
             })
           );

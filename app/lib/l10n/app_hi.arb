@@ -552,5 +552,22 @@
   "rewardShop_statistics": "खेल के आँकड़े",
   "rewardShop_bottleGame": "बोतल घुमाएँ",
   "rewardShop_playTime": "खेलने का समय",
-  "rewardShop_features": "सुविधाएँ"
+  "rewardShop_features": "सुविधाएँ",
+  "gameStats_progress": "खेल की प्रगति",
+  "gameStats_activity": "मैंने कितना खेला है?",
+  "gameStats_time": "समय",
+  "gameStats_totalTime": "कुल समय",
+  "gameStats_prompts": "सवाल और चुनौतियाँ",
+  "gameStats_gamesAndSpins": "खेल और स्पिन",
+  "gameStats_boardSpaces": "बोर्ड के खाने",
+  "gameStats_group": "मेरा समूह",
+  "gameStats_groupSize": "समूह का आकार",
+  "gameStats_groupPlayers": "आप किसके साथ खेलते हैं?",
+  "gameStats_averagePlayers": "खिलाड़ियों की औसत संख्या",
+  "gameStats_noData": "अभी कोई डेटा नहीं है",
+  "gameStats_versusDraws": "Versus के ड्रॉ",
+  "gameStats_versusMatches": "Versus मोड के अनुसार खेल",
+  "gameStats_trackingNotice": "नए काउंटर इस अपडेट से डेटा दर्ज करना शुरू करते हैं।",
+  "gameStats_spins": "स्पिन",
+  "rouletteModeForFun": "मज़े के लिए"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Statistik dolanan",
   "rewardShop_bottleGame": "Puter botol",
   "rewardShop_playTime": "Wektu dolanan",
-  "rewardShop_features": "Fitur"
+  "rewardShop_features": "Fitur",
+  "gameStats_progress": "Kemajuan dolanan",
+  "gameStats_activity": "Aku wis dolanan sepira kerepe?",
+  "gameStats_time": "Wektu",
+  "gameStats_totalTime": "Gunggung wektu",
+  "gameStats_prompts": "Pitakon lan tantangan",
+  "gameStats_gamesAndSpins": "Dolanan lan puteran",
+  "gameStats_boardSpaces": "Kothak ing papan dolanan",
+  "gameStats_group": "Klompokku",
+  "gameStats_groupSize": "Gedhene klompok",
+  "gameStats_groupPlayers": "Kowe dolanan karo sapa?",
+  "gameStats_averagePlayers": "Rata-rata cacah pemain",
+  "gameStats_noData": "Durung ana data",
+  "gameStats_versusDraws": "Undhian Versus",
+  "gameStats_versusMatches": "Dolanan saben mode Versus",
+  "gameStats_trackingNotice": "Pangétung anyar wiwit nyathet data saka nganyari iki.",
+  "gameStats_spins": "Puteran",
+  "rouletteModeForFun": "Kanggo seneng-seneng"
 }

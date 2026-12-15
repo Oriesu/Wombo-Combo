@@ -47,5 +47,6 @@
       }
     }
   },
-  "winsSipsToDistribute": "{count, plural, =1{NDAEJ 1 AMQ NOIX HAWJ BOUXWNQ} other{NDAEJ {count} AMQ NOIX HAWJ BOUXWNQ}}"
+  "winsSipsToDistribute": "{count, plural, =1{NDAEJ 1 AMQ NOIX HAWJ BOUXWNQ} other{NDAEJ {count} AMQ NOIX HAWJ BOUXWNQ}}",
+  "rouletteModeShots": "Laeuj boi iq"
 }

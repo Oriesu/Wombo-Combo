@@ -552,5 +552,22 @@
   "rewardShop_statistics": "விளையாட்டுப் புள்ளிவிவரங்கள்",
   "rewardShop_bottleGame": "பாட்டிலைச் சுழற்றுக",
   "rewardShop_playTime": "விளையாடிய நேரம்",
-  "rewardShop_features": "அம்சங்கள்"
+  "rewardShop_features": "அம்சங்கள்",
+  "gameStats_progress": "விளையாட்டு முன்னேற்றம்",
+  "gameStats_activity": "நான் எவ்வளவு விளையாடினேன்?",
+  "gameStats_time": "நேரம்",
+  "gameStats_totalTime": "மொத்த நேரம்",
+  "gameStats_prompts": "கேள்விகளும் சவால்களும்",
+  "gameStats_gamesAndSpins": "விளையாட்டுகளும் சுழற்சிகளும்",
+  "gameStats_boardSpaces": "பலகையின் கட்டங்கள்",
+  "gameStats_group": "என் குழு",
+  "gameStats_groupSize": "குழுவின் அளவு",
+  "gameStats_groupPlayers": "யாருடன் விளையாடுகிறீர்கள்?",
+  "gameStats_averagePlayers": "சராசரி வீரர் எண்ணிக்கை",
+  "gameStats_noData": "இன்னும் தரவு இல்லை",
+  "gameStats_versusDraws": "Versus குலுக்கல்கள்",
+  "gameStats_versusMatches": "Versus முறைப்படி விளையாட்டுகள்",
+  "gameStats_trackingNotice": "புதிய எண்ணிகள் இந்தப் புதுப்பிப்பிலிருந்து தரவைப் பதிவு செய்கின்றன.",
+  "gameStats_spins": "சுழற்சிகள்",
+  "rouletteModeForFun": "பொழுதுபோக்காக"
 }

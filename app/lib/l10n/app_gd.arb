@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Staitistig a’ gheama",
   "rewardShop_bottleGame": "Cuir am botal a’ dol mun cuairt",
   "rewardShop_playTime": "Ùine cluiche",
-  "rewardShop_features": "Feartan"
+  "rewardShop_features": "Feartan",
+  "gameStats_progress": "Adhartas sa gheama",
+  "gameStats_activity": "Dè na chluich mi?",
+  "gameStats_time": "Ùine",
+  "gameStats_totalTime": "Ùine iomlan",
+  "gameStats_prompts": "Ceistean is dùbhlain",
+  "gameStats_gamesAndSpins": "Geamannan is cuairtean",
+  "gameStats_boardSpaces": "Ceàrnagan air a’ bhòrd",
+  "gameStats_group": "Mo bhuidheann",
+  "gameStats_groupSize": "Meud a’ bhuidhinn",
+  "gameStats_groupPlayers": "Cò leis a bhios tu a’ cluich?",
+  "gameStats_averagePlayers": "Àireamh chuibheasach de chluicheadairean",
+  "gameStats_noData": "Chan eil dàta ann fhathast",
+  "gameStats_versusDraws": "Tarraingean Versus",
+  "gameStats_versusMatches": "Geamannan a rèir modh Versus",
+  "gameStats_trackingNotice": "Clàraidh na cunntairean ùra dàta bhon ùrachadh seo a-mach.",
+  "gameStats_spins": "Cuairtean",
+  "rouletteModeForFun": "Airson spòrs"
 }

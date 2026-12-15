@@ -552,5 +552,22 @@
   "rewardShop_statistics": "თამაშის სტატისტიკა",
   "rewardShop_bottleGame": "დაატრიალე ბოთლი",
   "rewardShop_playTime": "თამაშის დრო",
-  "rewardShop_features": "ფუნქციები"
+  "rewardShop_features": "ფუნქციები",
+  "gameStats_progress": "თამაშის პროგრესი",
+  "gameStats_activity": "რამდენი ვითამაშე?",
+  "gameStats_time": "დრო",
+  "gameStats_totalTime": "სრული დრო",
+  "gameStats_prompts": "კითხვები და დავალებები",
+  "gameStats_gamesAndSpins": "თამაშები და დატრიალებები",
+  "gameStats_boardSpaces": "დაფის უჯრები",
+  "gameStats_group": "ჩემი ჯგუფი",
+  "gameStats_groupSize": "ჯგუფის ზომა",
+  "gameStats_groupPlayers": "ვისთან ერთად თამაშობ?",
+  "gameStats_averagePlayers": "მოთამაშეთა საშუალო რაოდენობა",
+  "gameStats_noData": "მონაცემები ჯერ არ არის",
+  "gameStats_versusDraws": "Versus-ის წილისყრები",
+  "gameStats_versusMatches": "თამაშები Versus-ის რეჟიმების მიხედვით",
+  "gameStats_trackingNotice": "ახალი მთვლელები მონაცემებს ამ განახლებიდან აღრიცხავს.",
+  "gameStats_spins": "დატრიალებები",
+  "rouletteModeForFun": "გასართობად"
 }

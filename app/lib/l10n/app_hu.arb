@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Játékstatisztikák",
   "rewardShop_bottleGame": "Üvegpörgetés",
   "rewardShop_playTime": "Játékidő",
-  "rewardShop_features": "Funkciók"
+  "rewardShop_features": "Funkciók",
+  "gameStats_progress": "Előrehaladás a játékban",
+  "gameStats_activity": "Mennyit játszottam?",
+  "gameStats_time": "Idő",
+  "gameStats_totalTime": "Összes idő",
+  "gameStats_prompts": "Kérdések és kihívások",
+  "gameStats_gamesAndSpins": "Játékok és pörgetések",
+  "gameStats_boardSpaces": "Táblamezők",
+  "gameStats_group": "A csoportom",
+  "gameStats_groupSize": "Csoportméret",
+  "gameStats_groupPlayers": "Kivel játszol?",
+  "gameStats_averagePlayers": "Átlagos játékosszám",
+  "gameStats_noData": "Még nincs adat",
+  "gameStats_versusDraws": "Versus-sorsolások",
+  "gameStats_versusMatches": "Játékok Versus-módonként",
+  "gameStats_trackingNotice": "Az új számlálók ettől a frissítéstől kezdve rögzítik az adatokat.",
+  "gameStats_spins": "Pörgetések",
+  "rouletteModeForFun": "Szórakozásból"
 }

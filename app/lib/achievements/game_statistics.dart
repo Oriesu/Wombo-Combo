@@ -13,15 +13,30 @@ class GameStatistics extends ChangeNotifier {
     if (!includesDrinkingPrompts) ...{'cell:rule', 'cell:finishDrink', 'cell:drinkAction', 'cell:communist'}
   };
   Future<void> _queue = Future<void>.value();
-  Map<String, int> _counts = {};
+  Map<String, int> _counts = const {};
+  SharedPreferences? _cachedPrefs;
+  String? _cachedRaw;
 
-  Map<String, int> get counts => Map.unmodifiable(_counts);
+  Map<String, int> get counts => _counts;
+
   Future<void> load() => _enqueue(() async {
     final prefs = await SharedPreferences.getInstance();
-    final counts = _decode(prefs.getString(storageKey));
-    if (_removeRetiredCounters(counts)) await _save(prefs, counts);
-    _counts = counts;
+    await _readIfChanged(prefs);
   });
+
+  Future<void> _readIfChanged(SharedPreferences prefs) async {
+    final raw = prefs.getString(storageKey);
+    if (identical(prefs, _cachedPrefs) && raw == _cachedRaw) return;
+    final counts = _decode(raw);
+    final encoded = _removeRetiredCounters(counts) ? await _save(prefs, counts) : raw;
+    _publish(prefs, encoded, counts);
+  }
+
+  void _publish(SharedPreferences prefs, String? raw, Map<String, int> counts) {
+    _counts = Map.unmodifiable(counts);
+    _cachedPrefs = prefs;
+    _cachedRaw = raw;
+  }
 
   static bool _removeRetiredCounters(Map<String, int> counts) {
     final previousLength = counts.length;
@@ -31,10 +46,17 @@ class GameStatistics extends ChangeNotifier {
     return counts.length != previousLength;
   }
 
-  static Future<void> _save(SharedPreferences prefs, Map<String, int> counts) async {
-    if (!await prefs.setString(storageKey, jsonEncode(counts))) {
-      throw StateError('Could not persist game statistics');
+  Future<String> _save(SharedPreferences prefs, Map<String, int> counts) async {
+    final encoded = jsonEncode(counts);
+    try {
+      if (!await prefs.setString(storageKey, encoded)) throw StateError('Could not persist game statistics');
+    } catch (_) {
+      _cachedPrefs = null;
+      _cachedRaw = null;
+      await prefs.reload();
+      rethrow;
     }
+    return encoded;
   }
 
   Future<void> _enqueue(Future<void> Function() operation) {
@@ -59,13 +81,13 @@ class GameStatistics extends ChangeNotifier {
     final owner = GameStatsReporter.owner;
     _enqueue(() async {
       final prefs = await SharedPreferences.getInstance();
-      final updated = _decode(prefs.getString(storageKey));
-      _removeRetiredCounters(updated);
+      await _readIfChanged(prefs);
+      final updated = Map<String, int>.of(_counts);
       for (final entry in increments.entries) {
         updated.update(entry.key, (value) => value + entry.value, ifAbsent: () => entry.value);
       }
-      await _save(prefs, updated);
-      _counts = updated;
+      final encoded = await _save(prefs, updated);
+      _publish(prefs, encoded, updated);
       GameStatsReporter.activity(increments, owner: owner);
       notifyListeners();
     }).ignore();
@@ -89,17 +111,20 @@ class GameStatistics extends ChangeNotifier {
     final count = anonymousCount ?? names.length;
     _add({
       'count:$mode': 1,
-      if (count > 0) ...{
-        'group:sessions': 1, 'group:players': count,
-        for (final name in names) 'player:$name': 1
-      }
+      ..._groupIncrements(names, count)
     });
   }
 
   void group(List<String> players) {
     final names = players.where((name) => name.trim().isNotEmpty).toSet();
     if (names.isEmpty) return;
-    _add({'group:sessions': 1, 'group:players': names.length,
-      for (final name in names) 'player:$name': 1});
+    _add(_groupIncrements(names, names.length));
   }
+
+  static Map<String, int> _groupIncrements(Set<String> names, int count) => {
+    if (count > 0) ...{
+      'group:sessions': 1, 'group:players': count,
+      for (final name in names) 'player:$name': 1
+    }
+  };
 }

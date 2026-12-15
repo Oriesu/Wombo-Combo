@@ -68,5 +68,6 @@
         "type": "int"
       }
     }
-  }
+  },
+  "rouletteModeShots": "အရက်တစ်ခွက်စာ"
 }

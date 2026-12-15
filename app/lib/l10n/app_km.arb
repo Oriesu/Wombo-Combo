@@ -552,5 +552,22 @@
   "rewardShop_statistics": "ស្ថិតិហ្គេម",
   "rewardShop_bottleGame": "បង្វិលដប",
   "rewardShop_playTime": "រយៈពេលលេង",
-  "rewardShop_features": "មុខងារ"
+  "rewardShop_features": "មុខងារ",
+  "gameStats_progress": "វឌ្ឍនភាពហ្គេម",
+  "gameStats_activity": "ខ្ញុំលេងបានប៉ុន្មានហើយ?",
+  "gameStats_time": "ពេលវេលា",
+  "gameStats_totalTime": "ពេលវេលាសរុប",
+  "gameStats_prompts": "សំណួរ និងការប្រកួតប្រជែង",
+  "gameStats_gamesAndSpins": "ហ្គេម និងការបង្វិល",
+  "gameStats_boardSpaces": "ក្រឡាលើក្តារ",
+  "gameStats_group": "ក្រុមរបស់ខ្ញុំ",
+  "gameStats_groupSize": "ទំហំក្រុម",
+  "gameStats_groupPlayers": "អ្នកលេងជាមួយអ្នកណា?",
+  "gameStats_averagePlayers": "ចំនួនអ្នកលេងជាមធ្យម",
+  "gameStats_noData": "មិនទាន់មានទិន្នន័យ",
+  "gameStats_versusDraws": "ការចាប់ឆ្នោត Versus",
+  "gameStats_versusMatches": "ហ្គេមតាមរបៀប Versus",
+  "gameStats_trackingNotice": "ឧបករណ៍រាប់ថ្មីចាប់ផ្តើមកត់ត្រាពីការអាប់ដេតនេះ។",
+  "gameStats_spins": "ការបង្វិល",
+  "rouletteModeForFun": "ដើម្បីកម្សាន្ត"
 }

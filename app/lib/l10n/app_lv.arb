@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Spēles statistika",
   "rewardShop_bottleGame": "Griezt pudeli",
   "rewardShop_playTime": "Spēlēšanas laiks",
-  "rewardShop_features": "Funkcijas"
+  "rewardShop_features": "Funkcijas",
+  "gameStats_progress": "Spēles gaita",
+  "gameStats_activity": "Cik daudz esmu spēlējis?",
+  "gameStats_time": "Laiks",
+  "gameStats_totalTime": "Kopējais laiks",
+  "gameStats_prompts": "Jautājumi un izaicinājumi",
+  "gameStats_gamesAndSpins": "Spēles un griezieni",
+  "gameStats_boardSpaces": "Spēles galdiņa lauciņi",
+  "gameStats_group": "Mana grupa",
+  "gameStats_groupSize": "Grupas lielums",
+  "gameStats_groupPlayers": "Ar ko tu spēlē?",
+  "gameStats_averagePlayers": "Vidējais spēlētāju skaits",
+  "gameStats_noData": "Vēl nav datu",
+  "gameStats_versusDraws": "Versus izlozes",
+  "gameStats_versusMatches": "Spēles pēc Versus režīma",
+  "gameStats_trackingNotice": "Jauno skaitītāju rādījumi tiek reģistrēti no šī atjauninājuma.",
+  "gameStats_spins": "Griezieni",
+  "rouletteModeForFun": "Izklaidei"
 }

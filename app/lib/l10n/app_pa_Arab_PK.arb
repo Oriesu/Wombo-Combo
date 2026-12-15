@@ -552,5 +552,22 @@
   "rewardShop_statistics": "کھیڈ دے اعداد و شمار",
   "rewardShop_bottleGame": "بوتل گھماؤ",
   "rewardShop_playTime": "کھیڈن دا ویلا",
-  "rewardShop_features": "سہولتاں"
+  "rewardShop_features": "سہولتاں",
+  "gameStats_progress": "کھیڈ دی پیش رفت",
+  "gameStats_activity": "میں کِنّا کھیڈیا اے؟",
+  "gameStats_time": "ویلا",
+  "gameStats_totalTime": "کُل ویلا",
+  "gameStats_prompts": "سوال تے چیلنج",
+  "gameStats_gamesAndSpins": "کھیڈاں تے گھماؤ",
+  "gameStats_boardSpaces": "بورڈ دے خانے",
+  "gameStats_group": "میرا گروپ",
+  "gameStats_groupSize": "گروپ دا سائز",
+  "gameStats_groupPlayers": "تُسی کِہدے نال کھیڈدے او؟",
+  "gameStats_averagePlayers": "کھڈاریاں دی اوسط گنتی",
+  "gameStats_noData": "ہالے کوئی ڈیٹا نئیں",
+  "gameStats_versusDraws": "Versus دیاں قرعہ اندازیاں",
+  "gameStats_versusMatches": "Versus دے موڈ مطابق کھیڈاں",
+  "gameStats_trackingNotice": "نویں کاؤنٹر ایس اپ ڈیٹ توں ڈیٹا درج کرنا شروع کردے نیں۔",
+  "gameStats_spins": "گھماؤ",
+  "rouletteModeForFun": "مزے لئی"
 }

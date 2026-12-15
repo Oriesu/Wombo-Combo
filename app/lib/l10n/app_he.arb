@@ -552,5 +552,22 @@
   "rewardShop_statistics": "סטטיסטיקת משחק",
   "rewardShop_bottleGame": "סיבוב הבקבוק",
   "rewardShop_playTime": "זמן משחק",
-  "rewardShop_features": "תכונות"
+  "rewardShop_features": "תכונות",
+  "gameStats_progress": "התקדמות במשחק",
+  "gameStats_activity": "כמה שיחקתי?",
+  "gameStats_time": "זמן",
+  "gameStats_totalTime": "זמן כולל",
+  "gameStats_prompts": "שאלות ואתגרים",
+  "gameStats_gamesAndSpins": "משחקים וסיבובים",
+  "gameStats_boardSpaces": "משבצות בלוח",
+  "gameStats_group": "הקבוצה שלי",
+  "gameStats_groupSize": "גודל הקבוצה",
+  "gameStats_groupPlayers": "עם מי משחקים?",
+  "gameStats_averagePlayers": "מספר שחקנים ממוצע",
+  "gameStats_noData": "עדיין אין נתונים",
+  "gameStats_versusDraws": "הגרלות Versus",
+  "gameStats_versusMatches": "משחקים לפי מצב Versus",
+  "gameStats_trackingNotice": "המונים החדשים מתחילים לתעד נתונים מעדכון זה.",
+  "gameStats_spins": "סיבובים",
+  "rouletteModeForFun": "בשביל הכיף"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Ìṣirò eré",
   "rewardShop_bottleGame": "Yí ìgò náà",
   "rewardShop_playTime": "Àkókò eré",
-  "rewardShop_features": "Àwọn àǹfààní"
+  "rewardShop_features": "Àwọn àǹfààní",
+  "gameStats_progress": "Ìlọsíwájú eré",
+  "gameStats_activity": "Mo ti ṣeré tó báwo?",
+  "gameStats_time": "Àkókò",
+  "gameStats_totalTime": "Àpapọ̀ àkókò",
+  "gameStats_prompts": "Àwọn ìbéèrè àti ìpèníjà",
+  "gameStats_gamesAndSpins": "Àwọn eré àti ìyípo",
+  "gameStats_boardSpaces": "Àwọn ààyè lórí pátákó",
+  "gameStats_group": "Ẹgbẹ́ mi",
+  "gameStats_groupSize": "Iye ọmọ ẹgbẹ́",
+  "gameStats_groupPlayers": "Ta ni o máa ń bá ṣeré?",
+  "gameStats_averagePlayers": "Àpapọ̀ àárín iye àwọn eléré",
+  "gameStats_noData": "Kò tíì sí dátà",
+  "gameStats_versusDraws": "Yíyan ní kèké Versus",
+  "gameStats_versusMatches": "Eré fún irú Versus kọ̀ọ̀kan",
+  "gameStats_trackingNotice": "Àwọn ẹ̀rọ ìkà tuntun bẹ̀rẹ̀ sí í kọ dátà sílẹ̀ láti ìmúdójúìwọ̀n yìí.",
+  "gameStats_spins": "Àwọn ìyípo",
+  "rouletteModeForFun": "Fún ìgbádùn"
 }

@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Agoru no ho akontaabu",
   "rewardShop_bottleGame": "Dannan toa no",
   "rewardShop_playTime": "Agoru bere",
-  "rewardShop_features": "Dwumadi ahorow"
+  "rewardShop_features": "Dwumadi ahorow",
+  "gameStats_progress": "Agodie no nkɔso",
+  "gameStats_activity": "Madi agoru ahe?",
+  "gameStats_time": "Bere",
+  "gameStats_totalTime": "Bere nyinaa",
+  "gameStats_prompts": "Nsɛmmisa ne nsɛnnennen",
+  "gameStats_gamesAndSpins": "Agodie ne ntwiri",
+  "gameStats_boardSpaces": "Ntokuru a ɛwɔ pon no so",
+  "gameStats_group": "Me kuw",
+  "gameStats_groupSize": "Kuw no kɛse",
+  "gameStats_groupPlayers": "Wo ne hena na edi agoru?",
+  "gameStats_averagePlayers": "Agofomma dodow nkyekyɛmu",
+  "gameStats_noData": "Nsɛm biara nni hɔ mprempren",
+  "gameStats_versusDraws": "Versus ntontobɔ",
+  "gameStats_versusMatches": "Agodie sɛnea Versus kwan no te",
+  "gameStats_trackingNotice": "Mfiri foforo a ɛkan no fi nsakrae yi so hyɛ ase kyerɛw nsɛm.",
+  "gameStats_spins": "Ntwiri",
+  "rouletteModeForFun": "Anigyede nti"
 }

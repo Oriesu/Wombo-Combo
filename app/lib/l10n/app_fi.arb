@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Pelitilastot",
   "rewardShop_bottleGame": "Pyöritä pulloa",
   "rewardShop_playTime": "Peliaika",
-  "rewardShop_features": "Ominaisuudet"
+  "rewardShop_features": "Ominaisuudet",
+  "gameStats_progress": "Pelin edistyminen",
+  "gameStats_activity": "Kuinka paljon olen pelannut?",
+  "gameStats_time": "Aika",
+  "gameStats_totalTime": "Kokonaisaika",
+  "gameStats_prompts": "Kysymykset ja haasteet",
+  "gameStats_gamesAndSpins": "Pelit ja pyöräytykset",
+  "gameStats_boardSpaces": "Pelilaudan ruudut",
+  "gameStats_group": "Oma ryhmä",
+  "gameStats_groupSize": "Ryhmän koko",
+  "gameStats_groupPlayers": "Kenen kanssa pelaat?",
+  "gameStats_averagePlayers": "Pelaajia keskimäärin",
+  "gameStats_noData": "Ei vielä tietoja",
+  "gameStats_versusDraws": "Versus-arvonnat",
+  "gameStats_versusMatches": "Pelit Versus-pelitiloittain",
+  "gameStats_trackingNotice": "Uusia laskureita seurataan tästä päivityksestä alkaen.",
+  "gameStats_spins": "Pyöräytykset",
+  "rouletteModeForFun": "Huvin vuoksi"
 }

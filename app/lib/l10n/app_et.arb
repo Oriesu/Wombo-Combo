@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Mängustatistika",
   "rewardShop_bottleGame": "Keeruta pudelit",
   "rewardShop_playTime": "Mänguaeg",
-  "rewardShop_features": "Funktsioonid"
+  "rewardShop_features": "Funktsioonid",
+  "gameStats_progress": "Mängu edenemine",
+  "gameStats_activity": "Kui palju olen mänginud?",
+  "gameStats_time": "Aeg",
+  "gameStats_totalTime": "Koguaeg",
+  "gameStats_prompts": "Küsimused ja väljakutsed",
+  "gameStats_gamesAndSpins": "Mängud ja keerutused",
+  "gameStats_boardSpaces": "Mängulaua ruudud",
+  "gameStats_group": "Minu rühm",
+  "gameStats_groupSize": "Rühma suurus",
+  "gameStats_groupPlayers": "Kellega sa mängid?",
+  "gameStats_averagePlayers": "Keskmine mängijate arv",
+  "gameStats_noData": "Andmeid veel pole",
+  "gameStats_versusDraws": "Versus-loosimised",
+  "gameStats_versusMatches": "Mängud Versuse režiimi järgi",
+  "gameStats_trackingNotice": "Uute loendurite näite salvestatakse alates sellest uuendusest.",
+  "gameStats_spins": "Keerutused",
+  "rouletteModeForFun": "Lõbu pärast"
 }

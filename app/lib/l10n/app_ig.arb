@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Ọnụọgụ egwuregwu",
   "rewardShop_bottleGame": "Tụgharịa karama ahụ",
   "rewardShop_playTime": "Oge egwuregwu",
-  "rewardShop_features": "Atụmatụ"
+  "rewardShop_features": "Atụmatụ",
+  "gameStats_progress": "Ọganihu egwuregwu",
+  "gameStats_activity": "Egwuru m egwuregwu ole?",
+  "gameStats_time": "Oge",
+  "gameStats_totalTime": "Ngụkọta oge",
+  "gameStats_prompts": "Ajụjụ na ihe ịma aka",
+  "gameStats_gamesAndSpins": "Egwuregwu na ntụgharị",
+  "gameStats_boardSpaces": "Oghere dị na bọọdụ",
+  "gameStats_group": "Otu m",
+  "gameStats_groupSize": "Ọnụọgụ ndị otu",
+  "gameStats_groupPlayers": "Ònye ka gị na ya na-egwu egwu?",
+  "gameStats_averagePlayers": "Nkezi ọnụọgụ ndị egwuregwu",
+  "gameStats_noData": "Enwebeghị data",
+  "gameStats_versusDraws": "Ntụtụ aka Versus",
+  "gameStats_versusMatches": "Egwuregwu dịka ụdị Versus si dị",
+  "gameStats_trackingNotice": "Ihe ngụ ọhụrụ na-amalite idekọ data site na mmelite a.",
+  "gameStats_spins": "Ntụgharị",
+  "rouletteModeForFun": "Maka ntụrụndụ"
 }

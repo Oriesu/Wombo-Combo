@@ -552,5 +552,22 @@
   "rewardShop_statistics": "O‘yin statistikasi",
   "rewardShop_bottleGame": "Shishani aylantirish",
   "rewardShop_playTime": "O‘yin vaqti",
-  "rewardShop_features": "Funksiyalar"
+  "rewardShop_features": "Funksiyalar",
+  "gameStats_progress": "O‘yin jarayoni",
+  "gameStats_activity": "Qancha o‘ynadim?",
+  "gameStats_time": "Vaqt",
+  "gameStats_totalTime": "Umumiy vaqt",
+  "gameStats_prompts": "Savollar va topshiriqlar",
+  "gameStats_gamesAndSpins": "O‘yinlar va aylantirishlar",
+  "gameStats_boardSpaces": "Taxtadagi kataklar",
+  "gameStats_group": "Guruhim",
+  "gameStats_groupSize": "Guruh kattaligi",
+  "gameStats_groupPlayers": "Kim bilan o‘ynaysan?",
+  "gameStats_averagePlayers": "O‘yinchilarning o‘rtacha soni",
+  "gameStats_noData": "Hali ma’lumot yo‘q",
+  "gameStats_versusDraws": "Versus qur’alari",
+  "gameStats_versusMatches": "Versus rejimi bo‘yicha o‘yinlar",
+  "gameStats_trackingNotice": "Yangi hisoblagichlar ushbu yangilanishdan boshlab ma’lumotlarni qayd etadi.",
+  "gameStats_spins": "Aylantirishlar",
+  "rouletteModeForFun": "Ko‘ngil uchun"
 }

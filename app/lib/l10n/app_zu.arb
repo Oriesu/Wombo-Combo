@@ -552,5 +552,22 @@
   "rewardShop_statistics": "Izibalo zomdlalo",
   "rewardShop_bottleGame": "Jikelezisa ibhodlela",
   "rewardShop_playTime": "Isikhathi sokudlala",
-  "rewardShop_features": "Izici"
+  "rewardShop_features": "Izici",
+  "gameStats_progress": "Inqubekela phambili yomdlalo",
+  "gameStats_activity": "Sengidlale kangakanani?",
+  "gameStats_time": "Isikhathi",
+  "gameStats_totalTime": "Isikhathi sonke",
+  "gameStats_prompts": "Imibuzo nezinselele",
+  "gameStats_gamesAndSpins": "Imidlalo nokuphendukisa",
+  "gameStats_boardSpaces": "Izikwele ebhodini",
+  "gameStats_group": "Iqembu lami",
+  "gameStats_groupSize": "Usayizi weqembu",
+  "gameStats_groupPlayers": "Udlala nobani?",
+  "gameStats_averagePlayers": "Isilinganiso senani labadlali",
+  "gameStats_noData": "Ayikho idatha okwamanje",
+  "gameStats_versusDraws": "Ukutonyulwa kwe-Versus",
+  "gameStats_versusMatches": "Imidlalo ngokwemodi ye-Versus",
+  "gameStats_trackingNotice": "Izibali ezintsha ziqala ukurekhoda idatha kulesi sibuyekezo.",
+  "gameStats_spins": "Ukuphendukisa",
+  "rouletteModeForFun": "Ukuzijabulisa"
 }

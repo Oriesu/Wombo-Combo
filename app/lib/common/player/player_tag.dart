@@ -58,84 +58,44 @@ class PlayerTag extends StatelessWidget {
           )),
           if (remove != null) ...[
             SizedBox(width: LayoutMetrics.screenW(context, 8)),
-            // Identificador estable para automatizar las capturas en debug.
-            // En release se mantiene intacta la accesibilidad anterior.
-            if (kDebugMode && debugPlayerMarkers)
-              Semantics(
-                label: 'wombo.debug.remove:$playerName',
-                button: true,
-                onTap: () {
-                  AppAudioController.instance.playTick();
-                  remove();
-                },
-                child: ExcludeSemantics(
-                  child: GestureDetector(
-                    onTap: () {
-                      AppAudioController.instance.playTick();
-                      remove();
-                    },
-                    child: Container(
-                      width: LayoutMetrics.screenW(context, 20),
-                      height: LayoutMetrics.screenH(context, 20),
-                      decoration: BoxDecoration(
-                        color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                          ? AppEventPalette.primary(context)
-                          : (AppEventPalette.christmasDarkStyled ? AppEventPalette.darkChristmasGreen : Colors.transparent),
-                        shape: BoxShape.circle,
-                        border: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                          ? Border.all(color: AppEventPalette.uiWhite)
-                          : (AppEventPalette.christmasDarkStyled ? Border.all(color: AppEventPalette.lightChristmasRed) : null)
-                      ),
-                      child: Icon(
-                        Icons.close,
-                        size: LayoutMetrics.icon(context, 16),
-                        color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                          ? AppEventPalette.festiveNeutral
-                          : (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentRed
-                            : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF6B6B)))
-                      )
-                    )
-                  )
-                )
-              )
-            else
-              Semantics(
-                label: '${MaterialLocalizations.of(context).deleteButtonTooltip}: $playerName',
-                button: true,
-                onTap: () {
-                  AppAudioController.instance.playTick();
-                  remove();
-                },
-                child: ExcludeSemantics(child: GestureDetector(
-                onTap: () {
-                  AppAudioController.instance.playTick();
-                  remove();
-                },
-                child: Container(
-                  width: LayoutMetrics.screenW(context, 20),
-                  height: LayoutMetrics.screenH(context, 20),
-                  decoration: BoxDecoration(
-                    color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                      ? AppEventPalette.primary(context)
-                      : (AppEventPalette.christmasDarkStyled ? AppEventPalette.darkChristmasGreen : Colors.transparent),
-                    shape: BoxShape.circle,
-                    border: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                      ? Border.all(color: AppEventPalette.uiWhite)
-                      : (AppEventPalette.christmasDarkStyled ? Border.all(color: AppEventPalette.lightChristmasRed) : null)
-                  ),
-                  child: Icon(
-                    Icons.close,
-                    size: LayoutMetrics.icon(context, 16),
-                    color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
-                      ? AppEventPalette.festiveNeutral
-                      : (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentRed
-                        : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF6B6B)))
-                  )
-                )
-              )))
+            _removeButton(context, remove)
           ]
         ]
       )
     ));
   }
+  Widget _removeButton(BuildContext context, VoidCallback remove) {
+    final label = kDebugMode && debugPlayerMarkers ? 'wombo.debug.remove:$playerName'
+        : '${MaterialLocalizations.of(context).deleteButtonTooltip}: $playerName';
+    void activate() {
+      AppAudioController.instance.playTick();
+      remove();
+    }
+
+    return Semantics(
+      label: label, button: true, onTap: activate,
+      child: ExcludeSemantics(child: GestureDetector(
+        onTap: activate,
+        child: Container(
+          width: LayoutMetrics.screenW(context, 20),
+          height: LayoutMetrics.screenH(context, 20),
+          decoration: BoxDecoration(
+            color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+              ? AppEventPalette.primary(context)
+              : (AppEventPalette.christmasDarkStyled ? AppEventPalette.darkChristmasGreen : Colors.transparent),
+            shape: BoxShape.circle,
+            border: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+              ? Border.all(color: AppEventPalette.uiWhite)
+              : (AppEventPalette.christmasDarkStyled ? Border.all(color: AppEventPalette.lightChristmasRed) : null)
+          ),
+          child: Icon(Icons.close, size: LayoutMetrics.icon(context, 16),
+            color: AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance
+              ? AppEventPalette.festiveNeutral
+              : (AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentRed
+                : (AppEventPalette.isSeasonal ? AppEventPalette.overlayAccent(context) : const Color(0xFFFF6B6B))))
+        )
+      ))
+    );
+  }
+
 }

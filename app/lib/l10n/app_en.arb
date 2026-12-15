@@ -568,5 +568,22 @@
   "rewardShop_statistics": "Game statistics",
   "rewardShop_bottleGame": "Spin the bottle",
   "rewardShop_playTime": "Play time",
-  "rewardShop_features": "Features"
+  "rewardShop_features": "Features",
+  "gameStats_progress": "Game progress",
+  "gameStats_activity": "How much have I played?",
+  "gameStats_time": "Time",
+  "gameStats_totalTime": "Total time",
+  "gameStats_prompts": "Prompts",
+  "gameStats_gamesAndSpins": "Games and spins",
+  "gameStats_boardSpaces": "Board spaces",
+  "gameStats_group": "My group",
+  "gameStats_groupSize": "Group size",
+  "gameStats_groupPlayers": "Who do you play with?",
+  "gameStats_averagePlayers": "Average players",
+  "gameStats_noData": "No data yet",
+  "gameStats_versusDraws": "Versus draws",
+  "gameStats_versusMatches": "Games by Versus mode",
+  "gameStats_trackingNotice": "New counters are recorded from this update onwards.",
+  "gameStats_spins": "Spins",
+  "rouletteModeForFun": "For fun"
 }

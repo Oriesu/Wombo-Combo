@@ -558,5 +558,22 @@
   "rewardShop_reorderPlayers": "ᏗᎾᏁᎶᎲᏍᎩ ᏕᎦᏅᏃᏛᎢ ᎯᏁᏟᏴᎾ",
   "rewardShop_statistics": "ᏗᏁᎶᏗ ᎢᎦ ᏄᎵᏍᏔᏅᏒ",
   "rewardShop_bottleGame": "ᎫᎫ ᎯᏗᏆᎸᏕᏯᏍᏓ",
-  "rewardShop_features": "ᎠᎦᏎᏍᏙᏗ"
+  "rewardShop_features": "ᎠᎦᏎᏍᏙᏗ",
+  "gameStats_progress": "ᏗᏁᏟᏴᏍᏗ ᎠᎯᎸᏍᏗ",
+  "gameStats_activity": "ᎢᎳᎪ ᎠᎩᏁᏟᏴᏍᏔᏅᎢ?",
+  "gameStats_time": "ᎢᏳᎪᏗ",
+  "gameStats_totalTime": "ᏂᎦᏛ ᎢᏳᎪᏗ",
+  "gameStats_prompts": "ᎧᏃᎮᏗ ᎠᎴ ᏗᎠᏓᏅᏖᏗ",
+  "gameStats_gamesAndSpins": "ᏗᏁᏟᏴᏍᏗ ᎠᎴ ᏗᏆᎸᏕᏯᏍᏗ",
+  "gameStats_boardSpaces": "ᎤᎾᏁᏟᏴᏍᏗ ᏗᎦᏅᏅᎢ",
+  "gameStats_group": "ᎠᏆᏤᎵ ᎦᏚᏩᏗ",
+  "gameStats_groupSize": "ᎦᏚᏩᏗ ᎢᎦᎢ",
+  "gameStats_groupPlayers": "ᎦᎪ ᎢᏣᏁᏟᏴᏍᎦ?",
+  "gameStats_averagePlayers": "ᎠᏰᎵ ᏗᏁᏟᏴᏍᏗ ᎢᎦᎢ",
+  "gameStats_noData": "Ꮟ ᎥᏝ ᎧᏃᎮᏗ ᏱᎩ",
+  "gameStats_versusDraws": "Versus ᏗᏑᏰᏍᏗ",
+  "gameStats_versusMatches": "Versus ᎢᏳᏍᏗ ᏗᏁᏟᏴᏍᏗ",
+  "gameStats_trackingNotice": "ᎢᏤ ᏗᎪᏪᎵᏍᎩ ᎯᎠ ᎢᏤ ᎨᏒ ᎠᎴᏅᏗ ᎠᏂᎪᏪᎳᏍᎦ.",
+  "gameStats_spins": "ᏗᏆᎸᏕᏯᏍᏗ",
+  "rouletteModeForFun": "ᎤᎵᎮᎵᏍᏗ"
 }
