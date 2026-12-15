@@ -12,7 +12,7 @@ Appearance and Christmas team names belong in the shared ARB for each language o
 
 Cherokee uses the `chr` catalog for both language-only and US device settings. Kalenjin uses `kln_KE` for both language-only and Kenyan settings. The two catalogs provide every interface message, including achievement descriptions, minigame rules and reward shop items. Their wording still needs native-speaker review.
 
-The statistics dashboard uses named `gameStats_*` ARB labels rather than a separate indexed Dart translation table. Its existing nine language translations use the usual locale inheritance and English fallback for other languages until their translations are supplied. Roulette mode labels use the shared ARBs, with the Shots label in the non-iOS supplements.
+The statistics dashboard uses 16 named `gameStats_*` labels in the canonical ARBs rather than a separate indexed Dart translation table. The dashboard and the For Fun roulette label have translations across the supported UI locale catalogs, with regional inheritance where appropriate. The Shots label is localized in the non-iOS supplements only. The generated Dart maps follow the same locale fallback rules. Shared Flutter tests compare effective statistics and roulette labels against the canonical catalogs for every supported UI locale on all four targets; this verifies lookup consistency, not linguistic quality.
 
 The minigame gallery heading and its top-bar tooltip share the same ARB label. Regional variants inherit the heading from their parent language when the wording matches.
 

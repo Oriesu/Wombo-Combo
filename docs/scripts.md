@@ -432,6 +432,8 @@ python3 app/test/run.py all
 
 The runner prepares the selected Dart source view, selects the target application's imports and asset expectations, writes temporary tests under its local test directory, executes Flutter and removes the temporary tests. Android Legacy defaults to `$HOME/flutter_legacy/bin/flutter`; set `FLUTTER_LEGACY_BIN` or use `--flutter` for a single target. Modern platforms use `FLUTTER_BIN` or Flutter on PATH. Pass Flutter test arguments after `--`. No test copying is required for application builds. The source view is generated before a build and is ignored by Git.
 
+Run Flutter analysis from each prepared application directory after resolving its dependencies, not from the repository root or the canonical shared source/test directories. Shared test templates use a placeholder package name that the runner resolves for each target. Filter a specific regression with `python3 app/test/run.py android -- --plain-name "avatar chooser requires"`. The full regression command exercises the four selected Dart implementations, including layout, motion, seasonal appearance, shop ownership, localization and player interactions. Passing the suite does not establish native integration, signed-build behavior or performance on physical devices.
+
 For an already-generated iOS native project, reinstall the localization scheme hook once after the tool relocation with `python3 app/tool/ios/sync_ios_localizations.py --install-hook` from the repository root. The release script does this automatically.
 
 ## Shared Dart sources

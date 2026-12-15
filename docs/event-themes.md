@@ -22,7 +22,7 @@ The screen uses native switches, labeled RGB sliders and swatches, a horizontall
 
 ## Calendar
 
-Calendar windows use the device's local date and include both endpoints. Player names cannot override the calendar or change seasonal shop and achievement eligibility.
+Calendar windows use the device's local date and include both endpoints. Player names cannot override the calendar or change seasonal shop and achievement eligibility. Automated appearance tests use explicit calendar dates through a test-only controller API and exercise the real calendar selection rules independently of the date the tests run.
 
 | Event | Dates | Features |
 | --- | --- | --- |
