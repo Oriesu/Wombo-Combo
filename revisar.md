@@ -199,6 +199,12 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
 
 [120] Ku isi gabah luko nuugtamih 3 sabab exce. · [121] Barih klub addal kataysa gorrissak dooraanamih 3 sabab exce. · [122] Muuzeyum addal labis male sugtaamih 3 sabab exce. · [123] Jaaveel lee ooqobamih 3 sabab exce. · [124] Ku aboyya kee mango marà luk inki adda maxo abtamih 3 sabab exce. · [125] Telefishinih digirih maysakaxxal cultamih 3 sabab exce. · [126] Kacanu kataysa elle gorrisan telefishinih porograamal cultamih 3 sabab exce. · [127] Taamak ko yayyaaqeenimih 3 sabab exce. · [128] Bawaasiir koh takkemih 3 sabab exce. · [129] 85 sanat le idaltu luk kacanu angaaraw abtamih 3 sabab exce. · [130] Rabtem edde wagitan aracal ku labna soolamih 3 sabab exce. · [131] Leeh tuubo massoysa num sirwaal gubak yaballu darreh fanal culusam duudda 3 tiya exce. · [132] Maxo abta waqdi xoqoysimam faxxa 3 tiya exce. · [133] G luk qimbisa 3 baaxo exce. · [134] Kulli wakti abta 3 caraamu exce. · [135] Ken luk porno filim abtam faxxa 3 num exce. · [136] Turkiyal xagor isih hayissam sissikuk faxxa 3 num exce. · [137] Kulli wakti atu abta, Gordon Ramsay tamitek tufa 3 maaqo exce. · [138] Abadan «yeey» iyyaah ma gacsimta 3 essero exce. · [139] Sissikuk «yeey!» akah inta 3 xayyowwa exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 140–159
+
+[143–145,147,149] verificar vocabulario de ropa, intimidad y chocolate. [144] [subah](https://glosbe.com/en/aa/Butter) para mantequilla. [146] se recupera no borrar. [151–152] confirmar venta de pulseras y referencia a la izquierda. [154] es_ES admite lectura sexual por contexto, en_world literal. Se estima atracción por alguien del mismo sexo, pendiente de confirmar intención. [156,158] revisar oscuridad y señales de alerta. [159] se piden reglas en lugar de razones.
+
+[140] Atu naharsi arac geytam duudda 3 manoh mokkor exce. · [141] Gudaaqe tayyaaqeh, shinte warkat weytem innah uma 3 tiya exce. · [142] Ku isi gabal gudaaqe tayyaaqemih 3 sabab exce. · [143] Tanga labsiteh kaniisal gexamih 3 sabab exce. · [144] Ku ciggiila Tinder angaaraw fan subah beytaamih 3 sabab exce. · [145] Ku labna shokolaata kak gexa fuwaara addal culusamih 3 sabab exce. · [146] Duma ku kacanu kataysa luk beyte suuritte baysite waytamih 3 sabab exce. · [147] Anguh amó arraabat taabe waytamih 3 sabab exce. · [148] Ku Instagram Stories numuk qellissamih 3 sabab exce. · [149] Ku darre qarkarteh lakal ku gabah abic taaxigem faxxamih 3 sabab exce. · [150] OnlyFans akawunt fantaamih 3 sabab exce. · [151] Baddi afal gabah ziinat baytamih dagoo wakti taama oggoltamih 3 sabab exce. · [152] Ku gura fanah yan digirtoytah OnlyFans akawunt kaxxa meqe xalu geyam duudamih 3 sabab exce. · [153] Num ku farriima wagiteeh ma gacisinnimih 3 sabab exce. · [154] Ku innah yan lab hinnay barra luk kacanu abtam faxxamih 3 sabab exce. · [155] Mango mara luk inki adda maxo abtamih 3 sabab exce. · [156] Ditál ifa kondom xoqoysimamih 3 sabab exce. · [157] Dina abta waqdi ko yublenik 3 gexsit exce. · [158] Num taaxigem qimbissa waqdi 3 maqagtinah astooti exce. · [159] Kacanu waada male maxo luk kataysiino meqemkeh 3 naharsi madqa exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -238,7 +244,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          139
+          159
         ]
       ]
     },
@@ -264,7 +270,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          139
+          159
         ]
       ]
     }
@@ -9887,12 +9893,264 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "indice": 139,
       "original": "Immediately ‘deal!’ yace 3 offer exce.",
       "propuesta": "Sissikuk «yeey!» akah inta 3 xayyowwa exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Atu yaysi abtam takkale 3 survival qaxxam exce.",
+      "propuesta": "Atu naharsi arac geytam duudda 3 manoh mokkor exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "qadaaga paper male qadaaga abam inna baxi yan 3 tiya exce.",
+      "propuesta": "Gudaaqe tayyaaqeh, shinte warkat weytem innah uma 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "Isi gaba addat qadaaga abtamih 3 sabab exce.",
+      "propuesta": "Ku isi gabal gudaaqe tayyaaqemih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Religious arac thong luk gexamih 3 sabab exce.",
+      "propuesta": "Tanga labsiteh kaniisal gexamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "ciggiila kacanu app addat gexso butter luk gexamih 3 sabab exce.",
+      "propuesta": "Ku ciggiila Tinder angaaraw fan subah beytaamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "lab jinsi exxa chocolate fountain addat culusamih 3 sabab exce.",
+      "propuesta": "Ku labna shokolaata kak gexa fuwaara addal culusamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "duma kacanu num suura bayisamih 3 sabab exce.",
+      "propuesta": "Duma ku kacanu kataysa luk beyte suuritte baysite waytamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "Nipple ma lik abtamih 3 sabab exce.",
+      "propuesta": "Anguh amó arraabat taabe waytamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "social media ware num fan qellissamih 3 sabab exce.",
+      "propuesta": "Ku Instagram Stories numuk qellissamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "butti qor lakal gaba smell abtamih 3 sabab exce.",
+      "propuesta": "Ku darre qarkarteh lakal ku gabah abic taaxigem faxxamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "baddi gita addat bracelets sell aba temporary taama abtamih 3 sabab exce.",
+      "propuesta": "Baddi afal gabah ziinat baytamih dagoo wakti taama oggoltamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Ku gurral yan abal num OnlyFans potential kaxxa leemih 3 sabab exce.",
+      "propuesta": "Ku gura fanah yan digirtoytah OnlyFans akawunt kaxxa meqe xalu geyam duudamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "gita aki side fan gexamih 3 sabab exce.",
+      "propuesta": "Ku innah yan lab hinnay barra luk kacanu abtam faxxamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "sidocak maggo jinsi gexsit cullamih 3 sabab exce.",
+      "propuesta": "Mango mara luk inki adda maxo abtamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "Glow-in-carsa kondom xoqoysimamih 3 sabab exce.",
+      "propuesta": "Ditál ifa kondom xoqoysimamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "amanat baysiyya abak qabam tekkek 3 gacsa exce.",
+      "propuesta": "Dina abta waqdi ko yublenik 3 gexsit exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Num luk talking stage addat 3 casa flag exce.",
+      "propuesta": "Num taaxigem qimbissa waqdi 3 maqagtinah astooti exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Jinsi gexsit le kataysak, kacanu waada male sugamih 3 sabab exce.",
+      "propuesta": "Kacanu waada male maxo luk kataysiino meqemkeh 3 naharsi madqa exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Atu yaysi abtam takkale 3 survival qaxxam exce.",
+      "propuesta": "Atu naharsi arac geytam duudda 3 manoh mokkor exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "qadaaga paper male qadaaga abam inna baxi yan 3 tiya exce.",
+      "propuesta": "Gudaaqe tayyaaqeh, shinte warkat weytem innah uma 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "Isi gaba addat qadaaga abtamih 3 sabab exce.",
+      "propuesta": "Ku isi gabal gudaaqe tayyaaqemih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Religious arac thong luk gexamih 3 sabab exce.",
+      "propuesta": "Tanga labsiteh kaniisal gexamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "ciggiila kacanu app addat gexso butter luk gexamih 3 sabab exce.",
+      "propuesta": "Ku ciggiila Tinder angaaraw fan subah beytaamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "lab jinsi exxa chocolate fountain addat culusamih 3 sabab exce.",
+      "propuesta": "Ku labna shokolaata kak gexa fuwaara addal culusamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "duma kacanu num suura bayisamih 3 sabab exce.",
+      "propuesta": "Duma ku kacanu kataysa luk beyte suuritte baysite waytamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "Nipple ma lik abtamih 3 sabab exce.",
+      "propuesta": "Anguh amó arraabat taabe waytamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "social media ware num fan qellissamih 3 sabab exce.",
+      "propuesta": "Ku Instagram Stories numuk qellissamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "butti qor lakal gaba smell abtamih 3 sabab exce.",
+      "propuesta": "Ku darre qarkarteh lakal ku gabah abic taaxigem faxxamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "baddi gita addat bracelets sell aba temporary taama abtamih 3 sabab exce.",
+      "propuesta": "Baddi afal gabah ziinat baytamih dagoo wakti taama oggoltamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Ku gurral yan abal num OnlyFans potential kaxxa leemih 3 sabab exce.",
+      "propuesta": "Ku gura fanah yan digirtoytah OnlyFans akawunt kaxxa meqe xalu geyam duudamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "gita aki side fan gexamih 3 sabab exce.",
+      "propuesta": "Ku innah yan lab hinnay barra luk kacanu abtam faxxamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "sidocak maggo jinsi gexsit cullamih 3 sabab exce.",
+      "propuesta": "Mango mara luk inki adda maxo abtamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "Glow-in-carsa kondom xoqoysimamih 3 sabab exce.",
+      "propuesta": "Ditál ifa kondom xoqoysimamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "amanat baysiyya abak qabam tekkek 3 gacsa exce.",
+      "propuesta": "Dina abta waqdi ko yublenik 3 gexsit exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Num luk talking stage addat 3 casa flag exce.",
+      "propuesta": "Num taaxigem qimbissa waqdi 3 maqagtinah astooti exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Jinsi gexsit le kataysak, kacanu waada male sugamih 3 sabab exce.",
+      "propuesta": "Kacanu waada male maxo luk kataysiino meqemkeh 3 naharsi madqa exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    140
+    160
   ]
 }
 ```
