@@ -59,6 +59,14 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
 
 [92] comparte el tema de conectar lugares a distancia. Verificar [95] lágrima y gota, [106] guisantes y grano y [107] nacimiento y celebración del nacimiento. En [104] se contrastan dos profesiones.
 
+### V1 · game_data_aa.json · ambas plataformas · Impostor 110–129
+
+Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. Las propuestas siguen el orden de los índices y se contrastaron con el [léxico afar de Kaikki](https://kaikki.org/dictionary/Afar/pos-noun/index.html).
+
+[110] abqa / aqta · [111] kabat / ramad · [112] sanafil / shash · [113] abic / qatri · [114] cagay / karma · [115] ayyam / waqdi · [116] arab / xiba · [117] gayrantu / aslal · [118] gudri / guduuqi · [119] qamur / galbo · [120] diriq / kabella · [121] abeesa / qafur · [122] ufuy / obol · [123] wagarto / qadayto · [124] bustaan / qayso · [125] kucul / cinna · [126] kamri / sigaara · [127] barra / awka · [128] ifu / bilo · [129] saga / ruga
+
+[112] sanafil y shash son prendas tradicionales diferentes. [114] verano frente a estación lluviosa de otoño. Confirmar [115] semana y tiempo, [119] cubo de ordeño y piel de res como productos del entorno ganadero y [128] luz y luna creciente. [125] kucul y cinna son cosméticos distintos.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -80,13 +88,13 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
       "impostorComunes": [
         [
           0,
-          109
+          129
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          109
+          129
         ]
       ],
       "frikiQuestions": [
@@ -100,13 +108,13 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
       "impostorComunes": [
         [
           0,
-          109
+          129
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          109
+          129
         ]
       ],
       "frikiQuestions": [
@@ -2539,12 +2547,572 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
       "indice": 109,
       "original": "tet gabá",
       "propuesta": "bisu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "ni gabá",
+      "propuesta": "abqa"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "yi gili",
+      "propuesta": "kabat"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "kay gili",
+      "propuesta": "sanafil"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "ni gili",
+      "propuesta": "abic"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "yi iba",
+      "propuesta": "cagay"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "kay iba",
+      "propuesta": "ayyam"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "ni iba",
+      "propuesta": "arab"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "yi lubbí",
+      "propuesta": "gayrantu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "kay lubbí",
+      "propuesta": "gudri"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "ni lubbí",
+      "propuesta": "qamur"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "yi lafa",
+      "propuesta": "diriq"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "kay lafa",
+      "propuesta": "abeesa"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "ni lafa",
+      "propuesta": "ufuy"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "yi qabal",
+      "propuesta": "wagarto"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "kay qabal",
+      "propuesta": "bustaan"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ni qabal",
+      "propuesta": "kucul"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "yi kacanú",
+      "propuesta": "kamri"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "kay kacanú",
+      "propuesta": "barra"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ni kacanú",
+      "propuesta": "ifu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "yi caxá",
+      "propuesta": "saga"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "sin gabá",
+      "propuesta": "aqta"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "ku gili",
+      "propuesta": "ramad"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "tet gili",
+      "propuesta": "shash"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "sin gili",
+      "propuesta": "qatri"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "ku iba",
+      "propuesta": "karma"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "tet iba",
+      "propuesta": "waqdi"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "sin iba",
+      "propuesta": "xiba"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "ku lubbí",
+      "propuesta": "aslal"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "tet lubbí",
+      "propuesta": "guduuqi"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "sin lubbí",
+      "propuesta": "galbo"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ku lafa",
+      "propuesta": "kabella"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "tet lafa",
+      "propuesta": "qafur"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "sin lafa",
+      "propuesta": "obol"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "ku qabal",
+      "propuesta": "qadayto"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "tet qabal",
+      "propuesta": "qayso"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "sin qabal",
+      "propuesta": "cinna"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ku kacanú",
+      "propuesta": "sigaara"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "tet kacanú",
+      "propuesta": "awka"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "sin kacanú",
+      "propuesta": "bilo"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "ku caxá",
+      "propuesta": "ruga"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "ni gabá",
+      "propuesta": "abqa"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "yi gili",
+      "propuesta": "kabat"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "kay gili",
+      "propuesta": "sanafil"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "ni gili",
+      "propuesta": "abic"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "yi iba",
+      "propuesta": "cagay"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "kay iba",
+      "propuesta": "ayyam"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "ni iba",
+      "propuesta": "arab"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "yi lubbí",
+      "propuesta": "gayrantu"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "kay lubbí",
+      "propuesta": "gudri"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "ni lubbí",
+      "propuesta": "qamur"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "yi lafa",
+      "propuesta": "diriq"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "kay lafa",
+      "propuesta": "abeesa"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "ni lafa",
+      "propuesta": "ufuy"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "yi qabal",
+      "propuesta": "wagarto"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "kay qabal",
+      "propuesta": "bustaan"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ni qabal",
+      "propuesta": "kucul"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "yi kacanú",
+      "propuesta": "kamri"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "kay kacanú",
+      "propuesta": "barra"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ni kacanú",
+      "propuesta": "ifu"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "yi caxá",
+      "propuesta": "saga"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "sin gabá",
+      "propuesta": "aqta"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "ku gili",
+      "propuesta": "ramad"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "tet gili",
+      "propuesta": "shash"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "sin gili",
+      "propuesta": "qatri"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "ku iba",
+      "propuesta": "karma"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "tet iba",
+      "propuesta": "waqdi"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "sin iba",
+      "propuesta": "xiba"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "ku lubbí",
+      "propuesta": "aslal"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "tet lubbí",
+      "propuesta": "guduuqi"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "sin lubbí",
+      "propuesta": "galbo"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ku lafa",
+      "propuesta": "kabella"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "tet lafa",
+      "propuesta": "qafur"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "sin lafa",
+      "propuesta": "obol"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "ku qabal",
+      "propuesta": "qadayto"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "tet qabal",
+      "propuesta": "qayso"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "sin qabal",
+      "propuesta": "cinna"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ku kacanú",
+      "propuesta": "sigaara"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "tet kacanú",
+      "propuesta": "awka"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "sin kacanú",
+      "propuesta": "bilo"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "ku caxá",
+      "propuesta": "ruga"
     }
   ],
   "siguiente": [
     "ios",
     "impostorComunes",
-    110
+    130
   ]
 }
 ```
