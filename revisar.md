@@ -253,6 +253,12 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
 
 [300] Taamal qax kaxxa taqabi isih akah abta 3 gita kas addal hay. · [301] Ku luk qari kafala numuh abta 3 uma digir kas addal hay. · [302] Kacanu angaarawal inkihik ladditta 3 caalat kas addal hay. · [303] «Ma culina!» astá elle faxximta 3 arac exce. · [304] Numuh «Gudaaqe fan gex!» 3 baxaabaxsa le afat ixxi. · [305] Inki ayró num ko able waytek abta 3 taama exce. · [306] Waqdi soolissam duuddek abta 3 taama exce. · [307] Macaam kok kataate waytam diggah taaxigek abta 3 taama exce. · [308] «Mannah abam ma axiga» inte waytem sabbatah tekke 3 taama exce. · [309] Khiyaar takmem kal elle xoqoysimta 3 gita exce. · [310] Dawwaar maaqo kak takmem kal elle xoqoysimta 3 gita exce. · [311] String theory baxxaqqa haytamakkal ossotinah baxxaqqa haytam gibdi kinni 3 tiya exce. · [312] Lift addal yab sinni sugtaamak ko laddeysa 3 tiya exce. · [313] Ummattah Wi-Fi ak ossotinah caysi le 3 tiya exce. · [314] TV silsilatih cabok duma taaxigem yaysiisam duudda 3 tiya exce. · [315] Porno wagitteh lakal isih inta 3 waane exce. · [316] Tuxxiq sinni kinnih immay kak tuduure 3 dudda exce. · [317] Adam gubal gexah yanimi tascasse 3 qusba gino exce. · [318] A baadal sissikuk neh faxximta 3 qusba gino exce. · [319] Maxo elle abtam duudda 3 arac exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 320–339
+
+[320,322] se recuperan puño y postura a cuatro patas. [327,331] se restringe la respuesta a amistades y [329] a jugadores. [328] comprobar comparación de saliva. [333–334] verificar registro de apodos y alusión sexual. [335,338] confirmar compra impulsiva y sustitución por dinero.
+
+[320] Ku kummuuqo elle culusam duudda 3 arac exce. · [321] Num ko elle xiram duuda 3 arac exce. · [322] Ku namma gaba kee namma iba amol elle raqta 3 waqdi exce. · [323] Porno innal kaadu abaanam faxxa 3 filim exce. · [324] Maxo abta wakti telfoonil ko seecenik ken gacissa 3 num exce. · [325] Wagitta waqdi qay faxxa 3 num exce. · [326] Ku dera yan qarik oobbe waytam faxxa 3 xongolo exce. · [327] Saaku 7 saaqat fan sugam madudda 3 kataysa exce. · [328] Kutak muxxi tufo afak kak ooba 3 num exce. · [329] Digirtootak inkihik maxo faxa 3 num exce. · [330] Away porno filimil digirta 3 num exce. · [331] Labis male tableh tan hinnay tablam faxxa 3 kataysa exce. · [332] Xinik ugutta saaku kas abe kal fakta 3 app exce. · [333] Ku anguh tacem faxxa 3 baxsa le migaq exce. · [334] Cayso is amol oobisam le 3 fayda exce. · [335] Kassite kal sissikuk xaamte 3 tiya exce. · [336] lakqo maggom elle geysitta 3 tiya exce. · [337] Reality show wagitta waqdi baritta 3 tiya exce. · [338] Lakqo aracat gacam madudda 3 tiya exce. · [339] Maxo abta waqdih ittal abtam duudda 3 taama exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -292,7 +298,7 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "challenges123": [
         [
           0,
-          319
+          339
         ]
       ]
     },
@@ -318,7 +324,7 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "challenges123": [
         [
           0,
-          319
+          339
         ]
       ]
     }
@@ -12363,12 +12369,264 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "indice": 319,
       "original": "«Toh» lee le takkem duudda 3 arac exce.",
       "propuesta": "Maxo elle abtam duudda 3 arac exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 320,
+      "original": "Fist culsissam duudda 3 arac exce.",
+      "propuesta": "Ku kummuuqo elle culusam duudda 3 arac exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 321,
+      "original": "Num ko rabetal baam duudda 3 arac exce.",
+      "propuesta": "Num ko elle xiram duuda 3 arac exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "4 gaba-luk amol gexa 3 waqdi exce.",
+      "propuesta": "Ku namma gaba kee namma iba amol elle raqta 3 waqdi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "jinsi filim version faxxa 3 filim exce.",
+      "propuesta": "Porno innal kaadu abaanam faxxa 3 filim exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "jinsi gexsit abak sugtak kaadu telefoon gacissa 3 num exce.",
+      "propuesta": "Maxo abta wakti telfoonil ko seecenik ken gacissa 3 num exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "ciggiila qari exxa-ak obbam ma faxxa 3 xongolo exce.",
+      "propuesta": "Ku dera yan qarik oobbe waytam faxxa 3 xongolo exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "7 AM fan paartii abtam ma duudda 3 num exce.",
+      "propuesta": "Saaku 7 saaqat fan sugam madudda 3 kataysa exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 328,
+      "original": "kutaa akah saliva maggom le 3 num exce.",
+      "propuesta": "Kutak muxxi tufo afak kak ooba 3 num exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Amma jinsi gexsit urgent faxa 3 abal num exce.",
+      "propuesta": "Digirtootak inkihik maxo faxa 3 num exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Amma active yan 3 jinsi filim filim num exce.",
+      "propuesta": "Away porno filimil digirta 3 num exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "labis male wagite hinnay wagitam faxxa 3 num exce.",
+      "propuesta": "Labis male tableh tan hinnay tablam faxxa 3 kataysa exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Raqqa waqdi naharsi fanta 3 app exce.",
+      "propuesta": "Xinik ugutta saaku kas abe kal fakta 3 app exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Ku breasts 3 nickname ucuy.",
+      "propuesta": "Ku anguh tacem faxxa 3 baxsa le migaq exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Golden shower 3 fayda exce.",
+      "propuesta": "Cayso is amol oobisam le 3 fayda exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Impulse luk geyeyte 3 tiya exce.",
+      "propuesta": "Kassite kal sissikuk xaamte 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "numma TV-kak barte 3 tiya exce.",
+      "propuesta": "Reality show wagitta waqdi baritta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "lakqo ma geya hinnay replace ma aba 3 tiya exce.",
+      "propuesta": "Lakqo aracat gacam madudda 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "jinsi gexsit luk inki waqdi abtam duudda 3 taam exce.",
+      "propuesta": "Maxo abta waqdih ittal abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 320,
+      "original": "Fist culsissam duudda 3 arac exce.",
+      "propuesta": "Ku kummuuqo elle culusam duudda 3 arac exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 321,
+      "original": "Num ko rabetal baam duudda 3 arac exce.",
+      "propuesta": "Num ko elle xiram duuda 3 arac exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "4 gaba-luk amol gexa 3 waqdi exce.",
+      "propuesta": "Ku namma gaba kee namma iba amol elle raqta 3 waqdi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "jinsi filim version faxxa 3 filim exce.",
+      "propuesta": "Porno innal kaadu abaanam faxxa 3 filim exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "jinsi gexsit abak sugtak kaadu telefoon gacissa 3 num exce.",
+      "propuesta": "Maxo abta wakti telfoonil ko seecenik ken gacissa 3 num exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "ciggiila qari exxa-ak obbam ma faxxa 3 xongolo exce.",
+      "propuesta": "Ku dera yan qarik oobbe waytam faxxa 3 xongolo exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "7 AM fan paartii abtam ma duudda 3 num exce.",
+      "propuesta": "Saaku 7 saaqat fan sugam madudda 3 kataysa exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 328,
+      "original": "kutaa akah saliva maggom le 3 num exce.",
+      "propuesta": "Kutak muxxi tufo afak kak ooba 3 num exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Amma jinsi gexsit urgent faxa 3 abal num exce.",
+      "propuesta": "Digirtootak inkihik maxo faxa 3 num exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Amma active yan 3 jinsi filim filim num exce.",
+      "propuesta": "Away porno filimil digirta 3 num exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "labis male wagite hinnay wagitam faxxa 3 num exce.",
+      "propuesta": "Labis male tableh tan hinnay tablam faxxa 3 kataysa exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Raqqa waqdi naharsi fanta 3 app exce.",
+      "propuesta": "Xinik ugutta saaku kas abe kal fakta 3 app exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Ku breasts 3 nickname ucuy.",
+      "propuesta": "Ku anguh tacem faxxa 3 baxsa le migaq exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Golden shower 3 fayda exce.",
+      "propuesta": "Cayso is amol oobisam le 3 fayda exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Impulse luk geyeyte 3 tiya exce.",
+      "propuesta": "Kassite kal sissikuk xaamte 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "numma TV-kak barte 3 tiya exce.",
+      "propuesta": "Reality show wagitta waqdi baritta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "lakqo ma geya hinnay replace ma aba 3 tiya exce.",
+      "propuesta": "Lakqo aracat gacam madudda 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "jinsi gexsit luk inki waqdi abtam duudda 3 taam exce.",
+      "propuesta": "Maxo abta waqdih ittal abtam duudda 3 taama exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    320
+    340
   ]
 }
 ```
