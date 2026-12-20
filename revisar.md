@@ -131,6 +131,14 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
 
 Revisar [270] viuda y soltera, [273] obstáculo y hueco y [284] propietario frente a ejecutor. [275] distingue hambre individual de hambruna colectiva. [280] medición y evaluación son operaciones relacionadas.
 
+### V1 · game_data_aa.json · ambas plataformas · Impostor 285–299
+
+Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. Las propuestas siguen el orden de los índices y se contrastaron con el [léxico afar de Kaikki](https://kaikki.org/dictionary/Afar/pos-noun/index.html).
+
+[285] barti / egul · [286] garci / cisab · [287] moolo / mabra · [288] borojekti / gexso · [289] qokka / labob · [290] ikke / kabba · [291] bodo / duyye · [292] bissoyso / weelo · [293] rabko / hooba · [294] burkac / guduf · [295] nudqi / ulmo · [296] ceraymaqad / wayxexxo · [297] gudaq / kataf · [298] erarto / narig · [299] morootom / lactam
+
+Confirmar la asociación de [286] sorpresa y angustia como estados emocionales y [287] afeitado y pulido por la acción sobre una superficie. [293] barrito y rebuzno son sonidos animales. [296] guepardo y gacela vincula depredador y presa. [298] contrasta una camella vieja y una cría macho.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -152,13 +160,13 @@ Revisar [270] viuda y soltera, [273] obstáculo y hueco y [284] propietario fren
       "impostorComunes": [
         [
           0,
-          284
+          299
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          284
+          299
         ]
       ],
       "frikiQuestions": [
@@ -172,13 +180,13 @@ Revisar [270] viuda y soltera, [273] obstáculo y hueco y [284] propietario fren
       "impostorComunes": [
         [
           0,
-          284
+          299
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          284
+          299
         ]
       ],
       "frikiQuestions": [
@@ -7511,12 +7519,432 @@ Revisar [270] viuda y soltera, [273] obstáculo y hueco y [284] propietario fren
       "indice": 284,
       "original": "sin segerre",
       "propuesta": "abeyna"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "yi sesahtu",
+      "propuesta": "barti"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "kay sesahtu",
+      "propuesta": "garci"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "ni sesahtu",
+      "propuesta": "moolo"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "yi sinam",
+      "propuesta": "borojekti"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "kay sinam",
+      "propuesta": "qokka"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "ni sinam",
+      "propuesta": "ikke"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "yi siqriya",
+      "propuesta": "bodo"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "kay siqriya",
+      "propuesta": "bissoyso"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "ni siqriya",
+      "propuesta": "rabko"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "yi sirwaal",
+      "propuesta": "burkac"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "kay sirwaal",
+      "propuesta": "nudqi"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ni sirwaal",
+      "propuesta": "ceraymaqad"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "yi sifu",
+      "propuesta": "gudaq"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "kay sifu",
+      "propuesta": "erarto"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "ni sifu",
+      "propuesta": "morootom"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "ku sesahtu",
+      "propuesta": "egul"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "tet sesahtu",
+      "propuesta": "cisab"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "sin sesahtu",
+      "propuesta": "mabra"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "ku sinam",
+      "propuesta": "gexso"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "tet sinam",
+      "propuesta": "labob"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "sin sinam",
+      "propuesta": "kabba"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "ku siqriya",
+      "propuesta": "duyye"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "tet siqriya",
+      "propuesta": "weelo"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "sin siqriya",
+      "propuesta": "hooba"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "ku sirwaal",
+      "propuesta": "guduf"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "tet sirwaal",
+      "propuesta": "ulmo"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "sin sirwaal",
+      "propuesta": "wayxexxo"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ku sifu",
+      "propuesta": "kataf"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "tet sifu",
+      "propuesta": "narig"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "sin sifu",
+      "propuesta": "lactam"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "yi sesahtu",
+      "propuesta": "barti"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "kay sesahtu",
+      "propuesta": "garci"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "ni sesahtu",
+      "propuesta": "moolo"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "yi sinam",
+      "propuesta": "borojekti"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "kay sinam",
+      "propuesta": "qokka"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "ni sinam",
+      "propuesta": "ikke"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "yi siqriya",
+      "propuesta": "bodo"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "kay siqriya",
+      "propuesta": "bissoyso"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "ni siqriya",
+      "propuesta": "rabko"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "yi sirwaal",
+      "propuesta": "burkac"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "kay sirwaal",
+      "propuesta": "nudqi"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ni sirwaal",
+      "propuesta": "ceraymaqad"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "yi sifu",
+      "propuesta": "gudaq"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "kay sifu",
+      "propuesta": "erarto"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "ni sifu",
+      "propuesta": "morootom"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "ku sesahtu",
+      "propuesta": "egul"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "tet sesahtu",
+      "propuesta": "cisab"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "sin sesahtu",
+      "propuesta": "mabra"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "ku sinam",
+      "propuesta": "gexso"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "tet sinam",
+      "propuesta": "labob"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "sin sinam",
+      "propuesta": "kabba"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "ku siqriya",
+      "propuesta": "duyye"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "tet siqriya",
+      "propuesta": "weelo"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "sin siqriya",
+      "propuesta": "hooba"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "ku sirwaal",
+      "propuesta": "guduf"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "tet sirwaal",
+      "propuesta": "ulmo"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "sin sirwaal",
+      "propuesta": "wayxexxo"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ku sifu",
+      "propuesta": "kataf"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "tet sifu",
+      "propuesta": "narig"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "sin sifu",
+      "propuesta": "lactam"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
-    285
+    "challenges123",
+    0
   ]
 }
 ```
