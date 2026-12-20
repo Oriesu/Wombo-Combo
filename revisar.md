@@ -211,6 +211,12 @@ Confirmar préstamos de TV [161], lubricante [164] y resultados [168]. [166] se 
 
 [160] Baaril taama abeyna «Maca koh aca?» koo esseerek 3 gacsa exce. · [161] Osonuk ossotinah sezón faxximta 3 TV silsilat exce. · [162] Ku arraaba koh tuxxiq le 3 caalat exce. · [163] Numma iyyamakkal dirab iyyam meqe takke 3 caalat exce. · [164] Lubrikaanti male abam madudda 3 caalat exce. · [165] Lakqo acee kal barih klub addal cultam duudda 3 gita exce. · [166] Labna kaxxam abtamih 3 gita exce. · [167] Maxo abteh lakal ixu ko biyaake waytamih 3 gita exce. · [168] Xalu «negatif» takkem faxximta 3 mokkor exce. · [169] Maxoh niya kok kicissa 3 digaalá qaynat exce. · [170] Akatta elle xoqoysimta 3 gita exce. · [171] Korontoh boddina buraash elle xoqoysimta 3 kassitne sinni gita exce. · [172] Duushih amó elle xoqoysimta 3 gita exce. · [173] Ku abba luk maxo lakqoh elle baytan qari fan gexamih 3 fayda exce. · [174] Dheerina qunxa le num luk kacanu abtamih 3 fayda exce. · [175] Inti sinni num luk kacanu abtamih 3 fayda exce. · [176] Qunxa angu leemih 3 fayda exce. · [177] Ku migdal yan numuk inkihik kaxxa 3 ceybi exce. · [178] Macsu luk edde sugtaamak inkihik uma 3 arac exce. · [179] Porno filim elle abtaamak inkihik uma 3 arac exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 180–199
+
+Confirmar los huecos abiertos [181–182], el tono provocador de [185] y la formulación oral [186–189]. [190] verificar tirar del pelo frente a arrancarlo. [193] alife corresponde a cerrar. [197,199] se mantienen préstamos de ocio y redes, con duda de comprensión compartida.
+
+[180] Vasliin elle xoqoysiman 3 naharsi gita exce. · [181] «… abamakkal rabam yoh tayse» 3 gital gaba kal. · [182] «Inki ayró kaniisal gexe, macaay…» 3 gital gaba kal. · [183] 3 gita gaba kal: ‘Mari yo wagitan sababi...’. · [184] Atu edde culteeh lakal kak nadamte 3 taqabi baxxaqqa hay. · [185] Maryam sinam takkalem innah saytun akke waytamih 3 sumaaq exce. · [186] Namma lab bulla inki adda afal culusamih 3 kas acey. · [187] 2 sekond addal gaba kaltek 3 sabab exce. · [188] Ku baxa albaab fake waqdi afat maxo abeyne waynem kaa oggolsissamih 3 sabab exce. · [189] «Inki adda ossotinah nooqobeh nanu gexna» iyyaanam cineyta 3 meqe sabab exce. · [190] Ku xagor kok yiggirenim kicinta 3 waqdi exce. · [191] Away, tama aracal, sissikuk maxo abtamih 3 sabab exce. · [192] Ku kataysa bosis abtamih 3 sabab exce. · [193] Maxo abta waqdi ku inti aliftamih 3 sabab exce. · [194] Telegram xoqoysimamih 3 sabab exce. · [195] Maxo abta waqdi aka mari ko akah yableenim cabtamih 3 sabab exce. · [196] Labis male beyte suura rubtamih 3 sabab exce. · [197] Topless takkemih 3 sabab exce. · [198] Ku kataysa luk shinte qari fan gexamih 3 sabab exce. · [199] Ku kacanu kataysa luk beyte suuritte social media amol yayyaaqe waytamih 3 sabab exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -250,7 +256,7 @@ Confirmar préstamos de TV [161], lubricante [164] y resultados [168]. [166] se 
       "challenges123": [
         [
           0,
-          179
+          199
         ]
       ]
     },
@@ -276,7 +282,7 @@ Confirmar préstamos de TV [161], lubricante [164] y resultados [168]. [166] se 
       "challenges123": [
         [
           0,
-          179
+          199
         ]
       ]
     }
@@ -10431,12 +10437,250 @@ Confirmar préstamos de TV [161], lubricante [164] y resultados [168]. [166] se 
       "indice": 179,
       "original": "jinsi filim shoot abtamih baxi kaxxa 3 arac exce.",
       "propuesta": "Porno filim elle abtaamak inkihik uma 3 arac exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Petroleum jelly 3 main use exce.",
+      "propuesta": "Vasliin elle xoqoysiman 3 naharsi gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "3 gita gaba kal: ‘Anu rabam meqe, ... hinnak’.",
+      "propuesta": "«… abamakkal rabam yoh tayse» 3 gital gaba kal."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "3 gita gaba kal: ‘Kimal religious arac gexem...’.",
+      "propuesta": "«Inki ayró kaniisal gexe, macaay…» 3 gital gaba kal."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Abteeh nisbo abte 3 taqabi confessa.",
+      "propuesta": "Atu edde culteeh lakal kak nadamte 3 taqabi baxxaqqa hay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "jinsi gexsit ma abinna num Mary düşündah innah innocent akke waytamih 3 argument exce.",
+      "propuesta": "Maryam sinam takkalem innah saytun akke waytamih 3 sumaaq exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Nammay lab jinsi bulla inki adda af addat culsissamih 3 talo exce.",
+      "propuesta": "Namma lab bulla inki adda afal culusamih 3 kas acey."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "2 sekond addat gaba kal abtek 3 sabab exce.",
+      "propuesta": "2 sekond addal gaba kaltek 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "xaylo ko cule waqdi angaral jinsi gexsit ma abak sugte yaanamih 3 sabab exce.",
+      "propuesta": "Ku baxa albaab fake waqdi afat maxo abeyne waynem kaa oggolsissamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "‘ellecabo ucub calli’ waace abtamih 3 valid sabab exce.",
+      "propuesta": "«Inki adda ossotinah nooqobeh nanu gexna» iyyaanam cineyta 3 meqe sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 190,
+      "original": "heeri pull ko meqe takke 3 waqdi exce.",
+      "propuesta": "Ku xagor kok yiggirenim kicinta 3 waqdi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Amma, ama arac addat quickie abtamih 3 sabab exce.",
+      "propuesta": "Away, tama aracal, sissikuk maxo abtamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Kataysa bosis abtamih 3 sabab exce.",
+      "propuesta": "Ku kataysa bosis abtamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "jinsi gexsit waqdi inti close abtamih 3 sabab exce.",
+      "propuesta": "Maxo abta waqdi ku inti aliftamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "Aki mari ku jinsi gexsit wagitam cabsamih 3 sabab exce.",
+      "propuesta": "Maxo abta waqdi aka mari ko akah yableenim cabtamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "labis male suura rubtamih 3 sabab exce.",
+      "propuesta": "Labis male beyte suura rubtamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 198,
+      "original": "Kataysa luk qadaaga cullamih 3 sabab exce.",
+      "propuesta": "Ku kataysa luk shinte qari fan gexamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "kacanu num luk suura social media addat ma post abtamih 3 sabab exce.",
+      "propuesta": "Ku kacanu kataysa luk beyte suuritte social media amol yayyaaqe waytamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Petroleum jelly 3 main use exce.",
+      "propuesta": "Vasliin elle xoqoysiman 3 naharsi gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "3 gita gaba kal: ‘Anu rabam meqe, ... hinnak’.",
+      "propuesta": "«… abamakkal rabam yoh tayse» 3 gital gaba kal."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "3 gita gaba kal: ‘Kimal religious arac gexem...’.",
+      "propuesta": "«Inki ayró kaniisal gexe, macaay…» 3 gital gaba kal."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Abteeh nisbo abte 3 taqabi confessa.",
+      "propuesta": "Atu edde culteeh lakal kak nadamte 3 taqabi baxxaqqa hay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "jinsi gexsit ma abinna num Mary düşündah innah innocent akke waytamih 3 argument exce.",
+      "propuesta": "Maryam sinam takkalem innah saytun akke waytamih 3 sumaaq exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Nammay lab jinsi bulla inki adda af addat culsissamih 3 talo exce.",
+      "propuesta": "Namma lab bulla inki adda afal culusamih 3 kas acey."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "2 sekond addat gaba kal abtek 3 sabab exce.",
+      "propuesta": "2 sekond addal gaba kaltek 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "xaylo ko cule waqdi angaral jinsi gexsit ma abak sugte yaanamih 3 sabab exce.",
+      "propuesta": "Ku baxa albaab fake waqdi afat maxo abeyne waynem kaa oggolsissamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "‘ellecabo ucub calli’ waace abtamih 3 valid sabab exce.",
+      "propuesta": "«Inki adda ossotinah nooqobeh nanu gexna» iyyaanam cineyta 3 meqe sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 190,
+      "original": "heeri pull ko meqe takke 3 waqdi exce.",
+      "propuesta": "Ku xagor kok yiggirenim kicinta 3 waqdi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Amma, ama arac addat quickie abtamih 3 sabab exce.",
+      "propuesta": "Away, tama aracal, sissikuk maxo abtamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Kataysa bosis abtamih 3 sabab exce.",
+      "propuesta": "Ku kataysa bosis abtamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "jinsi gexsit waqdi inti close abtamih 3 sabab exce.",
+      "propuesta": "Maxo abta waqdi ku inti aliftamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "Aki mari ku jinsi gexsit wagitam cabsamih 3 sabab exce.",
+      "propuesta": "Maxo abta waqdi aka mari ko akah yableenim cabtamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "labis male suura rubtamih 3 sabab exce.",
+      "propuesta": "Labis male beyte suura rubtamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 198,
+      "original": "Kataysa luk qadaaga cullamih 3 sabab exce.",
+      "propuesta": "Ku kataysa luk shinte qari fan gexamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "kacanu num luk suura social media addat ma post abtamih 3 sabab exce.",
+      "propuesta": "Ku kacanu kataysa luk beyte suuritte social media amol yayyaaqe waytamih 3 sabab exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    180
+    200
   ]
 }
 ```
