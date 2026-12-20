@@ -283,6 +283,12 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
 
 [400] Ku inkihik kicinta kataysa luk iraaqamih 3 fayda exce. · [401] 18 sanat gubal sugtaamih 3 fayda exce. · [402] Casbit suge 3 mashhuur num exce. · [403] Porno qaynatak inkihik baxsa le 3 tiya exce. · [404] Ku galabak inkihik dago taraaca 3 exxa exce. · [405] Qari addal maxo elle abaanamak inkihik meqe 3 arac exce. · [406] Qunxa wakti wagitte TV barnaamijittek inkihik meqe 3 tiya exce. · [407] Atu geyte hadiyyootak inkihik uma 3 tiya exce. · [408] Burujuk inkihik uma 3 tiya exce. · [409] Inkihik kak meesitta 3 tiya exce. · [410] Ku galabak inkihik kicinta 3 meqe asta exce. · [411] A fidelat qimbisa inki magaala, inki furuuta kee inki xaywan exce. · [412] Ku qari cararek 3 maca kak naggoysa? · [413] Paarti fan ko seecen. Ku migaq naharsi fidelat qimbisa 3 tiya beytaam koh faxximta. Maca beyta?
 
+### V1 · game_data_aa.json · ios y non_ios · quienMasProbableFrases 0–14
+
+Se usa [iyya](https://en.wiktionary.org/wiki/iyya) como interrogativo, con complemento inicial cuando lo pide la frase. Confirmar [0] despiste, [1] secuestro, [3–4] exclusión y [5] presumir. [7] se pregunta por una posibilidad futura. [9] se conserva el formato y nombre internacional. [10] verificar juguete de peluche. [14] confirmar sujeto conductor.
+
+[0] Iyya inkihik kas qunxa le? · [1] Iyya qawwalaylat kaa beyoonum takkem duuda? · [2] Rabtem tayyaaqemkeh cato faxxek iyya seecta? · [3] Garqa abtaanam kasittek, ku buttah iyya doorite wayta? · [4] Ku baxa dacrisamkeh iyyaak caba wayta? · [5] Iyya social media amol inkihik is ayyunti fan tascasse? · [6] Iyya a bar inkihik mango alkool ooqobeh macsu takke? · [7] Iyya casbit gacam takkem duuda? · [8] Iyya num sinni gadiril mango sanat mannam duuda? · [9] Iyya Big Brother innah yan reality show addal yabullu? · [10] Iyya away fan qunxa digirih xaywan luk xiina? · [11] Iyya 40 sanat le waqdi kaadu isi xaleyna luk mana? · [12] Iyya saaku alkool ooqobam qimbisa? · [13] Iyya inkihik meqeh bosis aba? · [14] Iyya inkihik uma innal mootar gexa?
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -324,6 +330,12 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          14
+        ]
       ]
     },
     "non_ios": {
@@ -349,6 +361,12 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
         [
           0,
           413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          14
         ]
       ]
     }
@@ -13625,12 +13643,222 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "indice": 413,
       "original": "paartii fan invited tan; ku migaq naharsi letter luk qimbisa 3 tiya luk gexam faxximta. Ma luk gexa?",
       "propuesta": "Paarti fan ko seecen. Ku migaq naharsi fidelat qimbisa 3 tiya beytaam koh faxximta. Maca beyta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Iyya inkihik lutaaqih innah yan?",
+      "propuesta": "Iyya inkihik kas qunxa le?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Iyya kidnap takkemih fursat kaxxa le?",
+      "propuesta": "Iyya qawwalaylat kaa beyoonum takkem duuda?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Dead dagara qellisanamih cato faxxek iyya seecta?",
+      "propuesta": "Rabtem tayyaaqemkeh cato faxxek iyya seecta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "dirab robbery koox addat iyya ma dooritak?",
+      "propuesta": "Garqa abtaanam kasittek, ku buttah iyya doorite wayta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Ku xaylo dacrisamih iyya ma trust abtak?",
+      "propuesta": "Ku baxa dacrisamkeh iyyaak caba wayta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "social media flex maggom aba iyya?",
+      "propuesta": "Iyya social media amol inkihik is ayyunti fan tascasse?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Caawa inkihik macsu takke iyya?",
+      "propuesta": "Iyya a bar inkihik mango alkool ooqobeh macsu takke?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "kasbi cule num iyya?",
+      "propuesta": "Iyya casbit gacam takkem duuda?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Desert islandal liggida maggom survive aba iyya?",
+      "propuesta": "Iyya num sinni gadiril mango sanat mannam duuda?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "numma shoo cula iyya?",
+      "propuesta": "Iyya Big Brother innah yan reality show addal yabullu?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Stuffed toy luk waliik irakta iyya?",
+      "propuesta": "Iyya away fan qunxa digirih xaywan luk xiina?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "40 age fan ina kee abba luk daffeyta iyya?",
+      "propuesta": "Iyya 40 sanat le waqdi kaadu isi xaleyna luk mana?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Subxi alkooli ooqob qimbisa iyya?",
+      "propuesta": "Iyya saaku alkool ooqobam qimbisa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "bosis meqe aba iyya?",
+      "propuesta": "Iyya inkihik meqeh bosis aba?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "makiina xaylo drive aba iyya?",
+      "propuesta": "Iyya inkihik uma innal mootar gexa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Iyya inkihik lutaaqih innah yan?",
+      "propuesta": "Iyya inkihik kas qunxa le?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Iyya kidnap takkemih fursat kaxxa le?",
+      "propuesta": "Iyya qawwalaylat kaa beyoonum takkem duuda?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Dead dagara qellisanamih cato faxxek iyya seecta?",
+      "propuesta": "Rabtem tayyaaqemkeh cato faxxek iyya seecta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "dirab robbery koox addat iyya ma dooritak?",
+      "propuesta": "Garqa abtaanam kasittek, ku buttah iyya doorite wayta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Ku xaylo dacrisamih iyya ma trust abtak?",
+      "propuesta": "Ku baxa dacrisamkeh iyyaak caba wayta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "social media flex maggom aba iyya?",
+      "propuesta": "Iyya social media amol inkihik is ayyunti fan tascasse?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Caawa inkihik macsu takke iyya?",
+      "propuesta": "Iyya a bar inkihik mango alkool ooqobeh macsu takke?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "kasbi cule num iyya?",
+      "propuesta": "Iyya casbit gacam takkem duuda?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Desert islandal liggida maggom survive aba iyya?",
+      "propuesta": "Iyya num sinni gadiril mango sanat mannam duuda?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "numma shoo cula iyya?",
+      "propuesta": "Iyya Big Brother innah yan reality show addal yabullu?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Stuffed toy luk waliik irakta iyya?",
+      "propuesta": "Iyya away fan qunxa digirih xaywan luk xiina?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "40 age fan ina kee abba luk daffeyta iyya?",
+      "propuesta": "Iyya 40 sanat le waqdi kaadu isi xaleyna luk mana?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Subxi alkooli ooqob qimbisa iyya?",
+      "propuesta": "Iyya saaku alkool ooqobam qimbisa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "bosis meqe aba iyya?",
+      "propuesta": "Iyya inkihik meqeh bosis aba?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "makiina xaylo drive aba iyya?",
+      "propuesta": "Iyya inkihik uma innal mootar gexa?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    15
   ]
 }
 ```
