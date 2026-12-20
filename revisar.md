@@ -115,6 +115,14 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
 
 [230] nacionalidad frente a nacionalismo. Validar [233] planta de mudar y mirra por su asociación botánica y [236] hebra de pelo y ramita por forma. [242] vitamina frente a escorbuto evoca una carencia nutricional. [244] puñal tradicional y honda.
 
+### V1 · game_data_aa.json · ambas plataformas · Impostor 250–269
+
+Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. Las propuestas siguen el orden de los índices y se contrastaron con el [léxico afar de Kaikki](https://kaikki.org/dictionary/Afar/pos-noun/index.html).
+
+[250] kacca / habbal · [251] uxum / dul · [252] garbo / kalda · [253] arbaq / talaata · [254] maro / irga · [255] malyuun / milyaar · [256] qibaada / soom · [257] sultaan / awliiya · [258] qibina / tuuristi · [259] raddi / aado · [260] kido / ahli · [261] fatta / galto · [262] eqebto / qungayto · [263] cayso / tufo · [264] caalat / balsa · [265] darru / dactusso · [266] racmatta / cato · [267] xago / xagxago · [268] ermantu / furraynu · [269] kontom / sagla-taban
+
+[251] dugongo e hipopótamo comparten el medio acuático. Revisar la familiaridad local de uxum. [256] distingue culto y ayuno y [257] una figura política de una religiosa. [267] contrapone contacto y golpeteo repetido.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -136,13 +144,13 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
       "impostorComunes": [
         [
           0,
-          249
+          269
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          249
+          269
         ]
       ],
       "frikiQuestions": [
@@ -156,13 +164,13 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
       "impostorComunes": [
         [
           0,
-          249
+          269
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          249
+          269
         ]
       ],
       "frikiQuestions": [
@@ -6515,12 +6523,572 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
       "indice": 249,
       "original": "ku kedo",
       "propuesta": "tuut"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "kay kedo",
+      "propuesta": "kacca"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "ni kedo",
+      "propuesta": "uxum"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "yi kido",
+      "propuesta": "garbo"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "kay kido",
+      "propuesta": "arbaq"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "ni kido",
+      "propuesta": "maro"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "yi kiis",
+      "propuesta": "malyuun"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "kay kiis",
+      "propuesta": "qibaada"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "ni kiis",
+      "propuesta": "sultaan"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "yi koofiyat",
+      "propuesta": "qibina"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "kay koofiyat",
+      "propuesta": "raddi"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "ni koofiyat",
+      "propuesta": "kido"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "yi kooma",
+      "propuesta": "fatta"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "kay kooma",
+      "propuesta": "eqebto"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "ni kooma",
+      "propuesta": "cayso"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "yi koqoso",
+      "propuesta": "caalat"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "kay koqoso",
+      "propuesta": "darru"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ni koqoso",
+      "propuesta": "racmatta"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "yi sanat",
+      "propuesta": "xago"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "kay sanat",
+      "propuesta": "ermantu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "ni sanat",
+      "propuesta": "kontom"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "tet kedo",
+      "propuesta": "habbal"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "sin kedo",
+      "propuesta": "dul"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ku kido",
+      "propuesta": "kalda"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "tet kido",
+      "propuesta": "talaata"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "sin kido",
+      "propuesta": "irga"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "ku kiis",
+      "propuesta": "milyaar"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "tet kiis",
+      "propuesta": "soom"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "sin kiis",
+      "propuesta": "awliiya"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "ku koofiyat",
+      "propuesta": "tuuristi"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "tet koofiyat",
+      "propuesta": "aado"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "sin koofiyat",
+      "propuesta": "ahli"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "ku kooma",
+      "propuesta": "galto"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "tet kooma",
+      "propuesta": "qungayto"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "sin kooma",
+      "propuesta": "tufo"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ku koqoso",
+      "propuesta": "balsa"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "tet koqoso",
+      "propuesta": "dactusso"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "sin koqoso",
+      "propuesta": "cato"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ku sanat",
+      "propuesta": "xagxago"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "tet sanat",
+      "propuesta": "furraynu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "sin sanat",
+      "propuesta": "sagla-taban"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "kay kedo",
+      "propuesta": "kacca"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "ni kedo",
+      "propuesta": "uxum"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "yi kido",
+      "propuesta": "garbo"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "kay kido",
+      "propuesta": "arbaq"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "ni kido",
+      "propuesta": "maro"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "yi kiis",
+      "propuesta": "malyuun"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "kay kiis",
+      "propuesta": "qibaada"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "ni kiis",
+      "propuesta": "sultaan"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "yi koofiyat",
+      "propuesta": "qibina"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "kay koofiyat",
+      "propuesta": "raddi"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "ni koofiyat",
+      "propuesta": "kido"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "yi kooma",
+      "propuesta": "fatta"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "kay kooma",
+      "propuesta": "eqebto"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "ni kooma",
+      "propuesta": "cayso"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "yi koqoso",
+      "propuesta": "caalat"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "kay koqoso",
+      "propuesta": "darru"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ni koqoso",
+      "propuesta": "racmatta"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "yi sanat",
+      "propuesta": "xago"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "kay sanat",
+      "propuesta": "ermantu"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "ni sanat",
+      "propuesta": "kontom"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "tet kedo",
+      "propuesta": "habbal"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "sin kedo",
+      "propuesta": "dul"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ku kido",
+      "propuesta": "kalda"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "tet kido",
+      "propuesta": "talaata"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "sin kido",
+      "propuesta": "irga"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "ku kiis",
+      "propuesta": "milyaar"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "tet kiis",
+      "propuesta": "soom"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "sin kiis",
+      "propuesta": "awliiya"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "ku koofiyat",
+      "propuesta": "tuuristi"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "tet koofiyat",
+      "propuesta": "aado"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "sin koofiyat",
+      "propuesta": "ahli"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "ku kooma",
+      "propuesta": "galto"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "tet kooma",
+      "propuesta": "qungayto"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "sin kooma",
+      "propuesta": "tufo"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ku koqoso",
+      "propuesta": "balsa"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "tet koqoso",
+      "propuesta": "dactusso"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "sin koqoso",
+      "propuesta": "cato"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ku sanat",
+      "propuesta": "xagxago"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "tet sanat",
+      "propuesta": "furraynu"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "sin sanat",
+      "propuesta": "sagla-taban"
     }
   ],
   "siguiente": [
     "ios",
     "impostorComunes",
-    250
+    270
   ]
 }
 ```
