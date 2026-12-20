@@ -193,6 +193,12 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
 
 [105] A bar ku labna elle culussoowa 3 arac exce. · [106] Mastarbeeshan elle abtamih 3 baxsa le arac exce. · [107] Afat labna nuugamih 3 gita exce. · [108] Saaku ku labna soolek akah daffeysimta 3 gita exce. · [109] Maqallimah ko naqabsissa 3 qaada exce. · [110] Atu tableh tan 3 ayyaat exce. · [111] «Away yawqemkeh an» innah kaxxa 3 dirab exce. · [112] Shinte qari addal 3 meqe waqdi exce. · [113] Ku xagor xirtaamak meqe takke 3 waqdi exce. · [114] «Yi baaxo nagay sugay!» iyyaah seecta 3 waqdi exce. · [115] Ku kacanu kataysa lakqo akah yaceem cabte 3 waqdi exce. · [116] Numih migaq abadan kak taamitem mafaxximta 3 waqdi exce. · [117] Mastarbeeshan abtamih inkihik meqe 3 waqdi exce. · [118] Labis male ku isi suura beytaamak meqe takke 3 waqdi exce. · [119] Qunxa marah nanu inkih edde laddeh nen 3 waqdi exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 120–139
+
+[120–121] revisar dedo y búsqueda de ligue. [123,128] préstamos regionales estimados para lejía y hemorroides. [125–126] diferenciar concurso y citas. [130–131] confirmar tanatorio y doble sentido del pantalón bajo. [136–137] se conserva Turquía y se mantiene el cocinero internacional. [138–139] se usa [yeey](https://en.wiktionary.org/wiki/yeey) como respuesta afirmativa, confirmar giro de aceptación inmediata.
+
+[120] Ku isi gabah luko nuugtamih 3 sabab exce. · [121] Barih klub addal kataysa gorrissak dooraanamih 3 sabab exce. · [122] Muuzeyum addal labis male sugtaamih 3 sabab exce. · [123] Jaaveel lee ooqobamih 3 sabab exce. · [124] Ku aboyya kee mango marà luk inki adda maxo abtamih 3 sabab exce. · [125] Telefishinih digirih maysakaxxal cultamih 3 sabab exce. · [126] Kacanu kataysa elle gorrisan telefishinih porograamal cultamih 3 sabab exce. · [127] Taamak ko yayyaaqeenimih 3 sabab exce. · [128] Bawaasiir koh takkemih 3 sabab exce. · [129] 85 sanat le idaltu luk kacanu angaaraw abtamih 3 sabab exce. · [130] Rabtem edde wagitan aracal ku labna soolamih 3 sabab exce. · [131] Leeh tuubo massoysa num sirwaal gubak yaballu darreh fanal culusam duudda 3 tiya exce. · [132] Maxo abta waqdi xoqoysimam faxxa 3 tiya exce. · [133] G luk qimbisa 3 baaxo exce. · [134] Kulli wakti abta 3 caraamu exce. · [135] Ken luk porno filim abtam faxxa 3 num exce. · [136] Turkiyal xagor isih hayissam sissikuk faxxa 3 num exce. · [137] Kulli wakti atu abta, Gordon Ramsay tamitek tufa 3 maaqo exce. · [138] Abadan «yeey» iyyaah ma gacsimta 3 essero exce. · [139] Sissikuk «yeey!» akah inta 3 xayyowwa exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -232,7 +238,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          119
+          139
         ]
       ]
     },
@@ -258,7 +264,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          119
+          139
         ]
       ]
     }
@@ -9615,12 +9621,278 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "indice": 119,
       "original": "xaylo waqdi almost kulli num abeh yan ladde 3 taam exce.",
       "propuesta": "Qunxa marah nanu inkih edde laddeh nen 3 waqdi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Isi fingiri suck abtamih 3 sabab exce.",
+      "propuesta": "Ku isi gabah luko nuugtamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "klab addat bosis kee kacanu xayyoow gurral qagsitak gexamih 3 sabab exce.",
+      "propuesta": "Barih klub addal kataysa gorrissak dooraanamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "Museum addat labis male yanamih 3 sabab exce.",
+      "propuesta": "Muuzeyum addal labis male sugtaamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "Bleach ooqobamih 3 sabab exce.",
+      "propuesta": "Jaaveel lee ooqobamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Ku grandmother luk sidocak maggo jinsi gexsit cullamih 3 sabab exce.",
+      "propuesta": "Ku aboyya kee mango marà luk inki adda maxo abtamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "TV abal shoo cullamih 3 sabab exce.",
+      "propuesta": "Telefishinih digirih maysakaxxal cultamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Dating shoo cullamih 3 sabab exce.",
+      "propuesta": "Kacanu kataysa elle gorrisan telefishinih porograamal cultamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 127,
+      "original": "taama-kak fire takkemih 3 sabab exce.",
+      "propuesta": "Taamak ko yayyaaqeenimih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Hemorrhoids geytamih 3 sabab exce.",
+      "propuesta": "Bawaasiir koh takkemih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "85-liggida-duma num kacanu gexso abtamih 3 sabab exce.",
+      "propuesta": "85 sanat le idaltu luk kacanu angaaraw abtamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Funeral addat lab jinsi exxa cayla geytamih 3 sabab exce.",
+      "propuesta": "Rabtem edde wagitan aracal ku labna soolamih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Plumber butti crack addat culsissam duudda 3 tiya exce.",
+      "propuesta": "Leeh tuubo massoysa num sirwaal gubak yaballu darreh fanal culusam duudda 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "jinsi gexsit addat xoqoysimtam faxxa 3 shay exce.",
+      "propuesta": "Maxo abta waqdi xoqoysimam faxxa 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 134,
+      "original": "Kulliwaqdi abta 3 sin exce.",
+      "propuesta": "Kulli wakti abta 3 caraamu exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "jinsi filim filim luk abtam faxxa 3 num exce.",
+      "propuesta": "Ken luk porno filim abtam faxxa 3 num exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "heeri transplant urgent faxa 3 num exce.",
+      "propuesta": "Turkiyal xagor isih hayissam sissikuk faxxa 3 num exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Atu cook abta kinnih immay Gordon Ramsay spit aba 3 dish exce.",
+      "propuesta": "Kulli wakti atu abta, Gordon Ramsay tamitek tufa 3 maaqo exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 138,
+      "original": "Atu abadan ‘ee’ ma yace 3 su'aal exce.",
+      "propuesta": "Abadan «yeey» iyyaah ma gacsimta 3 essero exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "Immediately ‘deal!’ yace 3 offer exce.",
+      "propuesta": "Sissikuk «yeey!» akah inta 3 xayyowwa exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Isi fingiri suck abtamih 3 sabab exce.",
+      "propuesta": "Ku isi gabah luko nuugtamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "klab addat bosis kee kacanu xayyoow gurral qagsitak gexamih 3 sabab exce.",
+      "propuesta": "Barih klub addal kataysa gorrissak dooraanamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "Museum addat labis male yanamih 3 sabab exce.",
+      "propuesta": "Muuzeyum addal labis male sugtaamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "Bleach ooqobamih 3 sabab exce.",
+      "propuesta": "Jaaveel lee ooqobamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Ku grandmother luk sidocak maggo jinsi gexsit cullamih 3 sabab exce.",
+      "propuesta": "Ku aboyya kee mango marà luk inki adda maxo abtamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "TV abal shoo cullamih 3 sabab exce.",
+      "propuesta": "Telefishinih digirih maysakaxxal cultamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Dating shoo cullamih 3 sabab exce.",
+      "propuesta": "Kacanu kataysa elle gorrisan telefishinih porograamal cultamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 127,
+      "original": "taama-kak fire takkemih 3 sabab exce.",
+      "propuesta": "Taamak ko yayyaaqeenimih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Hemorrhoids geytamih 3 sabab exce.",
+      "propuesta": "Bawaasiir koh takkemih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "85-liggida-duma num kacanu gexso abtamih 3 sabab exce.",
+      "propuesta": "85 sanat le idaltu luk kacanu angaaraw abtamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Funeral addat lab jinsi exxa cayla geytamih 3 sabab exce.",
+      "propuesta": "Rabtem edde wagitan aracal ku labna soolamih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Plumber butti crack addat culsissam duudda 3 tiya exce.",
+      "propuesta": "Leeh tuubo massoysa num sirwaal gubak yaballu darreh fanal culusam duudda 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "jinsi gexsit addat xoqoysimtam faxxa 3 shay exce.",
+      "propuesta": "Maxo abta waqdi xoqoysimam faxxa 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 134,
+      "original": "Kulliwaqdi abta 3 sin exce.",
+      "propuesta": "Kulli wakti abta 3 caraamu exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "jinsi filim filim luk abtam faxxa 3 num exce.",
+      "propuesta": "Ken luk porno filim abtam faxxa 3 num exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "heeri transplant urgent faxa 3 num exce.",
+      "propuesta": "Turkiyal xagor isih hayissam sissikuk faxxa 3 num exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Atu cook abta kinnih immay Gordon Ramsay spit aba 3 dish exce.",
+      "propuesta": "Kulli wakti atu abta, Gordon Ramsay tamitek tufa 3 maaqo exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 138,
+      "original": "Atu abadan ‘ee’ ma yace 3 su'aal exce.",
+      "propuesta": "Abadan «yeey» iyyaah ma gacsimta 3 essero exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "Immediately ‘deal!’ yace 3 offer exce.",
+      "propuesta": "Sissikuk «yeey!» akah inta 3 xayyowwa exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    120
+    140
   ]
 }
 ```
