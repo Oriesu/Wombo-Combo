@@ -123,6 +123,14 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
 
 [251] dugongo e hipopótamo comparten el medio acuático. Revisar la familiaridad local de uxum. [256] distingue culto y ayuno y [257] una figura política de una religiosa. [267] contrapone contacto y golpeteo repetido.
 
+### V1 · game_data_aa.json · ambas plataformas · Impostor 270–284
+
+Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. Las propuestas siguen el orden de los índices y se contrastaron con el [léxico afar de Kaikki](https://kaikki.org/dictionary/Afar/pos-noun/index.html).
+
+[270] gubuna / baxuwwa · [271] gino / teknolooji · [272] dacoyta / urriina · [273] waaso / kadco · [274] obbeerasiyonu / axa · [275] satqa / qulul · [276] kamiis / subci · [277] wana / assallaama · [278] konoy / taban kee konoy · [279] agur / aqa · [280] waado / waadoyso · [281] gale / akle · [282] koleera / buuba · [283] hawwa / masu · [284] baqla / abeyna
+
+Revisar [270] viuda y soltera, [273] obstáculo y hueco y [284] propietario frente a ejecutor. [275] distingue hambre individual de hambruna colectiva. [280] medición y evaluación son operaciones relacionadas.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -144,13 +152,13 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
       "impostorComunes": [
         [
           0,
-          269
+          284
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          269
+          284
         ]
       ],
       "frikiQuestions": [
@@ -164,13 +172,13 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
       "impostorComunes": [
         [
           0,
-          269
+          284
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          269
+          284
         ]
       ],
       "frikiQuestions": [
@@ -7083,12 +7091,432 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
       "indice": 269,
       "original": "sin sanat",
       "propuesta": "sagla-taban"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "yi santa",
+      "propuesta": "gubuna"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "kay santa",
+      "propuesta": "gino"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "ni santa",
+      "propuesta": "dacoyta"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "yi saqala",
+      "propuesta": "waaso"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "kay saqala",
+      "propuesta": "obbeerasiyonu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "ni saqala",
+      "propuesta": "satqa"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "yi saro",
+      "propuesta": "kamiis"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "kay saro",
+      "propuesta": "wana"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "ni saro",
+      "propuesta": "konoy"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "yi sarra",
+      "propuesta": "agur"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "kay sarra",
+      "propuesta": "waado"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "ni sarra",
+      "propuesta": "gale"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "yi segerre",
+      "propuesta": "koleera"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "kay segerre",
+      "propuesta": "hawwa"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "ni segerre",
+      "propuesta": "baqla"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "ku santa",
+      "propuesta": "baxuwwa"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "tet santa",
+      "propuesta": "teknolooji"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "sin santa",
+      "propuesta": "urriina"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ku saqala",
+      "propuesta": "kadco"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "tet saqala",
+      "propuesta": "axa"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "sin saqala",
+      "propuesta": "qulul"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ku saro",
+      "propuesta": "subci"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "tet saro",
+      "propuesta": "assallaama"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "sin saro",
+      "propuesta": "taban kee konoy"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "ku sarra",
+      "propuesta": "aqa"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "tet sarra",
+      "propuesta": "waadoyso"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "sin sarra",
+      "propuesta": "akle"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "ku segerre",
+      "propuesta": "buuba"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "tet segerre",
+      "propuesta": "masu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "sin segerre",
+      "propuesta": "abeyna"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "yi santa",
+      "propuesta": "gubuna"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "kay santa",
+      "propuesta": "gino"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "ni santa",
+      "propuesta": "dacoyta"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "yi saqala",
+      "propuesta": "waaso"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "kay saqala",
+      "propuesta": "obbeerasiyonu"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "ni saqala",
+      "propuesta": "satqa"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "yi saro",
+      "propuesta": "kamiis"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "kay saro",
+      "propuesta": "wana"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "ni saro",
+      "propuesta": "konoy"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "yi sarra",
+      "propuesta": "agur"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "kay sarra",
+      "propuesta": "waado"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "ni sarra",
+      "propuesta": "gale"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "yi segerre",
+      "propuesta": "koleera"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "kay segerre",
+      "propuesta": "hawwa"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "ni segerre",
+      "propuesta": "baqla"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "ku santa",
+      "propuesta": "baxuwwa"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "tet santa",
+      "propuesta": "teknolooji"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "sin santa",
+      "propuesta": "urriina"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ku saqala",
+      "propuesta": "kadco"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "tet saqala",
+      "propuesta": "axa"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "sin saqala",
+      "propuesta": "qulul"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ku saro",
+      "propuesta": "subci"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "tet saro",
+      "propuesta": "assallaama"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "sin saro",
+      "propuesta": "taban kee konoy"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "ku sarra",
+      "propuesta": "aqa"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "tet sarra",
+      "propuesta": "waadoyso"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "sin sarra",
+      "propuesta": "akle"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "ku segerre",
+      "propuesta": "buuba"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "tet segerre",
+      "propuesta": "masu"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "sin segerre",
+      "propuesta": "abeyna"
     }
   ],
   "siguiente": [
     "ios",
     "impostorComunes",
-    270
+    285
   ]
 }
 ```
