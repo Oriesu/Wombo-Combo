@@ -149,7 +149,13 @@ Se recuperan el cuerpo, los pies y los agujeros con galab, iba y booha. En [2] c
 
 [10,12] maxo sustituye el calco de relaciones sexuales. [11] qasbo devuelve la sal. Confirmar el registro de [14–16], la comparación humorística de los falsos sorteos en [17] y si [19] expresa estar sin pareja además de no estar casado.
 
-[10] Maxo elle abte 3 magaala exce. · [11] Qado kee qasbo le 3 tiya exce. · [12] Maxo abta waqdi kas ma abtam faxximta 3 tiya exce. · [13] Ku qunxa af addat culeh yan 3 kaxxa tiya exce. · [14] Ku dariifal tan 3 qax uma tiya exce. · [15] Qaxah saaloon addat koh tekkem duudda 3 asihitta taamoomi exce. · [16] Sinam foocal koh tekkem duudda 3 ladde taamoomi exce. · [17] Instagramal telfoon hadiyatah muyya yaceenim dirabak muxxi 3 dirab exce. · [18] Qunxa kinnih immay ko garcisa 3 tiya exce. · [19] Digbi male mannam meqe akah yakke 3 sabab exce.
+[10] Maxo elle abte 3 magaala exce. · [11] Qado kee qasbo le 3 tiya exce. · [12] Maxo abta waqdi kas ma abtam faxximta 3 tiya exce. · [13] Ku qunxa af addat culeh yan 3 kaxxa tiya exce. · [14] Ku dariifal tan 3 qax uma tiya exce. · [15] Qaxah saaloon addat koh tekkem duudda 3 asihitta taamoomi exce. · [16] Sinam foocal koh tekkem duudda 3 ladde taamoomi exce. · [17] Instagramal telfoon hadiyatah muyya yaceenim dirabak muxxi 3 dirab exce. · [18] Qunxa kinnih immay ko garcisa 3 tiya exce. · [19] Kacanu kataysa male mannam meqe akah yakke 3 sabab exce.
+
+### V1 · game_data_aa.json · ambas plataformas · challenges123 20–34
+
+Confirmar [22] valor contrafactual del riesgo, [24] intensidad del asco y [25–28] doble sentido y tono oral. [27] describe la resaca por su efecto al despertar. [30] confirmar el verbo escupir. En [32] se expresa que la cita no aparece. [33] conserva el lugar de culto ya adaptado y recupera salat.
+
+[20] Atu abadan lakqo ma yaceem 3 tiya exce. · [21] 69 waace abtamih 3 sabab exce. · [22] Atu qawwalayla addat culteh tenek meqe takke 3 tiya exce. · [23] Maxoh uwwayti baytan dukkaanak xaamta 3 tiya exce. · [24] Qunxa wakti sissikuk nacabteh, away kicinta 3 tiya exce. · [25] Gubal oobta waqdi kullúntah abic yemeetek inta 3 qangara exce. · [26] Kaxxaane ku niya ma gacsinnak inta 3 qangara exce. · [27] Bar alkool ooqobteh, saaku amó ko biyaakitek inta 3 qangara exce. · [28] Baxaabaxsa le booha addal culeek inta 3 qangara exce. · [29] Naharsi adda culsiisam gibdi kinni 3 tiya exce. · [30] Afak tufam meqe 3 tiya exce. · [31] Ku xaleyna ku qaril yamaaten waqdi qellissa 3 tiya exce. · [32] Viagra mango takmeeh, ku kacanu kataysa yamaate waayek abta 3 taama exce. · [33] Masgiid addal salat akke wayta abtam duudda 3 taama exce. · [34] 5 sanatak duma awayik aysuk abta sugte 3 taama exce.
 
 ## Progreso activo
 
@@ -190,7 +196,7 @@ Se recuperan el cuerpo, los pies y los agujeros con galab, iba y booha. En [2] c
       "challenges123": [
         [
           0,
-          19
+          34
         ]
       ]
     },
@@ -216,7 +222,7 @@ Se recuperan el cuerpo, los pies y los agujeros con galab, iba y booha. En [2] c
       "challenges123": [
         [
           0,
-          19
+          34
         ]
       ]
     }
@@ -8144,7 +8150,7 @@ Se recuperan el cuerpo, los pies y los agujeros con galab, iba y booha. En [2] c
       "lista": "challenges123",
       "indice": 19,
       "original": "Single kinnim meqe akah yakke 3 sabab exce.",
-      "propuesta": "Digbi male mannam meqe akah yakke 3 sabab exce."
+      "propuesta": "Kacanu kataysa male mannam meqe akah yakke 3 sabab exce."
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -8214,13 +8220,195 @@ Se recuperan el cuerpo, los pies y los agujeros con galab, iba y booha. En [2] c
       "lista": "challenges123",
       "indice": 19,
       "original": "Single kinnim meqe akah yakke 3 sabab exce.",
-      "propuesta": "Digbi male mannam meqe akah yakke 3 sabab exce."
+      "propuesta": "Kacanu kataysa male mannam meqe akah yakke 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Risk abteemih meqe sugte 3 tiya exce.",
+      "propuesta": "Atu qawwalayla addat culteh tenek meqe takke 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "jinsi shay geya dukkan addat geya 3 tiya exce.",
+      "propuesta": "Maxoh uwwayti baytan dukkaanak xaamta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "xaylo waqdi ma faxxa, amma faxxa 3 tiya exce.",
+      "propuesta": "Qunxa wakti sissikuk nacabteh, away kicinta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "angaral jinsi gexsit waqdi qasa smell tekke yace 3 tiya exce.",
+      "propuesta": "Gubal oobta waqdi kullúntah abic yemeetek inta 3 qangara exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "miqdar ko disappoint abtek yace 3 tiya exce.",
+      "propuesta": "Kaxxaane ku niya ma gacsinnak inta 3 qangara exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Hangover luk raqta waqdi yace 3 tiya exce.",
+      "propuesta": "Bar alkool ooqobteh, saaku amó ko biyaakitek inta 3 qangara exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "baxi duub culek yace 3 tiya exce.",
+      "propuesta": "Baxaabaxsa le booha addal culeek inta 3 qangara exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Naharsi gorris addat culsiisam cakkuma 3 tiya exce.",
+      "propuesta": "Naharsi adda culsiisam gibdi kinni 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 30,
+      "original": "Swallow hinnak spit meqe 3 tiya exce.",
+      "propuesta": "Afak tufam meqe 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 31,
+      "original": "ina kee abba gexa waqdi qellissa 3 tiya exce.",
+      "propuesta": "Ku xaleyna ku qaril yamaaten waqdi qellissa 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Viagra maggom geye, kacanu gexso cancel tekke lakal abta 3 tiya exce.",
+      "propuesta": "Viagra mango takmeeh, ku kacanu kataysa yamaate waayek abta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Mosque addat prayer akke wayta abtam duudda 3 taam exce.",
+      "propuesta": "Masgiid addal salat akke wayta abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "5 liggida gubal atu amma kak meqe sugte 3 taam exce.",
+      "propuesta": "5 sanatak duma awayik aysuk abta sugte 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Risk abteemih meqe sugte 3 tiya exce.",
+      "propuesta": "Atu qawwalayla addat culteh tenek meqe takke 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "jinsi shay geya dukkan addat geya 3 tiya exce.",
+      "propuesta": "Maxoh uwwayti baytan dukkaanak xaamta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "xaylo waqdi ma faxxa, amma faxxa 3 tiya exce.",
+      "propuesta": "Qunxa wakti sissikuk nacabteh, away kicinta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "angaral jinsi gexsit waqdi qasa smell tekke yace 3 tiya exce.",
+      "propuesta": "Gubal oobta waqdi kullúntah abic yemeetek inta 3 qangara exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "miqdar ko disappoint abtek yace 3 tiya exce.",
+      "propuesta": "Kaxxaane ku niya ma gacsinnak inta 3 qangara exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Hangover luk raqta waqdi yace 3 tiya exce.",
+      "propuesta": "Bar alkool ooqobteh, saaku amó ko biyaakitek inta 3 qangara exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "baxi duub culek yace 3 tiya exce.",
+      "propuesta": "Baxaabaxsa le booha addal culeek inta 3 qangara exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Naharsi gorris addat culsiisam cakkuma 3 tiya exce.",
+      "propuesta": "Naharsi adda culsiisam gibdi kinni 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 30,
+      "original": "Swallow hinnak spit meqe 3 tiya exce.",
+      "propuesta": "Afak tufam meqe 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 31,
+      "original": "ina kee abba gexa waqdi qellissa 3 tiya exce.",
+      "propuesta": "Ku xaleyna ku qaril yamaaten waqdi qellissa 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Viagra maggom geye, kacanu gexso cancel tekke lakal abta 3 tiya exce.",
+      "propuesta": "Viagra mango takmeeh, ku kacanu kataysa yamaate waayek abta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Mosque addat prayer akke wayta abtam duudda 3 taam exce.",
+      "propuesta": "Masgiid addal salat akke wayta abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "5 liggida gubal atu amma kak meqe sugte 3 taam exce.",
+      "propuesta": "5 sanatak duma awayik aysuk abta sugte 3 taama exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    20
+    35
   ]
 }
 ```
