@@ -19,6 +19,10 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
 
 [2] «Dawra-dawral Qafar maaqoh migaaqitte exce» usa el endónimo. [6] «Dawra-dawral kimbiró qaynatih migaaqitte exce» recupera las aves ([kimbiro](https://en.wiktionary.org/wiki/kimbiro)). Confirmar la flexión de ambas expresiones. [5] y [8] se piden las frases mismas. [8] «Dawra-dawral SpongeBob SquarePants-ih mashhuur qangara exce» mantiene la serie ya adaptada, con dudas sobre el reconocimiento de sus citas. [9] «Dawra-dawral Afrikah mashhuur futbol digirtooti migaaqitte exce» amplía a África para mantener suficientes respuestas compartidas. [4] «Dawra-dawral alkool macsiyyih lakal takke dhibaayit migaaqitte exce» pendiente de confirmar si abarca tanto la borrachera como la resaca.
 
+### V1 · game_data_aa.json · frikiQuestions · final de ambas listas
+
+[14] «Dawra-dawral Gabbi Ameerikah baaxoh migaaqitte exce» sustituye South America ([gabbi](https://en.wiktionary.org/wiki/gabbi)). [17] «Dawra-dawral Aasiyah maaqoh migaaqitte exce». Confirmar grafía regional de los topónimos. Se conserva la pregunta exclusiva de non_ios[19] sobre videojuegos. iOS[19] y non_ios[20] «Dawra-dawral «ooqob» akah yaanam aki qangara kee maxco exce» incluye expresiones, con duda sobre el alcance de maxco. iOS[21] y non_ios[22] «Dawra-dawral filimih uma marih migaaqitte exce» busca identificar a los malos de la película. Confirmar naturalidad. Se mantienen los préstamos brand y superhero por su contexto de consumo y cultura popular, con uso local por confirmar en iOS[12,20] y non_ios[12,21].
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -52,7 +56,7 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
       "frikiQuestions": [
         [
           0,
-          9
+          21
         ]
       ]
     },
@@ -72,7 +76,7 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
       "frikiQuestions": [
         [
           0,
-          9
+          22
         ]
       ]
     }
@@ -147,12 +151,68 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
       "indice": 9,
       "original": "Dawra-dawral Afar futbol digirtooti migaaqitte exce",
       "propuesta": "Dawra-dawral Afrikah mashhuur futbol digirtooti migaaqitte exce"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Dawra-dawral South America baaxoh migaaqitte exce",
+      "propuesta": "Dawra-dawral Gabbi Ameerikah baaxoh migaaqitte exce"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Dawra-dawral Asia maaqo migaaqitte exce",
+      "propuesta": "Dawra-dawral Aasiyah maaqoh migaaqitte exce"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Dawra-dawral «ooqob» akah yaanam aki qangara migaaqitte exce",
+      "propuesta": "Dawra-dawral «ooqob» akah yaanam aki qangara kee maxco exce"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Dawra-dawral filimih gurrum mari migaaqitte exce",
+      "propuesta": "Dawra-dawral filimih uma marih migaaqitte exce"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Dawra-dawral South America baaxoh migaaqitte exce",
+      "propuesta": "Dawra-dawral Gabbi Ameerikah baaxoh migaaqitte exce"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Dawra-dawral Asia maaqo migaaqitte exce",
+      "propuesta": "Dawra-dawral Aasiyah maaqoh migaaqitte exce"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Dawra-dawral «ooqob» akah yaanam aki qangara migaaqitte exce",
+      "propuesta": "Dawra-dawral «ooqob» akah yaanam aki qangara kee maxco exce"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Dawra-dawral filimih gurrum mari migaaqitte exce",
+      "propuesta": "Dawra-dawral filimih uma marih migaaqitte exce"
     }
   ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    10
+    "impostorComunes",
+    12
   ]
 }
 ```
