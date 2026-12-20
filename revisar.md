@@ -161,7 +161,7 @@ Confirmar [22] valor contrafactual del riesgo, [24] intensidad del asco y [25–
 
 Confirmar [36] verbo para romper, [37] préstamo íntimo y tratamiento del gato, [39–41] alcance de las negaciones y [42–43] expresiones de luz apagada y prisión. [44] evita ready. Se mantienen los tres ejemplos por turno.
 
-[35] Ku isi porno filim addal abta 3 taama exce. · [36] Maxo abta waqdi cabte 3 tiya exce. · [37] Ku dummu atu isik mastarbeeshan abta waqdi ko tablek tet fan inta 3 qangara exce. · [38] Kacanu kataysah hadiyatah tace 3 tiya exce. · [39] Sidoc num maxo abta waqdi iyyam mafaxximta 3 qangara exce. · [40] Alsak inki addak muxxi abte wayta 3 taama exce. · [41] Maxo abta waqdi ku kacanu kataysah abadan ma intam 3 qangara exce. · [42] Ifu daffeyna wakti abtam madudda 3 taama exce. · [43] Kasbi ko culsissam duudda 3 taama exce. · [44] Ku kacanu kataysa luk angaarawwaanam naharat massoysa 3 tiya exce.
+[35] Ku isi porno filim addal abta 3 taama exce. · [36] Maxo abta waqdi cabte 3 tiya exce. · [37] Ku dummu atu isik mastarbeeshan abta waqdi ko tablek tet fan inta 3 qangara exce. · [38] Kacanu kataysah hadiyatah tace 3 tiya exce. · [39] Sidoc num maxo abta waqdi iyyam mafaxximta 3 qangara exce. · [40] Alsak inki addak muxxi abte wayta 3 taama exce. · [41] Maxo abta waqdi ku kacanu kataysah abadan ma intam 3 qangara exce. · [42] Ifu daffeyna wakti abtam madudda 3 taama exce. · [43] Casbit ko culsissam duudda 3 taama exce. · [44] Ku kacanu kataysa luk angaarawwaanam naharat massoysa 3 tiya exce.
 
 ### V1 · game_data_aa.json · ios y non_ios · challenges123 45–54
 
@@ -180,6 +180,12 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
 [70] confirmar registro vulgar. [71] préstamo estimado. [74] se conserva el corredor regional y la distancia. [75] «mañana» expresa dar largas. [77–79] revisar los giros para bragueta, marcas y dilatación. [80–81] kabel, iba, abic y buuxa reemplazan fragmentos ingleses. [82] casbi está atestiguado en [texto afar](https://islamhouse.com/quran/afar_hamza/sura-12.html), verificar el verbo de huida. [83–84] confirmar accidente fingido y encuentro de una noche.
 
 [70] «Away gudaaqe yayyaaqem faxa» akah inta 3 waane exce. · [71] Maxoh 3 fetiish exce. · [72] Ku isi digib baysam duudda 3 gita exce. · [73] Paartil lakqo acee kal alkool geytam duudda 3 gita exce. · [74] Jabuuti–Addis Ababa gitál 100 km fanah mootoora soolissam duudda 3 gita exce. · [75] Numuh kulli adda «beera» akah inta 3 gita exce. · [76] Numuh kay boddinah fanal maaqo tanim akah inta 3 gita exce. · [77] Numuh kay sirwaalih fooca fakkiimeh yanimi akah inta 3 gita exce. · [78] Duma ku kacanu kataysa sugte num galabal astooti cabtam duudda 3 gita exce. · [79] Ku gubti booha fidissam duudda 3 gita exce. · [80] Ku kabel baaxissa waqdi ku ibah abic qellissam duudda 3 gita exce. · [81] Buuxa qellissam duudda 3 gita exce. · [82] Casbik kuttam duudda 3 gita exce. · [83] Daraama tekkeh tan innah is abtam duudda 3 gita exce. · [84] Bir ku luk irikte num ku qarik akah yawqem abta 3 gita exce.
+
+### V1 · game_data_aa.json · ios y non_ios · challenges123 85–104
+
+[43] resuelta la grafía de prisión según [82]. [85,89,93] confirmar uso juvenil de Viral, Hickey y Fuckboy. [90,98] comprobar la distinción entre poder pagar y tenerlo todo pagado. [92] verificar el matiz despectivo de extrema derecha. [96] agujero en el parabrisas, no grieta. [97] se sigue la lectura de en_world de tiracañas. [99] confirmar la naturalidad del encuentro de juguetes sexuales y [101] que se admiten líquidos distintos del agua.
+
+[85] Viral takke 3 gita exce. · [86] Num ko able kal daroogi beyta 3 gita exce. · [87] Paartil maxo abadan abe waa num baxsam duudda 3 gita exce. · [88] Barih klub addal alkool qellitak culsissam duudda 3 gita exce. · [89] Hickey astá qellissa 3 gita exce. · [90] Kaardi kee gabat lakqo sinni wakti meklam duudda 3 gita exce. · [91] Naharsi adda maxo abtam duudda 3 gita exce. · [92] Siyaasatal migdah xexxaarak yan num baxsa 3 gita exce. · [93] Fuckboy hinnay agabu lakal gexa num baxsa 3 gita exce. · [94] Suupermarket addal garqa abtam duudda 3 gita exce. · [95] Cabo fanah culeh yanimi taaxigem duudda 3 gita exce. · [96] Mootarih foocah mascuutal tan booha aliftam duudda 3 gita exce. · [97] Baaril kamri yace num iyyam duuda 3 waane exce. · [98] «Inkih lakqo yeceenih!» yaanam innah ko farcissa 3 waane exce. · [99] Taamah essero kee maxoh digir uwwaytih paarti, nammayal iyyam duudda 3 waane exce. · [100] Mootar addal maxo abtam le 3 gibdaabina exce. · [101] Ku dagar elle taraacam duudda 3 lee qaynat exce. · [102] Maxo abtamkeh abtam duudda 3 waali taama exce. · [103] Ku ina ken able waytamkeh kondom elle qellissa 3 arac exce. · [104] Qay elle abte 3 arac exce.
 
 ## Progreso activo
 
@@ -220,7 +226,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          84
+          104
         ]
       ]
     },
@@ -246,7 +252,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          84
+          104
         ]
       ]
     }
@@ -8489,7 +8495,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "lista": "challenges123",
       "indice": 43,
       "original": "kasbi ko culsissam duudda 3 taam exce.",
-      "propuesta": "Kasbi ko culsissam duudda 3 taama exce."
+      "propuesta": "Casbit ko culsissam duudda 3 taama exce."
     },
     {
       "ruta": "ios/game_data_aa.json",
@@ -8559,7 +8565,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "lista": "challenges123",
       "indice": 43,
       "original": "kasbi ko culsissam duudda 3 taam exce.",
-      "propuesta": "Kasbi ko culsissam duudda 3 taama exce."
+      "propuesta": "Casbit ko culsissam duudda 3 taama exce."
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -9127,12 +9133,278 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "indice": 84,
       "original": "ellecabo-bara bosis kee kacanu xayyoow qari-kak yaysiise 3 gita exce.",
       "propuesta": "Bir ku luk irikte num ku qarik akah yawqem abta 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 86,
+      "original": "daroogi yambulle akke waytek carry abta 3 gita exce.",
+      "propuesta": "Num ko able kal daroogi beyta 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "paartii addat jinsi gexsit ma abinna num geya 3 gita exce.",
+      "propuesta": "Paartil maxo abadan abe waa num baxsam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "bara-klab fan alkooli qellitak culsissa 3 gita exce.",
+      "propuesta": "Barih klub addal alkool qellitak culsissam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Hickey qellissa 3 gita exce.",
+      "propuesta": "Hickey astá qellissa 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "Card kee cash male pay abta 3 gita exce.",
+      "propuesta": "Kaardi kee gabat lakqo sinni wakti meklam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 91,
+      "original": "Virginity baysa 3 gita exce.",
+      "propuesta": "Naharsi adda maxo abtam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Far-right num baxsa 3 gita exce.",
+      "propuesta": "Siyaasatal migdah xexxaarak yan num baxsa 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Fuckboy/abal num baxsa 3 gita exce.",
+      "propuesta": "Fuckboy hinnay agabu lakal gexa num baxsa 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 94,
+      "original": "suupermarket addat baxsi abta 3 gita exce.",
+      "propuesta": "Suupermarket addal garqa abtam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Deep culeem yaaxige 3 gita exce.",
+      "propuesta": "Cabo fanah culeh yanimi taaxigem duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "makiina windshield crack qellissa 3 gita exce.",
+      "propuesta": "Mootarih foocah mascuutal tan booha aliftam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "baar taama num beer yace waqdi yace 3 jumla exce.",
+      "propuesta": "Baaril kamri yace num iyyam duuda 3 waane exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "«Kulli tiya mekelte» yaanam innah ko farxisu 3 jumla exce.",
+      "propuesta": "«Inkih lakqo yeceenih!» yaanam innah ko farcissa 3 waane exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "taama interview kee jinsi gexsit-toy paartii nammay addat yace 3 jumla exce.",
+      "propuesta": "Taamah essero kee maxoh digir uwwaytih paarti, nammayal iyyam duudda 3 waane exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "makiina addat jinsi gexsit abamih 3 baxi exxa exce.",
+      "propuesta": "Mootar addal maxo abtam le 3 gibdaabina exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "Ku dagara elle culusam duudda 3 liquid exce.",
+      "propuesta": "Ku dagar elle taraacam duudda 3 lee qaynat exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "jinsi gexsit geyamih atu abtam duudda 3 moro taam exce.",
+      "propuesta": "Maxo abtamkeh abtam duudda 3 waali taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "kondom ku ina fan qellissa 3 arac exce.",
+      "propuesta": "Ku ina ken able waytamkeh kondom elle qellissa 3 arac exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 104,
+      "original": "qay abte 3 arac exce.",
+      "propuesta": "Qay elle abte 3 arac exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 86,
+      "original": "daroogi yambulle akke waytek carry abta 3 gita exce.",
+      "propuesta": "Num ko able kal daroogi beyta 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "paartii addat jinsi gexsit ma abinna num geya 3 gita exce.",
+      "propuesta": "Paartil maxo abadan abe waa num baxsam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "bara-klab fan alkooli qellitak culsissa 3 gita exce.",
+      "propuesta": "Barih klub addal alkool qellitak culsissam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Hickey qellissa 3 gita exce.",
+      "propuesta": "Hickey astá qellissa 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "Card kee cash male pay abta 3 gita exce.",
+      "propuesta": "Kaardi kee gabat lakqo sinni wakti meklam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 91,
+      "original": "Virginity baysa 3 gita exce.",
+      "propuesta": "Naharsi adda maxo abtam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Far-right num baxsa 3 gita exce.",
+      "propuesta": "Siyaasatal migdah xexxaarak yan num baxsa 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Fuckboy/abal num baxsa 3 gita exce.",
+      "propuesta": "Fuckboy hinnay agabu lakal gexa num baxsa 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 94,
+      "original": "suupermarket addat baxsi abta 3 gita exce.",
+      "propuesta": "Suupermarket addal garqa abtam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Deep culeem yaaxige 3 gita exce.",
+      "propuesta": "Cabo fanah culeh yanimi taaxigem duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "makiina windshield crack qellissa 3 gita exce.",
+      "propuesta": "Mootarih foocah mascuutal tan booha aliftam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "baar taama num beer yace waqdi yace 3 jumla exce.",
+      "propuesta": "Baaril kamri yace num iyyam duuda 3 waane exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "«Kulli tiya mekelte» yaanam innah ko farxisu 3 jumla exce.",
+      "propuesta": "«Inkih lakqo yeceenih!» yaanam innah ko farcissa 3 waane exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "taama interview kee jinsi gexsit-toy paartii nammay addat yace 3 jumla exce.",
+      "propuesta": "Taamah essero kee maxoh digir uwwaytih paarti, nammayal iyyam duudda 3 waane exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "makiina addat jinsi gexsit abamih 3 baxi exxa exce.",
+      "propuesta": "Mootar addal maxo abtam le 3 gibdaabina exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "Ku dagara elle culusam duudda 3 liquid exce.",
+      "propuesta": "Ku dagar elle taraacam duudda 3 lee qaynat exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "jinsi gexsit geyamih atu abtam duudda 3 moro taam exce.",
+      "propuesta": "Maxo abtamkeh abtam duudda 3 waali taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "kondom ku ina fan qellissa 3 arac exce.",
+      "propuesta": "Ku ina ken able waytamkeh kondom elle qellissa 3 arac exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 104,
+      "original": "qay abte 3 arac exce.",
+      "propuesta": "Qay elle abte 3 arac exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    85
+    105
   ]
 }
 ```
