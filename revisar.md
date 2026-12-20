@@ -295,6 +295,12 @@ Se usa [iyya](https://en.wiktionary.org/wiki/iyya) como interrogativo, con compl
 
 [15] Iyya sirkus addal taama geyam duuda? · [16] Iyya nummah isi qaxak muxxi qaxa isih yakke? · [17] Iyya turru iyyah inki num kaadu asihimme waa? · [18] Iyya barih paarti addal qellitta? · [19] Iyya «A bar ma ooqoba» iyyeeh lakal macsu takke? · [20] Iyya «Anu caddoh sabbatah mara ma baxsa, kinnih immay…» iyya? · [21] Iyya baad inkih xukuma? · [22] Iyya isi kacanu kataysak xer yanim kak gibda? · [23] Iyya 70 sanat le waqdi kaadu inkihik qaxa le? · [24] Iyya social media amol likes calli kassita? · [25] Iyya a bar maxo aba? · [26] Iyya maxo abtam inkihik meqeh yaaxige? · [27] Iyya maxo abtam inkihik uma innal aba? · [28] Iyya qunxa wakti inkihik qax uma suge? · [29] Iyya 1980–1989 fanal sugeh tenek ossotinah farca? · [30] Iyya lotoril yayseh isi tikkeeti baysa? · [31] Iyya The Hunger Games addal yayse? · [32] Iyya Olimpik digirih medaaliya geya? · [33] Iyya Paraalimpik digirih medaaliya geya? · [34] Iyya maxo abta waqdi gaba kee iba fidiseh engayye kal raqa?
 
+### V1 · game_data_aa.json · ios y non_ios · quienMasProbableFrases 35–54
+
+Confirmar [39–40] vulgaridad y recuento en toda la vida, [41] fingir desde el inicio y [42] semana actual. [44] se conserva el derecho a revancha. [47–48] víctima frente a quien se lleva a la pareja de otro. [49] confirmar ironía de prever frío a 30 °C. [51] se expresa accidente, [53–54] se distinguen los dos escenarios.
+
+[35] Iyya qammal inkihik kaxxa xongolo aba? · [36] Iyya afat maxo inkihik meqeh aba? · [37] Iyya filim hinnay silsilat wagitak essero ossa? · [38] Iyya kas sinni essero essera? · [39] Iyya isi manol inkihik mango bus arraabat taabe? · [40] Iyya isi manol inkihik mango labna nuuge? · [41] Iyya digir qimbisseek xabba haanam ooqobah yan innah is abeh suge? · [42] Iyya tama ayyam addal inkihik mango adda maxo abe? · [43] Iyya maaqo abba haak qari cararisa? · [44] Iyya kacanu kataysa gorrisak taqabi isih aba? A bar yaysek qagitak digiramih xaq le. · [45] Iyya inkihik kaxxa labna le? · [46] Iyya paarti fan gexam cineeh, gexek kaadu qari fan gacam cine? · [47] Iyyaak isi kacanu kataysa dina aba? · [48] Iyya isi kataysak kay kacanu kataysa beya? · [49] Iyya 30°C kinnih immay «wac tekkeh akke wayta» iyyaah jaaket luk gexa? · [50] Iyya kondom luk gexa? · [51] Iyya faxaak kalah num qida? · [52] Iyya isi duma kacanu kataysah migaq xaya? · [53] Iyya zombi baad qimbite waqdi naharsih raba? · [54] Iyya meysi filim addal naharsih raba?
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -340,7 +346,7 @@ Se usa [iyya](https://en.wiktionary.org/wiki/iyya) como interrogativo, con compl
       "quienMasProbableFrases": [
         [
           0,
-          34
+          54
         ]
       ]
     },
@@ -372,7 +378,7 @@ Se usa [iyya](https://en.wiktionary.org/wiki/iyya) como interrogativo, con compl
       "quienMasProbableFrases": [
         [
           0,
-          34
+          54
         ]
       ]
     }
@@ -14139,12 +14145,292 @@ Se usa [iyya](https://en.wiktionary.org/wiki/iyya) como interrogativo, con compl
       "indice": 34,
       "original": "jinsi gexsit waqdi starfish innah calli yan iyya?",
       "propuesta": "Iyya maxo abta waqdi gaba kee iba fidiseh engayye kal raqa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "qama addat xongolo kaxxa aba iyya?",
+      "propuesta": "Iyya qammal inkihik kaxxa xongolo aba?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "angaral jinsi gexsit meqe aba iyya?",
+      "propuesta": "Iyya afat maxo inkihik meqeh aba?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "filim hinnay seri wagitak su'aal maggom essere iyya?",
+      "propuesta": "Iyya filim hinnay silsilat wagitak essero ossa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "su'aal silly kaxxa essere iyya?",
+      "propuesta": "Iyya kas sinni essero essera?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Umri inkih barra jinsi exxa angaral maggom abeh yan iyya?",
+      "propuesta": "Iyya isi manol inkihik mango bus arraabat taabe?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Umri inkih angaral lab jinsi exxa abtol maggom abeh yan iyya?",
+      "propuesta": "Iyya isi manol inkihik mango labna nuuge?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Abal qimbisak ooqoba abteh dirab aba iyya?",
+      "propuesta": "Iyya digir qimbisseek xabba haanam ooqobah yan innah is abeh suge?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "A ayro 7 addat jinsi gexsit maggom abeh yan iyya?",
+      "propuesta": "Iyya tama ayyam addal inkihik mango adda maxo abe?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "Cook abee qari guba iyya?",
+      "propuesta": "Iyya maaqo abba haak qari cararisa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "kacanu xayyoow abam xaylo aba iyya? Caawa nagay gexek, gacsaamih xaq le.",
+      "propuesta": "Iyya kacanu kataysa gorrisak taqabi isih aba? A bar yaysek qagitak digiramih xaq le."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Lab jinsi exxa kaxxa le iyya?",
+      "propuesta": "Iyya inkihik kaxxa labna le?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Iro gexxam ma faxa, gexek gurral ma gaca iyya?",
+      "propuesta": "Iyya paarti fan gexam cineeh, gexek kaadu qari fan gacam cine?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "kacanu num ka amanat baysa aba iyya?",
+      "propuesta": "Iyyaak isi kacanu kataysa dina aba?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "kataysa kacanu num away geya iyya?",
+      "propuesta": "Iyya isi kataysak kay kacanu kataysa beya?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "30°C tekkek kaadu jacket ‘just in case’ luk gexa iyya?",
+      "propuesta": "Iyya 30°C kinnih immay «wac tekkeh akke wayta» iyyaah jaaket luk gexa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "kondom luk gexa iyya?",
+      "propuesta": "Iyya kondom luk gexa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "Accidentally num yabsa iyya?",
+      "propuesta": "Iyya faxaak kalah num qida?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "duma kacanu num baxxaqqa maggom aba iyya?",
+      "propuesta": "Iyya isi duma kacanu kataysah migaq xaya?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "zombi apocalypse addat naharsi rabta iyya?",
+      "propuesta": "Iyya zombi baad qimbite waqdi naharsih raba?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Horror filim addat naharsi rabta iyya?",
+      "propuesta": "Iyya meysi filim addal naharsih raba?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "qama addat xongolo kaxxa aba iyya?",
+      "propuesta": "Iyya qammal inkihik kaxxa xongolo aba?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "angaral jinsi gexsit meqe aba iyya?",
+      "propuesta": "Iyya afat maxo inkihik meqeh aba?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "filim hinnay seri wagitak su'aal maggom essere iyya?",
+      "propuesta": "Iyya filim hinnay silsilat wagitak essero ossa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "su'aal silly kaxxa essere iyya?",
+      "propuesta": "Iyya kas sinni essero essera?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Umri inkih barra jinsi exxa angaral maggom abeh yan iyya?",
+      "propuesta": "Iyya isi manol inkihik mango bus arraabat taabe?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Umri inkih angaral lab jinsi exxa abtol maggom abeh yan iyya?",
+      "propuesta": "Iyya isi manol inkihik mango labna nuuge?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Abal qimbisak ooqoba abteh dirab aba iyya?",
+      "propuesta": "Iyya digir qimbisseek xabba haanam ooqobah yan innah is abeh suge?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "A ayro 7 addat jinsi gexsit maggom abeh yan iyya?",
+      "propuesta": "Iyya tama ayyam addal inkihik mango adda maxo abe?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "Cook abee qari guba iyya?",
+      "propuesta": "Iyya maaqo abba haak qari cararisa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "kacanu xayyoow abam xaylo aba iyya? Caawa nagay gexek, gacsaamih xaq le.",
+      "propuesta": "Iyya kacanu kataysa gorrisak taqabi isih aba? A bar yaysek qagitak digiramih xaq le."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Lab jinsi exxa kaxxa le iyya?",
+      "propuesta": "Iyya inkihik kaxxa labna le?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Iro gexxam ma faxa, gexek gurral ma gaca iyya?",
+      "propuesta": "Iyya paarti fan gexam cineeh, gexek kaadu qari fan gacam cine?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "kacanu num ka amanat baysa aba iyya?",
+      "propuesta": "Iyyaak isi kacanu kataysa dina aba?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "kataysa kacanu num away geya iyya?",
+      "propuesta": "Iyya isi kataysak kay kacanu kataysa beya?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "30°C tekkek kaadu jacket ‘just in case’ luk gexa iyya?",
+      "propuesta": "Iyya 30°C kinnih immay «wac tekkeh akke wayta» iyyaah jaaket luk gexa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "kondom luk gexa iyya?",
+      "propuesta": "Iyya kondom luk gexa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "Accidentally num yabsa iyya?",
+      "propuesta": "Iyya faxaak kalah num qida?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "duma kacanu num baxxaqqa maggom aba iyya?",
+      "propuesta": "Iyya isi duma kacanu kataysah migaq xaya?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "zombi apocalypse addat naharsi rabta iyya?",
+      "propuesta": "Iyya zombi baad qimbite waqdi naharsih raba?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Horror filim addat naharsi rabta iyya?",
+      "propuesta": "Iyya meysi filim addal naharsih raba?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    35
+    55
   ]
 }
 ```
