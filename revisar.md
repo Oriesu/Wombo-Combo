@@ -277,6 +277,12 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
 
 [380] Maxo abta waqdi ku sharaba baaxisse waytamih 3 sabab exce. · [381] Xongolo male maxo abtamih 3 sabab exce. · [382] Ku gubti booha qaddossamih 3 sabab exce. · [383] Duush addal maxo abte waytamih 3 sabab exce. · [384] Sidoc numih maxo cinitamih 3 sabab exce. · [385] Dirab lifiq xoqoysimamih 3 sabab exce. · [386] Ku labnal Caesar soosi haytamih 3 sabab exce. · [387] Maxo ko waasa suunka xoqoysimamih 3 sabab exce. · [388] Ku kataysah ina luk iraaqam koh faxximtamih 3 sabab exce. · [389] Qagitak qunxa awka takkemih 3 sabab exce. · [390] Maxo abteenih lakal «Kilaamidiya liyo» koh iyyeek abta 3 gexsit exce. · [391] Qafar sultaanitteh 3 migaq exce. · [392] Usuk qunxa labna leem tascasse 3 astá exce. · [393] Usuk qax kaxxa labna leem tascasse 3 astá exce. · [394] Atu elle mannam faxxa 3 TV silsilat exce. · [395] «Maxo ab» akah iyyan 3 aka waane exce. · [396] Ku mootar abadan kok soole waytam faxximta 3 caalat exce. · [397] «Tokke hinna!» iyyaah seecta 3 caalat exce. · [398] Koh yamaateeh takriyeh gacsa kak tace wayta 3 farriimah qaynat exce. · [399] Boliisih caxa elle xoqoysiman 3 gita exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 400–413
+
+[402] casbi armonizado con [43,82]. [403–410] se distinguen superlativos positivos y negativos, confirmar buruj y atributos físicos. [411] una respuesta por categoría con la A y [413] tres con la inicial propia. [412] carare para arder, verificar verbo salvar.
+
+[400] Ku inkihik kicinta kataysa luk iraaqamih 3 fayda exce. · [401] 18 sanat gubal sugtaamih 3 fayda exce. · [402] Casbit suge 3 mashhuur num exce. · [403] Porno qaynatak inkihik baxsa le 3 tiya exce. · [404] Ku galabak inkihik dago taraaca 3 exxa exce. · [405] Qari addal maxo elle abaanamak inkihik meqe 3 arac exce. · [406] Qunxa wakti wagitte TV barnaamijittek inkihik meqe 3 tiya exce. · [407] Atu geyte hadiyyootak inkihik uma 3 tiya exce. · [408] Burujuk inkihik uma 3 tiya exce. · [409] Inkihik kak meesitta 3 tiya exce. · [410] Ku galabak inkihik kicinta 3 meqe asta exce. · [411] A fidelat qimbisa inki magaala, inki furuuta kee inki xaywan exce. · [412] Ku qari cararek 3 maca kak naggoysa? · [413] Paarti fan ko seecen. Ku migaq naharsi fidelat qimbisa 3 tiya beytaam koh faxximta. Maca beyta?
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -316,7 +322,7 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "challenges123": [
         [
           0,
-          399
+          413
         ]
       ]
     },
@@ -342,7 +348,7 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "challenges123": [
         [
           0,
-          399
+          413
         ]
       ]
     }
@@ -13423,12 +13429,208 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "indice": 399,
       "original": "poolis baton xoqoysima 3 gita exce.",
       "propuesta": "Boliisih caxa elle xoqoysiman 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "meqe kaxxa kataysa luk iraaqamih 3 fayda exce.",
+      "propuesta": "Ku inkihik kicinta kataysa luk iraaqamih 3 fayda exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 401,
+      "original": "18 age guba kinnimih 3 fayda exce.",
+      "propuesta": "18 sanat gubal sugtaamih 3 fayda exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "kasbi culeh yan 3 mashhuur num exce.",
+      "propuesta": "Casbit suge 3 mashhuur num exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "jinsi filim qariib kaxxa 3 category exce.",
+      "propuesta": "Porno qaynatak inkihik baxsa le 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "Atu least wash abta 3 dagara part exce.",
+      "propuesta": "Ku galabak inkihik dago taraaca 3 exxa exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "qari addat jinsi gexsit meqe 3 arac exce.",
+      "propuesta": "Qari addal maxo elle abaanamak inkihik meqe 3 arac exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Childhood meqe 3 shoo exce.",
+      "propuesta": "Qunxa wakti wagitte TV barnaamijittek inkihik meqe 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "Geyte baxi kaxxa 3 gift exce.",
+      "propuesta": "Atu geyte hadiyyootak inkihik uma 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "baxi kaxxa 3 zodiac alaama exce.",
+      "propuesta": "Burujuk inkihik uma 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 409,
+      "original": "Ku fear kaxxa 3 exce.",
+      "propuesta": "Inkihik kak meesitta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Ku physical feature meqe 3 exce.",
+      "propuesta": "Ku galabak inkihik kicinta 3 meqe asta exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "A luk qimbisa magaala, fruit kee xaywan inki inki exce.",
+      "propuesta": "A fidelat qimbisa inki magaala, inki furuuta kee inki xaywan exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 412,
+      "original": "Ku qari gubek save abta 3 tiya ma?",
+      "propuesta": "Ku qari cararek 3 maca kak naggoysa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "paartii fan invited tan; ku migaq naharsi letter luk qimbisa 3 tiya luk gexam faxximta. Ma luk gexa?",
+      "propuesta": "Paarti fan ko seecen. Ku migaq naharsi fidelat qimbisa 3 tiya beytaam koh faxximta. Maca beyta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "meqe kaxxa kataysa luk iraaqamih 3 fayda exce.",
+      "propuesta": "Ku inkihik kicinta kataysa luk iraaqamih 3 fayda exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 401,
+      "original": "18 age guba kinnimih 3 fayda exce.",
+      "propuesta": "18 sanat gubal sugtaamih 3 fayda exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "kasbi culeh yan 3 mashhuur num exce.",
+      "propuesta": "Casbit suge 3 mashhuur num exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "jinsi filim qariib kaxxa 3 category exce.",
+      "propuesta": "Porno qaynatak inkihik baxsa le 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "Atu least wash abta 3 dagara part exce.",
+      "propuesta": "Ku galabak inkihik dago taraaca 3 exxa exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "qari addat jinsi gexsit meqe 3 arac exce.",
+      "propuesta": "Qari addal maxo elle abaanamak inkihik meqe 3 arac exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Childhood meqe 3 shoo exce.",
+      "propuesta": "Qunxa wakti wagitte TV barnaamijittek inkihik meqe 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "Geyte baxi kaxxa 3 gift exce.",
+      "propuesta": "Atu geyte hadiyyootak inkihik uma 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "baxi kaxxa 3 zodiac alaama exce.",
+      "propuesta": "Burujuk inkihik uma 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 409,
+      "original": "Ku fear kaxxa 3 exce.",
+      "propuesta": "Inkihik kak meesitta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Ku physical feature meqe 3 exce.",
+      "propuesta": "Ku galabak inkihik kicinta 3 meqe asta exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "A luk qimbisa magaala, fruit kee xaywan inki inki exce.",
+      "propuesta": "A fidelat qimbisa inki magaala, inki furuuta kee inki xaywan exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 412,
+      "original": "Ku qari gubek save abta 3 tiya ma?",
+      "propuesta": "Ku qari cararek 3 maca kak naggoysa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "paartii fan invited tan; ku migaq naharsi letter luk qimbisa 3 tiya luk gexam faxximta. Ma luk gexa?",
+      "propuesta": "Paarti fan ko seecen. Ku migaq naharsi fidelat qimbisa 3 tiya beytaam koh faxximta. Maca beyta?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    400
+    "quienMasProbableFrases",
+    0
   ]
 }
 ```
