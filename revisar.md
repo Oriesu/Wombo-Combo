@@ -27,6 +27,14 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
 
 Se mantiene el vocabulario independiente. [12] «wanna / gublo» contrasta corazón y pulmón. Confirmar que gublo se entiende como órgano. [18] «saahi / buna» emplea la grafía documentada para té frente a café. [26] «kiis / warkat» usa sobre frente a carta o papel y evita la sinonimia detectada con santa. Comprobar la acepción postal de kiis. Propuestas contrastadas con el [índice de sustantivos](https://kaikki.org/dictionary/Afar/pos-noun/index.html).
 
+### V1 · game_data_aa.json · ambas plataformas · Impostor 30–49
+
+Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. Las propuestas siguen el orden de los índices y se contrastaron con el [léxico afar de Kaikki](https://kaikki.org/dictionary/Afar/pos-noun/index.html).
+
+[30] afur / aakir · [31] abu / anna · [32] aqantu / aqantibaxa · [33] abrik / buuti · [34] baabur / baskil · [35] barseyna / barteyna · [36] bilsim / daftar · [37] abur / dabeela · [38] akatta / baaladi · [39] baad / baan · [40] agiirannu / bexxiino · [41] amoyta / bolistu · [42] baaxo / agat · [43] beera / beeca · [44] basal / buluula · [45] boco / birta · [46] bool / alfi · [47] buyyi / boor · [48] daktar / dalka · [49] dakanu / danan
+
+Confirmar [38] cuerda y cubo como utensilios de pozo, [42] territorio frente a nación y [47] pozo frente a puerto como lugares relacionados con el agua. Las parejas temporales y numéricas conservan referentes distintos.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -48,13 +56,13 @@ Se mantiene el vocabulario independiente. [12] «wanna / gublo» contrasta coraz
       "impostorComunes": [
         [
           0,
-          29
+          49
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          29
+          49
         ]
       ],
       "frikiQuestions": [
@@ -68,13 +76,13 @@ Se mantiene el vocabulario independiente. [12] «wanna / gublo» contrasta coraz
       "impostorComunes": [
         [
           0,
-          29
+          49
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          29
+          49
         ]
       ],
       "frikiQuestions": [
@@ -267,12 +275,572 @@ Se mantiene el vocabulario independiente. [12] «wanna / gublo» contrasta coraz
       "indice": 26,
       "original": "santa",
       "propuesta": "warkat"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "yi lee",
+      "propuesta": "afur"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "kay lee",
+      "propuesta": "abu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "ni lee",
+      "propuesta": "aqantu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "yi gira",
+      "propuesta": "abrik"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "kay gira",
+      "propuesta": "baabur"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "ni gira",
+      "propuesta": "barseyna"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "yi ayró",
+      "propuesta": "bilsim"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "kay ayró",
+      "propuesta": "abur"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "ni ayró",
+      "propuesta": "akatta"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "yi alsá",
+      "propuesta": "baad"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "kay alsá",
+      "propuesta": "agiirannu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "ni alsá",
+      "propuesta": "amoyta"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "yi cutuk",
+      "propuesta": "baaxo"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "kay cutuk",
+      "propuesta": "beera"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "ni cutuk",
+      "propuesta": "basal"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "yi bar",
+      "propuesta": "boco"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "kay bar",
+      "propuesta": "bool"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "ni bar",
+      "propuesta": "buyyi"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "yi rob",
+      "propuesta": "daktar"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "kay rob",
+      "propuesta": "dakanu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "ku lee",
+      "propuesta": "aakir"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "tet lee",
+      "propuesta": "anna"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "sin lee",
+      "propuesta": "aqantibaxa"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "ku gira",
+      "propuesta": "buuti"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "tet gira",
+      "propuesta": "baskil"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "sin gira",
+      "propuesta": "barteyna"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ku ayró",
+      "propuesta": "daftar"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "tet ayró",
+      "propuesta": "dabeela"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "sin ayró",
+      "propuesta": "baaladi"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "ku alsá",
+      "propuesta": "baan"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "tet alsá",
+      "propuesta": "bexxiino"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "sin alsá",
+      "propuesta": "bolistu"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "ku cutuk",
+      "propuesta": "agat"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "tet cutuk",
+      "propuesta": "beeca"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "sin cutuk",
+      "propuesta": "buluula"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "ku bar",
+      "propuesta": "birta"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "tet bar",
+      "propuesta": "alfi"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "sin bar",
+      "propuesta": "boor"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "ku rob",
+      "propuesta": "dalka"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "tet rob",
+      "propuesta": "danan"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "yi lee",
+      "propuesta": "afur"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "kay lee",
+      "propuesta": "abu"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "ni lee",
+      "propuesta": "aqantu"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "yi gira",
+      "propuesta": "abrik"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "kay gira",
+      "propuesta": "baabur"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "ni gira",
+      "propuesta": "barseyna"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "yi ayró",
+      "propuesta": "bilsim"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "kay ayró",
+      "propuesta": "abur"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "ni ayró",
+      "propuesta": "akatta"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "yi alsá",
+      "propuesta": "baad"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "kay alsá",
+      "propuesta": "agiirannu"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "ni alsá",
+      "propuesta": "amoyta"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "yi cutuk",
+      "propuesta": "baaxo"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "kay cutuk",
+      "propuesta": "beera"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "ni cutuk",
+      "propuesta": "basal"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "yi bar",
+      "propuesta": "boco"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "kay bar",
+      "propuesta": "bool"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "ni bar",
+      "propuesta": "buyyi"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "yi rob",
+      "propuesta": "daktar"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "kay rob",
+      "propuesta": "dakanu"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "ku lee",
+      "propuesta": "aakir"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "tet lee",
+      "propuesta": "anna"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "sin lee",
+      "propuesta": "aqantibaxa"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "ku gira",
+      "propuesta": "buuti"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "tet gira",
+      "propuesta": "baskil"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "sin gira",
+      "propuesta": "barteyna"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ku ayró",
+      "propuesta": "daftar"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "tet ayró",
+      "propuesta": "dabeela"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "sin ayró",
+      "propuesta": "baaladi"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "ku alsá",
+      "propuesta": "baan"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "tet alsá",
+      "propuesta": "bexxiino"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "sin alsá",
+      "propuesta": "bolistu"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "ku cutuk",
+      "propuesta": "agat"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "tet cutuk",
+      "propuesta": "beeca"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "sin cutuk",
+      "propuesta": "buluula"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "ku bar",
+      "propuesta": "birta"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "tet bar",
+      "propuesta": "alfi"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "sin bar",
+      "propuesta": "boor"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "ku rob",
+      "propuesta": "dalka"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "tet rob",
+      "propuesta": "danan"
     }
   ],
   "siguiente": [
     "ios",
     "impostorComunes",
-    30
+    50
   ]
 }
 ```
