@@ -229,6 +229,12 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
 
 [220] Ku kacanu kataysa luk inki qaril mannuu waytamih 3 sabab exce. · [221] Ku kacanu kataysa luk reality show addal cultamih 3 sabab exce. · [222] Kacanu kataysa maliyo iyyaah reality show addal cultamih 3 sabab exce. · [223] 5 ak muxxi xaylo haysitamih 3 sabab exce. · [224] Ku kacanu kataysah tooboko luk iraaqamih 3 sabab exce. · [225] Abba kee baxa nammay luk iraaqamih 3 sabab exce. Qaddo Rooci luk hinna! · [226] Ku duma kacanu kataysa luk qagitak yaabtamih 3 sabab exce. · [227] Ku kacanu kataysa strap-on koh yeceek abta 3 gexsit exce. · [228] Gym fan gexamih 3 nummah sabab exce. · [229] Gadda le mari isi farcat abta 3 taama exce. · [230] Kacanu kataysa sinni numuh faxximta 3 app exce. · [231] Porno viidiyoh gubal tuktubem faxxa 3 mabla exce. · [232] Gudaaqe tayyaaqa waqdi kas addat koh tamaate 3 tiya exce. · [233] Tama ayrooril abte 3 kas sinni taama exce. · [234] Reality show addal table anguwak nummah yan 3 tiya exce. · [235] Meqe paartik lakal takme 3 maaqo exce. · [236] Mashhuur marih digibik dagoo wakti sugta 3 tiya exce. · [237] Ku xiikol dahabat kutbimta 3 tiya exce. · [238] Maxoh niya kok kicitta waqdi abta 3 taama exce. · [239] Qax uma innal abta 3 taama exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 240–259
+
+[240] oír, no ver. [241] se evita marcar el sexo de la pareja. [243] se recupera sur frente a [norte](https://glosbe.com/en/aa/north) sin añadidos. [247] verificar flexión de [irgiq](https://glosbe.com/en/aa/cut). [249] confirmar almohada y secuencia temporal. [254] estudiar fuera conserva el contexto de Erasmus. [256,259] confirmar préstamo de billete y expresión de mancha.
+
+[240] Ku xaleyna maxo abak ken oobbek abta 3 taama exce. · [241] Ku kacanu kataysah inah abadan ma intam 3 tiya exce. · [242] Atu sinni aracal sinam kok inta 3 tiya exce. · [243] Gabbih mari kilbatah marak aysuk abta 3 taama exce. · [244] Meqe iraaqamih faxximta 3 tiya exce. · [245] Bokro wakti abte waytam faxximta 3 tiya exce. · [246] Gubti boohat maxo abta waqdi tekkem duudda 3 tiya exce. · [247] Irgiiqem duudda 3 tiya exce. · [248] Gudaaqe tayyaaqa waqdi abtam duudda 3 taama exce. · [249] Maxo abtam naharat ku amoh barkumak gubal haytaah, maxo abta waqdi tayyaaqem duudda 3 tiya exce. · [250] Atu qax meqeh qellissam duudda 3 tiya exce. · [251] Kulliwaqdi luk gexxa 3 tiya exce. · [252] Qax ko naqabsissa 3 tiya exce. · [253] Robot ku kacanu kataysak aysuk abam duuda 3 taama exce. · [254] Barittok sabbatah baadak aka baaxo fan gextek maxo ossotinah elle abtam taaxige 3 baaxo exce. · [255] Sanat addal atu taraace waytam taaxige 3 ayró exce. · [256] Baabur addal tikkeeti male ko yibbixeenik inta 3 sabab exce. · [257] Num ku qarik tayyaaqem duudda 3 gita exce. · [258] Restoraanil takmeeh lakqo acee kal tawqem duudda 3 gita exce. · [259] Dacoytah astá kak duugtam duudda 3 gita exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -268,7 +274,7 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "challenges123": [
         [
           0,
-          239
+          259
         ]
       ]
     },
@@ -294,7 +300,7 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "challenges123": [
         [
           0,
-          239
+          259
         ]
       ]
     }
@@ -11247,12 +11253,264 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "indice": 239,
       "original": "Atu xaylo abta 3 taam exce.",
       "propuesta": "Qax uma innal abta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "ina kee abba jinsi gexsit obtek abta 3 taam exce.",
+      "propuesta": "Ku xaleyna maxo abak ken oobbek abta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "ina-in-law fan abadan ma yace 3 tiya exce.",
+      "propuesta": "Ku kacanu kataysah inah abadan ma intam 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 242,
+      "original": "Mari ku gubal yace 3 tiya exce.",
+      "propuesta": "Atu sinni aracal sinam kok inta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "Afar community different areas fan friendly tease abtam duudda 3 taam exce; stereotype ma ab.",
+      "propuesta": "Gabbih mari kilbatah marak aysuk abta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "Funeral addat ma abtam faxximta 3 tiya exce.",
+      "propuesta": "Bokro wakti abte waytam faxximta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "gubti duubal jinsi gexsit addat tekkem duudda 3 tiya exce.",
+      "propuesta": "Gubti boohat maxo abta waqdi tekkem duudda 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 247,
+      "original": "Cut abtam duudda 3 tiya exce.",
+      "propuesta": "Irgiiqem duudda 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "qadaaga abta waqdi abtam duudda 3 taam exce.",
+      "propuesta": "Gudaaqe tayyaaqa waqdi abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "jinsi gexsit naharat pillow gubat qellissaah middle addat yayse 3 tiya exce.",
+      "propuesta": "Maxo abtam naharat ku amoh barkumak gubal haytaah, maxo abta waqdi tayyaaqem duudda 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 250,
+      "original": "Atu qellissam meqe 3 tiya exce.",
+      "propuesta": "Atu qax meqeh qellissam duudda 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 252,
+      "original": "Ko irritate kaxxa aba 3 tiya exce.",
+      "propuesta": "Qax ko naqabsissa 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "Robot ku kacanu num akah meqe abtam duudda 3 taam exce.",
+      "propuesta": "Robot ku kacanu kataysak aysuk abam duuda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Study abroad gextek jinsi gexsit maggom abtam takkale 3 baaxo exce.",
+      "propuesta": "Barittok sabbatah baadak aka baaxo fan gextek maxo ossotinah elle abtam taaxige 3 baaxo exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "liggida addat atu shower ma abta takkale 3 ayro exce.",
+      "propuesta": "Sanat addal atu taraace waytam taaxige 3 ayró exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Train ticket male qabam tekkek 3 sabab exce.",
+      "propuesta": "Baabur addal tikkeeti male ko yibbixeenik inta 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 257,
+      "original": "Num qari-kak yaysiise 3 gita exce.",
+      "propuesta": "Num ku qarik tayyaaqem duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "restoraan addat ma yaceemik gexa 3 gita exce.",
+      "propuesta": "Restoraanil takmeeh lakqo acee kal tawqem duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "Semen stain clean abta 3 gita exce.",
+      "propuesta": "Dacoytah astá kak duugtam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "ina kee abba jinsi gexsit obtek abta 3 taam exce.",
+      "propuesta": "Ku xaleyna maxo abak ken oobbek abta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "ina-in-law fan abadan ma yace 3 tiya exce.",
+      "propuesta": "Ku kacanu kataysah inah abadan ma intam 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 242,
+      "original": "Mari ku gubal yace 3 tiya exce.",
+      "propuesta": "Atu sinni aracal sinam kok inta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "Afar community different areas fan friendly tease abtam duudda 3 taam exce; stereotype ma ab.",
+      "propuesta": "Gabbih mari kilbatah marak aysuk abta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "Funeral addat ma abtam faxximta 3 tiya exce.",
+      "propuesta": "Bokro wakti abte waytam faxximta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "gubti duubal jinsi gexsit addat tekkem duudda 3 tiya exce.",
+      "propuesta": "Gubti boohat maxo abta waqdi tekkem duudda 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 247,
+      "original": "Cut abtam duudda 3 tiya exce.",
+      "propuesta": "Irgiiqem duudda 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "qadaaga abta waqdi abtam duudda 3 taam exce.",
+      "propuesta": "Gudaaqe tayyaaqa waqdi abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "jinsi gexsit naharat pillow gubat qellissaah middle addat yayse 3 tiya exce.",
+      "propuesta": "Maxo abtam naharat ku amoh barkumak gubal haytaah, maxo abta waqdi tayyaaqem duudda 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 250,
+      "original": "Atu qellissam meqe 3 tiya exce.",
+      "propuesta": "Atu qax meqeh qellissam duudda 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 252,
+      "original": "Ko irritate kaxxa aba 3 tiya exce.",
+      "propuesta": "Qax ko naqabsissa 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "Robot ku kacanu num akah meqe abtam duudda 3 taam exce.",
+      "propuesta": "Robot ku kacanu kataysak aysuk abam duuda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Study abroad gextek jinsi gexsit maggom abtam takkale 3 baaxo exce.",
+      "propuesta": "Barittok sabbatah baadak aka baaxo fan gextek maxo ossotinah elle abtam taaxige 3 baaxo exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "liggida addat atu shower ma abta takkale 3 ayro exce.",
+      "propuesta": "Sanat addal atu taraace waytam taaxige 3 ayró exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Train ticket male qabam tekkek 3 sabab exce.",
+      "propuesta": "Baabur addal tikkeeti male ko yibbixeenik inta 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 257,
+      "original": "Num qari-kak yaysiise 3 gita exce.",
+      "propuesta": "Num ku qarik tayyaaqem duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "restoraan addat ma yaceemik gexa 3 gita exce.",
+      "propuesta": "Restoraanil takmeeh lakqo acee kal tawqem duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "Semen stain clean abta 3 gita exce.",
+      "propuesta": "Dacoytah astá kak duugtam duudda 3 gita exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    260
   ]
 }
 ```
