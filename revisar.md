@@ -175,6 +175,12 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
 
 [55] Gabat xabbacisak lee kak tayyaaqem duudda 3 tiya exce. · [56] Taksi addal kee qammal iyyam duudda 3 waane exce. · [57] Sinam kah ko tablemkeh calli abta 3 taama exce. · [58] Ku ina ku inkihik kicinta kataysa luk iraktek ku lubbil geyta 3 cuso exce. · [59] Leet uynih abtam kicinta 3 tiya exce. · [60] Atu iyya kicintamih shakkit ko culsa 3 tiya exce. · [61] Ku arabak xagor soolissa 3 tiya exce. · [62] Ku manoh niya ko baysa 3 tiya exce. · [63] Namma namma akah geytimta 3 tiya exce. · [64] Kubbah innah weelo le, takmem duudda 3 tiya exce. · [65] Barih klubih shinte qarih innah wasakh le 3 tiya exce. · [66] Kacanu addal abte 3 qalata exce. · [67] Elle caboh WhatsApp farriimah gacsa ma tacinnimih 3 sabab exce. · [68] Afat maxo abaanam dina akke waytamih 3 meqe sabab exce. · [69] Mastarbeeshan abta waqdi ko yublenik inta 3 sabab exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 70–84
+
+[70] confirmar registro vulgar. [71] préstamo estimado. [74] se conserva el corredor regional y la distancia. [75] «mañana» expresa dar largas. [77–79] revisar los giros para bragueta, marcas y dilatación. [80–81] kabel, iba, abic y buuxa reemplazan fragmentos ingleses. [82] casbi está atestiguado en [texto afar](https://islamhouse.com/quran/afar_hamza/sura-12.html), verificar el verbo de huida. [83–84] confirmar accidente fingido y encuentro de una noche.
+
+[70] «Away gudaaqe yayyaaqem faxa» akah inta 3 waane exce. · [71] Maxoh 3 fetiish exce. · [72] Ku isi digib baysam duudda 3 gita exce. · [73] Paartil lakqo acee kal alkool geytam duudda 3 gita exce. · [74] Jabuuti–Addis Ababa gitál 100 km fanah mootoora soolissam duudda 3 gita exce. · [75] Numuh kulli adda «beera» akah inta 3 gita exce. · [76] Numuh kay boddinah fanal maaqo tanim akah inta 3 gita exce. · [77] Numuh kay sirwaalih fooca fakkiimeh yanimi akah inta 3 gita exce. · [78] Duma ku kacanu kataysa sugte num galabal astooti cabtam duudda 3 gita exce. · [79] Ku gubti booha fidissam duudda 3 gita exce. · [80] Ku kabel baaxissa waqdi ku ibah abic qellissam duudda 3 gita exce. · [81] Buuxa qellissam duudda 3 gita exce. · [82] Casbik kuttam duudda 3 gita exce. · [83] Daraama tekkeh tan innah is abtam duudda 3 gita exce. · [84] Bir ku luk irikte num ku qarik akah yawqem abta 3 gita exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -214,7 +220,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          69
+          84
         ]
       ]
     },
@@ -240,7 +246,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          69
+          84
         ]
       ]
     }
@@ -8911,12 +8917,222 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "indice": 69,
       "original": "mastarbeeshan abak qabam tekkek 3 sabab exce.",
       "propuesta": "Mastarbeeshan abta waqdi ko yublenik inta 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "qadaaga urgently faxxam yaanamih 3 qangara exce.",
+      "propuesta": "«Away gudaaqe yayyaaqem faxa» akah inta 3 waane exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "3 jinsi fetish exce.",
+      "propuesta": "Maxoh 3 fetiish exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "Ku own wedding baysa 3 gita exce.",
+      "propuesta": "Ku isi digib baysam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "paartii addat lacag male ucub geya 3 gita exce.",
+      "propuesta": "Paartil lakqo acee kal alkool geytam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Jabuuti–Addis Ababa gita amol 100 km traffic xayyoysam duudda 3 gita exce.",
+      "propuesta": "Jabuuti–Addis Ababa gitál 100 km fanah mootoora soolissam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Num kulliwaqdi postpone abta 3 gita exce.",
+      "propuesta": "Numuh kulli adda «beera» akah inta 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 76,
+      "original": "Numih teeth addat maaqo tanim yace 3 gita exce.",
+      "propuesta": "Numuh kay boddinah fanal maaqo tanim akah inta 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Numih zipper faki tanim yace 3 gita exce.",
+      "propuesta": "Numuh kay sirwaalih fooca fakkiimeh yanimi akah inta 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "duma kacanu num dagara amol mark cabta 3 gita exce.",
+      "propuesta": "Duma ku kacanu kataysa sugte num galabal astooti cabtam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 79,
+      "original": "gubti duub stretch abta 3 gita exce.",
+      "propuesta": "Ku gubti booha fidissam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 80,
+      "original": "Shoes kalaasak foot smell qellissa 3 gita exce.",
+      "propuesta": "Ku kabel baaxissa waqdi ku ibah abic qellissam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "faarti qellissa 3 gita exce.",
+      "propuesta": "Buuxa qellissam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 82,
+      "original": "kasbi-kak escape abta 3 gita exce.",
+      "propuesta": "Casbik kuttam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "dirab accident true innah abta 3 gita exce.",
+      "propuesta": "Daraama tekkeh tan innah is abtam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "ellecabo-bara bosis kee kacanu xayyoow qari-kak yaysiise 3 gita exce.",
+      "propuesta": "Bir ku luk irikte num ku qarik akah yawqem abta 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "qadaaga urgently faxxam yaanamih 3 qangara exce.",
+      "propuesta": "«Away gudaaqe yayyaaqem faxa» akah inta 3 waane exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "3 jinsi fetish exce.",
+      "propuesta": "Maxoh 3 fetiish exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "Ku own wedding baysa 3 gita exce.",
+      "propuesta": "Ku isi digib baysam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "paartii addat lacag male ucub geya 3 gita exce.",
+      "propuesta": "Paartil lakqo acee kal alkool geytam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Jabuuti–Addis Ababa gita amol 100 km traffic xayyoysam duudda 3 gita exce.",
+      "propuesta": "Jabuuti–Addis Ababa gitál 100 km fanah mootoora soolissam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Num kulliwaqdi postpone abta 3 gita exce.",
+      "propuesta": "Numuh kulli adda «beera» akah inta 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 76,
+      "original": "Numih teeth addat maaqo tanim yace 3 gita exce.",
+      "propuesta": "Numuh kay boddinah fanal maaqo tanim akah inta 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Numih zipper faki tanim yace 3 gita exce.",
+      "propuesta": "Numuh kay sirwaalih fooca fakkiimeh yanimi akah inta 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "duma kacanu num dagara amol mark cabta 3 gita exce.",
+      "propuesta": "Duma ku kacanu kataysa sugte num galabal astooti cabtam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 79,
+      "original": "gubti duub stretch abta 3 gita exce.",
+      "propuesta": "Ku gubti booha fidissam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 80,
+      "original": "Shoes kalaasak foot smell qellissa 3 gita exce.",
+      "propuesta": "Ku kabel baaxissa waqdi ku ibah abic qellissam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "faarti qellissa 3 gita exce.",
+      "propuesta": "Buuxa qellissam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 82,
+      "original": "kasbi-kak escape abta 3 gita exce.",
+      "propuesta": "Casbik kuttam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "dirab accident true innah abta 3 gita exce.",
+      "propuesta": "Daraama tekkeh tan innah is abtam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "ellecabo-bara bosis kee kacanu xayyoow qari-kak yaysiise 3 gita exce.",
+      "propuesta": "Bir ku luk irikte num ku qarik akah yawqem abta 3 gita exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    70
+    85
   ]
 }
 ```
