@@ -145,6 +145,12 @@ Se recuperan el cuerpo, los pies y los agujeros con galab, iba y booha. En [2] c
 
 [0] Elle cabo 3 dawra addat temeete su'aal, jumla hinnay qaxxam cuse. · [1] Gaba male abtam duudda 3 taama exce. · [2] Ku qari exxa addat ku galab lih abtam duudda 3 taama exce. · [3] Ku iba culusse 3 booha exce. · [4] Kacanu kicisamih xoqoysimta 3 maaqo exce. · [5] Viagra aracat xoqoysimtam duudda 3 tiya exce. · [6] Porno filim ken luk wagitam duudda 3 kataysa exce. · [7] Qama addat tammoysi abtam duudda 3 xaywan exce. Away ken tammoysi ab. · [8] Inkih qangara yaaxigen 3 uma gad exce. · [9] Isi kaxxa… sabbatah yaaxigen 3 mashhuur num exce.
 
+### V1 · game_data_aa.json · ambas plataformas · challenges123 10–19
+
+[10,12] maxo sustituye el calco de relaciones sexuales. [11] qasbo devuelve la sal. Confirmar el registro de [14–16], la comparación humorística de los falsos sorteos en [17] y si [19] expresa estar sin pareja además de no estar casado.
+
+[10] Maxo elle abte 3 magaala exce. · [11] Qado kee qasbo le 3 tiya exce. · [12] Maxo abta waqdi kas ma abtam faxximta 3 tiya exce. · [13] Ku qunxa af addat culeh yan 3 kaxxa tiya exce. · [14] Ku dariifal tan 3 qax uma tiya exce. · [15] Qaxah saaloon addat koh tekkem duudda 3 asihitta taamoomi exce. · [16] Sinam foocal koh tekkem duudda 3 ladde taamoomi exce. · [17] Instagramal telfoon hadiyatah muyya yaceenim dirabak muxxi 3 dirab exce. · [18] Qunxa kinnih immay ko garcisa 3 tiya exce. · [19] Digbi male mannam meqe akah yakke 3 sabab exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -184,7 +190,7 @@ Se recuperan el cuerpo, los pies y los agujeros con galab, iba y booha. En [2] c
       "challenges123": [
         [
           0,
-          9
+          19
         ]
       ]
     },
@@ -210,7 +216,7 @@ Se recuperan el cuerpo, los pies y los agujeros con galab, iba y booha. En [2] c
       "challenges123": [
         [
           0,
-          9
+          19
         ]
       ]
     }
@@ -8069,12 +8075,152 @@ Se recuperan el cuerpo, los pies y los agujeros con galab, iba y booha. En [2] c
       "indice": 9,
       "original": "Enormous... sabbatah famous yan 3 mashhuur num exce...",
       "propuesta": "Isi kaxxa… sabbatah yaaxigen 3 mashhuur num exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "jinsi gexsit abte 3 magaala exce.",
+      "propuesta": "Maxo elle abte 3 magaala exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 11,
+      "original": "qado kee salty 3 tiya exce.",
+      "propuesta": "Qado kee qasbo le 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "jinsi gexsit waqdi kas ma abtam faxximta 3 tiya exce.",
+      "propuesta": "Maxo abta waqdi kas ma abtam faxximta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "Ku af gaba-qunxa addat culeh yan 3 kaxxa tiya exce.",
+      "propuesta": "Ku qunxa af addat culeh yan 3 kaxxa tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 14,
+      "original": "Ko dariifal tan 3 baxi yabulle tiya exce.",
+      "propuesta": "Ku dariifal tan 3 qax uma tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "Beauty salon addat tekkem duudda 3 aasuk taam exce.",
+      "propuesta": "Qaxah saaloon addat koh tekkem duudda 3 asihitta taamoomi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 16,
+      "original": "ummatta arac arac addat tekkem duudda 3 ladde taam exce.",
+      "propuesta": "Sinam foocal koh tekkem duudda 3 ladde taamoomi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "social media lacag male-telefoon giveaway akah dirab yan 3 tiya exce.",
+      "propuesta": "Instagramal telfoon hadiyatah muyya yaceenim dirabak muxxi 3 dirab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Gaba-qunxa kinnih immay ko amaze aba 3 tiya exce.",
+      "propuesta": "Qunxa kinnih immay ko garcisa 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Single kinnim meqe akah yakke 3 sabab exce.",
+      "propuesta": "Digbi male mannam meqe akah yakke 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "jinsi gexsit abte 3 magaala exce.",
+      "propuesta": "Maxo elle abte 3 magaala exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 11,
+      "original": "qado kee salty 3 tiya exce.",
+      "propuesta": "Qado kee qasbo le 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "jinsi gexsit waqdi kas ma abtam faxximta 3 tiya exce.",
+      "propuesta": "Maxo abta waqdi kas ma abtam faxximta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "Ku af gaba-qunxa addat culeh yan 3 kaxxa tiya exce.",
+      "propuesta": "Ku qunxa af addat culeh yan 3 kaxxa tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 14,
+      "original": "Ko dariifal tan 3 baxi yabulle tiya exce.",
+      "propuesta": "Ku dariifal tan 3 qax uma tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "Beauty salon addat tekkem duudda 3 aasuk taam exce.",
+      "propuesta": "Qaxah saaloon addat koh tekkem duudda 3 asihitta taamoomi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 16,
+      "original": "ummatta arac arac addat tekkem duudda 3 ladde taam exce.",
+      "propuesta": "Sinam foocal koh tekkem duudda 3 ladde taamoomi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "social media lacag male-telefoon giveaway akah dirab yan 3 tiya exce.",
+      "propuesta": "Instagramal telfoon hadiyatah muyya yaceenim dirabak muxxi 3 dirab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Gaba-qunxa kinnih immay ko amaze aba 3 tiya exce.",
+      "propuesta": "Qunxa kinnih immay ko garcisa 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Single kinnim meqe akah yakke 3 sabab exce.",
+      "propuesta": "Digbi male mannam meqe akah yakke 3 sabab exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    10
+    20
   ]
 }
 ```
