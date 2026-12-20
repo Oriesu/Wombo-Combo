@@ -23,6 +23,10 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
 
 [14] «Dawra-dawral Gabbi Ameerikah baaxoh migaaqitte exce» sustituye South America ([gabbi](https://en.wiktionary.org/wiki/gabbi)). [17] «Dawra-dawral Aasiyah maaqoh migaaqitte exce». Confirmar grafía regional de los topónimos. Se conserva la pregunta exclusiva de non_ios[19] sobre videojuegos. iOS[19] y non_ios[20] «Dawra-dawral «ooqob» akah yaanam aki qangara kee maxco exce» incluye expresiones, con duda sobre el alcance de maxco. iOS[21] y non_ios[22] «Dawra-dawral filimih uma marih migaaqitte exce» busca identificar a los malos de la película. Confirmar naturalidad. Se mantienen los préstamos brand y superhero por su contexto de consumo y cultura popular, con uso local por confirmar en iOS[12,20] y non_ios[12,21].
 
+### V1 · game_data_aa.json · ambas plataformas · Impostor 12–29
+
+Se mantiene el vocabulario independiente. [12] «wanna / gublo» contrasta corazón y pulmón. Confirmar que gublo se entiende como órgano. [18] «saahi / buna» emplea la grafía documentada para té frente a café. [26] «kiis / warkat» usa sobre frente a carta o papel y evita la sinonimia detectada con santa. Comprobar la acepción postal de kiis. Propuestas contrastadas con el [índice de sustantivos](https://kaikki.org/dictionary/Afar/pos-noun/index.html).
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -44,13 +48,13 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
       "impostorComunes": [
         [
           0,
-          11
+          29
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          11
+          29
         ]
       ],
       "frikiQuestions": [
@@ -64,13 +68,13 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
       "impostorComunes": [
         [
           0,
-          11
+          29
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          11
+          29
         ]
       ],
       "frikiQuestions": [
@@ -207,12 +211,68 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
       "indice": 22,
       "original": "Dawra-dawral filimih gurrum mari migaaqitte exce",
       "propuesta": "Dawra-dawral filimih uma marih migaaqitte exce"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "lubbí",
+      "propuesta": "wanna"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "shaahí",
+      "propuesta": "saahi"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "lafa",
+      "propuesta": "gublo"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "santa",
+      "propuesta": "warkat"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "lubbí",
+      "propuesta": "wanna"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "shaahí",
+      "propuesta": "saahi"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "lafa",
+      "propuesta": "gublo"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "santa",
+      "propuesta": "warkat"
     }
   ],
   "siguiente": [
     "ios",
     "impostorComunes",
-    12
+    30
   ]
 }
 ```
