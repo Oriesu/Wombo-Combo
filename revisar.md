@@ -187,6 +187,12 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
 
 [85] Viral takke 3 gita exce. · [86] Num ko able kal daroogi beyta 3 gita exce. · [87] Paartil maxo abadan abe waa num baxsam duudda 3 gita exce. · [88] Barih klub addal alkool qellitak culsissam duudda 3 gita exce. · [89] Hickey astá qellissa 3 gita exce. · [90] Kaardi kee gabat lakqo sinni wakti meklam duudda 3 gita exce. · [91] Naharsi adda maxo abtam duudda 3 gita exce. · [92] Siyaasatal migdah xexxaarak yan num baxsa 3 gita exce. · [93] Fuckboy hinnay agabu lakal gexa num baxsa 3 gita exce. · [94] Suupermarket addal garqa abtam duudda 3 gita exce. · [95] Cabo fanah culeh yanimi taaxigem duudda 3 gita exce. · [96] Mootarih foocah mascuutal tan booha aliftam duudda 3 gita exce. · [97] Baaril kamri yace num iyyam duuda 3 waane exce. · [98] «Inkih lakqo yeceenih!» yaanam innah ko farcissa 3 waane exce. · [99] Taamah essero kee maxoh digir uwwaytih paarti, nammayal iyyam duudda 3 waane exce. · [100] Mootar addal maxo abtam le 3 gibdaabina exce. · [101] Ku dagar elle taraacam duudda 3 lee qaynat exce. · [102] Maxo abtamkeh abtam duudda 3 waali taama exce. · [103] Ku ina ken able waytamkeh kondom elle qellissa 3 arac exce. · [104] Qay elle abte 3 arac exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 105–119
+
+[105–108,117] confirmar naturalidad coloquial y préstamo mastarbeeshan. [109] confirmar el plural para hábitos del profesorado. [110] revisar que se entiendan maravillas sin restringir a milagros. [111] conservar humor de fingir que se está saliendo. [114] lema patriótico sin identificar un país. [115–116] revisar sujeto del pago y equivocación de nombre. [119] mantener vergüenza compartida en la infancia.
+
+[105] A bar ku labna elle culussoowa 3 arac exce. · [106] Mastarbeeshan elle abtamih 3 baxsa le arac exce. · [107] Afat labna nuugamih 3 gita exce. · [108] Saaku ku labna soolek akah daffeysimta 3 gita exce. · [109] Maqallimah ko naqabsissa 3 qaada exce. · [110] Atu tableh tan 3 ayyaat exce. · [111] «Away yawqemkeh an» innah kaxxa 3 dirab exce. · [112] Shinte qari addal 3 meqe waqdi exce. · [113] Ku xagor xirtaamak meqe takke 3 waqdi exce. · [114] «Yi baaxo nagay sugay!» iyyaah seecta 3 waqdi exce. · [115] Ku kacanu kataysa lakqo akah yaceem cabte 3 waqdi exce. · [116] Numih migaq abadan kak taamitem mafaxximta 3 waqdi exce. · [117] Mastarbeeshan abtamih inkihik meqe 3 waqdi exce. · [118] Labis male ku isi suura beytaamak meqe takke 3 waqdi exce. · [119] Qunxa marah nanu inkih edde laddeh nen 3 waqdi exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -226,7 +232,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          104
+          119
         ]
       ]
     },
@@ -252,7 +258,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          104
+          119
         ]
       ]
     }
@@ -9399,12 +9405,222 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "indice": 104,
       "original": "qay abte 3 arac exce.",
       "propuesta": "Qay elle abte 3 arac exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Caawa ku sirrile parts elle culta 3 arac exce.",
+      "propuesta": "A bar ku labna elle culussoowa 3 arac exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "mastarbeeshan abtamih qariib 3 arac exce.",
+      "propuesta": "Mastarbeeshan elle abtamih 3 baxsa le arac exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "angaral lab jinsi exxa abtol abta 3 gita exce.",
+      "propuesta": "Afat labna nuugamih 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "Morning wood handle abta 3 gita exce.",
+      "propuesta": "Saaku ku labna soolek akah daffeysimta 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Teachers irritate aba 3 habit exce.",
+      "propuesta": "Maqallimah ko naqabsissa 3 qaada exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Wagite amazing 3 tiya exce.",
+      "propuesta": "Atu tableh tan 3 ayyaat exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 111,
+      "original": "‘Amma iro gexxa’ inna kaxxa 3 dirab exce.",
+      "propuesta": "«Away yawqemkeh an» innah kaxxa 3 dirab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "qadaaga addat pleasant 3 waqdi exce.",
+      "propuesta": "Shinte qari addal 3 meqe waqdi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 113,
+      "original": "heeri tie abam meqe 3 waqdi exce.",
+      "propuesta": "Ku xagor xirtaamak meqe takke 3 waqdi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Baaxo kacanu slogan yaabam faxximta 3 waqdi exce.",
+      "propuesta": "«Yi baaxo nagay sugay!» iyyaah seecta 3 waqdi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "kacanu gexso companion bill yaceem caba 3 waqdi exce.",
+      "propuesta": "Ku kacanu kataysa lakqo akah yaceem cabte 3 waqdi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "Migaq baxi yaceem abadan ma faxximta 3 waqdi exce.",
+      "propuesta": "Numih migaq abadan kak taamitem mafaxximta 3 waqdi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "mastarbeeshan abtamih ideal 3 waqdi exce.",
+      "propuesta": "Mastarbeeshan abtamih inkihik meqe 3 waqdi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "labis male selfie geya meqe 3 waqdi exce.",
+      "propuesta": "Labis male ku isi suura beytaamak meqe takke 3 waqdi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "xaylo waqdi almost kulli num abeh yan ladde 3 taam exce.",
+      "propuesta": "Qunxa marah nanu inkih edde laddeh nen 3 waqdi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Caawa ku sirrile parts elle culta 3 arac exce.",
+      "propuesta": "A bar ku labna elle culussoowa 3 arac exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "mastarbeeshan abtamih qariib 3 arac exce.",
+      "propuesta": "Mastarbeeshan elle abtamih 3 baxsa le arac exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "angaral lab jinsi exxa abtol abta 3 gita exce.",
+      "propuesta": "Afat labna nuugamih 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "Morning wood handle abta 3 gita exce.",
+      "propuesta": "Saaku ku labna soolek akah daffeysimta 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Teachers irritate aba 3 habit exce.",
+      "propuesta": "Maqallimah ko naqabsissa 3 qaada exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Wagite amazing 3 tiya exce.",
+      "propuesta": "Atu tableh tan 3 ayyaat exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 111,
+      "original": "‘Amma iro gexxa’ inna kaxxa 3 dirab exce.",
+      "propuesta": "«Away yawqemkeh an» innah kaxxa 3 dirab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "qadaaga addat pleasant 3 waqdi exce.",
+      "propuesta": "Shinte qari addal 3 meqe waqdi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 113,
+      "original": "heeri tie abam meqe 3 waqdi exce.",
+      "propuesta": "Ku xagor xirtaamak meqe takke 3 waqdi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Baaxo kacanu slogan yaabam faxximta 3 waqdi exce.",
+      "propuesta": "«Yi baaxo nagay sugay!» iyyaah seecta 3 waqdi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "kacanu gexso companion bill yaceem caba 3 waqdi exce.",
+      "propuesta": "Ku kacanu kataysa lakqo akah yaceem cabte 3 waqdi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "Migaq baxi yaceem abadan ma faxximta 3 waqdi exce.",
+      "propuesta": "Numih migaq abadan kak taamitem mafaxximta 3 waqdi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "mastarbeeshan abtamih ideal 3 waqdi exce.",
+      "propuesta": "Mastarbeeshan abtamih inkihik meqe 3 waqdi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "labis male selfie geya meqe 3 waqdi exce.",
+      "propuesta": "Labis male ku isi suura beytaamak meqe takke 3 waqdi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "xaylo waqdi almost kulli num abeh yan ladde 3 taam exce.",
+      "propuesta": "Qunxa marah nanu inkih edde laddeh nen 3 waqdi exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    105
+    120
   ]
 }
 ```
