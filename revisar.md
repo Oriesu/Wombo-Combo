@@ -259,6 +259,12 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
 
 [320] Ku kummuuqo elle culusam duudda 3 arac exce. · [321] Num ko elle xiram duuda 3 arac exce. · [322] Ku namma gaba kee namma iba amol elle raqta 3 waqdi exce. · [323] Porno innal kaadu abaanam faxxa 3 filim exce. · [324] Maxo abta wakti telfoonil ko seecenik ken gacissa 3 num exce. · [325] Wagitta waqdi qay faxxa 3 num exce. · [326] Ku dera yan qarik oobbe waytam faxxa 3 xongolo exce. · [327] Saaku 7 saaqat fan sugam madudda 3 kataysa exce. · [328] Kutak muxxi tufo afak kak ooba 3 num exce. · [329] Digirtootak inkihik maxo faxa 3 num exce. · [330] Away porno filimil digirta 3 num exce. · [331] Labis male tableh tan hinnay tablam faxxa 3 kataysa exce. · [332] Xinik ugutta saaku kas abe kal fakta 3 app exce. · [333] Ku anguh tacem faxxa 3 baxsa le migaq exce. · [334] Cayso is amol oobisam le 3 fayda exce. · [335] Kassite kal sissikuk xaamte 3 tiya exce. · [336] lakqo maggom elle geysitta 3 tiya exce. · [337] Reality show wagitta waqdi baritta 3 tiya exce. · [338] Lakqo aracat gacam madudda 3 tiya exce. · [339] Maxo abta waqdih ittal abtam duudda 3 taama exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 340–359
+
+[340] confirmar ambigüedad de estrechez. [343] se adopta infidelidad por la referencia internacional. [347] segunda persona e hipotético. [351–352] revisar multa y flexión intransitiva de romperse. [354] se describe daño de la relación. [356] comprobar que labis se entiende como disfraz y [359] el término para abridor.
+
+[340] Qax xayiih fidna maliim taaxigek abta 3 taama exce. · [341] Foocal kaxxa farcat abta 3 taama exce. · [342] Ku kataysittek aysuk abta 3 taama exce. · [343] Ku kacanu kataysa dina abem taaxigek abta 3 taama exce. · [344] Atu lab tekkek barra, barra tekkek lab takkeh tenek abta 3 taama exce. · [345] Atu abteeh ku xaleyna naqabsisse 3 taama exce. · [346] Waqti gexak meqe akke wayta 3 tiya exce. · [347] Atu abadan takme wayta 3 tiya exce. · [348] Barittoh qari addal kee maxo abta waqdi iyyam duudda 3 waane exce. · [349] vaybareytar aracat xoqoysimtam duudda 3 tiya exce. · [350] Gaba edde hayte kal kaxxam abtam duudda 3 tiya exce. · [351] Lakqoh digaalá kak kuttamkeh abtam duudda 3 taama exce. · [352] Sahlinuk iddigilta 3 tiya exce. · [353] Aka mari koh abaanam kicinta 3 taama exce. · [354] Ku kacanu ko biyakta innah ko kassissa 3 astá exce. · [355] Porno filimil digirtam le 3 gibdaabina exce. · [356] Maxoh niya kicissa 3 baxsa le labis exce. · [357] Maxoh baxsa le maqna le 3 emoji exce. · [358] Ku aboyya afgarad wayta 3 waane exce. · [359] Fakanta male kamri fakta 3 gita exce
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -298,7 +304,7 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "challenges123": [
         [
           0,
-          339
+          359
         ]
       ]
     },
@@ -324,7 +330,7 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "challenges123": [
         [
           0,
-          339
+          359
         ]
       ]
     }
@@ -12621,12 +12627,278 @@ Confirmar [201] residencia de mayores, [202] excusarse o perdonar, [204] navegac
       "indice": 339,
       "original": "jinsi gexsit luk inki waqdi abtam duudda 3 taam exce.",
       "propuesta": "Maxo abta waqdih ittal abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Very tight kinnim yaaxigek abta 3 taam exce.",
+      "propuesta": "Qax xayiih fidna maliim taaxigek abta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 341,
+      "original": "Smile kaxxa luk abta 3 taam exce.",
+      "propuesta": "Foocal kaxxa farcat abta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 342,
+      "original": "Ku kataysitte akah meqe abta 3 taam exce.",
+      "propuesta": "Ku kataysittek aysuk abta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "amanat baysa tekkem yaaxigek abta 3 taam exce.",
+      "propuesta": "Ku kacanu kataysa dina abem taaxigek abta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "aki gender kinnuk raqtek abta 3 taam exce.",
+      "propuesta": "Atu lab tekkek barra, barra tekkek lab takkeh tenek abta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "ina kee abba angry absiiste 3 taam exce.",
+      "propuesta": "Atu abteeh ku xaleyna naqabsisse 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "duma takke lakal xaylo takke 3 tiya exce.",
+      "propuesta": "Waqti gexak meqe akke wayta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 347,
+      "original": "Atu abadan ma yokme 3 tiya exce.",
+      "propuesta": "Atu abadan takme wayta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "Classroom kee jinsi gexsit addat xoqoysimtam duudda 3 jumla exce.",
+      "propuesta": "Barittoh qari addal kee maxo abta waqdi iyyam duudda 3 waane exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Touch male kaxxa takkem duudda 3 tiya exce.",
+      "propuesta": "Gaba edde hayte kal kaxxam abtam duudda 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "Fine avoid abtamih abta 3 taam exce.",
+      "propuesta": "Lakqoh digaalá kak kuttamkeh abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 352,
+      "original": "sahlis break aba 3 tiya exce.",
+      "propuesta": "Sahlinuk iddigilta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 353,
+      "original": "Aki mari ko abam faxxa 3 taam exce.",
+      "propuesta": "Aka mari koh abaanam kicinta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Toxic angaaraw addat tanim yaaxige 3 alaama exce.",
+      "propuesta": "Ku kacanu ko biyakta innah ko kassissa 3 astá exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "jinsi filim filim num takkemih 3 baxi exxa exce.",
+      "propuesta": "Porno filimil digirtam le 3 gibdaabina exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 jinsi xiqsisa outfit exce.",
+      "propuesta": "Maxoh niya kicissa 3 baxsa le labis exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "jinsi double meaning le 3 emoji exce.",
+      "propuesta": "Maxoh baxsa le maqna le 3 emoji exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "Ku grandmother ma yaaxiga 3 youth slang exce.",
+      "propuesta": "Ku aboyya afgarad wayta 3 waane exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Opener male beer fanta 3 gita exce",
+      "propuesta": "Fakanta male kamri fakta 3 gita exce"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Very tight kinnim yaaxigek abta 3 taam exce.",
+      "propuesta": "Qax xayiih fidna maliim taaxigek abta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 341,
+      "original": "Smile kaxxa luk abta 3 taam exce.",
+      "propuesta": "Foocal kaxxa farcat abta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 342,
+      "original": "Ku kataysitte akah meqe abta 3 taam exce.",
+      "propuesta": "Ku kataysittek aysuk abta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "amanat baysa tekkem yaaxigek abta 3 taam exce.",
+      "propuesta": "Ku kacanu kataysa dina abem taaxigek abta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "aki gender kinnuk raqtek abta 3 taam exce.",
+      "propuesta": "Atu lab tekkek barra, barra tekkek lab takkeh tenek abta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "ina kee abba angry absiiste 3 taam exce.",
+      "propuesta": "Atu abteeh ku xaleyna naqabsisse 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "duma takke lakal xaylo takke 3 tiya exce.",
+      "propuesta": "Waqti gexak meqe akke wayta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 347,
+      "original": "Atu abadan ma yokme 3 tiya exce.",
+      "propuesta": "Atu abadan takme wayta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "Classroom kee jinsi gexsit addat xoqoysimtam duudda 3 jumla exce.",
+      "propuesta": "Barittoh qari addal kee maxo abta waqdi iyyam duudda 3 waane exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Touch male kaxxa takkem duudda 3 tiya exce.",
+      "propuesta": "Gaba edde hayte kal kaxxam abtam duudda 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "Fine avoid abtamih abta 3 taam exce.",
+      "propuesta": "Lakqoh digaalá kak kuttamkeh abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 352,
+      "original": "sahlis break aba 3 tiya exce.",
+      "propuesta": "Sahlinuk iddigilta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 353,
+      "original": "Aki mari ko abam faxxa 3 taam exce.",
+      "propuesta": "Aka mari koh abaanam kicinta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Toxic angaaraw addat tanim yaaxige 3 alaama exce.",
+      "propuesta": "Ku kacanu ko biyakta innah ko kassissa 3 astá exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "jinsi filim filim num takkemih 3 baxi exxa exce.",
+      "propuesta": "Porno filimil digirtam le 3 gibdaabina exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 jinsi xiqsisa outfit exce.",
+      "propuesta": "Maxoh niya kicissa 3 baxsa le labis exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "jinsi double meaning le 3 emoji exce.",
+      "propuesta": "Maxoh baxsa le maqna le 3 emoji exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "Ku grandmother ma yaaxiga 3 youth slang exce.",
+      "propuesta": "Ku aboyya afgarad wayta 3 waane exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Opener male beer fanta 3 gita exce",
+      "propuesta": "Fakanta male kamri fakta 3 gita exce"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    340
+    360
   ]
 }
 ```
