@@ -163,6 +163,12 @@ Confirmar [36] verbo para romper, [37] préstamo íntimo y tratamiento del gato,
 
 [35] Ku isi porno filim addal abta 3 taama exce. · [36] Maxo abta waqdi cabte 3 tiya exce. · [37] Ku dummu atu isik mastarbeeshan abta waqdi ko tablek tet fan inta 3 qangara exce. · [38] Kacanu kataysah hadiyatah tace 3 tiya exce. · [39] Sidoc num maxo abta waqdi iyyam mafaxximta 3 qangara exce. · [40] Alsak inki addak muxxi abte wayta 3 taama exce. · [41] Maxo abta waqdi ku kacanu kataysah abadan ma intam 3 qangara exce. · [42] Ifu daffeyna wakti abtam madudda 3 taama exce. · [43] Kasbi ko culsissam duudda 3 taama exce. · [44] Ku kacanu kataysa luk angaarawwaanam naharat massoysa 3 tiya exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 45–54
+
+Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscuro [46], de baño [52] y el préstamo live [51]. En [48] se recupera tayyaara. En [54] se eligió el valor intransitivo de dalale según [Linguistique et langues africaines, apéndice afar](https://journals.openedition.org/lla/pdf/4514).
+
+[45] Ku gubti booha addal qellissam duudda 3 tiya exce. · [46] Barih klubih ifu sinni qari addal tekkem duudda 3 taama exce. · [47] Ouija digirta waqdi tekkem duudda 3 taama exce. · [48] Tayyaara addal alkool ooqobteh macsu koh tekkek tekkem duudda 3 taama exce. · [49] Gaba kee iba amol maxo abta waqdi uma gexsit le 3 tiya exce. · [50] Foocal dacoyta oobta waqdi uma gexsit le 3 tiya exce. · [51] Maxoh fantaziyyal live abta waqdi uma gexsit le 3 tiya exce. · [52] Barih klubih shinte qari addal geytam duudda 3 tiya exce. · [53] Ku labna qax qunxa tekkek, tamah aracat abtam duudda 3 taama exce. · [54] Af addal dalala 3 tiya exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -202,7 +208,7 @@ Confirmar [36] verbo para romper, [37] préstamo íntimo y tratamiento del gato,
       "challenges123": [
         [
           0,
-          44
+          54
         ]
       ]
     },
@@ -228,7 +234,7 @@ Confirmar [36] verbo para romper, [37] préstamo íntimo y tratamiento del gato,
       "challenges123": [
         [
           0,
-          44
+          54
         ]
       ]
     }
@@ -8549,12 +8555,152 @@ Confirmar [36] verbo para romper, [37] préstamo íntimo y tratamiento del gato,
       "indice": 44,
       "original": "kacanu gexso naharat ready abta 3 tiya exce.",
       "propuesta": "Ku kacanu kataysa luk angaarawwaanam naharat massoysa 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 45,
+      "original": "gubti duub addat qellissam duudda 3 tiya exce.",
+      "propuesta": "Ku gubti booha addal qellissam duudda 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "bara-klab carsa corner addat tekkem duudda 3 taam exce.",
+      "propuesta": "Barih klubih ifu sinni qari addal tekkem duudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Ouija board xoqoysimak tekkem duudda 3 taam exce.",
+      "propuesta": "Ouija digirta waqdi tekkem duudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 48,
+      "original": "Plane addat macsu tekkek tekkem duudda 3 taam exce.",
+      "propuesta": "Tayyaara addal alkool ooqobteh macsu koh tekkek tekkem duudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Doggy jinsi gexsit addat baxi gexam duudda 3 tiya exce.",
+      "propuesta": "Gaba kee iba amol maxo abta waqdi uma gexsit le 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Facial cumshot addat baxi gexam duudda 3 tiya exce.",
+      "propuesta": "Foocal dacoyta oobta waqdi uma gexsit le 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "jinsi gexsit fantazi livestream addat baxi gexam duudda 3 tiya exce.",
+      "propuesta": "Maxoh fantaziyyal live abta waqdi uma gexsit le 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "bara-klab qadaaga addat geytam duudda 3 tiya exce.",
+      "propuesta": "Barih klubih shinte qari addal geytam duudda 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Micropenis fan compensation yakke 3 tiya exce.",
+      "propuesta": "Ku labna qax qunxa tekkek, tamah aracat abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 54,
+      "original": "af addat melt aba 3 tiya exce.",
+      "propuesta": "Af addal dalala 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 45,
+      "original": "gubti duub addat qellissam duudda 3 tiya exce.",
+      "propuesta": "Ku gubti booha addal qellissam duudda 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "bara-klab carsa corner addat tekkem duudda 3 taam exce.",
+      "propuesta": "Barih klubih ifu sinni qari addal tekkem duudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Ouija board xoqoysimak tekkem duudda 3 taam exce.",
+      "propuesta": "Ouija digirta waqdi tekkem duudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 48,
+      "original": "Plane addat macsu tekkek tekkem duudda 3 taam exce.",
+      "propuesta": "Tayyaara addal alkool ooqobteh macsu koh tekkek tekkem duudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Doggy jinsi gexsit addat baxi gexam duudda 3 tiya exce.",
+      "propuesta": "Gaba kee iba amol maxo abta waqdi uma gexsit le 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Facial cumshot addat baxi gexam duudda 3 tiya exce.",
+      "propuesta": "Foocal dacoyta oobta waqdi uma gexsit le 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "jinsi gexsit fantazi livestream addat baxi gexam duudda 3 tiya exce.",
+      "propuesta": "Maxoh fantaziyyal live abta waqdi uma gexsit le 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "bara-klab qadaaga addat geytam duudda 3 tiya exce.",
+      "propuesta": "Barih klubih shinte qari addal geytam duudda 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Micropenis fan compensation yakke 3 tiya exce.",
+      "propuesta": "Ku labna qax qunxa tekkek, tamah aracat abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 54,
+      "original": "af addat melt aba 3 tiya exce.",
+      "propuesta": "Af addal dalala 3 tiya exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    45
+    55
   ]
 }
 ```
