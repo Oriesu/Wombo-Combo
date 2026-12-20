@@ -15,6 +15,10 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
 - Ambas plataformas, challenges123[2] «physical», quienMasProbableFrases[1] «kidnap» y yoNuncaFrases[2] «snore». Comprobar préstamos y corregir traducciones incompletas.
 - preferencias, iOS[0] y non_ios[1] «winter cold shower». iOS[16] y non_ios[19] «high salary» y «recognition». Revisar las dos alternativas de cada dilema.
 
+### V1 · game_data_aa.json · ambas plataformas · frikiQuestions 0–9
+
+[2] «Dawra-dawral Qafar maaqoh migaaqitte exce» usa el endónimo. [6] «Dawra-dawral kimbiró qaynatih migaaqitte exce» recupera las aves ([kimbiro](https://en.wiktionary.org/wiki/kimbiro)). Confirmar la flexión de ambas expresiones. [5] y [8] se piden las frases mismas. [8] «Dawra-dawral SpongeBob SquarePants-ih mashhuur qangara exce» mantiene la serie ya adaptada, con dudas sobre el reconocimiento de sus citas. [9] «Dawra-dawral Afrikah mashhuur futbol digirtooti migaaqitte exce» amplía a África para mantener suficientes respuestas compartidas. [4] «Dawra-dawral alkool macsiyyih lakal takke dhibaayit migaaqitte exce» pendiente de confirmar si abarca tanto la borrachera como la resaca.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -44,6 +48,12 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
           0,
           11
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          9
+        ]
       ]
     },
     "non_ios": {
@@ -58,14 +68,91 @@ Revisión de ambas listas, índices 0–11 incluidos. Se mantienen las parejas. 
           0,
           11
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          9
+        ]
       ]
     }
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Dawra-dawral Afar maaqo migaaqitte exce",
+      "propuesta": "Dawra-dawral Qafar maaqoh migaaqitte exce"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Dawra-dawral iilaanih mashhuur qangara migaaqitte exce",
+      "propuesta": "Dawra-dawral iilaanih mashhuur qangara exce"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Dawra-dawral baad qaynat migaaqitte exce",
+      "propuesta": "Dawra-dawral kimbiró qaynatih migaaqitte exce"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Dawra-dawral SpongeBob SquarePants mashhuur jumla migaaqitte exce",
+      "propuesta": "Dawra-dawral SpongeBob SquarePants-ih mashhuur qangara exce"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Dawra-dawral Afar futbol digirtooti migaaqitte exce",
+      "propuesta": "Dawra-dawral Afrikah mashhuur futbol digirtooti migaaqitte exce"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Dawra-dawral Afar maaqo migaaqitte exce",
+      "propuesta": "Dawra-dawral Qafar maaqoh migaaqitte exce"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Dawra-dawral iilaanih mashhuur qangara migaaqitte exce",
+      "propuesta": "Dawra-dawral iilaanih mashhuur qangara exce"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Dawra-dawral baad qaynat migaaqitte exce",
+      "propuesta": "Dawra-dawral kimbiró qaynatih migaaqitte exce"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Dawra-dawral SpongeBob SquarePants mashhuur jumla migaaqitte exce",
+      "propuesta": "Dawra-dawral SpongeBob SquarePants-ih mashhuur qangara exce"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Dawra-dawral Afar futbol digirtooti migaaqitte exce",
+      "propuesta": "Dawra-dawral Afrikah mashhuur futbol digirtooti migaaqitte exce"
+    }
+  ],
   "siguiente": [
     "ios",
     "frikiQuestions",
-    0
+    10
   ]
 }
 ```
