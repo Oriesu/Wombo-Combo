@@ -169,6 +169,12 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
 
 [45] Ku gubti booha addal qellissam duudda 3 tiya exce. · [46] Barih klubih ifu sinni qari addal tekkem duudda 3 taama exce. · [47] Ouija digirta waqdi tekkem duudda 3 taama exce. · [48] Tayyaara addal alkool ooqobteh macsu koh tekkek tekkem duudda 3 taama exce. · [49] Gaba kee iba amol maxo abta waqdi uma gexsit le 3 tiya exce. · [50] Foocal dacoyta oobta waqdi uma gexsit le 3 tiya exce. · [51] Maxoh fantaziyyal live abta waqdi uma gexsit le 3 tiya exce. · [52] Barih klubih shinte qari addal geytam duudda 3 tiya exce. · [53] Ku labna qax qunxa tekkek, tamah aracat abtam duudda 3 taama exce. · [54] Af addal dalala 3 tiya exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 55–69
+
+[55] se describe extraer líquido por presión. [56] taxi amplía el alcance de RIDE. [59] uynih figura como mojado en [Glosbe](https://glosbe.com/en/aa/wet), confirmar construcción verbal. [60–61] revisar atracción y metáfora del vello erizado. [64] confirmar que la comparación no excluya alimentos planos. [65–66] verificar préstamos para suciedad y errores. [67] restituye WhatsApp. [68] comprobar si dina abarca infidelidad fuera del matrimonio.
+
+[55] Gabat xabbacisak lee kak tayyaaqem duudda 3 tiya exce. · [56] Taksi addal kee qammal iyyam duudda 3 waane exce. · [57] Sinam kah ko tablemkeh calli abta 3 taama exce. · [58] Ku ina ku inkihik kicinta kataysa luk iraktek ku lubbil geyta 3 cuso exce. · [59] Leet uynih abtam kicinta 3 tiya exce. · [60] Atu iyya kicintamih shakkit ko culsa 3 tiya exce. · [61] Ku arabak xagor soolissa 3 tiya exce. · [62] Ku manoh niya ko baysa 3 tiya exce. · [63] Namma namma akah geytimta 3 tiya exce. · [64] Kubbah innah weelo le, takmem duudda 3 tiya exce. · [65] Barih klubih shinte qarih innah wasakh le 3 tiya exce. · [66] Kacanu addal abte 3 qalata exce. · [67] Elle caboh WhatsApp farriimah gacsa ma tacinnimih 3 sabab exce. · [68] Afat maxo abaanam dina akke waytamih 3 meqe sabab exce. · [69] Mastarbeeshan abta waqdi ko yublenik inta 3 sabab exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -208,7 +214,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          54
+          69
         ]
       ]
     },
@@ -234,7 +240,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          54
+          69
         ]
       ]
     }
@@ -8695,12 +8701,222 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "indice": 54,
       "original": "af addat melt aba 3 tiya exce.",
       "propuesta": "Af addal dalala 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 55,
+      "original": "Squeeze abtam duudda 3 tiya exce.",
+      "propuesta": "Gabat xabbacisak lee kak tayyaaqem duudda 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "RIDE addat kee qammal yaanam duudda 3 jumla exce.",
+      "propuesta": "Taksi addal kee qammal iyyam duudda 3 waane exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "shoo-off sabbatah calli abta 3 taam exce.",
+      "propuesta": "Sinam kah ko tablemkeh calli abta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Ku ina ku meqe kaxxa kataysa luk iraktek geyta 3 cuso exce.",
+      "propuesta": "Ku ina ku inkihik kicinta kataysa luk iraktek ku lubbil geyta 3 cuso exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "lee le abtam faxxa 3 tiya exce.",
+      "propuesta": "Leet uynih abtam kicinta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Ku sexuality su'aal absiisam duudda 3 tiya exce.",
+      "propuesta": "Atu iyya kicintamih shakkit ko culsa 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "Goosebumps ko yace 3 tiya exce.",
+      "propuesta": "Ku arabak xagor soolissa 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 62,
+      "original": "Life motivation ko baysa 3 tiya exce.",
+      "propuesta": "Ku manoh niya ko baysa 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 63,
+      "original": "Pair innah geya 3 tiya exce.",
+      "propuesta": "Namma namma akah geytimta 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 64,
+      "original": "dawra shape le 3 maaqo exce.",
+      "propuesta": "Kubbah innah weelo le, takmem duudda 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "bara-klab qadaaga inna qasa yan 3 tiya exce.",
+      "propuesta": "Barih klubih shinte qarih innah wasakh le 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 66,
+      "original": "kacanu addat abte 3 baxi taam exce.",
+      "propuesta": "Kacanu addal abte 3 qalata exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Ellecabo farriima app farriima fan ma gacsimna 3 sabab exce.",
+      "propuesta": "Elle caboh WhatsApp farriimah gacsa ma tacinnimih 3 sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "angaral jinsi gexsit amanat baysiyya akke waytamih 3 sabab exce.",
+      "propuesta": "Afat maxo abaanam dina akke waytamih 3 meqe sabab exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "mastarbeeshan abak qabam tekkek 3 sabab exce.",
+      "propuesta": "Mastarbeeshan abta waqdi ko yublenik inta 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 55,
+      "original": "Squeeze abtam duudda 3 tiya exce.",
+      "propuesta": "Gabat xabbacisak lee kak tayyaaqem duudda 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "RIDE addat kee qammal yaanam duudda 3 jumla exce.",
+      "propuesta": "Taksi addal kee qammal iyyam duudda 3 waane exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "shoo-off sabbatah calli abta 3 taam exce.",
+      "propuesta": "Sinam kah ko tablemkeh calli abta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Ku ina ku meqe kaxxa kataysa luk iraktek geyta 3 cuso exce.",
+      "propuesta": "Ku ina ku inkihik kicinta kataysa luk iraktek ku lubbil geyta 3 cuso exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "lee le abtam faxxa 3 tiya exce.",
+      "propuesta": "Leet uynih abtam kicinta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Ku sexuality su'aal absiisam duudda 3 tiya exce.",
+      "propuesta": "Atu iyya kicintamih shakkit ko culsa 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "Goosebumps ko yace 3 tiya exce.",
+      "propuesta": "Ku arabak xagor soolissa 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 62,
+      "original": "Life motivation ko baysa 3 tiya exce.",
+      "propuesta": "Ku manoh niya ko baysa 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 63,
+      "original": "Pair innah geya 3 tiya exce.",
+      "propuesta": "Namma namma akah geytimta 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 64,
+      "original": "dawra shape le 3 maaqo exce.",
+      "propuesta": "Kubbah innah weelo le, takmem duudda 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "bara-klab qadaaga inna qasa yan 3 tiya exce.",
+      "propuesta": "Barih klubih shinte qarih innah wasakh le 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 66,
+      "original": "kacanu addat abte 3 baxi taam exce.",
+      "propuesta": "Kacanu addal abte 3 qalata exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Ellecabo farriima app farriima fan ma gacsimna 3 sabab exce.",
+      "propuesta": "Elle caboh WhatsApp farriimah gacsa ma tacinnimih 3 sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "angaral jinsi gexsit amanat baysiyya akke waytamih 3 sabab exce.",
+      "propuesta": "Afat maxo abaanam dina akke waytamih 3 meqe sabab exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "mastarbeeshan abak qabam tekkek 3 sabab exce.",
+      "propuesta": "Mastarbeeshan abta waqdi ko yublenik inta 3 sabab exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    55
+    70
   ]
 }
 ```
