@@ -205,6 +205,12 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
 
 [140] Atu naharsi arac geytam duudda 3 manoh mokkor exce. · [141] Gudaaqe tayyaaqeh, shinte warkat weytem innah uma 3 tiya exce. · [142] Ku isi gabal gudaaqe tayyaaqemih 3 sabab exce. · [143] Tanga labsiteh kaniisal gexamih 3 sabab exce. · [144] Ku ciggiila Tinder angaaraw fan subah beytaamih 3 sabab exce. · [145] Ku labna shokolaata kak gexa fuwaara addal culusamih 3 sabab exce. · [146] Duma ku kacanu kataysa luk beyte suuritte baysite waytamih 3 sabab exce. · [147] Anguh amó arraabat taabe waytamih 3 sabab exce. · [148] Ku Instagram Stories numuk qellissamih 3 sabab exce. · [149] Ku darre qarkarteh lakal ku gabah abic taaxigem faxxamih 3 sabab exce. · [150] OnlyFans akawunt fantaamih 3 sabab exce. · [151] Baddi afal gabah ziinat baytamih dagoo wakti taama oggoltamih 3 sabab exce. · [152] Ku gura fanah yan digirtoytah OnlyFans akawunt kaxxa meqe xalu geyam duudamih 3 sabab exce. · [153] Num ku farriima wagiteeh ma gacisinnimih 3 sabab exce. · [154] Ku innah yan lab hinnay barra luk kacanu abtam faxxamih 3 sabab exce. · [155] Mango mara luk inki adda maxo abtamih 3 sabab exce. · [156] Ditál ifa kondom xoqoysimamih 3 sabab exce. · [157] Dina abta waqdi ko yublenik 3 gexsit exce. · [158] Num taaxigem qimbissa waqdi 3 maqagtinah astooti exce. · [159] Kacanu waada male maxo luk kataysiino meqemkeh 3 naharsi madqa exce.
 
+### V1 · game_data_aa.json · ios y non_ios · challenges123 160–179
+
+Confirmar préstamos de TV [161], lubricante [164] y resultados [168]. [166] se restaura agrandar, [167] se concreta dolor muscular. Revisar doble sentido de [169] y términos para cepillo eléctrico y cabezal [171–172]. En [174] se especifica estatura, en [175] se toma como apoyo [inti sinna](https://glosbe.com/en/aa/Blind). [177–179] confirmar intensidad superlativa.
+
+[160] Baaril taama abeyna «Maca koh aca?» koo esseerek 3 gacsa exce. · [161] Osonuk ossotinah sezón faxximta 3 TV silsilat exce. · [162] Ku arraaba koh tuxxiq le 3 caalat exce. · [163] Numma iyyamakkal dirab iyyam meqe takke 3 caalat exce. · [164] Lubrikaanti male abam madudda 3 caalat exce. · [165] Lakqo acee kal barih klub addal cultam duudda 3 gita exce. · [166] Labna kaxxam abtamih 3 gita exce. · [167] Maxo abteh lakal ixu ko biyaake waytamih 3 gita exce. · [168] Xalu «negatif» takkem faxximta 3 mokkor exce. · [169] Maxoh niya kok kicissa 3 digaalá qaynat exce. · [170] Akatta elle xoqoysimta 3 gita exce. · [171] Korontoh boddina buraash elle xoqoysimta 3 kassitne sinni gita exce. · [172] Duushih amó elle xoqoysimta 3 gita exce. · [173] Ku abba luk maxo lakqoh elle baytan qari fan gexamih 3 fayda exce. · [174] Dheerina qunxa le num luk kacanu abtamih 3 fayda exce. · [175] Inti sinni num luk kacanu abtamih 3 fayda exce. · [176] Qunxa angu leemih 3 fayda exce. · [177] Ku migdal yan numuk inkihik kaxxa 3 ceybi exce. · [178] Macsu luk edde sugtaamak inkihik uma 3 arac exce. · [179] Porno filim elle abtaamak inkihik uma 3 arac exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -244,7 +250,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          159
+          179
         ]
       ]
     },
@@ -270,7 +276,7 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "challenges123": [
         [
           0,
-          159
+          179
         ]
       ]
     }
@@ -10145,12 +10151,292 @@ Confirmar los eufemismos anatómicos [45,49,50,53], la expresión de cuarto oscu
       "indice": 159,
       "original": "Jinsi gexsit le kataysak, kacanu waada male sugamih 3 sabab exce.",
       "propuesta": "Kacanu waada male maxo luk kataysiino meqemkeh 3 naharsi madqa exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "baar taama num ‘Maca ooqobta?’ essek 3 gacsa exce.",
+      "propuesta": "Baaril taama abeyna «Maca koh aca?» koo esseerek 3 gacsa exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "More season faxa 3 seri exce.",
+      "propuesta": "Osonuk ossotinah sezón faxximta 3 TV silsilat exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 162,
+      "original": "Ku tongue useful takke 3 situation exce.",
+      "propuesta": "Ku arraaba koh tuxxiq le 3 caalat exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 163,
+      "original": "Truth hinnak dirab meqe takke 3 situation exce.",
+      "propuesta": "Numma iyyamakkal dirab iyyam meqe takke 3 caalat exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Lubricant essential takke 3 situation exce.",
+      "propuesta": "Lubrikaanti male abam madudda 3 caalat exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "bara-klab lacag male cula 3 gita exce.",
+      "propuesta": "Lakqo acee kal barih klub addal cultam duudda 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "lab jinsi exxa kaxxa innah table hinnay feel absiisa 3 technique exce.",
+      "propuesta": "Labna kaxxam abtamih 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "jinsi gexsit lakal dagara pain gaba-kala 3 gita exce.",
+      "propuesta": "Maxo abteh lakal ixu ko biyaake waytamih 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Result negative akkeem faxximta 3 test exce.",
+      "propuesta": "Xalu «negatif» takkem faxximta 3 mokkor exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "Ko dawra on aba 3 punishment exce.",
+      "propuesta": "Maxoh niya kok kicissa 3 digaalá qaynat exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "Rope xoqoysima 3 gita exce.",
+      "propuesta": "Akatta elle xoqoysimta 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "Electric toothbrush unexpected 3 use exce.",
+      "propuesta": "Korontoh boddina buraash elle xoqoysimta 3 kassitne sinni gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Shower xoqoysima 3 gita exce.",
+      "propuesta": "Duushih amó elle xoqoysimta 3 gita exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Ku abba luk brothel gexamih 3 fayda exce.",
+      "propuesta": "Ku abba luk maxo lakqoh elle baytan qari fan gexamih 3 fayda exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "qunxa num kacanu gexso abtamih 3 fayda exce.",
+      "propuesta": "Dheerina qunxa le num luk kacanu abtamih 3 fayda exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "Blind num kacanu gexso abtamih 3 fayda exce.",
+      "propuesta": "Inti sinni num luk kacanu abtamih 3 fayda exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "qunxa breasts leemih 3 fayda exce.",
+      "propuesta": "Qunxa angu leemih 3 fayda exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "Ku migdal yan abal num 3 flaw kaxxa exce.",
+      "propuesta": "Ku migdal yan numuk inkihik kaxxa 3 ceybi exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 178,
+      "original": "macsu takkemih baxi kaxxa 3 arac exce.",
+      "propuesta": "Macsu luk edde sugtaamak inkihik uma 3 arac exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "jinsi filim shoot abtamih baxi kaxxa 3 arac exce.",
+      "propuesta": "Porno filim elle abtaamak inkihik uma 3 arac exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "baar taama num ‘Maca ooqobta?’ essek 3 gacsa exce.",
+      "propuesta": "Baaril taama abeyna «Maca koh aca?» koo esseerek 3 gacsa exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "More season faxa 3 seri exce.",
+      "propuesta": "Osonuk ossotinah sezón faxximta 3 TV silsilat exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 162,
+      "original": "Ku tongue useful takke 3 situation exce.",
+      "propuesta": "Ku arraaba koh tuxxiq le 3 caalat exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 163,
+      "original": "Truth hinnak dirab meqe takke 3 situation exce.",
+      "propuesta": "Numma iyyamakkal dirab iyyam meqe takke 3 caalat exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Lubricant essential takke 3 situation exce.",
+      "propuesta": "Lubrikaanti male abam madudda 3 caalat exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "bara-klab lacag male cula 3 gita exce.",
+      "propuesta": "Lakqo acee kal barih klub addal cultam duudda 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "lab jinsi exxa kaxxa innah table hinnay feel absiisa 3 technique exce.",
+      "propuesta": "Labna kaxxam abtamih 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "jinsi gexsit lakal dagara pain gaba-kala 3 gita exce.",
+      "propuesta": "Maxo abteh lakal ixu ko biyaake waytamih 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Result negative akkeem faxximta 3 test exce.",
+      "propuesta": "Xalu «negatif» takkem faxximta 3 mokkor exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "Ko dawra on aba 3 punishment exce.",
+      "propuesta": "Maxoh niya kok kicissa 3 digaalá qaynat exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "Rope xoqoysima 3 gita exce.",
+      "propuesta": "Akatta elle xoqoysimta 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "Electric toothbrush unexpected 3 use exce.",
+      "propuesta": "Korontoh boddina buraash elle xoqoysimta 3 kassitne sinni gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Shower xoqoysima 3 gita exce.",
+      "propuesta": "Duushih amó elle xoqoysimta 3 gita exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Ku abba luk brothel gexamih 3 fayda exce.",
+      "propuesta": "Ku abba luk maxo lakqoh elle baytan qari fan gexamih 3 fayda exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "qunxa num kacanu gexso abtamih 3 fayda exce.",
+      "propuesta": "Dheerina qunxa le num luk kacanu abtamih 3 fayda exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "Blind num kacanu gexso abtamih 3 fayda exce.",
+      "propuesta": "Inti sinni num luk kacanu abtamih 3 fayda exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "qunxa breasts leemih 3 fayda exce.",
+      "propuesta": "Qunxa angu leemih 3 fayda exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "Ku migdal yan abal num 3 flaw kaxxa exce.",
+      "propuesta": "Ku migdal yan numuk inkihik kaxxa 3 ceybi exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 178,
+      "original": "macsu takkemih baxi kaxxa 3 arac exce.",
+      "propuesta": "Macsu luk edde sugtaamak inkihik uma 3 arac exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "jinsi filim shoot abtamih baxi kaxxa 3 arac exce.",
+      "propuesta": "Porno filim elle abtaamak inkihik uma 3 arac exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    160
+    180
   ]
 }
 ```
