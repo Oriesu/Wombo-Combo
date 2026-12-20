@@ -139,6 +139,12 @@ Se sustituyen los contrastes de posesivos por parejas de conceptos distintos. La
 
 Confirmar la asociación de [286] sorpresa y angustia como estados emocionales y [287] afeitado y pulido por la acción sobre una superficie. [293] barrito y rebuzno son sonidos animales. [296] guepardo y gacela vincula depredador y presa. [298] contrasta una camella vieja y una cría macho.
 
+### V1 · game_data_aa.json · ambas plataformas · challenges123 0–9
+
+Se recuperan el cuerpo, los pies y los agujeros con galab, iba y booha. En [2] confirmar que se entiende actividad física y en [4] que se conserva la insinuación sexual. [7] requiere ejecutar las imitaciones. En [8] confirmar que el calificativo mantiene la intensidad vulgar. [9] deja deliberadamente la frase abierta. Las formulaciones son estimaciones, pendientes de contraste local.
+
+[0] Elle cabo 3 dawra addat temeete su'aal, jumla hinnay qaxxam cuse. · [1] Gaba male abtam duudda 3 taama exce. · [2] Ku qari exxa addat ku galab lih abtam duudda 3 taama exce. · [3] Ku iba culusse 3 booha exce. · [4] Kacanu kicisamih xoqoysimta 3 maaqo exce. · [5] Viagra aracat xoqoysimtam duudda 3 tiya exce. · [6] Porno filim ken luk wagitam duudda 3 kataysa exce. · [7] Qama addat tammoysi abtam duudda 3 xaywan exce. Away ken tammoysi ab. · [8] Inkih qangara yaaxigen 3 uma gad exce. · [9] Isi kaxxa… sabbatah yaaxigen 3 mashhuur num exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -174,6 +180,12 @@ Confirmar la asociación de [286] sorpresa y angustia como estados emocionales y
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          9
+        ]
       ]
     },
     "non_ios": {
@@ -193,6 +205,12 @@ Confirmar la asociación de [286] sorpresa y angustia como estados emocionales y
         [
           0,
           22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          9
         ]
       ]
     }
@@ -7939,12 +7957,124 @@ Confirmar la asociación de [286] sorpresa y angustia como estados emocionales y
       "indice": 299,
       "original": "sin sifu",
       "propuesta": "lactam"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 1,
+      "original": "gaba male abtam duudda 3 taama exce.",
+      "propuesta": "Gaba male abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "qari exxa addat abtam duudda 3 physical taama exce.",
+      "propuesta": "Ku qari exxa addat ku galab lih abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 3,
+      "original": "Ku feet culeh yan 3 hole exce.",
+      "propuesta": "Ku iba culusse 3 booha exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Vibe qaxa abtamih 3 maaqo exce.",
+      "propuesta": "Kacanu kicisamih xoqoysimta 3 maaqo exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "jinsi filim luk waliik wagitam duudda 3 kataysa exce.",
+      "propuesta": "Porno filim ken luk wagitam duudda 3 kataysa exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 7,
+      "original": "qama addat tammoysi abtam duudda 3 xaywan exce. Amma tammoysi ab.",
+      "propuesta": "Qama addat tammoysi abtam duudda 3 xaywan exce. Away ken tammoysi ab."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Kulli num gada qangara yaaxige 3 baxi gada exce.",
+      "propuesta": "Inkih qangara yaaxigen 3 uma gad exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Enormous... sabbatah famous yan 3 mashhuur num exce...",
+      "propuesta": "Isi kaxxa… sabbatah yaaxigen 3 mashhuur num exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 1,
+      "original": "gaba male abtam duudda 3 taama exce.",
+      "propuesta": "Gaba male abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "qari exxa addat abtam duudda 3 physical taama exce.",
+      "propuesta": "Ku qari exxa addat ku galab lih abtam duudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 3,
+      "original": "Ku feet culeh yan 3 hole exce.",
+      "propuesta": "Ku iba culusse 3 booha exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Vibe qaxa abtamih 3 maaqo exce.",
+      "propuesta": "Kacanu kicisamih xoqoysimta 3 maaqo exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "jinsi filim luk waliik wagitam duudda 3 kataysa exce.",
+      "propuesta": "Porno filim ken luk wagitam duudda 3 kataysa exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 7,
+      "original": "qama addat tammoysi abtam duudda 3 xaywan exce. Amma tammoysi ab.",
+      "propuesta": "Qama addat tammoysi abtam duudda 3 xaywan exce. Away ken tammoysi ab."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Kulli num gada qangara yaaxige 3 baxi gada exce.",
+      "propuesta": "Inkih qangara yaaxigen 3 uma gad exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Enormous... sabbatah famous yan 3 mashhuur num exce...",
+      "propuesta": "Isi kaxxa… sabbatah yaaxigen 3 mashhuur num exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    10
   ]
 }
 ```
