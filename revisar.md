@@ -289,6 +289,12 @@ Se usa [iyya](https://en.wiktionary.org/wiki/iyya) como interrogativo, con compl
 
 [0] Iyya inkihik kas qunxa le? · [1] Iyya qawwalaylat kaa beyoonum takkem duuda? · [2] Rabtem tayyaaqemkeh cato faxxek iyya seecta? · [3] Garqa abtaanam kasittek, ku buttah iyya doorite wayta? · [4] Ku baxa dacrisamkeh iyyaak caba wayta? · [5] Iyya social media amol inkihik is ayyunti fan tascasse? · [6] Iyya a bar inkihik mango alkool ooqobeh macsu takke? · [7] Iyya casbit gacam takkem duuda? · [8] Iyya num sinni gadiril mango sanat mannam duuda? · [9] Iyya Big Brother innah yan reality show addal yabullu? · [10] Iyya away fan qunxa digirih xaywan luk xiina? · [11] Iyya 40 sanat le waqdi kaadu isi xaleyna luk mana? · [12] Iyya saaku alkool ooqobam qimbisa? · [13] Iyya inkihik meqeh bosis aba? · [14] Iyya inkihik uma innal mootar gexa?
 
+### V1 · game_data_aa.json · ios y non_ios · quienMasProbableFrases 15–34
+
+[16] verificar sobreestimación del atractivo. [19] se mantiene la contradicción entre promesa y desenlace. [20] confirmar alusión al racismo y no solo al color. [22,24] comprobar intensidad de echar de menos y obsesión. [26–27] contraste mejor y peor. [29] se delimita la década. [31] título internacional conservado. [34] se describe la postura inmóvil sin calcar la metáfora.
+
+[15] Iyya sirkus addal taama geyam duuda? · [16] Iyya nummah isi qaxak muxxi qaxa isih yakke? · [17] Iyya turru iyyah inki num kaadu asihimme waa? · [18] Iyya barih paarti addal qellitta? · [19] Iyya «A bar ma ooqoba» iyyeeh lakal macsu takke? · [20] Iyya «Anu caddoh sabbatah mara ma baxsa, kinnih immay…» iyya? · [21] Iyya baad inkih xukuma? · [22] Iyya isi kacanu kataysak xer yanim kak gibda? · [23] Iyya 70 sanat le waqdi kaadu inkihik qaxa le? · [24] Iyya social media amol likes calli kassita? · [25] Iyya a bar maxo aba? · [26] Iyya maxo abtam inkihik meqeh yaaxige? · [27] Iyya maxo abtam inkihik uma innal aba? · [28] Iyya qunxa wakti inkihik qax uma suge? · [29] Iyya 1980–1989 fanal sugeh tenek ossotinah farca? · [30] Iyya lotoril yayseh isi tikkeeti baysa? · [31] Iyya The Hunger Games addal yayse? · [32] Iyya Olimpik digirih medaaliya geya? · [33] Iyya Paraalimpik digirih medaaliya geya? · [34] Iyya maxo abta waqdi gaba kee iba fidiseh engayye kal raqa?
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -334,7 +340,7 @@ Se usa [iyya](https://en.wiktionary.org/wiki/iyya) como interrogativo, con compl
       "quienMasProbableFrases": [
         [
           0,
-          14
+          34
         ]
       ]
     },
@@ -366,7 +372,7 @@ Se usa [iyya](https://en.wiktionary.org/wiki/iyya) como interrogativo, con compl
       "quienMasProbableFrases": [
         [
           0,
-          14
+          34
         ]
       ]
     }
@@ -13853,12 +13859,292 @@ Se usa [iyya](https://en.wiktionary.org/wiki/iyya) como interrogativo, con compl
       "indice": 14,
       "original": "makiina xaylo drive aba iyya?",
       "propuesta": "Iyya inkihik uma innal mootar gexa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Circus addat taama geyta iyya?",
+      "propuesta": "Iyya sirkus addal taama geyam duuda?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Isi qaxa kinnim xaqut akah maggom yaaxige iyya?",
+      "propuesta": "Iyya nummah isi qaxak muxxi qaxa isih yakke?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Joke yaceeh num ma yaske iyya?",
+      "propuesta": "Iyya turru iyyah inki num kaadu asihimme waa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "bara out addat qiddam yan iyya?",
+      "propuesta": "Iyya barih paarti addal qellitta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "‘Caawa ma ooqoba’ yaceeh inkihik macsu takke iyya?",
+      "propuesta": "Iyya «A bar ma ooqoba» iyyeeh lakal macsu takke?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "‘Anu discrimination hinna, kinnih immay…’ yaanam yace iyya?",
+      "propuesta": "Iyya «Anu caddoh sabbatah mara ma baxsa, kinnih immay…» iyya?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "World xukkoossamih fursat le iyya?",
+      "propuesta": "Iyya baad inkih xukuma?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "kacanu num miss aba iyya?",
+      "propuesta": "Iyya isi kacanu kataysak xer yanim kak gibda?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "70 age fan qaxa yan iyya?",
+      "propuesta": "Iyya 70 sanat le waqdi kaadu inkihik qaxa le?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "social media kacanu alaama fan obsessed yan iyya?",
+      "propuesta": "Iyya social media amol likes calli kassita?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Caawa jinsi gexsit geyta iyya?",
+      "propuesta": "Iyya a bar maxo aba?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Jinsi gexsit addat meqe abaam fan kaxxa takke iyya?",
+      "propuesta": "Iyya maxo abtam inkihik meqeh yaaxige?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Jinsi gexsit addat baxi abaam fan kaxxa takke iyya?",
+      "propuesta": "Iyya maxo abtam inkihik uma innal aba?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "xaylo waqdi baxi yabulle kaxxa yan iyya?",
+      "propuesta": "Iyya qunxa wakti inkihik qax uma suge?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "1980s addat yuybullek happy yakke iyya?",
+      "propuesta": "Iyya 1980–1989 fanal sugeh tenek ossotinah farca?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Lottery yaysi abee ticket baysiisa iyya?",
+      "propuesta": "Iyya lotoril yayseh isi tikkeeti baysa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Hunger abal yaysi aba iyya?",
+      "propuesta": "Iyya The Hunger Games addal yayse?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Olympic medal geyta iyya?",
+      "propuesta": "Iyya Olimpik digirih medaaliya geya?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Paralympic medal geyta iyya?",
+      "propuesta": "Iyya Paraalimpik digirih medaaliya geya?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "jinsi gexsit waqdi starfish innah calli yan iyya?",
+      "propuesta": "Iyya maxo abta waqdi gaba kee iba fidiseh engayye kal raqa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Circus addat taama geyta iyya?",
+      "propuesta": "Iyya sirkus addal taama geyam duuda?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Isi qaxa kinnim xaqut akah maggom yaaxige iyya?",
+      "propuesta": "Iyya nummah isi qaxak muxxi qaxa isih yakke?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Joke yaceeh num ma yaske iyya?",
+      "propuesta": "Iyya turru iyyah inki num kaadu asihimme waa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "bara out addat qiddam yan iyya?",
+      "propuesta": "Iyya barih paarti addal qellitta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "‘Caawa ma ooqoba’ yaceeh inkihik macsu takke iyya?",
+      "propuesta": "Iyya «A bar ma ooqoba» iyyeeh lakal macsu takke?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "‘Anu discrimination hinna, kinnih immay…’ yaanam yace iyya?",
+      "propuesta": "Iyya «Anu caddoh sabbatah mara ma baxsa, kinnih immay…» iyya?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "World xukkoossamih fursat le iyya?",
+      "propuesta": "Iyya baad inkih xukuma?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "kacanu num miss aba iyya?",
+      "propuesta": "Iyya isi kacanu kataysak xer yanim kak gibda?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "70 age fan qaxa yan iyya?",
+      "propuesta": "Iyya 70 sanat le waqdi kaadu inkihik qaxa le?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "social media kacanu alaama fan obsessed yan iyya?",
+      "propuesta": "Iyya social media amol likes calli kassita?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Caawa jinsi gexsit geyta iyya?",
+      "propuesta": "Iyya a bar maxo aba?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Jinsi gexsit addat meqe abaam fan kaxxa takke iyya?",
+      "propuesta": "Iyya maxo abtam inkihik meqeh yaaxige?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Jinsi gexsit addat baxi abaam fan kaxxa takke iyya?",
+      "propuesta": "Iyya maxo abtam inkihik uma innal aba?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "xaylo waqdi baxi yabulle kaxxa yan iyya?",
+      "propuesta": "Iyya qunxa wakti inkihik qax uma suge?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "1980s addat yuybullek happy yakke iyya?",
+      "propuesta": "Iyya 1980–1989 fanal sugeh tenek ossotinah farca?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Lottery yaysi abee ticket baysiisa iyya?",
+      "propuesta": "Iyya lotoril yayseh isi tikkeeti baysa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Hunger abal yaysi aba iyya?",
+      "propuesta": "Iyya The Hunger Games addal yayse?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Olympic medal geyta iyya?",
+      "propuesta": "Iyya Olimpik digirih medaaliya geya?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Paralympic medal geyta iyya?",
+      "propuesta": "Iyya Paraalimpik digirih medaaliya geya?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "jinsi gexsit waqdi starfish innah calli yan iyya?",
+      "propuesta": "Iyya maxo abta waqdi gaba kee iba fidiseh engayye kal raqa?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    15
+    35
   ]
 }
 ```
