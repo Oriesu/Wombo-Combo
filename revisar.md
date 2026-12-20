@@ -157,6 +157,12 @@ Confirmar [22] valor contrafactual del riesgo, [24] intensidad del asco y [25–
 
 [20] Atu abadan lakqo ma yaceem 3 tiya exce. · [21] 69 waace abtamih 3 sabab exce. · [22] Atu qawwalayla addat culteh tenek meqe takke 3 tiya exce. · [23] Maxoh uwwayti baytan dukkaanak xaamta 3 tiya exce. · [24] Qunxa wakti sissikuk nacabteh, away kicinta 3 tiya exce. · [25] Gubal oobta waqdi kullúntah abic yemeetek inta 3 qangara exce. · [26] Kaxxaane ku niya ma gacsinnak inta 3 qangara exce. · [27] Bar alkool ooqobteh, saaku amó ko biyaakitek inta 3 qangara exce. · [28] Baxaabaxsa le booha addal culeek inta 3 qangara exce. · [29] Naharsi adda culsiisam gibdi kinni 3 tiya exce. · [30] Afak tufam meqe 3 tiya exce. · [31] Ku xaleyna ku qaril yamaaten waqdi qellissa 3 tiya exce. · [32] Viagra mango takmeeh, ku kacanu kataysa yamaate waayek abta 3 taama exce. · [33] Masgiid addal salat akke wayta abtam duudda 3 taama exce. · [34] 5 sanatak duma awayik aysuk abta sugte 3 taama exce.
 
+### V1 · game_data_aa.json · ambas plataformas · challenges123 35–44
+
+Confirmar [36] verbo para romper, [37] préstamo íntimo y tratamiento del gato, [39–41] alcance de las negaciones y [42–43] expresiones de luz apagada y prisión. [44] evita ready. Se mantienen los tres ejemplos por turno.
+
+[35] Ku isi porno filim addal abta 3 taama exce. · [36] Maxo abta waqdi cabte 3 tiya exce. · [37] Ku dummu atu isik mastarbeeshan abta waqdi ko tablek tet fan inta 3 qangara exce. · [38] Kacanu kataysah hadiyatah tace 3 tiya exce. · [39] Sidoc num maxo abta waqdi iyyam mafaxximta 3 qangara exce. · [40] Alsak inki addak muxxi abte wayta 3 taama exce. · [41] Maxo abta waqdi ku kacanu kataysah abadan ma intam 3 qangara exce. · [42] Ifu daffeyna wakti abtam madudda 3 taama exce. · [43] Kasbi ko culsissam duudda 3 taama exce. · [44] Ku kacanu kataysa luk angaarawwaanam naharat massoysa 3 tiya exce.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -196,7 +202,7 @@ Confirmar [22] valor contrafactual del riesgo, [24] intensidad del asco y [25–
       "challenges123": [
         [
           0,
-          34
+          44
         ]
       ]
     },
@@ -222,7 +228,7 @@ Confirmar [22] valor contrafactual del riesgo, [24] intensidad del asco y [25–
       "challenges123": [
         [
           0,
-          34
+          44
         ]
       ]
     }
@@ -8403,12 +8409,152 @@ Confirmar [22] valor contrafactual del riesgo, [24] intensidad del asco y [25–
       "indice": 34,
       "original": "5 liggida gubal atu amma kak meqe sugte 3 taam exce.",
       "propuesta": "5 sanatak duma awayik aysuk abta sugte 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "Ku own jinsi filim filim addat abta 3 taam exce.",
+      "propuesta": "Ku isi porno filim addal abta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "jinsi gexsit waqdi baxsitte 3 tiya exce.",
+      "propuesta": "Maxo abta waqdi cabte 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "bisad ko mastarbeeshan abak yabbixek bisad fan yace 3 tiya exce.",
+      "propuesta": "Ku dummu atu isik mastarbeeshan abta waqdi ko tablek tet fan inta 3 qangara exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "kacanu gexso abta numuh tace 3 tiya exce.",
+      "propuesta": "Kacanu kataysah hadiyatah tace 3 tiya exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "sidoc jinsi gexsit waqdi ma yaceem faxximta 3 tiya exce.",
+      "propuesta": "Sidoc num maxo abta waqdi iyyam mafaxximta 3 qangara exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 40,
+      "original": "alsa addat inki adda calli abta 3 taam exce.",
+      "propuesta": "Alsak inki addak muxxi abte wayta 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "jinsi gexsit waqdi kacanu num fan abadan ma yace 3 tiya exce.",
+      "propuesta": "Maxo abta waqdi ku kacanu kataysah abadan ma intam 3 qangara exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 42,
+      "original": "Lights off tekkek ma duudda abta 3 taam exce.",
+      "propuesta": "Ifu daffeyna wakti abtam madudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 43,
+      "original": "kasbi ko culsissam duudda 3 taam exce.",
+      "propuesta": "Kasbi ko culsissam duudda 3 taama exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "kacanu gexso naharat ready abta 3 tiya exce.",
+      "propuesta": "Ku kacanu kataysa luk angaarawwaanam naharat massoysa 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "Ku own jinsi filim filim addat abta 3 taam exce.",
+      "propuesta": "Ku isi porno filim addal abta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "jinsi gexsit waqdi baxsitte 3 tiya exce.",
+      "propuesta": "Maxo abta waqdi cabte 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "bisad ko mastarbeeshan abak yabbixek bisad fan yace 3 tiya exce.",
+      "propuesta": "Ku dummu atu isik mastarbeeshan abta waqdi ko tablek tet fan inta 3 qangara exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "kacanu gexso abta numuh tace 3 tiya exce.",
+      "propuesta": "Kacanu kataysah hadiyatah tace 3 tiya exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "sidoc jinsi gexsit waqdi ma yaceem faxximta 3 tiya exce.",
+      "propuesta": "Sidoc num maxo abta waqdi iyyam mafaxximta 3 qangara exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 40,
+      "original": "alsa addat inki adda calli abta 3 taam exce.",
+      "propuesta": "Alsak inki addak muxxi abte wayta 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "jinsi gexsit waqdi kacanu num fan abadan ma yace 3 tiya exce.",
+      "propuesta": "Maxo abta waqdi ku kacanu kataysah abadan ma intam 3 qangara exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 42,
+      "original": "Lights off tekkek ma duudda abta 3 taam exce.",
+      "propuesta": "Ifu daffeyna wakti abtam madudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 43,
+      "original": "kasbi ko culsissam duudda 3 taam exce.",
+      "propuesta": "Kasbi ko culsissam duudda 3 taama exce."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "kacanu gexso naharat ready abta 3 tiya exce.",
+      "propuesta": "Ku kacanu kataysa luk angaarawwaanam naharat massoysa 3 tiya exce."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    35
+    45
   ]
 }
 ```
