@@ -377,6 +377,21 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [77/82] «Ku ina atu edde naharsi arac le maxoh qisitte tuktubem hinnay ku kacanu kataysah ina kee abba maaqo elle yakmeenih yan qaril labis male atu edde tan riigime suura hayaanam?» Verificar si se distingue con claridad un retrato pintado de una fotografía.
 - [-/84] «Ku inkihik kicinta kataysa ku kacanu kataysa kee ku inah hinnay ku abbah luk sittin sidoc maxo abam hinnay sin nammay ittal qimbisse shirkatal koo gaadeh lakqo inkih kok baysam?» Verificar que se entienda que solo participa uno de los progenitores.
 
+### V1 · game_data_aa.json · preferencias · ios 81–110 y non_ios 87–117
+
+Índices iOS / non_ios. Se ha tomado es_ES como referencia para esclavitud, sexo oral y ubicación en Estados Unidos. Se ha conservado la salida de prisión en el día en la entrada exclusiva de non_ios.
+
+- [82/88] «Ku kacanu kataysa isi jinsi le numih sabbatah koo cabam hinnay aka jinsi le numih sabbatah koo cabam?» Comprobar el referente de isi para que la comparación sea con el sexo de la pareja.
+- [83/89] «Ku kacanu kataysa sinam inkih foocal «Yi qunxa malabó!» axcuk umman koo seecam hinnay koo celta vuudu digirto hayeh sin nammay giclota kulli waqdi tet xoqoysimam?» Se cambia el apodo por un diminutivo de miel. Confirmar que resulte empalagoso y que se entienda el muñeco vudú.
+- [87/93] «Ku silaal kulli ayró 3 adda koo qiddam gibbatam hinnay ku labnah namma koqosok inki tiya isil gorrissimam?» Para la torsión testicular se describe coloquialmente el giro de una de las dos bolas. Se necesita contraste anatómico y de registro.
+- [94/100] «Qax bilqa sinni, immay duush abaah makiina le ku derih num luk kacanul cultam hinnay ku manal inkihik kicinta num tabluuh namma baas, meetro kee fireegaarí beytaamak koh faxximtam?» Comprobar el nombre del tren y que queden claros los cuatro transportes.
+- [97/104] «Qellat sinam foocal koo qayteenih koo cineenim hinnay qagittak abadan afat maxo abte waytam?» Confirmar que el rechazo público se interprete como cancelación social por error.
+- [98/105] «Meqe millyoonerih naqoosinnaal sugtam hinnay qax uma, abaáro le numih kacanu kataysa takkem?» Se recupera esclavitud en vez de servicio doméstico. Comprobar la fuerza del insulto.
+- [101/108] «Talaali cine marah ololah fooca takkem hinnay baadih silay milaagaam cine marah ololah fooca takkem?» Validar la terminología para vacunas y cambio climático y la idea de representar públicamente una campaña.
+- [106/113] «Koo dubuk kataata diinih butta saqal takkem hinnay daroogi sirril yaydalale butta saqal takkem? Ku dooroh sabab ixxi.» Contrastar el valor de secta y de red de narcotráfico, conservando la obligación de justificar.
+- [108/115] «Ameerikah fanat Demokratik partí massoysah tan awlaytal dabqa sinni, immay ruftó le num takkem hinnay Hitler isi nafsih qidik namma liggida duma kaa takkem?» Confirmar la referencia geográfica al medio oeste estadounidense y el plazo previo a la muerte de Hitler.
+- [109/116] «Xaywanik tamaate maaqo inkih caba veegan takkem hinnay labhaa kee sayyo inki cakki leemih gicla feminist takkem?» Se aclaran los dos préstamos. Verificar la comprensión de ambas etiquetas.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -428,7 +443,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "preferencias": [
         [
           0,
-          80
+          110
         ]
       ]
     },
@@ -466,7 +481,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "preferencias": [
         [
           0,
-          86
+          117
         ]
       ]
     }
@@ -16781,12 +16796,439 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 86,
       "original": "kacanu num jinsi gexsit waqdi caba hinnay ko fan qangara xaylo kaxxa yace?",
       "propuesta": "Ku kacanu kataysa maxoh waqdi weeqam hinnay koo qaytam? Qayto iyye waqdi QAX UMA qayto iyya!"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "kacanu num ku meqe kaxxa kataysa luk iraqta hinnay ku buxammara num luk?",
+      "propuesta": "Ku kacanu kataysa ku inkihik kicinta kataysa luk maxam hinnay ku buxah marak num luk maxam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "kacanu num inki jinsi num fan ko baysa hinnay aki jinsi num fan?",
+      "propuesta": "Ku kacanu kataysa isi jinsi le numih sabbatah koo cabam hinnay aka jinsi le numih sabbatah koo cabam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "kacanu num ummatta arac addat kulliwaqdi ‘yi baby’ ko yace hinnay ku voodoo doll leeh fight kulli waqdi xoqoysima?",
+      "propuesta": "Ku kacanu kataysa sinam inkih foocal «Yi qunxa malabó!» axcuk umman koo seecam hinnay koo celta vuudu digirto hayeh sin nammay giclota kulli waqdi tet xoqoysimam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "kacanu num jinsi gexsit kulli waqdi ku amo bag addat cula hinnay performance kulli adda rate aba?",
+      "propuesta": "Ku kacanu kataysa maxxaana kulli waqdi ku amol kiis hayam hinnay gaba kaltaana waqdi mannal abtem koh miizaanam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "kacanu num duma kacanu num migaq taatuu ma baysa hinnay ko isi migaq taatuu absiisanam fan obsessed?",
+      "propuesta": "Ku kacanu kataysa isi duma kataysah migaq isi galabal taatuu abeh yayyaaqam cinam hinnay isi migaq ku galabal taatuu akka abtah umman koo taqabisam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "kacanu num inki kacanu num kacan le hinnay lovers maggom le kinnih immay kacan hinna?",
+      "propuesta": "Ku kacanu kataysa sirril inki mareyta leeh kaa kicnam hinnay mango, QAX MANGO mareyta leeh inki num kaadu kicine waam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Atu isi silaal ayrol sidiica adda koo qiddam faxxa, hinnay isih testicular torsion abtam faxxa?",
+      "propuesta": "Ku silaal kulli ayró 3 adda koo qiddam gibbatam hinnay ku labnah namma koqosok inki tiya isil gorrissimam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "faarti kulli waqdi makiina horn xongolo hinnay qadaaga lee kulli waqdi Tarzan innah yaab?",
+      "propuesta": "Ku buuxa makiinah kalaaksoonih xongolo leem hinnay cayso abta kulli waqdi Tarzan innah seectam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "kacanu num buxammara num tiya ko xiqsita kaxxa hinnay sexually kacanu xiqsise ko fan kaxxa leeh baxxaqqa aba?",
+      "propuesta": "Ku kacanu kataysah inaa kee abbak inki num isi lubbi inkih koo necbam hinnay ku dagara kaxxam faxaah woh sinam inkih tablam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "duma kacanu num xaylo innah reincarnate hinnay world happiest kutaa?",
+      "propuesta": "Ku duma kacanu kataysah qunxa awka takkeh qagittak taabukem hinnay baadal inkihik ruftó le kuta takkeh taabukem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "ina kee abba jinsi gexsit kulli waqdi yaaxiga hinnay atu jinsi gexsit kulli waqdi ina kee abba yaaxige?",
+      "propuesta": "Ku ina kee ku abba maxaanah yanin kulli waqdi taaxigem hinnay atu maxxa kulli waqdi usun yaaxigeenim?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "Ku rabti ayro yaaxiga hinnay rabti sabab yaaxiga?",
+      "propuesta": "Rabta ayró taaxigem hinnay ku rabah sabab taaxigem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Aki mari kas akriya hinnay mari ku kas akriya?",
+      "propuesta": "Kulli num maca kassitah yanam taaxigem hinnay atu maca kassittah tanam sinam inkih yaaxigeenim?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "xayyo qari num ma qaxa kinnih immay clean kee makiina le num luk kacanu gexso hinnay nammay bus, metro kee train gexxee kacanu of life gey?",
+      "propuesta": "Qax bilqa sinni, immay duush abaah makiina le ku derih num luk kacanul cultam hinnay ku manal inkihik kicinta num tabluuh namma baas, meetro kee fireegaarí beytaamak koh faxximtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Cake amol daffeyta hinnay cake yokme?",
+      "propuesta": "Keek amol daffeytam hinnay keek takmem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "qadaaga gexa kulli waqdi num ko wagita cuso hinnay mastarbeeshan kulli waqdi?",
+      "propuesta": "Cagalah qari fan gexxa kulli waqdi num koo wagitah yanam cusitam hinnay mastarbeeshan abta kulli waqdi tamannah cusitam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "internet inkih ko unfair cancel aba hinnay abadan angaral jinsi gexsit ma geya?",
+      "propuesta": "Qellat sinam foocal koo qayteenih koo cineenim hinnay qagittak abadan afat maxo abte waytam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Kind millionaire servant hinnay total asshole kacanu num?",
+      "propuesta": "Meqe millyoonerih naqoosinnaal sugtam hinnay qax uma, abaáro le numih kacanu kataysa takkem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "Atu luck xaylo le kinnih immay num ma yaaxiga hinnay mari atu baxi luck le yaamine kinnih immay hinna?",
+      "propuesta": "Sinamah uma qasir bahteh num kaadu aaxige waam hinnay uma qasir baahe kalah sinam inkih atu bahtah akkelam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "ma yambulle hinnay fly?",
+      "propuesta": "Sinam koo able waam hinnay haaddam duuddam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Anti-vaccine campaign fooca hinnay climate-change-denial campaign fooca?",
+      "propuesta": "Talaali cine marah ololah fooca takkem hinnay baadih silay milaagaam cine marah ololah fooca takkem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Company inkih ko xiqsita kinnih immay promotion kulliwaqdi hinnay mari ko kacan kinnih immay abadan promotion ma geya?",
+      "propuesta": "Taamal sinam inkih koo necbeeh atu umman fayya le arac geytam hinnay sinam inkih koo kicnaah atu abadan duma fan gexe waytam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "taama addat average hinnay qama addat average?",
+      "propuesta": "Ku taamal fanah num takkem hinnay maxol fanah num takkem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Racist hinnay homophobic?",
+      "propuesta": "Sinamih galabah bisih sabbatah ken baxsa haytam hinnay isi jinsi le num kicna mara necbam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Genius musician kinnih immay daroogi ku life baysa hinnay average musician kinnih immay health meqe kaxxa?",
+      "propuesta": "Qax meqe muuziqa abeyna takkeh daroogi ku man inkih baysam hinnay fanah muuziqa abeyna takkeh qax meqe qaafiyat leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Cult leader hinnay drug lord? Sabab yace.",
+      "propuesta": "Koo dubuk kataata diinih butta saqal takkem hinnay daroogi sirril yaydalale butta saqal takkem? Ku dooroh sabab ixxi."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Suppository takke hinnay qadaaga brush?",
+      "propuesta": "Darreh afal culusan caxa takkem hinnay cagalah qari edde saynossan burush takkem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Midwest demokratik state addat farah happy homeless kinnim dooritta hinnay Hitler suicide abtam naharat 2 liggida?",
+      "propuesta": "Ameerikah fanat Demokratik partí massoysah tan awlaytal dabqa sinni, immay ruftó le num takkem hinnay Hitler isi nafsih qidik namma liggida duma kaa takkem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Vegan hinnay feminist?",
+      "propuesta": "Xaywanik tamaate maaqo inkih caba veegan takkem hinnay labhaa kee sayyo inki cakki leemih gicla feminist takkem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "jinsi gexsit ma abinna num umri inkih hinnay cancer?",
+      "propuesta": "Ku man inkih maxe kal sugtam hinnay kansar geytam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "kacanu num ku meqe kaxxa kataysa luk iraqta hinnay ku buxammara num luk?",
+      "propuesta": "Ku kacanu kataysa ku inkihik kicinta kataysa luk maxam hinnay ku buxah marak num luk maxam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "kacanu num inki jinsi num fan ko baysa hinnay aki jinsi num fan?",
+      "propuesta": "Ku kacanu kataysa isi jinsi le numih sabbatah koo cabam hinnay aka jinsi le numih sabbatah koo cabam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "kacanu num ummatta arac addat kulliwaqdi ‘yi baby’ ko yace hinnay ku voodoo doll leeh fight kulli waqdi xoqoysima?",
+      "propuesta": "Ku kacanu kataysa sinam inkih foocal «Yi qunxa malabó!» axcuk umman koo seecam hinnay koo celta vuudu digirto hayeh sin nammay giclota kulli waqdi tet xoqoysimam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "kacanu num jinsi gexsit kulli waqdi ku amo bag addat cula hinnay performance kulli adda rate aba?",
+      "propuesta": "Ku kacanu kataysa maxxaana kulli waqdi ku amol kiis hayam hinnay gaba kaltaana waqdi mannal abtem koh miizaanam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "kacanu num duma kacanu num migaq taatuu ma baysa hinnay ko isi migaq taatuu absiisanam fan obsessed?",
+      "propuesta": "Ku kacanu kataysa isi duma kataysah migaq isi galabal taatuu abeh yayyaaqam cinam hinnay isi migaq ku galabal taatuu akka abtah umman koo taqabisam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "kacanu num inki kacanu num kacan le hinnay lovers maggom le kinnih immay kacan hinna?",
+      "propuesta": "Ku kacanu kataysa sirril inki mareyta leeh kaa kicnam hinnay mango, QAX MANGO mareyta leeh inki num kaadu kicine waam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Atu isi silaal ayrol sidiica adda koo qiddam faxxa, hinnay isih testicular torsion abtam faxxa?",
+      "propuesta": "Ku silaal kulli ayró 3 adda koo qiddam gibbatam hinnay ku labnah namma koqosok inki tiya isil gorrissimam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "faarti kulli waqdi makiina horn xongolo hinnay qadaaga lee kulli waqdi Tarzan innah yaab?",
+      "propuesta": "Ku buuxa makiinah kalaaksoonih xongolo leem hinnay cayso abta kulli waqdi Tarzan innah seectam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "kacanu num buxammara num tiya ko xiqsita kaxxa hinnay sexually kacanu xiqsise ko fan kaxxa leeh baxxaqqa aba?",
+      "propuesta": "Ku kacanu kataysah inaa kee abbak inki num isi lubbi inkih koo necbam hinnay ku dagara kaxxam faxaah woh sinam inkih tablam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "duma kacanu num xaylo innah reincarnate hinnay world happiest kutaa?",
+      "propuesta": "Ku duma kacanu kataysah qunxa awka takkeh qagittak taabukem hinnay baadal inkihik ruftó le kuta takkeh taabukem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "ina kee abba jinsi gexsit kulli waqdi yaaxiga hinnay atu jinsi gexsit kulli waqdi ina kee abba yaaxige?",
+      "propuesta": "Ku ina kee ku abba maxaanah yanin kulli waqdi taaxigem hinnay atu maxxa kulli waqdi usun yaaxigeenim?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Ku rabti ayro yaaxiga hinnay rabti sabab yaaxiga?",
+      "propuesta": "Rabta ayró taaxigem hinnay ku rabah sabab taaxigem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "Aki mari kas akriya hinnay mari ku kas akriya?",
+      "propuesta": "Kulli num maca kassitah yanam taaxigem hinnay atu maca kassittah tanam sinam inkih yaaxigeenim?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "xayyo qari num ma qaxa kinnih immay clean kee makiina le num luk kacanu gexso hinnay nammay bus, metro kee train gexxee kacanu of life gey?",
+      "propuesta": "Qax bilqa sinni, immay duush abaah makiina le ku derih num luk kacanul cultam hinnay ku manal inkihik kicinta num tabluuh namma baas, meetro kee fireegaarí beytaamak koh faxximtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "kasbi 6 alsa hinnay inki jinsi guard ko jinsi gexsit abee inki ayro release?",
+      "propuesta": "6 alsa casbit sugtam hinnay ku jinsi le wardiya kooluk akka maxah oggolsitteh tama ayról casbik tawqem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Cake amol daffeyta hinnay cake yokme?",
+      "propuesta": "Keek amol daffeytam hinnay keek takmem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "qadaaga gexa kulli waqdi num ko wagita cuso hinnay mastarbeeshan kulli waqdi?",
+      "propuesta": "Cagalah qari fan gexxa kulli waqdi num koo wagitah yanam cusitam hinnay mastarbeeshan abta kulli waqdi tamannah cusitam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "internet inkih ko unfair cancel aba hinnay abadan angaral jinsi gexsit ma geya?",
+      "propuesta": "Qellat sinam foocal koo qayteenih koo cineenim hinnay qagittak abadan afat maxo abte waytam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Kind millionaire servant hinnay total asshole kacanu num?",
+      "propuesta": "Meqe millyoonerih naqoosinnaal sugtam hinnay qax uma, abaáro le numih kacanu kataysa takkem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Atu luck xaylo le kinnih immay num ma yaaxiga hinnay mari atu baxi luck le yaamine kinnih immay hinna?",
+      "propuesta": "Sinamah uma qasir bahteh num kaadu aaxige waam hinnay uma qasir baahe kalah sinam inkih atu bahtah akkelam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "ma yambulle hinnay fly?",
+      "propuesta": "Sinam koo able waam hinnay haaddam duuddam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Anti-vaccine campaign fooca hinnay climate-change-denial campaign fooca?",
+      "propuesta": "Talaali cine marah ololah fooca takkem hinnay baadih silay milaagaam cine marah ololah fooca takkem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Company inkih ko xiqsita kinnih immay promotion kulliwaqdi hinnay mari ko kacan kinnih immay abadan promotion ma geya?",
+      "propuesta": "Taamal sinam inkih koo necbeeh atu umman fayya le arac geytam hinnay sinam inkih koo kicnaah atu abadan duma fan gexe waytam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "taama addat average hinnay qama addat average?",
+      "propuesta": "Ku taamal fanah num takkem hinnay maxol fanah num takkem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "Racist hinnay homophobic?",
+      "propuesta": "Sinamih galabah bisih sabbatah ken baxsa haytam hinnay isi jinsi le num kicna mara necbam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Genius musician kinnih immay daroogi ku life baysa hinnay average musician kinnih immay health meqe kaxxa?",
+      "propuesta": "Qax meqe muuziqa abeyna takkeh daroogi ku man inkih baysam hinnay fanah muuziqa abeyna takkeh qax meqe qaafiyat leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Cult leader hinnay drug lord? Sabab yace.",
+      "propuesta": "Koo dubuk kataata diinih butta saqal takkem hinnay daroogi sirril yaydalale butta saqal takkem? Ku dooroh sabab ixxi."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Suppository takke hinnay qadaaga brush?",
+      "propuesta": "Darreh afal culusan caxa takkem hinnay cagalah qari edde saynossan burush takkem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Midwest demokratik state addat farah happy homeless kinnim dooritta hinnay Hitler suicide abtam naharat 2 liggida?",
+      "propuesta": "Ameerikah fanat Demokratik partí massoysah tan awlaytal dabqa sinni, immay ruftó le num takkem hinnay Hitler isi nafsih qidik namma liggida duma kaa takkem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Vegan hinnay feminist?",
+      "propuesta": "Xaywanik tamaate maaqo inkih caba veegan takkem hinnay labhaa kee sayyo inki cakki leemih gicla feminist takkem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "jinsi gexsit ma abinna num umri inkih hinnay cancer?",
+      "propuesta": "Ku man inkih maxe kal sugtam hinnay kansar geytam?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    81
+    111
   ]
 }
 ```
