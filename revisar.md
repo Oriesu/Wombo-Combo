@@ -606,6 +606,13 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [247/-] «Ardi amol xin. ---- ####0 cm fayyak tuut celta laafá uwwayti tuwam elle ane wayta baaladih addal oobissam gibbatay.» Recipiente ejemplificado por un cubo vacío y objeto blando como algodón. Verificar el adjetivo y la naturalidad del ejemplo.
 - [251/283] «Ku darre bey! #### burpee ab!» Confirmar que la pulla con darre funciona como despedida vulgar en broma y conserva la intensidad entre amigos.
 
+### V1 · game_data_aa.json · equipos · ios 0–4 y non_ios 0–7
+
+Índices iOS / non_ios. Se distinguen el reto adicional al fallar en non_ios y el consentimiento de ambos para el beso. Se mantiene la misma mecánica de las seis preguntas sobre ropa.
+
+- [-/0] «----, ku buttak kacanu kataysa sinni kulli numuh inki adda uqub.» Se entiende soltero como sin pareja y no por estado civil. Confirmar el giro juvenil.
+- [-/2] «----, ku caal ku buttah gabal yan! Ku buttal tan kulli caddimte hinnay qortimte telefonih iskiriinih inki adda uqub.» La referencia española distingue rotura de arañazo. Comprobar la naturalidad de los dos participios y del préstamo para pantalla.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -671,6 +678,12 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          4
+        ]
       ]
     },
     "non_ios": {
@@ -720,6 +733,12 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
         [
           0,
           283
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          7
         ]
       ]
     }
@@ -24244,12 +24263,103 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 283,
       "original": "Ku umaane: #### burpees aba.",
       "propuesta": "Ku darre bey! #### burpee ab!"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, 0 ak qimbisak 4-4 osak 100 fanah loow. Baxi abtek ku butta tama dawral aysiyya magayta. Baxi mali 100 guftek aka butta aysiyya magayta.",
+      "propuesta": "----, 4, 8, 12 axcuk 4 osak 100 fanah loow. Qellitteek ku butta a dawral kasaarah. Qellitte kal 100 guftek aka butta kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, 10 sekondih addat inki fidin luk qimbisa 5 baaxoh migaaqitte yace. Abte waytek ku butta aysiyya magayta; abtek aka butta aysiyya magayta.",
+      "propuesta": "----, 10 sekondal inki fidelat qimbisa 5 baaxoh migaqitte inxic. Duddeek aka butta kasaarah. Dudde week ku butta kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, ku amoh fayyak inki silaala lakqo galaas addal rubam gorra. 3 gorris le. Lakqo galaas addah cultuk aka butta aysiyya magayta. 3 gorris inkih baxisek ku butta aysiyya magayta.",
+      "propuesta": "----, ku amoh fayyak inki birti lakqo figgaanil qambissam gibbat. 3 fursat lito. Lakqo cultek aka butta kasaarah. 3 addah inkih qellitteek ku butta kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, atu kee ku buttah adoyti inki nammay inkih oggoltek afat itta xabbacsa. Sin butta aysiyya geyta. Ma faxxaanam tekkek sin butta tama dawral aysiyya magayta.",
+      "propuesta": "----, atu kee ku buttak inki num sin nammay afal sitta fugutam faxxeenik sin butta yayseh. Toh cabam dooriteenik sin butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, inki daqiiqah addat aka buttah adoytitih labis meqem wagit. Tohuk lakal iro gex, usun isi labisih 6 essero bicisaanah. 3 essero diggoh gacis tekkeh ku butta aysiyya geyta.",
+      "propuesta": "----, inki daqiiqah aka buttah labis meqe gital wagit. Tohuk lakal iro gex, usun isi labisih 6 essero bicisay. 3 essero nummah gacissek ku butta yayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, ku koox addat single yan num kulli tiya fan 1 adda ooqob.",
+      "propuesta": "----, ku buttak kacanu kataysa sinni kulli numuh inki adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, 0 ak qimbisak 4-4 osak 100 fanah loow. Baxi mali 100 guftek aka butta aysiyya magayta. Baxi abtek ku butta tama dawral aysiyya magayta; aka butta kuh taama yace.",
+      "propuesta": "----, 4, 8, 12 axcuk 4 osak 100 fanah loow. Qellitte kal 100 guftek aka butta kasaarah. Qellitteek ku butta a dawral kasaarah, aka butta koh aqakkan yaceeh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "---- fate ku koox gaba addat: cracked/broken telefoon iskiriin kulli tiya 1 adda ooqob.",
+      "propuesta": "----, ku caal ku buttah gabal yan! Ku buttal tan kulli caddimte hinnay qortimte telefonih iskiriinih inki adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, 10 sekondih addat inki fidin luk qimbisa 5 baaxoh migaaqitte yace. Abte waytek ku butta aysiyya magayta; abtek aka butta aysiyya magayta.",
+      "propuesta": "----, 10 sekondal inki fidelat qimbisa 5 baaxoh migaqitte inxic. Duddeek aka butta kasaarah. Dudde week ku butta kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, ku buttak inki num shot yuqubuh dooro. Waace abek ku butta tama dawral aysiyya magayta.",
+      "propuesta": "----, ku buttak inki num door, inki qunxa kaas inki addat uqubay. Uqube week ku butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, ku amoh fayyak inki silaala lakqo galaas addal rubam gorra. 3 gorris le. Lakqo galaas addah cultuk aka butta aysiyya magayta. 3 gorris inkih baxisek ku butta aysiyya magayta.",
+      "propuesta": "----, ku amoh fayyak inki birti lakqo figgaanil qambissam gibbat. 3 fursat lito. Lakqo cultek aka butta kasaarah. 3 addah inkih qellitteek ku butta kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, atu kee ku buttah adoyti inki nammay inkih oggoltek afat itta xabbacsa. Sin butta aysiyya geyta. Ma faxxaanam tekkek sin butta tama dawral aysiyya magayta.",
+      "propuesta": "----, atu kee ku buttak inki num sin nammay afal sitta fugutam faxxeenik sin butta yayseh. Toh cabam dooriteenik sin butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "---- 1 daqiiqa aki koox labis cuse. Iro gex, usun 6 su'aal abaan. 3 correct = ku koox yaysi.",
+      "propuesta": "----, inki daqiiqah aka buttah labis meqe gital wagit. Tohuk lakal iro gex, usun isi labisih 6 essero bicisay. 3 essero nummah gacissek ku butta yayseh."
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    0
+    5
   ]
 }
 ```
