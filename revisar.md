@@ -392,6 +392,21 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [108/115] «Ameerikah fanat Demokratik partí massoysah tan awlaytal dabqa sinni, immay ruftó le num takkem hinnay Hitler isi nafsih qidik namma liggida duma kaa takkem?» Confirmar la referencia geográfica al medio oeste estadounidense y el plazo previo a la muerte de Hitler.
 - [109/116] «Xaywanik tamaate maaqo inkih caba veegan takkem hinnay labhaa kee sayyo inki cakki leemih gicla feminist takkem?» Se aclaran los dos préstamos. Verificar la comprensión de ambas etiquetas.
 
+### V1 · game_data_aa.json · preferencias · ios 111–145 y non_ios 118–154
+
+Índices iOS / non_ios. Se mantienen los dos dilemas exclusivos de non_ios y el orden del catálogo de cada plataforma. Se han contrastado los sentidos de missila, kayniiqe, kabat, abud y minin. En iOS[126] / non_ios[133] la prohibición de salir se refiere al país.
+
+- [112/119] «Seectak dubuk yabtam duuddam hinnay qax dagó xongolol dubuk yabtam duuddam?» Verificar que la voz muy baja evoque un susurro.
+- [114/121] «Xiinah innah arcal tan wak dubuk cayso abtam hinnay maxam faxxa kulli waqdi formi kibisseeh notaarí buxal inki saaqat waraaqattih taama abtam?» Contrastar la postura tumbada y el término local para una notaría.
+- [119/126] «Donald Trumpih amoh xagor leem hinnay Frida Kahloh minin leem?» Se conserva el contraste entre el pelo de Trump y unas cejas muy reconocibles. Comprobar el alcance de la referencia a Kahlo.
+- [124/131] «Kulli ayró gala amol xabbacaanah yan 10 sarti laftam hinnay saaku maaqol tu ooqobe kal 10 qax kafe biskoot takmem?» Confirmar la descripción de la sábana ajustable y el uso de galletas muy secas para mantener la dificultad.
+- [128/135] «Kulli taamah essero kee gacsal daynoserih labis sarittam hinnay kulli digibil sinam yasguule klaawnih labis sarittam?» Revisar el nombre del payaso y la perífrasis de la entrevista laboral.
+- [129/136] «Kaxxa diidaaleyta alsah innah abadan samah koh acee kal koo kaavimtam hinnay tawqem faxxa kulli adda farasih darreh afak ku qarih mafaatiic yayyaaqam?» Se mantiene un insecto semejante a una abeja grande, no un escarabajo. Verificar el giro de orbitar sin descanso y su carga vulgar.
+- [133/140] «Sitta kaxxam taamanaanaah farci sinni kacanu leem hinnay kaxxa farci luk sitta inkinnah aamine waytaana kacanu leem?» Contrastar el uso de farci para pasión en una relación de pareja.
+- [-/147] «Ku kacanu kataysa kee ku inaa kee abbak inki num dagara sittak milaageenih. Sitta fan keenik inki num luk maxxek dubuk gacaanah. Ku inaa kee abbak too numih dagaral yan ku kacanu kataysa luk maxxam hinnay ku kacanu kataysah dagaral yan ku ina hinnay ku abba luk maxxam?» Revisar la claridad de los referentes tras intercambiar los cuerpos y la reversión mediante una sola persona.
+- [141/150] «Ku man inkih ku gabittel boksih guwaanti leem hinnay ku ibittel giiruh xoqoysiman aqantuh iba leem?» Comprobar el nombre de las aletas de natación frente a las patas literales de una rana.
+- [143/152] «Porno sinni baadal dabqam hinnay kulli liggida inki adda «The Purge» edde takke baadal dabqam?» Verificar el reconocimiento del título cinematográfico y la referencia a una purga cada año.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -443,7 +458,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "preferencias": [
         [
           0,
-          110
+          145
         ]
       ]
     },
@@ -481,7 +496,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "preferencias": [
         [
           0,
-          117
+          154
         ]
       ]
     }
@@ -17223,12 +17238,516 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 117,
       "original": "jinsi gexsit ma abinna num umri inkih hinnay cancer?",
       "propuesta": "Ku man inkih maxe kal sugtam hinnay kansar geytam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "daansi abak calli gexxam duudda hinnay gada yace abak calli yab?",
+      "propuesta": "Digirtak dubuk gexxam duuddam hinnay gad axcuk dubuk yabtam duuddam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Yaab calli yab hinnay whisper calli yab?",
+      "propuesta": "Seectak dubuk yabtam duuddam hinnay qax dagó xongolol dubuk yabtam duuddam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Leaves calli butti wipe hinnay mashhuur num gossip shoo 10 saaca per ayro 7?",
+      "propuesta": "Ku darre caxah kabat dubuk edde saynossam hinnay kulli ayyam 10 saaqatah mashhuur marah sirri warsa TV kanaalitte wagittam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Lying down calli qadaaga lee hinnay jinsi gexsit faxxa kulli waqdi government biiro form kee 1-saaca wait?",
+      "propuesta": "Xiinah innah arcal tan wak dubuk cayso abtam hinnay maxam faxxa kulli waqdi formi kibisseeh notaarí buxal inki saaqat waraaqattih taama abtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "orgaazim geyam 3 saaca hinnay 40 sekond addat gaba kal?",
+      "propuesta": "Orgaazim geytuh 3 saaqat kok beytaam hinnay 40 sekondal gaba kaltam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "butti taatuu hinnay tongue piercing? Maca sabab?",
+      "propuesta": "Ku darrel taatuu abtam hinnay ku arraabal piercing abtam? Macaay sababi?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "lab jinsi exxa taatuu hinnay duma kacanu num migaq taatuu?",
+      "propuesta": "Ku galabal labnah suura taatuu abtam hinnay ku duma kacanu kataysah migaq taatuu abtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "Nammay af hinnay nammay gubti duub?",
+      "propuesta": "Namma af leem hinnay namma darreh af leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Donald Trump heeri hinnay Frida Kahlo eyebrows?",
+      "propuesta": "Donald Trumpih amoh xagor leem hinnay Frida Kahloh minin leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "duma kacanu num fooca hinnay duma kacanu num dagara?",
+      "propuesta": "Ku duma kacanu kataysah fooca leem hinnay ku duma kacanu kataysah dagara leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Kulliwaqdi qadaaga lee gexa cuso hinnay cliff-ak fall aba cuso?",
+      "propuesta": "Kulli wakti isi labis addal cayso abeyyo itta innah koh takkem hinnay xeera qale afak gubal raddah tan innah koh takkem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Kulli baar mosquito ku ear xayi xongolo hinnay Baby sharki kulli yabta waqdi background?",
+      "propuesta": "Kulli bar ku aytil kayniiqe xongolo abak xiintam hinnay num kooluk yaba kulli waqdi derrek «Baby Shark» taabbem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "dubuk ginnimteh tan ceelallot yangooroweenim akkek inkih tan walalitte maqna sinni mooraal gaba kaltam faxxintaa?",
+      "propuesta": "Atu isih ginna missilitte dubuk edde xoqoysimak yabtam hinnay kulli walal maqna sinni barittol gaba kaltam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Kulli ayro 10 fitted sheets fold hinnay breakfast addat 10 dry crackers hebelto ucub male?",
+      "propuesta": "Kulli ayró gala amol xabbacaanah yan 10 sarti laftam hinnay saaku maaqol tu ooqobe kal 10 qax kafe biskoot takmem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "barkuma lih xintam faxximta umman laqna hinnay kaqalso moyya lih koo xaafah atu saabun hayta wak?",
+      "propuesta": "Umman laqna le barkuma amol xiintam hinnay saabun isil hayta waqdi koo qayta duushih amo gubal duush abtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Baaxo cabak exile abta hinnay ku mano inkih qariak ma tawqem dooritta?",
+      "propuesta": "Ku baaxok koo yayyaaqeenim hinnay ku manak raqte uddur inkih ku baaxok tawqem duddá waytam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "gaba puppet luk calli yab hinnay silicone jinsi doll calli life kacanu num?",
+      "propuesta": "Ku gabat culusta doollit umman yabtam hinnay silikoonik bicseenih yan maxoh doolli dubuk ku kacanu kataysa takkem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "kulli taamah esserik gacsal daynoser sartan sarittam faxximta hinnay kulli digibih addal clown innal sarittam faxximta?",
+      "propuesta": "Kulli taamah essero kee gacsal daynoserih labis sarittam hinnay kulli digibil sinam yasguule klaawnih labis sarittam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Giant bug moon innah ko xoxxa hinnay iro gexxa kulli waqdi faras gubti duub-ak key gey?",
+      "propuesta": "Kaxxa diidaaleyta alsah innah abadan samah koh acee kal koo kaavimtam hinnay tawqem faxxa kulli adda farasih darreh afak ku qarih mafaatiic yayyaaqam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Robot gaba baxsi aba hinnay robot gaba ummatta butti squeeze aba?",
+      "propuesta": "Uwwayti garaqam caba wayta robotih gaba leem hinnay sinamih darre yibbixe waytam madudda robotih gaba leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "6 cm nose heeri ma xiqta kalaasaanam hinnay Nutella pizza calli okme?",
+      "propuesta": "Ku sanak tawqe 6 cm le, gibdi, abadan iggile wayta inki xagorta leem hinnay piitsa Nutella luk dubuk takmem duuddam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "fooca baxi yabulle dagara meqe kaxxa hinnay fooca meqe kaxxa dagara baxi yabulle?",
+      "propuesta": "Darre celta fooca kee qax bilqa le dagara leem hinnay qax bilqa le fooca kee qax uma dagara leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Trust inki angaaraw excitement hinna hinnay passion inki trust hinna?",
+      "propuesta": "Sitta kaxxam taamanaanaah farci sinni kacanu leem hinnay kaxxa farci luk sitta inkinnah aamine waytaana kacanu leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Sugar severe allergy hinnay angaral jinsi gexsit severe allergy?",
+      "propuesta": "Sokkarih qax kaxxa alerjii leem hinnay afat maxo abtamih qax kaxxa alerjii leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "kataysitte luk baxi foreplay hinnay grandparents luk amazing foreplay?",
+      "propuesta": "Maxok duma abaanah yan digir ku kataysit luk qax uma yakkeem hinnay ku aboyya kee ku kaxxa-abba luk qax meqe yakkeem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Teeth aracat pubic heeri hinnay pubic heeri aracat teeth?",
+      "propuesta": "Boddinah aracal sirri aracah xagor leem hinnay sirri aracah xagor aracal boddina leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Baby xongolo umri inkih hinnay duma-num xongolo?",
+      "propuesta": "Ku man inkih qunxa awki xongolo leem hinnay ku man inkih idalti xongolo leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Debt le: mafiah lakqo borrow hinnay known num kidnap abee ransom?",
+      "propuesta": "Gacisam koh faxximta abud lito. Maafiyak lakqo abuuduttam hinnay taaxige num qawwalaylat beyteh kaa cabtuh lakqo essertam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Prison toilets 1 liggida clean hinnay by mistake psychiatric hospitaal 3 alsa?",
+      "propuesta": "Inki liggida casbih cagalah qarwa saynossak taamittam hinnay qellat 3 alsa kas biyakih daktaral koo xabbacaanam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Aki mari jinsi gexsit wagita hinnay aki mari ku jinsi gexsit wagita?",
+      "propuesta": "Maxah yan num wagittam hinnay atu maxxa waqdi num koo wagitam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "gaba boxing gloves luk umri inkih hinnay feet swim fins luk?",
+      "propuesta": "Ku man inkih ku gabittel boksih guwaanti leem hinnay ku ibittel giiruh xoqoysiman aqantuh iba leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "‘1984’ society addat daffeyta hinnay total anarchy?",
+      "propuesta": "«1984» kitaabal yan ayyuntal dabqam hinnay isi amol amri aba num kaadu sinni baadal dabqam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "jinsi filim male world hinnay annual Purge le world?",
+      "propuesta": "Porno sinni baadal dabqam hinnay kulli liggida inki adda «The Purge» edde takke baadal dabqam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Raqqa kulli subxi qay hinnay bladder/bowel control baysa?",
+      "propuesta": "Xinik ugutta kulli waqdi qay abtam hinnay cayso kee gudaaqe tibbixem duddá waytam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Boiling tea qusba laptop amol hinnay genitals amol?",
+      "propuesta": "Facah yan shaahih finjaal qellisite! Ku qusba kombiyuutar amol radam faxxa hinnay ku sirri aracal?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "daansi abak calli gexxam duudda hinnay gada yace abak calli yab?",
+      "propuesta": "Digirtak dubuk gexxam duuddam hinnay gad axcuk dubuk yabtam duuddam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Yaab calli yab hinnay whisper calli yab?",
+      "propuesta": "Seectak dubuk yabtam duuddam hinnay qax dagó xongolol dubuk yabtam duuddam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Leaves calli butti wipe hinnay mashhuur num gossip shoo 10 saaca per ayro 7?",
+      "propuesta": "Ku darre caxah kabat dubuk edde saynossam hinnay kulli ayyam 10 saaqatah mashhuur marah sirri warsa TV kanaalitte wagittam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Lying down calli qadaaga lee hinnay jinsi gexsit faxxa kulli waqdi government biiro form kee 1-saaca wait?",
+      "propuesta": "Xiinah innah arcal tan wak dubuk cayso abtam hinnay maxam faxxa kulli waqdi formi kibisseeh notaarí buxal inki saaqat waraaqattih taama abtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "orgaazim geyam 3 saaca hinnay 40 sekond addat gaba kal?",
+      "propuesta": "Orgaazim geytuh 3 saaqat kok beytaam hinnay 40 sekondal gaba kaltam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "butti taatuu hinnay tongue piercing? Maca sabab?",
+      "propuesta": "Ku darrel taatuu abtam hinnay ku arraabal piercing abtam? Macaay sababi?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "lab jinsi exxa taatuu hinnay duma kacanu num migaq taatuu?",
+      "propuesta": "Ku galabal labnah suura taatuu abtam hinnay ku duma kacanu kataysah migaq taatuu abtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Nammay af hinnay nammay gubti duub?",
+      "propuesta": "Namma af leem hinnay namma darreh af leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Donald Trump heeri hinnay Frida Kahlo eyebrows?",
+      "propuesta": "Donald Trumpih amoh xagor leem hinnay Frida Kahloh minin leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "duma kacanu num fooca hinnay duma kacanu num dagara?",
+      "propuesta": "Ku duma kacanu kataysah fooca leem hinnay ku duma kacanu kataysah dagara leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Kulliwaqdi qadaaga lee gexa cuso hinnay cliff-ak fall aba cuso?",
+      "propuesta": "Kulli wakti isi labis addal cayso abeyyo itta innah koh takkem hinnay xeera qale afak gubal raddah tan innah koh takkem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Kulli baar mosquito ku ear xayi xongolo hinnay Baby sharki kulli yabta waqdi background?",
+      "propuesta": "Kulli bar ku aytil kayniiqe xongolo abak xiintam hinnay num kooluk yaba kulli waqdi derrek «Baby Shark» taabbem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "dubuk ginnimteh tan ceelallot yangooroweenim akkek inkih tan walalitte maqna sinni mooraal gaba kaltam faxxintaa?",
+      "propuesta": "Atu isih ginna missilitte dubuk edde xoqoysimak yabtam hinnay kulli walal maqna sinni barittol gaba kaltam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Kulli ayro 10 fitted sheets fold hinnay breakfast addat 10 dry crackers hebelto ucub male?",
+      "propuesta": "Kulli ayró gala amol xabbacaanah yan 10 sarti laftam hinnay saaku maaqol tu ooqobe kal 10 qax kafe biskoot takmem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "barkuma lih xintam faxximta umman laqna hinnay kaqalso moyya lih koo xaafah atu saabun hayta wak?",
+      "propuesta": "Umman laqna le barkuma amol xiintam hinnay saabun isil hayta waqdi koo qayta duushih amo gubal duush abtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Baaxo cabak exile abta hinnay ku mano inkih qariak ma tawqem dooritta?",
+      "propuesta": "Ku baaxok koo yayyaaqeenim hinnay ku manak raqte uddur inkih ku baaxok tawqem duddá waytam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "gaba puppet luk calli yab hinnay silicone jinsi doll calli life kacanu num?",
+      "propuesta": "Ku gabat culusta doollit umman yabtam hinnay silikoonik bicseenih yan maxoh doolli dubuk ku kacanu kataysa takkem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "kulli taamah esserik gacsal daynoser sartan sarittam faxximta hinnay kulli digibih addal clown innal sarittam faxximta?",
+      "propuesta": "Kulli taamah essero kee gacsal daynoserih labis sarittam hinnay kulli digibil sinam yasguule klaawnih labis sarittam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Giant bug moon innah ko xoxxa hinnay iro gexxa kulli waqdi faras gubti duub-ak key gey?",
+      "propuesta": "Kaxxa diidaaleyta alsah innah abadan samah koh acee kal koo kaavimtam hinnay tawqem faxxa kulli adda farasih darreh afak ku qarih mafaatiic yayyaaqam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Robot gaba baxsi aba hinnay robot gaba ummatta butti squeeze aba?",
+      "propuesta": "Uwwayti garaqam caba wayta robotih gaba leem hinnay sinamih darre yibbixe waytam madudda robotih gaba leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "6 cm nose heeri ma xiqta kalaasaanam hinnay Nutella pizza calli okme?",
+      "propuesta": "Ku sanak tawqe 6 cm le, gibdi, abadan iggile wayta inki xagorta leem hinnay piitsa Nutella luk dubuk takmem duuddam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "fooca baxi yabulle dagara meqe kaxxa hinnay fooca meqe kaxxa dagara baxi yabulle?",
+      "propuesta": "Darre celta fooca kee qax bilqa le dagara leem hinnay qax bilqa le fooca kee qax uma dagara leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Trust inki angaaraw excitement hinna hinnay passion inki trust hinna?",
+      "propuesta": "Sitta kaxxam taamanaanaah farci sinni kacanu leem hinnay kaxxa farci luk sitta inkinnah aamine waytaana kacanu leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "Sugar severe allergy hinnay angaral jinsi gexsit severe allergy?",
+      "propuesta": "Sokkarih qax kaxxa alerjii leem hinnay afat maxo abtamih qax kaxxa alerjii leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "kataysitte luk baxi foreplay hinnay grandparents luk amazing foreplay?",
+      "propuesta": "Maxok duma abaanah yan digir ku kataysit luk qax uma yakkeem hinnay ku aboyya kee ku kaxxa-abba luk qax meqe yakkeem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Teeth aracat pubic heeri hinnay pubic heeri aracat teeth?",
+      "propuesta": "Boddinah aracal sirri aracah xagor leem hinnay sirri aracah xagor aracal boddina leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Baby xongolo umri inkih hinnay duma-num xongolo?",
+      "propuesta": "Ku man inkih qunxa awki xongolo leem hinnay ku man inkih idalti xongolo leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Debt le: mafiah lakqo borrow hinnay known num kidnap abee ransom?",
+      "propuesta": "Gacisam koh faxximta abud lito. Maafiyak lakqo abuuduttam hinnay taaxige num qawwalaylat beyteh kaa cabtuh lakqo essertam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 146,
+      "original": "Prison toilets 1 liggida clean hinnay by mistake psychiatric hospitaal 3 alsa?",
+      "propuesta": "Inki liggida casbih cagalah qarwa saynossak taamittam hinnay qellat 3 alsa kas biyakih daktaral koo xabbacaanam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "kacanu num kee ina hinnay abba bodies milaagan; normal gacamih jinsi gexsit inki num luk abta: ina hinnay abba dagara addat kacanu num hinnay kacanu num dagara addat ina hinnay abba?",
+      "propuesta": "Ku kacanu kataysa kee ku inaa kee abbak inki num dagara sittak milaageenih. Sitta fan keenik inki num luk maxxek dubuk gacaanah. Ku inaa kee abbak too numih dagaral yan ku kacanu kataysa luk maxxam hinnay ku kacanu kataysah dagaral yan ku ina hinnay ku abba luk maxxam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "Aki mari jinsi gexsit wagita hinnay aki mari ku jinsi gexsit wagita?",
+      "propuesta": "Maxah yan num wagittam hinnay atu maxxa waqdi num koo wagitam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "ina kee abba jinsi gexsit kulli ayro umri inkih wagita hinnay inki adda ken luk participate?",
+      "propuesta": "Ku man inkih kulli ayró ku ina kee ku abba maxaanah tanin wak ken wagittam hinnay inki adda dubuk ken luk edde cultam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 150,
+      "original": "gaba boxing gloves luk umri inkih hinnay feet swim fins luk?",
+      "propuesta": "Ku man inkih ku gabittel boksih guwaanti leem hinnay ku ibittel giiruh xoqoysiman aqantuh iba leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 151,
+      "original": "‘1984’ society addat daffeyta hinnay total anarchy?",
+      "propuesta": "«1984» kitaabal yan ayyuntal dabqam hinnay isi amol amri aba num kaadu sinni baadal dabqam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "jinsi filim male world hinnay annual Purge le world?",
+      "propuesta": "Porno sinni baadal dabqam hinnay kulli liggida inki adda «The Purge» edde takke baadal dabqam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "Raqqa kulli subxi qay hinnay bladder/bowel control baysa?",
+      "propuesta": "Xinik ugutta kulli waqdi qay abtam hinnay cayso kee gudaaqe tibbixem duddá waytam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 154,
+      "original": "Boiling tea qusba laptop amol hinnay genitals amol?",
+      "propuesta": "Facah yan shaahih finjaal qellisite! Ku qusba kombiyuutar amol radam faxxa hinnay ku sirri aracal?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    111
+    "verdades",
+    0
   ]
 }
 ```
