@@ -361,6 +361,22 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [44/48] «Ku namma cusul kuttam duddá waytam hinnay kulli num Nazi salaamal salaamtam?» Contrastar el verbo para doblar los codos y la naturalidad de la denominación del saludo nazi.
 - [48/52] «Abadan alkool ooqobe waytam hinnay ku man inkih taamah kulli interviyu fan macsu luk tamaatem?» Revisar el préstamo para entrevista laboral.
 
+### V1 · game_data_aa.json · preferencias · ios 52–80 y non_ios 56–86
+
+Índices iOS / non_ios. Se ha conservado la mecánica de los dilemas temporales. En la pregunta sobre el campeonato se prioriza el efecto sobre el jugador frente a una selección extranjera arbitraria.
+
+- [52/56] «Kiraak kak buureh yan aracal cirfak irba ku ibal tabtam hinnay inki ayyam sinam idini kal culteh tan qari addal sugtam?» Confirmar el nombre de la jeringuilla y la alusión a una montaña de crack.
+- [53/57] «10 daqiiqatal 8 saaqat xiintam duuddam, immay ugutta kulli waqdi 30 daqiiqah «Anu furum busa makiina kinniyo!» axcuk seectam hinnay xin koh abadan faxxime kalah kulli ayró 2 saaqat labis elle haan manikiini innah angayye kal sooltam?» Comprobar el giro para la tostadora y el préstamo para el maniquí. La segunda duración sigue siendo de treinta minutos.
+- [55/59] «Kulli ayró inki adda wakti 5 daqiiqa derre fan gacissam duuddam, immay ciggiila 24 saaqat dorrahi koo kataatam hinnay kulli ayró 5 daqiiqa wakti soolisam duuddam, immay toh abta waqdi ku dagarak xagor inkih radam?» Validar dorrahi para la gallina que persigue al jugador y la expresión para rebobinar el tiempo.
+- [57/61] «Qari addal culta kulli waqdi sirkih muuziqa taabbem hinnay tawqe kulli waqdi addal yan mari inkih «Nagay nen cabte!» axcuk gaba yabbixeenim?» Verificar que el aplauso suene a alivio por la salida.
+- [59/63] «Ku baaxoh kubbih butta gool abta kulli waqdi kok inkihik xayi num ku qoxol koo kaxxam xagám hinnay atu kicinta butta baadih kooba elle geyte ayró, ellecaboh daqiiqal qaduwwi butta kooba kaak betteh sugtem?» Sin selección común al bloque, se imagina que el rival arrebata en el último minuto un título mundial al equipo preferido. Confirmar el contrafactual y la intensidad de la bofetada.
+- [61/65] «Ku qarik tawqe kulli waqdi sinam koo yibbixeenih sitta kataatak digra marih gexsitil koo culusaanam hinnay kulli saaku «YMCA» gadal xinik uguttam?» La conga se describe como baile en fila. Verificar el reconocimiento de YMCA como canción festiva compartida.
+- [62/66] «Ku taamah saqal cagalah qari fan gexa kulli waqdi kaat gexxeh kaalluk yabtam hinnay kay sumo giclok lakal kay daaypar milaagtam ku taama takkem?» Confirmar el préstamo para pañal y el contexto de la conversación en el baño.
+- [70/74] «Lee dubuk taaqabem duuddam hinnay taaqabe kulli im addal inki ximmó cayso tanim?» Comprobar ximmó como gota, frente a la interpretación de lágrima.
+- [71/75] «Shaarki koo weeraraah giiruh edde xoqoysiman xeer foómo dubuk isik dacristam hinnay dubbi koo weeraraah lee luk sugta baloonitte dubuk isik dacristam?» Contrastar las denominaciones del tiburón, el oso y el flotador de espuma.
+- [77/82] «Ku ina atu edde naharsi arac le maxoh qisitte tuktubem hinnay ku kacanu kataysah ina kee abba maaqo elle yakmeenih yan qaril labis male atu edde tan riigime suura hayaanam?» Verificar si se distingue con claridad un retrato pintado de una fotografía.
+- [-/84] «Ku inkihik kicinta kataysa ku kacanu kataysa kee ku inah hinnay ku abbah luk sittin sidoc maxo abam hinnay sin nammay ittal qimbisse shirkatal koo gaadeh lakqo inkih kok baysam?» Verificar que se entienda que solo participa uno de los progenitores.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -412,7 +428,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "preferencias": [
         [
           0,
-          51
+          80
         ]
       ]
     },
@@ -450,7 +466,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "preferencias": [
         [
           0,
-          55
+          86
         ]
       ]
     }
@@ -16345,12 +16361,432 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 55,
       "original": "40°C addat 1 liggida hinnay -10°C addat 1 liggida?",
       "propuesta": "Inki liggida inkih 40 °C addal sugtam hinnay -10 °C addal sugtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Drug arac addat syringe amol xaggita hinnay occupied abandoned building addat 1 ayro 7 daffeyta?",
+      "propuesta": "Kiraak kak buureh yan aracal cirfak irba ku ibal tabtam hinnay inki ayyam sinam idini kal culteh tan qari addal sugtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Atu tabna minitit bacra saaqat xintam tayse, takkay immay \"Anu tooster kinniyo!\" non-stop ciggilta soddom minitih addat, hinnay inkinnah xiinam mafaxximta, takkay immay dirab uxih mannequin innah namma saaqatah kulli ayro?",
+      "propuesta": "10 daqiiqatal 8 saaqat xiintam duuddam, immay ugutta kulli waqdi 30 daqiiqah «Anu furum busa makiina kinniyo!» axcuk seectam hinnay xin koh abadan faxxime kalah kulli ayró 2 saaqat labis elle haan manikiini innah angayye kal sooltam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Atu faxxa wak ambulle waytam duddah, takkay immay ku sartan uxih yanbulle, hinnay gidaar addat gexxam duddah, takkay immay toh abta wak alarm xongolo abta?",
+      "propuesta": "Faxxa waqdi qellittam duuddam, immay ku labis yumbullem hinnay gidaarak taturram duuddam, immay kulli adda alaaram seecam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Ayrol inki adda koona minitih addat wakti fanah gexaanam duudaanam, laakin 24 saaqatih addat dorrahih addat gexaanam duudaanam, hinnay ayrol koona minitih addat wakti soolisaanam duudaanam, laakin inkih tan dagor lih gexaanam duudaanam?",
+      "propuesta": "Kulli ayró inki adda wakti 5 daqiiqa derre fan gacissam duuddam, immay ciggiila 24 saaqat dorrahi koo kataatam hinnay kulli ayró 5 daqiiqa wakti soolisam duuddam, immay toh abta waqdi ku dagarak xagor inkih radam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Haadaanam duudaanam, takkay immay dubuk num gexah yan sissikaane, hinnay teleport abaanam duudaanam, takkay immay umman way dorrahih sartan lem celta?",
+      "propuesta": "Gexah yan numih sissikaaneel dubuk haaddam duuddam hinnay faxxa aracal inki waktil tambullem duuddam, immay kulli adda dorrahih labis luk tamaatem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "too umman uddur atu footima fan cultaah sarkis gad digra hinnay too umman uddur atu cabta umman num xayyoowe cato luk gaba yaagure?",
+      "propuesta": "Qari addal culta kulli waqdi sirkih muuziqa taabbem hinnay tawqe kulli waqdi addal yan mari inkih «Nagay nen cabte!» axcuk gaba yabbixeenim?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "too kulli uddur atu danittam isi caara kala radda hinnay too kulli uddur atu yawn atu reytah innal kaayta?",
+      "propuesta": "Kulli «atshuu!» itta waqdi ku sirwaal radam hinnay xin koh yemeeteh af kaxxam fakta kulli waqdi reytah innah seectam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Ku taageerta kubbih abal koox goal aba kulli waqdi xayi num ko kaxxa qangara aba hinnay Messi Brazil addat yoobokee Brazil 2010 World Cup yaysi abte duunya?",
+      "propuesta": "Ku baaxoh kubbih butta gool abta kulli waqdi kok inkihik xayi num ku qoxol koo kaxxam xagám hinnay atu kicinta butta baadih kooba elle geyte ayró, ellecaboh daqiiqal qaduwwi butta kooba kaak betteh sugtem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Ku farriima app farriima kulli tiya kacanu num fan copy gexa hinnay hamster kulli ayro ku nasiib dooro?",
+      "propuesta": "WhatsAppil rubta kulli farriimak inki koppi ku kacanu kataysah gexam hinnay kulli ayró hamstar «Asaaku meqe ayró koh yakke hinnay uma ayró?» axcuk koh dooram?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Iro gexxa kulli waqdi strangers conga jumla fan ko xiqsiisan hinnay kulli subxi YMCA luk raqta?",
+      "propuesta": "Ku qarik tawqe kulli waqdi sinam koo yibbixeenih sitta kataatak digra marih gexsitil koo culusaanam hinnay kulli saaku «YMCA» gadal xinik uguttam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "taamah amoh yan num qadaaga gexa kulli waqdi luk gexxee yab hinnay sumo wrestler diaper milaaga?",
+      "propuesta": "Ku taamah saqal cagalah qari fan gexa kulli waqdi kaat gexxeh kaalluk yabtam hinnay kay sumo giclok lakal kay daaypar milaagtam ku taama takkem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "1 liggida xongolo farriima kulli tiya 10+ daqiiqa hinnay kulli ayro 7 duma kacanu num kee qusba kacanu num suura wagita?",
+      "propuesta": "Inki liggidah ku fan tamaate kulli xongoloh farriima 10 daqiiqak dagah gexam hinnay kulli ayyam ku duma kacanu kataysa isi qusba kataysa luk yan suura tablam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Horn block addat ciggiila amo of government religious extremist hinnay ku taageerta national kubbih abal koox abadan World Cup ma cula?",
+      "propuesta": "Ku baaxoh ciggiila preezidenti diinih addal caddok tatre num yakkeem hinnay ku baaxoh kubbih butta baadih koobah abadan qagittak cule waam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "World entertainment buxa-shopping calli hinnay ummatta arac arac kulli tiya hevi metal inki xongolo?",
+      "propuesta": "Baadal abaanaah edde ruftaanam TVl duyye elle xaaman barnaamij dubuk takkem hinnay ummattah aracitte inkih heavy metal muuziqa inkihik kaxxa xongolol umman digirtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "20 kg daroogi ku suitcase addat geyta hinnay dead dagara ku makiina trunk addat?",
+      "propuesta": "Ku safarah santat 20 kg daroogi geyaanam hinnay ku makiinah darrel duyye elle haan aracal rabe numih dagara geyaanam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Mari atu numoyta yaamine hinnay mari atu qama addat xaylo yaamine?",
+      "propuesta": "«Atu kas sinni num kinniito» yaan ware darrem hinnay «Atu qax uma innal maxxa» yaan ware darrem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Louvre ku kacanu/jinsi gexsit life inkih exhibition aba hinnay garbage truck addat 1 alsa iraqta?",
+      "propuesta": "Louvre muuziyeemil ku kacanu ayyaamak inkih baxxaqsa suuraati sinamah yumbulleem hinnay almo gaaboysa kaamiyoon addal inki alsa xiintam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Kulliwaqdi caysay queue dooro hinnay qadaaga faxxa kulli waqdi occupied?",
+      "propuesta": "Kulli adda inkihik sissikaane dago le mootarrih gita hinnay sinamih saf doortam hinnay cagalah qari fan gexam faxxa kulli waqdi num addal geytam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "Lee calli ooqob hinnay ucub kulli tiya urine drop le?",
+      "propuesta": "Lee dubuk taaqabem duuddam hinnay taaqabe kulli im addal inki ximmó cayso tanim?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "sharki attack, pool noodle calli defence hinnay bear attack, lee balloons calli?",
+      "propuesta": "Shaarki koo weeraraah giiruh edde xoqoysiman xeer foómo dubuk isik dacristam hinnay dubbi koo weeraraah lee luk sugta baloonitte dubuk isik dacristam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Num ko amol qadaaga lee aba hinnay ko amol qay?",
+      "propuesta": "Num ku amol cayso abam hinnay ku amol qay abam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Kulli taama day lakal kacanu num complaint list dheer obba hinnay angaral jinsi gexsit kulli waqdi xaylo, pain fan?",
+      "propuesta": "Kulli ayró taamaak tamaate waqdi ku kacanu kataysa koo daffeyseeh isi ixxica inkih koo yabsiisam hinnay afal maxo koh abaanah yanin kulli waqdi qax uma innal abaanah koo biyaakam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "too qunxa urri inkih koo fan esces kee weeqak qimbisen hinnay too inkih tan idoola koo hoxah numuk teynay lakqo keenih abuuduseh?",
+      "propuesta": "Qunxa xaylo inkih koo fan feera gacisseh weeqam qimbissam hinnay idoola inkih atu lakqo keenik abuudutte num tekkem koo akkalaanah yaninim?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "World inkih flat Earth yaamine hinnay kulli num af faki chew aba?",
+      "propuesta": "Sinam inkih «Ardi galbabbaqini» yaanam hinnay kulli num isi af fakak maaqo cakkam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Qadaaga abta kulli waqdi farriima app telefoon mari notifikaashan geya hinnay jinsi gexsit kulli waqdi?",
+      "propuesta": "Ku WhatsAppil yan mari inkih gudaaqe abta kulli waqdi farmo geyaanam hinnay maxxa kulli waqdi farmo geyaanam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Ku ina erotic ware ku main character luk uktuba hinnay kacanu num buxammara dining qari exxa addat ku labis male portrait cakka?",
+      "propuesta": "Ku ina atu edde naharsi arac le maxoh qisitte tuktubem hinnay ku kacanu kataysah ina kee abba maaqo elle yakmeenih yan qaril labis male atu edde tan riigime suura hayaanam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Ku ina leash luk ko gexxissa hinnay kulli ayro ko qimba?",
+      "propuesta": "Ku ina akattat koo xabbacseh koo gexsiissam hinnay umman isi gabittel koo beytam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Ko xiqsita duma kacanu num cusub taamah amoh yan num takke hinnay madrasa addat atu bully abte num taamah amoh yan num takkee ko xiqsita?",
+      "propuesta": "Ku qusba taamah saqal koo necba ku duma kacanu kataysa yakkeem hinnay iskoolil atu umman taqabisak sugte num yakkeem? Tah kaadu koo necbah!"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "kacanu num jinsi gexsit waqdi caba hinnay ko fan qangara xaylo kaxxa yace?",
+      "propuesta": "Ku kacanu kataysa maxoh waqdi weeqam hinnay koo qaytam? Qayto iyye waqdi QAX UMA qayto iyya!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Drug arac addat syringe amol xaggita hinnay occupied abandoned building addat 1 ayro 7 daffeyta?",
+      "propuesta": "Kiraak kak buureh yan aracal cirfak irba ku ibal tabtam hinnay inki ayyam sinam idini kal culteh tan qari addal sugtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Atu tabna minitit bacra saaqat xintam tayse, takkay immay \"Anu tooster kinniyo!\" non-stop ciggilta soddom minitih addat, hinnay inkinnah xiinam mafaxximta, takkay immay dirab uxih mannequin innah namma saaqatah kulli ayro?",
+      "propuesta": "10 daqiiqatal 8 saaqat xiintam duuddam, immay ugutta kulli waqdi 30 daqiiqah «Anu furum busa makiina kinniyo!» axcuk seectam hinnay xin koh abadan faxxime kalah kulli ayró 2 saaqat labis elle haan manikiini innah angayye kal sooltam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Atu faxxa wak ambulle waytam duddah, takkay immay ku sartan uxih yanbulle, hinnay gidaar addat gexxam duddah, takkay immay toh abta wak alarm xongolo abta?",
+      "propuesta": "Faxxa waqdi qellittam duuddam, immay ku labis yumbullem hinnay gidaarak taturram duuddam, immay kulli adda alaaram seecam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Ayrol inki adda koona minitih addat wakti fanah gexaanam duudaanam, laakin 24 saaqatih addat dorrahih addat gexaanam duudaanam, hinnay ayrol koona minitih addat wakti soolisaanam duudaanam, laakin inkih tan dagor lih gexaanam duudaanam?",
+      "propuesta": "Kulli ayró inki adda wakti 5 daqiiqa derre fan gacissam duuddam, immay ciggiila 24 saaqat dorrahi koo kataatam hinnay kulli ayró 5 daqiiqa wakti soolisam duuddam, immay toh abta waqdi ku dagarak xagor inkih radam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Haadaanam duudaanam, takkay immay dubuk num gexah yan sissikaane, hinnay teleport abaanam duudaanam, takkay immay umman way dorrahih sartan lem celta?",
+      "propuesta": "Gexah yan numih sissikaaneel dubuk haaddam duuddam hinnay faxxa aracal inki waktil tambullem duuddam, immay kulli adda dorrahih labis luk tamaatem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "too umman uddur atu footima fan cultaah sarkis gad digra hinnay too umman uddur atu cabta umman num xayyoowe cato luk gaba yaagure?",
+      "propuesta": "Qari addal culta kulli waqdi sirkih muuziqa taabbem hinnay tawqe kulli waqdi addal yan mari inkih «Nagay nen cabte!» axcuk gaba yabbixeenim?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "too kulli uddur atu danittam isi caara kala radda hinnay too kulli uddur atu yawn atu reytah innal kaayta?",
+      "propuesta": "Kulli «atshuu!» itta waqdi ku sirwaal radam hinnay xin koh yemeeteh af kaxxam fakta kulli waqdi reytah innah seectam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Ku taageerta kubbih abal koox goal aba kulli waqdi xayi num ko kaxxa qangara aba hinnay Messi Brazil addat yoobokee Brazil 2010 World Cup yaysi abte duunya?",
+      "propuesta": "Ku baaxoh kubbih butta gool abta kulli waqdi kok inkihik xayi num ku qoxol koo kaxxam xagám hinnay atu kicinta butta baadih kooba elle geyte ayró, ellecaboh daqiiqal qaduwwi butta kooba kaak betteh sugtem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Ku farriima app farriima kulli tiya kacanu num fan copy gexa hinnay hamster kulli ayro ku nasiib dooro?",
+      "propuesta": "WhatsAppil rubta kulli farriimak inki koppi ku kacanu kataysah gexam hinnay kulli ayró hamstar «Asaaku meqe ayró koh yakke hinnay uma ayró?» axcuk koh dooram?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Iro gexxa kulli waqdi strangers conga jumla fan ko xiqsiisan hinnay kulli subxi YMCA luk raqta?",
+      "propuesta": "Ku qarik tawqe kulli waqdi sinam koo yibbixeenih sitta kataatak digra marih gexsitil koo culusaanam hinnay kulli saaku «YMCA» gadal xinik uguttam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "taamah amoh yan num qadaaga gexa kulli waqdi luk gexxee yab hinnay sumo wrestler diaper milaaga?",
+      "propuesta": "Ku taamah saqal cagalah qari fan gexa kulli waqdi kaat gexxeh kaalluk yabtam hinnay kay sumo giclok lakal kay daaypar milaagtam ku taama takkem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "1 liggida xongolo farriima kulli tiya 10+ daqiiqa hinnay kulli ayro 7 duma kacanu num kee qusba kacanu num suura wagita?",
+      "propuesta": "Inki liggidah ku fan tamaate kulli xongoloh farriima 10 daqiiqak dagah gexam hinnay kulli ayyam ku duma kacanu kataysa isi qusba kataysa luk yan suura tablam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Horn block addat ciggiila amo of government religious extremist hinnay ku taageerta national kubbih abal koox abadan World Cup ma cula?",
+      "propuesta": "Ku baaxoh ciggiila preezidenti diinih addal caddok tatre num yakkeem hinnay ku baaxoh kubbih butta baadih koobah abadan qagittak cule waam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "World entertainment buxa-shopping calli hinnay ummatta arac arac kulli tiya hevi metal inki xongolo?",
+      "propuesta": "Baadal abaanaah edde ruftaanam TVl duyye elle xaaman barnaamij dubuk takkem hinnay ummattah aracitte inkih heavy metal muuziqa inkihik kaxxa xongolol umman digirtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "20 kg daroogi ku suitcase addat geyta hinnay dead dagara ku makiina trunk addat?",
+      "propuesta": "Ku safarah santat 20 kg daroogi geyaanam hinnay ku makiinah darrel duyye elle haan aracal rabe numih dagara geyaanam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Mari atu numoyta yaamine hinnay mari atu qama addat xaylo yaamine?",
+      "propuesta": "«Atu kas sinni num kinniito» yaan ware darrem hinnay «Atu qax uma innal maxxa» yaan ware darrem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Louvre ku kacanu/jinsi gexsit life inkih exhibition aba hinnay garbage truck addat 1 alsa iraqta?",
+      "propuesta": "Louvre muuziyeemil ku kacanu ayyaamak inkih baxxaqsa suuraati sinamah yumbulleem hinnay almo gaaboysa kaamiyoon addal inki alsa xiintam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Kulliwaqdi caysay queue dooro hinnay qadaaga faxxa kulli waqdi occupied?",
+      "propuesta": "Kulli adda inkihik sissikaane dago le mootarrih gita hinnay sinamih saf doortam hinnay cagalah qari fan gexam faxxa kulli waqdi num addal geytam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Lee calli ooqob hinnay ucub kulli tiya urine drop le?",
+      "propuesta": "Lee dubuk taaqabem duuddam hinnay taaqabe kulli im addal inki ximmó cayso tanim?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "sharki attack, pool noodle calli defence hinnay bear attack, lee balloons calli?",
+      "propuesta": "Shaarki koo weeraraah giiruh edde xoqoysiman xeer foómo dubuk isik dacristam hinnay dubbi koo weeraraah lee luk sugta baloonitte dubuk isik dacristam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Num ko amol qadaaga lee aba hinnay ko amol qay?",
+      "propuesta": "Num ku amol cayso abam hinnay ku amol qay abam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Kulli taama day lakal kacanu num complaint list dheer obba hinnay angaral jinsi gexsit kulli waqdi xaylo, pain fan?",
+      "propuesta": "Kulli ayró taamaak tamaate waqdi ku kacanu kataysa koo daffeyseeh isi ixxica inkih koo yabsiisam hinnay afal maxo koh abaanah yanin kulli waqdi qax uma innal abaanah koo biyaakam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "too qunxa urri inkih koo fan esces kee weeqak qimbisen hinnay too inkih tan idoola koo hoxah numuk teynay lakqo keenih abuuduseh?",
+      "propuesta": "Qunxa xaylo inkih koo fan feera gacisseh weeqam qimbissam hinnay idoola inkih atu lakqo keenik abuudutte num tekkem koo akkalaanah yaninim?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "World inkih flat Earth yaamine hinnay kulli num af faki chew aba?",
+      "propuesta": "Sinam inkih «Ardi galbabbaqini» yaanam hinnay kulli num isi af fakak maaqo cakkam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Qadaaga abta kulli waqdi farriima app telefoon mari notifikaashan geya hinnay jinsi gexsit kulli waqdi?",
+      "propuesta": "Ku WhatsAppil yan mari inkih gudaaqe abta kulli waqdi farmo geyaanam hinnay maxxa kulli waqdi farmo geyaanam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Ku xaylo jinsi filim filim num takke hinnay ku xaylo fan atu jinsi filim filim num sugte yaanam yace?",
+      "propuesta": "Ku baxa pornó filmittel qax mashhuur yakkeem hinnay «Anu duma pornó filmittel mashhuur suge» kaak ittam koh faxximtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Ku ina erotic ware ku main character luk uktuba hinnay kacanu num buxammara dining qari exxa addat ku labis male portrait cakka?",
+      "propuesta": "Ku ina atu edde naharsi arac le maxoh qisitte tuktubem hinnay ku kacanu kataysah ina kee abba maaqo elle yakmeenih yan qaril labis male atu edde tan riigime suura hayaanam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Ku ina leash luk ko gexxissa hinnay kulli ayro ko qimba?",
+      "propuesta": "Ku ina akattat koo xabbacseh koo gexsiissam hinnay umman isi gabittel koo beytam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "meqe kaxxa kataysa ku kacanu num kee ku ina hinnay abba inki luk sidoc jinsi gexsit aba hinnay ken company scam abee ku lakqo inkih baysa?",
+      "propuesta": "Ku inkihik kicinta kataysa ku kacanu kataysa kee ku inah hinnay ku abbah luk sittin sidoc maxo abam hinnay sin nammay ittal qimbisse shirkatal koo gaadeh lakqo inkih kok baysam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Ko xiqsita duma kacanu num cusub taamah amoh yan num takke hinnay madrasa addat atu bully abte num taamah amoh yan num takkee ko xiqsita?",
+      "propuesta": "Ku qusba taamah saqal koo necba ku duma kacanu kataysa yakkeem hinnay iskoolil atu umman taqabisak sugte num yakkeem? Tah kaadu koo necbah!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "kacanu num jinsi gexsit waqdi caba hinnay ko fan qangara xaylo kaxxa yace?",
+      "propuesta": "Ku kacanu kataysa maxoh waqdi weeqam hinnay koo qaytam? Qayto iyye waqdi QAX UMA qayto iyya!"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    52
+    81
   ]
 }
 ```
