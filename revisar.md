@@ -531,6 +531,19 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [106/-] ««Nangaarawnaa?» axcuk iyyah DM rubtam butta dooray.» Comprobar la formulación de la invitación informal por mensaje directo, también en non_ios[119].
 - [108/-] «Butta atu aaxige wayta maaqo koh bicisay. Ku intitte xabbac, sanak maca kinnim taaxigem gibbat.» El alimento se reconoce por el olor. Confirmar el giro con san. La otra versión exige identificar una bebida con los ojos vendados.
 
+### V1 · game_data_aa.json · retos · ios 109–129 y non_ios 123–145
+
+Índices iOS / non_ios. En la solicitud de Instagram, iOS elige quién imita y non_ios reparte los tragos. Se ha contrastado la conjugación de [wee](https://en.wiktionary.org/wiki/wee#Afar).
+
+- [109/123] «Ku migdal yan num loowo dooray, ku gural yan num fidel dooray. Ku telefonih migaaqitte fak, tama fidel gorris. Ku migdal yan num doore loowo gide gubal loow. Elle guffu hayte numuh «Qaril anu dubuh an. Tamaateeh?» axcuk rub.» Verificar que se entienda que se cuenta hacia abajo desde la letra elegida antes de enviar el mensaje.
+- [111/-] «Aka digirta mari 2 kee #### fan sittak amol haytam duudan uwwayti dooray. Ku af dubuk edde xoqoysimak sittak amol hay, xeera burji bicis.» Contrastar la expresión para formar una torre apilando objetos también en non_ios[125].
+- [120/-] «---- doorita numuh «A bar namma num luk ittal maxeyyo akkale» axcuk rub. Tohuk lakal «Ay! Aka numuh rubam faxee!» axcuk kaah rub.» Revisar el tono del segundo mensaje, una rectificación fingida, también en non_ios[134].
+- [121/-] «WhatsAppil sidoc haytoh numuh «Maxnaa?» axcuk farriima rub.» Verificar el registro de la proposición directa en las dos versiones.
+- [-/136] «Aka digirta mari doore sirri Instagram akawunt kataatuh essero rub. Abal gaba kalek afal koo oggolek 3 adda uqubaanaam digirta marah baxsa.» Contrastar que baxsa se entienda como repartir tres tragos entre los jugadores y no beberlos.
+- [124/-] «Ku baguk ufuy afak yayyaaqak ku migaq inxic.» La expresión para eructar el nombre se describe por el aire que sale del estómago. Verificarla en ambas versiones.
+- [127/-] «Ku duma kacanu kataysah «Koo waah» axcuk rub.» Confirmar que koo waah exprese echar de menos en el contexto de la expareja, también en non_ios[142].
+- [128/-] «Ku duma kacanu kataysah «Kalaamiidiya liyo» axcuk rub.» Verificar la grafía del nombre de la infección en las dos plataformas.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -594,7 +607,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "retos": [
         [
           0,
-          108
+          129
         ]
       ]
     },
@@ -644,7 +657,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "retos": [
         [
           0,
-          122
+          145
         ]
       ]
     }
@@ -22055,12 +22068,320 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 122,
       "original": "Koox qariib inki-adda miksi miksi aba. inti cover, maca kinni doorita ab; baxi inkih ooqob.",
       "propuesta": "Butta atu aaxige wayta qunxa kaas koh bicisay. Ku intitte sarot xabbac, maca kinnim takkel. Qellitteek ku kaas inkih uqub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "Ku migdal num number dooro, ku gurral num letter dooro. telefoon mari fanta, tama letter gey, number inna count abee ‘qari addat anu calli. Gexxa?’ rub.",
+      "propuesta": "Ku migdal yan num loowo dooray, ku gural yan num fidel dooray. Ku telefonih migaaqitte fak, tama fidel gorris. Ku migdal yan num doore loowo gide gubal loow. Elle guffu hayte numuh «Qaril anu dubuh an. Tamaateeh?» axcuk rub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "Aki mari viidiyoo dooran. Laugh male inkih wagittek usun ooqoban; yaskek atu ooqob.",
+      "propuesta": "Aka digirta mari viidiyo dooray. Usuule kal inkih wagittam gibbat."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "Aki mari 2 kee #### fan stackable shayitte dooran. af calli tower ab. Ma duuddek ooqob.",
+      "propuesta": "Aka digirta mari 2 kee #### fan sittak amol haytam duudan uwwayti dooray. Ku af dubuk edde xoqoysimak sittak amol hay, xeera burji bicis."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "Aki mari ku jinsi xiqsisa nickname dooran. Abal gaba kalta fanah tama migaq.",
+      "propuesta": "Aka digirta mari maxo faxsiisa migaq koh dooray. Awayak lakal tama migaaqal koo seecaanam faxximta."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Nammay num dooro, atu luk three-gita bosis aba.",
+      "propuesta": "Namma num door. Sin sidoc inki adda sitta fuguta."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "Nammay num dooro, itta fugutan. waace aba num ooqob.",
+      "propuesta": "Namma num door. Nammay sitta fugutay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 115,
+      "original": "abal num inki dooro, ku labis inki kalaasis, hinnak 3 adda ooqob.",
+      "propuesta": "Digirta marak num door, inki labis kok yayyaaqay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "abal num inki dooro, ciggiila 2 dawra ku aracat ooqob hinnay qaxxam aba.",
+      "propuesta": "Digirta marak inki num door. 2 dawrah ku aracal ku aqakkanitte abay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "gada qimbis. ---- continue abtam faxximta. Ma yaaxigek 3 adda ooqob.",
+      "propuesta": "Gad axcuk qimbis. ---- atu cabte aracat kaak ciggiilisay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "suura qari ciggiila 3 suura yaysiise",
+      "propuesta": "Ku telefonih suuraarak ellecaboh 3 suura neeh uybulluy."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Ku gubbi labis kulli numuh yaysiise.",
+      "propuesta": "Ku addah labis neeh uybulluy."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "---- doorita num fan ‘Caawa sidoc jinsi gexsit abam takkale’ rub, tokke ‘baxi send’ rub; hinnak 3 adda ooqob.",
+      "propuesta": "---- doorita numuh «A bar namma num luk ittal maxeyyo akkale» axcuk rub. Tohuk lakal «Ay! Aka numuh rubam faxee!» axcuk kaah rub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "farriima app addat 3 haytoh num fan jinsi gexsit elle esser farriima rub",
+      "propuesta": "WhatsAppil sidoc haytoh numuh «Maxnaa?» axcuk farriima rub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Aki abal mari dooran sirrile social media akawunt fan ciggiil essero. Abal gaba kalta naharat qabul abek 3 adda ooqob ucuy.",
+      "propuesta": "Aka digirta mari doore sirri Instagram akawunt kataatuh essero rub. Abal gaba kalek afal koo oggolek num celisah yan digirta num door."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "duma kacanu num fan selfie rub",
+      "propuesta": "Ku duma kacanu kataysah inki selfi rub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Ku migaq burpi luk yace",
+      "propuesta": "Ku baguk ufuy afak yayyaaqak ku migaq inxic."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "abal num inki dooro, ittak wedding act ab",
+      "propuesta": "Buttak inki num door. Sin nammay sittin digib abtaana innah digira."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 126,
+      "original": "buxammara koox fan ‘Grandparents takkem xayi’ rub.",
+      "propuesta": "Ku buxah marih guruppul «Aboyya kee kaxxa-abba takkeenitoh!» axcuk uktub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "duma kacanu num fan ‘ko miss abta’ rub",
+      "propuesta": "Ku duma kacanu kataysah «Koo waah» axcuk rub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "duma kacanu num fan ‘Chlamydia leyo’ rub",
+      "propuesta": "Ku duma kacanu kataysah «Kalaamiidiya liyo» axcuk rub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 129,
+      "original": "Ko jinsi ware nummah ko tekke exce",
+      "propuesta": "Maxoh waqdi nummah koh tekke inki missila neeh waris."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Ku migdal num number dooro, ku gurral num letter dooro. telefoon mari fanta, tama letter gey, number inna count abee ‘qari addat anu calli. Gexxa?’ rub.",
+      "propuesta": "Ku migdal yan num loowo dooray, ku gural yan num fidel dooray. Ku telefonih migaaqitte fak, tama fidel gorris. Ku migdal yan num doore loowo gide gubal loow. Elle guffu hayte numuh «Qaril anu dubuh an. Tamaateeh?» axcuk rub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Aki mari viidiyoo dooran. Laugh male inkih wagittek usun ooqoban; yaskek atu ooqob.",
+      "propuesta": "Aka digirta mari viidiyo dooray. Usuule kal inkih wagittek kalah yan mari inkih uqubay. Tasuuleek atu uqub!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Aki mari 2 kee #### fan stackable shayitte dooran. af calli tower ab. Ma duuddek ooqob.",
+      "propuesta": "Aka digirta mari 2 kee #### fan sittak amol haytam duudan uwwayti dooray. Ku af dubuk edde xoqoysimak sittak amol hay, xeera burji bicis. Duddu waytek uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 126,
+      "original": "Aki mari ku jinsi xiqsisa nickname dooran. Abal gaba kalta fanah tama migaq.",
+      "propuesta": "Aka digirta mari maxo faxsiisa migaq koh dooray. Awayak lakal tama migaaqal koo seecaanam faxximta."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Nammay num dooro, atu luk three-gita bosis aba.",
+      "propuesta": "Namma num door. Sin sidoc inki adda sitta fuguta."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Nammay num dooro, itta fugutan. waace aba num ooqob.",
+      "propuesta": "Namma num door. Nammay sitta fugutay. Cine num uqubay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 129,
+      "original": "abal num inki dooro, ku labis inki kalaasis, hinnak 3 adda ooqob.",
+      "propuesta": "Digirta marak num door, inki labis kok yayyaaqay, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "abal num inki dooro, ciggiila 2 dawra ku aracat ooqob hinnay qaxxam aba.",
+      "propuesta": "Digirta marak inki num door. 2 dawrah ku aracal uqubay hinnay ku aqakkanitte abay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "gada qimbis. ---- continue abtam faxximta. Ma yaaxigek 3 adda ooqob.",
+      "propuesta": "Gad axcuk qimbis. ---- atu cabte aracat kaak ciggiilisay. Gad yaaxige week 3 adda uqubay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "suura qari ciggiila 3 suura yaysiise hinnay 3 adda ooqob.",
+      "propuesta": "Ku telefonih suuraarak ellecaboh 3 suura neeh uybulluy, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Ku gubbi labis kulli numuh yaysiise.",
+      "propuesta": "Ku addah labis neeh uybulluy."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "---- doorita num fan ‘Caawa sidoc jinsi gexsit abam takkale’ rub, tokke ‘baxi send’ rub; hinnak 3 adda ooqob.",
+      "propuesta": "---- doorita numuh «A bar namma num luk ittal maxeyyo akkale» axcuk rub. Tohuk lakal «Ay! Aka numuh rubam faxee!» axcuk kaah rub, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "farriima app addat 3 haytoh num fan jinsi gexsit elle esser farriima rub, hinnay 3 adda ooqob.",
+      "propuesta": "WhatsAppil sidoc haytoh numuh «Maxnaa?» axcuk farriima rub, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Aki abal mari dooran sirrile social media akawunt fan ciggiil essero. Abal gaba kalta naharat qabul abek 3 adda ooqob ucuy.",
+      "propuesta": "Aka digirta mari doore sirri Instagram akawunt kataatuh essero rub. Abal gaba kalek afal koo oggolek 3 adda uqubaanaam digirta marah baxsa."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "duma kacanu num fan selfie rub hinnay 3 adda ooqob.",
+      "propuesta": "Ku duma kacanu kataysah inki selfi rub, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Ku migaq burpi luk yace hinnay 2 adda ooqob.",
+      "propuesta": "Ku baguk ufuy afak yayyaaqak ku migaq inxic, kalah 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "shay inki dooro, jinsi xiqsisa innah elle daansi ab hinnay 3 adda ooqob.",
+      "propuesta": "Inki uwwayti door, tet xoqoysimak maxo faxsiisa innal digir, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "abal num inki dooro, ittak wedding act ab hinnay 3 adda ooqob.",
+      "propuesta": "Buttak inki num door. Sin nammay sittin digib abtaana innah digira, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 141,
+      "original": "buxammara koox fan ‘Grandparents takkem xayi’ rub.",
+      "propuesta": "Ku buxah marih guruppul «Aboyya kee kaxxa-abba takkeenitoh!» axcuk uktub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "duma kacanu num fan ‘ko miss abta’ rub hinnay 3 adda ooqob.",
+      "propuesta": "Ku duma kacanu kataysah «Koo waah» axcuk rub, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "duma kacanu num fan ‘Chlamydia leyo’ rub hinnay 3 adda ooqob.",
+      "propuesta": "Ku duma kacanu kataysah «Kalaamiidiya liyo» axcuk rub, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Ku migdal yan num 10 sekond addat dawra on ab.",
+      "propuesta": "Ku migdal yan num 10 sekondal maxo faxsiis."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Ko jinsi ware nummah ko tekke exce hinnay 3 adda ooqob.",
+      "propuesta": "Maxoh waqdi nummah koh tekke inki missila neeh waris, kalah 3 adda uqub."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    109
+    130
   ]
 }
 ```
