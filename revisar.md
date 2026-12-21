@@ -651,6 +651,19 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [99/111] «Kulli butta isi adoytitih gabah saaqootaa kee feerah kaatimte sitta fan osay. Inkihik mango le butta tayseh. / Kulli butta isi adoytitih gabah saaqootaa kee feerah kaatimte sitta fan osay. Inkihik mango le butta tayseh.» Comprobar el plural coloquial para los anillos del dedo y la distinción con relojes de pulsera.
 - [113/128] «Ellecabó yab male celisaanamih abal! Kulli butta aka buttah 3 baxsa le xaywanih migaqitte uktubay. Kulli butta isi dawral ken taaxiguh inki daqiiqa le. Inki xaywan taaxigeen kulli adda kaa celisa num milaaga. Inkihik mango xaywan taaxige butta abal tayseh. Loowo inki tekkek aka 3 xaywan luk qagisa! / Inkih uqubtan wakti yemeete! Namma butta ikkal baxsima, sitta foocal soola. Kulli buttak inki num isi figgaan inkih uqubee gaba kalak aki num qimbisay. Naharsih isi figgaanitte inkih gaba kalta butta abal tayseh!» Se expresa el relevo de bebida de non_ios directamente, sin el juego de palabras inglés. Confirmar el ritmo de la entrada final.
 
+### V1 · game_data_aa.json · rules · non_ios 0–32
+
+Índices iOS / non_ios. Se mantienen el ejemplo de repetición de la última palabra, los plazos, las excepciones del teléfono y las reglas de sustitución. En 20 se emplean las respuestas independientes Yeey y Baleey.
+
+- [-/0] «Awayuk wadir ku migaaq «Kas sinni» kinni! Tama migaaqal koo seece wayta num isi qaytoh inki adda uqubay.» Se usa un mote insultante por falta de seso. Revisar la fuerza de la burla.
+- [-/2] «Kulli digirta num isi naanaysah inki qayto dooray. Abal inkih tama migaqittel sitta seeca!» Verificar la naturalidad del sustantivo para mote entre jóvenes afar.
+- [-/5] «Namma dawrah yabta waqdi «q» takke kulli aracal «k» inxic!» Se conserva el juego fonético de cambiar q por k, presente en el original afar. Comprobar si da oportunidades suficientes de equivocarse.
+- [-/7] «A abalat kamri fan milaagima barraytu namma gabah uqubay!» Se ha mantenido la burla hacia quien se pasa a la cerveza. Confirmar intensidad de barraytu en el contexto de fiesta.
+- [-/9] «Ku namma cusul hinnay ku namma gulub door. Abal gaba kala fanah dooritteem makuttin!» Se mantiene cusul, variante meridional de codo ya utilizada en retos. También se documenta sucul en el norte.
+- [-/15] «Gibbiri buxa ossotinah gibbiri faxxa! Kulli digirta num isik inki labis yayyaaqay, abal gaba kala fanah kaa malabisin.» Confirmar que el chiste de cobrar otro impuesto se entiende sin identificar una administración concreta.
+- [-/24] «A bar mariwaana tanik 2 dawrah kulli adda taaqubeemih aracal mariwaanak inki ufuy bey. Mariwaana ane week hinnay atu sigaara aaqabe wayta num tekkek namma gabah uqub ☺️​» Se explicita marihuana y se conserva la alternativa para quien no fume. Confirmar el giro local para una calada.
+- [-/31] «Atu kee ku foocal yan digirta num sin nammayah geytima aqakkanitte nammay inkih aba!» Se interpreta según es_ES que los dos hacen los retos de ambos. El inglés sugiere un simple intercambio.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -777,6 +790,12 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
         [
           0,
           128
+        ]
+      ],
+      "rules": [
+        [
+          0,
+          32
         ]
       ]
     }
@@ -26002,11 +26021,242 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 128,
       "original": "Valar Drinkghulis: koox itta foocal stand aba kee chug relay. Naharsi ucub inkih gaba kal aba koox abal yaysi.",
       "propuesta": "Inkih uqubtan wakti yemeete! Namma butta ikkal baxsima, sitta foocal soola. Kulli buttak inki num isi figgaan inkih uqubee gaba kalak aki num qimbisay. Naharsih isi figgaanitte inkih gaba kalta butta abal tayseh!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 0,
+      "original": "Tekkeh ku migaq «Doqon» kinnim. Tama migaqal ko seecak num, ma seecinna 1 adda ooqob.",
+      "propuesta": "Awayuk wadir ku migaaq «Kas sinni» kinni! Tama migaaqal koo seece wayta num isi qaytoh inki adda uqubay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Tekkeh atu kooxak woo-num kacanu xiqsiisa. Kulli abal num fan inti xabbacsi; usuk/isin meqe qangara elle gacsa. Maabinna 1 adda ooqob.",
+      "propuesta": "Away atu buttah kacanu saqalah tan! Faxxa waqdi inki numuh inki inti xabbacsee fak. Usuk kacanu qangaral koo gacisay. Gacise week inki adda uqubay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 2,
+      "original": "Kulli abal num isi insult qangara migaqah dooro. Abal gaba kalta fanah tama migaaqitte xoqoysim.",
+      "propuesta": "Kulli digirta num isi naanaysah inki qayto dooray. Abal inkih tama migaqittel sitta seeca!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Abal addat nammay adda aki abal num ku aracat ooqobsiisan duudda. Inki adda atu aki num aracat ooqob. Gaba kalta fanah maabinna ku ucub inkih ooqob.",
+      "propuesta": "A abalat namma adda aka digirta num ku aracal uqubsiisam duudda. Inki adda atu aka numih aracal uqubtam koh faxximta. Abal gaba kala fanah toh abte week ku figgaan inkih inki addat uqub!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "Tonnah 3 dawra, num ko seecak ma gacta. Gactek 1 adda ooqob.",
+      "propuesta": "Ciggiila 3 dawrah num koo seecek derre fan mamilaagin. Milaagintek inki adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Nammay dawra addat yaabiyya waqdi kulli «q» «k» innah yace.",
+      "propuesta": "Namma dawrah yabta waqdi «q» takke kulli aracal «k» inxic!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 6,
+      "original": "Abal gaba kalta fanah atu ooqobta kulli waqdi 1 adda ooqob oss. Aki numuh ooqob tactek nammay gaba aba.",
+      "propuesta": "Abal gaba kala fanah taaqube kulli waqdi inki adda os. Aki marah baxsitta kulli waqdi namma gabah baxsa!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "A tama abalal beer fan gacta num nammay gaba ooqob.",
+      "propuesta": "A abalat kamri fan milaagima barraytu namma gabah uqubay!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Aki abal mari ko rahat sinni innah clothel yayse. Abal gaba kalta fanah tohuk ma milaag.",
+      "propuesta": "Aka digirta mari koo taqabsiisaah koh raacat sinni innah koo labbisay. Abal gaba kala fanah tonnal sug!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "Gaba qandih yaamat hinnay gulub dooro. Abal gaba kalta fanah dooritte joints ma xiqsisin.",
+      "propuesta": "Ku namma cusul hinnay ku namma gulub door. Abal gaba kala fanah dooritteem makuttin!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 10,
+      "original": "Shay tiya ku nasiib shayih dooro. Abal gaba kalta fanah ma cab.",
+      "propuesta": "Inki uwwayti door. Toh ku nasiib koh bahta! Abal gaba kala fanah ku gabak macabin."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 11,
+      "original": "Qangara tiya dooro. Abal gaba kalta fanah tama qangara ma yace.",
+      "propuesta": "Inki qangara door. Abal gaba kala fanah num tama qangara maxcin!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "Atu Cupid kinni: nammay abal num dooro, kacanu couple gexsisan. Inki ooqobek aki kaadu ooqob.",
+      "propuesta": "Atu Cupid kinniito! Namma digirta num door, usun nammay kacanu kataysitte yakkeenih. Inki num yaaqube kulli waqdi aki num kaadu uqubay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "Atu kooxak rasmih macsu num. Ku dawra kulli waqdi 1 adda ooqob, 1 adda ooqob aki numuh ucuy.",
+      "propuesta": "Atu a buttah macsu saqala kinniito! Ku dawri yamaate kulli waqdi inki adda uqub, aka numuh kaadu inki adda baxsa."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "3 daqiiqak 3 daqiiqah waqtih yaab. Koox tama taam cussa fanah hinnay abal gaba kalta fanah. Habbatek 1 adda ooqob.",
+      "propuesta": "Kulli 3 daqiiqak magide saaqat kinnim seecak inxic. Butta toh koh faxximtam habba fanah hinnay abal gaba kala fanah tonnal ab. Cabta kulli adda inki adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Canshih biiro ossotin lacag esser: kulli abal num clothel inki kalaaq; abal gaba kalta fanah ma gacta.",
+      "propuesta": "Gibbiri buxa ossotinah gibbiri faxxa! Kulli digirta num isik inki labis yayyaaqay, abal gaba kala fanah kaa malabisin."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Abal gaba kalta fanah qadaaga gexek naharat ku ucub inkih gaba kal.",
+      "propuesta": "Abal gaba kala fanah sin inkih isi figgaan inkih uqubte kal daaco qari fan magexina!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 17,
+      "original": "Inti mura le mari «Ooqob» kaarootak nagay. Keenih yemeete ooqob aki abal numuh yaceen 😎",
+      "propuesta": "Intih manzar le mari «Uqub» arcal uqubam ken mafaxximta. Keenih geytimeem aka digirta marah baxsam duudan 😎"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 18,
+      "original": "Tonnah nammay dawra, ku inti fan wagita kulli abal num isi xiqsimih 1 adda ooqob.",
+      "propuesta": "Ciggiila 2 dawrah ku intittel koo wagita kulli num isi agiirannuh inki adda uqubay!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Telefoon ma xoqoysim, Wombo Combo hinnay qaxxam takkeh akke waytek. Naharsi num 3 adda ooqob.",
+      "propuesta": "Num isi telefon maxagin! Wombo Combo digirtuh hinnay aqakkan abtuh dubuk xagtaanam duuddan. Tahak irol naharsih kaa xage num 3 adda uqubay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 20,
+      "original": "«Ee» kee «Hinna» abal gaba kalta fanah ma yace. Yacek 2 adda ooqob.",
+      "propuesta": "A abalat «Yeey» kee «Baleey» maxcina! Tahak inki qangara iyya num 2 adda uqubay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 21,
+      "original": "Nasiino hinna: inkih 3 adda ooqoba.",
+      "propuesta": "Uma marah amaan matan! Inkih 3 adda uquba!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "Ku dagaral inki exxa ma xoqoysim: inki inti qellisi, tama exxak gaba hinnay luk kaadu ma xoqoysim.",
+      "propuesta": "Ku dagarak garab xoqoysimtam maduudda! Inki inti buul. Abal gaba kala fanah tama labak gaba kee iba maxoqoysimin."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "Dawra ciggiil kulli abal num 1 adda ooqob isi doorita numuh ucuy.",
+      "propuesta": "Dawra ciggilat inki inkih faxxa digirta numuh inki adda baxsa."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "A bara mari-juwaana tanik, tonnah 2 dawra kulli ooqob inki duun xabbac yakke. Matan hinnay atu duun ma xabbactak, ooqob nammay gaba aba ☺️",
+      "propuesta": "A bar mariwaana tanik 2 dawrah kulli adda taaqubeemih aracal mariwaanak inki ufuy bey. Mariwaana ane week hinnay atu sigaara aaqabe wayta num tekkek namma gabah uqub ☺️​"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Nammayeh loowoh alsal yoobok inki gaba abal inkih ma xoqoysim. Toh akke waytek nammay gaba ma xoqoysim.",
+      "propuesta": "Atu edde tooboke alsih loowo 2, 4, 6, 8, 10 hinnay 12 tekkek abal inkih inki gaba maxoqoysimin. Kalah ku namma gaba inkih maxoqoysimin!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "Ucub tiya miksi ab, atu faxxaamah addat culus. Tama galaas gaba kalta fanah inkih elle ooqoba.",
+      "propuesta": "Figgaan massos, faxxa im tet addal hay. Tet addal tu tan fanah sin inkih tama figgaanak uquba!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 27,
+      "original": "Inki dawra addat guba calli wagit.",
+      "propuesta": "Inki dawrah gubal dubuk wagit."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 28,
+      "original": "Num ko seecak ma gacta. Gactek 1 adda ooqob.",
+      "propuesta": "Num koo seecek derre fan mamilaagin. Milaagintek inki adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 29,
+      "original": "Num «Iyya dawra?» hinnay «Yi dawra kinni?» yace kulli waqdi atu ooqob.",
+      "propuesta": "Num «Iyyah dawri?» hinnay «Yi dawri kinniih?» iyya kulli waqdi atu uqub!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Kulli num jumlah ellecabo qangara gacis. Qangara. Kulli baxi 1 adda ooqob. ooqob. Num galaas inkih inki adda ooqobek caagiida gaba kala. Kala.",
+      "propuesta": "Kulli yabih ellecabó qangara inkih qagisa. Qagisa. Qellitta kulli adda inki adda uqub. Uqub. Num kibba figgaan inki addat inkih uqubek soola. Soola."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Atu kee ku foocal yan abal num ittak qaxxamitte abta.",
+      "propuesta": "Atu kee ku foocal yan digirta num sin nammayah geytima aqakkanitte nammay inkih aba!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Abal addat nammay adda aki abal num ku aracat qaxxam aba hayisan duudda. Inki adda atu aki abal num aracat qaxxam abtam faxximta. Tama maabinna abal gaba kalta waqdi ken kol gacsa abaanam duudan.",
+      "propuesta": "A abalat namma adda aka num ku aracal aqakkan absiisam duudda. Inki adda atu aka numih aracal aqakkan abtam koh faxximta. Toh abte kal abal gaba kalek aka mari kol gacsimam duudan!"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "beber",
     0
   ]
 }
