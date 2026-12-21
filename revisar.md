@@ -518,6 +518,19 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [84/-] «Arraaba xabbaaca yab inki qellat male inxic.» Validar la paráfrasis de trabalenguas, compartida con non_ios[97].
 - [-/99] «Faxxa digirta numih suura weelis! Num kaa yixxige week atu uqub. Kaa yixxigeenik suura edde abte num uqubay!» Discrepancia resuelta a favor de es_ES. Si reconocen el retrato bebe la persona dibujada, aunque en_world dice que queda a salvo.
 
+### V1 · game_data_aa.json · retos · ios 87–108 y non_ios 100–122
+
+Índices iOS / non_ios. Se diferencian los desencadenantes de iOS[99,101–103] de non_ios[112,114–116] y la prohibición de beber de non_ios[74]. Se ha cotejado [vocabulario del cuerpo](https://ethiolanguagebox.com/learn?from=English&language=Afar&topic=279).
+
+- [88/-] «Kirgistaanih amo magaala neeh inxic. Ku telefon mawagitin!» Comprobar el nombre de la capital como categoría, sin revelar la respuesta. En non_ios[101] se conserva la pulla en lugar de desear suerte.
+- [89/102] «2 dawrah atu kee ku foocal yan num sin nammayah tamaate aqakkanitte inkih ittal aba.» Se hacen los retos de los dos, como indica es_ES, y no un intercambio como sugiere el inglés.
+- [91/-] «20 sekondah ku aracal gad axcuk dagarah taamit. Butta ku kas kok beytaam gibbatay.» Se describe la distracción, diferenciándola del lanzamiento de objetos en non_ios[104]. Verificar el giro.
+- [94/-] «Inki dawrah ku gaba ku migdal yan numih labkal hay, ku iba ku gural yan numil hay.» Revisar el uso de labka para hombro, también en non_ios[107].
+- [100/-] «Inki dawrah ku kulli yab «…tah Marsil yan mari kaadu yaaxigen!» axcuk gaba kal.» Se conserva el remate de Marte como hipérbole internacional, también en non_ios[113].
+- [101/-] «Inki dawrah yab gaba kalta kulli waqdi «Aaah!» axcuk uffuy.» Se recurre al sonido para el gemido. Confirmar que no suene solo a suspiro en ambas versiones.
+- [106/-] ««Nangaarawnaa?» axcuk iyyah DM rubtam butta dooray.» Comprobar la formulación de la invitación informal por mensaje directo, también en non_ios[119].
+- [108/-] «Butta atu aaxige wayta maaqo koh bicisay. Ku intitte xabbac, sanak maca kinnim taaxigem gibbat.» El alimento se reconoce por el olor. Confirmar el giro con san. La otra versión exige identificar una bebida con los ojos vendados.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -581,7 +594,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "retos": [
         [
           0,
-          86
+          108
         ]
       ]
     },
@@ -631,7 +644,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "retos": [
         [
           0,
-          99
+          122
         ]
       ]
     }
@@ -21727,12 +21740,327 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 99,
       "original": "faxxiima abal num draw ab! Num ma doorita abek atu ooqob; doorita aben draw tekke abal num ooqob.",
       "propuesta": "Faxxa digirta numih suura weelis! Num kaa yixxige week atu uqub. Kaa yixxigeenik suura edde abte num uqubay!"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "Realistic kaxxa lab jinsi exxa draw ab.",
+      "propuesta": "Nummah labna elle celta gidek diggah labnah suura weelis!"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Kyrgyzstan capital exce hinnay 2 adda ooqob. meqe luck.",
+      "propuesta": "Kirgistaanih amo magaala neeh inxic. Ku telefon mawagitin!"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "ciggiila 2 dawra, atu kee ku foocal yan abal num ittak qaxxamitte abta.",
+      "propuesta": "2 dawrah atu kee ku foocal yan num sin nammayah tamaate aqakkanitte inkih ittal aba."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "20 sekond, mari shayitte ko fan caba kee ko tap aba. Atu run duudda kinnih immay fight back hinnay qellitam ma duudda.",
+      "propuesta": "20 sekondah aka digirta mari uwwayti koo fan qambisaanam kee koo casaanam duudan. Erdak tawqem duudda, immay is dacrisam kee qellittam madudda."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "20 sekond arac addat exercise kee gada ab; koox shayitte ko fan caba, hinnak 5 adda ooqob.",
+      "propuesta": "20 sekondah ku aracal gad axcuk dagarah taamit. Butta ku kas kok beytaam gibbatay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "ciggiila 2 dawra caysay motion luk gex",
+      "propuesta": "Ciggiila 2 dawrah viidiyo sissikaane kak dagoowte innah qax dagó dagó angay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Inki dawra, atu kee ---- itta hug abta non-stop, hinnak nammay 3 adda ooqob.",
+      "propuesta": "Inki dawrah ---- kee atu gabat sitta ibbixaah sitta macabina."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Inki dawra, gaba inki ku migdal yan num shoulder amol, foot inki ku gurral yan num fan. Kala gextek 4 adda ooqob.",
+      "propuesta": "Inki dawrah ku gaba ku migdal yan numih labkal hay, ku iba ku gural yan numil hay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Inki dawra, atu commentator. Kulli tekkem narrate ab",
+      "propuesta": "Inki dawrah atu abalih xaagu warsa num kinniito. Takkem inkih takke waqdi waris."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 96,
+      "original": "Inki dawra, atu T-Rex. Elbows dagara fan qembis, hinnak 3 adda ooqob.",
+      "propuesta": "Inki dawrah atu T-Rex kinniito. Ku namma cusul ku dagarak mabaxsin."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Inki dawra, ku xongolo jinsi xiqsisa kaxxa luk yab.",
+      "propuesta": "Inki dawrah ku inkihik maxo faxsiisa xongolol yab."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Inki dawra, yabam faxxa kulli waqdi gaba amol abee permission qambal, hinnak 3 adda ooqob.",
+      "propuesta": "Inki dawrah yabam faxxa kulli waqdi ku gaba fayya hay, idini koh yaceenim fanah qambal."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Inki dawra, ku gurral yan num ooqobta kulli waqdi kay migaq jinsi xiqsisa innah whisper ab.",
+      "propuesta": "Inki dawrah ku gural yan num yaba kulli waqdi kay migaq dagó, maxo faxsiisa xongolol inxic."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Inki dawra, kulli jumla ‘Mars num kaadu yaaxige’ luk gaba kal. Habbatek 1 adda ooqob.",
+      "propuesta": "Inki dawrah ku kulli yab «…tah Marsil yan mari kaadu yaaxigen!» axcuk gaba kal."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Inki dawra, ucub kulli tiya lakal moan ab. Habbatek kaadu ooqob.",
+      "propuesta": "Inki dawrah yab gaba kalta kulli waqdi «Aaah!» axcuk uffuy."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Inki dawra, ucub kulli tiya waqdi ‘Anu jinsi gexsit kacan’ yace.",
+      "propuesta": "Inki dawrah digirtuh ku dawri tamaate kulli waqdi «Anu maxo kaxxam kicniyo!» inxic."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 103,
+      "original": "Inki dawra, atu ooqobta kulli waqdi ku migdal yan num galaas ko yace.",
+      "propuesta": "Inki dawrah ku migdal yan num koh tamaate aqakkanitte inkih kaxxa xongolol koh yakriyay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "Inki dawra, num ‘spit’ yace kulli waqdi inki container addat spit ab.",
+      "propuesta": "Inki dawrah digirta num «Tufo hay!» kok iyya kulli waqdi tama inki weelul tufo hay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "Koox iyya fugutam dooro, hinnak 3 adda ooqob.",
+      "propuesta": "Iyya fuguttam butta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Koox iyya fan ‘Ni wagitna?’ DM rubtam dooro, hinnak 3 adda ooqob.",
+      "propuesta": "«Nangaarawnaa?» axcuk iyyah DM rubtam butta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Koox ku ware addat ken faxxa suura post aba. waace/delete abtek galaas inki abee inkih ooqob.",
+      "propuesta": "Butta ku storyl hayta suura dooray. Abal gaba kala fanah tet cab."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Koox qariib inki-adda miksi miksi aba. inti cover, maca kinni doorita ab; baxi inkih ooqob.",
+      "propuesta": "Butta atu aaxige wayta maaqo koh bicisay. Ku intitte xabbac, sanak maca kinnim taaxigem gibbat."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Realistic kaxxa lab jinsi exxa draw ab.",
+      "propuesta": "Nummah labna elle celta gidek diggah labnah suura weelis!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Kyrgyzstan capital exce hinnay 2 adda ooqob. meqe luck.",
+      "propuesta": "Kirgistaanih amo magaala neeh inxic, kalah 2 adda uqub. Ku taqabi kinni!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "ciggiila 2 dawra, atu kee ku foocal yan abal num ittak qaxxamitte abta.",
+      "propuesta": "2 dawrah atu kee ku foocal yan num sin nammayah tamaate aqakkanitte inkih ittal aba."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 103,
+      "original": "20 sekond, mari shayitte ko fan caba kee ko tap aba. Atu run duudda kinnih immay fight back hinnay qellitam ma duudda.",
+      "propuesta": "20 sekondah aka digirta mari uwwayti koo fan qambisaanam kee koo casaanam duudan. Erdak tawqem duudda, immay is dacrisam kee qellittam madudda."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "20 sekond arac addat exercise kee gada ab; koox shayitte ko fan caba, hinnak 5 adda ooqob.",
+      "propuesta": "20 sekondah ku aracal gad axcuk dagarah taamit. Butta uwwayti koo fan qambisay, kalah 5 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "ciggiila 2 dawra caysay motion luk gex hinnay 3 adda ooqob.",
+      "propuesta": "Ciggiila 2 dawrah viidiyo sissikaane kak dagoowte innah qax dagó dagó angay, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Inki dawra, atu kee ---- itta hug abta non-stop, hinnak nammay 3 adda ooqob.",
+      "propuesta": "Inki dawrah ---- kee atu gabat sitta ibbixaah sitta macabina. Kalah sin nammay inki inkih 3 adda uquba."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Inki dawra, gaba inki ku migdal yan num shoulder amol, foot inki ku gurral yan num fan. Kala gextek 4 adda ooqob.",
+      "propuesta": "Inki dawrah ku gaba ku migdal yan numih labkal hay, ku iba ku gural yan numil hay. Abte week hinnay gaba, iba hinnay nammay kaak beytek 4 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Inki dawra, atu commentator. Kulli tekkem narrate ab hinnay 2 adda ooqob.",
+      "propuesta": "Inki dawrah atu abalih xaagu warsa num kinniito. Takkem inkih takke waqdi waris, kalah 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "Inki dawra, atu T-Rex. Elbows dagara fan qembis, hinnak 3 adda ooqob.",
+      "propuesta": "Inki dawrah atu T-Rex kinniito. Ku namma cusul ku dagarak mabaxsin, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "Inki dawra, ku xongolo jinsi xiqsisa kaxxa luk yab.",
+      "propuesta": "Inki dawrah ku inkihik maxo faxsiisa xongolol yab."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "Inki dawra, yabam faxxa kulli waqdi gaba amol abee permission qambal, hinnak 3 adda ooqob.",
+      "propuesta": "Inki dawrah yabam faxxa kulli waqdi ku gaba fayya hay, idini koh yaceenim fanah qambal, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "Inki dawra, ku gurral yan num ooqobta kulli waqdi kay migaq jinsi xiqsisa innah whisper ab.",
+      "propuesta": "Inki dawrah ku gural yan num yaaqabe kulli waqdi kay migaq dagó, maxo faxsiisa xongolol inxic."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Inki dawra, kulli jumla ‘Mars num kaadu yaaxige’ luk gaba kal. Habbatek 1 adda ooqob.",
+      "propuesta": "Inki dawrah ku kulli yab «…tah Marsil yan mari kaadu yaaxigen!» axcuk gaba kal. Habbaalta kulli adda inki adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "Inki dawra, ucub kulli tiya lakal moan ab. Habbatek kaadu ooqob.",
+      "propuesta": "Inki dawrah taaqabe kulli adda ellecaboh «Aaah!» axcuk uffuy. Habbaaltek qagisak uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 115,
+      "original": "Inki dawra, ucub kulli tiya waqdi ‘Anu jinsi gexsit kacan’ yace.",
+      "propuesta": "Inki dawrah taaqabe kulli waqdi «Anu maxo kaxxam kicniyo!» inxic."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "Inki dawra, atu ooqobta kulli waqdi ku migdal yan num galaas ko yace.",
+      "propuesta": "Inki dawrah taaqabem koh faxximta kulli waqdi ku migdal yan num ku kaas koh yacay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "Inki dawra, num ‘spit’ yace kulli waqdi inki container addat spit ab.",
+      "propuesta": "Inki dawrah digirta num «Tufo hay!» kok iyya kulli waqdi tama inki weelul tufo hay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "Koox iyya fugutam dooro, hinnak 3 adda ooqob.",
+      "propuesta": "Iyya fuguttam butta dooray, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Koox iyya fan ‘Ni wagitna?’ DM rubtam dooro, hinnak 3 adda ooqob.",
+      "propuesta": "«Nangaarawnaa?» axcuk iyyah DM rubtam butta dooray, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Koox num kee jinsi gexsit poziishan dooro; atu act out ab hinnay 3 adda ooqob.",
+      "propuesta": "Butta koh num kee maxoh gita dooray. Sin nammay tama gita celisa, kalah atu 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Koox ku ware addat ken faxxa suura post aba. waace/delete abtek galaas inki abee inkih ooqob.",
+      "propuesta": "Butta isih doore suura ku storyl hayay. Cintek hinnay tet baysitek ku kaas kibisee inkih uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Koox qariib inki-adda miksi miksi aba. inti cover, maca kinni doorita ab; baxi inkih ooqob.",
+      "propuesta": "Butta atu aaxige wayta qunxa kaas koh bicisay. Ku intitte sarot xabbac, maca kinnim takkel. Qellitteek ku kaas inkih uqub."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    87
+    109
   ]
 }
 ```
