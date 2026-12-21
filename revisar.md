@@ -641,6 +641,16 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [85/97] «Isi adoytit inkih amoh xagor naharsih inkih walissa butta tayseh. / Isi adoytit inkih amoh xagor naharsih inkih walissa butta tayseh.» Verificar que se entiende revolver el pelo hasta despeinarse y no mezclar el pelo de distintas personas.
 - [91/103] «Inkihik mango gira qidsiisa layter le butta tayseh. / Inkihik mango gira qidsiisa layter le butta tayseh.» Se precisa la función de encender fuego ante la duda de si el préstamo layter es común en las tres zonas.
 
+### V1 · game_data_aa.json · equipos · ios 92–113 y non_ios 104–128
+
+Índices iOS / non_ios. Se mantienen la duración de dos rondas sin tocarse, el punto por persona que vista algo rojo y las dos finales independientes. La primera es de mímica y la segunda de relevos con vasos.
+
+- [95/107] «30 sekondal Abdallah Lee gaditteh migaqitte inkihik mango isi telefonih notel uktubta butta tayseh. / 30 sekondal Abdallah Lee gaditteh migaqitte inkihik mango isi telefonih notel uktubta butta tayseh.» Se elige a Abdallah Lee por su repertorio en afar. Falta contrastar si el público joven de los tres países puede citar varios títulos en 30 segundos.
+- [97/109] «FIFA World Cup gaditteek qagitta exxitte inkihik mango sittalluk inxicta butta tayseh. / FIFA World Cup gaditteek qagitta exxitte inkihik mango sittalluk inxicta butta tayseh.» Se mantiene la adaptación internacional de en_world. Confirmar que son suficientes los estribillos del Mundial conocidos por el grupo.
+- [98/110] «Aka buttah digirta marak inkihik mango numih nammey hayto migaaq inxictam duudda butta tayseh. / Aka buttah digirta marak inkihik mango numih nammey hayto migaaq inxictam duudda butta tayseh.» Se toma como referencia el segundo nombre en vez de presuponer apellidos hereditarios. Confirmar el criterio común con 101/113.
+- [99/111] «Kulli butta isi adoytitih gabah saaqootaa kee feerah kaatimte sitta fan osay. Inkihik mango le butta tayseh. / Kulli butta isi adoytitih gabah saaqootaa kee feerah kaatimte sitta fan osay. Inkihik mango le butta tayseh.» Comprobar el plural coloquial para los anillos del dedo y la distinción con relojes de pulsera.
+- [113/128] «Ellecabó yab male celisaanamih abal! Kulli butta aka buttah 3 baxsa le xaywanih migaqitte uktubay. Kulli butta isi dawral ken taaxiguh inki daqiiqa le. Inki xaywan taaxigeen kulli adda kaa celisa num milaaga. Inkihik mango xaywan taaxige butta abal tayseh. Loowo inki tekkek aka 3 xaywan luk qagisa! / Inkih uqubtan wakti yemeete! Namma butta ikkal baxsima, sitta foocal soola. Kulli buttak inki num isi figgaan inkih uqubee gaba kalak aki num qimbisay. Naharsih isi figgaanitte inkih gaba kalta butta abal tayseh!» Se expresa el relevo de bebida de non_ios directamente, sin el juego de palabras inglés. Confirmar el ritmo de la entrada final.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -710,7 +720,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "equipos": [
         [
           0,
-          91
+          113
         ]
       ]
     },
@@ -766,7 +776,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "equipos": [
         [
           0,
-          103
+          128
         ]
       ]
     }
@@ -25663,12 +25673,341 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 103,
       "original": "Lighters maggom le koox yaysi.",
       "propuesta": "Inkihik mango gira qidsiisa layter le butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Isi adoytit baxsa le dagarah digiritte mango abta butta aysiyya geyta.",
+      "propuesta": "Isi adoytit inkihik mango baxsa le isporti abta butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Obokti ayroh gada inkih rabah udduruk kee xagar weeh tan xongolol gada yace butta aysiyya geyta.",
+      "propuesta": "«Happy Birthday» gad inkihik dago dago, qax ximo le xongolol inxicta butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "Isi adoytitih fayyah caddoh ciggiilal naharsi mari safayta butta aysiyya geyta.",
+      "propuesta": "Isi xeeri gidel naharsih saffal soolta butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "30 sekondih addat Taylor Swift gada migaaqitte inkih mango uktubta butta aysiyya geyta.",
+      "propuesta": "30 sekondal Abdallah Lee gaditteh migaqitte inkihik mango isi telefonih notel uktubta butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Inki daqiiqah addat «bar» qangara edde yan gada migaaqitte inkih mango uktubta butta aysiyya geyta.",
+      "propuesta": "Inki daqiiqal «bar» qangara edde tan gaditteh migaqitte inkihik mango uktubta butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "World Cup gada gacsi exxa sittalih inkih mango gada yace duuda butta aysiyya geyta.",
+      "propuesta": "FIFA World Cup gaditteek qagitta exxitte inkihik mango sittalluk inxicta butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Aka buttah adoytitih buxah migaaqitte inkih mango yace duuda butta aysiyya geyta.",
+      "propuesta": "Aka buttah digirta marak inkihik mango numih nammey hayto migaaq inxictam duudda butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Adoytit mango saaqoota kee ferranto inkih sittalih ossak le butta aysiyya geyta.",
+      "propuesta": "Kulli butta isi adoytitih gabah saaqootaa kee feerah kaatimte sitta fan osay. Inkihik mango le butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Inkih kaxxa lakqoh meqe labis le numih butta aysiyya geyta.",
+      "propuesta": "Inkihik kaxxa gati le labis labise numih butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Isi adoytitih buxah migaaqitte fidin ciggiilal naharsi safayta butta aysiyya geyta.",
+      "propuesta": "Isi nammey hayto migaaqih fidel ciggilat naharsih saffal soolta butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Tama barak naharat Wombo Combo digirte tekkek gaba koros. Mango gaba amol tan butta aysiyya geyta.",
+      "propuesta": "A barak afal Wombo Combo digirteh sugek ku gaba fayya hay! Inkihik mango gaba fayya hee butta tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Nammay butta inki inki dawra itta fan qusba afah xumaane qangara yace, inki qangara nammay adda ma gacissa. Qusba qangara geytam duude wayta butta aysiyya magayta.",
+      "propuesta": "Namma butta dawra dawral qusba gital sitta qayta. Inki qayto namma adda magacsina! Naharsih qusba mabla wayta butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Nammay butta inki inki dawra sittalih iro gexam bayisaanamih sabbaba yace. Sabbaba gacissa hinnay qusba sabbaba mali butta aysiyya magayta.",
+      "propuesta": "Namma butta dawra dawral iro gexaanam cabaanamih sababa ginnaasa. Sababa qagitta hinnay qusba mabla wayta butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Nammay dawral inki buttah adoytit itta ma xabbacisa. Nammay num itta xabbacisek ken butta tama dawral aysiyya magayta.",
+      "propuesta": "Namma dawrah sin buttah addal sitta maxagina. Inki buttak namma num sitta xagek ken butta tama dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Kacanu kataysa ellecabo cabeeh yan num iyya? Kay butta aysiyya magayta.",
+      "propuesta": "Iyya ellecaboh isi kacanu kataysa luk baxsime? Kay butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Beri saaku inkih naharat koramih saaqat bicisse num iyya? Kay butta aysiyya magayta.",
+      "propuesta": "Beri saaku inkihik naharsih seeca alaaram iyya massose? Kay butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Qadaaga ellecabo gexeh yan numih butta aysiyya magayta.",
+      "propuesta": "Ellecaboh daaco qari fan gexe numih butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Inki butta aka buttak mango abal num le tekkek, nammay butta inki caddoh abanamal mango num le butta tama dawral aysiyya magayta. Numih loowo inki tekkek tama dawral aysiyya geyta butta matan.",
+      "propuesta": "Inki butta aka buttak mango digirta num litok, sitta massoysaanamkeh mango num le butta a dawral kasaarah. Loowo inki tekkek namma buttaak tiya ma kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Inkih itta gabat xabbacisa! Digir addat tekkem digir addat caba.",
+      "propuesta": "Inkih gabat sitta ibbixa! Abal addal tekkem abal addal raaqay!"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Casa bis le uwwayti labise kulli abal num isi buttah inki pooyint yace. Qunxa pooyint le butta aysiyya magayta.",
+      "propuesta": "Qasa bisu le im labise kulli digirta num isi buttah inki pooyinti yaceeh. Dagó pooyinti le butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Kulli buttak inki awlayta inki caxuwweyti lee cufte gaba addat, lee akke fanah yabbixe. Naharsi cabta numih butta aysiyya magayta.",
+      "propuesta": "Kulli buttak inki awlayta inki qunxa barad exxa isi xabbacse gabal lee takkem fanah yabbixay. Naharsih tet caba numih butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Ellecabo yaab mali dagarah alaamah digir! Kulli butta aka buttah 3 baxsa le xaylo migaaqitte tuktub. Kulli butta isi dawral inki daqiiqah addat xaylo baxsa. Kulli diggo gacsa lakal dagarah alaama yascasse num milaagis. Mango xaylo baxsa butta digirih aysiyya geyta. Loowo sittalih inki tekkek aka 3 qusba xaylo luk digir gacis.",
+      "propuesta": "Ellecabó yab male celisaanamih abal! Kulli butta aka buttah 3 baxsa le xaywanih migaqitte uktubay. Kulli butta isi dawral ken taaxiguh inki daqiiqa le. Inki xaywan taaxigeen kulli adda kaa celisa num milaaga. Inkihik mango xaywan taaxige butta abal tayseh. Loowo inki tekkek aka 3 xaywan luk qagisa!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Sports variety kaxxa le membersih koox yaysi.",
+      "propuesta": "Isi adoytit inkihik mango baxsa le isporti abta butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "‘Happy Birthday’ caysay kee dramatic kaxxa gada yace aba koox yaysi.",
+      "propuesta": "«Happy Birthday» gad inkihik dago dago, qax ximo le xongolol inxicta butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Height order fan naharsi jumla aba koox yaysi.",
+      "propuesta": "Isi xeeri gidel naharsih saffal soolta butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "30 sekond addat Taylor Swift gada titles maggom uktuba koox yaysi.",
+      "propuesta": "30 sekondal Abdallah Lee gaditteh migaqitte inkihik mango isi telefonih notel uktubta butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "1 daqiiqa addat ‘ucub’ le gada maggom uktuba koox yaysi.",
+      "propuesta": "Inki daqiiqal «uqub» qangara edde tan gaditteh migaqitte inkihik mango isi telefonih notel uktubta butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "World Cup gada choruses maggom waliik gada yace aba koox yaysi.",
+      "propuesta": "FIFA World Cup gaditteek qagitta exxitte inkihik mango sittalluk inxicta butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "aki koox members surnames maggom exce koox yaysi.",
+      "propuesta": "Aka buttah digirta marak inkihik mango numih nammey hayto migaaq inxictam duudda butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "adoytit mango saaqoota kee ferranto le butta ittat taysele",
+      "propuesta": "Kulli butta isi adoytitih gabah saaqootaa kee feerah kaatimte sitta fan osay. Inkihik mango le butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Expensive outfit le numih koox yaysi.",
+      "propuesta": "Inkihik kaxxa gati le labis labise numih butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Surname alphabetical order fan naharsi jumla aba koox yaysi.",
+      "propuesta": "Isi nammey hayto migaaqih fidel ciggilat naharsih saffal soolta butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Caawa naharat Wombo Combo abeh yan mari gaba amol aba. gaba maggom le koox yaysi.",
+      "propuesta": "A barak afal Wombo Combo digirteh sugek ku gaba fayya hay! Inkihik mango gaba fayya hee butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "angaaraw le mari inki koox addat tanik ooqoba.",
+      "propuesta": "Kacanu kataysa isiluk inki buttal digirta mari uquba!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 116,
+      "original": "Nammay butta inki inki dawra itta fan qusba afah xumaane qangara yace, inki qangara nammay adda ma gacissa. Qusba qangara geytam duude wayta butta aysiyya magayta.",
+      "propuesta": "Namma butta dawra dawral qusba gital sitta qayta. Inki qayto namma adda magacsina! Naharsih qusba mabla wayta butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "Buttitte inki inki dawra mango hinnay inkih adoytit xoqoysimak «jinsi gexsit poziishan» yascasse. Gacissa hinnay qusba mabla mali butta aysiyya magayta.",
+      "propuesta": "Kulli butta isi dawral adoytitik gari hinnay inkih angaluk maxoh inki weelo yab male yaybullay. Weelo qagitta hinnay qusba mabla wayta butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 118,
+      "original": "Nammay butta inki inki dawra sittalih iro gexam bayisaanamih sabbaba yace. Sabbaba gacissa hinnay qusba sabbaba mali butta aysiyya magayta.",
+      "propuesta": "Namma butta dawra dawral iro gexaanam cabaanamih sababa ginnaasa. Sababa qagitta hinnay qusba mabla wayta butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "Nammay dawral inki buttah adoytit itta ma xabbacisa. Nammay num itta xabbacisek ken butta tama dawral aysiyya magayta.",
+      "propuesta": "Namma dawrah sin buttah addal sitta maxagina. Inki buttak namma num sitta xagek ken butta tama dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "Kacanu kataysa ellecabo cabeeh yan num iyya? Kay butta aysiyya magayta; duma kacanu num fan farriima ma rubam dacrisa.",
+      "propuesta": "Iyya ellecaboh isi kacanu kataysa luk baxsime? Kay butta a dawral kasaarah. Kay duma kacanu kataysah farriima rubam kaak waasa!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 121,
+      "original": "Beri saaku inkih naharat koramih saaqat bicisse num iyya? Kay butta aysiyya magayta.",
+      "propuesta": "Beri saaku inkihik naharsih seeca alaaram iyya massose? Kay butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 122,
+      "original": "Qadaaga ellecabo gexeh yan numih butta aysiyya magayta.",
+      "propuesta": "Ellecaboh daaco qari fan gexe numih butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 123,
+      "original": "Inki butta aka buttak mango abal num le tekkek, nammay butta inki caddoh abanamal mango num le butta tama dawral aysiyya magayta. Numih loowo inki tekkek tama dawral aysiyya geyta butta matan.",
+      "propuesta": "Inki butta aka buttak mango digirta num litok, sitta massoysaanamkeh mango num le butta a dawral kasaarah. Loowo inki tekkek namma buttaak tiya ma kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 124,
+      "original": "Galaasitte duudusaanamih waqdi. Galaasitte inkih naharsi duudussa butta aysiyya geyta.",
+      "propuesta": "Figgaanitte qagitak kibisa! Isi figgaanitte inkih naharsih kibista butta tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Inkih 1 adda ooqob tokke koox hug. Abal addat tekkem abal addat caba.",
+      "propuesta": "Inkih inki adda uquba, tohuk lakal gabat sitta ibbixa. Abal addal tekkem abal addal raaqam uybullusa!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 126,
+      "original": "Casa bis le uwwayti labise kulli abal num isi buttah inki pooyint yace. Qunxa pooyint le butta aysiyya magayta.",
+      "propuesta": "Qasa bisu le im labise kulli digirta num isi buttah inki pooyinti yaceeh. Dagó pooyinti le butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "Kulli buttak inki awlayta inki caxuwweyti lee cufte gaba addat, lee akke fanah yabbixe. Naharsi cabta numih butta aysiyya magayta.",
+      "propuesta": "Kulli buttak inki awlayta inki qunxa barad exxa isi xabbacse gabal lee takkem fanah yabbixay. Naharsih tet caba numih butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: koox itta foocal stand aba kee chug relay. Naharsi ucub inkih gaba kal aba koox abal yaysi.",
+      "propuesta": "Inkih uqubtan wakti yemeete! Namma butta ikkal baxsima, sitta foocal soola. Kulli buttak inki num isi figgaan inkih uqubee gaba kalak aki num qimbisay. Naharsih isi figgaanitte inkih gaba kalta butta abal tayseh!"
     }
   ],
   "siguiente": [
-    "ios",
-    "equipos",
-    92
+    "non_ios",
+    "rules",
+    0
   ]
 }
 ```
