@@ -367,7 +367,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 
 - [52/56] «Kiraak kak buureh yan aracal cirfak irba ku ibal tabtam hinnay inki ayyam sinam idini kal culteh tan qari addal sugtam?» Confirmar el nombre de la jeringuilla y la alusión a una montaña de crack.
 - [53/57] «10 daqiiqatal 8 saaqat xiintam duuddam, immay ugutta kulli waqdi 30 daqiiqah «Anu furum busa makiina kinniyo!» axcuk seectam hinnay xin koh abadan faxxime kalah kulli ayró 2 saaqat labis elle haan manikiini innah angayye kal sooltam?» Comprobar el giro para la tostadora y el préstamo para el maniquí. La segunda duración sigue siendo de treinta minutos.
-- [55/59] «Kulli ayró inki adda wakti 5 daqiiqa derre fan gacissam duuddam, immay ciggiila 24 saaqat dorrahi koo kataatam hinnay kulli ayró 5 daqiiqa wakti soolisam duuddam, immay toh abta waqdi ku dagarak xagor inkih radam?» Validar dorrahi para la gallina que persigue al jugador y la expresión para rebobinar el tiempo.
+- [55/59] «Kulli ayró inki adda wakti 5 daqiiqa derre fan gacissam duuddam, immay ciggiila 24 saaqat dorrahi koo kataatam hinnay kulli ayró 5 daqiiqa wakti soolisam duuddam, immay toh abta waqdi ku dagarak xagor inkih radam?» Resuelto dorrahi para gallina con [Ethio Language Box](https://ethiolanguagebox.com/learn?from=English&language=Afar&topic=295). Sigue pendiente la expresión para rebobinar el tiempo.
 - [57/61] «Qari addal culta kulli waqdi sirkih muuziqa taabbem hinnay tawqe kulli waqdi addal yan mari inkih «Nagay nen cabte!» axcuk gaba yabbixeenim?» Verificar que el aplauso suene a alivio por la salida.
 - [59/63] «Ku baaxoh kubbih butta gool abta kulli waqdi kok inkihik xayi num ku qoxol koo kaxxam xagám hinnay atu kicinta butta baadih kooba elle geyte ayró, ellecaboh daqiiqal qaduwwi butta kooba kaak betteh sugtem?» Sin selección común al bloque, se imagina que el rival arrebata en el último minuto un título mundial al equipo preferido. Confirmar el contrafactual y la intensidad de la bofetada.
 - [61/65] «Ku qarik tawqe kulli waqdi sinam koo yibbixeenih sitta kataatak digra marih gexsitil koo culusaanam hinnay kulli saaku «YMCA» gadal xinik uguttam?» La conga se describe como baile en fila. Verificar el reconocimiento de YMCA como canción festiva compartida.
@@ -555,6 +555,19 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [147/-] «---- luk gaba edde sitta radissaana abal aba. Yayse num gad dooray, aki num af xabbacseeh «mmm» axcuk tama gad yaybullay.» Se describe el pulso y se representa el tarareo con el sonido. Revisar la mecánica del pulso también en non_ios[164].
 - [151/-] «Ku amol inki im hay. Raadise kal inki adda gulub kuttak gubal oob, tohuk lakal ugut.» Verificar la descripción de una sentadilla, compartida con non_ios[168].
 
+### V1 · game_data_aa.json · retos · ios 154–180 y non_ios 171–200
+
+Índices iOS / non_ios. Se mantienen los cambios de desenlace según plataforma en los retos de imitación. En alemán se refiere al idioma del sonido, sin recurrir a un estereotipo nacional.
+
+- [154/-] «Ku afak gubal namma xalu yumbulle innal isi suura ab, kicinta numuh rub.» Comprobar el giro para la papada en ambas versiones.
+- [155/-] «Buttal yan kulli numih ufuy sanat gibbat. Iyya inkihik abica ufuy leem inxic.» Se expresa oler como examinar con la nariz. Contrastar la naturalidad de este giro también en non_ios[172].
+- [156/173] «Butta doorita numih namma xabqe sanat gibbat.» Se translitera el término anatómico de [Ratcliffe](https://www.benjamins.com/catalog/jhl.2.2.04rat/additional/04rat-app.pdf#page=16) a xabqe. Verificar grafía y flexión en afar actual.
+- [159/176] «Dummuutah innah ab. Isih doorita num ku abba yakkeeh gabat koo xagay.» Confirmar que el dueño elegido se interprete como amo del gato.
+- [-/189] ««Qasa koofiyat le barrah maxoh missila» isih gin, neeh waris. Taaqabem kee taaqabe waytam digirta mari dooray.» Se evoca el cuento por la capucha roja y se centra en una mujer adulta. Comprobar si se reconoce la referencia.
+- [175/-] «Inkihik kaxxa cawla le numih cawlal ku arraaba taturis.» Confirmar el término para barba. Se ha descrito lamer como pasar la lengua por la superficie en ambas versiones.
+- [178/197] «Inki birti lakqo amol qambis. Fooca yumbullek inki labis isik yayyaaq. Darre yumbullek faxxa digirta numuk inki labis yayyaaq.» Verificar la terminología para las dos caras de la moneda, también en el lanzamiento anterior y en non_ios[198].
+- [180/-] «Ugut, digirta marak namma num door. Cupidih innah kacanu qarsitte ken fan qambista innah ab. Usun nammay sitta fugutay.» Contrastar el nombre de las flechas de Cupido también en non_ios[200].
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -618,7 +631,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "retos": [
         [
           0,
-          153
+          180
         ]
       ]
     },
@@ -668,7 +681,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "retos": [
         [
           0,
-          170
+          200
         ]
       ]
     }
@@ -22716,12 +22729,411 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 170,
       "original": "Kulli abal mari luk suura ab hinnay 2 adda ooqob.",
       "propuesta": "Kulli digirta num luk inki suura ab, kalah 2 adda uqub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Double-chin yambulle suura abee crush fan rub",
+      "propuesta": "Ku afak gubal namma xalu yumbulle innal isi suura ab, kicinta numuh rub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Kulli num breath smell abee iyya xaylo smell le yace, hinnak 3 adda ooqob.",
+      "propuesta": "Buttal yan kulli numih ufuy sanat gibbat. Iyya inkihik abica ufuy leem inxic."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Koox doorita abal num armpit smell ab.",
+      "propuesta": "Butta doorita numih namma xabqe sanat gibbat."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "Koox addat num inki tammoysi ab, mari iyya kinni doorita aba. Ma doorita aben 2 adda ooqob.",
+      "propuesta": "Buttak inki num celis. Aka mari iyya kinnim yakkalay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "Nammay xaywan tammoysi ab. Num ma doorita abek 2 adda ooqob.",
+      "propuesta": "Namma xaywan celis. Butta anni xaywaana kinnonum takkallay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "bisad innah act abee atu doorita num ko qari xaywan absiis.",
+      "propuesta": "Dummuutah innah ab. Isih doorita num ku abba yakkeeh gabat koo xagay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Koox doorita abal num tammoysi ab. Convincing ma tekke 2 adda ooqob.",
+      "propuesta": "Butta doorita digirta num celis. Digirta mari ku taama miizaanay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "kutaa innah act ab, num yaca shay af luk gacis, hinnak 3 adda ooqob.",
+      "propuesta": "Kutah innah ab. Koh qambisen im ku afat ibbix, gacsis."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "zombi tammoysi ab",
+      "propuesta": "Zombi celis."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "Chicken tammoysi ab",
+      "propuesta": "Dorrahi celis."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Ku butti clap abee melody tiya ab, num doorita aba fan. Hinnak 3 adda ooqob.",
+      "propuesta": "Ku darre gabat casak inki gadih xongolo ab. Num kaa yaaxigem fanah tamannal sug."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "Ku migdal yan num doorita xaywan tammoysi ab.",
+      "propuesta": "Ku migdal yan num doorita xaywan celis."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "German-style orgaazim xongolo tammoysi ab.",
+      "propuesta": "Jarmán afal orgaazim geyte innah ab."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "filim scene act ab. Num ma doorita abek ooqob.",
+      "propuesta": "Filimik inki exxa celis. Aka digirta mari anni filim kinnim yakkalay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Famous filim act ab. Naharsi doorita aba num 3 adda ooqob yace.",
+      "propuesta": "Inki mashhuur filim celis. Naharsih kaa yixxige num ciggiila filim dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "10 sekond freestyle rap.",
+      "propuesta": "Duma massoyse kal 10 sekondah rap ab."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "aki jinsi abal num luk shirt milaag",
+      "propuesta": "Ku jinsik aka jinsi le num luk ku kamiis milaag."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Ku migdal yan num fan dirab ware ab",
+      "propuesta": "Ku migdal yan numih missila isih gin, neeh waris."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Kataysa inki paartii fan seec. Ma yemeetek 3 adda ooqob.",
+      "propuesta": "Inki kataysa paarti fan seec. Yamaatemkeh kaa oggolsissam gibbat."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Ku migdal yan num ku labis inki dooro kalaasamih.",
+      "propuesta": "Ku migdal yan num isik yayyaaqta inki labis koh dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "---- elbow lik ab.",
+      "propuesta": "---- cusul amol ku arraaba taturis."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "Beard kaxxa le numih beard lik ab",
+      "propuesta": "Inkihik kaxxa cawla le numih cawlal ku arraaba taturis."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "Isi foot lik ab",
+      "propuesta": "Ku ibal isi arraaba taturis."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "Coin 3 adda toss ab. Heads kulli tiya labis inki kalaaq.",
+      "propuesta": "Inki birti lakqo 3 adda amol qambis. Fooca yumbulle kulli adda inki labis isik yayyaaq."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Coin toss. Heads: ku labis inki. Tails: atu doorita abal num labis inki.",
+      "propuesta": "Inki birti lakqo amol qambis. Fooca yumbullek inki labis isik yayyaaq. Darre yumbullek faxxa digirta numuk inki labis yayyaaq."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 179,
+      "original": "ciggiila 3 dawra incoming farriima inkih xongolo kaxxa luk akri",
+      "propuesta": "3 dawrah ku fan tamaate farriimoota inkih kaxxa xongolol akri."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Stand ab, Cupid innah 2 doorite num fan imaginary arrow yac. Usun fugutan",
+      "propuesta": "Ugut, digirta marak namma num door. Cupidih innah kacanu qarsitte ken fan qambista innah ab. Usun nammay sitta fugutay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Double-chin yambulle suura abee crush fan rub hinnay 3 adda ooqob.",
+      "propuesta": "Ku afak gubal namma xalu yumbulle innal isi suura ab, kicinta numuh rub, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Kulli num breath smell abee iyya xaylo smell le yace, hinnak 3 adda ooqob.",
+      "propuesta": "Buttal yan kulli numih ufuy sanat gibbat. Iyya inkihik abica ufuy leem inxic, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Koox doorita abal num armpit smell ab.",
+      "propuesta": "Butta doorita numih namma xabqe sanat gibbat."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Koox addat num inki tammoysi ab, mari iyya kinni doorita aba. Ma doorita aben 2 adda ooqob.",
+      "propuesta": "Buttak inki num celis. Aka mari iyya kinnim yakkalay, kalah 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "Nammay xaywan tammoysi ab. Num ma doorita abek 2 adda ooqob.",
+      "propuesta": "Namma xaywan celis. Num ken yixxige week 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "bisad innah act abee atu doorita num ko qari xaywan absiis.",
+      "propuesta": "Dummuutah innah ab. Isih doorita num ku abba yakkeeh gabat koo xagay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "Koox doorita abal num tammoysi ab. Convincing ma tekke 2 adda ooqob.",
+      "propuesta": "Butta doorita digirta num celis. Digirta mari «Kaa maceltinna!» kok iyyeenik 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "kutaa innah act ab, num yaca shay af luk gacis, hinnak 3 adda ooqob.",
+      "propuesta": "Kutah innah ab. Koh qambisen im ku afat ibbix, gacsis, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 179,
+      "original": "zombi tammoysi ab hinnay 2 adda ooqob.",
+      "propuesta": "Zombi celis, kalah 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Chicken tammoysi ab hinnay 2 adda ooqob.",
+      "propuesta": "Dorrahi celis, kalah 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Ku butti clap abee melody tiya ab, num doorita aba fan. Hinnak 3 adda ooqob.",
+      "propuesta": "Ku darre gabat casak inki gadih xongolo ab. Num kaa yaaxigem fanah tamannal sug, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "Ku migdal yan num doorita xaywan tammoysi ab.",
+      "propuesta": "Ku migdal yan num doorita xaywan celis."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "German-style orgaazim xongolo tammoysi ab.",
+      "propuesta": "Jarmán afal orgaazim geyte innah ab."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "filim scene act ab. Num ma doorita abek ooqob.",
+      "propuesta": "Filimik inki exxa celis. Num kaa yixxige week uqub!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Famous filim act ab. Naharsi doorita aba num 3 adda ooqob yace.",
+      "propuesta": "Inki mashhuur filim celis. Naharsih kaa yixxige num 3 adda uqubaanaam digirta marah baxsay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "10 sekond freestyle rap.",
+      "propuesta": "Duma massoyse kal 10 sekondah rap ab."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "aki jinsi abal num luk shirt milaag hinnay 3 adda ooqob.",
+      "propuesta": "Ku jinsik aka jinsi le num luk ku kamiis milaag, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "---- luk ku favourite jinsi gexsit poziishan act ab hinnay 3 adda ooqob.",
+      "propuesta": "---- luk inkihik kicinta maxoh gita celisa, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "‘Little casa Riding Hood: jinsi xiqsisa version’ ware ab. Koox atu ooqobam dooro.",
+      "propuesta": "«Qasa koofiyat le barrah maxoh missila» isih gin, neeh waris. Taaqabem kee taaqabe waytam digirta mari dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "Ku migdal yan num fan dirab ware ab hinnay 3 adda ooqob.",
+      "propuesta": "Ku migdal yan numih missila isih gin, neeh waris, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Kataysa inki paartii fan seec. Ma yemeetek 3 adda ooqob.",
+      "propuesta": "Inki kataysa paarti fan seec. Yemeete week 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Ku migdal yan num ku labis inki dooro kalaasamih.",
+      "propuesta": "Ku migdal yan num isik yayyaaqta inki labis koh dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "---- elbow lik ab.",
+      "propuesta": "---- cusul amol ku arraaba taturis."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 194,
+      "original": "Beard kaxxa le numih beard lik ab hinnay 3 adda ooqob.",
+      "propuesta": "Inkihik kaxxa cawla le numih cawlal ku arraaba taturis, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "Isi foot lik ab hinnay 3 adda ooqob.",
+      "propuesta": "Ku ibal isi arraaba taturis, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Coin 3 adda toss ab. Heads kulli tiya labis inki kalaaq.",
+      "propuesta": "Inki birti lakqo 3 adda amol qambis. Fooca yumbulle kulli adda inki labis isik yayyaaq."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "Coin toss. Heads: ku labis inki. Tails: atu doorita abal num labis inki.",
+      "propuesta": "Inki birti lakqo amol qambis. Fooca yumbullek inki labis isik yayyaaq. Darre yumbullek faxxa digirta numuk inki labis yayyaaq."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Coin toss. Tails 4 adda ooqob; heads 5 adda ooqob. Kulli gurral ati talo.",
+      "propuesta": "Inki birti lakqo amol qambis. Darre yumbullek 4 adda uqub. Fooca yumbullek 5 adda uqub. Namma gitah kaadu kok maqqat!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "ciggiila 3 dawra incoming farriima inkih xongolo kaxxa luk akri hinnay 3 adda ooqob.",
+      "propuesta": "3 dawrah ku fan tamaate farriimoota inkih kaxxa xongolol akri, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Stand ab, Cupid innah 2 doorite num fan imaginary arrow yac. Usun fugutan hinnay 3 adda ooqob.",
+      "propuesta": "Ugut, digirta marak namma num door. Cupidih innah kacanu qarsitte ken fan qambista innah ab. Usun nammay sitta fugutay, kalah 3 adda uqubay."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    154
+    181
   ]
 }
 ```
