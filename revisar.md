@@ -445,6 +445,19 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [91/92] «Inki adda numih iba ku afal hayteh cocotteh tan?» Confirmar el verbo para chupar los pies.
 - [94/96] «Ku kacanu kataysa ku inkihik kicinta kataysa luk amanat kok baysek qafu kaah abtaah?» Comprobar que qafu se interprete como perdonar y no como dejar a la pareja.
 
+### V1 · game_data_aa.json · verdades · ios 100–140 y non_ios 102–142
+
+Índices iOS / non_ios. Se mantienen los marcadores de persona y las cantidades originales. Las amenazas y ofertas usan el dólar como unidad compartida, en consonancia con los dilemas previos. Se ha conservado la segunda pregunta sobre la edad del primer beso.
+
+- [-/103] «Ku naharsi bosis wak karmak magidet sugte? Tama loowoh nussi gide adda ooqob!» Confirmar que la penalización sea la mitad de la edad en tragos, sin redondeo añadido.
+- [106/108] «Internetil atu gurrusteemih taariikal inkihik koo waacissam maca geenaam bictah?» Comprobar el giro para historial de búsqueda en el móvil.
+- [109/111] «Maxoh inkihik koo faxsiisam macaay?» Confirmar que el deseo se entienda como excitación sexual.
+- [120/122] «Ku toobokoytah kacanu kataysa koo kacanuh xiibituh gibbattek maca abta?» Contrastar el giro de intentar ligar y no limitarlo a declararse.
+- [124/126] «Maxxe waqdi aaxige kal, lakal too num kee atu sin aboyyitte hinnay sin kaxxa-abbobti tooboko kinnim teexegek maca abta?» El parentesco se explica indicando que un abuelo de cada jugador era hermano del otro. Comprobar la lectura de primo segundo sin limitar la línea familiar.
+- [129/131] «Ku kacanu kataysah inaa kee abbah qari fan naharsi adda gexxeh ken cagalah qaril lee gexxa gita xabbacissek maca abta?» Confirmar que el atasco se entienda como el del inodoro, no el desagüe general.
+- [135/-] «---- maca dooram takkale? Kulli yab qaytol gaba kalam hinnay kulli yab addal baguk ufuy afak xongolo luk yayyaaqam?» Se explica el eructo mediante el sonido del aire que sale del estómago. Verificar naturalidad oral.
+- [-/137] «---- maca dooram takkale? Kulli yab qaytol gaba kalam hinnay kulli yab addal baguk ufuy afak xongolo luk yayyaaqam? Qellitteek ooqob!» Revisar la misma perífrasis, con la penalización por fallo exclusiva de esta versión.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -502,7 +515,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "verdades": [
         [
           0,
-          99
+          140
         ]
       ]
     },
@@ -546,7 +559,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "verdades": [
         [
           0,
-          101
+          142
         ]
       ]
     }
@@ -19206,12 +19219,586 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 101,
       "original": "10 liggida gubal gactek maca milaagta?",
       "propuesta": "10 liggida derre fan gactek maca milaagta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Mari ko fan yaamine kinnih immay numma akke wayta ma?",
+      "propuesta": "Sinam kok taamaneeh numma akke waytam macaay?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Naharsi bosis abte waqdi ku age maca?",
+      "propuesta": "Ku naharsi bosis wak karmak magidet sugte?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "paartii addat abte bold kaxxa taam ma?",
+      "propuesta": "Paartil abteemik inkihik agiirannu faxxam macaay?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "ummatta arac addat abte gross kaxxa taam ma?",
+      "propuesta": "Sinam foocal abteemik inkihik qay koo absiisam macaay?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "macsu waqdi abte ladde kaxxa taam ma?",
+      "propuesta": "Macsu luk abteemik inkihik waacittam macaay?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "qama addat num ko essere request qariib kaxxa ma?",
+      "propuesta": "Maxxa waqdi num kok esserek inkihik qajab leemi macaay?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Koox ku search history addat embarrassment kaxxa ma geya?",
+      "propuesta": "Internetil atu gurrusteemih taariikal inkihik koo waacissam maca geenaam bictah?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "jinsi gexsit waqdi ladde kaxxa maca tekkek?",
+      "propuesta": "Maxxa waqdi koh tekkeemik inkihik koo waacisseemi macaay?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Lottery yaysi abtek naharsi maca abta?",
+      "propuesta": "Lootariil yaysek naharsih maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Ku dawra-on kaxxa ma?",
+      "propuesta": "Maxoh inkihik koo faxsiisam macaay?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "ellecabo baxsi abte ma? Mannal geyte?",
+      "propuesta": "Ellecaboh garaqteemi macaay? Mannal garaqte?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "telefoon addat ellecabo search ma?",
+      "propuesta": "Ku telefonul ellecaboh gurrusteemi macaay?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "---- smell xaylo le tekkek maca abta?",
+      "propuesta": "---- abicek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "taamah amoh yan num ko crush leem yaaxigek maca abta?",
+      "propuesta": "Ku taamah saqal koo kicnam teexegek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "Foocal xayyo qari num kulli baar ko qellitak wagitam yaaxigek maca abta?",
+      "propuesta": "Ku foocal yan qarih num kulli bar qellitak koo wagitam teexegek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Ku ina qama xayi drawer addat vaybareytar geytek maca abta?",
+      "propuesta": "Ku ina elle xiinta arac xayal tan qunxa tarabeesah saaxin addal vaybareytar geytek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "bara-klab addat ku ina wagittek maca abta?",
+      "propuesta": "Barih klubil ku ina tublek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "labis male ku baritto/taama koox fan baxi send abtaah delete ma duuddek maca abta?",
+      "propuesta": "Qellat ku barittoh hinnay ku taamah guruppul atu labis male takke suura rubteeh tet bayissam dudde week maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "baar iraqtak qari addat thief xongolo obtek maca abta?",
+      "propuesta": "Bar xiinta aracal anuk num ku qaril tu garaqah yanam toobbek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Inki ayro aki gender taktek maca abta?",
+      "propuesta": "Inki ayró ku jinsik aka jinsi tekkek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Ku sibling kacanu num ko kacanu xayyoow abtek maca abta?",
+      "propuesta": "Ku toobokoytah kacanu kataysa koo kacanuh xiibituh gibbattek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "ina kee abba inki num amanat baysa abam geytek maca abta?",
+      "propuesta": "Ku inaa kee abbak inki num aki numih amanat baysak tibbixxek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Ku kaxxa sirri baxxaqqa aba yaanam 10,000 € ma yacinnak, maca abta?",
+      "propuesta": "«10,000 doolar neh tece week ku inkihik kaxxa sirri sinamah warisna!» kok iyyeenik maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "Triplets geytam ko yacenek maca abta?",
+      "propuesta": "«Inki adda sidoc xaylo geyto!» kok iyyeenik maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Past addat distant relative luk accidentally iraktem yaaxigek maca abta?",
+      "propuesta": "Maxxe waqdi aaxige kal, lakal too num kee atu sin aboyyitte hinnay sin kaxxa-abbobti tooboko kinnim teexegek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "kumaati taama very far arac addat geytee kulli tiya cabtam faxxek maca abta?",
+      "propuesta": "Qax xer aracal inkihik faxxa taama geyteeh elle gextuh kulli im cabtam koh faxximtek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "100 num foocal striptease abtamih 5,000 € ko yacenek abta?",
+      "propuesta": "«100 num foocal digirtak ku labis yayyaaqek 5,000 doolar koh acenno» kok iyyeenik maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "meqe kaxxa kataysa ‘koo kaciyyoh’ ko yacek maca abta?",
+      "propuesta": "Ku inkihik kicinta kataysa «Koo kicniyo!» kok iyyeek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "kacanu num isi migaq taatuu absiisanam ko esserek maca abta?",
+      "propuesta": "Ku kacanu kataysa isi migaq ku galabal taatuu abtam kok esserek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "kacanu num ina kee abba qari naharsi gexxaah qadaaga block abtek maca abta?",
+      "propuesta": "Ku kacanu kataysah inaa kee abbah qari fan naharsi adda gexxeh ken cagalah qaril lee gexxa gita xabbacissek maca abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Iyya abal num amma calli daffeytam faxxa?",
+      "propuesta": "Digirta marak iyya dagó uddur yab cabam faxxa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Iyya abal num zoo addat lock takkem faxxa?",
+      "propuesta": "Digirta marak iyya xaywanooti elle hayaanah yan zoo addal xabbacaanam faxximta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Ma dagara part ko sexually dawra on aba?",
+      "propuesta": "Dagarak anni exxa maxoh inkihik koo faxsiissa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Inkih save abtamih amah tan num inki sacrifice abtam faxxek iyya?",
+      "propuesta": "Ah tan marak kalah yan mara naggoysuh iyya fida abta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "sidoc jinsi gexsit fan ku mabla ma?",
+      "propuesta": "Sidoc num ittal maxaanamih ku mabla macaay?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "---- maca doorita takkale: kulli jumla curse luk gaba kala hinnay kulli jumla addat burpi?",
+      "propuesta": "---- maca dooram takkale? Kulli yab qaytol gaba kalam hinnay kulli yab addal baguk ufuy afak xongolo luk yayyaaqam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Atu ma abte taamah kasbi cula hinnay ku kataysa atu abte taamah kasbi cula?",
+      "propuesta": "Maca doorta? Atu abte wayteemih casbit koo hayaanam hinnay atu abteemih ku kataysa casbit hayaanam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "A abal addat ma su'aal ko meqem ma faxxa?",
+      "propuesta": "A digirit anni essero koh tawqem meesitta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Superpower inki dooritam duuddek ma?",
+      "propuesta": "Sinam abam madudda inki taama abtam duudda tekkek anni elmo doorta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "jinsi gexsit waqdi num maca ko yaceem faxxa?",
+      "propuesta": "Maxxa waqdi maca kok iyyaanam kicinta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Ku favourite jinsi filim category ma?",
+      "propuesta": "Anni qaynatih porno kicinta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Mari ko fan yaamine kinnih immay numma akke wayta ma?",
+      "propuesta": "Sinam kok taamaneeh numma akke waytam macaay?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Naharsi bosis abte waqdi ku age maca? Tama loowo nussi adda ooqob.",
+      "propuesta": "Ku naharsi bosis wak karmak magidet sugte? Tama loowoh nussi gide adda ooqob!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "paartii addat abte bold kaxxa taam ma?",
+      "propuesta": "Paartil abteemik inkihik agiirannu faxxam macaay?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "ummatta arac addat abte gross kaxxa taam ma?",
+      "propuesta": "Sinam foocal abteemik inkihik qay koo absiisam macaay?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "macsu waqdi abte ladde kaxxa taam ma?",
+      "propuesta": "Macsu luk abteemik inkihik waacittam macaay?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "qama addat num ko essere request qariib kaxxa ma?",
+      "propuesta": "Maxxa waqdi num kok esserek inkihik qajab leemi macaay?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Koox ku search history addat embarrassment kaxxa ma geya?",
+      "propuesta": "Internetil atu gurrusteemih taariikal inkihik koo waacissam maca geenaam bictah?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "jinsi gexsit waqdi ladde kaxxa maca tekkek?",
+      "propuesta": "Maxxa waqdi koh tekkeemik inkihik koo waacisseemi macaay?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "Lottery yaysi abtek naharsi maca abta?",
+      "propuesta": "Lootariil yaysek naharsih maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Ku dawra-on kaxxa ma?",
+      "propuesta": "Maxoh inkihik koo faxsiisam macaay?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "ellecabo baxsi abte ma? Mannal geyte?",
+      "propuesta": "Ellecaboh garaqteemi macaay? Mannal garaqte?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "telefoon addat ellecabo search ma?",
+      "propuesta": "Ku telefonul ellecaboh gurrusteemi macaay?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "---- smell xaylo le tekkek maca abta?",
+      "propuesta": "---- abicek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "taamah amoh yan num ko crush leem yaaxigek maca abta?",
+      "propuesta": "Ku taamah saqal koo kicnam teexegek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Foocal xayyo qari num kulli baar ko qellitak wagitam yaaxigek maca abta?",
+      "propuesta": "Ku foocal yan qarih num kulli bar qellitak koo wagitam teexegek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Ku ina qama xayi drawer addat vaybareytar geytek maca abta?",
+      "propuesta": "Ku ina elle xiinta arac xayal tan qunxa tarabeesah saaxin addal vaybareytar geytek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "bara-klab addat ku ina wagittek maca abta?",
+      "propuesta": "Barih klubil ku ina tublek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "labis male ku baritto/taama koox fan baxi send abtaah delete ma duuddek maca abta?",
+      "propuesta": "Qellat ku barittoh hinnay ku taamah guruppul atu labis male takke suura rubteeh tet bayissam dudde week maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "baar iraqtak qari addat thief xongolo obtek maca abta?",
+      "propuesta": "Bar xiinta aracal anuk num ku qaril tu garaqah yanam toobbek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Inki ayro aki gender taktek maca abta?",
+      "propuesta": "Inki ayró ku jinsik aka jinsi tekkek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Ku sibling kacanu num ko kacanu xayyoow abtek maca abta?",
+      "propuesta": "Ku toobokoytah kacanu kataysa koo kacanuh xiibituh gibbattek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "ina kee abba inki num amanat baysa abam geytek maca abta?",
+      "propuesta": "Ku inaa kee abbak inki num aki numih amanat baysak tibbixxek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Ku kaxxa sirri baxxaqqa aba yaanam 10,000 € ma yacinnak, maca abta?",
+      "propuesta": "«10,000 doolar neh tece week ku inkihik kaxxa sirri sinamah warisna!» kok iyyeenik maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "Triplets geytam ko yacenek maca abta?",
+      "propuesta": "«Inki adda sidoc xaylo geyto!» kok iyyeenik maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Past addat distant relative luk accidentally iraktem yaaxigek maca abta?",
+      "propuesta": "Maxxe waqdi aaxige kal, lakal too num kee atu sin aboyyitte hinnay sin kaxxa-abbobti tooboko kinnim teexegek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "kumaati taama very far arac addat geytee kulli tiya cabtam faxxek maca abta?",
+      "propuesta": "Qax xer aracal inkihik faxxa taama geyteeh elle gextuh kulli im cabtam koh faxximtek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "100 num foocal striptease abtamih 5,000 € ko yacenek abta?",
+      "propuesta": "«100 num foocal digirtak ku labis yayyaaqek 5,000 doolar koh acenno» kok iyyeenik maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "meqe kaxxa kataysa ‘koo kaciyyoh’ ko yacek maca abta?",
+      "propuesta": "Ku inkihik kicinta kataysa «Koo kicniyo!» kok iyyeek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "kacanu num isi migaq taatuu absiisanam ko esserek maca abta?",
+      "propuesta": "Ku kacanu kataysa isi migaq ku galabal taatuu abtam kok esserek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "kacanu num ina kee abba qari naharsi gexxaah qadaaga block abtek maca abta?",
+      "propuesta": "Ku kacanu kataysah inaa kee abbah qari fan naharsi adda gexxeh ken cagalah qaril lee gexxa gita xabbacissek maca abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Iyya abal num amma calli daffeytam faxxa?",
+      "propuesta": "Digirta marak iyya dagó uddur yab cabam faxxa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Iyya abal num zoo addat lock takkem faxxa?",
+      "propuesta": "Digirta marak iyya xaywanooti elle hayaanah yan zoo addal xabbacaanam faxximta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Ma dagara part ko sexually dawra on aba?",
+      "propuesta": "Dagarak anni exxa maxoh inkihik koo faxsiissa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Inkih save abtamih amah tan num inki sacrifice abtam faxxek iyya?",
+      "propuesta": "Ah tan marak kalah yan mara naggoysuh iyya fida abta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "sidoc jinsi gexsit fan ku mabla ma?",
+      "propuesta": "Sidoc num ittal maxaanamih ku mabla macaay?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "---- maca doorita takkale: kulli jumla curse luk gaba kala hinnay kulli jumla addat burpi? baxi doorita: ooqob.",
+      "propuesta": "---- maca dooram takkale? Kulli yab qaytol gaba kalam hinnay kulli yab addal baguk ufuy afak xongolo luk yayyaaqam? Qellitteek ooqob!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Atu ma abte taamah kasbi cula hinnay ku kataysa atu abte taamah kasbi cula?",
+      "propuesta": "Maca doorta? Atu abte wayteemih casbit koo hayaanam hinnay atu abteemih ku kataysa casbit hayaanam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "A abal addat ma su'aal ko meqem ma faxxa?",
+      "propuesta": "A digirit anni essero koh tawqem meesitta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Superpower inki dooritam duuddek ma?",
+      "propuesta": "Sinam abam madudda inki taama abtam duudda tekkek anni elmo doorta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "jinsi gexsit waqdi num maca ko yaceem faxxa?",
+      "propuesta": "Maxxa waqdi maca kok iyyaanam kicinta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Ku favourite jinsi filim category ma?",
+      "propuesta": "Anni qaynatih porno kicinta?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    100
+    141
   ]
 }
 ```
