@@ -613,6 +613,15 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [-/0] «----, ku buttak kacanu kataysa sinni kulli numuh inki adda uqub.» Se entiende soltero como sin pareja y no por estado civil. Confirmar el giro juvenil.
 - [-/2] «----, ku caal ku buttah gabal yan! Ku buttal tan kulli caddimte hinnay qortimte telefonih iskiriinih inki adda uqub.» La referencia española distingue rotura de arañazo. Comprobar la naturalidad de los dos participios y del préstamo para pantalla.
 
+### V1 · game_data_aa.json · equipos · ios 5–46 y non_ios 8–50
+
+Índices iOS / non_ios. Se contrastaron una por una las posiciones 14–46 y 18–50 con el mismo título dinámico ****. Se mantiene la repetición intencional. Solo non_ios incluye el chupito antes de dar cinco vueltas.
+
+- [8/12] «3 gufneenik inkih sin af xabbaca, sin qoxo ufuyut kibisa. Naharsih yasuule numih butta a dawral kasaarah. / 3 gufneenik inkih sin ufuy ibbixa. Naharsih ufuy beya numih butta a dawral kasaarah.» Distinguir hinchar los mofletes de retener el aire. Verificar el giro con qoxo para ambas mejillas y la expresión para respirar de nuevo.
+- [10/14] «Namma butta dawra dawral isi manoh caagiidal sitta essera, gacsa acuwa. Inkihik kaxxam sin ceerissa essero esserte butta a dawral tayseh.» Confirmar que ceerissa expresa incomodidad dentro de un juego y no solo vergüenza.
+- [12/16] «Inkihik gaabuk yan digirta numih butta a dawral kasaarah.» Comprobar el giro para la estatura más baja, sin aludir a la edad.
+- [14/18] «Kulli butta **** abalat edde tangale inki awlayta dooray. / Kulli butta **** abalat edde tangale inki awlayta dooray.» Mismo texto para los 33 índices seguidos en ambas plataformas. Verificar la naturalidad de awlayta para quien representa a su equipo en el juego.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -682,7 +691,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "equipos": [
         [
           0,
-          4
+          46
         ]
       ]
     },
@@ -738,7 +747,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "equipos": [
         [
           0,
-          7
+          50
         ]
       ]
     }
@@ -24354,12 +24363,607 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 7,
       "original": "---- 1 daqiiqa aki koox labis cuse. Iro gex, usun 6 su'aal abaan. 3 correct = ku koox yaysi.",
       "propuesta": "----, inki daqiiqah aka buttah labis meqe gital wagit. Tohuk lakal iro gex, usun isi labisih 6 essero bicisay. 3 essero nummah gacissek ku butta yayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, ku butta alif-ba fidinitte ellecabot qimbisak naharsi fidin fanah tascasse. Kulli num inki fidin yace. Num baxi abtek ku butta aysiyya magayta. Naharsi fidin fanah guftem tekkek aka butta aysiyya magayta.",
+      "propuesta": "----, ku butta ellecabó fidelak qimbisak derrel fan fideliitte inxicay. Kulli num inki fidel! Num qellitek sin butta a dawral kasaarah. A gufteenik aka butta kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, ku butta inki daqiiqah addat yaab mali takku. Num yaabek ku butta aysiyya magayta. Num ma yaabek aka butta aysiyya magayta.",
+      "propuesta": "----, ku butta inki daqiiqah yab male sugay. Num yabeek sin butta a dawral kasaarah. Num yabe week aka butta kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, aka buttak inki num dooro. Intit cufak atu tace 3 uwwayti gaba luk xabbacisak baxsimu. Inki tiyal baxi abek kay butta aysiyya magayta. Sidoc inkih baxsekkek ku butta aysiyya magayta.",
+      "propuesta": "----, aka buttak inki num door. Isi intitte xabbacseeh atu kaah tacé 3 uwwayti gabat xagak maca kinnim takkalay. Inki imil qellitek kay butta kasaarah. Sidoc inkih yixxigek ku butta kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "3 fanah looweenik lakal inkih affa cufa kee gabba funxa. Naharsi yedreme numih butta tama dawral aysiyya magayta.",
+      "propuesta": "3 gufneenik inkih sin af xabbaca, sin qoxo ufuyut kibisa. Naharsih yasuule numih butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "Nammay butta inki inki dawra ittak esserora, numih cankat ma axawle esserora essera. Naharsi gacsa ma yaaxige butta aysiyya magayta.",
+      "propuesta": "Namma butta dawra dawral sitta essera. Numih isi manoh caagiida caba. Naharsih gacsa aaxige wayta butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "Nammay butta inki inki dawra ittak cankah esserora essera kee gacsa yace. Inkih muxxi xishme le essero esseerta butta aysiyya geyta.",
+      "propuesta": "Namma butta dawra dawral isi manoh caagiidal sitta essera, gacsa acuwa. Inkihik kaxxam sin ceerissa essero esserte butta a dawral tayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "Internetil ellecabo uwwayti yaaqeh yan numih butta aysiyya magayta.",
+      "propuesta": "Ellecaboh internetil tu xaame numih butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Inkih kaadu gabah qunxa abal numih butta aysiyya magayta.",
+      "propuesta": "Inkihik gaabuk yan digirta numih butta a dawral kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Kulli butta inki awlayta dooro, galaas afah guba gacsak miizah amol hay. Awlaytit inki gabah firqi galaas amol hayak galaas 5 adda xox gexaanah. Naharsi gaba kala num aysiyya geya.",
+      "propuesta": "Kulli butta inki awlayta dooray, figgaan af gubal gacsak miizah amol hayay. Kulli awlayta inki feera figgaanil heeh tet deraafel 5 adda kaavay. Naharsih gaba kala num yayseh."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Kulli butta **** digirih walal fan inki awlayta dooro.",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "---- ku koox dooro: ku ucub inkih ko ooqobsiisa hinnay teammates kulli 1 adda ooqob. True kataysitte baxxaqqa.",
+      "propuesta": "----, ku butta dooray! Atu ku figgaan inkih taaqubem hinnay ku kataysitte inki inkih inki adda yaaqubeenim? Ku nummah kataysitte tahal taaxige!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "----, ku butta alif-ba fidinitte ellecabot qimbisak naharsi fidin fanah tascasse. Kulli num inki fidin yace. Num baxi abtek ku butta aysiyya magayta. Naharsi fidin fanah guftem tekkek aka butta aysiyya magayta.",
+      "propuesta": "----, ku butta ellecabó fidelak qimbisak derrel fan fideliitte inxicay. Kulli num inki fidel! Num qellitek sin butta a dawral kasaarah. A gufteenik aka butta kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "----, ku butta inki daqiiqah addat yaab mali takku. Num yaabek ku butta aysiyya magayta. Num ma yaabek aka butta aysiyya magayta.",
+      "propuesta": "----, ku butta inki daqiiqah yab male sugay. Num yabeek sin butta a dawral kasaarah. Num yabe week aka butta kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "----, aka buttak inki num dooro. Intit cufak atu tace 3 uwwayti gaba luk xabbacisak baxsimu. Inki tiyal baxi abek kay butta aysiyya magayta. Sidoc inkih baxsekkek ku butta aysiyya magayta.",
+      "propuesta": "----, aka buttak inki num door. Isi intitte xabbacseeh atu kaah tacé 3 uwwayti gabat xagak maca kinnim takkalay. Inki imil qellitek kay butta kasaarah. Sidoc inkih yixxigek ku butta kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "3 fanah looweenik lakal inkih isi neefis yabbixe. Naharsi neefisa numih butta tama dawral aysiyya magayta.",
+      "propuesta": "3 gufneenik inkih sin ufuy ibbixa. Naharsih ufuy beya numih butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Nammay butta inki inki dawra ittak esserora, numih cankat ma axawle esserora essera. Naharsi gacsa ma yaaxige butta aysiyya magayta.",
+      "propuesta": "Namma butta dawra dawral sitta essera. Numih isi manoh caagiida caba. Naharsih gacsa aaxige wayta butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Nammay butta inki inki dawra ittak cankah esserora essera kee gacsa yace. Inkih muxxi xishme le essero esseerta butta aysiyya geyta.",
+      "propuesta": "Namma butta dawra dawral isi manoh caagiidal sitta essera, gacsa acuwa. Inkihik kaxxam sin ceerissa essero esserte butta a dawral tayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Internetil ellecabo uwwayti yaaqeh yan numih butta aysiyya magayta.",
+      "propuesta": "Ellecaboh internetil tu xaame numih butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Inkih kaadu gabah qunxa abal numih butta aysiyya magayta.",
+      "propuesta": "Inkihik gaabuk yan digirta numih butta a dawral kasaarah."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Kulli koox kooxak num inki inki adda ooqob. galaas reverse ab, fingiri amol culus, 5 dawra xox gex.",
+      "propuesta": "Kulli butta inki digirta num dooray. Usuk inki qunxa kaas inki addat uqubay, tohuk lakal kaas af gubal gacsay. Inki feera kaas amol heeh kay deraafel 5 adda kaavay. Naharsih gaba kala num yayseh."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Kulli koox kooxak num inki ****",
+      "propuesta": "Kulli butta **** abalat edde tangale inki awlayta dooray."
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    5
+    47
   ]
 }
 ```
