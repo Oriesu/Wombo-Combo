@@ -349,6 +349,18 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [17/21] «Inki liggida ku bagú xibbitam hinnay inki liggida urruuga leem?» Confirmar el giro para estreñimiento en contraste con urruuga.
 - [23/27] «Mickey Mouse xongolol yabtam hinnay ku afkaar 50 liggida le, sigaara yaaqabe kaamiyoon saaqiseynah xongolol taabbem?» Comprobar el nombre del conductor de camión y el matiz de voz de fumador.
 
+### V1 · game_data_aa.json · preferencias · ios 25–51 y non_ios 29–55
+
+Índices iOS / non_ios. Se ha contrastado la conjugación de [usuule](https://en.wiktionary.org/wiki/usuule#Afar), [ooboke](https://en.wiktionary.org/wiki/ooboke#Afar) y [abice](https://en.wiktionary.org/wiki/abice#Afar).
+
+- [26/30] «Kulli ayyam boddinah dooktor fan gexxam hinnay kulli alsa darreh af wagita dooktor fan gexxam?» Contrastar la descripción del proctólogo frente al término técnico.
+- [27/31] «Ku migaq Adolf Hitler akah yakke innah tanim hinnay kay fooca, afak amol yan xagor luk, leem?» Se indica el pelo sobre el labio para el bigote. Verificar que se entienda el detalle cómico.
+- [30/34] «Orgaazim geyta kulli waqdi ximo kok oobam hinnay ximo kok ooba kulli waqdi orgaazim geytam?» Confirmar que la caída de lágrimas se entiende como llorar en ambas direcciones.
+- [34/38] «Ku cayso luk inki qanab yayyaaqam hinnay ku gudaaqe luk inki ananaas yayyaaqam?» Comprobar el nombre de una uva individual. Se recupera la fruta en vez de comparar tamaños.
+- [40/44] «Man luk suguh baatiri koh faxximta. Kulli 4 saaqatal tet qagittak caarij abtam hinnay abadan caarij abte kal 50 liggida dubuk sugta baatiri leem?» Se da por hecho que la segunda batería deja de funcionar tras cincuenta años, siguiendo la vida útil del original español. Confirmar caarij.
+- [44/48] «Ku namma cusul kuttam duddá waytam hinnay kulli num Nazi salaamal salaamtam?» Contrastar el verbo para doblar los codos y la naturalidad de la denominación del saludo nazi.
+- [48/52] «Abadan alkool ooqobe waytam hinnay ku man inkih taamah kulli interviyu fan macsu luk tamaatem?» Revisar el préstamo para entrevista laboral.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -400,7 +412,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "preferencias": [
         [
           0,
-          24
+          51
         ]
       ]
     },
@@ -438,7 +450,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "preferencias": [
         [
           0,
-          28
+          55
         ]
       ]
     }
@@ -15955,12 +15967,390 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 28,
       "original": "High madrasa exams inkih deqsita hinnay COVID lockdown naharsi ayro fan gaca?",
       "propuesta": "Fayya le iskoolih imtixaanitte inkih qagitak abtam hinnay COVID-19ih sababih qaril sugte uddur naharsi ayrók qagittam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "Angaral calli hinnay gaba calli?",
+      "propuesta": "Ku af calli edde xoqoysimak abtam hinnay ku gabitte calli edde xoqoysimak abtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "dantist kulli ayro 7 hinnay proctologist kulli alsa?",
+      "propuesta": "Kulli ayyam boddinah dooktor fan gexxam hinnay kulli alsa darreh af wagita dooktor fan gexxam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Ku migaq Adolf Hitler kinnim hinnay usukih fooca kee moustache le?",
+      "propuesta": "Ku migaq Adolf Hitler akah yakke innah tanim hinnay kay fooca, afak amol yan xagor luk, leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "40 age fan ku kataysitte inkihik salary guba hinnay inkihik salary duma kinnih immay liggida addat inki adda calli ken wagita?",
+      "propuesta": "40 liggida guffu hayta waqdi ku kataysittek inkihik dagó musaahara geytam hinnay inkihik mango geyteh liggidal inki adda dubuk ken tablam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "Kulliwaqdi 1 saaca early hinnay 1 saaca late?",
+      "propuesta": "Kulli adda inki saaqat duma tamaatem hinnay kulli adda inki saaqat lakal tamaatem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "orgaazim kulli waqdi caba hinnay cabta kulli waqdi orgaazim?",
+      "propuesta": "Orgaazim geyta kulli waqdi ximo kok oobam hinnay ximo kok ooba kulli waqdi orgaazim geytam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "50 cow, Chihuahua miqdar luk fight hinnay inki Chihuahua, cow miqdar?",
+      "propuesta": "Chihuahua gide le 50 abur luk giclot cultam hinnay abur gide le inki Chihuahua luk giclot cultam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "ellecabo pandas rabiisi aba, num ma yaaxiga hinnay taamah amoh yan num kulli ayro coworkers foocal ko humiliates?",
+      "propuesta": "Baadal raqte ellecaboh pandaati num aaxige kal qiddam hinnay ku taamah saqal kulli ayró ku taamah kataysit foocal koo qaysam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "af luk qadaaga lee hinnay butti luk maaqo okme?",
+      "propuesta": "Ku afak cayso yayyaaqam hinnay ku darrek maaqo takmem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Grape-miqdar qadaaga lee hinnay pineapple-miqdar qadaaga?",
+      "propuesta": "Ku cayso luk inki qanab yayyaaqam hinnay ku gudaaqe luk inki ananaas yayyaaqam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Yaskek qadaaga lee ku labis addat hinnay meqe ma cusek qadaaga ku labis addat?",
+      "propuesta": "Tasuule kulli waqdi isi labis addal cayso abtam hinnay meesitta kulli waqdi isi labis addal gudaaqe abtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "1.30 m dheer hinnay 2.40 m?",
+      "propuesta": "Ku xeer 1.30 m yakkeem hinnay 2.40 m yakkeem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "jinsi gexsit ma abinna num kinnuk rab hinnay ku rabti ayro naharat naharsi jinsi gexsit abtaah umri baysitteem yaaxiga?",
+      "propuesta": "Abadan maxe kal rabtam hinnay rabta ayrók inki ayró duma naharsi adda maxxeh ku man inkih baysiteem taaxigem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Painful rabti, mari peaceful yaamine hinnay peaceful rabti, mari painful yaamine?",
+      "propuesta": "Biyak luk rabteh sinam atu nagay rabteh akkelam hinnay nagay rabteh sinam qax kaxxa biyak luk rabteh akkelam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Rich yoobokee 50 age fan inkih baysa hinnay poor yoobokee 50 age lottery yaysi?",
+      "propuesta": "Gadda luk taabukeh 50 liggidal inkih baysitam hinnay miskiina takkeh taabukeh 50 liggidal lootariil yaysem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "Battery luk calli nool: 4-saaca battery hinnay unlimited battery kinnih immay 50 age rab?",
+      "propuesta": "Man luk suguh baatiri koh faxximta. Kulli 4 saaqatal tet qagittak caarij abtam hinnay abadan caarij abte kal 50 liggida dubuk sugta baatiri leem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Abadan shower ma aba hinnay abadan mastarbeeshan ma aba?",
+      "propuesta": "A saakuuk lakal abadan duush abte waytam hinnay abadan mastarbeeshan abte waytam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "Inki labis 1 alsa hinnay shower male 1 alsa?",
+      "propuesta": "Inki alsa ku labis milaage kal sugtam hinnay inki alsa duush abte kal sugtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "dirab num yaceem abadan ma yaaxiga hinnay kulli dirab yaaxiga kinnih immay mari kulliwaqdi ko fan dirab yace?",
+      "propuesta": "Dirab koh iyaanam abadan aaxige waytam hinnay kulli adda taaxigeh kulli num mangom dirab koh iyyaam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Elbow ma bend aba hinnay greet kulli waqdi Nazi salute aba?",
+      "propuesta": "Ku namma cusul kuttam duddá waytam hinnay kulli num Nazi salaamal salaamtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "Abadan num ma kacanta hinnay abadan num ko ma kacanta?",
+      "propuesta": "Qagittak num kicine waytam hinnay qagittak num koo kicine waam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "Abadan kacanu fan ma cula hinnay doorit sense baysa?",
+      "propuesta": "Qagittak kacanul rade waytam hinnay maaqoh tamu xaqantam duddá waytam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Abadan vacation ma gexa hinnay kulli subxi 1-saaca Fidel Castro speech obba?",
+      "propuesta": "Abadan samah ayroora geyte waytam hinnay kulli saaku Fidel Castro inki saaqat aba yab taabbem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Abadan alkooli ma ooqoba hinnay taama interview kulli tiya macsu?",
+      "propuesta": "Abadan alkool ooqobe waytam hinnay ku man inkih taamah kulli interviyu fan macsu luk tamaatem?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "Shower lakal 3 saaca addat smell qimbisa hinnay ummatta arac arac addat calli shower?",
+      "propuesta": "Duush abtek 3 saaqatak lakal abictam hinnay sinam foocal dubuk duush abtam duuddam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "War addat 1 liggida hinnay kasbi addat 1 liggida?",
+      "propuesta": "Inki liggida qeebil sugtam hinnay inki liggida casbit sugtam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "40°C addat 1 liggida hinnay -10°C addat 1 liggida?",
+      "propuesta": "Inki liggida inkih 40 °C addal sugtam hinnay -10 °C addal sugtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "Angaral calli hinnay gaba calli?",
+      "propuesta": "Ku af calli edde xoqoysimak abtam hinnay ku gabitte calli edde xoqoysimak abtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "dantist kulli ayro 7 hinnay proctologist kulli alsa?",
+      "propuesta": "Kulli ayyam boddinah dooktor fan gexxam hinnay kulli alsa darreh af wagita dooktor fan gexxam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Ku migaq Adolf Hitler kinnim hinnay usukih fooca kee moustache le?",
+      "propuesta": "Ku migaq Adolf Hitler akah yakke innah tanim hinnay kay fooca, afak amol yan xagor luk, leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "40 age fan ku kataysitte inkihik salary guba hinnay inkihik salary duma kinnih immay liggida addat inki adda calli ken wagita?",
+      "propuesta": "40 liggida guffu hayta waqdi ku kataysittek inkihik dagó musaahara geytam hinnay inkihik mango geyteh liggidal inki adda dubuk ken tablam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "Kulliwaqdi 1 saaca early hinnay 1 saaca late?",
+      "propuesta": "Kulli adda inki saaqat duma tamaatem hinnay kulli adda inki saaqat lakal tamaatem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "orgaazim kulli waqdi caba hinnay cabta kulli waqdi orgaazim?",
+      "propuesta": "Orgaazim geyta kulli waqdi ximo kok oobam hinnay ximo kok ooba kulli waqdi orgaazim geytam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "50 cow, Chihuahua miqdar luk fight hinnay inki Chihuahua, cow miqdar?",
+      "propuesta": "Chihuahua gide le 50 abur luk giclot cultam hinnay abur gide le inki Chihuahua luk giclot cultam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "ellecabo pandas rabiisi aba, num ma yaaxiga hinnay taamah amoh yan num kulli ayro coworkers foocal ko humiliates?",
+      "propuesta": "Baadal raqte ellecaboh pandaati num aaxige kal qiddam hinnay ku taamah saqal kulli ayró ku taamah kataysit foocal koo qaysam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "af luk qadaaga lee hinnay butti luk maaqo okme?",
+      "propuesta": "Ku afak cayso yayyaaqam hinnay ku darrek maaqo takmem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Grape-miqdar qadaaga lee hinnay pineapple-miqdar qadaaga?",
+      "propuesta": "Ku cayso luk inki qanab yayyaaqam hinnay ku gudaaqe luk inki ananaas yayyaaqam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Yaskek qadaaga lee ku labis addat hinnay meqe ma cusek qadaaga ku labis addat?",
+      "propuesta": "Tasuule kulli waqdi isi labis addal cayso abtam hinnay meesitta kulli waqdi isi labis addal gudaaqe abtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "1.30 m dheer hinnay 2.40 m?",
+      "propuesta": "Ku xeer 1.30 m yakkeem hinnay 2.40 m yakkeem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "jinsi gexsit ma abinna num kinnuk rab hinnay ku rabti ayro naharat naharsi jinsi gexsit abtaah umri baysitteem yaaxiga?",
+      "propuesta": "Abadan maxe kal rabtam hinnay rabta ayrók inki ayró duma naharsi adda maxxeh ku man inkih baysiteem taaxigem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "Painful rabti, mari peaceful yaamine hinnay peaceful rabti, mari painful yaamine?",
+      "propuesta": "Biyak luk rabteh sinam atu nagay rabteh akkelam hinnay nagay rabteh sinam qax kaxxa biyak luk rabteh akkelam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "Rich yoobokee 50 age fan inkih baysa hinnay poor yoobokee 50 age lottery yaysi?",
+      "propuesta": "Gadda luk taabukeh 50 liggidal inkih baysitam hinnay miskiina takkeh taabukeh 50 liggidal lootariil yaysem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Battery luk calli nool: 4-saaca battery hinnay unlimited battery kinnih immay 50 age rab?",
+      "propuesta": "Man luk suguh baatiri koh faxximta. Kulli 4 saaqatal tet qagittak caarij abtam hinnay abadan caarij abte kal 50 liggida dubuk sugta baatiri leem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "Abadan shower ma aba hinnay abadan mastarbeeshan ma aba?",
+      "propuesta": "A saakuuk lakal abadan duush abte waytam hinnay abadan mastarbeeshan abte waytam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "Inki labis 1 alsa hinnay shower male 1 alsa?",
+      "propuesta": "Inki alsa ku labis milaage kal sugtam hinnay inki alsa duush abte kal sugtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "dirab num yaceem abadan ma yaaxiga hinnay kulli dirab yaaxiga kinnih immay mari kulliwaqdi ko fan dirab yace?",
+      "propuesta": "Dirab koh iyaanam abadan aaxige waytam hinnay kulli adda taaxigeh kulli num mangom dirab koh iyyaam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Elbow ma bend aba hinnay greet kulli waqdi Nazi salute aba?",
+      "propuesta": "Ku namma cusul kuttam duddá waytam hinnay kulli num Nazi salaamal salaamtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "Abadan num ma kacanta hinnay abadan num ko ma kacanta?",
+      "propuesta": "Qagittak num kicine waytam hinnay qagittak num koo kicine waam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "Abadan kacanu fan ma cula hinnay doorit sense baysa?",
+      "propuesta": "Qagittak kacanul rade waytam hinnay maaqoh tamu xaqantam duddá waytam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Abadan vacation ma gexa hinnay kulli subxi 1-saaca Fidel Castro speech obba?",
+      "propuesta": "Abadan samah ayroora geyte waytam hinnay kulli saaku Fidel Castro inki saaqat aba yab taabbem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Abadan alkooli ma ooqoba hinnay taama interview kulli tiya macsu?",
+      "propuesta": "Abadan alkool ooqobe waytam hinnay ku man inkih taamah kulli interviyu fan macsu luk tamaatem?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Shower lakal 3 saaca addat smell qimbisa hinnay ummatta arac arac addat calli shower?",
+      "propuesta": "Duush abtek 3 saaqatak lakal abictam hinnay sinam foocal dubuk duush abtam duuddam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "War addat 1 liggida hinnay kasbi addat 1 liggida?",
+      "propuesta": "Inki liggida qeebil sugtam hinnay inki liggida casbit sugtam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "40°C addat 1 liggida hinnay -10°C addat 1 liggida?",
+      "propuesta": "Inki liggida inkih 40 °C addal sugtam hinnay -10 °C addal sugtam?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    25
+    52
   ]
 }
 ```
