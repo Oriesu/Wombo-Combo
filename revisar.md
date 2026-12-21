@@ -414,7 +414,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [1/1] «Kartuunil tuble marak iyya luk maxam faxxa?» Confirmar que kartuun se interprete como personaje de animación.
 - [5/5] «Inki adda ku jinsih doorol nammabagitteh tan?» Comprobar el giro para cuestionarse la propia orientación sexual, sin sugerir una elección de identidad.
 - [8/-] «Inki adda namma num luk ittal maxxeh tan?» Pregunta sin penalización en iOS.
-- [-/8] «Inki adda namma num luk ittal maxxeh tan? Maxxe week ooqob! Tah sidocih maxo abtuh koo catam bictah.» Confirmar la negación condicional. Solo aquí debe invitarse a beber si la respuesta es negativa.
+- [-/8] «Inki adda namma num luk ittal maxxeh tan? Maxxe week uqub! Tah sidocih maxo abtuh koo catam bictah.» Confirmar la negación condicional. Solo aquí debe invitarse a beber si la respuesta es negativa.
 - [9/9] «Xiinak maxoh kumaati tubleeh orgaazim geyteh tan? Neeh waris!» Validar kumaati en el sentido de sueño erótico y el registro de la pregunta.
 - [11/11] «Inki bar addal inkik daga num luk sitta fugutteh tan?» El beso se usa por lío romántico. Confirmar que no sugiera una relación más larga.
 - [24/24] «Sin inkih maaraatoon erdet tanin! Iyya naharsih guffa? Iyya gublo afak tawqem fanah erda? Iyya qiyaano aba?» Verificar la naturalidad de la exageración sobre los pulmones.
@@ -425,12 +425,12 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 Índices iOS / non_ios. Se respetan por separado las instrucciones y penalizaciones de ambas versiones. Las dos preguntas sobre el máximo diario se conservan en su sitio. Apoyo para mawak y ankel en [interrogativos](https://ethiolanguagebox.com/learn?from=English&language=Afar&topic=29) y [lugares](https://ethiolanguagebox.com/learn?from=English&language=Afar&topic=255).
 
 - [31/-] «Qunxa wak abte taqabiitik inkihik kaxxaami macaay?» Confirmar que taqabi suene a trastada infantil.
-- [-/31] «Qunxa wak abte taqabiitik inkihik kaxxaami macaay? Toh tamah gide kaxxa akke week ooqob!» Con la misma duda de registro, se conserva la penalización si no fue para tanto.
+- [-/31] «Qunxa wak abte taqabiitik inkihik kaxxaami macaay? Toh tamah gide kaxxa akke week uqub!» Con la misma duda de registro, se conserva la penalización si no fue para tanto.
 - [33/33] «Alkool kee aka taaqabem ittal caddoysenimik inkihik kicintam macaay?» Revisar el giro para bebida mezclada con alcohol.
 - [40/41] «Qellitak abtam kicintaah warsam kak waacitta caadati macaay?» Comprobar el matiz de vicio que da vergüenza confesar.
 - [43/44] «Maxol abteemik inkihik ceeba leemi macaay?» Verificar la carga sexual frente a la interpretación de vergüenza.
 - [47/48] «100 liggida wacat barad takkeh sugteek lakal ugutteh naharsih maca esserta?» Confirmar el uso de barad para el estado de congelación durante cien años.
-- [-/57] «Koh tekke hinnay koh tekke wayte missila neeh waris. Aka digirta mari numma kinnim hinnay dirab kinnim dooray. Usun meqe gacsa yeceenik atu ooqob!» La penalización debe recaer en quien cuenta la historia si los demás aciertan. Confirmar la expresión del acierto.
+- [-/57] «Koh tekke hinnay koh tekke wayte missila neeh waris. Aka digirta mari numma kinnim hinnay dirab kinnim dooray. Usun meqe gacsa yeceenik atu uqub!» La penalización debe recaer en quien cuenta la historia si los demás aciertan. Confirmar la expresión del acierto.
 
 ### V1 · game_data_aa.json · verdades · ios 64–99 y non_ios 65–101
 
@@ -441,7 +441,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [72/73] «Numih darreh af ku arraabal xaggeh tan hinnay num ku darreh af isi arraabal xageh yan?» Se han distinguido las dos direcciones del contacto oral. Revisar si xage conserva la intensidad de lamer.
 - [76/77] «Macsu luk abteeh lakal «Ah abewayinniyoy!» itteh tanim taniih?» Comprobar la expresión coloquial de arrepentimiento.
 - [81/-] «Telefonil maxoh yab abteh tan? Abtek neeh waris.» Verificar que el giro denote sexo telefónico y no una conversación sobre sexo.
-- [-/82] «Telefonil maxoh yab abteh tan? Abtek neeh waris, abte week ooqob!» Mismo matiz, con la penalización solo para la respuesta negativa.
+- [-/82] «Telefonil maxoh yab abteh tan? Abtek neeh waris, abte week uqub!» Mismo matiz, con la penalización solo para la respuesta negativa.
 - [91/92] «Inki adda numih iba ku afal hayteh cocotteh tan?» Confirmar el verbo para chupar los pies.
 - [94/96] «Ku kacanu kataysa ku inkihik kicinta kataysa luk amanat kok baysek qafu kaah abtaah?» Comprobar que qafu se interprete como perdonar y no como dejar a la pareja.
 
@@ -449,14 +449,14 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 
 Índices iOS / non_ios. Se mantienen los marcadores de persona y las cantidades originales. Las amenazas y ofertas usan el dólar como unidad compartida, en consonancia con los dilemas previos. Se ha conservado la segunda pregunta sobre la edad del primer beso.
 
-- [-/103] «Ku naharsi bosis wak karmak magidet sugte? Tama loowoh nussi gide adda ooqob!» Confirmar que la penalización sea la mitad de la edad en tragos, sin redondeo añadido.
+- [-/103] «Ku naharsi bosis wak karmak magidet sugte? Tama loowoh nussi gide adda uqub!» Confirmar que la penalización sea la mitad de la edad en tragos, sin redondeo añadido.
 - [106/108] «Internetil atu gurrusteemih taariikal inkihik koo waacissam maca geenaam bictah?» Comprobar el giro para historial de búsqueda en el móvil.
 - [109/111] «Maxoh inkihik koo faxsiisam macaay?» Confirmar que el deseo se entienda como excitación sexual.
 - [120/122] «Ku toobokoytah kacanu kataysa koo kacanuh xiibituh gibbattek maca abta?» Contrastar el giro de intentar ligar y no limitarlo a declararse.
 - [124/126] «Maxxe waqdi aaxige kal, lakal too num kee atu sin aboyyitte hinnay sin kaxxa-abbobti tooboko kinnim teexegek maca abta?» El parentesco se explica indicando que un abuelo de cada jugador era hermano del otro. Comprobar la lectura de primo segundo sin limitar la línea familiar.
 - [129/131] «Ku kacanu kataysah inaa kee abbah qari fan naharsi adda gexxeh ken daaco qaril lee gexxa gita xabbacissek maca abta?» Confirmar que el atasco se entienda como el del inodoro, no el desagüe general.
 - [135/-] «---- maca dooram takkale? Kulli yab qaytol gaba kalam hinnay kulli yab addal baguk ufuy afak xongolo luk yayyaaqam?» Se explica el eructo mediante el sonido del aire que sale del estómago. Verificar naturalidad oral.
-- [-/137] «---- maca dooram takkale? Kulli yab qaytol gaba kalam hinnay kulli yab addal baguk ufuy afak xongolo luk yayyaaqam? Qellitteek ooqob!» Revisar la misma perífrasis, con la penalización por fallo exclusiva de esta versión.
+- [-/137] «---- maca dooram takkale? Kulli yab qaytol gaba kalam hinnay kulli yab addal baguk ufuy afak xongolo luk yayyaaqam? Qellitteek uqub!» Revisar la misma perífrasis, con la penalización por fallo exclusiva de esta versión.
 
 ### V1 · game_data_aa.json · verdades · ios 141–179 y non_ios 143–182
 
@@ -470,6 +470,18 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [171/173] «Daaco qarik tawqeek afal kulli waqdi ku gabitte kalqissaah?» Resuelto el nombre del baño con daaco qari. Comprobar la flexión de kalqissa para lavarse las manos.
 - [-/177] «500 doolar koh yaceenik aaxige sinni numih dacoyta taaqabeeh? Inkihik dagó magide doolar oggolta?» El verbo se aproxima a beber. Validar que se entienda tragar, conservando el precio y la pregunta posterior.
 - [178/181] «Sin inkih paarti fan gexxan. Iyya naharsih xiina? Iyya alkool mangom ooqobeh kas bayseh ugutam maduda? Iyya paarti massoyse num luk maxa?» Se describe la falta de consciencia por exceso de alcohol. Confirmar que no se confunda con dormir.
+
+### V1 · game_data_aa.json · retos · ios 0–20 y non_ios 0–24
+
+Índices iOS / non_ios. Se corrigieron en iOS instrucciones heredadas de non_ios, incluidas las penalizaciones y el reto equivocado del índice 7. El agua de [19] es parte del reto. Se han verificado los imperativos uqub, uquba y ukum en [Ethio Language Box](https://ethiolanguagebox.com/learn?from=English&language=Afar&topic=248) y se ha actualizado el imperativo de las penalizaciones anteriores en verdades.
+
+- [-/0] «---- ku dagarak isih doora aracal afat alaama koh cabay, kalah atu 3 adda uqub.» Se describe el chupetón por la marca que deja. Comprobar el matiz.
+- [2/-] «---- ku aytil essero qellitak koh iyya. Sinam inkih akah taabbeh kaxxa xongolol gacsa acu. Essero aaxigem faxa num inki labis isik yayyaaqay. Tohuk lakal kay aytil essero qellitak kaak ixxi.» Revisar el giro para susurrar. En iOS se quita una prenda y en non_ios[3] se bebe.
+- [5/6] «Atu, ---- kee ---- sitta gabat ibbixa. Ittal 5 adda gubal daffeytaah uguta. Gubal oobtaana kulli adda «Oo, yeey!» inxica.» Se describen las sentadillas. Confirmar que no se interprete como sentarse en una silla.
+- [7/-] «---- fan ciggiilak tamaate aqakkan ku gabat ab.» Se ha eliminado la referencia a la bebida ajena. Confirmar aqakkan como reto.
+- [8/-] «Aka digirta mari doore santa hinnay axcal beyta santa addal yan 5 tiya takkel. Qellitta kulli adda ku amoh derrel inki adda koo casan.» Contrastar la expresión para una colleja por fallo.
+- [12/-] «Dawra inkih ku gulubal daffeytaah ---- faylis, kaa qabbud.» Revisar el matiz jocoso de la adoración de rodillas, también en non_ios[15].
+- [20/-] «---- hundubtaak tu ukum.» Comprobar el término de ombligo como en preferencias[2]. En iOS se come, sin penalización.
 
 ## Progreso activo
 
@@ -530,6 +542,12 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          20
+        ]
       ]
     },
     "non_ios": {
@@ -573,6 +591,12 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
         [
           0,
           182
+        ]
+      ],
+      "retos": [
+        [
+          0,
+          24
         ]
       ]
     }
@@ -18090,7 +18114,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 8,
       "original": "sidoc jinsi gexsit abeh tan? Hinnak ooqob. Aham fursat ko yace takke.",
-      "propuesta": "Inki adda namma num luk ittal maxxeh tan? Maxxe week ooqob! Tah sidocih maxo abtuh koo catam bictah."
+      "propuesta": "Inki adda namma num luk ittal maxxeh tan? Maxxe week uqub! Tah sidocih maxo abtuh koo catam bictah."
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -18489,7 +18513,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 31,
       "original": "xaylo waqdi abte taamah xaylo ma? Kaxxa ma tekke ooqob!",
-      "propuesta": "Qunxa wak abte taqabiitik inkihik kaxxaami macaay? Toh tamah gide kaxxa akke week ooqob!"
+      "propuesta": "Qunxa wak abte taqabiitik inkihik kaxxaami macaay? Toh tamah gide kaxxa akke week uqub!"
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -18664,14 +18688,14 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 56,
       "original": "Koox ma yaaxiga ku baxxaqqa tiya exce, hinnak 2 adda ooqob.",
-      "propuesta": "Kok naaxige wayna inki im neeh waris, kalah 2 adda ooqob."
+      "propuesta": "Kok naaxige wayna inki im neeh waris, kalah 2 adda uqub."
     },
     {
       "ruta": "non_ios/game_data_aa.json",
       "lista": "verdades",
       "indice": 57,
       "original": "Ko ware tiya exce... num yaaxigem takke hinnay ma yaaxigem. Mari true/dirab yaaxige. Yaxigenek atu ooqob!",
-      "propuesta": "Koh tekke hinnay koh tekke wayte missila neeh waris. Aka digirta mari numma kinnim hinnay dirab kinnim dooray. Usun meqe gacsa yeceenik atu ooqob!"
+      "propuesta": "Koh tekke hinnay koh tekke wayte missila neeh waris. Aka digirta mari numma kinnim hinnay dirab kinnim dooray. Usun meqe gacsa yeceenik atu uqub!"
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -18706,7 +18730,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 62,
       "original": "Koox addat iyya luk rooci, iyya kasit, iyya rabiisi abtam exce, hinnak 3 adda ooqob.",
-      "propuesta": "Digirta marak iyya luk maxxa, iyya luk digibta, iyya qidda? Ixxi, kalah 3 adda ooqob!"
+      "propuesta": "Digirta marak iyya luk maxxa, iyya luk digibta, iyya qidda? Ixxi, kalah 3 adda uqub!"
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -18720,7 +18744,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 64,
       "original": "Koox su'aal inki ko essere. 100% numma gacis hinnak 2 adda ooqob.",
-      "propuesta": "Butta inki essero koo esserta. Qellisse kal numma inkih waris, kalah 2 adda ooqob."
+      "propuesta": "Butta inki essero koo esserta. Qellisse kal numma inkih waris, kalah 2 adda uqub."
     },
     {
       "ruta": "ios/game_data_aa.json",
@@ -18986,7 +19010,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 66,
       "original": "gorris abte daroogi inkih migaaqitte exce. Hebelto ma abte ooqob!",
-      "propuesta": "Gibbatte daroogi inkih inki inkih migaaqitte exce. Inki migaq kaadu axce week ooqob!"
+      "propuesta": "Gibbatte daroogi inkih inki inkih migaaqitte exce. Inki migaq kaadu axce week uqub!"
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -19098,7 +19122,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 82,
       "original": "telefoon jinsi gexsit abeh tan? Ee tekkek ware exce. Hinnak ooqob!",
-      "propuesta": "Telefonil maxoh yab abteh tan? Abtek neeh waris, abte week ooqob!"
+      "propuesta": "Telefonil maxoh yab abteh tan? Abtek neeh waris, abte week uqub!"
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -19532,7 +19556,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 103,
       "original": "Naharsi bosis abte waqdi ku age maca? Tama loowo nussi adda ooqob.",
-      "propuesta": "Ku naharsi bosis wak karmak magidet sugte? Tama loowoh nussi gide adda ooqob!"
+      "propuesta": "Ku naharsi bosis wak karmak magidet sugte? Tama loowoh nussi gide adda uqub!"
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -19770,7 +19794,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 137,
       "original": "---- maca doorita takkale: kulli jumla curse luk gaba kala hinnay kulli jumla addat burpi? baxi doorita: ooqob.",
-      "propuesta": "---- maca dooram takkale? Kulli yab qaytol gaba kalam hinnay kulli yab addal baguk ufuy afak xongolo luk yayyaaqam? Qellitteek ooqob!"
+      "propuesta": "---- maca dooram takkale? Kulli yab qaytol gaba kalam hinnay kulli yab addal baguk ufuy afak xongolo luk yayyaaqam? Qellitteek uqub!"
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -20113,7 +20137,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 147,
       "original": "meqe kaxxa dagara le abal num fan xiqsisa, hinnak 3 adda ooqob.",
-      "propuesta": "Digirta marak inkihik meqe dagara le takkale num feerat uybulluy, kalah 3 adda ooqob!"
+      "propuesta": "Digirta marak inkihik meqe dagara le takkale num feerat uybulluy, kalah 3 adda uqub!"
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -20359,12 +20383,334 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 182,
       "original": "jinsi filim wagita?",
       "propuesta": "Porno wagittaah?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- pitcher lee ku amol guba.",
+      "propuesta": "---- inki weelul tan lee inkih ku amol oobisay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- arac dooro, ---- pose dooro. Inki dawra tama arac/pose addat yan, ken labis arrangement luk, hinnak 4 adda ooqob.",
+      "propuesta": "---- arac dooray, ---- ku dagara mannal haytam dooray. Aka digirta mari doore innal sariitah is qurxis. Inki dawra tama aracal tamannal sug."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- su'aal ku ear fan whisper aba. Atu gacsa loud yace. su'aal yaaxige faxa num 5 adda ooqob lakal obba.",
+      "propuesta": "---- ku aytil essero qellitak koh iyya. Sinam inkih akah taabbeh kaxxa xongolol gacsa acu. Essero aaxigem faxa num inki labis isik yayyaaqay. Tohuk lakal kay aytil essero qellitak kaak ixxi."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "Atu kee ---- backs itta fan aba, telefoon jinsi gexsit dirab aba. Koox approve ma abek nammay 3 adda ooqob.",
+      "propuesta": "Atu kee ---- axcat sitta xagak soola. Telefonil maxoh yab abtaana innah aba. Butta sin taama miizaanay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----, ---- kee ---- kulli num ku fan inki slap/tap aba. Kulli numuh 1, 2 hinnay 3 adda ooqob dooro.",
+      "propuesta": "----, ---- kee ---- inki inkih ku qoxol inki adda koo casay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "Atu, ---- kee ---- gaba yabbixak synchronized 5 squats aba. Guba gexxa kulli adda ‘oh, yes’ yace.",
+      "propuesta": "Atu, ---- kee ---- sitta gabat ibbixa. Ittal 5 adda gubal daffeytaah uguta. Gubal oobtaana kulli adda «Oo, yeey!» inxica."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ----, ----, ---- kee ---- kulli num edible tiya geya. Final miksi okme hinnay ooqob.",
+      "propuesta": "----, ----, ----, ---- kee ---- inki inkih ukme duudan inki im geyay. Inkih ittal caddoysa. Atu tama caddo ukum hinnay uqub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "---- ucub inkih ooqob.",
+      "propuesta": "---- fan ciggiilak tamaate aqakkan ku gabat ab."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Aki abal mari doorite bag/backpack addat tan 5 tiya doorita ab. baxi kulli tiya 1 adda ooqob.",
+      "propuesta": "Aka digirta mari doore santa hinnay axcal beyta santa addal yan 5 tiya takkel. Qellitta kulli adda ku amoh derrel inki adda koo casan."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Kulli num gubbi labis color doorita ab. baxi kulli num 1 adda ooqob; verify abtamih yaysiisen.",
+      "propuesta": "Kulli numih addah labisih bisu takkel. Numma kinnim tabluuh inki inkih koo yaybullay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Kulli num shoe miqdar doorita ab. baxi kulli num 1 adda ooqob.",
+      "propuesta": "Kulli numih kabel loowo takkel. Inkihik kaxxam elle qellitte kabel isil hay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "30 sekond breath hold ab",
+      "propuesta": "30 sekondah ku ufuy ibbix."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Kneel abee ---- praise ab 1 dawra, hinnak 4 adda ooqob.",
+      "propuesta": "Dawra inkih ku gulubal daffeytaah ---- faylis, kaa qabbud."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Koox doorita numih butti clap/slap ab",
+      "propuesta": "Butta doorita numih darre cas."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Breakdance dago ab",
+      "propuesta": "Breakdance digir."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 15,
+      "original": "aasuk kee qariib kaxxa daansi ab",
+      "propuesta": "Ku kasal yamaate gittek inkihik sinam yasguule gital digir."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Keeke daansi ab",
+      "propuesta": "Macarena digir."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "---- luk tango ab. Inki waace abtek 2 adda ooqob.",
+      "propuesta": "---- luk tango digir."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "Koox doorita gada fan daansi ab.",
+      "propuesta": "Butta doorita gadal digir."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "gaba male 2 adda ooqob. Ma duuddek 4 penalty ooqob oss.",
+      "propuesta": "Ku gabitte xoqoysimte kal figgaanik 2 adda lee uqub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "---- navel-ak inki adda ooqob hinnay 3 adda ooqob.",
+      "propuesta": "---- hundubtaak tu ukum."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- ku dagara elle faxxa hickey aba, hinnak atu 3 adda ooqob.",
+      "propuesta": "---- ku dagarak isih doora aracal afat alaama koh cabay, kalah atu 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- pitcher lee ku amol guba.",
+      "propuesta": "---- inki weelul tan lee inkih ku amol oobisay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- arac dooro, ---- pose dooro. Inki dawra tama arac/pose addat yan, ken labis arrangement luk, hinnak 4 adda ooqob.",
+      "propuesta": "---- arac dooray, ---- ku dagara mannal haytam dooray. Aka digirta mari doore innal sariitah is qurxis. Inki dawra tama aracal tamannal sug, kalah 4 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- su'aal ku ear fan whisper aba. Atu gacsa loud yace. su'aal yaaxige faxa num 5 adda ooqob lakal obba.",
+      "propuesta": "---- ku aytil essero qellitak koh iyya. Sinam inkih akah taabbeh kaxxa xongolol gacsa acu. Essero aaxigem faxa num 5 adda uqubay. Tohuk lakal kay aytil essero qellitak kaak ixxi."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "Atu kee ---- backs itta fan aba, telefoon jinsi gexsit dirab aba. Koox approve ma abek nammay 3 adda ooqob.",
+      "propuesta": "Atu kee ---- axcat sitta xagak soola. Telefonil maxoh yab abtaana innah aba. Butta sin taama oggolte week sin nammay inki inkih 3 adda uquba."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- kee ---- kulli num ku fan inki slap/tap aba. Kulli numuh 1, 2 hinnay 3 adda ooqob dooro.",
+      "propuesta": "----, ---- kee ---- inki inkih ku qoxol inki adda koo casay. Atu doorte innal inki inkih 1, 2 hinnay 3 adda ken uqubsiis."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "Atu, ---- kee ---- gaba yabbixak synchronized 5 squats aba. Guba gexxa kulli adda ‘oh, yes’ yace.",
+      "propuesta": "Atu, ---- kee ---- sitta gabat ibbixa. Ittal 5 adda gubal daffeytaah uguta. Gubal oobtaana kulli adda «Oo, yeey!» inxica."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "----, ----, ----, ---- kee ---- kulli num edible tiya geya. Final miksi okme hinnay ooqob.",
+      "propuesta": "----, ----, ----, ---- kee ---- inki inkih ukme duudan inki im geyay. Inkih ittal caddoysa. Atu tama caddo ukum hinnay uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "27×6 maca? Gacsa baxi tek 2 adda ooqob.",
+      "propuesta": "27×6 macaay? Qellitteek 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "ucub inkih inki adda ooqob!",
+      "propuesta": "Hayya! Ku kaas inki adda inkih uqub!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "---- ucub inkih ooqob.",
+      "propuesta": "---- kaas addal tanim inkih uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Aki abal mari doorite bag/backpack addat tan 5 tiya doorita ab. baxi kulli tiya 1 adda ooqob.",
+      "propuesta": "Aka digirta mari doore santa hinnay axcal beyta santa addal yan 5 tiya takkel. Qellitta kulli adda inki adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Kulli num gubbi labis color doorita ab. baxi kulli num 1 adda ooqob; verify abtamih yaysiisen.",
+      "propuesta": "Kulli numih addah labisih bisu takkel. Qellitta kulli adda inki adda uqub. Numma kinnim tabluuh inki inkih koo yaybullay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Kulli num shoe miqdar doorita ab. baxi kulli num 1 adda ooqob.",
+      "propuesta": "Kulli numih kabel loowo takkel. Qellitta kulli adda inki adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "30 sekond breath hold ab hinnay 2 adda ooqob.",
+      "propuesta": "30 sekondah ku ufuy ibbix, kalah 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 15,
+      "original": "Kneel abee ---- praise ab 1 dawra, hinnak 4 adda ooqob.",
+      "propuesta": "Dawra inkih ku gulubal daffeytaah ---- faylis, kaa qabbud, kalah 4 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Koox doorita numih butti clap/slap ab hinnay 3 adda ooqob.",
+      "propuesta": "Butta doorita numih darre cas, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Breakdance dago ab hinnay 2 adda ooqob.",
+      "propuesta": "Breakdance digir, kalah 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "aasuk kee qariib kaxxa daansi ab hinnay 3 adda ooqob.",
+      "propuesta": "Ku kasal yamaate gittek inkihik sinam yasguule gital digir, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Keeke daansi ab hinnay 2 adda ooqob.",
+      "propuesta": "Macarena digir, kalah 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "---- luk tango ab. Inki waace abtek 2 adda ooqob.",
+      "propuesta": "---- luk tango digir. Cine num 2 adda uqubay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Koox doorita gada fan daansi ab.",
+      "propuesta": "Butta doorita gadal digir."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "Nose luk 1 adda ooqob hinnay af luk 5 adda ooqob.",
+      "propuesta": "Ku sanak inki adda uqub hinnay ku afak 5 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "gaba male 2 adda ooqob. Ma duuddek 4 penalty ooqob oss.",
+      "propuesta": "Ku gabitte xoqoysimte kal 2 adda uqub. Duddu waytek digaalah 4 adda ossiisak uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 24,
+      "original": "10 numuk duma jinsi gexsit abeh tanik 3 adda ooqob.",
+      "propuesta": "10 numuk daga luk maxxeh tanik 3 adda uqub."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    21
   ]
 }
 ```
