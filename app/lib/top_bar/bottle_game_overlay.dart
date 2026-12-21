@@ -213,7 +213,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
           builder: (context, angle, child) => Transform.rotate(angle: angle, child: child),
           child: IgnorePointer(child: RepaintBoundary(child: SizedBox.square(
             dimension: size * 0.88,
-            child: Image.asset('assets/icons/bottle_game.webp', fit: BoxFit.contain,
+            child: Image.asset('assets/bottles/bottle_game.webp', fit: BoxFit.contain,
               errorBuilder: (context, error, stackTrace) => BottleGraphic(size: size * 0.88, color: accent))
           )))
         ))
