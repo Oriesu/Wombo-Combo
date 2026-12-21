@@ -411,11 +411,11 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 
 Índices iOS / non_ios. El giro para la edad se apoya en [Ethio Language Box](https://ethiolanguagebox.com/learn?from=English&language=Afar&topic=29). En las preguntas de intimidad se distingue entre besar y tener relaciones sexuales.
 
-- [1/1] «Kartuunil tabte marak iyya luk maxam faxxa?» Confirmar que kartuun se interprete como personaje de animación.
+- [1/1] «Kartuunil tuble marak iyya luk maxam faxxa?» Confirmar que kartuun se interprete como personaje de animación.
 - [5/5] «Inki adda ku jinsih doorol nammabagitteh tan?» Comprobar el giro para cuestionarse la propia orientación sexual, sin sugerir una elección de identidad.
 - [8/-] «Inki adda namma num luk ittal maxxeh tan?» Pregunta sin penalización en iOS.
 - [-/8] «Inki adda namma num luk ittal maxxeh tan? Maxxe week ooqob! Tah sidocih maxo abtuh koo catam bictah.» Confirmar la negación condicional. Solo aquí debe invitarse a beber si la respuesta es negativa.
-- [9/9] «Xiinak maxoh kumaati tableeh orgaazim geyteh tan? Neeh waris!» Validar kumaati en el sentido de sueño erótico y el registro de la pregunta.
+- [9/9] «Xiinak maxoh kumaati tubleeh orgaazim geyteh tan? Neeh waris!» Validar kumaati en el sentido de sueño erótico y el registro de la pregunta.
 - [11/11] «Inki bar addal inkik daga num luk sitta fugutteh tan?» El beso se usa por lío romántico. Confirmar que no sugiera una relación más larga.
 - [24/24] «Sin inkih maaraatoon erdet tanin! Iyya naharsih guffa? Iyya gublo afak tawqem fanah erda? Iyya qiyaano aba?» Verificar la naturalidad de la exageración sobre los pulmones.
 - [26/26] «Maxxe aroocak inkihik qajab leemi anni aracay?» Interrogativo resuelto con anni. Queda por contrastar el superlativo para lugar extraño.
@@ -431,6 +431,19 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [43/44] «Maxol abteemik inkihik ceeba leemi macaay?» Verificar la carga sexual frente a la interpretación de vergüenza.
 - [47/48] «100 liggida wacat barad takkeh sugteek lakal ugutteh naharsih maca esserta?» Confirmar el uso de barad para el estado de congelación durante cien años.
 - [-/57] «Koh tekke hinnay koh tekke wayte missila neeh waris. Aka digirta mari numma kinnim hinnay dirab kinnim dooray. Usun meqe gacsa yeceenik atu ooqob!» La penalización debe recaer en quien cuenta la historia si los demás aciertan. Confirmar la expresión del acierto.
+
+### V1 · game_data_aa.json · verdades · ios 64–99 y non_ios 65–101
+
+Índices iOS / non_ios. El índice extra non_ios[94] pregunta por pagar por sexo. En la pregunta posterior se recupera cuánto pagaría el jugador por volver al pasado. Apoyo para la flexión en [maxe](https://en.wiktionary.org/wiki/maxe#Afar), [fugute](https://en.wiktionary.org/wiki/fugute#Afar) y [garaqe](https://en.wiktionary.org/wiki/garaqe#Afar).
+
+- [66/67] «Sanat 2040 kinni. Iyya gadda le? Iyya haadda makiina kaxe? Iyya riqih gubal dabqa?» Confirmar riqi para puente y el verbo para conducir el coche volador.
+- [67/68] «Qawwalaylat tanih digirta marak 2 numuh telefon abte. Iyya sissikuk gacsa koh yace? Iyya ciggiila ayyam gacsa koh yace?» Comprobar que qawwalayla se entienda como peligro, sin restringirlo a un delito.
+- [72/73] «Numih darreh af ku arraabal xaggeh tan hinnay num ku darreh af isi arraabal xageh yan?» Se han distinguido las dos direcciones del contacto oral. Revisar si xage conserva la intensidad de lamer.
+- [76/77] «Macsu luk abteeh lakal «Ah abewayinniyoy!» itteh tanim taniih?» Comprobar la expresión coloquial de arrepentimiento.
+- [81/-] «Telefonil maxoh yab abteh tan? Abtek neeh waris.» Verificar que el giro denote sexo telefónico y no una conversación sobre sexo.
+- [-/82] «Telefonil maxoh yab abteh tan? Abtek neeh waris, abte week ooqob!» Mismo matiz, con la penalización solo para la respuesta negativa.
+- [91/92] «Inki adda numih iba ku afal hayteh cocotteh tan?» Confirmar el verbo para chupar los pies.
+- [94/96] «Ku kacanu kataysa ku inkihik kicinta kataysa luk amanat kok baysek qafu kaah abtaah?» Comprobar que qafu se interprete como perdonar y no como dejar a la pareja.
 
 ## Progreso activo
 
@@ -489,7 +502,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "verdades": [
         [
           0,
-          63
+          99
         ]
       ]
     },
@@ -533,7 +546,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "verdades": [
         [
           0,
-          64
+          101
         ]
       ]
     }
@@ -17792,7 +17805,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 1,
       "original": "Ma cartoon character luk jinsi gexsit abtam faxxa?",
-      "propuesta": "Kartuunil tabte marak iyya luk maxam faxxa?"
+      "propuesta": "Kartuunil tuble marak iyya luk maxam faxxa?"
     },
     {
       "ruta": "ios/game_data_aa.json",
@@ -17848,7 +17861,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 9,
       "original": "lee le kumaati leeh sugteh tan? ware exce.",
-      "propuesta": "Xiinak maxoh kumaati tableeh orgaazim geyteh tan? Neeh waris!"
+      "propuesta": "Xiinak maxoh kumaati tubleeh orgaazim geyteh tan? Neeh waris!"
     },
     {
       "ruta": "ios/game_data_aa.json",
@@ -18002,7 +18015,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 1,
       "original": "Ma cartoon character luk jinsi gexsit abtam faxxa?",
-      "propuesta": "Kartuunil tabte marak iyya luk maxam faxxa?"
+      "propuesta": "Kartuunil tuble marak iyya luk maxam faxxa?"
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -18058,7 +18071,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 9,
       "original": "lee le kumaati leeh sugteh tan? ware exce.",
-      "propuesta": "Xiinak maxoh kumaati tableeh orgaazim geyteh tan? Neeh waris!"
+      "propuesta": "Xiinak maxoh kumaati tubleeh orgaazim geyteh tan? Neeh waris!"
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -18205,7 +18218,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 30,
       "original": "Wagite jinsi filim viidiyoo qariib kaxxa ma?",
-      "propuesta": "Tabte porno viidiyootak inkihik qajab leemi anni viidiyooy?"
+      "propuesta": "Tuble porno viidiyootak inkihik qajab leemi anni viidiyooy?"
     },
     {
       "ruta": "ios/game_data_aa.json",
@@ -18443,7 +18456,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "lista": "verdades",
       "indice": 30,
       "original": "Wagite jinsi filim viidiyoo qariib kaxxa ma?",
-      "propuesta": "Tabte porno viidiyootak inkihik qajab leemi anni viidiyooy?"
+      "propuesta": "Tuble porno viidiyootak inkihik qajab leemi anni viidiyooy?"
     },
     {
       "ruta": "non_ios/game_data_aa.json",
@@ -18682,12 +18695,523 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 64,
       "original": "Koox su'aal inki ko essere. 100% numma gacis hinnak 2 adda ooqob.",
       "propuesta": "Butta inki essero koo esserta. Qellisse kal numma inkih waris, kalah 2 adda ooqob."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "miqdar really matter aba? Maca sabbatah?",
+      "propuesta": "Nummah gide fayda leeh? Maca sabbatah?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "gorris abte daroogi inkih migaaqitte exce.",
+      "propuesta": "Gibbatte daroogi inkih inki inkih migaaqitte exce."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "2040: iyya rich, iyya flying makiina, iyya bridge gubat daffeyta?",
+      "propuesta": "Sanat 2040 kinni. Iyya gadda le? Iyya haadda makiina kaxe? Iyya riqih gubal dabqa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Emergency addat 2 abal mari seecta: iyya immediately gacisa, iyya inki ayro 7 lakal?",
+      "propuesta": "Qawwalaylat tanih digirta marak 2 numuh telefon abte. Iyya sissikuk gacsa koh yace? Iyya ciggiila ayyam gacsa koh yace?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "kacanu addat tan? Iyya fan?",
+      "propuesta": "Kacanul raddeh tan? Iyya kicinta?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Amah tan nammay num luk sidoc jinsi gexsit abtam duudda?",
+      "propuesta": "Ah tan marak namma num luk ittal maxam faxxa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "inki jinsi num bosis abeh tan?",
+      "propuesta": "Ku jinsi le num fugutteh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "qadaaga akke wayta arac addat qadaaga abeh tan? Elle?",
+      "propuesta": "Cagalah qari akke wayta aracal gudaaqe abteh tan? Ankel?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Gubti duub lik abte hinnay ko lik abeh yan?",
+      "propuesta": "Numih darreh af ku arraabal xaggeh tan hinnay num ku darreh af isi arraabal xageh yan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "jinsi shay geyeyteh tan? Ma?",
+      "propuesta": "Maxoh digir abtuh uwwayti xaamteh tan? Anniimay?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Exam addat amanat baysa abeh tan?",
+      "propuesta": "Imtixaanil aka numih gacsa kak kutubteh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "ina kee abba jinsi gexsit xongolo obbe hinnay wagiteh tan?",
+      "propuesta": "Ku ina kee ku abba maxaanah tanin wak ken toobbeh hinnay tubleh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "macsu kinnuk abte taam lakal nisbo abeh tan?",
+      "propuesta": "Macsu luk abteeh lakal «Ah abewayinniyoy!» itteh tanim taniih?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "sidocak maggo jinsi gexsit culeh tan? Hinnak gorris abtam faxxa?",
+      "propuesta": "Mango num ittal maxa aracal edde culteh tan? Edde cultam faxxa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "online geyte num luk kacanu gexso abeh tan?",
+      "propuesta": "Internetil teexege num luk angaarawteh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "baxsi abeh tan?",
+      "propuesta": "Inki adda tu garaqteh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "angaaraw addat amanat baysa abeh tan? Iyya luk?",
+      "propuesta": "Kacanu addal amanat baysiteh tan? Iyya luk?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "telefoon jinsi gexsit abeh tan? Ee tekkek ware exce.",
+      "propuesta": "Telefonil maxoh yab abteh tan? Abtek neeh waris."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "inki jinsi num luk jinsi gexsit abeh tan?",
+      "propuesta": "Ku jinsi le num luk maxxeh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Amah tan num luk jinsi gexsit abeh tan?",
+      "propuesta": "Ah tan marak num luk maxxeh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "ina kee abba qama addat jinsi gexsit abeh tan?",
+      "propuesta": "Ku ina kee ku abba edde xiinan aracal maxxeh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "kacanu num ina kee abba qama addat jinsi gexsit abeh tan?",
+      "propuesta": "Ku kacanu kataysah ina kee abba edde xiinan aracal maxxeh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "ellecabo ayro 7 jinsi gexsit 2 adda duma abeh tan?",
+      "propuesta": "Tatre 7 ayró addal namma addak daga maxxeh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "ummatta arac arac addat jinsi gexsit abeh tan?",
+      "propuesta": "Ummattah aracal maxxeh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Amah tan num fan lee le kumaati leeh tan?",
+      "propuesta": "Ah tan marak num luk maxxah tanim kumaatiil tubleeh xiinak orgaazim geyteh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Amah tan num luk jinsi gexsit abtam faxxa?",
+      "propuesta": "Ah tan marak luk maxam faxxa num yanih?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Isi baxxaqqa yaanam dirab abta ta tiya le?",
+      "propuesta": "Isik mangom itta dirab taniih?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Foot suck abeh tan?",
+      "propuesta": "Inki adda numih iba ku afal hayteh cocotteh tan?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "zombi apocalypse: iyya bunker le, iyya naharsi rabta, iyya zombi luk jinsi gexsit aba?",
+      "propuesta": "Zombitte nee weerartan! Digirta marak iyya ardi gubal qellitta qari le? Iyya naharsih raba? Iyya zombi luk maxa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "Past waqdi fan gacamih lakqo yace takke? Ma waqdi kee maca sabab?",
+      "propuesta": "Tatre waqti fan gactuh lakqo tacem faxxa? Magide lakqo? Anni waqti fan? Maca abtuh?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "kacanu num ku meqe kaxxa kataysa luk amanat baysa abtek forgive abta?",
+      "propuesta": "Ku kacanu kataysa ku inkihik kicinta kataysa luk amanat kok baysek qafu kaah abtaah?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "Total aaxige sinni num rabiisi abtamih ma minimum reward faxxa?",
+      "propuesta": "Abadan aaxige wayta num qiddamkeh magide lakqo koh yaceenim faxxa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Eyebrows inkih shave abtamih ma minimum reward?",
+      "propuesta": "Ku namma minin inkih moolo abtuh magide lakqo koh yaceenim faxxa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Ma jinsi taama atu abadan ma gorris abta takkale?",
+      "propuesta": "Maxol abadan gibbatte waytam takkaleemi macaay?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "jinsi filim filim num tekkek ku stage migaq ma?",
+      "propuesta": "Porno filmittel mashhuur tekkek maca migaaqal koo seecaanam faxxa?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "10 liggida gubal gactek maca milaagta?",
+      "propuesta": "10 liggida derre fan gactek maca milaagta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "miqdar really matter aba? Maca sabbatah?",
+      "propuesta": "Nummah gide fayda leeh? Maca sabbatah?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "gorris abte daroogi inkih migaaqitte exce. Hebelto ma abte ooqob!",
+      "propuesta": "Gibbatte daroogi inkih inki inkih migaaqitte exce. Inki migaq kaadu axce week ooqob!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "2040: iyya rich, iyya flying makiina, iyya bridge gubat daffeyta?",
+      "propuesta": "Sanat 2040 kinni. Iyya gadda le? Iyya haadda makiina kaxe? Iyya riqih gubal dabqa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Emergency addat 2 abal mari seecta: iyya immediately gacisa, iyya inki ayro 7 lakal?",
+      "propuesta": "Qawwalaylat tanih digirta marak 2 numuh telefon abte. Iyya sissikuk gacsa koh yace? Iyya ciggiila ayyam gacsa koh yace?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "kacanu addat tan? Iyya fan?",
+      "propuesta": "Kacanul raddeh tan? Iyya kicinta?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Amah tan nammay num luk sidoc jinsi gexsit abtam duudda?",
+      "propuesta": "Ah tan marak namma num luk ittal maxam faxxa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "inki jinsi num bosis abeh tan?",
+      "propuesta": "Ku jinsi le num fugutteh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "qadaaga akke wayta arac addat qadaaga abeh tan? Elle?",
+      "propuesta": "Cagalah qari akke wayta aracal gudaaqe abteh tan? Ankel?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Gubti duub lik abte hinnay ko lik abeh yan?",
+      "propuesta": "Numih darreh af ku arraabal xaggeh tan hinnay num ku darreh af isi arraabal xageh yan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "jinsi shay geyeyteh tan? Ma?",
+      "propuesta": "Maxoh digir abtuh uwwayti xaamteh tan? Anniimay?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "Exam addat amanat baysa abeh tan?",
+      "propuesta": "Imtixaanil aka numih gacsa kak kutubteh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "ina kee abba jinsi gexsit xongolo obbe hinnay wagiteh tan?",
+      "propuesta": "Ku ina kee ku abba maxaanah tanin wak ken toobbeh hinnay tubleh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "macsu kinnuk abte taam lakal nisbo abeh tan?",
+      "propuesta": "Macsu luk abteeh lakal «Ah abewayinniyoy!» itteh tanim taniih?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "sidocak maggo jinsi gexsit culeh tan? Hinnak gorris abtam faxxa?",
+      "propuesta": "Mango num ittal maxa aracal edde culteh tan? Edde cultam faxxa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "online geyte num luk kacanu gexso abeh tan?",
+      "propuesta": "Internetil teexege num luk angaarawteh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "baxsi abeh tan?",
+      "propuesta": "Inki adda tu garaqteh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "angaaraw addat amanat baysa abeh tan? Iyya luk?",
+      "propuesta": "Kacanu addal amanat baysiteh tan? Iyya luk?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "telefoon jinsi gexsit abeh tan? Ee tekkek ware exce. Hinnak ooqob!",
+      "propuesta": "Telefonil maxoh yab abteh tan? Abtek neeh waris, abte week ooqob!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "inki jinsi num luk jinsi gexsit abeh tan?",
+      "propuesta": "Ku jinsi le num luk maxxeh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "Amah tan num luk jinsi gexsit abeh tan?",
+      "propuesta": "Ah tan marak num luk maxxeh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "ina kee abba qama addat jinsi gexsit abeh tan?",
+      "propuesta": "Ku ina kee ku abba edde xiinan aracal maxxeh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "kacanu num ina kee abba qama addat jinsi gexsit abeh tan?",
+      "propuesta": "Ku kacanu kataysah ina kee abba edde xiinan aracal maxxeh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "ellecabo ayro 7 jinsi gexsit 2 adda duma abeh tan?",
+      "propuesta": "Tatre 7 ayró addal namma addak daga maxxeh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "ummatta arac arac addat jinsi gexsit abeh tan?",
+      "propuesta": "Ummattah aracal maxxeh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Amah tan num fan lee le kumaati leeh tan?",
+      "propuesta": "Ah tan marak num luk maxxah tanim kumaatiil tubleeh xiinak orgaazim geyteh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Amah tan num luk jinsi gexsit abtam faxxa?",
+      "propuesta": "Ah tan marak luk maxam faxxa num yanih?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Isi baxxaqqa yaanam dirab abta ta tiya le?",
+      "propuesta": "Isik mangom itta dirab taniih?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Foot suck abeh tan?",
+      "propuesta": "Inki adda numih iba ku afal hayteh cocotteh tan?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "zombi apocalypse: iyya bunker le, iyya naharsi rabta, iyya zombi luk jinsi gexsit aba?",
+      "propuesta": "Zombitte nee weerartan! Digirta marak iyya ardi gubal qellitta qari le? Iyya naharsih raba? Iyya zombi luk maxa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Amah tan num luk iraaqamih lakqo yace takke? Ma quantity? Iyya?",
+      "propuesta": "Ah tan marak num luk maxxuh lakqo tacem faxxa? Magide? Iyya luk?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "Past waqdi fan gacamih lakqo yace takke? Ma waqdi kee maca sabab?",
+      "propuesta": "Tatre waqti fan gactuh lakqo tacem faxxa? Magide lakqo? Anni waqti fan? Maca abtuh?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "kacanu num ku meqe kaxxa kataysa luk amanat baysa abtek forgive abta?",
+      "propuesta": "Ku kacanu kataysa ku inkihik kicinta kataysa luk amanat kok baysek qafu kaah abtaah?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Total aaxige sinni num rabiisi abtamih ma minimum reward faxxa?",
+      "propuesta": "Abadan aaxige wayta num qiddamkeh magide lakqo koh yaceenim faxxa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Eyebrows inkih shave abtamih ma minimum reward?",
+      "propuesta": "Ku namma minin inkih moolo abtuh magide lakqo koh yaceenim faxxa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Ma jinsi taama atu abadan ma gorris abta takkale?",
+      "propuesta": "Maxol abadan gibbatte waytam takkaleemi macaay?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "jinsi filim filim num tekkek ku stage migaq ma?",
+      "propuesta": "Porno filmittel mashhuur tekkek maca migaaqal koo seecaanam faxxa?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "10 liggida gubal gactek maca milaagta?",
+      "propuesta": "10 liggida derre fan gactek maca milaagta?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    64
+    100
   ]
 }
 ```
