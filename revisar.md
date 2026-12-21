@@ -568,6 +568,18 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
 - [178/197] «Inki birti lakqo amol qambis. Fooca yumbullek inki labis isik yayyaaq. Darre yumbullek faxxa digirta numuk inki labis yayyaaq.» Verificar la terminología para las dos caras de la moneda, también en el lanzamiento anterior y en non_ios[198].
 - [180/-] «Ugut, digirta marak namma num door. Cupidih innah kacanu qarsitte ken fan qambista innah ab. Usun nammay sitta fugutay.» Contrastar el nombre de las flechas de Cupido también en non_ios[200].
 
+### V1 · game_data_aa.json · retos · ios 181–202 y non_ios 201–228
+
+Índices iOS / non_ios. Restaurados los dos desenlaces del cumpleaños según plataforma, y las dos causas diferentes para jugar con la lengua fuera. Se conserva la repetición de enseñar las tres últimas fotos. Apoyo para la negación de los imperativos en [exce](https://en.wiktionary.org/wiki/exce#Afar) y [yaabe](https://en.wiktionary.org/wiki/yaabe#Afar).
+
+- [183/-] «Aaxige sinni numuh telefon ab. Usuule kal «Kaa qidneh. Away kay dagara maca abna?» kaak inxic.» Confirmar que la llamada fingida conserve un tono serio. La amenaza forma parte del texto del juego en ambas versiones.
+- [187/207] «Ku af faxxa taaqabem edde kibis. Ku dawri qagitta fanah maaqabin, tufo kaadu mahayin.» Revisar el giro para retener el líquido sin tragar ni escupir.
+- [-/213] «Yab male celis, aka mari maca kinnim yakkalay! Labnah inki koqosol arraaba taturtam.» Comprobar la denominación coloquial de testículo en consonancia con preferencias[87/93].
+- [191/-] «---- luk intit sitta wagita, sin inkihik meqe reggetoonih qangooru dawra dawral inxica. Naharsih yasuule hinnay qellitte num kasaarah.» Verificar la grafía del género musical y el sentido de turnarse con la letra. Se mantiene el estilo del original español también en non_ios[215].
+- [-/217] «Inkihik ku inti geyte numih darrel inki aro ab, kalah 3 adda uqub.» Confirmar el giro de atracción física para elegir a la persona.
+- [194/219] «Inki dawra inkih ku namma gaba sittal casak sug, masoolin.» Comprobar la expresión del aplauso continuado.
+- [201/-] «Ku migdal yan num luk darre kaavisak sitta xagak digir.» Se describe el movimiento de perreo en ambas versiones. Revisar naturalidad y registro.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -631,7 +643,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "retos": [
         [
           0,
-          180
+          202
         ]
       ]
     },
@@ -681,7 +693,7 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "retos": [
         [
           0,
-          200
+          228
         ]
       ]
     }
@@ -23128,12 +23140,362 @@ Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de 
       "indice": 200,
       "original": "Stand ab, Cupid innah 2 doorite num fan imaginary arrow yac. Usun fugutan hinnay 3 adda ooqob.",
       "propuesta": "Ugut, digirta marak namma num door. Cupidih innah kacanu qarsitte ken fan qambista innah ab. Usun nammay sitta fugutay, kalah 3 adda uqubay."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "qaxxam doorit seeco abee duma num orgaazim xongolo tammoysi ab",
+      "propuesta": "Doorite kal inki numuh telefon ab, orgaazim geyah yan idalti xongolo celis."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "ciggiila seeco num fan seeco ab",
+      "propuesta": "Ellecaboh telefonil luk yabte numuh telefon ab."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "aaxige sinni num fan seeco abee serious innah ‘Usuk ni baysine. Dead dagara mannal abna?’ yace",
+      "propuesta": "Aaxige sinni numuh telefon ab. Usuule kal «Kaa qidneh. Away kay dagara maca abna?» kaak inxic."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "buxammara num fan seeco abee atu pregnant hinnay num pregnant absiiste yaamine, hinnak 5 adda ooqob.",
+      "propuesta": "Ku buxah marak numuh telefon ab. Gudda leem hinnay num gudda abtissém kaa aaminsis."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "qaxxam doorit number fan seeco abee pizza order ab. ‘baxi telefoon loowo’ yaceen kaadu insist ab.",
+      "propuesta": "Doorite kal inki telefon loowol seec, inki piitsa esser. «Loowo qellitte!» kok iyyeenik kaadu essero macabin."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "M luk qimbisa naharsi telefoon num fan seeco ab, Mama akke waytek, Happy Birthday gada yace ab. meqe gaba-kal tekkek num inki dooro ucub inkih ooqobsiis.",
+      "propuesta": "Ku telefonul M fidelat qimbisa naharsi migaaqih numuh seec, ku ina cab. «Happy Birthday» gad kaah inxic. Abtek aka gad iyya num door."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Ku af faxxiima liquid luk inki ab. ciggiila dawra fan swallow hinnay spit ma ab.",
+      "propuesta": "Ku af faxxa taaqabem edde kibis. Ku dawri qagitta fanah maaqabin, tufo kaadu mahayin."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "farriima app luk numuh ku meqe orgasmih imitation xongolo farriima rub.",
+      "propuesta": "Inkihik meqe orgaazim geyte innah ab, tama xongolo WhatsAppil numuh rub."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "Inki dawra inti close ab",
+      "propuesta": "Inki dawra inkih ku intitte xabbac."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "labis addat ice cube culsis, melt aba fan dacris.",
+      "propuesta": "Ku kamiis addal qunxa barad exxa culus, lee takkem fanah elle cab."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "---- inti wagitak meqe kaxxa rap lines itta luk yace. Naharsi yaska hinnay qangara baysa num ooqob.",
+      "propuesta": "---- luk intit sitta wagita, sin inkihik meqe reggetoonih qangooru dawra dawral inxica. Naharsih yasuule hinnay qellitte num kasaarah."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "amo back ab, playing card forehead amol culus, gaba male af fan gexsiis. Baxsimek ooqob.",
+      "propuesta": "Amol wagit, ku qaadal inki kaarta hay. Ku gabitte xoqoysimte kal ku af fan tet gexsiis."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "suura qari ciggiila 3 suura yaysiise.",
+      "propuesta": "Ku telefonih suuraarak ellecaboh sidoc neeh uybulluy."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 194,
+      "original": "Inki dawra nonstop clap ab.",
+      "propuesta": "Inki dawra inkih ku namma gaba sittal casak sug, masoolin."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "ciggiila dawra fan curse ma yace",
+      "propuesta": "Ku dawri qagitta fanah inki uma qangara kaadu maxcin."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Inki dawra yab ma ab",
+      "propuesta": "Inki dawrah mayaabin."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "30 sekond blink ma ab",
+      "propuesta": "30 sekondah inki adda kaadu ku inti maxabbacin."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "alkooli allergy dirab ab, tongue swell innah yaysiise. Inki dawra tongue iro luk abal ab hinnay 5 adda ooqob.",
+      "propuesta": "Ku arraabak tu macusitta innah ab. Inki dawrah ku arraaba irol haytak digir."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "gaba knee gubat culsis, inki gaba luk nose yabbix. 10 sekond hold ab.",
+      "propuesta": "Ku gaba ku gulub gubaak taturseeh tama gabat ku san xag. Aka mari kol yasuuleenih anuk 10 sekondah tamannal sug."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "ciggiila 3 dawra stand ab",
+      "propuesta": "Ciggiila 3 dawrah sool."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Ku migdal abal num fan grind daansi ab",
+      "propuesta": "Ku migdal yan num luk darre kaavisak sitta xagak digir."
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Realistic wish inki esse. Abal gaba kalta fanah aki mari tekkemih cato abaan.",
+      "propuesta": "Takkem duudda inki niya waris. Abal gaba kala fanah aka digirta mari ku niya koh kibisaanam faxximta."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "qaxxam doorit seeco abee duma num orgaazim xongolo tammoysi ab hinnay 5 adda ooqob.",
+      "propuesta": "Doorite kal inki numuh telefon ab, orgaazim geyah yan idalti xongolo celis, kalah 5 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "ciggiila seeco num fan seeco ab hinnay 3 adda ooqob.",
+      "propuesta": "Ellecaboh telefonil luk yabte numuh telefon ab, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "aaxige sinni num fan seeco abee serious innah ‘Usuk ni baysine. Dead dagara mannal abna?’ yace hinnay 3 adda ooqob.",
+      "propuesta": "Aaxige sinni numuh telefon ab. Usuule kal «Kaa qidneh. Away kay dagara maca abna?» kaak inxic, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "buxammara num fan seeco abee atu pregnant hinnay num pregnant absiiste yaamine, hinnak 5 adda ooqob.",
+      "propuesta": "Ku buxah marak numuh telefon ab. Gudda leem hinnay num gudda abtissém kaa aaminsis, kalah 5 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "qaxxam doorit number fan seeco abee pizza order ab. ‘baxi telefoon loowo’ yaceen kaadu insist ab.",
+      "propuesta": "Doorite kal inki telefon loowol seec, inki piitsa esser. «Loowo qellitte!» kok iyyeenik kaadu essero macabin."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "M luk qimbisa naharsi telefoon num fan seeco ab, Mama akke waytek, Happy Birthday gada yace ab. meqe gaba-kal tekkek num inki dooro ucub inkih ooqobsiis.",
+      "propuesta": "Ku telefonul M fidelat qimbisa naharsi migaaqih numuh seec, ku ina cab. «Happy Birthday» gad kaah inxic. Abtek digirta marak num door, isi kaas inkih uqubay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "Ku af faxxiima liquid luk inki ab. ciggiila dawra fan swallow hinnay spit ma ab.",
+      "propuesta": "Ku af faxxa taaqabem edde kibis. Ku dawri qagitta fanah maaqabin, tufo kaadu mahayin."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "farriima app luk numuh ku meqe orgasmih imitation xongolo farriima rub.",
+      "propuesta": "Inkihik meqe orgaazim geyte innah ab, tama xongolo WhatsAppil numuh rub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "farriima app luk ---- fan jinsi suura rub.",
+      "propuesta": "WhatsAppil ---- maxo faxsiisa suura rub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Inki dawra inti close ab hinnay 3 adda ooqob.",
+      "propuesta": "Inki dawra inkih ku intitte xabbac, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "labis addat ice cube culsis, melt aba fan dacris.",
+      "propuesta": "Ku kamiis addal qunxa barad exxa culus, lee takkem fanah elle cab."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "doorita absiisamih act ab: lab jinsi exxa cayla luk raqta.",
+      "propuesta": "Yab male celis, aka mari maca kinnim yakkalay! Ku labna sooleh xinik uguttam."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Doorita absiisamih act ab: lab jinsi bulla lik aba.",
+      "propuesta": "Yab male celis, aka mari maca kinnim yakkalay! Labnah inki koqosol arraaba taturtam."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "doorita absiisamih act ab: kondom culsisa.",
+      "propuesta": "Yab male celis, aka mari maca kinnim yakkalay! Kondoom isil haytam."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "---- inti wagitak meqe kaxxa rap lines itta luk yace. Naharsi yaska hinnay qangara baysa num ooqob.",
+      "propuesta": "---- luk intit sitta wagita, sin inkihik meqe reggetoonih qangooru dawra dawral inxica. Naharsih yasuule hinnay qellitte num uqubay."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "amo back ab, playing card forehead amol culus, gaba male af fan gexsiis. Baxsimek ooqob.",
+      "propuesta": "Amol wagit, ku qaadal inki kaarta hay. Ku gabitte xoqoysimte kal ku af fan tet gexsiis. Raddek uqub!"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Ko fan attractive kaxxa numih butti bite ab hinnay 3 adda ooqob.",
+      "propuesta": "Inkihik ku inti geyte numih darrel inki aro ab, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "suura qari ciggiila 3 suura yaysiise.",
+      "propuesta": "Ku telefonih suuraarak ellecaboh sidoc neeh uybulluy."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "Inki dawra nonstop clap ab.",
+      "propuesta": "Inki dawra inkih ku namma gaba sittal casak sug, masoolin."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "ciggiila dawra fan curse ma yace hinnay 3 adda ooqob.",
+      "propuesta": "Ku dawri qagitta fanah inki uma qangara kaadu maxcin, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Inki dawra yab ma ab hinnay 3 adda ooqob.",
+      "propuesta": "Inki dawrah mayaabin, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "30 sekond blink ma ab hinnay 2 adda ooqob.",
+      "propuesta": "30 sekondah inki adda kaadu ku inti maxabbacin, kalah 2 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "alkooli allergy dirab ab, tongue swell innah yaysiise. Inki dawra tongue iro luk abal ab hinnay 5 adda ooqob.",
+      "propuesta": "Alkoolih alerjii litoh ku arraaba nabteh tan innah ab. Inki dawrah ku arraaba irol haytak digir, kalah 5 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "faxxiima abal num neck lik ab.",
+      "propuesta": "Buttak numih fillal ku arraaba taturis."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "gaba knee gubat culsis, inki gaba luk nose yabbix. 10 sekond hold ab.",
+      "propuesta": "Ku gaba ku gulub gubaak taturseeh tama gabat ku san xag. Aka mari kol yasuuleenih anuk 10 sekondah tamannal sug."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "ciggiila 3 dawra stand ab hinnay 3 adda ooqob.",
+      "propuesta": "Ciggiila 3 dawrah sool, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Ku migdal abal num fan grind daansi ab hinnay 3 adda ooqob.",
+      "propuesta": "Ku migdal yan num luk darre kaavisak sitta xagak digir, kalah 3 adda uqub."
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Realistic wish inki esse. Abal gaba kalta fanah aki mari tekkemih cato abaan.",
+      "propuesta": "Takkem duudda inki niya waris. Abal gaba kala fanah aka digirta mari ku niya koh kibisaanam faxximta."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    181
+    203
   ]
 }
 ```
