@@ -325,6 +325,17 @@ Confirmar [39–40] vulgaridad y recuento en toda la vida, [41] fingir desde el 
 
 [115] Iyya inkihik kaxxa dildo le? · [116] Iyya barih klub fan culam kak waasen? · [117] Iyya inki ayró addal inkihik mango adda maxo aba? · [118] Iyya sirri aracal inkihik mango xagor le? · [119] Iyya inkihik meqe darre le? · [120] Iyyaak ina kee abba ittal tooboko kinni? · [121] Iyya inkihik uma muuziqa doora? · [122] Iyya maxo abtamih taqabi le? · [123] Iyya qax uma num luk maxo aba? · [124] Iyya meqe nataayij geyamkeh maqallim luk iraaqa? · [125] Iyya faxaak kalah gudda geya hinnay aka num gudda absiisa? · [126] Iyya isi reality show le? · [127] Iyya inkihik naharsih isi kacanu kataysa caba? · [128] Iyya a bar qay abak gaba kala? · [129] Viagra xoqoysima iyya? · [130] Iyya buqreh aracal taama aba? · [131] Iyya barih klub fan gexah digire waa? · [132] Iyya inkihik mango porno wagita? · [133] Iyya isi duma kacanu kataysa fan gaca?
 
+### V1 · game_data_aa.json · preferencias · ios 0–4 y non_ios 0–5
+
+Estimaciones pendientes de contraste oral. Se ha tratado el dilema exclusivo de non_ios[0] por separado. En las parejas siguientes, los índices se dan en orden iOS / non_ios. Se ha consultado [Kaikki, nombres](https://kaikki.org/dictionary/Afar/pos-noun/index.html) y [verbos](https://kaikki.org/dictionary/Afar/pos-verb/index.html) para las raíces, sin dar por acreditadas las frases completas.
+
+- [0/1] «3 wac adbanal wac le lee isi amol oobisam hinnay ciggiila 3 atu kicinta mari koo cineenim?» Confirmar la expresión temporal para tres inviernos. Se ha traducido por tres temporadas frías. Queda sustituido «winter cold shower».
+- [1/2] «Ummattah giiruh aqtaak lee ooqobam hinnay almo dabbaak geyte croissant okmam?» Confirmar los compuestos para piscina pública y contenedor de basura. Se conserva el nombre del bollo.
+- [2/3] «Xagor le hundubtaak inki kasat kamri ooqobam hinnay boddina sinni num ku arraabal fugutam?» Comprobar la grafía de hundubta y la medida del chupito. La lengua sustituye al calco de beso francés.
+- [3/4] «Kulli «atshuu!» itta waqdi ku jinsi milaagam hinnay qunxa awka kee cupcake baxsa haytam duddá waytam?» El estornudo se expresa mediante onomatopeya. Verificar que se entienda el cambio de sexo y el contraste con el pastelito.
+- [4/5] «Uftucak gexam hinnay abbaahiyam?» Comprobar la flexión de uftuce y abbaahiye para resbalar y gatear.
+- non_ios[0] «Kuta luk iraaqam hinnay ku abba luk iraaqam?» Confirmar el matiz sexual de iraaqam en este contexto.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
@@ -372,6 +383,12 @@ Confirmar [39–40] vulgaridad y recuento en toda la vida, [41] fingir desde el 
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          4
+        ]
       ]
     },
     "non_ios": {
@@ -403,6 +420,12 @@ Confirmar [39–40] vulgaridad y recuento en toda la vida, [41] fingir desde el 
         [
           0,
           133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          5
         ]
       ]
     }
@@ -15541,12 +15564,89 @@ Confirmar [39–40] vulgaridad y recuento en toda la vida, [41] fingir desde el 
       "indice": 133,
       "original": "duma kacanu num fan gaca iyya?",
       "propuesta": "Iyya isi duma kacanu kataysa fan gaca?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "3 winter cold shower calli aba hinnay ciggiila 3 atu kacantu mari ko waace aba?",
+      "propuesta": "3 wac adbanal wac le lee isi amol oobisam hinnay ciggiila 3 atu kicinta mari koo cineenim?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "ummatta arac pool lee ooqob hinnay trash-kak geyte croissant okme?",
+      "propuesta": "Ummattah giiruh aqtaak lee ooqobam hinnay almo dabbaak geyte croissant okmam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "heeri le navel-ak inki adda ooqob hinnay teeth male num luk Faransiis bosis?",
+      "propuesta": "Xagor le hundubtaak inki kasat kamri ooqobam hinnay boddina sinni num ku arraabal fugutam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Sneeze kulli waqdi gender milaaga hinnay baby kee cupcake ma baxsa?",
+      "propuesta": "Kulli «atshuu!» itta waqdi ku jinsi milaagam hinnay qunxa awka kee cupcake baxsa haytam duddá waytam?"
+    },
+    {
+      "ruta": "ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Sarrimak calli gexa hinnay 4 gaba-luk calli gexa?",
+      "propuesta": "Uftucak gexam hinnay abbaahiyam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "kutaa luk iraqta hinnay ku abba luk?",
+      "propuesta": "Kuta luk iraaqam hinnay ku abba luk iraaqam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "3 winter cold shower calli aba hinnay ciggiila 3 atu kacantu mari ko waace aba?",
+      "propuesta": "3 wac adbanal wac le lee isi amol oobisam hinnay ciggiila 3 atu kicinta mari koo cineenim?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "ummatta arac pool lee ooqob hinnay trash-kak geyte croissant okme?",
+      "propuesta": "Ummattah giiruh aqtaak lee ooqobam hinnay almo dabbaak geyte croissant okmam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "heeri le navel-ak inki adda ooqob hinnay teeth male num luk Faransiis bosis?",
+      "propuesta": "Xagor le hundubtaak inki kasat kamri ooqobam hinnay boddina sinni num ku arraabal fugutam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Sneeze kulli waqdi gender milaaga hinnay baby kee cupcake ma baxsa?",
+      "propuesta": "Kulli «atshuu!» itta waqdi ku jinsi milaagam hinnay qunxa awka kee cupcake baxsa haytam duddá waytam?"
+    },
+    {
+      "ruta": "non_ios/game_data_aa.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Sarrimak calli gexa hinnay 4 gaba-luk calli gexa?",
+      "propuesta": "Uftucak gexam hinnay abbaahiyam?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    5
   ]
 }
 ```
