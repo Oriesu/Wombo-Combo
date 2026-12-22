@@ -177,6 +177,24 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
       ]
     }
   },
@@ -2952,12 +2970,1072 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 270,
       "original": "Jedno kolo máš na to vyfotit hráče, aniž si tě všimne. Když se ti to povede, vypije 2 loky. Když tě načapá, piješ ty",
       "propuesta": "Máš jedno kolo na to, abys vyfotil/a hráče, aniž by si toho všiml. Když se ti to povede, vypije 2 loky. Když tě načapá, vypiješ je ty"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Tým s nejnižším hráčem prohrává kolo.",
+      "propuesta": "Tým s hráčem nejmenšího vzrůstu prohrává kolo."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Každý tým vybere hráče s nejsilnějšími stehny. Soutěží ve dřepech. Kdo jich za 20 sekund udělá víc, vyhrává.",
+      "propuesta": "Každý tým vybere hráče s nejlepšími stehny. Soutěží ve dřepech. Kdo jich za 20 sekund udělá víc, vyhrává."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Každý tým vybere zástupce. Oba si před duelem naplní sklenici. Kdo ji první vypije a zvládne flip cup, vyhrává.",
+      "propuesta": "Každý tým vybere zástupce. Oba si před soubojem naplní sklenici. Vyhrává ten, kdo ji první vypije a potom na okraji stolu cvrnkne do prázdného kelímku tak, aby se otočil a dopadl dnem vzhůru."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Tým s nejplnějšími sklenicemi je musí vypít. Spoluhráči si můžou pomoct",
+      "propuesta": "Tým s nejplnějšími sklenicemi je musí vypít do dna. Spoluhráči si můžou pomoct"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Vyhrává tým, který za 30 sekund vyjmenuje nejvíc písniček od Calina.",
+      "propuesta": "Vyhrává tým, který za 30 sekund zapíše nejvíc písniček od Calina."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Vyhrává tým, který za 1 minutu vyjmenuje nejvíc písniček se slovem 'pít' v názvu nebo textu.",
+      "propuesta": "Vyhrává tým, který za 1 minutu zapíše nejvíc písniček se slovem 'pít' v názvu nebo textu."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Vyhrává tým s hráčem, který má nejdražší outfit.",
+      "propuesta": "Vyhrává tým, jehož hráč má na sobě nejdražší oblečení."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Hráči, kteří mají partnera ve stejném týmu, pijí",
+      "propuesta": "Hráči, kteří mají partnera nebo partnerku ve stejném týmu, pijí"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Ty a ---- udělejte bottle flip. Kdo ho zvládne první, vyhrává a druhý pije",
+      "propuesta": "Ty a ---- vyhazujte láhev do vzduchu tak, aby se otočila a dopadla na dno. Kdo to zvládne první, nechá toho druhého pít"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "beber",
+      "indice": 7,
+      "original": "Nejvyšší pije",
+      "propuesta": "Nejvyšší hráč pije"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Nejnižší pije: v malých lahvích můžou být nejlepší kapky",
+      "propuesta": "Nejmenší hráč pije: co je malé, to je milé"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Kdo sbalí nejvíc lidí, pije",
+      "propuesta": "Největší balič nebo balička pije"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Pije každý, kdo má na sobě žabky",
+      "propuesta": "Pije každý, kdo má na nohou žabky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Kdo má nejdražší outfit, pije",
+      "propuesta": "Kdo má na sobě nejdražší oblečení, pije"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Kdo je nejvíc lechtivý, pije",
+      "propuesta": "Kdo se nejvíc bojí lechtání, pije"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Všichni gymbros pijí",
+      "propuesta": "Všichni, kdo jsou pořád ve fitku, pijí"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Svobodní pijí",
+      "propuesta": "Nezadaní pijí"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Všichni si připijte na tuhle úžasnou společnost",
+      "propuesta": "Všichni si připijme na tuhle skvělou společnost"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Podlaha je láva: poslední, kdo se přestane dotýkat podlahy, vypije sklenici do dna",
+      "propuesta": "Podlaha je láva: poslední, kdo vyleze na vyvýšené místo, vypije sklenici do dna"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "Nikdy jsem lednici několikrát neotevíral a čekal, až se objeví nové jídlo.",
+      "propuesta": "Nikdy jsem několikrát neotevřel/a lednici v naději, že se v ní objeví něco nového k jídlu."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Nikdy jsem nepřijímal cookies, aniž bych měl sebemenší ponětí o tom, co přijímám.",
+      "propuesta": "Nikdy jsem nepřijal/a soubory cookie, aniž bych tušil/a, s čím souhlasím."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 15,
+      "original": "Nikdy jsem nepřijal podmínky, aniž bych si přečetl byť jen první větu.",
+      "propuesta": "Nikdy jsem neodsouhlasil/a podmínky, aniž bych si přečetl/a byť jen první větu."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Nikdy jsem nepřidal \"doslova\" k něčemu, co nebyla doslovně pravda.",
+      "propuesta": "Nikdy jsem nepoužil/a slovo „doslova“ u něčeho, co vůbec nebyla doslovná pravda."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Nikdy jsem nic nevypínal a nezapínal a doufal, že to prokáže, že vím o počítačích.",
+      "propuesta": "Nikdy jsem něco nevypnul/a a znovu nezapnul/a jen proto, abych vypadal/a jako znalec počítačů."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 21,
+      "original": "Nikdy jsem nepodporoval tým jen proto, že vyhrával.",
+      "propuesta": "Nikdy jsem nefandil/a týmu jen proto, že vyhrával."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Nikdy jsem nekývl během konverzace na téma, o kterém jsem neměl ani ponětí.",
+      "propuesta": "Nikdy jsem nepřikyvoval/a při rozhovoru o něčem, o čem jsem neměl/a ani páru."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "Nikdy jsem uprostřed hádky nic nehledal, abych dokázal, že mám pravdu.",
+      "propuesta": "Nikdy jsem uprostřed hádky něco nehledal/a na Googlu jen proto, abych dokázal/a, že mám pravdu."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Nikdy jsem nehledal konec série, než ji dokončím.",
+      "propuesta": "Nikdy jsem si nevyhledal/a, jak skončí seriál, ještě než jsem ho dokoukal/a."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "Nikdy jsem nehledal svůj mobil, když jsem ho měl v ruce.",
+      "propuesta": "Nikdy jsem nehledal/a telefon, který jsem přitom držel/a v ruce."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Nikdy jsem neměnil hudbu, kterou hrál někdo jiný, protože jsem svou považoval za objektivně lepší.",
+      "propuesta": "Nikdy jsem nepřepnul/a hudbu, kterou pustil někdo jiný, protože mi moje připadala objektivně lepší."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "Nikdy jsem trochu nezměnil svůj názor, když jsem zjistil, že se mnou nikdo ve skupině nesouhlasil.",
+      "propuesta": "Nikdy jsem trochu nezměnil/a názor, když jsem zjistil/a, že se mnou ve skupině nikdo nesouhlasí."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "Nikdy jsem nezměnil svůj profilový obrázek v očekávání, že ho uvidí někdo konkrétní.",
+      "propuesta": "Nikdy jsem si nezměnil/a profilovku v naději, že ji uvidí někdo konkrétní."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 53,
+      "original": "Nikdy jsem nic neslavil, aniž bych přesně věděl, co se stalo.",
+      "propuesta": "Nikdy jsem nic neslavil/a, aniž bych přesně věděl/a, co se stalo."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Nikdy jsem neměl k večeři něco absolutně mizerného, ​​protože jsem byl líný vařit.",
+      "propuesta": "Nikdy jsem nevečeřel/a něco naprosto ubohého jen proto, že se mi nechtělo vařit."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Nikdy jsem nejedl něco, co spadlo na podlahu podle pravidla pěti sekund.",
+      "propuesta": "Nikdy jsem nesnědl/a něco, co spadlo na zem, s odvoláním na pravidlo pěti sekund."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "Nikdy jsem si nekoupil sportovní oblečení s větším úmyslem nosit ho na ulici než sportovat.",
+      "propuesta": "Nikdy jsem si nekoupil/a sportovní oblečení spíš na běžné nošení než na sport."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Nikdy jsem nejel za jiným autem, protože jsem neměl ponětí, jak se tam dostat, a zpanikařil jsem, když jsem ho ztratil.",
+      "propuesta": "Nikdy jsem nejel/a za jiným autem, protože jsem netušil/a, kudy jet, a nezpanikařil/a, když mi zmizelo z dohledu."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "Nikdy jsem nevyprávěl žádný příběh a v polovině jsem si uvědomil, že už jsem ho té osobě řekl.",
+      "propuesta": "Nikdy se mi při vyprávění nestalo, že bych si v půlce uvědomil/a, že už jsem to tomu člověku jednou vyprávěl/a."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "Nikdy jsem nekritizoval drby a pak jsem se neptal na všechny podrobnosti.",
+      "propuesta": "Nikdy jsem neodsuzoval/a drby a vzápětí se nedožadoval/a všech podrobností."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Nikdy jsem při stalkování omylem nelajknul/a starou fotku",
+      "propuesta": "Nikdy jsem omylem nedal/a lajk na starou fotku při tajném prohlížení něčího profilu."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Nikdy jsem neghostnul/a rande tím, že jsem vůbec nepřišel/nepřišla",
+      "propuesta": "Nikdy jsem někoho nenechal/a marně čekat na rande."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "Nikdy jsem nenechal/a lístek se svým telefonním číslem",
+      "propuesta": "Nikdy jsem nikomu nedal/a lístek se svým telefonním číslem."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Nikdy jsem nekroužil/a autem kolem, abych nemusel/a zaplatit 2 € za parkování",
+      "propuesta": "Nikdy jsem nekroužil/a autem kolem, abych nemusel/a zaplatit 50 Kč za parkování."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Nikdy jsem někomu nedlužil/a méně než 2 € a potají nedoufal/a, že na to zapomene",
+      "propuesta": "Nikdy jsem někomu nedlužil/a méně než 50 Kč a tajně nedoufal/a, že na to zapomene."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Nikdy jsem se nehádal/a, jestli je lepší Granko, nebo Nesquik",
+      "propuesta": "Nikdy jsem se zuřivě nehádal/a, jestli je lepší Granko, nebo Nesquik."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Nikdy jsem se nehádal/a, jestli do bramborového salátu patří hrášek, nebo ne",
+      "propuesta": "Nikdy jsem se nehádal/a, jestli do bramborového salátu patří hrášek, jako by šlo o státní záležitost."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "Nikdy jsem nepřestal cvičit, protože mě bolelo něco, co mě magicky přestalo bolet, když jsem se vrátil domů.",
+      "propuesta": "Nikdy jsem nepřestal/a cvičit kvůli bolesti, která zázračně zmizela, jakmile jsem dorazil/a domů."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 98,
+      "original": "Nikdy jsem nenechal žádnou zprávu bez odpovědi, protože uplynulo příliš mnoho času a byl jsem v rozpacích.",
+      "propuesta": "Nikdy jsem nenechal/a zprávu bez odpovědi jen proto, že už uplynulo moc času a bylo mi trapně odpovědět."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Nikdy jsem nenechal nádobu v lednici tak dlouho, aby bylo děsivé ji otevřít.",
+      "propuesta": "Nikdy jsem nenechal/a krabičku s jídlem v lednici tak dlouho, až jsem se ji bál/a otevřít."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Nikdy jsem neopětoval pozdrav, který by ve skutečnosti nebyl adresován mně.",
+      "propuesta": "Nikdy jsem neopětoval/a pozdrav, který ve skutečnosti nebyl určený mně."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Nikdy jsem neřekl, že nemám rád Vánoce a pak jsem je bral docela vážně.",
+      "propuesta": "Nikdy jsem netvrdil/a, že nemám rád/a Vánoce, a pak se do jejich oslav vážně nepustil/a."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 110,
+      "original": "Nikdy jsem neřekl, že se mi film líbí, protože jsem se nechtěl s nikým hádat.",
+      "propuesta": "Nikdy jsem neřekl/a, že se mi film líbil, jen abych se s nikým nehádal/a."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "Nikdy jsem neřekl „začnu zítra“ déle než tři po sobě jdoucí dny.",
+      "propuesta": "Nikdy jsem nesliboval/a „zítra začnu“ víc než tři dny po sobě."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "Nikdy jsem neřekl „zasloužím si to“ těsně předtím, než jsem učinil politováníhodné finanční rozhodnutí.",
+      "propuesta": "Nikdy jsem neřekl/a „zasloužím si to“ těsně před utracením peněz, kterého jsem pak litoval/a."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 117,
+      "original": "Nikdy jsem neřekl „proto platím daně“ za něco, co s mými daněmi pravděpodobně nemělo nic společného.",
+      "propuesta": "Nikdy jsem neřekl/a „od toho platím daně“ kvůli něčemu, co s nimi nejspíš nemělo vůbec nic společného."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "Nikdy jsem neřekl „jaký je to zasraný mobilní telefon“, když byl problém jednoznačně můj.",
+      "propuesta": "Nikdy jsem neřekl/a „ten zasranej mobil“, když chyba byla očividně na mojí straně."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "Nikdy jsem neřekl \"bez urážky\" těsně předtím, než jsem někoho urazil.",
+      "propuesta": "Nikdy jsem neřekl/a „bez urážky“ těsně předtím, než jsem někoho urazil/a."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Nikdy jsem při sledování profesionálního sportu neřekl/a „tohle jsem taky dělal/a“",
+      "propuesta": "Nikdy jsem z gauče při sledování profesionálního sportu neřekl/a „tohle jsem taky uměl/a“."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 123,
+      "original": "Nikdy jsem se nehádal o tom, jak má být role toaletního papíru umístěna.",
+      "propuesta": "Nikdy jsem se nehádal/a, kterou stranou má být zavěšená role toaletního papíru."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 124,
+      "original": "O teplotě klimatizace jsem se nikdy nehádal.",
+      "propuesta": "Nikdy jsem se nehádal/a kvůli teplotě klimatizace."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 125,
+      "original": "Nikdy jsem se vážně nehádal o tom, zda by měla ananasová pizza existovat.",
+      "propuesta": "Nikdy jsem se vážně nehádal/a o tom, jestli má existovat pizza s ananasem."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "Nikdy mě moc nebavilo drama, které se mnou nemělo absolutně nic společného.",
+      "propuesta": "Nikdy jsem si příliš neužíval/a drama, které se mě vůbec netýkalo."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "Nikdy jsem nezačal dietu v pondělí a poslal jsem ji do háje před středou.",
+      "propuesta": "Nikdy jsem v pondělí nezačal/a s dietou a před středou ji neposlal/a do háje."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "Nikdy jsem nezačal seriál jednoduše proto, že o tom všichni mluvili.",
+      "propuesta": "Nikdy jsem nezačal/a sledovat seriál jen proto, že o něm všichni mluvili."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "Nikdy jsem si ve svých představách nenacvičoval hádku a suverénně vyhrál.",
+      "propuesta": "Nikdy jsem si v duchu nenacvičoval/a hádku, ve které jsem pak suverénně vyhrál/a."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "Nikdy jsem nevstoupil do místnosti a úplně zapomněl, pro co jsem šel.",
+      "propuesta": "Nikdy jsem nevstoupil/a do místnosti a úplně nezapomněl/a, proč jsem tam šel/šla."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "Nikdy jsem neodevzdal papír, aniž bych si ho znovu přečetl, protože jsem to raději nechtěl vědět.",
+      "propuesta": "Nikdy jsem neodevzdal/a práci bez opětovného přečtení, protože jsem radši nechtěl/a vědět, co v ní je."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Nikdy jsem neposlal/a Platbu na kontakt s poznámkou, která by mohla posloužit jako důkaz u soudu",
+      "propuesta": "Nikdy jsem neposlal/a platbu na účet s poznámkou, která by mohla posloužit jako důkaz u soudu."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 147,
+      "original": "Nikdy jsem neposlal \"hahahaha\" bez toho, abych se v nejmenším zasmál.",
+      "propuesta": "Nikdy jsem nenapsal/a „hahahaha“, aniž bych se byť jen pousmál/a."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 152,
+      "original": "Nikdy jsem neposlouchal stejnou píseň tolikrát, že jsem ji nenáviděl.",
+      "propuesta": "Nikdy jsem neposlouchal/a stejnou písničku tolikrát, až jsem ji začal/a nenávidět."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "Nikdy jsem nečekal na výplatní den, jako by byly Vánoce.",
+      "propuesta": "Nikdy jsem nečekal/a na výplatu, jako by to byly Vánoce."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Nikdy jsem neskončil/a ve friendzone",
+      "propuesta": "Nikdy se mi nestalo, že by mě někdo, do koho jsem se zamiloval/a, bral jen jako kamaráda nebo kamarádku."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Nikdy jsem žádnou anekdotu nepřeháněl, dokud to nebyla technicky fikce.",
+      "propuesta": "Nikdy jsem nepřikrášlil/a historku natolik, že už byla skoro celá vymyšlená."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "Nikdy jsem nezmeškal hodinu a pak jsem byl pobouřen, protože vysvětlili něco důležitého.",
+      "propuesta": "Nikdy jsem nevynechal/a hodinu a pak se nerozčiloval/a, že se právě tehdy probíralo něco důležitého."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Nikdy jsem nepředstíral, že znám písničku, abych nevypadal jako dědeček.",
+      "propuesta": "Nikdy jsem nepředstíral/a, že znám písničku, abych nevypadal/a jako stará vykopávka."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "Nikdy jsem nepředstíral, že rozumím konci filmu.",
+      "propuesta": "Nikdy jsem nepředstíral/a, že rozumím konci filmu."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "Nikdy jsem nepředstíral, že rozumím tomu, co mi mechanik vysvětloval, aby to nevypadalo, že by mě mohli snadno podvést.",
+      "propuesta": "Nikdy jsem nepředstíral/a, že chápu, co mi vysvětluje automechanik, aby si nemyslel, že mě snadno napálí."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "Nikdy jsem nepředstíral, že se soustředím na svůj telefon, abych někoho nepozdravil.",
+      "propuesta": "Nikdy jsem nedělal/a, že se soustředím na mobil, abych nemusel/a někoho pozdravit."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "Nikdy jsem nepředstíral, že něco dělám, když kolem šel můj šéf nebo učitel.",
+      "propuesta": "Nikdy jsem nepředstíral/a, že pracuju, když kolem prošel šéf nebo učitel."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "Nikdy jsem nepředstíral technické problémy, abych ospravedlnil něco, co jsem prostě neudělal.",
+      "propuesta": "Nikdy jsem nepředstíral/a technické potíže jako výmluvu za něco, co jsem zkrátka neudělal/a."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Nikdy jsem nepředstíral, že poznávám někoho, kdo mě jasně zná, a neměl jsem ani tušení, kdo to je.",
+      "propuesta": "Nikdy jsem nedělal/a, že poznávám člověka, který mě očividně zná, i když jsem neměl/a ani páru, kdo to je."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Nikdy jsem neutratil peníze, abych si ušetřil směšné množství úsilí.",
+      "propuesta": "Nikdy jsem neutratil/a peníze jen proto, abych si ušetřil/a směšně malou námahu."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Nikdy jsem za jeden den neutratil/a za oblečení víc než 400 €",
+      "propuesta": "Nikdy jsem za jeden den neutratil/a za oblečení víc než 10 000 Kč"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "Nikdy jsem měsíce neschovával prázdnou krabici, protože \"určitě se k něčemu hodí.\"",
+      "propuesta": "Nikdy jsem měsíce neschovával/a prázdnou krabici s tím, že se určitě k něčemu bude hodit."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "Nikdy jsem nemluvil s mazlíčkem, jako by dokonale chápal všechny moje problémy.",
+      "propuesta": "Nikdy jsem nemluvil/a s mazlíčkem, jako by dokonale chápal všechny moje problémy."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "Nikdy jsem neudělal 30 prakticky stejných fotek, abych nakonec nahrál tu první.",
+      "propuesta": "Nikdy jsem nevyfotil/a 30 prakticky stejných fotek, abych nakonec zveřejnil/a tu první."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Nikdy jsem nedal/a ani nedostal/a sex mezi prsy",
+      "propuesta": "Nikdy jsem nezažil/a sex mezi prsy ani na jedné straně"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Nikdy jsem neskákal/a bungee jumping",
+      "propuesta": "Nikdy jsem neskákal/a z výšky na pružném laně"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Nikdy jsem nesextoval/a",
+      "propuesta": "Nikdy jsem si s někým neposílal/a erotické zprávy"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Nikdy jsem nestreamoval/a na Twitchi",
+      "propuesta": "Nikdy jsem nevysílal/a živě na Twitchi"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "Nikdy jsem neprezentoval, aniž bych si předtím přečetl snímek, který mi byl přidělen.",
+      "propuesta": "Nikdy jsem neprezentoval/a před třídou, aniž bych si předem přečetl/a přidělený snímek prezentace."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "Nikdy jsem nebyl/a ve strip klubu",
+      "propuesta": "Nikdy jsem nebyl/a ve striptýzovém klubu"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "Nikdy jsem se doma nesnažil něco opravit, zhoršil jsem to a pak jsem dělal, že už to tak bylo.",
+      "propuesta": "Nikdy jsem se doma nepokusil/a něco opravit, přitom to ještě nezhoršil/a a pak nedělal/a, že už to tak bylo."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Nikdy jsem nehrál/a sušenkovou hru",
+      "propuesta": "Nikdy jsem nehrál/a hru na mokrou sušenku"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Nikdy jsem nehrál/a strip poker",
+      "propuesta": "Nikdy jsem nehrál/a svlékací poker"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "Nikdy jsem tiše nesoudil všechny v MHD.",
+      "propuesta": "Nikdy jsem v duchu nesoudil/a všechny cestující v MHD."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "Nikdy jsem nečetl oznámení bez otevření zprávy, abych se neobjevil online.",
+      "propuesta": "Nikdy jsem si nepřečetl/a zprávu jen z oznámení, abych se nezobrazil/a jako připojený/á."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Nikdy jsem s někým neflirtoval/a jen proto, abych vyvolal/a žárlivost třetí osoby",
+      "propuesta": "Nikdy jsem někoho nebalil/a jen proto, aby někdo jiný žárlil"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Nikdy jsem s někým neflirtoval/a, když jsem byl/a ve vztahu",
+      "propuesta": "Nikdy jsem někoho nebalil/a, když jsem byl/a ve vztahu"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Nikdy jsem s nikým neflirtoval/a přes internet",
+      "propuesta": "Nikdy jsem nikoho nebalil/a přes internet"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "Nikdy jsem nikoho nehonil/a při řízení",
+      "propuesta": "Nikdy jsem při řízení někoho sexuálně nedráždil/a rukou"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Nikdy jsem nikoho nehonil/a až do orgasmu",
+      "propuesta": "Nikdy jsem někoho jiného nepřivedl/a k orgasmu masturbací"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "Nikdy jsem se nedíval na čas a o vteřinu později jsem se na to musel podívat znovu.",
+      "propuesta": "Nikdy jsem se nepodíval/a na hodiny a o vteřinu později se nemusel/a podívat znovu."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Nikdy jsem se nedíval na svůj bankovní účet a rozhodl jsem se, že je lepší aplikaci zavřít.",
+      "propuesta": "Nikdy jsem se nepodíval/a na stav svého účtu a nerozhodl/a se, že bude lepší aplikaci zavřít."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Nikdy jsem neočichal/a jídlo, abych zjistil/a, jestli se ještě dá bezpečně sníst",
+      "propuesta": "Nikdy jsem neočichal/a jídlo, abych zjistil/a, jestli se to ještě vůbec dá sníst."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "Nikdy jsem nezapomněl něčí jméno několik sekund poté, co se představili.",
+      "propuesta": "Nikdy jsem nezapomněl/a něčí jméno pár sekund poté, co se mi ten člověk představil."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 325,
+      "original": "Nikdy jsem nezapomněl heslo ihned po jeho změně.",
+      "propuesta": "Nikdy jsem nezapomněl/a nové heslo hned po jeho změně."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Nikdy jsem něco nezaplatil/a za ostatní se slovy „Platbu na kontakt mi pak pošlete“, i když jsem věděl/a, že je budu muset týdny uhánět",
+      "propuesta": "Nikdy jsem něco nezaplatil/a za ostatní se slovy „pak mi to pošlete na účet“, i když jsem věděl/a, že je budu muset týdny uhánět."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "Nikdy jsem se nezúčastnil bitvy o auru",
+      "propuesta": "Nikdy jsem se nezúčastnil/a souboje aur"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "Nikdy jsem nestrávil více času výběrem seriálu, než jeho sledováním.",
+      "propuesta": "Nikdy jsem nestrávil/a víc času vybíráním seriálu než jeho sledováním."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 335,
+      "original": "Nikdy jsem si neobjednal jídlo jen proto, že byla sleva.",
+      "propuesta": "Nikdy jsem si neobjednal/a jídlo jen kvůli slevě."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Nikdy jsem si neobjednal salát a pak jsem neukradl jídlo ostatním.",
+      "propuesta": "Nikdy jsem si neobjednal/a salát a pak ostatním neujídal/a jejich jídlo."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Nikdy jsem při sexu nemyslel/a na nesexy věci, abych vydržel/a déle",
+      "propuesta": "Nikdy jsem při sexu nemyslel/a na něco nevzrušivého, abych se udělal/a později"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "Nikdy jsem o hodiny později nepřemýšlel o dokonalé odpovědi, kterou jsem měl dát.",
+      "propuesta": "Nikdy mě až o několik hodin později nenapadla dokonalá odpověď, kterou jsem měl/a říct."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Nikdy jsem si nemyslel, \"jaká banda debilů\" při pohledu na svou vlastní skupinu přátel.",
+      "propuesta": "Nikdy jsem si při pohledu na vlastní partu kamarádů nepomyslel/a „to je ale banda debilů“."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Nikdy jsem v kasinu neprohrál/a víc než 100 €",
+      "propuesta": "Nikdy jsem v kasinu neprohrál/a víc než 2 500 Kč"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Nikdy jsem nedostal/a trestné body za řízení",
+      "propuesta": "Nikdy jsem nepřišel/nepřišla o body v řidičském bodovém systému"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Nikdy jsem nezatroubil na jiné auto, když jsem to pokazil já.",
+      "propuesta": "Nikdy jsem netroubil/a na jiné auto, když jsem chybu udělal/a já."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Nikdy jsem nezkusil/a fisting",
+      "propuesta": "Nikdy jsem nezkusil/a pronikání celou pěstí"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 374,
+      "original": "Nikdy jsem se nezeptal na něco, na co jsem už znal odpověď, jen abych zjistil, jestli ten druhý lže.",
+      "propuesta": "Nikdy jsem se nezeptal/a na něco, na co už jsem znal/a odpověď, jen abych zjistil/a, jestli mi druhý člověk lže."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Nikdy jsem nepůjčil peníze v domnění, že už je pravděpodobně nikdy neuvidím.",
+      "propuesta": "Nikdy jsem nepůjčil/a peníze s tím, že už je pravděpodobně nikdy neuvidím."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Nikdy jsem nic nespálil a nesnažil se přesvědčit ostatní, že to bylo „připečené“.",
+      "propuesta": "Nikdy jsem nic nespálil/a a nesnažil/a se ostatní přesvědčit, že je to jen „opečené“."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Nikdy jsem nereorganizoval myčku poté, co ji někdo jiný naplnil „špatně“.",
+      "propuesta": "Nikdy jsem nepřerovnal/a nádobí v myčce poté, co ji někdo jiný naplnil „špatně“."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 408,
+      "original": "Nikdy jsem nedýchal",
+      "propuesta": "Nikdy jsem nedýchal/a"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Nikdy jsem neotálel s návštěvou lékaře/zubaře, dokud mé tělo nedalo jasně najevo, že vyjednávání již není možné.",
+      "propuesta": "Nikdy jsem návštěvu lékaře nebo zubaře neodkládal/a tak dlouho, až mi tělo jasně dalo najevo, že už není o čem vyjednávat."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Nikdy jsem před odesláním Platby na kontakt třikrát nekontroloval/a jméno ze strachu, že peníze pošlu cizímu člověku",
+      "propuesta": "Nikdy jsem před odesláním platby třikrát nekontroloval/a jméno ze strachu, že peníze pošlu cizímu člověku."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Nikdy jsem neukradl/a něco, co mělo hodnotu vyšší než 50 €",
+      "propuesta": "Nikdy jsem neukradl/a nic v hodnotě přes 1 250 Kč"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "Nikdy jsem nikomu nepomáhal/a být nevěrný/á",
+      "propuesta": "Nikdy jsem nikomu nepomáhal/a podvádět partnera nebo partnerku"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "Nikdy jsem nebyl/a třídní zástupce",
+      "propuesta": "Nikdy jsem nezastupoval/a svou třídu"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "Nikdy mě někdo nesledoval při sexu",
+      "propuesta": "Nikdo mě nikdy nesledoval při sexu"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "Nikdy jsem nefoukal na elektronické zařízení jako oficiální způsob opravy.",
+      "propuesta": "Nikdy jsem nefoukal/a do elektroniky, jako by to byl oficiální způsob opravy."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Nikdy jsem nestalkoval/a někoho, kdo je tady",
+      "propuesta": "Nikdy jsem tajně neprohlížel/a profily někoho, kdo je tady"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Nikdy jsem na sociální sítě něco nedal/a jen proto, aby mi crush odpověděl",
+      "propuesta": "Nikdy jsem na sociální sítě nic nedal/a jen proto, aby mi odepsal člověk, do kterého jsem zakoukaný/á"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Nikdy jsem nepřidal/a story a pak několikrát nekontroloval/a, kdo ji viděl",
+      "propuesta": "Nikdy jsem nezveřejnil/a příběh na sociální síti a pak několikrát nekontroloval/a, kdo ho viděl."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "Nikdy jsem neměl v prohlížeči otevřených více než 50 karet.",
+      "propuesta": "Nikdy jsem neměl/a v prohlížeči otevřených víc než 50 karet."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "Nikdy jsem neměl/a sex na reggaeton",
+      "propuesta": "Nikdy jsem neměl/a sex při poslechu reggaetonu"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Nikdy jsem neměl/a problém s erekcí, když jsem ji chtěl mít",
+      "propuesta": "Nikdy se mi při sexu nestalo, že bych ztratil/a erekci nebo jí nedosáhl/a"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Nikdy jsem neměl seznam skladeb, jehož jméno bych se styděl ukázat.",
+      "propuesta": "Nikdy jsem neměl/a seznam skladeb, jehož název bych se styděl/a někomu ukázat."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "Nikdy jsem nenosil/a už použité spodní prádlo",
+      "propuesta": "Nikdy jsem nenosil/a spodní prádlo z druhé ruky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "Troubu jsem nikdy nepoužíval jako sklad.",
+      "propuesta": "Nikdy jsem nepoužíval/a troubu jako úložný prostor."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "Nikdy jsem nepoužil slovo, jehož význam nebyl zcela jasný, ve snaze vypadat inteligentněji.",
+      "propuesta": "Nikdy jsem nepoužil/a slovo, jehož význam jsem úplně neznal/a, jen abych vypadal/a chytřeji."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Nikdy jsem neviděl shrnutí filmu, protože jsem byl líný se na něj podívat celý.",
+      "propuesta": "Nikdy jsem se nedíval/a na shrnutí filmu jen proto, že se mi nechtělo koukat na celý."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Nikdy jsem nezadržoval/a prd při orálním sexu",
+      "propuesta": "Nikdy jsem nezadržoval/a prd, když mi někdo dělal orální sex"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Nikdy jsem nevrazil/a přímo do skleněných dveří",
+      "propuesta": "Nikdy jsem nevrazil/a do skleněných dveří"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "Nikdy jsem nekouřil/a penis s kondomem",
+      "propuesta": "Nikdy jsem nikomu nekouřil/a penis s nasazeným kondomem"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "Nikdy jsem nekouřil/a penis s ochuceným kondomem",
+      "propuesta": "Nikdy jsem nikomu nekouřil/a penis s nasazeným ochuceným kondomem"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Nikdy jsem se nepokusil/a orálně uspokojit sám/sama sebe",
+      "propuesta": "Nikdy jsem se nepokusil/a vykouřit vlastní penis"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Nikdy jsem se nezapletl/a s někým, mezi kým a mnou byl věkový rozdíl větší než 10 let",
+      "propuesta": "Nikdy jsem se nezapletl/a s někým o víc než 10 let starším nebo mladším"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Nikdy jsem se nezapletl/a s někým, mezi kým a mnou byl věkový rozdíl větší než 5 let",
+      "propuesta": "Nikdy jsem se nezapletl/a s někým o víc než 5 let starším nebo mladším"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Nikdy jsem se neodstěhoval/a od rodičů ani nezměnil/a bydliště",
+      "propuesta": "Nikdy jsem se nestěhoval/a"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "Nikdy jsem neuvízl ve výtahu.",
+      "propuesta": "Nikdy jsem neuvízl/a ve výtahu."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Od začátku hry jsem si nikdy neříhl/a ani neprdl/a",
+      "propuesta": "Od začátku hry jsem si ani jednou neříhl/a ani neprdl/a"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "equipos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
