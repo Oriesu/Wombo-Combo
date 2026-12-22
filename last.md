@@ -1,1 +1,1 @@
-game_data_bo.json
+game_data_brx.json
