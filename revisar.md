@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          249
+          399
         ]
       ]
     },
@@ -8002,12 +8002,838 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 249,
       "original": "Ay mana strip club koy abada",
       "propuesta": "Ay mana bankarey kaa gaana nango koy abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "Ay mana examen fo koy nda ay ga kaaba gaabandi ka bisa ay bayray abada",
+      "propuesta": "Ay mana yoonay fo koy nda ay ga kaaba gaabandi ka bisa ay bayray abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "Ay mana hotel room du sex hinne se abada",
+      "propuesta": "Ay mana yawey kanifu ra fu-ize du marguyaŋ hinne se abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "Ay mana koy toilette banaŋ waate zama boro tana ma bana ay se abada",
+      "propuesta": "Ay mana koy salanga banaŋ waate zama boro tana ma bana ay se abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "Ay mana cinéma koy zama ay ma boro fo gaham hamna abada",
+      "propuesta": "Ay mana silma koy zama ay ma boro fo gaham hamna abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "Ay mana psychologist wala therapist do koy abada",
+      "propuesta": "Ay mana boŋ nda bine dooru safarikoy do koy abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 256,
+      "original": "Ay mana graveyard koy cin abada",
+      "propuesta": "Ay mana saarey nango koy cin abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 257,
+      "original": "Ay mana fatta fu bila sous-vêtements abada",
+      "propuesta": "Ay mana fatta fu bila ganda bankarey abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "Ay mana boro fo miila barmay a ma nga partenaire naŋ abada",
+      "propuesta": "Ay mana boro fo miila barmay a ma nga bako naŋ abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "Ay mana ceeci ka ganji ce abada.",
+      "propuesta": "Ay mana ceeci ka aljine fo ce abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "Ay mana ceeci ka flirt dɔnante fo abada",
+      "propuesta": "Ay mana ceeci ka dɔnante fo bako ciya abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "Ay mana ceeci ka ay cere fo excite abada",
+      "propuesta": "Ay mana ceeci ka ay cere fo marguyaŋ baayaŋ tunandi abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "Ay mana anal sex ceeci de a mana koy boori abada",
+      "propuesta": "Ay mana ceeci ka margu boro dubura ra de a mana koy boori abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 265,
+      "original": "Ay mana character fo role te sex waate abada",
+      "propuesta": "Ay mana boro tana sawari te marguyaŋ waate abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "Ay mana role-playing/RPG game te abada",
+      "propuesta": "Ay mana foyray kaŋ i ga boro tana sawari te a ra abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "Ay mana spin-the-bottle te abada",
+      "propuesta": "Ay mana butal windiyaŋ foyray te abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Ay mana biscuit game te abada",
+      "propuesta": "Ay mana buuru kayna foyray te abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "Ay mana game folloku te hour 500 ka bisa abada",
+      "propuesta": "Ay mana foyray folloku te guuru 500 ka bisa abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "Ay mana boro kulu ciiti nda dangay transport public ra abada",
+      "propuesta": "Ay mana boro kulu ciiti nda dangay jama mootey ra abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "Ay mana boro téléphone caw tugu ra abada",
+      "propuesta": "Ay mana boro sisiri caw tugu ra abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "Ay mana notification fo caw bila message feeri zama ay ma si bangay en ligne abada",
+      "propuesta": "Ay mana bangayyaŋ fo caw bila bataga feeri zama borey ma si di ay go internet ga abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "Ay mana ay téléphone sambu beene gumo réseau ceeci se abada",
+      "propuesta": "Ay mana ay sisiri sambu beene gumo ka sisiri fondo ceeci abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Ay mana draguer te nda boro zama boro tana ma jaloux abada",
+      "propuesta": "Ay mana ceeci ka boro bako ciya zama boro tana ma bine kuumu abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Ay mana boro fo draguer waati kaŋ ay gonda partenaire abada",
+      "propuesta": "Ay mana boro fo bako ceeci waati kaŋ ay gonda bako abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Ay mana flirt te nda serveur wala serveuse abada",
+      "propuesta": "Ay mana ŋwaari sanda haŋyaŋ neereyaŋ goyteri fo bako ceeci abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Ay mana internet ga draguer abada",
+      "propuesta": "Ay mana bako ceeci internet ga abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "Ay mana professeur wayboro fo «ay ɲaa» ce abada",
+      "propuesta": "Ay mana cawandiko wayboro fo «ay ɲaa» ce abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "Ay mana numéro érotique fo ce abada",
+      "propuesta": "Ay mana sisiri hinna fo ce marguyaŋ sanni se abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Ay mana kaa pre-party ay bugu abada",
+      "propuesta": "Ay mana kaa farha ciyaŋ jina marguyaŋ ay su abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 287,
+      "original": "Ay mana kaa goy ay bugu abada",
+      "propuesta": "Ay mana kaa goy ay su abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "Ay mana appareil dentaire daŋ abada",
+      "propuesta": "Ay mana hinji fasalfariyaŋ guuru daŋ abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 289,
+      "original": "Ay mana chaussettes dumi hinka daŋ ay cey ga abada",
+      "propuesta": "Ay mana ce bankarey dumi hinka daŋ ay cey ga abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 291,
+      "original": "Ay mana chaussettes folloku daŋ jirbi hinka ka bisa care banda abada",
+      "propuesta": "Ay mana ce bankarey folloku daŋ jirbi hinka ka bisa care banda abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "Ay mana ay ɲaa na sandwich kaŋ i na aluminium papier ra haw sambu waati kaŋ ay jiiri beeri gumo abada",
+      "propuesta": "Ay mana ay ɲaa na buuru kaŋ i na aluminium tira ra haw sambu waati kaŋ ay jiiri beeri gumo abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "Ay mana gaine daŋ abada",
+      "propuesta": "Ay mana gunde hawyaŋ bankaray daŋ abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 294,
+      "original": "Ay mana hẽ film se abada",
+      "propuesta": "Ay mana hẽ silma bi se abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 295,
+      "original": "Ay mana boro se ci a ma dangay sex waate abada",
+      "propuesta": "Ay mana boro se ci a ma dangay marguyaŋ waate abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 296,
+      "original": "Ay mana ay caca foto samba abada",
+      "propuesta": "Ay mana ay waayaŋ bi samba abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "Ay mana audio samba ay go ga uriner abada",
+      "propuesta": "Ay mana jinde bataga samba ay go ga harimun te abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 298,
+      "original": "Ay mana goy fo samba deadline jina minute fo abada",
+      "propuesta": "Ay mana goy fo samba waati banantaa jina minti fo abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "Ay mana boro masturber nda ay cey abada",
+      "propuesta": "Ay mana boro hayyaŋ jinayey hamna nda ay cey abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "Ay mana boro masturber waati kaŋ ay go ga voiture conduire abada",
+      "propuesta": "Ay mana boro hayyaŋ jinayey hamna waati kaŋ ay go ga moota dirandi abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Ay mana boro masturber hala orgasm abada",
+      "propuesta": "Ay mana boro hayyaŋ jinayey hamna hala a mani mun abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 302,
+      "original": "Ay mana urine te fonda ga abada",
+      "propuesta": "Ay mana harimun te fonda ga abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "Ay mana urine te douche cire abada",
+      "propuesta": "Ay mana harimun te nyumyaŋ waate abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 304,
+      "original": "Ay mana tangari ci boro fo se groupe wo ra abada",
+      "propuesta": "Ay mana tangari ci boro fo se jama wo ra abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "Ay mana tangari ci job interview ra abada",
+      "propuesta": "Ay mana tangari ci goy ceeciyaŋ hãayaŋ ra abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 309,
+      "original": "Ay mana tangari ci kaŋ family boro fo bu zama ay ma hay fo ganji abada",
+      "propuesta": "Ay mana tangari ci kaŋ almayaalo boro fo bu zama ay ma hay fo ganji abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Ay mana ay boŋ ga tangari ci zama ay ma boro fo draguer abada",
+      "propuesta": "Ay mana ay boŋ ga tangari ci zama ay ma boro fo bako ciya abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "Ay mana tangari ci ay virgin no abada",
+      "propuesta": "Ay mana tangari ci kaŋ ay mana margu nda boro jina abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "Ay mana kambe-ize hinza ka bisa daŋ wala i mana daŋ ay ra sex waate abada",
+      "propuesta": "Ay mana kambe-ize hinza ka bisa daŋ wala i mana daŋ ay ra marguyaŋ waate abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Ay mana kambe-ize fo daŋ boro dubura ra wala i mana daŋ ay wane ra sex waate abada",
+      "propuesta": "Ay mana kambe-ize fo daŋ boro dubura ra wala i mana daŋ ay wane ra marguyaŋ waate abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "Ay mana waati guna de second fo banda ye ka a guna abada",
+      "propuesta": "Ay mana waati guna de segon fo banda ye ka a guna abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Ay mana ay bank compte guna de miila a ga boori ay ma application daabu abada",
+      "propuesta": "Ay mana ay banci nooru guna de miila a ga boori ay ma goyjinay daabu abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "Ay mana mamelon mordre abada",
+      "propuesta": "Ay mana fafe boŋ nama abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 321,
+      "original": "Ay mana ay chaussettes haw hẽ i kaa banda abada",
+      "propuesta": "Ay mana ay ce bankarey haw hẽ i kaa banda abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "Ay mana ay culotte haw hẽ a kaa banda abada",
+      "propuesta": "Ay mana ay ganda bankaro haw hẽ a kaa banda abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "Ay mana boro fo maa dirɲa second kayna a boŋ cebe ay se banda abada",
+      "propuesta": "Ay mana boro fo maa dirɲa segon kayna a boŋ cebe ay se banda abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 324,
+      "original": "Ay mana dirɲa kaŋ ay gonda examen abada",
+      "propuesta": "Ay mana dirɲa kaŋ ay gonda yoonay abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 325,
+      "original": "Ay mana mot de passe dirɲa waati kaŋ ay na a barmay banda abada",
+      "propuesta": "Ay mana ceeciyaŋ sanni tugu dirɲa waati kaŋ ay na a barmay banda abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "Ay mana OnlyFans abonnement bana abada",
+      "propuesta": "Ay mana OnlyFans handu bana bana abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "Ay mana sex kay ka toilette koy abada",
+      "propuesta": "Ay mana marguyaŋ kay ka salanga koy abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 331,
+      "original": "Ay mana protest wala demonstration ra furo abada",
+      "propuesta": "Ay mana jama kakaw cabe ra furo abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "Ay mana orgy ra furo abada",
+      "propuesta": "Ay mana marguyaŋ jama beeri ra furo abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "Ay mana série fo suubanyaŋ ga waati boobo te ka bisa a gunayaŋ abada",
+      "propuesta": "Ay mana silma bi soorante fo suubanyaŋ ga waati boobo te ka bisa a gunayaŋ abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "Ay mana horror film guna de si hin ka kani cin kulu abada",
+      "propuesta": "Ay mana humburandiyaŋ silma bi guna de si hin ka kani cin kulu abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 335,
+      "original": "Ay mana ŋwaari commande te hinne zama réduction go no abada",
+      "propuesta": "Ay mana ŋwaari day hinne zama a hayyaŋ gaaka abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Ay mana salade commande te de boro tana ŋwaari sambu abada",
+      "propuesta": "Ay mana kobey ŋwaari day de boro tana ŋwaari zay abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "Ay mana cigarette hã boro kaŋ ay mana bay do abada",
+      "propuesta": "Ay mana sigari hã boro kaŋ ay mana bay do abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "Ay mana ay niine ziibi daŋ table cire abada",
+      "propuesta": "Ay mana ay niine ziibi daŋ teebur cire abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Ay mana miila ka menstruation taba abada",
+      "propuesta": "Ay mana miila ka wayboro handu biya kuri taba abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Ay mana fongu hay kaŋ ga sex kaani kaynandi, zama ay ma gay ka orgasm du abada",
+      "propuesta": "Ay mana fongu hay kaŋ ga marguyaŋ kaani kaynandi, zama ay ma gay ka mani mun abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "Ay mana fongu heure fooyaŋ banda kaŋ ay ga hima ka tuu ka boori waati din abada",
+      "propuesta": "Ay mana fongu guuru fooyaŋ banda kaŋ ay ga hima ka tuu ka boori waati din abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "Ay mana fongu kaŋ ay fundi sex boorantaa te ay ex banda abada",
+      "propuesta": "Ay mana fongu kaŋ ay fundi marguyaŋ boorantaa te ay bako zeeno banda abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 346,
+      "original": "Ay mana fongu kaŋ boro kaŋ ga danse boori ga sex te boori mo abada",
+      "propuesta": "Ay mana fongu kaŋ boro kaŋ ga gaana boori ga margu nda boro boori mo abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "Ay mana fongu kaŋ ay asexual no abada",
+      "propuesta": "Ay mana fongu kaŋ ay si baa ka margu nda boro abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Ay mana fongu kaŋ audio kaŋ ga bisa miniti hinka ga hima ka ciya illégal abada",
+      "propuesta": "Ay mana fongu kaŋ jinde bataga kaŋ ga bisa minti hinka ga hima ka ciya hay kaŋ alhaku wanji abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "Ay mana virginity daray nango kaŋ manti daari ga abada",
+      "propuesta": "Ay mana margu nda boro cee jina nango kaŋ manti daari ga abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Ay mana ay permis de conduire point fo daray abada",
+      "propuesta": "Ay mana moota dirandiyaŋ fonda tira hinna fo daray abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "Ay mana boro fo di a go ga masturbation te abada",
+      "propuesta": "Ay mana boro fo di a go ga nga boŋ moo daari abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 357,
+      "original": "Ay mana boro fo di a go ga sex te abada",
+      "propuesta": "Ay mana boro fo di a go ga margu nda boro abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 358,
+      "original": "Ay mana ay hayrey di i go ga sex te abada",
+      "propuesta": "Ay mana ay hayrey di i go ga margu nda cere abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "Ay mana STI du abada",
+      "propuesta": "Ay mana dooru kaŋ ga bisa marguyaŋ ra du abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Ay mana klaxon kar voiture tana se waati kaŋ ay no na erreur te abada",
+      "propuesta": "Ay mana moota jeeri kar moota tana se waati kaŋ ay no na taali te abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "Ay mana volontariat goy te, gaaka borey se, abada",
+      "propuesta": "Ay mana goy no bila bana borey faaba se abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Ay mana fisting te abada",
+      "propuesta": "Ay mana ay kambe kulu daŋ boro ganda marguyaŋ waate abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "Ay mana sadomasochism te wala accessory goy abada",
+      "propuesta": "Ay mana marguyaŋ kaŋ ra borey ga baa ka dooru no wala du te, wala a jinayey goyandi abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 364,
+      "original": "Ay mana anal sex te abada",
+      "propuesta": "Ay mana margu nda boro dubura ra abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 365,
+      "original": "Ay mana sex te nda boro gu wala ka bisa ay fundi ra abada",
+      "propuesta": "Ay mana margu nda boro gu wala ka bisa ay fundi ra abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "Ay mana sex te nda boro kaŋ jiiri 10 beeri ay abada",
+      "propuesta": "Ay mana margu nda boro kaŋ jiiri 10 beeri ay abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "Ay mana sex te nda boro kaŋ jiiri 10 zanka ay abada",
+      "propuesta": "Ay mana margu nda boro kaŋ jiiri 10 zanka ay abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 368,
+      "original": "Ay mana sex te mirror jine abada",
+      "propuesta": "Ay mana margu nda boro diji jine abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "Ay mana sex te club toilette ra abada",
+      "propuesta": "Ay mana margu nda boro gaana nango salanga ra abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "Ay mana sex te batama/farm ra abada",
+      "propuesta": "Ay mana margu nda boro fari ra abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 371,
+      "original": "Ay mana sex te lift ra abada",
+      "propuesta": "Ay mana margu nda boro fu beene tunandiyaŋ masin ra abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Ay mana oral sex te boro kaŋ mana shave abada",
+      "propuesta": "Ay mana boro kaŋ mana nga ganda hamney kar hayyaŋ jinayey sunsum nda me abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 373,
+      "original": "Ay mana sex te condom sinda abada",
+      "propuesta": "Ay mana margu nda boro bila kondom abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 377,
+      "original": "Ay mana cocaine namsi abada",
+      "propuesta": "Ay mana kokayin namsi abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 378,
+      "original": "Ay mana pet food namsi abada",
+      "propuesta": "Ay mana fu almaney ŋwaari namsi abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 379,
+      "original": "Ay mana menstruation kuri namsi abada",
+      "propuesta": "Ay mana wayboro handu biya kuri namsi abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 380,
+      "original": "Ay mana ay semen namsi abada",
+      "propuesta": "Ay mana ay mani namsi abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "Ay mana hallucinogenic mushroom namsi abada",
+      "propuesta": "Ay mana ganji ŋwaari kaŋ ga boro di hay kaŋ si no namsi abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 382,
+      "original": "Ay mana hard drug namsi abada",
+      "propuesta": "Ay mana safar futu gaabikoonante namsi abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "Ay mana boro fo se ci kaŋ ay ga siri tugu, de ay na a ci boro tana se kaŋ ay ga naanay abada",
+      "propuesta": "Ay mana boro fo se ci kaŋ ay ga gundo tugu, de ay na a ci boro tana se kaŋ ay ga naanay abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "Ay mana danji fo tunandi cuisine ra abada",
+      "propuesta": "Ay mana danji fo tunandi ŋwaari hina nango ra abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 385,
+      "original": "Ay mana kambe-ize daŋ vagina ra abada",
+      "propuesta": "Ay mana kambe-ize daŋ wayborotaray ra abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 386,
+      "original": "Ay mana philosophical quote daŋ ay foto ga social media ra abada",
+      "propuesta": "Ay mana miila kuuku sanni daŋ ay biyey ga internet ra abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "Ay mana prank futu te boro kaŋ go ga kani ga abada",
+      "propuesta": "Ay mana haaruyaŋ futu te boro kaŋ go ga kani ga abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Ay mana hay fo ton, de ay ceeci ka boro taney naanandi kaŋ a grillé hinne no abada",
+      "propuesta": "Ay mana hay fo ton, de ay ceeci ka boro taney naanandi kaŋ a say hinne no abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "Ay mana ba ka ciya Pokémon trainer abada",
+      "propuesta": "Ay mana ba ka ciya Pokémon cawandiko abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "Ay mana ba ka sex te ay cere arme wala wayme banda abada",
+      "propuesta": "Ay mana baa ka margu nda ay cere arme wala wayme abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "Ay mana ba ka sex te ay cere partner banda abada",
+      "propuesta": "Ay mana baa ka margu nda ay cere bako abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "Ay mana ba ka sex te ay cere ɲaa wala baba banda abada",
+      "propuesta": "Ay mana baa ka margu nda ay cere ɲaa wala baaba abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 394,
+      "original": "Ay mana ŋwaari moisi do fo kaa, de ay na a cindi ŋwa abada",
+      "propuesta": "Ay mana ŋwaari do kaŋ furza kaa, de ay na a cindi ŋwa abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "Ay mana ay private parts karu public nango ra abada",
+      "propuesta": "Ay mana ay ganda hayyaŋ jinayey karu jama nango ra abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 396,
+      "original": "Ay mana boro tana voiture rayure te abada",
+      "propuesta": "Ay mana boro tana moota ga cinna te abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Ay mana threesome wanji abada",
+      "propuesta": "Ay mana marguyaŋ nda boro hinka waati folloku ra wanji abada."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Ay mana verre fo ra hari du ay moyga abada",
+      "propuesta": "Ay mana koppize fo ra hari du ay moyga abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "Ay mana voisin complaint du party se abada",
+      "propuesta": "Ay mana gorokasin asaaraw du farha ciyaŋ se abada."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    250
+    400
   ]
 }
 <!-- AUDIT-END -->
