@@ -109,9 +109,34 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -1786,11 +1811,599 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 708,
       "original": "Ich habe noch nie im bisherigen Spiel gerülpst oder gefurzt",
       "propuesta": "Ich habe seit Spielbeginn weder gerülpst noch gefurzt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "Wasser",
+      "propuesta": "Stilles Wasser"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "Riff",
+      "propuesta": "Korallenriff"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "Bucht",
+      "propuesta": "Meeresbucht"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "Akku",
+      "propuesta": "Wiederaufladbarer Akku"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "Stiefel",
+      "propuesta": "Langschaftstiefel"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "Socke",
+      "propuesta": "Kurze Socke"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "Schnecke",
+      "propuesta": "Weinbergschnecke"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "Handschuh",
+      "propuesta": "Fingerhandschuh"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "Speiseeis",
+      "propuesta": "Milcheis"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "Kräutertee",
+      "propuesta": "Pfefferminztee"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "Limonade",
+      "propuesta": "Zitronenbrause"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "Papagei",
+      "propuesta": "Ara"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "Melone",
+      "propuesta": "Honigmelone"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Bär",
+      "propuesta": "Schwarzbär"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palme",
+      "propuesta": "Dattelpalme"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Bildschirm",
+      "propuesta": "Computermonitor"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "Hose",
+      "propuesta": "Anzughose"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "Pause",
+      "propuesta": "Schulpause"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "Suppe",
+      "propuesta": "Brühe"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "Seilbahn",
+      "propuesta": "Gondelbahn"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Schuh",
+      "propuesta": "Lederschuh"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "Koralle",
+      "propuesta": "Meeresschwamm"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "Marathon",
+      "propuesta": "Triathlon"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Golf",
+      "propuesta": "Fjord"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "Schlaginstrumente",
+      "propuesta": "Tamburin"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "Batterie",
+      "propuesta": "Einwegbatterie"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "Strumpf",
+      "propuesta": "Kniestrumpf"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "Kakao",
+      "propuesta": "Chai Latte"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "Triathlon",
+      "propuesta": "Marathon"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Schubladenschrank",
+      "propuesta": "Nachttisch"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Grotte",
+      "propuesta": "Tunnel"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "Totenwache",
+      "propuesta": "Trauerfeier"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Riesengarnele",
+      "propuesta": "Flusskrebs"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Dunst",
+      "propuesta": "Smog"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Fernseher"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "Feuchtgebiet",
+      "propuesta": "Moor"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "Tintenfisch",
+      "propuesta": "Kalmar"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "Erholung",
+      "propuesta": "Mittagsschlaf"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Steineiche",
+      "propuesta": "Buche"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "Schiff",
+      "propuesta": "Kriegsschiff"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "Torte",
+      "propuesta": "Sahnetorte"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Fahrdienstwagen",
+      "propuesta": "Limousine"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "Wasser",
+      "propuesta": "Stilles Wasser"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "Riff",
+      "propuesta": "Korallenriff"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "Bucht",
+      "propuesta": "Meeresbucht"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "Akku",
+      "propuesta": "Wiederaufladbarer Akku"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "Stiefel",
+      "propuesta": "Langschaftstiefel"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "Socke",
+      "propuesta": "Kurze Socke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "Schnecke",
+      "propuesta": "Weinbergschnecke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "Handschuh",
+      "propuesta": "Fingerhandschuh"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "Speiseeis",
+      "propuesta": "Milcheis"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "Kräutertee",
+      "propuesta": "Pfefferminztee"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "Limonade",
+      "propuesta": "Zitronenbrause"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "Papagei",
+      "propuesta": "Ara"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "Melone",
+      "propuesta": "Honigmelone"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Bär",
+      "propuesta": "Schwarzbär"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palme",
+      "propuesta": "Dattelpalme"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Bildschirm",
+      "propuesta": "Computermonitor"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "Hose",
+      "propuesta": "Anzughose"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "Pause",
+      "propuesta": "Schulpause"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "Suppe",
+      "propuesta": "Brühe"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "Seilbahn",
+      "propuesta": "Gondelbahn"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Schuh",
+      "propuesta": "Lederschuh"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "Koralle",
+      "propuesta": "Meeresschwamm"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "Marathon",
+      "propuesta": "Triathlon"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Golf",
+      "propuesta": "Fjord"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "Schlaginstrumente",
+      "propuesta": "Tamburin"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "Batterie",
+      "propuesta": "Einwegbatterie"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "Strumpf",
+      "propuesta": "Kniestrumpf"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "Kakao",
+      "propuesta": "Chai Latte"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "Triathlon",
+      "propuesta": "Marathon"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Schubladenschrank",
+      "propuesta": "Nachttisch"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Grotte",
+      "propuesta": "Tunnel"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "Totenwache",
+      "propuesta": "Trauerfeier"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Riesengarnele",
+      "propuesta": "Flusskrebs"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Dunst",
+      "propuesta": "Smog"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Fernseher"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "Feuchtgebiet",
+      "propuesta": "Moor"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "Tintenfisch",
+      "propuesta": "Kalmar"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "Erholung",
+      "propuesta": "Mittagsschlaf"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Steineiche",
+      "propuesta": "Buche"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "Schiff",
+      "propuesta": "Kriegsschiff"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "Torte",
+      "propuesta": "Sahnetorte"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Fahrdienstwagen",
+      "propuesta": "Limousine"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
