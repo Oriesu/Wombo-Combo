@@ -177,6 +177,24 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
       ]
     }
   },
@@ -2448,12 +2466,456 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "A fotre's: fes #### burpees",
       "propuesta": "Et fots: fes #### burpees"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Al compte de 3, tothom aguanta la respiració. Qui respiri primer fa perdre la ronda al seu equip.",
+      "propuesta": "A la de tres, tothom aguanta la respiració. Qui respiri primer fa perdre la ronda al seu equip."
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Cada equip tria un representant i tots dos omplen la copa. Guanya qui se l'acabi primer i aconsegueixi fer un flip cup.",
+      "propuesta": "Cada equip tria un representant i tots dos omplen la copa. Guanya qui se l'acabi primer i aconsegueixi fer-li fer una volta a l'aire d'un cop perquè quedi de cap per avall."
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "L'equip amb més membres que tinguin una app de cites instal·lada brinda i beu en honor de l'amor",
+      "propuesta": "L'equip amb més membres que tinguin una aplicació de cites instal·lada brinda i beu en honor de l'amor"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "El jugador que tingui més gigues ocupats al mòbil fa guanyar el seu equip.",
+      "propuesta": "El jugador que tingui més gigabytes ocupats al mòbil fa guanyar el seu equip."
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Guanya l'equip que canti 'Cumpleaños feliz' més lentament i dramàticament.",
+      "propuesta": "Guanya l'equip que canti «Aniversari feliç» més lentament i dramàticament."
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Guanya l'equip que pugui apuntar més cançons de Quevedo en 30 segons.",
+      "propuesta": "Guanya l'equip que pugui apuntar més cançons de Txarango en 30 segons."
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Tothom beu 1 glop i us feu una abraçada de grup per demostrar que el que passa al joc es queda al joc",
+      "propuesta": "Tothom beu 1 glop i us feu una abraçada de grup per demostrar que el que passa al joc no surt del joc"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- i tu feu un bottle flip. El primer que ho aconsegueixi fa beure l'altre",
+      "propuesta": "---- i tu competiu per veure qui fa girar una ampolla a l'aire i aconsegueix que caigui dreta. El primer que ho aconsegueixi fa beure l'altre"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Beu l'últim que hagi fet un petó de tres",
+      "propuesta": "Beu l'últim que hagi fet un petó a tres"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Beu qui porti la roba interior més cutre",
+      "propuesta": "Beu qui porti la roba interior més tronada"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Beu qui porti la roba interior més sexy",
+      "propuesta": "Beu qui porti la roba interior més sexi"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Beu qui tingui més pessigolles",
+      "propuesta": "Beu qui sigui més sensible a les pessigolles"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "Beu qui tingui la boca més sexy",
+      "propuesta": "Beu qui tingui la boca més sexi"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Beuen els gymbros",
+      "propuesta": "Beuen els fanàtics del gimnàs"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Beuen els Peixos",
+      "propuesta": "Beuen els del signe de Peixos"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Beu qui hagi tingut una relació a distància",
+      "propuesta": "Beuen els que hagin tingut una relació a distància"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Jo mai he acceptat les galetes sense tenir la menor idea de què estava acceptant.",
+      "propuesta": "Jo mai he acceptat les galetes d'un web sense tenir la menor idea de què estava acceptant."
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Jo mai no he calculat quina nota mínima necessitava per aprovar en lloc d'intentar treure'n bona nota.",
+      "propuesta": "Jo mai no he calculat quina nota mínima necessitava per aprovar en lloc d'intentar treure una bona nota."
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "Jo mai he comparat el meu penis o les meves tetes amb els d'un amic",
+      "propuesta": "Jo mai he comparat el meu penis o els meus pits amb els dels meus amics"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Jo mai he conegut un stripper",
+      "propuesta": "Jo mai he conegut algú que es dedica a fer estriptís"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Jo mai he donat like a una foto antiga d'algú mentre el stalkejava",
+      "propuesta": "Jo mai he posat per error un «m'agrada» a una foto antiga d'algú mentre l'espiava per les xarxes socials"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "Jo mai he donat esperma",
+      "propuesta": "Jo mai he donat esperma per a reproducció assistida"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Jo mai he estat a la friendzone",
+      "propuesta": "Jo mai he volgut lligar amb algú que només em veia com una amistat"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "Jo mai he fingit ser el nòvio d'algú",
+      "propuesta": "Jo mai he fingit ser la parella d'algú"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "Jo mai he fet 30 fotos pràcticament iguals per acabar pujant la primera.",
+      "propuesta": "Jo mai he fet 30 fotos pràcticament iguals per acabar penjant la primera."
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Jo mai he fet ponting",
+      "propuesta": "Jo mai he fet un salt de pont"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "Jo mai he fet un simpa",
+      "propuesta": "Jo mai he marxat d'un local sense pagar el compte"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "Jo mai he fet un striptease",
+      "propuesta": "Jo mai he fet un estriptís"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "Jo mai he anat a un club de striptease",
+      "propuesta": "Jo mai he anat a un club d'estriptís"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Jo mai he jugat a la galeta",
+      "propuesta": "Jo mai he jugat al joc sexual de la galeta"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Jo mai he jugat al strip poker",
+      "propuesta": "Jo mai he jugat al pòquer de despullar-se"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "Jo mai he portat brackets",
+      "propuesta": "Jo mai he portat aparell dental"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Jo mai he masturbat algú fins que s'ha corregut",
+      "propuesta": "Jo mai he masturbat algú fins que s'ha escorregut"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "Jo mai he parat un polvo per anar al lavabo",
+      "propuesta": "Jo mai he interromput un clau per anar al lavabo"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "Jo mai he pensat que el millor polvo de la meva vida va ser amb un ex",
+      "propuesta": "Jo mai he pensat que el millor clau de la meva vida va ser amb un ex"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Jo no he pensat mai «quina colla de gilipolles» mirant el meu propi grup d'amics.",
+      "propuesta": "Jo no he pensat mai «quina colla d'imbècils» mirant el meu propi grup d'amics."
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "Jo mai he enxampat algú mirant-me les tetes",
+      "propuesta": "Jo mai he enxampat algú mirant-me els pits"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "Jo mai he putejat algú mentre dormia",
+      "propuesta": "Jo mai he fet una putada a algú mentre dormia"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "Jo mai he volgut tirar-me el germà o la germana d'un amic",
+      "propuesta": "Jo mai he volgut follar amb el germà o la germana d'un amic"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "Jo mai he volgut tirar-me la parella d'un amic",
+      "propuesta": "Jo mai he volgut follar amb la parella d'un amic"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "Jo mai he volgut tirar-me el pare o la mare d'un amic",
+      "propuesta": "Jo mai he volgut follar amb el pare o la mare d'un amic"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "Mai no m'han fet un xupetó.",
+      "propuesta": "Mai no m'han fet una marca de xuclada."
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Jo mai he rebut una hòstia per estar tirant la canya",
+      "propuesta": "Jo mai he rebut una hòstia per intentar lligar"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 450,
+      "original": "Mai no m'han enxampat fumant els meus pares",
+      "propuesta": "Mai no m'han enxampat els meus pares mentre fumava"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "Mai no m'han enxampat follant els meus sogres",
+      "propuesta": "Mai no m'han enxampat els meus sogres mentre follava"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Jo mai he stalkejat algú d'aquí",
+      "propuesta": "Jo mai he espiat algú d'aquí per les xarxes socials"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Jo mai he penjat alguna cosa a les xarxes perquè em respongués el meu crush",
+      "propuesta": "Jo mai he penjat alguna cosa a les xarxes només perquè em respongués la persona que m'agrada"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Jo no he pujat mai una història i he comprovat diverses vegades qui l'havia vist.",
+      "propuesta": "Jo no he penjat mai una història i he comprovat diverses vegades qui l'havia vist."
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "Jo mai he tingut un xupetó en un lloc poc habitual",
+      "propuesta": "Jo mai he tingut una marca de xuclada en un lloc poc habitual"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "Jo mai he tingut un xupetó en una part que no fos el coll",
+      "propuesta": "Jo mai he tingut una marca de xuclada en una part que no fos el coll"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "No he sentit mai atracció pel germà o la germana d'un amic",
+      "propuesta": "Jo mai he sentit atracció pel germà o la germana d'un amic"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "No he sentit mai atracció per un professor o una professora",
+      "propuesta": "Jo mai he sentit atracció per un professor o una professora"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Jo mai he tirat la canya de broma i ha acabat sortint millor del que esperava",
+      "propuesta": "Jo mai he intentat lligar de broma i m'ha sortit millor del que esperava"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Jo mai he fet servir farciment per fer veure alguna cosa més grossa",
+      "propuesta": "Jo mai he fet servir farciment per fer que una part del cos sembli més grossa"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "Jo mai l'he tret brut després de practicar sexe anal",
+      "propuesta": "Jo mai he tret el penis tacat després de practicar sexe anal"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "Jo mai he explicat a un nen el secret de Santa Claus, el Ratoncito Pérez o similars",
+      "propuesta": "Jo mai he revelat a un nen el secret del Pare Noel, del ratolinet Pérez o de l'angelet de les dents"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Jo mai he tirat la canya a algú només per aconseguir alguna cosa",
+      "propuesta": "Jo mai he intentat lligar amb algú només per aconseguir alguna cosa"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "Jo mai m'he penedit d'un missatge enviat avui. Deixa el mòbil i no facis el gilipolles",
+      "propuesta": "Jo mai m'he penedit d'un missatge enviat avui. Deixa el mòbil i no facis l'imbècil"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Jo mai m'he corregut sense avisar",
+      "propuesta": "Jo mai m'he escorregut sense avisar"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Jo mai m'he empalmat a classe",
+      "propuesta": "Jo mai he trempat a classe"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Jo mai m'he enrotllat amb algú amb més de 10 anys de diferència amb mi",
+      "propuesta": "Jo mai m'he enrotllat amb algú amb qui em portava més de 10 anys"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Jo mai m'he enrotllat amb algú amb més de 5 anys de diferència amb mi",
+      "propuesta": "Jo mai m'he enrotllat amb algú amb qui em portava més de 5 anys"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Jo mai m'he mudat",
+      "propuesta": "Jo mai he canviat de casa"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Jo mai m'he pegat de hòsties amb algú",
+      "propuesta": "Jo mai m'he fotut d'hòsties amb algú"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "equipos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
