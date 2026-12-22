@@ -135,6 +135,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -2175,11 +2211,480 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 270,
       "original": "Auto s řidičem",
       "propuesta": "Limuzína"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Teď jsi svůdník nebo svůdnice. Mrkni na hráče, kterého si vybereš, a ten ti musí odpovědět svůdnou hláškou. Když to neudělá, vypije 1 lok",
+      "propuesta": "Teď jsi svůdník nebo svůdnice. Kdykoli se ti zachce, mrkni na některého hráče. Musí ti odpovědět lichotkou. Když to neudělá, vypije 1 lok"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "rules",
+      "indice": 21,
+      "original": "Pro hříšníky není klid: všichni vypijí 3 loky",
+      "propuesta": "Zlobiví dnes nebudou mít klid: všichni vypijí 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Všichni musí zopakovat poslední slovo každé věty. Věty. Za každou chybu 1 lok. Chybu. Pravidlo končí, až někdo vypije celou sklenici na ex. Ex",
+      "propuesta": "Všichni musí zopakovat poslední slovo každé věty. Věty. Za každou chybu 1 lok. Lok. Pravidlo končí, až někdo vypije plnou sklenici na ex. Ex."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Vyjmenuj 3 důvody, proč je lepší být single",
+      "propuesta": "Vyjmenuj 3 důvody, proč je lepší nemít partnera ani partnerku"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Vyjmenuj 3 věci, které se můžou stát v darkroomu v klubu",
+      "propuesta": "Vyjmenuj 3 věci, které se můžou stát v temné místnosti v nočním klubu"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Vyjmenuj 3 věci, které se můžou pokazit během živého streamu o sexuálních fantaziích",
+      "propuesta": "Vyjmenuj 3 věci, které se můžou pokazit během živého vysílání o sexuálních fantaziích"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Vyjmenuj 3 způsoby, jak někoho tahat za nos a zdržovat ho",
+      "propuesta": "Vyjmenuj 3 způsoby, jak někoho odbýt a nic mu neslíbit"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Vyjmenuj 3 survival výzvy, které bys vyhrál/a",
+      "propuesta": "Vyjmenuj 3 zkoušky přežití, ve kterých bys vyhrál/a"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Vyjmenuj 3 důvody, proč před někým skrývat svoje stories na Instagramu",
+      "propuesta": "Vyjmenuj 3 důvody, proč před někým skrývat svoje příběhy na Instagramu"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Vyjmenuj 3 důvody, kvůli kterým bys změnil/a sexuální orientaci",
+      "propuesta": "Vyjmenuj 3 důvody, proč bys šel/šla na rande s někým stejného pohlaví"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Vyjmenuj 3 výhody randění s malým člověkem",
+      "propuesta": "Vyjmenuj 3 výhody randění s někým menšího vzrůstu"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "Dej 3 výmluvy, kterými bys přesvědčil/a dítě, že jste neměli orální sex, když otevřelo dveře",
+      "propuesta": "Dej 3 výmluvy, kterými bys přesvědčil/a své dítě, že jste neměli orální sex, když otevřelo dveře"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "Dej 3 důvody, proč mít sex v MHD nebo veřejné dopravě",
+      "propuesta": "Dej 3 důvody, proč mít sex ve veřejné dopravě"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Dej 3 důvody, proč v reality show předstírat, že jsi single",
+      "propuesta": "Dej 3 důvody, proč v reality show předstírat, že nemáš partnera ani partnerku"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Dej 3 důvody, proč mít sex s otcem i synem, ale ne s Duchem svatým",
+      "propuesta": "Dej 3 důvody, proč mít sex s otcem i jeho dospělým synem"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Vyjmenuj 3 reakce, kdyby ti partner nebo partnerka daroval/a strap-on",
+      "propuesta": "Vyjmenuj 3 reakce, kdyby ti partner nebo partnerka daroval/a připínací dildo"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Vyjmenuj 3 aplikace, bez kterých se neobejde žádný single",
+      "propuesta": "Vyjmenuj 3 aplikace, bez kterých se neobejde nikdo bez partnera"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Vyjmenuj 3 věci, které vydrží kratší dobu než Katalánská republika",
+      "propuesta": "Vyjmenuj 3 věci, které vydrží kratší dobu než novoroční předsevzetí"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Vyjmenuj 3 Erasmus destinace, kde víš, že bys měl/a víc sexu",
+      "propuesta": "Vyjmenuj 3 místa, kam bys jel/a na Erasmus a kde víš, že bys měl/a víc sexu"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Vyjmenuj 3 problémy s randěním s nymfomankou nebo nymfomanem",
+      "propuesta": "Vyjmenuj 3 problémy s randěním s někým, kdo je závislý na sexu"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Vyjmenuj 3 výhody golden showeru",
+      "propuesta": "Vyjmenuj 3 výhody zlatého deště"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Vyjmenuj 3 důvody, proč si namazat penis Caesar dresinkem",
+      "propuesta": "Vyjmenuj 3 důvody, proč si namazat penis dresinkem na salát Caesar"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Kdo by nejspíš líp zapadl do osmdesátek?",
+      "propuesta": "Kdo by byl nejspíš šťastnější v osmdesátkách?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Kdo nejvíc potřebuje ještě jeden drink?",
+      "propuesta": "Kdo nejspíš potřebuje ještě jednu skleničku?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Kdo nejspíš na cestě ztratí pas?",
+      "propuesta": "Kdo nejspíš na dovolené ztratí pas?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Komu nejspíš kondomy projdou dřív, než je stihne použít?",
+      "propuesta": "Komu nejspíš vyprší trvanlivost kondomů, než je stihne použít?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Kdo bude nejspíš sugar baby?",
+      "propuesta": "Kdo bude nejspíš chodit s někým bohatým, kdo ho bude finančně vydržovat?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Kdo by nejspíš přežil Squid Game?",
+      "propuesta": "Kdo by nejspíš přežil Hru na oliheň?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Kdo nejspíš skončí pracovat na farmě?",
+      "propuesta": "Kdo nejspíš skončí jako pracovník na farmě?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Kdo nejspíš znovu skončí s ex?",
+      "propuesta": "Kdo se nejspíš vrátí ke svému bývalému partnerovi nebo bývalé partnerce?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Změnit pohlaví pokaždé, když kýchneš, nebo neumět rozeznat mimino od cupcaku?",
+      "propuesta": "Změnit pohlaví pokaždé, když kýchneš, nebo neumět rozeznat mimino od dortíku?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Vždycky se po zemi jen klouzat, nebo se všude plazit po čtyřech?",
+      "propuesta": "Všude se klouzat po zemi, nebo se všude plazit po čtyřech?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Rok každý den jíst ovesnou kaši, nebo si tři měsíce každý den narazit malíček o nábytek?",
+      "propuesta": "Rok každý den jíst ovesnou kaši, nebo si tři měsíce každý den narazit malíček na noze o nábytek?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Dostat přes známosti top práci, být nechutně bohatý/á a všemi nenáviděný/á, nebo se udřít k smrti při zachraňování dětí v Africe skoro zadarmo a bez uznání?",
+      "propuesta": "Dostat přes známosti skvěle placenou práci a být všemi nenáviděný/á, nebo se dřít při zachraňování dětí v Africe skoro zadarmo a bez uznání?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Vyhrát 50 000 eur, nebo nechat nejlepšího kamaráda vyhrát 1 milion eur?",
+      "propuesta": "Vyhrát 1,25 milionu korun, nebo aby tvůj nejlepší kamarád vyhrál 25 milionů korun?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Zopakovat všechny zkoušky ze střední školy, nebo znovu od prvního dne prožít covidový lockdown?",
+      "propuesta": "Zopakovat všechny zkoušky ze střední školy, nebo znovu od prvního dne prožít covidovou karanténu?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Vyčůrat hroznové víno, nebo vysrat ananas?",
+      "propuesta": "Vyčůrat jednu kuličku hroznového vína, nebo vysrat ananas?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Raději byste spali osm hodin za deset minut, ale probudili se s křikem \"Jsem toustovač!\" dalších třicet minut nepřetržitě, nebo nikdy nepotřebujete spát, ale musíte každý den dvě hodiny ležet jako manekýn?",
+      "propuesta": "Vyspat se osm hodin za pouhých deset minut, ale dalších třicet minut po probuzení nepřetržitě křičet „Jsem toustovač!“, nebo už nikdy nepotřebovat spát, ale muset každý den dvě hodiny nehybně ležet jako figurína?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Být schopen stát se neviditelným, kdykoli chcete, ale vaše oblečení je stále vidět, nebo být schopen procházet zdmi, ale přitom spustit poplach?",
+      "propuesta": "Umět se kdykoli zneviditelnit, ale tvoje oblečení zůstane vidět, nebo umět procházet zdmi, ale pokaždé spustit poplach?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Jednou denně se vrátit v čase o pět minut, ale dalších 24 hodin vás bude pronásledovat kuře nebo na pět minut denně zastavit čas, a přitom zůstat úplně bez vlasů?",
+      "propuesta": "Umět jednou denně vrátit čas o pět minut, ale dalších 24 hodin tě pronásleduje slepice, nebo umět na pět minut denně zastavit čas, ale pokaždé přijít o všechny vlasy a chlupy?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Být schopen létat, ale pouze rychlostí chůze osoby, nebo být schopen se teleportovat, ale vždy vypadat oblečený jako kuře?",
+      "propuesta": "Umět létat jen rychlostí lidské chůze, nebo se umět teleportovat, ale vždy se objevit v kostýmu kuřete?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Že pokaždé, když vejdete do místnosti, hraje cirkusová hudba nebo že pokaždé, když odcházíte, všichni přítomní s úlevou zatleskají?",
+      "propuesta": "Aby pokaždé, když vejdeš do místnosti, hrála cirkusová hudba, nebo aby všichni s úlevou zatleskali, když odcházíš?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Že vám pokaždé, když kýchnete, spadnou kalhoty nebo že pokaždé, když zíváte, křičíte jako koza?",
+      "propuesta": "Aby ti pokaždé, když kýchneš, spadly kalhoty, nebo abys při každém zívnutí zamečel/a jako koza?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "Najít v kufru 20 kilo drog, nebo mrtvolu v kufru auta?",
+      "propuesta": "Aby ti v zavazadle našli 20 kilo drog, nebo v kufru auta mrtvolu?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Že na vás všechny malé děti ukazují a začnou plakat nebo že si vás všichni starší lidé pletou s někým, kdo jim dluží peníze?",
+      "propuesta": "Aby na tebe všechny malé děti ukazovaly a rozplakaly se, nebo aby si tě všichni starší lidé pletli s někým, kdo jim dluží peníze?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Nechat nejlepšího kamaráda mít trojku s tvým partnerem a jedním z tvých rodičů, nebo ho nechat podvést tě ve společné firmě a přivést tě ke krachu?",
+      "propuesta": "Aby měl/a tvůj nejlepší kamarád nebo kamarádka trojku s tvým partnerem či partnerkou a jedním z rodičů, nebo aby tě podvedl/a ve firmě, kterou jste společně založili, a přivedl/a tě na mizinu?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Chtěli byste, aby se vás váš vlastní stín pokusil zabít třikrát denně, nebo byste sami utrpěli torzi varlat?",
+      "propuesta": "Aby se tě vlastní stín pokoušel třikrát denně zabít, nebo prodělat torzi varlete?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Být omylem veřejně zcancelovaný/á, nebo už nikdy nedostat orální sex?",
+      "propuesta": "Být omylem veřejně pranýřován/a a bojkotován/a, nebo už nikdy nezažít orální sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Být tváří antivaxerské kampaně, nebo kampaně popírající klimatickou změnu?",
+      "propuesta": "Být tváří kampaně proti očkování, nebo kampaně popírající změnu klimatu?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Musíte komunikovat výhradně prostřednictvím vymyšlených přísloví nebo všechny vaše rozhovory končí absurdní morálkou?",
+      "propuesta": "Muset se dorozumívat jen pomocí vymyšlených přísloví, nebo aby všechny tvoje rozhovory končily nesmyslným ponaučením?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Musíte spát s vždy teplým polštářem nebo se sprchovat se sprchovou hlavicí, která vás uráží, když se mydlíte?",
+      "propuesta": "Muset spát na věčně teplém polštáři, nebo se sprchovat pod sprchovou hlavicí, která tě při mydlení uráží?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Musíte nosit kostým dinosaura na každý pracovní pohovor nebo se na každou svatbu dostavit v převlečení za klauna?",
+      "propuesta": "Muset na každý pracovní pohovor chodit v kostýmu dinosaura, nebo na každou svatbu v převleku za klauna?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Mít místo zubů pubické chlupy, nebo místo pubických chlupů zuby?",
+      "propuesta": "Mít místo zubů ochlupení z rozkroku, nebo místo ochlupení v rozkroku zuby?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Žít ve světě bez porna, nebo ve světě s jednou nocí jako z 'The Purge' každý rok?",
+      "propuesta": "Žít ve světě bez porna, nebo ve světě s jednou nocí jako z filmu Očista každý rok?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Koho jsi volil/a v posledních volbách?",
+      "propuesta": "Kterou stranu jsi volil/a v posledních volbách?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Koho nejčastěji stalkuješ?",
+      "propuesta": "Koho nejčastěji tajně sleduješ na sociálních sítích?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Kolikrát jsi za den masturboval?",
+      "propuesta": "Kolikrát jsi nejvíc masturboval/a za jediný den?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Kdy jsi naposledy masturboval?",
+      "propuesta": "Kdy jsi naposledy masturboval/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Na porno video kterého hráče by ses podíval/a?",
+      "propuesta": "Na pornofilm s kterým z hráčů by ses podíval/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Kolik ti bylo při prvním polibku? Vypij polovinu tolika loků, kolik ti tehdy bylo",
+      "propuesta": "Kolik ti bylo při prvním polibku? Vypij tolik loků, kolik je polovina tohoto čísla"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Co bys udělal/a, kdyby ti někdo vyhrožoval zveřejněním tvého největšího tajemství, pokud mu nedáš 10 000 €?",
+      "propuesta": "Co bys udělal/a, kdyby ti někdo vyhrožoval zveřejněním tvého největšího tajemství, pokud mu nedáš 250 000 Kč?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Co bys udělal/a, kdyby ti nabídli 5 000 € za striptýz před 100 lidmi?",
+      "propuesta": "Co bys udělal/a, kdyby ti nabídli 125 000 Kč za striptýz před 100 lidmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Rozešel/rozešla by ses s partnerem nebo partnerkou za milion dolarů?",
+      "propuesta": "Rozešel/rozešla by ses s partnerem nebo partnerkou za 25 milionů korun?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Kdybys dostal/a 1 € za každého člověka, se kterým ses zapletl/a, co by sis teď mohl/a koupit?",
+      "propuesta": "Kdybys dostal/a 25 Kč za každého člověka, se kterým ses zapletl/a, co by sis teď mohl/a koupit?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Snědl/a bys švába za 300 €? Za kolik bys to udělal/a?",
+      "propuesta": "Snědl/a bys švába za 7 500 Kč? Za kolik bys to udělal/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Nechal/a by sis za 50 000 € vytetovat obličej ----?",
+      "propuesta": "Nechal/a by sis za 1,25 milionu korun vytetovat obličej ----?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Spolkl/a bys sperma cizího člověka za 500 €? Za kolik bys to udělal/a?",
+      "propuesta": "Spolkl/a bys sperma cizího člověka za 12 500 Kč? Za kolik bys to udělal/a?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
