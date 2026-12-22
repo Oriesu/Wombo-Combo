@@ -71,7 +71,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          164
+          284
         ]
       ]
     },
@@ -735,12 +735,579 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 164,
       "original": "Alhaali hinza ci kaŋ lubrifiant ga hima",
       "propuesta": "Alhaali hinza ci kaŋ ra ni ga hima ka goy nda ji ka marguyaŋ faalandi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "Dabari hinza ci kaŋ ni ga club furo bila bana",
+      "propuesta": "Dabari hinza ci kaŋ ni ga gaani fuwo furo bila bana"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "Technique hinza ci kaŋ ni ga ni pénis beerandi",
+      "propuesta": "Dabari hinza ci kaŋ ni ga ni hanjo beerandi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Technique hinza ci kaŋ ni ga muscle doori ganji sex banda",
+      "propuesta": "Dabari hinza ci kaŋ ni ga gaham baso doori ganji marguyaŋ banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Test hinza ci kaŋ ni ga ba résultat ma ciya negative",
+      "propuesta": "Yoonay hinza ci kaŋ ni ga ba i ma cabe doori si no"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "Jingaray dumi hinza ci kaŋ ga ni sex baayaŋ tunandi",
+      "propuesta": "Taabi dumi hinza ci kaŋ ga ni marguyaŋ baayaŋ tunandi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "Kaŋ nafaa hinza ci corde se",
+      "propuesta": "Nafaa hinza ci kaŋ ni ga du karfu fo ga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "Nafaa dambarante hinza ci brosse à dents électrique se",
+      "propuesta": "Nafaa dambarante hinza ci kaŋ ni ga du hinje boros kaŋ ga goy nda elektrik ga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Nafaa hinza ci pommeau de douche se",
+      "propuesta": "Nafaa hinza ci kaŋ ni ga du hari toŋyaŋ jinay kaŋ ra boro ga ɲum"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Faaba hinza ci kaŋ maison close koyyaŋ ni baba banda gonda",
+      "propuesta": "Faaba hinza ci kaŋ ni ga du da ni koy waykurey fu ni baaba banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Faaba hinza ci kaŋ date teyaŋ nda boro kayna gonda",
+      "propuesta": "Faaba hinza ci kaŋ ni ga du da ni bako gaham ga dungu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "Faaba hinza ci kaŋ date teyaŋ nda boro kaŋ si di gonda",
+      "propuesta": "Faaba hinza ci kaŋ ni ga du da ni bako mo si ga di"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "Joueur kaŋ go ni kambe ŋwaari wane laybu beeri hinza ci",
+      "propuesta": "Laybu beeri hinza ci fooriko kaŋ go ni kambe ŋwaari gaa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Nango futu hinza ci kaŋ boro ga porno filme",
+      "propuesta": "Nango futu hinza ci kaŋ boro ga porno film te i ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "Sanni wo toonandi dabari hinza: «Zaari fo ay koy messe ra zama...»",
+      "propuesta": "Sanni wo toonandi dabari hinza: «Zaari fo ay koy jingaray ra zama...»"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Hujja hinza no ka cabe boro kaŋ borey ga guna danga saint manti innocent gumo",
+      "propuesta": "Hujja hinza no ka cabe boro kaŋ borey ga guna danga baani gonda boro manti boro hanno gumo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Saaware hinza no mate no ni ga hin ka testicule hinka daŋ ni me ra waati folloku",
+      "propuesta": "Saaware hinza no mate no ni ga hin ka fooru hinka daŋ ni me ra waato folloku"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Alibi hinza no da ni orgasme te seconde hinka ra",
+      "propuesta": "Alibi hinza no da ni margu nda boro ka du kaani kokoranta fo waati kayna gumo ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "Alibi hinza no ka ni ize cimandi kaŋ waati kaŋ a feeri fu me, araŋ mana oral sex te",
+      "propuesta": "Alibi hinza no ka ni ize cimandi kaŋ waati kaŋ a feeri fu me, araŋ mana ni care hay haya sunsum nda me"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 190,
+      "original": "Waati hinza ci kaŋ ni ga ba i ma ni hamni tirer",
+      "propuesta": "Waati hinza ci kaŋ ni ga ba i ma ni hamni candi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Dalil hinza no ka sex teyaŋ waasi-waasi te sohoŋ ne",
+      "propuesta": "Dalil hinza no ka margu nda boro waasi-waasi sohoŋ ne"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "Dalil hinza no ka ni moy daabu sex waate",
+      "propuesta": "Dalil hinza no ka ni moy daabu da ni go ga margu nda boro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "Dalil hinza no ka borey naŋ i ma ni guna sex waate",
+      "propuesta": "Dalil hinza no ka borey naŋ i ma ni guna da ni go ga margu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Dalil hinza no ka nude photo samba",
+      "propuesta": "Dalil hinza no ka ni koonu foto samba"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Dalil hinza no ka topless te",
+      "propuesta": "Dalil hinza no ka dira bila bankaray fafe ga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 198,
+      "original": "Dalil hinza no ka koy toilette ni cere banda",
+      "propuesta": "Dalil hinza no ka koy salanga ni cere banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Dalil hinza no ka ni partner foto si daŋ social media ga",
+      "propuesta": "Dalil hinza no ka ni bako foto si daŋ Internet ra borey se"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "Dalil hinza no ka ni partner bara tugu",
+      "propuesta": "Dalil hinza no ka tugu kaŋ ni gonda bako"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Dalil hinza no ka boro fo pardonner wala ni boŋ excuse te da ni pénis mana kay sex waate",
+      "propuesta": "Dalil hinza no ka boro fo alhanan ci se wala ni boŋ gaaba da ni hanjo mana kay marguyaŋ waate"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Dalil hinza no ka navigation privée/incognito goy ni téléphone ra",
+      "propuesta": "Dalil hinza no ka ni sisiri ra Internet guna tuguyaŋ ra, bila ka ni guney naŋ borey se"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "Dalil hinza no ka sac daŋ boro fo boŋ sex waate",
+      "propuesta": "Dalil hinza no ka foolo daŋ boro fo boŋ da araŋ go ga margu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "Dalil hinza no ka ni dafe ma dooru",
+      "propuesta": "Dalil hinza no ka ni wayborotaray ma dooru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "Dalil hinza no ka ni pénis ma dooru",
+      "propuesta": "Dalil hinza no ka ni hanjo ma dooru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Dalil hinza no ka date te ni cere ex banda",
+      "propuesta": "Dalil hinza no ka margu da ni cere bako jinaa bakasiney se"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "Dalil hinza ci kaŋ ni gonda nude-photo album",
+      "propuesta": "Dalil hinza ci kaŋ ni gonda tira kaŋ ra ni boŋ koonu fotowey go"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "Dalil hinza ci kaŋ ni ga message naŋ ascenseur ra",
+      "propuesta": "Dalil hinza ci kaŋ ni ga hantum bataga ka naŋ karu-zumbu jinay ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 212,
+      "original": "Dalil hinza ci kaŋ ni ga cadeau ye ka no",
+      "propuesta": "Dalil hinza ci kaŋ ni ga nooyaŋ fo ye ka no"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Dalil hinza ci kaŋ ni ga tugu train wala bus toilette ra",
+      "propuesta": "Dalil hinza ci kaŋ ni ga tugu bus kaŋ ga koy kwaara tana ra salanga ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "Dalil hinza ci kaŋ ni ga sex te transport public ra",
+      "propuesta": "Dalil hinza ci kaŋ ni ga margu nda boro borey kulu diraw jinay ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Dalil hinza ci kaŋ ni ga serveur konda ni fu",
+      "propuesta": "Dalil hinza ci kaŋ ni ga ŋwaari kandiko konda ni fu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 217,
+      "original": "Dalil hinza ci kaŋ alborey ga casquette daŋ",
+      "propuesta": "Dalil hinza ci kaŋ alborey ga boŋ daabirji daŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "Dalil hinza ci kaŋ ni ga sex te plage ra wanji",
+      "propuesta": "Dalil hinza ci kaŋ ni ga wanji ka margu nda boro hari me ga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "Dalil hinza ci kaŋ ni si goro ni partner banda fu folloku ra",
+      "propuesta": "Dalil hinza ci kaŋ ni si goro ni bako banda fu folloku ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Dalil hinza ci kaŋ ni ga reality TV ra koy ni partner banda",
+      "propuesta": "Dalil hinza ci kaŋ ni ga koy tele ra borey gooroyaŋ cabe fooray ra ni bako banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Dalil hinza ci kaŋ ni ga reality TV ra koy ka ne ni sinda partner",
+      "propuesta": "Dalil hinza ci kaŋ ni ga koy tele ra borey gooroyaŋ cabe fooray ra ka ne ni sinda bako"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "Dalil hinza ci kaŋ ni ga kani ni partner arme wala wayme banda",
+      "propuesta": "Dalil hinza ci kaŋ ni ga margu nda ni bako kayne wala beere"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Dalil hinza ci kaŋ ni ga kani baaba nda a ize banda",
+      "propuesta": "Dalil hinza ci kaŋ ni ga margu nda baaba fo nda a ize alboro kaŋ ciya alberi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Dalil hinza ci kaŋ ni ga ye ka salaŋ ni ex banda",
+      "propuesta": "Dalil hinza ci kaŋ ni ga ye ka salaŋ ni bako jinaa banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Tuyaŋ hinza ci da ni partner na strap-on no ni se",
+      "propuesta": "Tuyaŋ hinza ci da ni bako na hanji danga kaŋ i ga haw gaham ga no ni se"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Dalil cimi hinza ci kaŋ ni ga gym koy",
+      "propuesta": "Dalil cimi hinza ci kaŋ ni ga koy gaham gaabandiyaŋ fuwo ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Noorukoni borey loisir hinza ci",
+      "propuesta": "Noorukoni borey fooray goy hinza ci"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "App hinza ci kaŋ ga hima boro célibataire se",
+      "propuesta": "Sisiri goyjinay hinza ci kaŋ ga hima boro kaŋ sinda bako se"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "Comment hinza ci kaŋ ni ga hantum porno video cire",
+      "propuesta": "Hantum hinza ci kaŋ ni ga daŋ porno film cire"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "Hay hinza ci kaŋ ni ga ŋwa fête boori banda",
+      "propuesta": "Hay hinza ci kaŋ ni ga ŋwa bato boori banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Hay hinza ci kaŋ si gay danga République du Bénin (1967)",
+      "propuesta": "Hay hinza ci kaŋ si gay danga Benin laabo kaŋ te Nijeriya ra jiiri 1967 ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Hay hinza ci kaŋ ni ga te da sex baayaŋ tun",
+      "propuesta": "Hay hinza ci kaŋ ni ga te da ni marguyaŋ baayaŋ tun"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "Hay hinza ci kaŋ ni ga te da ni maa ni hayrey go ga sex te",
+      "propuesta": "Hay hinza ci kaŋ ni ga te da ni maa ni hayrey go ga margu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "Sanni hinza ci kaŋ ni si ci ni belle-mère se abada",
+      "propuesta": "Sanni hinza ci kaŋ ni si ci ni anzuray waybora se abada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "Hay hinza ci kaŋ boro si hima ka te enterrement ra",
+      "propuesta": "Hay hinza ci kaŋ boro si hima ka te buko fijiyaŋ ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "Hay hinza ci kaŋ ga hin ka te anal sex waate",
+      "propuesta": "Hay hinza ci kaŋ ga hin ka te da boro go ga margu nda boro muuti guuso ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "Hay hinza ci kaŋ ni ga daŋ oreiller cire sex jina, ka i fatta sex game ra",
+      "propuesta": "Hay hinza ci kaŋ ni ga daŋ boŋ jisi jinay cire marguyaŋ jina ka i fatta marguyaŋ game ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "Hay hinza ci kaŋ robot ga hin ka te ka boori ka bisa ni partner",
+      "propuesta": "Hay hinza ci kaŋ robot ga hin ka te ka boori ka bisa ni bako"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Erasmus nango hinza ci kaŋ ni ga tammaha ni ga sex boobo du",
+      "propuesta": "Laabu hinza ci kaŋ ni ga hin ka koy ka caw koyne k'a bay kaŋ ni ga margu nda boro boobo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Alibi hinza ci kaŋ ni ga goy nda i da i di ni train ra ticket si ni ga",
+      "propuesta": "Alibi hinza ci kaŋ ni ga goy nda i da i di ni bus ra tikita biye si ni ga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "Dabari hinza ci kaŋ ni ga semen tache tuusu",
+      "propuesta": "Dabari hinza ci kaŋ ni ga mani tammaasa tuusu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "Saamoyaŋ hay hinza ci kaŋ ni te ni adolescence waate",
+      "propuesta": "Saamoyaŋ hay hinza ci kaŋ ni te ni zanka beeri waate"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "Date nango kaanante hinza ci",
+      "propuesta": "Nango kaanante hinza ci kaŋ ni ga hin ka margu ni bako banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 265,
+      "original": "Dabari hinza ci kaŋ ni ga cadavre daarandi",
+      "propuesta": "Dabari hinza ci kaŋ ni ga buko kaŋ bu daarandi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Dabari hinza ci kaŋ ni ga ci ni cere beeroo se ni ga ba ka kani a banda",
+      "propuesta": "Dabari hinza ci kaŋ ni ga ci ni cere beeroo se ni ga ba ka margu nd'a"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "Dabari hinza ci kaŋ ni ga vengeance te zanbaŋ banda",
+      "propuesta": "Dabari hinza ci kaŋ ni ga ni boŋ yetiiri zanbaŋ banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Condom marque hinza ci",
+      "propuesta": "Condom dumey maa hinza ci"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Maa hinza ci kaŋ ni ga tammaha jeune frimeur wala frimeuse se",
+      "propuesta": "Maa hinza ci kaŋ ni ga tammaha boŋ cabeko zanka alboro wala wayboro se"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Zaari kulu hay hinza ci kaŋ ga ni sex baayaŋ tunandi",
+      "propuesta": "Zaari kulu hay hinza ci kaŋ ga ni marguyaŋ baayaŋ tunandi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "Hãayan hinza ci kaŋ ni ga hã sexologue se",
+      "propuesta": "Hãayan hinza ci kaŋ ni ga hã loktoro kaŋ ga daari marguyaŋ alhaaley bay se"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Sandi hinza ci kaŋ ni ga relation gonda nda boro addict au sexe",
+      "propuesta": "Sandi hinza ci kaŋ ni ga du da ni bako man hin ka goro bila marguyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Goy hinza ci kaŋ ga ni naŋ ni ma fantasme te",
+      "propuesta": "Goy hinza ci kaŋ ga ni naŋ ni ma daari kaani miila"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "Dalil hinza ci kaŋ ni ga ni cerey suuban ka bisa ni partner",
+      "propuesta": "Dalil hinza ci kaŋ ni ga ni cerey suuban ka bisa ni bako"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Dalil hinza ci kaŋ ni si partner nda izey foto daŋ ni téléphone fond d'écran",
+      "propuesta": "Dalil hinza ci kaŋ ni si ni bako nda izey foto daŋ ni sisiri jine"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "Dalil hinza ci kaŋ ni si ni partner cabe ni cerey se",
+      "propuesta": "Dalil hinza ci kaŋ ni si ni bako cabe ni cerey se"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Dalil hinza ci kaŋ ni gonda poupée sexuelle gonflable",
+      "propuesta": "Dalil hinza ci kaŋ ni gonda boro danga kaŋ i ga fusu nda haw ka goy nd'a marguyaŋ se"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "Dalil hinza ci kaŋ ni partner si hima ka ni naŋ",
+      "propuesta": "Dalil hinza ci kaŋ ni bako si hima ka ni naŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Condition hinza ci kaŋ boro ga hima nda i ka ciya acteur wala actrice porno",
+      "propuesta": "Hay hinza ci kaŋ boro ga hima nd'i ka ciya porno film ra fooriko"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    165
+    285
   ]
 }
 <!-- AUDIT-END -->
