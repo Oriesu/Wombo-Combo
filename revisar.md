@@ -95,7 +95,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          129
+          251
         ]
       ]
     },
@@ -787,12 +787,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 124,
       "original": "Fes un rot amb el teu propi nom",
       "propuesta": "Fes un rot mentre dius el teu nom"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Fes una batalla de freestyle amb ----",
+      "propuesta": "Fes una batalla de rap improvisat amb ----"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Fes una gatzoneta amb un objecte en equilibri sobre el cap",
+      "propuesta": "Fes un esquat amb un objecte en equilibri sobre el cap"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Fes-te una foto ensenyant papada i envia-la al teu crush",
+      "propuesta": "Fes-te una foto ensenyant tota la papada possible i envia-la a la persona que t'agrada"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Convida un amic a la festa. Intenta convèncer-lo que vingui",
+      "propuesta": "Convida un amic a la festa. Intenta convèncer-lo perquè vingui"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Aixeca't i imita Cupido llançant fletxes a dos jugadors. S'han de fer un petó",
+      "propuesta": "Aixeca't i imita Cupido llançant fletxes a dos jugadors que triïs. S'han de fer un petó"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Truca al primer contacte que comenci per M, sense comptar Mama, i canta-li 'Aniversari feliç'. Si ho fas, tria algú perquè canti una altra cançó",
+      "propuesta": "Truca al primer contacte que comenci per M, sense comptar la mama, i canta-li «Aniversari feliç». Si ho fas, tria algú perquè canti una altra cançó"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Perrea amb el jugador de la dreta",
+      "propuesta": "Balla reggaeton ben arrambat al jugador de la dreta"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Posa el cul en pompa durant 30 segons perquè el grup voti si tens un culàs",
+      "propuesta": "Treu el cul enfora durant 30 segons perquè el grup voti si tens un culàs"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Tria una story a l'atzar a Instagram i penja'n una imitant-la tant com puguis. Se n'adonarà?",
+      "propuesta": "Tria una història a l'atzar a Instagram i penja'n una imitant-la tant com puguis. Se n'adonarà?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Puja un vídeo a TikTok cantant 'La Macarena'. Deixa'l fins a la ronda següent",
+      "propuesta": "Penja un vídeo a TikTok cantant «La Macarena». Deixa'l fins a la ronda següent"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Acaba totes les frases amb 'pixa' durant una ronda",
+      "propuesta": "Acaba totes les frases amb «nano» durant una ronda"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "A fotre's: fes #### burpees",
+      "propuesta": "Et fots: fes #### burpees"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    130
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
