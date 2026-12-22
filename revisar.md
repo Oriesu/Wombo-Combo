@@ -91,6 +91,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
       ]
     },
     "non_ios": {}
@@ -522,11 +528,130 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 174,
       "original": "Nechal/a by sis za 50 000 € vytetovat obličej ----?",
       "propuesta": "Nechal/a by sis za 1,25 milionu korun vytetovat obličej ----?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Každý z ostatních hráčů tě musí jednou plácnout na část těla, kterou si vybere, nebo udělat jeden dřep za každého hráče",
+      "propuesta": "Každý z ostatních hráčů tě musí jednou plácnout na část těla, kterou si vybere, nebo ty uděláš jeden dřep za každého z nich."
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Pod první fotku, kterou uvidíš po otevření Instagramu, napiš „Uff, HOT“",
+      "propuesta": "Pod první fotku, kterou uvidíš po otevření Instagramu, napiš „Uf, to je ale žhavé!“"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Odpověz na náhodnou story tím, co určí skupina",
+      "propuesta": "Odpověz na náhodný příběh na sociální síti tím, co určí skupina"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Řekni nejvíc šokující vtip, který znáš",
+      "propuesta": "Řekni nejurážlivější vtip, který znáš"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Nech ----, ať zveřejní story na tvém Instagramu. Musí tam zůstat do konce hry",
+      "propuesta": "Nech ----, ať zveřejní příběh na tvém Instagramu. Musí tam zůstat do konce hry"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Skupina vybere fotku do tvých stories. Nech ji tam až do konce hry",
+      "propuesta": "Skupina vybere fotku do tvých příběhů na sociální síti. Nech ji tam až do konce hry"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Člověku, kterého vybere ----, pošli 'Myslím, že dneska skončím v trojce' a pak 'Ups, špatný člověk'",
+      "propuesta": "Člověku, kterého vybere ----, pošli 'Myslím, že dneska budu mít trojku' a pak 'Ups, spletlo se mi číslo'"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Pošli selfie ex",
+      "propuesta": "Pošli bývalému partnerovi nebo bývalé partnerce fotku sebe"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Udělej #### burpees",
+      "propuesta": "Udělej #### angličáků"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Twerkuj!",
+      "propuesta": "Zatancuj a při tom výrazně třes zadkem!"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "Namasíruj ----",
+      "propuesta": "Namasíruj ----"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Dej si freestyle battle proti ----",
+      "propuesta": "Dej si s ---- souboj v improvizovaném rapu"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Udělej fotku s dvojitou bradou a pošli ji svému crushi",
+      "propuesta": "Udělej fotku s dvojitou bradou a pošli ji tomu, do koho jsi zakoukaný/á"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "10 sekund freestyle rapuj",
+      "propuesta": "10 sekund improvizuj rap"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "Zavolej někomu z rodiny a přesvědč ho, že jsi těhotná/těhotný nebo že jsi někoho dostal/a do jiného stavu",
+      "propuesta": "Zavolej někomu z rodiny a přesvědč ho, že čekáš dítě nebo že kvůli tobě někdo otěhotněl"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Vyber náhodnou story na Instagramu a přidej vlastní story, která ji co nejvěrněji napodobí. Poznají to?",
+      "propuesta": "Vyber náhodný příběh na Instagramu a přidej vlastní, který ho co nejvěrněji napodobí. Poznají to?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Jedno kolo konči každou větu slovy 'do prdele'",
+      "propuesta": "Jedno kolo konči každou větu oslovením 'ty vole'"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "equipos",
     0
   ]
 }
