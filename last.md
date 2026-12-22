@@ -1,1 +1,1 @@
-game_data_bal.json
+game_data_bg.json
