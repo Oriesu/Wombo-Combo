@@ -5237,3 +5237,15 @@ Contraste con ES/EN: 718 triples exactos con iOS del asamés y misma decisión, 
 ## V1 · game_data_as.json · cierre
 
 Revisión completa de 5.347 entradas: 2.583 iOS y 2.764 non-iOS. Aplicadas 1.086 correcciones (557 iOS y 529 non-iOS). Público asamés, registro juvenil e informal y adaptaciones regionales preservadas; se consultó el diccionario asamés Xobdo para contrastar pares animales. Se solucionó la contaminación sistemática del catálogo iOS de retos con penalizaciones alcohólicas de non-iOS, se restituyeron todas las mecánicas específicas y las 33 plantillas de equipos truncadas por plataforma. Verificados originales, tipos, orden, longitudes, marcadores, 33 plantillas **** por plataforma, mismos 227 nombres, ausencia de nuevos duplicados normalizados y conservación de todas las repeticiones originales. 300 parejas de Impostor con 600 términos distintos incluso al normalizar puntuación y espacios, y plena igualdad entre plataformas. Serialización preservada, incluida la coma en línea separada que ya aparecía en ambos originales. Las divergencias entre referencias y decisiones regionales quedan documentadas en los tramos anteriores.
+
+## V1 · game_data_awa.json · ios · frikiQuestions [0–21]
+
+Público awadhi de Awadh y Terai, registro coloquial juvenil. Se preserva Panchayat, cocina, críquet de India/Nepal, referencias comunes y vocabulario informal; se precisan capitales, resaca y marcas de alcohol.
+
+## Progreso activo
+
+<!-- AUDIT-START -->
+```json
+{"vuelta":1,"archivo":"game_data_awa.json","base":"d16e069679ad0825e27a8ab5215e9ee9f6c6c4fd","blobs":{"ios/game_data_awa.json":"f52d121e2edcbecac02cca9e32908122c30f1d97","ios/game_data_es_ES.json":"bb50c04eaee87fe305e6e5406fa424c1d8dc225d","ios/game_data_en_world.json":"a780f3e3761bd46ef36cfe8458d691a9e41f1957","non_ios/game_data_awa.json":"8e474a60fe4df26943770885f9865f0d5e1424fc","non_ios/game_data_es_ES.json":"cdfb054ae4030f75c3f7f132b46818d7e0148bd8","non_ios/game_data_en_world.json":"9fb9f463cecb5b7bd7c01c3c004d005b666f8883"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_awa.json","lista":"frikiQuestions","indice":1,"original":"बारी-बारी यूरोप के राजधानी के नाम बोला","propuesta":"बारी-बारी यूरोप के देसन की राजधानी के नाम बोला"},{"ruta":"ios/game_data_awa.json","lista":"frikiQuestions","indice":4,"original":"बारी-बारी नशा या हैंगओवर के असर बतावा","propuesta":"बारी-बारी शराब के नसा या अगिला दिन के हैंगओवर के असर बतावा"},{"ruta":"ios/game_data_awa.json","lista":"frikiQuestions","indice":5,"original":"बारी-बारी मशहूर विज्ञापन के नारा बोला","propuesta":"बारी-बारी मशहूर विज्ञापनन के नारा बोला"},{"ruta":"ios/game_data_awa.json","lista":"frikiQuestions","indice":10,"original":"बारी-बारी बाजा के नाम बोला","propuesta":"बारी-बारी संगीत के बाजन के नाम बोला"},{"ruta":"ios/game_data_awa.json","lista":"frikiQuestions","indice":12,"original":"बारी-बारी इलाके मा चलन वाले ड्रिंक या शराब के ब्रांड के नाम बोला","propuesta":"बारी-बारी इलाके मा चलन वाली शराब के ब्रांड के नाम बोला"}],"siguiente":["ios","challenges123",0]}
+```
+<!-- AUDIT-END -->
