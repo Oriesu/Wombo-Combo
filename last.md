@@ -1,1 +1,1 @@
-game_data_ar_NILE.json
+game_data_ar_PENINSULA.json
