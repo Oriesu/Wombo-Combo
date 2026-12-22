@@ -97,6 +97,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -871,11 +877,32 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "A fotre's: fes #### burpees",
       "propuesta": "Et fots: fes #### burpees"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "El jugador que tingui més gigues ocupats al mòbil fa guanyar el seu equip.",
+      "propuesta": "El jugador que tingui més gigabytes ocupats al mòbil fa guanyar el seu equip."
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Guanya l'equip que pugui apuntar més cançons de Quevedo en 30 segons.",
+      "propuesta": "Guanya l'equip que pugui apuntar més cançons de Txarango en 30 segons."
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Abraçada de grup! El que passi durant el joc es queda al joc.",
+      "propuesta": "Abraçada de grup! El que passi durant el joc no surt del joc."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
