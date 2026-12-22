@@ -175,7 +175,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          144
+          283
         ]
       ]
     }
@@ -2357,12 +2357,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 138,
       "original": "Fes un rot amb el teu propi nom o beu 2 glops",
       "propuesta": "Fes un rot mentre dius el teu nom o beu 2 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Fes una batalla de freestyle amb ----",
+      "propuesta": "Fes una batalla de rap improvisat amb ----"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Fes una gatzoneta amb un objecte en equilibri sobre el cap. Si cau, beu 2 glops",
+      "propuesta": "Fes un esquat amb un objecte en equilibri sobre el cap. Si cau, beu 2 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Fes-te una foto ensenyant papada i envia-la al teu crush o beu 3 glops",
+      "propuesta": "Fes-te una foto ensenyant tota la papada possible i envia-la a la persona que t'agrada o beu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "Imita un jugador triat pel grup. Si no ets convincent, beu 2 glops",
+      "propuesta": "Imita un jugador triat pel grup. Si els altres creuen que no has estat convincent, beu 2 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Aixeca't i imita Cupido llançant fletxes a dos jugadors. S'han de fer un petó o beure 3 glops",
+      "propuesta": "Aixeca't i imita Cupido llançant fletxes a dos jugadors que triïs. S'han de fer un petó o beure 3 glops cadascun"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Truca al primer contacte que comenci per M, sense comptar Mama, i canta-li 'Aniversari feliç'. Si ho fas, tria un jugador perquè s'acabi la copa",
+      "propuesta": "Truca al primer contacte que comenci per M, sense comptar la mama, i canta-li «Aniversari feliç». Si ho fas, tria un jugador perquè s'acabi la copa"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Mímica! Representa perquè els altres endevinin: despertar-se empalmat",
+      "propuesta": "Mímica! Representa perquè els altres endevinin: despertar-se amb una trempera"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Perrea amb el jugador de la dreta o beu 3 glops",
+      "propuesta": "Balla reggaeton ben arrambat al jugador de la dreta o beu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Posa el cul en pompa durant 30 segons perquè el grup voti si tens un culàs. Si no, beu 2 glops; si sí, beu-ne 3",
+      "propuesta": "Treu el cul enfora durant 30 segons perquè el grup voti si tens un culàs. Si no, beu 2 glops; si sí, beu-ne 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Tria una story a l'atzar a Instagram i penja'n una imitant-la tant com puguis. Se n'adonarà?",
+      "propuesta": "Tria una història a l'atzar a Instagram i penja'n una imitant-la tant com puguis. Se n'adonarà?"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Puja un vídeo a TikTok cantant 'La Macarena'. Deixa'l fins a la ronda següent",
+      "propuesta": "Penja un vídeo a TikTok cantant «La Macarena». Deixa'l fins a la ronda següent"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Acaba totes les frases amb 'pixa' durant una ronda. Si te n'oblides, beus!",
+      "propuesta": "Acaba totes les frases amb «nano» durant una ronda. Si te n'oblides, beus!"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "A fotre's: fes #### burpees",
+      "propuesta": "Et fots: fes #### burpees"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    145
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
