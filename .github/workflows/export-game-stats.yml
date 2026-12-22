@@ -1,0 +1,80 @@
+name: Export Google Play Game Stats
+on:
+  push:
+    branches: [tools/game-stats-export-20261222]
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Generate import package
+        run: |
+          set -o pipefail
+          mkdir -p build/play-game-stats
+          python app/tool/game_stats/export_play_game_stats.py --default-locale es-ES 2>&1 | tee build/play-game-stats/export.log
+      - name: Review package
+        run: |
+          python - <<'PY'
+          import csv, collections, hashlib, zipfile
+          from pathlib import Path
+          from PIL import Image, ImageDraw
+          p=Path('build/play-game-stats')
+          def read(name):
+              with (p/name).open(encoding='utf-8',newline='') as f: return list(csv.DictReader(f))
+          r=read('RepetitiveStatsConfig.csv')
+          g=read('ProgressionStatConfig.csv')
+          l=read('StatLocalizations.csv')
+          e=read('PlayerGameEvent.csv')
+          rows=r+g
+          assert len(r)==42 and len(g)==1
+          assert len({x['Stat Id'] for x in rows})==43
+          assert len({x['Stat Display Name'] for x in rows})==43
+          props={(x['Event Name'],x['Property Name']) for x in e}
+          for x in r:
+              assert (x['Event Name'],x['Event Property Name']) in props
+              assert not x['Filter Property'] or (x['Event Name'],x['Filter Property']) in props
+          assert ('progressUpdate',g[0]['Event Property Name']) in props
+          locales=collections.Counter(x['Locale'] for x in l)
+          assert all(n==43 for n in locales.values())
+          assert all(0<len(x['Localized Stat Display Name'])<=50 and 0<len(x['Localized Stat Description'])<=500 for x in l)
+          names={x['Icon File Name'] for x in rows}
+          assert len(names)==43
+          with zipfile.ZipFile(p/'GameStats.zip') as z:
+              assert set(z.namelist())==names|{'RepetitiveStatsConfig.csv','ProgressionStatConfig.csv','StatLocalizations.csv'}
+              assert z.testzip() is None
+              assert sum(i.file_size for i in z.infolist())<=10_000_000
+          hashes=collections.defaultdict(list)
+          sheet=Image.new('RGB',(960,((len(rows)+5)//6)*152),'#f1f1f1')
+          d=ImageDraw.Draw(sheet)
+          for i,x in enumerate(rows):
+              f=p/'icons'/x['Icon File Name']
+              with Image.open(f) as im:
+                  assert im.size==(512,512) and im.format=='PNG'
+                  hashes[hashlib.sha256(im.convert('RGBA').tobytes()).hexdigest()].append(f.name)
+                  icon=im.convert('RGBA').resize((116,116))
+                  xx=(i%6)*160+22; yy=(i//6)*152+5
+                  sheet.paste(icon,(xx,yy),icon)
+                  d.text((xx-14,yy+119),x['Stat Id'][:25],fill='#222222')
+              assert f.stat().st_size<=1048576
+          sheet.save(p/'icon-review.png')
+          duplicates=[v for v in hashes.values() if len(v)>1]
+          lines=[f'Stats: {len(rows)}; locales: {len(locales)}; localized rows: {len(l)}',f'Exact pixel duplicate icons: {duplicates}', 'Spanish default titles:']
+          lines += [x['Stat Id']+' | '+x['Stat Display Name']+' | '+x['Stat Description'] for x in rows]
+          lines += ['English titles:']+[x['Stat Id']+' | '+x['Localized Stat Display Name'] for x in l if x['Locale']=='en-US']
+          report='\n'.join(lines)+'\n'
+          (p/'review.txt').write_text(report,encoding='utf-8')
+          print(report)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wombo-Combo-GameStats
+          path: build/play-game-stats/
+          if-no-files-found: error
+          retention-days: 30
