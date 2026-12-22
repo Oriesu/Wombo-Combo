@@ -73,6 +73,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -441,11 +453,361 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 409,
       "original": "Nævn dine 3 største frygter",
       "propuesta": "Nævn de 3 ting, du frygter mest"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Hvem er mest tilbøjelig til at være lidt dum?",
+      "propuesta": "Hvem mangler mon en skrue?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Hvem ville du aldrig stole på med dit barn?",
+      "propuesta": "Hvem ville du aldrig lade passe dit barn?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Hvem leger mest influencer på sociale medier?",
+      "propuesta": "Hvem gør mest for at føre sig frem på sociale medier?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Hvem er mest tilbøjelig til at blive mest fuld i aften?",
+      "propuesta": "Hvem ender med størst sandsynlighed som den stiveste i aften?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Hvem er mest tilbøjelig til at være bedst til at kysse?",
+      "propuesta": "Hvem kysser mon bedst?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Hvem er mest tilbøjelig til at køre dårligst?",
+      "propuesta": "Hvem kører mon dårligst bil?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Hvem er mest tilbøjelig til at tro, at de er lækrere, end de egentlig er?",
+      "propuesta": "Hvem tror mon, at de er lækrere, end de faktisk er?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Hvem er mest tilbøjelig til at sige 'jeg er ikke racist, men...' ?",
+      "propuesta": "Hvem er mest tilbøjelig til at sige 'jeg er ikke racist, men...'?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Hvem er mest tilbøjelig til at savne sin partner mest?",
+      "propuesta": "Hvem savner mon sin kæreste mest?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Hvem er mest tilbøjelig til at have været det grimmeste barn?",
+      "propuesta": "Hvem var mon det grimmeste barn?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Hvem er mest tilbøjelig til at have passet bedre ind i 80'erne?",
+      "propuesta": "Hvem ville mon have været lykkeligst i 80'erne?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Hvem er mest tilbøjelig til at give bedst oralsex?",
+      "propuesta": "Hvem giver mon bedst oralsex?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Hvem er mest tilbøjelig til at have den største?",
+      "propuesta": "Hvem har mon den største pik?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Hvem er mest tilbøjelig til at blive bedraget?",
+      "propuesta": "Hvem bliver mon udsat for utroskab?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Hvem er mest tilbøjelig til at miste sit pas på en rejse?",
+      "propuesta": "Hvem er mest tilbøjelig til at miste sit pas på ferie?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Hvem er mest tilbøjelig til at forbrænde flest kalorier under sex?",
+      "propuesta": "Hvem forbrænder mon flest kalorier under sex?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "Hvem er mest tilbøjelig til at knalde moren eller faren til en her?",
+      "propuesta": "Hvem ville mon knalde moren eller faren til en af de andre spillere?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "Hvem er mest tilbøjelig til at blive nøgen offentligt?",
+      "propuesta": "Hvem er mest tilbøjelig til at klæde sig af offentligt?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Hvem er mest tilbøjelig til at lade kondomerne udløbe?",
+      "propuesta": "Hvem når mon at få for gamle kondomer, inden de får dem brugt?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Hvem er mest tilbøjelig til at onanere oftest?",
+      "propuesta": "Hvem onanerer mon oftest?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Hvem er mest tilbøjelig til at være adopteret?",
+      "propuesta": "Hvem er mon adopteret?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Hvem er mest tilbøjelig til at være sin partner utro?",
+      "propuesta": "Hvem er mest tilbøjelig til at være utro?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Hvem er mest tilbøjelig til at være en hemmelig pervers?",
+      "propuesta": "Hvem er mon i hemmelighed lidt af en særling?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Hvem er mest tilbøjelig til at få skældud af sine forældre for at være her i aften?",
+      "propuesta": "Hvem bliver mon straffet af sine forældre for at være her i aften?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Hvem er mest tilbøjelig til at ende med en uplanlagt graviditet?",
+      "propuesta": "Hvem bliver mon gravid uden at have planlagt det, eller gør en anden gravid ved et uheld?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Hvem er mest tilbøjelig til at se mest porno?",
+      "propuesta": "Hvem ser mon mest porno?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Skifte køn hver gang du nyser eller ikke kunne kende forskel på en baby og en cupcake?",
+      "propuesta": "Skifte køn, hver gang du nyser, eller ikke kunne kende forskel på en baby og en lille kage?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Altid glide dig frem eller altid kravle på alle fire?",
+      "propuesta": "Altid glide hen ad gulvet eller altid kravle på alle fire?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Kommet til at like et gammelt billede af din eks eller ved en fejl sende et nøgenbillede i arbejdets WhatsApp-gruppe?",
+      "propuesta": "Ved en fejl trykke synes godt om på et gammelt billede af din eks eller komme til at sende et nøgenbillede i WhatsApp-gruppen på arbejdet?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Få et topjob gennem forbindelser, blive stinkende rig og hadet af alle eller knokle dig ihjel med at redde børn for næsten ingen penge og uden anerkendelse?",
+      "propuesta": "Få et godt betalt job gennem forbindelser, blive stinkende rig og hadet af alle eller knokle dig ihjel med at redde børn i Afrika for en slik og uden anerkendelse?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Vinde 50.000 euro eller lade din bedste ven vinde 1 million euro?",
+      "propuesta": "Vinde 375.000 kr., eller at din bedste ven vinder 7,5 millioner kr.?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Tage alle afsluttende gymnasieeksamener om eller starte pandemiens lockdown forfra fra dag ét?",
+      "propuesta": "Tage alle gymnasieeksamenerne igen eller starte pandemiens nedlukning forfra fra dag ét?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "Kun måtte bruge munden eller kun hænderne?",
+      "propuesta": "Kun måtte bruge munden under sex eller kun hænderne?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Vil du hellere sove otte timer på ti minutter, men vågn op og råber \"Jeg er en brødrister!\" non-stop de næste tredive minutter, eller aldrig behøver at sove, men at skulle ligge stille som en mannequin i to timer hver dag?",
+      "propuesta": "Få otte timers søvn på ti minutter, men vågne og råbe »Jeg er en brødrister!« uafbrudt i en halv time, eller aldrig have behov for at sove, men dagligt skulle ligge helt stille som en mannequin i to timer?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "At være i stand til at blive usynlig, når du vil, men dit tøj stadig er synligt, eller at kunne gå gennem vægge, men slå alarm, når du gør det?",
+      "propuesta": "Kunne gøre dig usynlig, når du vil, men dit tøj er stadig synligt, eller kunne gå gennem vægge, men udløse en alarm hver gang?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "At være i stand til at gå tilbage i tiden fem minutter en gang om dagen, men have en kylling jagt dig i de næste 24 timer, eller være i stand til at stoppe tiden fem minutter om dagen, men stå helt bar af hår gør det?",
+      "propuesta": "Kunne spole tiden fem minutter tilbage én gang om dagen, men blive jagtet af en høne i de næste 24 timer, eller kunne standse tiden i fem minutter om dagen, men miste alt hår på kroppen hver gang?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "At være i stand til at flyve, men kun med en gangs hastighed, eller at kunne teleportere, men altid fremstå klædt ud som en kylling?",
+      "propuesta": "Kunne flyve, men kun så hurtigt som et menneske går, eller kunne teleportere dig, men altid ankomme klædt ud som en kylling?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "At hver gang du træder ind i et lokale, spiller cirkusmusik, eller at hver gang du forlader alle tilstedeværende bifalder med lettelse?",
+      "propuesta": "At der lyder cirkusmusik, hver gang du træder ind i et lokale, eller at alle klapper lettet, hver gang du går?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "At hver gang du nyser falder dine bukser ned, eller at du skriger som en ged hver gang du gaber?",
+      "propuesta": "At dine bukser falder ned, hver gang du nyser, eller at du bræger som en ged, hver gang du gaber?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Få en lussing af personen tættest på dig hver gang dit landshold scorer eller leve i en verden, hvor Messi blev født fransk, og Frankrig vandt VM i 2022?",
+      "propuesta": "Få en ordentlig lussing af personen tættest på dig, hver gang Danmark scorer, eller leve i en verden, hvor Kim Vilfort var tysker, og Tyskland vandt EM i 1992?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Følge din chef på toilettet hver eneste gang eller skifte chefens ble efter sumobrydning?",
+      "propuesta": "Skulle følge din chef på toilettet og underholde ham med samtale hver gang, eller skulle skifte chefens ble efter sumokampene?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Få nogen til at tisse på dig eller kaste op på dig?",
+      "propuesta": "Blive tisset på eller kastet op på?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Leve i en verden, hvor alle er flat-earthers, eller hvor alle tygger med åben mund?",
+      "propuesta": "Leve i en verden, hvor alle tror, at Jorden er flad, eller hvor alle tygger med åben mund?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Blive forladt af din partner for en af samme køn eller en af et andet køn?",
+      "propuesta": "Blive forladt af din partner til fordel for en person af samme køn som dig eller af det modsatte køn?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Have en partner, der tager en pose over dit hoved hver gang I har sex, eller som giver dig en karakter bagefter?",
+      "propuesta": "Have en partner, der putter en pose over dit hoved, hver gang I har sex, eller som giver dig en karakter for din præstation bagefter?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Vil du hellere have, at din egen skygge forsøger at dræbe dig tre gange om dagen, eller selv lider af testikelvridning?",
+      "propuesta": "At din egen skygge prøver at dræbe dig tre gange om dagen, eller at få testikelvridning?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Tatovere røven eller pierce tungen? Hvorfor?",
+      "propuesta": "Få tatoveret røven eller få en piercing i tungen? Hvorfor?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "At skulle kommunikere udelukkende gennem opfundne ordsprog eller få alle dine samtaler til at ende med en absurd moral?",
+      "propuesta": "Skulle tale udelukkende i selvopfundne ordsprog eller afslutte alle dine samtaler med en absurd morale?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Skal du sove med en pude, der altid er varm eller brusebad med et brusehoved, der fornærmer dig, mens du sæber op?",
+      "propuesta": "Altid sove med en varm hovedpude eller gå i bad under et brusehoved, der fornærmer dig, mens du sæber dig ind?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Skal du have et dinosaurkostume på til hver jobsamtale eller dukke op til hvert bryllup klædt ud som en klovn?",
+      "propuesta": "Skulle have et dinosaurkostume på til alle jobsamtaler eller komme klædt ud som klovn til alle bryllupper?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "verdades",
     0
   ]
 }
