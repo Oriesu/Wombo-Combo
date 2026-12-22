@@ -135,6 +135,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -12773,11 +12809,2132 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "خیاری بچووک",
       "propuesta": "شەیک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "کەس دەست لە مۆبایل نەدات، جگە لە Wombo Combo یان جێبەجێکردنی چەلێنج. یەکەم کەسێک یاساکە بشکێنێت ٣ قوڕپ دەخواتەوە",
+      "propuesta": "هیچ کەسێک دەست لە مۆبایلەکەی نەدات، جگە لە یاریکردنی Wombo Combo یان جێبەجێکردنی ئەرکەکانی. یەکەم کەسێک یاساکە بشکێنێت ٣ قوڕپ دەخواتەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "ئەگەر ئەمشەو جوینت هەیە، بۆ ٢ دەور هەر قوڕپێک دەبێتە یەک کێشان. ئەگەر جوینت نییە یان کەسێک نایکێشێت، قوڕپەکانی تەنها دوو هێندە دەبن ☺️",
+      "propuesta": "ئەگەر ئەمشەو سیگارەی حەشیش هەبێت، بۆ ٢ دەور هەر قوڕپێک دەبێتە یەک هەڵمژین. ئەگەر نەبێت یان یاریزانەکە نەیکێشێت، تەنها قوڕپەکانی دوو هێندە دەبن ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "هەموو یاریزانەکان دەبێت دوا وشەی هەر ڕستەیەک دووبارە بکەنەوە. بکەنەوە. هەر هەڵەیەک یەک قوڕپ. قوڕپ. تا کەسێک جامێکی پڕ یەکجارە تەواو نەکات وەستان نییە. نییە",
+      "propuesta": "هەموو یاریزانەکان دەبێت دوا وشەی هەر ڕستەیەک دووبارە بکەنەوە. ڕستەیەک. هەر هەڵەیەک یەک قوڕپ. هەڵەیەک. کاتێک کەسێک جامێکی پڕ یەکجارە تەواو بکات، یاساکە کۆتایی دێت. پڕ."
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "تۆ و یاریزانی بەرامبەرت چەلێنجەکانی یەکتریش جێبەجێ دەکەن",
+      "propuesta": "تۆ و یاریزانی بەرامبەرت هەردووکتان ئەرکەکانی یەکتر جێبەجێ دەکەن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "دوو جار لە ماوەی یاریدا دەتوانیت یاریزانێکی تر ناچار بکەیت چەلێنجێک لە جێی تۆ جێبەجێ بکات. یەک جار دەبێت چەلێنجێک لە جێی یاریزانێکی تر جێبەجێ بکەیت. ئەگەر یاری تەواو بێت و هێشتا ئەوەت نەکردبێت، دەتوانن تۆڵەت لێ بکەنەوە",
+      "propuesta": "دوو جار لە ماوەی یاریدا دەتوانیت یاریزانێکی تر ناچار بکەیت ئەرکێک لە جێی تۆ جێبەجێ بکات. یەک جار دەبێت ئەرکێک لە جێی یاریزانێکی تر جێبەجێ بکەیت. ئەگەر یاری تەواو بێت و هێشتا ئەوەت نەکردبێت، دەتوانن تۆڵەت لێ بکەنەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "بە نۆرە ناوی شارە سەرەکییەکانی کوردستان و ناوچەکانی دەوروبەر بڵێن",
+      "propuesta": "بە نۆرە ناوی پایتەختەکانی ڕۆژهەڵاتی ناوەڕاست بڵێن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "بە نۆرە وتە بەناوبانگەکانی زنجیرەیەکی کۆمیدیی کوردی بڵێن کە پێشتر هەمووتان لەسەری ڕێککەوتوون",
+      "propuesta": "بە نۆرە وتە بەناوبانگەکانی زنجیرەی سپۆنج بۆب بڵێن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "بە نۆرە ناوی ئامێری میوزیک بڵێن",
+      "propuesta": "بە نۆرە ناوی ئامێرەکانی مۆسیقا بڵێن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "بە نۆرە ناوی مارکەکانی کحول بڵێن",
+      "propuesta": "بە نۆرە ناوی مارکەکانی خواردنەوە کحولییەکان بڵێن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "بە نۆرە ناوی کاراکتەرەکانی Simpsons بڵێن",
+      "propuesta": "بە نۆرە ناوی کەسایەتییەکانی زنجیرەی سیمپسۆن بڵێن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "بە نۆرە ناوی پۆزیشنی Kamasutra بڵێن",
+      "propuesta": "بە نۆرە ناوی شێوازەکانی سێکس لە کاماسوترا بڵێن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "٣ هۆکار بڵێ بۆ ئەوەی سینگل بوون باشترە",
+      "propuesta": "٣ هۆکار بڵێ بۆ ئەوەی بێ هاوبەشی خۆشەویستی ژیان باشترە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "٣ شت بڵێ کە دەبووایە مەترسییان بۆ بکەیت",
+      "propuesta": "٣ شت بڵێ کە دەبووایە مەترسیت بۆیان قبووڵ بکردایە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "٣ شت بڵێ کە لە sex shop دەیکڕیت",
+      "propuesta": "٣ شت بڵێ کە لە فرۆشگای کەلوپەلی سێکسی دەیکڕیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "٣ قسە بڵێ کە کاتێک دەچیتە خوارەوە و بۆنی ماسی دێت دەیڵێیت",
+      "propuesta": "٣ قسە بڵێ کە کاتێک سێکسی دەم دەکەیت و بۆنی ماسی دێت دەیڵێیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "٣ شت بڵێ کە لە threesome دا نابێت بڵێیت",
+      "propuesta": "٣ شت بڵێ کە لە کاتی سێکسی سێ کەسیدا نابێت بڵێیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "٣ شت بڵێ کە لە dark room ـی کلوبێک دەتوانێت ڕووبدات",
+      "propuesta": "٣ شت بڵێ کە لە ژوورە تاریکەکەی کلوبی شەوانەدا دەتوانێت ڕووبدات"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "٣ شت بڵێ کە لە سێکسی doggy style دا دەتوانێت هەڵە بچێت",
+      "propuesta": "٣ شت بڵێ کە کاتێک لەسەر چوارپێ سێکس دەکەیت دەتوانێت هەڵە بچێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "٣ شت بڵێ کە لە facial دا دەتوانێت هەڵە بچێت",
+      "propuesta": "٣ شت بڵێ کە کاتێک منی بەسەر ڕووخساردا دەڕژێنرێت دەتوانێت هەڵە بچێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "٣ شت بڵێ کە لە live ـێک دەربارەی فانتازی سێکسی دەتوانێت هەڵە بچێت",
+      "propuesta": "٣ شت بڵێ کە لە پەخشی ڕاستەوخۆ دەربارەی خەیاڵە سێکسییەکان دەتوانێت هەڵە بچێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "٣ ڕێگا بڵێ بۆ قەرەبووکردنەوەی micropenis",
+      "propuesta": "٣ شت بڵێ کە دەتوانیت بیکەیت بۆ قەرەبووکردنەوەی ئەندامێکی نێرینەی زۆر بچووک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "٣ شت بڵێ کە وات لێدەکەن گومان لە سێکسوالیەتت بکەیت",
+      "propuesta": "٣ شت بڵێ کە وات لێدەکەن گومان لە ئارەزووی سێکسی خۆت بکەیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "٣ بیانوو بڵێ بۆ وەڵامنەدانەوەی دوا پەیام",
+      "propuesta": "٣ بیانوو بڵێ بۆ وەڵامنەدانەوەی دوا پەیامی واتسئاپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "٣ ڕێگا بڵێ بۆ وێرانکردنی هاوسەرگیری خۆت",
+      "propuesta": "٣ ڕێگا بڵێ بۆ تێکدانی ئاهەنگی هاوسەرگیری خۆت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "٣ ڕێگا بڵێ بۆ جێهێشتنی شوێنەوار لەسەر ex ـەکەت",
+      "propuesta": "٣ ڕێگا بڵێ بۆ بەجێهێشتنی شوێنەوار لەسەر خۆشەویستی پێشووت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "٣ ڕێگا بڵێ بۆ ئەوەی hookup ـی شەوی پێشوو لە ماڵت بڕوات",
+      "propuesta": "٣ ڕێگا بڵێ بۆ ئەوەی ئەو کەسەی شەوی ڕابردوو لەگەڵی بوویت لە ماڵت بڕوات"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "٣ ڕێگا بڵێ بۆ viral بوون",
+      "propuesta": "٣ ڕێگا بڵێ بۆ ئەوەی لە تۆڕە کۆمەڵایەتییەکاندا بەناوبانگ بیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "٣ ڕێگا بڵێ بۆ شاردنەوەی hickey",
+      "propuesta": "٣ ڕێگا بڵێ بۆ شاردنەوەی شوێنی مژین لەسەر پێست"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "٣ قسەی ناسراوی دڵبەرێکی قورس لە بار بڵێ",
+      "propuesta": "٣ قسەی باو بڵێ کە کەسێک بۆ دڵبردنی کەسێکی تر دەیڵێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "٣ قسە بڵێ کە هەم لە چاوپێکەوتنی کار و هەم لە پارتی sex-toy دا دەگونجێت",
+      "propuesta": "٣ قسە بڵێ کە هەم لە چاوپێکەوتنی کار و هەم لە پارتی کەلوپەلی سێکسیدا دەگونجێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "٣ شێواز بڵێ بۆ blowjob",
+      "propuesta": "٣ شێواز بڵێ بۆ مژینی ئەندامی نێرینە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "٣ ڕێگا بڵێ بۆ مامەڵەکردن لەگەڵ erection ـی بەیانی",
+      "propuesta": "٣ ڕێگا بڵێ بۆ مامەڵەکردن لەگەڵ ڕاوەستانی ئەندامی نێرینە لە بەیانیدا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "٣ کاتی باش بڵێ بۆ گرتنی nude/selfie",
+      "propuesta": "٣ کاتی گونجاو بڵێ بۆ گرتنی وێنەی ڕووتی خۆت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "٣ هۆکار بڵێ بۆ سووڕان بە ئۆتۆمبێل تەنها بۆ دۆزینەوەی hookup",
+      "propuesta": "٣ هۆکار بڵێ بۆ سووڕانەوە تەنها بۆ دۆزینەوەی کەسێک بۆ لێک نزیکبوونەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "٣ هۆکاری پووچ بڵێ بۆ خواردنەوەی bleach",
+      "propuesta": "٣ هۆکار بڵێ بۆ خواردنەوەی مادەی سپیکەرەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "٣ هۆکاری پووچ بڵێ بۆ orgy لەگەڵ داپیرەت",
+      "propuesta": "٣ هۆکار بڵێ بۆ بەشداریکردن لە سێکسی بەکۆمەڵ لەگەڵ داپیرەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "٣ هۆکار بڵێ بۆ بەشداریکردن لە game show ـێکی تەلەفزیۆنی",
+      "propuesta": "٣ هۆکار بڵێ بۆ بەشداریکردن لە پێشبڕکێیەکی تەلەفزیۆنی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "٣ هۆکار بڵێ بۆ بەشداریکردن لە dating show",
+      "propuesta": "٣ هۆکار بڵێ بۆ بەشداریکردن لە بەرنامەیەکی تەلەفزیۆنیی دۆزینەوەی خۆشەویست"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "٣ هۆکار بڵێ بۆ hemorrhoids",
+      "propuesta": "٣ هۆکار بڵێ بۆ تووشبوون بە بەواسیر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "٣ هۆکار بڵێ بۆ erection لە ناشتنێک",
+      "propuesta": "٣ هۆکار بڵێ بۆ ڕاوەستانی ئەندامی نێرینە لە ماتەمینیدا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "٣ هۆکار بڵێ بۆ خستنە ناو fountain ـی چۆکلێت بە ئەندامی نێرینەت",
+      "propuesta": "٣ هۆکار بڵێ بۆ خستنە ناو فووارەی چۆکلێت بە ئەندامی نێرینەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "٣ هۆکار بڵێ بۆ هێشتنەوەی وێنەکانی ex ـەکەت",
+      "propuesta": "٣ هۆکار بڵێ بۆ هێشتنەوەی وێنەکانت لەگەڵ خۆشەویستی پێشووت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "٣ هۆکار بڵێ بۆ ئەوەی nipple نەلیسیتەوە",
+      "propuesta": "٣ هۆکار بڵێ بۆ ئەوەی سەری مەمک نەلیسیتەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "٣ هۆکار بڵێ بۆ شاردنەوەی story ـەکانت لە کەسێک",
+      "propuesta": "٣ هۆکار بڵێ بۆ شاردنەوەی ستۆرییەکانت لە ئینستاگرام لە کەسێک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "٣ هۆکار بڵێ بۆ کردنەوەی ئەکاونتی پارەدان بۆ ناوەڕۆکی گەورەساڵان",
+      "propuesta": "٣ هۆکار بڵێ بۆ کردنەوەی ئەکاونتێک لە OnlyFans"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "٣ هۆکار بڵێ بۆ ئەوەی ئەکاونتی پارەدراوی گەورەساڵانی کەسی لای چەپت زۆر پۆتەنسیالی هەبێت",
+      "propuesta": "٣ هۆکار بڵێ بۆ ئەوەی ئەکاونتی OnlyFans ـی یاریزانی لای چەپت بتوانێت زۆر سەرکەوتوو بێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "٣ هۆکار بڵێ بۆ ئەوەی کەسێک seen ـت بکات و وەڵام نەداتەوە",
+      "propuesta": "٣ هۆکار بڵێ بۆ ئەوەی کەسێک پەیامەکەت بخوێنێتەوە و وەڵامت نەداتەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "٣ هۆکار بڵێ بۆ گۆڕینی لای شەقام کاتێک کەسێک دێتە ڕووت",
+      "propuesta": "٣ هۆکار بڵێ بۆ ئەوەی لەگەڵ کەسێکی هەمان ڕەگەزی خۆت چاوپێکەوتن بکەیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "٣ هۆکار بڵێ بۆ چوونە orgy",
+      "propuesta": "٣ هۆکار بڵێ بۆ بەشداریکردن لە سێکسی بەکۆمەڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "٣ هۆکار بڵێ بۆ بەکارهێنانی کۆندۆمی glow-in-the-dark",
+      "propuesta": "٣ هۆکار بڵێ بۆ بەکارهێنانی کۆندۆمێک کە لە تاریکیدا دەدرەوشێتەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "کاتێک تازە کەسێک دەناسیت، چ ٣ هەڵسوکەوتێکی وادەکات وریا بیت؟",
+      "propuesta": "٣ نیشانەی ئاگادارکەرەوە بڵێ کە کاتێک تازە کەسێک دەناسیت دەیبینیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "٣ series بڵێ کە شایەنی season ـی زیاتر بوون",
+      "propuesta": "٣ زنجیرە بڵێ کە پێت وایە شایەنی وەرزی زیاتر بوون"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "٣ دۆخ بڵێ کە lubricant پێویستی تەواوە",
+      "propuesta": "٣ دۆخ بڵێ کە مادەی خلیسکێنەری سێکسی تێیدا پێویستە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "٣ تاقیکردنەوە بڵێ کە حەز دەکەیت ئەنجامەکەیان negative بێت",
+      "propuesta": "٣ تاقیکردنەوە بڵێ کە دەبێت ئەنجامەکەیان نەرێنی بێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "٣ جۆری سزا بڵێ کە هەیجانت دەکات",
+      "propuesta": "٣ جۆری سزا بڵێ کە ئارەزووی سێکسیت هەڵدەچوێنێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "٣ بەکارهێنانی نامۆ بۆ toothbrush ـی کارەبایی بڵێ",
+      "propuesta": "٣ بەکارهێنانی نامۆ بۆ فڵچەی ددانی کارەبایی بڵێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "٣ بەکارهێنان بۆ shower head بڵێ",
+      "propuesta": "٣ بەکارهێنان بۆ سەری دووش بڵێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "٣ سوود بڵێ بۆ چوونە brothel لەگەڵ باوکت",
+      "propuesta": "٣ سوود بڵێ بۆ چوونە لەشفرۆشخانە لەگەڵ باوکت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "٣ بەڵگە بدە کە کەسێک کە هەمووان بە زۆر پاکدامەنی دەزانن، ئەوەندە پاکدامەن نەبووە",
+      "propuesta": "٣ بەڵگە بدە بۆ ئەوەی مەریەمی پاکدامەن ئەوەندە پاکدامەن نەبووە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "٣ بیانوو بدە دوای orgasm لە ٢ چرکەدا",
+      "propuesta": "٣ بیانوو بدە دوای گەیشتن بە ئۆرگازم لە ٢ چرکەدا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "٣ بیانوو بدە بۆ قایلکردنی منداڵەکەت کە کاتێک دەرگاکەی کردەوە تۆ سێکسی دەمتان نەدەکرد",
+      "propuesta": "٣ بیانوو بدە بۆ قایلکردنی منداڵەکەت کە کاتێک دەرگاکەی کردەوە ئێوە سێکسی دەمـتان نەدەکرد"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "٣ هۆکار بدە بۆ quickie ـێک هەر ئێستا و لێرە",
+      "propuesta": "٣ هۆکار بدە بۆ سێکسێکی خێرا هەر ئێستا و لێرە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "٣ هۆکار بدە بۆ بەکارهێنانی messaging app ـێکی جێگرەوە",
+      "propuesta": "٣ هۆکار بدە بۆ پەیوەندیکردن لە ڕێگەی Telegram"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "٣ هۆکار بدە بۆ topless بوون",
+      "propuesta": "٣ هۆکار بدە بۆ ڕووتکردنەوەی مەمکەکان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "٣ هۆکار بدە بۆ پۆست نەکردنی وێنە لەگەڵ پارتنەرەکەت لە سۆشیال میدیا",
+      "propuesta": "٣ هۆکار بدە بۆ بڵاونەکردنەوەی وێنە لەگەڵ هاوبەشی ژیانت لە تۆڕە کۆمەڵایەتییەکان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "٣ هۆکار بدە بۆ کردنەوەی private/incognito browsing لە مۆبایل",
+      "propuesta": "٣ هۆکار بدە بۆ چالاککردنی گەڕانی تایبەت لە ئینتەرنێت بە مۆبایلەکەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "٣ هۆکار بدە بۆ خستنە سەرێکی کەسێک کیسە لە کاتی سێکس",
+      "propuesta": "٣ هۆکار بدە بۆ دانانی کیسەیەک بەسەر سەری کەسێکدا لە کاتی سێکس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "٣ هۆکار بدە بۆ دیت لەگەڵ ex ـی هاوڕێت",
+      "propuesta": "٣ هۆکار بدە بۆ چاوپێکەوتن لەگەڵ خۆشەویستی پێشووی هاوڕێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "٣ هۆکار بدە بۆ جێهێشتنی نامەیەک لە lift",
+      "propuesta": "٣ هۆکار بدە بۆ جێهێشتنی تێبینییەک لە ئاسانسیۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "٣ هۆکار بدە بۆ naturism",
+      "propuesta": "٣ هۆکار بدە بۆ ڕووت گەڕان لە شوێنی گشتی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "٣ هۆکار بدە بۆ بردنەوەی گارسۆن یان گارسۆنەکە بۆ ماڵ",
+      "propuesta": "٣ هۆکار بدە بۆ ئەوەی گارسۆنێک لەگەڵ خۆت ببەیتە ماڵەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "٣ هۆکار بدە بۆ بەشداریکردن لە reality show لەگەڵ پارتنەرەکەت",
+      "propuesta": "٣ هۆکار بدە بۆ بەشداریکردن لە بەرنامەیەکی تەلەفزیۆنیی ژیانی ڕاستەقینە لەگەڵ پارتنەرەکەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "٣ هۆکار بدە بۆ پیشاندانی خۆت وەک سینگل لە reality show",
+      "propuesta": "٣ هۆکار بدە بۆ ئەوەی لە بەرنامەیەکی تەلەفزیۆنیی ژیانی ڕاستەقینەدا خۆت بە بێ پارتنەر نیشان بدەیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "٣ هۆکار بدە بۆ دووبارە قسەکردن لەگەڵ ex ـەکەت",
+      "propuesta": "٣ هۆکار بدە بۆ دووبارە قسەکردن لەگەڵ خۆشەویستی پێشووت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "٣ کاردانەوە بڵێ ئەگەر پارتنەرەکەت harness و dildo ـت پێبدات",
+      "propuesta": "٣ کاردانەوە بڵێ ئەگەر پارتنەرەکەت قایشێکی سێکسی کە ئەندامی نێرینەی دەستکردی پێوەیە پێبدات"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "٣ هۆکاری ڕاستەقینە بڵێ بۆ چوونە gym",
+      "propuesta": "٣ هۆکاری ڕاستەقینە بڵێ بۆ چوونە هۆڵی وەرزش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "٣ hobby ـی دەوڵەمەندان بڵێ",
+      "propuesta": "٣ حەز و خولیای دەوڵەمەندان بڵێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "٣ app ـی پێویست بڵێ بۆ کەسێکی سینگل",
+      "propuesta": "٣ بەرنامەی مۆبایل بڵێ کە بۆ کەسێکی بێ پارتنەر پێویستن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "٣ شت بڵێ کە لە مەمکەکانی بەشداربووانی reality show ـێکی دڵداری ڕاستەقینەترن",
+      "propuesta": "٣ شت بڵێ کە لە مەمکەکانی بەشداربووانی بەرنامەیەکی تەلەفزیۆنیی دڵداری ڕاستەقینەترن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "٣ شت بڵێ کە لە کۆمارێکی تەنها سێ ڕۆژەش کورتتر دەخایەنن",
+      "propuesta": "٣ شت بڵێ کە لە هاوسەرگیرییە یەک ڕۆژەکانی کەسە بەناوبانگەکانیش کورتتر دەخایەنن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "٣ شت بڵێ کە کاتێک horny دەبیت دەیکەیت",
+      "propuesta": "٣ شت بڵێ کە کاتێک ئارەزووی سێکسیت زۆرە دەیکەیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "٣ شتی ڕۆژانە بڵێ کە هەیجانت دەکەن",
+      "propuesta": "٣ شتی ڕۆژانە بڵێ کە ئارەزووی سێکسیت هەڵدەچوێنن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "٣ پرسیار بڵێ کە لە sexologist دەپرسی",
+      "propuesta": "٣ پرسیار بڵێ کە لە پسپۆڕی کاروباری سێکسی دەپرسی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "٣ هۆکار بدە بۆ ئەوەی وێنەی پارتنەر و منداڵەکانت نەکەیتە wallpaper ـی مۆبایل",
+      "propuesta": "٣ هۆکار بدە بۆ ئەوەی وێنەی پارتنەر و منداڵەکانت نەکەیتە وێنەی پاشبنەمای مۆبایل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "٣ هۆکار بدە بۆ هەبوونی inflatable doll",
+      "propuesta": "٣ هۆکار بدە بۆ هەبوونی بووکەڵەیەکی سێکسی کە بە هەوا پڕ دەکرێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "٣ تایبەتمەندی بڵێ کە بۆ بوون بە porn actor/actress پێویستە",
+      "propuesta": "٣ تایبەتمەندی بڵێ کە بۆ بوون بە ئەکتەری فیلمی پۆرنۆ پێویستە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "٣ نیشانە بڵێ کە کەسی قسە لەگەڵت دەکات دەتەوێت لەگەڵت سێکس بکات",
+      "propuesta": "٣ نیشانە بڵێ کە کەسی قسە لەگەڵت دەکات دەیەوێت لەگەڵت سێکس بکات"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "٣ monthly subscription بڵێ کە لە ژیانتدا پێویستن",
+      "propuesta": "٣ بەشداریکردنی مانگانە بڵێ کە لە ژیانتدا پێویستن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "٣ ڕوونکردنەوە خەیاڵ بکە ئەگەر ئەندامی نێرینەت لە ناو قووطی jam دا بدۆزرێتەوە",
+      "propuesta": "٣ ڕوونکردنەوە خەیاڵ بکە ئەگەر ئەندامی نێرینەت لە ناو قووتووی مربادا بدۆزرێتەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "٣ prank ـی پیس خەیاڵ بکە بۆ roommate ـەکەت",
+      "propuesta": "٣ گاڵتەی دڕندانە خەیاڵ بکە بۆ هاوماڵەکەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "٣ دۆخی خراپ و awkward لە دیتێکدا خەیاڵ بکە",
+      "propuesta": "٣ دۆخی شەرمەزارکەری زۆر لە دیدارێکی دڵداریدا خەیاڵ بکە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "٣ شت بڵێ کە لە string theory ڕوونکردنەوەیان قورس‌ترە",
+      "propuesta": "٣ شت بڵێ کە ڕوونکردنەوەیان لە تیۆری تەل قورس‌ترە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "٣ شت بڵێ کە لە بێدەنگی ناو lift awkward ـترن",
+      "propuesta": "٣ شت بڵێ کە لە بێدەنگی ناو ئاسانسیۆر ناخۆشترن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "٣ شت بڵێ کە لە public Wi-Fi هێواشترن",
+      "propuesta": "٣ شت بڵێ کە لە وایفای گشتی هێواشترن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "٣ talent ـی بێسوود بڵێ کە هەتە و پێی شانازی دەکەیت",
+      "propuesta": "٣ توانای بێسوود بڵێ کە هەتە و پێیان شانازی دەکەیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "٣ شوێن بڵێ کە دەتوانیت تەڕی بکەیت",
+      "propuesta": "٣ شوێن بڵێ کە دەتوانیت ئەندامی نێرینەت تێیدا تەڕ بکەیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "ناوی ٣ porn actor یان actress ـی ئێستا بڵێ",
+      "propuesta": "ناوی ٣ ئەکتەری ئێستای فیلمی پۆرنۆ بڵێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "ناوی ٣ app بڵێ کە بەیانی بە شێوەی ئۆتۆماتیکی دەیکەیتەوە",
+      "propuesta": "ناوی ٣ بەرنامەی مۆبایل بڵێ کە بەیانی بە شێوەی خۆکار دەیکەیتەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "٣ ناوی نازناو بڵێ کە بە مەمکەکانت دەدەیت",
+      "propuesta": "٣ نازناو بڵێ کە بە مەمکەکانت دەدەیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "٣ سوودی golden shower بڵێ",
+      "propuesta": "٣ سوودی میزکردن بەسەر کەسێکدا لە کاتی سێکس بڵێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "٣ شت بڵێ کە بە impulse کڕیوتە",
+      "propuesta": "٣ شت بڵێ کە لەناکاو و بەبێ بیرکردنەوە کڕیوتە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "٣ شت بڵێ کە لە reality show فێری دەبیت",
+      "propuesta": "٣ شت بڵێ کە لە بەرنامەی تەلەفزیۆنیی ژیانی ڕاستەقینە فێری دەبیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "٣ شت بڵێ کە دەتوانن جێگای vibrator بگرنەوە",
+      "propuesta": "٣ شت بڵێ کە دەتوانن جێگای ئامێری لەرزێنەری سێکسی بگرنەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "٣ نیشانە بڵێ کە وات لێدەکات بیر بکەیتەوە لە پەیوەندییەکی toxic دایت",
+      "propuesta": "٣ نیشانە بڵێ کە پێت دەڵێن لە پەیوەندییەکی زیانبەخش دایت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "٣ کێشە بڵێ بۆ بوون بە porn actor/actress",
+      "propuesta": "٣ کێشە بڵێ بۆ بوون بە ئەکتەری فیلمی پۆرنۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "٣ costume ـی sexy بڵێ",
+      "propuesta": "٣ جل و بەرگی سێکسی بڵێ کە ئارەزووی سێکس هەڵدەچوێنن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "٣ emoji بڵێ کە واتای سێکسییان هەیە",
+      "propuesta": "٣ ئیمۆجی بڵێ کە واتای سێکسییان هەیە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "٣ ڕێگا بڵێ بۆ کردنەوەی بیرە بەبێ bottle opener",
+      "propuesta": "٣ ڕێگا بڵێ بۆ کردنەوەی بوتڵی بیرە بەبێ بوتڵکەرەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "٣ ڕێگا بڵێ بۆ دروستکردنی handcuff لە شتەکانی ماڵ",
+      "propuesta": "٣ ڕێگا بڵێ بۆ دروستکردنی دەستبەندی پۆلیس لە شتەکانی ماڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "٣ بەشی جەستەت بڵێ کە هەرگیز shave ناکەیت",
+      "propuesta": "٣ بەشی جەستەت بڵێ کە هەرگیز مووەکانی ناتاشیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "٣ بەرنامەی کەناڵە تەلەفزیۆنییە کوردییەکان بڵێ کە trash TV نەبن",
+      "propuesta": "٣ بەرنامەی کەناڵە تەلەفزیۆنییە کوردییەکان بڵێ کە بێبەها نەبن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "٣ هۆکار بدە بۆ anal bleaching",
+      "propuesta": "٣ هۆکار بدە بۆ سپیکردنەوەی دەوری کۆم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "٣ هۆکار بدە بۆ ڕەتکردنەوەی threesome",
+      "propuesta": "٣ هۆکار بدە بۆ ڕەتکردنەوەی سێکسی سێ کەسی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "٣ هۆکاری پووچ بدە بۆ مالینی Caesar sauce بە ئەندامی نێرینەت",
+      "propuesta": "٣ هۆکار بدە بۆ مالینی سۆسی سیزەر بە ئەندامی نێرینەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "٣ هۆکار بدە بۆ بەکارهێنانی chastity belt",
+      "propuesta": "٣ هۆکار بدە بۆ بەکارهێنانی قایشێک کە ڕێگری لە سێکس کردن دەکات"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "٣ کاردانەوە بڵێ ئەگەر دوای سێکس کەسێک پێت بڵێت chlamydia ـی هەیە",
+      "propuesta": "٣ کاردانەوە بڵێ ئەگەر دوای سێکس کەسێک پێت بڵێت کلامیدیای هەیە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "٣ series بڵێ کە حەز دەکەیت لە ناویاندا بژیت",
+      "propuesta": "٣ زنجیرە بڵێ کە حەز دەکەیت لە ناویاندا بژیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "٣ هاوواتا یان slang بۆ «سێکس کردن» بڵێ",
+      "propuesta": "٣ هاوواتا یان دەستەواژەی خەڵکی بۆ «سێکس کردن» بڵێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "٣ دۆخ بڵێ کە ئۆتۆمبێلەکەت هەرگیز نابێت breakdown بکات",
+      "propuesta": "٣ دۆخ بڵێ کە ئۆتۆمبێلەکەت هەرگیز نابێت تێیدا تێک بچێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "٣ بەکارهێنان بۆ baton یان دار بڵێ",
+      "propuesta": "٣ بەکارهێنان بۆ دارەدەستی پۆلیس بڵێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "٣ نامۆترین category ـی پۆرن بڵێ",
+      "propuesta": "٣ نامۆترین جۆری پۆرن بڵێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "٣ خراپترین نیشانەی zodiac بڵێ",
+      "propuesta": "٣ خراپترین نیشانەی بورجی ئەستێرەناسی بڵێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "کێ زۆرترین ئەگەری هەیە کەمێک clueless بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە کەمێک کەمعەقڵ بێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "کێ زۆرترین ئەگەری هەیە لە سۆشیال میدیا show-off بکات؟",
+      "propuesta": "کێ لە تۆڕە کۆمەڵایەتییەکاندا زۆرتر خۆنمایی دەکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "کێ زۆرترین ئەگەری هەیە بچێتە reality show؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بەشداری بەرنامەیەکی تەلەفزیۆنیی ژیانی ڕاستەقینە وەک Big Brother بکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "کێ زۆرترین ئەگەری هەیە هێشتا لەگەڵ plush toy بخەوێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە هێشتا لەگەڵ بووکەڵەیەکی نەرم بخەوێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "کێ زۆرترین ئەگەری هەیە خۆی لە ڕاستی hot ـتر بزانێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە خۆی لەوەی بەڕاستی هەیە سەرنجڕاکێشتر بزانێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "کێ زۆرترین ئەگەری هەیە بڵێت «من racist نیم، بەڵام...»؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بڵێت «من ڕەگەزپەرست نیم، بەڵام...»؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "کێ زۆرترین ئەگەری هەیە لە ٧٠ ساڵیدا هێشتا hot بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە ٧٠ ساڵیدا هێشتا سەرنجڕاکێشی سێکسی بێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "کێ زۆرترین ئەگەری هەیە وسواسی like ـەکانی سۆشیال میدیا هەبێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە وسواسی لایکەکانی تۆڕە کۆمەڵایەتییەکان بێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "کێ ئەگەر لە 1980s ژیابوایە زۆرتر دڵخۆش دەبوو؟",
+      "propuesta": "کێ ئەگەر لە دەیەی ١٩٨٠دا ژیابوایە زۆرتر دڵخۆش دەبوو؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "کێ زۆرترین ئەگەری هەیە لە سێکسدا وەک starfish تەنها بکەوێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە کاتی سێکسدا وەک ئەستێرەی دەریا بەبێ جووڵە لەسەر جێگاکە ڕابکشێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "کێ لە ناو فیلم یان series زۆر پرسیار دەکات؟",
+      "propuesta": "کێ لە کاتی بینینی فیلم یان زنجیرەدا زۆر پرسیار دەکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "کێ زۆرترین ئەگەری هەیە flirt ـەکەی تەواو fail بکات؟ ئەگەر ئەمشەو hookup ـی کرد، مافی دووبارە تاقیکردنەوەی هەیە",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە دڵبردنی کەسێکدا زۆر خراپ ناکام بێت؟ ئەگەر ئەمشەو سەرکەوت، مافی تۆڵەسەندنەوەی هەیە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "کێ لە 30°C ـیشدا jacket دەبات چونکە «لەوانەیە پێویست بێت»؟",
+      "propuesta": "کێ لە ٣٠ پلەی سەدیشدا چاکەت دەبات چونکە «لەوانەیە پێویست بێت»؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "کێ زۆرتر باسی ex ـەکەی دەکات؟",
+      "propuesta": "کێ زۆرتر باسی خۆشەویستی پێشووی خۆی دەکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "کێ زۆرترین ئەگەری هەیە یەکەم کەس بێت لە zombie apocalypse بمرێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە یەکەم کەس بێت لە کۆتایی جیهان بەهۆی زۆمبییەکانەوە بمرێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "کێ زۆرترین ئەگەری هەیە ناوی کاراکتەرێکی series/film/game لە منداڵەکەی بنێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە ناوی کەسایەتییەکی زنجیرە، فیلم یان یاریی ڤیدیۆیی لە منداڵەکەی بنێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "کێ لە سێکسدا زۆرترین calorie دەسووتێنێت؟",
+      "propuesta": "کێ لە سێکسدا زۆرترین کالۆری دەسووتێنێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "کێ هەمیشە بۆ هەر plan ـێک ئامادەیە؟",
+      "propuesta": "کێ هەمیشە بۆ هەر بەرنامەیەک ئامادەیە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "کێ زۆرترین ئەگەری هەیە stripper ببێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بە ڕقصکردن و داکەندنی جل پیشەیەک هەڵبژێرێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "کێ زۆرترین ئەگەری هەیە لە casino دەوڵەمەند ببێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە کازینۆ دەوڵەمەند ببێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "کێ زۆرترین ئەگەری هەیە private parts ـی piercing بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە ئەندامە سێکسییەکانی کون بکات بۆ جوانکاری؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "کێ زۆرترین ئەگەری هەیە کۆندۆمەکانی تا expire بوون بەکارنەهێنێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە کۆندۆمەکانی بەکارنەهێنێت تا بەرواری بەسەرچوونیان تێپەڕێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "کێ زۆرترین ئەگەری هەیە ناوی کەسێک tattoo بکات کە تەنها یەک هەفتەیە ناسیوێتی؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە ناوی کەسێک لەسەر پێستی خۆی تاتوو بکات کە تەنها یەک هەفتەیە ناسیوێتی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "کێ زۆرترین ئەگەری هەیە adopted بووبێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە منداڵیدا بەخێوکراو بێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "کێ زۆرترین ئەگەری هەیە VIP customer ـی brothel بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە موشتەری تایبەتی لەشفرۆشخانەیەک بێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "کێ زۆرترین ئەگەری هەیە زۆر controlling بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە هەوڵ بدات هەموو شتێک و هەموو کەسێک کۆنترۆڵ بکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "کێ زۆرترین ئەگەری هەیە police دەستگیری بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لەلایەن پۆلیسەوە دەستگیر بکرێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "کێ زۆرترین ئەگەری هەیە ناپاک بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە خیانەت بە هاوبەشی خۆشەویستی بکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "کێ زۆرترین ئەگەری هەیە ماچێک وەک pro dodge بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بە شارەزایی سەری لە ماچی کەسێک بدزێتەوە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "کێ زۆرترین ئەگەری هەیە sugar baby بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لەگەڵ کەسێکی دەوڵەمەند بێت بۆ بەدەستهێنانی پارە و دیاری؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "کێ زۆرترین ئەگەری هەیە لە سێکسدا submissive بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە سێکسدا ملکەچ بێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "کێ زۆرترین ئەگەری هەیە Squid Game survive بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە Squid Game بە زیندوویی دەربچێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "کێ زۆرترین ئەگەری هەیە گەورەترین dildo ـی هەبێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە گەورەترین ئەندامی نێرینەی دەستکردی هەبێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "کێ زۆرترین ئەگەری هەیە زۆرترین مووی pubic ـی هەبێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە زۆرترین مووی دەوری ئەندامی سێکسی هەبێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "کێ خراپترین music taste ـی هەیە؟",
+      "propuesta": "کێ خراپترین سەلیقەی مۆسیقای هەیە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "کێ زۆرترین ئەگەری هەیە pregnancy ـی ناخوازی هەبێت یان کەسێک بە ناخوازی pregnant بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بە ناخوازی سکی پڕ بێت یان سکی کەسێک بە ناخوازی پڕ بکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "کێ زۆرترین ئەگەری هەیە reality show ـی خۆی هەبێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بەرنامەیەکی تەلەفزیۆنیی ژیانی ڕاستەقینەی تایبەت بە خۆی هەبێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "کێ زۆرترین ئەگەری هەیە لە farm کار بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە کێڵگە کار بکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "کێ زۆرترین ئەگەری هەیە دووبارە لەگەڵ ex ـەکەی پەیوەندی دەست پێبکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە دووبارە لەگەڵ خۆشەویستی پێشووی خۆی پەیوەندی دەست پێبکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "ئاوی حەوزێکی گشتی بخۆیتەوە یان donut ـێک بخۆیت کە لە زبڵدان دۆزراوەتەوە؟",
+      "propuesta": "ئاوی حەوزێکی گشتی بخۆیتەوە یان دۆناتێک بخۆیت کە لە زبڵدان دۆزراوەتەوە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "shot ـێک لە ناو نافێکی پڕموو بخۆیتەوە یان کەسێکی بێددان بە زمان ماچ بکەیت؟",
+      "propuesta": "جامێکی بچووک لە ناو نافێکی پڕموو بخۆیتەوە یان کەسێکی بێددان بە زمان ماچ بکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "هەر جار پشکنیت ڕەگەزت بگۆڕێت یان نەتوانیت جیاوازی نێوان منداڵ و cupcake بزانیت؟",
+      "propuesta": "هەر جار پژمینیت ڕەگەزت بگۆڕێت یان نەتوانیت جیاوازی نێوان منداڵ و کێکێکی بچووک بزانیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "یەک ساڵ هەموو ڕۆژ porridge بخۆیت یان ٣ مانگ هەموو ڕۆژ پەنجەی بچوکی پێت لە کەلوپەل بدەیت؟",
+      "propuesta": "یەک ساڵ هەموو ڕۆژ حەریسە بخۆیت یان ٣ مانگ هەموو ڕۆژ پەنجەی بچوکی پێت لە کەلوپەل بدەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "تا کۆتایی ژیان تەنها salad بخۆیت یان تەنها یەک جار گۆشتی مرۆڤ بخۆیت؟",
+      "propuesta": "تا کۆتایی ژیان تەنها زەڵاتە بخۆیت یان تەنها یەک جار گۆشتی مرۆڤ بخۆیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "هەر جار کەسێک بپرسێت «بۆ کوێ دەچیت؟» orgasm ببیت یان هەر جار گۆرانییەکی Shakira لێبدات لەسەر خۆت ڕشێیت؟",
+      "propuesta": "هەر جار کەسێک بپرسێت «بۆ کوێ دەچیت؟» بگەیت بە ئۆرگازم یان هەر جار گۆرانییەکی Shakira لێبدات لەسەر خۆت ڕشێیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "بە هەڵە وێنەیەکی کۆنی ex ـەکەت like بکەیت یان nude ـێک بە هەڵە بۆ گرووپی کارت بنێریت؟",
+      "propuesta": "بە هەڵە وێنەیەکی کۆنی خۆشەویستی پێشووت لایک بکەیت یان وێنەیەکی ڕووتی خۆت بە هەڵە بۆ گرووپی واتسئاپی کارت بنێریت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "کەسێکی بێماڵ بە ددانت shave بکەیت یان gorilla ـێکی لەسەر cocaine بە هەموو هێزی خۆی خۆڕازیت بکات؟",
+      "propuesta": "مووی کەسێکی بێماڵ بە ددانت بکەنیت یان گۆریلاێکی ئالوودە بە کۆکایین بە هەموو هێزی خۆی خۆڕازیت بکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "dominate بکەیت یان submissive بیت؟",
+      "propuesta": "لە سێکسدا دەسەڵاتدار بیت یان ملکەچ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "بزانیت دایک و باوکت هەموو کۆتایی هەفتە orgy ـی زیاتر لە ١٠ کەس دەکەن یان sadomasochism؟",
+      "propuesta": "بزانیت دایک و باوکت هەموو کۆتایی هەفتە لەگەڵ زیاتر لە ١٠ کەس سێکسی بەکۆمەڵ دەکەن یان سێکسی ئازاردەر و ئازارخوازییان هەیە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "بە connection کارێکی زۆر مووچەدار بگریت بەڵام هەمووان ڕقت لێبکەنەوە، یان تا مردن کار بکەیت بۆ ڕزگارکردنی منداڵانی ئەفریقا بە مووچەی کەم و هیچ ناساندنێک نەبێت؟",
+      "propuesta": "بە هۆی واسیطە کارێکی زۆر مووچەدار بگریت بەڵام هەمووان ڕقت لێبکەنەوە، یان تا مردن کار بکەیت بۆ ڕزگارکردنی منداڵانی ئەفریقا بە مووچەی کەم و هیچ ناساندنێک نەبێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "لە zombie apocalypse ـدا تەنها بە لیسینەوەی گوێی zombie بتوانیت بیانکوژیت، یان تەنها ئەگەر خۆڕازییان بکەیت تۆ نەکوژن؟",
+      "propuesta": "لە کۆتایی جیهان بەهۆی زۆمبییەکان، پێت باشترە تەنها بە لیسینەوەی گوێیان بتوانیت بیانکوژیت، یان بە دەست خۆشییان پێ ببەخشیت بۆ ئەوەی هێرشت نەکەنە سەر؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "١ ساڵ constipation هەبێت یان ١ ساڵ diarrhoea؟",
+      "propuesta": "١ ساڵ قەبز هەبێت یان ١ ساڵ سکچوون؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "دوا penalty ـی فایناڵی World Cup لەدەست بدەیت یان کارت ئەوە بێت بە منداڵان بڵێیت بابا نوێل لە ڕاستیدا دایک و باوکن؟",
+      "propuesta": "دوا پێناڵتیی فایناڵی جامی جیهانی لەدەست بدەیت یان کارت ئەوە بێت بە منداڵان بڵێیت بابا نوێل لە ڕاستیدا دایک و باوکن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "هەر orgasm ـێک «Waka Waka» هاوار بکەیت یان هەر گۆرانییەکی Shakira لێبدات orgasm ببیت؟",
+      "propuesta": "هەر جار دەگەیت بە ئۆرگازم «Waka Waka» هاوار بکەیت یان هەر گۆرانییەکی Shakira لێبدات بگەیت بە ئۆرگازم؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "هەموو تاقیکردنەوەکانی قوتابخانەی ئامادەیی دووبارە بدەیتەوە یان lockdown ـی پاندیمی لە سەرەتاوە دووبارە بکەیت؟",
+      "propuesta": "هەموو تاقیکردنەوەکانی قوتابخانەی ئامادەیی دووبارە بدەیتەوە یان قەرەنتینەی پەتای کۆرۆنا لە سەرەتاوە دووبارە بکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "هەموو هەفتە بچیتە ددانساز یان هەموو مانگێک proctologist؟",
+      "propuesta": "هەموو هەفتە بچیتە ددانساز یان هەموو مانگێک بچیتە لای پزیشکی پسپۆڕی کۆم؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "هەر orgasm ـێک بگرییت یان هەر جار بگرییت orgasm ببیت؟",
+      "propuesta": "هەر جار دەگەیت بە ئۆرگازم بگرییت یان هەر جار بگرییت بگەیت بە ئۆرگازم؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "لەگەڵ ٥٠ گاوی قەبارەی chihuahua بجەنگیت یان یەک chihuahua ـی قەبارەی گاو؟",
+      "propuesta": "لەگەڵ ٥٠ گاوی نێر بە قەبارەی سەگی چیواوا بجەنگیت یان یەک سەگی چیواوا بە قەبارەی گاوی نێر؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "دوا panda ـکان بکوژیت و هیچ کەس نەزانێت یان ڕەئیست هەموو ڕۆژ لەبەردەم هاوکارانت سووکایەتیت پێبکات؟",
+      "propuesta": "دوا پاندەکانی جیهان بکوژیت و هیچ کەس نەزانێت یان ڕەئیست هەموو ڕۆژ لەبەردەم هاوکارانت سووکایەتیت پێبکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "هەرگیز نەتوانیت ئەنیشکەکانت بخەمێنیت یان هەمیشە ناچار بیت Nazi salute بکەیت؟",
+      "propuesta": "هەرگیز نەتوانیت ئەنیشکەکانت بخەمێنیت یان هەمیشە ناچار بیت سڵاوی نازییەکان بکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "هەرگیز کحول نەخۆیتەوە یان لە هەموو job interview ـەکانی ژیانت مەست بگەیت؟",
+      "propuesta": "هەرگیز کحول نەخۆیتەوە یان لە هەموو چاوپێکەوتنەکانی کار لە ژیانتدا مەست بگەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "پێت باشە لە دە خولەکدا هەشت کاتژمێر بخەویت، بەڵام لە خەو هەڵدەستیت و هاوار دەکەیت \"من تۆستەرم!\" بێ وەستان بۆ سی خولەکی داهاتوو، یان هەرگیز پێویست بە خەوتن ناکات، بەڵام دەبێت ڕۆژانە بۆ ماوەی دوو کاتژمێر وەک مانکینێک هێمن پاڵ بکەوێت؟",
+      "propuesta": "بتوانیت لە دە خولەکدا هەشت کاتژمێر بخەویت، بەڵام هەر جار بەئاگا دێیتەوە بۆ سی خولەک هاوار بکەیت «من تۆستەرم!»، یان هەرگیز پێویستت بە خەوتن نەبێت بەڵام ڕۆژانە دوو کاتژمێر وەک مانکینێک بەبێ جووڵە بمێنیتەوە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "توانای ئەوەی هەرکاتێک بتەوێت نەبینراو بیت، بەڵام جلەکانت هەر دیارە، یان توانای ئەوەی بە دیوارەکاندا بڕۆن، بەڵام لەکاتی ئەنجامدانیدا زەنگی ئاگادارکردنەوە لێبدەیت؟",
+      "propuesta": "بتوانیت هەرکات بتەوێت نادیار بیت، بەڵام جلەکانت هێشتا دیار بن، یان بتوانیت لە دیوارەکان تێپەڕیت، بەڵام هەر جارێک ئەوە دەکەیت زەنگی ئاگادارکردنەوە لێبدات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "توانای گەڕانەوەت بۆ کات پێنج خولەک ڕۆژانە جارێک، بەڵام هەبوونی مریشکێک ڕاوکردنت بۆ ماوەی ٢٤ کاتژمێری داهاتوو، یان توانای وەستاندنی کاتەکان پێنج خولەک لە ڕۆژێکدا، بەڵام بە تەواوی ڕووت لە قژ بەجێهێشتنی ئەو کارە؟",
+      "propuesta": "بتوانیت ڕۆژانە جارێک پێنج خولەک بگەڕێیتەوە دواوە، بەڵام مریشکێک بۆ ٢٤ کاتژمێری دواتر بەدواتدا بێت، یان بتوانیت ڕۆژانە پێنج خولەک کات ڕابگریت، بەڵام لە ئەنجامدانی ئەوەدا هیچ موویەک لە جەستەت نەماوێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "توانای فڕین، بەڵام تەنها بە خێرایی ڕۆشتنی مرۆڤ، یان توانای تەلەپۆرت، بەڵام هەمیشە بە جل و بەرگی مریشکەوە دەردەکەون؟",
+      "propuesta": "بتوانیت بفڕیت بەڵام تەنها بە خێرایی ڕۆیشتن، یان بتوانیت دەستبەجێ لە شوێنێکەوە بگوازرێیتەوە شوێنێکی تر بەڵام هەمیشە بە جلی مریشکەوە دەربکەویت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "کە هەر جارێک کە پژمینیت پانتۆڵەکەت دەکەوێتە خوارەوە یان هەر جارێک خەواڵووت وەک بزن هاوار دەکەیت؟",
+      "propuesta": "هەر جار پژمینیت پانتۆڵەکەت بکەوێتە خوارەوە یان هەر جار دەمەوەڵە دەکەیت وەک بزن هاوار بکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "هەموو پەیامێک دەنێریت ئۆتۆماتیکی copy بکرێت بۆ پارتنەرەکەت، یان hamster ـێک هەموو ڕۆژ دیاری بکات ڕۆژەکەت باش بێت یان خراپ؟",
+      "propuesta": "هەر جار پەیامێک لە واتسئاپ دەنێریت کۆپییەکی بۆ پارتنەرەکەت بچێت، یان هامستەرێک هەموو ڕۆژ دیاری بکات ڕۆژەکەت باش بێت یان خراپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "هەر جار لە ماڵ دەچیتە دەرەوە بکەویتە ناو chain dance، یان هەموو بەیانی بە «Alors on danse» بەئاگا بێیتەوە؟",
+      "propuesta": "هەر جار لە ماڵ دەچیتە دەرەوە کەسانێکی نامۆ بتخەنە ناو ڕیزێکی سەماکردن، یان هەموو بەیانی بە «Alors on danse» بەئاگا بێیتەوە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "هەر جار ڕەئیست بچێتە توالێت تۆش بچیت قسەی لەگەڵ بکەیت، یان دوای یاری sumo diaper ـەکەی بگۆڕیت؟",
+      "propuesta": "هەر جار ڕەئیست بچێتە توالێت تۆش بچیت قسەی لەگەڵ بکەیت، یان کارت ئەوە بێت دوای پێشبڕکێکانی سومۆ پەمپەرسەکەی بگۆڕیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "سەرکردەی داهاتووی وڵاتەکەت توندڕەوی ئایینی بێت یان تیمی نیشتیمانی فوتبۆڵت هەرگیز بۆ World Cup qualify نەکات؟",
+      "propuesta": "سەرکردەی داهاتووی وڵاتەکەت توندڕەوی ئایینی بێت یان تیمی نیشتیمانی فوتبۆڵت هەرگیز نەگاتە جامی جیهانی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "بەرنامەکانی فرۆشتنی تەلەفزیۆنی تەنها entertainment ـی بەردەست بن یان لە هەموو شوێنی گشتی heavy metal بە دەنگی بەرز لێبدرێت؟",
+      "propuesta": "بەرنامەکانی فرۆشتنی تەلەفزیۆنی تەنها خۆشی و کات‌بەسەربردنت بن یان لە هەموو شوێنی گشتی مۆسیقای هێڤی مێتاڵ بە دەنگی زۆر بەرز لێبدرێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "مۆزەخانەیەکی گەورە پێشانگایەکی تەواو بۆ love life ـت بکات یان ١ مانگ لە garbage truck بخەویت؟",
+      "propuesta": "مۆزەخانەیەکی گەورە پێشانگایەکی تەواو دەربارەی ژیانی خۆشەویستیت بکات یان ١ مانگ لە ئۆتۆمبێلی کۆکردنەوەی زبڵدا بخەویت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "shark پەلامارت بدات و تەنها pool noodle ـت بۆ بەرگری هەبێت، یان bear پەلامارت بدات و تەنها water balloon ـت هەبێت؟",
+      "propuesta": "کوسەیەک پەلامارت بدات و تەنها میلەیەکی فۆمی مەلەوانیت بۆ بەرگری هەبێت، یان ورچێک پەلامارت بدات و تەنها باڵۆنی پڕ ئاو هەبێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "هەمووان flat-earther بن یان هەمووان بە دەمی کراوە بجوون؟",
+      "propuesta": "هەمووان باوەڕیان وابێت زەوی تەختە یان هەمووان بە دەمی کراوە خواردن بجوون؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "هەموو contact ـەکانت هەر جار قەزا حاجەت دەکەیت notification وەربگرن یان هەر جار سێکس دەکەیت؟",
+      "propuesta": "هەموو کەسانی واتسئاپەکەت هەر جار قەزا حاجەت دەکەیت ئاگادار بکرێنەوە یان هەر جار سێکس دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "منداڵەکەت porn star ببێت یان ناچار بیت پێی بڵێیت خۆت پێشتر porn star بوویت؟",
+      "propuesta": "منداڵەکەت ببێتە ئەستێرەی فیلمە سێکسییەکان یان ناچار بیت پێی بڵێیت خۆت پێشتر ئەستێرەی فیلمە سێکسییەکان بوویت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "دایکت چیرۆکی erotic بنووسێت و تۆ main character بیت، یان خەسوو و باوکسووت portrait ـی ڕووتت لە living room هەبێت؟",
+      "propuesta": "دایکت چیرۆکی هەستبزوێنی سێکسی بنووسێت و تۆ کەسایەتیی سەرەکی بیت، یان خەسوو و باوکسووت تابلۆیەکی ڕووتی تۆ لە ژووری نانخواردنیاندا هەبێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "دایکت بە leash بگەڕێنێت یان هەمیشە لە باوەشت بگرێت؟",
+      "propuesta": "دایکت بە بەندێک بتگەڕێنێت یان هەمیشە بتکاتە باوەشی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "باشترین هاوڕێت لەگەڵ پارتنەرەکەت و یەکێک لە دایک و باوکت threesome بکات، یان لە business ـێکی هاوبەشدا فێڵت لێبکات و ورشکستت بکات؟",
+      "propuesta": "باشترین هاوڕێت لەگەڵ هاوبەشی ژیانت و یەکێک لە دایک و باوکت سێکسی سێ کەسی بکات، یان لە کۆمپانیایەک کە پێکەوە دامەزراندووتانە فێڵت لێبکات و ورشکستت بکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "ڕەئیسی نوێت ex ـێک بێت کە ڕقت لێدەکاتەوە یان کەسێک کە تۆ لە قوتابخانە ئازارت داوە و ئەویش ڕقت لێدەکاتەوە؟",
+      "propuesta": "ڕەئیسی نوێت خۆشەویستی پێشووت بێت کە ڕقت لێدەکاتەوە یان کەسێک کە تۆ لە قوتابخانە ئازارت داوە و ئەویش ڕقت لێدەکاتەوە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "پارتنەرەکەت هەمیشە لە بەردەم خەڵک پێت بڵێت «دڵە بچووکەکەم» یان voodoo doll ـێکی تۆی هەبێت و کاتێک شەڕ دەکەن بەکاری بهێنێت؟",
+      "propuesta": "پارتنەرەکەت هەمیشە لە بەردەم خەڵک پێت بڵێت «دڵە بچووکەکەم» یان بووکەڵەیەکی جادوویی بە شێوەی تۆی هەبێت و کاتێک شەڕ دەکەن بەکاری بهێنێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "پارتنەرەکەت هەر سێکسێک کیسەیەک لەسەر سەرت دابنێت یان دوای هەر سێکسێک performance review ـت پێبدات؟",
+      "propuesta": "پارتنەرەکەت هەر سێکسێک کیسەیەک لەسەر سەرت دابنێت یان دوای هەر سێکسێک هەڵسەنگاندنی کارکردنت بکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "پارتنەرەکەت tattoo ـی ناوی ex ـەکەی هەبێت و ڕەتبکاتەوە بسڕێتەوە، یان obsessed بێت تۆ ناوی ئەو tattoo بکەیت؟",
+      "propuesta": "پارتنەرەکەت تاتووی ناوی خۆشەویستی پێشووی خۆی هەبێت و ڕەتبکاتەوە بسڕێتەوە، یان هەمیشە بەسەر تۆدا سوور بێت کە ناوی ئەو لەسەر پێستت تاتوو بکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "پارتنەرەکەت یەک lover ـی هەبێت کە خۆشی دەوێت یان lover ـی زۆر کە هیچکامیان خۆش ناوێت؟",
+      "propuesta": "پارتنەرەکەت یەک دڵداری هەبێت کە خۆشی دەوێت یان زۆر دڵداری هەبێت کە هیچکامیان خۆش ناوێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "پێت باشە سێبەری خۆت ڕۆژانە سێ جار هەوڵی کوشتنت بدات، یان خۆت تووشی پێچانی کۆئەندامی زاوزێ ببیت؟",
+      "propuesta": "پێت باشە سێبەری خۆت ڕۆژانە سێ جار هەوڵی کوشتنت بدات، یان تووشی پێچانی گۆیەکان بیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "گوزەکانت وەک horn ـی ئۆتۆمبێل دەنگ بدەن یان هەر جار میز دەکەیت ناچار بیت هاواری Tarzan بکەیت؟",
+      "propuesta": "گوزەکانت وەک هۆڕنی ئۆتۆمبێل دەنگ بدەن یان هەر جار میز دەکەیت ناچار بیت هاواری Tarzan بکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "یەکێک لە in-law ـەکانت بە هەموو دڵ ڕقت لێبکاتەوە یان زۆر ئارەزووی تۆ بکات و بە ڕوونی نیشانی بدات؟",
+      "propuesta": "خەسوو یان باوکسووت بە هەموو دڵ ڕقت لێبکاتەوە یان زۆر ئارەزووی سێکسی تۆ بکات و بە ڕوونی نیشانی بدات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "وەک منداڵی ex ـەکەت دووبارە لەدایک بیت یان وەک دڵخۆشترین سەگی جیهان؟",
+      "propuesta": "وەک منداڵی خۆشەویستی پێشووت دووبارە لەدایک بیت یان وەک دڵخۆشترین سەگی جیهان؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "٦ مانگ زیندان یان security guard ـێکی هەمان ڕەگەزت لەگەڵت سێکس بکات و هەمان ڕۆژ ئازاد بیت؟",
+      "propuesta": "٦ مانگ زیندان یان ڕێگە بدەیت پاسەوانێکی هەمان ڕەگەزی خۆت لەگەڵت سێکس بکات و هەمان ڕۆژ ئازاد بیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "لەسەر cake دابنیشیت یان بیخۆیت؟",
+      "propuesta": "لەسەر کێک دابنیشیت یان بیخۆیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "بە هەڵە لە بەردەم خەڵک cancel بکرێیت یان هەرگیز سێکسی دەم نەکەیت؟",
+      "propuesta": "بە هەڵە لە بەردەم خەڵک و لە تۆڕە کۆمەڵایەتییەکاندا بایکۆت بکرێیت یان هەرگیز سێکسی دەم نەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "کۆیلەی millionaire ـێکی باش بیت یان پارتنەری کەسێکی زۆر asshole؟",
+      "propuesta": "کۆیلەی ملیۆنێرێکی باش بیت یان پارتنەری کەسێکی زۆر پست؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "bad luck بهێنیت و هیچ کەس نەزانێت یان هیچ bad luck ـت نەبێت بەڵام هەمووان پێیان وابێت تۆی؟",
+      "propuesta": "هەمیشە بەدبەختی بۆ خەڵک بهێنیت و هیچ کەس نەزانێت یان هەمووان پێیان وابێت تۆ بەدبەختی دەهێنیت کە بەڕاستی وا نییە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "ڕووخساری campaign ـێکی anti-vax بیت یان climate-denial؟",
+      "propuesta": "ڕووخساری بانگەشەیەکی دژی ڤاکسین بیت یان بانگەشەیەک کە نکۆڵی لە گۆڕانی کەشوهەوا دەکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "لە کار هەمووان ڕقت لێبکەنەوە بەڵام هەمیشە promotion وەربگریت، یان هەمووان خۆشیان بوێیت بەڵام هەرگیز پێش نەکەویت؟",
+      "propuesta": "لە کار هەمووان ڕقت لێبکەنەوە بەڵام هەمیشە پلەت بەرزبکرێتەوە، یان هەمووان خۆشیان بوێیت بەڵام هەرگیز پێش نەکەویت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "لە کارت average بیت یان لە جێگای سێکس؟",
+      "propuesta": "لە کارت ناوەند بیت یان لە جێگای سێکس؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "موسیقارێکی نابغە بیت کە مادەی هۆشبەر وێرانی کردووە یان موسیقارێکی average بە تەندروستی زۆر باش؟",
+      "propuesta": "موسیقارێکی نابغە بیت کە مادەی هۆشبەر وێرانی کردووە یان موسیقارێکی ئاسایی بە تەندروستی زۆر باش؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "guru ـی cult بیت یان سەرۆکی تۆڕی قاچاخی مادەی هۆشبەر؟ وەڵامەکەت ڕوون بکەوە",
+      "propuesta": "ڕێبەری کۆمەڵەیەکی ئایینی توندڕەو بیت یان سەرۆکی تۆڕی قاچاخی مادەی هۆشبەر؟ وەڵامەکەت ڕوون بکەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "suppository بیت یان brush ـی توالێت؟",
+      "propuesta": "شیافێک بیت یان فڵچەی توالێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "vegan بیت یان feminist؟",
+      "propuesta": "کەسێک بیت کە هیچ بەرهەمێکی ئاژەڵ ناخوات یان پشتیوانی یەکسانی ژن و پیاو؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "تا کۆتایی ژیان باکرە بمێنیتەوە یان cancer بگریت؟",
+      "propuesta": "تا کۆتایی ژیان باکرە بمێنیتەوە یان تووشی شێرپەنجە بیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "تەنها بە گەڵای دار کۆت پاک بکەیت یان هەفتانە ١٠ کاتژمێر reality TV و gossip ببینیت؟",
+      "propuesta": "تەنها بە گەڵای دار کۆت پاک بکەیت یان هەفتانە ١٠ کاتژمێر بەرنامەی تەلەفزیۆنیی قەیڵ و قاڵی کەسە بەناوبانگەکان ببینیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "تەنها بە پاڵکەوتوو میز بکەیت یان هەر جار دەتەوێت سێکس بکەیت form پڕ بکەیتەوە و ١ کاتژمێر لە نووسینگەی نۆتەر بمێنیتەوە؟",
+      "propuesta": "تەنها بە پاڵکەوتوو میز بکەیت یان هەر جار دەتەوێت سێکس بکەیت فۆڕمێک پڕ بکەیتەوە و ١ کاتژمێر لە نووسینگەی نۆتەر بمێنیتەوە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "٣ کاتژمێر بخایەنێت تا orgasm ببیت یان لە ٤٠ چرکەدا؟",
+      "propuesta": "٣ کاتژمێر بخایەنێت تا بگەیت بە ئۆرگازم یان لە ٤٠ چرکەدا؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "tattoo لە قونت بکەیت یان tongue piercing؟ بۆچی؟",
+      "propuesta": "لە قونت تاتوو بکەیت یان زمانت کون بکەیت بۆ دانانی خشڵ؟ بۆچی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "tattoo ـی ئەندامی نێرینە بکەیت یان ناوی ex ـەکەت؟",
+      "propuesta": "وێنەی ئەندامی نێرینە لەسەر پێستت تاتوو بکەیت یان ناوی خۆشەویستی پێشووت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "قژی Trump هەبێت یان برۆی سیاستمەدارێکی وڵاتەکەت؟",
+      "propuesta": "قژی Trump هەبێت یان برۆی Frida Kahlo؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "ڕووخساری ex ـەکەت هەبێت یان جەستەکەی؟",
+      "propuesta": "ڕووخساری خۆشەویستی پێشووت هەبێت یان جەستەکەی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "هەمیشە هەست بکەیت پێویستت بە میزکردنە یان وەک ئەوەی لە cliff دەکەویت؟",
+      "propuesta": "هەمیشە هەست بکەیت پێویستت بە میزکردنە یان وەک ئەوەی لە لێژاییەکی بەرزەوە دەکەویتە خوارەوە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "هەموو شەو لەگەڵ mosquito ـێک کە لە گوێت buzz دەکات بخەویت یان هەر کەسێک قسەت لەگەڵ بکات «Baby Shark» لە background لێبدات؟",
+      "propuesta": "هەموو شەو لەگەڵ مێشەکولێک کە لە گوێتدا دێتە زڕەزڕ بخەویت یان هەر کەسێک قسەت لەگەڵ بکات «Baby Shark» لە پشتەوە لێبدات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "ناچاربوون بە تەنیا لە ڕێگەی پەندە داهێنراوەکانەوە پەیوەندی بکەیت یان هەموو گفتوگۆکانت بە ئەخلاقێکی بێمانا کۆتایی پێبێت؟",
+      "propuesta": "ناچار بیت تەنها بە پەندی داهێنراو قسە بکەیت یان هەموو گفتوگۆکانت بە وانەیەکی ئەخلاقی بێمانا کۆتایی پێبێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "هەموو ڕۆژ ١٠ fitted sheet تاو بدەیت یان بەیانی ١٠ بسکیتی زۆر وشک بەبێ خواردنەوە بخۆیت؟",
+      "propuesta": "هەموو ڕۆژ ١٠ مەلایەی ئەستێردار بۆ تەخت تاو بدەیت یان بەیانی ١٠ بسکیتی زۆر وشک بەبێ خواردنەوە بخۆیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "لە وڵاتەکەت exile بیت یان هەرگیز نەتوانیت لێی دەربچیت؟",
+      "propuesta": "لە وڵاتەکەت دووربخرێیتەوە یان هەرگیز نەتوانیت لێی دەربچیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "هەمیشە بە hand puppet قسە بکەیت یان تەنها پارتنەرت silicone sex doll بێت؟",
+      "propuesta": "هەمیشە بە بووکەڵەی دەستی قسە بکەیت یان تەنها پارتنەرت بووکەڵەیەکی سێکسی سیلیکۆنی بێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "bumblebee ـێک هەمیشە وەک مانگ بەدەورت بگەڕێت یان هەر جار دەتەوێت لە ماڵ بچیتە دەرەوە کلیلی ماڵ لە کۆمی ئەسپێک دەربهێنیت؟",
+      "propuesta": "هەمیشە هەنگێکی گەورە وەک مانگ بە دەورت بگەڕێت یان هەر جار دەتەوێت لە ماڵ بچیتە دەرەوە کلیلی ماڵ لە کۆمی ئەسپێک دەربهێنیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "بازووی robot ـێکی دزت هەبێت یان بازوویەک کە قونی خەڵک دەست لێدەدات؟",
+      "propuesta": "بازوویەکی ڕۆبۆتیت هەبێت کە هەمیشە دزی دەکات یان بازوویەک کە دەست لە قونی خەڵک دەدات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "مووی لووتێکی ٦ cm، قەڵەو و ناشکێن هەبێت یان pizza تەنها لەگەڵ chocolate spread بخۆیت؟",
+      "propuesta": "مووی لووتێکی ٦ cm، قەڵەو و ناشکێن هەبێت یان پیتزا تەنها لەگەڵ چۆکلێتی نەرم بخۆیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "ڕووخسارێکی زۆر ناشیرین و جەستەیەکی amazing هەبێت یان ڕووخسارێکی زۆر جوان و جەستەیەکی awful؟",
+      "propuesta": "ڕووخسارێکی وەک قون و جەستەیەکی ناوازەت هەبێت یان ڕووخسارێکی زۆر جوان و جەستەیەکی زۆر ناشیرین؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "پەیوەندییەکی پڕ trust بەبێ passion هەبێت یان پڕ passion بەبێ هیچ trust؟",
+      "propuesta": "پەیوەندییەکی پڕ متمانە بەبێ هەست و هەیجان هەبێت یان پەیوەندییەکی پڕ هەست و عاشقی بەبێ هیچ متمانەیەک؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "allergy ـی توندت بە sugar هەبێت یان بە سێکسی دەم؟",
+      "propuesta": "هەستیارییەکی توندت بە شەکر هەبێت یان بە سێکسی دەم؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "foreplay ـی خراپ لەگەڵ هاوڕێکانت یان foreplay ـی amazing لەگەڵ باپیر و داپیرەکانت؟",
+      "propuesta": "یاریی سێکسی پێش سێکس بە شێوەیەکی زۆر خراپ لەگەڵ هاوڕێکانت یان بە شێوەیەکی ناوازە لەگەڵ باپیر و داپیرەکانت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "مووی pubic لە جێی ددان هەبێت یان ددان لە جێی مووی pubic؟",
+      "propuesta": "مووی دەوری ئەندامی سێکسی لە جێی ددان هەبێت یان ددان لە جێی مووی دەوری ئەندامی سێکسی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "بۆ دانەوەی قەرز، لە mafia پارە قەرز بکەیت یان کەسێک کە دەیناسیت ڕفێنیت و ransom بخوازیت؟",
+      "propuesta": "بۆ دانەوەی قەرز، لە مافیا پارە قەرز بکەیت یان کەسێک کە دەیناسیت ڕفێنیت و بەرامبەر ئازادکردنی داوای پارە بکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 150,
+      "original": "بە boxing glove لە دەستەکانت بژیت یان flipper لە پێکانت؟",
+      "propuesta": "هەمیشە دەستکێشی بۆکس لە دەستەکانت بێت یان پێڵاوی مەلەوانی وەک باڵی ماسی لە پێکانت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 151,
+      "original": "لە کۆمەڵگەی «1984» بژیت یان لە total anarchy؟",
+      "propuesta": "لە کۆمەڵگەی ڕۆمانی «1984» بژیت یان لە بێیاساییەکی تەواودا؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "لە جیهانێکی بێ پۆرن بژیت یان جیهانێک کە ساڵی جارێک Purge ڕوودەدات؟",
+      "propuesta": "لە جیهانێکی بێ پۆرن بژیت یان جیهانێک کە ساڵی جارێک وەک فیلمی The Purge هیچ یاسایەک نەبێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "هەر جار بەئاگا دێیتەوە ڕشێیت یان incontinence هەبێت؟",
+      "propuesta": "هەر جار بەئاگا دێیتەوە ڕشێیت یان کۆنترۆڵی میز و پیساییت لەدەست بدەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 154,
+      "original": "فنجانێکی چای کوڵاو دەڕژێت: پێت باشترە لەسەر کۆمپیوتەرە نوێکەت بڕژێت یان لەسەر private parts ـەکانت؟",
+      "propuesta": "فنجانێکی چای کوڵاو دەڕژێت: پێت باشترە لەسەر کۆمپیوتەرە نوێکەت بڕژێت یان لەسەر ئەندامە سێکسییەکانت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "زۆرتر stalk ـی کێ دەکەیت؟",
+      "propuesta": "زۆرجار بە نهێنی لە تۆڕە کۆمەڵایەتییەکاندا بەدوای کێدا دەگەڕێیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "هەرگیز گومانت لە سێکسوالیەتت کردووە؟",
+      "propuesta": "هەرگیز گومانت لە ئارەزووی سێکسی خۆت کردووە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "هەرگیز threesome ـت کردووە؟ ئەگەر نا، بخۆرەوە؛ لەوانەیە یارمەتیت بدات",
+      "propuesta": "هەرگیز سێکسی سێ کەسیت کردووە؟ ئەگەر نا، بخۆرەوە؛ لەوانەیە یارمەتیت بدات"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "هەرگیز خەونی erotic ـت بینیوە؟ بگێڕەوە",
+      "propuesta": "هەرگیز خەونێکی سێکسیت بینیوە کە لە خەودا گەیشتبیت بە ئۆرگازم؟ بگێڕەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "هەرگیز بەبێ پارەدانی bill ڕۆیشتوویت؟",
+      "propuesta": "هەرگیز بەبێ پارەدانی حیساب ڕۆیشتوویت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "چ نازناوێک بە private parts ـەکانت دەدەیت؟",
+      "propuesta": "چ نازناوێک بە ئەندامە سێکسییەکانت دەدەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "لەگەڵ کام celebrity سێکس دەکەیت؟",
+      "propuesta": "لەگەڵ کام کەسی بەناوبانگ سێکس دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "ماراتۆنێک دەڕۆین: کێ یەکەم دەگات، کێ نیوە مردوو دەبێت و کێ cheat دەکات؟",
+      "propuesta": "وا دانێ هەموومان ماراتۆن دەڕاکەین: کێ یەکەم دەگات، کێ هەناسەبڕ دەبێت و کێ فێڵ دەکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "ئەگەر دوای ١٠٠ ساڵ freeze بوون بەئاگا بێیتەوە، یەکەم پرسیارت چییە؟",
+      "propuesta": "ئەگەر دوای ١٠٠ ساڵ بە بەستوو بەئاگا بێیتەوە، یەکەم پرسیارت چییە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "باشترین ٣ app ـی مۆبایلەکەت کامانەن؟",
+      "propuesta": "باشترین ٣ بەرنامەی مۆبایلەکەت کامانەن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "چەندە سۆشیال میدیای ex ـەکەتت نەبینیوە؟",
+      "propuesta": "چەندە سەیری تۆڕە کۆمەڵایەتییەکانی خۆشەویستی پێشووتت نەکردووە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "ساڵی ٢٠٤٠ ـە: کێ دەوڵەمەندە، کێ flying car لێدەخوڕێت و کێ لەژێر پرد دەژیت؟",
+      "propuesta": "ساڵی ٢٠٤٠ ـە: کێ دەوڵەمەندە، کێ ئۆتۆمبێلێک لێدەخوڕێت کە دەفڕێت و کێ لەژێر پرد دەژیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "لەگەڵ دوو کەسی لێرە threesome دەکەیت؟",
+      "propuesta": "لەگەڵ دوو کەسی لێرە سێکسی سێ کەسی دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "هەرگیز sex toy ـت کڕیوە؟ کام؟",
+      "propuesta": "هەرگیز کەلوپەلێکی سێکسیت کڕیوە؟ کام؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "هەرگیز لە تاقیکردنەوە cheat ـت کردووە؟",
+      "propuesta": "هەرگیز لە تاقیکردنەوە فێڵت کردووە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "هەرگیز بەشداری orgy ـت کردووە؟ ئامادەیت بەشداری بکەیت؟",
+      "propuesta": "هەرگیز بەشداری سێکسی بەکۆمەڵت کردووە؟ ئامادەیت بەشداری بکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "هەرگیز phone sex ـت کردووە؟ ئەگەر بەڵێ، بگێڕەوە. ئەگەر نا، بخۆرەوە!",
+      "propuesta": "هەرگیز سێکسی تەلەفۆنیت کردووە؟ ئەگەر بەڵێ، بگێڕەوە. ئەگەر نا، بخۆرەوە!"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "هەرگیز خەونی erotic ـت بە کەسێک لێرە بینیوە؟",
+      "propuesta": "هەرگیز خەونێکی سێکسیت لەگەڵ کەسێک لێرە بینیوە کە لە خەودا گەیشتبیت بە ئۆرگازم؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "zombie ـکان هێرشیان کردووە: کێ bunker ـی هەیە، کێ یەکەم دەمرێت و کێ لەگەڵ zombie سێکس دەکات؟",
+      "propuesta": "زۆمبییەکان هێرشیان کردووە: کێ پەناگەیەکی هەیە، کێ یەکەم دەمرێت و کێ لەگەڵ زۆمبی سێکس دەکات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "بۆ چەند پارە برۆکانت shave دەکەیت؟",
+      "propuesta": "بۆ چەند پارە برۆکانت دەتاشیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "کام practice ـی سێکسی پێت وایە هەرگیز تاقی ناکەیتەوە؟",
+      "propuesta": "کام چالاکیی سێکسی پێت وایە هەرگیز تاقی ناکەیتەوە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "ئەگەر porn star بوویت stage name ـت چی دەبوو؟",
+      "propuesta": "ئەگەر ئەکتەری فیلمی پۆرنۆ بوویت ناوی هونەریت چی دەبوو؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "شەرمەزارترین شت کە دەکرێت لە history ـەکەت بدۆزرێتەوە چییە؟",
+      "propuesta": "شەرمەزارترین شت کە لە مێژووی گەڕانەکانت لە ئینتەرنێت دەیدۆزینەوە چییە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "چی زۆرترین هەیجانت دەکات؟",
+      "propuesta": "چی زۆرترین ئارەزووی سێکسیت هەڵدەچوێنێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "دوا شت کە لە مۆبایلەکەت search ـت کرد چی بوو؟",
+      "propuesta": "دوا شت کە لە مۆبایلەکەت بەدوایدا گەڕایت چی بوو؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "ئەگەر بزانیت دراوسێی بەرامبەرت هەموو شەو چاودێریت دەکات چی دەکەیت؟",
+      "propuesta": "ئەگەر بزانیت دراوسێی بەرامبەرت هەموو شەو بە نهێنی سەیرت دەکات چی دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "ئەگەر vibrator ـێک لەسەر مێزی تەنیشت جێگای دایکت ببینیت چی دەکەیت؟",
+      "propuesta": "ئەگەر ئامێری لەرزێنەری سێکسی لەسەر مێزی تەنیشت جێگای دایکت ببینیت چی دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "ئەگەر nude ـێک بە هەڵە بۆ گرووپی پۆل/کار بنێریت و نەتوانیت بیسڕیتەوە چی دەکەیت؟",
+      "propuesta": "ئەگەر وێنەیەکی ڕووتی خۆت بە هەڵە بۆ گرووپی پۆل یان کار بنێریت و نەتوانیت بیسڕیتەوە چی دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "ئەگەر پارتنەری برا یان خوشکت flirt ـت لەگەڵ بکات چی دەکەیت؟",
+      "propuesta": "ئەگەر پارتنەری برا یان خوشکت هەوڵی دڵبردنت بدات چی دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "ئەگەر پێت بڵێن triplet ـت دەبێت چی دەکەیت؟",
+      "propuesta": "ئەگەر پێت بڵێن سێوانەت دەبێت چی دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "ئەگەر بزانیت بەبێ زانین لەگەڵ cousin ـی پلەی دووت سێکست کردووە چی دەکەیت؟",
+      "propuesta": "ئەگەر بزانیت بەبێ زانین لەگەڵ خزمێکت سێکست کردووە کە باپیر یان داپیرەکانتان برا و خوشکن، چی دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "ئەگەر dream job ـت لە شوێنێکی زۆر دوور پێشکەش بکرێت و دەبێت هەموو شت جێبهێڵیت چی دەکەیت؟",
+      "propuesta": "ئەگەر کاری خەونەکانت لە شوێنێکی زۆر دوور پێشکەش بکرێت و دەبێت هەموو شت جێبهێڵیت چی دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "ئەگەر ٥ هەزار دۆلارت پێبدەن بۆ striptease لەبەردەم ١٠٠ کەس چی دەکەیت؟",
+      "propuesta": "ئەگەر ٥ هەزار دۆلارت پێبدەن بۆ ڕقصکردن و داکەندنی جل لەبەردەم ١٠٠ کەس چی دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "ئەگەر پارتنەرەکەت داوات لێبکات ناوی tattoo بکەیت چی دەکەیت؟",
+      "propuesta": "ئەگەر پارتنەرەکەت داوات لێبکات ناوی لەسەر پێستت تاتوو بکەیت چی دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "ئەگەر لە یەکەم سەردانی ماڵی in-laws توالێتەکە block بکەیت چی دەکەیت؟",
+      "propuesta": "ئەگەر لە یەکەم سەردانی ماڵی خەسوو و باوکسووت توالێتەکە بگریت چی دەکەیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "کام یاریزان دەبێت لە zoo قوفڵ بکرێت؟",
+      "propuesta": "کام یاریزان دەبێت لە باخچەی ئاژەڵان قوفڵ بکرێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "کام بەشی جەستە زۆرترین هەیجانت دەکات؟",
+      "propuesta": "کام بەشی جەستە زۆرترین ئارەزووی سێکسیت هەڵدەچوێنێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "بۆ ڕزگارکردنی هەمووان کام کەس لێرە sacrifice دەکەیت؟",
+      "propuesta": "بۆ ڕزگارکردنی هەمووان کام کەس لێرە دەکەیتە قوربانی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "ڕات دەربارەی threesome چییە؟",
+      "propuesta": "ڕات دەربارەی سێکسی سێ کەسی چییە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "پێت وایە ---- کامیان هەڵدەبژێرێت: هەر ڕستەیەک بە جنێو کۆتایی پێبهێنێت یان دوای هەر ڕستەیەک burp بکات؟ ئەگەر هەڵەت کرد، دەخۆیتەوە",
+      "propuesta": "پێت وایە ---- کامیان هەڵدەبژێرێت: هەر ڕستەیەک بە جنێو کۆتایی پێبهێنێت یان دوای هەر ڕستەیەک بارگە بکات؟ ئەگەر هەڵەت کرد، دەخۆیتەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "کام superpower هەڵدەبژێریت؟",
+      "propuesta": "کام توانایەکی سەروو سروشتی هەڵدەبژێریت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "لە گرووپەکە کێ زیرەکترینە، کێ hot ـترینە و کێ خەندەدارترینە؟",
+      "propuesta": "لە گرووپەکە کێ زیرەکترینە، کێ جوانترینە و کێ خەندەدارترینە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "ئەگەر بتوانیت هەر ئاژەڵێک بکەیتە pet، کامیان و بۆچی؟",
+      "propuesta": "ئەگەر بتوانیت هەر ئاژەڵێک لە ماڵەوە بەخێو بکەیت، کامیان و بۆچی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "ئەگەر بتوانیت لەگەڵ هەر celebrity ـێک سێکس بکەیت، کێ؟",
+      "propuesta": "ئەگەر بتوانیت لەگەڵ هەر کەسێکی بەناوبانگ سێکس بکەیت، کێ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "ئەگەر ex ـەکەت پۆرن بکات، دەیبینیت؟",
+      "propuesta": "ئەگەر خۆشەویستی پێشووت فیلمی پۆرنۆ دروست بکات، دەیبینیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "ئەگەر ناچار بیت بەبێ یەکێک لە پێنج هەستەکان بژیت، کامیان sacrifice دەکەیت؟",
+      "propuesta": "ئەگەر ناچار بیت بەبێ یەکێک لە پێنج هەستەکان بژیت، کامیان هەڵدەبژێریت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "ئەگەر ناچار بیت nipple ـی یەک یاریزان بلیسیتەوە، کێ هەڵدەبژێریت؟",
+      "propuesta": "ئەگەر ناچار بیت سەری مەمکی یەک یاریزان بلیسیتەوە، کێ هەڵدەبژێریت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "ئەگەر ناچار بیت ناوی منداڵەکەت لە شوێنێکی جیهان بنێیت، کام شوێن؟",
+      "propuesta": "ئەگەر ناچار بیت ناوی شوێنێک لە جیهان لە منداڵەکەت بنێیت، کام شوێن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "ئەگەر Guinness record ـێکت هەبووایە، بۆ چی دەبوو؟",
+      "propuesta": "ئەگەر ڕیکۆردێکی جیهانی گینێست هەبووایە، بۆ چی دەبوو؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "بۆ ٣٠٠ دۆلار cockroach دەخۆیت؟ بە چەند پارە بە وردی؟",
+      "propuesta": "بۆ ٣٠٠ دۆلار سوسکێکی ماڵ دەخۆیت؟ بە چەند پارە دەیخۆیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "هەرگیز بە وێنەی ex ـەکەت خۆڕازیت کردووە؟",
+      "propuesta": "هەرگیز بە وێنەی خۆشەویستی پێشووت خۆڕازیت کردووە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "ئەگەر پارتنەرەکەت porn actor/actress بێت کێشەت دەبێت؟",
+      "propuesta": "ئەگەر پارتنەرەکەت ئەکتەری فیلمی پۆرنۆ بێت کێشەت دەبێت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "بۆ ٥٠ هەزار دۆلار ڕووخساری ---- tattoo دەکەیت؟",
+      "propuesta": "بۆ ٥٠ هەزار دۆلار ڕووخساری ---- لەسەر پێستت تاتوو دەکەیت؟"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
