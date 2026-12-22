@@ -36,3 +36,9 @@ Cuando ES y EN discrepen, interpretar `challenges123[97]` como frases de un lig�
 ## Afrikaans, amhárico, demás variantes árabes, asamés, awadhi, azerí, baluchi y búlgaro
 
 No quedan dudas específicas documentadas que requieran una entrada independiente. Esto no sustituye una futura revisión nativa ni certifica que no existan otros errores.
+
+## Progreso activo
+
+<!-- AUDIT-START -->
+{"vuelta":1,"archivo":"game_data_bm_Nkoo_ML.json","base":"28eccc5b68bae68e77b68ddc8111f3e4a4b78223","blobs":{"non_ios/game_data_es_ES.json":"cdfb054ae4030f75c3f7f132b46818d7e0148bd8","ios/game_data_es_ES.json":"bb50c04eaee87fe305e6e5406fa424c1d8dc225d","ios/game_data_en_world.json":"a780f3e3761bd46ef36cfe8458d691a9e41f1957","ios/game_data_bm_Nkoo_ML.json":"5dee8daf986ce7c31f3b343ea3f266f5824baa8a","non_ios/game_data_bm_Nkoo_ML.json":"1969f74cc0fdf5128ab33ebe0e3e70b18b007556","non_ios/game_data_en_world.json":"9fb9f463cecb5b7bd7c01c3c004d005b666f8883"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_bm_Nkoo_ML.json","lista":"frikiQuestions","indice":7,"original":"ߊߥ ߓߍ ߝߐ ߢߐߜ߭ߐߣ ߞߐ: ߛߊߓߊߓߎ ߡߌߣߣߎ ߓߍ ߛߋ ߞߊ ߓߐߟߌ ߘߐ ߕߎߜ߭ߎߦߊ","propuesta":"ߊߥ ߓߍ ߝߐ ߢߐߜ߭ߐߣ ߞߐ: ߛߊߓߊߓߎ ߡߌߣߣߎ ߣߊ ߡߐߜ߭ߐ ߓߍ ߛߋ ߞߊ ߛߎ ߓߐߟߌ ߘߊߓߌߟߊ"},{"ruta":"ios/game_data_bm_Nkoo_ML.json","lista":"frikiQuestions","indice":8,"original":"ߊߥ ߓߍ ߝߐ ߢߐߜ߭ߐߣ ߞߐ: ߊߝߙߌߞߊ ߕߌߟߋߓߌߣ ߝߊߣ ߞߊ ߡߎߛߌߞߎߋ ߥߊߟߌߡߊ ߘߏߣߞߌߟߌ-ߘߏߣ ߛߎߜ߭ߎ ߡߌߣߣߎ ߓߍ ߝߍߍߙߍ","propuesta":"ߊߥ ߓߍ ߝߐ ߢߐߜ߭ߐߣ ߞߐ: ߊߝߙߌߞߊ ߕߌߟߋߓߌߣ ߝߊߣ ߞߊ ߘߐߣߞߌߟߌ ߘߐߣߣߌߣߥ ߕߐߜ߭ߐߥ"},{"ruta":"ios/game_data_bm_Nkoo_ML.json","lista":"frikiQuestions","indice":10,"original":"ߊߥ ߓߍ ߝߐ ߢߐߜ߭ߐߣ ߞߐ: ߡߎߛߌߞߎߋ ߓߊߊߙߊߞߍߡߌߣߍߣߥ","propuesta":"ߊߥ ߓߍ ߝߐ ߢߐߜ߭ߐߣ ߞߐ: ߘߐߣߞߌߟߌ ߞߍߡߌߣߍߣߥ"},{"ruta":"ios/game_data_bm_Nkoo_ML.json","lista":"frikiQuestions","indice":21,"original":"ߊߥ ߓߍ ߝߐ ߢߐߜ߭ߐߣ ߞߐ: ߝߌߟߡ ߞߊ ߖߎߜ߭ߎ ߔߋߙߛߏߣߣߊߜ߭ߋߛ","propuesta":"ߊߥ ߓߍ ߝߐ ߢߐߜ߭ߐߣ ߞߐ: ߝߌߟߡߌ ߞߐߣߐ ߡߐߜ߭ߐ ߖߎߜ߭ߎ ߕߐߜ߭ߐߥ"}],"siguiente":["ios","challenges123",0]}
+<!-- AUDIT-END -->
