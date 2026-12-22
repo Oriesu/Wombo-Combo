@@ -1,1 +1,1 @@
-game_data_ar_KM.json
+game_data_ar_MAGHREB.json
