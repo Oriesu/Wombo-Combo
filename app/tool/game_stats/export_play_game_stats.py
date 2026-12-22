@@ -48,7 +48,7 @@ MODES = {
     "roulette:forFun": ("gameDrinkRoulette", "icons/ui_casino.webp"),
     "versus": ("versusTextVersus", "icons/ui_sports_esports.webp"),
     "womboCombo": ("gameWomboCombo", "icons/ui_grid_on.webp"),
-    "bottle": ("rewardShop_bottleGame", "icons/bottle_game.webp"),
+    "bottle": ("rewardShop_bottleGame", "bottles/bottle_game.webp"),
     "fortuneWheel": ("rewardShop_fortuneWheel", "icons/ui_gps_fixed.webp"),
 }
 PROMPTS = {
