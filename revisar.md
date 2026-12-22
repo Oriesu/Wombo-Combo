@@ -91,6 +91,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -3714,12 +3720,572 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "खौलती चाय गिरनी गै ऐ: नमे computer ते गिरै जां private parts ते?",
       "propuesta": "खौलदी चाय डुल्ली जंदी ऐ: नमें कंप्यूटर पर डुल्लै जां गुप्त अंगें पर?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "किस cartoon character कन्नै तूं sex करना चाह्गा?",
+      "propuesta": "किस ऐनिमेटेड कार्टून किरदार कन्नै तूं हमबिस्तर होना चाह्गा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "virginity खोने बेल्लै तूं किन्ने साल दा हा/ही, ते किस कन्नै?",
+      "propuesta": "पैह्ली बारी हमबिस्तर होंदे तूं किन्ने साल दा हा/ही ते किस कन्नै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "आखरी election च तूं किस party गी vote दित्ता हा?",
+      "propuesta": "पिछले चुनांऽ च तूं किस दल गी वोट दित्ता हा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "तूं सब थमां ज्यादा किसगी stalk करदा ऐं?",
+      "propuesta": "तूं इंटरनेट पर चुपचाप सभनें शा ज्यादा किसदी जासूसी करदा ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "कदें अपनी sexuality बारे doubt कीता ऐ?",
+      "propuesta": "कदें अपनी यौन रुचि बारे शक कीता ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "कदें nude photos भेजियां न?",
+      "propuesta": "कदें अपनी नंगी फोटोआं भेजियां न?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "कदें threesome कीता ऐ?",
+      "propuesta": "कदें त्रिकड़ी च हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "कदें erotic/wet dream दिक्खेआ ऐ? दस्स",
+      "propuesta": "कदें स्वप्नदोष आह्ला कामुक सपना दिक्खेआ ऐ? दस्स।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "कदें तुगी bed कन्नै बन्नेआ गेआ ऐ?",
+      "propuesta": "कदें तुगी बिस्तरे कन्नै बन्नेआ गेआ ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "इक गै रात च इक थमां ज्यादा लोकें कन्नै kiss जां hookup कीता ऐ?",
+      "propuesta": "इक्क गै रात च इक थमां ज्यादा लोकें गी चुम्मी दित्ती ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "कदें bill दिए बिना निकल गेआ ऐं?",
+      "propuesta": "कदें बिल दित्ते बिना निकली गेआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "shower च गाना गाना ऐं?",
+      "propuesta": "नहांदे बेल्लै गाना गाना ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "अपने private parts दा nickname केह् रख्गा?",
+      "propuesta": "अपने गुप्त अंगें दा उपनांऽ केह् रख्गा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "तेरे हिसाब कन्नै ---- bed च कियां होग?",
+      "propuesta": "तेरे हिसाब कन्नै ---- बिस्तरे च कियां होग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "किन्ने लोकें कन्नै sex करी चुकेआ ऐं?",
+      "propuesta": "किन्ने लोकें कन्नै हमबिस्तर होई चुकेआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "किन्ने लोकें कन्नै kiss/hookup करी चुकेआ ऐं?",
+      "propuesta": "किन्ने लोकें गी चुम्मी देई चुकेआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "पैह्ली बारी sex करदे तूं किन्ने साल दा हा/ही?",
+      "propuesta": "पैह्ली बारी हमबिस्तर होंदे तूं किन्ने साल दा हा/ही?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "किस artist कन्नै इक crazy night बिताना चाह्गा?",
+      "propuesta": "किस कलाकार कन्नै इक पागलपंती आह्ली रात बिताना चाह्गा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "पैह्ले kiss बेल्लै तूं किन्ने साल दा हा/ही?",
+      "propuesta": "पैह्ली चुम्मी दिंदे तूं किन्ने साल दा हा/ही?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "किस celebrity कन्नै sex करना चाह्गा?",
+      "propuesta": "किस मशहूर हस्ती कन्नै हमबिस्तर होना चाह्गा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "तेरा best sex किस कन्नै हा? detail च दस्स!",
+      "propuesta": "तूं सभनें शा चंगा किस कन्नै हमबिस्तर होआ हा? खुल्लियै दस्स!"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "असां सारे marathon दौड़ने आं: कु'न पैह्लें पुज्जग, किसदे फेफड़े बाहर निकलन गे, ते कु'न cheating करग?",
+      "propuesta": "अस सारे मैराथन दौड़ने आं: कु'न पैह्लें पुज्जग, किसदे फेफड़े बाह्र निकलन गे, ते कु'न धोखा देग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "spirits/ghosts ते विश्वास ऐ?",
+      "propuesta": "भूत-प्रेतें पर विश्वास ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "सब थमां weird थाह्र जित्थें तूं sex कीता ऐ?",
+      "propuesta": "सभनें शा अजीब थाह्र जित्थें तूं हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "सब थमां खराब थाह्र जित्थें तूं masturbate कीता ऐ?",
+      "propuesta": "सभनें शा खराब थाह्र जित्थें तूं अपने आप गी काम-सुख दित्ता ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "सब थमां weird porn video जेह्ड़ा तूं दिक्खेआ ऐ?",
+      "propuesta": "सभनें शा अजीब अश्लील वीडियो जेह्ड़ा तूं दिक्खेआ ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "sex च सब थमां weird position जेह्ड़ी तूं try कीती ऐ?",
+      "propuesta": "हमबिस्तर होंदे बेल्लै सभनें शा अजीब मुद्रा जेह्ड़ी तूं आजमाई ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "तेरी sexual fantasy केह् ऐ?",
+      "propuesta": "तेरी कामुक कल्पना केह् ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "बिना सुत्ते रहने दा तेरा record किन्ने घंटे ऐ?",
+      "propuesta": "बिना सुत्ते रौह्ने दा तेरा रिकार्ड किन्ने घंटे ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "तेरी सब थमां चंगी quality केह् ऐ?",
+      "propuesta": "तेरी सभनें शा चंगी खूबी केह् ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "इक दिन च masturbate करने दा तेरा record किन्नी बारी ऐ?",
+      "propuesta": "इक दिन च अपने आप गी काम-सुख देने दा तेरा रिकार्ड किन्नी बारी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "तेरी ऐसी आदत/vice केह् ऐ जेह्ड़ी तूं आमतौर ते नेईं दस्सदा?",
+      "propuesta": "तेरी ओह् केह्ड़ी भैड़ी आदत ऐ जेह्ड़ी तूं आमतौर पर नेईं दस्सदा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "सब थमां uncomfortable थाह्र जित्थें तुगी potty करनी पेई?",
+      "propuesta": "सभनें शा असहज थाह्र जित्थें तुगी हग्गना पेआ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "सब थमां uncomfortable थाह्र जित्थें तूं sex कीता ऐ?",
+      "propuesta": "सभनें शा असहज थाह्र जित्थें तूं हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "bed च कीती अपनी सब थमां dirty चीज केह् ऐ?",
+      "propuesta": "बिस्तरे च कीती अपनी सभनें शा गंदी चीज़ केह् ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "तेरी worst date केह्ड़ी ही? कीऽ?",
+      "propuesta": "तेरी सभनें शा खराब प्रेमी मुलाकात केह्ड़ी ही? कीऽ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "तेरा सब थमां awkward moment केह् हा?",
+      "propuesta": "तेरा सभनें शा शर्मनाक पल केह् हा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "100 साल freeze रहने दे बाद जागें तां पैह्ला सवाल केह् पुछेंगा?",
+      "propuesta": "100 साल जमे रौह्ने दे बाद जागें तां पैह्ला सवाल केह् पुछेंगा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "तेरे phone दियां best 3 apps केह्ड़ियां न?",
+      "propuesta": "तेरे मोबाइल दियां 3 सभनें शा चंगियां ऐप केह्ड़ियां न?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "आखरी बारी sex कदूं कीता हा?",
+      "propuesta": "आखरी बारी हमबिस्तर कदूं होआ हा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "---- गी tongue kiss करने आस्तै तुगी किन्ने drinks चाहिदे?",
+      "propuesta": "---- गी जीभ कन्नै चुम्मी देने आस्तै तुगी किन्ने पैग चाहिदे?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "पैह्ली बारी sex दे बाद sex बिना सब थमां लम्मा gap किन्ने चिर दा हा?",
+      "propuesta": "पैह्ली बारी हमबिस्तर होने दे बाद बिना हमबिस्तर होए सभनें शा लम्मा किन्ने चिर रेहा ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "ex दी social media नेईं दिक्खी किन्ने चिर होई गेआ?",
+      "propuesta": "अपने पुराने प्रेमी साथी दा समाजी मीडिया नेईं दिक्खेआ किन्ने चिर होई गेआ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "इक कहानी दस्स—सच्ची बी होई सकदी ऐ ते झूठी बी। बाकी guess करन।",
+      "propuesta": "इक क्हानी दस्स—सच्ची बी होई सकदी ऐ ते झूठी बी। बाकी खिलाड़ी अंदाजा लान।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "आखरी बारी sex कियां हा—पूरी story दस्स",
+      "propuesta": "आखरी बारी हमबिस्तर होना कियां हा—पूरी गल्ल दस्स।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "1 थमां 10 च bed च अपने आप गी किन्ने नंबर देगा?",
+      "propuesta": "1 थमां 10 च बिस्तरे च अपने आप गी किन्ने नंबर देगा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "दस्स किस खिलाड़ी कन्नै sex करेंगा, किस कन्नै ब्याह ते किसगी मारेंगा",
+      "propuesta": "दस्स किस खिलाड़ी कन्नै हमबिस्तर होग, किस कन्नै ब्याह ते किसगी मारग"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "पैह्ली बारी sex कुत्थें कीता हा?",
+      "propuesta": "पैह्ली बारी हमबिस्तर कुत्थें होआ हा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "ग्रुप तुगी इक सवाल पुछग। पूरा सच जवाब दे",
+      "propuesta": "सारे खिलाड़ी तुगी इक सवाल पुछङन। पूरा सच्चा जवाब दे।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "size सचमुच matter करदा ऐ? कीऽ?",
+      "propuesta": "नाप सचमुच मायने रखदा ऐ? कीऽ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "जिन्ने drugs try कीते न सारे दस्स।",
+      "propuesta": "जिन्ने नशीले पदार्थ आजमाए न सारे दस्स।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "2040 ऐ: कु'न rich ऐ, कु'न flying car चलांदा ऐ, ते कु'न पुल दे थल्ले रौंदा ऐ?",
+      "propuesta": "2040 ऐ: कु'न अमीर ऐ, कु'न उड्डने आह्ली गड्डी चलांदा ऐ ते कु'न पुल दे थल्लै रौह्ंदा ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "तूं खतरे च ऐं ते दो players गी call करना: कु'न फौरन उठाग ते कु'न हफ्ते बाद?",
+      "propuesta": "तूं खतरे च ऐं ते दो खिलाड़ियें गी फोन करना ऐं: कु'न फौरन चुक्कग ते कु'न हफ्ते बाद?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "इत्त्थै बैठे दो लोकें कन्नै threesome करेंगा?",
+      "propuesta": "इत्थै बैठे दो लोकें कन्नै त्रिकड़ी च हमबिस्तर होग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "अपने same gender दे कुसै बंदे गी kiss कीता ऐ?",
+      "propuesta": "अपने गै लिंग दे कुसै बंदे गी चुम्मी दित्ती ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "कदें toilet दे अलावा कुत्थें potty कीती ऐ? कुत्थें?",
+      "propuesta": "कदें शौचालय दे अलावा कुत्थै हग्गेआ ऐ? कुत्थै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "कदें कुसै दा anus चाटेआ ऐ जां कुसै ने तेरा?",
+      "propuesta": "कदें कुसै दी गुदा चाटी ऐ जां कुसै ने तेरी?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "कदें sex toy खरीदेआ ऐ? केह्ड़ा?",
+      "propuesta": "कदें यौन खिलौना खरीदेआ ऐ? केह्ड़ा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "कदें exam च cheating कीती ऐ?",
+      "propuesta": "कदें इम्तिहान च नकल कीती ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "कदें parents गी sex करदे सुनेआ जां दिक्खेआ ऐ?",
+      "propuesta": "कदें मां-बाप गी हमबिस्तर होंदे सुनेआ जां दिक्खेआ ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "drunk होइयै ऐसी गल्ल कीती जेह्ड़ी बाद च पछतावा होया?",
+      "propuesta": "नशे च धुत्त होइयै ऐसी गल्ल कीती जेह्ड़ी दा बाद च पछतावा होआ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "कदें orgy च हिस्सा लैता ऐ? जे मौका मिलै तां करेंगा?",
+      "propuesta": "कदें सामूहिक यौन संबंधें च हिस्सा लैता ऐ? जे मौका मिलै तां करेंगा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "internet ते मिले कुसै बंदे कन्नै real life च मिलेआ ऐं?",
+      "propuesta": "इंटरनेट पर मिले कुसै बंदे कन्नै असल जिंदगी च मिलेआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "कदें unfaithful/cheat कीता ऐ? किस कन्नै?",
+      "propuesta": "कदें अपने प्रेमी साथी गी धोखा दित्ता ऐ? किस कन्नै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "कदें phone sex कीता ऐ? हां तां दस्स",
+      "propuesta": "कदें फोन पर कामुक गल्लां करियै यौन सुख लैता ऐ? हां तां दस्स।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "कदें अपने same gender दे कुसै बंदे कन्नै sex कीता ऐ?",
+      "propuesta": "कदें अपने गै लिंग दे कुसै बंदे कन्नै हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "इत्त्थै बैठे कुसै कन्नै sex कीता ऐ?",
+      "propuesta": "इत्थै बैठे कुसै कन्नै हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "parents दे bed ते कदें sex कीता ऐ?",
+      "propuesta": "मां-बाप दे बिस्तरे पर कदें हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "in-laws दे bed ते कदें sex कीता ऐ?",
+      "propuesta": "सस्स-सौह्रे दे बिस्तरे पर कदें हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "पिछले हफ्ते दो बारी थमां ज्यादा sex कीता ऐ?",
+      "propuesta": "पिछले हफ्ते दो बारी थमां ज्यादा हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "public place च कदें sex कीता ऐ?",
+      "propuesta": "लोकें दी थाह्र च कदें हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "इत्त्थै बैठे कुसै बारे wet dream दिक्खेआ ऐ?",
+      "propuesta": "इत्थै बैठे कुसै बारे स्वप्नदोष आह्ला कामुक सपना दिक्खेआ ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "इत्त्थै कोई ऐसा ऐ जिस कन्नै तूं sex करना चाह्गा?",
+      "propuesta": "इत्थै कोई ऐसा ऐ जिस कन्नै तूं हमबिस्तर होना चाह्गा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "zombie attack: किसदे कोल bunker होग, कु'न पैह्लें मरग, ते कु'न zombie कन्नै sex करग?",
+      "propuesta": "जिंदा लाशें दा हमला: किसदे कोल जमीन थल्लै लुकने दी थाह्र होग, कु'न पैह्लें मरग ते कु'न जिंदा लाश कन्नै हमबिस्तर होग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "past दे कुसै moment च वापस जाने आस्तै पैसे देगा? किन्ने, किस moment आस्तै, ते कीऽ?",
+      "propuesta": "पिछले कुसै पल च वापस जाने आस्तै पैसे देगा? किन्ने, किस पल आस्तै ते कीऽ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "partner तेरा best friend कन्नै cheat करै तां माफ करेंगा?",
+      "propuesta": "तेरा प्रेमी साथी तेरे सभनें शा खास दोस्त कन्नै धोखा करै तां माफ करेंगा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "complete stranger गी मारने आस्तै किन्ने पैसे चाहिदे?",
+      "propuesta": "इक बिल्कुल अनजान बंदे गी मारने आस्तै किन्ने पैसे चाहिदे?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "eyebrows shave करने आस्तै किन्ने पैसे चाहिदे?",
+      "propuesta": "अपनियां भौंहां मूंडने आस्तै किन्ने पैसे चाहिदे?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "केह्ड़ी sexual practice ऐ जेह्ड़ी तुगी लगदा कदें try नेईं करेंगा?",
+      "propuesta": "केह्ड़ा यौन कम्म ऐ जेह्ड़ा तुगी लगदा ऐ कदें नेईं आजमाएगा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "porn star होवें तां stage name केह् होग?",
+      "propuesta": "अश्लील फिल्में दा सितारा होवें तां तेरा फिल्मी नांऽ केह् होग?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
