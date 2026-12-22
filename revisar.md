@@ -73,6 +73,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -210,11 +222,228 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 386,
       "original": "Vyjmenuj 3 důvody, proč si namazat penis Caesar dresinkem",
       "propuesta": "Vyjmenuj 3 důvody, proč si namazat penis dresinkem na salát Caesar"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Kdo by nejspíš líp zapadl do osmdesátek?",
+      "propuesta": "Kdo by byl nejspíš šťastnější v osmdesátkách?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Kdo nejvíc potřebuje ještě jeden drink?",
+      "propuesta": "Kdo nejspíš potřebuje ještě jednu skleničku?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Kdo nejspíš na cestě ztratí pas?",
+      "propuesta": "Kdo nejspíš na dovolené ztratí pas?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Komu nejspíš kondomy projdou dřív, než je stihne použít?",
+      "propuesta": "Komu nejspíš vyprší trvanlivost kondomů, než je stihne použít?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Kdo bude nejspíš sugar baby?",
+      "propuesta": "Kdo bude nejspíš chodit s někým bohatým, kdo ho bude finančně vydržovat?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Kdo by nejspíš přežil Squid Game?",
+      "propuesta": "Kdo by nejspíš přežil Hru na oliheň?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Kdo nejspíš skončí pracovat na farmě?",
+      "propuesta": "Kdo nejspíš skončí jako pracovník na farmě?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Kdo nejspíš znovu skončí s ex?",
+      "propuesta": "Kdo se nejspíš vrátí ke svému bývalému partnerovi nebo bývalé partnerce?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Změnit pohlaví pokaždé, když kýchneš, nebo neumět rozeznat mimino od cupcaku?",
+      "propuesta": "Změnit pohlaví pokaždé, když kýchneš, nebo neumět rozeznat mimino od dortíku?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Vždycky se po zemi jen klouzat, nebo se všude plazit po čtyřech?",
+      "propuesta": "Všude se klouzat po zemi, nebo se všude plazit po čtyřech?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Rok každý den jíst ovesnou kaši, nebo si tři měsíce každý den narazit malíček o nábytek?",
+      "propuesta": "Rok každý den jíst ovesnou kaši, nebo si tři měsíce každý den narazit malíček na noze o nábytek?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Dostat přes známosti top práci, být nechutně bohatý/á a všemi nenáviděný/á, nebo se udřít k smrti při zachraňování dětí v Africe skoro zadarmo a bez uznání?",
+      "propuesta": "Dostat přes známosti skvěle placenou práci a být všemi nenáviděný/á, nebo se dřít při zachraňování dětí v Africe skoro zadarmo a bez uznání?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Vyhrát 50 000 eur, nebo nechat nejlepšího kamaráda vyhrát 1 milion eur?",
+      "propuesta": "Vyhrát 1,25 milionu korun, nebo aby tvůj nejlepší kamarád vyhrál 25 milionů korun?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Zopakovat všechny zkoušky ze střední školy, nebo znovu od prvního dne prožít covidový lockdown?",
+      "propuesta": "Zopakovat všechny zkoušky ze střední školy, nebo znovu od prvního dne prožít covidovou karanténu?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Vyčůrat hroznové víno, nebo vysrat ananas?",
+      "propuesta": "Vyčůrat jednu kuličku hroznového vína, nebo vysrat ananas?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Raději byste spali osm hodin za deset minut, ale probudili se s křikem \"Jsem toustovač!\" dalších třicet minut nepřetržitě, nebo nikdy nepotřebujete spát, ale musíte každý den dvě hodiny ležet jako manekýn?",
+      "propuesta": "Vyspat se osm hodin za pouhých deset minut, ale dalších třicet minut po probuzení nepřetržitě křičet „Jsem toustovač!“, nebo už nikdy nepotřebovat spát, ale muset každý den dvě hodiny nehybně ležet jako figurína?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Být schopen stát se neviditelným, kdykoli chcete, ale vaše oblečení je stále vidět, nebo být schopen procházet zdmi, ale přitom spustit poplach?",
+      "propuesta": "Umět se kdykoli zneviditelnit, ale tvoje oblečení zůstane vidět, nebo umět procházet zdmi, ale pokaždé spustit poplach?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Jednou denně se vrátit v čase o pět minut, ale dalších 24 hodin vás bude pronásledovat kuře nebo na pět minut denně zastavit čas, a přitom zůstat úplně bez vlasů?",
+      "propuesta": "Umět jednou denně vrátit čas o pět minut, ale dalších 24 hodin tě pronásleduje slepice, nebo umět na pět minut denně zastavit čas, ale pokaždé přijít o všechny vlasy a chlupy?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Být schopen létat, ale pouze rychlostí chůze osoby, nebo být schopen se teleportovat, ale vždy vypadat oblečený jako kuře?",
+      "propuesta": "Umět létat jen rychlostí lidské chůze, nebo se umět teleportovat, ale vždy se objevit v kostýmu kuřete?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Že pokaždé, když vejdete do místnosti, hraje cirkusová hudba nebo že pokaždé, když odcházíte, všichni přítomní s úlevou zatleskají?",
+      "propuesta": "Aby pokaždé, když vejdeš do místnosti, hrála cirkusová hudba, nebo aby všichni s úlevou zatleskali, když odcházíš?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Že vám pokaždé, když kýchnete, spadnou kalhoty nebo že pokaždé, když zíváte, křičíte jako koza?",
+      "propuesta": "Aby ti pokaždé, když kýchneš, spadly kalhoty, nebo abys při každém zívnutí zamečel/a jako koza?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Najít v kufru 20 kilo drog, nebo mrtvolu v kufru auta?",
+      "propuesta": "Aby ti v zavazadle našli 20 kilo drog, nebo v kufru auta mrtvolu?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Že na vás všechny malé děti ukazují a začnou plakat nebo že si vás všichni starší lidé pletou s někým, kdo jim dluží peníze?",
+      "propuesta": "Aby na tebe všechny malé děti ukazovaly a rozplakaly se, nebo aby si tě všichni starší lidé pletli s někým, kdo jim dluží peníze?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Chtěli byste, aby se vás váš vlastní stín pokusil zabít třikrát denně, nebo byste sami utrpěli torzi varlat?",
+      "propuesta": "Aby se tě vlastní stín pokoušel třikrát denně zabít, nebo prodělat torzi varlete?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Být omylem veřejně zcancelovaný/á, nebo už nikdy nedostat orální sex?",
+      "propuesta": "Být omylem veřejně pranýřován/a a bojkotován/a, nebo už nikdy nezažít orální sex?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Být tváří antivaxerské kampaně, nebo kampaně popírající klimatickou změnu?",
+      "propuesta": "Být tváří kampaně proti očkování, nebo kampaně popírající změnu klimatu?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Musíte komunikovat výhradně prostřednictvím vymyšlených přísloví nebo všechny vaše rozhovory končí absurdní morálkou?",
+      "propuesta": "Muset se dorozumívat jen pomocí vymyšlených přísloví, nebo aby všechny tvoje rozhovory končily nesmyslným ponaučením?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Musíte spát s vždy teplým polštářem nebo se sprchovat se sprchovou hlavicí, která vás uráží, když se mydlíte?",
+      "propuesta": "Muset spát na věčně teplém polštáři, nebo se sprchovat pod sprchovou hlavicí, která tě při mydlení uráží?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Musíte nosit kostým dinosaura na každý pracovní pohovor nebo se na každou svatbu dostavit v převlečení za klauna?",
+      "propuesta": "Muset na každý pracovní pohovor chodit v kostýmu dinosaura, nebo na každou svatbu v převleku za klauna?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Mít místo zubů pubické chlupy, nebo místo pubických chlupů zuby?",
+      "propuesta": "Mít místo zubů ochlupení z rozkroku, nebo místo ochlupení v rozkroku zuby?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Žít ve světě bez porna, nebo ve světě s jednou nocí jako z 'The Purge' každý rok?",
+      "propuesta": "Žít ve světě bez porna, nebo ve světě s jednou nocí jako z filmu Očista každý rok?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "verdades",
     0
   ]
 }
