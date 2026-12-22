@@ -97,6 +97,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -6324,11 +6330,340 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Ni fatta taali ra: burpees #### tee",
       "propuesta": "A na ni gar: burpee #### te."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, za ni boŋ kuuyan, nooru guuru fo catu ka daŋ gulla ra. Ni gonda cee hinza ka ceeci. Da a furo, ni ekip ga zaama. Da a mana furo cee hinza din ra, ekip tana ga zaama.",
+      "propuesta": "----, za ni boŋ kuuyan, nooru zoto fo hur ka daŋ gulla ra. Ni gonda cee hinza ka ceeci. Da a furo, ni ekip ga zaama. Da a mana furo cee hinza din ra, ekip tana ga zaama."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, ni gonda miniti fo ka ekip tana bankaaray guna ka boori. Fatta, i ma hãayan iddu soola ngey bankaaray ga. Da ni tu hãayan hinza se nda fonda, ni ekip ga zaama.",
+      "propuesta": "----, ni gonda minti fo ka ekip tana bankarey guna ka boori. Fatta, i ma hãayan iddu soolu ngey bankarey ga. Da ni tu hãayan hinza se nda fonda, ni ekip ga zaama."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Fooruko kaŋ ga dugu ka bisa, nga ekip si zaama cee wo.",
+      "propuesta": "Ciyako kaŋ ga dugu ka bisa, nga ekip si zaama cee wo."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Ekip kulu ma boro fo suuban a ma fooru nga nangu ra **** ra.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Ekip kulu ma boro kaŋ ga hanga nga foorukoy bande Instagram ra kabu ka margu. Ekip kaŋ gonda boro boobo ka bisa ga zaama.",
+      "propuesta": "Ekip kulu ma borey kaŋ ga hanga nga ciyakey banda Instagram ra kabu ka margu. Ekip kaŋ gonda boro boobo ka bisa ga zaama."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Ekip kaŋ gonda boro boobo kaŋ na goyjinay kaŋ ga baakoy ceeci daŋ ngey talfon ra si zaama.",
+      "propuesta": "Ekip kaŋ gonda boro boobo kaŋ na goyjinay kaŋ ga baakoy ceeci daŋ ngey sisiri ra si zaama."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Ekip tana ma doni gu hantum. ----, ni ekip boro fo suuban a ma donney doon nda hansi jinde «waw waw» hinne. Ni gonda miniti hinka ka i kulu bay. Da ni n'i kulu bay, ni ekip ga zaama. Da manti yaadin, ekip tana ga zaama.",
+      "propuesta": "Ekip tana ma doni gu hantum. ----, ni ekip boro fo suuban a ma donney doon nda hansi jinde «waw waw» hinne. Ni gonda minti hinka ka i kulu bay. Da ni n'i kulu bay, ni ekip ga zaama. Da manti yaadin, ekip tana ga zaama."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Ekip kaŋ nga boro boobo ka bisa go ga daŋ jin pantaloon si zaama.",
+      "propuesta": "Ekip kaŋ nga boro boobo ka bisa go ga daŋ jeans mudun si zaama."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Boro kaŋ na giga boobo goyandi nga talfon ra ka bisa ga nga ekip zaamandi.",
+      "propuesta": "Boro kaŋ na gigabyte boobo goyandi nga sisiri ra ka bisa ga nga ekip zaamandi."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Boro kaŋ na kaniyan te nda boro kokor ga nga ekip zaamandi.",
+      "propuesta": "Boro kaŋ margu nda boro kokor ga nga ekip zaamandi."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Ekip jina kaŋ na nga boro kulu foto zaa, i kulu go ga tammaasa folloku te, ga zaama.",
+      "propuesta": "Ekip jina kaŋ na nga boro kulu bi sambu, i kulu go ga tammaasa folloku te, ga zaama."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Boro jina kaŋ salaŋ nda boro kaŋ si ne talfon ra, i go ga di care, ga nga ekip zaamandi.",
+      "propuesta": "Boro jina kaŋ salaŋ nda boro kaŋ si ne sisiri ra, i go ga di cere, ga nga ekip zaamandi."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Ekip kaŋ ga «Joyeux anniversaire» doon mooso-mooso ka bisa nda bine jindey kaŋ i ga cabe danga foori batama ra ga zaama.",
+      "propuesta": "Ekip kaŋ ga «Hayyaŋ zaari kaanu» doon moso-moso ka bisa nda bine jindey kaŋ i ga cabe danga foori batama ra ga zaama."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Da ni fooru nda Wombo Combo ka ben cin wo jine, ni kambe tunandi. Ekip kaŋ na kambe boobo tunandi ga zaama.",
+      "propuesta": "Da ni ciya Wombo Combo ka ben cin wo jine, ni kambe tunandi. Ekip kaŋ na kambe boobo tunandi ga zaama."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Ekip kulu ma boro fo suuban a ma glaçon fo di nga kambe daabante ra hala a ma ye ka ciya hari. Boro jina kaŋ n'a taŋ, nga ekip si zaama.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma hari yeeno tondize fo di nga kambe daabante ra hala a ma ye ka ciya hari. Boro jina kaŋ n'a taŋ, nga ekip si zaama."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
