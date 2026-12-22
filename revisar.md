@@ -97,6 +97,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -647,11 +653,39 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 237,
       "original": "Jedno kolo konči každou větu slovy 'do prdele'",
       "propuesta": "Jedno kolo konči každou větu oslovením 'ty vole'"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Tým s nejnižším hráčem prohrává kolo.",
+      "propuesta": "Tým s hráčem nejmenšího vzrůstu prohrává kolo."
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Každý tým vybere hráče s nejsilnějšími stehny. Soutěží ve dřepech. Kdo jich za 20 sekund udělá víc, vyhrává.",
+      "propuesta": "Každý tým vybere hráče s nejlepšími stehny. Soutěží ve dřepech. Kdo jich za 20 sekund udělá víc, vyhrává."
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Vyhrává tým, který za 30 sekund vyjmenuje nejvíc písniček od Calina.",
+      "propuesta": "Vyhrává tým, který za 30 sekund zapíše nejvíc písniček od Calina."
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Vyhrává tým s hráčem, který má nejdražší outfit.",
+      "propuesta": "Vyhrává tým, jehož hráč má na sobě nejdražší oblečení."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
