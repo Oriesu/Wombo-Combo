@@ -6,7 +6,7 @@ Los índices son base cero. Salvo indicación contraria, comprobar las dos plata
 
 ## Criterios de traducción vinculantes
 
-Cuando ES y EN discrepen, interpretar `challenges123[97]` como frases de un ligón y `[154]` como una referencia a una relación homosexual; en `non_ios/retos[99]` bebe el jugador dibujado si lo reconocen; en `ios/retos[30]` y `non_ios/retos[37]`, quien recibe el reto hace una sentadilla o bebe un trago, respectivamente, por cada jugador si elige la alternativa. Aplicar estos criterios a los siguientes bloques sin modificar las referencias ES/EN en esta tarea.
+Cuando ES y EN discrepen, interpretar `challenges123[97]` como frases de un ligón y `[154]` como una referencia a una relación homosexual; en `non_ios/retos[0]`, si no se hace el chupetón, los 3 tragos los bebe quien recibe el reto; en `non_ios/retos[99]` bebe el jugador dibujado si lo reconocen; en `ios/retos[30]` y `non_ios/retos[37]`, quien recibe el reto hace una sentadilla o bebe un trago, respectivamente, por cada jugador si elige la alternativa. Aplicar estos criterios a los siguientes bloques sin modificar las referencias ES/EN en esta tarea.
 
 ## Afar — game_data_aa.json
 
@@ -36,10 +36,6 @@ Cuando ES y EN discrepen, interpretar `challenges123[97]` como frases de un lig�
 ## Afrikaans, amhárico, demás variantes árabes, asamés, awadhi, azerí, baluchi y búlgaro
 
 No quedan dudas específicas documentadas que requieran una entrada independiente. Esto no sustituye una futura revisión nativa ni certifica que no existan otros errores.
-
-## Decisión pendiente de mecánica
-
-- V1, `game_data_bho_IN_NP.json`, `non_ios/retos[0]`: ES permite entender que bebe el jugador marcado que no hace el chupetón, EN atribuye 3 tragos al jugador que recibe el reto. Propuesta provisional: bebe quien recibe el reto; consultar al autor y aplicar de manera transversal si confirma otra intención.
 
 ## Progreso activo
 
