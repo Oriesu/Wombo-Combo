@@ -40,3 +40,9 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 ## Bambara en n'ko — game_data_bm_Nkoo_ML.json
 
 - Enunciados procedentes de transliteración grafémica sin marcas tonales, especialmente `challenges123`, y préstamos franceses de Impostor: comprobar grafía n'ko idiomática (nasalización, tono, plural `ߥ` frente a partículas n'ko y préstamos técnicos). Se corrigieron los significados y mecánicas; no dar por plenamente normalizada la escritura. Referencia: [W3C N’Ko Layout Requirements](https://www.w3.org/TR/2023/DNOTE-nkoo-lreq-20230613/) y [Malidaba](https://www.mali-pense.net/emk/lexicon/a.htm).
+
+## Progreso activo
+
+<!-- AUDIT-START -->
+{"vuelta":1,"archivo":"game_data_bo.json","base":"efc883df8ad2bbb9172f250756c92f844b944045","blobs":{"ios/game_data_en_world.json":"a780f3e3761bd46ef36cfe8458d691a9e41f1957","non_ios/game_data_en_world.json":"9fb9f463cecb5b7bd7c01c3c004d005b666f8883","ios/game_data_es_ES.json":"bb50c04eaee87fe305e6e5406fa424c1d8dc225d","ios/game_data_bo.json":"3645b3a0303500e331c838ef22faa97bd88d4cc9","non_ios/game_data_bo.json":"94ad80c9a4c9d47f38bc98a1a2376ae48a05843c","non_ios/game_data_es_ES.json":"cdfb054ae4030f75c3f7f132b46818d7e0148bd8"},"revisado":{"ios":{"frikiQuestions":[[0,15]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_bo.json","lista":"frikiQuestions","indice":4,"original":"རེས་མོས་ཀྱིས་ཆང་ར་བའམ་ཕྱི་ཉིན་མགོ་ན་བའི་རྟགས་བཤད","propuesta":"རེས་མོས་ཀྱིས་ཆང་གིས་བཟི་བའམ་ཕྱི་ཉིན་ཆང་གི་རྗེས་འབྲས་ཀྱི་ནད་རྟགས་བཤད"},{"ruta":"ios/game_data_bo.json","lista":"frikiQuestions","indice":8,"original":"རེས་མོས་ཀྱིས་གྲགས་ཅན་གློག་བརྙན་ནམ་དྲ་ཚིགས་ནས་ཚིག་གྲགས་ཅན་བཤད","propuesta":"རེས་མོས་ཀྱིས་གྲགས་ཅན་གློག་བརྙན་ནམ་བརྙན་ཐུང་ནང་གི་ཚིག་གྲགས་ཅན་བཤད"}],"siguiente":["ios","frikiQuestions",16]}
+<!-- AUDIT-END -->
