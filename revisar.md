@@ -71,7 +71,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          219
+          339
         ]
       ]
     },
@@ -539,12 +539,236 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 216,
       "original": "٣ هۆکار بدە بۆ بردنەوەی گارسۆن یان گارسۆنەکە بۆ ماڵ",
       "propuesta": "٣ هۆکار بدە بۆ ئەوەی گارسۆنێک لەگەڵ خۆت ببەیتە ماڵەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "٣ هۆکار بدە بۆ بەشداریکردن لە reality show لەگەڵ پارتنەرەکەت",
+      "propuesta": "٣ هۆکار بدە بۆ بەشداریکردن لە بەرنامەیەکی تەلەفزیۆنیی ژیانی ڕاستەقینە لەگەڵ پارتنەرەکەت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "٣ هۆکار بدە بۆ پیشاندانی خۆت وەک سینگل لە reality show",
+      "propuesta": "٣ هۆکار بدە بۆ ئەوەی لە بەرنامەیەکی تەلەفزیۆنیی ژیانی ڕاستەقینەدا خۆت بە بێ پارتنەر نیشان بدەیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "٣ هۆکار بدە بۆ سێکس لەگەڵ باوکێک و کوڕە گەورەکەی",
+      "propuesta": "٣ هۆکار بدە بۆ سێکس لەگەڵ باوک و کوڕ، بەڵام نەک ڕۆحی پیرۆز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "٣ هۆکار بدە بۆ دووبارە قسەکردن لەگەڵ ex ـەکەت",
+      "propuesta": "٣ هۆکار بدە بۆ دووبارە قسەکردن لەگەڵ خۆشەویستی پێشووت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "٣ کاردانەوە بڵێ ئەگەر پارتنەرەکەت harness و dildo ـت پێبدات",
+      "propuesta": "٣ کاردانەوە بڵێ ئەگەر پارتنەرەکەت قایشێکی سێکسی کە ئەندامی نێرینەی دەستکردی پێوەیە پێبدات"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "٣ هۆکاری ڕاستەقینە بڵێ بۆ چوونە gym",
+      "propuesta": "٣ هۆکاری ڕاستەقینە بڵێ بۆ چوونە هۆڵی وەرزش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "٣ hobby ـی دەوڵەمەندان بڵێ",
+      "propuesta": "٣ حەز و خولیای دەوڵەمەندان بڵێ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "٣ app ـی پێویست بڵێ بۆ کەسێکی سینگل",
+      "propuesta": "٣ بەرنامەی مۆبایل بڵێ کە بۆ کەسێکی بێ پارتنەر پێویستن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "٣ شت بڵێ کە لە مەمکەکانی بەشداربووانی reality show ـێکی دڵداری ڕاستەقینەترن",
+      "propuesta": "٣ شت بڵێ کە لە مەمکەکانی بەشداربووانی بەرنامەیەکی تەلەفزیۆنیی دڵداری ڕاستەقینەترن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "٣ شت بڵێ کە لە کۆمارێکی تەنها سێ ڕۆژەش کورتتر دەخایەنن",
+      "propuesta": "٣ شت بڵێ کە لە هاوسەرگیرییە یەک ڕۆژەکانی کەسە بەناوبانگەکانیش کورتتر دەخایەنن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "٣ شت بڵێ کە کاتێک horny دەبیت دەیکەیت",
+      "propuesta": "٣ شت بڵێ کە کاتێک ئارەزووی سێکسیت زۆرە دەیکەیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "٣ شتی ڕۆژانە بڵێ کە هەیجانت دەکەن",
+      "propuesta": "٣ شتی ڕۆژانە بڵێ کە ئارەزووی سێکسیت هەڵدەچوێنن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "٣ پرسیار بڵێ کە لە sexologist دەپرسی",
+      "propuesta": "٣ پرسیار بڵێ کە لە پسپۆڕی کاروباری سێکسی دەپرسی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "٣ هۆکار بدە بۆ ئەوەی وێنەی پارتنەر و منداڵەکانت نەکەیتە wallpaper ـی مۆبایل",
+      "propuesta": "٣ هۆکار بدە بۆ ئەوەی وێنەی پارتنەر و منداڵەکانت نەکەیتە وێنەی پاشبنەمای مۆبایل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "٣ هۆکار بدە بۆ هەبوونی inflatable doll",
+      "propuesta": "٣ هۆکار بدە بۆ هەبوونی بووکەڵەیەکی سێکسی کە بە هەوا پڕ دەکرێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "٣ تایبەتمەندی بڵێ کە بۆ بوون بە porn actor/actress پێویستە",
+      "propuesta": "٣ تایبەتمەندی بڵێ کە بۆ بوون بە ئەکتەری فیلمی پۆرنۆ پێویستە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "٣ نیشانە بڵێ کە کەسی قسە لەگەڵت دەکات دەتەوێت لەگەڵت سێکس بکات",
+      "propuesta": "٣ نیشانە بڵێ کە کەسی قسە لەگەڵت دەکات دەیەوێت لەگەڵت سێکس بکات"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "٣ monthly subscription بڵێ کە لە ژیانتدا پێویستن",
+      "propuesta": "٣ بەشداریکردنی مانگانە بڵێ کە لە ژیانتدا پێویستن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "٣ ڕوونکردنەوە خەیاڵ بکە ئەگەر ئەندامی نێرینەت لە ناو قووطی jam دا بدۆزرێتەوە",
+      "propuesta": "٣ ڕوونکردنەوە خەیاڵ بکە ئەگەر ئەندامی نێرینەت لە ناو قووتووی مربادا بدۆزرێتەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "٣ prank ـی پیس خەیاڵ بکە بۆ roommate ـەکەت",
+      "propuesta": "٣ گاڵتەی دڕندانە خەیاڵ بکە بۆ هاوماڵەکەت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "٣ دۆخی خراپ و awkward لە دیتێکدا خەیاڵ بکە",
+      "propuesta": "٣ دۆخی شەرمەزارکەری زۆر لە دیدارێکی دڵداریدا خەیاڵ بکە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "٣ شت بڵێ کە لە string theory ڕوونکردنەوەیان قورس‌ترە",
+      "propuesta": "٣ شت بڵێ کە ڕوونکردنەوەیان لە تیۆری تەل قورس‌ترە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "٣ شت بڵێ کە لە بێدەنگی ناو lift awkward ـترن",
+      "propuesta": "٣ شت بڵێ کە لە بێدەنگی ناو ئاسانسیۆر ناخۆشترن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "٣ شت بڵێ کە لە public Wi-Fi هێواشترن",
+      "propuesta": "٣ شت بڵێ کە لە وایفای گشتی هێواشترن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "٣ talent ـی بێسوود بڵێ کە هەتە و پێی شانازی دەکەیت",
+      "propuesta": "٣ توانای بێسوود بڵێ کە هەتە و پێیان شانازی دەکەیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "٣ شوێن بڵێ کە دەتوانیت تەڕی بکەیت",
+      "propuesta": "٣ شوێن بڵێ کە دەتوانیت ئەندامی نێرینەت تێیدا تەڕ بکەیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "ناوی ٣ porn actor یان actress ـی ئێستا بڵێ",
+      "propuesta": "ناوی ٣ ئەکتەری ئێستای فیلمی پۆرنۆ بڵێ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "ناوی ٣ app بڵێ کە بەیانی بە شێوەی ئۆتۆماتیکی دەیکەیتەوە",
+      "propuesta": "ناوی ٣ بەرنامەی مۆبایل بڵێ کە بەیانی بە شێوەی خۆکار دەیکەیتەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "٣ ناوی نازناو بڵێ کە بە مەمکەکانت دەدەیت",
+      "propuesta": "٣ نازناو بڵێ کە بە مەمکەکانت دەدەیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "٣ سوودی golden shower بڵێ",
+      "propuesta": "٣ سوودی میزکردن بەسەر کەسێکدا لە کاتی سێکس بڵێ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "٣ شت بڵێ کە بە impulse کڕیوتە",
+      "propuesta": "٣ شت بڵێ کە لەناکاو و بەبێ بیرکردنەوە کڕیوتە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "٣ شت بڵێ کە لە reality show فێری دەبیت",
+      "propuesta": "٣ شت بڵێ کە لە بەرنامەی تەلەفزیۆنیی ژیانی ڕاستەقینە فێری دەبیت"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    220
+    340
   ]
 }
 <!-- AUDIT-END -->
