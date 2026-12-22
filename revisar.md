@@ -109,6 +109,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {
@@ -158,6 +170,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         [
           0,
           189
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
         ]
       ]
     }
@@ -20931,12 +20955,8412 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 189,
       "original": "Story fo invent: «Le Petit Chaperon rouge érotique». Joueurey ma suuban da ni haŋ wala manti",
       "propuesta": "Taariki fo taka: «Zanka kaŋ gonda fuula ciray – bakasiney». Ciyakey ma suuban da ni ga haŋ wala manti."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "nya",
+      "propuesta": "annoori"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "ize aru",
+      "propuesta": "bargalu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "kayne",
+      "propuesta": "beri beri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "kurnye",
+      "propuesta": "daŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "alboro",
+      "propuesta": "kumbakumba"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "boŋ",
+      "propuesta": "soboro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "hanga",
+      "propuesta": "gandafarkay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "me",
+      "propuesta": "alokoto"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "hinje",
+      "propuesta": "diana"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "kambe",
+      "propuesta": "aku"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "bine",
+      "propuesta": "bogobogo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "kuuru",
+      "propuesta": "birkibirki cece"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "hansi",
+      "propuesta": "burtakoy namaqua"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "haw",
+      "propuesta": "burtu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "hincin",
+      "propuesta": "daada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "farka",
+      "propuesta": "darfanda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "gorŋo",
+      "propuesta": "harikuna"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "gondi",
+      "propuesta": "hen-daw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "hamisa",
+      "propuesta": "nkaago"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "hari",
+      "propuesta": "taatagay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "wayno",
+      "propuesta": "kuuku"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "handariya",
+      "propuesta": "ankura"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "laabu",
+      "propuesta": "baou"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "tuuri",
+      "propuesta": "daame"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "saaji",
+      "propuesta": "gasama"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "hew",
+      "propuesta": "gazama"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "taasi",
+      "propuesta": "baŋa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "ŋwaari",
+      "propuesta": "bessa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "wa",
+      "propuesta": "birŋa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "buuru",
+      "propuesta": "buka"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "albasan",
+      "propuesta": "hamkardji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "ciiri",
+      "propuesta": "mari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "tira",
+      "propuesta": "bari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "guuru",
+      "propuesta": "haw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "nzarfu",
+      "propuesta": "tobay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "gaasu",
+      "propuesta": "zoŋo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "taabal",
+      "propuesta": "albasan"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "moota",
+      "propuesta": "alkama"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "kwaara",
+      "propuesta": "hayni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "habu",
+      "propuesta": "damsi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "windi beeri",
+      "propuesta": "dundu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "windi taji",
+      "propuesta": "roogo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "windi hanno",
+      "propuesta": "la"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "windi ciray",
+      "propuesta": "tomaati"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "boŋ beeri",
+      "propuesta": "tonko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "boŋ taji",
+      "propuesta": "banana"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "boŋ hanno",
+      "propuesta": "dabiina"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "boŋ ciray",
+      "propuesta": "leemu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "mo beeri",
+      "propuesta": "boosay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "mo taji",
+      "propuesta": "kaabay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "mo hanno",
+      "propuesta": "danga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "mo ciray",
+      "propuesta": "doonu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "hanga beeri",
+      "propuesta": "buuru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "hanga taji",
+      "propuesta": "ceceena"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "hanga hanno",
+      "propuesta": "maafay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "hanga ciray",
+      "propuesta": "dooso"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "niine beeri",
+      "propuesta": "gari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "niine taji",
+      "propuesta": "sukar"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "niine hanno",
+      "propuesta": "alcirkaaray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "niine ciray",
+      "propuesta": "hawray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "me beeri",
+      "propuesta": "hinako"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "me taji",
+      "propuesta": "cawandiko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "me hanno",
+      "propuesta": "butikkoy"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "me ciray",
+      "propuesta": "garaasa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "deene beeri",
+      "propuesta": "caakay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "deene taji",
+      "propuesta": "turuko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "deene hanno",
+      "propuesta": "darbayko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "deene ciray",
+      "propuesta": "gurjaykom"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "hinje beeri",
+      "propuesta": "hangankoy"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "hinje taji",
+      "propuesta": "gaabikom"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "hinje hanno",
+      "propuesta": "barkarko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "hinje ciray",
+      "propuesta": "garawkooni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "jinde beeri",
+      "propuesta": "alaatumi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "jinde taji",
+      "propuesta": "arme"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "jinde hanno",
+      "propuesta": "baaba"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "jinde ciray",
+      "propuesta": "beere"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "kambe beeri",
+      "propuesta": "hasay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "kambe taji",
+      "propuesta": "has'ize"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "kambe hanno",
+      "propuesta": "kaayi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "kambe ciray",
+      "propuesta": "hay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ce beeri",
+      "propuesta": "aru-hiiji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "ce taji",
+      "propuesta": "kurɲe"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "ce hanno",
+      "propuesta": "wargida"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "ce ciray",
+      "propuesta": "alboray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "gunde beeri",
+      "propuesta": "alboro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "gunde taji",
+      "propuesta": "hangasin"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "gunde hanno",
+      "propuesta": "coro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "gunde ciray",
+      "propuesta": "Irikoy"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "bine beeri",
+      "propuesta": "alzanna"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "bine taji",
+      "propuesta": "cimsi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "bine hanno",
+      "propuesta": "Mouloud"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "bine ciray",
+      "propuesta": "taabal"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "kuuru beeri",
+      "propuesta": "tita"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "kuuru taji",
+      "propuesta": "fu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "kuuru hanno",
+      "propuesta": "feema"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "kuuru ciray",
+      "propuesta": "taasa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "biri beeri",
+      "propuesta": "buutal"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "biri taji",
+      "propuesta": "cilla"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "biri hanno",
+      "propuesta": "fandu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "biri ciray",
+      "propuesta": "humburu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "curo beeri",
+      "propuesta": "adda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "curo taji",
+      "propuesta": "takuba"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "curo hanno",
+      "propuesta": "biraw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "curo ciray",
+      "propuesta": "harji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "hansi beeri",
+      "propuesta": "taaru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "hansi taji",
+      "propuesta": "bilibala"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "hansi hanno",
+      "propuesta": "gaari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "hansi ciray",
+      "propuesta": "beelo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "muusu beeri",
+      "propuesta": "abaara"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "muusu taji",
+      "propuesta": "teesam"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "muusu hanno",
+      "propuesta": "radiyo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "muusu ciray",
+      "propuesta": "foto"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "haw beeri",
+      "propuesta": "tira"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "haw taji",
+      "propuesta": "lettr"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "haw hanno",
+      "propuesta": "silli"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "haw ciray",
+      "propuesta": "bante"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "feeji beeri",
+      "propuesta": "fatala"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "feeji taji",
+      "propuesta": "diko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "feeji hanno",
+      "propuesta": "korbe"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "feeji ciray",
+      "propuesta": "turi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "hincin beeri",
+      "propuesta": "almeti"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "hincin taji",
+      "propuesta": "haabirji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "hincin hanno",
+      "propuesta": "daabirji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "hincin ciray",
+      "propuesta": "dagara"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "bari beeri",
+      "propuesta": "bundu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "bari taji",
+      "propuesta": "fareeje"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "bari hanno",
+      "propuesta": "bank"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "bari ciray",
+      "propuesta": "nzarfu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "farka beeri",
+      "propuesta": "riiba"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "farka taji",
+      "propuesta": "daymi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "farka hanno",
+      "propuesta": "duure"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "farka ciray",
+      "propuesta": "arzaka"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "yo beeri",
+      "propuesta": "asariya"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "yo taji",
+      "propuesta": "seeda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "yo hanno",
+      "propuesta": "kalimakoy"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "yo ciray",
+      "propuesta": "zaykoy"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "gorŋo beeri",
+      "propuesta": "kasu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "gorŋo taji",
+      "propuesta": "buuyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "gorŋo hanno",
+      "propuesta": "boŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "gorŋo ciray",
+      "propuesta": "kondo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "gondi beeri",
+      "propuesta": "hanga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "gondi taji",
+      "propuesta": "kambe"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "gondi hanno",
+      "propuesta": "kange"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "gondi ciray",
+      "propuesta": "ankoru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "soboro beeri",
+      "propuesta": "teeli"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "soboro taji",
+      "propuesta": "fata"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "soboro hanno",
+      "propuesta": "kaaji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "soboro ciray",
+      "propuesta": "fooru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "hamisa beeri",
+      "propuesta": "niisi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "hamisa taji",
+      "propuesta": "jombo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "hamisa hanno",
+      "propuesta": "balaawu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "hamisa ciray",
+      "propuesta": "sungari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "hari beeri",
+      "propuesta": "haray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "hari taji",
+      "propuesta": "farga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "hari hanno",
+      "propuesta": "birni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "hari ciray",
+      "propuesta": "fari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "isa beeri",
+      "propuesta": "bangu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "isa taji",
+      "propuesta": "jabu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "isa hanno",
+      "propuesta": "taasi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "isa ciray",
+      "propuesta": "handarayize"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "laabu beeri",
+      "propuesta": "kaydiya"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "laabu taji",
+      "propuesta": "ciini"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "laabu hanno",
+      "propuesta": "alaamisi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "laabu ciray",
+      "propuesta": "alhadi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "tondi beeri",
+      "propuesta": "attalaata"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "tondi taji",
+      "propuesta": "afrillu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "tondi hanno",
+      "propuesta": "disamba"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "tondi ciray",
+      "propuesta": "marsu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "tuuri beeri",
+      "propuesta": "satumba"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "tuuri taji",
+      "propuesta": "yuli"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "tuuri hanno",
+      "propuesta": "kaatibi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "tuuri ciray",
+      "propuesta": "sorro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "subu beeri",
+      "propuesta": "kaa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "subu taji",
+      "propuesta": "alaada"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "subu hanno",
+      "propuesta": "baakasinay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "subu ciray",
+      "propuesta": "cimi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "saaji beeri",
+      "propuesta": "ciinay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "saaji taji",
+      "propuesta": "jamburtaray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "saaji hanno",
+      "propuesta": "zankataray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "saaji ciray",
+      "propuesta": "yu-hamni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "fari beeri",
+      "propuesta": "hansi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "fari taji",
+      "propuesta": "goroŋo nya"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "fari hanno",
+      "propuesta": "hincin"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "fari ciray",
+      "propuesta": "yo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "beene beeri",
+      "propuesta": "zan"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "beene taji",
+      "propuesta": "fondey"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "beene hanno",
+      "propuesta": "kaaray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "beene ciray",
+      "propuesta": "fotoforo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "taasi beeri",
+      "propuesta": "kumbu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "taasi taji",
+      "propuesta": "waïtam"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "taasi hanno",
+      "propuesta": "haamo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "taasi ciray",
+      "propuesta": "boosu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "ŋwaari beeri",
+      "propuesta": "jeeni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "ŋwaari taji",
+      "propuesta": "dalbu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "ŋwaari hanno",
+      "propuesta": "duma"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ŋwaari ciray",
+      "propuesta": "wa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "hawru beeri",
+      "propuesta": "baaji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "hawru taji",
+      "propuesta": "ham"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "hawru hanno",
+      "propuesta": "bunga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "hawru ciray",
+      "propuesta": "gaway"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "hayni beeri",
+      "propuesta": "gaasu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "hayni taji",
+      "propuesta": "foobu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "hayni hanno",
+      "propuesta": "dungo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "hayni ciray",
+      "propuesta": "beene"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "dunguri beeri",
+      "propuesta": "handu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "dunguri taji",
+      "propuesta": "bi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "dunguri hanno",
+      "propuesta": "hargu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "dunguri ciray",
+      "propuesta": "gungu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "ham beeri",
+      "propuesta": "tondi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ham taji",
+      "propuesta": "daari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "ham hanno",
+      "propuesta": "kunta"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "ham ciray",
+      "propuesta": "haabu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "buuru beeri",
+      "propuesta": "sana"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "buuru taji",
+      "propuesta": "korfo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "buuru hanno",
+      "propuesta": "gata"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "buuru ciray",
+      "propuesta": "guuru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "wa beeri",
+      "propuesta": "butik"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "wa taji",
+      "propuesta": "bananto"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "wa hanno",
+      "propuesta": "soori"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "wa ciray",
+      "propuesta": "baanijaŋko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "ji beeri",
+      "propuesta": "jirbandi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "ji taji",
+      "propuesta": "doori"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "ji hanno",
+      "propuesta": "sungay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "ji ciray",
+      "propuesta": "biri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "leemu beeri",
+      "propuesta": "banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "leemu taji",
+      "propuesta": "caraw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "leemu hanno",
+      "propuesta": "kaabe"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "leemu ciray",
+      "propuesta": "gaanandi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "albasan beeri",
+      "propuesta": "alfa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "albasan taji",
+      "propuesta": "alaasar"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "albasan hanno",
+      "propuesta": "almaari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "albasan ciray",
+      "propuesta": "ganga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "tamaatu beeri",
+      "propuesta": "caw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "tamaatu taji",
+      "propuesta": "kalam"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "tamaatu hanno",
+      "propuesta": "jasare"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "tamaatu ciray",
+      "propuesta": "tuko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "ciiri beeri",
+      "propuesta": "ciiko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ciiri taji",
+      "propuesta": "alfari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "ciiri hanno",
+      "propuesta": "fansiko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "ciiri ciray",
+      "propuesta": "aabako"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "tonko beeri",
+      "propuesta": "mootokoy"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "tonko taji",
+      "propuesta": "cabeko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "tonko hanno",
+      "propuesta": "anniya"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "tonko ciray",
+      "propuesta": "boori"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "sukkar beeri",
+      "propuesta": "sara"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "sukkar taji",
+      "propuesta": "baanikom"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "sukkar hanno",
+      "propuesta": "saamo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "sukkar ciray",
+      "propuesta": "kaynayaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "fu beeri",
+      "propuesta": "hayyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "fu taji",
+      "propuesta": "tinay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "fu hanno",
+      "propuesta": "kiloo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "fu ciray",
+      "propuesta": "ba"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "tira beeri",
+      "propuesta": "bindi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "tira taji",
+      "propuesta": "jine"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "tira hanno",
+      "propuesta": "kosongu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "tira ciray",
+      "propuesta": "dunduyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "kalam beeri",
+      "propuesta": "fulanzamay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "kalam taji",
+      "propuesta": "yaamo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "kalam hanno",
+      "propuesta": "dumari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "kalam ciray",
+      "propuesta": "hawfunay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "taabal beeri",
+      "propuesta": "fattayaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "taabal taji",
+      "propuesta": "jaraw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "taabal hanno",
+      "propuesta": "kurne"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "taabal ciray",
+      "propuesta": "suuban"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "guuru beeri",
+      "propuesta": "diyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "guuru taji",
+      "propuesta": "susuduyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "guuru hanno",
+      "propuesta": "bambana"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "guuru ciray",
+      "propuesta": "dadabu beeri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "wura beeri",
+      "propuesta": "Mali"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "wura taji",
+      "propuesta": "franse"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "wura hanno",
+      "propuesta": "niizeeru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "wura ciray",
+      "propuesta": "tamataray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "nzarfu beeri",
+      "propuesta": "sobe"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "nzarfu taji",
+      "propuesta": "zunuubu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "nzarfu hanno",
+      "propuesta": "hasaraw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "nzarfu ciray",
+      "propuesta": "saŋiri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "nooru beeri",
+      "propuesta": "gurjay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "nooru taji",
+      "propuesta": "guri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "nooru hanno",
+      "propuesta": "yaafayaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "nooru ciray",
+      "propuesta": "boŋ-hamni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "taafe beeri",
+      "propuesta": "me beene"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "taafe taji",
+      "propuesta": "ce-ize"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "taafe hanno",
+      "propuesta": "ce-kondo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "taafe ciray",
+      "propuesta": "wayna funay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "bankaaray beeri",
+      "propuesta": "beene hari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "bankaaray taji",
+      "propuesta": "tondi guusu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "bankaaray hanno",
+      "propuesta": "guuru ciray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "bankaaray ciray",
+      "propuesta": "dabiina ɲa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "zaama beeri",
+      "propuesta": "bari-foolo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "zaama taji",
+      "propuesta": "bari tafa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "zaama hanno",
+      "propuesta": "haw ji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "zaama ciray",
+      "propuesta": "wayboro gundekoy"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "gaasu beeri",
+      "propuesta": "gunguri kwaaray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "gaasu taji",
+      "propuesta": "kuri margu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "gaasu hanno",
+      "propuesta": "kaayi alboro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "gaasu ciray",
+      "propuesta": "fu me"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "kusu beeri",
+      "propuesta": "taba guusu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "kusu taji",
+      "propuesta": "antanda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "kusu hanno",
+      "propuesta": "muusu beeri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "kusu ciray",
+      "propuesta": "yu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "baaba",
+      "propuesta": "dusu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "ize way",
+      "propuesta": "alpha tiow-tiow"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "beere",
+      "propuesta": "kollo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "wande",
+      "propuesta": "dadaara"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "wayboro",
+      "propuesta": "gani"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "mo",
+      "propuesta": "kaïdiya ize"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "niine",
+      "propuesta": "kondjandjé"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "deene",
+      "propuesta": "loulou"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "jinde",
+      "propuesta": "norizé"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "ce",
+      "propuesta": "sasa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "kuri",
+      "propuesta": "koysa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "biri",
+      "propuesta": "mekidimbo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "muusu",
+      "propuesta": "tantabal"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "feeji",
+      "propuesta": "kotikoti"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "bari",
+      "propuesta": "gabou"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "yo",
+      "propuesta": "kubu gorwa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "curo",
+      "propuesta": "haro-boŋ curo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "soboro",
+      "propuesta": "hendow"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "gunguri",
+      "propuesta": "waaliya"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "danji",
+      "propuesta": "toka"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "handu",
+      "propuesta": "gamagie"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "beene",
+      "propuesta": "tchimbiti"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "tondi",
+      "propuesta": "komni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "subu",
+      "propuesta": "danfane"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "fari",
+      "propuesta": "korboto"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "beene hari",
+      "propuesta": "kourkour"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "isa",
+      "propuesta": "ayu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "ham",
+      "propuesta": "jeeri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "yu",
+      "propuesta": "alade"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "hayni",
+      "propuesta": "himbouka"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "tamaatu",
+      "propuesta": "kunu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "sukkar",
+      "propuesta": "zibda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "kalam",
+      "propuesta": "farkay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "wura",
+      "propuesta": "feeji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "nooru",
+      "propuesta": "kuregé"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "kusu",
+      "propuesta": "kaabi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "zaama",
+      "propuesta": "tafarnuwa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "hi",
+      "propuesta": "sayir"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "fu",
+      "propuesta": "kolkoti"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "lokkol",
+      "propuesta": "dunguri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "windi kayna",
+      "propuesta": "kudaku"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "windi zeeno",
+      "propuesta": "abtanda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "windi laalo",
+      "propuesta": "salati"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "windi kwaaray",
+      "propuesta": "tata"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "boŋ kayna",
+      "propuesta": "ciita"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "boŋ zeeno",
+      "propuesta": "mangu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "boŋ laalo",
+      "propuesta": "reyzin"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "boŋ kwaaray",
+      "propuesta": "ko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "mo kayna",
+      "propuesta": "gooro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "mo zeeno",
+      "propuesta": "tokkay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "mo laalo",
+      "propuesta": "doosi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "mo kwaaray",
+      "propuesta": "kawi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "hanga kayna",
+      "propuesta": "maasa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "hanga zeeno",
+      "propuesta": "furkusu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "hanga laalo",
+      "propuesta": "foy"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "hanga kwaaray",
+      "propuesta": "maari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "niine kayna",
+      "propuesta": "doobu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "niine zeeno",
+      "propuesta": "ciiri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "niine laalo",
+      "propuesta": "curkusay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "niine kwaaray",
+      "propuesta": "buci"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "me kayna",
+      "propuesta": "faawako"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "me zeeno",
+      "propuesta": "cawko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "me laalo",
+      "propuesta": "dayko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "me kwaaray",
+      "propuesta": "zam"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "deene kayna",
+      "propuesta": "taalamko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "deene zeeno",
+      "propuesta": "wanzam"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "deene laalo",
+      "propuesta": "gaw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "deene kwaaray",
+      "propuesta": "zuruko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "hinje kayna",
+      "propuesta": "bonkooni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "hinje zeeno",
+      "propuesta": "lakkalkooni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "hinje laalo",
+      "propuesta": "noorukoni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "hinje kwaaray",
+      "propuesta": "noorujaŋko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "jinde kayna",
+      "propuesta": "zanka"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "jinde zeeno",
+      "propuesta": "wayme"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "jinde laalo",
+      "propuesta": "ɲa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "jinde kwaaray",
+      "propuesta": "kayne"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "kambe kayna",
+      "propuesta": "haway"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "kambe zeeno",
+      "propuesta": "anzuray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "kambe laalo",
+      "propuesta": "haama"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "kambe kwaaray",
+      "propuesta": "koda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ce kayna",
+      "propuesta": "wayhiiji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "ce zeeno",
+      "propuesta": "wande"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "ce laalo",
+      "propuesta": "wayce"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "ce kwaaray",
+      "propuesta": "konday"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "gunde kayna",
+      "propuesta": "wayboro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "gunde zeeno",
+      "propuesta": "goykasin"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "gunde laalo",
+      "propuesta": "gorokasin"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "gunde kwaaray",
+      "propuesta": "iblisi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "bine kayna",
+      "propuesta": "jahannama"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "bine zeeno",
+      "propuesta": "mehaw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "bine laalo",
+      "propuesta": "ŋwa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "bine kwaaray",
+      "propuesta": "karga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "kuuru kayna",
+      "propuesta": "furkange"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "kuuru zeeno",
+      "propuesta": "bambu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "kuuru laalo",
+      "propuesta": "kusu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "kuuru kwaaray",
+      "propuesta": "kawra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "biri kayna",
+      "propuesta": "foolo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "biri zeeno",
+      "propuesta": "sandurku"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "biri laalo",
+      "propuesta": "dandiji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "biri kwaaray",
+      "propuesta": "hinji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "curo kayna",
+      "propuesta": "deesi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "curo zeeno",
+      "propuesta": "yaaji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "curo laalo",
+      "propuesta": "hangaw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "curo kwaaray",
+      "propuesta": "darbu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "hansi kayna",
+      "propuesta": "birji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "hansi zeeno",
+      "propuesta": "torko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "hansi laalo",
+      "propuesta": "jinday"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "hansi kwaaray",
+      "propuesta": "mooto"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "muusu kayna",
+      "propuesta": "meele"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "muusu zeeno",
+      "propuesta": "konjiri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "muusu laalo",
+      "propuesta": "talfon"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "muusu kwaaray",
+      "propuesta": "himandi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "haw kayna",
+      "propuesta": "kaamuusu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "haw zeeno",
+      "propuesta": "hantum"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "haw laalo",
+      "propuesta": "gombo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "haw kwaaray",
+      "propuesta": "mudun"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "feeji kayna",
+      "propuesta": "fuula"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "feeji zeeno",
+      "propuesta": "kosaray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "feeji laalo",
+      "propuesta": "ɲaale"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "feeji kwaaray",
+      "propuesta": "ciraw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "hincin kayna",
+      "propuesta": "beele"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "hincin zeeno",
+      "propuesta": "fisi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "hincin laalo",
+      "propuesta": "fenetar"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "hincin kwaaray",
+      "propuesta": "kile"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "bari kayna",
+      "propuesta": "kwataku"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "bari zeeno",
+      "propuesta": "botogo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "bari laalo",
+      "propuesta": "biye"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "bari kwaaray",
+      "propuesta": "wura"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "farka kayna",
+      "propuesta": "garaw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "farka zeeno",
+      "propuesta": "hayci"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "farka laalo",
+      "propuesta": "tubu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "farka kwaaray",
+      "propuesta": "jaŋay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "yo kayna",
+      "propuesta": "ciiti"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "yo zeeno",
+      "propuesta": "kalima"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "yo laalo",
+      "propuesta": "zaykom"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "yo kwaaray",
+      "propuesta": "wiiko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "gorŋo kayna",
+      "propuesta": "tam"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "gorŋo zeeno",
+      "propuesta": "saaray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "gorŋo laalo",
+      "propuesta": "monduma"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "gorŋo kwaaray",
+      "propuesta": "sukutu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "gondi kayna",
+      "propuesta": "niine"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "gondi zeeno",
+      "propuesta": "ce"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "gondi laalo",
+      "propuesta": "jase"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "gondi kwaaray",
+      "propuesta": "tundu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "soboro kayna",
+      "propuesta": "haamay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "soboro zeeno",
+      "propuesta": "sunfay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "soboro laalo",
+      "propuesta": "londi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "soboro kwaaray",
+      "propuesta": "wayborotaray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "hamisa kayna",
+      "propuesta": "kaaruku"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "hamisa zeeno",
+      "propuesta": "hinni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "hamisa laalo",
+      "propuesta": "dooriize"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "hamisa kwaaray",
+      "propuesta": "konni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "hari kayna",
+      "propuesta": "jaw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "hari zeeno",
+      "propuesta": "dusungu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "hari laalo",
+      "propuesta": "kwaara"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "hari kwaaray",
+      "propuesta": "kali"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "isa kayna",
+      "propuesta": "isa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "isa zeeno",
+      "propuesta": "guusu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "isa laalo",
+      "propuesta": "bulungu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "isa kwaaray",
+      "propuesta": "wayno"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "laabu kayna",
+      "propuesta": "heemar"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "laabu zeeno",
+      "propuesta": "susubay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "laabu laalo",
+      "propuesta": "alarba"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "laabu kwaaray",
+      "propuesta": "asipti"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "tondi kayna",
+      "propuesta": "attini"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "tondi zeeno",
+      "propuesta": "agusta"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "tondi laalo",
+      "propuesta": "faberu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "tondi kwaaray",
+      "propuesta": "mayu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "tuuri kayna",
+      "propuesta": "oktoba"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "tuuri zeeno",
+      "propuesta": "yuni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "tuuri laalo",
+      "propuesta": "hinka"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "tuuri kwaaray",
+      "propuesta": "tonton"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "subu kayna",
+      "propuesta": "fay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "subu zeeno",
+      "propuesta": "da"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "subu laalo",
+      "propuesta": "corotaray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "subu kwaaray",
+      "propuesta": "tangari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "saaji kayna",
+      "propuesta": "miimanda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "saaji zeeno",
+      "propuesta": "goborotaray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "saaji laalo",
+      "propuesta": "zeenay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "saaji kwaaray",
+      "propuesta": "hawlondi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "fari kayna",
+      "propuesta": "muusu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "fari zeeno",
+      "propuesta": "goroŋgaari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "fari laalo",
+      "propuesta": "gaaru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "fari kwaaray",
+      "propuesta": "daasi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "beene kayna",
+      "propuesta": "handay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "beene zeeno",
+      "propuesta": "tuntungari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "beene laalo",
+      "propuesta": "youmaï"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "beene kwaaray",
+      "propuesta": "jingam"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "taasi kayna",
+      "propuesta": "noru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "taasi zeeno",
+      "propuesta": "firsa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "taasi laalo",
+      "propuesta": "mo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "taasi kwaaray",
+      "propuesta": "buunay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "ŋwaari kayna",
+      "propuesta": "kwaari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "ŋwaari zeeno",
+      "propuesta": "motto"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "ŋwaari laalo",
+      "propuesta": "du"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "ŋwaari kwaaray",
+      "propuesta": "hari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "hawru kayna",
+      "propuesta": "duvan"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "hawru zeeno",
+      "propuesta": "gunguri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "hawru laalo",
+      "propuesta": "bata"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "hawru kwaaray",
+      "propuesta": "hirrimi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "hayni kayna",
+      "propuesta": "gulla"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "hayni zeeno",
+      "propuesta": "kulba"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "hayni laalo",
+      "propuesta": "danji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "hayni kwaaray",
+      "propuesta": "buru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "dunguri kayna",
+      "propuesta": "sifiri sifiro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "dunguri zeeno",
+      "propuesta": "kubay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "dunguri laalo",
+      "propuesta": "korsol"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "dunguri kwaaray",
+      "propuesta": "teeku"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "ham kayna",
+      "propuesta": "gooru"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ham zeeno",
+      "propuesta": "hukum"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ham laalo",
+      "propuesta": "tangara"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ham kwaaray",
+      "propuesta": "tiisi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "buuru kayna",
+      "propuesta": "tayla"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "buuru zeeno",
+      "propuesta": "hiiri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "buuru laalo",
+      "propuesta": "kangay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "buuru kwaaray",
+      "propuesta": "falaw"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "wa kayna",
+      "propuesta": "habu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "wa zeeno",
+      "propuesta": "banako"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "wa laalo",
+      "propuesta": "koto"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "wa kwaaray",
+      "propuesta": "loktoro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "ji kayna",
+      "propuesta": "hindiri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "ji zeeno",
+      "propuesta": "margu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "ji laalo",
+      "propuesta": "mundi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "ji kwaaray",
+      "propuesta": "hamni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "leemu kayna",
+      "propuesta": "tanje"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "leemu zeeno",
+      "propuesta": "garbe"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "leemu laalo",
+      "propuesta": "jinde"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "leemu kwaaray",
+      "propuesta": "Hauka"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "albasan kayna",
+      "propuesta": "seeku"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "albasan zeeno",
+      "propuesta": "aluula"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "albasan laalo",
+      "propuesta": "alfazar"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "albasan kwaaray",
+      "propuesta": "dooni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "tamaatu kayna",
+      "propuesta": "ceeci"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "tamaatu zeeno",
+      "propuesta": "dawa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "tamaatu laalo",
+      "propuesta": "gaanuko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "tamaatu kwaaray",
+      "propuesta": "hãako"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ciiri kayna",
+      "propuesta": "hantumko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ciiri zeeno",
+      "propuesta": "sayko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "ciiri laalo",
+      "propuesta": "cinako"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "ciiri kwaaray",
+      "propuesta": "volontaire"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "tonko kayna",
+      "propuesta": "naaruko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "tonko zeeno",
+      "propuesta": "sasabandiko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "tonko laalo",
+      "propuesta": "gaara"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "tonko kwaaray",
+      "propuesta": "haawi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "sukkar kayna",
+      "propuesta": "humburkumay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "sukkar zeeno",
+      "propuesta": "cimiko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "sukkar laalo",
+      "propuesta": "meeriko"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "sukkar kwaaray",
+      "propuesta": "beeriyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "fu kayna",
+      "propuesta": "kayyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "fu zeeno",
+      "propuesta": "wargayaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "fu laalo",
+      "propuesta": "litre"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "fu kwaaray",
+      "propuesta": "cindi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "tira kayna",
+      "propuesta": "kay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "tira zeeno",
+      "propuesta": "yollo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "tira laalo",
+      "propuesta": "kaatiyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "tira kwaaray",
+      "propuesta": "funsuyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "kalam kayna",
+      "propuesta": "jirbi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "kalam zeeno",
+      "propuesta": "timmante"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "kalam laalo",
+      "propuesta": "dundumyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "kalam kwaaray",
+      "propuesta": "lakkalyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "taabal kayna",
+      "propuesta": "tooyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "taabal zeeno",
+      "propuesta": "jinay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "taabal laalo",
+      "propuesta": "saaye"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "taabal kwaaray",
+      "propuesta": "tammahã"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "guuru kayna",
+      "propuesta": "ceeciyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "guuru zeeno",
+      "propuesta": "jingar"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "guuru laalo",
+      "propuesta": "bine kuna"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "guuru kwaaray",
+      "propuesta": "dadabu kayna"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "wura kayna",
+      "propuesta": "Benin"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "wura zeeno",
+      "propuesta": "Ingilisi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "wura laalo",
+      "propuesta": "Ɲamay"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "wura kwaaray",
+      "propuesta": "koytaray"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "nzarfu kayna",
+      "propuesta": "sifa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "nzarfu zeeno",
+      "propuesta": "taali"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "nzarfu laalo",
+      "propuesta": "halaciyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "nzarfu kwaaray",
+      "propuesta": "tili"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "nooru kayna",
+      "propuesta": "wongu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "nooru zeeno",
+      "propuesta": "taalam"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "nooru laalo",
+      "propuesta": "sabayaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "nooru kwaaray",
+      "propuesta": "mo hamni"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "taafe kayna",
+      "propuesta": "me ganda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "taafe zeeno",
+      "propuesta": "kambe-ize"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "taafe laalo",
+      "propuesta": "kambe gollo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "taafe kwaaray",
+      "propuesta": "wayna kaŋyaŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "bankaaray kayna",
+      "propuesta": "fawra bena dunduyan"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "bankaaray zeeno",
+      "propuesta": "tondi beeri"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "bankaaray laalo",
+      "propuesta": "guuru say"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "bankaaray kwaaray",
+      "propuesta": "haabu ɲa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "zaama kayna",
+      "propuesta": "kaari-ka"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "zaama zeeno",
+      "propuesta": "yo nya"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "zaama laalo",
+      "propuesta": "damsi ji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "zaama kwaaray",
+      "propuesta": "hay taji"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "gaasu kayna",
+      "propuesta": "gunguri say"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "gaasu zeeno",
+      "propuesta": "kur-fondo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "gaasu laalo",
+      "propuesta": "kaayi wayboro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "gaasu kwaaray",
+      "propuesta": "daabule"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "kusu kayna",
+      "propuesta": "sigari"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "kusu zeeno",
+      "propuesta": "baza baza"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "kusu laalo",
+      "propuesta": "kooro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "kusu kwaaray",
+      "propuesta": "tigadigue"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "nya",
+      "propuesta": "annoori"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "ize aru",
+      "propuesta": "bargalu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "kayne",
+      "propuesta": "beri beri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "kurnye",
+      "propuesta": "daŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "alboro",
+      "propuesta": "kumbakumba"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "boŋ",
+      "propuesta": "soboro"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "hanga",
+      "propuesta": "gandafarkay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "me",
+      "propuesta": "alokoto"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "hinje",
+      "propuesta": "diana"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "kambe",
+      "propuesta": "aku"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "bine",
+      "propuesta": "bogobogo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "kuuru",
+      "propuesta": "birkibirki cece"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "hansi",
+      "propuesta": "burtakoy namaqua"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "haw",
+      "propuesta": "burtu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "hincin",
+      "propuesta": "daada"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "farka",
+      "propuesta": "darfanda"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "gorŋo",
+      "propuesta": "harikuna"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "gondi",
+      "propuesta": "hen-daw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "hamisa",
+      "propuesta": "nkaago"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "hari",
+      "propuesta": "taatagay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "wayno",
+      "propuesta": "kuuku"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "handariya",
+      "propuesta": "ankura"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "laabu",
+      "propuesta": "baou"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "tuuri",
+      "propuesta": "daame"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "saaji",
+      "propuesta": "gasama"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "hew",
+      "propuesta": "gazama"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "taasi",
+      "propuesta": "baŋa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "ŋwaari",
+      "propuesta": "bessa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "wa",
+      "propuesta": "birŋa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "buuru",
+      "propuesta": "buka"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "albasan",
+      "propuesta": "hamkardji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "ciiri",
+      "propuesta": "mari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "tira",
+      "propuesta": "bari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "guuru",
+      "propuesta": "haw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "nzarfu",
+      "propuesta": "tobay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "gaasu",
+      "propuesta": "zoŋo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "taabal",
+      "propuesta": "albasan"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "moota",
+      "propuesta": "alkama"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "kwaara",
+      "propuesta": "hayni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "habu",
+      "propuesta": "damsi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "windi beeri",
+      "propuesta": "dundu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "windi taji",
+      "propuesta": "roogo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "windi hanno",
+      "propuesta": "la"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "windi ciray",
+      "propuesta": "tomaati"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "boŋ beeri",
+      "propuesta": "tonko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "boŋ taji",
+      "propuesta": "banana"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "boŋ hanno",
+      "propuesta": "dabiina"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "boŋ ciray",
+      "propuesta": "leemu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "mo beeri",
+      "propuesta": "boosay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "mo taji",
+      "propuesta": "kaabay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "mo hanno",
+      "propuesta": "danga"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "mo ciray",
+      "propuesta": "doonu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "hanga beeri",
+      "propuesta": "buuru"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "hanga taji",
+      "propuesta": "ceceena"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "hanga hanno",
+      "propuesta": "maafay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "hanga ciray",
+      "propuesta": "dooso"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "niine beeri",
+      "propuesta": "gari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "niine taji",
+      "propuesta": "sukar"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "niine hanno",
+      "propuesta": "alcirkaaray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "niine ciray",
+      "propuesta": "hawray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "me beeri",
+      "propuesta": "hinako"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "me taji",
+      "propuesta": "cawandiko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "me hanno",
+      "propuesta": "butikkoy"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "me ciray",
+      "propuesta": "garaasa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "deene beeri",
+      "propuesta": "caakay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "deene taji",
+      "propuesta": "turuko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "deene hanno",
+      "propuesta": "darbayko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "deene ciray",
+      "propuesta": "gurjaykom"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "hinje beeri",
+      "propuesta": "hangankoy"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "hinje taji",
+      "propuesta": "gaabikom"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "hinje hanno",
+      "propuesta": "barkarko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "hinje ciray",
+      "propuesta": "garawkooni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "jinde beeri",
+      "propuesta": "alaatumi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "jinde taji",
+      "propuesta": "arme"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "jinde hanno",
+      "propuesta": "baaba"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "jinde ciray",
+      "propuesta": "beere"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "kambe beeri",
+      "propuesta": "hasay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "kambe taji",
+      "propuesta": "has'ize"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "kambe hanno",
+      "propuesta": "kaayi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "kambe ciray",
+      "propuesta": "hay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ce beeri",
+      "propuesta": "aru-hiiji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "ce taji",
+      "propuesta": "kurɲe"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "ce hanno",
+      "propuesta": "wargida"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "ce ciray",
+      "propuesta": "alboray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "gunde beeri",
+      "propuesta": "alboro"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "gunde taji",
+      "propuesta": "hangasin"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "gunde hanno",
+      "propuesta": "coro"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "gunde ciray",
+      "propuesta": "Irikoy"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "bine beeri",
+      "propuesta": "alzanna"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "bine taji",
+      "propuesta": "cimsi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "bine hanno",
+      "propuesta": "Mouloud"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "bine ciray",
+      "propuesta": "taabal"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "kuuru beeri",
+      "propuesta": "tita"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "kuuru taji",
+      "propuesta": "fu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "kuuru hanno",
+      "propuesta": "feema"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "kuuru ciray",
+      "propuesta": "taasa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "biri beeri",
+      "propuesta": "buutal"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "biri taji",
+      "propuesta": "cilla"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "biri hanno",
+      "propuesta": "fandu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "biri ciray",
+      "propuesta": "humburu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "curo beeri",
+      "propuesta": "adda"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "curo taji",
+      "propuesta": "takuba"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "curo hanno",
+      "propuesta": "biraw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "curo ciray",
+      "propuesta": "harji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "hansi beeri",
+      "propuesta": "taaru"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "hansi taji",
+      "propuesta": "bilibala"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "hansi hanno",
+      "propuesta": "gaari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "hansi ciray",
+      "propuesta": "beelo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "muusu beeri",
+      "propuesta": "abaara"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "muusu taji",
+      "propuesta": "teesam"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "muusu hanno",
+      "propuesta": "radiyo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "muusu ciray",
+      "propuesta": "foto"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "haw beeri",
+      "propuesta": "tira"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "haw taji",
+      "propuesta": "lettr"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "haw hanno",
+      "propuesta": "silli"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "haw ciray",
+      "propuesta": "bante"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "feeji beeri",
+      "propuesta": "fatala"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "feeji taji",
+      "propuesta": "diko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "feeji hanno",
+      "propuesta": "korbe"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "feeji ciray",
+      "propuesta": "turi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "hincin beeri",
+      "propuesta": "almeti"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "hincin taji",
+      "propuesta": "haabirji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "hincin hanno",
+      "propuesta": "daabirji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "hincin ciray",
+      "propuesta": "dagara"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "bari beeri",
+      "propuesta": "bundu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "bari taji",
+      "propuesta": "fareeje"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "bari hanno",
+      "propuesta": "bank"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "bari ciray",
+      "propuesta": "nzarfu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "farka beeri",
+      "propuesta": "riiba"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "farka taji",
+      "propuesta": "daymi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "farka hanno",
+      "propuesta": "duure"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "farka ciray",
+      "propuesta": "arzaka"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "yo beeri",
+      "propuesta": "asariya"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "yo taji",
+      "propuesta": "seeda"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "yo hanno",
+      "propuesta": "kalimakoy"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "yo ciray",
+      "propuesta": "zaykoy"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "gorŋo beeri",
+      "propuesta": "kasu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "gorŋo taji",
+      "propuesta": "buuyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "gorŋo hanno",
+      "propuesta": "boŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "gorŋo ciray",
+      "propuesta": "kondo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "gondi beeri",
+      "propuesta": "hanga"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "gondi taji",
+      "propuesta": "kambe"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "gondi hanno",
+      "propuesta": "kange"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "gondi ciray",
+      "propuesta": "ankoru"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "soboro beeri",
+      "propuesta": "teeli"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "soboro taji",
+      "propuesta": "fata"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "soboro hanno",
+      "propuesta": "kaaji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "soboro ciray",
+      "propuesta": "fooru"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "hamisa beeri",
+      "propuesta": "niisi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "hamisa taji",
+      "propuesta": "jombo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "hamisa hanno",
+      "propuesta": "balaawu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "hamisa ciray",
+      "propuesta": "sungari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "hari beeri",
+      "propuesta": "haray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "hari taji",
+      "propuesta": "farga"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "hari hanno",
+      "propuesta": "birni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "hari ciray",
+      "propuesta": "fari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "isa beeri",
+      "propuesta": "bangu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "isa taji",
+      "propuesta": "jabu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "isa hanno",
+      "propuesta": "taasi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "isa ciray",
+      "propuesta": "handarayize"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "laabu beeri",
+      "propuesta": "kaydiya"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "laabu taji",
+      "propuesta": "ciini"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "laabu hanno",
+      "propuesta": "alaamisi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "laabu ciray",
+      "propuesta": "alhadi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "tondi beeri",
+      "propuesta": "attalaata"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "tondi taji",
+      "propuesta": "afrillu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "tondi hanno",
+      "propuesta": "disamba"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "tondi ciray",
+      "propuesta": "marsu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "tuuri beeri",
+      "propuesta": "satumba"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "tuuri taji",
+      "propuesta": "yuli"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "tuuri hanno",
+      "propuesta": "kaatibi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "tuuri ciray",
+      "propuesta": "sorro"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "subu beeri",
+      "propuesta": "kaa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "subu taji",
+      "propuesta": "alaada"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "subu hanno",
+      "propuesta": "baakasinay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "subu ciray",
+      "propuesta": "cimi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "saaji beeri",
+      "propuesta": "ciinay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "saaji taji",
+      "propuesta": "jamburtaray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "saaji hanno",
+      "propuesta": "zankataray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "saaji ciray",
+      "propuesta": "yu-hamni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "fari beeri",
+      "propuesta": "hansi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "fari taji",
+      "propuesta": "goroŋo nya"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "fari hanno",
+      "propuesta": "hincin"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "fari ciray",
+      "propuesta": "yo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "beene beeri",
+      "propuesta": "zan"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "beene taji",
+      "propuesta": "fondey"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "beene hanno",
+      "propuesta": "kaaray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "beene ciray",
+      "propuesta": "fotoforo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "taasi beeri",
+      "propuesta": "kumbu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "taasi taji",
+      "propuesta": "waïtam"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "taasi hanno",
+      "propuesta": "haamo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "taasi ciray",
+      "propuesta": "boosu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "ŋwaari beeri",
+      "propuesta": "jeeni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "ŋwaari taji",
+      "propuesta": "dalbu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "ŋwaari hanno",
+      "propuesta": "duma"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ŋwaari ciray",
+      "propuesta": "wa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "hawru beeri",
+      "propuesta": "baaji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "hawru taji",
+      "propuesta": "ham"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "hawru hanno",
+      "propuesta": "bunga"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "hawru ciray",
+      "propuesta": "gaway"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "hayni beeri",
+      "propuesta": "gaasu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "hayni taji",
+      "propuesta": "foobu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "hayni hanno",
+      "propuesta": "dungo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "hayni ciray",
+      "propuesta": "beene"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "dunguri beeri",
+      "propuesta": "handu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "dunguri taji",
+      "propuesta": "bi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "dunguri hanno",
+      "propuesta": "hargu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "dunguri ciray",
+      "propuesta": "gungu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "ham beeri",
+      "propuesta": "tondi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ham taji",
+      "propuesta": "daari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "ham hanno",
+      "propuesta": "kunta"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "ham ciray",
+      "propuesta": "haabu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "buuru beeri",
+      "propuesta": "sana"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "buuru taji",
+      "propuesta": "korfo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "buuru hanno",
+      "propuesta": "gata"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "buuru ciray",
+      "propuesta": "guuru"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "wa beeri",
+      "propuesta": "butik"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "wa taji",
+      "propuesta": "bananto"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "wa hanno",
+      "propuesta": "soori"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "wa ciray",
+      "propuesta": "baanijaŋko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "ji beeri",
+      "propuesta": "jirbandi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "ji taji",
+      "propuesta": "doori"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "ji hanno",
+      "propuesta": "sungay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "ji ciray",
+      "propuesta": "biri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "leemu beeri",
+      "propuesta": "banda"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "leemu taji",
+      "propuesta": "caraw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "leemu hanno",
+      "propuesta": "kaabe"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "leemu ciray",
+      "propuesta": "gaanandi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "albasan beeri",
+      "propuesta": "alfa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "albasan taji",
+      "propuesta": "alaasar"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "albasan hanno",
+      "propuesta": "almaari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "albasan ciray",
+      "propuesta": "ganga"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "tamaatu beeri",
+      "propuesta": "caw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "tamaatu taji",
+      "propuesta": "kalam"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "tamaatu hanno",
+      "propuesta": "jasare"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "tamaatu ciray",
+      "propuesta": "tuko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "ciiri beeri",
+      "propuesta": "ciiko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ciiri taji",
+      "propuesta": "alfari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "ciiri hanno",
+      "propuesta": "fansiko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "ciiri ciray",
+      "propuesta": "aabako"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "tonko beeri",
+      "propuesta": "mootokoy"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "tonko taji",
+      "propuesta": "cabeko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "tonko hanno",
+      "propuesta": "anniya"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "tonko ciray",
+      "propuesta": "boori"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "sukkar beeri",
+      "propuesta": "sara"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "sukkar taji",
+      "propuesta": "baanikom"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "sukkar hanno",
+      "propuesta": "saamo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "sukkar ciray",
+      "propuesta": "kaynayaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "fu beeri",
+      "propuesta": "hayyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "fu taji",
+      "propuesta": "tinay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "fu hanno",
+      "propuesta": "kiloo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "fu ciray",
+      "propuesta": "ba"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "tira beeri",
+      "propuesta": "bindi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "tira taji",
+      "propuesta": "jine"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "tira hanno",
+      "propuesta": "kosongu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "tira ciray",
+      "propuesta": "dunduyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "kalam beeri",
+      "propuesta": "fulanzamay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "kalam taji",
+      "propuesta": "yaamo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "kalam hanno",
+      "propuesta": "dumari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "kalam ciray",
+      "propuesta": "hawfunay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "taabal beeri",
+      "propuesta": "fattayaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "taabal taji",
+      "propuesta": "jaraw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "taabal hanno",
+      "propuesta": "kurne"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "taabal ciray",
+      "propuesta": "suuban"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "guuru beeri",
+      "propuesta": "diyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "guuru taji",
+      "propuesta": "susuduyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "guuru hanno",
+      "propuesta": "bambana"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "guuru ciray",
+      "propuesta": "dadabu beeri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "wura beeri",
+      "propuesta": "Mali"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "wura taji",
+      "propuesta": "franse"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "wura hanno",
+      "propuesta": "niizeeru"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "wura ciray",
+      "propuesta": "tamataray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "nzarfu beeri",
+      "propuesta": "sobe"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "nzarfu taji",
+      "propuesta": "zunuubu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "nzarfu hanno",
+      "propuesta": "hasaraw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "nzarfu ciray",
+      "propuesta": "saŋiri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "nooru beeri",
+      "propuesta": "gurjay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "nooru taji",
+      "propuesta": "guri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "nooru hanno",
+      "propuesta": "yaafayaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "nooru ciray",
+      "propuesta": "boŋ-hamni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "taafe beeri",
+      "propuesta": "me beene"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "taafe taji",
+      "propuesta": "ce-ize"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "taafe hanno",
+      "propuesta": "ce-kondo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "taafe ciray",
+      "propuesta": "wayna funay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "bankaaray beeri",
+      "propuesta": "beene hari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "bankaaray taji",
+      "propuesta": "tondi guusu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "bankaaray hanno",
+      "propuesta": "guuru ciray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "bankaaray ciray",
+      "propuesta": "dabiina ɲa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "zaama beeri",
+      "propuesta": "bari-foolo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "zaama taji",
+      "propuesta": "bari tafa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "zaama hanno",
+      "propuesta": "haw ji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "zaama ciray",
+      "propuesta": "wayboro gundekoy"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "gaasu beeri",
+      "propuesta": "gunguri kwaaray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "gaasu taji",
+      "propuesta": "kuri margu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "gaasu hanno",
+      "propuesta": "kaayi alboro"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "gaasu ciray",
+      "propuesta": "fu me"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "kusu beeri",
+      "propuesta": "taba guusu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "kusu taji",
+      "propuesta": "antanda"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "kusu hanno",
+      "propuesta": "muusu beeri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "kusu ciray",
+      "propuesta": "yu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "baaba",
+      "propuesta": "dusu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "ize way",
+      "propuesta": "alpha tiow-tiow"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "beere",
+      "propuesta": "kollo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "wande",
+      "propuesta": "dadaara"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "wayboro",
+      "propuesta": "gani"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "mo",
+      "propuesta": "kaïdiya ize"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "niine",
+      "propuesta": "kondjandjé"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "deene",
+      "propuesta": "loulou"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "jinde",
+      "propuesta": "norizé"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "ce",
+      "propuesta": "sasa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "kuri",
+      "propuesta": "koysa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "biri",
+      "propuesta": "mekidimbo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "muusu",
+      "propuesta": "tantabal"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "feeji",
+      "propuesta": "kotikoti"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "bari",
+      "propuesta": "gabou"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "yo",
+      "propuesta": "kubu gorwa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "curo",
+      "propuesta": "haro-boŋ curo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "soboro",
+      "propuesta": "hendow"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "gunguri",
+      "propuesta": "waaliya"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "danji",
+      "propuesta": "toka"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "handu",
+      "propuesta": "gamagie"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "beene",
+      "propuesta": "tchimbiti"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "tondi",
+      "propuesta": "komni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "subu",
+      "propuesta": "danfane"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "fari",
+      "propuesta": "korboto"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "beene hari",
+      "propuesta": "kourkour"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "isa",
+      "propuesta": "ayu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "ham",
+      "propuesta": "jeeri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "yu",
+      "propuesta": "alade"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "hayni",
+      "propuesta": "himbouka"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "tamaatu",
+      "propuesta": "kunu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "sukkar",
+      "propuesta": "zibda"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "kalam",
+      "propuesta": "farkay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "wura",
+      "propuesta": "feeji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "nooru",
+      "propuesta": "kuregé"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "kusu",
+      "propuesta": "kaabi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "zaama",
+      "propuesta": "tafarnuwa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "hi",
+      "propuesta": "sayir"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "fu",
+      "propuesta": "kolkoti"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "lokkol",
+      "propuesta": "dunguri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "windi kayna",
+      "propuesta": "kudaku"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "windi zeeno",
+      "propuesta": "abtanda"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "windi laalo",
+      "propuesta": "salati"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "windi kwaaray",
+      "propuesta": "tata"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "boŋ kayna",
+      "propuesta": "ciita"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "boŋ zeeno",
+      "propuesta": "mangu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "boŋ laalo",
+      "propuesta": "reyzin"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "boŋ kwaaray",
+      "propuesta": "ko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "mo kayna",
+      "propuesta": "gooro"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "mo zeeno",
+      "propuesta": "tokkay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "mo laalo",
+      "propuesta": "doosi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "mo kwaaray",
+      "propuesta": "kawi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "hanga kayna",
+      "propuesta": "maasa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "hanga zeeno",
+      "propuesta": "furkusu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "hanga laalo",
+      "propuesta": "foy"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "hanga kwaaray",
+      "propuesta": "maari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "niine kayna",
+      "propuesta": "doobu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "niine zeeno",
+      "propuesta": "ciiri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "niine laalo",
+      "propuesta": "curkusay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "niine kwaaray",
+      "propuesta": "buci"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "me kayna",
+      "propuesta": "faawako"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "me zeeno",
+      "propuesta": "cawko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "me laalo",
+      "propuesta": "dayko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "me kwaaray",
+      "propuesta": "zam"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "deene kayna",
+      "propuesta": "taalamko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "deene zeeno",
+      "propuesta": "wanzam"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "deene laalo",
+      "propuesta": "gaw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "deene kwaaray",
+      "propuesta": "zuruko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "hinje kayna",
+      "propuesta": "bonkooni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "hinje zeeno",
+      "propuesta": "lakkalkooni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "hinje laalo",
+      "propuesta": "noorukoni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "hinje kwaaray",
+      "propuesta": "noorujaŋko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "jinde kayna",
+      "propuesta": "zanka"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "jinde zeeno",
+      "propuesta": "wayme"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "jinde laalo",
+      "propuesta": "ɲa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "jinde kwaaray",
+      "propuesta": "kayne"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "kambe kayna",
+      "propuesta": "haway"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "kambe zeeno",
+      "propuesta": "anzuray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "kambe laalo",
+      "propuesta": "haama"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "kambe kwaaray",
+      "propuesta": "koda"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ce kayna",
+      "propuesta": "wayhiiji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "ce zeeno",
+      "propuesta": "wande"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "ce laalo",
+      "propuesta": "wayce"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "ce kwaaray",
+      "propuesta": "konday"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "gunde kayna",
+      "propuesta": "wayboro"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "gunde zeeno",
+      "propuesta": "goykasin"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "gunde laalo",
+      "propuesta": "gorokasin"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "gunde kwaaray",
+      "propuesta": "iblisi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "bine kayna",
+      "propuesta": "jahannama"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "bine zeeno",
+      "propuesta": "mehaw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "bine laalo",
+      "propuesta": "ŋwa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "bine kwaaray",
+      "propuesta": "karga"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "kuuru kayna",
+      "propuesta": "furkange"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "kuuru zeeno",
+      "propuesta": "bambu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "kuuru laalo",
+      "propuesta": "kusu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "kuuru kwaaray",
+      "propuesta": "kawra"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "biri kayna",
+      "propuesta": "foolo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "biri zeeno",
+      "propuesta": "sandurku"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "biri laalo",
+      "propuesta": "dandiji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "biri kwaaray",
+      "propuesta": "hinji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "curo kayna",
+      "propuesta": "deesi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "curo zeeno",
+      "propuesta": "yaaji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "curo laalo",
+      "propuesta": "hangaw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "curo kwaaray",
+      "propuesta": "darbu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "hansi kayna",
+      "propuesta": "birji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "hansi zeeno",
+      "propuesta": "torko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "hansi laalo",
+      "propuesta": "jinday"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "hansi kwaaray",
+      "propuesta": "mooto"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "muusu kayna",
+      "propuesta": "meele"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "muusu zeeno",
+      "propuesta": "konjiri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "muusu laalo",
+      "propuesta": "talfon"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "muusu kwaaray",
+      "propuesta": "himandi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "haw kayna",
+      "propuesta": "kaamuusu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "haw zeeno",
+      "propuesta": "hantum"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "haw laalo",
+      "propuesta": "gombo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "haw kwaaray",
+      "propuesta": "mudun"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "feeji kayna",
+      "propuesta": "fuula"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "feeji zeeno",
+      "propuesta": "kosaray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "feeji laalo",
+      "propuesta": "ɲaale"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "feeji kwaaray",
+      "propuesta": "ciraw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "hincin kayna",
+      "propuesta": "beele"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "hincin zeeno",
+      "propuesta": "fisi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "hincin laalo",
+      "propuesta": "fenetar"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "hincin kwaaray",
+      "propuesta": "kile"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "bari kayna",
+      "propuesta": "kwataku"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "bari zeeno",
+      "propuesta": "botogo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "bari laalo",
+      "propuesta": "biye"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "bari kwaaray",
+      "propuesta": "wura"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "farka kayna",
+      "propuesta": "garaw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "farka zeeno",
+      "propuesta": "hayci"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "farka laalo",
+      "propuesta": "tubu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "farka kwaaray",
+      "propuesta": "jaŋay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "yo kayna",
+      "propuesta": "ciiti"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "yo zeeno",
+      "propuesta": "kalima"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "yo laalo",
+      "propuesta": "zaykom"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "yo kwaaray",
+      "propuesta": "wiiko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "gorŋo kayna",
+      "propuesta": "tam"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "gorŋo zeeno",
+      "propuesta": "saaray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "gorŋo laalo",
+      "propuesta": "monduma"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "gorŋo kwaaray",
+      "propuesta": "sukutu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "gondi kayna",
+      "propuesta": "niine"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "gondi zeeno",
+      "propuesta": "ce"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "gondi laalo",
+      "propuesta": "jase"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "gondi kwaaray",
+      "propuesta": "tundu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "soboro kayna",
+      "propuesta": "haamay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "soboro zeeno",
+      "propuesta": "sunfay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "soboro laalo",
+      "propuesta": "londi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "soboro kwaaray",
+      "propuesta": "wayborotaray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "hamisa kayna",
+      "propuesta": "kaaruku"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "hamisa zeeno",
+      "propuesta": "hinni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "hamisa laalo",
+      "propuesta": "dooriize"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "hamisa kwaaray",
+      "propuesta": "konni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "hari kayna",
+      "propuesta": "jaw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "hari zeeno",
+      "propuesta": "dusungu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "hari laalo",
+      "propuesta": "kwaara"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "hari kwaaray",
+      "propuesta": "kali"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "isa kayna",
+      "propuesta": "isa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "isa zeeno",
+      "propuesta": "guusu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "isa laalo",
+      "propuesta": "bulungu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "isa kwaaray",
+      "propuesta": "wayno"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "laabu kayna",
+      "propuesta": "heemar"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "laabu zeeno",
+      "propuesta": "susubay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "laabu laalo",
+      "propuesta": "alarba"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "laabu kwaaray",
+      "propuesta": "asipti"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "tondi kayna",
+      "propuesta": "attini"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "tondi zeeno",
+      "propuesta": "agusta"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "tondi laalo",
+      "propuesta": "faberu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "tondi kwaaray",
+      "propuesta": "mayu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "tuuri kayna",
+      "propuesta": "oktoba"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "tuuri zeeno",
+      "propuesta": "yuni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "tuuri laalo",
+      "propuesta": "hinka"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "tuuri kwaaray",
+      "propuesta": "tonton"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "subu kayna",
+      "propuesta": "fay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "subu zeeno",
+      "propuesta": "da"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "subu laalo",
+      "propuesta": "corotaray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "subu kwaaray",
+      "propuesta": "tangari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "saaji kayna",
+      "propuesta": "miimanda"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "saaji zeeno",
+      "propuesta": "goborotaray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "saaji laalo",
+      "propuesta": "zeenay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "saaji kwaaray",
+      "propuesta": "hawlondi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "fari kayna",
+      "propuesta": "muusu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "fari zeeno",
+      "propuesta": "goroŋgaari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "fari laalo",
+      "propuesta": "gaaru"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "fari kwaaray",
+      "propuesta": "daasi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "beene kayna",
+      "propuesta": "handay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "beene zeeno",
+      "propuesta": "tuntungari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "beene laalo",
+      "propuesta": "youmaï"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "beene kwaaray",
+      "propuesta": "jingam"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "taasi kayna",
+      "propuesta": "noru"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "taasi zeeno",
+      "propuesta": "firsa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "taasi laalo",
+      "propuesta": "mo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "taasi kwaaray",
+      "propuesta": "buunay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "ŋwaari kayna",
+      "propuesta": "kwaari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "ŋwaari zeeno",
+      "propuesta": "motto"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "ŋwaari laalo",
+      "propuesta": "du"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "ŋwaari kwaaray",
+      "propuesta": "hari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "hawru kayna",
+      "propuesta": "duvan"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "hawru zeeno",
+      "propuesta": "gunguri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "hawru laalo",
+      "propuesta": "bata"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "hawru kwaaray",
+      "propuesta": "hirrimi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "hayni kayna",
+      "propuesta": "gulla"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "hayni zeeno",
+      "propuesta": "kulba"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "hayni laalo",
+      "propuesta": "danji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "hayni kwaaray",
+      "propuesta": "buru"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "dunguri kayna",
+      "propuesta": "sifiri sifiro"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "dunguri zeeno",
+      "propuesta": "kubay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "dunguri laalo",
+      "propuesta": "korsol"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "dunguri kwaaray",
+      "propuesta": "teeku"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "ham kayna",
+      "propuesta": "gooru"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ham zeeno",
+      "propuesta": "hukum"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ham laalo",
+      "propuesta": "tangara"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ham kwaaray",
+      "propuesta": "tiisi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "buuru kayna",
+      "propuesta": "tayla"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "buuru zeeno",
+      "propuesta": "hiiri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "buuru laalo",
+      "propuesta": "kangay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "buuru kwaaray",
+      "propuesta": "falaw"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "wa kayna",
+      "propuesta": "habu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "wa zeeno",
+      "propuesta": "banako"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "wa laalo",
+      "propuesta": "koto"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "wa kwaaray",
+      "propuesta": "loktoro"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "ji kayna",
+      "propuesta": "hindiri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "ji zeeno",
+      "propuesta": "margu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "ji laalo",
+      "propuesta": "mundi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "ji kwaaray",
+      "propuesta": "hamni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "leemu kayna",
+      "propuesta": "tanje"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "leemu zeeno",
+      "propuesta": "garbe"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "leemu laalo",
+      "propuesta": "jinde"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "leemu kwaaray",
+      "propuesta": "Hauka"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "albasan kayna",
+      "propuesta": "seeku"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "albasan zeeno",
+      "propuesta": "aluula"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "albasan laalo",
+      "propuesta": "alfazar"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "albasan kwaaray",
+      "propuesta": "dooni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "tamaatu kayna",
+      "propuesta": "ceeci"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "tamaatu zeeno",
+      "propuesta": "dawa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "tamaatu laalo",
+      "propuesta": "gaanuko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "tamaatu kwaaray",
+      "propuesta": "hãako"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ciiri kayna",
+      "propuesta": "hantumko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ciiri zeeno",
+      "propuesta": "sayko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "ciiri laalo",
+      "propuesta": "cinako"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "ciiri kwaaray",
+      "propuesta": "volontaire"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "tonko kayna",
+      "propuesta": "naaruko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "tonko zeeno",
+      "propuesta": "sasabandiko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "tonko laalo",
+      "propuesta": "gaara"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "tonko kwaaray",
+      "propuesta": "haawi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "sukkar kayna",
+      "propuesta": "humburkumay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "sukkar zeeno",
+      "propuesta": "cimiko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "sukkar laalo",
+      "propuesta": "meeriko"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "sukkar kwaaray",
+      "propuesta": "beeriyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "fu kayna",
+      "propuesta": "kayyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "fu zeeno",
+      "propuesta": "wargayaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "fu laalo",
+      "propuesta": "litre"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "fu kwaaray",
+      "propuesta": "cindi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "tira kayna",
+      "propuesta": "kay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "tira zeeno",
+      "propuesta": "yollo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "tira laalo",
+      "propuesta": "kaatiyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "tira kwaaray",
+      "propuesta": "funsuyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "kalam kayna",
+      "propuesta": "jirbi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "kalam zeeno",
+      "propuesta": "timmante"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "kalam laalo",
+      "propuesta": "dundumyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "kalam kwaaray",
+      "propuesta": "lakkalyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "taabal kayna",
+      "propuesta": "tooyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "taabal zeeno",
+      "propuesta": "jinay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "taabal laalo",
+      "propuesta": "saaye"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "taabal kwaaray",
+      "propuesta": "tammahã"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "guuru kayna",
+      "propuesta": "ceeciyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "guuru zeeno",
+      "propuesta": "jingar"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "guuru laalo",
+      "propuesta": "bine kuna"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "guuru kwaaray",
+      "propuesta": "dadabu kayna"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "wura kayna",
+      "propuesta": "Benin"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "wura zeeno",
+      "propuesta": "Ingilisi"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "wura laalo",
+      "propuesta": "Ɲamay"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "wura kwaaray",
+      "propuesta": "koytaray"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "nzarfu kayna",
+      "propuesta": "sifa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "nzarfu zeeno",
+      "propuesta": "taali"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "nzarfu laalo",
+      "propuesta": "halaciyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "nzarfu kwaaray",
+      "propuesta": "tili"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "nooru kayna",
+      "propuesta": "wongu"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "nooru zeeno",
+      "propuesta": "taalam"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "nooru laalo",
+      "propuesta": "sabayaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "nooru kwaaray",
+      "propuesta": "mo hamni"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "taafe kayna",
+      "propuesta": "me ganda"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "taafe zeeno",
+      "propuesta": "kambe-ize"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "taafe laalo",
+      "propuesta": "kambe gollo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "taafe kwaaray",
+      "propuesta": "wayna kaŋyaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "bankaaray kayna",
+      "propuesta": "fawra bena dunduyan"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "bankaaray zeeno",
+      "propuesta": "tondi beeri"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "bankaaray laalo",
+      "propuesta": "guuru say"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "bankaaray kwaaray",
+      "propuesta": "haabu ɲa"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "zaama kayna",
+      "propuesta": "kaari-ka"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "zaama zeeno",
+      "propuesta": "yo nya"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "zaama laalo",
+      "propuesta": "damsi ji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "zaama kwaaray",
+      "propuesta": "hay taji"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "gaasu kayna",
+      "propuesta": "gunguri say"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "gaasu zeeno",
+      "propuesta": "kur-fondo"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "gaasu laalo",
+      "propuesta": "kaayi wayboro"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "gaasu kwaaray",
+      "propuesta": "daabule"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "kusu kayna",
+      "propuesta": "sigari"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "kusu zeeno",
+      "propuesta": "baza baza"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "kusu laalo",
+      "propuesta": "kooro"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "kusu kwaaray",
+      "propuesta": "tigadigue"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
-    0
+    "non_ios",
+    "frikiQuestions",
+    22
   ]
 }
 <!-- AUDIT-END -->
