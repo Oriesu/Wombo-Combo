@@ -89,7 +89,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          99
+          179
         ]
       ]
     },
@@ -1929,12 +1929,229 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "ئەگەر porn star بوویت stage name ـت چی دەبوو؟",
       "propuesta": "ئەگەر ئەکتەری فیلمی پۆرنۆ بوویت ناوی هونەریت چی دەبوو؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "شەرمەزارترین شت کە دەکرێت لە history ـەکەت بدۆزرێتەوە چییە؟",
+      "propuesta": "شەرمەزارترین شت کە لە مێژووی گەڕانەکانت لە ئینتەرنێت دەیدۆزینەوە چییە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "چی زۆرترین هەیجانت دەکات؟",
+      "propuesta": "چی زۆرترین ئارەزووی سێکسیت هەڵدەچوێنێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "دوا شت کە لە مۆبایلەکەت search ـت کرد چی بوو؟",
+      "propuesta": "دوا شت کە لە مۆبایلەکەت بەدوایدا گەڕایت چی بوو؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "ئەگەر بزانیت دراوسێی بەرامبەرت هەموو شەو چاودێریت دەکات چی دەکەیت؟",
+      "propuesta": "ئەگەر بزانیت دراوسێی بەرامبەرت هەموو شەو بە نهێنی سەیرت دەکات چی دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "ئەگەر vibrator ـێک لەسەر مێزی تەنیشت جێگای دایکت ببینیت چی دەکەیت؟",
+      "propuesta": "ئەگەر ئامێری لەرزێنەری سێکسی لەسەر مێزی تەنیشت جێگای دایکت ببینیت چی دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "ئەگەر nude ـێک بە هەڵە بۆ گرووپی پۆل/کار بنێریت و نەتوانیت بیسڕیتەوە چی دەکەیت؟",
+      "propuesta": "ئەگەر وێنەیەکی ڕووتی خۆت بە هەڵە بۆ گرووپی پۆل یان کار بنێریت و نەتوانیت بیسڕیتەوە چی دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "ئەگەر پارتنەری برا یان خوشکت flirt ـت لەگەڵ بکات چی دەکەیت؟",
+      "propuesta": "ئەگەر پارتنەری برا یان خوشکت هەوڵی دڵبردنت بدات چی دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "ئەگەر پێت بڵێن triplet ـت دەبێت چی دەکەیت؟",
+      "propuesta": "ئەگەر پێت بڵێن سێوانەت دەبێت چی دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "ئەگەر بزانیت بەبێ زانین لەگەڵ cousin ـی پلەی دووت سێکست کردووە چی دەکەیت؟",
+      "propuesta": "ئەگەر بزانیت بەبێ زانین لەگەڵ خزمێکت سێکست کردووە کە باپیر یان داپیرەکانتان برا و خوشکن، چی دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "ئەگەر dream job ـت لە شوێنێکی زۆر دوور پێشکەش بکرێت و دەبێت هەموو شت جێبهێڵیت چی دەکەیت؟",
+      "propuesta": "ئەگەر کاری خەونەکانت لە شوێنێکی زۆر دوور پێشکەش بکرێت و دەبێت هەموو شت جێبهێڵیت چی دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "ئەگەر ٥ هەزار دۆلارت پێبدەن بۆ striptease لەبەردەم ١٠٠ کەس چی دەکەیت؟",
+      "propuesta": "ئەگەر ٥ هەزار دۆلارت پێبدەن بۆ ڕقصکردن و داکەندنی جل لەبەردەم ١٠٠ کەس چی دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "ئەگەر پارتنەرەکەت داوات لێبکات ناوی tattoo بکەیت چی دەکەیت؟",
+      "propuesta": "ئەگەر پارتنەرەکەت داوات لێبکات ناوی لەسەر پێستت تاتوو بکەیت چی دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "ئەگەر لە یەکەم سەردانی ماڵی in-laws توالێتەکە block بکەیت چی دەکەیت؟",
+      "propuesta": "ئەگەر لە یەکەم سەردانی ماڵی خەسوو و باوکسووت توالێتەکە بگریت چی دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "کام یاریزان دەبێت لە zoo قوفڵ بکرێت؟",
+      "propuesta": "کام یاریزان دەبێت لە باخچەی ئاژەڵان قوفڵ بکرێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "کام بەشی جەستە زۆرترین هەیجانت دەکات؟",
+      "propuesta": "کام بەشی جەستە زۆرترین ئارەزووی سێکسیت هەڵدەچوێنێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "بۆ ڕزگارکردنی هەمووان کام کەس لێرە sacrifice دەکەیت؟",
+      "propuesta": "بۆ ڕزگارکردنی هەمووان کام کەس لێرە دەکەیتە قوربانی؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "ڕات دەربارەی threesome چییە؟",
+      "propuesta": "ڕات دەربارەی سێکسی سێ کەسی چییە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "پێت وایە ---- کامیان هەڵدەبژێرێت: هەر ڕستەیەک بە جنێو کۆتایی پێبهێنێت یان دوای هەر ڕستەیەک burp بکات؟",
+      "propuesta": "پێت وایە ---- کامیان هەڵدەبژێرێت: هەر ڕستەیەک بە جنێو کۆتایی پێبهێنێت یان دوای هەر ڕستەیەک ئاڕووشەیەک بکات؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "کام superpower هەڵدەبژێریت؟",
+      "propuesta": "کام توانایەکی سەروو سروشتی هەڵدەبژێریت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "لە گرووپەکە کێ زیرەکترینە، کێ hot ـترینە و کێ خەندەدارترینە؟",
+      "propuesta": "لە گرووپەکە کێ زیرەکترینە، کێ جوانترینە و کێ خەندەدارترینە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "ئەگەر بتوانیت هەر ئاژەڵێک بکەیتە pet، کامیان و بۆچی؟",
+      "propuesta": "ئەگەر بتوانیت هەر ئاژەڵێک لە ماڵەوە بەخێو بکەیت، کامیان و بۆچی؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "ئەگەر بتوانیت لەگەڵ هەر celebrity ـێک سێکس بکەیت، کێ؟",
+      "propuesta": "ئەگەر بتوانیت لەگەڵ هەر کەسێکی بەناوبانگ سێکس بکەیت، کێ؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "ئەگەر ex ـەکەت پۆرن بکات، دەیبینیت؟",
+      "propuesta": "ئەگەر خۆشەویستی پێشووت فیلمی پۆرنۆ دروست بکات، دەیبینیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "ئەگەر ناچار بیت بەبێ یەکێک لە پێنج هەستەکان بژیت، کامیان sacrifice دەکەیت؟",
+      "propuesta": "ئەگەر ناچار بیت بەبێ یەکێک لە پێنج هەستەکان بژیت، کامیان هەڵدەبژێریت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "ئەگەر ناچار بیت nipple ـی یەک یاریزان بلیسیتەوە، کێ هەڵدەبژێریت؟",
+      "propuesta": "ئەگەر ناچار بیت سەری مەمکی یەک یاریزان بلیسیتەوە، کێ هەڵدەبژێریت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "ئەگەر ناچار بیت ناوی منداڵەکەت لە شوێنێکی جیهان بنێیت، کام شوێن؟",
+      "propuesta": "ئەگەر ناچار بیت ناوی شوێنێک لە جیهان لە منداڵەکەت بنێیت، کام شوێن؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "ئەگەر Guinness record ـێکت هەبووایە، بۆ چی دەبوو؟",
+      "propuesta": "ئەگەر ڕیکۆردێکی جیهانی گینێست هەبووایە، بۆ چی دەبوو؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "بۆ ٣٠٠ دۆلار cockroach دەخۆیت؟ بە چەند پارە بە وردی؟",
+      "propuesta": "بۆ ٣٠٠ دۆلار سوسکێکی ماڵ دەخۆیت؟ بە چەند پارە دەیخۆیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "هەرگیز بە وێنەی ex ـەکەت خۆڕازیت کردووە؟",
+      "propuesta": "هەرگیز بە وێنەی خۆشەویستی پێشووت خۆڕازیت کردووە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "ئەگەر پارتنەرەکەت porn actor/actress بێت کێشەت دەبێت؟",
+      "propuesta": "ئەگەر پارتنەرەکەت ئەکتەری فیلمی پۆرنۆ بێت کێشەت دەبێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "بۆ ٥٠ هەزار دۆلار ڕووخساری ---- tattoo دەکەیت؟",
+      "propuesta": "بۆ ٥٠ هەزار دۆلار ڕووخساری ---- لەسەر پێستت تاتوو دەکەیت؟"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    100
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
