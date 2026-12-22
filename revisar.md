@@ -97,6 +97,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1193,11 +1199,53 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 237,
       "original": "Slut hver sætning med 'pik' i én runde",
       "propuesta": "Slut hver sætning med 'for fanden' i én runde"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Holdet med den laveste spiller taber runden.",
+      "propuesta": "Holdet med den spiller, der er lavest af højde, taber runden."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Hvert hold vælger spilleren med de bedste lår. De konkurrerer i squats. Flest på 20 sekunder vinder.",
+      "propuesta": "Hvert hold vælger spilleren med de bedste lår. De konkurrerer i knæbøjninger. Den, der laver flest på 20 sekunder, vinder."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Hvert hold vælger en repræsentant og sætter et tomt plastikbæger ved bordkanten. Den, der først får bægeret til at rotere i luften med et fingerknips og lande på hovedet, vinder.",
+      "propuesta": "Hvert hold vælger en repræsentant og sætter et tomt plastikbæger ved bordkanten. Den, der først vipper bægeret med ét slag med fingeren, så det vender i luften og lander med bunden opad, vinder."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Holdet, der kan nævne flest Tobias Rahim-sange på 30 sekunder, vinder.",
+      "propuesta": "Holdet, der kan skrive flest Tobias Rahim-sange ned på 30 sekunder, vinder."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Holdet med spilleren, der har det dyreste outfit, vinder.",
+      "propuesta": "Holdet med spilleren, der har det dyreste tøj på, vinder."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Afsluttende mimikstafet! Hvert hold skriver 3 forskellige dyr til modstanderholdet. Holdene skiftes til at have 1 minut til at gætte de dyr, der bliver mimet. Skift den, der mimer, efter hvert rigtigt svar. Holdet, der gætter flest dyr, vinder spillet. Ved uafgjort gentager I med 3 andre dyr.",
+      "propuesta": "Afsluttende stafet med miming! Hvert hold skriver 3 forskellige dyr til modstanderholdet. Holdene skiftes til at have 1 minut til at gætte de dyr, der bliver mimet. Skift den, der mimer, efter hvert rigtigt svar. Holdet, der gætter flest dyr, vinder spillet. Ved uafgjort gentager I med 3 andre dyr."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
