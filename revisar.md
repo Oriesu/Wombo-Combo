@@ -715,7 +715,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 103,
       "original": "Hvem er mest tilbøjelig til at være sin partner utro?",
-      "propuesta": "Hvem er mest tilbøjelig til at være utro?"
+      "propuesta": "Hvem ville mon være sin kæreste utro?"
     },
     {
       "ruta": "ios/game_data_da.json",
@@ -3186,7 +3186,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 103,
       "original": "Hvem er mest tilbøjelig til at være sin partner utro?",
-      "propuesta": "Hvem er mest tilbøjelig til at være utro?"
+      "propuesta": "Hvem ville mon være sin kæreste utro?"
     },
     {
       "ruta": "non_ios/game_data_da.json",
