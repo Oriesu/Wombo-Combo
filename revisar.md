@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          539
+          720
         ]
       ]
     },
@@ -1639,12 +1639,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 533,
       "original": "Ich habe noch nie gebrauchte Unterwäsche getragen",
       "propuesta": "Ich habe noch nie Unterwäsche aus zweiter Hand getragen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "Ich habe noch nie ein Wort verwendet, dessen Bedeutung nicht ganz klar war, um intelligenter zu wirken.",
+      "propuesta": "Ich habe noch nie ein Wort benutzt, dessen Bedeutung mir nicht ganz klar war, nur um schlauer zu wirken."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "Ich habe noch nie nach Analsex dreckig rausgezogen",
+      "propuesta": "Ich habe noch nie nach Analsex einen dreckigen Schwanz rausgezogen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "Ich würde niemals mit der Person links von mir rummachen",
+      "propuesta": "Ich würde niemals mit der Person links von mir wild knutschen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "Ich habe noch nie Sex gehabt, während andere Leute in der Nähe waren",
+      "propuesta": "Ich habe noch nie Sex gehabt, während andere Leute in der Nähe waren. Die Katze zählt auch"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Ich habe noch nie nur zum Leute-Klarmachen ein Fitnessstudio-Abo abgeschlossen",
+      "propuesta": "Ich habe mich noch nie nur zum Flirten im Fitnessstudio angemeldet"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "Ich habe noch nie nackt im Meer oder in einem See gebadet",
+      "propuesta": "Ich habe noch nie nackt am Strand gebadet"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "Ich habe noch nie einen Fahrradsturz erlebt",
+      "propuesta": "Ich bin noch nie vom Fahrrad gefallen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Ich habe noch nie eine Glastür übersehen und bin dagegen gelaufen",
+      "propuesta": "Ich bin noch nie gegen eine Glastür gelaufen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "Ich habe noch nie einen Fake-Account in sozialen Medien erstellt",
+      "propuesta": "Ich habe noch nie ein falsches Profil in sozialen Medien erstellt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 621,
+      "original": "Ich habe noch nie erlebt, dass ich aufwache und keine Ahnung habe, wo ich bin",
+      "propuesta": "Ich bin noch nie aufgewacht, ohne zu wissen, wo ich bin"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 628,
+      "original": "Ich habe noch nie gleichzeitig Gefühle für mehr als eine Person gehabt",
+      "propuesta": "Ich war noch nie gleichzeitig in mehr als eine Person verliebt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Ich habe noch nie Hand angelegt und mich danach direkt hingelegt",
+      "propuesta": "Ich habe noch nie masturbiert und bin direkt danach eingeschlafen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Ich habe noch nie meinen Wohnort gewechselt",
+      "propuesta": "Ich bin noch nie umgezogen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Ich habe noch nie darüber nachgedacht, wie viele Likes ich auf Social Media bekomme",
+      "propuesta": "Ich habe mir noch nie Gedanken darüber gemacht, wie viele Likes ich bekomme"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Ich habe noch nie beim Sex mein Vorhautbändchen gerissen",
+      "propuesta": "Ich habe mir noch nie beim Sex das Vorhautbändchen eingerissen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "Ich habe noch nie Anziehung zu einem Freund oder einer Freundin verspürt",
+      "propuesta": "Ich habe mich noch nie zu einem Freund oder einer Freundin hingezogen gefühlt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Ich habe noch nie Anziehung zu einem Freund oder einer Freundin meines Partners verspürt",
+      "propuesta": "Ich habe mich noch nie zu einem Freund oder einer Freundin meines Partners hingezogen gefühlt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "Ich habe noch nie Anziehung zu einem Verwandten verspürt",
+      "propuesta": "Ich habe mich noch nie zu einer verwandten Person hingezogen gefühlt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Ich habe noch nie Anziehung zu einer Zeichentrickfigur verspürt",
+      "propuesta": "Ich habe mich noch nie zu einer Zeichentrickfigur hingezogen gefühlt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "Ich habe noch nie sexuelle Anziehung zur Mutter oder zum Vater einer Person hier verspürt",
+      "propuesta": "Ich habe mich noch nie sexuell zur Mutter oder zum Vater einer Person hier hingezogen gefühlt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Ich habe noch nie im bisherigen Spiel gerülpst oder gefurzt",
+      "propuesta": "Ich habe seit Spielbeginn weder gerülpst noch gefurzt"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    540
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
