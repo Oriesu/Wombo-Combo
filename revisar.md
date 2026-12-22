@@ -171,6 +171,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          144
+        ]
       ]
     }
   },
@@ -3142,12 +3148,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "Ihr geht alle auf eine Party: Wer schläft zuerst ein, wer bekommt eine Alkoholvergiftung und wer schläft mit dem Gastgeber?",
       "propuesta": "Ihr geht alle auf eine Party: Wer schläft zuerst ein, wer landet im Alkoholkoma und wer schläft mit dem Gastgeber oder der Gastgeberin?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- macht dir einen Knutschfleck an einer Körperstelle seiner Wahl oder du trinkst 3 Schlucke",
+      "propuesta": "---- macht dir einen Knutschfleck an einer beliebigen Körperstelle nach eigener Wahl. Geschieht das nicht, trinkst du 3 Schlucke."
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Kommentiere 'Verdammt, HOT' unter dem ersten Foto, das dir beim Öffnen von Instagram angezeigt wird",
+      "propuesta": "Kommentiere 'Uff, wie heiß!' unter dem ersten Foto, das dir beim Öffnen von Instagram angezeigt wird"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Erzähl den offensivsten Witz, den du kennst, oder trink 2 Schlucke",
+      "propuesta": "Erzähl den beleidigendsten Witz, den du kennst, oder trink 2 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Gib deinen Freunden einen Meisterkurs darin, wie man die Klitoris findet",
+      "propuesta": "Gib deinen Freunden einen Crashkurs darin, wie man die Klitoris findet"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Erklär dem ersten WhatsApp-Chat in deiner Liste deine Liebe – keine Familie und keine Gruppe – oder trink 4 Schlucke",
+      "propuesta": "Schick der ersten Person in deiner WhatsApp-Chatliste eine Liebeserklärung (keine Familienmitglieder und keine Gruppen), oder trink 4 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Fordere einen Spieler deiner Wahl zu einem Battle mit schlechten Witzen heraus. Wer zuerst lacht, trinkt 3 Schlucke",
+      "propuesta": "Fordere einen Spieler deiner Wahl zu einem Duell mit schlechten Witzen heraus. Wer zuerst lacht, trinkt 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Nenne für jeden Buchstaben des Alphabets ein Land. Trink 1 Schluck für jeden Buchstaben, bei dem du scheiterst",
+      "propuesta": "Nenne für jeden Buchstaben des Alphabets ein Land, das mit diesem Buchstaben beginnt. Trink 1 Schluck für jeden Buchstaben, bei dem du scheiterst"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Für 2 Runden machen du und der Spieler dir gegenüber jeweils die Aufgaben des anderen",
+      "propuesta": "Du und der Spieler dir gegenüber müsst 2 Runden lang jeweils eure eigenen Aufgaben und die Aufgaben des anderen erledigen"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Eine Runde lang liegt eine Hand auf der Schulter der Person rechts von dir und ein Fuß auf der Person links von dir. Wenn du aufhörst, trink 4 Schlucke",
+      "propuesta": "Eine Runde lang liegt eine deiner Hände auf der Schulter der Person rechts von dir und einer deiner Füße auf der Person links von dir. Wenn du das nicht machst oder Hand oder Fuß wegnimmst, trink 4 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "Sprich eine Runde lang mit deiner sexiesten Stimme",
+      "propuesta": "Sprich eine Runde lang mit deiner verführerischsten Stimme"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "Flüstere eine Runde lang jedes Mal sexy den Namen der Person links von dir, wenn sie trinkt",
+      "propuesta": "Flüstere eine Runde lang jedes Mal verführerisch den Namen der Person links von dir, wenn sie trinkt"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Die Gruppe entscheidet, wem du per DM 'Treffen wir uns?' schicken musst, oder du trinkst 3 Schlucke",
+      "propuesta": "Die Gruppe entscheidet, wem du als Direktnachricht 'Treffen wir uns?' schicken musst, oder du trinkst 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Die Gruppe entscheidet, mit wem und welche Sexstellung du nachstellen musst, oder du trinkst 3 Schlucke",
+      "propuesta": "Die Gruppe entscheidet, mit wem du gemeinsam eine Sexstellung nachstellen sollst und welche es ist, oder du trinkst 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Die anderen wählen ein Video. Wenn du es anschauen kannst, ohne zu lachen, trinken alle anderen. Wenn du lachst, trinkst du",
+      "propuesta": "Die anderen wählen ein Video. Wenn du es bis zum Ende anschauen kannst, ohne zu lachen, trinken alle anderen. Wenn du lachst, trinkst du"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Wähle zwei Personen für einen Dreierkuss",
+      "propuesta": "Wähle zwei Personen für einen gemeinsamen Kuss zu dritt mit dir"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Schick einer privaten Instagram-Seite, die die anderen auswählen, eine Follow-Anfrage. Wenn sie dich vor Spielende annimmt, verteilst du 3 Schlucke",
+      "propuesta": "Schick dem privaten Instagram-Profil, das die anderen auswählen, eine Anfrage zum Folgen. Wird sie vor Spielende angenommen, verteilst du 3 Schlucke"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    145
   ]
 }
 <!-- AUDIT-END -->
