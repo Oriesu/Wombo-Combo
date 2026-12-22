@@ -175,7 +175,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          144
+          283
         ]
       ]
     }
@@ -3260,12 +3260,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 136,
       "original": "Schick einer privaten Instagram-Seite, die die anderen auswählen, eine Follow-Anfrage. Wenn sie dich vor Spielende annimmt, verteilst du 3 Schlucke",
       "propuesta": "Schick dem privaten Instagram-Profil, das die anderen auswählen, eine Anfrage zum Folgen. Wird sie vor Spielende angenommen, verteilst du 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Twerk!",
+      "propuesta": "Twerke!"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Mach eine Kniebeuge mit einem Gegenstand auf dem Kopf. Fällt er runter, trink 2 Schlucke",
+      "propuesta": "Mach eine Kniebeuge mit einem Gegenstand auf dem Kopf. Wenn du es nicht schaffst, trink 2 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Mach ein Foto, auf dem dein Doppelkinn richtig gut zu sehen ist, und schick es deinem Crush oder trink 3 Schlucke",
+      "propuesta": "Mach ein Foto, auf dem dein Doppelkinn richtig gut zu sehen ist, und schick es deinem Schwarm oder trink 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Mach den Klang eines Songs nach, indem du dir auf den eigenen Arsch klatschst, bis ihn jemand errät, oder trink 3 Schlucke",
+      "propuesta": "Klatsch dir im Rhythmus eines Liedes auf den Arsch, bis jemand das Lied errät, oder trink 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Tanz eng mit der Person rechts von dir oder trink 3 Schlucke",
+      "propuesta": "Tanz eng und aufreizend mit der Person rechts von dir oder trink 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Wünsch dir etwas Realistisches. Bis zum Spielende müssen die anderen versuchen, deinen Wunsch zu erfüllen",
+      "propuesta": "Wünsch dir etwas Realistisches. Die anderen müssen dafür sorgen, dass dein Wunsch bis zum Spielende in Erfüllung geht"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Zieh dein Oberteil für einen Zug aus oder trink 3 Schlucke",
+      "propuesta": "Zieh dein Oberteil aus und lass es aus, bis du wieder dran bist, oder trink 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Wähle eine zufällige Instagram-Story und poste deine eigene Story, die sie so genau wie möglich nachmacht. Merkt die Person es?",
+      "propuesta": "Wähle eine zufällige Instagram-Story und poste eine eigene, in der du sie möglichst genau nachmachst. Wird es auffallen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 253,
+      "original": "Wenn dir kalt ist, zieh ein Kleidungsstück aus. Wenn dir warm ist, zwei. Wenn du dich weigerst, trink 3 Schlucke",
+      "propuesta": "Wenn es kalt ist, zieh ein Kleidungsstück aus. Wenn es warm ist, zieh zwei aus. Weigerst du dich, trink 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Prost! Ex dein Glas",
+      "propuesta": "Tut mir nicht wirklich leid: Trink dein Glas auf Ex leer"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Du hast eine Runde Zeit, heimlich Fotos von einem anderen Spieler zu machen. Schaffst du es, trinkt die Person 2 Schlucke. Bemerkt sie es, trinkst du sie",
+      "propuesta": "Du hast eine Runde Zeit, heimlich Fotos von einem anderen Spieler zu machen. Schaffst du es, trinkt die Person 2 Schlucke. Bemerkt sie es, trinkst du die 2 Schlucke selbst"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 272,
+      "original": "Wirf dich auf den Boden, spiel einen Fisch an Land und brüll 'MAGIKAAAARP!' oder trink 3 Schlucke",
+      "propuesta": "Wirf dich auf den Boden, spiel einen Fisch an Land und brüll 'KARPADOOOOR!' oder trink 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "Du und ---- macht 30 Sekunden lang Sit-ups. Der Gewinner gibt dem Verlierer eine Aufgabe",
+      "propuesta": "Du und ---- macht 30 Sekunden lang Bauchmuskelübungen. Der Gewinner gibt dem Verlierer eine Aufgabe"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 280,
+      "original": "Geh aufs Klo, mach ein provokantes Foto und schick es an ----",
+      "propuesta": "Geh aufs Klo, mach ein provokantes Foto von dir und schick es an ----"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    145
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
