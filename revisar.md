@@ -45,3 +45,52 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 ## Bodo — game_data_brx.json
 
 - Impostor [0,32,63,117,127,162,183,176,218,236,276,297]: comprobar la distinción de términos regionales de insectos, instrumentos, animales acuáticos, lácteos y animales silvestres; en especial `बेरेमा/बेरे` (abeja/avispa), `इस्ला/आंखेम नाथुर` (tipos de gamba), `गाइखेर/गाइखेर दाखा` (leche/cuajada) y `खेंसियाल/गाद्रा` (zorro/chacal). Se usó el [diccionario Bihung](https://bihung.org/) como apoyo; los préstamos de fauna e instrumentos poco habituales requieren confirmación local.
+
+## Bloque activo de auditoría
+<!-- AUDIT-START -->
+{
+  "vuelta": 1,
+  "archivo": "game_data_ca.json",
+  "base": "6bcdf2b6bacafb9ff437cab5bb3d7a5e7b64e8cc",
+  "blobs": {
+    "ios/game_data_ca.json": "2450746e50a1f65520c9c263fccd5ffeba5af0bb",
+    "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e",
+    "ios/game_data_en_world.json": "54374a27d446d8cad9cde00ab3425abe00876bbc",
+    "non_ios/game_data_ca.json": "97fac13fbcf3e4c05c6c2be3ecc2358ff8e5cde5",
+    "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49",
+    "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
+  },
+  "revisado": {
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          19
+        ]
+      ]
+    },
+    "non_ios": {}
+  },
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Per torns, anomeneu menjars espanyols",
+      "propuesta": "Per torns, anomeneu plats típics de la cuina catalana"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Per torns, anomeneu efectes secundaris d'una borratxera o ressaca",
+      "propuesta": "Per torns, anomeneu els efectes d'una borratxera o d'una ressaca"
+    }
+  ],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    20
+  ]
+}
+<!-- AUDIT-END -->
