@@ -4,9 +4,6 @@ Este archivo es una lista de trabajo, no un historial. El avance de los bloques 
 
 Los índices son base cero. Salvo indicación contraria, comprobar las dos plataformas por separado contra sus referencias.
 
-## Criterios de traducción vinculantes
-
-Cuando ES y EN discrepen, interpretar `challenges123[97]` como frases de un ligón y `[154]` como una referencia a una relación homosexual; en `non_ios/retos[0]`, si no se hace el chupetón, los 3 tragos los bebe quien recibe el reto; en `non_ios/retos[99]` bebe el jugador dibujado si lo reconocen; en `ios/retos[30]` y `non_ios/retos[37]`, quien recibe el reto hace una sentadilla o bebe un trago, respectivamente, por cada jugador si elige la alternativa. Aplicar estos criterios a los siguientes bloques sin modificar las referencias ES/EN en esta tarea.
 
 ## Afar — game_data_aa.json
 
