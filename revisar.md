@@ -45,3 +45,30 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 ## Bodo — game_data_brx.json
 
 - Impostor [0,32,63,117,127,162,183,176,218,236,276,297]: comprobar la distinción de términos regionales de insectos, instrumentos, animales acuáticos, lácteos y animales silvestres; en especial `बेरेमा/बेरे` (abeja/avispa), `इस्ला/आंखेम नाथुर` (tipos de gamba), `गाइखेर/गाइखेर दाखा` (leche/cuajada) y `खेंसियाल/गाद्रा` (zorro/chacal). Se usó el [diccionario Bihung](https://bihung.org/) como apoyo; los préstamos de fauna e instrumentos poco habituales requieren confirmación local.
+
+## Bloque activo de auditoría
+<!-- AUDIT-START -->
+{
+  "vuelta": 1,
+  "archivo": "game_data_da.json",
+  "base": "314876280c771a83755a94e07a14e711fd6529e4",
+  "blobs": {
+    "ios/game_data_da.json": "cc8fc5b926020d776d3cb7f5fc887d54f9ee5ccb",
+    "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e",
+    "ios/game_data_en_world.json": "54374a27d446d8cad9cde00ab3425abe00876bbc",
+    "non_ios/game_data_da.json": "bd87929b426e206275c29b677fc0c06ab001dfea",
+    "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49",
+    "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
