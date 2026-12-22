@@ -3452,7 +3452,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 87,
       "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
-      "propuesta": "Ni ga baa ni biiri ma ceeci ka ni wi zaari kulu cee hinza wala ni fooru ma bare nga boŋ ga?"
+      "propuesta": "Ni ga baa ni bi ma ceeci ka ni wi zaari kulu cee hinza wala ni fooru ma bare nga boŋ ga?"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -14211,7 +14211,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 93,
       "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
-      "propuesta": "Ni ga baa ni biiri ma ceeci ka ni wi zaari kulu cee hinza wala ni fooru ma bare nga boŋ ga?"
+      "propuesta": "Ni ga baa ni bi ma ceeci ka ni wi zaari kulu cee hinza wala ni fooru ma bare nga boŋ ga?"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
