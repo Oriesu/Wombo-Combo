@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          449
+          599
         ]
       ]
     },
@@ -1093,12 +1093,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 405,
       "original": "Jo mai he rebut una hòstia per estar tirant la canya",
       "propuesta": "Jo mai he rebut una hòstia per intentar lligar"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 450,
+      "original": "Mai no m'han enxampat fumant els meus pares",
+      "propuesta": "Mai no m'han enxampat els meus pares mentre fumava"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "Mai no m'han enxampat follant els meus sogres",
+      "propuesta": "Mai no m'han enxampat els meus sogres mentre follava"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Jo mai he stalkejat algú d'aquí",
+      "propuesta": "Jo mai he espiat algú d'aquí per les xarxes socials"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Jo mai he penjat alguna cosa a les xarxes perquè em respongués el meu crush",
+      "propuesta": "Jo mai he penjat alguna cosa a les xarxes només perquè em respongués la persona que m'agrada"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Jo no he pujat mai una història i he comprovat diverses vegades qui l'havia vist.",
+      "propuesta": "Jo no he penjat mai una història i he comprovat diverses vegades qui l'havia vist."
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "Jo mai he tingut un xupetó en un lloc poc habitual",
+      "propuesta": "Jo mai he tingut una marca de xuclada en un lloc poc habitual"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "Jo mai he tingut un xupetó en una part que no fos el coll",
+      "propuesta": "Jo mai he tingut una marca de xuclada en una part que no fos el coll"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "No he sentit mai atracció pel germà o la germana d'un amic",
+      "propuesta": "Jo mai he sentit atracció pel germà o la germana d'un amic"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "No he sentit mai atracció per un professor o una professora",
+      "propuesta": "Jo mai he sentit atracció per un professor o una professora"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Jo mai he tirat la canya de broma i ha acabat sortint millor del que esperava",
+      "propuesta": "Jo mai he intentat lligar de broma i m'ha sortit millor del que esperava"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Jo mai he fet servir farciment per fer veure alguna cosa més grossa",
+      "propuesta": "Jo mai he fet servir farciment per fer que una part del cos sembli més grossa"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "Jo mai l'he tret brut després de practicar sexe anal",
+      "propuesta": "Jo mai he tret el penis tacat després de practicar sexe anal"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "Jo mai he explicat a un nen el secret de Santa Claus, el Ratoncito Pérez o similars",
+      "propuesta": "Jo mai he revelat a un nen el secret del Pare Noel, del ratolinet Pérez o de l'angelet de les dents"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Jo mai he tirat la canya a algú només per aconseguir alguna cosa",
+      "propuesta": "Jo mai he intentat lligar amb algú només per aconseguir alguna cosa"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "Jo mai m'he penedit d'un missatge enviat avui. Deixa el mòbil i no facis el gilipolles",
+      "propuesta": "Jo mai m'he penedit d'un missatge enviat avui. Deixa el mòbil i no facis l'imbècil"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    450
+    600
   ]
 }
 <!-- AUDIT-END -->
