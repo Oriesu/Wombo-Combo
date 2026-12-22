@@ -73,6 +73,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -903,11 +909,284 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 408,
       "original": "٣ خراپترین نیشانەی zodiac بڵێ",
       "propuesta": "٣ خراپترین نیشانەی بورجی ئەستێرەناسی بڵێ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "کێ زۆرترین ئەگەری هەیە کەمێک clueless بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە کەمێک کەمعەقڵ بێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "کێ زۆرترین ئەگەری هەیە لە سۆشیال میدیا show-off بکات؟",
+      "propuesta": "کێ لە تۆڕە کۆمەڵایەتییەکاندا زۆرتر خۆنمایی دەکات؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "کێ زۆرترین ئەگەری هەیە بچێتە reality show؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بەشداری بەرنامەیەکی تەلەفزیۆنیی ژیانی ڕاستەقینە وەک Big Brother بکات؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "کێ زۆرترین ئەگەری هەیە هێشتا لەگەڵ plush toy بخەوێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە هێشتا لەگەڵ بووکەڵەیەکی نەرم بخەوێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "کێ زۆرترین ئەگەری هەیە خۆی لە ڕاستی hot ـتر بزانێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە خۆی لەوەی بەڕاستی هەیە سەرنجڕاکێشتر بزانێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "کێ زۆرترین ئەگەری هەیە بڵێت «من racist نیم، بەڵام...»؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بڵێت «من ڕەگەزپەرست نیم، بەڵام...»؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "کێ زۆرترین ئەگەری هەیە لە ٧٠ ساڵیدا هێشتا hot بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە ٧٠ ساڵیدا هێشتا سەرنجڕاکێشی سێکسی بێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "کێ زۆرترین ئەگەری هەیە وسواسی like ـەکانی سۆشیال میدیا هەبێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە وسواسی لایکەکانی تۆڕە کۆمەڵایەتییەکان بێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "کێ ئەگەر لە 1980s ژیابوایە زۆرتر دڵخۆش دەبوو؟",
+      "propuesta": "کێ ئەگەر لە دەیەی ١٩٨٠دا ژیابوایە زۆرتر دڵخۆش دەبوو؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "کێ زۆرترین ئەگەری هەیە لە سێکسدا وەک starfish تەنها بکەوێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە کاتی سێکسدا وەک ئەستێرەی دەریا بەبێ جووڵە لەسەر جێگاکە ڕابکشێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "کێ لە ناو فیلم یان series زۆر پرسیار دەکات؟",
+      "propuesta": "کێ لە کاتی بینینی فیلم یان زنجیرەدا زۆر پرسیار دەکات؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "کێ زۆرترین ئەگەری هەیە flirt ـەکەی تەواو fail بکات؟ ئەگەر ئەمشەو hookup ـی کرد، مافی دووبارە تاقیکردنەوەی هەیە",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە دڵبردنی کەسێکدا زۆر خراپ ناکام بێت؟ ئەگەر ئەمشەو سەرکەوت، مافی تۆڵەسەندنەوەی هەیە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "کێ لە 30°C ـیشدا jacket دەبات چونکە «لەوانەیە پێویست بێت»؟",
+      "propuesta": "کێ لە ٣٠ پلەی سەدیشدا چاکەت دەبات چونکە «لەوانەیە پێویست بێت»؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "کێ زۆرتر باسی ex ـەکەی دەکات؟",
+      "propuesta": "کێ زۆرتر باسی خۆشەویستی پێشووی خۆی دەکات؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "کێ زۆرترین ئەگەری هەیە یەکەم کەس بێت لە zombie apocalypse بمرێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە یەکەم کەس بێت لە کۆتایی جیهان بەهۆی زۆمبییەکانەوە بمرێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "کێ زۆرترین ئەگەری هەیە ناوی کاراکتەرێکی series/film/game لە منداڵەکەی بنێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە ناوی کەسایەتییەکی زنجیرە، فیلم یان یاریی ڤیدیۆیی لە منداڵەکەی بنێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "کێ لە سێکسدا زۆرترین calorie دەسووتێنێت؟",
+      "propuesta": "کێ لە سێکسدا زۆرترین کالۆری دەسووتێنێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "کێ هەمیشە بۆ هەر plan ـێک ئامادەیە؟",
+      "propuesta": "کێ هەمیشە بۆ هەر بەرنامەیەک ئامادەیە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "کێ زۆرترین ئەگەری هەیە stripper ببێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بە ڕقصکردن و داکەندنی جل پیشەیەک هەڵبژێرێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "کێ زۆرترین ئەگەری هەیە لە casino دەوڵەمەند ببێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە کازینۆ دەوڵەمەند ببێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "کێ زۆرترین ئەگەری هەیە private parts ـی piercing بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە ئەندامە سێکسییەکانی کون بکات بۆ جوانکاری؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "کێ زۆرترین ئەگەری هەیە کۆندۆمەکانی تا expire بوون بەکارنەهێنێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە کۆندۆمەکانی بەکارنەهێنێت تا بەرواری بەسەرچوونیان تێپەڕێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "کێ زۆرترین ئەگەری هەیە ناوی کەسێک tattoo بکات کە تەنها یەک هەفتەیە ناسیوێتی؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە ناوی کەسێک لەسەر پێستی خۆی تاتوو بکات کە تەنها یەک هەفتەیە ناسیوێتی؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "کێ زۆرترین ئەگەری هەیە adopted بووبێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە منداڵیدا بەخێوکراو بێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "کێ زۆرترین ئەگەری هەیە VIP customer ـی brothel بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە موشتەری تایبەتی لەشفرۆشخانەیەک بێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "کێ زۆرترین ئەگەری هەیە زۆر controlling بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە هەوڵ بدات هەموو شتێک و هەموو کەسێک کۆنترۆڵ بکات؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "کێ زۆرترین ئەگەری هەیە police دەستگیری بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لەلایەن پۆلیسەوە دەستگیر بکرێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "کێ زۆرترین ئەگەری هەیە ناپاک بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە خیانەت بە هاوبەشی خۆشەویستی بکات؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "کێ زۆرترین ئەگەری هەیە ماچێک وەک pro dodge بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بە شارەزایی سەری لە ماچی کەسێک بدزێتەوە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "کێ زۆرترین ئەگەری هەیە sugar baby بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لەگەڵ کەسێکی دەوڵەمەند بێت بۆ بەدەستهێنانی پارە و دیاری؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "کێ زۆرترین ئەگەری هەیە لە سێکسدا submissive بێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە سێکسدا ملکەچ بێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "کێ زۆرترین ئەگەری هەیە Squid Game survive بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە Squid Game بە زیندوویی دەربچێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "کێ زۆرترین ئەگەری هەیە گەورەترین dildo ـی هەبێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە گەورەترین ئەندامی نێرینەی دەستکردی هەبێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "کێ زۆرترین ئەگەری هەیە زۆرترین مووی pubic ـی هەبێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە زۆرترین مووی دەوری ئەندامی سێکسی هەبێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "کێ خراپترین music taste ـی هەیە؟",
+      "propuesta": "کێ خراپترین سەلیقەی مۆسیقای هەیە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "کێ زۆرترین ئەگەری هەیە pregnancy ـی ناخوازی هەبێت یان کەسێک بە ناخوازی pregnant بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بە ناخوازی سکی پڕ بێت یان سکی کەسێک بە ناخوازی پڕ بکات؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "کێ زۆرترین ئەگەری هەیە reality show ـی خۆی هەبێت؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە بەرنامەیەکی تەلەفزیۆنیی ژیانی ڕاستەقینەی تایبەت بە خۆی هەبێت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "کێ زۆرترین ئەگەری هەیە لە farm کار بکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە لە کێڵگە کار بکات؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "کێ زۆرترین ئەگەری هەیە دووبارە لەگەڵ ex ـەکەی پەیوەندی دەست پێبکات؟",
+      "propuesta": "کێ زۆرترین ئەگەری هەیە دووبارە لەگەڵ خۆشەویستی پێشووی خۆی پەیوەندی دەست پێبکات؟"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
