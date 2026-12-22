@@ -135,6 +135,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -2560,11 +2596,928 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "Sneakers",
       "propuesta": "Sportssko"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Nu er du forføreren. Blink til en spiller, du selv vælger, som skal svare med en scorereplik. Hvis personen ikke gør det, drikker de 1 slurk",
+      "propuesta": "Nu er du forføreren. Blink til en valgfri spiller, når du har lyst. Personen skal svare med en kompliment. Hvis det ikke sker, skal spilleren drikke 1 slurk"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "I to omgange skal du tale og bevidst udtale en af ​​de svære lyde på dit sprog forkert.",
+      "propuesta": "I to runder skal du udtale alle s-lyde som 'sj'."
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Ingen må gå på toilettet, før de har drukket deres glas ud, indtil spillet er slut",
+      "propuesta": "Resten af spillet må ingen gå på toilettet, uden at de først har tømt deres glas"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Ingen må røre sin mobil, bortset fra for at spille Wombo Combo eller udføre en udfordring. Den første, der gør det, drikker 3 slurke",
+      "propuesta": "Ingen må røre sin mobil, undtagen for at spille Wombo Combo eller udføre en udfordring. Den første, der bryder reglen, drikker 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Hvis der er weed i aften, bliver hver slurk til et hiv i 2 runder. Hvis der ikke er noget, eller nogen ikke ryger, drikker den person dobbelt ☺️",
+      "propuesta": "Hvis der bliver røget cannabis i aften, bliver hver slurk til et hiv i 2 runder. Hvis der ikke er noget at ryge, eller en spiller ikke ryger, drikker spilleren i stedet dobbelt ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Alle skal gentage det sidste ord i hver sætning. Sætning. 1 slurk per fejl. Fejl. Reglen stopper, når nogen bunder et helt glas. Glas",
+      "propuesta": "Alle skal gentage det sidste ord i hver sætning. Sætning. 1 slurk for hver fejl. Fejl. Reglen stopper, når nogen bunder et fyldt glas. Glas."
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Skiftes til at nævne anime-serier",
+      "propuesta": "I skal skiftes til at nævne anime-serier"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Skiftes til at nævne europæiske hovedstæder",
+      "propuesta": "I skal skiftes til at nævne europæiske hovedstæder"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Skiftes til at nævne klassiske danske retter",
+      "propuesta": "I skal skiftes til at nævne klassiske danske retter"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Skiftes til at nævne diktatorer",
+      "propuesta": "I skal skiftes til at nævne diktatorer"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Skiftes til at nævne følger af at være fuld eller have tømmermænd",
+      "propuesta": "I skal skiftes til at nævne følger af at være fuld eller have tømmermænd"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Skiftes til at nævne reklameslogans",
+      "propuesta": "I skal skiftes til at nævne reklameslogans"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Skiftes til at nævne fuglearter",
+      "propuesta": "I skal skiftes til at nævne fuglearter"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Skiftes til at nævne undskyldninger for at aflyse en bytur",
+      "propuesta": "I skal skiftes til at nævne undskyldninger for at aflyse en bytur"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Skiftes til at nævne kendte replikker fra danske tv-serier",
+      "propuesta": "I skal skiftes til at nævne kendte replikker fra Klovn"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Skiftes til at nævne spillere fra det danske fodboldlandshold",
+      "propuesta": "I skal skiftes til at nævne spillere fra det danske fodboldlandshold"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Skiftes til at nævne musikinstrumenter",
+      "propuesta": "I skal skiftes til at nævne musikinstrumenter"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Skiftes til at nævne brætspil",
+      "propuesta": "I skal skiftes til at nævne brætspil"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Skiftes til at nævne alkoholmærker",
+      "propuesta": "I skal skiftes til at nævne alkoholmærker"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Skiftes til at nævne ting, man kan bruge i sengen",
+      "propuesta": "I skal skiftes til at nævne ting, man kan bruge i sengen"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Skiftes til at nævne lande i Sydamerika",
+      "propuesta": "I skal skiftes til at nævne lande i Sydamerika"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Skiftes til at nævne lande i alfabetisk rækkefølge",
+      "propuesta": "I skal skiftes til at nævne lande i alfabetisk rækkefølge"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Skiftes til at nævne figurer fra The Simpsons",
+      "propuesta": "I skal skiftes til at nævne figurer fra The Simpsons"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Skiftes til at nævne typiske asiatiske retter",
+      "propuesta": "I skal skiftes til at nævne typiske asiatiske retter"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Skiftes til at nævne stillinger fra Kama Sutra",
+      "propuesta": "I skal skiftes til at nævne stillinger fra Kama Sutra"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Skiftes til at nævne computerspilsserier",
+      "propuesta": "I skal skiftes til at nævne computerspilsserier"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Skiftes til at sige forskellige måder at sige 'drikke' på; slang tæller",
+      "propuesta": "I skal skiftes til at sige forskellige måder at sige 'drikke' på; slang tæller"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Skiftes til at nævne superhelte",
+      "propuesta": "I skal skiftes til at nævne superhelte"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Skiftes til at nævne filmskurke",
+      "propuesta": "I skal skiftes til at nævne filmskurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Nævn 3 ting, der er mere fake end en iPhone-konkurrence på Instagram",
+      "propuesta": "Nævn 3 ting, der er mere falske end en iPhone-konkurrence på Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Nævn 3 ting, der kan ske i et dark room på en natklub",
+      "propuesta": "Nævn 3 ting, der kan ske i en natklubs mørkerum"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Nævn 3 ting, der bare er ren flex på sociale medier",
+      "propuesta": "Nævn 3 ting, folk kun gør for at imponere andre"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Nævn 3 ting, du elsker at gøre våde",
+      "propuesta": "Nævn 3 ting, du elsker at dyppe"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Nævn 3 måder at trække tiden ud med nogen på",
+      "propuesta": "Nævn 3 måder at holde nogen hen på"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "Nævn 3 måder at fake en ulykke på",
+      "propuesta": "Nævn 3 måder at foregive, at der er sket en ulykke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Nævn 3 måder at genkende en fuckboy eller player på",
+      "propuesta": "Nævn 3 måder at genkende en fyr, der bare er ude efter sex, eller en skørtejæger"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Nævn 3 replikker fra en påtrængende scorekarl",
+      "propuesta": "Nævn 3 typiske replikker fra en scorekarl"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Nævn 3 steder, hvor du regner med at stikke dine private dele ind i aften",
+      "propuesta": "Nævn 3 steder, hvor du regner med at stikke pikken ind i aften"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Nævn 3 personer, der virkelig trænger til en hårtransplantation",
+      "propuesta": "Nævn 3 personer, der burde tage til Tyrkiet for at få en hårtransplantation"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Nævn 3 grunde til at slette billeder med din eks",
+      "propuesta": "Nævn 3 grunde til ikke at slette billeder med din eks"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Nævn 3 grunde til at skjule dine Instagram-stories for nogen",
+      "propuesta": "Nævn 3 grunde til at skjule dine historier på Instagram for nogen"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nævn 3 grunde til at skifte seksuel orientering",
+      "propuesta": "Nævn 3 grunde til, at du ville date en person af samme køn som dig selv"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Nævn 3 grundregler for, at et friends-with-benefits-forhold fungerer",
+      "propuesta": "Nævn 3 grundregler for, at et forhold med en bolleven fungerer"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Nævn 3 situationer, hvor glidecreme er et must",
+      "propuesta": "Nævn 3 situationer, hvor man ikke kan undvære glidecreme"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Giv 3 grunde til at tage en quickie lige her og nu",
+      "propuesta": "Giv 3 grunde til at tage en hurtig omgang sex lige her og nu"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Giv 3 grunde til at bruge privat browsing på mobilen",
+      "propuesta": "Giv 3 grunde til at bruge privat tilstand i mobilens browser"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "Giv 3 grunde til at tage en pose over hovedet på nogen, mens I har sex",
+      "propuesta": "Giv 3 grunde til at putte en pose over hovedet på nogen, mens I har sex"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Giv 3 grunde til at gemme dig på toilettet i et tog eller i metroen",
+      "propuesta": "Giv 3 grunde til at skjule dig på toilettet i et regionaltog"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Giv 3 grunde til at knalde både faren og sønnen, men ikke Helligånden",
+      "propuesta": "Giv 3 grunde til at knalde både faren og hans voksne søn (men ikke Helligånden)"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Nævn 3 ting, der er mere ægte end kroppene i et realityprogram",
+      "propuesta": "Nævn 3 ting, der er mere ægte end brysterne i Paradise Hotel"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Nævn 3 måder at gøre det tydeligt for din bedste ven, at du vil knalde",
+      "propuesta": "Nævn 3 måder at gøre det tydeligt for din bedste ven, at du vil knalde med vedkommende"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Forestil dig 3 ekstreme måder at gøre dig selv til grin på arbejdet",
+      "propuesta": "Forestil dig 3 ekstreme måder at kvaje dig på arbejdet"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Forestil dig 3 onde practical jokes, du ville lave på din roommate",
+      "propuesta": "Forestil dig 3 virkelig onde drillerier, du kunne udsætte din bofælle for"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Nævn 3 steder, hvor du kan få den våd",
+      "propuesta": "Nævn 3 steder, hvor du kan få sex"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Nævn 3 fordele ved golden shower",
+      "propuesta": "Nævn 3 fordele ved at blive tisset på under sex"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Nævn 3 programmer fra dansk kommercielt tv, som ikke er trash-tv",
+      "propuesta": "Nævn 3 programmer på TV 2, der ikke er skralde-tv"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Nævn 3 grunde til at smøre Caesar-dressing på dine private dele",
+      "propuesta": "Nævn 3 grunde til at smøre caesardressing på pikken"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Nævn 3 ting, man kan bruge en stav til",
+      "propuesta": "Nævn 3 ting, man kan bruge en politistav til"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 409,
+      "original": "Nævn dine 3 største frygter",
+      "propuesta": "Nævn de 3 ting, du frygter mest"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Hvem er mest tilbøjelig til at være lidt dum?",
+      "propuesta": "Hvem mangler mon en skrue?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Hvem ville du aldrig stole på med dit barn?",
+      "propuesta": "Hvem ville du aldrig lade passe dit barn?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Hvem leger mest influencer på sociale medier?",
+      "propuesta": "Hvem gør mest for at føre sig frem på sociale medier?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Hvem er mest tilbøjelig til at blive mest fuld i aften?",
+      "propuesta": "Hvem ender med størst sandsynlighed som den stiveste i aften?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Hvem er mest tilbøjelig til at være bedst til at kysse?",
+      "propuesta": "Hvem kysser mon bedst?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Hvem er mest tilbøjelig til at køre dårligst?",
+      "propuesta": "Hvem kører mon dårligst bil?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Hvem er mest tilbøjelig til at tro, at de er lækrere, end de egentlig er?",
+      "propuesta": "Hvem tror mon, at de er lækrere, end de faktisk er?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Hvem er mest tilbøjelig til at sige 'jeg er ikke racist, men...' ?",
+      "propuesta": "Hvem er mest tilbøjelig til at sige 'jeg er ikke racist, men...'?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Hvem er mest tilbøjelig til at savne sin partner mest?",
+      "propuesta": "Hvem savner mon sin kæreste mest?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Hvem er mest tilbøjelig til at have været det grimmeste barn?",
+      "propuesta": "Hvem var mon det grimmeste barn?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Hvem er mest tilbøjelig til at have passet bedre ind i 80'erne?",
+      "propuesta": "Hvem ville mon have været lykkeligst i 80'erne?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Hvem er mest tilbøjelig til at give bedst oralsex?",
+      "propuesta": "Hvem giver mon bedst oralsex?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Hvem er mest tilbøjelig til at have den største?",
+      "propuesta": "Hvem har mon den største pik?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Hvem er mest tilbøjelig til at blive bedraget?",
+      "propuesta": "Hvem bliver mon udsat for utroskab?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Hvem er mest tilbøjelig til at miste sit pas på en rejse?",
+      "propuesta": "Hvem er mest tilbøjelig til at miste sit pas på ferie?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Hvem er mest tilbøjelig til at forbrænde flest kalorier under sex?",
+      "propuesta": "Hvem forbrænder mon flest kalorier under sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "Hvem er mest tilbøjelig til at knalde moren eller faren til en her?",
+      "propuesta": "Hvem ville mon knalde moren eller faren til en af de andre spillere?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "Hvem er mest tilbøjelig til at blive nøgen offentligt?",
+      "propuesta": "Hvem er mest tilbøjelig til at klæde sig af offentligt?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Hvem er mest tilbøjelig til at lade kondomerne udløbe?",
+      "propuesta": "Hvem når mon at få for gamle kondomer, inden de får dem brugt?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Hvem er mest tilbøjelig til at onanere oftest?",
+      "propuesta": "Hvem onanerer mon oftest?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Hvem er mest tilbøjelig til at være adopteret?",
+      "propuesta": "Hvem er mon adopteret?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Hvem er mest tilbøjelig til at være sin partner utro?",
+      "propuesta": "Hvem er mest tilbøjelig til at være utro?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Hvem er mest tilbøjelig til at være en hemmelig pervers?",
+      "propuesta": "Hvem er mon i hemmelighed lidt af en særling?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Hvem er mest tilbøjelig til at få skældud af sine forældre for at være her i aften?",
+      "propuesta": "Hvem bliver mon straffet af sine forældre for at være her i aften?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Hvem er mest tilbøjelig til at ende med en uplanlagt graviditet?",
+      "propuesta": "Hvem bliver mon gravid uden at have planlagt det, eller gør en anden gravid ved et uheld?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Hvem er mest tilbøjelig til at se mest porno?",
+      "propuesta": "Hvem ser mon mest porno?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Skifte køn hver gang du nyser eller ikke kunne kende forskel på en baby og en cupcake?",
+      "propuesta": "Skifte køn, hver gang du nyser, eller ikke kunne kende forskel på en baby og en lille kage?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Altid glide dig frem eller altid kravle på alle fire?",
+      "propuesta": "Altid glide hen ad gulvet eller altid kravle på alle fire?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Kommet til at like et gammelt billede af din eks eller ved en fejl sende et nøgenbillede i arbejdets WhatsApp-gruppe?",
+      "propuesta": "Ved en fejl trykke synes godt om på et gammelt billede af din eks eller komme til at sende et nøgenbillede i WhatsApp-gruppen på arbejdet?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Få et topjob gennem forbindelser, blive stinkende rig og hadet af alle eller knokle dig ihjel med at redde børn for næsten ingen penge og uden anerkendelse?",
+      "propuesta": "Få et godt betalt job gennem forbindelser, blive stinkende rig og hadet af alle eller knokle dig ihjel med at redde børn i Afrika for en slik og uden anerkendelse?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "I en zombieapokalypse: kun kunne dræbe zombier ved at slikke dem i øret eller undgå at blive angrebet, så længe du giver dem et handjob?",
+      "propuesta": "I en zombieapokalypse: Kunne dræbe zombierne udelukkende ved at slikke dem i øret eller undgå at blive angrebet ved at onanere dem?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Vinde 50.000 euro eller lade din bedste ven vinde 1 million euro?",
+      "propuesta": "Vinde 375.000 kr., eller at din bedste ven vinder 7,5 millioner kr.?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Tage alle afsluttende gymnasieeksamener om eller starte pandemiens lockdown forfra fra dag ét?",
+      "propuesta": "Tage alle gymnasieeksamenerne igen eller starte pandemiens nedlukning forfra fra dag ét?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "Kun måtte bruge munden eller kun hænderne?",
+      "propuesta": "Kun måtte bruge munden under sex eller kun hænderne?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Vil du hellere sove otte timer på ti minutter, men vågn op og råber \"Jeg er en brødrister!\" non-stop de næste tredive minutter, eller aldrig behøver at sove, men at skulle ligge stille som en mannequin i to timer hver dag?",
+      "propuesta": "Få otte timers søvn på ti minutter, men vågne og råbe »Jeg er en brødrister!« uafbrudt i en halv time, eller aldrig have behov for at sove, men dagligt skulle ligge helt stille som en mannequin i to timer?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "At være i stand til at blive usynlig, når du vil, men dit tøj stadig er synligt, eller at kunne gå gennem vægge, men slå alarm, når du gør det?",
+      "propuesta": "Kunne gøre dig usynlig, når du vil, men dit tøj er stadig synligt, eller kunne gå gennem vægge, men udløse en alarm hver gang?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "At være i stand til at gå tilbage i tiden fem minutter en gang om dagen, men have en kylling jagt dig i de næste 24 timer, eller være i stand til at stoppe tiden fem minutter om dagen, men stå helt bar af hår gør det?",
+      "propuesta": "Kunne spole tiden fem minutter tilbage én gang om dagen, men blive jagtet af en høne i de næste 24 timer, eller kunne standse tiden i fem minutter om dagen, men miste alt hår på kroppen hver gang?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "At være i stand til at flyve, men kun med en gangs hastighed, eller at kunne teleportere, men altid fremstå klædt ud som en kylling?",
+      "propuesta": "Kunne flyve, men kun så hurtigt som et menneske går, eller kunne teleportere dig, men altid ankomme klædt ud som en kylling?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "At hver gang du træder ind i et lokale, spiller cirkusmusik, eller at hver gang du forlader alle tilstedeværende bifalder med lettelse?",
+      "propuesta": "At der lyder cirkusmusik, hver gang du træder ind i et lokale, eller at alle klapper lettet, hver gang du går?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "At hver gang du nyser falder dine bukser ned, eller at du skriger som en ged hver gang du gaber?",
+      "propuesta": "At dine bukser falder ned, hver gang du nyser, eller at du bræger som en ged, hver gang du gaber?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Få en lussing af personen tættest på dig hver gang dit landshold scorer eller leve i en verden, hvor Messi blev født fransk, og Frankrig vandt VM i 2022?",
+      "propuesta": "Få en ordentlig lussing af personen tættest på dig, hver gang Danmark scorer, eller leve i en verden, hvor Kim Vilfort var tysker, og Tyskland vandt EM i 1992?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Følge din chef på toilettet hver eneste gang eller skifte chefens ble efter sumobrydning?",
+      "propuesta": "Skulle følge din chef på toilettet og underholde ham med samtale hver gang, eller skulle skifte chefens ble efter sumokampene?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Få nogen til at tisse på dig eller kaste op på dig?",
+      "propuesta": "Blive tisset på eller kastet op på?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Leve i en verden, hvor alle er flat-earthers, eller hvor alle tygger med åben mund?",
+      "propuesta": "Leve i en verden, hvor alle tror, at Jorden er flad, eller hvor alle tygger med åben mund?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "Blive forladt af din partner for en af samme køn eller en af et andet køn?",
+      "propuesta": "Blive forladt af din partner til fordel for en person af samme køn som dig eller af det modsatte køn?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Have en partner, der tager en pose over dit hoved hver gang I har sex, eller som giver dig en karakter bagefter?",
+      "propuesta": "Have en partner, der putter en pose over dit hoved, hver gang I har sex, eller som giver dig en karakter for din præstation bagefter?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Vil du hellere have, at din egen skygge forsøger at dræbe dig tre gange om dagen, eller selv lider af testikelvridning?",
+      "propuesta": "At din egen skygge prøver at dræbe dig tre gange om dagen, eller at få testikelvridning?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Tatovere røven eller pierce tungen? Hvorfor?",
+      "propuesta": "Få tatoveret røven eller få en piercing i tungen? Hvorfor?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "At skulle kommunikere udelukkende gennem opfundne ordsprog eller få alle dine samtaler til at ende med en absurd moral?",
+      "propuesta": "Skulle tale udelukkende i selvopfundne ordsprog eller afslutte alle dine samtaler med en absurd morale?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Skal du sove med en pude, der altid er varm eller brusebad med et brusehoved, der fornærmer dig, mens du sæber op?",
+      "propuesta": "Altid sove med en varm hovedpude eller gå i bad under et brusehoved, der fornærmer dig, mens du sæber dig ind?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Skal du have et dinosaurkostume på til hver jobsamtale eller dukke op til hvert bryllup klædt ud som en klovn?",
+      "propuesta": "Skulle have et dinosaurkostume på til alle jobsamtaler eller komme klædt ud som klovn til alle bryllupper?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Hvem stalker du normalt?",
+      "propuesta": "Hvis profil holder du oftest hemmeligt øje med på sociale medier?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Har du nogensinde haft en erotisk drøm? Fortæl",
+      "propuesta": "Har du nogensinde haft en våd drøm? Fortæl om den"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Hvilken artist ville du gerne have en vild nat med?",
+      "propuesta": "Hvilken kunstner ville du gerne have en vild nat med?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Hvad er de fleste gange du har onaneret på en dag?",
+      "propuesta": "Hvor mange gange har du højst onaneret på én dag?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Hvor længe har du højst gået uden at gå i bad?",
+      "propuesta": "Hvor længe er du højst gået uden bad?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Hvilken spillers XXX-video ville du se?",
+      "propuesta": "Hvilken af spillerne ville du se i en pornofilm?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Har du nogensinde købt et sexlegetøj? Hvilket?",
+      "propuesta": "Har du nogensinde købt sexlegetøj? Hvilket?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Har du nogensinde gjort noget, du fortrød, mens du var fuld?",
+      "propuesta": "Har du nogensinde gjort noget i fuldskab, som du bagefter fortrød?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Har du nogensinde haft en erotisk drøm om nogen, der er her?",
+      "propuesta": "Har du nogensinde haft en våd drøm om en af de tilstedeværende?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Hvad ville du gøre, hvis du opdagede, at naboen overfor spionerede på dig hver aften?",
+      "propuesta": "Hvad ville du gøre, hvis du opdagede, at naboen overfor spionerede på dig hver nat?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Hvad ville du gøre, hvis nogen truede med at afsløre din største hemmelighed, hvis du ikke betalte 10.000 euro?",
+      "propuesta": "Hvad ville du gøre, hvis nogen truede med at afsløre din største hemmelighed, hvis du ikke betalte 75.000 kr.?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Hvad ville du gøre, hvis du blev tilbudt 5.000 euro for at strippe foran 100 mennesker?",
+      "propuesta": "Hvad ville du gøre, hvis du blev tilbudt 37.500 kr. for at strippe foran 100 mennesker?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Hvem af spillerne tror du har den største, den mindste og den grimmeste?",
+      "propuesta": "Hvem af spillerne tror du har henholdsvis den største, den mindste og den grimmeste pik?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Ville du slå op med din partner for en million dollars?",
+      "propuesta": "Ville du slå op med din partner for 7,5 millioner kr.?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Hvis du strandede på en ø i tre dage, hvilken spiller ville du tage med?",
+      "propuesta": "Hvis du strandede på en ø i tre dage, hvilken spiller ville du helst have med dig?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Hvis du skulle slikke en af spillernes brystvorter, hvis ville du vælge?",
+      "propuesta": "Hvis du skulle slikke en spiller på brystvorten, hvem skulle det så være?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Hvis du fik én euro for hver person, du har haft noget kørende med, hvad ville du så kunne købe lige nu?",
+      "propuesta": "Hvis du fik 7,50 kr. for hver person, du har haft noget kørende med, hvad ville du så kunne købe lige nu?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Ville du spise en kakerlak for 300 euro? Hvor meget skulle der til?",
+      "propuesta": "Ville du spise en kakerlak for 2.250 kr.? Hvor meget skulle der til?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Ville du tatovere ----s ansigt for 50.000 euro?",
+      "propuesta": "Ville du få tatoveret et billede af ----s ansigt for 375.000 kr.?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Ville du sluge en fremmed persons sæd for 500 euro? Hvor meget skulle der til?",
+      "propuesta": "Ville du sluge en fremmed persons sæd for 3.750 kr.? Hvor meget skulle der til?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "I tager til fest: hvem falder først i søvn, hvem får alkoholforgiftning, og hvem ender i seng med værten?",
+      "propuesta": "I er til fest: Hvem falder først i søvn, hvem ender i alkoholkoma, og hvem knalder med værten?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
