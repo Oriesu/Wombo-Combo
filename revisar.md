@@ -71,7 +71,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          219
         ]
       ]
     },
@@ -252,12 +252,299 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "٣ قسە بڵێ کە هەم لە چاوپێکەوتنی کار و هەم لە پارتی sex-toy دا دەگونجێت",
       "propuesta": "٣ قسە بڵێ کە هەم لە چاوپێکەوتنی کار و هەم لە پارتی کەلوپەلی سێکسیدا دەگونجێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "٣ شێواز بڵێ بۆ blowjob",
+      "propuesta": "٣ شێواز بڵێ بۆ مژینی ئەندامی نێرینە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "٣ ڕێگا بڵێ بۆ مامەڵەکردن لەگەڵ erection ـی بەیانی",
+      "propuesta": "٣ ڕێگا بڵێ بۆ مامەڵەکردن لەگەڵ ڕاوەستانی ئەندامی نێرینە لە بەیانیدا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "٣ کاتی باش بڵێ بۆ گرتنی nude/selfie",
+      "propuesta": "٣ کاتی گونجاو بڵێ بۆ گرتنی وێنەی ڕووتی خۆت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "٣ هۆکار بڵێ بۆ سووڕان بە ئۆتۆمبێل تەنها بۆ دۆزینەوەی hookup",
+      "propuesta": "٣ هۆکار بڵێ بۆ سووڕانەوە تەنها بۆ دۆزینەوەی کەسێک بۆ لێک نزیکبوونەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "٣ هۆکاری پووچ بڵێ بۆ خواردنەوەی bleach",
+      "propuesta": "٣ هۆکار بڵێ بۆ خواردنەوەی مادەی سپیکەرەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "٣ هۆکاری پووچ بڵێ بۆ orgy لەگەڵ داپیرەت",
+      "propuesta": "٣ هۆکار بڵێ بۆ بەشداریکردن لە سێکسی بەکۆمەڵ لەگەڵ داپیرەت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "٣ هۆکار بڵێ بۆ بەشداریکردن لە game show ـێکی تەلەفزیۆنی",
+      "propuesta": "٣ هۆکار بڵێ بۆ بەشداریکردن لە پێشبڕکێیەکی تەلەفزیۆنی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "٣ هۆکار بڵێ بۆ بەشداریکردن لە dating show",
+      "propuesta": "٣ هۆکار بڵێ بۆ بەشداریکردن لە بەرنامەیەکی تەلەفزیۆنیی دۆزینەوەی خۆشەویست"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "٣ هۆکار بڵێ بۆ hemorrhoids",
+      "propuesta": "٣ هۆکار بڵێ بۆ تووشبوون بە بەواسیر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "٣ هۆکار بڵێ بۆ erection لە ناشتنێک",
+      "propuesta": "٣ هۆکار بڵێ بۆ ڕاوەستانی ئەندامی نێرینە لە ماتەمینیدا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "٣ هۆکار بڵێ بۆ خستنە ناو fountain ـی چۆکلێت بە ئەندامی نێرینەت",
+      "propuesta": "٣ هۆکار بڵێ بۆ خستنە ناو فووارەی چۆکلێت بە ئەندامی نێرینەت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "٣ هۆکار بڵێ بۆ هێشتنەوەی وێنەکانی ex ـەکەت",
+      "propuesta": "٣ هۆکار بڵێ بۆ هێشتنەوەی وێنەکانت لەگەڵ خۆشەویستی پێشووت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "٣ هۆکار بڵێ بۆ ئەوەی nipple نەلیسیتەوە",
+      "propuesta": "٣ هۆکار بڵێ بۆ ئەوەی سەری مەمک نەلیسیتەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "٣ هۆکار بڵێ بۆ شاردنەوەی story ـەکانت لە کەسێک",
+      "propuesta": "٣ هۆکار بڵێ بۆ شاردنەوەی ستۆرییەکانت لە ئینستاگرام لە کەسێک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "٣ هۆکار بڵێ بۆ کردنەوەی ئەکاونتی پارەدان بۆ ناوەڕۆکی گەورەساڵان",
+      "propuesta": "٣ هۆکار بڵێ بۆ کردنەوەی ئەکاونتێک لە OnlyFans"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "٣ هۆکار بڵێ بۆ ئەوەی ئەکاونتی پارەدراوی گەورەساڵانی کەسی لای چەپت زۆر پۆتەنسیالی هەبێت",
+      "propuesta": "٣ هۆکار بڵێ بۆ ئەوەی ئەکاونتی OnlyFans ـی یاریزانی لای چەپت بتوانێت زۆر سەرکەوتوو بێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "٣ هۆکار بڵێ بۆ ئەوەی کەسێک seen ـت بکات و وەڵام نەداتەوە",
+      "propuesta": "٣ هۆکار بڵێ بۆ ئەوەی کەسێک پەیامەکەت بخوێنێتەوە و وەڵامت نەداتەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "٣ هۆکار بڵێ بۆ گۆڕینی لای شەقام کاتێک کەسێک دێتە ڕووت",
+      "propuesta": "٣ هۆکار بڵێ بۆ ئەوەی لەگەڵ کەسێکی هەمان ڕەگەزی خۆت چاوپێکەوتن بکەیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "٣ هۆکار بڵێ بۆ چوونە orgy",
+      "propuesta": "٣ هۆکار بڵێ بۆ بەشداریکردن لە سێکسی بەکۆمەڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "٣ هۆکار بڵێ بۆ بەکارهێنانی کۆندۆمی glow-in-the-dark",
+      "propuesta": "٣ هۆکار بڵێ بۆ بەکارهێنانی کۆندۆمێک کە لە تاریکیدا دەدرەوشێتەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "کاتێک تازە کەسێک دەناسیت، چ ٣ هەڵسوکەوتێکی وادەکات وریا بیت؟",
+      "propuesta": "٣ نیشانەی ئاگادارکەرەوە بڵێ کە کاتێک تازە کەسێک دەناسیت دەیبینیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "٣ series بڵێ کە شایەنی season ـی زیاتر بوون",
+      "propuesta": "٣ زنجیرە بڵێ کە پێت وایە شایەنی وەرزی زیاتر بوون"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "٣ دۆخ بڵێ کە lubricant پێویستی تەواوە",
+      "propuesta": "٣ دۆخ بڵێ کە مادەی خلیسکێنەری سێکسی تێیدا پێویستە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "٣ تاقیکردنەوە بڵێ کە حەز دەکەیت ئەنجامەکەیان negative بێت",
+      "propuesta": "٣ تاقیکردنەوە بڵێ کە دەبێت ئەنجامەکەیان نەرێنی بێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "٣ جۆری سزا بڵێ کە هەیجانت دەکات",
+      "propuesta": "٣ جۆری سزا بڵێ کە ئارەزووی سێکسیت هەڵدەچوێنێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "٣ بەکارهێنانی نامۆ بۆ toothbrush ـی کارەبایی بڵێ",
+      "propuesta": "٣ بەکارهێنانی نامۆ بۆ فڵچەی ددانی کارەبایی بڵێ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "٣ بەکارهێنان بۆ shower head بڵێ",
+      "propuesta": "٣ بەکارهێنان بۆ سەری دووش بڵێ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "٣ سوود بڵێ بۆ چوونە brothel لەگەڵ باوکت",
+      "propuesta": "٣ سوود بڵێ بۆ چوونە لەشفرۆشخانە لەگەڵ باوکت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "٣ بەڵگە بدە کە کەسێک کە هەمووان بە زۆر پاکدامەنی دەزانن، ئەوەندە پاکدامەن نەبووە",
+      "propuesta": "٣ بەڵگە بدە بۆ ئەوەی مەریەمی پاکدامەن ئەوەندە پاکدامەن نەبووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "٣ بیانوو بدە دوای orgasm لە ٢ چرکەدا",
+      "propuesta": "٣ بیانوو بدە دوای گەیشتن بە ئۆرگازم لە ٢ چرکەدا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "٣ بیانوو بدە بۆ قایلکردنی منداڵەکەت کە کاتێک دەرگاکەی کردەوە تۆ سێکسی دەمتان نەدەکرد",
+      "propuesta": "٣ بیانوو بدە بۆ قایلکردنی منداڵەکەت کە کاتێک دەرگاکەی کردەوە ئێوە سێکسی دەمـتان نەدەکرد"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "٣ هۆکار بدە بۆ quickie ـێک هەر ئێستا و لێرە",
+      "propuesta": "٣ هۆکار بدە بۆ سێکسێکی خێرا هەر ئێستا و لێرە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "٣ هۆکار بدە بۆ بەکارهێنانی messaging app ـێکی جێگرەوە",
+      "propuesta": "٣ هۆکار بدە بۆ پەیوەندیکردن لە ڕێگەی Telegram"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "٣ هۆکار بدە بۆ topless بوون",
+      "propuesta": "٣ هۆکار بدە بۆ ڕووتکردنەوەی مەمکەکان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "٣ هۆکار بدە بۆ پۆست نەکردنی وێنە لەگەڵ پارتنەرەکەت لە سۆشیال میدیا",
+      "propuesta": "٣ هۆکار بدە بۆ بڵاونەکردنەوەی وێنە لەگەڵ هاوبەشی ژیانت لە تۆڕە کۆمەڵایەتییەکان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "٣ هۆکار بدە بۆ کردنەوەی private/incognito browsing لە مۆبایل",
+      "propuesta": "٣ هۆکار بدە بۆ چالاککردنی گەڕانی تایبەت لە ئینتەرنێت بە مۆبایلەکەت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "٣ هۆکار بدە بۆ خستنە سەرێکی کەسێک کیسە لە کاتی سێکس",
+      "propuesta": "٣ هۆکار بدە بۆ دانانی کیسەیەک بەسەر سەری کەسێکدا لە کاتی سێکس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "٣ هۆکار بدە بۆ دیت لەگەڵ ex ـی هاوڕێت",
+      "propuesta": "٣ هۆکار بدە بۆ چاوپێکەوتن لەگەڵ خۆشەویستی پێشووی هاوڕێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "٣ هۆکار بدە بۆ جێهێشتنی نامەیەک لە lift",
+      "propuesta": "٣ هۆکار بدە بۆ جێهێشتنی تێبینییەک لە ئاسانسیۆر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "٣ هۆکار بدە بۆ naturism",
+      "propuesta": "٣ هۆکار بدە بۆ ڕووت گەڕان لە شوێنی گشتی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "٣ هۆکار بدە بۆ بردنەوەی گارسۆن یان گارسۆنەکە بۆ ماڵ",
+      "propuesta": "٣ هۆکار بدە بۆ ئەوەی گارسۆنێک لەگەڵ خۆت ببەیتە ماڵەوە"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    220
   ]
 }
 <!-- AUDIT-END -->
