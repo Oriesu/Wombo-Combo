@@ -103,6 +103,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          149
+        ]
       ]
     },
     "non_ios": {}
@@ -898,12 +904,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 110,
       "original": "Abraçada de grup! El que passi durant el joc es queda al joc.",
       "propuesta": "Abraçada de grup! El que passi durant el joc no surt del joc."
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Jo mai he acceptat les galetes sense tenir la menor idea de què estava acceptant.",
+      "propuesta": "Jo mai he acceptat les galetes d'un web sense tenir la menor idea de què estava acceptant."
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Jo mai no he calculat quina nota mínima necessitava per aprovar en lloc d'intentar treure'n bona nota.",
+      "propuesta": "Jo mai no he calculat quina nota mínima necessitava per aprovar en lloc d'intentar treure una bona nota."
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "Jo mai he comparat el meu penis o les meves tetes amb els d'un amic",
+      "propuesta": "Jo mai he comparat el meu penis o els meus pits amb els dels meus amics"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Jo mai he conegut un stripper",
+      "propuesta": "Jo mai he conegut algú que es dedica a fer estriptís"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Jo mai he donat like a una foto antiga d'algú mentre el stalkejava",
+      "propuesta": "Jo mai he posat per error un «m'agrada» a una foto antiga d'algú mentre l'espiava per les xarxes socials"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "Jo mai he donat esperma",
+      "propuesta": "Jo mai he donat esperma per a reproducció assistida"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    150
   ]
 }
 <!-- AUDIT-END -->
