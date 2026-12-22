@@ -79,6 +79,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -1987,11 +1993,907 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "तुगी party ते बुलाया ऐ ते अपने नांऽ दे पैह्ले अक्षर कन्नै शुरू होने आलियां 3 चीजां लै जानी न। केह् लै जाएगा?",
       "propuesta": "तुगी पार्टी ते बुलाया ऐ ते अपने नांऽ दे पैह्ले अक्षर कन्नै शुरू होने आह्लियां 3 चीजां लै जानियां न। केह् लै जाएगा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "किसदे kidnap होने दे chances सब थमां ज्यादा न?",
+      "propuesta": "किसगी अगवा कीते जाने दी सभनें शा मती गुंजैश ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "dead body ठिकाने लाने आस्तै तूं सब थमां पैह्लें किसगी call करेंगा?",
+      "propuesta": "लाश थमां छुटकारा पाने आस्तै तूं सभनें शा पैह्लें किसगी फोन करग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "imaginary robbery team थमां तूं सब थमां पैह्लें किसगी बाहर रक्खेंगा?",
+      "propuesta": "काल्पनिक डकैती च तूं सभनें शा पैह्लें किसगी अपनी टोली चा बाहर रख्गा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "social media ते सब थमां ज्यादा show-off कु'न करदा ऐ?",
+      "propuesta": "समाजी मीडिया पर सभनें शा ज्यादा दिखावा कु'न करदा ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "अज्ज रात पूरी तरह drunk होने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "अज्ज रात पूरी तरह नशे च धुत्त होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "जेल च खत्म होने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "जेल च खत्म होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "desert island ते सालें तगर survive करने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "सुनसान टापू पर सालें तगर जिंदा रौह्ने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Bigg Boss च आने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "Bigg Boss च आने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "हून बी stuffed toy कन्नै सुत्ते होने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "हून बी नरम खिलौने कन्नै सुत्ते होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "40 साल दी उमर च बी parents कन्नै रौहने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "40 साल दी उमर च बी मां-बाप कन्नै रौह्ने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "सवेरै-सवेरै alcohol पीने दे chances किसदे ज्यादा न?",
+      "propuesta": "सवेरै-सवेरै शराब पीने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "सब थमां चंगा kiss करने दे chances किसदे ज्यादा न?",
+      "propuesta": "सभनें शा चंगी चुम्मी देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "सब थमां खराब drive कु'न करदा होग?",
+      "propuesta": "सभनें शा खराब गड्डी कु'न चलांदा होग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "circus च job लैने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "सरकस च नौकरी लैने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "कु'न अपने आप गी असल थमां ज्यादा hot समझदा ऐ?",
+      "propuesta": "कु'न अपने आप गी असल थमां ज्यादा आकर्षक समझदा ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "किसदा joke सुनियै कुसै दा बी हस्सना मुश्किल ऐ?",
+      "propuesta": "किसदा चुटकला सुनियै कुसै दा बी हस्सना मुश्किल ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "party दे बीच अचानक गायब हो जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "पार्टी दे बीच अचानक गायब होई जाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "‘अज्ज नेईं पीना’ आखियै आखिर drunk होने दे chances किसदे ज्यादा न?",
+      "propuesta": "«अज्ज नेईं पीना» आखियै आखिर नशे च धुत्त होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "‘मैं नस्लवादी नेईं, पर...’ आखने दे chances किसदे ज्यादा न?",
+      "propuesta": "‘मैं नस्लवादी नेईं, पर...’ आखने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "दुनिया ते control करने दे chances किसदे ज्यादा न?",
+      "propuesta": "दुनिया पर राज करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "partner दूर होवे तां सब थमां ज्यादा miss कु'न करग?",
+      "propuesta": "अपना प्रेमी साथी दूर होवै तां सभनें शा ज्यादा उसी कु'न याद करग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "70 साल दी उमर च बी hot लग्गने दे chances किसदे ज्यादा न?",
+      "propuesta": "70 साल दी उमर च बी आकर्षक लग्गने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "social media likes गी सब थमां ज्यादा seriously कु'न लैंदा ऐ?",
+      "propuesta": "समाजी मीडिया पर अपनी तस्वीरें गी मिलने आह्ली पसंदां दी सभनें शा ज्यादा चिंता कु'न करदा ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "अज्ज रात sex करने दे chances किसदे ज्यादा न?",
+      "propuesta": "अज्ज रात हमबिस्तर होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "bed च सब थमां चंगा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "बिस्तरे च सभनें शा चंगा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "bed च disaster होने दे chances किसदे ज्यादा न?",
+      "propuesta": "बिस्तरे च सभनें शा बुरा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "बचपन च सब थमां ugly होने दे chances किसदे ज्यादा न?",
+      "propuesta": "बचपन च सभनें शा बदसूरत होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "lottery जित्तियै ticket खोई देने दे chances किसदे ज्यादा न?",
+      "propuesta": "लाटरी जित्तियै टिकट खोई देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Hunger Games जित्तने दे chances किसदे ज्यादा न?",
+      "propuesta": "Hunger Games जित्तने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Olympic medal जित्तने दे chances किसदे ज्यादा न?",
+      "propuesta": "ओलंपिक पदक जित्तने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Paralympic medal जित्तने दे chances किसदे ज्यादा न?",
+      "propuesta": "पैरालंपिक पदक जित्तने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "sex दे दौरान starfish बनियै पए रौहने दे chances किसदे ज्यादा न?",
+      "propuesta": "हमबिस्तर होंदे बेल्लै हत्थ-पैर फलाइयै बिना हिले पए रौह्ने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "bed च सब थमां ज्यादा आवाज कु'न करग?",
+      "propuesta": "बिस्तरे च सभनें शा ज्यादा आवाज कु'न करग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "oral sex च सब थमां चंगा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "मुंह कन्नै यौन सुख सभनें शा चंगा देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "film जां series दिक्खदे बेल्लै बार-बार सवाल कु'न पुछदा ऐ?",
+      "propuesta": "धारावाहिक जां फिल्म दिक्खदे बेल्लै बार-बार सवाल कु'न पुछदा ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "सब थमां बेवकूफ सवाल पुछने दे chances किसदे ज्यादा न?",
+      "propuesta": "सब थमां बेवकूफ सवाल पुछने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "जिंदगी च सब थमां ज्यादा vaginas चाटी चुके होने दे chances किसदे ज्यादा न?",
+      "propuesta": "जिंदगी च सभनें शा ज्यादा योनियां चाटी चुके होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "जिंदगी च सब थमां ज्यादा penises suck करी चुके होने दे chances किसदे ज्यादा न?",
+      "propuesta": "जिंदगी च सभनें शा ज्यादा लिंग चूसी चुके होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "खेढ शुरू थमां drink करने दा नाटक करदा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "खेढ शुरू थमां पीने दा नाटक करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "इस हफ्ते सब थमां ज्यादा sex किसने कीता होग?",
+      "propuesta": "इस हफ्ते सभनें शा ज्यादा हमबिस्तर कु'न होआ होग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "खाना बनांदे-बनांदे घर गी अग्ग लाने दे chances किसदे ज्यादा न?",
+      "propuesta": "खाना बनांदे-बनांदे घर गी अग्ग लाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "इश्क लड़ाने च पूरी तरह नाकाम होने दे chances किसदे ज्यादा न? जे अज्ज रात ओदा इश्क चल्ली पेआ तां उसी दोबारा मुकाबले दा हक ऐ",
+      "propuesta": "इश्क लड़ाने च पूरी तरह नाकाम होने दी सभनें शा मती गुंजैश किसदी ऐ? जे अज्ज रात ओदा इश्क चल्ली पेआ तां उसी दोबारा मुकाबले दा हक ऐ"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "सब थमां बड्डा penis किसदा होने दे chances न?",
+      "propuesta": "सभनें शा बड्डा लिंग किसदा होग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "cheat होई जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "प्रेमी साथी थमां धोखा मिलने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "दोस्त दा partner चुराने दे chances किसदे ज्यादा न?",
+      "propuesta": "दोस्त दा प्रेमी साथी चुराने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "30°C च बी ‘कदें ठंड होई सकदी ऐ’ आखियै jacket लै जाने आला कु'न ऐ?",
+      "propuesta": "30°C च बी «कदें ठंड होई सकदी ऐ» आखियै जैकेट लै जाने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "condom कन्नै रखे होने दे chances किसदे ज्यादा न?",
+      "propuesta": "कंडोम कन्नै रखने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "गलती कन्नै कुसै गी मार देने दे chances किसदे ज्यादा न?",
+      "propuesta": "गलती कन्नै कुसै गी मार देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "अपने ex दी गल्ल सब थमां ज्यादा कु'न करदा ऐ?",
+      "propuesta": "अपने पुराने प्रेमी साथी दी गल्ल सभनें शा ज्यादा कु'न करदा ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "zombie apocalypse च पैह्लें मरने दे chances किसदे ज्यादा न?",
+      "propuesta": "जिंदा लाशें दे हमले च पैह्लें मरने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "horror film च पैह्लें मरने दे chances किसदे ज्यादा न?",
+      "propuesta": "डरावनी फिल्म च पैह्लें मरने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "बेवकूफी करदे-करदे मरने दे chances किसदे ज्यादा न?",
+      "propuesta": "बेवकूफी करदे-करदे मरने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "virgin मरने दे chances किसदे ज्यादा न?",
+      "propuesta": "कदें हमबिस्तर होए बिना मरने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "हून इक होर drink दी सब थमां ज्यादा लोड़ किसगी ऐ?",
+      "propuesta": "हून इक होर पैग दी सभनें शा ज्यादा लोड़ किसगी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "नमा liver फौरन चाहिदा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "नमां जिगर फौरन चाहिदा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "messages दा जवाब कदें नेईं देने आला कु'न ऐ?",
+      "propuesta": "सुनेहें दा जवाब कदें नेईं देने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "conversation च होरें गी बोलन गै नेईं दिंदा कु'न ऐ?",
+      "propuesta": "गल्लबात च होरें गी बोलन गै नेईं दिंदा कु'न ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "bed च बिलकुल देर नेईं टिकने दे chances किसदे ज्यादा न?",
+      "propuesta": "बिस्तरे च बिलकुल देर नेईं टिकने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "हून underwear नेईं पाया होने दे chances किसदे ज्यादा न?",
+      "propuesta": "हून अंदरले कपड़े नेईं पाए होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "party दे बाद केह् होया किश बी याद नेईं रहने दे chances किसदे ज्यादा न?",
+      "propuesta": "party दे बाद केह् होया किश बी याद नेईं रहने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "कदें ब्याह नेईं करने दे chances किसदे ज्यादा न?",
+      "propuesta": "कदें ब्याह नेईं करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "phone खोई देने दे chances किसदे ज्यादा न?",
+      "propuesta": "मोबाइल खोई देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "trip च passport खोई देने दे chances किसदे ज्यादा न?",
+      "propuesta": "सैर करने गेआ पासपोर्ट खोई देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "virginity सब थमां देर कन्नै खोने दे chances किसदे ज्यादा न?",
+      "propuesta": "सभनें शा देर कन्नै पैह्ली बारी हमबिस्तर होने दी गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "partner गी cheat करने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने प्रेमी साथी गी धोखा देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "अपने बच्चे दा नांऽ series/film/game character पर रखने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने बच्चे दा नांऽ धारावाहिक, फिल्म जां वीडियो खेढ दे किरदार पर रखने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "‘चलो बाहर चलने आं’ propose करियै बाद च आप आलस करने आला कु'न ऐ?",
+      "propuesta": "«चलो बाहर चलने आं» आखियै बाद च आप आलस करने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "sex करदे सब थमां ज्यादा calories कु'न burn करग?",
+      "propuesta": "हमबिस्तर होंदे बेल्लै सभनें शा ज्यादा कैलोरी कु'न खर्च करग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "condom दोबारा इस्तेमाल करने दे chances किसदे ज्यादा न?",
+      "propuesta": "कंडोम दोबारा इस्तेमाल करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "इत्त्थै बैठे कुसै दे मां-बाप चा कुसै कन्नै sex करने दे chances किसदे ज्यादा न?",
+      "propuesta": "इत्थै बैठे कुसै दे मां-बाप चा कुसै कन्नै हमबिस्तर होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "हर plan आस्तै ready रहने आला कु'न ऐ?",
+      "propuesta": "हर कार्यक्रम आस्तै तैयार रौह्ने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "अपना नांऽ बदलियै दूए देश च बस जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपना नांऽ बदलियै दूए देश च बस जाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "ईसाई नन बनने दे chances किसदे ज्यादा न?",
+      "propuesta": "साध्वी बनने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "stripper बनने दे chances किसदे ज्यादा न?",
+      "propuesta": "नाचदे-नाचदे कपड़े उतारने आह्ला कलाकार बनने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "public च नंगा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "लोकें दे सामने नंगा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "class च सुत्ती जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "जमात च सुत्ती जाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "party च किसी complete stranger कन्नै दोस्ती करने दे chances किसदे ज्यादा न?",
+      "propuesta": "पार्टी च कुसै अंजान बंदे कन्नै दोस्ती करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "famous होने दे chances किसदे ज्यादा न?",
+      "propuesta": "मशहूर होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "casino च अमीर बनने दे chances किसदे ज्यादा न?",
+      "propuesta": "casino च अमीर बनने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "private parts च piercing कराने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने गुप्त अंगें च छेद कराइयै गह्ना पाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "condoms expire होई जाने तगर इस्तेमाल नेईं करने दे chances किसदे ज्यादा न?",
+      "propuesta": "कंडोमें दी मियाद मुक्कने तगर इस्तेमाल नेईं होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "गलती कन्नै secret खोल देने दे chances किसदे ज्यादा न?",
+      "propuesta": "गलती कन्नै कोई राज़ खोल देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "public च masturbate करने दे chances किसदे ज्यादा न?",
+      "propuesta": "लोकें दे सामने अपने आप गी काम-सुख देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "सब थमां ज्यादा बार masturbate कु'न करदा होग?",
+      "propuesta": "सभनें शा ज्यादा बार अपने आप गी काम-सुख कु'न दिंदा होग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "fight च फसने दे chances किसदे ज्यादा न?",
+      "propuesta": "लड़ाई च फसने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "होरें दे birthdays सब थमां ज्यादा कु'न भुल्लदा ऐ?",
+      "propuesta": "होरें दे जन्मदिन सभनें शा ज्यादा कु'न भुल्लदा ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "अपने partner दा birthday भुल्लने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने प्रेमी साथी दा जन्मदिन भुल्लने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "गंजा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "गंजा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "सब थमां गलत moment ते हस्सने दे chances किसदे ज्यादा न?",
+      "propuesta": "सभनें शा गलत मौके पर हस्सने दी गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "इक हफ्ता पैह्लें मिले बंदे दा नांऽ tattoo कराने दे chances किसदे ज्यादा न?",
+      "propuesta": "इक हफ्ता पैह्लें मिले बंदे दा नांऽ शरीर पर गोदाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "पाद मारियै आखिर तगर deny करने आला कु'न ऐ?",
+      "propuesta": "पाद मारियै आखिर तगर नेईं मनने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "अज्ज रात सब थमां पैह्लें घर जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "अज्ज रात सब थमां पैह्लें घर जाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "adopted होने दे chances किसदे ज्यादा न?",
+      "propuesta": "गोद लैता गेआ बच्चा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "brothel दा VIP customer होने दे chances किसदे ज्यादा न?",
+      "propuesta": "वेश्यालय दा खास ग्राहक होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "सब थमां controlling होने दे chances किसदे ज्यादा न?",
+      "propuesta": "होरें पर काबू रखने आह्ला होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "police थमां arrest होने दे chances किसदे ज्यादा न?",
+      "propuesta": "पुलस थमां गिरफ्तार होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "सब थमां पैह्लें बच्चे किसदे होन दे chances न?",
+      "propuesta": "सभनें शा पैह्लें बच्चे किसदे होग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "unfaithful होने दे chances किसदे ज्यादा न?",
+      "propuesta": "प्रेमी साथी कन्नै बेवफाई करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "partner दे पैसें ते पलने दे chances किसदे ज्यादा न?",
+      "propuesta": "प्रेमी साथी दे पैसें पर पलने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "गरीब होने दे chances किसदे ज्यादा न?",
+      "propuesta": "गरीब होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "kiss गी professional तरीके कन्नै dodge करने आला कु'न ऐ?",
+      "propuesta": "चुम्मी देने आह्ले थमां सिर हटा लैने च माहिर कु'न ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "sugar baby बनने दे chances किसदे ज्यादा न?",
+      "propuesta": "पैसें दे बदले कुसै अमीर ते मती उमर दे साथी कन्नै रौह्ने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "sex दे दौरान submissive होने दे chances किसदे ज्यादा न?",
+      "propuesta": "हमबिस्तर होंदे बेल्लै दब्बू होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "चुपके-चुपके बहुत सनकी होने दे chances किसदे ज्यादा न?",
+      "propuesta": "चुपके-चुपके बहुत सनकी होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Squid Game survive करने दे chances किसदे ज्यादा न?",
+      "propuesta": "Squid Game च जिंदा बचने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "social media ते photo पांदे बेल्लै बाकी लोक चंगे लग्गे जां नेईं, care नेईं करने आला कु'न ऐ?",
+      "propuesta": "समाजी मीडिया पर फोटो पांदे बेल्लै बाकी लोक चंगे लग्गे जां नेईं, परवाह नेईं करने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "अज्ज रात इत्त्थै होने करी मां-बाप थमां सजा मिलने दे chances किसदे ज्यादा न?",
+      "propuesta": "अज्ज रात इत्त्थै होने करी मां-बाप थमां सजा मिलने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "message दा जवाब देने च दो हफ्ते लाने दे chances किसदे ज्यादा न?",
+      "propuesta": "सुनेहे दा जवाब देने च दो हफ्ते लाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "तुगी toilet पकड़े होइयै उल्टी करदे बेल्लै help कु'न करग?",
+      "propuesta": "तुगी टट्टीघर दे कटोरे गी पकड़े होइयै उल्टी करदे बेल्लै मदद कु'न करग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "सब थमां बड्डा dildo किसदे कोल होने दे chances न?",
+      "propuesta": "सभनें शा बड्डा नकली लिंग किसदे कोल होग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "club च entry ban होने दे chances किसदे ज्यादा न?",
+      "propuesta": "नाच-गाने आह्ली थाह्र च जाने पर रोक लग्गने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "इक दिन च सब थमां ज्यादा sex करने दे chances किसदे ज्यादा न?",
+      "propuesta": "इक दिन च सभनें शा ज्यादा हमबिस्तर होने दी गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "सब थमां ज्यादा pubic hair किसदे होने दे chances न?",
+      "propuesta": "सभनें शा ज्यादा गुप्त अंगें दे बाल किसदे होने दी गुंजैश ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "सब थमां चंगा butt किसदा होने दे chances न?",
+      "propuesta": "सभनें शा चंगा पिछवाड़ा किसदा होने दी गुंजैश ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "जिसदे parents आपस च भाई-भैन होन—ऐसे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "किसदे मां-बाप आपस च प्रा-भैन होने दी सभनें शा मती गुंजैश ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "सब थमां खराब music taste किसदा ऐ?",
+      "propuesta": "संगीत दी सभनें शा खराब पसंद किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "sexual performance problems होने दे chances किसदे ज्यादा न?",
+      "propuesta": "यौन ताकत च दिक्कत होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "जिसगी आप ugly समझदा होवे ओदे कन्नै sex करने दे chances किसदे ज्यादा न?",
+      "propuesta": "बदसूरत समझे जाने आह्ले कुसै कन्नै हमबिस्तर होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "better marks आस्तै teacher कन्नै sex करने दे chances किसदे ज्यादा न?",
+      "propuesta": "मते नंबर लैने आस्तै अध्यापक कन्नै हमबिस्तर होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "unplanned pregnancy होने जां कुसै गी pregnant करने दे chances किसदे ज्यादा न?",
+      "propuesta": "बिना योजना गर्भ ठहरने जां कुसै गी गर्भवती करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "अपना reality show होने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपना असल जिंदगी आह्ला टीवी कार्यक्रम होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "अपने partner गी सब थमां पैह्लें छोड़ने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने प्रेमी साथी गी सभनें शा पैह्लें छोड़ने दी गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "अज्ज दी party उल्टी करियै मुकाने दे chances किसदे ज्यादा न?",
+      "propuesta": "अज्ज दी पार्टी उल्टी करियै मुकाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Viagra लैने दे chances किसदे ज्यादा न?",
+      "propuesta": "Viagra लैने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "farm ते काम करने दे chances किसदे ज्यादा न?",
+      "propuesta": "खेतीबाड़ी आह्ली थाह्र पर कम्म करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "club जा के इक बारी बी dance नेईं करने आला कु'न ऐ?",
+      "propuesta": "नाच-गाने आह्ली थाह्र जा के इक बारी बी नेईं नच्चने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "सब थमां ज्यादा porn कु'न दिक्खदा होग?",
+      "propuesta": "सभनें शा ज्यादा अश्लील फिल्मां कु'न दिक्खदा होग?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "अपने ex कन्नै वापस relation च जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने पुराने प्रेमी साथी कन्नै वापस रिश्ता बनाने दी सभनें शा मती गुंजैश किसदी ऐ?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
