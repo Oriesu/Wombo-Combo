@@ -171,6 +171,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          144
+        ]
       ]
     }
   },
@@ -2680,12 +2686,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 177,
       "original": "Spolkl/a bys sperma cizího člověka za 500 €? Za kolik bys to udělal/a?",
       "propuesta": "Spolkl/a bys sperma cizího člověka za 12 500 Kč? Za kolik bys to udělal/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- ti musí udělat cucflek kamkoli na těle, jinak ---- vypije 3 loky",
+      "propuesta": "---- ti musí udělat cucflek na místě na těle podle svého výběru. Když to neudělá, ty vypiješ 3 loky."
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- ti zašeptá otázku do ucha. Odpověz nahlas, aby to slyšeli všichni. Kdo chce znát otázku, musí vypít 5 loků; potom mu ji ten člověk zašeptá",
+      "propuesta": "---- ti zašeptá otázku do ucha. Odpověz nahlas, aby to slyšeli všichni. Kdo chce znát otázku, musí vypít 5 loků; potom mu ji zašeptej do ucha"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Vypij drink od ----",
+      "propuesta": "Dopij sklenici hráče ----"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "Vypij 2 loky bez rukou. Když to nezvládneš, vypij 4",
+      "propuesta": "Vypij 2 loky bez rukou. Když to nezvládneš, vypij za trest 4 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Polib ---- na záda a pusou něco nakresli. Když odmítneš nebo neuhodne, co jsi nakreslil/a, vypij 3 loky",
+      "propuesta": "Polibky nakresli na záda ---- cokoli chceš. Když to neuděláš nebo hráč neuhodne, co jsi nakreslil/a, vypij 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 35,
+      "original": "Každý hráč vybere jedno slovo. Pošli někomu zprávu obsahující všechna tato slova, nebo vypij 4 doušky",
+      "propuesta": "Každý hráč vybere jedno slovo. Pošli někomu zprávu obsahující všechna tato slova, nebo vypij 4 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "Smyslně si cucaj prst",
+      "propuesta": "Smyslně si cucej prst"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Pod první fotku, kterou uvidíš po otevření Instagramu, napiš „Uff, HOT“",
+      "propuesta": "Pod první fotku, kterou uvidíš po otevření Instagramu, napiš „Uf, to je ale žhavé!“"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Odpověz na náhodnou story tím, co určí skupina, nebo vypij 3 loky",
+      "propuesta": "Odpověz na náhodný příběh na sociální síti tím, co určí skupina, nebo vypij 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Řekni nejvíc šokující vtip, který znáš, nebo vypij 2 loky",
+      "propuesta": "Řekni nejurážlivější vtip, který znáš, nebo vypij 2 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Nech ----, ať zveřejní story na tvém Instagramu. Musí tam zůstat do konce hry",
+      "propuesta": "Nech ----, ať zveřejní příběh na tvém Instagramu. Musí tam zůstat do konce hry"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Nech ----, ať tě 7 sekund drží za zadek. Když jeden z vás odmítne, vypiješ 3 loky",
+      "propuesta": "Nech ----, ať tě 7 sekund osahává na zadku. Kdo odmítne, vypije 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Jaké je hlavní město Kyrgyzstánu? Odpověz správně, nebo vypij 2 loky. Hodně štěstí",
+      "propuesta": "Jaké je hlavní město Kyrgyzstánu? Odpověz, nebo vypij 2 loky. Máš smůlu!"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "20 sekund běhej na místě a zpívej, zatímco po tobě skupina hází věci, nebo vypij 5 loků",
+      "propuesta": "20 sekund cvič na místě a zpívej, zatímco po tobě skupina hází věci, nebo vypij 5 loků"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Jedno kolo měj jednu ruku na rameni hráče po pravici a jednu nohu na hráči po levici. Když se pustíš, vypij 4 loky",
+      "propuesta": "Jedno kolo měj jednu ruku na rameni hráče po pravici a jednu nohu na hráči po levici. Pokud to neuděláš nebo ruku či nohu sundáš, vypij 4 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Skupina zveřejní fotku podle svého výběru do tvých stories. Když odmítneš nebo ji smažeš, naplň sklenici a vypij ji do dna",
+      "propuesta": "Skupina zveřejní fotku podle svého výběru do tvých příběhů na sociální síti. Když odmítneš nebo ji smažeš, naplň sklenici a vypij ji do dna"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Ostatní vyberou video. Když se na něj podíváš bez smíchu, pijí všichni. Když se zasměješ, piješ ty",
+      "propuesta": "Ostatní vyberou video. Když se na něj podíváš až do konce bez smíchu, pijí všichni. Když se zasměješ, piješ ty"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Člověku, kterého vybere ----, pošli 'Myslím, že dneska skončím v trojce' a pak 'Ups, špatný člověk', nebo vypij 3 loky",
+      "propuesta": "Člověku, kterého vybere ----, pošli 'Myslím, že dneska budu mít trojku' a pak 'Ups, spletlo se mi číslo', nebo vypij 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Pošli selfie ex, nebo vypij 3 loky",
+      "propuesta": "Pošli bývalému partnerovi nebo bývalé partnerce fotku sebe, nebo vypij 3 loky"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    145
   ]
 }
 <!-- AUDIT-END -->
