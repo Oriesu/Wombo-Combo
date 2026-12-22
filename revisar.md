@@ -85,6 +85,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -621,11 +627,123 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "Ein hässliches Gesicht und einen unglaublichen Körper oder ein wunderschönes Gesicht und einen komplett fertigen Körper haben?",
       "propuesta": "Ein arschhässliches Gesicht und einen tollen Körper oder ein wunderschönes Gesicht und einen total unattraktiven Körper haben?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Wen stalkst du normalerweise online?",
+      "propuesta": "Wessen Profil schaust du dir heimlich am häufigsten an?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Ihr lauft alle einen Marathon: Wer kommt zuerst ins Ziel, wem fallen fast die Lungen raus und wer schummelt?",
+      "propuesta": "Ihr lauft alle einen Marathon: Wer kommt zuerst ins Ziel, wer keucht sich fast die Lunge aus dem Leib und wer schummelt?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Wie oft hast du an einem Tag masturbiert?",
+      "propuesta": "Wie oft hast du höchstens an einem einzigen Tag masturbiert?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Was ist dein Rekord beim Masturbieren an einem Tag?",
+      "propuesta": "Was ist dein Tagesrekord beim Masturbieren?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Was wäre deine erste Frage, wenn du nach 100 Jahren eingefroren wieder aufwachst?",
+      "propuesta": "Was wäre deine erste Frage, wenn du nach 100 Jahren im Tiefschlaf wieder auftauen und aufwachen würdest?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Erzähl von deinem letzten Mal Sex.",
+      "propuesta": "Erzähl, wie es beim letzten Mal Sex war."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Von welchem Spieler würdest du dir ein XXX-Video anschauen?",
+      "propuesta": "Von welchem Spieler würdest du dir ein Pornovideo anschauen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Würdest du deinem Partner verzeihen, wenn er dich mit deinem besten Freund oder deiner besten Freundin betrügt?",
+      "propuesta": "Würdest du deinem Partner oder deiner Partnerin verzeihen, wenn du mit deinem besten Freund oder deiner besten Freundin betrogen würdest?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Was würdest du tun, wenn du im Nachttisch deiner Mutter einen Vibrator findest?",
+      "propuesta": "Was würdest du tun, wenn du auf dem Nachttisch deiner Mutter einen Vibrator findest?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Was würdest du tun, wenn der Partner deines Geschwisters mit dir flirtet?",
+      "propuesta": "Was würdest du tun, wenn dich der Partner oder die Partnerin deiner Schwester oder deines Bruders anmachen würde?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Was würdest du tun, wenn dein Partner verlangt, dass du seinen Namen tätowierst?",
+      "propuesta": "Was würdest du tun, wenn dein Partner dich bittet, dir seinen Namen tätowieren zu lassen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Wer von den Spielern hat deiner Meinung nach den größten, den kleinsten und den hässlichsten?",
+      "propuesta": "Wer von den Spielern hat deiner Meinung nach den größten, den kleinsten und den hässlichsten Schwanz?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Zeig auf den Spieler mit dem besten Körper",
+      "propuesta": "Zeig auf den Spieler, der deiner Meinung nach den besten Körper hat"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Wenn du deinem Kind irgendeinen Namen der Welt geben müsstest, welchen?",
+      "propuesta": "Wenn du deinem Kind den Namen eines Ortes auf der Welt geben müsstest, welcher wäre es?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Würdest du für 300 Euro/Franken eine Kakerlake essen? Für wie wenig würdest du es machen?",
+      "propuesta": "Würdest du für 300 Euro/Franken eine Kakerlake essen? Für wie viel Geld würdest du es machen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Ihr geht alle auf eine Party: Wer schläft zuerst ein, wer bekommt eine Alkoholvergiftung und wer schläft mit dem Gastgeber?",
+      "propuesta": "Ihr geht alle auf eine Party: Wer schläft zuerst ein, wer landet im Alkoholkoma und wer schläft mit dem Gastgeber oder der Gastgeberin?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
