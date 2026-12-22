@@ -4,7 +4,7 @@ Usar en la auditoría de todos los catálogos. **No es una lista universal de pa
 
 ## Detección obligatoria más allá de la lista
 
-1. En **cada catálogo cuya escritura dominante no sea latina**, recorrer todas las cadenas de las dos plataformas y registrar toda secuencia de letras latinas mediante propiedades Unicode (por ejemplo `\\p{Script=Latin}`, con modo Unicode). No limitar el detector a las palabras de esta lista ni a ASCII; analizar también palabras raras, plurales, compuestos, citas y frases completas. Detectar letras como palabras completas con límites Unicode, no dentro de una palabra local con diacríticos.
+1. En **cada catálogo cuya escritura dominante no sea latina**, recorrer todas las cadenas de las dos plataformas y registrar toda secuencia de letras latinas mediante propiedades Unicode (por ejemplo `\\p{Script=Latin}`, con modo Unicode). No limitar el detector a las palabras de esta lista ni a ASCII; analizar también palabras raras, plurales, compuestos, citas y frases completas. Detectar letras como palabras completas con límites Unicode, no dentro de una palabra local con diacríticos. Excluir las marcas combinantes aisladas de otras escrituras: una secuencia debe empezar por una letra latina; permitir diacríticos ligados a esa letra, no extraer como palabra una vocal dependiente de otra escritura.
 2. En cualquier alfabeto, buscar también los candidatos comunes siguientes, incluyendo flexiones, y comparar con las referencias. No confundir un nombre propio, sigla, unidad, título, marca o préstamo local legítimo con una traducción incompleta.
 3. Priorizar enunciados íntegros o fragmentos largos en otra lengua, expresiones corrientes como `guess`, `refuse`, `message`, `partner`, `chance`, `show`, `head`, `smell`, `random`, `success`, y frases híbridas dentro de las mecánicas. Comprobar especialmente que no se cambie quién actúa o bebe, ni cantidades, negaciones o recompensas.
 4. Si aparece una expresión no listada, comprobarla y ampliar la lista cuando sea reutilizable. Mantener todos los marcadores y diferencias de plataforma. No marcar un bloque revisado únicamente porque la búsqueda ya no arroje coincidencias.
@@ -12,7 +12,7 @@ Usar en la auditoría de todos los catálogos. **No es una lista universal de pa
 
 ## Candidatos compartidos
 
-Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositorio (`ios` y `non_ios`), identificando 187 archivos principalmente no latinos correspondientes a 94 idiomas/regiones. Incluye palabras y frases latinas recurrentes de al menos tres de esos idiomas, más candidatos previos y concretos detectados. Es una selección **de detección**, no una afirmación de error en todos los usos. El [inventario bruto](codeswitching-inventario.json) conserva asimismo las formas raras, ocurrencias y frases recurrentes, para que una palabra ausente del índice principal nunca quede excluida.
+Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositorio (`ios` y `non_ios`), identificando 187 archivos principalmente no latinos correspondientes a 94 idiomas/regiones. Incluye palabras y frases latinas recurrentes de al menos tres de esos idiomas, más candidatos previos y concretos detectados. Es una selección **de detección**, no una afirmación de error en todos los usos. El [inventario bruto](codeswitching-inventario.json) conserva asimismo las formas raras, ocurrencias, frases recurrentes, formas híbridas y límites ambiguos de escritura, para que una palabra ausente del índice principal nunca quede excluida.
 
 - abandoned
 - abandoned building
@@ -42,6 +42,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - addicted
 - addiction
 - admit
+- adolf hitler
 - adopted
 - adult
 - advertising
@@ -208,6 +209,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - battery
 - battery life
 - battle
+- bdsm
 - be
 - beach
 - bean
@@ -483,6 +485,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - chin
 - china
 - chlamydia
+- chocolate
 - chocolate fountain
 - chocolate spread
 - choose
@@ -623,6 +626,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - court evidence
 - cousin
 - cover
+- covid
 - cow
 - coworker
 - crack
@@ -704,6 +708,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - delete
 - demo
 - democratic
+- democratic state
 - demonstration
 - denial
 - dentist
@@ -757,6 +762,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - distant
 - distant cousin
 - diy
+- dj
 - dm
 - dna
 - do
@@ -1110,6 +1116,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - french
 - french kiss
 - frenulum
+- frida kahlo
 - friend
 - friend with benefits
 - friend zone
@@ -1185,12 +1192,14 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - golden shower
 - good
 - good life
+- google
 - goosebumps
 - gorilla
 - gossip
 - gossip tv
 - got
 - government
+- gps
 - grab
 - grade
 - grandmother
@@ -1215,6 +1224,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - guess
 - guilty
 - guilty pleasure
+- guinness
 - guinness record
 - gum
 - guru
@@ -1290,6 +1300,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - history
 - hit
 - hit songs
+- hitler
 - hobbies
 - hobby
 - hold
@@ -1403,6 +1414,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - insert
 - inside
 - insist
+- instagram
 - instagram stories
 - instagram story
 - install
@@ -1458,6 +1470,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - just
 - justify
 - ka
+- kajol
 - kala
 - kama
 - kamasutra
@@ -1838,6 +1851,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - nunca
 - nursery
 - nursery rhyme
+- nutella
 - nymphomaniac
 - object
 - object balance
@@ -1872,8 +1886,10 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - on
 - once
 - one
+- one direction
 - online
 - only
+- onlyfans
 - oops
 - open
 - open relationship
@@ -2016,6 +2032,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - phone wallpaper
 - phone-call
 - photo
+- photo instagram
 - photo like
 - photo post
 - photo upload
@@ -2082,6 +2099,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - porn star
 - porn version
 - porn video
+- pornhub premium
 - porno
 - pornographic
 - porridge
@@ -2216,6 +2234,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - ready
 - real
 - realistic
+- realistic penis draw
 - realistic wish
 - reality
 - reality show
@@ -2369,6 +2388,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - sanitary
 - sanitary pad
 - santa
+- santa claus
 - sauce
 - save
 - scam
@@ -2491,6 +2511,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - sexy underwear
 - sexy voice
 - shadow
+- shakira
 - shame
 - shape
 - shape guess
@@ -2691,6 +2712,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - steal
 - step
 - stereotypical
+- sti
 - stick
 - sticker
 - sticker album
@@ -2786,6 +2808,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - synonym
 - synonyms
 - syringe
+- t-rex
 - t-shirt
 - t-shirts
 - t-shirts swap
@@ -2807,6 +2830,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - tantan
 - tap
 - taps
+- tarzan
 - taste
 - tasty
 - tattoo
@@ -2859,6 +2883,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - than
 - that
 - the
+- the simpsons
 - their
 - them
 - then
@@ -2897,9 +2922,11 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - time
 - time starts now
 - times
+- tinder
 - tinder date
 - tip
 - tips
+- titanic
 - titjob
 - to
 - toast
@@ -2910,6 +2937,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - toenail
 - toes
 - toilet
+- toilet block
 - toilet bowl
 - toilet brush
 - toilet clog
@@ -2990,6 +3018,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - tv quiz show
 - twerk
 - twister
+- twitch
 - twitch stream
 - two
 - type
@@ -3054,6 +3083,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - venue
 - version
 - very
+- viagra
 - vibe
 - vibrator
 - vice
@@ -3128,6 +3158,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - weeks
 - weight
 - weird
+- weird porn video
 - well
 - were
 - wet
@@ -3135,6 +3166,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - what
 - what a bunch of assholes
 - what a shitty mobile phone
+- whatsapp
 - whatsapp contact
 - whatsapp group
 - whatsapp message
@@ -3165,6 +3197,7 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - with
 - without
 - womanizer
+- wombo combo
 - won
 - wood
 - woof
@@ -3219,463 +3252,3 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - zombies
 - zone
 - zoo
-- ِ flirt
-- ा album
-- ा beer
-- ा boss
-- ा butt
-- ा challenge
-- ा cheat
-- ा chlamydia
-- ा dance
-- ा dentist
-- ा dildo
-- ा doubt
-- ा drink
-- ा drunk
-- ा erotic dream
-- ा fart
-- ा feel
-- ा flirt
-- ा frida kahlo
-- ा glass
-- ा hangover
-- ा hide
-- ा hitler
-- ा hot
-- ा instagram
-- ा kiss
-- ा late
-- ा liver
-- ा masturbate
-- ा miss
-- ा music taste
-- ा neighbor
-- ा nickname
-- ा number
-- ा partner
-- ा party
-- ा penis
-- ा pet
-- ा phone sex
-- ा player
-- ा porn
-- ा porn star
-- ा predictable
-- ा pubic hair
-- ा relationship
-- ा restaurant
-- ा round
-- ा school
-- ा sex
-- ा show-off
-- ा smoke
-- ा social media
-- ा speech
-- ा spell
-- ा spit
-- ा sti
-- ा success
-- ा surname
-- ा tarzan
-- ा tattoo
-- ा threesome
-- ा toilet
-- ा travel
-- ा trust
-- ा try
-- ा turn on
-- ा underwear
-- ा xxx
-- ां condom
-- ां drink
-- ि arijit singh
-- ि bdsm
-- ि boss
-- ि challenge
-- ि ex
-- ि kajol
-- ि partner
-- ि pet
-- ि santa claus
-- ि sex
-- ि shakira
-- ि taste
-- ि virginity
-- ी act
-- ी anal sex
-- ी anime
-- ी bdsm
-- ी bed
-- ी bill
-- ी boss
-- ी bra
-- ी breakup
-- ी call
-- ी capital
-- ी car
-- ी cheat
-- ी club
-- ी complaint
-- ी count
-- ी dance
-- ी date
-- ी deep
-- ी dj
-- ी drink
-- ी erection
-- ी fantasy
-- ी film
-- ी flirt
-- ी friendzone
-- ी game
-- ी glass
-- ी glasses
-- ी google
-- ी guess
-- ी high
-- ी identity
-- ी insist
-- ी instagram
-- ी job
-- ी kiss
-- ी list
-- ी masturbate
-- ी nude photo
-- ी nutella
-- ी one direction
-- ी oral sex
-- ी orgasm
-- ी orgy
-- ी partner
-- ी party
-- ी pet
-- ी photo
-- ी photo instagram
-- ी player
-- ी porn version
-- ी pornhub premium
-- ी potty
-- ी provocative photo
-- ी quality
-- ी reggaeton
-- ी relationship
-- ी scratch
-- ी search
-- ी sensual
-- ी severe allergy
-- ी sex
-- ी sexual fantasy
-- ी shakira
-- ी shower
-- ी slip
-- ी slow
-- ी social media
-- ी stalk
-- ी sti
-- ी story
-- ी t-shirt
-- ी tarzan
-- ी team
-- ी the simpsons
-- ी time
-- ी tinder
-- ी titanic
-- ी toilet
-- ी twitch
-- ी underwear
-- ी viagra
-- ी virgin
-- ी virginity
-- ी voodoo doll
-- ी whatsapp
-- ी wombo combo
-- ी zip
-- ूं cupid
-- ूं first
-- ूं pregnant
-- ूं sex
-- ूं t-rex
-- े alcohol
-- े arrest
-- े baby
-- े bed
-- े bedside table
-- े birthdays
-- े body swap
-- े bonnet
-- े boss
-- े breasts
-- े call
-- े challenges
-- े changing room
-- े chocolate
-- े cigarette
-- े crush
-- े daring
-- े dirty
-- े disgusting
-- े drink
-- े drunk
-- े embarrassing
-- े ending
-- े ex
-- े exams
-- े family member
-- े fantasy
-- े flirt
-- े funny
-- े glass
-- े glasses
-- े guess
-- े hot
-- े ice cubes
-- े imagine
-- े instagram
-- े job
-- े kidnap
-- े kiss
-- े likes
-- े marathon
-- े marks
-- े masturbate
-- े member
-- े message
-- े messages
-- े moan
-- े offensive joke
-- े onlyfans
-- े oral sex
-- े orgasm
-- े owner
-- े parents
-- े partner
-- े party
-- े pet
-- े phone
-- े photo
-- े pizza order
-- े player
-- े potty
-- े puppy
-- े race
-- े realistic penis draw
-- े reject
-- े same gender
-- े same gesture
-- े santa claus
-- े secret
-- े serious
-- े sex
-- े sex toys
-- े sexy
-- े shot
-- े smart
-- े social media
-- े sti
-- े striptease
-- े tarzan
-- े taste
-- े tattoo
-- े thoughts
-- े toilet block
-- े triplets
-- े uber
-- े uncomfortable
-- े underwear
-- े video
-- े weird porn video
-- े whatsapp
-- े wombo combo
-- ें accept
-- ें anal sex try
-- ें bill
-- ें breakup
-- ें cheating
-- ें dance
-- ें drink
-- ें kiss
-- ें onlyfans
-- ें oral sex
-- ें semen
-- ें sex
-- ें sexual
-- ें tattoo
-- ें underwear
-- ै sex
-- ै threesome
-- ो best sex
-- ो birthday
-- ो boyfriend
-- ो challenge
-- ो condom
-- ो ex
-- ो face
-- ो glass
-- ो guess
-- ो hitler
-- ो innocent
-- ो insist
-- ो instagram
-- ो last
-- ो letter
-- ो makeup
-- ो number
-- ो partner
-- ो pay
-- ो penis
-- ो penis measure
-- ो pet
-- ो phone number
-- ो plan cancel
-- ो player
-- ो reality show
-- ो regret
-- ो round
-- ो sex
-- ो sexual incident
-- ो shot
-- ो tinder
-- ो video
-- ா details
-- ா leash
-- ி download
-- ி exams
-- ி pandas
-- ி permission
-- ி storage
-- ி tower
-- ி wallpaper
-- ி whatsapp
-- ீ bully
-- ீ danger
-- ீ t-rex
-- ு argument
-- ு backpack
-- ு benefit
-- ு blame
-- ு butter
-- ு caption
-- ு chlamydia
-- ு comment
-- ு country
-- ு covid
-- ு cupid
-- ு damage
-- ு deep
-- ு flip
-- ு genders
-- ு gps
-- ு hamster
-- ு jacket
-- ு masterclass
-- ு offence
-- ு poker
-- ு puff
-- ு puppy
-- ு revenge
-- ு romantic
-- ு servant
-- ு slow motion
-- ு squat
-- ு starfish
-- ு strap-on
-- ு the
-- ு threaten
-- ு trash tv
-- ு twister
-- ு unfaithful
-- ு wednesday
-- ு weekend
-- ு whatsapp
-- ு wi-fi
-- ே happiest
-- ே matter
-- ே referee
-- ே sanitary pad
-- ை band
-- ை baton
-- ை blank
-- ை forever
-- ை instagram
-- ை instrument
-- ை officer
-- ை sacrifice
-- ை shark
-- ை station
-- ை upside
-- ை vinegar
-- ை whatsapp
-- ை zoo
-- ் actors
-- ் adolf hitler
-- ் armpit
-- ் asexual
-- ் back
-- ் background
-- ் balloons
-- ் bdsm
-- ் bedroom
-- ் beg
-- ் bonnet
-- ் boxing gloves
-- ் bridge
-- ் bunker
-- ் capital
-- ் cemetery
-- ் changing
-- ் chorus
-- ் choruses
-- ் colleagues
-- ் cupcake
-- ் dare
-- ் democratic state
-- ் diarrhea
-- ் flip
-- ் fountain
-- ் freaks
-- ் frozen
-- ் g
-- ் garbage truck
-- ் guinness
-- ் hitler
-- ் holiday
-- ் horn
-- ் horse
-- ் host
-- ் imagination
-- ் instagram
-- ் jar
-- ் magazine
-- ் make
-- ் marathon
-- ் marriage
-- ் meaning
-- ் microphone
-- ் naughty
-- ் nazi salute
-- ் non
-- ் offensive
-- ் opener
-- ் opinion
-- ் points
-- ் pong
-- ் pray
-- ் prison toilets
-- ் psychiatric
-- ் scare
-- ் selfie
-- ் shoot
-- ் smartest
-- ் splash
-- ் story
-- ் tarzan
-- ் tea
-- ் tone
-- ் version
-- ் vip customer
-- ் voodoo
-- ் weapon
-- ் whatsapp
-- ் wombo combo
-- ் you
