@@ -85,6 +85,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -2889,12 +2895,404 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "अपने ex कन्नै वापस relation च जाने दे chances किसदे ज्यादा न?",
       "propuesta": "अपने पुराने प्रेमी साथी कन्नै वापस रिश्ता बनाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "3 सर्दियां तगर ठंडे पानी कन्नै नहाना जां अगली 3 crushes थमां reject होना?",
+      "propuesta": "3 सर्दियां तगर ठंडे पानी कन्नै नहाना जां अगली 3 हस्तियां जिनें कन्नै तुगी प्यार होऐ, तेरे प्यार गी ठुकराई देन?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "बालें आले नाभी थमां shot पीना जां दंद नेईं होने आले कुसै बंदे कन्नै tongue kiss?",
+      "propuesta": "बालें आह्ली नाभी थमां इक नन्हा पैग पीना जां दंद नेईं होने आह्ले कुसै बंदे गी जीभ कन्नै चुम्मी देना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "हर छींक कन्नै gender बदलना जां baby ते cupcake च फर्क नेईं समझी सकना?",
+      "propuesta": "हर छींक कन्नै लिंग बदली जाना जां निक्के बच्चे ते कपकेक च फर्क नेईं कर सकना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "इक साल रोज porridge खाना जां 3 महीने रोज furniture कन्नै छोटी उंगली ठोकना?",
+      "propuesta": "इक साल रोज दलिया खाना जां 3 महीने रोज पैर दी निक्की उंगली घर दे लकड़ी दे समाने कन्नै ठोकना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "सारी जिंदगी सिरफ salad खाना जां जिंदगी च इक बारी human flesh खाना?",
+      "propuesta": "सारी जिंदगी सिरफ सलाद खाना जां जिंदगी च इक बारी मनुक्ख दा मास खाना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "अपने pet गी खाना जां pet तुगी खा जाए?",
+      "propuesta": "अपने पालतू जानवर गी खाना जां ओह् तुगी खाई लै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "हर बेल्लै बेसुरा गाने आले कन्नै रौहना जां cooking पसंद करने पर बहुत खराब खाना बनाने आले कन्नै?",
+      "propuesta": "हर बेल्लै बेसुरा गाने आह्ले कन्नै रौह्ना जां खाना बनाना पसंद करने पर बड़ा खराब खाना बनाने आह्ले कन्नै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "जदूं कोई आखै ‘कुत्थें जा रेहा ऐं?’ तां orgasm होई जाए जां दिलजीत दोसांझ दा गाना लगदे गै अपने उप्पर उल्टी होई जाए?",
+      "propuesta": "जदूं कोई आखै «कुत्थें जा रेहा ऐं?» तां वीर्य निकलै जां दिलजीत दोसांझ दा गाना लगदे गै अपने उप्पर उल्टी होई जाए?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "partner cheat नेईं करदा फ्ही बी हमेशा शक करना जां partner सच च cheat करै पर तुगी कदें पता नेईं लग्गै?",
+      "propuesta": "अपना प्रेमी साथी धोखा नेईं दिंदा फ्ही बी हमेशा शक करना जां ओह् सच च धोखा देऐ पर तुगी कदें पता नेईं लग्गै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "ex दी पुरानी photo गी गलती कन्नै like करना जां work/class WhatsApp group च गलती कन्नै nude भेजना?",
+      "propuesta": "अपने पुराने प्रेमी साथी दी पुरानी फोटो गी गलती कन्नै पसंद करना जां कम्म दे WhatsApp समूह च गलती कन्नै अपनी नंगी फोटो भेजना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "बेघर बंदे गी दंदें कन्नै shave करना जां cocaine ते high gorilla तुगी पूरी ताकत कन्नै masturbate करै?",
+      "propuesta": "बेघर बंदे दे बाल दंदें कन्नै हटाना जां कोकीन दा आदी गोरिल्ला तुगी पूरी ताकत कन्नै हत्थें कन्नै यौन सुख देऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "car दी boot च जागना ते पता नेईं तूं उत्थें कियां पुज्जेआ, जां अपनी car दी boot खोलियै अंदर कुसै गी सुत्ते दिक्खना?",
+      "propuesta": "गड्डी दी डिक्की च जागना ते पता नेईं तूं उत्थें कियां पुज्जेआ, जां अपनी गड्डी दी डिक्की खोलियै अंदर कुसै गी सुत्ते दिक्खना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "dominate करना जां submissive होना?",
+      "propuesta": "काबू करना जां कुसै दे काबू च रौह्ना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "इक साल constipation जां इक साल diarrhoea?",
+      "propuesta": "इक साल कब्ज़ रौह्ना जां इक साल दस्त लग्गे रौह्ना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "जदूं चाहो जिस कन्नै चाहो sex करना जां जदूं चाहो जे चाहो खरीदना?",
+      "propuesta": "जदूं चाहो जिस कन्नै चाहो हमबिस्तर होना जां जदूं चाहो जे चाहो खरीदना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "lottery जित्तना जां तेरा worst enemy अपना सारा पैसा गंवाई दे?",
+      "propuesta": "लाटरी जित्तना जां तेरा सभनें शा बड्डा दुश्मन अपना सारा पैसा गंवाई दे?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "हर orgasm ते ‘Waka Waka’ चिल्लाना जां Shakira दा गाना लगदे गै orgasm होई जाना?",
+      "propuesta": "हर बारी वीर्य निकले तां «Waka Waka» चिल्लाना जां शकीरा दा गाना लगदे गै वीर्य निकली जाना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Mickey वाली आवाज च बोलना जां अपने thoughts 50 साल दे smoker truck driver दी आवाज च सुनना?",
+      "propuesta": "मिकी वाली आवाज च बोलना जां अपने ख्याल 50 साल दे सिगरेट पीने आह्ले ट्रक चालक दी आवाज च सुनना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "school/college दे सारे exams दोबारा देना जां pandemic lockdown फ्ही शुरू थमां जीना?",
+      "propuesta": "स्कूल दे सारे इम्तिहान दोबारा देना जां महामारी दी बंदी फ्ही शुरू थमां जीना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "sex सिरफ मुंह कन्नै जां सिरफ हत्थें कन्नै?",
+      "propuesta": "हमबिस्तर होने बेल्लै सिरफ मुंह दा इस्तेमाल करना जां सिरफ हत्थें दा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "हर हफ्ते dentist जां हर महीने proctologist?",
+      "propuesta": "हर हफ्ते दंदें दे डाक्टर कोल जाना जां हर महीने गुदा दे माहिर डाक्टर कोल जाना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "तेरा नांऽ Adolf Hitler होना जां ओदा चेहरा ते moustache तुंदे होने?",
+      "propuesta": "तेरा नांऽ एडोल्फ हिटलर होना जां ओदा चेहरा ते मुच्छां तुंदियां होन?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "हर बेल्लै इक घंटा पैह्लें पुज्जना जां हर बेल्लै इक घंटा late?",
+      "propuesta": "हर बेल्लै इक घंटा पैह्लें पुज्जना जां हर बेल्लै इक घंटा पछेतर पुज्जना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "हर orgasm ते रोना जां हर बारी रोओ तां orgasm होई जाए?",
+      "propuesta": "हर बारी यौन सुख दी हद पर रोना जां हर बारी रोओ तां यौन सुख दी हद पर पुज्जी जाना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Chihuahua जित्ते 50 bulls कन्नै लड़ना जां bull जित्ते इक Chihuahua कन्नै?",
+      "propuesta": "चिहुआहुआ कुत्ते जिन्ने 50 सांडें कन्नै लड़ना जां सांड जिन्ने बड्डे इक चिहुआहुआ कुत्ते कन्नै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "आखरी pandas गी मार देना ते कुसै गी पता नेईं लग्गै, जां boss रोज colleagues सामने तुगी बेइज्जत करै?",
+      "propuesta": "आखरी पांडा गी मारी देना ते कुसै गी पता नेईं लग्गै जां कम्म दा मालिक रोज कम्म दे साथियें सामने तुगी बेइज्जत करै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "मुंह थमां पेशाब करना जां anus कन्नै खाना?",
+      "propuesta": "मुंह थमां पेशाब करना जां गुदा थमां खाना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "अंगूर जित्ता पेशाब निकालना जां pineapple जित्ती potty?",
+      "propuesta": "इक अंगूर पेशाब थमां कड्डना जां इक अनानास हग्गना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "हस्सदे बेल्लै अपने कपड़े गी पेशाब होई जाए जां डरदे बेल्लै potty होई जाए?",
+      "propuesta": "हस्सदे बेल्लै अपने उप्पर पेशाब होई जाए जां डरदे बेल्लै अपने उप्पर हग्गी देऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "virgin मरना जां पैह्ली बारी sex करने दे अगले दिन मरना ते एह् एहसास होना जे सारी जिंदगी miss कीता?",
+      "propuesta": "कदें हमबिस्तर होए बिना मरना जां पैह्ली बारी हमबिस्तर होने दे अगले दिन मरना ते एह् एहसास होना जे सारी जिंदगी बरबाद कीती?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "अमीर पैदा होइयै 50 ते सब गंवाना जां गरीब पैदा होइयै 50 ते lottery जित्तना?",
+      "propuesta": "अमीर पैदा होइयै 50 ते सब गंवाना जां गरीब पैदा होइयै 50 ते लाटरी जित्तना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "जीने आस्तै battery चाहिदी: 4 घंटे दी charge जां unlimited charge पर कुल जिंदगी 50 साल?",
+      "propuesta": "जीने आस्तै बैटरी चाहिदी: बैटरी सिरफ 4 घंटे चलै जां कदें मुक्कै नेईं पर कुल जिंदगी 50 साल?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "कदें नहाना नेईं जां कदें masturbate नेईं करना?",
+      "propuesta": "कदें नहाना नेईं जां कदें अपने आप गी काम-सुख नेईं देना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "इक महीना कपड़े नेईं बदलना जां इक महीना shower नेईं लेना?",
+      "propuesta": "इक महीना कपड़े नेईं बदलना जां इक महीना नेईं नहाना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "कुहनियां कदें मोड़ी नेईं सकना जां हर बारी Nazi salute कन्नै hello करना?",
+      "propuesta": "कुहनियां कदें मोड़ी नेईं सकना जां हर बारी नाजी सलाम कन्नै नमस्ते करना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "कदें प्यार च नेईं पैना जां taste दा sense खो देना?",
+      "propuesta": "कदें प्यार च नेईं पैना जां स्वाद पन्छानने दी ताकत खोई देना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "कदें holiday नेईं मिलना जां हर सवेरै इक घंटा Fidel Castro दा speech सुनना?",
+      "propuesta": "कदें छुट्टी नेईं मिलना जां हर सवेरै इक घंटा फिडेल कास्त्रो दा भाषण सुनना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "कदें alcohol नेईं पीना जां जिंदगी दे हर job interview च drunk पुज्जना?",
+      "propuesta": "कदें शराब नेईं पीना जां जिंदगी दे हर नौकरी दे साक्षात्कार च नशे च धुत्त पुज्जना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "नहाने दे 3 घंटे बाद ही बदबू आने लग्गै जां सिरफ public च नहाई सकना?",
+      "propuesta": "नहाने दे 3 घंटे बाद गै बदबू आने लग्गै जां सिरफ लोकें दे सामने नहाई सकना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "इक साल war च जां जेल च?",
+      "propuesta": "इक साल जंग च जां जेल च?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "क्या तुस दस मिनट च अट्ठ घंटे सोना पसंद करगे, पर \"मैं टोस्टर आं!\" अगले तीस मिनट तक नॉन स्टॉप, या कदे सोने दी जरूरत नहीं, पर हर रोज दो घंटे पुतले दी तरह स्थिर लेटना पड़े?",
+      "propuesta": "सिरफ दस मिनट च अट्ठ घंटे सौई सकना पर जागदे गै तीस मिनट तगर «मैं टोस्टर आं!» चिल्लाना जां कदें सौन दी लोड़ नेईं पर रोज दो घंटे पुतले आह्ङर बिना हिले खड़े रौह्ना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "जदूं बी तुस चांदे ओ अदृश्य बनने च सक्षम होना, पर तुंदे कपड़े अजें बी दिक्खने गी मिलदे न, जां दीवारें थमां गुजरने च सक्षम होना, पर ऐसा करदे बेल्लै अलार्म बजाना?",
+      "propuesta": "जदूं चाहें गायब होई सकना पर तेरे कपड़े फ्ही बी दिक्खन जां कंधें थमां लंघी सकना पर हर बारी अलार्म बज्जै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "दिन च इक बारी पंज मिनट समें च वापस जाने च सक्षम होना, पर अगले 24 घैंटे तगर मुर्गी तुंदा पीछा करना, जां दिन च पंज मिनट समें गी रोकने च सक्षम होना, पर ऐसा करदे होई बालें थमां पूरी चाल्ली नंगे छोड़ी दित्ता जाना?",
+      "propuesta": "दिन च इक बारी पंज मिनट समां पिच्छें लेई जाई सकना पर अगले 24 घंटे इक कुक्कड़ी तेरा पिच्छा करै जां दिन च पंज मिनट समां रोकी सकना पर तेरे शरीर दे सारे बाल झड़ी जान?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "उड़ने च सक्षम होना, पर सिर्फ चलने आह्ले माह्नू दी गति कन्नै, जां टेलीपोर्ट करने च सक्षम होना, पर हमेशा मुर्गी दे कपड़े पाईऐ दिक्खने गी मिलना?",
+      "propuesta": "उड्डी सकना पर सिरफ चलदे माह्नू दी रफ्तार कन्नै जां पल च कुत्थै बी पुज्जी सकना पर हर बारी कुक्कड़ी दा भेस पाइयै प्रगट होना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "कि हर बारी जेकर तुस कुसै कमरे च दाखल होंदे ओ तां सर्कस दा संगीत बजदा ऐ जां हर बारी जेकर तुस छड्डदे ओ तां हर बारी मौजूद सारे लोक राहत कन्नै ताली बजांदे न?",
+      "propuesta": "हर बारी कमरे च दाखल होंदे गै सरकस दा संगीत बज्जै जां हर बारी बाह्र निकलदे गै सारे राहत कन्नै तालियां मारन?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "कि हर बारी छींकदे गै पैंट थल्ले डिग्गी जंदी ऐ जां हर बारी जम्हाई लैंदे गै बकरी दी तर्ज पर चिल्लांदे ओ?",
+      "propuesta": "हर बारी छींकदे गै तेरी पैंट थल्ले डिग्गी जावै जां हर बारी जब्हाई लैंदे गै तूं बकरी आह्ङर चिल्लाएं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "boss bathroom जावै हर बारी तुगी साथ गल्लां करने जाना पवै जां sumo fight दे बाद ओदा diaper बदलना?",
+      "propuesta": "कम्म दा मालिक गुसलखाने जावै हर बारी तुगी ओदे कन्नै गल्लां करने जाना पवै जां सूमो कुश्ती दे बाद ओदा लंगोट बदलना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "इक साल हर voice note 10 मिनट थमां लम्मा होवे जां हर हफ्ते ex ते ओदे नमे partner दी photo दिक्खनी?",
+      "propuesta": "इक साल हर आवाज आह्ला सुनेहा 10 मिनट थमां लम्मा होवै जां हर हफ्ते अपने पुराने प्रेमी साथी ते ओदे नमें साथी दी फोटो दिक्खनी?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "तेरे bag च 20 kg drugs मिलन जां car दी boot च dead body?",
+      "propuesta": "तेरे थैले च 20 किलो नशीले पदार्थ मिलन जां गड्डी दी डिक्की च इक लाश?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "rumour फैले जे तूं पूरा बेवकूफ ऐं जां bed च बहुत खराब?",
+      "propuesta": "अफवाह फैलै जे तूं पूरा बेवकूफ ऐं जां हमबिस्तर होने च बड़ा खराब ऐं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "हर बारी सब थमां slow queue/lane चुनी जाए जां जदूं bathroom चाहिदा होवे ओ occupied होवे?",
+      "propuesta": "हर बारी सभनें शा हौली कतार जां सड़क दा रास्ता चुनी जाए जां जदूं बी शौचालय जाना चाहें ओह् बंदा अंदर होवै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "सिरफ पानी पी सकना जां हर drink च इक drop urine होना?",
+      "propuesta": "सिरफ पानी पी सकना जां हर पीने आह्ली चीज़ च पेशाब दी इक बूंद होना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "shark attack च सिर्फ pool noodle कन्नै defend करना जां bear attack च सिर्फ water balloons?",
+      "propuesta": "शार्क हमला करै ते तूं सिरफ तैरने आह्ली फोम दी छड़ी कन्नै बची सकें जां रिच्छ हमला करै ते तूं सिरफ पानी आह्ले गुब्बारें कन्नै बची सकें?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "कुसै थमां पेशाब कराना जां उल्टी?",
+      "propuesta": "कोई तेरे उप्पर पेशाब करै जां कोई तेरे उप्पर उल्टी करै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "काम थमां लौटदे हर दिन partner तुगी complaints सुनाए जां हर oral sex खराब ते painful होवे?",
+      "propuesta": "कम्म थमां लौटदे हर दिन तेरा प्रेमी साथी बिठाइयै शिकैतां सुनाए जां हर बारी मुंह कन्नै यौन सुख दिंदा कोई ठीक नेईं देऐ ते तुगी दर्द होऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "कि सारे छोटे बच्चे तुहाडे कोल इशारा करदे ने ते रोना शुरू करदे ने या सारे बड़े लोक तुहानू गलती नाल किसे ऐसे व्यक्ति दे रूप च समझदे ने जो उंदे कोल पैसे दा कर्जा रखदा है?",
+      "propuesta": "सारे निक्के बच्चे तेरी ओर इशारा करियै रोना शुरू करन जां सारे बुजुर्ग तुगी गलती कन्नै ओह् बंदा समझन जिसने उं'दे पैसे देने न?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
