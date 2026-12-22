@@ -36,3 +36,9 @@ Cuando ES y EN discrepen, interpretar `challenges123[97]` como frases de un lig�
 ## Afrikaans, amhárico, demás variantes árabes, asamés, awadhi, azerí, baluchi y búlgaro
 
 No quedan dudas específicas documentadas que requieran una entrada independiente. Esto no sustituye una futura revisión nativa ni certifica que no existan otros errores.
+
+## Progreso activo
+
+<!-- AUDIT-START -->
+{"vuelta":1,"archivo":"game_data_bm_ML.json","base":"a01acce173d9d0b8b65a581dd06da7e7ae004a48","blobs":{"ios/game_data_en_world.json":"a780f3e3761bd46ef36cfe8458d691a9e41f1957","non_ios/game_data_en_world.json":"9fb9f463cecb5b7bd7c01c3c004d005b666f8883","non_ios/game_data_es_ES.json":"cdfb054ae4030f75c3f7f132b46818d7e0148bd8","non_ios/game_data_bm_ML.json":"12273f747660ffe59521a09982661a585b6de90b","ios/game_data_es_ES.json":"bb50c04eaee87fe305e6e5406fa424c1d8dc225d","ios/game_data_bm_ML.json":"63de9476e57dcae1db882cb8d313d472180cfd10"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_bm_ML.json","lista":"frikiQuestions","indice":7,"original":"Aw bɛ fɔ ɲɔgɔn kɔ: sababu minnu bɛ se ka bɔli dɔ tuguya","propuesta":"Aw bɛ fɔ ɲɔgɔn kɔ: sababu minnu na mɔgɔ bɛ se ka su bɔli dabila"},{"ruta":"ios/game_data_bm_ML.json","lista":"frikiQuestions","indice":8,"original":"Aw bɛ fɔ ɲɔgɔn kɔ: Afrika Tilebin fan ka musique walima donkili-don sugu minnu bɛ fɛɛrɛ","propuesta":"Aw bɛ fɔ ɲɔgɔn kɔ: Afrika Tilebin fan ka dɔnkili dɔnninw tɔgɔw"},{"ruta":"ios/game_data_bm_ML.json","lista":"frikiQuestions","indice":10,"original":"Aw bɛ fɔ ɲɔgɔn kɔ: musique baarakɛminɛnw","propuesta":"Aw bɛ fɔ ɲɔgɔn kɔ: dɔnkili kɛminɛnw"},{"ruta":"ios/game_data_bm_ML.json","lista":"frikiQuestions","indice":21,"original":"Aw bɛ fɔ ɲɔgɔn kɔ: film ka jugu personnages","propuesta":"Aw bɛ fɔ ɲɔgɔn kɔ: filmi kɔnɔ mɔgɔ jugu tɔgɔw"}],"siguiente":["ios","challenges123",0]}
+<!-- AUDIT-END -->
