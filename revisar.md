@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          449
+          599
         ]
       ]
     },
@@ -4593,12 +4593,586 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 449,
       "original": "من هەرگیز کاتێک high بووم و گەڕامەوە ماڵەوە گیر نەکراوم",
       "propuesta": "من هەرگیز کاتێک بە مادەی هۆشبەر سەرخۆش بووم و گەڕامەوە ماڵەوە گیر نەکراوم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "من هەرگیز لەلایەن in-laws ـەکانەوە لە کاتی سێکس گیر نەکراوم",
+      "propuesta": "من هەرگیز لەلایەن خەسوو و باوکسوومەوە لە کاتی سێکس گیر نەکراوم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "من هەرگیز لەبەردەم خەڵک reject نەکراوم",
+      "propuesta": "من هەرگیز لەبەردەم خەڵک ڕەت نەکراومەتەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "من هەرگیز voyeurism ـم نەکردووە",
+      "propuesta": "من هەرگیز بە نهێنی لە ڕووتبوون یان سێکسی کەسانی تر چێژم نەبینیوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "من هەرگیز خەونم نەبینیوە لە fictional universe ـێک لەدایک بووبام",
+      "propuesta": "من هەرگیز خەونم نەبینیوە لە جیهانێکی خەیاڵی لەدایک بووبام"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "من هەرگیز کەسێک لێرە stalk نەکردووە",
+      "propuesta": "من هەرگیز بە نهێنی لە تۆڕە کۆمەڵایەتییەکاندا بەدوای کەسێک لێرەدا نەگەڕاوم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "من هەرگیز story ـێکم پۆست نەکردووە و چەندین جار نەمپشکنیوە کێ بینیویەتی.",
+      "propuesta": "من هەرگیز ستۆرییەکم پۆست نەکردووە و چەندین جار نەمپشکنیوە کێ بینیویەتی."
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "من هەرگیز تووشی alcohol coma نەبووم",
+      "propuesta": "من هەرگیز تووشی کۆمای کحولی نەبووم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "من هەرگیز لە ex ـەکەم نەپاڕاومەتەوە بگەڕێتەوە لەگەڵم",
+      "propuesta": "من هەرگیز لە خۆشەویستی پێشووم نەپاڕاومەتەوە بگەڕێتەوە لەگەڵم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 466,
+      "original": "من هەرگیز criminal record ـم نەبووە",
+      "propuesta": "من هەرگیز پێشینەی تاوانباریم نەبووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 467,
+      "original": "من هەرگیز jealous ـی کەسێک لێرە نەبووم",
+      "propuesta": "من هەرگیز حەسوودیم بە کەسێک لێرە نەبردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "من هەرگیز fantasy ـم لەسەر خاوەنی ئەم مۆبایلە نەکردووە",
+      "propuesta": "من هەرگیز خەیاڵی سێکسیم لەسەر خاوەنی ئەم مۆبایلە نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "من هەرگیز sexual fantasy ـم لەسەر کەسێک لەم گرووپە نەبووە",
+      "propuesta": "من هەرگیز خەیاڵی سێکسیم لەسەر کەسێک لەم گرووپە نەبووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "من هەرگیز penis ـێکی زیاتر لە ١٥ cm ـم نەبووە یان لەگەڵ کەسێک بەو قەبارەیە سێکسم نەکردووە",
+      "propuesta": "من هەرگیز ئەندامی نێرینەی زیاتر لە ١٥ cm ـم نەبووە یان لەگەڵ کەسێک بەو قەبارەیە سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 472,
+      "original": "من هەرگیز لە کردنەوەی bra کێشەم نەبووە",
+      "propuesta": "من هەرگیز لە کردنەوەی سینەبەند کێشەم نەبووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "من هەرگیز لە چوونە ناو club قەدەغە نەکراوم",
+      "propuesta": "من هەرگیز لە چوونە ناو کلوبی شەوانە قەدەغە نەکراوم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "من هەرگیز فێری کەسێکم نەکردووە چۆن bra بکاتەوە و کەسیش فێری منی نەکردووە",
+      "propuesta": "من هەرگیز فێری کەسێکم نەکردووە چۆن سینەبەند بکاتەوە و کەسیش فێری منی نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 475,
+      "original": "من هەرگیز دوای خواردنی زۆر spicy بە پەلە بۆ توالێت ڕانەکردووە",
+      "propuesta": "من هەرگیز دوای خواردنی زۆر تیژ بە پەلە بۆ توالێت ڕانەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "من هەرگیز hangover ـم نەبووە",
+      "propuesta": "من هەرگیز ئازاری دوای مەستیم نەبووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 481,
+      "original": "من هەرگیز semen ـم لەسەر ڕوو نەبووە",
+      "propuesta": "من هەرگیز منیم لەسەر ڕووخسارم نەبووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "من هەرگیز بە costume یان role dress ـەوە سێکسم نەکردووە",
+      "propuesta": "من هەرگیز بە جلێکی شانۆگەرییەوە سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "من هەرگیز لە jacuzzi سێکسم نەکردووە",
+      "propuesta": "من هەرگیز لە جاکوزی سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "من هەرگیز بە گوێگرتن لە reggaeton سێکسم نەکردووە",
+      "propuesta": "من هەرگیز بە گوێگرتن لە ڕیگاتۆن سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "من هەرگیز کاتێک high بووم سێکسم نەکردووە",
+      "propuesta": "من هەرگیز کاتێک بە مادەی هۆشبەر سەرخۆش بووم سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 491,
+      "original": "من هەرگیز لە کاتی smoke کردن سێکسم نەکردووە",
+      "propuesta": "من هەرگیز لە کاتی جگەرەکێشان سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "من هەرگیز لە video call چالاکی sexual ـم نەکردووە",
+      "propuesta": "من هەرگیز بە پەیوەندیی ڤیدیۆیی چالاکیی سێکسیم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "من هەرگیز phone sex ـم نەکردووە",
+      "propuesta": "من هەرگیز لە ڕێگەی تەلەفۆنەوە سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 494,
+      "original": "من هەرگیز car accident ـم نەبووە",
+      "propuesta": "من هەرگیز ڕووداوی ئۆتۆمبێلم نەبووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "من هەرگیز بەهۆی smoke ـی زۆر تووشی reaction یان malaise ـێکی قورس نەبووم",
+      "propuesta": "من هەرگیز دوای کێشانی مەریجوانا بە توندی تووشی دڵتێکچوون و ڕەنگپەڕین نەبووم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "من هەرگیز hickey ـم لە شوێنێکی نامۆ نەبووە",
+      "propuesta": "من هەرگیز شوێنی مژینم لە شوێنێکی نامۆی جەستەم نەبووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "من هەرگیز hickey ـم لە شوێنێکی جگە لە مل نەبووە",
+      "propuesta": "من هەرگیز شوێنی مژینم لە شوێنێکی جگە لە ملم نەبووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "من هەرگیز dildo ـم بە دەست نەگرتووە",
+      "propuesta": "من هەرگیز ئەندامی نێرینەی دەستکردم بە دەست نەگرتووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "من هەرگیز erotic dream ـم لەگەڵ کەسێک لێرە نەبینیوە",
+      "propuesta": "من هەرگیز خەونێکی سێکسیم لەگەڵ کەسێک لێرە نەبینیوە کە لە خەودا گەیشتبێتم بە ئۆرگازم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "من هەرگیز لە unplanned pregnancy نەترساوم",
+      "propuesta": "من هەرگیز لە سکی پڕیی ناخوازی نەترساوم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "من هەرگیز تەنها بۆ ئازاردانی کەسێکی تر date ـم نەکردووە",
+      "propuesta": "من هەرگیز تەنها بۆ ئازاردانی کەسێکی تر دیداری دڵداریم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "من هەرگیز sexual fantasy ـم لەسەر مامۆستا نەبووە",
+      "propuesta": "من هەرگیز خەیاڵی سێکسیم لەسەر مامۆستا نەبووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 511,
+      "original": "من هەرگیز open relationship ـم نەبووە",
+      "propuesta": "من هەرگیز پەیوەندییەکی کراوەم نەبووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "من هەرگیز دوای party لە نەخۆشخانە کۆتاییم پێنەهاتووە",
+      "propuesta": "من هەرگیز دوای پارتی لە نەخۆشخانە کۆتاییم پێنەهاتووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "من هەرگیز بۆ گاڵتە flirt ـم نەکردووە و زیاتر لە چاوەڕوانی سەرکەوتوو نەبووم",
+      "propuesta": "من هەرگیز بە گاڵتە هەوڵی دڵبردنی کەسێکم نەداوە و زیاتر لە چاوەڕوانی سەرکەوتوو نەبووم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 517,
+      "original": "من هەرگیز ukulele ـم یاری نەکردووە",
+      "propuesta": "من هەرگیز یوکولێلیم نەژەنیوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "من هەرگیز لە band ـێکی میوزیکدا یاریم نەکردووە",
+      "propuesta": "من هەرگیز لە گرووپێکی مۆسیقادا ئامێرێکم نەژەنیوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "من هەرگیز hard drug ـم نەخواردووە",
+      "propuesta": "من هەرگیز مادەی هۆشبەری توندی مەترسیدارم بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "من هەرگیز morning-after pill ـم نەخواردووە",
+      "propuesta": "من هەرگیز حەبی دژە دووگیانیی پەلەم نەخواردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "من هەرگیز بۆ شاردنەوەی دەنگی fart کۆکم نەکردووە",
+      "propuesta": "من هەرگیز بۆ شاردنەوەی دەنگی گوز کۆکم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 523,
+      "original": "من هەرگیز semen ـم نەقووتداوە",
+      "propuesta": "من هەرگیز منیم نەقووتداوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "من هەرگیز جەستەی کەسێکم بە chocolate نەمالیوە",
+      "propuesta": "من هەرگیز جەستەی کەسێکم بە چۆکلێت نەمالیوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 526,
+      "original": "من هەرگیز بۆ پاککردنەوەی کۆنم شتێکی جگە لە toilet paper ـم بەکارنەهێناوە",
+      "propuesta": "من هەرگیز بۆ پاککردنەوەی کۆنم شتێکی جگە لە کاغەزی توالێتم بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "من هەرگیز app ـی دیت بەکارنەهێناوە",
+      "propuesta": "من هەرگیز بەرنامەی مۆبایل بۆ ئاشنابوون بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "من هەرگیز flavoured condom ـم بەکارنەهێناوە",
+      "propuesta": "من هەرگیز کۆندۆمی تامدارم بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "من هەرگیز بۆ سەیرکردنی نهێنی کەسێک sunglasses ـم بەکارنەهێناوە",
+      "propuesta": "من هەرگیز بۆ سەیرکردنی نهێنی کەسێک چاویلکەی خۆرم بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "من هەرگیز بۆ گەورەتر پیشاندانی شتێک padding ـم بەکارنەهێناوە",
+      "propuesta": "من هەرگیز مادەی پڕکەرەوەم بۆ گەورەتر پیشاندانی بەشێکی جەستەم بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 536,
+      "original": "من هەرگیز کۆندۆمم وەک balloon بەکارنەهێناوە",
+      "propuesta": "من هەرگیز کۆندۆمم وەک باڵۆن بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "من هەرگیز suction clitoral stimulator ـم بەکارنەهێناوە",
+      "propuesta": "من هەرگیز ئامێری مژینی کلیتۆریسم بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 539,
+      "original": "من هەرگیز tampon ـم زیاتر لە ١٢ کاتژمێر نەهێشتووەتەوە",
+      "propuesta": "من هەرگیز تامپۆنم زیاتر لە ١٢ کاتژمێر نەهێشتووەتەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "من هەرگیز pregnancy test ـم بەکارنەهێناوە",
+      "propuesta": "من هەرگیز تاقیکردنەوەی دووگیانیم بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "من هەرگیز هەمان sanitary pad ـم زیاتر لە یەک ڕۆژ بەکارنەهێناوە",
+      "propuesta": "من هەرگیز هەمان پەدی مانگانەم زیاتر لە یەک ڕۆژ بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "من هەرگیز sex toy ـم بەکارنەهێناوە",
+      "propuesta": "من هەرگیز کەلوپەلی سێکسیم بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 546,
+      "original": "من هەرگیز vibrator ـم بەکارنەهێناوە",
+      "propuesta": "من هەرگیز ئامێری لەرزێنەری سێکسیم بەکارنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "من هەرگیز drug ـم نەفرۆشتووە",
+      "propuesta": "من هەرگیز مادەی هۆشبەرم نەفرۆشتووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "من هەرگیز دایک یان باوکم high یان stoned نەبینیوە",
+      "propuesta": "من هەرگیز دایک یان باوکم بەهۆی مادەی هۆشبەرەوە سەرخۆش نەبینیوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 553,
+      "original": "من هەرگیز hentai ـم نەبینیوە",
+      "propuesta": "من هەرگیز هێنتای نەبینیوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "من هەرگیز gay porn ـم نەبینیوە",
+      "propuesta": "من هەرگیز پۆرنۆی هاوڕەگەزیی پیاوانم نەبینیوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "من هەرگیز لەگەڵ ex ـەکەم دیسان نەگەڕاومەتە پەیوەندی",
+      "propuesta": "من هەرگیز دووبارە لەگەڵ خۆشەویستی پێشووم پەیوەندیم دەست پێنەکردووەتەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "من هەرگیز دوای anal sex penis ـی پیسم هەروا دەرنەهێناوە",
+      "propuesta": "من هەرگیز دوای سێکسی کۆم ئەندامی نێرینەم بە لکەوە دەرنەهێناوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "من هەرگیز کەسی لای چەپم tongue kiss ناکەم",
+      "propuesta": "من هەرگیز بە زمان ماچی یاریزانی لای چەپم ناکەم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 568,
+      "original": "من هەرگیز ژمارەی مۆبایلی fake ـم بە کەسێک نەداوە",
+      "propuesta": "من هەرگیز ژمارەی مۆبایلی ساختەم بە کەسێک نەداوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "من هەرگیز بە partner ـێکی نوێ لەبارەی sexual experience ـم درۆم نەکردووە",
+      "propuesta": "من هەرگیز بە پارتنەرێکی نوێ لەبارەی ئەزموونە سێکسییەکانم درۆم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 573,
+      "original": "من هەرگیز لە کەسێک نەشاردووەتەوە کە smoke دەکەم",
+      "propuesta": "من هەرگیز لە کەسێک نەشاردووەتەوە کە جگەرە دەکێشم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 574,
+      "original": "من هەرگیز کەسێکم نەگەیاندووەتە orgasm",
+      "propuesta": "من هەرگیز کەسێکم نەگەیاندووەتە ئۆرگازم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "من هەرگیز بە server ـێک کە پێی گوتووم «نۆشت جان» نەگوتووە «هەروەها»",
+      "propuesta": "من هەرگیز بە گارسۆنێک کە پێی گوتووم «نۆشت جان» نەگوتووە «تۆش»"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "من هەرگیز ئەو کەسەم لە هاوڕێیەکم نەبردووە کە هەوڵی flirt لەگەڵی دەدا",
+      "propuesta": "من هەرگیز ئەو کەسەم لە هاوڕێیەکم نەبردووە کە هاوڕێکەم هەوڵی دڵبردنی دەدا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 578,
+      "original": "من هەرگیز لە کاتی میزکردنی کەسێک penis ـەکەیم نەگرتووە",
+      "propuesta": "من هەرگیز لە کاتی میزکردنی کەسێک ئەندامی نێرینەکەیم نەگرتووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "من هەرگیز لەگەڵ کەسێک کە virgin بووە سێکسم نەکردووە",
+      "propuesta": "من هەرگیز لەگەڵ کەسێک کە باکرە بووە سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 583,
+      "original": "من هەرگیز لە shower سێکسم نەکردووە",
+      "propuesta": "من هەرگیز لە ژێر دوش سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "من هەرگیز لە missionary position سێکسم نەکردووە",
+      "propuesta": "من هەرگیز لە شێوازی سێکسدا کە یەکێک لەسەر پشت ڕادەکشێت و ئەوی تر لەسەریەتی سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 585,
+      "original": "من هەرگیز لە public transport سێکسم نەکردووە",
+      "propuesta": "من هەرگیز لە گواستنەوەی گشتی سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "من هەرگیز لەگەڵ کەسێک کە لە app ـی دیت ناسیومە سێکسم نەکردووە",
+      "propuesta": "من هەرگیز لەگەڵ کەسێک کە لە Tinder ناسیوومە سێکسم نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "من هەرگیز لە کاتی وەرگرتنی سێکسی دەم fart ـم نەگرتووە",
+      "propuesta": "من هەرگیز لە کاتی وەرگرتنی سێکسی دەم گوزم ڕانەگرتووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "من هەرگیز تەنها بۆ flirt کردن gym membership ـم نەگرتووە",
+      "propuesta": "من هەرگیز تەنها بۆ هەوڵی دڵبردنی کەسێک ناوم لە هۆڵی وەرزش نەنووسیوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "من هەرگیز ناوم لە gym تۆمار نەکردووە کە دواتر کەمتر لە ٥ جار چووبم.",
+      "propuesta": "من هەرگیز ناوم لە هۆڵی وەرزش تۆمار نەکردووە کە دواتر کەمتر لە ٥ جار چووبم."
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "من هەرگیز لە هەڵبژاردنی ئەو کەسەی virginity ـم لەگەڵی لەدەستدا پەشیمان نەبوومەتەوە",
+      "propuesta": "من هەرگیز لە هەڵبژاردنی ئەو کەسەی باکرەییم لەگەڵی لەدەستدا پەشیمان نەبوومەتەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "من هەرگیز لە بەجێهێشتنی partner ـەکەم پەشیمان نەبوومەتەوە",
+      "propuesta": "من هەرگیز لە بەجێهێشتنی پارتنەرەکەم پەشیمان نەبوومەتەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "من هەرگیز لە tattoo ـێک پەشیمان نەبوومەتەوە",
+      "propuesta": "من هەرگیز لە تاتوویەک پەشیمان نەبوومەتەوە"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    450
+    600
   ]
 }
 <!-- AUDIT-END -->
