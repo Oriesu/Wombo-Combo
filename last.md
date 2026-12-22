@@ -1,1 +1,1 @@
-game_data_ar_SAHEL.json
+game_data_as.json
