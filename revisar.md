@@ -175,7 +175,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          144
+          283
         ]
       ]
     }
@@ -2819,12 +2819,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 137,
       "original": "Pošli selfie ex, nebo vypij 3 loky",
       "propuesta": "Pošli bývalému partnerovi nebo bývalé partnerce fotku sebe, nebo vypij 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Udělej #### burpees, nebo vypij polovinu tohoto počtu loků, zaokrouhlenou nahoru",
+      "propuesta": "Udělej #### angličáků, nebo vypij polovinu tohoto počtu loků, zaokrouhlenou nahoru"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "Vyber hráče a staňte se párem. Pokaždé, když pije jeden, pije i druhý",
+      "propuesta": "Vyber hráče a utvořte tým. Pokaždé, když pije jeden, pije i druhý"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Twerkuj!",
+      "propuesta": "Zatancuj a při tom výrazně třes zadkem!"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "Namasíruj ----, nebo vypij 3 loky",
+      "propuesta": "Namasíruj ----, nebo vypij 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Dej si freestyle battle proti ----",
+      "propuesta": "Dej si s ---- souboj v improvizovaném rapu"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Udělej dřep s nějakým předmětem na hlavě. Když spadne, vypij 2 loky",
+      "propuesta": "Udělej dřep s nějakým předmětem na hlavě. Když to nezvládneš, vypij 2 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Udělej fotku s dvojitou bradou a pošli ji svému crushi, nebo vypij 3 loky",
+      "propuesta": "Udělej fotku s dvojitou bradou a pošli ji tomu, do koho jsi zakoukaný/á, nebo vypij 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "10 sekund freestyle rapuj",
+      "propuesta": "10 sekund improvizuj rap"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Zavolej někomu z rodiny a přesvědč ho, že jsi těhotná/těhotný nebo že jsi někoho dostal/a do jiného stavu, nebo vypij 5 loků",
+      "propuesta": "Zavolej někomu z rodiny a přesvědč ho, že čekáš dítě nebo že kvůli tobě někdo otěhotněl, nebo vypij 5 loků"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "Podívej se nahoru, polož si hrací kartu na čelo a bez rukou ji dostaň až k puse. Když spadne, pij",
+      "propuesta": "Podívej se nahoru, polož si hrací kartu na čelo a bez rukou ji dostaň do pusy. Když spadne, pij"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Nech se od jiného hráče fackovat, nebo vypij 3 loky",
+      "propuesta": "Nech si dát jednu facku od jiného hráče, nebo vypij 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Dostaneš #### lehkých pohlavků zezadu do hlavy od ostatních hráčů; za každý vypitý lok se jednomu vyhneš",
+      "propuesta": "Dostaneš #### lehkých pohlavků od ostatních hráčů; za každý vypitý lok se jednomu vyhneš"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Vyber náhodnou story na Instagramu a přidej vlastní story, která ji co nejvěrněji napodobí. Poznají to?",
+      "propuesta": "Vyber náhodný příběh na Instagramu a přidej vlastní, který ho co nejvěrněji napodobí. Poznají to?"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 253,
+      "original": "Jestli je ti zima, sundej si jeden kus oblečení. Jestli je ti horko, sundej si dva. Když odmítneš, vypij 3 loky",
+      "propuesta": "Jestli je zima, sundej si jeden kus oblečení. Jestli je horko, sundej si dva. Když odmítneš, vypij 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 261,
+      "original": "Zašeptej dny v týdnu sexy hlasem do ucha hráči po své levici, nebo se 3× napij",
+      "propuesta": "Zašeptej dny v týdnu svůdným hlasem do ucha hráči po své levici, nebo vypij 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 262,
+      "original": "Zašeptej měsíce v roce sexy hlasem do ucha hráči po své pravici, nebo se 3× napij",
+      "propuesta": "Zašeptej měsíce v roce svůdným hlasem do ucha hráči po své pravici, nebo vypij 3 loky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Hráči po pravici zamručkej písničku jen slabikou 'ka'. Když ji uhodne, rozdej 3 loky; jinak je vypij sám/sama",
+      "propuesta": "Hráči po pravici zabroukej písničku jen slabikou 'ka'. Když ji uhodne, rozdej 3 loky; jinak je vypij sám/sama"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Jedno kolo konči každou větu slovy 'do prdele'. Když zapomeneš, pij!",
+      "propuesta": "Jedno kolo konči každou větu oslovením 'ty vole'. Když zapomeneš, pij!"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Jedno kolo máš na to vyfotit hráče, aniž si tě všimne. Když se ti to povede, vypije 2 loky. Když tě načapá, piješ ty",
+      "propuesta": "Máš jedno kolo na to, abys vyfotil/a hráče, aniž by si toho všiml. Když se ti to povede, vypije 2 loky. Když tě načapá, vypiješ je ty"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    145
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
