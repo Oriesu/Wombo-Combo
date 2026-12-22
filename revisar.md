@@ -563,13 +563,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ckb.json",
       "lista": "challenges123",
-      "indice": 225,
-      "original": "٣ هۆکار بدە بۆ سێکس لەگەڵ باوکێک و کوڕە گەورەکەی",
-      "propuesta": "٣ هۆکار بدە بۆ سێکس لەگەڵ باوک و کوڕ، بەڵام نەک ڕۆحی پیرۆز"
-    },
-    {
-      "ruta": "ios/game_data_ckb.json",
-      "lista": "challenges123",
       "indice": 226,
       "original": "٣ هۆکار بدە بۆ دووبارە قسەکردن لەگەڵ ex ـەکەت",
       "propuesta": "٣ هۆکار بدە بۆ دووبارە قسەکردن لەگەڵ خۆشەویستی پێشووت"
