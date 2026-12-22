@@ -2783,6 +2783,410 @@ Cada ficha registra las formas exactas resultantes. Los enlaces son pistas para 
 - 298: Sikin lipat / Sikin tawan — pistas léxicas: [común](https://files01.core.ac.uk/download/pdf/160609809.pdf#page=77) / [similar](https://files01.core.ac.uk/download/pdf/160609809.pdf#page=77).
 - 299: Seurahi / Plôk — pistas léxicas: [común](https://files.core.ac.uk/download/pdf/160609809.pdf#page=196) / [similar](https://dokumen.pub/kamus-basa-aceh-kamus-bahasa-aceh-acehneseindonesianenglish-thesaurus-0858835061.html).
 
+## Revisión independiente · game_data_af.json · af / af_BW · 2026-12-22
+
+Base remota: 1530bfd12dee612f47d42702f5a6d7029b8cea13. Público afrikáans general, incluida Botsuana (af_BW). Contraste completo con es_ES y en_world en ambas plataformas: 2583 entradas iOS y 2764 non_ios, 5347 en total. 59 cambios iOS y 66 non_ios (125 total), incluidas dos correcciones de mecánica, mejoras idiomáticas y cuatro términos de Impostor por plataforma. Se han contrastado los 300 pares de Impostor por significado y asociación: entradas mayoritariamente transparentes y de uso común; las dudas de ortografía y regionalismo se contrastaron con fuentes. No se certifica el uso coloquial de todos los términos por hablante nativo.
+
+### Fuentes y decisiones
+
+- [VivA y Woordeboek van die Afrikaanse Taal](https://viva-afrikaans.org/nuus/item/484-wat15-liniale): formas registradas como soesji y smoothie; [reglas de compuestos AWS](https://viva-afrikaans.org/nuus/item/356-samestellende-samestellings).
+- [Afrikaanse Woordelys en Spelreëls, repositorio de la Universidad de Pretoria](https://repository.up.ac.za/bitstream/handle/2263/81792/afrikaanse_woordelys_spelreels_1964.pdf?sequence=1#page=131): fetisj, plural fetisje, se conserva. [OFM](https://www.ofm.co.za/article/news-talk/154421/6-afrikaanse-pick-up-lines-wat-gewerk-het-): uso contemporáneo de pick-up lines en conversación local.
+- [SANParks, lista de mamíferos](https://www.sanparks.org/wp-content/uploads/2021/04/mokala-mammal-list.pdf#page=2) y [material educativo oficial sudafricano](https://www.education.gov.za/LinkClick.aspx?fileticket=pFsMsKVuKHU%3D&forcedownload=true&mid=10796&portalid=0&tabid=2680#page=146): rooibok y springbok. [Universidad del Estado Libre, uso de lykwaak](https://pokello.ufs.ac.za/files/original/6cf953ea68d8b3601529ebe82c267d7f7af676d5.pdf#page=97); [Brits Pos, uso culinario de sashimi](https://salocalnewspapers.co.za/newspapers/britspos/previousnewspapers/2020/july2020/24july2020/24july2020_week30.pdf#page=6).
+- [Material educativo de geometría](https://www.education.gov.za/Portals/0/Documents/Manuals/Diagnostic%20Assesment%20Books/Mathematics%20Books/Grade%203/Book%201/MATHEMATICS%20GRADE%2003%20AFRIKAANS%20BOOK%201.pdf?ver=2020-03-09-190018-000#page=1) y [geografía](https://www.education.gov.za/LinkClick.aspx?fileticket=TvZ5PXw0Oqw%3D&mid=2857&tabid=726#page=6): driehoekliniaal y seekrans. [Recetario de Carmen Niehaus](https://carmenniehaus.com/blog/page/3/): tonikumwater.
+
+Se mantiene el registro informal (naai, piel, tiete, jol, pêl, dagga, etc.) y préstamos establecidos o naturales en público joven (app, date, shot, crush, threesome, BDSM y nombres técnicos de juegos). No se sustituye inglés automáticamente. Se mantienen los referentes localizados como Vetkoekpaleis, rugby, rand como moneda de referencia de amplia comprensión regional, Shoprite, amapiano, Kurt Darren, braai y potjiekos. No puede individualizarse la moneda de Botsuana con un solo catálogo compartido; se evita introducir conversiones nuevas.
+
+### Validaciones
+
+Mismos 227 nombres por carpeta; claves, orden, tipos, tamaños e índices preservados respecto de la referencia y el original, marcadores ----, #### y **** en sus posiciones, 33 plantillas de equipos por plataforma, ninguna colisión normalizada nueva por lista, 300 pares y 600 términos únicos NFKC, paridad de Impostor en las dos plataformas. Se han comprobado mediante lectura y comparación programática de los JSON; no se ejecutó el script de main para el árbol completo.
+
+Estado: revisado y cambios publicados, pendientes comprobaciones nativas de registro. last.md permanece en af porque el bloque activo oficial es ak, cuyo registro se conserva intacto.
+
+### Cambios aplicados (índices base 0)
+
+- ios/frikiQuestions[2] y non_ios/frikiQuestions[2]: "Maak beurte om plaaslike geregte of peuselhappies te noem." → "Maak beurte om tipiese geregte uit Suider-Afrika te noem.". Concreta la adaptación gastronómica al público regional.
+- ios/challenges123[8] y non_ios/challenges123[8]: "Noem 3 kak liedjies waarvan almal die woorde ken" → "Noem 3 kakliedjies waarvan almal die woorde ken". Compuesto nominal en afrikáans.
+- ios/challenges123[18] y non_ios/challenges123[18]: "Noem 3 piepklein dingetjies wat jou kop laat draai" → "Noem 3 piepklein dingetjies wat jou behoorlik verstom". Evita giro corporal literal: flipar = asombrarse.
+- ios/challenges123[25] y non_ios/challenges123[25]: "Noem 3 dinge wat jy sê as jy afgaan en dit na vis ruik" → "Noem 3 dinge wat jy sê as jy daar onder besig is en dit na vis ruik". Aclara el doble sentido sexual.
+- ios/challenges123[31] y non_ios/challenges123[31]: "Noem 3 dinge wat jy wegsteek wanneer jou ouers jou besoek" → "Noem 3 dinge wat jy wegsteek wanneer jou ouers by jou woonstel kom". Mantiene el apartamento que se menciona en las referencias.
+- ios/challenges123[32] y non_ios/challenges123[32]: "Noem 3 dinge wat jy doen as jy te veel Viagra gedrink het en jou date kanselleer" → "Noem 3 dinge wat jy doen as jy te veel Viagra geneem het en jou afspraak gekanselleer word". Verbo y sujeto correctos; la cita es cancelada.
+- ios/challenges123[50] y non_ios/challenges123[50]: "Noem 3 dinge wat verkeerd kan loop met 'n facial." → "Noem 3 dinge wat verkeerd kan loop as iemand in jou gesig klaarkom.". Aclara el sentido sexual, no un tratamiento facial.
+- ios/challenges123[56] y non_ios/challenges123[56]: "Noem 3 dinge wat jy in ’n taxi én in die bed kan sê" → "Noem 3 dinge wat jy in ’n Uber én in die bed kan sê". Uber es una referencia reconocible localmente; recupera el servicio
+- ios/challenges123[92] y non_ios/challenges123[92]: "Noem 3 maniere om ’n verregse te herken" → "Noem 3 maniere om ’n verregse persoon te herken". Adjetivo sustantivado poco idiomático; aclaración.
+- ios/challenges123[97] y non_ios/challenges123[97]: "Noem 3 tipiese optellyne van iemand wat met almal flirt" → "Noem 3 tipiese pick-up lines van iemand wat met almal flirt". Se conserva el préstamo habitual en uso juvenil atestiguado por OFM; optellyne calca el inglés.
+- ios/challenges123[98] y non_ios/challenges123[98]: "Noem 3 dinge wat jou so bly maak soos om te hoor “Alles is klaar betaal!”" → "Noem 3 dinge wat jou so bly maak soos wanneer jy kan sê “Alles is klaar betaal!”". Recupera el sentido de ambas referencias sin cambiar la mecánica.
+- ios/challenges123[151] y non_ios/challenges123[151]: "Noem 3 redes om ’n tydelike werk te vat waar jy armbande op die strand verkoop" → "Noem 3 redes om ’n tydelike werk te vat waar jy armbande langs die strand op ’n promenade verkoop". Restituye el paseo marítimo.
+- ios/challenges123[158] y non_ios/challenges123[158]: "Noem 3 rooi vlae wanneer jy iemand pas leer ken." → "Noem 3 waarskuwingstekens wanneer jy iemand pas leer ken.". Evita calco literal sin perder sentido.
+- ios/challenges123[234] y non_ios/challenges123[234]: "Noem 3 dinge wat meer eg is as die tiete wat jy op werklikheids-TV sien" → "Noem 3 dinge wat egter is as die tiete wat jy op werklikheids-TV sien". Comparativo idiomático.
+- ios/challenges123[265] y non_ios/challenges123[265]: "Noem 3 maniere om van 'n dooie liggaam ontslae te raak" → "Noem 3 maniere om van 'n lyk ontslae te raak". Equivalente más natural y conciso, ya usado en el catálogo.
+- ios/challenges123[377] y non_ios/challenges123[377]: "Noem 3 beroepe wat dikwels in pornflieks voorkom" → "Noem 3 beroepe wat dikwels in pornoflieks voorkom". Compuesto coherente con la palabra porno.
+- ios/quienMasProbableFrases[20] y non_ios/quienMasProbableFrases[20]: "Wie is die meeste geneig om te sê 'Ek is nie rassisties nie, maar...'?" → "Wie is die meeste geneig om te sê 'Ek is nie ’n rassis nie, maar...'?". El original usa sustantivo referido a la persona.
+- ios/quienMasProbableFrases[99] y non_ios/quienMasProbableFrases[99]: "Wie sal waarskynlik 'n BBP-kliënt van 'n bordeel word?" → "Wie sal waarskynlik 'n VIP-kliënt van 'n bordeel word?". VIP es el registro juvenil y sigla internacional reconocible en la región.
+- ios/quienMasProbableFrases[105] y non_ios/quienMasProbableFrases[105]: "Wie sal waarskynlik arm word?" → "Wie sal waarskynlik arm wees?". Recupera el sentido de ambas referencias sin cambiar la mecánica.
+- ios/quienMasProbableFrases[122] y non_ios/quienMasProbableFrases[122]: "Wie sal waarskynlik sukkel om in die bed te presteer?" → "Wie sal waarskynlik probleme met seksuele disfunksie hê?". Recupera el sentido de ambas referencias sin cambiar la mecánica.
+- ios/preferencias[12] y non_ios/preferencias[14]: "'n Hawelose persoon se liggaamshare met jou tande verwyder, of 'n gorilla wat hoog op kokaïen is jou so hard as moontlik laat aftrek?" → "'n Hawelose persoon se liggaamshare met jou tande verwyder, of 'n gorilla wat aan kokaïen verslaaf is jou so hard as moontlik laat aftrek?". Recupera el sentido de ambas referencias sin cambiar la mecánica.
+- ios/preferencias[50] y non_ios/preferencias[54]: "Spandeer 'n jaar in die oorlog of 'n jaar in die tronk?" → "'n Jaar in 'n oorlog deurbring, of 'n jaar in die tronk?". Sintaxis paralela, conserva alternativas.
+- ios/preferencias[51] y non_ios/preferencias[55]: "Vir 'n hele jaar by 40°C of -10°C leef?" → "Vir 'n hele jaar by 40 °C of -10 °C leef?". Espaciado de unidades.
+- non_ios/preferencias[84]: "Jou beste pêl het ’n threesome met jou maat en een van jou ouers, of dié pêl verneuk jou in die besigheid wat julle saam begin het en laat jou bankrot?" → "Jou beste pêl het ’n threesome met jou maat en een van jou ouers, of dié pêl bedrieg jou in die besigheid wat julle saam begin het en laat jou bankrot?". Evita confundir estafa económica con infidelidad.
+- ios/verdades[24] y non_ios/verdades[24]: "Julle hardloop almal ’n marathon. Wie kom eerste, wie hoes amper ’n long uit en wie kul?" → "Julle hardloop almal ’n maraton. Wie kom eerste, wie hoes amper ’n long uit en wie kul?". Ortografía de la palabra afrikáans.
+- ios/verdades[28] y non_ios/verdades[28]: "Wat is die langste wat jy al sonder ’n stort klaargekom het?" → "Wat is die langste tyd wat jy al sonder ’n stort deurgebring het?". Evita la lectura sexual de klaarkom, no presente aquí.
+- ios/verdades[97] y non_ios/verdades[99]: "Watter seksuele aktiwiteit dink jy sal jy nooit probeer nie?" → "Watter seksuele aktiwiteit dink jy sou jy nooit probeer nie?". Hipótesis como en el original; evita repetición de sal jy.
+- ios/verdades[130] y non_ios/verdades[132]: "Watter speler wens jy wil net ’n rukkie stilbly?" → "Watter speler sou jy graag ’n rukkie wou laat stilbly?". Sintaxis clara sin ambigüedad del sujeto.
+- ios/retos[92]: "Doen alles vir die volgende 2 rondtes in stadige aksie." → "Doen alles vir die volgende 2 rondtes in slow motion.". El préstamo conocido es más natural que el calco literal de cámara lenta.
+- non_ios/retos[105]: "Doen alles vir die volgende 2 rondtes in stadige aksie of drink 3 slukkies." → "Doen alles vir die volgende 2 rondtes in slow motion of drink 3 slukkies.". El préstamo conocido es más natural que el calco literal de cámara lenta.
+- non_ios/retos[37]: "Elke ander speler gee jou ’n klap op ’n liggaamsdeel van hul keuse. Wie weier, drink 1 sluk per speler." → "Elke ander speler gee jou ’n klap op ’n liggaamsdeel van hul keuse. Of jy drink 1 sluk per speler.". Ambas referencias indican que bebe la persona destinataria, no quien se niega.
+- non_ios/retos[81]: "Laat ---- 7 sekondes lank aan jou boude vat. Wie weier, drink 3 slukkies." → "Laat ---- 7 sekondes lank aan jou boude vat. As een van julle weier, drink jy 3 slukkies.". La penalización recae en la persona destinataria si cualquiera se opone.
+- ios/retos[243]: "Laat ’n lekker harde boer!" → "Boer so hard as wat jy kan!". Formulación idiomática de eructar.
+- non_ios/retos[273]: "Laat ’n lekker harde boer of drink 2 slukkies." → "Boer so hard as wat jy kan of drink 2 slukkies.". Formulación idiomática de eructar.
+- non_ios/retos[209]: "Stuur ’n spicy foto vir ---- op WhatsApp." → "Stuur ’n pikante foto vir ---- op WhatsApp.". Adjetivo natural afrikáans conserva doble sentido.
+- non_ios/retos[200]: "Staan op en maak asof jy Cupido is wat pyle na twee spelers van jou keuse skiet. Hulle moet mekaar soen of 3 slukkies drink" → "Staan op en maak asof jy Cupido is wat pyle na twee spelers van jou keuse skiet. Hulle moet mekaar soen of elk 3 slukkies drink". Ambos jugadores, no un total compartido.
+- ios/equipos[4] y non_ios/equipos[7]: "----, jy het een minuut om mooi na die ander span se kleredrag te kyk. Gaan dan weg terwyl hulle 6 vrae oor hul uitrustings voorberei. As jy 3 reg kry, wen jou span." → "----, jy het een minuut om mooi na die ander span se kleredrag te kyk. Gaan dan weg terwyl hulle 6 vrae oor hul uitrustings voorberei. As jy 3 regkry, wen jou span.". Verbo separable en subordinada.
+- ios/equipos[9]: "Die spanne vra mekaar om die beurt onpersoonlike vrae. Die eerste span wat nie kan antwoord nie, verloor die ronde." → "Die spanne vra mekaar om die beurt vrae wat nie persoonlik is nie. Die eerste span wat nie kan antwoord nie, verloor die ronde.". No pregunta impersonal/ fría, sino preguntas que no sean personales.
+- ios/equipos[68]: "Wie het die laaste van julle met ’n nuwe werk begin? Dié speler se span verloor die ronde." → "Wie van julle het heel laaste met ’n nuwe werk begin? Dié speler se span verloor die ronde.". Recupera más recientemente (no necesariamente último en la historia).
+- ios/equipos[106]: "Wie van julle is die kortste tyd al weer single? Dié persoon se span verloor die ronde." → "Wie van julle het heel laaste met ’n maat uitgemaak? Dié persoon se span verloor die ronde.". Recupera ruptura más reciente, no simplemente soltería reciente.
+- non_ios/equipos[120]: "Wie van julle is die kortste tyd al weer single? Dié persoon se span verloor die ronde en moet keer dat dié speler vir hul eks ’n boodskap stuur." → "Wie van julle het heel laaste met ’n maat uitgemaak? Dié persoon se span verloor die ronde en moet keer dat dié speler vir hul eks ’n boodskap stuur.". Recupera ruptura más reciente.
+- ios/equipos[112]: "Een verteenwoordiger van elke span hou 'n ysblokkie in 'n toe vuis totdat dit smelt. Die eerste een wat los, se span verloor die ronde." → "Een verteenwoordiger van elke span hou 'n ysblokkie in 'n toe vuis totdat dit smelt. Die span van die eerste speler wat die ysblokkie los, verloor die ronde.". Se evita construcción posesiva colgante.
+- non_ios/beber[16]: "Wie van julle is die kortste tyd al weer single? Dié persoon drink." → "Wie van julle het heel laaste met ’n maat uitgemaak? Dié persoon drink.". Recupera ruptura más reciente.
+- non_ios/beber[39]: "Die een wat al die langste sonder seks klaarkom, drink." → "Die een wat die langste sonder seks is, drink.". Evita klaarkom en sentido sexual involuntario.
+- non_ios/beber[76]: "Almal bo 80 kg maak hul glas klaar." → "Almal bo 80 kg drink hul glas leeg.". Recupera el sentido de ambas referencias sin cambiar la mecánica.
+- non_ios/rules[3]: "Twee keer tydens die speletjie kan jy iemand anders vir jou laat drink. Een keer moet jy vir iemand anders drink. As die speletjie verby is en jy het dit nie gedoen nie, maak jou glas in een slag klaar." → "Twee keer tydens die speletjie kan jy iemand anders vir jou laat drink. Een keer moet jy vir iemand anders drink. As die speletjie verby is en jy het dit nie gedoen nie, drink jou glas in een teug leeg.". Recupera el sentido de ambas referencias sin cambiar la mecánica.
+- non_ios/rules[30]: "Almal moet die laaste woord van elke sin herhaal. Herhaal. 1 sluk per fout. Fout. Dit stop sodra iemand 'n vol glas in een slag klaarmaak. Klaarmaak." → "Almal moet die laaste woord van elke sin herhaal. Herhaal. 1 sluk per fout. Fout. Dit stop sodra iemand ’n vol glas in een teug leegdrink. Leegdrink.". Mantiene repetir última palabra y el hidalgo.
+- ios/yoNuncaFrases[21] y non_ios/yoNuncaFrases[21]: "Ek het nog nooit 'n span ondersteun net omdat dit gewen het nie." → "Ek het nog nooit 'n span ondersteun net omdat dit besig was om te wen nie.". Recupera el apoyo oportunista mientras el equipo está ganando.
+- ios/yoNuncaFrases[44] y non_ios/yoNuncaFrases[44]: "Ek het nog nooit uitgewerk watter punt ek nodig het om net deur te kom in plaas daarvan om vir ’n goeie punt te mik nie." → "Ek het nog nooit uitgewerk wat die laagste punt is wat ek nodig het om net deur te kom in plaas daarvan om vir ’n goeie punt te mik nie.". Recupera mínimo requerido.
+- ios/yoNuncaFrases[47] y non_ios/yoNuncaFrases[47]: "Ek het nog nooit iemand anders se musiek afgesit omdat ek gedink het myne is objektief beter nie." → "Ek het nog nooit iemand anders se musiek verander omdat ek gedink het myne is objektief beter nie.". El original es reemplazar la música, no apagarla.
+- ios/yoNuncaFrases[70] y non_ios/yoNuncaFrases[70]: "Ek het nog nooit ’n ander kar gevolg omdat ek nie die pad geken het nie en toe paniekerig geraak toe ek die kar uit die oog verloor nie." → "Ek het nog nooit ’n ander kar gevolg omdat ek nie die pad geken het nie en toe paniekerig geraak toe ek die kar uit die oog verloor het nie.". Tiempo verbal pasado.
+- ios/yoNuncaFrases[89] y non_ios/yoNuncaFrases[89]: "Ek het nog nooit iemand se gat gelek nie" → "Ek het nog nooit iemand se anus gelek nie". Distingue beso negro de cualquier lamido de nalgas.
+- ios/yoNuncaFrases[111] y non_ios/yoNuncaFrases[111]: "Ek het nog nooit “soos my spanmaat verduidelik het” gesê omdat ek geen fokken idee gehad het wat om by te voeg nie." → "Ek het nog nooit “soos my klasmaat verduidelik het” gesê omdat ek geen fokken idee gehad het wat om by te voeg nie.". Contexto académico de una presentación.
+- ios/yoNuncaFrases[121] y non_ios/yoNuncaFrases[121]: "Ek het nog nooit van die rusbank af na professionele sport gekyk en gesê “Dit kan ek ook doen!” nie." → "Ek het nog nooit van die rusbank af na professionele sport gekyk en gesê “Dit het ek ook gedoen!” nie.". Preserva tiempo pasado.
+- ios/yoNuncaFrases[173] y non_ios/yoNuncaFrases[173]: "Ek het nog nooit aan my ouers voorgegee dat ek nugter is nie" → "Ek het nog nooit voor my ouers gemaak asof ek nugter is nie". Giro idiomático.
+- ios/yoNuncaFrases[249] y non_ios/yoNuncaFrases[249]: "Ek was nog nooit by 'n ontkleeklub nie" → "Ek was nog nooit by 'n ontkleedansklub nie". Aclara el tipo de establecimiento.
+- ios/yoNuncaFrases[319] y non_ios/yoNuncaFrases[319]: "Niemand het my nog ooit daaraan hoef te herinner met wie ek gevry het omdat ek nie self kon onthou nie." → "Ek moes nog nooit daaraan herinner word met wie ek gevry het omdat ek dit self nie kon onthou nie.". Recupera la construcción de primera persona y orden natural.
+- ios/yoNuncaFrases[345] y non_ios/yoNuncaFrases[345]: "Ek het nog nooit gedink die persoon wat my die beste nog gesoen het, is hier nie" → "Ek het nog nooit gedink die persoon wat my nog die beste gesoen het, is hier nie". Orden idiomático de adverbios.
+- ios/yoNuncaFrases[374] y non_ios/yoNuncaFrases[374]: "Ek het nog nooit iets gevra waarop ek reeds die antwoord geweet het net om te sien of die ander persoon lieg nie." → "Ek het nog nooit ’n vraag gevra waarvan ek reeds die antwoord geken het net om te sien of die ander persoon lieg nie.". Recupera el sentido de ambas referencias sin cambiar la mecánica.
+- ios/yoNuncaFrases[401] y non_ios/yoNuncaFrases[401]: "Ek het nog nooit 'n soenmerk gehad nie" → "Ek het nog nooit 'n soenmerk gekry nie". Recibido, no meramente tenido.
+- ios/yoNuncaFrases[411] y non_ios/yoNuncaFrases[411]: "Ek het nog nooit uitgestel om dokter/tandarts toe te gaan totdat my liggaam dit duidelik gemaak het dat onderhandeling nie meer 'n opsie was nie." → "Ek het nog nooit my dokters- of tandartsbesoek uitgestel totdat my liggaam dit duidelik gemaak het dat onderhandeling nie meer 'n opsie was nie.". Orden verbal más natural.
+- ios/yoNuncaFrases[424] y non_ios/yoNuncaFrases[424]: "Ek het nog nooit met my klere aan die verkeerde kant om by die huis uitgestap nie" → "Ek het nog nooit met my klere agterstevoor by die huis uitgestap nie". Recupera llevar la ropa al revés.
+- ios/yoNuncaFrases[474] y non_ios/yoNuncaFrases[474]: "Ek moes nog nooit iemand leer, of by enigiemand leer, hoe om 'n bra oop te maak nie" → "Ek moes nog nooit vir iemand wys hoe om ’n bra oop te maak of iemand vra om dit vir my te wys nie". Recupera el sentido de ambas referencias sin cambiar la mecánica.
+- ios/yoNuncaFrases[501] y non_ios/yoNuncaFrases[501]: "Ek was nog nooit met iemand friends with benefits nie." → "Ek het nog nooit ’n pêl gehad met wie ek seks gehad het sonder dat ons ’n paartjie was nie.". Recupera la amistad con sexo en construcción natural, no una relación formal.
+- ios/yoNuncaFrases[520] y non_ios/yoNuncaFrases[520]: "Ek het nog nooit die oggenddaarna-pil gedrink nie" → "Ek het nog nooit die oggend-daarna-pil geneem nie". Píldora se toma, no se bebe.
+- ios/yoNuncaFrases[572] y non_ios/yoNuncaFrases[572]: "Ek het nog nooit iemand in die gat gebyt nie" → "Ek het nog nooit iemand op die boude gebyt nie". El lugar del mordisco es el trasero, no necesariamente el ano.
+- ios/yoNuncaFrases[678] y non_ios/yoNuncaFrases[678]: "Ek het nog nooit my broek natgemaak nie" → "Ek het nog nooit in my broek gepis nie". Recupera el tono vulgar del original.
+- ios/yoNuncaFrases[690] y non_ios/yoNuncaFrases[690]: "Ek het dit nog nooit ernstig oorweeg om weer saam met 'n eks te wees nie" → "Ek het dit nog nooit oorweeg om weer saam met 'n eks te wees nie". No exige deliberación seria en el original.
+- ios/impostorSimilares[122] y non_ios/impostorSimilares[122]: "Lykwake" → "Lykwaak". Forma singular de vigilia fúnebre; uso atestiguado en afrikáans.
+- ios/impostorSimilares[266] y non_ios/impostorSimilares[266]: "Sasjimi" → "Sashimi". Nombre japonés habitual en menús y uso escrito, evita adaptación ortográfica no atestiguada.
+- ios/impostorComunes[63] y non_ios/impostorComunes[63]: "Hert" → "Springbok". Sustituye dos cérvidos poco regionales (y una forma holandesa poco habitual) por dos antílopes familiares en África austral, especies distintas (SANParks y Department of Basic Education).
+- ios/impostorSimilares[63] y non_ios/impostorSimilares[63]: "Rendier" → "Rooibok". Sustituye dos cérvidos poco regionales (y una forma holandesa poco habitual) por dos antílopes familiares en África austral, especies distintas (SANParks y Department of Basic Education).
+
+### Impostor: registro de pares resultantes
+
+Revisión de asociaciones (no constituye certificación individual por una fuente externa para cada término común). Los pares 63, 122 y 266 tienen cambios y fuentes detallados arriba. Se preservan las posiciones y la identidad de ambas plataformas.
+
+- 0: By / Wesp
+- 1: Jas / Baadjie
+- 2: Seekrans / Kloof
+- 3: Trekklavier / Mondfluitjie
+- 4: Akteur / Sanger
+- 5: Waterverf / Olieverf
+- 6: DNS / Chromosoom
+- 7: Kraanwater / Borrelwater
+- 8: Arend / Valk
+- 9: Knoffel / Ui
+- 10: Deurmat / Vaste tapyt
+- 11: App / Webwerf
+- 12: Eekhoring / Hamster
+- 13: Harp / Lier
+- 14: Argitek / Ingenieur
+- 15: Koraalrif / Koraal
+- 16: Rys / Pasta
+- 17: Stofsuier / Besem
+- 18: Ruimtevaarder / Vlieënier
+- 19: Sterrekundige / Weerkundige
+- 20: Atletiek / Marathon
+- 21: Atoom / Molekule
+- 22: Oorfone / Luidspreker
+- 23: Bus / Trem
+- 24: Volstruis / Emoe
+- 25: Vliegtuig / Helikopter
+- 26: Bakterie / Virus
+- 27: Baai / Kaap
+- 28: Danser / Gimnas
+- 29: Ballet / Kontemporêre dans
+- 30: Handbal / Vlugbal
+- 31: Skip / Seiljag
+- 32: Dromstel / Slagwerk
+- 33: Motorbattery / Flitsbattery
+- 34: Bofbal / Krieket
+- 35: Biblioteek / Boekwinkel
+- 36: Fiets / Bromponie
+- 37: Brandweerman / Lewensredder
+- 38: Woud / Oerwoud
+- 39: Stewel / Enkelstewel
+- 40: Boks / Karate
+- 41: Serp / Das
+- 42: Perd / Donkie
+- 43: Kaktus / Aalwyn
+- 44: Koffie / Tee
+- 45: Enkelsokkie / Kniekous
+- 46: Bed / Hangmat
+- 47: Verkleurmannetjie / Iguana
+- 48: Kamera / Verkyker
+- 49: Vragmotor / Sleepwa
+- 50: T-hemp / Polohemp
+- 51: Krap / Kreef
+- 52: Kangaroe / Koala
+- 53: Kano / Kajak
+- 54: Cappuccino / Latte
+- 55: Tuinslak / Naakslak
+- 56: Timmerman / Meubelmaker
+- 57: Waterval / Fontein
+- 58: Kasteel / Paleis
+- 59: Sjokolade / Suigstokkie
+- 60: Warm sjokolade / Kakaopoeier
+- 61: Reënjas / Sambreel
+- 62: Fietsry / Driekamp
+- 63: Springbok / Rooibok
+- 64: Bioskoop / Teater
+- 65: Gordel / Kruisbande
+- 66: Klas / Seminaar
+- 67: Motor / Motorfiets
+- 68: Kok / Kelner
+- 69: Klapper / Avokado
+- 70: Vuurpyl / Ruimtesonde
+- 71: Sierkussing / Kopkussing
+- 72: Kola / Suurlemoenkoeldrank
+- 73: Skool / Universiteit
+- 74: Strokiesprent / Beeldroman
+- 75: Laaikas / Bedkassie
+- 76: Passer / Driehoekliniaal
+- 77: Konsert / Musiekfees
+- 78: Speletjiekonsole / Beheerder
+- 79: Wagwoord / PIN-kode
+- 80: E-pos / Teksboodskap
+- 81: Gordyn / Rolblinding
+- 82: Kroket / Pasteitjie
+- 83: Notaboek / Dagbeplanner
+- 84: Lepel / Vurk
+- 85: Grot / Tonnel
+- 86: Verjaarsdag / Troue
+- 87: Dolfyn / Walvis
+- 88: Tandarts / Ortodontis
+- 89: Woestyn / Savanne
+- 90: Afskeid / Verwelkoming
+- 91: Woordeboek / Ensiklopedie
+- 92: Diploma / Sertifikaat
+- 93: Vetkoek / Koeksister
+- 94: Draak / Dinosourus
+- 95: Hommeltuig / Robotstofsuier
+- 96: Stort / Bad
+- 97: Sandduin / Oase
+- 98: Sonsverduistering / Noorderligte
+- 99: Olifant / Renoster
+- 100: Slaai / Geroosterde groente
+- 101: Rotsklim / Staptog
+- 102: Skerpioen / Spinnekop
+- 103: Lessenaar / Eettafel
+- 104: Skermkuns / Boogskiet
+- 105: Spaghetti / Makaroni
+- 106: Spieël / Glas
+- 107: Ski / Sneeubord
+- 108: Treinstasie / Lughawe
+- 109: Stadion / Sportsaal
+- 110: Boekrak / Klerekas
+- 111: Eksamen / Huiswerk
+- 112: Spook / Zombie
+- 113: Apteek / Kruiewinkel
+- 114: Kermis / Vlooimark
+- 115: Flamink / Reier
+- 116: Karamelpoeding / Vla
+- 117: Dwarsfluit / Klarinet
+- 118: Foto / Illustrasie
+- 119: Fotograaf / Kameraman
+- 120: Opwasbak / Badkamerwasbak
+- 121: Aarbei / Framboos
+- 122: Begrafnis / Lykwaak
+- 123: Paneelwa / Bakkie
+- 124: Sokker / Basketbal
+- 125: Koekie / Kolwyntjie
+- 126: Hen / Eend
+- 127: Varswatergarnaal / Tiergarnaal
+- 128: Kat / Tier
+- 129: Boontjiesop / Lensiesop
+- 130: Gimnasium / Sportsentrum
+- 131: Gletser / Ysberg
+- 132: Gradeplegtigheid / Prysuitdeling
+- 133: Slushie / Melkskommel
+- 134: Hael / Ryp
+- 135: Kraan / Waterslang
+- 136: Kriek / Sprinkaan
+- 137: Leerhandskoen / Oondwant
+- 138: Kitaar / Ukulele
+- 139: Hamburger / Worsbroodjie
+- 140: Roomys / Sorbet
+- 141: Seekoei / Buffel
+- 142: Hokkie / Lacrosse
+- 143: Mier / Termiet
+- 144: Gasoond / Mikrogolfoond
+- 145: Hospitaal / Kliniek
+- 146: Hotel / Gastehuis
+- 147: Permanente magneet / Elektromagneet
+- 148: Drukker / Skandeerder
+- 149: Rooibostee / Kamilletee
+- 150: Eiland / Skiereiland
+- 151: Bosvark / Mak vark
+- 152: Ham / Kalkoenvleis
+- 153: Tuinier / Boer
+- 154: Kameelperd / Sebra
+- 155: Judo / Taekwondo
+- 156: Regter / Prokureur
+- 157: Kiwivrug / Mango
+- 158: Laboratorium / Sterrewag
+- 159: Leeslamp / Lantern
+- 160: Potlood / Balpuntpen
+- 161: Wasmasjien / Skottelgoedwasser
+- 162: Melk / Jogurt
+- 163: Leeu / Luiperd
+- 164: Boek / Tydskrif
+- 165: Haas / Konyn
+- 166: Suurlemoen / Lemmetjie
+- 167: Limonade / Lemoensap
+- 168: Reën / Storm
+- 169: Kaketoe / Parkiet
+- 170: Vuurvliegie / Miskruier
+- 171: Maan / Son
+- 172: Appel / Peer
+- 173: Kaart / Kompas
+- 174: Skoenlapper / Naaldekoker
+- 175: Dokter / Verpleegkundige
+- 176: Jellievis / Seeanemoon
+- 177: Mossel / Oester
+- 178: Spanspek / Waatlemoen
+- 179: USB-stokkie / Hardeskyf
+- 180: Straatmark / Supermark
+- 181: Mikrofoon / Opnemer
+- 182: Mikroskoop / Teleskoop
+- 183: Heuning / Konfyt
+- 184: Rugsak / Reistas
+- 185: Mokka / Espresso
+- 186: Skaatsplank / Rolskaatse
+- 187: Berg / Heuwel
+- 188: Muskiet / Vlieg
+- 189: Selfoon / Slimhorlosie
+- 190: Vlermuis / Uil
+- 191: Museum / Galery
+- 192: Lemoen / Naartjie
+- 193: Swem / Duik
+- 194: Ruimtetuig / Satelliet
+- 195: Kersfees / Nuwejaar
+- 196: Yskas / Vrieskas
+- 197: Mis / Dou
+- 198: Sneeu / Ys
+- 199: Stille Oseaan / Middellandse See
+- 200: Opera / Musiekblyspel
+- 201: Rekenaar / Tablet
+- 202: Swartbeer / Bruinbeer
+- 203: Breyani / Geelrys
+- 204: Dadelpalm / Klapperboom
+- 205: Brood / Roosterbrood
+- 206: Bakkery / Koekwinkel
+- 207: Broodbakker / Fyngebaksjef
+- 208: Panda / Ysbeer
+- 209: Projeksieskerm / Rekenaarmonitor
+- 210: Kortbroek / Jeans
+- 211: Moeras / Dam
+- 212: Park / Tuin
+- 213: Aartappel / Patat
+- 214: Oorbelle / Ring
+- 215: Komkommer / Murgpampoentjie
+- 216: Joernalis / Skrywer
+- 217: Hond / Wolf
+- 218: Narvis / Blaasvis
+- 219: Klavier / Sintetiseerder
+- 220: Pikkewyn / Papegaaiduiker
+- 221: Denneboom / Sparboom
+- 222: Skilder / Beeldhouer
+- 223: Seerower / Ontdekkingsreisiger
+- 224: Skryfbord / Projektor
+- 225: Pizza / Calzone
+- 226: Planeet / Ster
+- 227: Piesang / Pynappel
+- 228: Strand / Swembad
+- 229: Plein / Laan
+- 230: Verkeersbeampte / Speurder
+- 231: Grasveld / Akker
+- 232: Onderwyser / Leerling
+- 233: Deur / Hek
+- 234: Hawe / Kaai
+- 235: Vlooi / Bosluis
+- 236: Seekat / Inkvis
+- 237: Armband / Halssnoer
+- 238: Kaas / Botter
+- 239: Plantwortel / Tak
+- 240: Muis / Muismat
+- 241: Skoolpouse / Halftyd
+- 242: Liniaal / Gradeboog
+- 243: Muurhorlosie / Stophorlosie
+- 244: Restaurant / Kafee
+- 245: Groepsportret / Selfportret
+- 246: Koning / Keiser
+- 247: Rivier / Meer
+- 248: Kremetartboom / Maroelaboom
+- 249: Robot / Ruimtewese
+- 250: Roos / Tulp
+- 251: Viltpen / Uitligpen
+- 252: Roeteerder / Modem
+- 253: Rugby / Amerikaanse voetbal
+- 254: Laken / Kombers
+- 255: Boerewors / Droëwors
+- 256: Salm / Tuna
+- 257: Sardyn / Ansjovis
+- 258: Pan / Pot
+- 259: Saad / Saailing
+- 260: Bank / Leunstoel
+- 261: Hoed / Pet
+- 262: Helder sop / Roomsop
+- 263: Duikboot / Oorlogskip
+- 264: Superheld / Skurk
+- 265: Branderplankry / Seilplankry
+- 266: Soesji / Sashimi
+- 267: Kroegstoeltjie / Eetkamerstoel
+- 268: Braaibroodjie / Roosterkoek
+- 269: Koek / Tert
+- 270: Minibustaxi / Uber
+- 271: Kabelkar / Kabeltrein
+- 272: Wasgoedlyn / Klerehanger
+- 273: Tennis / Padel
+- 274: Termometer / Barometer
+- 275: Skat / Juweel
+- 276: Haai / Pylstertrog
+- 277: Tamatie / Soetrissie
+- 278: Tonikumwater / Gemmerbier
+- 279: Omelet / Roereier
+- 280: Skilpad / Krokodil
+- 281: Trekker / Graafmasjien
+- 282: Klawer / Varing
+- 283: Goederetrein / Moltrein
+- 284: Trompet / Saksofoon
+- 285: Druif / Kersie
+- 286: Koei / Skaap
+- 287: Seilboot / Motorboot
+- 288: Venster / Balkon
+- 289: Rok / Romp
+- 290: Veearts / Bioloog
+- 291: Videospeletjie / Bordspeletjie
+- 292: Viool / Tjello
+- 293: Vulkaan / Geiser
+- 294: Geelwortel / Pampoen
+- 295: Hoëhakskoen / Tekkie
+- 296: Dieretuin / Akwarium
+- 297: Vos / Jakkals
+- 298: Houtskoen / Sandaal
+- 299: Vrugtesap / Smoothie
+
+### Pendientes de revisión nativa
+
+- Confirmar naturalidad del léxico juvenil bilingüe específico de Botsuana y Sudáfrica, particularmente la aceptación de préstamos sexuales (facial, quickie, strap-on, golden shower, friends with benefits, etc.) y de redes sociales (likes, stalk, crush); se dejan los que cumplen una función reconocible, no se declara que sean universales.
+- Impostor: confirmar que las expresiones menos frecuentes pero comprensibles sean lúdicas en todas las variedades afrikáans: 10 vaste tapyt, 32 slagwerk, 95 hommeltuig/robotstofsuier, 113 kruiewinkel, 127 tiergarnaal, 133 slushie, 254 Amerikaanse voetbal, 270 Uber/minibustaxi, 271 kabeltrein y 276 pylstertrog. No son colisiones ni faltan posiciones; son dudas de uso/registro.
+
 ## Progreso activo
 
 <!-- AUDIT-START -->
