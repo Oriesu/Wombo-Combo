@@ -85,6 +85,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -1769,12 +1775,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "فنجانێکی چای کوڵاو دەڕژێت: پێت باشترە لەسەر کۆمپیوتەرە نوێکەت بڕژێت یان لەسەر private parts ـەکانت؟",
       "propuesta": "فنجانێکی چای کوڵاو دەڕژێت: پێت باشترە لەسەر کۆمپیوتەرە نوێکەت بڕژێت یان لەسەر ئەندامە سێکسییەکانت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "زۆرتر stalk ـی کێ دەکەیت؟",
+      "propuesta": "زۆرجار بە نهێنی لە تۆڕە کۆمەڵایەتییەکاندا بەدوای کێدا دەگەڕێیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "هەرگیز گومانت لە سێکسوالیەتت کردووە؟",
+      "propuesta": "هەرگیز گومانت لە ئارەزووی سێکسی خۆت کردووە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "هەرگیز threesome ـت کردووە؟",
+      "propuesta": "هەرگیز سێکسی سێ کەسیت کردووە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "هەرگیز خەونی erotic ـت بینیوە؟ بگێڕەوە",
+      "propuesta": "هەرگیز خەونێکی سێکسیت بینیوە کە لە خەودا گەیشتبیت بە ئۆرگازم؟ بگێڕەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "هەرگیز بەبێ پارەدانی bill ڕۆیشتوویت؟",
+      "propuesta": "هەرگیز بەبێ پارەدانی حیساب ڕۆیشتوویت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "چ نازناوێک بە private parts ـەکانت دەدەیت؟",
+      "propuesta": "چ نازناوێک بە ئەندامە سێکسییەکانت دەدەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "لەگەڵ کام celebrity سێکس دەکەیت؟",
+      "propuesta": "لەگەڵ کام کەسی بەناوبانگ سێکس دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "ماراتۆنێک دەڕۆین: کێ یەکەم دەگات، کێ نیوە مردوو دەبێت و کێ cheat دەکات؟",
+      "propuesta": "وا دانێ هەموومان ماراتۆن دەڕاکەین: کێ یەکەم دەگات، کێ هەناسەبڕ دەبێت و کێ فێڵ دەکات؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "ئەگەر دوای ١٠٠ ساڵ freeze بوون بەئاگا بێیتەوە، یەکەم پرسیارت چییە؟",
+      "propuesta": "ئەگەر دوای ١٠٠ ساڵ بە بەستوو بەئاگا بێیتەوە، یەکەم پرسیارت چییە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "باشترین ٣ app ـی مۆبایلەکەت کامانەن؟",
+      "propuesta": "باشترین ٣ بەرنامەی مۆبایلەکەت کامانەن؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "چەندە سۆشیال میدیای ex ـەکەتت نەبینیوە؟",
+      "propuesta": "چەندە سەیری تۆڕە کۆمەڵایەتییەکانی خۆشەویستی پێشووتت نەکردووە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "ساڵی ٢٠٤٠ ـە: کێ دەوڵەمەندە، کێ flying car لێدەخوڕێت و کێ لەژێر پرد دەژیت؟",
+      "propuesta": "ساڵی ٢٠٤٠ ـە: کێ دەوڵەمەندە، کێ ئۆتۆمبێلێک لێدەخوڕێت کە دەفڕێت و کێ لەژێر پرد دەژیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "لەگەڵ دوو کەسی لێرە threesome دەکەیت؟",
+      "propuesta": "لەگەڵ دوو کەسی لێرە سێکسی سێ کەسی دەکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "هەرگیز sex toy ـت کڕیوە؟ کام؟",
+      "propuesta": "هەرگیز کەلوپەلێکی سێکسیت کڕیوە؟ کام؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "هەرگیز لە تاقیکردنەوە cheat ـت کردووە؟",
+      "propuesta": "هەرگیز لە تاقیکردنەوە فێڵت کردووە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "هەرگیز بەشداری orgy ـت کردووە؟ ئامادەیت بەشداری بکەیت؟",
+      "propuesta": "هەرگیز بەشداری سێکسی بەکۆمەڵت کردووە؟ ئامادەیت بەشداری بکەیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "هەرگیز phone sex ـت کردووە؟ ئەگەر بەڵێ، بگێڕەوە.",
+      "propuesta": "هەرگیز لە ڕێگەی تەلەفۆنەوە سێکست کردووە؟ ئەگەر بەڵێ، بگێڕەوە."
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "هەرگیز خەونی erotic ـت بە کەسێک لێرە بینیوە؟",
+      "propuesta": "هەرگیز خەونێکی سێکسیت لەگەڵ کەسێک لێرە بینیوە کە لە خەودا گەیشتبیت بە ئۆرگازم؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "zombie ـکان هێرشیان کردووە: کێ bunker ـی هەیە، کێ یەکەم دەمرێت و کێ لەگەڵ zombie سێکس دەکات؟",
+      "propuesta": "زۆمبییەکان هێرشیان کردووە: کێ پەناگەیەکی هەیە، کێ یەکەم دەمرێت و کێ لەگەڵ زۆمبی سێکس دەکات؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "بۆ چەند پارە برۆکانت shave دەکەیت؟",
+      "propuesta": "بۆ چەند پارە برۆکانت دەتاشیت؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "کام practice ـی سێکسی پێت وایە هەرگیز تاقی ناکەیتەوە؟",
+      "propuesta": "کام چالاکیی سێکسی پێت وایە هەرگیز تاقی ناکەیتەوە؟"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "ئەگەر porn star بوویت stage name ـت چی دەبوو؟",
+      "propuesta": "ئەگەر ئەکتەری فیلمی پۆرنۆ بوویت ناوی هونەریت چی دەبوو؟"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
