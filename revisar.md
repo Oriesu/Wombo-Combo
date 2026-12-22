@@ -183,6 +183,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -29999,11 +30005,648 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Ni fatta taali ra: burpees #### tee",
       "propuesta": "A na ni gar: burpee #### te."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, gorgée fo haŋ ni team single boro kulu se",
+      "propuesta": "----, haŋyaŋ kayna fo haŋ ni ekip boro kulu kaŋ sinda bako se."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, kabu i taaci-taaci hala zangu. Da ni to zangu bila taali, ekip tana si zaama. Da ni daray, ni ekip si zaama cee wo, de ekip tana ma goy fo no ni se.",
+      "propuesta": "----, kabu i taaci-taaci hala zangu. Da ni to zangu bila taali, ekip tana si zaama. Da ni din, ni ekip si zaama cee wo, de ekip tana ma ciyaŋ fo no ni se."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, ni team ga ni ga: gorgée fo haŋ telephone écran kulu kaŋ ceeri wala rayure gonda se",
+      "propuesta": "----, ni ekip ga ni ga: haŋyaŋ kayna fo haŋ sisiri moydiji kulu kaŋ ceeri wala cinna gonda ni ekip ra se."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, ni ekip boro fo suuban a ma shot fo haŋ. Da a wanji, ni ekip si zaama cee wo.",
+      "propuesta": "----, ni ekip boro fo suuban a ma baji koppize kayna fo haŋ. Da a wanji, ni ekip si zaama cee wo."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, za ni boŋ kuuyan, nooru guuru fo catu ka daŋ gulla ra. Ni gonda cee hinza ka ceeci. Da a furo, ni ekip ga zaama. Da a mana furo cee hinza din ra, ekip tana ga zaama.",
+      "propuesta": "----, za ni boŋ kuuyan, nooru zoto fo hur ka daŋ gulla ra. Ni gonda cee hinza ka ceeci. Da a furo, ni ekip ga zaama. Da a mana furo cee hinza din ra, ekip tana ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, ni gonda minute fo ka team tana bankaaray guna ka boori. Banda ga fatta, i ma hãayan 6 prepare outfit ga. Da ni du 3, ni team ga win.",
+      "propuesta": "----, ni gonda minti fo ka ekip tana bankarey guna ka boori. Fatta, i ma hãayan iddu soolu ngey bankarey ga. Da ni tu hãayan hinza se nda fonda, ni ekip ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, ni team ma suuban: ni ma ni verre ban wala i kulu ma gorgée fo haŋ. Ne no iri ga bay cere cimi",
+      "propuesta": "----, ni ekip ma suuban: ni ma ni koppize haŋ ka ban wala i kulu ma haŋyaŋ kayna fo haŋ. Ne no iri ga bay cere cimi."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Wa kabu hala hinza. Boro kulu ma nga hundi hayri di. Boro jina kaŋ ga ye ka hayri, nga ekip si zaama cee wo.",
+      "propuesta": "Wa kabu hala hinza. Boro kulu ma nga funsari di. Boro jina kaŋ ga ye ka funsar, nga ekip si zaama cee wo."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Fooruko kaŋ ga dugu ka bisa, nga ekip si zaama cee wo.",
+      "propuesta": "Ciyako kaŋ ga dugu ka bisa, nga ekip si zaama cee wo."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Team kulu ma joueur fo suuban shot fo se. A ban banda, a ma verre bare ganda, kambe-ize fo daŋ a boŋ ga de a windanta cee gu.",
+      "propuesta": "Ekip kulu ma ciyako fo suuban a ma baji koppize kayna fo haŋ. A ban banda, a ma koppize bare ganda, kambe-ize fo daŋ a boŋ ga de a windi a se cee gu. Boro kaŋ ban jina ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Team kulu ma representative fo suuban ****",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma beefe te nga nango ra **** ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Team kulu ma representative fo suuban a ma fatta fu ra. Banda ga team kulu ma hay hinza tugu team boro fo gaham ga. Representatives ma moy haw de minute hinka ra ceeci team tana hay-izey.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma fatta fu-ize ra. Banda ga ekip kulu ma hay hinza tugu nga borey fooyaŋ gaham ga. Boro hinka kaŋ i suuban ma moy haw de minti hinka ra ekip tana hayey ceeci. Ekip kaŋ du iboobo ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Team kulu ma cigarette boro beeroo suuban. Joueurey hinka ma gorgée fo haŋ danga warning",
+      "propuesta": "Ekip kulu ma ciyako kaŋ ga sigari hẽ ka bisa suuban. Ciyakey hinka ma haŋyaŋ kayna fo haŋ danga jeeri."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Team kulu ma joueur kaŋ gonda tanjey boori suuban.",
+      "propuesta": "Ekip kulu ma ciyako kaŋ gonda tanjey boori ka bisa suuban. Boro hinka din ma ngey gungurey lanbu ka zunbu ka tun. Boro kaŋ na wo te cee boobo ka bisa segon 20 ra ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Team kulu ma representative fo suuban. I ma ngey verre toon jina, de race ka verre ban nda flip-cup.",
+      "propuesta": "Ekip kulu ma boro fo suuban. I ma ngey koppize toon jina, de beefe te ka koppize haŋ ka ban nda a kar ka bare haw ra ka goro me ganda. Boro jina kaŋ hin ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Team kokorante kaŋ haŋ? A ma haŋ koyne",
+      "propuesta": "Ekip kokorante kaŋ haŋ? A ma haŋ koyne."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Team kaŋ gonda joueur kaŋ birthday maan ka bisa ga win.",
+      "propuesta": "Boro kaŋ nga hayyan zaari maan ka bisa, nga ekip ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Team kaŋ gonda single boro boobo ma toast te good life se",
+      "propuesta": "Ekip kaŋ gonda boro kaŋ sinda bako boobo ka bisa ma koppize tunandi ka haŋ fundo kaanu se."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Ekip kulu ma boro kaŋ ga hanga nga foorukoy bande Instagram ra kabu ka margu. Ekip kaŋ gonda boro boobo ka bisa ga zaama.",
+      "propuesta": "Ekip kulu ma borey kaŋ ga hanga nga ciyakey banda Instagram ra kabu ka margu. Ekip kaŋ gonda boro boobo ka bisa ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Team kaŋ ngey verre toon ka bisa ma i ban. Team borey ga hin ka care faaba",
+      "propuesta": "Ekip kaŋ nga koppizey toon ka bisa ma i haŋ ka ban. Ekip borey ga hin ka cere faaba."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Team kaŋ gonda piercing boobo ga win.",
+      "propuesta": "Ekip kaŋ gaahamey ga gonda guuru daŋyan funey boobo ka bisa ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Team kaŋ gonda boro boobo kaŋ gonda appli de rencontre ngey téléphone ra ma toast te de haŋ amour se",
+      "propuesta": "Ekip kaŋ gonda boro boobo kaŋ na bako ceeciyaŋ goyjinay daŋ ngey sisiri ra ma koppize tunandi ka haŋ baakasinay se."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Team kaŋ gonda boro kaŋ sintin goy taaga ma toast te a se de haŋ. Félicitations!",
+      "propuesta": "Ekip kaŋ gonda boro kaŋ sintin goy taaga ma koppize tunandi a se de haŋ. Fofo ni goyo se!"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Ekip tana ma doni gu hantum. ----, ni ekip boro fo suuban a ma donney doon nda hansi jinde «ouaf» hinne. Ni gonda miniti hinka ka i kulu bay. Da ni n'i kulu bay, ekip tana si zaama. Da manti yaadin, ni ekip si zaama.",
+      "propuesta": "Ekip tana ma donni gu hantum. ----, ni ekip boro fo suuban a ma donney doon nda hansi jinde «waw waw» hinne. Ni gonda minti hinka ka i kulu bay. Da ni n'i kulu bay, ekip tana si zaama. Da manti yaadin, ni ekip si zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Team kaŋ gonda cash nooru beeri ka bisa ga win.",
+      "propuesta": "Boro kaŋ gonda nooru boobo ka bisa nga kambe ra sohoŋ, nga ekip ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Team kaŋ gonda jeans boobo ma i feeri de toast te comfort se",
+      "propuesta": "Ekip kaŋ nga borey go ga daŋ jeans mudun boobo ka bisa ma i feeri de koppize tunandi gaham laakal se."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Team jina kaŋ du hay fo kaŋ sintin nda C, fo nda M, fo nda T ga win.",
+      "propuesta": "Ekip jina kaŋ du hay fo kaŋ nga maa ga sintin nda C, afo nda M, de afo nda T ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Team kaŋ gonda joueur boobo kaŋ ga ngey ex follow Instagram ga win.",
+      "propuesta": "Ekip kaŋ gonda boro boobo kaŋ ga hanga ngey bako zeeno banda Instagram ra ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Joueur kaŋ téléphone storage gonda gigabyte boobo ga nga team winandi.",
+      "propuesta": "Boro kaŋ na gigabyte boobo goyandi nga sisiri ra ka bisa ga nga ekip zaamandi."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Team kulu ra joueur kaŋ chaussure size beeri ka bisa ma haŋ",
+      "propuesta": "Ekip kulu ra ciyako kaŋ taamu beeray beeri ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Joueur jina kaŋ fu animal de compagnie mooru ma nga team winandi. Da animal de compagnie si no, boro kaŋ go ga wo caw mooru.",
+      "propuesta": "Boro jina kaŋ na fuwo alman mooru ga nga ekip zaamandi. Da alman si no, wa boro kaŋ go ga wo caw mooru."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Joueur kaŋ hin ka nga deenoo daŋ nga niine ga ma nga team winandi.",
+      "propuesta": "Boro kaŋ ga hin ka nga deenoo daŋ nga niine ga ga nga ekip zaamandi."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Boro kaŋ na hinayyan dambaranta te ka bisa habu wo ra ma a deede. Nga ekip ga zaama.",
+      "propuesta": "Boro kaŋ na foomo dambaranta te ka bisa jirbi iyye wo ra ma a deede. Nga ekip ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Joueur kaŋ dira mooru ka bisa ka kaa ne ma gorgée gu no team tana borey se",
+      "propuesta": "Ciyako kaŋ dira mooru ka bisa ka kaa ne ma haŋyaŋ kayna gu no ekip tana borey se."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Joueur kaŋ na sex te kokorante ma nga team winandi.",
+      "propuesta": "Boro kaŋ margu nda boro kokor ga nga ekip zaamandi."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Team jina kaŋ group selfie te, boro kulu go gesture folloku ga, ga win.",
+      "propuesta": "Ekip jina kaŋ na nga boro kulu bi sambu, i kulu go ga tammaasa folloku te, ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Team jina kaŋ nga boro hinka na care sumbay me ga ga win.",
+      "propuesta": "Ekip jina kaŋ nga boro hinka na cere sumbay me ga ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Team jina kaŋ nga borey kulu hamni kulu te décoiffé ga win.",
+      "propuesta": "Ekip jina kaŋ nga boro kulu boŋham kuusay go ga say ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Joueur jina kaŋ nga zanka foto kaanante cabe ma nga team winandi.",
+      "propuesta": "Boro jina kaŋ na nga zankataray bi kaanante cabe ga nga ekip zaamandi."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Boro jina kaŋ salaŋ nda boro kaŋ si ne talfon ra, i go ga di care, ga nga ekip zaamandi.",
+      "propuesta": "Boro jina kaŋ salaŋ nda boro kaŋ si ne sisiri ra, i go ga di cere, ga nga ekip zaamandi."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Team kaŋ ngey pet margaa beeri ka bisa ga win.",
+      "propuesta": "Ekip kaŋ nga borey gonda fu alman boobo ka bisa waati kaŋ i n'i margu ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Team kaŋ gonda kambe-wowa goykaw boobo ga win.",
+      "propuesta": "Ekip kaŋ gonda boro boobo kaŋ ga goy nda kambe wowa ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Team kaŋ gonda briquet boobo ga win.",
+      "propuesta": "Ekip kaŋ gonda danji tunandi jinay boobo ka bisa ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Team kaŋ ngey borey ga sport dumi boobo te ga win.",
+      "propuesta": "Ekip kaŋ nga borey ga gaham gaabandi foyray dumi boobo te ka bisa ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Team kaŋ ga «Joyeux anniversaire» doon mooso-mooso nda dramatiquement ka bisa ga win.",
+      "propuesta": "Ekip kaŋ ga «Hayyaŋ zaari kaanu» doon moso-moso ka bisa nda bine jindey kaŋ i ga cabe danga foori batama ra ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Team kaŋ ga hin ka ngey boŋ kayandi beeray order ra nda waati kayna ka bisa ga win.",
+      "propuesta": "Ekip jina kaŋ ga nga boŋ kayandi sorro ra boro kukey bande ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Team kaŋ ga hin ka Tal National donni boobo hantum note ra second 30 ga win.",
+      "propuesta": "Ekip kaŋ na Tal National donni maa boobo hantum ka bisa segon 30 ra ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Team kaŋ ga hin ka donni kaŋ gonda sanni «haŋ» boobo hantum minute fo ra ga win.",
+      "propuesta": "Ekip kaŋ na donni maa boobo ka bisa hantum minti fo ra kaŋ gonda sanni «haŋ» ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Team kaŋ ga hin ka The Voice Afrique donni-izey refrain boobo doon care banda ga win.",
+      "propuesta": "Ekip kaŋ ga hin ka The Voice Afrique donney dunbu kaŋ i ga ye ka doon cee boobo doon cere banda ka bisa ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Team kaŋ ga opponent joueurey family-maa boobo ci ga win.",
+      "propuesta": "Ekip kaŋ ga hin ka ekip tana borey dumi maa boobo ci ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "The team with the most watches and rings combined among its members wins",
+      "propuesta": "Wa kambe saajey nda korbey margu. Ekip kaŋ gonda iboobo ka bisa ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Team kaŋ gonda boro kaŋ nga outfit nooru boobo ka bisa ga win.",
+      "propuesta": "Ekip kaŋ gonda boro kaŋ nga bankarey hayyan ga boobo ka bisa ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Team jina kaŋ kayandi alphabet order ga family-maa boŋ ga win.",
+      "propuesta": "Ekip jina kaŋ na nga boŋ kayandi nga borey dumi maa harfey jine-cere bande ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Kambe tun da ni na Wombo Combo foori cin wo jina.",
+      "propuesta": "Ni kambe tunandi da ni ciya Wombo Combo ka ben cin wo jine. Ekip kaŋ na kambe boobo tunandi ga zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Joueurey kaŋ partner go team folloku ra ma haŋ",
+      "propuesta": "Ciyakey kaŋ bako go ekip folloku ra ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "Araŋ waatey ra, ekip kulu ma wayboro nda alboro cerey goy dabari fo cabe nda nga borey fooyaŋ wala i kulu. Ekip kaŋ ye ka dabari folloku cabe wala kaŋ si du itaaga si zaama.",
+      "propuesta": "Araŋ waatey ra, ekip kulu ma marguyaŋ gorandiyan fo cabe nga borey fooyaŋ wala i kulu nda. Ekip kaŋ ye ka gorandiyan folloku cabe wala kaŋ si du itaaga si zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Boro kulu gorgée fo haŋ de araŋ kulu ma care di ka cabe hay kaŋ te game ra ga goro game ra",
+      "propuesta": "Boro kulu ma haŋyaŋ kayna fo haŋ de araŋ kulu ma cere di ka cabe hay kaŋ te foyray ra ga goro foyray ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "Ekip kulu ma boro fo suuban a ma glaçon fo di nga kambe daabante ra hala a ma ye ka ciya hari. Boro jina kaŋ n'a taŋ, nga ekip si zaama.",
+      "propuesta": "Ekip kulu ma boro fo suuban a ma hari yeeno tondize fo di nga kambe daabante ra hala a ma ye ka ciya hari. Boro jina kaŋ n'a taŋ, nga ekip si zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: Araŋ fay team hinka de care jine kay. Relay race te ka araŋ verre-izey ban. Team jina kaŋ ban ga game win",
+      "propuesta": "Valar Drinkghulis: Araŋ fay ekip hinka de cere jine kay. Wa zuru beefe te nda waati kaŋ boro kulu ga nga koppize haŋ ka ban. Ekip jina kaŋ ban ga foyray zaama."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
