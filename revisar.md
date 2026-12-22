@@ -109,9 +109,34 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -1618,11 +1643,543 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 708,
       "original": "Od začátku hry jsem si nikdy neříhl/a ani neprdl/a",
       "propuesta": "Od začátku hry jsem si ani jednou neříhl/a ani neprdl/a"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "Koberec",
+      "propuesta": "Kusový koberec"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "Akumulátor",
+      "propuesta": "Dobíjecí baterie"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "Polštářek",
+      "propuesta": "Dekorační polštářek"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "Rukavice",
+      "propuesta": "Prstové rukavice"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "Bylinkový čaj",
+      "propuesta": "Mátový čaj"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "Limonáda",
+      "propuesta": "Citronáda"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "Papoušek",
+      "propuesta": "Ara"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Medvěd",
+      "propuesta": "Medvěd hnědý"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palma",
+      "propuesta": "Datlová palma"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Obrazovka",
+      "propuesta": "Počítačový monitor"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "Přestávka",
+      "propuesta": "Školní přestávka"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "Polévka",
+      "propuesta": "Vývar"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "Lanovka",
+      "propuesta": "Visutá lanovka"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Bota",
+      "propuesta": "Společenská bota"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "Sráz",
+      "propuesta": "Rokle"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Kobercová krytina",
+      "propuesta": "Celoplošný koberec"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "Korál",
+      "propuesta": "Mořská houba"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "Maraton",
+      "propuesta": "Triatlon"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Záliv",
+      "propuesta": "Fjord"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "Bicí nástroje",
+      "propuesta": "Tamburína"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "Baterie",
+      "propuesta": "Jednorázová baterie"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "Kamion",
+      "propuesta": "Tahač s návěsem"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "Triatlon",
+      "propuesta": "Maraton"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "Polštář",
+      "propuesta": "Polštář na spaní"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Zásuvková skříňka",
+      "propuesta": "Noční stolek"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "Taštička s náplní",
+      "propuesta": "Plněná taštička"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Jeskynní dutina",
+      "propuesta": "Tunel"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "Smuteční vigilie",
+      "propuesta": "Smuteční hostina"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Tygří kreveta",
+      "propuesta": "Rak"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Palčák",
+      "propuesta": "Palčáky"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "Škeble",
+      "propuesta": "Srdcovka"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Opar",
+      "propuesta": "Smog"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "Medvěd hnědý",
+      "propuesta": "Medvěd baribal"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Televizor"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "Mokřad",
+      "propuesta": "Rašeliniště"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "Odpočinek",
+      "propuesta": "Odpolední odpočinek"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Dub korkový",
+      "propuesta": "Buk"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Auto s řidičem",
+      "propuesta": "Limuzína"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "Koberec",
+      "propuesta": "Kusový koberec"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "Akumulátor",
+      "propuesta": "Dobíjecí baterie"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "Polštářek",
+      "propuesta": "Dekorační polštářek"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "Rukavice",
+      "propuesta": "Prstové rukavice"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "Bylinkový čaj",
+      "propuesta": "Mátový čaj"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "Limonáda",
+      "propuesta": "Citronáda"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "Papoušek",
+      "propuesta": "Ara"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Medvěd",
+      "propuesta": "Medvěd hnědý"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palma",
+      "propuesta": "Datlová palma"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Obrazovka",
+      "propuesta": "Počítačový monitor"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "Přestávka",
+      "propuesta": "Školní přestávka"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "Polévka",
+      "propuesta": "Vývar"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "Lanovka",
+      "propuesta": "Visutá lanovka"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Bota",
+      "propuesta": "Společenská bota"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "Sráz",
+      "propuesta": "Rokle"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Kobercová krytina",
+      "propuesta": "Celoplošný koberec"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "Korál",
+      "propuesta": "Mořská houba"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "Maraton",
+      "propuesta": "Triatlon"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Záliv",
+      "propuesta": "Fjord"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "Bicí nástroje",
+      "propuesta": "Tamburína"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "Baterie",
+      "propuesta": "Jednorázová baterie"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "Kamion",
+      "propuesta": "Tahač s návěsem"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "Triatlon",
+      "propuesta": "Maraton"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "Polštář",
+      "propuesta": "Polštář na spaní"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Zásuvková skříňka",
+      "propuesta": "Noční stolek"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "Taštička s náplní",
+      "propuesta": "Plněná taštička"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Jeskynní dutina",
+      "propuesta": "Tunel"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "Smuteční vigilie",
+      "propuesta": "Smuteční hostina"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Tygří kreveta",
+      "propuesta": "Rak"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Palčák",
+      "propuesta": "Palčáky"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "Škeble",
+      "propuesta": "Srdcovka"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Opar",
+      "propuesta": "Smog"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "Medvěd hnědý",
+      "propuesta": "Medvěd baribal"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Televizor"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "Mokřad",
+      "propuesta": "Rašeliniště"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "Odpočinek",
+      "propuesta": "Odpolední odpočinek"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Dub korkový",
+      "propuesta": "Buk"
+    },
+    {
+      "ruta": "non_ios/game_data_cs.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Auto s řidičem",
+      "propuesta": "Limuzína"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
