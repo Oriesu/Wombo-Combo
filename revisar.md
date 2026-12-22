@@ -91,6 +91,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          129
+        ]
       ]
     },
     "non_ios": {}
@@ -683,12 +689,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 173,
       "original": "Et posa tenir relacions sexuals en públic?",
       "propuesta": "T'excita tenir relacions sexuals en públic?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Endevina la talla de sabates de cada jugador. Posa't les sabates de les quals t'hagis equivocat més de talla",
+      "propuesta": "Endevina la talla de sabates de cada jugador. Posa't les sabates del jugador amb qui t'hagis equivocat més"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Pica el cul de la persona que triï el grup",
+      "propuesta": "Dona un bon cop al cul a la persona que triï el grup"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "Beu un glop d'aigua d'un recipient sense mans",
+      "propuesta": "Beu un glop d'aigua d'un recipient sense fer servir les mans"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Tots els altres jugadors t'han de donar una bufetada a la part del cos que triïn o faran una gatzoneta per jugador",
+      "propuesta": "Tots els altres jugadors t'han de donar una bufetada a la part del cos que triïn, o fes un esquat per cadascun d'ells"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Comenta 'Uff, que HOT' a la primera foto que et surti quan obris Instagram",
+      "propuesta": "Comenta «Uf, que sexi!» a la primera foto que et surti quan obris Instagram"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Respon una story a l'atzar amb el que decideixi el grup",
+      "propuesta": "Respon una història a l'atzar amb el que decideixi el grup"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Dona 5 likes a la primera persona no famosa que et surti a Instagram",
+      "propuesta": "Posa 5 «m'agrada» a la primera persona no famosa que et surti a Instagram"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Lletreja la paraula 'kayak' al revés. Si no pots, beu un got d'aigua; si pots, també",
+      "propuesta": "Lletreja la paraula «caiac» al revés. Si no pots, beu un bon got d'aigua; si pots, també"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Deixa que ---- pengi una story al teu Instagram. L'has de deixar fins que s'acabi el joc",
+      "propuesta": "Deixa que ---- pengi una història al teu Instagram. L'has de deixar fins que s'acabi el joc"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "Repta ---- a dir 'HOLAAAAAA' tant de temps com pugui. El primer que pari perd",
+      "propuesta": "Competeix amb ---- per veure qui aguanta més estona dient «HOLAAAAAA». El primer que pari perd"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Repta el jugador que vulguis a mirar-vos fixament. El primer que parpellegi perd",
+      "propuesta": "Tria un jugador. Mireu-vos fixament als ulls: el primer que parpellegi perd"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "El grup tria a qui enviaràs per MD 'Quedem?'",
+      "propuesta": "El grup tria a qui enviaràs per missatge directe «Quedem?»"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "El jugador de la dreta tria un número i el de l'esquerra una lletra. Ves als contactes, busca aquella lletra, baixa tants contactes com indiqui el número i envia: 'Estic a casa sense ningú. Vens?'",
+      "propuesta": "El jugador de la dreta tria un número i el de l'esquerra una lletra. Ves als contactes, busca aquella lletra, baixa tants contactes com indiqui el número i envia: «Estic sol a casa. Vens?»"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Fes un rot amb el teu propi nom",
+      "propuesta": "Fes un rot mentre dius el teu nom"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    130
   ]
 }
 <!-- AUDIT-END -->
