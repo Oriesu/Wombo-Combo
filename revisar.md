@@ -91,6 +91,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
       ]
     },
     "non_ios": {}
@@ -739,11 +745,179 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "Ihr geht alle auf eine Party: Wer schläft zuerst ein, wer bekommt eine Alkoholvergiftung und wer schläft mit dem Gastgeber?",
       "propuesta": "Ihr geht alle auf eine Party: Wer schläft zuerst ein, wer landet im Alkoholkoma und wer schläft mit dem Gastgeber oder der Gastgeberin?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Jeder andere Spieler gibt dir einen Klaps auf eine Körperstelle seiner Wahl oder macht pro Spieler eine Kniebeuge",
+      "propuesta": "Jeder andere Spieler gibt dir einen Klaps auf eine Körperstelle seiner Wahl, oder du machst für jeden von ihnen eine Kniebeuge."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Kommentiere 'Verdammt, HOT' unter dem ersten Foto, das dir beim Öffnen von Instagram angezeigt wird",
+      "propuesta": "Kommentiere 'Uff, wie heiß!' unter dem ersten Foto, das dir beim Öffnen von Instagram angezeigt wird"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Erzähl den offensivsten Witz, den du kennst",
+      "propuesta": "Erzähl den beleidigendsten Witz, den du kennst"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Gib deinen Freunden einen Meisterkurs darin, wie man die Klitoris findet",
+      "propuesta": "Gib deinen Freunden einen Crashkurs darin, wie man die Klitoris findet"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Erklär dem ersten WhatsApp-Chat in deiner Liste deine Liebe – keine Familie und keine Gruppe –",
+      "propuesta": "Schick der ersten Person in deiner WhatsApp-Chatliste eine Liebeserklärung (keine Familienmitglieder und keine Gruppen)"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "Fordere einen Spieler deiner Wahl zu einem Battle mit schlechten Witzen heraus. Wer zuerst lacht, verliert",
+      "propuesta": "Fordere einen Spieler deiner Wahl zu einem Duell mit schlechten Witzen heraus. Wer zuerst lacht, verliert"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Nenne für jeden Buchstaben des Alphabets ein Land. Wie viele fallen dir ein?",
+      "propuesta": "Nenne für jeden Buchstaben des Alphabets ein Land, das mit diesem Buchstaben beginnt. Wie viele schaffst du?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Für 2 Runden machen du und der Spieler dir gegenüber jeweils die Aufgaben des anderen",
+      "propuesta": "Du und der Spieler dir gegenüber müsst 2 Runden lang jeweils eure eigenen Aufgaben und die Aufgaben des anderen erledigen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Sprich eine Runde lang mit deiner sexiesten Stimme",
+      "propuesta": "Sprich eine Runde lang mit deiner verführerischsten Stimme"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Flüstere eine Runde lang jedes Mal sexy den Namen der Person links von dir, wenn sie spricht",
+      "propuesta": "Flüstere eine Runde lang jedes Mal verführerisch den Namen der Person links von dir, wenn sie spricht"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Die Gruppe entscheidet, wem du per DM 'Treffen wir uns?' schicken musst",
+      "propuesta": "Die Gruppe entscheidet, wem du als Direktnachricht 'Treffen wir uns?' schicken musst"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Wähle zwei Personen für einen Dreierkuss",
+      "propuesta": "Wähle zwei Personen für einen gemeinsamen Kuss zu dritt mit dir"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Schick einer privaten Instagram-Seite, die die anderen auswählen, eine Follow-Anfrage. Wenn sie dich vor Spielende annimmt, wähle jemanden für eine Imitation aus",
+      "propuesta": "Schick dem privaten Instagram-Profil, das die anderen auswählen, eine Anfrage zum Folgen. Wird sie vor Spielende angenommen, wähle jemanden für eine Imitation aus"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Twerk!",
+      "propuesta": "Twerke!"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Mach ein Foto, auf dem dein Doppelkinn richtig gut zu sehen ist, und schick es deinem Crush",
+      "propuesta": "Mach ein Foto, auf dem dein Doppelkinn richtig gut zu sehen ist, und schick es deinem Schwarm"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Mach den Klang eines Songs nach, indem du dir auf den eigenen Arsch klatschst, bis ihn jemand errät",
+      "propuesta": "Klatsch dir im Rhythmus eines Liedes auf den Arsch, bis jemand das Lied errät"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Tanz eng mit der Person rechts von dir",
+      "propuesta": "Tanz eng und aufreizend mit der Person rechts von dir"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Wünsch dir etwas Realistisches. Bis zum Spielende müssen die anderen versuchen, deinen Wunsch zu erfüllen",
+      "propuesta": "Wünsch dir etwas Realistisches. Die anderen müssen dafür sorgen, dass dein Wunsch bis zum Spielende in Erfüllung geht"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Erfinde einen Smoothie und präsentiere ihn der Gruppe wie ein Kellner",
+      "propuesta": "Erfinde einen Milchshake und präsentiere ihn der Gruppe wie ein Kellner"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Zieh dein Oberteil für einen Zug aus",
+      "propuesta": "Zieh dein Oberteil aus und lass es aus, bis du wieder dran bist"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Wähle eine zufällige Instagram-Story und poste deine eigene Story, die sie so genau wie möglich nachmacht. Merkt die Person es?",
+      "propuesta": "Wähle eine zufällige Instagram-Story und poste eine eigene, in der du sie möglichst genau nachmachst. Wird es auffallen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "Wenn dir kalt ist, zieh ein Kleidungsstück aus. Wenn dir warm ist, zwei",
+      "propuesta": "Wenn es kalt ist, zieh ein Kleidungsstück aus. Wenn es warm ist, zieh zwei aus"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "Wirf dich auf den Boden, spiel einen Fisch an Land und brüll 'MAGIKAAAARP!'",
+      "propuesta": "Wirf dich auf den Boden, spiel einen Fisch an Land und brüll 'KARPADOOOOR!'"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Du und ---- macht 30 Sekunden lang Sit-ups. Der Gewinner gibt dem Verlierer eine Aufgabe",
+      "propuesta": "Du und ---- macht 30 Sekunden lang Bauchmuskelübungen. Der Gewinner gibt dem Verlierer eine Aufgabe"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "equipos",
     0
   ]
 }
