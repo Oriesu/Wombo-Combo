@@ -79,6 +79,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -447,11 +453,137 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 126,
       "original": "Qui és més probable que tingui el seu propi reality show?",
       "propuesta": "Qui és més probable que tingui el seu propi programa de telerealitat?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Canviar de sexe cada vegada que esternudis o no ser capaç de diferenciar un nadó d'un cupcake?",
+      "propuesta": "Canviar de sexe cada vegada que esternudis o no ser capaç de diferenciar un nadó d'una magdalena amb cobertura?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Córrer-te cada vegada que algú et digui 'On vas?' o vomitar-te a sobre cada vegada que soni una cançó de Rosalía?",
+      "propuesta": "Escórrer-te cada vegada que algú et digui «On vas?» o vomitar-te a sobre cada vegada que soni una cançó de Rosalía?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Donar like per accident a una foto antiga del teu ex o enviar sense voler una nude al grup de WhatsApp de la feina?",
+      "propuesta": "Posar per error un «m'agrada» a una foto antiga del teu ex o enviar sense voler una foto teva en boles al grup de WhatsApp de la feina?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Cridar 'Waka Waka' cada vegada que et corris o córrer-te cada vegada que soni Shakira?",
+      "propuesta": "Cridar «Waka Waka» cada vegada que t'escorris o escórrer-te cada vegada que soni Shakira?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Preferiries dormir vuit hores en deu minuts, però en despertar cridar «Sóc una torradora!» sense parar durant els següents trenta minuts, o no necessitar dormir mai, però haver de romandre immòbil com un maniquí durant dues hores cada dia?",
+      "propuesta": "Preferiries dormir vuit hores en deu minuts, però en despertar cridar «Soc una torradora!» sense parar durant els següents trenta minuts, o no necessitar dormir mai, però haver de romandre immòbil com un maniquí durant dues hores cada dia?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Poder retrocedir cinc minuts en el temps un cop al dia, però que una gallina et persegueixi durant les 24 hores següents, o poder aturar el temps cinc minuts al dia, però quedar-te completament nu de pèl en fer-ho?",
+      "propuesta": "Poder retrocedir cinc minuts en el temps un cop al dia, però que una gallina et persegueixi durant les 24 hores següents, o poder aturar el temps cinc minuts al dia, però quedar-te sense un sol pèl al cos en fer-ho?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Que cada vegada que esternuts et caiguin els pantalons o que cada vegada que badalles cridis com una cabra?",
+      "propuesta": "Que cada vegada que esternudis et caiguin els pantalons o que cada vegada que badallis cridis com una cabra?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Que cada missatge de WhatsApp que enviïs arribi copiat a la teva parella o que cada dia el teu destí depengui d'un hàmster que decideix si tindràs un bon dia o un de dolent?",
+      "propuesta": "Que cada missatge de WhatsApp que enviïs arribi també a la teva parella o que cada dia el teu destí depengui d'un hàmster que decideix si tindràs un bon dia o un de dolent?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Que el Reina Sofía inauguri una exposició sobre tota la teva història amorosa o haver de dormir un mes en un camió d'escombraries?",
+      "propuesta": "Que el MACBA inauguri una exposició sobre tota la teva història amorosa o haver de dormir un mes en un camió d'escombraries?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Triar sempre el carril o la cua més lenta o trobar sempre el lavabo ocupat quan més el necessites?",
+      "propuesta": "Triar sempre el carril més lent o la cua més lenta, o trobar sempre el lavabo ocupat quan més el necessites?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Que el teu nou cap sigui un ex que t'odia o la persona a qui feies bullying a l'institut i que també t'odia?",
+      "propuesta": "Que el teu nou cap sigui un ex que t'odia o la persona que assetjaves a l'institut i que també t'odia?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Ser el guru d'una secta o el capo d'una xarxa de narcotraficants? Justifica-ho",
+      "propuesta": "Ser el guru d'una secta o el cap d'una xarxa de narcotraficants? Justifica-ho"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Ser un rodamon feliç en un estat demòcrata del Midwest o ser Hitler dos anys abans de suïcidar-se?",
+      "propuesta": "Ser un rodamon feliç en un estat demòcrata del centre-oest dels EUA o ser Hitler dos anys abans de suïcidar-se?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "T'has de comunicar exclusivament mitjançant refranys inventats o que totes les teves converses hagin d'acabar amb una moralitat absurda?",
+      "propuesta": "Haver-te de comunicar exclusivament mitjançant refranys inventats o que totes les teves converses hagin d'acabar amb una lliçó moral absurda?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Haver de parlar sempre amb una titella de mà o que la teva única parella sigui un ninot sexual de silicona?",
+      "propuesta": "Haver de parlar sempre amb un titella de mà o que la teva única parella sigui un ninot sexual de silicona?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Tenir un borinot orbitant-te com la Lluna tot el puto dia o haver de treure les claus de casa de l'anus d'un cavall cada vegada que vulguis sortir?",
+      "propuesta": "Tenir un borinot orbitant-te com la Lluna tot el maleït dia o haver de treure les claus de casa de l'anus d'un cavall cada vegada que vulguis sortir?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Tenir un pèl del nas de 6 cm, gruixut i irrompible, o només poder menjar pizza amb Nocilla?",
+      "propuesta": "Tenir un pèl del nas de 6 cm, gruixut i que no es pugui trencar, o només poder menjar pizza amb Nocilla?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Viure en un món sense porno o en un món on una vegada l'any hi hagi una purga?",
+      "propuesta": "Viure en un món sense porno o en un món on una vegada l'any hi hagi una purga com la de la pel·lícula The Purge?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
