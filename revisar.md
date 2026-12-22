@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          179
+          359
         ]
       ]
     },
@@ -1261,12 +1261,229 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 175,
       "original": "Ich habe nie so getan, als würde ich jemanden erkennen, der mich eindeutig kannte, und ich hatte keine verdammte Ahnung, wer das war.",
       "propuesta": "Ich habe noch nie so getan, als würde ich jemanden erkennen, der mich eindeutig kannte, obwohl ich keine verdammte Ahnung hatte, wer das war."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "Ich habe noch nie eine Einkaufstüte in einer anderen Einkaufstüte aufbewahrt.",
+      "propuesta": "Ich habe noch nie eine Lidl-Tüte in einer anderen Lidl-Tüte aufbewahrt."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "Ich habe monatelang nie eine leere Schachtel aufbewahrt, weil „sie bestimmt für irgendetwas nützlich ist.“",
+      "propuesta": "Ich habe noch nie eine leere Schachtel monatelang aufbewahrt, weil man sie »bestimmt irgendwann gebrauchen kann«."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Ich habe noch nie Sexting gemacht",
+      "propuesta": "Ich habe noch nie mit jemandem erotische Nachrichten ausgetauscht"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Ich habe noch nie oben ohne in der Öffentlichkeit herumgelaufen",
+      "propuesta": "Ich habe mich noch nie oben ohne gezeigt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "Ich habe noch nie eine Präsentation gehalten, ohne zuvor die mir zugewiesene Folie gelesen zu haben.",
+      "propuesta": "Ich habe noch nie eine Präsentation gehalten, ohne meine Folie vorher überhaupt gelesen zu haben."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Ich habe noch nie ein Foto von Essen gemacht und als ich mit dem Fotografieren fertig war, war es schon kalt.",
+      "propuesta": "Ich habe noch nie so lange mein Essen fotografiert, bis es schon kalt war."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Ich habe nach dem Training noch nie ein Foto gemacht, weil es mir zehn Minuten lang so vorkam, als wäre ich stark.",
+      "propuesta": "Ich habe noch nie nach dem Training ein Foto gemacht, weil ich für zehn Minuten so richtig muskulös aussah."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "Ich habe noch nie versucht, vor der Polizei wegzulaufen",
+      "propuesta": "Ich bin noch nie vor der Polizei geflohen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "Ich bin noch nie zu einer Prüfung gegangen, bei der ich mich mehr auf den Glauben als auf das Wissen verlassen habe.",
+      "propuesta": "Ich bin noch nie zu einer Prüfung gegangen und habe dabei mehr auf ein Wunder als auf mein Wissen vertraut."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "Ich habe noch nie beim Bezahlen so getan, als müsste ich aufs Klo, damit jemand anderes zahlt",
+      "propuesta": "Ich bin noch nie genau dann aufs Klo gegangen, als die Rechnung kam, damit jemand anderes zahlt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "Ich habe nie versucht, etwas zu Hause zu reparieren, ich habe es noch schlimmer gemacht und dann so getan, als ob es schon so wäre.",
+      "propuesta": "Ich habe noch nie versucht, zu Hause etwas zu reparieren, es dabei schlimmer gemacht und danach so getan, als wäre es schon vorher so gewesen."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "Ich habe nie stillschweigend jeden im öffentlichen Nahverkehr beurteilt.",
+      "propuesta": "Ich habe noch nie in Bus oder Bahn gesessen und in Gedanken über alle anderen Fahrgäste geurteilt."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "Ich habe noch nie heimlich das Handy einer anderen Person gelesen",
+      "propuesta": "Ich habe noch nie heimlich Nachrichten auf dem Handy einer anderen Person gelesen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Ich habe noch nie einen Barkeeper klargemacht",
+      "propuesta": "Ich habe noch nie eine Kellnerin oder einen Kellner klargemacht"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "Ich habe noch nie eine Lehrerin aus Versehen 'Mama' genannt",
+      "propuesta": "Ich habe noch nie eine Lehrerin 'Mama' genannt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 287,
+      "original": "Ich habe noch nie betrunken gearbeitet",
+      "propuesta": "Ich bin noch nie betrunken zur Arbeit gekommen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "Ich habe noch nie ein in Alufolie eingewickeltes Sandwich mitgebracht, das meine Mutter in einem ungerechtfertigten Alter zubereitet hatte.",
+      "propuesta": "Ich habe noch nie ein von meiner Mutter in Alufolie eingewickeltes Pausenbrot mitgenommen, obwohl ich längst zu alt dafür war."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "Ich habe noch nie Shapewear getragen",
+      "propuesta": "Ich habe noch nie figurformende Unterwäsche getragen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 295,
+      "original": "Ich habe noch nie beim Sex jemandem gesagt, er soll leise sein",
+      "propuesta": "Ich habe noch nie beim Sex jemandem gesagt, er soll die Klappe halten"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "Ich habe noch nie jemanden mit meinen Füßen masturbiert",
+      "propuesta": "Ich habe noch nie jemanden mit meinen Füßen sexuell befriedigt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "Ich habe noch nie jemanden während des Autofahrens masturbiert",
+      "propuesta": "Ich habe noch nie jemanden mit der Hand befriedigt, während ich Auto gefahren bin"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Ich habe noch nie jemanden bis zum Orgasmus masturbiert",
+      "propuesta": "Ich habe noch nie jemanden mit der Hand zum Orgasmus gebracht"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "Ich habe nie auf die Uhrzeit geschaut und eine Sekunde später musste ich noch einmal darauf schauen.",
+      "propuesta": "Ich habe noch nie auf die Uhr geschaut und eine Sekunde später noch einmal draufschauen müssen."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Ich habe noch nie etwas bezahlt und gesagt: „Schickt mir das später per PayPal“, obwohl ich wusste, dass ich wochenlang jemandem hinterherlaufen müsste.",
+      "propuesta": "Ich habe noch nie für alle bezahlt und gesagt »Schickt mir das später per PayPal«, obwohl ich wusste, dass ich wochenlang meinem Geld hinterherlaufen müsste."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Ich habe noch nie einen Salat bestellt und dann anderen Essen gestohlen.",
+      "propuesta": "Ich habe noch nie einen Salat bestellt und dann bei den anderen mitgegessen."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "Ich habe noch nie beim DJ einen Song gewünscht",
+      "propuesta": "Ich habe mir noch nie beim DJ einen Song gewünscht"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Ich habe noch nie an unsexy Dinge gedacht, um meinen Orgasmus hinauszuzögern",
+      "propuesta": "Ich habe noch nie beim Sex an vollkommen unerotische Dinge gedacht, um später zu kommen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "Ich habe Stunden später nie darüber nachgedacht, welche perfekte Antwort ich hätte geben sollen.",
+      "propuesta": "Mir ist noch nie erst Stunden später die perfekte Antwort eingefallen, die ich hätte geben sollen."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Ich habe nie gedacht, „was für ein Haufen Arschlöcher“, wenn ich mir meine eigene Gruppe von Freunden ansehe.",
+      "propuesta": "Ich habe noch nie beim Anblick meiner eigenen Freundesgruppe gedacht: »Was für ein Haufen Arschlöcher.«"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Ich habe noch nie wegen Verkehrsverstößen ernsthafte Probleme mit meinem Führerschein bekommen",
+      "propuesta": "Ich habe noch nie wegen Verkehrsverstößen Punkte im Führerscheinregister bekommen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "Ich habe noch nie eine STI gehabt",
+      "propuesta": "Ich hatte noch nie eine sexuell übertragbare Infektion"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    180
+    360
   ]
 }
 <!-- AUDIT-END -->
