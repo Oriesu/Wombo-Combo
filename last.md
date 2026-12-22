@@ -1,1 +1,1 @@
-game_data_ak.json
+game_data_am.json
