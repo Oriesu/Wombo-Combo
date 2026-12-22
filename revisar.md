@@ -85,6 +85,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -803,11 +809,151 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Skal du have et dinosaurkostume på til hver jobsamtale eller dukke op til hvert bryllup klædt ud som en klovn?",
       "propuesta": "Skulle have et dinosaurkostume på til alle jobsamtaler eller komme klædt ud som klovn til alle bryllupper?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Hvem stalker du normalt?",
+      "propuesta": "Hvis profil holder du oftest hemmeligt øje med på sociale medier?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Har du nogensinde haft en erotisk drøm? Fortæl",
+      "propuesta": "Har du nogensinde haft en våd drøm? Fortæl om den"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Hvilken artist ville du gerne have en vild nat med?",
+      "propuesta": "Hvilken kunstner ville du gerne have en vild nat med?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Hvad er de fleste gange du har onaneret på en dag?",
+      "propuesta": "Hvor mange gange har du højst onaneret på én dag?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Hvor længe har du højst gået uden at gå i bad?",
+      "propuesta": "Hvor længe er du højst gået uden bad?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Hvilken spillers XXX-video ville du se?",
+      "propuesta": "Hvilken af spillerne ville du se i en pornofilm?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Har du nogensinde købt et sexlegetøj? Hvilket?",
+      "propuesta": "Har du nogensinde købt sexlegetøj? Hvilket?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Har du nogensinde gjort noget, du fortrød, mens du var fuld?",
+      "propuesta": "Har du nogensinde gjort noget i fuldskab, som du bagefter fortrød?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Har du nogensinde haft en erotisk drøm om nogen, der er her?",
+      "propuesta": "Har du nogensinde haft en våd drøm om en af de tilstedeværende?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "Hvad ville du gøre, hvis du opdagede, at naboen overfor spionerede på dig hver aften?",
+      "propuesta": "Hvad ville du gøre, hvis du opdagede, at naboen overfor spionerede på dig hver nat?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Hvad ville du gøre, hvis nogen truede med at afsløre din største hemmelighed, hvis du ikke betalte 10.000 euro?",
+      "propuesta": "Hvad ville du gøre, hvis nogen truede med at afsløre din største hemmelighed, hvis du ikke betalte 75.000 kr.?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Hvad ville du gøre, hvis du blev tilbudt 5.000 euro for at strippe foran 100 mennesker?",
+      "propuesta": "Hvad ville du gøre, hvis du blev tilbudt 37.500 kr. for at strippe foran 100 mennesker?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Hvem af spillerne tror du har den største, den mindste og den grimmeste?",
+      "propuesta": "Hvem af spillerne tror du har henholdsvis den største, den mindste og den grimmeste pik?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Ville du slå op med din partner for en million dollars?",
+      "propuesta": "Ville du slå op med din partner for 7,5 millioner kr.?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Hvis du strandede på en ø i tre dage, hvilken spiller ville du tage med?",
+      "propuesta": "Hvis du strandede på en ø i tre dage, hvilken spiller ville du helst have med dig?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Hvis du skulle slikke en af spillernes brystvorter, hvis ville du vælge?",
+      "propuesta": "Hvis du skulle slikke en spiller på brystvorten, hvem skulle det så være?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Hvis du fik én euro for hver person, du har haft noget kørende med, hvad ville du så kunne købe lige nu?",
+      "propuesta": "Hvis du fik 7,50 kr. for hver person, du har haft noget kørende med, hvad ville du så kunne købe lige nu?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Ville du spise en kakerlak for 300 euro? Hvor meget skulle der til?",
+      "propuesta": "Ville du spise en kakerlak for 2.250 kr.? Hvor meget skulle der til?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Ville du tatovere ----s ansigt for 50.000 euro?",
+      "propuesta": "Ville du få tatoveret et billede af ----s ansigt for 375.000 kr.?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "I tager til fest: hvem falder først i søvn, hvem får alkoholforgiftning, og hvem ender i seng med værten?",
+      "propuesta": "I er til fest: Hvem falder først i søvn, hvem ender i alkoholkoma, og hvem knalder med værten?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
