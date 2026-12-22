@@ -4851,3 +4851,15 @@ Contraste con ES/EN: 718 triples idénticos entre plataformas de ar_NILE, 3 orig
 ## V1 · game_data_ar_NILE.json · cierre
 
 Revisión completa de 5.347 entradas: 2.583 iOS y 2.764 non-iOS. Aplicadas 2.279 correcciones (1.052 iOS y 1.227 non-iOS). Público del Valle del Nilo, registro coloquial egipcio comprensible y adaptación regional. Verificados originales, tipos, orden, longitudes, marcadores, 33 plantillas de equipos **** por plataforma, mismos 227 nombres de catálogos, ausencia de nuevos duplicados normalizados y conservación de todas las repeticiones originales. 300 parejas de Impostor con 600 términos distintos incluso al retirar diacríticos árabes y plena igualdad entre plataformas. Serialización preservada. Las divergencias entre referencias y decisiones regionales quedan documentadas en los tramos anteriores.
+
+## V1 · game_data_ar_PENINSULA.json · ios · frikiQuestions [0–21]
+
+Contraste con ES/EN: 0 triples idénticos entre plataformas de ar_PENINSULA, 15 originales idénticos con ar_HORN y 0 con ar_MASHREQ/ar_NILE, decisiones revisadas con cautela por registro regional; 7 diferentes revisadas explícitamente. Público de la Península Arábiga y países del Golfo; árabe coloquial inteligible sin imponer gentilicio nacional, adaptaciones de cocina y futbolistas a la península completa, incluido Yemen. Se conserva Bob Esponja y precisión de resaca.
+
+## Progreso activo
+
+<!-- AUDIT-START -->
+```json
+{"vuelta":1,"archivo":"game_data_ar_PENINSULA.json","base":"f05b8d17bb1dc197019c103aef6c79c21be65a55","blobs":{"ios/game_data_ar_PENINSULA.json":"7f9d9da2cbd0a1606fb01fb3d45f9ffe689b881e","ios/game_data_es_ES.json":"bb50c04eaee87fe305e6e5406fa424c1d8dc225d","ios/game_data_en_world.json":"a780f3e3761bd46ef36cfe8458d691a9e41f1957","non_ios/game_data_ar_PENINSULA.json":"8803fcc853dd08dfc82deb9b0df40361f2444e34","non_ios/game_data_es_ES.json":"cdfb054ae4030f75c3f7f132b46818d7e0148bd8","non_ios/game_data_en_world.json":"9fb9f463cecb5b7bd7c01c3c004d005b666f8883"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ar_PENINSULA.json","lista":"frikiQuestions","indice":4,"original":"بالتناوب، اذكروا آثار السكر أو الصداع بعد الشرب","propuesta":"بالتناوب، اذكروا آثار السُّكر أو آثار الشرب في اليوم التالي"},{"ruta":"ios/game_data_ar_PENINSULA.json","lista":"frikiQuestions","indice":9,"original":"بالتناوب، اذكروا لاعبي كرة قدم مشهورين في الخليج","propuesta":"بالتناوب، اذكروا لاعبي كرة قدم مشهورين من دول شبه الجزيرة العربية"},{"ruta":"ios/game_data_ar_PENINSULA.json","lista":"frikiQuestions","indice":11,"original":"بالتناوب، اذكروا ألعاب طاولة","propuesta":"بالتناوب، اذكروا ألعاب الطاولة"}],"siguiente":["ios","challenges123",0]}
+```
+<!-- AUDIT-END -->
