@@ -50,3 +50,31 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 - `preferencias` iOS [87] / non_ios [93]: contraste de la torsión testicular; `ni fooru ma bare nga boŋ ga` describe que el escroto se gira, pero puede requerir precisar que se trata del testículo. En [Peace Corps Niger](https://www.bisharat.net/Zarma/) y [Cawyan Zarma Sanni](https://www.djerma.nl/zarma_en/dictionaries/zarma-english/dico_dje-en_information.html) las denominaciones genitales presentan sentidos solapados; conservar la mecánica del dilema.
 - Impostor [2,6,8,12,16,20,21,24,29,31,34,185,187,190,199,225,227,234,265,289,293]: confirmar reconocimiento regional y distinción entre especies, útiles tradicionales y conceptos menos comunes; se sustituyeron las combinaciones artificiales por 300 pares de conceptos distintos apoyados en las dos referencias lexicográficas anteriores.
+
+## Bloque activo de auditoría
+
+<!-- AUDIT-START -->
+{
+  "vuelta": 1,
+  "archivo": "game_data_doi.json",
+  "base": "d0482a2cb8a1801d3ebc9d3bef365027194f947b",
+  "blobs": {
+    "ios/game_data_doi.json": "2beab2f40534090b34f21872cca04c2bcac7c57f",
+    "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e",
+    "ios/game_data_en_world.json": "54374a27d446d8cad9cde00ab3425abe00876bbc",
+    "non_ios/game_data_doi.json": "38daca696b135e5b427f2671ef02ce70c2c436de",
+    "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49",
+    "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
