@@ -65,7 +65,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "frikiQuestions": [
         [
           0,
-          19
+          21
         ]
       ]
     },
@@ -89,8 +89,8 @@ No quedan dudas específicas documentadas que requieran una entrada independient
   ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    20
+    "challenges123",
+    0
   ]
 }
 <!-- AUDIT-END -->
