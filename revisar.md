@@ -171,6 +171,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          144
+        ]
       ]
     }
   },
@@ -3513,12 +3519,208 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "I tager til fest: hvem falder først i søvn, hvem får alkoholforgiftning, og hvem ender i seng med værten?",
       "propuesta": "I er til fest: Hvem falder først i søvn, hvem ender i alkoholkoma, og hvem knalder med værten?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- skal give dig et sugemærke et sted på kroppen, ellers drikker du 3 slurke",
+      "propuesta": "---- skal give dig et sugemærke et sted på kroppen efter eget valg. Ellers drikker du 3 slurke."
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- hvisker et spørgsmål i dit øre. Svar højt, så alle kan høre det. Den, der vil kende spørgsmålet, skal drikke 5 slurke; bagefter får personen spørgsmålet hvisket i øret",
+      "propuesta": "---- hvisker et spørgsmål i dit øre. Svar højt, så alle kan høre det. Den, der vil kende spørgsmålet, skal drikke 5 slurke; bagefter hvisker du det i personens øre"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- og ---- skal hver give dig en lussing. Giv dem bagefter henholdsvis 1, 2 og 3 slurke efter eget valg",
+      "propuesta": "----, ---- og ---- skal hver give dig en lussing. Bestem derefter selv, om hver af dem skal drikke 1, 2 eller 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- og du laver 5 synkroniserede squats hånd i hånd. Hver gang I går ned, siger I 'åh, ja'",
+      "propuesta": "----, ---- og du laver 5 synkroniserede knæbøjninger hånd i hånd. Hver gang I går ned, siger I 'åh, ja'"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Drik ----s drink",
+      "propuesta": "Bund ----s glas"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Breakdance eller drik 2 slurke",
+      "propuesta": "Dans breakdance eller drik 2 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Alle de andre spillere må bide dig et sted på kroppen, de selv vælger. Den, der nægter, drikker 3 slurke. Hold jer inden for rimelige grænser",
+      "propuesta": "Alle de andre spillere skal bide dig et sted på kroppen, de selv vælger. Den, der nægter, drikker 3 slurke. Hold jer inden for rimelige grænser"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Alle de andre spillere må give dig en lussing et sted på kroppen, de selv vælger. Nægter du, drikker du 1 slurk per spiller",
+      "propuesta": "Alle de andre spillere skal give dig et smæk på en valgfri kropsdel, eller du drikker 1 slurk for hver af dem."
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Alle de andre spillere må slikke dig et sted på kroppen, de selv vælger. Den, der nægter, drikker 3 slurke. Hold jer inden for rimelige grænser",
+      "propuesta": "Alle de andre spillere skal slikke dig et sted på kroppen, de selv vælger. Den, der nægter, drikker 3 slurke. Hold jer inden for rimelige grænser"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Kommentér 'Uff, HOT' på det første billede, der dukker op, når du åbner Instagram",
+      "propuesta": "Skriv 'Uha, hvor lækkert!' som kommentar til det første billede, der dukker op, når du åbner Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Svar på en tilfældig story med det, gruppen bestemmer, eller drik 3 slurke",
+      "propuesta": "Svar på en tilfældig historie på sociale medier med det, gruppen bestemmer, eller drik 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Hver gang en pige skal på toilettet, skal du bære hende derud og tilbage på ryggen eller drik 3 slurke",
+      "propuesta": "Hver gang en pige skal på toilettet, skal du bære hende derud og tilbage på ryggen, eller drikke 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Fortæl om en af dine erotiske drømme",
+      "propuesta": "Fortæl om en af dine våde drømme"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 60,
+      "original": "Snur #### omgange og løb derefter #### meter",
+      "propuesta": "Drej #### gange rundt om dig selv, og løb derefter #### meter"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Stav ordet 'kayak' bagfra. Mislykkes du, drikker du et stort glas vand; lykkes du, drikker du 3 slurke",
+      "propuesta": "Stav ordet 'kajak' bagfra. Mislykkes det, drikker du et stort glas vand; lykkes det, drikker du 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Lad ---- lægge en story op på din Instagram. Den skal blive liggende til spillet er slut",
+      "propuesta": "Lad ---- lægge en historie op på din Instagram. Den skal blive liggende, til spillet er slut"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Lad ---- tage dig på røven i 7 sekunder. Hvis en af jer nægter, drikker du 3 slurke",
+      "propuesta": "Lad ---- gramse på din røv i 7 sekunder. Den af jer, der nægter, drikker 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Lad nogen skrive et ord i din pande med læbestift, og behold det til spillet er slut, eller drik 4 slurke",
+      "propuesta": "Lad nogen skrive et ord på din pande med læbestift, og behold det, til spillet er slut, eller drik 4 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Nævn et land for hvert bogstav i alfabetet. Drik 1 slurk for hvert bogstav, du springer over",
+      "propuesta": "Nævn et land, der begynder med hvert bogstav i alfabetet. Drik 1 slurk for hvert bogstav, du springer over"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Hvad er hovedstaden i Kirgisistan? Svar rigtigt eller drik 2 slurke. Held og lykke",
+      "propuesta": "Hvad er Kirgisistans hovedstad? Svar, eller drik 2 slurke. Det er bare ærgerligt."
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "Løb på stedet i 20 sekunder, mens du synger, og gruppen kaster ting på dig, eller drik 5 slurke",
+      "propuesta": "Lav en fysisk øvelse på stedet i 20 sekunder, mens du synger, og gruppen kaster ting på dig, eller drik 5 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "I én runde skal du have den ene hånd på skulderen af spilleren til højre og den ene fod på spilleren til venstre. Slipper du, drikker du 4 slurke",
+      "propuesta": "I én runde skal du have den ene hånd på skulderen af spilleren til højre og den ene fod på spilleren til venstre. Gør du det ikke, eller fjerner du hånden eller foden, drikker du 4 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Gruppen vælger, hvem du skal sende DM'et 'Skal vi ses?' til, ellers drikker du 3 slurke",
+      "propuesta": "Gruppen vælger, hvem du skal sende den private besked 'Skal vi ses?' til. Ellers drikker du 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Gruppen vælger, med hvem og hvilken sexstilling du skal spille, ellers drikker du 3 slurke",
+      "propuesta": "Gruppen vælger, hvem du skal efterligne en sexstilling sammen med, og hvilken stilling I skal vise. Ellers drikker du 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Gruppen lægger et billede, de selv vælger, op på din story. Nægter du eller sletter det, fylder du glasset og bunder det",
+      "propuesta": "Gruppen lægger et billede, de selv vælger, op i din historie på sociale medier. Nægter du eller sletter det, fylder du glasset og bunder det"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "De andre vælger en video. Kan du se den uden at grine, drikker alle. Griner du, drikker du",
+      "propuesta": "De andre vælger en video. Kan du se hele videoen uden at grine, drikker alle. Griner du, drikker du selv"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Vælg to personer, der skal give hinanden et trevejskys med dig",
+      "propuesta": "Vælg to personer, som du skal give et fælles kys, alle tre på én gang"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 129,
+      "original": "Vælg en spiller, som må tage et af dine stykker tøj af, eller drik 3 slurke",
+      "propuesta": "Vælg en spiller, der skal tage et stykke af dit tøj af, eller drik 3 slurke"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    145
   ]
 }
 <!-- AUDIT-END -->
