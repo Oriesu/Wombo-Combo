@@ -65,7 +65,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "frikiQuestions": [
         [
           0,
-          19
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
         ]
       ]
     },
@@ -113,12 +119,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 18,
       "original": "بە نۆرە ناوی پۆزیشنی Kamasutra بڵێن",
       "propuesta": "بە نۆرە ناوی شێوازەکانی سێکس لە کاماسوترا بڵێن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "٣ هۆکار بڵێ بۆ ئەوەی سینگل بوون باشترە",
+      "propuesta": "٣ هۆکار بڵێ بۆ ئەوەی بێ هاوبەشی خۆشەویستی ژیان باشترە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "٣ شت بڵێ کە دەبووایە مەترسییان بۆ بکەیت",
+      "propuesta": "٣ شت بڵێ کە دەبووایە مەترسیت بۆیان قبووڵ بکردایە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "٣ شت بڵێ کە لە sex shop دەیکڕیت",
+      "propuesta": "٣ شت بڵێ کە لە فرۆشگای کەلوپەلی سێکسی دەیکڕیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "٣ قسە بڵێ کە کاتێک دەچیتە خوارەوە و بۆنی ماسی دێت دەیڵێیت",
+      "propuesta": "٣ قسە بڵێ کە کاتێک سێکسی دەم دەکەیت و بۆنی ماسی دێت دەیڵێیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "٣ شت بڵێ کە لە threesome دا نابێت بڵێیت",
+      "propuesta": "٣ شت بڵێ کە لە کاتی سێکسی سێ کەسیدا نابێت بڵێیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "٣ شت بڵێ کە لە dark room ـی کلوبێک دەتوانێت ڕووبدات",
+      "propuesta": "٣ شت بڵێ کە لە ژوورە تاریکەکەی کلوبی شەوانەدا دەتوانێت ڕووبدات"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "٣ شت بڵێ کە لە سێکسی doggy style دا دەتوانێت هەڵە بچێت",
+      "propuesta": "٣ شت بڵێ کە کاتێک لەسەر چوارپێ سێکس دەکەیت دەتوانێت هەڵە بچێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "٣ شت بڵێ کە لە facial دا دەتوانێت هەڵە بچێت",
+      "propuesta": "٣ شت بڵێ کە کاتێک منی بەسەر ڕووخساردا دەڕژێنرێت دەتوانێت هەڵە بچێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "٣ شت بڵێ کە لە live ـێک دەربارەی فانتازی سێکسی دەتوانێت هەڵە بچێت",
+      "propuesta": "٣ شت بڵێ کە لە پەخشی ڕاستەوخۆ دەربارەی خەیاڵە سێکسییەکان دەتوانێت هەڵە بچێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "٣ ڕێگا بڵێ بۆ قەرەبووکردنەوەی micropenis",
+      "propuesta": "٣ شت بڵێ کە دەتوانیت بیکەیت بۆ قەرەبووکردنەوەی ئەندامێکی نێرینەی زۆر بچووک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "٣ شت بڵێ کە وات لێدەکەن گومان لە سێکسوالیەتت بکەیت",
+      "propuesta": "٣ شت بڵێ کە وات لێدەکەن گومان لە ئارەزووی سێکسی خۆت بکەیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "٣ بیانوو بڵێ بۆ وەڵامنەدانەوەی دوا پەیام",
+      "propuesta": "٣ بیانوو بڵێ بۆ وەڵامنەدانەوەی دوا پەیامی واتسئاپ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "٣ ڕێگا بڵێ بۆ وێرانکردنی هاوسەرگیری خۆت",
+      "propuesta": "٣ ڕێگا بڵێ بۆ تێکدانی ئاهەنگی هاوسەرگیری خۆت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "٣ ڕێگا بڵێ بۆ جێهێشتنی شوێنەوار لەسەر ex ـەکەت",
+      "propuesta": "٣ ڕێگا بڵێ بۆ بەجێهێشتنی شوێنەوار لەسەر خۆشەویستی پێشووت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "٣ ڕێگا بڵێ بۆ ئەوەی hookup ـی شەوی پێشوو لە ماڵت بڕوات",
+      "propuesta": "٣ ڕێگا بڵێ بۆ ئەوەی ئەو کەسەی شەوی ڕابردوو لەگەڵی بوویت لە ماڵت بڕوات"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "٣ ڕێگا بڵێ بۆ viral بوون",
+      "propuesta": "٣ ڕێگا بڵێ بۆ ئەوەی لە تۆڕە کۆمەڵایەتییەکاندا بەناوبانگ بیت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "٣ ڕێگا بڵێ بۆ شاردنەوەی hickey",
+      "propuesta": "٣ ڕێگا بڵێ بۆ شاردنەوەی شوێنی مژین لەسەر پێست"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "٣ قسەی ناسراوی دڵبەرێکی قورس لە بار بڵێ",
+      "propuesta": "٣ قسەی باو بڵێ کە کەسێک بۆ دڵبردنی کەسێکی تر دەیڵێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "٣ قسە بڵێ کە هەم لە چاوپێکەوتنی کار و هەم لە پارتی sex-toy دا دەگونجێت",
+      "propuesta": "٣ قسە بڵێ کە هەم لە چاوپێکەوتنی کار و هەم لە پارتی کەلوپەلی سێکسیدا دەگونجێت"
     }
   ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    20
+    "challenges123",
+    100
   ]
 }
 <!-- AUDIT-END -->
