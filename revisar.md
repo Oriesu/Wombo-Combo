@@ -103,6 +103,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -975,12 +981,292 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 104,
       "original": "Abwechselnd nennen die Teams Ausreden, um eine Verabredung abzusagen. Das Team, das etwas wiederholt oder keine Idee mehr hat, verliert die Runde.",
       "propuesta": "Abwechselnd nennen die Teams Ausreden, um eine gemeinsame Unternehmung abzusagen. Das Team, das etwas wiederholt oder keine Idee mehr hat, verliert die Runde."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "Ich habe noch nie von jemandem gehört, dass meiner klein ist",
+      "propuesta": "Mir hat noch nie jemand gesagt, dass mein Schwanz zu klein ist"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "Ich habe noch nie von jemandem gehört, dass ich schnarche",
+      "propuesta": "Mir hat noch nie jemand gesagt, dass ich schnarche"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "Ich habe noch nie von jemandem gehört, dass ich langsamer machen soll, weil ich zu schnell war",
+      "propuesta": "Mich hat noch nie jemand gebeten, langsamer zu machen, weil ich zu schnell war"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "Ich habe den Kühlschrank noch nie mehrmals geöffnet und darauf gewartet, dass neue Lebensmittel auftauchen.",
+      "propuesta": "Ich habe noch nie mehrmals hintereinander den Kühlschrank geöffnet und gehofft, dass plötzlich etwas Neues zu essen drin ist."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Ich habe noch nie am frühen Morgen etwas zum Frühstück gegessen, als andere Leute bereits in den Tag starteten.",
+      "propuesta": "Ich bin nach einer Partynacht noch nie beim Bäcker gelandet, um zu frühstücken, während andere schon in ihren Tag starteten."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "Ich habe noch nie eine Nacht auf einer Polizeiwache verbracht",
+      "propuesta": "Ich bin noch nie auf einer Polizeiwache gelandet"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Ich habe nie „wörtlich“ zu etwas hinzugefügt, das nicht wörtlich wahr war.",
+      "propuesta": "Ich habe noch nie »buchstäblich« gesagt, obwohl etwas überhaupt nicht wörtlich gemeint war."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Ich habe nie die Schriftgröße oder die Ränder vergrößert, um ein Werk länger erscheinen zu lassen.",
+      "propuesta": "Ich habe noch nie die Schriftgröße oder die Seitenränder vergrößert, damit eine Hausarbeit länger aussieht."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Ich habe noch nie nach dem Ende einer Serie gesucht, bevor ich sie beendet habe.",
+      "propuesta": "Ich habe noch nie nach dem Ende einer Serie gesucht, bevor ich sie zu Ende geschaut hatte."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Ich habe nie die Musik geändert, die jemand anderes gespielt hatte, weil ich meine Musik objektiv für besser hielt.",
+      "propuesta": "Ich habe noch nie die Musik ausgewechselt, die jemand anderes aufgelegt hatte, weil ich meine für objektiv besser hielt."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "Ich habe meine Meinung nie im Geringsten geändert, als ich feststellte, dass niemand in der Gruppe mir zustimmte.",
+      "propuesta": "Ich habe noch nie meine Meinung ein bisschen geändert, als ich merkte, dass mir niemand in der Gruppe zustimmte."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Ich habe nach der Fünf-Sekunden-Regel noch nie etwas gegessen, das auf den Boden gefallen war.",
+      "propuesta": "Ich habe noch nie etwas vom Boden gegessen und mich dabei auf die Fünf-Sekunden-Regel berufen."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "Ich habe Sportkleidung nie eher mit der Absicht gekauft, sie auf der Straße zu tragen, als mit dem Ziel, Sport zu treiben.",
+      "propuesta": "Ich habe noch nie Sportklamotten eher für den Alltag als zum Sport gekauft."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Ich bin noch nie einem anderen Auto gefolgt, weil ich keine Ahnung hatte, wie ich dorthin gelangen sollte, und in Panik geriet, als ich es verloren hatte.",
+      "propuesta": "Ich bin noch nie einem anderen Auto hinterhergefahren, weil ich den Weg nicht kannte, und in Panik geraten, als ich es aus den Augen verlor."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "Ich habe noch nie eine Anekdote „ohne Nennung von Namen“ erzählt und dabei genügend Informationen gegeben, um genau zu wissen, von wem ich sprach.",
+      "propuesta": "Ich habe noch nie eine Geschichte »ohne Namen zu nennen« erzählt und dabei so viele Details verraten, dass alle genau wussten, von wem ich sprach."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "Ich habe noch nie eine Geschichte erzählt und mittendrin wurde mir klar, dass ich sie dieser Person bereits erzählt hatte.",
+      "propuesta": "Ich habe noch nie mitten beim Erzählen einer Geschichte gemerkt, dass ich sie dieser Person schon einmal erzählt hatte."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "Ich habe noch nie gedacht, dass ich mir eine STI eingefangen habe",
+      "propuesta": "Ich habe noch nie geglaubt, mir eine Geschlechtskrankheit eingefangen zu haben"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Ich habe noch nie einen Rimjob gegeben",
+      "propuesta": "Ich habe noch nie jemandem den Arsch geleckt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Ich habe noch nie eine Marke von Kakaopulver gegenüber einer anderen mit einer Intensität verteidigt, die kaum zu rechtfertigen ist.",
+      "propuesta": "Ich habe noch nie mit völlig übertriebener Leidenschaft darüber gestritten, ob Kaba oder Nesquik besser ist."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Ich habe nie eine bestimmte Art der Zubereitung eines traditionellen Gerichts verteidigt, als ob es eine Staatssache wäre.",
+      "propuesta": "Ich habe noch nie darüber gestritten, ob Kartoffelsalat mit Mayo oder Essig und Öl gemacht werden muss, als hinge das Schicksal der Republik davon ab."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Ich habe noch nie einen Behälter so lange im Kühlschrank gelassen, dass es Angst machte, ihn zu öffnen.",
+      "propuesta": "Ich habe noch nie eine Dose mit Essensresten so lange im Kühlschrank gelassen, dass ich Angst hatte, sie zu öffnen."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Ich habe monatelang nie einen Fehler oder Defekt unbehoben gelassen, weil „es immer noch funktioniert“.",
+      "propuesta": "Ich habe noch nie etwas Kaputtes monatelang nicht repariert, weil es ja »noch funktioniert«."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Ich habe nie gesagt, dass ich Weihnachten nicht mag, und dann habe ich die Feiertage ziemlich ernst genommen.",
+      "propuesta": "Ich habe noch nie behauptet, Weihnachten nicht zu mögen, und dann doch die Feiertage ziemlich ernst genommen."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "Ich habe noch nie kurz vor einer bedauerlichen finanziellen Entscheidung gesagt: „Ich verdiene es.“",
+      "propuesta": "Ich habe noch nie kurz vor einem finanziellen Fehlgriff gesagt: »Ich gönne mir das jetzt!«"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "Ich habe nie gesagt: „Es geht nicht darum, zu kritisieren“, obwohl mir klar war, dass ich kritisieren würde.",
+      "propuesta": "Ich habe noch nie gesagt: »Ich will ja nicht meckern«, obwohl ich genau wusste, dass ich gleich meckern würde."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 117,
+      "original": "Ich habe nie „Deshalb zahle ich Steuern“ für etwas gesagt, das wahrscheinlich nichts mit meinen Steuern zu tun hatte.",
+      "propuesta": "Ich habe noch nie wegen etwas gesagt »Dafür zahle ich Steuern«, das wahrscheinlich gar nichts mit meinen Steuern zu tun hatte."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "Ich habe nie „Eins und wir sind weg“ gesagt, wohlwissend, dass es eine Lüge war.",
+      "propuesta": "Ich habe noch nie »Nur noch einen, dann gehen wir« gesagt, obwohl ich genau wusste, dass das gelogen war."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "Ich habe nie unmittelbar vor dem Urteil gesagt: „Ich urteile nicht.“",
+      "propuesta": "Ich habe noch nie »Ich will ja niemanden verurteilen« gesagt und direkt danach über jemanden geurteilt."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "Ich habe noch nie gerne Schläge beim Sex bekommen",
+      "propuesta": "Ich habe noch nie eine Ohrfeige beim Sex genossen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "Ich habe noch nie jemanden unter der Dusche beobachtet",
+      "propuesta": "Ich habe noch nie jemanden heimlich unter der Dusche beobachtet"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Ich habe noch nie in der Friendzone gesteckt",
+      "propuesta": "Ich habe noch nie jemanden geliebt, der in mir nur einen Freund oder eine Freundin gesehen hat"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Ich habe eine Anekdote nie übertrieben, bis sie technisch gesehen eine Fiktion war.",
+      "propuesta": "Ich habe noch nie eine Geschichte so stark ausgeschmückt, dass sie praktisch schon erfunden war."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "Ich habe noch nie den Unterricht verpasst und war dann empört, weil sie etwas Wichtiges erklärt haben.",
+      "propuesta": "Ich habe noch nie den Unterricht geschwänzt und mich danach darüber aufgeregt, dass ausgerechnet da etwas Wichtiges erklärt wurde."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Ich habe nie so getan, als würde ich ein Lied kennen, um nicht wie ein Großvater auszusehen.",
+      "propuesta": "Ich habe noch nie vorgetäuscht, einen Song zu kennen, um nicht alt zu wirken."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "Ich habe nie behauptet, das Ende eines Films zu verstehen.",
+      "propuesta": "Ich habe noch nie so getan, als hätte ich das Ende eines Films verstanden."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "Ich habe nie so getan, als würde ich verstehen, was mir ein Mechaniker erklärt hat, um nicht den Eindruck zu erwecken, dass er mich leicht betrügen könnte.",
+      "propuesta": "Ich habe noch nie so getan, als würde ich die Erklärung eines Automechanikers verstehen, damit er nicht denkt, dass er mich leicht übers Ohr hauen kann."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "Ich habe nie so getan, als wäre ich auf mein Telefon konzentriert, um nicht jemandem Hallo zu sagen.",
+      "propuesta": "Ich habe noch nie so getan, als wäre ich mit meinem Handy beschäftigt, um niemanden grüßen zu müssen."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "Ich habe nie so getan, als würde ich etwas tun, wenn mein Chef oder Lehrer vorbeikam.",
+      "propuesta": "Ich habe noch nie so getan, als wäre ich beschäftigt, wenn mein Chef oder Lehrer vorbeikam."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "Ich habe nie technische Probleme vorgetäuscht, um etwas zu rechtfertigen, das ich einfach nicht getan hatte.",
+      "propuesta": "Ich habe noch nie technische Probleme als Ausrede vorgeschoben, weil ich etwas einfach nicht gemacht hatte."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Ich habe nie so getan, als würde ich jemanden erkennen, der mich eindeutig kannte, und ich hatte keine verdammte Ahnung, wer das war.",
+      "propuesta": "Ich habe noch nie so getan, als würde ich jemanden erkennen, der mich eindeutig kannte, obwohl ich keine verdammte Ahnung hatte, wer das war."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    180
   ]
 }
 <!-- AUDIT-END -->
