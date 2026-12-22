@@ -73,6 +73,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -280,11 +292,340 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 378,
       "original": "Nenne 3 deutschsprachige Realityshows, die du als 'kein Trash-TV' verteidigen würdest",
       "propuesta": "Nenne 3 Sendungen auf RTL, die kein Schrottfernsehen sind"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Wer würde am ehesten etwas verpeilt wirken?",
+      "propuesta": "Wer hat wohl am ehesten nicht alle Tassen im Schrank?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Wer würde am ehesten dein erster Anruf sein, wenn du eine Leiche verschwinden lassen müsstest?",
+      "propuesta": "Wen würdest du am ehesten anrufen, wenn du eine Leiche verschwinden lassen müsstest?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Wer würde am ehesten auf Social Media angeben?",
+      "propuesta": "Wer gibt in den sozialen Medien am meisten an?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Wer würde am ehesten richtig gut küssen?",
+      "propuesta": "Wer küsst wohl am besten?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Wer würde am ehesten richtig schlecht Auto fahren?",
+      "propuesta": "Wer fährt wohl am schlechtesten Auto?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Wer würde am ehesten seinen Partner vermissen?",
+      "propuesta": "Wer vermisst wohl am ehesten den eigenen Partner oder die eigene Partnerin?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Wer würde am ehesten als Kind der oder die Hässlichste gewesen sein?",
+      "propuesta": "Wer war wohl als Kind am hässlichsten?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Wer würde am ehesten in den 80ern glücklicher gewesen sein?",
+      "propuesta": "Wer wäre in den 80ern wohl glücklicher gewesen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Wer würde am ehesten die Hungerspiele gewinnen?",
+      "propuesta": "Wer würde am ehesten die Hungerspiele aus Die Tribute von Panem gewinnen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Wer würde am ehesten richtig viel Lärm im Bett machen?",
+      "propuesta": "Wer macht wohl am meisten Lärm im Bett?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Wer würde am ehesten beim Oralsex überzeugen?",
+      "propuesta": "Wer ist wohl am besten beim Oralsex?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Wer würde am ehesten in seinem Leben die meisten Muschis geleckt haben?",
+      "propuesta": "Wer hat in seinem Leben wohl die meisten Muschis geleckt?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Wer würde am ehesten in seinem Leben die meisten Schwänze gelutscht haben?",
+      "propuesta": "Wer hat in seinem Leben wohl die meisten Schwänze gelutscht?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Wer würde am ehesten diese Woche den meisten Sex gehabt haben?",
+      "propuesta": "Wer hatte wohl diese Woche am meisten Sex?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Wer würde am ehesten den größten haben?",
+      "propuesta": "Wer hat wohl den größten Schwanz?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Wer würde am ehesten Stripper werden?",
+      "propuesta": "Wer würde am ehesten Stripper oder Stripperin werden?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Wer würde sich am ehesten auf einer Partynacht mit einem völlig Fremden anfreunden?",
+      "propuesta": "Wer würde sich am ehesten in einer Partynacht mit einer völlig fremden Person anfreunden?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Wer würde am ehesten Kondome haben, die ablaufen?",
+      "propuesta": "Bei wem laufen die Kondome wohl ab, bevor sie benutzt werden?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Wer würde am ehesten extrem oft masturbieren?",
+      "propuesta": "Wer masturbiert wohl am häufigsten?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Wer würde am ehesten adoptiert worden sein?",
+      "propuesta": "Wer ist wohl adoptiert?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Wer würde am ehesten heimlich ein totaler Sexfreak sein?",
+      "propuesta": "Wer hat wohl heimlich eine Zwangsmacke?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Wer würde am ehesten helfen, während du die Kloschüssel umarmst?",
+      "propuesta": "Wer würde dir am ehesten helfen, während du die Kloschüssel umarmst?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Wer würde am ehesten die meisten Schamhaare haben?",
+      "propuesta": "Wer hat wohl die meisten Schamhaare?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Wer würde am ehesten den besten Arsch haben?",
+      "propuesta": "Wer hat wohl den besten Arsch?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Wer würde am ehesten Probleme mit der sexuellen Leistung haben?",
+      "propuesta": "Wer hat wohl am ehesten mit einer sexuellen Funktionsstörung zu kämpfen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Wer würde am ehesten die meisten Pornos schauen?",
+      "propuesta": "Wer schaut wohl die meisten Pornos?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Ein Jahr lang Grießbrei essen oder dir 3 Monate lang jeden Tag den kleinen Zeh an einem Möbelstück stoßen?",
+      "propuesta": "Ein Jahr lang jeden Tag Grießbrei essen oder dir 3 Monate lang jeden Tag den kleinen Zeh an einem Möbelstück stoßen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Einen extrem gut bezahlten Job nur durch Beziehungen bekommen und dafür von allen gehasst werden, oder dich für fast kein Geld beim Retten von Kindern kaputtarbeiten und keinerlei Anerkennung bekommen?",
+      "propuesta": "Einen extrem gut bezahlten Job nur durch Beziehungen bekommen und dafür von allen gehasst werden, oder dich für fast kein Geld beim Retten von Kindern in Afrika kaputtarbeiten und keinerlei Anerkennung bekommen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Würden Sie lieber acht Stunden in zehn Minuten schlafen, aber mit dem Ruf „Ich bin ein Toaster!“ aufwachen? Die nächsten dreißig Minuten ununterbrochen verbringen oder nie schlafen müssen, aber jeden Tag zwei Stunden lang still wie eine Schaufensterpuppe liegen müssen?",
+      "propuesta": "In zehn Minuten acht Stunden Schlaf bekommen, dafür aber nach dem Aufwachen eine halbe Stunde lang ununterbrochen „Ich bin ein Toaster!“ schreien, oder nie mehr schlafen müssen, dafür aber täglich zwei Stunden regungslos wie eine Schaufensterpuppe daliegen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Sich unsichtbar machen können, wann immer man will, die Kleidung aber trotzdem sichtbar ist, oder durch Wände gehen können, dabei aber einen Alarm auslösen?",
+      "propuesta": "Dich jederzeit unsichtbar machen können, wobei deine Kleidung sichtbar bleibt, oder durch Wände gehen können, wobei jedes Mal ein Alarm ausgelöst wird?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Einmal am Tag fünf Minuten in der Zeit zurückgehen können, aber die nächsten 24 Stunden von einem Huhn verfolgt werden, oder die Zeit fünf Minuten am Tag anhalten können, dabei aber völlig haarlos dastehen?",
+      "propuesta": "Einmal am Tag die Zeit um fünf Minuten zurückdrehen können, dafür aber 24 Stunden von einem Huhn verfolgt werden, oder die Zeit täglich fünf Minuten anhalten können, dabei aber am ganzen Körper sämtliche Haare verlieren?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Fliegen können, aber nur mit der Geschwindigkeit einer Person, die geht, oder teleportieren können, aber immer als Huhn verkleidet erscheinen?",
+      "propuesta": "Fliegen können, aber nur so schnell wie jemand zu Fuß, oder dich teleportieren können, aber immer als Huhn verkleidet auftauchen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Dass jedes Mal, wenn Sie einen Raum betreten, Zirkusmusik spielt oder dass jedes Mal, wenn Sie den Raum verlassen, alle Anwesenden erleichtert applaudieren?",
+      "propuesta": "Dass jedes Mal Zirkusmusik ertönt, wenn du einen Raum betrittst, oder dass jedes Mal alle erleichtert applaudieren, wenn du ihn verlässt?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Dass Ihnen jedes Mal, wenn Sie niesen, die Hose herunterfällt oder dass Sie jedes Mal, wenn Sie gähnen, wie eine Ziege schreien?",
+      "propuesta": "Dass dir jedes Mal die Hose herunterrutscht, wenn du niest, oder dass du jedes Mal wie eine Ziege meckerst, wenn du gähnst?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Eine Ausstellung über dein komplettes Liebesleben im Louvre bekommen oder einen Monat lang in einem Müllwagen schlafen?",
+      "propuesta": "Eine Ausstellung über dein ganzes Liebesleben in der Neuen Nationalgalerie in Berlin bekommen oder einen Monat lang in einem Müllwagen schlafen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Jeden Tag nach der Arbeit von deinem Partner hingesetzt werden, um dir eine lange Beschwerdeliste anzuhören, oder jedes Mal so schlechten Oralsex bekommen, dass es wehtut?",
+      "propuesta": "Jeden Tag nach der Arbeit die Vorwürfe deines Partners anhören müssen oder jedes Mal so schlechten Oralsex bekommen, dass es wehtut?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Möchten Sie lieber, dass Ihr eigener Schatten Sie dreimal am Tag umbringt, oder dass Sie selbst eine Hodentorsion erleiden?",
+      "propuesta": "Dass dein eigener Schatten dreimal täglich versucht, dich umzubringen, oder eine Hodentorsion erleiden?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Aus Versehen öffentlich gecancelt werden oder nie wieder Oralsex bekommen?",
+      "propuesta": "Irrtümlich öffentlich an den Pranger gestellt und boykottiert werden oder nie wieder Oralsex bekommen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "Tatsächlich Pech bringen, ohne dass es jemand weiß, oder von allen für einen Pechvogel gehalten werden, obwohl du keiner bist?",
+      "propuesta": "Anderen Pech bringen, ohne dass es jemand weiß, oder dass alle glauben, du bringst ihnen Pech, obwohl das nicht stimmt?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Den Arsch tätowieren oder ein Zungenpiercing stechen lassen? Warum?",
+      "propuesta": "Dir den Arsch tätowieren oder ein Zungenpiercing stechen lassen? Warum?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "Zwei Münder oder zwei Anusse haben?",
+      "propuesta": "Zwei Münder oder zwei After haben?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Müssen Sie ausschließlich mit erfundenen Sprichwörtern kommunizieren oder alle Ihre Gespräche mit einer absurden Moral enden?",
+      "propuesta": "Dich ausschließlich mit erfundenen Sprichwörtern verständigen müssen oder jedes Gespräch mit einer absurden Moral beenden müssen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Jeden Tag 10 Spannbettlaken falten oder zum Frühstück 10 trockene Zwieback essen, ohne etwas trinken zu dürfen?",
+      "propuesta": "Jeden Tag 10 Spannbettlaken falten oder zum Frühstück 10 Scheiben trockenen Zwieback essen, ohne etwas trinken zu dürfen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Müssen Sie mit einem immer warmen Kissen schlafen oder mit einem Duschkopf duschen, der Sie beim Einseifen beleidigt?",
+      "propuesta": "Immer auf einem warmen Kissen schlafen oder unter einem Duschkopf duschen müssen, der dich beim Einseifen beleidigt?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Müssen Sie zu jedem Vorstellungsgespräch ein Dinosaurierkostüm tragen oder als Clown auf jeder Hochzeit erscheinen?",
+      "propuesta": "Zu jedem Vorstellungsgespräch ein Dinosaurierkostüm tragen oder auf jeder Hochzeit als Clown erscheinen müssen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Ständig von einem riesigen Käfer wie vom Mond umkreist werden oder jedes Mal vor dem Rausgehen deine Hausschlüssel aus dem Anus eines Pferdes holen müssen?",
+      "propuesta": "Ständig von einer Hummel umkreist werden wie die Erde vom Mond oder jedes Mal vor dem Rausgehen deine Hausschlüssel aus dem Anus eines Pferdes holen müssen?"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Ein hässliches Gesicht und einen unglaublichen Körper oder ein wunderschönes Gesicht und einen komplett fertigen Körper haben?",
+      "propuesta": "Ein arschhässliches Gesicht und einen tollen Körper oder ein wunderschönes Gesicht und einen total unattraktiven Körper haben?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "verdades",
     0
   ]
 }
