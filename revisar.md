@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          299
+          449
         ]
       ]
     },
@@ -1016,12 +1016,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 288,
       "original": "Jo mai he portat brackets",
       "propuesta": "Jo mai he portat aparell dental"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Jo mai he masturbat algú fins que s'ha corregut",
+      "propuesta": "Jo mai he masturbat algú fins que s'ha escorregut"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "Jo mai he parat un polvo per anar al lavabo",
+      "propuesta": "Jo mai he interromput un clau per anar al lavabo"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "Jo mai he pensat que el millor polvo de la meva vida va ser amb un ex",
+      "propuesta": "Jo mai he pensat que el millor clau de la meva vida va ser amb un ex"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Jo no he pensat mai «quina colla de gilipolles» mirant el meu propi grup d'amics.",
+      "propuesta": "Jo no he pensat mai «quina colla d'imbècils» mirant el meu propi grup d'amics."
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "Jo mai he enxampat algú mirant-me les tetes",
+      "propuesta": "Jo mai he enxampat algú mirant-me els pits"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "Jo mai he putejat algú mentre dormia",
+      "propuesta": "Jo mai he fet una putada a algú mentre dormia"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "Jo mai he volgut tirar-me el germà o la germana d'un amic",
+      "propuesta": "Jo mai he volgut follar amb el germà o la germana d'un amic"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "Jo mai he volgut tirar-me la parella d'un amic",
+      "propuesta": "Jo mai he volgut follar amb la parella d'un amic"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "Jo mai he volgut tirar-me el pare o la mare d'un amic",
+      "propuesta": "Jo mai he volgut follar amb el pare o la mare d'un amic"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "Mai no m'han fet un xupetó.",
+      "propuesta": "Mai no m'han fet una marca de xuclada."
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Jo mai he rebut una hòstia per estar tirant la canya",
+      "propuesta": "Jo mai he rebut una hòstia per intentar lligar"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    300
+    450
   ]
 }
 <!-- AUDIT-END -->
