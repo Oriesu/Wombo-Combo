@@ -73,6 +73,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -378,11 +384,74 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 398,
       "original": "Anomena 3 tipus de missatges que reps i deixes en vist",
       "propuesta": "Anomena 3 tipus de missatges que reps, llegeixes i no respons"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "A qui és més probable que segrestin?",
+      "propuesta": "Qui té més números que el segrestin?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Qui és més probable que continuï estant més bo als 70?",
+      "propuesta": "Qui és més probable que sigui més atractiu als 70 anys?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Qui és més probable que estigui obsessionat amb els likes a les xarxes socials?",
+      "propuesta": "Qui és més probable que s'obsessioni amb els «m'agrada» a les xarxes socials?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Qui és més probable que es faci stripper?",
+      "propuesta": "Qui és més probable que es dediqui a fer estriptís?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Qui és més probable que sigui sugar baby?",
+      "propuesta": "Qui és més probable que surti amb una persona rica a canvi de diners i regals?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Qui és més probable que sobrevisqui a El joc del calamar?",
+      "propuesta": "Qui és més probable que sobrevisqui a «El joc del calamar»?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Qui és més probable que tingui el dildo més gros?",
+      "propuesta": "Qui és més probable que tingui el consolador més gros?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Qui és més probable que tingui prohibida l'entrada a un garito?",
+      "propuesta": "Qui és més probable que tingui prohibida l'entrada a un local de festa?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Qui és més probable que tingui el seu propi reality show?",
+      "propuesta": "Qui és més probable que tingui el seu propi programa de telerealitat?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
