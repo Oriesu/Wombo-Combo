@@ -40,3 +40,9 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 ## Bambara en n'ko — game_data_bm_Nkoo_ML.json
 
 - Enunciados procedentes de transliteración grafémica sin marcas tonales, especialmente `challenges123`, y préstamos franceses de Impostor: comprobar grafía n'ko idiomática (nasalización, tono, plural `ߥ` frente a partículas n'ko y préstamos técnicos). Se corrigieron los significados y mecánicas; no dar por plenamente normalizada la escritura. Referencia: [W3C N’Ko Layout Requirements](https://www.w3.org/TR/2023/DNOTE-nkoo-lreq-20230613/) y [Malidaba](https://www.mali-pense.net/emk/lexicon/a.htm).
+
+## Progreso activo
+
+<!-- AUDIT-START -->
+{"vuelta":1,"archivo":"game_data_bn.json","base":"c1d201315217cba1fbbc6919052d99bc1473918b","blobs":{"ios/game_data_es_ES.json":"bb50c04eaee87fe305e6e5406fa424c1d8dc225d","non_ios/game_data_es_ES.json":"cdfb054ae4030f75c3f7f132b46818d7e0148bd8","non_ios/game_data_en_world.json":"9fb9f463cecb5b7bd7c01c3c004d005b666f8883","ios/game_data_en_world.json":"a780f3e3761bd46ef36cfe8458d691a9e41f1957","non_ios/game_data_bn.json":"5c54346b3623c13560bc816e96b8e351a81dc6ae","ios/game_data_bn.json":"b7809cdb6b2317f11e56462f4fa690021d590452"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_bn.json","lista":"frikiQuestions","indice":8,"original":"পালা করে ডোরেমন-এর বিখ্যাত ডায়লগ বলো","propuesta":"পালা করে ডোরেমনের বিখ্যাত সংলাপ বলো"},{"ruta":"ios/game_data_bn.json","lista":"frikiQuestions","indice":19,"original":"পালা করে ‘মদ খাওয়া’ বলার অন্য শব্দ বা স্ল্যাং বলো","propuesta":"পালা করে ‘পান করা’ বা ‘মদ খাওয়া’ বোঝাতে ব্যবহৃত অন্য শব্দ ও কথ্য অভিব্যক্তি বলো"}],"siguiente":["ios","challenges123",0]}
+<!-- AUDIT-END -->
