@@ -109,6 +109,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -6665,12 +6671,474 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 102,
       "original": "अज्ज थमां पैह्लें Wombo Combo खेढी चुके ओ तां हत्थ चुक्को। ज्यादा हत्थ वाली team जित्ते।",
       "propuesta": "अज्ज रात थमां पैह्लें Wombo Combo खेढी चुके ओ तां हत्थ चुक्को। सभनें शा मते हत्थ आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "बारी-बारी इक ऐसी चीज दस्सो जेह्ड़ी तुसें कदें नेईं कीती।",
+      "propuesta": "बारी-बारी इक ऐसी चीज़ दस्सो जेह्ड़ी तुसें कदें नेईं कीती। जिनें खिलाड़ियें कीती दी ऐ, ओह् हत्थ चुक्कन।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "मिगी कदें नेईं आखेआ गेआ जे मेरा छोटा ऐ",
+      "propuesta": "मिगी कदें नेईं आखेआ गेआ जे मेरा लिंग निक्का ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "बहुत fast होने करी कुसै ने मिगी slow होने आस्तै कदें नेईं आखेआ",
+      "propuesta": "बड़ी तेजी करी कुसै ने मिगी हौली होने आस्तै कदें नेईं आखेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 4,
+      "original": "मेरा phone कदें toilet च नेईं गिरा",
+      "propuesta": "मेरा मोबाइल कदें शौचालय च नेईं डिग्गा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "मेरा condom कदें नेईं फटेआ",
+      "propuesta": "मेरा कंडोम कदें नेईं फटेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "मैं इत्त्थै बैठे कुसै गी कदें kiss नेईं करांगा",
+      "propuesta": "मैं इत्थै बैठे कुसै गी कदें चुम्मी नेईं देआंगा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "मैं अपने सज्जे बैठे player गी कदें kiss नेईं करांगा",
+      "propuesta": "मैं अपने सज्जे बैठे खिलाड़ी गी कदें चुम्मी नेईं देआंगा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "मैं लोकें गी उ'नें दे taste आस्तै judge नेईं करदा",
+      "propuesta": "मैं लोकें दी उं'दी पसंद आस्तै कदें बुराई नेईं करदा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 9,
+      "original": "मैं घर च bathroom दा दरवाजा खुल्ला नेईं छड्डदा",
+      "propuesta": "मैं घर च गुसलखाने दा दरवाजा खुल्ला नेईं छड्डदा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "मैं कदें police station च नेईं पुज्जेआ",
+      "propuesta": "मैं कदें पुलस थाने च नेईं पुज्जेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "मैं कदें पहाड़ें च camping नेईं कीती",
+      "propuesta": "मैं कदें पहाड़ें च तंबू लाइयै नेईं रेहा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "मैं कदें बिना समझे website दियां cookies accept नेईं कीतियां जे मैं किस गल्ल आस्तै हां करदा आं",
+      "propuesta": "मैं कदें इंटरनेट पन्ने दी कुकीज़ बिना एह् जाने मंजूर नेईं कीतियां जे मैं किस गल्ल आस्तै हां करा दा आं।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "मैं कदें कुसै होर दे private parts shave नेईं कीते",
+      "propuesta": "मैं कदें कुसै होर दे गुप्त अंगें दे बाल नेईं मूंडे।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 17,
+      "original": "मैं कदें police officer ते हमला नेईं कीता",
+      "propuesta": "मैं कदें पुलस आह्ले पर हमला नेईं कीता।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "मैं कदें पैसे bet नेईं कीते",
+      "propuesta": "मैं कदें पैसे दी शर्त नेईं लाई।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "मैं sex करदे कदें कुसै गी scratch नेईं कीता ते न कुसै ने मिगी",
+      "propuesta": "मैं कदें हमबिस्तर होंदे कुसै गी नौह्नें कन्नै नेईं खरोंचेआ ते न कुसै मिगी।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "मैं sex करदे अपने partner गी कदें नेईं बन्नेआ",
+      "propuesta": "मैं हमबिस्तर होंदे अपने प्रेमी साथी गी कदें नेईं बन्नेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 27,
+      "original": "मैं कदें नंगा dance नेईं कीता",
+      "propuesta": "मैं कदें नंगा नेईं नच्चेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 28,
+      "original": "मैं कदें mirror सामने नंगा dance नेईं कीता",
+      "propuesta": "मैं कदें शीशे सामने नंगा नेईं नच्चेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 29,
+      "original": "मैं कदें owner गी बिना पता लगे कुसै होर दे glass थमां नेईं पीता",
+      "propuesta": "मैं कदें कुसै होर गी पता लगे बिना ओदे गिलास थमां नेईं पीता।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "मैं इक रात च कदें 5 drinks थमां ज्यादा नेईं पीतियां",
+      "propuesta": "मैं इक रात च कदें शराब रलाई दे 5 पैग थमां ज्यादा नेईं पीते।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "मैं कदें flaming shot नेईं पीता",
+      "propuesta": "मैं कदें अग्ग लगी दा नन्हा पैग नेईं पीता।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 32,
+      "original": "मैं कदें braces वाले कुसै बंदे गी kiss नेईं कीता",
+      "propuesta": "मैं कदें दंदें पर तारां आह्ले कुसै बंदे गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 33,
+      "original": "मैं कदें ऐसे बंदे गी kiss नेईं कीता जिसगी hate करदा हा",
+      "propuesta": "मैं कदें ऐसे बंदे गी चुम्मी नेईं दित्ती जिसगी मैं नफरत करदा हा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "मैं कदें internet ते ‘flirt कियां करना’ search नेईं कीता",
+      "propuesta": "मैं कदें इंटरनेट पर नेईं तोपेआ जे इश्क कियां लड़ाना।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "मैं कदें series पूरी करने थमां पैह्लें ओदा ending search नेईं कीता",
+      "propuesta": "मैं कदें धारावाहिक पूरा करने थमां पैह्लें ओदा अखीर नेईं तोपेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "मैं कदें internet ते oral sex बेहतर कियां करना search नेईं कीता",
+      "propuesta": "मैं कदें इंटरनेट पर नेईं तोपेआ जे मुंह कन्नै बेहतर यौन सुख कियां देना।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "मैं कदें Google ते अपना नांऽ search नेईं कीता",
+      "propuesta": "मैं कदें Google पर अपना नांऽ नेईं तोपेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "मैं कदें बाहर खुले च potty नेईं कीती",
+      "propuesta": "मैं कदें बाह्र खुल्ले च नेईं हग्गेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "मैं कदें beach ते potty नेईं कीती",
+      "propuesta": "मैं कदें समुंदर दे कंडै नेईं हग्गेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "potty करदे बाद toilet दा पानी मेरे उप्पर कदें splash नेईं होया",
+      "propuesta": "मेरे हग्गने बाद शौचालय दा पानी कदें मेरे उप्पर नेईं छिटकेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "मैं कदें चंगा grade लाने दी कोशिश करने दे बजाय सिर्फ pass होने आस्तै जरूरी सब थमां घट marks नेईं गिने",
+      "propuesta": "मैं कदें चंगे नंबर लैने दी कोशिश करने दे बजाय सिरफ पास होने आस्तै जरूरी सभनें शा घट्ट नंबरें दा हिसाब नेईं लाया।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "sex करदे cramp आने करी मैं कदें position नेईं बदली",
+      "propuesta": "हमबिस्तर होंदे मांसपेशी अकड़ने करी मैं कदें मुद्रा नेईं बदली।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "कुसै दी identity लुकाने आस्तै मैं कदें contact name नेईं बदलेआ",
+      "propuesta": "कुसै दी पन्छाण लुकाने आस्तै मैं कदें अपने फोन च ओदा नांऽ नेईं बदलेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "मैं कदें अपनी profile photo इस उम्मीद च नेईं बदली जे इक खास बंदा उसी दिक्खै",
+      "propuesta": "मैं कदें अपनी प्रोफाइल दी फोटो इस उम्मीद च नेईं बदली जे इक खास बंदा उसी दिक्खै।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "sex आस्तै मैं कदें दोस्तें कन्नै plans cancel नेईं कीते",
+      "propuesta": "कुसै कन्नै हमबिस्तर होने आस्तै मैं कदें दोस्तें कन्नै बनाया कार्यक्रम रद्द नेईं कीता।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "मैं कदें ऐसे goal गी celebrate नेईं कीता जेह्ड़ा होया गै नेईं हा",
+      "propuesta": "मैं कदें ऐसे गोल दी खुशी नेईं मनाई जेह्ड़ा होआ गै नेईं हा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "मैं कदें vandalism नेईं कीता",
+      "propuesta": "मैं कदें कुसै दी जायदाद दी तोड़-फोड़ नेईं कीती।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 58,
+      "original": "मैं कदें cannabis वाला खाना नेईं खादा",
+      "propuesta": "मैं कदें भांग आह्ला खाना नेईं खादा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "मैं कदें अपना penis जां breasts दोस्तें कन्नै compare नेईं कीते",
+      "propuesta": "मैं कदें अपना लिंग जां अपनी छातियां दोस्तें दियें कन्नै नेईं मेचियां।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "इक गै बंदे गी पटाने आस्तै मैं कदें कुसै कन्नै competition नेईं कीती",
+      "propuesta": "इक्क गै बंदे गी पटाने आस्तै मैं कदें कुसै कन्नै मुकाबला नेईं कीता।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "मैं कदें stickers/trading cards दी collection पूरी नेईं कीती",
+      "propuesta": "मैं कदें स्टिकर जां इकट्ठे करने आह्ले कार्डें दा पूरा संग्रह नेईं बनाया।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "मैं underage हुंदे कदें alcohol नेईं खरीदी",
+      "propuesta": "मैं कदें नाबालग होंदे शराब नेईं खरीदी।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "मैं कदें sex shop थमां किश नेईं खरीदेआ",
+      "propuesta": "मैं कदें यौन खिलौनें दी दुकान थमां किश नेईं खरीदेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 67,
+      "original": "मैं इक बारी च कदें 25g थमां ज्यादा cannabis नेईं खरीदी",
+      "propuesta": "मैं इक बारी च कदें 25 ग्राम थमां ज्यादा गांजा नेईं खरीदेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "मैं कदें sportswear इस इरादे कन्नै नेईं खरीदी जे खेलन थमां ज्यादा सड़क ते पावां",
+      "propuesta": "मैं कदें खेढें दे कपड़े इस इरादे कन्नै नेईं खरीदे जे खेढने थमां ज्यादा सड़क पर पावां।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 69,
+      "original": "मैं कदें drunk होइयै drive नेईं कीता",
+      "propuesta": "मैं कदें नशे च धुत्त होइयै गड्डी नेईं चलाई।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "मैं कदें stripper गी नेईं मिलेआ",
+      "propuesta": "मैं कदें नाचदे-नाचदे कपड़े उतारने आह्ले कलाकार गी नेईं मिलेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "मैं कदें उनें लोकें दी गिनती नेईं कीती जिनें कन्नै kiss/hookup कीता",
+      "propuesta": "मैं कदें उं'नें लोकें दी गिनती नेईं कीती जिनेंगी चुम्मी दित्ती ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "मैं कदें exam च नकल करियै बी उस बंदे थमां घट नंबर नेईं लैते जिसदे कोला नकल कीती",
+      "propuesta": "मैं कदें इम्तिहान च नकल करियै बी उस बंदे थमां घट्ट नंबर नेईं लैते जिस कोला नकल कीती।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 77,
+      "original": "मैं कदें race च 10 km थमां ज्यादा नेईं दौड़ेआ",
+      "propuesta": "मैं कदें मुकाबले च 10 किलोमीटर थमां ज्यादा नेईं दौड़ेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 78,
+      "original": "मैं कदें ghosts/spirits ते विश्वास नेईं कीता",
+      "propuesta": "मैं कदें भूत-प्रेतें पर विश्वास नेईं कीता।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "मैं कदें नेईं सोचेआ जे मिगी STI होई सकदी ऐ",
+      "propuesta": "मैं कदें नेईं सोचेआ जे मिगी यौन संचारित रोग होई सकदा ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "मैं कदें खेल दी चाल ठीक कन्नै दिक्खे बिना referee दी बुराई नेईं कीती",
+      "propuesta": "मैं कदें खेढ दी चाल ठीक कन्नै दिक्खे बिना निर्णायक दी बुराई नेईं कीती।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "मैं कदें अपनी playlist च घटिया गाने रखदे होई कुसै होर दे music taste दी बुराई नेईं कीती",
+      "propuesta": "मैं कदें अपनी गानें दी सूची च घटिया गाने रखदे होइयै कुसै होर दी संगीत दी पसंद दी बुराई नेईं कीती।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "मैं कदें gossip दी बुराई करियै फ्ही ओदे सारे details नेईं मंगे",
+      "propuesta": "मैं कदें चुगली दी बुराई करियै फ्ही ओदा सारा ब्यौरा नेईं मंगेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "मैं कदें New Year resolution पूरा नेईं कीता",
+      "propuesta": "मैं कदें नमें साल दा संकल्प पूरा नेईं कीता।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "stalk करदे मैं कदें कुसै दी पुरानी photo like नेईं कीती",
+      "propuesta": "इंटरनेट पर कुसै दी चुपचाप जासूसी करदे मैं कदें ओदी पुरानी फोटो पसंद नेईं कीती।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "doggy style करदे मैं कदें कुसै दे butt ते slap नेईं मारेआ",
+      "propuesta": "चार पैरें आह्ली मुद्रा च हमबिस्तर होंदे मैं कदें कुसै दे पिछवाड़े पर थप्पड़ नेईं मारेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "मैं कदें date ते कुसै गी wait करा के खुद नेईं गया",
+      "propuesta": "मैं कदें प्रेमी मुलाकात पर कुसै गी इंतजार कराइयै आप नेईं गेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "मैं कदें anilingus नेईं कीता",
+      "propuesta": "मैं कदें कुसै दी गुदा नेईं चाटी।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "मैं कदें अपना phone number लिखी note कुसै गी नेईं दित्ती",
+      "propuesta": "मैं कदें अपना फोन नंबर लिखियै चिट्ठी कुसै गी नेईं दित्ती।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "मैं कदें ₹200 parking fee बचाने आस्तै कई चक्कर नेईं लाए",
+      "propuesta": "मैं कदें ₹200 गड्डी खड़ी करने दी फीस बचाने आस्तै कई चक्कर नेईं लाए।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "मैं कदें ₹200 थमां घट कर्जा देइयै मन च एह् उम्मीद नेईं कीती जे अगला बंदा उसी भुल्ली जाए",
+      "propuesta": "मैं कदें ₹200 थमां घट्ट उधार लैइयै मन च एह् उम्मीद नेईं कीती जे अगला बंदा उसी भुल्ली जावै।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "मैं कदें कुसै गी sex च unsatisfied छड्डियै नेईं गेआ",
+      "propuesta": "मैं कदें कुसै गी यौन सुख थमां बिना संतुष्ट कीते छड्डियै नेईं गेआ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "मैं कदें dog shit सड़क ते नेईं छड्डी",
+      "propuesta": "मैं कदें कुत्ते दी टट्टी सड़क पर नेईं छड्डी।"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
