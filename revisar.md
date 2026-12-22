@@ -4,14 +4,9 @@ Este archivo es una lista de trabajo, no un historial. El avance de los bloques 
 
 Los índices son base cero. Salvo indicación contraria, comprobar las dos plataformas por separado contra sus referencias.
 
-## Decisiones de significado y reglas pendientes del autor
+## Criterios de traducción vinculantes
 
-Afectan a los idiomas ya auditados y a los siguientes; corregir las traducciones que no coincidan cuando se confirme la intención. No modificar las referencias ES/EN en esta tarea.
-
-- `challenges123[97]`: «tiracañas». ¿Frases de alguien que flirtea (tirar la caña), o de un camarero que sirve cerveza (EN)? Hay interpretaciones distintas ya aplicadas.
-- `challenges123[154]`: «pasarse a la otra acera». ¿Alusión a la orientación sexual o cruzar literalmente la calle (EN)?
-- `non_ios/retos[99]`: si los demás reconocen a la persona dibujada, ES dice que esta bebe, EN que queda exenta. Confirmar qué consecuencia corresponde.
-- `non_ios/retos[37]`: si no se da la cachetada, ES admite que beba el jugador que se niega (iOS [30] indica que este hace sentadillas); EN asigna el trago a quien recibe el reto. Confirmar sujeto y regla.
+Cuando ES y EN discrepen, interpretar `challenges123[97]` como frases de un ligón y `[154]` como una referencia a una relación homosexual; en `non_ios/retos[99]` bebe el jugador dibujado si lo reconocen; en `ios/retos[30]` y `non_ios/retos[37]`, quien recibe el reto hace una sentadilla o bebe un trago, respectivamente, por cada jugador si elige la alternativa. Aplicar estos criterios a los siguientes bloques sin modificar las referencias ES/EN en esta tarea.
 
 ## Afar — game_data_aa.json
 
@@ -40,4 +35,4 @@ Afectan a los idiomas ya auditados y a los siguientes; corregir las traducciones
 
 ## Afrikaans, amhárico, demás variantes árabes, asamés, awadhi, azerí, baluchi y búlgaro
 
-No quedan dudas específicas documentadas que requieran una entrada independiente, al margen de las decisiones transversales anteriores. Esto no sustituye una futura revisión nativa ni certifica que no existan otros errores.
+No quedan dudas específicas documentadas que requieran una entrada independiente. Esto no sustituye una futura revisión nativa ni certifica que no existan otros errores.
