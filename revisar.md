@@ -85,6 +85,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -439,11 +445,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "Žít ve světě bez porna, nebo ve světě s jednou nocí jako z 'The Purge' každý rok?",
       "propuesta": "Žít ve světě bez porna, nebo ve světě s jednou nocí jako z filmu Očista každý rok?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Koho jsi volil/a v posledních volbách?",
+      "propuesta": "Kterou stranu jsi volil/a v posledních volbách?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Koho nejčastěji stalkuješ?",
+      "propuesta": "Koho nejčastěji tajně sleduješ na sociálních sítích?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Kolikrát jsi za den masturboval?",
+      "propuesta": "Kolikrát jsi nejvíc masturboval/a za jediný den?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Kdy jsi naposledy masturboval?",
+      "propuesta": "Kdy jsi naposledy masturboval/a?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Na porno video kterého hráče by ses podíval/a?",
+      "propuesta": "Na pornofilm s kterým z hráčů by ses podíval/a?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Co bys udělal/a, kdyby ti někdo vyhrožoval zveřejněním tvého největšího tajemství, pokud mu nedáš 10 000 €?",
+      "propuesta": "Co bys udělal/a, kdyby ti někdo vyhrožoval zveřejněním tvého největšího tajemství, pokud mu nedáš 250 000 Kč?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Co bys udělal/a, kdyby ti nabídli 5 000 € za striptýz před 100 lidmi?",
+      "propuesta": "Co bys udělal/a, kdyby ti nabídli 125 000 Kč za striptýz před 100 lidmi?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Rozešel/rozešla by ses s partnerem nebo partnerkou za milion dolarů?",
+      "propuesta": "Rozešel/rozešla by ses s partnerem nebo partnerkou za 25 milionů korun?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Kdybys dostal/a 1 € za každého člověka, se kterým ses zapletl/a, co by sis teď mohl/a koupit?",
+      "propuesta": "Kdybys dostal/a 25 Kč za každého člověka, se kterým ses zapletl/a, co by sis teď mohl/a koupit?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Snědl/a bys švába za 300 €? Za kolik bys to udělal/a?",
+      "propuesta": "Snědl/a bys švába za 7 500 Kč? Za kolik bys to udělal/a?"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Nechal/a by sis za 50 000 € vytetovat obličej ----?",
+      "propuesta": "Nechal/a by sis za 1,25 milionu korun vytetovat obličej ----?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
