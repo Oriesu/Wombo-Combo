@@ -1,0 +1,625 @@
+# Lista común de detección de codeswitching
+
+Usar en la auditoría de todos los catálogos. Estos términos se han detectado como posibles inserciones innecesarias de inglés, principalmente en `game_data_brx.json`. **No es una lista universal de palabras prohibidas ni un diccionario de sustitución automática.** Una coincidencia se revisa en su frase, contra las referencias ES/EN, según lengua, escritura y región. En una lengua de alfabeto latino puede ser una palabra nativa, un cognado o un préstamo asentado; conservarla cuando sea natural. En una lengua con otra escritura, distinguir nombres/marcas y préstamos técnicos legítimos de frases híbridas que deberían redactarse en la lengua local. No transliterar inglés indiscriminadamente: preferir vocabulario propio y expresiones idiomáticas cuando existan.
+
+No marcar como errores los nombres propios, marcas, títulos, códigos, siglas, unidades, nombres del juego ni palabras citadas expresamente si son necesarios en el contexto. Una lista de detección no sustituye la revisión lingüística por índice, ni autoriza a modificar las referencias canónicas. Mantener marcadores, mecánica, humor, intensidad y referencias culturales.
+
+## Términos y expresiones para comprobar
+
+- absurd
+- accident
+- account
+- act
+- actor
+- actress
+- admit
+- adult
+- age
+- airplane
+- airport
+- alcohol
+- alternative
+- amazing
+- anal
+- anal sex
+- ankle
+- answer
+- anus
+- app
+- apps
+- arm
+- artist
+- ass
+- attack
+- automatic
+- average
+- awkward
+- baby
+- baby doll
+- bad
+- bag
+- balloon
+- ban
+- banana
+- bath
+- beach
+- bed
+- beer
+- believe
+- best
+- best friend
+- bicycle
+- biggest
+- bike
+- bill
+- birthday
+- biscuit
+- biscuit game
+- biscuit-game
+- black
+- blue
+- board game
+- body
+- body hair
+- body parts
+- book
+- books
+- boot
+- boss
+- bottle
+- boy
+- boyfriend
+- brand
+- bread
+- breakfast
+- breast
+- breasts
+- breath hold
+- brothel
+- brother
+- bull
+- burp
+- burpee
+- bus
+- butt
+- buzz
+- cake
+- calendar
+- call
+- campaign
+- cancel
+- car
+- cash
+- casino
+- cat
+- celebrity
+- ceremony
+- chair
+- challenge
+- chance
+- character
+- charge
+- cheat
+- cheated
+- cheating
+- chicken
+- child
+- chocolate
+- chorus
+- city
+- class
+- club
+- coffee
+- coin
+- cold
+- cold shower
+- color
+- colour
+- comment
+- complete
+- completely
+- computer
+- concert
+- condom
+- condoms
+- consequence
+- content
+- costume
+- country
+- couple
+- cow
+- crazy
+- cup
+- dance
+- dark
+- date
+- dating
+- dating show
+- dead
+- dead body
+- decide
+- defend
+- dentist
+- desert
+- dictator
+- dictionary
+- different
+- different gender
+- dildo
+- dinner
+- dirty
+- disappointed
+- disappointment
+- dish
+- doctor
+- dog
+- doggy
+- doggy style
+- doll
+- doubt
+- dream
+- drink
+- drive
+- drug
+- drunk
+- ear
+- earn
+- ears
+- egg
+- elephant
+- empty
+- entry
+- erection
+- erotic
+- erotic dream
+- ex
+- ex-partner
+- exam
+- exercise
+- explain
+- explanation
+- eye
+- eyebrow
+- eyes
+- face
+- fail
+- fake
+- family
+- fantasy
+- fart
+- fast
+- favorite
+- favorite song
+- favourite
+- favourite song
+- fear
+- feet
+- fight
+- film
+- finger
+- fingers
+- first
+- first kiss
+- first time
+- fish
+- fist
+- fitness
+- flaw
+- flirt
+- food
+- foot
+- foreplay
+- forest
+- friend
+- friends
+- fruit
+- full
+- full turn
+- funeral
+- funny
+- gallery
+- game
+- game show
+- games
+- gender
+- gift
+- girl
+- girlfriend
+- glass
+- goal
+- goat
+- golden
+- good
+- grandmother
+- green
+- group
+- gym
+- hair
+- hair color
+- hair colour
+- hair style
+- hand
+- hands
+- hangover
+- hate
+- head
+- height
+- help
+- hickey
+- hide
+- high
+- hold breath
+- hole
+- homeless
+- hookup
+- horse
+- hospital
+- hot
+- hot tea
+- hot water
+- hour
+- hours
+- imaginary
+- imitate
+- insect
+- interest
+- internet
+- interview
+- invention
+- invisible
+- island
+- jam
+- job
+- job interview
+- join
+- joke
+- jungle
+- kiss
+- knee
+- last
+- last night
+- last round
+- last time
+- last turn
+- late
+- laugh
+- laws
+- left
+- length
+- letter
+- lick
+- lie
+- life
+- lift
+- light
+- like
+- lion
+- lip
+- lips
+- liquid
+- live
+- lock
+- long
+- loser
+- lottery
+- love
+- love interest
+- lover
+- luck
+- lunch
+- lyrics
+- mango
+- marks
+- masturbate
+- masturbation
+- medal
+- media
+- meet
+- message
+- messages
+- milk
+- mime
+- minute
+- minutes
+- mirror
+- miss
+- mobile phone
+- moment
+- money
+- month
+- morning
+- morning after
+- mountain
+- mouth
+- movie
+- museum
+- music
+- music taste
+- musical instrument
+- musician
+- naked
+- name
+- neck
+- neighbor
+- neighbour
+- network
+- next
+- next round
+- next time
+- next turn
+- nickname
+- night
+- nipple
+- nose
+- note
+- notice
+- notification
+- notifications
+- nude
+- number
+- office
+- old
+- old partner
+- oral
+- oral sex
+- order
+- orgasm
+- orgy
+- other
+- other gender
+- other sex
+- paid
+- pain
+- paper
+- parent
+- parents
+- participate
+- partner
+- parts
+- party
+- passion
+- pay
+- peaceful
+- pen
+- penalty
+- pencil
+- penis
+- people
+- performance
+- person
+- pet
+- phone
+- phone call
+- phone number
+- phone sex
+- phone-call
+- photo
+- photos
+- piercing
+- pig
+- pillow
+- pizza
+- place
+- plan
+- plane
+- police
+- police officer
+- police station
+- pool
+- porn
+- pornographic
+- position
+- post
+- potato
+- prank
+- pregnant
+- prison
+- private
+- private account
+- private parts
+- problem
+- profile photo
+- profile picture
+- promotion
+- pubic
+- public
+- public place
+- public pool
+- public transport
+- push
+- push up
+- push-up
+- quality
+- racist
+- random
+- reaction
+- ready
+- reality
+- reality show
+- reality-show
+- reason
+- record
+- red
+- refuse
+- regret
+- relation
+- relationship
+- reply
+- restaurant
+- revenge
+- rice
+- right
+- robot
+- robotic
+- romantic relationship
+- room
+- round
+- salad
+- salary
+- salt
+- same
+- same day
+- same gender
+- same night
+- same sex
+- same time
+- school
+- school teacher
+- scratch
+- screen
+- second
+- second round
+- seconds
+- secret
+- semen
+- send
+- sense
+- sentence
+- series
+- severe
+- sex
+- sex experience
+- sex position
+- sex shop
+- sex toy
+- sex toys
+- sex-shop
+- sexiness
+- sexual
+- sexual experience
+- sexual fantasy
+- sexual orientation
+- sexual position
+- sexuality
+- sexy
+- shark
+- shave
+- shirt
+- shit
+- shop
+- short
+- shot
+- show
+- show-off
+- shower
+- sign
+- silent
+- singer
+- single
+- sip
+- sister
+- situation
+- size
+- slap
+- slow
+- smell
+- smoke
+- snake
+- social
+- social account
+- social media
+- social network
+- sock
+- song
+- spider
+- spit
+- sport
+- sports
+- squat
+- station
+- stop
+- story
+- strange
+- stranger
+- string
+- stuffed toy
+- style
+- submissive
+- suck
+- sugar
+- sunglasses
+- survive
+- table
+- tall
+- taste
+- tattoo
+- tea
+- teacher
+- team
+- technique
+- teeth
+- test
+- testicle
+- testicles
+- text message
+- threesome
+- ticket
+- tiger
+- time
+- toilet
+- toilet paper
+- toilet water
+- tongue
+- tooth
+- topless
+- toss
+- toy
+- traffic
+- train
+- transport
+- travel
+- tree
+- truck
+- true
+- trust
+- truth
+- try
+- turn
+- tv
+- type
+- typical
+- ugly
+- umbrella
+- underwear
+- unfaithful
+- unusual
+- use
+- vagina
+- vegetable
+- vibrator
+- video
+- video game
+- video games
+- video-game
+- viral
+- virgin
+- virginity
+- voice
+- voice note
+- volume
+- vomit
+- waiter
+- waiting
+- waitress
+- waka
+- water
+- web series
+- website
+- wedding
+- week
+- weird
+- whisper
+- white
+- word
+- work
+- world
+- worship
+- worst
+- wrong
+- wrong hole
+- wrong name
+- wrong number
+- wrong person
+- year
+- young
+- zombie
