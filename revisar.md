@@ -4449,3 +4449,15 @@ Contraste completo de referencias y cadenas non-iOS: 718 triples exactos con iOS
 ## V1 · game_data_ar_KM.json · cierre
 
 Revisión completa de 5.347 entradas: 2.583 iOS, 2.764 non-iOS. Aplicadas 2.579 correcciones (1.189 iOS y 1.390 non-iOS). Público ar_KM de Comoras. Se comprobó la identidad exacta de los triples comunes de la misma lengua y se revisaron las variantes por separado, con especial atención a referentes culturales y reglas propias. Verificados originales, tipos, orden, longitudes, marcadores, 33 plantillas de equipos **** por plataforma, mismos 227 nombres de catálogos, ausencia de nuevos duplicados normalizados y conservación de todas las repeticiones originales. 300 parejas de Impostor con 600 términos distintos incluso al retirar diacríticos árabes y plena igualdad entre plataformas. Se conservó formato exacto de serialización. Las dudas de registro local, nombres y transcripciones culinarias estimadas, así como fuentes musicales y gastronómicas, constan en tramos anteriores para V2.
+
+## V1 · game_data_ar_MAGHREB.json · ios · frikiQuestions [0–19]
+
+Público aeb_TN, ar_DZ, ar_EH, ar_LY, ar_MA, ar_ML, ar_MR, ar_TN, arq_DZ, ary_MA, en_DZ y en_MA según app/lib/l10n/locale_routes.dart. Se conserva registro magrebí compartido y árabe claro, sin imponer una variante nacional concreta. Contrastados 20 índices; se mantienen alimentos y futbolistas del Magreb, anime y referencias de series comunes, se corrigen resaca y categorías/expresiones.
+
+## Progreso activo
+
+<!-- AUDIT-START -->
+```json
+{"vuelta":1,"archivo":"game_data_ar_MAGHREB.json","base":"147d61f931fafab394e44dfe792082b7cfc8fe61","blobs":{"ios/game_data_ar_MAGHREB.json":"70c1a7556789a5fcb76e07a0297b4dfcfba452a3","ios/game_data_es_ES.json":"bb50c04eaee87fe305e6e5406fa424c1d8dc225d","ios/game_data_en_world.json":"a780f3e3761bd46ef36cfe8458d691a9e41f1957","non_ios/game_data_ar_MAGHREB.json":"48b62bd701c6ad8fa0fae1a8d781e58e170b443f","non_ios/game_data_es_ES.json":"cdfb054ae4030f75c3f7f132b46818d7e0148bd8","non_ios/game_data_en_world.json":"9fb9f463cecb5b7bd7c01c3c004d005b666f8883"},"revisado":{"ios":{"frikiQuestions":[[0,19]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ar_MAGHREB.json","lista":"frikiQuestions","indice":4,"original":"بالتناوب، اذكروا آثار السكر أو الصداع بعد الشرب","propuesta":"بالدور، سمّوا آثار السُّكر أو آثار الشرب في اليوم التالي"},{"ruta":"ios/game_data_ar_MAGHREB.json","lista":"frikiQuestions","indice":11,"original":"بالدور، سمّوا ألعاب طاولة","propuesta":"بالدور، سمّوا ألعاب الطاولة"},{"ruta":"ios/game_data_ar_MAGHREB.json","lista":"frikiQuestions","indice":19,"original":"بالدور، سمّوا طرقًا مختلفة لقول «اشرب». العامية مسموحة","propuesta":"بالدور، سمّوا كلمات وعبارات مختلفة بمعنى «الشرب». العامية مسموحة."}],"siguiente":["ios","frikiQuestions",20]}
+```
+<!-- AUDIT-END -->
