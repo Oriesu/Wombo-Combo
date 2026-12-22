@@ -71,7 +71,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          219
+          413
         ]
       ]
     },
@@ -252,12 +252,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 210,
       "original": "Dona 3 raons per tenir un àlbum de fotos despullat",
       "propuesta": "Dona 3 raons per tenir un àlbum de fotos teves en boles"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Dona 3 raons per presentar-te a un reality show amb la teva parella",
+      "propuesta": "Dona 3 raons per presentar-te a un programa de telerealitat amb la teva parella"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Dona 3 raons per presentar-te com a solter a un reality show",
+      "propuesta": "Dona 3 raons per presentar-te a un programa de telerealitat fent veure que no tens parella"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Digues 3 apps imprescindibles per a una persona soltera",
+      "propuesta": "Digues 3 aplicacions imprescindibles per a una persona soltera"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Digues 3 coses més de veritat que les tetes que veus a La Isla de las Tentaciones",
+      "propuesta": "Digues 3 coses més autèntiques que els pits que veus a La Isla de las Tentaciones"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "Digues 3 maneres de fer un simpa",
+      "propuesta": "Digues 3 maneres de marxar sense pagar"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "Digues 3 gilipollades que hagis fet d'adolescent",
+      "propuesta": "Digues 3 bestieses que hagis fet d'adolescent"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Digues 3 maneres de fer saber al teu millor amic o amiga que te'l vols tirar",
+      "propuesta": "Digues 3 maneres de fer saber al teu millor amic o amiga que hi vols follar"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Digues 3 moments en què apretes el cul",
+      "propuesta": "Digues 3 moments en què estrenys el cul"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Digues 3 noms de choni o cani",
+      "propuesta": "Digues 3 noms de xoni o cani"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Digues 3 raons per no posar la teva parella i els fills de fons de pantalla del mòbil",
+      "propuesta": "Digues 3 raons per no posar una foto de la teva parella i els fills com a fons de pantalla del mòbil"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Digues o imita 3 posicions que t'agradaria provar",
+      "propuesta": "Digues o imita 3 posicions sexuals que t'agradaria provar"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "Digues 3 coses que pots fer amb una cullera que no siguin menjar",
+      "propuesta": "Digues 3 coses que pots fer amb una cullera que no siguin menjar-hi"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "Digues 3 coses que et dius a tu mateix quan acabes de mirar porno",
+      "propuesta": "Digues 3 coses que et dius quan acabes de mirar porno"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Digues 3 habilitats inútils que tens però de les quals estàs orgullós",
+      "propuesta": "Digues 3 habilitats inútils que tens però de les quals t'enorgulleixes"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Anomena 3 malnoms que posaries a les teves tetes",
+      "propuesta": "Anomena 3 malnoms que posaries als teus pits"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Anomena 3 coses que aprens mirant un reality show",
+      "propuesta": "Anomena 3 coses que aprens mirant un programa de telerealitat"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Anomena 3 disfresses sexys",
+      "propuesta": "Anomena 3 disfresses que et posin calent"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Anomena 3 tipus de missatges que reps i deixes en vist",
+      "propuesta": "Anomena 3 tipus de missatges que reps, llegeixes i no respons"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    220
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
