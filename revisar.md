@@ -97,6 +97,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -913,11 +919,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 245,
       "original": "Du und ---- macht 30 Sekunden lang Sit-ups. Der Gewinner gibt dem Verlierer eine Aufgabe",
       "propuesta": "Du und ---- macht 30 Sekunden lang Bauchmuskelübungen. Der Gewinner gibt dem Verlierer eine Aufgabe"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, du hast eine Minute, um dir die Kleidung des anderen Teams genau anzusehen. Dann gehst du weg, während sie 6 Fragen zu ihren Outfits vorbereiten. Beantwortest du 3 richtig, gewinnt dein Team.",
+      "propuesta": "----, du hast eine Minute, um dir die Kleidung des anderen Teams genau anzusehen. Dann verlässt du die Gruppe, während die Gegner 6 Fragen zu ihrer Kleidung vorbereiten. Beantwortest du 3 richtig, gewinnt dein Team."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Jedes Team wählt die Person mit den besten Oberschenkeln. Beide versuchen in 20 Sekunden möglichst viele Kniebeugen zu machen.",
+      "propuesta": "Jedes Team wählt die Person mit den besten Oberschenkeln. Beide machen 20 Sekunden lang Kniebeugen. Wer mehr Kniebeugen schafft, gewinnt."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Das Team mit der größten Farbvielfalt in seinen Outfits gewinnt.",
+      "propuesta": "Das Team mit den meisten unterschiedlichen Farben in seiner Kleidung gewinnt."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Die erste Person, die das Haustier im Haus streichelt, lässt ihr Team gewinnen. Gibt es keins, streichelt die Person, die das hier liest.",
+      "propuesta": "Wer zuerst das Haustier im Haus streichelt, lässt sein Team gewinnen. Gibt es keins, dürft ihr stattdessen die Person streicheln, die gerade vorliest."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Die erste Person, die einen Videoanruf mit jemandem startet, der nicht hier ist, lässt ihr Team gewinnen.",
+      "propuesta": "Die erste Person, die erfolgreich einen Videoanruf mit jemandem führt, der nicht hier ist, lässt ihr Team gewinnen."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Das Team mit der Person im teuersten Outfit gewinnt.",
+      "propuesta": "Das Team mit der Person, die die teuerste Kleidung trägt, gewinnt."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Heb die Hand, wenn du Wombo Combo schon vor heute Abend gespielt hast. Das Team mit mehr Händen gewinnt.",
+      "propuesta": "Heb die Hand, wenn du Wombo Combo schon vor heute Abend gespielt hast. Das Team mit den meisten gehobenen Händen gewinnt."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Abwechselnd nennen die Teams Ausreden, um eine Verabredung abzusagen. Das Team, das etwas wiederholt oder keine Idee mehr hat, verliert die Runde.",
+      "propuesta": "Abwechselnd nennen die Teams Ausreden, um eine gemeinsame Unternehmung abzusagen. Das Team, das etwas wiederholt oder keine Idee mehr hat, verliert die Runde."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
