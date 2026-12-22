@@ -5071,3 +5071,15 @@ Contraste con ES/EN: 718 triples idénticos entre plataformas de ar_SAHEL, 3 ori
 ## V1 · game_data_ar_SAHEL.json · cierre
 
 Revisión completa de 5.347 entradas: 2.583 iOS y 2.764 non-iOS. Aplicadas 2.015 correcciones (930 iOS y 1.085 non-iOS). Público arabófono del Sahel, registro inteligible y adaptaciones regionales preservadas; se consultaron fuentes de cocina de Chad y Sudán para contrastar pares locales de Impostor. Verificados originales, tipos, orden, longitudes, marcadores, 33 plantillas de equipos **** por plataforma, mismos 227 nombres de catálogos, ausencia de nuevos duplicados normalizados y conservación de todas las repeticiones originales. 300 parejas de Impostor con 600 términos distintos incluso al retirar diacríticos árabes y plena igualdad entre plataformas. Serialización preservada. Las divergencias entre referencias y decisiones regionales quedan documentadas en los tramos anteriores.
+
+## V1 · game_data_as.json · ios · frikiQuestions [0–21]
+
+Público asamés, principalmente Assam y comunidad hablante; registro juvenil e informal. Se conserva localización de cocina, fútbol y referencias internacionales; se precisa capitales de países, resaca y salida nocturna.
+
+## Progreso activo
+
+<!-- AUDIT-START -->
+```json
+{"vuelta":1,"archivo":"game_data_as.json","base":"e8021848e43a1226f7e873c7e8b873c28d0f871d","blobs":{"ios/game_data_as.json":"10fbf8532d5bf257879f49e07a88514a369c18cd","ios/game_data_es_ES.json":"bb50c04eaee87fe305e6e5406fa424c1d8dc225d","ios/game_data_en_world.json":"a780f3e3761bd46ef36cfe8458d691a9e41f1957","non_ios/game_data_as.json":"64d86c1a71ca54c28ca0a54533ab383f16f673d7","non_ios/game_data_es_ES.json":"cdfb054ae4030f75c3f7f132b46818d7e0148bd8","non_ios/game_data_en_world.json":"9fb9f463cecb5b7bd7c01c3c004d005b666f8883"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_as.json","lista":"frikiQuestions","indice":1,"original":"পাল পাতি ইউৰোপৰ ৰাজধানীৰ নাম কোৱা","propuesta":"পাল পাতি ইউৰোপৰ দেশবোৰৰ ৰাজধানীৰ নাম কোৱা"},{"ruta":"ios/game_data_as.json","lista":"frikiQuestions","indice":4,"original":"পাল পাতি মাতলামি বা হেংঅভাৰৰ পাৰ্শ্বপ্ৰতিক্ৰিয়া কোৱা","propuesta":"পাল পাতি মদ খাই মতলীয়া হোৱা বা পিছদিনাৰ হেংঅভাৰৰ লক্ষণবোৰ কোৱা"},{"ruta":"ios/game_data_as.json","lista":"frikiQuestions","indice":7,"original":"পাল পাতি বাহিৰলৈ যোৱাৰ পৰিকল্পনা বাতিল কৰাৰ অজুহাত কোৱা","propuesta":"পাল পাতি ৰাতি ফুৰিবলৈ যোৱাৰ পৰিকল্পনা বাতিল কৰাৰ অজুহাত কোৱা"},{"ruta":"ios/game_data_as.json","lista":"frikiQuestions","indice":9,"original":"পাল পাতি ভাৰতীয় ফুটবল খেলুৱৈৰ নাম কোৱা","propuesta":"পাল পাতি বিখ্যাত ভাৰতীয় ফুটবল খেলুৱৈৰ নাম কোৱা"}],"siguiente":["ios","challenges123",0]}
+```
+<!-- AUDIT-END -->
