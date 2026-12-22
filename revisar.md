@@ -109,9 +109,34 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -5454,11 +5479,7305 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 714,
       "original": "من هەرگیز بۆ job interview بە ئەنقەست جلێکی sexy ـم لەبەر نەکردووە",
       "propuesta": "من هەرگیز بۆ چاوپێکەوتنی کار بە ئەنقەست جلێکی سێکسیم لەبەر نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "ئەم کتێبە",
+      "propuesta": "بۆکس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "کتێبی من",
+      "propuesta": "ملپێچ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "کتێبی ئێمە",
+      "propuesta": "کەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "کتێبی گەورە",
+      "propuesta": "کاکتۆس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "ئەم دەفتەرە",
+      "propuesta": "قاوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "دەفتەری من",
+      "propuesta": "بوت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "دەفتەری ئێمە",
+      "propuesta": "بالیف"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "دەفتەری گەورە",
+      "propuesta": "مارمولک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "ئەم قەڵەمە",
+      "propuesta": "کامێرا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "قەڵەمی من",
+      "propuesta": "کامیۆن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "قەڵەمی ئێمە",
+      "propuesta": "تی‌شێرت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "قەڵەمی گەورە",
+      "propuesta": "ماسی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "ئەم کاغەزە",
+      "propuesta": "فیل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "کاغەزی من",
+      "propuesta": "بەلەم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "کاغەزی ئێمە",
+      "propuesta": "شەربەت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "کاغەزی گەورە",
+      "propuesta": "حلزون"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "ئەم مێزە",
+      "propuesta": "دارتاش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "مێزی من",
+      "propuesta": "ئاوشار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "مێزی ئێمە",
+      "propuesta": "قەڵا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "مێزی گەورە",
+      "propuesta": "چۆکلێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "ئەم کلیلە",
+      "propuesta": "کیک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "کلیلی من",
+      "propuesta": "چەتر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "کلیلی ئێمە",
+      "propuesta": "ڕاکردن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "کلیلی گەورە",
+      "propuesta": "ئاسک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "ئەم قوفڵە",
+      "propuesta": "سینەما"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "قوفڵی من",
+      "propuesta": "قایش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "قوفڵی ئێمە",
+      "propuesta": "وانە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "قوفڵی گەورە",
+      "propuesta": "مۆتۆرسکیل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "ئەم ماڵە",
+      "propuesta": "چێشتلێنەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "ماڵی من",
+      "propuesta": "گوێز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "ماڵی ئێمە",
+      "propuesta": "فڕۆکە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "ماڵی گەورە",
+      "propuesta": "کورسیی فۆتێل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "ئەم ژوورە",
+      "propuesta": "کۆکا کۆلا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "ژووری من",
+      "propuesta": "قوتابخانە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "ژووری ئێمە",
+      "propuesta": "گۆڤار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "ژووری گەورە",
+      "propuesta": "دۆڵاب"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "ئەم تەختە",
+      "propuesta": "خەتکێش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "تەختی من",
+      "propuesta": "کۆنسێرت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "تەختی ئێمە",
+      "propuesta": "پلەیستەیشن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "تەختی گەورە",
+      "propuesta": "وشەی نهێنی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ئەم فەرشە",
+      "propuesta": "ئیمەیڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "فەرشی من",
+      "propuesta": "پەردەی دوش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "فەرشی ئێمە",
+      "propuesta": "کوبە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "فەرشی گەورە",
+      "propuesta": "ڕۆژژمێر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "ئەم پەرداخە",
+      "propuesta": "کەوچک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "پەرداخی من",
+      "propuesta": "ئەشکەوت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "پەرداخی ئێمە",
+      "propuesta": "جەژنی لەدایکبوون"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "پەرداخی گەورە",
+      "propuesta": "نەهەنگ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "ئەم قاپە",
+      "propuesta": "ددانساز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "قاپی من",
+      "propuesta": "بیابان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "قاپی ئێمە",
+      "propuesta": "خۆشحاڵی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "قاپی گەورە",
+      "propuesta": "فەرهەنگ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "ئەم مەنجەڵە",
+      "propuesta": "بڕوانامە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "مەنجەڵی من",
+      "propuesta": "دۆنات"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "مەنجەڵی ئێمە",
+      "propuesta": "ئەژدیها"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "مەنجەڵی گەورە",
+      "propuesta": "درۆن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "ئەم کەوچکە",
+      "propuesta": "دوش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "کەوچکی من",
+      "propuesta": "گردی لم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "کەوچکی ئێمە",
+      "propuesta": "مانگگیراو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "کەوچکی گەورە",
+      "propuesta": "کرۆکۆدیل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "ئەم چەتالە",
+      "propuesta": "زەڵاتە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "چەتالی من",
+      "propuesta": "شاخەوانی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "چەتالی ئێمە",
+      "propuesta": "دووپشک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "چەتالی گەورە",
+      "propuesta": "مێزی نووسین"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "ئەم مێخە",
+      "propuesta": "شمشێر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "مێخی من",
+      "propuesta": "سپاکێتی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "مێخی ئێمە",
+      "propuesta": "ئاوێنە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "مێخی گەورە",
+      "propuesta": "سکی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "ئەم چەکوشە",
+      "propuesta": "فڕۆکەخانە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "چەکوشی من",
+      "propuesta": "یاریگا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "چەکوشی ئێمە",
+      "propuesta": "ڕەفە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "چەکوشی گەورە",
+      "propuesta": "تاقیکردنەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "ئەم سەتڵە",
+      "propuesta": "ڕۆح"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "سەتڵی من",
+      "propuesta": "دەرمانخانە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "سەتڵی ئێمە",
+      "propuesta": "پێشانگا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "سەتڵی گەورە",
+      "propuesta": "توتی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "ئەم سندوقە",
+      "propuesta": "محەلەبی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "سندوقی من",
+      "propuesta": "شمشاڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "سندوقی ئێمە",
+      "propuesta": "وێنە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "سندوقی گەورە",
+      "propuesta": "وێنەگر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "ئەم مۆبایلە",
+      "propuesta": "دەستشۆر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "مۆبایلی من",
+      "propuesta": "توت فرەنگی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "مۆبایلی ئێمە",
+      "propuesta": "پرسە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "مۆبایلی گەورە",
+      "propuesta": "ڤان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ئەم کۆمپیوتەرە",
+      "propuesta": "تۆپی پێ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "کۆمپیوتەری من",
+      "propuesta": "کولێرە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "کۆمپیوتەری ئێمە",
+      "propuesta": "مریشک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "کۆمپیوتەری گەورە",
+      "propuesta": "ماسیی کارپ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ئەم تەلەفزیۆنە",
+      "propuesta": "ڕێوی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "تەلەفزیۆنی من",
+      "propuesta": "دۆڵمە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "تەلەفزیۆنی ئێمە",
+      "propuesta": "سکوات"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "تەلەفزیۆنی گەورە",
+      "propuesta": "بەستەڵەک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "ئەم کاتژمێرە",
+      "propuesta": "دەرچوون لە زانکۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "کاتژمێری من",
+      "propuesta": "دۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "کاتژمێری ئێمە",
+      "propuesta": "تەرزە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "کاتژمێری گەورە",
+      "propuesta": "شیرەی ئاو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "ئەم فانۆسە",
+      "propuesta": "کرم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "فانۆسی من",
+      "propuesta": "چەرخەی دروومان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "فانۆسی ئێمە",
+      "propuesta": "گیتار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "فانۆسی گەورە",
+      "propuesta": "هەمبەرگەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "ئەم زەنگە",
+      "propuesta": "باقلەوا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "زەنگی من",
+      "propuesta": "ورچ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "زەنگی ئێمە",
+      "propuesta": "ڤۆلیبۆڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "زەنگی گەورە",
+      "propuesta": "مێروولە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "ئەم دەرمانە",
+      "propuesta": "فڕن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "دەرمانی من",
+      "propuesta": "کلینیک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "دەرمانی ئێمە",
+      "propuesta": "هۆتێل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "دەرمانی گەورە",
+      "propuesta": "موگناتیس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "ئەم کراسە",
+      "propuesta": "پرینتەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "کراسی من",
+      "propuesta": "گوڵەبابوونە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "کراسی ئێمە",
+      "propuesta": "دوورگە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "کراسی گەورە",
+      "propuesta": "بەرازی کێوی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "ئەم پانتۆڵە",
+      "propuesta": "سۆسیس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "پانتۆڵی من",
+      "propuesta": "باخەوان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "پانتۆڵی ئێمە",
+      "propuesta": "گۆرخر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "پانتۆڵی گەورە",
+      "propuesta": "جودۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "ئەم جۆرابە",
+      "propuesta": "دادوەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "جۆرابی من",
+      "propuesta": "کیوی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "جۆرابی ئێمە",
+      "propuesta": "تاقیگە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "جۆرابی گەورە",
+      "propuesta": "چرای کارەبایی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "ئەم دەستکێشە",
+      "propuesta": "قەڵەمی ڕەصاص"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "دەستکێشی من",
+      "propuesta": "جلشۆر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "دەستکێشی ئێمە",
+      "propuesta": "قەیمەق"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "دەستکێشی گەورە",
+      "propuesta": "یۆز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "ئەم پاسە",
+      "propuesta": "نووسەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "پاسی من",
+      "propuesta": "کەروێشک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "پاسی ئێمە",
+      "propuesta": "لیمۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "پاسی گەورە",
+      "propuesta": "ئاوی لیمۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "ئەم شەمەندەفەرە",
+      "propuesta": "بروسکە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "شەمەندەفەری من",
+      "propuesta": "قەناری"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "شەمەندەفەری ئێمە",
+      "propuesta": "پەپوولە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "شەمەندەفەری گەورە",
+      "propuesta": "بەیان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "ئەم پاسکیلە",
+      "propuesta": "هەرمێ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "پاسکیلی من",
+      "propuesta": "نەخشەی جغرافی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "پاسکیلی ئێمە",
+      "propuesta": "هەنگ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "پاسکیلی گەورە",
+      "propuesta": "پەرستار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "ئەم ئۆتۆمبێلە",
+      "propuesta": "سەتڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "ئۆتۆمبێلی من",
+      "propuesta": "قاپ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "ئۆتۆمبێلی ئێمە",
+      "propuesta": "خەربەزە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "ئۆتۆمبێلی گەورە",
+      "propuesta": "فلاش میمۆری"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "ئەم مۆتۆڕە",
+      "propuesta": "سوپەرمارکێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "مۆتۆڕی من",
+      "propuesta": "مایکرۆفۆن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "مۆتۆڕی ئێمە",
+      "propuesta": "مایکرۆسکۆپ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "مۆتۆڕی گەورە",
+      "propuesta": "مربا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "ئەم بازاڕە",
+      "propuesta": "جانتای پشت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "بازاڕی من",
+      "propuesta": "قاوەی تورکی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "بازاڕی ئێمە",
+      "propuesta": "سکەیتبۆرد"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "بازاڕی گەورە",
+      "propuesta": "دۆڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "ئەم دوکانە",
+      "propuesta": "مێشەکول"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "دوکانی من",
+      "propuesta": "کاتژمێری زیرەک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "دوکانی ئێمە",
+      "propuesta": "شەمشەمەکوێرە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "دوکانی گەورە",
+      "propuesta": "مۆزەخانە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "ئەم پارکە",
+      "propuesta": "نارنج"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "پارکی من",
+      "propuesta": "مەلەوانی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "پارکی ئێمە",
+      "propuesta": "مانگی دەستکرد"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "پارکی گەورە",
+      "propuesta": "نەورۆز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "ئەم باخە",
+      "propuesta": "سەلاجە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "باخی من",
+      "propuesta": "تەم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "باخی ئێمە",
+      "propuesta": "با"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "باخی گەورە",
+      "propuesta": "زەریا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "ئەم شارە",
+      "propuesta": "ئۆپێرا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "شاری من",
+      "propuesta": "لاپتۆپ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "شاری ئێمە",
+      "propuesta": "کەڵەشێر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "شاری گەورە",
+      "propuesta": "کەباب"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "ئەم گوندە",
+      "propuesta": "دار خورما"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "گوندی من",
+      "propuesta": "تەندور"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "گوندی ئێمە",
+      "propuesta": "نانەواخانە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "گوندی گەورە",
+      "propuesta": "نانەوا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "ئەم ڕووبارە",
+      "propuesta": "پاندە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ڕووباری من",
+      "propuesta": "مۆنیتەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "ڕووباری ئێمە",
+      "propuesta": "پانتۆڵی جین"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "ڕووباری گەورە",
+      "propuesta": "بەنداوی ئاو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "ئەم شاخە",
+      "propuesta": "باخچەی گوڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "شاخی من",
+      "propuesta": "پەتاتە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "شاخی ئێمە",
+      "propuesta": "گوارە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "شاخی گەورە",
+      "propuesta": "خیار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "ئەم دارە",
+      "propuesta": "ڕۆژنامەنووس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "داری من",
+      "propuesta": "سەگوان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "داری ئێمە",
+      "propuesta": "ماسیی گۆپی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "داری گەورە",
+      "propuesta": "پیانۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "ئەم گوڵە",
+      "propuesta": "قازی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "گوڵی من",
+      "propuesta": "دار سنەوبەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "گوڵی ئێمە",
+      "propuesta": "وێنەکێش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "گوڵی گەورە",
+      "propuesta": "دەریاوان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "ئەم بەردە",
+      "propuesta": "تەختەنووس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "بەردی من",
+      "propuesta": "پیتزا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "بەردی ئێمە",
+      "propuesta": "هەسارە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "بەردی گەورە",
+      "propuesta": "مۆز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "ئەم هەورە",
+      "propuesta": "کەناراو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "هەوری من",
+      "propuesta": "گۆڕەپان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "هەوری ئێمە",
+      "propuesta": "پۆلیس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "هەوری گەورە",
+      "propuesta": "لێڕەوار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "ئەم کەلەمە",
+      "propuesta": "مامۆستا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "کەلەمی من",
+      "propuesta": "دەروازە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "کەلەمی ئێمە",
+      "propuesta": "بەندەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "کەلەمی گەورە",
+      "propuesta": "پیسە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "ئەم ئەسپە",
+      "propuesta": "مەنجەڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ئەسپی من",
+      "propuesta": "بازنبەند"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "ئەسپی ئێمە",
+      "propuesta": "زەیتوون"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "ئەسپی گەورە",
+      "propuesta": "ڕەگ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "ئەم سەگە",
+      "propuesta": "ماوس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "سەگی من",
+      "propuesta": "پشوو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "سەگی ئێمە",
+      "propuesta": "ئامێری هەژمارکردن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "سەگی گەورە",
+      "propuesta": "کرۆنۆمێتەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "ئەم مەڕە",
+      "propuesta": "چێشتخانە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "مەڕی من",
+      "propuesta": "سێڵفی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "مەڕی ئێمە",
+      "propuesta": "پاشا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "مەڕی گەورە",
+      "propuesta": "جۆگە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "ئەم بزنە",
+      "propuesta": "دار تووت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "بزنی من",
+      "propuesta": "بووکەڵە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "بزنی ئێمە",
+      "propuesta": "گوڵی سوور"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "بزنی گەورە",
+      "propuesta": "مارکەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "ئەم شێرە",
+      "propuesta": "ڕاوتەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "شێری من",
+      "propuesta": "ڕەگبی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "شێری ئێمە",
+      "propuesta": "مەلا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "شێری گەورە",
+      "propuesta": "کەبابی مریشک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "ئەم پڵنگە",
+      "propuesta": "ماسیی سالمۆن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "پڵنگی من",
+      "propuesta": "شۆربا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "پڵنگی ئێمە",
+      "propuesta": "تاوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "پڵنگی گەورە",
+      "propuesta": "تۆو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "ئەم مارە",
+      "propuesta": "قەماش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "ماری من",
+      "propuesta": "کڵاوی وەرزشی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "ماری ئێمە",
+      "propuesta": "قەیمە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "ماری گەورە",
+      "propuesta": "ژێردەریایی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "ئەم گورگە",
+      "propuesta": "پاڵەوان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "گورگی من",
+      "propuesta": "سەرف"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "گورگی ئێمە",
+      "propuesta": "سوشی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "گورگی گەورە",
+      "propuesta": "مێزی قاوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "ئەم منداڵە",
+      "propuesta": "تاکۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "منداڵی من",
+      "propuesta": "کیکی لەدایکبوون"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "منداڵی ئێمە",
+      "propuesta": "ئامبولانس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "منداڵی گەورە",
+      "propuesta": "تەلەفریک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "ئەم ژنە",
+      "propuesta": "گوریسی وشککردنەوەی جل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "ژنی من",
+      "propuesta": "تێنیس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "ژنی ئێمە",
+      "propuesta": "تەرمۆمێتەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "ژنی گەورە",
+      "propuesta": "گەنجینە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "ئەم پیاوە",
+      "propuesta": "ماسیی ساردین"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "پیاوی من",
+      "propuesta": "تاماتە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "پیاوی ئێمە",
+      "propuesta": "سۆدا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "پیاوی گەورە",
+      "propuesta": "ئۆملێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "ئەم تۆپە",
+      "propuesta": "قورباغە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "تۆپی من",
+      "propuesta": "بولدوزەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "تۆپی ئێمە",
+      "propuesta": "گەنم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "تۆپی گەورە",
+      "propuesta": "مێترۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "ئەم هەنارە",
+      "propuesta": "ترۆمپێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "هەناری من",
+      "propuesta": "ترێ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "هەناری ئێمە",
+      "propuesta": "گا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "هەناری گەورە",
+      "propuesta": "بەلەمی بادبان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "ئەم مۆزە",
+      "propuesta": "بالکۆن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "مۆزی من",
+      "propuesta": "کراسێکی ئاهەنگ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "مۆزی ئێمە",
+      "propuesta": "پزیشکی ئاژەڵان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "مۆزی گەورە",
+      "propuesta": "یاریی ڤیدیۆیی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "ئەم پڕتەقاڵە",
+      "propuesta": "ڤایۆلین"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "پڕتەقاڵی من",
+      "propuesta": "ئاگرکانی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "پڕتەقاڵی ئێمە",
+      "propuesta": "گێزەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "پڕتەقاڵی گەورە",
+      "propuesta": "کڵاش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ئەم خیارە",
+      "propuesta": "باخچەی ئاژەڵان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "خیاری من",
+      "propuesta": "هەڵۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "خیاری ئێمە",
+      "propuesta": "پاپۆش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "خیاری گەورە",
+      "propuesta": "ئاوی ترێ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "شاخ",
+      "propuesta": "گرد"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ئەو کتێبە",
+      "propuesta": "کاراتێ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "کتێبی تۆ",
+      "propuesta": "کراوات"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "کتێبی ئێوە",
+      "propuesta": "هێستر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "کتێبی بچووک",
+      "propuesta": "ئاڵۆڤێرا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "ئەو دەفتەرە",
+      "propuesta": "چا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "دەفتەری تۆ",
+      "propuesta": "سەندەڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "دەفتەری ئێوە",
+      "propuesta": "پەتوو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "دەفتەری بچووک",
+      "propuesta": "کەمەلیۆن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "ئەو قەڵەمە",
+      "propuesta": "دووربین"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "قەڵەمی تۆ",
+      "propuesta": "تراکتۆر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "قەڵەمی ئێوە",
+      "propuesta": "جاکێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "قەڵەمی بچووک",
+      "propuesta": "میگو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "ئەو کاغەزە",
+      "propuesta": "زەرافە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "کاغەزی تۆ",
+      "propuesta": "کەشتی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "کاغەزی ئێوە",
+      "propuesta": "لیمۆناد"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "کاغەزی بچووک",
+      "propuesta": "کرمی خاک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "ئەو مێزە",
+      "propuesta": "بەننا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "مێزی تۆ",
+      "propuesta": "کانی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "مێزی ئێوە",
+      "propuesta": "کۆشک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "مێزی بچووک",
+      "propuesta": "شیرینی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "ئەو کلیلە",
+      "propuesta": "بیسکویت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "کلیلی تۆ",
+      "propuesta": "بارانی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "کلیلی ئێوە",
+      "propuesta": "پیاسە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "کلیلی بچووک",
+      "propuesta": "مامزی باکوور"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "ئەو قوفڵە",
+      "propuesta": "شانۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "قوفڵی تۆ",
+      "propuesta": "بەندی پێڵاو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "قوفڵی ئێوە",
+      "propuesta": "سیمینار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "قوفڵی بچووک",
+      "propuesta": "تاکسی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "ئەو ماڵە",
+      "propuesta": "گارسۆن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "ماڵی تۆ",
+      "propuesta": "بادەم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "ماڵی ئێوە",
+      "propuesta": "هەلیکۆپتەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "ماڵی بچووک",
+      "propuesta": "قەنەفە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "ئەو ژوورە",
+      "propuesta": "فانتا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "ژووری تۆ",
+      "propuesta": "زانکۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "ژووری ئێوە",
+      "propuesta": "ڕۆمان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ژووری بچووک",
+      "propuesta": "قەفەسە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "ئەو تەختە",
+      "propuesta": "پرگار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "تەختی تۆ",
+      "propuesta": "فێستیڤاڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "تەختی ئێوە",
+      "propuesta": "دەستەی یاری"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "تەختی بچووک",
+      "propuesta": "کۆدی پین"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ئەو فەرشە",
+      "propuesta": "نامە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "فەرشی تۆ",
+      "propuesta": "پادری حەمام"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "فەرشی ئێوە",
+      "propuesta": "سەمبوسە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "فەرشی بچووک",
+      "propuesta": "ئەجێندا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "ئەو پەرداخە",
+      "propuesta": "چەتال"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "پەرداخی تۆ",
+      "propuesta": "تونێل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "پەرداخی ئێوە",
+      "propuesta": "هاوسەرگیری"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "پەرداخی بچووک",
+      "propuesta": "دۆلفین"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "ئەو قاپە",
+      "propuesta": "دەرمانساز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "قاپی تۆ",
+      "propuesta": "دەشت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "قاپی ئێوە",
+      "propuesta": "خەم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "قاپی بچووک",
+      "propuesta": "ئینسایکڵۆپیدیا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "ئەو مەنجەڵە",
+      "propuesta": "میدالیا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "مەنجەڵی تۆ",
+      "propuesta": "کلێچە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "مەنجەڵی ئێوە",
+      "propuesta": "دایناسۆر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "مەنجەڵی بچووک",
+      "propuesta": "ڕۆبۆت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "ئەو کەوچکە",
+      "propuesta": "بانەی خۆشۆردن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "کەوچکی تۆ",
+      "propuesta": "ئۆئەسیس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "کەوچکی ئێوە",
+      "propuesta": "خۆرگیراو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "کەوچکی بچووک",
+      "propuesta": "کوسە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "ئەو چەتالە",
+      "propuesta": "ماستاو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "چەتالی تۆ",
+      "propuesta": "کەمپینگ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "چەتالی ئێوە",
+      "propuesta": "جاڵجاڵۆک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "چەتالی بچووک",
+      "propuesta": "مێزی نانخواردن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "ئەو مێخە",
+      "propuesta": "کەوان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "مێخی تۆ",
+      "propuesta": "ماکارۆنی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "مێخی ئێوە",
+      "propuesta": "شوشە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "مێخی بچووک",
+      "propuesta": "سنۆبۆرد"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "ئەو چەکوشە",
+      "propuesta": "وێستگەی شەمەندەفەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "چەکوشی تۆ",
+      "propuesta": "هۆڵی وەرزش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "چەکوشی ئێوە",
+      "propuesta": "دۆڵابی کتێب"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "چەکوشی بچووک",
+      "propuesta": "ئەرکی ماڵەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ئەو سەتڵە",
+      "propuesta": "زۆمبی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "سەتڵی تۆ",
+      "propuesta": "نەخۆشخانە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "سەتڵی ئێوە",
+      "propuesta": "چایخانە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "سەتڵی بچووک",
+      "propuesta": "قەلەڕەش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "ئەو سندوقە",
+      "propuesta": "کاستەرد"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "سندوقی تۆ",
+      "propuesta": "زڕنا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "سندوقی ئێوە",
+      "propuesta": "نەخشە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "سندوقی بچووک",
+      "propuesta": "فیلمساز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ئەو مۆبایلە",
+      "propuesta": "توالێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "مۆبایلی تۆ",
+      "propuesta": "توت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "مۆبایلی ئێوە",
+      "propuesta": "مەراسیمی مردوو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "مۆبایلی بچووک",
+      "propuesta": "پیکاپ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ئەو کۆمپیوتەرە",
+      "propuesta": "تۆپی سەبەتە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "کۆمپیوتەری تۆ",
+      "propuesta": "مافین"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "کۆمپیوتەری ئێوە",
+      "propuesta": "مراوی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "کۆمپیوتەری بچووک",
+      "propuesta": "ماسیی زێڕین"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "ئەو تەلەفزیۆنە",
+      "propuesta": "چەقەڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "تەلەفزیۆنی تۆ",
+      "propuesta": "بریانی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "تەلەفزیۆنی ئێوە",
+      "propuesta": "پاڵپێوەنان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "تەلەفزیۆنی بچووک",
+      "propuesta": "بەستەنی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "ئەو کاتژمێرە",
+      "propuesta": "پێشکەشکردنی خەڵات"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "کاتژمێری تۆ",
+      "propuesta": "شەربەتی هەنار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "کاتژمێری ئێوە",
+      "propuesta": "بەفرەباران"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "کاتژمێری بچووک",
+      "propuesta": "شیلەنگ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "ئەو فانۆسە",
+      "propuesta": "مەلەخ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "فانۆسی تۆ",
+      "propuesta": "دەرزی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "فانۆسی ئێوە",
+      "propuesta": "تەمبوور"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "فانۆسی بچووک",
+      "propuesta": "هاتدۆگ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "ئەو زەنگە",
+      "propuesta": "کونافە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "زەنگی تۆ",
+      "propuesta": "فۆک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "زەنگی ئێوە",
+      "propuesta": "هاندبۆڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "زەنگی بچووک",
+      "propuesta": "مەگس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "ئەو دەرمانە",
+      "propuesta": "مایکرۆوەیڤ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "دەرمانی تۆ",
+      "propuesta": "تاقیگەی پزیشکی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "دەرمانی ئێوە",
+      "propuesta": "میوانخانە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "دەرمانی بچووک",
+      "propuesta": "باتری"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "ئەو کراسە",
+      "propuesta": "سکانەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "کراسی تۆ",
+      "propuesta": "نەعنا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "کراسی ئێوە",
+      "propuesta": "نیوەدوورگە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "کراسی بچووک",
+      "propuesta": "بەراز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "ئەو پانتۆڵە",
+      "propuesta": "مۆرتادێلا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "پانتۆڵی تۆ",
+      "propuesta": "جوتیار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "پانتۆڵی ئێوە",
+      "propuesta": "کەرگاو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "پانتۆڵی بچووک",
+      "propuesta": "تایکواندۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "ئەو جۆرابە",
+      "propuesta": "پارێزەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "جۆرابی تۆ",
+      "propuesta": "مانگۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "جۆرابی ئێوە",
+      "propuesta": "ناوەندی ئەستێرەناسی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "جۆرابی بچووک",
+      "propuesta": "فانۆس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "ئەو دەستکێشە",
+      "propuesta": "خۆکار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "دەستکێشی تۆ",
+      "propuesta": "قاپشۆر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "دەستکێشی ئێوە",
+      "propuesta": "کرە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "دەستکێشی بچووک",
+      "propuesta": "کفتار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "ئەو پاسە",
+      "propuesta": "شاعیر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "پاسی تۆ",
+      "propuesta": "سمۆرە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "پاسی ئێوە",
+      "propuesta": "پرتەقاڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "پاسی بچووک",
+      "propuesta": "ئاوی پرتەقاڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "ئەو شەمەندەفەرە",
+      "propuesta": "ڕەشەبا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "شەمەندەفەری تۆ",
+      "propuesta": "کۆتر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "شەمەندەفەری ئێوە",
+      "propuesta": "مێش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "شەمەندەفەری بچووک",
+      "propuesta": "ئێوارە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ئەو پاسکیلە",
+      "propuesta": "هەلو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "پاسکیلی تۆ",
+      "propuesta": "قیبلەنوما"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "پاسکیلی ئێوە",
+      "propuesta": "زەنبور"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "پاسکیلی بچووک",
+      "propuesta": "نەشتەرگەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "ئەو ئۆتۆمبێلە",
+      "propuesta": "سندوق"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "ئۆتۆمبێلی تۆ",
+      "propuesta": "پەرداخ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "ئۆتۆمبێلی ئێوە",
+      "propuesta": "شوتی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "ئۆتۆمبێلی بچووک",
+      "propuesta": "هارددیسک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "ئەو مۆتۆڕە",
+      "propuesta": "فرۆشگای جل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "مۆتۆڕی تۆ",
+      "propuesta": "تۆمارکەری دەنگ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "مۆتۆڕی ئێوە",
+      "propuesta": "تەلیسکۆپ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "مۆتۆڕی بچووک",
+      "propuesta": "شیرە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ئەو بازاڕە",
+      "propuesta": "جانتای گەشت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "بازاڕی تۆ",
+      "propuesta": "کاپوچینۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "بازاڕی ئێوە",
+      "propuesta": "پێڵاوی چەرخدار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "بازاڕی بچووک",
+      "propuesta": "ڕێچکە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "ئەو دوکانە",
+      "propuesta": "کەنە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "دوکانی تۆ",
+      "propuesta": "گوێگری بێتەل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "دوکانی ئێوە",
+      "propuesta": "کوندەپەپوو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "دوکانی بچووک",
+      "propuesta": "گالێری"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "ئەو پارکە",
+      "propuesta": "مندەلینا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "پارکی تۆ",
+      "propuesta": "نوقمبوون"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "پارکی ئێوە",
+      "propuesta": "ڕۆکێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "پارکی بچووک",
+      "propuesta": "جەژنی ڕەمەزان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "ئەو باخە",
+      "propuesta": "فریزەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "باخی تۆ",
+      "propuesta": "گرد و خۆڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "باخی ئێوە",
+      "propuesta": "زریان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "باخی بچووک",
+      "propuesta": "دەریاچە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "ئەو شارە",
+      "propuesta": "گۆرانیی فۆلکلۆر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "شاری تۆ",
+      "propuesta": "تابلێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "شاری ئێوە",
+      "propuesta": "بۆقەڵەمون"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "شاری بچووک",
+      "propuesta": "تەشریب"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "ئەو گوندە",
+      "propuesta": "دار زەیتوون"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "گوندی تۆ",
+      "propuesta": "توستەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "گوندی ئێوە",
+      "propuesta": "شیرینیفرۆشی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "گوندی بچووک",
+      "propuesta": "شیرینیپەز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "ئەو ڕووبارە",
+      "propuesta": "پەنگوین"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ڕووباری تۆ",
+      "propuesta": "پرۆجێکتەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ڕووباری ئێوە",
+      "propuesta": "شۆرت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ڕووباری بچووک",
+      "propuesta": "گۆماو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "ئەو شاخە",
+      "propuesta": "باخچەی میوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "شاخی تۆ",
+      "propuesta": "شلغم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "شاخی ئێوە",
+      "propuesta": "ئەڵقە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "شاخی بچووک",
+      "propuesta": "کەرفس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "ئەو دارە",
+      "propuesta": "بڵاوکەرەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "داری تۆ",
+      "propuesta": "شوان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "داری ئێوە",
+      "propuesta": "ماسیی سیامی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "داری بچووک",
+      "propuesta": "ئۆرگ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "ئەو گوڵە",
+      "propuesta": "قوڵنگ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "گوڵی تۆ",
+      "propuesta": "دار بەڕوو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "گوڵی ئێوە",
+      "propuesta": "پەیکەرساز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "گوڵی بچووک",
+      "propuesta": "گەشتیار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "ئەو بەردە",
+      "propuesta": "تەباشیر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "بەردی تۆ",
+      "propuesta": "لازانیا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "بەردی ئێوە",
+      "propuesta": "کۆمێت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "بەردی بچووک",
+      "propuesta": "ئەناناس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "ئەو هەورە",
+      "propuesta": "مەلەوانگە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "هەوری تۆ",
+      "propuesta": "شەقام"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "هەوری ئێوە",
+      "propuesta": "ئاسایش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "هەوری بچووک",
+      "propuesta": "کێڵگە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "ئەو کەلەمە",
+      "propuesta": "قوتابی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "کەلەمی تۆ",
+      "propuesta": "ئەسانسۆر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "کەلەمی ئێوە",
+      "propuesta": "لنگەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "کەلەمی بچووک",
+      "propuesta": "سوسک"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ئەو ئەسپە",
+      "propuesta": "دەفر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ئەسپی تۆ",
+      "propuesta": "ملوانکە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "ئەسپی ئێوە",
+      "propuesta": "ترشی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "ئەسپی بچووک",
+      "propuesta": "لق"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "ئەو سەگە",
+      "propuesta": "کیبۆرد"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "سەگی تۆ",
+      "propuesta": "کاتژمێری نانخواردن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "سەگی ئێوە",
+      "propuesta": "خشتەی لێکدان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "سەگی بچووک",
+      "propuesta": "تایمەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "ئەو مەڕە",
+      "propuesta": "قاوەخانە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "مەڕی تۆ",
+      "propuesta": "وێنەی گرووپی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "مەڕی ئێوە",
+      "propuesta": "سەرۆککۆمار"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "مەڕی بچووک",
+      "propuesta": "چاڵی ئاو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "ئەو بزنە",
+      "propuesta": "دار هەنجیر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "بزنی تۆ",
+      "propuesta": "مانکین"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "بزنی ئێوە",
+      "propuesta": "نێرگس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "بزنی بچووک",
+      "propuesta": "هایلایتەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ئەو شێرە",
+      "propuesta": "مۆدێم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "شێری تۆ",
+      "propuesta": "فوتبۆڵی ئەمریکی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "شێری ئێوە",
+      "propuesta": "قەشە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "شێری بچووک",
+      "propuesta": "کەبابی گۆشت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "ئەو پڵنگە",
+      "propuesta": "ماسیی توونا"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "پڵنگی تۆ",
+      "propuesta": "شڵە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "پڵنگی ئێوە",
+      "propuesta": "قازان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "پڵنگی بچووک",
+      "propuesta": "شیتڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "ئەو مارە",
+      "propuesta": "چەرمی دەستکرد"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "ماری تۆ",
+      "propuesta": "کڵاوی پشمی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "ماری ئێوە",
+      "propuesta": "کەفتە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "ماری بچووک",
+      "propuesta": "کەشتیی گەشتیاری"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ئەو گورگە",
+      "propuesta": "دژەپاڵەوان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "گورگی تۆ",
+      "propuesta": "قایقڕانی بە بادبان"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "گورگی ئێوە",
+      "propuesta": "ساشیمی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "گورگی بچووک",
+      "propuesta": "مێزی تەنیشت تەخت"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "ئەو منداڵە",
+      "propuesta": "بوریتۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "منداڵی تۆ",
+      "propuesta": "پایی سێو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "منداڵی ئێوە",
+      "propuesta": "ئۆتۆمبێلی ئاگرکوژێنەوە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "منداڵی بچووک",
+      "propuesta": "ڕێڕەوی شاخ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "ئەو ژنە",
+      "propuesta": "هەڵواسەری جل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ژنی تۆ",
+      "propuesta": "پادڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "ژنی ئێوە",
+      "propuesta": "بارۆمێتەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "ژنی بچووک",
+      "propuesta": "زێڕ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ئەو پیاوە",
+      "propuesta": "ماسیی ماکرێل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "پیاوی تۆ",
+      "propuesta": "بیبەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "پیاوی ئێوە",
+      "propuesta": "شەربەتی زەنجەفیل"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "پیاوی بچووک",
+      "propuesta": "هێلکەی کوڵاو"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "ئەو تۆپە",
+      "propuesta": "کێسەڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "تۆپی تۆ",
+      "propuesta": "ئێکسکاڤاتەر"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "تۆپی ئێوە",
+      "propuesta": "جۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "تۆپی بچووک",
+      "propuesta": "تراموای"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "ئەو هەنارە",
+      "propuesta": "ساکسۆفۆن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "هەناری تۆ",
+      "propuesta": "گێلاس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "هەناری ئێوە",
+      "propuesta": "گامێش"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "هەناری بچووک",
+      "propuesta": "کەنۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "ئەو مۆزە",
+      "propuesta": "تەراس"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "مۆزی تۆ",
+      "propuesta": "دامەن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "مۆزی ئێوە",
+      "propuesta": "جراح"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "مۆزی بچووک",
+      "propuesta": "یاریی سەر مێز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ئەو پڕتەقاڵە",
+      "propuesta": "چەلۆ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "پڕتەقاڵی تۆ",
+      "propuesta": "کانیی گەرم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "پڕتەقاڵی ئێوە",
+      "propuesta": "کولەکە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "پڕتەقاڵی بچووک",
+      "propuesta": "پێڵاوی وەرزشی"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "ئەو خیارە",
+      "propuesta": "ئەکواریۆم"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "خیاری تۆ",
+      "propuesta": "باز"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "خیاری ئێوە",
+      "propuesta": "پێڵاوی باران"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "خیاری بچووک",
+      "propuesta": "شەیک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "ئەم کتێبە",
+      "propuesta": "بۆکس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "کتێبی من",
+      "propuesta": "ملپێچ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "کتێبی ئێمە",
+      "propuesta": "کەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "کتێبی گەورە",
+      "propuesta": "کاکتۆس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "ئەم دەفتەرە",
+      "propuesta": "قاوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "دەفتەری من",
+      "propuesta": "بوت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "دەفتەری ئێمە",
+      "propuesta": "بالیف"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "دەفتەری گەورە",
+      "propuesta": "مارمولک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "ئەم قەڵەمە",
+      "propuesta": "کامێرا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "قەڵەمی من",
+      "propuesta": "کامیۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "قەڵەمی ئێمە",
+      "propuesta": "تی‌شێرت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "قەڵەمی گەورە",
+      "propuesta": "ماسی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "ئەم کاغەزە",
+      "propuesta": "فیل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "کاغەزی من",
+      "propuesta": "بەلەم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "کاغەزی ئێمە",
+      "propuesta": "شەربەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "کاغەزی گەورە",
+      "propuesta": "حلزون"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "ئەم مێزە",
+      "propuesta": "دارتاش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "مێزی من",
+      "propuesta": "ئاوشار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "مێزی ئێمە",
+      "propuesta": "قەڵا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "مێزی گەورە",
+      "propuesta": "چۆکلێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "ئەم کلیلە",
+      "propuesta": "کیک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "کلیلی من",
+      "propuesta": "چەتر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "کلیلی ئێمە",
+      "propuesta": "ڕاکردن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "کلیلی گەورە",
+      "propuesta": "ئاسک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "ئەم قوفڵە",
+      "propuesta": "سینەما"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "قوفڵی من",
+      "propuesta": "قایش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "قوفڵی ئێمە",
+      "propuesta": "وانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "قوفڵی گەورە",
+      "propuesta": "مۆتۆرسکیل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "ئەم ماڵە",
+      "propuesta": "چێشتلێنەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "ماڵی من",
+      "propuesta": "گوێز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "ماڵی ئێمە",
+      "propuesta": "فڕۆکە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "ماڵی گەورە",
+      "propuesta": "کورسیی فۆتێل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "ئەم ژوورە",
+      "propuesta": "کۆکا کۆلا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "ژووری من",
+      "propuesta": "قوتابخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "ژووری ئێمە",
+      "propuesta": "گۆڤار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "ژووری گەورە",
+      "propuesta": "دۆڵاب"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "ئەم تەختە",
+      "propuesta": "خەتکێش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "تەختی من",
+      "propuesta": "کۆنسێرت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "تەختی ئێمە",
+      "propuesta": "پلەیستەیشن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "تەختی گەورە",
+      "propuesta": "وشەی نهێنی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ئەم فەرشە",
+      "propuesta": "ئیمەیڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "فەرشی من",
+      "propuesta": "پەردەی دوش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "فەرشی ئێمە",
+      "propuesta": "کوبە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "فەرشی گەورە",
+      "propuesta": "ڕۆژژمێر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "ئەم پەرداخە",
+      "propuesta": "کەوچک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "پەرداخی من",
+      "propuesta": "ئەشکەوت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "پەرداخی ئێمە",
+      "propuesta": "جەژنی لەدایکبوون"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "پەرداخی گەورە",
+      "propuesta": "نەهەنگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "ئەم قاپە",
+      "propuesta": "ددانساز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "قاپی من",
+      "propuesta": "بیابان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "قاپی ئێمە",
+      "propuesta": "خۆشحاڵی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "قاپی گەورە",
+      "propuesta": "فەرهەنگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "ئەم مەنجەڵە",
+      "propuesta": "بڕوانامە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "مەنجەڵی من",
+      "propuesta": "دۆنات"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "مەنجەڵی ئێمە",
+      "propuesta": "ئەژدیها"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "مەنجەڵی گەورە",
+      "propuesta": "درۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "ئەم کەوچکە",
+      "propuesta": "دوش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "کەوچکی من",
+      "propuesta": "گردی لم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "کەوچکی ئێمە",
+      "propuesta": "مانگگیراو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "کەوچکی گەورە",
+      "propuesta": "کرۆکۆدیل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "ئەم چەتالە",
+      "propuesta": "زەڵاتە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "چەتالی من",
+      "propuesta": "شاخەوانی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "چەتالی ئێمە",
+      "propuesta": "دووپشک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "چەتالی گەورە",
+      "propuesta": "مێزی نووسین"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "ئەم مێخە",
+      "propuesta": "شمشێر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "مێخی من",
+      "propuesta": "سپاکێتی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "مێخی ئێمە",
+      "propuesta": "ئاوێنە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "مێخی گەورە",
+      "propuesta": "سکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "ئەم چەکوشە",
+      "propuesta": "فڕۆکەخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "چەکوشی من",
+      "propuesta": "یاریگا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "چەکوشی ئێمە",
+      "propuesta": "ڕەفە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "چەکوشی گەورە",
+      "propuesta": "تاقیکردنەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "ئەم سەتڵە",
+      "propuesta": "ڕۆح"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "سەتڵی من",
+      "propuesta": "دەرمانخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "سەتڵی ئێمە",
+      "propuesta": "پێشانگا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "سەتڵی گەورە",
+      "propuesta": "توتی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "ئەم سندوقە",
+      "propuesta": "محەلەبی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "سندوقی من",
+      "propuesta": "شمشاڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "سندوقی ئێمە",
+      "propuesta": "وێنە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "سندوقی گەورە",
+      "propuesta": "وێنەگر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "ئەم مۆبایلە",
+      "propuesta": "دەستشۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "مۆبایلی من",
+      "propuesta": "توت فرەنگی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "مۆبایلی ئێمە",
+      "propuesta": "پرسە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "مۆبایلی گەورە",
+      "propuesta": "ڤان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ئەم کۆمپیوتەرە",
+      "propuesta": "تۆپی پێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "کۆمپیوتەری من",
+      "propuesta": "کولێرە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "کۆمپیوتەری ئێمە",
+      "propuesta": "مریشک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "کۆمپیوتەری گەورە",
+      "propuesta": "ماسیی کارپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ئەم تەلەفزیۆنە",
+      "propuesta": "ڕێوی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "تەلەفزیۆنی من",
+      "propuesta": "دۆڵمە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "تەلەفزیۆنی ئێمە",
+      "propuesta": "سکوات"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "تەلەفزیۆنی گەورە",
+      "propuesta": "بەستەڵەک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "ئەم کاتژمێرە",
+      "propuesta": "دەرچوون لە زانکۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "کاتژمێری من",
+      "propuesta": "دۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "کاتژمێری ئێمە",
+      "propuesta": "تەرزە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "کاتژمێری گەورە",
+      "propuesta": "شیرەی ئاو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "ئەم فانۆسە",
+      "propuesta": "کرم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "فانۆسی من",
+      "propuesta": "چەرخەی دروومان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "فانۆسی ئێمە",
+      "propuesta": "گیتار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "فانۆسی گەورە",
+      "propuesta": "هەمبەرگەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "ئەم زەنگە",
+      "propuesta": "باقلەوا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "زەنگی من",
+      "propuesta": "ورچ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "زەنگی ئێمە",
+      "propuesta": "ڤۆلیبۆڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "زەنگی گەورە",
+      "propuesta": "مێروولە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "ئەم دەرمانە",
+      "propuesta": "فڕن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "دەرمانی من",
+      "propuesta": "کلینیک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "دەرمانی ئێمە",
+      "propuesta": "هۆتێل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "دەرمانی گەورە",
+      "propuesta": "موگناتیس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "ئەم کراسە",
+      "propuesta": "پرینتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "کراسی من",
+      "propuesta": "گوڵەبابوونە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "کراسی ئێمە",
+      "propuesta": "دوورگە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "کراسی گەورە",
+      "propuesta": "بەرازی کێوی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "ئەم پانتۆڵە",
+      "propuesta": "سۆسیس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "پانتۆڵی من",
+      "propuesta": "باخەوان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "پانتۆڵی ئێمە",
+      "propuesta": "گۆرخر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "پانتۆڵی گەورە",
+      "propuesta": "جودۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "ئەم جۆرابە",
+      "propuesta": "دادوەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "جۆرابی من",
+      "propuesta": "کیوی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "جۆرابی ئێمە",
+      "propuesta": "تاقیگە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "جۆرابی گەورە",
+      "propuesta": "چرای کارەبایی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "ئەم دەستکێشە",
+      "propuesta": "قەڵەمی ڕەصاص"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "دەستکێشی من",
+      "propuesta": "جلشۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "دەستکێشی ئێمە",
+      "propuesta": "قەیمەق"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "دەستکێشی گەورە",
+      "propuesta": "یۆز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "ئەم پاسە",
+      "propuesta": "نووسەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "پاسی من",
+      "propuesta": "کەروێشک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "پاسی ئێمە",
+      "propuesta": "لیمۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "پاسی گەورە",
+      "propuesta": "ئاوی لیمۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "ئەم شەمەندەفەرە",
+      "propuesta": "بروسکە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "شەمەندەفەری من",
+      "propuesta": "قەناری"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "شەمەندەفەری ئێمە",
+      "propuesta": "پەپوولە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "شەمەندەفەری گەورە",
+      "propuesta": "بەیان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "ئەم پاسکیلە",
+      "propuesta": "هەرمێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "پاسکیلی من",
+      "propuesta": "نەخشەی جغرافی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "پاسکیلی ئێمە",
+      "propuesta": "هەنگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "پاسکیلی گەورە",
+      "propuesta": "پەرستار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "ئەم ئۆتۆمبێلە",
+      "propuesta": "سەتڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "ئۆتۆمبێلی من",
+      "propuesta": "قاپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "ئۆتۆمبێلی ئێمە",
+      "propuesta": "خەربەزە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "ئۆتۆمبێلی گەورە",
+      "propuesta": "فلاش میمۆری"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "ئەم مۆتۆڕە",
+      "propuesta": "سوپەرمارکێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "مۆتۆڕی من",
+      "propuesta": "مایکرۆفۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "مۆتۆڕی ئێمە",
+      "propuesta": "مایکرۆسکۆپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "مۆتۆڕی گەورە",
+      "propuesta": "مربا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "ئەم بازاڕە",
+      "propuesta": "جانتای پشت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "بازاڕی من",
+      "propuesta": "قاوەی تورکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "بازاڕی ئێمە",
+      "propuesta": "سکەیتبۆرد"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "بازاڕی گەورە",
+      "propuesta": "دۆڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "ئەم دوکانە",
+      "propuesta": "مێشەکول"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "دوکانی من",
+      "propuesta": "کاتژمێری زیرەک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "دوکانی ئێمە",
+      "propuesta": "شەمشەمەکوێرە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "دوکانی گەورە",
+      "propuesta": "مۆزەخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "ئەم پارکە",
+      "propuesta": "نارنج"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "پارکی من",
+      "propuesta": "مەلەوانی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "پارکی ئێمە",
+      "propuesta": "مانگی دەستکرد"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "پارکی گەورە",
+      "propuesta": "نەورۆز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "ئەم باخە",
+      "propuesta": "سەلاجە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "باخی من",
+      "propuesta": "تەم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "باخی ئێمە",
+      "propuesta": "با"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "باخی گەورە",
+      "propuesta": "زەریا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "ئەم شارە",
+      "propuesta": "ئۆپێرا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "شاری من",
+      "propuesta": "لاپتۆپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "شاری ئێمە",
+      "propuesta": "کەڵەشێر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "شاری گەورە",
+      "propuesta": "کەباب"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "ئەم گوندە",
+      "propuesta": "دار خورما"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "گوندی من",
+      "propuesta": "تەندور"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "گوندی ئێمە",
+      "propuesta": "نانەواخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "گوندی گەورە",
+      "propuesta": "نانەوا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "ئەم ڕووبارە",
+      "propuesta": "پاندە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ڕووباری من",
+      "propuesta": "مۆنیتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "ڕووباری ئێمە",
+      "propuesta": "پانتۆڵی جین"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "ڕووباری گەورە",
+      "propuesta": "بەنداوی ئاو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "ئەم شاخە",
+      "propuesta": "باخچەی گوڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "شاخی من",
+      "propuesta": "پەتاتە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "شاخی ئێمە",
+      "propuesta": "گوارە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "شاخی گەورە",
+      "propuesta": "خیار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "ئەم دارە",
+      "propuesta": "ڕۆژنامەنووس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "داری من",
+      "propuesta": "سەگوان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "داری ئێمە",
+      "propuesta": "ماسیی گۆپی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "داری گەورە",
+      "propuesta": "پیانۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "ئەم گوڵە",
+      "propuesta": "قازی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "گوڵی من",
+      "propuesta": "دار سنەوبەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "گوڵی ئێمە",
+      "propuesta": "وێنەکێش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "گوڵی گەورە",
+      "propuesta": "دەریاوان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "ئەم بەردە",
+      "propuesta": "تەختەنووس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "بەردی من",
+      "propuesta": "پیتزا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "بەردی ئێمە",
+      "propuesta": "هەسارە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "بەردی گەورە",
+      "propuesta": "مۆز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "ئەم هەورە",
+      "propuesta": "کەناراو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "هەوری من",
+      "propuesta": "گۆڕەپان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "هەوری ئێمە",
+      "propuesta": "پۆلیس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "هەوری گەورە",
+      "propuesta": "لێڕەوار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "ئەم کەلەمە",
+      "propuesta": "مامۆستا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "کەلەمی من",
+      "propuesta": "دەروازە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "کەلەمی ئێمە",
+      "propuesta": "بەندەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "کەلەمی گەورە",
+      "propuesta": "پیسە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "ئەم ئەسپە",
+      "propuesta": "مەنجەڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ئەسپی من",
+      "propuesta": "بازنبەند"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "ئەسپی ئێمە",
+      "propuesta": "زەیتوون"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "ئەسپی گەورە",
+      "propuesta": "ڕەگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "ئەم سەگە",
+      "propuesta": "ماوس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "سەگی من",
+      "propuesta": "پشوو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "سەگی ئێمە",
+      "propuesta": "ئامێری هەژمارکردن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "سەگی گەورە",
+      "propuesta": "کرۆنۆمێتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "ئەم مەڕە",
+      "propuesta": "چێشتخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "مەڕی من",
+      "propuesta": "سێڵفی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "مەڕی ئێمە",
+      "propuesta": "پاشا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "مەڕی گەورە",
+      "propuesta": "جۆگە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "ئەم بزنە",
+      "propuesta": "دار تووت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "بزنی من",
+      "propuesta": "بووکەڵە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "بزنی ئێمە",
+      "propuesta": "گوڵی سوور"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "بزنی گەورە",
+      "propuesta": "مارکەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "ئەم شێرە",
+      "propuesta": "ڕاوتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "شێری من",
+      "propuesta": "ڕەگبی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "شێری ئێمە",
+      "propuesta": "مەلا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "شێری گەورە",
+      "propuesta": "کەبابی مریشک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "ئەم پڵنگە",
+      "propuesta": "ماسیی سالمۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "پڵنگی من",
+      "propuesta": "شۆربا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "پڵنگی ئێمە",
+      "propuesta": "تاوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "پڵنگی گەورە",
+      "propuesta": "تۆو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "ئەم مارە",
+      "propuesta": "قەماش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "ماری من",
+      "propuesta": "کڵاوی وەرزشی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "ماری ئێمە",
+      "propuesta": "قەیمە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "ماری گەورە",
+      "propuesta": "ژێردەریایی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "ئەم گورگە",
+      "propuesta": "پاڵەوان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "گورگی من",
+      "propuesta": "سەرف"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "گورگی ئێمە",
+      "propuesta": "سوشی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "گورگی گەورە",
+      "propuesta": "مێزی قاوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "ئەم منداڵە",
+      "propuesta": "تاکۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "منداڵی من",
+      "propuesta": "کیکی لەدایکبوون"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "منداڵی ئێمە",
+      "propuesta": "ئامبولانس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "منداڵی گەورە",
+      "propuesta": "تەلەفریک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "ئەم ژنە",
+      "propuesta": "گوریسی وشککردنەوەی جل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "ژنی من",
+      "propuesta": "تێنیس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "ژنی ئێمە",
+      "propuesta": "تەرمۆمێتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "ژنی گەورە",
+      "propuesta": "گەنجینە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "ئەم پیاوە",
+      "propuesta": "ماسیی ساردین"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "پیاوی من",
+      "propuesta": "تاماتە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "پیاوی ئێمە",
+      "propuesta": "سۆدا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "پیاوی گەورە",
+      "propuesta": "ئۆملێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "ئەم تۆپە",
+      "propuesta": "قورباغە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "تۆپی من",
+      "propuesta": "بولدوزەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "تۆپی ئێمە",
+      "propuesta": "گەنم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "تۆپی گەورە",
+      "propuesta": "مێترۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "ئەم هەنارە",
+      "propuesta": "ترۆمپێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "هەناری من",
+      "propuesta": "ترێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "هەناری ئێمە",
+      "propuesta": "گا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "هەناری گەورە",
+      "propuesta": "بەلەمی بادبان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "ئەم مۆزە",
+      "propuesta": "بالکۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "مۆزی من",
+      "propuesta": "کراسێکی ئاهەنگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "مۆزی ئێمە",
+      "propuesta": "پزیشکی ئاژەڵان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "مۆزی گەورە",
+      "propuesta": "یاریی ڤیدیۆیی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "ئەم پڕتەقاڵە",
+      "propuesta": "ڤایۆلین"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "پڕتەقاڵی من",
+      "propuesta": "ئاگرکانی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "پڕتەقاڵی ئێمە",
+      "propuesta": "گێزەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "پڕتەقاڵی گەورە",
+      "propuesta": "کڵاش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ئەم خیارە",
+      "propuesta": "باخچەی ئاژەڵان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "خیاری من",
+      "propuesta": "هەڵۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "خیاری ئێمە",
+      "propuesta": "پاپۆش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "خیاری گەورە",
+      "propuesta": "ئاوی ترێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "شاخ",
+      "propuesta": "گرد"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ئەو کتێبە",
+      "propuesta": "کاراتێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "کتێبی تۆ",
+      "propuesta": "کراوات"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "کتێبی ئێوە",
+      "propuesta": "هێستر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "کتێبی بچووک",
+      "propuesta": "ئاڵۆڤێرا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "ئەو دەفتەرە",
+      "propuesta": "چا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "دەفتەری تۆ",
+      "propuesta": "سەندەڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "دەفتەری ئێوە",
+      "propuesta": "پەتوو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "دەفتەری بچووک",
+      "propuesta": "کەمەلیۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "ئەو قەڵەمە",
+      "propuesta": "دووربین"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "قەڵەمی تۆ",
+      "propuesta": "تراکتۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "قەڵەمی ئێوە",
+      "propuesta": "جاکێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "قەڵەمی بچووک",
+      "propuesta": "میگو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "ئەو کاغەزە",
+      "propuesta": "زەرافە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "کاغەزی تۆ",
+      "propuesta": "کەشتی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "کاغەزی ئێوە",
+      "propuesta": "لیمۆناد"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "کاغەزی بچووک",
+      "propuesta": "کرمی خاک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "ئەو مێزە",
+      "propuesta": "بەننا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "مێزی تۆ",
+      "propuesta": "کانی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "مێزی ئێوە",
+      "propuesta": "کۆشک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "مێزی بچووک",
+      "propuesta": "شیرینی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "ئەو کلیلە",
+      "propuesta": "بیسکویت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "کلیلی تۆ",
+      "propuesta": "بارانی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "کلیلی ئێوە",
+      "propuesta": "پیاسە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "کلیلی بچووک",
+      "propuesta": "مامزی باکوور"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "ئەو قوفڵە",
+      "propuesta": "شانۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "قوفڵی تۆ",
+      "propuesta": "بەندی پێڵاو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "قوفڵی ئێوە",
+      "propuesta": "سیمینار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "قوفڵی بچووک",
+      "propuesta": "تاکسی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "ئەو ماڵە",
+      "propuesta": "گارسۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "ماڵی تۆ",
+      "propuesta": "بادەم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "ماڵی ئێوە",
+      "propuesta": "هەلیکۆپتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "ماڵی بچووک",
+      "propuesta": "قەنەفە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "ئەو ژوورە",
+      "propuesta": "فانتا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "ژووری تۆ",
+      "propuesta": "زانکۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "ژووری ئێوە",
+      "propuesta": "ڕۆمان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ژووری بچووک",
+      "propuesta": "قەفەسە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "ئەو تەختە",
+      "propuesta": "پرگار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "تەختی تۆ",
+      "propuesta": "فێستیڤاڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "تەختی ئێوە",
+      "propuesta": "دەستەی یاری"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "تەختی بچووک",
+      "propuesta": "کۆدی پین"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ئەو فەرشە",
+      "propuesta": "نامە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "فەرشی تۆ",
+      "propuesta": "پادری حەمام"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "فەرشی ئێوە",
+      "propuesta": "سەمبوسە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "فەرشی بچووک",
+      "propuesta": "ئەجێندا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "ئەو پەرداخە",
+      "propuesta": "چەتال"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "پەرداخی تۆ",
+      "propuesta": "تونێل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "پەرداخی ئێوە",
+      "propuesta": "هاوسەرگیری"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "پەرداخی بچووک",
+      "propuesta": "دۆلفین"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "ئەو قاپە",
+      "propuesta": "دەرمانساز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "قاپی تۆ",
+      "propuesta": "دەشت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "قاپی ئێوە",
+      "propuesta": "خەم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "قاپی بچووک",
+      "propuesta": "ئینسایکڵۆپیدیا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "ئەو مەنجەڵە",
+      "propuesta": "میدالیا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "مەنجەڵی تۆ",
+      "propuesta": "کلێچە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "مەنجەڵی ئێوە",
+      "propuesta": "دایناسۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "مەنجەڵی بچووک",
+      "propuesta": "ڕۆبۆت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "ئەو کەوچکە",
+      "propuesta": "بانەی خۆشۆردن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "کەوچکی تۆ",
+      "propuesta": "ئۆئەسیس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "کەوچکی ئێوە",
+      "propuesta": "خۆرگیراو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "کەوچکی بچووک",
+      "propuesta": "کوسە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "ئەو چەتالە",
+      "propuesta": "ماستاو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "چەتالی تۆ",
+      "propuesta": "کەمپینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "چەتالی ئێوە",
+      "propuesta": "جاڵجاڵۆک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "چەتالی بچووک",
+      "propuesta": "مێزی نانخواردن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "ئەو مێخە",
+      "propuesta": "کەوان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "مێخی تۆ",
+      "propuesta": "ماکارۆنی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "مێخی ئێوە",
+      "propuesta": "شوشە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "مێخی بچووک",
+      "propuesta": "سنۆبۆرد"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "ئەو چەکوشە",
+      "propuesta": "وێستگەی شەمەندەفەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "چەکوشی تۆ",
+      "propuesta": "هۆڵی وەرزش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "چەکوشی ئێوە",
+      "propuesta": "دۆڵابی کتێب"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "چەکوشی بچووک",
+      "propuesta": "ئەرکی ماڵەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ئەو سەتڵە",
+      "propuesta": "زۆمبی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "سەتڵی تۆ",
+      "propuesta": "نەخۆشخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "سەتڵی ئێوە",
+      "propuesta": "چایخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "سەتڵی بچووک",
+      "propuesta": "قەلەڕەش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "ئەو سندوقە",
+      "propuesta": "کاستەرد"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "سندوقی تۆ",
+      "propuesta": "زڕنا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "سندوقی ئێوە",
+      "propuesta": "نەخشە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "سندوقی بچووک",
+      "propuesta": "فیلمساز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ئەو مۆبایلە",
+      "propuesta": "توالێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "مۆبایلی تۆ",
+      "propuesta": "توت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "مۆبایلی ئێوە",
+      "propuesta": "مەراسیمی مردوو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "مۆبایلی بچووک",
+      "propuesta": "پیکاپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ئەو کۆمپیوتەرە",
+      "propuesta": "تۆپی سەبەتە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "کۆمپیوتەری تۆ",
+      "propuesta": "مافین"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "کۆمپیوتەری ئێوە",
+      "propuesta": "مراوی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "کۆمپیوتەری بچووک",
+      "propuesta": "ماسیی زێڕین"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "ئەو تەلەفزیۆنە",
+      "propuesta": "چەقەڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "تەلەفزیۆنی تۆ",
+      "propuesta": "بریانی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "تەلەفزیۆنی ئێوە",
+      "propuesta": "پاڵپێوەنان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "تەلەفزیۆنی بچووک",
+      "propuesta": "بەستەنی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "ئەو کاتژمێرە",
+      "propuesta": "پێشکەشکردنی خەڵات"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "کاتژمێری تۆ",
+      "propuesta": "شەربەتی هەنار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "کاتژمێری ئێوە",
+      "propuesta": "بەفرەباران"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "کاتژمێری بچووک",
+      "propuesta": "شیلەنگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "ئەو فانۆسە",
+      "propuesta": "مەلەخ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "فانۆسی تۆ",
+      "propuesta": "دەرزی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "فانۆسی ئێوە",
+      "propuesta": "تەمبوور"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "فانۆسی بچووک",
+      "propuesta": "هاتدۆگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "ئەو زەنگە",
+      "propuesta": "کونافە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "زەنگی تۆ",
+      "propuesta": "فۆک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "زەنگی ئێوە",
+      "propuesta": "هاندبۆڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "زەنگی بچووک",
+      "propuesta": "مەگس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "ئەو دەرمانە",
+      "propuesta": "مایکرۆوەیڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "دەرمانی تۆ",
+      "propuesta": "تاقیگەی پزیشکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "دەرمانی ئێوە",
+      "propuesta": "میوانخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "دەرمانی بچووک",
+      "propuesta": "باتری"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "ئەو کراسە",
+      "propuesta": "سکانەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "کراسی تۆ",
+      "propuesta": "نەعنا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "کراسی ئێوە",
+      "propuesta": "نیوەدوورگە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "کراسی بچووک",
+      "propuesta": "بەراز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "ئەو پانتۆڵە",
+      "propuesta": "مۆرتادێلا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "پانتۆڵی تۆ",
+      "propuesta": "جوتیار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "پانتۆڵی ئێوە",
+      "propuesta": "کەرگاو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "پانتۆڵی بچووک",
+      "propuesta": "تایکواندۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "ئەو جۆرابە",
+      "propuesta": "پارێزەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "جۆرابی تۆ",
+      "propuesta": "مانگۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "جۆرابی ئێوە",
+      "propuesta": "ناوەندی ئەستێرەناسی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "جۆرابی بچووک",
+      "propuesta": "فانۆس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "ئەو دەستکێشە",
+      "propuesta": "خۆکار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "دەستکێشی تۆ",
+      "propuesta": "قاپشۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "دەستکێشی ئێوە",
+      "propuesta": "کرە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "دەستکێشی بچووک",
+      "propuesta": "کفتار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "ئەو پاسە",
+      "propuesta": "شاعیر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "پاسی تۆ",
+      "propuesta": "سمۆرە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "پاسی ئێوە",
+      "propuesta": "پرتەقاڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "پاسی بچووک",
+      "propuesta": "ئاوی پرتەقاڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "ئەو شەمەندەفەرە",
+      "propuesta": "ڕەشەبا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "شەمەندەفەری تۆ",
+      "propuesta": "کۆتر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "شەمەندەفەری ئێوە",
+      "propuesta": "مێش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "شەمەندەفەری بچووک",
+      "propuesta": "ئێوارە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ئەو پاسکیلە",
+      "propuesta": "هەلو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "پاسکیلی تۆ",
+      "propuesta": "قیبلەنوما"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "پاسکیلی ئێوە",
+      "propuesta": "زەنبور"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "پاسکیلی بچووک",
+      "propuesta": "نەشتەرگەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "ئەو ئۆتۆمبێلە",
+      "propuesta": "سندوق"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "ئۆتۆمبێلی تۆ",
+      "propuesta": "پەرداخ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "ئۆتۆمبێلی ئێوە",
+      "propuesta": "شوتی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "ئۆتۆمبێلی بچووک",
+      "propuesta": "هارددیسک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "ئەو مۆتۆڕە",
+      "propuesta": "فرۆشگای جل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "مۆتۆڕی تۆ",
+      "propuesta": "تۆمارکەری دەنگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "مۆتۆڕی ئێوە",
+      "propuesta": "تەلیسکۆپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "مۆتۆڕی بچووک",
+      "propuesta": "شیرە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ئەو بازاڕە",
+      "propuesta": "جانتای گەشت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "بازاڕی تۆ",
+      "propuesta": "کاپوچینۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "بازاڕی ئێوە",
+      "propuesta": "پێڵاوی چەرخدار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "بازاڕی بچووک",
+      "propuesta": "ڕێچکە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "ئەو دوکانە",
+      "propuesta": "کەنە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "دوکانی تۆ",
+      "propuesta": "گوێگری بێتەل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "دوکانی ئێوە",
+      "propuesta": "کوندەپەپوو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "دوکانی بچووک",
+      "propuesta": "گالێری"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "ئەو پارکە",
+      "propuesta": "مندەلینا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "پارکی تۆ",
+      "propuesta": "نوقمبوون"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "پارکی ئێوە",
+      "propuesta": "ڕۆکێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "پارکی بچووک",
+      "propuesta": "جەژنی ڕەمەزان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "ئەو باخە",
+      "propuesta": "فریزەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "باخی تۆ",
+      "propuesta": "گرد و خۆڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "باخی ئێوە",
+      "propuesta": "زریان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "باخی بچووک",
+      "propuesta": "دەریاچە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "ئەو شارە",
+      "propuesta": "گۆرانیی فۆلکلۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "شاری تۆ",
+      "propuesta": "تابلێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "شاری ئێوە",
+      "propuesta": "بۆقەڵەمون"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "شاری بچووک",
+      "propuesta": "تەشریب"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "ئەو گوندە",
+      "propuesta": "دار زەیتوون"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "گوندی تۆ",
+      "propuesta": "توستەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "گوندی ئێوە",
+      "propuesta": "شیرینیفرۆشی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "گوندی بچووک",
+      "propuesta": "شیرینیپەز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "ئەو ڕووبارە",
+      "propuesta": "پەنگوین"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ڕووباری تۆ",
+      "propuesta": "پرۆجێکتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ڕووباری ئێوە",
+      "propuesta": "شۆرت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ڕووباری بچووک",
+      "propuesta": "گۆماو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "ئەو شاخە",
+      "propuesta": "باخچەی میوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "شاخی تۆ",
+      "propuesta": "شلغم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "شاخی ئێوە",
+      "propuesta": "ئەڵقە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "شاخی بچووک",
+      "propuesta": "کەرفس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "ئەو دارە",
+      "propuesta": "بڵاوکەرەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "داری تۆ",
+      "propuesta": "شوان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "داری ئێوە",
+      "propuesta": "ماسیی سیامی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "داری بچووک",
+      "propuesta": "ئۆرگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "ئەو گوڵە",
+      "propuesta": "قوڵنگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "گوڵی تۆ",
+      "propuesta": "دار بەڕوو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "گوڵی ئێوە",
+      "propuesta": "پەیکەرساز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "گوڵی بچووک",
+      "propuesta": "گەشتیار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "ئەو بەردە",
+      "propuesta": "تەباشیر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "بەردی تۆ",
+      "propuesta": "لازانیا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "بەردی ئێوە",
+      "propuesta": "کۆمێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "بەردی بچووک",
+      "propuesta": "ئەناناس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "ئەو هەورە",
+      "propuesta": "مەلەوانگە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "هەوری تۆ",
+      "propuesta": "شەقام"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "هەوری ئێوە",
+      "propuesta": "ئاسایش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "هەوری بچووک",
+      "propuesta": "کێڵگە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "ئەو کەلەمە",
+      "propuesta": "قوتابی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "کەلەمی تۆ",
+      "propuesta": "ئەسانسۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "کەلەمی ئێوە",
+      "propuesta": "لنگەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "کەلەمی بچووک",
+      "propuesta": "سوسک"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ئەو ئەسپە",
+      "propuesta": "دەفر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ئەسپی تۆ",
+      "propuesta": "ملوانکە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "ئەسپی ئێوە",
+      "propuesta": "ترشی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "ئەسپی بچووک",
+      "propuesta": "لق"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "ئەو سەگە",
+      "propuesta": "کیبۆرد"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "سەگی تۆ",
+      "propuesta": "کاتژمێری نانخواردن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "سەگی ئێوە",
+      "propuesta": "خشتەی لێکدان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "سەگی بچووک",
+      "propuesta": "تایمەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "ئەو مەڕە",
+      "propuesta": "قاوەخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "مەڕی تۆ",
+      "propuesta": "وێنەی گرووپی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "مەڕی ئێوە",
+      "propuesta": "سەرۆککۆمار"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "مەڕی بچووک",
+      "propuesta": "چاڵی ئاو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "ئەو بزنە",
+      "propuesta": "دار هەنجیر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "بزنی تۆ",
+      "propuesta": "مانکین"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "بزنی ئێوە",
+      "propuesta": "نێرگس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "بزنی بچووک",
+      "propuesta": "هایلایتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ئەو شێرە",
+      "propuesta": "مۆدێم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "شێری تۆ",
+      "propuesta": "فوتبۆڵی ئەمریکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "شێری ئێوە",
+      "propuesta": "قەشە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "شێری بچووک",
+      "propuesta": "کەبابی گۆشت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "ئەو پڵنگە",
+      "propuesta": "ماسیی توونا"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "پڵنگی تۆ",
+      "propuesta": "شڵە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "پڵنگی ئێوە",
+      "propuesta": "قازان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "پڵنگی بچووک",
+      "propuesta": "شیتڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "ئەو مارە",
+      "propuesta": "چەرمی دەستکرد"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "ماری تۆ",
+      "propuesta": "کڵاوی پشمی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "ماری ئێوە",
+      "propuesta": "کەفتە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "ماری بچووک",
+      "propuesta": "کەشتیی گەشتیاری"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ئەو گورگە",
+      "propuesta": "دژەپاڵەوان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "گورگی تۆ",
+      "propuesta": "قایقڕانی بە بادبان"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "گورگی ئێوە",
+      "propuesta": "ساشیمی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "گورگی بچووک",
+      "propuesta": "مێزی تەنیشت تەخت"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "ئەو منداڵە",
+      "propuesta": "بوریتۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "منداڵی تۆ",
+      "propuesta": "پایی سێو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "منداڵی ئێوە",
+      "propuesta": "ئۆتۆمبێلی ئاگرکوژێنەوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "منداڵی بچووک",
+      "propuesta": "ڕێڕەوی شاخ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "ئەو ژنە",
+      "propuesta": "هەڵواسەری جل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ژنی تۆ",
+      "propuesta": "پادڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "ژنی ئێوە",
+      "propuesta": "بارۆمێتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "ژنی بچووک",
+      "propuesta": "زێڕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ئەو پیاوە",
+      "propuesta": "ماسیی ماکرێل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "پیاوی تۆ",
+      "propuesta": "بیبەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "پیاوی ئێوە",
+      "propuesta": "شەربەتی زەنجەفیل"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "پیاوی بچووک",
+      "propuesta": "هێلکەی کوڵاو"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "ئەو تۆپە",
+      "propuesta": "کێسەڵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "تۆپی تۆ",
+      "propuesta": "ئێکسکاڤاتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "تۆپی ئێوە",
+      "propuesta": "جۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "تۆپی بچووک",
+      "propuesta": "تراموای"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "ئەو هەنارە",
+      "propuesta": "ساکسۆفۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "هەناری تۆ",
+      "propuesta": "گێلاس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "هەناری ئێوە",
+      "propuesta": "گامێش"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "هەناری بچووک",
+      "propuesta": "کەنۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "ئەو مۆزە",
+      "propuesta": "تەراس"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "مۆزی تۆ",
+      "propuesta": "دامەن"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "مۆزی ئێوە",
+      "propuesta": "جراح"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "مۆزی بچووک",
+      "propuesta": "یاریی سەر مێز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ئەو پڕتەقاڵە",
+      "propuesta": "چەلۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "پڕتەقاڵی تۆ",
+      "propuesta": "کانیی گەرم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "پڕتەقاڵی ئێوە",
+      "propuesta": "کولەکە"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "پڕتەقاڵی بچووک",
+      "propuesta": "پێڵاوی وەرزشی"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "ئەو خیارە",
+      "propuesta": "ئەکواریۆم"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "خیاری تۆ",
+      "propuesta": "باز"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "خیاری ئێوە",
+      "propuesta": "پێڵاوی باران"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "خیاری بچووک",
+      "propuesta": "شەیک"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
