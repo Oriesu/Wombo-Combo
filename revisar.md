@@ -189,6 +189,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -30642,12 +30648,421 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: Araŋ fay team hinka de care jine kay. Relay race te ka araŋ verre-izey ban. Team jina kaŋ ban ga game win",
       "propuesta": "Valar Drinkghulis: Araŋ fay ekip hinka de cere jine kay. Wa zuru beefe te nda waati kaŋ boro kulu ga nga koppize haŋ ka ban. Ekip jina kaŋ ban ga foyray zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- nda ni ma bottle flip te. Boro jina kaŋ hin ma tana haŋandi",
+      "propuesta": "---- nda ni ma butal hur a ma bare haw ra ka kay a boŋ ga. Boro jina kaŋ hin ma tana haŋandi."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "Boro kulu ma hundi hayri goro. Boro kulu ma haŋ kala boro kokorante kaŋ hayri ye",
+      "propuesta": "Boro kulu ma nga funsari di. Boro kulu ma haŋ kala boro kokorante kaŋ funsar ye."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "Gorgée #### haŋ; boro kaŋ go ni kambe ŋwaari ma fo kayna haŋ, a kambe ŋwaari mo fo kayna, yaadin hala 0",
+      "propuesta": "Haŋyaŋ kayna #### haŋ; boro kaŋ go ni kambe ŋwaari ma fo kayna haŋ, a kambe ŋwaari mo fo kayna, yaadin hala 0."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "Gorgée hinka haŋ verre kaŋ manti ni wane ra",
+      "propuesta": "Haŋyaŋ kayna hinka haŋ koppize kaŋ manti ni wane ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Gorgée hinza haŋ da ni tammaha boro fo ne gonda maa futu",
+      "propuesta": "Haŋyaŋ kayna hinza haŋ da ni tammaha boro fo ne gonda maa futu."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "Gorgée 6 haŋ; boro kaŋ go ni kambe wowa ma 5, a kambe wowa ma 4, yaadin hala 0",
+      "propuesta": "Haŋyaŋ kayna 6 haŋ; boro kaŋ go ni kambe wowa ma 5, a kambe wowa ma 4, yaadin hala 0."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "Boro kaŋ ti accro au téléphone ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ ga sisiri goyandi ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "Boro compétitif beeroo ma haŋ",
+      "propuesta": "Boro kaŋ ga baa ka zaama beefe ra ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Boro kaŋ désespéré sex se ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ ga baa ka margu nda boro nda beeje beeri ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Boro kaŋ rupture kokorante gonda ma haŋ",
+      "propuesta": "Boro kaŋ fay nda nga bako kokor ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "Boro kaŋ nga musique suuban ga futu ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ nga donni suubayyaŋ ga futu ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "Boro kaŋ ga ci «minute gu ra ay ga kaa» waati kulu ma haŋ",
+      "propuesta": "Boro kaŋ ga ci «Minti gu ra ay ga kaa» waati kulu ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Boro kaŋ plan kulu ra furo ma haŋ",
+      "propuesta": "Boro kaŋ ga yadda ka koy nango kulu kaŋ i ce a ma koy ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Boro kaŋ nga musique suuban ga boori ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ nga donni suubayyaŋ ga boori ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "Boro kaŋ anniversaire maan ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ nga hayyan zaari maan ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Boro kokorante kaŋ sumbay boro kaŋ manti nga partner ma haŋ",
+      "propuesta": "Boro kokorante kaŋ sumbay boro kaŋ manti nga bako ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Boro kokorante kaŋ condom day ma haŋ",
+      "propuesta": "Boro kokorante kaŋ kondom day ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Boro kokorante kaŋ SMS samba ma haŋ",
+      "propuesta": "Boro kokorante kaŋ bataga hantumante samba ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Boro kokorante kaŋ na sex te voiture ra ma haŋ",
+      "propuesta": "Boro kokorante kaŋ margu nda boro moota ra ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "Boro kokorante kaŋ na porno guna ma haŋ",
+      "propuesta": "Boro kokorante kaŋ na marguyaŋ bi-dirante guna ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "Boro kaŋ bugu ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ su ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "Boro kaŋ mana bugu gumo ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ su kayna ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Ni téléphone notification kulu kaŋ ni mana caw se gorgée fo haŋ",
+      "propuesta": "Ni sisiri bangayyaŋ kulu kaŋ ni mana caw se haŋyaŋ kayna fo haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Boro kaŋ ga draguer boobo ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ ga ceeci ka bako du boobo ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "Boro kaŋ gonda chaussettes kwaaray ma haŋ",
+      "propuesta": "Boro kaŋ gonda ce bankarey kwaaray ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Boro kaŋ gonda tongs ma haŋ",
+      "propuesta": "Boro kaŋ gonda furu ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Boro kaŋ gonda outfit kaŋ nooru boobo ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ gonda bankarey kaŋ hayyan ga boobo ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Boro kaŋ gonda sous-vêtements futu ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ gonda ganda bankarey futu ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Boro kaŋ gonda sous-vêtements sexy ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ gonda ganda bankarey kaŋ ga baayaŋ tunandi ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "Boro kaŋ gay waati mooru ka bisa bila sex ma haŋ",
+      "propuesta": "Boro kaŋ gay waati mooru ka bisa bila margu nda boro ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "Boro kaŋ gonda me sexy ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ gonda me kaŋ ga baayaŋ tunandi ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Boro kaŋ gonda ex futu ka bisa ma haŋ",
+      "propuesta": "Boro kaŋ gonda bako zeeney futu ka bisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Borey kaŋ ga football ba ma haŋ",
+      "propuesta": "Borey kaŋ ga kubba baa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "Borey kaŋ ga sigari hẽ ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Gymbro-izey ma haŋ",
+      "propuesta": "Borey kaŋ ga gaham gaabandiyaŋ te waati boobo ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Joueurey kaŋ baa ka sex te hunkuna ma haŋ; da i tammaha i ga du, gorgée hinka haŋ",
+      "propuesta": "Ciyakey kaŋ baa ka margu nda boro hunkuna ma haŋ; da i tammaha i ga du, haŋyaŋ kayna hinka haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces drink",
+      "propuesta": "Borey kaŋ nga handaray tammaasa ti hamisa ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "Borey kaŋ gonda permis de conduire ma haŋ",
+      "propuesta": "Borey kaŋ gonda moota dirandiyaŋ fonda tira ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "Borey kaŋ gonda hamni bouclés ma haŋ",
+      "propuesta": "Borey kaŋ gonda boŋham kurkutu ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 58,
+      "original": "Borey kaŋ gonda arme wala wayme ma haŋ",
+      "propuesta": "Borey kaŋ gonda nya-ize ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Anyone with a cracked or scratched phone screen drinks",
+      "propuesta": "Borey kaŋ ngey sisiri moydiji ceeri wala cinna gonda ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "Borey kaŋ gonda animal de compagnie ma haŋ",
+      "propuesta": "Borey kaŋ gonda alman kaŋ i ga kuru fu ra ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "Borey kaŋ gonda piercing ma haŋ",
+      "propuesta": "Borey kaŋ gonda guuru daŋyan funey ngey gaham ga ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Borey kaŋ gonda tatouage ma haŋ",
+      "propuesta": "Borey kaŋ gonda bi kaŋ i na ceeri ngey gaham ga ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "Borey kaŋ sinda bako ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Boro kaŋ na relation à distance te ma haŋ",
+      "propuesta": "Boro kaŋ goro nda bako kaŋ go nangu mooro ra ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "Borey kaŋ gonda tatouage hinza ka bisa ma haŋ",
+      "propuesta": "Borey kaŋ gonda bi hinza ka bisa kaŋ i na ceeri ngey gaham ga ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Iri kulu ma trinquer kubayyaŋ kaanantaa wo se",
+      "propuesta": "Iri kulu ma koppize tunandi ka haŋ kubayyaŋ kaanantaa wo se."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Tour kaŋ ga kaa ra, boro kaŋ haaru nda boro kaŋ na a haarandi ma haŋ",
+      "propuesta": "Ciyaŋ kaŋ ga kaa ra, boro kaŋ haaru nda boro kaŋ na a haarandi ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Gandaa ti lava: boro kokorante kaŋ tun hay fo boŋ ma nga verre ban",
+      "propuesta": "Gandaa ti tondi danji konnante: boro kokorante kaŋ tun hay fo boŋ ma nga koppize haŋ ka ban."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "Boro kaŋ gonda hamni biiri ma haŋ",
+      "propuesta": "Boro kaŋ gonda boŋham bi ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Borey kaŋ gonda partenaire amoureux ma haŋ",
+      "propuesta": "Borey kaŋ gonda bako ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "Borey kaŋ gonda hamni blond ma haŋ",
+      "propuesta": "Borey kaŋ gonda boŋham say ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Joueur kulu family-maa ci. Taali kulu se haŋ",
+      "propuesta": "Ciyako kulu dumi maa ci. Dinyaŋ kulu se haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "Film fo maa ci. Borey kaŋ mana guna ma haŋ",
+      "propuesta": "Silma bi fo maa ci. Borey kaŋ mana guna ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "Boro kaŋ gonda talons hauts ma haŋ",
+      "propuesta": "Boro kaŋ gonda taamu kondo kuuku ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "Da ni gonda montre, haŋ",
+      "propuesta": "Da ni gonda kambe saaje, haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "Da ni téléphone go beene ka diyandi, haŋ",
+      "propuesta": "Da ni sisiri go beene ka diyandi, haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "Joueur kulu ma haŋyaŋ kaŋ a na haŋ tour kaŋ bisa ra haŋ koyne",
+      "propuesta": "Ciyako kulu ma haŋyaŋ kaŋ a na haŋ ciyaŋ kaŋ bisa ra haŋ koyne."
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "beber",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
