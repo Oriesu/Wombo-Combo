@@ -103,6 +103,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -6526,11 +6532,144 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "फसी गेआ: #### burpees कर",
       "propuesta": "फसी गेआ: #### बर्पी कसरतां कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "जिस player दा birthday सब थमां नेड़े ऐ, ओदी team जित्ते।",
+      "propuesta": "जिस खिलाड़ी दा जन्मदिन सभनें शा नेड़े ऐ, ओदी टीम जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "जिस team दे total piercings ज्यादा न, ओ जित्ते।",
+      "propuesta": "जिस टीम दे सदस्यें ने गह्ने पाने आस्तै शरीर च सभनें शा मते छेद कराए दे न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "जिस team च इस बेल्लै सब थमां ज्यादा cash वाला player ऐ, ओ जित्ते।",
+      "propuesta": "जिस टीम दे कुसै खिलाड़ी कोल इस बेल्लै सभनें शा मते नकद पैसे न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "जिस team च अपने ex गी Instagram ते हून बी follow करने वाले ज्यादा players न, ओ जित्ते।",
+      "propuesta": "जिस टीम च अपने पुराने प्रेमी साथी गी Instagram पर अजें बी फॉलो करने आह्ले सभनें शा मते खिलाड़ी न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "घर दे pet गी पैह्लें सहलाने वाला अपनी team गी जितावै। pet नेईं तां card पढ़ने वाले गी सहलाओ।",
+      "propuesta": "घर दे पालतू जानवर गी पैह्लें सहलाने आह्ला अपनी टीम गी जिताग। जे पालतू नेईं ऐ तां एह् पढ़ने आह्ले गी सहलाओ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "जीभ कन्नै नाक छू सकने वाला player अपनी team गी जितावै।",
+      "propuesta": "जीभ कन्नै नाक छू सकने आह्ला खिलाड़ी अपनी टीम गी जिताग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "सब थमां recently sex करने वाला player अपनी team गी जितावै।",
+      "propuesta": "सभनें शा पिच्छें हमबिस्तर होआ खिलाड़ी अपनी टीम गी जिताग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "जेह्ड़ी team पैह्लें group selfie लै जिथें सारे same gesture करन, ओ जित्ते।",
+      "propuesta": "जेह्ड़ी टीम पैह्लें सारे सदस्यें दी इक फोटो खिच्चै जित्थै सारे इक्क गै इशारा करन, ओह् जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "जेह्ड़ी team पैह्लें अपने दो members गी मुंह ते kiss करा लै, ओ जित्ते।",
+      "propuesta": "जेह्ड़ी टीम पैह्लें अपने दो सदस्यें गी मुंह पर चुम्मी देआलै, ओह् जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "जेह्ड़ी team पैह्लें सारे members दे बाल पूरी तरह messy करा लै, ओ जित्ते।",
+      "propuesta": "जेह्ड़ी टीम पैह्लें अपने सारे सदस्यें दे बाल पूरी तरह खलारी लै, ओह् जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "अपनी cutest childhood photo पैह्लें दिखाने वाला player अपनी team गी जितावै।",
+      "propuesta": "अपने बचपन दी सभनें शा प्यारी फोटो पैह्लें दिखाने आह्ला खिलाड़ी अपनी टीम गी जिताग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "जिस team दे total pets ज्यादा न, ओ जित्ते।",
+      "propuesta": "जिस टीम दे सदस्यें कोल कुल मिलाइयै सभनें शा मते पालतू जानवर न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "जिस team च ज्यादा left-handed players न, ओ जित्ते।",
+      "propuesta": "जिस टीम च खब्बे हत्थ कन्नै कम्म करने आह्ले सभनें शा मते खिलाड़ी न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "जिस team कोल ज्यादा lighters न, ओ जित्ते।",
+      "propuesta": "जिस टीम कोल सभनें शा मते लाइटर न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "‘Happy Birthday’ सब थमां slow ते dramatic गाने वाली team जित्ते।",
+      "propuesta": "«Happy Birthday» सभनें शा हौली-हौली ते नाटकीय ढंग कन्नै गाने आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "height order च पैह्लें line बनाने वाली team जित्ते।",
+      "propuesta": "कद दे हिसाब कन्नै पैह्लें कतार बनाने आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Indian Idol च गाए गानें दे ज्यादा मुखड़े मिलियै गा सकने वाली team जित्ते।",
+      "propuesta": "Indian Idol च गाए गानें दे सभनें शा मते मुखड़े इकट्ठे गाने आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "opponents दे ज्यादा surnames सही दस्सने वाली team जित्ते।",
+      "propuesta": "दूई टीम दे खिलाड़ियें दे सभनें शा मते कुलनाम सही दस्सने आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "अज्ज थमां पैह्लें Wombo Combo खेढी चुके ओ तां हत्थ चुक्को। ज्यादा हत्थ वाली team जित्ते।",
+      "propuesta": "अज्ज रात थमां पैह्लें Wombo Combo खेढी चुके ओ तां हत्थ चुक्को। सभनें शा मते हत्थ आह्ली टीम जित्तग।"
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
