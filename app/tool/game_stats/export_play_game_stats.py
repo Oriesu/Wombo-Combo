@@ -48,7 +48,7 @@ MODES = {
     "roulette:forFun": ("gameDrinkRoulette", "icons/ui_casino.webp"),
     "versus": ("versusTextVersus", "icons/ui_sports_esports.webp"),
     "womboCombo": ("gameWomboCombo", "icons/ui_grid_on.webp"),
-    "bottle": ("rewardShop_bottleGame", "icons/bottle_game.webp"),
+    "bottle": ("rewardShop_bottleGame", "bottles/bottle_game.webp"),
     "fortuneWheel": ("rewardShop_fortuneWheel", "icons/ui_gps_fixed.webp"),
 }
 PROMPTS = {
@@ -168,6 +168,13 @@ class Localizer:
         regional = ARB_DIR / f"app_{locale.replace('-', '_')}.arb"
         if regional.is_file() and regional.name != f"app_{base}.arb":
             self.arb.update(load_non_ios_arb(regional))
+        # These two shared labels are absent from the traditional Chinese ARB.
+        # The simplified-Chinese values are also correct in traditional Chinese
+        # (成就 and the unchanged Wombo Combo brand).
+        if base == "zh_Hant":
+            chinese = load_non_ios_arb(ARB_DIR / "app_zh.arb")
+            for key in ("achievementsTitle", "gameWomboCombo"):
+                self.arb.setdefault(key, chinese[key])
         self.fallback = load_non_ios_arb(ARB_DIR / "app_en.arb")
         self.missing = set()
 
