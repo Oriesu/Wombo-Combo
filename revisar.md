@@ -67,6 +67,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -85,12 +91,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 4,
       "original": "Per torns, anomeneu efectes secundaris d'una borratxera o ressaca",
       "propuesta": "Per torns, anomeneu els efectes d'una borratxera o d'una ressaca"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Digues 3 motius pels quals estar solter és millor",
+      "propuesta": "Digues 3 motius pels quals és millor no tenir parella"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Digues 3 coses que compraries en un sex-shop",
+      "propuesta": "Digues 3 coses que compraries en una botiga eròtica"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Digues 3 coses que fas quan prens massa Viagra i la teva cita cancel·la",
+      "propuesta": "Digues 3 coses que fas quan prens massa Viagra i et cancel·len la cita"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Digues 3 coses que poden sortir malament en un facial",
+      "propuesta": "Digues 3 coses que poden sortir malament amb una correguda a la cara"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Digues 3 maneres de crear un embús de 100 km a l'M30 de Madrid",
+      "propuesta": "Digues 3 maneres de crear un embús de 100 km a les rondes de Barcelona"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Digues 3 maneres de saber que la té ben endins",
+      "propuesta": "Digues 3 maneres de saber que te l'ha ficada fins al fons"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Digues 3 frases d'un cambrer que tira canyes",
+      "propuesta": "Digues 3 frases típiques d'una persona que intenta lligar"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Digues 3 frases que et facin tan feliç com sentir 'està to' pagao'",
+      "propuesta": "Digues 3 frases que et facin tan feliç com sentir «Està tot pagat!»"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
