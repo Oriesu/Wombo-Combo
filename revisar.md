@@ -101,7 +101,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          99
+          189
         ]
       ]
     },
@@ -5490,12 +5490,621 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "इक राउंड तगर तेरे खब्बे बैठा player जदूं बी पीए, ओदा नांऽ sensual तरीके कन्नै whisper कर",
       "propuesta": "इक बारी तगर तेरे खब्बे बैठा खिलाड़ी जदूं बी बोलै, ओदा नांऽ कामुक आवाज च ओदे कान च हौली आख।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "इक राउंड तगर हर sentence ‘ते एह् दुनिया दे आखरी कोने तगर सारे जानदे न’ कन्नै मुक्का। हर भुल्ल ते 1 घूंट",
+      "propuesta": "इक बारी तगर हर गल्ल «ते एह् दुनिया दे आखरी कोने तगर सारे जानदे न» कन्नै मुक्का।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "इक राउंड तगर जदूं बी पीएं, आखिर च dramatic moan कर। भुल्लें तां फ्ही पी",
+      "propuesta": "इक बारी तगर हर वाक्य दे अखीर च कराहने दी आवाज कड्ड।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "इक राउंड तगर जदूं बी पीएं आख ‘मिगी sex बड़ा पसंद ऐ’",
+      "propuesta": "इक बारी तगर जदूं बी तेरी खेढने दी बारी आवै आख «मिगी हमबिस्तर होना बड़ा पसंद ऐ»।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 103,
+      "original": "इक राउंड तगर जदूं बी तुगी पीना पवै, तेरे सज्जे बैठा player तुगी पिलाग",
+      "propuesta": "इक बारी तगर तेरे सज्जे बैठे खिलाड़ी गी तेरे हिस्से दियां सारियां चुनौतियां जोर कन्नै पढ़नियां न।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "इक राउंड तगर जदूं कोई ‘spit’ आखै, तूं उसी इक गै container च थुक्क",
+      "propuesta": "इक बारी तगर जदूं कोई खिलाड़ी तुगी थुक्कने गी आखै तूं उस्सै इक्क बर्तन च थुक्क।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "ग्रुप decide करग तुगी किसगी kiss करना ऐ। मना करें तां 3 घूंट पी",
+      "propuesta": "बाकी खिलाड़ी फैसला करन जे तुगी किसगी चुम्मी देनी ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "ग्रुप जेह्ड़ा बंदा चुने उसी DM भेज: ‘मिलने आं?’ नेईं तां 3 घूंट पी",
+      "propuesta": "बाकी खिलाड़ी जिस बंदे गी चुनन उसी निजी सुनेहा भेज: «मिलने आं?»"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "ग्रुप तेरी story ते अपनी पसंद दी photo post करग। मना करदा जां delete करदा तां glass भरो ते पूरा मुकाओ",
+      "propuesta": "बाकी खिलाड़ी तेरी स्टोरी पर पाने आस्तै अपनी पसंद दी फोटो चुनन। खेढ मुक्कने तगर उसी नेईं हटाना।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "ग्रुप surprise shot बनाग। अक्खां बन्न ते guess कर अंदर केह् ऐ, नेईं तां glass मुक्का",
+      "propuesta": "बाकी खिलाड़ी अचानक कोई खाने आह्ली चीज़ तैयार करन। अक्खां बंद कर ते सुंघियै अंदाजा ला एह् केह् ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "सज्जे वाला player number चुने ते खब्बे वाला letter। contacts च letter search कर, चुने number जित्ता नीचे जा ते message भेज: ‘मैं घर च अकेला/अकेली आं। आवेंगा/आवेंगी?’",
+      "propuesta": "सज्जे बैठा खिलाड़ी इक नंबर चुनै ते खब्बे बैठा इक अक्षर। अपने मोबाइल च नांऽ दी सूची च ओह् अक्षर तोप, चुने नंबर जिन्ने नांऽ थल्लै जा ते उस बंदे गी सुनेहा भेज: «मैं घर च कल्ला/कल्लर आं। आवेंगा/आवेंगी?»"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "बाकी खिलाड़ी video चुनन। बिना हस्से पूरा दिक्ख लिया तां सारे ओ पीन; हस्से तां तूं पी",
+      "propuesta": "बाकी खिलाड़ी इक वीडियो चुनन। बिना हस्से पूरा दिक्खने दी कोशिश कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "बाकी खिलाड़ी 2 ते #### दे बीच stack होई सकदियां चीजां चुनन। सिर्फ मुंह कन्नै tower बना; fail तां पी",
+      "propuesta": "बाकी खिलाड़ी 2 ते #### दे बीच चीजां चुनन जिनेंगी इक-दुए पर रखी सकदे न। सिरफ मुंह कन्नै उं'दी मीनार बना।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "बाकी खिलाड़ी तुगी erotic nickname देन। हून थमां उ'नेंगी तुगी उस्सै नांऽ कन्नै बुलाना ऐ",
+      "propuesta": "बाकी खिलाड़ी तुगी इक कामुक उपनांऽ देन। हून थमां उं'नेंगी तुगी उस्सै नांऽ कन्नै बुलाना ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "दो खिलाड़ी चुन three-way kiss आस्तै",
+      "propuesta": "दो खिलाड़ी चुन जिनें कन्नै त्रिकड़ी दी चुम्मी देनी ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "दो खिलाड़ी चुन जेह्ड़े इक-दुए गी kiss करन। जेह्ड़ा मना करै ओ पीए",
+      "propuesta": "दो खिलाड़ी चुन जेह्ड़े इक-दुए गी चुम्मी देन।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "इक खिलाड़ी चुन जेह्ड़ा अगले 2 राउंड तेरी जगह drink जां challenges करग",
+      "propuesta": "इक खिलाड़ी चुन जेह्ड़ा अगली 2 बारियां तेरी जगह तेरियां चुनौतियां करग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "इक गाना शुरू कर। ---- गी अग्गे चलाना ऐ। lyrics नेईं औंदे तां ओ 3 घूंट पीए",
+      "propuesta": "इक गाना शुरू कर। ---- गी अग्गें चलाना ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "gallery दियां आखरी 3 photos दिखा",
+      "propuesta": "मोबाइल दी आखरी 3 फोटोआं दिखा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "अपना underwear दिखा",
+      "propuesta": "अपने अंदरले कपड़े दिखा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "---- जेह्ड़ा बंदा चुने उसी दो messages भेज: ‘लगदा अज्ज threesome होई सकदा’ ते फ्ही ‘Oops, wrong person’",
+      "propuesta": "---- जेह्ड़ा बंदा चुनै उसी दो सुनेहे भेज: «लगदा अज्ज रात त्रिकड़ी च हमबिस्तर होई सकना आं» ते फ्ही «ओह्! गलत बंदे गी भेजी दित्ता»।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "WhatsApp दे तीसरे contact गी sex propose करदा message भेज",
+      "propuesta": "WhatsApp दे तीसरे बंदे गी हमबिस्तर होने दी पेशकश करदा सुनेहा भेज।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "बाकी खिलाड़ी Instagram दा जेह्ड़ा private account चुनन उसी follow request भेज। खेढ मुक्कने थमां पैह्लें accept होई जाए तां 3 घूंट बांट",
+      "propuesta": "बाकी खिलाड़ी Instagram दा जेह्ड़ा निजी खाता चुनन उसी जुड़ने दी दरखास्त भेज। खेढ मुक्कने थमां पैह्लें मंजूर होई जाए तां कुसै खिलाड़ी गी नकल करने आस्तै चुन।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "अपने ex गी selfie भेज",
+      "propuesta": "अपने पुराने प्रेमी साथी गी अपनी फोटो भेज।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "अपना नांऽ burp करियै बोल",
+      "propuesta": "अपना नांऽ डकार मारियै बोल।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "ग्रुप चा इक बंदा चुन ते तुस दोवें अपना ब्याह act करो",
+      "propuesta": "टोली चा इक बंदा चुन ते तुस दोवें अपने ब्याह दा नाटक करो।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 126,
+      "original": "family group च लिख ‘तुस grandparent बनने आले ओ’",
+      "propuesta": "परिवार दे समूह च लिख «तुस दादा-दादी/नाना-नानी बनने आह्ले ओ»।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "ex गी लिख जे तुगी ओदी याद औंदी ऐ",
+      "propuesta": "अपने पुराने प्रेमी साथी गी लिख जे तुगी ओदी याद औंदी ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "ex गी लिख ‘मिगी chlamydia ऐ’",
+      "propuesta": "अपने पुराने प्रेमी साथी गी लिख «मिगी क्लैमाइडिया ऐ»।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 129,
+      "original": "अपने कन्नै होई sexual anecdote दस्स",
+      "propuesta": "अपने कन्नै होई कोई यौन घटना दस्स।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "orgasm fake कर",
+      "propuesta": "यौन सुख दी हद पर पुज्जने दा नाटक कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "10 seconds घुम्म ते फ्ही बिना गिराए drink serve कर। सफल तां सारे तेरे अलावा पीन; fail तां तूं पी",
+      "propuesta": "10 सेकंड घुम्म ते फ्ही बिना डोल्हे गिलास च पानी भरने दी कोशिश कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "bottle जां ऐसी चीज घुम्मा ते जिस तरफ point होवे उसी kiss कर",
+      "propuesta": "बोतल जां ओदे जनेही कोई चीज़ घुम्मा ते जिस बंदे आह्ली बक्ख रुकै उसी चुम्मी दे।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "अगली turn थमां पैह्लें कदें बी ‘GRENADE!’ चिल्ला। सिर ढकने च आखरी बंदा पीए",
+      "propuesta": "अगली बारी थमां पैह्लें कदें बी «ग्रेनेड!» चिल्ला। सिर ढकने आह्ला आखरी बंदा हारग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "इक राउंड तगर गा के गल्ल कर",
+      "propuesta": "इक बारी तगर गा के गल्ल कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "इक राउंड foreign accent च गल्ल कर। मना जां भुल्ल तां पी",
+      "propuesta": "इक बारी बिदेशी लहजे च गल्ल कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "इक राउंड GPS वाली आवाज च बोल। भुल्लें तां 3 घूंट पी",
+      "propuesta": "इक बारी GPS आह्ली आवाज च बोल।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "#### burpees कर, नेईं तां उस number दे आधे घूंट पी (ऊपर round कर)",
+      "propuesta": "#### बर्पी कसरतां कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "5 push-ups कर",
+      "propuesta": "5 दंड बैठकां कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "इक player गी अपने थल्ले लिटाइयै 5 push-ups कर। हर बारी थल्ले आएं उसी kiss कर",
+      "propuesta": "इक खिलाड़ी गी अपने थल्लै लिटाइयै 5 दंड बैठकां कर। हर बारी थल्लै जांदे उसी चुम्मी दे।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "robot dance कर",
+      "propuesta": "रोबोट आह्ङर नच्च।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 141,
+      "original": "बाकी खिलाड़ी जेह्ड़ा challenge देन ओ कर",
+      "propuesta": "बाकी खिलाड़ी जेह्ड़ी चुनौती देन ओह् कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "अपनी पसंद दे player कन्नै team बना। इक पीए तां दूआ बी पीए",
+      "propuesta": "अपनी पसंद दे खिलाड़ी कन्नै टोली बना। इक बारी तगर तुस दोवें अपने हिस्से दियां चुनौतियां इकट्ठे करगे।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "हत्थ इस्तेमाल किए बिना butt खुजलाने दे 3 तरीके mime कर",
+      "propuesta": "हत्थ इस्तेमाल कीते बिना पिछवाड़ा खुजलाने दे 3 तरीकें दी नकल कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "खब्बे बैठे player कन्नै rock-paper-scissors। loser पीए",
+      "propuesta": "खब्बे बैठे खिलाड़ी कन्नै पत्थर-कागज-कैंची खेढ। हारने आह्ला जित्तने आह्ले दी पसंद दी कोई नकल करग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Twerk कर!",
+      "propuesta": "पिछवाड़ा हिलाइयै ट्वर्क नाच कर!"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "---- गी massage दे",
+      "propuesta": "---- दी मालिश कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "---- कन्नै arm wrestling कर। loser 3 घूंट पीए",
+      "propuesta": "---- कन्नै पंजा लड़ा। जित्तने आह्ला गाना चुनग जेह्ड़ा हारने आह्ले गी गुनगुनाना पौग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "बाकी खिलाड़ी 5 शब्द देन; उ'नें कन्नै rap बना। ओ decide करन बचदा ऐं जां पीना ऐ",
+      "propuesta": "बाकी खिलाड़ी 5 शब्द देन; उं'नें कन्नै इक रैप बना। ओह् तुगी नंबर देङन।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "---- कन्नै freestyle battle कर",
+      "propuesta": "---- कन्नै तुरत बनाए गेदे रैप दी टक्कर कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "पैह्ली मिलदी चीज गी 10 seconds handjob दे",
+      "propuesta": "पैह्ली मिलदी चीज़ गी 10 सेकंड इयां हत्थें कन्नै सहला जियां ओह् लिंग होवै।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "सिर ते चीज balance करियै squat कर। गिरै तां 2 घूंट पी",
+      "propuesta": "अपने सिर पर कोई चीज़ संभालियै इक उठक-बैठक कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "drink कन्नै selfie लै ते अपनी मां गी भेज, नेईं तां 3 घूंट पी",
+      "propuesta": "सभनें शा अजीब चीज़ जेह्ड़ी तुगी लब्भै ओदे कन्नै अपनी फोटो खिच्च ते अपनी मां गी भेज।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 153,
+      "original": "हर player कन्नै photo खिच्च",
+      "propuesta": "हर खिलाड़ी कन्नै फोटो खिच्च।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "double chin दिखाइयै photo लै ते crush गी भेज",
+      "propuesta": "दोहरी ठोड़ी दिखाइयै अपनी फोटो खिच्च ते जिसगी चाह्ना ऐं उसी भेज।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "सारें दी सांस सूंघ ते दस्स किसदी worst ऐ",
+      "propuesta": "सारें दी सांस सुंघ ते दस्स किसदे मुंह दी बदबू सभनें शा ज्यादा ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "ग्रुप जेह्ड़ा player चुने ओदे armpits सूंघ",
+      "propuesta": "बाकी खिलाड़ी जेह्ड़ा खिलाड़ी चुनन ओदियां बगलां सुंघ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "ग्रुप चा कुसै दी mimicry कर ते बाकी guess करन",
+      "propuesta": "टोली चा कुसै दी नकल कर ते बाकी खिलाड़ी अंदाजा लान कु'न ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "दो जानवर imitate कर। कोई नेईं पहचाने तां 2 घूंट पी",
+      "propuesta": "दो जानवरें दी नकल कर। बाकी खिलाड़ी अंदाजा लान जे केह्ड़े जानवर न।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "cat imitate कर ते अपनी पसंद दे master गी तुगी pet करने दे",
+      "propuesta": "बिल्ली दी नकल कर ते अपनी पसंद दे मालिक गी तुगी सहलाने दे।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "ग्रुप जेह्ड़ा player चुने ओदी mimicry कर। convincing नेईं लग्गी तां 2 घूंट पी",
+      "propuesta": "बाकी खिलाड़ी जिस खिलाड़ी गी चुनन ओदी नकल कर। बाकी खिलाड़ी तेरी नकल गी नंबर देङन।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "dog imitate कर ते सुट्टी गेई चीज मुंह कन्नै वापस लेई आ",
+      "propuesta": "कुत्ते दी नकल कर ते सुट्टी गेई चीज़ मुंह कन्नै वापस लेई आ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "zombie imitate कर",
+      "propuesta": "जिंदा लाश दी नकल कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "chicken imitate कर",
+      "propuesta": "कुक्कड़ी दी नकल कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "अपने butt ते rhythm च slap करियै गाना imitate कर जदूं तगर कोई guess नेईं करदा;",
+      "propuesta": "अपने पिछवाड़े पर ताल कन्नै थप्पड़ मारियै इक गाने दी आवाज कड्ड तगर कोई अंदाजा लाई लै।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "तेरे सज्जे वाला player जेह्ड़ा जानवर चुने ओ imitate कर",
+      "propuesta": "तेरे सज्जे बैठा खिलाड़ी जेह्ड़ा जानवर चुनै ओदी नकल कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "जर्मन भाषा च orgasm दी नकल कर",
+      "propuesta": "जर्मन भाषा च यौन सुख दी हद पर पुज्जने दी नकल कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "film scene imitate कर। कोई guess नेईं करदा तां पी",
+      "propuesta": "फिल्म दे कुसै दृश्य दी नकल कर। बाकी खिलाड़ी अंदाजा लान केह्ड़ा ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "famous film mime कर। पैह्ला guess करने आला 3 घूंट बांटै",
+      "propuesta": "कुसै मशहूर फिल्म दी नकल कर। पैह्ला सही अंदाजा लाने आह्ला अगली फिल्म चुनग।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "10-second rap improvise कर",
+      "propuesta": "10 सेकंड दा रैप फौरन बना।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "different gender दे कुसै player कन्नै T-shirt swap कर",
+      "propuesta": "दूए लिंग दे कुसै खिलाड़ी कन्नै अपनी टी-शर्ट बदला।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "तेरे सज्जे बैठे player बारे कहानी बना",
+      "propuesta": "तेरे सज्जे बैठे खिलाड़ी बारे इक क्हानी बना।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "इक दोस्त गी party ते बुला। नेईं आया तां 3 घूंट पी",
+      "propuesta": "इक दोस्त गी पार्टी पर सद्द। उसी औने आस्तै मनाने दी कोशिश कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "तेरे सज्जे वाला player तेरे कपड़े दी इक चीज चुनग जेह्ड़ी उतारनी ऐ",
+      "propuesta": "तेरे सज्जे बैठा खिलाड़ी तेरे कपड़ें चा इक कपड़ा चुनग जेह्ड़ा उतारना ऐ।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "सब थमां ज्यादा beard वाले बंदे दी beard चाट",
+      "propuesta": "सभनें शा मती दाढ़ी आह्ले बंदे दी दाढ़ी चाट।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "coin 3 बारी toss कर। हर head ते कपड़े दी इक चीज उतार",
+      "propuesta": "सिक्का 3 बारी उछाल। हर बारी चित्त आवै तां इक कपड़ा उतार।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "coin toss कर। head: कपड़े दी इक चीज उतार। tail: अपनी पसंद दे player दी इक चीज उतार",
+      "propuesta": "सिक्का उछाल। चित्त आवै तां अपना इक कपड़ा उतार। पट आवै तां अपनी पसंद दे खिलाड़ी दा इक कपड़ा उतार।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 179,
+      "original": "अगले 3 राउंड च जेह्ड़े बी messages औन, सारे जोर कन्नै पढ़",
+      "propuesta": "अगली 3 बारियां च जेह्ड़े बी सुनेहे औन सारे जोर कन्नै पढ़।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "खड़े होइयै Cupid imitate कर ते अपनी पसंद दे दो players दी तरफ arrows चलान दा नाटक कर। दोवें kiss करन, नेईं तां 3 घूंट पीन",
+      "propuesta": "खड़े होइयै कामदेव दी नकल कर ते अपनी पसंद दे दो खिलाड़ियें दी ओर तीर चलाने दा नाटक कर। दोवें इक-दुए गी चुम्मी देन।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "random बंदे गी call कर ते orgasm करदे बुजुर्ग दी mimicry कर",
+      "propuesta": "कुसै अनजान बंदे गी फोन कर ते यौन सुख दी हद पर पुज्जे दे बुजुर्ग दी नकल कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "जिस कन्नै आखरी phone call होई ही उसी फ्ही call कर",
+      "propuesta": "जिस कन्नै आखरी बारी फोन पर गल्ल होई ही उसी फ्ही फोन कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "कुसै stranger गी call कर ते serious होइयै आख: ‘अस उसी मारी दित्ता। body दा हून केह् करिए?’",
+      "propuesta": "कुसै अनजान बंदे गी फोन कर ते गंभीर होइयै आख «अस उसी मारी दित्ता। लाश दा हून केह् करिए?»"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "family चा कुसै गी call कर ते विश्वास करा जे तूं pregnant ऐं जां कुसै गी pregnant करी दित्ता",
+      "propuesta": "परिवार चा कुसै गी फोन कर ते मनवा जे तूं गर्भवती ऐं जां कुसै गी गर्भवती करी दित्ता।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "random number call कर ते pizza order कर। गलत number आखन पर बी insist कर",
+      "propuesta": "कोई नंबर चुनियै फोन कर ते पिज्जा मंगा। गलत नंबर आखने पर बी जिद्द कर।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "M कन्नै शुरू होने आले पैह्ले contact गी call कर—मम्मी count नेईं—ते ‘Happy Birthday’ गा। कर लिया तां कुसै player गी अपना पूरा glass मुकाने आस्तै चुन",
+      "propuesta": "M कन्नै शुरू होने आह्ले पैह्ले बंदे गी फोन कर (मम्मी नेईं) ते «Happy Birthday» गा। कर लैंदा ऐं तां कुसै खिलाड़ी गी होर गाना गाने आस्तै चुन।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "मुंह liquid कन्नै भरो। अगली turn तगर न निगलना न थुक्कना",
+      "propuesta": "मुंह कुसै पीने आह्ली चीज़ कन्नै भर। अगली बारी तगर न निगलना न थुक्कना।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "WhatsApp ते कुसै गी audio भेज जिथें तूं अपना best fake orgasm करदा ऐं",
+      "propuesta": "WhatsApp पर कुसै गी आवाज आह्ला सुनेहा भेज जित्थें तूं अपने सभनें शा चंगे यौन सुख दा नाटक करना ऐं।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "इक राउंड अक्खां बंद रक्ख",
+      "propuesta": "इक बारी अक्खां बंद रख।"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    100
+    190
   ]
 }
 <!-- AUDIT-END -->
