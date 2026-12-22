@@ -5527,3 +5527,19 @@ Contraste con ES/EN: 718 triples exactos con iOS del azerí y misma decisión, 3
 - Impostor: 300 parejas revisadas individualmente, 600 términos únicos normalizados, paridad exacta iOS/no iOS. Distinción dovğa/ayran aşı documentada en el tramo correspondiente.
 - Validación: JSON válidos, estructura, orden, número de entradas, índice y marcadores preservados; grupos de duplicados intencionados conservados. Sin penalizaciones Android introducidas en los retos iOS. Árbol remoto de partida comprobado: 227 nombres por carpeta, orden Unicode idéntico.
 - last.md avanzado a game_data_az.json. Siguiente: game_data_bal.json.
+
+## Inicio V1 · game_data_bal.json
+
+Base inmutable `b5d8623c727b500ef73d9cd15372de437fb56a63`. Se coteja baluchi con ES/EN conservando variantes regionales y grafía del catálogo. Fuentes lingüísticas: [Proyecto del baluchi, Uppsala](https://www.uu.se/en/department/linguistics-and-philology/research/proj/the-balochi-language) y [manual de la Balochi Academy](https://ebook.balochiacademy.org/public/ebooks/a-textbook-of-the-balochi-language/download/4d5441324e673d3d). Correcciones conservadoras, no reescritura indiscriminada.
+
+## V1 · game_data_bal.json · ios · frikiQuestions [0–21]
+
+22 categorías contrastadas. Se conserva la adaptación culinaria al Baluchistán, se corrige ورگ (warag, comida) y se sustituye el requisito español de futbolistas por el internacional de EN, adecuado para jugadores baluchis. Se mantiene la ortografía de segunda persona plural del catálogo.
+
+## Progreso activo
+
+<!-- AUDIT-START -->
+```json
+{"vuelta":1,"archivo":"game_data_bal.json","base":"b5d8623c727b500ef73d9cd15372de437fb56a63","blobs":{"ios/game_data_bal.json":"14eee4659186c70b95c79568db1f1fd2db6796bd","ios/game_data_es_ES.json":"bb50c04eaee87fe305e6e5406fa424c1d8dc225d","ios/game_data_en_world.json":"a780f3e3761bd46ef36cfe8458d691a9e41f1957","non_ios/game_data_bal.json":"46847bc0fa8244547a7edd48b4eb97f4099325e1","non_ios/game_data_es_ES.json":"cdfb054ae4030f75c3f7f132b46818d7e0148bd8","non_ios/game_data_en_world.json":"9fb9f463cecb5b7bd7c01c3c004d005b666f8883"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"siguiente":["ios","challenges123",0],"cambios":[{"ruta":"ios/game_data_bal.json","lista":"frikiQuestions","indice":2,"original":"باری باری بلوچستان ءِ نامداریں وڑگ نام بگرێت","propuesta":"باری باری بلوچستان ءِ نامداریں ورگانی نام بگرێت"},{"ruta":"ios/game_data_bal.json","lista":"frikiQuestions","indice":9,"original":"باری باری سپین ءِ فٹبال بازیکن نام بگرێت","propuesta":"باری باری نامداریں فٹبال بازیکنانی نام بگرێت"},{"ruta":"ios/game_data_bal.json","lista":"frikiQuestions","indice":17,"original":"باری باری ایشیا ءِ وڑگ نام بگرێت","propuesta":"باری باری ایشیا ءِ نامداریں ورگانی نام بگرێت"}]}
+```
+<!-- AUDIT-END -->
