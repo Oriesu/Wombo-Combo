@@ -91,6 +91,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
       ]
     },
     "non_ios": {}
@@ -949,11 +955,249 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "I tager til fest: hvem falder først i søvn, hvem får alkoholforgiftning, og hvem ender i seng med værten?",
       "propuesta": "I er til fest: Hvem falder først i søvn, hvem ender i alkoholkoma, og hvem knalder med værten?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- og du laver 5 synkroniserede squats hånd i hånd. Hver gang I går ned, siger I 'åh, ja'",
+      "propuesta": "----, ---- og du laver 5 synkroniserede knæbøjninger hånd i hånd. Hver gang I går ned, siger I 'åh, ja'"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Breakdance",
+      "propuesta": "Dans breakdance"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Alle de andre spillere må bide dig et sted på kroppen, de selv vælger (hold jer inden for rimelige grænser)",
+      "propuesta": "Alle de andre spillere skal bide dig et sted på kroppen, de selv vælger (hold jer inden for rimelige grænser)"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Alle de andre spillere må give dig et smæk på en valgfri kropsdel eller lave en squat per spiller",
+      "propuesta": "Alle de andre spillere skal give dig et smæk på en valgfri kropsdel, eller du skal lave én knæbøjning for hver af dem."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Alle de andre spillere må slikke dig et sted på kroppen, de selv vælger (hold jer inden for rimelige grænser)",
+      "propuesta": "Alle de andre spillere skal slikke dig et sted på kroppen, de selv vælger (hold jer inden for rimelige grænser)"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Kommentér 'Uff, HOT' på det første billede, der dukker op, når du åbner Instagram",
+      "propuesta": "Skriv 'Uha, hvor lækkert!' som kommentar til det første billede, der dukker op, når du åbner Instagram"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Svar på en tilfældig story med det, gruppen bestemmer",
+      "propuesta": "Svar på en tilfældig historie på sociale medier med det, gruppen bestemmer"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Fortæl om en af dine erotiske drømme",
+      "propuesta": "Fortæl om en af dine våde drømme"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Snur #### omgange og løb derefter #### meter",
+      "propuesta": "Drej #### gange rundt om dig selv, og løb derefter #### meter"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Stav ordet 'kayak' bagfra. Mislykkes du, drikker du et glas vand; lykkes du, gør du det samme",
+      "propuesta": "Stav ordet 'kajak' bagfra. Mislykkes det, skal du drikke et stort glas vand. Lykkes det, skal du også drikke det"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Lad ---- lægge en story op på din Instagram. Den skal blive liggende til spillet er slut",
+      "propuesta": "Lad ---- lægge en historie op på din Instagram. Den skal blive liggende, til spillet er slut"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Lad nogen skrive et ord i din pande med læbestift, og behold det til spillet er slut",
+      "propuesta": "Lad nogen skrive et ord på din pande med læbestift, og behold det, til spillet er slut"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Nævn et land for hvert bogstav i alfabetet. Hvor mange kan du komme på?",
+      "propuesta": "Nævn et land, der begynder med hvert bogstav i alfabetet. Hvor mange kan du komme på?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "Løb på stedet i 20 sekunder, mens du synger, og gruppen prøver at distrahere dig",
+      "propuesta": "Lav en fysisk øvelse på stedet i 20 sekunder, mens du synger, og gruppen prøver at distrahere dig"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Gruppen vælger, hvem du skal sende DM'et 'Skal vi ses?' til",
+      "propuesta": "Gruppen vælger, hvem du skal sende den private besked 'Skal vi ses?' til"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Gruppen vælger et billede til din story. Lad det blive der, til spillet slutter",
+      "propuesta": "Gruppen vælger et billede til din historie på sociale medier. Lad det blive der, til spillet slutter"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "De andre vælger mellem 2 og #### ting, der kan stables. Byg et tårn kun med munden",
+      "propuesta": "De andre vælger mellem 2 og #### genstande, der kan stables. Byg et tårn af dem kun med munden"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Vælg to personer, der skal give hinanden et trevejskys med dig",
+      "propuesta": "Vælg to personer, som du skal give et fælles kys, alle tre på én gang"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 115,
+      "original": "Vælg en spiller, som må tage et af dine stykker tøj af",
+      "propuesta": "Vælg en spiller, der skal tage et stykke af dit tøj af"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "Fake en orgasme",
+      "propuesta": "Lad, som om du får en orgasme"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Dan par med en spiller, du selv vælger. Udfør jeres udfordringer sammen i én runde",
+      "propuesta": "Dan hold med en spiller, du selv vælger. Udfør jeres udfordringer sammen i én runde"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Hav en freestyle-battle med ----",
+      "propuesta": "Dyst mod ---- i improviseret rap"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Giv det første objekt, du finder, et handjob i 10 sekunder",
+      "propuesta": "Tag den første genstand, du finder, og lad, som om du spiller den af i 10 sekunder"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Lav en squat med en genstand balanceret på hovedet",
+      "propuesta": "Lav en knæbøjning med en genstand balanceret på hovedet"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Tag et billede med dobbelthage og send det til dit crush",
+      "propuesta": "Tag et billede af din dobbelthage, og send det til den person, du er vild med"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Freestyle-rap i 10 sekunder",
+      "propuesta": "Improvisér et rapvers i 10 sekunder"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Send en WhatsApp-talebesked til nogen, hvor du faker din bedste orgasme",
+      "propuesta": "Send en WhatsApp-talebesked til nogen, hvor du lader, som om du får dit livs bedste orgasme"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Se ---- i øjnene og skiftes til at fyre jeres mest cheesy scorereplikker af. Den, der griner eller løber tør for idéer først, taber",
+      "propuesta": "Se ---- i øjnene, og skiftes til at fyre jeres mest kiksede scorereplikker af. Den, der griner eller løber tør for idéer først, taber"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Kig op, læg et spillekort på panden, og få det ned til munden uden hænder",
+      "propuesta": "Kig op, læg et spillekort på panden, og få det helt ind i munden uden hænder"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Gnid dig op ad spilleren til højre",
+      "propuesta": "Dans tæt og frækt op ad spilleren til højre"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Find på en smoothie, og præsentér den for gruppen som en tjener",
+      "propuesta": "Find på en milkshake, og præsentér den for gruppen som en tjener"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Tag din trøje af i én runde",
+      "propuesta": "Tag din trøje af, indtil det bliver din tur igen"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Vælg en tilfældig Instagram-story og læg din egen op, hvor du efterligner den så godt som muligt. Mon nogen opdager det?",
+      "propuesta": "Vælg en tilfældig historie på Instagram, og læg din egen op, hvor du efterligner den så godt som muligt. Mon nogen opdager det?"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Slut hver sætning med 'pik' i én runde",
+      "propuesta": "Slut hver sætning med 'for fanden' i én runde"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "equipos",
     0
   ]
 }
