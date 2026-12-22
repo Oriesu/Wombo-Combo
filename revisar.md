@@ -171,6 +171,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          144
+        ]
       ]
     }
   },
@@ -2232,12 +2238,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 177,
       "original": "T'empassaries el semen d'un desconegut per 500 €? Per quant ho faries?",
       "propuesta": "T'empassaries el semen d'un desconegut per 500 €? Per quants diners ho faries?"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- t'ha de fer un xupetó a la part del cos que vulgui o beu 3 glops",
+      "propuesta": "---- t'ha de fer una marca de xuclada a la part del cos que vulgui. Si no ho fa, beus tu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "A mamar-la: acaba't la copa d'un glop",
+      "propuesta": "Et fots: acaba't la copa d'un glop"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Pica el cul de la persona que triï el grup o beu 3 glops",
+      "propuesta": "Dona un bon cop al cul a la persona que triï el grup o beu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Beu-te un glop sense mans",
+      "propuesta": "Beu-te un glop sense fer servir les mans"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Tots els altres jugadors t'han de donar una bufetada a la part del cos que triïn o beu 1 glop per jugador",
+      "propuesta": "Tots els altres jugadors t'han de donar una bufetada a la part del cos que triïn, o beus tu 1 glop per cadascun d'ells"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Comenta 'Uff, que HOT' a la primera foto que et surti quan obris Instagram",
+      "propuesta": "Comenta «Uf, que sexi!» a la primera foto que et surti quan obris Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Respon una story a l'atzar amb el que decideixi el grup o beu 3 glops",
+      "propuesta": "Respon una història a l'atzar amb el que decideixi el grup o beu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Dona 5 likes a la primera persona no famosa que et surti a Instagram o beu 3 glops",
+      "propuesta": "Posa 5 «m'agrada» a la primera persona no famosa que et surti a Instagram o beu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Lletreja la paraula 'kayak' al revés. Si no pots, beu un bon got d'aigua; si pots, beu 3 glops",
+      "propuesta": "Lletreja la paraula «caiac» al revés. Si no pots, beu un bon got d'aigua; si pots, beu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Deixa que ---- pengi una story al teu Instagram. L'has de deixar fins que s'acabi el joc",
+      "propuesta": "Deixa que ---- pengi una història al teu Instagram. L'has de deixar fins que s'acabi el joc"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Deixa que ---- et grapeji el cul durant 7 segons. Si algun dels dos s'hi nega, beu 3 glops",
+      "propuesta": "Deixa que ---- et grapeji el cul durant 7 segons. Si algun dels dos s'hi nega, beus tu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "Repta ---- a cridar 'CERVESAAAAAA' tant de temps com pugui. El primer que pari beu 3 glops",
+      "propuesta": "Competeix amb ---- per veure qui aguanta més estona cridant «CERVESAAAAAA». El primer que pari beu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Repta el jugador que vulguis a mirar-vos fixament. El primer que parpellegi beu 3 glops",
+      "propuesta": "Tria un jugador. Mireu-vos fixament als ulls: el primer que parpellegi beu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "El grup tria a qui enviaràs per MD 'Quedem?' o beu 3 glops",
+      "propuesta": "El grup tria a qui enviaràs per missatge directe «Quedem?» o beu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "El jugador de la dreta tria un número i el de l'esquerra una lletra. Ves als contactes, busca aquella lletra, baixa tants contactes com indiqui el número i envia: 'Estic a casa sense ningú. Vens?'",
+      "propuesta": "El jugador de la dreta tria un número i el de l'esquerra una lletra. Ves als contactes, busca aquella lletra, baixa tants contactes com indiqui el número i envia: «Estic sol a casa. Vens?»"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "Comença a cantar una cançó. ---- l'ha de continuar. Si no se la sap, beu 3 glops",
+      "propuesta": "Comença a cantar una cançó. ---- l'ha de continuar. Si no se la sap, aquest jugador beu 3 glops"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Fes un rot amb el teu propi nom o beu 2 glops",
+      "propuesta": "Fes un rot mentre dius el teu nom o beu 2 glops"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    145
   ]
 }
 <!-- AUDIT-END -->
