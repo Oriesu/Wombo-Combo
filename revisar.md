@@ -77,7 +77,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          339
+          413
         ]
       ]
     },
@@ -1602,12 +1602,397 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 337,
       "original": "reality show दिक्खियै सिखने आलियां 3 चीजां दस्स",
       "propuesta": "असल जिंदगी आह्ला टीवी कार्यक्रम दिक्खियै सिक्खने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "बहुत tight ऐ एह् समझ औंदे गै करने आलियां 3 चीजां दस्स",
+      "propuesta": "बहुत तंग ऐ एह् समझ औंदे गै करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "cheat होई जाने दा पता लग्गै तां करने आलियां 3 चीजां दस्स",
+      "propuesta": "अपने प्रेमी साथी थमां धोखा मिलने दा पता लग्गै तां करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "3 चीजां दस्स जेह्ड़ियां तूं कीतियां ते तेरे parents गुस्सा होए",
+      "propuesta": "3 चीजां दस्स जेह्ड़ियां तू कीतियां ते तेरे मां-बाप गुस्सा होए"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "3 गल्लां दस्स जेह्ड़ियां class च ते sex दे दौरान दोवें थाह्रें आखियां जाई सकदियां न",
+      "propuesta": "पढ़ने दी जमात च ते हमबिस्तर होंदे बेल्लै दोवें थाह्रें आखियां जाई सकदियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "3 चीजां दस्स जेह्ड़ियां vibrator दी जगह इस्तेमाल होई सकदियां न",
+      "propuesta": "3 चीजां दस्स जेह्ड़ियां कंपन करने आह्ले यौन खिलौने दी जगह इस्तेमाल होई सकदियां न"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "fine/penalty बचाने आस्तै करने गी तैयार 3 चीजां दस्स",
+      "propuesta": "जुर्माने थमां बचने आस्तै करने गी तैयार 3 चीजां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "3 signs दस्स जेह्ड़े तुगी लगान जे तूं toxic relation च ऐं",
+      "propuesta": "3 इशारे दस्स जेह्ड़े तुगी लगान जे तेरा प्रेमी रिश्ता तेरा नुकसान करा दा ऐ"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "porn actor/actress होने दियां 3 problems दस्स",
+      "propuesta": "अश्लील फिल्म दा कलाकार होने दियां 3 दिक्कतां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 sexy costumes दस्स",
+      "propuesta": "3 कामुक भेस दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "sexual meaning रखने आले 3 emojis दस्स",
+      "propuesta": "यौन मतलब रखने आह्ले 3 इमोजी दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "3 modern expressions दस्स जेह्ड़ियां तेरी दादी नेईं समझग",
+      "propuesta": "अज्जकल दियां 3 गल्लां दस्स जेह्ड़ियां तेरी दादी नेईं समझग"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "bottle opener बिना beer खोलने दे 3 तरीके दस्स",
+      "propuesta": "बोतल खोलने आह्ले औजार बिना बीयर खोलने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "partner जां friend गी जल्दी गुस्सा कराने दे 3 तरीके दस्स",
+      "propuesta": "अपने प्रेमी साथी जां दोस्त गी छेती गुस्सा कराने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "घर दी चीजां कन्नै handcuffs बनाने दे 3 तरीके दस्स",
+      "propuesta": "घर दी चीजां कन्नै हथकड़ियां बनाने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "दिमाग clear करने दे 3 तरीके दस्स",
+      "propuesta": "दिमाग साफ करने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 363,
+      "original": "neighbors गी जगाने दे 3 तरीके दस्स",
+      "propuesta": "गुआंढियें गी जगाने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 364,
+      "original": "attention खिच्चने दे 3 तरीके दस्स",
+      "propuesta": "ध्यान खिच्चने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "teachers दियां 3 typical lines दस्स",
+      "propuesta": "अध्यापकें दियां 3 अक्सर आखियां जाने आह्लियां गल्लां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "porn च बार-बार सुनियां जान आलियां 3 typical lines दस्स",
+      "propuesta": "अश्लील फिल्में च बार-बार सुनियां जाने आह्लियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 367,
+      "original": "drunk होइयै sex करने दियां 3 problems दस्स",
+      "propuesta": "नशे च धुत्त होइयै हमबिस्तर होने दियां 3 दिक्कतां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "3 थाह्रां दस्स जित्थें अपने boss गी नेईं मिलना चाह्गा",
+      "propuesta": "3 थाह्रां दस्स जित्थें अपने कम्म दे मालिक गी नेईं मिलना चाह्गा"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Covid-19 लैने गी बी तैयार हो जाओ—3 absurd कारण दस्स",
+      "propuesta": "कोविड-19 होने गी बी तैयार होई जाने दे 3 बेतुके कारण दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "penis दे लगभग बराबर size दियां 3 चीजां दस्स",
+      "propuesta": "लिंग दे तकरीबन बराबर नाप दियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "3 देश दस्स जित्थें average penis size world average थमां ज्यादा ऐ",
+      "propuesta": "3 देश दस्स जित्थें लिंग दा औसत नाप दुनिया दे औसत नाप थमां ज्यादा ऐ"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "अपने शरीर दे 3 हिस्से दस्स जेह्ड़े तूं कदें shave नेईं करदा",
+      "propuesta": "अपने शरीर दे 3 हिस्से दस्स जिनें दे बाल तूं कदें नेईं हटांदा"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "तेरे खब्बे बैठे खिलाड़ी दे 3 लोक दस्स जिनें कन्नै ओ dirty चीजां करना चाह्ग",
+      "propuesta": "3 लोक दस्स जिनें कन्नै तेरे खब्बे बैठे खिलाड़ी गी गंदे कम्म करना पसंद होग"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "3 professions दस्स जेह्ड़ियां porn films च बार-बार दिखदियां न",
+      "propuesta": "3 पेशे दस्स जेह्ड़े अश्लील फिल्में च बार-बार दिखदे न"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "गलत phone number देने दे 3 कारण दे",
+      "propuesta": "गलत फोन नंबर देने दे 3 कारण दे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "sex करदे बेल्लै socks पाए रखने दे 3 कारण दे",
+      "propuesta": "हमबिस्तर होंदे बेल्लै जुराबां पाइयै रखने दे 3 कारण दे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 381,
+      "original": "चुपचाप sex करने दे 3 कारण दे",
+      "propuesta": "चुपचाप हमबिस्तर होने दे 3 कारण दे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "anal bleaching कराने दे 3 कारण दे",
+      "propuesta": "गुदा दी चमड़ी गोरी कराने दे 3 कारण दे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "shower च sex नेईं करने दे 3 कारण दे",
+      "propuesta": "नहांदे बेल्लै हमबिस्तर नेईं होने दे 3 कारण दे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "threesome मना करने दे 3 कारण दे",
+      "propuesta": "त्रिकड़ी च हमबिस्तर होने गी मना करने दे 3 कारण दे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "fake nails लगाने दे 3 कारण दे",
+      "propuesta": "नकली नौह्न लगाने दे 3 कारण दे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "penis ते Caesar sauce लाने दे 3 absurd कारण दे",
+      "propuesta": "लिंग पर सीज़र सलाद दी चटनी लाने दे 3 बेतुके कारण दे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "chastity belt इस्तेमाल करने दे 3 कारण दे",
+      "propuesta": "यौन संबंध रोकने आह्ली ताले आह्ली पेटी इस्तेमाल करने दे 3 कारण दे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "अपने दोस्त दी मां कन्नै sex करने दे 3 absurd कारण दे",
+      "propuesta": "अपने दोस्त दी मां कन्नै हमबिस्तर होने दे 3 बेतुके कारण दे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "sex दे बाद partner आखै ‘मिगी chlamydia ऐ’ तां 3 reactions दस्स",
+      "propuesta": "हमबिस्तर होने दे बाद साथी आखै «मिगी क्लैमाइडिया ऐ» तां 3 प्रतिक्रियावां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "3 signs दस्स जेह्ड़े दिखान जे ओदा penis छोटा ऐ",
+      "propuesta": "3 इशारे दस्स जेह्ड़े दिखान जे ओदा लिंग निक्का ऐ"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "3 signs दस्स जेह्ड़े दिखान जे ओदा penis बहुत बड्डा ऐ",
+      "propuesta": "3 इशारे दस्स जेह्ड़े दिखान जे ओदा लिंग बड़ा गै बड्डा ऐ"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "3 series दस्स जिनें दी दुनिया च तूं रौहना चाह्गा",
+      "propuesta": "3 धारावाहिक दस्स जिनें दी दुनिया च तूं रौह्ना चाह्गा"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "‘sex करना’ दे 3 synonym/slang expressions दस्स",
+      "propuesta": "«हमबिस्तर होना» दे 3 होर लफ्ज़ जां देसी मुहावरे दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "3 situations दस्स जदूं तेरी car बिलकुल breakdown नेईं होनी चाहिदी",
+      "propuesta": "3 हालात दस्स जदूं तेरी गड्डी बिलकुल खराब नेईं होनी चाहिदी"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "3 situations दस्स जदूं तूं जोर कन्नै आखें ‘उधर नेईं!’",
+      "propuesta": "3 हालात दस्स जदूं तूं जोर कन्नै आखें «उधर नेईं!»"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "3 तरह दे messages दस्स जेह्ड़े तूं receive ते read तां करदा ऐं पर जवाब नेईं दिंदा",
+      "propuesta": "3 किस्मां दे सुनेहे दस्स जेह्ड़े तूं पढ़ना तां ऐं पर जवाब नेईं दिंदा"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "police baton/stick दे 3 uses दस्स",
+      "propuesta": "पुलस दी लाठी दे 3 इस्तेमाल दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "अपने best friend कन्नै sex करने दे 3 फायदे दस्स",
+      "propuesta": "अपने सभनें शा खास दोस्त कन्नै हमबिस्तर होने दे 3 फायदे दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "3 celebrities दस्स जेह्ड़े जेल जा चुके न",
+      "propuesta": "3 मशहूर हस्तियां दस्स जेह्ड़ियां जेल जा चुकियां न"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "porn दियां 3 सब थमां weird categories दस्स",
+      "propuesta": "अश्लील फिल्में दियां 3 सभनें शा अजीब किस्मां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "घर च sex करने आस्तै 3 best ठिकाने दस्स",
+      "propuesta": "घर च हमबिस्तर होने आस्तै 3 बढ़िया ठिकाने दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "अपने बचपन दे 3 best TV shows दस्स",
+      "propuesta": "अपने बचपन दे 3 सभनें शा चंगे टीवी कार्यक्रम दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "3 worst gifts दस्स जेह्ड़े तुगी मिले न",
+      "propuesta": "3 सभनें शा घटिया तोहफे दस्स जेह्ड़े तुगी मिले न"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "3 worst zodiac signs दस्स",
+      "propuesta": "राशि चक्कर दियां 3 सभनें शा खराब राशां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "अपने शरीर दे 3 best physical assets दस्स",
+      "propuesta": "अपने शरीर दी 3 सभनें शा चंगियां खासियतां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "तुगी party ते बुलाया ऐ ते अपने नांऽ दे पैह्ले अक्षर कन्नै शुरू होने आलियां 3 चीजां लै जानी न। केह् लै जाएगा?",
+      "propuesta": "तुगी पार्टी ते बुलाया ऐ ते अपने नांऽ दे पैह्ले अक्षर कन्नै शुरू होने आह्लियां 3 चीजां लै जानियां न। केह् लै जाएगा?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    340
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
